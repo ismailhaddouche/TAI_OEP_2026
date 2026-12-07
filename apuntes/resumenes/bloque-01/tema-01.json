@@ -3,97 +3,109 @@
   "title": "Constitución y Corona",
   "pages": [
     {
-      "subtitle": "Derechos y niveles de protección",
+      "subtitle": "Constitución, derechos y garantías",
       "cards": [
         {
-          "title": "Mapa constitucional",
+          "title": "El texto de 1978",
           "lines": [
-            "Estado social y democrático de Derecho, soberanía popular y monarquía parlamentaria.",
-            "Título I: derechos, garantías y suspensión."
+            "Aprobado por las Cortes el **31 de octubre**, ratificado en referéndum el **6 de diciembre**, sancionado el **27** y en vigor desde el **29 de diciembre de 1978**.",
+            "**169 artículos**, 11 títulos incluido el preliminar y 15 disposiciones. El título I comprende los arts. 10–55."
           ]
         },
         {
-          "title": "Dos secciones distintas",
+          "title": "Cuatro reformas por el art. 167",
           "lines": [
-            "Arts. 15–29: derechos fundamentales y libertades públicas.",
-            "Arts. 30–38: derechos y deberes de los ciudadanos."
+            "**1992** · Art. 13.2, sufragio pasivo de extranjeros en municipales con reciprocidad, por tratado o ley.",
+            "**2011** · Art. 135, estabilidad presupuestaria. **2024** · Art. 49, derechos de las personas con discapacidad.",
+            "**2026** · Art. 69.3, un senador propio para Ibiza y otro para Formentera."
           ]
         },
         {
-          "title": "Igualdad y legalidad",
+          "title": "Principios y estructura del título I",
           "lines": [
-            "Art. 14: igualdad ante la ley. Art. 9.2: promover igualdad real y efectiva.",
-            "Art. 25: legalidad penal y sancionadora."
+            "Art. 1 · Estado social y democrático de Derecho, soberanía del pueblo español y monarquía parlamentaria.",
+            "Art. 14 · Igualdad ante la ley, antes de las dos secciones del capítulo II. El art. 9.2 impulsa la igualdad real y efectiva.",
+            "**15–29** · Derechos fundamentales y libertades públicas. **30–38** · Derechos y deberes de los ciudadanos."
           ]
         },
         {
-          "title": "Libertades clave",
+          "title": "Libertades y sus límites",
           "lines": [
-            "Art. 17: la detención preventiva dura solo lo imprescindible para esclarecer los hechos, con un máximo general de 72 h.",
-            "Arts. 20–22: expresión, reunión y asociación. La reunión pacífica no necesita autorización previa."
+            "Art. 18.2 · Entrada en domicilio con consentimiento o resolución judicial, salvo flagrante delito. Art. 18.3 · Secreto de las comunicaciones, salvo resolución judicial.",
+            "Art. 21 · Reunión pacífica y sin armas, sin autorización previa. Las reuniones en lugares de tránsito público y las manifestaciones requieren **comunicación previa**.",
+            "Art. 25 · Legalidad penal y sancionadora. Se aplica la ley vigente cuando se produjeron los hechos."
           ]
         },
         {
-          "title": "Capas de garantía",
+          "title": "Reserva de ley y tutela reforzada",
           "lines": [
-            "Art. 53.1: arts. 14–38 vinculan a los poderes públicos; reserva de ley y contenido esencial.",
-            "Art. 53.2: tutela preferente y sumaria y, en su caso, amparo para el art. 14 y los arts. 15–29. El amparo se extiende al art. 30.2."
+            "Art. 53.1 · Ley y respeto al contenido esencial para los arts. **14–38**. El desarrollo directo de los arts. **15–29** se reserva a ley orgánica (81.1).",
+            "Art. 53.2 · Tutela judicial preferente y sumaria y, en su caso, amparo para los arts. **14 y 15–29**. La extensión al **30.2** se refiere solo al amparo."
           ]
         },
         {
           "title": "Principios rectores",
           "lines": [
-            "Arts. 39–52: orientan legislación, práctica judicial y actuación pública.",
-            "Se alegan ante la jurisdicción ordinaria según sus leyes de desarrollo."
+            "Arts. **39–52** · Informan la legislación, la práctica judicial y la actuación pública. Se alegan ante la jurisdicción ordinaria según sus leyes de desarrollo.",
+            "Art. 49 · Autonomía, inclusión y accesibilidad universal para las personas con discapacidad. Art. 54 · El Defensor del Pueblo supervisa la Administración."
+          ]
+        },
+        {
+          "title": "Detención y habeas corpus",
+          "lines": [
+            "Art. 17.2 · Detención preventiva durante el tiempo imprescindible, con máximo ordinario de **72 h**.",
+            "Art. 17.3 · Información inmediata y comprensible, derecho a guardar silencio y asistencia letrada.",
+            "Art. 17.4 · Habeas corpus ante detención ilegal. El juez resuelve en **24 h** desde el auto de incoación."
           ]
         }
       ]
     },
     {
-      "subtitle": "Suspensión y papel del Rey",
+      "subtitle": "Suspensión de derechos y Corona",
       "cards": [
         {
-          "title": "Alarma, excepción y sitio",
+          "title": "Alarma, excepción y sitio (art. 116)",
           "lines": [
-            "Alarma: Gobierno, hasta 15 días; prórroga autorizada por el Congreso.",
-            "Excepción: Gobierno con autorización previa del Congreso, hasta 30 días y prórroga de otros 30.",
-            "Sitio: Congreso por mayoría absoluta, solo a propuesta del Gobierno."
+            "**Alarma** · Gobierno hasta 15 días. Prórroga con autorización del Congreso. Solo permite limitaciones.",
+            "**Excepción** · Gobierno con autorización previa del Congreso. Hasta 30 días, prorrogables por otros 30.",
+            "**Sitio** · Congreso por mayoría absoluta, a propuesta exclusiva del Gobierno."
           ]
         },
         {
-          "title": "Limitar no es suspender",
+          "title": "Suspensión general e individual",
           "lines": [
-            "La alarma no suspende derechos. Excepción y sitio permiten suspender solo los del art. 55.1.",
-            "El art. 17.3 no puede suspenderse en excepción; sí en sitio conforme a sus términos."
+            "Art. 55.1 · En excepción o sitio pueden suspenderse los arts. 17, 18.2–3, 19, 20.1.a y d, 20.5, 21, 28.2 y 37.2. El **17.3** se mantiene en excepción.",
+            "Art. 55.2 · Suspensión individual por ley orgánica de **17.2, 18.2 y 18.3** en investigaciones de bandas armadas o terrorismo. Intervención judicial y control parlamentario."
           ]
         },
         {
-          "title": "Suspensión individual",
+          "title": "Funciones del Rey",
           "lines": [
-            "Art. 55.2: arts. 17.2, 18.2 y 18.3 en investigaciones sobre bandas armadas o elementos terroristas.",
-            "Necesita ley orgánica, intervención judicial y control parlamentario."
+            "Jefe del Estado. Arbitra y modera las instituciones y ostenta la máxima representación internacional.",
+            "Sanciona las leyes en **15 días**, las promulga y ordena su publicación inmediata. Nombra a los ministros a propuesta del presidente del Gobierno.",
+            "Mando supremo de las Fuerzas Armadas. Derecho de gracia sin indultos generales."
           ]
         },
         {
-          "title": "Jefatura del Estado",
+          "title": "Refrendo (arts. 64 y 65.2)",
           "lines": [
-            "El Rey arbitra y modera el funcionamiento regular de las instituciones y representa al Estado.",
-            "Sanciona las leyes en 15 días, las promulga y ordena su inmediata publicación."
+            "Presidente del Gobierno o ministro competente. Quien refrenda asume la responsabilidad del acto.",
+            "Presidente del Congreso para la propuesta y el nombramiento del presidente del Gobierno y la disolución por falta de investidura (art. 99.5).",
+            "Nombramiento y relevo del personal civil y militar de la Casa del Rey sin refrendo (art. 65.2)."
           ]
         },
         {
-          "title": "Refrendo",
+          "title": "Sucesión (art. 57)",
           "lines": [
-            "Regla general: presidente del Gobierno o ministros competentes. Responde quien refrenda.",
-            "Presidente del Congreso: propuesta y nombramiento del presidente del Gobierno y disolución del art. 99.5.",
-            "Excepción del art. 65.2: miembros civiles y militares de la Casa del Rey."
+            "Primogenitura y representación. Orden de preferencia: línea anterior, grado más próximo, varón en el mismo grado y mayor edad en el mismo sexo.",
+            "Si se agotan las líneas sucesorias, deciden las Cortes. Abdicaciones, renuncias y dudas se resuelven por ley orgánica."
           ]
         },
         {
-          "title": "Sucesión, regencia y tutela",
+          "title": "Regencia y tutela (arts. 59–60)",
           "lines": [
-            "Primogenitura y representación; dentro del mismo grado, varón antes que mujer.",
-            "Regencia: ejerce funciones del Rey; tutela: cuidado del Rey menor. No son el mismo cargo."
+            "**Regencia** · Funciones en nombre del Rey. Si es menor, prioridad al padre o madre. Si está inhabilitado, prioridad al heredero mayor de edad. Sin regente legítimo, las Cortes designan a **1, 3 o 5** personas.",
+            "**Tutela** · Protección del Rey menor. Orden: testamento, progenitor viudo, Cortes. Solo progenitores o ascendientes directos pueden acumular tutela y regencia."
           ]
         }
       ]
