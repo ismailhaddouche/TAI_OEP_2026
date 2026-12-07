@@ -1,0 +1,105 @@
+{
+  "id": "III.5",
+  "title": "Java EE, Jakarta EE y .NET",
+  "pages": [
+    {
+      "subtitle": "Java: contenedores, servicios y persistencia",
+      "cards": [
+        {
+          "title": "Java y Jakarta EE",
+          "lines": [
+            "JDK: desarrollo; JVM: ejecución de bytecode. Java SE aporta lenguaje y bibliotecas de base; Jakarta EE añade especificaciones empresariales.",
+            "Desde Jakarta EE 9, las API de la plataforma usan jakarta.* en lugar de javax.*; no todo javax.* pertenece a Jakarta EE."
+          ]
+        },
+        {
+          "title": "Contenedores e inyección",
+          "lines": [
+            "El contenedor gestiona ciclo de vida, seguridad, inyección y transacciones según el componente.",
+            "CDI: beans, ámbitos y calificadores. EJB: componentes con servicios empresariales; no equivale a un JavaBean."
+          ]
+        },
+        {
+          "title": "Web e interfaces",
+          "lines": [
+            "Servlet atiende peticiones; filtro intercepta la cadena; JSP genera vistas; Faces ofrece componentes de interfaz.",
+            "Jakarta REST publica recursos HTTP; JavaFX y Swing se usan para escritorio."
+          ]
+        },
+        {
+          "title": "Acceso a datos",
+          "lines": [
+            "JDBC usa conexiones y sentencias SQL; PreparedStatement parametriza valores.",
+            "Jakarta Persistence mapea entidades y relaciones. Hibernate ORM es una implementación, no la especificación.",
+            "JPQL consulta sobre entidades y atributos, no sobre nombres de tablas como SQL."
+          ]
+        },
+        {
+          "title": "Estado y transacciones",
+          "lines": [
+            "Una entidad puede ser nueva, gestionada, separada o eliminada. merge devuelve una instancia gestionada; no vuelve gestionado el objeto separado original.",
+            "REQUIRED participa en una transacción existente o inicia una; REQUIRES_NEW suspende la existente si la hay."
+          ]
+        },
+        {
+          "title": "Relaciones, seguridad y mensajes",
+          "lines": [
+            "@ManyToOne identifica el lado de muchos a uno; mappedBy señala el lado inverso en una relación bidireccional.",
+            "@Version facilita el bloqueo optimista. @RolesAllowed controla roles.",
+            "Jakarta Messaging distingue cola punto a punto y tema de publicación/suscripción."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": ".NET: runtime, aplicaciones y datos",
+      "cards": [
+        {
+          "title": "Plataforma",
+          "lines": [
+            "CLR ejecuta código gestionado; el compilador puede generar CIL en ensamblados.",
+            ".NET SDK: herramientas; NuGet: paquetes; MSBuild: construcción.",
+            "Distingue .NET moderno de .NET Framework y sus tecnologías históricas."
+          ]
+        },
+        {
+          "title": "Servidor e interfaces",
+          "lines": [
+            "ASP.NET Core usa una canalización de middleware y admite MVC, Razor Pages, Web API y Minimal APIs.",
+            "Blazor crea interfaces web con componentes; Windows Forms y WPF son de escritorio; .NET MAUI es multiplataforma."
+          ]
+        },
+        {
+          "title": "Inyección y ámbitos",
+          "lines": [
+            "Transient: nueva instancia por resolución; scoped: por ámbito, normalmente petición; singleton: compartida.",
+            "No captures un scoped directamente en un singleton.",
+            "No ejecutes operaciones simultáneas sobre el mismo DbContext."
+          ]
+        },
+        {
+          "title": "Acceso a datos",
+          "lines": [
+            "ADO.NET permite acceso directo con conexión, comando, lector o adaptador.",
+            "EF Core añade ORM, mapeo, seguimiento y migraciones; LINQ se traduce cuando lo admite el proveedor."
+          ]
+        },
+        {
+          "title": "Seguimiento y concurrencia",
+          "lines": [
+            "AsNoTracking evita el seguimiento ordinario de las entidades devueltas por esa consulta.",
+            "SaveChanges persiste cambios detectados; un conflicto al comparar un token de concurrencia puede causar DbUpdateConcurrencyException."
+          ]
+        },
+        {
+          "title": "Correspondencias útiles",
+          "lines": [
+            "JVM ↔ CLR; JDBC ↔ ADO.NET; EntityManager ↔ DbContext: son analogías de función, no equivalencias de API.",
+            "JPA es una especificación; EF Core es un ORM concreto.",
+            "Autenticación comprueba la identidad; autorización comprueba permisos."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="960" viewBox="0 0 680 960" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque II, tema 4</title>
+<desc id="descripcion">Mosaico de sistemas operativos, gestión de recursos, Windows, Unix, Linux y dispositivos móviles.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000;font-size:13.6px}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:14px;font-weight:bold;fill:#174A9C}.detalle{font-size:13.6px}</style>
+<rect width="680" height="960" fill="#FFFFFF"/>
+<rect x="1" y="4" width="678" height="397.2" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="19" class="grupo">FUNDAMENTOS Y GESTIÓN DE RECURSOS</text>
+<rect x="5" y="25" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="41" class="categoria">1. Sistemas operativos</text>
+<text x="12" y="54" class="detalle">SO: recursos · servicios · abstracciones</text>
+<text x="12" y="68.2" class="detalle">Multiprogramación · multitarea · multiproceso</text>
+<text x="12" y="82.4" class="detalle">Cooperativa/preventiva · tiempo compartido</text>
+<text x="12" y="96.6" class="detalle">Tiempo real duro/blando · SMP · AMP · NUMA</text>
+<text x="12" y="110.8" class="detalle">Modo usuario/núcleo · syscall · interrupción</text>
+<text x="12" y="125" class="detalle">Monolítico · micronúcleo · híbrido · hipervisor</text>
+<text x="12" y="139.2" class="detalle">Firmware → cargador → núcleo → servicios</text>
+<rect x="342.5" y="25" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="41" class="categoria">2.1. Procesos e hilos</text>
+<text x="349.5" y="54" class="detalle">Programa ≠ proceso · hilo: unidad de ejecución</text>
+<text x="349.5" y="68.2" class="detalle">PCB · TCB · PID/TID · contexto · pila</text>
+<text x="349.5" y="82.4" class="detalle">Nuevo · preparado · ejecución · bloqueado</text>
+<text x="349.5" y="96.6" class="detalle">Terminado · suspendido ≠ bloqueado</text>
+<text x="349.5" y="110.8" class="detalle">Cambio de contexto · hilos 1:1, N:1, N:M</text>
+<text x="349.5" y="125" class="detalle">fork(): padre PID hijo · hijo 0 · error −1</text>
+<text x="349.5" y="139.2" class="detalle">Copy-on-write · Windows: hilos · Linux: tareas</text>
+<rect x="5" y="150.4" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="166.4" class="categoria">2.2. Planificación</text>
+<text x="12" y="179.4" class="detalle">FCFS/FIFO · SJF · SRTF · Round Robin</text>
+<text x="12" y="193.6" class="detalle">Prioridad · colas multinivel/realimentación</text>
+<text x="12" y="207.8" class="detalle">Selfish Round Robin · dispatcher · quantum</text>
+<text x="12" y="222" class="detalle">Retorno = finalización − llegada</text>
+<text x="12" y="236.2" class="detalle">Respuesta = primera ejecución − llegada</text>
+<text x="12" y="250.4" class="detalle">Espera = retorno − tiempo CPU (sin E/S)</text>
+<text x="12" y="264.6" class="detalle">Aging: mitiga inanición · convoy: FCFS</text>
+<rect x="342.5" y="150.4" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="166.4" class="categoria">2.3. Comunicación y sincronización</text>
+<text x="349.5" y="179.4" class="detalle">IPC: memoria compartida · tuberías · sockets</text>
+<text x="349.5" y="193.6" class="detalle">Señales · mensajes · sección crítica · carrera</text>
+<text x="349.5" y="207.8" class="detalle">Mutex · semáforo binario/contador · monitor</text>
+<text x="349.5" y="222" class="detalle">Coffman: exclusión · retención y espera</text>
+<text x="349.5" y="236.2" class="detalle">No expropiación · espera circular · deadlock</text>
+<text x="349.5" y="250.4" class="detalle">Dekker · Peterson · Lamport · banquero</text>
+<text x="349.5" y="264.6" class="detalle">Productor/consumidor · lectores · filósofos</text>
+<rect x="5" y="275.8" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="291.8" class="categoria">2.4. Memoria</text>
+<text x="12" y="304.8" class="detalle">Partición fija/variable · fragmentación int./ext.</text>
+<text x="12" y="319" class="detalle">Paginación: página + desplazamiento · MMU</text>
+<text x="12" y="333.2" class="detalle">Dirección física = marco × tamaño + despl.</text>
+<text x="12" y="347.4" class="detalle">Fallo TLB ≠ fallo de página</text>
+<text x="12" y="361.6" class="detalle">Segmentación: base + despl. (despl. &lt; longitud)</text>
+<text x="12" y="375.8" class="detalle">FIFO · óptimo · LRU · reloj · NRU (bits R/M)</text>
+<text x="12" y="390" class="detalle">Belady: FIFO · swap · thrashing</text>
+<rect x="342.5" y="275.8" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="291.8" class="categoria">2.5 / 3. E/S y sistemas de archivos</text>
+<text x="349.5" y="304.8" class="detalle">Sondeo · interrupciones · DMA · spooling</text>
+<text x="349.5" y="319" class="detalle">Buffering · caching · sector · bloque/clúster</text>
+<text x="349.5" y="333.2" class="detalle">Dispositivo → volumen → sistema de archivos</text>
+<text x="349.5" y="347.4" class="detalle">Asignación contigua · enlazada · indexada</text>
+<text x="349.5" y="361.6" class="detalle">Extents · bitmap · journaling · CoW</text>
+<text x="349.5" y="375.8" class="detalle">Enlace duro: mismo archivo · simbólico: ruta</text>
+<text x="349.5" y="390" class="detalle">Ruta absoluta/relativa · instantánea ≠ backup</text>
+<rect x="1" y="406.2" width="678" height="271.8" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="421.2" class="grupo">WINDOWS</text>
+<rect x="5" y="427.2" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="443.2" class="categoria">4.1–4.4. Arquitectura y archivos</text>
+<text x="12" y="456.2" class="detalle">NT: híbrido · HAL · Win32 · Ejecutivo</text>
+<text x="12" y="470.4" class="detalle">WSL 1: traducción · WSL 2: núcleo Linux/VM</text>
+<text x="12" y="484.6" class="detalle">BCD · Boot Manager · winload · SCM</text>
+<text x="12" y="498.8" class="detalle">svchost · pagefile.sys · hiberfil.sys</text>
+<text x="12" y="513" class="detalle">Ready · Running · Standby · Waiting</text>
+<text x="12" y="527.2" class="detalle">FAT32: máx. archivo 4 GiB − 1 B · exFAT</text>
+<text x="12" y="541.4" class="detalle">NTFS: MFT · ADS · ReFS: integridad</text>
+<rect x="342.5" y="427.2" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="443.2" class="categoria">4.5–4.6. Registro y seguridad</text>
+<text x="349.5" y="456.2" class="detalle">HKLM/HKCU/HKU/HKCR/HKCC · hives</text>
+<text x="349.5" y="470.4" class="detalle">SID · token · ACE · DACL/SACL · UAC</text>
+<text x="349.5" y="484.6" class="detalle">EFS: archivos · BitLocker: volumen · TPM</text>
+<text x="349.5" y="498.8" class="detalle">AD DS · dominio · bosque · OU · ntds.dit</text>
+<text x="349.5" y="513" class="detalle">LDAP · Kerberos · DNS · GPO: LSDOU</text>
+<text x="349.5" y="527.2" class="detalle">FSMO: esquema/nombres · RID/PDC/infraest.</text>
+<text x="349.5" y="541.4" class="detalle">WMI · AppLocker · MMC · services.msc</text>
+<rect x="5" y="552.6" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="568.6" class="categoria">4.7. CMD</text>
+<text x="12" y="581.6" class="detalle">dir · cd · copy · xcopy · robocopy</text>
+<text x="12" y="595.8" class="detalle">robocopy /e (subdirs.) · /mir (espejo)</text>
+<text x="12" y="610" class="detalle">diskpart · chkdsk · sfc · dism</text>
+<text x="12" y="624.2" class="detalle">tasklist · taskkill · sc query · net start</text>
+<text x="12" y="638.4" class="detalle">icacls · net user · gpupdate · gpresult</text>
+<text x="12" y="652.6" class="detalle">ipconfig · ping · tracert · netstat</text>
+<text x="12" y="666.8" class="detalle">FOR: % consola / %% script · .bat/.cmd</text>
+<rect x="342.5" y="552.6" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="568.6" class="categoria">4.8. PowerShell</text>
+<text x="349.5" y="581.6" class="detalle">5.1: .NET Framework · 7: .NET multiplataforma</text>
+<text x="349.5" y="595.8" class="detalle">Verb-Noun · pipeline de objetos · .ps1</text>
+<text x="349.5" y="610" class="detalle">Get-ChildItem · Where-Object · Select-Object</text>
+<text x="349.5" y="624.2" class="detalle">Get-Process · Get-Service · Get-WinEvent</text>
+<text x="349.5" y="638.4" class="detalle">Get-CimInstance · Get-ADUser</text>
+<text x="349.5" y="652.6" class="detalle">$_: objeto actual · $env: entorno · -eq / -ne</text>
+<text x="349.5" y="666.8" class="detalle">WinGet · Chocolatey · Scoop · Sysprep</text>
+<rect x="1" y="683" width="678" height="271.8" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="698" class="grupo">UNIX, LINUX Y DISPOSITIVOS MÓVILES</text>
+<rect x="5" y="704" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="720" class="categoria">5.1–5.4. Unix/Linux y arranque</text>
+<text x="12" y="733" class="detalle">Unix · POSIX · Linux: núcleo monolítico modular</text>
+<text x="12" y="747.2" class="detalle">VFS · X11/Wayland · GNOME/KDE Plasma</text>
+<text x="12" y="761.4" class="detalle">GRUB · initramfs · systemd PID 1 · SysVinit</text>
+<text x="12" y="775.6" class="detalle">Runlevels: 0 apagado · 1 monousuario · 6 reinicio</text>
+<text x="12" y="789.8" class="detalle">FHS: /etc · /home · /var · /usr · /proc</text>
+<text x="12" y="804" class="detalle">/etc/passwd · /etc/shadow · /etc/os-release</text>
+<text x="12" y="818.2" class="detalle">macOS: Darwin/XNU · APFS · FileVault</text>
+<rect x="342.5" y="704" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="720" class="categoria">5.5–5.7. Archivos y permisos</text>
+<text x="349.5" y="733" class="detalle">Inodo · superbloque · enlaces · fd 0/1/2</text>
+<text x="349.5" y="747.2" class="detalle">ext4: journal/ordered/writeback · XFS · Btrfs</text>
+<text x="349.5" y="761.4" class="detalle">ZFS · swap · UUID/LABEL/PARTUUID · fstab</text>
+<text x="349.5" y="775.6" class="detalle">LVM: PV → VG → LV · mount/umount</text>
+<text x="349.5" y="789.8" class="detalle">UID/GID · root UID 0 · rwx: 4/2/1</text>
+<text x="349.5" y="804" class="detalle">umask: modo AND NOT máscara · ACL</text>
+<text x="349.5" y="818.2" class="detalle">chmod · chown · bits especiales · sticky bit</text>
+<rect x="5" y="829.4" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="845.4" class="categoria">5.8 / 6. Shell y administración</text>
+<text x="12" y="858.4" class="detalle">sh · Bash · PATH · salida 0 · Vi/Vim</text>
+<text x="12" y="872.6" class="detalle">grep · sed · awk · find · tar · rsync</text>
+<text x="12" y="886.8" class="detalle">lsblk · blkid · df · du · fsck</text>
+<text x="12" y="901" class="detalle">ps: R/S/D/T/t/Z · top · kill · nice · free</text>
+<text x="12" y="915.2" class="detalle">systemctl start/enable · journalctl</text>
+<text x="12" y="929.4" class="detalle">apt · dpkg · dnf · rpm · ip addr · ss</text>
+<text x="12" y="943.6" class="detalle">Redirecciones: &lt; · &gt; · &gt;&gt; · 2&gt; · |</text>
+<rect x="342.5" y="829.4" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="845.4" class="categoria">7. Sistemas móviles</text>
+<text x="349.5" y="858.4" class="detalle">Android: AOSP · Linux · ART/Dalvik · Binder</text>
+<text x="349.5" y="872.6" class="detalle">HAL · SELinux · ext4/F2FS · FBE · APK/AAB</text>
+<text x="349.5" y="886.8" class="detalle">ADB: devices/shell/install/push/pull</text>
+<text x="349.5" y="901" class="detalle">SDK/NDK · JNI · Kotlin/Java · Android Studio</text>
+<text x="349.5" y="915.2" class="detalle">iOS/iPadOS: Darwin/XNU · APFS · Xcode</text>
+<text x="349.5" y="929.4" class="detalle">Swift/Obj-C · UIKit/SwiftUI · Flutter · MAUI</text>
+<text x="349.5" y="943.6" class="detalle">MDM/MAM/MIM/EMM/UEM · BYOD/CYOD/COPE/COBO</text>
+</svg>

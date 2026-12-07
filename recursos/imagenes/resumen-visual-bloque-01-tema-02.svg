@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="960" viewBox="0 0 680 960" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque I, tema 2</title>
+<desc id="descripcion">Cortes Generales, procedimientos legislativos, Tribunal Constitucional y Defensor del Pueblo.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000;font-size:13.6px}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:14px;font-weight:bold;fill:#174A9C}.detalle{font-size:12.8px}</style>
+<rect width="680" height="960" fill="#FFFFFF"/>
+<rect x="1" y="4" width="678" height="312" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="21" class="grupo">CORTES GENERALES: ORGANIZACIÓN Y COMPETENCIAS</text>
+<rect x="5" y="28" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="45" class="categoria">1. Régimen común</text>
+<text x="12" y="62" class="detalle">66: representa, legisla, PGE, control</text>
+<text x="12" y="77" class="detalle">72: reglamentos, mayoría absoluta</text>
+<text x="12" y="92" class="detalle">73: septiembre–diciembre y febrero–junio</text>
+<text x="12" y="107" class="detalle">Extraordinarias: Gobierno, DP o mayoría abs.</text>
+<text x="12" y="122" class="detalle">78: Diputación Permanente, mínimo 21</text>
+<text x="12" y="137" class="detalle">79: cuórum mayoría; voto personal</text>
+<rect x="342.5" y="28" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="45" class="categoria">1. Mayorías y prerrogativas</text>
+<text x="349.5" y="62" class="detalle">Congreso: absoluta 176 · 3/5 210 · 2/3 234</text>
+<text x="349.5" y="77" class="detalle">1/10: 35 · 1/4: 88 · 1/5: 70</text>
+<text x="349.5" y="92" class="detalle">Inviolabilidad: opiniones · inmunidad: flagrante</text>
+<text x="349.5" y="107" class="detalle">Suplicatorio: inculpación/procesamiento</text>
+<text x="349.5" y="122" class="detalle">Aforamiento: Sala Penal TS</text>
+<text x="349.5" y="137" class="detalle">74.2: mixta paritaria; decide Congreso abs.</text>
+<rect x="5" y="171" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="188" class="categoria">2. Congreso</text>
+<text x="12" y="205" class="detalle">CE: 300–400 · LOREG: 350 · mandato: 4 años</text>
+<text x="12" y="220" class="detalle">Provincias: mínimo 2 · Ceuta/Melilla: 1</text>
+<text x="12" y="235" class="detalle">Mesa: 1 + 4 + 4 · grupos: 15</text>
+<text x="12" y="250" class="detalle">Alternativa XVI: 5 escaños y 10 % media</text>
+<text x="12" y="265" class="detalle">o 3 % nacional (15 % / 5 % hasta XV)</text>
+<text x="12" y="280" class="detalle">Confianza, decretos-leyes y estados 116</text>
+<rect x="342.5" y="171" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="188" class="categoria">3. Senado</text>
+<text x="349.5" y="205" class="detalle">Territorial · electivos: 209 (antes 208)</text>
+<text x="349.5" y="220" class="detalle">Provincia: 4 · islas mayores: 3 · resto: 1</text>
+<text x="349.5" y="235" class="detalle">Ceuta/Melilla: 2 · CA: 1 + 1 por millón</text>
+<text x="349.5" y="250" class="detalle">Mesa: 1 + 2 + 4 · grupos: 10</text>
+<text x="349.5" y="265" class="detalle">Territorial: 3 · disolución grupo: menos de 6</text>
+<text x="349.5" y="280" class="detalle">155: autorización por mayoría absoluta</text>
+<rect x="1" y="322" width="678" height="312" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="339" class="grupo">PROCEDIMIENTO LEGISLATIVO Y TRIBUNAL CONSTITUCIONAL</text>
+<rect x="5" y="346" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="363" class="categoria">4. Leyes y presupuestos</text>
+<text x="12" y="380" class="detalle">Orgánica: Congreso absoluta, votación final</text>
+<text x="12" y="395" class="detalle">Decreto-ley: Congreso, 30 días</text>
+<text x="12" y="410" class="detalle">Decreto legislativo: bases/articulado</text>
+<text x="12" y="425" class="detalle">Ley ordinaria/refundición · ILP: 500.000</text>
+<text x="12" y="440" class="detalle">Senado: 2 meses o 20 días naturales</text>
+<text x="12" y="455" class="detalle">Veto: absoluta · sanción real: 15 días</text>
+<rect x="342.5" y="346" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="363" class="categoria">4–5. Normas y composición TC</text>
+<text x="349.5" y="380" class="detalle">PGE: Gobierno presenta 3 meses antes</text>
+<text x="349.5" y="395" class="detalle">CC: ley → costumbre → principios</text>
+<text x="349.5" y="410" class="detalle">TC: 12 = 4 Congreso + 4 Senado + 2 + 2</text>
+<text x="349.5" y="425" class="detalle">Cámaras y CGPJ: 3/5 · Gobierno: Consejo</text>
+<text x="349.5" y="440" class="detalle">Propuestas: mínimo 40 % de cada sexo</text>
+<text x="349.5" y="455" class="detalle">9 años · tercios cada 3 · presidente 3 años</text>
+<rect x="5" y="489" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="506" class="categoria">5. Organización y control</text>
+<text x="12" y="523" class="detalle">Pleno 12 · Salas 6 + 6 · Secciones 3 cada una</text>
+<text x="12" y="538" class="detalle">Cuórum Pleno 8, Sala 4, Sección 2/3</text>
+<text x="12" y="553" class="detalle">Recurso inconstitucionalidad: 3 meses (9 exc.)</text>
+<text x="12" y="568" class="detalle">50 diputados/senadores; presidente Gob.; DP</text>
+<text x="12" y="583" class="detalle">Cuestión: juez, audiencia 10 días, auto 3</text>
+<text x="12" y="598" class="detalle">Estatuto previo: 3 días; decisión 6 meses</text>
+<rect x="342.5" y="489" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="506" class="categoria">5. Amparo y conflictos</text>
+<text x="349.5" y="523" class="detalle">14–29 y 30.2 · interés legítimo, DP, Fiscal</text>
+<text x="349.5" y="538" class="detalle">Amparo: parlamentario 3 meses</text>
+<text x="349.5" y="553" class="detalle">Administrativo 20 días · judicial 30 días</text>
+<text x="349.5" y="568" class="detalle">Impugnación Gobierno: suspensión, máx. 5 meses</text>
+<text x="349.5" y="583" class="detalle">Conflicto positivo: 2 meses · req. 1 + 1</text>
+<text x="349.5" y="598" class="detalle">Cosa juzgada: día siguiente a publicación</text>
+<rect x="1" y="640" width="678" height="312" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="657" class="grupo">DEFENSOR DEL PUEBLO: ELECCIÓN, GARANTÍAS Y PROCEDIMIENTO</text>
+<rect x="5" y="664" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="681" class="categoria">6. Estatuto y elección</text>
+<text x="12" y="698" class="detalle">54 CE · LO 3/1981 · mandato 5 años</text>
+<text x="12" y="713" class="detalle">Español mayor, pleno disfrute derechos</text>
+<text x="12" y="728" class="detalle">1.ª: 3/5 Congreso + 3/5 Senado</text>
+<text x="12" y="743" class="detalle">Sucesivas: 3/5 Congreso + absoluta Senado</text>
+<text x="12" y="758" class="detalle">10 días mínimo · 20 días Senado · 1 mes</text>
+<text x="12" y="773" class="detalle">Posesión: Mesas conjuntas · sin Rey</text>
+<rect x="342.5" y="664" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="681" class="categoria">6. Cese y organización</text>
+<text x="349.5" y="698" class="detalle">Renuncia, expiración, muerte: presidente CD</text>
+<text x="349.5" y="713" class="detalle">Resto: 3/5 de ambas, audiencia</text>
+<text x="349.5" y="728" class="detalle">Vacante: iniciar elección ≤1 mes</text>
+<text x="349.5" y="743" class="detalle">Incompatibilidad: 10 días y antes posesión</text>
+<text x="349.5" y="758" class="detalle">Adjuntos 1.º y 2.º, nombrados por Defensor</text>
+<text x="349.5" y="773" class="detalle">Inviolabilidad; flagrante delito; Sala Penal TS</text>
+<rect x="5" y="807" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="824" class="categoria">6. Competencias</text>
+<text x="12" y="841" class="detalle">Supervisa Administración (título I)</text>
+<text x="12" y="856" class="detalle">De oficio o a instancia de parte</text>
+<text x="12" y="871" class="detalle">Amparo e inconstitucionalidad</text>
+<text x="12" y="886" class="detalle">Advertencias, recomendaciones, sugerencias</text>
+<text x="12" y="901" class="detalle">No anula actos ni revisa sentencias</text>
+<text x="12" y="916" class="detalle">Informe anual y extraordinario · MNP</text>
+<rect x="342.5" y="807" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="824" class="categoria">6. Quejas y plazos</text>
+<text x="349.5" y="841" class="detalle">Interés legítimo; identificación; escrito</text>
+<text x="349.5" y="856" class="detalle">1 año desde conocer hechos; gratuito</text>
+<text x="349.5" y="871" class="detalle">Sin abogado/procurador; anónimas rechazadas</text>
+<text x="349.5" y="886" class="detalle">Asuntos judiciales pendientes: no examina</text>
+<text x="349.5" y="901" class="detalle">Informe Administración: 15 días ampliables</text>
+<text x="349.5" y="916" class="detalle">Respuesta recomendaciones: 1 mes</text>
+</svg>

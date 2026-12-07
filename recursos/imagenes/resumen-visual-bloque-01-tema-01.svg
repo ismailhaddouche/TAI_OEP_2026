@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="960" viewBox="0 0 680 960" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque I, tema 1</title>
+<desc id="descripcion">Constitución Española, derechos, garantías, suspensión y Corona.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000;font-size:13.6px}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:14px;font-weight:bold;fill:#174A9C}.detalle{font-size:12.8px}</style>
+<rect width="680" height="960" fill="#FFFFFF"/>
+<rect x="1" y="4" width="678" height="312" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="21" class="grupo">CONSTITUCIÓN Y ESTRUCTURA</text>
+<rect x="5" y="28" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="45" class="categoria">1. Cronología y reformas</text>
+<text x="12" y="62" class="detalle">31/10/1978: aprobación por las Cortes</text>
+<text x="12" y="77" class="detalle">6/12: referéndum · 27/12: sanción</text>
+<text x="12" y="92" class="detalle">29/12: publicación y entrada en vigor</text>
+<text x="12" y="107" class="detalle">1992: 13.2 · 2011: 135 · 2024: 49</text>
+<text x="12" y="122" class="detalle">2026: 69.3 (Formentera)</text>
+<rect x="342.5" y="28" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="45" class="categoria">1. Estructura y reforma</text>
+<text x="349.5" y="62" class="detalle">169 arts. · 11 títulos · 11 capítulos</text>
+<text x="349.5" y="77" class="detalle">2 secciones · disposiciones: 4 + 9 + 1 + 1</text>
+<text x="349.5" y="92" class="detalle">167: 3/5; referéndum eventual</text>
+<text x="349.5" y="107" class="detalle">168: 2/3, disolución, 2/3, referéndum</text>
+<text x="349.5" y="122" class="detalle">169: no iniciar en guerra o art. 116</text>
+<text x="349.5" y="137" class="detalle">Ratificación: Congreso simple, Senado absoluta</text>
+<rect x="5" y="171" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="188" class="categoria">1. Título preliminar</text>
+<text x="12" y="205" class="detalle">1: Estado, valores, soberanía, monarquía</text>
+<text x="12" y="220" class="detalle">2: unidad, autonomía, solidaridad</text>
+<text x="12" y="235" class="detalle">3: lenguas · 4: banderas · 5: Madrid</text>
+<text x="12" y="250" class="detalle">6: partidos · 7: sindicatos y empresarios</text>
+<text x="12" y="265" class="detalle">8: Fuerzas Armadas · 9: garantías</text>
+<rect x="342.5" y="171" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="188" class="categoria">2. Título I</text>
+<text x="349.5" y="205" class="detalle">10: dignidad · 11: nacionalidad · 12: 18 años</text>
+<text x="349.5" y="220" class="detalle">13: extranjeros · 14: igualdad</text>
+<text x="349.5" y="235" class="detalle">15–29: derechos fundamentales</text>
+<text x="349.5" y="250" class="detalle">30–38: derechos y deberes</text>
+<text x="349.5" y="265" class="detalle">39–52: principios · 53–54: garantías · 55: suspensión</text>
+<rect x="1" y="322" width="678" height="312" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="339" class="grupo">DERECHOS, GARANTÍAS Y SUSPENSIÓN</text>
+<rect x="5" y="346" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="363" class="categoria">2. Derechos fundamentales</text>
+<text x="12" y="380" class="detalle">15: vida · 16: ideología y religión</text>
+<text x="12" y="395" class="detalle">17: libertad · 18: intimidad · 19: circulación</text>
+<text x="12" y="410" class="detalle">20: expresión · 21: reunión · 22: asociación</text>
+<text x="12" y="425" class="detalle">23: participación · 24: tutela · 25: legalidad</text>
+<text x="12" y="440" class="detalle">26: tribunales de honor · 27: educación</text>
+<text x="12" y="455" class="detalle">28: sindicatos/huelga · 29: petición</text>
+<text x="12" y="470" class="detalle">20.1.d: cláusula de conciencia y secreto prof.</text>
+<rect x="342.5" y="346" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="363" class="categoria">3. Garantías y detención</text>
+<text x="349.5" y="380" class="detalle">53.1: 14–38, ley y contenido esencial</text>
+<text x="349.5" y="395" class="detalle">53.2: 14 y 15–29, preferente/sumario</text>
+<text x="349.5" y="410" class="detalle">Amparo: también 30.2 · 81.1: LO (15–29)</text>
+<text x="349.5" y="425" class="detalle">54: Defensor del Pueblo · 17.2: 72 h</text>
+<text x="349.5" y="440" class="detalle">17.4: habeas corpus · resolución: 24 h</text>
+<rect x="5" y="489" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="506" class="categoria">4. Estados excepcionales</text>
+<text x="12" y="523" class="detalle">Alarma: Gobierno, 15 días; no suspensión</text>
+<text x="12" y="538" class="detalle">Prórroga alarma: autoriza Congreso</text>
+<text x="12" y="553" class="detalle">Excepción: autorización previa Congreso</text>
+<text x="12" y="568" class="detalle">Gobierno declara: 30 + 30 días</text>
+<text x="12" y="583" class="detalle">Sitio: Congreso mayoría absoluta</text>
+<text x="12" y="598" class="detalle">Propuesta exclusiva del Gobierno</text>
+<rect x="342.5" y="489" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="506" class="categoria">4. Suspensión (art. 55)</text>
+<text x="349.5" y="523" class="detalle">General: 17, 18.2–3, 19, 20.1.a/d, 20.5,</text>
+<text x="349.5" y="538" class="detalle">21, 28.2 y 37.2; 17.3 solo en sitio</text>
+<text x="349.5" y="553" class="detalle">Individual: 17.2, 18.2 y 18.3, por LO</text>
+<text x="349.5" y="568" class="detalle">Control judicial y parlamentario</text>
+<text x="349.5" y="583" class="detalle">Detención terrorismo: 72 + 48 h</text>
+<text x="349.5" y="598" class="detalle">Abuso: responsabilidad penal</text>
+<rect x="1" y="640" width="678" height="312" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="657" class="grupo">CORONA: FUNCIONES Y RÉGIMEN CONSTITUCIONAL</text>
+<rect x="5" y="664" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="681" class="categoria">5. Funciones y refrendo</text>
+<text x="12" y="698" class="detalle">56: jefe del Estado, inviolable, irresponsable</text>
+<text x="12" y="713" class="detalle">62: leyes, Cortes, Gobierno, mando supremo</text>
+<text x="12" y="728" class="detalle">63: diplomacia, tratados, guerra y paz</text>
+<text x="12" y="743" class="detalle">64: presidente Gobierno/ministro competente</text>
+<text x="12" y="758" class="detalle">Presidente Congreso: propuesta, nombramiento</text>
+<text x="12" y="773" class="detalle">y disolución art. 99.5 · 65.2: sin refrendo</text>
+<rect x="342.5" y="664" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="681" class="categoria">5. Sucesión y regencia</text>
+<text x="349.5" y="698" class="detalle">57: línea → grado → sexo → edad</text>
+<text x="349.5" y="713" class="detalle">Prohibición matrimonio: Rey y Cortes</text>
+<text x="349.5" y="728" class="detalle">Abdicaciones/renuncias/dudas: LO</text>
+<text x="349.5" y="743" class="detalle">59: español y mayor de edad</text>
+<text x="349.5" y="758" class="detalle">Menor: padre/madre o pariente próximo</text>
+<text x="349.5" y="773" class="detalle">Sin legitimado: 1, 3 o 5 por las Cortes</text>
+<rect x="5" y="807" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="824" class="categoria">5. Tutela y juramento</text>
+<text x="12" y="841" class="detalle">60: testamento → padre/madre viudos → Cortes</text>
+<text x="12" y="856" class="detalle">Tutor testamentario: español de nacimiento</text>
+<text x="12" y="871" class="detalle">Tutor y regente: solo ascendientes directos</text>
+<text x="12" y="886" class="detalle">Tutela: incompatible con cargo político</text>
+<text x="12" y="901" class="detalle">61: Rey en proclamación; heredero a los 18</text>
+<text x="12" y="916" class="detalle">Regente al asumir; heredero/regente: fidelidad</text>
+<rect x="342.5" y="807" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="824" class="categoria">5. Actos y plazos</text>
+<text x="349.5" y="841" class="detalle">91: sanción de leyes, 15 días</text>
+<text x="349.5" y="856" class="detalle">99: absoluta → 48 h → simple</text>
+<text x="349.5" y="871" class="detalle">2 meses desde primera votación: disolución</text>
+<text x="349.5" y="886" class="detalle">115: no durante censura; regla de 1 año</text>
+<text x="349.5" y="901" class="detalle">TC: 12, 9 años; CGPJ: 20, 5 años</text>
+</svg>

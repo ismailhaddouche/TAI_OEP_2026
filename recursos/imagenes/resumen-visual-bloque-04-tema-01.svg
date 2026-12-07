@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="672" viewBox="0 0 680 672" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque IV, tema 1</title>
+<desc id="descripcion">Administración, actualización y reparación de sistemas Windows, Linux, iOS y Android.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000;font-size:13.6px}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:14px;font-weight:bold;fill:#174A9C}.detalle{font-size:12.8px}</style>
+<rect width="680" height="672" fill="#FFFFFF"/>
+<rect x="1" y="4" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="21" class="grupo">SOFTWARE DE BASE Y ARRANQUE</text>
+<rect x="5" y="28" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="45" class="categoria">1. Software de base</text>
+<text x="12" y="62" class="detalle">Firmware → cargador → núcleo</text>
+<text x="12" y="79" class="detalle">Controladores: interfaz con hardware</text>
+<text x="12" y="96" class="detalle">Shell, bibliotecas, servicios y utilidades</text>
+<text x="12" y="113" class="detalle">Mínimo privilegio · administración centralizada</text>
+<rect x="342.5" y="28" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="45" class="categoria">2. Windows: arranque y cuentas</text>
+<text x="349.5" y="62" class="detalle">UEFI/GPT · BIOS/MBR (histórico)</text>
+<text x="349.5" y="79" class="detalle">Boot Manager → cargador → núcleo</text>
+<text x="349.5" y="96" class="detalle">Windows PE: instalación · RE: recuperación</text>
+<text x="349.5" y="113" class="detalle">SID · UAC · GPO: local, sitio, dominio, OU</text>
+<text x="349.5" y="130" class="detalle">DACL: acceso · SACL: auditoría</text>
+<text x="349.5" y="147" class="detalle">BitLocker: volumen · EFS: archivo</text>
+<rect x="1" y="170" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="187" class="grupo">ADMINISTRACIÓN DE WINDOWS Y LINUX</text>
+<rect x="5" y="194" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="211" class="categoria">2. Windows: herramientas</text>
+<text x="12" y="228" class="detalle">MMC: compmgmt.msc · diskmgmt.msc</text>
+<text x="12" y="245" class="detalle">eventvwr.msc: eventos · services.msc: servicios</text>
+<text x="12" y="262" class="detalle">PowerShell 5.1: powershell.exe · 7: pwsh</text>
+<text x="12" y="279" class="detalle">Get-Member: propiedades y métodos</text>
+<text x="12" y="296" class="detalle">winget: software · pnputil: controladores</text>
+<text x="12" y="313" class="detalle">WSUS: distribución · Intune: políticas</text>
+<rect x="342.5" y="194" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="211" class="categoria">3. Linux: usuarios y servicios</text>
+<text x="349.5" y="228" class="detalle">/etc/passwd: cuentas · /etc/shadow: contraseñas</text>
+<text x="349.5" y="245" class="detalle">/etc/group: grupos · /etc/sudoers: sudo</text>
+<text x="349.5" y="262" class="detalle">chmod: permisos · chown: propietario</text>
+<text x="349.5" y="279" class="detalle">systemctl start: iniciar · enable: habilitar</text>
+<text x="349.5" y="296" class="detalle">journalctl -b: arranque · -u: unidad</text>
+<text x="349.5" y="313" class="detalle">SIGTERM: terminar · SIGKILL: forzar</text>
+<rect x="1" y="336" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="353" class="grupo">ALMACENAMIENTO Y SISTEMAS MÓVILES</text>
+<rect x="5" y="360" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="377" class="categoria">3. Linux: paquetes y almacenamiento</text>
+<text x="12" y="394" class="detalle">DEB: dpkg/APT · RPM: rpm/DNF</text>
+<text x="12" y="411" class="detalle">apt update: índices · upgrade: paquetes</text>
+<text x="12" y="428" class="detalle">remove: elimina · purge: configuración</text>
+<text x="12" y="445" class="detalle">PV → VG → LV (LVM) · pvmove: mover PE</text>
+<text x="12" y="462" class="detalle">ext4: resize2fs · XFS: xfs_growfs</text>
+<text x="12" y="479" class="detalle">/etc/fstab: montajes · df -i: inodos</text>
+<rect x="342.5" y="360" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="377" class="categoria">4. Sistemas móviles</text>
+<text x="349.5" y="394" class="detalle">iOS: XNU · APFS · Secure Enclave</text>
+<text x="349.5" y="411" class="detalle">MDM · APNs · Automated Device Enrollment</text>
+<text x="349.5" y="428" class="detalle">DFU: recuperación de bajo nivel</text>
+<text x="349.5" y="445" class="detalle">Android: Linux · AOSP · ART (antes Dalvik)</text>
+<text x="349.5" y="462" class="detalle">ADB: cliente, servidor, adbd · adb logcat</text>
+<text x="349.5" y="479" class="detalle">APK: instalable · AAB: publicación</text>
+<rect x="1" y="502" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="519" class="grupo">ACTUALIZACIÓN, DIAGNÓSTICO Y REPARACIÓN</text>
+<rect x="5" y="526" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="543" class="categoria">5. Actualización y automatización</text>
+<text x="12" y="560" class="detalle">Preventivo: evitar · predictivo: anticipar</text>
+<text x="12" y="577" class="detalle">Correctivo: reparar · adaptativo: ajustar</text>
+<text x="12" y="594" class="detalle">LTS: soporte prolongado · rollback: reversión</text>
+<text x="12" y="611" class="detalle">TRIM: bloques no usados · SMART: salud del disco</text>
+<text x="12" y="628" class="detalle">Ansible: inventario + módulos + playbook YAML</text>
+<text x="12" y="645" class="detalle">Salt: master/minion · grains / Pillar</text>
+<rect x="342.5" y="526" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="543" class="categoria">6. Diagnóstico y reparación</text>
+<text x="349.5" y="560" class="detalle">Windows: DISM → SFC · CHKDSK: volumen</text>
+<text x="349.5" y="577" class="detalle">BCDBoot: arranque · WinRE: recuperación</text>
+<text x="349.5" y="594" class="detalle">Linux: fsck/e2fsck · xfs_repair</text>
+<text x="349.5" y="611" class="detalle">systemctl + journalctl · Live / chroot</text>
+<text x="349.5" y="628" class="detalle">Copia ≠ instantánea ≠ sincronización</text>
+<text x="349.5" y="645" class="detalle">RPO: pérdida admisible · RTO: recuperación</text>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "prefix": "tai",
+  "width": 48,
+  "height": 48,
+  "icons": {
+    "disco": {
+      "body": "<g fill=\"none\" stroke=\"#000000\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"3\" width=\"38\" height=\"42\" rx=\"5\"/><circle cx=\"24\" cy=\"21\" r=\"12\"/><circle cx=\"24\" cy=\"21\" r=\"3\"/><path d=\"M24 21l10 12h5M10 39h10\"/><circle cx=\"36\" cy=\"39\" r=\"1.5\" fill=\"#174A9C\"/></g>"
+    },
+    "servidor": {
+      "body": "<g fill=\"none\" stroke=\"#000000\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"4\" width=\"38\" height=\"40\" rx=\"3\"/><path d=\"M5 17h38M5 30h38M12 10h14M12 23h14M12 36h14\"/><path d=\"M35 10h2M35 23h2M35 36h2\" stroke=\"#174A9C\"/></g>"
+    },
+    "procesador": {
+      "body": "<g fill=\"none\" stroke=\"#000000\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"10\" width=\"28\" height=\"28\" rx=\"3\"/><rect x=\"17\" y=\"17\" width=\"14\" height=\"14\" stroke=\"#174A9C\"/><path d=\"M15 3v7M24 3v7M33 3v7M15 38v7M24 38v7M33 38v7M3 15h7M3 24h7M3 33h7M38 15h7M38 24h7M38 33h7\"/></g>"
+    },
+    "router": {
+      "body": "<g fill=\"none\" stroke=\"#000000\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"16\" width=\"40\" height=\"24\" rx=\"4\"/><path d=\"M10 16V5M38 16V5M12 28h24M12 28l5-5M12 28l5 5M36 28l-5-5M36 28l-5 5\" stroke=\"#174A9C\"/></g>"
+    },
+    "pantalla": {
+      "body": "<g fill=\"none\" stroke=\"#000000\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"5\" width=\"40\" height=\"29\" rx=\"3\"/><path d=\"M24 34v9M14 43h20M8 29h32\" stroke=\"#174A9C\"/></g>"
+    },
+    "impresora": {
+      "body": "<g fill=\"none\" stroke=\"#000000\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 17V3h24v14M12 33H5V17h38v16h-7M12 27h24v18H12zM17 33h14M17 38h14\"/><circle cx=\"36\" cy=\"22\" r=\"1.5\" fill=\"#174A9C\"/></g>"
+    }
+  }
+}

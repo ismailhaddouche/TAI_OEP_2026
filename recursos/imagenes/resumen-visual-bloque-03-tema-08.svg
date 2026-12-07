@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="960" viewBox="0 0 680 960" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque III, tema 8</title>
+<desc id="descripcion">Accesibilidad universal, legislación, WCAG, usabilidad, seguridad del puesto y desarrollo seguro.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000;font-size:13.6px}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:14px;font-weight:bold;fill:#174A9C}.detalle{font-size:12.8px}</style>
+<rect width="680" height="960" fill="#FFFFFF"/>
+<rect x="1" y="4" width="678" height="312" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="21" class="grupo">ACCESIBILIDAD, DISEÑO UNIVERSAL Y NORMATIVA</text>
+<rect x="5" y="28" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="45" class="categoria">1. Conceptos y principios</text>
+<text x="12" y="62" class="detalle">Accesibilidad: elimina barreras</text>
+<text x="12" y="77" class="detalle">Diseño universal: previene desde el origen</text>
+<text x="12" y="92" class="detalle">Usabilidad: eficacia, eficiencia, satisfacción</text>
+<text x="12" y="107" class="detalle">7 principios: uso equitativo y flexible</text>
+<text x="12" y="122" class="detalle">Simple e intuitivo · información perceptible</text>
+<text x="12" y="137" class="detalle">Tolerancia al error · bajo esfuerzo físico</text>
+<text x="12" y="152" class="detalle">Tamaño y espacio adecuados</text>
+<rect x="342.5" y="28" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="45" class="categoria">1–2. Ayudas y normas</text>
+<text x="349.5" y="62" class="detalle">NVDA: libre, Windows · VoiceOver: Apple</text>
+<text x="349.5" y="77" class="detalle">TalkBack: Android · Orca: GNU/Linux</text>
+<text x="349.5" y="92" class="detalle">Licornio: puntero sujeto a la cabeza</text>
+<text x="349.5" y="107" class="detalle">ONU: art. 9 · RDL 1/2013: art. 24</text>
+<text x="349.5" y="122" class="detalle">UNE 170001-1: DALCO</text>
+<text x="349.5" y="137" class="detalle">Deambulación, aprehensión, localización,</text>
+<text x="349.5" y="152" class="detalle">comunicación · UNE 170001-2: gestión</text>
+<rect x="5" y="171" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="188" class="categoria">2. Accesibilidad del sector público</text>
+<text x="12" y="205" class="detalle">Directiva 2016/2102 → RD 1112/2018</text>
+<text x="12" y="220" class="detalle">Art. 12: 20 días hábiles (AGE)</text>
+<text x="12" y="235" class="detalle">Art. 13: reclamación, dos meses (AGE)</text>
+<text x="12" y="250" class="detalle">Art. 15: declaración, anual o tras revisión</text>
+<text x="12" y="265" class="detalle">Art. 17: revisiones · URA · OAW</text>
+<text x="12" y="280" class="detalle">Decisión 2018/1523: modelo de declaración</text>
+<text x="12" y="295" class="detalle">Decisión 2018/1524: seguimiento</text>
+<rect x="342.5" y="171" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="188" class="categoria">2. Productos y estándar técnico</text>
+<text x="349.5" y="205" class="detalle">Directiva 2019/882: Acta de Accesibilidad</text>
+<text x="349.5" y="220" class="detalle">Ley 11/2023, título I: transposición</text>
+<text x="349.5" y="235" class="detalle">Aplicación general: 28 de junio de 2025</text>
+<text x="349.5" y="250" class="detalle">RD 193/2023: bienes y servicios al público</text>
+<text x="349.5" y="265" class="detalle">EN 301 549 V3.2.1 (2021-03)</text>
+<text x="349.5" y="280" class="detalle">UNE-EN 301549:2022 · WCAG 2.1 A/AA</text>
+<text x="349.5" y="295" class="detalle">Decisión 2021/1339: armonización</text>
+<rect x="1" y="322" width="678" height="312" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="339" class="grupo">ACCESIBILIDAD WEB Y USABILIDAD</text>
+<rect x="5" y="346" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="363" class="categoria">3. WAI y WCAG</text>
+<text x="12" y="380" class="detalle">WAI (W3C): WCAG, ATAG, UAAG, ARIA</text>
+<text x="12" y="395" class="detalle">WCAG 2.0 (2008): 12 pautas, 61 criterios</text>
+<text x="12" y="410" class="detalle">WCAG 2.1 (2018): 13 pautas, 78 criterios</text>
+<text x="12" y="425" class="detalle">WCAG 2.2 (2023): 13 pautas, 86 criterios</text>
+<text x="12" y="440" class="detalle">POUR: perceptible, operable, comprensible,</text>
+<text x="12" y="455" class="detalle">robusto · AA incluye A + AA</text>
+<text x="12" y="470" class="detalle">ACT: reglas · EARL: resultados (RDF)</text>
+<rect x="342.5" y="346" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="363" class="categoria">3. Criterios WCAG</text>
+<text x="349.5" y="380" class="detalle">1.4.1: uso del color · 1.4.3: contraste</text>
+<text x="349.5" y="395" class="detalle">Normal 4,5:1 · grande 3:1 (AA)</text>
+<text x="349.5" y="410" class="detalle">1.4.10: reflow (AA) · 320 px CSS (ancho)</text>
+<text x="349.5" y="425" class="detalle">2.1.2: sin trampas de teclado (A)</text>
+<text x="349.5" y="440" class="detalle">2.5.7: arrastre · 2.5.8: objetivo 24 × 24</text>
+<text x="349.5" y="455" class="detalle">3.3.8: autenticación accesible (AA)</text>
+<text x="349.5" y="470" class="detalle">4.1.2: nombre, función, valor (A)</text>
+<rect x="5" y="489" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="506" class="categoria">3. ARIA y evaluación</text>
+<text x="12" y="523" class="detalle">aria-labelledby: nombre · describedby: descripción</text>
+<text x="12" y="538" class="detalle">aria-expanded: expansión · aria-live: cambios</text>
+<text x="12" y="553" class="detalle">polite: espera · tabindex=0: orden natural</text>
+<text x="12" y="568" class="detalle">HTML nativo antes que roles ARIA</text>
+<text x="12" y="583" class="detalle">PDF/UA: ISO 14289 · QualWeb, axe, TAW</text>
+<text x="12" y="598" class="detalle">WCAG-EM: alcance, explorar, muestra,</text>
+<text x="12" y="613" class="detalle">evaluar, documentar · pruebas manuales</text>
+<rect x="342.5" y="489" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="506" class="categoria">4. Usabilidad</text>
+<text x="349.5" y="523" class="detalle">ISO 9241-11: eficacia, eficiencia, satisfacción</text>
+<text x="349.5" y="538" class="detalle">ISO 9241-210: diseño centrado en personas</text>
+<text x="349.5" y="553" class="detalle">Nielsen: 10 heurísticas</text>
+<text x="349.5" y="568" class="detalle">Reconocimiento antes que recuerdo</text>
+<text x="349.5" y="583" class="detalle">Visibilidad: informar del estado del sistema</text>
+<text x="349.5" y="598" class="detalle">SUS: 10 ítems, 0–100 · WUEP: proceso</text>
+<text x="349.5" y="613" class="detalle">Recorrido cognitivo: descubrir pasos</text>
+<rect x="1" y="640" width="678" height="312" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="657" class="grupo">SEGURIDAD DEL PUESTO Y DESARROLLO SEGURO</text>
+<rect x="5" y="664" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="681" class="categoria">5. Puesto de usuario final</text>
+<text x="12" y="698" class="detalle">CIA: confidencialidad, integridad, disponibilidad</text>
+<text x="12" y="713" class="detalle">ENS añade autenticidad y trazabilidad</text>
+<text x="12" y="728" class="detalle">MFA: conocimiento, posesión, inherencia</text>
+<text x="12" y="743" class="detalle">RBAC: roles · ABAC: atributos · WebAuthn</text>
+<text x="12" y="758" class="detalle">LUKS: GNU/Linux · DLP: prevenir fugas</text>
+<text x="12" y="773" class="detalle">RPO: pérdida de datos · RTO: recuperación</text>
+<text x="12" y="788" class="detalle">3-2-1: tres copias, dos soportes, una externa</text>
+<rect x="342.5" y="664" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="681" class="categoria">5. Gestión del endpoint y ENS</text>
+<text x="349.5" y="698" class="detalle">EDR: detección y respuesta · UEM: gestión</text>
+<text x="349.5" y="713" class="detalle">SIEM: correlación de eventos · BYOD</text>
+<text x="349.5" y="728" class="detalle">mp.eq.1: puesto despejado</text>
+<text x="349.5" y="743" class="detalle">mp.eq.2: bloqueo por inactividad</text>
+<text x="349.5" y="758" class="detalle">mp.info.9: copias de seguridad</text>
+<text x="349.5" y="773" class="detalle">mp.sw.1: desarrollo (media/alta, R1–R4)</text>
+<text x="349.5" y="788" class="detalle">mp.sw.2: aceptación (media/alta, +R1)</text>
+<rect x="5" y="807" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="824" class="categoria">6. Diseño seguro y OWASP</text>
+<text x="12" y="841" class="detalle">RGPD: art. 25 diseño y defecto · art. 32</text>
+<text x="12" y="856" class="detalle">SSDLC · DevSecOps · shift left</text>
+<text x="12" y="871" class="detalle">SSDF 1.1: SP 800-218 · PO, PS, PW, RV</text>
+<text x="12" y="886" class="detalle">STRIDE: suplantación, manipulación, repudio,</text>
+<text x="12" y="901" class="detalle">revelación, denegación, elevación</text>
+<text x="12" y="916" class="detalle">OWASP 2025 A03: cadena de suministro</text>
+<text x="12" y="931" class="detalle">A10: condiciones excepcionales · ASVS</text>
+<rect x="342.5" y="807" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="824" class="categoria">6. Vulnerabilidades y pruebas</text>
+<text x="349.5" y="841" class="detalle">XSS: scripts · CSRF: petición no deseada</text>
+<text x="349.5" y="856" class="detalle">SSRF: petición desde servidor · IDOR: objetos</text>
+<text x="349.5" y="871" class="detalle">HttpOnly: no acceso JS · SameSite: CSRF</text>
+<text x="349.5" y="886" class="detalle">SAST: estático · DAST: dinámico · IAST</text>
+<text x="349.5" y="901" class="detalle">SCA: dependencias · SBOM: inventario</text>
+<text x="349.5" y="916" class="detalle">CVE: vulnerabilidad · CWE: debilidad</text>
+<text x="349.5" y="931" class="detalle">CVSS (FIRST): severidad · NVD (NIST)</text>
+</svg>

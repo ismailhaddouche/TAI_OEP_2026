@@ -1,0 +1,110 @@
+{
+  "id": "II.1",
+  "title": "Informática básica y arquitectura",
+  "pages": [
+    {
+      "subtitle": "Representación y comunicación",
+      "cards": [
+        {
+          "title": "Unidades y bases",
+          "lines": [
+            "1 B = 8 bits. 1 kB = 1 000 B; 1 KiB = 1 024 B.",
+            "Cada posición pesa la base elevada a su exponente. Agrupa 3 bits para octal, 4 para hexadecimal.",
+            "Ejemplo: 101101₂ = 45₁₀ = 2D₁₆."
+          ]
+        },
+        {
+          "title": "Enteros con signo",
+          "lines": [
+            "Complemento a dos de n bits: −2^(n−1) a 2^(n−1) − 1. Para negar, invierte y suma 1; el mínimo no tiene opuesto representable.",
+            "La ampliación replica el signo. Acarreo de salida no equivale a desbordamiento con signo."
+          ]
+        },
+        {
+          "title": "Reales y orden de bytes",
+          "lines": [
+            "IEEE 754: binary32 → 1/8/23 bits; binary64 → 1/11/52 (signo, exponente y fracción).",
+            "Little-endian guarda el byte menos significativo en la dirección más baja.",
+            "BCD codifica cada dígito decimal, no el número entero completo."
+          ]
+        },
+        {
+          "title": "Texto, imagen y audio",
+          "lines": [
+            "Unicode asigna puntos de código; UTF-8 codifica cada valor escalar en 1 a 4 bytes.",
+            "Imagen sin relleno: ancho × alto × bits por píxel ÷ 8.",
+            "PCM: muestras/s × bits/muestra × canales da bit/s."
+          ]
+        },
+        {
+          "title": "Transmisión y errores",
+          "lines": [
+            "Simplex: un sentido; semidúplex: ambos por turnos; dúplex completo: ambos a la vez.",
+            "Baudio = símbolos/s, no necesariamente bit/s.",
+            "Paridad y CRC detectan; Hamming puede corregir un error simple."
+          ]
+        },
+        {
+          "title": "Datos y lógica",
+          "lines": [
+            "Datos interpretados en contexto → información. Un SI integra personas, procesos, datos y tecnología.",
+            "Ciclo: capturar, procesar, almacenar y distribuir.",
+            "XOR da 1 si las dos entradas difieren; AND exige ambas a 1."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Procesador, memoria y componentes",
+      "cards": [
+        {
+          "title": "CPU y ciclo de instrucción",
+          "lines": [
+            "Von Neumann comparte memoria para datos e instrucciones; Harvard las separa.",
+            "CPU: control, ejecución y registros. PC localiza la siguiente instrucción; IR contiene la actual.",
+            "Ciclo: buscar, decodificar y ejecutar."
+          ]
+        },
+        {
+          "title": "Rendimiento",
+          "lines": [
+            "Tiempo CPU = instrucciones × CPI medio ÷ frecuencia.",
+            "Segmentación solapa etapas; superescalar emite varias instrucciones por ciclo.",
+            "SIMD aplica una instrucción a varios datos; MIMD ejecuta flujos distintos."
+          ]
+        },
+        {
+          "title": "Memoria y direcciones",
+          "lines": [
+            "Registros → caché SRAM → RAM DRAM → almacenamiento. En general aumentan capacidad y latencia.",
+            "Con n bits de dirección y direccionamiento por byte caben 2ⁿ bytes.",
+            "MMU traduce direcciones; TLB guarda traducciones recientes."
+          ]
+        },
+        {
+          "title": "Caché",
+          "lines": [
+            "Aprovecha localidad temporal y espacial. Conjuntos = capacidad de datos ÷ (tamaño de línea × vías).",
+            "Write-through actualiza inmediatamente el nivel inferior; write-back difiere la escritura."
+          ]
+        },
+        {
+          "title": "Entrada/salida y placa",
+          "lines": [
+            "Sondeo: la CPU consulta. Interrupción: el dispositivo avisa. DMA mueve bloques sin intervención de CPU por dato.",
+            "PCIe usa carriles; SATA es un enlace y NVMe suele usar PCIe.",
+            "No confundir MHz con MT/s: DDR transfiere dos veces por ciclo."
+          ]
+        },
+        {
+          "title": "Arranque y compatibilidad",
+          "lines": [
+            "BIOS y UEFI son firmware. UEFI puede cargar un ejecutable de arranque desde la partición EFI.",
+            "Secure Boot verifica firmas de la cadena de arranque; no cifra el disco.",
+            "Al ampliar, comprobar zócalo, RAM, conectores, potencia y refrigeración."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "III.3",
+  "title": "SQL, rutinas y disparadores",
+  "pages": [
+    {
+      "subtitle": "Consultar sin confundir filas, grupos ni nulos",
+      "cards": [
+        {
+          "title": "Orden lógico de SELECT",
+          "lines": [
+            "FROM/JOIN → WHERE → GROUP BY → HAVING → SELECT → ORDER BY.",
+            "WHERE filtra filas; HAVING filtra grupos.",
+            "Sin ORDER BY no hay orden de salida garantizado."
+          ]
+        },
+        {
+          "title": "JOIN",
+          "lines": [
+            "INNER conserva coincidencias; LEFT conserva todas las filas izquierdas y rellena con NULL las columnas derechas sin pareja.",
+            "En un LEFT JOIN, mover un filtro de ON a WHERE puede eliminar las filas sin pareja.",
+            "CROSS produce todas las parejas. FULL OUTER conserva coincidencias y también las filas no emparejadas de ambos lados."
+          ]
+        },
+        {
+          "title": "NULL y agregación",
+          "lines": [
+            "NULL no se prueba con = NULL: usa IS NULL. WHERE solo acepta TRUE, no UNKNOWN.",
+            "COUNT(*) cuenta filas; COUNT(columna) solo cuenta valores no nulos.",
+            "En un LEFT JOIN, cuenta una columna derecha no nula en origen para obtener cero sin coincidencias."
+          ]
+        },
+        {
+          "title": "Subconsultas y conjuntos",
+          "lines": [
+            "EXISTS comprueba si hay alguna fila. NOT IN con NULL puede producir UNKNOWN y dejar fuera filas que esperabas.",
+            "UNION elimina duplicados; UNION ALL los conserva. INTERSECT conserva coincidencias; EXCEPT/MINUS obtiene diferencia según dialecto."
+          ]
+        },
+        {
+          "title": "Ventanas",
+          "lines": [
+            "GROUP BY reduce a filas por grupo; OVER calcula sobre una ventana sin eliminar filas del resultado base.",
+            "ROW_NUMBER numera; RANK comparte puesto con saltos; DENSE_RANK comparte puesto sin saltos.",
+            "Si necesitas desempatar ROW_NUMBER, haz determinista su ORDER BY."
+          ]
+        },
+        {
+          "title": "DDL y restricciones",
+          "lines": [
+            "CREATE/ALTER/DROP definen objetos. INSERT/UPDATE/DELETE modifican filas.",
+            "PK identifica; FK mantiene referencias; UNIQUE controla duplicados; NOT NULL impide nulos.",
+            "El comportamiento de TRUNCATE y del DDL transaccional depende del SGBD."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Transacciones, código almacenado y automatización",
+      "cards": [
+        {
+          "title": "Transacciones",
+          "lines": [
+            "ACID: atomicidad, consistencia, aislamiento, durabilidad.",
+            "COMMIT confirma; ROLLBACK revierte. SAVEPOINT marca un punto; ROLLBACK TO SAVEPOINT vuelve a él.",
+            "El aislamiento limita anomalías entre sesiones; comprueba el motor y el nivel."
+          ]
+        },
+        {
+          "title": "Vistas, índices y permisos",
+          "lines": [
+            "Vista ordinaria: consulta guardada; materializada: resultado almacenado que requiere refresco.",
+            "Un índice acelera ciertos accesos a cambio de espacio y mantenimiento.",
+            "Aplica privilegio mínimo y enlaza parámetros en vez de concatenar datos."
+          ]
+        },
+        {
+          "title": "Procedimientos y funciones",
+          "lines": [
+            "Procedimiento: ejecuta una operación; puede comunicar resultados con parámetros OUT.",
+            "Función: devuelve un valor; el uso desde SQL depende del motor y sus restricciones.",
+            "En PL/SQL: bloque con declaraciones opcionales, BEGIN…END y sección EXCEPTION opcional."
+          ]
+        },
+        {
+          "title": "Cursores y excepciones",
+          "lines": [
+            "Un cursor recorre resultados de una consulta. En PL/SQL, un bucle FOR de cursor gestiona apertura, lectura y cierre.",
+            "SELECT INTO de PL/SQL espera una única fila: ninguna y varias se tratan como excepciones distintas."
+          ]
+        },
+        {
+          "title": "Disparadores",
+          "lines": [
+            "Un trigger se activa por un evento, no por una llamada manual. BEFORE y AFTER marcan el momento; INSTEAD OF sustituye la operación cuando se admite.",
+            "Distingue trigger por sentencia de trigger por fila. En Oracle, :OLD y :NEW se usan en disparadores por fila cuando procede."
+          ]
+        },
+        {
+          "title": "Eventos programados",
+          "lines": [
+            "Una tarea programada se lanza por tiempo o calendario; un trigger se activa por un evento del SGBD.",
+            "Oracle: DBMS_SCHEDULER. MySQL: Event Scheduler.",
+            "Diseña tareas repetibles y registra su resultado."
+          ]
+        }
+      ]
+    }
+  ]
+}

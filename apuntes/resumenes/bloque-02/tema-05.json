@@ -1,0 +1,112 @@
+{
+  "id": "II.5",
+  "title": "Sistemas gestores de bases de datos",
+  "pages": [
+    {
+      "subtitle": "Relacional, arquitectura e integridad",
+      "cards": [
+        {
+          "title": "Tres niveles",
+          "lines": [
+            "Externo: vistas; conceptual: esquema lógico global; interno: almacenamiento físico.",
+            "Independencia física: cambiar índices sin cambiar esquema lógico. La lógica protege vistas frente a cambios conceptuales compatibles.",
+            "El SGBD gestiona seguridad, integridad, concurrencia y recuperación."
+          ]
+        },
+        {
+          "title": "Consulta y persistencia",
+          "lines": [
+            "Analizador valida; optimizador elige un plan; ejecutor aplica operadores.",
+            "Almacenamiento y búfer gestionan páginas; catálogo conserva metadatos.",
+            "Índice B+ favorece rangos; hash, igualdad. El índice tiene coste en escrituras."
+          ]
+        },
+        {
+          "title": "Relación y restricciones",
+          "lines": [
+            "Fila/tupla; columna/atributo; grado = atributos; cardinalidad = tuplas.",
+            "Candidata: superclave mínima; primaria: candidata elegida; foránea: referencia con integridad.",
+            "Vista ordinaria: consulta guardada. Materializada: conserva resultado según su refresco."
+          ]
+        },
+        {
+          "title": "Transacciones y registro",
+          "lines": [
+            "ACID: atomicidad, consistencia, aislamiento, durabilidad. La transferencia no puede quedar aplicada a medias.",
+            "WAL: el registro se asegura antes de persistir las páginas afectadas.",
+            "Redo reaplica; undo deshace cuando lo exige el mecanismo de recuperación."
+          ]
+        },
+        {
+          "title": "Anomalías y aislamiento",
+          "lines": [
+            "Sucia: leer sin confirmar; no repetible: releer fila modificada; fantasma: cambia el conjunto que satisface la condición.",
+            "Serializable equivale a algún orden serial de las transacciones confirmadas; puede exigir reintentos.",
+            "PostgreSQL: Read Uncommitted equivale a Read Committed; Repeatable Read evita fantasmas, no todas las anomalías."
+          ]
+        },
+        {
+          "title": "Concurrencia",
+          "lines": [
+            "Bloqueos regulan acceso; MVCC mantiene versiones para que las lecturas tengan una instantánea.",
+            "Interbloqueo: transacciones se esperan circularmente.",
+            "Optimista valida al escribir o confirmar; pesimista reserva acceso con bloqueos."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Objetos, NoSQL y distribución",
+      "cards": [
+        {
+          "title": "Objetos y mapeo",
+          "lines": [
+            "SGBD de objetos: identidad, clases, persistencia, relaciones y navegación.",
+            "Objeto-relacional: conserva base relacional y amplía tipos/capacidades.",
+            "ORM traduce entre objetos y tablas; no convierte el motor en orientado a objetos."
+          ]
+        },
+        {
+          "title": "Clave-valor y documentos",
+          "lines": [
+            "Redis: clave → valor o estructura; TTL indica el tiempo restante; SET admite EX para fijar caducidad.",
+            "MongoDB: documentos BSON; admite campos anidados y consultas sobre ellos.",
+            "Documento flexible no significa ausencia de validación."
+          ]
+        },
+        {
+          "title": "Columnas anchas y grafos",
+          "lines": [
+            "Cassandra usa la clave de partición para agrupar filas y las columnas de clustering para ordenarlas dentro de la partición.",
+            "Columnas anchas no son almacenamiento columnar analítico.",
+            "Neo4j: nodos, relaciones y propiedades."
+          ]
+        },
+        {
+          "title": "Partición y replicación",
+          "lines": [
+            "Partición reparte subconjuntos; replicación mantiene varias copias. Se pueden combinar.",
+            "Líder-seguidores centraliza escrituras en el líder; varios líderes exigen resolver conflictos.",
+            "Replicar no sustituye una copia recuperable."
+          ]
+        },
+        {
+          "title": "CAP y cuórum",
+          "lines": [
+            "Ante partición de red, no se puede garantizar simultáneamente consistencia fuerte y disponibilidad según CAP.",
+            "Consistencia eventual: sin nuevas escrituras, las réplicas convergen con el tiempo.",
+            "R + W > N garantiza solapamiento con N réplicas fijas; no garantiza por sí solo linealizabilidad."
+          ]
+        },
+        {
+          "title": "Elegir según el problema",
+          "lines": [
+            "Relacional: restricciones, transacciones y consultas cruzadas. Documental: datos agregados con estructura variable.",
+            "Grafo: relaciones y recorridos. Clave-valor: accesos directos.",
+            "2PC coordina confirmación distribuida; no es una política de backup."
+          ]
+        }
+      ]
+    }
+  ]
+}

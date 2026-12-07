@@ -1,0 +1,112 @@
+{
+  "id": "IV.7",
+  "title": "OSI y protocolos TCP/IP",
+  "pages": [
+    {
+      "subtitle": "Capas, subredes y encaminamiento",
+      "cards": [
+        {
+          "title": "Encapsulación",
+          "lines": [
+            "OSI: física → enlace → red → transporte → sesión → presentación → aplicación.",
+            "TCP/IP: acceso a red, Internet, transporte y aplicación.",
+            "Los datos de aplicación se encapsulan en segmentos o datagramas, paquetes y tramas según capa."
+          ]
+        },
+        {
+          "title": "IPv4 y prefijos",
+          "lines": [
+            "/p: quedan 32−p bits de host; 2^(32−p) direcciones totales.",
+            "En subred convencional se excluyen red y difusión; /31 punto a punto y /32 son casos especiales.",
+            "/26: 64 direcciones, 62 hosts convencionales; incremento de 64."
+          ]
+        },
+        {
+          "title": "Rutas y NAT",
+          "lines": [
+            "La ruta más específica se elige por prefijo coincidente más largo.",
+            "OSPF: estado de enlace interno; BGP: políticas entre sistemas autónomos.",
+            "NAT traduce direcciones; PAT distingue conexiones también por puertos."
+          ]
+        },
+        {
+          "title": "ARP e ICMP",
+          "lines": [
+            "ARP resuelve una IPv4 local a MAC; la consulta no llega a redes remotas.",
+            "Ping utiliza eco ICMP; traceroute suele medir saltos mediante expiración de TTL/Hop Limit.",
+            "ICMP informa de errores y diagnóstico: no sustituye al protocolo de transporte."
+          ]
+        },
+        {
+          "title": "MTU y fragmentación",
+          "lines": [
+            "IPv4: con DF desactivado, pueden fragmentar origen y routers; el destino reensambla.",
+            "IPv6: solo el origen fragmenta; los routers avisan con Packet Too Big.",
+            "PMTUD clásico usa ICMP; el método por sondeos de paquetización puede funcionar sin esos mensajes."
+          ]
+        },
+        {
+          "title": "Direcciones IPv6",
+          "lines": [
+            "128 bits, grupos hexadecimales; :: abrevia una única secuencia de grupos cero.",
+            "::1 bucle local; fe80::/10 enlace local; ff00::/8 multicast. No hay broadcast.",
+            "NDP usa ICMPv6 y cubre la resolución de vecinos; DAD detecta duplicados."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Transporte, puertos y diagnóstico",
+      "cards": [
+        {
+          "title": "TCP y UDP",
+          "lines": [
+            "TCP: flujo fiable y ordenado de bytes, sin conservar límites de mensajes.",
+            "UDP: datagramas sin garantías propias; cabecera de 8 octetos.",
+            "QUIC usa UDP, integra TLS y ofrece flujos multiplexados."
+          ]
+        },
+        {
+          "title": "Ciclo TCP",
+          "lines": [
+            "Inicio: SYN → SYN/ACK → ACK. FIN cierra un sentido; RST rechaza o aborta la conexión, no la restablece.",
+            "Número de ACK: siguiente número de secuencia esperado cuando ACK es válido.",
+            "Ventana anunciada controla flujo; congestión limita según condiciones de red."
+          ]
+        },
+        {
+          "title": "Detalles de cabecera",
+          "lines": [
+            "TCP Data Offset: longitud de cabecera en palabras de 32 bits.",
+            "UDP Length ordinario: longitud de cabecera más datos; en jumbogramas UDP que superan 65 535 octetos, vale cero.",
+            "SACK informa de bloques recibidos no cubiertos por el ACK acumulativo."
+          ]
+        },
+        {
+          "title": "Puertos frecuentes",
+          "lines": [
+            "DNS 53 UDP/TCP; DHCPv4 67/68 UDP; SSH 22 TCP; HTTP 80; HTTPS 443.",
+            "HTTPS sobre HTTP/3 usa QUIC y UDP; no todo HTTPS usa TCP.",
+            "SMTP 25 TCP; NTP 123 UDP; SNMP 161/162 UDP."
+          ]
+        },
+        {
+          "title": "IPv6 y multicast",
+          "lines": [
+            "RA anuncia prefijos y routers; SLAAC permite autoconfiguración.",
+            "DHCPv6 no sustituye al RA para determinar el router por defecto.",
+            "IGMP gestiona membresía multicast IPv4; MLD es el equivalente funcional en IPv6."
+          ]
+        },
+        {
+          "title": "Secuencia de diagnóstico",
+          "lines": [
+            "Primero enlace y dirección; después ruta, resolución y puerto o aplicación.",
+            "Una IP alcanzable con DNS fallando apunta a resolución, no necesariamente a conectividad.",
+            "Compara rutas locales y estadísticas de interfaces antes de cambiar configuraciones."
+          ]
+        }
+      ]
+    }
+  ]
+}

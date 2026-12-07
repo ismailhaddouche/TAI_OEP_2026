@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="672" viewBox="0 0 680 672" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque IV, tema 6</title>
+<desc id="descripcion">Comunicaciones, medios, transmisión, conmutación, redes móviles e inalámbricas.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000;font-size:13.6px}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:14px;font-weight:bold;fill:#174A9C}.detalle{font-size:12.8px}</style>
+<rect width="680" height="672" fill="#FFFFFF"/>
+<rect x="1" y="4" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="21" class="grupo">SEÑALES Y MEDIOS DE TRANSMISIÓN</text>
+<rect x="5" y="28" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="45" class="categoria">1. Señales y canal</text>
+<text x="12" y="62" class="detalle">bit/s: bits · baudios: símbolos</text>
+<text x="12" y="79" class="detalle">Atenuación: potencia · distorsión: forma</text>
+<text x="12" y="96" class="detalle">SNR: señal/ruido · BER: bits erróneos</text>
+<text x="12" y="113" class="detalle">Nyquist: canal ideal · Shannon: con ruido</text>
+<text x="12" y="130" class="detalle">Retardo: transmisión, propagación, cola</text>
+<rect x="342.5" y="28" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="45" class="categoria">2. Medios guiados</text>
+<text x="349.5" y="62" class="detalle">Cat 5e: 100 · 6: 250 · 6A: 500 MHz</text>
+<text x="349.5" y="79" class="detalle">Cat 8: 2000 MHz · canal: 30 m</text>
+<text x="349.5" y="96" class="detalle">U/UTP: sin pantalla · S/FTP: malla y lámina</text>
+<text x="349.5" y="113" class="detalle">Coaxial: 50 Ω radio · 75 Ω televisión</text>
+<text x="349.5" y="130" class="detalle">Fibra: OS1/OS2 mono · OM1–OM5 multi</text>
+<rect x="1" y="170" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="187" class="grupo">TÉCNICAS DE TRANSMISIÓN Y EQUIPOS</text>
+<rect x="5" y="194" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="211" class="categoria">3. Transmisión y modulación</text>
+<text x="12" y="228" class="detalle">Simplex: uno · half duplex: alterno</text>
+<text x="12" y="245" class="detalle">Full duplex: simultáneo</text>
+<text x="12" y="262" class="detalle">ASK: amplitud · FSK: frecuencia · PSK: fase</text>
+<text x="12" y="279" class="detalle">QAM: amplitud y fase · PCM: digitalización</text>
+<text x="12" y="296" class="detalle">Manchester: transición central · AMI: alterna</text>
+<rect x="342.5" y="194" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="211" class="categoria">3–4. Multiplexación y equipos</text>
+<text x="349.5" y="228" class="detalle">FDM: frecuencia · TDM: tiempo</text>
+<text x="349.5" y="245" class="detalle">WDM: longitud de onda · CDMA: códigos</text>
+<text x="349.5" y="262" class="detalle">CRC: detección · FEC: corrección · ARQ: reenvío</text>
+<text x="349.5" y="279" class="detalle">Hub/repetidor: capa 1 · bridge/switch: capa 2</text>
+<text x="349.5" y="296" class="detalle">Router: capa 3 · AP: acceso inalámbrico</text>
+<rect x="1" y="336" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="353" class="grupo">CONMUTACIÓN, ACCESO Y TRANSPORTE</text>
+<rect x="5" y="360" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="377" class="categoria">5. Redes y conmutación</text>
+<text x="12" y="394" class="detalle">Circuito: recursos · mensaje: unidad completa</text>
+<text x="12" y="411" class="detalle">Paquete: datagrama o circuito virtual</text>
+<text x="12" y="428" class="detalle">ATM: 53 octetos (5 + 48) · VPI/VCI</text>
+<text x="12" y="445" class="detalle">X.25: LAPB · Frame Relay: DLCI</text>
+<text x="12" y="462" class="detalle">MPLS: etiqueta 20 bits · LDP: puerto 646</text>
+<rect x="342.5" y="360" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="377" class="categoria">5. Acceso y transporte</text>
+<text x="349.5" y="394" class="detalle">RDSI básico: 2B+D · primario: 30B+D</text>
+<text x="349.5" y="411" class="detalle">LAPD: canal D · DOCSIS: HFC</text>
+<text x="349.5" y="428" class="detalle">FTTH: fibra hasta hogar · PON: red pasiva</text>
+<text x="349.5" y="445" class="detalle">OLT: cabecera · ONT: abonado</text>
+<text x="349.5" y="462" class="detalle">XGS-PON: 10 Gbit/s simétricos</text>
+<rect x="1" y="502" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="519" class="grupo">REDES MÓVILES E INALÁMBRICAS</text>
+<rect x="5" y="526" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="543" class="categoria">6. Redes móviles</text>
+<text x="12" y="560" class="detalle">GSM: FDMA/TDMA · UMTS: W-CDMA</text>
+<text x="12" y="577" class="detalle">LTE: OFDMA ↓ / SC-FDMA ↑</text>
+<text x="12" y="594" class="detalle">5G NSA: LTE/EPC · SA: NR + 5GC</text>
+<text x="12" y="611" class="detalle">AMF: movilidad · SMF: sesión · UPF: usuario</text>
+<text x="12" y="628" class="detalle">eMBB / URLLC / mMTC · Release 18</text>
+<rect x="342.5" y="526" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="543" class="categoria">7. Inalámbricas e IoT</text>
+<text x="349.5" y="560" class="detalle">Wi-Fi 6/6E: 802.11ax · 7: 802.11be</text>
+<text x="349.5" y="577" class="detalle">Wi-Fi 7: MLO · 320 MHz según región</text>
+<text x="349.5" y="594" class="detalle">Bluetooth LE: 40 canales · NFC: 13,56 MHz</text>
+<text x="349.5" y="611" class="detalle">Thread: IPv6 · Matter: aplicaciones IoT</text>
+<text x="349.5" y="628" class="detalle">LoRaWAN: LPWAN · NTN: acceso no terrestre</text>
+</svg>

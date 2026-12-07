@@ -1,0 +1,1353 @@
+# Tema 5. Arquitectura Java EE/Jakarta EE y plataforma.NET: componentes, persistencia y seguridad. Características, elementos, lenguajes y funciones en ambos entornos. Desarrollo de interfaces.
+
+**Bloque III. Desarrollo de sistemas**
+
+## 1. Java: lenguaje y plataforma
+
+### 1.1. Ediciones y entorno de ejecución
+
+Java es un lenguaje de tipado estático y una plataforma de ejecución. La compilación genera bytecode, independiente de la arquitectura física, que se ejecuta mediante una máquina virtual compatible.
+
+| Elemento | Función |
+| --- | --- |
+| Java SE (Standard Edition) | Lenguaje, bibliotecas y entorno de ejecución de propósito general. |
+| Java EE (Enterprise Edition) | Denominación histórica de las especificaciones empresariales. |
+| Jakarta EE | Continuación de Java EE bajo Eclipse Foundation. |
+| Java ME (Micro Edition) | Dispositivos con recursos limitados. |
+| JavaFX | Tecnología gráfica distribuida separadamente del JDK moderno. |
+
+| Sigla | Significado y función |
+| --- | --- |
+| JDK | Java Development Kit: compilador, herramientas, bibliotecas y entorno de ejecución. |
+| JRE | Java Runtime Environment: JVM y bibliotecas de ejecución. No siempre se distribuye por separado. |
+| JVM | Java Virtual Machine: carga, verifica y ejecuta bytecode. |
+| JIT | Just-In-Time: compilación de bytecode a código nativo durante la ejecución. |
+| GC | Garbage Collector: recupera memoria de objetos que ya no son alcanzables. |
+
+![Relación entre JDK, entorno de ejecución y JVM.](../../recursos/imagenes/jdk-jre-jvm-contenedores.svg)
+
+Los archivos `.java` se compilan a `.class` mediante `javac`. La orden `java` inicia el entorno de ejecución. La portabilidad depende de la versión de la JVM y de las bibliotecas utilizadas; no implica que cualquier aplicación sea compatible con cualquier versión de Java.
+
+### 1.2. Herramientas, módulos y versiones
+
+| Herramienta | Función |
+| --- | --- |
+| `javac` / `java` | Compilar / ejecutar. |
+| `jar` / `jarsigner` | Empaquetar / firmar y verificar archivos JAR. |
+| `javap` | Mostrar información y desensamblar bytecode de archivos `.class`. |
+| `javadoc` | Generar documentación de las API. |
+| `jdb` | Depurar aplicaciones. |
+| `jshell` | Entorno interactivo REPL (Read-Eval-Print Loop), desde Java 9. |
+| `jlink` | Construir imágenes de ejecución modulares. |
+| `jdeps` / `jdeprscan` | Analizar dependencias / detectar API obsoletas. |
+| `keytool` | Administrar claves y certificados. |
+| `jconsole` / `jcmd` | Monitorizar y diagnosticar la JVM. |
+| `rmiregistry` | Registro para localizar objetos remotos RMI. |
+
+El classpath localiza clases y bibliotecas; el module path localiza módulos. Java 9 incorporó el Java Platform Module System (JPMS), con descriptores `module-info.java`. Un cargador de clases (class loader) incorpora clases a la JVM.
+
+| Versión | Hitos |
+| --- | --- |
+| Java 8 | Lambdas, Stream API y `java.time`. |
+| Java 9 | JPMS, JShell y jlink. |
+| Java 11 | Cliente HTTP estándar; retirada de módulos Java EE y CORBA del JDK 11, incluidas las herramientas `wsimport` y `xjc`. |
+| Java 17 | Versión LTS (Long-Term Support); clases selladas. |
+| Java 21 | LTS; hilos virtuales definitivos (JEP 444). |
+| Java 25 | LTS; mantiene la evolución de la plataforma SE. |
+
+LTS designa versiones con soporte prolongado según la política del distribuidor, no un requisito general de Jakarta EE.
+
+### 1.3. Particularidades del lenguaje
+
+| Concepto | Java |
+| --- | --- |
+| Tipos primitivos | `byte` (8 bits), `short` (16), `int` (32), `long` (64), `float` (32), `double` (64), `char` (unidad UTF-16 de 16 bits) y `boolean`. |
+| Referencias | Clases, interfaces y arrays; `null` indica ausencia de referencia. |
+| Envoltorios | `Byte`, `Short`, `Integer`, `Long`, `Float`, `Double`, `Character` y `Boolean`; boxing y unboxing. |
+| Parámetros | Siempre por valor, incluida la copia de una referencia a un objeto. |
+| Cadenas | `String` es inmutable; `StringBuilder` permite construir texto modificable. |
+| Comparación | `==` compara valores primitivos o identidad de referencias; `equals()` expresa igualdad lógica según implementación. |
+| Herencia | Una superclase directa (`extends`); varias interfaces (`implements`). |
+| Visibilidad | `public`, `protected`, `private` y acceso de paquete si no se indica modificador. |
+| Modificadores | `static` (miembro de clase), `final` (restricción de reasignación, sobrescritura o herencia según elemento), `abstract`, `native`, `transient` y `volatile`. |
+| Excepciones | Las comprobadas deben capturarse o declararse; `RuntimeException` y `Error` no están sujetas a esa obligación. |
+
+En Java 17, el punto de entrada tradicional es `public static void main(String[] args)`. Los argumentos no incluyen el nombre del programa. La declaración `package` identifica el paquete y `import` permite utilizar nombres simples de otros paquetes. `java.lang` se importa implícitamente.
+
+La sentencia `try-with-resources` cierra recursos que implementan `AutoCloseable`. `finally` permite ejecutar tareas de limpieza en condiciones normales de ejecución; la recolección de basura no sustituye el cierre de conexiones o archivos.
+
+### 1.4. Colecciones, genéricos y Stream
+
+Java Collections Framework define interfaces y clases para organizar objetos. Los genéricos permiten especificar el tipo de elemento y comprobarlo en compilación; los tipos primitivos se representan mediante sus envoltorios.
+
+| Contrato | Características |
+| --- | --- |
+| `Iterable` | Permite recorrer elementos mediante `iterator()`. |
+| `Collection` | Base de `List`, `Set` y `Queue`; operaciones `add()`, `remove()`, `size()` y `contains()`. |
+| `List` | Secuencia ordenada con repetidos; `ArrayList`, `LinkedList`; acceso `get()`. |
+| `Set` | Sin duplicados; `HashSet` sin orden garantizado, `TreeSet` ordenado. |
+| `Queue` / `Deque` | Cola / cola de doble extremo; `offer()`, `poll()`, `peek()`. |
+| `Map` | Claves y valores; no extiende `Collection`. `HashMap`, `TreeMap` y `LinkedHashMap`. |
+
+`Map` proporciona `put()`, `get()`, `containsKey()`, `keySet()`, `values()` y `entrySet()`. `LinkedList` también implementa `Deque`; `ArrayDeque` permite implementar pilas y colas.
+
+Las expresiones lambda implementan interfaces funcionales, como `Predicate<T>`, `Function<T,R>`, `Consumer<T>` y `Supplier<T>`. Stream API procesa secuencias mediante operaciones intermedias, normalmente perezosas, y terminales.
+
+| Operación | Función |
+| --- | --- |
+| `filter()` | Seleccionar elementos que cumplen un predicado. |
+| `map()` | Transformar elementos. |
+| `sorted()` / `distinct()` | Ordenar / eliminar repetidos. |
+| `reduce()` / `collect()` | Combinar resultados / agruparlos. |
+| `count()` / `forEach()` | Contar / realizar una acción por elemento. |
+
+### 1.5. Bibliotecas estándar y herramientas externas
+
+| Paquete | Función y ejemplos |
+| --- | --- |
+| `java.lang` | `Object`, `String`, `Math`, `System`, `Thread`. |
+| `java.util` | Colecciones, `Scanner`, `Optional`. |
+| `java.io` / `java.nio.file` | Flujos, archivos, `Path` y `Files`. |
+| `java.net` | `Socket`, `ServerSocket`, `URL`, `URI`. |
+| `java.net.http` | Cliente `java.net.http.HttpClient`, `HttpRequest` y `HttpResponse` desde Java 11. |
+| `java.sql` / `javax.sql` | JDBC, `Connection` y `DataSource`. |
+| `javax.naming` | JNDI, `InitialContext`. |
+| `java.time` | `LocalDate`, `LocalTime`, `LocalDateTime`, `Instant`, `ZonedDateTime`. |
+| `java.util.concurrent` | Tareas, ejecutores, sincronización. |
+| `java.util.regex` / `java.util.logging` | Expresiones regulares / registro. |
+| `java.security` / `javax.crypto` | Seguridad y criptografía. |
+| `javax.xml.parsers` / `javax.xml.stream` | XML: DOM, SAX y StAX. |
+| `java.awt` / `javax.swing` | Interfaces gráficas. |
+| `java.lang.reflect` | Reflexión. |
+
+`LocalDateTime` no contiene zona ni desplazamiento UTC; `OffsetDateTime` contiene desplazamiento; `ZonedDateTime` contiene zona y `Instant` representa un punto en la línea temporal.
+
+| Biblioteca o producto | Función |
+| --- | --- |
+| Spring Framework / Spring Boot | Inversión de control, desarrollo web y autoconfiguración; no son Jakarta EE. |
+| Hibernate ORM / EclipseLink | Implementaciones de persistencia JPA. |
+| Jackson / Gson | Procesamiento JSON. |
+| JDOM | Modelo de objetos XML para Java. |
+| Apache HttpComponents / Commons IO | Cliente HTTP y utilidades de entrada/salida. |
+| SLF4J / Logback / Log4j 2 | Fachada de registro / implementaciones o sistemas de registro. |
+| JUnit / Mockito / JMeter | Pruebas unitarias, dobles de prueba y pruebas de carga. |
+| Flyway / Liquibase | Migraciones del esquema de base de datos. |
+| Apache POI / PDFBox / Tika | Documentos Office, PDF y extracción de contenido. |
+
+Spring MVC desarrolla aplicaciones web mediante MVC; Spring Data facilita el acceso a datos; Spring Security aporta autenticación y autorización. Spring Boot simplifica la configuración y ejecución de aplicaciones, habitualmente con servidor incorporado.
+
+### 1.6. Concurrencia y tareas
+
+Un hilo es una unidad de ejecución dentro de un proceso. `Thread.start()` inicia un hilo; llamar a `run()` directamente no crea otro hilo. `join()` espera su terminación y `sleep()` suspende temporalmente el hilo actual sin liberar los monitores que posee.
+
+| Elemento | Función |
+| --- | --- |
+| `Runnable` | Tarea sin resultado. |
+| `Callable<V>` | Tarea con resultado y posibilidad de lanzar excepciones comprobadas. |
+| `ExecutorService` | Ejecuta tareas mediante un servicio de ejecución; puede utilizar un pool. |
+| `Future<V>` / `CompletableFuture` | Resultado futuro / composición de operaciones asíncronas. |
+| `synchronized` | Exclusión mutua mediante monitor. |
+| `wait()` / `notifyAll()` | Esperar liberando el monitor / despertar hilos en espera del mismo monitor. |
+| `volatile` | Visibilidad y orden de accesos; no convierte `i++` en operación atómica. |
+| `AtomicInteger` | Operaciones atómicas, como `incrementAndGet()`. |
+| `Semaphore` | Limita accesos simultáneos mediante permisos. |
+| `ReentrantLock` | Bloqueo explícito, liberado mediante `unlock()`. |
+| `ReentrantReadWriteLock` | Lectores concurrentes o escritor exclusivo. |
+| `CountDownLatch` / `CyclicBarrier` | Espera de eventos / coordinación de participantes. |
+| `BlockingQueue` | Cola con operaciones bloqueantes para productor-consumidor. |
+| `ProcessBuilder` | Inicia procesos externos. |
+
+Los estados de `Thread.State` son `NEW`, `RUNNABLE`, `BLOCKED`, `WAITING`, `TIMED_WAITING` y `TERMINATED`. Los hilos virtuales de Java 21 permiten gestionar gran número de tareas bloqueantes con menor coste por hilo; no incrementan por sí mismos la capacidad de cálculo de la CPU.
+
+### 1.7. Construcción y empaquetado
+
+Apache Maven define el proyecto mediante `pom.xml`, con coordenadas `groupId`, `artifactId` y `version`. Su estructura habitual incluye `src/main/java`, `src/main/resources`, `src/test/java` y `target`. Las fases principales son validate, compile, test, package, verify, install y deploy; `mvn clean package` limpia y empaqueta. Gradle utiliza normalmente `build.gradle` o `build.gradle.kts`.
+
+| Archivo | Contenido |
+| --- | --- |
+| JAR (Java Archive) | Clases y recursos; biblioteca o aplicación. |
+| WAR (Web Application Archive) | Aplicación web desplegable. |
+| EAR (Enterprise Application Archive) | Aplicación empresarial con varios módulos. |
+
+## 2. Arquitectura Java EE y Jakarta EE
+
+### 2.1. Evolución, perfiles e implementaciones
+
+Jakarta EE es un conjunto de especificaciones empresariales sobre Java SE. Eclipse Foundation mantiene la plataforma tras la transferencia de Java EE por Oracle. El código utiliza las API; los servidores y proveedores aportan su implementación.
+
+| Edición | Característica |
+| --- | --- |
+| J2EE 1.2–1.4 | Servlet, JSP, EJB y servicios empresariales clásicos. |
+| Java EE 5–8 | Anotaciones, JPA, CDI y simplificación de EJB. |
+| Jakarta EE 8 | Conserva las API empresariales con `javax.*`. |
+| Jakarta EE 9 | Cambia las API transferidas a `jakarta.*`. |
+| Jakarta EE 9.1 | Añade compatibilidad con Java SE 11. |
+| Jakarta EE 10 | Introduce Core Profile; base Java SE 11. |
+| Jakarta EE 11 | Base Java SE 17; Jakarta Persistence 3.2 y Jakarta Data 1.0; retira la especificación Managed Beans en favor de CDI. |
+
+El cambio de espacio de nombres no afecta a los paquetes de Java SE como `javax.sql`, `javax.naming`, `javax.swing` o `javax.crypto`. Una aplicación empresarial `javax.servlet` no es directamente compatible con un entorno que exige `jakarta.servlet` sin adaptación.
+
+| Perfil | Alcance |
+| --- | --- |
+| Platform | Conjunto amplio de servicios empresariales. |
+| Web Profile | Aplicaciones web con persistencia, CDI, transacciones y EJB Lite, entre otros. |
+| Core Profile | Servicios ligeros con CDI Lite y REST/JSON; no exige Servlet. |
+
+Los TCK (Technology Compatibility Kits) permiten comprobar la compatibilidad con las especificaciones. Ejemplos de servidores empresariales son Eclipse GlassFish, Payara Server, WildFly (sucesor de JBoss AS), Open Liberty y Oracle WebLogic. Apache Tomcat es fundamentalmente un contenedor Servlet y JSP, no una implementación completa de Jakarta EE Platform. Jetty es un servidor y contenedor Servlet; Apache TomEE añade tecnologías empresariales a Tomcat.
+
+MicroProfile es una iniciativa de especificaciones para microservicios Java: Config, Fault Tolerance, Health, OpenAPI, REST Client y Telemetry, entre otras. Complementa Jakarta EE sin ser equivalente a la plataforma completa.
+
+### 2.2. Capas y contenedores
+
+El <u>contenedor</u> administra componentes y su ciclo de vida, seguridad, recursos, inyección y transacciones según el perfil. Una capa lógica separa responsabilidades; no requiere un servidor físico independiente.
+
+**Arquitectura de una aplicación Jakarta EE**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    A["Cliente<br/>Navegador o aplicación"] --> B["Contenedor web"]
+    B --> C["Servlet, Faces<br/>o Jakarta REST"]
+    C --> D["Servicios de negocio<br/>CDI o EJB"]
+    D --> E["Persistencia<br/>JPA o JDBC"]
+    E --> F["SGBD"]
+    G["Servicios<br/>del contenedor"] --> D
+    G --> C
+    G --> E
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class A,G principal;
+    class B,D,E categoria;
+    class C,F detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
+- Presentación: Servlet, Faces y recursos REST reciben solicitudes.
+- Negocio: servicios CDI o EJB aplican reglas y permisos.
+- Persistencia: JPA o JDBC acceden al SGBD (sistema de gestión de bases de datos).
+- Infraestructura: servidor, recursos, transacciones, seguridad y mensajería.
+
+### 2.3. API empresariales
+
+| API | Función |
+| --- | --- |
+| Jakarta Servlet | Peticiones y respuestas HTTP. |
+| Jakarta Pages (JSP) | Páginas dinámicas del servidor. |
+| Jakarta Faces (JSF) | Interfaces web de componentes. |
+| CDI | Contextos e inyección de dependencias. |
+| Jakarta Enterprise Beans (EJB) | Componentes empresariales administrados. |
+| Jakarta Persistence (JPA) | Persistencia y mapeo objeto-relacional. |
+| Jakarta Data | Repositorios y abstracción de acceso a datos. |
+| Jakarta Transactions (JTA) | Coordinación de transacciones. |
+| Jakarta REST (JAX-RS) | Servicios REST. |
+| Jakarta Messaging (JMS) | Mensajería asíncrona. |
+| Jakarta Validation | Validación declarativa de datos. |
+| Jakarta Security | Identidad, autenticación y autorización. |
+| Jakarta WebSocket | Comunicación persistente bidireccional. |
+| JSON-P / JSON-B | Procesamiento JSON / enlace JSON con objetos. |
+| Jakarta Mail / Batch | Correo electrónico / trabajos por lotes. |
+| Jakarta Connectors (JCA) | Integración con sistemas empresariales. |
+
+JDBC (Java Database Connectivity) y JNDI (Java Naming and Directory Interface) pertenecen a Java SE. JNDI localiza recursos por nombre: `InitialContext.lookup()` permite obtener un `DataSource` registrado. `@Resource` inyecta recursos administrados.
+
+JAX-WS (XML Web Services), JAXB (XML Binding), SAAJ (SOAP with Attachments API for Java) y JAX-RPC son denominaciones de tecnologías XML y SOAP de distintas generaciones. JAXB enlaza documentos XML con objetos; JAX-WS facilita servicios SOAP; JAX-RPC es anterior. No todas forman parte de las ediciones modernas de Jakarta EE. Apache CXF es un framework para servicios web.
+
+### 2.4. CDI, JavaBeans y Enterprise Beans
+
+CDI (Contexts and Dependency Injection) permite resolver dependencias por tipo y calificadores, gestionar su ciclo de vida y emitir eventos. La inversión de control reduce el acoplamiento a implementaciones concretas.
+
+| Anotación CDI | Finalidad |
+| --- | --- |
+| `@Inject` | Inyectar una dependencia. |
+| `@ApplicationScoped` | Ámbito de aplicación. |
+| `@RequestScoped` | Ámbito de petición. |
+| `@SessionScoped` | Ámbito de sesión; sujeto a requisitos de pasivación. |
+| `@Dependent` | Ciclo de vida dependiente del consumidor. |
+| `@Named` | Exponer un nombre resoluble desde Expression Language. |
+| `@Produces` | Declarar un productor de dependencias. |
+| `@Qualifier` | Definir un calificador para distinguir implementaciones. |
+
+`@PostConstruct` y `@PreDestroy` señalan callbacks de ciclo de vida en componentes compatibles.
+
+Un POJO (Plain Old Java Object) es un objeto Java ordinario sin exigencia de heredar de clases de un framework. Un JavaBean sigue convenciones de propiedades, getters/setters y constructor público sin argumentos para su uso por herramientas; no equivale a un EJB.
+
+Los Enterprise Beans son componentes administrados que pueden disponer de transacciones, seguridad y otros servicios del contenedor.
+
+| Tipo EJB | Característica |
+| --- | --- |
+| Stateless Session Bean (`@Stateless`) | No conserva estado conversacional de un cliente entre invocaciones. |
+| Stateful Session Bean (`@Stateful`) | Mantiene estado conversacional de un cliente. |
+| Singleton Session Bean (`@Singleton`) | Instancia empresarial compartida en el ámbito previsto. |
+| MDB (`@MessageDriven`) | Procesa mensajes de forma asíncrona. |
+| Entity Bean | Componente de persistencia histórico anterior a JPA. |
+
+Los EJB de sesión pueden ofrecer vistas locales o remotas. Un MDB (Message-Driven Bean) no se invoca como un servicio de sesión ordinario. Las transacciones administradas por el contenedor (CMT) se distinguen de las administradas por el bean (BMT).
+
+### 2.5. Despliegue y configuración
+
+| Recurso | Finalidad |
+| --- | --- |
+| `WEB-INF/web.xml` | Configuración Servlet, mapeos, filtros y restricciones. |
+| `WEB-INF/classes` | Clases y recursos de aplicación web. |
+| `WEB-INF/lib` | Bibliotecas de aplicación web. |
+| `META-INF/ejb-jar.xml` | Descriptor EJB. |
+| `META-INF/application.xml` | Descriptor EAR. |
+| `META-INF/persistence.xml` | Unidades de persistencia JPA. |
+| `beans.xml` | Descriptor CDI, bajo META-INF o WEB-INF según empaquetado. |
+
+Las anotaciones permiten sustituir numerosas declaraciones XML. Los descriptores pueden complementar o modificar la configuración conforme a las reglas de cada especificación. Los recursos de `WEB-INF` no son accesibles directamente como archivos públicos del navegador.
+
+## 3. Persistencia y transacciones en Java
+
+### 3.1. JDBC: acceso directo a datos
+
+JDBC proporciona una API estándar para ejecutar SQL mediante controladores específicos del SGBD. Los controladores tipo 1 utilizan un puente; tipo 2, bibliotecas nativas; tipo 3, middleware; tipo 4, protocolo del SGBD mediante Java. Los controladores tipo 4 son habituales en aplicaciones modernas.
+
+| Tipo | Función |
+| --- | --- |
+| `DriverManager` | Obtiene conexiones mediante controladores registrados. |
+| `DataSource` | Fuente de conexiones configurable, compatible con pooling según implementación. |
+| `Connection` | Conexión y control de transacción. |
+| `Statement` | Ejecuta sentencias SQL. |
+| `PreparedStatement` | Sentencia parametrizada y potencialmente precompilada. |
+| `CallableStatement` | Invoca procedimientos almacenados. |
+| `ResultSet` | Filas devueltas por una consulta. |
+
+| Método | Resultado |
+| --- | --- |
+| `executeQuery()` | Devuelve un `ResultSet`. |
+| `executeUpdate()` | Devuelve número de filas afectadas o 0 para sentencias que no producen ese recuento. |
+| `execute()` | Indica si el primer resultado es un `ResultSet`. |
+| `ResultSet.next()` | Avanza a la siguiente fila. |
+| `setAutoCommit(false)` | Desactiva confirmación automática. |
+| `commit()` / `rollback()` | Confirma / revierte la transacción. |
+
+Los parámetros JDBC usan índices desde **1**. La parametrización separa datos e instrucciones SQL y ayuda a prevenir inyección SQL. Ejemplo de fragmento JDBC dentro de un método con conexión `con` disponible:
+
+```java
+String sql = "SELECT nombre FROM alumno WHERE id = ?";
+try (PreparedStatement ps = con.prepareStatement(sql)) {
+    ps.setInt(1, 10);
+    try (ResultSet rs = ps.executeQuery()) {
+        while (rs.next()) {
+            System.out.println(rs.getString("nombre"));
+        }
+    }
+}
+```
+
+El cursor del resultado comienza antes de la primera fila. El fragmento requiere importaciones de `java.sql` y gestión de `SQLException`. Un pool reutiliza conexiones físicas: cerrar la conexión lógica la devuelve normalmente al pool. `DataSource` no implica necesariamente pooling.
+
+### 3.2. ORM y Jakarta Persistence (JPA)
+
+El <u>mapeo objeto-relacional</u> (ORM, Object-Relational Mapping) vincula clases, atributos y asociaciones con tablas, columnas y claves. JPA es la especificación; Hibernate ORM, EclipseLink y OpenJPA son implementaciones. El proveedor utiliza JDBC para acceder a bases de datos relacionales.
+
+La entidad representa un objeto persistente con identidad. En JPA, el contexto de persistencia mantiene las instancias gestionadas y registra sus modificaciones.
+
+| Anotación | Función |
+| --- | --- |
+| `@Entity` / `@Table` | Entidad / tabla asociada. |
+| `@Id` / `@GeneratedValue` | Identificador / generación de clave. |
+| `@Basic` / `@Column` | Propiedad persistente / mapeo de columna. |
+| `@Embeddable` / `@Embedded` | Tipo de valor / incorporación en entidad. |
+| `@EmbeddedId` / `@IdClass` | Clave primaria compuesta. |
+| `@Transient` | Atributo no persistente. |
+| `@Version` | Control optimista de concurrencia. |
+| `@JoinColumn` / `@JoinTable` | Columna / tabla de unión. |
+| `@NamedQuery` / `@NamedNativeQuery` | Consulta JPQL / SQL nativo con nombre. |
+
+Fragmento de entidad para Jakarta EE 10 o 11; las anotaciones proceden de `jakarta.persistence`.
+
+```java
+@Entity
+@Table(name = "alumno")
+public class Alumno {
+    @Id
+    @GeneratedValue
+    private Long id;
+
+    @Column(nullable = false)
+    private String nombre;
+
+    protected Alumno() {
+    }
+}
+```
+
+### 3.3. Relaciones, carga y cascadas
+
+| Anotación | Cardinalidad y carga por defecto en JPA 3.1/3.2 |
+| --- | --- |
+| `@ManyToOne` | Muchos a uno; `EAGER`. |
+| `@OneToOne` | Uno a uno; `EAGER`. |
+| `@OneToMany` | Uno a muchos; `LAZY`. |
+| `@ManyToMany` | Muchos a muchos; `LAZY`. |
+
+`EAGER` exige carga anticipada; `LAZY` es una indicación de carga diferida al proveedor. En una asociación bidireccional, `mappedBy` identifica, desde el lado inverso, el atributo del lado propietario. El lado propietario controla la actualización del vínculo.
+
+`cascade` propaga operaciones como `PERSIST`, `MERGE` y `REMOVE`; `orphanRemoval` puede eliminar entidades dependientes separadas de su relación cuando se aplica a asociaciones compatibles. Cascada, carga y propiedad de la asociación son conceptos independientes.
+
+### 3.4. EntityManager, estados y consultas
+
+`EntityManager` administra el <u>contexto de persistencia</u>: el conjunto de entidades que está gestionando. Cambiar una entidad gestionada puede dar lugar a una actualización al sincronizar el contexto; cambiar una entidad separada no la actualiza por sí solo.
+
+`@PersistenceContext` permite inyectar una referencia a un `EntityManager` administrado por el contenedor. `EntityManagerFactory` permite a la aplicación crear su propio `EntityManager` cuando corresponde.
+
+**Estados de una entidad JPA**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    A["Nueva<br/>Sin contexto asociado"] -->|persist| B["Gestionada"]
+    B -->|detach o fin de contexto| C["Separada"]
+    C -->|merge: copia estado| B
+    B -->|remove| D["Eliminada"]
+    D -->|flush y confirmación| E["Borrado en base de datos"]
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class B principal;
+    class A,C,D categoria;
+    class E detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
+| Método | Efecto |
+| --- | --- |
+| `persist()` | Hace gestionada una entidad nueva. |
+| `find()` | Busca por clave primaria; devuelve `null` si no existe. |
+| `getReference()` | Obtiene referencia cuyo estado puede cargarse posteriormente. |
+| `merge()` | Copia el estado y devuelve la instancia gestionada; no convierte necesariamente el objeto de origen en gestionado. |
+| `remove()` | Marca una entidad gestionada para eliminarla. |
+| `flush()` | Sincroniza el contexto con la base; no confirma por sí solo la transacción. |
+| `detach()` / `clear()` | Separa una entidad / todas las entidades del contexto. |
+| `refresh()` / `contains()` | Recarga el estado / comprueba si la entidad está gestionada. |
+
+Si `alumno` está separado y se llama a `em.merge(alumno)`, se debe usar el objeto devuelto para continuar trabajando con la instancia gestionada. `flush()` sincroniza los cambios de esa instancia con la base; `commit` confirma la transacción. Son operaciones distintas.
+
+JPQL (Jakarta Persistence Query Language, históricamente Java Persistence Query Language) opera sobre entidades y atributos. SQL nativo opera sobre tablas y columnas. Criteria API construye consultas programáticamente. Ejemplo de consulta JPQL parametrizada, con `em` como `EntityManager`:
+
+```java
+em.createQuery(
+    "SELECT a FROM Alumno a WHERE a.nombre = :nombre", Alumno.class)
+    .setParameter("nombre", "Eva")
+    .getResultList();
+```
+
+`getSingleResult()` espera exactamente un resultado; `getResultList()` devuelve una lista, posiblemente vacía. `@Query` de Spring Data no pertenece a la especificación JPA. Las anotaciones `@PrePersist`, `@PostPersist`, `@PreUpdate`, `@PostUpdate`, `@PreRemove`, `@PostRemove` y `@PostLoad` identifican callbacks.
+
+### 3.5. Unidades de persistencia y transacciones
+
+Una unidad de persistencia agrupa clases, proveedor y configuración de acceso a datos. Se declara habitualmente en `META-INF/persistence.xml`. `RESOURCE_LOCAL` identifica transacciones locales gestionadas mediante `EntityTransaction`; `JTA` utiliza Jakarta Transactions (históricamente Java Transaction API).
+
+JTA coordina transacciones, incluidas las que afectan a varios recursos compatibles mediante XA. `@Transactional` permite declarar límites transaccionales en componentes compatibles. En EJB, `@TransactionAttribute` configura la propagación; `REQUIRED` reutiliza una transacción existente o inicia una nueva y `REQUIRES_NEW` inicia otra.
+
+El bloqueo optimista supone que los conflictos son poco frecuentes: normalmente comprueba una versión de la entidad antes de actualizarla y detecta si otra transacción la ha modificado. El bloqueo pesimista solicita a la base de datos un bloqueo para controlar accesos concurrentes. La caché de primer nivel pertenece al contexto de persistencia; la de segundo nivel, cuando está configurada, puede reutilizar datos entre distintos contextos.
+
+## 4. Interfaces y servicios Java
+
+### 4.1. Servlet, filtros y sesiones
+
+Un Servlet es un componente del servidor que recibe peticiones y genera respuestas. En aplicaciones HTTP se utiliza `HttpServlet`.
+
+| Método | Función |
+| --- | --- |
+| `init()` | Inicialización de la instancia. |
+| `service()` | Atiende solicitudes; en HttpServlet despacha según el método HTTP. |
+| `doGet()` / `doPost()` | Tratan GET / POST. |
+| `doPut()` / `doDelete()` | Tratan PUT / DELETE. |
+| `destroy()` | Finalización antes de retirar la instancia. |
+
+El contenedor puede atender peticiones concurrentes sobre la misma instancia; los datos de petición no deben guardarse en campos mutables compartidos sin protección. `@WebServlet` declara el mapeo de un Servlet; `@WebFilter` declara un filtro y `@WebListener` un oyente.
+
+`HttpServletRequest` permite leer parámetros, cabeceras y atributos. `HttpServletResponse` configura estado, cabeceras y cuerpo mediante `getWriter()` para caracteres o `getOutputStream()` para bytes. Un `Filter` intercepta solicitudes y respuestas mediante `doFilter()` y `FilterChain`.
+
+| Operación | Función |
+| --- | --- |
+| `getParameter()` / `getHeader()` | Lee parámetro / cabecera. |
+| `getSession()` | Obtiene o crea sesión; `getSession(false)` no la crea. |
+| `setAttribute()` | Almacena un atributo en el ámbito correspondiente. |
+| `RequestDispatcher.forward()` | Reenvío interno en servidor, sin nueva petición del navegador. |
+| `sendRedirect()` | Redirección del cliente; normalmente HTTP 302. |
+| `sendError()` | Respuesta de error. |
+| `addCookie()` | Añade una cookie de respuesta. |
+
+`ServletContext` representa la aplicación web y permite compartir información entre sus componentes. `ServletConfig` contiene la configuración de un Servlet concreto. `HttpSession` conserva atributos asociados a una sesión en el servidor; habitualmente el navegador envía la cookie `JSESSIONID` para identificarla. La cookie contiene el identificador de sesión, no necesariamente los datos almacenados en ella.
+
+### 4.2. JSP, JSTL y Expression Language
+
+Jakarta Pages (JSP, JavaServer Pages) permite generar contenido dinámico en el servidor. El contenedor traduce la página a un Servlet y lo compila. La página puede combinar marcado, expresiones, etiquetas y datos.
+
+| Sintaxis | Función |
+| --- | --- |
+| `<%@ ... %>` | Directiva. |
+| `<%= ... %>` | Expresión Java histórica. |
+| `<% ... %>` | Scriptlet histórico. |
+| `<%! ... %>` | Declaración histórica. |
+| `${...}` | Expression Language (EL). |
+
+JSTL (JSP Standard Tag Library, actualmente Jakarta Standard Tag Library) proporciona etiquetas para condiciones, iteraciones, formato y otras tareas; por ejemplo, `c:if` y `c:forEach`. EL accede a propiedades y objetos de los ámbitos de página, petición, sesión y aplicación. La lógica de negocio se mantiene en clases y servicios, no en scriptlets.
+
+### 4.3. Jakarta Faces (JSF)
+
+Jakarta Faces (JavaServer Faces) es un framework web de componentes gestionados en el servidor. Facelets utiliza vistas XHTML; `FacesServlet` coordina las peticiones y el ciclo de vida. Los componentes `h:form`, `h:inputText`, `h:commandButton` y `h:outputText` representan formularios, entradas, acciones y salidas.
+
+El árbol de componentes se vincula mediante EL con propiedades de beans CDI. Faces integra conversión, validación, eventos, navegación y renderizado. `@ViewScoped` mantiene estado durante la vida de una vista.
+
+**Ciclo de vida de Faces en un postback válido**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    A["Restaurar vista"] --> B["Aplicar valores<br/>de petición"]
+    B --> C["Procesar validaciones"]
+    C --> D["Actualizar valores<br/>del modelo"]
+    D --> E["Invocar aplicación"]
+    E --> F["Renderizar respuesta"]
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class A,F principal;
+    class B,C,D,E categoria;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
+Si falla conversión o validación, el ciclo puede pasar directamente al renderizado sin actualizar el modelo ni ejecutar la acción de negocio. La primera petición crea la vista; no recorre necesariamente todas las fases de un postback.
+
+### 4.4. Jakarta REST y servicios web
+
+Jakarta REST (JAX-RS) define recursos mediante anotaciones. Los proveedores Jersey, RESTEasy y Apache CXF implementan esta API.
+
+| Anotación | Función |
+| --- | --- |
+| `@ApplicationPath` / `@Path` | Ruta base / ruta del recurso. |
+| `@GET`, `@POST`, `@PUT`, `@DELETE` | Método HTTP atendido. |
+| `@PathParam` | Variable de la ruta. |
+| `@QueryParam` | Parámetro de consulta. |
+| `@Consumes` / `@Produces` | Tipos de medio recibidos / generados. |
+
+Ejemplo de fragmento de recurso Jakarta REST, con importaciones de `jakarta.ws.rs`:
+
+```java
+@Path("/saludos")
+public class SaludoResource {
+    @GET
+    @Path("/{nombre}")
+    @Produces("text/plain")
+    public String saludar(@PathParam("nombre") String nombre) {
+        return "Hola, " + nombre;
+    }
+}
+```
+
+JSON-P permite construir y procesar JSON; JSON-B convierte objetos y JSON. Jakarta WebSocket permite comunicación bidireccional mediante una conexión persistente. RMI (Remote Method Invocation) invoca métodos de objetos remotos Java; IIOP se asocia históricamente a CORBA y RMI-IIOP.
+
+### 4.5. Desarrollo de interfaces de escritorio
+
+| Tecnología | Características |
+| --- | --- |
+| AWT (Abstract Window Toolkit) | Controles, dibujo y eventos; utiliza recursos nativos. |
+| Swing | Componentes sobre AWT: `JFrame`, `JPanel`, `JButton`, `JTable`. |
+| JavaFX | Grafo de escena, `Stage`, `Scene`, nodos, CSS, FXML y propiedades observables. |
+| SWT (Standard Widget Toolkit) | Toolkit externo asociado a Eclipse, con controles nativos. |
+
+Swing procesa eventos en el Event Dispatch Thread (EDT); JavaFX usa el JavaFX Application Thread. Los trabajos largos no deben bloquear el hilo de interfaz. FXML permite declarar la interfaz JavaFX y asociarla con un controlador; no es JSP ni XAML.
+
+## 5. Seguridad, validación y mensajería en Jakarta EE
+
+### 5.1. Autenticación y autorización
+
+La autenticación comprueba la identidad; la autorización determina las acciones permitidas. Un principal representa una identidad y un rol agrupa permisos. Jakarta Security y las especificaciones de cada contenedor permiten configurar estos mecanismos.
+
+| Elemento | Función |
+| --- | --- |
+| `@RolesAllowed` | Autoriza a roles determinados. |
+| `@PermitAll` / `@DenyAll` | Permite / deniega acceso según el componente. |
+| `@DeclareRoles` | Declara roles de aplicación. |
+| `@RunAs` | Establece identidad de rol para invocaciones salientes compatibles. |
+| `@ServletSecurity` | Restricciones declarativas de Servlet. |
+| `SecurityContext` | Consulta identidad y roles según la API utilizada. |
+
+Las restricciones pueden establecerse mediante anotaciones o descriptores. Los mecanismos HTTP clásicos incluyen BASIC, DIGEST, FORM y CLIENT-CERT; BASIC requiere transporte seguro para proteger las credenciales. Jakarta Authentication (JASPIC) integra mecanismos de autenticación con contenedores; JAAS pertenece al ecosistema de seguridad Java SE.
+
+### 5.2. Validación y protección de datos
+
+Jakarta Validation (Bean Validation) declara restricciones mediante anotaciones: `@NotNull` (no nulo), `@NotBlank` (texto no vacío ni solo espacios), `@Size` (longitud o tamaño), `@Min` / `@Max` (límites), `@Pattern` (expresión regular), `@Email` (formato de correo) y `@Valid` (validación en cascada).
+
+| Riesgo | Control |
+| --- | --- |
+| Inyección SQL | Consultas parametrizadas JDBC/JPA. |
+| XSS | Codificación de salida según contexto. |
+| CSRF | Tokens y medidas adecuadas para credenciales enviadas automáticamente. |
+| Robo de sesión | TLS, renovación del identificador, expiración e invalidación. |
+| Acceso indebido | Roles y comprobación de permisos sobre cada recurso. |
+| Secretos expuestos | Configuración protegida, no credenciales en el código. |
+
+Los atributos de cookies `Secure`, `HttpOnly` y `SameSite` protegen frente a riesgos distintos. La validación en cliente no sustituye la validación en servidor.
+
+### 5.3. Jakarta Messaging (JMS)
+
+JMS (históricamente Java Message Service) define una API de mensajería mediante proveedores. Un productor envía mensajes y uno o varios consumidores los reciben según el destino.
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    A["Productor"] --> B["Proveedor de mensajería"]
+    B --> C["Queue"]
+    B --> D["Topic"]
+    C --> E["Consumidor"]
+    D --> F["Suscriptor A"]
+    D --> G["Suscriptor B"]
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class B principal;
+    class A,C,D categoria;
+    class E,F,G detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
+Una Queue entrega cada mensaje a un consumidor en una entrega determinada, con posibilidad de reentrega; un Topic distribuye publicaciones a suscripciones según sus condiciones. `JMSContext` simplifica el manejo de conexiones y sesiones. `MessageListener.onMessage()` recibe mensajes de forma asíncrona y un MDB puede procesarlos con servicios del contenedor.
+
+## 6. Plataforma .NET y lenguajes
+
+### 6.1. Evolución y familias
+
+.NET es una plataforma de desarrollo de Microsoft que comprende entorno de ejecución, bibliotecas, herramientas y modelos de aplicación. C#, Visual Basic .NET y F# son lenguajes que utilizan su infraestructura común.
+
+| Plataforma | Característica |
+| --- | --- |
+| .NET Framework (2002) | Plataforma histórica Windows: CLR, ASP.NET clásico, WCF, Windows Forms y WPF. |
+| .NET Core (2016) | Rama moderna, abierta y multiplataforma. |
+| .NET 5 (2020) y posteriores | Continuación de .NET Core bajo la denominación .NET. |
+| Mono | Implementación de ejecución .NET, empleada históricamente por Xamarin. |
+| .NET Standard | Especificación de superficie de APIs compartidas, no un entorno de ejecución. |
+
+| Versión | Lenguaje C# predeterminado |
+| --- | --- |
+| .NET 6 | C# 10 |
+| .NET 8 | C# 12 |
+| .NET 9 | C# 13 |
+| .NET 10 | C# 14; versión LTS publicada en 2025. |
+| .NET 11 | C# 15; versión STS publicada en 2026. |
+
+LTS (Long-Term Support) y STS (Standard Term Support) identifican ramas de soporte prolongado y estándar. La versión del lenguaje depende del framework objetivo y la configuración del proyecto.
+
+### 6.2. CLI, CLR y ensamblados
+
+La <u>CLI</u> (Common Language Infrastructure), normalizada en ECMA-335, especifica una infraestructura común de ejecución e interoperabilidad. C# se normaliza en ECMA-334.
+
+| Sigla | Función |
+| --- | --- |
+| CLR (Common Language Runtime) | Entorno de ejecución administrado: memoria, excepciones, tipos y ejecución. |
+| CIL (Common Intermediate Language) | Lenguaje intermedio; IL o MSIL en terminología histórica. |
+| CTS (Common Type System) | Sistema común de tipos y reglas de uso. |
+| CLS (Common Language Specification) | Subconjunto de reglas que favorece interoperabilidad entre lenguajes. |
+| BCL (Base Class Library) | Tipos y servicios de las bibliotecas base. |
+| JIT / AOT | Compilación durante la ejecución / anticipada. |
+| GC | Recolección automática de memoria administrada. |
+
+![Compilación de lenguajes a CIL y metadatos y ejecución mediante el CLR.](../../recursos/imagenes/dotnet-cil-clr-jit.svg)
+
+Un ensamblado (assembly) constituye una unidad de código, metadatos y versión, normalmente `.dll` o `.exe`. El manifiesto identifica el ensamblado y sus dependencias. El código administrado se ejecuta bajo el runtime; P/Invoke permite invocar código nativo. `ildasm` muestra instrucciones CIL y metadatos.
+
+En .NET Framework, GAC (Global Assembly Cache) almacena determinados ensamblados compartidos con nombre seguro y `AppDomain` proporciona ámbitos de aplicación. En .NET moderno, `AssemblyLoadContext` gestiona contextos de carga y permite aislamiento de dependencias; no es una frontera de seguridad.
+
+### 6.3. SDK y herramientas
+
+El SDK (Software Development Kit) incluye herramientas de compilación y el entorno de ejecución. El runtime permite ejecutar aplicaciones compatibles, pero no sustituye al SDK para construirlas.
+
+| Archivo o elemento | Función |
+| --- | --- |
+| `.cs` / `.vb` / `.fs` | Código C#, Visual Basic y F#. |
+| `.csproj` | Proyecto MSBuild, framework objetivo y paquetes. |
+| `.sln` / `.slnx` | Agrupación de proyectos. |
+| `bin` / `obj` | Resultados / archivos intermedios. |
+| NuGet | Gestión y distribución de paquetes. |
+| MSBuild | Sistema de construcción de proyectos. |
+| Visual Studio | Entorno integrado de desarrollo. |
+
+| Comando | Función |
+| --- | --- |
+| `dotnet new` | Crea un proyecto. |
+| `dotnet restore` | Restaura dependencias. |
+| `dotnet build` / `dotnet run` | Compila / ejecuta, compilando cuando procede. |
+| `dotnet test` | Ejecuta pruebas. |
+| `dotnet publish` | Prepara el despliegue. |
+| `dotnet add package` | Agrega un paquete; en .NET 10 también `dotnet package add`. |
+
+La publicación dependiente del framework requiere un runtime compatible; la autocontenida incorpora el entorno de ejecución. Native AOT genera código nativo anticipadamente con limitaciones en funcionalidades dinámicas.
+
+### 6.4. Características de C#
+
+| Concepto | C# |
+| --- | --- |
+| Tipos por valor | `struct`, `enum` y tipos numéricos. |
+| Tipos por referencia | Clases, interfaces, arrays, cadenas y delegados. |
+| Enteros | `sbyte`/`byte` (8 bits), `short`/`ushort` (16), `int`/`uint` (32), `long`/`ulong` (64). |
+| Reales | `float` (32 bits), `double` (64), `decimal` (decimal de 128 bits). |
+| Otros tipos | `char` (unidad UTF-16), `bool`, `string` (inmutable), `object`. |
+| Tipos anulables | `int?` equivale a `Nullable<int>`; las referencias anulables son anotaciones analizadas por el compilador. |
+| Parámetros | Por valor por defecto; `ref`, `out` e `in` permiten distintas formas de paso por referencia. |
+| Herencia | Una clase base directa y varias interfaces; `virtual` y `override`. |
+| Modificadores | `internal` (ensamblado), `protected internal` (unión), `private protected` (intersección), `sealed` (restricción de herencia o sobrescritura). |
+| Propiedades | Accesores `get`, `set` e `init`. |
+| Excepciones | `try`, `catch`, `finally` y `throw`; sin obligación general de declarar excepciones comprobadas. |
+
+El punto de entrada explícito es `Main`, habitualmente estático; las instrucciones de nivel superior son posibles desde C# 9. `Console.WriteLine()` escribe una línea y `Console.ReadLine()` lee una línea o devuelve `null` al finalizar la entrada.
+
+`namespace` agrupa tipos y `using` permite utilizar nombres sin calificarlos. La sentencia `using` aplicada a recursos garantiza la llamada a `Dispose()` de `IDisposable`; `await using` admite `IAsyncDisposable`. La palabra reservada `var` infiere el tipo estático y no equivale a `dynamic`.
+
+### 6.5. Otros lenguajes y comparación de sintaxis
+
+Visual Basic .NET utiliza `Dim`, `Sub`, `Function`, `Imports`, `ByVal` y `ByRef`. F# favorece la programación funcional, con inferencia de tipos, inmutabilidad por defecto y vinculaciones `let`. Ambos compilan para la infraestructura .NET.
+
+| Java | C# |
+| --- | --- |
+| `package` / `import` | `namespace` / `using` |
+| `extends` / `implements` | `:` |
+| `final` en clase | `sealed` |
+| `final` en campo | `readonly` o `const` según finalidad, sin equivalencia exacta. |
+| `@Override` | `override` |
+| `String` / `boolean` | `string` / `bool` |
+| `System.out.println()` | `Console.WriteLine()` |
+| `try-with-resources` | Sentencia `using` |
+
+### 6.6. Colecciones, LINQ y bibliotecas
+
+| Tipo | Función |
+| --- | --- |
+| `T[]` | Array de longitud fija. |
+| `List<T>` / `HashSet<T>` | Lista redimensionable / conjunto. |
+| `Dictionary<TKey,TValue>` | Mapa clave-valor. |
+| `Queue<T>` / `Stack<T>` | FIFO / LIFO. |
+| `IEnumerable<T>` | Contrato de enumeración. |
+| `IQueryable<T>` | Consulta representable mediante expresiones interpretadas por un proveedor. |
+
+LINQ (Language Integrated Query) permite expresar consultas sobre secuencias y fuentes de datos. En EF Core, el proveedor intenta traducir las expresiones compatibles a SQL. La ejecución suele diferirse hasta enumerar o materializar los resultados.
+
+| Método LINQ | Función |
+| --- | --- |
+| `Where()` | Filtra según predicado. |
+| `Select()` | Proyecta o transforma. |
+| `OrderBy()` / `ThenBy()` | Ordena por criterios. |
+| `GroupBy()` / `Join()` | Agrupa / combina secuencias por clave. |
+| `Distinct()` | Elimina duplicados. |
+| `Any()` / `All()` | Comprueba existencia / cumplimiento universal. |
+| `FirstOrDefault()` | Primer elemento o valor por defecto. |
+| `ToList()` / `ToArray()` | Materializa resultados. |
+
+Ejemplo de fragmento C# con `System.Linq` disponible:
+
+```csharp
+int[] numeros = { 1, 2, 3, 4 };
+var resultado = numeros.Where(n => n % 2 == 0)
+                       .Select(n => n * n);
+```
+
+Al enumerar `resultado` se obtienen 4 y 16.
+
+| Namespace | Función |
+| --- | --- |
+| `System` | Tipos fundamentales, `Console`, `Math`. |
+| `System.Collections.Generic` | Colecciones genéricas. |
+| `System.Collections` | Colecciones no genéricas, `ArrayList` y `Hashtable`. |
+| `System.Linq` | Consultas LINQ. |
+| `System.IO` | Archivos y flujos. |
+| `System.Net.Http` | `HttpClient`. |
+| `System.Threading` / `System.Threading.Tasks` | Hilos, sincronización y tareas. |
+| `System.Data` / `System.Data.Common` | ADO.NET. |
+| `System.Text.Json` | Serialización JSON. |
+| `System.Xml` / `System.Xml.Linq` | XML, `XmlReader` y `XDocument`. |
+| `System.Security.Cryptography` | Criptografía. |
+| `System.Reflection` | Reflexión. |
+| `System.Text.RegularExpressions` | Expresiones regulares. |
+| `System.Diagnostics` | Procesos y diagnóstico. |
+
+### 6.7. Delegados, eventos y concurrencia
+
+Un <u>delegado</u> es un tipo seguro que representa referencias a métodos compatibles con una firma. Puede encadenar varios métodos. `Action` no devuelve resultado, `Func` devuelve un valor y `Predicate<T>` devuelve un booleano. Un `event` restringe la invocación externa del delegado y permite suscribirse con `+=` y cancelar con `-=`.
+
+| Elemento | Función |
+| --- | --- |
+| `Thread` / `ThreadStart` | Hilo y delegado de entrada; `Start()` y `Join()`. |
+| `Task` / `Task<T>` | Operación asíncrona sin resultado tipado / con resultado. |
+| `async` / `await` | Composición asíncrona sin exigir un nuevo hilo por operación. |
+| `Task.WhenAll()` / `Task.WhenAny()` | Espera de todas / primera tarea completada. |
+| `CancellationToken` | Cancelación cooperativa. |
+| `lock` / `Monitor` | Exclusión mutua en el proceso. |
+| `Monitor.Wait()` / `PulseAll()` | Esperar liberando el monitor / señalizar a los hilos en espera. |
+| `Interlocked.Increment()` | Incremento atómico. |
+| `Mutex` | Exclusión mutua; puede coordinar procesos mediante nombres. |
+| `Semaphore` / `SemaphoreSlim` | Permisos concurrentes; SemaphoreSlim es local al proceso. |
+| `ReaderWriterLockSlim` | Lectores concurrentes o escritor exclusivo. |
+| `BlockingCollection<T>` / `Channel<T>` | Productor-consumidor. |
+| `Parallel` / `ThreadPool` | Paralelismo y reutilización de hilos. |
+| `Process` / `ProcessStartInfo` | Procesos externos. |
+
+## 7. Arquitectura de aplicaciones .NET
+
+### 7.1. Modelos de aplicación
+
+| Tecnología | Función |
+| --- | --- |
+| ASP.NET Core | Aplicaciones web, APIs y servicios modernos. |
+| ASP.NET Web Forms | Web histórico de .NET Framework con controles servidor. |
+| ASP.NET MVC / Web API clásicos | MVC y APIs HTTP de .NET Framework. |
+| Windows Forms / WPF | Interfaces de escritorio Windows. |
+| .NET MAUI | Interfaces nativas multiplataforma. |
+| ADO.NET / Entity Framework Core | Acceso directo a datos / ORM. |
+| WCF (Windows Communication Foundation) | Modelo de comunicación orientado a servicios, histórico en .NET Framework. |
+
+ASP.NET Core no depende de `System.Web`. Las bibliotecas cliente WCF y CoreWCF cubren determinados escenarios en .NET moderno; no equivalen a toda la plataforma WCF clásica.
+
+### 7.2. Host, capas e inyección de dependencias
+
+El host coordina el arranque, la configuración, el registro de servicios, el logging y la vida de la aplicación. La arquitectura separa presentación, reglas de negocio y acceso a datos.
+
+**Arquitectura lógica de ASP.NET Core**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    A["Cliente HTTP"] --> B["Host y servidor web"]
+    B --> C["Middleware"]
+    C --> D["Endpoint<br/>Controlador, página o API"]
+    D --> E["Servicio de negocio"]
+    E --> F["Repositorio o DbContext"]
+    F --> G["SGBD"]
+    H["DI, configuración<br/>y logging"] --> D
+    H --> E
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class A,H principal;
+    class B,C,D,E categoria;
+    class F,G detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
+El contenedor DI (Dependency Injection) de .NET resuelve servicios a partir de sus registros, normalmente mediante inyección por constructor.
+
+| Método | Ciclo de vida |
+| --- | --- |
+| `AddTransient()` | Nueva instancia en cada resolución. |
+| `AddScoped()` | Una instancia por ámbito; habitualmente una petición HTTP. |
+| `AddSingleton()` | Una instancia durante la vida del contenedor raíz. |
+
+Un singleton no debe capturar directamente un servicio scoped. `DbContext` se registra normalmente con ámbito de petición mediante `AddDbContext()`. No admite operaciones en paralelo sobre una misma instancia.
+
+### 7.3. Middleware, alojamiento y configuración
+
+Un middleware recibe `HttpContext`, que encapsula petición, respuesta y contexto asociado. Puede ejecutar acciones antes y después del componente siguiente o terminar el procesamiento. El orden de registro determina el comportamiento.
+
+**Pipeline HTTP simplificado**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    A["Petición"] --> B["Tratamiento de errores<br/>y HTTPS"]
+    B --> C["Enrutamiento"]
+    C --> D["Autenticación"]
+    D --> E["Autorización"]
+    E --> F["Endpoint"]
+    F --> G["Respuesta"]
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class A,G principal;
+    class B,C,D,E categoria;
+    class F detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
+`Use()` incorpora middleware al procesamiento de solicitudes y puede delegar el trabajo al siguiente componente. `Run()` permite registrar un componente terminal que no continúa la cadena. El enrutamiento selecciona el endpoint que corresponde a la solicitud. Cuando se aplican ambas operaciones, primero se autentica al usuario y después se comprueban sus permisos.
+
+| Elemento | Función |
+| --- | --- |
+| Kestrel | Servidor HTTP multiplataforma de ASP.NET Core. |
+| IIS (Internet Information Services) | Servidor web de Windows. |
+| ANCM (ASP.NET Core Module) | Integra el alojamiento de ASP.NET Core con IIS. |
+| `System.Web` | Infraestructura ASP.NET clásica. |
+| `web.config` | Configuración IIS y del módulo; también configuración ASP.NET clásica. |
+| `appsettings.json` | Configuración habitual ASP.NET Core. |
+| `Program.cs` | Arranque, servicios y pipeline en plantillas modernas. |
+| `Startup.cs` | Clase de configuración habitual en plantillas anteriores. |
+
+La configuración puede combinar archivos JSON, variables de entorno y argumentos. `IConfiguration` permite acceder a valores; `ILogger<T>` proporciona registro por categorías y niveles. `IHostedService` define `StartAsync()` y `StopAsync()` para servicios de fondo; `BackgroundService` facilita tareas de ejecución prolongada.
+
+## 8. Persistencia y transacciones en .NET
+
+### 8.1. ADO.NET
+
+ADO.NET facilita el acceso a datos mediante proveedores específicos. Las clases de `System.Data.Common` definen contratos comunes; Microsoft.Data.SqlClient aporta el proveedor moderno para SQL Server, con clases `SqlConnection`, `SqlCommand`, `SqlParameter`, `SqlDataReader`, `SqlDataAdapter` y `SqlTransaction`. `SqlDataReader` permite recorrer las filas de un resultado hacia delante.
+
+| Tipo | Función |
+| --- | --- |
+| `DbConnection` | Conexión a datos. |
+| `DbCommand` | Ejecuta SQL o procedimientos. |
+| `DbParameter` | Parámetros de la sentencia. |
+| `DbDataReader` | Lectura hacia delante de filas. |
+| `DbDataAdapter` | Intercambio entre base de datos y estructuras desconectadas. |
+| `DataSet` / `DataTable` | Datos en memoria; DataSet agrupa tablas y relaciones. |
+| `DbTransaction` | Transacción local. |
+
+| Método | Resultado |
+| --- | --- |
+| `ExecuteReader()` | Devuelve lector de filas. |
+| `ExecuteScalar()` | Primera columna de la primera fila. |
+| `ExecuteNonQuery()` | Ejecuta sin devolver un conjunto de filas; recuento según sentencia y proveedor. |
+| `Read()` | Avanza el lector a la siguiente fila. |
+| `Fill()` / `Update()` | DataAdapter rellena estructuras desconectadas / propaga modificaciones configuradas. |
+| `BeginTransaction()` | Inicia transacción local. |
+| `Commit()` / `Rollback()` | Confirma / revierte. |
+
+El modelo conectado utiliza una conexión abierta durante la lectura; el desconectado permite trabajar sobre un DataSet o DataTable sin mantenerla abierta permanentemente.
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    A["Aplicación ADO.NET"] --> B["Modelo conectado"]
+    A --> C["Modelo desconectado"]
+    B --> D["DbCommand y DataReader"]
+    C --> E["DataAdapter y DataSet"]
+    D --> F["Proveedor y SGBD"]
+    E --> F
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class A principal;
+    class B,C categoria;
+    class D,E,F detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
+Fragmento C# para SQL Server, con `Microsoft.Data.SqlClient` y una conexión abierta `con` disponibles:
+
+```csharp
+using var cmd = new SqlCommand(
+    "SELECT nombre FROM alumno WHERE id = @id", con);
+cmd.Parameters.Add("@id", System.Data.SqlDbType.Int).Value = 10;
+using var lector = cmd.ExecuteReader();
+while (lector.Read())
+{
+    Console.WriteLine(lector.GetString(0));
+}
+```
+
+Los índices de columnas del lector empiezan en **0**. El pool de conexiones del proveedor reutiliza conexiones físicas; liberar la conexión lógica permite su reutilización.
+
+### 8.2. Entity Framework y EF Core
+
+Entity Framework (EF) y Entity Framework Core son ORM de .NET. EF 6 corresponde a la rama anterior; EF Core constituye la evolución moderna con arquitectura y APIs propias. El ORM no sustituye al motor de datos.
+
+| Elemento | Función |
+| --- | --- |
+| `DbContext` | Sesión de trabajo, seguimiento y persistencia de cambios. |
+| `DbSet<T>` | Conjunto consultable de entidades de un tipo. |
+| `SaveChanges()` / `SaveChangesAsync()` | Persiste modificaciones detectadas. |
+| `Find()` | Busca por clave, consultando primero entidades ya seguidas. |
+| `Add()` / `Update()` / `Remove()` | Registra operaciones sobre entidades. |
+| `Attach()` | Adjunta entidades al contexto. |
+| `AsNoTracking()` | Consulta sin seguimiento ordinario de las entidades devueltas. |
+| `Include()` / `ThenInclude()` | Carga anticipada de navegaciones. |
+
+Los estados de seguimiento son `Detached`, `Unchanged`, `Added`, `Modified` y `Deleted`. El contexto no es seguro para uso simultáneo desde varios hilos. La carga puede ser anticipada, explícita o diferida; la carga diferida necesita configuración compatible y no es una regla automática general de EF Core.
+
+| Enfoque | Punto de partida |
+| --- | --- |
+| Code First | Clases y configuración; migraciones para evolucionar el esquema. |
+| Database First | Base existente; scaffolding de clases y contexto. |
+| Model First | Modelo conceptual visual que genera esquema, propio de EF clásico. |
+
+En EF clásico, EDM (Entity Data Model) representa modelos conceptual, de almacenamiento y correspondencias; el diseñador puede utilizar archivos `.edmx`. EF Core no utiliza ese diseñador Model First como mecanismo ordinario.
+
+### 8.3. Entidades, configuración y relaciones
+
+EF Core configura el mapeo por convenciones, anotaciones de datos y Fluent API. La configuración explícita mediante Fluent API prevalece normalmente sobre convenciones y anotaciones.
+
+| Anotación o método | Función |
+| --- | --- |
+| `[Key]` / `HasKey()` | Clave primaria. |
+| `[Table]` / `ToTable()` | Tabla asociada. |
+| `[Required]` / `IsRequired()` | Obligatoriedad. |
+| `[MaxLength]` / `HasMaxLength()` | Tamaño máximo. |
+| `[NotMapped]` / `Ignore()` | Exclusión del modelo. |
+| `HasOne()` / `WithMany()` | Asociación muchos a uno desde la entidad dependiente. |
+| `HasMany()` / `WithMany()` | Asociación muchos a muchos. |
+| `HasForeignKey()` | Clave externa. |
+| `HasIndex()` | Índice. |
+| `OnDelete()` | Comportamiento ante eliminación. |
+| `IsConcurrencyToken()` / `[Timestamp]` | Control de concurrencia optimista. |
+
+Ejemplo de fragmento Fluent API dentro de `OnModelCreating()`, con `modelBuilder` y la clase `Alumno` disponibles:
+
+```csharp
+modelBuilder.Entity<Alumno>().HasKey(a => a.Id);
+modelBuilder.Entity<Alumno>()
+    .Property(a => a.Nombre)
+    .IsRequired()
+    .HasMaxLength(100);
+```
+
+### 8.4. Consultas, transacciones y migraciones
+
+EF Core integra LINQ para consultar entidades. La parametrización y traducción dependen del proveedor y del tipo de consulta; el SQL construido mediante concatenación de datos externos debe evitarse.
+
+`SaveChanges()` agrupa las modificaciones de una llamada en una transacción cuando el proveedor la admite. `Database.BeginTransaction()` permite delimitar varias operaciones explícitamente; `TransactionScope` coordina transacciones según los recursos y plataformas compatibles.
+
+Las migraciones registran y aplican cambios del esquema; `dotnet ef migrations add Nombre` crea una migración y `dotnet ef database update` la aplica con las herramientas EF instaladas. `EnsureCreated()` crea el esquema sin utilizar el historial ordinario de migraciones.
+
+## 9. Interfaces y servicios .NET
+
+### 9.1. ASP.NET MVC, Razor Pages y Blazor
+
+MVC (Model-View-Controller) separa datos y reglas, presentación y coordinación de solicitudes. En ASP.NET Core MVC, los controladores ofrecen acciones; las vistas Razor utilizan archivos `.cshtml`. El model binding transforma los datos de petición en parámetros y modelos; `ModelState.IsValid` permite consultar el resultado de validación.
+
+| Tecnología | Modelo |
+| --- | --- |
+| MVC | Controladores, acciones y vistas. |
+| Razor Pages | Página `.cshtml` y `PageModel`; manejadores `OnGet()` y `OnPost()`. |
+| Blazor | Componentes Razor `.razor` escritos con C#; modos servidor, WebAssembly y combinados según versión y configuración. |
+| ASP.NET Web Forms | Páginas `.aspx`, controles de servidor, postback y ViewState; .NET Framework. |
+
+Razor es una sintaxis de plantillas que combina marcado y C# mediante `@`. Blazor WebAssembly ejecuta código .NET en el navegador; el modo interactivo de servidor procesa eventos en el servidor y utiliza SignalR para la comunicación.
+
+### 9.2. ASP.NET Web Forms
+
+Una página Web Forms deriva de `System.Web.UI.Page`. El code-behind (`.aspx.cs` o `.aspx.vb`) responde a eventos. ViewState conserva determinado estado de controles entre peticiones, normalmente mediante un campo oculto; no sustituye a la sesión. `IsPostBack` distingue la primera petición de las siguientes.
+
+El ciclo de vida incluye inicialización, restauración de estado y datos enviados, carga, eventos, prerenderizado, guardado de estado, renderizado y descarga. Master Pages (`.master`) proporcionan una plantilla de páginas y los User Controls (`.ascx`) encapsulan componentes reutilizables.
+
+ASP.NET clásico dispone de estado de aplicación, estado de sesión, caché y cookies con finalidades distintas. ASP.NET Core no reproduce el modelo Web Forms.
+
+### 9.3. APIs HTTP y comunicación
+
+ASP.NET Core Web API utiliza controladores y acciones; `[ApiController]` habilita comportamientos específicos de API. `[Route]`, `[HttpGet]`, `[HttpPost]` y otros atributos declaran rutas y métodos. `[FromRoute]`, `[FromQuery]` y `[FromBody]` indican orígenes de parámetros.
+
+Minimal APIs permiten registrar endpoints directamente mediante `MapGet()`, `MapPost()` y métodos equivalentes. Ejemplo completo de `Program.cs` para un proyecto ASP.NET Core con SDK y referencias del framework web:
+
+```csharp
+var builder = WebApplication.CreateBuilder(args);
+var app = builder.Build();
+app.MapGet("/saludo", () => "Hola");
+app.Run();
+```
+
+| Tecnología | Función |
+| --- | --- |
+| SignalR | Comunicación en tiempo real mediante hubs; puede usar WebSockets y transportes alternativos. |
+| gRPC | RPC basado habitualmente en HTTP/2 y Protocol Buffers. |
+| WCF | Servicios con endpoints, contratos y bindings. |
+| ASMX | Servicios SOAP históricos de ASP.NET. |
+| .NET Remoting | Comunicación remota histórica de .NET Framework. |
+
+En WCF, el endpoint se caracteriza por ABC: Address (dirección), Binding (cómo se comunica) y Contract (operaciones disponibles). `[ServiceContract]` y `[OperationContract]` declaran contratos y operaciones. WCF admite diversos transportes y formatos según binding; no se limita a SOAP sobre HTTP.
+
+### 9.4. Windows Forms, WPF y .NET MAUI
+
+| Tecnología | Características |
+| --- | --- |
+| Windows Forms | Controles `Form`, `Button`, `TextBox` y eventos; escritorio Windows. |
+| WPF (Windows Presentation Foundation) | XAML, gráficos vectoriales, estilos, plantillas, enlace de datos y comandos; Windows. |
+| .NET MAUI (Multi-platform App UI) | Interfaces nativas compartidas para Android, iOS, macOS mediante Mac Catalyst y Windows. |
+| Xamarin.Forms | Tecnología anterior continuada por .NET MAUI. |
+| WinUI | Tecnología de interfaz moderna para Windows. |
+
+WPF utiliza XAML (Extensible Application Markup Language) para declarar interfaces. El patrón MVVM (Model-View-ViewModel) separa la vista, el modelo de presentación y los datos o reglas.
+
+**Patrón MVVM**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    A["View: controles y XAML"] -->|binding y comandos| B["ViewModel"]
+    B -->|operaciones| C["Model"]
+    C --> D["Datos y reglas"]
+    B -->|notificación de cambios| A
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class A principal;
+    class B,C categoria;
+    class D detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
+`DataContext` proporciona el origen de enlace; `INotifyPropertyChanged` notifica cambios de propiedades y `ObservableCollection<T>` cambios en la composición de una colección. `ICommand` representa comandos de interfaz. Windows Forms utiliza principalmente un modelo clásico de eventos y controles. Ambos disponen de hilo de interfaz que no debe bloquearse con operaciones largas.
+
+## 10. Seguridad en .NET
+
+### 10.1. Identidad, autenticación y autorización
+
+| Componente | Función |
+| --- | --- |
+| ASP.NET Core Identity | Gestión de usuarios, contraseñas, roles y mecanismos de identidad. |
+| Authentication | Esquemas de autenticación, como cookies o JWT bearer. |
+| Authorization | Políticas, roles, claims y comprobación de requisitos. |
+| `[Authorize]` | Exige autorización sobre controlador, acción o endpoint compatible. |
+| `[AllowAnonymous]` | Permite acceso anónimo según el endpoint. |
+| Data Protection | Protege criptográficamente datos de aplicación, como cookies de autenticación. |
+
+`ClaimsPrincipal` representa al usuario y puede agrupar varias instancias de `ClaimsIdentity`. Cada `ClaimsIdentity` reúne los claims (afirmaciones) de esa identidad. Los roles constituyen una forma de autorización; las políticas permiten combinar requisitos. HTTP 401 indica falta de credenciales de autenticación válidas; HTTP 403 indica que el servidor rechaza autorizar el acceso.
+
+ASP.NET clásico utiliza mecanismos como Forms Authentication, Windows Authentication y Membership. La seguridad de acceso a código (CAS, Code Access Security) pertenece al .NET Framework histórico y no constituye el mecanismo de autorización de .NET moderno.
+
+### 10.2. Validación y protección
+
+Data Annotations permite validar modelos mediante atributos como `[Required]`, `[StringLength]`, `[Range]`, `[RegularExpression]` y `[EmailAddress]`. La validación del servidor sigue siendo necesaria aunque el navegador valide los datos.
+
+| Riesgo | Control |
+| --- | --- |
+| Inyección SQL | Parámetros ADO.NET y consultas EF correctamente parametrizadas. |
+| XSS | Codificación de Razor; evitar salida HTML sin escape de datos externos. |
+| CSRF | Antiforgery cuando se utilizan credenciales enviadas automáticamente. |
+| Robo de sesión | HTTPS, expiración y configuración apropiada de cookies. |
+| Acceso no autorizado | Políticas y permisos sobre cada recurso. |
+| Credenciales expuestas | User Secrets solo para desarrollo; almacén seguro en producción. |
+
+OAuth 2.0 es un marco de autorización delegada; OpenID Connect añade una capa de identidad. JWT es un formato de token, no un protocolo de autenticación por sí solo. CORS controla el acceso desde orígenes web distintos y no sustituye a la autorización del servidor.
+
+## 11. Correspondencias entre plataformas
+
+| Java / Jakarta EE | C# / .NET |
+| --- | --- |
+| JDK | .NET SDK |
+| JVM / bytecode | CLR / CIL |
+| Maven, Gradle | MSBuild, NuGet y CLI dotnet |
+| CDI, EJB | DI y servicios de aplicación |
+| Servlet, Filter | Endpoints y middleware |
+| JSP, Faces | Razor, Razor Pages, MVC o Blazor |
+| Jakarta REST | ASP.NET Core Web API, Minimal APIs |
+| JDBC | ADO.NET |
+| Jakarta Persistence (JPA), Hibernate ORM | Entity Framework Core |
+| EntityManager | DbContext |
+| JPQL, Criteria | LINQ con proveedor |
+| Jakarta Transactions | Transacciones .NET y proveedores |
+| Jakarta Security | Authentication, Authorization e Identity |
+| Swing, JavaFX | Windows Forms, WPF, .NET MAUI |
+
+Las tecnologías ORM correspondientes son Jakarta Persistence y Entity Framework Core. Las correspondencias son funcionales, no equivalencias exactas de API: JPA es una especificación con varias implementaciones, mientras que EF Core es un ORM concreto; Jakarta EE define una plataforma empresarial de especificaciones, mientras que .NET integra un runtime, bibliotecas y frameworks de aplicación.
+
+## Fuentes normativas y oficiales
+
+- [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).
+- [Oracle: Java SE 17, especificación del lenguaje](https://docs.oracle.com/javase/specs/jls/se17/html/index.html).
+- [Oracle: Java SE 17, especificación de la máquina virtual](https://docs.oracle.com/javase/specs/jvms/se17/html/index.html).
+- [Oracle: Java SE 17, documentación de APIs](https://docs.oracle.com/en/java/javase/17/docs/api/index.html).
+- [Oracle: tutorial de JDBC](https://docs.oracle.com/javase/tutorial/jdbc/).
+- [Oracle: herramientas JDK 17](https://docs.oracle.com/en/java/javase/17/docs/specs/man/index.html).
+- [Oracle: herramientas y componentes retirados del JDK](https://docs.oracle.com/en/java/javase/17/migrate/removed-tools-and-components.html).
+- [OpenJDK: JEP 444, Virtual Threads](https://openjdk.org/jeps/444).
+- [Dev.java: aprendizaje del lenguaje Java](https://dev.java/learn/).
+- [Apache Maven: documentación](https://maven.apache.org/guides/).
+- [Gradle: documentación](https://docs.gradle.org/current/userguide/userguide.html).
+- [OpenJFX: documentación de JavaFX](https://openjfx.io/).
+- [Eclipse Foundation: especificaciones Jakarta EE](https://jakarta.ee/specifications/).
+- [Eclipse Foundation: Jakarta EE Platform 10](https://jakarta.ee/specifications/platform/10/).
+- [Eclipse Foundation: Jakarta EE Platform 11](https://jakarta.ee/specifications/platform/11/).
+- [Eclipse Foundation: tutorial Jakarta EE](https://jakarta.ee/learn/docs/jakartaee-tutorial/current/index.html).
+- [Eclipse Foundation: Jakarta Persistence 3.1](https://jakarta.ee/specifications/persistence/3.1/).
+- [Eclipse Foundation: especificación Jakarta Persistence 3.1](https://jakarta.ee/specifications/persistence/3.1/jakarta-persistence-spec-3.1).
+- [MicroProfile 7.1](https://microprofile.io/releases/7-1/).
+- [ECMA-334: C#](https://ecma-international.org/publications-and-standards/standards/ecma-334/).
+- [ECMA-335: CLI](https://ecma-international.org/publications-and-standards/standards/ecma-335/).
+- [Microsoft Learn: introducción a .NET](https://learn.microsoft.com/en-us/dotnet/core/introduction).
+- [Microsoft Learn: implementaciones de .NET](https://learn.microsoft.com/en-us/dotnet/fundamentals/implementations).
+- [Microsoft Learn: .NET 10](https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-10/overview).
+- [Microsoft Learn: lenguaje C#](https://learn.microsoft.com/en-us/dotnet/csharp/).
+- [Microsoft Learn: Common Language Runtime](https://learn.microsoft.com/en-us/dotnet/standard/clr).
+- [Microsoft Learn: LINQ](https://learn.microsoft.com/en-us/dotnet/csharp/linq/).
+- [Microsoft Learn: ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/).
+- [Microsoft Learn: inyección de dependencias en .NET](https://learn.microsoft.com/en-us/dotnet/core/extensions/dependency-injection).
+- [Microsoft Learn: ADO.NET](https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/).
+- [Microsoft Learn: Entity Framework Core](https://learn.microsoft.com/en-us/ef/core/).
+- [Microsoft Learn: seguridad en ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/security/).
+- [Microsoft Learn: Windows Forms](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/).
+- [Microsoft Learn: WPF](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/).
+- [Microsoft Learn: .NET MAUI](https://learn.microsoft.com/en-us/dotnet/maui/).
+- [Microsoft Learn: Visual Basic](https://learn.microsoft.com/en-us/dotnet/visual-basic/).
+- [Microsoft Learn: Entity Framework 6](https://learn.microsoft.com/en-us/ef/ef6/).
+- [Oracle: organización de paquetes Java](https://docs.oracle.com/javase/tutorial/java/package/packages.html).
+- [Microsoft Learn: estructura de un programa C#](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure).
+- [Microsoft Learn: bibliotecas principales de .NET](https://learn.microsoft.com/en-us/dotnet/standard/class-library-overview).
+- [Oracle: Java SE 17, java.util.concurrent](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/concurrent/package-summary.html).
+- [Oracle: Java SE 17, ProcessBuilder](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/ProcessBuilder.html).
+- [Microsoft Learn: primitivas de sincronización](https://learn.microsoft.com/en-us/dotnet/standard/threading/overview-of-synchronization-primitives).
+- [Microsoft Learn: biblioteca paralela de tareas](https://learn.microsoft.com/en-us/dotnet/standard/parallel-programming/task-parallel-library-tpl).
+- [Microsoft Learn: Semaphore y SemaphoreSlim](https://learn.microsoft.com/en-us/dotnet/standard/threading/semaphore-and-semaphoreslim).
+- [Oracle: API Java SE, java.time](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/time/package-summary.html).
+- [Microsoft Learn: vinculaciones let en F#](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/functions/let-bindings).
+- [Microsoft Learn: terminología de Entity Framework](https://learn.microsoft.com/en-us/ef/ef6/resources/glossary).
+- [Oracle: ServerSocket](https://docs.oracle.com/en/java/javase/26/docs/api/java.base/java/net/ServerSocket.html).
+- [Jakarta Pages](https://jakarta.ee/specifications/pages/).
+- [Apache CXF: JAX-WS](https://cxf.apache.org/docs/jax-ws.html).
+- [JDOM: documentación](https://www.jdom.org/docs/apidocs/).
+- [Microsoft Learn: System.Collections](https://learn.microsoft.com/en-us/dotnet/api/system.collections).
+- [Microsoft Learn: Console.ReadLine](https://learn.microsoft.com/en-us/dotnet/api/system.console.readline).
+- [Microsoft Learn: SqlDataReader](https://learn.microsoft.com/en-us/dotnet/api/microsoft.data.sqlclient.sqldatareader).
+- [Spring Boot 3.2 — Getting Started](https://docs.spring.io/spring-boot/docs/3.2.x/reference/html/getting-started.html).
+- [Microsoft Learn — AssemblyLoadContext](https://learn.microsoft.com/es-es/dotnet/core/dependency-loading/understanding-assemblyloadcontext).
+- [Apache Tomcat — Lifecycle listeners](https://tomcat.apache.org/tomcat-10.1-doc/config/listeners.html).
+- [Microsoft Learn — Logging in .NET](https://learn.microsoft.com/en-us/dotnet/core/extensions/logging).
+- [Java SE 25 — InitialContext](https://docs.oracle.com/en/java/javase/25/docs/api/java.naming/javax/naming/InitialContext.html).
+- [Apache HttpComponents](https://hc.apache.org/).
+- [Apache Commons IO](https://commons.apache.org/proper/commons-io/).
+- [Eclipse Foundation: Jakarta EE 11, novedades](https://jakarta.ee/release/11/).
+- [Eclipse Foundation: Jakarta Persistence 3.2](https://jakarta.ee/specifications/persistence/3.2/).
+- [Microsoft Learn: versiones del lenguaje C#](https://learn.microsoft.com/dotnet/csharp/language-reference/language-versioning).
+- [Microsoft Learn: versiones y soporte de .NET](https://learn.microsoft.com/en-us/dotnet/core/releases-and-support).
+- [Microsoft Learn: middleware de ASP.NET Core](https://learn.microsoft.com/aspnet/core/fundamentals/middleware).

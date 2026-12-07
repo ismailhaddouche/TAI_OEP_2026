@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="960" viewBox="0 0 680 960" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque III, tema 7</title>
+<desc id="descripcion">HTML, CSS, XML, DTD, XSD, XPath, XSLT, JavaScript, PHP y aplicaciones multiplataforma.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000;font-size:13.6px}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:14px;font-weight:bold;fill:#174A9C}.detalle{font-size:12.8px}</style>
+<rect width="680" height="960" fill="#FFFFFF"/>
+<rect x="1" y="4" width="678" height="312" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="21" class="grupo">HTML Y CSS</text>
+<rect x="5" y="28" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="45" class="categoria">1–2. HTML y estructura</text>
+<text x="12" y="62" class="detalle">HTML: SGML → HTML Living Standard</text>
+<text x="12" y="77" class="detalle">WHATWG · DOCTYPE: modo estándar</text>
+<text x="12" y="92" class="detalle">head: metadatos · body: contenido</text>
+<text x="12" y="107" class="detalle">main: contenido dominante · article: autónomo</text>
+<text x="12" y="122" class="detalle">figure / figcaption · details / summary</text>
+<text x="12" y="137" class="detalle">srcset: candidatos · track: subtítulos</text>
+<text x="12" y="152" class="detalle">data-*: datos accesibles con dataset</text>
+<rect x="342.5" y="28" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="45" class="categoria">2. Formularios y tablas</text>
+<text x="349.5" y="62" class="detalle">name: clave enviada · id: identificador</text>
+<text x="349.5" y="77" class="detalle">label: etiqueta · fieldset / legend: grupo</text>
+<text x="349.5" y="92" class="detalle">datalist: sugerencias · select: opciones</text>
+<text x="349.5" y="107" class="detalle">disabled: no envía · readonly: sí envía</text>
+<text x="349.5" y="122" class="detalle">pattern: expresión regular · required</text>
+<text x="349.5" y="137" class="detalle">multipart/form-data: archivos POST</text>
+<text x="349.5" y="152" class="detalle">rowspan: filas · colspan: columnas</text>
+<rect x="5" y="171" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="188" class="categoria">3. Selectores y cascada</text>
+<text x="12" y="205" class="detalle">#id · .clase · [atributo] · tipo</text>
+<text x="12" y="220" class="detalle">Espacio: descendiente · &gt;: hijo directo</text>
+<text x="12" y="235" class="detalle">+: hermano inmediato · ~: posteriores</text>
+<text x="12" y="250" class="detalle">Pseudoclase: :first-child · :has()</text>
+<text x="12" y="265" class="detalle">Pseudoelemento: ::before · ::after</text>
+<text x="12" y="280" class="detalle">Especificidad: ID, clase, tipo · :where(): 0</text>
+<text x="12" y="295" class="detalle">@layer · @supports · var(--propiedad)</text>
+<rect x="342.5" y="171" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="188" class="categoria">4. Maquetación y adaptación</text>
+<text x="349.5" y="205" class="detalle">Caja: contenido, padding, borde, margen</text>
+<text x="349.5" y="220" class="detalle">border-box: incluye padding y borde</text>
+<text x="349.5" y="235" class="detalle">position: static, relative, absolute, fixed, sticky</text>
+<text x="349.5" y="250" class="detalle">z-index: apilamiento · rem: fuente raíz</text>
+<text x="349.5" y="265" class="detalle">Flexbox: un eje · Grid: dos dimensiones</text>
+<text x="349.5" y="280" class="detalle">justify-content · flex-wrap · fr · minmax()</text>
+<text x="349.5" y="295" class="detalle">@media: responsive · @keyframes: animación</text>
+<rect x="1" y="322" width="678" height="312" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="339" class="grupo">XML Y TECNOLOGÍAS DERIVADAS</text>
+<rect x="5" y="346" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="363" class="categoria">5. XML y namespaces</text>
+<text x="12" y="380" class="detalle">XML 1.0 (W3C, 1998) · deriva de SGML</text>
+<text x="12" y="395" class="detalle">Bien formado: raíz única, anidación correcta</text>
+<text x="12" y="410" class="detalle">Válido: cumple DTD o esquema</text>
+<text x="12" y="425" class="detalle">CDATA: texto sin interpretar marcado</text>
+<text x="12" y="440" class="detalle">amp, lt, gt, quot, apos: entidades</text>
+<text x="12" y="455" class="detalle">xmlns: namespace predeterminado</text>
+<text x="12" y="470" class="detalle">No se aplica a atributos sin prefijo</text>
+<rect x="342.5" y="346" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="363" class="categoria">6. DTD y XSD</text>
+<text x="349.5" y="380" class="detalle">DTD: ELEMENT, ATTLIST, ENTITY</text>
+<text x="349.5" y="395" class="detalle">ID: único · IDREF: referencia · #REQUIRED</text>
+<text x="349.5" y="410" class="detalle">XSD: tipos simples y complejos</text>
+<text x="349.5" y="425" class="detalle">sequence: orden · choice: alternativa</text>
+<text x="349.5" y="440" class="detalle">all: cualquier orden (límites XSD 1.0)</text>
+<text x="349.5" y="455" class="detalle">minOccurs/maxOccurs · unbounded</text>
+<text x="349.5" y="470" class="detalle">enumeration · maxExclusive · xs:assert (1.1)</text>
+<rect x="5" y="489" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="506" class="categoria">6–7. Esquemas y XPath</text>
+<text x="12" y="523" class="detalle">xs:key: presencia y unicidad · xs:keyref</text>
+<text x="12" y="538" class="detalle">xs:import: otro namespace · mixed: texto</text>
+<text x="12" y="553" class="detalle">XPath: rutas y nodos · índices desde 1</text>
+<text x="12" y="568" class="detalle">/: raíz o paso · //: descendientes</text>
+<text x="12" y="583" class="detalle">@id: atributo · [ ]: predicado</text>
+<text x="12" y="598" class="detalle">ancestor-or-self · following-sibling</text>
+<text x="12" y="613" class="detalle">normalize-space() · XPath 3.1: mapas y arrays</text>
+<rect x="342.5" y="489" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="506" class="categoria">8. Transformación y formatos</text>
+<text x="349.5" y="523" class="detalle">XSLT: transforma · XSL-FO: paginación</text>
+<text x="349.5" y="538" class="detalle">apply-templates: aplica plantillas</text>
+<text x="349.5" y="553" class="detalle">choose / when / otherwise: alternativas</text>
+<text x="349.5" y="568" class="detalle">XQuery: FLWOR · SAX: eventos · DOM: árbol</text>
+<text x="349.5" y="583" class="detalle">StAX: pull · JAXB: vinculación objetos/XML</text>
+<text x="349.5" y="598" class="detalle">MathML: matemáticas · SVG: vectorial</text>
+<text x="349.5" y="613" class="detalle">Schematron: aserciones · JSON Schema</text>
+<rect x="1" y="640" width="678" height="312" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="657" class="grupo">JAVASCRIPT, SERVIDOR Y MULTIPLATAFORMA</text>
+<rect x="5" y="664" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="681" class="categoria">9. JavaScript y motores</text>
+<text x="12" y="698" class="detalle">Chrome/Edge: Blink/V8 · Firefox: Gecko</text>
+<text x="12" y="713" class="detalle">Firefox: SpiderMonkey · Safari: WebKit/JSC</text>
+<text x="12" y="728" class="detalle">ECMA-262 · ES2015: let, const, clases</text>
+<text x="12" y="743" class="detalle">ES2017: async/await · ?? solo nulos</text>
+<text x="12" y="758" class="detalle">TDZ: ReferenceError · === sin coerción</text>
+<text x="12" y="773" class="detalle">splice: modifica · filter: nuevo array</text>
+<text x="12" y="788" class="detalle">findIndex: índice o −1 · Object.entries: pares</text>
+<rect x="342.5" y="664" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="681" class="categoria">9. DOM, eventos y almacenamiento</text>
+<text x="349.5" y="698" class="detalle">querySelector: primer elemento coincidente</text>
+<text x="349.5" y="713" class="detalle">preventDefault: cancela acción predeterminada</text>
+<text x="349.5" y="728" class="detalle">defer: tras análisis · async: cuando listo</text>
+<text x="349.5" y="743" class="detalle">Promise.any: primer cumplimiento</text>
+<text x="349.5" y="758" class="detalle">XHR 2: HEADERS_RECEIVED · Fetch: API</text>
+<text x="349.5" y="773" class="detalle">sessionStorage: origen y contexto superior</text>
+<text x="349.5" y="788" class="detalle">IndexedDB: objetos · Service Worker: red</text>
+<rect x="5" y="807" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="824" class="categoria">10. Servidor y PHP</text>
+<text x="12" y="841" class="detalle">CGI: interfaz · FastCGI: reutiliza procesos</text>
+<text x="12" y="856" class="detalle">TypeScript: tsc · PHP: Composer</text>
+<text x="12" y="871" class="detalle">MEAN: MongoDB, Express, Angular, Node.js</text>
+<text x="12" y="886" class="detalle">MySQLi: acceso a MySQL · mysqli_fetch_assoc</text>
+<text x="12" y="901" class="detalle">asort: valores ascendentes, conserva claves</text>
+<text x="12" y="916" class="detalle">insteadof: conflictos de traits</text>
+<text x="12" y="931" class="detalle">PHP-FPM: pools · htmlspecialchars: escape</text>
+<rect x="342.5" y="807" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="824" class="categoria">11. Multiplataforma</text>
+<text x="349.5" y="841" class="detalle">PWA: manifest, Service Worker, caché</text>
+<text x="349.5" y="856" class="detalle">Angular: TypeScript · React: biblioteca UI</text>
+<text x="349.5" y="871" class="detalle">Flutter: Dart · React Native: JS/TS</text>
+<text x="349.5" y="886" class="detalle">Ionic/Capacitor: híbridas · .NET MAUI</text>
+<text x="349.5" y="901" class="detalle">Mobile-first: estilos para pantallas estrechas</text>
+<text x="349.5" y="916" class="detalle">Progressive enhancement: añadir capacidades</text>
+<text x="349.5" y="931" class="detalle">Material Design: sistema de diseño de Google</text>
+</svg>

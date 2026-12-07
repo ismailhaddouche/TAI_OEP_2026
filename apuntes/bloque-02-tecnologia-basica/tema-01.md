@@ -1,0 +1,1409 @@
+# Tema 1. Informática básica. Representación y comunicación de la información: elementos constitutivos de un sistema de información. Características y funciones. Arquitectura de ordenadores. Componentes internos de los equipos microinformáticos.
+
+**Bloque II. Tecnología básica**
+
+## 1. Informática básica
+
+La <u>informática</u> estudia el tratamiento automático de la información. Un ordenador es una máquina programable que recibe, almacena y procesa datos.
+
+### 1.1. Datos, información y tratamiento
+
+| Concepto | Definición |
+| --- | --- |
+| Dato | Representación de un hecho, valor o símbolo susceptible de tratamiento. |
+| Información | Datos interpretados en un contexto que les atribuye significado. |
+| Instrucción | Operación codificada que puede ejecutar un procesador. |
+| Programa | Conjunto organizado de instrucciones destinado a realizar una tarea. |
+| Algoritmo | Secuencia finita y definida de operaciones para resolver un problema. |
+
+Tratamiento automático: captura, validación, transformación, almacenamiento, recuperación y comunicación de datos. La salida puede ser una nueva entrada.
+
+### 1.2. Hardware, software y firmware
+
+| Elemento | Función y ejemplos |
+| --- | --- |
+| Hardware | Componentes físicos: procesador, memoria, placa base y dispositivos. |
+| Software de sistema | Sistema operativo, controladores y utilidades que gestionan recursos. |
+| Software de aplicación | Programas destinados a tareas de los usuarios. |
+| Software de desarrollo | Compiladores, intérpretes, depuradores y herramientas de programación. |
+| Firmware | Software de bajo nivel, almacenado habitualmente en memoria no volátil, que inicializa o controla un dispositivo. |
+
+El firmware no volátil puede actualizarse. Los controladores permiten al SO utilizar los dispositivos; no son firmware.
+
+### 1.3. Clasificación de los sistemas de computación
+
+| Sistema | Características |
+| --- | --- |
+| Superordenador | Computación de altas prestaciones, con gran capacidad de procesamiento paralelo. |
+| Mainframe | Gran capacidad de E/S, transacciones, fiabilidad y concurrencia. |
+| Servidor | Proporciona recursos o servicios a otros sistemas. |
+| Estación de trabajo | Equipo destinado a aplicaciones profesionales de cálculo o diseño. |
+| Ordenador personal (PC, Personal Computer) | Equipo de propósito general diseñado para el uso individual, como un ordenador de sobremesa (desktop) o portátil (laptop o notebook). |
+| Sistema embebido | Computación integrada en un producto con una función concreta. |
+| Dispositivo móvil | Equipo de uso móvil, como un teléfono inteligente o una tableta, con restricciones de energía y tamaño. |
+
+Las categorías se solapan. Históricamente, miniordenador: equipo intermedio multiusuario; microordenador: equipo con microprocesador como CPU (p. ej., PC).
+
+Evolución histórica de la tecnología: válvulas de vacío → transistores → circuitos integrados (CI) → microprocesadores.
+
+## 2. Representación de la información
+
+### 2.1. Información analógica y digital
+
+Analógica: magnitud continua. Digital: símbolos discretos (0 y 1 en informática binaria).
+
+![Señal continua, muestras en instantes discretos y cuantificación a cuatro niveles codificados con dos bits.](../../recursos/imagenes/digitalizacion-senal.svg)
+
+La digitalización de una señal analógica comprende tres operaciones:
+
+- Muestreo: medición del valor de la señal en instantes determinados.
+- Cuantificación: asignación de cada muestra a un nivel discreto.
+- Codificación: representación de los niveles mediante símbolos, normalmente bits.
+
+### 2.2. Unidades de información
+
+| Unidad | Nombre o significado | Tamaño |
+| --- | --- | --- |
+| Bit (b) | Binary digit (dígito binario) | 1 bit: 0 o 1 |
+| Nibble | Semiocteto | 4 bits |
+| Byte (B) | Octeto | 8 bits |
+| Word | Palabra | Depende de la arquitectura |
+| Qubit | Cúbit, unidad de información cuántica | Estado cuántico de dos niveles |
+
+| Unidad decimal (SI) | Equivalencia | Unidad binaria (IEC) | Equivalencia |
+| --- | --- | --- | --- |
+| Kilobyte (kB) | 10³ B | Kibibyte (KiB) | 2¹⁰ B |
+| Megabyte (MB) | 10⁶ B | Mebibyte (MiB) | 2²⁰ B |
+| Gigabyte (GB) | 10⁹ B | Gibibyte (GiB) | 2³⁰ B |
+| Terabyte (TB) | 10¹² B | Tebibyte (TiB) | 2⁴⁰ B |
+| Petabyte (PB) | 10¹⁵ B | Pebibyte (PiB) | 2⁵⁰ B |
+| Exabyte (EB) | 10¹⁸ B | Exbibyte (EiB) | 2⁶⁰ B |
+| Zettabyte (ZB) | 10²¹ B | Zebibyte (ZiB) | 2⁷⁰ B |
+| Yottabyte (YB) | 10²⁴ B | Yobibyte (YiB) | 2⁸⁰ B |
+| Ronnabyte (RB) | 10²⁷ B | Robibyte (RiB) | 2⁹⁰ B |
+| Quettabyte (QB) | 10³⁰ B | Quebibyte (QiB) | 2¹⁰⁰ B |
+
+- SI (Sistema Internacional): cada salto multiplica por 1 000. IEC (International Electrotechnical Commission): cada salto binario multiplica por 1 024.
+- 1 kB = 1 000 B; 1 KiB = 1 024 B; 1 MiB = 1 048 576 B.
+- Para pasar a una unidad inferior, multiplicar; a una superior, dividir.
+- Ejemplo: 3 MiB = 3 × 1 024² = 3 145 728 B.
+- 100 Mbit/s ÷ 8 = 12,5 MB/s. b = bit; B = byte.
+
+Los prefijos ronna y quetta se añadieron al SI en 2022; robi y quebi se incorporaron en IEC 80000-13:2025.
+
+### 2.3. Sistemas de numeración
+
+En base b, cada cifra se multiplica por b elevada a su posición (0 para la unidad, aumentando hacia la izquierda).
+
+| Sistema | Base | Dígitos |
+| --- | --- | --- |
+| Binario | 2 | 0, 1 |
+| Octal | 8 | 0–7 |
+| Decimal | 10 | 0–9 |
+| Hexadecimal | 16 | 0–9, A–F |
+
+| Decimal | Binario | Hexadecimal |
+| --- | --- | --- |
+| 0 | `0000` | 0 |
+| 1 | `0001` | 1 |
+| 2 | `0010` | 2 |
+| 3 | `0011` | 3 |
+| 4 | `0100` | 4 |
+| 5 | `0101` | 5 |
+| 6 | `0110` | 6 |
+| 7 | `0111` | 7 |
+| 8 | `1000` | 8 |
+| 9 | `1001` | 9 |
+| 10 | `1010` | A |
+| 11 | `1011` | B |
+| 12 | `1100` | C |
+| 13 | `1101` | D |
+| 14 | `1110` | E |
+| 15 | `1111` | F |
+
+#### 2.3.1. Conversión entre bases
+
+**De decimal a binario, octal o hexadecimal**
+
+Divisiones sucesivas (enteros no negativos):
+
+1. Dividir entre la base de destino (2, 8 o 16).
+2. Anotar cociente entero y resto.
+3. Repetir con el cociente hasta que sea 0.
+4. Leer los restos de abajo arriba; en hexadecimal, 10–15 = A–F.
+
+El cero se representa como 0 en cualquier base.
+
+**Decimal a binario: 45₁₀**
+
+| División | Cociente | Resto |
+| --- | ---: | ---: |
+| 45 ÷ 2 | 22 | 1 |
+| 22 ÷ 2 | 11 | 0 |
+| 11 ÷ 2 | 5 | 1 |
+| 5 ÷ 2 | 2 | 1 |
+| 2 ÷ 2 | 1 | 0 |
+| 1 ÷ 2 | 0 | 1 |
+
+Restos de abajo arriba: **45₁₀ = 101101₂**.
+
+Método alternativo: descomposición en potencias de 2.
+
+| Potencia | 2⁵ | 2⁴ | 2³ | 2² | 2¹ | 2⁰ |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Valor | 32 | 16 | 8 | 4 | 2 | 1 |
+| Bit | 1 | 0 | 1 | 1 | 0 | 1 |
+
+De mayor a menor: 45 − 32 = 13; 16 no cabe; 13 − 8 = 5; 5 − 4 = 1; 2 no cabe; 1 − 1 = 0. Así, 45 = 32 + 8 + 4 + 1.
+
+**Decimal a octal: 45₁₀**
+
+| División | Cociente | Resto |
+| --- | ---: | ---: |
+| 45 ÷ 8 | 5 | 5 |
+| 5 ÷ 8 | 0 | 5 |
+
+Restos de abajo arriba: **45₁₀ = 55₈**.
+
+**Decimal a hexadecimal: 45₁₀**
+
+| División | Cociente | Resto |
+| --- | ---: | --- |
+| 45 ÷ 16 | 2 | 13 (D) |
+| 2 ÷ 16 | 0 | 2 |
+
+Restos de abajo arriba (13 = D): **45₁₀ = 2D₁₆**.
+
+**De binario, octal o hexadecimal a decimal**
+
+1. Numerar las posiciones desde la derecha (0, 1, 2…).
+2. Multiplicar cada cifra por base^posición (A–F = 10–15).
+3. Sumar los productos.
+
+| Conversión | Desarrollo |
+| --- | --- |
+| Binario a decimal | 101101₂ = 1 × 2⁵ + 0 × 2⁴ + 1 × 2³ + 1 × 2² + 0 × 2¹ + 1 × 2⁰ = 32 + 8 + 4 + 1 = 45₁₀ |
+| Octal a decimal | 55₈ = 5 × 8¹ + 5 × 8⁰ = 40 + 5 = 45₁₀ |
+| Hexadecimal a decimal | 2D₁₆ = 2 × 16¹ + 13 × 16⁰ = 32 + 13 = 45₁₀ |
+
+**Conversión directa entre binario, octal y hexadecimal**
+
+8 = 2³ y 16 = 2⁴: agrupar desde la derecha, añadiendo ceros a la izquierda si hace falta.
+
+- Binario a octal: grupos de tres bits: `101 101` → `5 5` → 55₈.
+- Binario a hexadecimal: grupos de cuatro bits: `0010 1101` → `2 D` → 2D₁₆.
+- Octal a binario: tres bits por cifra, incluidos ceros intermedios: 55₈ → `101 101` → 101101₂.
+- Hexadecimal a binario: cuatro bits por cifra: 2D₁₆ → `0010 1101` → 101101₂.
+- Octal ↔ hexadecimal: usar binario intermedio. 55₈ → `101 101` → `0010 1101` → 2D₁₆.
+
+**Conversión de números con parte fraccionaria**
+
+Multiplicar la fracción por la base, anotar la parte entera y repetir con la fracción restante hasta obtener 0 o la precisión deseada. Leer las cifras en orden de obtención.
+
+Ejemplo: convertir 0,625 decimal a binario.
+
+| Multiplicación | Cifra | Fracción restante |
+| --- | ---: | ---: |
+| 0,625 × 2 = 1,25 | 1 | 0,25 |
+| 0,25 × 2 = 0,5 | 0 | 0,5 |
+| 0,5 × 2 = 1,0 | 1 | 0 |
+
+Resultado: **0,625₁₀ = 0,101₂**. La conversión inversa utiliza exponentes negativos a la derecha de la coma: 1 × 2⁻¹ + 0 × 2⁻² + 1 × 2⁻³ = 0,5 + 0,125 = 0,625.
+
+Convertir ambas partes por separado: 45,625₁₀ = 101101,101₂.
+
+Entre binario, octal y hexadecimal, agrupar desde la coma hacia los extremos; completar con ceros a la izquierda de la parte entera o a la derecha de la fracción.
+
+0,625 decimal tiene representación binaria finita; 0,1 es periódica en binario. Esto explica errores de representación en coma flotante.
+
+#### 2.3.2. Aritmética binaria
+
+Se suman las columnas de derecha a izquierda. **Acarreo (carry)**: el 1 que se lleva a la columna siguiente cuando la suma alcanza 2. En decimal, 9 + 1 = 10; en binario, 1 + 1 = 10₂ (2₁₀). Se escribe 0 en la columna actual y se lleva 1 a la izquierda.
+
+| Suma | Total binario | Bit escrito | Acarreo |
+| --- | --- | --- | --- |
+| 0 + 0 | 0 | 0 | 0 |
+| 0 + 1 o 1 + 0 | 1 | 1 | 0 |
+| 1 + 1 | 10 | 0 | 1 |
+| 1 + 1 + 1 | 11 | 1 | 1 |
+
+La última fila incluye un acarreo recibido de la columna anterior.
+
+**Ejemplo: 5 + 3**
+
+```text
+Acarreos:   1 1 1 0
+            0 1 0 1  (5)
+          + 0 0 1 1  (3)
+          ---------
+            1 0 0 0  (8)
+```
+
+| Columna | Suma (incluido acarreo) | Escribir | Llevar |
+| --- | --- | --- | --- |
+| 2⁰ | 1 + 1 = 10₂ | 0 | 1 |
+| 2¹ | 0 + 1 + 1 = 10₂ | 0 | 1 |
+| 2² | 1 + 0 + 1 = 10₂ | 0 | 1 |
+| 2³ | 0 + 0 + 1 = 1₂ | 1 | 0 |
+
+Resultado: 0101₂ + 0011₂ = 1000₂ = 8₁₀. Otro ejemplo: 3 + 3 = 011₂ + 011₂ = 110₂ (suma de tres unos).
+
+**Acarreo de salida:** 1111₂ + 1₂ = 10000₂. Si solo se conservan cuatro bits, el resultado es 0000₂ y el acarreo final es 1.
+
+### 2.4. Representación de números enteros
+
+Con n bits hay 2ⁿ patrones. El mismo patrón puede tener valores distintos: por ejemplo, `11111111` vale 255 sin signo y −1 en complemento a dos. La longitud y la representación se deben conocer antes de interpretar el patrón.
+
+| Representación | Cómo se lee o se obtiene un negativo | Intervalo con n bits |
+| --- | --- | --- |
+| Sin signo | Todos los bits contribuyen al valor; no hay negativos. | De 0 a 2ⁿ − 1. |
+| Signo y magnitud | El primer bit indica el signo (1 negativo); el resto da la magnitud. | De −(2ⁿ⁻¹ − 1) a 2ⁿ⁻¹ − 1. |
+| Complemento a uno (C1) | Para cambiar el signo se invierte cada bit en su posición. | De −(2ⁿ⁻¹ − 1) a 2ⁿ⁻¹ − 1. |
+| Complemento a dos (C2) | Para cambiar el signo se invierten los bits y se suma 1, con el ancho fijado. | De −2ⁿ⁻¹ a 2ⁿ⁻¹ − 1. |
+
+Con ocho bits, +5 es `00000101` en los tres formatos con signo. Para −5 se obtiene `10000101` en signo y magnitud, `11111010` en C1 y `11111011` en C2. Invertir no significa cambiar el orden de los bits. En C1 y C2, si el primer bit es 0, el patrón se lee directamente: no se invierte ni se suma 1.
+
+Signo y magnitud y C1 tienen dos representaciones de cero. C2 solo tiene una. Con ocho bits, el patrón `10000000` representa −128 porque el primer bit pesa −128 y los demás tienen pesos positivos. El mayor positivo es `01111111` (127). Si se calcula la magnitud de −128 invirtiendo y sumando 1, el resultado se lee **sin signo**: 128.
+
+En complemento a dos, para ampliar el ancho sin cambiar el valor se repite el bit de signo a la izquierda. La extensión sin signo añade ceros.
+
+| Suma de 8 bits | Resultado | Interpretación |
+| --- | --- | --- |
+| `01111111` + `00000001` | `10000000` | 127 + 1 desborda en C2; no hay acarreo de salida. |
+| `11111111` + `00000001` | `00000000` | Hay acarreo de salida: 255 + 1 desborda sin signo; −1 + 1 no desborda en C2. |
+
+En una suma sin signo, el acarreo de salida indica desbordamiento. En C2, hay desbordamiento cuando dos operandos del mismo signo producen un resultado de signo contrario.
+
+### 2.5. Representación de números reales
+
+En coma fija, la posición de la coma está predeterminada. En <u>coma flotante</u>, el exponente permite desplazar la coma, como en la notación científica. Los campos binarios de IEEE 754 son:
+
+| Formato | Signo | Exponente | Fracción | Sesgo |
+| --- | --- | --- | --- | --- |
+| binary16 (media precisión) | 1 bit | 5 bits | 10 bits | 15 |
+| binary32 (simple precisión) | 1 bit | 8 bits | 23 bits | 127 |
+| binary64 (doble precisión) | 1 bit | 11 bits | 52 bits | 1 023 |
+
+En un valor normal, el **signo** determina si es positivo o negativo; la **fracción** se escribe detrás de un 1 implícito para formar el significando; el **exponente efectivo** es el valor del campo leído sin signo menos el sesgo. Si el exponente efectivo es positivo, la coma binaria se desplaza a la derecha; si es negativo, a la izquierda.
+
+Por ejemplo, en binary16, `1 | 10000 | 1000000000` tiene signo negativo, exponente efectivo 16 − 15 = 1 y significando 1,1₂. Al desplazar la coma un lugar a la derecha se obtiene 11₂. El valor es −3. El signo del número y el signo del exponente son independientes.
+
+El exponente de todo ceros se reserva para ceros y subnormales; el de todo unos, para infinitos (fracción cero) y NaN (Not a Number). La regla del 1 implícito no se aplica a estos patrones. La precisión es finita: valores como 0,1 se almacenan redondeados.
+
+### 2.6. Otros códigos numéricos y orden de bytes
+
+| Código o concepto | Características |
+| --- | --- |
+| BCD (Binary-Coded Decimal) | Codifica cada cifra decimal por separado mediante cuatro bits en su forma 8421. |
+| Código Gray | Dos valores consecutivos de la secuencia difieren en un solo bit; reduce la ambigüedad de las transiciones, pero no corrige errores. |
+| Big-endian | Almacena el byte más significativo en la dirección de memoria más baja. |
+| Little-endian | Almacena el byte menos significativo en la dirección más baja. |
+
+El número decimal 45 se representa en BCD como `0100 0101`, mientras su representación binaria ordinaria es `0010 1101` con ocho bits.
+
+Para el valor hexadecimal de 32 bits `0x12345678`, almacenado a partir de una dirección A:
+
+| Orden | A | A + 1 | A + 2 | A + 3 |
+| --- | --- | --- | --- | --- |
+| Big-endian | 12 | 34 | 56 | 78 |
+| Little-endian | 78 | 56 | 34 | 12 |
+
+El orden de bytes no implica invertir los bits dentro de cada byte.
+
+Aiken (2421) y exceso a 3 también codifican cada cifra por separado. El primero utiliza los pesos 2, 4, 2 y 1 con una asignación fija; en el segundo se suma 3 a la cifra antes de escribirla en binario. Ambos son autocomplementarios: invertir los bits da el código de la cifra que falta para llegar a 9.
+
+### 2.7. Codificación de caracteres
+
+| Código | Características |
+| --- | --- |
+| ASCII (American Standard Code for Information Interchange) | Código de 7 bits con 128 posiciones, incluidos caracteres de control. |
+| ISO/IEC 8859 | Familia de codificaciones de un byte para distintos repertorios de caracteres. |
+| EBCDIC (Extended Binary Coded Decimal Interchange Code) | Familia de códigos de 8 bits empleada en sistemas IBM. |
+| Unicode | Repertorio de caracteres y puntos de código, representable mediante diversas formas de codificación. |
+
+Unicode asigna puntos de código; UTF (Unicode Transformation Format) los representa en unidades de código.
+
+| Forma | Unidad de código | Longitud de un valor escalar Unicode |
+| --- | --- | --- |
+| UTF-8 | 8 bits | 1–4 bytes. |
+| UTF-16 | 16 bits | 2 o 4 bytes. |
+| UTF-32 | 32 bits | 4 bytes. |
+
+UTF-8 conserva ASCII. UTF-16 usa pares de sustitutos fuera del plano multilingüe básico (BMP). Un carácter visible puede combinar varios puntos de código.
+
+UTF-8: U+0000–U+007F = 1 B; U+0080–U+07FF = 2 B; U+0800–U+FFFF = 3 B (excepto sustitutos); U+10000–U+10FFFF = 4 B. A (1 B) + ñ (2 B) + € (3 B) = 6 B.
+
+BOM (Byte Order Mark): orden de bytes en UTF-16/32; firma opcional en UTF-8.
+
+ASCII: controles 0–31 y 127; espacio e imprimibles 32–126. La paridad no pertenece a ASCII.
+
+ISO/IEC 8859-1 (Latin-1): tildes y ñ, sin euro; 8859-15 (Latin-9) incluye €. Windows-1252 difiere de Latin-1, especialmente en 80–9F hexadecimal.
+
+ISO/IEC 10646: UCS (Universal Coded Character Set), coordinado con Unicode. UTF son codificaciones, no repertorios independientes.
+
+#### 2.7.1. Formatos de intercambio
+
+Base64 (RFC 4648): 3 octetos (24 bits) → 4 símbolos de 6 bits (A–Z, a–z, 0–9, +, /). Relleno final: uno o dos `=` si faltan octetos. Longitud = 4 × ⌈n/3⌉ caracteres para n bytes (redondeo hacia arriba). Aumenta el tamaño ≈ 1/3; no cifra ni comprime. base64url sustituye + y / por - y _. Ejemplo: «TAI» → `VEFJ`.
+
+ISO 8601: fechas y horas: `2030-04-15T09:30:00Z` (T separa fecha y hora; Z indica UTC).
+
+### 2.8. Representación de imágenes, sonido y vídeo
+
+| Información | Elementos de representación |
+| --- | --- |
+| Imagen de mapa de bits | Píxeles, dimensiones, profundidad de color y canales. |
+| Imagen vectorial | Figuras geométricas, coordenadas y propiedades gráficas. |
+| Sonido digital | Muestras, frecuencia de muestreo, profundidad de bits y canales. |
+| Vídeo digital | Sucesión de imágenes, resolución, frecuencia de fotogramas y codificación audiovisual. |
+
+![La misma figura representada por una cuadrícula de píxeles y por un círculo definido geométricamente.](../../recursos/imagenes/mapa-bits-vector.svg)
+
+RGB de 24 bits: 8 bits por canal (rojo, verde, azul).
+
+Tamaño sin compresión (B) = anchura × altura × bits por píxel / 8 (sin cabeceras ni relleno). Ejemplo: 1 024 × 768 × 24 / 8 = 2 359 296 B = 2,25 MiB.
+
+PCM (Pulse-Code Modulation): tasa binaria = frecuencia de muestreo × bits por muestra × canales. Ejemplo: 44,1 kHz × 16 × 2 = 1 411 200 bit/s (sin cabeceras).
+
+Teorema de muestreo: para reconstrucción ideal de una señal limitada en banda, frecuencia de muestreo superior al doble de la máxima frecuencia.
+
+| Compresión | Características |
+| --- | --- |
+| Sin pérdida | Permite recuperar los datos originales exactamente. |
+| Con pérdida | Descarta información según criterios perceptuales o de aproximación; la reconstrucción puede diferir del original. |
+
+Huffman: códigos de longitud variable, más cortos para símbolos frecuentes y sin prefijos ambiguos. DEFLATE (gzip) combina LZ77 y Huffman.
+
+### 2.9. Álgebra de Boole y puertas lógicas
+
+El álgebra de Boole opera con valores binarios. Las puertas lógicas implementan estas operaciones mediante circuitos.
+
+| Operación | Resultado |
+| --- | --- |
+| NOT | Invierte el valor de entrada. |
+| AND | Vale 1 si todas sus entradas valen 1. |
+| OR | Vale 1 si al menos una entrada vale 1. |
+| XOR | Para dos entradas, vale 1 si son diferentes. |
+| NAND | Negación de AND. |
+| NOR | Negación de OR. |
+| XNOR | Para dos entradas, vale 1 si son iguales. |
+
+| A | B | AND | OR | XOR | NAND | NOR | XNOR |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 |
+| 0 | 1 | 0 | 1 | 1 | 1 | 0 | 0 |
+| 1 | 0 | 0 | 1 | 1 | 1 | 0 | 0 |
+| 1 | 1 | 1 | 1 | 0 | 0 | 0 | 1 |
+
+La negación de 0 es 1 y la negación de 1 es 0. Las leyes de De Morgan establecen que NOT(A AND B) equivale a (NOT A) OR (NOT B), y NOT(A OR B) equivale a (NOT A) AND (NOT B).
+
+NAND y NOR son puertas universales: cada una permite construir las demás funciones lógicas básicas.
+
+Los circuitos combinacionales producen salidas determinadas por las entradas actuales, como sumadores, multiplexores y decodificadores. Los circuitos secuenciales incorporan estado, como biestables, registros y contadores.
+
+![Símbolos de las puertas AND, OR, NOT, NAND, NOR y XOR con sus expresiones booleanas.](../../recursos/imagenes/puertas-logicas-simbolos.svg)
+
+## 3. Comunicación de la información
+
+### 3.1. Elementos del proceso de comunicación
+
+**Modelo funcional de comunicación**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    A["Fuente de información"] -->|Mensaje| B["Emisor y codificador"]
+    B -->|Señal transmitida| C["Canal"]
+    N["Ruido e interferencias"] -.->|Perturbación| C
+    C -->|Señal recibida| D["Receptor y decodificador"]
+    D -->|Mensaje recuperado| E["Destino"]
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class A principal;
+    class B,C,D categoria;
+    class N,E detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
+| Elemento | Función |
+| --- | --- |
+| Emisor | Genera o adapta la información para transmitirla. |
+| Mensaje | Contenido comunicado. |
+| Código | Conjunto de símbolos y reglas de representación. |
+| Canal | Medio físico o lógico por el que circula la señal. |
+| Receptor | Recibe e interpreta la señal. |
+| Protocolo | Reglas que coordinan el intercambio de información. |
+| Ruido | Perturbación que puede alterar la señal. |
+
+### 3.2. Modalidades de transmisión
+
+| Modalidad | Características |
+| --- | --- |
+| Simplex | Comunicación en un único sentido. |
+| Half-duplex | Comunicación en ambos sentidos, pero no simultáneamente. |
+| Full-duplex | Comunicación simultánea en ambos sentidos. |
+| Serie | Los bits se transmiten sucesivamente por un canal o carril. |
+| Paralela | Se transmiten varios bits simultáneamente por varias líneas. |
+| Síncrona | Emisor y receptor mantienen una referencia de temporización para interpretar los datos. |
+| Asíncrona | La sincronización puede establecerse para cada unidad de transmisión, como mediante bits de inicio y parada. |
+
+Criterios independientes: sentido, organización de bits y temporización (p. ej., serie full-duplex).
+
+### 3.3. Velocidad, latencia y capacidad
+
+| Magnitud | Significado |
+| --- | --- |
+| Tasa binaria | Bits transmitidos por unidad de tiempo (bit/s). |
+| Tasa de símbolos | Símbolos por segundo: Bd (baudio). |
+| Ancho de banda de señal | Intervalo de frecuencias utilizado, expresado en Hz. |
+| Latencia | Retardo de una operación; s, ms, µs o ns. |
+| Rendimiento efectivo (throughput) | Datos útiles por unidad de tiempo: bit/s o B/s. |
+
+R = fₛ × log₂ M, con M símbolos (potencia de dos), log₂ M bits/símbolo y fₛ símbolos/s. Codificación, corrección y cabeceras reducen la tasa útil.
+
+Tiempo ideal (s) = tamaño (bits) / tasa (bit/s). En la práctica se añaden propagación, procesamiento y espera.
+
+### 3.4. Detección y corrección de errores
+
+| Mecanismo | Función |
+| --- | --- |
+| Bit de paridad | Añade un bit para que el número de unos sea par o impar. Detecta un número impar de inversiones, pero no localiza por sí solo los errores. |
+| Suma de comprobación (checksum) | Calcula un valor de control sobre un conjunto de datos. |
+| CRC (Cyclic Redundancy Check) | Utiliza un cálculo polinómico binario para detectar errores. |
+| Código de Hamming | Añade redundancia estructurada para localizar y corregir determinados errores. |
+| Retransmisión | Solicita o repite datos cuando se detectan pérdidas o errores. |
+
+La detección de errores accidentales no garantiza autenticidad ni sustituye una firma digital.
+
+Hamming (distancia mínima 3): corrige 1 bit. Hamming extendido añade paridad global: SECDED (Single Error Correction, Double Error Detection), corrige 1 y detecta 2 bits. Reed-Solomon corrige errores de símbolos, incluidos errores en ráfaga.
+
+Hash criptográfico: resumen de longitud definida; comprueba integridad frente a una referencia fiable, no autenticidad por sí solo.
+
+## 4. Sistemas de información
+
+### 4.1. Concepto y elementos constitutivos
+
+Un <u>sistema de información</u> organiza recursos tecnológicos, humanos y organizativos para obtener, tratar, almacenar y distribuir información.
+
+| Elemento | Función |
+| --- | --- |
+| Personas | Usuarios, gestores, responsables y personal técnico. |
+| Datos | Materia prima que se captura, organiza y transforma. |
+| Procedimientos | Reglas y métodos de actuación. |
+| Hardware | Infraestructura física de tratamiento y almacenamiento. |
+| Software | Aplicaciones y programas que automatizan operaciones. |
+| Comunicaciones | Recursos para intercambiar información entre componentes y usuarios. |
+
+Sistema informático: parte tecnológica del sistema de información.
+
+### 4.2. Funciones y ciclo de la información
+
+**Funciones de un sistema de información**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    A[/"Entrada de datos"/] --> B["Tratamiento<br/>· Validación<br/>· Transformación"]
+    B <--> D[("Almacenamiento<br/>Datos y resultados")]
+    B --> C[/"Salida de información"/]
+    C --> E["Usuarios y decisiones"]
+    E -.->|Retroalimentación| A
+    F["Control y seguridad<br/>Función transversal"] -.-> A
+    F -.-> B
+    F -.-> C
+    F -.-> D
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class A principal;
+    class B,C,D categoria;
+    class E,F detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
+Entrada: datos internos o externos. Tratamiento: validación, ordenación y transformación. Almacenamiento: conservación. Salida: comunicación. Retroalimentación: ajuste según resultados. Control y seguridad transversales.
+
+### 4.3. Características y calidad de la información
+
+| Característica | Significado |
+| --- | --- |
+| Exactitud | Correspondencia con los hechos representados. |
+| Integridad | Conservación de la información completa y sin alteraciones no autorizadas. |
+| Pertinencia | Adecuación al objetivo y las necesidades del usuario. |
+| Oportunidad | Disponibilidad en el momento requerido. |
+| Accesibilidad | Posibilidad de obtener y utilizar la información por sus destinatarios autorizados. |
+| Consistencia | Coherencia entre valores, registros y reglas de tratamiento. |
+| Confidencialidad | Acceso limitado a sujetos autorizados. |
+
+Propiedades: fiabilidad, disponibilidad (componentes y recuperación), capacidad, escalabilidad, mantenibilidad, interoperabilidad y seguridad.
+
+### 4.4. Tipos de sistemas de información
+
+| Tipo | Función principal |
+| --- | --- |
+| TPS (Transaction Processing System) | Procesamiento de operaciones y transacciones habituales. |
+| MIS (Management Information System) | Información periódica para gestión y seguimiento. |
+| DSS (Decision Support System) | Apoyo al análisis de alternativas y decisiones. |
+| EIS/ESS (Executive Information/Support System) | Información agregada para la dirección estratégica. |
+| ERP (Enterprise Resource Planning) | Integración de procesos y recursos de una organización. |
+| CRM (Customer Relationship Management) | Gestión de las relaciones con clientes o usuarios. |
+| BI (Business Intelligence) | Integración, análisis y presentación de datos para obtener información. |
+
+Las categorías pueden coexistir. OLTP (Online Transaction Processing): procesamiento de transacciones operativas. OLAP (Online Analytical Processing): consultas analíticas y agregaciones, habitualmente multidimensionales.
+
+## 5. Arquitectura de ordenadores
+
+### 5.1. Arquitectura y organización
+
+<u>Arquitectura de ordenador</u>: organización y características funcionales. ISA (Instruction Set Architecture): interfaz software-procesador (instrucciones, registros, formatos y direccionamiento).
+
+Microarquitectura: implementación interna de una ISA (cachés, unidades de ejecución y segmentación).
+
+32/64 bits: tamaño habitual de registros generales y operandos, no necesariamente de instrucciones, buses o direcciones.
+
+### 5.2. Arquitectura de von Neumann
+
+Programa almacenado: instrucciones y datos en una misma memoria.
+
+**Arquitectura de von Neumann: CPU, memoria y entrada/salida**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    subgraph CPU["Unidad central de proceso (CPU)"]
+        direction TB
+        PC["PC<br/>Próxima instrucción"] --> MAR["MAR<br/>Dirección"]
+        MDR["MDR<br/>Dato o instrucción"] --> IR["IR<br/>Instrucción actual"]
+        IR --> UC["Unidad de control<br/>· Decodificación<br/>· Secuenciación"]
+        MDR <--> R["Registros de datos"]
+        R <--> ALU["ALU<br/>Aritmética y lógica"]
+        UC -.-> ALU
+        UC -.-> MAR
+        UC -.-> MDR
+    end
+    MAR --> BA["Bus de direcciones"]
+    MDR <--> BD["Bus de datos"]
+    UC <-.-> BC["Bus de control"]
+    BA --> M[("Memoria principal única<br/>· Instrucciones<br/>· Datos")]
+    BD <--> M
+    BC <-.-> M
+    BA --> E["Controladores de E/S"]
+    BD <--> E
+    BC <-.-> E
+    E <--> S["Dispositivos de E/S"]
+    style CPU fill:#FFFFFF,stroke:#000000,stroke-width:1.5px,color:#C00000
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class UC principal;
+    class PC,MAR,MDR,IR,R,ALU,BA,BD,BC,M,E categoria;
+    class S detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
+| Unidad | Función |
+| --- | --- |
+| CPU (Central Processing Unit) | Ejecuta instrucciones y coordina el tratamiento. |
+| Memoria principal | Conserva instrucciones y datos de trabajo. |
+| Entrada/salida (E/S) | Intercambia información con el exterior. |
+| Interconexión | Comunica las unidades mediante datos, direcciones y señales de control. |
+
+Búsqueda: PC → MAR → memoria → MDR → IR. La unidad de control decodifica y coordina; la ALU procesa operandos.
+
+Cuello de botella de von Neumann: comunicación CPU-memoria limitada; se mitiga con cachés y mejores interconexiones.
+
+### 5.3. Arquitecturas de von Neumann y Harvard
+
+| Característica | Von Neumann | Harvard |
+| --- | --- | --- |
+| Memoria de instrucciones y datos | Compartida en el modelo clásico. | Separada. |
+| Acceso a instrucciones y datos | Camino de acceso común en el modelo básico. | Caminos independientes. |
+| Organización | Facilita un espacio común de almacenamiento. | Facilita accesos simultáneos independientes. |
+
+Harvard modificada: memoria principal común y cachés de instrucciones y datos separadas.
+
+**Comparación de las arquitecturas von Neumann y Harvard**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    subgraph VN["Von Neumann"]
+        V["CPU"] <-->|Acceso común| M[("Memoria compartida<br/>Instrucciones y datos")]
+    end
+    subgraph HA["Harvard"]
+        H["CPU"] <-->|Instrucciones| I[("Memoria de instrucciones")]
+        H <-->|Datos| D[("Memoria de datos")]
+    end
+    style VN fill:#FFFFFF,stroke:#000000,color:#174A9C
+    style HA fill:#FFFFFF,stroke:#000000,color:#174A9C
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class V,H principal;
+    class M,I,D categoria;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
+### 5.4. Unidad central de proceso
+
+| Componente | Función |
+| --- | --- |
+| Unidad de control (UC) | Decodifica instrucciones y coordina su ejecución mediante señales de control. |
+| Unidad aritmético-lógica (ALU, Arithmetic Logic Unit) | Realiza operaciones aritméticas, lógicas y comparaciones. |
+| Unidad de coma flotante (FPU, Floating-Point Unit) | Ejecuta operaciones en coma flotante. |
+| Registros | Almacenamiento interno de muy pequeña capacidad y acceso rápido. |
+| Unidades vectoriales | Ejecutan operaciones sobre múltiples elementos de datos. |
+| Cachés | Almacenan temporalmente instrucciones y datos próximos a las unidades de ejecución. |
+
+La unidad de control coordina las unidades de ejecución (ALU, FPU y SIMD); el banco de registros intercambia operandos y resultados con ellas y con las unidades de carga y almacenamiento.
+
+### 5.5. Registros del procesador
+
+| Registro conceptual | Función |
+| --- | --- |
+| PC (Program Counter) | Indica la dirección de la siguiente instrucción según el modelo. |
+| IR (Instruction Register) | Contiene la instrucción que se está interpretando en el modelo clásico. |
+| MAR (Memory Address Register) | Contiene una dirección para una operación de memoria. |
+| MDR/MBR (Memory Data/Buffer Register) | Contiene datos transferidos hacia o desde memoria. |
+| Acumulador | Almacena operandos o resultados en arquitecturas que lo utilizan. |
+| Registros de propósito general | Conservan operandos, resultados y direcciones. |
+| Registro de estado | Contiene indicadores de condiciones o control. |
+| SP (Stack Pointer) | Señala la posición de la pila según la convención de la arquitectura. |
+
+MAR, MDR e IR son registros del modelo clásico, no necesariamente accesibles al software.
+
+Flags: cero (Z), signo (S/N), acarreo (C), desbordamiento con signo (V/OF), paridad (P). PC en x86: IP, EIP o RIP según modo.
+
+### 5.6. Ciclo de instrucción
+
+Ciclo: búsqueda, decodificación, ejecución y, cuando procede, acceso a memoria y escritura del resultado.
+
+**Ciclo de instrucción simplificado**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    A(["Inicio del ciclo"]) --> B["Buscar instrucción<br/>PC → MAR<br/>Memoria → MDR → IR"]
+    B --> C["Decodificar<br/>Unidad de control"]
+    C --> D["Obtener operandos"]
+    D --> E["Ejecutar operación"]
+    E --> F["Guardar resultado<br/>y actualizar estado<br/>si corresponde"]
+    F --> G["Determinar siguiente PC<br/>Secuencia o salto"]
+    G --> B
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class A principal;
+    class B,C,D,E categoria;
+    class F,G detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
+Un salto modifica el PC. Pipeline, predicción de saltos y ejecución fuera de orden permiten optimizar la secuencia sin alterar la semántica de la ISA.
+
+Opcode: operación; otros campos: operandos, registros, direcciones o desplazamientos. La UC decodifica y secuencia microoperaciones. El reloj sincroniza circuitos (puede haber varios dominios).
+
+### 5.7. Conjuntos de instrucciones y modos de direccionamiento
+
+| Tipo | Características |
+| --- | --- |
+| RISC (Reduced Instruction Set Computer) | ISA orientada a instrucciones relativamente simples; suele favorecer el modelo carga/almacenamiento. |
+| CISC (Complex Instruction Set Computer) | ISA con instrucciones de complejidad y formatos variados; puede permitir operaciones directamente sobre memoria. |
+
+**RISC: Arm y RISC-V. CISC: x86 y x86-64.** Control cableado: circuitos; microprogramado: microinstrucciones. Son asociaciones históricas, no requisitos ni garantías de rendimiento.
+
+| Modo | Operando o dirección |
+| --- | --- |
+| Implícito | El operando se deduce de la operación, sin especificarlo explícitamente. |
+| Inmediato | El valor está incluido en la instrucción. |
+| Registro | El operando se encuentra en un registro. |
+| Directo | La instrucción identifica una dirección de memoria. |
+| Indirecto | La dirección se obtiene a partir de un registro o posición de memoria, según la ISA. |
+| Base con desplazamiento | Dirección calculada a partir de una base y un desplazamiento. |
+| Relativo | Dirección calculada respecto a una referencia, como el PC. |
+
+### 5.8. Rendimiento y paralelismo
+
+| Magnitud | Significado |
+| --- | --- |
+| Hz (hercio) | Ciclos por segundo |
+| kHz, MHz, GHz | 10³, 10⁶, 10⁹ Hz |
+| CPI (Cycles Per Instruction) | Ciclos medios por instrucción |
+| IPC (Instructions Per Cycle) | Instrucciones medias por ciclo |
+| Tiempo de CPU (s) | Instrucciones × CPI / frecuencia (Hz) |
+
+| Técnica | Función |
+| --- | --- |
+| Segmentación (pipeline) | Solapa etapas de distintas instrucciones. |
+| Superescalar | Permite utilizar varias unidades de ejecución en un mismo ciclo. |
+| Ejecución fuera de orden | Reordena operaciones internas cuando las dependencias lo permiten. |
+| Predicción de saltos | Anticipa el camino de ejecución para reducir esperas. |
+| Multinúcleo | Incorpora varios núcleos físicos de procesamiento. |
+| SMT (Simultaneous Multithreading) | Permite que un núcleo gestione simultáneamente más de un hilo de ejecución arquitectónico. |
+| SIMD (Single Instruction, Multiple Data) | Aplica una instrucción a varios elementos de datos. |
+
+Procesadores lógicos ≠ necesariamente núcleos físicos. Frecuencia y núcleos no bastan para medir rendimiento.
+
+MIPS (Million Instructions Per Second) = frecuencia en MHz × IPC. Ejemplo: 2 GHz × 2 instrucciones/ciclo = 4 000 MIPS. FLOPS (Floating-Point Operations Per Second): operaciones de coma flotante/s; MFLOPS, GFLOPS, TFLOPS = 10⁶, 10⁹, 10¹² FLOPS. No bastan para comparar CPU.
+
+**Solapamiento ideal de instrucciones**
+
+| Ciclo | Instrucción 1 | Instrucción 2 | Instrucción 3 |
+| --- | --- | --- | --- |
+| 1 | Buscar | — | — |
+| 2 | Decodificar | Buscar | — |
+| 3 | Ejecutar | Decodificar | Buscar |
+| 4 | Guardar | Ejecutar | Decodificar |
+| 5 | — | Guardar | Ejecutar |
+| 6 | — | — | Guardar |
+
+Pipeline ideal: n instrucciones en k etapas requieren k + n − 1 ciclos. Ejemplo: 4 + 3 − 1 = 6 ciclos frente a 12 sin solapamiento. Dependencias y saltos causan esperas; mejora el rendimiento, no necesariamente la latencia individual.
+
+### 5.9. Clasificación de Flynn
+
+| Clase | Flujos de instrucciones | Flujos de datos |
+| --- | --- | --- |
+| SISD (Single Instruction, Single Data) | Uno | Uno |
+| SIMD (Single Instruction, Multiple Data) | Uno | Varios |
+| MISD (Multiple Instruction, Single Data) | Varios | Uno |
+| MIMD (Multiple Instruction, Multiple Data) | Varios | Varios |
+
+SISD: secuencial; SIMD: vectorial; MIMD: multinúcleo con flujos independientes; MISD: poco habitual. Un sistema puede combinar categorías.
+
+## 6. Organización y direccionamiento de la memoria
+
+### 6.1. Jerarquía de memoria
+
+La <u>jerarquía de memoria</u> ordena niveles por proximidad a la CPU, capacidad, latencia y coste.
+
+Registros → caché L1 → L2 → L3 (si existe) → RAM → SSD/HDD.
+
+Al descender: más capacidad y latencia, menor coste por bit. Las cachés de instrucciones y datos pueden estar separadas.
+
+Localidad temporal: reutilizar datos recientes. Localidad espacial: acceder a direcciones próximas.
+
+### 6.2. Memoria caché
+
+La <u>caché</u> guarda copias de bloques de datos para que el procesador no tenga que acudir a un nivel más lento en cada acceso. Una línea es la unidad de la caché que aloja un bloque. Cuando se carga una línea, también quedan disponibles los bytes próximos que pertenecen a ese mismo bloque.
+
+| Concepto | Significado |
+| --- | --- |
+| Acierto (hit) | El dato solicitado está presente en la caché. |
+| Fallo (miss) | Es necesario obtener el bloque desde otro nivel. |
+| Correspondencia directa | Cada bloque de memoria solo puede ocupar una posición determinada. |
+| Totalmente asociativa | Un bloque puede colocarse en cualquier línea. |
+| Asociativa por conjuntos | Un bloque puede ocupar una de varias líneas dentro de un conjunto determinado. |
+
+**Cálculos de caché:** número de líneas = capacidad de datos / tamaño de línea. Número de conjuntos = líneas / vías. En correspondencia directa, línea = número de bloque módulo número de líneas; en una caché por conjuntos, conjunto = bloque módulo número de conjuntos.
+
+Ejemplo: 32 KiB de caché, líneas de 64 B y 4 vías → 32 768 / 64 = 512 líneas; 512 / 4 = 128 conjuntos. El bloque 39 en una caché directa de 16 líneas ocupa la línea 7 (resto de 39 ÷ 16).
+
+Write-through: escritura inmediata en el nivel inferior; write-back: diferida.
+
+Coherencia de caché: mantiene consistentes las copias de datos compartidos entre núcleos.
+
+Línea: datos, etiqueta y bits de estado (válido, modificado). Sustitución: LRU (Least Recently Used), menos recientemente usada; FIFO (First In, First Out), primera en entrar; LFU (Least Frequently Used), menos frecuente.
+
+Habitualmente L1 separa instrucciones y datos por núcleo; L2 privada o compartida; L3 compartida. Depende del diseño.
+
+Lectura: consultar caché; acierto → entregar dato; fallo → obtener bloque del nivel inferior, cargar línea (sustituir si procede) y entregar dato.
+
+![Ejemplo de ubicación del bloque 5 en una caché de cuatro líneas: correspondencia directa, totalmente asociativa y por conjuntos de dos vías.](../../recursos/imagenes/cache-correspondencias.svg)
+
+### 6.3. Direccionamiento y memoria virtual
+
+n bits de dirección → 2ⁿ posiciones. Si cada posición es un byte: 32 bits = 4 GiB; 64 bits = 16 EiB. La capacidad real depende de la arquitectura.
+
+MMU (Memory Management Unit): traduce direcciones virtuales a físicas y aplica protección. TLB (Translation Lookaside Buffer): caché de traducciones de direcciones.
+
+Memoria virtual: espacios independientes gestionados por SO y MMU. Una página es un bloque de memoria virtual; un marco es un bloque de memoria física del mismo tamaño.
+
+**Ejemplo de capacidad y traducción de memoria**
+
+Una memoria de 1 024 posiciones, cada una de 16 bits, necesita 10 bits para seleccionar una posición y almacena 1 024 × 2 B = 2 KiB.
+
+Ejemplo: dirección virtual de 32 bits y páginas de 16 KiB (2¹⁴ B) → 18 bits de página y 14 de desplazamiento; 2¹⁸ páginas virtuales. RAM de 1 GiB → 2¹⁶ marcos. Fallo de página: excepción gestionada por el SO.
+
+**Traducción de direcciones virtuales**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    A["Dirección virtual<br/>Página + desplazamiento"] --> B["MMU: consultar TLB"]
+    B --> C{"¿Acierto en TLB?"}
+    C -->|Sí| P{"¿Acceso permitido?"}
+    C -->|No| E["Consultar tablas de páginas"]
+    E --> V{"¿Traducción válida?"}
+    V -->|Sí| T["Actualizar TLB"]
+    T --> P
+    V -->|No| F["Excepción<br/>Sistema operativo"]
+    P -->|No| F
+    P -->|Sí| D["Marco + desplazamiento"]
+    D --> G["Dirección física"]
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class A principal;
+    class B,C,E,V,T,P categoria;
+    class D,F,G detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
+TLB: traducciones, no datos. Fallo de TLB ≠ necesariamente fallo de página.
+
+**Capacidad (bytes) = número de palabras × bits por palabra / 8.** Ejemplo: 8 192 palabras de 32 bits = 8 192 × 4 B = 32 KiB.
+
+## 7. Buses y gestión de entrada/salida
+
+### 7.1. Buses y enlaces
+
+Bus: comunicación entre componentes; tres grupos clásicos de señales.
+
+| Bus | Función |
+| --- | --- |
+| Datos | Transfiere instrucciones y datos. |
+| Direcciones | Identifica posiciones de memoria o recursos de E/S. |
+| Control | Coordina operaciones de lectura, escritura, interrupción y temporización. |
+
+Capacidad teórica: anchura × frecuencia × transferencias/ciclo. También existen enlaces serie punto a punto, distintos del bus paralelo compartido.
+
+### 7.2. Entrada/salida e interrupciones
+
+| Mecanismo | Funcionamiento |
+| --- | --- |
+| E/S programada | La CPU realiza las operaciones de E/S mediante instrucciones. |
+| Sondeo (polling) | La CPU consulta periódicamente el estado del dispositivo. |
+| Interrupciones | El dispositivo o controlador solicita atención al procesador al producirse un evento. |
+| DMA (Direct Memory Access) | Un controlador transfiere datos entre dispositivo y memoria sin que la CPU copie individualmente cada unidad. |
+
+DMA: CPU configura → controlador transfiere → posible interrupción final.
+
+## 8. Componentes internos de los equipos microinformáticos
+
+### 8.1. Placa base
+
+La <u>placa base</u> interconecta y alimenta CPU, memoria, expansión y almacenamiento.
+
+![Vista superior esquemática de una placa base con CPU, ranuras de RAM, PCIe, M.2, SATA, chipset, puertos de entrada/salida y alimentación.](../../recursos/imagenes/placa-base-componentes.svg)
+
+**Interconexión típica de una placa base moderna**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    A["Procesador<br/>Controlador de memoria<br/>y enlaces PCIe"] <-->|Canales| R["RAM"]
+    A <-->|PCIe| G["GPU o expansión"]
+    A <-->|PCIe| S[("SSD NVMe")]
+    A <-->|Enlace de plataforma| C["Chipset<br/>Controlador de E/S"]
+    C <-->|SATA| D[("HDD o SSD SATA")]
+    C <--> P["Puertos USB y otros<br/>dispositivos integrados"]
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class A principal;
+    class R,G,S,C categoria;
+    class D,P detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
+| Elemento | Función |
+| --- | --- |
+| Zócalo (socket) | Conexión física y eléctrica del procesador, cuando es reemplazable. |
+| Chipset | Coordina o proporciona funciones de E/S y conectividad. |
+| Ranuras DIMM | Instalación de módulos de memoria. |
+| Ranuras PCIe | Conexión de tarjetas de expansión. |
+| Conectores SATA y M.2 | Conexión de dispositivos compatibles. |
+| VRM (Voltage Regulator Module) | Conversión y regulación de tensión para los componentes. |
+| Firmware y memoria no volátil | Inicialización y configuración de la plataforma. |
+| Conectores de alimentación | Suministro eléctrico desde la fuente. |
+
+### 8.2. Evolución del chipset
+
+Northbridge (puente norte): CPU, memoria y gráficos. Southbridge (puente sur): E/S y buses lentos.
+
+En plataformas modernas, CPU integra controlador de memoria y parte de PCIe; chipset aporta E/S adicional. Intel denomina PCH (Platform Controller Hub) a determinados chipsets.
+
+| Interconexión de plataforma | Función |
+| --- | --- |
+| FSB (Front-Side Bus) | Bus clásico entre procesador y puente norte. |
+| QPI (QuickPath Interconnect) | Interconexión punto a punto de determinadas plataformas Intel. |
+| DMI (Direct Media Interface) | Enlace entre CPU y chipset en muchas plataformas Intel modernas; en ciertos diseños históricos conectaba componentes del chipset. |
+| HyperTransport | Interconexión punto a punto utilizada en determinadas plataformas AMD y otras arquitecturas. |
+
+**Chipsets de Intel y AMD**
+
+| Fabricante y socket | Familias de chipsets | Ejemplos |
+| --- | --- | --- |
+| Intel LGA 1200 | Series 400 y 500 | H410, B460, Z490, B560, Z590 |
+| Intel LGA 1700 | Series 600 y 700 | H610, B660, Z690, B760, Z790 |
+| Intel LGA 1851 | Serie 800 | H810, B860, Z890 |
+| AMD AM4 | Series 300, 400 y 500 | A320, B350, X370, B450, X470, A520, B550, X570 |
+| AMD AM5 | Series 600 y 800 | A620, B650, X670, B840, B850, X870, X870E |
+
+Gamas habituales: Intel H/B/Z y AMD A/B/X (básica o generalista/intermedia/avanzada). Overclocking, prestaciones y carriles PCIe dependen de CPU y chipset.
+
+### 8.3. Factores de forma y compatibilidad
+
+Factor de forma: dimensiones y montaje de la placa.
+
+| Factor de forma | Dimensiones habituales |
+| --- | --- |
+| ATX | 305 × 244 mm. |
+| Micro-ATX | Derivado de ATX; hasta 244 × 244 mm. |
+| Mini-ITX | 170 × 170 mm. |
+
+Compatibilidad: factor de forma, socket, chipset, firmware, generación de RAM, potencia y refrigeración. Un mismo socket no garantiza compatibilidad.
+
+**Encapsulados y tipos de zócalos**
+
+| Tipo | Nombre completo | Características |
+| --- | --- | --- |
+| LGA | Land Grid Array | Contactos planos en el procesador; contactos elásticos en el zócalo de los modelos reemplazables. |
+| PGA | Pin Grid Array | Pines en el procesador que encajan en el zócalo. |
+| BGA | Ball Grid Array | Bolas de soldadura; normalmente soldado a la placa, sin zócalo reemplazable. |
+| ZIF | Zero Insertion Force | Zócalo con mecanismo de inserción sin fuerza significativa. |
+
+ZIF: mecanismo de inserción. LGA/PGA/BGA: disposición de contactos.
+
+**Zócalos representativos de sobremesa**
+
+| Fabricante | Socket | Procesadores representativos |
+| --- | --- | --- |
+| Intel | LGA 775 | Pentium 4, Core 2 |
+| Intel | LGA 1151 | Core de 6.ª a 9.ª generación |
+| Intel | LGA 1200 | Core de 10.ª y 11.ª generación |
+| Intel | LGA 1700 | Core de 12.ª, 13.ª y 14.ª generación |
+| Intel | LGA 1851 | Core Ultra 200S, serie 2 |
+| AMD | AM3 / AM3+ (PGA) | Phenom II / FX, según plataforma |
+| AMD | AM4 (PGA) | Ryzen de sobremesa 1000 a 5000 |
+| AMD | AM5 (LGA) | Ryzen 7000, 8000G y 9000 |
+| AMD | sTR5 (LGA) | Ryzen Threadripper 7000 y 9000 |
+
+AM4: DDR4; AM5: DDR5; LGA 1700: DDR4 o DDR5 según placa; LGA 1851: DDR5. Compatibilidad: chipset, CPU admitidas y BIOS/UEFI. Ejemplo: LGA 1151 series 100/200 y 300 no admiten las mismas generaciones Core.
+
+### 8.4. Procesador y sistemas en chip
+
+CPU moderna: núcleos, cachés, controlador de memoria e interconexión; puede integrar gráficos y aceleradores.
+
+| Elemento | Función |
+| --- | --- |
+| CPU | Procesamiento general y ejecución de instrucciones. |
+| GPU (Graphics Processing Unit) | Procesamiento gráfico y cálculo paralelo especializado. |
+| NPU (Neural Processing Unit) | Aceleración de determinadas operaciones de redes neuronales. |
+| SoC (System on Chip) | Integra múltiples funciones de un sistema en un circuito integrado. |
+
+GPU integrada: puede compartir RAM; discreta: suele tener VRAM (Video RAM), memoria gráfica propia. SoC: integra CPU, GPU, controladores, comunicaciones y aceleradores según diseño.
+
+APU (Accelerated Processing Unit): denominación de AMD para determinados procesadores que integran CPU y GPU.
+
+Overclocking: aumento de frecuencia por encima de la nominal. Intel VT-x y AMD-V: extensiones de virtualización por hardware.
+
+![Vista esquemática del encapsulado de procesador y ejemplo de distribución interna con núcleos CPU, GPU, caché y controladores.](../../recursos/imagenes/procesador-encapsulado-chip.svg)
+
+**Familias comerciales de procesadores x86**
+
+| Intel | AMD | Segmento habitual |
+| --- | --- | --- |
+| Celeron, Pentium | Athlon | Gama básica histórica |
+| Core 2 Duo / Quad | Phenom / Phenom II, FX | Familias históricas |
+| Core i3, i5, i7, i9 | Ryzen 3, 5, 7, 9 | Ordenadores personales |
+| Core Ultra 5, 7, 9 | Ryzen AI | Familias modernas, con NPU en determinados modelos |
+| Xeon | EPYC | Servidores |
+| Xeon W | Ryzen Threadripper | Estaciones de trabajo |
+
+**Generaciones y nombres en clave representativos de Intel**
+
+| Nombre | Familia o generación representativa |
+| --- | --- |
+| Sandy Bridge / Ivy Bridge | Core de 2.ª / 3.ª generación |
+| Haswell / Skylake | Core de 4.ª / 6.ª generación |
+| Comet Lake / Rocket Lake | Core de 10.ª / 11.ª generación de sobremesa |
+| Alder Lake / Raptor Lake | Core de 12.ª / 13.ª generación; Raptor Lake Refresh en 14.ª |
+| Meteor Lake | Core Ultra serie 1 |
+| Arrow Lake | Core Ultra 200S, entre otras variantes de la serie 2 |
+| Lunar Lake | Core Ultra 200V para portátiles |
+
+Alder Lake: arquitectura híbrida P (Performance) y E (Efficient) en muchos Core. Los nombres en clave pueden identificar plataformas, no una sola microarquitectura.
+
+**Microarquitecturas representativas de AMD**
+
+| Arquitectura | Familia representativa |
+| --- | --- |
+| Bulldozer / Piledriver | AMD FX |
+| Zen / Zen+ | Ryzen 1000 / 2000 |
+| Zen 2 | Ryzen 3000 |
+| Zen 3 | Ryzen 5000 |
+| Zen 4 | Ryzen 7000 y 8000G |
+| Zen 5 | Ryzen 9000 |
+
+Correspondencias Ryzen de sobremesa; no generalizables a portátiles ni APU.
+
+**Distinción:** Core y Ryzen son marcas de procesadores; Zen es una microarquitectura; AM5 y LGA 1851 son zócalos; B650 y Z890 son chipsets.
+
+### 8.5. Memorias RAM
+
+<u>RAM</u> (Random Access Memory): acceso por dirección; memoria principal habitualmente volátil.
+
+| Tipo | Características | Uso habitual |
+| --- | --- | --- |
+| SRAM (Static RAM) | Conserva el estado con alimentación, sin refresco periódico de las celdas. | Caché. |
+| DRAM (Dynamic RAM) | Almacena carga eléctrica y requiere refresco periódico. | Memoria principal. |
+| SDRAM (Synchronous DRAM) | DRAM sincronizada con el reloj. SDR SDRAM realiza una transferencia por ciclo de datos. | Memoria síncrona. |
+| DDR SDRAM (Double Data Rate SDRAM) | Realiza dos transferencias por ciclo, en ambos flancos de la señal de reloj de datos. | Memoria principal. |
+
+**Evolución de DDR SDRAM**
+
+| Generación | Tasa (MT/s) | Tensión nominal | DIMM / SO-DIMM (pines) | Capacidad habitual por módulo de PC |
+| --- | --- | --- | --- | --- |
+| DDR (DDR1) | 200–400 | 2,5 V | 184 / 200 | 128 MB–1 GB |
+| DDR2 | 400–1066 | 1,8 V | 240 / 200 | 512 MB–2 GB |
+| DDR3 | 800–2133 | 1,5 V | 240 / 204 | 1–8 GB |
+| DDR4 | 1600–3200 | 1,2 V | 288 / 260 | 4–32 GB |
+| DDR5 | 3200–8800 | 1,1 V | 288 / 262 | 8–64 GB |
+
+Tasas de referencia (DDR5 hasta 8800 MT/s en JESD79-5C). DDR5 habitual: 4800–6400 MT/s; 16, 24, 32, 48 o 64 GB. Capacidades orientativas de PC, no máximos; servidores pueden superarlas.
+
+- DDR3L: variante de bajo voltaje (1,35 V).
+- DDR2 y DDR3 tienen 240 pines DIMM; DDR4 y DDR5 tienen 288. No son intercambiables entre generaciones.
+- DDR5 incorpora un circuito integrado de gestión de alimentación en el módulo (PMIC, Power Management Integrated Circuit), ECC interno de los chips y dos subcanales de 32 bits por DIMM convencional.
+- Nomenclatura: DDR4-3200 indica 3200 MT/s; PC4-25600 indica un ancho de banda teórico de 25 600 MB/s para 64 bits de datos.
+
+### 8.6. Módulos, canales y latencias de memoria
+
+| Concepto | Características |
+| --- | --- |
+| DIMM (Dual In-line Memory Module) | Módulo habitual de equipos de sobremesa y servidores. |
+| SO-DIMM (Small Outline DIMM) | Módulo compacto utilizado en numerosos portátiles y equipos pequeños. |
+| LPDDR (Low Power DDR) | Familia de memoria de bajo consumo frecuente en dispositivos móviles y portátiles; puede estar soldada. |
+| GDDR (Graphics Double Data Rate) | Familia de memoria orientada a alto ancho de banda para procesamiento gráfico. |
+| UDIMM (Unbuffered DIMM) | Módulo sin registro intermedio de comandos y direcciones. |
+| RDIMM (Registered DIMM) | Módulo registrado, habitual en servidores compatibles. |
+| ECC (Error-Correcting Code) | Detección y corrección de errores de memoria con soporte del sistema. |
+
+El controlador gestiona los canales CPU-RAM. Varios canales aumentan el ancho de banda, no necesariamente la capacidad.
+
+**Ancho de banda (GB/s) = MT/s × bits del canal × número de canales / 8 000**, suponiendo canales iguales e independientes. MT/s mide millones de transferencias por segundo, no ciclos. Ejemplo: 3 200 MT/s × 64 bits / 8 000 = 25,6 GB/s por canal; dos canales suman 51,2 GB/s.
+
+ECC interno de DDR5 ≠ ECC de extremo a extremo.
+
+#### 8.6.1. Latencias de acceso
+
+La latencia es el tiempo transcurrido entre una solicitud y la respuesta de la memoria. CL (CAS Latency) indica los ciclos entre una orden de lectura de columna y la entrega inicial de datos. tRCD mide el retardo entre la activación de fila y el acceso a columna; tRP, el tiempo de preparación antes de activar otra fila; tRAS, el tiempo mínimo que una fila permanece activa.
+
+A igual tasa de transferencia, un CL menor implica una latencia CAS menor. En DDR, la latencia CAS ideal en nanosegundos es CL × 2 000 / MT/s. Por ejemplo, DDR-3200 CL16 tiene una latencia CAS ideal de 10 ns; la latencia total depende también del controlador y de la operación realizada.
+
+![Siluetas de módulos DIMM y SO-DIMM con chips, contactos y muesca; no es un esquema de pines.](../../recursos/imagenes/modulos-ram-dimm-sodimm.svg)
+
+### 8.7. Memorias no volátiles
+
+| Tipo | Características |
+| --- | --- |
+| ROM (Read-Only Memory) | Memoria de solo lectura; la ROM de máscara se programa en fábrica. |
+| PROM (Programmable ROM) | Programable una vez. |
+| EPROM (Erasable PROM) | Borrado mediante radiación ultravioleta y reprogramación. |
+| EEPROM (Electrically Erasable PROM) | Borrado y reprogramación eléctricos. |
+| Flash | Memoria no volátil que realiza el borrado por bloques; utilizada en firmware y almacenamiento. |
+
+Flash NOR: acceso aleatorio y firmware. Flash NAND: almacenamiento de alta densidad, como SSD.
+
+NVRAM (Non-Volatile Random Access Memory): acceso aleatorio no volátil, no necesariamente con batería.
+
+### 8.8. Almacenamiento secundario interno
+
+Almacenamiento secundario no volátil: HDD (Hard Disk Drive), disco magnético con partes móviles; SSD (Solid-State Drive), unidad de estado sólido, habitualmente Flash NAND.
+
+### 8.9. Interfaces y expansión interna
+
+| Interfaz | Función |
+| --- | --- |
+| PCI (Peripheral Component Interconnect) | Bus paralelo de expansión histórico. |
+| AGP (Accelerated Graphics Port) | Interfaz histórica para tarjetas gráficas. |
+| PCIe (PCI Express) | Interconexión serie punto a punto para tarjetas y dispositivos modernos. |
+| SATA (Serial ATA) | Interfaz serie utilizada principalmente por dispositivos de almacenamiento. |
+| M.2 | Formato físico y conector que puede transportar distintas interfaces según el dispositivo y la ranura. |
+
+PCIe: carriles (lanes) x1, x4, x8, x16; cada uno admite ambos sentidos con pares de señales separados. Una ranura x16 puede tener menos carriles eléctricos.
+
+GT/s: transferencias por segundo (miles de millones). Rendimiento útil: generación, carriles, codificación y sobrecarga.
+
+| Generación PCIe | Tasa nominal por carril |
+| --- | --- |
+| 1.0 | 2,5 GT/s. |
+| 2.0 | 5 GT/s. |
+| 3.0 | 8 GT/s. |
+| 4.0 | 16 GT/s. |
+| 5.0 | 32 GT/s. |
+| 6.0 | 64 GT/s. |
+| 7.0 | 128 GT/s. |
+
+PCIe 1.x–2.x: codificación 8b/10b (8 bits en 10); 3.0–5.0: 128b/130b (128 bits en 130); 6.0–7.0: PAM4 (Pulse Amplitude Modulation de cuatro niveles, 2 bits por símbolo) y corrección de errores. Ejemplo PCIe 3.0 x4: 8 × 4 × 128/130 / 8 ≈ 3,94 GB/s por sentido (sin otras sobrecargas). PCIe 7.0 x16: 256 GB/s nominales por sentido, 512 GB/s bidireccionales.
+
+### 8.10. Conexión del almacenamiento interno
+
+NVMe (Non-Volatile Memory Express): protocolo para memoria no volátil, normalmente sobre PCIe en PC. M.2 es formato físico, no protocolo; puede admitir SATA o PCIe.
+
+### 8.11. Fuente de alimentación
+
+PSU (Power Supply Unit): convierte corriente alterna (CA) en corriente continua (CC) para los componentes.
+
+| Conector habitual | Destino |
+| --- | --- |
+| ATX de 24 contactos | Alimentación principal de la placa base. |
+| ATX12V/EPS12V de 4 u 8 contactos, según diseño | Alimentación del regulador del procesador. |
+| PCIe auxiliar | Alimentación adicional de tarjetas gráficas compatibles. |
+| SATA de alimentación | Alimentación de dispositivos SATA. |
+
+Potencia: W (vatio). Eficiencia = potencia suministrada / potencia absorbida. 80 PLUS certifica eficiencia, no calidad global.
+
+### 8.12. Refrigeración y protección térmica
+
+| Elemento | Función |
+| --- | --- |
+| Disipador | Transfiere calor desde el componente a una superficie de intercambio. |
+| Pasta o material térmico | Reduce la resistencia térmica de contacto. |
+| Ventilador | Favorece la circulación de aire. |
+| Tubos de calor | Transportan calor mediante cambios de fase de un fluido interno. |
+| Refrigeración líquida | Transfiere calor mediante un circuito de líquido, bloque y radiador. |
+
+Thermal throttling: reducción automática de frecuencia o potencia para limitar la temperatura.
+
+TDP (Thermal Design Power): referencia térmica del fabricante, no necesariamente consumo máximo.
+
+## 9. BIOS, UEFI y secuencia de arranque
+
+Firmware: inicialización y arranque. BIOS (Basic Input/Output System): modelo tradicional; UEFI (Unified Extensible Firmware Interface): interfaces modernas de arranque.
+
+**Secuencia simplificada de arranque del equipo**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    A(["Encendido o reinicio"]) --> B["Firmware BIOS o UEFI"]
+    B --> C["Inicializar hardware<br/>y realizar POST"]
+    C --> D{"¿Inicialización correcta?"}
+    D -->|No| F(["Diagnóstico o recuperación"])
+    D -->|Sí| E["Seleccionar opción de arranque"]
+    E --> I{"¿Cargador disponible<br/>y autorizado si procede?"}
+    I -->|No| F
+    I -->|Sí| G["Ejecutar cargador del sistema"]
+    G --> H(["Inicio del sistema operativo"])
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class A principal;
+    class B,C,D,E,I,G categoria;
+    class F,H detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
+POST (Power-On Self-Test): comprobaciones iniciales. El firmware selecciona y ejecuta el programa de arranque.
+
+| Concepto | Función |
+| --- | --- |
+| BIOS tradicional | Inicialización y servicios de arranque propios del modelo histórico de PC. |
+| UEFI | Entorno de firmware con interfaces y servicios estandarizados de arranque. |
+| ESP (EFI System Partition) | Partición de sistema que almacena programas de arranque UEFI en configuraciones habituales. |
+| Secure Boot | Verifica la autorización de ejecutables del proceso de arranque conforme a claves y políticas del firmware. |
+| TPM (Trusted Platform Module) | Componente o función de seguridad para proteger claves y realizar operaciones y mediciones criptográficas. |
+| RTC (Real-Time Clock) | Reloj de tiempo real del equipo. |
+
+UEFI suele asociarse a GPT (GUID Partition Table); BIOS a MBR (Master Boot Record). Firmware ≠ esquema de particiones. UEFI no requiere interfaz gráfica.
+
+CMOS (Complementary Metal-Oxide-Semiconductor): tecnología de circuitos de bajo consumo, utilizada históricamente en la RAM de configuración del BIOS. Pila: mantiene RTC y, en BIOS clásico, dicha RAM. Firmware moderno: configuración no volátil; la pila no alimenta el firmware.
+
+Secure Boot: autoriza código de arranque; arranque medido: registra mediciones, habitualmente en TPM.
+
+## 10. Información, arquitectura y componentes del ordenador
+
+![Resumen visual jerarquizado del tema: fundamentos de informática, representación, comunicación, sistemas de información, arquitectura, memoria, buses, componentes físicos y arranque.](../../recursos/imagenes/resumen-visual-bloque-02-tema-01.svg)
+
+## Fuentes normativas y oficiales
+
+- [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).
+- [IETF — RFC 4648: codificaciones Base16, Base32 y Base64](https://datatracker.ietf.org/doc/rfc4648/).
+- [NIST — Glosario de sistemas de información](https://csrc.nist.gov/glossary/term/information_system).
+- [UNESCO — Tesauro: microordenador, ordenador personal y PC](https://vocabularies.unesco.org/unesco/es/page/concept6123).
+- [NIST — Prefijos para múltiplos binarios](https://physics.nist.gov/cuu/Units/binary.html).
+- [Kingston — Glosario de memorias DDR y características por generación](https://www.kingston.com/en/memory/kingston-glossary).
+- [Centon — Comparación de generaciones DDR, velocidades, capacidades y pines](https://www.centon.com/pages/ddr-memory).
+- [JEDEC JESD79-5C:2024 — DDR5 SDRAM, referencia del estándar](https://shop.standards.ie/en-ie/standards/jedec-jesd79-5c-2024-1356679_saig_jedec_jedec_3389315/).
+- [IEC 80000-13:2025 — Magnitudes y unidades de tecnología de la información](https://standards.iteh.ai/catalog/standards/iec/63c75a31-3a19-4be0-a91d-e2f1899748c1/iec-80000-13-2025).
+- [IETF — RFC 20, ASCII format for network interchange](https://datatracker.ietf.org/doc/html/rfc20).
+- [Unicode Consortium — Introducción técnica al estándar Unicode](https://unicode.org/standard/principles.html).
+- [Unicode Consortium — UTF-8, UTF-16, UTF-32 y BOM](https://www.unicode.org/faq/utf_bom.html).
+- [Oracle — Numerical Computation Guide: formatos IEEE 754](https://docs.oracle.com/cd/E77782_01/html/E77791/z4000ac019878.html).
+- [Computer History Museum — Concepto de programa almacenado](https://www.computerhistory.org/timeline/1945/).
+- [Intel — Manuales de arquitectura Intel 64 e IA-32](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html).
+- [Intel — Guía de encapsulados de procesadores de sobremesa](https://www.intel.com/content/www/us/en/support/articles/000005670/processors.html).
+- [Intel — Compatibilidad de procesadores Core de 12.ª, 13.ª y 14.ª generación](https://www.intel.com/content/www/us/en/support/articles/000092149/processors/intel-core-processors.html).
+- [Intel — Compatibilidad de Core Ultra de sobremesa serie 2](https://www.intel.com/content/www/us/en/support/articles/000099798/processors.html).
+- [Intel — Generaciones y nombres en clave de procesadores Core de sobremesa](https://www.intel.com/content/www/us/en/support/articles/000099655/processors.html).
+- [AMD — Chipsets AM4](https://www.amd.com/es/products/processors/chipsets/am4.html).
+- [AMD — Chipsets AM5](https://www.amd.com/es/products/processors/chipsets/am5.html).
+- [AMD — Arquitectura Zen](https://www.amd.com/es/technologies/zen-core.html).
+- [AMD — Ryzen Threadripper serie 9000](https://www.amd.com/es/partner/browse-by-resource/partner-insights-articles/ryzen-threadripper-9000-series-processors.html).
+- [Arm — Arquitecturas de CPU](https://www.arm.com/architecture/cpu).
+- [RISC-V International — Especificaciones de arquitectura](https://docs.riscv.org/reference/home/).
+- [PCI-SIG — Especificación base de PCI Express](https://pcisig.com/specification-overview/pci-express-base).
+- [PCI-SIG — Preguntas frecuentes sobre PCI Express 6.0 y PAM4](https://pcisig.com/faq?field_category_value%5B%5D=pci_express_6.0&keys=PAM4).
+- [IBM — Diferencias entre OLAP y OLTP](https://www.ibm.com/es-es/think/topics/olap-vs-oltp).
+- [Kingston — Parámetros de latencia de memoria](https://www.kingston.com/unitedkingdom/es/support/technical/products/gaming-memory).
+- [PCI-SIG — Arquitectura PCI Express](https://pcisig.com/what-pci-express-pcie-architecture).
+- [NVM Express — Especificaciones NVMe](https://nvmexpress.org/specifications/).
+- [UEFI Forum — Especificaciones de firmware](https://uefi.org/specifications).
+- [UEFI Forum — Preguntas frecuentes sobre UEFI y Secure Boot](https://uefi.org/faq).
+- [ISO — ISO 8601-1:2019, representación de fechas y horas](https://www.iso.org/standard/70907.html).
+- [PCI-SIG — Especificación PCI Express 6.0](https://pcisig.com/pci-express-6.0-specification).
+- [PCI-SIG — Características de PCI Express 7.0](https://pcisig.com/what-data-rate-pcie-70-specification).

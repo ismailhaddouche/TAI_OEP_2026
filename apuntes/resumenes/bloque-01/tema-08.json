@@ -1,0 +1,100 @@
+{
+  "id": "I.8",
+  "title": "Procedimientos electrónicos, ENS y ENI",
+  "pages": [
+    {
+      "subtitle": "Registro, expediente y notificaciones",
+      "cards": [
+        {
+          "title": "Derecho o deber de uso",
+          "lines": [
+            "Personas físicas: eligen canal salvo obligación. Personas jurídicas y entidades sin personalidad: obligadas.",
+            "También profesionales colegiados por razón de su actividad, representantes de obligados y empleados públicos según su régimen."
+          ]
+        },
+        {
+          "title": "Registro y plazos",
+          "lines": [
+            "Registro 24/7. Para plazos en días hábiles, lo presentado en inhábil cuenta en la primera hora del hábil siguiente, salvo norma especial.",
+            "Días hábiles: excluyen sábados, domingos y festivos. Si el último es inhábil, vence el siguiente hábil."
+          ]
+        },
+        {
+          "title": "Documentos y expediente",
+          "lines": [
+            "Expediente: actuaciones y documentos ordenados; su remisión electrónica utiliza índice autenticado.",
+            "Copia auténtica: garantiza identidad de órgano y contenido; tiene validez y eficacia del original."
+          ]
+        },
+        {
+          "title": "Notificación electrónica",
+          "lines": [
+            "Por comparecencia en sede, DEHú o ambos. Se practica al acceder a su contenido.",
+            "Si es obligatoria o elegida, se entiende rechazada tras 10 días naturales sin acceso desde puesta a disposición."
+          ]
+        },
+        {
+          "title": "Aviso y plazo máximo",
+          "lines": [
+            "El aviso por correo o móvil no es la notificación; su ausencia no invalida la notificación.",
+            "La puesta a disposición permite cumplir el plazo máximo de notificación, sin equivaler a acceso."
+          ]
+        },
+        {
+          "title": "Papel y notificación fallida",
+          "lines": [
+            "Si nadie recibe en domicilio: un segundo intento dentro de los tres días siguientes, en la franja opuesta respecto de las 15 h y con al menos tres horas de diferencia.",
+            "Si es infructuosa en los supuestos del art. 44, anuncio en el BOE."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Seguridad e interoperabilidad",
+      "cards": [
+        {
+          "title": "ENS y ENI",
+          "lines": [
+            "ENS: protege información, servicios y sistemas (RD 311/2022).",
+            "ENI: permite compartir y conservar información utilizable entre Administraciones (RD 4/2010)."
+          ]
+        },
+        {
+          "title": "ENS: dimensiones y categoría",
+          "lines": [
+            "Disponibilidad, autenticidad, integridad, confidencialidad y trazabilidad.",
+            "Nivel de cada dimensión: bajo, medio o alto. El superior determina la categoría del sistema: básica, media o alta."
+          ]
+        },
+        {
+          "title": "ENS: gestión y control",
+          "lines": [
+            "Seguridad integral, gestión de riesgos, prevención, detección, respuesta y reevaluación.",
+            "Media y alta: auditoría ordinaria al menos cada dos años; extraordinaria ante modificaciones sustanciales. Básica: autoevaluación."
+          ]
+        },
+        {
+          "title": "Responsabilidades",
+          "lines": [
+            "Distingue responsables de información, servicio, seguridad y sistema.",
+            "Las guías CCN-STIC serie 800 orientan la implantación; no son por sí solas el real decreto."
+          ]
+        },
+        {
+          "title": "ENI: tres dimensiones",
+          "lines": [
+            "Organizativa, semántica y técnica; considera también interoperabilidad a lo largo del tiempo.",
+            "Estándares, reutilización de servicios y políticas de gestión documental sostienen el intercambio."
+          ]
+        },
+        {
+          "title": "NTI y registro",
+          "lines": [
+            "Las NTI concretan reglas de documento, expediente, digitalización, firma e intermediación.",
+            "SICRES normaliza el intercambio registral. SIR es la infraestructura que lo realiza."
+          ]
+        }
+      ]
+    }
+  ]
+}

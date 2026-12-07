@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="624" viewBox="0 0 680 624" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque I, tema 4</title>
+<desc id="descripcion">Empleo público, permisos, situaciones administrativas, incompatibilidades, disciplina, transparencia y Agenda 2030.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:13px;font-weight:bold;fill:#174A9C}.detalle{font-size:11.5px}</style>
+<rect width="680" height="624" fill="#FFFFFF"/>
+<text x="8" y="20" class="grupo">EMPLEO PÚBLICO Y CARRERA</text>
+<rect x="5" y="27" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="43" class="categoria">Clases y acceso</text>
+<text x="12" y="60" class="detalle">Carrera, interinidad, laboral y eventual</text>
+<text x="12" y="77" class="detalle">C1: Bachiller o Técnico; grupo B: Técnico Superior</text>
+<text x="12" y="94" class="detalle">Reserva por discapacidad: 7 % básica; 10 % estatal</text>
+<rect x="345" y="27" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="43" class="categoria">Puestos y promoción</text>
+<text x="352" y="60" class="detalle">Concurso: méritos; libre designación: idoneidad</text>
+<text x="352" y="77" class="detalle">Carrera horizontal: sin cambiar de puesto</text>
+<text x="352" y="94" class="detalle">Promoción interna vertical: cuerpo o escala superior</text>
+<text x="8" y="144" class="grupo">DERECHOS, JORNADA Y PERMISOS</text>
+<rect x="5" y="151" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="167" class="categoria">Jornada y permisos del art. 48</text>
+<text x="12" y="184" class="detalle">Vacaciones: 22 días hábiles; asuntos particulares: 6</text>
+<text x="12" y="201" class="detalle">Hospitalización: 5 días hábiles (2.º grado: 4)</text>
+<text x="12" y="218" class="detalle">Duelo: 10 días hábiles (cónyuge, pareja o 1.er grado de sangre)</text>
+<rect x="345" y="151" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="167" class="categoria">Nacimiento y cuidado (art. 49)</text>
+<text x="352" y="184" class="detalle">General: 20 semanas (6 + 11 + 3)</text>
+<text x="352" y="201" class="detalle">Monoparentalidad: 34 semanas (6 + 22 + 6)</text>
+<text x="352" y="218" class="detalle">6 obligatorias; último tramo hasta los 8 años</text>
+<text x="352" y="235" class="detalle">Ampliación: disfrute solicitable desde el 1/3/2027</text>
+<text x="8" y="268" class="grupo">SITUACIONES, INCOMPATIBILIDADES Y DISCIPLINA</text>
+<rect x="5" y="275" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="291" class="categoria">Situaciones y compatibilidad</text>
+<text x="12" y="308" class="detalle">Interés particular: 5 años previos como regla</text>
+<text x="12" y="325" class="detalle">Cuidado familiar: hasta 3 años; reserva ≥ 2 años</text>
+<text x="12" y="342" class="detalle">Segundo puesto público: autorización previa</text>
+<text x="12" y="359" class="detalle">Actividad privada sujeta a la ley: reconocimiento previo</text>
+<rect x="345" y="275" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="291" class="categoria">Régimen disciplinario (EBEP)</text>
+<text x="352" y="308" class="detalle">Faltas muy graves / graves / leves: 3 a / 2 a / 6 m</text>
+<text x="352" y="325" class="detalle">Sanciones muy graves / graves / leves: 3 / 2 / 1 años</text>
+<text x="352" y="342" class="detalle">Suspensión firme: máx. 6 años; pierde puesto si supera 6 meses</text>
+<text x="8" y="392" class="grupo">TRANSPARENCIA Y BUEN GOBIERNO</text>
+<rect x="5" y="399" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="415" class="categoria">Publicar y solicitar</text>
+<text x="12" y="432" class="detalle">Publicidad activa: información sin solicitud previa</text>
+<text x="12" y="449" class="detalle">Portal: accesibilidad, interoperabilidad y reutilización</text>
+<text x="12" y="466" class="detalle">Acceso: todas las personas; motivación no exigible</text>
+<rect x="345" y="399" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="415" class="categoria">Plazos y control</text>
+<text x="352" y="432" class="detalle">Acceso: 1 mes + posible 1 mes; silencio negativo</text>
+<text x="352" y="449" class="detalle">Reclamación: 1 mes para interponer; 3 para resolver</text>
+<text x="352" y="466" class="detalle">Buen gobierno: prescripción de muy graves, 5 años</text>
+<text x="352" y="483" class="detalle">Presidencia del CTBG: 5 años, no renovables</text>
+<text x="8" y="516" class="grupo">AGENDA 2030</text>
+<rect x="5" y="523" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="539" class="categoria">Marco</text>
+<text x="12" y="556" class="detalle">Naciones Unidas, 2015: 17 ODS y 169 metas</text>
+<text x="12" y="573" class="detalle">Personas, planeta, prosperidad, paz y alianzas</text>
+<rect x="345" y="523" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="539" class="categoria">Cómo se aplica</text>
+<text x="352" y="556" class="detalle">Alcance universal: todos los países</text>
+<text x="352" y="573" class="detalle">Integra lo social, lo económico y lo ambiental</text>
+<text x="352" y="590" class="detalle">Principio: no dejar a nadie atrás</text>
+<text x="352" y="607" class="detalle">Seguimiento: indicadores y revisión voluntaria</text>
+</svg>

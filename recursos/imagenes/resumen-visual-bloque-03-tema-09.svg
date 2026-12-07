@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="960" viewBox="0 0 680 960" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque III, tema 9</title>
+<desc id="descripcion">Repositorios, documentación, metodologías, integración continua, pruebas, Git y colaboración.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000;font-size:13.6px}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:14px;font-weight:bold;fill:#174A9C}.detalle{font-size:12.8px}</style>
+<rect width="680" height="960" fill="#FFFFFF"/>
+<rect x="1" y="4" width="678" height="312" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="21" class="grupo">REPOSITORIOS, DOCUMENTACIÓN Y METODOLOGÍAS</text>
+<rect x="5" y="28" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="45" class="categoria">1–2. Repositorios y construcción</text>
+<text x="12" y="62" class="detalle">Baseline: configuración aprobada de referencia</text>
+<text x="12" y="77" class="detalle">Nexus / Artifactory: artefactos · Harbor: imágenes</text>
+<text x="12" y="92" class="detalle">package.json: dependencias y scripts</text>
+<text x="12" y="107" class="detalle">Lockfile: versiones resueltas</text>
+<text x="12" y="122" class="detalle">Maven: POM · Gradle: tareas · MSBuild: .NET</text>
+<text x="12" y="137" class="detalle">ANTLR: analizadores desde gramáticas</text>
+<text x="12" y="152" class="detalle">Upper CASE: análisis · Lower CASE: código</text>
+<rect x="342.5" y="28" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="45" class="categoria">2. Ingeniería y documentación</text>
+<text x="349.5" y="62" class="detalle">Directa: modelo → código · inversa: código → modelo</text>
+<text x="349.5" y="77" class="detalle">Refactorización: conserva comportamiento</text>
+<text x="349.5" y="92" class="detalle">MDA: CIM, PIM, PSM · XMI: intercambio</text>
+<text x="349.5" y="107" class="detalle">UModel: UML y generación de código</text>
+<text x="349.5" y="122" class="detalle">Javadoc: Java · DocFX: .NET · Sphinx: Python</text>
+<text x="349.5" y="137" class="detalle">Diátaxis: tutorial, guía práctica, referencia,</text>
+<text x="349.5" y="152" class="detalle">explicación · docs as code: texto versionado</text>
+<rect x="5" y="171" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="188" class="categoria">3.1–3.2. Modelos clásicos</text>
+<text x="12" y="205" class="detalle">Cascada: fases secuenciales</text>
+<text x="12" y="220" class="detalle">Modelo V: especificaciones ↔ pruebas</text>
+<text x="12" y="235" class="detalle">Iterativo: mejora · incremental: nuevas funciones</text>
+<text x="12" y="250" class="detalle">Espiral: riesgos (Boehm) · RAD: rapidez</text>
+<text x="12" y="265" class="detalle">SSADM: estructurado · OOSE: Jacobson</text>
+<text x="12" y="280" class="detalle">RUP: inicio, elaboración, construcción, transición</text>
+<text x="12" y="295" class="detalle">OpenUP: Eclipse Process Framework</text>
+<rect x="342.5" y="171" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="188" class="categoria">3.3. MÉTRICA versión 3</text>
+<text x="349.5" y="205" class="detalle">PSI · Desarrollo · MSI</text>
+<text x="349.5" y="220" class="detalle">EVS: viabilidad · ASI: análisis</text>
+<text x="349.5" y="235" class="detalle">DSI: diseño · CSI: construcción</text>
+<text x="349.5" y="250" class="detalle">IAS: implantación y aceptación</text>
+<text x="349.5" y="265" class="detalle">CSI: manual de usuario, Equipo de Proyecto</text>
+<text x="349.5" y="280" class="detalle">JAD: definición conjunta · JRP: requisitos</text>
+<text x="349.5" y="295" class="detalle">Interfaces: proyectos, seguridad, calidad, config.</text>
+<rect x="1" y="322" width="678" height="312" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="339" class="grupo">AGILIDAD, INTEGRACIÓN CONTINUA Y PRUEBAS</text>
+<rect x="5" y="346" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="363" class="categoria">3.4–3.5. Ágil y Scrum</text>
+<text x="12" y="380" class="detalle">Manifiesto (2001): 4 valores, 12 principios</text>
+<text x="12" y="395" class="detalle">Pilares: transparencia, inspección, adaptación</text>
+<text x="12" y="410" class="detalle">Compromiso, foco, apertura, respeto y coraje</text>
+<text x="12" y="425" class="detalle">Equipo: Product Owner, Scrum Master, Developers</text>
+<text x="12" y="440" class="detalle">Sprint ≤ 1 mes · Planning 8 h · Daily 15 min</text>
+<text x="12" y="455" class="detalle">Review 4 h · Retrospective 3 h (Sprint de 1 mes)</text>
+<text x="12" y="470" class="detalle">PO: maximiza valor y puede cancelar Sprint</text>
+<rect x="342.5" y="346" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="363" class="categoria">3.5–3.7. Artefactos y otros enfoques</text>
+<text x="349.5" y="380" class="detalle">Product Backlog → Product Goal</text>
+<text x="349.5" y="395" class="detalle">Sprint Backlog → Sprint Goal</text>
+<text x="349.5" y="410" class="detalle">Increment → Definition of Done</text>
+<text x="349.5" y="425" class="detalle">Kanban: WIP, cycle time, age, throughput</text>
+<text x="349.5" y="440" class="detalle">XP: parejas, TDD, propiedad colectiva · tracker</text>
+<text x="349.5" y="455" class="detalle">FDD: funcionalidades · DSDM · Crystal · Lean</text>
+<text x="349.5" y="470" class="detalle">Burndown: restante · burnup: hecho + alcance</text>
+<rect x="5" y="489" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="506" class="categoria">4. CI/CD y despliegue</text>
+<text x="12" y="523" class="detalle">CI: integrar y verificar frecuentemente</text>
+<text x="12" y="538" class="detalle">Delivery: desplegable · Deployment: automático</text>
+<text x="12" y="553" class="detalle">Jenkinsfile · .gitlab-ci.yml</text>
+<text x="12" y="568" class="detalle">GitHub Actions: .github/workflows/</text>
+<text x="12" y="583" class="detalle">Quality gate: condición · runner: ejecución</text>
+<text x="12" y="598" class="detalle">Argo CD: GitOps · blue-green: dos entornos</text>
+<text x="12" y="613" class="detalle">Canary: fracción de tráfico · feature flags</text>
+<rect x="342.5" y="489" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="506" class="categoria">5. Pruebas y técnicas</text>
+<text x="349.5" y="523" class="detalle">Verificación: requisitos · validación: uso</text>
+<text x="349.5" y="538" class="detalle">Oráculo: resultado esperado · 5 niveles ISTQB</text>
+<text x="349.5" y="553" class="detalle">Confirmación: defecto · regresión: efectos adversos</text>
+<text x="349.5" y="568" class="detalle">Negra: equivalencia, límites, tablas de decisión</text>
+<text x="349.5" y="583" class="detalle">Caja blanca: sentencias, ramas · mutación</text>
+<text x="349.5" y="598" class="detalle">Carga, estrés, resistencia (soak), picos, volumen</text>
+<text x="349.5" y="613" class="detalle">TDD: red, green, refactor · BDD: Gherkin</text>
+<rect x="1" y="640" width="678" height="312" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="657" class="grupo">HERRAMIENTAS, GIT Y COLABORACIÓN</text>
+<rect x="5" y="664" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="681" class="categoria">5. Herramientas de pruebas</text>
+<text x="12" y="698" class="detalle">JUnit: Java · assertThrows: excepción</text>
+<text x="12" y="713" class="detalle">Mockito: dobles · Pact: contratos</text>
+<text x="12" y="728" class="detalle">JaCoCo: cobertura · PIT: mutación</text>
+<text x="12" y="743" class="detalle">Checkstyle: estilo · SpotBugs: sucesor FindBugs</text>
+<text x="12" y="758" class="detalle">Selenium / Playwright: navegadores</text>
+<text x="12" y="773" class="detalle">JMeter / k6: carga · Cucumber: Gherkin</text>
+<text x="12" y="788" class="detalle">Avocado: sistemas · flaky: resultado inconsistente</text>
+<rect x="342.5" y="664" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="681" class="categoria">6. Git: modelos y objetos</text>
+<text x="349.5" y="698" class="detalle">CVS / SVN: centralizado · Git: distribuido</text>
+<text x="349.5" y="713" class="detalle">Git: Linus Torvalds (2005)</text>
+<text x="349.5" y="728" class="detalle">Blob: contenido · tree: nombres y referencias</text>
+<text x="349.5" y="743" class="detalle">Commit: árbol, padres y metadatos</text>
+<text x="349.5" y="758" class="detalle">Tag anotado: objeto · HEAD: referencia actual</text>
+<text x="349.5" y="773" class="detalle">Working tree → add → índice → commit</text>
+<text x="349.5" y="788" class="detalle">Bare: sin árbol de trabajo · .git: metadatos</text>
+<rect x="5" y="807" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="824" class="categoria">6. Comandos y ramas</text>
+<text x="12" y="841" class="detalle">fetch: descarga · pull: descarga e integra</text>
+<text x="12" y="856" class="detalle">push: publica · switch: cambia rama</text>
+<text x="12" y="871" class="detalle">merge: integra · rebase: reaplica commits</text>
+<text x="12" y="886" class="detalle">cherry-pick: aplica commits seleccionados</text>
+<text x="12" y="901" class="detalle">revert: commit inverso · reset: cambia estado</text>
+<text x="12" y="916" class="detalle">stash: guarda temporalmente · reflog: referencias</text>
+<text x="12" y="931" class="detalle">Gitflow: main, develop, feature, release, hotfix</text>
+<rect x="342.5" y="807" width="332.5" height="139" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="824" class="categoria">7. Colaboración y versiones</text>
+<text x="349.5" y="841" class="detalle">Fork: repositorio derivado · clone: copia local</text>
+<text x="349.5" y="856" class="detalle">PR/MR: propuesta de integración</text>
+<text x="349.5" y="871" class="detalle">GitHub, GitLab, Bitbucket, Azure DevOps</text>
+<text x="349.5" y="886" class="detalle">EGit: Eclipse · MantisBT: incidencias</text>
+<text x="349.5" y="901" class="detalle">CODEOWNERS: responsables de revisión</text>
+<text x="349.5" y="916" class="detalle">SemVer: MAJOR incompatibilidad, MINOR función,</text>
+<text x="349.5" y="931" class="detalle">PATCH corrección compatible</text>
+</svg>

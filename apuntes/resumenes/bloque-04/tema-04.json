@@ -1,0 +1,91 @@
+{
+  "id": "IV.4",
+  "title": "Administración y monitorización de LAN",
+  "pages": [
+    {
+      "subtitle": "Configuración, identidad y segmentación",
+      "cards": [
+        {
+          "title": "Configurar la red",
+          "lines": [
+            "DHCPv4: Discover → Offer → Request → ACK; servidor UDP 67 y cliente UDP 68.",
+            "Relay permite alcanzar al servidor desde otra red.",
+            "DNS resuelve nombres; el gateway permite salir de la subred."
+          ]
+        },
+        {
+          "title": "DNS y tiempo",
+          "lines": [
+            "A/AAAA: IPv4/IPv6; CNAME: alias; PTR: resolución inversa; MX: servidor de correo.",
+            "AXFR: transferencia completa de zona; IXFR: incremental.",
+            "DNS usa UDP y TCP 53; NTP utiliza habitualmente UDP 123."
+          ]
+        },
+        {
+          "title": "Identidad y directorio",
+          "lines": [
+            "AD DS organiza dominios en árboles y bosques; el bosque es frontera de seguridad.",
+            "Kerberos autentica con tickets; LDAP accede al directorio; DNS localiza servicios.",
+            "SSSD integra en Linux identidades de fuentes remotas; DN identifica una entrada LDAP."
+          ]
+        },
+        {
+          "title": "AAA y acceso a la red",
+          "lines": [
+            "AAA: autenticación, autorización y registro de actividad.",
+            "802.1X: suplicante, autenticador y servidor de autenticación; suele emplear RADIUS.",
+            "TACACS+ usa normalmente TCP 49 y se emplea para administración de equipos."
+          ]
+        },
+        {
+          "title": "Dispositivos y gestión",
+          "lines": [
+            "LLDP descubre vecinos directos; las VLAN separan dominios de difusión.",
+            "NETCONF y RESTCONF permiten administrar equipos mediante interfaces estructuradas."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Monitorización, tráfico y diagnóstico",
+      "cards": [
+        {
+          "title": "SNMP y herramientas",
+          "lines": [
+            "Gestor consulta al agente en UDP 161; recibe notificaciones habitualmente en UDP 162.",
+            "MIB describe objetos gestionados; OID identifica cada objeto.",
+            "SNMPv3 puede aportar autenticación y privacidad."
+          ]
+        },
+        {
+          "title": "Medición y control",
+          "lines": [
+            "QoS prioriza tráfico según la política configurada.",
+            "Shaping retiene tráfico para suavizar la tasa; policing limita sin ese búfer, normalmente descartando o remarcando."
+          ]
+        },
+        {
+          "title": "Operaciones SNMP",
+          "lines": [
+            "GET consulta; GETNEXT recorre sucesores; GETBULK recupera datos en lotes.",
+            "SNMPv1 y v2c usan comunidades; v3 admite autenticación y privacidad."
+          ]
+        },
+        {
+          "title": "Eventos, flujos y paquetes",
+          "lines": [
+            "Syslog recoge eventos. NetFlow e IPFIX resumen flujos. Una captura permite inspeccionar paquetes.",
+            "Comprueba latencia, pérdidas y errores de interfaz antes de atribuir el fallo a una aplicación."
+          ]
+        },
+        {
+          "title": "Mantenimiento y continuidad",
+          "lines": [
+            "Inventario, copia de configuración y control de cambios ayudan a revertir problemas.",
+            "El diagnóstico sigue el recorrido: enlace, dirección y rutas, DNS, puerto y servicio."
+          ]
+        }
+      ]
+    }
+  ]
+}

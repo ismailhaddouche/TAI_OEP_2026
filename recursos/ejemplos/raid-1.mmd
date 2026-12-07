@@ -1,0 +1,36 @@
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    A["RAID 1: duplicación"] -->|Copia completa| D1
+    A -->|Copia completa| D2
+    D1@{ icon: "tai:disco", label: "Disco 1", pos: "t", h: 40 }
+    D2@{ icon: "tai:disco", label: "Disco 2", pos: "t", h: 40 }
+    D1 --- B1["A1"]
+    B1 --- B2["A2"]
+    D2 --- C1["A1"]
+    C1 --- C2["A2"]
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class A principal;
+    class D1,D2 categoria;
+    class B1,B2,C1,C2 detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;

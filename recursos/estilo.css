@@ -1,0 +1,157 @@
+/* Estilo común TAI 2026. Valores de skills/estilo.md, apartados 4, 5 y 10. */
+@page {
+  size: A4 portrait;
+  margin: 20mm 15mm 20mm 25mm;
+  @top-left {
+    content: string(tai-cabecera);
+    font: 9pt Inter, Arial, sans-serif;
+    color: #000000;
+  }
+  @bottom-center {
+    content: "Página " counter(page);
+    font: 9pt Inter, Arial, sans-serif;
+    color: #000000;
+  }
+}
+
+:is(.tai-tema, .markdown-body) {
+  --tai-rojo: #C00000;
+  --tai-azul: #174A9C;
+  --tai-negro: #000000;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 11pt;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--tai-negro);
+  text-align: left;
+  background-color: #FFFFFF;
+  background-image: linear-gradient(to right, #EEEEEE 1px, transparent 1px),
+                    linear-gradient(to bottom, #EEEEEE 1px, transparent 1px);
+  background-size: 5mm 5mm;
+  overflow-wrap: break-word;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+.tai-tema[data-tai-header] { string-set: tai-cabecera attr(data-tai-header); }
+
+:is(.tai-tema, .markdown-body) :is(h1, h2, h3, h4) {
+  font-family: inherit;
+  font-weight: 600;
+  line-height: 1.5;
+  border: 0;
+  padding: 0;
+  break-after: avoid-page;
+  page-break-after: avoid;
+}
+:is(.tai-tema, .markdown-body) h1 { font-size: 16pt; color: var(--tai-rojo); margin: 0 0 10pt; }
+:is(.tai-tema, .markdown-body) h2 { font-size: 13pt; color: var(--tai-azul); margin: 12pt 0 6pt; }
+:is(.tai-tema, .markdown-body) h3 { font-size: 12pt; color: var(--tai-azul); margin: 10pt 0 4pt; }
+:is(.tai-tema, .markdown-body) h4 { font-size: 11pt; color: var(--tai-azul); margin: 8pt 0 4pt; }
+:is(.tai-tema, .markdown-body) p { margin: 0 0 6pt; text-indent: 0; orphans: 2; widows: 2; }
+:is(.tai-tema, .markdown-body) h1 + p { break-after: avoid-page; page-break-after: avoid; }
+:is(.tai-tema, .markdown-body) strong { font-weight: 600; }
+:is(.tai-tema, .markdown-body) u { color: var(--tai-azul); }
+:is(.tai-tema, .markdown-body) a { color: var(--tai-azul); text-decoration: underline; overflow-wrap: anywhere; }
+
+:is(.tai-tema, .markdown-body) :is(ul, ol) { margin: 6pt 0; padding-inline-start: 4mm; }
+:is(.tai-tema, .markdown-body) li { margin: 0 0 2pt; }
+:is(.tai-tema, .markdown-body) li:last-child { margin-bottom: 0; }
+:is(.tai-tema, .markdown-body) li > p { margin: 0; }
+:is(.tai-tema, .markdown-body) li :is(ul, ol) { margin: 2pt 0; }
+
+:is(.tai-tema, .markdown-body) table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+  max-width: 100%;
+  margin: 8pt 0;
+  font-size: 10.5pt;
+  line-height: 1.5;
+  background: transparent;
+}
+:is(.tai-tema, .markdown-body) :is(th, td) {
+  padding: 2mm;
+  border: 0.5pt solid var(--tai-negro);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+  background: transparent;
+}
+/* Las cabeceras conservan palabras completas: solo se permite el salto entre palabras. */
+:is(.tai-tema, .markdown-body) :is(th, th *) {
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+  hyphens: none !important;
+}
+:is(.tai-tema, .markdown-body) th .tai-palabra-cabecera {
+  display: inline-block;
+  white-space: nowrap !important;
+}
+:is(.tai-tema, .markdown-body) th {
+  color: var(--tai-azul);
+  font-weight: 600;
+  white-space: normal;
+}
+:is(.tai-tema, .markdown-body) th.tai-cabecera-breve { white-space: nowrap !important; }
+:is(.tai-tema, .markdown-body) table { table-layout: auto; }
+:is(.tai-tema, .markdown-body) table.tai-tabla-compacta :is(th, td) {
+  padding-inline: 1mm;
+}
+:is(.tai-tema, .markdown-body) td { color: var(--tai-negro); }
+:is(.tai-tema, .markdown-body) [align="right"] { text-align: right; }
+:is(.tai-tema, .markdown-body) [align="center"] { text-align: center; }
+:is(.tai-tema, .markdown-body) [valign="middle"] { vertical-align: middle; }
+:is(.tai-tema, .markdown-body) thead { display: table-header-group; }
+:is(.tai-tema, .markdown-body) tr { break-inside: avoid; page-break-inside: avoid; background: transparent; }
+
+:is(.tai-tema, .markdown-body) :is(code, pre, kbd, samp) {
+  font-family: Consolas, "Liberation Mono", monospace;
+  font-size: 10pt;
+  line-height: 1.5;
+  color: var(--tai-negro);
+  font-weight: 400;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+:is(.tai-tema, .markdown-body) :is(code, kbd, samp) { padding: 0; border: 0; }
+:is(.tai-tema, .markdown-body) pre {
+  margin: 8pt 0;
+  padding: 2mm;
+  border: 0.5pt solid var(--tai-negro);
+  white-space: pre;
+  overflow-x: auto;
+  tab-size: 4;
+  orphans: 2;
+  widows: 2;
+}
+:is(.tai-tema, .markdown-body) pre code { font-size: inherit; line-height: inherit; white-space: inherit; }
+:is(.tai-tema, .markdown-body) pre code span { color: inherit; background: transparent; }
+
+:is(.tai-tema, .markdown-body) :is(figure, .mermaid) {
+  margin: 8pt 0;
+  max-width: 100%;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+:is(.tai-tema, .markdown-body) img { max-width: 100%; height: auto; }
+:is(.tai-tema, .markdown-body) :is(figure img, .mermaid svg) { display: block; max-width: 100%; height: auto; margin-inline: auto; }
+:is(.tai-tema, .markdown-body) :is(figcaption, .titulo-figura),
+:is(.tai-tema, .markdown-body) p:has(+ :is(figure, .mermaid, table, pre)) > strong:only-child {
+  font-size: 11pt;
+  font-weight: 600;
+  color: var(--tai-azul);
+}
+:is(.tai-tema, .markdown-body) p:has(+ :is(figure, .mermaid, table, pre)) {
+  break-after: avoid-page;
+  page-break-after: avoid;
+}
+
+@media screen {
+  :is(.tai-tema, .markdown-body) { box-sizing: border-box; max-width: 170mm; margin: 0 auto; }
+}
+@media print {
+  :is(.tai-tema, .markdown-body) { margin: 0; padding: 0; max-width: none; background: transparent; }
+  :is(.tai-tema, .markdown-body) pre { white-space: pre-wrap; overflow: visible; }
+}

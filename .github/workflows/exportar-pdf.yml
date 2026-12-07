@@ -1,0 +1,74 @@
+name: Exportar los cuatro PDF A4 de TAI
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/exportar-pdf.yml'
+      - 'scripts/exportar_pdf.py'
+      - 'scripts/__init__.py'
+      - 'scripts/pdf/**'
+      - 'requirements.txt'
+      - 'recursos/estilo.css'
+      - 'apuntes/**'
+      - 'skills/contenido.md'
+      - 'tests/test_validar_tests.py'
+
+permissions:
+  contents: read
+
+jobs:
+  exportar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validar el banco de tests antes de exportar
+        run: |
+          python -m unittest discover -s tests -p test_validar_tests.py
+          python -m scripts.pdf.validar_tests
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Instalar dependencias
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc fonts-dejavu-core fonts-liberation
+          python -m pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+          npm install --no-save --package-lock=false mermaid@11.12.0
+      - name: Generar y verificar los cuatro PDF
+        run: |
+          python scripts/exportar_pdf.py --help
+          python -m scripts.pdf todos
+      - name: Subir PDF de Apuntes
+        uses: actions/upload-artifact@v4
+        with:
+          name: Apuntes-TAI-2026
+          path: dist/Apuntes-TAI-2026.pdf
+          if-no-files-found: error
+          retention-days: 30
+      - name: Subir PDF de Test
+        uses: actions/upload-artifact@v4
+        with:
+          name: Test-TAI-2026
+          path: dist/Test-TAI-2026.pdf
+          if-no-files-found: error
+          retention-days: 30
+      - name: Subir PDF de Supuestos prácticos
+        uses: actions/upload-artifact@v4
+        with:
+          name: Supuestos-practicos-TAI-2026
+          path: dist/Supuestos-practicos-TAI-2026.pdf
+          if-no-files-found: error
+          retention-days: 30
+      - name: Subir PDF de Resúmenes
+        uses: actions/upload-artifact@v4
+        with:
+          name: Resumenes-TAI-2026
+          path: dist/Resumenes-TAI-2026.pdf
+          if-no-files-found: error
+          retention-days: 30

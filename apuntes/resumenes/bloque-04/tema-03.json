@@ -1,0 +1,112 @@
+{
+  "id": "IV.3",
+  "title": "Correo, contenedores y nube",
+  "pages": [
+    {
+      "subtitle": "Protocolos de correo y ejecución aislada",
+      "cards": [
+        {
+          "title": "Recorrido del mensaje",
+          "lines": [
+            "MUA: cliente; MSA: recibe el envío del usuario; MTA: transfiere entre servidores.",
+            "MDA: entrega al buzón; IMAP y POP3 ofrecen acceso desde el cliente.",
+            "El registro MX ayuda a localizar el servidor receptor del dominio."
+          ]
+        },
+        {
+          "title": "SMTP y formato",
+          "lines": [
+            "TCP 25: transferencia entre servidores; 587: submission, habitualmente STARTTLS; 465: submission con TLS implícito.",
+            "El sobre SMTP dirige la entrega; las cabeceras describen el mensaje.",
+            "MIME permite adjuntos, distintas codificaciones y contenido multiparte."
+          ]
+        },
+        {
+          "title": "Acceso al buzón",
+          "lines": [
+            "IMAP sincroniza carpetas y estado: 143, o 993 con TLS implícito.",
+            "POP3 recupera mensajes: 110, o 995 con TLS implícito.",
+            "POP3 no obliga a borrar del servidor tras descargar; depende de la operación y la configuración."
+          ]
+        },
+        {
+          "title": "Autenticación de dominio",
+          "lines": [
+            "SPF autoriza orígenes para la identidad del sobre; DKIM firma campos y contenido seleccionados.",
+            "DMARC comprueba que al menos SPF o DKIM valide con alineación respecto al dominio de From.",
+            "Estas medidas reducen suplantación; no son cifrado extremo a extremo."
+          ]
+        },
+        {
+          "title": "Imagen frente a contenedor",
+          "lines": [
+            "Imagen: plantilla de capas; contenedor: instancia aislada que comparte el núcleo del anfitrión.",
+            "Namespaces aíslan vistas de recursos; cgroups limitan y contabilizan su consumo.",
+            "Registro: almacena y distribuye imágenes; OCI define especificaciones."
+          ]
+        },
+        {
+          "title": "Construcción y persistencia",
+          "lines": [
+            "Dockerfile: FROM indica imagen base; RUN ejecuta durante la construcción.",
+            "ENTRYPOINT fija el ejecutable por defecto; CMD aporta comando o argumentos por defecto.",
+            "Usa volúmenes para persistir datos más allá del ciclo de vida del contenedor."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Orquestación, microservicios y modelos cloud",
+      "cards": [
+        {
+          "title": "Objetos de Kubernetes",
+          "lines": [
+            "Pod: unidad mínima desplegable; Deployment gestiona réplicas y actualizaciones.",
+            "StatefulSet: identidad estable; DaemonSet: pods en nodos seleccionados.",
+            "Job ejecuta hasta completar; CronJob programa Jobs."
+          ]
+        },
+        {
+          "title": "Acceso y salud",
+          "lines": [
+            "Service proporciona acceso estable a un conjunto de pods; Ingress dirige tráfico HTTP(S) con controlador.",
+            "Si falla readiness, el pod deja de recibir tráfico del servicio. Si falla liveness repetidamente, el kubelet detiene el contenedor y aplica su política de reinicio.",
+            "ConfigMap: configuración; Secret: datos sensibles que también necesitan controles de protección."
+          ]
+        },
+        {
+          "title": "Microservicios",
+          "lines": [
+            "API Gateway: punto de entrada y encaminamiento para clientes.",
+            "Service mesh: gestiona comunicaciones entre servicios.",
+            "La observabilidad combina métricas, registros y trazas."
+          ]
+        },
+        {
+          "title": "Datos distribuidos",
+          "lines": [
+            "Saga: varias transacciones locales, con compensaciones cuando procede.",
+            "Outbox: guarda cambio y evento en la misma transacción; su publicación ocurre después.",
+            "Un consumidor idempotente evita repetir el efecto ante reentregas."
+          ]
+        },
+        {
+          "title": "Resiliencia",
+          "lines": [
+            "Timeout limita la espera; reintentos controlados pueden resolver fallos transitorios.",
+            "Circuit breaker interrumpe temporalmente llamadas ante fallos repetidos.",
+            "La redundancia mejora disponibilidad, pero requiere comprobar recuperación."
+          ]
+        },
+        {
+          "title": "Nube y responsabilidad",
+          "lines": [
+            "IaaS: infraestructura; PaaS: plataforma de ejecución; SaaS: aplicación.",
+            "Pública, privada e híbrida describen el despliegue, no el modelo de servicio.",
+            "Autoservicio, acceso por red, recursos compartidos, elasticidad y medición caracterizan la nube."
+          ]
+        }
+      ]
+    }
+  ]
+}

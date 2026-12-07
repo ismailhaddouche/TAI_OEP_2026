@@ -1,0 +1,105 @@
+{
+  "id": "III.8",
+  "title": "Accesibilidad, usabilidad y desarrollo seguro",
+  "pages": [
+    {
+      "subtitle": "Diseño universal y validación de accesibilidad",
+      "cards": [
+        {
+          "title": "Conceptos que no son sinónimos",
+          "lines": [
+            "Accesibilidad: reducir barreras de uso. Usabilidad: lograr objetivos con eficacia, eficiencia y satisfacción.",
+            "Diseño universal: diseñar desde el principio para el máximo número de personas, sin excluir productos de apoyo."
+          ]
+        },
+        {
+          "title": "Normativa y estándar",
+          "lines": [
+            "RD 1112/2018: accesibilidad de sitios web y apps móviles del sector público, con ámbito y excepciones propios.",
+            "EN 301 549 incluye requisitos TIC adicionales a WCAG. Una versión técnica nueva no sustituye automáticamente la referencia armonizada."
+          ]
+        },
+        {
+          "title": "Obligaciones y evaluación",
+          "lines": [
+            "Declara el grado de conformidad, los contenidos no accesibles y el mecanismo de comunicación según el régimen aplicable.",
+            "Combina herramientas automáticas con comprobación manual de teclado, foco, ampliación y tecnologías de apoyo."
+          ]
+        },
+        {
+          "title": "WCAG: POUR",
+          "lines": [
+            "Perceptible, Operable, Comprensible, Robusto. Los niveles A, AA y AAA son acumulativos.",
+            "A/AA cubren medidas como texto alternativo, navegación por teclado e identificación de errores, según el criterio."
+          ]
+        },
+        {
+          "title": "HTML semántico y ARIA",
+          "lines": [
+            "Prefiere controles nativos; ARIA comunica nombre, rol o estado cuando hace falta, no implementa por sí sola el comportamiento.",
+            "Etiqueta campos. No uses solo color para comunicar errores. Mantén orden y foco visibles."
+          ]
+        },
+        {
+          "title": "Usabilidad práctica",
+          "lines": [
+            "Visibilidad del estado, lenguaje familiar, consistencia y prevención de errores.",
+            "Invisibilidad del foco o navegación rota no se resuelven cambiando colores.",
+            "Evalúa con tareas reales y usuarios, además de revisión heurística."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Puesto y desarrollo: controles que se complementan",
+      "cards": [
+        {
+          "title": "Confidencialidad, integridad y disponibilidad",
+          "lines": [
+            "Confidencialidad: acceso solo autorizado. Integridad: cambios autorizados y datos correctos. Disponibilidad: servicio accesible cuando se necesita.",
+            "Cifrado protege datos; una copia probada ayuda a recuperarlos. Un control no sustituye al otro."
+          ]
+        },
+        {
+          "title": "Puesto de usuario",
+          "lines": [
+            "Parches, protección del endpoint, bloqueo de sesión y privilegio mínimo.",
+            "MFA combina factores distintos; dos contraseñas siguen siendo el mismo tipo de factor.",
+            "Copias y pruebas de restauración reducen el impacto de incidentes."
+          ]
+        },
+        {
+          "title": "Diseño seguro",
+          "lines": [
+            "Introduce requisitos de seguridad desde el análisis: activos, amenazas y controles.",
+            "Defiende por capas y trata la entrada externa como no confiable.",
+            "ENS: integra requisitos y evaluación según el sistema y sus riesgos."
+          ]
+        },
+        {
+          "title": "Datos y autorización",
+          "lines": [
+            "Parametriza consultas; codifica salidas según el contexto.",
+            "Autenticar la identidad no autoriza el acceso a todos los recursos: comprueba permisos en el servidor para cada operación.",
+            "Protege secretos y evita información sensible en registros."
+          ]
+        },
+        {
+          "title": "Sesiones y dependencias",
+          "lines": [
+            "Usa cookies con atributos adecuados y protege operaciones con estado frente a solicitudes cruzadas.",
+            "Inventaría, actualiza y verifica dependencias; retira las que no sean necesarias."
+          ]
+        },
+        {
+          "title": "Pruebas complementarias",
+          "lines": [
+            "SAST analiza el código sin ejecutar la aplicación; DAST observa la aplicación en ejecución; SCA revisa componentes de terceros.",
+            "Los hallazgos necesitan interpretación y corrección: pasar una herramienta no demuestra ausencia de fallos."
+          ]
+        }
+      ]
+    }
+  ],
+  "short": "Accesibilidad y desarrollo seguro"
+}

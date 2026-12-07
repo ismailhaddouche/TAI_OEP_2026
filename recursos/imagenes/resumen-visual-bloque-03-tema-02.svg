@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="960" viewBox="0 0 680 960" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque III, tema 2</title>
+<desc id="descripcion">Lenguajes, tipos de datos, operadores, estructuras de control, subprogramas, recursividad, vectores, registros y algoritmos.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000;font-size:13.6px}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:14px;font-weight:bold;fill:#174A9C}.detalle{font-size:13.6px}</style>
+<rect width="680" height="960" fill="#FFFFFF"/>
+<rect x="1" y="4" width="678" height="271.8" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="19" class="grupo">FUNDAMENTOS, TIPOS Y CONTROL</text>
+<rect x="5" y="25" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="41" class="categoria">1. Lenguajes y traducción</text>
+<text x="12" y="54" class="detalle">Algoritmo: entrada → proceso → salida</text>
+<text x="12" y="68.2" class="detalle">Imperativo · OO · funcional · lógico</text>
+<text x="12" y="82.4" class="detalle">Fortran: ciencia · COBOL: empresa</text>
+<text x="12" y="96.6" class="detalle">Simula: objetos · Prolog: lógica</text>
+<text x="12" y="110.8" class="detalle">Haskell: funcional · Vala: GObject</text>
+<text x="12" y="125" class="detalle">Compilar · interpretar · enlazar · JIT</text>
+<text x="12" y="139.2" class="detalle">O(1) · O(log n) · O(n) · O(n²)</text>
+<rect x="342.5" y="25" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="41" class="categoria">2. Datos y representación</text>
+<text x="349.5" y="54" class="detalle">Entero n bits: 0…2ⁿ−1 sin signo</text>
+<text x="349.5" y="68.2" class="detalle">Con signo: −2ⁿ⁻¹…2ⁿ⁻¹−1 (C2)</text>
+<text x="349.5" y="82.4" class="detalle">IEEE 754: 32 (1/8/23) · 64 (1/11/52)</text>
+<text x="349.5" y="96.6" class="detalle">Java: byte 8 · short 16 · int 32 · long 64</text>
+<text x="349.5" y="110.8" class="detalle">char: unidad UTF-16 de 16 bits</text>
+<text x="349.5" y="125" class="detalle">BigDecimal · Decimal · decimal (C#)</text>
+<text x="349.5" y="139.2" class="detalle">Estático / dinámico · conversión · referencia</text>
+<rect x="5" y="150.4" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="166.4" class="categoria">3. Operadores</text>
+<text x="12" y="179.4" class="detalle">Aritméticos · relacionales · lógicos</text>
+<text x="12" y="193.6" class="detalle">DIV: cociente · MOD: resto</text>
+<text x="12" y="207.8" class="detalle">Python //: piso · is: identidad</text>
+<text x="12" y="222" class="detalle">++i: valor nuevo · i++: anterior</text>
+<text x="12" y="236.2" class="detalle">AND/OR: cortocircuito con &amp;&amp; / ||</text>
+<text x="12" y="250.4" class="detalle">Java &gt;&gt;&gt;: relleno de ceros · &gt;&gt;: signo</text>
+<text x="12" y="264.6" class="detalle">C#: ?? · C: sizeof · ^: XOR</text>
+<rect x="342.5" y="150.4" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="166.4" class="categoria">4. Condicionales</text>
+<text x="349.5" y="179.4" class="detalle">Secuencia · selección · iteración</text>
+<text x="349.5" y="193.6" class="detalle">Rombo: decisión · flechas Sí/No</text>
+<text x="349.5" y="207.8" class="detalle">SI: una rama · SI/SINO: dos ramas</text>
+<text x="349.5" y="222" class="detalle">Selección múltiple: según valor</text>
+<text x="349.5" y="236.2" class="detalle">Condición anidada: decisión interna</text>
+<text x="349.5" y="250.4" class="detalle">break: termina · continue: siguiente</text>
+<text x="349.5" y="264.6" class="detalle">Python pass: operación vacía</text>
+<rect x="1" y="280.8" width="678" height="271.8" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="295.8" class="grupo">ITERACIÓN, SUBPROGRAMAS Y VECTORES</text>
+<rect x="5" y="301.8" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="317.8" class="categoria">5. Bucles</text>
+<text x="12" y="330.8" class="detalle">MIENTRAS: condición previa (0 o más)</text>
+<text x="12" y="345" class="detalle">REPETIR: condición posterior (1 o más)</text>
+<text x="12" y="359.2" class="detalle">do-while: repetir si condición verdadera</text>
+<text x="12" y="373.4" class="detalle">PARA: inicialización · límite · paso</text>
+<text x="12" y="387.6" class="detalle">Contador +1 · acumulador: suma</text>
+<text x="12" y="401.8" class="detalle">Centinela: fin · bandera: estado</text>
+<text x="12" y="416" class="detalle">Anidados: n × m si recorridos completos</text>
+<rect x="342.5" y="301.8" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="317.8" class="categoria">6. Funciones y parámetros</text>
+<text x="349.5" y="330.8" class="detalle">Formal: declaración · real: argumento</text>
+<text x="349.5" y="345" class="detalle">VALOR: copia · REF: variable original</text>
+<text x="349.5" y="359.2" class="detalle">Java: siempre por valor (referencias incl.)</text>
+<text x="349.5" y="373.4" class="detalle">C#: ref / out / in · params (array)</text>
+<text x="349.5" y="387.6" class="detalle">Local / global · alcance ≠ duración</text>
+<text x="349.5" y="401.8" class="detalle">return · lambda · yield · template</text>
+<text x="349.5" y="416" class="detalle">static · native · nonlocal · constexpr</text>
+<rect x="5" y="427.2" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="443.2" class="categoria">7. Recursividad</text>
+<text x="12" y="456.2" class="detalle">Caso base · llamada a problema menor</text>
+<text x="12" y="470.4" class="detalle">Factorial: 0! = 1; n! = n × (n−1)!</text>
+<text x="12" y="484.6" class="detalle">Pila: descenso de llamadas y retorno</text>
+<text x="12" y="498.8" class="detalle">Fibonacci: F(n−1) + F(n−2)</text>
+<text x="12" y="513" class="detalle">Memoización: reutilizar resultados</text>
+<text x="12" y="527.2" class="detalle">MCD(a,b) = MCD(b,a MOD b)</text>
+<text x="12" y="541.4" class="detalle">StackOverflowError · RecursionError</text>
+<rect x="342.5" y="427.2" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="443.2" class="categoria">8.1–8.4. Vectores y matrices</text>
+<text x="349.5" y="456.2" class="detalle">Índices 0…n−1 · acceso O(1)</text>
+<text x="349.5" y="470.4" class="detalle">Suma · media (n&gt;0) · mínimo · máximo</text>
+<text x="349.5" y="484.6" class="detalle">Insertar: desplazar a la derecha</text>
+<text x="349.5" y="498.8" class="detalle">Eliminar: desplazar a la izquierda</text>
+<text x="349.5" y="513" class="detalle">Fila i, columna j: matriz[i][j]</text>
+<text x="349.5" y="527.2" class="detalle">C++: array fijo · vector dinámico</text>
+<text x="349.5" y="541.4" class="detalle">Java length · C# Length · Python len()</text>
+<rect x="1" y="557.6" width="678" height="397.2" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="572.6" class="grupo">ALGORITMOS, ESTRUCTURAS Y SINTAXIS</text>
+<rect x="5" y="578.6" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="594.6" class="categoria">8.5–8.7. Búsqueda</text>
+<text x="12" y="607.6" class="detalle">Secuencial: O(n) · sin orden</text>
+<text x="12" y="621.8" class="detalle">Binaria: O(log n) · vector ordenado</text>
+<text x="12" y="636" class="detalle">medio = izq + (der−izq) DIV 2</text>
+<text x="12" y="650.2" class="detalle">Salto: bloques de √n</text>
+<text x="12" y="664.4" class="detalle">Interpolación: estima por valor</text>
+<text x="12" y="678.6" class="detalle">Exponencial: índices 1, 2, 4, 8…</text>
+<text x="12" y="692.8" class="detalle">Sin coincidencia: devolver −1</text>
+<rect x="342.5" y="578.6" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="594.6" class="categoria">8.8. Ordenación</text>
+<text x="349.5" y="607.6" class="detalle">Burbuja: intercambia adyacentes</text>
+<text x="349.5" y="621.8" class="detalle">Selección: mínimo del resto</text>
+<text x="349.5" y="636" class="detalle">Inserción: prefijo ordenado</text>
+<text x="349.5" y="650.2" class="detalle">Merge sort: divide y mezcla · O(n log n)</text>
+<text x="349.5" y="664.4" class="detalle">Quicksort: pivote · peor O(n²)</text>
+<text x="349.5" y="678.6" class="detalle">Estables: burbuja, inserción, merge</text>
+<text x="349.5" y="692.8" class="detalle">std::sort / stable_sort · Arrays.sort</text>
+<rect x="5" y="704" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="720" class="categoria">9.1–9.4. Registros y listas</text>
+<text x="12" y="733" class="detalle">Registro: campos con nombre y tipo</text>
+<text x="12" y="747.2" class="detalle">Vector de registros: v[i].campo</text>
+<text x="12" y="761.4" class="detalle">C: struct · union · typedef · enum</text>
+<text x="12" y="775.6" class="detalle">TAD: interfaz independiente de implementación</text>
+<text x="12" y="789.8" class="detalle">Array dinámico: longitud y capacidad</text>
+<text x="12" y="804" class="detalle">Lista simple: siguiente · doble: anterior</text>
+<text x="12" y="818.2" class="detalle">Circular: último enlaza al primero</text>
+<rect x="342.5" y="704" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="720" class="categoria">9.5–9.10. Estructuras</text>
+<text x="349.5" y="733" class="detalle">Pila LIFO: PUSH · POP · PEEK</text>
+<text x="349.5" y="747.2" class="detalle">Cola FIFO: ENQUEUE · DEQUEUE</text>
+<text x="349.5" y="761.4" class="detalle">Deque: ambos extremos · heap: prioridad</text>
+<text x="349.5" y="775.6" class="detalle">ABB: izquierda menor, derecha mayor</text>
+<text x="349.5" y="789.8" class="detalle">Preorden RID · inorden IRD · postorden IDR</text>
+<text x="349.5" y="804" class="detalle">DFS: pila · BFS: cola</text>
+<text x="349.5" y="818.2" class="detalle">Hash: colisión · encadenamiento · sondeo</text>
+<rect x="5" y="829.4" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="845.4" class="categoria">10.1. Bibliotecas y memoria</text>
+<text x="12" y="858.4" class="detalle">C: stdio.h (printf) · math.h (sqrt)</text>
+<text x="12" y="872.6" class="detalle">stdlib.h: malloc · calloc · realloc · free</text>
+<text x="12" y="886.8" class="detalle">string.h: strlen · strcmp · memmove</text>
+<text x="12" y="901" class="detalle">stdint.h · limits.h (INT_MAX)</text>
+<text x="12" y="915.2" class="detalle">C++: vector · algorithm · unique_ptr</text>
+<text x="12" y="929.4" class="detalle">Java: java.util · Arrays.binarySearch</text>
+<text x="12" y="943.6" class="detalle">Python: collections · zip · enumerate</text>
+<rect x="342.5" y="829.4" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="845.4" class="categoria">10.2–10.3. Programa y errores</text>
+<text x="349.5" y="858.4" class="detalle">Tipos · constantes · funciones · principal</text>
+<text x="349.5" y="872.6" class="detalle">Validar datos → acumular → devolver</text>
+<text x="349.5" y="886.8" class="detalle">Pruebas: normal · límite · vacío · inválido</text>
+<text x="349.5" y="901" class="detalle">Java: throw / throws · IOException</text>
+<text x="349.5" y="915.2" class="detalle">Java: parseInt · NumberFormatException</text>
+<text x="349.5" y="929.4" class="detalle">C#: NullReferenceException</text>
+<text x="349.5" y="943.6" class="detalle">Python: NameError · KeyError · ValueError</text>
+</svg>

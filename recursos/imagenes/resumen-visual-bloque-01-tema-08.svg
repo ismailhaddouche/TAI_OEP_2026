@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="436" viewBox="0 0 680 436" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque I, tema 8</title>
+<desc id="descripcion">Registro electrónico, notificaciones, Esquema Nacional de Seguridad y Esquema Nacional de Interoperabilidad.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:13px;font-weight:bold;fill:#174A9C}.detalle{font-size:11.5px}</style>
+<rect width="680" height="436" fill="#FFFFFF"/>
+<text x="8" y="20" class="grupo">ACCESO Y REGISTRO ELECTRÓNICO</text>
+<rect x="5" y="27" width="330" height="78" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="43" class="categoria">Canal electrónico · Ley 39/2015</text>
+<text x="12" y="60" class="detalle">Personas físicas no obligadas: pueden elegir</text>
+<text x="12" y="77" class="detalle">Los sujetos obligados deben usar la vía electrónica</text>
+<text x="12" y="94" class="detalle">Obligados: si presentan en papel, cuenta la subsanación</text>
+<rect x="345" y="27" width="330" height="78" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="43" class="categoria">Registro y plazos</text>
+<text x="352" y="60" class="detalle">Abierto 24 horas, todos los días</text>
+<text x="352" y="77" class="detalle">En plazo por días hábiles: pasa al primer hábil, salvo excepción</text>
+<text x="352" y="94" class="detalle">Expediente en curso; archivo de procedimientos finalizados</text>
+<text x="8" y="128" class="grupo">NOTIFICACIONES ELECTRÓNICAS</text>
+<rect x="5" y="135" width="330" height="78" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="151" class="categoria">Puesta a disposición y acceso</text>
+<text x="12" y="168" class="detalle">En sede electrónica, DEHú o ambas</text>
+<text x="12" y="185" class="detalle">Al acceder al contenido, se practica la notificación</text>
+<text x="12" y="202" class="detalle">El aviso al correo o al móvil no es la notificación</text>
+<rect x="345" y="135" width="330" height="78" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="151" class="categoria">Si no hay acceso</text>
+<text x="352" y="168" class="detalle">Canal obligatorio o elegido: rechazo a los 10 días</text>
+<text x="352" y="185" class="detalle">Se cuentan días naturales desde la puesta a disposición</text>
+<text x="352" y="202" class="detalle">Notificación infructuosa: anuncio en el BOE</text>
+<text x="8" y="236" class="grupo">ENS · REAL DECRETO 311/2022</text>
+<rect x="5" y="243" width="330" height="78" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="259" class="categoria">Dimensiones y categoría</text>
+<text x="12" y="276" class="detalle">Disponibilidad, autenticidad, integridad,</text>
+<text x="12" y="293" class="detalle">confidencialidad y trazabilidad</text>
+<text x="12" y="310" class="detalle">La categoría toma el nivel más alto</text>
+<rect x="345" y="243" width="330" height="78" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="259" class="categoria">Conformidad</text>
+<text x="352" y="276" class="detalle">Básica: autoevaluación y declaración</text>
+<text x="352" y="293" class="detalle">Media y alta: auditoría y certificación</text>
+<text x="352" y="310" class="detalle">ITS obligatorias; las guías CCN apoyan la aplicación</text>
+<text x="8" y="344" class="grupo">ENI Y NORMAS TÉCNICAS DE INTEROPERABILIDAD</text>
+<rect x="5" y="351" width="330" height="78" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="367" class="categoria">ENI · Real Decreto 4/2010</text>
+<text x="12" y="384" class="detalle">Dimensiones: organizativa, semántica y técnica</text>
+<text x="12" y="401" class="detalle">La dimensión temporal preserva el acceso futuro</text>
+<text x="12" y="418" class="detalle">Uso de estándares abiertos</text>
+<rect x="345" y="351" width="330" height="78" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="367" class="categoria">NTI</text>
+<text x="352" y="384" class="detalle">Documento: contenido, firma y metadatos</text>
+<text x="352" y="401" class="detalle">Expediente: índice firmado y documentos</text>
+<text x="352" y="418" class="detalle">SICRES 4.0: intercambio de asientos registrales</text>
+</svg>

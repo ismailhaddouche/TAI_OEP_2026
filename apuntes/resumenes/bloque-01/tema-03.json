@@ -1,0 +1,102 @@
+{
+  "id": "I.3",
+  "title": "Gobierno y control parlamentario",
+  "pages": [
+    {
+      "subtitle": "Organización y funciones",
+      "cards": [
+        {
+          "title": "Gobierno no es Administración",
+          "lines": [
+            "Art. 97 CE: dirige política interior y exterior, Administración civil y militar y defensa.",
+            "Ejerce función ejecutiva y potestad reglamentaria."
+          ]
+        },
+        {
+          "title": "Composición",
+          "lines": [
+            "Presidente, vicepresidentes si los hay y ministros. La CE admite otros miembros que establezca la ley.",
+            "Secretarios de Estado y subsecretarios no son miembros del Gobierno."
+          ]
+        },
+        {
+          "title": "Órganos colegiados",
+          "lines": [
+            "Consejo de Ministros y Comisiones Delegadas son órganos colegiados del Gobierno.",
+            "La Comisión General de Secretarios de Estado y Subsecretarios prepara asuntos: no decide por delegación."
+          ]
+        },
+        {
+          "title": "Dirección y decisión",
+          "lines": [
+            "Presidente: dirige la acción y coordina al resto, sin eliminar su responsabilidad.",
+            "Ministros: desarrollan la acción de Gobierno y ejercen potestad reglamentaria en su departamento."
+          ]
+        },
+        {
+          "title": "Investidura",
+          "lines": [
+            "El Rey propone al candidato por medio de la Presidencia del Congreso, tras consultar a los representantes de los grupos políticos con representación parlamentaria.",
+            "Congreso: absoluta en primera votación; simple 48 h después.",
+            "Dos meses desde la primera votación sin investidura: el Rey disuelve ambas Cámaras."
+          ]
+        },
+        {
+          "title": "Nombramiento y cese",
+          "lines": [
+            "Ministros y vicepresidentes: Rey, a propuesta del presidente.",
+            "El Gobierno cesa por elecciones generales, pérdida de confianza, dimisión o fallecimiento del presidente."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Confianza, censura y límites",
+      "cards": [
+        {
+          "title": "Gobierno en funciones",
+          "lines": [
+            "Despacho ordinario; excepcionalmente, urgencia acreditada o interés general justificado.",
+            "Presidente: no propone disolución ni referéndum consultivo; no plantea confianza.",
+            "Gobierno: no presenta proyectos de ley ni aprueba el proyecto de Presupuestos."
+          ]
+        },
+        {
+          "title": "Cuestión de confianza",
+          "lines": [
+            "Presidente, previa deliberación del Consejo de Ministros, sobre programa o política general.",
+            "Congreso: mayoría simple. Si se deniega, el Gobierno dimite."
+          ]
+        },
+        {
+          "title": "Moción de censura",
+          "lines": [
+            "Al menos 1/10 de los diputados y candidato alternativo; aprobación por mayoría absoluta.",
+            "No se vota hasta pasados cinco días; alternativas en los dos primeros."
+          ]
+        },
+        {
+          "title": "Disolución ordinaria",
+          "lines": [
+            "Presidente, previa deliberación del Consejo de Ministros, propone y el Rey decreta.",
+            "No cabe con moción de censura en trámite. Regla: no repetir antes de un año, salvo art. 99.5."
+          ]
+        },
+        {
+          "title": "Control parlamentario",
+          "lines": [
+            "Responsabilidad política solidaria ante el Congreso.",
+            "Ambas Cámaras: preguntas, interpelaciones y comparecencias. La confianza solo corresponde al Congreso."
+          ]
+        },
+        {
+          "title": "Responsabilidad penal",
+          "lines": [
+            "Presidente y ministros: Sala de lo Penal del Tribunal Supremo.",
+            "Traición o delito contra la seguridad del Estado en ejercicio: iniciativa de 1/4 del Congreso y aprobación por mayoría absoluta."
+          ]
+        }
+      ]
+    }
+  ]
+}

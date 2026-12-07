@@ -1,0 +1,101 @@
+{
+  "id": "I.5",
+  "title": "Igualdad, violencia, discapacidad y dependencia",
+  "pages": [
+    {
+      "subtitle": "Igualdad y tutela frente a la discriminación",
+      "cards": [
+        {
+          "title": "Mapa normativo",
+          "lines": [
+            "LO 3/2007: igualdad efectiva de mujeres y hombres. LO 1/2004: violencia de género.",
+            "Ley 15/2022: igualdad de trato general. Ley 4/2023: personas trans y LGTBI."
+          ]
+        },
+        {
+          "title": "Directa, indirecta y acoso",
+          "lines": [
+            "Directa: trato menos favorable. Indirecta: regla aparentemente neutra que causa desventaja sin justificación suficiente.",
+            "Acoso: atenta contra la dignidad y crea un entorno hostil o degradante. También se prohíben las represalias."
+          ]
+        },
+        {
+          "title": "Empresas: 50 no es 51",
+          "lines": [
+            "Plan de igualdad de mujeres y hombres: 50 o más personas trabajadoras, salvo otros supuestos de obligatoriedad.",
+            "Medidas LGTBI, con protocolo contra acoso o violencia: más de 50."
+          ]
+        },
+        {
+          "title": "Igualdad en el sector público",
+          "lines": [
+            "Integrar la perspectiva de igualdad en las políticas públicas y en el empleo público.",
+            "Presencia equilibrada: cada sexo entre el 40 % y el 60 % como regla, sin perjuicio de reglas especiales."
+          ]
+        },
+        {
+          "title": "Violencia de género",
+          "lines": [
+            "LO 1/2004: violencia sobre una mujer por cónyuge o pareja análoga, actual o anterior, incluso sin convivencia.",
+            "Respuesta integral: prevención, asistencia, derechos laborales y económicos y tutela judicial."
+          ]
+        },
+        {
+          "title": "Igualdad de trato y tutela",
+          "lines": [
+            "Con indicios fundados de discriminación, corresponde justificar objetivamente el trato en los procedimientos en que rige esa regla.",
+            "Asociación: por vínculo con otra persona. Por error: atribución equivocada. Múltiple: varias causas a la vez o sucesivas; interseccional: se combinan y generan una forma específica."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Derechos LGTBI y apoyos a la autonomía",
+      "cards": [
+        {
+          "title": "Rectificación registral",
+          "lines": [
+            "Desde 16 años: solicitud propia; de 14 a menos de 16, con asistencia de representantes; de 12 a menos de 14, autorización judicial.",
+            "No requiere informe médico o psicológico. Ratificación: citación en máximo tres meses desde comparecencia inicial."
+          ]
+        },
+        {
+          "title": "Discapacidad",
+          "lines": [
+            "Resulta de la interacción entre deficiencias y barreras. El grado se expresa en porcentaje.",
+            "La ley reconoce, en particular, a quienes tienen grado igual o superior al 33 %; contempla asimilaciones con efectos concretos."
+          ]
+        },
+        {
+          "title": "Inclusión y accesibilidad",
+          "lines": [
+            "Accesibilidad universal: entornos y servicios utilizables. Ajustes razonables: adaptaciones en un caso particular.",
+            "Empresas con 50 o más personas trabajadoras: reserva del 2 % para personas con discapacidad, salvo excepciones reguladas."
+          ]
+        },
+        {
+          "title": "Dependencia",
+          "lines": [
+            "Necesidad de apoyos vinculada a pérdida de autonomía; se clasifica en grados I, II y III.",
+            "I moderada, II severa, III gran dependencia. La valoración corresponde a órganos públicos autonómicos."
+          ]
+        },
+        {
+          "title": "Sistema de atención (SAAD)",
+          "lines": [
+            "Incluye prevención, teleasistencia, ayuda a domicilio, centros de día o noche y atención residencial.",
+            "El Programa Individual de Atención concreta la intervención adecuada; no es el baremo con que se valora el grado."
+          ]
+        },
+        {
+          "title": "No son equivalentes",
+          "lines": [
+            "Discapacidad: reconocimiento y porcentaje. Dependencia: necesidad de apoyo y grado.",
+            "A efectos del TRLGDPD, dependencia de grado I equivale al 33 %; los grados II y III, al 65 %. No sustituye una valoración exigida por otra norma."
+          ]
+        }
+      ]
+    }
+  ],
+  "short": "Igualdad, discapacidad y dependencia"
+}

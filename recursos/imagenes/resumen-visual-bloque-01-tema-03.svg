@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="498" viewBox="0 0 680 498" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque I, tema 3</title>
+<desc id="descripcion">Composición y funciones del Gobierno, investidura, cese, control parlamentario y estados excepcionales.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:13px;font-weight:bold;fill:#174A9C}.detalle{font-size:12px}</style>
+<rect width="680" height="498" fill="#FFFFFF"/>
+<text x="8" y="20" class="grupo">COMPOSICIÓN Y FUNCIONES</text>
+<rect x="5" y="27" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="43" class="categoria">Gobierno y órganos (arts. 97–98 CE)</text>
+<text x="12" y="60" class="detalle">Presidente + ministros + vicepresidentes, si los hay</text>
+<text x="12" y="77" class="detalle">Se reúnen en Consejo y Comisiones Delegadas</text>
+<text x="12" y="94" class="detalle">Los secretarios de Estado no son miembros</text>
+<rect x="345" y="27" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="43" class="categoria">Quién hace qué (arts. 2–8 LG)</text>
+<text x="352" y="60" class="detalle">Presidente: dirige, coordina y fija el orden del día</text>
+<text x="352" y="77" class="detalle">Consejo: proyectos y normas con rango de ley</text>
+<text x="352" y="94" class="detalle">Comisión General: prepara; deliberación reservada</text>
+<text x="8" y="144" class="grupo">NOMBRAMIENTO Y CESE</text>
+<rect x="5" y="151" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="167" class="categoria">Investidura (art. 99 CE)</text>
+<text x="12" y="184" class="detalle">El Rey propone; el Congreso otorga la confianza</text>
+<text x="12" y="201" class="detalle">1.ª votación: absoluta; 2.ª, a las 48 h: simple</text>
+<text x="12" y="218" class="detalle">Dos meses sin investidura: disuelve ambas Cámaras</text>
+<text x="12" y="235" class="detalle">Refrendo: presidente del Congreso</text>
+<rect x="345" y="151" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="167" class="categoria">Cese y Gobierno en funciones (arts. 101 CE y 21 LG)</text>
+<text x="352" y="184" class="detalle">Elecciones, pérdida de confianza, dimisión o muerte</text>
+<text x="352" y="201" class="detalle">Continúa hasta la toma de posesión del nuevo</text>
+<text x="352" y="218" class="detalle">Presidente: no disolución, confianza ni referéndum</text>
+<text x="352" y="235" class="detalle">Gobierno: ni proyecto de PGE ni proyectos de ley</text>
+<text x="8" y="268" class="grupo">RELACIONES CON LAS CORTES</text>
+<rect x="5" y="275" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="291" class="categoria">Confianza y censura: solo Congreso</text>
+<text x="12" y="308" class="detalle">Confianza: iniciativa del presidente; simple</text>
+<text x="12" y="325" class="detalle">Censura: 35 de 350, candidato; absoluta (176)</text>
+<text x="12" y="342" class="detalle">Censura: alternativas en 2 días; votación desde 5</text>
+<text x="12" y="359" class="detalle">Si prospera, el candidato queda investido</text>
+<rect x="345" y="275" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="291" class="categoria">Control y disolución</text>
+<text x="352" y="308" class="detalle">Ambas Cámaras: preguntas, interpelaciones y control</text>
+<text x="352" y="325" class="detalle">El Congreso exige responsabilidad política solidaria</text>
+<text x="352" y="342" class="detalle">Art. 115: presidente propone; el Rey disuelve</text>
+<text x="352" y="359" class="detalle">No con una censura en trámite; regla de un año</text>
+<text x="8" y="392" class="grupo">ESTADOS EXCEPCIONALES (ART. 116 CE)</text>
+<rect x="5" y="399" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="415" class="categoria">Alarma y excepción</text>
+<text x="12" y="432" class="detalle">Alarma: Gobierno, hasta 15 días</text>
+<text x="12" y="449" class="detalle">La prórroga requiere autorización del Congreso</text>
+<text x="12" y="466" class="detalle">Excepción: autorización previa del Congreso</text>
+<text x="12" y="483" class="detalle">Hasta 30 días, prorrogables por otros 30</text>
+<rect x="345" y="399" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="415" class="categoria">Sitio</text>
+<text x="352" y="432" class="detalle">Propuesta exclusiva del Gobierno</text>
+<text x="352" y="449" class="detalle">Declara el Congreso por mayoría absoluta</text>
+<text x="352" y="466" class="detalle">El Congreso fija ámbito, duración y condiciones</text>
+</svg>

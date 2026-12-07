@@ -1,0 +1,88 @@
+{
+  "id": "IV.1",
+  "title": "Administración de sistemas operativos",
+  "pages": [
+    {
+      "subtitle": "Windows: arranque, discos y reparación",
+      "cards": [
+        {
+          "title": "Windows: localizar el fallo",
+          "lines": [
+            "UEFI/BIOS inicia el equipo; gestor de arranque → cargador → núcleo.",
+            "Event Viewer: sucesos. Administrador de dispositivos: hardware y controladores."
+          ]
+        },
+        {
+          "title": "Arranque y BCD",
+          "lines": [
+            "BCD guarda la configuración de arranque; BCDEdit la consulta y modifica.",
+            "BCDBoot crea o reconstruye archivos de arranque."
+          ]
+        },
+        {
+          "title": "Permisos y discos",
+          "lines": [
+            "NTFS aplica permisos mediante ACL; comprueba el acceso efectivo.",
+            "CHKDSK /f corrige errores lógicos del volumen."
+          ]
+        },
+        {
+          "title": "CMD y PowerShell",
+          "lines": [
+            "PowerShell canaliza objetos entre cmdlets; CMD trabaja principalmente con texto.",
+            "Administrador de dispositivos muestra hardware y controladores."
+          ]
+        },
+        {
+          "title": "Tres reparaciones distintas",
+          "lines": [
+            "SFC actúa sobre archivos protegidos; DISM sobre la imagen o el almacén de componentes.",
+            "Restaurar sistema revierte configuración; no sustituye una copia de documentos."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Linux, móviles y mantenimiento",
+      "cards": [
+        {
+          "title": "Linux: procesos y servicios",
+          "lines": [
+            "ps y top muestran procesos; systemctl gestiona unidades de systemd.",
+            "journalctl consulta el diario; dmesg informa de mensajes del núcleo.",
+            "Un proceso y un servicio no son lo mismo: un servicio representa una unidad gestionada."
+          ]
+        },
+        {
+          "title": "Linux: permisos y espacio",
+          "lines": [
+            "r=4, w=2, x=1; 750 equivale a rwxr-x---.",
+            "df informa del espacio del sistema de archivos; du calcula el uso de archivos o directorios.",
+            "lsblk enumera dispositivos de bloques; fsck comprueba sistemas compatibles."
+          ]
+        },
+        {
+          "title": "Paquetes y mantenimiento",
+          "lines": [
+            "Debian y Ubuntu: APT y dpkg. Fedora y sistemas afines: DNF.",
+            "Actualización: prueba, despliegue, verificación y posibilidad de reversión."
+          ]
+        },
+        {
+          "title": "Móviles",
+          "lines": [
+            "Android Enterprise: perfil de trabajo y gestión; ADB comunica con el dispositivo.",
+            "iOS: firma de código, aislamiento de apps y gestión MDM."
+          ]
+        },
+        {
+          "title": "Automatización",
+          "lines": [
+            "Ansible automatiza tareas de configuración; Terraform declara infraestructura.",
+            "Gestionar configuración no es lo mismo que aprovisionar infraestructura."
+          ]
+        }
+      ]
+    }
+  ]
+}

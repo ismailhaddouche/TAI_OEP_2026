@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Grafo de flujo de control y regiones de McCabe</title>
+<desc id="descripcion">Siete nodos A, B, C, D, E, F y G. Ocho arcos: A a B y C, B y C a D, D a E y F, E y F a G. Las dos regiones interiores y la exterior dan tres regiones.</desc>
+<defs><marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#000000"/></marker></defs>
+<rect width="640" height="230" fill="#FFFFFF"/>
+<g fill="#FFFFFF" stroke="#000000" stroke-width="1.4">
+<path d="M 54 88 L 81 110 L 54 132 L 27 110 Z"/>
+<rect x="148" y="23" width="44" height="38"/><rect x="148" y="159" width="44" height="38"/>
+<path d="M 300 88 L 327 110 L 300 132 L 273 110 Z"/>
+<rect x="408" y="23" width="44" height="38"/><rect x="408" y="159" width="44" height="38"/>
+<rect x="548" y="91" width="44" height="38" rx="14"/>
+</g>
+<g fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#flecha)">
+<path d="M 67.5 99 L 148 42"/><path d="M 67.5 121 L 148 178"/><path d="M 192 42 L 286.5 99"/><path d="M 192 178 L 286.5 121"/>
+<path d="M 313.5 99 L 408 42"/><path d="M 313.5 121 L 408 178"/><path d="M 452 42 L 548 101"/><path d="M 452 178 L 548 119"/>
+</g>
+<g font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#000000" text-anchor="middle">
+<text x="54" y="116">A</text><text x="170" y="48">B</text><text x="170" y="184">C</text><text x="300" y="116">D</text><text x="430" y="48">E</text><text x="430" y="184">F</text><text x="570" y="116">G</text>
+</g>
+<g font-family="Arial, sans-serif" font-size="14" fill="#174A9C" text-anchor="middle">
+<text x="173" y="105" font-weight="bold">R1</text><text x="173" y="123">Interior</text>
+<text x="433" y="105" font-weight="bold">R2</text><text x="433" y="123">Interior</text>
+<text x="300" y="20" font-weight="bold">R3 · Exterior</text>
+</g>
+<g font-family="Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle">
+<text x="54" y="151">Entrada</text><text x="570" y="148">Salida</text>
+<text x="320" y="221">V = 7 · E = 8 · D = 2 · R = 3 · V(G) = 3</text>
+</g>
+</svg>

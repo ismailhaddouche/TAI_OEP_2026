@@ -1,0 +1,112 @@
+{
+  "id": "IV.10",
+  "title": "Redes locales, Ethernet y Wi‑Fi",
+  "pages": [
+    {
+      "subtitle": "Tramas, acceso y conmutación",
+      "cards": [
+        {
+          "title": "Mapa IEEE 802",
+          "lines": [
+            "802.3: Ethernet; 802.11: WLAN; 802.1Q: puentes y VLAN; 802.1X: acceso por puerto.",
+            "MAC regula acceso/tramas; LLC ofrece una interfaz de enlace superior en el modelo 802.",
+            "802.1AX regula agregación de enlaces; LACP negocia miembros compatibles."
+          ]
+        },
+        {
+          "title": "Ethernet y acceso",
+          "lines": [
+            "CSMA/CD corresponde a Ethernet compartida y semidúplex; no al Ethernet conmutado full‑duplex.",
+            "Wi‑Fi utiliza CSMA/CA: intenta evitar colisiones con escucha y espera.",
+            "RTS/CTS ayuda frente al problema del terminal oculto; no sustituye a la planificación."
+          ]
+        },
+        {
+          "title": "Trama Ethernet",
+          "lines": [
+            "MAC destino/origen, tipo o longitud, datos y FCS; esta última detecta errores.",
+            "Ethernet sin etiqueta: 64 a 1518 octetos contando FCS, sin preámbulo ni separación entre tramas.",
+            "Un switch aprende de la MAC de origen y busca la MAC de destino."
+          ]
+        },
+        {
+          "title": "Dominios y reenvío",
+          "lines": [
+            "Hub repite señal; switch segmenta colisiones; router separa dominios de difusión.",
+            "Unicast conocido sale por el puerto aprendido; desconocido se difunde dentro de la VLAN.",
+            "Store-and-forward puede verificar FCS; cut-through empieza antes de recibir toda la trama."
+          ]
+        },
+        {
+          "title": "Cableado y PoE",
+          "lines": [
+            "Canal típico de cobre: 100 m, habitualmente 90 m de enlace permanente más latiguillos.",
+            "1000BASE-T utiliza par trenzado; 10GBASE-T sobre Cat 6A admite canal de hasta 100 m.",
+            "PoE alimenta por Ethernet; PSE suministra y PD recibe."
+          ]
+        },
+        {
+          "title": "Topologías",
+          "lines": [
+            "Estrella: nodos conectados a un punto central; malla aporta caminos alternativos.",
+            "Acceso conecta equipos; distribución agrega redes; núcleo transporta entre áreas.",
+            "Topología física no siempre coincide con el flujo lógico."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "VLAN, bucles y redes inalámbricas",
+      "cards": [
+        {
+          "title": "VLAN 802.1Q",
+          "lines": [
+            "Una VLAN delimita un dominio de difusión lógico; enrutar entre VLAN requiere capa 3.",
+            "Acceso: típicamente una VLAN sin etiqueta hacia el equipo; troncal: varias VLAN, normalmente etiquetadas.",
+            "VID de 12 bits: 1–4094 para VLAN ordinarias; 0 indica prioridad sin pertenencia a VLAN y 4095 está reservado."
+          ]
+        },
+        {
+          "title": "STP y redundancia",
+          "lines": [
+            "STP evita bucles de capa 2 mediante una topología activa sin ciclos.",
+            "Los puentes intercambian BPDU y eligen raíz por el menor identificador de puente.",
+            "RSTP converge más rápido; MSTP agrupa VLAN en instancias."
+          ]
+        },
+        {
+          "title": "Agregación de enlaces",
+          "lines": [
+            "LACP negocia enlaces físicos como un enlace lógico.",
+            "La capacidad agregada aumenta entre varios flujos; uno solo no suele sumar todos los miembros.",
+            "No confundir agregación de enlaces con VLAN ni con prevención de bucles."
+          ]
+        },
+        {
+          "title": "Wi‑Fi: arquitectura",
+          "lines": [
+            "BSS: conjunto básico de servicio; BSSID identifica ese BSS; SSID es el nombre de red.",
+            "ESS reúne varios BSS para ofrecer una red ampliada.",
+            "El canal se planifica según interferencias, cobertura, ancho y densidad."
+          ]
+        },
+        {
+          "title": "Wi‑Fi: protección",
+          "lines": [
+            "WPA3-Personal utiliza SAE; en entornos Enterprise se usan 802.1X y EAP según configuración.",
+            "Un portal cautivo no equivale a cifrado del enlace.",
+            "Una red de invitados separada limita acceso a los recursos internos."
+          ]
+        },
+        {
+          "title": "Diagnóstico",
+          "lines": [
+            "Enlace y velocidad → VLAN y tablas MAC → dirección, gateway y DNS.",
+            "Si dos VLAN deben comunicarse, comprueba el encaminamiento y su política de acceso.",
+            "Si falla solo Wi‑Fi, revisa cobertura, interferencias y autenticación por separado."
+          ]
+        }
+      ]
+    }
+  ]
+}

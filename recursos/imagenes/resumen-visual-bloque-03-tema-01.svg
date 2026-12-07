@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="960" viewBox="0 0 680 960" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque III, tema 1</title>
+<desc id="descripcion">Modelo conceptual, relacional, dependencias funcionales, normalización y diseño físico.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000;font-size:13.6px}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:14px;font-weight:bold;fill:#174A9C}.detalle{font-size:13.6px}</style>
+<rect width="680" height="960" fill="#FFFFFF"/>
+<rect x="1" y="4" width="678" height="271.8" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="19" class="grupo">MODELO CONCEPTUAL Y ANÁLISIS</text>
+<rect x="5" y="25" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="41" class="categoria">1. Modelado y DFD</text>
+<text x="12" y="54" class="detalle">Conceptual → lógico → físico</text>
+<text x="12" y="68.2" class="detalle">ANSI/SPARC: externo · conceptual · interno</text>
+<text x="12" y="82.4" class="detalle">Top-down · bottom-up · inside-out</text>
+<text x="12" y="96.6" class="detalle">MÉTRICA v3: estructurado y OO</text>
+<text x="12" y="110.8" class="detalle">DFD: contexto (0) → diagrama 0 (nivel 1)</text>
+<text x="12" y="125" class="detalle">Entidad externa · proceso · almacén · flujo</text>
+<text x="12" y="139.2" class="detalle">Balanceo · primitivo · almacén↔almacén: no</text>
+<rect x="342.5" y="25" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="41" class="categoria">2.1–2.5. Entidades y notación Chen</text>
+<text x="349.5" y="54" class="detalle">Entidad fuerte / débil · existencia / identidad</text>
+<text x="349.5" y="68.2" class="detalle">Rectángulo: entidad · doble: entidad débil</text>
+<text x="349.5" y="82.4" class="detalle">Rombo: relación · doble: identificadora</text>
+<text x="349.5" y="96.6" class="detalle">Óvalo: atributo · doble: multivalorado</text>
+<text x="349.5" y="110.8" class="detalle">Óvalo discontinuo: derivado · ramas: compuesto</text>
+<text x="349.5" y="125" class="detalle">Subrayado: clave · discontinuo: clave parcial</text>
+<text x="349.5" y="139.2" class="detalle">Grado: tipos de entidad · recursiva: roles</text>
+<rect x="5" y="150.4" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="166.4" class="categoria">2.4 y 2.7. Cardinalidad y pata de gallo</text>
+<text x="12" y="179.4" class="detalle">1<tspan font-family="DejaVu Sans">∶</tspan>1 · 1<tspan font-family="DejaVu Sans">∶</tspan>N · N<tspan font-family="DejaVu Sans">∶</tspan>M: máximos</text>
+<text x="12" y="193.6" class="detalle">Mínimo 0: parcial · mínimo ≥1: total</text>
+<text x="12" y="207.8" class="detalle">Chen: (mín., máx.) junto a propia entidad</text>
+<text x="12" y="222" class="detalle">Crow’s Foot: multiplicidad en extremo opuesto</text>
+<text x="12" y="236.2" class="detalle">Círculo: mín. 0 · barra interior: mín. 1</text>
+<text x="12" y="250.4" class="detalle">Barra exterior: máx. 1 · pata: máx. N</text>
+<text x="12" y="264.6" class="detalle">0..1 · 1..1 · 0..N · 1..N (16 pares, 10 sin orden)</text>
+<rect x="342.5" y="150.4" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="166.4" class="categoria">2.6. Modelo EER</text>
+<text x="349.5" y="179.4" class="detalle">Generalización ↑ · especialización ↓</text>
+<text x="349.5" y="193.6" class="detalle">Superclase · subclase · ES-UN · discriminador</text>
+<text x="349.5" y="207.8" class="detalle">Total: mínimo 1 · parcial: mínimo 0</text>
+<text x="349.5" y="222" class="detalle">Exclusiva: máximo 1 · solapada: máximo N</text>
+<text x="349.5" y="236.2" class="detalle">Círculo superior: total · arco: exclusiva</text>
+<text x="349.5" y="250.4" class="detalle">d: disjunta · o: solapada · doble línea: total</text>
+<text x="349.5" y="264.6" class="detalle">Agregación: asociación como entidad superior</text>
+<rect x="1" y="280.8" width="678" height="397.2" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="295.8" class="grupo">MODELO RELACIONAL Y TRANSFORMACIÓN</text>
+<rect x="5" y="301.8" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="317.8" class="categoria">3.1–3.2. Relaciones y claves</text>
+<text x="12" y="330.8" class="detalle">Tupla: fila · grado: nº atributos</text>
+<text x="12" y="345" class="detalle">Cardinalidad: nº tuplas · dominio: valores</text>
+<text x="12" y="359.2" class="detalle">Superclave: identifica · candidata: mínima</text>
+<text x="12" y="373.4" class="detalle">PK: elegida · AK: restante · FK: referencia</text>
+<text x="12" y="387.6" class="detalle">Simple / compuesta · natural / artificial</text>
+<text x="12" y="401.8" class="detalle">Primo: pertenece a alguna candidata</text>
+<text x="12" y="416" class="detalle">Clave propagada · parcial · secundaria</text>
+<rect x="342.5" y="301.8" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="317.8" class="categoria">3.3–3.4. Integridad y reglas de Codd</text>
+<text x="349.5" y="330.8" class="detalle">Dominio · entidad (PK no nula) · referencial</text>
+<text x="349.5" y="345" class="detalle">FK: clave existente o NULL según restricciones</text>
+<text x="349.5" y="359.2" class="detalle">MATCH SIMPLE / FULL · CASCADE · RESTRICT</text>
+<text x="349.5" y="373.4" class="detalle">Codd 0: fundamental · 1: datos · 2: acceso</text>
+<text x="349.5" y="387.6" class="detalle">3: NULL · 4: catálogo · 5: lenguaje · 6: vistas</text>
+<text x="349.5" y="401.8" class="detalle">7: conjuntos · 8/9: indep. física / lógica</text>
+<text x="349.5" y="416" class="detalle">10: integridad · 11: distribución · 12: no subversión</text>
+<rect x="5" y="427.2" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="443.2" class="categoria">4.1–4.4. Transformación de asociaciones</text>
+<text x="12" y="456.2" class="detalle">Entidad → tabla · atributo compuesto → partes</text>
+<text x="12" y="470.4" class="detalle">Multivalorado → tabla con FK del propietario</text>
+<text x="12" y="484.6" class="detalle">1<tspan font-family="DejaVu Sans">∶</tspan>N: PK del lado 1 → FK en lado N</text>
+<text x="12" y="498.8" class="detalle">1<tspan font-family="DejaVu Sans">∶</tspan>1: FK + UNIQUE (lado total preferente)</text>
+<text x="12" y="513" class="detalle">N<tspan font-family="DejaVu Sans">∶</tspan>M: tabla intermedia con dos FK</text>
+<text x="12" y="527.2" class="detalle">NOT NULL: obligatoriedad de fila dependiente</text>
+<text x="12" y="541.4" class="detalle">Mínimo inverso: requiere control adicional</text>
+<rect x="342.5" y="427.2" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="443.2" class="categoria">4.5–4.6. Transformaciones especiales</text>
+<text x="349.5" y="456.2" class="detalle">Débil: PK = clave propietaria + clave parcial</text>
+<text x="349.5" y="470.4" class="detalle">Recursiva 1<tspan font-family="DejaVu Sans">∶</tspan>N: FK a la propia tabla</text>
+<text x="349.5" y="484.6" class="detalle">Recursiva N<tspan font-family="DejaVu Sans">∶</tspan>M: dos FK con roles distintos</text>
+<text x="349.5" y="498.8" class="detalle">Ternaria: FK de participantes; PK según DF</text>
+<text x="349.5" y="513" class="detalle">EER: tabla única + discriminador</text>
+<text x="349.5" y="527.2" class="detalle">EER: supertipo + subtipos (PK = FK)</text>
+<text x="349.5" y="541.4" class="detalle">EER: tabla por subtipo concreto</text>
+<rect x="5" y="552.6" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="568.6" class="categoria">5. Álgebra y cálculo relacional</text>
+<text x="12" y="581.6" class="detalle">σ: selección (filas) · π: proyección (columnas)</text>
+<text x="12" y="595.8" class="detalle"><tspan font-family="DejaVu Sans">∪</tspan> · ∩ · −: unión compatible · ρ: renombrar</text>
+<text x="12" y="610" class="detalle">R × S: cardinalidad = |R| × |S|</text>
+<text x="12" y="624.2" class="detalle"><tspan font-family="DejaVu Sans">⋈</tspan>θ = σθ(R × S) · natural: atributos comunes</text>
+<text x="12" y="638.4" class="detalle">Outer join: conserva filas sin pareja</text>
+<text x="12" y="652.6" class="detalle">R(X,Y) ÷ S(Y): X asociado a todo Y de S</text>
+<text x="12" y="666.8" class="detalle">Cálculo: declarativo · tuplas / dominios</text>
+<rect x="342.5" y="552.6" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="568.6" class="categoria">8. Diseño físico e implementación</text>
+<text x="349.5" y="581.6" class="detalle">DDL: CREATE TABLE · CREATE INDEX</text>
+<text x="349.5" y="595.8" class="detalle">PK: unicidad + no nulidad</text>
+<text x="349.5" y="610" class="detalle">FK: REFERENCES · CHECK: condición</text>
+<text x="349.5" y="624.2" class="detalle">DEFAULT: valor predeterminado · NULL ≠ 0</text>
+<text x="349.5" y="638.4" class="detalle">B-tree: igualdad/rangos · hash: igualdad</text>
+<text x="349.5" y="652.6" class="detalle">Índice compuesto: orden de columnas importa</text>
+<text x="349.5" y="666.8" class="detalle">Páginas · ficheros · espacios · particiones</text>
+<rect x="1" y="683" width="678" height="271.8" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="698" class="grupo">DEPENDENCIAS Y NORMALIZACIÓN</text>
+<rect x="5" y="704" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="720" class="categoria">6.1–6.2. Dependencias funcionales</text>
+<text x="12" y="733" class="detalle">X → Y: igual X implica igual Y</text>
+<text x="12" y="747.2" class="detalle">Trivial: Y <tspan font-family="DejaVu Sans">⊆</tspan> X · determinante: X</text>
+<text x="12" y="761.4" class="detalle">Completa: ningún subconjunto propio basta</text>
+<text x="12" y="775.6" class="detalle">Parcial: subconjunto propio determina Y</text>
+<text x="12" y="789.8" class="detalle">Transitiva: X → Y, Y → Z <tspan font-family="DejaVu Sans">⇒</tspan> X → Z</text>
+<text x="12" y="804" class="detalle">Multivaluada: X <tspan font-family="DejaVu Sans">↠</tspan> Y (independencia)</text>
+<text x="12" y="818.2" class="detalle">Muestra: puede refutar, no demostrar una DF</text>
+<rect x="342.5" y="704" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="720" class="categoria">6.3–6.5. Armstrong, cierre y recubrimiento</text>
+<text x="349.5" y="733" class="detalle">Reflexividad: Y <tspan font-family="DejaVu Sans">⊆</tspan> X <tspan font-family="DejaVu Sans">⇒</tspan> X → Y</text>
+<text x="349.5" y="747.2" class="detalle">Aumento: X → Y <tspan font-family="DejaVu Sans">⇒</tspan> XZ → YZ</text>
+<text x="349.5" y="761.4" class="detalle">Transitividad · unión · descomposición</text>
+<text x="349.5" y="775.6" class="detalle">X⁺: añadir atributos hasta punto fijo</text>
+<text x="349.5" y="789.8" class="detalle">X⁺ = R: superclave; mínima: candidata</text>
+<text x="349.5" y="804" class="detalle">Recubrimiento: lado derecho unitario</text>
+<text x="349.5" y="818.2" class="detalle">Eliminar atributos extraños y DF redundantes</text>
+<rect x="5" y="829.4" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="845.4" class="categoria">7.1–7.5. Formas normales clásicas</text>
+<text x="12" y="858.4" class="detalle">Anomalías: inserción · modificación · borrado</text>
+<text x="12" y="872.6" class="detalle">1FN: atomicidad · sin grupos repetidos</text>
+<text x="12" y="886.8" class="detalle">2FN: sin parciales de atributos no primos</text>
+<text x="12" y="901" class="detalle">3FN: X → A no trivial: X superclave o A primo</text>
+<text x="12" y="915.2" class="detalle">FNBC: toda DF no trivial: X superclave</text>
+<text x="12" y="929.4" class="detalle">Todas las candidatas, no solo la PK</text>
+<text x="12" y="943.6" class="detalle">Desnormalización: redundancia controlada</text>
+<rect x="342.5" y="829.4" width="332.5" height="121.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="845.4" class="categoria">7.6–7.11. Descomposición y formas superiores</text>
+<text x="349.5" y="858.4" class="detalle">4FN: X <tspan font-family="DejaVu Sans">↠</tspan> Y no trivial <tspan font-family="DejaVu Sans">⇒</tspan> X superclave</text>
+<text x="349.5" y="872.6" class="detalle">5FN/PJNF: reunión no trivial por candidatas</text>
+<text x="349.5" y="886.8" class="detalle">6FN: dependencias de reunión triviales</text>
+<text x="349.5" y="901" class="detalle">DKNF: restricciones por dominios y claves</text>
+<text x="349.5" y="915.2" class="detalle">Sin pérdida: (R1 ∩ R2)⁺ <tspan font-family="DejaVu Sans">⊇</tspan> R1 o R2 (DF)</text>
+<text x="349.5" y="929.4" class="detalle">3FN: síntesis preserva DF y reunión sin pérdida</text>
+<text x="349.5" y="943.6" class="detalle">FNBC: sin pérdida; puede no preservar DF</text>
+</svg>

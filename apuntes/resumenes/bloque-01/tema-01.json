@@ -1,0 +1,102 @@
+{
+  "id": "I.1",
+  "title": "Constitución y Corona",
+  "pages": [
+    {
+      "subtitle": "Derechos y niveles de protección",
+      "cards": [
+        {
+          "title": "Mapa constitucional",
+          "lines": [
+            "Estado social y democrático de Derecho, soberanía popular y monarquía parlamentaria.",
+            "Título I: derechos, garantías y suspensión."
+          ]
+        },
+        {
+          "title": "Dos secciones distintas",
+          "lines": [
+            "Arts. 15–29: derechos fundamentales y libertades públicas.",
+            "Arts. 30–38: derechos y deberes de los ciudadanos."
+          ]
+        },
+        {
+          "title": "Igualdad y legalidad",
+          "lines": [
+            "Art. 14: igualdad ante la ley. Art. 9.2: promover igualdad real y efectiva.",
+            "Art. 25: legalidad penal y sancionadora."
+          ]
+        },
+        {
+          "title": "Libertades clave",
+          "lines": [
+            "Art. 17: la detención preventiva dura solo lo imprescindible para esclarecer los hechos, con un máximo general de 72 h.",
+            "Arts. 20–22: expresión, reunión y asociación. La reunión pacífica no necesita autorización previa."
+          ]
+        },
+        {
+          "title": "Capas de garantía",
+          "lines": [
+            "Art. 53.1: arts. 14–38 vinculan a los poderes públicos; reserva de ley y contenido esencial.",
+            "Art. 53.2: tutela preferente y sumaria y, en su caso, amparo para el art. 14 y los arts. 15–29. El amparo se extiende al art. 30.2."
+          ]
+        },
+        {
+          "title": "Principios rectores",
+          "lines": [
+            "Arts. 39–52: orientan legislación, práctica judicial y actuación pública.",
+            "Se alegan ante la jurisdicción ordinaria según sus leyes de desarrollo."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Suspensión y papel del Rey",
+      "cards": [
+        {
+          "title": "Alarma, excepción y sitio",
+          "lines": [
+            "Alarma: Gobierno, hasta 15 días; prórroga autorizada por el Congreso.",
+            "Excepción: Gobierno con autorización previa del Congreso, hasta 30 días y prórroga de otros 30.",
+            "Sitio: Congreso por mayoría absoluta, solo a propuesta del Gobierno."
+          ]
+        },
+        {
+          "title": "Limitar no es suspender",
+          "lines": [
+            "La alarma no suspende derechos. Excepción y sitio permiten suspender solo los del art. 55.1.",
+            "El art. 17.3 no puede suspenderse en excepción; sí en sitio conforme a sus términos."
+          ]
+        },
+        {
+          "title": "Suspensión individual",
+          "lines": [
+            "Art. 55.2: arts. 17.2, 18.2 y 18.3 en investigaciones sobre bandas armadas o elementos terroristas.",
+            "Necesita ley orgánica, intervención judicial y control parlamentario."
+          ]
+        },
+        {
+          "title": "Jefatura del Estado",
+          "lines": [
+            "El Rey arbitra y modera el funcionamiento regular de las instituciones y representa al Estado.",
+            "Sanciona las leyes en 15 días, las promulga y ordena su inmediata publicación."
+          ]
+        },
+        {
+          "title": "Refrendo",
+          "lines": [
+            "Regla general: presidente del Gobierno o ministros competentes. Responde quien refrenda.",
+            "Presidente del Congreso: propuesta y nombramiento del presidente del Gobierno y disolución del art. 99.5.",
+            "Excepción del art. 65.2: miembros civiles y militares de la Casa del Rey."
+          ]
+        },
+        {
+          "title": "Sucesión, regencia y tutela",
+          "lines": [
+            "Primogenitura y representación; dentro del mismo grado, varón antes que mujer.",
+            "Regencia: ejerce funciones del Rey; tutela: cuidado del Rey menor. No son el mismo cargo."
+          ]
+        }
+      ]
+    }
+  ]
+}

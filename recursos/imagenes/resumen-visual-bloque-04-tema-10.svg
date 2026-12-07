@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="672" viewBox="0 0 680 672" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque IV, tema 10</title>
+<desc id="descripcion">Redes locales, Ethernet, acceso al medio, VLAN, spanning tree y WLAN.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000;font-size:13.6px}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:14px;font-weight:bold;fill:#174A9C}.detalle{font-size:12.8px}</style>
+<rect width="680" height="672" fill="#FFFFFF"/>
+<rect x="1" y="4" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="21" class="grupo">REDES LOCALES, CABLEADO Y POE</text>
+<rect x="5" y="28" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="45" class="categoria">1–2. LAN y normalización</text>
+<text x="12" y="62" class="detalle">Bus: medio compartido · estrella: centro</text>
+<text x="12" y="79" class="detalle">Leaf-spine: cada leaf con cada spine</text>
+<text x="12" y="96" class="detalle">802.2: LLC · 802.3: Ethernet</text>
+<text x="12" y="113" class="detalle">802.4: Token Bus · 802.5: Token Ring</text>
+<text x="12" y="130" class="detalle">802.11: WLAN · 802.15.4: Zigbee/Thread</text>
+<rect x="342.5" y="28" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="45" class="categoria">3. Cableado y PoE</text>
+<text x="349.5" y="62" class="detalle">Canal habitual: 100 m · enlace fijo: 90 m</text>
+<text x="349.5" y="79" class="detalle">8P8C: RJ45 habitual · Auto-MDI/MDIX</text>
+<text x="349.5" y="96" class="detalle">PSE: suministra · PD: recibe</text>
+<text x="349.5" y="113" class="detalle">802.3af: 15,4 W · 802.3at: 30 W</text>
+<text x="349.5" y="130" class="detalle">802.3bt: 60/90 W en PSE</text>
+<rect x="1" y="170" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="187" class="grupo">ACCESO AL MEDIO Y ETHERNET</text>
+<rect x="5" y="194" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="211" class="categoria">4. Acceso al medio</text>
+<text x="12" y="228" class="detalle">ALOHA puro: 18,4 % · ranurado: 36,8 %</text>
+<text x="12" y="245" class="detalle">CSMA/CD: detecta colisión (half-duplex)</text>
+<text x="12" y="262" class="detalle">CSMA/CA: evita colisiones (Wi-Fi)</text>
+<text x="12" y="279" class="detalle">RTS/CTS: terminal oculto · NAV: reserva</text>
+<text x="12" y="296" class="detalle">Token Passing: testigo · FDDI: 100 Mbit/s</text>
+<rect x="342.5" y="194" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="211" class="categoria">5. Ethernet y trama</text>
+<text x="349.5" y="228" class="detalle">802.3u: 100 Mbit/s · 802.3ab: 1 Gbit/s</text>
+<text x="349.5" y="245" class="detalle">802.3ae: 10 Gbit/s · 802.3df: 400/800</text>
+<text x="349.5" y="262" class="detalle">Trama: 64–1518 B · FCS: CRC-32</text>
+<text x="349.5" y="279" class="detalle">Preámbulo: 7 B · SFD: 1 B · IFG: 96 tiempos de bit</text>
+<text x="349.5" y="296" class="detalle">MAC: 48 bits · multicast IPv6: 33:33</text>
+<rect x="1" y="336" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="353" class="grupo">CONMUTACIÓN, VLAN Y AGREGACIÓN</text>
+<rect x="5" y="360" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="377" class="categoria">6. Conmutación</text>
+<text x="12" y="394" class="detalle">Hub: capa 1 · switch/bridge: capa 2</text>
+<text x="12" y="411" class="detalle">Router: capa 3 · FDB: MAC y puertos</text>
+<text x="12" y="428" class="detalle">Aprende MAC origen · reenvía por destino</text>
+<text x="12" y="445" class="detalle">Store-and-forward: trama completa</text>
+<text x="12" y="462" class="detalle">Cut-through: anticipado · fragment-free: 64 B</text>
+<rect x="342.5" y="360" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="377" class="categoria">7. VLAN y enlaces</text>
+<text x="349.5" y="394" class="detalle">802.1Q: etiqueta 4 B · VID: 12 bits</text>
+<text x="349.5" y="411" class="detalle">VID ordinario: 1–4094 · PCP: 3 bits</text>
+<text x="349.5" y="428" class="detalle">Access: una VLAN · trunk: varias</text>
+<text x="349.5" y="445" class="detalle">VTP: Cisco · MVRP: registro dinámico</text>
+<text x="349.5" y="462" class="detalle">LACP: IEEE 802.1AX (antes 802.3ad)</text>
+<rect x="1" y="502" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="519" class="grupo">REDUNDANCIA, WLAN Y DIAGNÓSTICO</text>
+<rect x="5" y="526" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="543" class="categoria">8. Bucles y redundancia</text>
+<text x="12" y="560" class="detalle">STP: raíz por menor Bridge ID · BPDU</text>
+<text x="12" y="577" class="detalle">Root port: mejor camino a la raíz</text>
+<text x="12" y="594" class="detalle">RSTP: discarding, learning, forwarding</text>
+<text x="12" y="611" class="detalle">802.1w: RSTP · 802.1s: MSTP</text>
+<text x="12" y="628" class="detalle">802.1aq: SPB · PVST+: por VLAN</text>
+<rect x="342.5" y="526" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="543" class="categoria">9–10. WLAN y diagnóstico</text>
+<text x="349.5" y="560" class="detalle">BSS: conjunto básico · ESS: varios BSS</text>
+<text x="349.5" y="577" class="detalle">IBSS: ad hoc · CAPWAP: control de AP</text>
+<text x="349.5" y="594" class="detalle">802.11k: vecinos · 802.11r: transición</text>
+<text x="349.5" y="611" class="detalle">bridge fdb show · ethtool · bridge vlan show</text>
+<text x="349.5" y="628" class="detalle">show vlan brief · Get-NetAdapterStatistics</text>
+</svg>

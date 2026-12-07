@@ -1,0 +1,104 @@
+{
+  "id": "I.4",
+  "title": "Empleo público, transparencia y Agenda 2030",
+  "pages": [
+    {
+      "subtitle": "EBEP: clases, derechos y carrera",
+      "cards": [
+        {
+          "title": "Clases y acceso",
+          "lines": [
+            "Funcionario de carrera, interino, laboral y eventual. El eventual realiza funciones de confianza o asesoramiento especial.",
+            "Acceso: igualdad, mérito y capacidad; publicidad y transparencia."
+          ]
+        },
+        {
+          "title": "Interinidad por vacante",
+          "lines": [
+            "Tres años como regla. Si el proceso queda desierto, cabe nuevo nombramiento interino.",
+            "Puede continuar hasta que se resuelva la convocatoria publicada dentro de los tres años, en los términos del art. 10.4."
+          ]
+        },
+        {
+          "title": "Derechos y deberes",
+          "lines": [
+            "Vacaciones: 22 días hábiles por año completo; asuntos particulares: 6 al año como regla básica.",
+            "Teletrabajo voluntario y reversible salvo excepciones justificadas.",
+            "Imparcialidad, objetividad, diligencia e integridad guían la conducta."
+          ]
+        },
+        {
+          "title": "Permisos clave",
+          "lines": [
+            "Hospitalización: 5 días hábiles para cónyuge, pareja, primer grado o conviviente con cuidado efectivo; 4 para segundo grado.",
+            "Duelo: 10 días hábiles para cónyuge, pareja de hecho o primer grado por consanguinidad. Primer grado por afinidad o segundo por consanguinidad o afinidad: 3 en la misma localidad, 5 en distinta.",
+            "Nacimiento y cuidado: 20 semanas por persona, 34 en monoparentalidad. La parte adicional del RDL 42/2026 se solicita desde el 1 de marzo de 2027."
+          ]
+        },
+        {
+          "title": "Provisión y carrera",
+          "lines": [
+            "Concurso: ordinario. Libre designación: convocatoria pública y apreciación de idoneidad.",
+            "Carrera horizontal: progresa sin cambiar de puesto. Promoción interna: acceso a otro cuerpo o escala."
+          ]
+        },
+        {
+          "title": "Situaciones y disciplina",
+          "lines": [
+            "Servicio activo, especiales, otras Administraciones, excedencia y suspensión.",
+            "Faltas muy graves, graves y leves prescriben en 3 años, 2 años y 6 meses. Sus sanciones: 3 años, 2 años y 1 año.",
+            "Incompatibilidades: regla de un puesto público; compatibilidad excepcional con reconocimiento o autorización."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Transparencia, buen gobierno y ODS",
+      "cards": [
+        {
+          "title": "Publicidad activa y acceso",
+          "lines": [
+            "Publicidad activa: difundir información de oficio, periódica y actualizada.",
+            "Acceso: cualquier persona puede solicitar información pública, sin obligación de motivar."
+          ]
+        },
+        {
+          "title": "Límites y admisión",
+          "lines": [
+            "Los límites del art. 14 se ponderan y justifican; datos personales: régimen del art. 15.",
+            "Acceso parcial si procede; inadmisión del art. 18 exige motivación y no equivale a denegación por límite."
+          ]
+        },
+        {
+          "title": "Plazos de acceso",
+          "lines": [
+            "Un mes desde recepción por órgano competente, ampliable otro por volumen o complejidad con aviso previo.",
+            "Silencio desestimatorio. Si no se entrega al notificar la resolución, acceso en hasta 10 días."
+          ]
+        },
+        {
+          "title": "Reclamación",
+          "lines": [
+            "Ante el CTBG u órgano autonómico competente: potestativa y previa al contencioso.",
+            "Plazo de interposición: un mes. Resolución y notificación: tres meses; silencio desestimatorio."
+          ]
+        },
+        {
+          "title": "Buen gobierno",
+          "lines": [
+            "Principios de actuación para responsables públicos incluidos en la Ley 19/2013.",
+            "CTBG: vela por la publicidad activa y el derecho de acceso. No tramita ordinariamente la solicitud inicial."
+          ]
+        },
+        {
+          "title": "Agenda 2030",
+          "lines": [
+            "17 ODS y 169 metas, de alcance universal.",
+            "Cinco ámbitos: personas, planeta, prosperidad, paz y alianzas."
+          ]
+        }
+      ]
+    }
+  ],
+  "short": "EBEP, transparencia y Agenda 2030"
+}

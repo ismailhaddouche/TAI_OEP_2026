@@ -1,0 +1,101 @@
+{
+  "id": "I.9",
+  "title": "Sedes y servicios de administración electrónica",
+  "pages": [
+    {
+      "subtitle": "Entrar, identificarse y tramitar",
+      "cards": [
+        {
+          "title": "Portal, sede y PAG",
+          "lines": [
+            "Portal: informa y facilita acceso. Sede: dirección oficial con responsabilidad sobre integridad, veracidad y actualización.",
+            "Punto de Acceso General (PAGe): facilita el acceso a información, servicios y sedes."
+          ]
+        },
+        {
+          "title": "Carpeta Ciudadana",
+          "lines": [
+            "Vista personalizada de datos, expedientes y trámites obtenidos de otros sistemas.",
+            "No sustituye al registro que recibe el escrito, a su expediente original ni a DEHú."
+          ]
+        },
+        {
+          "title": "Cl@ve, certificado y firma",
+          "lines": [
+            "Cl@ve ofrece sistemas concertados de identificación; identificarse no implica firmar.",
+            "Cl@ve Firma es firma en la nube en los supuestos habilitados. Certificado y DNIe son otros medios admitidos."
+          ]
+        },
+        {
+          "title": "Validación y portafirmas",
+          "lines": [
+            "@firma: validación de certificados y firmas. VALIDe: permite verificar firmas y certificados.",
+            "AutoFirma: aplicación cliente para firmar. Portafirmas: gestiona el circuito de firmas."
+          ]
+        },
+        {
+          "title": "Registro e interconexión",
+          "lines": [
+            "REG-AGE recibe escritos y solicitudes. SIR interconecta registros; ORVE y GEISER son aplicaciones registrales.",
+            "SICRES define cómo se intercambian asientos; no es una oficina ni una aplicación."
+          ]
+        },
+        {
+          "title": "Canales y representación",
+          "lines": [
+            "Asistencia presencial, electrónica o telefónica según el servicio; oficinas de asistencia apoyan en digitalización y registro.",
+            "REA registra apoderamientos. La representación no es un sistema de identificación."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Servicios comunes: qué hace cada uno",
+      "cards": [
+        {
+          "title": "Intermediación de datos",
+          "lines": [
+            "PID permite consultar datos de otras Administraciones cuando procede, evitando solicitar al ciudadano documentos ya disponibles.",
+            "SCSP facilita el intercambio de datos y certificados; no equivale a un registro de entrada."
+          ]
+        },
+        {
+          "title": "Notificaciones",
+          "lines": [
+            "Notific@ gestiona envíos; DEHú centraliza el acceso para destinatarios y representantes habilitados.",
+            "Carpeta Ciudadana y aviso por correo o móvil no sustituyen por sí solos a la comparecencia."
+          ]
+        },
+        {
+          "title": "Directorios y conectividad",
+          "lines": [
+            "DIR3 codifica unidades, organismos y oficinas. SIA inventaría procedimientos y servicios.",
+            "Red SARA conecta Administraciones y servicios comunes: es infraestructura de comunicaciones."
+          ]
+        },
+        {
+          "title": "Documento y archivo",
+          "lines": [
+            "InSide gestiona documentos y expedientes conforme al ENI; G-InSide genera estructuras interoperables.",
+            "Archive apoya conservación y archivo de expedientes finalizados."
+          ]
+        },
+        {
+          "title": "Facturas y reutilización",
+          "lines": [
+            "FACe recibe facturas electrónicas dirigidas a las Administraciones adheridas. No es el registro general.",
+            "CTT facilita reutilizar soluciones; datos.gob.es facilita localizar información pública reutilizable."
+          ]
+        },
+        {
+          "title": "Mapa rápido de una solicitud",
+          "lines": [
+            "Entrar en sede → identificarse → firmar si corresponde → registrar → consultar seguimiento.",
+            "Si llega notificación: acceso en sede o DEHú según el canal habilitado; la alerta no es el acto."
+          ]
+        }
+      ]
+    }
+  ],
+  "short": "Sedes y servicios electrónicos"
+}

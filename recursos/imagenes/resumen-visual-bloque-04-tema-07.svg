@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="672" viewBox="0 0 680 672" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque IV, tema 7</title>
+<desc id="descripcion">OSI, TCP/IP, IPv4, IPv6, protocolos, puertos y diagnóstico.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000;font-size:13.6px}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:14px;font-weight:bold;fill:#174A9C}.detalle{font-size:12.8px}</style>
+<rect width="680" height="672" fill="#FFFFFF"/>
+<rect x="1" y="4" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="21" class="grupo">MODELOS DE COMUNICACIÓN E IPV4</text>
+<rect x="5" y="28" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="45" class="categoria">1–2. Modelos y enlace</text>
+<text x="12" y="62" class="detalle">OSI: 7 capas · TCP/IP: 4 capas</text>
+<text x="12" y="79" class="detalle">Aplicación → transporte → Internet → enlace</text>
+<text x="12" y="96" class="detalle">PDU = SDU + PCI (caso sencillo)</text>
+<text x="12" y="113" class="detalle">MAC: 48 bits · Ethernet II: 64–1518 B</text>
+<text x="12" y="130" class="detalle">ARP: IPv4 siguiente salto → MAC</text>
+<rect x="342.5" y="28" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="45" class="categoria">3. IPv4</text>
+<text x="349.5" y="62" class="detalle">32 bits · cabecera 20–60 octetos</text>
+<text x="349.5" y="79" class="detalle">TTL: saltos · Protocol: protocolo superior</text>
+<text x="349.5" y="96" class="detalle">DF: no fragmentar · MF: más fragmentos</text>
+<text x="349.5" y="113" class="detalle">Offset: unidades de 8 octetos</text>
+<text x="349.5" y="130" class="detalle">Privadas: 10/8 · 172.16/12 · 192.168/16</text>
+<rect x="1" y="170" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="187" class="grupo">SUBREDES, ENCAMINAMIENTO E IPV6</text>
+<rect x="5" y="194" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="211" class="categoria">4. Subredes y rutas</text>
+<text x="12" y="228" class="detalle">/24: 254 hosts · /26: 62 · /30: 2</text>
+<text x="12" y="245" class="detalle">/31: dos en punto a punto · /32: host</text>
+<text x="12" y="262" class="detalle">FLSM: prefijo fijo · VLSM: variable</text>
+<text x="12" y="279" class="detalle">Ruta: prefijo más largo · NAT/PAT: traducción</text>
+<text x="12" y="296" class="detalle">RIP: saltos · OSPF: Dijkstra · BGP: AS_PATH</text>
+<rect x="342.5" y="194" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="211" class="categoria">5. IPv6</text>
+<text x="349.5" y="228" class="detalle">128 bits · cabecera fija 40 octetos</text>
+<text x="349.5" y="245" class="detalle">MTU mínima 1280 · fragmenta solo origen</text>
+<text x="349.5" y="262" class="detalle">::1: loopback · fe80::/10: enlace local</text>
+<text x="349.5" y="279" class="detalle">fc00::/7: ULA · ff00::/8: multicast</text>
+<text x="349.5" y="296" class="detalle">NDP: ICMPv6 · SLAAC: autoconfiguración</text>
+<rect x="1" y="336" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="353" class="grupo">PROTOCOLOS DE CONTROL Y TRANSPORTE</text>
+<rect x="5" y="360" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="377" class="categoria">6. Control y protocolos IP</text>
+<text x="12" y="394" class="detalle">ICMPv4: 1 · TCP: 6 · UDP: 17</text>
+<text x="12" y="411" class="detalle">ICMPv6: 58 · OSPF: 89 · VRRP: 112</text>
+<text x="12" y="428" class="detalle">Echo Request: v4 8 / v6 128</text>
+<text x="12" y="445" class="detalle">NDP: RS 133 · RA 134 · NS 135 · NA 136</text>
+<text x="12" y="462" class="detalle">IGMP: multicast IPv4 · MLD: IPv6</text>
+<rect x="342.5" y="360" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="377" class="categoria">7. Transporte</text>
+<text x="349.5" y="394" class="detalle">TCP: fiable, flujo, 20–60 octetos</text>
+<text x="349.5" y="411" class="detalle">UDP: datagramas, 8 octetos</text>
+<text x="349.5" y="428" class="detalle">SYN → SYN/ACK → ACK · FIN: cierre</text>
+<text x="349.5" y="445" class="detalle">rwnd: flujo · cwnd: congestión · SACK</text>
+<text x="349.5" y="462" class="detalle">QUIC: UDP + TLS 1.3 · HTTP/3</text>
+<rect x="1" y="502" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="519" class="grupo">PROTOCOLOS DE APLICACIÓN Y DIAGNÓSTICO</text>
+<rect x="5" y="526" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="543" class="categoria">8. Puertos frecuentes</text>
+<text x="12" y="560" class="detalle">FTP 20/21 · SSH 22 · SMTP 25/465/587</text>
+<text x="12" y="577" class="detalle">DNS 53 · DHCP 67/68 · HTTP 80</text>
+<text x="12" y="594" class="detalle">Kerberos 88 · NTP 123 · SNMP 161/162</text>
+<text x="12" y="611" class="detalle">LDAP 389/636 · HTTPS 443 · SMB 445</text>
+<text x="12" y="628" class="detalle">BGP 179 · DoT 853 · RDP 3389</text>
+<rect x="342.5" y="526" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="543" class="categoria">8–9. Aplicación y diagnóstico</text>
+<text x="349.5" y="560" class="detalle">FTP: PASV pasivo · TYPE I binario</text>
+<text x="349.5" y="577" class="detalle">RTP: medios · RTCP: control</text>
+<text x="349.5" y="594" class="detalle">ip addr · ip route · ip neigh · ss -tan</text>
+<text x="349.5" y="611" class="detalle">Get-NetRoute · Get-NetTCPConnection</text>
+<text x="349.5" y="628" class="detalle">dig · Resolve-DnsName · Test-NetConnection</text>
+</svg>

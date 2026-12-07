@@ -1,0 +1,112 @@
+{
+  "id": "II.6",
+  "title": "IA, inteligencia de negocio y OLAP",
+  "pages": [
+    {
+      "subtitle": "Aprendizaje, redes y modelos de lenguaje",
+      "cards": [
+        {
+          "title": "Clases de aprendizaje",
+          "lines": [
+            "Supervisado: ejemplos etiquetados. Clasificación predice clases; regresión, valores.",
+            "No supervisado: descubre estructura; autosupervisado: objetivos obtenidos de los datos.",
+            "Refuerzo: acciones guiadas por recompensas."
+          ]
+        },
+        {
+          "title": "Entrenar y evaluar",
+          "lines": [
+            "Entrenamiento ajusta parámetros; validación orienta la configuración; prueba estima generalización.",
+            "Fuga de datos: uso de información que no estaría disponible en el uso real. Sobreajuste: aprender ruido o detalles del entrenamiento.",
+            "Lote reúne ejemplos; época = pasada por el conjunto; inferencia aplica el modelo entrenado."
+          ]
+        },
+        {
+          "title": "Métricas",
+          "lines": [
+            "Exactitud: aciertos sobre el total. Precisión: aciertos entre los positivos predichos. Sensibilidad: positivos detectados entre los reales.",
+            "F1 es la media armónica de precisión y sensibilidad.",
+            "Con clase positiva rara, alta exactitud puede ocultar un mal detector."
+          ]
+        },
+        {
+          "title": "Redes y Transformers",
+          "lines": [
+            "Neurona: combina entradas y pesos, añade sesgo y aplica activación. La retropropagación calcula gradientes; el optimizador ajusta pesos.",
+            "CNN: patrones locales; RNN: recurrencia; Transformer: atención.",
+            "Atención pondera relaciones; no equivale a memoria persistente."
+          ]
+        },
+        {
+          "title": "Tokens y generación",
+          "lines": [
+            "Token no siempre es palabra. Los modelos autorregresivos predicen el siguiente token según el contexto.",
+            "Greedy elige el más probable; muestreo introduce variabilidad.",
+            "Cuantizar reduce precisión numérica y memoria; no garantiza la misma calidad."
+          ]
+        },
+        {
+          "title": "Adaptación y herramientas",
+          "lines": [
+            "Las instrucciones cambian el contexto; ajuste fino modifica parámetros; RAG añade información recuperada al contexto.",
+            "Un agente usa herramientas y selecciona pasos; necesita permisos, límites y verificación.",
+            "Recuperar fuentes no elimina los errores."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Uso responsable, BI y análisis",
+      "cards": [
+        {
+          "title": "Riesgos y controles",
+          "lines": [
+            "Sesgo, alucinaciones, fuga de datos, deriva y respuestas inseguras.",
+            "Validar con datos representativos, vigilar deriva y revisar decisiones sensibles.",
+            "Minimizar datos y permisos; un texto recuperado no autoriza acciones."
+          ]
+        },
+        {
+          "title": "Arquitectura de BI",
+          "lines": [
+            "Fuentes → integración y calidad → almacén → modelo analítico → cuadros de mando.",
+            "ETL transforma antes de cargar; ELT, después.",
+            "Data warehouse integra históricos; data mart focaliza un área."
+          ]
+        },
+        {
+          "title": "Modelo dimensional",
+          "lines": [
+            "Hechos contienen medidas al grano definido; dimensiones dan contexto.",
+            "Estrella conecta hechos con dimensiones; copo de nieve normaliza parte de ellas.",
+            "Un porcentaje global se recalcula sobre los totales."
+          ]
+        },
+        {
+          "title": "Indicadores",
+          "lines": [
+            "KPI: medida ligada a objetivo; documenta fórmula, objetivo, responsable y periodicidad.",
+            "90/100 y 60/200 → total 150/300 = 50 %, no 60 %.",
+            "Líneas: evolución; barras: comparaciones; tablas: detalle."
+          ]
+        },
+        {
+          "title": "OLTP frente a OLAP",
+          "lines": [
+            "OLTP: operaciones breves y concurrentes; OLAP: consultas y agregaciones históricas.",
+            "Roll-up agrega; drill-down baja al detalle. Slice fija un valor; dice toma un subconjunto.",
+            "ROLAP: relacional; MOLAP: multidimensional; HOLAP: híbrido."
+          ]
+        },
+        {
+          "title": "Procesamiento de datos",
+          "lines": [
+            "Batch procesa lotes; streaming, eventos conforme llegan, según las garantías del sistema.",
+            "MapReduce transforma en pares, agrupa por clave y aplica reducción.",
+            "Big Data no implica elegir NoSQL por defecto."
+          ]
+        }
+      ]
+    }
+  ]
+}

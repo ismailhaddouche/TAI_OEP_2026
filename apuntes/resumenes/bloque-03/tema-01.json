@@ -1,0 +1,107 @@
+{
+  "id": "III.1",
+  "title": "Modelado de datos y normalización",
+  "pages": [
+    {
+      "subtitle": "Del problema al esquema relacional",
+      "cards": [
+        {
+          "title": "Modelo conceptual, lógico y físico",
+          "lines": [
+            "Conceptual: entidades, relaciones y reglas del negocio, sin depender de un SGBD.",
+            "Lógico: tablas, claves y restricciones. Físico: índices, almacenamiento y decisiones del motor.",
+            "Un DFD muestra procesos, flujos y almacenes; no es un modelo de datos."
+          ]
+        },
+        {
+          "title": "Entidades y atributos",
+          "lines": [
+            "Entidad: tipo de objeto del que se quiere guardar información; instancia: un objeto concreto.",
+            "Dominio: valores válidos de un atributo. Un atributo multivaluado suele pasar a otra tabla."
+          ]
+        },
+        {
+          "title": "Cardinalidad y participación",
+          "lines": [
+            "La cardinalidad máxima distingue uno y muchos; la mínima distingue participación opcional (0) y obligatoria (1).",
+            "Lee ambos extremos: un cliente puede tener 0..N pedidos; cada pedido tiene un cliente."
+          ]
+        },
+        {
+          "title": "Claves e integridad",
+          "lines": [
+            "Superclave: identifica; candidata: identifica y es mínima. La primaria es una candidata elegida.",
+            "La PK no admite nulos. La FK referencia una clave permitida, incluso de su propia tabla, y puede admitir NULL si no se exige participación."
+          ]
+        },
+        {
+          "title": "Transformación ER → tablas",
+          "lines": [
+            "1:N: FK en el lado N. 1:1: FK con UNIQUE, en el lado que mejor refleje la obligatoriedad.",
+            "N:M: tabla intermedia con las FK y los atributos de la relación.",
+            "Entidad débil: la clave suele combinar la PK del propietario y el discriminante."
+          ]
+        },
+        {
+          "title": "Álgebra relacional",
+          "lines": [
+            "Selección σ filtra filas; proyección π elige columnas. Unión y diferencia exigen compatibilidad.",
+            "Producto: todas las parejas. Reunión (JOIN): combina según la condición.",
+            "División: «para todos», p. ej., alumnos matriculados en todos los cursos."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Dependencias y formas normales",
+      "cards": [
+        {
+          "title": "Dependencia funcional",
+          "lines": [
+            "X → Y: siempre que dos tuplas coinciden en X, también coinciden en Y. No se deduce de una coincidencia en los datos de muestra.",
+            "X⁺ reúne los atributos obtenibles a partir de X; si cubre todo el esquema y X es mínimo, hay clave candidata.",
+            "Axiomas de Armstrong: reflexividad, aumento y transitividad."
+          ]
+        },
+        {
+          "title": "1FN y 2FN",
+          "lines": [
+            "1FN: valores atómicos, sin grupos repetidos.",
+            "2FN: exige 1FN y que ningún atributo no primo dependa de una parte propia de una clave candidata.",
+            "Si PK =(alumno, curso) y alumno → nombre_alumno, separa ALUMNO y MATRÍCULA."
+          ]
+        },
+        {
+          "title": "3FN frente a FNBC",
+          "lines": [
+            "Para cada X → A no trivial, 3FN permite que X sea superclave o A sea primo (pertenezca a alguna clave candidata).",
+            "FNBC exige que X sea superclave. FNBC es más estricta.",
+            "Matrícula → curso → nombre_curso: separa los datos propios del curso."
+          ]
+        },
+        {
+          "title": "4FN y 5FN",
+          "lines": [
+            "4FN: en dependencias multivaluadas no triviales, el determinante debe ser superclave.",
+            "5FN: las dependencias de reunión no triviales deben resultar de las claves candidatas."
+          ]
+        },
+        {
+          "title": "Descomposición",
+          "lines": [
+            "Sin pérdida: la reunión reconstruye las filas originales sin filas espurias.",
+            "Preservar dependencias: pueden comprobarse sin recomponer tablas. Son propiedades distintas.",
+            "Normalizar reduce anomalías de inserción, actualización y borrado."
+          ]
+        },
+        {
+          "title": "Diseño físico",
+          "lines": [
+            "Tipos y restricciones materializan las reglas; los índices aceleran accesos, pero ocupan espacio y penalizan escrituras.",
+            "Desnormaliza solo por una necesidad medida, controlando la redundancia."
+          ]
+        }
+      ]
+    }
+  ]
+}

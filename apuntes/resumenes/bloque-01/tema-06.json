@@ -1,0 +1,101 @@
+{
+  "id": "I.6",
+  "title": "Sociedad de la información, identidad y firma",
+  "pages": [
+    {
+      "subtitle": "Servicios digitales, identidad y confianza",
+      "cards": [
+        {
+          "title": "Ámbito de la LSSI-CE",
+          "lines": [
+            "Servicios prestados a distancia, por vía electrónica y a petición individual, normalmente a título oneroso.",
+            "Puede financiarse con publicidad: que el usuario no pague no excluye por sí solo el servicio."
+          ]
+        },
+        {
+          "title": "Contratación y publicidad",
+          "lines": [
+            "El contrato electrónico es válido si concurren sus requisitos; no necesita acuerdo previo sobre el medio.",
+            "Publicidad electrónica: autorización previa como regla. Excepción: relación contractual previa, servicios o productos similares propios y opción de oponerse."
+          ]
+        },
+        {
+          "title": "Identificar, autenticar, firmar",
+          "lines": [
+            "Identificar: determinar quién actúa. Autenticar: comprobarlo. Firmar: vincular al firmante con los datos firmados.",
+            "eIDAS: niveles de garantía bajo, sustancial y alto para identificación."
+          ]
+        },
+        {
+          "title": "Tipos de firma",
+          "lines": [
+            "Avanzada: vinculación única, identificación, control del firmante y detección de modificaciones.",
+            "Cualificada: avanzada más certificado cualificado y dispositivo cualificado; equivale a la manuscrita."
+          ]
+        },
+        {
+          "title": "Firma y sello",
+          "lines": [
+            "Firma: persona física. Sello: persona jurídica; acredita origen e integridad.",
+            "No puede denegarse efecto a una firma solo por ser electrónica o por no ser cualificada."
+          ]
+        },
+        {
+          "title": "Certificados y confianza",
+          "lines": [
+            "El certificado vincula identidad y clave pública. Validar exige revisar vigencia, cadena y estado.",
+            "Sello de tiempo: vincula datos a fecha y hora. No equivale a autenticación ni a firma."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Trámites, DNI electrónico y estrategia digital",
+      "cards": [
+        {
+          "title": "Identificación frente a firma",
+          "lines": [
+            "Art. 11 LPAC: como regla general basta acreditar identidad.",
+            "Firma: solicitudes, declaraciones responsables o comunicaciones, recursos, desistimientos y renuncias."
+          ]
+        },
+        {
+          "title": "DNI electrónico",
+          "lines": [
+            "El chip contiene certificados de autenticación y firma. El PIN protege el uso de las claves.",
+            "MiDNI y su QR acreditan presencialmente la identidad en los usos previstos; no sustituyen por sí solos a una firma cualificada."
+          ]
+        },
+        {
+          "title": "DNI: renovación y duplicado",
+          "lines": [
+            "Solicitud ordinaria de renovación: últimos 180 días de vigencia.",
+            "Duplicado conserva la vigencia; si se expide en los últimos 90 días, toma la vigencia de una renovación."
+          ]
+        },
+        {
+          "title": "Cartera europea",
+          "lines": [
+            "eIDAS regula la cartera europea de identidad digital para identificarse y presentar atributos verificables.",
+            "DNI físico, MiDNI, Cl@ve y cartera europea no son el mismo instrumento."
+          ]
+        },
+        {
+          "title": "Firma de la Administración",
+          "lines": [
+            "Actuación automatizada: sello electrónico o código seguro de verificación, según el sistema previsto.",
+            "CSV: permite verificar autenticidad e integridad cotejando en la sede correspondiente."
+          ]
+        },
+        {
+          "title": "Agenda digital",
+          "lines": [
+            "Agenda Digital para España (2013) y actualización España Digital 2026 son marcos estratégicos distintos.",
+            "Década Digital europea 2030: capacidades, infraestructuras, digitalización empresarial y servicios públicos."
+          ]
+        }
+      ]
+    }
+  ],
+  "short": "Sociedad digital, identidad y firma"
+}

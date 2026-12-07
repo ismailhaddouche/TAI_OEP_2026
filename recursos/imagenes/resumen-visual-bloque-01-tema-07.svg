@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="624" viewBox="0 0 680 624" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque I, tema 7</title>
+<desc id="descripcion">Protección de datos, derechos digitales, obligaciones, brechas y calendario del Reglamento de IA.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:13px;font-weight:bold;fill:#174A9C}.detalle{font-size:11.5px}</style>
+<rect width="680" height="624" fill="#FFFFFF"/>
+<text x="8" y="20" class="grupo">PROTECCIÓN DE DATOS · RGPD Y LOPDGDD</text>
+<rect x="5" y="27" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="42" class="categoria">Principios</text>
+<text x="12" y="57" class="detalle">Licitud, lealtad y transparencia</text>
+<text x="12" y="72" class="detalle">Finalidad, minimización, exactitud y conservación</text>
+<text x="12" y="87" class="detalle">Integridad, confidencialidad y responsabilidad proactiva</text>
+<rect x="345" y="27" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="42" class="categoria">Roles y licitud</text>
+<text x="352" y="57" class="detalle">Responsable decide; encargado sigue instrucciones</text>
+<text x="352" y="72" class="detalle">Consentimiento: una de seis bases de licitud</text>
+<text x="352" y="87" class="detalle">El DPD asesora y supervisa; no decide el tratamiento</text>
+<text x="8" y="144" class="grupo">DERECHOS Y OBLIGACIONES</text>
+<rect x="5" y="151" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="166" class="categoria">Derechos</text>
+<text x="12" y="181" class="detalle">Acceso, rectificación, supresión y limitación</text>
+<text x="12" y="196" class="detalle">Portabilidad, oposición y límites a la automatización</text>
+<text x="12" y="211" class="detalle">Respuesta: 1 mes; hasta 2 meses más si procede</text>
+<rect x="345" y="151" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="166" class="categoria">Brechas de seguridad</text>
+<text x="352" y="181" class="detalle">Autoridad: 72 h si es posible, salvo riesgo improbable</text>
+<text x="352" y="196" class="detalle">Interesado: comunicación si existe alto riesgo</text>
+<text x="352" y="211" class="detalle">El responsable documenta todas las brechas</text>
+<text x="8" y="268" class="grupo">DERECHOS DIGITALES · TÍTULO X LOPDGDD</text>
+<rect x="5" y="275" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="290" class="categoria">Internet</text>
+<text x="12" y="305" class="detalle">Acceso universal, neutralidad y seguridad digital</text>
+<text x="12" y="320" class="detalle">Protección de menores y derecho al olvido</text>
+<rect x="345" y="275" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="290" class="categoria">Trabajo y datos después del fallecimiento</text>
+<text x="352" y="305" class="detalle">Intimidad en dispositivos y desconexión digital</text>
+<text x="352" y="320" class="detalle">Videovigilancia y geolocalización con garantías</text>
+<text x="352" y="335" class="detalle">Testamento digital: acceso e instrucciones en la ley</text>
+<text x="8" y="392" class="grupo">REGLAMENTO EUROPEO DE IA · UE 2024/1689</text>
+<rect x="5" y="399" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="414" class="categoria">Riesgos y obligaciones</text>
+<text x="12" y="429" class="detalle">Prácticas prohibidas: art. 5</text>
+<text x="12" y="444" class="detalle">Alto riesgo: requisitos y supervisión humana</text>
+<text x="12" y="459" class="detalle">Transparencia: art. 50; uso general: régimen propio</text>
+<rect x="345" y="399" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="414" class="categoria">Fechas clave (alto riesgo: capítulo III, secc. 1–3)</text>
+<text x="352" y="429" class="detalle">General: 2 de agosto de 2026</text>
+<text x="352" y="444" class="detalle">Alto riesgo, anexo III: 2 de diciembre de 2027</text>
+<text x="352" y="459" class="detalle">Alto riesgo, anexo I: 2 de agosto de 2028</text>
+<text x="352" y="474" class="detalle">Estas dos fechas no incluyen el art. 6.5</text>
+<text x="8" y="516" class="grupo">SUPERVISIÓN Y APLICACIÓN EN ESPAÑA</text>
+<rect x="5" y="523" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="538" class="categoria">Protección de datos</text>
+<text x="12" y="553" class="detalle">AEPD: autoridad administrativa independiente</text>
+<text x="12" y="568" class="detalle">La evaluación de impacto (RGPD) analiza el tratamiento</text>
+<rect x="345" y="523" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="538" class="categoria">Reglamento de IA</text>
+<text x="352" y="553" class="detalle">Oficina de IA: Comisión Europea; AESIA: agencia española</text>
+<text x="352" y="568" class="detalle">Art. 27 RIA: impacto sobre derechos fundamentales</text>
+<text x="352" y="583" class="detalle">Si hay datos personales, se aplican ambos regímenes</text>
+</svg>

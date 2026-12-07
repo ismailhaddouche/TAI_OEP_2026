@@ -1,0 +1,112 @@
+{
+  "id": "IV.2",
+  "title": "Bases de datos, copias y virtualización",
+  "pages": [
+    {
+      "subtitle": "Recuperar datos y cumplir los objetivos",
+      "cards": [
+        {
+          "title": "RPO y RTO",
+          "lines": [
+            "RPO: antigüedad máxima admisible de los datos recuperados.",
+            "RTO: tiempo objetivo para recuperar el servicio.",
+            "Copiar cada hora puede ayudar al RPO: no implica restaurar en una hora."
+          ]
+        },
+        {
+          "title": "Tipos de copia",
+          "lines": [
+            "Completa: todos los datos seleccionados.",
+            "Incremental: cambios desde la última copia de referencia; se restaura con la cadena necesaria.",
+            "Diferencial: cambios desde la última completa; se recupera con esta y la diferencial elegida."
+          ]
+        },
+        {
+          "title": "Restauración y continuidad",
+          "lines": [
+            "3-2-1: tres copias, dos soportes, una fuera de la ubicación principal.",
+            "Prueba restauraciones; protege e inventaría las copias.",
+            "Snapshot, RAID y replicación no sustituyen por sí solos a una copia independiente."
+          ]
+        },
+        {
+          "title": "PostgreSQL y Oracle",
+          "lines": [
+            "PostgreSQL: pg_dump es copia lógica; pg_basebackup es física.",
+            "PITR con copia base y WAL archivado; permite elegir un punto de recuperación.",
+            "Oracle: RMAN gestiona copias físicas; DBWn escribe bloques modificados y LGWR escribe redo."
+          ]
+        },
+        {
+          "title": "Otros motores",
+          "lines": [
+            "SQL Server: copias completas, diferenciales y de log según modelo de recuperación.",
+            "MySQL: una copia base y binlog permiten recuperar hasta un punto compatible.",
+            "Comprueba coherencia, dependencias y retención antes de dar una copia por válida."
+          ]
+        },
+        {
+          "title": "Administración y rendimiento",
+          "lines": [
+            "Índices ayudan a ciertas consultas, pero añaden coste de escritura.",
+            "Los planes de ejecución permiten localizar operaciones de mayor coste.",
+            "Separar usuarios y funciones limita privilegios administrativos."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Del almacenamiento al puesto virtual",
+      "cards": [
+        {
+          "title": "Bloques, archivos y objetos",
+          "lines": [
+            "DAS: conectado directamente; NAS: acceso a archivos (SMB, NFS).",
+            "SAN: acceso a almacenamiento de bloques (Fibre Channel, iSCSI).",
+            "Objetos: API, identificadores y metadatos; no equivale a un disco local."
+          ]
+        },
+        {
+          "title": "Virtualización del almacenamiento",
+          "lines": [
+            "Agrupa capacidad física y la presenta como recursos lógicos.",
+            "Thin provisioning: asignación física a medida que se utiliza; vigila la capacidad real.",
+            "Deduplicación evita bloques repetidos; compresión reduce su representación."
+          ]
+        },
+        {
+          "title": "Máquinas virtuales",
+          "lines": [
+            "Hipervisor tipo 1: se ejecuta sobre el equipo; tipo 2: sobre un SO anfitrión.",
+            "Una VM dispone de CPU, RAM, red y disco virtuales y arranca su propio núcleo.",
+            "La virtualización separa recursos; no elimina la dependencia del anfitrión."
+          ]
+        },
+        {
+          "title": "Copias físicas y virtuales",
+          "lines": [
+            "Una copia coherente con la aplicación coordina su estado antes de capturarlo.",
+            "VSS permite coordinar aplicaciones compatibles en Windows.",
+            "Para recuperar una VM, conserva también discos, configuración y dependencias."
+          ]
+        },
+        {
+          "title": "Clúster y movilidad",
+          "lines": [
+            "Migración en vivo traslada una VM en ejecución entre anfitriones compatibles.",
+            "Alta disponibilidad permite recuperar servicio ante fallos; no sustituye un plan de desastre.",
+            "Una conmutación por error no es lo mismo que una migración planificada."
+          ]
+        },
+        {
+          "title": "Virtualización de puestos",
+          "lines": [
+            "VDI: un escritorio se ejecuta en una VM; la pantalla llega al cliente por red.",
+            "RDS: varios usuarios pueden compartir un servidor mediante sesiones aisladas.",
+            "Escritorio persistente conserva personalizaciones; no persistente parte de una imagen."
+          ]
+        }
+      ]
+    }
+  ]
+}

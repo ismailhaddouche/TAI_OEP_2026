@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="624" viewBox="0 0 680 624" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque I, tema 6</title>
+<desc id="descripcion">Servicios digitales, identidad, firma, certificados, DNI y Agenda Digital.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:13px;font-weight:bold;fill:#174A9C}.detalle{font-size:11.5px}</style>
+<rect width="680" height="624" fill="#FFFFFF"/>
+<text x="8" y="20" class="grupo">SERVICIOS DE LA INFORMACIÓN Y COMERCIO ELECTRÓNICO</text>
+<rect x="5" y="27" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="42" class="categoria">Ley 34/2002 (LSSI-CE)</text>
+<text x="12" y="57" class="detalle">Servicio a distancia, electrónico y a petición</text>
+<text x="12" y="72" class="detalle">Puede ser gratuito si hay actividad económica</text>
+<text x="12" y="87" class="detalle">Contrato: confirmación por correo en 24 horas</text>
+<rect x="345" y="27" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="42" class="categoria">Publicidad y cookies</text>
+<text x="352" y="57" class="detalle">Publicidad no pedida: solo excepciones legales</text>
+<text x="352" y="72" class="detalle">Relación previa: productos propios similares</text>
+<text x="352" y="87" class="detalle">Cookies estrictamente necesarias: sin consentimiento</text>
+<text x="8" y="144" class="grupo">IDENTIDAD Y FIRMA ELECTRÓNICA</text>
+<rect x="5" y="151" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="166" class="categoria">Identidad y eIDAS</text>
+<text x="12" y="181" class="detalle">Identificar: quién es; autenticar: comprobarlo</text>
+<text x="12" y="196" class="detalle">Autorizar: qué se le permite hacer</text>
+<text x="12" y="211" class="detalle">eIDAS: reconocimiento europeo con requisitos</text>
+<rect x="345" y="151" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="166" class="categoria">Firma</text>
+<text x="352" y="181" class="detalle">Avanzada: identifica y permite detectar cambios</text>
+<text x="352" y="196" class="detalle">Cualificada: avanzada + certificado cualificado</text>
+<text x="352" y="211" class="detalle">También exige un dispositivo cualificado</text>
+<text x="352" y="226" class="detalle">Solo la cualificada equivale a la manuscrita</text>
+<text x="352" y="241" class="detalle">Clave privada firma; clave pública verifica</text>
+<text x="8" y="268" class="grupo">CERTIFICADOS Y ADMINISTRACIÓN ELECTRÓNICA</text>
+<rect x="5" y="275" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="290" class="categoria">Certificados y confianza</text>
+<text x="12" y="305" class="detalle">Vinculan clave pública e identidad</text>
+<text x="12" y="320" class="detalle">CA emite; RA verifica requisitos e identidad</text>
+<text x="12" y="335" class="detalle">CRL: lista de revocados; OCSP: consulta individual</text>
+<rect x="345" y="275" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="290" class="categoria">Ley 39/2015</text>
+<text x="352" y="305" class="detalle">Como regla basta identificarse</text>
+<text x="352" y="320" class="detalle">Firma: solicitudes, declaraciones, comunicaciones</text>
+<text x="352" y="335" class="detalle">También recursos, desistimientos y renuncias</text>
+<text x="8" y="392" class="grupo">DNI ELECTRÓNICO Y DNI DIGITAL</text>
+<rect x="5" y="399" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="414" class="categoria">DNIe · RD 255/2025</text>
+<text x="12" y="429" class="detalle">Chip: certificados de autenticación y firma</text>
+<text x="12" y="444" class="detalle">Certificados: 2 años; la tarjeta tiene su propia validez</text>
+<text x="12" y="459" class="detalle">Validez física: 2, 5, 10 o más de 10 años según edad</text>
+<rect x="345" y="399" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="414" class="categoria">MiDNI</text>
+<text x="352" y="429" class="detalle">Requiere DNI físico vigente; comparte su validez</text>
+<text x="352" y="444" class="detalle">El QR acredita presencialmente la identidad</text>
+<text x="352" y="459" class="detalle">Mostrar el QR no equivale a firmar</text>
+<text x="8" y="516" class="grupo">AGENDA DIGITAL Y DÉCADA DIGITAL</text>
+<rect x="5" y="523" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="538" class="categoria">Estrategia española</text>
+<text x="12" y="553" class="detalle">2013: Agenda Digital para España; seis objetivos</text>
+<text x="12" y="568" class="detalle">2020: España Digital 2025; diez ejes</text>
+<text x="12" y="583" class="detalle">2022: España Digital 2026; añade PERTE y RETECH</text>
+<rect x="345" y="523" width="330" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="352" y="538" class="categoria">Horizonte europeo 2030</text>
+<text x="352" y="553" class="detalle">Cuatro ámbitos: competencias, infraestructuras,</text>
+<text x="352" y="568" class="detalle">empresas y servicios públicos</text>
+<text x="352" y="583" class="detalle">Decisión (UE) 2022/2481</text>
+</svg>

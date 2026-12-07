@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="960" viewBox="0 0 680 960" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque II, tema 3</title>
+<desc id="descripcion">Mosaico de estructuras de datos, ficheros, algoritmos y formatos de información.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000;font-size:13.6px}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:14px;font-weight:bold;fill:#174A9C}.detalle{font-size:13.6px}</style>
+<rect width="680" height="960" fill="#FFFFFF"/>
+<rect x="1" y="4" width="678" height="330.6" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="19" class="grupo">ESTRUCTURAS DE DATOS</text>
+<rect x="5" y="25" width="332.5" height="136.6" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="41" class="categoria">1.1–1.4. TAD, vectores y listas</text>
+<text x="12" y="54" class="detalle">TAD/ADT · interfaz ≠ implementación</text>
+<text x="12" y="68.2" class="detalle">Vector · matriz · registro · contigua/enlazada</text>
+<text x="12" y="82.4" class="detalle">Vector: base + (i − inicial) × s · acceso O(1)</text>
+<text x="12" y="96.6" class="detalle">Matriz, despl.: filas (i×n+j)s · col. (j×m+i)s</text>
+<text x="12" y="110.8" class="detalle">Vector dinámico: añadir O(1) amortizado</text>
+<text x="12" y="125" class="detalle">Lista simple/doble · circular · head/tail</text>
+<text x="12" y="139.2" class="detalle">Nodo conocido: lista doble, eliminar O(1)</text>
+<text x="12" y="153.4" class="detalle">s: tamaño elemento · m filas · n columnas</text>
+<rect x="342.5" y="25" width="332.5" height="136.6" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="41" class="categoria">1.5–1.6. Pilas y colas</text>
+<text x="349.5" y="54" class="detalle">LIFO: push · pop · peek/top · DFS</text>
+<text x="349.5" y="68.2" class="detalle">FIFO: enqueue · dequeue · front · BFS</text>
+<text x="349.5" y="82.4" class="detalle">Underflow · overflow · isEmpty</text>
+<text x="349.5" y="96.6" class="detalle">Cola circular: avance módulo capacidad</text>
+<text x="349.5" y="110.8" class="detalle">Deque: inserción/extracción por ambos extremos</text>
+<text x="349.5" y="125" class="detalle">Bicola: entrada o salida restringida</text>
+<text x="349.5" y="139.2" class="detalle">Cola de prioridad: heap · no FIFO necesario</text>
+<rect x="5" y="165.6" width="332.5" height="165" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="181.6" class="categoria">1.7–1.8. Árboles y montículos</text>
+<text x="12" y="194.6" class="detalle">Raíz · hoja · grado · altura · profundidad</text>
+<text x="12" y="208.8" class="detalle">n nodos → n−1 aristas · perfecto: 2ʰ⁺¹−1</text>
+<text x="12" y="223" class="detalle">Preorden RID · inorden IRD (R raíz, I izq., D der.)</text>
+<text x="12" y="237.2" class="detalle">Postorden IDR · por niveles: cola</text>
+<text x="12" y="251.4" class="detalle">ABB/BST: O(h) · inorden ascendente</text>
+<text x="12" y="265.6" class="detalle">AVL: FE −1/0/+1 · rotaciones · rojo-negro</text>
+<text x="12" y="279.8" class="detalle">AA · splay · Fibonacci · B/B+/B* · trie</text>
+<text x="12" y="294" class="detalle">Heap: hijos 2i+1/2i+2 · construir O(n)</text>
+<text x="12" y="308.2" class="detalle">B: máx. m−1 claves · heap: raíz O(1)</text>
+<rect x="342.5" y="165.6" width="332.5" height="165" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="181.6" class="categoria">1.9–1.10. Grafos y dispersión</text>
+<text x="349.5" y="194.6" class="detalle">Dirigido · conexo · ponderado · DAG</text>
+<text x="349.5" y="208.8" class="detalle">Simple no dirigido: n(n−1)/2 aristas máx.</text>
+<text x="349.5" y="223" class="detalle">Matriz O(V²) · listas O(V+E) · BFS/DFS</text>
+<text x="349.5" y="237.2" class="detalle">Conjunto · multiset/bag · diccionario/mapa</text>
+<text x="349.5" y="251.4" class="detalle">Hash: encadenamiento · sondeo lineal/cuadrático</text>
+<text x="349.5" y="265.6" class="detalle">Doble dispersión · direccionamiento abierto</text>
+<text x="349.5" y="279.8" class="detalle">α = n/m · O(1) medio, O(n) peor · borrado</text>
+<text x="349.5" y="294" class="detalle">V nodos · E aristas · Σ grados (no dir.) = 2E</text>
+<text x="349.5" y="308.2" class="detalle">Euler (conexo): R=E−V+2 · McCabe E−V+2P</text>
+<text x="349.5" y="322.4" class="detalle">P: componentes · DFS/DAG · Mᵏ recorridos</text>
+<rect x="1" y="339.6" width="678" height="302.2" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="354.6" class="grupo">ORGANIZACIONES DE FICHEROS Y ALGORITMOS</text>
+<rect x="5" y="360.6" width="332.5" height="136.6" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="376.6" class="categoria">2. Organización de ficheros</text>
+<text x="12" y="389.6" class="detalle">Campo · registro · clave · bloque · fichero</text>
+<text x="12" y="403.8" class="detalle">Fijo/variable · spanned/unspanned</text>
+<text x="12" y="418" class="detalle">Posición = H+iR · f = ⌊B/R⌋ · bloques ⌈N/f⌉</text>
+<text x="12" y="432.2" class="detalle">Secuencial · montón · relativo · hash · indexado</text>
+<text x="12" y="446.4" class="detalle">Índice denso/disperso · primario/secundario</text>
+<text x="12" y="460.6" class="detalle">ISAM · VSAM: KSDS/ESDS/RRDS/LDS</text>
+<text x="12" y="474.8" class="detalle">MyISAM: .MYD/.MYI · borrado lógico/físico</text>
+<text x="12" y="489" class="detalle">H: cabecera · R: registro · B: bloque</text>
+<rect x="342.5" y="360.6" width="332.5" height="136.6" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="376.6" class="categoria">3.1–3.4. Control, coste y búsqueda</text>
+<text x="349.5" y="389.6" class="detalle">Secuencia · selección · iteración · recursión</text>
+<text x="349.5" y="403.8" class="detalle">Cotas: O superior · Ω inferior · Θ ajustada</text>
+<text x="349.5" y="418" class="detalle">1 · log n · n · n log n · n² · n³ · 2ⁿ · n!</text>
+<text x="349.5" y="432.2" class="detalle">Bucles consecutivos Θ(n) · anidados Θ(n²)</text>
+<text x="349.5" y="446.4" class="detalle">Triangular: n(n+1)/2 · duplicar: Θ(log n)</text>
+<text x="349.5" y="460.6" class="detalle">Lineal O(n) · binaria O(log n), datos ordenados</text>
+<text x="349.5" y="474.8" class="detalle">Binaria: máx. ⌊log₂ n⌋+1 iter. · auxiliar O(1)</text>
+<text x="349.5" y="489" class="detalle">Caso medio · amortizado · mejor/peor caso</text>
+<rect x="5" y="501.2" width="332.5" height="136.6" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="517.2" class="categoria">3.5. Ordenación</text>
+<text x="12" y="530.2" class="detalle">Burbuja optim./inserción: estable · mejor Θ(n)</text>
+<text x="12" y="544.4" class="detalle">Selección: Θ(n²) · no estable · O(1) auxiliar</text>
+<text x="12" y="558.6" class="detalle">Merge sort: Θ(n log n) · estable · auxiliar O(n)</text>
+<text x="12" y="572.8" class="detalle">Quicksort: medio Θ(n log n) · peor Θ(n²)</text>
+<text x="12" y="587" class="detalle">Heapsort: O(n log n) · no estable · auxiliar O(1)</text>
+<text x="12" y="601.2" class="detalle">Shell · cocktail · counting O(n+k) · radix LSD</text>
+<text x="12" y="615.4" class="detalle">Bucket/Bin sort · mezcla natural/directa · externa</text>
+<text x="12" y="629.6" class="detalle">Comparación: Ω(n log n) peor · radix LSD estable</text>
+<rect x="342.5" y="501.2" width="332.5" height="136.6" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="517.2" class="categoria">3.6–3.8. Estrategias y grafos</text>
+<text x="349.5" y="530.2" class="detalle">Fuerza bruta · divide y vencerás · greedy</text>
+<text x="349.5" y="544.4" class="detalle">Dinámica: top-down (memo.) · bottom-up (tab.)</text>
+<text x="349.5" y="558.6" class="detalle">Backtracking · ramificación y poda · azar</text>
+<text x="349.5" y="572.8" class="detalle">Dijkstra: pesos ≥0 · Bellman-Ford: O(VE)</text>
+<text x="349.5" y="587" class="detalle">Floyd-Warshall: O(V³) · Johnson · A*: g+h</text>
+<text x="349.5" y="601.2" class="detalle">Prim/Kruskal: expansión mínima · Tarjan</text>
+<text x="349.5" y="615.4" class="detalle">Ford-Fulkerson · Viterbi · invariante · pruebas</text>
+<text x="349.5" y="629.6" class="detalle">Monte Carlo · Las Vegas · casos límite</text>
+<rect x="1" y="646.8" width="678" height="302.2" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="661.8" class="grupo">FORMATOS DE INFORMACIÓN Y FICHEROS</text>
+<rect x="5" y="667.8" width="332.5" height="136.6" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="683.8" class="categoria">4.1–4.2. Identificación y datos</text>
+<text x="12" y="696.8" class="detalle">Extensión ≠ firma ≠ MIME · IANA · Apache Tika</text>
+<text x="12" y="711" class="detalle">UTF-8 · LF/CRLF · BOM · serialización</text>
+<text x="12" y="725.2" class="detalle">TXT · CSV/TSV · RFC 4180 · INI/TOML</text>
+<text x="12" y="739.4" class="detalle">JSON: RFC 8259 · JSON Schema</text>
+<text x="12" y="753.6" class="detalle">XML: DTD · XSD · XPath · XSLT · URI</text>
+<text x="12" y="767.8" class="detalle">YAML: mapeo · secuencia · anclas/alias</text>
+<text x="12" y="782" class="detalle">PNG: 89 50 4E 47 0D 0A 1A 0A</text>
+<text x="12" y="796.2" class="detalle">ZIP: 50 4B 03 04 · PDF: %PDF- · GIF87a/89a</text>
+<rect x="342.5" y="667.8" width="332.5" height="136.6" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="683.8" class="categoria">4.3–4.4. Documentos e imagen</text>
+<text x="349.5" y="696.8" class="detalle">PDF/A conserv. · PDF/X impr. · PDF/UA accesib.</text>
+<text x="349.5" y="711" class="detalle">RTF · HTML · Markdown · EPUB · OLE/CFB</text>
+<text x="349.5" y="725.2" class="detalle">ODF: ODT/ODS/ODP · OOXML: DOCX/XLSX/PPTX</text>
+<text x="349.5" y="739.4" class="detalle">DOCM/XLSM/PPTM · XLTX/XLTM · XLSB</text>
+<text x="349.5" y="753.6" class="detalle">Raster: BMP · JPEG · PNG · GIF · TIFF</text>
+<text x="349.5" y="767.8" class="detalle">WebP · AVIF · SVG (XML) · Exif · APNG</text>
+<text x="349.5" y="782" class="detalle">JPEG: DCT · GIF: LZW · 256 colores</text>
+<text x="349.5" y="796.2" class="detalle">DOTX/DOTM · POTX/POTM · OTT/OTS/OTP</text>
+<rect x="5" y="808.4" width="332.5" height="136.6" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="824.4" class="categoria">4.5–4.6. Multimedia y compresión</text>
+<text x="12" y="837.4" class="detalle">Audio: WAV/PCM · MP3 · AAC · FLAC · ALAC</text>
+<text x="12" y="851.6" class="detalle">AC-3 · Ogg/Opus/Vorbis · M4A/M4B · ID3</text>
+<text x="12" y="865.8" class="detalle">Contenedor: MP4 · MKV · AVI · MOV · WebM</text>
+<text x="12" y="880" class="detalle">Códec: AVC/H.264 · HEVC/H.265 · VVC/H.266</text>
+<text x="12" y="894.2" class="detalle">VP8 · VP9 · AV1 · DivX · Xvid</text>
+<text x="12" y="908.4" class="detalle">RLE · Huffman · LZ77/LZ78 · LZW · DEFLATE</text>
+<text x="12" y="922.6" class="detalle">ZIP · TAR · GZIP · 7z · RAR · XZ · LZMA2</text>
+<text x="12" y="936.8" class="detalle">DEFLATE = LZ77 + Huffman · TAR no comprime</text>
+<rect x="342.5" y="808.4" width="332.5" height="136.6" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="824.4" class="categoria">4.7–4.10. Binarios y otros formatos</text>
+<text x="349.5" y="837.4" class="detalle">PE (.exe/.dll) · ELF · Mach-O · JAR · SWF</text>
+<text x="349.5" y="851.6" class="detalle">MSI · PKG/DMG · DEB/RPM · APK/AAB · IPA</text>
+<text x="349.5" y="865.8" class="detalle">SQLite · Parquet · Avro · Protocol Buffers</text>
+<text x="349.5" y="880" class="detalle">VCF · EML · MSG · MBOX · PST/OST · NSF</text>
+<text x="349.5" y="894.2" class="detalle">CER/CRT · P12/PFX · PEM/DER · ASN.1</text>
+<text x="349.5" y="908.4" class="detalle">Shapefile: .shp/.shx/.dbf · KML · KMZ (ZIP)</text>
+<text x="349.5" y="922.6" class="detalle">CRC · hash · firma · Base64 ≠ cifrado</text>
+<text x="349.5" y="936.8" class="detalle">Parquet: columnar · PKCS #12: claves/certificados</text>
+</svg>

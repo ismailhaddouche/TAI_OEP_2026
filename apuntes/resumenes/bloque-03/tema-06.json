@@ -1,0 +1,107 @@
+{
+  "id": "III.6",
+  "title": "Cliente-servidor, servicios web y HTTP",
+  "pages": [
+    {
+      "subtitle": "Arquitectura y semántica HTTP",
+      "cards": [
+        {
+          "title": "Cliente-servidor y capas",
+          "lines": [
+            "Cliente solicita; servidor ofrece recursos o procesos.",
+            "Capa: responsabilidad lógica. Nivel: unidad de despliegue. Tres capas típicas: presentación, negocio y datos.",
+            "Un cliente ligero deja más trabajo al servidor; uno rico asume más lógica local."
+          ]
+        },
+        {
+          "title": "Middleware y distribución",
+          "lines": [
+            "RPC invoca operaciones remotas; mensajería desacopla productores y consumidores.",
+            "Síncrono: se espera la respuesta. Asíncrono: la interacción no exige esperar en ese punto.",
+            "Orquestación: coordinación central. Coreografía: reacción distribuida a eventos."
+          ]
+        },
+        {
+          "title": "SOA, microservicios y resiliencia",
+          "lines": [
+            "SOA organiza capacidades bajo contratos. Microservicios favorecen despliegues independientes por capacidad.",
+            "Gateway: punto de entrada; service mesh: comunicación entre servicios.",
+            "Reintentos limitados, timeout y circuit breaker reducen fallos en cascada."
+          ]
+        },
+        {
+          "title": "Métodos HTTP",
+          "lines": [
+            "GET y HEAD son seguros e idempotentes. PUT y DELETE son idempotentes pero no seguros.",
+            "POST y PATCH no son idempotentes por definición general; el contrato puede ofrecer garantías.",
+            "Idempotencia: mismo efecto pretendido, no necesariamente mismo código ni cuerpo."
+          ]
+        },
+        {
+          "title": "Respuestas",
+          "lines": [
+            "200 éxito; 201 recurso creado; 202 aceptado, aún no completado; 204 sin contenido.",
+            "401 faltan credenciales válidas; 403 acceso denegado; 404 recurso no encontrado.",
+            "409 conflicto; 412 precondición fallida; 415 tipo de contenido no admitido."
+          ]
+        },
+        {
+          "title": "Negociación, caché y concurrencia",
+          "lines": [
+            "Content-Type describe el cuerpo enviado; Accept expresa qué respuesta acepta el cliente.",
+            "ETag valida una representación. If-None-Match puede dar 304 en GET; If-Match usa comparación fuerte y, si falla, normalmente da 412.",
+            "Cache-Control gobierna la caché; Location comunica una URI en contextos como 201 o redirecciones."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "SOAP, REST y otros contratos",
+      "cards": [
+        {
+          "title": "SOAP",
+          "lines": [
+            "Mensaje XML con Envelope, Header opcional y Body obligatorio. Fault describe errores dentro del Body.",
+            "SOAP es protocolo de mensajes; HTTP es un transporte habitual, no su única posibilidad."
+          ]
+        },
+        {
+          "title": "WSDL, UDDI y WS-*",
+          "lines": [
+            "WSDL describe operaciones, mensajes, vinculación y punto de acceso. UDDI es un mecanismo histórico de registro y descubrimiento.",
+            "WS-Security protege mensajes; HTTPS protege el canal. No son equivalentes."
+          ]
+        },
+        {
+          "title": "REST",
+          "lines": [
+            "Estilo arquitectónico: cliente-servidor, sin estado de sesión en el servidor entre peticiones, caché, interfaz uniforme y capas.",
+            "Recurso identificado por URI; se intercambian representaciones. JSON es frecuente, no obligatorio."
+          ]
+        },
+        {
+          "title": "Contratos alternativos",
+          "lines": [
+            "OpenAPI describe APIs HTTP. gRPC ofrece llamadas remotas con contratos que suelen usar Protocol Buffers.",
+            "GraphQL permite pedir campos de un esquema tipado; no convierte la API en REST."
+          ]
+        },
+        {
+          "title": "Conexiones continuas",
+          "lines": [
+            "WebSocket: comunicación bidireccional persistente. SSE: eventos del servidor al navegador.",
+            "Polling: consultas repetidas; long polling: el servidor retrasa la respuesta hasta disponer de datos o agotar el plazo."
+          ]
+        },
+        {
+          "title": "Identidad y operación",
+          "lines": [
+            "TLS protege el canal. OAuth 2.0 delega autorización; OpenID Connect añade identidad.",
+            "JWT firmado protege integridad, no oculta por sí solo sus datos.",
+            "Observabilidad: logs, métricas y trazas; evita registrar credenciales."
+          ]
+        }
+      ]
+    }
+  ]
+}

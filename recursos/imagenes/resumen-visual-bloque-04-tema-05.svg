@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="672" viewBox="0 0 680 672" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Resumen visual del bloque IV, tema 5</title>
+<desc id="descripcion">Seguridad, amenazas, criptografía, CPD, incidentes y control remoto.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#000000;font-size:13.6px}.grupo{font-size:14.5px;font-weight:bold;fill:#C00000}.categoria{font-size:14px;font-weight:bold;fill:#174A9C}.detalle{font-size:12.8px}</style>
+<rect width="680" height="672" fill="#FFFFFF"/>
+<rect x="1" y="4" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="21" class="grupo">SEGURIDAD, AMENAZAS Y VULNERABILIDADES</text>
+<rect x="5" y="28" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="45" class="categoria">1–3. Seguridad y acceso</text>
+<text x="12" y="62" class="detalle">CIA: confidencialidad, integridad, disponibilidad</text>
+<text x="12" y="79" class="detalle">ENS: añade autenticidad y trazabilidad</text>
+<text x="12" y="96" class="detalle">MAGERIT: riesgos · PILAR: herramienta</text>
+<text x="12" y="113" class="detalle">27001: SGSI · 27002: controles</text>
+<text x="12" y="130" class="detalle">MFA: factores distintos · FIDO2: WebAuthn/CTAP</text>
+<rect x="342.5" y="28" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="45" class="categoria">4. Amenazas y vulnerabilidades</text>
+<text x="349.5" y="62" class="detalle">Ransomware: extorsión · APT: campaña dirigida</text>
+<text x="349.5" y="79" class="detalle">CVE: identificador · CWE: debilidad</text>
+<text x="349.5" y="96" class="detalle">CVSS: severidad · EPSS: probabilidad 30 días</text>
+<text x="349.5" y="113" class="detalle">KEV: explotación conocida · NVD: análisis</text>
+<text x="349.5" y="130" class="detalle">MITRE ATT&amp;CK: tácticas y técnicas</text>
+<rect x="1" y="170" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="187" class="grupo">CRIPTOGRAFÍA, PROTOCOLOS Y FIRMA</text>
+<rect x="5" y="194" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="211" class="categoria">5. Criptografía</text>
+<text x="12" y="228" class="detalle">AES: bloque 128 · claves 128/192/256</text>
+<text x="12" y="245" class="detalle">DES: 56 bits · ChaCha20: flujo</text>
+<text x="12" y="262" class="detalle">RSA-OAEP: cifrado · RSA-PSS: firma</text>
+<text x="12" y="279" class="detalle">DH/ECDH: acuerdo · EdDSA/ECDSA: firma</text>
+<text x="12" y="296" class="detalle">Hash: resumen · HMAC: clave compartida</text>
+<rect x="342.5" y="194" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="211" class="categoria">5–7. Protocolos y firma</text>
+<text x="349.5" y="228" class="detalle">FIPS 203: ML-KEM · 204: ML-DSA</text>
+<text x="349.5" y="245" class="detalle">FIPS 205: SLH-DSA · TLS 1.3: RFC 8446</text>
+<text x="349.5" y="262" class="detalle">Firma: privada firma, pública verifica</text>
+<text x="349.5" y="279" class="detalle">CA: emite · RA: verifica · OCSP: estado</text>
+<text x="349.5" y="296" class="detalle">CAdES: CMS · XAdES: XML · PAdES: PDF</text>
+<rect x="1" y="336" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="353" class="grupo">CPD, EFICIENCIA Y GESTIÓN DE INCIDENCIAS</text>
+<rect x="5" y="360" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="377" class="categoria">8. CPD</text>
+<text x="12" y="394" class="detalle">SAI: offline, line-interactive, online</text>
+<text x="12" y="411" class="detalle">N+1: unidad extra · 2N: duplicación</text>
+<text x="12" y="428" class="detalle">Tier III: mantenimiento concurrente</text>
+<text x="12" y="445" class="detalle">Tier IV: tolerancia a fallos</text>
+<text x="12" y="462" class="detalle">CRAC: expansión directa · CRAH: agua fría</text>
+<rect x="342.5" y="360" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="377" class="categoria">8–9. Eficiencia e incidencias</text>
+<text x="349.5" y="394" class="detalle">PUE: energía total / TI · DCiE: 100/PUE</text>
+<text x="349.5" y="411" class="detalle">ITIL: incidencia restaura · problema: causa</text>
+<text x="349.5" y="428" class="detalle">SLA: compromiso · OLA: interno</text>
+<text x="349.5" y="445" class="detalle">SOC: supervisión · CSIRT: respuesta</text>
+<text x="349.5" y="462" class="detalle">SIEM: correlación · SOAR: automatización</text>
+<rect x="1" y="502" width="678" height="160" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="8" y="519" class="grupo">HERRAMIENTAS DE SEGURIDAD Y CONTROL REMOTO</text>
+<rect x="5" y="526" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="12" y="543" class="categoria">9. Soluciones del CCN</text>
+<text x="12" y="560" class="detalle">PILAR: riesgos · CLARA: cumplimiento</text>
+<text x="12" y="577" class="detalle">ADA: malware · CARMEN: APT</text>
+<text x="12" y="594" class="detalle">EMMA: red · LUCÍA: tickets</text>
+<text x="12" y="611" class="detalle">GLORIA: logs · REYES: ciberamenazas</text>
+<text x="12" y="628" class="detalle">CLAUDIA: puesto · microCLAUDIA: vacunación</text>
+<rect x="342.5" y="526" width="332.5" height="130" fill="#FFFFFF" stroke="#000000" stroke-width="0.85"/>
+<text x="349.5" y="543" class="categoria">10. Control remoto y respuesta</text>
+<text x="349.5" y="560" class="detalle">RDP: 3389 · SSH: 22 · VNC: RFB</text>
+<text x="349.5" y="577" class="detalle">WinRM: WS-Management · 5985/5986</text>
+<text x="349.5" y="594" class="detalle">NLA: autentica antes de sesión RDP</text>
+<text x="349.5" y="611" class="detalle">CSF 2.0: Govern, Identify, Protect, Detect,</text>
+<text x="349.5" y="628" class="detalle">Respond, Recover · contención antes de recuperar</text>
+</svg>

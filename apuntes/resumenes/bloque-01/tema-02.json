@@ -1,0 +1,102 @@
+{
+  "id": "I.2",
+  "title": "Cortes, Tribunal Constitucional y Defensor",
+  "pages": [
+    {
+      "subtitle": "Cámaras y procedimientos",
+      "cards": [
+        {
+          "title": "Congreso frente a Senado",
+          "lines": [
+            "Cortes: representan al pueblo, legislan, aprueban presupuestos y controlan al Gobierno.",
+            "Congreso: confianza al Gobierno y convalidación de decretos-leyes.",
+            "Senado: representación territorial."
+          ]
+        },
+        {
+          "title": "Composición y mandato",
+          "lines": [
+            "Congreso: 300–400 según CE; 350 según LOREG. Mandato: cuatro años en ambas Cámaras.",
+            "Senado: 4 por provincia no insular; 3 por Gran Canaria, Mallorca y Tenerife; 1 por cada isla menor del art. 69.3, incluidas Ibiza y Formentera por separado.",
+            "Ceuta y Melilla eligen 2 cada una. Cada comunidad designa 1 y otro por cada millón de habitantes."
+          ]
+        },
+        {
+          "title": "Ley ordinaria",
+          "lines": [
+            "Senado: dos meses desde recepción del texto; 20 días naturales si lo declaran urgente Gobierno o Congreso.",
+            "Veto del Senado: mayoría absoluta. El Congreso lo supera por absoluta o, dos meses después de interpuesto, por simple."
+          ]
+        },
+        {
+          "title": "Ley orgánica y decretos",
+          "lines": [
+            "Ley orgánica: mayoría absoluta del Congreso en votación final del conjunto.",
+            "Decreto-ley: Congreso lo convalida o deroga en 30 días. El decreto legislativo exige delegación."
+          ]
+        },
+        {
+          "title": "Iniciativa y reforma",
+          "lines": [
+            "Iniciativa popular: al menos 500.000 firmas acreditadas y materias excluidas.",
+            "Reforma ordinaria: regla general de 3/5 de cada Cámara; referéndum si lo pide 1/10 de una Cámara en 15 días."
+          ]
+        },
+        {
+          "title": "Reforma agravada",
+          "lines": [
+            "Revisión total o materias protegidas por el art. 168.",
+            "Dos tercios de cada Cámara, disolución, nuevas Cámaras y nueva aprobación por dos tercios; referéndum obligatorio."
+          ]
+        }
+      ]
+    },
+    {
+      "subtitle": "Control constitucional y supervisión",
+      "cards": [
+        {
+          "title": "Tribunal Constitucional",
+          "lines": [
+            "12 miembros nombrados por el Rey: 4 Congreso, 4 Senado, 2 Gobierno y 2 CGPJ.",
+            "Mandato de nueve años; renovación por tercios cada tres. Congreso y Senado proponen por 3/5."
+          ]
+        },
+        {
+          "title": "Recurso o cuestión",
+          "lines": [
+            "Recurso: impugnación directa de norma con rango de ley; tres meses, o nueve en el supuesto del art. 33.2 LOTC.",
+            "Cuestión: la plantea un órgano judicial si la validez de la norma aplicable condiciona el fallo."
+          ]
+        },
+        {
+          "title": "Amparo: tres plazos",
+          "lines": [
+            "Acto parlamentario firme sin fuerza de ley: 3 meses.",
+            "Actuación administrativa: 20 días desde notificación de resolución judicial tras agotar la vía; actuación judicial: 30 días."
+          ]
+        },
+        {
+          "title": "Conflictos y control previo",
+          "lines": [
+            "Los conflictos delimitan competencias o atribuciones; no son recursos de amparo.",
+            "Estatutos: recurso previo en 3 días desde publicación en BOCG del texto aprobado. Tratados: antes del consentimiento estatal."
+          ]
+        },
+        {
+          "title": "Defensor del Pueblo",
+          "lines": [
+            "Alto comisionado de las Cortes, mandato de cinco años; supervisa la Administración.",
+            "Queja: hasta un año desde conocimiento de los hechos. Puede investigar de oficio."
+          ]
+        },
+        {
+          "title": "Efectos de la supervisión",
+          "lines": [
+            "Formula recomendaciones, advertencias o sugerencias; no anula actos administrativos.",
+            "Puede interponer recurso de inconstitucionalidad y de amparo."
+          ]
+        }
+      ]
+    }
+  ]
+}
