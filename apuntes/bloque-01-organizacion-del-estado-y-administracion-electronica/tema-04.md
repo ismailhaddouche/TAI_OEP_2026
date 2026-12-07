@@ -972,10 +972,6 @@ La Agenda sucede a los ocho Objetivos de Desarrollo del Milenio (ODM), cuyo hori
 | 17.14 y 17.17 | Coherencia de políticas y alianzas públicas, público-privadas y con sociedad civil. |
 | 17.18–17.19 | Capacidad estadística, datos fiables y medidas de progreso complementarias al producto interior bruto (PIB). |
 
-## 11. Empleo público, transparencia y Agenda 2030
-
-![Esquema de empleo público, permisos, provisión, disciplina, transparencia y Agenda 2030.](../../recursos/imagenes/resumen-visual-bloque-01-tema-04.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

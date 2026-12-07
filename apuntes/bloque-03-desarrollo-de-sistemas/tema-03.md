@@ -2287,10 +2287,6 @@ Se conserva cualquier empate en la nota máxima. C3 no aparece porque carece de 
 
 El diseño de consultas debe partir de la unidad que representa cada fila del resultado. Una reunión puede multiplicar filas; una agregación puede reducirlas; una función de ventana puede conservarlas. La combinación correcta depende del significado solicitado, no solo de que la instrucción sea sintácticamente válida.
 
-## 13. Consultas, transacciones y automatización en SQL
-
-![Resumen visual del estándar SQL, consultas, reuniones, transacciones, procedimientos y funciones almacenadas, cursores, excepciones, disparadores y eventos.](../../recursos/imagenes/resumen-visual-bloque-03-tema-03.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

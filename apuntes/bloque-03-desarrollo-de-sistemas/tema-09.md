@@ -842,10 +842,6 @@ El workflow ejecuta pruebas Python en push y pull request; requiere los casos de
 
 Release identifica entrega y puede asociar etiquetas, notas y artefactos. CHANGELOG registra cambios; CONTRIBUTING.md documenta contribuciones y CODEOWNERS responsables de rutas y revisión. Revisar dependencias, proteger secretos y aplicar permisos mínimos. Heroku, Google App Engine y AWS Elastic Beanstalk son plataformas de despliegue; OpenShift se basa en Kubernetes. No equivalen a forjas.
 
-## 8. Desarrollo, pruebas y control de versiones
-
-![Resumen visual de repositorios, documentación, metodologías, integración continua, pruebas, Git y colaboración.](../../recursos/imagenes/resumen-visual-bloque-03-tema-09.svg)
-
 ## Fuentes normativas y oficiales
 
 - [NIST SP 500-235 — Pruebas estructurales y complejidad ciclomática](https://doi.org/10.6028/NIST.SP.500-235).

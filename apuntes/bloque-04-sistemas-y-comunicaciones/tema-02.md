@@ -464,10 +464,6 @@ El connection broker selecciona y asigna escritorios o sesiones; el gateway faci
 
 Ventajas: gestión centralizada, aprovisionamiento y acceso multidispositivo. Limitaciones: dependencia de red, latencia, recursos centrales y licencias.
 
-## 8. Protección de datos y virtualización
-
-![Resumen visual de administración de bases de datos, almacenamiento, backup y virtualización.](../../recursos/imagenes/resumen-visual-bloque-04-tema-02.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

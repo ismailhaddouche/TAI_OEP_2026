@@ -655,10 +655,6 @@ Ejemplo: ventas trimestrales de 12, 18, 15 y 25 unidades. Roll-up: total anual d
 
 MDX (Multidimensional Expressions): consultas a modelos multidimensionales. DAX: expresiones y consultas analíticas, especialmente modelos tabulares de Analysis Services y Power BI. SQL: consultas relacionales. OLTP y OLAP son cargas complementarias, no categorías excluyentes de SGBD.
 
-## 12. Aprendizaje, uso responsable y análisis de datos
-
-![Mosaico de fundamentos de inteligencia artificial, aprendizaje automático, redes neuronales, IA generativa, agentes, riesgos, inteligencia de negocio, Big Data, OLTP y OLAP.](../../recursos/imagenes/resumen-visual-bloque-02-tema-06.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

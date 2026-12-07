@@ -2850,10 +2850,6 @@ La clasificación de las vistas se recoge en 5.2. Su consistencia se comprueba r
 
 Las vistas pueden omitir detalles diferentes, pero no contradecirse sobre una misma regla. El diagrama de secuencia de calificación y el de actividad de matriculación representan casos de uso distintos.
 
-## 11. Objetos, relaciones UML y patrones de diseño
-
-![Resumen visual de programación orientada a objetos, SOLID, GRASP, lenguaje UML, relaciones, diagramas y patrones de diseño.](../../recursos/imagenes/resumen-visual-bloque-03-tema-04.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

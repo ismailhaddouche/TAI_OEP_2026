@@ -666,10 +666,6 @@ Las pruebas incluyen casos negativos de autorización y se realizan con alcance 
 
 La accesibilidad facilita el acceso legítimo y la adopción de controles sin suprimir la seguridad.
 
-## 7. Accesibilidad y seguridad en aplicaciones y puestos de usuario
-
-![Resumen visual de accesibilidad universal, legislación, WCAG, usabilidad, seguridad del puesto y desarrollo seguro.](../../recursos/imagenes/resumen-visual-bloque-03-tema-08.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

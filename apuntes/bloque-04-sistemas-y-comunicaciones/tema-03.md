@@ -588,10 +588,6 @@ OpenShift: plataforma basada en Kubernetes. Cloud Foundry y Heroku: plataformas 
 
 Región: ámbito geográfico; zona de disponibilidad: separación de fallos según proveedor. FinOps: gestión económica y técnica del consumo. Considerar dependencia de proveedor, portabilidad, residencia de datos y ENS. La redundancia no sustituye backup.
 
-## 7. Correo, contenedores y servicios en la nube
-
-![Resumen visual de correo electrónico, contenedores, Kubernetes, microservicios y cloud computing.](../../recursos/imagenes/resumen-visual-bloque-04-tema-03.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

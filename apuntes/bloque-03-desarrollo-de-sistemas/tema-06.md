@@ -909,10 +909,6 @@ Un proxy directo representa a los clientes ante los servidores; un proxy inverso
 
 La latencia mide el tiempo de respuesta y el throughput (rendimiento o tasa de procesamiento) mide la cantidad de trabajo por unidad de tiempo. El percentil 95 (p95) de latencia indica un valor que aproximadamente el 95 % de las observaciones no supera. Si p95 es 200 ms, cerca del 95 % de las solicitudes tarda como máximo 200 ms.
 
-## 12. Distribución de funciones y servicios web
-
-![Resumen visual de arquitecturas cliente/servidor, middleware, SOA, HTTP, SOAP, WSDL, REST, otros servicios y seguridad.](../../recursos/imagenes/resumen-visual-bloque-03-tema-06.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

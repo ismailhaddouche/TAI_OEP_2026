@@ -2199,10 +2199,6 @@ MDM (Mobile Device Management): dispositivos/políticas; MAM (Mobile Application
 
 La administración debe distinguir datos personales y corporativos y respetar los controles aplicables. Microsoft Intune y Samsung Knox son ejemplos de plataformas o familias de soluciones de gestión móvil. Symbian, BlackBerry OS, Windows Phone y Firefox OS son referencias históricas; Sailfish OS, KaiOS y otros sistemas responden a mercados y generaciones diferentes.
 
-## 8. Recursos y funciones del sistema operativo
-
-![Mosaico de fundamentos de sistemas operativos, procesos, planificación, memoria, sistemas de archivos, Windows, Unix/Linux y dispositivos móviles.](../../recursos/imagenes/resumen-visual-bloque-02-tema-04.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

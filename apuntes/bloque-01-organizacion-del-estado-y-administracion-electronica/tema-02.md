@@ -564,10 +564,6 @@ El Defensor puede formular advertencias, recomendaciones, recordatorios de deber
 
 **Presentar una queja no suspende los plazos de los recursos administrativos o judiciales.** La actividad del Defensor continúa sin Cortes reunidas, disueltas o con mandato expirado, en relación con las Diputaciones Permanentes. La declaración de los estados de excepción o sitio tampoco interrumpe su actividad ni el acceso de la ciudadanía a la institución, sin perjuicio del art. 55 CE (11 LODP).
 
-## 7. Cortes Generales y órganos de garantía
-
-![Resumen visual de Cortes Generales, Congreso, Senado, procedimientos legislativos, Tribunal Constitucional y Defensor del Pueblo.](../../recursos/imagenes/resumen-visual-bloque-01-tema-02.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

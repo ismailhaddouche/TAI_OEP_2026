@@ -537,10 +537,6 @@ Copia de seguridad: versión independiente recuperable. Instantánea: estado en 
 
 RPO (Recovery Point Objective): pérdida máxima admisible de datos expresada en tiempo. RTO (Recovery Time Objective): tiempo objetivo de recuperación.
 
-## 7. Administración, mantenimiento y recuperación del sistema
-
-![Resumen visual de administración, actualización y reparación de Windows, Linux, iOS y Android.](../../recursos/imagenes/resumen-visual-bloque-04-tema-01.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

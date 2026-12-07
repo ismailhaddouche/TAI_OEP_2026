@@ -525,10 +525,6 @@ La Decisión (UE) 2022/2481 establece el programa estratégico de la Década Dig
 
 Los Estados miembros elaboran hojas de ruta nacionales y la Comisión Europea realiza seguimiento mediante indicadores y el informe sobre el estado de la Década Digital. El programa incluye cooperación para proyectos multinacionales. La Carta de Derechos Digitales española de 2021 constituye un instrumento de orientación, no una ley autónoma creadora de nuevos derechos fundamentales.
 
-## 9. Identidad, firma y sociedad de la información
-
-![Esquema de servicios digitales, identidad, firma, certificados, DNI y Agenda Digital.](../../recursos/imagenes/resumen-visual-bloque-01-tema-06.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

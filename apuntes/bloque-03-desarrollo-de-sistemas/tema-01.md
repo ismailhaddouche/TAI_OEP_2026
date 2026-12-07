@@ -2567,10 +2567,6 @@ Por ejemplo, si se exigiera que cada curso tuviera al menos un alumno matriculad
 
 Las pruebas del diseño físico incluyen consultas representativas, casos de ausencia de datos, duplicados, borrados de registros referenciados, valores límite, cambios de datos y análisis de rendimiento. El diseño se refina si las pruebas muestran restricciones ausentes o estructuras de acceso inadecuadas, manteniendo las reglas de negocio.
 
-## 9. Del modelo conceptual al diseño físico
-
-![Resumen visual del modelado conceptual, modelo lógico relacional, transformación de relaciones, álgebra y cálculo relacional, dependencias funcionales, normalización y diseño físico.](../../recursos/imagenes/resumen-visual-bloque-03-tema-01.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

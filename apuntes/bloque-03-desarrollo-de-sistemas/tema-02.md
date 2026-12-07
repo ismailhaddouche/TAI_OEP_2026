@@ -2386,10 +2386,6 @@ La evaluación del coste del programa utiliza los criterios del apartado 1.5. El
 
 Análisis de valores límite: probar los extremos del intervalo válido y valores inmediatamente interiores y exteriores cuando existan. Un analizador sintáctico comprueba la gramática; los errores lógicos producen resultados incorrectos pese a una ejecución normal.
 
-## 11. Datos y estructuras de control de un programa
-
-![Resumen visual de lenguajes de programación, representación de datos, operadores, estructuras de control, procedimientos, funciones, recursividad, vectores, registros y algoritmos.](../../recursos/imagenes/resumen-visual-bloque-03-tema-02.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

@@ -1365,10 +1365,6 @@ CMOS (Complementary Metal-Oxide-Semiconductor): tecnología de circuitos de bajo
 
 Secure Boot: autoriza código de arranque; arranque medido: registra mediciones, habitualmente en TPM.
 
-## 10. Información, arquitectura y componentes del ordenador
-
-![Resumen visual jerarquizado del tema: fundamentos de informática, representación, comunicación, sistemas de información, arquitectura, memoria, buses, componentes físicos y arranque.](../../recursos/imagenes/resumen-visual-bloque-02-tema-01.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

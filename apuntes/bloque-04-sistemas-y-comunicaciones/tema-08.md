@@ -639,10 +639,6 @@ No exponer contraseñas en comandos, registros o repositorios. Almacenes de conf
 | 502 / 504 | Comunicación del intermediario con el servidor ascendente. |
 | Respuesta antigua | Caché, frescura y validadores. |
 
-## 9. Servicios de Internet, HTTP y TLS
-
-![Resumen visual de Internet, HTTP, TLS, HTTPS y administración web.](../../recursos/imagenes/resumen-visual-bloque-04-tema-08.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

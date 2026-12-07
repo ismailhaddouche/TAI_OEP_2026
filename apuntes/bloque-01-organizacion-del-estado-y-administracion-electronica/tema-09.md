@@ -488,10 +488,6 @@ La reutilización de aplicaciones públicas no es lo mismo que la reutilización
 | RCP (Registro Central de Personal) | Inscripción y anotación de actos relativos a la vida administrativa del personal. |
 | TRAMA | Gestión de presencia, permisos e incidencias horarias. |
 
-## 10. Acceso electrónico y servicios comunes
-
-![Esquema de sedes y acceso, identidad y firma, registros, intercambio de datos y notificaciones.](../../recursos/imagenes/resumen-visual-bloque-01-tema-09.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

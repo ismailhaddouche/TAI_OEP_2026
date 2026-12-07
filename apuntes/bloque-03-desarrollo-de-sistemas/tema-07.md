@@ -1382,10 +1382,6 @@ Web Push, APNs y FCM entregan notificaciones sujetas a permisos y restricciones;
 
 Responsive adapta diseño, entrada, orientación y densidad. Progressive enhancement ofrece funcionalidad básica y añade capacidades; graceful degradation conserva un funcionamiento aceptable si fallan. Es preferible detectar características a inferirlas solo por agente de usuario. Imágenes adaptables, carga diferida, compresión y reducción de recursos bloqueantes mejoran rendimiento.
 
-## 12. Marcado, presentación y lógica de las aplicaciones web
-
-![Resumen visual de HTML, CSS, XML, DTD, XSD, XPath, XSLT, JavaScript, PHP y aplicaciones multiplataforma.](../../recursos/imagenes/resumen-visual-bloque-03-tema-07.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

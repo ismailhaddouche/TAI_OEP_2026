@@ -511,10 +511,6 @@ LPWAN: largo alcance y bajo consumo, baja capacidad. Satélite: LEO (baja), MEO 
 | Movilidad de área extensa | Redes celulares. |
 | Cobertura remota sin infraestructura terrestre | Satélite, según servicio. |
 
-## 8. Señales, medios y redes de comunicaciones
-
-![Resumen visual de comunicaciones, medios, conmutación y redes móviles e inalámbricas.](../../recursos/imagenes/resumen-visual-bloque-04-tema-06.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

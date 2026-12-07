@@ -1440,10 +1440,6 @@ Calidad y bitrate adaptables a la red. Búfer de jitter: compensa variaciones de
 
 Configuración: cámara, micrófono, altavoces, permisos, actualizaciones y conectividad. Seguridad: autenticación, acceso a reuniones, enlaces, cifrado en tránsito y permisos de grabación/pantalla. Cifrado extremo a extremo ≠ cliente-servidor; mezcla/grabación según arquitectura.
 
-## 10. Función y conexión de los periféricos
-
-![Mosaico de conceptos clave de periféricos, conectividad, administración, impresión, almacenamiento, RAID, visualización, digitalización y videoconferencia.](../../recursos/imagenes/resumen-visual-bloque-02-tema-02.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

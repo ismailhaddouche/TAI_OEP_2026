@@ -533,10 +533,6 @@ DHCPv4: UDP 67 servidor/68 cliente; asignación manual, automática permanente o
 | `Get-NetAdapterStatistics` | Estadísticas de adaptadores. |
 | `Get-NetIPConfiguration` | Configuración IP. |
 
-## 11. Transmisión, conmutación y segmentación de la LAN
-
-![Resumen visual de topologías, Ethernet, acceso al medio, VLAN, STP y WLAN.](../../recursos/imagenes/resumen-visual-bloque-04-tema-10.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

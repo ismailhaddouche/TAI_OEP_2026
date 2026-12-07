@@ -679,10 +679,6 @@ Soporte remoto: autorización, identidad individual, mínimo privilegio, cifrado
 
 La prueba TCP no comprueba autenticación.
 
-## 11. Controles de seguridad y respuesta a incidentes
-
-![Resumen visual de seguridad, amenazas, criptografía, firma digital, CPD e incidencias.](../../recursos/imagenes/resumen-visual-bloque-04-tema-05.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

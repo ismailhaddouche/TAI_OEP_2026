@@ -653,10 +653,6 @@ Mantenimiento: capacidad, firmware, copias de configuración, restauración, red
 
 Incidencias: síntomas, alcance, evidencias, causa y resolución.
 
-## 8. Servicios, monitorización y diagnóstico de la LAN
-
-![Resumen visual de administración de redes locales, usuarios, dispositivos y monitorización.](../../recursos/imagenes/resumen-visual-bloque-04-tema-04.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

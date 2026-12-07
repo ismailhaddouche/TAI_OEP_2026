@@ -660,10 +660,6 @@ RTP: multimedia con secuencia y marcas temporales, sin garantía de entrega. RTC
 
 `ss -tan`: TCP, todos los estados, sin resolución de nombres ni servicios. Una conexión TCP correcta no garantiza TLS ni aplicación. Wireshark: filtros `arp`, `icmpv6`, `tcp.flags.syn == 1` y `dns` (capturas autorizadas).
 
-## 10. Capas y protocolos de red
-
-![Resumen visual de modelos OSI y TCP/IP, direccionamiento, encaminamiento y protocolos de transporte y aplicación.](../../recursos/imagenes/resumen-visual-bloque-04-tema-07.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

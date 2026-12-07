@@ -409,10 +409,6 @@ La acumulación de los cargos de tutor y regente solo se permite en el padre, la
 | **5. Nombramiento** | Obtenida la confianza, el Rey nombra al presidente del Gobierno, con refrendo del presidente del Congreso. | **99.3 y 64.1** |
 | **6. Investidura fallida** | Pueden formularse nuevas propuestas. Si transcurren **dos meses desde la primera votación de investidura** sin que ningún candidato obtenga la confianza, el Rey disuelve ambas Cámaras y convoca elecciones, con refrendo del presidente del Congreso. | **99.4–5** |
 
-## 6. Derechos, garantías y Corona
-
-![Resumen visual de la Constitución, derechos, garantías, suspensión y Corona.](../../recursos/imagenes/resumen-visual-bloque-01-tema-01.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

@@ -838,10 +838,6 @@ El art. 4 bis RIA permite excepcionalmente a los proveedores de sistemas de alto
 
 El art. 41 de la Ley 40/2015 regula la actuación administrativa automatizada. Deben determinarse los órganos competentes para especificación, programación, mantenimiento, supervisión, control y, en su caso, auditoría del sistema, y el órgano responsable a efectos de impugnación. No toda utilización de IA es una actuación administrativa automatizada ni toda automatización utiliza IA. En el uso de IA con datos personales deben respetarse las garantías del RGPD y del RIA.
 
-## 14. Protección de datos, derechos digitales e inteligencia artificial
-
-![Esquema de principios, derechos, brechas de seguridad y aplicación del Reglamento de IA.](../../recursos/imagenes/resumen-visual-bloque-01-tema-07.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

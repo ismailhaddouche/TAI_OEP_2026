@@ -952,10 +952,6 @@ Las características concretas, licencias, límites, capacidades y extensiones d
 
 Otros gestores: CouchDB y RavenDB (documentales), Bigtable (columnas anchas), DynamoDB (clave-valor y documental), Riak KV (clave-valor), OrientDB y ArangoDB (multimodelo documental y grafos). XML nativo: eXist-db. Los modelos XML y de objetos son enfoques especializados.
 
-## 10. Modelos, almacenamiento y transacciones en los SGBD
-
-![Mosaico de fundamentos, gestores, transacciones, índices, objetos, NoSQL, administración y bases de datos distribuidas.](../../recursos/imagenes/resumen-visual-bloque-02-tema-05.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).

@@ -525,10 +525,6 @@ Respuesta: detección/análisis → contención → erradicación → recuperaci
 
 AGE: ENS (Real Decreto 311/2022) y procedimientos CCN-CERT según régimen aplicable.
 
-## 9. Protección perimetral y acceso remoto
-
-![Resumen visual de seguridad perimetral, acceso seguro, VPN, IPsec y protección del puesto.](../../recursos/imagenes/resumen-visual-bloque-04-tema-09.svg)
-
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).
