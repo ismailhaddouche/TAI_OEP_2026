@@ -101,7 +101,7 @@ La Constitución ha sido reformada cuatro veces, todas por el procedimiento ordi
 
 | Procedimiento de reforma | Art. 167: ordinario | Art. 168: agravado |
 | --- | --- | --- |
-| Ámbito | Reforma no incluida en el 168. | Revisión total o parcial del título preliminar, sección 1.ª del capítulo II del título I o título II. |
+| Ámbito | Reformas no comprendidas en el artículo 168. | **Revisión total de la Constitución** o **reforma parcial** que afecte al título preliminar (1–9), a la sección 1.ª del capítulo II del título I (15–29) o al título II (56–65). |
 | Aprobación | Tres quintos de cada Cámara. | Dos tercios de cada Cámara y disolución inmediata de las Cortes. |
 | Desacuerdo | Comisión paritaria; si fracasa y el Senado aprueba por mayoría absoluta, Congreso por dos tercios. | Nuevas Cámaras ratifican la decisión (Congreso: mayoría simple; Senado: mayoría absoluta). Después, aprobación del nuevo texto por dos tercios de cada Cámara. |
 | Referéndum | Si lo solicita una décima parte de los miembros de cualquiera de las Cámaras dentro de los 15 días siguientes a la aprobación. | Obligatorio. |
