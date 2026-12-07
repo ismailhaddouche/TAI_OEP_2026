@@ -2,7 +2,7 @@
 
 Material independiente para preparar el ingreso libre en el Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado. No es material oficial. Los supuestos están orientados a la opción de Desarrollo.
 
-## Autoría y notas del autor
+## Autoría
 
 **Ismail Haddouche Rhali · @PERDIDO**
 
@@ -13,18 +13,6 @@ Material independiente para preparar el ingreso libre en el Cuerpo de Técnicos 
 El material de estudio original (Apuntes, Test, Supuestos prácticos y Resúmenes) se ofrece bajo [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). Puedes compartirlo y adaptarlo para fines no comerciales con atribución. Si compartes una adaptación, indica los cambios y distribúyela bajo la misma licencia o una compatible.
 
 La [licencia MIT](LICENSE) se aplica al código de los generadores, no al material de estudio. Los elementos de terceros siguen sujetos a las condiciones de sus titulares.
-
-**Recomendación del autor**
-
-> Si puedes permitírtelo, los apuntes de Carlos Velilla son mucho mejores que estos. Yo estudio con ellos porque están más condensados, son más precisos y van más al grano. Los apuntes de Carlos son los únicos apuntes actualizados hechos sin IA y con mucho cariño. Si no, aquí tienes este recurso libre y gratuito, que espero que te sirva de ayuda.
-
-**Nota del autor**
-
-> Estos materiales han sido realizados por un español de origen marroquí y de familia musulmana. Es muy probable que recientemente hayas votado en contra de muchos de sus derechos.
->
-> A pesar de ello, quiere compartirlos con todos sus compatriotas. Aunque tú lo consideres un delincuente invasor, él se considera un español orgulloso de serlo y se siente igual de orgulloso de sus compatriotas españoles, sea cual sea su sexo, origen o confesión.
->
-> Por favor, seas más liberal o más conservador en tus valores, di no al racismo y a la xenofobia.
 
 ## Material
 
