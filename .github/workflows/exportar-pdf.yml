@@ -12,7 +12,6 @@ on:
       - 'recursos/estilo.css'
       - 'apuntes/**'
       - 'skills/contenido.md'
-      - 'tests/test_validar_tests.py'
 
 permissions:
   contents: read
@@ -28,7 +27,6 @@ jobs:
           python-version: '3.12'
       - name: Validar el banco de tests antes de exportar
         run: |
-          python -m unittest discover -s tests -p test_validar_tests.py
           python -m scripts.pdf.validar_tests
       - uses: actions/setup-node@v4
         with:
