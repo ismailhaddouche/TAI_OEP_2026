@@ -34,7 +34,7 @@ El lanzador `scripts/pdf/todos.py` llama a los cuatro generadores independientes
 | Test | `python -m scripts.pdf.tests` |
 
 Para generar solo Resúmenes, instala las dependencias de Python de `requirements.txt` y las fuentes. No necesitas instalar Pandoc, Node.js ni el navegador Chromium.
-- `python -m scripts.pdf --help`: opciones para cambiar la carpeta de salida, omitir las notas de portada o indicar un navegador o directorio de fuentes.
+- `python -m scripts.pdf --help` muestra las opciones para cambiar la carpeta de salida, omitir el subtítulo de la portada o indicar un navegador o directorio de fuentes.
 - La entrada `python scripts/exportar_pdf.py` sigue generando los tres volúmenes de Markdown.
 
 ## Validar los tests sin generar un PDF
@@ -50,7 +50,7 @@ Desde la raíz, ejecuta `python -m scripts.pdf.validar_tests`. Solo requiere Pyt
 | Enunciados, diagramas y claves de los supuestos | `apuntes/practico/` |
 | Fichas visuales | `apuntes/resumenes/bloque-*/tema-*.json` |
 | Estilo general | `recursos/estilo.css` |
-| Texto y recuadros de portada, firma, ribetes y cuadrícula | `scripts/pdf/estilo/` |
+| Texto y enlaces de portada, firma, ribetes y cuadrícula | `scripts/pdf/estilo/` |
 | Motor común de Markdown, Mermaid e índices | `scripts/pdf/motor_markdown.py` |
 | Diseño y comprobaciones de las fichas | `scripts/pdf/resumenes.py` |
 

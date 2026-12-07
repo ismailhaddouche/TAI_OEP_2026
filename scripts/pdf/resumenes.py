@@ -16,6 +16,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.platypus import Paragraph
 
+from .estilo import AUTOR
 from .estilo.cuadricula import Cuadricula, comprobar_cuadricula
 from .estilo.pies import comprobar_firma, escribir_firma
 from .estilo.portadas import comprobar_portada, decorar_portada
@@ -229,15 +230,17 @@ def verify(path, topics, destinations, nota_portada):
         expected = 1 + 2 * len(topics)
         if len(doc) != expected or any(abs(p.rect.width - W) > .1 or abs(p.rect.height - H) > .1 for p in doc):
             raise ValueError("La paginación o el formato A4 no coincide con lo esperado.")
+        if doc.metadata["author"] != AUTOR:
+            raise ValueError("Autor incorrecto en los metadatos de Resúmenes.")
         for pagina in doc:
             comprobar_firma(pagina)
         for i in (0, 1, len(doc) - 1):
             comprobar_cuadricula(doc[i])
         comprobar_ribete(doc[0], None)
         comprobar_portada(doc[0], "Resúmenes", nota_portada)
-        # La portada tiene solo el enlace externo de la licencia, validado arriba.
-        if doc.get_toc() or len(doc[0].get_links()) != 1 or any(p.get_links() for p in doc.pages(1)):
-            raise ValueError("Resúmenes solo admite el enlace de licencia en la portada, sin índice.")
+        # La portada incluye tres enlaces adicionales al del pie.
+        if doc.get_toc() or len(doc[0].get_links()) != 4 or any(len(p.get_links()) != 1 for p in doc.pages(1)):
+            raise ValueError("Resúmenes contiene un índice o enlaces ajenos a la portada y el pie.")
         for t in topics:
             for i in range(2):
                 num = destinations[t["id"]] + i
@@ -257,7 +260,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--directorio-salida", "--salida", type=Path, default=ROOT / "dist")
     parser.add_argument("--directorio-fuentes", type=Path)
-    parser.add_argument("--sin-nota-portada", action="store_true", help="Omitir los textos personales y el subtítulo, conservando la licencia.")
+    parser.add_argument("--sin-nota-portada", action="store_true", help="Omitir el subtítulo de la portada.")
     args = parser.parse_args()
     topics = read_topics(setup_fonts(args.directorio_fuentes))
     args.directorio_salida.mkdir(parents=True, exist_ok=True)
@@ -271,7 +274,7 @@ def main():
     try:
         c = Canvas(str(pending), pagesize=A4, pageCompression=True, invariant=True)
         c.setTitle("Resúmenes")
-        c.setAuthor("Ismail Haddouche Rhali")
+        c.setAuthor(AUTOR)
         c.setSubject("Resumen por temas para Técnicos Auxiliares de Informática de la AGE")
         cover(c)
         for topic in topics:

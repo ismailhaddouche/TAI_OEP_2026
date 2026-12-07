@@ -1,105 +1,73 @@
 """Texto común y verificación de las portadas de TAI."""
+from collections import Counter
+
 import fitz
 
+from . import AUTOR, TELEGRAM_GRUPO, WEB_GRUPO
+
 _MM = 72 / 25.4
-TIPOS = {
-    "Apuntes": "apuntes",
-    "Resúmenes": "esquemas",
-    "Test": "tests",
-    "Supuestos prácticos": "supuestos prácticos",
-}
+AZUL = (23 / 255, 74 / 255, 156 / 255)
 SUBTITULO = "Diseñado para el supuesto de Desarrollo"
-RECOMENDACION = (
-    "Si puedes permitírtelo, los apuntes de Carlos Velilla son mucho mejores que estos. "
-    "Yo estudio con ellos porque están más condensados, son más precisos y van más al grano. "
-    "Los apuntes de Carlos son los únicos apuntes actualizados hechos sin IA y con mucho cariño. "
-    "Si no, aquí tienes este recurso libre y gratuito, que espero que te sirva de ayuda."
-)
-NOTA = (
-    "Estos {tipo} han sido realizados por un español de origen marroquí y de familia musulmana. "
-    "Es muy probable que recientemente hayas votado en contra de muchos de sus derechos.\n\n"
-    "A pesar de ello, quiere compartirlos con todos sus compatriotas. Aunque tú lo consideres "
-    "un delincuente invasor, él se considera un español orgulloso de serlo y se siente igual de "
-    "orgulloso de sus compatriotas españoles, sea cual sea su sexo, origen o confesión.\n\n"
-    "Por favor, seas más liberal o más conservador en tus valores, di no al racismo y a la xenofobia."
-)
-
-
-LICENCIA_TITULO = "Licencia del material: CC BY-NC-SA 4.0"
+CREDITO = "Producto colaborativo del grupo TAI AGE"
+ENLACES_GRUPO = (("Web del grupo TAI AGE", WEB_GRUPO), ("TAI AGE TELEGRAM", TELEGRAM_GRUPO))
+LICENCIA_TITULO = "Licencia del material · CC BY-NC-SA 4.0"
 LICENCIA_URL = "https://creativecommons.org/licenses/by-nc-sa/4.0/"
 LICENCIA_TEXTO = (
-    "© 2026 Ismail Haddouche Rhali (@PERDIDO). El material original de este volumen "
-    "se ofrece bajo esta licencia. Se permite compartir y adaptar para fines no "
-    "comerciales, con atribución. Al compartir una adaptación, indica los cambios y "
-    "usa la misma licencia o una compatible."
+    f"© 2026 {AUTOR}. Se permite compartir, redistribuir y adaptar el material con "
+    f"atribución al {AUTOR} y para fines no comerciales. Se prohíbe su comercialización. Al compartir una "
+    "adaptación, indica los cambios y usa la misma licencia o una compatible."
 )
 
 
-def texto_portada(titulo):
-    return NOTA.format(tipo=TIPOS[titulo])
+def _escribir(pagina, caja, texto, tamano, *, fuente="helv", color=(0, 0, 0), alineacion=0):
+    if pagina.insert_textbox(caja, texto, fontname=fuente, fontsize=tamano,
+                            lineheight=1.35, color=color, align=alineacion) < 0:
+        raise ValueError(f"No cabe el texto en la portada: {texto}")
 
 
-def _escribir(pagina, titulo, texto, superior, inferior, fondo, borde):
-    # Centro de la caja común: márgenes de 25 mm a la izquierda y 15 mm a la derecha.
-    centro = (pagina.rect.width + 10 * _MM) / 2
-    ancho = 150 * _MM
-    caja = fitz.Rect(centro - ancho / 2, superior * _MM, centro + ancho / 2, inferior * _MM)
-    forma = pagina.new_shape()
-    resto = forma.insert_textbox(caja, texto, fontname="helv",
-                                fontsize=11, lineheight=1.5, color=(0, 0, 0))
-    if resto < 0:
-        raise ValueError(f"{titulo}: la nota no cabe en la portada.")
-    margen = 5 * _MM
-    recuadro = fitz.Rect(caja.x0 - margen, caja.y0 - margen,
-                         caja.x1 + margen, caja.y1 - resto + margen)
-    pagina.draw_rect(recuadro, color=borde, fill=fondo, width=0.8, fill_opacity=0.78)
-    forma.commit()
+def _enlazar(pagina, caja, texto, url, *, alineacion=0):
+    _escribir(pagina, caja, texto, 10, color=AZUL, alineacion=alineacion)
+    pagina.insert_link({"kind": fitz.LINK_URI, "from": caja, "uri": url})
 
 
-def _anadir_nota(pagina, titulo):
+def _anadir_subtitulo(pagina, titulo, centro):
     titulos = pagina.search_for(titulo)
     if len(titulos) != 1:
         raise ValueError(f"{titulo}: no se encontró un título único en la portada.")
     fuente = fitz.Font("helv")
     tamano = 12
-    centro = (pagina.rect.width + 10 * _MM) / 2
     ancho = fuente.text_length(SUBTITULO, fontsize=tamano)
     base = titulos[0].y1 + 4 + fuente.ascender * tamano
-    if base - fuente.descender * tamano >= 107 * _MM:
-        raise ValueError(f"{titulo}: no hay espacio para el subtítulo antes del recuadro.")
-    pagina.insert_text((centro - ancho / 2, base), SUBTITULO, fontname="helv",
-                       fontsize=tamano, color=(0.13, 0.26, 0.40))
-    _escribir(pagina, titulo, RECOMENDACION, 36, 73,
-              fondo=(0.89, 0.94, 0.98), borde=(0.60, 0.72, 0.82))
-    _escribir(pagina, titulo, texto_portada(titulo), 112, 210,
-              fondo=(0.99, 0.95, 0.87), borde=(0.81, 0.72, 0.55))
+    if base - fuente.descender * tamano >= 112 * _MM:
+        raise ValueError(f"{titulo}: no hay espacio para el subtítulo antes de la atribución.")
+    pagina.insert_text((centro - ancho / 2, base), SUBTITULO,
+                       fontname="helv", fontsize=tamano, color=AZUL)
 
 
-def decorar_portada(pagina, titulo, con_nota):
-    if con_nota:
-        _anadir_nota(pagina, titulo)
+def decorar_portada(pagina, titulo, con_subtitulo):
+    # Centro del área útil, con márgenes izquierdo y derecho de 25 y 15 mm.
     centro = (pagina.rect.width + 10 * _MM) / 2
-    lado = 75 * _MM
-    encabezado = fitz.Rect(centro - lado, 220 * _MM, centro + lado, 228 * _MM)
-    if pagina.insert_textbox(encabezado, LICENCIA_TITULO, fontname="hebo",
-                            fontsize=11, color=(0.13, 0.26, 0.40)) < 0:
-        raise ValueError(f"{titulo}: no cabe el encabezado de la licencia.")
-    caja = fitz.Rect(centro - lado, 228 * _MM, centro + lado, 252 * _MM)
-    if pagina.insert_textbox(caja, LICENCIA_TEXTO, fontname="helv",
-                            fontsize=10.5, lineheight=1.35) < 0:
-        raise ValueError(f"{titulo}: la licencia no cabe en la portada.")
-    enlace = fitz.Rect(centro - lado, 254 * _MM, centro + lado, 264 * _MM)
-    if pagina.insert_textbox(enlace, LICENCIA_URL, fontname="helv",
-                            fontsize=10, color=(0.13, 0.26, 0.40)) < 0:
-        raise ValueError(f"{titulo}: no cabe el enlace de la licencia.")
-    pagina.insert_link({"kind": fitz.LINK_URI, "from": enlace, "uri": LICENCIA_URL})
+    izquierda, derecha = centro - 75 * _MM, centro + 75 * _MM
+    if con_subtitulo:
+        _anadir_subtitulo(pagina, titulo, centro)
+    _escribir(pagina, fitz.Rect(izquierda, 112 * _MM, derecha, 122 * _MM),
+              CREDITO, 13, fuente="hebo", color=AZUL, alineacion=1)
+    for (texto, url), (x0, x1) in zip(ENLACES_GRUPO, ((izquierda, centro), (centro, derecha))):
+        _enlazar(pagina, fitz.Rect(x0, 124 * _MM, x1, 132 * _MM), texto, url, alineacion=1)
+
+    _escribir(pagina, fitz.Rect(izquierda, 148 * _MM, derecha, 156 * _MM),
+              LICENCIA_TITULO, 11, fuente="hebo", color=AZUL)
+    _escribir(pagina, fitz.Rect(izquierda, 156 * _MM, derecha, 180 * _MM), LICENCIA_TEXTO, 10.5)
+    _enlazar(pagina, fitz.Rect(izquierda, 181 * _MM, derecha, 190 * _MM), LICENCIA_URL, LICENCIA_URL)
 
 
-def comprobar_portada(pagina, titulo, con_nota):
-    principal = (RECOMENDACION, titulo, SUBTITULO, texto_portada(titulo)) if con_nota else (titulo,)
-    esperado = "\n".join((*principal, LICENCIA_TITULO, LICENCIA_TEXTO, LICENCIA_URL))
+def comprobar_portada(pagina, titulo, con_subtitulo):
+    principal = (titulo, SUBTITULO) if con_subtitulo else (titulo,)
+    etiquetas = (texto for texto, _ in ENLACES_GRUPO)
+    esperado = "\n".join((*principal, CREDITO, *etiquetas, LICENCIA_TITULO, LICENCIA_TEXTO, LICENCIA_URL))
     contenido = fitz.Rect(0, 0, pagina.rect.width, pagina.rect.height - 15 * _MM)
     if " ".join(pagina.get_text(sort=True, clip=contenido).split()) != " ".join(esperado.split()):
         raise ValueError(f"{titulo}: no se leyó íntegro el texto esperado de la portada.")
-    if not any(enlace.get("uri") == LICENCIA_URL for enlace in pagina.get_links()):
-        raise ValueError(f"{titulo}: falta el enlace a la licencia.")
+    enlaces = Counter(enlace.get("uri") for enlace in pagina.get_links() if contenido.contains(enlace["from"]))
+    if enlaces != Counter((WEB_GRUPO, TELEGRAM_GRUPO, LICENCIA_URL)):
+        raise ValueError(f"{titulo}: los enlaces de la portada no coinciden con los del grupo y la licencia.")

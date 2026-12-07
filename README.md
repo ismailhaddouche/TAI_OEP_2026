@@ -49,7 +49,7 @@ En local, desde la raíz y con las dependencias de la [guía de edición y expor
 python -m scripts.pdf
 ```
 
-El [lanzador](scripts/pdf/todos.py) invoca los cuatro generadores independientes. Los PDF salen en `dist/`; usa `--directorio-salida ruta` para cambiar la carpeta o `--sin-nota-portada` para omitir el subtítulo y los dos textos personales sin retirar la licencia, la firma ni la cuadrícula. Los cuatro volúmenes tienen numeración propia. Resúmenes no tiene índice.
+El [lanzador](scripts/pdf/todos.py) invoca los cuatro generadores independientes. Los PDF salen en `dist/`. Usa `--directorio-salida ruta` para cambiar la carpeta o `--sin-nota-portada` para omitir el subtítulo. Los cuatro volúmenes tienen numeración propia. Resúmenes no tiene índice.
 
 ## Adaptar el proyecto
 

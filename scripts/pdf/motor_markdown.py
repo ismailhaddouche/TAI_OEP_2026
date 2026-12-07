@@ -13,6 +13,7 @@ from pathlib import Path
 
 import fitz
 
+from .estilo import AUTOR
 from .estilo.cuadricula import Cuadricula, comprobar_cuadricula
 from .estilo.pies import FIRMA, comprobar_firma, escribir_firma
 from .estilo.portadas import comprobar_portada, decorar_portada
@@ -20,7 +21,6 @@ from .estilo.ribetes import bloque_de_titulo, comprobar_ribete, pintar_ribete
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[2]
-AUTHOR = FIRMA
 MM = 72 / 25.4
 
 CSS = """
@@ -404,6 +404,8 @@ def export_volume(page, title, path, items, origin, css, author, expected_entrie
                   con_ribete=True, comprobar_entradas=None):
     if not items or len(items) != expected_entries:
         raise RuntimeError(f"{title}: se esperaban {expected_entries} entradas.")
+    firma = FIRMA if author is None else author
+    metadato_autor = AUTOR if author is None else author
     cover, _ = pdf_bytes(page,
         '<main class="portada"><h1>' + html.escape(title) + '</h1></main>', origin + "/", css)
     with open_pdf(cover) as d:
@@ -448,7 +450,7 @@ def export_volume(page, title, path, items, origin, css, author, expected_entrie
             width, height = pdf_page.rect.width, pdf_page.rect.height
             if abs(width - 210 * MM) > 1 or abs(height - 297 * MM) > 1:
                 raise RuntimeError(f"{title}: la página {n} no es A4.")
-            escribir_firma(pdf_page, author)
+            escribir_firma(pdf_page, firma)
             if n == 1:  # La portada lleva firma, pero no número visible.
                 decorar_portada(pdf_page, title, nota_portada)
                 continue
@@ -460,16 +462,18 @@ def export_volume(page, title, path, items, origin, css, author, expected_entrie
             pdf_page.insert_textbox(fitz.Rect(width-45*MM, height-13*MM, width-15*MM, height-6*MM),
                 str(n), fontsize=9, fontname="helv", align=2)
         out.set_toc(bookmarks)
-        out.set_metadata({"title": title, "author": author, "subject": "TAI · Convocatoria 2026"})
+        out.set_metadata({"title": title, "author": metadato_autor, "subject": "TAI · Convocatoria 2026"})
         out.save(str(path), garbage=4, deflate=True)
 
     with fitz.open(path) as doc:
         if (len(doc) != 1 + index_pages + sum(item["pages"] for item in items)
                 or doc.get_toc() != bookmarks or "Índice" not in doc[1].get_text()):
             raise RuntimeError(f"{title}: número de páginas, índice o marcadores incorrectos.")
+        if doc.metadata["author"] != metadato_autor:
+            raise RuntimeError(f"{title}: autor incorrecto en los metadatos.")
         comprobar_portada(doc[0], title, nota_portada)
         for n, pdf_page in enumerate(doc, 1):
-            comprobar_firma(pdf_page, author)
+            comprobar_firma(pdf_page, firma)
             if n in (1, 2, 2 + index_pages, len(doc)):
                 comprobar_cuadricula(pdf_page)
             if con_ribete:
@@ -488,9 +492,9 @@ def opciones(descripcion):
     parser = argparse.ArgumentParser(description=descripcion)
     parser.add_argument("--directorio-salida", "--salida", dest="salida", type=Path,
                         default=ROOT / "dist", help="Directorio del PDF (por defecto, dist).")
-    parser.add_argument("--autor", default=AUTHOR)
+    parser.add_argument("--autor", help="Autor de los metadatos y firma de pie personalizados.")
     parser.add_argument("--sin-nota-portada", action="store_true",
-                        help="Omitir los textos personales y el subtítulo, conservando la licencia.")
+                        help="Omitir el subtítulo de la portada.")
     parser.add_argument("--chromium", help="Ruta opcional al ejecutable de Chromium")
     args = parser.parse_args()
     if args.salida.suffix.lower() == ".pdf":

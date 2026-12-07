@@ -21,7 +21,7 @@ def main(argv=None):
     parser.add_argument("--directorio-salida", "--salida", type=Path,
                         default=ROOT / "dist", help="Carpeta de destino.")
     parser.add_argument("--sin-nota-portada", action="store_true",
-                        help="Omitir los textos personales y el subtítulo, conservando la licencia.")
+                        help="Omitir el subtítulo de la portada.")
     parser.add_argument("--autor", help="Firma para Apuntes, Tests y Supuestos.")
     parser.add_argument("--chromium", help="Ejecutable de Chromium para los PDF de Markdown.")
     parser.add_argument("--directorio-fuentes", type=Path,
