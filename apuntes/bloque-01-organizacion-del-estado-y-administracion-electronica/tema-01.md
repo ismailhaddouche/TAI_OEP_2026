@@ -29,44 +29,63 @@ La Constitución Española de 1978 es la <u>norma suprema del ordenamiento jurí
 
 ### 1.3. Estructura formal y material
 
-**Estructura formal:** preámbulo, **169 artículos, 11 títulos** (incluido el preliminar), 11 capítulos, 2 secciones y 15 disposiciones (cuatro adicionales, nueve transitorias, una derogatoria y una final). El preámbulo carece de artículos y expresa los fines constitucionales.
+La Constitución Española se compone de un preámbulo, **169 artículos, 11 títulos** (incluido el preliminar), **11 capítulos, 2 secciones y 15 disposiciones**.
+
+El preámbulo carece de artículos y expresa los fines de la Constitución.
+
+**Estructura material**
 
 | Parte doctrinal | Títulos | Artículos |
 | --- | --- | --- |
 | Dogmática | Preliminar y I | 1–55 |
 | Orgánica | II a IX | 56–165 |
 | Modificativa | X | 166–169 |
-| Final | Disposiciones | 4 + 9 + 1 + 1 |
+| Final | Disposiciones | 15 disposiciones |
 
-| Título | Materia | Arts. |
-| --- | --- | --- |
-| Preliminar | Principios constitucionales | 1 a 9 |
-| I | Derechos y deberes fundamentales | 10–55 |
-| II | De la Corona | 56–65 |
-| III | Cortes Generales | 66–96 |
-| IV | Gobierno y Administración | 97–107 |
-| V | Relaciones Gobierno-Cortes | 108–116 |
-| VI | Poder Judicial | 117–127 |
-| VII | Economía y Hacienda | 128–136 |
-| VIII | Organización territorial del Estado | 137–158 |
-| IX | Tribunal Constitucional | 159–165 |
-| X | Reforma constitucional | 166–169 |
+**Estructura formal**
 
-| División del título I | Arts. |
-| --- | --- |
-| Artículo introductorio: dignidad | 10 |
-| Capítulo I. Españoles y extranjeros | 11–13 |
-| Capítulo II. Derechos y libertades | 14–38 |
-| Artículo previo a las secciones: igualdad | 14 |
-| Sección 1.ª. Derechos fundamentales y libertades públicas | 15 a 29 |
-| Sección 2.ª. Derechos y deberes de los ciudadanos | 30–38 |
-| Capítulo III. Principios rectores de la política social y económica | 39 a 52 |
-| Capítulo IV. Garantías | 53–54 |
-| Capítulo V. Suspensión | 55 |
+| División | Denominación | Arts. |
+| --- | --- | ---: |
+| **Título preliminar** | Principios constitucionales | **1–9** |
+| **Título I** | **De los derechos y deberes fundamentales** | **10–55** |
+| Artículo introductorio | Dignidad de la persona | 10 |
+| Capítulo I | De los españoles y los extranjeros | 11–13 |
+| Capítulo II | Derechos y libertades | 14–38 |
+| Artículo previo a las secciones | Igualdad ante la ley | 14 |
+| Sección 1.ª | De los derechos fundamentales y de las libertades públicas | 15–29 |
+| Sección 2.ª | De los derechos y deberes de los ciudadanos | 30–38 |
+| Capítulo III | De los principios rectores de la política social y económica | 39–52 |
+| Capítulo IV | De las garantías de las libertades y derechos fundamentales | 53–54 |
+| Capítulo V | De la suspensión de los derechos y libertades | 55 |
+| **Título II** | **De la Corona** | **56–65** |
+| **Título III** | **De las Cortes Generales** | **66–96** |
+| Capítulo I | De las Cámaras | 66–80 |
+| Capítulo II | De la elaboración de las leyes | 81–92 |
+| Capítulo III | De los tratados internacionales | 93–96 |
+| **Título IV** | **Del Gobierno y de la Administración** | **97–107** |
+| **Título V** | **De las relaciones entre el Gobierno y las Cortes Generales** | **108–116** |
+| **Título VI** | **Del Poder Judicial** | **117–127** |
+| **Título VII** | **Economía y Hacienda** | **128–136** |
+| **Título VIII** | **De la organización territorial del Estado** | **137–158** |
+| Capítulo I | Principios generales | 137–139 |
+| Capítulo II | De la Administración Local | 140–142 |
+| Capítulo III | De las Comunidades Autónomas | 143–158 |
+| **Título IX** | **Del Tribunal Constitucional** | **159–165** |
+| **Título X** | **De la reforma constitucional** | **166–169** |
 
-Otros títulos con capítulos: III (Cámaras, 66–80; elaboración de leyes, 81–92; tratados, 93–96) y VIII (principios generales, 137–139; Administración local, 140–142; comunidades autónomas, 143–158).
+Únicamente los títulos **I, III y VIII** se dividen en capítulos. Las dos secciones pertenecen al capítulo II del título I.
 
-Artículo 147.2: contenido mínimo de los estatutos de autonomía (denominación, territorio, instituciones propias y competencias/bases de traspaso). Artículo 153: control autonómico por el Tribunal Constitucional (normas con fuerza de ley), Gobierno previo dictamen del Consejo de Estado (funciones delegadas del 150.2), jurisdicción contencioso-administrativa (Administración y reglamentos) y Tribunal de Cuentas (control económico y presupuestario).
+El artículo 10 pertenece al título I, pero no a ningún capítulo. El artículo 14 pertenece al capítulo II, pero no a ninguna de sus dos secciones.
+
+**Disposiciones constitucionales**
+
+| Disposición | Cantidad |
+| --- | ---: |
+| Adicionales | 4 |
+| Transitorias | 9 |
+| Derogatoria | 1 |
+| Final | 1 |
+| **Total** | **15** |
 
 ### 1.4. Reformas constitucionales
 
