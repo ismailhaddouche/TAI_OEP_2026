@@ -35,12 +35,13 @@ El preámbulo carece de artículos y expresa los fines de la Constitución.
 
 **Estructura material**
 
-| Parte doctrinal | Títulos | Artículos |
+| Parte | Títulos o contenido | Artículos |
 | --- | --- | --- |
-| Dogmática | Preliminar y I | 1–55 |
-| Orgánica | II a IX | 56–165 |
-| Modificativa | X | 166–169 |
-| Final | Disposiciones | 15 disposiciones |
+| Introductoria | Preámbulo | Sin artículos |
+| Dogmática | Título preliminar y título I | 1–55 |
+| Orgánica | Títulos II a IX | 56–165 |
+| Modificativa | Título X | 166–169 |
+| Final | Disposiciones adicionales, transitorias, derogatoria y final | 15 disposiciones |
 
 **Estructura formal**
 
