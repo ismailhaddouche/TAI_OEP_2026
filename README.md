@@ -4,9 +4,12 @@ Material independiente para preparar el ingreso libre en el Cuerpo de Técnicos 
 
 ## Autoría
 
-**Ismail Haddouche Rhali · @PERDIDO**
+**Producto colaborativo del grupo TAI AGE**
 
-© 2026 Ismail Haddouche Rhali.
+© 2026 Grupo TAI AGE.
+
+- [Web del grupo TAI AGE](https://sites.google.com/view/preparataiage/inicio)
+- [TAI AGE TELEGRAM](https://t.me/+a6PXipLM0B1mNGJk)
 
 ### Licencia de uso del material
 
