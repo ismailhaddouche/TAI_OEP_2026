@@ -3,97 +3,107 @@
   "title": "Gobierno y control parlamentario",
   "pages": [
     {
-      "subtitle": "Organización y funciones",
+      "subtitle": "Organización, investidura y funciones",
       "cards": [
         {
-          "title": "Gobierno no es Administración",
+          "title": "Composición y función constitucional",
           "lines": [
-            "Art. 97 CE: dirige política interior y exterior, Administración civil y militar y defensa.",
-            "Ejerce función ejecutiva y potestad reglamentaria."
+            "Presidente, vicepresidentes si los hay y ministros. Dirige la política interior y exterior, la Administración civil y militar y la defensa (arts. 97–98 CE).",
+            "Ejerce la **función ejecutiva** y la **potestad reglamentaria**."
           ]
         },
         {
-          "title": "Composición",
+          "title": "Órganos del Gobierno y de apoyo",
           "lines": [
-            "Presidente, vicepresidentes si los hay y ministros. La CE admite otros miembros que establezca la ley.",
-            "Secretarios de Estado y subsecretarios no son miembros del Gobierno."
+            "**Consejo de Ministros y Comisiones Delegadas** son órganos colegiados. Las Delegadas resuelven asuntos que no deban elevarse al Consejo.",
+            "La **Comisión General de Secretarios de Estado y Subsecretarios** prepara asuntos sin decidir por delegación. El Secretariado presta apoyo técnico y los Gabinetes asesoran."
           ]
         },
         {
-          "title": "Órganos colegiados",
+          "title": "Investidura, nombramiento y cese",
           "lines": [
-            "Consejo de Ministros y Comisiones Delegadas son órganos colegiados del Gobierno.",
-            "La Comisión General de Secretarios de Estado y Subsecretarios prepara asuntos: no decide por delegación."
+            "El Rey propone tras consultar a los grupos políticos con representación parlamentaria. Mayoría **absoluta** del Congreso o **simple** en segunda votación, 48 h después.",
+            "Si pasan **2 meses** desde la primera votación sin investidura, el Rey disuelve ambas Cámaras con refrendo del presidente del Congreso.",
+            "El Rey nombra a vicepresidentes y ministros a propuesta del presidente. Cese del Gobierno tras elecciones generales, pérdida de confianza, dimisión o fallecimiento del presidente."
           ]
         },
         {
-          "title": "Dirección y decisión",
+          "title": "Atribuciones y delegación",
           "lines": [
-            "Presidente: dirige la acción y coordina al resto, sin eliminar su responsabilidad.",
-            "Ministros: desarrollan la acción de Gobierno y ejercen potestad reglamentaria en su departamento."
+            "El presidente dirige y coordina. Cada ministro ejerce la potestad reglamentaria en su departamento.",
+            "El Consejo aprueba proyectos de ley, incluido el de Presupuestos, y reglamentos de su competencia.",
+            "A propuesta del presidente, el Consejo puede delegar **funciones administrativas** en las Comisiones Delegadas o asumir un asunto suyo por **acuerdo motivado** (avocación)."
           ]
         },
         {
-          "title": "Investidura",
+          "title": "Instrumentos normativos",
           "lines": [
-            "El Rey propone al candidato por medio de la Presidencia del Congreso, tras consultar a los representantes de los grupos políticos con representación parlamentaria.",
-            "Congreso: absoluta en primera votación; simple 48 h después.",
-            "Dos meses desde la primera votación sin investidura: el Rey disuelve ambas Cámaras."
+            "**Real decreto legislativo** · Delegación de las Cortes, por ley de bases para texto articulado o ley ordinaria para texto refundido.",
+            "**Real decreto-ley** · Extraordinaria y urgente necesidad. El Congreso convalida o deroga en **30 días** desde la promulgación.",
+            "Un real decreto reglamentario tiene rango superior a una orden ministerial reglamentaria."
           ]
         },
         {
-          "title": "Nombramiento y cese",
+          "title": "Elaboración de normas",
           "lines": [
-            "Ministros y vicepresidentes: Rey, a propuesta del presidente.",
-            "El Gobierno cesa por elecciones generales, pérdida de confianza, dimisión o fallecimiento del presidente."
+            "**Consulta previa** · Antes del texto, **15 días naturales**. **Audiencia e información pública** · Sobre el texto redactado, **15 días hábiles**. Son plazos mínimos ordinarios.",
+            "Memoria de impacto preceptiva. En urgencia, dispensa de consulta previa y audiencia de **7 días hábiles** cuando proceda."
           ]
         }
       ]
     },
     {
-      "subtitle": "Confianza, censura y límites",
+      "subtitle": "Control, confianza y decisiones del Parlamento",
       "cards": [
         {
-          "title": "Gobierno en funciones",
+          "title": "Control y Gobierno en funciones",
           "lines": [
-            "Despacho ordinario; excepcionalmente, urgencia acreditada o interés general justificado.",
-            "Presidente: no propone disolución ni referéndum consultivo; no plantea confianza.",
-            "Gobierno: no presenta proyectos de ley ni aprueba el proyecto de Presupuestos."
+            "**Congreso y Senado** controlan al Gobierno, incluso en funciones. Solo ante el **Congreso** responde solidariamente de su gestión política.",
+            "En funciones se limita al despacho ordinario, salvo urgencia acreditada o interés general justificado.",
+            "Quedan vedados la disolución, el referéndum consultivo y la cuestión de confianza. El Gobierno tampoco presenta proyectos de ley ni aprueba el proyecto de Presupuestos."
           ]
         },
         {
           "title": "Cuestión de confianza",
           "lines": [
-            "Presidente, previa deliberación del Consejo de Ministros, sobre programa o política general.",
-            "Congreso: mayoría simple. Si se deniega, el Gobierno dimite."
+            "El presidente, previa deliberación del Consejo de Ministros, la plantea sobre su programa o una declaración de política general.",
+            "El Congreso vota tras **24 h** por mayoría **simple**. Si la deniega, dimite el Gobierno y se abre una investidura."
           ]
         },
         {
           "title": "Moción de censura",
           "lines": [
-            "Al menos 1/10 de los diputados y candidato alternativo; aprobación por mayoría absoluta.",
-            "No se vota hasta pasados cinco días; alternativas en los dos primeros."
+            "Mínimo **1/10** de diputados (35) y candidato alternativo. Votación tras **5 días**, con alternativas en los **2 primeros**.",
+            "Mayoría **absoluta** (176 de 350). Si prospera, dimite el Gobierno y queda investido el candidato. Si fracasa, sus firmantes esperan otro período de sesiones."
           ]
         },
         {
-          "title": "Disolución ordinaria",
+          "title": "Disolución ordinaria (art. 115 CE)",
           "lines": [
-            "Presidente, previa deliberación del Consejo de Ministros, propone y el Rey decreta.",
-            "No cabe con moción de censura en trámite. Regla: no repetir antes de un año, salvo art. 99.5."
+            "El presidente propone tras deliberación del Consejo de Ministros. El Rey decreta y el presidente refrenda.",
+            "Se impide con censura en trámite o antes de **1 año** desde la anterior, salvo el art. 99.5 CE."
           ]
         },
         {
-          "title": "Control parlamentario",
+          "title": "Alarma, excepción y sitio",
           "lines": [
-            "Responsabilidad política solidaria ante el Congreso.",
-            "Ambas Cámaras: preguntas, interpelaciones y comparecencias. La confianza solo corresponde al Congreso."
+            "**Alarma** · Gobierno hasta **15 días**. El Congreso recibe información y autoriza la prórroga.",
+            "**Excepción** · Gobierno con autorización previa del Congreso. Hasta **30 días**, prorrogables por otros **30** con autorización.",
+            "**Sitio** · Congreso por **mayoría absoluta**, a propuesta exclusiva del Gobierno."
           ]
         },
         {
-          "title": "Responsabilidad penal",
+          "title": "Otras intervenciones de las Cámaras",
           "lines": [
-            "Presidente y ministros: Sala de lo Penal del Tribunal Supremo.",
-            "Traición o delito contra la seguridad del Estado en ejercicio: iniciativa de 1/4 del Congreso y aprobación por mayoría absoluta."
+            "El Gobierno presenta el proyecto de Presupuestos y las Cortes examinan, enmiendan y aprueban.",
+            "Por **mayoría absoluta**, el Congreso autoriza el referéndum consultivo y el Senado las medidas del art. 155 tras requerimiento desatendido."
+          ]
+        },
+        {
+          "title": "Responsabilidad penal (art. 102 CE)",
+          "lines": [
+            "Presidente y demás miembros del Gobierno ante la Sala de lo Penal del Tribunal Supremo.",
+            "Por traición o delito contra la seguridad del Estado en el ejercicio de sus funciones, se exige iniciativa de **1/4** del Congreso (88) y mayoría **absoluta**."
           ]
         }
       ]
