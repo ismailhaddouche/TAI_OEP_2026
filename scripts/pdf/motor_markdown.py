@@ -406,7 +406,7 @@ def index_body(items, index_pages):
 
 
 def export_volume(page, title, path, items, origin, css, author, expected_entries, nota_portada=True,
-                  con_ribete=True, comprobar_entradas=None):
+                  dibujar_cuadricula=True, con_ribete=True, comprobar_entradas=None):
     if not items or len(items) != expected_entries:
         raise RuntimeError(f"{title}: se esperaban {expected_entries} entradas.")
     firma = FIRMA if author is None else author
@@ -451,7 +451,8 @@ def export_volume(page, title, path, items, origin, css, author, expected_entrie
                 bloque = bloque_de_titulo(item_group) if con_ribete else None
                 ribetes.extend([bloque] * len(d))
         for n, pdf_page in enumerate(out, 1):
-            cuadricula.aplicar(pdf_page)
+            if dibujar_cuadricula:
+              cuadricula.aplicar(pdf_page)
             width, height = pdf_page.rect.width, pdf_page.rect.height
             if abs(width - 210 * MM) > 1 or abs(height - 297 * MM) > 1:
                 raise RuntimeError(f"{title}: la página {n} no es A4.")
@@ -479,7 +480,7 @@ def export_volume(page, title, path, items, origin, css, author, expected_entrie
         comprobar_portada(doc[0], title, nota_portada)
         for n, pdf_page in enumerate(doc, 1):
             comprobar_firma(pdf_page, firma)
-            if n in (1, 2, 2 + index_pages, len(doc)):
+            if dibujar_cuadricula and n in (1, 2, 2 + index_pages, len(doc)):
                 comprobar_cuadricula(pdf_page)
             if con_ribete:
                 comprobar_ribete(pdf_page, ribetes[n - 1])
@@ -501,6 +502,8 @@ def opciones(descripcion):
     parser.add_argument("--sin-nota-portada", action="store_true",
                         help="Omitir el subtítulo de la portada.")
     parser.add_argument("--chromium", help="Ruta opcional al ejecutable de Chromium")
+    parser.add_argument("--sin-cuadricula", action="store_true",
+                        help="No dibujar la cuadricula.")
     args = parser.parse_args()
     if args.salida.suffix.lower() == ".pdf":
         parser.error("--directorio-salida requiere un directorio")
@@ -571,5 +574,6 @@ def guardar(page, origin, css, args, titulo, nombre, items, esperadas, **opcione
     with tempfile.TemporaryDirectory(dir=args.salida) as temp:
         path = Path(temp) / nombre
         export_volume(page, titulo, path, items, origin, css, args.autor, esperadas,
-                      nota_portada=not args.sin_nota_portada, **opciones_pdf)
+                      nota_portada=not args.sin_nota_portada,
+                      dibujar_cuadricula=not args.sin_cuadricula, **opciones_pdf)
         path.replace(args.salida / nombre)
