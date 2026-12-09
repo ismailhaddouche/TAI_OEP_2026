@@ -8,7 +8,7 @@
         {
           "title": "Principios y bases",
           "lines": [
-            "Licitud, lealtad, transparencia, finalidad, minimización, exactitud, conservación limitada y seguridad.",
+            "Licitud, lealtad, transparencia, finalidad, minimización, exactitud, conservación limitada, integridad y confidencialidad. El responsable acredita el cumplimiento.",
             "Bases: consentimiento, contrato, obligación legal, interés vital, interés público o poderes públicos, e interés legítimo en sus términos."
           ]
         },
@@ -27,24 +27,24 @@
           ]
         },
         {
-          "title": "Brechas y alto riesgo",
+          "title": "Brechas y evaluación de impacto",
           "lines": [
             "El encargado avisa al responsable sin dilación indebida. El responsable notifica a la autoridad sin demora y, si es posible, dentro de 72 h desde que tiene constancia, salvo que el riesgo sea improbable.",
-            "Si hay alto riesgo, comunica también a los afectados, salvo excepción. La evaluación de impacto es previa cuando es probable que haya alto riesgo."
+            "Alto riesgo probable: aviso a los afectados, salvo excepción. Se documentan todas las brechas. La evaluación de impacto precede a tratamientos con alto riesgo probable."
           ]
         },
         {
-          "title": "Consentimiento y seguridad",
+          "title": "Consentimiento e identificación",
           "lines": [
             "Consentimiento libre, específico, informado e inequívoco; retirar debe ser tan fácil como prestar.",
-            "El RGPD no se aplica a datos que ya no permiten identificar razonablemente a la persona. Los datos seudonimizados siguen protegidos."
+            "Seudonimizar: la identificación exige información adicional. Anonimizar: la persona deja de ser identificable por medios razonables."
           ]
         },
         {
           "title": "Derechos digitales",
           "lines": [
             "LOPDGDD: desconexión digital, intimidad frente a dispositivos de trabajo y reglas para videovigilancia y geolocalización.",
-            "Olvido y portabilidad digital tienen reglas propias; no confundir con su régimen general en el RGPD."
+            "Olvido en buscadores: desindexación por nombre. Olvido en redes: supresión de los datos publicados en los casos del art. 94."
           ]
         }
       ]
@@ -60,10 +60,10 @@
           ]
         },
         {
-          "title": "Prohibición frente a alto riesgo",
+          "title": "Prácticas prohibidas y alto riesgo",
           "lines": [
             "Prohibidos en los términos del art. 5: ciertos usos manipuladores, puntuación social y otros en los supuestos previstos.",
-            "Alto riesgo no significa prohibido: exige gestión de riesgos, datos, documentación, supervisión humana y conformidad."
+            "Los sistemas de alto riesgo se someten a gestión de riesgos, gobernanza de datos, documentación, supervisión humana y evaluación de conformidad."
           ]
         },
         {
@@ -90,9 +90,8 @@
         {
           "title": "Gobernanza y derechos",
           "lines": [
-            "AESIA es la agencia española especializada; en la UE intervienen la Oficina de IA y otras autoridades.",
-            "Se puede reclamar ante vigilancia de mercado; hay derecho a explicación en los supuestos del art. 86.",
-            "Cumplir el reglamento de IA no sustituye al RGPD."
+            "AESIA: agencia española especializada. La vigilancia de mercado se distribuye por ámbitos. La Oficina de IA forma parte de la Comisión Europea.",
+            "Reclamación ante vigilancia de mercado y explicación de ciertas decisiones (art. 86). Si se tratan datos personales, también se aplica el RGPD."
           ]
         }
       ]
