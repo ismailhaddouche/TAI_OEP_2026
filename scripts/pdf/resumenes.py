@@ -225,7 +225,7 @@ def cover(c):
     c.showPage()
 
 
-def verify(path, topics, destinations, nota_portada):
+def verify(path, topics, destinations, nota_portada, dibujar_cuadricula):
     with fitz.open(path) as doc:
         expected = 1 + 2 * len(topics)
         if len(doc) != expected or any(abs(p.rect.width - W) > .1 or abs(p.rect.height - H) > .1 for p in doc):
@@ -234,8 +234,9 @@ def verify(path, topics, destinations, nota_portada):
             raise ValueError("Autor incorrecto en los metadatos de Resúmenes.")
         for pagina in doc:
             comprobar_firma(pagina)
-        for i in (0, 1, len(doc) - 1):
-            comprobar_cuadricula(doc[i])
+        if dibujar_cuadricula:
+            for i in (0, 1, len(doc) - 1):
+                comprobar_cuadricula(doc[i])
         comprobar_ribete(doc[0], None)
         comprobar_portada(doc[0], "Resúmenes", nota_portada)
         # La portada incluye tres enlaces adicionales al del pie.
@@ -261,6 +262,7 @@ def main():
     parser.add_argument("--directorio-salida", "--salida", type=Path, default=ROOT / "dist")
     parser.add_argument("--directorio-fuentes", type=Path)
     parser.add_argument("--sin-nota-portada", action="store_true", help="Omitir el subtítulo de la portada.")
+    parser.add_argument("--sin-cuadricula", action="store_true", help="No dibujar la cuadricula.")
     args = parser.parse_args()
     topics = read_topics(setup_fonts(args.directorio_fuentes))
     args.directorio_salida.mkdir(parents=True, exist_ok=True)
@@ -287,7 +289,8 @@ def main():
         c.save()
         with fitz.open(pending) as doc, Cuadricula() as cuadricula:
             for pagina in doc:
-                cuadricula.aplicar(pagina)
+                if not args.sin_cuadricula:
+                    cuadricula.aplicar(pagina)
                 escribir_firma(pagina)
             decorar_portada(doc[0], "Resúmenes", not args.sin_nota_portada)
             for topic in topics:
@@ -296,7 +299,8 @@ def main():
                 for i in range(len(topic["pages"])):
                     pintar_ribete(doc[inicio + i], bloque)
             doc.saveIncr()
-        total = verify(pending, topics, dest, nota_portada=not args.sin_nota_portada)
+        total = verify(pending, topics, dest, nota_portada=not args.sin_nota_portada,
+                    dibujar_cuadricula=not args.sin_cuadricula)
         pending.replace(output)
     finally:
         pending.unlink(missing_ok=True)
