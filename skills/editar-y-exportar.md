@@ -35,6 +35,7 @@ El lanzador `scripts/pdf/todos.py` llama a los cuatro generadores independientes
 
 Para generar solo Resúmenes, instala las dependencias de Python de `requirements.txt` y las fuentes. No necesitas instalar Pandoc, Node.js ni el navegador Chromium.
 - `python -m scripts.pdf --help` muestra las opciones para cambiar la carpeta de salida, omitir el subtítulo de la portada o indicar un navegador o directorio de fuentes.
+- `python -m scripts.pdf --sin-cuadricula` exporta los cuatro volúmenes sin cuadrícula. También puedes añadir `--sin-cuadricula` a cualquiera de los comandos de la tabla. La cuadrícula está activada por defecto.
 - La entrada `python scripts/exportar_pdf.py` sigue generando los tres volúmenes de Markdown.
 
 ## Validar los tests sin generar un PDF

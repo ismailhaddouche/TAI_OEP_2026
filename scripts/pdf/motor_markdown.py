@@ -452,7 +452,7 @@ def export_volume(page, title, path, items, origin, css, author, expected_entrie
                 ribetes.extend([bloque] * len(d))
         for n, pdf_page in enumerate(out, 1):
             if dibujar_cuadricula:
-              cuadricula.aplicar(pdf_page)
+                cuadricula.aplicar(pdf_page)
             width, height = pdf_page.rect.width, pdf_page.rect.height
             if abs(width - 210 * MM) > 1 or abs(height - 297 * MM) > 1:
                 raise RuntimeError(f"{title}: la página {n} no es A4.")
