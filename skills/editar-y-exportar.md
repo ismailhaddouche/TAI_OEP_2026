@@ -34,6 +34,17 @@ El lanzador `scripts/pdf/todos.py` llama a los cuatro generadores independientes
 | Test | `python -m scripts.pdf.tests` |
 
 Para generar solo Resúmenes, instala las dependencias de Python de `requirements.txt` y las fuentes. No necesitas instalar Pandoc, Node.js ni el navegador Chromium.
+
+## Mazo de repaso espaciado (Anki)
+
+`scripts/pdf/anki.py` genera, a partir de las mismas fichas de `apuntes/resumenes/bloque-*/tema-*.json`, un paquete `dist/Resumenes-TAI-2026.apkg` importable en [Anki](https://apps.ankiweb.net/). No modifica los JSON fuente ni forma parte de `python -m scripts.pdf` (no es uno de los cuatro volúmenes PDF): se ejecuta aparte.
+
+```bash
+python -m pip install -r requirements.txt
+python -m scripts.pdf.anki
+```
+
+Cada recuadro de cada ficha se convierte en una tarjeta Básica (anverso con el título y el contexto del tema; reverso con sus líneas), agrupadas en subdecks `TAI 2026 > Bloque X > ID Título`. Los identificadores de notas y mazos son deterministas: reimportar un paquete regenerado actualiza las tarjetas existentes en vez de duplicarlas.
 - `python -m scripts.pdf --help` muestra las opciones para cambiar la carpeta de salida, omitir el subtítulo de la portada o indicar un navegador o directorio de fuentes.
 - La entrada `python scripts/exportar_pdf.py` sigue generando los tres volúmenes de Markdown.
 
@@ -53,6 +64,7 @@ Desde la raíz, ejecuta `python -m scripts.pdf.validar_tests`. Solo requiere Pyt
 | Texto y enlaces de portada, firma, ribetes y cuadrícula | `scripts/pdf/estilo/` |
 | Motor común de Markdown, Mermaid e índices | `scripts/pdf/motor_markdown.py` |
 | Diseño y comprobaciones de las fichas | `scripts/pdf/resumenes.py` |
+| Generación del mazo Anki a partir de las fichas | `scripts/pdf/anki.py` |
 
 Para editar contenido, sigue la [guía editorial](estilo.md). Si cambias la cantidad de temas, revisa `scripts/pdf/programa.py`; los recuentos de preguntas y supuestos se comprueban en sus propios generadores. Después de editar, genera el PDF correspondiente y comprueba las páginas afectadas.
 

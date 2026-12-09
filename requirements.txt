@@ -3,3 +3,6 @@ playwright
 pymupdf==1.26.6
 reportlab==4.4.9
 fonttools==4.61.1
+
+# Dependencia opcional del generador del mazo Anki (scripts/pdf/anki.py).
+genanki==0.13.1
