@@ -84,9 +84,8 @@ body.tai-tema { max-width: none; }
 """
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
-    # En Windows, el registro del sistema no suele asociar ".mjs" a un tipo
-    # JavaScript, por lo que el servidor lo serviría como text/plain y los
-    # navegadores rechazarían el módulo ES de Mermaid. Se fuerza aquí el tipo.
+    # Se fija el tipo MIME de los módulos de Mermaid para evitar valores
+    # incorrectos procedentes de la configuración del sistema.
     extensions_map = {**http.server.SimpleHTTPRequestHandler.extensions_map,
                        ".mjs": "text/javascript"}
 
