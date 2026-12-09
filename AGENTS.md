@@ -41,9 +41,9 @@ Antes de editar cualquier material de estudio, lee íntegramente la guía editor
 
 Las dependencias de Python están en [requirements.txt](requirements.txt). La guía de edición y exportación documenta el resto de la instalación.
 
-- Si cambias un test, ejecuta `python -m scripts.pdf.validar_tests` desde la raíz. Comprueba aparte la exactitud de las respuestas y la concordancia de las claves con las opciones.
-- Si cambias contenido o un generador, ejecuta el generador del volumen afectado con `python -m scripts.pdf <volumen>`, usando `apuntes`, `tests`, `supuestos` o `resumenes`. Para cambios del motor, dependencias o estilo compartido, ejecuta `python -m scripts.pdf` para generar los cuatro.
-- Revisa las páginas afectadas en el PDF. Comprueba la legibilidad y la distribución en A4 según el volumen y el apartado 21.4 de la guía. Si la exportación o la inspección visual quedan pendientes, indícalo expresamente.
-- La salida predeterminada es `dist/`, excluida de Git. Para cambios exclusivamente documentales, basta con revisar el diff, los enlaces y las referencias a rutas y comandos.
+- En las revisiones de apuntes, valida el Markdown fuente. El usuario se ocupa de la verificación visual y de maquetación de los PDF.
+- Si cambias un test, ejecuta `python -m scripts.pdf.validar_tests` desde la raíz. Este comando valida los archivos Markdown. Comprueba aparte la exactitud de las respuestas y la concordancia de las claves con las opciones.
+- Para una exportación solicitada, usa `python -m scripts.pdf <volumen>` con `apuntes`, `tests`, `supuestos` o `resumenes`. El comando `python -m scripts.pdf` exporta los cuatro. La salida predeterminada es `dist/`, excluida de Git.
+- Para cambios exclusivamente documentales, revisa el diff, los enlaces y las referencias a rutas y comandos.
 
 [Exportar los cuatro PDF A4 de TAI](.github/workflows/exportar-pdf.yml) es el workflow de GitHub Actions. Se puede ejecutar manualmente o mediante un push que coincida con sus filtros de rutas. Valida el banco de tests antes de exportar y publica un artefacto por volumen. El [README](README.md#descargar-los-cuatro-pdf) documenta la descarga y la [guía de exportación](skills/editar-y-exportar.md) describe la ejecución local y desde un fork.
