@@ -207,12 +207,12 @@
 - c) Firma avanzada y certificado ordinario, sin requisitos del dispositivo.
 - d) Firma avanzada y un sello de tiempo cualificado exclusivamente.
 
-**30.** ¿Cuántos objetivos principales agrupaba la Agenda Digital para España de 2013?
+**30.** La Década Digital 2030 fija una meta mínima de competencias digitales básicas para la población de 16 a 74 años. ¿Qué porcentaje establece?
 
-- a) Nueve.
-- b) Diez.
-- c) Seis.
-- d) Doce.
+- a) 65 %.
+- b) 75 %.
+- c) 80 %.
+- d) 90 %.
 
 **31.** Según el artículo 8 del RD 255/2025, ¿con qué antelación máxima a la caducidad puede tramitarse ordinariamente la renovación del DNI?
 
@@ -228,19 +228,19 @@
 - c) Permitir detectar modificaciones del contenido firmado.
 - d) Expedir un certificado de identidad.
 
-**33.** ¿Qué porcentaje de personas con competencias digitales básicas se estableció como meta original de España Digital 2025?
+**33.** En materia de conectividad fija, ¿qué capacidad establece como objetivo para los usuarios finales el programa de la Década Digital 2030?
 
-- a) 75 %.
-- b) 80 %.
-- c) 90 %.
-- d) 100 %.
+- a) Banda ancha de 100 Mbps.
+- b) Conectividad gigabit.
+- c) Banda ancha de 50 Mbps.
+- d) Conectividad de 10 Gbps.
 
-**34.** ¿En cuál de las tres dimensiones de España Digital 2026 se incluye el eje de competencias digitales?
+**34.** ¿Qué instrumento utilizan los Estados miembros para concretar su contribución a las metas comunes de la Década Digital 2030?
 
-- a) Economía.
-- b) Infraestructuras y tecnología.
-- c) Gobernanza de datos como dimensión independiente.
-- d) Personas.
+- a) Los informes de seguimiento de la Comisión Europea.
+- b) Las listas de confianza de los prestadores.
+- c) Los catálogos de normas de interoperabilidad.
+- d) Las hojas de ruta nacionales.
 
 **35.** ¿Cuál de estas actividades queda excluida del ámbito de aplicación de la LSSI-CE conforme a su artículo 5?
 
@@ -389,12 +389,12 @@
 - c) Firma manuscrita escaneada de cualquier funcionario.
 - d) Identificador de sesión del navegador del ciudadano.
 
-**56.** ¿Qué eje se encuadra en la dimensión de infraestructuras y tecnología de España Digital 2026?
+**56.** La Comisión publica un sistema de identificación electrónica notificado que cumple las condiciones de reconocimiento del artículo 6 de eIDAS. ¿Cuál es el plazo máximo de reconocimiento desde esa publicación?
 
-- a) Derechos digitales.
-- b) Transformación digital de la empresa.
-- c) España como centro audiovisual.
-- d) Ciberseguridad.
+- a) Tres meses.
+- b) Seis meses.
+- c) Nueve meses.
+- d) Doce meses.
 
 **57.** Salvo las excepciones legales, ¿en qué plazo puede confirmarse mediante correo electrónico la recepción de una aceptación contractual conforme al artículo 28 LSSI-CE?
 
@@ -501,12 +501,12 @@
 - c) Reglamento (UE) 2022/1925.
 - d) Reglamento (UE) 910/2014.
 
-**72.** ¿Cuál de los siguientes planes pertenecía al despliegue de la Agenda Digital para España de 2013?
+**72.** Un proyecto facilita a la ciudadanía la consulta de su historial médico electrónico. ¿En qué ámbito de la Década Digital 2030 se encuadra ese objetivo?
 
-- a) Programa estratégico de la Década Digital para 2030.
-- b) Plan de confianza en el ámbito digital.
-- c) RETECH.
-- d) Estrategia de Tecnologías Cuánticas 2025–2030.
+- a) Competencias digitales.
+- b) Digitalización de los servicios públicos.
+- c) Infraestructuras digitales.
+- d) Digitalización de las empresas.
 
 **73.** ¿Cuál es el período máximo general de validez de los certificados cualificados según el artículo 4 de la Ley 6/2020?
 
@@ -515,12 +515,12 @@
 - c) Tres años.
 - d) Diez años.
 
-**74.** ¿En qué año aprobó el Consejo de Ministros la Agenda Digital para España vinculada a los objetivos europeos de 2015 y 2020?
+**74.** ¿Qué proporción de las pymes debe alcanzar al menos una intensidad digital básica según la Década Digital 2030?
 
-- a) 2010.
-- b) 2020.
-- c) 2022.
-- d) 2013.
+- a) Más del 60 %.
+- b) Más del 70 %.
+- c) Más del 80 %.
+- d) Más del 90 %.
 
 **75.** Para verificar una firma digital asimétrica se utiliza normalmente:
 
@@ -529,19 +529,19 @@
 - c) La clave privada de la autoridad de certificación.
 - d) La contraseña del destinatario.
 
-**76.** ¿Cuál era la meta original de España Digital 2025 para los servicios públicos disponibles mediante aplicación móvil?
+**76.** Un prestador cualificado prevé cesar su actividad. ¿Con qué antelación mínima debe comunicarlo a sus clientes y al órgano de supervisión según la Ley 6/2020?
 
-- a) 25 %.
-- b) 75 %.
-- c) 50 %.
-- d) 100 %.
+- a) Quince días antes del cese.
+- b) Un mes antes del cese.
+- c) Dos meses antes del cese.
+- d) Tres meses antes del cese.
 
-**77.** ¿En qué año se presentó inicialmente la estrategia España Digital 2025?
+**77.** Para confiar en un certificado de firma emitido por una autoridad intermedia, ¿hasta qué elemento se comprueba la cadena de firmas?
 
-- a) 2020.
-- b) 2013.
-- c) 2022.
-- d) 2025.
+- a) Una raíz de confianza.
+- b) El servidor OCSP del titular.
+- c) La clave privada del firmante.
+- d) El documento que se va a firmar.
 
 **78.** ¿Qué formato de firma electrónica utiliza XML como estructura característica?
 
@@ -578,12 +578,12 @@
 - c) Certificado de componente.
 - d) Lista de certificados revocados.
 
-**83.** La meta original de España Digital 2025 de cobertura para toda la población se refería a una velocidad de:
+**83.** Se expide el DNI a una persona de cinco años. ¿Cómo se aplica el requisito de incluir impresiones dactilares previsto en el Real Decreto 255/2025?
 
-- a) 100 Mbps.
-- b) 10 Mbps.
-- c) 1 Gbps.
-- d) 50 Mbps.
+- a) Se aplica la excepción para menores de seis años.
+- b) Se toman las impresiones de ambos índices en todos los casos.
+- c) Se exige al menos una impresión a partir de los cinco años.
+- d) Se toman las impresiones si se solicita también la versión digital.
 
 **84.** ¿Cuál es la meta europea de especialistas TIC para 2030 prevista en el programa de la Década Digital?
 
@@ -683,12 +683,12 @@
 - c) Conservar todas las contraseñas de los usuarios.
 - d) Expedir y firmar certificados electrónicos.
 
-**98.** ¿Qué instrumentos transversales añadió la actualización de España Digital 2026 presentada en 2022?
+**98.** El certificado de firma caduca después de firmarse un documento. ¿Qué debe comprobarse para valorar la firma?
 
-- a) PERTE y RETECH.
-- b) Plan Avanza y Agenda Digital para Europa.
-- c) DSA y DMA.
-- d) ENS y ENI.
+- a) El estado del certificado al firmar, con las evidencias disponibles.
+- b) Únicamente la vigencia del certificado el día de la comprobación.
+- c) Que el titular haya renovado el certificado antes de la comprobación.
+- d) Que la caducidad posterior haya quedado anotada como revocación.
 
 **99.** Según el Reglamento (UE) 2022/2065, señale la afirmación correcta sobre los prestadores de servicios intermediarios:
 
