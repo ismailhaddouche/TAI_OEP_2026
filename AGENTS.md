@@ -1,53 +1,49 @@
-# AGENTS.md — Instrucciones obligatorias del proyecto TAI 2026
+# AGENTS.md · TAI OEP 2026
 
-## 1. Propósito y alcance
+Estas instrucciones se aplican al mantenimiento del repositorio de preparación para el ingreso libre en el Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado.
 
-Este repositorio contiene apuntes, tests, supuestos prácticos y fichas visuales para la preparación de las oposiciones al Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado. Estas instrucciones se aplican a agentes, colaboradores y automatizaciones que creen, revisen o mantengan contenido del repositorio.
+## 1. Documentos de referencia
 
-## 2. Fuentes de autoridad
-
-| Archivo | Función |
+| Archivo | Qué consultar |
 | --- | --- |
-| [skills/contenido.md](skills/contenido.md) | Programa oficial de referencia: bloques, numeración y títulos. Archivo protegido e inmutable. |
-| [skills/estilo.md](skills/estilo.md) | Norma editorial obligatoria: estructura, redacción, Markdown, tipografía, espaciado, sangrías, tablas, diagramas, código fuente, lenguajes, formatos técnicos, fórmulas, fuentes y control de calidad. |
-| [skills/editar-y-exportar.md](skills/editar-y-exportar.md) | Estructura técnica, comandos, exportación desde un fork y GitHub Actions. |
+| [Programa oficial](skills/contenido.md) | Bloques, numeración, títulos y alcance de cada tema. |
+| [Guía editorial](skills/estilo.md) | Reglas obligatorias de redacción, estructura, diagramas, fuentes, maquetación y control de calidad. |
+| [Guía de edición y exportación](skills/editar-y-exportar.md) | Dependencias, comandos, exportación desde un fork y GitHub Actions. |
+| [README.md](README.md) | Autoría del Grupo TAI AGE, enlaces a la web y Telegram, licencias, mapa del material y descarga de los PDF. Es el único README del repositorio. |
 
-Antes de crear, ampliar, corregir o revisar material de `apuntes/`, es obligatorio **leer íntegramente y aplicar `skills/estilo.md`**, incluido su apartado 21 si se trata de tests, supuestos o resúmenes. Consultar `skills/contenido.md` en modo de solo lectura. Para exportar o reorganizar los generadores, seguir `skills/editar-y-exportar.md`.
+`skills/contenido.md` se consulta en modo de solo lectura y se conserva intacto, incluida su ruta. Copia literalmente la numeración y los títulos oficiales, con su puntuación y capitalización. Las correcciones del material se hacen en los archivos de estudio correspondientes.
 
-`skills/estilo.md` es la única fuente de criterios editoriales del proyecto. No debe sustituirse por convenciones genéricas, preferencias del agente, formatos de otros proyectos o configuraciones particulares de un tema. Si se solicita expresamente una modificación general del estilo, actualizar la guía y aplicarla de forma coherente; no introducir excepciones silenciosas. En caso de conflicto entre una convención histórica y la guía vigente, aplicar la guía vigente, sin alterar hechos ni el programa oficial.
+Antes de editar cualquier material de estudio, lee íntegramente la guía editorial vigente. Aplica también el apartado 21 a tests, supuestos y resúmenes. La guía es la única referencia para los criterios editoriales. Si el usuario solicita un cambio general de criterio, actualiza la guía y aplica el cambio de forma coherente.
 
-## 3. Protección del programa oficial
+## 2. Qué editar y dónde
 
-`skills/contenido.md` es **INMUTABLE**. Está prohibido editar, sobrescribir, regenerar, renombrar, mover, eliminar o reordenar el archivo, incluso para corregir erratas o normalizar formatos. Su contenido únicamente se consulta para determinar qué materia desarrollar y cómo identificar cada tema.
+| Volumen | Archivos fuente | Generador |
+| --- | --- | --- |
+| Apuntes | `apuntes/bloque-*/tema-NN.md`. Un Markdown por tema. | [apuntes.py](scripts/pdf/apuntes.py) |
+| Test | `apuntes/tests/bloque-NN-tema-NN.md`. El cuestionario y su solucionario están en el mismo archivo. | [tests.py](scripts/pdf/tests.py) |
+| Supuestos prácticos | `apuntes/practico/supuesto-NN-enunciado.md` y `apuntes/practico/supuesto-NN-solucion.md`. Casos de la opción de Desarrollo. | [supuestos.py](scripts/pdf/supuestos.py) |
+| Resúmenes | `apuntes/resumenes/bloque-NN/tema-NN.json`. Una ficha de dos páginas A4 por tema. | [resumenes.py](scripts/pdf/resumenes.py) |
 
-Si se solicita un cambio incompatible con esta protección, detener esa operación y explicar la limitación. Las ampliaciones y correcciones académicas se realizan en los apuntes correspondientes, nunca en el programa canónico. Esta protección es una instrucción obligatoria del proyecto, no una regla de permisos técnicos de GitHub.
+- [recursos/](recursos/) reúne la hoja CSS común, las imágenes, los iconos y los ejemplos editables. Conserva rutas y enlaces al editar.
+- [motor_markdown.py](scripts/pdf/motor_markdown.py) comparte el procesamiento de Markdown, Mermaid e índices entre Apuntes, Test y Supuestos prácticos. Resúmenes se genera a partir de JSON. [programa.py](scripts/pdf/programa.py) mantiene el recuento de temas por bloque para validar los inventarios.
+- [scripts/pdf/estilo/](scripts/pdf/estilo/) concentra los elementos compartidos de los PDF. Mantén la atribución al Grupo TAI AGE y sus enlaces en consonancia con el README y el apartado 4.4 de la guía editorial.
+- [todos.py](scripts/pdf/todos.py) coordina los cuatro generadores. [exportar_pdf.py](scripts/exportar_pdf.py) conserva la entrada anterior para los tres volúmenes de Markdown.
 
-## 4. Procedimiento obligatorio de trabajo
+## 3. Edición y revisión del material
 
-1. **Consultar:** leer `skills/estilo.md`, comprobar el título y número en `skills/contenido.md` y revisar el archivo objetivo y los temas relacionados cuando existan.
-2. **Preparar:** delimitar el alcance del cambio; priorizar la exactitud jurídica y técnica. Contrastar hechos, normas, versiones y referencias con fuentes oficiales cuando proceda. No inventar datos ni atribuir carácter oficial a materiales no verificados.
-3. **Redactar y maquetar:** cumplir todas las convenciones de la guía vigente. Mantener una publicación coherente: un archivo por tema, jerarquía, estilo académico, espaciados, sangrías, énfasis, tablas y diagramas. Utilizar exactamente la configuración común de Mermaid cuando corresponda y aplicar las reglas específicas del apartado 8 de la guía para cada tipo de diagrama. Aplicar el apartado 7.6 para integrar iconos e imágenes técnicas dentro de los nodos Mermaid, reutilizar los recursos locales y preservar la compatibilidad del visor; no sustituir un diagrama Mermaid por una infografía estática. Respetar las notaciones de flujo, UML, ER/EER, sistemas, redes, direccionamiento IP y seguridad; utilizar formatos editables alternativos si Mermaid no reproduce los símbolos requeridos.
-4. **Integrar materiales:** los documentos aportados por el usuario sirven para completar y contrastar contenido, no forman parte de la bibliografía. Mantener el apartado final de fuentes normativas y oficiales solo en los apuntes completos. No añadir apartados de fuentes a tests, supuestos ni fichas. Para la regulación vigente, usar la norma actual o retirar la referencia derogada sin sustitución; no añadir notas editoriales sobre el cambio. Está absolutamente prohibido incluir fechas editoriales de creación, elaboración, modificación, actualización, revisión, verificación, edición o consulta en cualquier parte de los apuntes, incluidos cabeceras, pies, metadatos y comentarios. Se conservan las fechas que pertenecen a la materia académica.
-5. **Validar:** ejecutar el control de calidad del apartado final de `skills/estilo.md`. Revisar títulos, numeración, duplicidades, enlaces, fuentes, sintaxis y estructura visual. Comprobar especialmente las listas dentro de los nodos, los espacios inseparables, las continuaciones, las conexiones y la semántica de cada notación. Verificar los cálculos y la coherencia de direcciones, prefijos y subredes cuando proceda. En los bloques técnicos es obligatorio aplicar también el control específico de código, lenguajes, formatos, modelos, comandos, protocolos, magnitudes y ejemplos del apartado 19 de la guía; no sustituirlo por una comprobación genérica.
-6. **Guardar y verificar:** limitar los cambios a los archivos autorizados, conservar el trabajo previo, comprobar el resultado guardado y comunicar los cambios y cualquier limitación. No afirmar que se ha comprobado el renderizado o la maquetación A4 si únicamente se ha inspeccionado el código.
+1. **Delimita el cambio.** Comprueba el tema en el programa y revisa cómo encaja en el archivo. Antes de reducir o mover contenido, consulta los tests, fichas y supuestos relacionados. Limita la edición al alcance solicitado y conserva el trabajo previo.
+2. **Ajusta el nivel a TAI.** Cubre el título oficial y explica los conceptos con definiciones claras, distinciones útiles y ejemplos pertinentes. Conserva las condiciones, cifras, excepciones, cálculos y detalles técnicos necesarios para comprender o aplicar la materia. Elimina las repeticiones, las aclaraciones sobre el propio material y la complejidad que quede fuera del nivel requerido.
+3. **Contrasta los hechos.** Usa fuentes primarias y normativa vigente cuando proceda. Los documentos aportados por el usuario sirven para orientar y contrastar la revisión. Reserva el apartado final «Fuentes normativas y oficiales» para los apuntes completos y cita en él únicamente fuentes oficiales. Conserva las fechas que forman parte de la materia y deja las fechas editoriales en el historial de Git.
+4. **Comprueba los recursos visuales y técnicos.** Aplica la configuración común de Mermaid y las reglas de integración de imágenes e iconos del apartado 7.6. Usa la notación del apartado 8 que corresponda a cada diagrama y recurre a un formato editable compatible si Mermaid carece de los símbolos necesarios.
+5. **Valida el resultado.** Aplica los controles del apartado 20 y, cuando corresponda, del apartado 19 para bloques técnicos y del apartado 21 para material complementario. Comprueba los títulos, la numeración, las rutas, las anclas y la coherencia entre apuntes, fichas, preguntas y claves cuando el cambio los afecte. Revisa el diff y comunica las comprobaciones realizadas y las limitaciones.
 
-La validación no es opcional. Si algún requisito no puede comprobarse por una limitación técnica, identificarlo explícitamente al informar al usuario. No presentar un resultado parcial como una comprobación completa.
+## 4. Validación y exportación
 
-## 5. Estructura del repositorio
+Las dependencias de Python están en [requirements.txt](requirements.txt). La guía de edición y exportación documenta el resto de la instalación.
 
-- `README.md`: único README del repositorio. Contiene autoría, nota y recomendación del autor, mapa del material y acceso a los PDF. No crear README en subdirectorios.
-- `apuntes/bloque-*/`: temas completos; `apuntes/tests/`: cuestionarios por tema; `apuntes/practico/`: supuestos de Desarrollo y claves; `apuntes/resumenes/`: 34 fichas JSON de dos páginas A4 por tema.
-- `skills/`: programa protegido, norma editorial y guía de edición y exportación.
-- `recursos/`: hoja CSS, recursos visuales y ejemplos editables.
-- `scripts/pdf/`: un generador independiente por volumen (`apuntes.py`, `resumenes.py`, `supuestos.py` y `tests.py`); `todos.py` los invoca sin mezclar su lógica. El motor y el estilo compartidos permanecen separados.
-- `requirements.txt`: dependencias de Python de los cuatro generadores. `dist/`: salida local de los PDF, no versionada.
+- Si cambias un test, ejecuta `python -m scripts.pdf.validar_tests` desde la raíz. Comprueba aparte la exactitud de las respuestas y la concordancia de las claves con las opciones.
+- Si cambias contenido o un generador, ejecuta el generador del volumen afectado con `python -m scripts.pdf <volumen>`, usando `apuntes`, `tests`, `supuestos` o `resumenes`. Para cambios del motor, dependencias o estilo compartido, ejecuta `python -m scripts.pdf` para generar los cuatro.
+- Revisa las páginas afectadas en el PDF. Comprueba la legibilidad y la distribución en A4 según el volumen y el apartado 21.4 de la guía. Si la exportación o la inspección visual quedan pendientes, indícalo expresamente.
+- La salida predeterminada es `dist/`, excluida de Git. Para cambios exclusivamente documentales, basta con revisar el diff, los enlaces y las referencias a rutas y comandos.
 
-Para exportar todo, usar `python -m scripts.pdf`. GitHub Actions ejecuta un único workflow que genera los cuatro PDF y publica cuatro artefactos independientes. Si cambia un generador, el motor o la maquetación, comprobar el resultado por el comando documentado. Los cambios exclusivamente documentales no requieren regenerar los PDF.
-
-Conservar enlaces y estructura. No alterar otros materiales ni reorganizar rutas fuera del alcance autorizado.
-
-## 6. Mantenimiento de las instrucciones
-
-Los agentes deben seguir la versión vigente de `skills/estilo.md` en cada intervención, no una copia desactualizada ni una selección parcial de sus reglas. La guía puede modificarse por indicación expresa del usuario; cualquier modificación editorial debe preservar la coherencia del conjunto y la protección de `skills/contenido.md`.
-
-No incorporar instrucciones editoriales alternativas a este archivo: las normas concretas de estilo pertenecen a `skills/estilo.md`.
+[Exportar los cuatro PDF A4 de TAI](.github/workflows/exportar-pdf.yml) es el workflow de GitHub Actions. Se puede ejecutar manualmente o mediante un push que coincida con sus filtros de rutas. Valida el banco de tests antes de exportar y publica un artefacto por volumen. El [README](README.md#descargar-los-cuatro-pdf) documenta la descarga y la [guía de exportación](skills/editar-y-exportar.md) describe la ejecución local y desde un fork.
