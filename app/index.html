@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Autoevaluación TAI</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="app-header">
+  <h1>Autoevaluación TAI</h1>
+  <p class="subtitle">Tests de la oposición al Cuerpo de Técnicos Auxiliares de Informática (TAI)</p>
+</header>
+
+<main id="app">
+
+  <section id="setup-screen" class="screen">
+    <h2>Configura tu test</h2>
+
+    <div class="field">
+      <label for="bloque-select">Bloque</label>
+      <select id="bloque-select">
+        <option value="">Todos los bloques</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>Temas</label>
+      <div id="tema-list" class="tema-list"></div>
+      <div class="tema-actions">
+        <button type="button" id="select-all-temas">Seleccionar todos</button>
+        <button type="button" id="select-none-temas">Ninguno</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="num-preguntas">Número de preguntas</label>
+      <select id="num-preguntas">
+        <option value="10">10</option>
+        <option value="25">25</option>
+        <option value="50" selected>50</option>
+        <option value="100">100</option>
+        <option value="all">Todas las disponibles</option>
+      </select>
+    </div>
+
+    <p id="setup-info" class="info"></p>
+    <p id="setup-error" class="error" hidden></p>
+
+    <button type="button" id="start-btn" class="primary">Comenzar test</button>
+  </section>
+
+  <section id="quiz-screen" class="screen" hidden>
+    <div class="quiz-header">
+      <span id="quiz-progress"></span>
+      <button type="button" id="finish-early-btn" class="secondary">Terminar ahora</button>
+    </div>
+    <div id="question-container"></div>
+    <div class="quiz-nav">
+      <button type="button" id="prev-btn" class="secondary">Anterior</button>
+      <button type="button" id="next-btn" class="primary">Siguiente</button>
+    </div>
+  </section>
+
+  <section id="result-screen" class="screen" hidden>
+    <h2>Resultado</h2>
+    <div id="result-summary" class="result-summary"></div>
+    <h3>Repaso de fallos y preguntas en blanco</h3>
+    <div id="review-list"></div>
+    <button type="button" id="restart-btn" class="primary">Hacer otro test</button>
+  </section>
+
+</main>
+
+<footer class="app-footer">
+  <p>Datos generados a partir de <code>apuntes/tests/*.md</code>. Esta app no modifica el material original.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
