@@ -26,6 +26,8 @@ def main(argv=None):
     parser.add_argument("--chromium", help="Ejecutable de Chromium para los PDF de Markdown.")
     parser.add_argument("--directorio-fuentes", type=Path,
                         help="Directorio de fuentes para los resúmenes.")
+    parser.add_argument("--sin-cuadricula", action="store_true",
+                        help="No dibujar la cuadricula.")
     args = parser.parse_args(argv)
     salida = args.directorio_salida.resolve()
     if salida.suffix.lower() == ".pdf":
@@ -43,6 +45,8 @@ def main(argv=None):
                        "--directorio-salida", str(pendientes)]
             if args.sin_nota_portada:
                 comando.append("--sin-nota-portada")
+            if args.sin_cuadricula:
+                comando.append("--sin-cuadricula")
             if grupo == "resumenes":
                 if args.directorio_fuentes:
                     comando.extend(("--directorio-fuentes", str(args.directorio_fuentes.resolve())))
