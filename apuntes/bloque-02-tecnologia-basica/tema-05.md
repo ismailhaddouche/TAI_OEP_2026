@@ -189,14 +189,14 @@ Un <u>SGBD orientado a objetos</u> (SGBDOO, Object-Oriented Database Management 
 
 | Concepto | Qué representa |
 | --- | --- |
-| Identificador de objeto (OID, Object Identifier) | Identidad estable durante la vida del objeto e independiente de los atributos. Dos objetos con los mismos valores pueden tener OID distintos. |
+| Identificador de objeto (OID, Object Identifier) | El gestor lo genera para identificar de forma única al objeto. Permanece estable durante su vida y es independiente de los valores de sus atributos. |
 | Estado y comportamiento | Valores de los atributos y operaciones asociadas al tipo o clase. |
 | Encapsulación | Agrupa estado y comportamiento tras una interfaz. |
 | Herencia y polimorfismo | Permiten especializar tipos y usar una interfaz común con comportamientos distintos. |
 | Persistencia | Los objetos se conservan entre ejecuciones del programa. |
 | Referencia | Vínculo a otro objeto que permite recorrer sus relaciones. |
 
-Un empleado puede apuntar al objeto Departamento. Si cambia el nombre del departamento, su identidad permanece y la referencia sigue siendo válida.
+Dos objetos con los mismos valores pueden tener OID distintos. Un empleado puede apuntar al objeto Departamento. Si cambia el nombre del departamento, su identidad permanece y la referencia sigue siendo válida.
 
 ### 4.2. Componentes y lenguajes de objetos
 

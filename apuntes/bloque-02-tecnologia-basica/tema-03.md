@@ -949,7 +949,7 @@ La **serialización** convierte una estructura de datos en una representación q
 
 #### 4.2.1. CSV
 
-**CSV** (Comma-Separated Values) representa tablas en texto. El RFC 4180 describe la coma como separador, el salto CRLF y la cabecera opcional. Los campos con comas van entre comillas dobles y las comillas internas se duplican. En **TSV**, el separador es el tabulador.
+**CSV** (Comma-Separated Values) representa tablas en texto. El RFC 4180 describe la coma como separador, CRLF como salto de línea entre registros y la cabecera como opcional. Si un campo contiene comas, comillas dobles o un salto de línea, se encierra entre comillas dobles. Cada comilla doble del contenido se escribe dos veces. En **TSV**, el separador es el tabulador.
 
 ```csv
 id,nombre,activo

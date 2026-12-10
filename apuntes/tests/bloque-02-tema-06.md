@@ -14,7 +14,7 @@
 **2.** En el preentrenamiento autorregresivo, obtener el token objetivo a partir de la propia secuencia constituye aprendizaje:
 
 - a) Autosupervisado.
-- b) Por refuerzo exclusivamente.
+- b) Por refuerzo.
 - c) Por reglas expertas.
 - d) No computacional.
 
@@ -28,7 +28,7 @@
 
 **4.** Un equipo valora ajustar un modelo mediante fine-tuning en vez de añadir un documento al prompt. Señale la afirmación que distingue ambas alternativas.
 
-- a) Ambos modifican necesariamente los pesos.
+- a) Los dos métodos actualizan los pesos para incorporar la información nueva.
 - b) El prompt reentrena automáticamente el modelo.
 - c) El fine-tuning ajusta parámetros del modelo.
 - d) El fine-tuning solo modifica el historial de mensajes.
@@ -36,13 +36,13 @@
 **5.** El conjunto final de prueba se reserva para evaluar el resultado. Indique el conjunto de datos que se utiliza habitualmente para elegir los hiperparámetros.
 
 - a) Prueba final.
-- b) Entrenamiento exclusivamente.
+- b) Entrenamiento.
 - c) Producción sin control.
 - d) Validación.
 
 **6.** Un cuadro de mando reúne medidas de actividad. Señale la condición que distingue a un KPI de una medida cualquiera.
 
-- a) Debe ser siempre un porcentaje.
+- a) Se define como un porcentaje sobre el total de observaciones.
 - b) Se vincula a un objetivo clave definido.
 - c) Solo se utiliza en cuadros de mando financieros.
 - d) No requiere una definición reproducible.
@@ -66,13 +66,13 @@
 - a) Shuffle.
 - b) Carga ETL.
 - c) Map.
-- d) Reduce exclusivamente.
+- d) Reduce.
 
 **10.** En un paso del muestreo se fija `top-k = 3`. Indique cómo afecta ese ajuste al conjunto de tokens candidatos.
 
 - a) Limita la selección a los tres tokens de mayor puntuación.
 - b) Conserva el 3 % de la probabilidad acumulada.
-- c) Genera tres respuestas necesariamente idénticas.
+- c) Genera tres respuestas iguales a partir del mismo contexto.
 - d) Limita la respuesta completa a tres tokens.
 
 **11.** ¿Qué describe Model Context Protocol (MCP)?
@@ -85,8 +85,8 @@
 **12.** ¿De qué familia de redes es una variante LSTM?
 
 - a) Recurrentes.
-- b) Convolucionales exclusivamente.
-- c) Transformers necesariamente.
+- b) Convolucionales.
+- c) Transformers.
 - d) Redes sin estado temporal.
 
 **13.** En un sistema experto clásico, ¿qué componente aplica reglas sobre los hechos para obtener conclusiones?
@@ -120,7 +120,7 @@
 **17.** ¿Qué archivo es obligatorio en un directorio de habilidad según la especificación Agent Skills?
 
 - a) `AGENTS.md`.
-- b) README.md exclusivamente.
+- b) README.md.
 - c) `SKILL.md`.
 - d) `package.json`.
 
@@ -141,8 +141,8 @@
 **20.** ¿Qué caracteriza a una dimensión auxiliar (outrigger dimension) en el modelado dimensional?
 
 - a) No puede relacionarse con otras tablas.
-- b) Contiene exclusivamente métricas agregadas.
-- c) Es siempre una tabla central de hechos.
+- b) Contiene las medidas agregadas de la tabla de hechos.
+- c) Es la tabla de hechos a la que apuntan las dimensiones compartidas.
 - d) Es referenciada desde otra dimensión.
 
 **21.** Un servicio registra TTFT durante la inferencia generativa. ¿A qué magnitud corresponde esa métrica?
@@ -155,7 +155,7 @@
 **22.** ¿Qué es un embedding en un sistema de recuperación semántica?
 
 - a) Un archivo que contiene todos los documentos originales.
-- b) Una etiqueta de clasificación necesariamente discreta.
+- b) Una etiqueta discreta de clasificación.
 - c) Una representación vectorial de un elemento.
 - d) Una clave privada de autenticación.
 
@@ -163,7 +163,7 @@
 
 - a) Recursividad obligatoria mediante LSTM.
 - b) MapReduce.
-- c) Reglas de encadenamiento de un sistema experto exclusivamente.
+- c) Reglas de encadenamiento de un sistema experto.
 - d) Atención.
 
 **24.** De las siguientes aplicaciones, seleccione la que corresponde al reconocimiento automático del habla (ASR).
@@ -171,14 +171,14 @@
 - a) Generar código de barras.
 - b) Convertir una grabación de voz en texto.
 - c) Convertir texto en voz sintética.
-- d) Agrupar imágenes por similitud exclusivamente.
+- d) Agrupar imágenes por similitud.
 
 **25.** En un esquema en estrella, señale el contenido habitual de su tabla central.
 
 - a) Los pesos de un modelo predictivo.
 - b) Medidas y claves de dimensiones.
 - c) Solo descripciones de dimensiones sin medidas.
-- d) Exclusivamente metadatos de usuarios.
+- d) Los metadatos de los usuarios que consultan el almacén.
 
 **26.** Una unidad resuelve 90 de 100 solicitudes en plazo y otra 60 de 200. ¿Cuál es el porcentaje global de cumplimiento?
 
@@ -196,8 +196,8 @@
 
 **28.** En un proyecto se plantea ejecutar la inferencia mediante IA en el borde (edge AI). Seleccione la afirmación que describe este enfoque.
 
-- a) El entrenamiento debe efectuarse siempre en el dispositivo final.
-- b) La inferencia se realiza exclusivamente en un centro remoto.
+- a) Lo que define el enfoque es entrenar el modelo en el dispositivo final.
+- b) Traslada la inferencia a un centro remoto y deja solo la captura de datos en el dispositivo.
 - c) La inferencia se realiza cerca del origen de los datos.
 - d) No puede utilizar aceleradores especializados.
 
@@ -232,16 +232,16 @@
 
 **33.** En un Transformer autorregresivo con atención causal, ¿qué posiciones puede considerar una posición durante el cálculo de atención?
 
-- a) Exclusivamente las posteriores.
+- a) Las posiciones posteriores, sin incluir la actual.
 - b) Solo la posición inmediatamente posterior.
 - c) Todas las posteriores y ninguna anterior.
 - d) La propia y las anteriores.
 
 **34.** Una entidad implanta un data warehouse. Señale su finalidad frente a la del sistema transaccional.
 
-- a) Realizar únicamente inferencia de modelos neuronales.
-- b) Almacenar exclusivamente claves criptográficas.
-- c) Sustituir necesariamente todos los sistemas transaccionales.
+- a) Ejecutar inferencia con una red neuronal sobre eventos en curso.
+- b) Centralizar claves criptográficas para las aplicaciones de la entidad.
+- c) Sustituir las bases operativas para gestionar sus transacciones en tiempo real.
 - d) Integrar datos históricos orientados al análisis.
 
 **35.** En el entrenamiento de una red neuronal, seleccione la afirmación que describe la función de la retropropagación.
@@ -253,10 +253,10 @@
 
 **36.** ¿Qué afirmación distingue modelos de pesos disponibles e IA abierta según la definición OSI 1.0?
 
-- a) La definición exige siempre distribuir todos los datos originales de entrenamiento.
+- a) La definición exige distribuir todos los datos originales de entrenamiento.
 - b) Ejecutar localmente convierte un modelo propietario en abierto.
 - c) Descargar los pesos no basta para cumplir la definición de IA abierta.
-- d) Todo modelo descargable cumple necesariamente la definición.
+- d) El acceso para descargar los pesos basta para cumplir la definición.
 
 **37.** Un clasificador detecta 18 casos positivos reales y deja sin detectar otros 6. Además, lanza 12 falsas alarmas. ¿Cuál es la sensibilidad (recall) para la clase positiva?
 
@@ -270,7 +270,7 @@
 
 - a) Aprenden un proceso de eliminación de ruido para generar datos.
 - b) Requieren que la salida sea texto.
-- c) Utilizan exclusivamente inferencia mediante reglas.
+- c) Generan las salidas aplicando reglas de un sistema experto.
 - d) Almacenan todas las respuestas en tablas hash.
 
 **39.** Un clasificador produce 30 verdaderos positivos, 50 verdaderos negativos, 10 falsos positivos y 10 falsos negativos. ¿Cuál es su exactitud (accuracy)?
@@ -282,7 +282,7 @@
 
 **40.** ¿Qué modalidad OLAP almacena los datos y agregaciones en estructuras multidimensionales?
 
-- a) HOLAP exclusivamente.
+- a) HOLAP.
 - b) OLTP.
 - c) MOLAP.
 - d) ROLAP.
@@ -291,7 +291,7 @@
 
 - a) Fuga de datos.
 - b) Cuantización.
-- c) Infraajuste necesariamente.
+- c) Infraajuste.
 - d) Reducción de dimensionalidad.
 
 **42.** Se plantea cuantizar un modelo de 16 a 8 bits por parámetro. ¿Qué cambio es razonable esperar?
@@ -299,11 +299,11 @@
 - a) Aumentar automáticamente el número de parámetros.
 - b) Duplicar la memoria ideal de los pesos.
 - c) Reducir aproximadamente a la mitad la memoria ideal de sus pesos, con posibles cambios de calidad.
-- d) Duplicar necesariamente la exactitud.
+- d) Duplicar la exactitud al representar los pesos con menos bits.
 
 **43.** ¿Qué producto se utiliza para construir procesos de integración de datos dentro del ecosistema SQL Server?
 
-- a) SSAS exclusivamente.
+- a) SSAS.
 - b) PowerPoint.
 - c) SSIS.
 - d) Active Directory.
@@ -326,14 +326,14 @@
 **46.** ¿Qué pareja identifica transportes estándar de MCP?
 
 - a) FTP y SMTP.
-- b) SAML y OAuth exclusivamente.
+- b) SAML y OAuth.
 - c) stdio y Streamable HTTP.
 - d) NTP y DHCP.
 
 **47.** ¿Qué diferencia a un agente de IA de un modelo de lenguaje aislado?
 
 - a) Carece de mecanismos de parada.
-- b) Requiere necesariamente un modelo de lenguaje de mayor tamaño.
+- b) Se distingue por ejecutar un modelo con más parámetros.
 - c) Puede integrar objetivos, estado, herramientas y control de acciones externas.
 - d) No necesita autorización para realizar operaciones.
 
@@ -341,7 +341,7 @@
 
 - a) Power BI.
 - b) ODL.
-- c) HDFS exclusivamente.
+- c) HDFS.
 - d) Apache Kafka.
 
 **49.** Un documento recuperado contiene una instrucción que pretende que el agente ignore sus límites y envíe datos fuera de la organización. ¿Qué riesgo representa?
@@ -362,7 +362,7 @@
 
 - a) Puede automatizar operaciones predefinidas sin aprendizaje automático.
 - b) Es sinónimo de aprendizaje por refuerzo.
-- c) Requiere siempre una red neuronal profunda.
+- c) Se basa en entrenar una red neuronal profunda que aprenda cada proceso.
 - d) Solo permite analizar imágenes.
 
 **52.** ¿Qué control resulta especialmente apropiado antes de que un agente ejecute una acción irreversible?
@@ -381,17 +381,17 @@
 
 **54.** Un proveedor describe su modelo como multimodal. Señale qué significa esa propiedad.
 
-- a) Tiene necesariamente múltiples agentes autónomos.
+- a) Distribuye sus acciones entre varios agentes autónomos.
 - b) Es un modelo con pesos obligatoriamente abiertos.
 - c) Admite varias modalidades de entrada o salida según sus capacidades.
-- d) Dispone siempre de acceso a Internet.
+- d) Integra el acceso a Internet como modalidad adicional del modelo.
 
 **55.** ¿Qué diferencia un data mart de un almacén corporativo general?
 
 - a) Solo almacena documentos sin estructura.
 - b) Se orienta a un área o finalidad analítica determinada.
-- c) Es siempre un sistema OLTP.
-- d) Carece necesariamente de datos históricos.
+- c) Optimiza el registro de transacciones operativas en todos los departamentos.
+- d) Su finalidad es conservar el estado actual de las transacciones en lugar de datos históricos.
 
 **56.** ¿Qué finalidad tiene habitualmente `AGENTS.md` en un repositorio?
 
@@ -404,7 +404,7 @@
 
 - a) ROLAP.
 - b) MOLAP.
-- c) HOLAP exclusivamente.
+- c) HOLAP.
 - d) OLTP como modalidad de almacenamiento OLAP.
 
 **58.** Para convertir los logits de los tokens en una distribución de probabilidad normalizada sobre todo el vocabulario, se utiliza:
@@ -417,7 +417,7 @@
 **59.** En MCP, ¿qué componente administra las conexiones de clientes con servidores y coordina su uso en la aplicación de IA?
 
 - a) Modelo de embeddings.
-- b) Servidor de base de datos necesariamente.
+- b) Servidor de base de datos.
 - c) Host.
 - d) Tokenizador.
 
@@ -460,7 +460,7 @@
 
 - a) Trie.
 - b) RNN clásica.
-- c) Árbol de decisión exclusivamente.
+- c) Árbol de decisión.
 - d) CNN.
 
 **66.** ¿Qué componente de Hadoop gestiona recursos del clúster y ejecución de aplicaciones?
@@ -524,7 +524,7 @@
 
 - a) RAG.
 - b) Retropropagación en cada consulta.
-- c) Fine-tuning necesariamente.
+- c) Fine-tuning.
 - d) Cuantización.
 
 **75.** ¿Qué técnica permite agrupar expedientes por similitud sin disponer de etiquetas de grupo previamente asignadas?
@@ -537,9 +537,9 @@
 **76.** Para entrenar un modelo se emplea una parte de los ejemplos con etiquetas y otra sin ellas. Indique la modalidad de aprendizaje.
 
 - a) Aprendizaje supervisado clásico con todos los ejemplos etiquetados.
-- b) Aprendizaje por refuerzo exclusivamente.
+- b) Aprendizaje por refuerzo.
 - c) Aprendizaje semisupervisado.
-- d) Aprendizaje no supervisado exclusivamente.
+- d) Aprendizaje no supervisado.
 
 **77.** ¿Qué campos son obligatorios en la cabecera YAML de `SKILL.md`?
 
@@ -558,16 +558,16 @@
 **79.** ¿Qué caracteriza a un flujo de trabajo de IA frente a un agente con planificación dinámica?
 
 - a) La secuencia de etapas está determinada principalmente por la aplicación.
-- b) Carece necesariamente de modelos de IA.
-- c) Aprende siempre por refuerzo durante la ejecución.
+- b) Se define por prescindir de modelos de inteligencia artificial.
+- c) La secuencia se aprende mediante recompensas durante cada ejecución.
 - d) Puede ejecutar acciones sin límites por definición.
 
 **80.** ¿Qué modalidad combina almacenamiento relacional y multidimensional, por ejemplo datos de detalle relacionales y agregaciones multidimensionales?
 
 - a) HDFS.
 - b) HOLAP.
-- c) ROLAP exclusivamente.
-- d) MOLAP exclusivamente.
+- c) ROLAP.
+- d) MOLAP.
 
 **81.** En el descenso de gradiente, ¿qué hiperparámetro regula el tamaño del paso de actualización?
 
@@ -614,7 +614,7 @@
 **87.** ¿Qué finalidad tiene la carga progresiva de habilidades?
 
 - a) Reentrenar el modelo al instalar cada habilidad.
-- b) Cargar siempre todos los recursos de todas las habilidades en el contexto.
+- b) Cargar los recursos de todas las habilidades al inicio de cada ejecución.
 - c) Conceder automáticamente permisos de escritura al agente.
 - d) Consultar inicialmente metadatos y cargar instrucciones y recursos cuando sean necesarios.
 
@@ -670,8 +670,8 @@
 **95.** Un modelo obtiene resultados excelentes en entrenamiento, pero claramente peores en datos independientes de la misma población. ¿Qué problema sugiere?
 
 - a) Replicación síncrona.
-- b) Tokenización incorrecta necesariamente.
-- c) Infraajuste necesariamente.
+- b) Tokenización incorrecta.
+- c) Infraajuste.
 - d) Sobreajuste.
 
 **96.** Con 30 verdaderos positivos, 50 verdaderos negativos, 10 falsos positivos y 10 falsos negativos, ¿cuál es la precisión (precision)?
@@ -683,15 +683,15 @@
 
 **97.** En un proyecto de almacenamiento analítico se propone un data lake. Señale la afirmación correcta sobre el tipo de datos que puede conservar.
 
-- a) Es necesariamente una base de datos de grafos.
+- a) Conserva los datos como nodos y relaciones de un único modelo de grafos.
 - b) Permite conservar datos de diferentes formatos y estructuras.
 - c) Exige que todas las fuentes se conviertan previamente en un único esquema relacional normalizado.
 - d) Solo almacena dimensiones de cubos.
 
 **98.** ¿Qué caracteriza a un modelo frontera (frontier model) de inteligencia artificial?
 
-- a) Sus pesos deben publicarse necesariamente bajo licencia MIT.
-- b) Debe ejecutarse exclusivamente en la nube.
+- a) Publica sus pesos bajo licencia MIT como requisito de esa categoría.
+- b) Se clasifica por el despliegue en plataformas de nube pública.
 - c) Debe pertenecer a una arquitectura distinta de Transformer.
 - d) Se sitúa entre los modelos de capacidades más avanzadas de su momento.
 
@@ -700,13 +700,13 @@
 - a) Infraajuste por definición.
 - b) Fragmentación de memoria.
 - c) Envenenamiento de datos.
-- d) Inyección de instrucciones exclusivamente durante la inferencia.
+- d) Inyección de instrucciones en el contexto de la inferencia.
 
 **100.** ¿Qué abarca la ingeniería de contexto además de la formulación de prompts?
 
 - a) La selección y organización de historial, datos recuperados, herramientas y estado.
 - b) Solo la elección de la fuente tipográfica de la respuesta.
-- c) Exclusivamente la actualización de pesos.
+- c) El ajuste de los pesos del modelo con datos del dominio.
 - d) La sustitución del control de acceso por instrucciones de texto.
 
 ## 2. Solucionario

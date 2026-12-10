@@ -23,7 +23,7 @@
 - a) WS-BPEL 2.0.
 - b) WS-Addressing.
 - c) WSDL 2.0.
-- d) BPMN exclusivamente.
+- d) BPMN.
 
 **4.** ¿Qué combinación de estilo y uso de un binding SOAP en WSDL 1.1 trata el cuerpo como documento y usa el esquema en vez de las reglas de codificación SOAP?
 
@@ -42,7 +42,7 @@
 **6.** ¿Qué organismo mantiene BPMN?
 
 - a) OMG.
-- b) OASIS exclusivamente.
+- b) OASIS.
 - c) ECMA.
 - d) IETF.
 
@@ -69,7 +69,7 @@
 
 **10.** En un diseño se asigna a un componente la coordinación del flujo; en otro, los participantes colaboran sin ese coordinador. Señale la opción que distingue la orquestación de la coreografía.
 
-- a) La coreografía exige siempre un coordinador global.
+- a) En la coreografía un coordinador central dirige a los participantes.
 - b) Ambas son protocolos de transporte.
 - c) La orquestación solo utiliza UDP.
 - d) La orquestación utiliza un coordinador; la coreografía distribuye la coordinación entre participantes.
@@ -107,19 +107,19 @@
 - a) Stub de CORBA.
 - b) Resolver.
 - c) Broker.
-- d) Serializer exclusivamente.
+- d) Serializer.
 
 **16.** ¿Qué lenguaje de CORBA describe interfaces independientes del lenguaje de implementación?
 
 - a) CQL.
 - b) OQL.
 - c) IDL.
-- d) WSDL exclusivamente.
+- d) WSDL.
 
 **17.** Una aplicación publica un intermediario al que se conectan los clientes externos; este actúa en nombre de los servidores internos y les reenvía las peticiones. Se trata de un:
 
 - a) Proxy inverso.
-- b) Stub local exclusivamente.
+- b) Stub local.
 - c) Proxy directo del cliente.
 - d) Controlador JDBC.
 
@@ -127,8 +127,8 @@
 
 - a) Servidor de aplicaciones.
 - b) Controlador de dominio.
-- c) Servidor de archivos exclusivamente.
-- d) Servidor DNS exclusivamente.
+- c) Servidor de archivos.
+- d) Servidor DNS.
 
 **19.** ¿Qué tecnología emplea registros distribuidos de eventos organizados en particiones?
 
@@ -197,14 +197,14 @@
 
 - a) If-Modified-Since.
 - b) If-Match.
-- c) If-None-Match exclusivamente como condición de coincidencia.
+- c) If-None-Match.
 - d) Last-Modified.
 
 **29.** La garantía de una cola contempla que un mensaje pueda llegar repetido, pero excluye que se pierda dentro de las condiciones cubiertas. Identifique esa semántica de entrega.
 
 - a) Exactly-once como ausencia de duplicados en el ámbito garantizado.
 - b) At-least-once.
-- c) Best effort exclusivamente.
+- c) Best effort.
 - d) At-most-once.
 
 **30.** ¿Cuál de estos métodos HTTP es seguro e idempotente por su semántica estándar?
@@ -232,7 +232,7 @@
 
 - a) ORM.
 - b) Compilador JIT.
-- c) Registro UDDI exclusivamente.
+- c) Registro UDDI.
 - d) Balanceador de carga.
 
 **34.** ¿Qué extensión WS-* expresa requisitos y capacidades mediante políticas?
@@ -245,7 +245,7 @@
 **35.** ¿Qué herramienta representa interactivamente la descripción de una API OpenAPI?
 
 - a) JConsole.
-- b) Wireshark exclusivamente.
+- b) Wireshark.
 - c) Swagger UI.
 - d) Apache Maven.
 
@@ -254,7 +254,7 @@
 - a) OpenAPI.
 - b) WS-Policy.
 - c) OpenID Connect.
-- d) Kerberos exclusivamente.
+- d) Kerberos.
 
 **37.** ¿Qué cabecera identifica históricamente la acción en el binding HTTP de SOAP 1.1?
 
@@ -300,8 +300,8 @@
 
 **43.** En una llamada gRPC tanto el cliente como el servidor deben poder enviar varios mensajes, cada uno a través de su propio flujo. Seleccione la modalidad correspondiente.
 
-- a) Client streaming exclusivamente.
-- b) Server streaming exclusivamente.
+- a) Client streaming.
+- b) Server streaming.
 - c) Bidirectional streaming.
 - d) Unary.
 
@@ -377,7 +377,7 @@
 
 **54.** ¿Qué mecanismo permite negociar un protocolo de aplicación durante el establecimiento de TLS?
 
-- a) SNI exclusivamente.
+- a) SNI.
 - b) ALPN.
 - c) ARP.
 - d) OCSP.
@@ -399,16 +399,16 @@
 **57.** Un cliente HTTP abre una petición que el servidor retiene hasta que haya novedades o venza un plazo. Al recibir la respuesta vuelve a abrir otra. Esta técnica se denomina:
 
 - a) Polling periódico de respuesta inmediata.
-- b) RPC unario necesariamente.
+- b) RPC unario.
 - c) Long polling.
 - d) WebSocket como intercambio de tramas.
 
 **58.** ¿Qué diferencia existe entre una capa lógica y un nivel de despliegue (tier)?
 
-- a) Ambos términos exigen siempre idéntica distribución física.
+- a) La capa lógica y el nivel de despliegue coinciden con la misma separación entre equipos.
 - b) Cada capa exige un equipo físico propio.
 - c) La capa agrupa responsabilidades; el nivel separa entornos de ejecución.
-- d) El nivel identifica exclusivamente una interfaz gráfica.
+- d) El nivel identifica la interfaz gráfica y la capa identifica el servidor físico.
 
 **59.** Al diseñar un servicio `stateless`, se establece cómo manejar el estado de una petición a otra. Seleccione la afirmación que describe ese diseño.
 
@@ -422,11 +422,11 @@
 - a) Bulkhead.
 - b) Transactional Outbox.
 - c) Circuit Breaker.
-- d) Retry exclusivamente.
+- d) Retry.
 
 **61.** ¿Qué framework RPC utiliza habitualmente HTTP/2 y Protocol Buffers?
 
-- a) SOAP 1.1 necesariamente.
+- a) SOAP 1.1.
 - b) GraphQL.
 - c) JNDI.
 - d) gRPC.
@@ -510,7 +510,7 @@
 
 **73.** ¿Qué marco de autorización delegada se define originalmente en RFC 6749?
 
-- a) OpenID Connect exclusivamente.
+- a) OpenID Connect.
 - b) OAuth 2.0.
 - c) SAML 2.0.
 - d) TLS 1.3.
@@ -552,17 +552,17 @@
 
 **79.** ¿Qué elemento WS-Security puede transportar un certificado X.509 conforme al perfil correspondiente?
 
-- a) UsernameToken exclusivamente.
+- a) UsernameToken.
 - b) Fault.
 - c) BinarySecurityToken.
 - d) Timestamp.
 
 **80.** El servicio confirma un cambio de negocio y registra un evento pendiente en la misma transacción local. Otro proceso publicará el evento más tarde. Identifique el patrón aplicado.
 
-- a) Event sourcing necesariamente.
+- a) Event sourcing.
 - b) Transactional Outbox.
 - c) API Gateway.
-- d) CQRS necesariamente.
+- d) CQRS.
 
 **81.** ¿Qué mecanismo de compresión de cabeceras utiliza HTTP/2?
 
@@ -582,7 +582,7 @@
 
 - a) EJB.
 - b) JVM.
-- c) ESB necesariamente.
+- c) ESB.
 - d) ORB.
 
 **84.** Una descripción OpenAPI 3.1 repite el mismo esquema en varias operaciones. Indique el elemento donde se puede definir una vez como objeto reutilizable.
@@ -699,7 +699,7 @@
 
 **100.** ¿Qué extensión de seguridad permite firmar o cifrar elementos de un mensaje SOAP con independencia de la protección de cada canal de transporte?
 
-- a) WS-Policy exclusivamente.
+- a) WS-Policy.
 - b) WS-Addressing.
 - c) WS-Security.
 - d) MTOM.

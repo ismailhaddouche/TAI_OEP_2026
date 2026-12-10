@@ -51,7 +51,7 @@
 - a) El Gobierno o cualquiera de las Cámaras.
 - b) Solo el Gobierno.
 - c) Solo el Congreso mediante mayoría absoluta.
-- d) El Defensor del Pueblo y el Ministerio Fiscal exclusivamente.
+- d) El Defensor del Pueblo y el Ministerio Fiscal.
 
 **8.** ¿Quién puede plantear directamente una cuestión de inconstitucionalidad ante el Tribunal Constitucional?
 
@@ -135,7 +135,7 @@
 - a) El Pleno del Tribunal Constitucional.
 - b) El Consejo de Ministros.
 - c) Las Mesas de ambas Cámaras reunidas conjuntamente.
-- d) La Comisión Mixta exclusivamente.
+- d) La Comisión Mixta.
 
 **20.** El Tribunal Constitucional se regula en el siguiente título de la Constitución:
 
@@ -163,7 +163,7 @@
 - a) Desde el día de la deliberación.
 - b) Desde los quince días siguientes al fallo.
 - c) Desde el día siguiente a su publicación en el BOE.
-- d) Desde su notificación al Gobierno exclusivamente.
+- d) Desde su notificación al Gobierno.
 
 **24.** El Gobierno debe presentar los Presupuestos Generales del Estado ante el Congreso al menos:
 
@@ -198,7 +198,7 @@
 - a) Se aprueba el acuerdo.
 - b) Se rechaza porque no hay 176 votos favorables.
 - c) Se rechaza porque las abstenciones se suman a los votos contrarios.
-- d) Debe repetirse necesariamente la votación.
+- d) Debe repetirse la votación para resolver el empate.
 
 **29.** Antes de plantear cuestión de inconstitucionalidad, el órgano judicial oye a las partes y al Ministerio Fiscal por un plazo común de:
 
@@ -280,7 +280,7 @@
 **40.** ¿Quién acredita con su firma el nombramiento del Defensor del Pueblo?
 
 - a) El Rey y el presidente del Gobierno.
-- b) El presidente del Congreso exclusivamente.
+- b) El presidente del Congreso y el presidente de la Comisión Mixta.
 - c) El presidente del Tribunal Constitucional.
 - d) Los presidentes del Congreso y del Senado.
 
@@ -368,12 +368,12 @@
 - c) Nueve años.
 - d) Seis años.
 
-**53.** Transcurridos dos meses desde la interposición del veto del Senado a una ley ordinaria, el Congreso puede levantarlo por:
+**53.** Transcurridos dos meses desde la interposición del veto del Senado a una ley ordinaria, ¿qué mayoría mínima necesita el Congreso para levantarlo?
 
 - a) Mayoría de tres quintos.
 - b) Mayoría de dos tercios.
 - c) Mayoría simple.
-- d) Mayoría absoluta exclusivamente.
+- d) Mayoría absoluta.
 
 **54.** ¿Cuál de las siguientes funciones NO corresponde al Tribunal Constitucional?
 
@@ -518,8 +518,8 @@
 **74.** Las peticiones dirigidas a las Cámaras, según el artículo 77 CE:
 
 - a) Solo pueden ser individuales.
-- b) Se presentan exclusivamente por comparecencia oral.
-- c) Requieren necesariamente autorización judicial.
+- b) Se presentan mediante comparecencia oral ante la Mesa.
+- c) Requieren autorización del juez competente.
 - d) Se presentan por escrito, sin presentación directa mediante manifestaciones.
 
 **75.** Con carácter general, el plazo para interponer recurso de inconstitucionalidad desde la publicación de la norma es de:
@@ -646,13 +646,13 @@
 - a) Mayoría absoluta del Congreso y tres quintos del Senado.
 - b) Tres quintos del Congreso y mayoría absoluta del Senado.
 - c) Mayoría simple de ambas Cámaras.
-- d) Tres quintos de ambas Cámaras necesariamente.
+- d) Tres quintos de ambas Cámaras.
 
 **93.** ¿Cuál de los siguientes sujetos está legitimado constitucionalmente para interponer recurso de amparo?
 
 - a) El Ministerio Fiscal.
-- b) Únicamente cincuenta diputados.
-- c) Exclusivamente el presidente del Gobierno.
+- b) Cincuenta diputados en atención a su condición parlamentaria.
+- c) El presidente del Gobierno en virtud de su cargo.
 - d) Solo los órganos ejecutivos de las comunidades autónomas.
 
 **94.** El plazo ordinario del Senado para oponer veto o introducir enmiendas a un proyecto de ley aprobado por el Congreso es de:
@@ -686,7 +686,7 @@
 **98.** El Defensor del Pueblo recibe una queja anónima. Indique cómo debe proceder.
 
 - a) Admitirla obligatoriamente si denuncia una irregularidad.
-- b) Remitirla siempre al Tribunal Constitucional.
+- b) Trasladarla al Tribunal Constitucional para que decida sobre su admisión.
 - c) Suspender todos los actos administrativos relacionados.
 - d) Rechazarla.
 

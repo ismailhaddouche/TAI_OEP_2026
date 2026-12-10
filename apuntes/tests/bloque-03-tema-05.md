@@ -224,7 +224,7 @@
 **32.** ¿Qué tipo de Enterprise Bean se orienta a procesar mensajes de forma asíncrona?
 
 - a) JavaBean tradicional.
-- b) Stateless Session Bean exclusivamente.
+- b) Stateless Session Bean.
 - c) Stateful Session Bean.
 - d) Message-Driven Bean.
 
@@ -301,7 +301,7 @@
 **43.** ¿Qué edición de Jakarta EE introdujo el cambio de javax a jakarta en las APIs empresariales transferidas?
 
 - a) Jakarta EE 11.
-- b) Jakarta EE 9.1 exclusivamente.
+- b) Jakarta EE 9.1.
 - c) Jakarta EE 8.
 - d) Jakarta EE 9.
 
@@ -566,7 +566,7 @@
 
 **81.** ¿Qué servidor web multiplataforma incorpora ASP.NET Core?
 
-- a) IIS exclusivamente.
+- a) IIS.
 - b) Apache Tomcat.
 - c) `WildFly.`
 - d) `Kestrel.`
@@ -636,7 +636,7 @@
 
 **91.** ¿Qué biblioteca gráfica de Java proporciona clases como JFrame y JButton?
 
-- a) AWT exclusivamente.
+- a) AWT.
 - b) Jakarta Faces.
 - c) `Swing.`
 - d) `JavaFX.`
@@ -686,7 +686,7 @@
 **98.** ¿Qué módulo integra el alojamiento ASP.NET Core con IIS?
 
 - a) ASP.NET Web Forms.
-- b) CLR exclusivamente.
+- b) CLR.
 - c) `JIT.`
 - d) ANCM (ASP.NET Core Module).
 

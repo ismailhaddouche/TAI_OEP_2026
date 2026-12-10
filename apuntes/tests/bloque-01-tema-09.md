@@ -37,7 +37,7 @@
 - a) El usuario que accede al enlace.
 - b) El titular de la sede enlazada, sin perjuicio de la diligencia exigible al titular de la primera.
 - c) El proveedor de acceso a Internet en todo caso.
-- d) Exclusivamente el titular de la sede que contiene el enlace.
+- d) El titular de la sede que contiene el enlace.
 
 **6.** Un ministerio de la AGE va a crear una sede electrónica asociada a la sede del PAGe. ¿Con qué instrumento se formaliza su creación según el artículo 10.3 RD 203/2021?
 
@@ -63,9 +63,9 @@
 **9.** ¿Dónde se publica el acto de creación o supresión de una sede electrónica o sede asociada?
 
 - a) En el Registro Electrónico de Apoderamientos.
-- b) Exclusivamente en la página inicial de la sede.
+- b) En la página inicial de la propia sede.
 - c) En el diario oficial correspondiente y en el directorio del PAGe.
-- d) Únicamente en el catálogo del CTT.
+- d) En el catálogo del Centro de Transferencia de Tecnología.
 
 **10.** La coordinación estratégica de las TIC en la Administración del Estado y la declaración de servicios transversales son funciones atribuidas a:
 
@@ -79,7 +79,7 @@
 - a) Facilitar el reconocimiento transfronterizo de sistemas de identificación electrónica notificados.
 - b) Intercambiar facturas electrónicas nacionales.
 - c) Generar expedientes electrónicos conforme al ENI.
-- d) Validar exclusivamente sellos de tiempo.
+- d) Validar sellos de tiempo emitidos por prestadores de otros Estados.
 
 **12.** Un ciudadano recibe un documento firmado y quiere comprobar por la web la validez de la firma o del certificado. Indique el servicio al que puede acudir.
 
@@ -119,7 +119,7 @@
 **17.** Una unidad de la Administración del Estado debe calcular y gestionar sus nóminas. Seleccione la aplicación destinada a esa tarea.
 
 - a) TRAMA.
-- b) Servinómina como servicio de consulta exclusivamente.
+- b) Servinómina para consultar recibos de nómina.
 - c) SIGP.
 - d) NEDAES.
 
@@ -181,7 +181,7 @@
 
 **26.** Sincronizar el reloj de un equipo y obtener evidencia verificable del momento asociado a unos datos son tareas distintas. Seleccione la opción que las atribuye correctamente a NTP y TS@.
 
-- a) NTP firma documentos y TS@ configura relojes de red exclusivamente.
+- a) NTP firma documentos y TS@ configura relojes de red.
 - b) Ambos servicios son equivalentes a una firma manuscrita.
 - c) NTP sincroniza relojes; TS@ aporta evidencia temporal verificable asociada a datos.
 - d) TS@ sustituye a NTP para configurar la hora de todos los equipos.
@@ -202,7 +202,7 @@
 
 **29.** Conforme al RD 1125/2024, ¿quién aprueba la Estrategia TIC?
 
-- a) La Comisión Sectorial de Administración Electrónica exclusivamente.
+- a) La Comisión Sectorial de Administración Electrónica.
 - b) El Gobierno.
 - c) Cada departamento ministerial por separado.
 - d) La Agencia Estatal de Administración Digital mediante resolución propia.
@@ -211,7 +211,7 @@
 
 - a) Registro de la propiedad como canal general obligatorio.
 - b) Redes sociales.
-- c) Notificación edictal exclusivamente.
+- c) Notificación edictal.
 - d) Archivo histórico como único canal de asistencia.
 
 **31.** El organismo debe gestionar las habilitaciones de sus funcionarios para identificación, firma asistida y copias auténticas. Indique el servicio correspondiente.
@@ -260,33 +260,33 @@
 
 - a) Su relación, descripción del funcionamiento, mecanismos de transparencia y rendición de cuentas y datos utilizados.
 - b) Solo el número total de actuaciones del ejercicio.
-- c) Exclusivamente la fecha de adquisición de los equipos.
-- d) Únicamente el nombre comercial del proveedor del software.
+- c) La fecha de adquisición y la fecha de puesta en servicio de los equipos.
+- d) El nombre comercial del proveedor del software y la versión instalada.
 
 **38.** El RD 1112/2018 atribuye la coordinación de las obligaciones de accesibilidad web en su ámbito a una unidad. Identifíquela entre las opciones.
 
 - a) Registro de Funcionarios Habilitados.
 - b) Unidad Responsable de Accesibilidad (URA).
 - c) Centro de Transferencia de Tecnología.
-- d) Comisión de Estrategia TIC necesariamente.
+- d) Comisión de Estrategia TIC.
 
 **39.** La PID ofrece servicios de verificación y de consulta. Seleccione la afirmación que distingue lo que obtiene el organismo en cada caso.
 
 - a) La verificación comprueba un dato declarado; la consulta recupera información de la fuente autorizada.
-- b) La verificación recupera siempre todos los datos de la fuente; la consulta solo devuelve coincidencia.
+- b) La verificación recupera el dato de la fuente y la consulta devuelve si coincide con el declarado.
 - c) Ambos servicios permiten acceso indiscriminado a la base de datos de origen.
-- d) La verificación no requiere nunca legitimación; la consulta sí.
+- d) La verificación queda dispensada de acreditar la base jurídica al devolver una coincidencia.
 
 **40.** Según el artículo 39 de la Ley 40/2015, un portal de internet de titularidad pública permite acceder a información publicada y, en su caso, a:
 
-- a) Un registro mercantil necesariamente.
+- a) Un registro mercantil.
 - b) Un servicio de firma centralizada obligatorio.
 - c) La sede electrónica correspondiente.
 - d) Un expediente administrativo de cualquier persona.
 
 **41.** Conforme al RD 203/2021, una sede electrónica asociada:
 
-- a) Carece necesariamente de servicios de tramitación.
+- a) Carece de validez para tramitar y se utiliza como directorio informativo.
 - b) Debe pertenecer a una Administración distinta de la sede principal.
 - c) Tiene la consideración de sede electrónica a todos los efectos.
 - d) Es un portal informativo sin efectos jurídicos propios.
@@ -308,7 +308,7 @@
 **44.** El RD 1125/2024 atribuye al uso de los servicios declarados transversales, dentro del ámbito correspondiente, el siguiente carácter:
 
 - a) Obligatorio y sustitutivo de los medios y servicios particulares.
-- b) Voluntario y exclusivamente complementario.
+- b) Voluntario y complementario de los medios particulares.
 - c) Temporal durante el año de su declaración.
 - d) Obligatorio solo para las entidades locales.
 
@@ -349,14 +349,14 @@
 
 **50.** ¿Qué nivel de registro obtiene una persona que completa el alta presencial en una oficina de registro Cl@ve?
 
-- a) Provisional exclusivamente.
+- a) Provisional.
 - b) Avanzado.
 - c) Básico.
 - d) Medio.
 
 **51.** Un ciudadano se registra por Internet en Cl@ve utilizando una carta de invitación. ¿Qué nivel de registro obtiene por ese procedimiento?
 
-- a) Sustancial, necesariamente en la clasificación eIDAS.
+- a) Sustancial, en la clasificación eIDAS.
 - b) Avanzado.
 - c) Cualificado.
 - d) Básico.
@@ -372,7 +372,7 @@
 
 - a) InSide.
 - b) NEDAES.
-- c) SIR exclusivamente.
+- c) SIR.
 - d) Apodera.
 
 **54.** Para saber cómo deben estructurarse los datos de un asiento que se va a intercambiar entre registros, indique el instrumento que especifica el modelo de datos.
@@ -420,7 +420,7 @@
 **60.** Según las modalidades de registro publicadas en el portal Cl@ve, ¿qué afirmación es correcta?
 
 - a) El alta por Internet mediante certificado electrónico o DNIe proporciona un registro avanzado.
-- b) El registro mediante certificado electrónico siempre es básico.
+- b) El certificado electrónico permite el alta por Internet en el nivel básico.
 - c) La carta de invitación habilita automáticamente Cl@ve Firma.
 - d) Toda videoidentificación automática proporciona registro avanzado sin revisión adicional.
 
@@ -469,7 +469,7 @@
 **67.** ¿Qué órgano facilita la cooperación entre AGE, comunidades autónomas y entidades locales en materia de administración electrónica según la disposición adicional novena LRJSP?
 
 - a) Comisión Sectorial de Administración Electrónica.
-- b) Comisión de Estrategia TIC exclusivamente.
+- b) Comisión de Estrategia TIC.
 - c) Comisión General de Secretarios de Estado y Subsecretarios.
 - d) Consejo Rector del CTT.
 
@@ -478,18 +478,18 @@
 - a) Instituto Nacional de Estadística.
 - b) Agencia Española de Protección de Datos.
 - c) Real Instituto y Observatorio de la Armada.
-- d) Instituto Geográfico Nacional exclusivamente.
+- d) Instituto Geográfico Nacional.
 
 **69.** ¿Qué órganos coordinan la transformación digital dentro de cada departamento ministerial según el RD 1125/2024?
 
 - a) Comisiones Delegadas de Apoderamientos.
 - b) Juntas de Personal.
-- c) Unidades Responsables de Accesibilidad exclusivamente.
+- c) Unidades Responsables de Accesibilidad.
 - d) Comisiones Ministeriales de Administración Digital.
 
 **70.** ¿A quién corresponde garantizar la integridad, veracidad y actualización de la información y servicios de una sede electrónica?
 
-- a) Al prestador de servicios de certificación exclusivamente.
+- a) Al prestador de servicios de certificación.
 - b) A la empresa que aloja el servidor en todo caso.
 - c) Al titular del Punto de Acceso General de otra Administración.
 - d) A su titular.
@@ -506,7 +506,7 @@
 - a) Representante del interesado.
 - b) Cedente.
 - c) Cesionario.
-- d) Requirente necesariamente.
+- d) Requirente.
 
 **73.** ¿Cuál es la finalidad principal de Red SARA?
 
@@ -540,7 +540,7 @@
 
 - a) Ambas herramientas desempeñan funciones distintas en un proceso de firma.
 - b) @firma ofrece servicios de validación integrables en aplicaciones.
-- c) AutoFirma es la plataforma central de validación multi-PKI y @firma es únicamente un cliente local.
+- c) AutoFirma centraliza la validación multi-PKI y @firma genera la firma en el equipo del usuario.
 - d) AutoFirma permite utilizar certificados disponibles en el equipo del firmante.
 
 **78.** ¿Qué solución se utiliza para generar representaciones de documentos en PDF e informes de firma según la configuración aplicable?
@@ -561,13 +561,13 @@
 
 - a) DEHú.
 - b) SCSP.
-- c) Notific@ como aplicación de emisión exclusivamente.
+- c) Notific@ como aplicación de emisión.
 - d) CTT.
 
 **81.** Respecto del acceso a Mi Carpeta Ciudadana, señale la opción correcta:
 
 - a) Se realiza sin identificación para consultar cualquier expediente personal.
-- b) Se requiere necesariamente un certificado emitido por la propia carpeta.
+- b) Se requiere un certificado emitido por la propia carpeta.
 - c) Se exige inscripción previa en el Registro Central de Personal.
 - d) Se utiliza identificación electrónica, sin requerir un alta específica adicional en la carpeta.
 
@@ -602,7 +602,7 @@
 **86.** Un organismo utiliza Notific@ para gestionar la notificación de un acto. Seleccione la afirmación correcta sobre quién mantiene la responsabilidad de notificarlo.
 
 - a) El organismo emisor sigue siendo responsable de su notificación.
-- b) La responsabilidad se transfiere siempre a la DEHú.
+- b) La responsabilidad de notificar se transfiere a la DEHú al poner el acto a disposición.
 - c) El destinatario pasa a ser responsable de la emisión del acto.
 - d) El prestador del servicio de correo electrónico dicta la resolución.
 
@@ -623,16 +623,16 @@
 **89.** ¿Qué modalidad de Cl@ve permite confirmar una petición de autenticación mediante la aplicación móvil, por ejemplo, tras escanear un QR?
 
 - a) Cl@ve Móvil.
-- b) Cl@ve Permanente exclusivamente.
+- b) Cl@ve Permanente.
 - c) Autentica.
-- d) Cl@ve Firma exclusivamente.
+- d) Cl@ve Firma.
 
 **90.** ¿Qué portal sirve de punto de entrada a la Pasarela Digital Única europea?
 
 - a) EUR-Lex.
 - b) TED.
 - c) Your Europe.
-- d) EU Login exclusivamente.
+- d) EU Login.
 
 **91.** Una oficina de registro quiere digitalizar lo presentado en ventanilla y remitir el asiento por SIR. ¿Cuál de estas soluciones proporciona esa funcionalidad?
 
@@ -658,7 +658,7 @@
 **94.** Finalizado un procedimiento, se necesita archivar y conservar sus documentos y expediente electrónicos. Identifique el servicio común destinado a esa fase.
 
 - a) Archive.
-- b) InSide exclusivamente como generador de expedientes.
+- b) InSide.
 - c) Notific@.
 - d) REG-AGE.
 
@@ -687,14 +687,14 @@
 
 - a) Solo puede utilizarla si imprime previamente el documento.
 - b) No puede utilizar Cl@ve Firma mientras no disponga del nivel de registro exigido.
-- c) Puede utilizarla siempre sin autenticación reforzada.
+- c) Puede utilizarla con registro básico y un segundo factor de autenticación.
 - d) Puede utilizarla con cualquier certificado de sello empresarial.
 
 **99.** ¿Qué modalidad de Cl@ve está orientada al acceso habitual mediante usuario y contraseña de validez duradera?
 
 - a) VALIDe.
-- b) Cl@ve Firma exclusivamente.
-- c) Cl@ve Móvil exclusivamente.
+- b) Cl@ve Firma.
+- c) Cl@ve Móvil.
 - d) Cl@ve Permanente.
 
 **100.** El artículo 42 LRJSP prevé los siguientes sistemas para la firma de actuaciones administrativas automatizadas:

@@ -20,10 +20,10 @@
 
 **3.** Según el artículo 26 de la CE, ¿Dónde prohíbe la Constitución los tribunales de honor?
 
-- a) Exclusivamente en el Senado.
+- a) En el Senado.
 - b) Solo en las Fuerzas Armadas.
 - c) En la Administración civil y las organizaciones profesionales.
-- d) Únicamente en las empresas privadas.
+- d) En las empresas privadas.
 
 **4.** Señale la combinación que recoge correctamente el artículo 1 de la CE:
 
@@ -97,7 +97,7 @@
 
 **14.** De acuerdo con el artículo 53.1 de la CE, señale la respuesta correcta:
 
-- a) Los derechos y libertades del capítulo II vinculan únicamente a los órganos judiciales.
+- a) Los derechos y libertades del capítulo II vinculan a los tribunales y tienen carácter orientativo para los demás poderes públicos.
 - b) Los derechos y libertades del capítulo II vinculan a todos los poderes públicos.
 - c) Los principios rectores del capítulo III son directamente susceptibles de amparo en todo caso.
 - d) Los derechos del capítulo II pueden regularse por reglamento sin reserva de ley.
@@ -140,7 +140,7 @@
 **20.** ¿Cuál es la consecuencia prevista por el artículo 55.2 para el uso injustificado o abusivo de las facultades de suspensión individual de derechos?
 
 - a) Responsabilidad penal.
-- b) Únicamente una advertencia verbal.
+- b) Una advertencia verbal.
 - c) Ausencia de responsabilidad.
 - d) Disolución automática de las Cortes.
 
@@ -177,7 +177,7 @@
 - a) Ninguna confesión tendrá carácter estatal y los poderes públicos mantendrán relaciones de cooperación con las confesiones religiosas.
 - b) Ninguna confesión tendrá carácter estatal y se prohíbe toda cooperación de los poderes públicos con ellas.
 - c) La confesión mayoritaria tendrá carácter estatal, sin perjuicio de la libertad de culto.
-- d) Las relaciones de cooperación se reservan exclusivamente a la Iglesia católica.
+- d) La cooperación constitucional se limita a la Iglesia católica y excluye a las demás confesiones.
 
 **26.** ¿En qué artículo se reconoce la libertad de empresa en el marco de la economía de mercado?
 
@@ -211,21 +211,21 @@
 
 - a) Obligatoria y gratuita.
 - b) Voluntaria y gratuita.
-- c) Obligatoria y necesariamente de pago.
-- d) Voluntaria y necesariamente de pago.
+- c) Obligatoria y de pago.
+- d) Voluntaria y de pago.
 
 **31.** De acuerdo con el artículo 6 de la CE, los partidos políticos expresan el pluralismo político. Su creación y actividad son libres:
 
 - a) Dentro del respeto a la Constitución y a la ley; su estructura interna y funcionamiento deberán ser democráticos.
-- b) Dentro del respeto a la ley; únicamente su funcionamiento externo deberá ser democrático.
+- b) Dentro del respeto a la ley, con un funcionamiento interno sujeto a los criterios que determine el órgano de dirección.
 - c) Previa autorización gubernativa; su estructura interna será libre sin exigencia democrática.
 - d) Dentro del respeto a la Constitución; su funcionamiento podrá ser no democrático si así lo prevén sus estatutos.
 
 **32.** Las Cortes van a aprobar una norma que desarrolla derechos fundamentales y libertades públicas en el sentido del artículo 81.1. Indique la clase de norma que corresponde.
 
 - a) Reglamento ministerial.
-- b) Decreto legislativo necesariamente.
-- c) Ley de presupuestos necesariamente.
+- b) Decreto legislativo.
+- c) Ley de presupuestos.
 - d) Ley orgánica.
 
 **33.** De los siguientes principios, ¿cuál NO aparece entre los valores superiores enumerados en el artículo 1.1 de la CE?
@@ -307,7 +307,7 @@
 
 **44.** Según el artículo 57.3 de la CE, ¿Quién provee a la sucesión si se extinguen todas las líneas llamadas en Derecho?
 
-- a) El Gobierno exclusivamente.
+- a) El Gobierno.
 - b) El Tribunal Supremo.
 - c) El Consejo de Estado.
 - d) Las Cortes Generales.
@@ -315,7 +315,7 @@
 **45.** Según el artículo 1.2 de la CE, ¿En quién reside la soberanía nacional?
 
 - a) En el Rey.
-- b) En el Congreso exclusivamente.
+- b) En el Congreso.
 - c) En el pueblo español.
 - d) En el Gobierno.
 
@@ -391,7 +391,7 @@
 
 **56.** De acuerdo con el artículo 21.2 de la CE, una manifestación comunicada a la autoridad podrá prohibirse:
 
-- a) Siempre que dificulte el tránsito de vehículos, sin otra condición.
+- a) Cuando el recorrido comporte una desviación del tráfico, aunque no haya peligro para personas o bienes.
 - b) Cuando no se haya solicitado autorización judicial previa.
 - c) Por razones de oportunidad apreciadas libremente por la autoridad.
 - d) Cuando existan razones fundadas de alteración del orden público, con peligro para personas o bienes.
@@ -491,7 +491,7 @@
 
 - a) Por tratado o ley, atendiendo a criterios de reciprocidad, respecto del sufragio activo y pasivo en las elecciones municipales.
 - b) Por reglamento, atendiendo a criterios de residencia, respecto de las elecciones municipales.
-- c) Por tratado o ley, exclusivamente para el sufragio activo en las elecciones generales.
+- c) Por tratado o ley para el sufragio activo en las elecciones generales.
 - d) Por ley orgánica, respecto del sufragio activo y pasivo en todas las elecciones.
 
 **71.** ¿Qué artículo fue reformado en 1992?
@@ -504,7 +504,7 @@
 **72.** Conforme al artículo 33.3 de la CE, la privación de bienes y derechos exige:
 
 - a) Causa de interés social y resolución administrativa, sin indemnización obligatoria.
-- b) Causa de utilidad pública exclusivamente, indemnización y consentimiento del titular.
+- b) Causa de utilidad pública, indemnización y consentimiento del titular.
 - c) Causa justificada de utilidad pública o interés social, indemnización y sujeción a lo dispuesto por las leyes.
 - d) Causa de utilidad pública o interés social y aprobación por ley orgánica individual en todo caso.
 
@@ -602,27 +602,27 @@
 **86.** En una suspensión individual conforme al artículo 55.2, señale los controles que exige la Constitución.
 
 - a) Autorización exclusiva de la policía.
-- b) Control exclusivamente administrativo.
+- b) Autorización administrativa y supervisión del Ministerio Fiscal.
 - c) Intervención judicial necesaria y control parlamentario adecuado.
 - d) Referéndum previo obligatorio.
 
 **87.** Según el artículo 53.3 de la CE, el reconocimiento, respeto y protección de los principios del capítulo III informarán:
 
 - a) La legislación positiva, la práctica judicial y la actuación de los poderes públicos.
-- b) La legislación orgánica exclusivamente y la actuación del Gobierno.
-- c) La práctica judicial exclusivamente, sin vincular la legislación.
+- b) La legislación orgánica y la actuación del Gobierno, con exclusión de la práctica judicial.
+- c) La práctica judicial, pero carecen de efectos para el legislador.
 - d) La legislación positiva y la actuación del Gobierno, pero no la práctica judicial.
 
 **88.** Según el artículo 53.1 de la CE, ¿Qué debe respetar la ley que regula el ejercicio de los derechos del capítulo II?
 
-- a) Únicamente el criterio de oportunidad del Gobierno.
+- a) El criterio de oportunidad del Gobierno.
 - b) Los reglamentos internos de los partidos.
 - c) Su contenido esencial.
 - d) Cualquier restricción aunque vacíe el derecho.
 
 **89.** Señale la opción correcta sobre la inviolabilidad del domicilio del artículo 18.2 de la CE:
 
-- a) Se exige siempre consentimiento del titular y resolución judicial simultáneamente.
+- a) Se exige el consentimiento del titular junto con una resolución judicial.
 - b) Cabe entrada o registro con consentimiento del titular o resolución judicial, salvo en caso de flagrante delito.
 - c) La entrada puede autorizarse mediante resolución administrativa motivada, incluso sin consentimiento.
 - d) La resolución judicial es imprescindible incluso cuando existe flagrante delito.
@@ -643,7 +643,7 @@
 
 **92.** ¿A quién reconoce el artículo 28.2 el derecho de huelga para defender sus intereses?
 
-- a) Exclusivamente a los empresarios.
+- a) A los empresarios.
 - b) Solo a los funcionarios de carrera.
 - c) A los trabajadores.
 - d) A los partidos políticos.
@@ -672,7 +672,7 @@
 **96.** Conforme al artículo 11 de la CE, señale la respuesta correcta:
 
 - a) Ningún español, cualquiera que sea su modo de adquisición, podrá perder su nacionalidad.
-- b) La nacionalidad se adquiere y pierde exclusivamente por disposición constitucional directa.
+- b) La Constitución fija directamente las causas de adquisición y pérdida de la nacionalidad, al margen de la ley.
 - c) Ningún español de origen podrá ser privado de su nacionalidad.
 - d) La doble nacionalidad está prohibida incluso mediante tratado.
 
@@ -680,7 +680,7 @@
 
 - a) Sin requisitos de ningún tipo.
 - b) Por designación exclusiva del Rey.
-- c) Según criterios exclusivamente económicos.
+- c) Según criterios económicos fijados por la Administración para cada convocatoria.
 - d) En condiciones de igualdad y con los requisitos legales.
 
 **98.** ¿Qué artículo establece el deber de contribuir al sostenimiento de los gastos públicos?
@@ -700,7 +700,7 @@
 **100.** Según el artículo 57.2 de la CE, ¿Qué dignidad corresponde al heredero de la Corona desde el hecho que origine su llamamiento?
 
 - a) Presidente del Consejo de Estado.
-- b) Regente necesariamente.
+- b) Regente.
 - c) Príncipe o Princesa de Asturias.
 - d) Infante sin otra dignidad.
 

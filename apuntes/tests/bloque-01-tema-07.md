@@ -41,7 +41,7 @@
 
 **6.** Dos entidades determinan conjuntamente las finalidades y medios de un tratamiento. ¿Qué figura contempla el artículo 26 RGPD?
 
-- a) Subencargados necesariamente.
+- a) Subencargados.
 - b) Corresponsables.
 - c) Representantes autorizados de la autoridad.
 - d) Destinatarios sin responsabilidad.
@@ -56,20 +56,20 @@
 **8.** Una persona quiere saber si una entidad trata datos personales suyos y obtener una copia de ellos. Indique el derecho que puede ejercer.
 
 - a) Acceso.
-- b) Portabilidad exclusivamente.
+- b) Portabilidad.
 - c) Limitación.
 - d) Oposición.
 
 **9.** ¿Quién adopta las decisiones de adecuación para transferencias internacionales del artículo 45 RGPD?
 
 - a) Delegado de protección de datos.
-- b) Consejo Europeo de Protección de Datos exclusivamente.
+- b) Consejo Europeo de Protección de Datos.
 - c) Comisión Europea.
 - d) Cada responsable del tratamiento.
 
 **10.** Un sistema incluido en el anexo III realiza elaboración de perfiles de personas físicas. ¿Qué efecto tiene esta circunstancia conforme al artículo 6.3 RIA?
 
-- a) Se considera siempre una práctica prohibida.
+- a) Se clasifica como una práctica prohibida por la elaboración de perfiles.
 - b) Solo queda sujeto al régimen de modelos de uso general.
 - c) Se considera siempre de alto riesgo en ese supuesto.
 - d) Queda automáticamente exento por tratarse de perfilado.
@@ -84,7 +84,7 @@
 **12.** Una Administración determina los fines y medios del tratamiento y contrata a una empresa que aloja los datos por cuenta de la Administración y sigue sus instrucciones. ¿Qué papel desempeña esa empresa?
 
 - a) Delegado de protección de datos.
-- b) Responsable necesariamente.
+- b) Responsable.
 - c) Autoridad de control.
 - d) Encargado del tratamiento.
 
@@ -104,15 +104,15 @@
 
 **15.** Una empresa prevé utilizar sistemas de geolocalización para el control laboral. Señale el deber que le impone el artículo 90 LOPDGDD antes de utilizarlos.
 
-- a) Informar únicamente tras la extinción de la relación laboral.
-- b) Obtener siempre autorización judicial.
+- a) Informar de las medidas de control una vez extinguida la relación laboral.
+- b) Solicitar autorización judicial antes de activar la geolocalización.
 - c) Publicar la posición individual de los trabajadores.
 - d) Informar previamente de forma expresa, clara e inequívoca sobre su existencia y características.
 
 **16.** Una persona resulta afectada por una decisión individual basada en IA de alto riesgo en uno de los supuestos del artículo 86 RIA. Identifique el derecho que ese artículo le reconoce.
 
 - a) Obtener una explicación clara del papel de la IA y de los elementos principales de la decisión, en los supuestos legales.
-- b) Obtener necesariamente una copia de todo el código fuente del sistema.
+- b) Recibir una copia del código fuente como expresión del derecho de explicación.
 - c) Obtener una indemnización automática por cualquier uso de IA.
 - d) Exigir la eliminación de todos los modelos de IA utilizados por la entidad.
 
@@ -132,37 +132,37 @@
 
 **19.** Una empresa sin establecimiento en la UE ofrece servicios a personas que se encuentran en España. ¿Qué circunstancia permite aplicar el RGPD a los tratamientos relacionados con esa oferta?
 
-- a) La nacionalidad española de todos los socios de la empresa necesariamente.
+- a) La nacionalidad española de todos los socios de la empresa.
 - b) La oferta de servicios a interesados que se encuentran en la Unión, aunque no se exija pago.
 - c) El pago obligatorio en euros por todos los usuarios.
 - d) La existencia de un servidor físico en España como único criterio.
 
 **20.** ¿Cuándo puede el responsable omitir la notificación de una violación de seguridad a la autoridad de control?
 
-- a) Siempre que exista un contrato de encargo.
+- a) Cuando el tratamiento se haya externalizado mediante un contrato de encargo.
 - b) Cuando no se haya producido perjuicio económico demostrado.
 - c) Cuando sea improbable que entrañe un riesgo para los derechos y libertades de las personas físicas.
-- d) Siempre que afecte a menos de cien interesados.
+- d) Cuando el incidente afecte a menos de cien interesados.
 
 **21.** Una entidad sustituye los nombres por códigos y conserva por separado una tabla que permite relacionarlos con las personas. ¿Cómo afecta esta medida a la aplicación del RGPD?
 
-- a) Los datos seudonimizados quedan siempre excluidos del RGPD.
+- a) Tras separar la tabla de correspondencias, a esos datos se les aplica el régimen de los datos anónimos.
 - b) La separación física de la tabla convierte por sí sola los datos en anónimos.
 - c) La anonimización exige conservar una tabla de correspondencias que permita identificar a todos los interesados.
 - d) Los datos seudonimizados siguen siendo personales cuando pueden atribuirse a una persona mediante información adicional.
 
 **22.** Un organismo público utiliza bajo su autoridad un sistema de IA de un tercero conforme a sus instrucciones. ¿Qué figura desempeña por ese uso?
 
-- a) Importador necesariamente.
+- a) Importador.
 - b) Autoridad notificante.
 - c) Responsable del despliegue.
-- d) Proveedor necesariamente.
+- d) Proveedor.
 
 **23.** Al seleccionar medidas de seguridad de un tratamiento, el responsable debe aplicar el criterio del artículo 32 RGPD. Señale cuál es.
 
 - a) Adecuación al riesgo, considerando las circunstancias del tratamiento y el estado de la técnica.
-- b) Exclusivamente el coste de las medidas.
-- c) Únicamente el número de trabajadores.
+- b) El menor coste de implantación, sin valorar el riesgo para las personas.
+- c) El tamaño de la plantilla como criterio determinante del nivel de seguridad.
 - d) Aplicación universal de los antiguos niveles básico, medio y alto de ficheros.
 
 **24.** En relación con el umbral de edad del artículo 8 RGPD para servicios de la sociedad de la información ofrecidos directamente a menores, ¿qué margen establece el Reglamento?
@@ -261,7 +261,7 @@
 - a) El registro de actividades por sí solo.
 - b) Una declaración unilateral de ausencia de riesgo.
 - c) Normas corporativas vinculantes aprobadas.
-- d) Una política de contraseñas interna exclusivamente.
+- d) Una política de contraseñas interna.
 
 **38.** ¿Qué norma modifica el RIA mediante el denominado Ómnibus digital sobre IA de julio de 2026?
 
@@ -273,7 +273,7 @@
 **39.** Una persona retira su consentimiento tras haberse tratado lícitamente sus datos con esa base jurídica. ¿Cómo afecta la retirada a los tratamientos anteriores?
 
 - a) Determina automáticamente su ilicitud desde el inicio.
-- b) Obliga siempre a indemnizar al interesado.
+- b) Genera un derecho de indemnización por el tratamiento anterior lícito.
 - c) No afecta a su licitud anterior.
 - d) Equivale a una sanción administrativa.
 
@@ -314,10 +314,10 @@
 
 **45.** Un organismo público va a desplegar un sistema de IA de alto riesgo para seleccionar personal, supuesto del anexo III. ¿Qué evaluación exige el artículo 27 RIA antes del primer uso?
 
-- a) Evaluación de impacto de protección de datos del artículo 35 RGPD exclusivamente.
+- a) Evaluación de impacto de protección de datos del artículo 35 RGPD.
 - b) Evaluación de impacto sobre los derechos fundamentales.
 - c) Evaluación de impacto presupuestario en todos los casos.
-- d) Evaluación de riesgos laborales exclusivamente.
+- d) Evaluación de riesgos laborales.
 
 **46.** Una empresa infringe los principios básicos de tratamiento del artículo 5 RGPD. ¿Cuál es el límite superior de multa del artículo 83.5 aplicable a empresas?
 
@@ -351,12 +351,12 @@
 
 - a) Consultar previamente a la autoridad de control.
 - b) Prescindir de la evaluación si ha nombrado DPD.
-- c) Solicitar exclusivamente permiso al encargado.
+- c) Solicitar al encargado autorización para iniciar el tratamiento.
 - d) Iniciar el tratamiento y consultar al finalizarlo.
 
 **51.** Una aplicación va a definir qué tratamiento hará con su configuración inicial. Indique la medida que corresponde a la protección de datos por defecto del artículo 25 RGPD.
 
-- a) Aplicar garantías únicamente después de un incidente.
+- a) Activar las garantías de privacidad cuando se haya producido un incidente.
 - b) Limitar por defecto la cantidad, accesibilidad y conservación de datos a lo necesario para cada finalidad.
 - c) Obtener el máximo número de datos posible para futuros usos.
 - d) Hacer accesibles todos los perfiles a todos los usuarios inicialmente.
@@ -364,7 +364,7 @@
 **52.** Al finalizar el servicio de tratamiento, el encargado debe, a elección del responsable:
 
 - a) Suprimir o devolver los datos y eliminar las copias, salvo obligación legal de conservación.
-- b) Anonimizar necesariamente los datos sin consultar al responsable.
+- b) Anonimizar los datos por decisión propia en lugar de atender a la elección del responsable.
 - c) Conservar indefinidamente los datos para fines propios.
 - d) Transferir los datos a cualquier otro cliente.
 
@@ -377,8 +377,8 @@
 
 **54.** Según el artículo 5 RGPD, el tratamiento ulterior con fines estadísticos y garantías del artículo 89:
 
-- a) Resulta necesariamente incompatible con los fines iniciales.
-- b) Requiere que los datos hayan sido obtenidos siempre mediante consentimiento.
+- a) Se considera incompatible con los fines iniciales, aunque se apliquen las garantías del artículo 89.
+- b) Requiere que la obtención inicial estuviera amparada en el consentimiento del interesado.
 - c) No se considera incompatible con los fines iniciales.
 - d) Permite omitir todas las medidas de seguridad.
 
@@ -399,7 +399,7 @@
 **57.** Si una brecha no requiere notificación a la autoridad, ¿qué obligación subsiste conforme al artículo 33.5 RGPD?
 
 - a) Documentar los hechos, efectos y medidas correctivas.
-- b) Notificarla siempre al interesado.
+- b) Comunicar la brecha a las personas afectadas por el hecho de haberse producido.
 - c) Eliminar toda evidencia del incidente.
 - d) Solicitar autorización previa para continuar el tratamiento.
 
@@ -427,15 +427,15 @@
 **61.** Respecto del ámbito material del RGPD, señale la respuesta correcta:
 
 - a) Comprende tratamientos manuales de datos destinados a formar parte de un fichero.
-- b) Comprende exclusivamente tratamientos totalmente automatizados.
+- b) Excluye los tratamientos manuales aunque los datos formen parte de un fichero.
 - c) Excluye los tratamientos parcialmente automatizados.
-- d) Incluye necesariamente toda anotación doméstica de una persona física.
+- d) Incluye las anotaciones estrictamente domésticas de una persona física.
 
 **62.** ¿En qué plazo debe el encargado informar al responsable de una violación de seguridad conocida?
 
 - a) Sin dilación indebida.
 - b) Dentro de diez días hábiles.
-- c) Siempre dentro de un mes.
+- c) Dentro de un mes desde que el encargado tenga constancia del incidente.
 - d) Dentro de 72 horas como plazo fijo establecido para el encargado.
 
 **63.** ¿Cuál es la duración del mandato de la Presidencia de la AEPD?
@@ -450,7 +450,7 @@
 - a) Responsabilidad proactiva.
 - b) Limitación de finalidad.
 - c) Portabilidad.
-- d) Responsabilidad solidaria necesariamente.
+- d) Responsabilidad solidaria.
 
 **65.** ¿Cuál de estas bases jurídicas del artículo 6 RGPD no pueden invocar las autoridades públicas al tratar datos en el ejercicio de sus funciones?
 
@@ -483,7 +483,7 @@
 **69.** ¿Cuándo debe realizarse la evaluación de impacto del artículo 35 RGPD?
 
 - a) En todo tratamiento doméstico.
-- b) Únicamente tras una sanción firme.
+- b) Después de que recaiga una sanción firme por ese tratamiento.
 - c) Solo después de que se produzca una brecha.
 - d) Antes del tratamiento cuando sea probable un alto riesgo.
 
@@ -491,8 +491,8 @@
 
 - a) Una imagen no procesable en todos los casos.
 - b) Estructurado, de uso común y lectura mecánica.
-- c) Un formato propietario necesariamente incompatible.
-- d) Exclusivamente un documento en papel.
+- c) En el formato propietario del responsable, aunque no permita lectura mecánica.
+- d) En un documento impreso que sustituya a la entrega de los datos en formato electrónico.
 
 **71.** ¿Desde qué fecha es aplicable con carácter general el Reglamento (UE) 2016/679?
 
@@ -520,7 +520,7 @@
 - a) Ley Orgánica 7/2021.
 - b) Ley 39/2015.
 - c) Reglamento (UE) 2024/1689.
-- d) Ley Orgánica 3/2018 exclusivamente.
+- d) Ley Orgánica 3/2018.
 
 **75.** ¿Cuál es la fecha general de aplicación del RIA, sin perjuicio de sus excepciones?
 
@@ -532,7 +532,7 @@
 **76.** Una persona solicita un presupuesto que requiere tratar sus datos de contacto. ¿Qué base del artículo 6.1 RGPD puede amparar el tratamiento estrictamente necesario para responder a esa solicitud precontractual?
 
 - a) La ejecución de potestades públicas.
-- b) La protección de intereses vitales necesariamente.
+- b) La protección de intereses vitales.
 - c) La obligación de obtener consentimiento explícito para todo tratamiento contractual.
 - d) La aplicación de medidas precontractuales a petición del interesado.
 
@@ -548,7 +548,7 @@
 - a) Usuario final particular en todo caso.
 - b) Proveedor.
 - c) Distribuidor en todo caso.
-- d) Delegado de protección de datos exclusivamente.
+- d) Delegado de protección de datos.
 
 **79.** ¿Cuál de estas funciones NO corresponde al delegado de protección de datos según el artículo 39 RGPD?
 
@@ -560,9 +560,9 @@
 **80.** En el régimen de corresponsabilidad, el interesado puede ejercer sus derechos:
 
 - a) Frente a cualquiera de los corresponsables.
-- b) Exclusivamente frente al primero que recabó sus datos.
+- b) Frente al corresponsable que recabó inicialmente sus datos, con exclusión de los demás.
 - c) Solo ante el DPD común.
-- d) Únicamente frente al designado en el acuerdo interno.
+- d) Frente al designado en el acuerdo interno, que puede impedir que se dirija a los demás.
 
 **81.** Según el artículo 50.1 del Reglamento de IA, ¿qué debe garantizar el proveedor al diseñar un sistema destinado a interactuar directamente con personas, salvo las excepciones previstas?
 
@@ -581,29 +581,29 @@
 **83.** Un encargado determina por sí mismo los fines y los medios de un tratamiento infringiendo el RGPD. A efectos de ese tratamiento:
 
 - a) Se considera responsable respecto de ese tratamiento.
-- b) Conserva exclusivamente la condición de encargado en todo caso.
+- b) Mantiene la condición de encargado aunque haya fijado los fines y medios del tratamiento.
 - c) Queda exento de responsabilidad si existe contrato.
 - d) Se convierte automáticamente en autoridad de control.
 
 **84.** ¿En qué condiciones resulta aplicable el derecho de portabilidad del artículo 20 RGPD, respecto de los datos facilitados por el interesado?
 
 - a) Cualquier tratamiento con independencia de su base y medios.
-- b) Tratamiento manual basado exclusivamente en obligación legal.
+- b) Tratamiento manual basado en una obligación legal.
 - c) Tratamiento automatizado basado en consentimiento o contrato.
-- d) Tratamiento automatizado basado necesariamente en ejercicio de poderes públicos.
+- d) Tratamiento automatizado basado en el ejercicio de poderes públicos.
 
 **85.** Según el artículo 28 RGPD, el contrato de encargo del tratamiento:
 
-- a) Debe formalizarse únicamente en escritura pública.
+- a) Debe formalizarse en escritura pública aunque esté disponible el formato escrito electrónico.
 - b) Debe constar por escrito, incluido el formato electrónico.
-- c) Puede ser exclusivamente verbal sin constancia documental.
+- c) Puede celebrarse verbalmente sin constancia documental.
 - d) Solo resulta necesario cuando se tratan datos de salud.
 
 **86.** Una brecha debe valorarse para decidir si se comunica a las personas afectadas. Indique el umbral que aplica con carácter general el artículo 34 RGPD.
 
 - a) Cualquier riesgo, por mínimo que sea.
 - b) Riesgo idéntico al de una notificación a la autoridad en todos los casos.
-- c) Exclusivamente riesgo de pérdida económica superior a 1.000 euros.
+- c) Riesgo de pérdida económica superior a 1.000 euros.
 - d) Probabilidad de alto riesgo para sus derechos y libertades.
 
 **87.** Señale la opción INCORRECTA respecto del consentimiento regulado en el RGPD:
@@ -622,7 +622,7 @@
 
 **89.** Un sistema de IA que cumple el RIA trata datos personales. Señale la afirmación correcta sobre la aplicación del RGPD en ese caso.
 
-- a) La evaluación de impacto del RIA sustituye siempre a la del RGPD.
+- a) La evaluación de impacto del RIA sustituye a la del RGPD respecto del mismo tratamiento.
 - b) La designación de un proveedor de IA elimina las obligaciones del responsable del tratamiento.
 - c) Ambos regímenes pueden concurrir; cumplir el RIA no sustituye la comprobación de licitud y garantías del RGPD.
 - d) El RIA deroga el RGPD para cualquier sistema de IA.
@@ -630,13 +630,13 @@
 **90.** Una empresa de 120 empleados trata datos personales de forma habitual en su actividad. ¿Puede acogerse a la excepción de registro de actividades del artículo 30.5 únicamente por su plantilla?
 
 - a) Sí, si no ha designado DPD.
-- b) Sí, siempre que tenga menos de 250 empleados.
+- b) Sí, porque emplea a menos de 250 personas.
 - c) No, porque el tratamiento no es ocasional.
-- d) Sí, siempre que no exista transferencia internacional.
+- d) Sí, si el tratamiento se mantiene dentro del Espacio Económico Europeo.
 
 **91.** Un interesado comprueba que su fecha de nacimiento registrada es incorrecta. ¿Qué derecho del artículo 16 RGPD permite corregirla?
 
-- a) Supresión exclusivamente.
+- a) Supresión.
 - b) Rectificación.
 - c) Portabilidad.
 - d) Oposición.
@@ -650,9 +650,9 @@
 
 **93.** Una empresa desarrolla un sistema de IA y lo comercializa bajo su propia marca. ¿Qué figura le corresponde en el RIA?
 
-- a) Distribuidor necesariamente.
+- a) Distribuidor.
 - b) Organismo notificado.
-- c) Responsable del despliegue exclusivamente.
+- c) Responsable del despliegue.
 - d) Proveedor.
 
 **94.** El derecho al olvido en búsquedas de Internet del artículo 93 LOPDGDD puede comportar:
@@ -673,8 +673,8 @@
 
 - a) Obtener una autorización individual de cada usuario para comercializar el modelo.
 - b) Publicar un resumen suficientemente detallado del contenido utilizado para entrenar el modelo conforme al régimen aplicable.
-- c) Publicar necesariamente todos los datos de entrenamiento íntegros.
-- d) Garantizar que el modelo nunca genere un resultado incorrecto.
+- c) Publicar los conjuntos de datos de entrenamiento íntegros.
+- d) Aportar una certificación de exactitud de cada respuesta generada por el modelo.
 
 **97.** Según el artículo 9.1 LOPDGDD, el solo consentimiento del afectado no basta para levantar la prohibición cuando la finalidad principal del tratamiento sea identificar:
 
@@ -700,7 +700,7 @@
 **100.** Mientras el responsable verifica la exactitud de datos impugnados por el interesado, ¿qué derecho puede ejercerse conforme al artículo 18 RGPD?
 
 - a) Limitación del tratamiento.
-- b) Oposición a la publicidad exclusivamente.
+- b) Oposición a la publicidad.
 - c) Supresión obligatoria inmediata en todo caso.
 - d) Portabilidad.
 

@@ -6,7 +6,7 @@
 
 **1.** ¿Qué siglas identifican un intermediario de seguridad para el acceso a servicios en la nube?
 
-- a) CSP exclusivamente.
+- a) CSP.
 - b) CBT.
 - c) CIR.
 - d) CASB.
@@ -27,10 +27,10 @@
 
 **4.** Una organización quiere dar acceso contextual únicamente a aplicaciones autorizadas, sin extender a los usuarios la conectividad IP general de su red interna. Señale la tecnología:
 
-- a) PPTP exclusivamente.
+- a) PPTP.
 - b) ZTNA.
 - c) RDP expuesto directamente.
-- d) GRE exclusivamente.
+- d) GRE.
 
 **5.** ¿Qué campo aparece en el tráiler ESP pero no en la cabecera AH?
 
@@ -41,15 +41,15 @@
 
 **6.** Dos sedes deben enlazar sus redes mediante un túnel entre las pasarelas, en lugar de establecer accesos individuales de usuario. La modalidad de VPN es:
 
-- a) Host-to-host exclusivamente.
-- b) Acceso remoto individual exclusivamente.
+- a) Host-to-host.
+- b) Acceso remoto individual.
 - c) Site-to-site.
 - d) Loopback.
 
 **7.** Una empresa necesita aplicar políticas al tráfico de navegación de sus usuarios y filtrar sus accesos web. Indique la tecnología orientada a ese fin:
 
 - a) HSM.
-- b) VLAN exclusivamente.
+- b) VLAN.
 - c) SAD.
 - d) SWG.
 
@@ -57,7 +57,7 @@
 
 - a) `ufw`
 - b) `netsh`
-- c) `nft exclusivamente`
+- c) `nft`
 - d) `firewall-cmd`
 
 **9.** ¿Cuál de las siguientes propiedades no proporciona AH por sí mismo?
@@ -69,10 +69,10 @@
 
 **10.** ¿Qué amenaza pretende agotar recursos de un servicio mediante tráfico procedente de numerosos orígenes?
 
-- a) ARP spoofing exclusivamente.
+- a) ARP spoofing.
 - b) DNSSEC.
 - c) DDoS.
-- d) Replay exclusivamente.
+- d) Replay.
 
 **11.** ¿Qué campo IP mutable durante el tránsito no se autentica con su valor ordinario mediante AH?
 
@@ -100,7 +100,7 @@
 - a) DHCP snooping.
 - b) LLDP.
 - c) Spanning Tree.
-- d) Dynamic ARP Inspection exclusivamente.
+- d) Dynamic ARP Inspection.
 
 **15.** ¿Qué vulnerabilidad divulgada en 2017 se relaciona con la reinstalación de claves en intercambios WPA/WPA2?
 
@@ -141,14 +141,14 @@
 
 - a) OSSEC.
 - b) OpenVPN.
-- c) Wireshark exclusivamente.
-- d) Nmap exclusivamente.
+- c) Wireshark.
+- d) Nmap.
 
 **21.** Para publicar que un sistema autónomo está autorizado a originar un prefijo se necesita un objeto de RPKI. Seleccione el objeto apropiado:
 
 - a) SPN.
 - b) ROA.
-- c) CRL exclusivamente.
+- c) CRL.
 - d) SLA.
 
 **22.** Un operador contrasta los anuncios BGP con las autorizaciones de origen obtenidas de RPKI y los clasifica como válidos, inválidos o sin cobertura. El procedimiento descrito es:
@@ -162,7 +162,7 @@
 
 - a) BYOD.
 - b) COBO sin uso personal.
-- c) CYOD exclusivamente.
+- c) CYOD.
 - d) COPE.
 
 **24.** La investigación de una alerta concluye que la actividad señalada como maliciosa era legítima. Desde el punto de vista de la detección, el resultado es:
@@ -177,13 +177,13 @@
 - a) CREATE_CHILD_SA.
 - b) Aggressive Mode.
 - c) Quick Mode.
-- d) IKE_SA_INIT exclusivamente.
+- d) IKE_SA_INIT.
 
 **26.** ¿Qué mecanismo comprueba la confianza de los componentes de arranque conforme a una política de firmas?
 
 - a) DNSSEC.
-- b) BitLocker exclusivamente.
-- c) NAC exclusivamente.
+- b) BitLocker.
+- c) NAC.
 - d) Secure Boot.
 
 **27.** ¿Qué tecnología VPN trabaja sobre UDP en capa IP y utiliza claves públicas con un conjunto criptográfico predefinido?
@@ -195,7 +195,7 @@
 
 **28.** ¿Qué tipo de interfaz virtual entrega tramas Ethernet a un programa de VPN compatible?
 
-- a) Loopback exclusivamente.
+- a) Loopback.
 - b) TAP.
 - c) TUN.
 - d) VRF.
@@ -224,15 +224,15 @@
 **32.** Un IDS ha aprendido un patrón de comportamiento habitual y alerta ante desviaciones, en lugar de limitarse a comparar firmas conocidas. La técnica descrita es:
 
 - a) Detección de anomalías.
-- b) Detección por firmas exclusivamente.
+- b) Detección por firmas.
 - c) Filtrado de direcciones estáticas.
-- d) Control de acceso discrecional exclusivamente.
+- d) Control de acceso discrecional.
 
 **33.** ¿Qué arquitectura combina funciones de conectividad WAN y seguridad suministradas habitualmente desde infraestructura distribuida?
 
 - a) SIEM.
 - b) HIDS.
-- c) SSE exclusivamente.
+- c) SSE.
 - d) SASE.
 
 **34.** ¿Qué mecanismo de autenticación PPP utiliza desafío y respuesta?
@@ -253,7 +253,7 @@
 
 - a) Policy Enforcement Point.
 - b) RIR.
-- c) Policy Engine exclusivamente.
+- c) Policy Engine.
 - d) DNS resolver.
 
 **37.** ¿Qué número de protocolo IP identifica a ESP?
@@ -268,7 +268,7 @@
 - a) Modo principal.
 - b) Modo túnel.
 - c) Modo agresivo.
-- d) Modo transporte exclusivamente.
+- d) Modo transporte.
 
 **39.** ¿Qué campo de AH y ESP se utiliza para identificar la asociación de seguridad con la que se procesa el paquete?
 
@@ -279,7 +279,7 @@
 
 **40.** ¿Qué mecanismo Linux valida el camino inverso de paquetes IPv4 para ayudar a evitar determinadas suplantaciones de origen?
 
-- a) ip_forward exclusivamente.
+- a) ip_forward.
 - b) TCP keepalive.
 - c) rp_filter.
 - d) SLAAC.
@@ -287,16 +287,16 @@
 **41.** ¿Qué término describe la propagación de un compromiso desde un sistema inicial hacia otros recursos internos?
 
 - a) Movimiento lateral.
-- b) Exfiltración exclusivamente.
-- c) Reconocimiento pasivo exclusivamente.
+- b) Exfiltración.
+- c) Reconocimiento pasivo.
 - d) Failover.
 
 **42.** En Linux, un administrador utiliza `nft` para consultar y gestionar las reglas de filtrado. ¿Cuál de los sistemas propuestos está administrando con ese comando?
 
 - a) OpenVPN.
-- b) firewalld exclusivamente.
+- b) firewalld.
 - c) nftables.
-- d) iptables exclusivamente.
+- d) iptables.
 
 **43.** ¿Qué término identifica una solución integrada de gestión de amenazas que reúne funciones de firewall, antimalware e IPS?
 
@@ -324,26 +324,26 @@
 - a) PKI.
 - b) SIEM.
 - c) SAD.
-- d) SOAR exclusivamente.
+- d) SOAR.
 
-**47.** ¿Qué tipo de pasarela intermedia conexiones sin requerir inspección completa de los mensajes de aplicación?
+**47.** ¿Qué tipo de pasarela tiene como función característica intermediar conexiones a nivel de transporte, sin interpretar los mensajes en el protocolo de aplicación?
 
 - a) Circuit-level gateway.
-- b) Proxy de aplicación necesariamente.
+- b) Proxy de aplicación.
 - c) Servidor DNS autoritativo.
-- d) Router sin estado exclusivamente.
+- d) Router sin estado.
 
 **48.** Una misma infraestructura debe mantener tablas de encaminamiento virtuales separadas, no solo separar redes en capa 2. ¿Cuál de las siguientes tecnologías cumple ese requisito?
 
 - a) LACP.
-- b) VLAN exclusivamente.
+- b) VLAN.
 - c) WPS.
 - d) VRF.
 
-**49.** ¿Qué arquitectura clásica utiliza un router de filtrado y un host bastión protegido mediante reglas?
+**49.** ¿Qué arquitectura clásica sitúa un host bastión detrás de un router de filtrado, dentro de la red interna y sin crear una subred perimetral independiente?
 
 - a) Dual-homed host sin router de filtrado.
-- b) Screened subnet necesariamente.
+- b) Screened subnet.
 - c) Screened host.
 - d) Red plana.
 
@@ -357,7 +357,7 @@
 **51.** ¿Qué puerto UDP utiliza normalmente IPsec NAT Traversal para transportar ESP encapsulado?
 
 - a) 443.
-- b) 500 exclusivamente.
+- b) 500.
 - c) 1723.
 - d) 4500.
 
@@ -365,36 +365,36 @@
 
 - a) `ufw status`
 - b) `nft list ruleset`
-- c) `nft list tables exclusivamente`
-- d) `iptables -S exclusivamente`
+- c) `nft list tables`
+- d) `iptables -S`
 
 **53.** El equipo de seguridad necesita recoger telemetría de los puestos de usuario para detectar amenazas, investigarlas y responder a ellas. Seleccione la tecnología:
 
 - a) VPN.
-- b) DLP exclusivamente.
-- c) MDM exclusivamente.
+- b) DLP.
+- c) MDM.
 - d) EDR.
 
 **54.** ¿Qué zona perimetral permite alojar servicios publicados con acceso restringido a la red interna?
 
-- a) Red de almacenamiento exclusivamente.
+- a) Red de almacenamiento.
 - b) Red loopback.
 - c) DMZ.
-- d) Red de gestión exclusivamente.
+- d) Red de gestión.
 
 **55.** ¿Qué arquitectura utiliza clásicamente un bastión con dos interfaces sin reenvío IP directo entre ellas?
 
-- a) Screening router exclusivamente.
+- a) Screening router.
 - b) Dual-homed host.
 - c) Bridge transparente.
-- d) Screened subnet necesariamente.
+- d) Screened subnet.
 
 **56.** Se compara un cortafuegos que evalúa paquetes aisladamente con otro que conserva información sobre cada conexión. El segundo emplea:
 
 - a) Filtrado de paquetes sin estado.
 - b) Stateful inspection.
 - c) Repetidor multipuerto.
-- d) ACL sin estado exclusivamente.
+- d) ACL sin estado.
 
 **57.** ¿Qué técnica defensiva redirige la resolución de dominios maliciosos a destinos controlados?
 
@@ -414,7 +414,7 @@
 
 - a) LVM.
 - b) Netfilter.
-- c) SELinux exclusivamente.
+- c) SELinux.
 - d) Systemd.
 
 **60.** Un colector de monitorización necesita recibir información de flujos IP mediante un protocolo normalizado. Señale el protocolo apropiado:
@@ -461,10 +461,10 @@
 
 **66.** Un control de seguridad examina el tráfico en línea y, si detecta una amenaza, puede bloquearlo. La categoría de protección descrita es:
 
-- a) Honeypot exclusivamente.
+- a) Honeypot.
 - b) IPS.
 - c) NetFlow collector.
-- d) IDS pasivo exclusivamente.
+- d) IDS pasivo.
 
 **67.** ¿Qué protocolo de túnel utiliza habitualmente UDP 1701 y no cifra por sí mismo?
 
@@ -490,9 +490,9 @@
 **70.** ¿Qué componente lógico de Zero Trust decide si se concede acceso a un recurso según las políticas aplicables?
 
 - a) Policy Engine.
-- b) Policy Administrator exclusivamente.
+- b) Policy Administrator.
 - c) Servidor de nombres.
-- d) Policy Enforcement Point exclusivamente.
+- d) Policy Enforcement Point.
 
 **71.** Para exigir dos factores no basta con pedir dos secretos memorizados. Indique la combinación que pertenece a dos categorías diferentes:
 
@@ -519,7 +519,7 @@
 
 - a) Son unidireccionales.
 - b) No requieren parámetros criptográficos.
-- c) Son siempre bidireccionales.
+- c) Son bidireccionales.
 - d) Solo se utilizan en IPv6.
 
 **75.** Para comprobar la norma que define la protección de tramas Ethernet mediante MACsec debe consultarse:
@@ -553,13 +553,13 @@
 **79.** La prioridad en los puestos de usuario es contar con medidas de protección preventivas integradas. Indique la categoría de producto que pone el foco en esa función:
 
 - a) EPP.
-- b) XDR exclusivamente.
+- b) XDR.
 - c) SIEM.
-- d) EDR exclusivamente.
+- d) EDR.
 
 **80.** ¿Qué tipo de VPN de operador proporciona servicios de encaminamiento IP separado sin garantizar cifrado?
 
-- a) L2VPN exclusivamente.
+- a) L2VPN.
 - b) L3VPN.
 - c) SFTP.
 - d) HTTPS.
@@ -567,7 +567,7 @@
 **81.** ¿Qué motor WAF puede emplear las reglas OWASP Core Rule Set?
 
 - a) WireGuard.
-- b) Zeek exclusivamente.
+- b) Zeek.
 - c) Postfix.
 - d) ModSecurity.
 
@@ -580,7 +580,7 @@
 
 **83.** Se necesita un software de VPN que admita tanto interfaces TUN como TAP y utilice TLS en su canal de control. Seleccione la solución:
 
-- a) WireGuard exclusivamente.
+- a) WireGuard.
 - b) PPTP.
 - c) OpenVPN.
 - d) GRE.
@@ -609,9 +609,9 @@
 **87.** El equipo quiere coordinar y automatizar procedimientos de respuesta autorizados, no limitarse a centralizar eventos. Esta función corresponde a:
 
 - a) SOAR.
-- b) MDM exclusivamente.
+- b) MDM.
 - c) SNMP.
-- d) SIEM exclusivamente.
+- d) SIEM.
 
 **88.** ¿Qué herramienta de análisis de tráfico permite examinar protocolos mediante capturas autorizadas de paquetes?
 
@@ -629,9 +629,9 @@
 
 **90.** La protección debe centrarse en la aplicación web y para ello inspeccionará el tráfico HTTP. El tipo de cortafuegos diseñado específicamente para ese uso es:
 
-- a) NIDS pasivo exclusivamente.
+- a) NIDS pasivo.
 - b) WAF.
-- c) DLP de almacenamiento exclusivamente.
+- c) DLP de almacenamiento.
 - d) NAC.
 
 **91.** ¿Qué RFC especifica la encapsulación UDP de paquetes ESP para atravesar NAT?
@@ -658,7 +658,7 @@
 **94.** ¿Qué término identifica la interposición de un tercero entre dos interlocutores?
 
 - a) Repudio.
-- b) Movimiento lateral exclusivamente.
+- b) Movimiento lateral.
 - c) Man-in-the-Middle.
 - d) Denegación de servicio distribuida.
 
@@ -687,13 +687,13 @@
 
 - a) Full tunnel.
 - b) Host-only.
-- c) Proxy directo exclusivamente.
+- c) Proxy directo.
 - d) Split tunnel.
 
 **99.** ¿Qué intercambio IKEv2 negocia parámetros criptográficos y comunica nonces y contribuciones Diffie-Hellman?
 
 - a) INFORMATIONAL.
-- b) IKE_AUTH exclusivamente.
+- b) IKE_AUTH.
 - c) IKE_SA_INIT.
 - d) Quick Mode.
 
@@ -702,7 +702,7 @@
 - a) Honeynet.
 - b) Backbone.
 - c) Extranet.
-- d) Honeypot individual necesariamente.
+- d) Honeypot individual.
 
 ## 2. Solucionario
 

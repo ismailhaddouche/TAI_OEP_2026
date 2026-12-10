@@ -90,7 +90,7 @@
 
 **13.** El gestor desea recorrer una rama de la MIB con `GETBULK`, no obtener un único valor. La utilidad de Net-SNMP que realiza ese recorrido es:
 
-- a) snmpwalk exclusivamente
+- a) `snmpwalk`
 - b) `snmpbulkwalk`
 - c) `snmpget`
 - d) `snmptrapd`
@@ -121,7 +121,7 @@
 - a) REPORT
 - b) GETBULK
 - c) SET
-- d) GETNEXT exclusivamente
+- d) GETNEXT
 
 **18.** Un administrador quiere identificar el objeto de política granular que resulta aplicable a un usuario de AD DS. El atributo calculado que lo identifica es:
 
@@ -141,7 +141,7 @@
 
 - a) `.255`
 - b) `.128`
-- c) .1 siempre
+- c) `.1`
 - d) `.0`
 
 **21.** Un cliente DHCPv4 recibe una dirección, pero también necesita conocer los routers predeterminados que debe utilizar. El número de la opción que transporta esa información es:
@@ -211,14 +211,14 @@
 
 - a) RWDC
 - b) PDC Emulator
-- c) GC exclusivamente
+- c) GC
 - d) RODC
 
 **31.** ¿Qué versión de SNMP incorporó GETBULK y contadores de 64 bits, manteniendo comunidades en su variante c?
 
 - a) SNMPv2c.
 - b) SNMPv1.
-- c) SNMPv3 exclusivamente.
+- c) SNMPv3.
 - d) SNMPv4.
 
 **32.** ¿Qué nivel de severidad syslog representa Emergency?
@@ -253,7 +253,7 @@
 
 - a) Jitter.
 - b) Disponibilidad.
-- c) RTT exclusivamente.
+- c) RTT.
 - d) Goodput.
 
 **37.** ¿Qué organismo mantiene la escala UTC(ROA), utilizada como base de la hora legal española?
@@ -261,7 +261,7 @@
 - a) Real Instituto y Observatorio de la Armada.
 - b) Centro Criptológico Nacional.
 - c) Instituto Nacional de Estadística.
-- d) Instituto Geográfico Nacional exclusivamente.
+- d) Instituto Geográfico Nacional.
 
 **38.** Antes de modificar el esquema de todo un bosque de Active Directory debe identificarse el rol FSMO que controla esos cambios. Indique cuál:
 
@@ -280,7 +280,7 @@
 **40.** ¿Qué mecanismo Linux proporciona módulos de autenticación y gestión de sesiones para aplicaciones compatibles?
 
 - a) DNSSEC
-- b) NSS exclusivamente
+- b) NSS
 - c) NTP
 - d) PAM
 
@@ -288,7 +288,7 @@
 
 - a) Packet capture.
 - b) Traffic shaping.
-- c) Traffic policing exclusivamente.
+- c) Traffic policing.
 - d) Port mirroring.
 
 **42.** Para comprobar la versión de una zona DNS se necesita su número de serie, que forma parte de sus datos administrativos. El registro donde figura es:
@@ -308,7 +308,7 @@
 **44.** ¿Qué estructura de AD DS constituye la frontera de seguridad y agrupa dominios con esquema y configuración comunes?
 
 - a) Sitio.
-- b) Árbol necesariamente.
+- b) Árbol.
 - c) Unidad organizativa.
 - d) Bosque.
 
@@ -324,7 +324,7 @@
 - a) Counter64
 - b) TimeTicks
 - c) Gauge32
-- d) Integer32 exclusivamente
+- d) Integer32
 
 **47.** ¿Qué modelo de SNMPv3 define mecanismos de autenticación y privacidad basados en usuarios?
 
@@ -344,7 +344,7 @@
 
 - a) VACM
 - b) AgentX
-- c) USM exclusivamente
+- c) USM
 - d) SMIv2
 
 **50.** ¿Qué estándar IETF define la exportación de información de flujos IP mediante RFC 7011?
@@ -371,7 +371,7 @@
 **53.** Para representar en texto entradas de un directorio LDAP y cambios sobre ellas, el formato habitual es:
 
 - a) PCAP
-- b) DSML exclusivamente
+- b) DSML
 - c) LDIF
 - d) LDF
 
@@ -380,7 +380,7 @@
 - a) YANG
 - b) LDIF
 - c) PCAP
-- d) ASN.1 BER exclusivamente
+- d) ASN.1 BER
 
 **55.** El tráfico ya está guardado en un archivo. Para leerlo desde `tcpdump`, sin capturar de nuevo, debe seleccionarse la opción:
 
@@ -420,7 +420,7 @@
 **60.** ¿Qué operación LDAP permite renombrar o trasladar una entrada dentro de las condiciones admitidas?
 
 - a) Compare.
-- b) Modify exclusivamente.
+- b) Modify.
 - c) Modify DN.
 - d) Abandon.
 
@@ -443,7 +443,7 @@
 - a) TACACS+
 - b) RESTCONF
 - c) CMIP
-- d) NETCONF exclusivamente
+- d) NETCONF
 
 **64.** ¿Qué comando Cisco IOS permite configurar un relay de determinadas difusiones UDP, entre ellas DHCP, en una interfaz de capa 3?
 
@@ -475,8 +475,8 @@
 
 **68.** ¿Qué tipo de grupos de Active Directory permite asignar permisos de acceso a recursos?
 
-- a) Grupos de distribución exclusivamente.
-- b) Unidades organizativas exclusivamente.
+- a) Grupos de distribución.
+- b) Unidades organizativas.
 - c) Grupos de seguridad.
 - d) Sitios.
 
@@ -552,7 +552,7 @@
 
 **79.** ¿Qué protocolo de telefonía IP se orienta al establecimiento, modificación y terminación de sesiones?
 
-- a) RTCP exclusivamente
+- a) RTCP
 - b) RTP
 - c) SNMP
 - d) SIP
@@ -610,7 +610,7 @@
 
 - a) sFlow.
 - b) LDAP.
-- c) Syslog exclusivamente.
+- c) Syslog.
 - d) TACACS+.
 
 **88.** Después de recibir `DHCPACK`, el cliente comprueba que la dirección IPv4 asignada ya la utiliza otro equipo. El mensaje DHCPv4 que debe enviar es:
@@ -623,7 +623,7 @@
 **89.** ¿Qué herramienta está orientada a visualizar estados y alertas provenientes de sistemas como Nagios y otros monitores?
 
 - a) tcpdump.
-- b) Cacti exclusivamente.
+- b) Cacti.
 - c) Kea.
 - d) Nagstamon.
 
@@ -660,7 +660,7 @@
 - a) SID
 - b) SPN
 - c) PSO
-- d) GPO exclusivamente
+- d) GPO
 
 **95.** ¿Qué tipo de transferencia DNS permite recuperar cambios incrementales de una zona?
 
@@ -687,7 +687,7 @@
 
 - a) SNMPv1.
 - b) CMIP.
-- c) RMON1 exclusivamente.
+- c) RMON1.
 - d) RMON2.
 
 **99.** ¿Cuántos bits ocupa PCP en una etiqueta VLAN IEEE 802.1Q?

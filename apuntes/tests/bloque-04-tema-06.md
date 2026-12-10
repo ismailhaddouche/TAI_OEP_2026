@@ -36,7 +36,7 @@
 
 - a) SC-FDMA.
 - b) TDMA GSM.
-- c) OFDMA exclusivamente como técnica clásica de enlace descendente.
+- c) OFDMA.
 - d) W-CDMA.
 
 **6.** Un dispositivo Wi-Fi de bajo consumo debe acordar cuándo permanecer activo y cuándo entrar en reposo. ¿Cuál de los siguientes mecanismos permite negociar esos intervalos?
@@ -90,7 +90,7 @@
 
 **13.** ¿Qué límite relaciona la tasa binaria máxima de un canal ideal sin ruido con el ancho de banda y el número de estados de señal?
 
-- a) Límite de Shannon para canal ruidoso exclusivamente.
+- a) Límite de Shannon para canal ruidoso.
 - b) Ley de Metcalfe.
 - c) Ley de Amdahl.
 - d) Límite de Nyquist.
@@ -196,13 +196,13 @@
 **28.** ¿Qué material caracteriza a la fibra óptica POF?
 
 - a) Cobre trenzado.
-- b) Sílice exclusivamente.
+- b) Sílice.
 - c) Polímeros ópticos.
 - d) Aluminio coaxial.
 
 **29.** Para estimar la capacidad teórica de un canal con ruido blanco gaussiano se conocen su ancho de banda y la relación señal/ruido. El teorema aplicable es:
 
-- a) Fourier exclusivamente.
+- a) Fourier.
 - b) Nyquist para canal ideal sin ruido.
 - c) Hamming.
 - d) Shannon-Hartley.
@@ -218,7 +218,7 @@
 
 - a) FDD.
 - b) CSMA/CA.
-- c) ARQ exclusivamente.
+- c) ARQ.
 - d) FEC.
 
 **32.** ¿Qué función del núcleo 5G se encarga principalmente del plano de usuario?
@@ -238,7 +238,7 @@
 **34.** Una señal analógica se convierte en digital pasando por muestreo, cuantificación y codificación. Señale la técnica que reúne esas operaciones:
 
 - a) PSK.
-- b) OFDM exclusivamente.
+- b) OFDM.
 - c) PCM.
 - d) TDM.
 
@@ -247,7 +247,7 @@
 - a) Jitter.
 - b) Atenuación.
 - c) Diafonía.
-- d) Distorsión de fase exclusivamente.
+- d) Distorsión de fase.
 
 **36.** ¿Qué frecuencia utiliza NFC?
 
@@ -261,7 +261,7 @@
 - a) Full duplex.
 - b) Half duplex.
 - c) Simplex.
-- d) Asíncrona exclusivamente.
+- d) Asíncrona.
 
 **38.** ¿Cuántos canales de radio tiene Bluetooth Low Energy en la banda de 2,4 GHz?
 
@@ -273,7 +273,7 @@
 **39.** ¿En qué unidad se expresa la tasa de símbolos transmitidos por segundo?
 
 - a) Decibelios.
-- b) Bits por segundo necesariamente.
+- b) Bits por segundo.
 - c) Baudios.
 - d) Hercios de portadora.
 
@@ -288,7 +288,7 @@
 
 - a) USSD.
 - b) VoLTE.
-- c) VoWiFi exclusivamente.
+- c) VoWiFi.
 - d) GPRS.
 
 **42.** Por una misma fibra se quieren transportar a la vez varias señales ópticas, cada una en una longitud de onda distinta. Seleccione la técnica:
@@ -296,7 +296,7 @@
 - a) WDM.
 - b) TDM.
 - c) CDM.
-- d) FDD exclusivamente.
+- d) FDD.
 
 **43.** ¿Qué identificador de significado local se utiliza en Frame Relay para identificar conexiones de enlace?
 
@@ -309,7 +309,7 @@
 
 - a) PAN.
 - b) CAN.
-- c) MAN exclusivamente.
+- c) MAN.
 - d) WAN.
 
 **45.** ¿Qué designación corresponde a una categoría de fibra multimodo?
@@ -319,12 +319,12 @@
 - c) Cat 6A.
 - d) OS2.
 
-**46.** Cada unidad de datos se delimita normalmente con un bit de inicio y uno o más bits de parada. ¿A cuál de estas modalidades corresponde la descripción?
+**46.** Cada unidad de datos se delimita normalmente con un bit de inicio y uno o más bits de parada. Según la temporización, ¿qué modalidad de transmisión se describe?
 
 - a) Asíncrona.
-- b) Paralela necesariamente.
-- c) Síncrona exclusivamente.
-- d) Isócrona exclusivamente.
+- b) Paralela.
+- c) Síncrona.
+- d) Isócrona.
 
 **47.** ¿Qué protocolo distribuye etiquetas MPLS y utiliza habitualmente el puerto 646 para descubrimiento UDP y sesiones TCP?
 
@@ -336,13 +336,13 @@
 **48.** ¿Qué fenómeno se reduce en fibras multimodo mediante un perfil de índice de refracción gradual?
 
 - a) Dispersión modal.
-- b) Atenuación por conectores exclusivamente.
+- b) Atenuación por conectores.
 - c) Interferencia electromagnética.
-- d) Absorción por grupos OH exclusivamente.
+- d) Absorción por grupos OH.
 
 **49.** ¿Qué técnica histórica almacena y reenvía mensajes completos en los nodos intermedios?
 
-- a) Conmutación de datagramas exclusivamente.
+- a) Conmutación de datagramas.
 - b) Conmutación de circuitos.
 - c) Multiplexación por frecuencia.
 - d) Conmutación de mensajes.
@@ -384,10 +384,10 @@
 
 **55.** ¿Qué mecanismo Wi-Fi 7 permite operar sobre múltiples enlaces de forma coordinada?
 
-- a) BSS Coloring exclusivamente.
+- a) BSS Coloring.
 - b) MLO.
 - c) CSMA/CD.
-- d) TWT exclusivamente.
+- d) TWT.
 
 **56.** ¿Qué medida caracteriza la diafonía en el extremo próximo al punto de emisión?
 
@@ -419,9 +419,9 @@
 
 **60.** ¿Qué técnica de acceso múltiple asigna a distintos usuarios grupos de subportadoras ortogonales y recursos temporales?
 
-- a) FDMA exclusivamente.
+- a) FDMA.
 - b) OFDM como mera multiplexación.
-- c) TDMA exclusivamente.
+- c) TDMA.
 - d) OFDMA.
 
 **61.** ¿Qué conector óptico se emplea habitualmente para agrupar múltiples fibras en una sola conexión?
@@ -433,7 +433,7 @@
 
 **62.** ¿Qué técnica de modulación combina componentes en cuadratura equivalentes a variaciones de amplitud y fase?
 
-- a) FSK exclusivamente.
+- a) FSK.
 - b) NRZ.
 - c) QAM.
 - d) AMI.
@@ -448,9 +448,9 @@
 **64.** ¿Qué técnica de acceso radio utiliza UMTS en su modalidad UTRA FDD?
 
 - a) TDMA clásico GSM.
-- b) OFDMA exclusivamente.
+- b) OFDMA.
 - c) W-CDMA.
-- d) SC-FDMA exclusivamente.
+- d) SC-FDMA.
 
 **65.** ¿Qué estándar IEEE corresponde a Wi-Fi 6 y Wi-Fi 6E?
 
@@ -462,9 +462,9 @@
 **66.** ¿Qué especificación permite prestar servicios de datos sobre redes híbridas de fibra y coaxial?
 
 - a) DOCSIS.
-- b) GPON exclusivamente.
+- b) GPON.
 - c) VDSL.
-- d) SDH exclusivamente.
+- d) SDH.
 
 **67.** Identifique el Release de 3GPP con el que comenzó la evolución denominada 5G-Advanced:
 
@@ -520,7 +520,7 @@
 - a) CDMA.
 - b) FDD.
 - c) TDD.
-- d) WDM exclusivamente.
+- d) WDM.
 
 **75.** ¿Qué tecnología LPWAN utiliza la modulación LoRa como base de su capa física?
 
@@ -531,7 +531,7 @@
 
 **76.** ¿Qué recomendación de ITU-T define la codificación PCM convencional de voz a 64 kbit/s?
 
-- a) G.729 exclusivamente.
+- a) G.729.
 - b) G.984.
 - c) G.9807.1.
 - d) G.711.
@@ -567,7 +567,7 @@
 **81.** ¿Qué técnica de detección de errores utiliza operaciones polinómicas sobre secuencias binarias?
 
 - a) CRC.
-- b) HMAC exclusivamente.
+- b) HMAC.
 - c) QAM.
 - d) PCM.
 
@@ -638,7 +638,7 @@
 
 - a) SDMA.
 - b) HARQ.
-- c) CRC exclusivamente.
+- c) CRC.
 - d) FDMA.
 
 **92.** ¿Qué denominación recibe una agrupación Bluetooth Classic de varias piconets interconectadas?
@@ -653,7 +653,7 @@
 - a) NFC.
 - b) Matter.
 - c) DOCSIS.
-- d) LoRa exclusivamente.
+- d) LoRa.
 
 **94.** ¿Qué código de línea de tres niveles utiliza 100BASE-TX junto a la codificación de bloques correspondiente?
 
@@ -679,8 +679,8 @@
 **97.** ¿Qué familia de fibra se identifica mediante las designaciones OS1 y OS2?
 
 - a) Monomodo.
-- b) Multimodo de índice gradual exclusivamente.
-- c) Multimodo de índice escalonado exclusivamente.
+- b) Multimodo de índice gradual.
+- c) Multimodo de índice escalonado.
 - d) Coaxial óptico.
 
 **98.** Para comparar especificaciones de cableado, señale la frecuencia característica de la categoría 8:
@@ -700,7 +700,7 @@
 **100.** ¿Qué impurezas provocan el denominado pico de agua en fibras de sílice?
 
 - a) Electrones libres del blindaje.
-- b) Iones de sodio exclusivamente.
+- b) Iones de sodio.
 - c) Cristales de silicio puro.
 - d) Grupos OH.
 

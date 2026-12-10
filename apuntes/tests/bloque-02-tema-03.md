@@ -6,10 +6,10 @@
 
 **1.** Se desea validar que un XML respeta una estructura y que sus valores pertenecen a los tipos exigidos. Identifique la tecnología con la que se definen esas reglas.
 
-- a) XPath exclusivamente.
+- a) XPath.
 - b) CSS.
 - c) XSD.
-- d) XSLT exclusivamente.
+- d) XSLT.
 
 **2.** ¿Qué organización VSAM permite acceder a los registros mediante su número relativo?
 
@@ -34,7 +34,7 @@
 
 **5.** Un algoritmo separa el problema en otros más pequeños, resuelve cada uno recursivamente y combina las soluciones. Señale la estrategia utilizada.
 
-- a) Voraz exclusivamente.
+- a) Voraz.
 - b) Búsqueda lineal.
 - c) Sondeo lineal.
 - d) Divide y vencerás.
@@ -92,19 +92,19 @@
 
 - a) No admite secuencias.
 - b) Es un subconjunto binario de XML.
-- c) Las claves deben ir siempre entre comillas dobles.
+- c) Las claves se escriben obligatoriamente entre comillas dobles.
 - d) La indentación es significativa y no se emplean tabuladores para indentar.
 
 **14.** Dos registros quedan empatados al ordenar un fichero por clave. Indique qué garantiza una ordenación estable en este caso.
 
 - a) Mantiene todos los registros en sus posiciones iniciales.
-- b) Usa necesariamente espacio auxiliar constante.
-- c) Tiene siempre complejidad O(n log n).
+- b) Garantiza un espacio auxiliar constante.
+- c) Garantiza una complejidad O(n log n) en el peor caso.
 - d) Conserva el orden relativo de registros con claves iguales.
 
 **15.** Al generar candidatos parciales, un algoritmo retrocede en cuanto la rama actual incumple una restricción. Identifique la técnica.
 
-- a) Búsqueda binaria exclusivamente.
+- a) Búsqueda binaria.
 - b) Counting sort.
 - c) Backtracking.
 - d) Sondeo cuadrático.
@@ -146,7 +146,7 @@
 
 **21.** Al recorrer un grafo por niveles con BFS, se necesita una estructura auxiliar para guardar los vértices descubiertos que quedan por visitar. Indique cuál.
 
-- a) Montículo máximo necesariamente.
+- a) Montículo máximo.
 - b) Tabla hash como sustituto de la frontera.
 - c) Pila LIFO.
 - d) Cola FIFO.
@@ -154,9 +154,9 @@
 **22.** Una bicola de entrada restringida permite:
 
 - a) Insertar por un extremo y extraer por ambos.
-- b) Insertar y extraer únicamente por el mismo extremo.
+- b) Insertar y extraer desde el mismo extremo, con el otro cerrado a ambas operaciones.
 - c) Insertar por ambos extremos y extraer por uno.
-- d) Extraer únicamente el elemento de máxima prioridad.
+- d) Extraer por prioridad, independientemente del extremo de inserción.
 
 **23.** En un árbol B de orden 6, definido como máximo número de hijos, ¿cuántas claves puede contener como máximo un nodo?
 
@@ -177,7 +177,7 @@
 - a) Es una estructura que carece de operaciones.
 - b) Define el comportamiento de las operaciones sin imponer su representación interna.
 - c) Exige una implementación mediante nodos enlazados.
-- d) Define necesariamente la disposición física de los bytes.
+- d) Define la disposición física de los bytes con los que se representa cada elemento.
 
 **26.** Para justificar la corrección de un bucle se formula un invariante. Señale la afirmación que lo describe.
 
@@ -226,7 +226,7 @@
 - a) GZIP empaqueta directorios sin compresión; TAR cifra los ficheros.
 - b) Ambos son formatos de ejecutables.
 - c) TAR empaqueta ficheros; GZIP comprime un flujo de datos.
-- d) TAR siempre comprime mediante DEFLATE.
+- d) TAR aplica DEFLATE a los datos y GZIP empaqueta su resultado.
 
 **33.** Una matriz de 4 filas y 6 columnas se almacena por filas, sin relleno, con índices desde cero y elementos de 4 bytes. ¿Qué desplazamiento tiene A[2,3]?
 
@@ -245,7 +245,7 @@
 **35.** ¿Qué caracteriza un índice secundario?
 
 - a) Sustituye físicamente todos los registros del fichero.
-- b) Debe ser siempre disperso.
+- b) Indexa la clave de la que depende el orden de los registros.
 - c) Proporciona acceso por una clave distinta del orden principal del fichero.
 - d) Solo puede tener una entrada.
 
@@ -321,7 +321,7 @@
 
 **46.** ¿Qué característica de los árboles B+ facilita las búsquedas por intervalos?
 
-- a) Todos los datos se almacenan exclusivamente en la raíz.
+- a) Los datos están en la raíz y las hojas contienen las claves separadoras.
 - b) Los nodos se organizan por orden de inserción sin claves.
 - c) Las hojas se sitúan a profundidades diferentes.
 - d) Las hojas suelen estar enlazadas y contienen las entradas de datos o sus referencias.
@@ -331,7 +331,7 @@
 - a) Generar tramos ordenados y fusionarlos secuencialmente.
 - b) Utilizar una pila de tamaño fijo sin almacenamiento externo.
 - c) Aplicar búsqueda binaria sin ordenar.
-- d) Aplicar exclusivamente selección directa sobre todo el fichero cargado en RAM.
+- d) Aplicar selección directa tras cargar el fichero completo en RAM.
 
 **48.** Un AVL vacío recibe las claves 50, 30 y 40 en ese orden. ¿Qué operación restaura el equilibrio?
 
@@ -358,7 +358,7 @@
 
 - a) Impide almacenar registros de longitud fija.
 - b) No favorece consultas por intervalo de claves.
-- c) Necesita necesariamente lectura secuencial de todo el fichero.
+- c) Las búsquedas por igualdad requieren leer todo el fichero en orden.
 - d) No permite búsquedas por igualdad.
 
 **52.** ¿Qué organización resulta adecuada para recorrer masivamente registros ordenados por clave sin mantener un índice adicional?
@@ -392,7 +392,7 @@
 **56.** ¿Qué método histórico utiliza áreas de desbordamiento y puede requerir reorganización periódica tras inserciones?
 
 - a) ISAM.
-- b) LDS exclusivamente.
+- b) LDS.
 - c) FIFO.
 - d) SANE.
 
@@ -406,7 +406,7 @@
 **58.** ¿Qué significa que una organización de registros sea spanned?
 
 - a) Cada registro debe ocupar exactamente un bloque.
-- b) Los registros están necesariamente ordenados por clave.
+- b) Los registros deben almacenarse en orden de clave.
 - c) Un registro puede ocupar partes de varios bloques.
 - d) Cada bloque admite una sola clave de búsqueda.
 
@@ -414,19 +414,19 @@
 
 - a) Distribuye claves mediante una función hash.
 - b) Selecciona pivotes aleatorios recursivamente.
-- c) Fusiona exclusivamente dos mitades ordenadas.
+- c) Divide los datos en mitades y las fusiona una vez ordenadas.
 - d) Realiza inserciones en subsecuencias separadas por incrementos decrecientes.
 
-**60.** Según RFC 4180, ¿cómo se representa un único campo CSV cuyo contenido es Madrid, España?
+**60.** Según RFC 4180, ¿cómo se escribe un único campo CSV que contiene el texto `Madrid, "España"`, con la coma y las comillas tal como aparecen?
 
-- a) `Madrid, España`
-- b) `Madrid\, España`
-- c) `'Madrid, España'`
-- d) `"Madrid, España"`
+- a) `"Madrid, "España""`
+- b) `Madrid, ""España""`
+- c) `'Madrid, "España"'`
+- d) `"Madrid, ""España"""`
 
 **61.** Se elimina una clave de un ABB sustituyéndola por su sucesor inorden. Si el nodo tiene dos hijos, ¿qué clave se selecciona?
 
-- a) La raíz del árbol necesariamente.
+- a) La raíz del árbol.
 - b) La máxima del subárbol derecho.
 - c) La mínima del subárbol izquierdo.
 - d) La mínima del subárbol derecho.
@@ -489,7 +489,7 @@
 
 **70.** ¿Qué condición mantiene un AVL en cada nodo, tomando el factor de equilibrio como altura izquierda menos altura derecha?
 
-- a) El factor es siempre cero.
+- a) Las dos alturas deben coincidir en cada nodo.
 - b) El factor pertenece a {−1, 0, 1}.
 - c) El factor coincide con la profundidad del nodo.
 - d) El factor puede alcanzar ±2 sin reequilibrar.
@@ -679,8 +679,8 @@
 **97.** En radix sort LSD se ordena sucesivamente por cada dígito. Indique la propiedad que deben cumplir esas ordenaciones parciales.
 
 - a) Ser estables.
-- b) Ser necesariamente in situ.
-- c) Ser siempre cuadráticas.
+- b) Usar como espacio auxiliar un único elemento.
+- c) Realizar un número cuadrático de operaciones por dígito.
 - d) Procesar primero el dígito más significativo.
 
 **98.** En un grafo no dirigido, AB pesa 3, AC pesa 6, CB pesa 2, BD pesa 7 y CD pesa 1. ¿Cuál es la distancia mínima de A a D?
@@ -693,8 +693,8 @@
 **99.** ¿Qué diferencia existe entre la eliminación lógica y la física de registros?
 
 - a) Ambas obligan a borrar todo el fichero.
-- b) La lógica elimina siempre inmediatamente todos los bytes.
-- c) La física conserva necesariamente todos los registros activos.
+- b) La lógica sobrescribe los bytes del registro para liberar espacio en el momento del borrado.
+- c) Con la eliminación física, el registro queda marcado como borrado hasta la próxima consulta.
 - d) La lógica marca registros como inactivos; la física reorganiza o libera su almacenamiento.
 
 **100.** Dos bucles consecutivos ejecutan cada uno n iteraciones de coste constante. ¿Cuál es la complejidad temporal ajustada?

@@ -20,8 +20,8 @@
 
 **3.** Dos contenedores ya tienen espacios de nombres separados. ¿Qué mecanismo del núcleo Linux permite imponer a cada grupo de procesos un límite distinto de memoria y CPU?
 
-- a) OverlayFS exclusivamente.
-- b) Namespaces exclusivamente.
+- a) OverlayFS.
+- b) Namespaces.
 - c) Cgroups.
 - d) Udev.
 
@@ -65,7 +65,7 @@
 - a) ARC
 - b) DANE
 - c) DMARC
-- d) SPF exclusivamente
+- d) SPF
 
 **10.** Se desea mantener un número determinado de réplicas de un Pod. ¿Cuál de los siguientes recursos de Kubernetes es el controlador que cumple esa función?
 
@@ -114,7 +114,7 @@
 - a) Tag.
 - b) Namespace.
 - c) Digest.
-- d) Repository exclusivamente.
+- d) Repository.
 
 **17.** ¿Qué agente se encarga principalmente de transferir mensajes entre servidores de correo?
 
@@ -128,7 +128,7 @@
 - a) CQRS
 - b) Saga
 - c) 2PC
-- d) Event Sourcing necesariamente
+- d) Event Sourcing
 
 **19.** En un diagnóstico de correo se quieren reconstruir los saltos de transporte del mensaje. La cabecera que permite seguirlos es:
 
@@ -190,7 +190,7 @@
 
 - a) Bounded context.
 - b) Data transfer object.
-- c) Aggregate root exclusivamente.
+- c) Aggregate root.
 - d) Value object.
 
 **28.** ¿Qué registro DNS permite realizar resolución inversa de una dirección IP?
@@ -238,7 +238,7 @@
 **34.** ¿Qué codificación MIME permite representar datos binarios mediante caracteres ASCII sin proporcionar cifrado?
 
 - a) `base64`
-- b) UTF-16 exclusivamente
+- b) UTF-16
 - c) SHA-256
 - d) AES-GCM
 
@@ -265,7 +265,7 @@
 
 **38.** En una instalación habitual de Postfix, los parámetros generales se comprueban en:
 
-- a) `/etc/aliases exclusivamente`
+- a) `/etc/aliases`
 - b) `/etc/postfix/main.cf`
 - c) `/etc/postfix/master.cf`
 - d) `/etc/dovecot/dovecot.conf`
@@ -282,7 +282,7 @@
 - a) EML como formato de directorios.
 - b) Mbox.
 - c) Maildir.
-- d) PST exclusivamente.
+- d) PST.
 
 **41.** ¿Qué parámetro de Content-Type delimita las partes de un mensaje MIME multiparte?
 
@@ -301,7 +301,7 @@
 **43.** Un contenedor necesita acceder a un directorio ya existente del anfitrión, elegido por su ruta concreta. La modalidad de montaje correspondiente es:
 
 - a) Registry.
-- b) Volumen gestionado necesariamente.
+- b) Volumen gestionado.
 - c) Bind mount.
 - d) Capa escribible.
 
@@ -317,7 +317,7 @@
 - a) Helm
 - b) kubelet
 - c) `kube-apiserver`
-- d) `kube-proxy exclusivamente`
+- d) kube-proxy
 
 **46.** ¿Qué RFC define On-Demand Mail Relay (ODMR), para sistemas con conectividad intermitente?
 
@@ -328,7 +328,7 @@
 
 **47.** Una aplicación tarda en inicializarse. Elija la sonda de Kubernetes que retrasa las comprobaciones de vitalidad y disponibilidad hasta que el arranque se considera correcto:
 
-- a) exec exclusivamente
+- a) `exec`
 - b) `livenessProbe`
 - c) `startupProbe`
 - d) `readinessProbe`
@@ -349,7 +349,7 @@
 
 **50.** En Kubernetes cabe distinguir el volumen persistente de la solicitud de almacenamiento que formula una carga. Esta última se representa mediante:
 
-- a) StorageClass exclusivamente
+- a) StorageClass
 - b) ConfigMap
 - c) PersistentVolumeClaim
 - d) PersistentVolume
@@ -378,7 +378,7 @@
 **54.** El receptor quiere comprobar si la dirección IP del emisor está autorizada para la identidad SMTP evaluada. Señale el mecanismo que realiza esa comprobación:
 
 - a) ARC
-- b) DMARC exclusivamente
+- b) DMARC
 - c) DKIM
 - d) SPF
 
@@ -428,12 +428,12 @@
 
 - a) PaaS
 - b) DaaS
-- c) SaaS exclusivamente
+- c) SaaS
 - d) IaaS
 
 **62.** ¿Qué proyecto facilita la instrumentación, recopilación y exportación de señales de telemetría como trazas, métricas y logs?
 
-- a) Kubernetes exclusivamente.
+- a) Kubernetes.
 - b) OpenStack.
 - c) Helm.
 - d) OpenTelemetry.
@@ -463,7 +463,7 @@
 
 - a) Systemd timers.
 - b) Seccomp.
-- c) PAM exclusivamente.
+- c) PAM.
 - d) GRUB.
 
 **67.** ¿Qué familia de respuestas SMTP identifica fallos temporales?
@@ -490,7 +490,7 @@
 **70.** ¿Qué patrón conserva una secuencia de eventos como fuente del estado de una entidad?
 
 - a) Event Sourcing.
-- b) Transactional Outbox exclusivamente.
+- b) Transactional Outbox.
 - c) Circuit Breaker.
 - d) Bulkhead.
 
@@ -526,8 +526,8 @@
 
 - a) Thunderbird.
 - b) Dovecot.
-- c) Postfix exclusivamente.
-- d) Sendmail exclusivamente.
+- c) Postfix.
+- d) Sendmail.
 
 **76.** El equipo quiere desplegar una copia de un Pod de monitorización en cada nodo elegible. El controlador que persigue ese patrón de despliegue es:
 
@@ -538,7 +538,7 @@
 
 **77.** ¿Qué agente realiza la entrega final al buzón de destino?
 
-- a) MTA exclusivamente
+- a) MTA
 - b) MSA
 - c) MDA
 - d) MUA
@@ -573,7 +573,7 @@
 
 **82.** ¿Qué patrón limita la propagación de fallos aislando conjuntos de recursos entre componentes?
 
-- a) Circuit Breaker exclusivamente.
+- a) Circuit Breaker.
 - b) Service Discovery.
 - c) Bulkhead.
 - d) Retry.
@@ -631,7 +631,7 @@
 
 - a) Thunderbird.
 - b) Postfix.
-- c) Dovecot exclusivamente como servidor de acceso.
+- c) Dovecot.
 - d) Roundcube.
 
 **91.** ¿Qué cabecera MIME permite indicar si un contenido se presenta como adjunto?
@@ -658,7 +658,7 @@
 **94.** La aplicación ya ha arrancado, pero se quiere detectar que deja de responder y provocar el reinicio del contenedor si la comprobación falla repetidamente. Seleccione la sonda:
 
 - a) `readinessProbe`
-- b) startupProbe exclusivamente
+- b) `startupProbe`
 - c) `preStop`
 - d) `livenessProbe`
 
@@ -666,7 +666,7 @@
 
 - a) Docker Hub.
 - b) Containerd.
-- c) Dockerfile exclusivamente.
+- c) Dockerfile.
 - d) Docker Compose.
 
 **96.** ¿Qué proxy se utiliza como plano de datos en diversas arquitecturas de service mesh, incluido Istio en sus configuraciones habituales?
@@ -694,7 +694,7 @@
 
 - a) Prometheus.
 - b) Helm.
-- c) Ansible exclusivamente.
+- c) Ansible.
 - d) Istio.
 
 **100.** ¿Qué puerto TCP se asocia a la transferencia SMTP entre MTA?

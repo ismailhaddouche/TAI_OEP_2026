@@ -9,7 +9,7 @@
 - a) Jerarquía, desconcentración y descentralización.
 - b) Accesibilidad, interoperabilidad y reutilización.
 - c) Mérito, capacidad y publicidad.
-- d) Confidencialidad, integridad y disponibilidad exclusivamente.
+- d) Confidencialidad, integridad y disponibilidad.
 
 **2.** ¿Cuál es la duración general del permiso por nacimiento de cada progenitor conforme al artículo 49 EBEP, en la redacción del RDL 42/2026, para hechos causantes sujetos íntegramente a esa regulación?
 
@@ -56,7 +56,7 @@
 **8.** Señale la opción correcta sobre los acuerdos del artículo 38 EBEP:
 
 - a) Son directamente aplicables sin aprobación del órgano de gobierno en todo caso.
-- b) Regulan exclusivamente materias competencia del órgano administrativo firmante.
+- b) Regulan materias cuya aprobación corresponde al órgano administrativo firmante sin intervención del órgano de gobierno.
 - c) No pueden versar sobre condiciones de trabajo.
 - d) Requieren aprobación expresa y formal del órgano de gobierno competente.
 
@@ -65,7 +65,7 @@
 - a) Tres años continuados o cinco con interrupción.
 - b) Un año continuado o dos con interrupción.
 - c) Dos años continuados o tres con interrupción.
-- d) Dos años exclusivamente ininterrumpidos.
+- d) Dos años ininterrumpidos, sin cómputo de periodos interrumpidos.
 
 **10.** Una persona ha renunciado a la condición de funcionario y su renuncia ha sido aceptada. Señale la consecuencia respecto de un posible nuevo ingreso.
 
@@ -92,7 +92,7 @@
 
 - a) Se entiende que opta por el puesto anterior.
 - b) Se autoriza automáticamente la compatibilidad.
-- c) Pierde necesariamente ambos puestos.
+- c) Pierde ambos puestos por no haber ejercitado la opción.
 - d) Se entiende que opta por el nuevo puesto.
 
 **14.** La condición de funcionario de carrera se adquiere tras superar el proceso selectivo, publicar el nombramiento, acatar el ordenamiento y:
@@ -127,14 +127,14 @@
 
 - a) Otro mes.
 - b) Otros tres meses.
-- c) Quince días hábiles exclusivamente.
+- c) Quince días hábiles.
 - d) Hasta seis meses.
 
 **19.** Según el artículo 13 EBEP, las condiciones de empleo del personal directivo profesional:
 
 - a) No son materia de negociación colectiva a efectos del Estatuto.
-- b) Deben negociarse siempre en la Mesa General.
-- c) Se fijan exclusivamente por convenio colectivo.
+- b) Se negocian en la Mesa General con la representación del personal.
+- c) Se fijan mediante el convenio colectivo general del personal laboral.
 - d) Son idénticas a las del personal eventual.
 
 **20.** Las resoluciones de compatibilidad para actividades públicas o privadas se inscriben en:
@@ -146,7 +146,7 @@
 
 **21.** La creación, modificación y supresión de cuerpos y escalas se realiza, conforme al artículo 75 EBEP, mediante:
 
-- a) Orden ministerial exclusivamente.
+- a) Orden ministerial.
 - b) Resolución del órgano de selección.
 - c) Acuerdo de la junta de personal.
 - d) Ley.
@@ -170,13 +170,13 @@
 - a) Solo los ciudadanos españoles mayores de edad.
 - b) Todas las personas.
 - c) Solo los interesados en un procedimiento administrativo.
-- d) Únicamente los residentes en España.
+- d) Los residentes en España con domicilio acreditado.
 
 **25.** Según el artículo 18 EBEP, para la promoción interna a un subgrupo superior se exige, entre otros requisitos:
 
 - a) Al menos un año de servicio activo en el subgrupo inferior.
 - b) Al menos cinco años en el puesto actual.
-- c) Consolidar necesariamente el nivel máximo del grupo inferior.
+- c) Consolidar el nivel máximo del grupo inferior antes de participar.
 - d) Al menos dos años de servicio activo en el subgrupo inferior.
 
 **26.** «Paz, justicia e instituciones sólidas» corresponde al objetivo:
@@ -191,7 +191,7 @@
 - a) Obligatorio y posterior a la sentencia judicial.
 - b) Obligatorio y sustitutivo del control judicial.
 - c) Potestativo y previo a la impugnación contencioso-administrativa.
-- d) Exclusivamente consultivo y no impugnatorio.
+- d) Consultivo y ajeno a la impugnación de resoluciones.
 
 **28.** El artículo 13 de la Ley 19/2013 considera información pública:
 
@@ -219,7 +219,7 @@
 - a) Su nombramiento y cese son libres.
 - b) Realiza funciones de confianza o asesoramiento especial.
 - c) Su condición constituye mérito para la promoción interna.
-- d) Cesa necesariamente cuando cesa la autoridad a la que presta confianza o asesoramiento.
+- d) Cesa en el puesto cuando cesa la autoridad a la que presta confianza o asesoramiento.
 
 **32.** Si no puede formalizarse el acceso en el momento de la notificación de la resolución, el artículo 22.1 establece un plazo máximo de:
 
@@ -246,7 +246,7 @@
 
 - a) Solo está sujeta si las subvenciones representan el 50 % de sus ingresos.
 - b) Queda excluida por ser privada.
-- c) Está sujeta únicamente al régimen de buen gobierno de altos cargos.
+- c) Está sujeta al régimen de buen gobierno de altos cargos en lugar del de publicidad activa.
 - d) Está sujeta a las obligaciones de publicidad activa del capítulo II.
 
 **36.** La reserva de vacantes para personas con discapacidad establecida con carácter básico en el artículo 59 EBEP es de, al menos:
@@ -273,7 +273,7 @@
 **39.** En servicios especiales, el funcionario percibe, con carácter general:
 
 - a) Las retribuciones del cargo que desempeñe y los trienios reconocidos.
-- b) Únicamente el sueldo del puesto de origen.
+- b) El sueldo del puesto de origen en lugar de las retribuciones del cargo.
 - c) Solo el complemento de destino de origen.
 - d) Las retribuciones completas de ambos puestos.
 
@@ -356,7 +356,7 @@
 
 **51.** ¿A quién corresponde proporcionar y mantener los medios tecnológicos necesarios para el teletrabajo según el EBEP?
 
-- a) Al empleado exclusivamente.
+- a) Al empleado.
 - b) Al sindicato más representativo.
 - c) Al órgano de selección.
 - d) A la Administración.
@@ -371,7 +371,7 @@
 **53.** La libre designación con convocatoria pública consiste en:
 
 - a) Asignación automática al aspirante de mayor antigüedad.
-- b) Elección mediante oposición exclusivamente.
+- b) Elección mediante oposición.
 - c) Apreciación discrecional de la idoneidad por el órgano competente.
 - d) Adjudicación por sorteo entre quienes cumplan requisitos.
 
@@ -401,7 +401,7 @@
 - a) Excedencia voluntaria por interés particular.
 - b) Servicios especiales.
 - c) Suspensión provisional.
-- d) Servicio activo necesariamente.
+- d) Servicio activo.
 
 **58.** ¿Cuál es la duración máxima de la excedencia para cuidar a cada hijo según el artículo 89.4 EBEP?
 
@@ -433,9 +433,9 @@
 
 **62.** Los partidos políticos, sindicatos y organizaciones empresariales están sujetos por el artículo 3 de la Ley 19/2013 a:
 
-- a) Únicamente el régimen sancionador del título II.
+- a) Al régimen sancionador del título II como sujetos de buen gobierno.
 - b) Solo las reglas de acceso del capítulo III.
-- c) Exclusivamente las obligaciones de los contratistas del artículo 4.
+- c) Al deber de suministro de información propio de los contratistas del artículo 4.
 - d) Las obligaciones de publicidad activa del capítulo II del título I.
 
 **63.** Conforme al artículo 22.4 EBEP, en relación con el artículo 24, seleccione el concepto que queda excluido de las pagas extraordinarias.
@@ -457,7 +457,7 @@
 - a) Conceder acceso parcial, salvo que la información resultante quede distorsionada o sin sentido.
 - b) Denegar íntegramente la solicitud en todo caso.
 - c) Conceder acceso completo sin aplicar el límite.
-- d) Remitir siempre la solicitud al Consejo de Estado.
+- d) Suspender el procedimiento y solicitar un dictamen al Consejo de Estado.
 
 **66.** El sistema de concurso exclusivamente de méritos para seleccionar funcionarios de carrera puede aplicarse:
 
@@ -554,7 +554,7 @@
 
 - a) Individual e intransferible.
 - b) Transferible por acuerdo entre progenitores.
-- c) Reservado exclusivamente a la madre biológica.
+- c) Reservado a la madre biológica, con exclusión del otro progenitor.
 - d) Condicionado a renunciar al permiso por nacimiento.
 
 **80.** Según el artículo 8 de la Ley 19/2013, la información sobre contratos menores podrá publicarse:
@@ -562,13 +562,13 @@
 - a) Trimestralmente.
 - b) Anualmente.
 - c) Semestralmente.
-- d) Únicamente previa solicitud.
+- d) Cuando exista una solicitud de información de un particular.
 
 **81.** Un empleado público se propone ejercer una actividad profesional privada sujeta a la Ley 53/1984. Señale el requisito general aplicable.
 
 - a) Comunicación a la Administración después de iniciarla.
 - b) Reconocimiento previo de compatibilidad.
-- c) Aprobación del comité de empresa exclusivamente.
+- c) Aprobación del comité de empresa.
 - d) Renuncia a todos los complementos retributivos en cualquier caso.
 
 **82.** ¿Cuál de los siguientes es un derecho individual ejercido colectivamente según el artículo 15 EBEP?
@@ -597,11 +597,11 @@
 - a) Solo tras cinco años de servicio activo.
 - b) Solo tras dos años de servicio activo.
 - c) Sin exigir un período previo mínimo de servicios efectivos.
-- d) Únicamente si ambos cónyuges tienen destino en la misma localidad.
+- d) Cuando los dos cónyuges ya estén destinados en la misma localidad.
 
 **86.** Para el acceso al subgrupo C1, el artículo 76 EBEP exige:
 
-- a) Técnico Superior exclusivamente.
+- a) Técnico Superior.
 - b) Graduado en ESO.
 - c) Bachiller o Técnico.
 - d) Grado universitario.
@@ -631,7 +631,7 @@
 
 - a) Diez días.
 - b) Veinte días.
-- c) Quince días hábiles exclusivamente.
+- c) Treinta días.
 - d) Quince días.
 
 **91.** La reducción de las desigualdades dentro de los países y entre ellos corresponde al:
@@ -666,7 +666,7 @@
 
 - a) Seis meses.
 - b) Un año.
-- c) Tres años necesariamente.
+- c) Tres años.
 - d) Dos años.
 
 **96.** La relación de servicio del funcionario de carrera es de naturaleza:

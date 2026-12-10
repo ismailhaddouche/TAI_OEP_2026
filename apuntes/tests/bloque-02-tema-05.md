@@ -21,15 +21,15 @@
 **3.** En una transferencia bancaria se confirma el cargo pero no el abono debido a un fallo. ¿Qué propiedad ACID se incumple principalmente?
 
 - a) Independencia lógica.
-- b) Durabilidad exclusivamente.
-- c) Aislamiento exclusivamente.
+- b) Durabilidad.
+- c) Aislamiento.
 - d) Atomicidad.
 
 **4.** En Cassandra, indique el nombre de la estructura que contiene tablas y en la que se configura su replicación.
 
 - a) Collection.
 - b) Keyspace.
-- c) Namespace XML exclusivamente.
+- c) Namespace XML.
 - d) OID.
 
 **5.** En SQL Server Machine Learning Services, ¿qué lenguajes se emplean para ejecutar scripts de análisis y aprendizaje automático junto a los datos?
@@ -51,12 +51,12 @@
 - a) Filtro de Bloom aislado.
 - b) Árbol B+.
 - c) Hash convencional.
-- d) Índice invertido de términos exclusivamente.
+- d) Índice invertido de términos.
 
 **8.** ¿Dónde conserva habitualmente el SGBD la descripción de las tablas, restricciones y estadísticas?
 
 - a) Catálogo del sistema.
-- b) Registro de transacciones exclusivamente.
+- b) Registro de transacciones.
 - c) Índice de una tabla de usuario.
 - d) Pool de conexiones.
 
@@ -79,7 +79,7 @@
 - a) Durabilidad.
 - b) Independencia física.
 - c) Integridad referencial.
-- d) Integridad de entidad de la tabla referenciada necesariamente.
+- d) Integridad de entidad de la tabla referenciada.
 
 **12.** En PostgreSQL 17, ¿qué comportamiento tiene Read Uncommitted?
 
@@ -91,7 +91,7 @@
 **13.** Se quiere proteger el tráfico entre un cliente y el SGBD frente a la observación no autorizada. Identifique el mecanismo adecuado, suponiendo que se configura correctamente.
 
 - a) Índice único.
-- b) Cifrado en reposo exclusivamente.
+- b) Cifrado en reposo.
 - c) Partición horizontal.
 - d) Cifrado en tránsito mediante TLS.
 
@@ -113,7 +113,7 @@
 
 - a) Partición vertical.
 - b) Replicación completa.
-- c) Materialización de vistas necesariamente.
+- c) Materialización de vistas.
 - d) Partición horizontal.
 
 **17.** El SGBD compara planes posibles y elige uno mediante estimaciones de costes. Indique el componente que toma esa decisión.
@@ -126,9 +126,9 @@
 **18.** Al evaluar si conviene añadir un índice secundario, señale la afirmación que describe el efecto sobre consultas y escrituras.
 
 - a) Pueden acelerar consultas, pero introducen costes de mantenimiento en escrituras.
-- b) Siempre reducen el coste de todas las escrituras.
+- b) Reducen el coste de las escrituras porque la estructura auxiliar la mantiene el optimizador durante las consultas.
 - c) Garantizan orden de salida sin ORDER BY.
-- d) Ocupan siempre menos de una página.
+- d) Aceleran las consultas sin ocupar espacio persistente porque residen en la memoria del optimizador.
 
 **19.** Una aplicación atiende peticiones sucesivas al mismo SGBD y utiliza un pool de conexiones. Señale la ventaja de este recurso.
 
@@ -147,20 +147,20 @@
 **21.** Si {A,B} identifica de forma única cada fila y A también lo hace por sí solo, ¿qué puede afirmarse de {A,B}?
 
 - a) Es superclave, pero no clave candidata.
-- b) Es necesariamente clave foránea.
+- b) Es una clave foránea por el hecho de identificar de forma única cada fila.
 - c) No es superclave.
 - d) Es clave candidata por contener dos atributos.
 
 **22.** Se necesita un índice orientado a búsquedas por igualdad que no conserve un orden útil para recorrer intervalos. Seleccione el tipo correspondiente.
 
 - a) Hash.
-- b) Índice bitmap exclusivamente.
-- c) Índice espacial exclusivamente.
+- b) Índice bitmap.
+- c) Índice espacial.
 - d) Árbol B+.
 
 **23.** ¿Qué constructor clásico del modelo ODMG admite duplicados sin exigir orden?
 
-- a) Array exclusivamente.
+- a) Array.
 - b) Set.
 - c) Bag.
 - d) List como colección no ordenada.
@@ -196,7 +196,7 @@
 **28.** En el búfer de un SGBD aparece una página marcada como sucia. Señale la descripción que corresponde a ese estado.
 
 - a) Una página modificada pendiente de escritura al almacenamiento.
-- b) Una página que contiene necesariamente datos inválidos.
+- b) Una página que el gestor ha marcado por contener datos inválidos.
 - c) Una página que no tiene índice.
 - d) Una página eliminada del catálogo.
 
@@ -272,7 +272,7 @@
 
 **39.** ¿Qué caracteriza la replicación asíncrona?
 
-- a) Exige esperar siempre la confirmación de todas las réplicas.
+- a) El primario confirma la escritura tras recibir la confirmación de las réplicas asíncronas.
 - b) El primario puede confirmar una escritura sin esperar la confirmación de las réplicas asíncronas.
 - c) Impide que una réplica esté retrasada.
 - d) Garantiza por sí sola linealizabilidad.
@@ -287,8 +287,8 @@
 **41.** ¿Qué índice asocia términos con los documentos que los contienen?
 
 - a) Invertido.
-- b) Vectorial exclusivamente.
-- c) Hash de identificadores exclusivamente.
+- b) Vectorial.
+- c) Hash de identificadores.
 - d) Espacial.
 
 **42.** T1 bloquea A y espera B; T2 bloquea B y espera A. ¿Qué situación se produce?
@@ -330,29 +330,29 @@
 
 - a) Equivale al conjunto completo de atributos del objeto.
 - b) Cambia cada vez que se modifica un atributo.
-- c) Identifica al objeto independientemente de los valores de sus atributos.
-- d) Es necesariamente su dirección de memoria física.
+- c) Lo genera el gestor con independencia de los valores de los atributos.
+- d) Se obtiene a partir de la dirección de memoria física del objeto.
 
 **48.** Al utilizar Hibernate como ORM en una aplicación, su función consiste en:
 
-- a) Convertir necesariamente el motor relacional en un SGBDOO.
+- a) Proporcionar al motor un modelo de almacenamiento de objetos en lugar de tablas.
 - b) Mapear objetos de la aplicación a estructuras de persistencia relacionales.
 - c) Sustituir la JVM por un motor de grafos.
-- d) Implementar exclusivamente la replicación física.
+- d) Mantener copias físicas de la base de datos en varios servidores.
 
 **49.** ¿Qué modelo es especialmente apropiado para recuperar sesiones de usuario mediante un identificador conocido y caducidad?
 
 - a) Clave-valor.
-- b) Grafo de propiedades exclusivamente.
+- b) Grafo de propiedades.
 - c) Columnas anchas como requisito imprescindible.
-- d) Jerárquico exclusivamente.
+- d) Jerárquico.
 
 **50.** Se exige que el efecto de las transacciones confirmadas sea equivalente al de ejecutarlas en algún orden serial. Indique el nivel de aislamiento que ofrece esa garantía.
 
 - a) Serializable.
 - b) Read Uncommitted.
 - c) Read Committed.
-- d) Repeatable Read necesariamente.
+- d) Repeatable Read.
 
 **51.** ¿Qué método de mongosh modifica como máximo un documento que satisfaga el filtro?
 
@@ -364,7 +364,7 @@
 **52.** Una tabla tiene dos claves candidatas, DNI e id_empleado, y se elige id_empleado como primaria. ¿Qué clase de clave es DNI?
 
 - a) Compuesta.
-- b) Foránea necesariamente.
+- b) Sustituta.
 - c) Alternativa.
 - d) No candidata.
 
@@ -373,7 +373,7 @@
 - a) Eliminar toda redundancia entre documentos.
 - b) Garantizar que cualquier modificación afecta automáticamente a todas las copias.
 - c) Impedir la creación de índices secundarios.
-- d) Recuperarlos conjuntamente sin acceder necesariamente a otra colección.
+- d) Recuperarlos juntos al leer el documento principal.
 
 **54.** Añadir un índice sin modificar el esquema lógico ni las aplicaciones es un ejemplo de:
 
@@ -384,7 +384,7 @@
 
 **55.** ¿Qué caracteriza el modelo objeto-relacional?
 
-- a) Elimina necesariamente todas las tablas y claves.
+- a) Almacena objetos mediante referencias directas después de sustituir las tablas.
 - b) Exige utilizar un ORM externo.
 - c) Almacena solo pares clave-valor.
 - d) Amplía el modelo relacional mediante tipos complejos y otras características de objetos.
@@ -392,7 +392,7 @@
 **56.** Respecto a lo que sucede en las réplicas bajo consistencia eventual, señale la afirmación correcta.
 
 - a) Si cesan las modificaciones y se cumplen las condiciones de propagación, las réplicas convergen.
-- b) Todas las lecturas reflejan necesariamente la última escritura.
+- b) La replicación garantiza que cada lectura refleje la última escritura confirmada.
 - c) Las réplicas deben converger en un plazo universal de un segundo.
 - d) No se permiten escrituras concurrentes.
 
@@ -400,7 +400,7 @@
 
 - a) SQL exige ordenar físicamente por la clave primaria.
 - b) Una relación es un conjunto de tuplas, mientras que SQL puede admitir multiplicidades.
-- c) Toda tabla SQL excluye siempre las filas duplicadas.
+- c) SQL descarta las filas duplicadas al almacenarlas aunque no haya restricciones de unicidad.
 - d) Las relaciones matemáticas tienen orden intrínseco.
 
 **58.** T1 modifica una fila sin confirmar; T2 lee ese valor y T1 revierte. ¿Qué anomalía se produce?
@@ -408,14 +408,14 @@
 - a) Lectura fantasma.
 - b) Interbloqueo.
 - c) Lectura sucia.
-- d) Lectura no repetible exclusivamente.
+- d) Lectura no repetible.
 
 **59.** ¿Qué formato de representación binaria de documentos utiliza MongoDB?
 
 - a) CSV.
-- b) RDF/XML exclusivamente.
+- b) RDF/XML.
 - c) BSON.
-- d) Parquet exclusivamente.
+- d) Parquet.
 
 **60.** Según CAP, ante una partición de red, ¿qué garantías no pueden mantenerse simultáneamente para todas las solicitudes del modelo clásico?
 
@@ -436,14 +436,14 @@
 - a) Replicación asíncrona.
 - b) Control optimista de concurrencia.
 - c) Partición vertical.
-- d) Bloqueo pesimista exclusivamente.
+- d) Bloqueo pesimista.
 
 **63.** Al comparar una vista ordinaria con una vista materializada, seleccione el enunciado que describe a la primera.
 
 - a) Solo puede existir en gestores NoSQL.
 - b) No puede representar datos de varias tablas.
 - c) Define una consulta sin necesitar almacenar sus resultados de forma independiente.
-- d) Almacena siempre físicamente todos los resultados.
+- d) Conserva una copia física de los resultados para servir las consultas.
 
 **64.** ¿Qué proyección MongoDB devuelve únicamente el campo nombre y excluye explícitamente `_id`?
 
@@ -457,7 +457,7 @@
 - a) Analizador sintáctico.
 - b) Gestor de privilegios.
 - c) Gestor de búferes.
-- d) Catálogo de usuarios exclusivamente.
+- d) Catálogo de usuarios.
 
 **66.** En Cassandra, con `PRIMARY KEY ((centro, equipo), instante)`, ¿qué columna determina el orden de agrupación de filas dentro de la partición?
 
@@ -477,7 +477,7 @@
 
 - a) Evita también lecturas fantasma, pero puede permitir anomalías de serialización.
 - b) Tiene exactamente las mismas garantías que Serializable.
-- c) Permite siempre lecturas fantasma.
+- c) Admite que una segunda lectura por el mismo predicado vea las nuevas filas que otra transacción acaba de confirmar.
 - d) Permite lecturas sucias.
 
 **69.** ¿Qué distingue la replicación de la partición?
@@ -485,14 +485,14 @@
 - a) La partición exige mantener una copia completa en todos los nodos.
 - b) La replicación conserva copias de datos; la partición los divide en subconjuntos.
 - c) Ambas son equivalentes a una copia de seguridad.
-- d) La replicación siempre elimina datos duplicados.
+- d) La replicación reparte una copia única de los datos entre los nodos.
 
 **70.** ¿Qué finalidad tiene la compactación en una estructura LSM?
 
 - a) Convertir el esquema lógico en un grafo.
 - b) Fusionar ficheros ordenados y descartar versiones obsoletas cuando proceda.
 - c) Eliminar todos los índices del motor.
-- d) Crear exclusivamente claves foráneas.
+- d) Crear restricciones referenciales entre los ficheros persistentes.
 
 **71.** ¿Qué forma tienen las afirmaciones básicas del modelo RDF?
 
@@ -506,14 +506,14 @@
 - a) Lectura no repetible.
 - b) Lectura fantasma por inserción.
 - c) Lectura sucia.
-- d) Actualización perdida necesariamente.
+- d) Actualización perdida.
 
 **73.** Se asigna a cada expediente un identificador generado sin significado de negocio. ¿Qué tipo de clave representa?
 
-- a) Compuesta necesariamente.
+- a) Derivada del número de identificación del solicitante.
 - b) Artificial o sustituta.
 - c) Natural.
-- d) Foránea necesariamente.
+- d) Foránea hacia la tabla de tipos de expediente.
 
 **74.** ¿Qué caracteriza a MVCC?
 
@@ -533,7 +533,7 @@
 
 - a) `_keyspace`.
 - b) `_id`.
-- c) id necesariamente.
+- c) `id`.
 - d) `name`.
 
 **77.** Según las garantías mínimas del estándar SQL, ¿qué nivel evita lecturas sucias y no repetibles, pero puede permitir fantasmas?
@@ -546,7 +546,7 @@
 **78.** ¿Qué tipo de índice representa mediante mapas de bits la pertenencia a valores o categorías?
 
 - a) Hash.
-- b) B+ exclusivamente.
+- b) B+.
 - c) LSM.
 - d) Bitmap.
 
@@ -559,7 +559,7 @@
 
 **80.** Una vista conserva la interfaz de una aplicación después de modificar el esquema conceptual. ¿Qué objetivo se persigue?
 
-- a) Independencia física exclusivamente.
+- a) Independencia física.
 - b) Independencia lógica.
 - c) Partición horizontal.
 - d) Durabilidad.
@@ -580,7 +580,7 @@
 
 **83.** ¿Qué elementos permiten distinguir versiones de una celda en Apache HBase?
 
-- a) OID de objetos Java necesariamente.
+- a) OID de objetos Java.
 - b) Marcas temporales asociadas a sus valores.
 - c) Índices únicos SQL.
 - d) Puntuaciones de conjuntos ordenados.
@@ -602,7 +602,7 @@
 **86.** T1 ejecuta dos veces la misma consulta por intervalo y la segunda obtiene una fila adicional insertada y confirmada por T2. ¿Qué anomalía se observa?
 
 - a) Lectura fantasma.
-- b) Lectura no repetible de una misma fila exclusivamente.
+- b) Lectura no repetible de una misma fila.
 - c) Interbloqueo.
 - d) Lectura sucia.
 
@@ -629,7 +629,7 @@
 
 **90.** Con N=5 réplicas fijas, R=2 y W=3, ¿qué puede afirmarse?
 
-- a) Se garantiza siempre linealizabilidad.
+- a) La suma de los cuórums basta para garantizar linealizabilidad.
 - b) Se garantiza el solapamiento porque R+W=N.
 - c) No se garantiza el solapamiento de lectura y escritura.
 - d) Se garantiza que todas las réplicas tengan la última versión.
@@ -652,15 +652,15 @@
 
 - a) Solo puede incluir atributos numéricos.
 - b) Es mínima respecto a la identificación unívoca.
-- c) Contiene necesariamente un solo atributo.
-- d) Es siempre la clave primaria.
+- c) Consta de un atributo con valores únicos.
+- d) Se distingue por ser la clave que el diseñador elige como primaria.
 
 **94.** ¿Qué principio establece Write-Ahead Logging (WAL)?
 
 - a) Las transacciones confirmadas solo se guardan en memoria.
 - b) El registro se elimina antes de confirmar la transacción.
 - c) El registro necesario se hace persistente antes de escribir las páginas de datos que dependen de él.
-- d) Los datos se escriben siempre antes que su registro de recuperación.
+- d) El gestor escribe las páginas modificadas antes de asegurar la persistencia del registro.
 
 **95.** ¿Qué propiedad ACID se refiere a preservar las restricciones de integridad mediante transacciones correctas?
 
@@ -672,7 +672,7 @@
 **96.** Considere una transacción que usa bloqueo en dos fases básico (2PL). Señale la regla que debe respetar al liberar y adquirir bloqueos.
 
 - a) Toda lectura debe ejecutarse dos veces.
-- b) Cada transacción confirma necesariamente en dos servidores.
+- b) La transacción prepara y confirma los cambios en dos servidores.
 - c) Todos los bloqueos se adquieren después de confirmar.
 - d) Después de liberar un bloqueo, la transacción no adquiere otros nuevos.
 
@@ -699,7 +699,7 @@
 
 **100.** En un filtro de Bloom estándar sin borrados, ¿qué resultado es posible?
 
-- a) Falsos negativos únicamente si aumenta el tamaño del filtro.
+- a) Puede producir falsos negativos conforme se insertan nuevas claves.
 - b) Falso negativo, pero no falso positivo.
 - c) Ausencia garantizada de falsos positivos.
 - d) Falso positivo, pero no falso negativo en condiciones normales.

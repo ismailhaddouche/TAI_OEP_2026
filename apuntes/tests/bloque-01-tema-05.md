@@ -20,15 +20,15 @@
 
 **3.** Según el artículo 49 CE, las políticas públicas de discapacidad atenderán particularmente a las necesidades específicas de:
 
-- a) Únicamente las personas mayores de 65 años.
+- a) Las personas con discapacidad mayores de 65 años.
 - b) Solo las personas con discapacidad física.
 - c) Las mujeres y los menores con discapacidad.
-- d) Exclusivamente las personas con discapacidad superior al 65 %.
+- d) Las personas con un grado reconocido de discapacidad superior al 65 %.
 
 **4.** Según el artículo 26 de la Ley 39/2006, la necesidad de apoyo indispensable y continuo por pérdida total de autonomía caracteriza al:
 
 - a) Grado I.
-- b) Grado II necesariamente.
+- b) Grado II.
 - c) Grado 0.
 - d) Grado III.
 
@@ -56,7 +56,7 @@
 **8.** El derecho a información de las víctimas de violencia de género comprende:
 
 - a) Solo información sobre el procedimiento penal tras sentencia firme.
-- b) Únicamente información sobre ayudas económicas.
+- b) Información sobre ayudas económicas, con remisión a otros servicios para conocer los recursos de protección.
 - c) Información sobre protección, derechos y recursos asistenciales en condiciones de accesibilidad.
 - d) Información reservada a quienes ya dispongan de orden de protección.
 
@@ -64,8 +64,8 @@
 
 - a) Pueden delegarse íntegramente en entidades privadas mediante convenio.
 - b) Se efectúan directamente por las Administraciones Públicas, sin delegación, contratación o concierto con entidades privadas.
-- c) Corresponden exclusivamente al Consejo Territorial.
-- d) Deben prestarse necesariamente por entidades privadas concertadas.
+- c) Corresponden al Consejo Territorial en sustitución de las administraciones competentes.
+- d) Se prestan por las entidades privadas concertadas con la Administración.
 
 **10.** ¿Desde qué edad puede una persona española solicitar por sí misma la rectificación registral de la mención relativa al sexo conforme al artículo 43 de la Ley 4/2023?
 
@@ -98,7 +98,7 @@
 **14.** La manifestación externa de la identidad sexual de una persona recibe la siguiente denominación:
 
 - a) Orientación sexual.
-- b) Identidad sexual exclusivamente.
+- b) Identidad sexual.
 - c) Intersexualidad.
 - d) Expresión de género.
 
@@ -120,21 +120,21 @@
 
 - a) Discriminación indirecta por razón de sexo.
 - b) Acción positiva.
-- c) Discriminación por asociación exclusivamente.
+- c) Discriminación por asociación.
 - d) Discriminación directa por razón de sexo.
 
 **18.** La violencia sobre menores allegados a una mujer, ejercida para causarle daño por las personas comprendidas en el artículo 1 de la LO 1/2004, se incluye en:
 
-- a) Exclusivamente la legislación de dependencia.
+- a) El régimen de promoción de la autonomía y atención a la dependencia.
 - b) La protección integral contra la violencia de género.
-- c) Únicamente las medidas de igualdad retributiva.
+- c) Las medidas de igualdad retributiva en las relaciones laborales.
 - d) La LO 1/2004 solo si la mujer sufre además lesiones físicas.
 
 **19.** Las medidas específicas de acción positiva a favor de las mujeres previstas en el artículo 11 de la LO 3/2007 deberán ser:
 
 - a) Permanentes, con independencia de que desaparezca la desigualdad.
 - b) Razonables y proporcionadas, aplicables mientras subsistan las situaciones de desigualdad de hecho.
-- c) Necesariamente establecidas por sentencia judicial individual.
+- c) Establecidas por sentencia judicial individual para cada destinataria.
 - d) Aplicables sin consideración a su finalidad ni proporcionalidad.
 
 **20.** La evaluación anual del plan de igualdad de la AGE y de sus organismos públicos corresponde, según el artículo 64 de la LO 3/2007, a:
@@ -154,15 +154,15 @@
 **22.** La prestación económica de asistencia personal del artículo 19 de la Ley 39/2006 tiene por finalidad:
 
 - a) Contribuir a contratar apoyos que faciliten autonomía y participación.
-- b) Sustituir necesariamente todas las prestaciones del catálogo.
-- c) Financiar exclusivamente plazas residenciales.
+- b) Sustituir el catálogo de prestaciones por una ayuda de carácter general.
+- c) Financiar plazas en centros residenciales para personas dependientes.
 - d) Remunerar obligatoriamente a cualquier familiar conviviente.
 
 **23.** ¿Qué órgano formula las políticas públicas estatales contra la violencia de género según el artículo 29 de la LO 1/2004?
 
 - a) Consejo Nacional de la Discapacidad.
 - b) Consejo de Estado.
-- c) Instituto Nacional de Seguridad y Salud en el Trabajo exclusivamente.
+- c) Instituto Nacional de Seguridad y Salud en el Trabajo.
 - d) Delegación del Gobierno contra la Violencia de Género.
 
 **24.** Señale la opción INCORRECTA sobre la acreditación del artículo 23 de la LO 1/2004:
@@ -175,7 +175,7 @@
 **25.** El abandono del lugar de residencia motivado por rechazo o discriminación LGTBIfóbica se denomina en la disposición adicional tercera de la Ley 4/2023:
 
 - a) Sexilio.
-- b) Discriminación indirecta exclusivamente.
+- b) Discriminación indirecta.
 - c) Acción positiva territorial.
 - d) Movilidad funcional.
 
@@ -183,14 +183,14 @@
 
 - a) Diálogo civil.
 - b) Vida independiente.
-- c) Acción positiva exclusivamente.
+- c) Acción positiva.
 - d) Asistencia personal.
 
 **27.** ¿En qué momento debe aprobarse el plan de igualdad de la AGE conforme al artículo 64 de la LO 3/2007?
 
 - a) Al inicio de cada legislatura.
 - b) Al inicio de cada ejercicio presupuestario.
-- c) Cada dos años necesariamente.
+- c) Cada dos años.
 - d) Al finalizar cada legislatura.
 
 **28.** ¿Cuál es el máximo de la multa por infracción muy grave del artículo 80 de la Ley 4/2023?
@@ -202,15 +202,15 @@
 
 **29.** La integración activa del principio de igualdad en las políticas públicas, conforme al artículo 15 de la LO 3/2007, recibe la denominación de:
 
-- a) Representación equilibrada exclusivamente.
+- a) Representación equilibrada.
 - b) Transversalidad del principio de igualdad de trato.
 - c) Acción positiva individual.
 - d) Evaluación disciplinaria.
 
 **30.** La accesibilidad universal comprende, conforme al TRLGDPD:
 
-- a) Únicamente la eliminación de barreras arquitectónicas.
-- b) Exclusivamente la accesibilidad de páginas web.
+- a) Las barreras arquitectónicas, con independencia de que los contenidos sean comprensibles.
+- b) Las páginas web, dejando los servicios presenciales fuera de su ámbito.
 - c) Solo el acceso físico a edificios públicos.
 - d) También la accesibilidad cognitiva.
 
@@ -218,26 +218,26 @@
 
 - a) Presunción de legalidad.
 - b) Reserva de ley orgánica.
-- c) Igualdad retributiva exclusivamente.
+- c) Igualdad retributiva.
 - d) Indemnidad frente a represalias.
 
 **32.** Una condición aparentemente neutra sitúa a las personas de un sexo en desventaja particular y carece de justificación objetiva. ¿Qué modalidad contempla el artículo 6 de la LO 3/2007?
 
 - a) Discriminación indirecta.
-- b) Discriminación directa necesariamente.
+- b) Discriminación directa.
 - c) Discriminación por error.
 - d) Acción positiva.
 
 **33.** El nivel adicional de protección del SAAD se establece, conforme a la Ley 39/2006, por:
 
-- a) La AGE exclusivamente.
+- a) La AGE.
 - b) La Comisión Europea.
 - c) El Consejo de Ministros con cargo exclusivo a las entidades locales.
 - d) Cada comunidad autónoma con cargo a sus recursos.
 
 **34.** Conforme al artículo 20 de la LO 3/2007, en los estudios y estadísticas que elaboren los poderes públicos se incluirá sistemáticamente:
 
-- a) Únicamente la variable edad.
+- a) La variable edad en sustitución de las variables de sexo.
 - b) La variable sexo.
 - c) La afiliación sindical individual.
 - d) La identidad de cada persona encuestada.
@@ -251,14 +251,14 @@
 
 **36.** La asistencia social integral del artículo 19 de la LO 1/2004 incluye:
 
-- a) Exclusivamente alojamiento temporal.
+- a) Alojamiento temporal sin servicios de atención y recuperación.
 - b) Servicios de emergencia, apoyo y recuperación integral.
 - c) Solo defensa jurídica en vía penal.
-- d) Únicamente prestaciones contributivas de Seguridad Social.
+- d) Prestaciones contributivas de la Seguridad Social.
 
 **37.** Los actos y cláusulas que constituyan o causen discriminación por alguno de los motivos del artículo 2 de la Ley 15/2022 son:
 
-- a) Anulables únicamente a instancia de la Administración.
+- a) Anulables a instancia de la Administración.
 - b) Válidos hasta que transcurra un año.
 - c) Irregularidades no invalidantes.
 - d) Nulos de pleno derecho.
@@ -266,8 +266,8 @@
 **38.** ¿Cuál de estas conductas comprende expresamente el ámbito material de la LO 1/2004?
 
 - a) La privación arbitraria de libertad en el ámbito del artículo 1.
-- b) Únicamente las lesiones físicas con resultado grave.
-- c) Exclusivamente las amenazas que se produzcan en el domicilio común.
+- b) Cualquier lesión física grave, aunque se produzca entre personas ajenas a las relaciones previstas en el artículo 1.
+- c) El incumplimiento de las obligaciones de igualdad salarial en una empresa.
 - d) Toda violencia entre cualesquiera familiares, con independencia de su autor y finalidad.
 
 **39.** Dentro del Consejo Nacional de la Discapacidad, señale el órgano que presta información y asesoramiento en igualdad de oportunidades y accesibilidad.
@@ -286,7 +286,7 @@
 
 **41.** Conforme al artículo 2 de la LO 3/2007, sus obligaciones se aplican a:
 
-- a) Exclusivamente personas físicas de nacionalidad española.
+- a) Personas físicas de nacionalidad española, con exclusión de las personas jurídicas.
 - b) Personas jurídicas domiciliadas en España, pero no las extranjeras que actúen en España.
 - c) Personas residentes en España con exclusión de las que actúen temporalmente en su territorio.
 - d) Toda persona física o jurídica que se encuentre o actúe en territorio español, cualquiera que sea su nacionalidad, domicilio o residencia.
@@ -294,21 +294,21 @@
 **42.** La denegación de ajustes razonables a personas con discapacidad constituye, según el artículo 6 de la Ley 15/2022:
 
 - a) Acción positiva.
-- b) Discriminación por error exclusivamente.
+- b) Discriminación por error.
 - c) Discriminación directa.
-- d) Una diferencia de trato siempre justificada.
+- d) Discriminación indirecta.
 
 **43.** ¿Qué órgano colegiado canaliza el diálogo civil y la participación en las políticas estatales de discapacidad?
 
 - a) Consejo de Transparencia y Buen Gobierno.
 - b) Consejo General del Poder Judicial.
-- c) Comisión Interministerial de Igualdad exclusivamente.
+- c) Comisión Interministerial de Igualdad.
 - d) Consejo Nacional de la Discapacidad.
 
 **44.** El derecho subjetivo a la promoción de la autonomía personal y atención a las personas en situación de dependencia se reconoce en:
 
 - a) Ley 15/2022.
-- b) Ley 4/2023 exclusivamente.
+- b) Ley 4/2023.
 - c) Ley 39/2006.
 - d) Ley 19/2013.
 
@@ -342,7 +342,7 @@
 
 **49.** Las adaptaciones necesarias para un caso particular que no imponen una carga desproporcionada o indebida se denominan:
 
-- a) Diseño universal exclusivamente.
+- a) Diseño universal.
 - b) Acciones de segregación.
 - c) Prestaciones económicas vinculadas al servicio.
 - d) Ajustes razonables.
@@ -363,9 +363,9 @@
 
 **52.** ¿A quién informa periódicamente el Gobierno sobre sus actuaciones en relación con la efectividad del principio de igualdad, según el artículo 18 de la LO 3/2007?
 
-- a) Exclusivamente al Consejo de Estado.
+- a) Al Consejo de Estado.
 - b) A las Cortes Generales.
-- c) Al Tribunal de Cuentas exclusivamente.
+- c) Al Tribunal de Cuentas.
 - d) Al Consejo General del Poder Judicial.
 
 **53.** De acuerdo con el baremo del RD 174/2011, ¿qué grado corresponde con carácter general a una puntuación de 60 puntos?
@@ -385,7 +385,7 @@
 **55.** Una persona sufre trato discriminatorio porque se le atribuye equivocadamente una característica protegida. ¿Cómo se denomina esta modalidad?
 
 - a) Discriminación por asociación.
-- b) Discriminación múltiple necesariamente.
+- b) Discriminación múltiple.
 - c) Represalia.
 - d) Discriminación por error.
 
@@ -415,14 +415,14 @@
 - a) Solicitar directamente la inscripción sin intervención judicial.
 - b) Solicitar autorización judicial mediante expediente de jurisdicción voluntaria.
 - c) Esperar obligatoriamente hasta cumplir 16 años.
-- d) Aportar exclusivamente un diagnóstico médico.
+- d) Aportar un diagnóstico médico en lugar de solicitar autorización judicial.
 
 **60.** Conforme al artículo 23 de la LO 1/2004, señale cuál de los documentos enumerados puede acreditar una situación de violencia de género.
 
-- a) Exclusivamente sentencia condenatoria firme.
-- b) Únicamente certificación del empleador.
+- a) Certificado de empadronamiento para justificar el cambio de domicilio.
+- b) Certificación del empleador sobre la duración del contrato de trabajo.
 - c) Informe del Ministerio Fiscal que indique la existencia de indicios.
-- d) Solo una orden de protección, sin admitir otros títulos.
+- d) Una orden de alejamiento acordada en un asunto ajeno a la violencia de género.
 
 **61.** Cuando varias causas de discriminación interactúan y generan una forma específica de discriminación, la Ley 15/2022 la califica como:
 
@@ -497,7 +497,7 @@
 **71.** ¿Qué órgano elabora el informe anual previsto en el artículo 30 de la LO 1/2004 para el Gobierno y las comunidades autónomas?
 
 - a) Consejo de Participación de la Mujer.
-- b) Fiscalía General del Estado exclusivamente.
+- b) Fiscalía General del Estado.
 - c) Observatorio Estatal de Violencia sobre la Mujer.
 - d) Conferencia Sectorial de Función Pública.
 
@@ -531,7 +531,7 @@
 
 **76.** La regla de distribución de la carga de la prueba del artículo 30 de la Ley 15/2022 no se aplica a:
 
-- a) Únicamente procesos civiles.
+- a) Procesos civiles de reclamación de indemnización por discriminación.
 - b) Procesos penales y procedimientos administrativos sancionadores.
 - c) Procesos laborales y civiles.
 - d) Todos los procesos contencioso-administrativos.
@@ -546,13 +546,13 @@
 **78.** Conforme a la organización judicial introducida por la LO 1/2025, ¿qué unidades asumen las competencias especializadas de los anteriores Juzgados de Violencia sobre la Mujer?
 
 - a) Salas de lo Contencioso-Administrativo de los tribunales superiores de justicia.
-- b) Secciones de la Audiencia Nacional exclusivamente.
+- b) Secciones de la Audiencia Nacional.
 - c) Juntas de jueces de paz.
 - d) Secciones de Violencia sobre la Mujer de los Tribunales de Instancia.
 
 **79.** ¿Quién aprueba la Estrategia Estatal para la Igualdad de Trato y No Discriminación de las Personas LGTBI conforme al artículo 10 de la Ley 4/2023?
 
-- a) Consejo de Participación de las Personas LGTBI exclusivamente.
+- a) Consejo de Participación de las Personas LGTBI.
 - b) Congreso por mayoría absoluta.
 - c) Ministerio de Igualdad sin intervención del Consejo de Ministros.
 - d) Consejo de Ministros, previo informe favorable de la Conferencia Sectorial de Igualdad.
@@ -561,7 +561,7 @@
 
 - a) Constituye discriminación.
 - b) Solo constituye discriminación si procede de un órgano administrativo.
-- c) Es discriminatoria únicamente si se formula por escrito.
+- c) Constituye una mera instrucción interna mientras no se ejecute.
 - d) Solo es discriminatoria si se ejecuta mediante una resolución firme.
 
 **81.** La disposición adicional decimoséptima de la Ley 39/2006 contempla el grado III+ para determinados casos de:
@@ -583,12 +583,12 @@
 - a) A todas las empresas, con independencia de su plantilla.
 - b) Solo a empresas obligadas a disponer de plan de igualdad.
 - c) Solo a empresas de más de 50 personas.
-- d) Exclusivamente a entidades del sector público.
+- d) A las entidades del sector público, con exclusión de las empresas privadas.
 
 **84.** Una persona española de 15 años desea solicitar la rectificación registral. ¿Qué régimen establece el artículo 43 de la Ley 4/2023?
 
 - a) Puede solicitarla por sí misma, asistida por sus representantes legales.
-- b) Debe solicitar necesariamente autorización judicial por razón de su edad.
+- b) Debe obtener autorización judicial antes de presentar la solicitud en el Registro Civil.
 - c) Puede solicitarla sin asistencia de representantes legales en todos los casos.
 - d) Debe esperar hasta cumplir 18 años.
 
@@ -608,17 +608,17 @@
 
 **87.** Para articular la cooperación entre el Estado y las comunidades autónomas en materia de dependencia, se cuenta con el siguiente órgano:
 
-- a) Consejo Nacional de la Discapacidad exclusivamente.
+- a) Consejo Nacional de la Discapacidad.
 - b) Consejo de Participación de la Mujer.
 - c) Consejo Territorial de Servicios Sociales y del SAAD.
 - d) Comisión Interministerial de Igualdad.
 
-**88.** Las prácticas destinadas a modificar la orientación o identidad sexual o la expresión de género están prohibidas por el artículo 17 de la Ley 4/2023:
+**88.** Según el artículo 17 de la Ley 4/2023, ¿cómo afecta el consentimiento a la prohibición de prácticas destinadas a modificar la orientación sexual, la identidad sexual o la expresión de género?
 
-- a) Incluso si media consentimiento de la persona afectada.
-- b) Solo si la persona afectada es menor de edad.
-- c) Solo cuando se realizan por personal sanitario.
-- d) Únicamente si no existe consentimiento escrito.
+- a) El consentimiento de la persona afectada carece de efecto sobre la prohibición.
+- b) El consentimiento de una persona mayor de edad levanta la prohibición.
+- c) El consentimiento permite la práctica cuando interviene personal sanitario.
+- d) El consentimiento permite realizar la práctica tras obtener autorización judicial.
 
 **89.** ¿Cuál es el límite de rentas mensuales de referencia para la ayuda de pago único del artículo 27 de la LO 1/2004?
 
@@ -627,25 +627,25 @@
 - c) 80 % del SMI, excluida la parte proporcional de pagas extraordinarias.
 - d) 75 % del SMI, excluida la parte proporcional de pagas extraordinarias.
 
-**90.** La solicitud de rectificación regulada en el artículo 44 de la Ley 4/2023 puede presentarse ante:
+**90.** Según el artículo 44 de la Ley 4/2023, ¿qué regla determina ante quién puede presentarse la solicitud de rectificación registral?
 
-- a) Únicamente el Registro Civil del lugar de nacimiento.
-- b) Únicamente el Registro Civil Central.
+- a) Ante la persona encargada de la oficina del lugar de nacimiento como regla territorial.
+- b) Ante la persona encargada del Registro Civil Central según un criterio de competencia especial.
 - c) La persona encargada de cualquier oficina del Registro Civil.
 - d) El juzgado de primera instancia en todos los casos.
 
 **91.** Una persona tiene un servicio reconocido, pero no puede acceder a la oferta pública o concertada correspondiente. ¿Cuál de estas prestaciones tiene por finalidad contribuir a financiar ese servicio?
 
-- a) Prestación por cuidados familiares necesariamente.
+- a) Prestación por cuidados familiares.
 - b) Prestación económica vinculada al servicio.
 - c) Pensión contributiva de jubilación.
 - d) Prestación económica por asistencia personal en todos los casos.
 
 **92.** ¿Quién garantiza y financia el nivel mínimo de protección del SAAD?
 
-- a) Entidades locales exclusivamente.
+- a) Entidades locales.
 - b) Administración General del Estado.
-- c) Cada comunidad autónoma exclusivamente.
+- c) Cada comunidad autónoma.
 - d) Las entidades privadas concertadas.
 
 **93.** El artículo 10 de la Ley 4/2023 fija para la Estrategia Estatal para la Igualdad de Trato y No Discriminación de las Personas LGTBI una duración de:
@@ -686,7 +686,7 @@
 **98.** Una persona es tratada desfavorablemente por mantener relación con otra que presenta una característica protegida. Según el artículo 6 de la Ley 15/2022, existe:
 
 - a) Discriminación por error.
-- b) Discriminación indirecta necesariamente.
+- b) Discriminación indirecta.
 - c) Discriminación por asociación.
 - d) Acción positiva.
 
@@ -701,7 +701,7 @@
 
 - a) Comisiones de valoración de méritos.
 - b) Juntas de Personal.
-- c) Unidades de Transparencia exclusivamente.
+- c) Unidades de Transparencia.
 - d) Unidades de Igualdad.
 
 ## 2. Solucionario

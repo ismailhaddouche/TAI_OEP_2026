@@ -35,7 +35,7 @@
 **5.** Al delimitar la ISA de un procesador, señale el aspecto que se está especificando.
 
 - a) El sistema de refrigeración de la CPU.
-- b) El proceso de fabricación física de los transistores exclusivamente.
+- b) El proceso de fabricación física de los transistores.
 - c) La geometría mecánica de la placa base.
 - d) El contrato funcional entre software y procesador, incluidos registros e instrucciones.
 
@@ -64,7 +64,7 @@
 
 - a) Arm y RISC-V son ejemplos de arquitecturas de tradición RISC.
 - b) Una ISA RISC no puede utilizar memoria caché.
-- c) Toda arquitectura RISC ejecuta necesariamente cada instrucción en un ciclo.
+- c) El conjunto de instrucciones RISC fija la ejecución en un ciclo por instrucción.
 - d) CISC impide el uso de segmentación.
 
 **10.** Una caché de correspondencia directa tiene 16 líneas. ¿En qué línea se coloca el bloque 39 si se numeran desde 0 y se usa módulo 16?
@@ -91,7 +91,7 @@
 **13.** ¿Qué caracteriza a PCI Express frente al bus PCI convencional?
 
 - a) Enlaces serie punto a punto organizados en carriles.
-- b) Bus paralelo compartido de 32 bits necesariamente.
+- b) Bus paralelo compartido de 32 bits.
 - c) Comunicación simplex en cada carril.
 - d) Una frecuencia única independiente de la generación.
 
@@ -120,7 +120,7 @@
 
 - a) Bus de datos.
 - b) Bus de direcciones.
-- c) Bus de control exclusivamente.
+- c) Bus de control.
 - d) Bus de alimentación.
 
 **18.** ¿Qué afirma correctamente el uso de ECC en memoria?
@@ -135,7 +135,7 @@
 - a) Localidad temporal.
 - b) Localidad semántica.
 - c) Localidad espacial.
-- d) Localidad física necesariamente.
+- d) Localidad física.
 
 **20.** ¿Qué tipo de memoria se borra mediante radiación ultravioleta en su implementación clásica?
 
@@ -160,10 +160,10 @@
 
 **23.** ¿Qué afirmación es correcta respecto de M.2 y NVMe?
 
-- a) Todo dispositivo M.2 utiliza exclusivamente SATA.
+- a) M.2 designa una variante del protocolo SATA.
 - b) M.2 es un formato físico y NVMe un protocolo de acceso a almacenamiento no volátil.
 - c) NVMe es el nombre de un factor de forma de placa base.
-- d) M.2 exige siempre NVMe.
+- d) M.2 es la denominación del conector definido por el protocolo NVMe.
 
 **24.** Para reducir las esperas que provocan las instrucciones de salto se recurre a:
 
@@ -217,7 +217,7 @@
 **31.** ¿Qué parámetro de memoria indica el retardo entre la activación de fila y el acceso a columna?
 
 - a) tRP.
-- b) CL exclusivamente.
+- b) CL.
 - c) tRAS.
 - d) tRCD.
 
@@ -247,7 +247,7 @@
 - a) FPU.
 - b) VRM.
 - c) TLB.
-- d) PCH exclusivamente.
+- d) PCH.
 
 **36.** ¿Cuál es el resultado de sumar 101101 y 11101 en binario sin limitar la longitud?
 
@@ -345,12 +345,12 @@
 - a) Bits de inicio y parada.
 - b) Una dirección física de memoria.
 - c) Un registro de propósito general.
-- d) Únicamente una señal de reloj compartida continua.
+- d) Pulsos de una señal de reloj compartida.
 
 **50.** Un equipo tiene Secure Boot habilitado y correctamente configurado en UEFI. Indique para qué se utiliza durante el arranque.
 
 - a) Sustituir las comprobaciones de identidad del usuario.
-- b) Cifrar necesariamente todo el disco de almacenamiento.
+- b) Cifrar el disco de arranque antes de cargar el sistema operativo.
 - c) Verificar la autorización de las imágenes UEFI que intervienen en el arranque.
 - d) Impedir la actualización del firmware en cualquier circunstancia.
 
@@ -435,8 +435,8 @@
 
 - a) Transfiere datos en ambos flancos de la señal de reloj de datos.
 - b) No necesita sincronización.
-- c) Transfiere exclusivamente en el flanco ascendente.
-- d) Es necesariamente no volátil.
+- c) Transfiere una vez por periodo, en el flanco ascendente.
+- d) Conserva los datos cuando se interrumpe la alimentación.
 
 **63.** Una modulación emplea 16 símbolos equiprobables codificados con 4 bits cada uno y transmite 2400 símbolos/s. ¿Cuál es su tasa binaria bruta?
 
@@ -476,7 +476,7 @@
 **68.** En IEEE 754 binary32, ¿qué representa un patrón con los ocho bits del campo de exponente a uno y un campo de fracción distinto de cero?
 
 - a) Un número subnormal.
-- b) Un infinito necesariamente.
+- b) Un infinito.
 - c) Un cero con signo.
 - d) NaN.
 
@@ -583,7 +583,7 @@
 - a) M.2 NVMe.
 - b) SO-DIMM.
 - c) ATX.
-- d) RDIMM exclusivamente.
+- d) RDIMM.
 
 **84.** ¿Qué tasa binaria requiere audio PCM de 48 kHz, 24 bits por muestra y dos canales?
 
@@ -637,7 +637,7 @@
 **91.** ¿Qué componente de una instrucción identifica la operación a ejecutar?
 
 - a) Bit de paridad.
-- b) Desplazamiento necesariamente.
+- b) Desplazamiento.
 - c) Opcode.
 - d) Dirección de retorno.
 
@@ -695,7 +695,7 @@
 - a) Full-duplex.
 - b) Half-duplex.
 - c) Simplex.
-- d) Síncrono necesariamente.
+- d) Síncrono.
 
 **100.** ¿Qué tipo de sistema se orienta al registro de transacciones habituales de una organización?
 

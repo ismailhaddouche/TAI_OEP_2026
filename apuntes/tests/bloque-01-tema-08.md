@@ -56,9 +56,9 @@
 **8.** Respecto de los responsables de seguridad y del sistema, señale la regla general del artículo 13 ENS:
 
 - a) Pueden coincidir sin justificación alguna.
-- b) El responsable de seguridad debe depender siempre del responsable del sistema.
+- b) El responsable de seguridad está subordinado jerárquicamente al responsable del sistema.
 - c) Deben ser distintos y no existir dependencia jerárquica entre ellos, salvo excepciones justificadas con compensación.
-- d) Deben ser necesariamente la misma persona.
+- d) El ENS exige que los dos roles recaigan en la misma persona.
 
 **9.** Para un plazo fijado en días hábiles, se presenta un escrito el domingo en un registro electrónico. No existe norma especial y el lunes es hábil. ¿Cuándo se considera presentado a efectos del plazo del interesado?
 
@@ -70,7 +70,7 @@
 **10.** En un procedimiento selectivo se va a dar a conocer un acto integrante del proceso. Indique el medio previsto por el artículo 45 LPAC para ese caso y para los de concurrencia competitiva.
 
 - a) Publicación en cualquier medio elegido después de la convocatoria.
-- b) Notificación individual exclusivamente en todos los casos.
+- b) Notificación individual a cada aspirante como medio sustitutivo de la publicación.
 - c) Publicación en el medio indicado en la convocatoria, con los efectos previstos legalmente.
 - d) Comunicación verbal al representante del grupo.
 
@@ -86,7 +86,7 @@
 - a) Contenido, firma cuando proceda y metadatos.
 - b) Contenido y código de barras obligatorios en todos los casos.
 - c) Firma del índice, carpetas y clasificación SIA.
-- d) Contenido, índice de expediente y número de asiento exclusivamente.
+- d) Contenido, índice de expediente y número de asiento.
 
 **13.** Impedir la divulgación no autorizada de información es el objetivo de la dimensión de:
 
@@ -168,7 +168,7 @@
 **24.** Una notificación electrónica válida se pone a disposición del interesado, pero no se envía el aviso a su teléfono. Conforme al artículo 41.6 LPAC:
 
 - a) La falta de aviso no impide la validez de la notificación.
-- b) La notificación es necesariamente nula de pleno derecho.
+- b) Debe declararse nula de pleno derecho por falta de aviso.
 - c) El plazo de rechazo presunto pasa automáticamente a veinte días.
 - d) El aviso se considera practicado como notificación en papel.
 
@@ -189,7 +189,7 @@
 **27.** En una notificación domiciliaria en papel, si el interesado está ausente, ¿quién puede hacerse cargo de ella según el artículo 42 LPAC?
 
 - a) Una persona de 12 años que haga constar su identidad.
-- b) Exclusivamente el representante legal acreditado.
+- b) La persona designada por la Administración para sustituir al destinatario.
 - c) Una persona mayor de 14 años que se encuentre en el domicilio y haga constar su identidad.
 - d) Cualquier vecino con independencia de dónde se encuentre.
 
@@ -205,7 +205,7 @@
 - a) Solo puede compartirse si se transforma previamente en papel.
 - b) Debe eliminarse de su expediente original al incorporarse a otro.
 - c) Puede formar parte de distintos expedientes administrativos.
-- d) Debe pertenecer necesariamente a un único expediente.
+- d) Debe adscribirse a un expediente y quedar fuera de cualquier otro.
 
 **30.** Señale el artículo de la Ley 40/2015 que sirve de fundamento legal al ENS y al ENI.
 
@@ -217,16 +217,16 @@
 **31.** Según el artículo 31 LPAC, ¿cuándo debe permitir la presentación de documentos el registro electrónico?
 
 - a) Durante el horario de las oficinas de asistencia.
-- b) Las 24 horas de los días hábiles exclusivamente.
+- b) Las 24 horas de los días hábiles.
 - c) Durante los días hábiles, de 8 a 20 horas.
 - d) Las 24 horas de todos los días del año.
 
 **32.** La obligación de relación electrónica de los profesionales sujetos a colegiación obligatoria se refiere a:
 
-- a) Únicamente la renovación de su colegiación.
+- a) Los trámites de renovación de la colegiación, dejando fuera el resto de la actividad profesional.
 - b) Los trámites que realicen en ejercicio de su actividad profesional.
 - c) Cualquier actuación privada o profesional sin distinción.
-- d) Los trámites realizados exclusivamente ante su colegio profesional.
+- d) Los trámites internos del colegio profesional en lugar de los realizados ante la Administración en ejercicio de su actividad.
 
 **33.** Para justificar la sustitución de una medida del anexo II por una alternativa de protección equivalente, ¿qué guía es la específica?
 
@@ -238,9 +238,9 @@
 **34.** Un ciudadano no obligado presenta un escrito en papel en una oficina de asistencia en materia de registros. Como regla general, ¿qué ocurre con el original tras digitalizarlo?
 
 - a) Se devuelve al interesado, salvo los supuestos legalmente exceptuados.
-- b) Se conserva siempre hasta que prescriba el procedimiento.
+- b) Se conserva en la oficina hasta que prescriba el procedimiento.
 - c) Se remite obligatoriamente al archivo histórico.
-- d) Se destruye necesariamente tras su digitalización.
+- d) Se destruye en la oficina una vez digitalizado.
 
 **35.** En el anexo II del RD 311/2022, ¿qué medida corresponde a los sellos de tiempo?
 
@@ -266,7 +266,7 @@
 **38.** Los datos que deben intercambiar las entidades registrales para transmitir sus asientos se modelan conforme a la norma técnica conocida como:
 
 - a) SICRES.
-- b) NTI de catálogo de estándares exclusivamente.
+- b) NTI de catálogo de estándares.
 - c) NTI de digitalización de documentos.
 - d) NTI de política de firma electrónica.
 
@@ -281,8 +281,8 @@
 
 - a) Fecha, hora, número de entrada y acreditación de los documentos acompañantes.
 - b) Solo el código del procedimiento y la fecha prevista de resolución.
-- c) Únicamente el número de identificación fiscal del interesado.
-- d) Exclusivamente la firma manuscrita del funcionario receptor.
+- c) El número de identificación fiscal de la autoridad competente para resolver.
+- d) La firma manuscrita del funcionario receptor.
 
 **41.** Según el artículo 28 LPAC, ¿en qué supuesto no cabe oponerse a la consulta de documentos cuya aportación se exige?
 
@@ -293,10 +293,10 @@
 
 **42.** ¿A quién corresponde determinar la categoría de seguridad del sistema a partir de las valoraciones de información y servicios?
 
-- a) Entidad auditora exclusivamente.
+- a) Entidad auditora.
 - b) Responsable de la seguridad.
 - c) Delegado de protección de datos.
-- d) Responsable del sistema exclusivamente.
+- d) Responsable del sistema.
 
 **43.** ¿Cuál de los siguientes sujetos está obligado por el artículo 14.2 LPAC a relacionarse electrónicamente con las Administraciones?
 
@@ -342,7 +342,7 @@
 
 **49.** Un órgano propone sustituir una medida del anexo II del ENS por otra compensatoria. Seleccione la condición que debe cumplir la sustitución.
 
-- a) Autorización verbal del proveedor exclusivamente.
+- a) Autorización verbal del proveedor.
 - b) Aplicación temporal sin evaluación del riesgo.
 - c) Protección al menos equivalente, justificada documentalmente y compatible con principios y requisitos mínimos.
 - d) Coste inferior, aunque disminuya la protección.
@@ -363,7 +363,7 @@
 
 **52.** El catálogo de estándares se revisa con la siguiente periodicidad conforme a su NTI:
 
-- a) Únicamente cuando se modifica el ENI.
+- a) Cuando se modifica el ENI, sin una revisión periódica.
 - b) Anual.
 - c) Cada cinco años.
 - d) Cada dos años.
@@ -378,7 +378,7 @@
 **54.** Para mantener accesibles e interpretables los documentos electrónicos a largo plazo, señale la dimensión de la interoperabilidad especialmente relevante.
 
 - a) Organizativa.
-- b) Semántica exclusivamente.
+- b) Semántica.
 - c) Temporal.
 - d) Económica.
 
@@ -426,8 +426,8 @@
 
 **61.** ¿Dónde debe efectuarse el anuncio de notificación infructuosa en los supuestos del artículo 44 LPAC?
 
-- a) Únicamente en el boletín provincial.
-- b) Exclusivamente en el tablón de la oficina.
+- a) En el boletín oficial de la provincia en sustitución del anuncio estatal.
+- b) En el tablón de la oficina que tramitó el expediente.
 - c) En el BOE.
 - d) Solo en la sede del órgano emisor.
 
@@ -435,12 +435,12 @@
 
 - a) Permite entender cumplida la obligación de notificar dentro de ese plazo, sin equivaler al acceso efectivo.
 - b) Determina por sí sola el rechazo expreso del interesado.
-- c) Inicia necesariamente el plazo de recurso en ese mismo instante.
-- d) Exige siempre una notificación adicional en papel para cumplir dicho plazo.
+- c) Inicia en el mismo instante el plazo de recurso del destinatario.
+- d) Debe completarse con una notificación en papel para cumplir ese plazo.
 
 **63.** Según el artículo 16 LPAC, los registros propios de los organismos públicos deben estar:
 
-- a) Integrados exclusivamente con registros de su mismo organismo.
+- a) Interconectados con registros de su mismo organismo, al margen del registro electrónico general.
 - b) Aislados del registro general para garantizar su independencia.
 - c) Interoperables e interconectados con el registro electrónico general correspondiente.
 - d) Desconectados de los registros de otras Administraciones.
@@ -456,20 +456,20 @@
 
 - a) Procedimientos finalizados.
 - b) Procedimientos que aún no se han iniciado.
-- c) Procedimientos exclusivamente en instrucción.
+- c) Procedimientos que todavía se encuentran en instrucción.
 - d) Cualquier documento privado conservado por los ciudadanos.
 
 **66.** Según el artículo 11 ENI, las Administraciones deben ofrecer sus servicios y documentos electrónicos como mínimo mediante:
 
 - a) Estándares propietarios de un único fabricante.
 - b) Formatos de uso minoritario previamente licenciados.
-- c) Formatos elegidos exclusivamente por el proveedor.
+- c) Formatos elegidos libremente por el proveedor con independencia de su carácter abierto.
 - d) Estándares abiertos.
 
 **67.** ¿Dónde debe publicarse la disposición de creación de un registro electrónico según el artículo 16 LPAC?
 
-- a) Exclusivamente en el portal de transparencia.
-- b) Únicamente en la intranet del órgano.
+- a) En el portal de transparencia de la Administración correspondiente.
+- b) En la intranet del órgano que haya creado el registro.
 - c) En el registro mercantil correspondiente.
 - d) En el diario oficial correspondiente, con el texto disponible en la sede electrónica.
 
@@ -498,7 +498,7 @@
 
 - a) Elimina la valoración de esa dimensión.
 - b) Lo convierte en medio por defecto.
-- c) Lo eleva necesariamente a alto.
+- c) Eleva a alto el nivel de confidencialidad al igualarlo con la categoría global.
 - d) No lo eleva automáticamente a alto.
 
 **72.** ¿Qué materia desarrolla la guía CCN-STIC 817?
@@ -573,10 +573,10 @@
 
 **82.** ¿Quién determina los requisitos de seguridad de la información según el ENS?
 
-- a) Responsable de la seguridad exclusivamente.
+- a) Responsable de la seguridad.
 - b) Responsable del sistema.
 - c) Responsable de la información.
-- d) Responsable del servicio necesariamente.
+- d) Responsable del servicio.
 
 **83.** Dos organismos acuerdan procedimientos y responsabilidades para intercambiar información. ¿Qué dimensión del ENI se refleja principalmente?
 
@@ -610,12 +610,12 @@
 
 - a) Requiere que un empleado firme individualmente cada actuación.
 - b) Exige que el interesado programe la actuación.
-- c) Debe emplear necesariamente inteligencia artificial generativa.
+- c) Requiere que la decisión la produzca un sistema de inteligencia artificial generativa.
 - d) Se realiza íntegramente por medios electrónicos, sin intervención directa de empleado público, dentro de un procedimiento administrativo.
 
 **88.** ¿Con qué periodicidad mínima se realizan las auditorías ordinarias de los sistemas de categoría MEDIA o ALTA?
 
-- a) Cada año necesariamente.
+- a) Cada año.
 - b) Cada dos años.
 - c) Cada cinco años.
 - d) Cada tres años.
@@ -672,8 +672,8 @@
 **96.** ¿Quién decide las medidas necesarias para satisfacer los requisitos de seguridad de la información y los servicios?
 
 - a) Responsable de la seguridad.
-- b) Responsable de la información exclusivamente.
-- c) Responsable del sistema exclusivamente.
+- b) Responsable de la información.
+- c) Responsable del sistema.
 - d) Centro de respuesta a incidentes.
 
 **97.** ¿Cuál de estos principios NO es uno de los tres principios específicos enunciados en los artículos 4 a 7 del ENI?

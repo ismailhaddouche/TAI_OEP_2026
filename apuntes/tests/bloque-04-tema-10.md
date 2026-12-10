@@ -121,7 +121,7 @@
 - a) Auto-MDI/MDIX.
 - b) LACP.
 - c) STP.
-- d) LLDP-MED exclusivamente.
+- d) LLDP-MED.
 
 **18.** Varios ordenadores se conectan mediante cables individuales a un mismo hub Ethernet. Señale la combinación de topología física y funcionamiento lógico que describe la instalación.
 
@@ -155,7 +155,7 @@
 
 - a) VTP.
 - b) DTP.
-- c) IGMP snooping exclusivamente.
+- c) IGMP snooping.
 - d) MLD snooping.
 
 **23.** ¿Qué enmienda IEEE introdujo 1000BASE-T sobre par trenzado?
@@ -181,7 +181,7 @@
 
 **26.** Al construir una topología spanning tree, los puentes deben intercambiar unidades con información de control. Señale cuáles:
 
-- a) ARP Reply exclusivamente.
+- a) ARP Reply.
 - b) ICMP Redirect.
 - c) BPDU.
 - d) DHCP Offer.
@@ -209,7 +209,7 @@
 
 **30.** ¿Qué siglas identifican el equipo que suministra energía en una instalación PoE?
 
-- a) PDU exclusivamente.
+- a) PDU.
 - b) PD.
 - c) PHY.
 - d) PSE.
@@ -217,7 +217,7 @@
 **31.** ¿Qué algoritmo de espera se utiliza después de una colisión en Ethernet clásica?
 
 - a) Asignación fija de ranuras.
-- b) FIFO exclusivamente.
+- b) FIFO.
 - c) Retroceso exponencial binario truncado.
 - d) Round robin obligatorio.
 
@@ -239,7 +239,7 @@
 
 - a) ARP proxy.
 - b) DHCP relay.
-- c) MLD snooping exclusivamente.
+- c) MLD snooping.
 - d) IGMP snooping.
 
 **35.** El conmutador empieza a reenviar una trama antes de haberla recibido por completo. Identifique la técnica:
@@ -265,7 +265,7 @@
 
 **38.** ¿Qué algoritmo de detección de errores utiliza Ethernet en FCS?
 
-- a) CRC-16 exclusivamente.
+- a) CRC-16.
 - b) HMAC.
 - c) SHA-256.
 - d) CRC-32.
@@ -295,7 +295,7 @@
 
 - a) CAPWAP.
 - b) eduroam.
-- c) EduVPN exclusivamente.
+- c) EduVPN.
 - d) WPS.
 
 **43.** ¿Qué campo de la cabecera LLC identifica el punto de acceso al servicio de destino?
@@ -357,7 +357,7 @@
 **51.** En un armario de comunicaciones se necesita terminar y organizar el cableado fijo antes de conectarlo con equipos activos. El elemento adecuado es:
 
 - a) Patch panel.
-- b) Latiguillo exclusivamente.
+- b) Latiguillo.
 - c) Transceptor SFP.
 - d) Router.
 
@@ -387,7 +387,7 @@
 - a) VDSL.
 - b) Token Ring.
 - c) POL.
-- d) PLC exclusivamente.
+- d) PLC.
 
 **56.** ¿Qué estándar histórico IEEE definió DQDB para redes metropolitanas?
 
@@ -440,7 +440,7 @@
 
 **63.** ¿Qué componente interconecta segmentos Ethernet mediante aprendizaje de direcciones MAC?
 
-- a) Módem exclusivamente.
+- a) Módem.
 - b) Bridge.
 - c) Servidor DNS.
 - d) Repetidor.
@@ -450,13 +450,13 @@
 - a) Cut-through.
 - b) Store-and-forward.
 - c) Repeating.
-- d) Fragment-free exclusivamente.
+- d) Fragment-free.
 
 **65.** ¿Qué protocolo normalizado mediante RFC 5415 facilita el control y aprovisionamiento de puntos de acceso inalámbricos?
 
 - a) LACP.
 - b) CAPWAP.
-- c) SNMPv1 exclusivamente.
+- c) SNMPv1.
 - d) VTP.
 
 **66.** ¿Qué mecanismo de IEEE 802.11 representa la reserva virtual del medio?
@@ -492,7 +492,7 @@
 - a) Port mirroring.
 - b) BPDU Guard.
 - c) DHCP snooping.
-- d) Root Guard exclusivamente.
+- d) Root Guard.
 
 **71.** ¿Qué elemento se utiliza en ambos extremos de un bus Ethernet coaxial para evitar reflexiones de señal?
 
@@ -534,7 +534,7 @@
 - a) Discarding, learning y forwarding.
 - b) Listening, learning y blocking.
 - c) Root, designated y alternate.
-- d) Blocking, listening y disabled exclusivamente.
+- d) Blocking, listening y disabled.
 
 **77.** ¿Qué intervalo mínimo clásico separa tramas Ethernet consecutivas?
 
@@ -553,7 +553,7 @@
 **79.** Al evaluar la itinerancia Wi-Fi se necesita la enmienda histórica de IEEE 802.11 que facilita las transiciones rápidas entre BSS mediante Fast BSS Transition. La referencia es:
 
 - a) 802.11p.
-- b) 802.11v exclusivamente.
+- b) 802.11v.
 - c) 802.11r.
 - d) 802.11k.
 
@@ -580,10 +580,10 @@
 
 **83.** Varios puentes participan en la elección de raíz de STP. El criterio que determina el ganador es:
 
-- a) Mayor dirección MAC exclusivamente.
+- a) Mayor dirección MAC.
 - b) Mayor Bridge ID.
 - c) Menor Bridge ID.
-- d) Mayor velocidad de puerto exclusivamente.
+- d) Mayor velocidad de puerto.
 
 **84.** ¿Qué enmienda histórica de IEEE 802.11 proporciona mecanismos de información de vecinos y mediciones radioeléctricas?
 
@@ -601,7 +601,7 @@
 
 **86.** ¿Qué rol STP identifica el puerto con el mejor camino hacia la raíz en un puente no raíz?
 
-- a) Designated port necesariamente.
+- a) Designated port.
 - b) Backup port.
 - c) Alternate port.
 - d) Root port.
@@ -611,7 +611,7 @@
 - a) Fast retransmit.
 - b) Fragment-free.
 - c) Split horizon.
-- d) Store-and-forward exclusivamente.
+- d) Store-and-forward.
 
 **88.** ¿Qué enmienda histórica IEEE 802.11 se asocia a comunicaciones vehiculares?
 
@@ -672,9 +672,9 @@
 **96.** En una LAN jerárquica, un nivel reúne enlaces de la capa de acceso y aplica políticas de red antes de alcanzar el núcleo. Ese nivel es el de:
 
 - a) Distribución.
-- b) Núcleo exclusivamente.
+- b) Núcleo.
 - c) Acceso.
-- d) Física exclusivamente.
+- d) Física.
 
 **97.** ¿Qué tipo histórico de servicio LLC es orientado a conexión y ofrece control de flujo y errores?
 
@@ -692,7 +692,7 @@
 
 **99.** ¿Qué conjunto de servicio se forma mediante BSS interconectados por un sistema de distribución?
 
-- a) PAN exclusivamente.
+- a) PAN.
 - b) SSID.
 - c) ESS.
 - d) IBSS.

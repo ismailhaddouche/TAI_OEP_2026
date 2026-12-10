@@ -14,7 +14,7 @@
 **2.** Un sistema ya construido se instala en el entorno de producción y se realizan las actividades para que sea aceptado. Indique el proceso de MÉTRICA v3 al que corresponde ese trabajo.
 
 - a) IAS.
-- b) CSI exclusivamente.
+- b) CSI.
 - c) DSI.
 - d) MSI.
 
@@ -28,14 +28,14 @@
 **4.** El equipo mantiene las ramas `main` y `develop` y utiliza ramas `feature`, `release` y `hotfix`. Seleccione la estrategia que emplea tradicionalmente esa organización.
 
 - a) GitHub Flow.
-- b) Forking workflow exclusivamente.
+- b) Forking workflow.
 - c) Gitflow.
 - d) Trunk-based development.
 
 **5.** ¿Qué técnica de MÉTRICA v3 facilita la definición conjunta del sistema mediante sesiones de usuarios y técnicos?
 
 - a) TDD.
-- b) JRP exclusivamente.
+- b) JRP.
 - c) BPMN.
 - d) JAD.
 
@@ -62,10 +62,10 @@
 
 **9.** Durante todo el ciclo de vida se identifican elementos de configuración, se registran sus versiones y se controlan sus cambios. Indique la interfaz transversal correspondiente de MÉTRICA v3.
 
-- a) Gestión de proyectos exclusivamente.
+- a) Gestión de proyectos.
 - b) Gestión de configuración.
-- c) Seguridad exclusivamente.
-- d) Aseguramiento de la calidad exclusivamente.
+- c) Seguridad.
+- d) Aseguramiento de la calidad.
 
 **10.** Un cambio defectuoso ya se compartió con el equipo. Se quiere deshacer su efecto mediante un commit nuevo, conservando el historial. Seleccione el comando de Git apropiado.
 
@@ -76,9 +76,9 @@
 
 **11.** ¿Qué enfoque ágil organiza su proceso alrededor de una lista de funcionalidades y el diseño y construcción por funcionalidad?
 
-- a) RAD exclusivamente.
-- b) TDD exclusivamente.
-- c) BDD exclusivamente.
+- a) RAD.
+- b) TDD.
+- c) BDD.
 - d) FDD.
 
 **12.** Además de gestionar el código, el equipo necesita registrar, asignar y seguir defectos. Seleccione la herramienta destinada al seguimiento de incidencias que no es un sistema de control de versiones.
@@ -90,7 +90,7 @@
 
 **13.** Para decidir si una prueba pasa, se compara el resultado obtenido con el esperado según una especificación. La fuente de ese resultado esperado se denomina:
 
-- a) Driver exclusivamente.
+- a) Driver.
 - b) Oráculo de prueba.
 - c) Mutante.
 - d) Runner.
@@ -176,7 +176,7 @@
 
 - a) Given, when, then.
 - b) Red, green, refactor.
-- c) Plan, do, check, act exclusivamente.
+- c) Plan, do, check, act.
 - d) Build, release, deploy.
 
 **26.** Al inspeccionar internamente un repositorio Git se encuentra un objeto que relaciona nombres de entradas, modos y referencias a otros objetos. Identifique su tipo.
@@ -184,13 +184,13 @@
 - a) `blob`
 - b) `tree`
 - c) `tag`
-- d) `commit exclusivamente`
+- d) `commit`
 
 **27.** En el plan de desarrollo, cada nivel de especificación y diseño se empareja con su nivel de pruebas correspondiente. Señale el modelo de ciclo de vida que representa esas correspondencias.
 
 - a) Modelo en V.
-- b) Modelo de prototipos exclusivamente.
-- c) Modelo incremental exclusivamente.
+- b) Modelo de prototipos.
+- c) Modelo incremental.
 - d) Big bang de integración.
 
 **28.** ¿Qué herramienta mide cobertura de ejecución de código Java?
@@ -219,14 +219,14 @@
 - a) Lower CASE.
 - b) Herramientas de observabilidad.
 - c) Upper CASE.
-- d) CASE de ejecución exclusivamente.
+- d) CASE de ejecución.
 
 **32.** ¿Qué herramienta facilita las pruebas de contratos entre consumidores y proveedores de servicios?
 
 - a) EGit.
 - b) Pact.
 - c) Checkstyle.
-- d) JUnit exclusivamente.
+- d) JUnit.
 
 **33.** ¿Qué herramienta permite gestionar repositorios de artefactos y paquetes de distintos ecosistemas?
 
@@ -238,7 +238,7 @@
 **34.** En una prueba se sustituye una dependencia y, al terminar, se comprueba que recibió exactamente la llamada prevista. Seleccione el tipo de doble orientado a verificar interacciones.
 
 - a) Dummy.
-- b) Stub exclusivamente como proveedor de respuestas.
+- b) Stub.
 - c) Driver.
 - d) Mock.
 
@@ -246,7 +246,7 @@
 
 - a) Blue-green.
 - b) Rolling update.
-- c) Canary exclusivamente.
+- c) Canary.
 - d) Recreate.
 
 **36.** ¿Cuáles son los cinco valores de Scrum según la guía de 2020?
@@ -260,14 +260,14 @@
 
 - a) Fork.
 - b) Working tree.
-- c) Tag ligero necesariamente.
+- c) Tag ligero.
 - d) Línea base (baseline).
 
 **38.** ¿Cuáles son los tres grandes procesos o grupos de procesos de MÉTRICA versión 3?
 
 - a) Planificación, desarrollo y mantenimiento de sistemas de información.
-- b) Construcción, pruebas y retirada exclusivamente.
-- c) Análisis, diseño y programación exclusivamente.
+- b) Construcción, pruebas y retirada.
+- c) Análisis, diseño y programación.
 - d) Inicio, elaboración y transición.
 
 **39.** ¿Qué herramienta se asocia a documentación técnica y referencia de API del ecosistema .NET?
@@ -282,7 +282,7 @@
 - a) Sphinx.
 - b) PIT.
 - c) Checkstyle.
-- d) JaCoCo exclusivamente.
+- d) JaCoCo.
 
 **41.** La aplicación se mantiene bajo carga durante un periodo prolongado para observar fallos que no aparecen al principio. Indique el tipo de prueba.
 
@@ -310,7 +310,7 @@
 - a) Merge commit.
 - b) Feature flags.
 - c) Test fixtures.
-- d) Git tag necesariamente.
+- d) Git tag.
 
 **45.** ¿Qué registro de imágenes de contenedores puede instalarse en infraestructura propia?
 
@@ -373,7 +373,7 @@
 - a) Product Owner, Scrum Master y Developers.
 - b) Scrum Master, arquitecto y gestor de configuración.
 - c) Product Manager, Project Manager y Tester.
-- d) Product Owner, Stakeholders y Scrum Master exclusivamente.
+- d) Product Owner, Stakeholders y Scrum Master.
 
 **54.** ¿Qué compromiso está asociado al Increment?
 
@@ -391,14 +391,14 @@
 
 **56.** El pipeline debe detenerse si no se cumple un umbral de calidad verificable. Indique cómo se denomina la condición que controla ese avance.
 
-- a) Trigger exclusivamente.
+- a) Trigger.
 - b) Artifact.
 - c) Runner.
 - d) Quality gate.
 
 **57.** ¿Qué lenguaje de especificación de escenarios se asocia con Cucumber y las palabras Given, When y Then?
 
-- a) YAML exclusivamente.
+- a) YAML.
 - b) Gherkin.
 - c) Groovy.
 - d) XPath.
@@ -428,7 +428,7 @@
 
 - a) Bitbucket.
 - b) SourceForge.
-- c) GitHub Enterprise exclusivamente.
+- c) GitHub Enterprise.
 - d) Azure DevOps.
 
 **62.** Se necesita aplicar a la rama actual el cambio de un commit concreto de otra rama, sin integrar todos los cambios de esa rama. Seleccione el comando de Git adecuado.
@@ -463,13 +463,13 @@
 
 - a) MÉTRICA v3.
 - b) Extreme Programming (XP).
-- c) RUP exclusivamente.
+- c) RUP.
 - d) SSADM.
 
 **67.** Un equipo incorpora cambios frecuentes a una línea compartida y revisa cada integración con compilaciones y pruebas automatizadas. La práctica que describe este trabajo es:
 
 - a) Ingeniería inversa.
-- b) Despliegue manual exclusivamente.
+- b) Despliegue manual.
 - c) Entrega por lotes sin integración.
 - d) Integración continua.
 
@@ -531,10 +531,10 @@
 
 **76.** Se reestructura el código para hacerlo más mantenible sin cambiar su comportamiento observable. Indique el término que designa ese cambio.
 
-- a) Ingeniería inversa exclusivamente.
+- a) Ingeniería inversa.
 - b) Despliegue continuo.
 - c) Refactorización.
-- d) Desnormalización necesariamente.
+- d) Desnormalización.
 
 **77.** ¿Qué técnica de caja negra agrupa entradas en conjuntos que se espera que reciban un tratamiento equivalente?
 
@@ -547,20 +547,20 @@
 
 - a) Transición.
 - b) Elaboración.
-- c) Construcción exclusivamente.
-- d) Inicio exclusivamente.
+- c) Construcción.
+- d) Inicio.
 
 **79.** Tras modificar un cálculo, se vuelven a ejecutar pruebas de funciones que ya existían para detectar efectos no deseados. Indique el tipo de pruebas.
 
 - a) Carga.
-- b) Confirmación exclusivamente.
+- b) Confirmación.
 - c) Regresión.
-- d) Aceptación alfa exclusivamente.
+- d) Aceptación alfa.
 
 **80.** ¿Qué distingue la entrega continua del despliegue continuo?
 
 - a) Ambas excluyen el control de versiones.
-- b) El despliegue continuo exige siempre una autorización manual de cada cambio.
+- b) El despliegue continuo exige una autorización manual para llevar cada cambio a producción.
 - c) La entrega continua prohíbe automatizar pruebas.
 - d) La entrega continua mantiene el software desplegable bajo demanda; el despliegue continuo lleva a producción automáticamente los cambios que superan los controles.
 
@@ -568,7 +568,7 @@
 
 - a) Maven.
 - b) npm.
-- c) Make exclusivamente.
+- c) Make.
 - d) MSBuild.
 
 **82.** ¿Qué rol clásico de XP realiza seguimiento de estimaciones y progreso?
@@ -645,8 +645,8 @@
 
 - a) Product Owner.
 - b) Scrum Master.
-- c) Developers exclusivamente.
-- d) Patrocinador necesariamente.
+- c) Developers.
+- d) Patrocinador.
 
 **93.** ¿Qué metodología orientada a objetos se asocia especialmente al uso de casos de uso y a Ivar Jacobson?
 
@@ -686,14 +686,14 @@
 **98.** En el proceso CSI de MÉTRICA v3, ¿qué participante se atribuye a la tarea de elaboración de manuales de usuario?
 
 - a) Equipo de Proyecto.
-- b) Comité de Dirección exclusivamente.
-- c) Usuarios finales exclusivamente.
-- d) Responsable de Operación exclusivamente.
+- b) Comité de Dirección.
+- c) Usuarios finales.
+- d) Responsable de Operación.
 
 **99.** ¿Qué estándar de OMG facilita el intercambio de modelos y metadatos entre herramientas compatibles?
 
 - a) OCL.
-- b) BPMN exclusivamente.
+- b) BPMN.
 - c) WSDL.
 - d) XMI.
 

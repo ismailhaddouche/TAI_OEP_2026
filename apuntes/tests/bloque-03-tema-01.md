@@ -6,10 +6,10 @@
 
 **1.** ¿Qué distingue la dependencia en existencia de la dependencia en identificación?
 
-- a) La primera implica siempre una entidad débil en sentido estricto.
+- a) La primera exige incorporar la clave de la entidad propietaria a la clave de la dependiente.
 - b) La segunda permite identificar al dependiente sin la clave de la propietaria.
 - c) La primera no exige que la clave de la entidad propietaria forme parte de la identificación de la dependiente.
-- d) Ambas son necesariamente dependencias funcionales.
+- d) Ambas expresan dependencias funcionales entre atributos de una misma relación.
 
 **2.** Un equipo que aplica MÉTRICA v3 quiere representar cómo se transforma la información y cómo circula entre procesos. Seleccione el diagrama adecuado.
 
@@ -21,9 +21,9 @@
 **3.** En el paso al esquema lógico, el identificador de una entidad se incorpora a otra para referenciarla. Ese identificador incorporado se denomina:
 
 - a) Clave propagada o migrada.
-- b) Atributo derivado necesariamente.
-- c) Clave parcial necesariamente.
-- d) Clave natural necesariamente.
+- b) Atributo derivado.
+- c) Clave parcial.
+- d) Clave natural.
 
 **4.** Una relación se descompone en FNBC de manera que la reunión reconstruye el original sin pérdida. Señale la garantía que la descomposición no tiene por qué mantener.
 
@@ -44,12 +44,12 @@
 - a) Discriminador.
 - b) Dominio externo.
 - c) Índice de dispersión.
-- d) Clave parcial necesariamente.
+- d) Clave parcial.
 
 **7.** A partir de ciertas dependencias funcionales se quiere deducir otras sin inferir resultados incorrectos y con un sistema completo. Indique las reglas de inferencia aplicables.
 
 - a) Reglas de Coffman.
-- b) Leyes de De Morgan exclusivamente.
+- b) Leyes de De Morgan.
 - c) Axiomas de Armstrong.
 - d) Reglas de Chen.
 
@@ -71,12 +71,12 @@
 
 - a) De dominio.
 - b) Referencial.
-- c) De entidad exclusivamente.
+- c) De entidad.
 - d) De concurrencia.
 
 **11.** El equipo debe decidir los índices y la organización del almacenamiento de una base de datos. Indique a qué nivel de diseño pertenecen esas decisiones.
 
-- a) Externo exclusivamente.
+- a) Externo.
 - b) Conceptual.
 - c) Físico.
 - d) De requisitos.
@@ -99,12 +99,12 @@
 
 - a) Reunión interna.
 - b) Reunión externa completa.
-- c) Reunión externa izquierda exclusivamente.
+- c) Reunión externa izquierda.
 - d) Intersección.
 
 **15.** En el modelo EER, una relación ya existente se trata como una unidad para asociarla con una tercera entidad. Esta técnica se denomina:
 
-- a) Especialización exclusivamente.
+- a) Especialización.
 - b) Agregación.
 - c) Normalización.
 - d) Proyección.
@@ -132,9 +132,9 @@
 
 **19.** En relación con las entidades débiles en sentido estricto, señale la afirmación correcta.
 
-- a) Carece necesariamente de atributos.
+- a) Se modela sin atributos propios, como un vínculo entre entidades propietarias.
 - b) Su identificación depende de la clave de una entidad propietaria.
-- c) Tiene siempre una clave independiente.
+- c) Tiene una clave que permite identificarla sin los atributos de la entidad propietaria.
 - d) No admite relaciones identificadoras.
 
 **20.** En un modelo conceptual, `Dirección` se desglosa en `calle`, `número` y `municipio`. Clasifique el atributo por el hecho de estar formado por partes.
@@ -147,7 +147,7 @@
 **21.** ¿Qué forma normal exige que todo determinante de una dependencia funcional no trivial sea superclave, sin excepción por atributos primos?
 
 - a) 2FN.
-- b) 3FN exclusivamente.
+- b) 3FN.
 - c) 1FN.
 - d) FNBC.
 
@@ -156,13 +156,13 @@
 - a) Ternaria.
 - b) Binaria por definición.
 - c) Recursiva o unaria.
-- d) Identificadora necesariamente.
+- d) Identificadora.
 
-**23.** Un cliente puede tener varios números de teléfono en el modelo conceptual. Si se representan como un solo atributo, este se clasifica como:
+**23.** Un cliente puede tener varios números de teléfono en el modelo conceptual. ¿Cómo se clasifica el atributo «teléfono» según el número de valores que puede tomar para un mismo cliente?
 
-- a) Primo necesariamente.
-- b) Compuesto necesariamente.
-- c) Simple necesariamente.
+- a) Primo.
+- b) Calculado.
+- c) Monovalorado.
 - d) Multivalorado.
 
 **24.** Para documentar el significado, los valores admisibles y las restricciones de los datos se utiliza un:
@@ -196,7 +196,7 @@
 **28.** ¿Qué diferencia el cálculo relacional de dominios del cálculo relacional de tuplas?
 
 - a) No utiliza predicados ni cuantificadores.
-- b) Utiliza únicamente variables que representan filas completas.
+- b) Sus variables representan filas completas, como unidades del cálculo.
 - c) Utiliza variables que representan valores de atributos.
 - d) Describe la secuencia física de accesos.
 
@@ -223,10 +223,10 @@
 
 **32.** ¿Qué enfoque comienza por un núcleo de entidades y amplía el modelo alrededor de ellas?
 
-- a) Bottom-up exclusivamente.
-- b) Integración de vistas exclusivamente.
+- a) Bottom-up.
+- b) Integración de vistas.
 - c) Inside-out.
-- d) Top-down exclusivamente.
+- d) Top-down.
 
 **33.** ¿Qué regla de Codd establece la garantía de acceso por nombre de tabla, clave primaria y atributo?
 
@@ -237,7 +237,7 @@
 
 **34.** No se puede registrar un empleado con un identificador de departamento inexistente. Indique el tipo de integridad que se está aplicando.
 
-- a) De entidad exclusivamente.
+- a) De entidad.
 - b) Física.
 - c) Referencial.
 - d) De distribución.
@@ -279,9 +279,9 @@
 
 **40.** ¿Qué tipo de reunión admite una condición de comparación más general que la igualdad?
 
-- a) Reunión natural exclusivamente.
+- a) Reunión natural.
 - b) Unión compatible.
-- c) Equirreunión exclusivamente.
+- c) Equirreunión.
 - d) Theta-reunión.
 
 **41.** Una tabla tiene dos claves candidatas y se elige una como primaria. La otra clave candidata se incluye entre las claves:
@@ -289,13 +289,13 @@
 - a) Alternativas.
 - b) Foráneas.
 - c) Parciales.
-- d) Secundarias de búsqueda necesariamente.
+- d) Secundarias de búsqueda.
 
 **42.** ¿Qué tipo de clave se crea para el sistema sin significado de negocio necesario?
 
 - a) Artificial o subrogada.
 - b) Parcial.
-- c) Foránea necesariamente.
+- c) Foránea.
 - d) Natural.
 
 **43.** ¿Qué símbolo identifica un atributo derivado en Chen?
@@ -308,9 +308,9 @@
 **44.** Se necesita una clave candidata que identifique unívocamente las filas de una relación sin incorporar atributos innecesarios. Entre las siguientes, señale la caracterización correcta.
 
 - a) Es una superclave mínima por inclusión.
-- b) Contiene necesariamente un solo atributo.
+- b) Consta de un solo atributo con valores únicos.
 - c) Es cualquier superclave, aunque tenga atributos redundantes.
-- d) Es siempre la clave primaria elegida.
+- d) Es el identificador que se ha seleccionado como clave primaria.
 
 **45.** ¿Qué regla de Codd exige la actualización de todas las vistas teóricamente actualizables?
 
@@ -349,7 +349,7 @@
 
 **50.** ¿Qué enfoque construye un esquema partiendo de atributos y datos elementales?
 
-- a) Inside-out exclusivamente.
+- a) Inside-out.
 - b) Top-down.
 - c) Prototipado físico.
 - d) Bottom-up.
@@ -412,16 +412,16 @@
 
 **59.** Un diseño relacional declara un identificador de fila y, además, crea una estructura de acceso para agilizar consultas. Señale la distinción correcta entre clave primaria e índice.
 
-- a) La clave primaria es exclusivamente una técnica de ordenación física.
-- b) Ambos son necesariamente la misma estructura física.
-- c) El índice impone siempre la integridad de entidad.
+- a) La clave primaria establece el orden físico de las páginas de datos.
+- b) Ambos términos designan la estructura física que crea el gestor al declarar unicidad.
+- c) El índice impone la integridad de entidad sobre las filas que permite localizar.
 - d) La primera es una restricción lógica de identificación; el segundo, una estructura de acceso.
 
 **60.** ¿Qué dependencia se produce cuando un subconjunto propio de una clave candidata determina un atributo no primo?
 
 - a) Parcial.
-- b) De reunión exclusivamente.
-- c) Trivial necesariamente.
+- b) De reunión.
+- c) Trivial.
 - d) Completa.
 
 **61.** ¿Qué símbolo representa una relación identificadora en Chen?
@@ -449,13 +449,13 @@
 
 - a) Dominio.
 - b) Determinante.
-- c) Clave foránea necesariamente.
-- d) Atributo primo necesariamente.
+- c) Clave foránea.
+- d) Atributo primo.
 
 **65.** ¿Qué representa el cierre de un conjunto de atributos respecto de determinadas dependencias funcionales?
 
-- a) Las dependencias funcionales no triviales exclusivamente.
-- b) Todas las claves candidatas exclusivamente.
+- a) Las dependencias funcionales no triviales.
+- b) Todas las claves candidatas.
 - c) Las tuplas que contienen valores nulos.
 - d) Todos los atributos que dicho conjunto determina.
 
@@ -482,7 +482,7 @@
 
 **69.** Un atributo aparece en una clave candidata, aunque esa clave no sea la elegida como primaria. Según esa pertenencia el atributo es:
 
-- a) Compuesto necesariamente.
+- a) Compuesto.
 - b) Primo.
 - c) Multivalorado.
 - d) No primo.
@@ -490,7 +490,7 @@
 **70.** ¿Qué nivel de diseño transforma el modelo conceptual en relaciones, claves y restricciones?
 
 - a) Lógico.
-- b) Físico exclusivamente.
+- b) Físico.
 - c) De despliegue.
 - d) De análisis de procesos.
 
@@ -505,8 +505,8 @@
 
 - a) Cualquier subconjunto de X determina Y.
 - b) X determina Y y ningún subconjunto propio de X determina Y.
-- c) X tiene necesariamente un solo atributo.
-- d) Y es necesariamente una clave candidata.
+- c) X tiene que constar de un atributo.
+- d) Y ha de ser una clave candidata de la relación.
 
 **73.** Una clave primaria no admite componentes nulos ni puede repetirse como identificador completo de una fila. Indique el tipo de integridad que exige esta regla.
 
@@ -541,7 +541,7 @@
 - a) Obligatorio.
 - b) Derivado.
 - c) Monovalorado.
-- d) Almacenado necesariamente.
+- d) Almacenado.
 
 **78.** Según la numeración de MÉTRICA v3, ¿qué nombre recibe el DFD de nivel 1?
 
@@ -555,7 +555,7 @@
 - a) Una única dependencia por relación.
 - b) Inclusión obligatoria de todas las dependencias de su cierre.
 - c) Equivalencia con el original, lados derechos unitarios y ausencia de atributos extraños o dependencias redundantes.
-- d) Determinantes siempre unitarios.
+- d) Los determinantes tienen un solo atributo y el lado derecho puede tener varios.
 
 **80.** ¿Qué pareja de reglas de Codd corresponde, respectivamente, a independencia física y lógica?
 
@@ -567,7 +567,7 @@
 **81.** ¿Qué forma normal aborda específicamente las dependencias multivaluadas no triviales con determinante que no es superclave?
 
 - a) 3FN.
-- b) 5FN exclusivamente.
+- b) 5FN.
 - c) 2FN.
 - d) 4FN.
 
@@ -592,12 +592,12 @@
 - c) Balanceo.
 - d) Encapsulación.
 
-**85.** ¿Qué enfoques de desarrollo admite MÉTRICA Versión 3?
+**85.** ¿Qué combinación de enfoques de desarrollo admite MÉTRICA Versión 3?
 
-- a) Únicamente estructurado.
+- a) Estructurado y funcional.
 - b) Estructurado y orientado a objetos.
-- c) Exclusivamente funcional.
-- d) Únicamente orientado a objetos.
+- c) Funcional y orientado a componentes.
+- d) Orientado a objetos y orientado a aspectos.
 
 **86.** ¿Cuál de las siguientes conexiones necesita obligatoriamente un proceso intermediario en un DFD clásico?
 
@@ -630,8 +630,8 @@
 **90.** En una relación uno a uno se implementa una clave foránea. Para que un mismo valor no nulo no aparezca en dos filas de la tabla dependiente, se añade la restricción:
 
 - a) DEFAULT.
-- b) CHECK de no nulidad exclusivamente.
-- c) NOT NULL exclusivamente.
+- b) CHECK de no nulidad.
+- c) NOT NULL.
 - d) UNIQUE.
 
 **91.** ¿Qué acción referencial sustituye la referencia afectada por un valor predeterminado que debe satisfacer las restricciones?
@@ -700,7 +700,7 @@
 **100.** ¿Qué operador del álgebra relacional cambia nombres de relaciones o atributos?
 
 - a) Renombramiento.
-- b) Proyección exclusivamente.
+- b) Proyección.
 - c) Selección.
 - d) Reunión.
 

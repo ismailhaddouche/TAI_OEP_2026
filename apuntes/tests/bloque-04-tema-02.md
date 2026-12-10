@@ -13,7 +13,7 @@
 
 **2.** ¿Qué modalidad de almacenamiento conecta dispositivos directamente a un equipo sin requerir una red de almacenamiento?
 
-- a) SDS exclusivamente
+- a) SDS
 - b) DAS
 - c) SAN
 - d) NAS
@@ -35,7 +35,7 @@
 **5.** Dos copias contienen fragmentos idénticos. En vez de volver a guardar cada fragmento, se conserva una sola instancia y se referencia desde ambas copias. Este tratamiento se denomina:
 
 - a) Deduplicación
-- b) Compresión necesariamente sin coincidencias
+- b) Compresión por reducción del tamaño de cada fragmento
 - c) Multipathing
 - d) Cifrado
 
@@ -49,7 +49,7 @@
 **7.** Entre las tecnologías de SQL Server, señale la orientada a mantener réplicas de un grupo de bases de datos para alta disponibilidad:
 
 - a) Query Store
-- b) Failover Cluster Instances exclusivamente
+- b) Failover Cluster Instances
 - c) Database Mail
 - d) Always On Availability Groups
 
@@ -63,8 +63,8 @@
 **9.** El repositorio reúne copias existentes y construye una nueva copia completa sin releer todo el origen. Esta operación genera una copia:
 
 - a) Diferencial.
-- b) Incremental exclusivamente.
-- c) En frío necesariamente.
+- b) Incremental.
+- c) En frío.
 - d) Completa sintética.
 
 **10.** ¿Qué término designa la restauración de un sistema completo sobre hardware sin una instalación previa funcional?
@@ -79,7 +79,7 @@
 - a) Failover no planificado.
 - b) Switchover.
 - c) Split-brain.
-- d) Failback exclusivamente.
+- d) Failback.
 
 **12.** ¿Cuál es el orden jerárquico lógico del almacenamiento Oracle de mayor a menor nivel?
 
@@ -102,12 +102,12 @@
 - c) iSCSI
 - d) SAS
 
-**15.** ¿Qué plan contempla el restablecimiento tecnológico de sistemas tras un desastre?
+**15.** ¿Qué plan tiene como finalidad específica recuperar los sistemas tecnológicos después de un desastre?
 
 - a) SLA
 - b) CMDB
 - c) DRP
-- d) BCP como plan general de continuidad exclusivamente
+- d) BCP
 
 **16.** Durante un diagnóstico en MySQL se necesitan las sesiones o los hilos en ejecución, con el alcance que permitan los privilegios de la cuenta. Señale la instrucción:
 
@@ -146,7 +146,7 @@
 
 **21.** ¿Qué modelo proporciona escritorios centralizados mediante máquinas virtuales de usuario?
 
-- a) PaaS exclusivamente
+- a) PaaS
 - b) VDI
 - c) DAS
 - d) NAS
@@ -196,7 +196,7 @@
 **28.** ¿Qué herramienta de línea de comandos permite administrar máquinas virtuales mediante libvirt?
 
 - a) `esxcli`
-- b) `Get-VM exclusivamente`
+- b) `Get-VM`
 - c) `virsh`
 - d) `VBoxManage`
 
@@ -205,11 +205,11 @@
 - a) NUMA
 - b) IOMMU
 - c) TPM
-- d) MMU exclusivamente para CPU
+- d) MMU para las referencias a memoria del procesador
 
 **30.** ¿Qué sistema de almacenamiento distribuido tiene como base un almacén de objetos denominado RADOS?
 
-- a) ZFS exclusivamente
+- a) ZFS
 - b) Ceph
 - c) LVM
 - d) NTFS
@@ -230,7 +230,7 @@
 
 **33.** ¿Qué modalidad de red virtual conecta al invitado a una red externa mediante un puente?
 
-- a) NAT exclusivamente
+- a) NAT
 - b) Host-only
 - c) Red interna aislada
 - d) Bridge
@@ -301,7 +301,7 @@
 **43.** ¿Qué extensión Intel facilita la virtualización asistida por hardware de CPU?
 
 - a) AES-NI
-- b) VT-d exclusivamente
+- b) VT-d
 - c) AVX
 - d) VT-x
 
@@ -323,20 +323,20 @@
 
 - a) `pg_ident.conf`
 - b) `pg_hba.conf`
-- c) postgresql.auto.conf exclusivamente
+- c) `postgresql.auto.conf`
 - d) `pg_service.conf`
 
 **47.** Para exportar todas las bases de un clúster PostgreSQL y sus objetos globales en un único script SQL se emplea:
 
 - a) `pg_restore`
 - b) `pg_basebackup`
-- c) `pg_dump exclusivamente`
+- c) `pg_dump`
 - d) `pg_dumpall`
 
 **48.** ¿Qué propiedad de WAL exige registrar los cambios necesarios antes de escribir las páginas de datos correspondientes?
 
-- a) Replicación síncrona necesariamente.
-- b) Confirmación en dos fases necesariamente.
+- a) Replicación síncrona.
+- b) Confirmación en dos fases.
 - c) Escritura directa sin registro.
 - d) Escritura anticipada del registro.
 
@@ -349,7 +349,7 @@
 
 **50.** ¿Qué área de memoria de Oracle comparte estructuras entre los procesos de una instancia?
 
-- a) UGA exclusivamente
+- a) UGA
 - b) PGA
 - c) TEMP
 - d) SGA
@@ -385,9 +385,9 @@
 **55.** En una infraestructura VDI se necesita un componente que determine qué escritorio o sesión recibe cada usuario. Seleccione el componente:
 
 - a) Switch físico.
-- b) Servidor DNS exclusivamente.
+- b) Servidor DNS.
 - c) Connection broker.
-- d) Hipervisor exclusivamente.
+- d) Hipervisor.
 
 **56.** ¿Qué utilidad MySQL de consola realiza operaciones administrativas y permite consultar información mediante la orden version?
 
@@ -447,15 +447,15 @@
 
 **64.** Se necesita trasladar una máquina virtual en ejecución entre dos hosts compatibles de VMware, sin limitar el traslado a su almacenamiento. Señale la tecnología:
 
-- a) Fault Tolerance exclusivamente
-- b) vSphere HA exclusivamente
+- a) Fault Tolerance
+- b) vSphere HA
 - c) vMotion
-- d) Storage vMotion exclusivamente
+- d) Storage vMotion
 
 **65.** Un destino SCSI ofrece varias unidades lógicas, pero cada iniciador solo debe ver las que tiene autorizadas. Indique el mecanismo de presentación selectiva:
 
 - a) Deduplicación
-- b) Zoning exclusivamente
+- b) Zoning
 - c) Thin provisioning
 - d) LUN masking
 
@@ -468,10 +468,10 @@
 
 **67.** ¿Qué familia de controladores paravirtualizados se utiliza habitualmente en máquinas KVM/QEMU?
 
-- a) VGA exclusivamente
-- b) IDE exclusivamente
+- a) VGA
+- b) IDE
 - c) virtio
-- d) AHCI exclusivamente
+- d) AHCI
 
 **68.** La estrategia de copias 3-2-1-1-0 termina con un cero. Señale el requisito operativo al que se refiere esa cifra:
 
@@ -490,9 +490,9 @@
 **70.** ¿Qué técnica de virtualización utiliza interfaces adaptadas mediante las cuales el invitado coopera con el hipervisor?
 
 - a) Virtualización de almacenamiento.
-- b) Emulación completa exclusivamente.
+- b) Emulación completa.
 - c) Paravirtualización.
-- d) Contenedorización necesariamente.
+- d) Contenedorización.
 
 **71.** ¿Qué tabla del esquema mysql contiene información de cuentas, identificadas por usuario y host?
 
@@ -543,12 +543,12 @@
 - c) FLASHBACK_TIME
 - d) COMPRESSION
 
-**78.** La copia refleja un estado equivalente al que quedaría tras un apagado brusco, sin afirmar que se hayan coordinado las aplicaciones. ¿Cómo se califica?
+**78.** La copia refleja el estado que quedaría tras un apagado brusco. ¿Cómo se califica respecto a su consistencia?
 
-- a) Bare-metal necesariamente.
-- b) Copia lógica necesariamente.
+- a) Bare-metal.
+- b) Copia lógica.
 - c) Crash-consistent.
-- d) Application-consistent necesariamente.
+- d) Application-consistent.
 
 **79.** ¿Qué comando de Linux permite consultar la topología y el estado de los caminos gestionados por Device Mapper Multipath?
 
@@ -568,7 +568,7 @@
 
 - a) `pg_isready`
 - b) `vacuumdb`
-- c) `pg_ctl exclusivamente`
+- c) `pg_ctl`
 - d) `reindexdb`
 
 **82.** Al cerrar sesión en el escritorio virtual se descartan los cambios locales no cubiertos por la política de persistencia y el entorno se recrea a partir de una imagen base. La modalidad descrita es:
@@ -581,7 +581,7 @@
 **83.** ¿Qué esquema de retención organiza copias en generaciones conocidas como abuelo, padre e hijo?
 
 - a) PITR
-- b) FIFO exclusivamente
+- b) FIFO
 - c) CBT
 - d) GFS
 
@@ -601,7 +601,7 @@
 
 **86.** ¿Qué técnica asigna capacidad física a un volumen conforme aumenta su utilización?
 
-- a) Mirroring exclusivamente
+- a) Mirroring
 - b) LUN masking
 - c) Thick provisioning
 - d) Thin provisioning
@@ -609,14 +609,14 @@
 **87.** ¿Qué tecnología se asocia a los protocolos de presentación remota ICA y HDX?
 
 - a) Citrix
-- b) RDP exclusivamente
+- b) RDP
 - c) Blast Extreme
 - d) SPICE
 
 **88.** ¿Qué opción de mysqldump facilita una exportación consistente de tablas InnoDB mediante una transacción, sin garantizar la misma consistencia para motores no transaccionales?
 
 - a) `--single-transaction`
-- b) --quick exclusivamente
+- b) `--quick`
 - c) `--all-databases`
 - d) `--no-data`
 
@@ -686,22 +686,22 @@
 **98.** ¿Qué concepto identifica una infraestructura que integra cómputo y almacenamiento definido por software en los nodos de un clúster?
 
 - a) FC
-- b) NAS exclusivamente
+- b) NAS
 - c) DAS
 - d) HCI
 
 **99.** ¿Qué herramienta de Oracle administra copias físicas, restauración y recuperación de bases de datos?
 
-- a) SQL Developer exclusivamente
+- a) SQL Developer
 - b) RMAN
-- c) Data Pump exclusivamente
+- c) Data Pump
 - d) SQL*Loader
 
 **100.** ¿Qué tecnología Oracle mantiene bases de datos standby para protección y disponibilidad?
 
 - a) SQL*Loader
 - b) Data Pump
-- c) Exadata exclusivamente
+- c) Exadata
 - d) Data Guard
 
 ## 2. Solucionario

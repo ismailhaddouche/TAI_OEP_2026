@@ -7,7 +7,7 @@
 **1.** Para enviar por IPv6 un paquete que necesita fragmentación en el nivel IP, señale el nodo que puede fragmentarlo.
 
 - a) El nodo de origen.
-- b) Únicamente el router de destino.
+- b) El router más próximo al destino.
 - c) Cualquier router intermedio.
 - d) Cualquier switch Ethernet.
 
@@ -16,7 +16,7 @@
 - a) NTP autenticado.
 - b) DNS sobre TLS (DoT).
 - c) DNS convencional.
-- d) DNS sobre HTTPS exclusivamente.
+- d) DNS sobre HTTPS.
 
 **3.** ¿Qué valor establece RFC 8200 para la MTU mínima de enlace IPv6?
 
@@ -56,9 +56,9 @@
 **8.** Varios equipos de una red comparten una dirección IPv4 externa y la traducción los distingue por identificadores de transporte, como los puertos. Esta modalidad se denomina:
 
 - a) ARP proxy.
-- b) NAT estático uno a uno exclusivamente.
+- b) NAT estático uno a uno.
 - c) NAPT o PAT.
-- d) DNAT exclusivamente.
+- d) DNAT.
 
 **9.** ¿Qué protocolo cumple en IPv6 la función de gestionar la pertenencia a grupos multicast equivalente a IGMP?
 
@@ -97,10 +97,10 @@
 
 **14.** Un router comunica a los hosts IPv6 los prefijos y otros parámetros de configuración de la red. El mensaje NDP empleado es:
 
-- a) Neighbor Solicitation exclusivamente.
+- a) Neighbor Solicitation.
 - b) Router Solicitation.
 - c) Router Advertisement.
-- d) Neighbor Advertisement exclusivamente.
+- d) Neighbor Advertisement.
 
 **15.** ¿En qué unidades expresa IHL la longitud de la cabecera IPv4?
 
@@ -111,7 +111,7 @@
 
 **16.** ¿Qué protocolo de transporte proporciona mensajes, múltiples flujos y multihoming de forma nativa?
 
-- a) UDP exclusivamente.
+- a) UDP.
 - b) ICMP.
 - c) SCTP.
 - d) TCP clásico.
@@ -168,7 +168,7 @@
 **24.** En un segmento TCP con `ACK` válido, el campo `Acknowledgment Number` indica:
 
 - a) El siguiente número de secuencia esperado.
-- b) El número del último segmento recibido necesariamente.
+- b) El número del último segmento recibido.
 - c) El número del puerto de destino.
 - d) El total de segmentos transmitidos.
 
@@ -212,7 +212,7 @@
 - a) DNS64.
 - b) PMTUD.
 - c) DAD.
-- d) SLAAC exclusivamente.
+- d) SLAAC.
 
 **31.** ¿Qué número de protocolo IP identifica a RSVP, utilizado para señalización de reservas de recursos?
 
@@ -266,7 +266,7 @@
 **38.** ¿Qué protocolo encapsula PPP sobre Ethernet?
 
 - a) SLIP.
-- b) HDLC exclusivamente.
+- b) HDLC.
 - c) PPPoE.
 - d) LAPB.
 
@@ -274,7 +274,7 @@
 
 - a) CSMA/CA.
 - b) DUAL.
-- c) Bellman-Ford clásico de RIP exclusivamente.
+- c) Bellman-Ford clásico de RIP.
 - d) SPF de Dijkstra.
 
 **40.** ¿Qué tipo ICMPv6 identifica Neighbor Solicitation?
@@ -295,7 +295,7 @@
 
 - a) 6to4.
 - b) DNSSEC.
-- c) Dual stack exclusivamente.
+- c) Dual stack.
 - d) DNS64.
 
 **43.** ¿Qué protocolo histórico permite obtener una dirección de red a partir de una dirección de enlace conocida, realizando la función inversa de ARP?
@@ -366,7 +366,7 @@
 - a) ICMPv6.
 - b) IGMP.
 - c) ARP.
-- d) UDP exclusivamente.
+- d) UDP.
 
 **53.** ¿Qué tipo ICMPv6 identifica Neighbor Advertisement?
 
@@ -407,7 +407,7 @@
 
 - a) TCP.
 - b) MAC.
-- c) LLC exclusivamente.
+- c) LLC.
 - d) IP.
 
 **59.** ¿Qué prefijo IPv4 identifica una ruta específica de host en una tabla de encaminamiento?
@@ -442,14 +442,14 @@
 
 - a) MLD.
 - b) ARP.
-- c) PIM exclusivamente.
+- c) PIM.
 - d) IGMP.
 
 **64.** El receptor TCP ha recibido bloques de datos fuera de orden y quiere informar al emisor de cuáles ha recibido. La opción apropiada es:
 
-- a) Window Scale exclusivamente.
+- a) Window Scale.
 - b) MSS.
-- c) Timestamp exclusivamente.
+- c) Timestamp.
 - d) SACK.
 
 **65.** ¿Qué técnica permite utilizar máscaras de distinta longitud dentro de un bloque de direcciones?
@@ -506,7 +506,7 @@
 - a) SDU.
 - b) SAP.
 - c) PCI.
-- d) ICI exclusivamente.
+- d) ICI.
 
 **73.** Sin sumar ninguna cabecera de extensión, el tamaño fijo de la cabecera base IPv6 es de:
 
@@ -555,7 +555,7 @@
 - a) Redirect.
 - b) Router Solicitation.
 - c) Router Advertisement.
-- d) Neighbor Solicitation exclusivamente.
+- d) Neighbor Solicitation.
 
 **80.** En FTP se quiere seleccionar la representación binaria de datos, no la representación de texto ASCII. La orden correspondiente es:
 
@@ -575,7 +575,7 @@
 
 - a) rwnd.
 - b) MSS.
-- c) RTT exclusivamente.
+- c) RTT.
 - d) RTO.
 
 **83.** ¿Qué RFC define los bloques de direcciones IPv4 privadas de uso interno?
@@ -596,8 +596,8 @@
 
 - a) RTCP.
 - b) RSVP.
-- c) SDP exclusivamente.
-- d) SIP exclusivamente.
+- c) SDP.
+- d) SIP.
 
 **86.** ¿Qué comando FTP permite al servidor anunciar un extremo de datos para que el cliente inicie la conexión en modo pasivo clásico?
 
@@ -659,7 +659,7 @@
 
 - a) TCP Reno.
 - b) SCTP clásico.
-- c) RTP exclusivamente.
+- c) RTP.
 - d) QUIC.
 
 **95.** ¿Qué mecanismo permite configurar direcciones IPv6 autónomamente a partir de información anunciada por routers?
@@ -699,10 +699,10 @@
 
 **100.** Seleccione la parte de un datagrama IPv4 que abarca el campo de comprobación `Header Checksum`:
 
-- a) Únicamente la cabecera IPv4.
+- a) La cabecera IPv4.
 - b) La trama Ethernet completa.
 - c) La cabecera y toda la carga útil.
-- d) Solo la carga útil.
+- d) La carga útil del datagrama IPv4.
 
 ## 2. Solucionario
 

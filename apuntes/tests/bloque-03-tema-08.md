@@ -69,9 +69,9 @@
 
 **10.** Durante una revisión se compara el inventario de dependencias de terceros con catálogos de vulnerabilidades conocidas. Indique la técnica que realiza ese análisis.
 
-- a) SAST exclusivamente.
+- a) SAST.
 - b) UAT.
-- c) DAST exclusivamente.
+- c) DAST.
 - d) SCA.
 
 **11.** ¿Qué publicación NIST define SSDF versión 1.1?
@@ -132,7 +132,7 @@
 
 **19.** Se evalúa una herramienta de autor tanto por su propia accesibilidad como por la ayuda que ofrece para producir contenido accesible. Indique las directrices WAI aplicables.
 
-- a) WCAG exclusivamente.
+- a) WCAG.
 - b) ATAG.
 - c) UAAG.
 - d) WAI-ARIA.
@@ -202,7 +202,7 @@
 
 **29.** Una decisión de acceso combina datos del usuario, la sensibilidad del recurso, la operación solicitada y el contexto. Seleccione el modelo de control de acceso.
 
-- a) MAC basado exclusivamente en etiquetas.
+- a) MAC basado en etiquetas de clasificación.
 - b) ABAC.
 - c) RBAC.
 - d) DAC.
@@ -259,14 +259,14 @@
 **37.** Para completar una tarea, la interfaz muestra las acciones disponibles y evita que el usuario tenga que recordarlas de memoria. Identifique la heurística aplicada.
 
 - a) Reconocimiento antes que recuerdo.
-- b) Flexibilidad y eficiencia de uso exclusivamente.
+- b) Flexibilidad y eficiencia de uso.
 - c) Prevención de errores.
 - d) Diseño estético y minimalista.
 
 **38.** ¿Qué especificación W3C establece un formato para reglas de pruebas de conformidad de accesibilidad?
 
 - a) ACT Rules Format.
-- b) EARL exclusivamente.
+- b) EARL.
 - c) ATAG.
 - d) UAAG.
 
@@ -344,7 +344,7 @@
 
 - a) DAST.
 - b) SAST.
-- c) Prueba de penetración exclusivamente.
+- c) Prueba de penetración.
 - d) IAST.
 
 **50.** En una revisión se analiza la accesibilidad de un navegador como agente de usuario. Seleccione las directrices WAI que se dirigen específicamente a esa clase de software.
@@ -412,9 +412,9 @@
 
 **59.** Un equipo quiere ejecutar automáticamente reglas de comprobación de accesibilidad web. Seleccione la herramienta orientada específicamente a ese fin.
 
-- a) JMeter exclusivamente.
+- a) JMeter.
 - b) Wireshark.
-- c) SonarQube exclusivamente.
+- c) SonarQube.
 - d) QualWeb.
 
 **60.** ¿En qué año publicó W3C WCAG 2.1 como recomendación por primera vez?
@@ -440,22 +440,22 @@
 
 **63.** ¿Qué vulnerabilidad aprovecha credenciales o sesiones activas del navegador para inducir una petición no deseada?
 
-- a) XSS exclusivamente.
+- a) XSS.
 - b) SSRF.
 - c) CSRF.
 - d) CWE.
 
 **64.** Una aplicación asigna permisos a funciones como revisor y tramitador y concede a cada usuario los de los roles que desempeña. Señale el modelo aplicado.
 
-- a) ABAC exclusivamente.
+- a) ABAC.
 - b) DAC.
 - c) RBAC.
 - d) MAC.
 
 **65.** El equipo incorpora comprobaciones de seguridad desde las primeras fases de desarrollo, en lugar de reservarlas para la puesta en producción. Identifique el enfoque.
 
-- a) Shift right exclusivamente.
-- b) Waterfall exclusivamente.
+- a) Shift right.
+- b) Waterfall.
 - c) Big bang.
 - d) Shift left.
 
@@ -475,8 +475,8 @@
 
 **68.** ¿Qué principio exige verificar la autorización en cada acceso relevante a un recurso?
 
-- a) Economía de mecanismos exclusivamente.
-- b) Separación de funciones exclusivamente.
+- a) Economía de mecanismos.
+- b) Separación de funciones.
 - c) Diseño abierto.
 - d) Mediación completa.
 
@@ -524,7 +524,7 @@
 
 **75.** Un evaluador recorre una tarea paso a paso para determinar si un usuario nuevo descubriría por sí mismo la acción adecuada en cada punto. Identifique el método de evaluación.
 
-- a) Prueba de regresión automatizada exclusivamente.
+- a) Prueba de regresión automatizada.
 - b) Análisis estático de código.
 - c) Recorrido cognitivo.
 - d) Prueba de carga.
@@ -545,7 +545,7 @@
 
 **78.** ¿Qué norma trata el diseño centrado en las personas para sistemas interactivos?
 
-- a) ISO 9241-11:2018 exclusivamente.
+- a) ISO 9241-11:2018.
 - b) ISO/IEC 15504.
 - c) ISO/IEC 40500:2012.
 - d) ISO 9241-210:2019.
@@ -567,7 +567,7 @@
 **81.** Se quiere incorporar un elemento no incluido por defecto en la navegación por teclado al orden natural de tabulación. Seleccione el valor de `tabindex`.
 
 - a) 0.
-- b) 1 exclusivamente.
+- b) 1.
 - c) −1.
 - d) −2.
 
@@ -590,20 +590,20 @@
 - a) MDM.
 - b) EDR.
 - c) SGBD.
-- d) DLP exclusivamente.
+- d) DLP.
 
 **85.** ¿Qué norma ISO especifica requisitos de accesibilidad para documentos PDF (PDF/UA)?
 
 - a) ISO 14289.
 - b) ISO 9241.
-- c) ISO 32000 exclusivamente.
+- c) ISO 32000.
 - d) ISO 19005.
 
 **86.** Un equipo pretende declarar conformidad WCAG en nivel AA. Además de los demás requisitos de conformidad, han de satisfacerse los criterios de los siguientes niveles:
 
 - a) AA y AAA.
 - b) Solo AA.
-- c) A exclusivamente.
+- c) A.
 - d) A y AA.
 
 **87.** ¿Qué medida del anexo II del ENS regula las copias de seguridad?
@@ -615,7 +615,7 @@
 
 **88.** ¿Qué norma define la usabilidad en términos de eficacia, eficiencia y satisfacción dentro de un contexto de uso?
 
-- a) ISO 9241-210:2019 exclusivamente.
+- a) ISO 9241-210:2019.
 - b) ISO 9241-11:2018.
 - c) ISO/IEC 27001:2022.
 - d) ISO 14289.
@@ -694,7 +694,7 @@
 
 - a) WCAG.
 - b) SUS.
-- c) Top 10 exclusivamente.
+- c) Top 10.
 - d) ASVS.
 
 **100.** ¿Qué sistema proporciona métricas de severidad técnica de vulnerabilidades y es mantenido por FIRST?

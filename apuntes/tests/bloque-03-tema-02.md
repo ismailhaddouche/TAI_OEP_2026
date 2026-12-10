@@ -62,10 +62,10 @@
 
 **9.** Una validación acepta enteros desde 1 hasta 100. Un test prueba los valores 0, 1, 2, 99, 100 y 101. Indique la técnica aplicada.
 
-- a) Análisis de mutaciones exclusivamente
+- a) Análisis de mutaciones
 - b) Prueba de recuperación
 - c) Análisis de valores límite
-- d) Prueba de carga exclusivamente
+- d) Prueba de carga
 
 **10.** Dos unidades se han compilado en archivos objeto separados. Una contiene una llamada a una función definida en la otra. La herramienta que combina los módulos y resuelve ese símbolo externo es:
 

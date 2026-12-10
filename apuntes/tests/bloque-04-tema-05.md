@@ -27,7 +27,7 @@
 
 **4.** Una salvaguarda no evita el incidente, sino que ayuda a descubrirlo mientras sucede o después de que se haya producido. Se clasifica como un control:
 
-- a) Disuasorio exclusivamente.
+- a) Disuasorio.
 - b) Detectivo.
 - c) Preventivo.
 - d) Correctivo.
@@ -35,9 +35,9 @@
 **5.** En una conexión TLS se exige autenticar con certificado no solo al servidor, sino también al cliente. Esta modalidad se conoce como:
 
 - a) mTLS.
-- b) DTLS exclusivamente.
+- b) DTLS.
 - c) TLS con autenticación unilateral del servidor.
-- d) STARTTLS necesariamente.
+- d) STARTTLS.
 
 **6.** Conforme a FIPS 197, señale el conjunto completo de longitudes de clave admitidas por AES:
 
@@ -49,7 +49,7 @@
 **7.** Una aplicación necesita consultar el estado de revocación de un certificado concreto, sin descargar necesariamente una lista completa. ¿Cuál de los siguientes protocolos corresponde a esa consulta?
 
 - a) SFTP.
-- b) LDAP exclusivamente.
+- b) LDAP.
 - c) SAML.
 - d) OCSP.
 
@@ -79,7 +79,7 @@
 - a) Offline o standby.
 - b) SAI pasivo sin inversor.
 - c) Online de doble conversión.
-- d) Line-interactive exclusivamente.
+- d) Line-interactive.
 
 **12.** ¿Qué solución del CCN se orienta al análisis de tráfico para detectar amenazas persistentes avanzadas?
 
@@ -112,7 +112,7 @@
 **16.** Al elegir un sistema de códigos de un solo uso, se requiere que el factor variable sea un contador, no la hora. Señale el estándar que cumple el requisito:
 
 - a) HOTP.
-- b) WebAuthn exclusivamente.
+- b) WebAuthn.
 - c) SAML.
 - d) TOTP.
 
@@ -125,9 +125,9 @@
 
 **18.** ¿Qué tipo de equipo de seguridad se centra en detección, protección y respuesta defensiva?
 
-- a) Red Team exclusivamente.
-- b) White Team exclusivamente.
-- c) Purple Team exclusivamente.
+- a) Red Team.
+- b) White Team.
+- c) Purple Team.
 - d) Blue Team.
 
 **19.** ¿Qué longitud efectiva tiene la clave del algoritmo DES original, sin contar bits de paridad?
@@ -147,8 +147,8 @@
 **21.** ¿Qué tipo de código malicioso se propaga autónomamente entre sistemas sin necesitar infectar un programa anfitrión?
 
 - a) Virus de archivo.
-- b) Troyano exclusivamente.
-- c) Rootkit exclusivamente.
+- b) Troyano.
+- c) Rootkit.
 - d) Gusano.
 
 **22.** ¿Qué tecnología se dedica a la administración de accesos privilegiados y sus credenciales?
@@ -160,14 +160,14 @@
 
 **23.** ¿Qué metodología española se orienta al análisis y gestión de riesgos de sistemas de información?
 
-- a) COBIT exclusivamente.
+- a) COBIT.
 - b) MÉTRICA v3.
 - c) MAGERIT.
 - d) ITIL.
 
 **24.** Antes de almacenar el verificador de cada contraseña, se incorpora una sal individual a la función de derivación. ¿Qué efecto se busca?
 
-- a) Garantizar que una contraseña débil nunca sea adivinada.
+- a) Elevar por sí sola el coste de adivinar una contraseña débil para que sea comparable al de una contraseña larga y aleatoria.
 - b) Sustituir la función de derivación por cifrado reversible.
 - c) Evitar que contraseñas iguales permitan reutilizar directamente los mismos cálculos de ataque.
 - d) Mantener secreta la clave pública.
@@ -182,7 +182,7 @@
 **26.** ¿Qué protocolo de administración Windows utiliza habitualmente WinRM?
 
 - a) WS-Management.
-- b) SNMP exclusivamente.
+- b) SNMP.
 - c) RFB.
 - d) SIP.
 
@@ -217,8 +217,8 @@
 **31.** El equipo de redes y el de servidores quieren fijar compromisos internos que faciliten la prestación de un servicio común. ¿Qué clase de acuerdo deben establecer?
 
 - a) RPO.
-- b) SLO exclusivamente.
-- c) SLA externo exclusivamente.
+- b) SLO.
+- c) SLA externo.
 - d) OLA.
 
 **32.** ¿Qué siglas identifican el equipo especializado en coordinación y respuesta a incidentes de seguridad informática?
@@ -293,16 +293,16 @@
 
 **42.** Para consultar orientación sobre controles de seguridad de la información, en lugar de requisitos de certificación del SGSI, la referencia apropiada es:
 
-- a) ISO/IEC 27001 exclusivamente.
+- a) ISO/IEC 27001.
 - b) ISO 22301.
 - c) ISO/IEC 27002.
 - d) ISO/IEC 15408.
 
 **43.** Un centro de operaciones necesita reunir eventos de seguridad de equipos distintos y correlacionarlos. Seleccione la tecnología orientada a esa función:
 
-- a) PAM exclusivamente.
+- a) PAM.
 - b) SIEM.
-- c) SOAR exclusivamente.
+- c) SOAR.
 - d) HSM.
 
 **44.** ¿Qué esquema se utiliza para cifrado RSA con relleno probabilístico adecuado?
@@ -336,9 +336,9 @@
 **48.** Un sistema de federación debe intercambiar aserciones de identidad en formato XML. Indique el estándar apropiado:
 
 - a) SAML 2.0.
-- b) JWT exclusivamente.
+- b) JWT.
 - c) TOTP.
-- d) OAuth 2.0 exclusivamente.
+- d) OAuth 2.0.
 
 **49.** ¿Qué algoritmo de firma sin estado basado en funciones hash normaliza FIPS 205?
 
@@ -357,9 +357,9 @@
 **51.** ¿Qué grupos de métricas define CVSS 4.0?
 
 - a) Base, confidencialidad, integridad y disponibilidad.
-- b) Impacto, probabilidad y exposición exclusivamente.
+- b) Impacto, probabilidad y exposición.
 - c) Base, amenaza, ambientales y suplementarias.
-- d) Base, temporales y ambientales exclusivamente.
+- d) Base, temporales y ambientales.
 
 **52.** ¿Qué norma se asocia a Common Criteria para la evaluación de seguridad de productos TI?
 
@@ -386,12 +386,12 @@
 
 - a) VeraCrypt.
 - b) Nessus.
-- c) Wireshark exclusivamente.
+- c) Wireshark.
 - d) GnuPG.
 
 **56.** El requisito es cifrar archivos concretos de un volumen NTFS, no cifrar todo el volumen. ¿Cuál de las siguientes tecnologías cumple ese requisito?
 
-- a) BitLocker To Go exclusivamente.
+- a) BitLocker To Go.
 - b) FileVault.
 - c) EFS.
 - d) LUKS.
@@ -412,7 +412,7 @@
 
 **59.** Antes de que se emita un certificado, la política de la PKI exige comprobar la identidad del solicitante. Indique la entidad a la que corresponde esa verificación:
 
-- a) OCSP responder exclusivamente.
+- a) OCSP responder.
 - b) RA.
 - c) TSA.
 - d) CRL.
@@ -462,7 +462,7 @@
 **66.** ¿Qué formato representa estructuras ASN.1 en una codificación binaria canónica?
 
 - a) LDIF.
-- b) Base64 exclusivamente.
+- b) Base64.
 - c) DER.
 - d) PEM.
 
@@ -539,7 +539,7 @@
 **77.** ¿Qué algoritmo es un cifrador simétrico de flujo utilizado habitualmente junto con Poly1305?
 
 - a) ChaCha20.
-- b) AES exclusivamente como cifrador de flujo nativo.
+- b) AES.
 - c) RSA.
 - d) ECDSA.
 
@@ -547,7 +547,7 @@
 
 - a) PKCS#12.
 - b) PKCS#10.
-- c) PKCS#7 exclusivamente.
+- c) PKCS#7.
 - d) PKCS#11.
 
 **79.** ¿Cuál es el nivel máximo de los paquetes de garantía de evaluación EAL de Common Criteria?
@@ -566,10 +566,10 @@
 
 **81.** ¿Qué tecnología se orienta a orquestar y automatizar flujos de respuesta a incidentes de seguridad?
 
-- a) SIEM exclusivamente.
+- a) SIEM.
 - b) SAST.
 - c) SOAR.
-- d) DLP exclusivamente.
+- d) DLP.
 
 **82.** A diferencia de los formatos de firma orientados a PDF o basados en CMS, el formato de firma avanzada basado en XML es:
 
@@ -588,7 +588,7 @@
 **84.** ¿Qué término identifica una campaña dirigida y sostenida asociada a un adversario con objetivos y recursos específicos?
 
 - a) APT.
-- b) DDoS exclusivamente.
+- b) DDoS.
 - c) Spam.
 - d) Vishing.
 
@@ -624,8 +624,8 @@
 
 - a) MAC.
 - b) DAC.
-- c) ABAC exclusivamente.
-- d) RBAC exclusivamente.
+- c) ABAC.
+- d) RBAC.
 
 **90.** Para valorar la eficiencia de un CPD, se divide la energía total consumida por la que utilizan los equipos TI. El indicador calculado es:
 
@@ -659,14 +659,14 @@
 
 - a) Funcional.
 - b) Comercial.
-- c) Jerárquico exclusivamente.
-- d) Contractual exclusivamente.
+- c) Jerárquico.
+- d) Contractual.
 
 **95.** ¿Qué estándar permite empaquetar certificados y claves privadas en un contenedor habitualmente protegido por contraseña?
 
 - a) PKCS#10.
 - b) PKCS#11.
-- c) PKCS#1 exclusivamente.
+- c) PKCS#1.
 - d) PKCS#12.
 
 **96.** ¿Qué función de derivación para almacenamiento de contraseñas combina características de Argon2i y Argon2d?
@@ -699,7 +699,7 @@
 
 **100.** ¿Qué término identifica herramientas destinadas a ocultar presencia o actividad maliciosa en un sistema?
 
-- a) Keylogger exclusivamente.
+- a) Keylogger.
 - b) Rootkit.
 - c) Hoax.
 - d) Adware.

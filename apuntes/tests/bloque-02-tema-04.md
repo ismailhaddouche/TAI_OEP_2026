@@ -9,7 +9,7 @@
 - a) Windows NT y NTFS.
 - b) XNU y APFS.
 - c) Linux y ext4.
-- d) Darwin y FAT32 exclusivamente.
+- d) Darwin y FAT32.
 
 **2.** Con páginas de 4 KiB y direcciones virtuales de 32 bits, ¿cuántos bits identifican el desplazamiento?
 
@@ -22,8 +22,8 @@
 
 - a) El resultado depende del orden temporal de accesos concurrentes no coordinados.
 - b) El sistema sustituye una página de memoria por otra.
-- c) Todos los hilos quedan bloqueados necesariamente para siempre.
-- d) Se ejecuta exclusivamente un proceso sin recursos compartidos.
+- c) Dos hilos mantienen recursos y esperan circularmente los que retiene el otro.
+- d) Cada proceso trabaja con una copia privada y el resultado es independiente del orden.
 
 **4.** Para diagnosticar la conectividad de un equipo Windows, se necesita ver la configuración IP detallada de sus adaptadores. Indique el comando adecuado.
 
@@ -50,7 +50,7 @@
 
 - a) `Format-Table`.
 - b) `Where-Object`.
-- c) Select-Object exclusivamente como selección de propiedades.
+- c) `Select-Object`.
 - d) `Out-File`.
 
 **8.** Un disco externo se utilizará para intercambiar archivos de más de 4 GiB entre Windows y macOS. Seleccione el formato con soporte nativo habitual de lectura y escritura en ambos sistemas.
@@ -72,7 +72,7 @@
 - a) Ejecutándose ya en un procesador.
 - b) Finalizado y pendiente de recogida por el padre.
 - c) Seleccionado como próximo hilo para un procesador.
-- d) En espera de una operación de E/S necesariamente.
+- d) En espera de una operación de E/S.
 
 **11.** ¿Qué cmdlet se prefiere para consultar instancias CIM en sustitución del uso histórico de WMIC?
 
@@ -84,7 +84,7 @@
 **12.** En un planificador por prioridades, algunas tareas de baja prioridad esperan indefinidamente. Identifique la técnica con la que se puede mitigar ese problema.
 
 - a) Envejecimiento (aging).
-- b) Paginación por demanda exclusivamente.
+- b) Paginación por demanda.
 - c) Fragmentación interna.
 - d) Exclusión mutua.
 
@@ -97,7 +97,7 @@
 
 **14.** En comparación con un núcleo monolítico clásico, señale la afirmación que describe un micronúcleo.
 
-- a) Ejecuta necesariamente todos los controladores en modo privilegiado.
+- a) Ejecuta los controladores y los servicios principales dentro del núcleo en modo privilegiado.
 - b) Desplaza diversos servicios a procesos separados del núcleo.
 - c) No admite comunicación entre procesos.
 - d) Carece de mecanismos de planificación.
@@ -105,14 +105,14 @@
 **15.** Al comparar el modo de ejecución de Linux en WSL 1 y WSL 2, señale la afirmación correcta.
 
 - a) WSL 2 ejecuta un núcleo Linux en una máquina virtual ligera.
-- b) WSL 2 traduce únicamente llamadas al sistema sin núcleo Linux.
+- b) WSL 2 traduce llamadas al sistema en Windows en lugar de arrancar un núcleo Linux.
 - c) WSL 1 ejecuta un núcleo Linux en una máquina virtual ligera.
-- d) Ambos requieren siempre arranque dual.
+- d) Ambos arrancan Linux en una partición separada mediante arranque dual.
 
 **16.** ¿Qué proceso está asociado a los servicios de seguridad local y autenticación de Windows?
 
 - a) `smss.exe`.
-- b) `csrss.exe exclusivamente`.
+- b) `csrss.exe`.
 - c) `lsass.exe`.
 - d) `explorer.exe`.
 
@@ -147,7 +147,7 @@
 **21.** En un directorio escribible por varios usuarios se quiere restringir quién puede borrar o renombrar las entradas. Indique el bit especial adecuado.
 
 - a) Bit de lectura del propietario.
-- b) SGID exclusivamente.
+- b) SGID.
 - c) SUID.
 - d) Sticky bit.
 
@@ -167,7 +167,7 @@
 
 **24.** Señale la situación que corresponde a la inanición de una tarea en un sistema multitarea.
 
-- a) Todas las tareas deben estar necesariamente bloqueadas.
+- a) Las tareas relevantes forman un ciclo de espera y dejan de avanzar.
 - b) La tarea se ejecuta sin interrupciones hasta terminar.
 - c) Puede esperar indefinidamente aunque otras tareas continúen progresando.
 - d) El proceso ya ha terminado y su padre no lo ha recogido.
@@ -182,16 +182,16 @@
 **26.** ¿Qué cmdlet consulta los servicios de Windows?
 
 - a) `Get-Item`.
-- b) `Get-EventLog exclusivamente`.
+- b) `Get-EventLog`.
 - c) `Get-Process`.
 - d) `Get-Service`.
 
 **27.** ¿Qué arquitectura de núcleo utiliza Linux?
 
-- a) Micronúcleo puro.
-- b) Arquitectura DOS de 16 bits.
+- a) Micronúcleo.
+- b) Monolítica sin soporte de módulos.
 - c) Monolítica modular.
-- d) Núcleo exclusivamente de espacio de usuario.
+- d) Núcleo híbrido.
 
 **28.** En Linux, se crea un directorio solicitando `0777` con `umask 0022`. Su directorio padre no tiene bit setgid ni ACL predeterminadas. ¿Qué modo resulta?
 
@@ -230,7 +230,7 @@
 
 **33.** Señale la diferencia habitual entre la tubería de PowerShell y la de CMD.
 
-- a) Transporta exclusivamente bytes de archivos binarios.
+- a) Intercambia bloques de bytes mediante archivos binarios intermedios.
 - b) Solo admite salida de error.
 - c) Puede transportar objetos con propiedades y métodos entre cmdlets.
 - d) No permite encadenar comandos.
@@ -261,7 +261,7 @@
 - a) `ProgramData`.
 - b) `SysWOW64`.
 - c) `System32`.
-- d) `WinSxS exclusivamente`.
+- d) `WinSxS`.
 
 **38.** Un planificador Round Robin reduce en exceso el quantum. Indique el efecto habitual de ese cambio.
 
@@ -287,7 +287,7 @@
 **41.** En el modelo clásico, un proceso preparado se encuentra:
 
 - a) Finalizado y pendiente de recogida.
-- b) A la espera de que termine una operación de E/S necesariamente.
+- b) A la espera de que termine una operación de E/S.
 - c) A la espera de que se le asigne CPU.
 - d) Ejecutándose obligatoriamente.
 
@@ -386,8 +386,8 @@
 
 - a) Solo el contenido de su memoria caché.
 - b) Estado, identificador y contexto de ejecución, entre otros datos.
-- c) Únicamente su código fuente.
-- d) Exclusivamente los permisos de sus archivos.
+- c) El código fuente del ejecutable.
+- d) La lista de permisos de acceso de los archivos del directorio de trabajo.
 
 **56.** ¿Qué mecanismo materializa la decisión del planificador mediante el cambio de contexto y la transferencia del control?
 
@@ -398,7 +398,7 @@
 
 **57.** Se requiere cifrar un volumen completo en un equipo Windows con una configuración compatible. Identifique el mecanismo adecuado.
 
-- a) EFS exclusivamente.
+- a) EFS.
 - b) AppLocker.
 - c) BitLocker.
 - d) UAC.
@@ -406,7 +406,7 @@
 **58.** Dos enlaces duros apuntan al mismo archivo. Se elimina uno mediante unlink y no existen otras operaciones. ¿Qué sucede?
 
 - a) El otro nombre continúa permitiendo acceder al archivo.
-- b) Se elimina necesariamente el contenido y ambos nombres.
+- b) La llamada elimina el contenido y ambos nombres.
 - c) El otro enlace pasa a ser simbólico.
 - d) El sistema crea obligatoriamente una copia del archivo.
 
@@ -420,7 +420,7 @@
 **60.** En la organización de un sistema de archivos, un extent se describe como:
 
 - a) Una cadena de nombres de usuario.
-- b) Una copia del directorio raíz exclusivamente.
+- b) Una copia del directorio raíz.
 - c) Una tabla de procesos bloqueados.
 - d) Un rango de bloques consecutivos identificado mediante inicio y longitud.
 
@@ -448,7 +448,7 @@
 **64.** Un programa que se ejecuta en modo usuario necesita solicitar un servicio privilegiado al núcleo. Indique el mecanismo que permite hacerlo.
 
 - a) Acceso directo a cualquier registro privilegiado.
-- b) Montaje de un sistema de archivos exclusivamente.
+- b) Montaje de un sistema de archivos.
 - c) Llamada al sistema.
 - d) Cambio de extensión del ejecutable.
 
@@ -490,9 +490,9 @@
 **70.** Varios hilos pertenecen al mismo proceso. De los recursos siguientes, indique el que es propio de cada hilo en el modelo habitual.
 
 - a) El espacio completo de direcciones virtuales del proceso.
-- b) La tabla de archivos abiertos del proceso necesariamente independiente.
+- b) Su propia tabla de descriptores de archivos abiertos.
 - c) Su pila de ejecución.
-- d) El código ejecutable necesariamente duplicado.
+- d) Su propia copia del código ejecutable del proceso.
 
 **71.** ¿Qué algoritmo de reemplazo puede presentar la anomalía de Belady en su modelo clásico?
 
@@ -625,7 +625,7 @@
 - a) Xcode.
 - b) SwiftUI.
 - c) Android NDK.
-- d) ADB exclusivamente.
+- d) ADB.
 
 **90.** ¿Qué directorio Linux contiene habitualmente la configuración específica del equipo?
 

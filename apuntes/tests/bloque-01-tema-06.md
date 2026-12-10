@@ -7,14 +7,14 @@
 **1.** La lista de confianza (TSL) prevista por eIDAS sirve para:
 
 - a) Identificar los prestadores y servicios de confianza cualificados.
-- b) Enumerar únicamente certificados revocados de usuarios finales.
+- b) Publicar el estado de revocación de los certificados de usuarios finales.
 - c) Almacenar las claves privadas de los firmantes.
 - d) Clasificar las contraseñas por nivel de complejidad.
 
 **2.** De acuerdo con el artículo 25.1 eIDAS, una firma electrónica no cualificada:
 
-- a) Carece necesariamente de eficacia probatoria.
-- b) Equivale siempre a una firma manuscrita.
+- a) Carece de eficacia probatoria por no estar respaldada por un certificado cualificado.
+- b) Tiene por ley el mismo efecto jurídico que una firma manuscrita.
 - c) No puede ser privada de efectos jurídicos por el solo hecho de no ser cualificada.
 - d) Solo es admisible entre administraciones públicas.
 
@@ -23,7 +23,7 @@
 - a) Permanente, fácil, directo y gratuito.
 - b) Temporal, directo y sujeto a registro previo.
 - c) Permanente y sujeto al pago de una tarifa.
-- d) Exclusivamente a petición escrita del destinatario.
+- d) Condicionado a la presentación de una solicitud escrita por el destinatario.
 
 **4.** Respecto de la duración del DNI en su versión digital, el artículo 13 del RD 255/2025 establece:
 
@@ -41,9 +41,9 @@
 
 **6.** Conforme a eIDAS, el creador de un sello electrónico es:
 
-- a) Exclusivamente una persona física.
-- b) Únicamente un empleado público habilitado.
-- c) Exclusivamente una autoridad judicial.
+- a) Una persona física que actúa en nombre propio.
+- b) Un empleado público como persona física habilitada.
+- c) Un juez identificado por su firma personal.
 - d) Una persona jurídica.
 
 **7.** Una persona quiere acreditar electrónicamente su identidad con el DNIe sin utilizar el certificado de firma. Indique el certificado que debe emplear.
@@ -56,7 +56,7 @@
 **8.** Según la arquitectura del DNIe 3.0 descrita por la Policía Nacional, ¿en qué zona se encuentran los certificados de firma y autenticación del titular?
 
 - a) Zona pública.
-- b) Zona de seguridad exclusivamente.
+- b) Zona de seguridad.
 - c) Zona de almacenamiento externo.
 - d) Zona privada.
 
@@ -97,8 +97,8 @@
 
 **14.** Una firma avanzada se genera mediante un dispositivo no cualificado utilizando un certificado cualificado. ¿Qué conclusión es correcta?
 
-- a) Es necesariamente firma cualificada por el certificado utilizado.
-- b) Es necesariamente un sello cualificado.
+- a) Es firma cualificada porque el certificado determina por sí mismo la categoría de firma.
+- b) Es un sello cualificado porque se ha utilizado un certificado cualificado.
 - c) No puede tener eficacia jurídica alguna.
 - d) El certificado cualificado por sí solo no permite clasificarla como firma cualificada.
 
@@ -106,8 +106,8 @@
 
 - a) Autenticación de sitio web cualificada.
 - b) Entrega electrónica certificada cualificada.
-- c) Sello de tiempo cualificado exclusivamente.
-- d) Declaración electrónica cualificada de atributos exclusivamente.
+- c) Sello de tiempo cualificado.
+- d) Declaración electrónica cualificada de atributos.
 
 **16.** La regulación del Documento Nacional de Identidad que derogó el Real Decreto 1553/2005 se aprobó mediante:
 
@@ -128,7 +128,7 @@
 - a) Estar vinculada al firmante de manera única.
 - b) Permitir la identificación del firmante.
 - c) Permitir detectar modificaciones posteriores de los datos firmados.
-- d) Estar basada necesariamente en un certificado cualificado.
+- d) Estar basada en un certificado cualificado.
 
 **19.** Para determinar las obligaciones europeas de los guardianes de acceso a los mercados digitales, señale la norma aplicable.
 
@@ -149,13 +149,13 @@
 - a) Para cualquier sistema privado sin necesidad de cumplir condiciones.
 - b) Solo respecto de sistemas de nivel bajo.
 - c) En las condiciones de su artículo 6, teniendo en cuenta el nivel de seguridad exigido.
-- d) Exclusivamente para transacciones entre empresas.
+- d) Para las transacciones entre empresas, con exclusión de los servicios públicos electrónicos.
 
 **22.** Según el artículo 41 de la Ley 40/2015, la actuación administrativa automatizada se caracteriza por:
 
 - a) Realizarse íntegramente por medios electrónicos sin intervención directa de un empleado público.
 - b) Requerir intervención directa de un empleado en cada operación.
-- c) Ser necesariamente una resolución emitida por un sistema de inteligencia artificial.
+- c) Consistir en una resolución emitida por un sistema de inteligencia artificial.
 - d) No requerir determinación previa de los órganos responsables.
 
 **23.** De las siguientes presunciones, seleccione la que el artículo 35 eIDAS atribuye al sello electrónico cualificado.
@@ -205,7 +205,7 @@
 - a) Firma simple, certificado cualificado y cualquier dispositivo.
 - b) Firma avanzada, certificado cualificado y dispositivo cualificado de creación de firma.
 - c) Firma avanzada y certificado ordinario, sin requisitos del dispositivo.
-- d) Firma avanzada y un sello de tiempo cualificado exclusivamente.
+- d) Firma avanzada y un sello de tiempo cualificado.
 
 **30.** La Década Digital 2030 fija una meta mínima de competencias digitales básicas para la población de 16 a 74 años. ¿Qué porcentaje establece?
 
@@ -223,7 +223,7 @@
 
 **32.** Al verificar una firma digital, se obtiene un resumen criptográfico del documento presentado. Señale para qué se utiliza ese resumen en el sistema de firma.
 
-- a) Cifrar necesariamente todo el documento.
+- a) Cifrar el documento completo para que no se pueda leer sin la clave adecuada.
 - b) Recuperar el documento original desde su resumen.
 - c) Permitir detectar modificaciones del contenido firmado.
 - d) Expedir un certificado de identidad.
@@ -253,7 +253,7 @@
 
 - a) No se requiere un acuerdo previo sobre la utilización de medios electrónicos.
 - b) Es imprescindible un acuerdo previo específico sobre el medio electrónico.
-- c) Se exige siempre firma electrónica cualificada de ambas partes.
+- c) Las dos partes deben utilizar una firma electrónica cualificada.
 - d) Debe ratificarse mediante comparecencia física.
 
 **37.** Un sello de tiempo electrónico cualificado se beneficia, según eIDAS, de una presunción relativa a:
@@ -288,7 +288,7 @@
 
 - a) En todo inicio de sesión, independientemente de la voluntad del interesado.
 - b) Solo cuando se trate de una contraseña sin registro previo.
-- c) Nunca, incluso si la normativa lo permite.
+- c) Cuando el sistema verifique la identidad del órgano que tramita, aunque no acredite la voluntad del interesado.
 - d) Cuando la normativa aplicable lo permita y acredite la autenticidad de la voluntad y consentimiento.
 
 **42.** ¿Qué porcentaje mínimo de empresas de la Unión Europea debe adoptar una o más tecnologías de nube, macrodatos o IA según los objetivos de la Década Digital para 2030?
@@ -309,7 +309,7 @@
 
 - a) SMTP.
 - b) NFC.
-- c) RS-232 exclusivamente.
+- c) RS-232.
 - d) OCSP.
 
 **45.** ¿Cuáles son los niveles de seguridad de identificación electrónica previstos en el artículo 8 de eIDAS?
@@ -349,7 +349,7 @@
 
 **50.** Antes de la expedición de un certificado, la autoridad de registro (RA) se ocupa principalmente de:
 
-- a) Firmar necesariamente todos los certificados de la infraestructura.
+- a) Firmar los certificados con la clave de la autoridad de certificación.
 - b) Comprobar la identidad y los requisitos de expedición.
 - c) Cifrar el contenido de los documentos firmados.
 - d) Resolver recursos administrativos sobre su contenido.
@@ -371,9 +371,9 @@
 **53.** Conforme al artículo 20 de la LSSI-CE, las comunicaciones comerciales electrónicas deben permitir identificar:
 
 - a) Su carácter comercial y la persona en cuyo nombre se realizan.
-- b) Únicamente el dominio del servidor emisor.
+- b) El dominio del servidor que transmite la comunicación.
 - c) Solo el precio de los productos anunciados.
-- d) Exclusivamente la plataforma que transmite el mensaje.
+- d) La plataforma técnica que entrega el mensaje.
 
 **54.** Según el artículo 11 de la Ley 39/2015, señale la actuación para la que, con carácter general, basta la identificación del interesado:
 
@@ -475,7 +475,7 @@
 
 **68.** Señale la afirmación correcta sobre la presentación del DNI digital mediante MiDNI:
 
-- a) Mostrar el código QR equivale siempre a firmar electrónicamente cualquier documento.
+- a) El código QR permite formalizar la firma cualificada del documento que se muestra en el acto.
 - b) La versión digital carece de eficacia jurídica a efectos de identificación.
 - c) Acreditar la identidad mediante su código QR no constituye por sí solo una firma electrónica cualificada.
 - d) El código QR permite exportar la clave privada de firma del titular.
@@ -609,8 +609,8 @@
 **87.** Una persona solicita generar la versión digital de su DNI. Indique el requisito previsto al respecto en el artículo 13 del RD 255/2025.
 
 - a) Disponer del documento físico vigente.
-- b) Disponer únicamente de un DNI físico caducado.
-- c) No haber tenido nunca DNI físico.
+- b) Conservar un DNI físico caducado y solicitar el alta durante el periodo de gracia.
+- c) Acreditar la primera inscripción en el Registro Civil en lugar de aportar un DNI físico.
 - d) Poseer un certificado de sello de persona jurídica.
 
 **88.** Señale la afirmación INCORRECTA respecto de la firma digital:
@@ -624,14 +624,14 @@
 
 - a) La que corresponda a una renovación.
 - b) Exactamente los 80 días restantes.
-- c) Siempre dos años.
-- d) Siempre un año.
+- c) Dos años a partir de la fecha de expedición del duplicado.
+- d) Un año a partir de la fecha de expedición del duplicado.
 
 **90.** El procedimiento de oposición al tratamiento con fines promocionales previsto en el artículo 21 LSSI-CE debe ser:
 
 - a) Escrito y sujeto a una tasa.
 - b) Presencial en todo caso.
-- c) Exclusivamente mediante firma cualificada.
+- c) Condicionado a la presentación de una firma cualificada.
 - d) Sencillo y gratuito.
 
 **91.** ¿Cuál de estas circunstancias justifica la revocación de un certificado conforme a la Ley 6/2020?
@@ -657,10 +657,10 @@
 
 **94.** El artículo 9 de la Ley 39/2015 contempla como sistema de identificación electrónica:
 
-- a) Únicamente firmas manuscritas digitalizadas.
+- a) Firmas manuscritas digitalizadas como medio de acreditación de la identidad.
 - b) Sistemas basados en certificados cualificados de firma electrónica.
-- c) Exclusivamente certificados de autenticación de sitios web.
-- d) Únicamente certificados emitidos por autoridades extranjeras no reconocidas.
+- c) Certificados de autenticación de sitios web.
+- d) Certificados emitidos por autoridades extranjeras no reconocidas.
 
 **95.** Según el artículo 29 LSSI-CE, ¿dónde se presume celebrado un contrato electrónico en el que interviene como parte un consumidor?
 
@@ -679,14 +679,14 @@
 **97.** ¿Qué función cumple una autoridad de certificación (CA)?
 
 - a) Autorizar todos los accesos del titular a una aplicación.
-- b) Emitir necesariamente el DNI físico.
+- b) Expedir el DNI físico al titular de un certificado.
 - c) Conservar todas las contraseñas de los usuarios.
 - d) Expedir y firmar certificados electrónicos.
 
 **98.** El certificado de firma caduca después de firmarse un documento. ¿Qué debe comprobarse para valorar la firma?
 
 - a) El estado del certificado al firmar, con las evidencias disponibles.
-- b) Únicamente la vigencia del certificado el día de la comprobación.
+- b) La vigencia actual del certificado, con independencia de cuándo se firmó el documento.
 - c) Que el titular haya renovado el certificado antes de la comprobación.
 - d) Que la caducidad posterior haya quedado anotada como revocación.
 

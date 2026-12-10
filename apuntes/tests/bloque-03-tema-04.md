@@ -21,7 +21,7 @@
 **3.** Se quiere adaptar UML al modelado de un dominio sin sustituir el lenguaje base, añadiendo estereotipos, propiedades y restricciones. Identifique el mecanismo previsto.
 
 - a) Caso de uso.
-- b) Paquete Java exclusivamente.
+- b) Paquete Java.
 - c) Diagrama de despliegue.
 - d) Perfil UML.
 
@@ -29,7 +29,7 @@
 
 - a) Impide modificar el original mediante cualquier referencia.
 - b) Puede compartir objetos internos referenciados con el original.
-- c) Siempre duplica todos los objetos alcanzables.
+- c) Duplica la estructura externa y los objetos internos alcanzables.
 - d) No crea ninguna estructura nueva.
 
 **5.** ¿Qué principio SOLID establece que las entidades software estén abiertas a extensión y cerradas a modificación?
@@ -43,7 +43,7 @@
 
 - a) Componentes.
 - b) Casos de uso.
-- c) Clases exclusivamente.
+- c) Clases.
 - d) Objetos.
 
 **7.** ¿Qué diagrama de interacción representa cambios de estado o valor a lo largo del tiempo y restricciones temporales?
@@ -58,7 +58,7 @@
 - a) MOF.
 - b) OCL.
 - c) XMI.
-- d) MDA exclusivamente.
+- d) MDA.
 
 **9.** ¿Qué autores se conocen como los tres amigos de UML?
 
@@ -118,7 +118,7 @@
 
 **17.** ¿Qué formato permite intercambiar modelos y metamodelos basados en MOF?
 
-- a) XSD exclusivamente.
+- a) XSD.
 - b) WSDL.
 - c) SVG como formato de modelos.
 - d) XMI.
@@ -148,8 +148,8 @@
 
 - a) Ocultación.
 - b) Polimorfismo por subtipos.
-- c) Sobrecarga exclusivamente.
-- d) Polimorfismo paramétrico exclusivamente.
+- c) Sobrecarga.
+- d) Polimorfismo paramétrico.
 
 **22.** Un expediente pasa por estados como borrador, registrado y resuelto. Las transiciones dependen de eventos y guardas. Para documentar su ciclo de vida se usa el diagrama UML de:
 
@@ -216,10 +216,10 @@
 
 **31.** ¿Qué tipo de polimorfismo se asocia a los genéricos de Java y las plantillas de C++?
 
-- a) Por sobrecarga exclusivamente.
+- a) Por sobrecarga.
 - b) Paramétrico.
-- c) Por coerción exclusivamente.
-- d) Por subtipos exclusivamente.
+- c) Por coerción.
+- d) Por subtipos.
 
 **32.** ¿Qué propiedad mide el grado de dependencia entre módulos o componentes?
 
@@ -238,7 +238,7 @@
 **34.** En vez de crear el repositorio dentro de un servicio, se lo proporciona desde fuera mediante el constructor. Indique la técnica aplicada.
 
 - a) Inyección de dependencias.
-- b) Reflexión necesariamente.
+- b) Reflexión.
 - c) Sobrecarga estática.
 - d) Herencia múltiple.
 
@@ -251,24 +251,24 @@
 
 **36.** El flujo de un trámite divide la ejecución en dos ramas que avanzan en paralelo y vuelven a unirse. Para representarlo en UML mediante `fork` y `join` se usa el diagrama de:
 
-- a) Secuencia exclusivamente.
+- a) Secuencia.
 - b) Objetos.
 - c) Actividades.
-- d) Máquina de estados exclusivamente.
+- d) Máquina de estados.
 
 **37.** El diseño de un clasificador requiere mostrar sus partes internas, sus puertos y las conexiones que permiten colaborar a las partes. Seleccione la vista UML apropiada.
 
 - a) Estructura compuesta.
 - b) Casos de uso.
 - c) Temporización.
-- d) Objetos exclusivamente.
+- d) Objetos.
 
 **38.** ¿Qué principio selecciona las características relevantes de un elemento y omite sus detalles innecesarios?
 
 - a) Herencia.
 - b) Abstracción.
 - c) Acoplamiento.
-- d) Encapsulación exclusivamente.
+- d) Encapsulación.
 
 **39.** Para organizar el modelo se necesita agrupar elementos en espacios de nombres y mostrar dependencias entre los grupos. Indique el tipo de diagrama.
 
@@ -302,7 +302,7 @@
 
 - a) La sobrescritura solo se aplica a constructores.
 - b) La sobrecarga exige herencia y la sobrescritura no.
-- c) Ambas exigen cambiar únicamente el tipo de retorno.
+- c) Cambiar el tipo de retorno permite distinguir ambos casos sin atender a los parámetros.
 - d) La sobrecarga utiliza firmas distintas; la sobrescritura redefine un método de instancia heredado compatible.
 
 **44.** En un diagrama de secuencia UML, un mensaje conduce a dos ramas mutuamente alternativas, cada una con una condición. Indique el operador del fragmento combinado.
@@ -324,11 +324,11 @@
 - a) `getClass`.
 - b) `hashCode`.
 - c) `toString`.
-- d) compareTo necesariamente.
+- d) `compareTo`.
 
 **47.** ¿Qué diagrama UML combina nodos de control de actividad con referencias a interacciones completas?
 
-- a) Máquina de estados exclusivamente.
+- a) Máquina de estados.
 - b) Estructura compuesta.
 - c) Perfiles.
 - d) Visión general de interacción.
@@ -398,7 +398,7 @@
 
 **57.** ¿Qué característica tienen los constructores de Java SE 17?
 
-- a) Deben ser siempre públicos.
+- a) Son de acceso público por el mero hecho de ser constructores.
 - b) Devuelven obligatoriamente void en su declaración.
 - c) Tienen el nombre de la clase y carecen de tipo de retorno declarado.
 - d) Se heredan como los métodos de instancia.
@@ -442,7 +442,7 @@
 
 - a) Generalización.
 - b) Sobrecarga.
-- c) Polimorfismo exclusivamente.
+- c) Polimorfismo.
 - d) Encapsulación.
 
 **64.** Una clase calcula importes de facturación y decide cómo se presentan los informes. Se separan la facturación y la presentación para que cada clase tenga una sola razón de cambio. Identifique el principio SOLID aplicado.
@@ -489,9 +489,9 @@
 
 **70.** ¿Qué característica presenta el enlace dinámico en Java para métodos de instancia sobrescribibles?
 
-- a) Se aplica exclusivamente a métodos estáticos.
-- b) Se selecciona siempre según el tipo declarado de la referencia.
-- c) Se realiza únicamente durante la compilación.
+- a) Se aplica a la invocación de métodos estáticos.
+- b) La implementación se selecciona según el tipo declarado de la referencia.
+- c) El compilador fija la implementación a partir del tipo de la referencia.
 - d) La implementación se selecciona según el tipo real del receptor.
 
 **71.** ¿Qué patrón GRASP orienta la asignación de la creación de objetos a quienes los contienen, utilizan estrechamente o poseen sus datos de inicialización?
@@ -673,7 +673,7 @@
 
 - a) Object Management Group (OMG).
 - b) W3C.
-- c) IEEE exclusivamente.
+- c) IEEE.
 - d) IETF.
 
 **97.** En el siguiente diagrama de clases, ¿qué permite la asociación entre `Cliente` y `Pedido`?
@@ -691,7 +691,7 @@ Cliente  1 ───────────────── 0..*  Pedido
 
 - a) Actividades.
 - b) Despliegue.
-- c) Clases exclusivamente.
+- c) Clases.
 - d) Perfiles.
 
 **99.** ¿Qué patrón GRASP introduce un elemento intermediario para evitar una dependencia directa?

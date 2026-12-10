@@ -71,9 +71,9 @@
 **10.** ¿Qué objeto PL/SQL define la implementación de los subprogramas declarados en la especificación de un paquete?
 
 - a) `SYNONYM`.
-- b) TYPE BODY exclusivamente.
+- b) `TYPE BODY`.
 - c) `PACKAGE BODY`.
-- d) PACKAGE exclusivamente.
+- d) `PACKAGE`.
 
 **11.** ¿Qué instrucción vacía una tabla conservando su definición y no admite una cláusula `WHERE` para seleccionar filas?
 
@@ -108,11 +108,11 @@
 - a) Preparación-confirmación.
 - b) Evento-condición-acción.
 - c) Extracción-transformación-carga.
-- d) Entrada-proceso-salida exclusivamente.
+- d) Entrada-proceso-salida.
 
 **16.** Una consulta SQL debe calcular una etiqueta distinta para varios casos definidos con `WHEN` y una alternativa `ELSE`. Indique la expresión estándar que permite hacerlo.
 
-- a) DECODE exclusivamente.
+- a) `DECODE`.
 - b) `SWITCH`.
 - c) IF como palabra reservada universal de expresión.
 - d) `CASE`.
@@ -135,7 +135,7 @@
 
 - a) `AFTER UPDATE`.
 - b) `FOR EACH ROW`.
-- c) ON SCHEDULE AT exclusivamente.
+- c) `ON SCHEDULE AT`.
 - d) `ON SCHEDULE EVERY`.
 
 **20.** ¿Qué función de MySQL 8.4 convierte una cadena con formato especificado a un valor temporal?
@@ -193,11 +193,11 @@
 - a) CREATE EVENT como planificador.
 - b) `CREATE EVENT TRIGGER`.
 - c) CREATE RULE obligatoriamente.
-- d) CREATE PROCEDURE exclusivamente.
+- d) `CREATE PROCEDURE`.
 
 **28.** ¿Qué instrucción ejecuta SQL dinámico nativo en PL/SQL?
 
-- a) EXEC SQL exclusivamente.
+- a) `EXEC SQL`.
 - b) `EXECUTE IMMEDIATE`.
 - c) CALL dinámico obligatorio.
 - d) `PREPARE TRANSACTION`.
@@ -332,7 +332,7 @@
 
 - a) PL/pgSQL.
 - b) Transact-SQL.
-- c) PL/SQL exclusivamente.
+- c) PL/SQL.
 - d) `OQL`.
 
 **48.** ¿Qué pseudocolumna indica la profundidad en una consulta jerárquica de Oracle?
@@ -395,8 +395,8 @@
 
 - a) `FULL OUTER JOIN`.
 - b) `INNER JOIN`.
-- c) RIGHT OUTER JOIN exclusivamente.
-- d) LEFT OUTER JOIN exclusivamente.
+- c) `RIGHT OUTER JOIN`.
+- d) `LEFT OUTER JOIN`.
 
 **57.** ¿Qué cláusula de Oracle identifica las raíces de una consulta jerárquica?
 
@@ -407,7 +407,7 @@
 
 **58.** Al preparar un informe se necesita el primer teléfono informado de una lista de alternativas. La función que devuelve el primer argumento no nulo es:
 
-- a) NVL2 exclusivamente.
+- a) `NVL2`.
 - b) `NULLIF`.
 - c) `IS NULL`.
 - d) `COALESCE`.
@@ -459,7 +459,7 @@
 - a) `TOO_MANY_ROWS`.
 - b) `INVALID_CURSOR`.
 - c) `NO_DATA_FOUND`.
-- d) VALUE_ERROR necesariamente.
+- d) `VALUE_ERROR`.
 
 **66.** ¿En qué año adoptó ANSI el primer estándar SQL?
 
@@ -533,10 +533,10 @@
 
 **76.** ¿Qué granularidad admite MySQL 8.4 para disparadores DML ordinarios?
 
-- a) Por transacción exclusivamente.
-- b) Únicamente por instrucción.
+- a) Por transacción.
+- b) Por instrucción.
 - c) Por fila.
-- d) Por base de datos exclusivamente.
+- d) Por base de datos.
 
 **77.** En Oracle se quiere consultar la pseudocolumna que indica la localización de una fila, no su posición ordinal en la salida de una consulta. Seleccione la opción correcta.
 
@@ -548,8 +548,8 @@
 **78.** ¿Qué almacena el tipo DATE de Oracle Database 19c?
 
 - a) Fecha y hora con nanosegundos y zona.
-- b) Exclusivamente hora.
-- c) Exclusivamente fecha sin hora.
+- b) Hora con zona horaria, sin componente de calendario.
+- c) Fecha de calendario sin componente horario.
 - d) Fecha y hora hasta segundos, sin zona horaria.
 
 **79.** ¿Qué procedimiento del agente de SQL Server permite crear un trabajo?
@@ -571,7 +571,7 @@
 - a) Parametrización de valores.
 - b) Creación de índices únicos.
 - c) Concatenación de cadenas sin validación.
-- d) Uso de vistas materializadas exclusivamente.
+- d) Uso de vistas materializadas.
 
 **82.** ¿Qué palabra inicia la sección declarativa opcional de un bloque anónimo PL/SQL?
 
@@ -618,14 +618,14 @@
 **88.** ¿Qué cláusula estándar limita el número de filas devueltas y está disponible en Oracle desde 12c?
 
 - a) `ROWID`.
-- b) TOP exclusivamente.
+- b) `TOP`.
 - c) `FETCH FIRST`.
-- d) LIMIT exclusivamente.
+- d) `LIMIT`.
 
 **89.** ¿Qué reunión establece automáticamente la igualdad de las columnas de igual nombre?
 
 - a) FULL JOIN sin condición.
-- b) SELF JOIN necesariamente.
+- b) `SELF JOIN`.
 - c) `NATURAL JOIN`.
 - d) `CROSS JOIN`.
 
@@ -639,7 +639,7 @@
 **91.** ¿Qué función de Oracle convierte texto en un valor DATE según un formato?
 
 - a) `TO_DATE`.
-- b) TO_TIMESTAMP exclusivamente.
+- b) `TO_TIMESTAMP`.
 - c) `TO_NUMBER`.
 - d) `TO_CHAR`.
 
@@ -661,8 +661,8 @@
 
 - a) Su ejecución posterior al cambio no implica que la transacción esté confirmada.
 - b) Solo puede activarse por un evento DDL.
-- c) Se ejecuta necesariamente después de COMMIT.
-- d) Se ejecuta siempre una única vez por transacción.
+- c) Se ejecuta una vez confirmada la transacción que lo activó.
+- d) Se ejecuta una vez por transacción, en lugar de vincularse a una sentencia o fila.
 
 **95.** ¿Qué paquete Oracle proporciona PUT_LINE para escribir mensajes en un búfer de salida?
 
@@ -687,7 +687,7 @@
 
 **98.** Una consulta SQL debe generar todas las parejas posibles entre dos tablas, sin exigir coincidencia de valores. Seleccione la reunión correspondiente.
 
-- a) NATURAL JOIN exclusivamente.
+- a) `NATURAL JOIN`.
 - b) `CROSS JOIN`.
 - c) INNER JOIN con condición de igualdad.
 - d) `LEFT JOIN`.

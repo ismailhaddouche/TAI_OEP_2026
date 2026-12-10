@@ -35,15 +35,15 @@
 **5.** En WebRTC, ¿qué mecanismo puede retransmitir el tráfico cuando no se logra una conexión directa entre participantes?
 
 - a) TURN.
-- b) STUN exclusivamente.
+- b) STUN.
 - c) H.264.
 - d) SDP.
 
 **6.** En una impresora de cuatricromía, el modelo de color habitual es:
 
 - a) RGB.
-- b) HSV exclusivamente.
-- c) YUV exclusivamente.
+- b) HSV.
+- c) YUV.
 - d) CMYK.
 
 **7.** Un documento de 8 × 10 pulgadas se escanea a 200 ppp en escala de grises de 8 bits. ¿Qué tamaño ideal ocupa sin compresión ni cabeceras?
@@ -78,8 +78,8 @@
 
 - a) UDF.
 - b) MBR.
-- c) ext4 necesariamente.
-- d) NTFS necesariamente.
+- c) ext4.
+- d) NTFS.
 
 **12.** ¿Qué límite de espacio direccionable presenta MBR con sectores lógicos de 512 bytes y direccionamiento de 32 bits?
 
@@ -146,7 +146,7 @@
 
 **21.** ¿Qué protocolo se diseñó para acceso eficiente a memoria no volátil mediante múltiples colas de órdenes?
 
-- a) AHCI exclusivamente.
+- a) AHCI.
 - b) SMB.
 - c) SATA como protocolo de archivos.
 - d) NVMe.
@@ -181,9 +181,9 @@
 
 **26.** Para imprimir un modelo 3D es necesario dividirlo en capas y generar instrucciones compatibles con la máquina. Identifique la herramienta que realiza ambas tareas.
 
-- a) Rasterizador PostScript necesariamente.
+- a) Rasterizador PostScript.
 - b) Controlador SMART.
-- c) Spooler de impresión 2D exclusivamente.
+- c) Spooler de impresión 2D.
 - d) Slicer.
 
 **27.** ¿Qué significa PTZ en una cámara de videoconferencia?
@@ -216,7 +216,7 @@
 
 **31.** ¿Qué puerto se asocia habitualmente a la impresión RAW/JetDirect?
 
-- a) 443 exclusivamente.
+- a) 443.
 - b) 631.
 - c) 515.
 - d) 9100.
@@ -233,7 +233,7 @@
 - a) IPP.
 - b) USB HID.
 - c) UAS/UASP.
-- d) USB OTG exclusivamente.
+- d) USB OTG.
 
 **34.** ¿Cuál es la tasa simétrica nominal de Thunderbolt 5, sin utilizar Bandwidth Boost?
 
@@ -293,10 +293,10 @@
 
 **42.** En una llamada, los paquetes de audio no siempre llegan a intervalos regulares. Señale el efecto que cabe esperar del uso de un búfer de jitter.
 
-- a) Aumenta necesariamente la resolución del vídeo.
+- a) Eleva la resolución de vídeo al recomponer los paquetes de audio.
 - b) Elimina todos los paquetes perdidos sin redundancia.
 - c) Puede reducir las interrupciones de reproducción a costa de añadir latencia.
-- d) Reduce siempre a cero la latencia de extremo a extremo.
+- d) Reduce la latencia al reproducir cada paquete según llega, sin esperar a los restantes.
 
 **43.** ¿Qué comando Linux permite consultar mensajes del núcleo, sujetos a los permisos correspondientes?
 
@@ -307,7 +307,7 @@
 
 **44.** ¿Qué tipo de transferencia USB se emplea habitualmente para almacenamiento masivo?
 
-- a) Control exclusivamente.
+- a) Control.
 - b) Bulk.
 - c) Interrupt.
 - d) Isochronous.
@@ -321,7 +321,7 @@
 
 **46.** Un host enumera un periférico USB y le envía solicitudes de configuración. Indique el tipo de transferencia empleado para esas solicitudes.
 
-- a) Interrupt exclusivamente.
+- a) Interrupt.
 - b) Control.
 - c) Bulk.
 - d) Isochronous.
@@ -394,7 +394,7 @@
 - a) lsblk.
 - b) lspci.
 - c) lsusb.
-- d) df exclusivamente.
+- d) df.
 
 **57.** ¿Qué técnica reconoce marcas realizadas en posiciones predefinidas de formularios?
 
@@ -519,9 +519,9 @@
 **74.** ¿Qué significa que una señal de vídeo tenga formato 1080i?
 
 - a) Se presenta mediante campos entrelazados de líneas.
-- b) La imagen se transmite exclusivamente en modo progresivo.
+- b) Se transmiten fotogramas completos en modo progresivo.
 - c) Cada fotograma contiene 1080 píxeles horizontales.
-- d) La señal tiene necesariamente 1080 fotogramas por segundo.
+- d) El número 1080 expresa la frecuencia de fotogramas por segundo.
 
 **75.** Un dispositivo PCIe señaliza sus interrupciones mediante mensajes. Seleccione el mecanismo correspondiente.
 
@@ -547,7 +547,7 @@
 **78.** ¿Qué arquitectura central de videoconferencia mezcla o compone los flujos multimedia antes de distribuirlos?
 
 - a) Malla completa.
-- b) SFU como función de reenvío exclusivamente.
+- b) SFU como función de reenvío.
 - c) MCU.
 - d) Conexión directa punto a punto.
 
@@ -555,7 +555,7 @@
 
 - a) LPR.
 - b) RAW.
-- c) IPP exclusivamente.
+- c) IPP.
 - d) SNMP.
 
 **80.** ¿Qué escritura secuencial mínima garantiza la clase de vídeo SD V60 en las condiciones del estándar?
@@ -603,7 +603,7 @@
 **86.** En un conjunto RAID se configura un disco como hot spare. Señale su función si falla una unidad activa.
 
 - a) Sustituye a las copias de seguridad.
-- b) Contiene necesariamente una copia completa actualizada de todos los discos.
+- b) Mantiene un espejo actualizado de todas las unidades activas desde antes del fallo.
 - c) Queda disponible para incorporarse a la reconstrucción tras un fallo.
 - d) Aumenta inmediatamente la capacidad útil del conjunto.
 
@@ -625,21 +625,21 @@
 
 - a) Wear leveling.
 - b) Polling.
-- c) Caching exclusivamente.
+- c) Caching.
 - d) Spooling.
 
 **90.** ¿Qué dispositivo facilita la captura de libros encuadernados y documentos frágiles desde una posición superior?
 
 - a) Lector de códigos de barras.
-- b) Escáner de película exclusivamente.
+- b) Escáner de película.
 - c) Escáner cenital.
-- d) Escáner con alimentación de hojas exclusivamente.
+- d) Escáner con alimentación de hojas.
 
 **91.** Respecto a la formación de la imagen electrostática, señale la diferencia entre una impresora LED y una láser.
 
 - a) Fija la imagen mediante agujas.
 - b) Utiliza una matriz de emisores LED para exponer el fotoconductor.
-- c) Utiliza necesariamente tinta líquida.
+- c) Deposita tinta líquida directamente sobre el papel.
 - d) No necesita fotoconductor ni tóner.
 
 **92.** ¿Qué herramienta de Windows abre el Administrador de dispositivos?
@@ -658,10 +658,10 @@
 
 **94.** ¿En qué banda opera Bluetooth?
 
-- a) 5 GHz exclusivamente.
+- a) 5 GHz.
 - b) 2,4 GHz.
 - c) 868 MHz.
-- d) 6 GHz exclusivamente.
+- d) 6 GHz.
 
 **95.** En los descriptores de un dispositivo USB aparecen VID y PID. Indique qué identifica cada valor, en ese orden.
 

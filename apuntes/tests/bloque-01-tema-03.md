@@ -37,7 +37,7 @@
 - a) Consejo de Estado mediante dictamen vinculante.
 - b) Presidente del Gobierno.
 - c) Ministro de Justicia en todo caso.
-- d) Tribunal Constitucional necesariamente.
+- d) Tribunal Constitucional.
 
 **6.** El Rey puede presidir el Consejo de Ministros para informarse de los asuntos de Estado:
 
@@ -56,7 +56,7 @@
 **8.** Compare el rango de un real decreto reglamentario con el de una orden ministerial. Señale la afirmación correcta.
 
 - a) La orden prevalece por especialidad en todo caso.
-- b) Ambos tienen siempre el mismo rango.
+- b) Ambos tienen el mismo rango y se distinguen por el órgano que los aprueba.
 - c) El real decreto ocupa un nivel superior.
 - d) La orden prevalece si es posterior.
 
@@ -118,7 +118,7 @@
 
 **17.** ¿Cuándo se suspenden las delegaciones legislativas durante todo el período en funciones conforme al artículo 21.6 LG?
 
-- a) Cuando cesa exclusivamente un ministro.
+- a) Cuando cesa un ministro y se mantiene el resto del Gobierno.
 - b) Cuando el cese se debe a elecciones generales.
 - c) Cuando se ausenta temporalmente el presidente.
 - d) Cuando se reúne una Comisión Delegada.
@@ -188,9 +188,9 @@
 
 **27.** Conforme al artículo 109 CE, las Cámaras y sus comisiones pueden recabar información y ayuda:
 
-- a) Únicamente del presidente del Gobierno mediante el Rey.
+- a) Del presidente del Gobierno mediante comunicación del Rey.
 - b) Solo de los ministerios sin intervención de los presidentes de las Cámaras.
-- c) Exclusivamente de los órganos judiciales.
+- c) De los órganos judiciales a través del Tribunal Supremo.
 - d) A través de sus presidentes, del Gobierno y de las autoridades estatales y autonómicas previstas.
 
 **28.** La aprobación de reales decretos-leyes y reales decretos legislativos corresponde a:
@@ -205,14 +205,14 @@
 - a) Secreto.
 - b) Público salvo acuerdo por mayoría absoluta.
 - c) Público transcurridos quince días.
-- d) Reservado únicamente en asuntos de defensa.
+- d) Reservado para los asuntos de defensa y público para los demás.
 
 **30.** ¿Cuándo se prohíbe expresamente proponer la disolución del artículo 115 CE?
 
 - a) Mientras se tramite cualquier proyecto de ley.
 - b) Durante cualquier período ordinario de sesiones.
 - c) Mientras esté en trámite una moción de censura.
-- d) Siempre que haya una interpelación pendiente.
+- d) Mientras esté pendiente de respuesta una interpelación.
 
 **31.** Según la LG, ¿quién NO es miembro del Gobierno por razón de su cargo?
 
@@ -224,7 +224,7 @@
 **32.** Los secretarios de Estado son:
 
 - a) Órganos superiores responsables de ejecutar la acción gubernamental en un sector específico.
-- b) Órganos directivos que integran necesariamente el Gobierno.
+- b) Órganos directivos que forman parte del Gobierno.
 - c) Órganos consultivos del Consejo de Estado.
 - d) Órganos superiores con potestad legislativa propia.
 
@@ -267,7 +267,7 @@
 
 - a) En la misma comunidad autónoma.
 - b) En territorio español.
-- c) Necesariamente en Madrid.
+- c) En el municipio de Madrid.
 - d) En cualquier Estado de la Unión Europea.
 
 **39.** El plazo de dos meses del artículo 99.5 CE se cuenta desde:
@@ -280,7 +280,7 @@
 **40.** ¿Sobre qué puede plantearse la cuestión de confianza?
 
 - a) Cualquier nombramiento de funcionario de carrera.
-- b) La propuesta de un magistrado constitucional exclusivamente.
+- b) La propuesta de un magistrado constitucional.
 - c) El programa del presidente o una declaración de política general.
 - d) La aprobación de un reglamento de una Cámara.
 
@@ -344,13 +344,13 @@
 
 - a) Acta constitutiva del Congreso.
 - b) Informe del Tribunal de Cuentas en todo caso.
-- c) Plan Anual Normativo exclusivamente.
+- c) Plan Anual Normativo.
 - d) Memoria del Análisis de Impacto Normativo.
 
 **50.** El presidente del Gobierno puede delegar competencias delegables en:
 
-- a) Secretarios de Estado exclusivamente.
-- b) Subsecretarios y directores generales exclusivamente.
+- a) Secretarios de Estado.
+- b) Subsecretarios y directores generales.
 - c) Cualquier funcionario de carrera.
 - d) Vicepresidentes y ministros.
 
@@ -384,7 +384,7 @@
 
 **55.** Si el Congreso deniega la cuestión de confianza, el Gobierno debe:
 
-- a) Disolver necesariamente el Senado.
+- a) Disolver el Senado y convocar elecciones a esa Cámara.
 - b) Convocar directamente elecciones generales.
 - c) Someter la cuestión de confianza al Senado.
 - d) Presentar su dimisión al Rey y proceder conforme al artículo 99 CE.
@@ -393,7 +393,7 @@
 
 - a) El Consejo de Estado.
 - b) Las Cortes Generales.
-- c) El Tribunal de Cuentas exclusivamente.
+- c) El Tribunal de Cuentas.
 - d) El Consejo General del Poder Judicial.
 
 **57.** Una cuestión de confianza obtiene 170 votos favorables, 160 contrarios y 20 abstenciones. ¿Cuál es el resultado?
@@ -408,7 +408,7 @@
 - a) En materias propias de su departamento.
 - b) En las de cualquier departamento sin limitación.
 - c) Solo previa delegación legislativa del Congreso.
-- d) Exclusivamente mediante decretos-leyes.
+- d) Mediante decretos-leyes en materias de su departamento.
 
 **59.** ¿Quién acuerda la tramitación urgente de una iniciativa normativa conforme al artículo 27 LG?
 
@@ -428,7 +428,7 @@
 
 - a) Suplicatorio.
 - b) Cuestión de inconstitucionalidad.
-- c) Pregunta escrita necesariamente.
+- c) Pregunta escrita.
 - d) Interpelación.
 
 **62.** El secretario general técnico tiene la categoría de:
@@ -477,7 +477,7 @@
 
 - a) El 1 de enero o el 1 de junio siguientes a su aprobación.
 - b) El 1 de enero o el 2 de julio siguientes a su aprobación.
-- c) Siempre veinte días después de su publicación.
+- c) A los veinte días de su publicación en el BOE.
 - d) El 2 de enero o el 1 de julio siguientes a su aprobación.
 
 **69.** ¿Hasta cuándo permanece en funciones el Gobierno cesante?
@@ -564,25 +564,25 @@
 - c) Resolución conjunta de los secretarios generales técnicos.
 - d) Orden del ministro más antiguo.
 
-**81.** Las reuniones del Consejo de Ministros podrán tener carácter:
+**81.** ¿Qué modalidades prevé la Ley del Gobierno para las reuniones del Consejo de Ministros?
 
 - a) Decisorio o deliberante.
-- b) Únicamente decisorio.
-- c) Únicamente deliberante.
-- d) Decisorio o consultivo, pero no deliberante.
+- b) Deliberante o consultivo.
+- c) Consultivo o informativo.
+- d) Decisorio o consultivo.
 
 **82.** El Gobierno pretende declarar el estado de excepción. Indique la intervención que corresponde al Congreso.
 
 - a) Autorización previa a la declaración por el Gobierno.
 - b) Declaración directa por mayoría absoluta a propuesta exclusiva del Gobierno.
 - c) Convalidación dentro de treinta días sin autorización previa.
-- d) Autorización únicamente si se prorroga.
+- d) Autorización posterior para la prórroga, sin intervenir en la declaración inicial.
 
 **83.** Los actos, inactividad y vías de hecho del Gobierno pueden impugnarse según el artículo 29 LG:
 
-- a) Exclusivamente ante el Congreso.
-- b) Únicamente ante el Consejo de Estado.
-- c) Siempre por recurso de casación civil.
+- a) Ante el Congreso de los Diputados mediante una solicitud de revisión.
+- b) Ante el Consejo de Estado mediante un recurso consultivo.
+- c) Ante la jurisdicción civil mediante recurso de casación.
 - d) Ante la jurisdicción contencioso-administrativa en los términos de su ley reguladora.
 
 **84.** Las deliberaciones de las Comisiones Delegadas son:
@@ -616,7 +616,7 @@
 **88.** ¿Cuándo pueden reunirse a distancia el Consejo de Ministros y las Comisiones Delegadas según la disposición adicional tercera LG?
 
 - a) A solicitud de cualquier ministro sin motivación.
-- b) Exclusivamente durante el estado de sitio.
+- b) Cuando se declare el estado de sitio, como requisito previo.
 - c) En situaciones excepcionales cuya crisis lo exija, por decisión motivada del presidente.
 - d) Cuando la mayoría de los miembros esté fuera de España.
 

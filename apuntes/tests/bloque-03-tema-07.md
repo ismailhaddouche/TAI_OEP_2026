@@ -127,7 +127,7 @@
 
 - a) `optgroup`
 - b) `output`
-- c) select exclusivamente
+- c) `select`
 - d) `datalist`
 
 **19.** ¿Qué motor de JavaScript utiliza habitualmente Chromium?
@@ -310,7 +310,7 @@
 - a) `fieldset`
 - b) `formgroup`
 - c) `datalist`
-- d) optgroup exclusivamente
+- d) `optgroup`
 
 **45.** ¿Qué atributo reserva XML para declarar un espacio de nombres predeterminado?
 
@@ -524,7 +524,7 @@
 
 **75.** Se debe asociar el texto «Correo electrónico» con un control de formulario etiquetable mediante su identificador. El elemento HTML previsto para esa asociación es:
 
-- a) legend exclusivamente
+- a) `legend`
 - b) `output`
 - c) `caption`
 - d) `label`

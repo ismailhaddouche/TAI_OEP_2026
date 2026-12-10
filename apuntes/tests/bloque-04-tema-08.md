@@ -57,7 +57,7 @@
 
 - a) Logjam.
 - b) BREACH.
-- c) Heartbleed exclusivamente.
+- c) Heartbleed.
 - d) POODLE.
 
 **9.** ¿Qué extensión TLS 1.3 transporta las contribuciones al acuerdo de claves?
@@ -86,7 +86,7 @@
 - a) Handshake.
 - b) Application Data.
 - c) Alert.
-- d) Record exclusivamente.
+- d) Record.
 
 **13.** Una caché necesita saber qué campos de la petición influyen en la selección de una representación guardada. El campo de respuesta que identifica esos campos es:
 
@@ -127,7 +127,7 @@
 
 - a) IAB.
 - b) IANA.
-- c) ECMA exclusivamente.
+- c) ECMA.
 - d) WHATWG.
 
 **19.** ¿En qué año se fundó el World Wide Web Consortium?
@@ -175,7 +175,7 @@
 **25.** Al examinar un certificado X.509, se quiere comprobar qué extensión permite indicar que el sujeto puede actuar como autoridad certificadora. Identifíquela.
 
 - a) Basic Constraints.
-- b) Authority Information Access exclusivamente.
+- b) Authority Information Access.
 - c) Subject Key Identifier.
 - d) Subject Alternative Name.
 
@@ -196,14 +196,14 @@
 **28.** ¿Qué grupo se orienta a investigación de Internet a largo plazo?
 
 - a) IRTF.
-- b) IETF exclusivamente.
+- b) IETF.
 - c) ICANN.
 - d) RIR.
 
 **29.** ¿Qué selecciona la suite TLS 1.3 TLS_AES_128_GCM_SHA256?
 
 - a) ECDHE obligatorio y RSA-PSS obligatorio junto con AES-128-GCM.
-- b) AES-128-GCM y un certificado firmado necesariamente con SHA-256.
+- b) AES-128-GCM y SHA-256 como algoritmo impuesto para la firma del certificado.
 - c) AES-128-GCM y SHA-256 para HKDF.
 - d) RSA estático, AES-128-CBC y SHA-256.
 
@@ -216,7 +216,7 @@
 
 **31.** ¿Qué término identifica el servicio por el que una red obtiene acceso a otras redes mediante un proveedor?
 
-- a) Peering exclusivamente.
+- a) Peering.
 - b) Multicast.
 - c) Tránsito IP.
 - d) Hosting virtual.
@@ -239,7 +239,7 @@
 
 - a) Serial Number.
 - b) Basic Constraints.
-- c) Key Usage exclusivamente.
+- c) Key Usage.
 - d) Subject Alternative Name.
 
 **35.** ¿En qué año comenzaron a funcionar los primeros nodos de ARPANET?
@@ -258,7 +258,7 @@
 
 **37.** ¿Qué término designa el tramo de acceso que conecta al usuario con la red del operador?
 
-- a) Punto de presencia exclusivamente.
+- a) Punto de presencia.
 - b) Última milla.
 - c) Backbone.
 - d) Zona raíz.
@@ -303,7 +303,7 @@
 - a) KeyUpdate.
 - b) ServerHello.
 - c) CertificateVerify.
-- d) Certificate exclusivamente.
+- d) Certificate.
 
 **44.** ¿Qué componente de una URL se delimita mediante el signo # y se procesa normalmente en el cliente?
 
@@ -330,7 +330,7 @@
 
 - a) SNI.
 - b) ALPN.
-- c) ECH exclusivamente.
+- c) ECH.
 - d) signature_algorithms.
 
 **48.** ¿Qué propiedad de sistema Java indica la ruta del almacén de certificados de confianza usado por JSSE cuando se configura explícitamente?
@@ -344,7 +344,7 @@
 
 - a) HKDF.
 - b) CRC32.
-- c) PBKDF2 exclusivamente.
+- c) PBKDF2.
 - d) bcrypt.
 
 **50.** En una respuesta HTTP se quiere prohibir su almacenamiento según las reglas de caché aplicables, y no solo exigir que se valide después. La directiva es:
@@ -386,7 +386,7 @@
 
 - a) IDNA.
 - b) ASN.1 BER.
-- c) Base64 exclusivamente.
+- c) Base64.
 - d) MIME.
 
 **56.** ¿Qué RFC depreca expresamente TLS 1.0 y TLS 1.1?
@@ -462,7 +462,7 @@
 **66.** Una aplicación web debe mantener una comunicación multimedia en tiempo real mediante las APIs del navegador. Indique la tecnología destinada a ese uso:
 
 - a) WebDAV.
-- b) WebAssembly exclusivamente.
+- b) WebAssembly.
 - c) WebAuthn.
 - d) WebRTC.
 
@@ -531,7 +531,7 @@
 
 **76.** ¿Qué organismo especializado de Naciones Unidas desarrolla recomendaciones internacionales de telecomunicaciones?
 
-- a) IEEE exclusivamente.
+- a) IEEE.
 - b) UIT.
 - c) W3C.
 - d) IETF.
@@ -582,8 +582,8 @@
 
 - a) ChangeCipherSpec.
 - b) Application Data.
-- c) Handshake en claro siempre.
-- d) Alert en claro siempre.
+- c) Handshake.
+- d) Alert.
 
 **84.** Una pasarela sí recibió respuesta de su servidor ascendente, pero esa respuesta era inválida. ¿Cuál de los códigos HTTP representa ese fallo?
 
