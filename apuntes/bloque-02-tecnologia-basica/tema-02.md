@@ -668,37 +668,17 @@ Protección: cifrado, permisos, retirada y eliminación seguras frente a pérdid
 
 ## 6. Sistemas RAID
 
-<u>RAID</u> (Redundant Array of Independent Disks): agrupación lógica de discos para rendimiento, tolerancia a fallos o ambos; por software o controlador dedicado.
+Una matriz <u>RAID</u> (Redundant Array of Independent Disks) agrupa varios discos físicos en una unidad lógica. Puede gestionarla el sistema operativo por software o una controladora dedicada. El nivel RAID indica cómo se distribuyen los datos y si se pueden recuperar cuando falla un disco.
 
-| Mecanismo | Función |
-| --- | --- |
-| Distribución (striping) | Reparte datos entre unidades para permitir accesos paralelos. |
-| Duplicación (mirroring) | Conserva copias de los bloques en varias unidades. |
-| Paridad | Almacena información redundante calculada a partir de los datos para reconstruir bloques perdidos. |
+### 6.1. Reparto y espejo (RAID 0 y RAID 1)
 
-### 6.1. Niveles de uso habitual
+Un <u>bloque</u> es un fragmento de datos. En el reparto, una <u>banda</u> reúne los bloques que ocupan la misma posición relativa en distintos discos. Cada fila de los esquemas de reparto representa una banda.
 
-Para n discos de igual capacidad útil individual C, las capacidades teóricas de las configuraciones convencionales son las siguientes, sin contar metadatos ni reservas.
+#### 6.1.1. RAID 0
 
-| Nivel | Organización | Discos mínimos |
-| --- | --- | --- |
-| RAID 0 | Distribución de bloques sin redundancia. | 2 |
-| RAID 1 | Espejo de los datos. | 2 |
-| RAID 5 | Bloques y paridad simple distribuida. | 3 |
-| RAID 6 | Bloques y doble paridad distribuida. | 4 |
-| RAID 10 (1+0) | Distribución sobre pares de discos en espejo. | 4 |
+El <u>reparto por bandas</u> (striping) distribuye los bloques entre los discos. Con dos discos, los bloques A1 y A3 quedan en el primero y A2 y A4 en el segundo. Los discos pueden trabajar en paralelo para mejorar el rendimiento. Cada bloque se guarda una sola vez. Si falla cualquiera de los discos, se pierde el acceso al conjunto.
 
-| Nivel | Capacidad | Fallos tolerados |
-| --- | --- | --- |
-| RAID 0 | n × C | Ninguno. |
-| RAID 1 | C | Hasta n − 1 en un espejo de n copias. |
-| RAID 5 | (n − 1) × C | Un disco. |
-| RAID 6 | (n − 2) × C | Dos discos. |
-| RAID 10 | n × C / 2 | Un disco por pareja; dos en una misma pareja provocan pérdida del conjunto. |
-
-RAID 10 convencional: número par de discos en parejas. Tolerancia supuesta con unidades restantes íntegras.
-
-**RAID 0: distribución sin redundancia**
+**Reparto de cuatro bloques entre dos discos**
 
 ```mermaid
 ---
@@ -746,7 +726,11 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-**RAID 1: duplicación de bloques**
+#### 6.1.2. RAID 1
+
+La <u>duplicación en espejo</u> (mirroring) guarda cada bloque en todos los discos del espejo. Los dos discos del ejemplo contienen A1, A2, A3 y A4. Si uno falla, el otro conserva los datos completos. Esta información adicional, que permite recuperar los datos de un disco averiado, se denomina <u>redundancia</u>.
+
+**Dos discos con los mismos bloques**
 
 ```mermaid
 ---
@@ -798,9 +782,15 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-A–D: bandas de datos. P: paridad; Q: segunda paridad independiente. Bloques ordenados por banda en cada disco.
+### 6.2. Paridad (RAID 5 y RAID 6)
 
-**RAID 5: paridad distribuida entre tres discos**
+La <u>paridad</u> es información calculada a partir de los bloques de datos de una banda. Si se pierde un bloque de datos, el sistema puede usar los bloques restantes y la paridad de esa banda para reconstruirlo.
+
+#### 6.2.1. RAID 5
+
+Cada banda contiene bloques de datos y un bloque de paridad. En la primera banda del ejemplo, los discos guardan A1, A2 y su paridad P(A). Si falla el disco 2, A1 y P(A) permiten reconstruir A2. La paridad cambia de disco de una banda a otra. Por eso se denomina <u>paridad distribuida</u> y el espacio total que ocupa equivale a un disco.
+
+**Tres bandas con la paridad repartida entre los discos**
 
 ```mermaid
 ---
@@ -858,7 +848,13 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-**RAID 6: doble paridad distribuida entre cuatro discos**
+Para calcular la paridad de RAID 5 se aplica XOR (OR exclusivo) posición por posición. Al comparar dos bits, el resultado es 0 si son iguales y 1 si son distintos. Para A1 = `1010` y A2 = `1100`, la paridad es `1010 XOR 1100 = 0110`. Si se pierde A2, la operación `1010 XOR 0110 = 1100` permite recuperarlo.
+
+#### 6.2.2. RAID 6
+
+Cada banda contiene dos bloques de paridad, P y Q, calculados de forma distinta a partir de los mismos datos. Ambos se reparten entre los discos y ocupan en total el equivalente a dos discos. Esta doble paridad permite recuperar los datos aunque fallen dos discos cualesquiera.
+
+**Cuatro bandas con dos bloques de paridad por banda**
 
 ```mermaid
 ---
@@ -928,7 +924,14 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-**RAID 10: distribución de bloques sobre dos espejos**
+### 6.3. Reparto y espejo combinados (RAID 10 y RAID 0+1)
+
+Los <u>niveles anidados</u> combinan dos niveles RAID. El orden de agrupación determina qué averías admite el conjunto.
+
+- **RAID 10 (1+0).** Se forman parejas en espejo (RAID 1) y se reparten los bloques entre ellas (RAID 0). Con las parejas de discos 1–2 y 3–4, el conjunto sigue funcionando si fallan los discos 1 y 3 porque queda un disco operativo en cada pareja. Si fallan los discos 1 y 2, se pierde una pareja completa y el conjunto deja de funcionar.
+- **RAID 0+1.** Se forman dos grupos que reparten los bloques (RAID 0) y se hace un espejo entre ambos (RAID 1). Con los grupos 1–2 y 3–4, el fallo del disco 1 deja inservible el primer grupo. El conjunto depende entonces del segundo y se pierde si también falla el disco 3.
+
+**RAID 10 con dos parejas en espejo**
 
 ```mermaid
 ---
@@ -992,166 +995,45 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-### 6.2. Niveles históricos y anidados
+### 6.4. Discos mínimos, capacidad útil y fallos tolerados
 
-RAID 2–4: históricos. RAID 0+1 y 10: niveles anidados distintos.
+La <u>capacidad útil</u> es el espacio disponible para guardar datos. En la tabla, n es el número de discos del conjunto y C es la capacidad de cada disco, suponiendo que todos son iguales y sin contar metadatos ni discos de reserva.
 
-| Nivel | Distribución | Redundancia y capacidad |
+| Nivel | Discos mínimos | Capacidad útil | Fallos de disco tolerados |
+| --- | ---: | --- | --- |
+| RAID 0 | 2 | n × C | Ninguno. |
+| RAID 1 | 2 | C | Hasta n − 1 si todos contienen una copia completa. |
+| RAID 5 | 3 | (n − 1) × C | Uno cualquiera. |
+| RAID 6 | 4 | (n − 2) × C | Dos cualesquiera. |
+| RAID 10 | 4 | n × C / 2 | Uno por pareja. |
+
+El RAID 10 convencional requiere un número par de discos. RAID 0+1 también aprovecha la mitad de la capacidad total cuando sus dos grupos son iguales.
+
+Con cuatro discos de 2 TB, RAID 0 ofrece **8 TB** y RAID 1 ofrece **2 TB** si los cuatro guardan la misma copia. En RAID 5, el cálculo de la capacidad útil es (4 − 1) × 2 TB = **6 TB** porque se descuenta el equivalente a un disco de paridad. RAID 6 y RAID 10 ofrecen **4 TB** cada uno. RAID 6 dedica la mitad del espacio a la paridad en esta configuración. En RAID 10, cada una de las dos parejas aporta 2 TB de espacio para datos.
+
+En un RAID convencional que usa discos de distinto tamaño, se suele tomar como C la capacidad del menor. Con discos de 120 y 320 GB, RAID 0 aprovecha 120 GB de cada disco y ofrece **240 GB**, mientras que RAID 1 ofrece **120 GB**.
+
+### 6.5. Niveles históricos (RAID 2, RAID 3 y RAID 4)
+
+| Nivel | Reparto de datos | Redundancia |
 | --- | --- | --- |
-| RAID 2 | Bits y discos de código Hamming. | Según número de discos de datos y control. |
-| RAID 3 | Bytes y disco de paridad dedicado. | Un fallo; (n − 1) × C. |
-| RAID 4 | Bloques y disco de paridad dedicado. | Un fallo; (n − 1) × C. |
-| RAID 0+1 | Espejo de conjuntos distribuidos. | n × C / 2 en dos conjuntos equivalentes. |
+| RAID 2 | Por bits, con acceso coordinado a los discos. | Discos de control con códigos de Hamming para corregir errores. |
+| RAID 3 | Por bytes, con acceso coordinado a los discos. | Un disco dedicado a la paridad. |
+| RAID 4 | Por bloques, con acceso independiente a los bloques de datos. | Un disco dedicado a la paridad. |
 
-RAID 2/3: acceso coordinado. RAID 4: bloques independientes; la paridad dedicada puede limitar escrituras. RAID 5: paridad distribuida. RAID 6: dos paridades independientes, no duplicadas.
+RAID 3 y RAID 4 toleran el fallo de un disco y ofrecen (n − 1) × C con unidades iguales. Las escrituras de RAID 4 actualizan la paridad en el mismo disco, que puede convertirse en un cuello de botella. RAID 5 reparte esas actualizaciones entre los discos. En RAID 2, la capacidad depende de cuántos discos se dediquen a datos y cuántos a control.
 
-**RAID 4: bloques y disco de paridad dedicado**
+### 6.6. Discos independientes y concatenados (JBOD)
 
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    A["RAID 4<br/>Paridad dedicada"]
-    subgraph S1 ["Disco 1"]
-        D1[("Unidad 1")]
-        D1 ~~~ B1_1["A1"]
-        B1_1 ~~~ B1_2["B1"]
-        B1_2 ~~~ B1_3["C1"]
-    end
-    A --> D1
-    style S1 fill:#FFFFFF,stroke:#000000,stroke-width:1px,color:#174A9C;
-    subgraph S2 ["Disco 2"]
-        D2[("Unidad 2")]
-        D2 ~~~ B2_1["A2"]
-        B2_1 ~~~ B2_2["B2"]
-        B2_2 ~~~ B2_3["C2"]
-    end
-    A --> D2
-    style S2 fill:#FFFFFF,stroke:#000000,stroke-width:1px,color:#174A9C;
-    subgraph S3 ["Disco de paridad"]
-        D3[("Unidad 3")]
-        D3 ~~~ B3_1["P(A)"]
-        B3_1 ~~~ B3_2["P(B)"]
-        B3_2 ~~~ B3_3["P(C)"]
-    end
-    A --> D3
-    style S3 fill:#FFFFFF,stroke:#000000,stroke-width:1px,color:#174A9C;
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class A principal;
-    class D1,D2,D3,B3_1,B3_2,B3_3 categoria;
-    class B1_1,B1_2,B1_3,B2_1,B2_2,B2_3 detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
+<u>JBOD</u> (Just a Bunch of Disks) puede designar discos que el sistema ve por separado o un volumen que concatena sus capacidades, colocando el espacio de un disco a continuación del de otro. En ambos casos se utiliza la capacidad completa, sin duplicación ni paridad.
 
-**RAID 0+1: espejo de dos conjuntos distribuidos**
+Por ejemplo, al concatenar discos de 120 y 320 GB, se obtiene un volumen de **440 GB**. La avería de un disco puede dejar inaccesible todo el volumen concatenado. Si los discos se presentan por separado, la avería afecta a la unidad que falla.
 
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    A["RAID 0+1<br/>Duplicación (RAID 1)"]
-    A -->|"Copia completa"| G1["Conjunto 1<br/>RAID 0"]
-    A -->|"Copia completa"| G2["Conjunto 2<br/>RAID 0"]
-    subgraph S1 ["Disco 1"]
-        D1[("Unidad 1")]
-        D1 ~~~ B1_1["A1"]
-        B1_1 ~~~ B1_2["A3"]
-    end
-    G1 --> D1
-    style S1 fill:#FFFFFF,stroke:#000000,stroke-width:1px,color:#174A9C;
-    subgraph S2 ["Disco 2"]
-        D2[("Unidad 2")]
-        D2 ~~~ B2_1["A2"]
-        B2_1 ~~~ B2_2["A4"]
-    end
-    G1 --> D2
-    style S2 fill:#FFFFFF,stroke:#000000,stroke-width:1px,color:#174A9C;
-    subgraph S3 ["Disco 3"]
-        D3[("Unidad 3")]
-        D3 ~~~ B3_1["A1"]
-        B3_1 ~~~ B3_2["A3"]
-    end
-    G2 --> D3
-    style S3 fill:#FFFFFF,stroke:#000000,stroke-width:1px,color:#174A9C;
-    subgraph S4 ["Disco 4"]
-        D4[("Unidad 4")]
-        D4 ~~~ B4_1["A2"]
-        B4_1 ~~~ B4_2["A4"]
-    end
-    G2 --> D4
-    style S4 fill:#FFFFFF,stroke:#000000,stroke-width:1px,color:#174A9C;
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class A principal;
-    class G1,G2,D1,D2,D3,D4 categoria;
-    class B1_1,B1_2,B2_1,B2_2,B3_1,B3_2,B4_1,B4_2 detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
+### 6.7. Reconstrucción tras el fallo de un disco
 
-RAID 0+1: un fallo puede inutilizar todo un subconjunto distribuido. RAID 10: espejos independientes, fallos simultáneos en distintas parejas. Tolerancia según organización y estado.
+Un RAID funciona en <u>estado degradado</u> si sigue prestando servicio después de perder uno o más discos dentro de la tolerancia del nivel. Si dispone de un <u>disco de reserva</u> (hot spare), puede incorporarlo automáticamente en lugar del disco averiado. El disco de reserva aporta espacio para reconstruir los bloques perdidos a partir del espejo o de la paridad cuando se produce el fallo. Mientras está en reserva, queda fuera de la capacidad útil.
 
-### 6.3. Capacidad, paridad y JBOD
-
-Discos desiguales: C suele ser la menor capacidad. Ejemplo: 120 y 320 GB → RAID 0: 240 GB; RAID 1: 120 GB. Espejo de n copias: C; RAID 10 por parejas: n × C / 2.
-
-Con cuatro discos de 2 TB de igual capacidad, se obtienen las siguientes capacidades útiles teóricas:
-
-| Nivel | Capacidad |
-| --- | --- |
-| RAID 0 | 8 TB |
-| RAID 1 (cuatro copias) | 2 TB |
-| RAID 5 | 6 TB |
-| RAID 6 | 4 TB |
-| RAID 10 | 4 TB |
-
-Igual capacidad en este ejemplo; RAID 6 tolera cualesquiera dos fallos, RAID 10 dos en parejas distintas.
-
-En RAID 5, la paridad de dos bloques puede calcularse mediante XOR (OR exclusivo). Si A1 = `1010` y A2 = `1100`, P(A) = `0110`. Al perder A2, se recupera como A1 XOR P(A) = `1100`.
-
-JBOD (Just a Bunch of Disks): discos independientes o concatenados. Ejemplo: 120 + 320 = 440 GB sin redundancia. Un fallo puede inutilizar datos o todo el volumen.
-
-### 6.4. Reconstrucción y disponibilidad
-
-Estado degradado: servicio tras fallo dentro de la tolerancia. Hot spare: reserva incorporable para reconstruir desde espejo o paridad; no implica copia previa ni mayor capacidad útil. Reconstrucción: consume recursos y puede reducir protección. RAID no sustituye al backup frente a borrado, corrupción, ransomware o pérdida de todas las unidades.
+La reconstrucción consume recursos y el conjunto tiene menos margen frente a nuevos fallos hasta completarla. La redundancia mantiene el servicio ante determinadas averías. Una copia de seguridad permite recuperar archivos borrados, corrompidos o cifrados por ransomware, o recuperar los datos si se pierde todo el conjunto.
 
 ## 7. Elementos de visualización
 
@@ -1461,6 +1343,8 @@ Configuración: cámara, micrófono, altavoces, permisos, actualizaciones y cone
 - [Microsoft Learn — Esquemas de partición GPT y MBR](https://learn.microsoft.com/es-es/windows-server/storage/disk-management/change-disk-partition-scheme).
 - [Microsoft Learn — Discos básicos y dinámicos](https://learn.microsoft.com/en-us/windows/win32/fileio/basic-and-dynamic-disks).
 - [IBM — Resumen de niveles RAID](https://www.ibm.com/docs/en/power10/9786-42H?topic=overview-raid-level-summary).
+- [Oracle Linux — Niveles de RAID por software](https://docs.oracle.com/en/operating-systems/oracle-linux/10/stordev/stordev-SoftwareRAIDLevels.html).
+- [Universidad de California en Berkeley — A Case for Redundant Arrays of Inexpensive Disks (RAID)](https://www2.eecs.berkeley.edu/Pubs/TechRpts/1987/CSD-87-391.html).
 - [HDMI Licensing Administrator — Especificaciones HDMI](https://www.hdmi.org/spec/).
 - [VESA — Display Compression Codecs](https://vesa.org/VESA%20Display%20Compression%20Codecs/).
 - [TWAIN Working Group — Especificación TWAIN](https://twain.org/specification/).
