@@ -159,7 +159,7 @@ Logins: identidad de instancia; usuarios: identidad de base. SSMS (SQL Server Ma
 
 Los puertos son configurables. MongoDB: mongosh y Compass para administración.
 
-## 2. Sistemas de almacenamiento y virtualización
+## 2. Sistemas de almacenamiento
 
 ### 2.1. Modalidades de almacenamiento
 
@@ -171,7 +171,7 @@ Los puertos son configurables. MongoDB: mongosh y Compass para administración.
 
 ![Conexión directa DAS, NAS por red de archivos y SAN por red de almacenamiento de bloques.](../../recursos/imagenes/almacenamiento-das-nas-san.svg)
 
-El almacenamiento de objetos identifica datos mediante objetos, identificadores y metadatos (por ejemplo, S3).RAID aporta redundancia según nivel, no sustituye a backup.
+El almacenamiento de objetos guarda datos con un identificador y metadatos. Amazon S3 ofrece este tipo de almacenamiento.
 
 ### 2.2. Protocolos y componentes
 
@@ -194,7 +194,7 @@ El almacenamiento de objetos identifica datos mediante objetos, identificadores 
 
 `multipath -ll` muestra topología y estado de caminos de Device Mapper Multipath en Linux. Una SAN no requiere necesariamente Fibre Channel.
 
-### 2.3. Virtualización y optimización
+### 2.3. Virtualización y optimización del almacenamiento
 
 La <u>virtualización del almacenamiento</u> abstrae los dispositivos físicos y presenta recursos lógicos.
 
@@ -220,151 +220,11 @@ La <u>virtualización del almacenamiento</u> abstrae los dispositivos físicos y
 | CI (Converged Infrastructure) | Integra cómputo, red y almacenamiento prevalidado. |
 | HCI (Hyper-Converged Infrastructure) | Cómputo y almacenamiento definido por software en nodos de clúster. |
 
-## 3. Políticas y sistemas de backup
+## 3. Virtualización de sistemas y puestos de usuario
 
-### 3.1. Objetivos y tipos de copia
+### 3.1. Hipervisores y técnicas
 
-Una <u>copia de seguridad</u> (backup) conserva información recuperable frente a pérdida, corrupción o indisponibilidad. Restaurar recupera datos; recuperar servicio incluye dependencias y comprobación.
-
-| Concepto | Significado |
-| --- | --- |
-| RPO (Recovery Point Objective) | Pérdida máxima admisible de datos, expresada en tiempo. |
-| RTO (Recovery Time Objective) | Tiempo objetivo para restablecer servicio. |
-| Retención | Tiempo de conservación de versiones. |
-| Ventana de backup | Intervalo disponible para realizar copias. |
-
-| Tipo | Datos copiados | Restauración |
-| --- | --- | --- |
-| Completa | Todo el conjunto. | Última completa. |
-| Incremental | Cambios desde la copia de referencia inmediatamente anterior. | Completa y cadena de incrementales necesaria. |
-| Diferencial | Cambios desde última completa. | Completa y última diferencial. |
-| Completa sintética | Construida en repositorio con copias existentes. | Sintética y cambios posteriores necesarios. |
-
-![Cuatro días de copias completas, incrementales y diferenciales y dependencias de restauración.](../../recursos/imagenes/copias-completa-incremental-diferencial.svg)
-
-### 3.2. Consistencia, protección y retención
-
-Una copia física o lógica describe **qué** se copia; en frío o en caliente describe **en qué estado** está la aplicación. La consistencia indica **qué estado** podrá recuperar. Una instantánea tomada en caliente no es necesariamente coherente con la aplicación si no se coordina con ella.
-
-| Modalidad | Característica |
-| --- | --- |
-| Lógica | Exporta objetos y datos interpretados por la aplicación. |
-| Física | Copia archivos, bloques o imágenes. |
-| En frío | Aplicación detenida o datos fuera de servicio. |
-| En caliente | Aplicación operativa; requiere mecanismos de consistencia. |
-| Crash-consistent | Estado equivalente al de una interrupción brusca. |
-| Application-consistent | Coordinada con la aplicación. |
-| VSS (Volume Shadow Copy Service) | Windows; coordina solicitantes, escritores y proveedores para instantáneas de volúmenes. |
-
-La política fija alcance, frecuencia, retención, ubicación, cifrado, responsables, alertas, verificación y eliminación segura.
-
-- 3-2-1: tres copias contando original, dos tipos de soporte, una copia fuera del emplazamiento.
-- 3-2-1-1-0: añade una copia aislada, offline o inmutable y objetivo de cero errores tras la verificación de las copias.
-- GFS (Grandfather-Father-Son): retención abuelo-padre-hijo, normalmente mensual, semanal y diaria.
-
-| Control | Función |
-| --- | --- |
-| Inmutabilidad | Impide modificar o borrar durante retención. |
-| Air gap | Separa copia de sistemas accesibles ordinariamente. |
-| Cifrado | Protege confidencialidad. |
-| Catálogo | Registra versiones, medios y dependencias. |
-| Verificación | Comprueba integridad y restauración. |
-
-### 3.3. Medios, herramientas y continuidad
-
-| Medio | Característica |
-| --- | --- |
-| Disco | Acceso aleatorio; restauración rápida según sistema. |
-| LTO (Linear Tape-Open) | Cinta magnética de acceso secuencial; archivo y backup. |
-| Biblioteca de cintas | Automatiza carga y catalogación. |
-| Almacenamiento de objetos | Escalable; retención e inmutabilidad según servicio. |
-
-Veeam Backup & Replication, Bacula, Bareos, Commvault, Backup Exec y Data Protector son soluciones de backup. `rsync` sincroniza archivos; no equivale por sí mismo a una copia con historial. Procedimiento: inventario → selección → captura consistente → transferencia → verificación → registro y retención.
-
-BCP (Business Continuity Plan): continuidad de actividades. DRP (Disaster Recovery Plan): recuperación tecnológica tras desastre.
-
-| Emplazamiento | Preparación |
-| --- | --- |
-| Cold site | Infraestructura básica; requiere preparación. |
-| Warm site | Recursos parcialmente preparados. |
-| Hot site | Recursos operativos o listos para conmutación rápida. |
-
-## 4. Backup y recuperación de bases de datos
-
-PITR (Point-in-Time Recovery) recupera hasta un instante objetivo mediante copia base y registros necesarios: WAL en PostgreSQL, binary log en MySQL/MariaDB, redo archivado en Oracle y registro de transacciones en SQL Server.
-
-| SGBD | Herramientas |
-| --- | --- |
-| PostgreSQL | `pg_dump`, `pg_dumpall`, `pg_restore`, `pg_basebackup`. |
-| MySQL / MariaDB | `mysqldump`, `mariadb-dump`, MariaDB Backup. |
-| Oracle | Data Pump y RMAN. |
-| SQL Server | `BACKUP DATABASE`, `BACKUP LOG`, `RESTORE`. |
-| MongoDB | `mongodump`, `mongorestore`. |
-
-### 4.1. PostgreSQL
-
-| Utilidad | Función |
-| --- | --- |
-| `pg_dump` | Copia lógica de una base. |
-| `pg_dumpall` | Todas las bases y objetos globales en script SQL. |
-| `psql` | Restaura volcados SQL de texto. |
-| `pg_restore` | Restaura formatos personalizado, tar o directorio. |
-| `pg_basebackup` | Copia física de clúster en ejecución. |
-| `pg_dump -Fc` | Exporta en formato personalizado. |
-| `pg_dump -f` | Especifica archivo de salida. |
-| `pg_restore --list` | Lista el catálogo del archivo de copia. |
-| `pg_restore -d` | Restaura en la base indicada. |
-
-Una copia lógica por sí sola no permite PITR mediante WAL.
-
-### 4.2. Oracle
-
-| Elemento | Función |
-| --- | --- |
-| `expdp` / `impdp` | Exportación e importación lógica Data Pump. |
-| `DIRECTORY` | Objeto que referencia directorio del servidor. |
-| `DUMPFILE` / `LOGFILE` | Nombre del archivo de volcado / registro de operación. |
-| `FULL`, `SCHEMAS`, `TABLES` | Alcance de exportación. |
-| `FLASHBACK_SCN` / `FLASHBACK_TIME` | Exportación mediante Flashback Query referida a SCN o instante, respectivamente. |
-| `COMPRESSION` | `NONE`, `METADATA_ONLY` (solo metadatos), `DATA_ONLY`, `ALL`; según licencia. |
-| RMAN (Recovery Manager) | Copias físicas, restauración y recuperación. |
-| `BACKUP DATABASE` / `BACKUP TABLESPACE` | Copia de base completa / de espacios de tablas mediante RMAN. |
-| `RESTORE` / `RECOVER` | Recupera archivos / aplica registros. |
-| ARCHIVELOG | Conserva redo archivado; facilita recuperación más allá de redo en línea. |
-| NOARCHIVELOG | No archiva redo de forma ordinaria. |
-
-### 4.3. MySQL, MariaDB y SQL Server
-
-`mysqldump --single-transaction` facilita exportación consistente de tablas InnoDB; no garantiza consistencia de motores no transaccionales. `--no-data` exporta estructuras; `--databases` selecciona bases y `--all-databases` todas las bases. `mysqldump -u` selecciona usuario y `-p` solicita contraseña si no se proporciona. El cliente `mysql` importa un volcado SQL. MariaDB Backup realiza copias físicas.
-
-| SQL Server | Función |
-| --- | --- |
-| Modelo simple | No admite cadena de copias del registro. |
-| Modelo completo | Admite copias del registro y recuperación temporal según cadena. |
-| Bulk-logged | Puede limitar recuperación temporal durante operaciones mínimamente registradas. |
-| COPY_ONLY | Copia completa que no altera base diferencial habitual. |
-| NORECOVERY | Deja base sin abrir para aplicar más copias. |
-| RECOVERY | Finaliza recuperación y abre base. |
-
-## 5. Backup de sistemas físicos y virtuales
-
-| Concepto | Función |
-| --- | --- |
-| Copia de archivos | Recuperación selectiva. |
-| Copia de imagen | Copia de bloques o volúmenes; recuperación integral. |
-| Bare-metal recovery | Restauración completa sobre hardware sin instalación previa funcional. |
-| Agente invitado | Copia desde el sistema operativo de una VM. |
-| Backup de hipervisor | Copia de discos y metadatos mediante interfaces de virtualización. |
-| CBT (Changed Block Tracking) | Identifica bloques modificados de discos virtuales. |
-| Instant recovery | Arranque desde repositorio o mecanismo equivalente. |
-
-Una copia de VM permite recuperar máquina completa, discos, archivos o aplicaciones según producto. Las instantáneas pueden facilitar captura, pero no son copias independientes. La consistencia de aplicación requiere coordinación adicional; discos excluidos y almacenamiento externo pueden necesitar copias separadas.
-
-## 6. Virtualización de sistemas
-
-### 6.1. Hipervisores y técnicas
-
-La <u>virtualización</u> abstrae recursos físicos. Una VM (Virtual Machine) dispone de CPU, RAM, dispositivos virtuales y sistema invitado. El hipervisor o VMM (Virtual Machine Monitor) administra su ejecución.
+La <u>virtualización</u> permite presentar recursos físicos como recursos lógicos. Una **máquina virtual** (VM, Virtual Machine) recibe procesadores, memoria y dispositivos virtuales, y arranca su propio sistema operativo **invitado**. El **hipervisor** o VMM (Virtual Machine Monitor) gestiona su ejecución y el acceso al equipo **anfitrión**.
 
 | Tipo | Característica | Ejemplos |
 | --- | --- | --- |
@@ -372,6 +232,8 @@ La <u>virtualización</u> abstrae recursos físicos. Una VM (Virtual Machine) di
 | Tipo 2 (hosted) | Sobre SO anfitrión. | Oracle VirtualBox, VMware Workstation. |
 
 ![Hipervisor tipo 1 directamente sobre hardware y tipo 2 sobre un sistema operativo anfitrión.](../../recursos/imagenes/hipervisores-tipo-1-2.svg)
+
+Por ejemplo, **VirtualBox** permite instalar y arrancar Debian en una máquina virtual desde un equipo que ya ejecuta Windows. Windows es el anfitrión, Debian es el invitado y VirtualBox es el hipervisor de tipo 2.
 
 | Técnica | Función |
 | --- | --- |
@@ -382,11 +244,10 @@ La <u>virtualización</u> abstrae recursos físicos. Una VM (Virtual Machine) di
 | IOMMU | Control DMA y asignación directa de dispositivos. |
 | virtio | Controladores paravirtualizados KVM/QEMU. |
 | Emulación | Reproduce otra arquitectura o dispositivo mediante software. |
-| Contenedores | Entornos aislados que comparten núcleo. |
 
 KVM (Kernel-based Virtual Machine) integra virtualización en núcleo Linux; QEMU complementa emulación y dispositivos; libvirt administra virtualización. Hyper-V utiliza partición raíz de administración.
 
-### 6.2. Recursos, formatos y redes
+### 3.2. Recursos, formatos y redes
 
 | Concepto | Función |
 | --- | --- |
@@ -415,7 +276,7 @@ KVM (Kernel-based Virtual Machine) integra virtualización en núcleo Linux; QEM
 | Interna | Comunicación entre invitados aislados. |
 | VLAN | Segmentación lógica de red. |
 
-### 6.3. Plataformas, clúster y migración
+### 3.3. Plataformas, clúster y migración
 
 | Plataforma | Herramientas |
 | --- | --- |
@@ -441,7 +302,25 @@ KVM (Kernel-based Virtual Machine) integra virtualización en núcleo Linux; QEM
 | Balanceo | Distribuye cargas. |
 | Fault tolerance | Ejecución redundante según plataforma. |
 
-## 7. Virtualización de puestos de usuario
+### 3.4. Máquinas virtuales, contenedores y orquestación
+
+En la **virtualización a nivel de sistema operativo**, un **contenedor** ejecuta una aplicación y sus dependencias en un entorno aislado que comparte el núcleo del sistema que lo ejecuta. Una **imagen de contenedor** es el paquete a partir del cual se crean contenedores. Por ejemplo, una imagen de Nginx incluye el servidor web y los archivos que necesita para arrancar.
+
+| Tecnología o concepto | Qué hace |
+| --- | --- |
+| **VirtualBox** | Crea y ejecuta máquinas virtuales con su propio sistema operativo invitado. |
+| **Docker Engine** | Construye imágenes y ejecuta contenedores a partir de ellas. |
+| **Docker Compose** | Define y ejecuta juntos varios servicios de una aplicación, como un servidor web y una base de datos. |
+| **Podman** | Permite gestionar imágenes, contenedores y grupos de contenedores llamados pods. |
+| **Kubernetes** (K8s) | Orquesta aplicaciones en un clúster: asigna Pods a nodos y mantiene el estado declarado, como el número de réplicas. |
+| **Pod de Kubernetes** | Unidad mínima de despliegue. Agrupa uno o más contenedores que se ejecutan juntos en el mismo nodo, comparten la red del Pod y pueden compartir volúmenes. |
+| **containerd** y **CRI-O** | Entornos de ejecución que arrancan los contenedores de los Pods en cada nodo. |
+
+Una web se puede probar con **Docker** ejecutando un contenedor desde su imagen. Para desplegar tres copias en **Kubernetes**, un **Deployment** puede mantener tres Pods, cada uno con un contenedor de la web. Si desaparece un Pod, el controlador crea otro para recuperar el número deseado.
+
+Los nodos pueden ser equipos físicos o máquinas virtuales. Un mismo nodo puede alojar varios Pods. Un clúster con **containerd** puede ejecutar imágenes construidas con Docker cuando son compatibles con la plataforma del nodo. La [administración de contenedores y la arquitectura de Kubernetes](tema-03.md) se desarrollan en el tema 3 del bloque IV.
+
+### 3.5. Virtualización de puestos de usuario
 
 | Modelo | Característica |
 | --- | --- |
@@ -463,6 +342,155 @@ El connection broker selecciona y asigna escritorios o sesiones; el gateway faci
 | SPICE | Acceso gráfico a VM. |
 
 Ventajas: gestión centralizada, aprovisionamiento y acceso multidispositivo. Limitaciones: dependencia de red, latencia, recursos centrales y licencias.
+
+## 4. Políticas y sistemas de backup
+
+### 4.1. Objetivos y tipos de copia
+
+Una <u>copia de seguridad</u> (backup) conserva información recuperable frente a pérdida, corrupción o indisponibilidad. Restaurar recupera datos; recuperar servicio incluye dependencias y comprobación.
+
+| Concepto | Significado |
+| --- | --- |
+| RPO (Recovery Point Objective) | Pérdida máxima admisible de datos, expresada en tiempo. |
+| RTO (Recovery Time Objective) | Tiempo objetivo para restablecer servicio. |
+| Retención | Tiempo de conservación de versiones. |
+| Ventana de backup | Intervalo disponible para realizar copias. |
+
+| Tipo | Datos copiados | Restauración |
+| --- | --- | --- |
+| Completa | Todo el conjunto. | Última completa. |
+| Incremental | Cambios desde la copia de referencia inmediatamente anterior. | Completa y cadena de incrementales necesaria. |
+| Diferencial | Cambios desde última completa. | Completa y última diferencial. |
+| Completa sintética | Construida en repositorio con copias existentes. | Sintética y cambios posteriores necesarios. |
+
+![Cuatro días de copias completas, incrementales y diferenciales y dependencias de restauración.](../../recursos/imagenes/copias-completa-incremental-diferencial.svg)
+
+### 4.2. Consistencia, protección y retención
+
+Una copia física o lógica indica **qué se copia**. Una copia en frío o en caliente indica **si la aplicación sigue en ejecución** durante la captura. La consistencia describe **qué estado se puede recuperar**. Para capturar una instantánea coherente con una aplicación en ejecución, se coordina la captura con ella.
+
+| Modalidad | Característica |
+| --- | --- |
+| Lógica | Exporta objetos y datos interpretados por la aplicación. |
+| Física | Copia archivos, bloques o imágenes. |
+| En frío | Aplicación detenida o datos fuera de servicio. |
+| En caliente | Aplicación operativa; requiere mecanismos de consistencia. |
+| Crash-consistent | Estado equivalente al de una interrupción brusca. |
+| Application-consistent | Coordinada con la aplicación. |
+| VSS (Volume Shadow Copy Service) | Windows; coordina solicitantes, escritores y proveedores para instantáneas de volúmenes. |
+
+La política fija alcance, frecuencia, retención, ubicación, cifrado, responsables, alertas, verificación y eliminación segura.
+
+- 3-2-1: tres copias contando original, dos tipos de soporte, una copia fuera del emplazamiento.
+- 3-2-1-1-0: añade una copia aislada, offline o inmutable y objetivo de cero errores tras la verificación de las copias.
+- GFS (Grandfather-Father-Son): retención abuelo-padre-hijo, normalmente mensual, semanal y diaria.
+
+| Control | Función |
+| --- | --- |
+| Inmutabilidad | Impide modificar o borrar durante retención. |
+| Air gap | Separa copia de sistemas accesibles ordinariamente. |
+| Cifrado | Protege confidencialidad. |
+| Catálogo | Registra versiones, medios y dependencias. |
+| Verificación | Comprueba integridad y restauración. |
+
+RAID aporta redundancia frente a determinados fallos de disco según el nivel. Una copia de seguridad permite restaurar una versión anterior, por ejemplo, tras un borrado accidental.
+
+### 4.3. Medios, herramientas y continuidad
+
+| Medio | Característica |
+| --- | --- |
+| Disco | Acceso aleatorio; restauración rápida según sistema. |
+| LTO (Linear Tape-Open) | Cinta magnética de acceso secuencial; archivo y backup. |
+| Biblioteca de cintas | Automatiza carga y catalogación. |
+| Almacenamiento de objetos | Escalable; retención e inmutabilidad según servicio. |
+
+Veeam Backup & Replication, Bacula, Bareos, Commvault, Backup Exec y Data Protector son soluciones de backup. `rsync` sincroniza archivos; no equivale por sí mismo a una copia con historial. Procedimiento: inventario → selección → captura consistente → transferencia → verificación → registro y retención.
+
+BCP (Business Continuity Plan): continuidad de actividades. DRP (Disaster Recovery Plan): recuperación tecnológica tras desastre.
+
+| Emplazamiento | Preparación |
+| --- | --- |
+| Cold site | Infraestructura básica; requiere preparación. |
+| Warm site | Recursos parcialmente preparados. |
+| Hot site | Recursos operativos o listos para conmutación rápida. |
+
+## 5. Backup y recuperación de sistemas físicos y virtuales
+
+### 5.1. Copias de sistemas físicos
+
+| Concepto | Función |
+| --- | --- |
+| Copia de archivos | Recuperación selectiva. |
+| Copia de imagen | Copia de bloques o volúmenes; recuperación integral. |
+| Bare-metal recovery | Restauración completa sobre hardware sin instalación previa funcional. |
+
+### 5.2. Copias de máquinas virtuales
+
+| Concepto | Función |
+| --- | --- |
+| Agente invitado | Copia desde el sistema operativo de una VM. |
+| Backup de hipervisor | Copia de discos y metadatos mediante interfaces de virtualización. |
+| CBT (Changed Block Tracking) | Identifica bloques modificados de discos virtuales. |
+| Instant recovery | Arranque desde repositorio o mecanismo equivalente. |
+
+Según la herramienta, una copia de la VM permite recuperar la máquina completa, un disco, archivos o aplicaciones concretas. Para restaurar la máquina completa se necesitan sus discos y su configuración. Una instantánea puede servir como punto de captura para generar después una copia independiente. Los discos excluidos o el almacenamiento externo pueden requerir copias separadas.
+
+## 6. Backup y recuperación de bases de datos
+
+PITR (Point-in-Time Recovery) recupera hasta un instante objetivo mediante copia base y registros necesarios: WAL en PostgreSQL, binary log en MySQL/MariaDB, redo archivado en Oracle y registro de transacciones en SQL Server.
+
+| SGBD | Herramientas |
+| --- | --- |
+| PostgreSQL | `pg_dump`, `pg_dumpall`, `pg_restore`, `pg_basebackup`. |
+| MySQL / MariaDB | `mysqldump`, `mariadb-dump`, MariaDB Backup. |
+| Oracle | Data Pump y RMAN. |
+| SQL Server | `BACKUP DATABASE`, `BACKUP LOG`, `RESTORE`. |
+| MongoDB | `mongodump`, `mongorestore`. |
+
+### 6.1. PostgreSQL
+
+| Utilidad | Función |
+| --- | --- |
+| `pg_dump` | Copia lógica de una base. |
+| `pg_dumpall` | Todas las bases y objetos globales en script SQL. |
+| `psql` | Restaura volcados SQL de texto. |
+| `pg_restore` | Restaura formatos personalizado, tar o directorio. |
+| `pg_basebackup` | Copia física de clúster en ejecución. |
+| `pg_dump -Fc` | Exporta en formato personalizado. |
+| `pg_dump -f` | Especifica archivo de salida. |
+| `pg_restore --list` | Lista el catálogo del archivo de copia. |
+| `pg_restore -d` | Restaura en la base indicada. |
+
+Una copia lógica por sí sola no permite PITR mediante WAL.
+
+### 6.2. Oracle
+
+| Elemento | Función |
+| --- | --- |
+| `expdp` / `impdp` | Exportación e importación lógica Data Pump. |
+| `DIRECTORY` | Objeto que referencia directorio del servidor. |
+| `DUMPFILE` / `LOGFILE` | Nombre del archivo de volcado / registro de operación. |
+| `FULL`, `SCHEMAS`, `TABLES` | Alcance de exportación. |
+| `FLASHBACK_SCN` / `FLASHBACK_TIME` | Exportación mediante Flashback Query referida a SCN o instante, respectivamente. |
+| `COMPRESSION` | `NONE`, `METADATA_ONLY` (solo metadatos), `DATA_ONLY`, `ALL`; según licencia. |
+| RMAN (Recovery Manager) | Copias físicas, restauración y recuperación. |
+| `BACKUP DATABASE` / `BACKUP TABLESPACE` | Copia de base completa / de espacios de tablas mediante RMAN. |
+| `RESTORE` / `RECOVER` | Recupera archivos / aplica registros. |
+| ARCHIVELOG | Conserva redo archivado; facilita recuperación más allá de redo en línea. |
+| NOARCHIVELOG | No archiva redo de forma ordinaria. |
+
+### 6.3. MySQL, MariaDB y SQL Server
+
+`mysqldump --single-transaction` facilita exportación consistente de tablas InnoDB; no garantiza consistencia de motores no transaccionales. `--no-data` exporta estructuras; `--databases` selecciona bases y `--all-databases` todas las bases. `mysqldump -u` selecciona usuario y `-p` solicita contraseña si no se proporciona. El cliente `mysql` importa un volcado SQL. MariaDB Backup realiza copias físicas.
+
+| SQL Server | Función |
+| --- | --- |
+| Modelo simple | No admite cadena de copias del registro. |
+| Modelo completo | Admite copias del registro y recuperación temporal según cadena. |
+| Bulk-logged | Puede limitar recuperación temporal durante operaciones mínimamente registradas. |
+| COPY_ONLY | Copia completa que no altera base diferencial habitual. |
+| NORECOVERY | Deja base sin abrir para aplicar más copias. |
+| RECOVERY | Finaliza recuperación y abre base. |
 
 ## Fuentes normativas y oficiales
 
@@ -488,6 +516,12 @@ Ventajas: gestión centralizada, aprovisionamiento y acceso multidispositivo. Li
 - [libvirt: documentación](https://libvirt.org/docs.html).
 - [Proxmox VE: documentación](https://pve.proxmox.com/pve-docs/).
 - [VirtualBox: manual](https://www.virtualbox.org/manual/).
+- [Docker: contenedores e imágenes](https://docs.docker.com/get-started/docker-overview/).
+- [Docker: Docker Compose](https://docs.docker.com/compose/).
+- [Podman: documentación](https://podman.io/docs).
+- [Kubernetes: Pods](https://kubernetes.io/docs/concepts/workloads/pods/).
+- [Kubernetes: Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/).
+- [Kubernetes: entornos de ejecución de contenedores](https://kubernetes.io/docs/setup/production-environment/container-runtimes/).
 - [Microsoft Learn: Remote Desktop Services](https://learn.microsoft.com/windows-server/remote/remote-desktop-services/).
 - [Microsoft Learn: Azure Virtual Desktop](https://learn.microsoft.com/azure/virtual-desktop/).
 - [Citrix: documentación](https://docs.citrix.com/).
