@@ -164,7 +164,7 @@ Cambio de contexto: guarda y restaura estados de ejecución; tiene coste y puede
 | Text | Instrucciones del programa. |
 | Data / BSS | Datos estáticos inicializados o inicialmente a cero. |
 | Heap | Memoria de asignación dinámica. |
-| Stack | Pila de ejecución; llamadas, retornos y datos locales según ABI. |
+| Stack | Pila de ejecución con información de llamadas, retornos y datos locales. |
 
 TCB (Thread Control Block): TID, registros y estado de planificación. Modelos usuario/núcleo: muchos a uno (varios hilos de usuario por hilo del núcleo, sin paralelismo entre ellos), uno a uno (una entidad del núcleo por hilo) y muchos a muchos.
 
@@ -180,7 +180,7 @@ Suspendido: temporalmente no planificable; distinto de bloqueado. Puede asociars
 | Round Robin | Asigna intervalos de CPU (quantum) de forma rotatoria. |
 | Selfish Round Robin | Variante histórica que distingue procesos nuevos y aceptados; los nuevos acumulan prioridad hasta alcanzar el umbral de admisión y los aceptados se planifican por turno. |
 | Prioridades | Selecciona según prioridad; puede ser preventivo o no. |
-| Colas multinivel | Separa clases de tareas; con realimentación pueden cambiar de cola. |
+| Colas multinivel | Separa clases de tareas. Las colas fijas mantienen la asignación y las de realimentación permiten cambiar de cola. |
 
 | Nivel de planificación | Función |
 | --- | --- |
@@ -188,9 +188,9 @@ Suspendido: temporalmente no planificable; distinto de bloqueado. Puede asociars
 | Medio plazo | Regula suspensión y reanudación, tradicionalmente vinculadas al intercambio. |
 | Corto plazo | Selecciona una tarea preparada para ejecutarse. |
 
-Dispatcher: materializa la planificación mediante cambio de contexto y transferencia de control. FCFS: posible efecto convoy; SJF: puede perjudicar tareas largas. Colas multinivel fijas: sin migración; con realimentación: permiten cambiar de cola.
+Dispatcher: materializa la planificación mediante cambio de contexto y transferencia de control. FCFS: posible efecto convoy; SJF: puede perjudicar tareas largas.
 
-Retorno = finalización − llegada; respuesta = primera ejecución − llegada; espera = retorno − tiempo de CPU (tareas sin E/S). Quantum pequeño: mejor respuesta, más cambios de contexto. Envejecimiento (aging): mitiga inanición por prioridades.
+Retorno = finalización − llegada; respuesta = primera ejecución − llegada; espera = retorno − tiempo de CPU (tareas sin E/S). Quantum pequeño: mejor respuesta, más cambios de contexto.
 
 Ejemplo: A, B y C llegan en el instante 0, con ráfagas de 5, 3 y 1 unidades de tiempo. Sin coste de cambio de contexto:
 
@@ -224,9 +224,7 @@ IPC (Inter-Process Communication): memoria compartida, tuberías, sockets, colas
 | Variable de condición | Permite esperar hasta que se cumpla una condición. |
 | Barrera | Coordina la llegada de varios participantes a un punto. |
 
-Condición de carrera: resultado dependiente de un orden de ejecución no controlado. <u>Interbloqueo</u> (deadlock): tareas que esperan indefinidamente recursos entre sí.
-
-Condiciones de Coffman: exclusión mutua, retención y espera, ausencia de expropiación y espera circular. Impedir una evita el interbloqueo clásico por recursos. Inanición: espera indefinida mientras otras tareas progresan.
+Las **condiciones de Coffman** para el interbloqueo por recursos son exclusión mutua, retención y espera, ausencia de expropiación y espera circular.
 
 **Espera circular entre dos procesos**
 
@@ -264,7 +262,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-Un semáforo binario admite los valores 0 y 1; un semáforo contador representa varias unidades disponibles. Las operaciones de espera y señalización son atómicas. Dekker, Peterson y el algoritmo de la panadería de Lamport son algoritmos clásicos de exclusión mutua. El algoritmo del banquero evita interbloqueos concediendo recursos solo si el sistema permanece en un estado seguro.
+Un semáforo binario admite los valores 0 y 1; un semáforo contador representa varias unidades disponibles. Las operaciones de espera y señalización son atómicas. Dekker, Peterson y el algoritmo de la panadería de Lamport son algoritmos clásicos de exclusión mutua.
 
 #### 2.3.1. Programación concurrente, multihilo y multiproceso
 
@@ -294,13 +292,21 @@ Resultado 1 en vez de 2: actualización perdida. Solución: mutex para todo el i
 
 | Problema | Comportamiento |
 | --- | --- |
-| Race condition | El resultado depende del orden de ejecución. |
-| Deadlock | Los participantes implicados no progresan porque esperan recursos entre sí. |
+| Race condition (condición de carrera) | El resultado depende de un orden de ejecución no controlado. |
+| Deadlock (interbloqueo) | Los participantes esperan indefinidamente recursos retenidos entre sí. |
 | Starvation (inanición) | Un participante espera indefinidamente mientras otros progresan. |
-| Livelock | Los participantes siguen actuando, pero sus reacciones impiden el progreso útil. |
-| Inversión de prioridad | Una tarea prioritaria espera un recurso de otra de menor prioridad; tareas intermedias pueden prolongar la espera. |
+| Livelock (bloqueo activo) | Los participantes siguen actuando, pero sus reacciones impiden el progreso útil. |
+| Priority inversion (inversión de prioridad) | Una tarea prioritaria espera un recurso de otra de menor prioridad; tareas intermedias pueden prolongar la espera. |
 
-Equidad y aging mitigan inanición; herencia de prioridad mitiga inversión. Interbloqueo: prevención (romper condición de Coffman), evitación (estados seguros), detección y recuperación. Adquirir recursos en un orden total común elimina espera circular.
+**Inanición.** Un reparto equitativo da turno a las tareas en espera. Por ejemplo, un recurso puede asignarse por orden de llegada. En la planificación por prioridades, el envejecimiento (aging) aumenta gradualmente la prioridad de las tareas que llevan tiempo esperando la CPU.
+
+**Inversión de prioridad.** Si una tarea de alta prioridad espera un mutex retenido por otra de baja prioridad, la herencia de prioridad eleva temporalmente la prioridad de quien tiene el mutex hasta igualar la de quien espera. Así, la tarea que tiene el bloqueo puede ejecutarse por delante de las tareas de prioridad intermedia hasta liberarlo.
+
+El **interbloqueo** se puede tratar de tres formas.
+
+- **Prevención.** Se imponen reglas que impiden al menos una de las condiciones de Coffman. Por ejemplo, si todos los hilos que necesitan los recursos A y B deben adquirir primero A y después B, se elimina la espera circular entre ambos. Un hilo que ya tiene B no puede quedarse esperando A.
+- **Evitación.** El algoritmo del banquero comprueba que conceder una petición dejaría al sistema en un estado seguro. El estado es seguro si existe un orden en el que todos los procesos pueden terminar con los recursos disponibles y los que liberen los procesos anteriores, teniendo en cuenta sus necesidades máximas. Si el estado resultante sería inseguro, se aplaza la petición.
+- **Detección y recuperación.** El sistema analiza qué recursos tiene y espera cada proceso para detectar interbloqueos. Si detecta uno, puede finalizar un proceso implicado para liberar sus recursos y permitir que otros continúen.
 
 #### 2.3.3. Productor-consumidor y búfer limitado
 
@@ -420,7 +426,7 @@ Ruta absoluta: desde raíz; relativa: desde directorio actual u otra base. Enlac
 
 ### 4.1. Evolución y arquitectura
 
-Windows 9x: familia histórica basada en DOS. Windows NT: base de clientes y servidores modernos; núcleo híbrido, multitarea preventiva, memoria virtual y protección de espacios de direcciones.
+Windows NT es la base de clientes y servidores modernos de Windows. Su núcleo es híbrido y utiliza multitarea preventiva, memoria virtual y protección de espacios de direcciones.
 
 | Familia | Características |
 | --- | --- |
@@ -478,11 +484,11 @@ Ejecutivo: gestores de objetos, memoria, procesos/hilos, E/S y seguridad. Núcle
 | Fluent Design / WinUI | Lenguaje de diseño y tecnología de interfaz de Windows moderno; no son el núcleo ni todo el escritorio. |
 | WSL | Subsistema de Windows para ejecutar entornos Linux. |
 
-WSL (Windows Subsystem for Linux) 1: traducción de llamadas Linux; WSL 2: núcleo Linux en máquina virtual ligera. `wsl -l -v`: distribuciones y versiones. HAL abstrae hardware; VFS, sistemas de archivos.
+WSL (Windows Subsystem for Linux) 1 traduce llamadas al sistema de Linux. WSL 2 ejecuta un núcleo Linux en una máquina virtual ligera. `wsl -l -v` muestra las distribuciones instaladas y sus versiones de WSL.
 
 ### 4.2. Arranque, procesos y servicios
 
-UEFI: Windows Boot Manager lee BCD (Boot Configuration Data) y ejecuta el cargador, que carga núcleo y controladores de arranque. BIOS: mecanismo inicial distinto. Después se crean procesos del sistema, servicios y sesión.
+En el arranque moderno, Windows Boot Manager lee la configuración de BCD (Boot Configuration Data) y ejecuta `winload.efi` en UEFI o `winload.exe` en BIOS. Este programa carga el núcleo y los controladores de arranque. Después arrancan los procesos y servicios del sistema.
 
 | Componente | Función |
 | --- | --- |
@@ -497,7 +503,7 @@ UEFI: Windows Boot Manager lee BCD (Boot Configuration Data) y ejecuta el cargad
 
 SCM (Service Control Manager): servicios automáticos, manuales o condicionados. Administrador de tareas: procesos y consumo. `pagefile.sys`: respaldo de memoria comprometida y diagnóstico; `hiberfil.sys`: hibernación e inicio rápido cuando procede.
 
-NT anterior a Vista: NTLDR y `boot.ini`. Moderno: Boot Manager/BCD, `winload.exe` o `winload.efi` (carga), `winresume` (reanuda hibernación). `svchost.exe`: aloja servicios implementados como bibliotecas, en distintas instancias.
+Las versiones de Windows NT anteriores a Vista utilizaban NTLDR y `boot.ini`. `winresume` reanuda el equipo tras hibernar y `svchost.exe` aloja servicios implementados como bibliotecas.
 
 | Rol de Windows Server | Función |
 | --- | --- |
@@ -508,7 +514,7 @@ NT anterior a Vista: NTLDR y `boot.ini`. Moderno: Boot Manager/BCD, `winload.exe
 | Print and Document Services | Servicios de impresión. |
 | IIS | Servidor web y plataforma de alojamiento de aplicaciones. |
 
-Server Core es una opción de instalación sin el escritorio completo. Nano Server se orienta actualmente a imágenes de contenedor, no a una instalación general equivalente a Server Core. Windows Server 2025 pertenece a la familia NT de servidor.
+Server Core es una opción de instalación sin el escritorio completo. Nano Server se orienta a imágenes de contenedor.
 
 #### 4.2.1. Estados y planificación de hilos en Windows NT
 
@@ -573,15 +579,6 @@ flowchart TD
 
 Flechas continuas: ciclo principal; discontinuas: transiciones posibles. Planificación preventiva por prioridad de hilo; reparto de intervalos entre listos de igual prioridad. Suspensión mediante contador ≠ Standby/Transition. «No responde» no es un estado del planificador.
 
-Consulta de estados de hilos con PowerShell y CIM en Windows:
-
-```powershell
-Get-CimInstance -ClassName Win32_Thread |
-    Select-Object ProcessHandle, Handle, ThreadState, ThreadWaitReason
-```
-
-`ProcessHandle` identifica el proceso y `Handle` el hilo en esta clase. `ThreadWaitReason` es significativo cuando el hilo está en espera. Los valores pueden cambiar entre consultas.
-
 ### 4.3. Directorios y rutas de Windows
 
 ```text
@@ -611,7 +608,7 @@ Esquema habitual de una instalación de Windows de 64 bits; las ubicaciones, nom
 | --- | --- |
 | Windows | Archivos del sistema operativo. |
 | `System32` | Binarios y bibliotecas nativos del sistema; en Windows x64 incluye componentes de 64 bits. |
-| `SysWOW64` | Componentes de compatibilidad de 32 bits en Windows x64. WoW64 permite ejecutar aplicaciones de 32 bits, pero no cargar una DLL de arquitectura distinta dentro de un mismo proceso. Los procesos de arquitecturas diferentes pueden comunicarse mediante IPC o RPC. |
+| `SysWOW64` | Componentes de 32 bits de la capa de compatibilidad WoW64 en Windows x64. |
 | `WinSxS` | Almacén de componentes del sistema. |
 | `Program Files` | Aplicaciones; habitualmente nativas en Windows x64. |
 | `Program Files (x86)` | Aplicaciones de 32 bits en Windows x64. |
@@ -680,7 +677,7 @@ flowchart TD
 
 FAT32 admite archivos de hasta **4 GiB − 1 B**. El límite de volumen depende del tamaño de clúster, sector, implementación y herramienta de formateo; no debe confundirse con el límite de archivo ni con una restricción de una utilidad concreta. FAT no proporciona las ACL ni el journaling de NTFS.
 
-exFAT: almacenamiento extraíble e intercambio; mapa de asignación, archivos mayores que el límite FAT32. Volumen recomendado hasta aproximadamente 512 TB según tamaño de clúster y estructura; distinguir de límites teóricos y de implementación.
+exFAT se usa en almacenamiento extraíble e intercambio de archivos. Utiliza un mapa de asignación y admite archivos que superan el límite de FAT32.
 
 | Sistema de archivos | Windows | macOS | Linux |
 | --- | --- | --- | --- |
@@ -744,7 +741,7 @@ flowchart TD
 
 NTFS admite listas de control de acceso, enlaces duros, puntos de reanálisis, archivos dispersos, compresión y EFS (Encrypting File System) según las características del entorno. EFS cifra archivos mediante claves vinculadas a usuarios; BitLocker cifra volúmenes y no sustituye los permisos de acceso.
 
-Datos pequeños: atributos residentes en MFT; mayores: normalmente no residentes, con referencias a clústeres. Journaling: consistencia de metadatos, no copia de seguridad.
+Los datos pequeños pueden estar en atributos residentes de la MFT. Los mayores se suelen almacenar fuera de ella, con referencias a sus clústeres.
 
 #### 4.4.3. ReFS y otros sistemas
 
@@ -980,7 +977,6 @@ SFC con `/verifyonly` verifica sin reparar y requiere una consola elevada. DISM 
 | `arp -a` | Caché ARP. |
 | `arp -d 192.0.2.10` | Elimina la entrada ARP indicada en Windows, con permisos adecuados; puede aprenderse de nuevo al comunicarse. |
 | `net use` | Conexiones a recursos compartidos. |
-| `net accounts` | Consulta o modifica las directivas de contraseñas y de cuentas locales según opciones. |
 | `net share` | Recursos compartidos del equipo. |
 | `net session` | Consulta sesiones SMB del servidor, según permisos. |
 | `netsh` | Consulta y configura componentes de red. |
@@ -1107,6 +1103,8 @@ Get-NetIPConfiguration
 
 Los cmdlets dependen de los módulos disponibles, la edición y el entorno.
 
+Los gestores de paquetes de Windows incluyen WinGet, Chocolatey y Scoop. `winget list` consulta las aplicaciones detectadas.
+
 #### 4.8.3. Sintaxis y automatización
 
 | Elemento | Uso |
@@ -1147,19 +1145,6 @@ Get-ADUser -Filter 'Enabled -eq $true' -Properties Department |
 Get-ADDomain | Select-Object PDCEmulator, RIDMaster, InfrastructureMaster
 Get-ADForest | Select-Object SchemaMaster, DomainNamingMaster
 ```
-
-La automatización masiva debe revisar primero las entradas y alcance. Un CSV de práctica puede contener únicamente las columnas Nombre y Departamento, sin contraseñas.
-
-```powershell
-$usuarios = Import-Csv -Path .\usuarios.csv
-foreach ($usuario in $usuarios) {
-    Write-Output "$($usuario.Nombre): $($usuario.Departamento)"
-}
-```
-
-El script enumera los datos sin crear ni eliminar cuentas. Para crear usuarios de forma autorizada, se pueden emplear `New-ADUser` o `New-LocalUser` y solicitar la contraseña mediante `Read-Host` `-AsSecureString`. No se deben almacenar contraseñas en CSV ni deshabilitar la confirmación de cambios masivos como práctica ordinaria.
-
-Los gestores de paquetes de Windows incluyen WinGet, Chocolatey y Scoop; se distinguen de Windows Installer y de los formatos MSI/MSIX. `winget list` consulta aplicaciones detectadas. Sysprep `/generalize` prepara una imagen Windows para reutilización eliminando información específica de la instalación.
 
 ## 5. Sistemas Unix y Linux
 
@@ -1361,15 +1346,15 @@ La información de cuentas también puede proceder de servicios de red. `/var/lo
 | Inicio de sesión y shell | `/etc/profile`, `~/.profile`, `~/.bash_profile`, `~/.bashrc`, `~/.bash_history`; el archivo global bashrc depende de distribución. |
 | Creación de usuarios | `/etc/skel`, `/etc/login.defs`, `/etc/default/useradd`; PASS_MAX_DAYS configura la duración máxima predeterminada de contraseñas de cuentas nuevas en herramientas compatibles. |
 | Límites | `/etc/security/limits.conf`, `/etc/security/limits.d/`. |
-| Paquetes Debian | `/etc/apt/sources.list`, `/etc/apt/sources.list.d/`, `/var/lib/apt/lists/`, `/var/cache/apt/archives/`. |
+| Repositorios APT | `/etc/apt/sources.list`, `/etc/apt/sources.list.d/`. |
 | Paquetes RPM | `/etc/yum.repos.d/`. |
 | Arranque clásico | `/etc/inittab`, `/etc/init.d/`, directorios rcN.d según distribución. |
 | systemd | `/etc/systemd/system/`, `/usr/lib/systemd/system/` o `/lib/systemd/system/`. |
 | Tareas programadas | `/etc/cron.d/`, `/etc/cron.daily/`, `/etc/anacrontab`; las rutas de `crontab` de usuario dependen de implementación. |
 | Red | `/etc/network/interfaces` (ifupdown), `/etc/netplan/` (Netplan), `/etc/NetworkManager/` (NetworkManager). |
 | Parámetros del núcleo | `/etc/sysctl.conf` y `/etc/sysctl.d/`. |
-| Cliente SSH | `/etc/ssh/ssh_config`, `~/.ssh/config`, `~/.ssh/known_hosts`. |
-| Servidor SSH | `/etc/ssh/sshd_config`, `~/.ssh/authorized_keys` del usuario de destino. |
+| Cliente SSH | `/etc/ssh/ssh_config`, `~/.ssh/config` y `~/.ssh/known_hosts` para identificar servidores conocidos. |
+| Acceso SSH por clave | `~/.ssh/authorized_keys` del usuario de destino contiene las claves públicas autorizadas. |
 | Montajes actuales | `/proc/self/mounts` y, tradicionalmente, `/etc/mtab`. |
 
 | Archivo virtual | Información o comportamiento |
@@ -1382,8 +1367,6 @@ La información de cuentas también puede proceder de servicios de red. `/var/lo
 | `/dev/null` | Descarta escrituras; las lecturas devuelven fin de archivo. |
 | `/dev/zero` | Las lecturas generan bytes cero. |
 | `/dev/random` y `/dev/urandom` | Fuentes de bytes aleatorios del núcleo. |
-
-Las rutas de configuración de servicios específicos (Apache, bases de datos, Samba, Docker y automatización) dependen de la distribución. Las claves privadas SSH deben protegerse; authorized_keys contiene claves públicas autorizadas y known_hosts identifica servidores conocidos.
 
 ### 5.5. Sistemas de archivos Unix y Linux
 
@@ -1422,7 +1405,7 @@ Los enlaces duros ordinarios no cruzan sistemas de archivos y normalmente no se 
 | ext3 | Añade journaling a la familia ext. |
 | ext4 | Extensiones, asignación retardada, mejoras de escalabilidad y diario. |
 
-ext4: grupos de bloques, mapas de bits, tablas de inodos. Modos de diario: journal, ordered, writeback (distinto tratamiento de datos/metadatos). Ordered ordena determinadas escrituras de datos antes de confirmar metadatos.
+ext4 organiza el espacio en grupos de bloques con mapas de bits y tablas de inodos.
 
 **Organización simplificada de ext4**
 
@@ -1603,7 +1586,7 @@ La máscara de una ACL limita los permisos efectivos de usuarios nombrados y gru
 
 ### 5.8. Shell y comandos Unix/Linux
 
-En Bash, `$PWD` contiene el directorio de trabajo actual y `pwd` muestra su ruta. `cat fichero` envía el contenido a la salida estándar; una tubería a `wc -l` cuenta los caracteres de fin de línea. `wc -l fichero` realiza directamente ese recuento. En GNU find, `find . -type f -mtime -3` selecciona archivos modificados hace menos de tres periodos completos de 24 horas; `find . -type d -perm -0002` selecciona directorios con el bit de escritura para otros activado, independientemente de los demás bits.
+En Bash, `$PWD` contiene la ruta del directorio de trabajo actual y `pwd` la muestra. `wc -l fichero` cuenta directamente los caracteres de fin de línea, al igual que `cat fichero | wc -l`.
 
 Shell: intérprete de órdenes. sh: interfaz histórica/POSIX según implementación; Bash, Dash, Zsh, Ksh y Fish difieren. Ejemplos con Bash/GNU/Linux; opciones GNU no universales en Unix/POSIX.
 
@@ -1648,7 +1631,9 @@ find ./practica -type f -name '*.txt'
 
 El ejemplo crea dos archivos de práctica si no existen; cp puede sobrescribir la copia existente. No se emplea sudo. Evitar rm recursivo sobre rutas desconocidas; un borrado desde la terminal no suele pasar por la papelera.
 
-En find, `-name` usa patrones glob; `-regex` utiliza expresiones regulares según implementación. Ejemplo no destructivo: `find ./practica -type f -name '*.txt' -exec stat {} \;`.
+En `find`, `-name` usa patrones glob y `-regex` utiliza expresiones regulares según la implementación. `find ./practica -type f -name '*.txt' -exec stat {} \;` muestra los metadatos de cada archivo de texto encontrado.
+
+En GNU `find`, `find . -type f -mtime -3` selecciona archivos modificados hace menos de tres periodos completos de 24 horas. `find . -type d -perm -0002` selecciona directorios con el bit de escritura para otros activado, independientemente de los demás bits.
 
 #### 5.8.2. Texto, búsqueda y filtrado
 
@@ -1673,7 +1658,6 @@ En find, `-name` usa patrones glob; `-regex` utiliza expresiones regulares segú
 | `paste` / `join` | Combina columnas o registros por un campo común (join requiere orden adecuado). |
 | `split` | Divide archivos por líneas o tamaño. |
 | `iconv` | Convierte codificaciones de caracteres. |
-| `vi` | Editor modal: i inserta, Esc vuelve a modo normal, :wq guarda y sale, :q! sale sin guardar. |
 
 ```bash
 printf '%s\n' rojo azul rojo |
@@ -1878,7 +1862,7 @@ flowchart TD
 
 T y t: paradas distintas; I y X no son etapas ordinarias de tareas de usuario. Flecha discontinua: recogida automática. Zombi: terminado, conserva información de salida hasta `wait`/`waitpid` o recogida automática. Huérfano: pierde padre, adoptado por PID 1 o subreaper; puede seguir ejecutándose.
 
-`ps` R: ejecutándose o preparada. SIGKILL pendiente no garantiza terminación inmediata en espera no interrumpible.
+SIGKILL pendiente no garantiza terminación inmediata en espera no interrumpible.
 
 ```bash
 ps -ef
@@ -1897,7 +1881,7 @@ vmstat 1 3
 | SHR | Estimación de memoria compartida en top. |
 | TIME / TIME+ | Tiempo acumulado de CPU. |
 
-La columna STAT de `ps` puede añadir indicadores al código principal, como l (multihilo), s (líder de sesión) o + (grupo en primer plano). `ps -eo pid,ppid,stat,comm` consulta estados de procesos y `ps -eLo pid,tid,stat,comm` consulta los de hilos. `ps -eLf` incluye hilos; `lsof -p PID` consulta recursos abiertos de un proceso autorizado. Otras herramientas: watch (repite una consulta), time (mide duración), iostat (estadísticas de utilización de CPU y entrada/salida de dispositivos), lsmod (módulos cargados), modinfo (información de módulo), modprobe (carga o retira módulos con autorización), sysctl (consulta o cambia parámetros del núcleo).
+En `ps`, la columna STAT puede añadir indicadores al código principal. `ps -eo pid,ppid,stat,comm` muestra los estados de los procesos y `ps -eLo pid,tid,stat,comm` los de sus hilos. `watch` repite consultas, `time` mide su duración e `iostat` muestra estadísticas de CPU y E/S. `lsmod` lista módulos del núcleo, `modinfo` muestra sus datos, `modprobe` permite cargarlos o retirarlos y `sysctl` consulta o configura parámetros del núcleo.
 
 #### 5.8.7. Servicios, registros y paquetes
 
@@ -1970,7 +1954,7 @@ Los comandos de impresión CUPS incluyen lp o lpr (envío), lpstat o lpq (estado
 | `scp` / `sftp` | Transferencia de archivos sobre mecanismos SSH compatibles. |
 | `hostname` / `hostnamectl` | Consulta nombre o gestiona propiedades en entornos compatibles. |
 
-En OpenSSH, `scp informe.txt alumno@servidor.example:/home/alumno/` copia un archivo local a un destino remoto con permisos adecuados. `scp alumno@origen.example:/tmp/informe.txt alumno@destino.example:/tmp/` copia entre dos equipos remotos; el recorrido de datos y el protocolo dependen de la versión y las opciones. `-r` copia directorios recursivamente. Desde OpenSSH 9.0 se utiliza SFTP por defecto y `-O` selecciona el protocolo SCP histórico.
+En OpenSSH, `scp informe.txt alumno@servidor.example:/home/alumno/` copia un archivo local a un destino remoto con permisos adecuados. `-r` copia directorios recursivamente. Desde OpenSSH 9.0, `scp` utiliza SFTP por defecto.
 
 ifconfig, route, arp y netstat son herramientas tradicionales de net-tools; en Linux moderno se prefieren ip y ss. `netstat -nr` presenta la tabla de encaminamiento con direcciones numéricas (`-n`) y rutas (`-r`). En los sistemas Linux que utilizan ifupdown o scripts de red históricos compatibles, `ifdown eth0` desactiva la interfaz y `ifup eth0` la activa; no son los comandos universales de NetworkManager. `iw dev wlan0 info` consulta información de la interfaz inalámbrica y `iw dev wlan0 link` consulta su estado de asociación. La configuración de red depende de distribución y gestor utilizado.
 
@@ -2118,21 +2102,21 @@ Dalvik: entorno histórico anterior a ART. Aplicaciones con identidad y espacio 
 | `/data` | Datos de usuarios y aplicaciones. |
 | `/storage/emulated/0` | Vista habitual de almacenamiento compartido del usuario principal. |
 
-Particiones dinámicas posibles; ext4/F2FS según dispositivo, EROFS de solo lectura para imágenes del sistema. FBE (File-Based Encryption): datos disponibles antes/después del desbloqueo según configuración. Acceso privado y compartido sujeto a políticas.
+Android puede usar ext4 y F2FS según el dispositivo. El cifrado basado en archivos (FBE) permite proteger datos con claves distintas, algunas disponibles solo tras el desbloqueo.
 
-ADB (Android Debug Bridge): desarrollo y diagnóstico en dispositivos autorizados. `adb devices`: lista dispositivos; `adb shell`: shell remota. Habilitar depuración solo cuando proceda.
+ADB (Android Debug Bridge) permite desarrollar y diagnosticar aplicaciones en dispositivos autorizados. `adb devices` lista dispositivos, `adb shell` abre una shell remota y `adb install` instala un APK. `adb push` copia del ordenador al dispositivo y `adb pull` del dispositivo al ordenador.
 
 | Componente de un APK | Finalidad |
 | --- | --- |
 | AndroidManifest.xml | Declara componentes, permisos y requisitos. |
-| classes.dex / classes2.dex, etc. | Código DEX; puede existir más de un archivo. |
+| classes.dex | Código DEX de la aplicación. |
 | res/ y resources.arsc | Recursos y tabla compilada de recursos. |
 | assets/ | Archivos incluidos para acceso por la aplicación. |
-| lib/ | Bibliotecas nativas por ABI, cuando existen. |
+| lib/ | Bibliotecas nativas, si la aplicación las incluye. |
 
-Android SDK: herramientas de desarrollo; Android Studio: IDE; Kotlin/Java: lenguajes; Jetpack Compose: interfaz declarativa. ADB autorizado: `adb install` APK, `adb push` ordenador → dispositivo, `adb pull` inverso. SQLite: base de datos embebida, no sistema de archivos.
+Android SDK reúne las herramientas de desarrollo. Android Studio es el IDE habitual y Kotlin y Java son lenguajes de desarrollo. Jetpack Compose se utiliza para interfaces declarativas y SQLite para bases de datos embebidas.
 
-NDK (Native Development Kit): componentes C/C++ y bibliotecas nativas por arquitectura; útil en juegos, simulaciones y cálculo intensivo. JNI (Java Native Interface): acceso a código nativo desde Java/Kotlin. NDK complementa al SDK.
+NDK (Native Development Kit) complementa al SDK con herramientas para desarrollar componentes nativos en C y C++. JNI (Java Native Interface) permite llamar a ese código desde Java o Kotlin.
 
 ### 7.3. iOS y iPadOS
 
@@ -2183,8 +2167,6 @@ UIKit/SwiftUI (declarativo): interfaces; Foundation: tipos y servicios básicos;
 
 | Plataforma | Características |
 | --- | --- |
-| Android | Núcleo Linux, ecosistema de fabricantes y aplicaciones APK. |
-| iOS / iPadOS | XNU, APFS, integración de hardware y software Apple. |
 | HarmonyOS | Familia de sistemas de Huawei cuya arquitectura y compatibilidad dependen de la generación y edición. |
 | Windows Phone / Windows 10 Mobile | Plataformas históricas de Microsoft, ya fuera del desarrollo ordinario. |
 
@@ -2197,7 +2179,7 @@ MDM (Mobile Device Management): dispositivos/políticas; MAM (Mobile Application
 | COPE | Dispositivo corporativo con uso personal permitido. |
 | COBO | Dispositivo corporativo destinado solo al trabajo. |
 
-La administración debe distinguir datos personales y corporativos y respetar los controles aplicables. Microsoft Intune y Samsung Knox son ejemplos de plataformas o familias de soluciones de gestión móvil. Symbian, BlackBerry OS, Windows Phone y Firefox OS son referencias históricas; Sailfish OS, KaiOS y otros sistemas responden a mercados y generaciones diferentes.
+La administración debe distinguir datos personales y corporativos y respetar los controles aplicables. Microsoft Intune y Samsung Knox son ejemplos de plataformas o familias de soluciones de gestión móvil. Symbian, BlackBerry OS y Firefox OS son referencias históricas; Sailfish OS y KaiOS son otras plataformas móviles.
 
 ## Fuentes normativas y oficiales
 
@@ -2243,7 +2225,6 @@ La administración debe distinguir datos personales y corporativos y respetar lo
 - [Microsoft Learn — Módulo ActiveDirectory](https://learn.microsoft.com/en-us/powershell/module/activedirectory/).
 - [Microsoft Learn — Características retiradas de Windows](https://learn.microsoft.com/en-us/windows/whats-new/removed-features).
 - [Microsoft Learn — WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/).
-- [Microsoft Learn — Sysprep](https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/sysprep--system-preparation--overview).
 - [Netfilter — nftables y puntos de procesamiento](https://wiki.netfilter.org/wiki-nftables/index.php/Netfilter_hooks).
 - [Android Developers — APK Analyzer](https://developer.android.com/tools/apkanalyzer).
 - [Android Developers: Native Development Kit](https://developer.android.com/ndk/guides).
