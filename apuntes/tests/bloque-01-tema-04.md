@@ -8,91 +8,91 @@
 
 - a) Jerarquía, desconcentración y descentralización.
 - b) Accesibilidad, interoperabilidad y reutilización.
-- c) Mérito, capacidad y publicidad.
-- d) Confidencialidad, integridad y disponibilidad.
+- c) Confidencialidad, integridad y disponibilidad.
+- d) Mérito, capacidad y publicidad.
 
 **2.** ¿Cuál es la duración general del permiso por nacimiento de cada progenitor conforme al artículo 49 EBEP, en la redacción del RDL 42/2026, para hechos causantes sujetos íntegramente a esa regulación?
 
-- a) Veinte semanas.
+- a) Veintidós semanas.
 - b) Diecinueve semanas.
 - c) Dieciséis semanas.
-- d) Veintidós semanas.
+- d) Veinte semanas.
 
 **3.** El acceso a un cuerpo o escala de un grupo o subgrupo superior constituye:
 
-- a) Promoción interna horizontal.
-- b) Carrera horizontal.
-- c) Promoción interna vertical.
-- d) Redistribución de efectivos.
+- a) Carrera horizontal.
+- b) Promoción interna vertical.
+- c) Redistribución de efectivos.
+- d) Promoción interna horizontal.
 
 **4.** ¿Cuál es el procedimiento normal de provisión de puestos de trabajo del personal funcionario de carrera?
 
-- a) Libre designación.
-- b) Comisión de servicios.
-- c) Adscripción provisional.
+- a) Comisión de servicios.
+- b) Adscripción provisional.
+- c) Libre designación.
 - d) Concurso.
 
 **5.** Por hospitalización de un familiar de segundo grado, conforme al artículo 48.a EBEP, corresponden:
 
-- a) Cinco días hábiles.
-- b) Tres días hábiles.
-- c) Dos días hábiles.
+- a) Tres días hábiles.
+- b) Dos días hábiles.
+- c) Cinco días hábiles.
 - d) Cuatro días hábiles.
 
 **6.** Para la excedencia voluntaria por interés particular, el artículo 89.2 EBEP exige con carácter general servicios efectivos durante los:
 
-- a) Dos años inmediatamente anteriores.
+- a) Diez años inmediatamente anteriores.
 - b) Tres años inmediatamente anteriores.
 - c) Cinco años inmediatamente anteriores.
-- d) Diez años inmediatamente anteriores.
+- d) Dos años inmediatamente anteriores.
 
 **7.** Según el artículo 32 de la Ley 19/2013, las infracciones muy graves de buen gobierno y sus sanciones prescriben a los:
 
-- a) Tres años.
-- b) Seis años.
-- c) Dos años.
-- d) Cinco años.
+- a) Seis años.
+- b) Cinco años.
+- c) Tres años.
+- d) Dos años.
 
 **8.** Señale la opción correcta sobre los acuerdos del artículo 38 EBEP:
 
-- a) Son directamente aplicables sin aprobación del órgano de gobierno en todo caso.
-- b) Regulan materias cuya aprobación corresponde al órgano administrativo firmante sin intervención del órgano de gobierno.
-- c) No pueden versar sobre condiciones de trabajo.
-- d) Requieren aprobación expresa y formal del órgano de gobierno competente.
+- a) Regulan materias cuya aprobación corresponde al órgano administrativo firmante sin intervención del órgano de gobierno.
+- b) No pueden versar sobre condiciones de trabajo.
+- c) Requieren aprobación expresa y formal del órgano de gobierno competente.
+- d) Son directamente aplicables desde la firma, sin aprobación del órgano de gobierno.
 
 **9.** Según el RD 364/1995, la consolidación ordinaria del grado personal exige desempeñar puestos del nivel correspondiente durante:
 
-- a) Tres años continuados o cinco con interrupción.
-- b) Un año continuado o dos con interrupción.
-- c) Dos años continuados o tres con interrupción.
+- a) Un año continuado o dos con interrupción.
+- b) Dos años continuados o tres con interrupción.
+- c) Tres años continuados o cinco con interrupción.
 - d) Dos años ininterrumpidos, sin cómputo de periodos interrumpidos.
 
 **10.** Una persona ha renunciado a la condición de funcionario y su renuncia ha sido aceptada. Señale la consecuencia respecto de un posible nuevo ingreso.
 
-- a) Impide definitivamente el ingreso en cualquier Administración.
+- a) Permite reingresar sin participar en un procedimiento de selección.
 - b) Obliga a esperar cinco años.
-- c) Permite reingresar automáticamente sin selección.
-- d) No impide volver a ingresar mediante el procedimiento selectivo correspondiente.
+- c) No impide volver a ingresar mediante el procedimiento selectivo correspondiente.
+- d) Impide definitivamente el ingreso en cualquier Administración.
 
 **11.** Según el artículo 8 EBEP, ¿cuál de estas figuras NO constituye una de las cuatro clases de empleados públicos enumeradas?
 
 - a) Personal eventual.
-- b) Personal directivo profesional.
-- c) Funcionario interino.
-- d) Personal laboral.
+- b) Personal laboral.
+- c) Personal directivo profesional.
+- d) Funcionario interino.
 
 **12.** En el procedimiento disciplinario por faltas graves y muy graves, el artículo 98 EBEP exige:
 
 - a) Identidad obligatoria de instructor y órgano sancionador.
-- b) Ausencia de audiencia al interesado.
-- c) Separación de la fase instructora y la sancionadora, encomendadas a órganos distintos.
+- b) Separación de la fase instructora y la sancionadora, encomendadas a órganos distintos.
+- c) Ausencia de audiencia al interesado.
 - d) Resolución directa sin procedimiento previo.
 
 **13.** Un empleado público accede a un nuevo puesto incompatible y no ejerce la opción dentro del plazo de toma de posesión. Según el artículo 10 de la Ley 53/1984:
 
-- a) Se entiende que opta por el puesto anterior.
-- b) Se autoriza automáticamente la compatibilidad.
-- c) Pierde ambos puestos por no haber ejercitado la opción.
+- a) Pierde ambos puestos por no haber ejercitado la opción.
+- b) Se entiende que opta por el puesto anterior.
+- c) La compatibilidad entre los puestos se entiende autorizada por silencio.
 - d) Se entiende que opta por el nuevo puesto.
 
 **14.** La condición de funcionario de carrera se adquiere tras superar el proceso selectivo, publicar el nombramiento, acatar el ordenamiento y:
@@ -104,87 +104,87 @@
 
 **15.** Señale el requisito que NO es obligatorio en una solicitud de acceso a la información pública conforme al artículo 17 de la Ley 19/2013.
 
-- a) La motivación de la solicitud.
-- b) La identidad del solicitante.
+- a) La identidad del solicitante.
+- b) La motivación de la solicitud.
 - c) La información solicitada.
 - d) Una dirección de contacto.
 
 **16.** Con carácter básico, ¿cuántos días hábiles de vacaciones retribuidas corresponden por año natural completo de servicio?
 
-- a) 22.
-- b) 20.
-- c) 23.
-- d) 30.
+- a) 30.
+- b) 22.
+- c) 20.
+- d) 23.
 
 **17.** Los programas temporales del artículo 10 EBEP pueden durar tres años y ampliarse por las leyes de función pública hasta:
 
-- a) Seis meses más.
-- b) Dieciocho meses más.
+- a) Dieciocho meses más.
+- b) Veinticuatro meses más.
 - c) Doce meses más.
-- d) Veinticuatro meses más.
+- d) Seis meses más.
 
 **18.** Por volumen o complejidad de la información, previa notificación al solicitante, el plazo del artículo 20 puede ampliarse:
 
-- a) Otro mes.
+- a) Hasta seis meses.
 - b) Otros tres meses.
-- c) Quince días hábiles.
-- d) Hasta seis meses.
+- c) Otro mes.
+- d) Quince días hábiles.
 
 **19.** Según el artículo 13 EBEP, las condiciones de empleo del personal directivo profesional:
 
 - a) No son materia de negociación colectiva a efectos del Estatuto.
-- b) Se negocian en la Mesa General con la representación del personal.
-- c) Se fijan mediante el convenio colectivo general del personal laboral.
-- d) Son idénticas a las del personal eventual.
+- b) Son idénticas a las del personal eventual.
+- c) Se negocian en la Mesa General con la representación del personal.
+- d) Se fijan mediante el convenio colectivo general del personal laboral.
 
 **20.** Las resoluciones de compatibilidad para actividades públicas o privadas se inscriben en:
 
-- a) El Registro Civil.
-- b) Los registros de personal correspondientes.
-- c) El Registro Mercantil en todo caso.
+- a) El Registro Mercantil.
+- b) El Registro Civil.
+- c) Los registros de personal correspondientes.
 - d) El registro de contratos del sector público.
 
-**21.** La creación, modificación y supresión de cuerpos y escalas se realiza, conforme al artículo 75 EBEP, mediante:
+**21.** Un ministerio estudia suprimir una escala de funcionarios. Seleccione el instrumento normativo exigido por el artículo 75 del EBEP.
 
-- a) Orden ministerial.
-- b) Resolución del órgano de selección.
-- c) Acuerdo de la junta de personal.
-- d) Ley.
+- a) Acuerdo de la junta de personal.
+- b) Ley.
+- c) Orden ministerial.
+- d) Resolución del órgano de selección.
 
 **22.** El plazo ordinario máximo para notificar la resolución de acceso, desde la recepción por el órgano competente, es de:
 
 - a) Un mes.
-- b) Tres meses.
-- c) Veinte días.
-- d) Diez días.
+- b) Diez días.
+- c) Tres meses.
+- d) Veinte días.
 
 **23.** Según la redacción del RDL 42/2026, ¿cuántas semanas de permiso por nacimiento corresponden con carácter general cuando existe una única persona progenitora y se aplica íntegramente la nueva regulación?
 
-- a) Treinta y cuatro.
-- b) Treinta y dos.
-- c) Veintiséis.
+- a) Treinta y dos.
+- b) Veintiséis.
+- c) Treinta y cuatro.
 - d) Cuarenta.
 
 **24.** Conforme al artículo 12 de la Ley 19/2013, ¿quién tiene derecho de acceso a la información pública?
 
-- a) Solo los ciudadanos españoles mayores de edad.
+- a) Los residentes en España con domicilio acreditado.
 - b) Todas las personas.
-- c) Solo los interesados en un procedimiento administrativo.
-- d) Los residentes en España con domicilio acreditado.
+- c) Los ciudadanos españoles mayores de edad.
+- d) Quienes acrediten la condición de interesados en un procedimiento administrativo.
 
 **25.** Según el artículo 18 EBEP, para la promoción interna a un subgrupo superior se exige, entre otros requisitos:
 
 - a) Al menos un año de servicio activo en el subgrupo inferior.
 - b) Al menos cinco años en el puesto actual.
-- c) Consolidar el nivel máximo del grupo inferior antes de participar.
-- d) Al menos dos años de servicio activo en el subgrupo inferior.
+- c) Al menos dos años de servicio activo en el subgrupo inferior.
+- d) Consolidar el nivel máximo del grupo inferior antes de participar.
 
 **26.** «Paz, justicia e instituciones sólidas» corresponde al objetivo:
 
-- a) ODS 17.
-- b) ODS 16.
+- a) ODS 16.
+- b) ODS 10.
 - c) ODS 15.
-- d) ODS 10.
+- d) ODS 17.
 
 **27.** La reclamación ante el Consejo de Transparencia y Buen Gobierno del artículo 24 tiene carácter:
 
@@ -195,185 +195,185 @@
 
 **28.** El artículo 13 de la Ley 19/2013 considera información pública:
 
-- a) Solo documentos publicados en formato electrónico.
-- b) Solo documentos generados por órganos de la AGE.
-- c) Contenidos o documentos en poder de sujetos obligados, elaborados o adquiridos en ejercicio de sus funciones, en cualquier soporte.
-- d) Cualquier dato privado de un empleado público aunque no obre en poder de la Administración.
+- a) Documentos generados por órganos de la AGE, con exclusión de los adquiridos de otras entidades.
+- b) Contenidos o documentos en poder de sujetos obligados, elaborados o adquiridos en ejercicio de sus funciones, en cualquier soporte.
+- c) Cualquier dato privado de un empleado público aunque no obre en poder de la Administración.
+- d) Documentos que ya se hayan publicado en un soporte electrónico oficial.
 
 **29.** El permiso por asuntos particulares del artículo 48.k EBEP es, sin computar días adicionales por antigüedad, de:
 
-- a) Cinco días al año.
-- b) Cuatro días al año.
-- c) Seis días al año.
-- d) Ocho días al año.
+- a) Cuatro días al año.
+- b) Ocho días al año.
+- c) Cinco días al año.
+- d) Seis días al año.
 
 **30.** En los supuestos del artículo 50.2 EBEP, las vacaciones diferidas pueden disfrutarse hasta que hayan transcurrido, desde el final del año en que se originaron:
 
 - a) Doce meses.
-- b) Dieciocho meses.
-- c) Veinticuatro meses.
-- d) Seis meses.
+- b) Veinticuatro meses.
+- c) Seis meses.
+- d) Dieciocho meses.
 
 **31.** En relación con el personal eventual, señale la afirmación INCORRECTA:
 
-- a) Su nombramiento y cese son libres.
+- a) Su condición constituye mérito para la promoción interna.
 - b) Realiza funciones de confianza o asesoramiento especial.
-- c) Su condición constituye mérito para la promoción interna.
-- d) Cesa en el puesto cuando cesa la autoridad a la que presta confianza o asesoramiento.
+- c) Cesa en el puesto cuando cesa la autoridad a la que presta confianza o asesoramiento.
+- d) Su nombramiento y cese son libres.
 
 **32.** Si no puede formalizarse el acceso en el momento de la notificación de la resolución, el artículo 22.1 establece un plazo máximo de:
 
-- a) Quince días.
+- a) Veinte días.
 - b) Diez días.
-- c) Veinte días.
-- d) Un mes.
+- c) Un mes.
+- d) Quince días.
 
 **33.** Según el artículo 97 EBEP, el plazo de prescripción de las faltas leves y de las sanciones por faltas leves es, respectivamente:
 
-- a) Un año y seis meses.
-- b) Seis meses y un año.
-- c) Seis meses y seis meses.
-- d) Un año y un año.
+- a) Seis meses y un año.
+- b) Seis meses y seis meses.
+- c) Un año y un año.
+- d) Un año y seis meses.
 
 **34.** En una unidad electoral con 80 funcionarios, ¿cuántos miembros tiene la Junta de Personal según el artículo 39 EBEP?
 
-- a) Tres.
+- a) Trece.
 - b) Nueve.
-- c) Cinco.
-- d) Trece.
+- c) Tres.
+- d) Cinco.
 
 **35.** Una entidad privada recibe 110.000 euros de subvenciones públicas durante un año. Conforme al artículo 3 de la Ley 19/2013:
 
-- a) Solo está sujeta si las subvenciones representan el 50 % de sus ingresos.
-- b) Queda excluida por ser privada.
-- c) Está sujeta al régimen de buen gobierno de altos cargos en lugar del de publicidad activa.
-- d) Está sujeta a las obligaciones de publicidad activa del capítulo II.
+- a) Está sujeta al régimen de buen gobierno de altos cargos en lugar del de publicidad activa.
+- b) Está sujeta a las obligaciones de publicidad activa del capítulo II.
+- c) Queda excluida por ser privada.
+- d) La obligación depende de que las subvenciones sean el 50 % de sus ingresos.
 
 **36.** La reserva de vacantes para personas con discapacidad establecida con carácter básico en el artículo 59 EBEP es de, al menos:
 
-- a) 5 %.
-- b) 7 %.
-- c) 10 %.
+- a) 7 %.
+- b) 10 %.
+- c) 5 %.
 - d) 2 %.
 
 **37.** Indique el intervalo de niveles aplicable al subgrupo C1 de la Administración del Estado según la disposición transitoria sexta del RDL 6/2023.
 
-- a) 11 a 22.
+- a) 20 a 26.
 - b) 14 a 18.
-- c) 20 a 26.
-- d) 16 a 22.
+- c) 16 a 22.
+- d) 11 a 22.
 
 **38.** De las circunstancias enumeradas, seleccione la que sí constituye causa de inadmisión conforme al artículo 18 de la Ley 19/2013.
 
-- a) Que el solicitante no motive su petición.
-- b) Que resulte necesaria una acción previa de reelaboración.
-- c) Que el solicitante sea extranjero.
-- d) Que se solicite acceso en formato no electrónico.
+- a) Que el solicitante sea extranjero.
+- b) Que se solicite acceso en formato no electrónico.
+- c) Que el solicitante no motive su petición.
+- d) Que resulte necesaria una acción previa de reelaboración.
 
 **39.** En servicios especiales, el funcionario percibe, con carácter general:
 
-- a) Las retribuciones del cargo que desempeñe y los trienios reconocidos.
+- a) Las retribuciones completas de ambos puestos.
 - b) El sueldo del puesto de origen en lugar de las retribuciones del cargo.
-- c) Solo el complemento de destino de origen.
-- d) Las retribuciones completas de ambos puestos.
+- c) Las retribuciones del cargo que desempeñe y los trienios reconocidos.
+- d) El complemento de destino del puesto de origen, en lugar de las retribuciones del cargo.
 
 **40.** Transcurrido el plazo máximo de resolución de acceso sin resolución expresa notificada, la solicitud se entiende:
 
-- a) Estimada íntegramente.
-- b) Caducada sin posibilidad de recurso.
-- c) Desestimada.
-- d) Remitida automáticamente al Consejo de Transparencia.
+- a) Desestimada.
+- b) Estimada íntegramente.
+- c) Caducada sin posibilidad de recurso.
+- d) Remitida de oficio al Consejo de Transparencia para que la resuelva.
 
 **41.** Según el artículo 2 de la Ley 19/2013, quedan comprendidas en su ámbito las sociedades mercantiles con participación pública directa o indirecta:
 
-- a) Igual o superior al 25 %.
-- b) Igual o superior al 50 %.
-- c) Superior al 75 %.
+- a) Superior al 75 %.
+- b) Igual o superior al 25 %.
+- c) Igual o superior al 50 %.
 - d) Superior al 50 %.
 
 **42.** En el régimen de carrera horizontal del artículo 122 RDL 6/2023, ¿cuántos tramos se prevén por grupo o subgrupo?
 
-- a) Cuatro.
+- a) Cinco.
 - b) Tres.
-- c) Cinco.
+- c) Cuatro.
 - d) Seis.
 
 **43.** ¿En qué supuesto NO podrá aceptarse la renuncia a la condición de funcionario de carrera según el artículo 64 EBEP?
 
 - a) Cuando esté sujeto a expediente disciplinario.
-- b) Cuando haya consolidado grado personal.
-- c) Cuando tenga reconocido un trienio.
-- d) Cuando pretenda participar en otro proceso selectivo.
+- b) Cuando tenga reconocido un trienio.
+- c) Cuando pretenda participar en otro proceso selectivo.
+- d) Cuando haya consolidado grado personal.
 
 **44.** Según el artículo 47 bis EBEP, el teletrabajo tiene, salvo supuestos excepcionales justificados, carácter:
 
-- a) Obligatorio e irreversible.
-- b) Voluntario e irreversible.
+- a) Voluntario e irreversible.
+- b) Voluntario y reversible.
 - c) Obligatorio y reversible.
-- d) Voluntario y reversible.
+- d) Obligatorio e irreversible.
 
 **45.** Un empleado público progresa en su carrera profesional sin cambiar de puesto. Identifique la modalidad de carrera.
 
-- a) Carrera vertical.
-- b) Carrera horizontal.
-- c) Promoción interna vertical.
-- d) Movilidad interadministrativa.
+- a) Promoción interna vertical.
+- b) Carrera vertical.
+- c) Movilidad interadministrativa.
+- d) Carrera horizontal.
 
 **46.** ¿Cuál es la duración máxima de la sanción de suspensión firme de funciones según el EBEP?
 
-- a) Tres años.
-- b) Cinco años.
-- c) Seis años.
-- d) Dos años.
+- a) Seis años.
+- b) Tres años.
+- c) Dos años.
+- d) Cinco años.
 
 **47.** Cuando la información solicitada pueda afectar a derechos o intereses de terceros debidamente identificados, ¿qué plazo tienen estos para alegar según el artículo 19.3?
 
-- a) Diez días.
-- b) Quince días.
-- c) Veinte días.
-- d) Un mes.
+- a) Un mes.
+- b) Veinte días.
+- c) Diez días.
+- d) Quince días.
 
 **48.** Si la información solicitada no se identifica suficientemente, ¿qué plazo se concede al solicitante para concretarla?
 
-- a) Quince días.
+- a) Un mes.
 - b) Veinte días.
-- c) Un mes.
+- c) Quince días.
 - d) Diez días.
 
 **49.** Según el artículo 19 de la Ley 53/1984, ¿qué actividad se exceptúa del régimen de incompatibilidades, sin perjuicio de las limitaciones del artículo 12?
 
 - a) El desempeño habitual de un segundo puesto público.
-- b) La prestación de servicios privados en asuntos en que interviene por su puesto.
-- c) La administración del patrimonio personal o familiar.
-- d) La dirección permanente de una empresa contratista vinculada al departamento.
+- b) La administración del patrimonio personal o familiar.
+- c) La dirección permanente de una empresa contratista vinculada al departamento.
+- d) La prestación de servicios privados en asuntos en que interviene por su puesto.
 
 **50.** Según la Ley 53/1984, la compatibilidad con un segundo puesto público en los casos legalmente permitidos exige:
 
-- a) Comunicación posterior en todo caso.
-- b) Declaración responsable sin autorización.
+- a) Declaración responsable sin autorización.
+- b) Comunicación posterior al inicio de la actividad.
 - c) Acuerdo de los compañeros de unidad.
 - d) Autorización previa y expresa.
 
 **51.** ¿A quién corresponde proporcionar y mantener los medios tecnológicos necesarios para el teletrabajo según el EBEP?
 
-- a) Al empleado.
-- b) Al sindicato más representativo.
-- c) Al órgano de selección.
-- d) A la Administración.
+- a) A la Administración.
+- b) Al órgano de selección.
+- c) Al sindicato más representativo.
+- d) Al empleado.
 
 **52.** El mandato de los representantes de los funcionarios en juntas y delegados de personal dura:
 
-- a) Dos años.
+- a) Cinco años.
 - b) Tres años.
 - c) Cuatro años.
-- d) Cinco años.
+- d) Dos años.
 
 **53.** La libre designación con convocatoria pública consiste en:
 
 - a) Asignación automática al aspirante de mayor antigüedad.
-- b) Elección mediante oposición.
-- c) Apreciación discrecional de la idoneidad por el órgano competente.
-- d) Adjudicación por sorteo entre quienes cumplan requisitos.
+- b) Apreciación discrecional de la idoneidad por el órgano competente.
+- c) Adjudicación por sorteo entre quienes cumplan requisitos.
+- d) Elección mediante oposición.
 
 **54.** ¿Cuál es uno de los supuestos de sujeción de entidades privadas a publicidad activa por el criterio relativo a sus ingresos anuales?
 
@@ -384,43 +384,43 @@
 
 **55.** Según el artículo 20 EBEP, ¿cuál NO es un principio de los sistemas de evaluación del desempeño?
 
-- a) Discrecionalidad sin criterios objetivos.
+- a) No discriminación.
 - b) Transparencia.
-- c) Imparcialidad.
-- d) No discriminación.
+- c) Discrecionalidad sin criterios objetivos.
+- d) Imparcialidad.
 
 **56.** En el permiso por nacimiento del artículo 49 EBEP según el RDL 42/2026, ¿qué duración tiene el descanso obligatorio inmediatamente posterior al parto?
 
-- a) Ocho semanas.
-- b) Cuatro semanas.
-- c) Seis semanas.
-- d) Diez semanas.
+- a) Seis semanas.
+- b) Diez semanas.
+- c) Cuatro semanas.
+- d) Ocho semanas.
 
 **57.** Un funcionario autorizado para una misión superior a seis meses en un organismo internacional, en los términos del artículo 87 EBEP, será declarado en:
 
-- a) Excedencia voluntaria por interés particular.
-- b) Servicios especiales.
-- c) Suspensión provisional.
-- d) Servicio activo.
+- a) Servicios especiales.
+- b) Servicio activo.
+- c) Excedencia voluntaria por interés particular.
+- d) Suspensión provisional.
 
 **58.** ¿Cuál es la duración máxima de la excedencia para cuidar a cada hijo según el artículo 89.4 EBEP?
 
-- a) Dos años.
-- b) Tres años.
-- c) Un año.
+- a) Un año.
+- b) Dos años.
+- c) Tres años.
 - d) Cinco años.
 
 **59.** De las sanciones del artículo 96 EBEP, señale la que solo puede imponerse a funcionarios por faltas muy graves.
 
-- a) Separación del servicio.
+- a) Traslado forzoso.
 - b) Apercibimiento.
-- c) Traslado forzoso.
+- c) Separación del servicio.
 - d) Demérito.
 
 **60.** En un expediente disciplinario, la suspensión provisional no puede exceder, salvo paralización imputable al interesado, de:
 
-- a) Tres meses.
-- b) Un año.
+- a) Un año.
+- b) Tres meses.
 - c) Seis meses.
 - d) Dos años.
 
@@ -433,92 +433,92 @@
 
 **62.** Los partidos políticos, sindicatos y organizaciones empresariales están sujetos por el artículo 3 de la Ley 19/2013 a:
 
-- a) Al régimen sancionador del título II como sujetos de buen gobierno.
-- b) Solo las reglas de acceso del capítulo III.
-- c) Al deber de suministro de información propio de los contratistas del artículo 4.
-- d) Las obligaciones de publicidad activa del capítulo II del título I.
+- a) Las obligaciones de publicidad activa del capítulo II del título I.
+- b) Al régimen sancionador del título II como sujetos de buen gobierno.
+- c) A las reglas de acceso del capítulo III en sustitución de la publicidad activa.
+- d) Al deber de suministro de información propio de los contratistas del artículo 4.
 
 **63.** Conforme al artículo 22.4 EBEP, en relación con el artículo 24, seleccione el concepto que queda excluido de las pagas extraordinarias.
 
-- a) La retribución de servicios extraordinarios fuera de la jornada normal.
+- a) El complemento ligado a las características del puesto.
 - b) El sueldo.
-- c) Los trienios.
-- d) El complemento ligado a las características del puesto.
+- c) La retribución de servicios extraordinarios fuera de la jornada normal.
+- d) Los trienios.
 
 **64.** ¿Cuál es el plazo máximo de resolución y notificación de la reclamación del artículo 24 de la Ley 19/2013?
 
-- a) Un mes.
-- b) Tres meses.
-- c) Dos meses.
+- a) Tres meses.
+- b) Dos meses.
+- c) Un mes.
 - d) Seis meses.
 
 **65.** Si un límite afecta únicamente a parte de la información solicitada, según el artículo 16 procede:
 
-- a) Conceder acceso parcial, salvo que la información resultante quede distorsionada o sin sentido.
-- b) Denegar íntegramente la solicitud en todo caso.
-- c) Conceder acceso completo sin aplicar el límite.
-- d) Suspender el procedimiento y solicitar un dictamen al Consejo de Estado.
+- a) Denegar toda la solicitud aunque pueda facilitarse la parte no afectada.
+- b) Suspender el procedimiento y solicitar un dictamen al Consejo de Estado.
+- c) Conceder acceso parcial, salvo que la información resultante quede distorsionada o sin sentido.
+- d) Conceder acceso completo sin aplicar el límite.
 
 **66.** El sistema de concurso exclusivamente de méritos para seleccionar funcionarios de carrera puede aplicarse:
 
 - a) Con carácter ordinario por decisión de la Mesa de Negociación.
-- b) Excepcionalmente, en virtud de ley.
-- c) Por orden del tribunal calificador en cualquier convocatoria.
-- d) Por decisión de la Administración sin habilitación legal.
+- b) Por orden del tribunal calificador en cualquier convocatoria.
+- c) Por decisión de la Administración sin habilitación legal.
+- d) Excepcionalmente, en virtud de ley.
 
 **67.** Según el RD 364/1995, el plazo ordinario de permanencia en un destino definitivo para participar en concursos, salvo excepciones, es de:
 
-- a) Un año.
-- b) Tres años.
-- c) Dos años.
+- a) Dos años.
+- b) Un año.
+- c) Tres años.
 - d) Seis meses.
 
 **68.** El fortalecimiento de los medios de implementación y la alianza mundial para el desarrollo sostenible corresponde al:
 
-- a) ODS 13.
-- b) ODS 16.
-- c) ODS 17.
-- d) ODS 9.
+- a) ODS 16.
+- b) ODS 13.
+- c) ODS 9.
+- d) ODS 17.
 
 **69.** En el régimen del artículo 108 del RDL 6/2023 para la Administración del Estado, la reserva de plazas convocadas para personas con discapacidad asciende al menos al:
 
-- a) 10 %.
+- a) 15 %.
 - b) 7 %.
-- c) 5 %.
-- d) 15 %.
+- c) 10 %.
+- d) 5 %.
 
 **70.** La ejecución de la oferta de empleo público debe desarrollarse, según el artículo 70 EBEP, dentro del plazo improrrogable de:
 
-- a) Tres años.
-- b) Dos años.
-- c) Un año.
-- d) Cuatro años.
+- a) Cuatro años.
+- b) Un año.
+- c) Tres años.
+- d) Dos años.
 
 **71.** ¿En qué año fue adoptada la Agenda 2030 por la Asamblea General de Naciones Unidas?
 
-- a) 2012.
-- b) 2016.
-- c) 2020.
-- d) 2015.
+- a) 2016.
+- b) 2020.
+- c) 2015.
+- d) 2012.
 
 **72.** La comisión de servicios regulada en el artículo 64 RD 364/1995 para cobertura urgente de una vacante tiene duración máxima de:
 
-- a) Dos años, prorrogables otros dos.
-- b) Un año, prorrogable otro si no se ha cubierto definitivamente.
+- a) Tres años improrrogables.
+- b) Dos años, prorrogables otros dos.
 - c) Seis meses improrrogables.
-- d) Tres años improrrogables.
+- d) Un año, prorrogable otro si no se ha cubierto definitivamente.
 
 **73.** Conforme al artículo 23 EBEP, ¿qué conceptos integran las retribuciones básicas?
 
-- a) Sueldo y complemento de destino.
+- a) Trienios y complemento específico.
 - b) Sueldo y trienios.
-- c) Trienios y complemento específico.
+- c) Sueldo y complemento de destino.
 - d) Sueldo y productividad.
 
 **74.** Un órgano necesita consultar tanto el sistema de provisión de un puesto como sus retribuciones complementarias. Indique el instrumento de ordenación en el que debe buscar esos datos.
 
-- a) Relación de puestos de trabajo.
-- b) Oferta de empleo público.
+- a) Oferta de empleo público.
+- b) Relación de puestos de trabajo.
 - c) Registro de personal.
 - d) Plan de formación anual.
 
@@ -526,15 +526,15 @@
 
 - a) Seis meses dentro de doce meses.
 - b) Nueve meses dentro de dieciocho meses.
-- c) Doce meses dentro de dieciocho meses.
-- d) Nueve meses dentro de doce meses.
+- c) Nueve meses dentro de doce meses.
+- d) Doce meses dentro de dieciocho meses.
 
 **76.** Las faltas disciplinarias graves del EBEP prescriben a los:
 
-- a) Tres años.
-- b) Seis meses.
-- c) Un año.
-- d) Dos años.
+- a) Dos años.
+- b) Un año.
+- c) Seis meses.
+- d) Tres años.
 
 **77.** Según el artículo 90 EBEP, la suspensión firme determina la pérdida del puesto cuando excede de:
 
@@ -546,190 +546,190 @@
 **78.** Según el artículo 54 EBEP, ante una orden profesional que constituya infracción manifiesta del ordenamiento, el empleado debe:
 
 - a) No obedecerla y ponerla inmediatamente en conocimiento de los órganos de inspección procedentes.
-- b) Obedecerla y recurrirla después en todo caso.
-- c) Obedecerla si es escrita.
-- d) Solicitar autorización sindical antes de actuar.
+- b) Solicitar autorización sindical antes de actuar.
+- c) Ejecutarla y formular impugnación después de haberla cumplido.
+- d) Obedecerla si es escrita.
 
 **79.** El permiso por lactancia de un menor de doce meses constituye un derecho:
 
 - a) Individual e intransferible.
 - b) Transferible por acuerdo entre progenitores.
-- c) Reservado a la madre biológica, con exclusión del otro progenitor.
-- d) Condicionado a renunciar al permiso por nacimiento.
+- c) Condicionado a renunciar al permiso por nacimiento.
+- d) Reservado a la madre biológica, con exclusión del otro progenitor.
 
 **80.** Según el artículo 8 de la Ley 19/2013, la información sobre contratos menores podrá publicarse:
 
-- a) Trimestralmente.
+- a) Semestralmente.
 - b) Anualmente.
-- c) Semestralmente.
-- d) Cuando exista una solicitud de información de un particular.
+- c) Cuando exista una solicitud de información de un particular.
+- d) Trimestralmente.
 
 **81.** Un empleado público se propone ejercer una actividad profesional privada sujeta a la Ley 53/1984. Señale el requisito general aplicable.
 
 - a) Comunicación a la Administración después de iniciarla.
-- b) Reconocimiento previo de compatibilidad.
-- c) Aprobación del comité de empresa.
+- b) Aprobación del comité de empresa.
+- c) Reconocimiento previo de compatibilidad.
 - d) Renuncia a todos los complementos retributivos en cualquier caso.
 
 **82.** ¿Cuál de los siguientes es un derecho individual ejercido colectivamente según el artículo 15 EBEP?
 
-- a) La formación continua.
-- b) La defensa jurídica por ejercicio legítimo de funciones.
-- c) La percepción de indemnizaciones por servicio.
-- d) La negociación colectiva.
+- a) La defensa jurídica por ejercicio legítimo de funciones.
+- b) La negociación colectiva.
+- c) La formación continua.
+- d) La percepción de indemnizaciones por servicio.
 
 **83.** En excedencia por violencia de género o sexual, ¿durante qué período inicial tiene derecho la funcionaria a retribuciones íntegras conforme al artículo 89.5?
 
-- a) Los dos primeros meses.
-- b) Los seis primeros meses.
-- c) El primer mes.
-- d) Todo el período de excedencia.
+- a) Todo el período de excedencia.
+- b) El primer mes.
+- c) Los dos primeros meses.
+- d) Los seis primeros meses.
 
 **84.** Para cuidar a un familiar de primer grado con enfermedad muy grave, el artículo 48.i permite reducir la jornada con carácter retribuido hasta:
 
 - a) El 30 % durante dos meses.
-- b) El 50 % durante tres meses.
-- c) El 25 % durante seis meses.
+- b) El 25 % durante seis meses.
+- c) El 50 % durante tres meses.
 - d) El 50 % durante un máximo de un mes.
 
 **85.** La excedencia voluntaria por agrupación familiar puede concederse:
 
-- a) Solo tras cinco años de servicio activo.
-- b) Solo tras dos años de servicio activo.
-- c) Sin exigir un período previo mínimo de servicios efectivos.
+- a) Con cinco años de servicio activo como requisito previo.
+- b) Sin exigir un período previo mínimo de servicios efectivos.
+- c) Con dos años de servicio activo como requisito previo.
 - d) Cuando los dos cónyuges ya estén destinados en la misma localidad.
 
 **86.** Para el acceso al subgrupo C1, el artículo 76 EBEP exige:
 
-- a) Técnico Superior.
-- b) Graduado en ESO.
-- c) Bachiller o Técnico.
+- a) Graduado en ESO.
+- b) Bachiller o Técnico.
+- c) Técnico Superior.
 - d) Grado universitario.
 
 **87.** ¿Cuál de las siguientes NO figura entre las situaciones administrativas enumeradas en el artículo 85.1 EBEP?
 
-- a) Comisión de servicios.
-- b) Servicios especiales.
-- c) Servicio en otras Administraciones Públicas.
-- d) Suspensión de funciones.
+- a) Suspensión de funciones.
+- b) Servicio en otras Administraciones Públicas.
+- c) Servicios especiales.
+- d) Comisión de servicios.
 
 **88.** ¿Cuántos Objetivos de Desarrollo Sostenible y metas contiene la Agenda 2030?
 
-- a) 17 objetivos y 150 metas.
-- b) 17 objetivos y 169 metas.
-- c) 15 objetivos y 169 metas.
-- d) 20 objetivos y 170 metas.
+- a) 17 objetivos y 169 metas.
+- b) 15 objetivos y 169 metas.
+- c) 20 objetivos y 170 metas.
+- d) 17 objetivos y 150 metas.
 
 **89.** ¿Cuál de estos supuestos constituye un límite de acceso del artículo 14 de la Ley 19/2013?
 
-- a) La falta de motivación de la solicitud.
-- b) La protección del medio ambiente.
-- c) La nacionalidad extranjera del solicitante.
-- d) La inexistencia de firma electrónica cualificada en toda solicitud.
+- a) La protección del medio ambiente.
+- b) La inexistencia de firma electrónica cualificada en toda solicitud.
+- c) La falta de motivación de la solicitud.
+- d) La nacionalidad extranjera del solicitante.
 
 **90.** En los términos del artículo 48.l EBEP, a quien contrae matrimonio o formaliza una pareja de hecho le corresponde un permiso de:
 
-- a) Diez días.
-- b) Veinte días.
-- c) Treinta días.
-- d) Quince días.
+- a) Treinta días.
+- b) Quince días.
+- c) Diez días.
+- d) Veinte días.
 
 **91.** La reducción de las desigualdades dentro de los países y entre ellos corresponde al:
 
-- a) ODS 5.
+- a) ODS 16.
 - b) ODS 8.
-- c) ODS 16.
+- c) ODS 5.
 - d) ODS 10.
 
 **92.** ¿Quién NO puede formar parte de los órganos de selección conforme al artículo 60 EBEP?
 
-- a) Un funcionario de carrera designado a título individual.
-- b) Un funcionario de carrera con especialización técnica.
-- c) Un funcionario interino.
-- d) Un funcionario de carrera imparcial y profesional.
+- a) Un funcionario interino.
+- b) Un funcionario de carrera designado a título individual.
+- c) Un funcionario de carrera imparcial y profesional.
+- d) Un funcionario de carrera con especialización técnica.
 
 **93.** ¿Cuál es el plazo máximo general del nombramiento de un funcionario interino por vacante, sin perjuicio de las excepciones del artículo 10.4 EBEP?
 
-- a) Dos años.
-- b) Cuatro años.
-- c) Dieciocho meses.
-- d) Tres años.
+- a) Dieciocho meses.
+- b) Tres años.
+- c) Dos años.
+- d) Cuatro años.
 
 **94.** ¿Cuál es el plazo de toma de posesión de un destino obtenido por concurso en la AGE si no implica cambio de residencia ni reingreso al servicio activo?
 
-- a) Tres días hábiles.
-- b) Diez días hábiles.
-- c) Quince días hábiles.
+- a) Quince días hábiles.
+- b) Tres días hábiles.
+- c) Diez días hábiles.
 - d) Un mes.
 
 **95.** Durante la excedencia por cuidado de familiares, ¿cuánto tiempo como mínimo se reserva el puesto de trabajo desempeñado según el EBEP?
 
-- a) Seis meses.
-- b) Un año.
-- c) Tres años.
-- d) Dos años.
+- a) Tres años.
+- b) Seis meses.
+- c) Dos años.
+- d) Un año.
 
 **96.** La relación de servicio del funcionario de carrera es de naturaleza:
 
-- a) Estatutaria de Derecho administrativo.
-- b) Contractual laboral indefinida.
-- c) Contractual mercantil.
-- d) Estatutaria de Derecho privado.
+- a) Contractual mercantil.
+- b) Estatutaria de Derecho privado.
+- c) Contractual laboral indefinida.
+- d) Estatutaria de Derecho administrativo.
 
 **97.** ¿Cuál es la edad mínima general para participar en procesos selectivos según el artículo 56 EBEP?
 
-- a) 18 años.
-- b) 16 años.
+- a) 16 años.
+- b) 18 años.
 - c) 21 años.
 - d) 17 años.
 
 **98.** El objetivo de la Agenda 2030 relativo a la industria, la innovación y la infraestructura se identifica como:
 
-- a) ODS 8.
-- b) ODS 9.
-- c) ODS 11.
-- d) ODS 12.
+- a) ODS 12.
+- b) ODS 11.
+- c) ODS 8.
+- d) ODS 9.
 
 **99.** Seleccione la opción que recoge correctamente la duración del mandato de la presidencia del Consejo de Transparencia y Buen Gobierno y su posible renovación.
 
-- a) Cuatro años, renovable una vez.
-- b) Seis años, no renovable.
-- c) Cinco años, no renovable.
-- d) Cinco años, renovable una vez.
+- a) Cinco años, no renovable.
+- b) Cinco años, renovable una vez.
+- c) Seis años, no renovable.
+- d) Cuatro años, renovable una vez.
 
 **100.** La inamovilidad reconocida por el artículo 14 EBEP se refiere a:
 
-- a) El puesto concreto ocupado de forma definitiva.
-- b) El nivel del puesto en todo caso.
-- c) La condición de funcionario de carrera.
-- d) La localidad de destino en cualquier circunstancia.
+- a) La localidad de destino en cualquier circunstancia.
+- b) La condición de funcionario de carrera.
+- c) El puesto concreto ocupado de forma definitiva.
+- d) El nivel del puesto como criterio determinante.
 
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | B | 26 | B | 51 | D | 76 | D |
-| 2 | A | 27 | C | 52 | C | 77 | C |
-| 3 | C | 28 | C | 53 | C | 78 | A |
-| 4 | D | 29 | C | 54 | B | 79 | A |
-| 5 | D | 30 | B | 55 | A | 80 | A |
-| 6 | C | 31 | C | 56 | C | 81 | B |
-| 7 | D | 32 | B | 57 | B | 82 | D |
-| 8 | D | 33 | B | 58 | B | 83 | A |
-| 9 | C | 34 | C | 59 | A | 84 | D |
-| 10 | D | 35 | D | 60 | C | 85 | C |
-| 11 | B | 36 | B | 61 | A | 86 | C |
-| 12 | C | 37 | D | 62 | D | 87 | A |
-| 13 | D | 38 | B | 63 | A | 88 | B |
-| 14 | D | 39 | A | 64 | B | 89 | B |
-| 15 | A | 40 | C | 65 | A | 90 | D |
-| 16 | A | 41 | D | 66 | B | 91 | D |
-| 17 | C | 42 | A | 67 | C | 92 | C |
-| 18 | A | 43 | A | 68 | C | 93 | D |
-| 19 | A | 44 | D | 69 | A | 94 | A |
-| 20 | B | 45 | B | 70 | A | 95 | D |
-| 21 | D | 46 | C | 71 | D | 96 | A |
-| 22 | A | 47 | B | 72 | B | 97 | B |
-| 23 | A | 48 | D | 73 | B | 98 | B |
-| 24 | B | 49 | C | 74 | A | 99 | C |
-| 25 | D | 50 | D | 75 | B | 100 | C |
+| 1 | B | 26 | A | 51 | A | 76 | A |
+| 2 | D | 27 | C | 52 | C | 77 | C |
+| 3 | B | 28 | B | 53 | B | 78 | A |
+| 4 | D | 29 | D | 54 | B | 79 | A |
+| 5 | D | 30 | D | 55 | C | 80 | D |
+| 6 | C | 31 | A | 56 | A | 81 | C |
+| 7 | B | 32 | B | 57 | A | 82 | B |
+| 8 | C | 33 | A | 58 | C | 83 | C |
+| 9 | B | 34 | D | 59 | C | 84 | D |
+| 10 | C | 35 | B | 60 | C | 85 | B |
+| 11 | C | 36 | A | 61 | A | 86 | B |
+| 12 | B | 37 | C | 62 | A | 87 | D |
+| 13 | D | 38 | D | 63 | C | 88 | A |
+| 14 | D | 39 | C | 64 | A | 89 | A |
+| 15 | B | 40 | A | 65 | C | 90 | B |
+| 16 | B | 41 | D | 66 | D | 91 | D |
+| 17 | C | 42 | C | 67 | A | 92 | A |
+| 18 | C | 43 | A | 68 | D | 93 | B |
+| 19 | A | 44 | B | 69 | C | 94 | B |
+| 20 | C | 45 | D | 70 | C | 95 | C |
+| 21 | B | 46 | A | 71 | C | 96 | D |
+| 22 | A | 47 | D | 72 | D | 97 | A |
+| 23 | C | 48 | D | 73 | B | 98 | D |
+| 24 | B | 49 | B | 74 | B | 99 | A |
+| 25 | C | 50 | D | 75 | B | 100 | B |

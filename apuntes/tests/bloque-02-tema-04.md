@@ -7,484 +7,484 @@
 **1.** ¿Qué combinación corresponde a la arquitectura y al sistema de archivos de iOS moderno?
 
 - a) Windows NT y NTFS.
-- b) XNU y APFS.
-- c) Linux y ext4.
-- d) Darwin y FAT32.
+- b) Darwin y FAT32.
+- c) XNU y APFS.
+- d) Linux y ext4.
 
 **2.** Con páginas de 4 KiB y direcciones virtuales de 32 bits, ¿cuántos bits identifican el desplazamiento?
 
-- a) 10.
-- b) 20.
-- c) 16.
-- d) 12.
+- a) 12.
+- b) 10.
+- c) 20.
+- d) 16.
 
 **3.** En un programa concurrente se sospecha que existe una condición de carrera. Señale el comportamiento que la caracteriza.
 
 - a) El resultado depende del orden temporal de accesos concurrentes no coordinados.
-- b) El sistema sustituye una página de memoria por otra.
-- c) Dos hilos mantienen recursos y esperan circularmente los que retiene el otro.
-- d) Cada proceso trabaja con una copia privada y el resultado es independiente del orden.
+- b) Dos hilos mantienen recursos y esperan circularmente los que retiene el otro.
+- c) Cada proceso trabaja con una copia privada y el resultado es independiente del orden.
+- d) El sistema sustituye una página de memoria por otra.
 
 **4.** Para diagnosticar la conectividad de un equipo Windows, se necesita ver la configuración IP detallada de sus adaptadores. Indique el comando adecuado.
 
-- a) `ipconfig /all`.
-- b) `ipconfig /flushdns`.
-- c) `hostname`.
-- d) `net use`.
+- a) `ipconfig /flushdns`.
+- b) `hostname`.
+- c) `net use`.
+- d) `ipconfig /all`.
 
 **5.** Tres procesos A, B y C llegan simultáneamente y requieren 6, 2 y 4 unidades de CPU. Si FCFS los atiende en ese orden sin sobrecarga, ¿cuál es su espera media?
 
-- a) 6 unidades.
-- b) 12 unidades.
+- a) 4 unidades.
+- b) 6 unidades.
 - c) 14/3 unidades.
-- d) 4 unidades.
+- d) 12 unidades.
 
 **6.** Seleccione el archivo de Windows en el que se almacena la información necesaria para reanudar el sistema tras hibernar.
 
-- a) `ntds.dit`.
-- b) `pagefile.sys`.
-- c) `hiberfil.sys`.
-- d) `boot.ini`.
+- a) `hiberfil.sys`.
+- b) `boot.ini`.
+- c) `ntds.dit`.
+- d) `pagefile.sys`.
 
 **7.** Un script de PowerShell debe filtrar una colección por el valor de una propiedad de sus objetos. El cmdlet adecuado es:
 
-- a) `Format-Table`.
+- a) `Out-File`.
 - b) `Where-Object`.
 - c) `Select-Object`.
-- d) `Out-File`.
+- d) `Format-Table`.
 
 **8.** Un disco externo se utilizará para intercambiar archivos de más de 4 GiB entre Windows y macOS. Seleccione el formato con soporte nativo habitual de lectura y escritura en ambos sistemas.
 
-- a) ext2.
-- b) FAT32.
+- a) FAT32.
+- b) ext2.
 - c) exFAT.
 - d) NTFS en cualquier configuración.
 
 **9.** Un segmento tiene dirección base 8000 y longitud de 600 bytes. Si los desplazamientos válidos empiezan en cero, ¿qué ocurre al intentar acceder al desplazamiento 600?
 
-- a) El acceso es inválido: el último desplazamiento válido es 599.
+- a) Dirección física 8600 válida.
 - b) Dirección física 600 válida.
-- c) Dirección física 8600 válida.
-- d) Dirección física 8000 válida.
+- c) Dirección física 8000 válida.
+- d) El acceso es inválido: el último desplazamiento válido es 599.
 
 **10.** En los estados de hilo documentados de Windows NT, ¿qué significa Standby?
 
-- a) Ejecutándose ya en un procesador.
-- b) Finalizado y pendiente de recogida por el padre.
-- c) Seleccionado como próximo hilo para un procesador.
-- d) En espera de una operación de E/S.
+- a) Seleccionado como próximo hilo para un procesador.
+- b) Ejecutándose ya en un procesador.
+- c) En espera de una operación de E/S.
+- d) Finalizado y pendiente de recogida por el padre.
 
 **11.** ¿Qué cmdlet se prefiere para consultar instancias CIM en sustitución del uso histórico de WMIC?
 
 - a) `Get-CimInstance`.
-- b) `Get-ChildItem`.
-- c) `Get-Content`.
-- d) `Get-Acl`.
+- b) `Get-Content`.
+- c) `Get-Acl`.
+- d) `Get-ChildItem`.
 
 **12.** En un planificador por prioridades, algunas tareas de baja prioridad esperan indefinidamente. Identifique la técnica con la que se puede mitigar ese problema.
 
 - a) Envejecimiento (aging).
 - b) Paginación por demanda.
-- c) Fragmentación interna.
-- d) Exclusión mutua.
+- c) Exclusión mutua.
+- d) Fragmentación interna.
 
 **13.** ¿Qué estructura de NTFS contiene registros de archivos y directorios?
 
-- a) `$Bitmap`.
+- a) `$Secure`.
 - b) `$MFT`.
-- c) `$Secure`.
-- d) `$LogFile`.
+- c) `$LogFile`.
+- d) `$Bitmap`.
 
 **14.** En comparación con un núcleo monolítico clásico, señale la afirmación que describe un micronúcleo.
 
-- a) Ejecuta los controladores y los servicios principales dentro del núcleo en modo privilegiado.
+- a) No admite comunicación entre procesos.
 - b) Desplaza diversos servicios a procesos separados del núcleo.
-- c) No admite comunicación entre procesos.
-- d) Carece de mecanismos de planificación.
+- c) Carece de mecanismos de planificación.
+- d) Ejecuta los controladores y los servicios principales dentro del núcleo en modo privilegiado.
 
 **15.** Al comparar el modo de ejecución de Linux en WSL 1 y WSL 2, señale la afirmación correcta.
 
-- a) WSL 2 ejecuta un núcleo Linux en una máquina virtual ligera.
-- b) WSL 2 traduce llamadas al sistema en Windows en lugar de arrancar un núcleo Linux.
-- c) WSL 1 ejecuta un núcleo Linux en una máquina virtual ligera.
-- d) Ambos arrancan Linux en una partición separada mediante arranque dual.
+- a) WSL 1 ejecuta un núcleo Linux en una máquina virtual ligera.
+- b) Ambos arrancan Linux en una partición separada mediante arranque dual.
+- c) WSL 2 ejecuta un núcleo Linux en una máquina virtual ligera.
+- d) WSL 2 traduce llamadas al sistema en Windows en lugar de arrancar un núcleo Linux.
 
 **16.** ¿Qué proceso está asociado a los servicios de seguridad local y autenticación de Windows?
 
 - a) `smss.exe`.
-- b) `csrss.exe`.
-- c) `lsass.exe`.
-- d) `explorer.exe`.
+- b) `lsass.exe`.
+- c) `explorer.exe`.
+- d) `csrss.exe`.
 
 **17.** ¿Qué sistema virtual expone información sobre procesos en Linux?
 
 - a) SquashFS.
 - b) procfs.
-- c) NFS.
-- d) ext4.
+- c) ext4.
+- d) NFS.
 
 **18.** ¿Qué comando ADB copia un archivo desde un dispositivo autorizado al ordenador?
 
-- a) `adb devices`.
-- b) `adb install`.
-- c) `adb push`.
-- d) `adb pull`.
+- a) `adb pull`.
+- b) `adb devices`.
+- c) `adb install`.
+- d) `adb push`.
 
 **19.** ¿Qué comando añade al usuario ana al grupo suplementario soporte sin eliminar las pertenencias suplementarias existentes, si ambos existen?
 
-- a) `usermod -aG soporte ana`.
-- b) `groupadd ana soporte`.
+- a) `usermod -G soporte ana`.
+- b) `usermod -aG soporte ana`.
 - c) `useradd -g soporte ana`.
-- d) `usermod -G soporte ana`.
+- d) `groupadd ana soporte`.
 
 **20.** Tras una llamada exitosa a `fork()` en Unix, ¿qué valor recibe el proceso hijo?
 
-- a) `0`.
-- b) `−1`.
+- a) `Su propio PID`.
+- b) `0`.
 - c) `El PID del padre`.
-- d) `Su propio PID`.
+- d) `−1`.
 
 **21.** En un directorio escribible por varios usuarios se quiere restringir quién puede borrar o renombrar las entradas. Indique el bit especial adecuado.
 
-- a) Bit de lectura del propietario.
-- b) SGID.
+- a) Sticky bit.
+- b) Bit de lectura del propietario.
 - c) SUID.
-- d) Sticky bit.
+- d) SGID.
 
 **22.** ¿Qué archivo contiene la base de datos de Active Directory Domain Services en un controlador de dominio?
 
-- a) `NTUSER.DAT`.
-- b) `SAM`.
-- c) `ntds.dit`.
-- d) `pagefile.sys`.
+- a) `SAM`.
+- b) `pagefile.sys`.
+- c) `NTUSER.DAT`.
+- d) `ntds.dit`.
 
 **23.** ¿Qué archivo contiene los hashes de contraseñas de cuentas locales en sistemas Linux con shadow?
 
-- a) `/etc/group`.
-- b) `/etc/hosts`.
+- a) `/etc/passwd`.
+- b) `/etc/group`.
 - c) `/etc/shadow`.
-- d) `/etc/passwd`.
+- d) `/etc/hosts`.
 
 **24.** Señale la situación que corresponde a la inanición de una tarea en un sistema multitarea.
 
-- a) Las tareas relevantes forman un ciclo de espera y dejan de avanzar.
-- b) La tarea se ejecuta sin interrupciones hasta terminar.
-- c) Puede esperar indefinidamente aunque otras tareas continúen progresando.
-- d) El proceso ya ha terminado y su padre no lo ha recogido.
+- a) La tarea se ejecuta sin interrupciones hasta terminar.
+- b) Puede esperar indefinidamente aunque otras tareas continúen progresando.
+- c) El proceso ya ha terminado y su padre no lo ha recogido.
+- d) Las tareas relevantes forman un ciclo de espera y dejan de avanzar.
 
 **25.** En el problema productor-consumidor, un búfer vacío de capacidad 10 utiliza semáforos empty, full y mutex. ¿Cuáles son sus valores iniciales habituales?
 
-- a) 10, 0 y 1.
+- a) 10, 10 y 0.
 - b) 1, 0 y 10.
 - c) 0, 10 y 1.
-- d) 10, 10 y 0.
+- d) 10, 0 y 1.
 
 **26.** ¿Qué cmdlet consulta los servicios de Windows?
 
 - a) `Get-Item`.
-- b) `Get-EventLog`.
-- c) `Get-Process`.
-- d) `Get-Service`.
+- b) `Get-Service`.
+- c) `Get-EventLog`.
+- d) `Get-Process`.
 
 **27.** ¿Qué arquitectura de núcleo utiliza Linux?
 
-- a) Micronúcleo.
+- a) Núcleo híbrido.
 - b) Monolítica sin soporte de módulos.
-- c) Monolítica modular.
-- d) Núcleo híbrido.
+- c) Micronúcleo.
+- d) Monolítica modular.
 
 **28.** En Linux, se crea un directorio solicitando `0777` con `umask 0022`. Su directorio padre no tiene bit setgid ni ACL predeterminadas. ¿Qué modo resulta?
 
-- a) `0755`.
+- a) `0644`.
 - b) `0775`.
-- c) `0644`.
-- d) `0777`.
+- c) `0777`.
+- d) `0755`.
 
 **29.** ¿Cuál de los siguientes sistemas pertenece a la familia histórica de Windows basada en MS-DOS?
 
 - a) Windows 7.
-- b) Windows 98.
-- c) Windows 2000.
+- b) Windows 2000.
+- c) Windows 98.
 - d) Windows XP.
 
 **30.** Exprese los permisos `rwxr-x---` en notación octal.
 
-- a) `755`.
-- b) `760`.
+- a) `740`.
+- b) `755`.
 - c) `750`.
-- d) `740`.
+- d) `760`.
 
 **31.** ¿Qué archivo de un APK declara componentes y permisos de la aplicación?
 
-- a) `lib/ como archivo único`.
+- a) `classes.dex`.
 - b) `AndroidManifest.xml`.
 - c) `resources.arsc`.
-- d) `classes.dex`.
+- d) `lib/ como archivo único`.
 
 **32.** En NRU, ¿qué clase de página se prefiere sustituir si están presentes todas las clases?
 
-- a) R=1, M=1.
-- b) R=0, M=0.
-- c) R=1, M=0.
-- d) R=0, M=1.
+- a) R=1, M=0.
+- b) R=0, M=1.
+- c) R=0, M=0.
+- d) R=1, M=1.
 
 **33.** Señale la diferencia habitual entre la tubería de PowerShell y la de CMD.
 
-- a) Intercambia bloques de bytes mediante archivos binarios intermedios.
-- b) Solo admite salida de error.
-- c) Puede transportar objetos con propiedades y métodos entre cmdlets.
-- d) No permite encadenar comandos.
+- a) No permite encadenar comandos.
+- b) Transporta errores y deja la salida normal fuera de la tubería.
+- c) Intercambia bloques de bytes mediante archivos binarios intermedios.
+- d) Puede transportar objetos con propiedades y métodos entre cmdlets.
 
 **34.** Con tres marcos vacíos y la secuencia de referencias 1, 2, 3, 1, 4, 2, ¿cuántos fallos de página produce FIFO?
 
 - a) 6.
-- b) 5.
-- c) 3.
-- d) 4.
+- b) 4.
+- c) 5.
+- d) 3.
 
 **35.** Un archivo de 9000 bytes ocupa clústeres de 4096 bytes, sin compresión ni otras optimizaciones. ¿Cuánto espacio asignado queda sin utilizar?
 
-- a) 3096 bytes.
-- b) 8192 bytes.
-- c) 3288 bytes.
-- d) 3192 bytes.
+- a) 3192 bytes.
+- b) 3096 bytes.
+- c) 8192 bytes.
+- d) 3288 bytes.
 
 **36.** Un proceso ya ha terminado y su padre todavía no ha recogido su estado de salida. Seleccione el código de estado principal que mostraría `ps`.
 
-- a) `S`.
-- b) `Z`.
-- c) `D`.
+- a) `Z`.
+- b) `D`.
+- c) `S`.
 - d) `T`.
 
 **37.** En Windows x64, ¿qué directorio contiene normalmente componentes de sistema de 32 bits?
 
 - a) `ProgramData`.
-- b) `SysWOW64`.
-- c) `System32`.
-- d) `WinSxS`.
+- b) `WinSxS`.
+- c) `SysWOW64`.
+- d) `System32`.
 
 **38.** Un planificador Round Robin reduce en exceso el quantum. Indique el efecto habitual de ese cambio.
 
 - a) Convierte la planificación en SJF.
-- b) Impide la ejecución de tareas interactivas.
-- c) Elimina todos los cambios de contexto.
-- d) Aumenta la frecuencia de cambios de contexto.
+- b) Aumenta la frecuencia de cambios de contexto.
+- c) Impide la ejecución de tareas interactivas.
+- d) Elimina todos los cambios de contexto.
 
 **39.** En Linux, ¿qué valor nice corresponde habitualmente a la prioridad relativa más favorable de las siguientes para tareas normales?
 
-- a) −20.
-- b) 10.
-- c) 0.
-- d) 19.
+- a) 19.
+- b) 0.
+- c) 10.
+- d) −20.
 
 **40.** ¿Qué expresión GNU find busca únicamente archivos regulares cuyo nombre termina en .log desde el directorio actual?
 
-- a) `find . -type f -name '.log'`.
-- b) `find . -type f -name '*.log'`.
-- c) `find . -name '*.log' -type l`.
-- d) `find . -type d -name '*.log'`.
+- a) `find . -name '*.log' -type l`.
+- b) `find . -type f -name '.log'`.
+- c) `find . -type d -name '*.log'`.
+- d) `find . -type f -name '*.log'`.
 
-**41.** En el modelo clásico, un proceso preparado se encuentra:
+**41.** Un proceso está en la cola de listos. ¿Qué debe suceder para que pase de preparado a ejecución?
 
-- a) Finalizado y pendiente de recogida.
-- b) A la espera de que termine una operación de E/S.
-- c) A la espera de que se le asigne CPU.
-- d) Ejecutándose obligatoriamente.
+- a) Que otro proceso le envíe una señal de finalización.
+- b) Que concluya una operación de entrada o salida que lo mantiene bloqueado.
+- c) Que el planificador le asigne tiempo de CPU.
+- d) Que termine la recogida de sus recursos.
 
 **42.** Se necesita en Linux un sistema de archivos con copy-on-write, subvolúmenes e instantáneas. Seleccione el que ofrece estas características.
 
-- a) FAT16.
-- b) procfs.
-- c) Btrfs.
-- d) ext2.
+- a) ext2.
+- b) Btrfs.
+- c) FAT16.
+- d) procfs.
 
 **43.** ¿Cuál es el tamaño máximo de un archivo FAT32?
 
-- a) 4 GiB − 1 byte.
+- a) 2 GiB − 1 byte.
 - b) 32 GiB.
 - c) 4 GiB exactos.
-- d) 2 GiB − 1 byte.
+- d) 4 GiB − 1 byte.
 
 **44.** Se ejecuta `kill` con un PID válido, sin especificar ninguna señal. De forma predeterminada se envía:
 
-- a) `SIGINT`.
-- b) `SIGTERM`.
-- c) `SIGSTOP`.
-- d) `SIGKILL`.
+- a) `SIGTERM`.
+- b) `SIGSTOP`.
+- c) `SIGKILL`.
+- d) `SIGINT`.
 
 **45.** En un sistema Debian, ¿qué comando actualiza los índices de paquetes sin actualizar por sí mismo todos los paquetes instalados?
 
-- a) `apt update`.
-- b) `rpm -qa`.
-- c) `dpkg -i`.
-- d) `apt upgrade`.
+- a) `dpkg -i`.
+- b) `apt upgrade`.
+- c) `rpm -qa`.
+- d) `apt update`.
 
 **46.** ¿Qué componente ejecuta habitualmente código DEX en versiones modernas de Android?
 
-- a) Dalvik como entorno actual obligatorio.
-- b) Binder.
-- c) XNU.
-- d) ART.
+- a) XNU.
+- b) Dalvik como entorno actual obligatorio.
+- c) ART.
+- d) Binder.
 
 **47.** Al analizar la memoria de un sistema, indique cuál de los fenómenos descritos constituye thrashing.
 
-- a) Exceso de paginación que reduce el progreso útil de los procesos.
-- b) El agotamiento de los identificadores de usuarios.
-- c) La ejecución simultánea de instrucciones vectoriales.
-- d) El almacenamiento duplicado de archivos mediante enlaces duros.
+- a) El almacenamiento duplicado de archivos mediante enlaces duros.
+- b) Exceso de paginación que reduce el progreso útil de los procesos.
+- c) El agotamiento de los identificadores de usuarios.
+- d) La ejecución simultánea de instrucciones vectoriales.
 
 **48.** Si una página virtual se asigna al marco físico 12 y el desplazamiento es 200, con páginas de 4096 bytes, ¿qué dirección física resulta?
 
 - a) 49152.
-- b) 49352.
-- c) 12200.
+- b) 12200.
+- c) 49352.
 - d) 49552.
 
 **49.** ¿Qué archivo contiene las declaraciones de sistemas de archivos y opciones de montaje?
 
 - a) `/etc/nsswitch.conf`.
-- b) `/etc/fstab`.
-- c) `/etc/hosts`.
-- d) `/etc/login.defs`.
+- b) `/etc/login.defs`.
+- c) `/etc/fstab`.
+- d) `/etc/hosts`.
 
-**50.** Con tres marcos vacíos y la secuencia 1, 2, 3, 1, 4, 2, ¿cuántos fallos de página produce LRU?
+**50.** La política de reemplazo conserva las páginas consultadas más recientemente. Con tres marcos vacíos y referencias 1, 2, 3, 1, 4 y 2, calcule los fallos de página si se aplica LRU.
 
-- a) 4.
-- b) 3.
-- c) 5.
-- d) 6.
+- a) 3.
+- b) 5.
+- c) 6.
+- d) 4.
 
 **51.** ¿Qué comando GNU tar lista el contenido de un archivo TAR comprimido con GZIP indicando explícitamente la opción de descompresión GZIP, sin extraerlo?
 
-- a) `tar -xzf copia.tar.gz`.
+- a) `tar -czf copia.tar.gz`.
 - b) `tar -tzf copia.tar.gz`.
-- c) `tar -tvf copia.tar`.
-- d) `tar -czf copia.tar.gz`.
+- c) `tar -xzf copia.tar.gz`.
+- d) `tar -tvf copia.tar`.
 
 **52.** ¿Qué estándar define interfaces de sistemas operativos orientadas a la portabilidad de aplicaciones Unix?
 
-- a) SICRES.
-- b) NTFS.
-- c) UEFI.
+- a) UEFI.
+- b) SICRES.
+- c) NTFS.
 - d) POSIX.
 
 **53.** En Linux, se cambia el propietario de un archivo con `chown` sin leer ni modificar su contenido. ¿Qué marca temporal del inodo registra el cambio de estado?
 
-- a) `mtime`.
-- b) `atime`.
-- c) `ctime`.
+- a) `ctime`.
+- b) `mtime`.
+- c) `atime`.
 - d) `btime`.
 
 **54.** ¿Qué archivo contiene la identificación específica de Red Hat Enterprise Linux y distribuciones compatibles?
 
-- a) `/etc/resolv.conf`.
-- b) `/etc/fstab`.
-- c) `/etc/redhat-release`.
-- d) `/proc/version`.
+- a) `/etc/redhat-release`.
+- b) `/proc/version`.
+- c) `/etc/resolv.conf`.
+- d) `/etc/fstab`.
 
 **55.** En el modelo clásico, el PCB mantiene información de control sobre cada proceso. Señale cuál se conserva en ese bloque.
 
-- a) Solo el contenido de su memoria caché.
+- a) El contenido de la memoria caché ocupada por el proceso.
 - b) Estado, identificador y contexto de ejecución, entre otros datos.
-- c) El código fuente del ejecutable.
-- d) La lista de permisos de acceso de los archivos del directorio de trabajo.
+- c) La lista de permisos de acceso de los archivos del directorio de trabajo.
+- d) El código fuente del ejecutable.
 
 **56.** ¿Qué mecanismo materializa la decisión del planificador mediante el cambio de contexto y la transferencia del control?
 
-- a) Sistema de archivos virtual.
-- b) Cargador de arranque.
-- c) Controlador de DMA.
-- d) Dispatcher.
+- a) Cargador de arranque.
+- b) Sistema de archivos virtual.
+- c) Dispatcher.
+- d) Controlador de DMA.
 
 **57.** Se requiere cifrar un volumen completo en un equipo Windows con una configuración compatible. Identifique el mecanismo adecuado.
 
-- a) EFS.
-- b) AppLocker.
-- c) BitLocker.
-- d) UAC.
+- a) AppLocker.
+- b) UAC.
+- c) EFS.
+- d) BitLocker.
 
 **58.** Dos enlaces duros apuntan al mismo archivo. Se elimina uno mediante unlink y no existen otras operaciones. ¿Qué sucede?
 
 - a) El otro nombre continúa permitiendo acceder al archivo.
-- b) La llamada elimina el contenido y ambos nombres.
-- c) El otro enlace pasa a ser simbólico.
-- d) El sistema crea obligatoriamente una copia del archivo.
+- b) Se crea una copia independiente del contenido para conservar el segundo enlace.
+- c) La llamada elimina el contenido y ambos nombres.
+- d) El otro enlace pasa a ser simbólico.
 
 **59.** ¿Qué caracteriza la multitarea preventiva?
 
-- a) Las tareas solo se ejecutan por lotes.
-- b) El sistema operativo puede retirar el procesador a una tarea en ejecución.
-- c) Cada proceso requiere un procesador físico exclusivo.
-- d) Cada tarea debe ceder voluntariamente la CPU.
+- a) Cada tarea debe ceder voluntariamente la CPU.
+- b) Cada proceso requiere un procesador físico exclusivo.
+- c) El sistema operativo puede retirar el procesador a una tarea en ejecución.
+- d) Las tareas se ejecutan por lotes y el usuario no interactúa con ellas.
 
 **60.** En la organización de un sistema de archivos, un extent se describe como:
 
-- a) Una cadena de nombres de usuario.
-- b) Una copia del directorio raíz.
-- c) Una tabla de procesos bloqueados.
-- d) Un rango de bloques consecutivos identificado mediante inicio y longitud.
+- a) Un rango de bloques consecutivos identificado mediante inicio y longitud.
+- b) Una tabla de procesos bloqueados.
+- c) Una cadena de nombres de usuario.
+- d) Una copia del directorio raíz.
 
 **61.** ¿Qué comando permite consultar los procesos en ejecución desde CMD?
 
-- a) `tasklist`.
+- a) `sc stop`.
 - b) `taskkill`.
-- c) `net share`.
-- d) `sc stop`.
+- c) `tasklist`.
+- d) `net share`.
 
 **62.** ¿Qué mecanismo de Android facilita la comunicación entre procesos?
 
-- a) Binder.
-- b) UIKit.
-- c) GPO.
-- d) APFS.
+- a) APFS.
+- b) GPO.
+- c) Binder.
+- d) UIKit.
 
 **63.** Para tres procesos disponibles inicialmente de duración 6, 2 y 4 unidades, ¿cuál es la espera media con SJF no preventivo, sin sobrecarga?
 
-- a) 14/3 unidades.
-- b) 4 unidades.
-- c) 2 unidades.
-- d) 8/3 unidades.
+- a) 4 unidades.
+- b) 2 unidades.
+- c) 8/3 unidades.
+- d) 14/3 unidades.
 
 **64.** Un programa que se ejecuta en modo usuario necesita solicitar un servicio privilegiado al núcleo. Indique el mecanismo que permite hacerlo.
 
-- a) Acceso directo a cualquier registro privilegiado.
+- a) Cambio de extensión del ejecutable.
 - b) Montaje de un sistema de archivos.
-- c) Llamada al sistema.
-- d) Cambio de extensión del ejecutable.
+- c) Acceso directo a cualquier registro privilegiado.
+- d) Llamada al sistema.
 
 **65.** ¿Qué orden systemd configura el inicio automático de una unidad con las dependencias de instalación pertinentes, sin iniciarla por sí sola?
 
 - a) `systemctl status ejemplo.service`.
 - b) `systemctl start ejemplo.service`.
-- c) `systemctl reload ejemplo.service`.
-- d) `systemctl enable ejemplo.service`.
+- c) `systemctl enable ejemplo.service`.
+- d) `systemctl reload ejemplo.service`.
 
 **66.** En un crontab de usuario, ¿cuándo se ejecuta una tarea con la expresión 30 8 * * 1-5?
 
-- a) A las 08:30 de lunes a viernes.
-- b) Cada 30 minutos entre las 08:00 y las 08:59.
-- c) A las 08:30 los cinco primeros días del mes.
-- d) A las 08:30 de sábado a miércoles.
+- a) Cada 30 minutos entre las 08:00 y las 08:59.
+- b) A las 08:30 de sábado a miércoles.
+- c) A las 08:30 de lunes a viernes.
+- d) A las 08:30 los cinco primeros días del mes.
 
 **67.** Un programa solicita modo 0666 para un archivo nuevo con umask 0027, sin ACL predeterminadas. ¿Qué modo resulta?
 
-- a) `0647`.
-- b) `0640`.
-- c) `0750`.
-- d) `0639`.
+- a) `0639`.
+- b) `0750`.
+- c) `0640`.
+- d) `0647`.
 
 **68.** Compare un mutex con un semáforo contador en el modelo clásico. Señale la afirmación correcta.
 
-- a) El mutex representa varias unidades de un recurso y el semáforo reserva una única unidad.
-- b) El mutex permite que una tarea distinta de la que lo adquirió lo libere; el semáforo exige un propietario.
-- c) Los dos almacenan una cuenta de recursos disponibles, pero el semáforo no permite esperar.
-- d) El mutex impone exclusión mutua con reglas de propiedad; el semáforo puede representar varias unidades de un recurso.
+- a) El mutex impone exclusión mutua con reglas de propiedad; el semáforo puede representar varias unidades de un recurso.
+- b) El mutex representa varias unidades de un recurso y el semáforo reserva una única unidad.
+- c) El mutex permite que una tarea distinta de la que lo adquirió lo libere; el semáforo exige un propietario.
+- d) Los dos almacenan una cuenta de recursos disponibles, pero el semáforo no permite esperar.
 
 **69.** ¿Qué comando permite consultar las listas de control de acceso de archivos NTFS desde la consola?
 
-- a) `netstat`.
+- a) `icacls`.
 - b) `tasklist`.
-- c) `icacls`.
+- c) `netstat`.
 - d) `ipconfig`.
 
 **70.** Varios hilos pertenecen al mismo proceso. De los recursos siguientes, indique el que es propio de cada hilo en el modelo habitual.
@@ -496,93 +496,93 @@
 
 **71.** ¿Qué algoritmo de reemplazo puede presentar la anomalía de Belady en su modelo clásico?
 
-- a) Óptimo.
-- b) Ninguno de los anteriores.
-- c) FIFO.
+- a) FIFO.
+- b) Óptimo.
+- c) Ninguno de los anteriores.
 - d) LRU.
 
 **72.** ¿Qué componente de Windows NT abstrae diferencias del hardware?
 
-- a) SAM.
-- b) MFT.
-- c) BCD.
-- d) HAL.
+- a) HAL.
+- b) SAM.
+- c) MFT.
+- d) BCD.
 
 **73.** ¿Qué raíz del Registro de Windows contiene la configuración del usuario actual?
 
-- a) `HKEY_CURRENT_CONFIG`.
-- b) `HKEY_CLASSES_ROOT`.
-- c) `HKEY_LOCAL_MACHINE`.
-- d) `HKEY_CURRENT_USER`.
+- a) `HKEY_CURRENT_USER`.
+- b) `HKEY_CURRENT_CONFIG`.
+- c) `HKEY_CLASSES_ROOT`.
+- d) `HKEY_LOCAL_MACHINE`.
 
 **74.** El sistema necesita determinar qué clústeres de un volumen NTFS están asignados y cuáles están libres. Identifique la estructura que contiene esa información.
 
-- a) `$Secure`.
-- b) `$LogFile`.
-- c) `$MFTMirr`.
+- a) `$MFTMirr`.
+- b) `$Secure`.
+- c) `$LogFile`.
 - d) `$Bitmap`.
 
 **75.** ¿Qué lista de control de acceso de Windows especifica las entradas de concesión y denegación de permisos?
 
-- a) SACL.
+- a) SID.
 - b) DACL.
-- c) SID.
+- c) SACL.
 - d) BCD.
 
 **76.** ¿Qué variable de entorno de CMD identifica el directorio del perfil del usuario?
 
 - a) `%SystemDrive%`.
 - b) `%USERPROFILE%`.
-- c) `%SystemRoot%`.
-- d) `%PATH%`.
+- c) `%PATH%`.
+- d) `%SystemRoot%`.
 
 **77.** ¿Qué comando muestra la ocupación de inodos de los sistemas de archivos montados?
 
-- a) `du -sh`.
+- a) `free -h`.
 - b) `df -i`.
-- c) `lsusb`.
-- d) `free -h`.
+- c) `du -sh`.
+- d) `lsusb`.
 
 **78.** La empresa proporciona el dispositivo móvil, pero permite que el trabajador lo utilice también para fines personales. El modelo de gestión es:
 
 - a) COPE.
-- b) BYOD.
-- c) COBO.
+- b) COBO.
+- c) BYOD.
 - d) CYOD.
 
 **79.** ¿Qué característica distingue a un sistema de tiempo real duro?
 
-- a) Los plazos son recomendaciones sin consecuencias funcionales.
-- b) Todas las tareas se ejecutan por orden de llegada.
-- c) La velocidad media de CPU debe superar un umbral fijo.
-- d) El incumplimiento de un plazo temporal constituye un fallo del sistema.
+- a) El incumplimiento de un plazo temporal constituye un fallo del sistema.
+- b) La velocidad media de CPU debe superar un umbral fijo.
+- c) Los plazos son recomendaciones sin consecuencias funcionales.
+- d) Todas las tareas se ejecutan por orden de llegada.
 
 **80.** ¿Cuál es el orden correcto de las capas de LVM desde el almacenamiento físico hasta los volúmenes lógicos?
 
 - a) LV, PV, VG.
-- b) PV, LV, VG.
+- b) VG, LV, PV.
 - c) PV, VG, LV.
-- d) VG, LV, PV.
+- d) PV, LV, VG.
 
 **81.** ¿Qué orden permite consultar el diario del arranque actual para la unidad ejemplo.service?
 
-- a) `systemctl enable ejemplo.service`.
-- b) `dmesg -u ejemplo.service`.
+- a) `dmesg -u ejemplo.service`.
+- b) `systemctl enable ejemplo.service`.
 - c) `crontab -l ejemplo.service`.
 - d) `journalctl -b -u ejemplo.service`.
 
 **82.** ¿Qué comando GNU grep selecciona líneas que contienen literalmente ERROR, sin distinguir mayúsculas de minúsculas?
 
-- a) `grep -n ERROR registro.log`.
-- b) `grep -c ERROR registro.log`.
+- a) `grep -c ERROR registro.log`.
+- b) `grep -n ERROR registro.log`.
 - c) `grep -v ERROR registro.log`.
 - d) `grep -Fi ERROR registro.log`.
 
 **83.** ¿Cuál es la finalidad principal del journaling de un sistema de archivos?
 
-- a) Cifrar automáticamente todos los datos.
+- a) Garantizar una copia de seguridad independiente de todos los archivos.
 - b) Facilitar la recuperación de consistencia después de un fallo.
-- c) Garantizar una copia de seguridad independiente de todos los archivos.
+- c) Cifrar los datos de las particiones administradas por el sistema.
 - d) Evitar cualquier pérdida de escrituras pendientes.
 
 **84.** Seleccione la estructura que actúa como caché de traducciones recientes de direcciones virtuales a físicas.
@@ -594,113 +594,113 @@
 
 **85.** A y B llegan en t=0 con ráfagas de 5 y 3 unidades, respectivamente. Round Robin usa quantum 2, cola inicial A,B y coste de cambio nulo. ¿Cuándo termina B?
 
-- a) En t=5.
-- b) En t=7.
-- c) En t=8.
-- d) En t=6.
+- a) En t=6.
+- b) En t=8.
+- c) En t=5.
+- d) En t=7.
 
 **86.** ¿Qué tipo de valor del Registro contiene una secuencia de cadenas?
 
-- a) `REG_DWORD`.
+- a) `REG_MULTI_SZ`.
 - b) `REG_SZ`.
-- c) `REG_MULTI_SZ`.
-- d) `REG_QWORD`.
+- c) `REG_QWORD`.
+- d) `REG_DWORD`.
 
 **87.** Hay memoria libre repartida en huecos separados entre regiones ocupadas. Indique cómo se denomina esta clase de fragmentación.
 
 - a) Externa.
-- b) Lógica por inodos.
-- c) Interna.
-- d) De instrucciones.
+- b) De instrucciones.
+- c) Lógica por inodos.
+- d) Interna.
 
 **88.** ¿Cuál de las siguientes NO es una de las cuatro condiciones necesarias clásicas de Coffman para que pueda producirse un interbloqueo?
 
 - a) Planificación Round Robin.
-- b) Exclusión mutua.
-- c) Espera circular.
-- d) Retención y espera.
+- b) Retención y espera.
+- c) Exclusión mutua.
+- d) Espera circular.
 
 **89.** ¿Qué herramienta permite desarrollar partes nativas de aplicaciones Android en C y C++?
 
-- a) Xcode.
+- a) ADB.
 - b) SwiftUI.
 - c) Android NDK.
-- d) ADB.
+- d) Xcode.
 
 **90.** ¿Qué directorio Linux contiene habitualmente la configuración específica del equipo?
 
-- a) `/proc`.
+- a) `/home`.
 - b) `/etc`.
-- c) `/home`.
+- c) `/proc`.
 - d) `/dev`.
 
 **91.** ¿Qué sistema incorporó journaling a la familia ext respecto de ext2?
 
-- a) ext3.
-- b) UFS.
-- c) FAT32.
-- d) F2FS.
+- a) F2FS.
+- b) FAT32.
+- c) ext3.
+- d) UFS.
 
 **92.** ¿Qué código principal de ps representa tanto una tarea en ejecución como una lista para ejecutar?
 
-- a) `R`.
+- a) `S`.
 - b) `D`.
-- c) `S`.
-- d) `I`.
+- c) `I`.
+- d) `R`.
 
 **93.** ¿Qué rol FSMO de Active Directory tiene ámbito de bosque y permite modificar el esquema?
 
-- a) Infrastructure Master.
-- b) RID Master.
-- c) PDC Emulator.
-- d) Schema Master.
+- a) RID Master.
+- b) PDC Emulator.
+- c) Schema Master.
+- d) Infrastructure Master.
 
 **94.** ¿Qué componente almacena la configuración moderna de arranque de Windows?
 
-- a) `SAM`.
-- b) `boot.ini en todas las versiones modernas`.
-- c) `NTUSER.DAT`.
-- d) `BCD`.
+- a) `NTUSER.DAT`.
+- b) `BCD`.
+- c) `SAM`.
+- d) `boot.ini en todas las versiones modernas`.
 
 **95.** ¿Cuál es el orden general de procesamiento de GPO, sin excepciones de herencia o precedencia?
 
-- a) OU, dominio, sitio, local.
-- b) Local, sitio, dominio, OU.
-- c) Sitio, OU, local, dominio.
-- d) Dominio, local, OU, sitio.
+- a) Sitio, OU, local, dominio.
+- b) OU, dominio, sitio, local.
+- c) Dominio, local, OU, sitio.
+- d) Local, sitio, dominio, OU.
 
 **96.** ¿Qué comando consulta las ACL de un archivo en Linux cuando está instalada la utilidad correspondiente?
 
-- a) `getfacl`.
-- b) `getent`.
-- c) `umask`.
-- d) `chgrp`.
+- a) `getent`.
+- b) `getfacl`.
+- c) `chgrp`.
+- d) `umask`.
 
 **97.** ¿Qué proceso de Windows implementa el administrador de control de servicios?
 
-- a) `lsass.exe`.
-- b) `explorer.exe`.
+- a) `services.exe`.
+- b) `lsass.exe`.
 - c) `winlogon.exe`.
-- d) `services.exe`.
+- d) `explorer.exe`.
 
 **98.** Con páginas de 4096 bytes, ¿qué número de página y desplazamiento corresponden a la dirección virtual decimal 16400?
 
 - a) 16 y 4.
 - b) 3 y 16.
-- c) 4 y 400.
-- d) 4 y 16.
+- c) 4 y 16.
+- d) 4 y 400.
 
 **99.** ¿Qué comando CMD muestra también los archivos ocultos de un directorio?
 
 - a) `dir /a`.
-- b) `dir /o`.
-- c) `dir /s`.
-- d) `dir /b`.
+- b) `dir /s`.
+- c) `dir /b`.
+- d) `dir /o`.
 
 **100.** Para examinar los eventos de aplicaciones, sistema y seguridad de un equipo Windows, seleccione la consola correspondiente.
 
-- a) `taskschd.msc`.
-- b) `diskmgmt.msc`.
+- a) `diskmgmt.msc`.
+- b) `taskschd.msc`.
 - c) `devmgmt.msc`.
 - d) `eventvwr.msc`.
 
@@ -708,28 +708,28 @@
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | B | 26 | D | 51 | B | 76 | B |
-| 2 | D | 27 | C | 52 | D | 77 | B |
-| 3 | A | 28 | A | 53 | C | 78 | A |
-| 4 | A | 29 | B | 54 | C | 79 | D |
+| 1 | C | 26 | B | 51 | B | 76 | B |
+| 2 | A | 27 | D | 52 | D | 77 | B |
+| 3 | A | 28 | D | 53 | A | 78 | A |
+| 4 | D | 29 | C | 54 | A | 79 | A |
 | 5 | C | 30 | C | 55 | B | 80 | C |
-| 6 | C | 31 | B | 56 | D | 81 | D |
-| 7 | B | 32 | B | 57 | C | 82 | D |
-| 8 | C | 33 | C | 58 | A | 83 | B |
-| 9 | A | 34 | D | 59 | B | 84 | D |
-| 10 | C | 35 | C | 60 | D | 85 | B |
-| 11 | A | 36 | B | 61 | A | 86 | C |
-| 12 | A | 37 | B | 62 | A | 87 | A |
-| 13 | B | 38 | D | 63 | D | 88 | A |
-| 14 | B | 39 | A | 64 | C | 89 | C |
-| 15 | A | 40 | B | 65 | D | 90 | B |
-| 16 | C | 41 | C | 66 | A | 91 | A |
-| 17 | B | 42 | C | 67 | B | 92 | A |
-| 18 | D | 43 | A | 68 | D | 93 | D |
-| 19 | A | 44 | B | 69 | C | 94 | D |
-| 20 | A | 45 | A | 70 | C | 95 | B |
-| 21 | D | 46 | D | 71 | C | 96 | A |
-| 22 | C | 47 | A | 72 | D | 97 | D |
-| 23 | C | 48 | B | 73 | D | 98 | D |
-| 24 | C | 49 | B | 74 | D | 99 | A |
-| 25 | A | 50 | C | 75 | B | 100 | D |
+| 6 | A | 31 | B | 56 | C | 81 | D |
+| 7 | B | 32 | C | 57 | D | 82 | D |
+| 8 | C | 33 | D | 58 | A | 83 | B |
+| 9 | D | 34 | B | 59 | C | 84 | D |
+| 10 | A | 35 | D | 60 | A | 85 | D |
+| 11 | A | 36 | A | 61 | C | 86 | A |
+| 12 | A | 37 | C | 62 | C | 87 | A |
+| 13 | B | 38 | B | 63 | C | 88 | A |
+| 14 | B | 39 | D | 64 | D | 89 | C |
+| 15 | C | 40 | D | 65 | C | 90 | B |
+| 16 | B | 41 | C | 66 | C | 91 | C |
+| 17 | B | 42 | B | 67 | C | 92 | D |
+| 18 | A | 43 | D | 68 | A | 93 | C |
+| 19 | B | 44 | A | 69 | A | 94 | B |
+| 20 | B | 45 | D | 70 | C | 95 | D |
+| 21 | A | 46 | C | 71 | A | 96 | B |
+| 22 | D | 47 | B | 72 | A | 97 | A |
+| 23 | C | 48 | C | 73 | A | 98 | C |
+| 24 | B | 49 | C | 74 | D | 99 | A |
+| 25 | D | 50 | B | 75 | B | 100 | D |

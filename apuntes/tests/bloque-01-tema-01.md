@@ -13,44 +13,44 @@
 
 **2.** Según el artículo 59.3 de la CE, ¿Cuántas personas pueden integrar la regencia nombrada por las Cortes cuando no hay persona legitimada para ejercerla?
 
-- a) Una, tres o cinco.
-- b) Dos, cuatro o seis.
-- c) Exactamente dos.
+- a) Dos, cuatro o seis.
+- b) Exactamente dos.
+- c) Una, tres o cinco.
 - d) Cualquier número sin límite constitucional.
 
-**3.** Según el artículo 26 de la CE, ¿Dónde prohíbe la Constitución los tribunales de honor?
+**3.** El artículo 26 de la Constitución prohíbe los tribunales de honor en los siguientes ámbitos:
 
-- a) En el Senado.
-- b) Solo en las Fuerzas Armadas.
-- c) En la Administración civil y las organizaciones profesionales.
+- a) En la Administración civil y las organizaciones profesionales.
+- b) En el Senado.
+- c) En las Fuerzas Armadas.
 - d) En las empresas privadas.
 
 **4.** Señale la combinación que recoge correctamente el artículo 1 de la CE:
 
 - a) Estado social y democrático de Derecho; monarquía parlamentaria.
-- b) Estado democrático y federal de Derecho; monarquía parlamentaria.
+- b) Estado social y autonómico de Derecho; república parlamentaria.
 - c) Estado social y democrático de Derecho; monarquía constitucional presidencial.
-- d) Estado social y autonómico de Derecho; república parlamentaria.
+- d) Estado democrático y federal de Derecho; monarquía parlamentaria.
 
 **5.** Señale la distribución correcta de las disposiciones de la Constitución Española de 1978:
 
-- a) Nueve adicionales, cuatro transitorias, una derogatoria y una final.
+- a) Cinco adicionales, nueve transitorias, una derogatoria y una final.
 - b) Cuatro adicionales, ocho transitorias, dos derogatorias y una final.
 - c) Cuatro adicionales, nueve transitorias, una derogatoria y una final.
-- d) Cinco adicionales, nueve transitorias, una derogatoria y una final.
+- d) Nueve adicionales, cuatro transitorias, una derogatoria y una final.
 
 **6.** De acuerdo con el artículo 31.1 de la CE, el sistema tributario justo estará inspirado en los principios de:
 
-- a) Igualdad y proporcionalidad, con alcance confiscatorio en casos excepcionales.
-- b) Igualdad y progresividad, sin alcance confiscatorio.
-- c) Generalidad y regresividad, sin alcance confiscatorio.
+- a) Generalidad y regresividad, sin alcance confiscatorio.
+- b) Igualdad y proporcionalidad, con alcance confiscatorio en casos excepcionales.
+- c) Igualdad y progresividad, sin alcance confiscatorio.
 - d) Capacidad económica y proporcionalidad, con alcance confiscatorio autorizado judicialmente.
 
 **7.** En los términos del artículo 29 de la CE, los miembros de las Fuerzas o Institutos armados o de los cuerpos sometidos a disciplina militar podrán ejercer el derecho de petición:
 
-- a) Individual y colectivamente, con arreglo a su legislación específica.
-- b) Solo colectivamente, mediante sus representantes.
-- c) Solo individualmente y con arreglo a su legislación específica.
+- a) Solo individualmente y con arreglo a su legislación específica.
+- b) Colectivamente mediante representantes, con exclusión de las peticiones individuales.
+- c) Individual y colectivamente, con arreglo a su legislación específica.
 - d) Individualmente, sin que su ejercicio pueda regularse por legislación específica.
 
 **8.** El derecho a la protección de la salud se recoge en el artículo:
@@ -62,409 +62,409 @@
 
 **9.** Según el artículo 25.2 de la CE, ¿A qué finalidad deben orientarse las penas privativas de libertad y las medidas de seguridad?
 
-- a) Expulsión obligatoria del territorio.
-- b) Privación permanente de derechos políticos.
-- c) Trabajo forzoso.
-- d) Reeducación y reinserción social.
+- a) Reeducación y reinserción social.
+- b) Trabajo forzoso.
+- c) Expulsión obligatoria del territorio.
+- d) Privación permanente de derechos políticos.
 
 **10.** Según el artículo 60.2 de la CE, ¿Con qué resulta incompatible la tutela del Rey menor?
 
-- a) Con toda actividad privada sin excepción.
+- a) Con la mayoría de edad.
 - b) Con la nacionalidad española.
-- c) Con la mayoría de edad.
-- d) Con todo cargo o representación política.
+- c) Con todo cargo o representación política.
+- d) Con las actividades privadas retribuidas, aunque sean ajenas al mandato.
 
 **11.** De conformidad con el artículo 16.2 de la CE, señale la afirmación correcta:
 
-- a) La prohibición de obligar a declarar se limita a las creencias religiosas.
+- a) El derecho a negarse a declarar la ideología está reservado a nacionales españoles.
 - b) Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias.
-- c) Solo los españoles pueden negarse a declarar sobre su ideología.
+- c) La prohibición de obligar a declarar se limita a las creencias religiosas.
 - d) La declaración de creencias puede exigirse con carácter general por ley ordinaria.
 
 **12.** En virtud del artículo 116.4 de la CE, señale quién declara el estado de sitio:
 
-- a) El Gobierno, previa autorización del Congreso por mayoría absoluta.
-- b) El Congreso por mayoría de tres quintos, a propuesta del Gobierno o del Senado.
-- c) Las Cortes Generales en sesión conjunta, a propuesta del Gobierno.
-- d) El Congreso por mayoría absoluta, a propuesta exclusiva del Gobierno.
+- a) Las Cortes Generales en sesión conjunta, a propuesta del Gobierno.
+- b) El Gobierno, previa autorización del Congreso por mayoría absoluta.
+- c) El Congreso por mayoría absoluta, a propuesta exclusiva del Gobierno.
+- d) El Congreso por mayoría de tres quintos, a propuesta del Gobierno o del Senado.
 
 **13.** En relación con las lenguas, señale la afirmación INCORRECTA conforme al artículo 3 de la CE:
 
-- a) El deber de conocer el castellano se limita a los residentes en comunidades sin lengua cooficial.
-- b) El castellano es la lengua española oficial del Estado.
+- a) El castellano es la lengua española oficial del Estado.
+- b) La riqueza de las modalidades lingüísticas españolas es patrimonio cultural objeto de especial respeto y protección.
 - c) Las demás lenguas españolas serán también oficiales en sus respectivas comunidades autónomas de acuerdo con sus Estatutos.
-- d) La riqueza de las modalidades lingüísticas españolas es patrimonio cultural objeto de especial respeto y protección.
+- d) El deber de conocer el castellano se limita a los residentes en comunidades sin lengua cooficial.
 
 **14.** De acuerdo con el artículo 53.1 de la CE, señale la respuesta correcta:
 
 - a) Los derechos y libertades del capítulo II vinculan a los tribunales y tienen carácter orientativo para los demás poderes públicos.
 - b) Los derechos y libertades del capítulo II vinculan a todos los poderes públicos.
-- c) Los principios rectores del capítulo III son directamente susceptibles de amparo en todo caso.
+- c) El recurso de amparo permite invocar directamente los principios rectores del capítulo III.
 - d) Los derechos del capítulo II pueden regularse por reglamento sin reserva de ley.
 
 **15.** Según el artículo 12 de la CE, ¿A qué edad se alcanza la mayoría de edad constitucional?
 
-- a) 16 años.
-- b) 18 años.
-- c) 21 años.
-- d) 17 años.
+- a) 21 años.
+- b) 17 años.
+- c) 16 años.
+- d) 18 años.
 
 **16.** Según el artículo 17.4 de la CE, ¿Qué procedimiento permite obtener la inmediata puesta a disposición judicial de una persona ilegalmente detenida?
 
-- a) Recurso de casación.
-- b) Habeas corpus.
+- a) Recurso de alzada.
+- b) Recurso de casación.
 - c) Cuestión de inconstitucionalidad.
-- d) Recurso de alzada.
+- d) Habeas corpus.
 
 **17.** Durante la vigencia de los estados previstos en el artículo 116 de la CE, señale la afirmación INCORRECTA:
 
-- a) Las Cámaras quedan automáticamente convocadas si no están reunidas.
+- a) El funcionamiento de los poderes constitucionales no podrá interrumpirse.
 - b) El Congreso podrá disolverse por propuesta del presidente del Gobierno.
-- c) El funcionamiento de los poderes constitucionales no podrá interrumpirse.
-- d) La declaración de tales estados no modifica el principio de responsabilidad del Gobierno y de sus agentes.
+- c) La declaración de tales estados no modifica el principio de responsabilidad del Gobierno y de sus agentes.
+- d) Las Cámaras quedan convocadas al declararse el estado si no están en período de sesiones.
 
 **18.** El artículo 20.2 de la Constitución prohíbe expresamente que el ejercicio de las libertades allí reconocidas se restrinja mediante:
 
 - a) La censura previa.
-- b) La responsabilidad judicial posterior.
-- c) La protección de la infancia.
-- d) La protección del honor.
+- b) La protección de la infancia.
+- c) La protección del honor.
+- d) La responsabilidad judicial posterior.
 
 **19.** ¿Cuántos artículos numerados contiene la Constitución?
 
 - a) 167.
-- b) 170.
-- c) 155.
+- b) 155.
+- c) 170.
 - d) 169.
 
-**20.** ¿Cuál es la consecuencia prevista por el artículo 55.2 para el uso injustificado o abusivo de las facultades de suspensión individual de derechos?
+**20.** Se utilizan de forma abusiva las facultades de suspensión individual de derechos. Conforme al artículo 55.2 de la Constitución, ¿qué responsabilidad puede derivarse de ese abuso?
 
-- a) Responsabilidad penal.
-- b) Una advertencia verbal.
-- c) Ausencia de responsabilidad.
-- d) Disolución automática de las Cortes.
+- a) Ausencia de responsabilidad.
+- b) Disolución automática de las Cortes.
+- c) Una advertencia verbal.
+- d) Responsabilidad penal.
 
 **21.** Señale el precepto constitucional que reconoce la igualdad ante la ley.
 
-- a) 12.
-- b) 9.1.
-- c) 10.2.
-- d) 14.
+- a) 14.
+- b) 10.2.
+- c) 9.1.
+- d) 12.
 
 **22.** Según el artículo 17.2 de la CE, ¿Cuál es el límite máximo ordinario de la detención preventiva antes de liberar al detenido o ponerlo a disposición judicial?
 
-- a) 24 horas.
-- b) 48 horas.
-- c) 96 horas.
-- d) 72 horas.
+- a) 48 horas.
+- b) 24 horas.
+- c) 72 horas.
+- d) 96 horas.
 
-**23.** Señale el orden correcto de los criterios de preferencia sucesoria del artículo 57.1 de la CE:
+**23.** ¿En qué orden se aplican los criterios de preferencia sucesoria del artículo 57.1 de la Constitución?
 
-- a) Grado más próximo, línea anterior, mayor edad y varón sobre mujer.
-- b) Línea anterior, grado más próximo, varón sobre mujer en el mismo grado y mayor edad en el mismo sexo.
-- c) Línea anterior, mayor edad, grado más próximo y varón sobre mujer.
-- d) Varón sobre mujer, línea anterior, mayor edad y grado más próximo.
+- a) En este orden, preferencia del varón, línea anterior, mayor edad y grado más próximo.
+- b) En este orden, línea anterior, grado más próximo, preferencia del varón y mayor edad.
+- c) En este orden, grado más próximo, línea anterior, preferencia del varón y mayor edad.
+- d) En este orden, línea anterior, mayor edad, grado más próximo y preferencia del varón.
 
 **24.** Señale la afirmación INCORRECTA sobre el artículo 65 de la CE:
 
 - a) El Rey recibe una cantidad global de los Presupuestos del Estado para el sostenimiento de su Familia y Casa.
-- b) El Rey distribuye libremente la cantidad global que recibe para el sostenimiento de su Familia y Casa.
-- c) El Rey necesita refrendo para nombrar y relevar a los miembros civiles y militares de su Casa.
-- d) El Rey nombra y releva libremente a los miembros civiles y militares de su Casa.
+- b) El Rey necesita refrendo para nombrar y relevar a los miembros civiles y militares de su Casa.
+- c) El Rey nombra y releva libremente a los miembros civiles y militares de su Casa.
+- d) El Rey distribuye libremente la cantidad global que recibe para el sostenimiento de su Familia y Casa.
 
 **25.** Respecto de la libertad religiosa, el artículo 16.3 de la CE dispone que:
 
-- a) Ninguna confesión tendrá carácter estatal y los poderes públicos mantendrán relaciones de cooperación con las confesiones religiosas.
+- a) La confesión mayoritaria tendrá carácter estatal, sin perjuicio de la libertad de culto.
 - b) Ninguna confesión tendrá carácter estatal y se prohíbe toda cooperación de los poderes públicos con ellas.
-- c) La confesión mayoritaria tendrá carácter estatal, sin perjuicio de la libertad de culto.
+- c) Ninguna confesión tendrá carácter estatal y los poderes públicos mantendrán relaciones de cooperación con las confesiones religiosas.
 - d) La cooperación constitucional se limita a la Iglesia católica y excluye a las demás confesiones.
 
 **26.** ¿En qué artículo se reconoce la libertad de empresa en el marco de la economía de mercado?
 
-- a) 38.
-- b) 35.
-- c) 37.
-- d) 33.
+- a) 37.
+- b) 38.
+- c) 33.
+- d) 35.
 
 **27.** Madrid es la capital del Estado. ¿En cuál de los siguientes artículos se establece expresamente?
 
-- a) 3.
-- b) 5.
-- c) 4.
+- a) 4.
+- b) 3.
+- c) 5.
 - d) 6.
 
 **28.** Según el artículo 54 de la CE, ¿Qué institución actúa como alto comisionado de las Cortes Generales para la defensa de los derechos del título I?
 
 - a) Consejo de Estado.
-- b) Fiscal general del Estado.
-- c) Tribunal de Cuentas.
+- b) Tribunal de Cuentas.
+- c) Fiscal general del Estado.
 - d) Defensor del Pueblo.
 
 **29.** Según el artículo 28.1 de la CE, señale la opción INCORRECTA:
 
-- a) La libertad sindical comprende el derecho a fundar sindicatos.
-- b) La afiliación sindical podrá imponerse por ley a los trabajadores de un determinado sector.
-- c) La ley podrá limitar o exceptuar este derecho a los miembros de cuerpos sometidos a disciplina militar.
-- d) Los sindicatos pueden formar confederaciones y organizaciones sindicales internacionales.
+- a) La afiliación sindical podrá imponerse por ley a los trabajadores de un determinado sector.
+- b) La libertad sindical comprende el derecho a fundar sindicatos.
+- c) Los sindicatos pueden formar confederaciones y organizaciones sindicales internacionales.
+- d) La ley podrá limitar o exceptuar este derecho a los miembros de cuerpos sometidos a disciplina militar.
 
 **30.** Según el artículo 27.4 de la Constitución, la enseñanza básica es:
 
-- a) Obligatoria y gratuita.
-- b) Voluntaria y gratuita.
+- a) Voluntaria y gratuita.
+- b) Voluntaria y de pago.
 - c) Obligatoria y de pago.
-- d) Voluntaria y de pago.
+- d) Obligatoria y gratuita.
 
 **31.** De acuerdo con el artículo 6 de la CE, los partidos políticos expresan el pluralismo político. Su creación y actividad son libres:
 
-- a) Dentro del respeto a la Constitución y a la ley; su estructura interna y funcionamiento deberán ser democráticos.
+- a) Previa autorización gubernativa; su estructura interna será libre sin exigencia democrática.
 - b) Dentro del respeto a la ley, con un funcionamiento interno sujeto a los criterios que determine el órgano de dirección.
-- c) Previa autorización gubernativa; su estructura interna será libre sin exigencia democrática.
+- c) Dentro del respeto a la Constitución y a la ley; su estructura interna y funcionamiento deberán ser democráticos.
 - d) Dentro del respeto a la Constitución; su funcionamiento podrá ser no democrático si así lo prevén sus estatutos.
 
 **32.** Las Cortes van a aprobar una norma que desarrolla derechos fundamentales y libertades públicas en el sentido del artículo 81.1. Indique la clase de norma que corresponde.
 
-- a) Reglamento ministerial.
-- b) Decreto legislativo.
-- c) Ley de presupuestos.
-- d) Ley orgánica.
+- a) Decreto legislativo.
+- b) Ley de presupuestos.
+- c) Ley orgánica.
+- d) Reglamento ministerial.
 
 **33.** De los siguientes principios, ¿cuál NO aparece entre los valores superiores enumerados en el artículo 1.1 de la CE?
 
-- a) Igualdad.
-- b) Seguridad jurídica.
-- c) Justicia.
-- d) Pluralismo político.
+- a) Seguridad jurídica.
+- b) Igualdad.
+- c) Pluralismo político.
+- d) Justicia.
 
 **34.** Conforme al artículo 58 de la CE, la Reina consorte o el consorte de la Reina:
 
-- a) Podrán asumir funciones constitucionales mediante delegación del titular de la Corona.
-- b) No podrán asumir funciones constitucionales, salvo lo dispuesto para la Regencia.
-- c) Podrán ejercer funciones constitucionales en ausencia temporal del Rey sin regencia.
-- d) Podrán asumir las funciones del artículo 62 previa autorización del Gobierno.
+- a) No podrán asumir funciones constitucionales, salvo lo dispuesto para la Regencia.
+- b) Podrán ejercer funciones constitucionales en ausencia temporal del Rey sin regencia.
+- c) Podrán asumir las funciones del artículo 62 previa autorización del Gobierno.
+- d) Podrán asumir funciones constitucionales mediante delegación del titular de la Corona.
 
 **35.** En un juicio penal, el acusado debe ser tratado como inocente mientras no se destruya esa presunción con prueba válida. Identifique el derecho aplicable del artículo 24.2.
 
-- a) Libertad sindical.
+- a) Presunción de inocencia.
 - b) Inviolabilidad del domicilio.
-- c) Presunción de inocencia.
+- c) Libertad sindical.
 - d) Secreto profesional en cualquier circunstancia.
 
 **36.** Si el Rey fuera menor de edad y no pudiera ejercer la regencia su padre ni su madre, ¿a quién corresponde en primer término según el artículo 59.1?
 
 - a) Al heredero de la Corona cualquiera que sea su edad.
-- b) Al pariente mayor de edad más próximo a suceder en la Corona.
-- c) Al presidente del Congreso.
+- b) Al presidente del Congreso.
+- c) Al pariente mayor de edad más próximo a suceder en la Corona.
 - d) Al tutor testamentario aunque no tenga la nacionalidad española.
 
 **37.** Dictado el auto de incoación del habeas corpus, ¿de cuánto tiempo se dispone para practicar las actuaciones y resolver según la Ley Orgánica 6/1984?
 
-- a) 72 horas.
-- b) 48 horas.
-- c) 10 días.
-- d) 24 horas.
+- a) 24 horas.
+- b) 10 días.
+- c) 48 horas.
+- d) 72 horas.
 
 **38.** ¿Qué artículo regula los sindicatos de trabajadores y las asociaciones empresariales?
 
 - a) 6.
 - b) 8.
-- c) 7.
-- d) 9.
+- c) 9.
+- d) 7.
 
 **39.** Conforme al artículo 64.2 de la CE, de los actos del Rey serán responsables:
 
-- a) Las Cortes Generales en todo caso.
-- b) El presidente del Gobierno en todo caso, aunque no los refrende.
-- c) Las personas que los refrenden.
-- d) El Rey y la autoridad que los refrende solidariamente.
+- a) Las Cortes Generales como institución.
+- b) El Rey y la autoridad que los refrende solidariamente.
+- c) El presidente del Gobierno por razón de su cargo, aunque no los refrende.
+- d) Las personas que los refrenden.
 
 **40.** Según el artículo 116.2 de la CE, ¿Cuál es la duración máxima inicial del estado de alarma?
 
-- a) 30 días.
+- a) 10 días.
 - b) 60 días.
-- c) 15 días.
-- d) 10 días.
+- c) 30 días.
+- d) 15 días.
 
 **41.** ¿En qué fecha ratificó el pueblo español la Constitución en referéndum?
 
-- a) 6 de diciembre de 1978.
+- a) 27 de diciembre de 1978.
 - b) 31 de octubre de 1978.
-- c) 27 de diciembre de 1978.
+- c) 6 de diciembre de 1978.
 - d) 29 de diciembre de 1978.
 
 **42.** Según el artículo 57.5 de la CE, ¿Mediante qué norma se resuelven abdicaciones, renuncias y dudas de hecho o de derecho en la sucesión?
 
 - a) Real decreto autónomo.
-- b) Ley orgánica.
+- b) Ley de presupuestos.
 - c) Orden ministerial.
-- d) Ley de presupuestos.
+- d) Ley orgánica.
 
 **43.** ¿Cuál de los siguientes derechos NO queda comprendido en la tutela judicial preferente y sumaria prevista en el primer inciso del artículo 53.2 de la CE?
 
-- a) Derecho al trabajo del artículo 35.
-- b) Igualdad ante la ley del artículo 14.
-- c) Derecho de reunión del artículo 21.
-- d) Derecho de petición del artículo 29.
+- a) Derecho de petición del artículo 29.
+- b) Derecho de reunión del artículo 21.
+- c) Derecho al trabajo del artículo 35.
+- d) Igualdad ante la ley del artículo 14.
 
 **44.** Según el artículo 57.3 de la CE, ¿Quién provee a la sucesión si se extinguen todas las líneas llamadas en Derecho?
 
-- a) El Gobierno.
+- a) El Consejo de Estado.
 - b) El Tribunal Supremo.
-- c) El Consejo de Estado.
+- c) El Gobierno.
 - d) Las Cortes Generales.
 
 **45.** Según el artículo 1.2 de la CE, ¿En quién reside la soberanía nacional?
 
-- a) En el Rey.
-- b) En el Congreso.
-- c) En el pueblo español.
-- d) En el Gobierno.
+- a) En el pueblo español.
+- b) En el Gobierno.
+- c) En el Congreso.
+- d) En el Rey.
 
 **46.** ¿Qué artículos comprende el título preliminar?
 
 - a) 1 a 10.
-- b) 1 a 9.
-- c) 10 a 14.
+- b) 10 a 14.
+- c) 1 a 9.
 - d) 1 a 8.
 
 **47.** De los siguientes grupos de preceptos, señale el que reúne las garantías susceptibles de suspensión individual conforme al artículo 55.2 de la Constitución.
 
-- a) 17.3, 18.2 y 18.3.
-- b) 17.2, 18.1 y 18.4.
-- c) 17.2, 18.2 y 18.3.
-- d) 17.4, 18.2 y 19.
+- a) 17.4, 18.2 y 19.
+- b) 17.2, 18.2 y 18.3.
+- c) 17.3, 18.2 y 18.3.
+- d) 17.2, 18.1 y 18.4.
 
 **48.** Según el artículo 53.2 de la CE, ¿Ante qué órgano se interpone el recurso de amparo constitucional?
 
-- a) Tribunal de Cuentas.
+- a) Congreso de los Diputados.
 - b) Tribunal Constitucional.
 - c) Consejo de Estado.
-- d) Congreso de los Diputados.
+- d) Tribunal de Cuentas.
 
 **49.** ¿Cuál de los siguientes actos del Rey corresponde refrendar al presidente del Congreso de los Diputados?
 
-- a) La convocatoria de un referéndum consultivo del artículo 92.
-- b) El nombramiento de los ministros a propuesta del presidente del Gobierno.
-- c) La sanción de una ley aprobada por las Cortes Generales.
-- d) La disolución de ambas Cámaras prevista en el artículo 99.5.
+- a) La disolución de ambas Cámaras prevista en el artículo 99.5.
+- b) La sanción de una ley aprobada por las Cortes Generales.
+- c) El nombramiento de los ministros a propuesta del presidente del Gobierno.
+- d) La convocatoria de un referéndum consultivo del artículo 92.
 
 **50.** Señale la afirmación correcta sobre el artículo 17.3 de la CE en relación con el artículo 55.1:
 
-- a) Puede suspenderse en el estado de excepción, pero no en el de sitio.
-- b) Puede suspenderse en los estados de alarma y excepción.
-- c) Queda suspendido automáticamente en los estados de excepción y sitio.
-- d) Puede ser objeto de suspensión en el estado de sitio, pero no en el de excepción.
+- a) Su suspensión se produce con la declaración del estado de excepción o del estado de sitio.
+- b) Puede ser objeto de suspensión en el estado de sitio, pero no en el de excepción.
+- c) Puede suspenderse en los estados de alarma y excepción.
+- d) Puede suspenderse en el estado de excepción, pero no en el de sitio.
 
 **51.** La reforma constitucional de 2011 se centró en la siguiente materia:
 
-- a) Mayoría de edad.
-- b) Sucesión a la Corona.
-- c) Derecho de petición.
-- d) Estabilidad presupuestaria.
+- a) Estabilidad presupuestaria.
+- b) Derecho de petición.
+- c) Mayoría de edad.
+- d) Sucesión a la Corona.
 
 **52.** De conformidad con el artículo 57.4 de la CE, quedan excluidos de la sucesión quienes contraigan matrimonio contra la prohibición expresa de:
 
-- a) El Rey o las Cortes Generales; la exclusión no alcanza a sus descendientes.
-- b) El Rey y las Cortes Generales; la exclusión alcanza también a sus descendientes.
-- c) El Gobierno y el Rey; la exclusión alcanza solo al contrayente.
-- d) El Congreso y el Senado; la exclusión alcanza solo a los descendientes.
+- a) Los presidentes del Congreso y del Senado. La exclusión no alcanza al contrayente.
+- b) El Gobierno y el Rey. Los descendientes conservan su posición en la sucesión.
+- c) El Rey o las Cortes Generales; la exclusión no alcanza a sus descendientes.
+- d) El Rey y las Cortes Generales; la exclusión alcanza también a sus descendientes.
 
 **53.** ¿Qué apartado del artículo 18 garantiza el secreto de las comunicaciones?
 
-- a) 18.1.
-- b) 18.3.
-- c) 18.2.
-- d) 18.4.
+- a) 18.2.
+- b) 18.4.
+- c) 18.3.
+- d) 18.1.
 
 **54.** ¿Qué institución reconoce expresamente el artículo 27.10?
 
-- a) La autonomía de las universidades.
-- b) La autonomía del Ministerio Fiscal.
-- c) El Consejo de Estado.
-- d) La autonomía de los partidos respecto de la ley.
+- a) El Consejo de Estado.
+- b) La autonomía de las universidades.
+- c) La autonomía de los partidos respecto de la ley.
+- d) La autonomía del Ministerio Fiscal.
 
 **55.** Las asociaciones constituidas al amparo del artículo 22 deben inscribirse en un registro. ¿Con qué finalidad?
 
-- a) Autorización constitutiva general.
-- b) Control ideológico.
-- c) Publicidad.
-- d) Reconocimiento de nacionalidad.
+- a) Reconocimiento de nacionalidad.
+- b) Publicidad.
+- c) Autorización constitutiva general.
+- d) Control ideológico.
 
 **56.** De acuerdo con el artículo 21.2 de la CE, una manifestación comunicada a la autoridad podrá prohibirse:
 
-- a) Cuando el recorrido comporte una desviación del tráfico, aunque no haya peligro para personas o bienes.
-- b) Cuando no se haya solicitado autorización judicial previa.
-- c) Por razones de oportunidad apreciadas libremente por la autoridad.
-- d) Cuando existan razones fundadas de alteración del orden público, con peligro para personas o bienes.
+- a) Por razones de oportunidad apreciadas libremente por la autoridad.
+- b) Cuando existan razones fundadas de alteración del orden público, con peligro para personas o bienes.
+- c) Cuando el recorrido comporte una desviación del tráfico, aunque no haya peligro para personas o bienes.
+- d) Cuando no se haya solicitado autorización judicial previa.
 
 **57.** ¿Cuál de las siguientes libertades NO está incluida en la enumeración del artículo 55.1 de la CE?
 
-- a) Libertad de expresión del artículo 20.1.a.
-- b) Libertad de circulación del artículo 19.
-- c) Derecho de huelga del artículo 28.2.
+- a) Derecho de huelga del artículo 28.2.
+- b) Libertad de expresión del artículo 20.1.a.
+- c) Libertad de circulación del artículo 19.
 - d) Libertad ideológica del artículo 16.
 
 **58.** ¿Qué título constitucional regula la Corona?
 
-- a) Título III.
+- a) Título II.
 - b) Título IV.
 - c) Título V.
-- d) Título II.
+- d) Título III.
 
 **59.** Según el artículo 91 de la CE, el Rey sancionará las leyes aprobadas por las Cortes Generales en el plazo de:
 
-- a) Veinte días, las promulgará y ordenará su publicación en un plazo de quince días.
-- b) Quince días, pudiendo devolverlas a las Cortes para nueva deliberación.
-- c) Treinta días, las promulgará y ordenará su inmediata publicación.
-- d) Quince días, las promulgará y ordenará su inmediata publicación.
+- a) Quince días, pudiendo devolverlas a las Cortes para nueva deliberación.
+- b) Quince días, las promulgará y ordenará su inmediata publicación.
+- c) Veinte días, las promulgará y ordenará su publicación en un plazo de quince días.
+- d) Treinta días, las promulgará y ordenará su inmediata publicación.
 
 **60.** En el artículo 24.1 de la Constitución se reconoce:
 
-- a) Libertad de empresa.
-- b) Tutela judicial efectiva sin indefensión.
-- c) Derecho de petición.
+- a) Derecho de petición.
+- b) Libertad de empresa.
+- c) Tutela judicial efectiva sin indefensión.
 - d) Derecho a la vivienda.
 
 **61.** ¿Qué precepto fue reformado en 2024 en relación con las personas con discapacidad?
 
-- a) 43.
-- b) 49.
+- a) 49.
+- b) 27.
 - c) 50.
-- d) 27.
+- d) 43.
 
 **62.** ¿Cuál es la condición del Rey según el artículo 56.1?
 
-- a) Presidente del Gobierno.
+- a) Jefe del Estado, símbolo de su unidad y permanencia.
 - b) Jefe del Poder Judicial.
-- c) Presidente del Congreso.
-- d) Jefe del Estado, símbolo de su unidad y permanencia.
+- c) Presidente del Gobierno.
+- d) Presidente del Congreso.
 
 **63.** La pena de muerte en tiempo de guerra prevista por la legislación penal militar quedó abolida por la siguiente norma:
 
-- a) Ley Orgánica 11/1995.
-- b) Ley Orgánica 4/1981.
-- c) Ley Orgánica 6/1984.
-- d) Ley 39/2015.
+- a) Ley Orgánica 4/1981.
+- b) Ley Orgánica 11/1995.
+- c) Ley 39/2015.
+- d) Ley Orgánica 6/1984.
 
 **64.** Según el artículo 59.5 de la CE, ¿En nombre de quién se ejerce siempre la regencia?
 
-- a) Del Gobierno.
-- b) De las Cortes Generales.
-- c) Del presidente del Congreso.
-- d) Del Rey.
+- a) De las Cortes Generales.
+- b) Del Gobierno.
+- c) Del Rey.
+- d) Del presidente del Congreso.
 
 **65.** ¿Qué artículo regula el derecho a disfrutar de un medio ambiente adecuado y el deber de conservarlo?
 
-- a) 44.
-- b) 46.
-- c) 48.
-- d) 45.
+- a) 45.
+- b) 44.
+- c) 46.
+- d) 48.
 
 **66.** ¿Qué regula el artículo 51?
 
-- a) La defensa de consumidores y usuarios.
-- b) La objeción de conciencia.
-- c) El derecho de asociación.
-- d) La sucesión a la Corona.
+- a) La objeción de conciencia.
+- b) La sucesión a la Corona.
+- c) La defensa de consumidores y usuarios.
+- d) El derecho de asociación.
 
 **67.** ¿Qué artículo reconoce el derecho de los españoles a disfrutar de una vivienda digna y adecuada?
 
@@ -475,24 +475,24 @@
 
 **68.** Conforme al artículo 2 de la CE, la Constitución reconoce y garantiza:
 
-- a) La autonomía de las comunidades autónomas, sin referencia a nacionalidades ni regiones.
+- a) La autonomía de las nacionalidades y regiones, subordinada a su ratificación por referéndum estatal.
 - b) La autonomía de las nacionalidades y regiones y la soberanía de cada una de ellas.
 - c) La autonomía de las nacionalidades y regiones que integran la Nación española y la solidaridad entre todas ellas.
-- d) La autonomía de las nacionalidades y regiones, subordinada a su ratificación por referéndum estatal.
+- d) La autonomía de las comunidades autónomas, sin referencia a nacionalidades ni regiones.
 
 **69.** En relación con el derecho de reunión del artículo 21 de la CE, señale la opción INCORRECTA:
 
-- a) Las reuniones pacíficas y sin armas requieren autorización previa.
-- b) Las manifestaciones en lugares de tránsito público requieren comunicación previa.
+- a) Las manifestaciones en lugares de tránsito público requieren comunicación previa.
+- b) La reunión pacífica y sin armas es un derecho reconocido constitucionalmente.
 - c) La autoridad podrá prohibir una manifestación cuando existan razones fundadas de alteración del orden público con peligro para personas o bienes.
-- d) La reunión pacífica y sin armas es un derecho reconocido constitucionalmente.
+- d) Las reuniones pacíficas y sin armas requieren autorización previa.
 
 **70.** Según el artículo 13.2 de la CE, la excepción a la reserva de los derechos del artículo 23 a los españoles podrá establecerse:
 
-- a) Por tratado o ley, atendiendo a criterios de reciprocidad, respecto del sufragio activo y pasivo en las elecciones municipales.
-- b) Por reglamento, atendiendo a criterios de residencia, respecto de las elecciones municipales.
+- a) Por reglamento, atendiendo a criterios de residencia, respecto de las elecciones municipales.
+- b) Por ley orgánica, respecto del sufragio activo y pasivo en todas las elecciones.
 - c) Por tratado o ley para el sufragio activo en las elecciones generales.
-- d) Por ley orgánica, respecto del sufragio activo y pasivo en todas las elecciones.
+- d) Por tratado o ley, atendiendo a criterios de reciprocidad, respecto del sufragio activo y pasivo en las elecciones municipales.
 
 **71.** ¿Qué artículo fue reformado en 1992?
 
@@ -506,28 +506,28 @@
 - a) Causa de interés social y resolución administrativa, sin indemnización obligatoria.
 - b) Causa de utilidad pública, indemnización y consentimiento del titular.
 - c) Causa justificada de utilidad pública o interés social, indemnización y sujeción a lo dispuesto por las leyes.
-- d) Causa de utilidad pública o interés social y aprobación por ley orgánica individual en todo caso.
+- d) Causa de utilidad pública o interés social y una ley orgánica individual que autorice la medida, en sustitución de la indemnización.
 
 **73.** En materia de asociación, señale la respuesta INCORRECTA conforme al artículo 22 de la CE:
 
-- a) Las asociaciones que persigan fines o utilicen medios tipificados como delito son ilegales.
-- b) Las asociaciones podrán disolverse por resolución administrativa motivada.
+- a) Las asociaciones podrán disolverse por resolución administrativa motivada.
+- b) Las asociaciones secretas y las de carácter paramilitar están prohibidas.
 - c) Las asociaciones constituidas al amparo de este artículo deberán inscribirse a los solos efectos de publicidad.
-- d) Las asociaciones secretas y las de carácter paramilitar están prohibidas.
+- d) Las asociaciones que persigan fines o utilicen medios tipificados como delito son ilegales.
 
 **74.** Según el artículo 56.3 de la CE, los actos del Rey sujetos a refrendo:
 
-- a) Son válidos sin refrendo si se publican en el BOE.
-- b) Son válidos sin refrendo cuando el Rey los dicta en Consejo de Ministros.
-- c) Carecen de validez incluso cuando los refrenda la autoridad competente.
-- d) Carecen de validez sin refrendo.
+- a) Son válidos si se publican en el BOE aun sin refrendo.
+- b) Son válidos si se dictan en Consejo de Ministros aun sin refrendo.
+- c) Carecen de validez cuando falta el refrendo exigido.
+- d) Carecen de validez incluso si los refrenda la autoridad competente.
 
 **75.** ¿Quién puede acordar el secuestro de publicaciones conforme al artículo 20.5?
 
 - a) Cualquier autoridad policial mediante orden verbal.
-- b) La autoridad judicial mediante resolución.
+- b) El ministro competente sin control judicial.
 - c) El editor de oficio en nombre del Estado.
-- d) El ministro competente sin control judicial.
+- d) La autoridad judicial mediante resolución.
 
 **76.** Indique el intervalo de artículos de la sección primera del capítulo II del título I.
 
@@ -538,122 +538,122 @@
 
 **77.** ¿Cuál de las siguientes afirmaciones NO se corresponde con una garantía del artículo 9.3 de la CE?
 
-- a) La publicidad de las normas.
+- a) La jerarquía normativa.
 - b) La retroactividad de las disposiciones sancionadoras no favorables.
-- c) La responsabilidad de los poderes públicos.
-- d) La jerarquía normativa.
+- c) La publicidad de las normas.
+- d) La responsabilidad de los poderes públicos.
 
 **78.** Según el artículo 61.2 de la CE, el heredero de la Corona debe prestar juramento:
 
-- a) En el momento de ser llamado a la sucesión, sin exigencia de fidelidad al Rey.
+- a) Al alcanzar la mayoría de edad, sin incluir fidelidad al Rey.
 - b) Al ser proclamado Rey, aunque sea menor de edad.
 - c) Al alcanzar la mayoría de edad, incluyendo fidelidad al Rey.
-- d) Al alcanzar la mayoría de edad, sin incluir fidelidad al Rey.
+- d) En el momento de ser llamado a la sucesión, sin exigencia de fidelidad al Rey.
 
 **79.** Conforme al artículo 116.3 de la CE, el estado de excepción podrá declararse por un plazo máximo de:
 
-- a) Quince días, prorrogables por otros quince.
-- b) Treinta días, prorrogables por otros quince.
-- c) Sesenta días, sin posibilidad de prórroga.
-- d) Treinta días, prorrogables por otros treinta con los mismos requisitos.
+- a) Treinta días, prorrogables por otros treinta con los mismos requisitos.
+- b) Quince días, prorrogables por otros quince.
+- c) Treinta días, prorrogables por otros quince.
+- d) Sesenta días, sin posibilidad de prórroga.
 
 **80.** De acuerdo con el artículo 116.2 de la CE, el estado de alarma será declarado:
 
 - a) Por el Congreso mediante resolución a propuesta exclusiva del Gobierno.
 - b) Por el Gobierno mediante decreto, previa autorización del Senado.
 - c) Por el Gobierno mediante decreto acordado en Consejo de Ministros, dando cuenta al Congreso.
-- d) Por el Gobierno mediante decreto, previa autorización del Congreso en todo caso.
+- d) Por el Gobierno mediante decreto, previa autorización del Congreso.
 
 **81.** ¿Qué artículos comprende el capítulo de principios rectores de la política social y económica?
 
-- a) 39 a 52.
-- b) 30 a 38.
-- c) 53 a 54.
-- d) 15 a 29.
+- a) 53 a 54.
+- b) 15 a 29.
+- c) 39 a 52.
+- d) 30 a 38.
 
 **82.** Según el artículo 60.1 de la CE, en defecto de tutor testamentario, será tutor del Rey menor:
 
-- a) El padre o la madre, con independencia de su estado civil.
-- b) El pariente mayor de edad más próximo en el orden sucesorio.
-- c) El padre o la madre, mientras permanezcan viudos.
-- d) El regente en todo caso.
+- a) El regente en nombre del Rey por razón de su cargo.
+- b) El padre o la madre, mientras permanezcan viudos.
+- c) El padre o la madre, con independencia de su estado civil.
+- d) El pariente mayor de edad más próximo en el orden sucesorio.
 
 **83.** Según el artículo 25.3 de la CE, la Administración civil:
 
-- a) No podrá imponer sanciones que directa o subsidiariamente impliquen privación de libertad.
-- b) Podrá imponer sanciones subsidiarias de privación de libertad si una ley lo autoriza.
-- c) Podrá imponer privación de libertad directa, pero no subsidiaria.
+- a) Podrá imponer privación de libertad directa, pero no subsidiaria.
+- b) No podrá imponer sanciones que directa o subsidiariamente impliquen privación de libertad.
+- c) Podrá imponer sanciones subsidiarias de privación de libertad si una ley lo autoriza.
 - d) Podrá imponer sanciones de privación de libertad de hasta 72 horas.
 
 **84.** Señale los requisitos que exige el artículo 59.4 de la CE para ejercer la regencia:
 
-- a) Ser español de nacimiento y mayor de edad.
-- b) Ser español y haber cumplido veinticinco años.
+- a) Ser español y haber cumplido veinticinco años.
+- b) Ser español de nacimiento y mayor de edad.
 - c) Ser español y mayor de edad.
 - d) Ser español de nacimiento y miembro de las Cortes Generales.
 
 **85.** ¿Qué precepto modificó la reforma publicada el 20 de mayo de 2026?
 
-- a) 68.2.
-- b) 57.1.
-- c) 167.1.
-- d) 69.3.
+- a) 57.1.
+- b) 68.2.
+- c) 69.3.
+- d) 167.1.
 
 **86.** En una suspensión individual conforme al artículo 55.2, señale los controles que exige la Constitución.
 
-- a) Autorización exclusiva de la policía.
-- b) Autorización administrativa y supervisión del Ministerio Fiscal.
-- c) Intervención judicial necesaria y control parlamentario adecuado.
-- d) Referéndum previo obligatorio.
+- a) Referéndum previo obligatorio.
+- b) Autorización exclusiva de la policía.
+- c) Autorización administrativa y supervisión del Ministerio Fiscal.
+- d) Intervención judicial necesaria y control parlamentario adecuado.
 
 **87.** Según el artículo 53.3 de la CE, el reconocimiento, respeto y protección de los principios del capítulo III informarán:
 
-- a) La legislación positiva, la práctica judicial y la actuación de los poderes públicos.
-- b) La legislación orgánica y la actuación del Gobierno, con exclusión de la práctica judicial.
-- c) La práctica judicial, pero carecen de efectos para el legislador.
-- d) La legislación positiva y la actuación del Gobierno, pero no la práctica judicial.
+- a) La legislación positiva y la actuación del Gobierno, pero no la práctica judicial.
+- b) La práctica judicial, pero carecen de efectos para el legislador.
+- c) La legislación positiva, la práctica judicial y la actuación de los poderes públicos.
+- d) La legislación orgánica y la actuación del Gobierno, con exclusión de la práctica judicial.
 
 **88.** Según el artículo 53.1 de la CE, ¿Qué debe respetar la ley que regula el ejercicio de los derechos del capítulo II?
 
 - a) El criterio de oportunidad del Gobierno.
 - b) Los reglamentos internos de los partidos.
-- c) Su contenido esencial.
-- d) Cualquier restricción aunque vacíe el derecho.
+- c) Cualquier restricción aunque vacíe el derecho.
+- d) Su contenido esencial.
 
 **89.** Señale la opción correcta sobre la inviolabilidad del domicilio del artículo 18.2 de la CE:
 
-- a) Se exige el consentimiento del titular junto con una resolución judicial.
-- b) Cabe entrada o registro con consentimiento del titular o resolución judicial, salvo en caso de flagrante delito.
-- c) La entrada puede autorizarse mediante resolución administrativa motivada, incluso sin consentimiento.
-- d) La resolución judicial es imprescindible incluso cuando existe flagrante delito.
+- a) La entrada puede autorizarse mediante resolución administrativa motivada, incluso sin consentimiento.
+- b) Se exige el consentimiento del titular junto con una resolución judicial.
+- c) La resolución judicial es imprescindible incluso cuando existe flagrante delito.
+- d) Cabe entrada o registro con consentimiento del titular o resolución judicial, salvo en caso de flagrante delito.
 
 **90.** ¿A qué derecho extiende expresamente el artículo 53.2 el recurso de amparo, además del artículo 14 y la sección primera?
 
 - a) A la objeción de conciencia del artículo 30.2.
-- b) A la libertad de empresa del artículo 38.
-- c) Al derecho al trabajo del artículo 35.
+- b) Al derecho al trabajo del artículo 35.
+- c) A la libertad de empresa del artículo 38.
 - d) A la propiedad privada del artículo 33.
 
 **91.** ¿A qué institución atribuye el artículo 8 la defensa de la integridad territorial de España?
 
-- a) Al Tribunal Constitucional.
-- b) Al Consejo de Estado.
+- a) Al Consejo de Estado.
+- b) Al Tribunal Constitucional.
 - c) A las Fuerzas Armadas.
 - d) Al Defensor del Pueblo.
 
 **92.** ¿A quién reconoce el artículo 28.2 el derecho de huelga para defender sus intereses?
 
-- a) A los empresarios.
-- b) Solo a los funcionarios de carrera.
-- c) A los trabajadores.
-- d) A los partidos políticos.
+- a) A los partidos políticos.
+- b) A los trabajadores.
+- c) A los funcionarios de carrera por su relación de servicio con la Administración.
+- d) A los empresarios.
 
 **93.** Según el artículo 116.2 de la CE, ¿Qué órgano autoriza la prórroga del estado de alarma?
 
-- a) El Congreso de los Diputados.
+- a) El Tribunal Constitucional.
 - b) El Senado.
-- c) El Tribunal Constitucional.
-- d) El Consejo de Estado.
+- c) El Consejo de Estado.
+- d) El Congreso de los Diputados.
 
 **94.** De conformidad con el artículo 168 de la Constitución Española (CE), la aprobación del principio de reforma del título II exige:
 
@@ -671,65 +671,65 @@
 
 **96.** Conforme al artículo 11 de la CE, señale la respuesta correcta:
 
-- a) Ningún español, cualquiera que sea su modo de adquisición, podrá perder su nacionalidad.
+- a) Ningún español de origen podrá ser privado de su nacionalidad.
 - b) La Constitución fija directamente las causas de adquisición y pérdida de la nacionalidad, al margen de la ley.
-- c) Ningún español de origen podrá ser privado de su nacionalidad.
-- d) La doble nacionalidad está prohibida incluso mediante tratado.
+- c) La doble nacionalidad está prohibida incluso mediante tratado.
+- d) Ningún español, cualquiera que sea su modo de adquisición, podrá perder su nacionalidad.
 
 **97.** ¿En qué condiciones reconoce el artículo 23.2 el acceso a funciones y cargos públicos?
 
-- a) Sin requisitos de ningún tipo.
-- b) Por designación exclusiva del Rey.
-- c) Según criterios económicos fijados por la Administración para cada convocatoria.
-- d) En condiciones de igualdad y con los requisitos legales.
+- a) En condiciones de igualdad y con los requisitos legales.
+- b) Sin requisitos de ningún tipo.
+- c) Por designación exclusiva del Rey.
+- d) Según criterios económicos fijados por la Administración para cada convocatoria.
 
 **98.** ¿Qué artículo establece el deber de contribuir al sostenimiento de los gastos públicos?
 
 - a) 31.
-- b) 30.
-- c) 32.
+- b) 32.
+- c) 30.
 - d) 38.
 
 **99.** El artículo 19 de la Constitución reconoce a los españoles el derecho a:
 
-- a) Ejercer la huelga.
-- b) Acceder a cargos públicos.
-- c) Asociarse con fines lícitos.
-- d) Elegir libremente residencia y circular por el territorio nacional.
+- a) Acceder a cargos públicos.
+- b) Ejercer la huelga.
+- c) Elegir libremente residencia y circular por el territorio nacional.
+- d) Asociarse con fines lícitos.
 
 **100.** Según el artículo 57.2 de la CE, ¿Qué dignidad corresponde al heredero de la Corona desde el hecho que origine su llamamiento?
 
-- a) Presidente del Consejo de Estado.
-- b) Regente.
+- a) Infante sin otra dignidad.
+- b) Presidente del Consejo de Estado.
 - c) Príncipe o Princesa de Asturias.
-- d) Infante sin otra dignidad.
+- d) Regente.
 
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | C | 26 | A | 51 | D | 76 | C |
-| 2 | A | 27 | B | 52 | B | 77 | B |
-| 3 | C | 28 | D | 53 | B | 78 | C |
-| 4 | A | 29 | B | 54 | A | 79 | D |
-| 5 | C | 30 | A | 55 | C | 80 | C |
-| 6 | B | 31 | A | 56 | D | 81 | A |
-| 7 | C | 32 | D | 57 | D | 82 | C |
-| 8 | B | 33 | B | 58 | D | 83 | A |
-| 9 | D | 34 | B | 59 | D | 84 | C |
-| 10 | D | 35 | C | 60 | B | 85 | D |
-| 11 | B | 36 | B | 61 | B | 86 | C |
-| 12 | D | 37 | D | 62 | D | 87 | A |
-| 13 | A | 38 | C | 63 | A | 88 | C |
-| 14 | B | 39 | C | 64 | D | 89 | B |
-| 15 | B | 40 | C | 65 | D | 90 | A |
-| 16 | B | 41 | A | 66 | A | 91 | C |
-| 17 | B | 42 | B | 67 | B | 92 | C |
-| 18 | A | 43 | A | 68 | C | 93 | A |
-| 19 | D | 44 | D | 69 | A | 94 | A |
-| 20 | A | 45 | C | 70 | A | 95 | A |
-| 21 | D | 46 | B | 71 | A | 96 | C |
-| 22 | D | 47 | C | 72 | C | 97 | D |
-| 23 | B | 48 | B | 73 | B | 98 | A |
-| 24 | C | 49 | D | 74 | D | 99 | D |
-| 25 | A | 50 | D | 75 | B | 100 | C |
+| 1 | C | 26 | B | 51 | A | 76 | C |
+| 2 | C | 27 | C | 52 | D | 77 | B |
+| 3 | A | 28 | D | 53 | C | 78 | C |
+| 4 | A | 29 | A | 54 | B | 79 | A |
+| 5 | C | 30 | D | 55 | B | 80 | C |
+| 6 | C | 31 | C | 56 | B | 81 | C |
+| 7 | A | 32 | C | 57 | D | 82 | B |
+| 8 | B | 33 | A | 58 | A | 83 | B |
+| 9 | A | 34 | A | 59 | B | 84 | C |
+| 10 | C | 35 | A | 60 | C | 85 | C |
+| 11 | B | 36 | C | 61 | A | 86 | D |
+| 12 | C | 37 | A | 62 | A | 87 | C |
+| 13 | D | 38 | D | 63 | B | 88 | D |
+| 14 | B | 39 | D | 64 | C | 89 | D |
+| 15 | D | 40 | D | 65 | A | 90 | A |
+| 16 | D | 41 | C | 66 | C | 91 | C |
+| 17 | B | 42 | D | 67 | B | 92 | B |
+| 18 | A | 43 | C | 68 | C | 93 | D |
+| 19 | D | 44 | D | 69 | D | 94 | A |
+| 20 | D | 45 | A | 70 | D | 95 | A |
+| 21 | A | 46 | C | 71 | A | 96 | A |
+| 22 | C | 47 | B | 72 | C | 97 | A |
+| 23 | B | 48 | B | 73 | A | 98 | A |
+| 24 | B | 49 | A | 74 | C | 99 | C |
+| 25 | C | 50 | B | 75 | D | 100 | C |

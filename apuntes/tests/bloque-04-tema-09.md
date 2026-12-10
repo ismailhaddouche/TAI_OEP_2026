@@ -6,115 +6,115 @@
 
 **1.** ¿Qué siglas identifican un intermediario de seguridad para el acceso a servicios en la nube?
 
-- a) CSP.
-- b) CBT.
-- c) CIR.
+- a) CBT.
+- b) CIR.
+- c) CSP.
 - d) CASB.
 
 **2.** ¿Qué opción de firewall-cmd selecciona la configuración persistente en lugar de la configuración de ejecución?
 
-- a) `--quiet`
-- b) `--zone`
-- c) `--runtime-to-permanent`
-- d) `--permanent`
+- a) `--runtime-to-permanent`
+- b) `--permanent`
+- c) `--quiet`
+- d) `--zone`
 
 **3.** ¿Qué herramienta de configuración simplificada de cortafuegos se denomina Uncomplicated Firewall?
 
-- a) UFW.
-- b) EPP.
-- c) UTM.
+- a) UTM.
+- b) UFW.
+- c) EPP.
 - d) WAF.
 
 **4.** Una organización quiere dar acceso contextual únicamente a aplicaciones autorizadas, sin extender a los usuarios la conectividad IP general de su red interna. Señale la tecnología:
 
-- a) PPTP.
-- b) ZTNA.
-- c) RDP expuesto directamente.
+- a) RDP expuesto directamente.
+- b) PPTP.
+- c) ZTNA.
 - d) GRE.
 
-**5.** ¿Qué campo aparece en el tráiler ESP pero no en la cabecera AH?
+**5.** Al comparar la estructura de AH con la de ESP, se inspecciona el tráiler de ESP para saber cuántos bytes de relleno incluye. Seleccione el campo que indica esa cantidad.
 
-- a) Next Header.
+- a) Sequence Number.
 - b) Pad Length.
 - c) SPI.
-- d) Sequence Number.
+- d) Next Header.
 
 **6.** Dos sedes deben enlazar sus redes mediante un túnel entre las pasarelas, en lugar de establecer accesos individuales de usuario. La modalidad de VPN es:
 
-- a) Host-to-host.
-- b) Acceso remoto individual.
-- c) Site-to-site.
-- d) Loopback.
+- a) Loopback.
+- b) Site-to-site.
+- c) Host-to-host.
+- d) Acceso remoto individual.
 
 **7.** Una empresa necesita aplicar políticas al tráfico de navegación de sus usuarios y filtrar sus accesos web. Indique la tecnología orientada a ese fin:
 
-- a) HSM.
-- b) VLAN.
-- c) SAD.
-- d) SWG.
+- a) SAD.
+- b) SWG.
+- c) HSM.
+- d) VLAN.
 
 **8.** ¿Qué utilidad permite administrar firewalld desde la línea de comandos?
 
 - a) `ufw`
 - b) `netsh`
-- c) `nft`
-- d) `firewall-cmd`
+- c) `firewall-cmd`
+- d) `nft`
 
 **9.** ¿Cuál de las siguientes propiedades no proporciona AH por sí mismo?
 
 - a) Autenticación del origen de datos.
-- b) Protección antirrepetición cuando se habilita.
+- b) Confidencialidad.
 - c) Integridad sin conexión.
-- d) Confidencialidad.
+- d) Protección antirrepetición cuando se habilita.
 
 **10.** ¿Qué amenaza pretende agotar recursos de un servicio mediante tráfico procedente de numerosos orígenes?
 
-- a) ARP spoofing.
+- a) Replay.
 - b) DNSSEC.
 - c) DDoS.
-- d) Replay.
+- d) ARP spoofing.
 
 **11.** ¿Qué campo IP mutable durante el tránsito no se autentica con su valor ordinario mediante AH?
 
-- a) TTL.
-- b) Identificación del protocolo superior en AH.
-- c) Versión IP.
-- d) Dirección de origen ordinaria.
+- a) Versión IP.
+- b) TTL.
+- c) Dirección de origen ordinaria.
+- d) Identificación del protocolo superior en AH.
 
 **12.** ¿Qué opción de iptables muestra las reglas de la tabla seleccionada mediante su representación de especificaciones?
 
-- a) `-X`
-- b) `-F`
-- c) `-S`
-- d) `-Z`
+- a) `-Z`
+- b) `-X`
+- c) `-F`
+- d) `-S`
 
 **13.** El cifrado de MACsec se activa en un enlace Ethernet. Entre las propiedades propuestas, la que protege en ese enlace es:
 
-- a) Confidencialidad de las tramas protegidas.
+- a) Autenticación de todas las aplicaciones remotas.
 - b) Cifrado extremo a extremo de cualquier ruta IP.
-- c) Autenticación de todas las aplicaciones remotas.
+- c) Confidencialidad de las tramas protegidas.
 - d) Anonimato universal en Internet.
 
 **14.** Un switch debe impedir que las respuestas DHCP procedentes de puertos no autorizados lleguen a los clientes. ¿Cuál de los siguientes controles clasifica los puertos según su confianza para aplicar esa protección?
 
-- a) DHCP snooping.
-- b) LLDP.
+- a) LLDP.
+- b) Dynamic ARP Inspection.
 - c) Spanning Tree.
-- d) Dynamic ARP Inspection.
+- d) DHCP snooping.
 
 **15.** ¿Qué vulnerabilidad divulgada en 2017 se relaciona con la reinstalación de claves en intercambios WPA/WPA2?
 
 - a) BEAST.
-- b) POODLE.
+- b) KRACK.
 - c) Heartbleed.
-- d) KRACK.
+- d) POODLE.
 
 **16.** ¿Qué protocolo AAA orientado a administrar equipos de red permite solicitar autorización para cada comando de una sesión?
 
-- a) RADIUS.
-- b) EAP-TLS.
-- c) CHAP.
-- d) TACACS+.
+- a) EAP-TLS.
+- b) CHAP.
+- c) TACACS+.
+- d) RADIUS.
 
 **17.** ¿Qué puerto UDP utiliza habitualmente IKE cuando no se requiere NAT Traversal?
 
@@ -126,72 +126,72 @@
 **18.** ¿Qué protocolo permite encapsular paquetes de distintos protocolos de red, sin proporcionar cifrado propio?
 
 - a) TLS.
-- b) GRE.
+- b) SSH.
 - c) ESP con cifrado autenticado.
-- d) SSH.
+- d) GRE.
 
 **19.** Para investigar un incidente se quiere correlacionar lo observado en los equipos finales, en la red y en otros ámbitos de seguridad. La tecnología orientada a esa correlación es:
 
 - a) TPM.
-- b) RPKI.
-- c) EFS.
-- d) XDR.
+- b) XDR.
+- c) RPKI.
+- d) EFS.
 
-**20.** ¿Qué herramienta se orienta a la detección de intrusiones basada en host?
+**20.** El equipo quiere detectar intrusiones mediante un agente que vigile la actividad de cada servidor desde el propio sistema. Entre las herramientas propuestas, ¿cuál se orienta a esa función?
 
-- a) OSSEC.
-- b) OpenVPN.
-- c) Wireshark.
-- d) Nmap.
+- a) Wireshark.
+- b) OSSEC.
+- c) Nmap.
+- d) OpenVPN.
 
 **21.** Para publicar que un sistema autónomo está autorizado a originar un prefijo se necesita un objeto de RPKI. Seleccione el objeto apropiado:
 
-- a) SPN.
-- b) ROA.
-- c) CRL.
-- d) SLA.
+- a) SLA.
+- b) CRL.
+- c) ROA.
+- d) SPN.
 
 **22.** Un operador contrasta los anuncios BGP con las autorizaciones de origen obtenidas de RPKI y los clasifica como válidos, inválidos o sin cobertura. El procedimiento descrito es:
 
-- a) Validación de origen de rutas (ROV).
-- b) DNSSEC.
-- c) MACsec.
-- d) TLS.
+- a) TLS.
+- b) MACsec.
+- c) Validación de origen de rutas (ROV).
+- d) DNSSEC.
 
 **23.** La organización compra el dispositivo y permite que la persona usuaria lo utilice también para fines personales autorizados. Este modelo de gestión se denomina:
 
-- a) BYOD.
-- b) COBO sin uso personal.
-- c) CYOD.
+- a) CYOD.
+- b) BYOD.
+- c) COBO sin uso personal.
 - d) COPE.
 
 **24.** La investigación de una alerta concluye que la actividad señalada como maliciosa era legítima. Desde el punto de vista de la detección, el resultado es:
 
-- a) Falso positivo.
-- b) Verdadero negativo.
-- c) Falso negativo.
-- d) Verdadero positivo.
+- a) Verdadero positivo.
+- b) Falso negativo.
+- c) Verdadero negativo.
+- d) Falso positivo.
 
 **25.** ¿Qué intercambio IKEv2 permite crear asociaciones adicionales o renovar asociaciones existentes?
 
-- a) CREATE_CHILD_SA.
-- b) Aggressive Mode.
-- c) Quick Mode.
-- d) IKE_SA_INIT.
+- a) IKE_SA_INIT.
+- b) Quick Mode.
+- c) Aggressive Mode.
+- d) CREATE_CHILD_SA.
 
 **26.** ¿Qué mecanismo comprueba la confianza de los componentes de arranque conforme a una política de firmas?
 
 - a) DNSSEC.
-- b) BitLocker.
-- c) NAC.
-- d) Secure Boot.
+- b) Secure Boot.
+- c) BitLocker.
+- d) NAC.
 
 **27.** ¿Qué tecnología VPN trabaja sobre UDP en capa IP y utiliza claves públicas con un conjunto criptográfico predefinido?
 
-- a) PPTP.
-- b) L2TP sin IPsec.
-- c) WireGuard.
-- d) SSTP.
+- a) SSTP.
+- b) PPTP.
+- c) L2TP sin IPsec.
+- d) WireGuard.
 
 **28.** ¿Qué tipo de interfaz virtual entrega tramas Ethernet a un programa de VPN compatible?
 
@@ -202,65 +202,65 @@
 
 **29.** ¿Qué significan las siglas AAA en gestión de acceso a redes?
 
-- a) Autorización, anonimato y auditoría.
-- b) Autenticación, auditoría y disponibilidad.
-- c) Autenticación, acceso y administración.
+- a) Autenticación, auditoría y disponibilidad.
+- b) Autenticación, acceso y administración.
+- c) Autorización, anonimato y auditoría.
 - d) Autenticación, autorización y contabilización.
 
 **30.** Para saber si un paquete pertenece a una conexión ya establecida, Netfilter recurre al componente de seguimiento denominado:
 
-- a) Conntrack.
-- b) NSS.
-- c) Cron.
+- a) Cron.
+- b) Conntrack.
+- c) NSS.
 - d) PAM.
 
 **31.** El objetivo de la supervisión es detectar modificaciones en archivos mediante controles de integridad. Indique la herramienta asociada a esa tarea:
 
 - a) Kea.
-- b) Tripwire.
+- b) StrongSwan.
 - c) Squid.
-- d) StrongSwan.
+- d) Tripwire.
 
 **32.** Un IDS ha aprendido un patrón de comportamiento habitual y alerta ante desviaciones, en lugar de limitarse a comparar firmas conocidas. La técnica descrita es:
 
-- a) Detección de anomalías.
-- b) Detección por firmas.
-- c) Filtrado de direcciones estáticas.
-- d) Control de acceso discrecional.
+- a) Filtrado de direcciones estáticas.
+- b) Control de acceso discrecional.
+- c) Detección por firmas.
+- d) Detección de anomalías.
 
 **33.** ¿Qué arquitectura combina funciones de conectividad WAN y seguridad suministradas habitualmente desde infraestructura distribuida?
 
-- a) SIEM.
-- b) HIDS.
-- c) SSE.
-- d) SASE.
+- a) HIDS.
+- b) SSE.
+- c) SASE.
+- d) SIEM.
 
 **34.** ¿Qué mecanismo de autenticación PPP utiliza desafío y respuesta?
 
-- a) PAP.
-- b) IPCP.
-- c) CHAP.
-- d) LCP.
+- a) CHAP.
+- b) LCP.
+- c) PAP.
+- d) IPCP.
 
 **35.** ¿Qué puerto UDP se utiliza habitualmente para contabilización RADIUS?
 
-- a) 1813.
-- b) 1812.
-- c) 88.
-- d) 4500.
+- a) 1812.
+- b) 1813.
+- c) 4500.
+- d) 88.
 
 **36.** ¿Qué componente Zero Trust aplica las decisiones de acceso controlando las conexiones al recurso?
 
-- a) Policy Enforcement Point.
-- b) RIR.
-- c) Policy Engine.
-- d) DNS resolver.
+- a) RIR.
+- b) Policy Enforcement Point.
+- c) DNS resolver.
+- d) Policy Engine.
 
-**37.** ¿Qué número de protocolo IP identifica a ESP?
+**37.** Un analizador muestra el campo Protocolo de un paquete IPv4 de IPsec. Seleccione el valor que identifica a ESP.
 
-- a) 50.
+- a) 47.
 - b) 58.
-- c) 47.
+- c) 50.
 - d) 51.
 
 **38.** Dos pasarelas IPsec deben transportar el paquete IP original completo como contenido de un nuevo paquete IP. Señale el modo que lo permite:
@@ -270,89 +270,89 @@
 - c) Modo agresivo.
 - d) Modo transporte.
 
-**39.** ¿Qué campo de AH y ESP se utiliza para identificar la asociación de seguridad con la que se procesa el paquete?
+**39.** Al recibir un paquete IPsec, el destinatario debe localizar la asociación de seguridad con la que comprobarlo. Indique el campo de AH y ESP que permite identificarla.
 
-- a) SSID.
-- b) SPN.
-- c) ASN.
-- d) SPI.
+- a) ASN.
+- b) SSID.
+- c) SPI.
+- d) SPN.
 
 **40.** ¿Qué mecanismo Linux valida el camino inverso de paquetes IPv4 para ayudar a evitar determinadas suplantaciones de origen?
 
-- a) ip_forward.
-- b) TCP keepalive.
-- c) rp_filter.
-- d) SLAAC.
+- a) rp_filter.
+- b) SLAAC.
+- c) ip_forward.
+- d) TCP keepalive.
 
 **41.** ¿Qué término describe la propagación de un compromiso desde un sistema inicial hacia otros recursos internos?
 
-- a) Movimiento lateral.
-- b) Exfiltración.
-- c) Reconocimiento pasivo.
-- d) Failover.
+- a) Reconocimiento pasivo.
+- b) Failover.
+- c) Exfiltración.
+- d) Movimiento lateral.
 
 **42.** En Linux, un administrador utiliza `nft` para consultar y gestionar las reglas de filtrado. ¿Cuál de los sistemas propuestos está administrando con ese comando?
 
-- a) OpenVPN.
-- b) firewalld.
-- c) nftables.
-- d) iptables.
+- a) nftables.
+- b) iptables.
+- c) OpenVPN.
+- d) firewalld.
 
 **43.** ¿Qué término identifica una solución integrada de gestión de amenazas que reúne funciones de firewall, antimalware e IPS?
 
-- a) VDI.
+- a) UTM.
 - b) RPKI.
-- c) UTM.
-- d) VRF.
+- c) VRF.
+- d) VDI.
 
 **44.** ¿Qué RFC declara obsoleto IKEv1 y determinados algoritmos heredados?
 
-- a) RFC 3948.
+- a) RFC 4301.
 - b) RFC 7296.
 - c) RFC 9395.
-- d) RFC 4301.
+- d) RFC 3948.
 
 **45.** Además de gestionar accesos, la organización quiere impedir o detectar que se transfiera información fuera de los canales autorizados. La tecnología orientada a ese objetivo es:
 
-- a) DHCP.
-- b) NTP.
-- c) DLP.
+- a) NTP.
+- b) DLP.
+- c) DHCP.
 - d) LDP.
 
 **46.** ¿Qué sistema centraliza y correlaciona registros de múltiples fuentes para analizar eventos de seguridad?
 
-- a) PKI.
-- b) SIEM.
-- c) SAD.
-- d) SOAR.
+- a) SAD.
+- b) PKI.
+- c) SOAR.
+- d) SIEM.
 
 **47.** ¿Qué tipo de pasarela tiene como función característica intermediar conexiones a nivel de transporte, sin interpretar los mensajes en el protocolo de aplicación?
 
-- a) Circuit-level gateway.
-- b) Proxy de aplicación.
-- c) Servidor DNS autoritativo.
-- d) Router sin estado.
+- a) Router sin estado.
+- b) Servidor DNS autoritativo.
+- c) Circuit-level gateway.
+- d) Proxy de aplicación.
 
 **48.** Una misma infraestructura debe mantener tablas de encaminamiento virtuales separadas, no solo separar redes en capa 2. ¿Cuál de las siguientes tecnologías cumple ese requisito?
 
-- a) LACP.
-- b) VLAN.
-- c) WPS.
+- a) WPS.
+- b) LACP.
+- c) VLAN.
 - d) VRF.
 
 **49.** ¿Qué arquitectura clásica sitúa un host bastión detrás de un router de filtrado, dentro de la red interna y sin crear una subred perimetral independiente?
 
 - a) Dual-homed host sin router de filtrado.
-- b) Screened subnet.
-- c) Screened host.
+- b) Screened host.
+- c) Screened subnet.
 - d) Red plana.
 
 **50.** ¿Qué RFC especifica Authentication Header de IPsec?
 
 - a) RFC 4303.
-- b) RFC 4301.
-- c) RFC 3948.
-- d) RFC 4302.
+- b) RFC 3948.
+- c) RFC 4302.
+- d) RFC 4301.
 
 **51.** ¿Qué puerto UDP utiliza normalmente IPsec NAT Traversal para transportar ESP encapsulado?
 
@@ -364,18 +364,18 @@
 **52.** ¿Qué comando permite consultar las reglas nftables actualmente cargadas?
 
 - a) `ufw status`
-- b) `nft list ruleset`
-- c) `nft list tables`
+- b) `nft list tables`
+- c) `nft list ruleset`
 - d) `iptables -S`
 
 **53.** El equipo de seguridad necesita recoger telemetría de los puestos de usuario para detectar amenazas, investigarlas y responder a ellas. Seleccione la tecnología:
 
-- a) VPN.
-- b) DLP.
-- c) MDM.
-- d) EDR.
+- a) DLP.
+- b) EDR.
+- c) VPN.
+- d) MDM.
 
-**54.** ¿Qué zona perimetral permite alojar servicios publicados con acceso restringido a la red interna?
+**54.** Un servicio accesible desde Internet necesita quedar en un segmento separado de los equipos internos. Seleccione la zona perimetral diseñada para ese alojamiento.
 
 - a) Red de almacenamiento.
 - b) Red loopback.
@@ -384,36 +384,36 @@
 
 **55.** ¿Qué arquitectura utiliza clásicamente un bastión con dos interfaces sin reenvío IP directo entre ellas?
 
-- a) Screening router.
-- b) Dual-homed host.
+- a) Screened subnet.
+- b) Screening router.
 - c) Bridge transparente.
-- d) Screened subnet.
+- d) Dual-homed host.
 
 **56.** Se compara un cortafuegos que evalúa paquetes aisladamente con otro que conserva información sobre cada conexión. El segundo emplea:
 
-- a) Filtrado de paquetes sin estado.
-- b) Stateful inspection.
-- c) Repetidor multipuerto.
-- d) ACL sin estado.
+- a) ACL sin estado.
+- b) Repetidor multipuerto.
+- c) Stateful inspection.
+- d) Filtrado de paquetes sin estado.
 
 **57.** ¿Qué técnica defensiva redirige la resolución de dominios maliciosos a destinos controlados?
 
-- a) DNS rebinding.
+- a) DNS tunneling.
 - b) DNS sinkholing.
-- c) DNS tunneling.
+- c) DNS rebinding.
 - d) DNS cache poisoning.
 
 **58.** ¿Qué intercambio histórico de IKEv1 negociaba asociaciones IPsec durante su segunda fase?
 
 - a) Aggressive Mode.
-- b) Main Mode.
-- c) Quick Mode.
+- b) Quick Mode.
+- c) Main Mode.
 - d) IKE_AUTH.
 
 **59.** ¿Qué infraestructura del núcleo Linux proporciona puntos de tratamiento y filtrado de paquetes?
 
-- a) LVM.
-- b) Netfilter.
+- a) Netfilter.
+- b) LVM.
 - c) SELinux.
 - d) Systemd.
 
@@ -426,93 +426,93 @@
 
 **61.** ¿Qué publicación del NIST describe la arquitectura Zero Trust?
 
-- a) SP 800-207.
-- b) SP 800-145.
-- c) SP 800-218.
-- d) SP 800-61.
+- a) SP 800-145.
+- b) SP 800-207.
+- c) SP 800-61.
+- d) SP 800-218.
 
 **62.** ¿Qué base de datos IPsec contiene los parámetros de las asociaciones de seguridad activas?
 
-- a) SPD.
-- b) PAD.
-- c) RIB.
+- a) RIB.
+- b) SPD.
+- c) PAD.
 - d) SAD.
 
 **63.** Entre las referencias de IPsec, seleccione la que define la arquitectura general de seguridad para IP, no solo el protocolo AH o ESP:
 
-- a) RFC 4303.
-- b) RFC 4302.
-- c) RFC 4301.
-- d) RFC 7296.
+- a) RFC 7296.
+- b) RFC 4303.
+- c) RFC 4302.
+- d) RFC 4301.
 
 **64.** ¿Qué mecanismo histórico de autenticación PPP no aporta protección criptográfica propia de las credenciales transmitidas?
 
-- a) EAP-TLS.
-- b) PAP.
+- a) PAP.
+- b) EAP-TLS.
 - c) CHAP.
 - d) Kerberos.
 
 **65.** ¿Qué RFC especifica Encapsulating Security Payload?
 
-- a) RFC 2784.
-- b) RFC 4303.
+- a) RFC 4301.
+- b) RFC 2784.
 - c) RFC 4302.
-- d) RFC 4301.
+- d) RFC 4303.
 
 **66.** Un control de seguridad examina el tráfico en línea y, si detecta una amenaza, puede bloquearlo. La categoría de protección descrita es:
 
-- a) Honeypot.
-- b) IPS.
-- c) NetFlow collector.
-- d) IDS pasivo.
+- a) IPS.
+- b) IDS pasivo.
+- c) Honeypot.
+- d) NetFlow collector.
 
 **67.** ¿Qué protocolo de túnel utiliza habitualmente UDP 1701 y no cifra por sí mismo?
 
 - a) SSTP.
-- b) L2TP.
+- b) OpenVPN.
 - c) IKEv2.
-- d) OpenVPN.
+- d) L2TP.
 
 **68.** ¿Qué número de protocolo IP identifica a AH?
 
-- a) 47.
-- b) 50.
-- c) 46.
-- d) 51.
+- a) 51.
+- b) 47.
+- c) 50.
+- d) 46.
 
 **69.** ¿Qué protocolo VPN histórico utiliza un canal de control TCP 1723 y una variante de GRE?
 
-- a) L2TP.
+- a) PPTP.
 - b) WireGuard.
-- c) PPTP.
+- c) L2TP.
 - d) SSTP.
 
 **70.** ¿Qué componente lógico de Zero Trust decide si se concede acceso a un recurso según las políticas aplicables?
 
-- a) Policy Engine.
-- b) Policy Administrator.
-- c) Servidor de nombres.
-- d) Policy Enforcement Point.
+- a) Policy Administrator.
+- b) Servidor de nombres.
+- c) Policy Enforcement Point.
+- d) Policy Engine.
 
 **71.** Para exigir dos factores no basta con pedir dos secretos memorizados. Indique la combinación que pertenece a dos categorías diferentes:
 
-- a) PIN y pregunta secreta.
-- b) Contraseña y llave física de seguridad.
-- c) Dos contraseñas independientes.
-- d) Contraseña y PIN.
+- a) Dos contraseñas independientes.
+- b) Contraseña y PIN.
+- c) PIN y pregunta secreta.
+- d) Contraseña y llave física de seguridad.
 
 **72.** ¿Qué RFC define el marco Extensible Authentication Protocol?
 
-- a) RFC 7296.
+- a) RFC 4251.
 - b) RFC 3748.
-- c) RFC 4251.
+- c) RFC 7296.
 - d) RFC 2865.
 
 **73.** ¿Qué método EAP admite autenticación mutua mediante certificados?
 
-- a) CHAP.
-- b) EAP-TLS.
-- c) PAP.
+- a) PAP.
+- b) CHAP.
+- c) EAP-TLS.
 - d) EAP-MD5.
 
 **74.** ¿Qué característica tienen las asociaciones de seguridad AH y ESP?
@@ -520,216 +520,216 @@
 - a) Son unidireccionales.
 - b) No requieren parámetros criptográficos.
 - c) Son bidireccionales.
-- d) Solo se utilizan en IPv6.
+- d) Están definidas para IPv6, con exclusión de IPv4.
 
 **75.** Para comprobar la norma que define la protección de tramas Ethernet mediante MACsec debe consultarse:
 
-- a) 802.1AB.
-- b) 802.1Q.
-- c) 802.1X.
-- d) 802.1AE.
+- a) 802.1X.
+- b) 802.1AE.
+- c) 802.1Q.
+- d) 802.1AB.
 
 **76.** ¿Qué mecanismo de conmutación verifica asociaciones IPv4-MAC de confianza para proteger frente a ARP poisoning?
 
-- a) Link Aggregation.
-- b) Port mirroring.
-- c) DHCP relay.
-- d) Dynamic ARP Inspection.
+- a) DHCP relay.
+- b) Link Aggregation.
+- c) Dynamic ARP Inspection.
+- d) Port mirroring.
 
 **77.** ¿Qué mecanismo de autenticación utiliza WPA3-Personal?
 
 - a) WEP.
-- b) TKIP.
-- c) SAE.
-- d) PAP.
+- b) SAE.
+- c) PAP.
+- d) TKIP.
 
 **78.** ¿Qué RFC especifica TACACS+?
 
-- a) RFC 2865.
+- a) RFC 4301.
 - b) RFC 8907.
-- c) RFC 4301.
+- c) RFC 2865.
 - d) RFC 3748.
 
 **79.** La prioridad en los puestos de usuario es contar con medidas de protección preventivas integradas. Indique la categoría de producto que pone el foco en esa función:
 
-- a) EPP.
-- b) XDR.
+- a) EDR.
+- b) EPP.
 - c) SIEM.
-- d) EDR.
+- d) XDR.
 
 **80.** ¿Qué tipo de VPN de operador proporciona servicios de encaminamiento IP separado sin garantizar cifrado?
 
-- a) L2VPN.
-- b) L3VPN.
-- c) SFTP.
-- d) HTTPS.
+- a) SFTP.
+- b) HTTPS.
+- c) L2VPN.
+- d) L3VPN.
 
 **81.** ¿Qué motor WAF puede emplear las reglas OWASP Core Rule Set?
 
-- a) WireGuard.
-- b) Zeek.
-- c) Postfix.
-- d) ModSecurity.
+- a) Postfix.
+- b) ModSecurity.
+- c) WireGuard.
+- d) Zeek.
 
 **82.** ¿Qué denominación histórica tenía el analizador de red Zeek?
 
 - a) Snort.
-- b) Sagan.
-- c) Bro.
+- b) Bro.
+- c) Sagan.
 - d) Tripwire.
 
 **83.** Se necesita un software de VPN que admita tanto interfaces TUN como TAP y utilice TLS en su canal de control. Seleccione la solución:
 
-- a) WireGuard.
+- a) GRE.
 - b) PPTP.
 - c) OpenVPN.
-- d) GRE.
+- d) WireGuard.
 
 **84.** ¿Qué arquitectura clásica utiliza una subred perimetral entre redes de distinta confianza?
 
 - a) Screened subnet.
-- b) Screened host sin subred intermedia.
+- b) Host-only.
 - c) Peer-to-peer.
-- d) Host-only.
+- d) Screened host sin subred intermedia.
 
 **85.** ¿Qué protocolo VPN encapsula PPP sobre HTTPS normalmente mediante TCP 443?
 
-- a) PPTP.
-- b) L2F.
-- c) SSTP.
+- a) L2F.
+- b) SSTP.
+- c) PPTP.
 - d) GRE.
 
 **86.** ¿Qué intercambio IKEv2 autentica normalmente a los extremos y establece la primera CHILD_SA?
 
-- a) INFORMATIONAL.
-- b) IKE_SA_INIT.
+- a) IKE_SA_INIT.
+- b) INFORMATIONAL.
 - c) IKE_AUTH.
 - d) Main Mode.
 
 **87.** El equipo quiere coordinar y automatizar procedimientos de respuesta autorizados, no limitarse a centralizar eventos. Esta función corresponde a:
 
-- a) SOAR.
+- a) SNMP.
 - b) MDM.
-- c) SNMP.
+- c) SOAR.
 - d) SIEM.
 
 **88.** ¿Qué herramienta de análisis de tráfico permite examinar protocolos mediante capturas autorizadas de paquetes?
 
-- a) Keytool.
-- b) Maven.
-- c) Wireshark.
-- d) SFC.
+- a) SFC.
+- b) Wireshark.
+- c) Maven.
+- d) Keytool.
 
 **89.** ¿Qué base de datos IPsec recoge información para autorizar interlocutores?
 
-- a) FIB.
-- b) PAD.
+- a) PAD.
+- b) SPD.
 - c) SAD.
-- d) SPD.
+- d) FIB.
 
 **90.** La protección debe centrarse en la aplicación web y para ello inspeccionará el tráfico HTTP. El tipo de cortafuegos diseñado específicamente para ese uso es:
 
-- a) NIDS pasivo.
+- a) NAC.
 - b) WAF.
 - c) DLP de almacenamiento.
-- d) NAC.
+- d) NIDS pasivo.
 
 **91.** ¿Qué RFC especifica la encapsulación UDP de paquetes ESP para atravesar NAT?
 
-- a) RFC 3948.
-- b) RFC 2637.
-- c) RFC 2661.
-- d) RFC 2784.
+- a) RFC 2784.
+- b) RFC 3948.
+- c) RFC 2637.
+- d) RFC 2661.
 
 **92.** ¿Qué herramienta de administración clásica de Windows ofrece el contexto advfirewall?
 
-- a) `diskpart`
-- b) `bcdedit`
-- c) `netsh`
-- d) `regedit`
+- a) `bcdedit`
+- b) `regedit`
+- c) `diskpart`
+- d) `netsh`
 
 **93.** Al documentar la negociación IKEv2 se requiere citar su especificación de la IETF. Indique el RFC:
 
-- a) RFC 2661.
-- b) RFC 7296.
+- a) RFC 7296.
+- b) RFC 2661.
 - c) RFC 9395.
 - d) RFC 2409.
 
 **94.** ¿Qué término identifica la interposición de un tercero entre dos interlocutores?
 
-- a) Repudio.
+- a) Denegación de servicio distribuida.
 - b) Movimiento lateral.
-- c) Man-in-the-Middle.
-- d) Denegación de servicio distribuida.
+- c) Repudio.
+- d) Man-in-the-Middle.
 
 **95.** ¿Qué algoritmo permite proporcionar cifrado autenticado en ESP mediante una configuración compatible?
 
-- a) SHA-256 sin clave.
-- b) CRC32.
-- c) Base64.
-- d) AES-GCM.
+- a) CRC32.
+- b) AES-GCM.
+- c) SHA-256 sin clave.
+- d) Base64.
 
 **96.** Antes de procesar un paquete, IPsec debe decidir si lo descarta, lo protege o lo permite sin protección. Las políticas que guían esa decisión se guardan en:
 
-- a) SAD.
-- b) MIB.
-- c) PAD.
-- d) SPD.
+- a) PAD.
+- b) SPD.
+- c) SAD.
+- d) MIB.
 
 **97.** ¿Qué puerto UDP se utiliza habitualmente para autenticación RADIUS según RFC 2865?
 
-- a) 49.
-- b) 636.
-- c) 1813.
-- d) 1812.
+- a) 1812.
+- b) 1813.
+- c) 49.
+- d) 636.
 
 **98.** La política corporativa requiere encaminar en general el tráfico remoto por el túnel de la VPN, conforme a su configuración, en lugar de limitarlo a redes concretas. Indique la modalidad:
 
-- a) Full tunnel.
-- b) Host-only.
-- c) Proxy directo.
-- d) Split tunnel.
+- a) Split tunnel.
+- b) Proxy directo.
+- c) Full tunnel.
+- d) Host-only.
 
 **99.** ¿Qué intercambio IKEv2 negocia parámetros criptográficos y comunica nonces y contribuciones Diffie-Hellman?
 
-- a) INFORMATIONAL.
-- b) IKE_AUTH.
+- a) IKE_AUTH.
+- b) Quick Mode.
 - c) IKE_SA_INIT.
-- d) Quick Mode.
+- d) INFORMATIONAL.
 
 **100.** ¿Qué término designa una red de recursos señuelo aislados y monitorizados?
 
-- a) Honeynet.
-- b) Backbone.
-- c) Extranet.
-- d) Honeypot individual.
+- a) Honeypot individual.
+- b) Extranet.
+- c) Honeynet.
+- d) Backbone.
 
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | D | 26 | D | 51 | D | 76 | D |
-| 2 | D | 27 | C | 52 | B | 77 | C |
-| 3 | A | 28 | B | 53 | D | 78 | B |
-| 4 | B | 29 | D | 54 | C | 79 | A |
-| 5 | B | 30 | A | 55 | B | 80 | B |
-| 6 | C | 31 | B | 56 | B | 81 | D |
-| 7 | D | 32 | A | 57 | B | 82 | C |
-| 8 | D | 33 | D | 58 | C | 83 | C |
-| 9 | D | 34 | C | 59 | B | 84 | A |
-| 10 | C | 35 | A | 60 | C | 85 | C |
-| 11 | A | 36 | A | 61 | A | 86 | C |
-| 12 | C | 37 | A | 62 | D | 87 | A |
-| 13 | A | 38 | B | 63 | C | 88 | C |
-| 14 | A | 39 | D | 64 | B | 89 | B |
-| 15 | D | 40 | C | 65 | B | 90 | B |
-| 16 | D | 41 | A | 66 | B | 91 | A |
-| 17 | A | 42 | C | 67 | B | 92 | C |
-| 18 | B | 43 | C | 68 | D | 93 | B |
-| 19 | D | 44 | C | 69 | C | 94 | C |
-| 20 | A | 45 | C | 70 | A | 95 | D |
-| 21 | B | 46 | B | 71 | B | 96 | D |
-| 22 | A | 47 | A | 72 | B | 97 | D |
-| 23 | D | 48 | D | 73 | B | 98 | A |
-| 24 | A | 49 | C | 74 | A | 99 | C |
-| 25 | A | 50 | D | 75 | D | 100 | A |
+| 1 | D | 26 | B | 51 | D | 76 | C |
+| 2 | B | 27 | D | 52 | C | 77 | B |
+| 3 | B | 28 | B | 53 | B | 78 | B |
+| 4 | C | 29 | D | 54 | C | 79 | B |
+| 5 | B | 30 | B | 55 | D | 80 | D |
+| 6 | B | 31 | D | 56 | C | 81 | B |
+| 7 | B | 32 | D | 57 | B | 82 | B |
+| 8 | C | 33 | C | 58 | B | 83 | C |
+| 9 | B | 34 | A | 59 | A | 84 | A |
+| 10 | C | 35 | B | 60 | C | 85 | B |
+| 11 | B | 36 | B | 61 | B | 86 | C |
+| 12 | D | 37 | C | 62 | D | 87 | C |
+| 13 | C | 38 | B | 63 | D | 88 | B |
+| 14 | D | 39 | C | 64 | A | 89 | A |
+| 15 | B | 40 | A | 65 | D | 90 | B |
+| 16 | C | 41 | D | 66 | A | 91 | B |
+| 17 | A | 42 | A | 67 | D | 92 | D |
+| 18 | D | 43 | A | 68 | A | 93 | A |
+| 19 | B | 44 | C | 69 | A | 94 | D |
+| 20 | B | 45 | B | 70 | D | 95 | B |
+| 21 | C | 46 | D | 71 | D | 96 | B |
+| 22 | C | 47 | C | 72 | B | 97 | A |
+| 23 | D | 48 | D | 73 | C | 98 | C |
+| 24 | D | 49 | B | 74 | A | 99 | C |
+| 25 | D | 50 | C | 75 | B | 100 | C |

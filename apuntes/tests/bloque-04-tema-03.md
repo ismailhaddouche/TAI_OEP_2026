@@ -6,338 +6,338 @@
 
 **1.** Se comparan herramientas de observabilidad. Interesa la que recopila métricas como series temporales y admite consultas PromQL. Seleccione el producto:
 
-- a) Keycloak.
-- b) RabbitMQ.
+- a) RabbitMQ.
+- b) Keycloak.
 - c) Prometheus.
 - d) Jaeger.
 
 **2.** Al preparar el DNS de un dominio, se necesita indicar los servidores que recibirán su correo y sus preferencias. Señale el tipo de registro que contiene esa información:
 
-- a) SRV
-- b) CAA
-- c) MX
-- d) PTR
+- a) CAA
+- b) SRV
+- c) PTR
+- d) MX
 
 **3.** Dos contenedores ya tienen espacios de nombres separados. ¿Qué mecanismo del núcleo Linux permite imponer a cada grupo de procesos un límite distinto de memoria y CPU?
 
-- a) OverlayFS.
-- b) Namespaces.
-- c) Cgroups.
-- d) Udev.
+- a) Namespaces.
+- b) Udev.
+- c) OverlayFS.
+- d) Cgroups.
 
 **4.** ¿Qué tipo de registro DNS utiliza DANE para asociar certificados o claves protegidos mediante DNSSEC?
 
-- a) TLSA
-- b) CAA
+- a) MX
+- b) TLSA
 - c) NAPTR
-- d) MX
+- d) CAA
 
 **5.** ¿Qué tecnología permite crear contenedores de sistema en Linux?
 
-- a) WIM
-- b) OVF
-- c) VDI
-- d) LXC
+- a) VDI
+- b) LXC
+- c) OVF
+- d) WIM
 
 **6.** ¿Qué RFC especifica IMAP4rev2?
 
 - a) RFC 3501.
-- b) RFC 1939.
-- c) RFC 9051.
-- d) RFC 5321.
+- b) RFC 5321.
+- c) RFC 1939.
+- d) RFC 9051.
 
 **7.** Hay mensajes de Postfix pendientes de entrega. Para consultar la cola, sin revisar únicamente los parámetros de configuración, se utiliza:
 
-- a) `doveconf -n`
-- b) `postfix check`
-- c) `postconf -n`
+- a) `postconf -n`
+- b) `doveconf -n`
+- c) `postfix check`
 - d) `postqueue -p`
 
 **8.** La imagen debe conservar un ejecutable de entrada, que puede combinarse con argumentos predeterminados en `CMD`. En un Dockerfile, la instrucción encargada de fijarlo es:
 
-- a) WORKDIR
-- b) ENTRYPOINT
-- c) RUN
-- d) COPY
+- a) COPY
+- b) RUN
+- c) ENTRYPOINT
+- d) WORKDIR
 
 **9.** ¿Qué mecanismo obtiene un resultado válido si al menos una comprobación SPF o DKIM tiene éxito y su dominio está alineado con el del campo `From`?
 
-- a) ARC
-- b) DANE
-- c) DMARC
-- d) SPF
+- a) DMARC
+- b) SPF
+- c) ARC
+- d) DANE
 
 **10.** Se desea mantener un número determinado de réplicas de un Pod. ¿Cuál de los siguientes recursos de Kubernetes es el controlador que cumple esa función?
 
-- a) ConfigMap
+- a) ReplicaSet
 - b) PersistentVolume
-- c) ReplicaSet
-- d) Secret
+- c) Secret
+- d) ConfigMap
 
 **11.** ¿Qué protocolo permite sincronizar correo, contactos y calendarios de Microsoft Exchange con dispositivos móviles normalmente sobre HTTPS?
 
-- a) Exchange ActiveSync.
-- b) ODMR.
-- c) POP3.
-- d) QMTP.
+- a) POP3.
+- b) Exchange ActiveSync.
+- c) QMTP.
+- d) ODMR.
 
 **12.** Un contenedor Docker está en marcha. Para iniciar otro proceso dentro del mismo contenedor, sin acoplarse al proceso ya existente, la orden apropiada es:
 
-- a) `docker create`
-- b) `docker exec`
-- c) `docker inspect`
-- d) `docker attach`
+- a) `docker attach`
+- b) `docker create`
+- c) `docker exec`
+- d) `docker inspect`
 
 **13.** Una organización conecta su nube privada con una pública mediante tecnología que permite trasladar datos y aplicaciones entre ambas. Las dos infraestructuras conservan su identidad. Según NIST, señale el modelo de despliegue resultante.
 
-- a) Nube híbrida.
-- b) Nube privada.
-- c) Nube comunitaria.
-- d) Nube pública.
+- a) Nube comunitaria.
+- b) Nube pública.
+- c) Nube privada.
+- d) Nube híbrida.
 
 **14.** Una carga de Kubernetes con estado necesita tanto una identidad estable como una asociación estable con el almacenamiento. El recurso apropiado es:
 
 - a) StatefulSet
-- b) Ingress
-- c) ConfigMap
+- b) ConfigMap
+- c) Ingress
 - d) ReplicaSet
 
 **15.** ¿Qué producto se utiliza como service mesh para gestionar comunicaciones entre servicios?
 
-- a) RabbitMQ.
-- b) PostgreSQL.
+- a) PostgreSQL.
+- b) RabbitMQ.
 - c) Jenkins.
 - d) Istio.
 
 **16.** Dos equipos deben desplegar exactamente el mismo contenido de una imagen aunque cambie su etiqueta. Indique el identificador criptográfico con el que deben referenciarla:
 
 - a) Tag.
-- b) Namespace.
+- b) Repository.
 - c) Digest.
-- d) Repository.
+- d) Namespace.
 
 **17.** ¿Qué agente se encarga principalmente de transferir mensajes entre servidores de correo?
 
-- a) MTA
-- b) MAA
+- a) MAA
+- b) MTA
 - c) MUA
 - d) MDA
 
 **18.** El modelo que registra los cambios de una aplicación no coincide con el que utilizan sus consultas. Se desea mantener ambos modelos separados. El patrón que lo plantea es:
 
 - a) CQRS
-- b) Saga
+- b) Event Sourcing
 - c) 2PC
-- d) Event Sourcing
+- d) Saga
 
 **19.** En un diagnóstico de correo se quieren reconstruir los saltos de transporte del mensaje. La cabecera que permite seguirlos es:
 
 - a) `In-Reply-To`
 - b) `Content-Disposition`
-- c) References
-- d) Received
+- c) `References`
+- d) `Received`
 
 **20.** ¿Qué agente acepta mensajes originados por usuarios y aplica políticas de envío?
 
-- a) MAA
+- a) MDA
 - b) MUA
-- c) MDA
+- c) MAA
 - d) MSA
 
 **21.** Para referenciar un nombre DNS externo desde un Service, sin que este cree por sí mismo un proxy de tráfico, se configura el tipo:
 
-- a) LoadBalancer
-- b) ClusterIP
-- c) ExternalName
+- a) ExternalName
+- b) LoadBalancer
+- c) ClusterIP
 - d) NodePort
 
-**22.** ¿Qué tipo de Service publica un puerto en los nodos del clúster según las condiciones de la plataforma?
+**22.** Un servicio debe poder alcanzarse mediante un puerto abierto en las direcciones de los nodos de Kubernetes. ¿Qué tipo de Service proporciona ese comportamiento?
 
 - a) NodePort
 - b) ExternalName
-- c) ConfigMap
-- d) ClusterIP
+- c) ClusterIP
+- d) ConfigMap
 
 **23.** ¿Qué runtime de bajo nivel ejecuta contenedores conforme a la especificación OCI Runtime?
 
-- a) Helm
+- a) etcd
 - b) kubelet
-- c) `etcd`
-- d) `runc`
+- c) Helm
+- d) runc
 
 **24.** Un intermediario reenvía correo y se necesita conservar, mediante una cadena firmada, los resultados de autenticación observados antes del reenvío. El mecanismo es:
 
-- a) MTA-STS
-- b) TLS-RPT
-- c) ARC
-- d) SPF
+- a) SPF
+- b) MTA-STS
+- c) TLS-RPT
+- d) ARC
 
 **25.** Se va a transferir una imagen Docker con sus capas a otro anfitrión, donde deberá poder cargarse de nuevo. ¿Cuál de los comandos propuestos genera el archivo?
 
-- a) `docker save`
-- b) `docker export`
-- c) `docker logs`
-- d) `docker commit`
+- a) `docker logs`
+- b) `docker save`
+- c) `docker commit`
+- d) `docker export`
 
 **26.** ¿Qué nombre de buzón funcional identifica RFC 2142 para incidencias relacionadas con el transporte de correo SMTP?
 
-- a) WEBMASTER
-- b) NEWSMASTER
-- c) POSTMASTER
+- a) NEWSMASTER
+- b) POSTMASTER
+- c) WEBMASTER
 - d) HOSTMASTER
 
 **27.** ¿Qué término de Domain-Driven Design delimita un ámbito dentro del cual un modelo de dominio tiene significado coherente?
 
 - a) Bounded context.
-- b) Data transfer object.
+- b) Value object.
 - c) Aggregate root.
-- d) Value object.
+- d) Data transfer object.
 
 **28.** ¿Qué registro DNS permite realizar resolución inversa de una dirección IP?
 
-- a) PTR
-- b) CNAME
-- c) SOA
-- d) MX
+- a) MX
+- b) PTR
+- c) CNAME
+- d) SOA
 
 **29.** En Kubernetes, las solicitudes de administración del clúster llegan a un punto central de acceso a la API. ¿Cuál de los siguientes componentes desempeña ese papel?
 
-- a) `kube-proxy`
-- b) `kube-apiserver`
-- c) `kube-scheduler`
-- d) kubelet
+- a) kube-scheduler
+- b) kubelet
+- c) kube-proxy
+- d) kube-apiserver
 
 **30.** Se quieren recibir informes de fallos en la negociación o el transporte TLS entre servidores SMTP, en lugar de publicar una política de exigencia de TLS. Señale el mecanismo:
 
 - a) S/MIME
-- b) TLS-RPT
+- b) SPF
 - c) OpenPGP
-- d) SPF
+- d) TLS-RPT
 
-**31.** ¿Qué comando Docker crea un contenedor sin iniciarlo?
+**31.** Se quiere preparar un contenedor para iniciarlo más adelante con una orden separada. Seleccione el comando de Docker que crea el contenedor sin iniciarlo.
 
-- a) `docker create`
-- b) `docker run`
-- c) `docker exec`
-- d) `docker start`
+- a) `docker run`
+- b) `docker start`
+- c) `docker create`
+- d) `docker exec`
 
 **32.** El receptor quiere comprobar mediante una clave pública obtenida por DNS la firma de partes de un mensaje de correo. Indique el mecanismo de autenticación:
 
-- a) TLS-RPT
-- b) MTA-STS
-- c) DKIM
-- d) SPF
+- a) MTA-STS
+- b) DKIM
+- c) SPF
+- d) TLS-RPT
 
 **33.** ¿Qué puerto TCP está registrado para submission de correo con TLS implícito?
 
 - a) 993
-- b) 465
-- c) 587
-- d) 995
+- b) 587
+- c) 995
+- d) 465
 
 **34.** ¿Qué codificación MIME permite representar datos binarios mediante caracteres ASCII sin proporcionar cifrado?
 
-- a) `base64`
+- a) SHA-256
 - b) UTF-16
-- c) SHA-256
-- d) AES-GCM
+- c) AES-GCM
+- d) base64
 
 **35.** Un valor se necesita durante la construcción de una imagen Docker, pero no debe convertirse automáticamente en una variable de entorno del contenedor. En el Dockerfile se define con:
 
-- a) ARG
-- b) USER
+- a) USER
+- b) ARG
 - c) ENV
 - d) EXPOSE
 
 **36.** ¿Qué característica esencial del cloud permite aprovisionar y liberar recursos rápidamente según la demanda?
 
-- a) Servicio medido.
-- b) Acceso amplio por red.
-- c) Agrupación de recursos.
-- d) Elasticidad rápida.
+- a) Agrupación de recursos.
+- b) Elasticidad rápida.
+- c) Servicio medido.
+- d) Acceso amplio por red.
 
 **37.** ¿Qué componente del ecosistema Netflix OSS se asocia al registro y descubrimiento de servicios?
 
-- a) Eureka.
-- b) Ribbon.
-- c) Hystrix.
-- d) Zuul.
+- a) Hystrix.
+- b) Eureka.
+- c) Zuul.
+- d) Ribbon.
 
 **38.** En una instalación habitual de Postfix, los parámetros generales se comprueban en:
 
 - a) `/etc/aliases`
-- b) `/etc/postfix/main.cf`
-- c) `/etc/postfix/master.cf`
-- d) `/etc/dovecot/dovecot.conf`
+- b) `/etc/dovecot/dovecot.conf`
+- c) `/etc/postfix/main.cf`
+- d) `/etc/postfix/master.cf`
 
 **39.** ¿Qué parámetro de Postfix configura el nombre utilizado por el cliente SMTP saliente en HELO o EHLO?
 
-- a) `mydestination`
-- b) `relay_domains`
-- c) `smtpd_banner`
-- d) `smtp_helo_name`
+- a) `relay_domains`
+- b) `smtp_helo_name`
+- c) `mydestination`
+- d) `smtpd_banner`
 
 **40.** ¿Qué formato de almacenamiento de correo utiliza archivos individuales para los mensajes y directorios como cur, new y tmp?
 
-- a) EML como formato de directorios.
-- b) Mbox.
-- c) Maildir.
-- d) PST.
+- a) Maildir.
+- b) PST.
+- c) EML como formato de directorios.
+- d) Mbox.
 
 **41.** ¿Qué parámetro de Content-Type delimita las partes de un mensaje MIME multiparte?
 
-- a) `filename`
-- b) `charset`
-- c) `boundary`
-- d) name
+- a) `name`
+- b) `boundary`
+- c) `filename`
+- d) `charset`
 
 **42.** ¿Qué comando POP3 anula las marcas de eliminación de mensajes durante la transacción?
 
 - a) QUIT
 - b) RSET
-- c) DELE
-- d) STAT
+- c) STAT
+- d) DELE
 
 **43.** Un contenedor necesita acceder a un directorio ya existente del anfitrión, elegido por su ruta concreta. La modalidad de montaje correspondiente es:
 
-- a) Registry.
+- a) Capa escribible.
 - b) Volumen gestionado.
 - c) Bind mount.
-- d) Capa escribible.
+- d) Registry.
 
 **44.** ¿Qué recurso constituye la unidad mínima desplegable de Kubernetes?
 
-- a) Deployment
+- a) Service
 - b) Pod
-- c) Service
-- d) Namespace
+- c) Namespace
+- d) Deployment
 
 **45.** ¿Qué agente de Kubernetes gestiona los Pods asignados a un nodo?
 
-- a) Helm
+- a) kube-proxy
 - b) kubelet
-- c) `kube-apiserver`
-- d) kube-proxy
+- c) Helm
+- d) kube-apiserver
 
 **46.** ¿Qué RFC define On-Demand Mail Relay (ODMR), para sistemas con conectividad intermitente?
 
-- a) RFC 2142.
-- b) RFC 2645.
-- c) RFC 6376.
-- d) RFC 7208.
+- a) RFC 7208.
+- b) RFC 6376.
+- c) RFC 2142.
+- d) RFC 2645.
 
 **47.** Una aplicación tarda en inicializarse. Elija la sonda de Kubernetes que retrasa las comprobaciones de vitalidad y disponibilidad hasta que el arranque se considera correcto:
 
-- a) `exec`
-- b) `livenessProbe`
-- c) `startupProbe`
-- d) `readinessProbe`
+- a) `readinessProbe`
+- b) `startupProbe`
+- c) `livenessProbe`
+- d) `exec`
 
 **48.** ¿Qué comando SMTP utiliza un cliente para iniciar una sesión ESMTP y conocer extensiones del servidor?
 
 - a) VRFY
-- b) HELO
-- c) EHLO
+- b) EHLO
+- c) HELO
 - d) NOOP
 
 **49.** ¿Qué publicación del NIST define cinco características esenciales, tres modelos de servicio y cuatro modelos de despliegue cloud?
@@ -349,38 +349,38 @@
 
 **50.** En Kubernetes cabe distinguir el volumen persistente de la solicitud de almacenamiento que formula una carga. Esta última se representa mediante:
 
-- a) StorageClass
-- b) ConfigMap
-- c) PersistentVolumeClaim
-- d) PersistentVolume
+- a) PersistentVolumeClaim
+- b) PersistentVolume
+- c) ConfigMap
+- d) StorageClass
 
 **51.** ¿Qué cabecera de correo permite identificar individualmente un mensaje?
 
-- a) `Return-Path`
-- b) `Reply-To`
-- c) Subject
+- a) `Reply-To`
+- b) `Return-Path`
+- c) `Subject`
 - d) `Message-ID`
 
 **52.** ¿Qué componente selecciona los nodos en los que se ejecutarán Pods pendientes de planificación?
 
-- a) `kube-scheduler`
+- a) kube-scheduler
 - b) kubelet
-- c) `etcd`
-- d) `kube-controller-manager`
+- c) kube-controller-manager
+- d) etcd
 
 **53.** ¿Qué producto permite operar un registro privado de imágenes compatible con OCI?
 
-- a) Harbor.
+- a) Dovecot.
 - b) Grafana.
 - c) Ansible.
-- d) Dovecot.
+- d) Harbor.
 
 **54.** El receptor quiere comprobar si la dirección IP del emisor está autorizada para la identidad SMTP evaluada. Señale el mecanismo que realiza esa comprobación:
 
-- a) ARC
+- a) SPF
 - b) DMARC
 - c) DKIM
-- d) SPF
+- d) ARC
 
 **55.** Una aplicación solo necesita exponer un Service dentro de su clúster Kubernetes. Se desea la dirección interna estable del tipo predeterminado. Ese tipo es:
 
@@ -389,46 +389,46 @@
 - c) ExternalName
 - d) LoadBalancer
 
-**56.** ¿Qué comando POP3 solicita negociar TLS sobre una conexión ya establecida?
+**56.** Un cliente POP3 ya ha conectado sin TLS y, antes de autenticarse, pide elevar la conexión a cifrada. ¿Qué comando utiliza?
 
-- a) AUTH TLS
-- b) RETR
+- a) STARTTLS
+- b) AUTH TLS
 - c) STLS
-- d) STARTTLS
+- d) RETR
 
 **57.** ¿Qué herramienta permite gestionar contenedores sin depender obligatoriamente de un daemon central y admite ejecución rootless?
 
-- a) Podman.
-- b) Kube-scheduler.
-- c) Kube-proxy.
-- d) Docker Swarm.
+- a) Kube-scheduler.
+- b) Docker Swarm.
+- c) Podman.
+- d) Kube-proxy.
 
 **58.** Un mensaje MIME incluye texto plano y HTML como representaciones alternativas del mismo contenido. El tipo de contenedor apropiado es:
 
-- a) `application/octet-stream`
+- a) `multipart/mixed`
 - b) `multipart/form-data`
-- c) `multipart/mixed`
-- d) `multipart/alternative`
+- c) `multipart/alternative`
+- d) `application/octet-stream`
 
 **59.** ¿Qué componente de OpenStack proporciona servicios de identidad y autenticación?
 
 - a) Keystone.
-- b) Horizon.
+- b) Neutron.
 - c) Nova.
-- d) Neutron.
+- d) Horizon.
 
 **60.** ¿Qué componente de OpenStack administra el almacenamiento persistente de bloques?
 
-- a) Swift.
-- b) Glance.
-- c) Neutron.
+- a) Neutron.
+- b) Swift.
+- c) Glance.
 - d) Cinder.
 
 **61.** ¿En qué modelo de servicio cloud el consumidor despliega aplicaciones mientras el proveedor gestiona el sistema operativo y la plataforma de ejecución?
 
-- a) PaaS
+- a) SaaS
 - b) DaaS
-- c) SaaS
+- c) PaaS
 - d) IaaS
 
 **62.** ¿Qué proyecto facilita la instrumentación, recopilación y exportación de señales de telemetría como trazas, métricas y logs?
@@ -438,33 +438,33 @@
 - c) Helm.
 - d) OpenTelemetry.
 
-**63.** ¿Qué instrucción Dockerfile documenta los puertos de escucha sin publicarlos automáticamente en el anfitrión?
+**63.** Un Dockerfile debe indicar qué puerto escucha el programa dentro del contenedor. La declaración tiene carácter informativo y se gestionará la publicación por separado. Identifique la instrucción.
 
-- a) EXPOSE
-- b) PUBLISH
-- c) VOLUME
-- d) ENTRYPOINT
+- a) PUBLISH
+- b) ENTRYPOINT
+- c) EXPOSE
+- d) VOLUME
 
 **64.** ¿Qué mecanismo del núcleo Linux aísla las vistas de recursos de procesos, como PID y red?
 
-- a) Cgroups.
-- b) Namespaces.
-- c) Journaling.
+- a) Namespaces.
+- b) Journaling.
+- c) Cgroups.
 - d) LVM.
 
 **65.** En un Dockerfile, la instrucción que declara directamente la imagen base de una etapa de construcción es:
 
-- a) RUN
-- b) FROM
-- c) WORKDIR
-- d) ARG
+- a) ARG
+- b) WORKDIR
+- c) FROM
+- d) RUN
 
 **66.** ¿Qué mecanismo Linux permite restringir las llamadas al sistema disponibles para un proceso?
 
-- a) Systemd timers.
-- b) Seccomp.
-- c) PAM.
-- d) GRUB.
+- a) PAM.
+- b) GRUB.
+- c) Seccomp.
+- d) Systemd timers.
 
 **67.** ¿Qué familia de respuestas SMTP identifica fallos temporales?
 
@@ -475,157 +475,157 @@
 
 **68.** En una transacción SMTP, el cliente comunica el remitente del sobre antes de indicar el destinatario. Indique la orden que establece ese remitente:
 
-- a) DATA
-- b) MAIL FROM
+- a) RCPT TO
+- b) DATA
 - c) EHLO
-- d) RCPT TO
+- d) MAIL FROM
 
 **69.** ¿En qué modelo de servicio cloud el consumidor administra habitualmente el sistema operativo invitado sobre infraestructura del proveedor?
 
 - a) FaaS
-- b) SaaS
+- b) PaaS
 - c) IaaS
-- d) PaaS
+- d) SaaS
 
 **70.** ¿Qué patrón conserva una secuencia de eventos como fuente del estado de una entidad?
 
-- a) Event Sourcing.
-- b) Transactional Outbox.
-- c) Circuit Breaker.
-- d) Bulkhead.
+- a) Bulkhead.
+- b) Circuit Breaker.
+- c) Event Sourcing.
+- d) Transactional Outbox.
 
 **71.** ¿Qué iniciativa mantiene especificaciones abiertas de imágenes, ejecución y distribución de contenedores?
 
-- a) CSI
-- b) CRI
-- c) OCI
-- d) CNI
+- a) CNI
+- b) OCI
+- c) CRI
+- d) CSI
 
 **72.** Un equipo va a desplegar un servicio gestionado de Kubernetes en Azure. Indique la oferta de Microsoft que corresponde a ese servicio:
 
-- a) AKS
-- b) EKS
+- a) EC2
+- b) AKS
 - c) GKE
-- d) EC2
+- d) EKS
 
 **73.** ¿Qué modelo de despliegue del NIST reserva una nube a organizaciones que comparten requisitos o intereses comunes?
 
-- a) Nube comunitaria.
-- b) Nube híbrida.
-- c) Multicloud.
+- a) Multicloud.
+- b) Nube comunitaria.
+- c) Nube híbrida.
 - d) Nube pública.
 
-**74.** ¿Qué componente almacena de forma persistente el estado del clúster Kubernetes?
+**74.** Tras reiniciar el plano de control de Kubernetes, se necesitan conservar los objetos que describen el estado del clúster. Indique el almacén que cumple esa función.
 
-- a) `kube-proxy`
-- b) CoreDNS
-- c) containerd
-- d) `etcd`
+- a) CoreDNS
+- b) containerd
+- c) kube-proxy
+- d) etcd
 
 **75.** ¿Qué servidor proporciona habitualmente acceso a buzones mediante IMAP y POP3?
 
-- a) Thunderbird.
+- a) Postfix.
 - b) Dovecot.
-- c) Postfix.
-- d) Sendmail.
+- c) Sendmail.
+- d) Thunderbird.
 
 **76.** El equipo quiere desplegar una copia de un Pod de monitorización en cada nodo elegible. El controlador que persigue ese patrón de despliegue es:
 
 - a) Deployment
-- b) HorizontalPodAutoscaler
-- c) CronJob
-- d) DaemonSet
+- b) DaemonSet
+- c) HorizontalPodAutoscaler
+- d) CronJob
 
 **77.** ¿Qué agente realiza la entrega final al buzón de destino?
 
-- a) MTA
-- b) MSA
-- c) MDA
-- d) MUA
+- a) MUA
+- b) MTA
+- c) MSA
+- d) MDA
 
 **78.** La demanda de una aplicación fluctúa. En Kubernetes se quiere ajustar automáticamente el número de réplicas a partir de las métricas configuradas. Indique el recurso:
 
-- a) ResourceQuota
-- b) StorageClass
-- c) NetworkPolicy
-- d) HorizontalPodAutoscaler
+- a) NetworkPolicy
+- b) ResourceQuota
+- c) HorizontalPodAutoscaler
+- d) StorageClass
 
 **79.** ¿Qué preferencia MX se selecciona prioritariamente cuando existen varios destinos disponibles con distintas preferencias?
 
-- a) La del registro publicado más recientemente.
+- a) La del nombre más largo.
 - b) La de valor numérico mayor.
-- c) La del nombre más largo.
-- d) La de valor numérico menor.
+- c) La de valor numérico menor.
+- d) La del registro publicado más recientemente.
 
 **80.** En una compra, el servicio de inventario confirma la reserva de stock. Si después falla el pago, se libera la reserva mediante otra transacción local. ¿Qué patrón coordina esos pasos?
 
-- a) Cache Aside.
-- b) Rate Limiting.
-- c) 2PL.
-- d) Saga.
+- a) Rate Limiting.
+- b) 2PL.
+- c) Saga.
+- d) Cache Aside.
 
 **81.** ¿Qué recurso administra ReplicaSets y actualizaciones declarativas de cargas normalmente sin estado?
 
-- a) DaemonSet
-- b) Service
+- a) Deployment
+- b) DaemonSet
 - c) Job
-- d) Deployment
+- d) Service
 
 **82.** ¿Qué patrón limita la propagación de fallos aislando conjuntos de recursos entre componentes?
 
 - a) Circuit Breaker.
-- b) Service Discovery.
-- c) Bulkhead.
+- b) Bulkhead.
+- c) Service Discovery.
 - d) Retry.
 
 **83.** ¿Qué comando IMAP selecciona un buzón en modo de solo lectura?
 
 - a) STORE
-- b) FETCH
+- b) EXAMINE
 - c) SELECT
-- d) EXAMINE
+- d) FETCH
 
 **84.** Antes de enviar una orden SMTP, el cliente recibe un saludo del servidor Postfix. El parámetro que permite configurar el texto de ese saludo inicial es:
 
-- a) `mydestination`
-- b) `smtpd_banner`
-- c) `relayhost`
-- d) `smtp_helo_name`
+- a) `smtp_helo_name`
+- b) `relayhost`
+- c) `smtpd_banner`
+- d) `mydestination`
 
 **85.** ¿Qué puerto TCP corresponde al acceso IMAP con TLS implícito?
 
-- a) 465
-- b) 993
-- c) 143
-- d) 995
+- a) 995
+- b) 465
+- c) 993
+- d) 143
 
 **86.** ¿Qué runtime de contenedores implementa la interfaz CRI de Kubernetes?
 
-- a) CRI-O
-- b) runc directamente como servidor CRI
+- a) BuildKit
+- b) CRI-O
 - c) Docker Compose
-- d) BuildKit
+- d) runc directamente como servidor CRI
 
 **87.** Durante una incidencia, una instancia sigue viva pero todavía no debe recibir tráfico ordinario. La sonda que comprueba si está lista para recibirlo es:
 
-- a) `readinessProbe`
+- a) `startupProbe`
 - b) `postStart`
-- c) `livenessProbe`
-- d) `startupProbe`
+- c) `readinessProbe`
+- d) `livenessProbe`
 
 **88.** ¿Qué mecanismo permite publicar, en modo `enforce`, una política de transporte SMTP que exige TLS y validación del certificado?
 
 - a) SPF
-- b) TLS-RPT
+- b) MTA-STS
 - c) DKIM
-- d) MTA-STS
+- d) TLS-RPT
 
 **89.** ¿Cuál de estos protocolos de transporte admite el campo protocol de un Service de Kubernetes además de TCP y UDP, cuando existe soporte?
 
-- a) HTTP
+- a) HTTPS
 - b) FTP
 - c) SCTP
-- d) HTTPS
+- d) HTTP
 
 **90.** ¿Qué producto se utiliza habitualmente como MTA SMTP en sistemas Linux?
 
@@ -636,31 +636,31 @@
 
 **91.** ¿Qué cabecera MIME permite indicar si un contenido se presenta como adjunto?
 
-- a) `Content-Transfer-Encoding`
-- b) `Content-Disposition`
+- a) `Content-Disposition`
+- b) `MIME-Version`
 - c) `Message-ID`
-- d) `MIME-Version`
+- d) `Content-Transfer-Encoding`
 
 **92.** ¿Qué RFC especifica el formato de mensajes de Internet que sucedió a RFC 2822?
 
-- a) RFC 5321.
-- b) RFC 5322.
-- c) RFC 9051.
+- a) RFC 5322.
+- b) RFC 9051.
+- c) RFC 5321.
 - d) RFC 1939.
 
 **93.** Se necesita exportar el sistema de archivos de un contenedor Docker, sin incluir el contenido de los volúmenes montados. ¿Cuál de las siguientes órdenes cumple el requisito?
 
-- a) `docker inspect`
+- a) `docker save`
 - b) `docker pull`
-- c) `docker save`
+- c) `docker inspect`
 - d) `docker export`
 
 **94.** La aplicación ya ha arrancado, pero se quiere detectar que deja de responder y provocar el reinicio del contenedor si la comprobación falla repetidamente. Seleccione la sonda:
 
-- a) `readinessProbe`
-- b) `startupProbe`
+- a) `startupProbe`
+- b) `livenessProbe`
 - c) `preStop`
-- d) `livenessProbe`
+- d) `readinessProbe`
 
 **95.** ¿Qué herramienta define y administra aplicaciones Docker multicontenedor mediante archivos YAML como compose.yaml?
 
@@ -671,17 +671,17 @@
 
 **96.** ¿Qué proxy se utiliza como plano de datos en diversas arquitecturas de service mesh, incluido Istio en sus configuraciones habituales?
 
-- a) Eureka.
-- b) etcd.
-- c) Envoy.
+- a) Envoy.
+- b) Eureka.
+- c) etcd.
 - d) Jaeger.
 
 **97.** Una aplicación en AWS necesita guardar datos como objetos, no como volúmenes de bloques asociados a instancias. Seleccione el servicio diseñado para almacenamiento de objetos:
 
-- a) Amazon EC2.
-- b) Amazon S3.
-- c) Amazon EKS.
-- d) Amazon EBS.
+- a) Amazon EKS.
+- b) Amazon EBS.
+- c) Amazon EC2.
+- d) Amazon S3.
 
 **98.** ¿Qué interfaz integra runtimes de contenedores con kubelet?
 
@@ -692,44 +692,44 @@
 
 **99.** ¿Qué herramienta empaqueta aplicaciones Kubernetes en charts?
 
-- a) Prometheus.
-- b) Helm.
-- c) Ansible.
+- a) Helm.
+- b) Ansible.
+- c) Prometheus.
 - d) Istio.
 
 **100.** ¿Qué puerto TCP se asocia a la transferencia SMTP entre MTA?
 
-- a) 587
+- a) 110
 - b) 25
-- c) 110
-- d) 465
+- c) 465
+- d) 587
 
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | C | 26 | C | 51 | D | 76 | D |
-| 2 | C | 27 | A | 52 | A | 77 | C |
-| 3 | C | 28 | A | 53 | A | 78 | D |
-| 4 | A | 29 | B | 54 | D | 79 | D |
-| 5 | D | 30 | B | 55 | B | 80 | D |
-| 6 | C | 31 | A | 56 | C | 81 | D |
-| 7 | D | 32 | C | 57 | A | 82 | C |
-| 8 | B | 33 | B | 58 | D | 83 | D |
-| 9 | C | 34 | A | 59 | A | 84 | B |
-| 10 | C | 35 | A | 60 | D | 85 | B |
-| 11 | A | 36 | D | 61 | A | 86 | A |
-| 12 | B | 37 | A | 62 | D | 87 | A |
-| 13 | A | 38 | B | 63 | A | 88 | D |
-| 14 | A | 39 | D | 64 | B | 89 | C |
-| 15 | D | 40 | C | 65 | B | 90 | B |
-| 16 | C | 41 | C | 66 | B | 91 | B |
-| 17 | A | 42 | B | 67 | B | 92 | B |
-| 18 | A | 43 | C | 68 | B | 93 | D |
-| 19 | D | 44 | B | 69 | C | 94 | D |
-| 20 | D | 45 | B | 70 | A | 95 | D |
-| 21 | C | 46 | B | 71 | C | 96 | C |
-| 22 | A | 47 | C | 72 | A | 97 | B |
-| 23 | D | 48 | C | 73 | A | 98 | D |
-| 24 | C | 49 | C | 74 | D | 99 | B |
-| 25 | A | 50 | C | 75 | B | 100 | B |
+| 1 | C | 26 | B | 51 | D | 76 | B |
+| 2 | D | 27 | A | 52 | A | 77 | D |
+| 3 | D | 28 | B | 53 | D | 78 | C |
+| 4 | B | 29 | D | 54 | A | 79 | C |
+| 5 | B | 30 | D | 55 | B | 80 | C |
+| 6 | D | 31 | C | 56 | C | 81 | A |
+| 7 | D | 32 | B | 57 | C | 82 | B |
+| 8 | C | 33 | D | 58 | C | 83 | B |
+| 9 | A | 34 | D | 59 | A | 84 | C |
+| 10 | A | 35 | B | 60 | D | 85 | C |
+| 11 | B | 36 | B | 61 | C | 86 | B |
+| 12 | C | 37 | B | 62 | D | 87 | C |
+| 13 | D | 38 | C | 63 | C | 88 | B |
+| 14 | A | 39 | B | 64 | A | 89 | C |
+| 15 | D | 40 | A | 65 | C | 90 | B |
+| 16 | C | 41 | B | 66 | C | 91 | A |
+| 17 | B | 42 | B | 67 | B | 92 | A |
+| 18 | A | 43 | C | 68 | D | 93 | D |
+| 19 | D | 44 | B | 69 | C | 94 | B |
+| 20 | D | 45 | B | 70 | C | 95 | D |
+| 21 | A | 46 | D | 71 | B | 96 | A |
+| 22 | A | 47 | B | 72 | B | 97 | D |
+| 23 | D | 48 | B | 73 | B | 98 | D |
+| 24 | D | 49 | C | 74 | D | 99 | A |
+| 25 | B | 50 | A | 75 | B | 100 | B |

@@ -13,136 +13,136 @@
 
 **2.** ¿Qué artículo del Real Decreto Legislativo 1/2013 regula específicamente las condiciones básicas de accesibilidad y no discriminación en tecnologías y servicios de la sociedad de la información y medios de comunicación social?
 
-- a) Artículo 9.
-- b) Artículo 12.
-- c) Artículo 32.
-- d) Artículo 24.
+- a) Artículo 24.
+- b) Artículo 9.
+- c) Artículo 12.
+- d) Artículo 32.
 
 **3.** El foco de teclado entra en un componente, pero el usuario no puede abandonarlo con el teclado. Identifique el criterio WCAG que trata de forma directa ese problema.
 
-- a) 2.4.7.
-- b) 2.1.2.
-- c) 2.1.1.
+- a) 2.1.1.
+- b) 2.4.7.
+- c) 2.1.2.
 - d) 2.5.1.
 
 **4.** Un control ya tiene un nombre accesible. Se quiere añadir una descripción a partir de un texto de ayuda existente en otro elemento. Seleccione el atributo ARIA para referenciarlo.
 
-- a) `aria-pressed`
-- b) `aria-hidden`
-- c) `aria-labelledby`
-- d) `aria-describedby`
+- a) `aria-labelledby`
+- b) `aria-pressed`
+- c) `aria-describedby`
+- d) `aria-hidden`
 
 **5.** ¿Qué metodología W3C estructura la evaluación de conformidad WCAG en alcance, exploración, muestra, evaluación e informe?
 
 - a) WUEP.
-- b) STRIDE.
-- c) WCAG-EM.
-- d) SUS.
+- b) SUS.
+- c) STRIDE.
+- d) WCAG-EM.
 
 **6.** ¿Qué tecnología de autenticación basada en claves públicas se asocia a las passkeys?
 
-- a) PAP.
+- a) FTP.
 - b) FIDO2/WebAuthn.
-- c) FTP.
-- d) WEP.
+- c) WEP.
+- d) PAP.
 
 **7.** ¿Qué directiva se conoce como Acta Europea de Accesibilidad y regula requisitos de determinados productos y servicios?
 
 - a) Directiva (UE) 2019/882.
 - b) Directiva (UE) 2022/2555.
-- c) Directiva (UE) 2016/2102.
-- d) Directiva (UE) 2019/1024.
+- c) Directiva (UE) 2019/1024.
+- d) Directiva (UE) 2016/2102.
 
 **8.** Un aviso se ofrece de manera que la información necesaria pueda percibirse con distintas capacidades sensoriales y en diferentes condiciones ambientales. Señale el principio de diseño universal aplicado.
 
-- a) Tolerancia al error.
-- b) Tamaño y espacio para aproximación y uso.
-- c) Información perceptible.
+- a) Información perceptible.
+- b) Tolerancia al error.
+- c) Tamaño y espacio para aproximación y uso.
 - d) Bajo esfuerzo físico.
 
 **9.** ¿Qué nivel tiene el criterio 1.4.10 Reajuste del contenido (Reflow) de WCAG 2.1 y 2.2?
 
-- a) AA.
-- b) Prioridad 1 de WCAG 1.0.
+- a) Prioridad 1 de WCAG 1.0.
+- b) AA.
 - c) AAA.
 - d) A.
 
 **10.** Durante una revisión se compara el inventario de dependencias de terceros con catálogos de vulnerabilidades conocidas. Indique la técnica que realiza ese análisis.
 
-- a) SAST.
-- b) UAT.
+- a) SCA.
+- b) SAST.
 - c) DAST.
-- d) SCA.
+- d) UAT.
 
 **11.** ¿Qué publicación NIST define SSDF versión 1.1?
 
-- a) SP 800-53.
-- b) SP 800-61.
-- c) SP 800-218.
+- a) SP 800-218.
+- b) SP 800-53.
+- c) SP 800-61.
 - d) SP 800-63.
 
 **12.** ¿Qué norma internacional adoptó originalmente WCAG 2.0?
 
-- a) ISO/IEC 25010:2011.
+- a) ISO/IEC 27001:2022.
 - b) ISO 9241-11:2018.
-- c) ISO/IEC 27001:2022.
+- c) ISO/IEC 25010:2011.
 - d) ISO/IEC 40500:2012.
 
-**13.** ¿Qué criterio de WCAG 2.1 relativo al procesamiento del marcado (Parsing) se eliminó de WCAG 2.2?
+**13.** Un equipo migra una evaluación de WCAG 2.1 a 2.2. Entre los identificadores propuestos, señale el criterio de análisis sintáctico que ya no figura en la nueva versión.
 
-- a) 4.1.1.
-- b) 4.1.3.
-- c) 4.1.2.
+- a) 4.1.3.
+- b) 4.1.2.
+- c) 4.1.1.
 - d) 1.3.1.
 
 **14.** Una tecnología de apoyo debe poder obtener mediante código el nombre, la función y el valor de un componente de interfaz. Señale el criterio WCAG aplicable.
 
-- a) 3.3.2.
+- a) 4.1.2.
 - b) 1.4.1.
-- c) 4.1.2.
+- c) 3.3.2.
 - d) 4.1.3.
 
 **15.** Un plan de recuperación prescribe disponer de tres copias de los datos, en dos tipos de soporte, con una de ellas fuera de la ubicación principal. Esta estrategia se denomina:
 
 - a) 3-1-2.
 - b) 3-2-1.
-- c) 2-3-1.
-- d) 1-2-3.
+- c) 1-2-3.
+- d) 2-3-1.
 
 **16.** En una revisión con STRIDE se analiza el riesgo de que alguien actúe haciéndose pasar por otro usuario. Clasifique la amenaza.
 
-- a) Tampering.
-- b) Information Disclosure.
-- c) Spoofing.
-- d) Repudiation.
+- a) Repudiation.
+- b) Spoofing.
+- c) Tampering.
+- d) Information Disclosure.
 
 **17.** En una aplicación web se quiere impedir que un script ordinario lea directamente el valor de una cookie. Seleccione el atributo que establece esa protección.
 
-- a) `HttpOnly`
-- b) `Domain`
-- c) `SameSite`
+- a) `SameSite`
+- b) `HttpOnly`
+- c) `Domain`
 - d) `Secure`
 
 **18.** ¿Qué dimensiones añade el ENS a las tres dimensiones de la tríada CIA?
 
 - a) Autenticidad y trazabilidad.
-- b) Eficiencia y eficacia.
-- c) Privacidad y usabilidad.
-- d) No repudio y portabilidad.
+- b) No repudio y portabilidad.
+- c) Eficiencia y eficacia.
+- d) Privacidad y usabilidad.
 
 **19.** Se evalúa una herramienta de autor tanto por su propia accesibilidad como por la ayuda que ofrece para producir contenido accesible. Indique las directrices WAI aplicables.
 
-- a) WCAG.
-- b) ATAG.
+- a) WAI-ARIA.
+- b) WCAG.
 - c) UAAG.
-- d) WAI-ARIA.
+- d) ATAG.
 
 **20.** ¿Qué categoría del OWASP Top 10:2025 corresponde a la gestión incorrecta de condiciones excepcionales?
 
-- a) A02:2025.
+- a) A10:2025.
 - b) A04:2025.
-- c) A09:2025.
-- d) A10:2025.
+- c) A02:2025.
+- d) A09:2025.
 
 **21.** Un botón desplegable debe informar a las tecnologías de asistencia de si el panel que muestra está abierto o cerrado. Seleccione el atributo ARIA que expone ese estado.
 
@@ -161,261 +161,261 @@
 **23.** ¿Qué real decreto transpone al ordenamiento español la Directiva (UE) 2016/2102?
 
 - a) Real Decreto 1494/2007.
-- b) Real Decreto 311/2022.
-- c) Real Decreto 1112/2018.
-- d) Real Decreto 193/2023.
+- b) Real Decreto 1112/2018.
+- c) Real Decreto 193/2023.
+- d) Real Decreto 311/2022.
 
 **24.** Un equipo necesita un catálogo para clasificar clases de debilidades de software y hardware, no un registro de vulnerabilidades concretas. Indique el catálogo adecuado.
 
-- a) CWE.
-- b) CVE.
-- c) CPE.
-- d) CVSS.
+- a) CVSS.
+- b) CWE.
+- c) CVE.
+- d) CPE.
 
 **25.** La política de una organización permite que sus empleados utilicen sus dispositivos personales para tareas de trabajo. Identifique la modalidad.
 
-- a) VDI.
-- b) COBO.
-- c) SaaS.
-- d) BYOD.
+- a) BYOD.
+- b) SaaS.
+- c) COBO.
+- d) VDI.
 
 **26.** Para texto de tamaño normal, señale la relación de contraste que debe alcanzarse como mínimo según el criterio WCAG 1.4.3, salvo sus excepciones.
 
-- a) 2:1.
-- b) 4,5:1.
-- c) 7:1.
-- d) 3:1.
+- a) 3:1.
+- b) 7:1.
+- c) 4,5:1.
+- d) 2:1.
 
 **27.** ¿Con qué periodicidad mínima debe actualizarse la declaración de accesibilidad según el artículo 15 del Real Decreto 1112/2018, sin perjuicio de actualizarla tras las revisiones previstas?
 
-- a) Cada tres años.
-- b) Una vez al año.
-- c) Cada seis meses.
-- d) Cada dos años.
+- a) Cada seis meses.
+- b) Cada tres años.
+- c) Cada dos años.
+- d) Una vez al año.
 
-**28.** ¿Qué categoría de STRIDE se relaciona con negar la realización de una acción?
+**28.** Tras cambiar un expediente, un usuario niega haber realizado la operación y el sistema carece de evidencias. ¿En qué categoría de STRIDE encaja este escenario?
 
-- a) Tampering.
+- a) Repudiation.
 - b) Spoofing.
-- c) Denial of Service.
-- d) Repudiation.
+- c) Tampering.
+- d) Denial of Service.
 
 **29.** Una decisión de acceso combina datos del usuario, la sensibilidad del recurso, la operación solicitada y el contexto. Seleccione el modelo de control de acceso.
 
-- a) MAC basado en etiquetas de clasificación.
-- b) ABAC.
-- c) RBAC.
+- a) ABAC.
+- b) RBAC.
+- c) MAC basado en etiquetas de clasificación.
 - d) DAC.
 
 **30.** ¿Qué grupo de prácticas de SSDF 1.1 se identifica con las siglas RV?
 
-- a) Proteger el software.
-- b) Preparar la organización.
-- c) Producir software bien protegido.
-- d) Responder a vulnerabilidades.
+- a) Preparar la organización.
+- b) Producir software bien protegido.
+- c) Responder a vulnerabilidades.
+- d) Proteger el software.
 
 **31.** ¿Qué vulnerabilidad permite que contenido no confiable se interprete como script en el navegador de otro usuario?
 
-- a) IDOR.
-- b) CSRF.
+- a) CSRF.
+- b) XSS.
 - c) SSRF.
-- d) XSS.
+- d) IDOR.
 
 **32.** En un análisis STRIDE se detecta el riesgo de que se modifiquen datos sin autorización. Indique la categoría correspondiente.
 
 - a) Elevation of Privilege.
-- b) Spoofing.
-- c) Tampering.
+- b) Tampering.
+- c) Spoofing.
 - d) Denial of Service.
 
 **33.** ¿Qué categoría del OWASP Top 10:2025 corresponde a fallos en la cadena de suministro de software?
 
 - a) A10:2025.
-- b) A03:2025.
+- b) A07:2025.
 - c) A05:2025.
-- d) A07:2025.
+- d) A03:2025.
 
 **34.** ¿Qué término identifica una debilidad susceptible de ser aprovechada por una amenaza?
 
-- a) Vulnerabilidad.
-- b) Control.
-- c) Impacto.
-- d) Activo.
+- a) Activo.
+- b) Impacto.
+- c) Vulnerabilidad.
+- d) Control.
 
-**35.** ¿Qué iniciativa del W3C desarrolla directrices y recursos de accesibilidad web?
+**35.** Para identificar la iniciativa bajo la que el W3C agrupa su trabajo de accesibilidad, se consulta la documentación que reúne pautas web, de herramientas de autor y de agentes de usuario. Seleccione su denominación.
 
-- a) WAI.
-- b) IANA.
-- c) WHATWG.
+- a) WHATWG.
+- b) WAI.
+- c) IANA.
 - d) WS-I.
 
 **36.** ¿Qué criterio de WCAG 2.2 se denomina Movimientos de arrastre (Dragging Movements)?
 
 - a) 2.5.1.
-- b) 3.3.7.
-- c) 2.5.7.
+- b) 2.5.7.
+- c) 3.3.7.
 - d) 2.4.12.
 
 **37.** Para completar una tarea, la interfaz muestra las acciones disponibles y evita que el usuario tenga que recordarlas de memoria. Identifique la heurística aplicada.
 
 - a) Reconocimiento antes que recuerdo.
 - b) Flexibilidad y eficiencia de uso.
-- c) Prevención de errores.
-- d) Diseño estético y minimalista.
+- c) Diseño estético y minimalista.
+- d) Prevención de errores.
 
 **38.** ¿Qué especificación W3C establece un formato para reglas de pruebas de conformidad de accesibilidad?
 
-- a) ACT Rules Format.
-- b) EARL.
+- a) EARL.
+- b) UAAG.
 - c) ATAG.
-- d) UAAG.
+- d) ACT Rules Format.
 
 **39.** ¿Cuántos principios formuló el Center for Universal Design de la Universidad Estatal de Carolina del Norte?
 
-- a) Siete.
-- b) Cinco.
-- c) Doce.
-- d) Diez.
+- a) Diez.
+- b) Doce.
+- c) Siete.
+- d) Cinco.
 
 **40.** El diseño reduce las consecuencias negativas de una acción involuntaria. Señale el principio de diseño universal que persigue ese objetivo.
 
-- a) Bajo esfuerzo físico.
-- b) Tolerancia al error.
-- c) Información perceptible.
-- d) Flexibilidad de uso.
+- a) Flexibilidad de uso.
+- b) Información perceptible.
+- c) Bajo esfuerzo físico.
+- d) Tolerancia al error.
 
 **41.** ¿Qué vocabulario basado en RDF permite expresar resultados de evaluaciones de accesibilidad?
 
-- a) CSSOM.
+- a) ACT Rules Format.
 - b) EARL.
-- c) ACT Rules Format.
-- d) WSDL.
+- c) WSDL.
+- d) CSSOM.
 
 **42.** ¿Qué criterio WCAG se denomina Uso del color?
 
 - a) 1.3.1.
-- b) 2.4.1.
-- c) 1.4.1.
+- b) 1.4.1.
+- c) 2.4.1.
 - d) 1.1.1.
 
 **43.** ¿Qué título de la Ley 11/2023 transpone la Directiva (UE) 2019/882?
 
-- a) Título I.
+- a) Título II.
 - b) Título IV.
 - c) Título III.
-- d) Título II.
+- d) Título I.
 
 **44.** Al comprobar el texto grande conforme al criterio WCAG 1.4.3, la relación mínima de contraste exigida, salvo excepciones, es:
 
-- a) 7:1.
-- b) 4,5:1.
+- a) 4,5:1.
+- b) 7:1.
 - c) 3:1.
 - d) 2:1.
 
 **45.** En una prueba de usabilidad se pasa un cuestionario de diez ítems y el resultado se expresa mediante una puntuación de cero a cien. Indique el instrumento.
 
 - a) CVSS.
-- b) WCAG-EM.
-- c) DALCO.
-- d) System Usability Scale (SUS).
+- b) System Usability Scale (SUS).
+- c) WCAG-EM.
+- d) DALCO.
 
 **46.** En la Administración General del Estado, ¿qué plazo ordinario establece el artículo 12 del Real Decreto 1112/2018 para responder a solicitudes de información accesible y quejas?
 
-- a) 10 días hábiles.
+- a) 20 días hábiles.
 - b) 20 días naturales.
-- c) 20 días hábiles.
-- d) Dos meses.
+- c) Dos meses.
+- d) 10 días hábiles.
 
 **47.** Dos interfaces permiten completar la misma tarea, pero una requiere menos esfuerzo y tiempo. Indique la dimensión de usabilidad que compara esos recursos con el resultado.
 
-- a) Eficiencia.
+- a) Robustez.
 - b) Eficacia.
 - c) Perceptibilidad.
-- d) Robustez.
+- d) Eficiencia.
 
 **48.** ¿Qué medida del anexo II del ENS se aplica a la aceptación y puesta en servicio en categoría básica y añade el refuerzo R1 en media y alta?
 
-- a) `mp.info.9`
-- b) `mp.eq.2`
+- a) `mp.eq.2`
+- b) `mp.info.9`
 - c) `mp.sw.1`
 - d) `mp.sw.2`
 
 **49.** La revisión busca problemas de seguridad examinando el código sin ejecutar la aplicación. La técnica que utiliza es:
 
-- a) DAST.
-- b) SAST.
+- a) IAST.
+- b) DAST.
 - c) Prueba de penetración.
-- d) IAST.
+- d) SAST.
 
 **50.** En una revisión se analiza la accesibilidad de un navegador como agente de usuario. Seleccione las directrices WAI que se dirigen específicamente a esa clase de software.
 
-- a) UAAG.
-- b) EARL.
-- c) ATAG.
+- a) EARL.
+- b) ATAG.
+- c) UAAG.
 - d) ACT.
 
-**51.** ¿Qué sistema recoge y correlaciona eventos de seguridad de múltiples fuentes?
+**51.** Un centro de operaciones recibe registros de servidores y cortafuegos y necesita relacionarlos para reconstruir incidentes. Indique la categoría de sistemas orientada a esa correlación.
 
-- a) SIEM.
-- b) SAI.
-- c) EFS.
-- d) MDM.
+- a) SAI.
+- b) EFS.
+- c) MDM.
+- d) SIEM.
 
 **52.** ¿Qué artículo de la Convención de Naciones Unidas sobre los derechos de las personas con discapacidad se dedica a la accesibilidad?
 
-- a) Artículo 19.
-- b) Artículo 9.
-- c) Artículo 12.
-- d) Artículo 24.
+- a) Artículo 9.
+- b) Artículo 12.
+- c) Artículo 24.
+- d) Artículo 19.
 
 **53.** Para autenticar a un usuario se le exige presentar una llave criptográfica física. En cuanto objeto que lleva consigo, la llave representa un factor de:
 
-- a) Localización.
-- b) Posesión.
-- c) Inherencia.
-- d) Conocimiento.
+- a) Posesión.
+- b) Inherencia.
+- c) Conocimiento.
+- d) Localización.
 
 **54.** ¿Qué artículo del RGPD regula específicamente la protección de datos desde el diseño y por defecto?
 
-- a) Artículo 32.
-- b) Artículo 25.
-- c) Artículo 30.
-- d) Artículo 35.
+- a) Artículo 35.
+- b) Artículo 32.
+- c) Artículo 25.
+- d) Artículo 30.
 
 **55.** ¿Qué lector de pantalla integra Apple en macOS e iOS?
 
-- a) TalkBack.
-- b) Orca.
-- c) VoiceOver.
-- d) JAWS.
+- a) VoiceOver.
+- b) TalkBack.
+- c) JAWS.
+- d) Orca.
 
 **56.** Tras una interrupción, un servicio vuelve a estar operativo a las tres horas sin perder datos. El plan exigía recuperarlo en una hora como máximo. ¿Qué objetivo se ha incumplido?
 
-- a) CVSS.
-- b) RTO.
-- c) RPO.
-- d) SUS.
+- a) SUS.
+- b) RPO.
+- c) RTO.
+- d) CVSS.
 
 **57.** Mientras se tramita una petición, la interfaz muestra al usuario el progreso y confirma cuándo termina. Seleccione la heurística de Nielsen que justifica esas señales.
 
-- a) Reconocimiento antes que recuerdo.
+- a) Correspondencia con el mundo real.
 - b) Visibilidad del estado del sistema.
-- c) Ayuda y documentación.
-- d) Correspondencia con el mundo real.
+- c) Reconocimiento antes que recuerdo.
+- d) Ayuda y documentación.
 
 **58.** ¿Qué significan las siglas DALCO en la familia UNE 170001?
 
-- a) Deambulación, accesibilidad, localización y coordinación.
-- b) Deambulación, aprehensión, localización y comunicación.
-- c) Diseño, adaptación, lectura, comprensión y orientación.
-- d) Disponibilidad, autonomía, lenguaje y comunicación.
+- a) Diseño, adaptación, lectura, comprensión y orientación.
+- b) Deambulación, accesibilidad, localización y coordinación.
+- c) Disponibilidad, autonomía, lenguaje y comunicación.
+- d) Deambulación, aprehensión, localización y comunicación.
 
 **59.** Un equipo quiere ejecutar automáticamente reglas de comprobación de accesibilidad web. Seleccione la herramienta orientada específicamente a ese fin.
 
-- a) JMeter.
-- b) Wireshark.
-- c) SonarQube.
-- d) QualWeb.
+- a) QualWeb.
+- b) SonarQube.
+- c) Wireshark.
+- d) JMeter.
 
 **60.** ¿En qué año publicó W3C WCAG 2.1 como recomendación por primera vez?
 
@@ -426,78 +426,78 @@
 
 **61.** ¿Qué directiva europea regula la accesibilidad de sitios web y aplicaciones móviles de organismos del sector público?
 
-- a) Directiva (UE) 2016/2102.
+- a) Directiva (UE) 2019/882.
 - b) Directiva (UE) 2022/2555.
-- c) Directiva (UE) 2016/680.
-- d) Directiva (UE) 2019/882.
+- c) Directiva (UE) 2016/2102.
+- d) Directiva (UE) 2016/680.
 
 **62.** ¿Cuántas pautas contiene WCAG 2.2?
 
-- a) 14.
-- b) 12.
-- c) 13.
+- a) 13.
+- b) 14.
+- c) 12.
 - d) 17.
 
 **63.** ¿Qué vulnerabilidad aprovecha credenciales o sesiones activas del navegador para inducir una petición no deseada?
 
-- a) XSS.
-- b) SSRF.
-- c) CSRF.
-- d) CWE.
+- a) SSRF.
+- b) CSRF.
+- c) CWE.
+- d) XSS.
 
 **64.** Una aplicación asigna permisos a funciones como revisor y tramitador y concede a cada usuario los de los roles que desempeña. Señale el modelo aplicado.
 
-- a) ABAC.
-- b) DAC.
-- c) RBAC.
+- a) DAC.
+- b) RBAC.
+- c) ABAC.
 - d) MAC.
 
 **65.** El equipo incorpora comprobaciones de seguridad desde las primeras fases de desarrollo, en lugar de reservarlas para la puesta en producción. Identifique el enfoque.
 
 - a) Shift right.
-- b) Waterfall.
-- c) Big bang.
-- d) Shift left.
+- b) Big bang.
+- c) Shift left.
+- d) Waterfall.
 
 **66.** ¿Qué tecnología se orienta a prevenir transferencias no autorizadas de información sensible?
 
-- a) RAID.
-- b) DHCP.
+- a) DHCP.
+- b) RAID.
 - c) DNSSEC.
 - d) DLP.
 
 **67.** Una región `aria-live` muestra una actualización informativa que debe anunciarse sin interrumpir innecesariamente la lectura en curso. Indique el valor adecuado.
 
-- a) `off`
-- b) `assertive`
-- c) `polite`
+- a) `assertive`
+- b) `polite`
+- c) `off`
 - d) `passive`
 
 **68.** ¿Qué principio exige verificar la autorización en cada acceso relevante a un recurso?
 
-- a) Economía de mecanismos.
-- b) Separación de funciones.
-- c) Diseño abierto.
-- d) Mediación completa.
+- a) Separación de funciones.
+- b) Economía de mecanismos.
+- c) Mediación completa.
+- d) Diseño abierto.
 
 **69.** ¿Qué vulnerabilidad se caracteriza por que el servidor realiza solicitudes a destinos no previstos por el desarrollador debido a entradas controlables?
 
-- a) CSRF.
-- b) XSS.
-- c) IDOR.
-- d) SSRF.
+- a) SSRF.
+- b) IDOR.
+- c) CSRF.
+- d) XSS.
 
 **70.** ¿Qué criterio nuevo de WCAG 2.2 corresponde a autenticación accesible (mínimo), de nivel AA?
 
-- a) 3.2.6.
-- b) 3.3.7.
-- c) 3.3.9.
-- d) 3.3.8.
+- a) 3.3.7.
+- b) 3.3.9.
+- c) 3.3.8.
+- d) 3.2.6.
 
-**71.** ¿Qué medida del anexo II del ENS regula el puesto despejado?
+**71.** Una unidad del sector público exige que al terminar la jornada se retiren los documentos y soportes del puesto. Indique la medida del anexo II del ENS a la que corresponde.
 
-- a) `mp.info.9`
-- b) `mp.eq.3`
+- a) `mp.eq.3`
+- b) `mp.info.9`
 - c) `mp.eq.2`
 - d) `mp.eq.1`
 
@@ -510,87 +510,87 @@
 
 **73.** ¿Qué dimensiones forman la tríada CIA de seguridad de la información?
 
-- a) Confidencialidad, integridad y disponibilidad.
+- a) Control, integridad y auditoría.
 - b) Cifrado, identidad y autorización.
 - c) Confidencialidad, identidad y autenticación.
-- d) Control, integridad y auditoría.
+- d) Confidencialidad, integridad y disponibilidad.
 
 **74.** ¿Qué lector de pantalla para Windows es libre y de código abierto?
 
-- a) NVDA.
-- b) ZoomText.
-- c) VoiceOver.
-- d) JAWS.
+- a) JAWS.
+- b) VoiceOver.
+- c) ZoomText.
+- d) NVDA.
 
 **75.** Un evaluador recorre una tarea paso a paso para determinar si un usuario nuevo descubriría por sí mismo la acción adecuada en cada punto. Identifique el método de evaluación.
 
-- a) Prueba de regresión automatizada.
+- a) Recorrido cognitivo.
 - b) Análisis estático de código.
-- c) Recorrido cognitivo.
-- d) Prueba de carga.
+- c) Prueba de carga.
+- d) Prueba de regresión automatizada.
 
 **76.** El nombre accesible de un control debe tomarse del texto de varios elementos ya presentes, referenciados por su identificador. Seleccione el atributo ARIA apropiado.
 
-- a) `aria-label`
-- b) `aria-labelledby`
-- c) `aria-describedby`
+- a) `aria-labelledby`
+- b) `aria-describedby`
+- c) `aria-label`
 - d) `aria-expanded`
 
 **77.** ¿Cuántas heurísticas de usabilidad contiene el catálogo clásico de Jakob Nielsen?
 
 - a) Siete.
-- b) Diez.
+- b) Cinco.
 - c) Doce.
-- d) Cinco.
+- d) Diez.
 
 **78.** ¿Qué norma trata el diseño centrado en las personas para sistemas interactivos?
 
 - a) ISO 9241-11:2018.
-- b) ISO/IEC 15504.
+- b) ISO 9241-210:2019.
 - c) ISO/IEC 40500:2012.
-- d) ISO 9241-210:2019.
+- d) ISO/IEC 15504.
 
 **79.** ¿Qué norma de la familia UNE 170001 establece los requisitos de un sistema de gestión de la accesibilidad universal?
 
 - a) UNE 170001-2.
 - b) UNE-EN 301549.
-- c) UNE 170001-1.
-- d) UNE 139803.
+- c) UNE 139803.
+- d) UNE 170001-1.
 
 **80.** ¿Qué medida del anexo II del ENS contempla el bloqueo del puesto por inactividad?
 
 - a) `op.acc`
-- b) `mp.eq.2`
-- c) `mp.eq.3`
+- b) `mp.eq.3`
+- c) `mp.eq.2`
 - d) `mp.eq.1`
 
 **81.** Se quiere incorporar un elemento no incluido por defecto en la navegación por teclado al orden natural de tabulación. Seleccione el valor de `tabindex`.
 
-- a) 0.
+- a) −2.
 - b) 1.
 - c) −1.
-- d) −2.
+- d) 0.
 
 **82.** ¿Qué atributo ARIA establece una región en la que los cambios pueden anunciarse a tecnologías de asistencia?
 
-- a) `aria-controls`
-- b) `aria-owns`
-- c) `aria-live`
-- d) `aria-current`
+- a) `aria-current`
+- b) `aria-live`
+- c) `aria-controls`
+- d) `aria-owns`
 
 **83.** ¿Qué decisión de ejecución de la UE establece el modelo de declaración de accesibilidad de la Directiva (UE) 2016/2102?
 
-- a) Decisión (UE) 2018/1524.
-- b) Decisión (UE) 2018/1523.
-- c) Decisión (UE) 2021/1339.
+- a) Decisión (UE) 2021/1339.
+- b) Decisión (UE) 2018/1524.
+- c) Decisión (UE) 2018/1523.
 - d) Decisión (UE) 2019/882.
 
 **84.** ¿Qué tecnología se centra en telemetría, detección, investigación y respuesta ante amenazas en endpoints?
 
 - a) MDM.
-- b) EDR.
+- b) DLP.
 - c) SGBD.
-- d) DLP.
+- d) EDR.
 
 **85.** ¿Qué norma ISO especifica requisitos de accesibilidad para documentos PDF (PDF/UA)?
 
@@ -599,87 +599,87 @@
 - c) ISO 32000.
 - d) ISO 19005.
 
-**86.** Un equipo pretende declarar conformidad WCAG en nivel AA. Además de los demás requisitos de conformidad, han de satisfacerse los criterios de los siguientes niveles:
+**86.** Un equipo pretende declarar conformidad WCAG en nivel AA. Además de los demás requisitos, ¿qué conjunto de niveles debe cubrir con sus criterios de conformidad?
 
-- a) AA y AAA.
-- b) Solo AA.
-- c) A.
+- a) Nivel AA.
+- b) A.
+- c) AA y AAA.
 - d) A y AA.
 
 **87.** ¿Qué medida del anexo II del ENS regula las copias de seguridad?
 
-- a) `mp.eq.3`
+- a) `mp.info.9`
 - b) `mp.info.2`
-- c) `mp.info.9`
+- c) `mp.eq.3`
 - d) `mp.sw.1`
 
 **88.** ¿Qué norma define la usabilidad en términos de eficacia, eficiencia y satisfacción dentro de un contexto de uso?
 
-- a) ISO 9241-210:2019.
+- a) ISO/IEC 27001:2022.
 - b) ISO 9241-11:2018.
-- c) ISO/IEC 27001:2022.
+- c) ISO 9241-210:2019.
 - d) ISO 14289.
 
 **89.** ¿Cuántos criterios de conformidad resultan de WCAG 2.2 al incorporar nueve criterios y eliminar el 4.1.1 respecto de WCAG 2.1?
 
-- a) 78.
-- b) 87.
-- c) 86.
-- d) 61.
+- a) 86.
+- b) 61.
+- c) 87.
+- d) 78.
 
 **90.** ¿Qué concepto exige concebir productos y servicios utilizables por todas las personas en la mayor medida posible desde su origen?
 
-- a) Ajuste razonable.
-- b) Diseño universal.
-- c) Diseño exclusivo.
-- d) Evaluación heurística.
+- a) Evaluación heurística.
+- b) Diseño exclusivo.
+- c) Ajuste razonable.
+- d) Diseño universal.
 
 **91.** Se entrega junto a una aplicación un inventario de sus componentes representado en SPDX o CycloneDX. Indique las siglas con las que se conoce ese inventario.
 
-- a) SAST.
-- b) SIEM.
-- c) SSDF.
-- d) SBOM.
+- a) SIEM.
+- b) SAST.
+- c) SBOM.
+- d) SSDF.
 
 **92.** ¿Qué producto de apoyo consiste en un puntero o varilla sujeto a la cabeza para señalar o accionar elementos?
 
-- a) Línea braille.
+- a) Licornio.
 - b) Bucle de inducción.
 - c) Magnificador.
-- d) Licornio.
+- d) Línea braille.
 
 **93.** Una aplicación vuelve a funcionar en plazo, pero la última copia restaurable se hizo cuatro horas antes del incidente. El plan admite perder como máximo una hora de datos. ¿Qué objetivo se ha incumplido?
 
-- a) RPO.
-- b) MTBF.
-- c) RTO.
-- d) MTTR.
+- a) RTO.
+- b) MTTR.
+- c) MTBF.
+- d) RPO.
 
 **94.** En una evaluación se compara la exactitud y completitud con las que los participantes cumplen el objetivo de una tarea. Señale la dimensión de usabilidad evaluada.
 
 - a) Satisfacción.
-- b) Eficiencia.
-- c) Memorización.
+- b) Memorización.
+- c) Eficiencia.
 - d) Eficacia.
 
 **95.** ¿Qué cuatro principios representa el acrónimo POUR de WCAG 2.x?
 
-- a) Perceptible, operable, comprensible y robusto.
-- b) Predecible, observable, usable y responsive.
+- a) Portable, operable, uniforme y recuperable.
+- b) Perceptible, operable, comprensible y robusto.
 - c) Perceptible, optimizado, universal y reutilizable.
-- d) Portable, operable, uniforme y recuperable.
+- d) Predecible, observable, usable y responsive.
 
 **96.** ¿Qué metodología de evaluación de usabilidad web se orienta a integrar la evaluación en el proceso de desarrollo y se denomina Web Usability Evaluation Process?
 
-- a) SUS.
-- b) STRIDE.
-- c) WUEP.
-- d) WCAG-EM.
+- a) STRIDE.
+- b) WCAG-EM.
+- c) SUS.
+- d) WUEP.
 
 **97.** ¿Qué criterio de nivel AA introducido en WCAG 2.2 establece un tamaño mínimo general de objetivos de puntero de 24 × 24 píxeles CSS, con excepciones?
 
-- a) 2.5.5.
-- b) 2.4.13.
+- a) 2.4.13.
+- b) 2.5.5.
 - c) 2.4.11.
 - d) 2.5.8.
 
@@ -687,49 +687,49 @@
 
 - a) V3.2.1.
 - b) V2.1.2.
-- c) V1.1.1.
-- d) V4.0.0.
+- c) V4.0.0.
+- d) V1.1.1.
 
 **99.** ¿Qué estándar de OWASP proporciona requisitos verificables de seguridad de aplicaciones?
 
 - a) WCAG.
-- b) SUS.
-- c) Top 10.
-- d) ASVS.
+- b) ASVS.
+- c) SUS.
+- d) Top 10.
 
 **100.** ¿Qué sistema proporciona métricas de severidad técnica de vulnerabilidades y es mantenido por FIRST?
 
 - a) CVE.
-- b) CWE.
-- c) CVSS.
-- d) CVRF.
+- b) CVRF.
+- c) CWE.
+- d) CVSS.
 
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | C | 26 | B | 51 | A | 76 | B |
-| 2 | D | 27 | B | 52 | B | 77 | B |
-| 3 | B | 28 | D | 53 | B | 78 | D |
-| 4 | D | 29 | B | 54 | B | 79 | A |
-| 5 | C | 30 | D | 55 | C | 80 | B |
-| 6 | B | 31 | D | 56 | B | 81 | A |
-| 7 | A | 32 | C | 57 | B | 82 | C |
-| 8 | C | 33 | B | 58 | B | 83 | B |
-| 9 | A | 34 | A | 59 | D | 84 | B |
-| 10 | D | 35 | A | 60 | B | 85 | A |
-| 11 | C | 36 | C | 61 | A | 86 | D |
-| 12 | D | 37 | A | 62 | C | 87 | C |
-| 13 | A | 38 | A | 63 | C | 88 | B |
-| 14 | C | 39 | A | 64 | C | 89 | C |
-| 15 | B | 40 | B | 65 | D | 90 | B |
-| 16 | C | 41 | B | 66 | D | 91 | D |
-| 17 | A | 42 | C | 67 | C | 92 | D |
-| 18 | A | 43 | A | 68 | D | 93 | A |
-| 19 | B | 44 | C | 69 | D | 94 | D |
-| 20 | D | 45 | D | 70 | D | 95 | A |
-| 21 | C | 46 | C | 71 | D | 96 | C |
-| 22 | A | 47 | A | 72 | C | 97 | D |
-| 23 | C | 48 | D | 73 | A | 98 | A |
-| 24 | A | 49 | B | 74 | A | 99 | D |
-| 25 | D | 50 | A | 75 | C | 100 | C |
+| 1 | C | 26 | C | 51 | D | 76 | A |
+| 2 | A | 27 | D | 52 | A | 77 | D |
+| 3 | C | 28 | A | 53 | A | 78 | B |
+| 4 | C | 29 | A | 54 | C | 79 | A |
+| 5 | D | 30 | C | 55 | A | 80 | C |
+| 6 | B | 31 | B | 56 | C | 81 | D |
+| 7 | A | 32 | B | 57 | B | 82 | B |
+| 8 | A | 33 | D | 58 | D | 83 | C |
+| 9 | B | 34 | C | 59 | A | 84 | D |
+| 10 | A | 35 | B | 60 | B | 85 | A |
+| 11 | A | 36 | B | 61 | C | 86 | D |
+| 12 | D | 37 | A | 62 | A | 87 | A |
+| 13 | C | 38 | D | 63 | B | 88 | B |
+| 14 | A | 39 | C | 64 | B | 89 | A |
+| 15 | B | 40 | D | 65 | C | 90 | D |
+| 16 | B | 41 | B | 66 | D | 91 | C |
+| 17 | B | 42 | B | 67 | B | 92 | A |
+| 18 | A | 43 | D | 68 | C | 93 | D |
+| 19 | D | 44 | C | 69 | A | 94 | D |
+| 20 | A | 45 | B | 70 | C | 95 | B |
+| 21 | C | 46 | A | 71 | D | 96 | D |
+| 22 | A | 47 | D | 72 | C | 97 | D |
+| 23 | B | 48 | D | 73 | D | 98 | A |
+| 24 | B | 49 | D | 74 | D | 99 | B |
+| 25 | A | 50 | C | 75 | A | 100 | D |

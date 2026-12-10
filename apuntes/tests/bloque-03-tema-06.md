@@ -8,8 +8,8 @@
 
 - a) HEAD.
 - b) PUT.
-- c) GET.
-- d) OPTIONS.
+- c) OPTIONS.
+- d) GET.
 
 **2.** Un contrato WSDL 1.1 debe reunir las operaciones del servicio sin indicar aún cómo se transportan los mensajes. Seleccione el elemento que agrupa esa interfaz abstracta.
 
@@ -20,108 +20,108 @@
 
 **3.** ¿Qué estándar OASIS describe procesos ejecutables de servicios web?
 
-- a) WS-BPEL 2.0.
-- b) WS-Addressing.
-- c) WSDL 2.0.
-- d) BPMN.
+- a) WS-Addressing.
+- b) BPMN.
+- c) WS-BPEL 2.0.
+- d) WSDL 2.0.
 
 **4.** ¿Qué combinación de estilo y uso de un binding SOAP en WSDL 1.1 trata el cuerpo como documento y usa el esquema en vez de las reglas de codificación SOAP?
 
 - a) Document/literal.
 - b) RPC/encoded wrapped.
-- c) Document/encoded.
-- d) RPC/encoded.
+- c) RPC/encoded.
+- d) Document/encoded.
 
 **5.** ¿Qué tipo de medio corresponde a JSON Merge Patch?
 
-- a) `application/merge-patch+json`
+- a) `application/problem+json`
 - b) `application/soap+xml`
-- c) `application/json-patch+json`
-- d) `application/problem+json`
+- c) `application/merge-patch+json`
+- d) `application/json-patch+json`
 
 **6.** ¿Qué organismo mantiene BPMN?
 
-- a) OMG.
-- b) OASIS.
+- a) OASIS.
+- b) IETF.
 - c) ECMA.
-- d) IETF.
+- d) OMG.
 
 **7.** Un cliente hace un `GET` condicional con `If-None-Match`; la etiqueta de su copia coincide con la versión actual. Indique el código con el que el servidor señala que no necesita retransmitir la representación.
 
 - a) 301.
-- b) 206.
-- c) 304.
-- d) 204.
+- b) 204.
+- c) 206.
+- d) 304.
 
 **8.** ¿Qué extensión WS-* proporciona propiedades de direccionamiento de mensajes independientes del transporte?
 
-- a) WS-Addressing.
-- b) WS-Security.
-- c) WS-Policy.
-- d) WS-Trust.
+- a) WS-Policy.
+- b) WS-Addressing.
+- c) WS-Trust.
+- d) WS-Security.
 
 **9.** ¿Qué elementos son obligatorios en un Fault de SOAP 1.2?
 
 - a) Role y Detail.
-- b) Code y Reason.
+- b) Node y Role.
 - c) faultcode y faultstring.
-- d) Node y Role.
+- d) Code y Reason.
 
 **10.** En un diseño se asigna a un componente la coordinación del flujo; en otro, los participantes colaboran sin ese coordinador. Señale la opción que distingue la orquestación de la coreografía.
 
-- a) En la coreografía un coordinador central dirige a los participantes.
-- b) Ambas son protocolos de transporte.
-- c) La orquestación solo utiliza UDP.
-- d) La orquestación utiliza un coordinador; la coreografía distribuye la coordinación entre participantes.
+- a) La orquestación utiliza un coordinador; la coreografía distribuye la coordinación entre participantes.
+- b) En la coreografía un coordinador central dirige a los participantes.
+- c) La orquestación coordina a los participantes mediante el protocolo UDP.
+- d) Ambas son protocolos de transporte.
 
 **11.** Una petición ha finalizado correctamente y como resultado se ha creado un recurso. Señale el código de respuesta que expresa esa creación.
 
 - a) 202.
-- b) 201.
+- b) 204.
 - c) 206.
-- d) 204.
+- d) 201.
 
 **12.** Un recurso admite JSON en una operación, pero la petición indica un tipo de medio XML que la operación no admite. Indique el código HTTP pertinente.
 
 - a) 413.
-- b) 415.
+- b) 409.
 - c) 406.
-- d) 409.
+- d) 415.
 
 **13.** ¿Qué categoría de páginas de UDDI contiene información técnica de acceso a los servicios?
 
-- a) Amarillas.
-- b) Verdes.
-- c) Blancas.
-- d) Azules.
+- a) Azules.
+- b) Amarillas.
+- c) Verdes.
+- d) Blancas.
 
 **14.** En WSDL 1.1 ya se han definido las operaciones abstractas. Se necesita concretar el protocolo y el formato de los mensajes. El elemento que contiene esa especificación es:
 
-- a) `message`
+- a) `types`
 - b) `portType`
-- c) `types`
-- d) `binding`
+- c) `binding`
+- d) `message`
 
 **15.** Al ejecutar una consulta GraphQL debe obtenerse el valor de uno de los campos seleccionados. Identifique el componente encargado de obtener ese valor.
 
 - a) Stub de CORBA.
-- b) Resolver.
-- c) Broker.
-- d) Serializer.
+- b) Broker.
+- c) Serializer.
+- d) Resolver.
 
-**16.** ¿Qué lenguaje de CORBA describe interfaces independientes del lenguaje de implementación?
+**16.** Dos aplicaciones CORBA se implementan en lenguajes distintos y deben compartir la descripción de sus interfaces. El lenguaje previsto para definir ese contrato es el siguiente:
 
-- a) CQL.
-- b) OQL.
-- c) IDL.
-- d) WSDL.
+- a) WSDL.
+- b) IDL.
+- c) CQL.
+- d) OQL.
 
 **17.** Una aplicación publica un intermediario al que se conectan los clientes externos; este actúa en nombre de los servidores internos y les reenvía las peticiones. Se trata de un:
 
-- a) Proxy inverso.
-- b) Stub local.
-- c) Proxy directo del cliente.
-- d) Controlador JDBC.
+- a) Controlador JDBC.
+- b) Proxy directo del cliente.
+- c) Proxy inverso.
+- d) Stub local.
 
 **18.** El cliente no debe acceder directamente al gestor de datos. En la arquitectura clásica de tres niveles, el componente intermedio que ejecuta la lógica de la aplicación es:
 
@@ -132,192 +132,192 @@
 
 **19.** ¿Qué tecnología emplea registros distribuidos de eventos organizados en particiones?
 
-- a) JAX-WS.
-- b) Apache Kafka.
+- a) Apache Kafka.
+- b) JAX-WS.
 - c) Hibernate ORM.
 - d) Apache Tomcat.
 
 **20.** Una petición pasa por varios servicios. Se quieren correlacionar las operaciones de esa petición para localizar dónde se produjo la espera. Seleccione la técnica de observabilidad.
 
-- a) Partición vertical.
-- b) Desnormalización.
+- a) Serialización XML.
+- b) Partición vertical.
 - c) Trazado distribuido.
-- d) Serialización XML.
+- d) Desnormalización.
 
 **21.** Una solución utiliza un solo componente sin réplica ni alternativa. Si ese componente falla, todo el servicio deja de funcionar. Indique la sigla que identifica este riesgo de arquitectura.
 
-- a) SLA.
-- b) SLO.
-- c) SPOF.
+- a) SPOF.
+- b) SLA.
+- c) SLO.
 - d) SDN.
 
 **22.** ¿Qué tecnología permite invocar métodos de objetos remotos Java?
 
 - a) JDBC.
-- b) JPA.
-- c) JNDI.
-- d) RMI.
+- b) JNDI.
+- c) RMI.
+- d) JPA.
 
 **23.** ¿Sobre qué protocolo de transporte se basa HTTP/3?
 
 - a) RTP.
-- b) TCP directamente.
-- c) SCTP.
+- b) SCTP.
+- c) TCP directamente.
 - d) QUIC.
 
 **24.** Un servidor de origen exige autenticación y devuelve un código que le obliga a incluir al menos un desafío en `WWW-Authenticate`. Identifique ese código.
 
-- a) 407.
-- b) 403.
+- a) 403.
+- b) 407.
 - c) 404.
 - d) 401.
 
 **25.** ¿Qué mecanismo OAuth protege el intercambio de un código de autorización mediante un verificador y un desafío?
 
-- a) JWS.
+- a) CORS.
 - b) PKCE.
-- c) CORS.
+- c) JWS.
 - d) JWK.
 
 **26.** ¿Qué patrón coordina transacciones locales mediante acciones compensatorias?
 
 - a) Cache Aside.
-- b) Saga.
-- c) Circuit Breaker.
-- d) Two-phase locking.
+- b) Two-phase locking.
+- c) Saga.
+- d) Circuit Breaker.
 
 **27.** En una URI con ruta, consulta y la referencia `#resultado`, el navegador no envía al servidor esta última al solicitar el recurso. Seleccione cómo se denomina esa parte de la URI.
 
-- a) Fragmento.
-- b) Consulta.
+- a) Ruta.
+- b) Fragmento.
 - c) Autoridad.
-- d) Ruta.
+- d) Consulta.
 
 **28.** Un cliente conoce el `ETag` de una versión de un recurso. Para que el servidor modifique el recurso solo si sigue coincidiendo esa etiqueta, el cliente incluye:
 
-- a) If-Modified-Since.
-- b) If-Match.
-- c) If-None-Match.
-- d) Last-Modified.
+- a) Last-Modified.
+- b) If-None-Match.
+- c) If-Match.
+- d) If-Modified-Since.
 
 **29.** La garantía de una cola contempla que un mensaje pueda llegar repetido, pero excluye que se pierda dentro de las condiciones cubiertas. Identifique esa semántica de entrega.
 
-- a) Exactly-once como ausencia de duplicados en el ámbito garantizado.
+- a) Best effort.
 - b) At-least-once.
-- c) Best effort.
-- d) At-most-once.
+- c) At-most-once.
+- d) Exactly-once como ausencia de duplicados en el ámbito garantizado.
 
-**30.** ¿Cuál de estos métodos HTTP es seguro e idempotente por su semántica estándar?
+**30.** Una API ofrece obtener solo las cabeceras que devolvería un GET. El cliente quiere repetir la petición sin solicitar cambios de estado. Seleccione el método que cumple ambas condiciones.
 
-- a) HEAD.
+- a) DELETE.
 - b) PATCH.
 - c) POST.
-- d) DELETE.
+- d) HEAD.
 
 **31.** ¿Qué RFC de la serie HTTP 9110–9114 especifica el almacenamiento en caché?
 
-- a) RFC 9113.
-- b) RFC 9114.
+- a) RFC 9114.
+- b) RFC 9111.
 - c) RFC 9110.
-- d) RFC 9111.
+- d) RFC 9113.
 
 **32.** ¿Cuál de las restricciones de REST tiene carácter opcional?
 
-- a) Code on demand.
-- b) Stateless.
-- c) Interfaz uniforme.
-- d) Sistema por capas.
+- a) Interfaz uniforme.
+- b) Sistema por capas.
+- c) Code on demand.
+- d) Stateless.
 
 **33.** Un servicio tiene varias instancias y se quiere repartir el tráfico entre las que estén disponibles. Seleccione el componente que puede usar comprobaciones de salud para esa distribución.
 
-- a) ORM.
+- a) Registro UDDI.
 - b) Compilador JIT.
-- c) Registro UDDI.
-- d) Balanceador de carga.
+- c) Balanceador de carga.
+- d) ORM.
 
 **34.** ¿Qué extensión WS-* expresa requisitos y capacidades mediante políticas?
 
-- a) WS-Coordination.
-- b) WS-Policy.
-- c) WS-ReliableMessaging.
-- d) WS-AtomicTransaction.
+- a) WS-ReliableMessaging.
+- b) WS-AtomicTransaction.
+- c) WS-Policy.
+- d) WS-Coordination.
 
 **35.** ¿Qué herramienta representa interactivamente la descripción de una API OpenAPI?
 
-- a) JConsole.
-- b) Wireshark.
+- a) Wireshark.
+- b) Apache Maven.
 - c) Swagger UI.
-- d) Apache Maven.
+- d) JConsole.
 
 **36.** Una aplicación utiliza OAuth 2.0 y, además de delegar acceso, necesita un protocolo estándar para autenticar al usuario y obtener su identidad. Seleccione el protocolo.
 
-- a) OpenAPI.
-- b) WS-Policy.
-- c) OpenID Connect.
-- d) Kerberos.
+- a) WS-Policy.
+- b) OpenAPI.
+- c) Kerberos.
+- d) OpenID Connect.
 
 **37.** ¿Qué cabecera identifica históricamente la acción en el binding HTTP de SOAP 1.1?
 
-- a) Accept-Action.
+- a) SOAPAction.
 - b) Content-Location.
-- c) SOAPAction.
-- d) Action obligatoriamente como cabecera HTTP propia.
+- c) Accept-Action.
+- d) Action como cabecera HTTP propia.
 
 **38.** ¿Qué organismo publicó SOAP 1.2 como recomendación?
 
-- a) W3C.
-- b) IETF.
-- c) OMG.
+- a) OMG.
+- b) W3C.
+- c) IETF.
 - d) ECMA.
 
 **39.** Al inspeccionar un mensaje SOAP, su versión se distingue por el espacio de nombres del elemento raíz. Indique ese elemento.
 
-- a) Body.
-- b) Envelope.
-- c) Fault.
+- a) Envelope.
+- b) Fault.
+- c) Body.
 - d) Header.
 
 **40.** ¿Qué protocolo adapta GIOP a TCP/IP?
 
-- a) AMQP.
-- b) JRMP.
-- c) SOAP.
+- a) JRMP.
+- b) SOAP.
+- c) AMQP.
 - d) IIOP.
 
 **41.** Tras crear un recurso, el servidor HTTP quiere indicar su URI en una cabecera de la respuesta. Seleccione la cabecera destinada a esa referencia.
 
-- a) Location.
+- a) Origin.
 - b) Host.
-- c) Origin.
-- d) Referer.
+- c) Referer.
+- d) Location.
 
 **42.** ¿Qué tipo de cliente concentra la mayor parte del procesamiento en el servidor?
 
-- a) Fat client.
-- b) Peer autónomo.
-- c) Thin client.
-- d) Thick client.
+- a) Thin client.
+- b) Thick client.
+- c) Peer autónomo.
+- d) Fat client.
 
 **43.** En una llamada gRPC tanto el cliente como el servidor deben poder enviar varios mensajes, cada uno a través de su propio flujo. Seleccione la modalidad correspondiente.
 
 - a) Client streaming.
-- b) Server streaming.
-- c) Bidirectional streaming.
-- d) Unary.
+- b) Unary.
+- c) Server streaming.
+- d) Bidirectional streaming.
 
 **44.** ¿Qué atributo de SOAP 1.2 exige procesar un bloque de cabecera dirigido al nodo o generar un fallo si no se comprende?
 
 - a) relay.
-- b) mustUnderstand.
+- b) encodingStyle.
 - c) role.
-- d) encodingStyle.
+- d) mustUnderstand.
 
 **45.** ¿Qué siglas identifican la arquitectura que organiza capacidades de negocio mediante servicios con contratos explícitos?
 
-- a) SAML.
-- b) SOA.
+- a) SOA.
+- b) SCSI.
 - c) SNA.
-- d) SCSI.
+- d) SAML.
 
 **46.** ¿Qué estructura UDDI representa una especificación o referencia técnica reutilizable?
 
@@ -328,37 +328,37 @@
 
 **47.** ¿Qué RFC define JSON Patch?
 
-- a) RFC 7396.
-- b) RFC 6902.
-- c) RFC 9457.
-- d) RFC 8259.
+- a) RFC 9457.
+- b) RFC 7396.
+- c) RFC 8259.
+- d) RFC 6902.
 
 **48.** ¿Qué RFC define Problem Details para APIs HTTP y sustituye a RFC 7807?
 
 - a) RFC 3986.
-- b) RFC 8259.
-- c) RFC 5789.
-- d) RFC 9457.
+- b) RFC 5789.
+- c) RFC 9457.
+- d) RFC 8259.
 
 **49.** Un cliente envía `If-Match` en una petición `PUT`, pero la etiqueta ya no coincide y el servidor rechaza la petición por esa precondición. Indique el código de respuesta.
 
-- a) 412.
-- b) 409.
-- c) 415.
-- d) 422.
+- a) 422.
+- b) 412.
+- c) 409.
+- d) 415.
 
 **50.** ¿Qué lenguaje de descripción de APIs REST se denomina RESTful API Modeling Language?
 
-- a) RAML.
-- b) WSDL.
-- c) WADL.
-- d) BPEL.
+- a) WSDL.
+- b) RAML.
+- c) BPEL.
+- d) WADL.
 
-**51.** ¿Qué mecanismo de compresión de cabeceras utiliza HTTP/3?
+**51.** Un cliente utiliza la versión de HTTP que funciona sobre QUIC. ¿Qué mecanismo de compresión de cabeceras deben admitir el cliente y el servidor?
 
-- a) QPACK.
-- b) Brotli obligatoriamente.
-- c) DEFLATE obligatoriamente.
+- a) DEFLATE.
+- b) Brotli.
+- c) QPACK.
 - d) HPACK.
 
 **52.** ¿Qué siglas identifican un objeto destinado principalmente a transferir datos entre componentes?
@@ -371,72 +371,72 @@
 **53.** Además del contenido principal, un mensaje SOAP puede incorporar extensiones y metadatos de procesamiento. Indique en qué elemento opcional van.
 
 - a) Envelope como sección separada.
-- b) Header.
-- c) Body.
-- d) Fault.
+- b) Body.
+- c) Fault.
+- d) Header.
 
 **54.** ¿Qué mecanismo permite negociar un protocolo de aplicación durante el establecimiento de TLS?
 
-- a) SNI.
+- a) OCSP.
 - b) ALPN.
 - c) ARP.
-- d) OCSP.
+- d) SNI.
 
 **55.** ¿Qué interfaz de Kubernetes utiliza gRPC entre kubelet y el runtime de contenedores?
 
-- a) CNI.
-- b) CSI.
-- c) OCI Image Specification.
-- d) CRI.
+- a) OCI Image Specification.
+- b) CNI.
+- c) CRI.
+- d) CSI.
 
 **56.** Una API recibe una petición de generación de informe y la acepta para su procesamiento posterior. Cuando responde, el informe todavía no está terminado. Indique el código HTTP que expresa esa situación.
 
-- a) 200.
-- b) 202.
-- c) 304.
-- d) 201.
+- a) 202.
+- b) 304.
+- c) 201.
+- d) 200.
 
 **57.** Un cliente HTTP abre una petición que el servidor retiene hasta que haya novedades o venza un plazo. Al recibir la respuesta vuelve a abrir otra. Esta técnica se denomina:
 
-- a) Polling periódico de respuesta inmediata.
-- b) RPC unario.
+- a) RPC unario.
+- b) Polling periódico de respuesta inmediata.
 - c) Long polling.
 - d) WebSocket como intercambio de tramas.
 
 **58.** ¿Qué diferencia existe entre una capa lógica y un nivel de despliegue (tier)?
 
-- a) La capa lógica y el nivel de despliegue coinciden con la misma separación entre equipos.
-- b) Cada capa exige un equipo físico propio.
-- c) La capa agrupa responsabilidades; el nivel separa entornos de ejecución.
-- d) El nivel identifica la interfaz gráfica y la capa identifica el servidor físico.
+- a) La capa agrupa responsabilidades; el nivel separa entornos de ejecución.
+- b) La capa lógica y el nivel de despliegue coinciden con la misma separación entre equipos.
+- c) El nivel identifica la interfaz gráfica y la capa identifica el servidor físico.
+- d) Cada capa exige un equipo físico propio.
 
 **59.** Al diseñar un servicio `stateless`, se establece cómo manejar el estado de una petición a otra. Seleccione la afirmación que describe ese diseño.
 
 - a) No puede acceder a datos persistentes.
 - b) No puede utilizar conexiones TCP.
-- c) No depende de estado conversacional de solicitudes anteriores conservado en el servidor.
-- d) No admite autenticación.
+- c) No admite autenticación.
+- d) No depende de estado conversacional de solicitudes anteriores conservado en el servidor.
 
 **60.** Después de varios fallos de una dependencia, un servicio deja de llamarla temporalmente y comprueba más adelante si se ha recuperado. Identifique el patrón aplicado.
 
-- a) Bulkhead.
-- b) Transactional Outbox.
-- c) Circuit Breaker.
-- d) Retry.
+- a) Circuit Breaker.
+- b) Retry.
+- c) Transactional Outbox.
+- d) Bulkhead.
 
 **61.** ¿Qué framework RPC utiliza habitualmente HTTP/2 y Protocol Buffers?
 
-- a) SOAP 1.1.
-- b) GraphQL.
-- c) JNDI.
-- d) gRPC.
+- a) GraphQL.
+- b) SOAP 1.1.
+- c) gRPC.
+- d) JNDI.
 
 **62.** ¿Qué extensión WS-* establece mecanismos de secuencias y confirmaciones para entrega fiable?
 
-- a) WS-Trust.
-- b) WS-Inspection.
-- c) WS-SecureConversation.
-- d) WS-ReliableMessaging.
+- a) WS-Inspection.
+- b) WS-SecureConversation.
+- c) WS-ReliableMessaging.
+- d) WS-Trust.
 
 **63.** ¿Quién formuló REST en su tesis doctoral de 2000?
 
@@ -447,227 +447,227 @@
 
 **64.** ¿Qué término designa la preparación de argumentos para su transmisión mediante una llamada remota?
 
-- a) Sharding.
-- b) Polling.
-- c) Marshalling.
-- d) Caching.
+- a) Caching.
+- b) Marshalling.
+- c) Polling.
+- d) Sharding.
 
 **65.** ¿Qué pareja de códigos de fallo básicos corresponde a SOAP 1.2, en lugar de Client y Server de SOAP 1.1?
 
 - a) Sender y Receiver.
-- b) Consumer y Provider.
-- c) Request y Response.
-- d) Input y Output.
+- b) Request y Response.
+- c) Input y Output.
+- d) Consumer y Provider.
 
 **66.** Se asignan recursos separados a dos subsistemas para que el agotamiento de uno no deje al otro sin capacidad. Indique el patrón de aislamiento.
 
 - a) Service Discovery.
 - b) Saga.
-- c) Adapter.
-- d) Bulkhead.
+- c) Bulkhead.
+- d) Adapter.
 
 **67.** ¿Qué organismo mantiene CORBA?
 
-- a) OMG.
-- b) OASIS.
+- a) OASIS.
+- b) OMG.
 - c) W3C.
 - d) IETF.
 
 **68.** El código de negocio define contratos para la entrada y la salida, y se conecta a HTTP o a la base de datos mediante componentes que pueden sustituirse sin modificar el dominio. Seleccione la arquitectura.
 
-- a) Arquitectura cliente pesado.
-- b) Arquitectura hexagonal.
-- c) Modelo OSI.
+- a) Modelo OSI.
+- b) Arquitectura cliente pesado.
+- c) Arquitectura hexagonal.
 - d) Arquitectura de pizarra.
 
 **69.** ¿Qué tecnología histórica de Microsoft extiende COM para la comunicación distribuida?
 
 - a) DCOM.
-- b) XAML.
-- c) CLR.
+- b) CLR.
+- c) XAML.
 - d) ADO.NET.
 
 **70.** ¿Qué mecanismo optimiza la transmisión de contenido binario lógico de mensajes SOAP mediante XOP y paquetes MIME?
 
 - a) WS-Policy.
 - b) WADL.
-- c) MTOM.
-- d) UDDI.
+- c) UDDI.
+- d) MTOM.
 
 **71.** El dominio necesita consultar y guardar entidades sin conocer el almacén que las persiste. Señale el patrón que ofrece esas operaciones desde la perspectiva del dominio.
 
-- a) View Helper.
+- a) Intercepting Filter.
 - b) Front Controller.
-- c) Intercepting Filter.
+- c) View Helper.
 - d) Repository.
 
 **72.** Una operación Jakarta REST admite contenidos de petición de un tipo de medio concreto. La anotación que permite declarar los tipos aceptados es:
 
 - a) `@Consumes`
-- b) `@HeaderParam`
+- b) `@PathParam`
 - c) `@Produces`
-- d) `@PathParam`
+- d) `@HeaderParam`
 
 **73.** ¿Qué marco de autorización delegada se define originalmente en RFC 6749?
 
-- a) OpenID Connect.
+- a) TLS 1.3.
 - b) OAuth 2.0.
-- c) SAML 2.0.
-- d) TLS 1.3.
+- c) OpenID Connect.
+- d) SAML 2.0.
 
 **74.** ¿Qué modalidad clásica cliente/servidor sitúa la presentación y la lógica en el cliente y la gestión de datos en el servidor?
 
-- a) Presentación distribuida.
-- b) Bases de datos distribuidas.
-- c) Presentación remota.
-- d) Gestión de datos remota.
+- a) Gestión de datos remota.
+- b) Presentación remota.
+- c) Bases de datos distribuidas.
+- d) Presentación distribuida.
 
 **75.** ¿Qué elemento de HTTP/1.1 indica el número de octetos del contenido cuando se utiliza para delimitarlo?
 
-- a) Accept-Length.
-- b) Content-Type.
-- c) Content-Encoding.
+- a) Content-Encoding.
+- b) Accept-Length.
+- c) Content-Type.
 - d) Content-Length.
 
 **76.** ¿Qué elemento de WSDL 1.1 asocia un binding con una dirección de acceso?
 
 - a) `types`
 - b) `definitions`
-- c) `port`
-- d) `message`
+- c) `message`
+- d) `port`
 
 **77.** Se añade al esquema de GraphQL una operación para cambiar la dirección de un cliente. Indique el tipo que permite exponer esa modificación.
 
-- a) `subscription`
-- b) `query`
-- c) `mutation`
+- a) `query`
+- b) `mutation`
+- c) `subscription`
 - d) `fragment`
 
-**78.** ¿Qué claim registrado de JWT representa el instante de expiración?
+**78.** Un servicio decide si ha vencido un JWT comparando la hora actual con una de sus declaraciones registradas. Indique cuál debe consultar.
 
-- a) `iat`
-- b) `exp`
-- c) `nbf`
-- d) `jti`
+- a) `jti`
+- b) `iat`
+- c) `exp`
+- d) `nbf`
 
 **79.** ¿Qué elemento WS-Security puede transportar un certificado X.509 conforme al perfil correspondiente?
 
-- a) UsernameToken.
+- a) Timestamp.
 - b) Fault.
 - c) BinarySecurityToken.
-- d) Timestamp.
+- d) UsernameToken.
 
 **80.** El servicio confirma un cambio de negocio y registra un evento pendiente en la misma transacción local. Otro proceso publicará el evento más tarde. Identifique el patrón aplicado.
 
-- a) Event sourcing.
-- b) Transactional Outbox.
-- c) API Gateway.
-- d) CQRS.
+- a) CQRS.
+- b) API Gateway.
+- c) Event sourcing.
+- d) Transactional Outbox.
 
-**81.** ¿Qué mecanismo de compresión de cabeceras utiliza HTTP/2?
+**81.** El equipo encuentra una implementación con una capa binaria de HTTP sobre TCP que multiplexa flujos de HTTP/2. Identifique el mecanismo que comprime sus cabeceras.
 
 - a) QPACK.
-- b) GZIP obligatoriamente.
+- b) GZIP.
 - c) HPACK.
 - d) LZW.
 
 **82.** ¿Qué estándar OASIS se denomina Advanced Message Queuing Protocol?
 
 - a) MQTT.
-- b) JMS.
-- c) STOMP.
-- d) AMQP.
+- b) STOMP.
+- c) AMQP.
+- d) JMS.
 
 **83.** ¿Qué componente de CORBA intermedia las solicitudes a objetos distribuidos?
 
-- a) EJB.
+- a) ORB.
 - b) JVM.
 - c) ESB.
-- d) ORB.
+- d) EJB.
 
 **84.** Una descripción OpenAPI 3.1 repite el mismo esquema en varias operaciones. Indique el elemento donde se puede definir una vez como objeto reutilizable.
 
-- a) `paths`
-- b) `servers`
-- c) `info`
+- a) `info`
+- b) `paths`
+- c) `servers`
 - d) `components`
 
 **85.** ¿Qué extensión identifica los ficheros de definición de mensajes y servicios de Protocol Buffers?
 
-- a) `.xsd`
-- b) `.raml`
-- c) `.proto`
+- a) `.proto`
+- b) `.xsd`
+- c) `.raml`
 - d) `.wsdl`
 
 **86.** ¿Qué protocolo ligero de publicación/suscripción se utiliza especialmente en IoT?
 
-- a) JDBC.
+- a) MQTT.
 - b) IIOP.
-- c) MQTT.
-- d) WSDL.
+- c) WSDL.
+- d) JDBC.
 
 **87.** ¿Qué tipo de medio HTTP corresponde a SOAP 1.2?
 
-- a) `application/json`
-- b) `application/wsdl+xml`
-- c) text/xml como tipo propio de SOAP 1.2
-- d) `application/soap+xml`
+- a) `application/soap+xml`
+- b) `application/json`
+- c) `application/wsdl+xml`
+- d) `text/xml`
 
 **88.** ¿Qué tecnología de integración facilita el enrutamiento y transformación de mensajes y la adaptación de protocolos mediante un bus?
 
-- a) ESB.
-- b) ORM.
-- c) DNS.
-- d) CDN.
+- a) CDN.
+- b) DNS.
+- c) ORM.
+- d) ESB.
 
 **89.** Un servidor abre un flujo Server-Sent Events para enviar actualizaciones al navegador. Seleccione el valor de `Content-Type` de la respuesta.
 
-- a) `text/event-stream`
+- a) `text/websocket`
 - b) `application/soap+xml`
-- c) `application/grpc`
-- d) `text/websocket`
+- c) `text/event-stream`
+- d) `application/grpc`
 
 **90.** ¿Qué RFC especifica HTTP/2?
 
-- a) RFC 9114.
-- b) RFC 9112.
-- c) RFC 9113.
-- d) RFC 9000.
+- a) RFC 9000.
+- b) RFC 9113.
+- c) RFC 9112.
+- d) RFC 9114.
 
 **91.** ¿Qué siglas identifican la utilización de hipermedia como motor del estado de la aplicación?
 
-- a) WADL.
-- b) SOAP.
-- c) CRUD.
-- d) HATEOAS.
+- a) SOAP.
+- b) CRUD.
+- c) HATEOAS.
+- d) WADL.
 
 **92.** Un servicio utiliza HTTP/2 en producción y HTTP/3 en pruebas. La interpretación de los métodos y los códigos de estado no cambia. Señale el RFC que define esa semántica común.
 
-- a) RFC 9111.
-- b) RFC 9114.
-- c) RFC 9110.
+- a) RFC 9110.
+- b) RFC 9111.
+- c) RFC 9114.
 - d) RFC 9112.
 
 **93.** ¿Qué elemento de WSDL 2.0 sustituye funcionalmente a portType de WSDL 1.1?
 
 - a) `endpoint`
 - b) `interface`
-- c) `service`
-- d) `description`
+- c) `description`
+- d) `service`
 
 **94.** Un cliente HTTP prefiere recibir JSON y quiere expresar qué formatos de respuesta puede aceptar, sin describir el contenido de su propia petición. Seleccione la cabecera adecuada.
 
-- a) Accept.
-- b) Content-Type.
-- c) Allow.
+- a) Content-Type.
+- b) Allow.
+- c) Accept.
 - d) Content-Encoding.
 
 **95.** Para exponer varias APIs se quiere un punto común que pueda autenticar a los consumidores y aplicarles cuotas. Indique el componente que cumple esa función.
 
 - a) API Gateway.
-- b) DNS resolver.
+- b) Data Mapper.
 - c) Message Store.
-- d) Data Mapper.
+- d) DNS resolver.
 
 **96.** ¿Qué claim registrado de JWT identifica a los destinatarios previstos del token?
 
@@ -678,17 +678,17 @@
 
 **97.** ¿Qué RFC especifica WebSocket?
 
-- a) RFC 9000.
-- b) RFC 6749.
-- c) RFC 6455.
+- a) RFC 6455.
+- b) RFC 9000.
+- c) RFC 6749.
 - d) RFC 9114.
 
 **98.** ¿Qué biblioteca cliente JavaScript se asocia a GraphQL?
 
-- a) Jersey.
-- b) Metro.
-- c) Axis2.
-- d) Apollo Client.
+- a) Metro.
+- b) Apollo Client.
+- c) Jersey.
+- d) Axis2.
 
 **99.** ¿Qué elemento de WSDL 2.0 corresponde al punto de acceso que en WSDL 1.1 se denomina port?
 
@@ -699,37 +699,37 @@
 
 **100.** ¿Qué extensión de seguridad permite firmar o cifrar elementos de un mensaje SOAP con independencia de la protección de cada canal de transporte?
 
-- a) WS-Policy.
-- b) WS-Addressing.
-- c) WS-Security.
-- d) MTOM.
+- a) WS-Security.
+- b) MTOM.
+- c) WS-Addressing.
+- d) WS-Policy.
 
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | B | 26 | B | 51 | A | 76 | C |
-| 2 | A | 27 | A | 52 | A | 77 | C |
-| 3 | A | 28 | B | 53 | B | 78 | B |
+| 1 | B | 26 | C | 51 | C | 76 | D |
+| 2 | A | 27 | B | 52 | A | 77 | B |
+| 3 | C | 28 | C | 53 | D | 78 | C |
 | 4 | A | 29 | B | 54 | B | 79 | C |
-| 5 | A | 30 | A | 55 | D | 80 | B |
-| 6 | A | 31 | D | 56 | B | 81 | C |
-| 7 | C | 32 | A | 57 | C | 82 | D |
-| 8 | A | 33 | D | 58 | C | 83 | D |
-| 9 | B | 34 | B | 59 | C | 84 | D |
-| 10 | D | 35 | C | 60 | C | 85 | C |
-| 11 | B | 36 | C | 61 | D | 86 | C |
-| 12 | B | 37 | C | 62 | D | 87 | D |
-| 13 | B | 38 | A | 63 | B | 88 | A |
-| 14 | D | 39 | B | 64 | C | 89 | A |
-| 15 | B | 40 | D | 65 | A | 90 | C |
-| 16 | C | 41 | A | 66 | D | 91 | D |
-| 17 | A | 42 | C | 67 | A | 92 | C |
-| 18 | A | 43 | C | 68 | B | 93 | B |
-| 19 | B | 44 | B | 69 | A | 94 | A |
-| 20 | C | 45 | B | 70 | C | 95 | A |
-| 21 | C | 46 | D | 71 | D | 96 | D |
-| 22 | D | 47 | B | 72 | A | 97 | C |
-| 23 | D | 48 | D | 73 | B | 98 | D |
-| 24 | D | 49 | A | 74 | D | 99 | D |
-| 25 | B | 50 | A | 75 | D | 100 | C |
+| 5 | C | 30 | D | 55 | C | 80 | D |
+| 6 | D | 31 | B | 56 | A | 81 | C |
+| 7 | D | 32 | C | 57 | C | 82 | C |
+| 8 | B | 33 | C | 58 | A | 83 | A |
+| 9 | D | 34 | C | 59 | D | 84 | D |
+| 10 | A | 35 | C | 60 | A | 85 | A |
+| 11 | D | 36 | D | 61 | C | 86 | A |
+| 12 | D | 37 | A | 62 | C | 87 | A |
+| 13 | C | 38 | B | 63 | B | 88 | D |
+| 14 | C | 39 | A | 64 | B | 89 | C |
+| 15 | D | 40 | D | 65 | A | 90 | B |
+| 16 | B | 41 | D | 66 | C | 91 | C |
+| 17 | C | 42 | A | 67 | B | 92 | A |
+| 18 | A | 43 | D | 68 | C | 93 | B |
+| 19 | A | 44 | D | 69 | A | 94 | C |
+| 20 | C | 45 | A | 70 | D | 95 | A |
+| 21 | A | 46 | D | 71 | D | 96 | D |
+| 22 | C | 47 | D | 72 | A | 97 | A |
+| 23 | D | 48 | C | 73 | B | 98 | B |
+| 24 | D | 49 | B | 74 | A | 99 | D |
+| 25 | B | 50 | B | 75 | D | 100 | A |
