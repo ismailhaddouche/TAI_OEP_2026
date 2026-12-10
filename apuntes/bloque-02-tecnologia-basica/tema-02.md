@@ -1181,45 +1181,30 @@ config:
     useMaxWidth: true
     curve: linear
 ---
-flowchart TD
-    A["RAID 1+0<br/>Distribución (RAID 0)"]
-    A -->|"A1, A3"| G1["Espejo 1<br/>RAID 1"]
-    A -->|"A2, A4"| G2["Espejo 2<br/>RAID 1"]
-    subgraph S1 ["Disco 1"]
-        D1[("Unidad 1")]
-        D1 ~~~ B1_1["A1"]
-        B1_1 ~~~ B1_2["A3"]
+flowchart LR
+    A["RAID 1+0"]
+    subgraph S ["Reparto (RAID 0)"]
+        direction TB
+        subgraph E1 ["Espejo 1 (RAID 1)"]
+            direction LR
+            D1[("Disco 1<br/>A1 y A3")] ~~~ D2[("Disco 2<br/>A1 y A3")]
+        end
+        subgraph E2 ["Espejo 2 (RAID 1)"]
+            direction LR
+            D3[("Disco 3<br/>A2 y A4")] ~~~ D4[("Disco 4<br/>A2 y A4")]
+        end
+        E1 ~~~ E2
     end
-    G1 --> D1
-    style S1 fill:#FFFFFF,stroke:#000000,stroke-width:1px,color:#174A9C;
-    subgraph S2 ["Disco 2"]
-        D2[("Unidad 2")]
-        D2 ~~~ B2_1["A1"]
-        B2_1 ~~~ B2_2["A3"]
-    end
-    G1 --> D2
-    style S2 fill:#FFFFFF,stroke:#000000,stroke-width:1px,color:#174A9C;
-    subgraph S3 ["Disco 3"]
-        D3[("Unidad 3")]
-        D3 ~~~ B3_1["A2"]
-        B3_1 ~~~ B3_2["A4"]
-    end
-    G2 --> D3
-    style S3 fill:#FFFFFF,stroke:#000000,stroke-width:1px,color:#174A9C;
-    subgraph S4 ["Disco 4"]
-        D4[("Unidad 4")]
-        D4 ~~~ B4_1["A2"]
-        B4_1 ~~~ B4_2["A4"]
-    end
-    G2 --> D4
-    style S4 fill:#FFFFFF,stroke:#000000,stroke-width:1px,color:#174A9C;
+    A --> S
+    style S fill:#FFFFFF,stroke:#000000,stroke-width:1px,color:#174A9C;
+    style E1 fill:#FFFFFF,stroke:#000000,stroke-width:1px,color:#174A9C;
+    style E2 fill:#FFFFFF,stroke:#000000,stroke-width:1px,color:#174A9C;
     classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
     classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
     classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
     class A principal;
-    class G1,G2,D1,D2,D3,D4 categoria;
-    class B1_1,B1_2,B2_1,B2_2,B3_1,B3_2,B4_1,B4_2 detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
+    class D1,D2,D3,D4 detalle;
+    linkStyle 3 stroke:#000000,stroke-width:1px;
 ```
 
 ### 6.5. Discos independientes y concatenados (JBOD)
