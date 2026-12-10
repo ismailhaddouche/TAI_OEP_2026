@@ -264,21 +264,33 @@ config:
     diagramPadding: 12
     useMaxWidth: true
     curve: linear
+  block:
+    padding: 16
 ---
-flowchart TD
-    A["Evento del periférico"] --> B["Controlador físico"]
-    B -->|"IRQ o MSI"| C["Mecanismo de interrupciones"]
-    C --> D["CPU acepta interrupción<br/>Conserva contexto necesario"]
-    D --> E["Seleccionar vector<br/>y ejecutar ISR"]
-    E --> F["Atender evento<br/>y reconocer interrupción"]
-    F --> G["Restaurar contexto<br/>o planificar otra tarea"]
+block
+    columns 3
+    A["Evento del periférico"] B["Controlador físico<br/>Emite IRQ o MSI"] C["Mecanismo de<br/>interrupciones"]
+    space:2 D["CPU acepta la interrupción<br/>y guarda el contexto"]
+    space:2 E["Selecciona el vector<br/>y ejecuta la ISR"]
+    space:2 F["Atiende el evento<br/>y reconoce la interrupción"]
+    space:2 G["Restaura el contexto<br/>o planifica otra tarea"]
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
     classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
     classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
     classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
     class A principal;
     class B,C,D,E categoria;
     class F,G detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
+    style A color:#C00000,font-weight:bold,stroke-width:1.5px;
+    style B color:#174A9C,font-weight:bold;
+    style C color:#174A9C,font-weight:bold;
+    style D color:#174A9C,font-weight:bold;
+    style E color:#174A9C,font-weight:bold;
 ```
 
 Las excepciones están asociadas a la ejecución de una instrucción, por ejemplo, una división por cero. Las interrupciones externas se originan fuera de ese flujo de instrucciones. Las interrupciones de software pueden solicitar servicios al sistema operativo.
