@@ -248,6 +248,7 @@ IRQ (Interrupt Request): aviso al procesador. PIC (Programmable Interrupt Contro
 ---
 config:
   theme: base
+  htmlLabels: false
   themeVariables:
     primaryColor: '#FFFFFF'
     primaryTextColor: '#000000'
@@ -269,7 +270,7 @@ config:
 ---
 block
     columns 3
-    A["Evento del periférico"] B["Controlador físico<br/>Emite IRQ o MSI"] C["Mecanismo de<br/>interrupciones"]
+    A["Evento del periférico"] B["Controlador físico<br/>IRQ o MSI"] C["Mecanismo de<br/>interrupciones"]
     space:2 D["CPU acepta la interrupción<br/>y guarda el contexto"]
     space:2 E["Selecciona el vector<br/>y ejecuta la ISR"]
     space:2 F["Atiende el evento<br/>y reconoce la interrupción"]
