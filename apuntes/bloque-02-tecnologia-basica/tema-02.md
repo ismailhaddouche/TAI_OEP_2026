@@ -788,6 +788,105 @@ Estos niveles históricos reparten la información en unidades pequeñas. Los di
 - **RAID 2 (reparto por bits).** Distribuye los bits entre los discos de datos y usa discos de control con códigos de Hamming para detectar y corregir errores. El número de discos de control depende del código empleado. La capacidad útil se obtiene sumando el espacio aprovechable de los discos de datos.
 - **RAID 3 (reparto por bytes).** Distribuye los bytes entre los discos de datos y guarda en un **disco dedicado** la <u>paridad</u>, información calculada a partir de los datos que permite reconstruir lo que se pierde. Requiere **3 discos** como mínimo y tolera **1 fallo de disco**. La capacidad útil es **(n − 1) × C**.
 
+En el ejemplo de RAID 2, cuatro bits de datos (d1 a d4) y tres bits de control Hamming (h1 a h3) forman una banda. Cada disco guarda un bit de esa banda.
+
+**RAID 2. Reparto de bits de datos y de control**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    A["RAID 2"]
+    subgraph S ["Una banda"]
+        direction TB
+        subgraph DATA ["Discos de datos"]
+            direction LR
+            D1[("Disco 1<br/>Bit d1")] ~~~ D2[("Disco 2<br/>Bit d2")]
+            D2 ~~~ D3[("Disco 3<br/>Bit d3")]
+            D3 ~~~ D4[("Disco 4<br/>Bit d4")]
+        end
+        subgraph ECC ["Discos de control Hamming"]
+            direction LR
+            D5[("Disco 5<br/>Bit h1")] ~~~ D6[("Disco 6<br/>Bit h2")]
+            D6 ~~~ D7[("Disco 7<br/>Bit h3")]
+        end
+        DATA ~~~ ECC
+    end
+    A --- S
+    style S fill:#FFFFFF,stroke:#000000,stroke-width:1px,color:#174A9C;
+    style DATA fill:#FFFFFF,stroke:#000000,stroke-width:1px,color:#174A9C;
+    style ECC fill:#FFFFFF,stroke:#000000,stroke-width:1px,color:#174A9C;
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class A principal;
+    class D1,D2,D3,D4,D5,D6,D7 detalle;
+    linkStyle 6 stroke:#000000,stroke-width:1px;
+```
+
+En el ejemplo de RAID 3, A1 y A2 son los bytes de datos de la primera banda y P(A) es su byte de paridad. B1, B2 y P(B) forman la segunda banda.
+
+**RAID 3. Reparto por bytes y disco de paridad dedicado**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    A["RAID 3<br/>Reparto por bytes"]
+    A --- D1[("Disco 1<br/>Datos")]
+    A --- D2[("Disco 2<br/>Datos")]
+    A --- D3[("Disco 3<br/>Paridad")]
+    D1 ~~~ B1_1["A1"]
+    B1_1 ~~~ B1_2["B1"]
+    D2 ~~~ B2_1["A2"]
+    B2_1 ~~~ B2_2["B2"]
+    D3 ~~~ B3_1["P(A)"]
+    B3_1 ~~~ B3_2["P(B)"]
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class A principal;
+    class D1,D2,D3,B3_1,B3_2 categoria;
+    class B1_1,B1_2,B2_1,B2_2 detalle;
+    linkStyle 0,1,2 stroke:#000000,stroke-width:1px;
+```
+
 ### 6.3. RAID 4, RAID 5 y RAID 6
 
 Estos niveles reparten los datos por bloques. En un conjunto sano, se pueden leer bloques situados en discos distintos de forma independiente.
@@ -1083,7 +1182,7 @@ config:
     curve: linear
 ---
 flowchart TD
-    A["RAID 10<br/>Distribución (RAID 0)"]
+    A["RAID 1+0<br/>Distribución (RAID 0)"]
     A -->|"A1, A3"| G1["Espejo 1<br/>RAID 1"]
     A -->|"A2, A4"| G2["Espejo 2<br/>RAID 1"]
     subgraph S1 ["Disco 1"]
