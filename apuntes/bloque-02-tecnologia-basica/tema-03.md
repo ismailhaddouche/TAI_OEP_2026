@@ -6,17 +6,9 @@
 
 ### 1.1. Concepto de tipo de dato y abstracción
 
-Un <u>tipo de dato</u> define qué valores se pueden manejar y qué operaciones se pueden aplicar. Los tipos pueden ser elementales, como enteros y booleanos, o compuestos, cuando agrupan varios valores. La representación concreta depende del lenguaje y del entorno.
+Un <u>tipo de dato</u> define un conjunto de valores y sus operaciones. Puede ser simple, como un entero, o compuesto, como un registro que reúne varios campos.
 
-Un <u>tipo abstracto de datos</u> (TAD, Abstract Data Type o ADT) define valores, operaciones y comportamiento, sin imponer la representación. La estructura de datos concreta su implementación.
-
-| Concepto | Ejemplo |
-| --- | --- |
-| Tipo abstracto | Pila: insertar, consultar y extraer por la cima. |
-| Implementación | Pila mediante vector o lista enlazada. |
-| Algoritmo | Secuencia de operaciones para insertar o extraer un elemento. |
-
-El comportamiento de una pila no cambia si se implementa con un vector o con una lista enlazada: sale primero el último elemento introducido. Lo que puede cambiar es el coste de sus operaciones y la memoria que utiliza.
+Un <u>tipo abstracto de datos</u> (TAD, Abstract Data Type o ADT) define qué valores admite, qué operaciones ofrece y cómo se comportan. La **estructura de datos** organiza la información y el **algoritmo** especifica los pasos de cada operación. Por ejemplo, una pila extrae primero el último elemento introducido, tanto si usa un vector como si se implementa con una lista enlazada.
 
 | TAD | Implementaciones habituales |
 | --- | --- |
@@ -31,50 +23,27 @@ El comportamiento de una pila no cambia si se implementa con un vector o con una
 
 | Criterio | Clases |
 | --- | --- |
-| Composición | Simples o compuestos. |
-| Organización lógica | Lineales y no lineales. |
+| Organización lógica | Lineales, como vectores, listas, pilas y colas. No lineales, como árboles y grafos. |
 | Capacidad | Fija o ampliable durante la ejecución. |
 | Representación | Contigua, enlazada o combinada. |
 | Persistencia | En memoria o persistentes en almacenamiento. |
 
-Lineales: secuencias; no lineales: jerarquías o redes. Un vector dinámico puede ocupar memoria contigua.
-
-Lineales: vectores, listas, pilas y colas; no lineales: árboles y grafos.
-
 ### 1.3. Vectores, matrices y registros
 
-Un <u>vector</u> (array unidimensional) contiene elementos indexados, normalmente homogéneos. Si es contiguo y de elementos de tamaño fijo: dirección de i = base + (i − índice inicial) × tamaño del elemento.
+Un <u>vector</u> (array unidimensional) almacena elementos, normalmente del mismo tipo, accesibles por índice en O(1). Buscar un valor en un vector sin ordenar puede requerir O(n).
 
-| Índice | 0 | 1 | 2 | 3 |
-| --- | --- | --- | --- | --- |
-| Valor | 12 | 7 | 25 | 9 |
+En un vector contiguo con elementos de tamaño fijo e índices desde cero, la dirección es **base + índice × tamaño del elemento**. Con base 1000 y elementos de 4 B, el índice 2 está en 1008. Si la numeración empieza en otro índice, se resta ese índice inicial.
 
-Ejemplo: base 1000, índice inicial 0 y elementos de 4 B; índice 2 → dirección 1008. Acceso por índice: O(1); búsqueda sin ordenar: O(n) en el peor caso.
+Para hallar la dirección de un elemento en una **matriz** contigua, se suma a la base el desplazamiento de la tabla. Los índices `i` (fila) y `j` (columna) empiezan en cero. La matriz tiene `m` filas, `n` columnas y elementos de tamaño `s`, sin relleno entre ellos.
 
-Matriz: array de filas y columnas. Para m filas, n columnas, índices desde cero y elementos de tamaño s, sin relleno:
-
-| Organización contigua | Dirección |
+| Organización contigua | Desplazamiento desde la base |
 | --- | --- |
-| Por filas | base + (i × n + j) × s |
-| Por columnas | base + (j × m + i) × s |
+| Por filas | (i × n + j) × s |
+| Por columnas | (j × m + i) × s |
 
-| Matriz 2 × 3 | Columna 0 | Columna 1 | Columna 2 |
-| --- | --- | --- | --- |
-| Fila 0 | 2 | 4 | 6 |
-| Fila 1 | 8 | 10 | 12 |
+Un **registro** agrupa campos con nombre, que pueden ser de distintos tipos. Por ejemplo, un registro de usuario puede contener un identificador entero y un nombre de texto.
 
-Por filas: 2, 4, 6, 8, 10, 12; por columnas: 2, 8, 4, 10, 6, 12.
-
-Registro: campos con nombre, potencialmente heterogéneos (identificador entero, nombre de cadena, estado booleano). El relleno de alineación puede impedir su portabilidad.
-
-| Estructura | Acceso | Característica |
-| --- | --- | --- |
-| Vector | Índice. | Elementos homogéneos. |
-| Matriz | Varios índices. | Organización multidimensional. |
-| Registro | Nombre de campo. | Campos potencialmente heterogéneos. |
-| Vector de registros | Índice y campo. | Colección de entidades con igual estructura. |
-
-Vector dinámico: reasignación al agotar capacidad. Con crecimiento geométrico, añadir al final cuesta O(1) amortizado; ampliar, O(n). Insertar en medio requiere desplazamientos.
+Si un **vector dinámico** crece por un factor fijo, como el doble, añadir al final cuesta Θ(1) amortizado. La ampliación puntual copia los elementos y cuesta O(n).
 
 ### 1.4. Listas enlazadas
 
@@ -88,8 +57,6 @@ Una <u>lista</u> es una secuencia modificable según su interfaz. Cada nodo de u
 | `tail` | Obtener la lista restante, sin modificar necesariamente la original. |
 | `isEmpty` | Comprobar si está vacía. |
 | Inserción y eliminación | Modificar la secuencia en las posiciones admitidas. |
-
-[12, 7, 25]: `head` → 12; `tail` → [7, 25]; `head(tail(tail(lista)))` → 25. Comportamiento en vacío según contrato; coste de acceso posicional (p. ej., `List` de Java) según implementación.
 
 | Variante | Organización |
 | --- | --- |
@@ -178,9 +145,9 @@ flowchart LR
 | Insertar al final | O(1) amortizado. | O(1) con referencia al último. |
 | Eliminar tras nodo conocido | O(n) por desplazamiento. | O(1). |
 
-Costes sin búsqueda previa, que puede ser O(n). Lista doble: eliminar nodo conocido O(1); lista simple: eliminar último exige generalmente buscar predecesor.
+La tabla presupone que ya se conoce la posición o el nodo cuando hace falta. En una lista doblemente enlazada se puede eliminar un nodo conocido en Θ(1), actualizando sus dos vecinos y los extremos que corresponda. En una lista simple suele ser necesario localizar al predecesor del último nodo para eliminarlo.
 
-Lista simple: insertar X entre A y B: primero `X.siguiente = B`, después `A.siguiente = X`. Eliminar B: `A.siguiente = B.siguiente`. Actualizar extremos; liberar memoria solo si el nodo ya no se usa.
+Para insertar X después de A en una lista simple, primero se enlaza X con el antiguo sucesor de A y después A con X. Así se conserva enlazada la parte restante de la lista.
 
 ### 1.5. Pilas
 
@@ -193,17 +160,15 @@ Una <u>pila</u> es LIFO (Last In, First Out): último en entrar, primero en sali
 | `peek` / `top` | Consultar la cima sin extraer. |
 | `isEmpty` | Comprobar si la pila está vacía. |
 
-10, 20, 30 → 30, 20, 10. Underflow: extracción en vacío, según contrato. Overflow: desbordamiento de capacidad fija.
+El **underflow** se produce al intentar extraer de una pila vacía. El **overflow** se produce al intentar añadir a una pila de capacidad fija que está llena.
 
 Usos: llamadas a funciones (retornos y variables locales), evaluación de expresiones, retroceso, deshacer y DFS.
 
-### 1.6. Colas y colas de prioridad
+### 1.6. Colas y bicolas
 
 Una <u>cola</u> ordinaria es FIFO (First In, First Out): inserción por el final y extracción por el frente.
 
 ![Comparación espacial de una pila LIFO y una cola FIFO con los mismos tres elementos; salen C y A respectivamente.](../../recursos/imagenes/pila-cola-lifo-fifo.svg)
-
-10, 20, 30 → extracción 10, 20, 30.
 
 | Operación | Función |
 | --- | --- |
@@ -212,31 +177,19 @@ Una <u>cola</u> ordinaria es FIFO (First In, First Out): inserción por el final
 | `front` / `peek` | Consultar el frente. |
 | `isEmpty` | Comprobar si está vacía. |
 
-Implementación: lista con frente y final o vector circular. Inserción/extracción O(1) sin ampliación.
+Una cola implementada con una lista que conserva sus extremos o con un vector circular permite insertar y extraer en O(1) si hay capacidad.
 
 | Variante | Características |
 | --- | --- |
-| Cola circular | Reutiliza las posiciones libres del vector al alcanzar el extremo. |
 | Deque (double-ended queue) o bicola | Admite inserción y extracción por ambos extremos. |
 | Bicola de entrada restringida | Inserción por un extremo; extracción por ambos. |
 | Bicola de salida restringida | Inserción por ambos extremos; extracción por uno. |
-| Cola de prioridad | Extrae según prioridad, no necesariamente según orden de llegada. |
 
-Cola de prioridad: heap (1.8); empates FIFO si se conserva el orden de llegada. Usos: planificación, impresión y BFS.
+Las colas FIFO se usan para atender trabajos por orden de llegada.
 
 #### 1.6.1. Cola circular
 
-Capacidad 5: escritura = próxima posición libre; lectura = frente. Avance módulo 5; contador para distinguir lleno/vacío.
-
-| Operación | Lectura | Escritura | Elementos |
-| --- | ---: | ---: | ---: |
-| Cola vacía | 0 | 0 | 0 |
-| Insertar 10, 20, 30 y 40 | 0 | 4 | 4 |
-| Extraer 10 y 20 | 2 | 4 | 2 |
-| Insertar 50 | 2 | 0 | 3 |
-| Insertar 60 | 2 | 1 | 4 |
-
-Vector final: [60, libre, 30, 40, 50]; orden lógico: 30, 40, 50, 60. El módulo evita desplazamientos.
+Una **cola circular** reutiliza el principio del vector al llegar al final. El índice de lectura señala el frente y el de escritura la próxima posición libre. Cada índice avanza con **(índice + 1) módulo capacidad**. Con capacidad 5, al avanzar desde el índice 4 se vuelve al 0. Un contador puede distinguir una cola vacía de una llena.
 
 ### 1.7. Árboles
 
@@ -248,19 +201,19 @@ Un <u>árbol</u> enraizado es una jerarquía con un único padre por nodo no ra�
 | Hoja | Nodo sin hijos. |
 | Nodo interno | Nodo con al menos un hijo. |
 | Grado de un nodo | Número de hijos en un árbol enraizado. |
-| Profundidad | Número de aristas desde la raíz al nodo. |
-| Altura | Longitud del camino más largo hasta una hoja, medida en aristas. |
+| Profundidad | Número de aristas desde la raíz al nodo. La raíz tiene profundidad 0. |
+| Altura | Número de aristas del camino más largo del nodo a una hoja. Una hoja tiene altura 0. |
 | Subárbol | Nodo y sus descendientes. |
 | Orden o aridad máxima | Máximo número de hijos permitido por la clase de árbol. |
 | Grado del árbol | Máximo grado real de sus nodos. |
 | Tamaño o peso | Número total de nodos, en esta acepción. |
 | Nivel | Profundidad del nodo si se numera desde cero. |
 
-Hoja: altura 0; raíz: profundidad 0. Árbol no vacío: n nodos, n − 1 aristas.
+Un árbol no vacío de `n` nodos tiene `n − 1` aristas. Entre dos nodos hay un único camino simple.
 
 #### 1.7.1. Árboles binarios y recorridos
 
-Árbol binario: hasta dos hijos. Árbol binario de búsqueda (ABB, Binary Search Tree o BST): menores a la izquierda, mayores a la derecha; política para duplicados.
+Un **árbol binario** admite hasta dos hijos por nodo. En un **árbol binario de búsqueda** (ABB, Binary Search Tree o BST), las claves menores que la del nodo quedan en su subárbol izquierdo y las mayores en el derecho. El tratamiento de duplicados depende de la implementación.
 
 **Árbol binario de búsqueda**
 
@@ -308,7 +261,7 @@ flowchart TD
 | Perfecto | Todos los nodos internos tienen dos hijos y todas las hojas están a igual profundidad. |
 | Degenerado | Los nodos internos tienen un único hijo, formando una cadena. |
 
-Binario perfecto de altura h: 2^(h+1) − 1 nodos (máximo) y 2^h hojas.
+En un árbol binario perfecto de altura `h` hay **2^(h+1) − 1 nodos** y **2^h hojas**. La altura se mide en aristas.
 
 | Recorrido | Orden | Resultado del árbol anterior |
 | --- | --- | --- |
@@ -317,17 +270,17 @@ Binario perfecto de altura h: 2^(h+1) − 1 nodos (máximo) y 2^h hojas.
 | Postorden (IDR) | Izquierda, derecha, raíz. | 2, 6, 4, 10, 14, 12, 8 |
 | Por niveles | Anchura, de arriba abajo. | 8, 4, 12, 2, 6, 10, 14 |
 
-Inorden de ABB: claves ordenadas. Preorden/inorden/postorden: profundidad; niveles: anchura con cola.
+El inorden de un ABB devuelve las claves en orden ascendente. Preorden, inorden y postorden son recorridos en profundidad. El recorrido por niveles usa una cola.
 
-Búsqueda, inserción y eliminación en ABB: O(h); equilibrado O(log n), degenerado O(n). Eliminar nodo con dos hijos: copiar la clave del sucesor inorden (mínimo del subárbol derecho) o predecesor (máximo del izquierdo) y eliminar el nodo cuya clave se copió.
+Búsqueda, inserción y eliminación dependen de la altura. Con `n` nodos, un ABB equilibrado permite O(log n) y uno degenerado puede exigir O(n). Insertar claves en orden creciente en un ABB vacío sin reequilibrio lo convierte en una cadena de altura `n − 1`.
 
-Reconstrucción con claves distintas: inorden + preorden o postorden. Raíz: primero en preorden, último en postorden; divide el inorden en subárboles. Repetir recursivamente. Solo preorden + postorden no basta en general.
+Al borrar un nodo con dos hijos se puede usar su **sucesor inorden**, la clave menor de su subárbol derecho, o su predecesor, la mayor del izquierdo.
 
-Ejemplo: raíz 8; inorden separa [2, 4, 6] y [10, 12, 14]; raíces respectivas 4 y 12.
+Con claves distintas, se puede reconstruir el árbol combinando inorden con preorden o postorden. La raíz aparece primero en preorden o al final en postorden. Su posición en inorden separa los dos subárboles.
 
 #### 1.7.2. Árboles binarios equilibrados
 
-AVL (Adelson-Velsky y Landis): ABB con factor de equilibrio FE = altura izquierda − altura derecha ∈ {−1, 0, +1} en cada nodo; altura del árbol vacío = −1. Las rotaciones restauran el equilibrio tras inserciones o eliminaciones.
+Un **AVL** (Adelson-Velsky y Landis) es un ABB cuyas alturas izquierda y derecha difieren como máximo en 1 en cada nodo. Su factor de equilibrio es **altura izquierda − altura derecha** y puede valer −1, 0 o +1. Las rotaciones restauran el equilibrio y conservan el orden de las claves.
 
 | Desequilibrio | Corrección |
 | --- | --- |
@@ -335,8 +288,6 @@ AVL (Adelson-Velsky y Landis): ABB con factor de equilibrio FE = altura izquierd
 | Derecha–derecha | Rotación simple a la izquierda. |
 | Izquierda–derecha | Rotación izquierda del hijo y derecha del nodo. |
 | Derecha–izquierda | Rotación derecha del hijo e izquierda del nodo. |
-
-Insertar 30, 10, 20 → desequilibrio izquierda–derecha: rotación izquierda de 10 y derecha de 30.
 
 **Rotación doble izquierda–derecha en AVL**
 
@@ -379,30 +330,22 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-Las rotaciones modifican enlaces y conservan el inorden 10, 20, 30.
-
-Rojo-negro: altura O(log n), no necesariamente AVL. Cada nodo rojo o negro; raíz y hojas NIL negras; hijos de nodos rojos negros; igual número de nodos negros en todos los caminos desde un nodo a sus hojas NIL. Equilibrio por rotaciones y recoloreo.
-
-| Árbol | Características |
-| --- | --- |
-| AVL | Equilibrio estricto por alturas. |
-| Rojo-negro | Equilibrio mediante invariantes de color. |
-| AA | Variante de árbol equilibrado relacionado con los rojo-negro. |
-| Splay | Reorganiza mediante rotaciones al acceder; coste amortizado logarítmico, no necesariamente por operación. |
-| Fibonacci | Familia de árboles AVL con número mínimo de nodos para una altura dada. |
-
 ![Dos casos de desequilibrio AVL de tres nodos y sus rotaciones simples: derecha para izquierda-izquierda e izquierda para derecha-derecha.](../../recursos/imagenes/avl-rotaciones-simples.svg)
+
+Un **árbol rojo-negro** mantiene una altura O(log n) mediante reglas de color y se ajusta con rotaciones y recoloreo. La raíz y las hojas externas NIL son negras. Los hijos de un nodo rojo son negros. Desde un nodo, todos los caminos a sus hojas NIL tienen el mismo número de nodos negros.
+
+Otras variantes son el **árbol AA**, relacionado con el rojo-negro, y el **splay**, que reorganiza los nodos al acceder a ellos. Un **árbol de Fibonacci** es un AVL con el menor número de nodos posible para su altura.
 
 #### 1.7.3. Árboles multivía y de prefijos
 
 | Árbol | Características |
 | --- | --- |
-| B | Búsqueda multivía equilibrada; adecuado para acceso por bloques. |
-| B+ | Claves de separación en nodos internos; datos o referencias en hojas enlazadas. |
-| B* | Redistribuye entradas entre vecinos para aumentar la ocupación, típicamente dos tercios en nodos no raíz. |
-| Trie | Organiza claves por prefijos, frecuentemente cadenas; no es necesariamente equilibrado. |
+| B | Búsqueda equilibrada con varias claves por nodo y hojas a igual profundidad. Se usa cuando los datos se leen por bloques. |
+| B+ | Usa claves de separación en los nodos internos y guarda los datos o sus referencias en hojas enlazadas. Facilita las consultas por intervalo. |
+| B* | Redistribuye entradas entre nodos vecinos para aumentar su ocupación. |
+| Trie | Organiza claves por prefijos. Permite buscar todas las cadenas que empiezan igual. |
 
-Árbol B de orden m (máximo de hijos): hasta m − 1 claves; excepto raíz, mínimo ⌈m/2⌉ − 1 claves y ⌈m/2⌉ hijos si interno. El convenio de orden puede variar. B/B+: hojas a igual profundidad; 2-3: orden 3; 2-3-4: orden 4 (2–4 hijos, 1–3 claves en nodos internos ordinarios). Varias claves por nodo reducen altura y lecturas; B+ facilita intervalos.
+Cuando el **orden** de un árbol B significa el máximo número de hijos (`m`), un nodo admite hasta **`m − 1` claves**. Los árboles 2-3 y 2-3-4 admiten hasta 3 y 4 hijos por nodo, respectivamente.
 
 **Índice B+: claves internas y hojas enlazadas**
 
@@ -441,11 +384,11 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-Separadores: menos de 20, de 20 a 39 (claves enteras) y desde 40; no determinan el orden del B+.
+### 1.8. Colas de prioridad y montículos
 
-### 1.8. Montículos y colas de prioridad
+Una **cola de prioridad** extrae el elemento de mayor prioridad. Puede implementarse con un **montículo binario** (heap), un árbol binario completo.
 
-Montículo binario (heap): árbol binario completo; min-heap, padre ≤ hijos; max-heap, padre ≥ hijos. No ordena entre subárboles como un ABB.
+En un **min-heap** cada padre es menor o igual que sus hijos y el mínimo está en la raíz. En un **max-heap** cada padre es mayor o igual que sus hijos y el máximo está en la raíz. La regla se aplica entre padres e hijos.
 
 **Montículo mínimo binario**
 
@@ -485,9 +428,9 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-Índices desde cero: hijos 2i+1 y 2i+2 si existen; padre ⌊(i−1)/2⌋ para i > 0.
+En un vector numerado desde cero, los hijos del nodo de índice `i` ocupan las posiciones **`2i + 1`** y **`2i + 2`**, si existen.
 
-Raíz (mínimo/máximo) O(1); insertar o extraer extremo O(log n); construir de abajo arriba O(n). Una clave arbitraria no tiene garantía de búsqueda logarítmica.
+Consultar la raíz cuesta O(1). Insertar un elemento o extraer el extremo cuesta O(log n). Construir el montículo ajustando los nodos de abajo arriba cuesta Θ(n).
 
 Insertar 1: añadir al final y ascender mientras sea menor que su padre.
 
@@ -498,7 +441,7 @@ Insertar 1: añadir al final y ascender mientras sea menor que su padre.
 | Intercambiar con 3 | [2, 5, 1, 9, 8, 7, 3] |
 | Intercambiar con 2 | [1, 5, 2, 9, 8, 7, 3] |
 
-Extraer 1: mover último (3) a raíz, eliminar última posición e intercambiar con hijo menor (2); vector inicial recuperado. Construcción por inserciones: O(n log n).
+Para extraer la raíz se mueve el último elemento a su lugar y se baja hasta recuperar el orden del montículo.
 
 ### 1.9. Grafos
 
@@ -551,7 +494,7 @@ flowchart LR
 | Fuertemente conexo | En un grafo dirigido, hay caminos dirigidos en ambos sentidos entre cualquier par. |
 | DAG | Grafo dirigido acíclico (Directed Acyclic Graph). |
 
-Orden: número de vértices; tamaño: aristas. Multigrafo: admite aristas paralelas; simple: sin paralelas ni lazos. No dirigido: suma de grados = 2E; dirigido: suma de entradas = suma de salidas = E.
+El orden de un grafo es su número de vértices y el tamaño es su número de aristas. Un **multigrafo** admite aristas paralelas. Un **grafo simple** carece de aristas paralelas y lazos.
 
 #### 1.9.1. Representación
 
@@ -583,23 +526,24 @@ En las fórmulas, V y E son los números de vértices y aristas. Matriz: grafos 
 
 #### 1.9.2. Recorridos
 
-BFS (Breadth-First Search): anchura con cola. DFS (Depth-First Search): profundidad con pila o recursión. Marcar visitados evita ciclos indefinidos.
+| Recorrido | Cómo avanza | Estructura auxiliar | Aplicación |
+| --- | --- | --- | --- |
+| BFS (Breadth-First Search), en anchura | Visita por niveles desde el origen. | Cola | Caminos con el menor número de aristas en grafos sin pesos. |
+| DFS (Depth-First Search), en profundidad | Agota una rama antes de retroceder. | Pila o recursión | Detección de ciclos y ordenación topológica de grafos dirigidos acíclicos. |
 
-Desde A, vecinos alfabéticos: ambos A, B, C, D. Con listas: O(V + E); reiniciar en no visitados si no conexo.
-
-BFS: mínimo número de aristas (sin pesos o uniformes). DFS: detección de ciclos y ordenación topológica de DAG por orden inverso de finalización; no garantiza camino mínimo.
+Por ejemplo, con las aristas A–B, A–C y B–D, empezando en A y siguiendo el orden alfabético de vecinos, BFS visita A, B, C, D. DFS visita A, B, D, C. Ambos marcan los vértices visitados y, con listas de adyacencia, recorren el grafo en O(V + E).
 
 #### 1.9.3. Recuento de aristas y caminos
 
-Un grafo simple no dirigido con n vértices tiene como máximo n(n − 1)/2 aristas: cada pareja distinta de vértices aporta como máximo una. Con 9 vértices, el máximo es 36. Un árbol con n vértices tiene n − 1 aristas y un único camino simple entre cada par de vértices.
+Un grafo simple no dirigido de `n` vértices admite hasta **`n(n − 1)/2` aristas**, una por cada pareja de vértices. Por ejemplo, con 5 vértices admite hasta 10.
 
 Un camino simple no repite vértices. Su longitud es el número de aristas; si las aristas tienen pesos, su coste es la suma de esos pesos. Por eso el camino con menos aristas no tiene por qué ser el de menor coste.
 
 ### 1.10. Conjuntos, diccionarios y tablas hash
 
-Conjunto: sin duplicados; pertenencia, inserción, eliminación, unión, intersección, diferencia. Multiconjunto (multiset/bag): multiplicidades, sin orden exigido. Mapa/diccionario: claves únicas, valores repetibles.
+Un **conjunto** guarda elementos distintos y permite comprobar pertenencia, unir conjuntos o calcular su intersección y diferencia. Un **multiconjunto** (multiset o bag) admite varias apariciones del mismo elemento. Un **diccionario** o **mapa** asocia cada clave a un valor. Claves distintas pueden compartir el mismo valor.
 
-Una <u>tabla hash</u> transforma claves en índices o cubetas; dos claves con igual índice producen colisión.
+Una <u>tabla hash</u> usa una función de dispersión para convertir claves en índices de la tabla. Hay **colisión** cuando dos claves producen el mismo índice.
 
 | Estrategia | Funcionamiento |
 | --- | --- |
@@ -608,23 +552,13 @@ Una <u>tabla hash</u> transforma claves en índices o cubetas; dos claves con ig
 | Sondeo cuadrático | Utiliza desplazamientos cuadráticos según la estrategia. |
 | Doble dispersión | Una segunda función determina el incremento del sondeo. |
 
-Direccionamiento abierto: elementos en la tabla. Convención variable: hashing abierto = encadenamiento; cerrado = direccionamiento abierto. Carga α = n/m (elementos/posiciones); encadenamiento admite α > 1, direccionamiento abierto exige huecos.
+El **direccionamiento abierto** almacena los elementos en la tabla y busca posiciones alternativas mediante sondeo. El **factor de carga** es el número de elementos dividido por el número de posiciones. Con encadenamiento puede superar 1, ya que cada cubeta puede guardar varios elementos.
 
-Operaciones: O(1) medio con dispersión y carga adecuadas; O(n) peor. Redimensionar redistribuye claves; sin garantía de orden.
-
-h(k) = k módulo 5: 7 y 12 colisionan en 2; 8 corresponde a 3. Resultado del sondeo:
-
-| Índice | Encadenamiento | Sondeo lineal |
-| ---: | --- | --- |
-| 0 | Vacío | Vacío |
-| 1 | Vacío | Vacío |
-| 2 | 7 → 12 | 7 |
-| 3 | 8 | 12 |
-| 4 | Vacío | 8 |
-
-α = 3/5 = 0,6. Direccionamiento abierto: marca de borrado para mantener el sondeo; borrar 12 en 3 no debe impedir hallar 8 en 4.
+Buscar, insertar o eliminar cuesta O(1) de media con buena dispersión y carga controlada. En el peor caso puede costar O(n).
 
 ![Ejemplo de función hash módulo cinco y resolución de colisiones mediante encadenamiento.](../../recursos/imagenes/tabla-hash-colisiones.svg)
+
+El diagrama muestra la colisión entre 12 y 17. Con encadenamiento, ambas claves quedan en la cubeta 2. Con sondeo lineal, 12 se queda en 2 y 17 pasa a 3. El factor de carga es 3/5 = 0,6.
 
 ## 2. Organizaciones de ficheros
 
@@ -638,7 +572,6 @@ Un <u>fichero</u> contiene bytes o registros identificados y gestionados por un 
 | Registro lógico | Conjunto de campos que representa una unidad de información. |
 | Clave | Campo o combinación de campos que identifica o permite localizar registros. |
 | Bloque | Unidad de transferencia o agrupación física/lógica de datos. |
-| Fichero | Colección persistente de registros o bytes. |
 
 La organización de los registros dentro de un fichero no equivale al sistema de archivos (por ejemplo, FAT32, NTFS o ext4) que lo almacena.
 
@@ -647,18 +580,18 @@ La organización de los registros dentro de un fichero no equivale al sistema de
 | Tipo de registro | Características |
 | --- | --- |
 | Longitud fija | Todos los registros ocupan el mismo número de bytes. |
-| Longitud variable | El tamaño varía; puede utilizar prefijos de longitud, delimitadores o directorios de posiciones. |
-| Delimitado | Los campos o registros se separan mediante caracteres definidos por el formato. |
+| Longitud variable | El tamaño varía. Puede indicarse con un campo de longitud o un separador. |
+| Delimitado | Usa caracteres separadores para marcar campos o registros. |
 
-Registros fijos, índice i desde cero: desplazamiento = H + i × R (cabecera H, longitud R). Ejemplo sin cabecera: registro 12 de 100 B → 1200 B.
+Si los registros son de longitud fija y se numeran desde cero, su posición es **tamaño de la cabecera + índice × longitud del registro**. Con cabecera de 80 B y registros de 100 B, el registro 12 empieza en `80 + 12 × 100 = 1280 B`.
 
-Factor de bloqueo f = ⌊B/R⌋ (bloque B, registro fijo R, sin metadatos y sin partir registros entre bloques). Bloques para N registros = ⌈N/f⌉, si f ≥ 1. Ejemplo: 4096/100 → 40 registros y 96 B libres; 1000 registros → 25 bloques.
+El **factor de bloqueo** indica cuántos registros caben en un bloque. Con registros de 100 B que deben almacenarse enteros y bloques de 4096 B sin metadatos, se divide `4096 / 100` y se redondea hacia abajo. Caben 40 registros por bloque. Para guardar 1000 registros se divide `1000 / 40`, con redondeo hacia arriba si hay resto. Hacen falta 25 bloques.
 
-Spanned: registros repartidos entre bloques; mejor aprovechamiento, posibles lecturas múltiples. Unspanned: registros enteros en un bloque.
+La organización **spanned** permite repartir un registro entre varios bloques, lo que aprovecha mejor el espacio. En **unspanned**, cada registro queda entero en un único bloque.
 
 ### 2.3. Organización y modos de acceso
 
-<u>Organización de ficheros</u>: disposición de registros. Modo de acceso: recuperación o modificación; varios por organización.
+La <u>organización del fichero</u> determina cómo se almacenan los registros. El **modo de acceso** determina cómo se consultan o modifican.
 
 | Modo de acceso | Descripción |
 | --- | --- |
@@ -666,29 +599,19 @@ Spanned: registros repartidos entre bloques; mejor aprovechamiento, posibles lec
 | Directo o aleatorio | Posicionamiento en un registro o ubicación sin recorrer necesariamente los anteriores. |
 | Dinámico | Combina acceso secuencial y directo cuando la implementación lo admite. |
 
-Soporte (cinta/disco) y organización de registros son conceptos distintos.
-
 #### 2.3.1. Organización secuencial
 
-Secuencia por llegada o clave; insertar conservando orden puede exigir reorganización o área auxiliar.
+Un fichero **secuencial** guarda los registros en orden de llegada o de clave. Con orden por clave, insertar en medio puede exigir reorganizar el fichero.
 
-Ejemplo: 10 (Ana) → 20 (Luis) → 30 (Eva).
+Un **fichero montón** (heap file) admite registros sin ordenar por clave y facilita añadirlos al final. Para localizar un registro sin índice puede ser necesario recorrer el fichero.
 
-Montón (heap file, no montículo binario): registros sin ordenar, adición eficiente al final y búsqueda secuencial sin índice.
+#### 2.3.2. Organización relativa y por dispersión
 
-#### 2.3.2. Organización directa o relativa
-
-Relativa: posición calculada (registros fijos). Dispersión: cubeta por clave y resolución de colisiones.
-
-Ejemplo: registro 2, longitud 100 B, sin cabecera e índice inicial 0 → desplazamiento 200 B.
-
-Acceso directo no garantiza O(1): colisiones, índices, lecturas múltiples.
+La organización **relativa** localiza cada registro por su número de posición. La organización **por dispersión** (hash) aplica una función a la clave para elegir una cubeta. La dispersión agiliza las búsquedas por igualdad. Los índices ordenados facilitan las búsquedas por intervalos.
 
 #### 2.3.3. Organización indexada y secuencial indexada
 
-Índice: claves → registros/bloques; varios niveles, B/B+ u otras estructuras.
-
-Ejemplo: índice 10 → bloque 1, 30 → bloque 2; buscar 30 conduce al bloque 2 (30: Eva).
+En la organización **indexada**, un índice asocia claves a registros o bloques. La **secuencial indexada** mantiene los registros ordenados por clave y añade un índice. Permite recorrer el fichero en orden y localizar un registro por su clave.
 
 | Tipo de índice | Característica |
 | --- | --- |
@@ -698,13 +621,13 @@ Ejemplo: índice 10 → bloque 1, 30 → bloque 2; buscar 30 conduce al bloque 2
 | Secundario | Proporciona acceso por una clave distinta del orden principal. |
 | Multinivel | Indexa niveles de índices para reducir accesos. |
 
-Secuencial indexada: orden por clave e índice. ISAM (Indexed Sequential Access Method): áreas de desbordamiento, reorganización periódica. B+: divisiones y ajustes dinámicos.
+Si un índice disperso guarda las primeras claves de tres bloques (10, 30 y 50), se busca el registro 37 en el bloque que empieza en 30.
 
-Índice disperso con claves iniciales 10, 30, 50: buscar 37 en bloque 30; puede no existir.
+#### 2.3.4. ISAM, VSAM y MyISAM
 
-#### 2.3.4. Métodos históricos de acceso
+**ISAM** (Indexed Sequential Access Method) es un método de acceso secuencial indexado. Utiliza áreas de desbordamiento para inserciones y puede requerir reorganización periódica.
 
-VSAM (Virtual Storage Access Method): métodos de acceso de IBM z/OS.
+**VSAM** (Virtual Storage Access Method) agrupa métodos de acceso de IBM z/OS.
 
 | Organización VSAM | Característica |
 | --- | --- |
@@ -713,19 +636,11 @@ VSAM (Virtual Storage Access Method): métodos de acceso de IBM z/OS.
 | RRDS (Relative Record Data Set) | Acceso por número relativo de registro. |
 | LDS (Linear Data Set) | Organización lineal de bytes sin estructura de registros VSAM ordinaria. |
 
-ISAM/VSAM: tecnologías concretas, no categorías universales. MyISAM (motor MySQL derivado de ISAM): ficheros separados de datos (.MYD) e índices (.MYI).
+**MyISAM** es un motor de MySQL que guarda los datos en `.MYD` y los índices en `.MYI`.
 
-### 2.4. Comparación y mantenimiento
+### 2.4. Operaciones y tipos de ficheros
 
-| Organización | Ventaja | Limitación |
-| --- | --- | --- |
-| Secuencial | Lectura masiva y procesamiento por lotes. | Búsquedas puntuales sin índice costosas. |
-| Relativa | Posicionamiento directo por número. | Depende de una correspondencia entre número y posición. |
-| Hash | Búsquedas por igualdad eficientes en promedio. | No favorece recorridos ordenados o por rango. |
-| Indexada | Búsqueda por clave y, según índice, por intervalos. | Espacio y mantenimiento adicional del índice. |
-| Secuencial indexada | Combina recorrido ordenado y localización por clave. | Gestión del índice y de las inserciones. |
-
-Operaciones: abrir, leer, escribir, posicionar, actualizar, cerrar, eliminar. Apertura: lectura/escritura/adición según API. Borrado lógico: marca inactiva, posible compactación; físico: reorganización o liberación. Mantener orden puede exigir reescritura; en cinta, nueva generación.
+Las operaciones habituales son abrir, leer, escribir, localizar, actualizar, eliminar registros y cerrar el fichero. El **borrado lógico** marca un registro como inactivo para excluirlo de las consultas. El **borrado físico** retira el registro y puede liberar su espacio o exigir una reorganización.
 
 Clasificación funcional: maestros (datos estables), movimientos/transacciones (modificaciones), temporales (procesos intermedios), históricos (estados o eventos pasados).
 
@@ -733,23 +648,20 @@ Clasificación funcional: maestros (datos estables), movimientos/transacciones (
 
 ### 3.1. Definición y representación
 
-Un <u>algoritmo</u> es una secuencia definida de operaciones realizables que resuelve problemas; en cálculo ordinario satisface la especificación y termina para entradas válidas.
-
-Programa: implementación en un lenguaje concreto. Pseudocódigo: notación independiente del lenguaje.
+Un <u>algoritmo</u> es una secuencia precisa de pasos para resolver un problema. Para cada entrada válida, termina y devuelve el resultado previsto. Un **programa** implementa uno o varios algoritmos en un lenguaje de programación.
 
 | Representación | Utilidad |
 | --- | --- |
-| Lenguaje natural | Descripción informal de pasos. |
-| Pseudocódigo | Operaciones, condiciones y repeticiones con notación estructurada. |
-| Diagrama de flujo | Representación gráfica de decisiones y ejecución. |
-| Código fuente | Implementación en un lenguaje de programación. |
-| Sistemas formales | Expresión mediante notación matemática y reglas formales. |
+| Lenguaje natural | Describe los pasos con palabras. |
+| Pseudocódigo | Usa una notación estructurada, independiente del lenguaje de programación. |
+| Diagrama de flujo | Muestra los pasos y decisiones de forma gráfica. |
+| Código fuente | Expresa los pasos en un lenguaje de programación. |
 
-Especificación: entradas, salidas, precondiciones (antes de ejecutar) y postcondiciones (al finalizar correctamente).
+La **especificación** indica las entradas y salidas. Las **precondiciones** deben cumplirse antes de ejecutar el algoritmo y las **postcondiciones** al terminar correctamente.
 
 ### 3.2. Estructuras de control y recursividad
 
-Programación estructurada: secuencia (orden), selección (rama según condición) e iteración (repetición condicionada o contada).
+La **programación estructurada** combina **secuencia** (ejecutar pasos en orden), **selección** (elegir una rama según una condición) e **iteración** (repetir pasos).
 
 **Diagrama de flujo: suma de los primeros n enteros**
 
@@ -792,46 +704,13 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-Pseudocódigo; entrada n entera no negativa, salida suma de 1 a n (0 si n = 0):
+El diagrama suma los enteros de 1 a n. Con n = 4, el acumulador toma los valores 1, 3, 6 y 10. Con n = 0, el resultado es 0.
 
-```text
-FUNCIÓN sumar(n)
-    suma ← 0
-    PARA i DESDE 1 HASTA n
-        suma ← suma + i
-    FIN PARA
-    DEVOLVER suma
-FIN FUNCIÓN
-```
-
-n = 4: acumulados 1, 3, 6, 10. Tiempo O(n), auxiliar O(1) con aritmética constante. Fórmula n(n+1)/2: mismo resultado sin iterar.
-
-Recursividad: llamadas al mismo algoritmo con instancias menores; caso base y avance hacia él. A menudo sustituible por iteración o pila explícita.
-
-```text
-FUNCIÓN factorial(n)
-    SI n = 0
-        DEVOLVER 1
-    FIN SI
-    DEVOLVER n × factorial(n - 1)
-FIN FUNCIÓN
-```
-
-El dominio es n entero no negativo; 0! = 1. Para n = 4:
-
-| Descenso | Retorno |
-| --- | --- |
-| factorial(4) | 4 × 6 = 24 |
-| factorial(3) | 3 × 2 = 6 |
-| factorial(2) | 2 × 1 = 2 |
-| factorial(1) | 1 × 1 = 1 |
-| factorial(0) | 1 (caso base) |
-
-Factorial recursivo: O(n) llamadas y pila O(n) sin optimizaciones. Iterativo: auxiliar O(1), con aritmética de coste constante.
+En la **recursividad**, un algoritmo se llama a sí mismo para resolver una versión más pequeña del problema. Para contar los elementos de una lista, el **caso base** devuelve 0 si está vacía. El **caso recursivo** devuelve 1 más el recuento desde el siguiente nodo. Las llamadas pendientes ocupan espacio en la pila.
 
 ### 3.3. Complejidad y eficiencia
 
-<u>Complejidad temporal</u>: crecimiento de operaciones según tamaño n. Espacial: memoria requerida, distinguiendo entrada y espacio auxiliar.
+La <u>complejidad temporal</u> mide cómo crece el número de operaciones con el tamaño de la entrada. La **complejidad espacial** mide cómo crece la memoria necesaria. El **espacio auxiliar** es la memoria adicional a la que ocupan los datos de entrada.
 
 | Notación | Interpretación asintótica |
 | --- | --- |
@@ -839,7 +718,7 @@ Factorial recursivo: O(n) llamadas y pila O(n) sin optimizaciones. Iterativo: au
 | Ω(g(n)) | Cota inferior. |
 | Θ(g(n)) | Cota ajustada, superior e inferior. |
 
-O expresa cotas en cualquier caso (mejor, medio, peor). Caso medio: distribución de entradas. Amortizado: secuencia de operaciones, sin hipótesis probabilística.
+O, Ω y Θ pueden aplicarse al mejor, al medio y al peor caso. El **coste amortizado** reparte el coste total de una secuencia entre sus operaciones, como al añadir repetidamente elementos a un vector dinámico.
 
 | Crecimiento | Denominación | Ejemplo |
 | --- | --- | --- |
@@ -848,170 +727,64 @@ O expresa cotas en cualquier caso (mejor, medio, peor). Caso medio: distribució
 | O(n) | Lineal | Recorrido de elementos. |
 | O(n log n) | Lineal-logarítmico (linealítmico) | Merge sort. |
 | O(n²) | Cuadrático | Comparar pares. |
-| O(n³) | Cúbico | Tres bucles anidados. |
+| O(n³) | Cúbico | Tres bucles anidados de n vueltas. |
 | O(2^n) | Exponencial | Recorrer combinaciones binarias. |
 | O(n!) | Factorial | Recorrer permutaciones. |
 
-Cuerpo de coste constante: dos bucles de n iteraciones consecutivos → Θ(n), anidados → Θ(n²). Interior j = 1…i, exterior i = 1…n: n(n+1)/2 → Θ(n²). Duplicar desde 1 hasta alcanzar o superar n, o dividir por 2 hasta 1: Θ(log n).
+Cuando cada vuelta tiene coste constante, se puede identificar el crecimiento a partir del número de vueltas.
 
-Duplicar n: n² × 4, log₂ n + 1. Enumerar puede añadir un factor por longitud de salida.
+| Patrón | Número de vueltas o crecimiento |
+| --- | --- |
+| Dos bucles de n vueltas, uno tras otro | 2n vueltas, Θ(n). |
+| Dos bucles de n vueltas, uno dentro del otro | n² vueltas, Θ(n²). |
+| El bucle interior recorre de 1 hasta el índice del exterior | 1 + 2 + … + n = n(n+1)/2 vueltas, Θ(n²). |
+| El valor empieza en 1 y se duplica hasta alcanzar n | Θ(log n). |
 
 ### 3.4. Algoritmos de búsqueda
 
-#### 3.4.1. Búsqueda lineal
+| Algoritmo | Cómo busca | Requisito | Peor caso |
+| --- | --- | --- | --- |
+| Lineal o secuencial | Comprueba los elementos uno a uno hasta encontrar el valor o agotar la colección. | Admite datos sin ordenar. | O(n). |
+| Binaria o dicotómica | Compara con el centro y descarta la mitad donde el valor ya no puede estar. | Datos ordenados y acceso eficiente por índice, como en un vector. | O(log n). |
 
-Recorre hasta hallar la clave o agotar la colección, sin exigir orden. Devuelve primera coincidencia (índice desde cero) o −1.
-
-```text
-FUNCIÓN buscarLineal(vector, objetivo)
-    PARA i DESDE 0 HASTA longitud(vector) - 1
-        SI vector[i] = objetivo
-            DEVOLVER i
-        FIN SI
-    FIN PARA
-    DEVOLVER -1
-FIN FUNCIÓN
-```
-
-Vacío: −1 sin acceso. Mejor caso: una comparación; peor: n (O(n)). Auxiliar O(1).
-
-#### 3.4.2. Búsqueda binaria
-
-Requiere orden y acceso eficiente al centro; compara y descarta media secuencia.
-
-**Búsqueda binaria en un vector ordenado**
-
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    A(["Inicio"]) --> B["izq = 0<br/>der = n - 1"]
-    B --> C{"¿izq es menor o igual que der?"}
-    C -->|No| D[/"Resultado: -1"/]
-    C -->|Sí| E["Calcular índice medio"]
-    E --> F{"¿Valor medio = objetivo?"}
-    F -->|Sí| G[/"Resultado: medio"/]
-    F -->|No| H{"¿Valor medio menor que objetivo?"}
-    H -->|Sí| I["izq = medio + 1"]
-    H -->|No| J["der = medio - 1"]
-    I --> C
-    J --> C
-    D --> K(["Fin"])
-    G --> K
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class A principal;
-    class B,C,E,F,H,I,J categoria;
-    class D,G,K detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
-
-```text
-FUNCIÓN buscarBinaria(vector, objetivo)
-    izq ← 0
-    der ← longitud(vector) - 1
-    MIENTRAS izq <= der
-        medio ← izq + parteEntera((der - izq) / 2)
-        SI vector[medio] = objetivo
-            DEVOLVER medio
-        FIN SI
-        SI vector[medio] < objetivo
-            izq ← medio + 1
-        SINO
-            der ← medio - 1
-        FIN SI
-    FIN MIENTRAS
-    DEVOLVER -1
-FIN FUNCIÓN
-```
-
-Para el vector [3, 7, 11, 15, 19, 23, 27] y objetivo 19:
-
-| Paso | Intervalo de índices | Valor central |
-| --- | --- | --- |
-| 1 | 0–6 | 15; buscar a la derecha. |
-| 2 | 4–6 | 23; buscar a la izquierda. |
-| 3 | 4–4 | 19; devolver índice 4. |
-
-Iterativa: O(log n) peor, auxiliar O(1), cualquier coincidencia con duplicados. Máximo de iteraciones o comparaciones de tres vías (n ≥ 1): ⌊log₂ n⌋ + 1; n = 31 → 5. El pseudocódigo puede ejecutar dos comparaciones booleanas por iteración. Lista enlazada: acceder al centro puede impedir ese coste.
+Con datos en orden ascendente, se continúa a la derecha si el objetivo es mayor que el centro y a la izquierda si es menor. Con valores repetidos, la búsqueda habitual puede devolver cualquiera de las coincidencias.
 
 ![Búsqueda binaria del valor 23: primero compara con 15 y descarta la mitad izquierda; después encuentra 23 en el índice 5.](../../recursos/imagenes/busqueda-binaria-intervalos.svg)
 
+Para un vector de `n` elementos con `n ≥ 1`, el máximo es **⌊log₂ n⌋ + 1 pasos** si cada comparación determina si el objetivo es menor, igual o mayor que el centro. Con 31 elementos, son 5 pasos como máximo.
+
 ### 3.5. Algoritmos de ordenación
 
-Ordenación estable: conserva orden relativo de claves iguales. In situ: espacio auxiliar pequeño, generalmente O(1) en operación principal; pila recursiva según convenio.
+Una ordenación **estable** mantiene el orden relativo de los elementos con la misma clave. Una ordenación **in situ** modifica los datos en su ubicación original y usa espacio auxiliar constante para ordenar. En algoritmos recursivos como Quicksort, el espacio de la pila se contabiliza aparte.
 
-Ejemplo `(2, A), (1, B), (2, C)` → estable: `(1, B), (2, A), (2, C)`; no estable: `(1, B), (2, C), (2, A)`. Estabilidad, tiempo y memoria son independientes.
+Por ejemplo, al ordenar `(2, A), (1, B), (2, C)` por su clave numérica, una ordenación estable mantiene `(2, A)` delante de `(2, C)`.
 
 Por operación: intercambio (Exchange Sorts: burbuja, Quicksort, Cocktail sort), selección (Selection Sorts: selección directa, Heapsort), inserción (Insertion Sorts: inserción directa, Shell sort), mezcla (Merge Sorts: Merge sort) y distribución (Distribution Sorts: Counting sort, Radix sort, Bucket sort).
 
 #### 3.5.1. Burbuja, selección e inserción
 
-Burbuja (bubble sort): intercambia adyacentes desordenados; cada pasada ascendente lleva un máximo al final del tramo.
-
-| Pasada | Estado del vector |
+| Algoritmo | Operación característica |
 | --- | --- |
-| Inicial | 5, 2, 4, 1 |
-| 1 | 2, 4, 1, 5 |
-| 2 | 2, 1, 4, 5 |
-| 3 | 1, 2, 4, 5 |
+| Burbuja (bubble sort) | Intercambia vecinos desordenados. En orden ascendente, cada pasada lleva el mayor al final del tramo. La versión optimizada acaba cuando una pasada no realiza intercambios. |
+| Selección directa (selection sort) | Busca el menor de los elementos pendientes y lo intercambia con el primero de ese tramo. |
+| Inserción directa (insertion sort) | Coloca el siguiente elemento en el tramo ya ordenado, desplazando los mayores. Conserva el orden relativo de las claves iguales. |
 
-Selección (selection sort): intercambia mínimo pendiente con el primero. Inserción (insertion sort): coloca el siguiente elemento en el prefijo ordenado desplazando los mayores.
+| Paso | Burbuja | Selección | Inserción |
+| --- | --- | --- | --- |
+| Inicial | [5, 2, 4, 1] | [5, 2, 4, 1] | [5, 2, 4, 1] |
+| Primero | [2, 4, 1, 5] | [1, 2, 4, 5] | [2, 5, 4, 1] |
+| Segundo | [2, 1, 4, 5] | [1, 2, 4, 5] | [2, 4, 5, 1] |
+| Tercero | [1, 2, 4, 5] | [1, 2, 4, 5] | [1, 2, 4, 5] |
 
-| Paso | Selección | Inserción |
-| --- | --- | --- |
-| Inicial | 5, 2, 4, 1 | 5, 2, 4, 1 |
-| 1 | 1, 2, 4, 5 | 2, 5, 4, 1 |
-| 2 | 1, 2, 4, 5 | 2, 4, 5, 1 |
-| 3 | 1, 2, 4, 5 | 1, 2, 4, 5 |
-
-```text
-PROCEDIMIENTO ordenarInsercion(vector)
-    PARA i DESDE 1 HASTA longitud(vector) - 1
-        clave ← vector[i]
-        j ← i - 1
-        MIENTRAS j >= 0
-            SI vector[j] <= clave
-                SALIR DEL BUCLE
-            FIN SI
-            vector[j + 1] ← vector[j]
-            j ← j - 1
-        FIN MIENTRAS
-        vector[j + 1] ← clave
-    FIN PARA
-FIN PROCEDIMIENTO
-```
-
-Inserción estable: no desplaza iguales. Inserción binaria: menos comparaciones, desplazamientos cuadráticos en peor caso. Cocktail sort: burbuja bidireccional, peor O(n²).
+**Cocktail sort** es una variante de burbuja que alterna pasadas en ambos sentidos.
 
 #### 3.5.2. Mezcla y ordenación rápida
 
-Merge sort (mezcla): divide en mitades, ordena recursivamente y fusiona.
+**Merge sort** (ordenación por mezcla) divide los elementos en mitades, ordena cada una y las fusiona. Conserva la estabilidad si en los empates toma primero el elemento del tramo izquierdo.
 
-Ejemplo: [5, 2, 4, 1] → [5, 2] y [4, 1] → [2, 5] y [1, 4] → [1, 2, 4, 5].
+![Descomposición de un vector de cuatro elementos en mitades y mezcla ordenada hasta obtener 1, 2, 5, 7.](../../recursos/imagenes/merge-sort-dividir-mezclar.svg)
 
-Empates: elegir izquierda conserva estabilidad. Acceso secuencial adecuado para ordenación externa.
-
-Quicksort (ordenación rápida): pivote, partición y recursión; menores, iguales y mayores en la variante ilustrada.
+**Quicksort** (ordenación rápida) elige un **pivote**, divide los elementos según su relación con él y ordena los tramos resultantes. El diagrama muestra la variante que agrupa los menores, los iguales y los mayores.
 
 **Quicksort: partición respecto al pivote 4**
 
@@ -1054,42 +827,21 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-Particiones desequilibradas: O(n²). Pivote aleatorio reduce dependencia del orden inicial, no elimina el riesgo. La partición no exige tres vectores.
-
-![Descomposición de un vector de cuatro elementos en mitades y mezcla ordenada hasta obtener 1, 2, 5, 7.](../../recursos/imagenes/merge-sort-dividir-mezclar.svg)
-
 #### 3.5.3. Heapsort y Shell sort
 
-Heapsort: construye max-heap, coloca el mayor al final del tramo y restaura el montículo tras cada extracción.
+**Heapsort** construye un montículo de máximos, coloca el mayor al final del tramo y restaura el montículo tras cada extracción.
 
-Shell sort: inserciones con incrementos decrecientes hasta 1; complejidad según secuencia de incrementos.
+**Shell sort** aplica inserción a elementos separados por un salto. Reduce el salto hasta llegar a 1. Su complejidad depende de los saltos elegidos.
 
 #### 3.5.4. Ordenación por distribución
 
 | Algoritmo | Principio |
 | --- | --- |
-| Counting sort | Cuenta apariciones de claves enteras de un rango limitado. |
-| Radix sort | Procesa dígitos o componentes de la clave por posiciones. |
-| Bucket sort (Bin sort) | Distribuye elementos en cubetas y ordena dentro de ellas. |
+| Counting sort | Cuenta las apariciones de claves enteras de un rango limitado. Para n elementos y k valores posibles, tarda Θ(n + k). |
+| Radix sort | Ordena por las posiciones de la clave. LSD (Least Significant Digit) empieza por la menos significativa y necesita pasadas estables. MSD (Most Significant Digit) empieza por la más significativa. |
+| Bucket sort (Bin sort) | Distribuye elementos en cubetas y ordena dentro de cada una. |
 
-Counting sort: O(n + k), k = rango de claves; variante estable usa contadores y vector de salida.
-
-Radix LSD (Least Significant Digit): dígito menos significativo primero, pasadas estables; O(d(n+k)) con d posiciones, base k y Counting sort. MSD (Most Significant Digit): más significativo primero, subdivide cubetas.
-
-Bucket sort: O(n) esperado con distribución, número de cubetas y ordenación interna adecuados; peor caso O(n²) si todos caen en una cubeta en orden inverso y se utiliza inserción directa.
-
-Ordenación por comparación de n claves distintas: Ω(n log n) comparaciones en peor caso. Distribución explota propiedades adicionales y evita ese límite.
-
-Ejemplo LSD: enteros no negativos, ceros a la izquierda y pasadas estables.
-
-| Pasada | Estado |
-| --- | --- |
-| Inicial | 170, 45, 75, 90, 802, 24, 2, 66 |
-| Unidades | 170, 90, 802, 2, 24, 45, 75, 66 |
-| Decenas | 802, 2, 24, 45, 66, 170, 75, 90 |
-| Centenas | 2, 24, 45, 66, 75, 90, 170, 802 |
-
-Tres pasadas decimales; negativos requieren adaptación.
+Ejemplo de Radix LSD. Para [21, 12, 11], la pasada por unidades deja [21, 11, 12] porque 21 y 11 conservan su orden. La pasada por decenas deja [11, 12, 21].
 
 #### 3.5.5. Comparación de ordenaciones
 
@@ -1102,24 +854,16 @@ Tres pasadas decimales; negativos requieren adaptación.
 | Quicksort in situ | Θ(n log n) | Θ(n log n) | Θ(n²) | No | O(log n) esperado; O(n) peor |
 | Heapsort iterativo | O(n log n) | O(n log n) | O(n log n) | No | O(1) |
 
-Vectores, comparaciones constantes. Quicksort medio: pivotes aleatorios o distribución adecuada; peor espacio con recursión directa. Recursión en partición menor e iteración sobre mayor: pila O(log n). Burbuja optimizada termina sin intercambios; estabilidad según implementación.
+La tabla describe implementaciones habituales sobre vectores con comparaciones de coste constante. Quicksort alcanza el peor caso cuando sus particiones quedan repetidamente muy desequilibradas.
 
 #### 3.5.6. Ordenación interna y externa
 
-Interna: datos en memoria. Externa: genera tramos ordenados que caben en memoria y los fusiona secuencialmente en almacenamiento auxiliar.
+La **ordenación interna** mantiene todos los datos en memoria. Si el fichero no cabe en ella, la **ordenación externa** crea tramos que sí caben, los ordena por separado y los fusiona de manera secuencial en almacenamiento auxiliar.
 
 | Método de mezcla externa | Organización |
 | --- | --- |
 | Mezcla directa | Fusiona tramos de longitud prefijada que aumenta en cada pasada. |
-| Mezcla natural | Detecta y aprovecha tramos ya ordenados de longitud variable. |
-
-Adaptativa o natural: aprovecha orden previo; independiente de la estabilidad.
-
-[2, 7, 9, 1, 4, 8, 3, 6]: fusionar los dos primeros tramos ascendentes, después el tercero.
-
-Tramos: [2, 7, 9], [1, 4, 8], [3, 6] → primera mezcla [1, 2, 4, 7, 8, 9] → resultado [1, 2, 3, 4, 6, 7, 8, 9].
-
-Mezcla: seleccionar el menor pendiente entre los tramos.
+| Mezcla natural | Detecta y aprovecha tramos que ya están ordenados. |
 
 ### 3.6. Estrategias de diseño de algoritmos
 
@@ -1133,7 +877,7 @@ Mezcla: seleccionar el menor pendiente entre los tramos.
 | Ramificación y poda | Descartar ramas mediante cotas de una solución óptima. | Problemas de optimización combinatoria. |
 | Aleatorización | Utilizar decisiones aleatorias. | Quicksort con pivote aleatorio. |
 
-Los algoritmos Monte Carlo admiten una probabilidad de error; los de Las Vegas producen un resultado correcto cuando terminan, con tiempo de ejecución variable. La programación dinámica puede almacenar resultados de forma descendente (memoización) o calcularlos de forma ascendente (tabulación). Por ejemplo, almacenar los términos ya calculados de Fibonacci evita repetir cálculos.
+Los algoritmos **Monte Carlo** admiten una probabilidad de error. Los de **Las Vegas** producen un resultado correcto cuando terminan y su tiempo de ejecución puede variar. En programación dinámica, la **memoización** guarda los resultados cuando se necesitan por primera vez. La **tabulación** empieza por los casos simples y rellena la tabla hasta llegar a la solución.
 
 ### 3.7. Algoritmos sobre grafos
 
@@ -1146,21 +890,13 @@ Los algoritmos Monte Carlo admiten una probabilidad de error; los de Las Vegas p
 | Floyd-Warshall | Distancias entre todos los pares. | Admite pesos negativos; las distancias finitas requieren ausencia de ciclos negativos en los caminos pertinentes. |
 | A* | Camino hacia un objetivo. | Combina coste acumulado y heurística. |
 
-Dijkstra elige el vértice pendiente con menor distancia provisional y comprueba si mejora las distancias a sus vecinos. En el grafo de ejemplo, A–B–C–D = 2 + 1 + 3 = 6 frente a A–C–D = 8.
+**Dijkstra** parte del origen y elige en cada paso el vértice pendiente con menor distancia provisional. A partir de él revisa si encuentra un camino más corto a sus vecinos. En el grafo del apartado 1.9, el camino A–B–C–D cuesta 2 + 1 + 3 = 6. El camino A–C–D cuesta 5 + 3 = 8.
 
-| Paso | Vértice fijado | Distancias A, B, C, D |
-| --- | --- | --- |
-| Inicial | — | 0, ∞, ∞, ∞ |
-| 1 | A | 0, 2, 5, ∞ |
-| 2 | B | 0, 2, 3, ∞ |
-| 3 | C | 0, 2, 3, 6 |
-| 4 | D | 0, 2, 3, 6 |
-
-A* prioriza cada nodo por el coste ya recorrido más una estimación del coste restante. Floyd-Warshall emplea programación dinámica y requiere tiempo O(V³), siendo V el número de vértices.
+El algoritmo A* ordena los nodos pendientes por **f(v) = g(v) + h(v)**. `g(v)` es el coste acumulado hasta el nodo y `h(v)` estima lo que queda hasta el objetivo. **Floyd-Warshall** emplea programación dinámica y tarda O(V³) para V vértices.
 
 #### 3.7.2. Árbol de expansión mínima
 
-Árbol de expansión mínima: conecta un grafo no dirigido, ponderado y conexo con peso total mínimo; no necesariamente distancias mínimas desde un origen.
+Un **árbol de expansión mínima** o **de recubrimiento mínimo** conecta todos los vértices de un grafo no dirigido, ponderado y conexo. Minimiza la suma de los pesos de las aristas que selecciona.
 
 | Algoritmo | Selección de aristas |
 | --- | --- |
@@ -1171,82 +907,58 @@ En el grafo anterior, Prim puede seleccionar A–B (2), B–C (1) y C–D (3). K
 
 ### 3.8. Comprobación de algoritmos
 
-Corrección: resultado conforme a especificación y precondiciones. Invariante: propiedad conservada en cada iteración. Pruebas: casos normales y límite.
+La **corrección** indica que el resultado cumple la especificación cuando se respetan las precondiciones. Un **invariante de bucle** es una propiedad que se cumple antes de la primera iteración y se conserva al terminar cada vuelta. En la búsqueda binaria, si el objetivo está presente, alguna coincidencia permanece en el intervalo pendiente.
 
-| Caso de búsqueda binaria | Entrada (vector; objetivo) | Resultado esperado |
-| --- | --- | --- |
-| Vacío | []; 7 | −1 |
-| Un elemento presente | [7]; 7 | 0 |
-| Un elemento ausente | [7]; 5 | −1 |
-| Primer elemento | [3, 7, 11]; 3 | 0 |
-| Último elemento | [3, 7, 11]; 11 | 2 |
-| Duplicados | [3, 7, 7, 11]; 7 | 1 o 2 |
-| Ausente | [3, 7, 11]; 8 | −1 |
-
-Entrada desordenada: incumple precondición binaria. Las pruebas no demuestran corrección universal.
+Las pruebas deben incluir casos normales y casos límite, como un vector vacío, un elemento en un extremo, valores repetidos o un objetivo ausente. Un vector en orden distinto al esperado incumple la precondición de la búsqueda binaria.
 
 ## 4. Formatos de información y ficheros
 
 ### 4.1. Concepto, identificación y codificación
 
-<u>Formato de fichero</u>: organización y codificación de contenido, cabecera, versión, metadatos e integridad, interpretables por programas.
+Un <u>formato de fichero</u> define cómo se organizan y codifican los datos para que un programa pueda interpretarlos.
 
 | Concepto | Función |
 | --- | --- |
 | Extensión | Sufijo convencional del nombre, como .pdf o .png. |
 | Firma de fichero | Secuencia característica de bytes que ayuda a identificar ciertos formatos. |
-| Tipo de medio (MIME) | Identifica una clase de contenido, por ejemplo `application/json`. |
-| Codificación | Correspondencia entre valores o símbolos y secuencias de bits. |
+| Tipo de medio (MIME, Multipurpose Internet Mail Extensions) | Identifica el tipo de contenido. IANA mantiene el registro de nombres como `application/json`. |
+| Codificación | Representa valores o símbolos mediante bits. UTF-8, por ejemplo, codifica caracteres. |
 | Contenedor | Estructura capaz de incluir distintos componentes o flujos. |
 | Códec | Método de codificación y decodificación, a menudo con compresión. |
 
-Cambiar extensión no convierte contenido. Firmas ausentes o falsificables: validar estructura. MIME (Multipurpose Internet Mail Extensions): tipo/subtipo, registrado por IANA (Internet Assigned Numbers Authority).
-
-Texto: caracteres codificados; binario: campos/valores en bytes. UTF-8 es codificación, no formato documental.
-
-Fin de línea: LF o CRLF. BOM (Byte Order Mark): orden de bytes en ciertas codificaciones Unicode; innecesario para ese fin en UTF-8, admisión según formato.
+Un formato de **texto** representa el contenido mediante caracteres. Un formato **binario** asigna un significado a los bytes según su posición o estructura. En texto, el fin de línea puede marcarse con **LF** o **CRLF**. El **BOM** (Byte Order Mark) es una marca inicial que indica el orden de los bytes en determinadas codificaciones Unicode.
 
 | Formato | Tipo de medio habitual | Firma inicial representativa |
 | --- | --- | --- |
-| PDF | `application/pdf` | %PDF- |
-| PNG | `image/png` | 89 50 4E 47 0D 0A 1A 0A |
-| GIF | `image/gif` | GIF87a o GIF89a |
-| JPEG | `image/jpeg` | FF D8 |
-| ZIP | `application/zip` | 50 4B 03 04 (cabecera local habitual). |
+| PDF | `application/pdf` | `%PDF-` |
+| PNG | `image/png` | `89 50 4E 47 0D 0A 1A 0A` en hexadecimal. |
+| GIF | `image/gif` | `GIF87a` o `GIF89a` |
+| JPEG | `image/jpeg` | `FF D8` en hexadecimal. |
+| ZIP | `application/zip` | `50 4B 03 04` en hexadecimal (cabecera local habitual). |
 | SVG | `image/svg+xml` | Sin firma binaria única obligatoria. |
 | HTML | `text/html` | Sin firma binaria única obligatoria. |
 | JavaScript | `text/javascript` | Sin firma binaria única obligatoria. |
 
-Firmas en hexadecimal. DOCX, ODT, EPUB, JAR y APK pueden compartir firma ZIP. Apache Tika: detección, análisis y metadatos en Java según bytes, nombre y estructura.
+DOCX, ODT, EPUB, JAR y APK suelen usar ZIP como paquete. Para distinguirlos, se examina su contenido interno.
 
 ### 4.2. Formatos de texto y datos estructurados
 
-Serialización: estructura a representación almacenable/transmisible; deserialización: reconstrucción.
+La **serialización** convierte una estructura de datos en una representación que se puede guardar o transmitir. La **deserialización** reconstruye los datos a partir de esa representación.
 
-| Formato | Organización | Aplicación |
-| --- | --- | --- |
-| TXT | Texto sin estructura universal. | Texto plano. |
-| CSV / TSV | Filas y campos delimitados. | Intercambio tabular. |
-| JSON | Objetos y arrays. | Intercambio de datos y API. |
-| XML | Elementos y atributos. | Documentos e integración. |
-| YAML | Mapeos y secuencias. | Configuración y serialización. |
-| INI / TOML | Claves, valores y agrupaciones. | Configuración. |
+**TXT** identifica ficheros de texto plano. **INI** y **TOML** se usan para la configuración mediante pares clave-valor organizados en grupos.
 
 #### 4.2.1. CSV
 
-CSV (Comma-Separated Values): datos tabulares. RFC 4180: coma, comillas dobles, CRLF, cabecera opcional. Delimitador, codificación y nulos según dialecto/acuerdo.
+**CSV** (Comma-Separated Values) representa tablas en texto. El RFC 4180 describe la coma como separador, el salto CRLF y la cabecera opcional. Los campos con comas van entre comillas dobles y las comillas internas se duplican. En **TSV**, el separador es el tabulador.
 
 ```csv
 id,nombre,activo
 1,Ana,true
-2,Luis,false
 ```
-
-CSV no define tipos intrínsecos. Campo con coma: entrecomillado; comilla interna: duplicada.
 
 #### 4.2.2. JSON
 
-JSON (JavaScript Object Notation), RFC 8259: objetos, arrays, números, cadenas, booleanos, `null`. Nombres entre comillas dobles, preferiblemente únicos. Arrays ordenados; objetos nombre-valor sin orden semántico.
+**JSON** (JavaScript Object Notation, RFC 8259) se usa para intercambiar datos, por ejemplo, en API. Admite objetos con nombres entre comillas dobles, arrays ordenados, números, cadenas, booleanos y `null`.
 
 ```json
 [
@@ -1254,20 +966,15 @@ JSON (JavaScript Object Notation), RFC 8259: objetos, arrays, números, cadenas,
     "id": 1,
     "nombre": "Ana",
     "activo": true
-  },
-  {
-    "id": 2,
-    "nombre": "Luis",
-    "activo": false
   }
 ]
 ```
 
-JSON estricto: sin comentarios, comas finales, `NaN` ni `Infinity`; UTF-8 en intercambio abierto. JSON Schema: estructura y restricciones, no sustituye validación semántica.
+El estándar excluye los comentarios, las comas finales, `NaN` e `Infinity`, y exige UTF-8 para el intercambio entre sistemas abiertos. **JSON Schema** permite declarar las propiedades, tipos y restricciones esperados.
 
 #### 4.2.3. XML
 
-XML (Extensible Markup Language), W3C: marcado extensible, sensible a mayúsculas. Bien formado: raíz única, anidación, cierre y atributos entre comillas.
+**XML** (Extensible Markup Language) es un lenguaje de marcado sensible a mayúsculas. Un XML **bien formado** respeta su sintaxis, incluida una raíz única, etiquetas bien cerradas y anidadas, y valores de atributos entre comillas. Un XML **válido** cumple además las reglas de la DTD o del esquema aplicable.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -1275,10 +982,6 @@ XML (Extensible Markup Language), W3C: marcado extensible, sensible a mayúscula
   <usuario id="1">
     <nombre>Ana</nombre>
     <activo>true</activo>
-  </usuario>
-  <usuario id="2">
-    <nombre>Luis</nombre>
-    <activo>false</activo>
   </usuario>
 </usuarios>
 ```
@@ -1291,22 +994,15 @@ XML (Extensible Markup Language), W3C: marcado extensible, sensible a mayúscula
 | XSLT (Extensible Stylesheet Language Transformations) | Transformación de documentos XML. |
 | Espacios de nombres | Diferenciación de nombres mediante identificadores URI. |
 
-Bien formado: sintaxis XML; válido: además, esquema o DTD aplicable. Tipos según interpretación o esquema.
-
 #### 4.2.4. YAML
 
-YAML: serialización con indentación significativa (sin tabuladores), mapeos, secuencias, escalares, anclas y alias.
+**YAML** se usa en ficheros de configuración. Admite mapeos, secuencias y valores escalares. Usa espacios de sangría para representar la jerarquía.
 
 ```yaml
 - id: 1
   nombre: Ana
   activo: true
-- id: 2
-  nombre: Luis
-  activo: false
 ```
-
-Deserialización no confiable: controlar la construcción de objetos y ejecución de funciones.
 
 ### 4.3. Formatos documentales y ofimáticos
 
@@ -1317,10 +1013,15 @@ Deserialización no confiable: controlar la construcción de objetos y ejecució
 | RTF | Texto enriquecido mediante palabras y símbolos de control. |
 | HTML | Marcado para documentos web, con estructura semántica. |
 | Markdown | Marcado ligero para texto estructurado. |
-| PDF | Representación de documentos con diseño de página, texto, gráficos y otros elementos. |
+| PDF (ISO 32000) | Conserva el diseño de página del documento. |
 | EPUB | Publicaciones electrónicas empaquetadas, con contenido web y metadatos. |
 
-PDF: ISO 32000. PDF/A (ISO 19005): conservación; PDF/X (ISO 15930): intercambio gráfico para impresión; PDF/UA (ISO 14289): accesibilidad. Requisitos según variante, no tecnologías de impresora. PDF genérico no garantiza estas propiedades ni texto seleccionable.
+| Variante de PDF | Finalidad |
+| --- | --- |
+| PDF/A (ISO 19005) | Archivo y conservación a largo plazo. |
+| PDF/E (ISO 24517) | Intercambio de documentación de ingeniería. |
+| PDF/UA (ISO 14289) | Accesibilidad. |
+| PDF/X (ISO 15930) | Intercambio gráfico para la impresión profesional. |
 
 #### 4.3.2. Formatos ofimáticos
 
@@ -1330,7 +1031,7 @@ PDF: ISO 32000. PDF/A (ISO 19005): conservación; PDF/X (ISO 15930): intercambio
 | Office Open XML (OOXML) | DOCX | XLSX | PPTX |
 | Formatos binarios históricos de Office | DOC | XLS | PPT |
 
-ODF: ISO/IEC 26300; OOXML: ISO/IEC 29500 y ECMA-376. Paquetes XML y recursos, normalmente ZIP. DOCM, XLSM, PPTM: macros habilitadas; la extensión no garantiza seguridad.
+ODF (ISO/IEC 26300) y OOXML (ISO/IEC 29500 y ECMA-376) suelen empaquetar documentos XML y otros recursos en ZIP. **DOCM**, **XLSM** y **PPTM** admiten macros.
 
 | Familia | Otras extensiones |
 | --- | --- |
@@ -1339,11 +1040,11 @@ ODF: ISO/IEC 26300; OOXML: ISO/IEC 29500 y ECMA-376. Paquetes XML y recursos, no
 | PowerPoint | POTX/POTM (plantillas), PPSX/PPSM (presentaciones de ejecución directa, la segunda habilitada para macros). |
 | OpenDocument | OTT (plantilla de texto), OTS (plantilla de hoja de cálculo), OTP (plantilla de presentación), ODG (dibujo), ODF (fórmula), ODB (base de datos), ODI (imagen), ODC (gráfico), OTH (plantilla HTML). |
 
-DOC/XLS/PPT: habitualmente OLE/CFB; XLSB: paquete binario de libro.
+Los formatos binarios históricos DOC, XLS y PPT suelen usar el contenedor OLE/CFB.
 
 ### 4.4. Formatos de imagen
 
-Raster: matriz de píxeles. Vectorial: geometría.
+Una imagen **rasterizada** se compone de píxeles. Una imagen **vectorial** describe formas mediante elementos geométricos y puede escalarse manteniendo sus contornos.
 
 | Formato | Características |
 | --- | --- |
@@ -1356,20 +1057,20 @@ Raster: matriz de píxeles. Vectorial: geometría.
 | AVIF | Formato basado en codificación de imagen AV1; admite distintas profundidades y transparencia. |
 | SVG (Scalable Vector Graphics) | Formato vectorial basado en XML, escalable. |
 
-JPEG-1 (ISO/IEC 10918-1, UIT-T T.81): con o sin pérdida. Modo habitual con pérdida: bloques 8 × 8 → DCT (transformada discreta del coseno) → cuantificación (pérdida principal) → codificación sin pérdida. PNG: varias profundidades, no solo 24 bits.
+El modo habitual de **JPEG-1** (ISO/IEC 10918-1, UIT-T T.81) usa la transformada discreta del coseno (DCT) y descarta información al cuantificar. El estándar también contempla un modo sin pérdida.
 
-Exif: metadatos de captura (fecha, cámara, posible ubicación), eliminables sin alterar necesariamente la imagen. SVG admite recursos raster y contenido activo según entorno.
+**Exif** guarda metadatos de captura como la fecha, la cámara y, en ocasiones, la ubicación.
 
 ### 4.5. Formatos de audio y vídeo
 
-Contenedor ≠ códec: MP4 puede contener H.264 y AAC, subtítulos, metadatos y sincronización; la extensión no identifica los códecs.
+Un archivo **MP4** puede contener vídeo codificado con H.264 y audio codificado con AAC. MP4 es el contenedor. H.264 y AAC son los códecs de sus pistas.
 
 #### 4.5.1. Audio
 
 | Formato de audio | Características |
 | --- | --- |
 | WAV | Contenedor RIFF de audio; frecuente con PCM sin compresión. |
-| MP3 | Codificación de audio con pérdida. |
+| MP3 (MPEG-1/2 Audio Layer III) | Codificación de audio con pérdida. Las etiquetas ID3 guardan metadatos como el título o el intérprete. |
 | AAC (Advanced Audio Coding) | Codificación de audio habitualmente con pérdida. |
 | FLAC (Free Lossless Audio Codec) | Compresión de audio sin pérdida. |
 | ALAC (Apple Lossless Audio Codec) | Compresión de audio sin pérdida. |
@@ -1378,8 +1079,6 @@ Contenedor ≠ códec: MP4 puede contener H.264 y AAC, subtítulos, metadatos y 
 | Ogg | Contenedor que puede transportar Vorbis, Opus u otros flujos. |
 | M4A | Extensión habitual de contenedores MPEG-4 de audio, con AAC o ALAC entre otros. |
 | M4B | Extensión utilizada habitualmente para audiolibros en contenedor MPEG-4. |
-
-MP3: MPEG-1/2 Audio Layer III, codificación perceptual y transformaciones, no una simple transformada discreta de Fourier (DFT). ID3: título, autor, género y otros metadatos.
 
 #### 4.5.2. Vídeo
 
@@ -1394,11 +1093,11 @@ MP3: MPEG-1/2 Audio Layer III, codificación perceptual y transformaciones, no u
 | 3GP | Contenedor orientado originalmente a dispositivos móviles. |
 | MPG/MPEG | Extensiones asociadas a flujos de sistemas MPEG, frecuentemente MPEG-1 o MPEG-2. |
 
-Códecs: H.264/AVC (Advanced Video Coding), H.265/HEVC (High Efficiency Video Coding), H.266/VVC (Versatile Video Coding), VP8/VP9/AV1. DivX/Xvid: MPEG-4 Parte 2 histórico. WebM: VP8/VP9/AV1 y Vorbis/Opus. Tamaño/calidad según bitrate, resolución, fotogramas, contenido y compresión.
+Entre los códecs de vídeo están **H.264/AVC** (Advanced Video Coding), **H.265/HEVC** (High Efficiency Video Coding), **H.266/VVC** (Versatile Video Coding), **VP8**, **VP9** y **AV1**. DivX y Xvid se asocian históricamente con MPEG-4 Parte 2.
 
 ### 4.6. Compresión y empaquetado
 
-<u>Compresión</u>: reduce bits; sin pérdida recupera el original, con pérdida descarta información.
+La <u>compresión</u> busca reducir el tamaño. La compresión **sin pérdida** permite reconstruir el original. La compresión **con pérdida** descarta parte de la información. El **empaquetado** agrupa ficheros y el **cifrado** protege su confidencialidad.
 
 | Técnica | Principio |
 | --- | --- |
@@ -1408,7 +1107,7 @@ Códecs: H.264/AVC (Advanced Video Coding), H.265/HEVC (High Efficiency Video Co
 | LZW | Construye un diccionario de secuencias; derivado de LZ78. |
 | DEFLATE | Combina referencias LZ77 y codificación Huffman. |
 
-RLE: AAAABBBCC → (A,4), (B,3), (C,2). Ahorro según coste de pares; no garantiza reducción.
+Por ejemplo, RLE representa `AAAABBBCC` como `(A, 4), (B, 3), (C, 2)`.
 
 | Formato | Función |
 | --- | --- |
@@ -1420,9 +1119,7 @@ RLE: AAAABBBCC → (A,4), (B,3), (C,2). Ahorro según coste de pares; no garanti
 | RAR | Formato de archivo comprimido con diferentes métodos. |
 | XZ | Contenedor de compresión que habitualmente utiliza LZMA2. |
 
-100 MB → 25 MB: razón 4:1; tamaño 25 %, reducción 75 %. Alta entropía o compresión previa pueden impedir ahorro.
-
-Cifrado: confidencialidad; compresión: tamaño; empaquetado: agrupación. Combinables.
+Si un fichero pasa de 100 MB a 25 MB, la razón de compresión es 4 a 1. El resultado ocupa el 25 % del tamaño original, una reducción del 75 %.
 
 ### 4.7. Formatos ejecutables, paquetes y datos binarios
 
@@ -1460,7 +1157,7 @@ Ejecutable: código, datos, enlace y metadatos. Script: intérprete; bytecode: p
 | Avro | Serialización de datos basada en esquemas. |
 | Protocol Buffers | Serialización binaria basada en definiciones de mensajes. |
 
-Por filas: valores de un registro; columnar: por atributo, favorece consultas parciales y compresión homogénea. No equivale a un sistema gestor de bases de datos (SGBD).
+En un formato **por filas**, se guardan juntos los campos de cada registro. Un formato **columnar** agrupa los valores de un mismo campo y permite leer solo las columnas que necesita una consulta.
 
 ### 4.8. Formatos de correo, contactos y certificados
 
@@ -1480,11 +1177,10 @@ Por filas: valores de un registro; columnar: por atributo, favorece consultas pa
 
 | Formato | Función |
 | --- | --- |
-| CER / CRT | Extensiones habituales de certificados X.509; no contienen por sí mismos la clave privada. |
-| P12 / PFX | Contenedor PKCS #12 que puede incluir certificados y claves privadas. |
-| PEM | Representación textual con delimitadores y datos Base64; puede contener certificados o claves. |
-
-DER (Distinguished Encoding Rules): codificación binaria de ASN.1 (Abstract Syntax Notation One); PEM (Privacy-Enhanced Mail): representación textual habitual. Extensión no garantiza contenido ni codificación. PKCS #12: claves privadas opcionales, protegibles por contraseña.
+| CER / CRT | Extensiones habituales para almacenar un certificado X.509. |
+| P12 / PFX | Contenedor PKCS #12. Puede reunir certificados y claves privadas, y admite protección por contraseña. |
+| DER (Distinguished Encoding Rules) | Codificación binaria de estructuras ASN.1, utilizada, por ejemplo, en certificados. |
+| PEM (Privacy-Enhanced Mail) | Representación de texto con delimitadores y datos Base64, habitual para certificados y claves. |
 
 ### 4.9. Formatos de información geográfica
 
@@ -1494,7 +1190,7 @@ KML (Keyhole Markup Language): estándar XML de OGC (Open Geospatial Consortium)
 
 ### 4.10. Interoperabilidad, integridad y conservación
 
-Criterios: finalidad, compatibilidad, estructura, calidad, tamaño, accesibilidad y conservación. Formato abierto: especificación accesible, no necesariamente software libre ni uso sin restricciones.
+Un **formato abierto** tiene una especificación accesible. Esto ayuda a que distintas aplicaciones puedan leerlo y facilita la conservación de los datos.
 
 | Mecanismo | Objetivo |
 | --- | --- |
@@ -1504,7 +1200,7 @@ Criterios: finalidad, compatibilidad, estructura, calidad, tamaño, accesibilida
 | Firma digital | Vincular datos a una clave de firma y permitir verificar autenticidad e integridad según el sistema. |
 | Metadatos | Describir origen, estructura, características o gestión de los datos. |
 
-Hash junto al fichero no prueba autenticidad si ambos son modificables. Base64 codifica: no cifra ni comprime.
+**Base64** representa datos binarios como texto.
 
 Conservación: formatos documentados, validación periódica, copias verificadas y migración controlada.
 
@@ -1525,6 +1221,7 @@ Conservación: formatos documentados, validación periódica, copias verificadas
 - [W3C — PNG](https://www.w3.org/TR/png/).
 - [W3C — SVG 2](https://www.w3.org/TR/SVG2/).
 - [W3C — EPUB 3.3](https://www.w3.org/TR/epub-33/).
+- [ISO — ISO 24517-1, PDF/E para documentación de ingeniería](https://www.iso.org/es/contents/data/standard/04/22/42274.html).
 - [RFC Editor — RFC 1951, DEFLATE](https://www.rfc-editor.org/rfc/rfc1951).
 - [RFC Editor — RFC 1952, GZIP](https://www.rfc-editor.org/rfc/rfc1952).
 - [RFC Editor — RFC 4648, Base16, Base32 y Base64](https://www.rfc-editor.org/rfc/rfc4648).
@@ -1543,7 +1240,6 @@ Conservación: formatos documentados, validación periódica, copias verificadas
 - [RFC Editor — RFC 6350, vCard](https://www.rfc-editor.org/rfc/rfc6350).
 - [RFC Editor — RFC 7292, PKCS #12](https://www.rfc-editor.org/rfc/rfc7292).
 - [RFC Editor — RFC 7468, Textual Encodings of PKIX, PKCS, and CMS Structures](https://www.rfc-editor.org/rfc/rfc7468).
-- [Apache Tika — Content Detection](https://tika.apache.org/3.1.0/detection.html).
 - [Microsoft Learn — Referencia de formatos de Office](https://learn.microsoft.com/en-us/office/compatibility/office-file-format-reference).
 - [NIST — Radix sort](https://xlinux.nist.gov/dads/HTML/radixsort.html).
 - [NIST: Dictionary of Algorithms and Data Structures, 2-3-4 tree](https://xlinux.nist.gov/dads/HTML/two34tree.html).
@@ -1552,5 +1248,3 @@ Conservación: formatos documentados, validación periódica, copias verificadas
 - [UIT-T — T.81, compresión de imágenes fijas](https://www.itu.int/itu-t/recommendations/rec.aspx?lang=es&rec=2633).
 - [OGC — KML](https://www.ogc.org/standard/kml/).
 - [MIT OpenCourseWare — Graph Theory III: recorridos y matrices de adyacencia](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/lecture-10-graph-theory-iii/index.html).
-- [NIST — Structured Testing: A Testing Methodology Using the Cyclomatic Complexity Metric (SP 500-235)](https://www.nist.gov/publications/structured-testing-testing-methodology-using-cyclomatic-complexity-metric).
-- [NIST — Quantities and Units for Software Product Measurements (IR 8289), apartado 6.4](https://doi.org/10.6028/NIST.IR.8289).
