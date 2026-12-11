@@ -21,7 +21,7 @@ La [licencia MIT](LICENSE) se aplica al código de los generadores, no al materi
 
 | Volumen | Contenido | Archivos |
 | --- | --- | --- |
-| Apuntes | Temario completo: 34 temas de los cuatro bloques. | [Carpeta de apuntes](apuntes/) |
+| Apuntes | Temario completo: 34 temas de los cuatro bloques. | [Bloque I](apuntes/bloque-01-organizacion-del-estado-y-administracion-electronica/) · [Bloque II](apuntes/bloque-02-tecnologia-basica/) · [Bloque III](apuntes/bloque-03-desarrollo-de-sistemas/) · [Bloque IV](apuntes/bloque-04-sistemas-y-comunicaciones/) |
 | Resúmenes | 34 fichas visuales de dos páginas por tema. No sustituyen al temario completo. | [Carpeta de resúmenes](apuntes/resumenes/) |
 | Test | 34 cuestionarios de 100 preguntas, con cuatro alternativas y una respuesta válida. | [Carpeta de tests](apuntes/tests/) |
 | Supuestos prácticos | 15 casos de Desarrollo: 20 preguntas por caso, dos de Tecnología básica aplicadas al ejercicio. Clave de letras sin explicación. | [Carpeta de supuestos](apuntes/practico/) |
