@@ -1,6 +1,6 @@
 # Guía editorial y de maquetación · TAI 2026
 
-**Versión 1.5 · Norma editorial obligatoria del proyecto**
+**Versión 1.6 · Norma editorial obligatoria del proyecto**
 
 Esta guía regula los apuntes, los resúmenes visuales, los tests y los supuestos prácticos. Define su redacción, estructura, representación visual y controles de calidad. La [guía de edición y exportación](editar-y-exportar.md) documenta las herramientas y los comandos.
 
@@ -68,7 +68,7 @@ El ejemplo utiliza el bloque I; debe sustituirse por el bloque correspondiente c
 - El cuarto nivel se reserva para divisiones con contenido propio; no se crea para un único párrafo breve que pueda integrarse en el superior.
 - Los títulos de apartados son nominales, descriptivos y concisos. Las referencias a artículos se colocan entre paréntesis cuando ayudan a identificar la materia.
 - `## Fuentes normativas y oficiales` es siempre el último encabezado y no se numera.
-- No añadir portada independiente, índice manual, objetivos de aprendizaje, preguntas de examen, recapitulaciones repetitivas, consejos de estudio, epílogos editoriales ni fechas de creación, elaboración, actualización, revisión o consulta. Una síntesis objetiva o un esquema se admite dentro de su apartado si aclara relaciones que no resultan evidentes en el texto.
+- No añadir portada independiente, índice manual, objetivos de aprendizaje, preguntas de examen, recapitulaciones repetitivas, consejos de estudio, epílogos editoriales ni fechas de creación, elaboración, actualización, revisión o consulta. Una síntesis objetiva o un esquema se admite dentro de su apartado si aclara relaciones que no resultan evidentes en el texto. No añadir fichas visuales ni imágenes de repaso al final de los temas: las fichas se mantienen exclusivamente en `apuntes/resumenes/`.
 
 ## 2. Redacción, extensión y coherencia
 
@@ -99,6 +99,10 @@ Redactar en español, con un tono impersonal, expositivo, neutral y preciso, pro
 - Antes de reducir o trasladar contenido, revisar las fichas, los tests y los supuestos relacionados. Si una pregunta exige memorizar un detalle prescindible, reformularla para evaluar el fundamento, sin recortar el programa oficial.
 - Mantener diferencias de extensión justificadas por el alcance de cada tema. La uniformidad no exige igual número de páginas, apartados, tablas ni diagramas.
 - Una revisión editorial no debe suprimir hechos, excepciones o referencias relevantes para conseguir una reducción arbitraria de longitud.
+- Integrar aportaciones externas de forma orgánica: incorporar el término, la definición o la distinción dentro del apartado donde se estudia el concepto. No reproducir la estructura de otro temario, ni crear epígrafes de relleno para justificar una fuente.
+- En tecnología básica, desarrollo y sistemas, incluir ejemplos representativos de tecnologías, productos, estándares, protocolos y herramientas cuando ayuden a reconocer familias y diferencias preguntables; no convertirlos en inventarios de marcas ni tutoriales de instalación.
+- En legislación, sintetizar requisitos, sujetos, competencias, mayorías, plazos y excepciones con su fundamento; mantener especial cobertura de las normas técnicas y servicios de administración electrónica. Evitar afirmaciones absolutas («siempre», «nunca», «únicamente») cuando existan condiciones o excepciones.
+- Los cálculos y la sintaxis se conservan cuando permiten resolver ejercicios propios de TAI; la formulación matemática interna de técnicas se limita al nivel necesario para identificar y aplicar el concepto.
 
 ### 2.3. Normas, fechas y terminología
 
@@ -1410,7 +1414,7 @@ Las especificaciones de esta guía son obligatorias para los agentes. Las medida
 ### 21.1. Tests por tema
 
 - Un archivo en `apuntes/tests/bloque-NN-tema-NN.md` por tema: 34 tests de 100 preguntas. Mantener el título, la línea de bloque, `## 1. Cuestionario` y `## 2. Solucionario`, que reconoce el generador.
-- Preguntas consecutivas, cuatro alternativas `a)` a `d)` y una sola respuesta defendible. Combinar definiciones, comparaciones y aplicaciones breves. Reservar los ejercicios largos para los supuestos. Evitar pistas por longitud, preguntas que revelen otras respuestas y patrones mecánicos en las claves.
+- Preguntas consecutivas, cuatro alternativas `a)` a `d)` y una sola respuesta defendible. Combinar definiciones, comparaciones y aplicaciones breves. Reservar los ejercicios largos para los supuestos. Evitar pistas por longitud, preguntas que revelen otras respuestas y patrones mecánicos en las claves. Los distractores deben pertenecer al mismo ámbito conceptual, resultar plausibles y mantener una estructura gramatical comparable. No delatar la clave mediante tecnicismos exclusivos de la correcta, absolutos gratuitos, opciones caricaturescas o una precisión desproporcionada. Revisar la distribución de letras sin imponer una secuencia artificial ni cambiar la respuesta solo por equilibrar frecuencias.
 - Tomar como referencia las formas de los cuestionarios oficiales TAI de ingreso libre, sin copiar sus preguntas ni imponer cuotas: alternar interrogaciones directas, enunciados que completan las opciones, selección razonada, comparaciones y situaciones breves con datos relevantes. Evitar tanto las cadenas de «¿Qué…?» como reemplazarlas sistemáticamente por un mismo «Indique…» o «Señale…».
 - Añadir contexto solo si precisa la decisión o permite aplicar el concepto, no si anticipa la solución. Al reformular un enunciado, contrastarlo con sus cuatro alternativas y conservar el ámbito, las condiciones, la polaridad y la única respuesta válida. No convertir una afirmación correcta en una pregunta por la incorrecta sin volver a revisar todas las opciones.
 - Precisar contexto, norma, versión, dialecto, datos iniciales o condiciones cuando puedan cambiar la respuesta. Verificar la clave contra los apuntes del proyecto y las referencias autorizadas, sin convertir el test en el límite del temario.
@@ -1430,10 +1434,10 @@ Las especificaciones de esta guía son obligatorias para los agentes. Las medida
 - Fichas en `apuntes/resumenes/bloque-NN/tema-NN.json`: una por tema y exactamente dos páginas A4 por ficha, más una portada común. No llevan índice.
 - Usar recuadros de distintos tamaños según la jerarquía de la información. Los fondos deben seguir siendo claros y permitir apreciar la cuadrícula. No saturar la página con detalles secundarios.
 - Priorizar conceptos básicos, diferencias decisivas, plazos, mayorías, condiciones y excepciones que cambien una respuesta. Contrastar con los apuntes completos, sin repetirlos ni seleccionar contenido únicamente porque apareció en un test. No recortar una regla esencial para resolver un desbordamiento: repartirla mejor o quitar redundancia.
-- Cada ficha contiene `title` y dos entradas en `pages`. Cada página contiene `subtitle` y `cards`; cada recuadro lleva `title` y `lines`. Mantener la plantilla y verificar que no se corte texto.
+- Cada ficha contiene `id` (por ejemplo, `II.6`), `title` abreviado y dos entradas en `pages`. Cada página contiene `subtitle` y entre cinco y ocho `cards`; cada recuadro lleva `title` y `lines` (lista de textos no vacíos). El título de la ficha puede ser abreviado; el título de los apuntes y el test debe ser el oficial completo. Mantener la plantilla y verificar que no se corte texto.
 
 ### 21.4. Verificación de la exportación
 
-- Ejecutar el generador del material modificado. Para cambios del motor, dependencias o estilo compartido, generar los cuatro PDF con el lanzador general. La [guía de edición y exportación](editar-y-exportar.md) documenta la generación local y la publicación en GitHub.
-- Comprobar portadas, cuadrícula, firma, ribetes, numeración e índices según el apartado 4.4. Revisar la lectura de los diagramas, el primer folio de cada enunciado afectado, la sincronización de respuestas y las dos páginas por ficha. Las validaciones automáticas no sustituyen la revisión de exactitud ni una comprobación visual cuando cambie el diseño.
+- En las revisiones ordinarias de contenido, ejecutar `python -m scripts.pdf.validar_fuentes` y revisar las fuentes modificadas. No generar ni inspeccionar PDF localmente salvo solicitud expresa. Si se solicita exportar, usar el generador correspondiente; para cambios del motor, dependencias o estilo compartido, usar los cuatro generadores. La [guía de edición y exportación](editar-y-exportar.md) documenta la generación local y la publicación en GitHub.
+- Cuando se revise el resultado visual de una exportación, comprobar portadas, cuadrícula, firma, ribetes, numeración e índices según el apartado 4.4. Revisar la lectura de los diagramas, el primer folio de cada enunciado afectado, la sincronización de respuestas y las dos páginas por ficha. Las validaciones automáticas no sustituyen la revisión de exactitud ni una comprobación visual cuando cambie el diseño.
 - Para compartir los PDF publicados, usar los [enlaces directos del README](../README.md#descargar-los-cuatro-pdf).

@@ -58,8 +58,9 @@ def main(argv=None):
             resultado = subprocess.run(comando, cwd=ROOT, check=False)
             if resultado.returncode:
                 return resultado.returncode
-            if not (pendientes / PDFS[grupo]).is_file():
-                raise RuntimeError(f"No se generó {PDFS[grupo]}.")
+            archivo = pendientes / PDFS[grupo]
+            if not archivo.is_file() or archivo.stat().st_size == 0:
+                raise RuntimeError(f"No se generó {PDFS[grupo]} o está vacío.")
         # No reemplazar descargas anteriores hasta que terminen los generadores solicitados.
         for grupo in grupos:
             (pendientes / PDFS[grupo]).replace(salida / PDFS[grupo])

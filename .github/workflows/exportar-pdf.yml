@@ -18,9 +18,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Validar el banco de tests antes de exportar
-        run: |
-          python -m scripts.pdf.validar_tests
+      - name: Validar las fuentes de los cuatro volúmenes
+        run: python -m scripts.pdf.validar_fuentes
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -118,4 +117,9 @@ jobs:
           fi
 
           gh release upload "$etiqueta" --clobber "${archivos[@]}"
+          commit_main=$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)
+          if [[ "$commit_main" != "$GITHUB_SHA" ]]; then
+            echo "Hay un commit posterior; se conserva el borrador sin publicar."
+            exit 0
+          fi
           gh release edit "$etiqueta" --draft=false --latest
