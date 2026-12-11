@@ -35,7 +35,9 @@ INK = "#000000"
 CSS = (ROOT / "recursos" / "estilo.css").read_text(encoding="utf-8")
 RED = re.search(r"--tai-rojo:\s*(#[0-9A-Fa-f]{6})", CSS)[1]
 BLUE = re.search(r"--tai-azul:\s*(#[0-9A-Fa-f]{6})", CSS)[1]
-BLOCKS = {"I": 9, "II": 6, "III": 9, "IV": 10}
+from .programa import ROMANOS, TEMAS_POR_BLOQUE
+
+BLOCKS = dict(zip(ROMANOS, TEMAS_POR_BLOQUE))
 PRIMARY_GLYPHS = set()
 
 

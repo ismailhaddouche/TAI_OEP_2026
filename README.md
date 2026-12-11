@@ -26,7 +26,7 @@ La [licencia MIT](LICENSE) se aplica al código de los generadores, no al materi
 | Test | 34 cuestionarios de 100 preguntas, con cuatro alternativas y una respuesta válida. | [Carpeta de tests](apuntes/tests/) |
 | Supuestos prácticos | 15 casos de Desarrollo: 20 preguntas por caso, dos de Tecnología básica aplicadas al ejercicio. Clave de letras sin explicación. | [Carpeta de supuestos](apuntes/practico/) |
 
-Consulta también el [programa oficial](skills/contenido.md).
+El [programa oficial](skills/contenido.md) es la referencia de los 34 temas (9 + 6 + 9 + 10). Los apuntes desarrollan el programa; las fichas sintetizan sus conceptos y los tests y supuestos permiten comprobar su comprensión. Los casos prácticos se centran en Desarrollo, no en la opción de Sistemas.
 
 ## Descargar los cuatro PDF
 
@@ -39,7 +39,7 @@ Los enlaces apuntan a la [última versión publicada](https://github.com/ismailh
 
 ## Generar los PDF
 
-GitHub Actions genera los PDF con cada push a `main` del repositorio original. La versión anterior sigue disponible hasta que se publican juntos los cuatro PDF nuevos. La [guía de exportación](skills/editar-y-exportar.md#en-github) explica cómo ejecutar el workflow manualmente.
+GitHub Actions valida las fuentes y genera los PDF con cada push a `main` del repositorio original. La versión anterior sigue disponible hasta que se publican juntos los cuatro PDF nuevos. La [guía de exportación](skills/editar-y-exportar.md#en-github) explica cómo ejecutar el workflow manualmente.
 
 En local, desde la raíz y con las dependencias de la [guía de edición y exportación](skills/editar-y-exportar.md) instaladas:
 
@@ -48,6 +48,16 @@ python -m scripts.pdf
 ```
 
 El [lanzador](scripts/pdf/todos.py) invoca los cuatro generadores independientes. Los PDF salen en `dist/`. Usa `--directorio-salida ruta` para cambiar la carpeta o `--sin-nota-portada` para omitir el subtítulo. Los cuatro volúmenes tienen numeración propia. Resúmenes no tiene índice.
+
+## Validar las fuentes sin generar PDF
+
+Desde la raíz, con Python 3.12 y sin instalar las dependencias de exportación:
+
+```bash
+python -m scripts.pdf.validar_fuentes
+```
+
+Comprueba el inventario, las cabeceras de los apuntes y las estructuras de los tests, fichas y supuestos con sus claves. No certifica la exactitud de las respuestas ni la maquetación. Para validar solo el banco de tests, usa `python -m scripts.pdf.validar_tests`.
 
 ## Adaptar el proyecto
 

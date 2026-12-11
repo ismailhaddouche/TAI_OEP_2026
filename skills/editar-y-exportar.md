@@ -4,7 +4,7 @@
 
 ### Repositorio original
 
-Cada push a `main` activa el [workflow de exportación](../.github/workflows/exportar-pdf.yml). GitHub Actions valida el banco de tests, genera los cuatro PDF y publica la nueva versión en Releases cuando todos están subidos. Mientras tanto, los [enlaces directos del README](../README.md#descargar-los-cuatro-pdf) siguen apuntando a la última versión publicada.
+Cada push a `main` activa el [workflow de exportación](../.github/workflows/exportar-pdf.yml). GitHub Actions valida las fuentes de los cuatro volúmenes, genera los cuatro PDF y publica la nueva versión en Releases cuando todos están subidos. Se crea una release borrador por commit y se comprueba que siga siendo el último de `main` antes de publicar; las ejecuciones antiguas no deben reemplazar la versión más reciente. Mientras tanto, los [enlaces directos del README](../README.md#descargar-los-cuatro-pdf) siguen apuntando a la última versión publicada.
 
 Para ejecutar el workflow manualmente, abre **Actions → Exportar los cuatro PDF A4 de TAI → Run workflow**. Elige la rama `main` para publicar en Releases. En otras ramas, los PDF quedan disponibles en **Artifacts** dentro de la ejecución.
 
@@ -48,9 +48,17 @@ Para generar solo Resúmenes, instala las dependencias de Python de `requirement
 - `python -m scripts.pdf --sin-cuadricula` exporta los cuatro volúmenes sin cuadrícula. También puedes añadir `--sin-cuadricula` a cualquiera de los comandos de la tabla. La cuadrícula está activada por defecto.
 - La entrada `python scripts/exportar_pdf.py` sigue generando los tres volúmenes de Markdown.
 
-## Validar los tests sin generar un PDF
+## Validar las fuentes sin generar un PDF
 
-Desde la raíz, ejecuta `python -m scripts.pdf.validar_tests`. Solo requiere Python y comprueba el inventario frente al programa oficial, los enunciados, las cuatro opciones de cada pregunta y la tabla de claves. El workflow lo ejecuta antes de instalar las dependencias de exportación. La comprobación no determina si el contenido de una respuesta es correcto.
+Desde la raíz, con Python y sin dependencias externas:
+
+```bash
+python -m scripts.pdf.validar_fuentes
+```
+
+El control comprueba los 34 apuntes y su cabecera oficial, los 34 tests de 100 preguntas y sus claves, las 34 fichas JSON (identificador, dos páginas y entre cinco y ocho tarjetas por página) y los 15 supuestos de 20 preguntas con sus solucionarios. Rechaza archivos inesperados de los formatos previstos. El workflow lo ejecuta antes de instalar las dependencias de exportación.
+
+`python -m scripts.pdf.validar_tests` sigue disponible para comprobar únicamente los tests. Ninguno de los dos controles certifica la veracidad, la dificultad, la unicidad semántica de la respuesta válida ni la maquetación A4. Esas comprobaciones requieren revisión editorial o visual, según corresponda.
 
 ## Dónde cambiar cada cosa
 
@@ -64,8 +72,11 @@ Desde la raíz, ejecuta `python -m scripts.pdf.validar_tests`. Solo requiere Pyt
 | Texto y enlaces de portada, firma, ribetes y cuadrícula | `scripts/pdf/estilo/` |
 | Motor común de Markdown, Mermaid e índices | `scripts/pdf/motor_markdown.py` |
 | Diseño y comprobaciones de las fichas | `scripts/pdf/resumenes.py` |
+| Inventario de temas, bloques y supuestos | `scripts/pdf/programa.py` |
+| Validación de fuentes | `scripts/pdf/validar_fuentes.py`, `scripts/pdf/validar_tests.py` |
+| Publicación en Releases | `.github/workflows/exportar-pdf.yml` |
 
-Para editar contenido, sigue la [guía editorial](estilo.md). Si cambias la cantidad de temas, revisa `scripts/pdf/programa.py`; los recuentos de preguntas y supuestos se comprueban en sus propios generadores. Después de editar, genera el PDF correspondiente y comprueba las páginas afectadas.
+Para editar contenido, sigue la [guía editorial](estilo.md). Si cambias la cantidad de temas, revisa `scripts/pdf/programa.py`; los recuentos de preguntas y supuestos se comprueban en sus propios generadores. Después de editar, valida las fuentes y revisa el diff. Genera el PDF correspondiente solo si se solicita una exportación local o una comprobación de diseño. En las revisiones ordinarias de contenido, la inspección visual del PDF corresponde al usuario; GitHub Actions conserva sus controles automáticos.
 
 ## Estilos e iconos
 

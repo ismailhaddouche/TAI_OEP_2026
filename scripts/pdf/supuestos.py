@@ -3,7 +3,7 @@ from .motor_markdown import ROOT, entrada_markdown, guardar, navegador, opciones
 
 TITULO = "Supuestos prácticos"
 NOMBRE = "Supuestos-practicos-TAI-2026.pdf"
-PRACTICE_COUNT = 15
+from .programa import PRACTICE_COUNT
 
 
 def practical_paths():

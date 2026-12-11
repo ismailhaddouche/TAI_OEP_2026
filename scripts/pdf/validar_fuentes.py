@@ -1,0 +1,176 @@
+"""Validar el inventario y los formatos fuente sin generar PDF ni instalar dependencias."""
+import json
+import re
+import sys
+from pathlib import Path
+
+from .programa import (
+    CARPETAS_BLOQUES, ROMANOS, TEMAS_POR_BLOQUE,
+    PRACTICE_COUNT, PREGUNTAS_SUPUESTO,
+)
+from .validar_tests import (
+    ROOT, celdas, inventario, lineas_fuera_de_codigo, validar_cuestionario,
+)
+
+
+def exigir(condicion, mensaje):
+    if not condicion:
+        raise ValueError(mensaje)
+
+
+def rutas_iguales(esperadas, encontradas):
+    faltan = sorted(str(p) for p in esperadas - encontradas)
+    sobran = sorted(str(p) for p in encontradas - esperadas)
+    exigir(not faltan and not sobran,
+           f"Inventario incorrecto. Faltan: {faltan}; sobran: {sobran}")
+
+
+def leer(ruta):
+    return ruta.read_text(encoding="utf-8")
+
+
+def validar_apunte(fuente, titulo, bloque):
+    lineas = fuente.splitlines()
+    exigir(bool(lineas) and lineas[0] == titulo, "Título distinto del programa")
+    exigir(next((s for s in lineas[1:] if s.strip()), "") == bloque,
+           "Cabecera de bloque incorrecta")
+    visibles = list(lineas_fuera_de_codigo(lineas))
+    h1 = [s for s, visible in zip(lineas, visibles)
+          if visible and re.match(r"^ {0,3}# ", s)]
+    exigir(h1 == [titulo], "Debe existir un único H1")
+
+
+def texto_no_vacio(valor):
+    return isinstance(valor, str) and bool(valor.strip())
+
+
+def validar_resumen(fuente, identificador):
+    ficha = json.loads(fuente)
+    exigir(isinstance(ficha, dict) and ficha.get("id") == identificador,
+           "Identificador de ficha incorrecto")
+    exigir(texto_no_vacio(ficha.get("title")), "Título vacío")
+    paginas = ficha.get("pages")
+    exigir(isinstance(paginas, list) and len(paginas) == 2,
+           "Se esperan dos páginas")
+    for pagina in paginas:
+        exigir(isinstance(pagina, dict) and texto_no_vacio(pagina.get("subtitle")),
+               "Subtítulo vacío o página no válida")
+        tarjetas = pagina.get("cards")
+        exigir(isinstance(tarjetas, list) and 5 <= len(tarjetas) <= 8,
+               "Se esperan entre cinco y ocho tarjetas por página")
+        for tarjeta in tarjetas:
+            exigir(isinstance(tarjeta, dict) and texto_no_vacio(tarjeta.get("title")),
+                   "Tarjeta sin título")
+            lineas = tarjeta.get("lines")
+            exigir(isinstance(lineas, list) and bool(lineas)
+                   and all(texto_no_vacio(s) for s in lineas),
+                   "Tarjeta sin líneas de contenido válidas")
+
+
+def validar_supuesto(fuente, solucion, numero):
+    lineas = fuente.splitlines()
+    exigir(bool(lineas) and lineas[0].startswith(f"# Supuesto {numero}. "),
+           "Título de supuesto incorrecto")
+    visibles = list(lineas_fuera_de_codigo(lineas))
+    estructura = [s for s, visible in zip(lineas, visibles) if visible]
+    exigir(estructura.count("## 1. Enunciado") == 1
+           and estructura.count("## 2. Cuestionario") == 1,
+           "Secciones de enunciado y cuestionario incorrectas")
+    inicio = estructura.index("## 2. Cuestionario")
+    exigir(estructura.index("## 1. Enunciado") < inicio, "Secciones fuera de orden")
+    preguntas = []
+    for linea in estructura[inicio + 1:]:
+        pregunta = re.fullmatch(r"### 2\.(\d+)\. Pregunta (\d+)", linea)
+        opcion = re.fullmatch(r"- ([A-D])\) (\S.*)", linea)
+        if pregunta:
+            esperado = len(preguntas) + 1
+            exigir(tuple(map(int, pregunta.groups())) == (esperado, esperado),
+                   f"Numeración incorrecta de pregunta {esperado}")
+            preguntas.append([])
+        elif opcion:
+            exigir(bool(preguntas), "Alternativa sin pregunta")
+            alternativas = preguntas[-1]
+            exigir(len(alternativas) < 4 and opcion[1] == "ABCD"[len(alternativas)],
+                   f"Alternativas fuera de orden en pregunta {len(preguntas)}")
+            alternativas.append(opcion[2])
+    exigir(len(preguntas) == PREGUNTAS_SUPUESTO, "Número de preguntas incorrecto")
+    for i, alternativas in enumerate(preguntas, 1):
+        exigir(len(alternativas) == 4 and len(set(alternativas)) == 4,
+               f"Pregunta {i}: faltan alternativas o hay alternativas repetidas")
+
+    filas = [s for s in solucion.splitlines() if s.strip()]
+    exigir(bool(filas) and filas[0] == f"# Supuesto {numero}. Solucionario",
+           "Título de solucionario incorrecto")
+    tabla = [celdas(s) for s in filas[1:]]
+    exigir(tabla[:2] == [["Pregunta", "Respuesta"] * 2, ["---:", ":---:"] * 2],
+           "Cabecera de solucionario incorrecta")
+    claves = {}
+    for fila in tabla[2:]:
+        exigir(len(fila) == 4, "Fila de solucionario incorrecta")
+        for n, letra in zip(fila[::2], fila[1::2]):
+            exigir(bool(re.fullmatch(r"[1-9]\d*", n)) and letra in "ABCD"
+                   and len(letra) == 1, "Clave no válida")
+            exigir(int(n) not in claves, f"Clave repetida: {n}")
+            claves[int(n)] = letra
+    exigir(set(claves) == set(range(1, PREGUNTAS_SUPUESTO + 1)),
+           "Las claves no corresponden a todas las preguntas")
+
+
+def validar(raiz=ROOT):
+    """Devuelve incidencias de estructura; no comprueba veracidad ni dificultad."""
+    errores = []
+
+    def comprobar(ruta, funcion):
+        try:
+            funcion()
+        except (OSError, ValueError, TypeError, KeyError) as exc:
+            errores.append(f"{ruta}: {exc}")
+
+    apuntes = raiz / "apuntes"
+    try:
+        fichas = inventario(raiz)
+    except (OSError, ValueError) as exc:
+        return [str(exc)]
+    identidades = {ruta.name: identidad for ruta, identidad in fichas}
+    esperados_apuntes, esperados_resumenes = set(), set()
+    for b, (carpeta, total) in enumerate(zip(CARPETAS_BLOQUES, TEMAS_POR_BLOQUE), 1):
+        for t in range(1, total + 1):
+            apunte = apuntes / carpeta / f"tema-{t:02d}.md"
+            resumen = apuntes / "resumenes" / f"bloque-{b:02d}" / f"tema-{t:02d}.json"
+            esperados_apuntes.add(apunte)
+            esperados_resumenes.add(resumen)
+            titulo_test, bloque = identidades[f"bloque-{b:02d}-tema-{t:02d}.md"]
+            titulo = f"# Tema {t}. " + titulo_test.split(". ", 1)[1]
+            comprobar(apunte, lambda: validar_apunte(leer(apunte), titulo, bloque))
+            comprobar(resumen, lambda: validar_resumen(leer(resumen), f"{ROMANOS[b-1]}.{t}"))
+    comprobar("Apuntes", lambda: rutas_iguales(
+        esperados_apuntes, set(apuntes.glob("bloque-*/tema-*.md"))))
+    comprobar("Resúmenes", lambda: rutas_iguales(
+        esperados_resumenes, set((apuntes / "resumenes").glob("bloque-*/*.json"))))
+    for ruta, identidad in fichas:
+        comprobar(ruta, lambda: validar_cuestionario(ruta.name, leer(ruta), identidad=identidad))
+    practico = apuntes / "practico"
+    esperados_supuestos = set()
+    for n in range(1, PRACTICE_COUNT + 1):
+        enunciado = practico / f"supuesto-{n:02d}-enunciado.md"
+        solucion = practico / f"supuesto-{n:02d}-solucion.md"
+        esperados_supuestos.update((enunciado, solucion))
+        comprobar(enunciado, lambda: validar_supuesto(leer(enunciado), leer(solucion), n))
+    comprobar("Supuestos", lambda: rutas_iguales(
+        esperados_supuestos, set(practico.glob("supuesto-*.md"))))
+    return errores
+
+
+def main():
+    errores = validar()
+    if errores:
+        print("\n".join(errores), file=sys.stderr)
+        return 1
+    total = sum(TEMAS_POR_BLOQUE)
+    print(f"Fuentes validadas: {total} apuntes, {total} tests, {total} fichas "
+          f"y {PRACTICE_COUNT} supuestos con sus claves.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
