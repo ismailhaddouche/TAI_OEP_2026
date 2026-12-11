@@ -1,16 +1,16 @@
-# Supuesto 5. Programación avanzada de un módulo de validación y tratamiento de registros
+# Supuesto 5. Desarrollo de una aplicación para importar y validar registros de inventario
 
 **Práctico. Tecnología básica y desarrollo de sistemas**
 
 ## 1. Enunciado
 
-Un organismo de la Administración General del Estado desarrolla un módulo para importar, validar y localizar registros de inventario. Usa C11, C++17, Java SE 17 y Python 3.12. Los fragmentos son independientes; se presuponen las declaraciones y cabeceras necesarias. Los índices empiezan en cero y no se presupone una longitud específica de `int` en C.
+El servicio de informática de un organismo de la Administración General del Estado debe automatizar la incorporación al inventario de los registros remitidos por sus unidades. El importador lee los datos, los valida y localiza registros por identificador para evitar errores de actualización. Se prueban componentes en C11, C++17, Java SE 17 y Python 3.12. Los fragmentos son independientes; se presuponen las declaraciones y cabeceras necesarias. Los índices empiezan en cero y no se presupone una longitud específica de `int` en C.
 
-El campo indicador es un octeto con signo en complemento a dos. La importación recibe el valor binario `11110110`.
+El registro importado incluye un campo indicador que es un octeto con signo en complemento a dos. La importación recibe el valor binario `11110110`.
 
 ### Localización de registros
 
-Se insertan 12, 17 y 22, en ese orden, en una tabla hash vacía de cinco posiciones. La función es `h(k) = k MOD 5`. Las colisiones se resuelven probando la siguiente posición y volviendo al índice cero al llegar al final. Otro proceso recorre una matriz cuadrada de tamaño `n` y realiza trabajo constante una vez por celda.
+Se insertan 12, 17 y 22, en ese orden, en una tabla hash vacía de cinco posiciones. La función es `h(k) = k MOD 5`. Las colisiones se resuelven probando la siguiente posición y volviendo al índice cero al llegar al final. Para comprobar una matriz cuadrada de datos de inventario de tamaño `n`, se realiza trabajo constante una vez por celda.
 
 El algoritmo A1 localiza el primer elemento igual al objetivo. Debe funcionar también cuando el vector está vacío.
 
@@ -56,7 +56,7 @@ flowchart TD
 
 En C5 la función `obtener_indice` puede devolver cualquier entero representable por `int`. En J2 se evalúan las reglas estáticas de los genéricos, con independencia de que `List.of` produzca una lista no modificable.
 
-Cada validador de la cadena puede resolver la petición o transferirla al siguiente, sin que el emisor necesite conocer al manejador concreto.
+Durante la importación, cada validador de la cadena puede resolver la petición o transferirla al siguiente, sin que el emisor necesite conocer al manejador concreto.
 
 ## 2. Cuestionario
 

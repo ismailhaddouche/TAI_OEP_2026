@@ -1,10 +1,12 @@
-# Supuesto 11. Desarrollo de una aplicación de gestión de expedientes administrativos
+# Supuesto 11. Desarrollo de una aplicación para tramitar expedientes y vincular documentos
 
 **Práctico. Tecnología básica y desarrollo de sistemas**
 
 ## 1. Enunciado
 
-Un organismo de la Administración General del Estado desarrolla una aplicación web para tramitar expedientes electrónicos, vincular documentos reutilizables y enviar avisos. Usa Java SE 17, Jakarta Persistence 3.1, PostgreSQL 17 y una API HTTP. Las preguntas parten de los datos iniciales salvo indicación expresa.
+El equipo de informática de un organismo de la Administración General del Estado recibe el encargo de desarrollar una aplicación web de tramitación electrónica de expedientes. Los gestores vinculan documentos reutilizables, consultan expedientes por estado, registran su resolución y envían avisos. Se utiliza Java SE 17, Jakarta Persistence 3.1, PostgreSQL 17 y una API HTTP. Las preguntas parten de los datos iniciales salvo indicación expresa.
+
+### Modelo relacional
 
 ```mermaid
 ---
@@ -65,7 +67,7 @@ Antes de adoptar el modelo se estudió una relación con `expediente_id`, `docum
 
 Registro, Personal y Contratación son las unidades 10, 20 y 30. Registro tiene tres expedientes: 101, Solicitud de acceso, pendiente; 102, Certificado, resuelto el 12 de octubre de 2026; y 103, Rectificación, pendiente. Personal tiene el 104, Permiso, resuelto el 13 de octubre de 2026, y el 105, Traslado, pendiente. Contratación no tiene expedientes. Los documentos 201, 202 y 203 son de tipo Solicitud, Justificante e Informe. El 101 enlaza los documentos 201 y 202; el 103, el 202; y el 104, el 203. No hay otros enlaces.
 
-T1 se ejecuta sin otras transacciones concurrentes ni disparadores que alteren el resultado. `Estadisticas.java` trabaja con un array de prueba independiente de la base de datos. El atributo `Expediente.unidad` es de tipo `Unidad`. Para los avisos hay una clase base abstracta `Notificador` con `void enviar(String mensaje)`; otro componente usa una interfaz común para elegir canales en tiempo de ejecución. Las búsquedas por estado utilizan JDBC.
+T1 se ejecuta sin otras transacciones concurrentes ni disparadores que alteren el resultado. `Estadisticas.java` trabaja con un array de prueba independiente de la base de datos. El atributo `Expediente.unidad` es de tipo `Unidad`. Para notificar cambios de estado hay una clase base abstracta `Notificador` con `void enviar(String mensaje)`; otro componente usa una interfaz común para elegir canales en tiempo de ejecución. Las búsquedas por estado utilizan JDBC.
 
 La API usa GET para listar o consultar, POST para crear y PUT para reemplazar un recurso identificado. El servidor comprueba los permisos sobre cada expediente y no oculta su existencia cuando deniega el acceso. El equipo trabaja con Git: la rama de desarrollo tiene commits propios y hay cambios de `main` pendientes de integrar.
 

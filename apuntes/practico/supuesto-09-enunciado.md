@@ -1,10 +1,10 @@
-# Supuesto 9. Desarrollo seguro y control de calidad de un portal de acceso a expedientes
+# Supuesto 9. Desarrollo de una aplicación para controlar el acceso a expedientes electrónicos
 
 **Práctico. Tecnología básica y desarrollo de sistemas**
 
 ## 1. Enunciado
 
-Un organismo de la Administración General del Estado desarrolla un portal interno para consultar y administrar expedientes. Utiliza OpenID Connect 1.0 sobre OAuth 2.0, JWT, PostgreSQL 17, Python 3.12, JavaScript y Git. Se trabaja en un laboratorio aislado, sin credenciales reales.
+Un organismo de la Administración General del Estado necesita una aplicación web interna de consulta de expedientes, con operaciones de gestión reservadas a los administradores. El acceso se integra con un proveedor de identidad y la API comprueba los permisos sobre cada expediente. Se utiliza OpenID Connect 1.0 sobre OAuth 2.0, JWT, PostgreSQL 17, Python 3.12, JavaScript y Git. Se trabaja en un laboratorio aislado, sin credenciales reales.
 
 ### Autenticación y autorización (F1)
 
@@ -59,9 +59,9 @@ sequenceDiagram
     U->>A: solicitud de autorizacion
     A-->>U: redireccion con codigo
     U->>C: callback con codigo y state
-    C->>A: codigo y verificador PKCE
+    C->>A: código y verificador PKCE
     A-->>C: ID Token y access token
-    C->>R: peticion con access token
+    C->>R: petición con access token
     R-->>C: respuesta autorizada
     C-->>U: vista
 ```

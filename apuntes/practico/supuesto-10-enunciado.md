@@ -1,12 +1,12 @@
-# Supuesto 10. Simulacro integral de desarrollo de una plataforma de formación interna
+# Supuesto 10. Desarrollo de una aplicación para gestionar cursos e inscripciones del personal
 
 **Práctico. Tecnología básica y desarrollo de sistemas**
 
 ## 1. Enunciado
 
-Un organismo de la Administración General del Estado desarrolla una plataforma interna para publicar cursos, inscribir empleados, digitalizar documentación y exportar informes. La API controla el acceso; el servicio contiene las reglas de negocio y usa JPA para persistir cursos e inscripciones. El entorno utiliza PostgreSQL 17, Java SE 17, Jakarta EE 10, Python 3.12 y JavaScript. Las preguntas parten del estado inicial salvo indicación expresa.
+La unidad de formación de un organismo de la Administración General del Estado solicita una aplicación para publicar cursos, inscribir empleados, digitalizar documentación y exportar informes. La API controla el acceso; el servicio aplica las reglas de negocio y usa JPA para persistir cursos e inscripciones. El entorno utiliza PostgreSQL 17, Java SE 17, Jakarta EE 10, Python 3.12 y JavaScript. Las preguntas parten del estado inicial salvo indicación expresa.
 
-El importador puede usar varios hilos de un mismo proceso.
+El importador de documentación de los cursos puede usar varios hilos de un mismo proceso.
 
 ### Modelo y datos
 

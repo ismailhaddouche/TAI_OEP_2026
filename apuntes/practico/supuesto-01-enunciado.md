@@ -1,10 +1,10 @@
-# Supuesto 1. Diseño relacional y desarrollo SQL de un sistema de pedidos
+# Supuesto 1. Desarrollo de una aplicación para gestionar pedidos y existencias de material
 
 **Práctico. Tecnología básica y desarrollo de sistemas**
 
 ## 1. Enunciado
 
-Una aplicación de pedidos de material registra altas y actualiza existencias en transacciones breves. Usa PostgreSQL 17 y, para la integración heredada, Oracle Database 19c con PL/SQL en una base independiente. Cada pregunta parte de los datos iniciales. Los importes son euros enteros, sin impuestos ni descuentos.
+El servicio de informática de un organismo de la Administración General del Estado recibe el encargo de desarrollar una aplicación para solicitar material del almacén. La aplicación registra pedidos, consulta productos, calcula importes y actualiza existencias al confirmar las operaciones. Se utiliza PostgreSQL 17 y, para integrar un sistema heredado, Oracle Database 19c con PL/SQL en una base independiente. Cada pregunta parte de los datos iniciales. Los importes son euros enteros, sin impuestos ni descuentos.
 
 ### Modelo inicial
 
@@ -12,9 +12,9 @@ Una aplicación de pedidos de material registra altas y actualiza existencias en
 
 ### Modelo relacional y datos
 
-![](./diagramas/supuesto-01-modelo-relacional.svg)
+![Esquema relacional de unidades, pedidos, productos y líneas](./diagramas/supuesto-01-modelo-relacional.svg)
 
-Las claves foráneas del diagrama son obligatorias. Para confirmar un pedido debe haber al menos una línea. Cantidad y precio son positivos; el stock no es negativo.
+Las claves foráneas del diagrama son obligatorias; la tabla auxiliar `revision` admite una unidad nula. Para confirmar un pedido debe haber al menos una línea. Cantidad y precio son positivos; el stock no es negativo.
 
 **Unidades y pedidos.** La unidad 1 (Registro) tiene los pedidos 101 `APROBADO` y 102 `PENDIENTE`; la 2 (Personal), el 103 `PENDIENTE`; la 3 (Informática), el 104 `APROBADO`; y la 4 (Archivo), ninguno.
 

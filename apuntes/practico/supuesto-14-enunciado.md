@@ -1,16 +1,16 @@
-# Supuesto 14. Programación y algoritmos para un sistema de gestión de solicitudes
+# Supuesto 14. Desarrollo de una aplicación para clasificar y localizar solicitudes pendientes
 
 **Práctico. Tecnología básica y desarrollo de sistemas**
 
 ## 1. Enunciado
 
-Un organismo de la Administración General del Estado desarrolla un módulo para ordenar, localizar y tramitar solicitudes. Utiliza C11, Java SE 17 y Python 3.12. Los ejemplos son independientes y los índices empiezan en cero.
+El equipo de desarrollo de un organismo de la Administración General del Estado debe crear una aplicación de apoyo a la tramitación de solicitudes. El módulo de asignación ordena las solicitudes pendientes según su prioridad, mantiene un historial de cambios y permite localizar registros mediante índices. Se prueban componentes en C11, Java SE 17 y Python 3.12. Los ejemplos son independientes y los índices empiezan en cero.
 
 Las solicitudes S101, S102, S103 y S104 llegan en ese orden y sus prioridades respectivas son 3, 1, 2 y 1. Las cuatro entran en la cola inicialmente vacía antes de atender ninguna. El número más bajo tiene mayor prioridad; en caso de empate se respeta la llegada. En la pila del historial se insertan C1, C2 y C3 en ese orden. Para otras operaciones hay una lista simplemente enlazada con acceso directo a la cabeza.
 
 ### Índices y relaciones
 
-En el árbol se buscan las claves menores a la izquierda y las mayores a la derecha. Si no existe el hijo correspondiente, la búsqueda termina sin éxito. Los nodos sin descendientes dibujados no tienen hijos.
+Para localizar solicitudes por clave numérica se utiliza el árbol de búsqueda del diagrama. En el árbol se buscan las claves menores a la izquierda y las mayores a la derecha. Si no existe el hijo correspondiente, la búsqueda termina sin éxito. Los nodos sin descendientes dibujados no tienen hijos.
 
 ```mermaid
 ---
@@ -49,7 +49,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-El grafo de unidades es no dirigido. A se relaciona con B y C; B también con D y E; C también con E y F. No hay otras aristas. La búsqueda en anchura marca cada nodo al descubrirlo y examina sus vecinos por orden alfabético.
+Para localizar unidades relacionadas con la tramitación se usa un grafo no dirigido. A se relaciona con B y C; B también con D y E; C también con E y F. No hay otras aristas. La búsqueda en anchura marca cada nodo al descubrirlo y examina sus vecinos por orden alfabético.
 
 El vector ordenado de B1 es `[5, 9, 14, 22, 31, 48]`. El acceso por índice tiene coste constante y DIV es división entera. Para O1 se usa otro vector, `[5, 2, 4, 1]`, y se realiza una sola pasada de izquierda a derecha. R1 recibe enteros no negativos pequeños, sin desbordamientos ni agotamiento de la pila. Los programas se ejecutan por separado. El fichero de índice tiene registros consecutivos de 32 bytes, sin cabecera ni relleno.
 

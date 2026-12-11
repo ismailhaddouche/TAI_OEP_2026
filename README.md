@@ -127,18 +127,18 @@ En cada fila están los apuntes, las preguntas, su solucionario y la ficha de re
 
 | Enunciado | Solucionario |
 | --- | --- |
-| [1. Diseño relacional y desarrollo SQL de un sistema de pedidos](apuntes/practico/supuesto-01-enunciado.md) | [Respuestas](apuntes/practico/supuesto-01-solucion.md) |
-| [2. Desarrollo de una aplicación de gestión de préstamos con Java y Jakarta EE](apuntes/practico/supuesto-02-enunciado.md) | [Respuestas](apuntes/practico/supuesto-02-solucion.md) |
-| [3. Desarrollo de una aplicación de gestión de ayudas con .NET y C#](apuntes/practico/supuesto-03-enunciado.md) | [Respuestas](apuntes/practico/supuesto-03-solucion.md) |
-| [4. Desarrollo de un asistente documental con inteligencia artificial e informes analíticos](apuntes/practico/supuesto-04-enunciado.md) | [Respuestas](apuntes/practico/supuesto-04-solucion.md) |
-| [5. Programación avanzada de un módulo de validación y tratamiento de registros](apuntes/practico/supuesto-05-enunciado.md) | [Respuestas](apuntes/practico/supuesto-05-solucion.md) |
-| [6. Desarrollo web avanzado de un portal de tramitación electrónica](apuntes/practico/supuesto-06-enunciado.md) | [Respuestas](apuntes/practico/supuesto-06-solucion.md) |
-| [7. Desarrollo de una plataforma de incidencias con microservicios y bases de datos NoSQL](apuntes/practico/supuesto-07-enunciado.md) | [Respuestas](apuntes/practico/supuesto-07-solucion.md) |
-| [8. Ingeniería del software y diseño orientado a objetos de un gestor de expedientes](apuntes/practico/supuesto-08-enunciado.md) | [Respuestas](apuntes/practico/supuesto-08-solucion.md) |
-| [9. Desarrollo seguro y control de calidad de un portal de acceso a expedientes](apuntes/practico/supuesto-09-enunciado.md) | [Respuestas](apuntes/practico/supuesto-09-solucion.md) |
-| [10. Simulacro integral de desarrollo de una plataforma de formación interna](apuntes/practico/supuesto-10-enunciado.md) | [Respuestas](apuntes/practico/supuesto-10-solucion.md) |
-| [11. Desarrollo de una aplicación de gestión de expedientes administrativos](apuntes/practico/supuesto-11-enunciado.md) | [Respuestas](apuntes/practico/supuesto-11-solucion.md) |
-| [12. Desarrollo e integración de una plataforma de gestión documental](apuntes/practico/supuesto-12-enunciado.md) | [Respuestas](apuntes/practico/supuesto-12-solucion.md) |
-| [13. Desarrollo de un portal web de cita previa accesible y multidispositivo](apuntes/practico/supuesto-13-enunciado.md) | [Respuestas](apuntes/practico/supuesto-13-solucion.md) |
-| [14. Programación y algoritmos para un sistema de gestión de solicitudes](apuntes/practico/supuesto-14-enunciado.md) | [Respuestas](apuntes/practico/supuesto-14-solucion.md) |
-| [15. Ingeniería del software y ciclo de vida de una aplicación de gestión interna](apuntes/practico/supuesto-15-enunciado.md) | [Respuestas](apuntes/practico/supuesto-15-solucion.md) |
+| [1. Desarrollo de una aplicación para gestionar pedidos y existencias de material](apuntes/practico/supuesto-01-enunciado.md) | [Respuestas](apuntes/practico/supuesto-01-solucion.md) |
+| [2. Desarrollo de una aplicación para gestionar préstamos de equipamiento](apuntes/practico/supuesto-02-enunciado.md) | [Respuestas](apuntes/practico/supuesto-02-solucion.md) |
+| [3. Desarrollo de una aplicación para tramitar solicitudes de ayuda](apuntes/practico/supuesto-03-enunciado.md) | [Respuestas](apuntes/practico/supuesto-03-solucion.md) |
+| [4. Desarrollo de una aplicación para asistir en la consulta de documentación mediante inteligencia artificial](apuntes/practico/supuesto-04-enunciado.md) | [Respuestas](apuntes/practico/supuesto-04-solucion.md) |
+| [5. Desarrollo de una aplicación para importar y validar registros de inventario](apuntes/practico/supuesto-05-enunciado.md) | [Respuestas](apuntes/practico/supuesto-05-solucion.md) |
+| [6. Desarrollo de una aplicación para tramitar solicitudes electrónicas y emitir justificantes](apuntes/practico/supuesto-06-enunciado.md) | [Respuestas](apuntes/practico/supuesto-06-solucion.md) |
+| [7. Desarrollo de una aplicación para gestionar incidencias y notificar su resolución](apuntes/practico/supuesto-07-enunciado.md) | [Respuestas](apuntes/practico/supuesto-07-solucion.md) |
+| [8. Desarrollo de una aplicación para asignar y revisar expedientes](apuntes/practico/supuesto-08-enunciado.md) | [Respuestas](apuntes/practico/supuesto-08-solucion.md) |
+| [9. Desarrollo de una aplicación para controlar el acceso a expedientes electrónicos](apuntes/practico/supuesto-09-enunciado.md) | [Respuestas](apuntes/practico/supuesto-09-solucion.md) |
+| [10. Desarrollo de una aplicación para gestionar cursos e inscripciones del personal](apuntes/practico/supuesto-10-enunciado.md) | [Respuestas](apuntes/practico/supuesto-10-solucion.md) |
+| [11. Desarrollo de una aplicación para tramitar expedientes y vincular documentos](apuntes/practico/supuesto-11-enunciado.md) | [Respuestas](apuntes/practico/supuesto-11-solucion.md) |
+| [12. Desarrollo de una aplicación para gestionar documentos y controlar sus versiones](apuntes/practico/supuesto-12-enunciado.md) | [Respuestas](apuntes/practico/supuesto-12-solucion.md) |
+| [13. Desarrollo de una aplicación para reservar citas de atención al ciudadano](apuntes/practico/supuesto-13-enunciado.md) | [Respuestas](apuntes/practico/supuesto-13-solucion.md) |
+| [14. Desarrollo de una aplicación para clasificar y localizar solicitudes pendientes](apuntes/practico/supuesto-14-enunciado.md) | [Respuestas](apuntes/practico/supuesto-14-solucion.md) |
+| [15. Desarrollo de una aplicación para registrar y aprobar solicitudes internas de material](apuntes/practico/supuesto-15-enunciado.md) | [Respuestas](apuntes/practico/supuesto-15-solucion.md) |

@@ -1,10 +1,12 @@
-# Supuesto 2. Desarrollo de una aplicación de gestión de préstamos con Java y Jakarta EE
+# Supuesto 2. Desarrollo de una aplicación para gestionar préstamos de equipamiento
 
 **Práctico. Tecnología básica y desarrollo de sistemas**
 
 ## 1. Enunciado
 
-Un organismo de la Administración General del Estado desarrolla una aplicación para consultar ejemplares y confirmar préstamos. Utiliza Java SE 17 y Jakarta EE 10 con Servlet, CDI, Persistence, Enterprise Beans y REST. Los ejemplos son independientes salvo indicación expresa. Se presuponen las importaciones y clases auxiliares.
+Un organismo de la Administración General del Estado necesita gestionar el préstamo de equipamiento audiovisual e informático a sus empleados. Los usuarios consultan los ejemplares disponibles y los gestores confirman y cierran préstamos; el servicio también envía avisos. Se utiliza Java SE 17 y Jakarta EE 10 con Servlet, CDI, Persistence, Enterprise Beans y REST. Los ejemplos son independientes salvo indicación expresa. Se presuponen las importaciones y clases auxiliares.
+
+### Arquitectura de la aplicación
 
 ```mermaid
 ---
@@ -28,11 +30,11 @@ config:
     curve: linear
 ---
 flowchart TD
-    U["Usuario"] --> WEB["Servlet o recurso REST"]
+    U["Usuario"] -->|"Consultar o confirmar"| WEB["Servlet o recurso REST"]
     WEB --> S["Servicio de préstamos"]
     S --> EM["EntityManager"]
     EM --> DB[("Base de datos")]
-    S --> AV["Avisador CDI"]
+    S -->|"Enviar aviso"| AV["Avisador CDI"]
     classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
     classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
     classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
@@ -42,7 +44,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-La interfaz utiliza UTF-8. Las solicitudes se atienden en orden de llegada. El servidor puede usar una misma instancia de servlet para varias peticiones concurrentes. En S1 se supone que llega el parámetro `codigo`. El avisador tiene dos implementaciones CDI con calificadores distintos.
+La interfaz utiliza UTF-8. La cola de solicitudes pendientes de préstamo se atiende en orden de llegada. El servidor puede usar una misma instancia de servlet para varias peticiones concurrentes. En S1 se supone que llega el parámetro `codigo`. El avisador tiene dos implementaciones CDI con calificadores distintos.
 
 Cada préstamo debe referirse a un ejemplar existente y un ejemplar puede no tener préstamos. Los ejemplares 10, 20 y 30 son un portátil, un proyector y una cámara, respectivamente. Los préstamos 101, 102 y 103 corresponden a esos ejemplares en ese orden; 101 y 103 están abiertos y 102 está cerrado. El préstamo 104 corresponde al ejemplar 10 y está cerrado. Las entidades se mapean por campos. P2 consulta en JPQL y enlaza sus parámetros. En la prueba de `merge`, la entidad original está separada, es válida y tiene una versión actual; la transacción está activa.
 

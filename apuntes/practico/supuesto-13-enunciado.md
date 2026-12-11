@@ -1,10 +1,12 @@
-# Supuesto 13. Desarrollo de un portal web de cita previa accesible y multidispositivo
+# Supuesto 13. Desarrollo de una aplicación para reservar citas de atención al ciudadano
 
 **Práctico. Tecnología básica y desarrollo de sistemas**
 
 ## 1. Enunciado
 
-Un organismo de la Administración General del Estado desarrolla un portal para consultar plazas libres y reservar citas en línea o presenciales. Utiliza HTML, CSS, JavaScript, TypeScript y una API HTTP con JSON. Los ejercicios son independientes salvo indicación expresa.
+La unidad de atención al ciudadano de un organismo de la Administración General del Estado solicita una aplicación web de cita previa para consultar horarios y reservar atención en línea o presencial. El portal también se utiliza desde pantallas táctiles de las oficinas. Se utiliza HTML, CSS, JavaScript, TypeScript y una API HTTP con JSON. Los ejercicios son independientes salvo indicación expresa.
+
+### Arquitectura del portal
 
 ```mermaid
 ---
@@ -29,7 +31,8 @@ config:
 ---
 flowchart TD
     U["Usuario"] --> N["Navegador"]
-    N -->|"HTML, CSS y JavaScript"| F["Servidor del portal"]
+    N -->|"Solicita recursos"| F["Servidor del portal"]
+    F -->|"HTML, CSS y JavaScript"| N
     N -->|"Fetch y JSON"| A["API de citas"]
     A --> L["Lógica de negocio"]
     L --> DB[("Base de datos")]
@@ -48,7 +51,7 @@ H1 se estudia con el envío nativo, sin que JavaScript lo intercepte y con contr
 
 La actualización de una reserva usa PUT con `Content-Type: application/json` desde otro origen, sin preflight autorizado en caché. Para el ejemplo F1 se presupone que la respuesta es accesible conforme a CORS y no hay fallos de red.
 
-Se adopta WCAG 2.2 AA como objetivo técnico. La interfaz permite navegar con teclado, mantiene visible el foco y no diferencia los estados solo por el color. El formulario autenticado de reserva se sirve y procesa en el mismo origen, con cookie de sesión. El texto de terceros se debe mostrar sin interpretar como marcado.
+Se adopta WCAG 2.2 AA como objetivo técnico. La interfaz permite navegar con teclado, mantiene visible el foco y no diferencia los estados solo por el color. Además de las llamadas directas del navegador a la API, existe un formulario autenticado de reserva que se sirve y procesa en el mismo origen del portal, con cookie de sesión. El texto de terceros se debe mostrar sin interpretar como marcado.
 
 ## 2. Cuestionario
 

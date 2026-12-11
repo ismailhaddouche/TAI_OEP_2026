@@ -1,10 +1,10 @@
-# Supuesto 6. Desarrollo web avanzado de un portal de tramitación electrónica
+# Supuesto 6. Desarrollo de una aplicación para tramitar solicitudes electrónicas y emitir justificantes
 
 **Práctico. Tecnología básica y desarrollo de sistemas**
 
 ## 1. Enunciado
 
-Un organismo de la Administración General del Estado desarrolla un portal para presentar solicitudes y consultar justificantes. Usa HTML, CSS, JavaScript, TypeScript, PHP 8.3, PDO, XML Schema 1.0, XPath 1.0 y XSLT 1.0. Los ejemplos son independientes salvo indicación expresa.
+Un organismo de la Administración General del Estado necesita una aplicación web para que sus unidades presenten solicitudes de material, consulten su estado y obtengan justificantes. El servidor valida los datos, asigna cada solicitud a su unidad y registra las operaciones. Se utiliza HTML, CSS, JavaScript, TypeScript, PHP 8.3, PDO, XML Schema 1.0, XPath 1.0 y XSLT 1.0. Los ejemplos son independientes salvo indicación expresa.
 
 ### Modelo relacional y datos
 
@@ -60,7 +60,7 @@ erDiagram
     }
 ```
 
-La importación CSV usa coma como delimitador, comillas dobles para campos con comas y una primera fila de cabecera. La línea de datos es `101,"Cable, adaptador",3`. Los identificadores binarios se exportan en Base64 estándar con relleno y sin saltos de línea. El alta y su anotación de auditoría se confirman juntas o se revierten ambas en una única transacción.
+La importación de líneas de material en CSV usa coma como delimitador, comillas dobles para campos con comas y una primera fila de cabecera. La línea de datos es `101,"Cable, adaptador",3`. Los identificadores binarios se exportan en Base64 estándar con relleno y sin saltos de línea. El alta de una solicitud y su anotación de auditoría se confirman juntas o se revierten ambas en una única transacción.
 
 Se analiza el envío nativo del formulario sin intervención de JavaScript. El servidor obtiene la unidad real de la identidad autenticada. H2 pertenece a otro formulario. Los paneles de C1 ocupan una sola línea de 500 px de anchura interior, sin márgenes, rellenos, bordes ni restricciones adicionales. En J2 las dos promesas se resuelven normalmente. El controlador PDO admite parámetros nombrados y recibe un código previamente validado.
 

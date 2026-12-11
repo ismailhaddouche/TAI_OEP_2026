@@ -1,10 +1,12 @@
-# Supuesto 7. Desarrollo de una plataforma de incidencias con microservicios y bases de datos NoSQL
+# Supuesto 7. Desarrollo de una aplicación para gestionar incidencias y notificar su resolución
 
 **Práctico. Tecnología básica y desarrollo de sistemas**
 
 ## 1. Enunciado
 
-Un organismo de la Administración General del Estado desarrolla una plataforma interna de incidencias. PostgreSQL 17 es la fuente de verdad; MongoDB 8.0 conserva una proyección documental de consulta y Redis 7.2 mantiene una caché temporal. Los ejemplos parten de los datos iniciales salvo indicación expresa.
+El servicio de informática de un organismo de la Administración General del Estado debe implantar una aplicación interna de registro, asignación, seguimiento y notificación de incidencias. PostgreSQL 17 conserva los datos originales; MongoDB 8.0 mantiene una proyección documental de consulta y Redis 7.2 una caché temporal. Los ejemplos parten de los datos iniciales salvo indicación expresa.
+
+### Arquitectura de servicios
 
 ```mermaid
 ---
@@ -32,7 +34,7 @@ flowchart TD
     G --> S["Servicio de incidencias"]
     G --> Q["Servicio de consulta"]
     S --> P[("PostgreSQL")]
-    P --> O["Publicador de outbox"]
+    O["Publicador de outbox"] -->|"Lee pendientes"| P
     O --> B["Broker"]
     B --> N["Notificador"]
     B --> V["Proyector de consulta"]
@@ -48,7 +50,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-El alta `POST /api/incidencias` acepta trabajo para procesarlo más adelante y devuelve un identificador de operación. La consulta de I3 devuelve 200 si existe y el usuario está autorizado, o 403 si carece de permiso. `PUT /api/incidencias/I3/estado` sustituye el estado completo del subrecurso.
+El alta `POST /api/incidencias` acepta la petición para procesarla más adelante y devuelve un identificador de operación. La consulta de I3 devuelve 200 si existe y el usuario está autorizado, o 403 si carece de permiso. `PUT /api/incidencias/I3/estado` sustituye el estado completo del subrecurso.
 
 La incidencia y su evento se guardan en la misma transacción local. El publicador envía después los eventos pendientes al broker. En `outbox`, E1 de I1 y E3 de I3 siguen pendientes; E2 de I2 está publicado. La clave de `incidencia` es `id`; la de `outbox`, `evento_id`. La tabla `procesado` tiene una clave compuesta no diferible y válida como objetivo de conflicto; `recibido_en` es solo una marca temporal. En Q2 ya existe el par `(notificador, E1)`. Antes de T1 no existen I4 ni E4.
 
@@ -56,7 +58,7 @@ En C1 el servicio devuelve la entrada de Redis si existe. Si falta, consulta Mon
 
 El broker puede entregar un evento más de una vez. El consumidor registra la marca de procesamiento y aplica el cambio dentro de la misma transacción; si la marca ya existe, omite el cambio.
 
-La asignación reserva capacidad y después solicita una notificación en operaciones locales separadas. Si falla definitivamente la notificación, se libera la capacidad en otra operación local. El servicio verifica el permiso sobre cada incidencia, incluso si está en caché.
+La asignación de una incidencia reserva capacidad del equipo responsable y después solicita una notificación en operaciones locales separadas. Si falla definitivamente la notificación, se libera la capacidad en otra operación local. El servicio verifica el permiso sobre cada incidencia, incluso si está en caché.
 
 T2 usa PostgreSQL, el broker y el consumidor reales de laboratorio, sin navegador. T3 entrega E1 dos veces al mismo consumidor; no estaba procesado al comenzar y ambas entregas terminan sin otros errores.
 

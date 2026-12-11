@@ -1,10 +1,10 @@
-# Supuesto 15. Ingeniería del software y ciclo de vida de una aplicación de gestión interna
+# Supuesto 15. Desarrollo de una aplicación para registrar y aprobar solicitudes internas de material
 
 **Práctico. Tecnología básica y desarrollo de sistemas**
 
 ## 1. Enunciado
 
-Un organismo de la Administración General del Estado desarrolla una aplicación para registrar y aprobar solicitudes internas de material. Usa Métrica v3, UML 2.5.1, Scrum según la guía de 2020, Kanban y Git. Cada pregunta es independiente salvo indicación expresa.
+Un organismo de la Administración General del Estado encarga el desarrollo de una aplicación interna de solicitudes de material. Los responsables revisan y aprueban las peticiones de los empleados antes de remitirlas al almacén. El equipo organiza el desarrollo, las pruebas y la entrega con Métrica v3, UML 2.5.1, Scrum según la guía de 2020, Kanban y Git. Cada pregunta es independiente salvo indicación expresa.
 
 El equipo mantiene la trazabilidad entre requisitos, entregables y elementos de configuración. Antes del diseño detallado se revisan las necesidades y el modelo de análisis. El diseño define la arquitectura y las interfaces.
 
@@ -74,7 +74,7 @@ La canalización compila, ejecuta las pruebas unitarias, ejecuta las pruebas de 
 
 ### Pruebas y calidad
 
-La cantidad válida es un entero de 1 a 100, incluidos ambos extremos. Las dos clases inválidas son los enteros por debajo y por encima de ese intervalo. Las pruebas ejecutaron 16 de 20 sentencias y 6 de 8 ramas. Para F1 se cuenta un punto inicial más uno por cada `if` o `while`; no hay decisiones compuestas ni excepciones explícitas. Tras corregir el validador se repite el caso defectuoso y se comprueba que las demás funciones conservan su comportamiento.
+En cada línea de material, la cantidad válida es un entero de 1 a 100, incluidos ambos extremos. Las dos clases inválidas son los enteros por debajo y por encima de ese intervalo. Las pruebas ejecutaron 16 de 20 sentencias y 6 de 8 ramas. Para F1 se cuenta un punto inicial más uno por cada `if` o `while`; no hay decisiones compuestas ni excepciones explícitas. Tras corregir el validador se repite el caso defectuoso y se comprueba que las demás funciones conservan su comportamiento.
 
 ## 2. Cuestionario
 

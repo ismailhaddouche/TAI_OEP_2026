@@ -1,10 +1,12 @@
-# Supuesto 4. Desarrollo de un asistente documental con inteligencia artificial e informes analíticos
+# Supuesto 4. Desarrollo de una aplicación para asistir en la consulta de documentación mediante inteligencia artificial
 
 **Práctico. Tecnología básica y desarrollo de sistemas**
 
 ## 1. Enunciado
 
-Un organismo de la Administración General del Estado desarrolla un asistente para localizar documentos y elaborar respuestas orientativas con referencias. No adopta decisiones administrativas ni modifica expedientes. El entorno de laboratorio utiliza Python 3.12, JSON, un modelo de lenguaje, MCP y PostgreSQL 17. Un cuadro de mando muestra el uso histórico de la herramienta.
+Un organismo de la Administración General del Estado proyecta incorporar un asistente documental para su personal. El usuario formula una consulta y recibe una respuesta orientativa con referencias a documentos que puede consultar; la herramienta no adopta decisiones administrativas ni modifica expedientes. El entorno de laboratorio utiliza Python 3.12, JSON, un modelo de lenguaje, MCP y PostgreSQL 17. El equipo responsable dispone de un cuadro de mando sobre el uso histórico.
+
+### Modelo de datos
 
 ```mermaid
 ---
@@ -66,7 +68,7 @@ En P2 el cliente simulado tarda 0,2 s y el plazo es de 0,1 s. El temporizador fu
 
 ### Almacén analítico
 
-En `resumen`, el mes se representa por su primer día y `consultas` es un entero no negativo. En enero de 2026 las unidades 1 y 2 registraron 100 y 80 consultas; en febrero, 50 y 30, respectivamente. No hay otras filas. Las consultas son independientes y Q2 no presupone orden.
+En la tabla de uso `resumen`, el mes se representa por su primer día y `consultas` es un entero no negativo. En enero de 2026 las unidades 1 y 2 registraron 100 y 80 consultas; en febrero, 50 y 30, respectivamente. No hay otras filas. Las consultas son independientes y Q2 no presupone orden.
 
 ## 2. Cuestionario
 

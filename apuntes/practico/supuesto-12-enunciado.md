@@ -1,10 +1,12 @@
-# Supuesto 12. Desarrollo e integración de una plataforma de gestión documental
+# Supuesto 12. Desarrollo de una aplicación para gestionar documentos y controlar sus versiones
 
 **Práctico. Tecnología básica y desarrollo de sistemas**
 
 ## 1. Enunciado
 
-Un organismo de la Administración General del Estado desarrolla una plataforma para gestionar documentos internos y versiones. C# 12, .NET 8, ASP.NET Core y EF Core 8 gestionan los metadatos sobre SQL Server 2022. El intercambio utiliza JSON, XML, XPath 1.0, XSLT 1.0 y SOAP 1.2. Las preguntas parten de los datos iniciales; los programas de consola se ejecutan por separado.
+Un organismo de la Administración General del Estado necesita una aplicación para custodiar documentos internos, conservar sus versiones y publicar las autorizadas. Una interfaz web permite gestionar el catálogo y un sistema heredado consulta los documentos mediante servicios web. C# 12, .NET 8, ASP.NET Core y EF Core 8 gestionan los metadatos sobre SQL Server 2022; el intercambio utiliza JSON, XML, XPath 1.0, XSLT 1.0 y SOAP 1.2. Las preguntas parten de los datos iniciales; los programas de consola se ejecutan por separado.
+
+### Arquitectura de integración
 
 ```mermaid
 ---
@@ -28,13 +30,13 @@ config:
     curve: linear
 ---
 flowchart TD
-    WEB["Navegador"] --> API["API HTTP"]
-    EXT["Sistema heredado"] --> SOAP["Adaptador SOAP"]
+    WEB["Navegador"] -->|"JSON"| API["API HTTP"]
+    EXT["Sistema heredado"] -->|"XML"| SOAP["Adaptador SOAP"]
     API --> LOG["Capa de negocio"]
     SOAP --> LOG
     LOG --> REP["Repositorio de metadatos"]
     REP --> DB[("SQL Server")]
-    LOG --> BIN[("Almacén de archivos")]
+    LOG -->|"Contenido"| BIN[("Almacén de archivos")]
     classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
     classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
     classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;

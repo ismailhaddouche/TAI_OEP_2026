@@ -1,10 +1,10 @@
-# Supuesto 8. Ingeniería del software y diseño orientado a objetos de un gestor de expedientes
+# Supuesto 8. Desarrollo de una aplicación para asignar y revisar expedientes
 
 **Práctico. Tecnología básica y desarrollo de sistemas**
 
 ## 1. Enunciado
 
-Un organismo de la Administración General del Estado desarrolla un gestor interno para presentar expedientes, asignarlos a revisores, solicitar subsanaciones y archivar los expedientes aceptados o rechazados. El equipo usa UML 2.5.1, Java SE 17 y MVC de servidor. Cada pregunta parte de su situación inicial.
+Un organismo de la Administración General del Estado encarga a su equipo de desarrollo una aplicación interna para gestionar la revisión de expedientes. Los responsables asignan expedientes a revisores; estos pueden solicitar subsanaciones, aceptar o rechazar y, finalmente, archivar. El equipo usa UML 2.5.1, Java SE 17 y MVC de servidor. Cada pregunta parte de su situación inicial.
 
 Las altas y los cambios de expediente se registran individualmente en transacciones breves. Para asignar un expediente se elige el de mayor prioridad numérica. Pueden llegar nuevas solicitudes en cualquier momento. Las prioridades de E1, E2 y E3 son 2, 5 y 3 respectivamente.
 
@@ -57,11 +57,11 @@ classDiagram
 
 El servicio recibe por constructor el contrato `Repositorio`, que admite identificadores positivos válidos. Se estudia separar las operaciones de consulta de las de modificación, para que las vistas de consulta no dependan de la escritura.
 
-El flujo de estados U2 arranca en Borrador. Presentar lleva a Presentado; asignar lleva de Presentado a En revisión. Desde En revisión, devolver lleva a Pendiente de subsanación, y corregir devuelve el expediente a Presentado. Desde En revisión, aceptar o rechazar lleva a Aceptado o Rechazado, respectivamente; desde cualquiera de esos dos estados se puede archivar. Un evento no permitido no cambia el estado. T2 intenta archivar inmediatamente después de presentar. Archivar termina el ciclo modelado, pero no borra el registro.
+El ciclo de revisión U2 arranca en Borrador. Presentar lleva a Presentado; asignar lleva de Presentado a En revisión. Desde En revisión, devolver lleva a Pendiente de subsanación, y corregir devuelve el expediente a Presentado. Desde En revisión, aceptar o rechazar lleva a Aceptado o Rechazado, respectivamente; desde cualquiera de esos dos estados se puede archivar. Un evento no permitido no cambia el estado. T2 intenta archivar inmediatamente después de presentar. Archivar termina el ciclo modelado, pero no borra el registro.
 
 En MVC, el controlador recibe la petición, llama al servicio y selecciona la vista. En U3 el usuario presenta el expediente y el servicio consulta el repositorio para comprobar autorización, existencia y estado. La interacción se modela con un fragmento UML `alt` tras esa comprobación.
 
-P1 notifica el cambio de estado de forma síncrona después de la validación. Los suscriptores no lanzan excepciones ni modifican la lista de suscripción. En otro módulo, los formatos HTML y PDF tienen cada uno una pareja compatible de presentador y exportador. El historial de edición debe permitir restaurar borradores sin exponer la representación interna de su estado.
+El componente de avisos P1 notifica el cambio de estado de forma síncrona después de la validación. Los suscriptores no lanzan excepciones ni modifican la lista de suscripción. En otro módulo, los formatos HTML y PDF tienen cada uno una pareja compatible de presentador y exportador. El historial de edición debe permitir restaurar borradores sin exponer la representación interna de su estado.
 
 El equipo usa TDD y extrae métodos para eliminar duplicación sin cambiar el comportamiento observable. Para el componente con mayor incertidumbre se estudia un ciclo de vida organizado alrededor de la reducción de riesgos.
 

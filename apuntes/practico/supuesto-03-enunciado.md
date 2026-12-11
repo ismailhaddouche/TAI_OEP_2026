@@ -1,10 +1,10 @@
-# Supuesto 3. Desarrollo de una aplicación de gestión de ayudas con .NET y C#
+# Supuesto 3. Desarrollo de una aplicación para tramitar solicitudes de ayuda
 
 **Práctico. Tecnología básica y desarrollo de sistemas**
 
 ## 1. Enunciado
 
-Un organismo de la Administración General del Estado desarrolla una aplicación interna para consultar solicitudes de ayuda y modificar su importe. Usa .NET 8, C# 12, ASP.NET Core 8, EF Core 8 y SQL Server 2022. Los ejemplos son independientes salvo que compartan expresamente los datos iniciales.
+El equipo de desarrollo de un organismo de la Administración General del Estado recibe el encargo de crear una aplicación interna de gestión de ayudas. Los gestores consultan las solicitudes de su unidad, modifican los importes autorizados y exportan los registros. La aplicación debe detectar modificaciones concurrentes. Se utiliza .NET 8, C# 12, ASP.NET Core 8, EF Core 8 y SQL Server 2022. Los ejemplos son independientes salvo que compartan expresamente los datos iniciales.
 
 ### Modelo de clases y datos
 
@@ -43,9 +43,9 @@ classDiagram
     }
     class Calculador
     class AyudasContext
-    SolicitudesController --> ServicioAyudas
+    SolicitudesController --> ServicioAyudas : utiliza
     ServicioAyudas --> ICalculador
-    ServicioAyudas --> AyudasContext
+    ServicioAyudas --> AyudasContext : persiste
     ICalculador <|.. Calculador
 ```
 
