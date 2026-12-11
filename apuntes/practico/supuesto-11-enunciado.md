@@ -77,10 +77,10 @@ La API usa GET para listar o consultar, POST para crear y PUT para reemplazar un
 
 Según el modelo, ¿qué cardinalidad existe entre unidad y expediente?
 
-- A) Un expediente puede pertenecer simultáneamente a varias unidades.
-- B) Cada unidad debe tener exactamente un expediente.
-- C) Un expediente puede carecer de unidad.
-- D) Una unidad puede tener cero o muchos expedientes y cada expediente pertenece a una única unidad.
+- A) Una unidad tiene cero o un expediente; un expediente tiene una unidad.
+- B) Una unidad tiene uno o más expedientes; un expediente tiene una unidad.
+- C) Una unidad tiene cero o más expedientes; un expediente tiene cero o una unidad.
+- D) Una unidad tiene cero o más expedientes; un expediente tiene una unidad.
 
 ### 2.2. Pregunta 2
 
@@ -95,19 +95,19 @@ Según el modelo, ¿qué cardinalidad existe entre unidad y expediente?
 
 En la relación provisional del apartado «Diseño y restricciones», ¿qué condición incumple la dependencia expediente_id → estado respecto de la clave compuesta?
 
-- A) La tercera forma normal exclusivamente, por ser una dependencia transitiva.
-- B) La segunda forma normal, por existir una dependencia parcial de un atributo no primo.
-- C) La integridad referencial, por tratarse de una clave foránea.
-- D) La primera forma normal, por contener valores no atómicos.
+- A) Tercera forma normal, por dependencia transitiva.
+- B) Primera forma normal, por falta de atomicidad.
+- C) Forma normal de Boyce-Codd, por dependencia multivaluada.
+- D) Segunda forma normal, por dependencia parcial.
 
 ### 2.4. Pregunta 4
 
 ¿Qué sucede al insertar un expediente con unidad_id = 99 si se mantienen los datos y restricciones indicados?
 
-- A) Se sustituye automáticamente 99 por NULL.
-- B) La inserción se admite porque unidad_id no es clave primaria de expediente.
-- C) La inserción incumple la clave foránea y no se admite.
-- D) La unidad 99 se crea automáticamente.
+- A) Se inserta el expediente con `unidad_id = NULL`.
+- B) Se inserta el expediente con `unidad_id = 99`.
+- C) Se rechaza la inserción por la clave foránea.
+- D) Se inserta previamente una unidad con `id = 99`.
 
 ### 2.5. Pregunta 5
 
@@ -169,9 +169,9 @@ WHERE id = 101;
 ROLLBACK;
 ```
 
-- A) Se elimina el expediente 101.
+- A) PENDIENTE y NULL.
 - B) RESUELTO y NULL.
-- C) PENDIENTE y NULL.
+- C) Se elimina el expediente 101.
 - D) RESUELTO y 2026-10-15.
 
 ### 2.9. Pregunta 9
@@ -187,10 +187,10 @@ ROLLBACK;
 
 ¿Qué mecanismo de JDBC debe emplearse para ejecutar la consulta por estado recibido del usuario sin concatenarlo a la sentencia SQL?
 
-- A) String.format para interpolar directamente el valor.
-- B) Statement con concatenación del texto recibido.
-- C) ResultSet como constructor de consultas.
-- D) PreparedStatement con un marcador ? y setString.
+- A) `String.format` y `Statement.executeQuery`.
+- B) `Statement` y concatenación de literales.
+- C) `ResultSet` y `getString`.
+- D) `PreparedStatement` y `setString`.
 
 ### 2.11. Pregunta 11
 
@@ -224,12 +224,12 @@ public class Estadisticas {
 
 ### 2.12. Pregunta 12
 
-Si una subclase de Notificador redefine enviar(String) con la misma firma y tipo de retorno, ¿qué mecanismo permite que se ejecute esa implementación al invocarla sobre una referencia Notificador que apunta al objeto de la subclase?
+La clase base `Notificador` declara el método abstracto `public abstract void enviar(String mensaje);`. ¿Qué declaración Java de una subclase concreta implementa correctamente ese contrato?
 
-- A) Sobrescritura y despacho dinámico.
-- B) Sobrecarga.
-- C) Conversión de un tipo primitivo.
-- D) Ocultación de un campo estático.
+- A) `@Override private void enviar(String mensaje) { /* aviso */ }`
+- B) `@Override public int enviar(String mensaje) { return 1; }`
+- C) `@Override public void enviar(String mensaje) { /* aviso */ }`
+- D) `@Override public void enviar(Object mensaje) { /* aviso */ }`
 
 ### 2.13. Pregunta 13
 
@@ -253,19 +253,19 @@ Los expedientes 101, 102 y 103 comparten la unidad 10, y el atributo `Expediente
 
 Un POST a /api/expedientes crea un expediente con URI propia. ¿Qué respuesta indica la creación y comunica esa URI en una cabecera?
 
-- A) 201 Created y Location con la URI del expediente creado.
-- B) 204 No Content y una representación JSON en el cuerpo.
-- C) 200 OK sin identificar el recurso como política obligatoria.
-- D) 304 Not Modified y Location.
+- A) 201 Created con `Location`.
+- B) 202 Accepted con `Retry-After`.
+- C) 200 OK con `Content-Type`.
+- D) 204 No Content con `ETag`.
 
 ### 2.16. Pregunta 16
 
 La unidad quiere digitalizar justificantes de varias páginas y hacer que su texto sea buscable. ¿Qué combinación de periférico y tratamiento se ajusta mejor?
 
-- A) Impresora dúplex y captura de pantalla.
-- B) Escáner de cama plana sin reconocimiento de caracteres.
-- C) Cámara web con grabación de vídeo sin OCR.
-- D) Escáner dúplex con alimentador y reconocimiento óptico de caracteres (OCR).
+- A) Impresora dúplex y OCR.
+- B) Escáner plano sin OCR.
+- C) Escáner dúplex con alimentador y sin OCR.
+- D) Escáner dúplex con alimentador y OCR.
 
 ### 2.17. Pregunta 17
 
@@ -278,17 +278,13 @@ Cada documento empieza con un identificador de 128 bits. Si se guarda en binario
 
 ### 2.18. Pregunta 18
 
-¿Qué modificación del formulario permite asociar explícitamente una etiqueta al campo asunto mediante HTML nativo?
+El formulario contiene un campo con `id="asunto"`. ¿Qué código HTML asocia explícitamente su etiqueta visible con él?
 
-```html
-<label>Asunto</label>
-<input id="asunto" name="asunto" type="text">
-```
 
-- A) Asignar el mismo atributo class a la etiqueta y al campo.
-- B) Usar label con for="asunto" e input con id="asunto".
-- C) Eliminar el elemento label y usar solo CSS.
-- D) Cambiar el placeholder por un texto más largo.
+- A) `<label id="asunto">Asunto</label>`
+- B) `<label for="asunto">Asunto</label>`
+- C) `<label name="asunto">Asunto</label>`
+- D) `<label class="asunto">Asunto</label>`
 
 ### 2.19. Pregunta 19
 

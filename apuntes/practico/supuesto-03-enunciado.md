@@ -59,7 +59,7 @@ El contenedor registra `ICalculador` por petición con `AddScoped` y configura `
 
 ### 2.1. Pregunta 1
 
-¿Qué imprime C1?
+El módulo distribuye 11 unidades de un importe entre tres partidas y calcula el resto. Indique la salida de C1.
 
 ```csharp
 int n = 11;
@@ -82,7 +82,7 @@ Console.WriteLine($"{n / 3} {n % 3}");
 
 ### 2.3. Pregunta 3
 
-¿Qué imprime C2?
+Al calcular un importe opcional, se ejecuta C2. ¿Qué valor muestra?
 
 ```csharp
 int? cantidad = null;
@@ -97,7 +97,7 @@ Console.WriteLine(total);
 
 ### 2.4. Pregunta 4
 
-¿Qué imprime C3?
+El equipo comprueba el comportamiento de dos implementaciones de un método mediante C3. Señale la salida.
 
 ```csharp
 class Base
@@ -124,7 +124,7 @@ Console.WriteLine($"{b.Nombre()} {d.Nombre()}");
 
 ### 2.5. Pregunta 5
 
-¿Qué secuencia devuelve L1 al materializarse?
+La aplicación genera una colección de importes mediante LINQ. ¿Qué contiene `resultado` tras ejecutar L1?
 
 ```csharp
 var datos = new List<int> { 1, 2, 3, 4, 5 };
@@ -148,8 +148,8 @@ int[] resultado = consulta.ToArray();
 
 - A) Cola FIFO.
 - B) Pila LIFO.
-- C) Cola de prioridad ordenada por fecha ascendente.
-- D) Lista ordenada por identificador ascendente.
+- C) Cola de prioridad ascendente.
+- D) Conjunto hash.
 
 ### 2.7. Pregunta 7
 
@@ -205,10 +205,10 @@ El controlador delega el cálculo en `ServicioAyudas`. Según el diagrama, ¿qu�
 
 Según el diagrama, `ServicioAyudas` accede a los datos mediante `AyudasContext`. Si necesita ejecutar dos consultas de EF Core simultáneamente dentro de la misma petición, ¿cómo debe organizar el uso de `DbContext`?
 
-- A) Una única instancia de `AyudasContext` compartida por dos tareas con `Task.WhenAll`.
-- B) Una única instancia de `AyudasContext` y `AsNoTracking()` en las dos consultas.
-- C) Una instancia independiente de `AyudasContext` por consulta, por ejemplo creada con una factoría de contextos.
-- D) Registrar `AyudasContext` como singleton para compartirlo entre todas las peticiones.
+- A) Un contexto compartido entre ambas tareas.
+- B) Un contexto común con `AsNoTracking()` en ambas consultas.
+- C) Un contexto independiente para cada consulta concurrente.
+- D) Un contexto único registrado como singleton.
 
 ### 2.11. Pregunta 11
 
@@ -230,10 +230,10 @@ var abiertas = await db.Solicitudes
     .ToListAsync();
 ```
 
-- A) Se insertan automáticamente al invocar SaveChanges.
-- B) Se eliminan del SGBD al terminar la petición.
-- C) No quedan registradas para seguimiento de cambios por el contexto.
-- D) Se convierten en entidades de solo lectura a nivel de base de datos.
+- A) Las entidades se marcan como añadidas al contexto.
+- B) Las entidades se marcan como eliminadas del contexto.
+- C) Las entidades se materializan sin seguimiento de cambios.
+- D) Las entidades se materializan con seguimiento de solo lectura.
 
 ### 2.13. Pregunta 13
 
@@ -247,10 +247,10 @@ solicitud.Importe = 25;
 await db.SaveChangesAsync();
 ```
 
-- A) EF Core persiste la modificación detectada.
-- B) Es obligatorio invocar Add para actualizar la entidad.
-- C) Se crea automáticamente otra tabla.
-- D) La modificación solo afecta a la memoria en todos los casos.
+- A) Se ejecuta la actualización de la entidad modificada.
+- B) Se ejecuta una inserción de una entidad nueva.
+- C) Se ejecuta la actualización solo si se llama a `Add`.
+- D) No se envía la modificación a la base de datos.
 
 ### 2.14. Pregunta 14
 
@@ -267,10 +267,10 @@ Usa el fragmento E2 de la pregunta 13.
 
 Al añadir `CalculadorAlternativo` para sustituir a `Calculador`, ¿qué relación UML debe tener con `ICalculador` para que `ServicioAyudas` siga usando el mismo contrato?
 
-- A) Composición: `ICalculador` contiene y controla el ciclo de vida de `CalculadorAlternativo`.
-- B) Asociación bidireccional: `ICalculador` y `CalculadorAlternativo` deben mantener referencias mutuas.
-- C) Realización: `CalculadorAlternativo` implementa `ICalculador`.
-- D) Herencia de clases: `ICalculador` extiende `CalculadorAlternativo`.
+- A) Composición de `ICalculador`.
+- B) Agregación de `ICalculador`.
+- C) Realización de `ICalculador`.
+- D) Generalización de una clase concreta.
 
 ### 2.16. Pregunta 16
 
@@ -309,9 +309,9 @@ Una petición GET autorizada usa `/api/solicitudes/abc`. Con el fragmento R1 de 
 Usa el fragmento R1 de la pregunta 16.
 
 - A) 200.
-- B) 400.
+- B) 404.
 - C) 204.
-- D) 404.
+- D) 400.
 
 ### 2.18. Pregunta 18
 
@@ -328,10 +328,10 @@ public async Task<IActionResult> Modificar(
 }
 ```
 
-- A) Se ejecuta la acción porque el rol ADMIN sustituye al rol exigido.
-- B) Se ejecuta la acción y se comprueba GESTOR después de modificar la solicitud.
-- C) Se ejecuta la acción porque basta con que la identidad esté autenticada.
-- D) No se ejecuta la acción porque la identidad no satisface el requisito de rol.
+- A) La acción se ejecuta por disponer del rol ADMIN.
+- B) La acción se ejecuta y se comprueba GESTOR al finalizar.
+- C) La acción no se ejecuta por incumplir el requisito de rol.
+- D) La acción se ejecuta por estar autenticado.
 
 ### 2.19. Pregunta 19
 
@@ -344,16 +344,16 @@ var registros = await db.Solicitudes
     .ToListAsync();
 ```
 
-- A) El valor se transmite como parámetro SQL, no como fragmento de sintaxis.
-- B) El valor se concatena como código SQL sin separación.
-- C) Se eliminan todas las comprobaciones de autorización.
-- D) La consulta pasa a ser necesariamente un procedimiento almacenado.
+- A) Se envía `unidad` como valor de un parámetro SQL.
+- B) Se concatena `unidad` al texto de la sentencia SQL.
+- C) Se envía `unidad` como nombre de una columna SQL.
+- D) Se sustituye la consulta por un procedimiento almacenado.
 
 ### 2.20. Pregunta 20
 
-El proyecto ya tiene las pruebas xUnit de `Calculador`. ¿Qué comando del SDK las compila, si hace falta, y las ejecuta?
+Se añade un método C# que obtiene de forma asíncrona un importe entero mediante `CalcularAsync()`, que retorna `Task<int>`. ¿Qué declaración e implementación son correctas?
 
-- A) `dotnet build`.
-- B) `dotnet restore`.
-- C) `dotnet format`.
-- D) `dotnet test`.
+- A) `async int ObtenerAsync() => await CalcularAsync();`
+- B) `async Task<int> ObtenerAsync() => await CalcularAsync();`
+- C) `Task<int> ObtenerAsync() => await CalcularAsync();`
+- D) `async Task ObtenerAsync() => await CalcularAsync();`

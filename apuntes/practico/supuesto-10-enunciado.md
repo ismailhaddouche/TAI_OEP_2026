@@ -60,7 +60,7 @@ classDiagram
     ServicioCursos ..> Exportador : utiliza
 ```
 
-Las solicitudes de exportación encapsulan la operación y sus parámetros para ejecutarla más adelante. Los registros de aplicación deben permitir correlacionar operaciones sin divulgar datos personales innecesarios, credenciales ni tokens.
+Las solicitudes de exportación encapsulan la operación y sus parámetros para ejecutarla más adelante. Los registros de aplicación se utilizan para investigar incidencias de exportación.
 
 El ETag actual del curso es `"v8"`. Si no se cumple una precondición de H1, la API no modifica el recurso. Un POST que crea un curso responde 201 e indica su URI en una cabecera. El formulario tiene un problema de orden secuencial del foco que altera su significado y operabilidad. T1 comprueba la capacidad inicial permitida de 1 a 20, inclusive, con los valores 0, 1, 20 y 21.
 
@@ -95,7 +95,7 @@ Al descomponer R en las relaciones `unidad`, `curso`, `persona` e `inscripcion`,
 
 ### 2.4. Pregunta 4
 
-Al ejecutar P1 sobre los datos del importador, señale el contenido final de `resultado`.
+En el importador se prueban los índices de un vector mediante P1. ¿Qué lista resulta?
 
 ```python
 datos = [2, 3, 4, 5, 6]
@@ -163,9 +163,9 @@ WHERE id = 10 AND plazas > 0;
 ```
 
 - A) Cero filas; 1.
-- B) Una fila; -1.
+- B) Una fila; 0.
 - C) Dos filas; 0.
-- D) Una fila; 0.
+- D) Una fila; -1.
 
 ### 2.9. Pregunta 9
 
@@ -178,7 +178,7 @@ WHERE id = 10 AND plazas > 0;
 
 ### 2.10. Pregunta 10
 
-¿Qué patrón representa el objeto que encapsula una solicitud de exportación y sus parámetros para ejecutarla posteriormente?
+El equipo quiere representar cada operación de exportación como un objeto que pueda almacenarse en una cola y ejecutarse más tarde. ¿Qué patrón corresponde?
 
 - A) Flyweight.
 - B) Abstract Factory.
@@ -195,10 +195,10 @@ Curso curso = em.find(
 );
 ```
 
-- A) Convierte el objeto en una entidad separada.
-- B) Garantiza que la consulta no accede al SGBD.
-- C) Desactiva los bloqueos de la base de datos.
-- D) Solicita un bloqueo pesimista de escritura sobre la entidad.
+- A) Solicita un bloqueo optimista de lectura.
+- B) Solicita un bloqueo pesimista de lectura.
+- C) Solicita una actualización forzada de la versión.
+- D) Solicita un bloqueo pesimista de escritura.
 
 ### 2.12. Pregunta 12
 
@@ -211,10 +211,10 @@ public void registrarAuditoria(long cursoId) {
 }
 ```
 
-- A) Ejecuta el método sin transacción.
-- B) Rechaza siempre la llamada.
-- C) Reutiliza obligatoriamente la transacción existente.
-- D) Suspende la transacción del invocador e inicia otra para el método.
+- A) Suspende la transacción existente sin iniciar otra.
+- B) Participa en la transacción existente.
+- C) Suspende la transacción existente e inicia otra.
+- D) Rechaza la invocación por existir una transacción.
 
 ### 2.13. Pregunta 13
 
@@ -246,34 +246,28 @@ Content-Type: application/json
 Un POST a `/api/cursos` crea correctamente el curso 31. El servidor responde 201. Seleccione la cabecera que, según el contrato, comunica la URI `/api/cursos/31` al cliente.
 
 - A) `Content-Location: /api/cursos/31`.
-- B) `Link: </api/cursos/31>; rel="alternate"`.
+- B) `Location: /api/cursos/31`.
 - C) `Referer: /api/cursos/31`.
-- D) `Location: /api/cursos/31`.
+- D) `Link: </api/cursos/31>; rel="alternate"`.
 
 ### 2.16. Pregunta 16
 
-La interfaz usa W1 para recoger los cursos marcados. Indique qué identificadores contiene `ids` y en qué orden.
+El formulario dispone de un objeto `seleccion` cuyas claves son identificadores y cuyos valores booleanos indican si están marcados. ¿Qué expresión JavaScript devuelve los identificadores seleccionados como números, en el orden de `Object.keys`?
 
-```javascript
-const seleccion = { 10: true, 20: true, 30: false };
-const ids = Object.keys(seleccion)
-  .filter(id => seleccion[id])
-  .map(Number);
-```
 
-- A) [10, 20].
-- B) [10, 20, 30].
-- C) [30].
-- D) [20].
+- A) `Object.keys(seleccion).filter(id => seleccion[id]).map(Number)`
+- B) `Object.keys(seleccion).map(Number)`
+- C) `Object.values(seleccion).filter(Boolean).map(Number)`
+- D) `Object.keys(seleccion).filter(id => !seleccion[id]).map(Number)`
 
 ### 2.17. Pregunta 17
 
 El equipo quiere detectar automáticamente algunos problemas de accesibilidad del formulario del curso, sin sustituir una revisión manual del foco. Seleccione la herramienta del navegador más adecuada de las propuestas.
 
-- A) El panel Memoria.
+- A) Panel Memoria.
 - B) Lighthouse.
-- C) La pestaña Red.
-- D) El panel Rendimiento.
+- C) Panel Red.
+- D) Panel Rendimiento.
 
 ### 2.18. Pregunta 18
 
@@ -295,10 +289,10 @@ System.out.println(total);
 
 ¿Qué medida reduce el riesgo de exponer datos personales en los registros de aplicación del módulo de exportación?
 
-- A) Registrar íntegramente todos los tokens de acceso.
-- B) Registrar identificadores de correlación y resultados, minimizando o enmascarando datos personales y secretos.
-- C) Desactivar todos los controles de acceso a los registros.
-- D) Registrar siempre todas las filas exportadas.
+- A) Registrar los parámetros de autenticación de cada petición.
+- B) Registrar identificadores de correlación y datos mínimos necesarios.
+- C) Registrar el contenido completo del documento exportado.
+- D) Registrar el resultado junto con todos los atributos del usuario.
 
 ### 2.20. Pregunta 20
 

@@ -4,7 +4,7 @@
 
 ## 1. Enunciado
 
-Un organismo de la Administración General del Estado necesita una aplicación web interna de consulta de expedientes, con operaciones de gestión reservadas a los administradores. El acceso se integra con un proveedor de identidad y la API comprueba los permisos sobre cada expediente. Se utiliza OpenID Connect 1.0 sobre OAuth 2.0, JWT, PostgreSQL 17, Python 3.12, JavaScript y Git. Se trabaja en un laboratorio aislado, sin credenciales reales.
+Un organismo de la Administración General del Estado necesita una aplicación web interna de consulta de expedientes, con operaciones de gestión reservadas a los administradores. El acceso se integra con un proveedor de identidad; las operaciones sobre expedientes están sujetas a permisos. Se utiliza OpenID Connect 1.0 sobre OAuth 2.0, JWT, PostgreSQL 17, Python 3.12, JavaScript y Git. Se trabaja en un laboratorio aislado, sin credenciales reales.
 
 ### Autenticación y autorización (F1)
 
@@ -68,9 +68,9 @@ sequenceDiagram
 
 El portal es un cliente confidencial con backend. Usa Authorization Code con PKCE S256. El backend verifica `state` y valida el ID Token, incluido `nonce` si se envió. El verificador original no se envía en la solicitud de autorización. El ID Token se dirige al cliente; el token de acceso se presenta a la API. Para A1, la API exige que la hora sea estrictamente anterior a `exp`, sin tolerancia, y el resto de comprobaciones es correcto. Las operaciones administrativas requieren el rol ADMIN. El acceso al expediente concreto se verifica en cada petición.
 
-El sistema representa identificadores de 128 bits en hexadecimal con ceros iniciales. El correo de `usuario` es obligatorio y no admite duplicados. La colección de revocaciones requiere comprobación de pertenencia sin orden y sin entradas repetidas. El proveedor de identidad utiliza sal individual y un coste adecuado para los verificadores de contraseñas.
+El sistema representa identificadores de 128 bits en hexadecimal con ceros iniciales. El correo de `usuario` es obligatorio y no admite duplicados. La colección de revocaciones requiere comprobación de pertenencia sin orden y sin entradas repetidas. El proveedor de identidad almacena verificadores de contraseñas locales.
 
-W1 muestra el nombre recibido en un elemento existente, sin tratarlo como marcado. V1 valida códigos de seis caracteres ASCII, solo letras mayúsculas y dígitos. T1 evalúa V1 aisladamente, sin servidor ni base de datos.
+V1 valida códigos de seis caracteres ASCII, solo letras mayúsculas y dígitos. T1 evalúa V1 aisladamente, sin servidor ni base de datos.
 
 En Git, `politica.py` ya está versionado y su modificación está en el índice. Se quiere retirar del índice sin perder la edición. En una operación independiente, `c3` de otra rama se puede aplicar a la rama actual sin conflictos ni cambios vacíos. Por último, el historial lineal de ocho commits tiene un fallo reproducible que persiste desde su introducción: `c1` funciona y `c8` falla.
 
@@ -89,12 +89,12 @@ La canalización construye el artefacto, ejecuta las pruebas y analiza el códig
 
 ### 2.2. Pregunta 2
 
-Además de autorizar llamadas a la API, el backend necesita identificar al usuario que ha iniciado sesión sin usar el token de acceso como prueba de identidad. Señale el estándar que añade esa función al flujo de OAuth 2.0.
+En la integración OpenID Connect del portal, ¿qué documento de configuración estándar permite obtener las direcciones de autorización, token y claves públicas del proveedor?
 
-- A) SAML.
-- B) JSON Web Key.
-- C) OpenID Connect.
-- D) PKCE.
+- A) El esquema OpenAPI de la API.
+- B) El documento `/.well-known/openid-configuration`.
+- C) El fichero `robots.txt` del portal.
+- D) El documento WSDL del proveedor.
 
 ### 2.3. Pregunta 3
 
@@ -121,9 +121,9 @@ La API ya ha validado la firma del token A1 y debe verificar ahora que figura en
 ```
 
 - A) `usuario-101`.
-- B) `1300`.
+- B) `api-expedientes`.
 - C) `https://identidad.example.org`.
-- D) `api-expedientes`.
+- D) `1300`.
 
 ### 2.5. Pregunta 5
 
@@ -142,40 +142,36 @@ Usa el token A1 de la pregunta 4.
 
 - A) CHECK que exige longitud positiva.
 - B) Clave primaria sobre id.
-- C) Índice no único sobre correo.
-- D) UNIQUE sobre correo.
+- C) UNIQUE sobre correo.
+- D) Índice no único sobre correo.
 
 ### 2.7. Pregunta 7
 
 ¿Qué técnica es apropiada para almacenar verificadores de contraseñas locales?
 
-- A) SHA-256 sin sal ni factor de coste.
-- B) Argon2id con sal aleatoria individual y parámetros de coste adecuados.
-- C) Cifrado reversible con una clave fija incorporada al código.
-- D) Codificación Base64.
+- A) SHA-256 con una sal fija y sin factor de coste.
+- B) Argon2id con sal individual y coste configurable.
+- C) AES-GCM con una clave común recuperable.
+- D) SHA-512 con sal individual y una sola iteración.
 
 ### 2.8. Pregunta 8
 
 ¿Qué control impide que un usuario autenticado ejecute una operación administrativa para la que carece de rol?
 
-- A) Ocultar el enlace de administración exclusivamente.
-- B) Validar únicamente la firma del token.
-- C) Comprobar el tipo de contenido de la solicitud.
-- D) Comprobación de autorización en el servidor para esa operación.
+- A) Validación de identidad al iniciar sesión.
+- B) Validación de la firma del token de acceso.
+- C) Validación del formato de la petición.
+- D) Autorización de la operación según los roles del usuario.
 
 ### 2.9. Pregunta 9
 
-¿Qué medida de W1 evita interpretar el nombre recibido como marcado HTML?
+El campo `nombreRecibido` contiene texto aportado por el usuario. ¿Qué instrucción lo incorpora al elemento `destino` sin interpretarlo como HTML?
 
-```javascript
-const destino = document.getElementById("nombre");
-destino.textContent = nombreRecibido;
-```
 
-- A) Asignarlo mediante textContent.
-- B) Usar GET en la petición.
-- C) Asignarlo mediante innerHTML.
-- D) Aplicar decodeURIComponent antes de usar innerHTML.
+- A) `destino.textContent = nombreRecibido;`
+- B) `destino.innerHTML = nombreRecibido;`
+- C) `destino.outerHTML = nombreRecibido;`
+- D) `destino.insertAdjacentHTML('beforeend', nombreRecibido);`
 
 ### 2.10. Pregunta 10
 
@@ -184,7 +180,7 @@ destino.textContent = nombreRecibido;
 - A) Pila.
 - B) Conjunto hash.
 - C) Cola FIFO.
-- D) Vector sin ordenar que admite duplicados.
+- D) Lista enlazada sin restricción de unicidad.
 
 ### 2.11. Pregunta 11
 
@@ -227,19 +223,19 @@ resultado = [valido(c) for c in entradas]
 
 ¿Qué herramienta de Git permite localizar mediante búsqueda binaria el primer commit que introduce un fallo reproducible en el historial lineal descrito?
 
-- A) git bisect
+- A) git reflog
 - B) git stash
 - C) git blame
-- D) git reflog
+- D) git bisect
 
 ### 2.15. Pregunta 15
 
 Según F1, ¿qué componente debe canjear el código de autorización por tokens en este cliente confidencial?
 
 - A) El backend del portal.
-- B) El JavaScript de la página de expedientes.
-- C) La base de datos de expedientes.
-- D) El componente que dibuja el formulario de acceso.
+- B) El navegador del usuario.
+- C) La API de expedientes.
+- D) El repositorio de usuarios.
 
 ### 2.16. Pregunta 16
 
@@ -263,10 +259,10 @@ El equipo añade una validación para que las entradas nulas no lleguen a `valid
 
 Según la política P1, ¿se permite desplegar el artefacto con los resultados indicados?
 
-- A) No; existe un hallazgo alto sin excepción aprobada.
-- B) No; cualquier hallazgo medio bloquea por definición.
-- C) Sí; no hay hallazgos críticos.
-- D) Sí; las pruebas unitarias han pasado.
+- A) No, por el resultado de SCA.
+- B) No, por el resultado de SAST.
+- C) Sí, por el resultado de DAST.
+- D) Sí, por las pruebas unitarias y de integración.
 
 ### 2.19. Pregunta 19
 
@@ -281,7 +277,7 @@ Según la política P1, ¿se permite desplegar el artefacto con los resultados i
 
 Tras corregir un defecto que permitía acceso sin el rol exigido, ¿qué estrategia comprueba la corrección y que las operaciones existentes siguen funcionando?
 
-- A) Comprobar solo la compilación.
-- B) Eliminar las pruebas previas de autorización.
-- C) Realizar únicamente una prueba de rendimiento.
-- D) Repetir la prueba del defecto y ejecutar pruebas de regresión de las operaciones afectadas.
+- A) Repetir exclusivamente la prueba del defecto corregido.
+- B) Ejecutar exclusivamente pruebas sobre el código nuevo.
+- C) Repetir las pruebas de rendimiento del portal.
+- D) Repetir la prueba del defecto y las pruebas de regresión pertinentes.

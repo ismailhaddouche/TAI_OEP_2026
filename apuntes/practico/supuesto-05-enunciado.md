@@ -71,7 +71,7 @@ Durante la importación, cada validador de la cadena puede resolver la petición
 
 ### 2.2. Pregunta 2
 
-¿Qué imprime C1?
+El validador modifica un registro de inventario a través de un puntero. Indique la salida de C1.
 
 ```c
 int a[] = {4, 5, 6};
@@ -87,7 +87,7 @@ printf("%d %d %d\n", a[0], a[1], a[2]);
 
 ### 2.3. Pregunta 3
 
-¿Qué imprime C2?
+Para acumular determinados campos de un registro, se ejecuta C2. ¿Qué valor se muestra?
 
 ```c
 int a[] = {2, 3, 4, 5};
@@ -102,14 +102,14 @@ for (int i = 0; i < 4; i++) {
 printf("%d\n", suma);
 ```
 
-- A) `4`.
+- A) `8`.
 - B) `6`.
 - C) `10`.
-- D) `8`.
+- D) `4`.
 
 ### 2.4. Pregunta 4
 
-¿Qué resultado devuelve R1 para el argumento 13?
+La función R1 se aplica al indicador recibido. ¿Qué resultado devuelve para el argumento 13?
 
 ```c
 int R1(unsigned int n)
@@ -154,14 +154,14 @@ printf("%zu\n", cantidad);
 
 Un validador en C reserva un bloque dinámico y lo libera antes de leer el último campo. La lectura produce un diagnóstico de AddressSanitizer. ¿Qué cambio corrige el defecto sin omitir la lectura necesaria?
 
-- A) Leer el último campo mientras el bloque sigue reservado y liberarlo después de su último uso.
-- B) Copiar el puntero antes de liberar y leer el campo mediante esa copia.
-- C) Comprobar que el puntero no era nulo antes de liberar y leer el campo después.
-- D) Cambiar el tipo del puntero antes de liberar y mantener la lectura posterior.
+- A) Leer el campo antes de liberar el bloque reservado.
+- B) Copiar el puntero, liberar el bloque y leer por la copia.
+- C) Comprobar el puntero antes de liberarlo y leer después.
+- D) Convertir el puntero a otro tipo y leer tras liberarlo.
 
 ### 2.8. Pregunta 8
 
-¿Qué imprime X1?
+Se compara la asignación por valor con una referencia de C++. ¿Qué salida produce X1?
 
 ```cpp
 int a = 3;
@@ -203,10 +203,10 @@ const Base& referencia = objeto;
 std::cout << referencia.calcular(10) << '\n';
 ```
 
-- A) Los dos métodos y devuelve 22.
-- B) Ninguno: una referencia base no admite clases derivadas.
-- C) El de la clase Base, con resultado 10.
-- D) El de la clase Especial, con resultado 12.
+- A) `Base::calcular`, con resultado 12.
+- B) `Especial::calcular`, con resultado 10.
+- C) `Base::calcular`, con resultado 10.
+- D) `Especial::calcular`, con resultado 12.
 
 ### 2.10. Pregunta 10
 
@@ -219,13 +219,13 @@ if (i == j && a[i][j] > 0) {
 ```
 
 - A) Al visitar cualquier celda positiva.
-- B) Al visitar toda la diagonal principal, incluso con valores nulos o negativos.
+- B) Solo al visitar una celda positiva de la diagonal principal.
 - C) Solo al visitar una celda positiva de la diagonal secundaria.
-- D) Solo al visitar una celda positiva de la diagonal principal.
+- D) Al visitar toda la diagonal principal, incluso con valores nulos o negativos.
 
 ### 2.11. Pregunta 11
 
-¿Qué imprime J1?
+El importador intenta convertir un código no numérico en Java. ¿Qué secuencia muestra J1?
 
 ```java
 try {
@@ -259,7 +259,7 @@ List<Integer> codigos = List.of(10, 20, 30);
 
 ### 2.13. Pregunta 13
 
-¿Qué imprime J3?
+Para guardar los códigos por clave, se utiliza un mapa Java. ¿Qué tamaño imprime J3?
 
 ```java
 Map<String, Integer> mapa = new HashMap<>();
@@ -270,13 +270,13 @@ System.out.println(mapa.size());
 ```
 
 - A) `1`.
-- B) `3`.
+- B) `2`.
 - C) `4`.
-- D) `2`.
+- D) `3`.
 
 ### 2.14. Pregunta 14
 
-¿Qué imprime P1?
+El validador conserva una copia de los datos antes de modificar el original. Indique la salida de P1.
 
 ```python
 a = [1, 2]
@@ -292,7 +292,7 @@ print(a, b)
 
 ### 2.15. Pregunta 15
 
-¿Qué imprime P2?
+En el cálculo de un indicador de control, ¿qué valor muestra P2?
 
 ```python
 total = 0
@@ -308,7 +308,7 @@ print(total)
 
 ### 2.16. Pregunta 16
 
-¿Qué imprime P3?
+Se combinan dos listas de valores del inventario mediante P3. ¿Qué lista se obtiene?
 
 ```python
 a = [1, 2, 3]
@@ -350,10 +350,10 @@ int longitud = 4;
 int indice = obtener_indice();
 ```
 
-- A) Comprobar solo que indice es menor que la longitud.
-- B) Convertir indice en unsigned y acceder sin comprobarlo.
-- C) Comprobar que indice es mayor o igual que cero y menor que la longitud antes de acceder.
-- D) Comprobar solo que indice es mayor o igual que cero.
+- A) `if (indice < longitud)` antes del acceso.
+- B) `if (indice <= longitud)` antes del acceso.
+- C) `if (indice >= 0 && indice < longitud)` antes del acceso.
+- D) `if (indice >= 0 && indice <= longitud)` antes del acceso.
 
 ### 2.20. Pregunta 20
 

@@ -66,7 +66,7 @@ classDiagram
 
 `ServicioSolicitud` puede elegir en tiempo de ejecución entre varios algoritmos de prioridad que implementan el mismo contrato. Delega el cálculo en el algoritmo elegido.
 
-La rama publicada `main` tiene los commits `c1`, `c2` y `c3`, en ese orden. Se quiere deshacer el cambio de `c2` sin conflictos ni reescribir el historial. En la rama `feature/validacion`, el cambio de `Validador.java` está en el índice; el de `Solicitud.java`, sin preparar; y `notas.txt` no está seguido.
+La rama publicada `main` tiene los commits `c1`, `c2` y `c3`, en ese orden. Se dispone de un historial compartido sin conflictos pendientes. En la rama `feature/validacion`, el cambio de `Validador.java` está en el índice; el de `Solicitud.java`, sin preparar; y `notas.txt` no está seguido.
 
 ### Integración y entrega continua
 
@@ -84,8 +84,8 @@ El diagrama permite cambiar cómo se envían los avisos. ¿Qué tipo debería de
 
 - A) `Notificador`.
 - B) `NotificadorCorreo`.
-- C) `LineaSolicitud`.
-- D) `Solicitud`.
+- C) `NotificadorInterno`.
+- D) `ServicioSolicitud`.
 
 ### 2.2. Pregunta 2
 
@@ -95,9 +95,9 @@ El atributo `cantidad` de `LineaSolicitud` es privado. ¿Qué método Java permi
 private int cantidad;
 ```
 
-- A) `public void setCantidad(int valor) { cantidad = valor; }`
+- A) `public int getCantidad(int cantidad) { return cantidad; }`
 - B) `public int getCantidad() { return 0; }`
-- C) `public void getCantidad() { cantidad = 0; }`
+- C) `public int getCantidad() { return ++cantidad; }`
 - D) `public int getCantidad() { return cantidad; }`
 
 ### 2.3. Pregunta 3
@@ -131,19 +131,19 @@ La compilación y las pruebas arrancan como dos procesos independientes del sist
 
 La tarea HU-04 no satisface la Definition of Done al terminar el Sprint. ¿Qué tratamiento corresponde según Scrum 2020?
 
-- A) Se considera terminada si se ha consumido el tiempo previsto.
-- B) Se elimina definitivamente del Product Backlog.
-- C) Se incorpora al Incremento con una nota de advertencia.
-- D) No forma parte del Incremento; vuelve al Product Backlog para consideración futura.
+- A) No forma parte del Incremento y vuelve al Product Backlog.
+- B) Se retira del Product Backlog y se trata como incidencia.
+- C) Se incorpora al Incremento si el Product Owner lo aprueba.
+- D) Se incorpora al Incremento como trabajo pendiente de verificación.
 
 ### 2.7. Pregunta 7
 
 Según los límites del tablero Kanban, ¿qué debe hacerse antes de incorporar una cuarta tarjeta a la columna En desarrollo, si se mantiene el límite WIP?
 
-- A) Iniciar la cuarta tarjeta porque el límite solo afecta a tareas finalizadas.
-- B) Aumentar automáticamente el límite a cuatro.
-- C) Mover una tarjeta a Terminado sin realizar su trabajo.
-- D) Liberar capacidad en esa columna; no iniciar otra tarjeta mientras esté en el límite.
+- A) Iniciar la cuarta tarjeta y dejarla bloqueada.
+- B) Aumentar el límite de la columna.
+- C) Mover una tarjeta pendiente directamente a Terminado.
+- D) Liberar una posición de En desarrollo antes de iniciar otra.
 
 ### 2.8. Pregunta 8
 
@@ -158,8 +158,8 @@ lineas.stream()
 
 - A) `7`.
 - B) `2`.
-- C) `4`.
-- D) `6`.
+- C) `6`.
+- D) `4`.
 
 ### 2.9. Pregunta 9
 
@@ -174,8 +174,8 @@ En el diagrama UML de clases, ¿qué relación existe entre Notificador y Notifi
 
 Se pretende guardar una `Solicitud` nueva con su colección de líneas vacía. Según el diagrama UML, indique cuántas líneas deben añadirse como mínimo para respetar la multiplicidad.
 
-- A) Una.
-- B) Un número ilimitado obligatorio.
+- A) Tres.
+- B) Una.
 - C) Dos.
 - D) Cero.
 
@@ -183,10 +183,10 @@ Se pretende guardar una `Solicitud` nueva con su colección de líneas vacía. S
 
 ¿Qué implica la composición entre Solicitud y LineaSolicitud, de acuerdo con el modelo definido?
 
-- A) Una línea pertenece simultáneamente a cualquier número de solicitudes.
-- B) Las dos clases son subclases de una interfaz común.
-- C) Una línea pertenece de forma exclusiva a una solicitud compuesta, que controla su ciclo de vida.
-- D) Las líneas no pueden tener atributos propios.
+- A) Cada línea puede pertenecer simultáneamente a varias solicitudes.
+- B) La asociación no impone propiedad exclusiva sobre la línea.
+- C) Cada línea tiene una única solicitud compuesta como propietaria.
+- D) Cada línea puede sustituir a la solicitud por herencia.
 
 ### 2.12. Pregunta 12
 
@@ -220,18 +220,18 @@ En la rama feature/validacion, ¿qué comando muestra los cambios preparados en 
 Si se inicia la canalización del apartado «Integración y entrega continua» y las pruebas unitarias fallan, ¿qué etapas posteriores se ejecutan según las dependencias descritas?
 
 - A) Empaquetado y despliegue, pero no integración.
-- B) Ninguna de las etapas de integración, empaquetado y despliegue.
+- B) Ninguna de las etapas posteriores.
 - C) Solo despliegue.
-- D) Todas, porque el fallo no afecta a jobs dependientes.
+- D) Todas las etapas posteriores.
 
 ### 2.16. Pregunta 16
 
 La canalización deja un artefacto probado listo para producción, pero exige una aprobación manual para desplegarlo allí. ¿Cómo se clasifica la puesta en producción descrita?
 
-- A) Despliegue continuo, porque ya se automatizan las pruebas.
-- B) Entrega continua, porque queda una decisión manual antes de desplegar a producción.
-- C) Solo integración continua, porque un artefacto probado nunca puede considerarse desplegable.
-- D) Despliegue continuo, porque también se ha desplegado automáticamente en pruebas.
+- A) Despliegue continuo.
+- B) Entrega continua.
+- C) Integración continua sin entrega.
+- D) Publicación manual de código fuente.
 
 ### 2.17. Pregunta 17
 
@@ -239,8 +239,8 @@ Para el campo cantidad, cuyo dominio válido es de 1 a 100 inclusive, ¿qué con
 
 - A) 10, 20, 30.
 - B) 0, 1, 100.
-- C) 1, 50, 100.
-- D) 0, 50, 101.
+- C) 0, 50, 101.
+- D) 1, 50, 100.
 
 ### 2.18. Pregunta 18
 
@@ -286,6 +286,6 @@ public static int calcular(int unidades, boolean urgente) {
 Tras corregir el defecto de validación, ¿qué prueba pretende detectar efectos no deseados sobre funcionalidades que antes funcionaban correctamente?
 
 - A) Prueba de regresión.
-- B) Prueba de aceptación exclusivamente.
-- C) Prueba de instalación exclusivamente.
-- D) Prueba de carga exclusivamente.
+- B) Prueba de aceptación.
+- C) Prueba de instalación.
+- D) Prueba de carga.

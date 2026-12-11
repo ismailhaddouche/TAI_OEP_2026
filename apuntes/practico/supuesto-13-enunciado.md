@@ -51,7 +51,7 @@ H1 se estudia con el envío nativo, sin que JavaScript lo intercepte y con contr
 
 La actualización de una reserva usa PUT con `Content-Type: application/json` desde otro origen, sin preflight autorizado en caché. Para el ejemplo F1 se presupone que la respuesta es accesible conforme a CORS y no hay fallos de red.
 
-Se adopta WCAG 2.2 AA como objetivo técnico. La interfaz permite navegar con teclado, mantiene visible el foco y no diferencia los estados solo por el color. Además de las llamadas directas del navegador a la API, existe un formulario autenticado de reserva que se sirve y procesa en el mismo origen del portal, con cookie de sesión. El texto de terceros se debe mostrar sin interpretar como marcado.
+Se adopta WCAG 2.2 AA como objetivo técnico. La interfaz debe ser accesible mediante teclado y tecnologías de apoyo. Además de las llamadas directas del navegador a la API, existe un formulario autenticado de reserva que se sirve y procesa en el mismo origen del portal, con cookie de sesión. El texto de terceros se debe mostrar sin interpretar como marcado.
 
 ## 2. Cuestionario
 
@@ -75,10 +75,10 @@ En H1, ¿qué efecto tiene type="submit" en el botón Buscar?
 <p id="resultado" role="status"></p>
 ```
 
-- A) Impide cualquier envío del formulario.
-- B) Permite iniciar el envío del formulario, sujeto a la validación y a los eventos correspondientes.
-- C) Convierte el botón en un enlace de navegación.
-- D) Reinicia los campos a sus valores iniciales.
+- A) Impide el envío nativo del formulario.
+- B) Activa el envío del formulario, sujeto a validación.
+- C) Navega a una URL sin enviar los campos.
+- D) Restablece los valores iniciales del formulario.
 
 ### 2.2. Pregunta 2
 
@@ -123,7 +123,7 @@ Usa el fragmento C1 de la pregunta 3.
 
 ### 2.5. Pregunta 5
 
-Con un viewport de 600 px de anchura CSS, ¿cuántas columnas explícitas establece C2?
+En C2, se desea mantener tres columnas iguales en pantallas anchas y mostrar dos, también iguales, con un viewport de hasta 640 px. ¿Qué regla debe sustituir a la declaración `grid-template-columns` dentro de la consulta de medios?
 
 ```css
 .catalogo {
@@ -139,10 +139,10 @@ Con un viewport de 600 px de anchura CSS, ¿cuántas columnas explícitas establ
 }
 ```
 
-- A) Ninguna; la cuadrícula se desactiva.
-- B) Dos.
-- C) Tres.
-- D) Una.
+- A) `grid-template-columns: repeat(2, 1fr);`
+- B) `grid-template-columns: 2fr;`
+- C) `grid-template-columns: repeat(3, 1fr);`
+- D) `grid-template-columns: 1fr 2fr;`
 
 ### 2.6. Pregunta 6
 
@@ -164,7 +164,7 @@ p {
 
 - A) `#C00000`.
 - B) `#000000`.
-- C) El navegador elige el color según el tamaño de pantalla.
+- C) El color heredado del elemento padre.
 - D) `#174A9C`.
 
 ### 2.7. Pregunta 7
@@ -187,9 +187,9 @@ console.log(ids);
 ```
 
 - A) `[101, 103, 104]`
-- B) `[102, 103]`
+- B) `[101, 104]`
 - C) `[3, 5]`
-- D) `[101, 104]`
+- D) `[102, 103]`
 
 ### 2.8. Pregunta 8
 
@@ -243,10 +243,10 @@ formulario.addEventListener('submit', event => {
 });
 ```
 
-- A) Desactiva para siempre el botón de envío.
-- B) Cancela la acción predeterminada de envío del formulario sin detener necesariamente la propagación del evento.
-- C) Borra los datos del formulario.
-- D) Impide siempre que otros manejadores reciban el evento.
+- A) Detiene la propagación sin cancelar la acción predeterminada.
+- B) Cancela la acción predeterminada y todos los manejadores posteriores.
+- C) Cancela la acción predeterminada sin detener por sí mismo la propagación.
+- D) Desregistra el manejador del evento `submit`.
 
 ### 2.11. Pregunta 11
 
@@ -309,10 +309,10 @@ async function cargarCitas() {
 }
 ```
 
-- A) response.ok vale true porque se recibió una respuesta.
-- B) response.json() se ejecuta antes de comprobar el estado.
-- C) fetch rechaza necesariamente la promesa por el código 503.
-- D) fetch resuelve con un Response; la comprobación de response.ok provoca el lanzamiento del error previsto.
+- A) Se obtiene un `Response` y la función lanza el error al comprobar `ok`.
+- B) Se ejecuta `response.json()` y se devuelve su resultado.
+- C) La promesa de `fetch` se rechaza por el estado HTTP 503.
+- D) Se devuelve el objeto `Response` directamente.
 
 ### 2.15. Pregunta 15
 
@@ -338,10 +338,10 @@ En H1 se actualiza dinámicamente el texto de un elemento con role="status". ¿Q
 
 Usa el fragmento H1 de la pregunta 1.
 
-- A) Sustituye toda la navegación mediante teclado.
-- B) Hace que el mensaje se anuncie exclusivamente al hacer clic.
-- C) Permite comunicar cambios de estado de forma no intrusiva sin tener que mover el foco al mensaje.
-- D) Obliga a abrir un diálogo modal.
+- A) El mensaje recibe el foco automáticamente.
+- B) El mensaje se anuncia únicamente al pulsar una tecla.
+- C) Los cambios pueden anunciarse sin desplazar el foco.
+- D) El mensaje se abre en una ventana modal.
 
 ### 2.18. Pregunta 18
 
@@ -363,7 +363,7 @@ El sistema heredado exporta un CSV con coma como separador. ¿Cómo debe escribi
 
 ### 2.20. Pregunta 20
 
-¿Qué propiedad de la cookie de sesión impide que JavaScript del documento la lea mediante document.cookie?
+Para que la sesión no sea legible por JavaScript mediante `document.cookie`, manteniendo el envío de la cookie por HTTP cuando proceda, ¿qué atributo debe configurarse?
 
 - A) Secure.
 - B) Path.

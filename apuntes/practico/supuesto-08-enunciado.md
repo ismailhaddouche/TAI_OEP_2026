@@ -55,11 +55,11 @@ classDiagram
     ServicioExpediente ..> Repositorio : utiliza
 ```
 
-El servicio recibe por constructor el contrato `Repositorio`, que admite identificadores positivos válidos. Se estudia separar las operaciones de consulta de las de modificación, para que las vistas de consulta no dependan de la escritura.
+El servicio recibe por constructor el contrato `Repositorio`, que admite identificadores positivos válidos. Las vistas de consulta no requieren operaciones de escritura.
 
 El ciclo de revisión U2 arranca en Borrador. Presentar lleva a Presentado; asignar lleva de Presentado a En revisión. Desde En revisión, devolver lleva a Pendiente de subsanación, y corregir devuelve el expediente a Presentado. Desde En revisión, aceptar o rechazar lleva a Aceptado o Rechazado, respectivamente; desde cualquiera de esos dos estados se puede archivar. Un evento no permitido no cambia el estado. T2 intenta archivar inmediatamente después de presentar. Archivar termina el ciclo modelado, pero no borra el registro.
 
-En MVC, el controlador recibe la petición, llama al servicio y selecciona la vista. En U3 el usuario presenta el expediente y el servicio consulta el repositorio para comprobar autorización, existencia y estado. La interacción se modela con un fragmento UML `alt` tras esa comprobación.
+La aplicación organiza su interfaz de servidor conforme a MVC. En U3 el usuario presenta el expediente y el servicio consulta el repositorio para comprobar autorización, existencia y estado. La interacción se modela con un fragmento UML `alt` tras esa comprobación.
 
 El componente de avisos P1 notifica el cambio de estado de forma síncrona después de la validación. Los suscriptores no lanzan excepciones ni modifican la lista de suscripción. En otro módulo, los formatos HTML y PDF tienen cada uno una pareja compatible de presentador y exportador. El historial de edición debe permitir restaurar borradores sin exponer la representación interna de su estado.
 
@@ -69,7 +69,7 @@ El equipo usa TDD y extrae métodos para eliminar duplicación sin cambiar el co
 
 ### 2.1. Pregunta 1
 
-¿Qué valor decimal sin signo representa el indicador binario 00010110?
+El registro de expedientes conserva un indicador de estado de ocho bits. ¿Qué valor decimal sin signo corresponde a `00010110`?
 
 - A) 16.
 - B) 26.
@@ -81,8 +81,8 @@ El equipo usa TDD y extrae métodos para eliminar duplicación sin cambiar el co
 Según el diagrama U1, ¿qué relación existe entre Expediente y Revisor?
 
 - A) Composición.
-- B) Asociación.
-- C) Generalización.
+- B) Generalización.
+- C) Asociación.
 - D) Realización.
 
 ### 2.3. Pregunta 3
@@ -98,19 +98,19 @@ Según U1, ¿cuántos expedientes puede revisar un Revisor?
 
 Un expediente de U1 ya está asociado a un revisor. Se propone añadirle un segundo revisor sin sustituir el primero. Señale la decisión que respeta la multiplicidad del modelo.
 
-- A) Rechazarlo: un expediente puede tener como máximo un revisor a la vez.
-- B) Aceptarlo: un expediente admite cualquier número de revisores.
-- C) Rechazarlo: los revisores no pueden estar asociados a expedientes presentados.
-- D) Aceptarlo solo si los dos revisores no tienen asignado ningún otro expediente.
+- A) Rechazar la operación, puesto que el expediente admite un único revisor como máximo.
+- B) Aceptar la operación, puesto que la multiplicidad de revisores es ilimitada.
+- C) Aceptar la operación si ambos revisores carecen de otros expedientes.
+- D) Rechazar la operación, puesto que un expediente no puede tener ningún revisor.
 
 ### 2.5. Pregunta 5
 
 ¿Qué estructura resulta adecuada para extraer repetidamente el expediente con mayor prioridad, permitiendo nuevas inserciones?
 
-- A) Cola FIFO sin ordenar.
-- B) Cola de prioridad implementada con un montículo máximo.
+- A) Cola FIFO.
+- B) Cola de prioridad con montículo máximo.
 - C) Pila LIFO.
-- D) Lista enlazada sin ordenar con extracción siempre por la cabeza.
+- D) Cola de prioridad con montículo mínimo.
 
 ### 2.6. Pregunta 6
 
@@ -125,10 +125,10 @@ Un expediente de U1 ya está asociado a un revisor. Se propone añadirle un segu
 
 En U3, tras comprobar el expediente, el servicio distingue el resultado válido del que no supera la comprobación. Indique qué significa el fragmento `alt` empleado para modelarlo.
 
-- A) Dos alternativas de interacción según el resultado de la comprobación.
-- B) Dos interacciones que se ejecutan siempre en paralelo.
-- C) Una repetición obligatoria de ambos caminos.
-- D) Una declaración de herencia entre participantes.
+- A) Selección de un operando según su guarda.
+- B) Ejecución concurrente de los operandos.
+- C) Repetición de un operando según su guarda.
+- D) Inclusión de una interacción reutilizable.
 
 ### 2.8. Pregunta 8
 
@@ -154,16 +154,16 @@ Una implementación de Repositorio rechaza identificadores positivos admitidos p
 
 - A) Abierto/cerrado (OCP).
 - B) Responsabilidad única (SRP).
-- C) Segregación de interfaces (ISP).
-- D) Sustitución de Liskov (LSP).
+- C) Sustitución de Liskov (LSP).
+- D) Segregación de interfaces (ISP).
 
 ### 2.11. Pregunta 11
 
 Con `Repositorio r` inyectado en el servicio, ¿qué cuerpo de método Java respeta el contrato de consulta mostrado en U1 y devuelve el expediente obtenido por identificador?
 
-- A) `return r.guardar(id);`
-- B) `return new Repositorio();`
-- C) `return r.buscar();`
+- A) `return r.buscar(0);`
+- B) `return r.buscar(id + 1);`
+- C) `return r.buscar(id - 1);`
 - D) `return r.buscar(id);`
 
 ### 2.12. Pregunta 12
@@ -218,7 +218,7 @@ n.cambiar("REVISION");
 
 ### 2.14. Pregunta 14
 
-El equipo encapsula la creación de una familia de componentes compatibles de presentación y exportación para cada formato. ¿Qué patrón se ajusta a ese objetivo?
+El equipo necesita crear conjuntamente un presentador y un exportador compatibles para cada formato, sin acoplar el cliente a sus clases concretas. ¿Qué patrón es más adecuado?
 
 - A) Abstract Factory.
 - B) Command.
@@ -239,18 +239,18 @@ El equipo encapsula la creación de una familia de componentes compatibles de pr
 En la arquitectura MVC descrita, ¿qué componente recibe la acción del usuario, invoca el servicio y selecciona la vista?
 
 - A) Controlador.
-- B) Motor de base de datos.
+- B) Modelo.
 - C) Vista.
-- D) Modelo de datos exclusivamente.
+- D) Repositorio.
 
 ### 2.17. Pregunta 17
 
 El equipo extrae un método privado para eliminar duplicación, conservando el comportamiento observable. ¿Cómo se denomina esa técnica?
 
-- A) Prueba de aceptación.
+- A) Reingeniería.
 - B) Refactorización.
-- C) Cambio funcional.
-- D) Reingeniería de requisitos exclusivamente.
+- C) Desarrollo incremental.
+- D) Ingeniería inversa.
 
 ### 2.18. Pregunta 18
 
@@ -274,7 +274,7 @@ La comprobación duplicada se extrajo a un método privado y todavía no se ejec
 
 En T2, ¿qué técnica de pruebas de caja negra permite derivar casos a partir de las transiciones válidas e inválidas de U2?
 
-- A) Análisis estático de tipos.
-- B) Cobertura de sentencias.
-- C) Cobertura de ramas del código fuente.
+- A) Particiones de equivalencia.
+- B) Análisis de valores límite.
+- C) Pruebas basadas en tablas de decisión.
 - D) Pruebas de transición de estados.

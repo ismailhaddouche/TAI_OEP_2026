@@ -60,7 +60,7 @@ erDiagram
     }
 ```
 
-El servicio verifica la identidad y solo recupera fragmentos autorizados. Para el usuario de la unidad 1 se consideran sus documentos con similitud de al menos 0,75. Se admiten hasta dos resultados, ordenados por similitud descendente y, en caso de empate, por identificador ascendente. Los fragmentos no pueden cambiar la política de acceso. El servicio depende del contrato `Generador`; dos adaptadores traducen las llamadas a proveedores distintos. Sin fuentes autorizadas suficientes, se devuelve el estado interno `SIN_FUENTES` y no se invoca al generador.
+El servicio verifica la identidad y solo recupera fragmentos autorizados. Para el usuario de la unidad 1 se consideran sus documentos con similitud de al menos 0,75. Se admiten hasta dos resultados, ordenados por similitud descendente y, en caso de empate, por identificador ascendente. Los fragmentos no pueden cambiar la política de acceso. El servicio depende del contrato `Generador` y admite dos proveedores con interfaces distintas. Sin fuentes autorizadas suficientes, se devuelve el estado interno `SIN_FUENTES` y no se invoca al generador.
 
 Un cliente MCP consulta herramientas autorizadas. La operación `buscar_documento` recibe un argumento `consulta` de tipo cadena. M1 pertenece a una sesión ya inicializada. Las posibles escrituras sensibles exigirían permisos verificados y aprobación explícita. La API HTTP es independiente de MCP y no oculta la existencia de recursos al denegar el acceso.
 
@@ -76,10 +76,10 @@ En la tabla de uso `resumen`, el mes se representa por su primer día y `consult
 
 ¿Qué técnica de IA combina la recuperación de fragmentos documentales con su incorporación al contexto de un modelo generativo?
 
-- A) Ajuste fino supervisado.
-- B) Destilación de modelos.
-- C) RAG.
-- D) Aprendizaje por refuerzo.
+- A) Ajuste fino supervisado (SFT).
+- B) Destilación de conocimiento.
+- C) Generación aumentada por recuperación (RAG).
+- D) Aprendizaje por refuerzo (RL).
 
 ### 2.2. Pregunta 2
 
@@ -120,21 +120,21 @@ resultado = [d[0] for d in ordenados[:2]]
 
 ### 2.4. Pregunta 4
 
-El generador puede devolver un texto vacío. ¿Qué código Python devuelve `SIN_RESPUESTA` si el texto está vacío o solo contiene caracteres de espacio en blanco y, en otro caso, conserva la respuesta original?
+En una función que recibe `texto` como cadena no nula, ¿qué instrucción conserva el texto original si contiene algún carácter distinto de espacio en blanco y devuelve `SIN_RESPUESTA` en caso contrario?
 
 - A) `return texto if texto else 'SIN_RESPUESTA'`
 - B) `return texto.strip() if texto.strip() else texto`
 - C) `return texto if texto.strip() else 'SIN_RESPUESTA'`
-- D) `return texto or 'SIN_RESPUESTA'`
+- D) `return 'SIN_RESPUESTA' if texto.strip() else texto`
 
 ### 2.5. Pregunta 5
 
-El equipo quiere incorporar otra herramienta aprobada al asistente sin cambiar la interfaz que usa su aplicación para descubrir e invocar herramientas. En la arquitectura descrita, señale qué aporta MCP.
+El cliente MCP ya está conectado a una sesión inicializada. ¿Qué método del protocolo solicita el catálogo de herramientas disponibles?
 
-- A) Un modelo común para redefinir las claves primarias del almacén documental.
-- B) Un protocolo común para que la aplicación descubra herramientas expuestas y solicite su invocación.
-- C) Una técnica para ajustar los parámetros del modelo con las consultas de producción.
-- D) Un mecanismo de control de versiones para publicar cambios en el esquema de PostgreSQL.
+- A) `resources/list`.
+- B) `tools/list`.
+- C) `prompts/list`.
+- D) `tools/call`.
 
 ### 2.6. Pregunta 6
 
@@ -163,17 +163,17 @@ En el mensaje M1, ¿qué campo permite correlacionar una respuesta JSON-RPC con 
 
 Antes de calcular la similitud, la consulta une `fragmento f` con `documento d` por la clave foránea. ¿Qué filtro permite recuperar solo fragmentos de documentos de la unidad autorizada?
 
-- A) `WHERE f.id = :unidad_autorizada`.
+- A) `WHERE d.unidad_id = :unidad_autorizada`.
 - B) `WHERE f.documento_id = :unidad_autorizada`.
 - C) `WHERE d.id = :unidad_autorizada`.
-- D) `WHERE d.unidad_id = :unidad_autorizada`.
+- D) `WHERE f.id = :unidad_autorizada`.
 
 ### 2.8. Pregunta 8
 
-El servicio usa un contrato Generador y dos adaptadores que traducen ese contrato a interfaces incompatibles de proveedores. ¿Qué patrón expresa esa adaptación?
+El equipo incorpora un proveedor cuya interfaz no coincide con el contrato `Generador`. ¿Qué patrón permite reutilizarlo sin cambiar el contrato?
 
 - A) Observer.
-- B) Singleton.
+- B) Facade.
 - C) Composite.
 - D) Adapter.
 
@@ -182,9 +182,9 @@ El servicio usa un contrato Generador y dos adaptadores que traducen ese contrat
 Para mostrar una respuesta textual no confiable sin interpretarla como marcado en el elemento HTML destino, ¿qué propiedad es adecuada?
 
 - A) `insertAdjacentHTML`.
-- B) `outerHTML`.
+- B) `textContent`.
 - C) `innerHTML`.
-- D) `textContent`.
+- D) `outerHTML`.
 
 ### 2.10. Pregunta 10
 
@@ -224,10 +224,10 @@ async def consultar():
 
 ¿Qué tipo de procesamiento caracteriza el análisis de totales históricos por mes y unidad sobre el almacén analítico?
 
-- A) OLTP exclusivamente.
-- B) OLAP.
-- C) Paginación de memoria.
-- D) Procesamiento de interrupciones.
+- A) Procesamiento transaccional (OLTP).
+- B) Procesamiento analítico (OLAP).
+- C) Procesamiento de eventos en tiempo real (CEP).
+- D) Procesamiento por lotes (batch).
 
 ### 2.13. Pregunta 13
 
@@ -318,16 +318,16 @@ El equipo ha escrito las pruebas del asistente con pytest. Desde la raíz del pr
 
 Un documento nuevo se incorpora al índice documental, pero el proceso que lo divide en fragmentos todavía no ha empezado. Según el diagrama, ¿es válido guardar ese documento?
 
-- A) No. La relación obliga a crear exactamente un fragmento con el documento.
-- B) No. Todo documento necesita como mínimo dos fragmentos.
-- C) Sí, pero solo si no pertenece a ninguna unidad.
-- D) Sí. El documento puede existir con cero fragmentos.
+- A) No, debe contener exactamente un fragmento.
+- B) No, debe contener al menos un fragmento.
+- C) Sí, puede contener cero fragmentos.
+- D) Sí, si el documento no pertenece a una unidad.
 
 ### 2.20. Pregunta 20
 
-¿Qué criterio de aceptación es más adecuado para comprobar la respuesta cuando no hay documentos autorizados que superen el umbral?
+Se quiere probar la ausencia de fuentes autorizadas. ¿Qué conjunto de entrada permite comprobar que se aplica simultáneamente el filtro de unidad y el umbral de similitud?
 
-- A) Devuelve un error interno 500 en toda consulta sin fuentes.
-- B) Devuelve un estado explícito sin fuentes suficientes y no invoca al generador.
-- C) Reduce automáticamente el umbral hasta recuperar un documento restringido.
-- D) Siempre genera una respuesta afirmativa, aunque carezca de fuentes.
+- A) Dos documentos de la unidad autorizada con similitudes 0,80 y 0,90.
+- B) Un documento de otra unidad con 0,90 y uno autorizado con 0,60.
+- C) Dos documentos autorizados con similitudes 0,75 y 0,80.
+- D) Un documento autorizado con 0,80 y otro de distinta unidad con 0,90.

@@ -44,7 +44,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-La interfaz utiliza UTF-8. La cola de solicitudes pendientes de préstamo se atiende en orden de llegada. El servidor puede usar una misma instancia de servlet para varias peticiones concurrentes. En S1 se supone que llega el parámetro `codigo`. El avisador tiene dos implementaciones CDI con calificadores distintos.
+La interfaz utiliza UTF-8. Las solicitudes pendientes de préstamo deben atenderse en orden de llegada. El servidor puede usar una misma instancia de servlet para varias peticiones concurrentes. En S1 se supone que llega el parámetro `codigo`. El avisador tiene dos implementaciones CDI con calificadores distintos.
 
 Cada préstamo debe referirse a un ejemplar existente y un ejemplar puede no tener préstamos. Los ejemplares 10, 20 y 30 son un portátil, un proyector y una cámara, respectivamente. Los préstamos 101, 102 y 103 corresponden a esos ejemplares en ese orden; 101 y 103 están abiertos y 102 está cerrado. El préstamo 104 corresponde al ejemplar 10 y está cerrado. Las entidades se mapean por campos. P2 consulta en JPQL y enlaza sus parámetros. En la prueba de `merge`, la entidad original está separada, es válida y tiene una versión actual; la transacción está activa.
 
@@ -63,7 +63,7 @@ El servidor almacena un texto en UTF-8. ¿Cuántos bytes ocupa la cadena `A€` 
 
 ### 2.2. Pregunta 2
 
-¿Qué imprime J1 al invocar el método calcular sobre la referencia de tipo Tarifa?
+En el cálculo de una tarifa de préstamo, ¿qué salida produce el fragmento Java J1?
 
 ```java
 abstract class Tarifa {
@@ -90,7 +90,7 @@ System.out.println(t.calcular(10));
 
 ### 2.3. Pregunta 3
 
-¿Qué imprime J2?
+Para clasificar los parámetros recibidos por el servicio, se utiliza la sobrecarga de métodos J2. Indique la salida.
 
 ```java
 static String tipo(Object valor) {
@@ -119,14 +119,14 @@ System.out.println(tipo(5));
 
 ¿Qué estructura abstracta permite atender las solicitudes por orden de entrada?
 
-- A) Árbol de búsqueda ordenado por identificador necesariamente.
+- A) Árbol binario de búsqueda.
 - B) Cola FIFO.
-- C) Conjunto sin orden.
+- C) Conjunto hash.
 - D) Pila LIFO.
 
 ### 2.5. Pregunta 5
 
-¿Qué imprime J3?
+El módulo de avisos filtra identificadores de destinatarios y elimina repeticiones mediante J3. ¿Qué lista se muestra?
 
 ```java
 List<String> datos = List.of("A", "B", "B", "C");
@@ -163,17 +163,17 @@ public class SolicitudServlet extends HttpServlet {
 
 - A) `3`.
 - B) `5`.
-- C) `17`.
-- D) `4`.
+- C) `4`.
+- D) `17`.
 
 ### 2.7. Pregunta 7
 
 El aviso debe seguir enviándose tanto al presentar el préstamo desde un servlet como desde un recurso REST. Según el diagrama, ¿dónde debe quedar la llamada común a Avisador?
 
-- A) En el `EntityManager`.
-- B) Solo en el servlet.
-- C) En la base de datos.
-- D) En el servicio de préstamos.
+- A) En el componente `EntityManager`.
+- B) En el servicio de préstamos.
+- C) En el recurso REST exclusivamente.
+- D) En el componente Servlet exclusivamente.
 
 ### 2.8. Pregunta 8
 
@@ -186,7 +186,7 @@ El equipo usa Maven. ¿Qué comando ejecuta las pruebas unitarias vinculadas a l
 
 ### 2.9. Pregunta 9
 
-Si existen dos implementaciones de Avisador con calificadores diferentes, ¿qué mecanismo selecciona la implementación anotada con @Correo en el punto de inyección C1?
+En C1, ¿qué elemento interviene en la resolución de la dependencia, además del tipo `Avisador`?
 
 ```java
 @Qualifier
@@ -214,10 +214,10 @@ class GestorAvisos {
 }
 ```
 
-- A) La anotación @Id.
-- B) El nombre de la variable por sí solo.
-- C) El calificador CDI @Correo.
-- D) La anotación @Produces de Jakarta REST.
+- A) El nombre del campo de inyección.
+- B) El ámbito `@RequestScoped`.
+- C) El calificador `@Correo`.
+- D) El tipo de retorno de `avisar`.
 
 ### 2.10. Pregunta 10
 
@@ -253,10 +253,10 @@ class Prestamo {
 }
 ```
 
-- A) Ambos lados por igual.
+- A) Prestamo, mediante el atributo ejemplar.
 - B) Ninguno, por tratarse de una relación bidireccional.
 - C) Ejemplar, mediante prestamos.
-- D) Prestamo, mediante el atributo ejemplar.
+- D) Ambos lados por igual.
 
 ### 2.11. Pregunta 11
 
@@ -272,9 +272,9 @@ El servicio de pruebas expone `http://localhost:8080/salud`. ¿Qué comando cons
 Tras ejecutar `Prestamo copia = em.merge(p);` con p separado y válido, ¿qué referencia representa el objeto gestionado retornado?
 
 - A) Ninguna de las dos.
-- B) `p` necesariamente.
-- C) `copia`.
-- D) La referencia al EntityManager.
+- B) Solo `p`.
+- C) Solo `copia`.
+- D) Ambas referencias.
 
 ### 2.13. Pregunta 13
 
@@ -300,10 +300,10 @@ List<Long> ids = em.createQuery(
 
 Usa el fragmento P1 de la pregunta 10.
 
-- A) Permitir detectar modificaciones concurrentes mediante bloqueo optimista.
-- B) Garantizar que nunca haya concurrencia.
-- C) Indicar la versión de Java instalada.
-- D) Generar automáticamente todos los identificadores.
+- A) Detectar actualizaciones concurrentes mediante bloqueo optimista.
+- B) Impedir lecturas concurrentes mediante bloqueo pesimista.
+- C) Controlar la versión del esquema de la base de datos.
+- D) Mantener una secuencia para generar claves primarias.
 
 ### 2.15. Pregunta 15
 
@@ -335,14 +335,14 @@ public class ServicioPrestamo {
 
 ### 2.16. Pregunta 16
 
-¿Qué tipo de bean de sesión resulta apropiado para E1 cuando no debe conservar estado conversacional propio de un cliente entre invocaciones?
+Se quiere mantener información de un asistente de reserva asociada a un cliente concreto entre llamadas al servidor. ¿Qué tipo de bean de sesión resulta apropiado para ese nuevo componente?
 
 Usa el fragmento E1 de la pregunta 15.
 
-- A) `@Stateful`.
-- B) `@WebServlet`.
-- C) `@Entity`.
-- D) `@Stateless`.
+- A) `@Stateless`.
+- B) `@Singleton`.
+- C) `@RequestScoped`.
+- D) `@Stateful`.
 
 ### 2.17. Pregunta 17
 
@@ -380,14 +380,13 @@ public class PrestamoResource {
 
 ### 2.18. Pregunta 18
 
-¿Qué estado HTTP debe devolver el método R1 cuando no existe el préstamo solicitado, según su implementación?
+Se añade al recurso R1 un método que crea un préstamo. Si `uri` es un objeto `java.net.URI` con la dirección del nuevo recurso, ¿qué instrucción devuelve una respuesta HTTP 201 con esa dirección en `Location`?
 
-Usa el fragmento R1 de la pregunta 17.
 
-- A) 200.
-- B) 201.
-- C) 500.
-- D) 404.
+- A) `return Response.ok(uri).build();`
+- B) `return Response.created(uri).build();`
+- C) `return Response.accepted(uri).build();`
+- D) `return Response.noContent().build();`
 
 ### 2.19. Pregunta 19
 
@@ -402,9 +401,9 @@ Usa el fragmento E1 de la pregunta 15.
 
 ### 2.20. Pregunta 20
 
-¿Qué biblioteca usaría el equipo para probar `ServicioPrestamo` con anotaciones `@Test` y aserciones `assertEquals` en Java?
+En una prueba JUnit Jupiter, se quiere comprobar que `servicio.contarAbiertos()` devuelve 2. Con `Assertions` importada, ¿qué instrucción es correcta?
 
-- A) Jakarta Persistence.
-- B) Maven Compiler Plugin.
-- C) JAX-RS.
-- D) JUnit Jupiter.
+- A) `Assertions.assertFalse(servicio.contarAbiertos() == 2);`
+- B) `Assertions.assertNotEquals(2, servicio.contarAbiertos());`
+- C) `Assertions.assertNull(servicio.contarAbiertos());`
+- D) `Assertions.assertEquals(2, servicio.contarAbiertos());`

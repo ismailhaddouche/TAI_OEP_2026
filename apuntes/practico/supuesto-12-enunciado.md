@@ -52,7 +52,7 @@ La tabla `auditoria` empieza vacía. Tiene una clave primaria `id` de tipo `int 
 
 ### Operaciones de persistencia
 
-Q3 se confirma correctamente y puede afectar a una versión ya `PUBLICADA`. El procedimiento `dbo.ListarVersiones` recibe un parámetro `@documento_id INT` y lista las versiones del documento por número. Se quiere añadir al repositorio un componente que conserve su interfaz, mida la duración de cada operación y delegue en el original. El contexto EF Core se comparte dentro de una petición, no entre peticiones distintas.
+Q3 se confirma correctamente y puede afectar a una versión ya `PUBLICADA`. El procedimiento `dbo.ListarVersiones` recibe un parámetro `@documento_id INT` y lista las versiones del documento por número. Se quiere añadir al repositorio un componente que conserve su interfaz, mida la duración de cada operación y delegue en el original. El repositorio y la capa de negocio se resuelven desde el contenedor de dependencias en cada petición.
 
 El catálogo X1 no usa espacios de nombres de aplicación y se quiere validar que `numero` sea un entero positivo. El adaptador usa la vinculación SOAP 1.2 para WSDL 1.1. Las pruebas de persistencia usan un SQL Server aislado con los disparadores y restricciones reales del caso. Al procesar XML de terceros no se necesitan DTD ni entidades externas.
 
@@ -63,9 +63,9 @@ El catálogo X1 no usa espacios de nombres de aplicación y se quiere validar qu
 ¿Qué componente de .NET ejecuta el código intermedio CIL y proporciona servicios como la gestión de memoria?
 
 - A) CLR.
-- B) ASP.NET Core MVC.
-- C) NuGet.
-- D) SQL Server.
+- B) CTS.
+- C) CLS.
+- D) CIL.
 
 ### 2.2. Pregunta 2
 
@@ -91,21 +91,21 @@ public class Programa
 }
 ```
 
-- A) 10
+- A) 6
 - B) 8
-- C) 6
+- C) 10
 - D) 12
 
 ### 2.3. Pregunta 3
 
-¿Qué tipo tiene la variable total del programa P1?
+En el programa P1 se quiere permitir que `total` represente tanto un número entero como la ausencia de valor. ¿Qué tipo C# debe declararse para ese propósito?
 
 Usa el programa P1 de la pregunta 2.
 
-- A) int
-- B) int?
-- C) double
-- D) string
+- A) `int?`.
+- B) `int`.
+- C) `double`.
+- D) `string`.
 
 ### 2.4. Pregunta 4
 
@@ -141,9 +141,9 @@ public class Programa
 ```
 
 - A) null
-- B) Informe
+- B) Se produce un error de compilación.
 - C) Documento
-- D) Se produce un error de compilación.
+- D) Informe
 
 ### 2.5. Pregunta 5
 
@@ -158,10 +158,10 @@ Si el sistema necesita envolver un repositorio existente para registrar el tiemp
 
 Según el diagrama, una petición llega por la API HTTP o por el adaptador SOAP y termina consultando el repositorio. ¿Qué duración de EF Core permite compartir el contexto entre repositorio y servicio dentro de esa petición, sin compartirlo con otra?
 
-- A) `Singleton` para toda la aplicación.
-- B) `Transient`, con una instancia nueva en cada resolución.
-- C) Una instancia estática por controlador.
-- D) `Scoped` (por ámbito de petición).
+- A) `Singleton`.
+- B) `Transient`.
+- C) Instancia estática compartida.
+- D) `Scoped`.
 
 ### 2.7. Pregunta 7
 
@@ -230,10 +230,10 @@ WHERE documento_id = 1;
 
 ¿Qué instrucción de Transact-SQL ejecuta el procedimiento almacenado descrito en el apartado «Operaciones de persistencia» para el documento 2?
 
-- A) SELECT dbo.ListarVersiones(2);
-- B) CALL dbo.ListarVersiones(2);
-- C) RUN dbo.ListarVersiones 2;
-- D) EXEC dbo.ListarVersiones @documento_id = 2;
+- A) `SELECT dbo.ListarVersiones(2);`
+- B) `EXEC dbo.ListarVersiones @documento_id = 2;`
+- C) `EXEC dbo.ListarVersiones @version_id = 2;`
+- D) `CALL dbo.ListarVersiones(2);`
 
 ### 2.11. Pregunta 11
 
@@ -272,12 +272,12 @@ Usa el documento X1 de la pregunta 11.
 
 ### 2.13. Pregunta 13
 
-¿Qué tecnología permite especificar que el atributo numero de version debe ser un entero positivo y validar el XML frente a esa regla?
+Para validar el atributo XML `numero`, obligatorio y estrictamente positivo, ¿qué declaración de XML Schema 1.0 es adecuada?
 
-- A) CSS.
-- B) XSD.
-- C) WSDL por sí solo.
-- D) JSON Pointer.
+- A) `<xs:attribute name="numero" type="xs:nonNegativeInteger" use="required"/>`
+- B) `<xs:attribute name="numero" type="xs:positiveInteger" use="required"/>`
+- C) `<xs:attribute name="numero" type="xs:positiveInteger" use="optional"/>`
+- D) `<xs:attribute name="numero" type="xs:integer" use="required"/>`
 
 ### 2.14. Pregunta 14
 
@@ -320,10 +320,10 @@ El contrato de J1 exige que `publicado` sea booleano sin conversiones implícita
 }
 ```
 
-- A) Como un booleano: las comillas no cambian el tipo JSON.
-- B) Como nulo: es una representación alternativa de `null`.
+- A) Como un booleano con valor verdadero.
+- B) Como un valor nulo.
 - C) Como un número equivalente a 1.
-- D) Como una cadena, por lo que no cumple el contrato.
+- D) Como una cadena incompatible con el contrato.
 
 ### 2.16. Pregunta 16
 
@@ -348,12 +348,12 @@ En el mensaje SOAP S1, ¿qué elemento contiene la operación de aplicación Obt
 
 ### 2.17. Pregunta 17
 
-El almacén debe comprimir la imagen de una página digitalizada sin perder datos de píxel. Entre las opciones disponibles, seleccione la que usa compresión sin pérdida.
+Una página se digitaliza como imagen RGB de 24 bits con más de 256 colores. ¿Qué formato permite comprimirla conservando exactamente los valores de todos los píxeles?
 
 - A) PNG.
-- B) JPEG basal con calidad máxima.
-- C) BMP sin compresión.
-- D) PDF que conserva la imagen como JPEG basal.
+- B) JPEG basal.
+- C) GIF de 256 colores.
+- D) WebP con compresión con pérdida.
 
 ### 2.18. Pregunta 18
 
@@ -377,7 +377,7 @@ El equipo usa .NET y quiere iniciar en las pruebas una instancia desechable de S
 
 ¿Qué medida reduce el riesgo de ataques XXE cuando se analiza XML de terceros y no se necesitan DTD ni entidades externas?
 
-- A) Sustituir el analizador XML por expresiones regulares.
-- B) Aceptar todas las entidades externas y validar después.
-- C) Prohibir el procesamiento de DTD y deshabilitar la resolución de entidades externas en el analizador.
-- D) Confiar únicamente en la extensión .xml.
+- A) Deshabilitar la validación del esquema, manteniendo las entidades externas.
+- B) Permitir DTD externas y limitar la longitud de los nombres.
+- C) Deshabilitar DTD y resolución de entidades externas.
+- D) Limitar el tamaño del XML manteniendo la resolución de entidades externas.

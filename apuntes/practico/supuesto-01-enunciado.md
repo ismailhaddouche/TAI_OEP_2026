@@ -20,9 +20,9 @@ Las claves foráneas del diagrama son obligatorias; la tabla auxiliar `revision`
 
 **Productos (precio; stock).** 10, Carpeta (10 €; 20); 20, Tóner (30 €; 15); 30, Caja (10 €; 25); 40, Cable (20 €; 12).
 
-**Líneas (producto × cantidad).** Pedido 101: 10 × 2 y 20 × 1; 102: 20 × 1; 103: 10 × 2; 104: 10 × 2, 30 × 2 y 40 × 1. En `revision`, la fila 1 referencia a la unidad 1 y la fila 2 tiene `unidad_id = NULL`.
+**Líneas (producto × cantidad).** Pedido 101: 10 × 2 y 20 × 1; 102: 20 × 1; 103: 10 × 2; 104: 10 × 2, 30 × 2 y 40 × 1. La tabla `revision` contiene dos filas: la 1 referencia a la unidad 1 y la 2 tiene `unidad_id = NULL`.
 
-La vista ordinaria `v_pedidos_aprobados` muestra `id` y `unidad_id` de los pedidos aprobados. T1 se ejecuta sin errores ni escrituras concurrentes. En Oracle las columnas son equivalentes y los objetos ya están creados; los identificadores generados no colisionan. La barra final de los fragmentos Oracle es un separador de SQL*Plus.
+T1 se ejecuta sin errores ni escrituras concurrentes. En Oracle las columnas son equivalentes y los objetos ya están creados; los identificadores generados no colisionan. La barra final de los fragmentos Oracle es un separador de SQL*Plus.
 
 ## 2. Cuestionario
 
@@ -39,36 +39,36 @@ Al revisar el listado de pedidos, el SGBD compara planes con distintos órdenes 
 
 La aplicación registra y confirma altas individuales, con actualizaciones frecuentes de existencias. Clasifique la carga habitual de ese módulo.
 
-- A) Análisis multidimensional de datos históricos.
-- B) Carga periódica de un almacén mediante ETL.
+- A) Procesamiento analítico en línea (OLAP).
+- B) Procesamiento por lotes (batch).
 - C) Procesamiento de transacciones en línea (OLTP).
-- D) Reprocesamiento masivo por lotes de pedidos ya cerrados.
+- D) Procesamiento de extracción, transformación y carga (ETL).
 
 ### 2.3. Pregunta 3
 
-Para versionar y ejecutar en orden los cambios de esquema de PostgreSQL, ¿qué herramienta es la más adecuada?
+¿Qué herramienta está especializada en ejecutar migraciones versionadas de esquema y registrar las aplicadas a PostgreSQL?
 
 - A) Flyway.
-- B) pgAdmin Query Tool.
-- C) Grafana.
-- D) JMeter.
+- B) pgAdmin.
+- C) DBeaver.
+- D) Hibernate ORM.
 
 ### 2.4. Pregunta 4
 
 ¿Cuál es la clave candidata de la relación inicial R, atendiendo exclusivamente a las dependencias funcionales indicadas?
 
 - A) pedido_id.
-- B) (unidad_id, producto_id).
+- B) (pedido_id, producto_id).
 - C) producto_id.
-- D) (pedido_id, producto_id).
+- D) (unidad_id, producto_id).
 
 ### 2.5. Pregunta 5
 
-¿Cuál es la primera forma normal que R incumple debido a las dependencias parciales respecto de su clave compuesta?
+Atendiendo a los atributos atómicos y las dependencias de R, ¿cuál es la primera forma normal que no satisface?
 
 - A) Primera forma normal (1FN).
-- B) Ninguna: ya está en 3FN.
-- C) Solo cuarta forma normal (4FN).
+- B) Tercera forma normal (3FN).
+- C) Forma normal de Boyce-Codd (FNBC).
 - D) Segunda forma normal (2FN).
 
 ### 2.6. Pregunta 6
@@ -84,10 +84,10 @@ Para versionar y ejecutar en orden los cambios de esquema de PostgreSQL, ¿qué 
 
 Según el modelo lógico, ¿qué restricción evita dos líneas del mismo producto dentro de un mismo pedido sin impedir que ese producto aparezca en otros pedidos?
 
-- A) Clave primaria formada solo por producto_id en linea.
-- B) UNIQUE (pedido_id) en linea.
-- C) Clave primaria compuesta (pedido_id, producto_id) en linea.
-- D) Clave foránea de cantidad a producto.id.
+- A) `PRIMARY KEY (producto_id)`.
+- B) `UNIQUE (pedido_id)`.
+- C) `PRIMARY KEY (pedido_id, producto_id)`.
+- D) `UNIQUE (pedido_id, cantidad)`.
 
 ### 2.8. Pregunta 8
 
@@ -105,10 +105,10 @@ WHERE NOT EXISTS (
 ORDER BY u.id;
 ```
 
-- A) 2, 3, 4.
+- A) 2, 4.
 - B) 4 únicamente.
 - C) 1, 3.
-- D) 2, 4.
+- D) 2, 3, 4.
 
 ### 2.9. Pregunta 9
 
@@ -129,7 +129,7 @@ ORDER BY u.id;
 
 ### 2.10. Pregunta 10
 
-¿Qué valor devuelve Q3 para el pedido 101?
+Al calcular los importes de los pedidos mediante Q3, ¿cuál es el importe correspondiente al pedido 101?
 
 ```sql
 SELECT l.pedido_id, SUM(l.cantidad * p.precio) AS importe
@@ -141,8 +141,8 @@ ORDER BY l.pedido_id;
 
 - A) 60.
 - B) 30.
-- C) 70.
-- D) 50.
+- C) 50.
+- D) 70.
 
 ### 2.11. Pregunta 11
 
@@ -164,7 +164,7 @@ ORDER BY l.pedido_id;
 
 ### 2.12. Pregunta 12
 
-¿Qué devuelve Q5, en el orden indicado?
+Para comprobar qué productos se repiten en dos pedidos, se ejecuta Q5. Indique los identificadores obtenidos, en el orden establecido.
 
 ```sql
 SELECT producto_id FROM linea WHERE pedido_id = 101
@@ -190,9 +190,9 @@ ORDER BY id;
 ```
 
 - A) 2 y 4.
-- B) Todas las unidades.
+- B) Ninguna.
 - C) 4 únicamente.
-- D) Ninguna.
+- D) Todas las unidades.
 
 ### 2.14. Pregunta 14
 
@@ -300,11 +300,11 @@ END;
 
 ### 2.19. Pregunta 19
 
-Antes de aplicar la migración de pedidos en PostgreSQL, ¿qué utilidad genera un volcado lógico de una base de datos?
+Durante una migración se quiere comprobar desde una terminal si el servidor PostgreSQL acepta conexiones. ¿Qué utilidad específica proporciona esa comprobación?
 
 - A) `pg_restore`.
-- B) `pg_dump`.
-- C) `pg_isready`.
+- B) `pg_isready`.
+- C) `pg_dump`.
 - D) `pg_basebackup`.
 
 ### 2.20. Pregunta 20

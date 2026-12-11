@@ -62,11 +62,11 @@ erDiagram
 
 La importación de líneas de material en CSV usa coma como delimitador, comillas dobles para campos con comas y una primera fila de cabecera. La línea de datos es `101,"Cable, adaptador",3`. Los identificadores binarios se exportan en Base64 estándar con relleno y sin saltos de línea. El alta de una solicitud y su anotación de auditoría se confirman juntas o se revierten ambas en una única transacción.
 
-Se analiza el envío nativo del formulario sin intervención de JavaScript. El servidor obtiene la unidad real de la identidad autenticada. H2 pertenece a otro formulario. Los paneles de C1 ocupan una sola línea de 500 px de anchura interior, sin márgenes, rellenos, bordes ni restricciones adicionales. En J2 las dos promesas se resuelven normalmente. El controlador PDO admite parámetros nombrados y recibe un código previamente validado.
+Se analiza el envío nativo del formulario sin intervención de JavaScript. El servidor obtiene la unidad real de la identidad autenticada. Los paneles de C1 ocupan una sola línea de 500 px de anchura interior, sin márgenes, rellenos, bordes ni restricciones adicionales. En J2 las dos promesas se resuelven normalmente. El controlador PDO admite parámetros nombrados y recibe un código previamente validado.
 
 Para XPath 1.0 se asocia el prefijo `d` a `urn:ejemplo:tramites`. X3 transforma X1 y separa los identificadores por coma y espacio.
 
-Tras un POST confirmado, el portal redirige con 303 y `Location` a la consulta del justificante. En la API independiente, un tipo de contenido no admitido recibe 415; el alta solo acepta JSON. La consulta del justificante devuelve 200 si existe y 404 si no existe.
+Tras un POST confirmado, el portal redirige con 303 y `Location` a la consulta del justificante. En la API independiente, el alta solo admite JSON como formato de petición. La consulta del justificante devuelve 200 si existe y 404 si no existe.
 
 En un formulario, el error de validación solo se indica con un borde rojo, sin identificar ni describir el error en texto. El equipo usa WCAG 2.2 como referencia. T1 inicia un alta en el navegador y comprueba la redirección y la consulta del justificante guardado en la base de datos.
 
@@ -104,26 +104,13 @@ Al enviar H1 de forma nativa, ¿qué ocurre con los campos codigo y unidad?
 
 ### 2.3. Pregunta 3
 
-¿Qué elementos de H2 permiten identificar programáticamente el grupo de opciones de modalidad y su denominación?
+Se quiere completar el formulario de elección de modalidad con un grupo de controles de radio y una leyenda común. ¿Qué pareja de elementos HTML proporciona esa estructura?
 
-```html
-<fieldset>
-  <legend>Modalidad</legend>
-  <label>
-    <input type="radio" name="modo" value="web" checked>
-    Electrónica
-  </label>
-  <label>
-    <input type="radio" name="modo" value="presencial">
-    Presencial
-  </label>
-</fieldset>
-```
 
-- A) ol y li.
-- B) section y footer.
-- C) fieldset y legend.
-- D) div y span sin atributos.
+- A) `section` y `h2`.
+- B) `details` y `summary`.
+- C) `fieldset` y `legend`.
+- D) `div` y `label`.
 
 ### 2.4. Pregunta 4
 
@@ -168,7 +155,7 @@ En el registro CSV del apartado «Modelo relacional y datos», ¿cuántos campos
 
 ### 2.6. Pregunta 6
 
-¿Qué valor muestra J1?
+El portal mantiene un contador de operaciones mediante una clausura de JavaScript. Indique la salida de J1.
 
 ```javascript
 function crearContador() {
@@ -184,9 +171,9 @@ console.log(contar(3), contar(2));
 ```
 
 - A) `7 7`.
-- B) `2 2`.
+- B) `5 7`.
 - C) `5 5`.
-- D) `5 7`.
+- D) `2 2`.
 
 ### 2.7. Pregunta 7
 
@@ -203,10 +190,10 @@ Promise.all([a, b]).then(resultado => {
 });
 ```
 
-- A) `[20]`.
+- A) `[10, 20]`.
 - B) `[10]`.
 - C) `[20, 10]`.
-- D) `[10, 20]`.
+- D) `[20]`.
 
 ### 2.8. Pregunta 8
 
@@ -261,10 +248,10 @@ $stmt->execute(["codigo" => $codigo]);
 $filas = $stmt->fetchAll(PDO::FETCH_ASSOC);
 ```
 
-- A) El método GET del formulario.
-- B) La consulta preparada con un parámetro de valor enlazado.
-- C) El encabezado Content-Type de la respuesta.
-- D) La conversión de la respuesta a JSON.
+- A) La validación del código en el formulario.
+- B) La consulta preparada con un parámetro enlazado.
+- C) La recuperación de filas con `PDO::FETCH_ASSOC`.
+- D) La selección de las columnas `id` y `estado`.
 
 ### 2.11. Pregunta 11
 
@@ -388,21 +375,21 @@ En el navegador, ¿qué panel de las herramientas de desarrollo permite comproba
 
 ### 2.17. Pregunta 17
 
-¿Qué código devuelve la API si recibe una petición con `Content-Type: application/xml` en un endpoint que solo acepta `application/json`, según el contrato?
+En el endpoint de alta, ¿qué estado HTTP debe devolver el servidor al rechazar `application/xml` por no ser un formato de petición admitido?
 
-- A) 415 Unsupported Media Type.
+- A) 400 Bad Request.
 - B) 406 Not Acceptable.
 - C) 409 Conflict.
-- D) 404 Not Found.
+- D) 415 Unsupported Media Type.
 
 ### 2.18. Pregunta 18
 
 El portal detecta un código no válido e indica el error con un borde rojo. ¿Qué cambio satisface el criterio WCAG 2.2 3.3.1 para ese error, si se quiere conservar el borde?
 
-- A) Cambiar el color rojo por otro que contraste mejor con el fondo.
-- B) Hacer que el borde sea más grueso y llevar el foco al formulario sin añadir texto.
-- C) Añadir a la página un título que diga «Formulario de solicitudes».
-- D) Identificar el campo afectado y describir el error en texto, por ejemplo «Código: introduzca seis caracteres».
+- A) Cambiar el borde a un color de mayor contraste.
+- B) Aumentar el grosor del borde y mover el foco al formulario.
+- C) Añadir un mensaje general sin identificar el campo ni el error.
+- D) Identificar el campo afectado y describir el error en texto.
 
 ### 2.19. Pregunta 19
 

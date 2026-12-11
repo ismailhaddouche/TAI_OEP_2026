@@ -57,7 +57,7 @@ El vector ordenado de B1 es `[5, 9, 14, 22, 31, 48]`. El acceso por índice tien
 
 ### 2.1. Pregunta 1
 
-Se han añadido S101, S102, S103 y S104 por orden de llegada. ¿Qué muestra Java al ejecutar este código?
+El módulo de atención elimina dos solicitudes ya tramitadas de la cola. ¿Qué identificador imprime el código Java?
 
 ```java
 var cola = new ArrayDeque<>(List.of("S101", "S102", "S103", "S104"));
@@ -73,7 +73,7 @@ System.out.println(cola.peekFirst());
 
 ### 2.2. Pregunta 2
 
-Tras cargar el historial Java con C1, C2 y C3 en ese orden, se hace un `pop()`, se registra C4 con `push("C4")` y se vuelve a hacer `pop()`. Señale los valores devueltos por las dos extracciones.
+El historial usa un `Deque<String>` inicialmente vacío como pila; se introducen C1, C2 y C3 mediante `push`, en ese orden. Tras hacer `pop()`, `push("C4")` y `pop()`, ¿qué valores devuelven las extracciones?
 
 - A) `C3`, `C4`.
 - B) `C1`, `C2`.
@@ -91,7 +91,7 @@ Si se utiliza una cola de prioridad que extrae el menor valor numérico y conser
 
 ### 2.4. Pregunta 4
 
-En C se quiere insertar `nuevo` delante de `cabeza` sin perder los nodos anteriores. ¿Qué secuencia de asignaciones lo consigue?
+En C se quiere insertar al principio de la lista el nodo válido `nuevo`, no enlazado aún, conservando el resto de la lista. `cabeza` puede ser nulo. ¿Qué secuencia de asignaciones lo consigue?
 
 - A) `cabeza = nuevo; nuevo->sig = cabeza;`
 - B) `nuevo->sig = NULL; cabeza = nuevo;`
@@ -112,9 +112,9 @@ void listar(Nodo n) {
 ```
 
 - A) `50 30 20 40 70 60 80`.
-- B) `80 70 60 50 40 30 20`.
+- B) `20 30 40 50 60 70 80`.
 - C) `20 40 30 60 80 70 50`.
-- D) `20 30 40 50 60 70 80`.
+- D) `80 70 60 50 40 30 20`.
 
 ### 2.6. Pregunta 6
 
@@ -183,17 +183,17 @@ fin funcion
 
 - A) -1.
 - B) 5.
-- C) 3.
-- D) 4.
+- C) 4.
+- D) 3.
 
 ### 2.9. Pregunta 9
 
-Para comprobar cómo cambian los índices de B1 durante una ejecución Python, ¿qué comando inicia el programa bajo el depurador integrado?
+El módulo Python debe localizar una solicitud por su identificador en un diccionario `solicitudes`, devolviendo `None` si no existe sin modificarlo. ¿Qué expresión es correcta?
 
-- A) `python -m pip show busqueda`.
-- B) `python -m pdb busqueda.py`.
-- C) `python -m compileall busqueda.py`.
-- D) `python -m venv busqueda.py`.
+- A) `solicitudes[id]`
+- B) `solicitudes.get(id)`
+- C) `solicitudes.setdefault(id, None)`
+- D) `solicitudes.pop(id, None)`
 
 ### 2.10. Pregunta 10
 
@@ -206,22 +206,22 @@ for i in range(len(v) - 1):
 ```
 
 - A) `[1, 2, 4, 5]`.
-- B) `[2, 4, 1, 5]`.
+- B) `[5, 4, 2, 1]`.
 - C) `[2, 5, 4, 1]`.
-- D) `[5, 4, 2, 1]`.
+- D) `[2, 4, 1, 5]`.
 
 ### 2.11. Pregunta 11
 
-Desde el directorio del programa Java, ¿qué comando compila `Ejemplo.java` y genera los archivos `.class` sin ejecutar el programa?
+Se desarrolla un método Java que recibe una lista de solicitudes con `getPrioridad()` y devuelve el número de solicitudes con prioridad 1. ¿Qué expresión devuelve un `long` con ese resultado?
 
-- A) `java Ejemplo.java`.
-- B) `javac Ejemplo.java`.
-- C) `jar --list --file Ejemplo.java`.
-- D) `javadoc Ejemplo.java`.
+- A) `solicitudes.stream().map(s -> s.getPrioridad()).count()`
+- B) `solicitudes.stream().filter(s -> s.getPrioridad() == 1).count()`
+- C) `solicitudes.stream().filter(s -> s.getPrioridad() != 1).count()`
+- D) `solicitudes.stream().mapToInt(s -> s.getPrioridad()).sum()`
 
 ### 2.12. Pregunta 12
 
-¿Qué imprime el programa C1?
+El módulo C actualiza un contador de solicitudes mediante parámetros. ¿Qué salida produce C1?
 
 ```c
 #include <stdio.h>
@@ -250,7 +250,7 @@ int main(void)
 
 ### 2.13. Pregunta 13
 
-¿Qué imprime el programa C2?
+El módulo calcula un valor entero de control mediante C2. ¿Qué imprime?
 
 ```c
 #include <stdio.h>
@@ -291,18 +291,18 @@ int R1(int n)
 
 ### 2.15. Pregunta 15
 
-Para depurar R1 se registra el valor de `n` al entrar en cada llamada. Al ejecutar `R1(4)`, señale la secuencia completa registrada, incluido el caso base.
+Si se desea evitar la recursividad de R1 manteniendo su resultado para `n >= 0` y sin desbordamientos, ¿qué cuerpo de función C es equivalente?
 
 Usa la función R1 de la pregunta 14.
 
-- A) `4, 3, 2, 1, 0`.
-- B) `4, 3, 2, 1`.
-- C) `0, 1, 2, 3, 4`.
-- D) `4, 2, 0`.
+- A) `int s = 0; for (int i = 0; i < n; ++i) s += i; return s;`
+- B) `int s = 1; for (int i = 1; i <= n; ++i) s += i; return s;`
+- C) `int s = 0; for (int i = 1; i <= n; ++i) s += i; return s;`
+- D) `int s = 0; for (int i = 1; i <= n; ++i) s += n; return s;`
 
 ### 2.16. Pregunta 16
 
-¿Qué imprime el programa Java J1?
+La aplicación mantiene una lista de identificadores pendientes. ¿Qué imprime J1 después de las operaciones de alta y baja?
 
 ```java
 import java.util.ArrayList;
@@ -331,7 +331,7 @@ public class Ejemplo {
 
 ### 2.17. Pregunta 17
 
-¿Qué salida produce el programa Java J2?
+Para identificar solicitudes con el mismo código se comparan dos cadenas en Java. ¿Qué salida produce J2?
 
 ```java
 public class Ejemplo {
@@ -346,14 +346,14 @@ public class Ejemplo {
 }
 ```
 
-- A) `true false`.
-- B) `false true`.
+- A) `false true`.
+- B) `true false`.
 - C) `false false`.
 - D) `true true`.
 
 ### 2.18. Pregunta 18
 
-¿Qué imprime el fragmento Python P1?
+Al preparar una copia de la lista de prioridades, se ejecuta P1. ¿Qué salida se obtiene?
 
 ```python
 a = [1, 3, 2]
@@ -370,7 +370,7 @@ print(a, b)
 
 ### 2.19. Pregunta 19
 
-¿Qué imprime el fragmento Python P2?
+El módulo de estadísticas cuenta apariciones por identificador mediante P2. ¿Qué diccionario muestra?
 
 ```python
 solicitudes = [101, 102, 101]

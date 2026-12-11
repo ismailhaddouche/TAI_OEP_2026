@@ -54,7 +54,7 @@ El alta `POST /api/incidencias` acepta la petición para procesarla más adelant
 
 La incidencia y su evento se guardan en la misma transacción local. El publicador envía después los eventos pendientes al broker. En `outbox`, E1 de I1 y E3 de I3 siguen pendientes; E2 de I2 está publicado. La clave de `incidencia` es `id`; la de `outbox`, `evento_id`. La tabla `procesado` tiene una clave compuesta no diferible y válida como objetivo de conflicto; `recibido_en` es solo una marca temporal. En Q2 ya existe el par `(notificador, E1)`. Antes de T1 no existen I4 ni E4.
 
-En C1 el servicio devuelve la entrada de Redis si existe. Si falta, consulta MongoDB, guarda el resultado con una expiración y lo devuelve. Invalida la entrada tras actualizar con éxito la proyección. En R1 se ejecuta `SET precarga:I3 pendiente NX EX 60`. La clave ya tiene un valor y una caducidad; no expira durante la prueba.
+En C1 el servicio devuelve la entrada de Redis si existe. Si falta, consulta MongoDB, guarda el resultado con una expiración y lo devuelve. Tras actualizar con éxito la proyección se debe impedir que las consultas posteriores devuelvan el valor obsoleto. En R1 se ejecuta `SET precarga:I3 pendiente NX EX 60`. La clave ya tiene un valor y una caducidad; no expira durante la prueba.
 
 El broker puede entregar un evento más de una vez. El consumidor registra la marca de procesamiento y aplica el cambio dentro de la misma transacción; si la marca ya existe, omite el cambio.
 
@@ -78,9 +78,9 @@ T2 usa PostgreSQL, el broker y el consumidor reales de laboratorio, sin navegado
 ¿Qué componente constituye el punto de entrada común que encamina las peticiones del cliente hacia los servicios correspondientes?
 
 - A) Repositorio de persistencia.
-- B) Consumidor de eventos.
+- B) API Gateway.
 - C) Broker de mensajes.
-- D) API Gateway.
+- D) Consumidor de eventos.
 
 ### 2.3. Pregunta 3
 
@@ -95,10 +95,10 @@ La API admite un alta y devuelve un identificador para consultar su evolución. 
 
 ¿Qué propiedad de HTTP caracteriza a PUT cuando se repite una petición idéntica?
 
-- A) Seguridad semántica: nunca modifica recursos.
-- B) Obligación de devolver siempre el mismo código de estado.
-- C) Ausencia obligatoria de cuerpo en la petición.
-- D) Idempotencia respecto al efecto pretendido sobre el servidor.
+- A) Es un método seguro que no pretende modificar recursos.
+- B) Devuelve el mismo estado HTTP en todas las repeticiones.
+- C) Es idempotente respecto al efecto pretendido en el servidor.
+- D) No permite una representación en el cuerpo de la petición.
 
 ### 2.5. Pregunta 5
 
@@ -182,7 +182,7 @@ ON CONFLICT (consumidor, evento_id) DO NOTHING;
 ```
 
 - A) 1.
-- B) Se elimina la fila existente.
+- B) Se produce un error por duplicidad.
 - C) 0.
 - D) 2.
 
@@ -211,28 +211,28 @@ COMMIT;
 
 ¿Qué comportamiento tiene SET en R1 si la clave ya existe y todavía no ha caducado?
 
-- A) Sustituye el valor y fija 60 segundos.
-- B) Incrementa su valor en 60.
-- C) Borra la clave existente.
-- D) No sustituye el valor existente ni reinicia su caducidad.
+- A) Conserva el valor y la caducidad.
+- B) Conserva el valor y renueva la caducidad.
+- C) Sustituye el valor y conserva la caducidad.
+- D) Sustituye el valor y renueva la caducidad.
 
 ### 2.11. Pregunta 11
 
 ¿Qué patrón de acceso a caché describe el flujo C1, en el que la aplicación consulta primero la caché y recurre a la persistencia si no encuentra la entrada?
 
-- A) Write-Through exclusivamente.
+- A) Write-Through.
 - B) Cache-Aside.
-- C) Circuit Breaker.
-- D) Event Sourcing.
+- C) Write-Behind.
+- D) Read-Through.
 
 ### 2.12. Pregunta 12
 
-MongoDB ya contiene el estado nuevo de I3, pero Redis aún conserva la respuesta antigua de C1. Según la política del caso, ¿qué debe ocurrir para que la siguiente lectura pueda recuperar la proyección actualizada?
+Se quiere asegurar que las modificaciones de una incidencia sean visibles en la siguiente consulta. ¿Qué operación sobre Redis debe realizar el proyector tras guardar correctamente el cambio en MongoDB?
 
-- A) Invalidar la entrada de caché correspondiente a I3, de modo que la próxima consulta lea la proyección y repueble la entrada.
-- B) Renovar la caducidad de la respuesta antigua sin cambiar su contenido.
-- C) Crear una segunda entrada para el estado nuevo y mantener que C1 consulte la antigua.
-- D) Vaciar la marca de deduplicación del consumidor para que vuelva a aplicar el evento confirmado.
+- A) Eliminar la entrada correspondiente a la incidencia.
+- B) Renovar la caducidad de la entrada anterior.
+- C) Copiar el valor anterior a una entrada nueva.
+- D) Eliminar la marca de procesamiento del evento.
 
 ### 2.13. Pregunta 13
 
@@ -278,12 +278,12 @@ En el entorno de pruebas, ¿qué herramienta permite iniciar contenedores efíme
 
 ### 2.16. Pregunta 16
 
-En el flujo de asignación, si falla la notificación definitiva después de reservar capacidad y la política exige deshacer la reserva mediante otra operación local, ¿qué patrón se está aplicando?
+El servicio va a publicar una operación REST de consulta de incidencia mediante Jakarta REST. ¿Qué anotaciones de método y ruta permiten atender `GET /api/incidencias/I3` en una clase con `@Path("/incidencias")`, suponiendo `@ApplicationPath("/api")`?
 
-- A) Singleton.
-- B) Cache-Aside.
-- C) Transacción distribuida XA obligatoria.
-- D) Saga con acción compensatoria.
+- A) `@POST @Path("/{id}")`
+- B) `@GET @Path("/api/incidencias/{id}")`
+- C) `@GET @Path("/id")`
+- D) `@GET @Path("/{id}")`
 
 ### 2.17. Pregunta 17
 
@@ -298,10 +298,10 @@ Si el broker entrega E1 más de una vez debido a la pérdida de una confirmació
 
 ¿Qué comprobación debe efectuar el servicio al recibir GET /api/incidencias/I3 de un usuario autenticado?
 
-- A) Aceptar cualquier identificador si la interfaz oculta otras incidencias.
-- B) Comprobar solo que el identificador no está vacío.
-- C) Verificar que el usuario tiene autorización sobre esa incidencia concreta.
-- D) Confiar únicamente en que el identificador aparece en la URL.
+- A) Validar solo la estructura del identificador de incidencia.
+- B) Validar el permiso general para iniciar sesión.
+- C) Validar el permiso del usuario sobre la incidencia solicitada.
+- D) Validar la existencia del identificador en la caché.
 
 ### 2.19. Pregunta 19
 
@@ -316,7 +316,7 @@ Si el broker entrega E1 más de una vez debido a la pérdida de una confirmació
 
 ¿Cuál es el resultado esperado de T3, que entrega E1 dos veces al mismo consumidor con confirmación y persistencia correctas?
 
-- A) Dos actualizaciones de negocio y dos filas de deduplicación.
-- B) Dos actualizaciones y ninguna fila de deduplicación.
-- C) Una sola actualización de negocio y una fila de deduplicación para ese consumidor y evento.
-- D) Cero actualizaciones y dos filas de deduplicación.
+- A) Dos cambios de negocio y dos marcas de procesamiento.
+- B) Dos cambios de negocio y una marca de procesamiento.
+- C) Un cambio de negocio y una marca de procesamiento.
+- D) Un cambio de negocio y dos marcas de procesamiento.
