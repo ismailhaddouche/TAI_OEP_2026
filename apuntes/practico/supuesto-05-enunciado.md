@@ -14,45 +14,7 @@ Se insertan 12, 17 y 22, en ese orden, en una tabla hash vacía de cinco posicio
 
 El algoritmo A1 localiza el primer elemento igual al objetivo. Debe funcionar también cuando el vector está vacío.
 
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    I(["Inicio"]) --> N["i = 0"]
-    N --> Q{"¿Quedan elementos?"}
-    Q -->|"Sí"| C{"¿Coincide v[i]?"}
-    Q -->|"No"| M[/"Devolver -1"/]
-    C -->|"Sí"| R[/"Devolver i"/]
-    C -->|"No"| A["Incrementar i"]
-    A --> Q
-    M --> F(["Fin"])
-    R --> F
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class I,F principal;
-    class Q,C categoria;
-    class N,M,R,A detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
+![Proceso de búsqueda del primer registro coincidente](./diagramas/supuesto-05-flujo-busqueda.svg)
 
 En C5 la función `obtener_indice` puede devolver cualquier entero representable por `int`. En J2 se evalúan las reglas estáticas de los genéricos, con independencia de que `List.of` produzca una lista no modificable.
 

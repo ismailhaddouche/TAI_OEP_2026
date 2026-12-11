@@ -12,57 +12,7 @@ En Sprints de dos semanas, el registro (HU-01), el cálculo (HU-02) y los avisos
 
 ### Modelo de diseño
 
-```mermaid
----
-config:
-  theme: base
-  htmlLabels: false
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#174A9C'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    tertiaryColor: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-    classText: '#000000'
-  class:
-    htmlLabels: false
-    padding: 20
-    dividerMargin: 10
-    nodeSpacing: 28
-    rankSpacing: 44
-    diagramPadding: 28
-    useMaxWidth: true
----
-classDiagram
-    direction TB
-    class Solicitud {
-        -int id
-        +agregarLinea()
-    }
-    class LineaSolicitud {
-        -int cantidad
-    }
-    class Notificador {
-        <<interface>>
-        +enviar()
-    }
-    class NotificadorCorreo {
-        +enviar()
-    }
-    class NotificadorInterno {
-        +enviar()
-    }
-    class ServicioSolicitud {
-        +tramitar()
-    }
-    Solicitud "1" *-- "1..*" LineaSolicitud
-    Notificador <|.. NotificadorCorreo
-    Notificador <|.. NotificadorInterno
-    ServicioSolicitud ..> Notificador : utiliza
-```
+![Modelo UML de clases de solicitudes de material](./diagramas/supuesto-15-clases-material.svg)
 
 `ServicioSolicitud` puede elegir en tiempo de ejecución entre varios algoritmos de prioridad que implementan el mismo contrato. Delega el cálculo en el algoritmo elegido.
 

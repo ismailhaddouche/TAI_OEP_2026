@@ -8,63 +8,7 @@ Un organismo de la Administración General del Estado necesita una aplicación w
 
 ### Autenticación y autorización (F1)
 
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    actorBkg: '#FFFFFF'
-    actorBorder: '#000000'
-    actorTextColor: '#174A9C'
-    actorLineColor: '#000000'
-    signalColor: '#000000'
-    signalTextColor: '#000000'
-    labelBoxBkgColor: '#FFFFFF'
-    labelBoxBorderColor: '#000000'
-    labelTextColor: '#000000'
-    loopTextColor: '#000000'
-    activationBkgColor: '#FFFFFF'
-    activationBorderColor: '#000000'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  sequence:
-    diagramMarginX: 28
-    diagramMarginY: 20
-    actorMargin: 28
-    width: 150
-    height: 60
-    boxTextMargin: 10
-    wrap: true
-    wrapPadding: 12
-    actorFontFamily: 'Arial, sans-serif'
-    actorFontSize: 15
-    messageFontFamily: 'Arial, sans-serif'
-    messageFontSize: 15
-    noteFontFamily: 'Arial, sans-serif'
-    noteFontSize: 15
-    useMaxWidth: true
----
-sequenceDiagram
-    actor U as Navegador
-    participant C as Portal
-    participant A as Proveedor
-    participant R as API
-    U->>C: iniciar acceso
-    C-->>U: redireccion con desafio PKCE
-    U->>A: solicitud de autorizacion
-    A-->>U: redireccion con codigo
-    U->>C: callback con codigo y state
-    C->>A: código y verificador PKCE
-    A-->>C: ID Token y access token
-    C->>R: petición con access token
-    R-->>C: respuesta autorizada
-    C-->>U: vista
-```
+![Secuencia de autenticación y autorización F1](./diagramas/supuesto-09-secuencia-acceso.svg)
 
 El portal es un cliente confidencial con backend. Usa Authorization Code con PKCE S256. El backend verifica `state` y valida el ID Token, incluido `nonce` si se envió. El verificador original no se envía en la solicitud de autorización. El ID Token se dirige al cliente; el token de acceso se presenta a la API. Para A1, la API exige que la hora sea estrictamente anterior a `exp`, sin tolerancia, y el resto de comprobaciones es correcto. Las operaciones administrativas requieren el rol ADMIN. El acceso al expediente concreto se verifica en cada petición.
 

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240" role="img" aria-labelledby="titulo"><title id="titulo">Modelo de datos del asistente documental</title>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4.5 L0 9" fill="none" stroke="black" stroke-width="1.4"/></marker><marker id="triangle" markerWidth="13" markerHeight="12" refX="12" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="white" stroke="black" stroke-width="1.4"/></marker><marker id="diamond" markerWidth="18" markerHeight="10" refX="17" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 5 L8 0 L17 5 L8 10 Z" fill="black" stroke="black"/></marker></defs>
+<rect x="10" y="10" width="205" height="53" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="112.5" y="30" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">UNIDAD</text>
+<path d="M10 38 H215" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="18" y="56" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">id : int   PK</text>
+<rect x="390" y="10" width="240" height="95" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="510" y="30" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">DOCUMENTO</text>
+<path d="M390 38 H630" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="398" y="56" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">id : int   PK</text>
+<text x="398" y="77" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">unidad_id : int   FK</text>
+<text x="398" y="98" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">titulo : text</text>
+<rect x="10" y="136" width="250" height="95" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="135" y="156" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">RESUMEN</text>
+<path d="M10 164 H260" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="18" y="182" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">mes : date   PK</text>
+<text x="18" y="203" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">unidad_id : int   PK, FK</text>
+<text x="18" y="224" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">consultas : int</text>
+<rect x="390" y="136" width="240" height="95" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="510" y="156" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">FRAGMENTO</text>
+<path d="M390 164 H630" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="398" y="182" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">id : int   PK</text>
+<text x="398" y="203" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">documento_id : int   FK</text>
+<text x="398" y="224" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">contenido : text</text>
+<path d="M215 44 H390" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="230" y="35" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">1</text>
+<text x="370" y="35" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">0..*</text>
+<text x="302" y="63" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">posee</text>
+<path d="M112 63 V136" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="126" y="82" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="start">1</text>
+<text x="126" y="126" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="start">0..*</text>
+<text x="105" y="103" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="end">registra</text>
+<path d="M510 105 V136" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="524" y="117" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="start">1</text>
+<text x="524" y="131" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="start">0..*</text>
+</svg>

@@ -8,46 +8,7 @@ El equipo de desarrollo de un organismo de la Administración General del Estado
 
 ### Modelo de clases y datos
 
-```mermaid
----
-config:
-  theme: base
-  layout: dagre
-  htmlLabels: false
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    tertiaryColor: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-    classText: '#000000'
-  class:
-    htmlLabels: false
-    padding: 12
-    dividerMargin: 6
-    nodeSpacing: 18
-    rankSpacing: 26
-    diagramPadding: 12
-    useMaxWidth: true
----
-classDiagram
-    direction TB
-    class SolicitudesController
-    class ServicioAyudas
-    class ICalculador {
-        <<interface>>
-        +Calcular(int importe) int
-    }
-    class Calculador
-    class AyudasContext
-    SolicitudesController --> ServicioAyudas : utiliza
-    ServicioAyudas --> ICalculador
-    ServicioAyudas --> AyudasContext : persiste
-    ICalculador <|.. Calculador
-```
+![Modelo de clases de la aplicación de ayudas](./diagramas/supuesto-03-clases-ayudas.svg)
 
 El exportador genera un fichero de 256 registros consecutivos de 32 bytes, sin cabecera ni relleno. El historial de edición permite deshacer primero la operación más reciente.
 

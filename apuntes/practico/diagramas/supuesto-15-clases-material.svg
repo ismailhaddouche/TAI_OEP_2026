@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="262" viewBox="0 0 640 262" role="img" aria-labelledby="titulo"><title id="titulo">Modelo UML de clases de solicitudes de material</title>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4.5 L0 9" fill="none" stroke="black" stroke-width="1.4"/></marker><marker id="triangle" markerWidth="13" markerHeight="12" refX="12" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="white" stroke="black" stroke-width="1.4"/></marker><marker id="diamond" markerWidth="18" markerHeight="10" refX="17" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 5 L8 0 L17 5 L8 10 Z" fill="black" stroke="black"/></marker></defs>
+<rect x="8" y="8" width="220" height="74" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="118" y="27" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">Solicitud</text>
+<path d="M8 35 H228" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="16" y="52" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">-int id</text>
+<text x="16" y="73" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">+agregarLinea()</text>
+<rect x="8" y="137" width="220" height="53" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="118" y="156" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">LineaSolicitud</text>
+<path d="M8 164 H228" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="16" y="181" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">-int cantidad</text>
+<path d="M118 137 V82" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#diamond)"/>
+<text x="132" y="96" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="start">1</text>
+<text x="132" y="128" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="start">1..*</text>
+<rect x="278" y="8" width="354" height="70" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="455" y="25" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">«interface»</text>
+<text x="455" y="44" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">Notificador</text>
+<path d="M278 52 H632" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="286" y="69" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">+enviar()</text>
+<rect x="278" y="137" width="165" height="53" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="360.5" y="156" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">NotificadorCorreo</text>
+<path d="M278 164 H443" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="286" y="181" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">+enviar()</text>
+<rect x="455" y="137" width="177" height="53" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="543.5" y="156" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">NotificadorInterno</text>
+<path d="M455 164 H632" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="463" y="181" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">+enviar()</text>
+<rect x="8" y="198" width="220" height="53" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="118" y="217" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">ServicioSolicitud</text>
+<path d="M8 225 H228" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="16" y="242" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">+tramitar()</text>
+<path d="M360 137 V106 H410 V78" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#triangle)"/>
+<path d="M543 137 V78" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#triangle)"/>
+<path d="M228 211 H252 V43 H278" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="258" y="93" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="start">utiliza</text>
+</svg>

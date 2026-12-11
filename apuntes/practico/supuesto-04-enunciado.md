@@ -8,57 +8,7 @@ Un organismo de la Administración General del Estado proyecta incorporar un asi
 
 ### Modelo de datos
 
-```mermaid
----
-config:
-  theme: base
-  layout: dagre
-  htmlLabels: false
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    tertiaryColor: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-    attributeBackgroundColorEven: '#FFFFFF'
-    attributeBackgroundColorOdd: '#FFFFFF'
-  er:
-    fontSize: 15
-    entityPadding: 12
-    minEntityWidth: 105
-    diagramPadding: 12
-    layoutDirection: TB
-    useMaxWidth: true
-    stroke: '#000000'
-    fill: '#FFFFFF'
----
-erDiagram
-    direction TB
-    UNIDAD ||..o{ DOCUMENTO : posee
-    DOCUMENTO ||..o{ FRAGMENTO : contiene
-    UNIDAD ||--o{ RESUMEN : registra
-    UNIDAD {
-        int id PK
-    }
-    DOCUMENTO {
-        int id PK
-        int unidad_id FK
-        text titulo
-    }
-    FRAGMENTO {
-        int id PK
-        int documento_id FK
-        text contenido
-    }
-    RESUMEN {
-        date mes PK
-        int unidad_id PK, FK
-        int consultas
-    }
-```
+![Modelo de datos del asistente documental](./diagramas/supuesto-04-modelo-documental.svg)
 
 El servicio verifica la identidad y solo recupera fragmentos autorizados. Para el usuario de la unidad 1 se consideran sus documentos con similitud de al menos 0,75. Se admiten hasta dos resultados, ordenados por similitud descendente y, en caso de empate, por identificador ascendente. Los fragmentos no pueden cambiar la política de acceso. El servicio depende del contrato `Generador` y admite dos proveedores con interfaces distintas. Sin fuentes autorizadas suficientes, se devuelve el estado interno `SIN_FUENTES` y no se invoca al generador.
 

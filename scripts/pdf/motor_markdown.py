@@ -78,8 +78,39 @@ body.tai-tema { max-width: none; }
 .tai-tema .tai-enunciado-practico figure { margin: 4pt 0; }
 .tai-tema .tai-enunciado-practico.tai-enunciado-compacto { font-size: 10.25pt; line-height: 1.17; }
 .tai-tema .tai-enunciado-practico.tai-enunciado-compacto p { margin-bottom: 3pt; }
-.tai-tema .tai-inicio-cuestionario { margin-top: 0; }
+.tai-tema .tai-enunciado-practico figcaption { display: none; }
+.tai-tema .tai-inicio-cuestionario { margin-top: 0; margin-bottom: 8pt; }
+.tai-tema .tai-cuestionario-practico { font-size: 11pt; line-height: 1.33; }
+.tai-tema .tai-pregunta-practica {
+  display: flow-root; break-inside: avoid-page; page-break-inside: avoid;
+  margin: 0 0 9pt;
+}
+.tai-tema .tai-pregunta-practica.tai-pregunta-larga {
+  break-inside: auto; page-break-inside: auto;
+}
+.tai-tema .tai-pregunta-practica h3 { font-size: 11.5pt; line-height: 1.25; margin: 0 0 4pt; }
+.tai-tema .tai-pregunta-practica p { margin: 0 0 4pt; }
+.tai-tema .tai-pregunta-practica pre {
+  font-size: 9.5pt; line-height: 1.28; margin: 5pt 0; padding: 1.5mm 2mm;
+}
+.tai-tema .tai-pregunta-practica :not(pre) > code { font-size: 10pt; line-height: inherit; }
+.tai-tema .tai-pregunta-practica > ul {
+  list-style: none; margin: 4pt 0 0; padding: 0;
+  break-inside: avoid-page; page-break-inside: avoid;
+}
+.tai-tema .tai-pregunta-practica > ul > li {
+  padding-left: 6mm; text-indent: -6mm; margin: 0 0 2.5pt;
+  break-inside: avoid-page; page-break-inside: avoid;
+}
+.tai-tema .tai-pregunta-practica > ul > li > p { text-indent: inherit; margin: 0; }
 .tai-tema .tai-solucionario table { font-size: 10.5pt; }
+.tai-tema .tai-solucionario-practico table {
+  table-layout: fixed; width: 100%; margin-top: 12pt; font-size: 12pt;
+  break-inside: avoid-page; page-break-inside: avoid;
+}
+.tai-tema .tai-solucionario-practico table :is(th,td) {
+  padding: 2.2mm; text-align: center;
+}
 .tai-tema .tai-solucionario table :is(th, td) { padding: 1mm; text-align: center; }
 """
 
@@ -92,7 +123,8 @@ class QuietHandler(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *args):
         pass
 
-def pdf_bytes(page, body, base, css, render=False, questions=0, practical_statement=False):
+def pdf_bytes(page, body, base, css, render=False, questions=0, practical_statement=False,
+              practical_questions=0):
     page.goto(base, wait_until="domcontentloaded")
     page.set_content(
         '<!doctype html><html lang="es"><head><meta charset="utf-8">'
@@ -273,7 +305,7 @@ def pdf_bytes(page, body, base, css, render=False, questions=0, practical_statem
     if errors:
         raise RuntimeError("Imágenes o maquetación: " + str(errors))
     if practical_statement:
-        metrics = page.evaluate("""() => {
+        metrics = page.evaluate("""async (expectedQuestions) => {
           const content = [...document.body.children];
           const heading = content.find(el =>
             el.tagName === 'H2' && el.textContent.trim() === '2. Cuestionario');
@@ -285,6 +317,62 @@ def pdf_bytes(page, body, base, css, render=False, questions=0, practical_statem
           content[0].before(section);
           for (const el of content.slice(0, content.indexOf(heading))) section.append(el);
           heading.classList.add('tai-inicio-cuestionario');
+          const questionnaire = document.createElement('main');
+          questionnaire.className = 'tai-cuestionario-practico';
+          heading.before(questionnaire);
+          questionnaire.append(heading, ...content.slice(content.indexOf(heading)+1));
+          const elements = [...questionnaire.children].slice(1);
+          let question = null;
+          let n = 0;
+          for (const el of elements) {
+            if (el.tagName === 'H3') {
+              const match = /^2\\.(\\d+)\\. Pregunta (\\d+)$/.exec(el.textContent.trim());
+              if (!match || Number(match[1]) !== n+1 || Number(match[2]) !== n+1)
+                throw new Error('Encabezado de pregunta no reconocido: ' + el.textContent);
+              n++;
+              question = document.createElement('section');
+              question.className = 'tai-pregunta-practica';
+              question.dataset.numero = String(n);
+              el.before(question);
+            }
+            if (!question) throw new Error('Contenido fuera de una pregunta práctica');
+            question.append(el);
+          }
+          if (n !== expectedQuestions) throw new Error('Preguntas maquetadas: ' + n);
+          const groups = [...questionnaire.querySelectorAll(':scope > section')];
+          for (const group of groups) {
+            const alternatives = [...group.querySelectorAll(':scope > ul')].filter(list =>
+              [...list.children].some(li => /^[A-D]\\)/.test(li.textContent.trim())));
+            if (alternatives.length !== 1 || alternatives[0].children.length !== 4 ||
+                [...alternatives[0].children].map(li => li.textContent.trim().slice(0,2)).join('') !== 'A)B)C)D)')
+              throw new Error('Alternativas no reconocidas: ' + group.dataset.numero);
+            if (group.getBoundingClientRect().height > 244 * 96 / 25.4)
+              group.classList.add('tai-pregunta-larga');
+          }
+          // Los SVG propios se incorporan como vectores en el DOM de impresión;
+          // así se mide el cuerpo de sus etiquetas, no solo el rectángulo de la figura.
+          for (const img of section.querySelectorAll('figure img')) {
+            const url = new URL(img.src);
+            if (url.origin !== location.origin || !url.pathname.endsWith('.svg'))
+              throw new Error('El diagrama del supuesto debe ser SVG vectorial local');
+            const response = await fetch(url);
+            if (!response.ok) throw new Error('SVG no disponible: ' + url.pathname);
+            const xml = new DOMParser().parseFromString(await response.text(), 'image/svg+xml');
+            const svg = xml.documentElement;
+            if (svg.localName !== 'svg' || xml.querySelector('parsererror,script,foreignObject,image'))
+              throw new Error('SVG no válido para impresión: ' + url.pathname);
+            for (const el of svg.querySelectorAll('*')) {
+              for (const attr of el.attributes) {
+                if (/^on/i.test(attr.name) ||
+                    (/^(?:href|xlink:href)$/.test(attr.name) && !attr.value.startsWith('#')))
+                  throw new Error('Referencia externa o activa en SVG');
+              }
+            }
+            const imported = document.importNode(svg, true);
+            imported.setAttribute('aria-label', img.alt);
+            img.replaceWith(imported);
+          }
+          await document.fonts.ready;
 
           // El alto útil A4 excluye los dos márgenes de 20 mm. El margen
           // extra de seguridad absorbe diferencias de redondeo en Chromium.
@@ -295,6 +383,7 @@ def pdf_bytes(page, body, base, css, render=False, questions=0, practical_statem
             if (!rect.width || !rect.height) throw new Error('Diagrama sin dimensiones');
             return {el, width: rect.width, height: rect.height, display: el.style.display};
           });
+          if (graphics.length !== 1) throw new Error('Se requiere un diagrama principal');
           const originalHeight = graphics.reduce((sum, g) => sum + g.height, 0);
           const height = () => section.getBoundingClientRect().height;
           for (const g of graphics) g.el.style.display = 'none';
@@ -317,12 +406,31 @@ def pdf_bytes(page, body, base, css, render=False, questions=0, practical_statem
             g.el.style.height = g.height * scale + 'px';
             g.el.style.display = g.display;
           }
+          // CSS px a puntos impresos: 72/96. La matriz incluye el viewBox,
+          // las transformaciones y el escalado final de la figura.
+          const labelSizes = graphics.flatMap(g => [...g.el.querySelectorAll('text, tspan')]
+            .filter(t => t.textContent.trim() && !t.querySelector('tspan'))
+            .map(t => {
+              const matrix = t.getScreenCTM();
+              if (!matrix) throw new Error('Etiqueta SVG no medible');
+              const bounds = g.el.getBoundingClientRect();
+              const label = t.getBoundingClientRect();
+              if (label.left < bounds.left - 1 || label.right > bounds.right + 1 ||
+                  label.top < bounds.top - 1 || label.bottom > bounds.bottom + 1)
+                throw new Error('Etiqueta fuera del diagrama: ' + t.textContent);
+              return parseFloat(getComputedStyle(t).fontSize) *
+                Math.min(Math.hypot(matrix.a, matrix.b), Math.hypot(matrix.c, matrix.d)) * 0.75;
+            }));
+          if (!labelSizes.length || labelSizes.some(s => !Number.isFinite(s) || s < 9))
+            throw new Error('Etiquetas del diagrama por debajo de 9 pt: ' + Math.min(...labelSizes).toFixed(2));
+          if (height() > 257 * mm) throw new Error('Enunciado fuera del área A4');
           const end = section.lastElementChild?.textContent.trim().split(/\\s+/u).slice(-8).join(' ');
           return {height: Math.round(height() / mm),
-            diagram: Math.round(originalHeight * scale / mm), scale: Math.round(scale * 100), end};
-        }""")
+            diagram: Math.round(originalHeight * scale / mm), scale: Math.round(scale * 100),
+            minLabelPt: Math.min(...labelSizes).toFixed(2), end};
+        }""", practical_questions)
         print(f"Enunciado A4: {metrics['height']} mm | diagrama {metrics['diagram']} mm "
-              f"({metrics['scale']} %)", flush=True)
+              f"({metrics['scale']} %) | etiquetas mínimas {metrics['minLabelPt']} pt", flush=True)
     data = page.pdf(prefer_css_page_size=True, print_background=True)
     if practical_statement:
         with open_pdf(data) as doc:
@@ -552,9 +660,13 @@ def entrada_markdown(page, origin, css, path, titulo, bloque, cabecera,
                      respuesta=False, enunciado=False, comprobar=None):
     source = path.read_text(encoding="utf-8")
     body = pandoc(path=path)
+    if respuesta:
+        body = '<main class="tai-solucionario-practico">' + body + '</main>'
     base = origin + "/" + path.parent.relative_to(ROOT).as_posix() + "/"
     try:
-        data, count = pdf_bytes(page, body, base, css, render=True, practical_statement=enunciado)
+        from .programa import PREGUNTAS_SUPUESTO
+        data, count = pdf_bytes(page, body, base, css, render=True, practical_statement=enunciado,
+                                practical_questions=PREGUNTAS_SUPUESTO if enunciado else 0)
     except Exception as exc:
         raise RuntimeError(str(path.relative_to(ROOT)) + ": " + str(exc)) from exc
     expected = sum(line.strip() == chr(96)*3 + "mermaid" for line in source.splitlines())
@@ -564,8 +676,9 @@ def entrada_markdown(page, origin, css, path, titulo, bloque, cabecera,
         pages = len(doc)
         if comprobar is not None:
             comprobar(doc)
-    print(f"{path.relative_to(ROOT)}: {pages} páginas, {count} diagramas", flush=True)
-    return dict(title=titulo, block=bloque, data=data, pages=pages, diagrams=count,
+    diagrams = 1 if enunciado else count
+    print(f"{path.relative_to(ROOT)}: {pages} páginas, {diagrams} diagramas", flush=True)
+    return dict(title=titulo, block=bloque, data=data, pages=pages, diagrams=diagrams,
                 solution=respuesta, header=cabecera)
 
 

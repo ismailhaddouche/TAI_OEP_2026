@@ -12,42 +12,7 @@ Las solicitudes S101, S102, S103 y S104 llegan en ese orden y sus prioridades re
 
 Para localizar solicitudes por clave numérica se utiliza el árbol de búsqueda del diagrama. En el árbol se buscan las claves menores a la izquierda y las mayores a la derecha. Si no existe el hijo correspondiente, la búsqueda termina sin éxito. Los nodos sin descendientes dibujados no tienen hijos.
 
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    N50["50"] -->|"Izq."| N30["30"]
-    N50 -->|"Der."| N70["70"]
-    N30 -->|"Izq."| N20["20"]
-    N30 -->|"Der."| N40["40"]
-    N70 -->|"Izq."| N60["60"]
-    N70 -->|"Der."| N80["80"]
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class N50 principal;
-    class N30,N70 categoria;
-    class N20,N40,N60,N80 detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
+![Árbol binario de búsqueda de solicitudes](./diagramas/supuesto-14-arbol-solicitudes.svg)
 
 Para localizar unidades relacionadas con la tramitación se usa un grafo no dirigido. A se relaciona con B y C; B también con D y E; C también con E y F. No hay otras aristas. La búsqueda en anchura marca cada nodo al descubrirlo y examina sus vecinos por orden alfabético.
 

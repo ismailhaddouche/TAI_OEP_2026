@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="titulo"><title id="titulo">Secuencia de autenticación y autorización F1</title>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4.5 L0 9" fill="none" stroke="black" stroke-width="1.4"/></marker><marker id="triangle" markerWidth="13" markerHeight="12" refX="12" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="white" stroke="black" stroke-width="1.4"/></marker><marker id="diamond" markerWidth="18" markerHeight="10" refX="17" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 5 L8 0 L17 5 L8 10 Z" fill="black" stroke="black"/></marker></defs>
+<rect x="8" y="5" width="108" height="32" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="62" y="26" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">Navegador</text>
+<path d="M62 37 V296" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<rect x="181" y="5" width="108" height="32" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="235" y="26" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">Portal</text>
+<path d="M235 37 V296" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<rect x="353" y="5" width="108" height="32" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="407" y="26" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">Proveedor</text>
+<path d="M407 37 V296" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<rect x="524" y="5" width="108" height="32" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="578" y="26" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">API</text>
+<path d="M578 37 V296" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M62 55 H235" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="148.5" y="49" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">Iniciar acceso</text>
+<path d="M235 81 H62" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="148.5" y="75" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">Redirección PKCE</text>
+<path d="M62 107 H407" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="234.5" y="101" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">Solicitud de autorización</text>
+<path d="M407 133 H62" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="234.5" y="127" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">Redirección con código</text>
+<path d="M62 159 H235" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="148.5" y="153" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">Código y state</text>
+<path d="M235 185 H407" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="321" y="179" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">Código + verif. PKCE</text>
+<path d="M407 211 H235" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="321" y="205" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">ID y access token</text>
+<path d="M235 237 H578" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="406.5" y="231" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">Petición con access token</text>
+<path d="M578 263 H235" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="406.5" y="257" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">Respuesta autorizada</text>
+<path d="M235 289 H62" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="148.5" y="283" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">Vista</text>
+</svg>

@@ -10,50 +10,7 @@ Las altas y los cambios de expediente se registran individualmente en transaccio
 
 ### Modelo de clases U1
 
-```mermaid
----
-config:
-  theme: base
-  htmlLabels: false
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#174A9C'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    tertiaryColor: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-    classText: '#000000'
-  class:
-    htmlLabels: false
-    padding: 20
-    dividerMargin: 10
-    nodeSpacing: 28
-    rankSpacing: 44
-    diagramPadding: 28
-    useMaxWidth: true
----
-classDiagram
-    direction TB
-    class Expediente {
-        -long id
-        -String estado
-    }
-    class Revisor {
-        -long id
-    }
-    class Repositorio {
-        <<interface>>
-        +buscar(long id) Expediente
-        +guardar(Expediente e) void
-    }
-    class RepositorioSql
-    class ServicioExpediente
-    Expediente "0..*" -- "0..1" Revisor : asignacion
-    Repositorio <|.. RepositorioSql
-    ServicioExpediente ..> Repositorio : utiliza
-```
+![Modelo UML de clases U1](./diagramas/supuesto-08-clases-expedientes.svg)
 
 El servicio recibe por constructor el contrato `Repositorio`, que admite identificadores positivos válidos. Las vistas de consulta no requieren operaciones de escritura.
 

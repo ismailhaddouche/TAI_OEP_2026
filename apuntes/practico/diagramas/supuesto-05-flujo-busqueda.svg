@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" viewBox="0 0 640 250" role="img" aria-labelledby="titulo"><title id="titulo">Proceso de búsqueda del primer registro coincidente</title>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4.5 L0 9" fill="none" stroke="black" stroke-width="1.4"/></marker><marker id="triangle" markerWidth="13" markerHeight="12" refX="12" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="white" stroke="black" stroke-width="1.4"/></marker><marker id="diamond" markerWidth="18" markerHeight="10" refX="17" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 5 L8 0 L17 5 L8 10 Z" fill="black" stroke="black"/></marker></defs>
+<rect x="8" y="12" width="100" height="34" rx="10" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="58" y="34" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">Inicio</text>
+<rect x="147" y="12" width="96" height="34" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="195" y="34" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">i = 0</text>
+<path d="M430 2 L547.5 29 L430 56 L312.5 29 Z" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="430" y="34" font-family="Arial, sans-serif" font-size="15" fill="#174A9C" font-weight="bold" text-anchor="middle">¿Quedan elementos?</text>
+<path d="M430 84 L540 113 L430 142 L320 113 Z" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="430" y="118" font-family="Arial, sans-serif" font-size="15" fill="#174A9C" font-weight="bold" text-anchor="middle">¿Coincide v[i]?</text>
+<rect x="11" y="95" width="160" height="36" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="91" y="118" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">Devolver -1</text>
+<rect x="11" y="183" width="160" height="38" rx="10" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="91" y="207" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">Fin</text>
+<rect x="255" y="183" width="145" height="38" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="327.5" y="207" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">Devolver i</text>
+<rect x="478" y="183" width="150" height="38" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="553" y="207" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">Incrementar i</text>
+<path d="M108 29 H147" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M243 29 H312" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M430 56 V84" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="445" y="77" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="start">Sí</text>
+<path d="M312 29 H271 V68 H91 V95" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="283" y="58" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">No</text>
+<path d="M430 142 V162 H328 V183" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="344" y="156" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">Sí</text>
+<path d="M540 113 H553 V183" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="568" y="141" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">No</text>
+<path d="M628 202 H635 V29 H548" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M91 131 V183" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M255 202 H171" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+</svg>

@@ -8,42 +8,7 @@ La unidad de atención al ciudadano de un organismo de la Administración Genera
 
 ### Arquitectura del portal
 
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    U["Usuario"] --> N["Navegador"]
-    N -->|"Solicita recursos"| F["Servidor del portal"]
-    F -->|"HTML, CSS y JavaScript"| N
-    N -->|"Fetch y JSON"| A["API de citas"]
-    A --> L["Lógica de negocio"]
-    L --> DB[("Base de datos")]
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class N principal;
-    class F,A,L categoria;
-    class U,DB detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
+![Arquitectura del portal de citas](./diagramas/supuesto-13-arquitectura-citas.svg)
 
 El navegador carga la aplicación desde `https://portal.example.org` y consulta la API en `https://api.example.org`. Son orígenes diferentes por su host. Las consultas públicas al catálogo no necesitan credenciales. Para reservar se requiere autenticación y comprobación de disponibilidad en el servidor.
 

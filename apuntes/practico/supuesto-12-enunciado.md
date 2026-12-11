@@ -8,43 +8,7 @@ Un organismo de la Administración General del Estado necesita una aplicación p
 
 ### Arquitectura de integración
 
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    WEB["Navegador"] -->|"JSON"| API["API HTTP"]
-    EXT["Sistema heredado"] -->|"XML"| SOAP["Adaptador SOAP"]
-    API --> LOG["Capa de negocio"]
-    SOAP --> LOG
-    LOG --> REP["Repositorio de metadatos"]
-    REP --> DB[("SQL Server")]
-    LOG -->|"Contenido"| BIN[("Almacén de archivos")]
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class LOG principal;
-    class API,SOAP,REP categoria;
-    class WEB,EXT,DB,BIN detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
+![Arquitectura de integración documental](./diagramas/supuesto-12-arquitectura-documentos.svg)
 
 Cada versión pertenece a un documento. `documento` y `version_documento` tienen `id` como clave primaria. `version_documento.documento_id` es una clave foránea obligatoria y el par `(documento_id, numero)` es único. Para el documento 1, Manual, la versión 1 (id 11) está publicada y ocupa 120 KiB; la versión 2 (id 12) está en borrador y ocupa 200 KiB. Para el documento 2, Informe anual, la versión 1 (id 21) está publicada y ocupa 150 KiB.
 

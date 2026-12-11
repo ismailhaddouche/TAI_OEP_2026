@@ -8,57 +8,7 @@ Un organismo de la Administración General del Estado necesita una aplicación w
 
 ### Modelo relacional y datos
 
-```mermaid
----
-config:
-  theme: base
-  layout: dagre
-  htmlLabels: false
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    tertiaryColor: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-    attributeBackgroundColorEven: '#FFFFFF'
-    attributeBackgroundColorOdd: '#FFFFFF'
-  er:
-    fontSize: 15
-    entityPadding: 12
-    minEntityWidth: 105
-    diagramPadding: 12
-    layoutDirection: TB
-    useMaxWidth: true
-    stroke: '#000000'
-    fill: '#FFFFFF'
----
-erDiagram
-    direction TB
-    UNIDAD ||..o{ SOLICITUD : tramita
-    SOLICITUD ||..o| JUSTIFICANTE : genera
-    SOLICITUD ||..o{ AUDITORIA : registra
-    UNIDAD {
-        int id PK
-    }
-    SOLICITUD {
-        int id PK
-        int unidad_id FK
-        string codigo
-        string estado
-    }
-    JUSTIFICANTE {
-        int id PK
-        int solicitud_id FK, UK
-    }
-    AUDITORIA {
-        int id PK
-        int solicitud_id FK
-        string evento
-    }
-```
+![Modelo de datos de solicitudes, justificantes y auditoría](./diagramas/supuesto-06-modelo-tramites.svg)
 
 La importación de líneas de material en CSV usa coma como delimitador, comillas dobles para campos con comas y una primera fila de cabecera. La línea de datos es `101,"Cable, adaptador",3`. Los identificadores binarios se exportan en Base64 estándar con relleno y sin saltos de línea. El alta de una solicitud y su anotación de auditoría se confirman juntas o se revierten ambas en una única transacción.
 

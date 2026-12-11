@@ -8,47 +8,7 @@ El servicio de informática de un organismo de la Administración General del Es
 
 ### Arquitectura de servicios
 
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    U["Cliente"] --> G["API Gateway"]
-    G --> S["Servicio de incidencias"]
-    G --> Q["Servicio de consulta"]
-    S --> P[("PostgreSQL")]
-    O["Publicador de outbox"] -->|"Lee pendientes"| P
-    O --> B["Broker"]
-    B --> N["Notificador"]
-    B --> V["Proyector de consulta"]
-    V --> M[("MongoDB")]
-    Q --> M
-    Q --> R[("Redis")]
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class G principal;
-    class S,Q,O,B,N,V categoria;
-    class U,P,M,R detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
+![Arquitectura de servicios de incidencias](./diagramas/supuesto-07-arquitectura-incidencias.svg)
 
 El alta `POST /api/incidencias` acepta la petición para procesarla más adelante y devuelve un identificador de operación. La consulta de I3 devuelve 200 si existe y el usuario está autorizado, o 403 si carece de permiso. `PUT /api/incidencias/I3/estado` sustituye el estado completo del subrecurso.
 

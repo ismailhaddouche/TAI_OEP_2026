@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="236" viewBox="0 0 640 236" role="img" aria-labelledby="titulo"><title id="titulo">Modelo UML de clases U1</title>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4.5 L0 9" fill="none" stroke="black" stroke-width="1.4"/></marker><marker id="triangle" markerWidth="13" markerHeight="12" refX="12" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="white" stroke="black" stroke-width="1.4"/></marker><marker id="diamond" markerWidth="18" markerHeight="10" refX="17" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 5 L8 0 L17 5 L8 10 Z" fill="black" stroke="black"/></marker></defs>
+<rect x="10" y="10" width="180" height="74" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="100" y="29" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">Expediente</text>
+<path d="M10 37 H190" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="18" y="54" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">-long id</text>
+<text x="18" y="75" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">-String estado</text>
+<rect x="420" y="10" width="210" height="53" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="525" y="29" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">Revisor</text>
+<path d="M420 37 H630" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="428" y="54" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">-long id</text>
+<path d="M190 48 H420" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="211" y="38" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">0..*</text>
+<text x="397" y="38" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">0..1</text>
+<text x="305" y="68" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">asignación</text>
+<rect x="10" y="144" width="195" height="27" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="107.5" y="163" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">ServicioExpediente</text>
+<rect x="270" y="100" width="360" height="91" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="450" y="117" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">«interface»</text>
+<text x="450" y="136" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">Repositorio</text>
+<path d="M270 144 H630" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="278" y="161" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">+buscar(long id) Expediente</text>
+<text x="278" y="182" font-family="Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start">+guardar(Expediente e) void</text>
+<rect x="10" y="199" width="195" height="27" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="107.5" y="218" font-family="Arial, sans-serif" font-size="16" fill="#174A9C" font-weight="bold" text-anchor="middle">RepositorioSql</text>
+<path d="M205 157 H270" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="238" y="147" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">utiliza</text>
+<path d="M205 212 H240 V175 H270" fill="none" stroke="black" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#triangle)"/>
+</svg>

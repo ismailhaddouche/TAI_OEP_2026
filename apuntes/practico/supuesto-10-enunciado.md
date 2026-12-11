@@ -18,47 +18,7 @@ Q3 se confirma sin modificaciones concurrentes. En producción, reducir plazas y
 
 ### Modelo de clases U1
 
-```mermaid
----
-config:
-  theme: base
-  htmlLabels: false
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#174A9C'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    tertiaryColor: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-    classText: '#000000'
-  class:
-    htmlLabels: false
-    padding: 20
-    dividerMargin: 10
-    nodeSpacing: 28
-    rankSpacing: 44
-    diagramPadding: 28
-    useMaxWidth: true
----
-classDiagram
-    direction TB
-    class Exportador {
-        <<interface>>
-        +exportar(long cursoId) void
-    }
-    class ExportadorCsv {
-        +exportar(long cursoId) void
-    }
-    class ExportadorXml {
-        +exportar(long cursoId) void
-    }
-    class ServicioCursos
-    Exportador <|.. ExportadorCsv
-    Exportador <|.. ExportadorXml
-    ServicioCursos ..> Exportador : utiliza
-```
+![Modelo UML de clases U1](./diagramas/supuesto-10-clases-exportacion.svg)
 
 Las solicitudes de exportación encapsulan la operación y sus parámetros para ejecutarla más adelante. Los registros de aplicación se utilizan para investigar incidencias de exportación.
 

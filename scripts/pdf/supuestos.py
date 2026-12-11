@@ -1,9 +1,11 @@
 """Generar y verificar únicamente el PDF de Supuestos prácticos."""
+import re
+
 from .motor_markdown import ROOT, entrada_markdown, guardar, navegador, opciones
 
 TITULO = "Supuestos prácticos"
 NOMBRE = "Supuestos-practicos-TAI-2026.pdf"
-from .programa import PRACTICE_COUNT
+from .programa import PRACTICE_COUNT, PREGUNTAS_SUPUESTO
 
 
 def practical_paths():
@@ -25,8 +27,14 @@ def practical_paths():
 
 def comprobar_entradas(doc, items):
     for q, a in zip(items[::2], items[1::2]):
-        if q.get("solution") or not a.get("solution") or a["pages"] != 1:
-            raise RuntimeError(f"{q['title']}: falta la plantilla de una página.")
+        if (q.get("solution") or not a.get("solution") or a["pages"] != 1
+                or a["start"] != q["start"] + q["pages"]
+                or "Solucionario" not in doc[a["start"] - 1].get_text()):
+            raise RuntimeError(f"{q['title']}: orden o solucionario incorrecto.")
+        pages = [doc[i].get_text() for i in range(q["start"] - 1, a["start"] - 1)]
+        numbers = [int(n) for n in re.findall(r"2\.(\d+)\.\s+Pregunta\s+\d+", "\n".join(pages))]
+        if numbers != list(range(1, PREGUNTAS_SUPUESTO + 1)):
+            raise RuntimeError(f"{q['title']}: numeración de preguntas incompleta en PDF.")
 
 
 def main():
@@ -37,7 +45,7 @@ def main():
         for path in paths:
             titulo = path.read_text(encoding="utf-8").splitlines()[0].removeprefix("# ").strip()
             respuesta = path.stem.endswith("-solucion")
-            cabecera = titulo.split(".", 1)[0] + (" | Solución" if respuesta else " | Enunciado")
+            cabecera = titulo.split(".", 1)[0] + (" | Solucionario" if respuesta else " | Caso práctico")
             items.append(entrada_markdown(page, origin, css, path, titulo, TITULO, cabecera,
                                           respuesta=respuesta, enunciado=not respuesta))
         guardar(page, origin, css, args, TITULO, NOMBRE, items, 2 * PRACTICE_COUNT,

@@ -8,58 +8,7 @@ El equipo de informática de un organismo de la Administración General del Esta
 
 ### Modelo relacional
 
-```mermaid
----
-config:
-  theme: base
-  look: classic
-  layout: dagre
-  htmlLabels: false
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-    attributeBackgroundColorEven: '#FFFFFF'
-    attributeBackgroundColorOdd: '#FFFFFF'
-  er:
-    fontSize: 15
-    entityPadding: 24
-    minEntityWidth: 160
-    diagramPadding: 24
-    layoutDirection: TB
-    useMaxWidth: true
-    stroke: '#000000'
-    fill: '#FFFFFF'
----
-erDiagram
-    direction TB
-    UNIDAD ||..o{ EXPEDIENTE : gestiona
-    EXPEDIENTE ||--o{ EXPEDIENTE_DOCUMENTO : contiene
-    DOCUMENTO ||--o{ EXPEDIENTE_DOCUMENTO : vincula
-    UNIDAD {
-        int id PK
-        string nombre
-    }
-    EXPEDIENTE {
-        int id PK
-        int unidad_id FK
-        string asunto
-        string estado
-        date fecha_cierre
-    }
-    DOCUMENTO {
-        int id PK
-        string tipo
-    }
-    EXPEDIENTE_DOCUMENTO {
-        int expediente_id PK, FK
-        int documento_id PK, FK
-    }
-```
+![Modelo relacional de expedientes y documentos](./diagramas/supuesto-11-modelo-expedientes.svg)
 
 ### Diseño y restricciones
 
