@@ -14,7 +14,7 @@ El portal es un cliente confidencial con backend. Usa Authorization Code con PKC
 
 El sistema representa identificadores de 128 bits en hexadecimal con ceros iniciales. El correo de `usuario` es obligatorio y no admite duplicados. La colección de revocaciones requiere comprobación de pertenencia sin orden y sin entradas repetidas. El proveedor de identidad almacena verificadores de contraseñas locales.
 
-V1 valida códigos de seis caracteres ASCII, solo letras mayúsculas y dígitos. T1 evalúa V1 aisladamente, sin servidor ni base de datos.
+La función `valido` comprueba códigos de seis caracteres ASCII, solo letras mayúsculas y dígitos. T1 evalúa esta función aisladamente, sin servidor ni base de datos.
 
 En Git, `politica.py` ya está versionado y su modificación está en el índice. Se quiere retirar del índice sin perder la edición. En una operación independiente, `c3` de otra rama se puede aplicar a la rama actual sin conflictos ni cambios vacíos. Por último, el historial lineal de ocho commits tiene un fallo reproducible que persiste desde su introducción: `c1` funciona y `c8` falla.
 
@@ -128,22 +128,12 @@ El campo `nombreRecibido` contiene texto aportado por el usuario. ¿Qué instruc
 
 ### 2.11. Pregunta 11
 
-¿Qué valor queda en `resultado` tras ejecutar V1?
+En Python 3.12, con `re` importado, ¿qué expresión valida que una cadena `codigo` contiene exactamente seis caracteres ASCII, todos letras mayúsculas o dígitos?
 
-```python
-import re
-
-def valido(codigo):
-    return re.fullmatch(r"[A-Z0-9]{6}", codigo) is not None
-
-entradas = ["AB1234", "AB123", "AB-234"]
-resultado = [valido(c) for c in entradas]
-```
-
-- A) [False, True, True].
-- B) [True, True, False].
-- C) [True, False, True].
-- D) [True, False, False].
+- A) `re.fullmatch(r"[A-Z0-9]{1,6}", codigo) is not None`
+- B) `re.search(r"[A-Z0-9]{6}", codigo) is not None`
+- C) `re.fullmatch(r"[A-Za-z0-9]{6}", codigo) is not None`
+- D) `re.fullmatch(r"[A-Z0-9]{6}", codigo) is not None`
 
 ### 2.12. Pregunta 12
 

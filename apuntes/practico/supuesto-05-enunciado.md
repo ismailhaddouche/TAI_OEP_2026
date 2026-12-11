@@ -33,19 +33,12 @@ Durante la importación, cada validador de la cadena puede resolver la petición
 
 ### 2.2. Pregunta 2
 
-El validador modifica un registro de inventario a través de un puntero. Indique la salida de C1.
+Con `int a[] = {4, 5, 6};` y `int *p = a;`, ¿qué instrucción C11 cambia únicamente el segundo elemento a 9?
 
-```c
-int a[] = {4, 5, 6};
-int *p = a + 1;
-*p = 9;
-printf("%d %d %d\n", a[0], a[1], a[2]);
-```
-
-- A) `4 9 6`.
-- B) `9 5 6`.
-- C) `4 9 9`.
-- D) `4 5 6`.
+- A) `*(p + 1) = 9;`
+- B) `*p + 1 = 9;`
+- C) `*(p + 2) = 9;`
+- D) `p[0] = 9;`
 
 ### 2.3. Pregunta 3
 
@@ -99,18 +92,12 @@ int R1(unsigned int n)
 
 ### 2.6. Pregunta 6
 
-¿Qué imprime C3?
+Para un array local C11 de enteros `codigos` de cualquier longitud positiva conocida en su declaración (no un parámetro de función), ¿qué expresión calcula su número de elementos sin depender del tamaño en bytes de `int`?
 
-```c
-int codigos[] = {10, 20, 30, 40};
-size_t cantidad = sizeof codigos / sizeof codigos[0];
-printf("%zu\n", cantidad);
-```
-
-- A) `3`.
-- B) `8`.
-- C) `4`.
-- D) `5`.
+- A) `sizeof codigos[0] / sizeof codigos`
+- B) `sizeof codigos / sizeof codigos`
+- C) `sizeof codigos / sizeof codigos[0]`
+- D) `sizeof codigos[0]`
 
 ### 2.7. Pregunta 7
 
@@ -123,20 +110,12 @@ Un validador en C reserva un bloque dinámico y lo libera antes de leer el últi
 
 ### 2.8. Pregunta 8
 
-Se compara la asignación por valor con una referencia de C++. ¿Qué salida produce X1?
+Con una variable `int a = 3;`, ¿qué declaración C++17 crea una referencia lvalue a `a`, de modo que asignar después `r = 7` modifica `a`?
 
-```cpp
-int a = 3;
-int b = a;
-int& r = a;
-r = 7;
-std::cout << a << ' ' << b << '\n';
-```
-
-- A) `3 3`.
-- B) `7 7`.
-- C) `7 3`.
-- D) `3 7`.
+- A) `const int& r = a;`
+- B) `int r = a;`
+- C) `int& r = a;`
+- D) `int* r = &a;`
 
 ### 2.9. Pregunta 9
 
@@ -221,36 +200,21 @@ List<Integer> codigos = List.of(10, 20, 30);
 
 ### 2.13. Pregunta 13
 
-Para guardar los códigos por clave, se utiliza un mapa Java. ¿Qué tamaño imprime J3?
+Con `Map<String, Integer> mapa = new HashMap<>();`, ¿qué instrucción Java asocia el valor 20 a la clave `A`, sustituyendo su valor si ya existe?
 
-```java
-Map<String, Integer> mapa = new HashMap<>();
-mapa.put("A", 10);
-mapa.put("A", 20);
-mapa.put("B", 30);
-System.out.println(mapa.size());
-```
-
-- A) `1`.
-- B) `2`.
-- C) `4`.
-- D) `3`.
+- A) `mapa.putIfAbsent("A", 20);`
+- B) `mapa.put("A", 20);`
+- C) `mapa.replace("A", 20);`
+- D) `mapa.getOrDefault("A", 20);`
 
 ### 2.14. Pregunta 14
 
-El validador conserva una copia de los datos antes de modificar el original. Indique la salida de P1.
+Con una lista Python `a` de enteros, ¿qué asignación crea una lista nueva con los mismos elementos, de modo que sustituir `a[0]` no modifique `b[0]`?
 
-```python
-a = [1, 2]
-b = a[:]
-a[1] = 9
-print(a, b)
-```
-
-- A) `[1, 9] [1, 9]`.
-- B) `[1, 2] [1, 9]`.
-- C) `[9, 2] [1, 2]`.
-- D) `[1, 9] [1, 2]`.
+- A) `b = a.sort()`
+- B) `b = a`
+- C) `b = [a]`
+- D) `b = a[:]`
 
 ### 2.15. Pregunta 15
 
@@ -270,19 +234,12 @@ print(total)
 
 ### 2.16. Pregunta 16
 
-Se combinan dos listas de valores del inventario mediante P3. ¿Qué lista se obtiene?
+Dadas dos listas Python `a` y `b` de enteros de igual longitud, ¿qué expresión crea, para cualquier longitud, una lista con la suma de los elementos que ocupan la misma posición?
 
-```python
-a = [1, 2, 3]
-b = [1, 3]
-resultado = [x + y for x, y in zip(a, b)]
-print(resultado)
-```
-
-- A) `[1, 4]`.
-- B) `[1, 5]`.
-- C) `[2, 4]`.
-- D) `[2, 5]`.
+- A) `[x + y for x, y in enumerate(a)]`
+- B) `[x + y for x in a for y in b]`
+- C) `[x for x in zip(a, b)]`
+- D) `[x + y for x, y in zip(a, b)]`
 
 ### 2.17. Pregunta 17
 

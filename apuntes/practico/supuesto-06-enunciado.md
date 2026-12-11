@@ -12,9 +12,9 @@ Un organismo de la Administración General del Estado necesita una aplicación w
 
 La importación de líneas de material en CSV usa coma como delimitador, comillas dobles para campos con comas y una primera fila de cabecera. La línea de datos es `101,"Cable, adaptador",3`. Los identificadores binarios se exportan en Base64 estándar con relleno y sin saltos de línea. El alta de una solicitud y su anotación de auditoría se confirman juntas o se revierten ambas en una única transacción.
 
-Se analiza el envío nativo del formulario sin intervención de JavaScript. El servidor obtiene la unidad real de la identidad autenticada. Los paneles de C1 ocupan una sola línea de 500 px de anchura interior, sin márgenes, rellenos, bordes ni restricciones adicionales. En J2 las dos promesas se resuelven normalmente. El controlador PDO admite parámetros nombrados y recibe un código previamente validado.
+Se analiza el envío nativo del formulario sin intervención de JavaScript. El servidor obtiene la unidad real de la identidad autenticada. Los paneles de C1 ocupan una sola línea de 500 px de anchura interior, sin márgenes, rellenos, bordes ni restricciones adicionales. El controlador PDO admite parámetros nombrados y recibe un código previamente validado.
 
-Para XPath 1.0 se asocia el prefijo `d` a `urn:ejemplo:tramites`. X3 transforma X1 y separa los identificadores por coma y espacio.
+Para XPath 1.0 se asocia el prefijo `d` a `urn:ejemplo:tramites`.
 
 Tras un POST confirmado, el portal redirige con 303 y `Location` a la consulta del justificante. En la API independiente, el alta solo admite JSON como formato de petición. La consulta del justificante devuelve 200 si existe y 404 si no existe.
 
@@ -105,45 +105,21 @@ En el registro CSV del apartado «Modelo relacional y datos», ¿cuántos campos
 
 ### 2.6. Pregunta 6
 
-El portal mantiene un contador de operaciones mediante una clausura de JavaScript. Indique la salida de J1.
+Con `let total = 2;` dentro de `crearContador`, ¿qué expresión JavaScript debe retornar la función para que cada llamada al contador incremente y devuelva ese mismo acumulador?
 
-```javascript
-function crearContador() {
-  let total = 2;
-  return n => {
-    total += n;
-    return total;
-  };
-}
-
-const contar = crearContador();
-console.log(contar(3), contar(2));
-```
-
-- A) `7 7`.
-- B) `5 7`.
-- C) `5 5`.
-- D) `2 2`.
+- A) `n => total + n`
+- B) `n => (total += n)`
+- C) `n => (total = n)`
+- D) `n => (total -= n)`
 
 ### 2.7. Pregunta 7
 
-¿Qué array recibe la función then de J2 si ambas promesas se resuelven como se indica?
+Las variables `a` y `b` son promesas. ¿Qué expresión JavaScript devuelve una promesa que se cumple con un array de sus dos resultados en el orden de entrada, o se rechaza si alguna falla?
 
-```javascript
-const a = new Promise(resolve => {
-  setTimeout(() => resolve(10), 30);
-});
-const b = Promise.resolve(20);
-
-Promise.all([a, b]).then(resultado => {
-  console.log(resultado);
-});
-```
-
-- A) `[10, 20]`.
-- B) `[10]`.
-- C) `[20, 10]`.
-- D) `[20]`.
+- A) `Promise.all([a, b])`
+- B) `Promise.allSettled([a, b])`
+- C) `Promise.race([a, b])`
+- D) `Promise.any([a, b])`
 
 ### 2.8. Pregunta 8
 
@@ -169,21 +145,12 @@ function mostrar(r: Resultado): string {
 
 ### 2.9. Pregunta 9
 
-¿Qué imprime P1 en PHP 8.3?
+En PHP 8.3, el identificador recibido debe coincidir con `101` tanto en valor como en tipo entero, sin conversiones implícitas. ¿Qué condición lo comprueba?
 
-```php
-<?php
-$a = 5;
-$b = "5";
-
-echo ($a == $b ? "1" : "0");
-echo ($a === $b ? "1" : "0");
-```
-
-- A) `10`.
-- B) `01`.
-- C) `00`.
-- D) `11`.
+- A) `$codigo === 101`
+- B) `$codigo == 101`
+- C) `$codigo !== 101`
+- D) `$codigo = 101`
 
 ### 2.10. Pregunta 10
 
@@ -243,67 +210,21 @@ Usa el documento X1 de la pregunta 11.
 
 ### 2.13. Pregunta 13
 
-Según el XSD X2, ¿cuántos elementos tramite permite el esquema dentro de tramites?
+En un esquema con el prefijo `xs` asociado a XML Schema 1.0, ¿qué declaración de un elemento local de tipo `xs:string` permite entre una y tres apariciones dentro de una secuencia?
 
-```xml
-<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
-           targetNamespace="urn:ejemplo:tramites"
-           elementFormDefault="qualified">
-  <xs:element name="tramites">
-    <xs:complexType>
-      <xs:sequence>
-        <xs:element name="tramite" minOccurs="1" maxOccurs="3">
-          <xs:complexType>
-            <xs:sequence>
-              <xs:element name="titulo" type="xs:string"/>
-              <xs:element name="prioridad"
-                          type="xs:positiveInteger"/>
-            </xs:sequence>
-            <xs:attribute name="id" type="xs:string"
-                          use="required"/>
-            <xs:attribute name="estado" type="xs:string"
-                          use="required"/>
-          </xs:complexType>
-        </xs:element>
-      </xs:sequence>
-    </xs:complexType>
-  </xs:element>
-</xs:schema>
-```
-
-- A) Entre uno y tres, incluidos ambos extremos.
-- B) Entre cero y tres.
-- C) Un número ilimitado.
-- D) Exactamente tres.
+- A) `<xs:element name="titulo" type="xs:string" minOccurs="1" maxOccurs="3"/>`
+- B) `<xs:element name="titulo" type="xs:string" minOccurs="0" maxOccurs="3"/>`
+- C) `<xs:element name="titulo" type="xs:string" minOccurs="3" maxOccurs="3"/>`
+- D) `<xs:element name="titulo" type="xs:string" minOccurs="1" maxOccurs="unbounded"/>`
 
 ### 2.14. Pregunta 14
 
-¿Qué orden de identificadores produce la transformación XSLT X3?
+En una plantilla XSLT 1.0 que procesa X1, dentro de un `xsl:for-each` con `select="/d:tramites/d:tramite"`, ¿qué instrucción, situada antes de las demás, ordena los trámites numéricamente por prioridad ascendente?
 
-Aplica X3 al documento X1 de la pregunta 11.
-
-```xml
-<xsl:stylesheet version="1.0"
-                xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
-                xmlns:d="urn:ejemplo:tramites">
-  <xsl:output method="text"/>
-  <xsl:template match="/">
-    <xsl:for-each select="/d:tramites/d:tramite">
-      <xsl:sort select="d:prioridad" data-type="number"
-                order="ascending"/>
-      <xsl:value-of select="@id"/>
-      <xsl:if test="position() != last()">
-        <xsl:text>, </xsl:text>
-      </xsl:if>
-    </xsl:for-each>
-  </xsl:template>
-</xsl:stylesheet>
-```
-
-- A) R2, R3, R1.
-- B) R3, R2, R1.
-- C) R1, R2, R3.
-- D) R1, R3, R2.
+- A) `<xsl:sort select="d:prioridad" data-type="number" order="ascending"/>`
+- B) `<xsl:sort select="d:prioridad" data-type="text" order="ascending"/>`
+- C) `<xsl:sort select="d:prioridad" data-type="number" order="descending"/>`
+- D) `<xsl:sort select="@prioridad" data-type="number" order="ascending"/>`
 
 ### 2.15. Pregunta 15
 

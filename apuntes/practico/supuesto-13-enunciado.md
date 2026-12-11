@@ -77,14 +77,12 @@ Usa el formulario H1 de la pregunta 1.
 
 ### 2.4. Pregunta 4
 
-En C1 se cambia `box-sizing` a `content-box` sin modificar ancho, relleno, borde ni margen. Indique la nueva anchura exterior sin contar el margen.
+Se quiere centrar un único elemento de tamaño fijo en ambos ejes de un contenedor con espacio libre horizontal y vertical, en una sola línea flex y con márgenes nulos. ¿Qué reglas CSS aplicadas al contenedor lo consiguen?
 
-Usa el fragmento C1 de la pregunta 3.
-
-- A) 216 px.
-- B) 264 px.
-- C) 240 px.
-- D) 280 px.
+- A) `display: flex; justify-items: center; align-content: center;`
+- B) `display: flex; justify-content: center; align-items: center;`
+- C) `display: flex; justify-content: flex-start; align-items: center;`
+- D) `display: flex; justify-content: center; align-items: flex-start;`
 
 ### 2.5. Pregunta 5
 
@@ -111,68 +109,30 @@ En C2, se desea mantener tres columnas iguales en pantallas anchas y mostrar dos
 
 ### 2.6. Pregunta 6
 
-En C3, ¿qué color se aplica al texto del elemento con id="aviso" y class="destacado"?
+Se quiere aplicar un color únicamente a los párrafos con clase `destacado` que sean descendientes de un elemento con id `aviso`. ¿Qué selector CSS corresponde?
 
-```css
-#aviso {
-  color: #174A9C;
-}
-
-.destacado {
-  color: #C00000;
-}
-
-p {
-  color: #000000;
-}
-```
-
-- A) `#C00000`.
-- B) `#000000`.
-- C) El color heredado del elemento padre.
-- D) `#174A9C`.
+- A) `p.destacado #aviso`
+- B) `.aviso p#destacado`
+- C) `#aviso.destacado p`
+- D) `#aviso p.destacado`
 
 ### 2.7. Pregunta 7
 
-¿Qué array devuelve el fragmento J1 tras filtrar las citas y extraer los identificadores?
+Dado un array `citas` de objetos con propiedades `id`, `modalidad` y `plazas`, ¿qué expresión JavaScript obtiene los identificadores de las citas online con plazas disponibles?
 
-```javascript
-const citas = [
-  { id: 101, modalidad: 'online', plazas: 3 },
-  { id: 102, modalidad: 'presencial', plazas: 2 },
-  { id: 103, modalidad: 'online', plazas: 0 },
-  { id: 104, modalidad: 'online', plazas: 5 }
-];
-
-const ids = citas
-  .filter(c => c.modalidad === 'online' && c.plazas > 0)
-  .map(c => c.id);
-
-console.log(ids);
-```
-
-- A) `[101, 103, 104]`
-- B) `[101, 104]`
-- C) `[3, 5]`
-- D) `[102, 103]`
+- A) `citas.filter(c => c.modalidad === 'online' || c.plazas > 0).map(c => c.id)`
+- B) `citas.filter(c => c.modalidad === 'online' && c.plazas > 0).map(c => c.id)`
+- C) `citas.filter(c => c.modalidad === 'online' && c.plazas > 0).map(c => c.plazas)`
+- D) `citas.filter(c => c.modalidad !== 'online' && c.plazas > 0).map(c => c.id)`
 
 ### 2.8. Pregunta 8
 
-¿Qué valor imprime J2?
+Se recibe un array `valores` con números o `null`. ¿Qué expresión JavaScript suma sus elementos, tratando `null` como cero, también cuando el array está vacío?
 
-```javascript
-const valores = [3, null, 0, 4];
-const total = valores.reduce(
-  (acum, valor) => acum + (valor ?? 0),
-  0
-);
-console.log(total);
-```
-
-- A) 5
-- B) 9
-- C) 7
-- D) NaN
+- A) `valores.map(v => v ?? 0).length`
+- B) `valores.reduce((a, v) => a + (v ?? 0))`
+- C) `valores.reduce((a, v) => a + (v ?? 0), 0)`
+- D) `valores.reduce((a, v) => a + (v ?? 1), 0)`
 
 ### 2.9. Pregunta 9
 
@@ -224,24 +184,12 @@ formulario.addEventListener('submit', event => {
 
 ### 2.12. Pregunta 12
 
-En TypeScript, ¿qué tipo de retorno se infiere para la función obtenerId del fragmento T1?
+En TypeScript, la interfaz `Cita` declara `id: number`. ¿Qué función devuelve ese identificador con un tipo de retorno explícito correcto?
 
-```typescript
-interface Cita {
-  id: number;
-  modalidad: 'online' | 'presencial';
-  plazas: number;
-}
-
-function obtenerId(cita: Cita) {
-  return cita.id;
-}
-```
-
-- A) string.
-- B) Cita.
-- C) number.
-- D) any.
+- A) `function obtenerId(cita: Cita): Cita { return cita.id; }`
+- B) `function obtenerId(cita: Cita): string { return cita.id; }`
+- C) `function obtenerId(cita: Cita): number { return cita.id; }`
+- D) `function obtenerId(cita: Cita): boolean { return cita.id; }`
 
 ### 2.13. Pregunta 13
 

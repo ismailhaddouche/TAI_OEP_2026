@@ -33,36 +33,16 @@ El catálogo X1 no usa espacios de nombres de aplicación y se quiere validar qu
 
 ### 2.2. Pregunta 2
 
-¿Qué resultado imprime el programa P1?
+Para sumar el número de páginas de las versiones se recorre `int?[] paginas` en C#. Con `valor` de tipo `int?` y `total` de tipo `int`, ¿qué instrucción suma cero cuando el valor es nulo?
 
-```csharp
-using System;
-
-public class Programa
-{
-    public static void Main()
-    {
-        int?[] paginas = { 4, null, 6 };
-        int total = 0;
-
-        foreach (int? valor in paginas)
-        {
-            total += valor ?? 0;
-        }
-
-        Console.WriteLine(total);
-    }
-}
-```
-
-- A) 6
-- B) 8
-- C) 10
-- D) 12
+- A) `total += valor;`
+- B) `total += valor.Value;`
+- C) `total += valor ?? 0;`
+- D) `total = valor ?? 0;`
 
 ### 2.3. Pregunta 3
 
-En el programa P1 se quiere permitir que `total` represente tanto un número entero como la ausencia de valor. ¿Qué tipo C# debe declararse para ese propósito?
+Para otro cálculo del número de páginas se quiere permitir que `total` represente tanto un número entero como la ausencia de valor. ¿Qué tipo C# debe declararse para ese propósito?
 
 Usa el programa P1 de la pregunta 2.
 
@@ -129,37 +109,21 @@ Según el diagrama, una petición llega por la API HTTP o por el adaptador SOAP 
 
 ### 2.7. Pregunta 7
 
-¿Qué filas y numeraciones devuelve Q1, en el orden indicado?
+En Transact-SQL, ¿qué expresión numera correlativamente las versiones de cada documento, comenzando por el número de versión más alto, sabiendo que `(documento_id, numero)` es único?
 
-```sql
-SELECT id,
-       ROW_NUMBER() OVER (
-           PARTITION BY documento_id
-           ORDER BY numero DESC
-       ) AS posicion
-FROM dbo.version_documento
-ORDER BY documento_id, posicion;
-```
-
-- A) (12,1), (11,2), (21,1).
-- B) (12,1), (11,2), (21,3).
-- C) (11,1), (12,1), (21,1).
-- D) (11,1), (12,2), (21,1).
+- A) `ROW_NUMBER() OVER (PARTITION BY documento_id ORDER BY numero DESC)`
+- B) `ROW_NUMBER() OVER (ORDER BY numero DESC)`
+- C) `ROW_NUMBER() OVER (PARTITION BY numero ORDER BY documento_id DESC)`
+- D) `ROW_NUMBER() OVER (PARTITION BY documento_id ORDER BY numero ASC)`
 
 ### 2.8. Pregunta 8
 
-¿Qué devuelve Q2?
+¿Qué consulta Transact-SQL calcula la suma de tamaños de las versiones publicadas, utilizando `tamano_kib` y `estado` de `dbo.version_documento`?
 
-```sql
-SELECT SUM(tamano_kib) AS total
-FROM dbo.version_documento
-WHERE estado = 'PUBLICADA';
-```
-
-- A) 320
-- B) 250
-- C) 270
-- D) 420
+- A) `SELECT AVG(tamano_kib) FROM dbo.version_documento WHERE estado = 'PUBLICADA';`
+- B) `SELECT COUNT(tamano_kib) FROM dbo.version_documento WHERE estado = 'PUBLICADA';`
+- C) `SELECT SUM(tamano_kib) FROM dbo.version_documento WHERE estado = 'PUBLICADA';`
+- D) `SELECT SUM(tamano_kib) FROM dbo.version_documento WHERE estado <> 'PUBLICADA';`
 
 ### 2.9. Pregunta 9
 
@@ -225,14 +189,12 @@ WHERE documento_id = 1;
 
 ### 2.12. Pregunta 12
 
-¿Cuál es el resultado de la expresión XPath 1.0 count(/catalogo/documento/version) sobre X1?
+Sobre el catálogo X1 de la pregunta 11, ¿qué expresión XPath 1.0 cuenta los elementos `version` pertenecientes exclusivamente al documento de identificador 2?
 
-Usa el documento X1 de la pregunta 11.
-
-- A) 4
-- B) 2
-- C) 3
-- D) 1
+- A) `count(/catalogo/documento[id='2']/version)`
+- B) `count(/catalogo/documento/version)`
+- C) `count(/catalogo/documento[@id='2']/version)`
+- D) `count(/catalogo/documento[@id='2']/@version)`
 
 ### 2.13. Pregunta 13
 
@@ -245,31 +207,12 @@ Para validar el atributo XML `numero`, obligatorio y estrictamente positivo, ¿q
 
 ### 2.14. Pregunta 14
 
-¿Qué resultado produce la transformación XSLT 1.0 X2 sobre X1, sin considerar espacios de serialización?
+En una plantilla XSLT 1.0 cuyo nodo de contexto es un elemento `documento` de X1, ¿qué instrucción escribe el valor textual de su hijo `titulo` sin copiar el elemento XML?
 
-Aplica X2 al documento X1 de la pregunta 11.
-
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<xsl:stylesheet version="1.0"
-  xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
-  <xsl:output method="xml" omit-xml-declaration="yes"/>
-  <xsl:template match="/">
-    <titulos>
-      <xsl:for-each select="/catalogo/documento">
-        <titulo>
-          <xsl:value-of select="titulo"/>
-        </titulo>
-      </xsl:for-each>
-    </titulos>
-  </xsl:template>
-</xsl:stylesheet>
-```
-
-- A) `<titulos><titulo>Informe anual</titulo></titulos>`
-- B) `<titulos><titulo>Manual</titulo><titulo>Informe anual</titulo></titulos>`
-- C) `<titulos>2</titulos>`
-- D) `<catalogo/>`
+- A) `<xsl:copy-of select="titulo"/>`
+- B) `<xsl:value-of select="titulo"/>`
+- C) `<xsl:value-of select="@titulo"/>`
+- D) `<xsl:value-of select="/catalogo/titulo"/>`
 
 ### 2.15. Pregunta 15
 

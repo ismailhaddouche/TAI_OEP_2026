@@ -10,9 +10,9 @@ Un organismo de la Administración General del Estado necesita gestionar el pré
 
 ![Arquitectura de la aplicación de préstamos](./diagramas/supuesto-02-arquitectura-prestamos.svg)
 
-La interfaz utiliza UTF-8. Las solicitudes pendientes de préstamo deben atenderse en orden de llegada. El servidor puede usar una misma instancia de servlet para varias peticiones concurrentes. En S1 se supone que llega el parámetro `codigo`. El avisador tiene dos implementaciones CDI con calificadores distintos.
+La interfaz utiliza UTF-8. Las solicitudes pendientes de préstamo deben atenderse en orden de llegada. El servidor puede usar una misma instancia de servlet para varias peticiones concurrentes. El avisador tiene dos implementaciones CDI con calificadores distintos.
 
-Cada préstamo debe referirse a un ejemplar existente y un ejemplar puede no tener préstamos. Los ejemplares 10, 20 y 30 son un portátil, un proyector y una cámara, respectivamente. Los préstamos 101, 102 y 103 corresponden a esos ejemplares en ese orden; 101 y 103 están abiertos y 102 está cerrado. El préstamo 104 corresponde al ejemplar 10 y está cerrado. Las entidades se mapean por campos. P2 consulta en JPQL y enlaza sus parámetros. En la prueba de `merge`, la entidad original está separada, es válida y tiene una versión actual; la transacción está activa.
+Cada préstamo debe referirse a un ejemplar existente y un ejemplar puede no tener préstamos. Los ejemplares 10, 20 y 30 son un portátil, un proyector y una cámara, respectivamente. Los préstamos 101, 102 y 103 corresponden a esos ejemplares en ese orden; 101 y 103 están abiertos y 102 está cerrado. El préstamo 104 corresponde al ejemplar 10 y está cerrado. Las entidades se mapean por campos. En la prueba de `merge`, la entidad original está separada, es válida y tiene una versión actual; la transacción está activa.
 
 El contenedor gestiona las transacciones y la seguridad del servicio. En E1 la llamada atraviesa la referencia administrada y no es una autoinvocación. El rol GESTOR está configurado. En R1 la ruta es relativa al contexto de la aplicación, la petición supera los controles previos y el DTO solo contiene datos autorizados.
 
@@ -29,57 +29,21 @@ El servidor almacena un texto en UTF-8. ¿Cuántos bytes ocupa la cadena `A€` 
 
 ### 2.2. Pregunta 2
 
-En el cálculo de una tarifa de préstamo, ¿qué salida produce el fragmento Java J1?
+Se quiere declarar una subclase concreta `TarifaUrgente` de `Tarifa`, que declara `public abstract int calcular(int base);`. ¿Qué declaración Java implementa correctamente ese método?
 
-```java
-abstract class Tarifa {
-    abstract int calcular(int base);
-}
-
-class TarifaUrgente extends Tarifa {
-    @Override
-    int calcular(int base) {
-        return base + 2;
-    }
-}
-```
-
-```java
-Tarifa t = new TarifaUrgente();
-System.out.println(t.calcular(10));
-```
-
-- A) `10`.
-- B) No compila porque Tarifa es abstracta.
-- C) `2`.
-- D) `12`.
+- A) `@Override public int calcular(long base) { return (int) base + 2; }`
+- B) `@Override public long calcular(int base) { return base + 2; }`
+- C) `@Override protected int calcular(int base) { return base + 2; }`
+- D) `@Override public int calcular(int base) { return base + 2; }`
 
 ### 2.3. Pregunta 3
 
-Para clasificar los parámetros recibidos por el servicio, se utiliza la sobrecarga de métodos J2. Indique la salida.
+La clase de utilidades ya declara `static String tipo(int valor)`. ¿Qué segundo método constituye una sobrecarga válida en esa misma clase Java?
 
-```java
-static String tipo(Object valor) {
-    return "objeto";
-}
-
-static String tipo(int valor) {
-    return "entero";
-}
-
-static String tipo(String valor) {
-    return "texto";
-}
-```
-
-```java
-System.out.println(tipo(5));
-```
-
-- A) No compila por ambigüedad.
-- B) `entero`.
-- C) `objeto`.
-- D) `texto`.
+- A) `static int tipo(int valor) { return valor; }`
+- B) `static String tipo(String valor) { return valor; }`
+- C) `public static String tipo(int otro) { return "entero"; }`
+- D) `static String tipo(int valor) throws Exception { return "entero"; }`
 
 ### 2.4. Pregunta 4
 
@@ -92,45 +56,21 @@ System.out.println(tipo(5));
 
 ### 2.5. Pregunta 5
 
-El módulo de avisos filtra identificadores de destinatarios y elimina repeticiones mediante J3. ¿Qué lista se muestra?
+El módulo de avisos dispone de una `List<String> datos` sin elementos nulos. ¿Qué expresión Java 17 obtiene una lista sin el código `A`, sin duplicados y conservando el orden de encuentro?
 
-```java
-List<String> datos = List.of("A", "B", "B", "C");
-List<String> resultado = datos.stream()
-    .filter(x -> !x.equals("A"))
-    .distinct()
-    .toList();
-
-System.out.println(resultado);
-```
-
-- A) `[A, B, C]`.
-- B) `[B, C]`.
-- C) `[B, B, C]`.
-- D) `[C, B]`.
+- A) `datos.stream().filter(x -> x.equals("A")).distinct().toList()`
+- B) `datos.stream().filter(x -> !x.equals("A")).distinct().toList()`
+- C) `datos.stream().filter(x -> !x.equals("A")).toList()`
+- D) `datos.stream().map(x -> "A").distinct().toList()`
 
 ### 2.6. Pregunta 6
 
-Llega al servlet S1 un POST válido a `/solicitudes` con el parámetro `codigo=AB17`. Señale el valor que escribe en el cuerpo de la respuesta.
+En `doPost`, con `req` de tipo `HttpServletRequest`, ¿qué instrucción Servlet obtiene como `String` el valor del parámetro de formulario `codigo`?
 
-```java
-@WebServlet("/solicitudes")
-public class SolicitudServlet extends HttpServlet {
-    @Override
-    protected void doPost(
-        HttpServletRequest req,
-        HttpServletResponse resp
-    ) throws IOException {
-        int longitud = req.getParameter("codigo").length();
-        resp.getWriter().println(longitud);
-    }
-}
-```
-
-- A) `3`.
-- B) `5`.
-- C) `4`.
-- D) `17`.
+- A) `String codigo = req.getParameterValues("codigo");`
+- B) `String codigo = req.getAttribute("codigo");`
+- C) `String codigo = req.getParameter("codigo");`
+- D) `String codigo = req.getHeader("codigo");`
 
 ### 2.7. Pregunta 7
 
@@ -244,21 +184,12 @@ Tras ejecutar `Prestamo copia = em.merge(p);` con p separado y válido, ¿qué r
 
 ### 2.13. Pregunta 13
 
-¿Qué identificadores devuelve la consulta JPQL P2 con los datos iniciales?
+Con `em` de tipo `EntityManager` y las entidades definidas en P1 (pregunta 10), ¿qué expresión JPQL selecciona únicamente los identificadores de los préstamos abiertos, ordenados ascendentemente?
 
-```java
-List<Long> ids = em.createQuery(
-    "SELECT p.id FROM Prestamo p " +
-    "WHERE p.estado = :estado ORDER BY p.id",
-    Long.class
-).setParameter("estado", "ABIERTO")
- .getResultList();
-```
-
-- A) `101, 103`.
-- B) `103, 104`.
-- C) `101, 102`.
-- D) `102, 104`.
+- A) `SELECT p.id FROM Prestamo p WHERE p.estado = 'ABIERTO' ORDER BY p.id`
+- B) `SELECT p FROM Prestamo p WHERE p.estado = 'ABIERTO' ORDER BY p.id`
+- C) `SELECT p.id FROM Prestamo p WHERE p.estado = 'ABIERTO' GROUP BY p.estado`
+- D) `SELECT p.id FROM Prestamo p WHERE p.estado <> 'ABIERTO' ORDER BY p.id`
 
 ### 2.14. Pregunta 14
 

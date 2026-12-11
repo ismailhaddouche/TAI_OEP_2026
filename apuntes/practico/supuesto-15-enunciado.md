@@ -97,19 +97,12 @@ Según los límites del tablero Kanban, ¿qué debe hacerse antes de incorporar 
 
 ### 2.8. Pregunta 8
 
-Cada línea expone `getCantidad()`. ¿Qué devuelve esta expresión con cantidades 1, 4 y 2, en ese orden?
+Con `lineas` de tipo `List<LineaSolicitud>` y un método `getCantidad()` que devuelve `int`, ¿qué expresión Java obtiene la suma de las cantidades mayores o iguales a 2?
 
-```java
-lineas.stream()
-    .mapToInt(LineaSolicitud::getCantidad)
-    .filter(c -> c >= 2)
-    .sum();
-```
-
-- A) `7`.
-- B) `2`.
-- C) `6`.
-- D) `4`.
+- A) `lineas.stream().mapToInt(LineaSolicitud::getCantidad).filter(c -> c >= 2).count()`
+- B) `lineas.stream().mapToInt(LineaSolicitud::getCantidad).filter(c -> c > 2).sum()`
+- C) `lineas.stream().mapToInt(LineaSolicitud::getCantidad).filter(c -> c >= 2).sum()`
+- D) `lineas.stream().mapToInt(LineaSolicitud::getCantidad).filter(c -> c < 2).sum()`
 
 ### 2.9. Pregunta 9
 

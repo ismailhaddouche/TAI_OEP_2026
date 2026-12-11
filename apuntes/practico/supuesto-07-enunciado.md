@@ -62,49 +62,12 @@ La API admite un alta y devuelve un identificador para consultar su evolución. 
 
 ### 2.5. Pregunta 5
 
-¿Qué identificadores devuelve la consulta M1?
+En MongoDB, cada documento de `incidencias` contiene un array `revisiones` de objetos con campos `tipo` y `puntos`. ¿Qué filtro de `find` exige que una misma revisión sea de tipo TEC y tenga al menos 8 puntos?
 
-```javascript
-db.incidencias.insertMany([
-  {
-    _id: "I1",
-    estado: "ABIERTA",
-    revisiones: [
-      { tipo: "TEC", puntos: 9 },
-      { tipo: "ADM", puntos: 4 }
-    ]
-  },
-  {
-    _id: "I2",
-    estado: "CERRADA",
-    revisiones: [
-      { tipo: "TEC", puntos: 5 },
-      { tipo: "ADM", puntos: 9 }
-    ]
-  },
-  {
-    _id: "I3",
-    estado: "ABIERTA",
-    revisiones: [{ tipo: "TEC", puntos: 8 }]
-  }
-]);
-```
-
-```javascript
-db.incidencias.find(
-  {
-    revisiones: {
-      $elemMatch: { tipo: "TEC", puntos: { $gte: 8 } }
-    }
-  },
-  { _id: 1 }
-).sort({ _id: 1 });
-```
-
-- A) I1 únicamente.
-- B) I1 e I3.
-- C) I1, I2 e I3.
-- D) I2 únicamente.
+- A) `{ "revisiones.tipo": "TEC", "revisiones.puntos": { $gte: 8 } }`
+- B) `{ revisiones: { $elemMatch: { tipo: "TEC", puntos: { $gte: 8 } } } }`
+- C) `{ revisiones: { $elemMatch: { tipo: "TEC", puntos: { $gt: 8 } } } }`
+- D) `{ revisiones: { $elemMatch: { tipo: "ADM", puntos: { $gte: 8 } } } }`
 
 ### 2.6. Pregunta 6
 
@@ -117,19 +80,12 @@ db.incidencias.find(
 
 ### 2.7. Pregunta 7
 
-¿Qué identificadores devuelve la consulta SQL Q1 en el orden establecido?
+La tabla `outbox` tiene los campos `evento_id`, `incidencia_id` y `publicado` booleano no nulo. ¿Qué consulta SQL obtiene los eventos pendientes, ordenados ascendentemente por identificador?
 
-```sql
-SELECT evento_id
-FROM outbox
-WHERE publicado = FALSE
-ORDER BY evento_id;
-```
-
-- A) E1, E2, E3.
-- B) E1, E2.
-- C) E1, E3.
-- D) E2, E3.
+- A) `SELECT evento_id FROM outbox WHERE publicado = TRUE ORDER BY evento_id;`
+- B) `SELECT incidencia_id FROM outbox WHERE publicado = FALSE ORDER BY evento_id;`
+- C) `SELECT evento_id FROM outbox WHERE publicado = FALSE ORDER BY evento_id;`
+- D) `SELECT evento_id FROM outbox WHERE publicado = FALSE ORDER BY evento_id DESC;`
 
 ### 2.8. Pregunta 8
 
@@ -196,27 +152,12 @@ Se quiere asegurar que las modificaciones de una incidencia sean visibles en la 
 
 ### 2.13. Pregunta 13
 
-¿Qué lista produce el fragmento P1?
+El servicio dispone de `incidencias`, una lista Python de tuplas `(id, estado, prioridad)`. ¿Qué expresión devuelve los identificadores de las abiertas respetando el orden de la lista?
 
-```python
-incidencias = [
-    ("I1", "ABIERTA", 2),
-    ("I2", "CERRADA", 8),
-    ("I3", "ABIERTA", 5),
-]
-
-abiertas = [i for i in incidencias if i[1] == "ABIERTA"]
-resultado = [
-    i[0] for i in sorted(
-        abiertas, key=lambda i: i[2], reverse=True
-    )
-]
-```
-
-- A) `['I3', 'I1']`.
-- B) `['I3', 'I2', 'I1']`.
-- C) `['I1', 'I3']`.
-- D) `['I2', 'I3']`.
+- A) `[i[0] for i in incidencias if i[1] == 'ABIERTA']`
+- B) `[i[1] for i in incidencias if i[1] == 'ABIERTA']`
+- C) `[i[0] for i in incidencias if i[1] != 'ABIERTA']`
+- D) `[i[0] for i in incidencias if i[2] == 'ABIERTA']`
 
 ### 2.14. Pregunta 14
 

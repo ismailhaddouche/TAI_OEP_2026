@@ -20,17 +20,12 @@ El contenedor registra `ICalculador` por petición con `AddScoped` y configura `
 
 ### 2.1. Pregunta 1
 
-El módulo distribuye 11 unidades de un importe entre tres partidas y calcula el resto. Indique la salida de C1.
+Se declara `int importe = 11;`. ¿Qué expresión C# calcula el resto de dividir dicho importe entre tres partidas?
 
-```csharp
-int n = 11;
-Console.WriteLine($"{n / 3} {n % 3}");
-```
-
-- A) `2 3`.
-- B) `3 3`.
-- C) `2 2`.
-- D) `3 2`.
+- A) `importe / 3.0`
+- B) `importe / 3`
+- C) `importe & 3`
+- D) `importe % 3`
 
 ### 2.2. Pregunta 2
 
@@ -43,18 +38,12 @@ Console.WriteLine($"{n / 3} {n % 3}");
 
 ### 2.3. Pregunta 3
 
-Al calcular un importe opcional, se ejecuta C2. ¿Qué valor muestra?
+Se dispone de `int? importe`, cuyo valor puede ser nulo. ¿Qué expresión C# de tipo `int` conserva el importe cuando existe y utiliza 5 en caso contrario?
 
-```csharp
-int? cantidad = null;
-int total = (cantidad ?? 5) + 2;
-Console.WriteLine(total);
-```
-
-- A) `5`.
-- B) `7`.
-- C) `0`.
-- D) `null`.
+- A) `importe ??= null`
+- B) `importe ?? 5`
+- C) `importe?.ToString() ?? "5"`
+- D) `importe.GetValueOrDefault()`
 
 ### 2.4. Pregunta 4
 
@@ -85,23 +74,12 @@ Console.WriteLine($"{b.Nombre()} {d.Nombre()}");
 
 ### 2.5. Pregunta 5
 
-La aplicación genera una colección de importes mediante LINQ. ¿Qué contiene `resultado` tras ejecutar L1?
+Con `datos` de tipo `List<int>`, ¿qué expresión LINQ materializa en un array únicamente los valores pares multiplicados por dos?
 
-```csharp
-var datos = new List<int> { 1, 2, 3, 4, 5 };
-
-var consulta = datos
-    .Where(x => x % 2 == 0)
-    .Select(x => x * 2);
-
-datos.Add(6);
-int[] resultado = consulta.ToArray();
-```
-
-- A) `[4, 8]`.
-- B) `[4, 8, 10, 12]`.
-- C) `[4, 8, 12]`.
-- D) `[2, 4, 6]`.
+- A) `datos.Where(x => x % 2 != 0).Select(x => x * 2).ToArray()`
+- B) `datos.Select(x => x * 2).Where(x => x % 2 == 0).ToArray()`
+- C) `datos.Where(x => x % 2 == 0).Select(x => x * 2).ToArray()`
+- D) `datos.Where(x => x % 2 == 0).Select(x => x * 2).ToList()`
 
 ### 2.6. Pregunta 6
 
@@ -136,22 +114,12 @@ var totales = solicitudes
 
 ### 2.8. Pregunta 8
 
-Si ambas tareas de A1 finalizan correctamente, ¿qué valor devuelve el método?
+En un método `async Task<int>` se dispone de `Task<int> a` y `Task<int> b`. ¿Qué instrucción espera ambas tareas y devuelve la suma de sus resultados sin bloquear explícitamente el hilo?
 
-```csharp
-static async Task<int> CalcularAsync()
-{
-    Task<int> a = Task.FromResult(5);
-    Task<int> b = Task.FromResult(6);
-    int[] resultados = await Task.WhenAll(a, b);
-    return resultados.Sum();
-}
-```
-
-- A) `30`.
-- B) `5`.
-- C) `11`.
-- D) `6`.
+- A) `return (await Task.WhenAny(a, b)).Sum();`
+- B) `return await Task.WhenAll(a, b);`
+- C) `return (await Task.WhenAll(a, b)).Sum();`
+- D) `return Task.WaitAll(a, b).Sum();`
 
 ### 2.9. Pregunta 9
 
@@ -182,19 +150,12 @@ Según el diagrama, `ServicioAyudas` accede a los datos mediante `AyudasContext`
 
 ### 2.12. Pregunta 12
 
-En E1, ¿qué efecto tiene AsNoTracking sobre las entidades devueltas por esa consulta?
+En un método asíncrono, con `db.Solicitudes` de tipo `DbSet<Solicitud>`, ¿qué expresión EF Core obtiene las solicitudes abiertas sin incorporarlas al seguimiento de cambios del contexto?
 
-```csharp
-var abiertas = await db.Solicitudes
-    .AsNoTracking()
-    .Where(s => s.Estado == "ABIERTO")
-    .ToListAsync();
-```
-
-- A) Las entidades se marcan como añadidas al contexto.
-- B) Las entidades se marcan como eliminadas del contexto.
-- C) Las entidades se materializan sin seguimiento de cambios.
-- D) Las entidades se materializan con seguimiento de solo lectura.
+- A) `await db.Solicitudes.AsNoTracking().Where(s => s.Estado != "ABIERTO").ToListAsync()`
+- B) `await db.Solicitudes.AsTracking().Where(s => s.Estado == "ABIERTO").ToListAsync()`
+- C) `await db.Solicitudes.AsNoTracking().Where(s => s.Estado == "ABIERTO").ToListAsync()`
+- D) `await db.Solicitudes.AsNoTracking().Where(s => s.Estado == "ABIERTO").CountAsync()`
 
 ### 2.13. Pregunta 13
 

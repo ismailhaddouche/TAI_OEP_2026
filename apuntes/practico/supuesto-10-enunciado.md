@@ -55,35 +55,21 @@ Al descomponer R en las relaciones `unidad`, `curso`, `persona` e `inscripcion`,
 
 ### 2.4. Pregunta 4
 
-En el importador se prueban los índices de un vector mediante P1. ¿Qué lista resulta?
+El importador Python recibe una lista de diccionarios `datos`, cada uno con la clave `curso_id`. ¿Qué expresión obtiene los identificadores sin repetición como un conjunto?
 
-```python
-datos = [2, 3, 4, 5, 6]
-resultado = [datos[i] * 2 for i in range(1, 4)]
-```
-
-- A) [6, 10].
-- B) [6, 8, 10, 12].
-- C) [2, 4, 6].
-- D) [6, 8, 10].
+- A) `(d['curso_id'] for d in datos)`
+- B) `[d['curso_id'] for d in datos]`
+- C) `{d for d in datos}`
+- D) `{d['curso_id'] for d in datos}`
 
 ### 2.5. Pregunta 5
 
-¿Qué devuelve Q1 para el curso 30?
+Para listar todos los cursos, aunque no tengan inscripciones, y calcular su nota media (NULL cuando no haya notas), se agrupa por `c.id`. ¿Qué cláusula completa `FROM curso c`?
 
-```sql
-SELECT c.id, COUNT(i.persona_id) AS total,
-       AVG(i.nota) AS media
-FROM curso c
-LEFT JOIN inscripcion i ON i.curso_id = c.id
-GROUP BY c.id
-ORDER BY c.id;
-```
-
-- A) Una fila con total 0 y media NULL.
-- B) Una fila con total 1 y media 0.
-- C) Una fila con total 0 y media 0.
-- D) Ninguna fila.
+- A) `LEFT JOIN inscripcion i ON c.id = i.curso_id`
+- B) `INNER JOIN inscripcion i ON c.id = i.curso_id`
+- C) `LEFT JOIN inscripcion i ON c.id = i.persona_id`
+- D) `CROSS JOIN inscripcion i`
 
 ### 2.6. Pregunta 6
 
@@ -96,21 +82,12 @@ En el proceso de importación, ¿qué recurso comparten normalmente los hilos de
 
 ### 2.7. Pregunta 7
 
-¿Qué par de rangos (RANK, DENSE_RANK) obtiene la persona 3 en Q2 para el curso 10?
+En una consulta de inscripciones, ¿qué expresión asigna rangos por curso, de mayor a menor nota, sin dejar huecos después de los empates?
 
-```sql
-SELECT persona_id, nota,
-       RANK() OVER (ORDER BY nota DESC) AS r,
-       DENSE_RANK() OVER (ORDER BY nota DESC) AS dr
-FROM inscripcion
-WHERE curso_id = 10
-ORDER BY nota DESC, persona_id;
-```
-
-- A) (2, 3).
-- B) (2, 2).
-- C) (3, 2).
-- D) (3, 3).
+- A) `ROW_NUMBER() OVER (PARTITION BY curso_id ORDER BY nota DESC)`
+- B) `RANK() OVER (PARTITION BY curso_id ORDER BY nota DESC)`
+- C) `DENSE_RANK() OVER (PARTITION BY curso_id ORDER BY nota DESC)`
+- D) `DENSE_RANK() OVER (PARTITION BY curso_id ORDER BY nota ASC)`
 
 ### 2.8. Pregunta 8
 
@@ -231,19 +208,12 @@ El equipo quiere detectar automáticamente algunos problemas de accesibilidad de
 
 ### 2.18. Pregunta 18
 
-¿Qué imprime J2 al ejecutarse con los datos indicados?
+El servicio Java necesita declarar una constante de clase `MAX_PLAZAS` accesible públicamente, de tipo entero, con valor 20 y que no pueda reasignarse. ¿Qué declaración es correcta?
 
-```java
-boolean autorizado = true;
-int base = 10;
-int total = autorizado ? base + 3 : base + 8;
-System.out.println(total);
-```
-
-- A) 18.
-- B) 10.
-- C) 13.
-- D) 15.
+- A) `public final int MAX_PLAZAS = 20;`
+- B) `public static int MAX_PLAZAS = 20;`
+- C) `public static final int MAX_PLAZAS = 20;`
+- D) `public const int MAX_PLAZAS = 20;`
 
 ### 2.19. Pregunta 19
 

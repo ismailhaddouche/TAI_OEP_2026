@@ -91,41 +91,21 @@ Según el modelo lógico, ¿qué restricción evita dos líneas del mismo produc
 
 ### 2.8. Pregunta 8
 
-¿Qué identificadores devuelve Q1, en el orden establecido?
+Se necesita listar las unidades que no tienen ningún pedido aprobado, incluidas las que no tienen pedidos. ¿Qué predicado debe añadirse a `SELECT u.id FROM unidad u WHERE`?
 
-```sql
-SELECT u.id
-FROM unidad u
-WHERE NOT EXISTS (
-    SELECT 1
-    FROM pedido p
-    WHERE p.unidad_id = u.id
-      AND p.estado = 'APROBADO'
-)
-ORDER BY u.id;
-```
-
-- A) 2, 4.
-- B) 4 únicamente.
-- C) 1, 3.
-- D) 2, 3, 4.
+- A) `NOT EXISTS (SELECT 1 FROM pedido p WHERE p.unidad_id = u.id AND p.estado = 'APROBADO')`
+- B) `EXISTS (SELECT 1 FROM pedido p WHERE p.unidad_id = u.id AND p.estado <> 'APROBADO')`
+- C) `NOT EXISTS (SELECT 1 FROM pedido p WHERE p.unidad_id = u.id AND p.estado <> 'APROBADO')`
+- D) `NOT EXISTS (SELECT 1 FROM pedido p WHERE p.estado = 'APROBADO')`
 
 ### 2.9. Pregunta 9
 
-¿Qué valor tiene la columna `total` en la fila de la unidad 4 que devuelve Q2?
+Al contar pedidos mediante `unidad u LEFT JOIN pedido p ON p.unidad_id = u.id`, agrupando por `u.id`, ¿qué expresión devuelve el número de pedidos de cada unidad, incluido cero cuando no tiene ninguno?
 
-```sql
-SELECT u.id, COUNT(p.id) AS total
-FROM unidad u
-LEFT JOIN pedido p ON p.unidad_id = u.id
-GROUP BY u.id
-ORDER BY u.id;
-```
-
-- A) No aparece ninguna fila.
-- B) NULL.
-- C) 1.
-- D) 0.
+- A) `COUNT(DISTINCT u.id)`
+- B) `COUNT(*)`
+- C) `COUNT(u.id)`
+- D) `COUNT(p.id)`
 
 ### 2.10. Pregunta 10
 
@@ -146,37 +126,21 @@ ORDER BY l.pedido_id;
 
 ### 2.11. Pregunta 11
 
-¿Qué pedidos devuelve Q4, ordenados por id?
+En una consulta que agrupa las líneas por `l.pedido_id` y une `producto p` por su clave, ¿qué cláusula conserva los pedidos con importe total de al menos 50 euros?
 
-```sql
-SELECT l.pedido_id
-FROM linea l
-JOIN producto p ON p.id = l.producto_id
-GROUP BY l.pedido_id
-HAVING SUM(l.cantidad * p.precio) >= 50
-ORDER BY l.pedido_id;
-```
-
-- A) 104 únicamente.
-- B) 101, 104.
-- C) 102, 103.
-- D) 101, 102, 104.
+- A) `WHERE SUM(l.cantidad * p.precio) >= 50`
+- B) `HAVING SUM(l.cantidad * p.precio) >= 50`
+- C) `HAVING COUNT(l.cantidad * p.precio) >= 50`
+- D) `HAVING AVG(l.cantidad * p.precio) >= 50`
 
 ### 2.12. Pregunta 12
 
-Para comprobar qué productos se repiten en dos pedidos, se ejecuta Q5. Indique los identificadores obtenidos, en el orden establecido.
+Entre dos consultas que seleccionan `producto_id` de las líneas de los pedidos 101 y 102, ¿qué operador SQL permite obtener los identificadores comunes sin duplicados?
 
-```sql
-SELECT producto_id FROM linea WHERE pedido_id = 101
-INTERSECT
-SELECT producto_id FROM linea WHERE pedido_id = 102
-ORDER BY producto_id;
-```
-
-- A) 10, 20, 30, 40.
-- B) 10, 30.
-- C) 20.
-- D) 10, 20.
+- A) `UNION ALL`
+- B) `UNION`
+- C) `INTERSECT`
+- D) `EXCEPT`
 
 ### 2.13. Pregunta 13
 
@@ -218,24 +182,12 @@ ORDER BY rango, pedido_id;
 
 ### 2.15. Pregunta 15
 
-¿Qué total devuelve Q8?
+Se requiere actualizar `stock` restando dos unidades al producto 10, solo si hay existencias suficientes. ¿Qué sentencia PostgreSQL realiza la comprobación y modificación en una misma operación?
 
-```sql
-WITH cantidades AS (
-    SELECT producto_id, SUM(cantidad) AS total
-    FROM linea
-    GROUP BY producto_id
-)
-SELECT SUM(c.total) AS unidades
-FROM cantidades c
-JOIN producto p ON p.id = c.producto_id
-WHERE p.precio < 15;
-```
-
-- A) 12.
-- B) 8.
-- C) 6.
-- D) 10.
+- A) `UPDATE producto SET stock = stock - 2 WHERE id = 10 AND stock <= 2;`
+- B) `UPDATE producto SET stock = stock - 2 WHERE id = 10 AND stock >= 2;`
+- C) `UPDATE producto SET stock = 2 WHERE id = 10 AND stock >= 2;`
+- D) `UPDATE producto SET stock = stock - 2 WHERE id = 10 OR stock >= 2;`
 
 ### 2.16. Pregunta 16
 

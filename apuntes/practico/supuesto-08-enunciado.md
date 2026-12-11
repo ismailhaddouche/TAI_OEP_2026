@@ -125,7 +125,7 @@ Con `Repositorio r` inyectado en el servicio, ¿qué cuerpo de método Java resp
 
 ### 2.12. Pregunta 12
 
-¿Qué patrón GoF representa P1, donde un objeto notifica a los suscriptores registrados al cambiar el estado?
+¿Qué patrón GoF representa el componente de avisos P1, que notifica a los suscriptores registrados al cambiar el estado?
 
 En P1, el notificador conserva las funciones suscritas y las invoca en orden de alta.
 
@@ -136,42 +136,12 @@ En P1, el notificador conserva las funciones suscritas y las invoca en orden de 
 
 ### 2.13. Pregunta 13
 
-¿Qué salida produce P1 tras las operaciones indicadas?
+El gestor debe comunicar un estado `String estado` a los suscriptores de `List<Consumer<String>> observadores`, en orden de registro. ¿Qué instrucción Java realiza esa operación?
 
-```java
-import java.util.ArrayList;
-import java.util.List;
-import java.util.function.Consumer;
-
-class NotificadorEstado {
-    private String estado = "PRESENTADO";
-    private final List<Consumer<String>> observadores =
-        new ArrayList<>();
-
-    void suscribir(Consumer<String> observador) {
-        observadores.add(observador);
-    }
-
-    void cambiar(String nuevoEstado) {
-        estado = nuevoEstado;
-        for (Consumer<String> observador : observadores) {
-            observador.accept(estado);
-        }
-    }
-}
-```
-
-```java
-NotificadorEstado n = new NotificadorEstado();
-n.suscribir(s -> System.out.println("A:" + s));
-n.suscribir(s -> System.out.println("B:" + s));
-n.cambiar("REVISION");
-```
-
-- A) `B:REVISION` y después `A:REVISION`.
-- B) Solo `A:REVISION`.
-- C) `A:REVISION` y después `B:REVISION`.
-- D) `A:PRESENTADO` y después `B:PRESENTADO`.
+- A) `observadores.stream().map(o -> o.accept(estado));`
+- B) `observadores.forEach(o -> o.apply(estado));`
+- C) `observadores.forEach(o -> o.accept(estado));`
+- D) `observadores.forEach(o -> o.get(estado));`
 
 ### 2.14. Pregunta 14
 
@@ -211,12 +181,12 @@ El equipo extrae un método privado para eliminar duplicación, conservando el c
 
 ### 2.18. Pregunta 18
 
-El gestor usa Maven y JUnit. ¿Qué fase permite ejecutar sus pruebas unitarias sin pasar por la fase de empaquetado?
+En una prueba JUnit Jupiter del gestor, `servicio.buscar(101L)` debe devolver un objeto no nulo. Con `Assertions` importada, ¿qué instrucción verifica esa condición?
 
-- A) `test`.
-- B) `compile`.
-- C) `package`.
-- D) `deploy`.
+- A) `Assertions.assertNotNull(servicio.buscar(101L));`
+- B) `Assertions.assertNull(servicio.buscar(101L));`
+- C) `Assertions.assertFalse(servicio.buscar(101L) != null);`
+- D) `Assertions.assertEquals(null, servicio.buscar(101L));`
 
 ### 2.19. Pregunta 19
 

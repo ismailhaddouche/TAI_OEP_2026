@@ -16,25 +16,18 @@ Para localizar solicitudes por clave numérica se utiliza el árbol de búsqueda
 
 Para localizar unidades relacionadas con la tramitación se usa un grafo no dirigido. A se relaciona con B y C; B también con D y E; C también con E y F. No hay otras aristas. La búsqueda en anchura marca cada nodo al descubrirlo y examina sus vecinos por orden alfabético.
 
-El vector ordenado de B1 es `[5, 9, 14, 22, 31, 48]`. El acceso por índice tiene coste constante y DIV es división entera. Para O1 se usa otro vector, `[5, 2, 4, 1]`, y se realiza una sola pasada de izquierda a derecha. R1 recibe enteros no negativos pequeños, sin desbordamientos ni agotamiento de la pila. Los programas se ejecutan por separado. El fichero de índice tiene registros consecutivos de 32 bytes, sin cabecera ni relleno.
+El vector ordenado de B1 es `[5, 9, 14, 22, 31, 48]`. El acceso por índice tiene coste constante y DIV es división entera. R1 recibe enteros no negativos pequeños, sin desbordamientos ni agotamiento de la pila. Los programas se ejecutan por separado. El fichero de índice tiene registros consecutivos de 32 bytes, sin cabecera ni relleno.
 
 ## 2. Cuestionario
 
 ### 2.1. Pregunta 1
 
-El módulo de atención elimina dos solicitudes ya tramitadas de la cola. ¿Qué identificador imprime el código Java?
+Se utiliza `Deque<String> cola = new ArrayDeque<>();` para atender solicitudes por orden de llegada. `id` es un `String` no nulo. ¿Qué pareja de llamadas añade al final y extrae del principio, devolviendo `null` si está vacía?
 
-```java
-var cola = new ArrayDeque<>(List.of("S101", "S102", "S103", "S104"));
-cola.removeFirst();
-cola.removeFirst();
-System.out.println(cola.peekFirst());
-```
-
-- A) `S102`.
-- B) `S104`.
-- C) `null`.
-- D) `S103`.
+- A) `cola.addLast(id); cola.removeFirst();`
+- B) `cola.addFirst(id); cola.pollFirst();`
+- C) `cola.addLast(id); cola.pollLast();`
+- D) `cola.addLast(id); cola.pollFirst();`
 
 ### 2.2. Pregunta 2
 
@@ -162,18 +155,12 @@ El módulo Python debe localizar una solicitud por su identificador en un diccio
 
 ### 2.10. Pregunta 10
 
-Si `v = [5, 2, 4, 1]`, ¿qué valor tiene al terminar esta pasada O1 en Python?
+En una lista Python `v` de enteros, ¿qué instrucción intercambia dos elementos contiguos sin perder ninguno, suponiendo que `i` e `i+1` son índices válidos?
 
-```python
-for i in range(len(v) - 1):
-    if v[i] > v[i + 1]:
-        v[i], v[i + 1] = v[i + 1], v[i]
-```
-
-- A) `[1, 2, 4, 5]`.
-- B) `[5, 4, 2, 1]`.
-- C) `[2, 5, 4, 1]`.
-- D) `[2, 4, 1, 5]`.
+- A) `v[i], v[i+1] = v[i+1], v[i+1]`
+- B) `v[i], v[i+1] = v[i], v[i+1]`
+- C) `v[i] = v[i+1]; v[i+1] = v[i]`
+- D) `v[i], v[i+1] = v[i+1], v[i]`
 
 ### 2.11. Pregunta 11
 
@@ -215,25 +202,12 @@ int main(void)
 
 ### 2.13. Pregunta 13
 
-El módulo calcula un valor entero de control mediante C2. ¿Qué imprime?
+El módulo C11 recibe un entero `int n`, que puede ser positivo, cero o negativo. ¿Qué condición identifica los números impares?
 
-```c
-#include <stdio.h>
-
-int main(void)
-{
-    int n = 7;
-    int resultado = (n / 2) * 2 + n % 2 - 1;
-
-    printf("%d\n", resultado);
-    return 0;
-}
-```
-
-- A) `12`.
-- B) `8`.
-- C) `6`.
-- D) `4`.
+- A) `n % 2 == 0`
+- B) `n % 2 == 1`
+- C) `n % 2 != 0`
+- D) `n / 2 != 0`
 
 ### 2.14. Pregunta 14
 
@@ -267,54 +241,21 @@ Usa la función R1 de la pregunta 14.
 
 ### 2.16. Pregunta 16
 
-La aplicación mantiene una lista de identificadores pendientes. ¿Qué imprime J1 después de las operaciones de alta y baja?
+Una `List<Integer> ids` contiene identificadores. ¿Qué llamada Java elimina la primera aparición del valor 20 si existe, en lugar de eliminar por índice?
 
-```java
-import java.util.ArrayList;
-import java.util.List;
-
-public class Ejemplo {
-    public static void main(String[] args) {
-        List<Integer> ids = new ArrayList<>();
-        ids.add(10);
-        ids.add(20);
-        ids.add(30);
-
-        ids.remove(0);
-        ids.remove(Integer.valueOf(20));
-        ids.add(40);
-
-        System.out.println(ids);
-    }
-}
-```
-
-- A) `[30, 40]`.
-- B) `[10, 30, 40]`.
-- C) `[10, 20, 30, 40]`.
-- D) `[10, 40]`.
+- A) `ids.remove(Integer.valueOf(20));`
+- B) `ids.remove(20);`
+- C) `ids.removeAll(List.of(20));`
+- D) `ids.set(20, null);`
 
 ### 2.17. Pregunta 17
 
-Para identificar solicitudes con el mismo código se comparan dos cadenas en Java. ¿Qué salida produce J2?
+En Java, `a` y `b` son cadenas no nulas que pueden ser objetos distintos. ¿Qué expresión comprueba si su contenido coincide exactamente, distinguiendo mayúsculas y minúsculas?
 
-```java
-public class Ejemplo {
-    public static void main(String[] args) {
-        String a = new String("registro");
-        String b = new String("registro");
-
-        System.out.println(
-            a.equals(b) + " " + (a == b)
-        );
-    }
-}
-```
-
-- A) `false true`.
-- B) `true false`.
-- C) `false false`.
-- D) `true true`.
+- A) `a == b`
+- B) `a.equals(b)`
+- C) `a.equalsIgnoreCase(b)`
+- D) `a.compareTo(b) != 0`
 
 ### 2.18. Pregunta 18
 
@@ -335,22 +276,12 @@ print(a, b)
 
 ### 2.19. Pregunta 19
 
-El módulo de estadísticas cuenta apariciones por identificador mediante P2. ¿Qué diccionario muestra?
+Con `frecuencias` un diccionario Python de identificadores a contadores y `codigo` el identificador actual, ¿qué instrucción incrementa el contador en uno y lo inicializa a uno si aún no existe?
 
-```python
-solicitudes = [101, 102, 101]
-frecuencias = {}
-
-for codigo in solicitudes:
-    frecuencias[codigo] = frecuencias.get(codigo, 0) + 1
-
-print(frecuencias)
-```
-
-- A) `{101: 1, 102: 1}`.
-- B) `{101: 3, 102: 0}`.
-- C) `{101: 2, 102: 1}`.
-- D) `{101: 1, 102: 2}`.
+- A) `frecuencias[codigo] = frecuencias.get(codigo, 1) + 1`
+- B) `frecuencias[codigo] = frecuencias[codigo] + 1`
+- C) `frecuencias[codigo] = frecuencias.get(codigo, 0) + 1`
+- D) `frecuencias.setdefault(codigo, 1)`
 
 ### 2.20. Pregunta 20
 

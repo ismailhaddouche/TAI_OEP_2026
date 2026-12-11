@@ -60,39 +60,21 @@ En la relación provisional del apartado «Diseño y restricciones», ¿qué con
 
 ### 2.5. Pregunta 5
 
-¿Cuál es el resultado de la consulta Q1, en el orden indicado?
+Para contar los expedientes por unidad, incluidas las unidades sin expedientes, se realiza un `LEFT JOIN` de `unidad u` a `expediente e`. ¿Qué cláusula completa `SELECT u.id, COUNT(e.id) FROM unidad u LEFT JOIN expediente e ON e.unidad_id = u.id`?
 
-```sql
-SELECT u.id, COUNT(e.id) AS total
-FROM unidad AS u
-LEFT JOIN expediente AS e
-    ON e.unidad_id = u.id
-GROUP BY u.id
-ORDER BY u.id;
-```
-
-- A) (10, 3), (20, 2), (30, 1).
-- B) (10, 3), (20, 2), (30, 0).
-- C) (10, 5), (20, 5), (30, 5).
-- D) (10, 2), (20, 1).
+- A) `GROUP BY e.id ORDER BY u.id;`
+- B) `GROUP BY u.id ORDER BY u.id;`
+- C) `ORDER BY u.id GROUP BY u.id;`
+- D) `GROUP BY e.unidad_id ORDER BY e.unidad_id;`
 
 ### 2.6. Pregunta 6
 
-¿Qué filas devuelve la consulta Q2?
+Se quiere localizar las unidades con al menos dos expedientes pendientes. ¿Qué cláusula completa `SELECT unidad_id, COUNT(*) FROM expediente WHERE estado = 'PENDIENTE' GROUP BY unidad_id`?
 
-```sql
-SELECT unidad_id, COUNT(*) AS total
-FROM expediente
-WHERE estado = 'PENDIENTE'
-GROUP BY unidad_id
-HAVING COUNT(*) >= 2
-ORDER BY unidad_id;
-```
-
-- A) (20, 2).
-- B) (10, 2).
-- C) (10, 1), (20, 1).
-- D) (10, 3), (20, 2).
+- A) `WHERE COUNT(*) >= 2;`
+- B) `HAVING COUNT(*) >= 2;`
+- C) `HAVING COUNT(*) > 2;`
+- D) `HAVING SUM(unidad_id) >= 2;`
 
 ### 2.7. Pregunta 7
 
@@ -143,33 +125,12 @@ ROLLBACK;
 
 ### 2.11. Pregunta 11
 
-¿Qué valor devuelve el método contarPendientes para el array de prueba del fragmento siguiente?
+En `Estadisticas.java`, con `estados` de tipo `String[]` que puede contener valores nulos, ¿qué condición Java cuenta solo los elementos cuyo contenido es `PENDIENTE` sin lanzar `NullPointerException`?
 
-```java
-public class Estadisticas {
-    public static int contarPendientes(String[] estados) {
-        int total = 0;
-        for (String estado : estados) {
-            if ("PENDIENTE".equals(estado)) {
-                total++;
-            }
-        }
-        return total;
-    }
-
-    public static void main(String[] args) {
-        String[] estados = {
-            "PENDIENTE", "RESUELTO", "PENDIENTE", null
-        };
-        System.out.println(contarPendientes(estados));
-    }
-}
-```
-
-- A) 3
-- B) 1
-- C) 2
-- D) 5
+- A) `estado == "PENDIENTE"`
+- B) `estado.equals("PENDIENTE")`
+- C) `"PENDIENTE".equals(estado)`
+- D) `estado.compareTo("PENDIENTE") == 0`
 
 ### 2.12. Pregunta 12
 

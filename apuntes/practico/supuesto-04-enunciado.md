@@ -42,31 +42,12 @@ Según el modelo, ¿qué condición de unión asocia cada fragmento `f` con su d
 
 ### 2.3. Pregunta 3
 
-Al ejecutar P1 para el usuario de la unidad 1, indique qué identificadores se guardan en la lista `resultado`.
+Se dispone de una lista Python `documentos` de tuplas `(id, unidad, similitud)`. ¿Qué comprensión filtra únicamente los documentos de la unidad 1 con similitud de al menos 0,75?
 
-```python
-documentos = [
-    ("D1", 1, 0.80),
-    ("D2", 2, 0.99),
-    ("D3", 1, 0.90),
-    ("D4", 1, 0.60),
-]
-
-autorizados = [
-    d for d in documentos
-    if d[1] == 1 and d[2] >= 0.75
-]
-
-ordenados = sorted(
-    autorizados, key=lambda d: (-d[2], d[0])
-)
-resultado = [d[0] for d in ordenados[:2]]
-```
-
-- A) `['D2', 'D3']`.
-- B) `['D3', 'D4']`.
-- C) `['D1', 'D3']`.
-- D) `['D3', 'D1']`.
+- A) `[d for d in documentos if d[1] != 1 and d[2] >= 0.75]`
+- B) `[d for d in documentos if d[1] == 1 or d[2] >= 0.75]`
+- C) `[d for d in documentos if d[1] == 1 and d[2] > 0.75]`
+- D) `[d for d in documentos if d[1] == 1 and d[2] >= 0.75]`
 
 ### 2.4. Pregunta 4
 
@@ -190,19 +171,12 @@ Según el diagrama, ¿qué clave primaria identifica una fila de `resumen` y per
 
 ### 2.14. Pregunta 14
 
-¿Qué total devuelve Q1 para la unidad 1?
+¿Qué consulta PostgreSQL obtiene una fila por unidad con la suma de sus consultas históricas?
 
-```sql
-SELECT unidad_id, SUM(consultas) AS total
-FROM resumen
-GROUP BY unidad_id
-ORDER BY unidad_id;
-```
-
-- A) 150.
-- B) 230.
-- C) 180.
-- D) 100.
+- A) `SELECT unidad_id, SUM(consultas) FROM resumen GROUP BY unidad_id;`
+- B) `SELECT unidad_id, COUNT(consultas) FROM resumen GROUP BY unidad_id;`
+- C) `SELECT unidad_id, SUM(consultas) FROM resumen GROUP BY mes;`
+- D) `SELECT unidad_id, AVG(consultas) FROM resumen GROUP BY unidad_id;`
 
 ### 2.15. Pregunta 15
 
@@ -242,18 +216,12 @@ ORDER BY unidad_id, mes;
 
 ### 2.17. Pregunta 17
 
-¿Qué número de consultas devuelve Q4 para las filas del mes de enero?
+¿Qué predicado SQL selecciona las filas de enero de 2026 de `resumen`, teniendo en cuenta que `mes` es de tipo `date` y se almacena el primer día del mes?
 
-```sql
-SELECT SUM(consultas) AS total
-FROM resumen
-WHERE mes = DATE '2026-01-01';
-```
-
-- A) 180.
-- B) 80.
-- C) 100.
-- D) 260.
+- A) `WHERE mes = DATE '2026-01-01'`
+- B) `WHERE mes = DATE '2026-01-31'`
+- C) `WHERE mes > DATE '2026-01-01' AND mes < DATE '2026-02-01'`
+- D) `WHERE mes = DATE '2026-02-01'`
 
 ### 2.18. Pregunta 18
 
