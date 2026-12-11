@@ -8,7 +8,7 @@ Estas instrucciones se aplican al mantenimiento del repositorio de preparación 
 | --- | --- |
 | [Programa oficial](skills/contenido.md) | Bloques, numeración, títulos y alcance de cada tema. |
 | [Guía editorial](skills/estilo.md) | Reglas obligatorias de redacción, estructura, diagramas, fuentes, maquetación y control de calidad. |
-| [Guía de edición y exportación](skills/editar-y-exportar.md) | Dependencias, comandos, exportación desde un fork y GitHub Actions. |
+| [Guía de edición y exportación](skills/editar-y-exportar.md) | Dependencias, comandos, publicación en Releases y exportación desde un fork. |
 | [README.md](README.md) | Autoría del Grupo TAI AGE, enlaces a la web y Telegram, licencias, mapa del material y descarga de los PDF. Es el único README del repositorio. |
 
 `skills/contenido.md` se consulta en modo de solo lectura y se conserva intacto, incluida su ruta. Copia literalmente la numeración y los títulos oficiales, con su puntuación y capitalización. Las correcciones del material se hacen en los archivos de estudio correspondientes.
@@ -46,4 +46,4 @@ Las dependencias de Python están en [requirements.txt](requirements.txt). La gu
 - Para una exportación solicitada, usa `python -m scripts.pdf <volumen>` con `apuntes`, `tests`, `supuestos` o `resumenes`. El comando `python -m scripts.pdf` exporta los cuatro. La salida predeterminada es `dist/`, excluida de Git.
 - Para cambios exclusivamente documentales, revisa el diff, los enlaces y las referencias a rutas y comandos.
 
-[Exportar los cuatro PDF A4 de TAI](.github/workflows/exportar-pdf.yml) se ejecuta con cada push a `main` y admite la ejecución manual. Valida el banco de tests antes de exportar y sube un artefacto por volumen. En la rama `main` del repositorio original, publica una nueva versión en Releases cuando los cuatro PDF están disponibles. El [README](README.md#descargar-los-cuatro-pdf) enlaza las descargas directas y la [guía de exportación](skills/editar-y-exportar.md) describe la ejecución local y desde un fork.
+[Exportar los cuatro PDF A4 de TAI](.github/workflows/exportar-pdf.yml) se ejecuta con cada push a `main` y admite la ejecución manual. Valida el banco de tests antes de exportar y sube un artefacto por volumen. En `main` del repositorio original, publica los cuatro PDF juntos en Releases. Los [enlaces directos del README](README.md#descargar-los-cuatro-pdf) apuntan a la última versión publicada. La [guía de exportación](skills/editar-y-exportar.md#en-github) describe la publicación y la descarga de artefactos desde un fork.

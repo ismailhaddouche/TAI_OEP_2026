@@ -39,7 +39,7 @@ Los enlaces apuntan a la [última versión publicada](https://github.com/ismailh
 
 ## Generar los PDF
 
-GitHub Actions genera los PDF con cada push a `main` y publica la nueva versión cuando los cuatro archivos están listos. Para iniciar la exportación manualmente, abre el workflow **Exportar los cuatro PDF A4 de TAI** y pulsa **Run workflow**.
+GitHub Actions genera los PDF con cada push a `main` del repositorio original. La versión anterior sigue disponible hasta que se publican juntos los cuatro PDF nuevos. La [guía de exportación](skills/editar-y-exportar.md#en-github) explica cómo ejecutar el workflow manualmente.
 
 En local, desde la raíz y con las dependencias de la [guía de edición y exportación](skills/editar-y-exportar.md) instaladas:
 

@@ -1434,5 +1434,6 @@ Las especificaciones de esta guía son obligatorias para los agentes. Las medida
 
 ### 21.4. Verificación de la exportación
 
-- Ejecutar el generador del material modificado. Para cambios del motor, dependencias o estilo compartido, generar los cuatro PDF con el lanzador general. La [guía de edición y exportación](editar-y-exportar.md) describe la ejecución local y en Actions.
+- Ejecutar el generador del material modificado. Para cambios del motor, dependencias o estilo compartido, generar los cuatro PDF con el lanzador general. La [guía de edición y exportación](editar-y-exportar.md) documenta la generación local y la publicación en GitHub.
 - Comprobar portadas, cuadrícula, firma, ribetes, numeración e índices según el apartado 4.4. Revisar la lectura de los diagramas, el primer folio de cada enunciado afectado, la sincronización de respuestas y las dos páginas por ficha. Las validaciones automáticas no sustituyen la revisión de exactitud ni una comprobación visual cuando cambie el diseño.
+- Para compartir los PDF publicados, usar los [enlaces directos del README](../README.md#descargar-los-cuatro-pdf).

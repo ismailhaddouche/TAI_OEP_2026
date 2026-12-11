@@ -1,11 +1,21 @@
 # Editar y exportar
 
-## Desde un fork
+## En GitHub
+
+### Repositorio original
+
+Cada push a `main` activa el [workflow de exportación](../.github/workflows/exportar-pdf.yml). GitHub Actions valida el banco de tests, genera los cuatro PDF y publica la nueva versión en Releases cuando todos están subidos. Mientras tanto, los [enlaces directos del README](../README.md#descargar-los-cuatro-pdf) siguen apuntando a la última versión publicada.
+
+Para ejecutar el workflow manualmente, abre **Actions → Exportar los cuatro PDF A4 de TAI → Run workflow**. Elige la rama `main` para publicar en Releases. En otras ramas, los PDF quedan disponibles en **Artifacts** dentro de la ejecución.
+
+### Desde un fork
 
 1. Si tu cuenta tiene permiso, usa **Fork** en GitHub. No hace falta publicar la copia para generar los PDF.
 2. En la copia, entra en **Actions** y habilita los workflows si GitHub lo pide.
 3. Ve a **Exportar los cuatro PDF A4 de TAI → Run workflow** y elige la rama.
-4. Abre esa ejecución y descarga los cuatro archivos en **Artifacts**. No hacen falta secretos ni tokens adicionales: la acción solo lee el repositorio y sube los PDF de esa ejecución.
+4. Abre esa ejecución y descarga los cuatro volúmenes en **Artifacts**. Cada ZIP contiene un PDF.
+
+La exportación desde un fork usa los permisos de lectura del workflow. Los artefactos se conservan durante 30 días. La publicación automática en Releases está configurada para la rama `main` del repositorio original.
 
 Esto describe la parte técnica. La [licencia del material de estudio](../README.md#licencia-de-uso-del-material) no cambia por crear un fork; el permiso para crear un fork privado depende de la configuración del repositorio y de la organización en GitHub.
 
