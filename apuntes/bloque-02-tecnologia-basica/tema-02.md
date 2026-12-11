@@ -1286,6 +1286,8 @@ UHD 4K ≠ DCI 4K (4 096 × 2 160). Las denominaciones comerciales pueden variar
 
 Profundidad: bits por canal o píxel. True Color: RGB 24 bits (8/canal), 2²⁴ = 16 777 216 colores. Deep Color: 30 bits (10/canal, 2³⁰) o 36 bits (12/canal). Mayor profundidad ≠ mayor brillo.
 
+<u>CIELAB</u> es un espacio de color independiente del dispositivo. Representa la claridad y dos componentes cromáticas. Sirve de referencia para comparar colores entre captura, pantalla e impresión.
+
 HDR (High Dynamic Range): mayor rango de luminancia; requiere contenido, procesamiento, interfaz y pantalla compatibles. No depende solo de profundidad ni espacio de color.
 
 Progresivo (p): todas las líneas; entrelazado (i): campos alternos pares/impares. Ejemplo: 1080p y 1080i. CRT raster: recorrido de líneas; vectorial histórico: trazos directos.
@@ -1320,7 +1322,7 @@ Propiedades según diseño. OLED: negros profundos, posible retención/desgaste 
 | VGA | Señal de vídeo analógica. |
 | DVI | Interfaz digital (DVI-D), analógica (DVI-A) o combinada (DVI-I). |
 | HDMI | Transporte digital de vídeo y audio; prestaciones según versión y modo. |
-| DisplayPort | Interfaz digital de vídeo y audio; admite funciones según versión, como transmisión múltiple. |
+| DisplayPort | Interfaz digital de vídeo y audio. MST (Multi-Stream Transport) permite usar una salida para varias pantallas mediante un concentrador o una conexión en cadena, con equipos compatibles. |
 | USB Type-C | Puede transportar vídeo mediante DisplayPort Alternate Mode u otras modalidades compatibles. |
 | Thunderbolt | Puede transportar vídeo y datos a través de interfaces compatibles. |
 
@@ -1567,6 +1569,8 @@ Configuración: cámara, micrófono, altavoces, permisos, actualizaciones y cone
 - [IBM — Capacidades de conjuntos RAID](https://www.ibm.com/docs/P9ESS/p9ebj/diskarraycapacities.htm).
 - [HDMI Licensing Administrator — HDMI 2.2](https://www.hdmi.org/spec/hdmi2).
 - [VESA — DisplayPort 2.1](https://vesa.org/featured-articles/vesa-releases-displayport-2-1-specification/).
+- [VESA — Multi-Stream Transport en DisplayPort](https://www.vesa.org/wp-content/uploads/2010/12/DisplayPort-DevCon-Presentation-DP-1.2-Dec-2010-rev-2b.pdf#page=14).
+- [CIE — Espacio de color CIELAB, ISO/CIE 11664-4:2019](https://www.cie.co.at/publications/colorimetry-part-4-cie-1976-lab-colour-space-1).
 - [Library of Congress — Directrices para digitalización de conservación](https://www.loc.gov/preservation/resources/rt/guide/guid_dig.html).
 - [IETF — RFC 3550, RTP](https://datatracker.ietf.org/doc/html/rfc3550).
 - [IETF — RFC 3261, SIP](https://datatracker.ietf.org/doc/html/rfc3261).

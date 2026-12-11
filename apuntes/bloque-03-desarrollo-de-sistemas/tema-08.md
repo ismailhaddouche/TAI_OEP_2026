@@ -12,6 +12,8 @@ El <u>diseño universal o diseño para todas las personas</u> concibe productos,
 
 La <u>usabilidad</u> mide la eficacia, eficiencia y satisfacción de usuarios concretos al alcanzar objetivos en un contexto de uso determinado (ISO 9241-11:2018).
 
+ISO/IEC 25010:2023 describe la calidad del producto software. Dentro de ese modelo, la <u>capacidad de interacción</u> abarca propiedades como la facilidad de aprendizaje y la protección frente a errores de usuario.
+
 | Concepto | Finalidad | Ejemplo |
 | --- | --- | --- |
 | Accesibilidad | Eliminar barreras. | Formulario operable por teclado. |
@@ -695,6 +697,7 @@ La accesibilidad facilita el acceso legítimo y la adopción de controles sin su
 - [W3C: UAAG 2.0](https://www.w3.org/TR/UAAG20/).
 - [Center for Universal Design: principios del diseño universal](https://design.ncsu.edu/research/center-for-universal-design/).
 - [ISO 9241-11:2018](https://www.iso.org/standard/63500.html).
+- [ISO/IEC 25010:2023 — Modelo de calidad del producto](https://www.iso.org/standard/78176.html).
 - [ISO 9241-210:2019](https://www.iso.org/standard/77520.html).
 - [Nielsen Norman Group: heurísticas de usabilidad](https://www.nngroup.com/articles/ten-usability-heuristics/).
 - [OWASP Top 10:2025](https://top10.owasp.org/2025/).

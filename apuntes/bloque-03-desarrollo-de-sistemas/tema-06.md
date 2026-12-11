@@ -694,6 +694,8 @@ WS-Security puede proteger elementos de mensajes a través de intermediarios, fr
 
 La interfaz uniforme incluye identificación de recursos, manipulación mediante representaciones, mensajes autodescriptivos y HATEOAS (Hypermedia as the Engine of Application State). HATEOAS permite descubrir transiciones mediante enlaces y controles de hipermedia. Por ejemplo, la representación de una solicitud pendiente puede incluir un enlace para cancelarla; si ya está resuelta, la acción no está disponible y el enlace puede omitirse. Una petición sin estado de sesión previo puede consultar o cambiar el estado del recurso: stateless se refiere a la interacción, no a que el servidor carezca de datos.
 
+El <u>modelo de madurez de Richardson</u> distingue cuatro niveles de una API HTTP. El nivel 0 trata las peticiones como llamadas remotas (RPC). El nivel 1 identifica recursos, el nivel 2 aplica la semántica de los métodos y códigos de estado HTTP y el nivel 3 incorpora controles de hipermedia.
+
 ### 9.2. Operaciones, parches y errores
 
 | CRUD | Operación habitual |
@@ -926,6 +928,7 @@ La latencia mide el tiempo de respuesta y el throughput (rendimiento o tasa de p
 - [W3C: WS-Addressing](https://www.w3.org/TR/ws-addr-core/).
 - [W3C: WS-Policy](https://www.w3.org/TR/ws-policy/).
 - [Roy Fielding: Architectural Styles and the Design of Network-based Software Architectures, capítulo 5](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm).
+- [Microsoft Learn — Diseño de API web y modelo de madurez de Richardson](https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design).
 - [IETF: RFC 3986, URI](https://www.rfc-editor.org/rfc/rfc3986).
 - [IETF: RFC 9110, semántica HTTP](https://www.rfc-editor.org/rfc/rfc9110).
 - [IETF: RFC 9111, caché HTTP](https://www.rfc-editor.org/rfc/rfc9111).

@@ -1217,7 +1217,7 @@ XMLHttpRequest (XHR) utiliza `open()`, `send()` y eventos como `onreadystatechan
 | sessionStorage | Pares clave-valor por origen y contexto de navegación de nivel superior. |
 | IndexedDB | Base de datos local asíncrona de objetos. |
 | Cache API | Almacenamiento explícito de solicitudes y respuestas. |
-| Service Worker | Intermediación programable de determinadas peticiones y otras tareas. |
+| Service Worker | Se ejecuta en segundo plano y puede interceptar peticiones. Carece de acceso directo al DOM de la página. |
 
 | Otras APIs web | Finalidad |
 | --- | --- |
@@ -1370,7 +1370,8 @@ PWA (Progressive Web Application) puede utilizar manifiesto, Service Worker y ca
 
 | Tecnología | Característica |
 | --- | --- |
-| Ionic / Capacitor | Interfaces web y aplicaciones híbridas. |
+| Ionic | Componentes web para interfaces con diseño móvil. |
+| Capacitor / Apache Cordova | Ejecutan la interfaz web en una vista integrada (WebView). Los complementos exponen funciones nativas, como la cámara, a JavaScript. |
 | Flutter | Framework multiplataforma de Google con Dart. |
 | React Native | Interfaces nativas mediante JavaScript/TypeScript. |
 | .NET MAUI | Desarrollo multiplataforma .NET. |
@@ -1417,6 +1418,8 @@ Responsive adapta diseño, entrada, orientación y densidad. Progressive enhance
 - [PHP: manual oficial](https://www.php.net/manual/es/).
 - [Node.js: documentación](https://nodejs.org/docs/latest/api/).
 - [W3C: Service Workers](https://www.w3.org/TR/service-workers/).
+- [Apache Software Foundation — Arquitectura de Cordova](https://cordova.apache.org/docs/en/latest/guide/overview/).
+- [Capacitor — Comunicación con el WebView mediante complementos](https://capacitorjs.com/docs/v8/basics/using-plugins).
 - [W3C: Web Application Manifest](https://www.w3.org/TR/appmanifest/).
 - [W3C: validación de marcado](https://validator.w3.org/).
 - [W3C: validación CSS](https://jigsaw.w3.org/css-validator/).

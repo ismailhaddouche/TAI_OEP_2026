@@ -28,6 +28,8 @@ Java es un lenguaje de tipado estático y una plataforma de ejecución. La compi
 
 Los archivos `.java` se compilan a `.class` mediante `javac`. La orden `java` inicia el entorno de ejecución. La portabilidad depende de la versión de la JVM y de las bibliotecas utilizadas; no implica que cualquier aplicación sea compatible con cualquier versión de Java.
 
+GraalVM Native Image aplica compilación anticipada (AOT, Ahead-of-Time) al bytecode Java para producir un ejecutable nativo para una plataforma concreta.
+
 ### 1.2. Herramientas, módulos y versiones
 
 | Herramienta | Función |
@@ -265,7 +267,8 @@ flowchart TD
 | Jakarta Security | Identidad, autenticación y autorización. |
 | Jakarta WebSocket | Comunicación persistente bidireccional. |
 | JSON-P / JSON-B | Procesamiento JSON / enlace JSON con objetos. |
-| Jakarta Mail / Batch | Correo electrónico / trabajos por lotes. |
+| Jakarta Mail | Correo electrónico. |
+| Jakarta Batch | Procesamiento por lotes. Un paso puede leer elementos, transformarlos y escribir los resultados por bloques. |
 | Jakarta Connectors (JCA) | Integración con sistemas empresariales. |
 
 JDBC (Java Database Connectivity) y JNDI (Java Naming and Directory Interface) pertenecen a Java SE. JNDI localiza recursos por nombre: `InitialContext.lookup()` permite obtener un `DataSource` registrado. `@Resource` inyecta recursos administrados.
@@ -1300,6 +1303,8 @@ Las tecnologías ORM correspondientes son Jakarta Persistence y Entity Framework
 - [Eclipse Foundation: Jakarta EE Platform 10](https://jakarta.ee/specifications/platform/10/).
 - [Eclipse Foundation: Jakarta EE Platform 11](https://jakarta.ee/specifications/platform/11/).
 - [Eclipse Foundation: tutorial Jakarta EE](https://jakarta.ee/learn/docs/jakartaee-tutorial/current/index.html).
+- [Eclipse Foundation — Jakarta Batch, API de procesamiento por bloques](https://jakarta.ee/specifications/platform/10/apidocs/jakarta/batch/api/chunk/package-summary).
+- [GraalVM — Native Image](https://www.graalvm.org/jdk21/reference-manual/native-image/).
 - [Eclipse Foundation: Jakarta Persistence 3.1](https://jakarta.ee/specifications/persistence/3.1/).
 - [Eclipse Foundation: especificación Jakarta Persistence 3.1](https://jakarta.ee/specifications/persistence/3.1/jakarta-persistence-spec-3.1).
 - [MicroProfile 7.1](https://microprofile.io/releases/7-1/).

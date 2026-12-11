@@ -8,6 +8,8 @@
 
 Un <u>algoritmo</u> es una secuencia finita de instrucciones precisas que permite resolver un problema para unas entradas admisibles. Un programa es la expresión de uno o varios algoritmos en un lenguaje de programación, junto con los datos y los mecanismos necesarios para ejecutarlos. El lenguaje establece las reglas de escritura (sintaxis) y el significado de las construcciones (semántica).
 
+La <u>forma de Backus-Naur</u> (BNF, Backus-Naur Form) expresa la sintaxis mediante reglas de una gramática. EBNF (Extended Backus-Naur Form) amplía esa notación con recursos para expresar, entre otros, elementos opcionales y repetidos.
+
 Por ejemplo, para calcular el importe final de una compra se necesita conocer el precio y la cantidad, calcular el subtotal, aplicar el descuento si procede y mostrar el resultado. Esas operaciones pueden describirse sin elegir un lenguaje concreto.
 
 | Concepto | Función |
@@ -358,6 +360,8 @@ Otros operadores: asignación compuesta, concatenación y acceso a miembros. Su 
 ### 4.1. Programación estructurada
 
 La programación estructurada organiza el flujo mediante tres construcciones fundamentales: secuencia, selección e iteración. Las estructuras pueden componerse y anidarse. El orden de las instrucciones, los datos y las condiciones determinan el estado del algoritmo.
+
+El teorema de Böhm y Jacopini permite expresar el flujo de un programa secuencial combinando esas construcciones y utilizando variables auxiliares cuando son necesarias.
 
 ### 4.2. Estructura secuencial
 
@@ -2390,6 +2394,8 @@ Análisis de valores límite: probar los extremos del intervalo válido y valore
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).
 - [NIST: Dictionary of Algorithms and Data Structures](https://www.nist.gov/dads/).
+- [ISO/IEC 14977:1996 — Notación sintáctica EBNF](https://www.iso.org/standard/26153.html).
+- [Böhm y Jacopini — Flow Diagrams, Turing Machines and Languages with Only Two Formation Rules](https://www.cs.unibo.it/~martini/PP/bohm-jac.pdf).
 - [Unicode Consortium: The Unicode Standard](https://www.unicode.org/standard/standard.html).
 - [IEEE: Standard for Floating-Point Arithmetic, IEEE 754](https://standards.ieee.org/ieee/754/6210/).
 - [Mermaid: documentación oficial de diagramas de flujo](https://mermaid.js.org/syntax/flowchart.html).

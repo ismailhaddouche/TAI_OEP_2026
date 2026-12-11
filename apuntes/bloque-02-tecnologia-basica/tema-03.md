@@ -920,7 +920,7 @@ Un <u>formato de fichero</u> define cómo se organizan y codifican los datos par
 | Concepto | Función |
 | --- | --- |
 | Extensión | Sufijo convencional del nombre, como .pdf o .png. |
-| Firma de fichero | Secuencia característica de bytes que ayuda a identificar ciertos formatos. |
+| Firma de fichero o número mágico (magic number) | Secuencia característica de bytes que ayuda a identificar ciertos formatos aunque cambie la extensión del fichero. |
 | Tipo de medio (MIME, Multipurpose Internet Mail Extensions) | Identifica el tipo de contenido. IANA mantiene el registro de nombres como `application/json`. |
 | Codificación | Representa valores o símbolos mediante bits. UTF-8, por ejemplo, codifica caracteres. |
 | Contenedor | Estructura capaz de incluir distintos componentes o flujos. |
@@ -1226,6 +1226,7 @@ Conservación: formatos documentados, validación periódica, copias verificadas
 - [RFC Editor — RFC 1952, GZIP](https://www.rfc-editor.org/rfc/rfc1952).
 - [RFC Editor — RFC 4648, Base16, Base32 y Base64](https://www.rfc-editor.org/rfc/rfc4648).
 - [Library of Congress — Sustainability of Digital Formats](https://www.loc.gov/preservation/digital/formats/).
+- [Proyecto file — Manual de firmas de fichero (magic)](https://github.com/file/file/blob/master/doc/magic.man).
 - [Microsoft Learn — PE Format](https://learn.microsoft.com/en-us/windows/win32/debug/pe-format).
 - [SQLite — Database File Format](https://www.sqlite.org/fileformat.html).
 - [Apache Parquet — Documentación del formato](https://parquet.apache.org/docs/file-format/).

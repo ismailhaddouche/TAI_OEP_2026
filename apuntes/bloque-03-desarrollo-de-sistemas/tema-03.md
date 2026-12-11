@@ -27,7 +27,7 @@ ANSI (American National Standards Institute) adoptó el estándar SQL en 1986; p
 | Edición | Evolución destacada |
 | --- | --- |
 | SQL-86 y SQL-89 | Primeras especificaciones y evolución de las restricciones de integridad. |
-| SQL-92 | Ampliación de tipos, consultas, reuniones e integridad. |
+| SQL-92 | Ampliación de tipos, consultas, reuniones e integridad. Sus niveles de conformidad, de menor a mayor cobertura, son Entry, Intermediate y Full. |
 | SQL:1999 | Consultas recursivas, tipos y capacidades objeto-relacionales, ampliación de rutinas y disparadores. |
 | SQL:2003 | Funciones de ventana, secuencias y SQL/XML. |
 | SQL:2006 | Ampliaciones de la integración XML. |
@@ -2291,6 +2291,7 @@ El diseño de consultas debe partir de la unidad que representa cada fila del re
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).
 - [ISO/IEC 9075-2:2023, SQL/Foundation](https://www.iso.org/standard/76584.html).
+- [NIST — FIPS PUB 127-2, adopción del estándar ANSI SQL-92](https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub127-2.pdf).
 - [Oracle Database 19c: TRUNCATE TABLE](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/TRUNCATE-TABLE.html).
 - [Oracle Database 19c: DBMS_XPLAN](https://docs.oracle.com/en/database/oracle/oracle-database/19/arpls/DBMS_XPLAN.html).
 - [Oracle Database 19c: SQL Language Reference](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/).
