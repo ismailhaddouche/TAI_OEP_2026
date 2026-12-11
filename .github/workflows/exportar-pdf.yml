@@ -3,15 +3,8 @@ name: Exportar los cuatro PDF A4 de TAI
 on:
   workflow_dispatch:
   push:
-    paths:
-      - '.github/workflows/exportar-pdf.yml'
-      - 'scripts/exportar_pdf.py'
-      - 'scripts/__init__.py'
-      - 'scripts/pdf/**'
-      - 'requirements.txt'
-      - 'recursos/estilo.css'
-      - 'apuntes/**'
-      - 'skills/contenido.md'
+    branches:
+      - main
 
 permissions:
   contents: read
@@ -70,3 +63,59 @@ jobs:
           path: dist/Resumenes-TAI-2026.pdf
           if-no-files-found: error
           retention-days: 30
+
+  publicar:
+    if: github.repository == 'ismailhaddouche/TAI_OEP_2026' && github.ref == 'refs/heads/main'
+    needs: exportar
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: publicar-pdf-tai
+      queue: max
+    steps:
+      - name: Descargar los cuatro PDF de la ejecución
+        uses: actions/download-artifact@v4
+        with:
+          pattern: '*-TAI-2026'
+          path: dist
+          merge-multiple: true
+      - name: Publicar los PDF en Releases
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          commit_main=$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)
+          if [[ "$commit_main" != "$GITHUB_SHA" ]]; then
+            echo "Hay un commit posterior en main. Se omite la publicación de $GITHUB_SHA."
+            exit 0
+          fi
+
+          archivos=(
+            dist/Apuntes-TAI-2026.pdf
+            dist/Resumenes-TAI-2026.pdf
+            dist/Test-TAI-2026.pdf
+            dist/Supuestos-practicos-TAI-2026.pdf
+          )
+          for archivo in "${archivos[@]}"; do
+            if [[ ! -s "$archivo" ]]; then
+              echo "Falta el PDF $archivo o está vacío." >&2
+              exit 1
+            fi
+          done
+
+          etiqueta="pdf-$GITHUB_SHA"
+          if borrador=$(gh release view "$etiqueta" --json isDraft --jq .isDraft 2>/dev/null); then
+            if [[ "$borrador" == false ]]; then
+              echo "La versión de $GITHUB_SHA ya está publicada."
+              exit 0
+            fi
+          else
+            gh release create "$etiqueta" --draft --target "$GITHUB_SHA" \
+              --title "Material TAI 2026 · ${GITHUB_SHA:0:7}" \
+              --notes "Apuntes, Resúmenes, Test y Supuestos prácticos del Grupo TAI AGE."
+          fi
+
+          gh release upload "$etiqueta" --clobber "${archivos[@]}"
+          gh release edit "$etiqueta" --draft=false --latest

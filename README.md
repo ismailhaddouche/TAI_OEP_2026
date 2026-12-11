@@ -30,18 +30,16 @@ Consulta también el [programa oficial](skills/contenido.md).
 
 ## Descargar los cuatro PDF
 
-1. Inicia sesión en GitHub, abre la pestaña [Actions](https://github.com/ismailhaddouche/TAI_OEP_2026/actions) y selecciona **Exportar los cuatro PDF A4 de TAI** en la barra lateral.
-2. Haz clic en el título de la ejecución más reciente de la rama `main` que tenga la marca verde.
+- [Descargar Apuntes](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Apuntes-TAI-2026.pdf)
+- [Descargar Resúmenes](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Resumenes-TAI-2026.pdf)
+- [Descargar Test](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Test-TAI-2026.pdf)
+- [Descargar Supuestos prácticos](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Supuestos-practicos-TAI-2026.pdf)
 
-   ![Pestaña Actions con la última ejecución correcta de la rama main al principio de la lista](recursos/imagenes/github-actions-ejecuciones.webp)
-
-3. Baja hasta **Artifacts**, al final de la página. Pulsa el icono de descarga junto a **Apuntes**, **Resúmenes**, **Supuestos prácticos** y **Test**. Cada ZIP contiene el PDF de su volumen.
-
-   ![Sección Artifacts con los cuatro volúmenes y sus iconos de descarga a la derecha](recursos/imagenes/github-actions-artefactos.webp)
+Los enlaces apuntan a la [última versión publicada](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest) y funcionan sin iniciar sesión.
 
 ## Generar los PDF
 
-Para generar una nueva versión en GitHub, abre el workflow **Exportar los cuatro PDF A4 de TAI** y pulsa **Run workflow**.
+GitHub Actions genera los PDF con cada push a `main` y publica la nueva versión cuando los cuatro archivos están listos. Para iniciar la exportación manualmente, abre el workflow **Exportar los cuatro PDF A4 de TAI** y pulsa **Run workflow**.
 
 En local, desde la raíz y con las dependencias de la [guía de edición y exportación](skills/editar-y-exportar.md) instaladas:
 
