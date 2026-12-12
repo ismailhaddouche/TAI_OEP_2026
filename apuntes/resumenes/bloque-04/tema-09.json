@@ -10,7 +10,8 @@
           "lines": [
             "Separa usuarios, servidores, administración y servicios expuestos según riesgo.",
             "Una DMZ aloja servicios accesibles sin ubicarlos directamente en la red interna.",
-            "Aplica mínimo privilegio y registra el tráfico autorizado relevante."
+            "Aplica mínimo privilegio y registra el tráfico autorizado relevante.",
+            "VLAN separa capa 2; ACL filtra por criterios configurados; microsegmentación restringe tráfico entre cargas. Bastión: acceso administrativo controlado."
           ]
         },
         {
@@ -18,7 +19,8 @@
           "lines": [
             "Cortafuegos sin estado: reglas por paquete; con estado: tiene en cuenta la conexión.",
             "WAF inspecciona tráfico de aplicaciones web; no sustituye un cortafuegos de red.",
-            "Proxy directo representa al cliente; proxy inverso protege y publica servidores."
+            "Proxy directo representa al cliente; proxy inverso protege y publica servidores.",
+            "NGFW: inspección y control de aplicaciones; WAF: HTTP; filtrado L3/L4: IP/puertos. Ejemplos: nftables, pfSense, ModSecurity (WAF)."
           ]
         },
         {
@@ -26,7 +28,8 @@
           "lines": [
             "IDS detecta y alerta; IPS puede bloquear en línea.",
             "SIEM correlaciona eventos; una captura o flujo sirve para investigar anomalías.",
-            "Segmentación limita movimiento lateral; detectar no equivale a contener."
+            "Segmentación limita movimiento lateral; detectar no equivale a contener.",
+            "Snort/Suricata: IDS/IPS; Zeek: análisis de tráfico; SIEM: correlación. NDR observa comportamiento de red; EDR se centra en el endpoint."
           ]
         },
         {
@@ -34,7 +37,8 @@
           "lines": [
             "Verifica usuario y dispositivo; usa MFA y limita acceso a recursos autorizados.",
             "AAA separa autenticación, autorización y registro.",
-            "Zero Trust no concede confianza por ubicación de red; reevalúa contexto y privilegios."
+            "Zero Trust no concede confianza por ubicación de red; reevalúa contexto y privilegios.",
+            "SSH: 22; RDP: 3389; VPN: acceso a red según rutas; ZTNA: acceso granular a aplicaciones. PAM: cuentas privilegiadas."
           ]
         },
         {
@@ -71,7 +75,8 @@
           "lines": [
             "AH protege integridad y autenticidad, pero no cifra; cubre campos IP seleccionados.",
             "ESP puede cifrar y aportar integridad/autenticación; habitualmente usa cifrado autenticado.",
-            "IPsec protege a nivel IP y mantiene asociaciones de seguridad unidireccionales."
+            "IPsec protege a nivel IP y mantiene asociaciones de seguridad unidireccionales.",
+            "AH: protocolo IP 51; ESP: 50. SPD: políticas de seguridad; SAD: asociaciones de seguridad. Anti-replay usa números de secuencia."
           ]
         },
         {
@@ -87,7 +92,8 @@
           "lines": [
             "IKEv2 negocia parámetros, autentica pares y establece claves.",
             "Habitualmente UDP 500; NAT Traversal usa UDP 4500.",
-            "IKE no cifra por sí mismo el tráfico de usuario: negocia la protección utilizada por IPsec."
+            "IKE no cifra por sí mismo el tráfico de usuario: negocia la protección utilizada por IPsec.",
+            "IKEv2 crea IKE SA y Child SA para IPsec; autentica por PSK, certificados u otros métodos admitidos. NAT-T encapsula ESP en UDP."
           ]
         },
         {
@@ -95,7 +101,8 @@
           "lines": [
             "OpenVPN utiliza TLS para el canal de control; WireGuard funciona sobre UDP.",
             "PPTP es histórico y no debe elegirse para nuevos despliegues seguros.",
-            "L2TP puede combinarse con IPsec; no confundas túnel con protección criptográfica."
+            "L2TP puede combinarse con IPsec; no confundas túnel con protección criptográfica.",
+            "WireGuard: claves públicas y criptografía fija moderna; OpenVPN: TLS, TCP o UDP; SSTP: túnel sobre HTTPS. MPLS VPN no implica cifrado."
           ]
         },
         {
