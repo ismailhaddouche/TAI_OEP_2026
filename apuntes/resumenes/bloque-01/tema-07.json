@@ -8,9 +8,9 @@
         {
           "title": "Principios y bases",
           "lines": [
-            "Licitud, lealtad, transparencia, finalidad, minimización, exactitud, conservación limitada, integridad y confidencialidad. El responsable acredita el cumplimiento.",
-            "Bases: consentimiento, contrato, obligación legal, interés vital, interés público o poderes públicos, e interés legítimo en sus términos.",
-            "Categorías especiales (art. 9): salud, biometría identificativa, origen racial, opiniones políticas, creencias, afiliación sindical, genética, vida u orientación sexual; prohibición general con excepciones."
+            "Art. 5: licitud, lealtad, transparencia, finalidad, minimización, exactitud, conservación limitada, integridad/confidencialidad y responsabilidad proactiva.",
+            "Art. 6: consentimiento, contrato, obligación legal, interés vital, interés público/poderes públicos, interés legítimo en sus términos.",
+            "Art. 9: salud, biometría identificativa, origen racial, opiniones, creencias, afiliación sindical, genética, vida/orientación sexual; prohibición con excepciones."
           ]
         },
         {
@@ -25,30 +25,35 @@
           "title": "Derechos y plazos",
           "lines": [
             "Acceso, rectificación, supresión, limitación, portabilidad, oposición y garantías ante decisiones automatizadas.",
-            "Responder en un mes desde la recepción; ampliable dos meses con aviso motivado dentro del primero.",
-            "Portabilidad: datos facilitados, tratamiento automatizado basado en consentimiento o contrato. Oposición: especial protección frente a marketing directo."
+            "**1 mes** desde recepción; ampliación de 2 meses con aviso motivado en el primero.",
+            "Portabilidad: datos facilitados + automatización + consentimiento/contrato. Oposición al marketing directo: debe cesar."
           ]
         },
         {
           "title": "Brechas y evaluación de impacto",
           "lines": [
-            "El encargado avisa al responsable sin dilación indebida. El responsable notifica a la autoridad sin demora y, si es posible, dentro de 72 h desde que tiene constancia, salvo que el riesgo sea improbable.",
-            "Alto riesgo probable: aviso a los afectados, salvo excepción. Se documentan todas las brechas. La evaluación de impacto precede a tratamientos con alto riesgo probable."
+            "Encargado → responsable sin dilación. Responsable → autoridad en 72 h si es posible, salvo riesgo improbable.",
+            "Alto riesgo probable: aviso al afectado salvo excepción. Documentar todas las brechas; EIPD previa si alto riesgo probable."
           ]
         },
         {
           "title": "Consentimiento e identificación",
           "lines": [
-            "Consentimiento libre, específico, informado e inequívoco; retirar debe ser tan fácil como prestar.",
-            "Seudonimizar: la identificación exige información adicional. Anonimizar: la persona deja de ser identificable por medios razonables.",
-            "En España, consentimiento autónomo del menor desde los 14 años, salvo actos que legalmente exijan asistencia."
+            "Libre, específico, informado e inequívoco; retirada tan fácil como prestación. Menores en España: desde 14 años, salvo actos que exigen asistencia.",
+            "Seudonimizar: identificación mediante información adicional; anonimizar: persona no identificable por medios razonables."
           ]
         },
         {
           "title": "Derechos digitales",
           "lines": [
             "LOPDGDD: desconexión digital, intimidad frente a dispositivos de trabajo y reglas para videovigilancia y geolocalización.",
-            "Olvido en buscadores: desindexación por nombre. Olvido en redes: supresión de los datos publicados en los casos del art. 94.",
+            "Olvido en buscadores: desindexación por nombre. Olvido en redes: supresión de los datos publicados en los casos del art. 94."
+          ]
+        },
+        {
+          "title": "Transferencias y sanciones",
+          "lines": [
+            "Transferencias a terceros países u organizaciones internacionales: decisión de adecuación, garantías apropiadas o excepciones específicas; no basta con que el tratamiento sea lícito.",
             "Multas RGPD: hasta 10 M€/2 % o 20 M€/4 % del volumen mundial anual, el mayor. Entidades públicas del art. 77 LOPDGDD: régimen de apercibimiento."
           ]
         }
@@ -97,8 +102,7 @@
           "title": "Gobernanza y derechos",
           "lines": [
             "AESIA: agencia española especializada. La vigilancia de mercado se distribuye por ámbitos. La Oficina de IA forma parte de la Comisión Europea.",
-            "Reclamación ante vigilancia de mercado y explicación de ciertas decisiones (art. 86). Si se tratan datos personales, también se aplica el RGPD.",
-            "Transferencias fuera del EEE: decisión de adecuación, garantías apropiadas o excepciones específicas; no basta con que el tratamiento sea lícito."
+            "Reclamación ante vigilancia de mercado y explicación de ciertas decisiones (art. 86). Si se tratan datos personales, también se aplica el RGPD."
           ]
         }
       ]
