@@ -10,7 +10,8 @@
           "lines": [
             "MUA: cliente; MSA: recibe el envío del usuario; MTA: transfiere entre servidores.",
             "MDA: entrega al buzón; IMAP y POP3 ofrecen acceso desde el cliente.",
-            "El registro MX ayuda a localizar el servidor receptor del dominio."
+            "El registro MX ayuda a localizar el servidor receptor del dominio.",
+            "Postfix/Exim: MTA; Dovecot: IMAP/POP3; Exchange: plataforma de correo; Thunderbird/Outlook: clientes."
           ]
         },
         {
@@ -34,7 +35,8 @@
           "lines": [
             "SPF autoriza orígenes para la identidad del sobre; DKIM firma campos y contenido seleccionados.",
             "DMARC comprueba que al menos SPF o DKIM valide con alineación respecto al dominio de From.",
-            "Estas medidas reducen suplantación; no son cifrado extremo a extremo."
+            "Estas medidas reducen suplantación; no son cifrado extremo a extremo.",
+            "DMARC: políticas none/quarantine/reject. S/MIME y OpenPGP protegen contenido extremo a extremo; STARTTLS protege el enlace negociado."
           ]
         },
         {
@@ -50,7 +52,8 @@
           "lines": [
             "Dockerfile: FROM indica imagen base; RUN ejecuta durante la construcción.",
             "ENTRYPOINT fija el ejecutable por defecto; CMD aporta comando o argumentos por defecto.",
-            "Usa volúmenes para persistir datos más allá del ciclo de vida del contenedor."
+            "Usa volúmenes para persistir datos más allá del ciclo de vida del contenedor.",
+            "Docker Compose define servicios multicontenedor; Podman alternativa de motor; containerd/CRI-O: runtimes. COPY copia al construir."
           ]
         }
       ]
@@ -63,7 +66,8 @@
           "lines": [
             "Pod: unidad mínima desplegable; Deployment gestiona réplicas y actualizaciones.",
             "StatefulSet: identidad estable; DaemonSet: pods en nodos seleccionados.",
-            "Job ejecuta hasta completar; CronJob programa Jobs."
+            "Job ejecuta hasta completar; CronJob programa Jobs.",
+            "Plano de control: API server, etcd, scheduler, controller manager. Nodo: kubelet y runtime. kubectl opera mediante API."
           ]
         },
         {
@@ -71,7 +75,8 @@
           "lines": [
             "Service proporciona acceso estable a un conjunto de pods; Ingress dirige tráfico HTTP(S) con controlador.",
             "Si falla readiness, el pod deja de recibir tráfico del servicio. Si falla liveness repetidamente, el kubelet detiene el contenedor y aplica su política de reinicio.",
-            "ConfigMap: configuración; Secret: datos sensibles que también necesitan controles de protección."
+            "ConfigMap: configuración; Secret: datos sensibles que también necesitan controles de protección.",
+            "ClusterIP: acceso interno; NodePort: puerto en nodos; LoadBalancer: balanceador externo según entorno. PV/PVC: almacenamiento persistente."
           ]
         },
         {
@@ -103,7 +108,8 @@
           "lines": [
             "IaaS: infraestructura; PaaS: plataforma de ejecución; SaaS: aplicación.",
             "Pública, privada e híbrida describen el despliegue, no el modelo de servicio.",
-            "Autoservicio, acceso por red, recursos compartidos, elasticidad y medición caracterizan la nube."
+            "Autoservicio, acceso por red, recursos compartidos, elasticidad y medición caracterizan la nube.",
+            "AWS EC2/Azure VM: IaaS; Cloud Run/App Service: PaaS gestionada; Microsoft 365: SaaS. FaaS: Lambda/Azure Functions; Terraform: IaC."
           ]
         }
       ]
