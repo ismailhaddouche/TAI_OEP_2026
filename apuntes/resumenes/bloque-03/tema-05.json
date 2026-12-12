@@ -8,9 +8,8 @@
         {
           "title": "Java y Jakarta EE",
           "lines": [
-            "JDK: desarrollo; JVM: ejecución de bytecode. Java SE aporta lenguaje y bibliotecas de base; Jakarta EE añade especificaciones empresariales.",
-            "Desde Jakarta EE 9, las API de la plataforma usan jakarta.* en lugar de javax.*; no todo javax.* pertenece a Jakarta EE.",
-            "**javac** compila .java → .class; java ejecuta; JAR agrupa clases; WAR: web; EAR: aplicaciones empresariales. Maven (pom.xml) y Gradle: construcción."
+            "JDK: desarrollo; JVM: bytecode; JRE: entorno de ejecución. Java SE: base; Jakarta EE: especificaciones empresariales. EE 9+: jakarta.* sustituye javax.* de la plataforma.",
+            "javac: .java → .class; java: ejecuta; JAR: clases, WAR: web, EAR: aplicaciones empresariales. Maven/Gradle: construcción."
           ]
         },
         {
@@ -22,11 +21,12 @@
           ]
         },
         {
-          "title": "Web e interfaces",
+          "title": "Web, interfaces y colecciones",
           "lines": [
             "Servlet atiende peticiones; filtro intercepta la cadena; JSP genera vistas; Faces ofrece componentes de interfaz.",
             "Jakarta REST publica recursos HTTP; JavaFX y Swing se usan para escritorio.",
-            "Jakarta XML Binding (JAXB): XML↔objetos; JSON-B: JSON↔objetos. Jakarta REST: @Path, @GET, @POST; Servlet: doGet/doPost."
+            "Jakarta XML Binding (JAXB): XML↔objetos; JSON-B: JSON↔objetos. Jakarta REST: @Path, @GET, @POST; Servlet: doGet/doPost.",
+            "Java: List (orden, duplicados), Set (sin duplicados), Map (claves únicas). ArrayList, HashSet, HashMap. Stream: filter/map/reduce."
           ]
         },
         {
@@ -34,8 +34,7 @@
           "lines": [
             "JDBC usa conexiones y sentencias SQL; PreparedStatement parametriza valores.",
             "Jakarta Persistence mapea entidades y relaciones. Hibernate ORM es una implementación, no la especificación.",
-            "JPQL consulta sobre entidades y atributos, no sobre nombres de tablas como SQL.",
-            "Java: List (orden, duplicados), Set (sin duplicados), Map (claves únicas). Stream: filter/map/reduce; no almacena elementos."
+            "JPQL consulta sobre entidades y atributos, no sobre nombres de tablas como SQL."
           ]
         },
         {
