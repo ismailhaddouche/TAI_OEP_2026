@@ -16,15 +16,15 @@
           "title": "Órganos del Gobierno y de apoyo",
           "lines": [
             "**Consejo de Ministros y Comisiones Delegadas** son órganos colegiados. Las Delegadas resuelven asuntos que no deban elevarse al Consejo.",
-            "Comisión General de Secretarios de Estado y Subsecretarios: prepara asuntos, sin decidir por delegación. Secretariado del Gobierno: apoyo técnico; Gabinetes: confianza y asesoramiento.",
-            "Secretarios de Estado: órganos superiores; subsecretarios: órganos directivos y servicios comunes. Consejo de Estado: supremo órgano consultivo."
+            "Comisión General de Secretarios de Estado y Subsecretarios: prepara asuntos, sin decidir por delegación. Secretariado del Gobierno: apoyo técnico; **Gabinetes**: confianza y asesoramiento.",
+            "**Secretarios de Estado**: órganos superiores; **subsecretarios**: órganos directivos y servicios comunes. Consejo de Estado: supremo órgano consultivo."
           ]
         },
         {
           "title": "Investidura, nombramiento y cese",
           "lines": [
-            "El Rey propone tras consultar a los grupos políticos con representación parlamentaria. Mayoría **absoluta** del Congreso o **simple** en segunda votación, 48 h después.",
-            "Si pasan **2 meses** desde la primera votación sin investidura, el Rey disuelve ambas Cámaras con refrendo del presidente del Congreso.",
+            "El Rey propone tras consultar a los grupos políticos con representación parlamentaria. Mayoría **absoluta** del Congreso o **simple** en segunda votación, [[48 h]] después.",
+            "Si pasan [[2 meses]] desde la primera votación sin investidura, el Rey disuelve ambas Cámaras con refrendo del presidente del Congreso.",
             "El Rey nombra a vicepresidentes y ministros a propuesta del presidente. Cese del Gobierno tras elecciones generales, pérdida de confianza, dimisión o fallecimiento del presidente."
           ]
         },
@@ -34,22 +34,22 @@
             "El presidente dirige y coordina. Cada ministro ejerce la potestad reglamentaria en su departamento.",
             "El Consejo aprueba proyectos de ley, incluido el de Presupuestos, y reglamentos de su competencia.",
             "A propuesta del presidente, el Consejo puede delegar **funciones administrativas** en las Comisiones Delegadas o asumir un asunto suyo por **acuerdo motivado** (avocación).",
-            "No delegables: funciones constitucionales, nombramiento/cese de altos cargos atribuido al Consejo y competencias prohibidas por ley."
+            "**No delegables**: funciones constitucionales, nombramiento/cese de altos cargos atribuido al Consejo y competencias prohibidas por ley."
           ]
         },
         {
           "title": "Instrumentos normativos",
           "lines": [
             "**Real decreto legislativo** · Delegación de las Cortes, por ley de bases para texto articulado o ley ordinaria para texto refundido.",
-            "**Real decreto-ley** · Extraordinaria y urgente necesidad. El Congreso convalida o deroga en **30 días** desde la promulgación.",
+            "**Real decreto-ley** · Extraordinaria y urgente necesidad. El Congreso convalida o deroga en [[30 días]] desde la promulgación.",
             "Un real decreto reglamentario tiene rango superior a una orden ministerial reglamentaria."
           ]
         },
         {
           "title": "Elaboración de normas",
           "lines": [
-            "**Consulta previa** · Antes del texto, **15 días naturales**. **Audiencia e información pública** · Sobre el texto redactado, **15 días hábiles**. Son plazos mínimos ordinarios.",
-            "Memoria de impacto preceptiva. En urgencia, dispensa de consulta previa y audiencia de **7 días hábiles** cuando proceda."
+            "**Consulta previa** · Antes del texto, [[15 días naturales]]. **Audiencia e información pública** · Sobre el texto redactado, [[15 días hábiles]]. Son plazos mínimos ordinarios.",
+            "Memoria de impacto preceptiva. En urgencia, dispensa de consulta previa y audiencia de [[7 días hábiles]] cuando proceda."
           ]
         }
       ]
@@ -69,13 +69,13 @@
           "title": "Cuestión de confianza",
           "lines": [
             "El presidente, previa deliberación del Consejo de Ministros, la plantea sobre su programa o una declaración de política general.",
-            "El Congreso vota tras **24 h** por mayoría **simple**. Si la deniega, dimite el Gobierno y se abre una investidura."
+            "El Congreso vota tras [[24 h]] por mayoría **simple**. Si la deniega, dimite el Gobierno y se abre una investidura."
           ]
         },
         {
           "title": "Moción de censura",
           "lines": [
-            "Mínimo **1/10** de diputados (35) y candidato alternativo. Votación tras **5 días**, con alternativas en los **2 primeros**.",
+            "Mínimo [[1/10]] de diputados (35) y candidato alternativo. Votación tras [[5 días]], con alternativas en los [[2 primeros]].",
             "Mayoría **absoluta** (176 de 350). Si prospera, dimite el Gobierno y queda investido el candidato. Si fracasa, sus firmantes esperan otro período de sesiones."
           ]
         },
@@ -83,14 +83,14 @@
           "title": "Disolución ordinaria (art. 115 CE)",
           "lines": [
             "El presidente propone tras deliberación del Consejo de Ministros. El Rey decreta y el presidente refrenda.",
-            "Se impide con censura en trámite o antes de **1 año** desde la anterior, salvo el art. 99.5 CE."
+            "Se impide con censura en trámite o antes de [[1 año]] desde la anterior, <u>salvo el art</u>. 99.5 CE."
           ]
         },
         {
           "title": "Alarma, excepción y sitio",
           "lines": [
-            "**Alarma** · Gobierno hasta **15 días**. El Congreso recibe información y autoriza la prórroga.",
-            "**Excepción** · Gobierno con autorización previa del Congreso. Hasta **30 días**, prorrogables por otros **30** con autorización.",
+            "**Alarma** · Gobierno hasta [[15 días]]. El Congreso recibe información y autoriza la prórroga.",
+            "**Excepción** · Gobierno con autorización previa del Congreso. Hasta [[30 días]], prorrogables por otros [[30]] con autorización.",
             "**Sitio** · Congreso por **mayoría absoluta**, a propuesta exclusiva del Gobierno."
           ]
         },
@@ -105,7 +105,7 @@
           "title": "Responsabilidad penal (art. 102 CE)",
           "lines": [
             "Presidente y demás miembros del Gobierno ante la Sala de lo Penal del Tribunal Supremo.",
-            "Por traición o delito contra la seguridad del Estado en el ejercicio de sus funciones, se exige iniciativa de **1/4** del Congreso (88) y mayoría **absoluta**.",
+            "Por traición o delito contra la seguridad del Estado en el ejercicio de sus funciones, se exige iniciativa de [[1/4]] del Congreso (88) y mayoría **absoluta**.",
             "En estos casos no se aplica la prerrogativa real de gracia."
           ]
         }

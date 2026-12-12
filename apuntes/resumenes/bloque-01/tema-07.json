@@ -8,53 +8,53 @@
         {
           "title": "Principios y bases",
           "lines": [
-            "Art. 5: licitud, lealtad, transparencia, finalidad, minimización, exactitud, conservación limitada, integridad/confidencialidad y responsabilidad proactiva.",
-            "Art. 6: consentimiento, contrato, obligación legal, interés vital, interés público/poderes públicos, interés legítimo en sus términos.",
-            "Art. 9: salud, biometría identificativa, origen racial, opiniones, creencias, afiliación sindical, genética, vida/orientación sexual; prohibición con excepciones."
+            "**Art. 5**: licitud, lealtad, transparencia, finalidad, minimización, exactitud, conservación limitada, integridad/confidencialidad y responsabilidad proactiva.",
+            "**Art. 6**: consentimiento, contrato, obligación legal, interés vital, interés público/poderes públicos, interés legítimo en sus términos.",
+            "**Art. 9**: salud, biometría identificativa, origen racial, opiniones, creencias, afiliación sindical, genética, vida/orientación sexual; prohibición con excepciones."
           ]
         },
         {
           "title": "Actores",
           "lines": [
-            "Responsable: decide fines y medios. Encargado: trata por cuenta del responsable y conforme a sus instrucciones.",
-            "Delegado: asesora y supervisa; no sustituye al responsable. AEPD: autoridad de control.",
-            "DPD obligatorio en autoridades y organismos públicos salvo tribunales en función judicial; también en ciertos tratamientos a gran escala."
+            "**Responsable**: decide fines y medios. Encargado: trata por cuenta del responsable y conforme a sus instrucciones.",
+            "**Delegado**: asesora y supervisa; **no sustituye al responsable. AEPD**: autoridad de control.",
+            "DPD obligatorio en autoridades y organismos públicos <u>salvo tribunales en función judicial</u>; también en ciertos tratamientos a gran escala."
           ]
         },
         {
           "title": "Derechos y plazos",
           "lines": [
             "Acceso, rectificación, supresión, limitación, portabilidad, oposición y garantías ante decisiones automatizadas.",
-            "**1 mes** desde recepción; ampliación de 2 meses con aviso motivado en el primero.",
-            "Portabilidad: datos facilitados + automatización + consentimiento/contrato. Oposición al marketing directo: debe cesar."
+            "[[1 mes]] desde recepción; ampliación de [[2 meses]] con aviso motivado en el primero.",
+            "**Portabilidad**: datos facilitados + automatización + consentimiento/contrato. Oposición al marketing directo: debe cesar."
           ]
         },
         {
           "title": "Brechas y evaluación de impacto",
           "lines": [
-            "Encargado → responsable sin dilación. Responsable → autoridad en 72 h si es posible, salvo riesgo improbable.",
-            "Alto riesgo probable: aviso al afectado salvo excepción. Documentar todas las brechas; EIPD previa si alto riesgo probable."
+            "Encargado → responsable sin dilación. Responsable → autoridad en [[72 h]] si es posible, <u>salvo riesgo improbable</u>.",
+            "**Alto riesgo probable**: aviso al afectado <u>salvo excepción</u>. Documentar todas las brechas; EIPD previa si alto riesgo probable."
           ]
         },
         {
           "title": "Consentimiento e identificación",
           "lines": [
-            "Libre, específico, informado e inequívoco; retirada tan fácil como prestación. Menores en España: desde 14 años, salvo actos que exigen asistencia.",
-            "Seudonimizar: identificación mediante información adicional; anonimizar: persona no identificable por medios razonables."
+            "Libre, específico, informado e inequívoco; retirada tan fácil como prestación. Menores en España: desde [[14 años]], <u>salvo actos que exigen asistencia</u>.",
+            "**Seudonimizar**: identificación mediante información adicional; **anonimizar**: persona no identificable por medios razonables."
           ]
         },
         {
           "title": "Derechos digitales",
           "lines": [
-            "LOPDGDD: desconexión digital, intimidad frente a dispositivos de trabajo y reglas para videovigilancia y geolocalización.",
-            "Olvido en buscadores: desindexación por nombre. Olvido en redes: supresión de los datos publicados en los casos del art. 94."
+            "**LOPDGDD**: desconexión digital, intimidad frente a dispositivos de trabajo y reglas para videovigilancia y geolocalización.",
+            "**Olvido en buscadores**: desindexación por nombre. Olvido en redes: supresión de los datos publicados en los casos del art. 94."
           ]
         },
         {
           "title": "Transferencias y sanciones",
           "lines": [
             "Transferencias a terceros países u organizaciones internacionales: decisión de adecuación, garantías apropiadas o excepciones específicas; no basta con que el tratamiento sea lícito.",
-            "Multas RGPD: hasta 10 M€/2 % o 20 M€/4 % del volumen mundial anual, el mayor. Entidades públicas del art. 77 LOPDGDD: régimen de apercibimiento."
+            "**Multas RGPD**: hasta 10 M€/[[2 %]] o 20 M€/[[4 %]] del volumen mundial anual, el mayor. Entidades públicas del art. 77 LOPDGDD: régimen de apercibimiento."
           ]
         }
       ]
@@ -65,7 +65,7 @@
         {
           "title": "La lógica del riesgo",
           "lines": [
-            "Reglamento (UE) 2024/1689, directamente aplicable, modificado por el Reglamento (UE) 2026/1744.",
+            "Reglamento (UE) [[2024/1689]], directamente aplicable, modificado por el Reglamento (UE) [[2026/1744]].",
             "Distingue prácticas prohibidas, alto riesgo, obligaciones de transparencia y modelos de uso general."
           ]
         },
@@ -79,29 +79,29 @@
         {
           "title": "Anexo I y anexo III",
           "lines": [
-            "Anexo I: determinados productos o componentes de seguridad sujetos a evaluación externa de conformidad.",
-            "Anexo III: usos enumerados, como selección de personal. Si un sistema de ese anexo elabora perfiles de personas físicas, es de alto riesgo."
+            "**Anexo I**: determinados productos o componentes de seguridad sujetos a evaluación externa de conformidad.",
+            "**Anexo III**: usos enumerados, como selección de personal. Si un sistema de ese anexo elabora perfiles de personas físicas, es de alto riesgo."
           ]
         },
         {
           "title": "Calendario esencial",
           "lines": [
-            "Aplicación general: 2 de agosto de 2026, salvo reglas especiales.",
-            "Alto riesgo, capítulo III, secciones 1–3: anexo III desde el 2 de diciembre de 2027; anexo I desde el 2 de agosto de 2028, salvo art. 6.5."
+            "**Aplicación general**: 2 de agosto de 2026, <u>salvo reglas especiales</u>.",
+            "Alto riesgo, capítulo III, secciones 1–3: anexo III desde el 2 de diciembre de 2027; anexo I desde el 2 de agosto de 2028, <u>salvo art</u>. 6.5."
           ]
         },
         {
           "title": "Transparencia y modelos",
           "lines": [
             "Distingue aviso de interacción con IA, marcado de contenido sintético y divulgación de ultrafalsificaciones conforme al art. 50.",
-            "Modelos de uso general: obligaciones propias, reforzadas cuando existe riesgo sistémico.",
+            "**Modelos de uso general**: obligaciones propias, reforzadas cuando existe riesgo sistémico.",
             "Proveedor desarrolla o comercializa bajo su nombre; responsable del despliegue usa el sistema bajo su autoridad. Alfabetización en IA: art. 4."
           ]
         },
         {
           "title": "Gobernanza y derechos",
           "lines": [
-            "AESIA: agencia española especializada. La vigilancia de mercado se distribuye por ámbitos. La Oficina de IA forma parte de la Comisión Europea.",
+            "**AESIA**: agencia española especializada. La vigilancia de mercado se distribuye por ámbitos. La Oficina de IA forma parte de la Comisión Europea.",
             "Reclamación ante vigilancia de mercado y explicación de ciertas decisiones (art. 86). Si se tratan datos personales, también se aplica el RGPD."
           ]
         }
