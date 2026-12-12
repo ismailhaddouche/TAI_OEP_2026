@@ -10,14 +10,14 @@
           "lines": [
             "**Supervisado**: etiquetas; clasificación (clases), regresión (valores). k-NN, SVM, árboles de decisión.",
             "**No supervisado**: k-means (grupos), PCA (reducción dimensional). Autosupervisado: objetivos de los propios datos.",
-            "Refuerzo: acciones y recompensas. Sistema experto: reglas + motor de inferencia."
+            "**Refuerzo**: acciones y recompensas. Sistema experto: reglas + motor de inferencia."
           ]
         },
         {
           "title": "Entrenar y evaluar",
           "lines": [
             "Entrenamiento ajusta parámetros; validación orienta la configuración; prueba estima generalización.",
-            "Fuga de datos: uso de información que no estaría disponible en el uso real. Sobreajuste: aprender ruido o detalles del entrenamiento.",
+            "**Fuga de datos**: uso de información que no estaría disponible en el uso real. Sobreajuste: aprender ruido o detalles del entrenamiento.",
             "Lote reúne ejemplos; época = pasada por el conjunto; inferencia aplica el modelo entrenado."
           ]
         },
@@ -25,16 +25,16 @@
           "title": "Métricas",
           "lines": [
             "Exactitud = aciertos/total. Precisión = VP/(VP+FP); sensibilidad = VP/(VP+FN); especificidad = VN/(VN+FP).",
-            "F1: media armónica de precisión y sensibilidad. MAE/RMSE: error de regresión.",
+            "**F1**: media armónica de precisión y sensibilidad. MAE/RMSE: error de regresión.",
             "Con clases desequilibradas, la exactitud puede ocultar un mal detector."
           ]
         },
         {
           "title": "Redes y Transformers",
           "lines": [
-            "Neurona: combina entradas y pesos, añade sesgo y aplica activación. La retropropagación calcula gradientes; el optimizador ajusta pesos.",
-            "CNN: patrones locales; RNN: recurrencia; Transformer: atención.",
-            "Atención pondera relaciones; no equivale a memoria persistente."
+            "**Neurona**: combina entradas y pesos, añade sesgo y aplica activación. La retropropagación calcula gradientes; el optimizador ajusta pesos.",
+            "**CNN**: patrones locales; **RNN**: recurrencia; **Transformer**: atención.",
+            "Atención pondera relaciones; <u>no equivale a memoria persistente</u>."
           ]
         },
         {
@@ -42,16 +42,16 @@
           "lines": [
             "Token no siempre es palabra. Los modelos autorregresivos predicen el siguiente token según el contexto.",
             "Greedy elige el más probable; muestreo introduce variabilidad.",
-            "Cuantizar reduce precisión numérica y memoria; no garantiza la misma calidad.",
+            "Cuantizar reduce precisión numérica y memoria; <u>no garantiza la misma calidad</u>.",
             "**Embedding**: vector numérico de significado o rasgos. Temperatura alta aumenta diversidad; ventana de contexto limita la entrada procesable."
           ]
         },
         {
           "title": "Adaptación y herramientas",
           "lines": [
-            "Prompt: contexto; ajuste fino: parámetros; RAG: recuperación de información para el contexto.",
-            "Agente: herramientas, pasos, permisos y verificación; recuperar fuentes no elimina errores.",
-            "MCP: protocolo cliente-servidor (herramientas, recursos, prompts). PyTorch/TensorFlow: redes; scikit-learn: ML; Ollama: ejecución local."
+            "**Prompt**: contexto; **ajuste fino**: parámetros; **RAG**: recuperación de información para el contexto.",
+            "**Agente**: herramientas, pasos, permisos y verificación; recuperar fuentes <u>no elimina errores</u>.",
+            "**MCP**: protocolo cliente-servidor (herramientas, recursos, prompts). PyTorch/TensorFlow: redes; **scikit-learn**: ML; **Ollama**: ejecución local."
           ]
         }
       ]
@@ -71,9 +71,9 @@
           "title": "Arquitectura de BI",
           "lines": [
             "Fuentes → integración y calidad → almacén → modelo analítico → cuadros de mando.",
-            "ETL transforma antes de cargar; ELT, después.",
+            "**ETL** transforma antes de cargar; ELT, después.",
             "Data warehouse integra históricos; data mart focaliza un área.",
-            "Data lake: datos de formatos diversos; lakehouse: combina lago y gestión analítica. Power BI, Tableau y Qlik: visualización/BI."
+            "**Data lake**: datos de formatos diversos; **lakehouse**: combina lago y gestión analítica. Power BI, Tableau y Qlik: visualización/BI."
           ]
         },
         {
@@ -87,27 +87,27 @@
         {
           "title": "Indicadores",
           "lines": [
-            "KPI: medida ligada a objetivo; documenta fórmula, objetivo, responsable y periodicidad.",
-            "90/100 y 60/200 → total 150/300 = 50 %, no 60 %.",
-            "Líneas: evolución; barras: comparaciones; tablas: detalle."
+            "**KPI**: medida ligada a objetivo; documenta fórmula, objetivo, responsable y periodicidad.",
+            "[[90/100]] y [[60/200]] → total [[150/300]] = 50 %, no 60 %.",
+            "**Líneas**: evolución; **barras**: comparaciones; **tablas**: detalle."
           ]
         },
         {
           "title": "OLTP frente a OLAP",
           "lines": [
-            "OLTP: operaciones breves y concurrentes; OLAP: consultas y agregaciones históricas.",
-            "Roll-up agrega; drill-down baja al detalle. Slice fija un valor; dice toma un subconjunto.",
-            "ROLAP: relacional; MOLAP: multidimensional; HOLAP: híbrido.",
-            "Pivot: gira ejes; drill-through: consulta detalle subyacente. MDX: multidimensional; DAX: expresiones analíticas en modelos tabulares."
+            "**OLTP**: operaciones breves y concurrentes; **OLAP**: consultas y agregaciones históricas.",
+            "**Roll-up** agrega; drill-down baja al detalle. Slice fija un valor; dice toma un subconjunto.",
+            "**ROLAP**: relacional; **MOLAP**: multidimensional; **HOLAP**: híbrido.",
+            "**Pivot**: gira ejes; **drill-through**: consulta detalle subyacente. MDX: multidimensional; **DAX**: expresiones analíticas en modelos tabulares."
           ]
         },
         {
           "title": "Procesamiento de datos",
           "lines": [
             "Batch procesa lotes; streaming, eventos conforme llegan, según las garantías del sistema.",
-            "MapReduce transforma en pares, agrupa por clave y aplica reducción.",
-            "Big Data no implica elegir NoSQL por defecto.",
-            "HDFS: almacenamiento distribuido; Hadoop MapReduce: lotes; Spark: procesamiento distribuido; Kafka: flujos de eventos."
+            "**MapReduce** transforma en pares, agrupa por clave y aplica reducción.",
+            "Big Data <u>no implica elegir NoSQL por defecto</u>.",
+            "**HDFS**: almacenamiento distribuido; **Hadoop MapReduce**: lotes; **Spark**: procesamiento distribuido; Kafka: flujos de eventos."
           ]
         }
       ]

@@ -10,7 +10,7 @@
           "lines": [
             "Un algoritmo es un procedimiento definido y finito; el programa lo expresa en un lenguaje y un entorno concretos.",
             "Compilación, interpretación y JIT son estrategias de implementación, no categorías excluyentes de lenguajes.",
-            "Paradigmas: imperativo/procedimental (C), POO (Java/C#), funcional (Haskell), lógico (Prolog). Tipado estático: antes de ejecutar; dinámico: durante ejecución."
+            "**Paradigmas**: imperativo/procedimental (C), POO (Java/C#), funcional (Haskell), lógico (Prolog). Tipado estático: antes de ejecutar; **dinámico**: durante ejecución."
           ]
         },
         {
@@ -27,24 +27,24 @@
             "Precedencia agrupa operadores; asociatividad desambigua operadores del mismo nivel; no equivalen al orden de evaluación.",
             "En cortocircuito AND no evalúa el segundo operando si el primero es falso; OR no lo evalúa si el primero es verdadero.",
             "Paréntesis cuando la agrupación no sea evidente.",
-            "Bits: & AND, | OR, ^ XOR, ~ NOT, << desplazamiento izquierdo. En Java/C#, ++x incrementa antes de obtener valor; x++ devuelve el previo."
+            "**Bits**: & AND, | OR, ^ XOR, ~ NOT, << desplazamiento izquierdo. En Java/C#, ++x incrementa antes de obtener valor; x++ devuelve el previo."
           ]
         },
         {
           "title": "Selección y bucles",
           "lines": [
             "if/else decide entre caminos; switch analiza alternativas según el lenguaje.",
-            "Mientras: prueba previa, puede ejecutar 0 veces. Repetir: prueba posterior, ejecuta al menos una vez.",
-            "Para: recorrido controlado. Revisa inicio, condición y actualización.",
+            "**Mientras**: prueba previa, puede ejecutar 0 veces. Repetir: prueba posterior, ejecuta al menos una vez.",
+            "**Para**: recorrido controlado. Revisa inicio, condición y actualización.",
             "break sale del bucle/switch; continue salta a la siguiente iteración. Centinela termina lectura; acumulador suma o combina; contador cuenta."
           ]
         },
         {
           "title": "Parámetros y alcance",
           "lines": [
-            "Por valor: se copia el valor; en Java se copia también el valor de una referencia, no el objeto.",
+            "**Por valor**: se copia el valor; en Java se copia también el valor de una referencia, no el objeto.",
             "Reasignar esa copia no cambia la variable original, pero modificar el objeto compartido sí puede verse fuera.",
-            "Alcance: dónde es visible el nombre. Vida: cuánto existe su almacenamiento.",
+            "**Alcance**: dónde es visible el nombre. Vida: cuánto existe su almacenamiento.",
             "C#: ref requiere inicialización previa; out exige asignación dentro del método. Java: solo paso por valor."
           ]
         },
@@ -52,7 +52,7 @@
           "title": "Recursión",
           "lines": [
             "Define caso base y un paso que se acerque a él. Las llamadas pendientes suelen ocupar pila.",
-            "Factorial: 0! = 1; n! = n × (n−1)!, para n≥1. Iterar puede evitar la pila de llamadas."
+            "**Factorial**: 0! = 1; n! = n × (n−1)!, para n≥1. Iterar puede evitar la pila de llamadas."
           ]
         }
       ]
@@ -71,7 +71,7 @@
         {
           "title": "Recorridos y costes",
           "lines": [
-            "Busca invariantes: qué es cierto antes y después de cada iteración.",
+            "**Busca invariantes**: qué es cierto antes y después de cada iteración.",
             "Dos bucles completos anidados de n pasos → Θ(n²); dos recorridos consecutivos de n pasos → Θ(n).",
             "En matrices, distingue filas y columnas y sus respectivos límites."
           ]
@@ -79,25 +79,25 @@
         {
           "title": "Búsqueda",
           "lines": [
-            "Lineal: no exige ordenar; peor caso Θ(n). Binaria: exige orden, y reduce a la mitad el tramo activo.",
+            "**Lineal**: no exige ordenar; **peor caso Θ(n). Binaria**: exige orden, y reduce a la mitad el tramo activo.",
             "Con accesos por índice de coste constante, la binaria tiene peor caso Θ(log n)."
           ]
         },
         {
           "title": "Ordenación",
           "lines": [
-            "Estable: conserva el orden relativo entre elementos con clave igual. En el sitio: poca memoria auxiliar.",
+            "**Estable**: conserva el orden relativo entre elementos con clave igual. En el sitio: poca memoria auxiliar.",
             "Inserción directa aprovecha entradas casi ordenadas; mezcla combina sublistas ordenadas.",
             "Evalúa tiempo, memoria y estabilidad por separado.",
-            "Burbuja, inserción y selección: O(n²) peor caso. Merge sort: O(n log n); quicksort: O(n²) peor caso; heapsort: O(n log n) peor caso."
+            "Burbuja, inserción y selección: O(n²) peor caso. Merge sort: O(n log n); **quicksort**: O(n²) peor caso; **heapsort**: O(n log n) peor caso."
           ]
         },
         {
           "title": "Estructuras frecuentes",
           "lines": [
-            "Pila LIFO: último en entrar, primero en salir. Cola FIFO: respeta llegadas.",
-            "Hash: asigna cubeta y resuelve colisiones. Árbol: organiza jerárquicamente.",
-            "BFS usa cola; DFS usa pila o recursión."
+            "**Pila LIFO**: último en entrar, primero en salir. Cola FIFO: respeta llegadas.",
+            "**Hash**: asigna cubeta y resuelve colisiones. Árbol: organiza jerárquicamente.",
+            "**BFS** usa cola; DFS usa pila o recursión."
           ]
         },
         {

@@ -8,52 +8,52 @@
         {
           "title": "Orden lógico de SELECT",
           "lines": [
-            "FROM/JOIN → WHERE → GROUP BY → HAVING → SELECT → ORDER BY.",
-            "WHERE filtra filas; HAVING filtra grupos.",
+            "**FROM/JOIN** → WHERE → GROUP BY → HAVING → SELECT → ORDER BY.",
+            "**WHERE** filtra filas; HAVING filtra grupos.",
             "Sin ORDER BY no hay orden de salida garantizado.",
-            "Oracle: FETCH FIRST n ROWS ONLY limita filas; OFFSET salta filas; DISTINCT elimina duplicados del resultado."
+            "**Oracle**: FETCH FIRST n ROWS ONLY limita filas; OFFSET salta filas; DISTINCT elimina duplicados del resultado."
           ]
         },
         {
           "title": "JOIN",
           "lines": [
-            "INNER conserva coincidencias; LEFT conserva todas las filas izquierdas y rellena con NULL las columnas derechas sin pareja.",
+            "**INNER** conserva coincidencias; LEFT conserva todas las filas izquierdas y rellena con NULL las columnas derechas sin pareja.",
             "En un LEFT JOIN, mover un filtro de ON a WHERE puede eliminar las filas sin pareja.",
-            "CROSS produce todas las parejas. FULL OUTER conserva coincidencias y también las filas no emparejadas de ambos lados."
+            "**CROSS** produce todas las parejas. FULL OUTER conserva coincidencias y también las filas no emparejadas de ambos lados."
           ]
         },
         {
           "title": "NULL y agregación",
           "lines": [
-            "NULL no se prueba con = NULL: usa IS NULL. WHERE solo acepta TRUE, no UNKNOWN.",
+            "**NULL** no se prueba con = NULL: usa IS NULL. WHERE solo acepta TRUE, no UNKNOWN.",
             "COUNT(*) cuenta filas; COUNT(columna) solo cuenta valores no nulos.",
             "En un LEFT JOIN, cuenta una columna derecha no nula en origen para obtener cero sin coincidencias.",
-            "COALESCE: primer no nulo; Oracle NVL(a,b): b si a es NULL. AVG y SUM ignoran NULL."
+            "**COALESCE**: primer no nulo; Oracle NVL(a,b): b si a es NULL. AVG y SUM ignoran NULL."
           ]
         },
         {
           "title": "Subconsultas y conjuntos",
           "lines": [
-            "EXISTS comprueba si hay alguna fila. NOT IN con NULL puede producir UNKNOWN y dejar fuera filas que esperabas.",
-            "UNION elimina duplicados; UNION ALL los conserva. INTERSECT conserva coincidencias; EXCEPT/MINUS obtiene diferencia según dialecto.",
-            "WITH define una CTE. Oracle CONNECT BY PRIOR recorre jerarquías; START WITH fija raíces. LIKE: % varios caracteres, _ uno."
+            "**EXISTS** comprueba si hay alguna fila. NOT IN con NULL puede producir UNKNOWN y dejar fuera filas que esperabas.",
+            "**UNION** elimina duplicados; UNION ALL los conserva. INTERSECT conserva coincidencias; EXCEPT/MINUS obtiene diferencia según dialecto.",
+            "WITH define una CTE. Oracle CONNECT BY PRIOR recorre jerarquías; **START WITH fija raíces. LIKE**: % varios caracteres, _ uno."
           ]
         },
         {
           "title": "Ventanas",
           "lines": [
-            "GROUP BY reduce a filas por grupo; OVER calcula sobre una ventana sin eliminar filas del resultado base.",
-            "ROW_NUMBER numera; RANK comparte puesto con saltos; DENSE_RANK comparte puesto sin saltos.",
+            "**GROUP** BY reduce a filas por grupo; OVER calcula sobre una ventana sin eliminar filas del resultado base.",
+            "**ROW_NUMBER** numera; RANK comparte puesto con saltos; DENSE_RANK comparte puesto sin saltos.",
             "Si necesitas desempatar ROW_NUMBER, haz determinista su ORDER BY."
           ]
         },
         {
           "title": "DDL y restricciones",
           "lines": [
-            "CREATE/ALTER/DROP definen objetos. INSERT/UPDATE/DELETE modifican filas.",
-            "PK identifica; FK mantiene referencias; UNIQUE controla duplicados; NOT NULL impide nulos.",
+            "**CREATE/ALTER/DROP** definen objetos. INSERT/UPDATE/DELETE modifican filas.",
+            "**PK** identifica; FK mantiene referencias; UNIQUE controla duplicados; NOT NULL impide nulos.",
             "El comportamiento de TRUNCATE y del DDL transaccional depende del SGBD.",
-            "DELETE borra filas; TRUNCATE vacía tabla; DROP elimina objeto. GRANT/REVOKE: DCL. MERGE: combina actualización e inserción según condición."
+            "DELETE borra filas; TRUNCATE vacía tabla; **DROP elimina objeto. GRANT/REVOKE**: DCL. MERGE: combina actualización e inserción según condición."
           ]
         }
       ]
@@ -64,15 +64,15 @@
         {
           "title": "Transacciones",
           "lines": [
-            "ACID: atomicidad, consistencia, aislamiento, durabilidad.",
-            "COMMIT confirma; ROLLBACK revierte. SAVEPOINT marca un punto; ROLLBACK TO SAVEPOINT vuelve a él.",
+            "**ACID**: atomicidad, consistencia, aislamiento, durabilidad.",
+            "**COMMIT** confirma; ROLLBACK revierte. SAVEPOINT marca un punto; ROLLBACK TO SAVEPOINT vuelve a él.",
             "El aislamiento limita anomalías entre sesiones; comprueba el motor y el nivel."
           ]
         },
         {
           "title": "Vistas, índices y permisos",
           "lines": [
-            "Vista ordinaria: consulta guardada; materializada: resultado almacenado que requiere refresco.",
+            "**Vista ordinaria**: consulta guardada; **materializada**: resultado almacenado que requiere refresco.",
             "Un índice acelera ciertos accesos a cambio de espacio y mantenimiento.",
             "Aplica privilegio mínimo y enlaza parámetros en vez de concatenar datos."
           ]
@@ -80,18 +80,18 @@
         {
           "title": "Procedimientos y funciones",
           "lines": [
-            "Procedimiento: ejecuta una operación; puede comunicar resultados con parámetros OUT.",
-            "Función: devuelve un valor; el uso desde SQL depende del motor y sus restricciones.",
-            "En PL/SQL: bloque con declaraciones opcionales, BEGIN…END y sección EXCEPTION opcional.",
-            "PL/SQL: %TYPE copia tipo; %ROWTYPE tipo registro de fila. IN, OUT, IN OUT; paquetes: especificación pública + cuerpo."
+            "**Procedimiento**: ejecuta una operación; puede comunicar resultados con parámetros OUT.",
+            "**Función**: devuelve un valor; el uso desde SQL depende del motor y sus restricciones.",
+            "**En PL/SQL**: bloque con declaraciones opcionales, BEGIN…END y sección EXCEPTION opcional.",
+            "**PL/SQL**: %TYPE copia tipo; %ROWTYPE tipo registro de fila. IN, OUT, IN OUT; **paquetes**: especificación pública + cuerpo."
           ]
         },
         {
           "title": "Cursores y excepciones",
           "lines": [
             "Un cursor recorre resultados de una consulta. En PL/SQL, un bucle FOR de cursor gestiona apertura, lectura y cierre.",
-            "SELECT INTO de PL/SQL espera una única fila: ninguna y varias se tratan como excepciones distintas.",
-            "NO_DATA_FOUND: 0 filas; TOO_MANY_ROWS: más de una. %FOUND/%NOTFOUND/%ROWCOUNT: atributos de cursor."
+            "**SELECT** INTO de PL/SQL espera una única fila: ninguna y varias se tratan como excepciones distintas.",
+            "**NO_DATA_FOUND**: 0 filas; **TOO_MANY_ROWS**: más de una. %FOUND/%NOTFOUND/%ROWCOUNT: atributos de cursor."
           ]
         },
         {
@@ -105,7 +105,7 @@
           "title": "Eventos programados",
           "lines": [
             "Una tarea programada se lanza por tiempo o calendario; un trigger se activa por un evento del SGBD.",
-            "Oracle: DBMS_SCHEDULER. MySQL: Event Scheduler.",
+            "**Oracle**: DBMS_SCHEDULER. MySQL: Event Scheduler.",
             "Diseña tareas repetibles y registra su resultado."
           ]
         }

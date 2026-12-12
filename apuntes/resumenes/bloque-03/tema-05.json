@@ -8,16 +8,16 @@
         {
           "title": "Java y Jakarta EE",
           "lines": [
-            "JDK: desarrollo; JVM: bytecode; JRE: entorno de ejecución. Java SE: base; Jakarta EE: especificaciones empresariales. EE 9+: jakarta.* sustituye javax.* de la plataforma.",
-            "javac: .java → .class; java: ejecuta; JAR: clases, WAR: web, EAR: aplicaciones empresariales. Maven/Gradle: construcción."
+            "**JDK**: desarrollo; **JVM**: bytecode; **JRE**: entorno de ejecución. Java SE: base; Jakarta EE: especificaciones empresariales. EE 9+: jakarta.* sustituye javax.* de la plataforma.",
+            "**javac**: .java → .class; **java**: ejecuta; **JAR**: clases, WAR: web, EAR: aplicaciones empresariales. Maven/Gradle: construcción."
           ]
         },
         {
           "title": "Contenedores e inyección",
           "lines": [
             "El contenedor gestiona ciclo de vida, seguridad, inyección y transacciones según el componente.",
-            "CDI: beans, ámbitos y calificadores. EJB: componentes con servicios empresariales; no equivale a un JavaBean.",
-            "WildFly, Payara y Open Liberty: servidores Jakarta EE; Tomcat: contenedor Servlet. Spring Boot: framework independiente de la plataforma EE."
+            "**CDI**: beans, ámbitos y calificadores. EJB: componentes con servicios empresariales; <u>no equivale a un JavaBean</u>.",
+            "WildFly, Payara y Open Liberty: servidores Jakarta EE; **Tomcat**: contenedor Servlet. Spring Boot: framework independiente de la plataforma EE."
           ]
         },
         {
@@ -25,23 +25,23 @@
           "lines": [
             "Servlet atiende peticiones; filtro intercepta la cadena; JSP genera vistas; Faces ofrece componentes de interfaz.",
             "Jakarta REST publica recursos HTTP; JavaFX y Swing se usan para escritorio.",
-            "Jakarta XML Binding (JAXB): XML↔objetos; JSON-B: JSON↔objetos. Jakarta REST: @Path, @GET, @POST; Servlet: doGet/doPost.",
-            "Java: List (orden, duplicados), Set (sin duplicados), Map (claves únicas). ArrayList, HashSet, HashMap. Stream: filter/map/reduce."
+            "**Jakarta XML Binding (JAXB)**: XML↔objetos; **JSON-B**: JSON↔objetos. Jakarta REST: @Path, @GET, @POST; **Servlet**: doGet/doPost.",
+            "**Java**: List (orden, duplicados), Set (sin duplicados), Map (claves únicas). ArrayList, HashSet, HashMap. Stream: filter/map/reduce."
           ]
         },
         {
           "title": "Acceso a datos",
           "lines": [
-            "JDBC usa conexiones y sentencias SQL; PreparedStatement parametriza valores.",
+            "**JDBC** usa conexiones y sentencias SQL; PreparedStatement parametriza valores.",
             "Jakarta Persistence mapea entidades y relaciones. Hibernate ORM es una implementación, no la especificación.",
-            "JPQL consulta sobre entidades y atributos, no sobre nombres de tablas como SQL."
+            "**JPQL** consulta sobre entidades y atributos, no sobre nombres de tablas como SQL."
           ]
         },
         {
           "title": "Estado y transacciones",
           "lines": [
             "Una entidad puede ser nueva, gestionada, separada o eliminada. merge devuelve una instancia gestionada; no vuelve gestionado el objeto separado original.",
-            "REQUIRED participa en una transacción existente o inicia una; REQUIRES_NEW suspende la existente si la hay."
+            "**REQUIRED** participa en una transacción existente o inicia una; REQUIRES_NEW suspende la existente si la hay."
           ]
         },
         {
@@ -60,23 +60,23 @@
         {
           "title": "Plataforma",
           "lines": [
-            "CLR ejecuta código gestionado; el compilador puede generar CIL en ensamblados.",
-            ".NET SDK: herramientas; NuGet: paquetes; MSBuild: construcción.",
+            "**CLR** ejecuta código gestionado; el compilador puede generar CIL en ensamblados.",
+            ".NET SDK: herramientas; **NuGet**: paquetes; **MSBuild**: construcción.",
             "Distingue .NET moderno de .NET Framework y sus tecnologías históricas.",
-            "CTS define tipos; CLS reglas de interoperabilidad. C#: class por referencia, struct por valor; string inmutable; using libera IDisposable."
+            "**CTS** define tipos; CLS reglas de interoperabilidad. C#: class por referencia, struct por valor; string inmutable; using libera IDisposable."
           ]
         },
         {
           "title": "Servidor e interfaces",
           "lines": [
-            "ASP.NET Core usa una canalización de middleware y admite MVC, Razor Pages, Web API y Minimal APIs.",
+            "**ASP.NET** Core usa una canalización de middleware y admite MVC, Razor Pages, Web API y Minimal APIs.",
             "Blazor crea interfaces web con componentes; Windows Forms y WPF son de escritorio; .NET MAUI es multiplataforma."
           ]
         },
         {
           "title": "Inyección y ámbitos",
           "lines": [
-            "Transient: nueva instancia por resolución; scoped: por ámbito, normalmente petición; singleton: compartida.",
+            "**Transient**: nueva instancia por resolución; **scoped**: por ámbito, normalmente petición; **singleton**: compartida.",
             "No captures un scoped directamente en un singleton.",
             "No ejecutes operaciones simultáneas sobre el mismo DbContext."
           ]
@@ -84,23 +84,23 @@
         {
           "title": "Acceso a datos",
           "lines": [
-            "ADO.NET permite acceso directo con conexión, comando, lector o adaptador.",
-            "EF Core añade ORM, mapeo, seguimiento y migraciones; LINQ se traduce cuando lo admite el proveedor.",
-            "Dapper: micro-ORM; ADO.NET: ExecuteReader, ExecuteScalar, ExecuteNonQuery. C# LINQ: Where filtra, Select proyecta, OrderBy ordena."
+            "**ADO.NET** permite acceso directo con conexión, comando, lector o adaptador.",
+            "**EF** Core añade ORM, mapeo, seguimiento y migraciones; LINQ se traduce cuando lo admite el proveedor.",
+            "**Dapper**: micro-ORM; **ADO.NET**: ExecuteReader, ExecuteScalar, ExecuteNonQuery. C# LINQ: Where filtra, Select proyecta, OrderBy ordena."
           ]
         },
         {
           "title": "Seguimiento y concurrencia",
           "lines": [
-            "AsNoTracking evita el seguimiento ordinario de las entidades devueltas por esa consulta.",
-            "SaveChanges persiste cambios detectados; un conflicto al comparar un token de concurrencia puede causar DbUpdateConcurrencyException."
+            "**AsNoTracking** evita el seguimiento ordinario de las entidades devueltas por esa consulta.",
+            "**SaveChanges** persiste cambios detectados; un conflicto al comparar un token de concurrencia puede causar DbUpdateConcurrencyException."
           ]
         },
         {
           "title": "Correspondencias útiles",
           "lines": [
-            "JVM ↔ CLR; JDBC ↔ ADO.NET; EntityManager ↔ DbContext: son analogías de función, no equivalencias de API.",
-            "JPA es una especificación; EF Core es un ORM concreto.",
+            "**JVM** ↔ CLR; JDBC ↔ ADO.NET; EntityManager ↔ DbContext: son analogías de función, no equivalencias de API.",
+            "**JPA** es una especificación; EF Core es un ORM concreto.",
             "Autenticación comprueba la identidad; autorización comprueba permisos."
           ]
         }
