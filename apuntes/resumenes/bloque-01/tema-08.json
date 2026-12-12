@@ -9,21 +9,24 @@
           "title": "Derecho o deber de uso",
           "lines": [
             "Personas físicas: eligen canal salvo obligación. Personas jurídicas y entidades sin personalidad: obligadas.",
-            "También profesionales colegiados por razón de su actividad, representantes de obligados y empleados públicos según su régimen."
+            "También profesionales colegiados por razón de su actividad, representantes de obligados y empleados públicos según su régimen.",
+            "Apoderamiento inscrito: validez máxima 5 años, prorrogable por periodos de hasta 5 años. La falta de acreditación se subsana normalmente en 10 días."
           ]
         },
         {
           "title": "Registro y plazos",
           "lines": [
             "Registro 24/7. Para plazos en días hábiles, lo presentado en inhábil cuenta en la primera hora del hábil siguiente, salvo norma especial.",
-            "Días hábiles: excluyen sábados, domingos y festivos. Si el último es inhábil, vence el siguiente hábil."
+            "Días hábiles: excluyen sábados, domingos y festivos. Si el último es inhábil, vence el siguiente hábil.",
+            "Plazos en meses/años: desde el día siguiente; vencen el día equivalente a la notificación; si no existe, último del mes."
           ]
         },
         {
           "title": "Documentos y expediente",
           "lines": [
             "Expediente: actuaciones y documentos ordenados; su remisión electrónica utiliza índice autenticado.",
-            "Copia auténtica: garantiza identidad de órgano y contenido; tiene validez y eficacia del original."
+            "Copia auténtica: garantiza identidad de órgano y contenido; tiene validez y eficacia del original.",
+            "Derecho a no aportar documentos ya en poder de las Administraciones o elaborados por ellas, en los términos del art. 28 LPAC."
           ]
         },
         {
@@ -37,7 +40,8 @@
           "title": "Aviso y plazo máximo",
           "lines": [
             "El aviso por correo o móvil no es la notificación; su ausencia no invalida la notificación.",
-            "La puesta a disposición en plazo cumple la obligación de notificar. Si se accede, el plazo para recurrir se cuenta desde el día siguiente al acceso."
+            "La puesta a disposición en plazo cumple la obligación de notificar. Si se accede, el plazo para recurrir se cuenta desde el día siguiente al acceso.",
+            "Notificación: cursar en 10 días desde el acto; texto íntegro, recursos, órgano y plazo. El aviso no inicia el cómputo."
           ]
         },
         {
@@ -70,14 +74,16 @@
           "title": "ENS: gestión y control",
           "lines": [
             "Seguridad integral, gestión de riesgos, prevención, detección, respuesta y reevaluación.",
-            "Al menos cada dos años: autoevaluación para básica y auditoría para media y alta. En media o alta, los cambios sustanciales en seguridad exigen auditoría extraordinaria."
+            "Al menos cada dos años: autoevaluación para básica y auditoría para media y alta. En media o alta, los cambios sustanciales en seguridad exigen auditoría extraordinaria.",
+            "Anexo II: marco organizativo (org), marco operacional (op), medidas de protección (mp). Declaración de aplicabilidad selecciona medidas justificadas."
           ]
         },
         {
           "title": "Responsabilidades",
           "lines": [
             "Distingue responsables de información, servicio, seguridad y sistema.",
-            "Las ITS son obligatorias. Las guías CCN-STIC 800 orientan la implantación y forman parte de la documentación de auditoría."
+            "Las ITS son obligatorias. Las guías CCN-STIC 800 orientan la implantación y forman parte de la documentación de auditoría.",
+            "Información: requisitos de datos; servicio: requisitos del servicio; seguridad: decisiones de seguridad; sistema: implantación y operación."
           ]
         },
         {
@@ -91,7 +97,8 @@
           "title": "NTI y registro",
           "lines": [
             "Las NTI concretan reglas de documento, expediente, digitalización, firma e intermediación.",
-            "SICRES normaliza el intercambio registral. SIR es la infraestructura que lo realiza."
+            "SICRES normaliza el intercambio registral. SIR es la infraestructura que lo realiza.",
+            "Documento electrónico: contenido, firma cuando proceda y metadatos. Expediente: documentos, índice electrónico, firma del índice y metadatos."
           ]
         }
       ]
