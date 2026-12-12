@@ -9,14 +9,17 @@
           "title": "Clases y acceso",
           "lines": [
             "Funcionario de carrera, interino, laboral y eventual. El eventual realiza funciones de confianza o asesoramiento especial.",
-            "Acceso: igualdad, mérito y capacidad; publicidad y transparencia."
+            "Acceso: igualdad, mérito y capacidad; publicidad y transparencia.",
+            "**A1/A2**: grado universitario; **B**: técnico superior; **C1**: bachiller o técnico; **C2**: ESO.",
+            "Adquisición: superar proceso → nombramiento publicado → acatamiento → toma de posesión."
           ]
         },
         {
           "title": "Interinidad por vacante",
           "lines": [
             "Tres años como regla. Si el proceso queda desierto, cabe nuevo nombramiento interino.",
-            "Puede continuar hasta que se resuelva la convocatoria publicada dentro de los tres años, en los términos del art. 10.4."
+            "Puede continuar hasta que se resuelva la convocatoria publicada dentro de los tres años, en los términos del art. 10.4.",
+            "Otros supuestos: sustitución transitoria; programas temporales (3 años, ampliables 12 meses por ley); acumulación de tareas (9 meses en 18)."
           ]
         },
         {
@@ -24,7 +27,8 @@
           "lines": [
             "Vacaciones: 22 días hábiles por año completo; asuntos particulares: 6 al año como regla básica.",
             "Teletrabajo voluntario y reversible salvo excepciones justificadas.",
-            "Imparcialidad, objetividad, diligencia e integridad guían la conducta."
+            "Imparcialidad, objetividad, diligencia e integridad guían la conducta.",
+            "Retribuciones básicas: sueldo y trienios. Complementarias: puesto, carrera, desempeño o servicios extraordinarios."
           ]
         },
         {
@@ -39,7 +43,8 @@
           "title": "Provisión y carrera",
           "lines": [
             "Concurso: ordinario. Libre designación: convocatoria pública y apreciación de idoneidad.",
-            "Carrera horizontal: progresa sin cambiar de puesto. Promoción interna: acceso a otro cuerpo o escala."
+            "Carrera horizontal: progresa sin cambiar de puesto. Promoción interna: acceso a otro cuerpo o escala.",
+            "Promoción interna: titulación, al menos 2 años de servicio activo en el subgrupo inferior y superar pruebas. OEP: ejecución en 3 años improrrogables."
           ]
         },
         {
@@ -47,7 +52,8 @@
           "lines": [
             "Servicio activo, especiales, otras Administraciones, excedencia y suspensión.",
             "Faltas muy graves, graves y leves prescriben en 3 años, 2 años y 6 meses. Sus sanciones: 3 años, 2 años y 1 año.",
-            "Incompatibilidades: regla de un puesto público; compatibilidad excepcional con reconocimiento o autorización."
+            "Incompatibilidades: regla de un puesto público; compatibilidad excepcional con reconocimiento o autorización.",
+            "Excedencia por interés particular: regla básica de 5 años de servicios previos; cuidado de familiares: hasta 3 años. Suspensión firme por sanción: máximo 6 años."
           ]
         }
       ]
@@ -59,21 +65,24 @@
           "title": "Publicidad activa y acceso",
           "lines": [
             "Publicidad activa: difundir información de oficio, periódica y actualizada.",
-            "Acceso: cualquier persona puede solicitar información pública, sin obligación de motivar."
+            "Acceso: cualquier persona puede solicitar información pública, sin obligación de motivar.",
+            "Tres grupos: información institucional/organizativa, de relevancia jurídica y económica, presupuestaria y estadística."
           ]
         },
         {
           "title": "Límites y admisión",
           "lines": [
             "Los límites del art. 14 se ponderan y justifican; datos personales: régimen del art. 15.",
-            "Acceso parcial si procede; inadmisión del art. 18 exige motivación y no equivale a denegación por límite."
+            "Acceso parcial si procede; inadmisión del art. 18 exige motivación y no equivale a denegación por límite.",
+            "Inadmisión: elaboración auxiliar, información en elaboración, reelaboración necesaria, órgano desconocido o solicitud repetitiva/abusiva en los términos del art. 18."
           ]
         },
         {
           "title": "Plazos de acceso",
           "lines": [
             "Un mes desde recepción por órgano competente, ampliable otro por volumen o complejidad con aviso previo.",
-            "Silencio desestimatorio. Si no se entrega al notificar la resolución, acceso en hasta 10 días."
+            "Silencio desestimatorio. Si no se entrega al notificar la resolución, acceso en hasta 10 días.",
+            "Solicitud imprecisa: 10 días para concretar. Terceros identificados afectados: 15 días para alegaciones."
           ]
         },
         {
@@ -87,14 +96,16 @@
           "title": "Buen gobierno",
           "lines": [
             "Principios de actuación para responsables públicos incluidos en la Ley 19/2013.",
-            "CTBG: vela por la publicidad activa y el derecho de acceso. No tramita ordinariamente la solicitud inicial."
+            "CTBG: vela por la publicidad activa y el derecho de acceso. No tramita ordinariamente la solicitud inicial.",
+            "Presidencia del CTBG: mandato de 5 años no renovable. Infracciones: conflicto de intereses, gestión económico-presupuestaria y disciplina."
           ]
         },
         {
           "title": "Agenda 2030",
           "lines": [
             "17 ODS y 169 metas, de alcance universal.",
-            "Cinco ámbitos: personas, planeta, prosperidad, paz y alianzas."
+            "Cinco ámbitos: personas, planeta, prosperidad, paz y alianzas.",
+            "ODS 5: igualdad de género; 8: trabajo decente; 9: industria e innovación; 10: desigualdades; 16: instituciones sólidas; 17: alianzas."
           ]
         }
       ]
