@@ -9,21 +9,24 @@
           "title": "Java y Jakarta EE",
           "lines": [
             "JDK: desarrollo; JVM: ejecución de bytecode. Java SE aporta lenguaje y bibliotecas de base; Jakarta EE añade especificaciones empresariales.",
-            "Desde Jakarta EE 9, las API de la plataforma usan jakarta.* en lugar de javax.*; no todo javax.* pertenece a Jakarta EE."
+            "Desde Jakarta EE 9, las API de la plataforma usan jakarta.* en lugar de javax.*; no todo javax.* pertenece a Jakarta EE.",
+            "**javac** compila .java → .class; java ejecuta; JAR agrupa clases; WAR: web; EAR: aplicaciones empresariales. Maven (pom.xml) y Gradle: construcción."
           ]
         },
         {
           "title": "Contenedores e inyección",
           "lines": [
             "El contenedor gestiona ciclo de vida, seguridad, inyección y transacciones según el componente.",
-            "CDI: beans, ámbitos y calificadores. EJB: componentes con servicios empresariales; no equivale a un JavaBean."
+            "CDI: beans, ámbitos y calificadores. EJB: componentes con servicios empresariales; no equivale a un JavaBean.",
+            "WildFly, Payara y Open Liberty: servidores Jakarta EE; Tomcat: contenedor Servlet. Spring Boot: framework independiente de la plataforma EE."
           ]
         },
         {
           "title": "Web e interfaces",
           "lines": [
             "Servlet atiende peticiones; filtro intercepta la cadena; JSP genera vistas; Faces ofrece componentes de interfaz.",
-            "Jakarta REST publica recursos HTTP; JavaFX y Swing se usan para escritorio."
+            "Jakarta REST publica recursos HTTP; JavaFX y Swing se usan para escritorio.",
+            "Jakarta XML Binding (JAXB): XML↔objetos; JSON-B: JSON↔objetos. Jakarta REST: @Path, @GET, @POST; Servlet: doGet/doPost."
           ]
         },
         {
@@ -31,7 +34,8 @@
           "lines": [
             "JDBC usa conexiones y sentencias SQL; PreparedStatement parametriza valores.",
             "Jakarta Persistence mapea entidades y relaciones. Hibernate ORM es una implementación, no la especificación.",
-            "JPQL consulta sobre entidades y atributos, no sobre nombres de tablas como SQL."
+            "JPQL consulta sobre entidades y atributos, no sobre nombres de tablas como SQL.",
+            "Java: List (orden, duplicados), Set (sin duplicados), Map (claves únicas). Stream: filter/map/reduce; no almacena elementos."
           ]
         },
         {
@@ -59,7 +63,8 @@
           "lines": [
             "CLR ejecuta código gestionado; el compilador puede generar CIL en ensamblados.",
             ".NET SDK: herramientas; NuGet: paquetes; MSBuild: construcción.",
-            "Distingue .NET moderno de .NET Framework y sus tecnologías históricas."
+            "Distingue .NET moderno de .NET Framework y sus tecnologías históricas.",
+            "CTS define tipos; CLS reglas de interoperabilidad. C#: class por referencia, struct por valor; string inmutable; using libera IDisposable."
           ]
         },
         {
@@ -81,7 +86,8 @@
           "title": "Acceso a datos",
           "lines": [
             "ADO.NET permite acceso directo con conexión, comando, lector o adaptador.",
-            "EF Core añade ORM, mapeo, seguimiento y migraciones; LINQ se traduce cuando lo admite el proveedor."
+            "EF Core añade ORM, mapeo, seguimiento y migraciones; LINQ se traduce cuando lo admite el proveedor.",
+            "Dapper: micro-ORM; ADO.NET: ExecuteReader, ExecuteScalar, ExecuteNonQuery. C# LINQ: Where filtra, Select proyecta, OrderBy ordena."
           ]
         },
         {
