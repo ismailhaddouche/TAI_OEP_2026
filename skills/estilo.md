@@ -1,6 +1,6 @@
 # Guía editorial y de maquetación · TAI 2026
 
-**Versión 1.6 · Norma editorial obligatoria del proyecto**
+**Versión 1.7 · Norma editorial obligatoria del proyecto**
 
 Esta guía regula los apuntes, los resúmenes visuales, los tests y los supuestos prácticos. Define su redacción, estructura, representación visual y controles de calidad. La [guía de edición y exportación](editar-y-exportar.md) documenta las herramientas y los comandos.
 
@@ -154,7 +154,7 @@ El código de varias líneas se incluye en bloques cercados con su lenguaje (por
 
 ### 4.1. Paleta
 
-Los únicos colores de contenido permitidos son los siguientes:
+En Apuntes, Test y Supuestos prácticos se mantiene la siguiente paleta. Solo las fichas de Resúmenes pueden utilizar una paleta semántica ampliada y un énfasis visual más intenso dentro del texto (apartado 21.3):
 
 | Función | Color |
 | --- | --- |
@@ -162,7 +162,7 @@ Los únicos colores de contenido permitidos son los siguientes:
 | Encabezados secundarios, términos destacados y categorías de esquemas | Azul tinta `#174A9C` |
 | Cuerpo, bordes, flechas y texto explicativo | Negro `#000000` |
 
-El soporte es blanco (`#FFFFFF`) con cuadrícula escolar tenue. El blanco y el gris neutro de la cuadrícula se reservan al fondo, no constituyen colores de contenido adicionales. Los enlaces, encabezados de tablas y términos destacados respetan la paleta. No usar degradados, sombras, rellenos de colores, fondos de aviso, ilustraciones ornamentales ni iconos decorativos. La única excepción para sombras es la distinción funcional de planos en imágenes independientes, conforme al apartado 6.2. Los ribetes y los recuadros funcionales de las fichas de Resúmenes son elementos del diseño de los volúmenes (apartados 4.4 y 21.3), no colores adicionales para el contenido de los temas.
+El soporte es blanco (`#FFFFFF`) con cuadrícula escolar tenue. El blanco y el gris neutro de la cuadrícula se reservan al fondo, no constituyen colores de contenido adicionales. Los enlaces, encabezados de tablas y términos destacados respetan la paleta. No usar degradados, sombras, rellenos de colores, fondos de aviso, ilustraciones ornamentales ni iconos decorativos. La única excepción para sombras es la distinción funcional de planos en imágenes independientes, conforme al apartado 6.2. Los ribetes y recuadros funcionales son elementos de diseño. La excepción cromática y tipográfica para el contenido de las fichas de Resúmenes se regula exclusivamente en el apartado 21.3; no se extiende al resto de volúmenes.
 
 ### 4.2. Geometría y tipografía de impresión
 
@@ -1439,6 +1439,8 @@ Las especificaciones de esta guía son obligatorias para los agentes. Las medida
 - Fichas en `apuntes/resumenes/bloque-NN/tema-NN.json`: una por tema y exactamente dos páginas A4 por ficha, más una portada común. No llevan índice.
 - Usar recuadros de distintos tamaños según la jerarquía de la información. Los fondos deben seguir siendo claros y permitir apreciar la cuadrícula. No saturar la página con detalles secundarios.
 - Priorizar conceptos básicos, diferencias decisivas, plazos, mayorías, condiciones y excepciones que cambien una respuesta. Contrastar con los apuntes completos, sin repetirlos ni seleccionar contenido únicamente porque apareció en un test. No recortar una regla esencial para resolver un desbordamiento: repartirla mejor o quitar redundancia.
+- **Énfasis visual exclusivo de Resúmenes.** En el texto de cada recuadro, usar `**concepto**` (negrita azul tinta `#174A9C`) para términos, tecnologías y categorías; `[[dato]]` (negrita granate `#9B2525`) para cifras, plazos, mayorías, puertos y valores decisivos; `<u>distinción</u>` (subrayado verde petróleo `#126458`) para contrastes, condiciones y excepciones relevantes. El resto del texto permanece negro. No utilizar estos colores como única señal: los datos van en negrita y las distinciones subrayadas. El marcado es local, no anidado, y no admite HTML arbitrario. No destacar frases enteras ni marcar todos los números indiscriminadamente. Se mantienen los énfasis convencionales de los otros volúmenes sin aplicarles esta paleta ampliada.
+- Distribuir los énfasis de manera selectiva, normalmente uno o dos fragmentos breves por línea. Conservar el estilo Bento, los márgenes A4, el cuerpo de 10–11 pt y la cuadrícula; ajustar primero el espaciado interior y el reparto de contenidos, no reducir el cuerpo por debajo de 10 pt. Mantener el sentido y la sintaxis literal de los términos técnicos.
 - Cada ficha contiene `id` (por ejemplo, `II.6`), `title` abreviado y dos entradas en `pages`. Cada página contiene `subtitle` y entre cinco y ocho `cards`; cada recuadro lleva `title` y `lines` (lista de textos no vacíos). El título de la ficha puede ser abreviado; el título de los apuntes y el test debe ser el oficial completo. Mantener la plantilla y verificar que no se corte texto.
 
 ### 21.4. Verificación de la exportación
