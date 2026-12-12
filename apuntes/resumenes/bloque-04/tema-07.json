@@ -10,7 +10,8 @@
           "lines": [
             "OSI: física → enlace → red → transporte → sesión → presentación → aplicación.",
             "TCP/IP: acceso a red, Internet, transporte y aplicación.",
-            "Los datos de aplicación se encapsulan en segmentos o datagramas, paquetes y tramas según capa."
+            "Los datos de aplicación se encapsulan en segmentos o datagramas, paquetes y tramas según capa.",
+            "PDU: bits (física), tramas (enlace), paquetes (red), segmentos TCP/datagramas UDP (transporte). MAC: enlace; IP: red; puerto: transporte."
           ]
         },
         {
@@ -18,7 +19,8 @@
           "lines": [
             "/p: quedan 32−p bits de host; 2^(32−p) direcciones totales.",
             "En subred convencional se excluyen red y difusión; /31 punto a punto y /32 son casos especiales.",
-            "/26: 64 direcciones, 62 hosts convencionales; incremento de 64."
+            "/26: 64 direcciones, 62 hosts convencionales; incremento de 64.",
+            "Privadas RFC 1918: 10/8, 172.16/12, 192.168/16. Loopback 127/8; enlace local 169.254/16. Máscara /24: 255.255.255.0."
           ]
         },
         {
@@ -26,7 +28,8 @@
           "lines": [
             "La ruta más específica se elige por prefijo coincidente más largo.",
             "OSPF: estado de enlace interno; BGP: políticas entre sistemas autónomos.",
-            "NAT traduce direcciones; PAT distingue conexiones también por puertos."
+            "NAT traduce direcciones; PAT distingue conexiones también por puertos.",
+            "RIP: vector distancia, máximo 15 saltos alcanzables. OSPF usa coste; BGP usa atributos de camino. Ruta por defecto: 0.0.0.0/0 o ::/0."
           ]
         },
         {
@@ -42,7 +45,8 @@
           "lines": [
             "IPv4: con DF desactivado, pueden fragmentar origen y routers; el destino reensambla.",
             "IPv6: solo el origen fragmenta; los routers avisan con Packet Too Big.",
-            "PMTUD clásico usa ICMP; el método por sondeos de paquetización puede funcionar sin esos mensajes."
+            "PMTUD clásico usa ICMP; el método por sondeos de paquetización puede funcionar sin esos mensajes.",
+            "IPv4: cabecera mínima 20 B; IPv6 fija 40 B, extensiones aparte. Offset IPv4 en unidades de 8 B; MTU Ethernet habitual 1500 B."
           ]
         },
         {
@@ -50,7 +54,8 @@
           "lines": [
             "128 bits, grupos hexadecimales; :: abrevia una única secuencia de grupos cero.",
             "::1 bucle local; fe80::/10 enlace local; ff00::/8 multicast. No hay broadcast.",
-            "NDP usa ICMPv6 y cubre la resolución de vecinos; DAD detecta duplicados."
+            "NDP usa ICMPv6 y cubre la resolución de vecinos; DAD detecta duplicados.",
+            "2000::/3: unicast global habitual; fc00::/7: ULA. IPv6 no usa ARP; anycast entrega a un miembro según encaminamiento."
           ]
         }
       ]
@@ -63,7 +68,8 @@
           "lines": [
             "TCP: flujo fiable y ordenado de bytes, sin conservar límites de mensajes.",
             "UDP: datagramas sin garantías propias; cabecera de 8 octetos.",
-            "QUIC usa UDP, integra TLS y ofrece flujos multiplexados."
+            "QUIC usa UDP, integra TLS y ofrece flujos multiplexados.",
+            "TCP: cabecera mínima 20 B; UDP 8 B. Números de puerto de 16 bits (0–65535). TCP controla flujo y congestión."
           ]
         },
         {
@@ -87,7 +93,8 @@
           "lines": [
             "DNS 53 UDP/TCP; DHCPv4 67/68 UDP; SSH 22 TCP; HTTP 80; HTTPS 443.",
             "HTTPS sobre HTTP/3 usa QUIC y UDP; no todo HTTPS usa TCP.",
-            "SMTP 25 TCP; NTP 123 UDP; SNMP 161/162 UDP."
+            "SMTP 25 TCP; NTP 123 UDP; SNMP 161/162 UDP.",
+            "FTP 21 control; SFTP 22; LDAP 389; SMB 445; RDP 3389; IMAP 143/993; POP3 110/995. ICMP no usa puertos."
           ]
         },
         {
