@@ -9,7 +9,8 @@
           "title": "Interfaz, conector y protocolo",
           "lines": [
             "El conector define la forma; la interfaz, el enlace; el protocolo, las reglas de intercambio.",
-            "USB-C no garantiza USB4, vídeo ni una potencia concreta. Dependen de puerto, cable y equipo."
+            "USB-C no garantiza USB4, vídeo ni una potencia concreta. Dependen de puerto, cable y equipo.",
+            "USB 2.0: 480 Mbit/s; USB 3.2 Gen 2: 10 Gbit/s; Thunderbolt 4: 40 Gbit/s. Bluetooth/BLE: corto alcance."
           ]
         },
         {
@@ -33,7 +34,8 @@
           "lines": [
             "HDD: búsqueda mecánica, latencia rotacional y transferencia; a 6 000 rpm, latencia media ideal de 5 ms.",
             "SSD: NAND, controlador y FTL; TRIM indica bloques lógicos que ya no se usan.",
-            "TBW y DWPD expresan resistencia de escritura; SMART ayuda a diagnosticar."
+            "TBW y DWPD expresan resistencia de escritura; SMART ayuda a diagnosticar.",
+            "NAND: SLC 1 bit/celda; MLC 2, TLC 3, QLC 4. Más bits por celda suelen reducir resistencia."
           ]
         },
         {
@@ -48,7 +50,8 @@
           "title": "Local o compartido",
           "lines": [
             "DAS: conexión directa; NAS: archivos (SMB/NFS); SAN: bloques (p. ej., iSCSI).",
-            "Cinta: acceso secuencial; flash y disco permiten acceso directo por bloques."
+            "Cinta: acceso secuencial; flash y disco permiten acceso directo por bloques.",
+            "CD ≈ 700 MB; DVD monocapa 4,7 GB; Blu-ray monocapa 25 GB. LTO: cinta de archivo."
           ]
         }
       ]
@@ -61,7 +64,8 @@
           "lines": [
             "Con n discos equivalentes de capacidad C: RAID 0 = nC, sin tolerancia; RAID 1 (espejo completo) = C.",
             "RAID 5 = (n − 1)C, tolera 1 fallo; RAID 6 = (n − 2)C, tolera 2.",
-            "RAID 10 por parejas = nC/2: admite varios fallos si no se pierde una pareja completa."
+            "RAID 10 por parejas = nC/2: admite varios fallos si no se pierde una pareja completa.",
+            "RAID 4: paridad dedicada; RAID 5: distribuida. JBOD: discos independientes o concatenados, sin redundancia intrínseca."
           ]
         },
         {
@@ -77,7 +81,8 @@
           "lines": [
             "Densidad (PPI) = diagonal en píxeles ÷ diagonal en pulgadas. Hz mide refresco, no tiempo de respuesta.",
             "1080p: progresivo; 1080i: entrelazado. LCD usa retroiluminación; OLED es autoemisivo.",
-            "VGA es analógico; HDMI y DisplayPort, digitales."
+            "VGA es analógico; HDMI y DisplayPort, digitales.",
+            "HD: 1280×720; Full HD: 1920×1080; UHD: 3840×2160. IPS/TN/VA son tecnologías de panel LCD."
           ]
         },
         {
@@ -101,7 +106,8 @@
           "lines": [
             "Cámara, micrófono, altavoces y códec. La cancelación de eco evita recapturar el audio reproducido.",
             "RTP transporta medios; RTCP informa de la sesión; WebRTC integra comunicación en tiempo real.",
-            "Importan latencia, pérdidas y fluctuación del retardo."
+            "Importan latencia, pérdidas y fluctuación del retardo.",
+            "SIP señaliza sesiones; H.323 es otra familia. STUN/TURN/ICE ayudan a establecer comunicación a través de NAT."
           ]
         }
       ]
