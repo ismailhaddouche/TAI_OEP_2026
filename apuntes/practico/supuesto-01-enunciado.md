@@ -252,12 +252,12 @@ END;
 
 ### 2.19. Pregunta 19
 
-Durante una migración se quiere comprobar desde una terminal si el servidor PostgreSQL acepta conexiones. ¿Qué utilidad específica proporciona esa comprobación?
+En el laboratorio se ejecuta PostgreSQL en un contenedor Docker. El equipo quiere conservar los datos al eliminar y recrear el contenedor. ¿Qué recurso debe montar en el directorio de datos de PostgreSQL?
 
-- A) `pg_restore`.
-- B) `pg_isready`.
-- C) `pg_dump`.
-- D) `pg_basebackup`.
+- A) Una red bridge.
+- B) Un volumen persistente.
+- C) Una capa escribible del contenedor.
+- D) Una imagen base de solo lectura.
 
 ### 2.20. Pregunta 20
 

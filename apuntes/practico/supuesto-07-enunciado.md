@@ -20,7 +20,7 @@ El broker puede entregar un evento más de una vez. El consumidor registra la ma
 
 La asignación de una incidencia reserva capacidad del equipo responsable y después solicita una notificación en operaciones locales separadas. Si falla definitivamente la notificación, se libera la capacidad en otra operación local. El servicio verifica el permiso sobre cada incidencia, incluso si está en caché.
 
-T2 usa PostgreSQL, el broker y el consumidor reales de laboratorio, sin navegador. T3 entrega E1 dos veces al mismo consumidor; no estaba procesado al comenzar y ambas entregas terminan sin otros errores.
+T2 usa PostgreSQL, el broker y el consumidor reales de laboratorio, sin navegador.
 
 ## 2. Cuestionario
 
@@ -215,9 +215,9 @@ Si el broker entrega E1 más de una vez debido a la pérdida de una confirmació
 
 ### 2.20. Pregunta 20
 
-¿Cuál es el resultado esperado de T3, que entrega E1 dos veces al mismo consumidor con confirmación y persistencia correctas?
+En el laboratorio se desea definir y arrancar conjuntamente los servicios de PostgreSQL, MongoDB, Redis y el broker mediante Docker Compose. ¿En qué archivo se declaran sus servicios, redes y volúmenes?
 
-- A) Dos cambios de negocio y dos marcas de procesamiento.
-- B) Dos cambios de negocio y una marca de procesamiento.
-- C) Un cambio de negocio y una marca de procesamiento.
-- D) Un cambio de negocio y dos marcas de procesamiento.
+- A) `Dockerfile`.
+- B) `daemon.json`.
+- C) `compose.yaml`.
+- D) `.dockerignore`.

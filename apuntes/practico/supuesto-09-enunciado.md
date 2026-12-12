@@ -16,7 +16,7 @@ El sistema representa identificadores de 128 bits en hexadecimal con ceros inici
 
 La función `valido` comprueba códigos de seis caracteres ASCII, solo letras mayúsculas y dígitos. T1 evalúa esta función aisladamente, sin servidor ni base de datos.
 
-En Git, `politica.py` ya está versionado y su modificación está en el índice. Se quiere retirar del índice sin perder la edición. En una operación independiente, `c3` de otra rama se puede aplicar a la rama actual sin conflictos ni cambios vacíos. Por último, el historial lineal de ocho commits tiene un fallo reproducible que persiste desde su introducción: `c1` funciona y `c8` falla.
+En Git, `politica.py` ya está versionado y su modificación está en el índice. Se quiere retirar del índice sin perder la edición. Por último, el historial lineal de ocho commits tiene un fallo reproducible que persiste desde su introducción: `c1` funciona y `c8` falla.
 
 La canalización construye el artefacto, ejecuta las pruebas y analiza el código, las dependencias y el portal en ejecución. La política P1 exige superar todas las pruebas obligatorias. Bloquea hallazgos de severidad alta o crítica sin una excepción aprobada; los medios se registran sin bloqueo automático. El artefacto ha superado las pruebas unitarias y de integración. SAST detecta dos hallazgos medios, SCA uno alto sin excepción y DAST ninguno.
 
@@ -146,12 +146,12 @@ En Python 3.12, con `re` importado, ¿qué expresión valida que una cadena `cod
 
 ### 2.13. Pregunta 13
 
-¿Qué comando aplica a la rama actual los cambios del commit individual c3 de otra rama, creando un nuevo commit en el caso descrito?
+Antes de publicar el portal, se quiere analizar las dependencias de terceros del proyecto y detectar las que estén asociadas a vulnerabilidades conocidas mediante identificadores CVE. ¿Qué herramienta está específicamente orientada a ese análisis?
 
-- A) git cherry-pick c3
-- B) git fetch origin
-- C) git bisect start
-- D) git tag c3
+- A) OWASP Dependency-Check.
+- B) OWASP ZAP.
+- C) JMeter.
+- D) Doxygen.
 
 ### 2.14. Pregunta 14
 

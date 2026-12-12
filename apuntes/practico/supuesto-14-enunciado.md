@@ -173,32 +173,12 @@ Se desarrolla un método Java que recibe una lista de solicitudes con `getPriori
 
 ### 2.12. Pregunta 12
 
-El módulo C actualiza un contador de solicitudes mediante parámetros. ¿Qué salida produce C1?
+El módulo C se debe compilar en distintos sistemas operativos. El equipo necesita una herramienta que genere sistemas de construcción como Makefiles o proyectos Ninja a partir de una configuración común. ¿Cuál corresponde?
 
-```c
-#include <stdio.h>
-
-void cambiar(int n, int *p)
-{
-    n = 7;
-    *p = n;
-}
-
-int main(void)
-{
-    int a = 3;
-    int b = 4;
-
-    cambiar(a, &b);
-    printf("%d %d\n", a, b);
-    return 0;
-}
-```
-
-- A) `3 7`.
-- B) `7 3`.
-- C) `3 3`.
-- D) `7 7`.
+- A) CMake.
+- B) GDB.
+- C) Valgrind.
+- D) Doxygen.
 
 ### 2.13. Pregunta 13
 
@@ -250,12 +230,12 @@ Una `List<Integer> ids` contiene identificadores. ¿Qué llamada Java elimina la
 
 ### 2.17. Pregunta 17
 
-En Java, `a` y `b` son cadenas no nulas que pueden ser objetos distintos. ¿Qué expresión comprueba si su contenido coincide exactamente, distinguiendo mayúsculas y minúsculas?
+Se documenta el método Java que compara dos códigos de solicitud. ¿Qué etiqueta de Javadoc describe el significado de su valor de retorno?
 
-- A) `a == b`
-- B) `a.equals(b)`
-- C) `a.equalsIgnoreCase(b)`
-- D) `a.compareTo(b) != 0`
+- A) `@param`.
+- B) `@return`.
+- C) `@throws`.
+- D) `@see`.
 
 ### 2.18. Pregunta 18
 

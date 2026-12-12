@@ -195,24 +195,12 @@ GROUP BY ROLLUP (mes, unidad_id);
 
 ### 2.16. Pregunta 16
 
-En Q3, ¿qué acumulado corresponde a la unidad 2 en febrero?
+El equipo quiere generar documentación HTML del módulo Python a partir de sus docstrings, utilizando la extensión `autodoc`. ¿Qué herramienta proporciona esa extensión?
 
-```sql
-SELECT mes, unidad_id, consultas,
-       SUM(consultas) OVER (
-           PARTITION BY unidad_id
-           ORDER BY mes
-           ROWS BETWEEN UNBOUNDED PRECEDING
-                    AND CURRENT ROW
-       ) AS acumulado
-FROM resumen
-ORDER BY unidad_id, mes;
-```
-
-- A) 80.
-- B) 260.
-- C) 110.
-- D) 30.
+- A) MkDocs.
+- B) pydoc.
+- C) Sphinx.
+- D) Doxygen.
 
 ### 2.17. Pregunta 17
 

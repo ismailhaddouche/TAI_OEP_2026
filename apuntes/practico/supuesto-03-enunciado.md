@@ -47,30 +47,12 @@ Se dispone de `int? importe`, cuyo valor puede ser nulo. ¿Qué expresión C# de
 
 ### 2.4. Pregunta 4
 
-El equipo comprueba el comportamiento de dos implementaciones de un método mediante C3. Señale la salida.
+Para incorporar el proveedor de SQL Server al proyecto .NET, se declara una dependencia NuGet directa con su versión en el archivo `.csproj`. ¿Qué elemento se utiliza?
 
-```csharp
-class Base
-{
-    public string Nombre() => "base";
-}
-
-class Derivada : Base
-{
-    public new string Nombre() => "derivada";
-}
-```
-
-```csharp
-Derivada d = new Derivada();
-Base b = d;
-Console.WriteLine($"{b.Nombre()} {d.Nombre()}");
-```
-
-- A) `base derivada`.
-- B) `derivada derivada`.
-- C) No compila.
-- D) `base base`.
+- A) `PackageReference`.
+- B) `ProjectReference`.
+- C) `FrameworkReference`.
+- D) `Reference`.
 
 ### 2.5. Pregunta 5
 

@@ -42,14 +42,12 @@ Para sumar el número de páginas de las versiones se recorre `int?[] paginas` e
 
 ### 2.3. Pregunta 3
 
-Para otro cálculo del número de páginas se quiere permitir que `total` represente tanto un número entero como la ausencia de valor. ¿Qué tipo C# debe declararse para ese propósito?
+Al documentar la interfaz del adaptador SOAP mediante WSDL 1.1, ¿qué elemento agrupa las operaciones abstractas, independientemente de su vinculación a un protocolo concreto?
 
-Usa el programa P1 de la pregunta 2.
-
-- A) `int?`.
-- B) `int`.
-- C) `double`.
-- D) `string`.
+- A) `portType`.
+- B) `binding`.
+- C) `service`.
+- D) `message`.
 
 ### 2.4. Pregunta 4
 
