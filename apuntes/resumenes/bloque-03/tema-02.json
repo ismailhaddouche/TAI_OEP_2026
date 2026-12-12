@@ -9,7 +9,8 @@
           "title": "Algoritmo y programa",
           "lines": [
             "Un algoritmo es un procedimiento definido y finito; el programa lo expresa en un lenguaje y un entorno concretos.",
-            "Compilación, interpretación y JIT son estrategias de implementación, no categorías excluyentes de lenguajes."
+            "Compilación, interpretación y JIT son estrategias de implementación, no categorías excluyentes de lenguajes.",
+            "Paradigmas: imperativo/procedimental (C), POO (Java/C#), funcional (Haskell), lógico (Prolog). Tipado estático: antes de ejecutar; dinámico: durante ejecución."
           ]
         },
         {
@@ -25,7 +26,8 @@
           "lines": [
             "Precedencia agrupa operadores; asociatividad desambigua operadores del mismo nivel; no equivalen al orden de evaluación.",
             "En cortocircuito AND no evalúa el segundo operando si el primero es falso; OR no lo evalúa si el primero es verdadero.",
-            "Paréntesis cuando la agrupación no sea evidente."
+            "Paréntesis cuando la agrupación no sea evidente.",
+            "Bits: & AND, | OR, ^ XOR, ~ NOT, << desplazamiento izquierdo. En Java/C#, ++x incrementa antes de obtener valor; x++ devuelve el previo."
           ]
         },
         {
@@ -33,7 +35,8 @@
           "lines": [
             "if/else decide entre caminos; switch analiza alternativas según el lenguaje.",
             "Mientras: prueba previa, puede ejecutar 0 veces. Repetir: prueba posterior, ejecuta al menos una vez.",
-            "Para: recorrido controlado. Revisa inicio, condición y actualización."
+            "Para: recorrido controlado. Revisa inicio, condición y actualización.",
+            "break sale del bucle/switch; continue salta a la siguiente iteración. Centinela termina lectura; acumulador suma o combina; contador cuenta."
           ]
         },
         {
@@ -41,7 +44,8 @@
           "lines": [
             "Por valor: se copia el valor; en Java se copia también el valor de una referencia, no el objeto.",
             "Reasignar esa copia no cambia la variable original, pero modificar el objeto compartido sí puede verse fuera.",
-            "Alcance: dónde es visible el nombre. Vida: cuánto existe su almacenamiento."
+            "Alcance: dónde es visible el nombre. Vida: cuánto existe su almacenamiento.",
+            "C#: ref requiere inicialización previa; out exige asignación dentro del método. Java: solo paso por valor."
           ]
         },
         {
@@ -84,7 +88,8 @@
           "lines": [
             "Estable: conserva el orden relativo entre elementos con clave igual. En el sitio: poca memoria auxiliar.",
             "Inserción directa aprovecha entradas casi ordenadas; mezcla combina sublistas ordenadas.",
-            "Evalúa tiempo, memoria y estabilidad por separado."
+            "Evalúa tiempo, memoria y estabilidad por separado.",
+            "Burbuja, inserción y selección: O(n²) peor caso. Merge sort: O(n log n); quicksort: O(n²) peor caso; heapsort: O(n log n) peor caso."
           ]
         },
         {
