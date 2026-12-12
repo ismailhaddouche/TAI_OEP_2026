@@ -9,7 +9,8 @@
           "title": "Portal, sede y PAGe",
           "lines": [
             "Portal: informa y facilita acceso. Sede: dirección oficial con responsabilidad sobre integridad, veracidad y actualización.",
-            "Punto de Acceso General (PAGe): facilita el acceso a información, servicios y sedes."
+            "Punto de Acceso General (PAGe): facilita el acceso a información, servicios y sedes.",
+            "Sede: certificado de sitio web o medio equivalente; titularidad y contacto, fecha/hora oficial, sistemas de identificación, registro y verificación de documentos."
           ]
         },
         {
@@ -23,7 +24,8 @@
           "title": "Cl@ve, certificado y firma",
           "lines": [
             "Cl@ve ofrece sistemas concertados de identificación; identificarse no implica firmar.",
-            "Cl@ve Firma es firma en la nube en los supuestos habilitados. Certificado y DNIe son otros medios admitidos."
+            "Cl@ve Firma es firma en la nube en los supuestos habilitados. Certificado y DNIe son otros medios admitidos.",
+            "Cl@ve Móvil y Cl@ve Permanente: identificación; registro básico o avanzado condiciona servicios. Cl@ve Firma requiere el nivel de registro exigido."
           ]
         },
         {
@@ -44,7 +46,8 @@
           "title": "Canales y representación",
           "lines": [
             "Asistencia presencial, electrónica o telefónica según el servicio; oficinas de asistencia apoyan en digitalización y registro.",
-            "REA: poderes inscritos. Representa: verificación de la habilitación de profesionales que representan a terceros."
+            "REA: poderes inscritos. Representa: verificación de la habilitación de profesionales que representan a terceros.",
+            "Registro de funcionarios habilitados (RFH): acreditar habilitación para identificación, firma asistida y copias auténticas según competencias."
           ]
         }
       ]
@@ -70,7 +73,8 @@
           "title": "Directorios y conectividad",
           "lines": [
             "DIR3 codifica unidades, organismos y oficinas. SIA inventaría procedimientos y servicios.",
-            "Red SARA conecta Administraciones y servicios comunes: es infraestructura de comunicaciones."
+            "Red SARA conecta Administraciones y servicios comunes: es infraestructura de comunicaciones.",
+            "TESTA: red transeuropea de servicios administrativos. Hora oficial: sincronización con el Real Instituto y Observatorio de la Armada."
           ]
         },
         {
@@ -84,14 +88,16 @@
           "title": "Facturas y reutilización",
           "lines": [
             "FACe recibe facturas electrónicas dirigidas a las Administraciones adheridas. No es el registro general.",
-            "CTT facilita reutilizar soluciones; datos.gob.es facilita localizar información pública reutilizable."
+            "CTT facilita reutilizar soluciones; datos.gob.es facilita localizar información pública reutilizable.",
+            "FACe: punto general de entrada de facturas; CTT: Centro de Transferencia de Tecnología. Reutilización no equivale a intermediación de datos."
           ]
         },
         {
           "title": "Servicios transversales",
           "lines": [
             "El Consejo Rector de la AEAD propone. La Comisión de Estrategia TIC declara la transversalidad.",
-            "Su uso es obligatorio y sustitutivo en el ámbito correspondiente, con las excepciones previstas."
+            "Su uso es obligatorio y sustitutivo en el ámbito correspondiente, con las excepciones previstas.",
+            "AEAD: Agencia Estatal de Administración Digital. Servicios de tramitación: ACCEDA; atención: 060."
           ]
         }
       ]
