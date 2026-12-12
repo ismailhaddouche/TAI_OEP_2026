@@ -9,21 +9,24 @@
           "title": "Principios y bases",
           "lines": [
             "Licitud, lealtad, transparencia, finalidad, minimización, exactitud, conservación limitada, integridad y confidencialidad. El responsable acredita el cumplimiento.",
-            "Bases: consentimiento, contrato, obligación legal, interés vital, interés público o poderes públicos, e interés legítimo en sus términos."
+            "Bases: consentimiento, contrato, obligación legal, interés vital, interés público o poderes públicos, e interés legítimo en sus términos.",
+            "Categorías especiales (art. 9): salud, biometría identificativa, origen racial, opiniones políticas, creencias, afiliación sindical, genética, vida u orientación sexual; prohibición general con excepciones."
           ]
         },
         {
           "title": "Actores",
           "lines": [
             "Responsable: decide fines y medios. Encargado: trata por cuenta del responsable y conforme a sus instrucciones.",
-            "Delegado: asesora y supervisa; no sustituye al responsable. AEPD: autoridad de control."
+            "Delegado: asesora y supervisa; no sustituye al responsable. AEPD: autoridad de control.",
+            "DPD obligatorio en autoridades y organismos públicos salvo tribunales en función judicial; también en ciertos tratamientos a gran escala."
           ]
         },
         {
           "title": "Derechos y plazos",
           "lines": [
             "Acceso, rectificación, supresión, limitación, portabilidad, oposición y garantías ante decisiones automatizadas.",
-            "Responder en un mes desde la recepción; ampliable dos meses con aviso motivado dentro del primero."
+            "Responder en un mes desde la recepción; ampliable dos meses con aviso motivado dentro del primero.",
+            "Portabilidad: datos facilitados, tratamiento automatizado basado en consentimiento o contrato. Oposición: especial protección frente a marketing directo."
           ]
         },
         {
@@ -37,14 +40,16 @@
           "title": "Consentimiento e identificación",
           "lines": [
             "Consentimiento libre, específico, informado e inequívoco; retirar debe ser tan fácil como prestar.",
-            "Seudonimizar: la identificación exige información adicional. Anonimizar: la persona deja de ser identificable por medios razonables."
+            "Seudonimizar: la identificación exige información adicional. Anonimizar: la persona deja de ser identificable por medios razonables.",
+            "En España, consentimiento autónomo del menor desde los 14 años, salvo actos que legalmente exijan asistencia."
           ]
         },
         {
           "title": "Derechos digitales",
           "lines": [
             "LOPDGDD: desconexión digital, intimidad frente a dispositivos de trabajo y reglas para videovigilancia y geolocalización.",
-            "Olvido en buscadores: desindexación por nombre. Olvido en redes: supresión de los datos publicados en los casos del art. 94."
+            "Olvido en buscadores: desindexación por nombre. Olvido en redes: supresión de los datos publicados en los casos del art. 94.",
+            "Multas RGPD: hasta 10 M€/2 % o 20 M€/4 % del volumen mundial anual, el mayor. Entidades públicas del art. 77 LOPDGDD: régimen de apercibimiento."
           ]
         }
       ]
@@ -84,14 +89,16 @@
           "title": "Transparencia y modelos",
           "lines": [
             "Distingue aviso de interacción con IA, marcado de contenido sintético y divulgación de ultrafalsificaciones conforme al art. 50.",
-            "Modelos de uso general: obligaciones propias, reforzadas cuando existe riesgo sistémico."
+            "Modelos de uso general: obligaciones propias, reforzadas cuando existe riesgo sistémico.",
+            "Proveedor desarrolla o comercializa bajo su nombre; responsable del despliegue usa el sistema bajo su autoridad. Alfabetización en IA: art. 4."
           ]
         },
         {
           "title": "Gobernanza y derechos",
           "lines": [
             "AESIA: agencia española especializada. La vigilancia de mercado se distribuye por ámbitos. La Oficina de IA forma parte de la Comisión Europea.",
-            "Reclamación ante vigilancia de mercado y explicación de ciertas decisiones (art. 86). Si se tratan datos personales, también se aplica el RGPD."
+            "Reclamación ante vigilancia de mercado y explicación de ciertas decisiones (art. 86). Si se tratan datos personales, también se aplica el RGPD.",
+            "Transferencias fuera del EEE: decisión de adecuación, garantías apropiadas o excepciones específicas; no basta con que el tratamiento sea lícito."
           ]
         }
       ]
