@@ -10,7 +10,8 @@
           "lines": [
             "802.3: Ethernet; 802.11: WLAN; 802.1Q: puentes y VLAN; 802.1X: acceso por puerto.",
             "MAC regula acceso/tramas; LLC ofrece una interfaz de enlace superior en el modelo 802.",
-            "802.1AX regula agregación de enlaces; LACP negocia miembros compatibles."
+            "802.1AX regula agregación de enlaces; LACP negocia miembros compatibles.",
+            "802.1D: STP histórico; 802.1w: RSTP; 802.1s: MSTP (integrados en normas de puentes). 802.3af/at/bt: PoE."
           ]
         },
         {
@@ -26,7 +27,8 @@
           "lines": [
             "MAC destino/origen, tipo o longitud, datos y FCS; esta última detecta errores.",
             "Ethernet sin etiqueta: 64 a 1518 octetos contando FCS, sin preámbulo ni separación entre tramas.",
-            "Un switch aprende de la MAC de origen y busca la MAC de destino."
+            "Un switch aprende de la MAC de origen y busca la MAC de destino.",
+            "MAC: 48 bits; difusión FF:FF:FF:FF:FF:FF. 802.1Q añade 4 B: TPID + TCI (PCP 3 bits, DEI 1, VID 12)."
           ]
         },
         {
@@ -34,7 +36,8 @@
           "lines": [
             "Hub repite señal; switch segmenta colisiones; router separa dominios de difusión.",
             "Unicast conocido sale por el puerto aprendido; desconocido se difunde dentro de la VLAN.",
-            "Store-and-forward puede verificar FCS; cut-through empieza antes de recibir toda la trama."
+            "Store-and-forward puede verificar FCS; cut-through empieza antes de recibir toda la trama.",
+            "Tabla MAC/CAM asocia MAC, puerto y VLAN; envejecimiento elimina entradas inactivas. Switch multicapa también enruta."
           ]
         },
         {
@@ -42,7 +45,8 @@
           "lines": [
             "Canal típico de cobre: 100 m, habitualmente 90 m de enlace permanente más latiguillos.",
             "1000BASE-T utiliza par trenzado; 10GBASE-T sobre Cat 6A admite canal de hasta 100 m.",
-            "PoE alimenta por Ethernet; PSE suministra y PD recibe."
+            "PoE alimenta por Ethernet; PSE suministra y PD recibe.",
+            "100BASE-TX: 100 Mbit/s; 1000BASE-T: 1 Gbit/s; 10GBASE-T: 10 Gbit/s. SFP/SFP+/QSFP: transceptores modulares."
           ]
         },
         {
@@ -71,7 +75,8 @@
           "lines": [
             "STP evita bucles de capa 2 mediante una topología activa sin ciclos.",
             "Los puentes intercambian BPDU y eligen raíz por el menor identificador de puente.",
-            "RSTP converge más rápido; MSTP agrupa VLAN en instancias."
+            "RSTP converge más rápido; MSTP agrupa VLAN en instancias.",
+            "Puerto raíz: mejor camino a raíz; designado: mejor puerto del segmento. RSTP estados: discarding, learning, forwarding. BPDU Guard protege puertos de acceso."
           ]
         },
         {
@@ -87,7 +92,8 @@
           "lines": [
             "BSS: conjunto básico de servicio; BSSID identifica ese BSS; SSID es el nombre de red.",
             "ESS reúne varios BSS para ofrecer una red ampliada.",
-            "El canal se planifica según interferencias, cobertura, ancho y densidad."
+            "El canal se planifica según interferencias, cobertura, ancho y densidad.",
+            "802.11a: 5 GHz; b/g: 2,4 GHz; n: 2,4/5; ac: 5; ax: 2,4/5/6 (6E); be: Wi-Fi 7. OFDMA y MU-MIMO mejoran uso del medio."
           ]
         },
         {
@@ -95,7 +101,8 @@
           "lines": [
             "WPA3-Personal utiliza SAE; en entornos Enterprise se usan 802.1X y EAP según configuración.",
             "Un portal cautivo no equivale a cifrado del enlace.",
-            "Una red de invitados separada limita acceso a los recursos internos."
+            "Una red de invitados separada limita acceso a los recursos internos.",
+            "WEP/TKIP obsoletos; WPA2: CCMP/AES habitual; WPA3: SAE en Personal y PMF requerido. WPA2/3 Enterprise: EAP/802.1X, normalmente RADIUS."
           ]
         },
         {
