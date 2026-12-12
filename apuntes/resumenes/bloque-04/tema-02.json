@@ -8,41 +8,41 @@
         {
           "title": "RPO y RTO",
           "lines": [
-            "RPO: antigüedad máxima admisible de los datos recuperados.",
-            "RTO: tiempo objetivo para recuperar el servicio.",
-            "Copiar cada hora puede ayudar al RPO: no implica restaurar en una hora."
+            "**RPO**: antigüedad máxima admisible de los datos recuperados.",
+            "**RTO**: tiempo objetivo para recuperar el servicio.",
+            "Copiar cada hora puede ayudar al RPO: <u>no implica restaurar en una hora</u>."
           ]
         },
         {
           "title": "Tipos de copia",
           "lines": [
-            "Completa: todos los datos seleccionados.",
-            "Incremental: cambios desde la última copia de referencia; se restaura con la cadena necesaria.",
-            "Diferencial: cambios desde la última completa; se recupera con esta y la diferencial elegida."
+            "**Completa**: todos los datos seleccionados.",
+            "**Incremental**: cambios desde la última copia de referencia; se restaura con la cadena necesaria.",
+            "**Diferencial**: cambios desde la última completa; se recupera con esta y la diferencial elegida."
           ]
         },
         {
           "title": "Restauración y continuidad",
           "lines": [
-            "3-2-1: tres copias, dos soportes, una fuera de la ubicación principal.",
+            "**3-2-1**: tres copias, dos soportes, una fuera de la ubicación principal.",
             "Prueba restauraciones; protege e inventaría las copias.",
             "Snapshot, RAID y replicación no sustituyen por sí solos a una copia independiente.",
-            "Copia lógica: objetos y datos exportados; física: archivos o bloques. Inmutable: impide modificaciones según retención. RPO ≠ periodo de retención."
+            "**Copia lógica**: objetos y datos exportados; **física**: archivos o bloques. Inmutable: impide modificaciones según retención. RPO ≠ periodo de retención."
           ]
         },
         {
           "title": "PostgreSQL y Oracle",
           "lines": [
-            "PostgreSQL: pg_dump es copia lógica; pg_basebackup es física.",
-            "PITR con copia base y WAL archivado; permite elegir un punto de recuperación.",
-            "Oracle: RMAN gestiona copias físicas; DBWn escribe bloques modificados y LGWR escribe redo."
+            "**PostgreSQL**: pg_dump es copia lógica; pg_basebackup es física.",
+            "**PITR** con copia base y WAL archivado; permite elegir un punto de recuperación.",
+            "**Oracle**: RMAN gestiona copias físicas; DBWn escribe bloques modificados y LGWR escribe redo."
           ]
         },
         {
           "title": "Otros motores",
           "lines": [
-            "SQL Server: copias completas, diferenciales y de log según modelo de recuperación.",
-            "MySQL: una copia base y binlog permiten recuperar hasta un punto compatible.",
+            "**SQL Server**: copias completas, diferenciales y de log según modelo de recuperación.",
+            "**MySQL**: una copia base y binlog permiten recuperar hasta un punto compatible.",
             "Comprueba coherencia, dependencias y retención antes de dar una copia por válida."
           ]
         },
@@ -52,7 +52,7 @@
             "Índices ayudan a ciertas consultas, pero añaden coste de escritura.",
             "Los planes de ejecución permiten localizar operaciones de mayor coste.",
             "Separar usuarios y funciones limita privilegios administrativos.",
-            "EXPLAIN: plan estimado; EXPLAIN ANALYZE: ejecuta y mide en motores compatibles. Oracle: AWR; PostgreSQL: pg_stat_activity. Roles, cuotas y auditoría."
+            "**EXPLAIN**: plan estimado; **EXPLAIN ANALYZE**: ejecuta y mide en motores compatibles. Oracle: AWR; **PostgreSQL**: pg_stat_activity. Roles, cuotas y auditoría."
           ]
         }
       ]
@@ -63,32 +63,32 @@
         {
           "title": "Bloques, archivos y objetos",
           "lines": [
-            "DAS: conexión directa; NAS: archivos (SMB/NFS); SAN: bloques (Fibre Channel/iSCSI).",
-            "Objetos: API S3 y compatibles, identificadores y metadatos; no equivale a un disco local. LVM agrupa volúmenes en Linux."
+            "**DAS**: conexión directa; **NAS**: archivos (SMB/NFS); **SAN**: bloques (Fibre Channel/iSCSI).",
+            "**Objetos**: API S3 y compatibles, identificadores y metadatos; <u>no equivale a un disco local</u>. LVM agrupa volúmenes en Linux."
           ]
         },
         {
           "title": "Virtualización del almacenamiento",
           "lines": [
             "Agrupa capacidad física y la presenta como recursos lógicos.",
-            "Thin provisioning: asignación física a medida que se utiliza; vigila la capacidad real.",
+            "**Thin provisioning**: asignación física a medida que se utiliza; vigila la capacidad real.",
             "Deduplicación evita bloques repetidos; compresión reduce su representación."
           ]
         },
         {
           "title": "Máquinas virtuales",
           "lines": [
-            "Hipervisor tipo 1: se ejecuta sobre el equipo; tipo 2: sobre un SO anfitrión.",
+            "**Hipervisor tipo 1**: se ejecuta sobre el equipo; **tipo 2**: sobre un SO anfitrión.",
             "Una VM dispone de CPU, RAM, red y disco virtuales y arranca su propio núcleo.",
-            "La virtualización separa recursos; no elimina la dependencia del anfitrión.",
-            "Tipo 1: ESXi, Hyper-V, Xen; tipo 2: VirtualBox, VMware Workstation. KVM integra hipervisor en Linux. VT-x/AMD-V: asistencia hardware."
+            "La virtualización separa recursos; <u>no elimina la dependencia del anfitrión</u>.",
+            "**Tipo 1**: ESXi, Hyper-V, Xen; **tipo 2**: VirtualBox, VMware Workstation. KVM integra hipervisor en Linux. VT-x/AMD-V: asistencia hardware."
           ]
         },
         {
           "title": "Copias físicas y virtuales",
           "lines": [
             "Una copia coherente con la aplicación coordina su estado antes de capturarlo.",
-            "VSS permite coordinar aplicaciones compatibles en Windows.",
+            "**VSS** permite coordinar aplicaciones compatibles en Windows.",
             "Para recuperar una VM, conserva también discos, configuración y dependencias."
           ]
         },
@@ -96,16 +96,16 @@
           "title": "Clúster y movilidad",
           "lines": [
             "Migración en vivo traslada una VM en ejecución entre anfitriones compatibles.",
-            "Alta disponibilidad permite recuperar servicio ante fallos; no sustituye un plan de desastre.",
-            "Una conmutación por error no es lo mismo que una migración planificada.",
+            "Alta disponibilidad permite recuperar servicio ante fallos; <u>no sustituye un plan de desastre</u>.",
+            "Una conmutación por error <u>no es lo mismo que una migración planificada</u>.",
             "vMotion (VMware), Live Migration (Hyper-V); HA reinicia o conmuta ante fallo. Fault tolerance busca continuidad con redundancia adicional."
           ]
         },
         {
           "title": "Virtualización de puestos",
           "lines": [
-            "VDI: un escritorio se ejecuta en una VM; la pantalla llega al cliente por red.",
-            "RDS: varios usuarios pueden compartir un servidor mediante sesiones aisladas.",
+            "**VDI**: un escritorio se ejecuta en una VM; la pantalla llega al cliente por red.",
+            "**RDS**: varios usuarios pueden compartir un servidor mediante sesiones aisladas.",
             "Escritorio persistente conserva personalizaciones; no persistente parte de una imagen.",
             "Citrix Virtual Apps and Desktops, Azure Virtual Desktop, RDS; RDP transporta escritorio. VDI ≠ contenedor: Docker comparte núcleo; Kubernetes orquesta pods."
           ]

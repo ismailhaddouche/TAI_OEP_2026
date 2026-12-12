@@ -8,26 +8,26 @@
         {
           "title": "Cada tecnología tiene su función",
           "lines": [
-            "HTML estructura y semántica; CSS presentación; JavaScript comportamiento.",
-            "SSR genera HTML en servidor; CSR construye interfaz en cliente; SSG genera antes de servir.",
-            "Frameworks: Angular, React (biblioteca), Vue; Node.js (runtime), Express (servidor), Django/Flask (Python), Laravel/Symfony (PHP)."
+            "**HTML** estructura y semántica; CSS presentación; JavaScript comportamiento.",
+            "**SSR** genera HTML en servidor; CSR construye interfaz en cliente; SSG genera antes de servir.",
+            "**Frameworks**: Angular, React (biblioteca), Vue; Node.js (runtime), Express (servidor), Django/Flask (Python), Laravel/Symfony (PHP)."
           ]
         },
         {
           "title": "Semántica y formularios",
           "lines": [
-            "Usa elementos según su función: button para acciones, a para enlaces, label para identificar campos.",
+            "**Usa elementos según su función**: button para acciones, a para enlaces, label para identificar campos.",
             "Los controles admitidos se envían según name; id no lo sustituye.",
-            "GET suele transmitir parámetros en la URL; POST puede llevar datos en el cuerpo. Valida en servidor.",
-            "Tabla: tr, th, td; colspan/rowspan. input: type, name, value, required; label for apunta al id; disabled no se envía."
+            "**GET** suele transmitir parámetros en la URL; POST puede llevar datos en el cuerpo. Valida en servidor.",
+            "**Tabla**: tr, th, td; **colspan/rowspan. input**: type, name, value, required; label for apunta al id; disabled no se envía."
           ]
         },
         {
           "title": "Selector y cascada",
           "lines": [
-            "Pseudoclase: condición o estado, como :focus. Pseudoelemento: parte generada o seleccionada, como ::before.",
+            "**Pseudoclase**: condición o estado, como :focus. Pseudoelemento: parte generada o seleccionada, como ::before.",
             "La cascada considera origen e importancia, capas y especificidad, entre otros factores; no gana siempre la última regla.",
-            "Especificidad: ID > clase/atributo/pseudoclase > elemento/pseudoelemento (dentro de misma precedencia). A B: descendiente; A>B: hijo; A+B: hermano inmediato."
+            "**Especificidad**: ID > clase/atributo/pseudoclase > elemento/pseudoelemento (dentro de misma precedencia). A B: descendiente; A>B: hijo; **A+B**: hermano inmediato."
           ]
         },
         {
@@ -47,8 +47,8 @@
         {
           "title": "Navegador e interacción",
           "lines": [
-            "DOM: árbol de nodos del documento. Los eventos pasan por captura, objetivo y, cuando procede, propagación ascendente.",
-            "preventDefault cancela la acción predeterminada si el evento es cancelable y el listener no es pasivo. stopPropagation frena la propagación."
+            "**DOM**: árbol de nodos del documento. Los eventos pasan por captura, objetivo y, cuando procede, propagación ascendente.",
+            "preventDefault cancela la acción predeterminada si el evento es cancelable y el listener <u>no es pasivo</u>. stopPropagation frena la propagación."
           ]
         }
       ]
@@ -59,24 +59,24 @@
         {
           "title": "XML y espacios de nombres",
           "lines": [
-            "Bien formado: una raíz, etiquetas correctamente anidadas y atributos entrecomillados. Válido: además satisface el esquema aplicable.",
+            "**Bien formado**: una raíz, etiquetas correctamente anidadas y atributos entrecomillados. Válido: además satisface el esquema aplicable.",
             "El namespace por defecto afecta a elementos sin prefijo, no a atributos sin prefijo."
           ]
         },
         {
           "title": "DTD frente a XSD",
           "lines": [
-            "DTD declara estructura y entidades; XSD expresa tipos, restricciones, cardinalidad y namespaces.",
-            "XSD usa sintaxis XML; válida no significa necesariamente bien diseñada o segura para uso externo.",
-            "DTD: ?, *, + = opcional, cero o más, uno o más. XSD: minOccurs/maxOccurs, simpleType/complexType, sequence/choice, key/keyref."
+            "**DTD** declara estructura y entidades; XSD expresa tipos, restricciones, cardinalidad y namespaces.",
+            "**XSD** usa sintaxis XML; válida no significa necesariamente bien diseñada o segura para uso externo.",
+            "**DTD**: ?, *, + = opcional, cero o más, uno o más. XSD: minOccurs/maxOccurs, simpleType/complexType, sequence/choice, key/keyref."
           ]
         },
         {
           "title": "XPath, XSLT y XQuery",
           "lines": [
-            "XPath localiza nodos o calcula valores; XSLT transforma mediante plantillas; XQuery consulta y genera resultados XML.",
+            "**XPath** localiza nodos o calcula valores; XSLT transforma mediante plantillas; XQuery consulta y genera resultados XML.",
             "/ inicia una ruta absoluta; // busca descendencia según el contexto. En XPath 1.0, las posiciones se cuentan desde 1.",
-            "@id: atributo; [1]: primera posición; text(): nodos texto. XSLT: template match, apply-templates, value-of, for-each."
+            "**@id**: atributo; [1]: primera posición; **text()**: nodos texto. XSLT: template match, apply-templates, value-of, for-each."
           ]
         },
         {
@@ -84,7 +84,7 @@
           "lines": [
             "let y const tienen alcance de bloque; const impide reasignar, no vuelve inmutable el objeto.",
             "=== compara sin conversión implícita de tipo. map transforma; filter selecciona; reduce acumula.",
-            "var: alcance de función; null: ausencia intencional; undefined: valor no asignado. JSON.parse / JSON.stringify; addEventListener."
+            "**var**: alcance de función; **null**: ausencia intencional; **undefined**: valor no asignado. JSON.parse / JSON.stringify; addEventListener."
           ]
         },
         {
@@ -92,7 +92,7 @@
           "lines": [
             "Promise representa un resultado futuro; async/await simplifica su consumo.",
             "Fetch normalmente no rechaza la promesa por un 404: comprueba response.ok o status.",
-            "AJAX no exige XML ni recargar toda la página."
+            "**AJAX** no exige XML ni recargar toda la página."
           ]
         },
         {
@@ -101,7 +101,7 @@
             "El servidor aplica acceso, validación y persistencia. PHP puede acceder a bases de datos mediante PDO y consultas parametrizadas.",
             "Serializa formatos según contrato y escapa la salida según el contexto.",
             "Las comprobaciones del navegador mejoran la experiencia, no sustituyen controles del servidor.",
-            "PWA: manifest y service worker (offline/caché cuando procede). Flutter/Dart, React Native, Ionic, .NET MAUI: multiplataforma. PHP: $variable, -> miembro."
+            "**PWA**: manifest y service worker (offline/caché cuando procede). Flutter/Dart, React Native, Ionic, .NET MAUI: multiplataforma. PHP: $variable, -> miembro."
           ]
         }
       ]
