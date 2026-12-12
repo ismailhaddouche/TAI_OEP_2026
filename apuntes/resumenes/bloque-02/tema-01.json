@@ -49,7 +49,8 @@
           "lines": [
             "Datos interpretados en contexto → información. Un SI integra personas, procesos, datos y tecnología.",
             "Ciclo: capturar, procesar, almacenar y distribuir.",
-            "XOR da 1 si las dos entradas difieren; AND exige ambas a 1."
+            "XOR da 1 si las dos entradas difieren; AND exige ambas a 1.",
+            "Hardware: componentes físicos; software: programas; firmware: código de bajo nivel en memoria no volátil. TPS: transacciones; MIS: gestión; DSS: decisiones."
           ]
         }
       ]
@@ -62,7 +63,8 @@
           "lines": [
             "Von Neumann comparte memoria para datos e instrucciones; Harvard las separa.",
             "CPU: control, ejecución y registros. PC localiza la siguiente instrucción; IR contiene la actual.",
-            "Ciclo: buscar, decodificar y ejecutar."
+            "Ciclo: buscar, decodificar y ejecutar.",
+            "ISA define instrucciones visibles al software; RISC (ARM, RISC-V), CISC (x86). SP: puntero de pila; ALU: operaciones aritméticas y lógicas."
           ]
         },
         {
@@ -70,7 +72,8 @@
           "lines": [
             "Tiempo CPU = instrucciones × CPI medio ÷ frecuencia.",
             "Segmentación solapa etapas; superescalar emite varias instrucciones por ciclo.",
-            "SIMD aplica una instrucción a varios datos; MIMD ejecuta flujos distintos."
+            "SIMD aplica una instrucción a varios datos; MIMD ejecuta flujos distintos.",
+            "Flynn: SISD, SIMD, MISD, MIMD. Multinúcleo ejecuta flujos independientes; SMT comparte recursos de un núcleo."
           ]
         },
         {
@@ -78,14 +81,16 @@
           "lines": [
             "Registros → caché SRAM → RAM DRAM → almacenamiento. En general aumentan capacidad y latencia.",
             "Con n bits de dirección y direccionamiento por byte caben 2ⁿ bytes.",
-            "MMU traduce direcciones; TLB guarda traducciones recientes."
+            "MMU traduce direcciones; TLB guarda traducciones recientes.",
+            "ROM, EEPROM y flash: no volátiles; DRAM requiere refresco. ECC detecta/corrige errores según su código."
           ]
         },
         {
           "title": "Caché",
           "lines": [
             "Aprovecha localidad temporal y espacial. Conjuntos = capacidad de datos ÷ (tamaño de línea × vías).",
-            "Write-through actualiza inmediatamente el nivel inferior; write-back difiere la escritura."
+            "Write-through actualiza inmediatamente el nivel inferior; write-back difiere la escritura.",
+            "Directa: una posición; asociativa: cualquier vía; por conjuntos: varias vías. Hit/miss = acierto/fallo de caché."
           ]
         },
         {
