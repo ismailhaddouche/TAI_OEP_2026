@@ -17,14 +17,16 @@
           "title": "Entidades y atributos",
           "lines": [
             "Entidad: tipo de objeto del que se quiere guardar información; instancia: un objeto concreto.",
-            "Dominio: valores válidos de un atributo. Un atributo multivaluado suele pasar a otra tabla."
+            "Dominio: valores válidos de un atributo. Un atributo multivaluado suele pasar a otra tabla.",
+            "Chen: rectángulo = entidad; rombo = relación; óvalo = atributo. Débil: doble rectángulo; multivaluado: doble óvalo."
           ]
         },
         {
           "title": "Cardinalidad y participación",
           "lines": [
             "La cardinalidad máxima distingue uno y muchos; la mínima distingue participación opcional (0) y obligatoria (1).",
-            "Lee ambos extremos: un cliente puede tener 0..N pedidos; cada pedido tiene un cliente."
+            "Lee ambos extremos: un cliente puede tener 0..N pedidos; cada pedido tiene un cliente.",
+            "Pata de gallo: círculo = 0, barra = 1, pata = muchos. EER: especialización total/parcial y disjunta/solapada."
           ]
         },
         {
@@ -39,7 +41,8 @@
           "lines": [
             "1:N: FK en el lado N. 1:1: FK con UNIQUE, en el lado que mejor refleje la obligatoriedad.",
             "N:M: tabla intermedia con las FK y los atributos de la relación.",
-            "Entidad débil: la clave suele combinar la PK del propietario y el discriminante."
+            "Entidad débil: la clave suele combinar la PK del propietario y el discriminante.",
+            "Recursiva 1:N: FK a la propia tabla; relación ternaria: tabla con las FK de las participantes y clave según cardinalidades."
           ]
         },
         {
@@ -47,7 +50,8 @@
           "lines": [
             "Selección σ filtra filas; proyección π elige columnas. Unión y diferencia exigen compatibilidad.",
             "Producto: todas las parejas. Reunión (JOIN): combina según la condición.",
-            "División: «para todos», p. ej., alumnos matriculados en todos los cursos."
+            "División: «para todos», p. ej., alumnos matriculados en todos los cursos.",
+            "Álgebra: procedimental; cálculo relacional: declarativo (tuplas o dominios). Proyección clásica elimina duplicados."
           ]
         }
       ]
@@ -60,7 +64,8 @@
           "lines": [
             "X → Y: siempre que dos tuplas coinciden en X, también coinciden en Y. No se deduce de una coincidencia en los datos de muestra.",
             "X⁺ reúne los atributos obtenibles a partir de X; si cubre todo el esquema y X es mínimo, hay clave candidata.",
-            "Axiomas de Armstrong: reflexividad, aumento y transitividad."
+            "Axiomas de Armstrong: reflexividad, aumento y transitividad.",
+            "Dependencia completa: ningún subconjunto propio basta; parcial: basta parte; transitiva: X→Y→Z. Recubrimiento mínimo: RHS unitario, sin atributos ni dependencias redundantes."
           ]
         },
         {
