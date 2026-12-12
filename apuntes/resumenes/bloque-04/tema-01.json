@@ -43,6 +43,13 @@
             "Restaurar sistema revierte configuración; no sustituye una copia de documentos.",
             "sfc /scannow verifica y repara archivos protegidos; DISM /Online /Cleanup-Image /RestoreHealth repara la imagen activa."
           ]
+        },
+        {
+          "title": "Identidad, configuración y despliegue",
+          "lines": [
+            "HKLM: configuración del equipo; HKCU: usuario. regedit: Registro; GPO: directivas de grupo.",
+            "WinPE: entorno de instalación; WIM: imagen Windows; PXE: arranque por red. MSI: Windows Installer; winget: gestor de paquetes."
+          ]
         }
       ]
     },
@@ -89,6 +96,13 @@
             "Ansible automatiza tareas de configuración; Terraform declara infraestructura.",
             "Gestionar configuración no es lo mismo que aprovisionar infraestructura.",
             "Puppet/Chef: configuración; PowerShell/Bash: scripts; cron y Task Scheduler: programación de tareas."
+          ]
+        },
+        {
+          "title": "Red y diagnóstico Linux",
+          "lines": [
+            "ip addr: direcciones; ip route: rutas; ss: sockets; ping: alcance; dig: DNS.",
+            "/etc/hosts: resolución local; /etc/resolv.conf: resolutores; NetworkManager/nmcli: configuración de red."
           ]
         }
       ]
