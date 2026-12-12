@@ -9,7 +9,8 @@
           "title": "Cada tecnología tiene su función",
           "lines": [
             "HTML estructura y semántica; CSS presentación; JavaScript comportamiento.",
-            "SSR genera HTML en servidor; CSR construye interfaz en cliente; SSG genera antes de servir."
+            "SSR genera HTML en servidor; CSR construye interfaz en cliente; SSG genera antes de servir.",
+            "Frameworks: Angular, React (biblioteca), Vue; Node.js (runtime), Express (servidor), Django/Flask (Python), Laravel/Symfony (PHP)."
           ]
         },
         {
@@ -17,14 +18,16 @@
           "lines": [
             "Usa elementos según su función: button para acciones, a para enlaces, label para identificar campos.",
             "Los controles admitidos se envían según name; id no lo sustituye.",
-            "GET suele transmitir parámetros en la URL; POST puede llevar datos en el cuerpo. Valida en servidor."
+            "GET suele transmitir parámetros en la URL; POST puede llevar datos en el cuerpo. Valida en servidor.",
+            "Tabla: tr, th, td; colspan/rowspan. input: type, name, value, required; label for apunta al id; disabled no se envía."
           ]
         },
         {
           "title": "Selector y cascada",
           "lines": [
             "Pseudoclase: condición o estado, como :focus. Pseudoelemento: parte generada o seleccionada, como ::before.",
-            "La cascada considera origen e importancia, capas y especificidad, entre otros factores; no gana siempre la última regla."
+            "La cascada considera origen e importancia, capas y especificidad, entre otros factores; no gana siempre la última regla.",
+            "Especificidad: ID > clase/atributo/pseudoclase > elemento/pseudoelemento (dentro de misma precedencia). A B: descendiente; A>B: hijo; A+B: hermano inmediato."
           ]
         },
         {
@@ -64,21 +67,24 @@
           "title": "DTD frente a XSD",
           "lines": [
             "DTD declara estructura y entidades; XSD expresa tipos, restricciones, cardinalidad y namespaces.",
-            "XSD usa sintaxis XML; válida no significa necesariamente bien diseñada o segura para uso externo."
+            "XSD usa sintaxis XML; válida no significa necesariamente bien diseñada o segura para uso externo.",
+            "DTD: ?, *, + = opcional, cero o más, uno o más. XSD: minOccurs/maxOccurs, simpleType/complexType, sequence/choice, key/keyref."
           ]
         },
         {
           "title": "XPath, XSLT y XQuery",
           "lines": [
             "XPath localiza nodos o calcula valores; XSLT transforma mediante plantillas; XQuery consulta y genera resultados XML.",
-            "/ inicia una ruta absoluta; // busca descendencia según el contexto. En XPath 1.0, las posiciones se cuentan desde 1."
+            "/ inicia una ruta absoluta; // busca descendencia según el contexto. En XPath 1.0, las posiciones se cuentan desde 1.",
+            "@id: atributo; [1]: primera posición; text(): nodos texto. XSLT: template match, apply-templates, value-of, for-each."
           ]
         },
         {
           "title": "JavaScript esencial",
           "lines": [
             "let y const tienen alcance de bloque; const impide reasignar, no vuelve inmutable el objeto.",
-            "=== compara sin conversión implícita de tipo. map transforma; filter selecciona; reduce acumula."
+            "=== compara sin conversión implícita de tipo. map transforma; filter selecciona; reduce acumula.",
+            "var: alcance de función; null: ausencia intencional; undefined: valor no asignado. JSON.parse / JSON.stringify; addEventListener."
           ]
         },
         {
@@ -94,7 +100,8 @@
           "lines": [
             "El servidor aplica acceso, validación y persistencia. PHP puede acceder a bases de datos mediante PDO y consultas parametrizadas.",
             "Serializa formatos según contrato y escapa la salida según el contexto.",
-            "Las comprobaciones del navegador mejoran la experiencia, no sustituyen controles del servidor."
+            "Las comprobaciones del navegador mejoran la experiencia, no sustituyen controles del servidor.",
+            "PWA: manifest + service worker; Flutter (Dart), React Native, Ionic y .NET MAUI: desarrollo multiplataforma. PHP: $variable, -> acceso a miembro."
           ]
         }
       ]
