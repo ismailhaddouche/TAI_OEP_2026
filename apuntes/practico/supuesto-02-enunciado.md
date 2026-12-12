@@ -83,12 +83,12 @@ El aviso debe seguir enviándose tanto al presentar el préstamo desde un servle
 
 ### 2.8. Pregunta 8
 
-El equipo usa Maven. ¿Qué comando ejecuta las pruebas unitarias vinculadas a la fase `test` sin empaquetar la aplicación?
+El equipo quiere gestionar las dependencias Java y las fases de compilación, pruebas y empaquetado mediante un descriptor `pom.xml`. ¿Qué herramienta utiliza ese descriptor?
 
-- A) `mvn test`.
-- B) `mvn validate`.
-- C) `mvn clean`.
-- D) `mvn dependency:tree`.
+- A) Apache Maven.
+- B) Gradle.
+- C) Apache Ant.
+- D) Bazel.
 
 ### 2.9. Pregunta 9
 
@@ -166,12 +166,12 @@ class Prestamo {
 
 ### 2.11. Pregunta 11
 
-El servicio de pruebas expone `http://localhost:8080/salud`. ¿Qué comando consulta ese recurso mediante GET y muestra las cabeceras junto con el cuerpo?
+Para comprobar manualmente los endpoints REST del servicio, se necesita una aplicación con interfaz gráfica para organizar peticiones HTTP en colecciones y usar variables de entorno. ¿Cuál de estas herramientas está especializada en ese trabajo?
 
-- A) `curl -i http://localhost:8080/salud`
-- B) `curl -I http://localhost:8080/salud`
-- C) `curl -X OPTIONS http://localhost:8080/salud`
-- D) `curl -o respuesta.json http://localhost:8080/salud`
+- A) Postman.
+- B) Apache JMeter.
+- C) WireMock.
+- D) Swagger UI.
 
 ### 2.12. Pregunta 12
 

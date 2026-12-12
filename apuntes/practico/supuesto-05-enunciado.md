@@ -101,12 +101,12 @@ Para un array local C11 de enteros `codigos` de cualquier longitud positiva cono
 
 ### 2.7. Pregunta 7
 
-Un validador en C reserva un bloque dinámico y lo libera antes de leer el último campo. La lectura produce un diagnóstico de AddressSanitizer. ¿Qué cambio corrige el defecto sin omitir la lectura necesaria?
+Al ejecutar el validador C con instrumentación de memoria se detecta una lectura de un bloque dinámico ya liberado. ¿Qué herramienta de instrumentación de GCC y Clang está especializada en detectar este tipo de error?
 
-- A) Leer el campo antes de liberar el bloque reservado.
-- B) Copiar el puntero, liberar el bloque y leer por la copia.
-- C) Comprobar el puntero antes de liberarlo y leer después.
-- D) Convertir el puntero a otro tipo y leer tras liberarlo.
+- A) AddressSanitizer.
+- B) ThreadSanitizer.
+- C) UndefinedBehaviorSanitizer.
+- D) LeakSanitizer.
 
 ### 2.8. Pregunta 8
 

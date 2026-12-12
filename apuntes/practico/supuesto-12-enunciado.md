@@ -42,12 +42,12 @@ Para sumar el número de páginas de las versiones se recorre `int?[] paginas` e
 
 ### 2.3. Pregunta 3
 
-Al documentar la interfaz del adaptador SOAP mediante WSDL 1.1, ¿qué elemento agrupa las operaciones abstractas, independientemente de su vinculación a un protocolo concreto?
+Para implementar el cliente del adaptador SOAP en .NET 8 se necesitan las bibliotecas de `System.ServiceModel` y clases proxy generadas a partir del WSDL de un servicio. ¿Qué tecnología proporciona este modelo de cliente?
 
-- A) `portType`.
-- B) `binding`.
-- C) `service`.
-- D) `message`.
+- A) WCF Client.
+- B) gRPC for .NET.
+- C) ASP.NET Core SignalR.
+- D) ASP.NET Core MVC.
 
 ### 2.4. Pregunta 4
 

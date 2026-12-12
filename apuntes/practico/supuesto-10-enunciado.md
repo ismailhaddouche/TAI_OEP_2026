@@ -155,12 +155,12 @@ public void registrarAuditoria(long cursoId) {
 
 ### 2.13. Pregunta 13
 
-Para investigar una consulta SQL lenta del catálogo, el equipo necesita ejecutar sentencias SQL de forma interactiva en PostgreSQL desde una terminal. ¿Qué cliente de línea de comandos corresponde?
+Para las pruebas aisladas del catálogo Java se busca un motor de bases de datos relacional escrito en Java que pueda funcionar en memoria y al que se acceda mediante JDBC. ¿Qué SGBD cumple esas características?
 
-- A) `pg_dump`.
-- B) `psql`.
-- C) `pg_ctl`.
-- D) `pg_restore`.
+- A) SQLite.
+- B) H2.
+- C) PostgreSQL.
+- D) MongoDB.
 
 ### 2.14. Pregunta 14
 
@@ -199,12 +199,12 @@ El formulario dispone de un objeto `seleccion` cuyas claves son identificadores 
 
 ### 2.17. Pregunta 17
 
-El equipo quiere detectar automáticamente algunos problemas de accesibilidad del formulario del curso, sin sustituir una revisión manual del foco. Seleccione la herramienta del navegador más adecuada de las propuestas.
+El equipo quiere ejecutar desde el navegador una auditoría automatizada del portal con informes de rendimiento, accesibilidad, buenas prácticas y SEO. ¿Qué herramienta proporciona conjuntamente esas categorías?
 
-- A) Panel Memoria.
+- A) axe-core.
 - B) Lighthouse.
-- C) Panel Red.
-- D) Panel Rendimiento.
+- C) Selenium WebDriver.
+- D) Apache JMeter.
 
 ### 2.18. Pregunta 18
 

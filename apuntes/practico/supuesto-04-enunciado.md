@@ -213,12 +213,12 @@ El equipo quiere generar documentación HTML del módulo Python a partir de sus 
 
 ### 2.18. Pregunta 18
 
-El equipo ha escrito las pruebas del asistente con pytest. Desde la raíz del proyecto, ¿qué comando ejecuta únicamente las pruebas de `tests/test_asistente.py`?
+Para las pruebas del asistente Python, el equipo quiere utilizar fixtures declaradas mediante un decorador, que se inyectan en las funciones de prueba indicando sus nombres como parámetros. ¿Qué framework proporciona este mecanismo de forma nativa?
 
-- A) `python -m pytest tests/test_asistente.py`.
-- B) `python -m pip show pytest`.
-- C) `python -m compileall tests/test_asistente.py`.
-- D) `python -m pytest --collect-only tests/test_asistente.py`.
+- A) pytest.
+- B) unittest.
+- C) doctest.
+- D) Hypothesis.
 
 ### 2.19. Pregunta 19
 

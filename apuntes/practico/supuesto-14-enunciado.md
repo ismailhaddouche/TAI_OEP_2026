@@ -230,12 +230,12 @@ Una `List<Integer> ids` contiene identificadores. ¿Qué llamada Java elimina la
 
 ### 2.17. Pregunta 17
 
-Se documenta el método Java que compara dos códigos de solicitud. ¿Qué etiqueta de Javadoc describe el significado de su valor de retorno?
+Para publicar la documentación HTML de la API de las clases Java del módulo de solicitudes, a partir de comentarios con etiquetas `@param` y `@return`, ¿qué herramienta incluida en el JDK corresponde?
 
-- A) `@param`.
-- B) `@return`.
-- C) `@throws`.
-- D) `@see`.
+- A) Javap.
+- B) Javadoc.
+- C) Jdeps.
+- D) Jlink.
 
 ### 2.18. Pregunta 18
 

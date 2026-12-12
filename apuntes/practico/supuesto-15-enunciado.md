@@ -16,7 +16,7 @@ En Sprints de dos semanas, el registro (HU-01), el cálculo (HU-02) y los avisos
 
 `ServicioSolicitud` puede elegir en tiempo de ejecución entre varios algoritmos de prioridad que implementan el mismo contrato. Delega el cálculo en el algoritmo elegido.
 
-La rama publicada `main` tiene los commits `c1`, `c2` y `c3`, en ese orden. Se dispone de un historial compartido sin conflictos pendientes. En la rama `feature/validacion`, el cambio de `Validador.java` está en el índice; el de `Solicitud.java`, sin preparar; y `notas.txt` no está seguido.
+La rama publicada `main` tiene los commits `c1`, `c2` y `c3`, en ese orden. Se dispone de un historial compartido sin conflictos pendientes.
 
 ### Integración y entrega continua
 
@@ -24,7 +24,7 @@ La canalización compila, ejecuta las pruebas unitarias, ejecuta las pruebas de 
 
 ### Pruebas y calidad
 
-En cada línea de material, la cantidad válida es un entero de 1 a 100, incluidos ambos extremos. Las dos clases inválidas son los enteros por debajo y por encima de ese intervalo. Las pruebas ejecutaron 16 de 20 sentencias y 6 de 8 ramas. Para F1 se cuenta un punto inicial más uno por cada `if` o `while`; no hay decisiones compuestas ni excepciones explícitas. Tras corregir el validador se repite el caso defectuoso y se comprueba que las demás funciones conservan su comportamiento.
+En cada línea de material, la cantidad válida es un entero de 1 a 100, incluidos ambos extremos. Las dos clases inválidas son los enteros por debajo y por encima de ese intervalo. Las pruebas ejecutaron 16 de 20 sentencias y 6 de 8 ramas. Tras corregir el validador se repite el caso defectuoso y se comprueba que las demás funciones conservan su comportamiento.
 
 ## 2. Cuestionario
 
@@ -151,12 +151,12 @@ En Git, ¿qué comando genera una confirmación nueva que invierte los cambios i
 
 ### 2.14. Pregunta 14
 
-En la rama feature/validacion, ¿qué comando muestra los cambios preparados en el área de staging que todavía no se han confirmado?
+El equipo quiere automatizar las fases de compilación y pruebas de la aplicación mediante una plataforma de integración continua con canalizaciones declarativas basadas en Groovy, organizadas mediante los bloques `pipeline`, `agent`, `stages` y `steps`. ¿Qué herramienta utiliza este modelo?
 
-- A) `git branch --list`
-- B) `git diff --cached`
-- C) `git log --oneline`
-- D) `git diff`
+- A) GitLab CI/CD.
+- B) Jenkins.
+- C) GitHub Actions.
+- D) Azure Pipelines.
 
 ### 2.15. Pregunta 15
 
@@ -196,33 +196,12 @@ Con los resultados de cobertura del apartado «Pruebas y calidad», ¿qué porce
 
 ### 2.19. Pregunta 19
 
-¿Qué complejidad ciclomática tiene el fragmento F1 según la regla indicada en el enunciado?
+Antes de integrar un cambio, el equipo desea analizar estáticamente el código Java y aplicar un umbral de calidad (quality gate) basado en defectos, vulnerabilidades y mantenibilidad. ¿Qué plataforma está especializada en ese análisis?
 
-```java
-public static int calcular(int unidades, boolean urgente) {
-    int puntos = 0;
-
-    if (urgente) {
-        puntos += 5;
-    }
-
-    if (unidades > 50) {
-        puntos += 2;
-    }
-
-    while (unidades > 10) {
-        puntos++;
-        unidades -= 10;
-    }
-
-    return puntos;
-}
-```
-
-- A) 5.
-- B) 2.
-- C) 4.
-- D) 3.
+- A) JaCoCo.
+- B) Apache JMeter.
+- C) SonarQube.
+- D) Nexus Repository.
 
 ### 2.20. Pregunta 20
 

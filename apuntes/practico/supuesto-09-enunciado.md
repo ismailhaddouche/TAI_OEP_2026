@@ -16,7 +16,7 @@ El sistema representa identificadores de 128 bits en hexadecimal con ceros inici
 
 La función `valido` comprueba códigos de seis caracteres ASCII, solo letras mayúsculas y dígitos. T1 evalúa esta función aisladamente, sin servidor ni base de datos.
 
-En Git, `politica.py` ya está versionado y su modificación está en el índice. Se quiere retirar del índice sin perder la edición. Por último, el historial lineal de ocho commits tiene un fallo reproducible que persiste desde su introducción: `c1` funciona y `c8` falla.
+En Git, el historial lineal de ocho commits tiene un fallo reproducible que persiste desde su introducción: `c1` funciona y `c8` falla.
 
 La canalización construye el artefacto, ejecuta las pruebas y analiza el código, las dependencias y el portal en ejecución. La política P1 exige superar todas las pruebas obligatorias. Bloquea hallazgos de severidad alta o crítica sin una excepción aprobada; los medios se registran sin bloqueo automático. El artefacto ha superado las pruebas unitarias y de integración. SAST detecta dos hallazgos medios, SCA uno alto sin excepción y DAST ninguno.
 
@@ -137,12 +137,12 @@ En Python 3.12, con `re` importado, ¿qué expresión valida que una cadena `cod
 
 ### 2.12. Pregunta 12
 
-¿Qué comando deshace la preparación de los cambios de `politica.py` sin perderlos en el directorio de trabajo?
+El organismo quiere desplegar en su laboratorio un proveedor de identidad de código abierto con gestión de usuarios, inicio de sesión único y soporte de OpenID Connect y SAML 2.0. ¿Qué producto se ajusta a esa función?
 
-- A) git commit --amend
-- B) git restore --staged politica.py
-- C) git restore politica.py
-- D) git clean -f
+- A) HashiCorp Vault.
+- B) Keycloak.
+- C) Apache Tomcat.
+- D) OpenLDAP.
 
 ### 2.13. Pregunta 13
 

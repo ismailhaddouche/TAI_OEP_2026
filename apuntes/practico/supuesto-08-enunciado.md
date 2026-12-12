@@ -181,21 +181,21 @@ El equipo extrae un método privado para eliminar duplicación, conservando el c
 
 ### 2.18. Pregunta 18
 
-En una prueba JUnit Jupiter del gestor, `servicio.buscar(101L)` debe devolver un objeto no nulo. Con `Assertions` importada, ¿qué instrucción verifica esa condición?
+Para probar `ServicioExpediente` de forma aislada en Java, se quieren crear dobles del repositorio y configurar su comportamiento mediante `when(...).thenReturn(...)`. ¿Qué biblioteca proporciona esa API?
 
-- A) `Assertions.assertNotNull(servicio.buscar(101L));`
-- B) `Assertions.assertNull(servicio.buscar(101L));`
-- C) `Assertions.assertFalse(servicio.buscar(101L) != null);`
-- D) `Assertions.assertEquals(null, servicio.buscar(101L));`
+- A) Mockito.
+- B) JUnit Jupiter.
+- C) AssertJ.
+- D) Awaitility.
 
 ### 2.19. Pregunta 19
 
-La comprobación duplicada se extrajo a un método privado y todavía no se ejecutó `git add`. ¿Qué comando muestra la diferencia entre el directorio de trabajo y el índice para ese archivo?
+Si el equipo implementa la interfaz MVC con un framework Java cuyo controlador frontal es `DispatcherServlet`, ¿qué tecnología utiliza?
 
-- A) `git diff --staged -- ServicioExpediente.java`
-- B) `git diff -- ServicioExpediente.java`
-- C) `git log -- ServicioExpediente.java`
-- D) `git ls-files -- ServicioExpediente.java`
+- A) Jakarta Faces.
+- B) Spring MVC.
+- C) Apache Struts 2.
+- D) Vaadin Flow.
 
 ### 2.20. Pregunta 20
 

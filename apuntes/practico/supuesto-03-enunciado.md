@@ -47,12 +47,12 @@ Se dispone de `int? importe`, cuyo valor puede ser nulo. ¿Qué expresión C# de
 
 ### 2.4. Pregunta 4
 
-Para incorporar el proveedor de SQL Server al proyecto .NET, se declara una dependencia NuGet directa con su versión en el archivo `.csproj`. ¿Qué elemento se utiliza?
+Para gestionar las dependencias externas del proyecto .NET y obtenerlas de repositorios de paquetes, ¿qué gestor corresponde a ese ecosistema?
 
-- A) `PackageReference`.
-- B) `ProjectReference`.
-- C) `FrameworkReference`.
-- D) `Reference`.
+- A) NuGet.
+- B) Maven.
+- C) npm.
+- D) Composer.
 
 ### 2.5. Pregunta 5
 
@@ -123,12 +123,12 @@ Según el diagrama, `ServicioAyudas` accede a los datos mediante `AyudasContext`
 
 ### 2.11. Pregunta 11
 
-¿Qué comando del SDK de .NET compila el proyecto sin iniciarlo ni publicarlo?
+Para un módulo de informes .NET que utiliza consultas SQL escritas a mano, se quiere un micro-ORM que mapee los resultados de `IDbConnection` a objetos C# mediante métodos de extensión. ¿Qué biblioteca se ajusta a ese objetivo?
 
-- A) `dotnet build`.
-- B) `dotnet run`.
-- C) `dotnet restore`.
-- D) `dotnet new`.
+- A) Dapper.
+- B) Moq.
+- C) AutoMapper.
+- D) Serilog.
 
 ### 2.12. Pregunta 12
 

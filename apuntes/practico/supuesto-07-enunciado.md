@@ -215,9 +215,9 @@ Si el broker entrega E1 más de una vez debido a la pérdida de una confirmació
 
 ### 2.20. Pregunta 20
 
-En el laboratorio se desea definir y arrancar conjuntamente los servicios de PostgreSQL, MongoDB, Redis y el broker mediante Docker Compose. ¿En qué archivo se declaran sus servicios, redes y volúmenes?
+En el laboratorio se necesita definir en un único fichero YAML los contenedores de PostgreSQL, MongoDB, Redis y el broker y gestionar conjuntamente su ciclo de vida mediante `up` y `down`. ¿Qué herramienta se ajusta a ese flujo?
 
-- A) `Dockerfile`.
-- B) `daemon.json`.
-- C) `compose.yaml`.
-- D) `.dockerignore`.
+- A) Docker Engine.
+- B) Helm.
+- C) Docker Compose.
+- D) Terraform.

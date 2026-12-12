@@ -252,12 +252,12 @@ END;
 
 ### 2.19. Pregunta 19
 
-En el laboratorio se ejecuta PostgreSQL en un contenedor Docker. El equipo quiere conservar los datos al eliminar y recrear el contenedor. ¿Qué recurso debe montar en el directorio de datos de PostgreSQL?
+Para una demostración local del catálogo se necesita una base de datos relacional embebida que guarde los datos en un fichero y no requiera un proceso servidor independiente. ¿Qué SGBD se ajusta a esa necesidad?
 
-- A) Una red bridge.
-- B) Un volumen persistente.
-- C) Una capa escribible del contenedor.
-- D) Una imagen base de solo lectura.
+- A) MariaDB.
+- B) SQLite.
+- C) MongoDB.
+- D) Microsoft SQL Server.
 
 ### 2.20. Pregunta 20
 

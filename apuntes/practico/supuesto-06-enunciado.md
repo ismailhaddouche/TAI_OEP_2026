@@ -237,12 +237,12 @@ Ya existe un justificante de la solicitud 101. Se intenta insertar otro con un `
 
 ### 2.16. Pregunta 16
 
-En el navegador, ¿qué panel de las herramientas de desarrollo permite comprobar el estado 303 y la cabecera `Location` justo después del POST?
+Para incorporar al servidor PHP una biblioteca de generación de justificantes, se desea gestionar las dependencias mediante los archivos `composer.json` y `composer.lock`. ¿Qué herramienta corresponde?
 
-- A) Elementos (Elements).
-- B) Rendimiento (Performance).
-- C) Red (Network).
-- D) Memoria (Memory).
+- A) npm.
+- B) NuGet.
+- C) Composer.
+- D) Apache Maven.
 
 ### 2.17. Pregunta 17
 

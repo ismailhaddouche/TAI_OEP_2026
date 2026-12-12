@@ -18,7 +18,7 @@ Registro, Personal y Contratación son las unidades 10, 20 y 30. Registro tiene 
 
 T1 se ejecuta sin otras transacciones concurrentes ni disparadores que alteren el resultado. `Estadisticas.java` trabaja con un array de prueba independiente de la base de datos. El atributo `Expediente.unidad` es de tipo `Unidad`. Para notificar cambios de estado hay una clase base abstracta `Notificador` con `void enviar(String mensaje)`; otro componente usa una interfaz común para elegir canales en tiempo de ejecución. Las búsquedas por estado utilizan JDBC.
 
-La API usa GET para listar o consultar, POST para crear y PUT para reemplazar un recurso identificado. El servidor comprueba los permisos sobre cada expediente y no oculta su existencia cuando deniega el acceso. El equipo trabaja con Git: la rama de desarrollo tiene commits propios y hay cambios de `main` pendientes de integrar.
+La API usa GET para listar o consultar, POST para crear y PUT para reemplazar un recurso identificado. El servidor comprueba los permisos sobre cada expediente y no oculta su existencia cuando deniega el acceso.
 
 ## 2. Cuestionario
 
@@ -116,12 +116,12 @@ ROLLBACK;
 
 ### 2.10. Pregunta 10
 
-¿Qué mecanismo de JDBC debe emplearse para ejecutar la consulta por estado recibido del usuario sin concatenarlo a la sentencia SQL?
+Para simplificar las consultas SQL del módulo Java sin adoptar un ORM, el equipo quiere utilizar la clase `JdbcTemplate` y el enlace de parámetros. ¿Qué tecnología proporciona esa clase?
 
-- A) `String.format` y `Statement.executeQuery`.
-- B) `Statement` y concatenación de literales.
-- C) `ResultSet` y `getString`.
-- D) `PreparedStatement` y `setString`.
+- A) Hibernate ORM.
+- B) MyBatis.
+- C) Jakarta Persistence.
+- D) Spring JDBC.
 
 ### 2.11. Pregunta 11
 
@@ -207,9 +207,9 @@ El asunto admite entre 5 y 100 caracteres, ambos incluidos. ¿Qué conjunto de l
 
 ### 2.20. Pregunta 20
 
-En una rama de desarrollo se desea integrar la rama main conservando los commits existentes y forzando un commit de fusión incluso si Git pudiera realizar un avance rápido. ¿Qué comando corresponde, ejecutado desde la rama de desarrollo?
+Para que otros servicios puedan consumir la API de expedientes, se desea generar bibliotecas cliente a partir de un documento OpenAPI en distintos lenguajes. ¿Qué herramienta está especializada en esa generación?
 
-- A) git rebase main
-- B) git checkout main
-- C) git reset --hard main
-- D) git merge --no-ff main
+- A) Javadoc.
+- B) Apache Maven.
+- C) SonarQube.
+- D) OpenAPI Generator.

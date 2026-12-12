@@ -12,7 +12,7 @@ La unidad de atención al ciudadano de un organismo de la Administración Genera
 
 El navegador carga la aplicación desde `https://portal.example.org` y consulta la API en `https://api.example.org`. Son orígenes diferentes por su host. Las consultas públicas al catálogo no necesitan credenciales. Para reservar se requiere autenticación y comprobación de disponibilidad en el servidor.
 
-H1 se estudia con el envío nativo, sin que JavaScript lo intercepte y con controles válidos y habilitados. Las reglas CSS comparten procedencia y capa; no hay estilos en línea, animaciones ni declaraciones con `!important`. J3 se ejecuta en una única tarea del navegador sin otros scripts que interfieran. J4 usa el DOM de H1 ya cargado y no realiza peticiones de red. En TypeScript está activo `strictNullChecks`.
+H1 se estudia con el envío nativo, sin que JavaScript lo intercepte y con controles válidos y habilitados. Las reglas CSS comparten procedencia y capa; no hay estilos en línea, animaciones ni declaraciones con `!important`. J3 se ejecuta en una única tarea del navegador sin otros scripts que interfieran. J4 usa el DOM de H1 ya cargado y no realiza peticiones de red.
 
 La actualización de una reserva usa PUT con `Content-Type: application/json` desde otro origen, sin preflight autorizado en caché. Para el ejemplo F1 se presupone que la respuesta es accesible conforme a CORS y no hay fallos de red.
 
@@ -175,12 +175,12 @@ formulario.addEventListener('submit', event => {
 
 ### 2.11. Pregunta 11
 
-¿Qué panel del navegador permite comprobar que `#resultado` contiene un nodo de texto y no elementos HTML creados al interpretar el mensaje?
+Para organizar la interfaz TypeScript del portal, se busca un framework cuyo núcleo proporciona componentes, plantillas, inyección de dependencias y que utiliza habitualmente la directiva `*ngIf`. ¿Qué framework corresponde?
 
-- A) Elementos (Elements).
-- B) Red (Network).
-- C) Memoria (Memory).
-- D) Rendimiento (Performance).
+- A) Angular.
+- B) React.
+- C) Vue.js.
+- D) Svelte.
 
 ### 2.12. Pregunta 12
 
@@ -193,16 +193,12 @@ En TypeScript, la interfaz `Cita` declara `id: number`. ¿Qué función devuelve
 
 ### 2.13. Pregunta 13
 
-Con `strictNullChecks` activado, ¿qué comando de TypeScript verifica el proyecto sin emitir archivos JavaScript y permite detectar el error de T2?
+El equipo quiere utilizar un framework CSS con una cuadrícula de 12 columnas, clases como `col-md-6` y componentes visuales predefinidos. ¿Qué tecnología se ajusta a ese sistema de clases?
 
-```typescript
-let plazas: number = null;
-```
-
-- A) `tsc --noEmit`.
-- B) `node --check`.
-- C) `tsc --version`.
-- D) `npm ls typescript`.
+- A) Bootstrap.
+- B) Tailwind CSS.
+- C) Bulma.
+- D) Foundation.
 
 ### 2.14. Pregunta 14
 
