@@ -42,7 +42,8 @@
           "lines": [
             "Páginas y marcos de tamaño fijo. Tabla traduce; TLB guarda traducciones.",
             "Fallo de página no equivale a fallo de TLB. FIFO expulsa la más antigua; LRU, la menos recientemente usada.",
-            "Paginación: posible fragmentación interna; segmentación variable: externa."
+            "Paginación: posible fragmentación interna; segmentación variable: externa.",
+            "Thrashing: exceso de fallos de página; working set: páginas activas. Paginación bajo demanda carga páginas cuando se necesitan."
           ]
         },
         {
@@ -63,7 +64,8 @@
           "lines": [
             "NTFS: ACL, journaling y compresión. exFAT favorece intercambio. El Registro de Windows guarda configuración.",
             "En Windows x64, System32 contiene binarios nativos; SysWOW64, componentes de 32 bits.",
-            "Los servicios los administra el SCM."
+            "Los servicios los administra el SCM.",
+            "FAT32: archivo máximo 4 GiB−1 byte. NTFS: archivos grandes y permisos. HKLM: configuración del equipo; HKCU: usuario."
           ]
         },
         {
@@ -87,7 +89,8 @@
           "lines": [
             "/etc: configuración; /var: datos variables; /dev: dispositivos; /proc: información virtual.",
             "ext4, XFS y Btrfs son sistemas de archivos. Montar enlaza uno con un punto del árbol.",
-            "r=4, w=2, x=1; 750 = rwx/r-x/---. En directorios, x permite recorrerlos."
+            "r=4, w=2, x=1; 750 = rwx/r-x/---. En directorios, x permite recorrerlos.",
+            "/etc/passwd: cuentas; /etc/shadow: hashes y datos de caducidad; /etc/fstab: montajes. UID 0: root."
           ]
         },
         {
@@ -95,7 +98,8 @@
           "lines": [
             "ps/top: procesos; df: uso por sistema de archivos; du: espacio ocupado por archivos y directorios.",
             "lsblk: dispositivos de bloque; mount: montar; chown: propietario; chmod: modo.",
-            "Una tubería conecta salida y entrada estándar; > trunca y >> añade."
+            "Una tubería conecta salida y entrada estándar; > trunca y >> añade.",
+            "grep: filtra texto; find: localiza; kill: envía señal; sudo: ejecuta con privilegios autorizados. APT/dpkg y DNF/RPM gestionan paquetes."
           ]
         },
         {
