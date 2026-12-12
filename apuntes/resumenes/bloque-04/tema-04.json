@@ -10,7 +10,8 @@
           "lines": [
             "DHCPv4: Discover → Offer → Request → ACK; servidor UDP 67 y cliente UDP 68.",
             "Relay permite alcanzar al servidor desde otra red.",
-            "DNS resuelve nombres; el gateway permite salir de la subred."
+            "DNS resuelve nombres; el gateway permite salir de la subred.",
+            "DHCP: concesión, renovación y reserva. APIPA: 169.254/16 si no hay configuración IPv4 válida automática."
           ]
         },
         {
@@ -90,6 +91,13 @@
             "Inventario, copia de configuración y control de cambios ayudan a revertir problemas.",
             "El diagnóstico sigue el recorrido: enlace, dirección y rutas, DNS, puerto y servicio.",
             "SPAN: copia tráfico de puertos a monitor; TAP: copia física. Baseline permite distinguir desvíos de comportamiento habitual."
+          ]
+        },
+        {
+          "title": "Indicadores de monitorización",
+          "lines": [
+            "Disponibilidad: tiempo operativo/periodo; latencia: retardo; jitter: variación; pérdidas: porcentaje de paquetes no recibidos.",
+            "Métricas: uso de enlace, errores CRC, descartes, CPU y memoria. Umbral dispara alerta; baseline describe situación habitual."
           ]
         }
       ]
