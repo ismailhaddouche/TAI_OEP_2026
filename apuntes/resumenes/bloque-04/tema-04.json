@@ -18,7 +18,8 @@
           "lines": [
             "A/AAAA: IPv4/IPv6; CNAME: alias; PTR: resolución inversa; MX: servidor de correo.",
             "AXFR: transferencia completa de zona; IXFR: incremental.",
-            "DNS usa UDP y TCP 53; NTP utiliza habitualmente UDP 123."
+            "DNS usa UDP y TCP 53; NTP utiliza habitualmente UDP 123.",
+            "SOA: autoridad de zona; NS: servidores; TXT: texto/políticas; SRV: servicios. Caché: TTL. DNSSEC firma datos DNS, no cifra consultas."
           ]
         },
         {
@@ -26,7 +27,8 @@
           "lines": [
             "AD DS organiza dominios en árboles y bosques; el bosque es frontera de seguridad.",
             "Kerberos autentica con tickets; LDAP accede al directorio; DNS localiza servicios.",
-            "SSSD integra en Linux identidades de fuentes remotas; DN identifica una entrada LDAP."
+            "SSSD integra en Linux identidades de fuentes remotas; DN identifica una entrada LDAP.",
+            "OU: unidad organizativa; GPO: directivas de grupo. LDAP 389, LDAPS 636; Kerberos 88. FreeIPA/OpenLDAP: directorios e identidad."
           ]
         },
         {
@@ -34,14 +36,16 @@
           "lines": [
             "AAA: autenticación, autorización y registro de actividad.",
             "802.1X: suplicante, autenticador y servidor de autenticación; suele emplear RADIUS.",
-            "TACACS+ usa normalmente TCP 49 y se emplea para administración de equipos."
+            "TACACS+ usa normalmente TCP 49 y se emplea para administración de equipos.",
+            "RADIUS: UDP 1812 autenticación y 1813 contabilidad. EAP: marco de autenticación; NAC controla acceso del dispositivo."
           ]
         },
         {
           "title": "Dispositivos y gestión",
           "lines": [
             "LLDP descubre vecinos directos; las VLAN separan dominios de difusión.",
-            "NETCONF y RESTCONF permiten administrar equipos mediante interfaces estructuradas."
+            "NETCONF y RESTCONF permiten administrar equipos mediante interfaces estructuradas.",
+            "NETCONF suele usar SSH/830; RESTCONF usa HTTP(S). YANG modela datos de configuración. SSH/SNMPv3 preferibles a Telnet/comunidades."
           ]
         }
       ]
@@ -54,7 +58,8 @@
           "lines": [
             "Gestor consulta al agente en UDP 161; recibe notificaciones habitualmente en UDP 162.",
             "MIB describe objetos gestionados; OID identifica cada objeto.",
-            "SNMPv3 puede aportar autenticación y privacidad."
+            "SNMPv3 puede aportar autenticación y privacidad.",
+            "Zabbix/Nagios: monitorización; Prometheus: métricas; Grafana: paneles. MIB jerárquica; OID como secuencia numérica."
           ]
         },
         {
@@ -75,14 +80,16 @@
           "title": "Eventos, flujos y paquetes",
           "lines": [
             "Syslog recoge eventos. NetFlow e IPFIX resumen flujos. Una captura permite inspeccionar paquetes.",
-            "Comprueba latencia, pérdidas y errores de interfaz antes de atribuir el fallo a una aplicación."
+            "Comprueba latencia, pérdidas y errores de interfaz antes de atribuir el fallo a una aplicación.",
+            "Wireshark/tcpdump: captura; nmap: descubrimiento autorizado; iperf: rendimiento; ping/traceroute: alcance y saltos; ss: sockets."
           ]
         },
         {
           "title": "Mantenimiento y continuidad",
           "lines": [
             "Inventario, copia de configuración y control de cambios ayudan a revertir problemas.",
-            "El diagnóstico sigue el recorrido: enlace, dirección y rutas, DNS, puerto y servicio."
+            "El diagnóstico sigue el recorrido: enlace, dirección y rutas, DNS, puerto y servicio.",
+            "SPAN: copia tráfico de puertos a monitor; TAP: copia física. Baseline permite distinguir desvíos de comportamiento habitual."
           ]
         }
       ]
