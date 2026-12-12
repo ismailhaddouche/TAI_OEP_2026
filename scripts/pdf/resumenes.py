@@ -16,6 +16,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.platypus import Paragraph
 
+from .marcado_resumenes import segmentos, texto_visible
 from .estilo import AUTOR
 from .estilo.cuadricula import Cuadricula, comprobar_cuadricula
 from .estilo.pies import comprobar_firma, escribir_firma
@@ -32,6 +33,8 @@ AW = W - LEFT - RIGHT
 FONT = "TAISans"
 BOLD = "TAIBold"
 INK = "#000000"
+DATA = "#9B2525"
+DISTINCTION = "#126458"
 CSS = (ROOT / "recursos" / "estilo.css").read_text(encoding="utf-8")
 RED = re.search(r"--tai-rojo:\s*(#[0-9A-Fa-f]{6})", CSS)[1]
 BLUE = re.search(r"--tai-azul:\s*(#[0-9A-Fa-f]{6})", CSS)[1]
@@ -92,7 +95,7 @@ def read_topics(glyphs):
                     strings.extend([card["title"], *card["lines"]])
             if not all(isinstance(s, str) and s.strip() for s in strings):
                 raise ValueError(f"{topic['id']}: texto vacío o no válido")
-            missing = {c for s in strings for c in s if ord(c) not in glyphs and not c.isspace()}
+            missing = {c for s in strings for c in texto_visible(s) if ord(c) not in glyphs and not c.isspace()}
             if missing:
                 raise ValueError(f"{topic['id']}: caracteres no admitidos: {''.join(sorted(missing))}")
             topics.append(topic)
@@ -106,16 +109,26 @@ def label(c, value, x, y, size=9, font=BOLD, color=INK, right=False):
 
 
 def paragraph(s, width, size, color=INK, bold=False, leading=None):
-    fallback = "TAIFallbackBold" if bold else "TAIFallback"
-    html = "".join(
-        escape(ch) if ord(ch) in PRIMARY_GLYPHS or ch.isspace()
-        else f'<font name="{fallback}">{escape(ch)}</font>'
-        for ch in s
-    )
-    html = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", html)
+    html_parts = []
+    for fragment, emphasis in segmentos(s):
+        is_bold = bold or emphasis in ("concepto", "dato")
+        fallback = "TAIFallbackBold" if is_bold else "TAIFallback"
+        part = "".join(
+            escape(ch) if ord(ch) in PRIMARY_GLYPHS or ch.isspace()
+            else f'<font name="{fallback}">{escape(ch)}</font>'
+            for ch in fragment
+        )
+        if emphasis == "concepto":
+            part = f'<font color="{BLUE}" name="{BOLD}">{part}</font>'
+        elif emphasis == "dato":
+            part = f'<font color="{DATA}" name="{BOLD}">{part}</font>'
+        elif emphasis == "distincion":
+            part = f'<font color="{DISTINCTION}"><u>{part}</u></font>'
+        html_parts.append(part)
+    html = "".join(html_parts)
     style = ParagraphStyle(
         "ficha", fontName=BOLD if bold else FONT, fontSize=size,
-        leading=leading or size * 1.46, textColor=HexColor(color),
+        leading=leading or size * 1.38, textColor=HexColor(color),
         splitLongWords=False,
     )
     p = Paragraph(html, style)
@@ -130,9 +143,9 @@ def place(c, measured, x, top):
 
 def measure(card, width, size, first, title_color=INK, body_color=INK):
     title_size = 13 if first else 12
-    title = paragraph(card["title"], width - 22, title_size, title_color, True, title_size * 1.24)
-    bullets = [paragraph(s, width - 31, size, body_color) for s in card["lines"]]
-    height = 11 + title[1] + 6 + sum(h for _, h in bullets) + (len(bullets) - 1) * 3 + 10
+    title = paragraph(card["title"], width - 20, title_size, title_color, True, title_size * 1.24)
+    bullets = [paragraph(s, width - 28, size, body_color) for s in card["lines"]]
+    height = 9 + title[1] + 5 + sum(h for _, h in bullets) + (len(bullets) - 1) * 2.5 + 9
     return height, title, bullets
 
 
@@ -155,7 +168,7 @@ def layout(cards, top, variety):
                     widths = [AW]
                     height = measure(cards[i], AW, size, i == 0)[0]
                 else:
-                    a, b = [sum(map(len, card["lines"])) for card in cards[i:i + 2]]
+                    a, b = [sum(len(texto_visible(line)) for line in card["lines"]) for card in cards[i:i + 2]]
                     ideal = .62 if a > b * 1.1 else .40 if b > a * 1.1 else .57 if (row + variety) % 2 else .45
                     choices = []
                     for ratio in (ideal, .39, .43, .46, .49, .51, .54, .57, .61):
@@ -186,14 +199,14 @@ def draw_card(c, card, x, top, width, height, size, i):
     c.rect(x, top - height, width, height, fill=0, stroke=1)
     needed, title, bullets = measure(card, width, size, first, BLUE)
     spare = max(0, height - needed)
-    yy = top - 11 - min(5, spare * .13)
-    place(c, title, x + 11, yy)
-    yy -= title[1] + 6 + min(4, spare * .1)
-    step = 3 + min(4, spare * .1 / max(1, len(bullets) - 1))
+    yy = top - 9 - min(5, spare * .13)
+    place(c, title, x + 10, yy)
+    yy -= title[1] + 5 + min(4, spare * .1)
+    step = 2.5 + min(4, spare * .1 / max(1, len(bullets) - 1))
     for bullet in bullets:
         c.setFillColor(HexColor(INK))
-        c.circle(x + 13, yy - size * .72, 1.2, fill=1, stroke=0)
-        place(c, bullet, x + 20, yy)
+        c.circle(x + 11, yy - size * .72, 1.2, fill=1, stroke=0)
+        place(c, bullet, x + 18, yy)
         yy -= bullet[1] + step
     if yy + step < top - height + 5:
         raise ValueError(f"Desbordamiento en el recuadro: {card['title']}")
