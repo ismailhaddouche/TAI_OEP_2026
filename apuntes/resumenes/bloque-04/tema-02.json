@@ -63,10 +63,8 @@
         {
           "title": "Bloques, archivos y objetos",
           "lines": [
-            "DAS: conectado directamente; NAS: acceso a archivos (SMB, NFS).",
-            "SAN: acceso a almacenamiento de bloques (Fibre Channel, iSCSI).",
-            "Objetos: API, identificadores y metadatos; no equivale a un disco local.",
-            "Objetos: S3 y compatibles; LVM agrupa volúmenes en Linux. Fibre Channel e iSCSI transportan bloques; NFS/SMB archivos."
+            "DAS: conexión directa; NAS: archivos (SMB/NFS); SAN: bloques (Fibre Channel/iSCSI).",
+            "Objetos: API S3 y compatibles, identificadores y metadatos; no equivale a un disco local. LVM agrupa volúmenes en Linux."
           ]
         },
         {
