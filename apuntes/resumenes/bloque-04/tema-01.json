@@ -9,35 +9,39 @@
           "title": "Windows: localizar el fallo",
           "lines": [
             "UEFI/BIOS inicia el equipo; gestor de arranque → cargador → núcleo.",
-            "Event Viewer: sucesos. Administrador de dispositivos: hardware y controladores."
+            "Event Viewer: sucesos. Administrador de dispositivos: hardware y controladores.",
+            "Administrador de tareas: procesos y rendimiento; Monitor de recursos: CPU, disco, red y memoria; perfmon: contadores; Visor de eventos: registros."
           ]
         },
         {
           "title": "Arranque y BCD",
           "lines": [
             "BCD guarda la configuración de arranque; BCDEdit la consulta y modifica.",
-            "BCDBoot crea o reconstruye archivos de arranque."
+            "BCDBoot crea o reconstruye archivos de arranque.",
+            "WinRE: entorno de recuperación. Modo seguro carga controladores y servicios esenciales; UEFI/Secure Boot verifica cadena firmada."
           ]
         },
         {
           "title": "Permisos y discos",
           "lines": [
             "NTFS aplica permisos mediante ACL; comprueba el acceso efectivo.",
-            "CHKDSK /f corrige errores lógicos del volumen."
+            "CHKDSK /f corrige errores lógicos del volumen.",
+            "DiskPart: discos/particiones; icacls: ACL; BitLocker: cifrado de volumen. Permisos efectivos combinan grupos y reglas aplicables."
           ]
         },
         {
           "title": "CMD y PowerShell",
           "lines": [
             "PowerShell canaliza objetos entre cmdlets; CMD trabaja principalmente con texto.",
-            "Administrador de dispositivos muestra hardware y controladores."
+            "**Get-Process / Stop-Process**: procesos; **Get-Service / Restart-Service**: servicios; **Get-WinEvent**: eventos; **Get-ChildItem**: archivos."
           ]
         },
         {
           "title": "Tres reparaciones distintas",
           "lines": [
             "SFC actúa sobre archivos protegidos; DISM sobre la imagen o el almacén de componentes.",
-            "Restaurar sistema revierte configuración; no sustituye una copia de documentos."
+            "Restaurar sistema revierte configuración; no sustituye una copia de documentos.",
+            "sfc /scannow verifica y repara archivos protegidos; DISM /Online /Cleanup-Image /RestoreHealth repara la imagen activa."
           ]
         }
       ]
@@ -50,7 +54,8 @@
           "lines": [
             "ps y top muestran procesos; systemctl gestiona unidades de systemd.",
             "journalctl consulta el diario; dmesg informa de mensajes del núcleo.",
-            "Un proceso y un servicio no son lo mismo: un servicio representa una unidad gestionada."
+            "Un proceso y un servicio no son lo mismo: un servicio representa una unidad gestionada.",
+            "systemctl start/stop inicia/detiene; enable/disable configura arranque. kill envía señales: SIGTERM permite terminar ordenadamente; SIGKILL no se captura."
           ]
         },
         {
@@ -58,28 +63,32 @@
           "lines": [
             "r=4, w=2, x=1; 750 equivale a rwxr-x---.",
             "df informa del espacio del sistema de archivos; du calcula el uso de archivos o directorios.",
-            "lsblk enumera dispositivos de bloques; fsck comprueba sistemas compatibles."
+            "lsblk enumera dispositivos de bloques; fsck comprueba sistemas compatibles.",
+            "chmod cambia modo; chown cambia propietario; chgrp cambia grupo. /etc/fstab: montajes; /etc/passwd: usuarios; /etc/shadow: hashes."
           ]
         },
         {
           "title": "Paquetes y mantenimiento",
           "lines": [
             "Debian y Ubuntu: APT y dpkg. Fedora y sistemas afines: DNF.",
-            "Actualización: prueba, despliegue, verificación y posibilidad de reversión."
+            "Actualización: prueba, despliegue, verificación y posibilidad de reversión.",
+            "RPM: paquetes de familias Red Hat; APT resuelve dependencias sobre dpkg. Windows Update/WSUS gestionan actualizaciones."
           ]
         },
         {
           "title": "Móviles",
           "lines": [
             "Android Enterprise: perfil de trabajo y gestión; ADB comunica con el dispositivo.",
-            "iOS: firma de código, aislamiento de apps y gestión MDM."
+            "iOS: firma de código, aislamiento de apps y gestión MDM.",
+            "BYOD: dispositivo personal; COPE: corporativo con uso personal; MAM: gestión de apps. Intune: gestión de endpoints."
           ]
         },
         {
           "title": "Automatización",
           "lines": [
             "Ansible automatiza tareas de configuración; Terraform declara infraestructura.",
-            "Gestionar configuración no es lo mismo que aprovisionar infraestructura."
+            "Gestionar configuración no es lo mismo que aprovisionar infraestructura.",
+            "Puppet/Chef: configuración; PowerShell/Bash: scripts; cron y Task Scheduler: programación de tareas."
           ]
         }
       ]
