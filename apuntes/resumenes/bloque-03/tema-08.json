@@ -16,21 +16,24 @@
           "title": "Normativa y estándar",
           "lines": [
             "RD 1112/2018: accesibilidad de sitios web y apps móviles del sector público, con ámbito y excepciones propios.",
-            "EN 301 549 incluye requisitos TIC adicionales a WCAG. Una versión técnica nueva no sustituye automáticamente la referencia armonizada."
+            "EN 301 549 incluye requisitos TIC adicionales a WCAG. Una versión técnica nueva no sustituye automáticamente la referencia armonizada.",
+            "W3C/WAI publica WCAG; ATAG: herramientas de autor; UAAG: agentes de usuario. Ley 11/2023: requisitos de accesibilidad de determinados productos y servicios."
           ]
         },
         {
           "title": "Obligaciones y evaluación",
           "lines": [
             "Declara el grado de conformidad, los contenidos no accesibles y el mecanismo de comunicación según el régimen aplicable.",
-            "Combina herramientas automáticas con comprobación manual de teclado, foco, ampliación y tecnologías de apoyo."
+            "Combina herramientas automáticas con comprobación manual de teclado, foco, ampliación y tecnologías de apoyo.",
+            "Herramientas: axe, Lighthouse, WAVE; lectores NVDA, JAWS y VoiceOver. Una auditoría automática no cubre toda la conformidad."
           ]
         },
         {
           "title": "WCAG: POUR",
           "lines": [
             "Perceptible, Operable, Comprensible, Robusto. Los niveles A, AA y AAA son acumulativos.",
-            "A/AA cubren medidas como texto alternativo, navegación por teclado e identificación de errores, según el criterio."
+            "A/AA cubren medidas como texto alternativo, navegación por teclado e identificación de errores, según el criterio.",
+            "Contraste AA ordinario: 4,5:1 texto normal y 3:1 texto grande; componentes gráficos requeridos: 3:1. WCAG 2.2 añade criterios de foco y tamaño de objetivos, entre otros."
           ]
         },
         {
@@ -45,7 +48,8 @@
           "lines": [
             "Visibilidad del estado, lenguaje familiar, consistencia y prevención de errores.",
             "Invisibilidad del foco o navegación rota no se resuelven cambiando colores.",
-            "Evalúa con tareas reales y usuarios, además de revisión heurística."
+            "Evalúa con tareas reales y usuarios, además de revisión heurística.",
+            "Nielsen: control/libertad, reconocimiento antes que recuerdo, flexibilidad, diseño minimalista, recuperación de errores y ayuda."
           ]
         }
       ]
@@ -73,7 +77,8 @@
           "lines": [
             "Introduce requisitos de seguridad desde el análisis: activos, amenazas y controles.",
             "Defiende por capas y trata la entrada externa como no confiable.",
-            "ENS: integra requisitos y evaluación según el sistema y sus riesgos."
+            "ENS: integra requisitos y evaluación según el sistema y sus riesgos.",
+            "STRIDE: suplantación, manipulación, repudio, divulgación, denegación de servicio, elevación de privilegios. OWASP clasifica riesgos de aplicaciones."
           ]
         },
         {
@@ -81,7 +86,8 @@
           "lines": [
             "Parametriza consultas; codifica salidas según el contexto.",
             "Autenticar la identidad no autoriza el acceso a todos los recursos: comprueba permisos en el servidor para cada operación.",
-            "Protege secretos y evita información sensible en registros."
+            "Protege secretos y evita información sensible en registros.",
+            "SQLi: consultas parametrizadas; XSS: codificación contextual y CSP; CSRF: token y SameSite; IDOR: autorización por objeto. SSRF: limitar destinos salientes."
           ]
         },
         {
@@ -95,7 +101,8 @@
           "title": "Pruebas complementarias",
           "lines": [
             "SAST analiza el código sin ejecutar la aplicación; DAST observa la aplicación en ejecución; SCA revisa componentes de terceros.",
-            "Los hallazgos necesitan interpretación y corrección: pasar una herramienta no demuestra ausencia de fallos."
+            "Los hallazgos necesitan interpretación y corrección: pasar una herramienta no demuestra ausencia de fallos.",
+            "SonarQube: análisis estático/calidad; OWASP ZAP: DAST; Dependabot/Snyk: dependencias. CWE: tipo de debilidad; CVE: vulnerabilidad identificada."
           ]
         }
       ]
