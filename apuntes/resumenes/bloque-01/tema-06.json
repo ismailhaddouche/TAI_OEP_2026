@@ -16,7 +16,9 @@
           "title": "Contratación y publicidad",
           "lines": [
             "El contrato electrónico es válido si concurren sus requisitos; no necesita acuerdo previo sobre el medio.",
-            "Publicidad electrónica: autorización previa como regla. Excepción: relación contractual previa, servicios o productos similares propios y opción de oponerse."
+            "Publicidad electrónica: autorización previa como regla. Excepción: relación contractual previa, servicios o productos similares propios y opción de oponerse.",
+            "Antes del contrato: información sobre trámites, archivo, corrección de errores e idiomas. Confirmación ordinaria por correo en 24 h o medio equivalente inmediato.",
+            "Cookies no necesarias: información y consentimiento; excepción para transmisión o servicio expresamente solicitado."
           ]
         },
         {
@@ -30,21 +32,24 @@
           "title": "Tipos de firma",
           "lines": [
             "Avanzada: vinculación única, identificación, control del firmante y detección de modificaciones.",
-            "Cualificada: avanzada más certificado cualificado y dispositivo cualificado; equivale a la manuscrita."
+            "Cualificada: avanzada más certificado cualificado y dispositivo cualificado; equivale a la manuscrita.",
+            "Firma digital: resumen hash → firma con clave privada → verificación con clave pública. No cifra por sí misma el contenido."
           ]
         },
         {
           "title": "Firma y sello",
           "lines": [
             "Firma: persona física. Sello: persona jurídica; acredita origen e integridad.",
-            "No puede denegarse efecto a una firma solo por ser electrónica o por no ser cualificada."
+            "No puede denegarse efecto a una firma solo por ser electrónica o por no ser cualificada.",
+            "Formatos: XAdES (XML), CAdES (CMS), PAdES (PDF); ASiC agrupa datos y firmas."
           ]
         },
         {
           "title": "Certificados y confianza",
           "lines": [
             "El certificado vincula identidad y clave pública. Validar exige revisar vigencia, cadena y estado.",
-            "Sello de tiempo: vincula datos a fecha y hora. No equivale a autenticación ni a firma."
+            "Sello de tiempo: vincula datos a fecha y hora. No equivale a autenticación ni a firma.",
+            "PKI: CA emite; CRL lista revocados; OCSP consulta estado. Prestadores cualificados: listas de confianza. Ley 6/2020 complementa eIDAS."
           ]
         }
       ]
@@ -63,7 +68,8 @@
           "title": "DNI electrónico",
           "lines": [
             "El chip contiene certificados de autenticación y firma. El PIN protege el uso de las claves.",
-            "MiDNI y su QR acreditan presencialmente la identidad en los usos previstos; no sustituyen por sí solos a una firma cualificada."
+            "MiDNI y su QR acreditan presencialmente la identidad en los usos previstos; no sustituyen por sí solos a una firma cualificada.",
+            "DNI obligatorio desde los 14 años para españoles residentes en España; expedición por la Dirección General de la Policía."
           ]
         },
         {
@@ -84,14 +90,16 @@
           "title": "Firma de la Administración",
           "lines": [
             "Actuación automatizada: sello electrónico o código seguro de verificación, según el sistema previsto.",
-            "CSV: permite verificar autenticidad e integridad cotejando en la sede correspondiente."
+            "CSV: permite verificar autenticidad e integridad cotejando en la sede correspondiente.",
+            "Actuación automatizada: identificar órganos responsables de especificación, programación, mantenimiento, supervisión y resolución de impugnaciones (art. 41 LRJSP)."
           ]
         },
         {
           "title": "Década Digital 2030",
           "lines": [
             "Cuatro ámbitos: competencias, infraestructuras, empresas y servicios públicos digitales.",
-            "Entre sus metas: al menos el 80 % de la población de 16 a 74 años con competencias digitales básicas."
+            "Entre sus metas: al menos el 80 % de la población de 16 a 74 años con competencias digitales básicas.",
+            "Metas: 20 millones de especialistas TIC, conectividad de gigabit, 5G en zonas pobladas y servicios públicos clave disponibles en línea."
           ]
         }
       ]
