@@ -10,7 +10,8 @@
           "lines": [
             "Hz mide banda; baudios, símbolos/s; bit/s, bits por segundo.",
             "Con M = 2^k símbolos y k bits fijos por símbolo: bits/s = baudios × k.",
-            "Latencia es retardo; jitter es variación del retardo; no son caudal."
+            "Latencia es retardo; jitter es variación del retardo; no son caudal.",
+            "dB = 10 log₁₀(P₂/P₁); S/N lineal = 10^(dB/10). Nyquist (canal ideal sin ruido): 2B log₂ M bit/s."
           ]
         },
         {
@@ -18,7 +19,8 @@
           "lines": [
             "Par trenzado: Ethernet habitual; Cat 6A soporta 10GBASE-T en canal de hasta 100 m.",
             "Coaxial: conductor central y blindaje; ejemplo, redes de cable DOCSIS.",
-            "Fibra monomodo: más alcance; multimodo: enlaces cortos habituales."
+            "Fibra monomodo: más alcance; multimodo: enlaces cortos habituales.",
+            "UTP sin pantalla; STP/FTP con apantallamiento según construcción. Fibra: núcleo/revestimiento; atenuación en dB/km. LC/SC: conectores."
           ]
         },
         {
@@ -26,14 +28,16 @@
           "lines": [
             "Símplex: un sentido; semidúplex: ambos por turnos; dúplex completo: ambos simultáneamente.",
             "PCM: muestreo → cuantificación → codificación.",
-            "Multiplexar reúne señales: TDM por tiempo, FDM por frecuencia y WDM por longitud de onda."
+            "Multiplexar reúne señales: TDM por tiempo, FDM por frecuencia y WDM por longitud de onda.",
+            "Muestreo ideal: frecuencia ≥ 2 veces la máxima frecuencia de la señal limitada en banda. CDM separa códigos; OFDM usa subportadoras ortogonales."
           ]
         },
         {
           "title": "Modulación y errores",
           "lines": [
             "FSK representa estados discretos mediante frecuencias; no es multiplexación.",
-            "La paridad detecta un número impar de bits alterados."
+            "La paridad detecta un número impar de bits alterados.",
+            "ASK: amplitud; FSK: frecuencia; PSK: fase; QAM: amplitud y fase. CRC detecta errores; FEC añade redundancia para corregirlos."
           ]
         },
         {
@@ -53,7 +57,8 @@
           "lines": [
             "Repetidor regenera señal; switch reenvía tramas; router encamina paquetes.",
             "Conmutación de circuitos reserva recursos; por paquetes comparte enlaces estadísticamente.",
-            "MPLS reenvía mediante etiquetas; LDP distribuye etiquetas."
+            "MPLS reenvía mediante etiquetas; LDP distribuye etiquetas.",
+            "Módem modula/demodula; puente conecta segmentos de capa 2; gateway traduce o interconecta según función. ATM: celdas de 53 B."
           ]
         },
         {
@@ -74,14 +79,16 @@
           "title": "Móviles",
           "lines": [
             "4G: LTE con EPC. 5G SA: NR con núcleo 5GC; el NSA inicial depende de LTE/EPC.",
-            "5G: eMBB capacidad, URLLC baja latencia y alta fiabilidad, mMTC conexión masiva."
+            "5G: eMBB capacidad, URLLC baja latencia y alta fiabilidad, mMTC conexión masiva.",
+            "GSM: 2G; GPRS/EDGE: datos 2G; UMTS/HSPA: 3G; LTE: 4G; NR: 5G. eSIM: perfil SIM descargable."
           ]
         },
         {
           "title": "Inalámbricas de corto alcance",
           "lines": [
             "Wi-Fi 6/6E: 802.11ax; Wi-Fi 7: 802.11be.",
-            "BLE prioriza bajo consumo; NFC funciona a muy corta distancia."
+            "BLE prioriza bajo consumo; NFC funciona a muy corta distancia.",
+            "Zigbee/Thread: IEEE 802.15.4; LoRaWAN: largo alcance y bajo caudal; Bluetooth clásico/BLE: WPAN. Wi-Fi 6E añade banda de 6 GHz."
           ]
         }
       ]
