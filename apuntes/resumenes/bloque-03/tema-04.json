@@ -16,7 +16,8 @@
           "title": "Clase, objeto y referencia",
           "lines": [
             "Clase: tipo o molde. Objeto: instancia con identidad y estado. Referencia: permite acceder al objeto.",
-            "Copiar una referencia no crea una nueva instancia. Un miembro estático pertenece a la clase."
+            "Copiar una referencia no crea una nueva instancia. Un miembro estático pertenece a la clase.",
+            "UML: + público, − privado, # protegido, ~ paquete; subrayado = estático; cursiva = abstracto. Firma: operación(parámetro:Tipo):Retorno."
           ]
         },
         {
@@ -46,7 +47,8 @@
           "title": "Diseño de clases",
           "lines": [
             "Alta cohesión y bajo acoplamiento. Composición y delegación ayudan cuando no hay un «es un» sustituible.",
-            "Programar contra una interfaz e inyectar dependencias separa contrato y construcción."
+            "Programar contra una interfaz e inyectar dependencias separa contrato y construcción.",
+            "GRASP: experto en información, creador, controlador, bajo acoplamiento, alta cohesión. Una interfaz define contrato; clase abstracta puede aportar estado e implementación."
           ]
         }
       ]
@@ -66,14 +68,16 @@
           "title": "Diagramas estructurales",
           "lines": [
             "Clases: tipos y relaciones; objetos: instancias y vínculos en un momento.",
-            "Paquetes: organización. Componentes: módulos e interfaces. Despliegue: nodos y artefactos desplegados."
+            "Paquetes: organización. Componentes: módulos e interfaces. Despliegue: nodos y artefactos desplegados.",
+            "UML 2: 14 tipos (7 estructurales y 7 de comportamiento, 4 de estos de interacción). XMI intercambia modelos; OCL expresa restricciones."
           ]
         },
         {
           "title": "Diagramas de comportamiento",
           "lines": [
             "Caso de uso: actor y objetivo. Actividad: flujo y decisiones. Estado: estados, eventos y transiciones.",
-            "Secuencia: mensajes en orden temporal y líneas de vida; alt para alternativas y loop para repetición."
+            "Secuencia: mensajes en orden temporal y líneas de vida; alt para alternativas y loop para repetición.",
+            "Casos de uso: «include» reutiliza comportamiento requerido; «extend» añade comportamiento condicionado. Actividad: fork/join paralelismo; decisión/merge alternativas."
           ]
         },
         {
@@ -87,7 +91,8 @@
           "title": "Estructurales",
           "lines": [
             "Adapter traduce interfaces. Facade simplifica un subsistema. Decorator añade conducta envolviendo el objeto.",
-            "Proxy controla acceso. Composite trata partes y conjuntos mediante una interfaz común."
+            "Proxy controla acceso. Composite trata partes y conjuntos mediante una interfaz común.",
+            "Bridge separa abstracción de implementación; Flyweight comparte estado intrínseco. MVC separa modelo, vista y controlador."
           ]
         },
         {
@@ -95,7 +100,8 @@
           "lines": [
             "Strategy intercambia algoritmos. State cambia la conducta según el estado. Observer notifica suscriptores.",
             "Command encapsula una petición. Memento conserva un estado recuperable.",
-            "En examen, identifica la intención, no solo el parecido del diagrama."
+            "En examen, identifica la intención, no solo el parecido del diagrama.",
+            "Template Method fija el esqueleto de un algoritmo; Iterator recorre sin exponer estructura; Chain of Responsibility encadena manejadores; Mediator centraliza interacción."
           ]
         }
       ]
