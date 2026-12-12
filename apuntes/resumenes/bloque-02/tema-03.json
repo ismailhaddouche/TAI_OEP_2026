@@ -9,49 +9,49 @@
           "title": "Qué define un tipo abstracto",
           "lines": [
             "Un TAD define operaciones y comportamiento, no cómo se almacena.",
-            "Array: acceso por índice O(1); búsqueda no ordenada O(n) en peor caso.",
-            "Lista enlazada: acceso por posición O(n); insertar al inicio O(1) si se dispone de la cabeza."
+            "**Array**: acceso por índice O(1); búsqueda no ordenada O(n) en peor caso.",
+            "**Lista enlazada**: acceso por posición O(n); insertar al inicio O(1) si se dispone de la cabeza."
           ]
         },
         {
           "title": "Pilas, colas y montículos",
           "lines": [
-            "Pila: LIFO. Cola: FIFO. Deque: opera por ambos extremos.",
-            "Cola de prioridad extrae por prioridad, no por llegada salvo desempate.",
-            "Montículo binario: raíz O(1); insertar/extraer O(log n). No es un vector ordenado."
+            "**Pila**: LIFO. Cola: FIFO. Deque: opera por ambos extremos.",
+            "Cola de prioridad extrae por prioridad, no por llegada <u>salvo desempate</u>.",
+            "**Montículo binario**: raíz O(1); insertar/extraer O(log n). <u>No es un vector ordenado</u>."
           ]
         },
         {
           "title": "Árboles",
           "lines": [
-            "ABB: menores a la izquierda; mayores a la derecha (política de duplicados aparte).",
-            "Preorden: raíz antes; inorden: raíz entre subárboles; postorden: raíz después.",
-            "AVL: diferencia de alturas de hasta 1 en cada nodo.",
-            "B/B+: equilibrados, optimizados para almacenamiento; en B+ los datos o referencias se sitúan en hojas. Trie: claves por prefijos."
+            "**ABB**: menores a la izquierda; mayores a la derecha (política de duplicados aparte).",
+            "**Preorden**: raíz antes; **inorden**: raíz entre subárboles; **postorden**: raíz después.",
+            "**AVL**: diferencia de alturas de hasta 1 en cada nodo.",
+            "**B/B+**: equilibrados, optimizados para almacenamiento; en B+ los datos o referencias se sitúan en hojas. Trie: claves por prefijos."
           ]
         },
         {
           "title": "Grafos",
           "lines": [
-            "Lista de adyacencia: O(V + E); matriz: O(V²) y consulta directa de arista.",
-            "BFS usa cola y halla caminos mínimos por número de aristas (grafos sin pesos); DFS usa pila o recursión.",
+            "**Lista de adyacencia**: O(V + E); **matriz**: O(V²) y consulta directa de arista.",
+            "**BFS** usa cola y halla caminos mínimos por número de aristas (grafos sin pesos); DFS usa pila o recursión.",
             "Dijkstra exige pesos no negativos; Kruskal y Prim buscan un árbol de expansión mínima."
           ]
         },
         {
           "title": "Hash",
           "lines": [
-            "Colisión: distintas claves llegan a la misma posición. Encadenamiento: cubeta con colección.",
-            "Sondeo lineal: sigue por posiciones consecutivas dando la vuelta si hace falta.",
-            "Buen reparto y carga controlada: búsqueda típica O(1); peor caso O(n)."
+            "**Colisión**: distintas claves llegan a la misma posición. Encadenamiento: cubeta con colección.",
+            "**Sondeo lineal**: sigue por posiciones consecutivas dando la vuelta si hace falta.",
+            "**Buen reparto y carga controlada**: búsqueda típica O(1); peor caso O(n)."
           ]
         },
         {
           "title": "Direcciones y registros",
           "lines": [
-            "Array: base + índice × tamaño, numerando desde cero.",
-            "Matriz por filas: (fila × columnas + columna) × tamaño; por columnas: (columna × filas + fila) × tamaño.",
-            "Registro fijo: cabecera + índice × longitud de registro."
+            "**Array**: base + índice × tamaño, numerando desde cero.",
+            "**Matriz por filas**: (fila × columnas + columna) × tamaño; **por columnas**: (columna × filas + fila) × tamaño.",
+            "**Registro fijo**: cabecera + índice × longitud de registro."
           ]
         }
       ]
@@ -62,32 +62,32 @@
         {
           "title": "Búsqueda y complejidad",
           "lines": [
-            "Binaria: vector ordenado, O(log n); lineal: no exige orden, O(n).",
-            "O: cota superior; Ω: inferior; Θ: ajustada. Indica el caso analizado.",
+            "**Binaria**: vector ordenado, O(log n); **lineal**: no exige orden, O(n).",
+            "**O**: cota superior; **Ω**: inferior; **Θ**: ajustada. Indica el caso analizado.",
             "Un bucle que duplica el índice positivo hasta n itera Θ(log n)."
           ]
         },
         {
           "title": "Ordenación",
           "lines": [
-            "Inserción usual: estable, útil con entrada casi ordenada. Selección usual: pocos intercambios, no estable.",
-            "Mezcla: Θ(n log n), estable con desempate adecuado. Quicksort: media Θ(n log n), peor Θ(n²).",
-            "Heapsort: O(n log n) en peor caso.",
-            "Burbuja: intercambia adyacentes; suele ser estable. Counting/radix no se basan exclusivamente en comparar claves."
+            "**Inserción usual**: estable, útil con entrada casi ordenada. Selección usual: pocos intercambios, no estable.",
+            "**Mezcla**: Θ(n log n), estable con desempate adecuado. Quicksort: media Θ(n log n), peor Θ(n²).",
+            "**Heapsort**: O(n log n) en peor caso.",
+            "**Burbuja**: intercambia adyacentes; suele ser estable. Counting/radix no se basan exclusivamente en comparar claves."
           ]
         },
         {
           "title": "Diseño y comprobación",
           "lines": [
-            "Recursión: caso base y avance hacia él. Divide y vencerás: dividir, resolver, combinar.",
-            "Voraz: decisión local, sin garantía general de óptimo. Dinámica: reutiliza subproblemas.",
+            "**Recursión**: caso base y avance hacia él. Divide y vencerás: dividir, resolver, combinar.",
+            "**Voraz**: decisión local, sin garantía general de óptimo. Dinámica: reutiliza subproblemas.",
             "Probar vacío, extremos y duplicados."
           ]
         },
         {
           "title": "Organización de ficheros",
           "lines": [
-            "Secuencial: recorrer; directa: buscar por dirección/clave; indexada: usar el índice.",
+            "**Secuencial**: recorrer; **directa**: buscar por dirección/clave; **indexada**: usar el índice.",
             "Sin metadatos ni registros partidos: ⌊bloque/registro⌋ registros por bloque.",
             "4096 B/120 B → 34 por bloque. Para 1000 se necesitan 30 bloques."
           ]
@@ -95,19 +95,19 @@
         {
           "title": "Texto y datos",
           "lines": [
-            "CSV serializa filas y campos; las comillas protegen delimitadores internos. JSON distingue objetos y arrays.",
-            "XML: bien formado no implica válido frente a un esquema.",
+            "**CSV** serializa filas y campos; las comillas protegen delimitadores internos. JSON distingue objetos y arrays.",
+            "**XML**: bien formado <u>no implica válido frente a un esquema</u>.",
             "Extensión y MIME no garantizan formato real.",
-            "ODF: .odt/.ods/.odp; OOXML: .docx/.xlsx/.pptx. PDF/A: conservación documental; UTF-8 no implica formato concreto."
+            "**ODF**: .odt/.ods/.odp; **OOXML**: .docx/.xlsx/.pptx. PDF/A: conservación documental; UTF-8 <u>no implica formato concreto</u>."
           ]
         },
         {
           "title": "Medios y compresión",
           "lines": [
-            "PNG sin pérdida; JPEG habitual con pérdida; GIF indexa colores; SVG es vectorial.",
-            "Códec codifica; contenedor agrupa pistas. MP4 no es códec, H.264 sí.",
-            "ZIP empaqueta y puede comprimir; TAR agrupa y se puede combinar con gzip.",
-            "ELF: ejecutables Unix/Linux; PE: Windows; APK: Android. PEM/DER: codificaciones de certificados; GeoJSON: datos geográficos."
+            "**PNG** sin pérdida; JPEG habitual con pérdida; GIF indexa colores; SVG es vectorial.",
+            "Códec codifica; contenedor agrupa pistas. MP4 <u>no es códec</u>, H.264 sí.",
+            "**ZIP** empaqueta y puede comprimir; TAR agrupa y se puede combinar con gzip.",
+            "**ELF**: ejecutables Unix/Linux; **PE**: Windows; **APK**: Android. PEM/DER: codificaciones de certificados; GeoJSON: datos geográficos."
           ]
         }
       ]

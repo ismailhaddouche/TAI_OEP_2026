@@ -8,9 +8,9 @@
         {
           "title": "Portal, sede y PAGe",
           "lines": [
-            "Portal: informa y facilita acceso. Sede: dirección oficial con responsabilidad sobre integridad, veracidad y actualización.",
-            "Punto de Acceso General (PAGe): facilita el acceso a información, servicios y sedes.",
-            "Sede: certificado de sitio web o medio equivalente; titularidad y contacto, fecha/hora oficial, sistemas de identificación, registro y verificación de documentos."
+            "**Portal**: informa y facilita acceso. Sede: dirección oficial con responsabilidad sobre integridad, veracidad y actualización.",
+            "**Punto de Acceso General (PAGe)**: facilita el acceso a información, servicios y sedes.",
+            "**Sede**: certificado de sitio web o medio equivalente; titularidad y contacto, fecha/hora oficial, sistemas de identificación, registro y verificación de documentos."
           ]
         },
         {
@@ -23,30 +23,30 @@
         {
           "title": "Cl@ve, certificado y firma",
           "lines": [
-            "Cl@ve ofrece sistemas concertados de identificación; identificarse no implica firmar.",
+            "Cl@ve ofrece sistemas concertados de identificación; identificarse <u>no implica firmar</u>.",
             "Cl@ve Firma es firma en la nube en los supuestos habilitados. Certificado y DNIe son otros medios admitidos.",
-            "Cl@ve Móvil y Cl@ve Permanente: identificación; registro básico o avanzado condiciona servicios. Cl@ve Firma requiere el nivel de registro exigido."
+            "**Cl@ve Móvil y Cl@ve Permanente**: identificación; registro básico o avanzado condiciona servicios. Cl@ve Firma requiere el nivel de registro exigido."
           ]
         },
         {
           "title": "Validación y portafirmas",
           "lines": [
-            "@firma: validación de certificados y firmas. VALIDe: permite verificar firmas y certificados.",
-            "AutoFirma: aplicación cliente para firmar. Portafirmas: gestiona el circuito de firmas."
+            "**@firma**: validación de certificados y firmas. VALIDe: permite verificar firmas y certificados.",
+            "**AutoFirma**: aplicación cliente para firmar. Portafirmas: gestiona el circuito de firmas."
           ]
         },
         {
           "title": "Registro e interconexión",
           "lines": [
-            "REG-AGE: recepción de escritos y solicitudes. GEISER y ORVE: aplicaciones de registro.",
-            "SIR transporta los asientos. SICRES 4.0 define su modelo de intercambio."
+            "**REG-AGE**: recepción de escritos y solicitudes. GEISER y ORVE: aplicaciones de registro.",
+            "**SIR** transporta los asientos. SICRES 4.0 define su modelo de intercambio."
           ]
         },
         {
           "title": "Canales y representación",
           "lines": [
             "Asistencia presencial, electrónica o telefónica según el servicio; oficinas de asistencia apoyan en digitalización y registro.",
-            "REA: poderes inscritos. Representa: verificación de la habilitación de profesionales que representan a terceros.",
+            "**REA**: poderes inscritos. Representa: verificación de la habilitación de profesionales que representan a terceros.",
             "Registro de funcionarios habilitados (RFH): acreditar habilitación para identificación, firma asistida y copias auténticas según competencias."
           ]
         }
@@ -58,8 +58,8 @@
         {
           "title": "Intermediación de datos",
           "lines": [
-            "PID permite consultar datos de otras Administraciones cuando procede, evitando solicitar al ciudadano documentos ya disponibles.",
-            "SCSP facilita el intercambio de datos y certificados; no equivale a un registro de entrada."
+            "**PID** permite consultar datos de otras Administraciones cuando procede, evitando solicitar al ciudadano documentos ya disponibles.",
+            "SCSP facilita el intercambio de datos y certificados; <u>no equivale a un registro de entrada</u>."
           ]
         },
         {
@@ -72,23 +72,23 @@
         {
           "title": "Directorios y conectividad",
           "lines": [
-            "DIR3 codifica unidades, organismos y oficinas. SIA inventaría procedimientos y servicios.",
+            "**DIR3** codifica unidades, organismos y oficinas. SIA inventaría procedimientos y servicios.",
             "Red SARA conecta Administraciones y servicios comunes: es infraestructura de comunicaciones.",
-            "TESTA: red transeuropea de servicios administrativos. Hora oficial: sincronización con el Real Instituto y Observatorio de la Armada."
+            "**TESTA**: red transeuropea de servicios administrativos. Hora oficial: sincronización con el Real Instituto y Observatorio de la Armada."
           ]
         },
         {
           "title": "Documento y archivo",
           "lines": [
-            "InSide gestiona documentos y expedientes conforme al ENI; G-InSide genera estructuras interoperables.",
+            "**InSide** gestiona documentos y expedientes conforme al ENI; G-InSide genera estructuras interoperables.",
             "Archive apoya conservación y archivo de expedientes finalizados."
           ]
         },
         {
           "title": "Facturas y reutilización",
           "lines": [
-            "FACe: punto general de entrada de facturas a Administraciones adheridas; no es registro general.",
-            "CTT (Centro de Transferencia de Tecnología): reutiliza soluciones; datos.gob.es: localiza información pública reutilizable."
+            "**FACe**: punto general de entrada de facturas a Administraciones adheridas; <u>no es registro general</u>.",
+            "CTT (Centro de Transferencia de Tecnología): reutiliza soluciones; **datos.gob.es**: localiza información pública reutilizable."
           ]
         },
         {
@@ -96,7 +96,7 @@
           "lines": [
             "El Consejo Rector de la AEAD propone. La Comisión de Estrategia TIC declara la transversalidad.",
             "Su uso es obligatorio y sustitutivo en el ámbito correspondiente, con las excepciones previstas.",
-            "AEAD: Agencia Estatal de Administración Digital. Servicios de tramitación: ACCEDA; atención: 060."
+            "**AEAD**: Agencia Estatal de Administración Digital. Servicios de tramitación: ACCEDA; **atención**: 060."
           ]
         }
       ]

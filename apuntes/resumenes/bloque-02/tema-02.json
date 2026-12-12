@@ -9,14 +9,14 @@
           "title": "Interfaz, conector y protocolo",
           "lines": [
             "El conector define la forma; la interfaz, el enlace; el protocolo, las reglas de intercambio.",
-            "USB-C no garantiza USB4, vídeo ni una potencia concreta. Dependen de puerto, cable y equipo.",
-            "USB 2.0: 480 Mbit/s; USB 3.2 Gen 2: 10 Gbit/s; Thunderbolt 4: 40 Gbit/s. Bluetooth/BLE: corto alcance."
+            "USB-C <u>no garantiza USB4</u>, vídeo ni una potencia concreta. Dependen de puerto, cable y equipo.",
+            "**USB 2.0**: 480 Mbit/s; **USB 3.2 Gen 2**: 10 Gbit/s; **Thunderbolt 4**: 40 Gbit/s. Bluetooth/BLE: corto alcance."
           ]
         },
         {
           "title": "Gestión de dispositivos",
           "lines": [
-            "Controlador físico: electrónica. Driver: software del sistema operativo.",
+            "**Controlador físico**: electrónica. Driver: software del sistema operativo.",
             "Búfer absorbe diferencias de ritmo; caché reutiliza datos; spool encola trabajos.",
             "Plug and Play detecta y configura; puede requerir un driver compatible."
           ]
@@ -24,34 +24,34 @@
         {
           "title": "Impresión",
           "lines": [
-            "Láser: carga, exposición, revelado, transferencia y fijación con calor/presión.",
-            "Inyección: tinta. Impacto: permite formularios multicopia.",
+            "**Láser**: carga, exposición, revelado, transferencia y fijación con calor/presión.",
+            "**Inyección**: tinta. Impacto: permite formularios multicopia.",
             "ppp mide resolución; ppm, velocidad. PCL y PostScript describen páginas; IPP permite imprimir en red."
           ]
         },
         {
           "title": "HDD frente a SSD",
           "lines": [
-            "HDD: búsqueda mecánica, latencia rotacional y transferencia; a 6 000 rpm, latencia media ideal de 5 ms.",
-            "SSD: NAND, controlador y FTL; TRIM indica bloques lógicos que ya no se usan.",
-            "TBW y DWPD expresan resistencia de escritura; SMART ayuda a diagnosticar.",
-            "NAND: SLC 1 bit/celda; MLC 2, TLC 3, QLC 4. Más bits por celda suelen reducir resistencia."
+            "**HDD**: búsqueda mecánica, latencia rotacional y transferencia; a 6 000 rpm, latencia media ideal de [[5 ms]].",
+            "**SSD**: NAND, controlador y FTL; TRIM indica bloques lógicos que ya no se usan.",
+            "**TBW** y DWPD expresan resistencia de escritura; SMART ayuda a diagnosticar.",
+            "**NAND**: SLC [[1 bit]]/celda; MLC 2, TLC 3, QLC 4. Más bits por celda suelen reducir resistencia."
           ]
         },
         {
           "title": "Interfaces y organización",
           "lines": [
-            "M.2 nombra el formato, no garantiza el protocolo; NVMe suele usar PCIe.",
+            "M.2 nombra el formato, <u>no garantiza el protocolo</u>; NVMe suele usar PCIe.",
             "Partición, volumen y sistema de archivos son conceptos distintos.",
-            "MBR con sectores de 512 B y 32 bits direcciona hasta 2 TiB; GPT evita esa limitación clásica."
+            "MBR con sectores de 512 B y [[32 bits]] direcciona hasta [[2 TiB]]; GPT evita esa limitación clásica."
           ]
         },
         {
           "title": "Local o compartido",
           "lines": [
-            "DAS: conexión directa; NAS: archivos (SMB/NFS); SAN: bloques (p. ej., iSCSI).",
-            "Cinta: acceso secuencial; flash y disco permiten acceso directo por bloques.",
-            "CD ≈ 700 MB; DVD monocapa 4,7 GB; Blu-ray monocapa 25 GB. LTO: cinta de archivo."
+            "**DAS**: conexión directa; **NAS**: archivos (SMB/NFS); **SAN**: bloques (p. ej., iSCSI).",
+            "**Cinta**: acceso secuencial; flash y disco permiten acceso directo por bloques.",
+            "CD ≈ 700 MB; DVD monocapa 4,7 GB; **Blu-ray monocapa 25 GB. LTO**: cinta de archivo."
           ]
         }
       ]
@@ -63,26 +63,26 @@
           "title": "RAID de un vistazo",
           "lines": [
             "Con n discos equivalentes de capacidad C: RAID 0 = nC, sin tolerancia; RAID 1 (espejo completo) = C.",
-            "RAID 5 = (n − 1)C, tolera 1 fallo; RAID 6 = (n − 2)C, tolera 2.",
-            "RAID 10 por parejas = nC/2: admite varios fallos si no se pierde una pareja completa.",
-            "RAID 4: paridad dedicada; RAID 5: distribuida. JBOD: discos independientes o concatenados, sin redundancia intrínseca."
+            "**RAID** 5 = (n − 1)C, tolera 1 fallo; RAID 6 = (n − 2)C, tolera 2.",
+            "**RAID** 10 por parejas = nC/2: admite varios fallos si no se pierde una pareja completa.",
+            "**RAID 4**: paridad dedicada; **RAID 5**: distribuida. JBOD: discos independientes o concatenados, sin redundancia intrínseca."
           ]
         },
         {
           "title": "Reconstrucción",
           "lines": [
-            "Paridad simple: XOR. Si se pierde B y quedan A y P, B = A XOR P.",
-            "Hot spare: disco de reserva; hot swap: sustitución en caliente.",
-            "RAID no sustituye la copia de seguridad."
+            "**Paridad simple**: XOR. Si se pierde B y quedan A y P, B = A XOR P.",
+            "**Hot spare**: disco de reserva; **hot swap**: sustitución en caliente.",
+            "RAID <u>no sustituye la copia de seguridad</u>."
           ]
         },
         {
           "title": "Pantallas",
           "lines": [
             "Densidad (PPI) = diagonal en píxeles ÷ diagonal en pulgadas. Hz mide refresco, no tiempo de respuesta.",
-            "1080p: progresivo; 1080i: entrelazado. LCD usa retroiluminación; OLED es autoemisivo.",
-            "VGA es analógico; HDMI y DisplayPort, digitales.",
-            "HD: 1280×720; Full HD: 1920×1080; UHD: 3840×2160. IPS/TN/VA son tecnologías de panel LCD."
+            "**1080p**: progresivo; **1080i**: entrelazado. LCD usa retroiluminación; OLED es autoemisivo.",
+            "**VGA** es analógico; HDMI y DisplayPort, digitales.",
+            "**HD**: 1280×720; **Full HD**: 1920×1080; **UHD**: 3840×2160. IPS/TN/VA son tecnologías de panel LCD."
           ]
         },
         {
@@ -90,13 +90,13 @@
           "lines": [
             "Píxeles por eje = pulgadas × ppp. Tamaño sin compresión, cabeceras ni relleno = píxeles × bits/píxel ÷ 8.",
             "Duplicar los ppp en ambos ejes cuadruplica el tamaño a igual profundidad.",
-            "ADF alimenta hojas; dúplex captura caras; OCR obtiene texto a partir de imagen."
+            "**ADF** alimenta hojas; dúplex captura caras; OCR obtiene texto a partir de imagen."
           ]
         },
         {
           "title": "Formatos y captura",
           "lines": [
-            "JPEG habitual comprime con pérdida; PNG sin pérdida; TIFF se usa en flujos de archivo.",
+            "**JPEG** habitual comprime con pérdida; PNG sin pérdida; TIFF se usa en flujos de archivo.",
             "Resolución interpolada no recupera detalle óptico.",
             "Una pantalla táctil añade entrada a la visualización."
           ]
@@ -105,9 +105,9 @@
           "title": "Videoconferencia",
           "lines": [
             "Cámara, micrófono, altavoces y códec. La cancelación de eco evita recapturar el audio reproducido.",
-            "RTP transporta medios; RTCP informa de la sesión; WebRTC integra comunicación en tiempo real.",
+            "**RTP** transporta medios; RTCP informa de la sesión; WebRTC integra comunicación en tiempo real.",
             "Importan latencia, pérdidas y fluctuación del retardo.",
-            "SIP señaliza sesiones; H.323 es otra familia. STUN/TURN/ICE ayudan a establecer comunicación a través de NAT."
+            "**SIP** señaliza sesiones; H.323 es otra familia. STUN/TURN/ICE ayudan a establecer comunicación a través de NAT."
           ]
         }
       ]
