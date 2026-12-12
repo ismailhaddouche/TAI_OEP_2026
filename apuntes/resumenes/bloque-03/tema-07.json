@@ -101,7 +101,7 @@
             "El servidor aplica acceso, validación y persistencia. PHP puede acceder a bases de datos mediante PDO y consultas parametrizadas.",
             "Serializa formatos según contrato y escapa la salida según el contexto.",
             "Las comprobaciones del navegador mejoran la experiencia, no sustituyen controles del servidor.",
-            "PWA: manifest + service worker; Flutter (Dart), React Native, Ionic y .NET MAUI: desarrollo multiplataforma. PHP: $variable, -> acceso a miembro."
+            "PWA: manifest y service worker (offline/caché cuando procede). Flutter/Dart, React Native, Ionic, .NET MAUI: multiplataforma. PHP: $variable, -> miembro."
           ]
         }
       ]
