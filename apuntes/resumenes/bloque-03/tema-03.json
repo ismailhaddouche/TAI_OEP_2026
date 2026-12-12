@@ -28,7 +28,7 @@
             "NULL no se prueba con = NULL: usa IS NULL. WHERE solo acepta TRUE, no UNKNOWN.",
             "COUNT(*) cuenta filas; COUNT(columna) solo cuenta valores no nulos.",
             "En un LEFT JOIN, cuenta una columna derecha no nula en origen para obtener cero sin coincidencias.",
-            "COALESCE: primer no nulo; Oracle NVL(a,b): b si a es NULL. AVG/SUM ignoran NULL; COUNT(*) cuenta todas las filas."
+            "COALESCE: primer no nulo; Oracle NVL(a,b): b si a es NULL. AVG y SUM ignoran NULL."
           ]
         },
         {
