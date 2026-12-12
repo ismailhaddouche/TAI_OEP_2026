@@ -8,10 +8,9 @@
         {
           "title": "Clases de aprendizaje",
           "lines": [
-            "Supervisado: ejemplos etiquetados. Clasificación predice clases; regresión, valores.",
-            "No supervisado: descubre estructura; autosupervisado: objetivos obtenidos de los datos.",
-            "Refuerzo: acciones guiadas por recompensas.",
-            "**Árbol de decisión**, k-NN y SVM: clasificación/regresión; k-means: agrupación; PCA: reducción dimensional. Sistema experto: reglas + motor de inferencia."
+            "**Supervisado**: etiquetas; clasificación (clases), regresión (valores). k-NN, SVM, árboles de decisión.",
+            "**No supervisado**: k-means (grupos), PCA (reducción dimensional). Autosupervisado: objetivos de los propios datos.",
+            "Refuerzo: acciones y recompensas. Sistema experto: reglas + motor de inferencia."
           ]
         },
         {
@@ -25,10 +24,9 @@
         {
           "title": "Métricas",
           "lines": [
-            "Exactitud: aciertos sobre el total. Precisión: aciertos entre los positivos predichos. Sensibilidad: positivos detectados entre los reales.",
-            "F1 es la media armónica de precisión y sensibilidad.",
-            "Con clase positiva rara, alta exactitud puede ocultar un mal detector.",
-            "VP, FP, FN, VN. Precisión = VP/(VP+FP); sensibilidad = VP/(VP+FN); especificidad = VN/(VN+FP). MAE/RMSE: error de regresión."
+            "Exactitud = aciertos/total. Precisión = VP/(VP+FP); sensibilidad = VP/(VP+FN); especificidad = VN/(VN+FP).",
+            "F1: media armónica de precisión y sensibilidad. MAE/RMSE: error de regresión.",
+            "Con clases desequilibradas, la exactitud puede ocultar un mal detector."
           ]
         },
         {
@@ -51,10 +49,9 @@
         {
           "title": "Adaptación y herramientas",
           "lines": [
-            "Las instrucciones cambian el contexto; ajuste fino modifica parámetros; RAG añade información recuperada al contexto.",
-            "Un agente usa herramientas y selecciona pasos; necesita permisos, límites y verificación.",
-            "Recuperar fuentes no elimina los errores.",
-            "**MCP**: protocolo cliente-servidor para exponer herramientas, recursos y prompts. PyTorch/TensorFlow: redes; scikit-learn: ML; Ollama: ejecución local."
+            "Prompt: contexto; ajuste fino: parámetros; RAG: recuperación de información para el contexto.",
+            "Agente: herramientas, pasos, permisos y verificación; recuperar fuentes no elimina errores.",
+            "MCP: protocolo cliente-servidor (herramientas, recursos, prompts). PyTorch/TensorFlow: redes; scikit-learn: ML; Ollama: ejecución local."
           ]
         }
       ]
