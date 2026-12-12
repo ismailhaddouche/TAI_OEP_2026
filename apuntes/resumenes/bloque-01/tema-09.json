@@ -87,9 +87,8 @@
         {
           "title": "Facturas y reutilización",
           "lines": [
-            "FACe recibe facturas electrónicas dirigidas a las Administraciones adheridas. No es el registro general.",
-            "CTT facilita reutilizar soluciones; datos.gob.es facilita localizar información pública reutilizable.",
-            "FACe: punto general de entrada de facturas; CTT: Centro de Transferencia de Tecnología. Reutilización no equivale a intermediación de datos."
+            "FACe: punto general de entrada de facturas a Administraciones adheridas; no es registro general.",
+            "CTT (Centro de Transferencia de Tecnología): reutiliza soluciones; datos.gob.es: localiza información pública reutilizable."
           ]
         },
         {
