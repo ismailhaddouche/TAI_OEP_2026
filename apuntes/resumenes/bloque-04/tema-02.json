@@ -26,7 +26,8 @@
           "lines": [
             "3-2-1: tres copias, dos soportes, una fuera de la ubicación principal.",
             "Prueba restauraciones; protege e inventaría las copias.",
-            "Snapshot, RAID y replicación no sustituyen por sí solos a una copia independiente."
+            "Snapshot, RAID y replicación no sustituyen por sí solos a una copia independiente.",
+            "Copia lógica: objetos y datos exportados; física: archivos o bloques. Inmutable: impide modificaciones según retención. RPO ≠ periodo de retención."
           ]
         },
         {
@@ -50,7 +51,8 @@
           "lines": [
             "Índices ayudan a ciertas consultas, pero añaden coste de escritura.",
             "Los planes de ejecución permiten localizar operaciones de mayor coste.",
-            "Separar usuarios y funciones limita privilegios administrativos."
+            "Separar usuarios y funciones limita privilegios administrativos.",
+            "EXPLAIN: plan estimado; EXPLAIN ANALYZE: ejecuta y mide en motores compatibles. Oracle: AWR; PostgreSQL: pg_stat_activity. Roles, cuotas y auditoría."
           ]
         }
       ]
@@ -63,7 +65,8 @@
           "lines": [
             "DAS: conectado directamente; NAS: acceso a archivos (SMB, NFS).",
             "SAN: acceso a almacenamiento de bloques (Fibre Channel, iSCSI).",
-            "Objetos: API, identificadores y metadatos; no equivale a un disco local."
+            "Objetos: API, identificadores y metadatos; no equivale a un disco local.",
+            "Objetos: S3 y compatibles; LVM agrupa volúmenes en Linux. Fibre Channel e iSCSI transportan bloques; NFS/SMB archivos."
           ]
         },
         {
@@ -79,7 +82,8 @@
           "lines": [
             "Hipervisor tipo 1: se ejecuta sobre el equipo; tipo 2: sobre un SO anfitrión.",
             "Una VM dispone de CPU, RAM, red y disco virtuales y arranca su propio núcleo.",
-            "La virtualización separa recursos; no elimina la dependencia del anfitrión."
+            "La virtualización separa recursos; no elimina la dependencia del anfitrión.",
+            "Tipo 1: ESXi, Hyper-V, Xen; tipo 2: VirtualBox, VMware Workstation. KVM integra hipervisor en Linux. VT-x/AMD-V: asistencia hardware."
           ]
         },
         {
@@ -95,7 +99,8 @@
           "lines": [
             "Migración en vivo traslada una VM en ejecución entre anfitriones compatibles.",
             "Alta disponibilidad permite recuperar servicio ante fallos; no sustituye un plan de desastre.",
-            "Una conmutación por error no es lo mismo que una migración planificada."
+            "Una conmutación por error no es lo mismo que una migración planificada.",
+            "vMotion (VMware), Live Migration (Hyper-V); HA reinicia o conmuta ante fallo. Fault tolerance busca continuidad con redundancia adicional."
           ]
         },
         {
@@ -103,7 +108,8 @@
           "lines": [
             "VDI: un escritorio se ejecuta en una VM; la pantalla llega al cliente por red.",
             "RDS: varios usuarios pueden compartir un servidor mediante sesiones aisladas.",
-            "Escritorio persistente conserva personalizaciones; no persistente parte de una imagen."
+            "Escritorio persistente conserva personalizaciones; no persistente parte de una imagen.",
+            "Citrix Virtual Apps and Desktops, Azure Virtual Desktop, RDS; RDP transporta escritorio. VDI ≠ contenedor: Docker comparte núcleo; Kubernetes orquesta pods."
           ]
         }
       ]
