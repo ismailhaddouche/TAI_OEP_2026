@@ -10,7 +10,8 @@
           "lines": [
             "Confidencialidad: solo acceso autorizado; integridad: evitar alteración indebida; disponibilidad: servicio accesible.",
             "Amenaza puede aprovechar vulnerabilidad y causar impacto sobre un activo.",
-            "Clasifica riesgo y aplica controles preventivos, de detección y de recuperación."
+            "Clasifica riesgo y aplica controles preventivos, de detección y de recuperación.",
+            "ISO/IEC 27001: SGSI y requisitos; 27002: controles. MAGERIT: metodología de análisis de riesgos; PILAR: herramienta."
           ]
         },
         {
@@ -18,7 +19,8 @@
           "lines": [
             "Autenticar: comprobar identidad; autorizar: decidir acciones permitidas; auditar: registrar.",
             "Mínimo privilegio y separación de funciones limitan el daño.",
-            "MFA exige factores de categorías distintas, no dos contraseñas."
+            "MFA exige factores de categorías distintas, no dos contraseñas.",
+            "DAC: propietario; MAC: etiquetas y política central; RBAC: roles; ABAC: atributos. SSO: autenticación única."
           ]
         },
         {
@@ -26,7 +28,8 @@
           "lines": [
             "Simétrica: clave secreta compartida; AES cifra datos eficientemente.",
             "Asimétrica: par pública/privada; se usa para firma, establecimiento de claves o cifrado según el esquema.",
-            "Cifrado híbrido combina establecimiento de clave y cifrado simétrico de los datos."
+            "Cifrado híbrido combina establecimiento de clave y cifrado simétrico de los datos.",
+            "AES: bloques; ChaCha20: flujo; RSA/ECC: clave pública. AES-GCM: cifrado autenticado; Diffie-Hellman acuerda claves, no autentica por sí solo."
           ]
         },
         {
@@ -34,7 +37,8 @@
           "lines": [
             "Hash: huella sin clave; no proporciona confidencialidad ni prueba quién la creó.",
             "HMAC usa una clave compartida para autenticidad e integridad.",
-            "Para contraseñas, función de derivación con sal única y coste; no basta con un hash rápido."
+            "Para contraseñas, función de derivación con sal única y coste; no basta con un hash rápido.",
+            "SHA-256/SHA-3: hash; MD5/SHA-1 no aptos para resistencia moderna a colisiones. Argon2id, bcrypt, scrypt, PBKDF2: derivación de contraseña."
           ]
         },
         {
@@ -50,7 +54,8 @@
           "lines": [
             "CVE identifica vulnerabilidades; CWE clasifica debilidades; CVSS puntúa gravedad.",
             "El orden de corrección también depende de exposición, explotación y valor del activo.",
-            "Respaldo probado, parches y segmentación reducen impacto potencial."
+            "Respaldo probado, parches y segmentación reducen impacto potencial.",
+            "Ransomware: cifra/extorsiona; troyano: aparenta legitimidad; gusano: se propaga; phishing: engaño. CVE identifica, CVSS no mide riesgo contextual completo."
           ]
         }
       ]
@@ -63,7 +68,8 @@
           "lines": [
             "SAI sostiene temporalmente el suministro; grupo electrógeno aporta autonomía más larga.",
             "A/B separa rutas de alimentación; N+1 añade un componente de reserva.",
-            "Tier III: mantenible concurrentemente; Tier IV: tolerante a fallos según su alcance."
+            "Tier III: mantenible concurrentemente; Tier IV: tolerante a fallos según su alcance.",
+            "Tier I: capacidad básica; II: componentes redundantes; III: mantenimiento concurrente; IV: tolerancia a fallos. 2N: dos sistemas completos."
           ]
         },
         {
@@ -87,7 +93,8 @@
           "lines": [
             "TLS protege comunicaciones en tránsito; SSH protege administración remota.",
             "RDP ofrece escritorio remoto; limita exposición y aplica MFA, control de acceso y registro.",
-            "La protección del canal no valida por sí sola el estado del equipo remoto."
+            "La protección del canal no valida por sí sola el estado del equipo remoto.",
+            "SSH 22; HTTPS 443; RDP 3389; VNC habitual 5900. SCP/SFTP sobre SSH; FTPS usa TLS; no son equivalentes."
           ]
         },
         {
@@ -95,7 +102,8 @@
           "lines": [
             "Incidente: interrupción o degradación; problema: causa subyacente; petición: solicitud de servicio.",
             "Detectar y analizar → contener → erradicar → recuperar → aprender.",
-            "Conserva evidencias, documenta decisiones y comunica según el procedimiento."
+            "Conserva evidencias, documenta decisiones y comunica según el procedimiento.",
+            "ITIL: gestión de servicios; SLA: nivel acordado; CMDB: elementos y relaciones. Service desk: punto de contacto."
           ]
         },
         {
