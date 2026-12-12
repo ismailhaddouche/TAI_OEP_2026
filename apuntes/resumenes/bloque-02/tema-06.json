@@ -10,7 +10,8 @@
           "lines": [
             "Supervisado: ejemplos etiquetados. Clasificación predice clases; regresión, valores.",
             "No supervisado: descubre estructura; autosupervisado: objetivos obtenidos de los datos.",
-            "Refuerzo: acciones guiadas por recompensas."
+            "Refuerzo: acciones guiadas por recompensas.",
+            "**Árbol de decisión**, k-NN y SVM: clasificación/regresión; k-means: agrupación; PCA: reducción dimensional. Sistema experto: reglas + motor de inferencia."
           ]
         },
         {
@@ -26,7 +27,8 @@
           "lines": [
             "Exactitud: aciertos sobre el total. Precisión: aciertos entre los positivos predichos. Sensibilidad: positivos detectados entre los reales.",
             "F1 es la media armónica de precisión y sensibilidad.",
-            "Con clase positiva rara, alta exactitud puede ocultar un mal detector."
+            "Con clase positiva rara, alta exactitud puede ocultar un mal detector.",
+            "VP, FP, FN, VN. Precisión = VP/(VP+FP); sensibilidad = VP/(VP+FN); especificidad = VN/(VN+FP). MAE/RMSE: error de regresión."
           ]
         },
         {
@@ -42,7 +44,8 @@
           "lines": [
             "Token no siempre es palabra. Los modelos autorregresivos predicen el siguiente token según el contexto.",
             "Greedy elige el más probable; muestreo introduce variabilidad.",
-            "Cuantizar reduce precisión numérica y memoria; no garantiza la misma calidad."
+            "Cuantizar reduce precisión numérica y memoria; no garantiza la misma calidad.",
+            "**Embedding**: vector numérico de significado o rasgos. Temperatura alta aumenta diversidad; ventana de contexto limita la entrada procesable."
           ]
         },
         {
@@ -50,7 +53,8 @@
           "lines": [
             "Las instrucciones cambian el contexto; ajuste fino modifica parámetros; RAG añade información recuperada al contexto.",
             "Un agente usa herramientas y selecciona pasos; necesita permisos, límites y verificación.",
-            "Recuperar fuentes no elimina los errores."
+            "Recuperar fuentes no elimina los errores.",
+            "**MCP**: protocolo cliente-servidor para exponer herramientas, recursos y prompts. PyTorch/TensorFlow: redes; scikit-learn: ML; Ollama: ejecución local."
           ]
         }
       ]
@@ -71,7 +75,8 @@
           "lines": [
             "Fuentes → integración y calidad → almacén → modelo analítico → cuadros de mando.",
             "ETL transforma antes de cargar; ELT, después.",
-            "Data warehouse integra históricos; data mart focaliza un área."
+            "Data warehouse integra históricos; data mart focaliza un área.",
+            "Data lake: datos de formatos diversos; lakehouse: combina lago y gestión analítica. Power BI, Tableau y Qlik: visualización/BI."
           ]
         },
         {
@@ -95,7 +100,8 @@
           "lines": [
             "OLTP: operaciones breves y concurrentes; OLAP: consultas y agregaciones históricas.",
             "Roll-up agrega; drill-down baja al detalle. Slice fija un valor; dice toma un subconjunto.",
-            "ROLAP: relacional; MOLAP: multidimensional; HOLAP: híbrido."
+            "ROLAP: relacional; MOLAP: multidimensional; HOLAP: híbrido.",
+            "Pivot: gira ejes; drill-through: consulta detalle subyacente. MDX: multidimensional; DAX: expresiones analíticas en modelos tabulares."
           ]
         },
         {
@@ -103,7 +109,8 @@
           "lines": [
             "Batch procesa lotes; streaming, eventos conforme llegan, según las garantías del sistema.",
             "MapReduce transforma en pares, agrupa por clave y aplica reducción.",
-            "Big Data no implica elegir NoSQL por defecto."
+            "Big Data no implica elegir NoSQL por defecto.",
+            "HDFS: almacenamiento distribuido; Hadoop MapReduce: lotes; Spark: procesamiento distribuido; Kafka: flujos de eventos."
           ]
         }
       ]
