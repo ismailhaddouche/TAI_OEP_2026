@@ -26,7 +26,8 @@
           "lines": [
             "ABB: menores a la izquierda; mayores a la derecha (política de duplicados aparte).",
             "Preorden: raíz antes; inorden: raíz entre subárboles; postorden: raíz después.",
-            "AVL: diferencia de alturas de hasta 1 en cada nodo."
+            "AVL: diferencia de alturas de hasta 1 en cada nodo.",
+            "B/B+: equilibrados, optimizados para almacenamiento; en B+ los datos o referencias se sitúan en hojas. Trie: claves por prefijos."
           ]
         },
         {
@@ -71,7 +72,8 @@
           "lines": [
             "Inserción usual: estable, útil con entrada casi ordenada. Selección usual: pocos intercambios, no estable.",
             "Mezcla: Θ(n log n), estable con desempate adecuado. Quicksort: media Θ(n log n), peor Θ(n²).",
-            "Heapsort: O(n log n) en peor caso."
+            "Heapsort: O(n log n) en peor caso.",
+            "Burbuja: intercambia adyacentes; suele ser estable. Counting/radix no se basan exclusivamente en comparar claves."
           ]
         },
         {
@@ -95,7 +97,8 @@
           "lines": [
             "CSV serializa filas y campos; las comillas protegen delimitadores internos. JSON distingue objetos y arrays.",
             "XML: bien formado no implica válido frente a un esquema.",
-            "Extensión y MIME no garantizan formato real."
+            "Extensión y MIME no garantizan formato real.",
+            "ODF: .odt/.ods/.odp; OOXML: .docx/.xlsx/.pptx. PDF/A: conservación documental; UTF-8 no implica formato concreto."
           ]
         },
         {
@@ -103,7 +106,8 @@
           "lines": [
             "PNG sin pérdida; JPEG habitual con pérdida; GIF indexa colores; SVG es vectorial.",
             "Códec codifica; contenedor agrupa pistas. MP4 no es códec, H.264 sí.",
-            "ZIP empaqueta y puede comprimir; TAR agrupa y se puede combinar con gzip."
+            "ZIP empaqueta y puede comprimir; TAR agrupa y se puede combinar con gzip.",
+            "ELF: ejecutables Unix/Linux; PE: Windows; APK: Android. PEM/DER: codificaciones de certificados; GeoJSON: datos geográficos."
           ]
         }
       ]
