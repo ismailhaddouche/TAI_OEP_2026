@@ -10,7 +10,8 @@
           "lines": [
             "Externo: vistas; conceptual: esquema lógico global; interno: almacenamiento físico.",
             "Independencia física: cambiar índices sin cambiar esquema lógico. La lógica protege vistas frente a cambios conceptuales compatibles.",
-            "El SGBD gestiona seguridad, integridad, concurrencia y recuperación."
+            "El SGBD gestiona seguridad, integridad, concurrencia y recuperación.",
+            "Relacionales: Oracle, SQL Server, MySQL, PostgreSQL, SQLite. JDBC/ODBC: interfaces de conexión."
           ]
         },
         {
@@ -18,7 +19,8 @@
           "lines": [
             "Analizador valida; optimizador elige un plan; ejecutor aplica operadores.",
             "Almacenamiento y búfer gestionan páginas; catálogo conserva metadatos.",
-            "Índice B+ favorece rangos; hash, igualdad. El índice tiene coste en escrituras."
+            "Índice B+ favorece rangos; hash, igualdad. El índice tiene coste en escrituras.",
+            "Árbol LSM: escrituras por niveles y compactación; Bloom: descarta ausencias con posibles falsos positivos, no falsos negativos en uso ordinario."
           ]
         },
         {
@@ -26,7 +28,8 @@
           "lines": [
             "Fila/tupla; columna/atributo; grado = atributos; cardinalidad = tuplas.",
             "Candidata: superclave mínima; primaria: candidata elegida; foránea: referencia con integridad.",
-            "Vista ordinaria: consulta guardada. Materializada: conserva resultado según su refresco."
+            "Vista ordinaria: consulta guardada. Materializada: conserva resultado según su refresco.",
+            "MySQL: InnoDB admite transacciones y FK; MyISAM no ofrece esas garantías. PostgreSQL: objeto-relacional."
           ]
         },
         {
@@ -79,7 +82,8 @@
           "lines": [
             "Cassandra usa la clave de partición para agrupar filas y las columnas de clustering para ordenarlas dentro de la partición.",
             "Columnas anchas no son almacenamiento columnar analítico.",
-            "Neo4j: nodos, relaciones y propiedades."
+            "Neo4j: nodos, relaciones y propiedades.",
+            "HBase: columnas anchas; RDF: triples sujeto–predicado–objeto; SPARQL consulta grafos RDF."
           ]
         },
         {
@@ -95,7 +99,8 @@
           "lines": [
             "Ante partición de red, no se puede garantizar simultáneamente consistencia fuerte y disponibilidad según CAP.",
             "Consistencia eventual: sin nuevas escrituras, las réplicas convergen con el tiempo.",
-            "R + W > N garantiza solapamiento con N réplicas fijas; no garantiza por sí solo linealizabilidad."
+            "R + W > N garantiza solapamiento con N réplicas fijas; no garantiza por sí solo linealizabilidad.",
+            "BASE: disponibilidad básica, estado blando y consistencia eventual. Escalar horizontalmente: añadir nodos; verticalmente: ampliar recursos."
           ]
         },
         {
