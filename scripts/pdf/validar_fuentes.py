@@ -4,6 +4,7 @@ import re
 import sys
 from pathlib import Path
 
+from .marcado_resumenes import texto_visible
 from .programa import (
     CARPETAS_BLOQUES, ROMANOS, TEMAS_POR_BLOQUE,
     PRACTICE_COUNT, PREGUNTAS_SUPUESTO,
@@ -65,6 +66,8 @@ def validar_resumen(fuente, identificador):
             exigir(isinstance(lineas, list) and bool(lineas)
                    and all(texto_no_vacio(s) for s in lineas),
                    "Tarjeta sin líneas de contenido válidas")
+            for linea in lineas:
+                exigir(texto_no_vacio(texto_visible(linea)), "Marcado sin texto visible")
 
 
 def validar_supuesto(fuente, solucion, numero):
