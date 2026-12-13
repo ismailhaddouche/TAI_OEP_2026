@@ -104,13 +104,13 @@
     },
     {
       "id": 21,
-      "front": "Herramienta web de Microsoft que permite administrar equipos y servidores Windows desde una interfaz centralizada.",
-      "back": "Windows Admin Center"
+      "front": "Comando de Windows que permite consultar cuentas de usuario, crearlas o modificar sus propiedades en el equipo local o, con la opción adecuada, en un dominio.",
+      "back": "net user"
     },
     {
       "id": 22,
-      "front": "Herramienta gráfica de Windows Server destinada a administrar servidores y agregar o quitar roles y características.",
-      "back": "Server Manager"
+      "front": "Comando de Windows que permite consultar y administrar los recursos compartidos por el equipo local mediante SMB.",
+      "back": "net share"
     },
     {
       "id": 23,
@@ -164,7 +164,7 @@
     },
     {
       "id": 33,
-      "front": "Comando de Unix/Linux que crea cuentas de usuario locales y admite opciones para indicar su grupo, directorio personal y shell.",
+      "front": "Comando de Unix/Linux que crea cuentas de usuario locales; la opción -m crea el directorio personal y -s permite elegir el intérprete de órdenes.",
       "back": "useradd"
     },
     {
@@ -194,7 +194,7 @@
     },
     {
       "id": 39,
-      "front": "Cliente de línea de comandos de Windows Package Manager utilizado para buscar, instalar y actualizar aplicaciones.",
+      "front": "Comando de Windows Package Manager que consulta, instala y actualiza paquetes de aplicaciones desde repositorios configurados.",
       "back": "winget"
     },
     {
@@ -409,8 +409,8 @@
     },
     {
       "id": 82,
-      "front": "Núcleo híbrido utilizado en los sistemas operativos de Apple, entre ellos iOS y macOS.",
-      "back": "XNU"
+      "front": "Comando de Unix/Linux que muestra una instantánea de los procesos y, con las opciones aux, incluye los de todos los usuarios con información detallada.",
+      "back": "ps aux"
     },
     {
       "id": 83,
@@ -419,8 +419,8 @@
     },
     {
       "id": 84,
-      "front": "Modo de restauración de bajo nivel de dispositivos Apple que permite actualizar o reinstalar su firmware.",
-      "back": "DFU"
+      "front": "Cmdlet de PowerShell que recupera las cuentas de usuario locales, sin consultar por sí solo el directorio de un dominio.",
+      "back": "Get-LocalUser"
     },
     {
       "id": 85,
@@ -429,8 +429,8 @@
     },
     {
       "id": 86,
-      "front": "Arquitectura de Android que separa el framework del sistema de las implementaciones específicas de los fabricantes.",
-      "back": "Project Treble"
+      "front": "Cmdlet de PowerShell que ejecuta un bloque de instrucciones en el equipo local o en equipos remotos mediante sesiones y mecanismos de comunicación compatibles.",
+      "back": "Invoke-Command"
     },
     {
       "id": 87,
@@ -439,13 +439,13 @@
     },
     {
       "id": 88,
-      "front": "Comando de Android Debug Bridge que permite consultar los registros del sistema y de las aplicaciones.",
-      "back": "adb logcat"
+      "front": "Comando APT que instala las nuevas versiones disponibles de los paquetes instalados, a diferencia de la actualización de los índices de paquetes.",
+      "back": "apt upgrade"
     },
     {
       "id": 89,
-      "front": "Mecanismo de Android que comprueba criptográficamente la integridad y autenticidad de los componentes del arranque.",
-      "back": "Android Verified Boot"
+      "front": "Comando Unix/Linux que adjunta un sistema de archivos a un punto de montaje dentro de la jerarquía de directorios.",
+      "back": "mount"
     },
     {
       "id": 90,
