@@ -114,7 +114,7 @@
     },
     {
       "id": 23,
-      "front": "Conjunto de atributos de una tabla cuyos valores hacen referencia a una clave de otra tabla o de la misma tabla.",
+      "front": "Conjunto de atributos cuyos valores referencian una clave primaria o única de una relación distinta o de la propia relación.",
       "back": "Clave foránea"
     },
     {
@@ -304,7 +304,7 @@
     },
     {
       "id": 61,
-      "front": "Unidad lógica de trabajo que agrupa operaciones de base de datos y debe ejecutarse respetando las propiedades transaccionales del gestor.",
+      "front": "Unidad lógica de trabajo formada por operaciones que se confirman conjuntamente o se deshacen según las garantías del gestor.",
       "back": "Transacción"
     },
     {
@@ -369,7 +369,7 @@
     },
     {
       "id": 74,
-      "front": "Nivel de aislamiento estándar que impide leer cambios no confirmados de otras transacciones, pero permite lecturas no repetibles y fantasma.",
+      "front": "Nivel de aislamiento SQL que impide lecturas de cambios no confirmados, aunque el estándar permite lecturas no repetibles y fantasma.",
       "back": "READ COMMITTED"
     },
     {
@@ -454,7 +454,7 @@
     },
     {
       "id": 91,
-      "front": "Estructura probabilística que permite descartar con certeza la ausencia de elementos y que puede producir falsos positivos, pero no falsos negativos en su uso estándar.",
+      "front": "Estructura probabilística que permite afirmar que un elemento no está presente cuando responde negativamente, pero puede indicar falsamente que sí está presente.",
       "back": "Filtro de Bloom"
     },
     {
