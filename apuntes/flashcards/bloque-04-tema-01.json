@@ -9,8 +9,8 @@
     },
     {
       "id": 2,
-      "front": "Programa que localiza el núcleo del sistema operativo y lo carga en memoria para comenzar su ejecución.",
-      "back": "Cargador de arranque"
+      "front": "Procedimiento que devuelve un sistema, componente o configuración a una versión anterior cuando una actualización introduce problemas.",
+      "back": "Rollback"
     },
     {
       "id": 3,
@@ -179,8 +179,8 @@
     },
     {
       "id": 36,
-      "front": "Cmdlet del módulo ActiveDirectory de PowerShell que permite recuperar objetos de usuario de un dominio AD DS.",
-      "back": "Get-ADUser"
+      "front": "Tipo de mantenimiento planificado que aplica revisiones, parches y otras medidas antes de que se produzca un fallo.",
+      "back": "Mantenimiento preventivo"
     },
     {
       "id": 37,
@@ -189,8 +189,8 @@
     },
     {
       "id": 38,
-      "front": "Cmdlet de PowerShell que permite ejecutar bloques de instrucciones en uno o varios equipos remotos autorizados.",
-      "back": "Invoke-Command"
+      "front": "Tipo de mantenimiento que utiliza métricas, tendencias y señales de degradación para anticipar la aparición de fallos.",
+      "back": "Mantenimiento predictivo"
     },
     {
       "id": 39,
@@ -264,8 +264,8 @@
     },
     {
       "id": 53,
-      "front": "Comando que consulta cuentas de usuario mediante las fuentes de información configuradas en NSS.",
-      "back": "getent passwd"
+      "front": "Tipo de mantenimiento que actúa después de producirse un fallo para reparar el sistema y recuperar su funcionamiento.",
+      "back": "Mantenimiento correctivo"
     },
     {
       "id": 54,
@@ -309,8 +309,8 @@
     },
     {
       "id": 62,
-      "front": "Comando que indica a systemd que vuelva a leer las definiciones de unidades sin reiniciar automáticamente los servicios.",
-      "back": "systemctl daemon-reload"
+      "front": "Comando de systemd para consultar los mensajes registrados por una unidad o servicio identificado por su nombre.",
+      "back": "journalctl -u UNIDAD"
     },
     {
       "id": 63,
@@ -484,7 +484,7 @@
     },
     {
       "id": 97,
-      "front": "Herramienta de Windows que permite reparar el almacén de componentes de una imagen mediante la opción RestoreHealth.",
+      "front": "Herramienta de administración de imágenes Windows cuyo parámetro /Online /Cleanup-Image /RestoreHealth permite reparar el almacén de componentes del sistema en ejecución.",
       "back": "DISM"
     },
     {
