@@ -64,18 +64,18 @@
     },
     {
       "id": 13,
-      "front": "Elemento HTML que permite incorporar diferentes fuentes de imagen según las características del dispositivo o las condiciones de visualización.",
-      "back": "picture"
+      "front": "Elemento HTML semántico que representa contenido introductorio o ayudas de navegación de una página o sección.",
+      "back": "header"
     },
     {
       "id": 14,
-      "front": "Atributo HTML de una tabla que indica cuántas columnas ocupa una celda determinada.",
-      "back": "colspan"
+      "front": "Elemento HTML que identifica el título de un documento mostrado habitualmente en la pestaña del navegador.",
+      "back": "title"
     },
     {
       "id": 15,
-      "front": "Atributo HTML de una tabla que indica cuántas filas ocupa una celda determinada.",
-      "back": "rowspan"
+      "front": "Elemento HTML semántico que agrupa contenido temáticamente relacionado, normalmente con su propio encabezado.",
+      "back": "section"
     },
     {
       "id": 16,
@@ -89,8 +89,8 @@
     },
     {
       "id": 18,
-      "front": "Atributo HTML de un control que identifica la clave con la que se transmite su valor durante el envío del formulario.",
-      "back": "name"
+      "front": "Elemento HTML semántico que representa el pie de una página o de una sección de contenido.",
+      "back": "footer"
     },
     {
       "id": 19,
@@ -319,8 +319,8 @@
     },
     {
       "id": 64,
-      "front": "Función XPath que devuelve el número de elementos o nodos de una secuencia seleccionada.",
-      "back": "count()"
+      "front": "API de procesamiento XML que utiliza eventos y no requiere cargar todo el árbol documental en memoria.",
+      "back": "SAX"
     },
     {
       "id": 65,
@@ -329,8 +329,8 @@
     },
     {
       "id": 66,
-      "front": "Elemento XSLT que define una regla de transformación que puede aplicarse a nodos coincidentes con un patrón.",
-      "back": "xsl:template"
+      "front": "API de procesamiento XML mediante streaming que permite a la aplicación avanzar de forma explícita por los eventos del documento.",
+      "back": "StAX"
     },
     {
       "id": 67,
@@ -339,8 +339,8 @@
     },
     {
       "id": 68,
-      "front": "Lenguaje de consultas diseñado para recuperar y transformar información representada mediante documentos y modelos XML.",
-      "back": "XQuery"
+      "front": "Framework de desarrollo de interfaces web que proporciona estilos CSS y componentes responsivos reutilizables.",
+      "back": "Bootstrap"
     },
     {
       "id": 69,
@@ -369,18 +369,18 @@
     },
     {
       "id": 74,
-      "front": "API de procesamiento XML que utiliza eventos y no requiere cargar todo el árbol documental en memoria.",
-      "back": "SAX"
+      "front": "Operador JavaScript de igualdad que compara los operandos sin realizar coerciones de tipo propias de la igualdad no estricta.",
+      "back": "==="
     },
     {
       "id": 75,
-      "front": "API de procesamiento XML mediante streaming que permite a la aplicación avanzar de forma explícita por los eventos del documento.",
-      "back": "StAX"
+      "front": "Operador JavaScript que devuelve el operando derecho únicamente cuando el izquierdo es null o undefined.",
+      "back": "??"
     },
     {
       "id": 76,
-      "front": "Framework de desarrollo de interfaces web que proporciona estilos CSS y componentes responsivos reutilizables.",
-      "back": "Bootstrap"
+      "front": "Operador JavaScript que permite acceder a una propiedad o invocar una operación evitando un error cuando la referencia correspondiente es nula o indefinida.",
+      "back": "?."
     },
     {
       "id": 77,
@@ -454,23 +454,23 @@
     },
     {
       "id": 91,
-      "front": "Elemento HTML que identifica el título de un documento mostrado habitualmente en la pestaña del navegador.",
-      "back": "title"
+      "front": "Variable superglobal PHP que contiene parámetros recibidos en la cadena de consulta de una petición HTTP.",
+      "back": "$_GET"
     },
     {
       "id": 92,
-      "front": "Elemento HTML semántico que agrupa contenido temáticamente relacionado, normalmente con su propio encabezado.",
-      "back": "section"
+      "front": "Variable superglobal PHP que contiene datos de formularios enviados mediante POST en los formatos de contenido compatibles.",
+      "back": "$_POST"
     },
     {
       "id": 93,
-      "front": "Elemento HTML semántico que representa contenido introductorio o ayudas de navegación de una página o sección.",
-      "back": "header"
+      "front": "Función PHP utilizada para iniciar una sesión nueva o reanudar una sesión existente mediante su identificador.",
+      "back": "session_start()"
     },
     {
       "id": 94,
-      "front": "Elemento HTML semántico que representa el pie de una página o de una sección de contenido.",
-      "back": "footer"
+      "front": "Extensión PHP que proporciona una interfaz orientada a objetos común para acceder a distintos gestores de bases de datos mediante controladores.",
+      "back": "PDO"
     },
     {
       "id": 95,
