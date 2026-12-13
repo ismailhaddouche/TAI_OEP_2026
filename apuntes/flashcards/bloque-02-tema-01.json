@@ -74,8 +74,8 @@
     },
     {
       "id": 15,
-      "front": "Código que representa cada dígito decimal de un número por separado mediante cuatro bits.",
-      "back": "BCD"
+      "front": "Código decimal codificado en binario cuya variante 8421 representa separadamente cada dígito decimal con cuatro bits.",
+      "back": "BCD (8421)"
     },
     {
       "id": 16,
@@ -114,12 +114,12 @@
     },
     {
       "id": 23,
-      "front": "Codificación de Unicode de longitud variable entre uno y cuatro bytes que conserva la compatibilidad con ASCII.",
+      "front": "Codificación de Unicode que utiliza de uno a cuatro bytes por valor escalar y conserva la compatibilidad con los códigos ASCII de siete bits.",
       "back": "UTF-8"
     },
     {
       "id": 24,
-      "front": "Codificación de Unicode que utiliza una o dos unidades de código de 16 bits para representar un carácter.",
+      "front": "Codificación de Unicode que representa cada valor escalar mediante una unidad de código de 16 bits o un par de sustitutos.",
       "back": "UTF-16"
     },
     {
@@ -139,7 +139,7 @@
     },
     {
       "id": 28,
-      "front": "Proceso que convierte una señal analógica en valores discretos obtenidos a intervalos temporales determinados.",
+      "front": "Proceso de discretización temporal que obtiene el valor instantáneo de una señal a intervalos determinados, antes de cuantificar su amplitud.",
       "back": "Muestreo"
     },
     {
@@ -429,7 +429,7 @@
     },
     {
       "id": 86,
-      "front": "Memoria no volátil reprogramable eléctricamente que permite borrar y escribir información por bloques.",
+      "front": "Memoria no volátil reprogramable eléctricamente que permite borrar bloques y programar unidades de menor tamaño, como páginas en NAND.",
       "back": "Memoria flash"
     },
     {
