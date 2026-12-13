@@ -179,7 +179,7 @@
     },
     {
       "id": 36,
-      "front": "Porcentaje hasta el cual debe poder ampliarse el texto sin pérdida de contenido o funcionalidad según el criterio 1.4.4 de WCAG.",
+      "front": "Porcentaje de ampliación del texto exigido por el criterio WCAG 1.4.4 sin perder contenido ni funcionalidad, salvo sus excepciones previstas.",
       "back": "200 %"
     },
     {
@@ -234,7 +234,7 @@
     },
     {
       "id": 47,
-      "front": "Atributo WAI-ARIA cuyo valor verdadero excluye un elemento y sus descendientes del árbol de accesibilidad.",
+      "front": "Atributo WAI-ARIA cuyo valor true excluye un elemento y sus descendientes del árbol de accesibilidad y que no debe emplearse para ocultar controles enfocables.",
       "back": "aria-hidden"
     },
     {
@@ -309,7 +309,7 @@
     },
     {
       "id": 62,
-      "front": "Modelo de control de acceso que permite a los propietarios autorizados decidir discrecionalmente quién puede acceder a sus recursos.",
+      "front": "Modelo de control de acceso que permite a propietarios u otros sujetos autorizados determinar discrecionalmente quién puede utilizar sus recursos.",
       "back": "DAC"
     },
     {
@@ -449,7 +449,7 @@
     },
     {
       "id": 90,
-      "front": "Atributo de cookie que controla su inclusión en peticiones entre sitios y contribuye a mitigar ataques de falsificación de peticiones.",
+      "front": "Atributo de cookie que controla su inclusión en determinadas solicitudes entre sitios y contribuye a prevenir la falsificación de peticiones entre sitios.",
       "back": "SameSite"
     },
     {
