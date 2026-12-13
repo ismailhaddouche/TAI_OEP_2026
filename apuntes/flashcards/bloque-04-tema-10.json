@@ -1,0 +1,506 @@
+{
+  "id": "IV.10",
+  "title": "Redes locales. Tipología. Técnicas de transmisión. Métodos de acceso. Dispositivos de interconexión.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Red de comunicaciones de alcance limitado que conecta equipos dentro de un edificio, recinto o conjunto próximo de instalaciones.",
+      "back": "LAN"
+    },
+    {
+      "id": 2,
+      "front": "Componente físico o lógico que proporciona a un equipo una interfaz para conectarse a una red de comunicaciones.",
+      "back": "NIC"
+    },
+    {
+      "id": 3,
+      "front": "Topología en la que todos los dispositivos comparten un medio troncal común al que se encuentran conectados.",
+      "back": "Bus"
+    },
+    {
+      "id": 4,
+      "front": "Topología en la que cada estación dispone de un enlace individual hacia un dispositivo central de interconexión.",
+      "back": "Estrella"
+    },
+    {
+      "id": 5,
+      "front": "Topología en la que los nodos se conectan formando un circuito cerrado de enlaces consecutivos.",
+      "back": "Anillo"
+    },
+    {
+      "id": 6,
+      "front": "Topología que organiza los equipos y sus enlaces en una estructura jerárquica de ramas interconectadas.",
+      "back": "Árbol"
+    },
+    {
+      "id": 7,
+      "front": "Topología en la que existe un enlace directo entre cada par de nodos, proporcionando múltiples caminos alternativos.",
+      "back": "Malla completa"
+    },
+    {
+      "id": 8,
+      "front": "Nivel de una arquitectura jerárquica LAN que conecta los dispositivos finales a la infraestructura de comunicaciones.",
+      "back": "Capa de acceso"
+    },
+    {
+      "id": 9,
+      "front": "Nivel de una arquitectura jerárquica LAN que agrega conexiones de acceso y aplica políticas de comunicación y encaminamiento.",
+      "back": "Capa de distribución"
+    },
+    {
+      "id": 10,
+      "front": "Nivel de una arquitectura jerárquica LAN que proporciona transporte troncal de alta capacidad entre bloques de distribución.",
+      "back": "Capa de núcleo"
+    },
+    {
+      "id": 11,
+      "front": "Familia de estándares IEEE destinada a la normalización de redes de área local y metropolitana.",
+      "back": "IEEE 802"
+    },
+    {
+      "id": 12,
+      "front": "Grupo de estándares IEEE que aborda arquitectura de redes, puentes, VLAN, gestión y control de acceso.",
+      "back": "IEEE 802.1"
+    },
+    {
+      "id": 13,
+      "front": "Estándar histórico IEEE que especificaba la subcapa de control de enlace lógico de las redes locales.",
+      "back": "IEEE 802.2"
+    },
+    {
+      "id": 14,
+      "front": "Familia de estándares IEEE que define las tecnologías de Ethernet en las capas física y de acceso al medio.",
+      "back": "IEEE 802.3"
+    },
+    {
+      "id": 15,
+      "front": "Estándar histórico IEEE que definía redes locales con topología física de bus y acceso mediante paso de testigo.",
+      "back": "IEEE 802.4"
+    },
+    {
+      "id": 16,
+      "front": "Estándar histórico IEEE asociado a redes locales de paso de testigo con topología lógica de anillo.",
+      "back": "IEEE 802.5"
+    },
+    {
+      "id": 17,
+      "front": "Estándar histórico IEEE de redes metropolitanas basado en una arquitectura de doble bus con colas distribuidas.",
+      "back": "IEEE 802.6"
+    },
+    {
+      "id": 18,
+      "front": "Familia IEEE de especificaciones de capa física y acceso al medio para redes locales inalámbricas.",
+      "back": "IEEE 802.11"
+    },
+    {
+      "id": 19,
+      "front": "Estándar IEEE que define capas física y de acceso al medio de redes personales inalámbricas de baja velocidad y consumo.",
+      "back": "IEEE 802.15.4"
+    },
+    {
+      "id": 20,
+      "front": "Estándar IEEE asociado a sistemas de acceso inalámbrico de banda ancha como WiMAX.",
+      "back": "IEEE 802.16"
+    },
+    {
+      "id": 21,
+      "front": "Subcapa de enlace IEEE 802 que proporciona una interfaz lógica hacia los protocolos superiores y distingue servicios de enlace.",
+      "back": "LLC"
+    },
+    {
+      "id": 22,
+      "front": "Subcapa de enlace IEEE 802 que regula el acceso al medio y utiliza direcciones físicas para identificar interfaces.",
+      "back": "MAC"
+    },
+    {
+      "id": 23,
+      "front": "Método de transmisión que utiliza señales codificadas directamente en el medio sin trasladarlas necesariamente a una portadora de radiofrecuencia.",
+      "back": "Banda base"
+    },
+    {
+      "id": 24,
+      "front": "Elemento pasivo del cableado estructurado que permite terminar, organizar y conectar los cables fijos de una instalación.",
+      "back": "Panel de parcheo (patch panel)"
+    },
+    {
+      "id": 25,
+      "front": "Cable flexible de corta longitud que permite conectar equipos, tomas de usuario y paneles de parcheo.",
+      "back": "Latiguillo"
+    },
+    {
+      "id": 26,
+      "front": "Tecnología que transmite alimentación eléctrica y datos mediante un mismo cable Ethernet compatible.",
+      "back": "Power over Ethernet (PoE)"
+    },
+    {
+      "id": 27,
+      "front": "Equipo de una instalación PoE que proporciona energía eléctrica a los dispositivos conectados al cable de red.",
+      "back": "PSE"
+    },
+    {
+      "id": 28,
+      "front": "Equipo de una instalación PoE que recibe la alimentación eléctrica a través de su conexión Ethernet.",
+      "back": "PD"
+    },
+    {
+      "id": 29,
+      "front": "Enmienda IEEE histórica que introdujo PoE de tipo 1 con una potencia máxima de 15,4 W en el equipo suministrador.",
+      "back": "IEEE 802.3af"
+    },
+    {
+      "id": 30,
+      "front": "Enmienda IEEE histórica asociada a PoE de tipo 2 con potencia máxima de 30 W en el equipo suministrador.",
+      "back": "IEEE 802.3at"
+    },
+    {
+      "id": 31,
+      "front": "Enmienda IEEE que introdujo PoE de tipos 3 y 4 utilizando los cuatro pares del cableado para alcanzar mayores potencias.",
+      "back": "IEEE 802.3bt"
+    },
+    {
+      "id": 32,
+      "front": "Método de acceso aleatorio en el que las estaciones transmiten sin escuchar previamente y recurren a retransmisiones cuando se producen colisiones.",
+      "back": "ALOHA puro"
+    },
+    {
+      "id": 33,
+      "front": "Variante de ALOHA en la que las transmisiones únicamente pueden comenzar al inicio de intervalos de tiempo sincronizados.",
+      "back": "Slotted ALOHA"
+    },
+    {
+      "id": 34,
+      "front": "Método de acceso al medio en el que las estaciones comprueban si el canal está ocupado antes de comenzar a transmitir.",
+      "back": "CSMA"
+    },
+    {
+      "id": 35,
+      "front": "Método de acceso de Ethernet compartida en semidúplex que escucha el medio y detecta colisiones durante la transmisión.",
+      "back": "CSMA/CD"
+    },
+    {
+      "id": 36,
+      "front": "Método de acceso utilizado por redes Wi-Fi que intenta reducir la probabilidad de colisiones mediante escucha y esperas aleatorias.",
+      "back": "CSMA/CA"
+    },
+    {
+      "id": 37,
+      "front": "Mecanismo de CSMA/CD que determina un intervalo aleatorio de retransmisión cuyo rango aumenta tras colisiones sucesivas.",
+      "back": "Backoff exponencial binario"
+    },
+    {
+      "id": 38,
+      "front": "Método de acceso ordenado en el que únicamente la estación que posee una unidad de control circulante puede transmitir.",
+      "back": "Paso de testigo"
+    },
+    {
+      "id": 39,
+      "front": "Método de acceso en el que un controlador pregunta sucesivamente a las estaciones si tienen datos pendientes de transmisión.",
+      "back": "Polling"
+    },
+    {
+      "id": 40,
+      "front": "Tecnología histórica de LAN sobre fibra óptica que utiliza paso de testigo y dos anillos de sentido contrario a 100 Mbit/s.",
+      "back": "FDDI"
+    },
+    {
+      "id": 41,
+      "front": "Variante Ethernet histórica de 10 Mbit/s sobre cable coaxial grueso con segmentos de hasta 500 metros.",
+      "back": "10BASE5"
+    },
+    {
+      "id": 42,
+      "front": "Variante Ethernet histórica de 10 Mbit/s sobre cable coaxial fino con segmentos de hasta 185 metros.",
+      "back": "10BASE2"
+    },
+    {
+      "id": 43,
+      "front": "Variante Ethernet de 10 Mbit/s que utiliza cable de pares trenzados con enlaces de hasta 100 metros.",
+      "back": "10BASE-T"
+    },
+    {
+      "id": 44,
+      "front": "Variante Fast Ethernet de 100 Mbit/s que utiliza cable de pares trenzados y admite enlaces de hasta 100 metros.",
+      "back": "100BASE-TX"
+    },
+    {
+      "id": 45,
+      "front": "Variante Fast Ethernet de 100 Mbit/s sobre fibra óptica que puede alcanzar dos kilómetros en full-duplex con fibra multimodo.",
+      "back": "100BASE-FX"
+    },
+    {
+      "id": 46,
+      "front": "Variante Gigabit Ethernet que utiliza cuatro pares trenzados de cobre y admite enlaces de hasta 100 metros.",
+      "back": "1000BASE-T"
+    },
+    {
+      "id": 47,
+      "front": "Variante Ethernet de 10 Gbit/s sobre cobre que alcanza 100 metros utilizando cableado de categoría 6A adecuado.",
+      "back": "10GBASE-T"
+    },
+    {
+      "id": 48,
+      "front": "Variante Gigabit Ethernet que utiliza fibra multimodo y señales ópticas de onda corta de aproximadamente 850 nanómetros.",
+      "back": "1000BASE-SX"
+    },
+    {
+      "id": 49,
+      "front": "Variante Gigabit Ethernet sobre fibra que puede alcanzar cinco kilómetros utilizando fibra monomodo.",
+      "back": "1000BASE-LX"
+    },
+    {
+      "id": 50,
+      "front": "Variante Ethernet de 10 Gbit/s sobre fibra monomodo diseñada para alcanzar aproximadamente diez kilómetros.",
+      "back": "10GBASE-LR"
+    },
+    {
+      "id": 51,
+      "front": "Enmienda histórica IEEE que introdujo las especificaciones Fast Ethernet de 100 Mbit/s.",
+      "back": "IEEE 802.3u"
+    },
+    {
+      "id": 52,
+      "front": "Enmienda histórica IEEE que normalizó Gigabit Ethernet sobre cable de pares trenzados de cobre.",
+      "back": "IEEE 802.3ab"
+    },
+    {
+      "id": 53,
+      "front": "Enmienda histórica IEEE que introdujo las especificaciones Ethernet de 10 Gbit/s.",
+      "back": "IEEE 802.3ae"
+    },
+    {
+      "id": 54,
+      "front": "Campo inicial de siete octetos que permite sincronizar al receptor antes del delimitador de inicio de una transmisión Ethernet.",
+      "back": "Preámbulo"
+    },
+    {
+      "id": 55,
+      "front": "Campo Ethernet de un octeto que indica el comienzo de la trama después de la secuencia de sincronización.",
+      "back": "SFD"
+    },
+    {
+      "id": 56,
+      "front": "Campo Ethernet de dos octetos que identifica el protocolo encapsulado cuando su valor corresponde a un tipo de protocolo.",
+      "back": "EtherType"
+    },
+    {
+      "id": 57,
+      "front": "Valor hexadecimal de EtherType que identifica datagramas IPv4 encapsulados en una trama Ethernet.",
+      "back": "0x0800"
+    },
+    {
+      "id": 58,
+      "front": "Valor hexadecimal de EtherType que identifica paquetes del protocolo IPv6 encapsulados en Ethernet.",
+      "back": "0x86DD"
+    },
+    {
+      "id": 59,
+      "front": "Valor hexadecimal de EtherType que identifica mensajes del protocolo de resolución de direcciones IPv4.",
+      "back": "0x0806"
+    },
+    {
+      "id": 60,
+      "front": "Campo final de cuatro octetos de una trama Ethernet que permite detectar errores mediante una comprobación CRC.",
+      "back": "FCS"
+    },
+    {
+      "id": 61,
+      "front": "Longitud mínima en octetos de una trama Ethernet básica, desde la dirección MAC de destino hasta el campo de comprobación de errores.",
+      "back": "64 bytes"
+    },
+    {
+      "id": 62,
+      "front": "Longitud máxima del campo de datos y relleno de una trama Ethernet básica sin extensiones de tamaño.",
+      "back": "1500 bytes"
+    },
+    {
+      "id": 63,
+      "front": "Longitud en bits de una dirección MAC Ethernet convencional utilizada para identificar interfaces de red.",
+      "back": "48 bits"
+    },
+    {
+      "id": 64,
+      "front": "Dirección MAC de difusión que contiene todos sus bits a uno y permite alcanzar a todos los equipos del dominio de difusión.",
+      "back": "FF:FF:FF:FF:FF:FF"
+    },
+    {
+      "id": 65,
+      "front": "Identificador de organización de 24 bits asignado por IEEE y utilizado tradicionalmente en direcciones MAC de administración universal.",
+      "back": "OUI"
+    },
+    {
+      "id": 66,
+      "front": "Dispositivo de capa física que repite señales recibidas hacia otros puertos y mantiene un medio compartido.",
+      "back": "Hub"
+    },
+    {
+      "id": 67,
+      "front": "Dispositivo de capa de enlace que aprende direcciones MAC y reenvía tramas selectivamente entre múltiples puertos.",
+      "back": "Switch"
+    },
+    {
+      "id": 68,
+      "front": "Estructura mantenida por un switch que relaciona direcciones MAC aprendidas con los puertos y VLAN correspondientes.",
+      "back": "Tabla MAC (FDB)"
+    },
+    {
+      "id": 69,
+      "front": "Comportamiento de un switch que reenvía una trama unicast de destino desconocido por los puertos pertinentes de su VLAN, salvo el de entrada.",
+      "back": "Flooding"
+    },
+    {
+      "id": 70,
+      "front": "Técnica de conmutación que recibe una trama completa y permite comprobar su FCS antes de reenviarla.",
+      "back": "Store-and-forward"
+    },
+    {
+      "id": 71,
+      "front": "Técnica de conmutación que comienza a reenviar una trama antes de haber recibido todo su contenido.",
+      "back": "Cut-through"
+    },
+    {
+      "id": 72,
+      "front": "Variante histórica de conmutación que espera recibir los primeros 64 octetos antes de iniciar el reenvío.",
+      "back": "Fragment-free"
+    },
+    {
+      "id": 73,
+      "front": "Conjunto de dispositivos que pueden recibir una trama de difusión emitida por cualquiera de sus integrantes.",
+      "back": "Dominio de broadcast"
+    },
+    {
+      "id": 74,
+      "front": "Segmento lógico en el que las transmisiones simultáneas pueden provocar colisiones cuando se utiliza Ethernet compartida en semidúplex.",
+      "back": "Dominio de colisión"
+    },
+    {
+      "id": 75,
+      "front": "Estándar IEEE que especifica el etiquetado de VLAN en tramas Ethernet y mecanismos relacionados con redes puenteadas.",
+      "back": "IEEE 802.1Q"
+    },
+    {
+      "id": 76,
+      "front": "Puerto de un switch que pertenece normalmente a una única VLAN y transporta hacia el dispositivo final tramas sin etiqueta.",
+      "back": "Puerto de acceso"
+    },
+    {
+      "id": 77,
+      "front": "Puerto o enlace de un switch que permite transportar tráfico de varias VLAN mediante mecanismos de etiquetado.",
+      "back": "Troncal (trunk)"
+    },
+    {
+      "id": 78,
+      "front": "VLAN cuyo tráfico se transmite habitualmente sin etiqueta por un troncal 802.1Q en configuraciones tradicionales de Cisco.",
+      "back": "VLAN nativa"
+    },
+    {
+      "id": 79,
+      "front": "Campo de 12 bits de una etiqueta 802.1Q que identifica la red local virtual a la que pertenece una trama.",
+      "back": "VID"
+    },
+    {
+      "id": 80,
+      "front": "Campo de tres bits de la etiqueta 802.1Q utilizado para expresar la prioridad de tráfico mediante valores de cero a siete.",
+      "back": "PCP"
+    },
+    {
+      "id": 81,
+      "front": "Campo de un bit de la etiqueta 802.1Q que indica la elegibilidad de una trama para su descarte durante congestión.",
+      "back": "DEI"
+    },
+    {
+      "id": 82,
+      "front": "Campo de 16 bits de una etiqueta VLAN que identifica el protocolo de etiquetado y suele contener el valor hexadecimal 0x8100.",
+      "back": "TPID"
+    },
+    {
+      "id": 83,
+      "front": "Protocolo propietario de Cisco que permite distribuir información sobre VLAN entre switches de un mismo dominio administrativo.",
+      "back": "VTP"
+    },
+    {
+      "id": 84,
+      "front": "Protocolo de registro dinámico de VLAN basado en MRP que sucede al mecanismo histórico GVRP.",
+      "back": "MVRP"
+    },
+    {
+      "id": 85,
+      "front": "Interfaz lógica de un switch multicapa que representa una VLAN y puede proporcionar su puerta de enlace IP.",
+      "back": "SVI"
+    },
+    {
+      "id": 86,
+      "front": "Técnica que utiliza subinterfaces etiquetadas de un router conectado a un troncal para encaminar tráfico entre VLAN.",
+      "back": "Router-on-a-stick"
+    },
+    {
+      "id": 87,
+      "front": "Protocolo normalizado por IEEE 802.1AX que permite negociar la agregación de varios enlaces físicos en un enlace lógico.",
+      "back": "LACP"
+    },
+    {
+      "id": 88,
+      "front": "Protocolo de puente que evita bucles de capa de enlace mediante la construcción de una topología lógica en árbol.",
+      "back": "STP"
+    },
+    {
+      "id": 89,
+      "front": "Unidad de datos de control utilizada por los puentes para intercambiar información necesaria para construir el árbol de expansión.",
+      "back": "BPDU"
+    },
+    {
+      "id": 90,
+      "front": "Puente elegido por STP como referencia de la topología por tener el identificador de puente más bajo.",
+      "back": "Root bridge"
+    },
+    {
+      "id": 91,
+      "front": "Puerto de un puente no raíz seleccionado como mejor camino hacia el puente raíz de la topología STP.",
+      "back": "Root port"
+    },
+    {
+      "id": 92,
+      "front": "Puerto de un puente elegido para proporcionar el camino de reenvío correspondiente a un segmento de red en STP.",
+      "back": "Designated port"
+    },
+    {
+      "id": 93,
+      "front": "Versión de Spanning Tree originada en IEEE 802.1w que permite una convergencia más rápida tras cambios de topología.",
+      "back": "RSTP"
+    },
+    {
+      "id": 94,
+      "front": "Variante de Spanning Tree originada en IEEE 802.1s que permite agrupar distintas VLAN en instancias de árbol compartidas.",
+      "back": "MSTP"
+    },
+    {
+      "id": 95,
+      "front": "Variante propietaria de Cisco que mantiene una instancia de Spanning Tree para cada VLAN.",
+      "back": "PVST+"
+    },
+    {
+      "id": 96,
+      "front": "Tecnología de puentes que utiliza caminos más cortos calculados mediante información de estado de enlace y se asocia a IEEE 802.1aq.",
+      "back": "Shortest Path Bridging (SPB)"
+    },
+    {
+      "id": 97,
+      "front": "Conjunto básico de servicio de una red IEEE 802.11 que agrupa estaciones que participan en una misma comunicación inalámbrica.",
+      "back": "BSS"
+    },
+    {
+      "id": 98,
+      "front": "Identificador de un conjunto básico de servicio Wi-Fi representado habitualmente mediante una dirección MAC.",
+      "back": "BSSID"
+    },
+    {
+      "id": 99,
+      "front": "Identificador lógico que permite reconocer una red inalámbrica y se presenta normalmente como su nombre de red.",
+      "back": "SSID"
+    },
+    {
+      "id": 100,
+      "front": "Conjunto extendido de servicio Wi-Fi formado por varios conjuntos básicos interconectados mediante un sistema de distribución.",
+      "back": "ESS"
+    }
+  ]
+}
