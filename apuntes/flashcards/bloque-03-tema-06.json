@@ -29,7 +29,7 @@
     },
     {
       "id": 6,
-      "front": "Capa que gestiona la interacción con el usuario y la representación de los datos recibidos.",
+      "front": "Capa que gestiona la interacción con el usuario, la visualización y los controles de entrada de una aplicación.",
       "back": "Presentación"
     },
     {
@@ -129,7 +129,7 @@
     },
     {
       "id": 26,
-      "front": "Arquitectura que reúne la funcionalidad de una aplicación en una unidad de despliegue principal.",
+      "front": "Arquitectura que reúne las funciones de una aplicación en una unidad de despliegue principal, aunque pueda estar organizada en módulos internos.",
       "back": "Monolito"
     },
     {
@@ -184,7 +184,7 @@
     },
     {
       "id": 37,
-      "front": "Método HTTP idempotente que solicita crear o reemplazar el estado de un recurso identificado por la URI.",
+      "front": "Método HTTP que solicita crear o reemplazar el estado de un recurso en una URI determinada y es idempotente por definición.",
       "back": "PUT"
     },
     {
@@ -364,8 +364,8 @@
     },
     {
       "id": 73,
-      "front": "Estilo arquitectónico de sistemas distribuidos que utiliza recursos, representaciones e interfaces uniformes, definido por Roy Fielding.",
-      "back": "REST"
+      "front": "Restricción de REST por la que cada petición contiene toda la información necesaria para procesarla, sin depender de un estado de sesión previo mantenido por el servidor.",
+      "back": "Stateless"
     },
     {
       "id": 74,
@@ -479,7 +479,7 @@
     },
     {
       "id": 96,
-      "front": "Mecanismo de seguridad del navegador que permite a un servidor autorizar peticiones realizadas desde orígenes diferentes.",
+      "front": "Mecanismo HTTP que permite a un servidor indicar a los navegadores qué orígenes pueden acceder a sus respuestas y autorizar determinadas solicitudes mediante comprobaciones previas.",
       "back": "CORS"
     },
     {
