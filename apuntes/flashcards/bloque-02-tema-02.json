@@ -1,0 +1,506 @@
+{
+  "id": "II.2",
+  "title": "Periféricos: conectividad y administración. Elementos de impresión. Elementos de almacenamiento. Elementos de visualización y digitalización. Elementos de videoconferencia.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Dispositivo conectado a un sistema informático que permite introducir datos, recibir resultados, almacenarlos o comunicarlos con otros equipos.",
+      "back": "Periférico"
+    },
+    {
+      "id": 2,
+      "front": "Componente software que proporciona al sistema operativo una interfaz para controlar un dispositivo físico específico.",
+      "back": "Controlador de dispositivo (driver)"
+    },
+    {
+      "id": 3,
+      "front": "Mecanismo por el que un sistema operativo detecta y configura automáticamente un dispositivo recién conectado cuando es compatible.",
+      "back": "Plug and Play"
+    },
+    {
+      "id": 4,
+      "front": "Capacidad de conectar o desconectar un dispositivo mientras el equipo está encendido sin interrumpir necesariamente su funcionamiento.",
+      "back": "Hot plugging"
+    },
+    {
+      "id": 5,
+      "front": "Interfaz serie universal que permite conectar periféricos, transferir datos y suministrar alimentación eléctrica mediante un bus común.",
+      "back": "USB"
+    },
+    {
+      "id": 6,
+      "front": "Tipo de conector USB reversible y compacto que no garantiza por sí solo una determinada velocidad de datos o potencia.",
+      "back": "USB-C"
+    },
+    {
+      "id": 7,
+      "front": "Especificación que negocia los niveles de potencia eléctrica entre dispositivos compatibles conectados mediante USB.",
+      "back": "USB Power Delivery"
+    },
+    {
+      "id": 8,
+      "front": "Tecnología que permite a determinados dispositivos USB actuar como anfitriones o periféricos según la conexión y los roles negociados.",
+      "back": "USB On-The-Go (OTG)"
+    },
+    {
+      "id": 9,
+      "front": "Tipo de transferencia USB utilizado para configurar dispositivos y transmitir solicitudes de gestión con garantías de entrega.",
+      "back": "Transferencia de control"
+    },
+    {
+      "id": 10,
+      "front": "Tipo de transferencia USB apropiado para grandes volúmenes de datos sin requisitos estrictos de latencia, como el almacenamiento masivo.",
+      "back": "Transferencia bulk"
+    },
+    {
+      "id": 11,
+      "front": "Tipo de transferencia USB destinado a dispositivos con necesidades periódicas de atención y escaso volumen de datos, como teclados y ratones.",
+      "back": "Transferencia de interrupción"
+    },
+    {
+      "id": 12,
+      "front": "Tipo de transferencia USB que reserva oportunidades de transmisión periódicas para datos sensibles al tiempo sin garantizar su retransmisión.",
+      "back": "Transferencia isócrona"
+    },
+    {
+      "id": 13,
+      "front": "Velocidad nominal máxima de señalización de la modalidad High Speed del estándar USB 2.0.",
+      "back": "480 Mbit/s"
+    },
+    {
+      "id": 14,
+      "front": "Interfaz de alta velocidad que permite transportar datos PCI Express y señales DisplayPort mediante conexiones compatibles.",
+      "back": "Thunderbolt"
+    },
+    {
+      "id": 15,
+      "front": "Nombre comercial de Apple de la interfaz serie IEEE 1394 utilizada históricamente para periféricos multimedia.",
+      "back": "FireWire"
+    },
+    {
+      "id": 16,
+      "front": "Tecnología inalámbrica de corto alcance en la banda de 2,4 GHz utilizada para conectar auriculares, teclados y otros periféricos personales.",
+      "back": "Bluetooth"
+    },
+    {
+      "id": 17,
+      "front": "Modalidad de Bluetooth diseñada para dispositivos que necesitan intercambiar datos con un consumo energético reducido.",
+      "back": "Bluetooth Low Energy (BLE)"
+    },
+    {
+      "id": 18,
+      "front": "Tecnología inalámbrica de muy corto alcance empleada, entre otros usos, en la identificación y comunicación por proximidad.",
+      "back": "NFC"
+    },
+    {
+      "id": 19,
+      "front": "Técnica que almacena temporalmente datos durante una transferencia para compensar diferencias de velocidad entre productor y consumidor.",
+      "back": "Buffering"
+    },
+    {
+      "id": 20,
+      "front": "Técnica que mantiene trabajos pendientes en una cola de almacenamiento para que un periférico los procese cuando esté disponible.",
+      "back": "Spooling"
+    },
+    {
+      "id": 21,
+      "front": "Técnica que conserva copias de datos utilizados recientemente en un medio más rápido para acelerar accesos posteriores.",
+      "back": "Caching"
+    },
+    {
+      "id": 22,
+      "front": "Tecnología de impresión por impacto que forma caracteres e imágenes mediante agujas que golpean una cinta entintada contra el papel.",
+      "back": "Impresión matricial"
+    },
+    {
+      "id": 23,
+      "front": "Tecnología de impresión sin impacto que deposita pequeñas gotas de tinta líquida sobre el soporte de impresión.",
+      "back": "Inyección de tinta"
+    },
+    {
+      "id": 24,
+      "front": "Tecnología de impresión electrofotográfica que utiliza un haz de luz para generar una imagen latente sobre un tambor fotosensible y transferir tóner.",
+      "back": "Impresión láser"
+    },
+    {
+      "id": 25,
+      "front": "Tecnología de impresión electrofotográfica que sustituye el haz láser por una matriz de diodos emisores de luz.",
+      "back": "Impresión LED"
+    },
+    {
+      "id": 26,
+      "front": "Tecnología de impresión que produce marcas mediante calor aplicado directamente sobre un papel sensible a la temperatura.",
+      "back": "Impresión térmica directa"
+    },
+    {
+      "id": 27,
+      "front": "Tecnología de impresión que emplea calor para transferir material colorante desde una cinta al soporte.",
+      "back": "Transferencia térmica"
+    },
+    {
+      "id": 28,
+      "front": "Dispositivo de impresión diseñado para producir planos, gráficos y otros documentos de gran formato con elevada precisión.",
+      "back": "Plotter"
+    },
+    {
+      "id": 29,
+      "front": "Técnica de fabricación aditiva que deposita capas sucesivas de un filamento termoplástico calentado y extruido.",
+      "back": "FDM"
+    },
+    {
+      "id": 30,
+      "front": "Técnica de fabricación aditiva que solidifica selectivamente una resina fotosensible mediante luz, habitualmente un láser.",
+      "back": "SLA"
+    },
+    {
+      "id": 31,
+      "front": "Componente fotosensible de una impresora láser sobre el que se forma la imagen electrostática latente antes de aplicar el tóner.",
+      "back": "Tambor fotoconductor"
+    },
+    {
+      "id": 32,
+      "front": "Consumible en polvo que se adhiere a las zonas adecuadas de la imagen electrostática durante la impresión electrofotográfica.",
+      "back": "Tóner"
+    },
+    {
+      "id": 33,
+      "front": "Componente de una impresora láser que fija de forma permanente el tóner al papel mediante calor y presión.",
+      "back": "Fusor"
+    },
+    {
+      "id": 34,
+      "front": "Unidad que expresa la resolución de impresión mediante el número de puntos que pueden reproducirse por pulgada.",
+      "back": "DPI"
+    },
+    {
+      "id": 35,
+      "front": "Unidad habitual de velocidad de impresión que indica el número de páginas producidas por minuto.",
+      "back": "PPM"
+    },
+    {
+      "id": 36,
+      "front": "Característica de una impresora que permite imprimir automáticamente en ambas caras de una hoja de papel.",
+      "back": "Dúplex"
+    },
+    {
+      "id": 37,
+      "front": "Lenguaje de descripción de páginas desarrollado por Adobe y utilizado para representar texto, gráficos e imágenes destinados a la impresión.",
+      "back": "PostScript"
+    },
+    {
+      "id": 38,
+      "front": "Familia de lenguajes de control de impresoras desarrollada por HP para describir trabajos y configurar dispositivos de impresión.",
+      "back": "PCL"
+    },
+    {
+      "id": 39,
+      "front": "Protocolo de impresión en red basado en HTTP que permite enviar y consultar trabajos y capacidades de impresoras.",
+      "back": "IPP"
+    },
+    {
+      "id": 40,
+      "front": "Sistema de impresión ampliamente utilizado en Unix y Linux que administra colas, impresoras y trabajos mediante IPP.",
+      "back": "CUPS"
+    },
+    {
+      "id": 41,
+      "front": "Unidad de almacenamiento no volátil que registra datos magnéticamente sobre platos giratorios mediante cabezales de lectura y escritura.",
+      "back": "HDD"
+    },
+    {
+      "id": 42,
+      "front": "Tiempo necesario para desplazar el cabezal de un disco duro hasta la pista que contiene los datos solicitados.",
+      "back": "Tiempo de búsqueda"
+    },
+    {
+      "id": 43,
+      "front": "Tiempo de espera hasta que el sector deseado de un disco magnético gira y queda situado bajo el cabezal.",
+      "back": "Latencia rotacional"
+    },
+    {
+      "id": 44,
+      "front": "Unidad de almacenamiento no volátil sin componentes mecánicos móviles que utiliza habitualmente memoria flash NAND.",
+      "back": "SSD"
+    },
+    {
+      "id": 45,
+      "front": "Tipo de memoria flash NAND que almacena un único bit de información por celda y suele ofrecer alta resistencia a la escritura.",
+      "back": "SLC"
+    },
+    {
+      "id": 46,
+      "front": "Tipo de memoria flash NAND que almacena tres bits de información por celda.",
+      "back": "TLC"
+    },
+    {
+      "id": 47,
+      "front": "Tipo de memoria flash NAND que almacena cuatro bits de información por celda.",
+      "back": "QLC"
+    },
+    {
+      "id": 48,
+      "front": "Mecanismo de una unidad SSD que distribuye las operaciones de escritura y borrado entre las celdas para equilibrar su desgaste.",
+      "back": "Wear leveling"
+    },
+    {
+      "id": 49,
+      "front": "Orden mediante la que un sistema operativo informa a una unidad SSD de los bloques lógicos cuyos datos ya no necesita conservar.",
+      "back": "TRIM"
+    },
+    {
+      "id": 50,
+      "front": "Tecnología de monitorización que permite consultar indicadores internos de salud y funcionamiento de unidades de almacenamiento compatibles.",
+      "back": "S.M.A.R.T."
+    },
+    {
+      "id": 51,
+      "front": "Métrica de resistencia de escritura de una unidad SSD que expresa la cantidad total de terabytes que admite según las especificaciones del fabricante.",
+      "back": "TBW"
+    },
+    {
+      "id": 52,
+      "front": "Familia de soportes de almacenamiento óptico que utiliza un láser para leer o escribir datos y cuya capacidad típica es de 700 MB.",
+      "back": "CD"
+    },
+    {
+      "id": 53,
+      "front": "Formato de disco óptico cuya versión de una capa y una cara tiene una capacidad nominal habitual de 4,7 GB.",
+      "back": "DVD"
+    },
+    {
+      "id": 54,
+      "front": "Formato de disco óptico que utiliza un láser azul violeta y tiene una capacidad nominal habitual de 25 GB por capa.",
+      "back": "Blu-ray"
+    },
+    {
+      "id": 55,
+      "front": "Estándar de cinta magnética utilizado para copias de seguridad y archivado de grandes cantidades de información.",
+      "back": "LTO"
+    },
+    {
+      "id": 56,
+      "front": "Tipo de almacenamiento que obliga normalmente a recorrer posiciones anteriores del medio para llegar a los datos solicitados, como ocurre con las cintas.",
+      "back": "Acceso secuencial"
+    },
+    {
+      "id": 57,
+      "front": "Familia de tarjetas de memoria extraíbles de capacidad superior a 32 GB y hasta 2 TB según las especificaciones de SD Association.",
+      "back": "SDXC"
+    },
+    {
+      "id": 58,
+      "front": "Protocolo de almacenamiento de alto rendimiento diseñado para aprovechar la baja latencia y el paralelismo de las unidades SSD mediante PCI Express.",
+      "back": "NVMe"
+    },
+    {
+      "id": 59,
+      "front": "Interfaz serie de almacenamiento extendida en equipos personales cuya tercera generación ofrece una velocidad nominal de 6 Gbit/s.",
+      "back": "SATA III"
+    },
+    {
+      "id": 60,
+      "front": "Interfaz de almacenamiento serie derivada de SCSI y utilizada habitualmente en servidores y cabinas empresariales.",
+      "back": "SAS"
+    },
+    {
+      "id": 61,
+      "front": "Esquema tradicional de particionado que utiliza el primer sector del disco y permite normalmente hasta cuatro particiones primarias.",
+      "back": "MBR"
+    },
+    {
+      "id": 62,
+      "front": "Esquema de particionado que utiliza identificadores globales, admite más particiones y mantiene una copia de respaldo de su tabla de particiones.",
+      "back": "GPT"
+    },
+    {
+      "id": 63,
+      "front": "Modelo de almacenamiento en el que las unidades se conectan directamente al equipo que las utiliza sin una red de almacenamiento intermedia.",
+      "back": "DAS"
+    },
+    {
+      "id": 64,
+      "front": "Dispositivo o sistema de almacenamiento conectado a una red que proporciona acceso a archivos mediante protocolos como SMB o NFS.",
+      "back": "NAS"
+    },
+    {
+      "id": 65,
+      "front": "Red especializada que proporciona acceso a dispositivos de almacenamiento a nivel de bloque mediante protocolos como Fibre Channel o iSCSI.",
+      "back": "SAN"
+    },
+    {
+      "id": 66,
+      "front": "Protocolo que transporta comandos SCSI sobre una red IP para proporcionar acceso remoto a dispositivos de almacenamiento por bloques.",
+      "back": "iSCSI"
+    },
+    {
+      "id": 67,
+      "front": "Nivel RAID que distribuye bloques entre varios discos para mejorar el rendimiento sin aportar redundancia frente a fallos.",
+      "back": "RAID 0"
+    },
+    {
+      "id": 68,
+      "front": "Nivel RAID que mantiene copias idénticas de los datos en dos o más discos mediante una técnica de duplicación.",
+      "back": "RAID 1"
+    },
+    {
+      "id": 69,
+      "front": "Nivel RAID que distribuye los datos por bloques y mantiene la información de paridad en un disco dedicado.",
+      "back": "RAID 4"
+    },
+    {
+      "id": 70,
+      "front": "Nivel RAID que distribuye datos y paridad simple entre los discos y tolera el fallo de una unidad.",
+      "back": "RAID 5"
+    },
+    {
+      "id": 71,
+      "front": "Nivel RAID que distribuye datos y doble paridad entre los discos y puede tolerar el fallo simultáneo de dos unidades.",
+      "back": "RAID 6"
+    },
+    {
+      "id": 72,
+      "front": "Nivel RAID anidado que distribuye datos entre conjuntos de discos previamente duplicados, combinando rendimiento y redundancia.",
+      "back": "RAID 10"
+    },
+    {
+      "id": 73,
+      "front": "Configuración de almacenamiento que agrupa discos sin aplicar necesariamente técnicas de redundancia ni distribución propias de RAID.",
+      "back": "JBOD"
+    },
+    {
+      "id": 74,
+      "front": "Disco de reserva que puede incorporarse automáticamente a un conjunto RAID cuando falla una de sus unidades activas.",
+      "back": "Hot spare"
+    },
+    {
+      "id": 75,
+      "front": "Proceso de regeneración de los datos redundantes de un conjunto RAID en un disco de sustitución tras un fallo.",
+      "back": "Reconstrucción (rebuild)"
+    },
+    {
+      "id": 76,
+      "front": "Unidad que indica cuántas veces por segundo puede actualizarse la imagen de una pantalla.",
+      "back": "Hercio (Hz)"
+    },
+    {
+      "id": 77,
+      "front": "Unidad que expresa la luminancia de una pantalla y equivale a una candela por metro cuadrado.",
+      "back": "Nit"
+    },
+    {
+      "id": 78,
+      "front": "Propiedad que expresa la relación entre la luminancia máxima del blanco y la luminancia del negro de una pantalla.",
+      "back": "Relación de contraste"
+    },
+    {
+      "id": 79,
+      "front": "Tiempo que tarda un píxel de una pantalla en cambiar entre determinados estados de intensidad o color.",
+      "back": "Tiempo de respuesta"
+    },
+    {
+      "id": 80,
+      "front": "Resolución de pantalla de 1920 por 1080 píxeles utilizada habitualmente en vídeo de alta definición.",
+      "back": "Full HD"
+    },
+    {
+      "id": 81,
+      "front": "Resolución de pantalla de 3840 por 2160 píxeles que se comercializa habitualmente como 4K UHD.",
+      "back": "UHD 4K"
+    },
+    {
+      "id": 82,
+      "front": "Tecnología de pantalla en la que los cristales líquidos modulan una fuente de iluminación en lugar de emitir luz por sí mismos.",
+      "back": "LCD"
+    },
+    {
+      "id": 83,
+      "front": "Tecnología de pantalla cuyos píxeles utilizan materiales orgánicos electroluminiscentes que emiten luz de manera individual.",
+      "back": "OLED"
+    },
+    {
+      "id": 84,
+      "front": "Tecnología LCD que emplea una matriz de pequeños diodos para la retroiluminación y puede controlar zonas de iluminación independientes.",
+      "back": "Mini LED"
+    },
+    {
+      "id": 85,
+      "front": "Tecnología de panel LCD conocida por sus amplios ángulos de visión gracias a la conmutación de cristales líquidos en el plano del panel.",
+      "back": "IPS"
+    },
+    {
+      "id": 86,
+      "front": "Interfaz digital de audio y vídeo muy utilizada para conectar ordenadores, televisores y equipos audiovisuales.",
+      "back": "HDMI"
+    },
+    {
+      "id": 87,
+      "front": "Interfaz digital de vídeo desarrollada por VESA que puede transportar audio y admitir varios monitores mediante MST.",
+      "back": "DisplayPort"
+    },
+    {
+      "id": 88,
+      "front": "Tecnología de interfaz de vídeo analógica tradicional que utiliza un conector de quince contactos en su variante habitual.",
+      "back": "VGA"
+    },
+    {
+      "id": 89,
+      "front": "Tecnología de pantalla táctil que detecta variaciones en un campo eléctrico producidas por un dedo u objeto conductor.",
+      "back": "Táctil capacitiva"
+    },
+    {
+      "id": 90,
+      "front": "Dispositivo que convierte documentos físicos e imágenes en representaciones digitales mediante un sistema óptico y sensores electrónicos.",
+      "back": "Escáner"
+    },
+    {
+      "id": 91,
+      "front": "Tipo de escáner que permite colocar el documento sobre una superficie de vidrio bajo la cual se desplaza el sistema de captura.",
+      "back": "Escáner plano"
+    },
+    {
+      "id": 92,
+      "front": "Mecanismo que permite alimentar automáticamente varias hojas de documentos hacia el sistema de captura de un escáner.",
+      "back": "ADF"
+    },
+    {
+      "id": 93,
+      "front": "Sensor de imagen que transfiere cargas eléctricas entre elementos fotosensibles para obtener los datos de una imagen.",
+      "back": "CCD"
+    },
+    {
+      "id": 94,
+      "front": "Tecnología de sensor utilizada en cámaras y escáneres que integra circuitos de lectura mediante transistores complementarios de óxido metálico.",
+      "back": "CMOS"
+    },
+    {
+      "id": 95,
+      "front": "Tecnología que analiza una imagen de texto para identificar caracteres y convertirlos en texto que pueda buscarse o editarse.",
+      "back": "OCR"
+    },
+    {
+      "id": 96,
+      "front": "Interfaz de software multiplataforma utilizada por numerosas aplicaciones para comunicarse con escáneres y otros dispositivos de adquisición de imágenes.",
+      "back": "TWAIN"
+    },
+    {
+      "id": 97,
+      "front": "Arquitectura de adquisición de imágenes de Windows que facilita el acceso a cámaras y escáneres desde aplicaciones compatibles.",
+      "back": "WIA"
+    },
+    {
+      "id": 98,
+      "front": "Protocolo de señalización utilizado para establecer, modificar y finalizar sesiones de comunicación multimedia sobre redes IP.",
+      "back": "SIP"
+    },
+    {
+      "id": 99,
+      "front": "Conjunto de tecnologías que permite establecer comunicaciones de audio, vídeo y datos en tiempo real directamente desde navegadores compatibles.",
+      "back": "WebRTC"
+    },
+    {
+      "id": 100,
+      "front": "Protocolo de transporte utilizado habitualmente para transmitir flujos multimedia en tiempo real mediante marcas temporales y números de secuencia.",
+      "back": "RTP"
+    }
+  ]
+}
