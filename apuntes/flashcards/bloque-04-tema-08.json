@@ -44,7 +44,7 @@
     },
     {
       "id": 9,
-      "front": "Grupo de trabajo internacional que desarrolla especificaciones técnicas de Internet y publica estándares mediante RFC.",
+      "front": "Grupo de trabajo internacional que desarrolla especificaciones técnicas de Internet y publica estándares y otros documentos mediante la serie RFC.",
       "back": "IETF"
     },
     {
@@ -179,7 +179,7 @@
     },
     {
       "id": 36,
-      "front": "Versión de HTTP que utiliza conexiones persistentes por defecto y exige el campo Host en sus peticiones.",
+      "front": "Versión de HTTP que utiliza conexiones persistentes por defecto y exige identificar la autoridad de destino mediante el campo Host en sus peticiones.",
       "back": "HTTP/1.1"
     },
     {
@@ -409,13 +409,13 @@
     },
     {
       "id": 82,
-      "front": "Mecanismo HTTP que permite a los servidores autorizar determinados accesos entre orígenes desde navegadores.",
-      "back": "CORS"
+      "front": "Versión de TLS publicada originalmente mediante RFC 8446 en 2018, con revisión de su especificación mediante RFC 9846 en julio de 2026.",
+      "back": "TLS 1.3"
     },
     {
       "id": 83,
-      "front": "Protocolo de seguridad obsoleto que precedió a TLS y cuyas versiones 2.0 y 3.0 no deben utilizarse.",
-      "back": "SSL"
+      "front": "Componente de TLS encargado de negociar los parámetros criptográficos, autenticar participantes y establecer los secretos necesarios para proteger el intercambio.",
+      "back": "Handshake"
     },
     {
       "id": 84,
@@ -469,8 +469,8 @@
     },
     {
       "id": 94,
-      "front": "Ataque histórico relacionado con debilidades del modo CBC en SSL 3.0 que motivó la retirada de dicha versión.",
-      "back": "POODLE"
+      "front": "Propiedad de un intercambio de claves que protege comunicaciones anteriores frente al compromiso posterior de las claves de autenticación a largo plazo, cuando los secretos efímeros se eliminan.",
+      "back": "Forward secrecy"
     },
     {
       "id": 95,
