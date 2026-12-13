@@ -289,12 +289,12 @@
     },
     {
       "id": 58,
-      "front": "Relación UML de todo y parte con propiedad fuerte, representada por un rombo relleno en el extremo del compuesto y que permite una sola pertenencia compuesta simultánea.",
-      "back": "Composición"
+      "front": "Relación UML de todo y parte representada por un rombo vacío en el extremo correspondiente al agregado.",
+      "back": "Agregación compartida"
     },
     {
       "id": 59,
-      "front": "Relación UML de todo y parte representada por un rombo relleno que establece una relación de propiedad fuerte entre compuesto y partes.",
+      "front": "Relación UML de todo y parte con propiedad fuerte, representada por un rombo relleno en el extremo del compuesto y que permite una sola pertenencia compuesta simultánea.",
       "back": "Composición"
     },
     {
