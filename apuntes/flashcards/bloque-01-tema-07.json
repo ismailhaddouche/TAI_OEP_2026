@@ -294,13 +294,13 @@
     },
     {
       "id": 59,
-      "front": "Límite máximo superior de las multas del RGPD expresado en importe fijo o porcentaje del volumen de negocio anual mundial del ejercicio anterior de una empresa.",
-      "back": "20 millones de euros o 4 %"
+      "front": "Límite superior de multa del artículo 83.5 del RGPD, calculado para empresas tomando el mayor entre el importe fijo y el porcentaje de facturación mundial anual anterior.",
+      "back": "20 millones de euros o 4 %, el mayor"
     },
     {
       "id": 60,
-      "front": "Límite máximo inferior de las multas del RGPD expresado en importe fijo o porcentaje del volumen de negocio anual mundial del ejercicio anterior de una empresa.",
-      "back": "10 millones de euros o 2 %"
+      "front": "Límite de multa del artículo 83.4 del RGPD, calculado para empresas tomando el mayor entre el importe fijo y el porcentaje de facturación mundial anual anterior.",
+      "back": "10 millones de euros o 2 %, el mayor"
     },
     {
       "id": 61,
@@ -494,7 +494,7 @@
     },
     {
       "id": 99,
-      "front": "Importe o porcentaje máximo general para empresas por incumplir la prohibición de prácticas de inteligencia artificial, con las reglas específicas para pymes.",
+      "front": "Límite general de multa del artículo 99.3 del Reglamento de IA por prácticas prohibidas, tomando el mayor para empresas que no sean pymes y el menor para pymes.",
       "back": "35 millones de euros o 7 %"
     },
     {
