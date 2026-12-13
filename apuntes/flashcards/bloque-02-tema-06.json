@@ -44,13 +44,13 @@
     },
     {
       "id": 9,
-      "front": "Método de optimización inspirado en la evolución biológica que aplica selección, cruzamiento y mutación a posibles soluciones.",
-      "back": "Algoritmo genético"
+      "front": "Riesgo por el que los datos, el diseño o el uso de un modelo generan resultados sistemáticamente desfavorables o discriminatorios para determinados grupos.",
+      "back": "Sesgo algorítmico"
     },
     {
       "id": 10,
-      "front": "Modelo probabilístico que representa variables y sus dependencias condicionales mediante un grafo dirigido acíclico.",
-      "back": "Red bayesiana"
+      "front": "Capacidad de aportar razones comprensibles sobre el resultado o comportamiento de un sistema de IA para facilitar su evaluación y control.",
+      "back": "Explicabilidad"
     },
     {
       "id": 11,
@@ -114,13 +114,13 @@
     },
     {
       "id": 23,
-      "front": "Algoritmo de agrupamiento que identifica regiones de alta densidad y detecta observaciones aisladas sin exigir un número de grupos prefijado.",
-      "back": "DBSCAN"
+      "front": "Medida de uso responsable de IA que exige limitar el tratamiento de datos personales a los adecuados, pertinentes y necesarios para la finalidad prevista.",
+      "back": "Minimización de datos"
     },
     {
       "id": 24,
-      "front": "Técnica de reducción dimensional que transforma las variables en componentes ortogonales ordenados por la varianza que explican.",
-      "back": "PCA"
+      "front": "Medida de control que permite a personas competentes comprobar, corregir, detener o rechazar los resultados de sistemas de IA cuando sea necesario.",
+      "back": "Supervisión humana"
     },
     {
       "id": 25,
@@ -189,7 +189,7 @@
     },
     {
       "id": 38,
-      "front": "Función que transforma un vector de puntuaciones reales en valores positivos normalizados cuya suma es uno.",
+      "front": "Función que transforma un vector de puntuaciones reales en valores positivos normalizados cuya suma es exactamente uno en el cálculo matemático ideal.",
       "back": "Softmax"
     },
     {
@@ -209,7 +209,7 @@
     },
     {
       "id": 42,
-      "front": "Red neuronal formada por varias capas de neuronas conectadas que transforman progresivamente los datos de entrada.",
+      "front": "Red neuronal de propagación hacia delante con capas de unidades densamente conectadas y activaciones no lineales, capaz de aprender transformaciones complejas.",
       "back": "Perceptrón multicapa (MLP)"
     },
     {
@@ -454,13 +454,13 @@
     },
     {
       "id": 91,
-      "front": "Sistema de archivos distribuido de Hadoop que almacena archivos en bloques repartidos y replicados entre diferentes nodos de un clúster.",
-      "back": "HDFS"
+      "front": "Representación visual de indicadores y métricas relevantes de una organización que permite supervisar resultados y apoyar la toma de decisiones.",
+      "back": "Cuadro de mando (dashboard)"
     },
     {
       "id": 92,
-      "front": "Modelo de procesamiento distribuido por lotes que aplica una fase de transformación de pares clave-valor y otra de agrupación y reducción.",
-      "back": "MapReduce"
+      "front": "Modelo de Kaplan y Norton que relaciona objetivos e indicadores de las perspectivas financiera, clientes, procesos internos y aprendizaje y crecimiento.",
+      "back": "Balanced Scorecard (BSC)"
     },
     {
       "id": 93,
@@ -469,8 +469,8 @@
     },
     {
       "id": 94,
-      "front": "Plataforma distribuida que permite publicar, almacenar y consumir flujos de eventos mediante temas divididos en particiones.",
-      "back": "Apache Kafka"
+      "front": "Operación OLAP que fija un valor de una dimensión para obtener un corte del cubo multidimensional.",
+      "back": "Slice"
     },
     {
       "id": 95,
@@ -484,12 +484,12 @@
     },
     {
       "id": 97,
-      "front": "Modalidad de OLAP que utiliza estructuras multidimensionales especializadas para almacenar y consultar los datos analíticos.",
+      "front": "Modalidad OLAP que almacena datos analíticos en estructuras multidimensionales especializadas.",
       "back": "MOLAP"
     },
     {
       "id": 98,
-      "front": "Modalidad de OLAP que utiliza tablas y mecanismos de consulta de gestores de bases de datos relacionales para realizar análisis multidimensional.",
+      "front": "Modalidad OLAP que utiliza tablas y mecanismos de consulta de gestores de bases de datos relacionales.",
       "back": "ROLAP"
     },
     {
