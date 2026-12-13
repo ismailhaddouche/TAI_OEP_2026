@@ -404,17 +404,17 @@
     },
     {
       "id": 81,
-      "front": "Axioma de Armstrong que permite inferir X determina Y cuando Y es un subconjunto de X.",
+      "front": "Propiedad de una dependencia funcional por la que un conjunto de atributos determina cualquiera de sus subconjuntos.",
       "back": "Reflexividad"
     },
     {
       "id": 82,
-      "front": "Axioma de Armstrong que permite inferir XZ determina YZ cuando X determina Y.",
+      "front": "Propiedad de las dependencias funcionales que permite añadir el mismo conjunto de atributos al determinante y al determinado.",
       "back": "Aumento"
     },
     {
       "id": 83,
-      "front": "Axioma de Armstrong que permite inferir X determina Z cuando X determina Y e Y determina Z.",
+      "front": "Propiedad de las dependencias funcionales que permite deducir X → Z cuando se cumplen X → Y e Y → Z.",
       "back": "Transitividad"
     },
     {
