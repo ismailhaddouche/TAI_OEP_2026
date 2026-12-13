@@ -24,27 +24,27 @@
     },
     {
       "id": 5,
-      "front": "Capa OSI que proporciona comunicación extremo a extremo entre procesos mediante mecanismos de segmentación y control de flujo.",
+      "front": "Capa OSI que ofrece comunicación extremo a extremo entre aplicaciones o procesos, con servicios orientados a conexión o sin conexión según el protocolo.",
       "back": "Transporte"
     },
     {
       "id": 6,
-      "front": "Capa OSI que organiza el diálogo entre aplicaciones y permite establecer, gestionar y finalizar sesiones.",
+      "front": "Capa OSI encargada de organizar el diálogo entre aplicaciones, establecer puntos de sincronización y gestionar el comienzo y final del intercambio.",
       "back": "Sesión"
     },
     {
       "id": 7,
-      "front": "Capa OSI que adapta la representación de datos intercambiados mediante funciones como codificación y conversión de formatos.",
+      "front": "Capa OSI encargada de convertir formatos, codificaciones y sintaxis de los datos para que puedan interpretarse correctamente en los extremos.",
       "back": "Presentación"
     },
     {
       "id": 8,
-      "front": "Capa OSI que proporciona servicios de comunicación directamente a los procesos de aplicación.",
+      "front": "Capa OSI superior que proporciona servicios de comunicación de red a los programas utilizados por el usuario final.",
       "back": "Aplicación"
     },
     {
       "id": 9,
-      "front": "Proceso por el que cada capa incorpora información de control a los datos recibidos de la capa superior.",
+      "front": "Proceso de comunicación en el que una capa añade información de control, normalmente cabeceras y en algunos casos tráileres, a los datos recibidos de otra capa.",
       "back": "Encapsulación"
     },
     {
@@ -84,7 +84,7 @@
     },
     {
       "id": 17,
-      "front": "Campo IPv4 que identifica el protocolo de nivel superior encapsulado dentro del paquete.",
+      "front": "Campo IPv4 de ocho bits que indica si la carga útil corresponde, por ejemplo, a TCP, UDP o ICMP.",
       "back": "Protocol"
     },
     {
@@ -94,7 +94,7 @@
     },
     {
       "id": 19,
-      "front": "Tamaño máximo de la unidad de datos que puede transmitirse por un enlace sin fragmentación en las condiciones establecidas.",
+      "front": "Tamaño máximo de un paquete de capa de red que puede transmitirse por un enlace determinado sin requerir fragmentación, excluidas las cabeceras propias del enlace.",
       "back": "MTU"
     },
     {
@@ -249,8 +249,8 @@
     },
     {
       "id": 50,
-      "front": "Notación IPv6 que permite sustituir una secuencia consecutiva de grupos de ceros una única vez dentro de una dirección.",
-      "back": "::"
+      "front": "Regla de escritura abreviada IPv6 que permite omitir una única secuencia contigua de grupos de ceros mediante dos caracteres de dos puntos consecutivos.",
+      "back": "Compresión de ceros (::)"
     },
     {
       "id": 51,
@@ -259,8 +259,8 @@
     },
     {
       "id": 52,
-      "front": "Dirección IPv6 que representa la ausencia de una dirección asignada y no puede utilizarse como destino ordinario.",
-      "back": "::"
+      "front": "Dirección IPv6 de 128 bits a cero que expresa la ausencia de una dirección asignada y no puede utilizarse como destino ordinario.",
+      "back": "Dirección no especificada (::)"
     },
     {
       "id": 53,
@@ -409,7 +409,7 @@
     },
     {
       "id": 82,
-      "front": "Campo TCP que identifica la posición del primer byte de datos del segmento dentro del flujo de comunicación.",
+      "front": "Campo TCP de 32 bits que indica el número del primer byte de datos del segmento o, cuando se establece SYN, el número inicial de secuencia.",
       "back": "Sequence Number"
     },
     {
