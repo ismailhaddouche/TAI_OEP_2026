@@ -164,7 +164,7 @@
     },
     {
       "id": 33,
-      "front": "Restricción que indica el número máximo de ocurrencias de una relación en las que puede participar una instancia de entidad.",
+      "front": "Restricción del modelo entidad-relación que fija el número máximo de asociaciones en las que puede intervenir una instancia de un tipo de entidad.",
       "back": "Cardinalidad máxima"
     },
     {
@@ -214,8 +214,8 @@
     },
     {
       "id": 43,
-      "front": "Símbolo de la notación de pata de gallo que representa una cardinalidad máxima de varios elementos en un extremo de una relación.",
-      "back": "Pata de gallo"
+      "front": "Símbolo de la notación de Chen que representa una relación entre tipos de entidad y puede conectarse a sus atributos.",
+      "back": "Rombo"
     },
     {
       "id": 44,
@@ -244,8 +244,8 @@
     },
     {
       "id": 49,
-      "front": "Estructura del modelo relacional consistente en un conjunto de tuplas definidas sobre un conjunto de atributos.",
-      "back": "Relación"
+      "front": "Estructura del modelo lógico de Codd formada por un conjunto de tuplas que comparten un esquema de atributos y dominios.",
+      "back": "Relación (modelo relacional)"
     },
     {
       "id": 50,
@@ -259,7 +259,7 @@
     },
     {
       "id": 52,
-      "front": "Número de tuplas que contiene una relación en una instancia concreta de la base de datos.",
+      "front": "Número de tuplas existentes en una instancia concreta de una relación del modelo relacional.",
       "back": "Cardinalidad de la relación"
     },
     {
@@ -439,12 +439,12 @@
     },
     {
       "id": 88,
-      "front": "Forma normal que exige que los valores de los atributos sean atómicos respecto de sus dominios y que no existan grupos repetitivos.",
+      "front": "Forma normal que exige valores atómicos respecto de los dominios de los atributos y excluye grupos repetitivos de valores dentro de una tupla.",
       "back": "Primera forma normal (1FN)"
     },
     {
       "id": 89,
-      "front": "Forma normal que exige estar en 1FN y que cada atributo no primo dependa completamente de todas las claves candidatas.",
+      "front": "Forma normal que exige estar en 1FN y que cada atributo no primo tenga dependencia funcional completa respecto de todas las claves candidatas.",
       "back": "Segunda forma normal (2FN)"
     },
     {
@@ -469,7 +469,7 @@
     },
     {
       "id": 94,
-      "front": "Forma normal que exige que las dependencias de reunión no triviales estén implicadas por las claves candidatas.",
+      "front": "Forma normal que exige que toda dependencia de reunión no trivial esté implicada por las claves candidatas.",
       "back": "Quinta forma normal (5FN)"
     },
     {
