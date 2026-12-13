@@ -1,0 +1,506 @@
+{
+  "id": "II.3",
+  "title": "Tipos abstractos y estructuras de datos. Organizaciones de ficheros. Algoritmos. Formatos de información y ficheros.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Modelo lógico de un tipo de datos definido por los valores que admite y las operaciones que pueden realizarse sobre ellos, independientemente de su implementación.",
+      "back": "Tipo abstracto de datos (TAD)"
+    },
+    {
+      "id": 2,
+      "front": "Estructura de datos que almacena elementos del mismo tipo en posiciones accesibles mediante índices y normalmente contiguas en memoria.",
+      "back": "Vector (array)"
+    },
+    {
+      "id": 3,
+      "front": "Estructura de datos multidimensional cuyos elementos se localizan mediante dos índices correspondientes a filas y columnas.",
+      "back": "Matriz"
+    },
+    {
+      "id": 4,
+      "front": "Estructura de datos compuesta por varios campos que pueden tener tipos diferentes y representan conjuntamente una entidad.",
+      "back": "Registro"
+    },
+    {
+      "id": 5,
+      "front": "Estructura lineal en la que cada nodo contiene un dato y una referencia al siguiente nodo de la secuencia.",
+      "back": "Lista simplemente enlazada"
+    },
+    {
+      "id": 6,
+      "front": "Estructura lineal en la que cada nodo conserva referencias tanto al elemento anterior como al siguiente de la secuencia.",
+      "back": "Lista doblemente enlazada"
+    },
+    {
+      "id": 7,
+      "front": "Variante de lista enlazada en la que el último nodo referencia al primero en lugar de señalar el final mediante una referencia nula.",
+      "back": "Lista circular"
+    },
+    {
+      "id": 8,
+      "front": "Estructura lineal en la que las operaciones de inserción y extracción se realizan en un mismo extremo denominado cima.",
+      "back": "Pila"
+    },
+    {
+      "id": 9,
+      "front": "Disciplina de acceso en la que el último elemento introducido es el primero que se extrae de la estructura.",
+      "back": "LIFO"
+    },
+    {
+      "id": 10,
+      "front": "Operación que introduce un elemento en la cima de una pila sin alterar el orden relativo de los elementos existentes.",
+      "back": "Push"
+    },
+    {
+      "id": 11,
+      "front": "Operación que extrae el elemento situado en la cima de una pila y permite obtener su valor.",
+      "back": "Pop"
+    },
+    {
+      "id": 12,
+      "front": "Estructura lineal que normalmente permite insertar elementos por un extremo y extraerlos por el extremo opuesto.",
+      "back": "Cola"
+    },
+    {
+      "id": 13,
+      "front": "Disciplina de acceso en la que el primer elemento introducido es el primero que se extrae de la estructura.",
+      "back": "FIFO"
+    },
+    {
+      "id": 14,
+      "front": "Estructura de datos que admite inserciones y extracciones de elementos por cualquiera de sus dos extremos.",
+      "back": "Bicola (deque)"
+    },
+    {
+      "id": 15,
+      "front": "Implementación de cola mediante un espacio de almacenamiento reutilizable en la que los índices avanzan de forma modular.",
+      "back": "Cola circular"
+    },
+    {
+      "id": 16,
+      "front": "Estructura jerárquica de nodos conectados mediante relaciones padre-hijo que, en su forma enraizada, tiene un nodo inicial único.",
+      "back": "Árbol"
+    },
+    {
+      "id": 17,
+      "front": "Nodo de un árbol enraizado que carece de padre y del que descienden todos los demás nodos.",
+      "back": "Raíz"
+    },
+    {
+      "id": 18,
+      "front": "Nodo de una estructura arbórea que no tiene ningún descendiente directo ni hijos.",
+      "back": "Hoja"
+    },
+    {
+      "id": 19,
+      "front": "Número de aristas del camino que conecta la raíz de un árbol con un nodo determinado.",
+      "back": "Profundidad del nodo"
+    },
+    {
+      "id": 20,
+      "front": "Longitud del camino más largo desde un nodo de un árbol hasta una hoja descendiente, medida normalmente en aristas.",
+      "back": "Altura del nodo"
+    },
+    {
+      "id": 21,
+      "front": "Árbol cuyos nodos tienen como máximo dos hijos diferenciados, uno izquierdo y otro derecho.",
+      "back": "Árbol binario"
+    },
+    {
+      "id": 22,
+      "front": "Árbol binario de búsqueda que organiza las claves de modo que las menores quedan en el subárbol izquierdo y las mayores en el derecho, según su política de duplicados.",
+      "back": "Árbol binario de búsqueda (BST)"
+    },
+    {
+      "id": 23,
+      "front": "Recorrido de un árbol binario que visita primero la raíz, después el subárbol izquierdo y finalmente el derecho.",
+      "back": "Preorden"
+    },
+    {
+      "id": 24,
+      "front": "Recorrido de un árbol binario que visita primero el subárbol izquierdo, después la raíz y finalmente el derecho.",
+      "back": "Inorden"
+    },
+    {
+      "id": 25,
+      "front": "Recorrido de un árbol binario que visita el subárbol izquierdo, después el derecho y finalmente la raíz.",
+      "back": "Postorden"
+    },
+    {
+      "id": 26,
+      "front": "Árbol binario de búsqueda autoequilibrado que mantiene una diferencia de altura de como máximo uno entre los subárboles de cada nodo.",
+      "back": "Árbol AVL"
+    },
+    {
+      "id": 27,
+      "front": "Árbol binario de búsqueda autoequilibrado que utiliza una asignación de colores a los nodos y restricciones sobre dichos colores para limitar la altura.",
+      "back": "Árbol rojinegro"
+    },
+    {
+      "id": 28,
+      "front": "Árbol de búsqueda equilibrado de múltiples vías que mantiene varias claves en cada nodo y se utiliza para organizar índices en almacenamiento secundario.",
+      "back": "Árbol B"
+    },
+    {
+      "id": 29,
+      "front": "Variante de árbol de búsqueda multivía cuyos datos o referencias a registros se concentran en hojas, habitualmente enlazadas para facilitar búsquedas por rango.",
+      "back": "Árbol B+"
+    },
+    {
+      "id": 30,
+      "front": "Árbol de prefijos en el que los caminos desde la raíz representan secuencias de símbolos que comparten prefijos comunes.",
+      "back": "Trie"
+    },
+    {
+      "id": 31,
+      "front": "Estructura que permite extraer el elemento con mayor o menor prioridad según un criterio, independientemente de su orden de inserción.",
+      "back": "Cola de prioridad"
+    },
+    {
+      "id": 32,
+      "front": "Árbol binario completo en el que cada nodo respeta una relación de orden con sus hijos, utilizado para implementar colas de prioridad.",
+      "back": "Montículo binario (heap)"
+    },
+    {
+      "id": 33,
+      "front": "Estructura matemática formada por un conjunto de vértices y las conexiones o relaciones que existen entre ellos.",
+      "back": "Grafo"
+    },
+    {
+      "id": 34,
+      "front": "Grafo cuyas aristas poseen un sentido determinado desde un vértice de origen hasta otro de destino.",
+      "back": "Grafo dirigido"
+    },
+    {
+      "id": 35,
+      "front": "Grafo que asigna un valor numérico a sus aristas para representar costes, distancias u otras magnitudes.",
+      "back": "Grafo ponderado"
+    },
+    {
+      "id": 36,
+      "front": "Representación de un grafo mediante una tabla cuadrada que indica qué pares de vértices están conectados por una arista.",
+      "back": "Matriz de adyacencia"
+    },
+    {
+      "id": 37,
+      "front": "Representación de un grafo mediante una colección que almacena para cada vértice los vértices con los que está conectado.",
+      "back": "Lista de adyacencia"
+    },
+    {
+      "id": 38,
+      "front": "Recorrido de un grafo que visita primero los vértices más cercanos al origen y suele utilizar una cola auxiliar.",
+      "back": "Búsqueda en anchura (BFS)"
+    },
+    {
+      "id": 39,
+      "front": "Recorrido de un grafo que explora una rama hasta donde sea posible antes de retroceder y puede utilizar una pila o recursividad.",
+      "back": "Búsqueda en profundidad (DFS)"
+    },
+    {
+      "id": 40,
+      "front": "Estructura abstracta que almacena elementos sin duplicados y permite operaciones como pertenencia, unión e intersección.",
+      "back": "Conjunto (set)"
+    },
+    {
+      "id": 41,
+      "front": "Estructura abstracta que establece asociaciones entre claves únicas y valores para recuperar cada valor a partir de su clave.",
+      "back": "Diccionario (map)"
+    },
+    {
+      "id": 42,
+      "front": "Estructura que utiliza una función de dispersión para determinar la posición o cubeta donde debe almacenarse o buscarse una clave.",
+      "back": "Tabla hash"
+    },
+    {
+      "id": 43,
+      "front": "Situación en una tabla de dispersión en la que dos claves distintas generan la misma posición de almacenamiento.",
+      "back": "Colisión"
+    },
+    {
+      "id": 44,
+      "front": "Técnica de resolución de colisiones que mantiene una colección de entradas asociadas a cada posición o cubeta de la tabla.",
+      "back": "Encadenamiento"
+    },
+    {
+      "id": 45,
+      "front": "Técnica de resolución de colisiones que busca otras posiciones de la propia tabla mediante una secuencia de sondeo.",
+      "back": "Direccionamiento abierto"
+    },
+    {
+      "id": 46,
+      "front": "Cociente entre el número de elementos almacenados y el número de posiciones o cubetas de una tabla hash.",
+      "back": "Factor de carga"
+    },
+    {
+      "id": 47,
+      "front": "Conjunto de datos relacionados tratado como una unidad lógica de almacenamiento y normalmente identificado mediante un nombre.",
+      "back": "Fichero"
+    },
+    {
+      "id": 48,
+      "front": "Campo o conjunto de campos que permite identificar o localizar registros de una organización de datos.",
+      "back": "Clave"
+    },
+    {
+      "id": 49,
+      "front": "Organización de fichero en la que los registros se almacenan y recorren en una secuencia determinada, sin requerir un índice auxiliar.",
+      "back": "Organización secuencial"
+    },
+    {
+      "id": 50,
+      "front": "Organización de fichero que calcula la posición de un registro a partir de su número relativo dentro del espacio de almacenamiento.",
+      "back": "Organización relativa"
+    },
+    {
+      "id": 51,
+      "front": "Organización de fichero que aplica una función a la clave del registro para determinar su posición o cubeta de almacenamiento.",
+      "back": "Organización por dispersión"
+    },
+    {
+      "id": 52,
+      "front": "Organización de fichero que emplea una estructura auxiliar de claves y referencias para localizar registros sin recorrer todo el fichero.",
+      "back": "Organización indexada"
+    },
+    {
+      "id": 53,
+      "front": "Organización que combina registros almacenados siguiendo un orden de clave con un índice que permite acceder directamente a ellos.",
+      "back": "Organización secuencial indexada"
+    },
+    {
+      "id": 54,
+      "front": "Método clásico de acceso secuencial indexado de IBM que combina un área de datos ordenados con índices y áreas de desbordamiento.",
+      "back": "ISAM"
+    },
+    {
+      "id": 55,
+      "front": "Familia de métodos de acceso a conjuntos de datos de IBM que incluye organizaciones por clave, orden de entrada y registro relativo.",
+      "back": "VSAM"
+    },
+    {
+      "id": 56,
+      "front": "Secuencia finita y definida de instrucciones que transforma unas entradas en resultados para resolver un problema.",
+      "back": "Algoritmo"
+    },
+    {
+      "id": 57,
+      "front": "Representación textual de un algoritmo mediante instrucciones estructuradas que no dependen de la sintaxis exacta de un lenguaje de programación.",
+      "back": "Pseudocódigo"
+    },
+    {
+      "id": 58,
+      "front": "Representación gráfica de un algoritmo mediante símbolos conectados que expresan acciones, decisiones y flujo de control.",
+      "back": "Diagrama de flujo"
+    },
+    {
+      "id": 59,
+      "front": "Técnica en la que una función se invoca directa o indirectamente a sí misma para resolver instancias más pequeñas de un problema.",
+      "back": "Recursividad"
+    },
+    {
+      "id": 60,
+      "front": "Condición de una función recursiva que permite obtener un resultado sin efectuar una nueva llamada y evita una recursión indefinida.",
+      "back": "Caso base"
+    },
+    {
+      "id": 61,
+      "front": "Notación asintótica que expresa una cota superior del crecimiento de una función de coste al aumentar el tamaño de la entrada.",
+      "back": "O grande (Big O)"
+    },
+    {
+      "id": 62,
+      "front": "Notación asintótica que expresa una cota inferior del crecimiento de una función de coste.",
+      "back": "Omega grande"
+    },
+    {
+      "id": 63,
+      "front": "Notación asintótica que expresa una cota ajustada tanto superior como inferior del orden de crecimiento de una función.",
+      "back": "Theta grande"
+    },
+    {
+      "id": 64,
+      "front": "Orden de complejidad temporal de un algoritmo cuyo número de operaciones permanece acotado independientemente del tamaño de la entrada.",
+      "back": "O(1)"
+    },
+    {
+      "id": 65,
+      "front": "Orden de complejidad de un algoritmo que reduce el espacio de búsqueda a la mitad en cada paso, como la búsqueda binaria.",
+      "back": "O(log n)"
+    },
+    {
+      "id": 66,
+      "front": "Algoritmo de búsqueda que compara sucesivamente los elementos de una colección hasta encontrar el valor deseado o agotar la colección.",
+      "back": "Búsqueda lineal"
+    },
+    {
+      "id": 67,
+      "front": "Algoritmo de búsqueda que compara la clave con el elemento central de una secuencia ordenada y descarta la mitad incompatible en cada iteración.",
+      "back": "Búsqueda binaria"
+    },
+    {
+      "id": 68,
+      "front": "Algoritmo de ordenación que compara elementos adyacentes y los intercambia repetidamente cuando se encuentran en orden incorrecto.",
+      "back": "Bubble sort (burbuja)"
+    },
+    {
+      "id": 69,
+      "front": "Algoritmo de ordenación que localiza el menor elemento de la parte no ordenada y lo sitúa en la siguiente posición definitiva.",
+      "back": "Selection sort (selección)"
+    },
+    {
+      "id": 70,
+      "front": "Algoritmo de ordenación que construye progresivamente una parte ordenada insertando cada nuevo elemento en la posición que le corresponde.",
+      "back": "Insertion sort (inserción)"
+    },
+    {
+      "id": 71,
+      "front": "Algoritmo de ordenación por divide y vencerás que divide la colección, ordena las partes y las combina mediante una operación de mezcla.",
+      "back": "Merge sort"
+    },
+    {
+      "id": 72,
+      "front": "Algoritmo de ordenación que elige un pivote, particiona los elementos según su relación con él y ordena recursivamente las particiones.",
+      "back": "Quick sort"
+    },
+    {
+      "id": 73,
+      "front": "Algoritmo de ordenación que construye un montículo y extrae sucesivamente sus elementos extremos para obtener una secuencia ordenada.",
+      "back": "Heap sort"
+    },
+    {
+      "id": 74,
+      "front": "Algoritmo de ordenación que aplica inserciones sobre elementos separados por intervalos decrecientes hasta terminar con un intervalo de uno.",
+      "back": "Shell sort"
+    },
+    {
+      "id": 75,
+      "front": "Algoritmo de ordenación que cuenta las apariciones de las posibles claves enteras en un intervalo conocido para reconstruir la secuencia ordenada.",
+      "back": "Counting sort"
+    },
+    {
+      "id": 76,
+      "front": "Algoritmo de ordenación que procesa sucesivamente los dígitos o posiciones de las claves mediante una ordenación auxiliar adecuada.",
+      "back": "Radix sort"
+    },
+    {
+      "id": 77,
+      "front": "Algoritmo de ordenación que distribuye los elementos entre varios recipientes según su valor y ordena cada recipiente antes de reunirlos.",
+      "back": "Bucket sort"
+    },
+    {
+      "id": 78,
+      "front": "Propiedad de un algoritmo de ordenación que conserva el orden relativo original entre elementos que tienen la misma clave.",
+      "back": "Estabilidad"
+    },
+    {
+      "id": 79,
+      "front": "Estrategia de diseño que descompone un problema en subproblemas de menor tamaño, los resuelve y combina sus resultados.",
+      "back": "Divide y vencerás"
+    },
+    {
+      "id": 80,
+      "front": "Estrategia que resuelve subproblemas superpuestos almacenando sus resultados para evitar cálculos repetidos.",
+      "back": "Programación dinámica"
+    },
+    {
+      "id": 81,
+      "front": "Estrategia algorítmica que toma en cada etapa la decisión localmente más favorable con la intención de alcanzar una solución global.",
+      "back": "Algoritmo voraz (greedy)"
+    },
+    {
+      "id": 82,
+      "front": "Estrategia de búsqueda que construye soluciones parciales y retrocede al detectar que una elección no puede conducir a una solución válida.",
+      "back": "Backtracking"
+    },
+    {
+      "id": 83,
+      "front": "Algoritmo que calcula caminos mínimos desde un vértice de origen en un grafo ponderado cuyas aristas tienen pesos no negativos.",
+      "back": "Dijkstra"
+    },
+    {
+      "id": 84,
+      "front": "Algoritmo de caminos mínimos desde un origen que admite aristas de peso negativo y permite detectar ciclos negativos alcanzables.",
+      "back": "Bellman-Ford"
+    },
+    {
+      "id": 85,
+      "front": "Algoritmo de programación dinámica que calcula las distancias mínimas entre todos los pares de vértices de un grafo.",
+      "back": "Floyd-Warshall"
+    },
+    {
+      "id": 86,
+      "front": "Algoritmo voraz que construye un árbol de expansión mínima incorporando aristas por orden creciente de peso sin formar ciclos.",
+      "back": "Kruskal"
+    },
+    {
+      "id": 87,
+      "front": "Algoritmo voraz que construye un árbol de expansión mínima ampliando un árbol inicial mediante la arista de menor peso que conecta con un nuevo vértice.",
+      "back": "Prim"
+    },
+    {
+      "id": 88,
+      "front": "Formato textual tabular que representa registros mediante líneas y separa los campos mediante comas u otros delimitadores según la variante.",
+      "back": "CSV"
+    },
+    {
+      "id": 89,
+      "front": "Formato textual de intercambio de datos estructurados que representa objetos, arrays, cadenas, números, valores booleanos y nulos.",
+      "back": "JSON"
+    },
+    {
+      "id": 90,
+      "front": "Lenguaje de marcado extensible que representa información jerárquica mediante elementos, atributos y etiquetas definidos según las necesidades del documento.",
+      "back": "XML"
+    },
+    {
+      "id": 91,
+      "front": "Formato textual de serialización legible que emplea indentación para expresar estructuras y es frecuente en archivos de configuración.",
+      "back": "YAML"
+    },
+    {
+      "id": 92,
+      "front": "Formato documental diseñado para conservar la presentación visual de un documento con independencia del equipo y programa que lo abre.",
+      "back": "PDF"
+    },
+    {
+      "id": 93,
+      "front": "Variante normalizada del formato PDF que establece restricciones para facilitar la preservación de documentos electrónicos a largo plazo.",
+      "back": "PDF/A"
+    },
+    {
+      "id": 94,
+      "front": "Familia de formatos ofimáticos abiertos normalizados que incluye las extensiones ODT, ODS y ODP para documentos, hojas de cálculo y presentaciones.",
+      "back": "OpenDocument (ODF)"
+    },
+    {
+      "id": 95,
+      "front": "Familia de formatos ofimáticos basados en XML y empaquetado ZIP que incluye DOCX, XLSX y PPTX.",
+      "back": "Office Open XML (OOXML)"
+    },
+    {
+      "id": 96,
+      "front": "Formato de imagen rasterizada que utiliza compresión sin pérdida y admite transparencia mediante un canal alfa.",
+      "back": "PNG"
+    },
+    {
+      "id": 97,
+      "front": "Formato de imagen vectorial basado en XML que describe figuras, trazados y texto escalables sin pérdida de resolución.",
+      "back": "SVG"
+    },
+    {
+      "id": 98,
+      "front": "Formato contenedor que agrupa archivos y metadatos de directorio en un único fichero sin incorporar compresión por sí mismo.",
+      "back": "TAR"
+    },
+    {
+      "id": 99,
+      "front": "Formato binario de serialización basado en esquemas que representa mensajes estructurados de manera compacta y utiliza habitualmente archivos de definición .proto.",
+      "back": "Protocol Buffers"
+    },
+    {
+      "id": 100,
+      "front": "Formato abierto de almacenamiento columnar de datos utilizado en sistemas analíticos y procesamiento de grandes conjuntos de datos.",
+      "back": "Apache Parquet"
+    }
+  ]
+}
