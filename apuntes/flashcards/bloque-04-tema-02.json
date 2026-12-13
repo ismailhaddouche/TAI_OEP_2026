@@ -144,8 +144,8 @@
     },
     {
       "id": 29,
-      "front": "Base de datos de sistema de SQL Server que conserva información sobre tareas programadas, copias y actividades administrativas.",
-      "back": "msdb"
+      "front": "Herramienta de línea de comandos de MySQL que realiza tareas administrativas como consultar la actividad del servidor y comprobar si responde.",
+      "back": "mysqladmin"
     },
     {
       "id": 30,
@@ -294,13 +294,13 @@
     },
     {
       "id": 59,
-      "front": "Técnica que recupera o libera memoria de una máquina virtual mediante un controlador que coopera con el hipervisor.",
-      "back": "Ballooning"
+      "front": "Cliente interactivo de PostgreSQL que ejecuta instrucciones SQL y admite metacomandos como la barra inversa seguida de dt para listar tablas.",
+      "back": "psql"
     },
     {
       "id": 60,
-      "front": "Práctica de asignar a máquinas virtuales más recursos virtuales que los recursos físicos disponibles simultáneamente.",
-      "back": "Overcommit"
+      "front": "Utilidad de PostgreSQL que permite exportar lógicamente todas las bases de datos del clúster junto con objetos globales como los roles.",
+      "back": "pg_dumpall"
     },
     {
       "id": 61,
@@ -454,8 +454,8 @@
     },
     {
       "id": 91,
-      "front": "Tecnología que identifica los bloques de discos virtuales modificados para facilitar copias incrementales eficientes de máquinas virtuales.",
-      "back": "Changed Block Tracking (CBT)"
+      "front": "Herramienta de PostgreSQL que controla el inicio, la parada, el reinicio y la consulta del estado de una instancia del servidor.",
+      "back": "pg_ctl"
     },
     {
       "id": 92,
