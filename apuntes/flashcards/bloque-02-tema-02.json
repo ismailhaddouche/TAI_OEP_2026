@@ -144,8 +144,8 @@
     },
     {
       "id": 29,
-      "front": "Interfaz de almacenamiento y periféricos cuyo conjunto de comandos se utiliza también sobre transportes como SAS e iSCSI.",
-      "back": "SCSI"
+      "front": "Técnica de fabricación aditiva que deposita capas sucesivas de un filamento termoplástico calentado y extruido.",
+      "back": "FDM"
     },
     {
       "id": 30,
@@ -259,8 +259,8 @@
     },
     {
       "id": 52,
-      "front": "Soporte óptico cuya variante CD-ROM se utiliza para almacenar datos y cuya capacidad típica es de 700 MB.",
-      "back": "CD"
+      "front": "Interfaz de almacenamiento y periféricos cuyo conjunto de comandos se utiliza también sobre transportes como SAS e iSCSI.",
+      "back": "SCSI"
     },
     {
       "id": 53,
@@ -344,8 +344,8 @@
     },
     {
       "id": 69,
-      "front": "Tipo de memoria flash NAND que almacena dos bits por celda en la clasificación comercial habitual, frente a SLC, TLC y QLC.",
-      "back": "MLC"
+      "front": "Nivel RAID que distribuye los datos por bloques y mantiene la información de paridad en un disco dedicado.",
+      "back": "RAID 4"
     },
     {
       "id": 70,
@@ -369,8 +369,8 @@
     },
     {
       "id": 74,
-      "front": "Disco de reserva que puede incorporarse automáticamente a un conjunto RAID cuando falla una de sus unidades activas.",
-      "back": "Hot spare"
+      "front": "Tipo de memoria flash NAND que almacena dos bits por celda en la clasificación comercial habitual, frente a SLC, TLC y QLC.",
+      "back": "MLC"
     },
     {
       "id": 75,
