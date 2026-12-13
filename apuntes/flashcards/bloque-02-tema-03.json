@@ -309,13 +309,13 @@
     },
     {
       "id": 62,
-      "front": "Notación asintótica que expresa una cota inferior del crecimiento de una función de coste.",
-      "back": "Omega grande"
+      "front": "Medida del crecimiento de la cantidad de memoria adicional utilizada por un algoritmo en función del tamaño de la entrada.",
+      "back": "Complejidad espacial"
     },
     {
       "id": 63,
-      "front": "Notación asintótica que expresa una cota ajustada tanto superior como inferior del orden de crecimiento de una función.",
-      "back": "Theta grande"
+      "front": "Medida del crecimiento del coste de ejecución de un algoritmo en función del tamaño de los datos de entrada.",
+      "back": "Complejidad temporal"
     },
     {
       "id": 64,
@@ -369,8 +369,8 @@
     },
     {
       "id": 74,
-      "front": "Algoritmo de ordenación que aplica inserciones sobre elementos separados por intervalos decrecientes hasta terminar con un intervalo de uno.",
-      "back": "Shell sort"
+      "front": "Número de hijos inmediatos que posee un nodo en un árbol enraizado, cuyo máximo determina el grado del árbol.",
+      "back": "Grado del nodo"
     },
     {
       "id": 75,
@@ -384,8 +384,8 @@
     },
     {
       "id": 77,
-      "front": "Algoritmo de ordenación que distribuye los elementos entre varios recipientes según su valor y ordena cada recipiente antes de reunirlos.",
-      "back": "Bucket sort"
+      "front": "Árbol que contiene todos los vértices de un grafo conexo y un subconjunto de sus aristas sin formar ciclos.",
+      "back": "Árbol de expansión"
     },
     {
       "id": 78,
@@ -494,8 +494,8 @@
     },
     {
       "id": 99,
-      "front": "Formato binario de serialización basado en esquemas que representa mensajes estructurados de manera compacta y utiliza habitualmente archivos de definición .proto.",
-      "back": "Protocol Buffers"
+      "front": "Formato de imagen rasterizada habitual para fotografías que utiliza generalmente compresión con pérdida basada en transformadas.",
+      "back": "JPEG"
     },
     {
       "id": 100,
