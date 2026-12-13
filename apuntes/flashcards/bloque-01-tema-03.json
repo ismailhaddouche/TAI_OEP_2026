@@ -1,0 +1,506 @@
+{
+  "id": "I.3",
+  "title": "El Gobierno: composición, nombramiento y cese. Las funciones del Gobierno. Relaciones entre el Gobierno y las Cortes Generales.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Órgano constitucional que encabeza el poder ejecutivo y dirige la política interior y exterior del Estado.",
+      "back": "Gobierno"
+    },
+    {
+      "id": 2,
+      "front": "Título constitucional que regula el Gobierno y la Administración a través de los artículos 97 a 107.",
+      "back": "Título IV"
+    },
+    {
+      "id": 3,
+      "front": "Título constitucional que regula las relaciones entre el Gobierno y las Cortes Generales.",
+      "back": "Título V"
+    },
+    {
+      "id": 4,
+      "front": "Norma de 27 de noviembre que regula la composición, organización, funcionamiento y control del Gobierno.",
+      "back": "Ley 50/1997"
+    },
+    {
+      "id": 5,
+      "front": "Norma que establece los requisitos de idoneidad e incompatibilidades de los altos cargos de la AGE.",
+      "back": "Ley 3/2015"
+    },
+    {
+      "id": 6,
+      "front": "Norma que regula la organización y el régimen jurídico de la Administración General del Estado.",
+      "back": "Ley 40/2015"
+    },
+    {
+      "id": 7,
+      "front": "Norma que regula el procedimiento administrativo común y contiene los principios de buena regulación.",
+      "back": "Ley 39/2015"
+    },
+    {
+      "id": 8,
+      "front": "Principio de organización gubernamental conforme al cual el presidente fija las directrices políticas y coordina a los miembros.",
+      "back": "Dirección presidencial"
+    },
+    {
+      "id": 9,
+      "front": "Principio conforme al cual los miembros del Gobierno actúan conjuntamente en el Consejo de Ministros y las Comisiones Delegadas.",
+      "back": "Colegialidad"
+    },
+    {
+      "id": 10,
+      "front": "Principio conforme al cual los ministros conservan su propia competencia y responsabilidad directa en la gestión.",
+      "back": "Principio departamental"
+    },
+    {
+      "id": 11,
+      "front": "Artículo constitucional que obliga a la Administración a servir objetivamente los intereses generales con pleno sometimiento a la ley y al Derecho.",
+      "back": "Artículo 103 CE"
+    },
+    {
+      "id": 12,
+      "front": "Artículo constitucional que atribuye a las Fuerzas y Cuerpos de Seguridad la protección de los derechos y la seguridad ciudadana.",
+      "back": "Artículo 104 CE"
+    },
+    {
+      "id": 13,
+      "front": "Artículo constitucional que contempla la audiencia ciudadana y el acceso a los archivos y registros administrativos.",
+      "back": "Artículo 105 CE"
+    },
+    {
+      "id": 14,
+      "front": "Artículo constitucional que atribuye a los tribunales el control de la potestad reglamentaria y la legalidad administrativa.",
+      "back": "Artículo 106 CE"
+    },
+    {
+      "id": 15,
+      "front": "Artículo constitucional que identifica al Consejo de Estado como supremo órgano consultivo del Gobierno.",
+      "back": "Artículo 107 CE"
+    },
+    {
+      "id": 16,
+      "front": "Miembro necesario del Gobierno que dirige su acción y coordina a los demás miembros.",
+      "back": "Presidente del Gobierno"
+    },
+    {
+      "id": 17,
+      "front": "Miembro facultativo del Gobierno que ejerce las funciones que le encomienda el presidente.",
+      "back": "Vicepresidente"
+    },
+    {
+      "id": 18,
+      "front": "Miembro del Gobierno al que se atribuyen funciones concretas sin ser titular de un departamento ministerial.",
+      "back": "Ministro sin cartera"
+    },
+    {
+      "id": 19,
+      "front": "Órgano colegiado general en el que se reúnen los miembros del Gobierno para adoptar decisiones o deliberar.",
+      "back": "Consejo de Ministros"
+    },
+    {
+      "id": 20,
+      "front": "Persona que ejerce la secretaría del Consejo de Ministros conforme a la Ley del Gobierno.",
+      "back": "Ministro de la Presidencia"
+    },
+    {
+      "id": 21,
+      "front": "Carácter de las deliberaciones del Consejo de Ministros y de las Comisiones Delegadas del Gobierno.",
+      "back": "Secreto"
+    },
+    {
+      "id": 22,
+      "front": "Órganos colegiados especializados que examinan cuestiones gubernamentales que afectan a varios ministerios.",
+      "back": "Comisiones Delegadas del Gobierno"
+    },
+    {
+      "id": 23,
+      "front": "Instrumento jurídico con el que se crean, modifican y suprimen las Comisiones Delegadas del Gobierno.",
+      "back": "Real decreto acordado en Consejo de Ministros"
+    },
+    {
+      "id": 24,
+      "front": "Órgano que ejecuta la acción del Gobierno en un sector concreto bajo la dirección del ministro o del presidente.",
+      "back": "Secretaría de Estado"
+    },
+    {
+      "id": 25,
+      "front": "Órgano colegiado que prepara los asuntos que serán sometidos al Consejo de Ministros y no puede decidir por delegación de este.",
+      "back": "Comisión General de Secretarios de Estado y Subsecretarios"
+    },
+    {
+      "id": 26,
+      "front": "Titular que preside la Comisión General de Secretarios de Estado y Subsecretarios en defecto de un vicepresidente.",
+      "back": "Ministro de la Presidencia"
+    },
+    {
+      "id": 27,
+      "front": "Titular que ejerce ordinariamente la secretaría de la Comisión General de Secretarios de Estado y Subsecretarios.",
+      "back": "Subsecretario de la Presidencia"
+    },
+    {
+      "id": 28,
+      "front": "Carácter que tienen las deliberaciones de la Comisión General de Secretarios de Estado y Subsecretarios.",
+      "back": "Reservado"
+    },
+    {
+      "id": 29,
+      "front": "Órgano de apoyo encargado de custodiar las actas, tramitar los asuntos del Consejo y asegurar la correcta publicación de sus disposiciones.",
+      "back": "Secretariado del Gobierno"
+    },
+    {
+      "id": 30,
+      "front": "Órganos de apoyo político y técnico que realizan tareas de confianza y asesoramiento especial para los miembros del Gobierno y secretarios de Estado.",
+      "back": "Gabinetes"
+    },
+    {
+      "id": 31,
+      "front": "Situación administrativa del funcionario nombrado miembro de un gabinete que no opta por permanecer en servicio activo.",
+      "back": "Servicios especiales"
+    },
+    {
+      "id": 32,
+      "front": "Órgano directivo necesario de cada ministerio cuyo titular ostenta la representación ordinaria del departamento y dirige sus servicios comunes.",
+      "back": "Subsecretaría"
+    },
+    {
+      "id": 33,
+      "front": "Órgano que depende inmediatamente de la Subsecretaría y ejerce funciones de producción normativa, asistencia jurídica y publicaciones.",
+      "back": "Secretaría General Técnica"
+    },
+    {
+      "id": 34,
+      "front": "Órganos superiores de la organización central de la Administración General del Estado.",
+      "back": "Ministros y secretarios de Estado"
+    },
+    {
+      "id": 35,
+      "front": "Categoría de los órganos centrales de la AGE encargados de desarrollar y ejecutar los planes de los órganos superiores.",
+      "back": "Órganos directivos"
+    },
+    {
+      "id": 36,
+      "front": "Subgrupo de clasificación funcionarial exigido con carácter general para el nombramiento de subsecretarios.",
+      "back": "A1"
+    },
+    {
+      "id": 37,
+      "front": "Órgano directivo de categoría equivalente a subsecretario cuyo nombramiento exige cualificación y experiencia en gestión pública o privada.",
+      "back": "Secretario general"
+    },
+    {
+      "id": 38,
+      "front": "Órgano directivo que gestiona áreas funcionalmente homogéneas y admite excepcionalmente un titular no funcionario si se motiva en el real decreto de estructura.",
+      "back": "Dirección General"
+    },
+    {
+      "id": 39,
+      "front": "Órgano directivo central cuyo titular no tiene la consideración de alto cargo y ejecuta proyectos bajo supervisión del director general u órgano del que dependa.",
+      "back": "Subdirección General"
+    },
+    {
+      "id": 40,
+      "front": "Proporción mínima de cada sexo en los nombramientos de secretarios de Estado y órganos directivos de cada departamento conforme al principio de representación equilibrada.",
+      "back": "40 %"
+    },
+    {
+      "id": 41,
+      "front": "Condición territorial exigida a los participantes en sesiones a distancia del Consejo de Ministros.",
+      "back": "Encontrarse en territorio español"
+    },
+    {
+      "id": 42,
+      "front": "Supremo órgano consultivo del Gobierno dotado de autonomía orgánica y funcional para garantizar su independencia.",
+      "back": "Consejo de Estado"
+    },
+    {
+      "id": 43,
+      "front": "Norma orgánica que regula el Consejo de Estado y sus funciones consultivas.",
+      "back": "Ley Orgánica 3/1980"
+    },
+    {
+      "id": 44,
+      "front": "Órgano del Consejo de Estado integrado por su presidente, los consejeros permanentes y el secretario general.",
+      "back": "Comisión Permanente"
+    },
+    {
+      "id": 45,
+      "front": "Órgano del Consejo de Estado en el que participan los consejeros permanentes, natos y electivos junto a su presidente y secretario general.",
+      "back": "Pleno"
+    },
+    {
+      "id": 46,
+      "front": "Clase de consejero de Estado que adquieren con carácter vitalicio los expresidentes del Gobierno.",
+      "back": "Consejero nato"
+    },
+    {
+      "id": 47,
+      "front": "Número mínimo de secciones que debe tener el Consejo de Estado.",
+      "back": "Ocho"
+    },
+    {
+      "id": 48,
+      "front": "Carácter ordinario de los dictámenes del Consejo de Estado cuando ninguna disposición legal establece lo contrario.",
+      "back": "No vinculante"
+    },
+    {
+      "id": 49,
+      "front": "Clase de consulta al Consejo de Estado que debe realizarse obligatoriamente por exigencia legal.",
+      "back": "Consulta preceptiva"
+    },
+    {
+      "id": 50,
+      "front": "Órgano que resuelve un asunto de consulta preceptiva cuando el ministro consultante discrepa del dictamen del Consejo de Estado.",
+      "back": "Consejo de Ministros"
+    },
+    {
+      "id": 51,
+      "front": "Procedimiento parlamentario mediante el cual el Congreso otorga su confianza al candidato a la Presidencia del Gobierno.",
+      "back": "Investidura"
+    },
+    {
+      "id": 52,
+      "front": "Precepto constitucional que regula la propuesta del candidato y el procedimiento ordinario de investidura.",
+      "back": "Artículo 99 CE"
+    },
+    {
+      "id": 53,
+      "front": "Autoridad que propone al candidato a presidente del Gobierno tras consultar a los representantes de los grupos políticos con representación parlamentaria.",
+      "back": "Rey"
+    },
+    {
+      "id": 54,
+      "front": "Autoridad por cuyo conducto el Rey propone un candidato a la Presidencia del Gobierno.",
+      "back": "Presidente del Congreso"
+    },
+    {
+      "id": 55,
+      "front": "Cámara que debe otorgar su confianza al candidato para que pueda ser nombrado presidente del Gobierno.",
+      "back": "Congreso de los Diputados"
+    },
+    {
+      "id": 56,
+      "front": "Mayoría necesaria para que un candidato obtenga la confianza del Congreso en la primera votación de investidura.",
+      "back": "Mayoría absoluta"
+    },
+    {
+      "id": 57,
+      "front": "Tiempo que debe transcurrir entre la primera y segunda votación de investidura de la misma candidatura.",
+      "back": "48 horas"
+    },
+    {
+      "id": 58,
+      "front": "Mayoría necesaria para que un candidato obtenga la confianza del Congreso en segunda votación de investidura.",
+      "back": "Mayoría simple"
+    },
+    {
+      "id": 59,
+      "front": "Plazo desde la primera votación de investidura tras el que deben disolverse ambas Cámaras si ningún candidato obtiene la confianza.",
+      "back": "Dos meses"
+    },
+    {
+      "id": 60,
+      "front": "Autoridad que refrenda la disolución de las Cámaras por fracaso del procedimiento de investidura.",
+      "back": "Presidente del Congreso"
+    },
+    {
+      "id": 61,
+      "front": "Autoridad que nombra y separa a los vicepresidentes y ministros a propuesta del presidente del Gobierno.",
+      "back": "Rey"
+    },
+    {
+      "id": 62,
+      "front": "Forma jurídica del nombramiento y separación de los demás miembros del Gobierno.",
+      "back": "Real decreto"
+    },
+    {
+      "id": 63,
+      "front": "Función representativa compatible con el cargo de miembro del Gobierno según la Constitución.",
+      "back": "Mandato parlamentario"
+    },
+    {
+      "id": 64,
+      "front": "Edad mínima exigida por la Ley del Gobierno para ser miembro del Gobierno.",
+      "back": "18 años"
+    },
+    {
+      "id": 65,
+      "front": "Porcentaje mínimo de cada sexo en el conjunto de titulares de vicepresidencias y ministerios conforme a la Ley del Gobierno.",
+      "back": "40 %"
+    },
+    {
+      "id": 66,
+      "front": "Miembros del Gobierno que asumen preferentemente la suplencia del presidente en caso de vacante, ausencia o enfermedad.",
+      "back": "Vicepresidentes según su orden de prelación"
+    },
+    {
+      "id": 67,
+      "front": "Instrumento mediante el cual el presidente determina qué miembro del Gobierno suplirá a un ministro para el despacho ordinario.",
+      "back": "Real decreto del presidente del Gobierno"
+    },
+    {
+      "id": 68,
+      "front": "Artículo constitucional que regula las causas de cese del Gobierno y su continuidad hasta la toma de posesión del nuevo.",
+      "back": "Artículo 101 CE"
+    },
+    {
+      "id": 69,
+      "front": "Denominación que recibe el Gobierno cesante mientras continúa ejerciendo sus funciones hasta la toma de posesión del siguiente.",
+      "back": "Gobierno en funciones"
+    },
+    {
+      "id": 70,
+      "front": "Ámbito al que debe limitar su actuación el Gobierno en funciones salvo urgencia acreditada o interés general expresamente justificado.",
+      "back": "Despacho ordinario de los asuntos públicos"
+    },
+    {
+      "id": 71,
+      "front": "Facultad del presidente del Gobierno que queda prohibida durante el período en funciones y que permite verificar si mantiene la confianza parlamentaria.",
+      "back": "Planteamiento de cuestión de confianza"
+    },
+    {
+      "id": 72,
+      "front": "Proyecto económico anual cuya aprobación está expresamente prohibida al Gobierno en funciones.",
+      "back": "Proyecto de Presupuestos Generales del Estado"
+    },
+    {
+      "id": 73,
+      "front": "Iniciativas legislativas que el Gobierno en funciones tiene expresamente prohibido presentar ante las Cámaras.",
+      "back": "Proyectos de ley"
+    },
+    {
+      "id": 74,
+      "front": "Causa de cese del Gobierno que provoca la suspensión de las delegaciones legislativas durante todo el período en funciones.",
+      "back": "Celebración de elecciones generales"
+    },
+    {
+      "id": 75,
+      "front": "Artículo constitucional que atribuye al Gobierno la dirección política, la función ejecutiva y la potestad reglamentaria.",
+      "back": "Artículo 97 CE"
+    },
+    {
+      "id": 76,
+      "front": "Facultad gubernamental de aprobar disposiciones de carácter general subordinadas a la Constitución y a la ley.",
+      "back": "Potestad reglamentaria"
+    },
+    {
+      "id": 77,
+      "front": "Órgano que crea, modifica y suprime los departamentos ministeriales y las secretarías de Estado mediante real decreto.",
+      "back": "Presidente del Gobierno"
+    },
+    {
+      "id": 78,
+      "front": "Órgano que aprueba los proyectos de ley y los reales decretos-leyes y legislativos.",
+      "back": "Consejo de Ministros"
+    },
+    {
+      "id": 79,
+      "front": "Órgano consultivo cuyo dictamen precede a la aprobación gubernamental de reglamentos de ejecución de las leyes.",
+      "back": "Consejo de Estado"
+    },
+    {
+      "id": 80,
+      "front": "Técnica mediante la cual un órgano atribuye a otro el ejercicio de competencias sin transferir su titularidad.",
+      "back": "Delegación de competencias"
+    },
+    {
+      "id": 81,
+      "front": "Técnica mediante la cual el Consejo de Ministros asume motivadamente un asunto atribuido a una Comisión Delegada.",
+      "back": "Avocación"
+    },
+    {
+      "id": 82,
+      "front": "Norma con rango de ley que dicta el Gobierno previa delegación expresa de las Cortes Generales.",
+      "back": "Real decreto legislativo"
+    },
+    {
+      "id": 83,
+      "front": "Norma provisional con rango de ley que dicta el Gobierno ante una situación de extraordinaria y urgente necesidad.",
+      "back": "Real decreto-ley"
+    },
+    {
+      "id": 84,
+      "front": "Forma de las disposiciones y resoluciones que la Ley del Gobierno atribuye individualmente al presidente.",
+      "back": "Real decreto del presidente del Gobierno"
+    },
+    {
+      "id": 85,
+      "front": "Forma de las disposiciones y resoluciones que deben adoptar los ministros en las materias propias de su departamento.",
+      "back": "Orden ministerial"
+    },
+    {
+      "id": 86,
+      "front": "Documento que acompaña a una iniciativa normativa para justificar su oportunidad y analizar sus efectos.",
+      "back": "Memoria del Análisis de Impacto Normativo"
+    },
+    {
+      "id": 87,
+      "front": "Instrumento anual que recoge las iniciativas legislativas y reglamentarias que el Gobierno prevé elevar para su aprobación.",
+      "back": "Plan Anual Normativo"
+    },
+    {
+      "id": 88,
+      "front": "Cámara ante la que el Gobierno responde solidariamente de su gestión política.",
+      "back": "Congreso de los Diputados"
+    },
+    {
+      "id": 89,
+      "front": "Precepto constitucional que establece la responsabilidad política solidaria del Gobierno ante el Congreso.",
+      "back": "Artículo 108 CE"
+    },
+    {
+      "id": 90,
+      "front": "Instrumentos de control parlamentario que permiten obtener información o explicaciones del Gobierno y de sus miembros.",
+      "back": "Preguntas e interpelaciones"
+    },
+    {
+      "id": 91,
+      "front": "Instrumento de control que puede dar lugar a una moción mediante la que una Cámara manifiesta su posición.",
+      "back": "Interpelación"
+    },
+    {
+      "id": 92,
+      "front": "Procedimiento por el que el presidente, previa deliberación del Consejo de Ministros, solicita al Congreso su confianza sobre su programa o una declaración de política general.",
+      "back": "Cuestión de confianza"
+    },
+    {
+      "id": 93,
+      "front": "Mayoría necesaria para que el Congreso otorgue la confianza solicitada por el presidente del Gobierno.",
+      "back": "Mayoría simple"
+    },
+    {
+      "id": 94,
+      "front": "Consecuencia constitucional de la denegación de una cuestión de confianza por el Congreso.",
+      "back": "Dimisión del Gobierno"
+    },
+    {
+      "id": 95,
+      "front": "Procedimiento parlamentario mediante el que se exige la responsabilidad política del Gobierno proponiendo simultáneamente un candidato alternativo.",
+      "back": "Moción de censura"
+    },
+    {
+      "id": 96,
+      "front": "Fracción mínima de los diputados necesaria para proponer una moción de censura.",
+      "back": "Una décima parte"
+    },
+    {
+      "id": 97,
+      "front": "Mayoría requerida en el Congreso para aprobar una moción de censura contra el Gobierno.",
+      "back": "Mayoría absoluta"
+    },
+    {
+      "id": 98,
+      "front": "Plazo mínimo desde la presentación de una moción de censura hasta que pueda ser votada.",
+      "back": "Cinco días"
+    },
+    {
+      "id": 99,
+      "front": "Plazo inicial desde la presentación de una moción de censura en que pueden presentarse mociones alternativas.",
+      "back": "Dos días"
+    },
+    {
+      "id": 100,
+      "front": "Plazo mínimo que debe transcurrir entre una disolución de las Cámaras y otra nueva disolución ordinaria, salvo el supuesto de investidura fallida.",
+      "back": "Un año"
+    }
+  ]
+}
