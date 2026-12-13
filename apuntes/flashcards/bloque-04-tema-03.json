@@ -74,13 +74,13 @@
     },
     {
       "id": 15,
-      "front": "Comando POP3 que recupera el contenido de un mensaje identificado mediante su número dentro del buzón.",
-      "back": "RETR"
+      "front": "Puerto TCP predeterminado para acceder mediante POP3 sin TLS implícito, aunque el protocolo permite negociar protección posteriormente.",
+      "back": "110"
     },
     {
       "id": 16,
-      "front": "Comando POP3 que marca un mensaje para eliminarlo al completarse correctamente la fase de actualización del buzón.",
-      "back": "DELE"
+      "front": "Puerto TCP predeterminado para acceder a buzones mediante IMAP sin TLS implícito.",
+      "back": "143"
     },
     {
       "id": 17,
@@ -99,8 +99,8 @@
     },
     {
       "id": 20,
-      "front": "Comando IMAP que permite recibir notificaciones de cambios del buzón sin consultar repetidamente el servidor.",
-      "back": "IDLE"
+      "front": "Puerto TCP habitual para acceder a buzones mediante POP3 con protección TLS implícita desde el comienzo de la conexión.",
+      "back": "995"
     },
     {
       "id": 21,
@@ -109,13 +109,13 @@
     },
     {
       "id": 22,
-      "front": "Tipo de contenido MIME que agrupa partes independientes de un mensaje, como el texto principal y archivos adjuntos.",
-      "back": "multipart/mixed"
+      "front": "Servidor de correo histórico de Unix que actúa como agente de transferencia de mensajes mediante SMTP.",
+      "back": "Sendmail"
     },
     {
       "id": 23,
-      "front": "Tipo de contenido MIME que ofrece representaciones alternativas de la misma información, como texto plano y HTML.",
-      "back": "multipart/alternative"
+      "front": "Producto de Microsoft para gestionar correo electrónico, calendarios y contactos en entornos corporativos.",
+      "back": "Microsoft Exchange"
     },
     {
       "id": 24,
