@@ -309,8 +309,8 @@
     },
     {
       "id": 62,
-      "front": "Comando de systemd para consultar los mensajes registrados por una unidad o servicio identificado por su nombre.",
-      "back": "journalctl -u UNIDAD"
+      "front": "Comando que indica a systemd que vuelva a leer las definiciones de unidades sin reiniciar automáticamente los servicios.",
+      "back": "systemctl daemon-reload"
     },
     {
       "id": 63,
@@ -319,8 +319,8 @@
     },
     {
       "id": 64,
-      "front": "Opción de journalctl que permite filtrar los registros de una unidad o servicio determinado de systemd.",
-      "back": "-u"
+      "front": "Comando de systemd para consultar los mensajes registrados por una unidad o servicio identificado por su nombre.",
+      "back": "journalctl -u UNIDAD"
     },
     {
       "id": 65,
