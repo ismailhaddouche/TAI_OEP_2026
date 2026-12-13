@@ -1,0 +1,506 @@
+{
+  "id": "III.9",
+  "title": "Repositorios: estructura y actualización. Generación de código y documentación. Metodologías de desarrollo de aplicaciones: enfoques clásicos y ágiles. Modelos de integración continua: herramientas y aplicaciones. Pruebas. Programas para control de versiones. Plataformas de desarrollo colaborativo de software.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Almacén organizado que conserva archivos, código fuente, documentación y, cuando procede, el historial de sus modificaciones.",
+      "back": "Repositorio"
+    },
+    {
+      "id": 2,
+      "front": "Repositorio que contiene la totalidad de la copia de trabajo y del historial disponible en el equipo de un desarrollador.",
+      "back": "Repositorio local"
+    },
+    {
+      "id": 3,
+      "front": "Repositorio alojado en un servidor al que varios desarrolladores pueden enviar cambios y del que pueden recuperar actualizaciones.",
+      "back": "Repositorio remoto"
+    },
+    {
+      "id": 4,
+      "front": "Repositorio único que agrupa el código fuente de múltiples proyectos, servicios o módulos relacionados de una organización.",
+      "back": "Monorepo"
+    },
+    {
+      "id": 5,
+      "front": "Disciplina que identifica y controla versiones, modificaciones y estados de los componentes que forman un producto software.",
+      "back": "Gestión de configuración"
+    },
+    {
+      "id": 6,
+      "front": "Estado aprobado y documentado de uno o varios elementos de configuración que sirve de referencia para cambios posteriores.",
+      "back": "Línea base"
+    },
+    {
+      "id": 7,
+      "front": "Archivo de Git que especifica patrones de archivos no versionados que deben excluirse normalmente del seguimiento del repositorio.",
+      "back": ".gitignore"
+    },
+    {
+      "id": 8,
+      "front": "Documento que suele presentar la finalidad, requisitos, instalación y utilización de un proyecto de software.",
+      "back": "README.md"
+    },
+    {
+      "id": 9,
+      "front": "Conjunto de herramientas que automatiza o asiste actividades de análisis, diseño, implementación y mantenimiento del software.",
+      "back": "CASE"
+    },
+    {
+      "id": 10,
+      "front": "Proceso que obtiene modelos o documentación de diseño a partir de código o estructuras de un sistema existente.",
+      "back": "Ingeniería inversa"
+    },
+    {
+      "id": 11,
+      "front": "Proceso que transforma modelos o especificaciones de diseño en código fuente u otros artefactos de implementación.",
+      "back": "Ingeniería directa"
+    },
+    {
+      "id": 12,
+      "front": "Herramienta de construcción Java que gestiona dependencias y define el ciclo de vida mediante un archivo pom.xml.",
+      "back": "Apache Maven"
+    },
+    {
+      "id": 13,
+      "front": "Herramienta de automatización de construcción que define tareas y dependencias mediante scripts Groovy o Kotlin.",
+      "back": "Gradle"
+    },
+    {
+      "id": 14,
+      "front": "Herramienta tradicional que automatiza la construcción de programas a partir de objetivos, dependencias y reglas descritas en un Makefile.",
+      "back": "Make"
+    },
+    {
+      "id": 15,
+      "front": "Gestor de paquetes de JavaScript que utiliza package.json y permite instalar dependencias de proyectos Node.js.",
+      "back": "npm"
+    },
+    {
+      "id": 16,
+      "front": "Herramienta de Java que genera documentación HTML de las clases y métodos a partir de comentarios estructurados del código fuente.",
+      "back": "Javadoc"
+    },
+    {
+      "id": 17,
+      "front": "Herramienta que genera documentación técnica a partir de código fuente comentado de lenguajes como C++ y Java.",
+      "back": "Doxygen"
+    },
+    {
+      "id": 18,
+      "front": "Herramienta habitual de documentación de proyectos Python que permite producir sitios HTML y otros formatos a partir de fuentes estructuradas.",
+      "back": "Sphinx"
+    },
+    {
+      "id": 19,
+      "front": "Herramienta de documentación .NET que puede generar sitios web a partir de archivos Markdown y metadatos de API.",
+      "back": "DocFX"
+    },
+    {
+      "id": 20,
+      "front": "Especificación independiente del lenguaje que describe operaciones, parámetros y respuestas de una API HTTP mediante documentos estructurados.",
+      "back": "OpenAPI"
+    },
+    {
+      "id": 21,
+      "front": "Modelo de ciclo de vida que organiza el desarrollo en fases sucesivas, como requisitos, diseño, implementación, pruebas y mantenimiento.",
+      "back": "Modelo en cascada"
+    },
+    {
+      "id": 22,
+      "front": "Modelo de desarrollo que relaciona las fases de especificación y diseño con las correspondientes actividades de verificación y validación.",
+      "back": "Modelo en V"
+    },
+    {
+      "id": 23,
+      "front": "Modelo de desarrollo que repite ciclos de planificación, análisis de riesgos, construcción y evaluación de alternativas.",
+      "back": "Modelo en espiral"
+    },
+    {
+      "id": 24,
+      "front": "Modelo que construye versiones preliminares del sistema para validar requisitos y obtener información de los usuarios antes de completar el producto.",
+      "back": "Prototipado"
+    },
+    {
+      "id": 25,
+      "front": "Enfoque que incorpora funcionalidades al producto mediante entregas sucesivas que aumentan progresivamente sus capacidades.",
+      "back": "Desarrollo incremental"
+    },
+    {
+      "id": 26,
+      "front": "Enfoque que revisa y mejora repetidamente una solución mediante ciclos de trabajo sucesivos y retroalimentación.",
+      "back": "Desarrollo iterativo"
+    },
+    {
+      "id": 27,
+      "front": "Proceso de desarrollo iterativo e incremental cuya estructura incluye inicio, elaboración, construcción y transición.",
+      "back": "Proceso Unificado (UP)"
+    },
+    {
+      "id": 28,
+      "front": "Implementación comercial del proceso unificado desarrollada originalmente por Rational Software y orientada a casos de uso y arquitectura.",
+      "back": "Rational Unified Process (RUP)"
+    },
+    {
+      "id": 29,
+      "front": "Metodología española de planificación, desarrollo y mantenimiento de sistemas de información impulsada por la Administración pública.",
+      "back": "MÉTRICA versión 3"
+    },
+    {
+      "id": 30,
+      "front": "Proceso de MÉTRICA v3 cuyo objetivo es determinar la estrategia y las necesidades de información de una organización.",
+      "back": "Planificación de Sistemas de Información (PSI)"
+    },
+    {
+      "id": 31,
+      "front": "Proceso de MÉTRICA v3 que evalúa las alternativas y la viabilidad técnica, económica y operativa de una solución.",
+      "back": "Estudio de Viabilidad del Sistema (EVS)"
+    },
+    {
+      "id": 32,
+      "front": "Documento de 2001 que formula cuatro valores y doce principios para favorecer el desarrollo adaptativo y la colaboración.",
+      "back": "Manifiesto Ágil"
+    },
+    {
+      "id": 33,
+      "front": "Marco de trabajo ligero basado en empirismo que organiza el desarrollo mediante ciclos de duración fija y responsabilidades definidas.",
+      "back": "Scrum"
+    },
+    {
+      "id": 34,
+      "front": "Responsabilidad de Scrum encargada de maximizar el valor del producto y gestionar eficazmente el Product Backlog.",
+      "back": "Product Owner"
+    },
+    {
+      "id": 35,
+      "front": "Responsabilidad de Scrum encargada de establecer el marco, mejorar la efectividad del equipo y facilitar la eliminación de impedimentos.",
+      "back": "Scrum Master"
+    },
+    {
+      "id": 36,
+      "front": "Evento contenedor de Scrum de duración fija de un mes o menos durante el cual se crea un incremento de valor.",
+      "back": "Sprint"
+    },
+    {
+      "id": 37,
+      "front": "Evento de Scrum de quince minutos en el que los desarrolladores inspeccionan el progreso hacia el objetivo del Sprint y adaptan su plan.",
+      "back": "Daily Scrum"
+    },
+    {
+      "id": 38,
+      "front": "Evento de Scrum en el que el equipo y las partes interesadas inspeccionan el resultado del Sprint y consideran futuras adaptaciones.",
+      "back": "Sprint Review"
+    },
+    {
+      "id": 39,
+      "front": "Evento de Scrum que permite planificar mejoras de calidad y efectividad examinando cómo se ha desarrollado el Sprint.",
+      "back": "Sprint Retrospective"
+    },
+    {
+      "id": 40,
+      "front": "Lista ordenada y emergente de todo lo necesario para mejorar el producto, gestionada bajo la responsabilidad del Product Owner.",
+      "back": "Product Backlog"
+    },
+    {
+      "id": 41,
+      "front": "Artefacto Scrum compuesto por el objetivo del Sprint, los elementos seleccionados del Product Backlog y un plan para entregarlos.",
+      "back": "Sprint Backlog"
+    },
+    {
+      "id": 42,
+      "front": "Descripción formal del estado que debe alcanzar un incremento para satisfacer las medidas de calidad requeridas para el producto.",
+      "back": "Definition of Done"
+    },
+    {
+      "id": 43,
+      "front": "Enfoque de gestión del trabajo que visualiza el flujo, limita el trabajo en curso y promueve la mejora continua de su ejecución.",
+      "back": "Kanban"
+    },
+    {
+      "id": 44,
+      "front": "Indicador y restricción de Kanban que limita la cantidad de elementos de trabajo iniciados pero todavía no completados.",
+      "back": "Work in Progress (WIP)"
+    },
+    {
+      "id": 45,
+      "front": "Metodología ágil que promueve prácticas técnicas como programación en parejas, integración continua, pruebas frecuentes y refactorización.",
+      "back": "Extreme Programming (XP)"
+    },
+    {
+      "id": 46,
+      "front": "Técnica de estimación colaborativa en la que los participantes muestran simultáneamente valores de esfuerzo para discutir sus diferencias.",
+      "back": "Planning Poker"
+    },
+    {
+      "id": 47,
+      "front": "Descripción breve de una necesidad funcional redactada habitualmente desde la perspectiva del usuario y acompañada de condiciones de aceptación.",
+      "back": "Historia de usuario"
+    },
+    {
+      "id": 48,
+      "front": "Técnica de representación que muestra la cantidad de trabajo pendiente respecto del tiempo disponible en una iteración o proyecto.",
+      "back": "Burndown chart"
+    },
+    {
+      "id": 49,
+      "front": "Práctica que integra modificaciones de código frecuentemente en una rama compartida y ejecuta verificaciones automatizadas de cada integración.",
+      "back": "Integración continua (CI)"
+    },
+    {
+      "id": 50,
+      "front": "Práctica que mantiene el software en condiciones de desplegarse mediante un proceso automatizado, aunque la publicación pueda requerir aprobación manual.",
+      "back": "Entrega continua (Continuous Delivery)"
+    },
+    {
+      "id": 51,
+      "front": "Práctica que publica automáticamente en producción los cambios que superan las verificaciones y condiciones del proceso de entrega.",
+      "back": "Despliegue continuo (Continuous Deployment)"
+    },
+    {
+      "id": 52,
+      "front": "Secuencia automatizada de etapas como compilación, análisis, pruebas, empaquetado y despliegue de una aplicación.",
+      "back": "Pipeline"
+    },
+    {
+      "id": 53,
+      "front": "Servidor de automatización de código abierto extensible mediante plugins que permite definir pipelines en archivos Jenkinsfile.",
+      "back": "Jenkins"
+    },
+    {
+      "id": 54,
+      "front": "Servicio de automatización integrado en GitHub que ejecuta workflows definidos mediante archivos YAML dentro de .github/workflows.",
+      "back": "GitHub Actions"
+    },
+    {
+      "id": 55,
+      "front": "Sistema de automatización de GitLab que permite definir trabajos y etapas de integración y entrega en el archivo .gitlab-ci.yml.",
+      "back": "GitLab CI/CD"
+    },
+    {
+      "id": 56,
+      "front": "Agente o entorno de ejecución que procesa los trabajos asignados por un sistema de integración continua.",
+      "back": "Runner"
+    },
+    {
+      "id": 57,
+      "front": "Artefacto de ejecución que se conserva al finalizar un trabajo de CI, como un paquete generado, un informe o un binario compilado.",
+      "back": "Build artifact"
+    },
+    {
+      "id": 58,
+      "front": "Estrategia de despliegue que utiliza dos entornos equivalentes y conmuta el tráfico del entorno activo al que contiene la nueva versión.",
+      "back": "Blue-green deployment"
+    },
+    {
+      "id": 59,
+      "front": "Estrategia de despliegue que introduce una nueva versión en una fracción limitada de usuarios o tráfico antes de extenderla.",
+      "back": "Canary deployment"
+    },
+    {
+      "id": 60,
+      "front": "Prueba que verifica de manera aislada el funcionamiento de una unidad pequeña de software, como un método o una clase.",
+      "back": "Prueba unitaria"
+    },
+    {
+      "id": 61,
+      "front": "Prueba que comprueba las interacciones y la comunicación entre distintos componentes, módulos o subsistemas de software.",
+      "back": "Prueba de integración"
+    },
+    {
+      "id": 62,
+      "front": "Prueba que examina el comportamiento del sistema completo frente a requisitos funcionales y no funcionales especificados.",
+      "back": "Prueba de sistema"
+    },
+    {
+      "id": 63,
+      "front": "Prueba destinada a determinar si el producto satisface las necesidades y criterios acordados para su aceptación por los interesados.",
+      "back": "Prueba de aceptación"
+    },
+    {
+      "id": 64,
+      "front": "Prueba que vuelve a ejecutar verificaciones sobre funcionalidades existentes para detectar defectos introducidos por modificaciones del software.",
+      "back": "Prueba de regresión"
+    },
+    {
+      "id": 65,
+      "front": "Técnica de diseño de pruebas basada en entradas y salidas especificadas sin utilizar la estructura interna del componente analizado.",
+      "back": "Caja negra"
+    },
+    {
+      "id": 66,
+      "front": "Técnica de diseño de pruebas que utiliza la estructura interna del código y sus rutas de ejecución para seleccionar los casos.",
+      "back": "Caja blanca"
+    },
+    {
+      "id": 67,
+      "front": "Técnica de pruebas que divide el dominio de entradas en grupos cuyos elementos se espera que produzcan comportamientos equivalentes.",
+      "back": "Partición de equivalencia"
+    },
+    {
+      "id": 68,
+      "front": "Técnica de pruebas que selecciona valores situados en los límites de los intervalos permitidos y en posiciones inmediatamente adyacentes.",
+      "back": "Análisis de valores límite"
+    },
+    {
+      "id": 69,
+      "front": "Métrica de McCabe que estima la complejidad estructural de un programa mediante el número de caminos linealmente independientes de su grafo de flujo.",
+      "back": "Complejidad ciclomática"
+    },
+    {
+      "id": 70,
+      "front": "Proceso que primero escribe una prueba que falla, después implementa el código mínimo necesario y finalmente mejora su estructura.",
+      "back": "Test-Driven Development (TDD)"
+    },
+    {
+      "id": 71,
+      "front": "Enfoque de desarrollo que describe comportamientos mediante ejemplos comprensibles para negocio y desarrollo, habitualmente con Given, When y Then.",
+      "back": "Behavior-Driven Development (BDD)"
+    },
+    {
+      "id": 72,
+      "front": "Framework de pruebas unitarias para Java que permite definir métodos de prueba mediante anotaciones como @Test.",
+      "back": "JUnit"
+    },
+    {
+      "id": 73,
+      "front": "Biblioteca de Java que permite crear objetos simulados y verificar interacciones entre componentes durante las pruebas unitarias.",
+      "back": "Mockito"
+    },
+    {
+      "id": 74,
+      "front": "Framework de pruebas de .NET que permite definir casos independientes mediante atributos como Fact y Theory.",
+      "back": "xUnit.net"
+    },
+    {
+      "id": 75,
+      "front": "Conjunto de herramientas que automatiza navegadores web para ejecutar pruebas funcionales de aplicaciones mediante WebDriver.",
+      "back": "Selenium"
+    },
+    {
+      "id": 76,
+      "front": "Framework de automatización de pruebas web que permite controlar Chromium, Firefox y WebKit mediante una API común.",
+      "back": "Playwright"
+    },
+    {
+      "id": 77,
+      "front": "Herramienta de carga de Apache escrita en Java que permite simular solicitudes concurrentes y analizar el rendimiento de servicios.",
+      "back": "Apache JMeter"
+    },
+    {
+      "id": 78,
+      "front": "Herramienta de análisis estático de calidad que centraliza métricas, duplicaciones, problemas de mantenibilidad y determinados hallazgos de seguridad.",
+      "back": "SonarQube"
+    },
+    {
+      "id": 79,
+      "front": "Herramienta de análisis estático de código que detecta patrones problemáticos y malas prácticas en Java y otros lenguajes.",
+      "back": "PMD"
+    },
+    {
+      "id": 80,
+      "front": "Herramienta Java que verifica el cumplimiento de reglas de estilo y convenciones de formato del código fuente.",
+      "back": "Checkstyle"
+    },
+    {
+      "id": 81,
+      "front": "Sistema distribuido de control de versiones que representa la evolución de un proyecto mediante instantáneas y un grafo de commits.",
+      "back": "Git"
+    },
+    {
+      "id": 82,
+      "front": "Sistema centralizado de control de versiones de Apache que administra un repositorio principal y utiliza directorios de trabajo locales.",
+      "back": "Subversion (SVN)"
+    },
+    {
+      "id": 83,
+      "front": "Área de Git que contiene los archivos actualmente extraídos y modificables por el desarrollador.",
+      "back": "Working tree"
+    },
+    {
+      "id": 84,
+      "front": "Área intermedia de Git en la que se preparan los cambios que formarán parte del siguiente commit.",
+      "back": "Staging area (index)"
+    },
+    {
+      "id": 85,
+      "front": "Referencia simbólica de Git que apunta habitualmente a la rama actualmente activa y permite identificar el commit actual.",
+      "back": "HEAD"
+    },
+    {
+      "id": 86,
+      "front": "Comando Git que crea una copia local de un repositorio existente junto con su historial accesible.",
+      "back": "git clone"
+    },
+    {
+      "id": 87,
+      "front": "Comando Git que incorpora cambios seleccionados al área de preparación para que puedan incluirse en un commit posterior.",
+      "back": "git add"
+    },
+    {
+      "id": 88,
+      "front": "Comando Git que registra los cambios preparados creando una nueva instantánea identificada dentro del historial del repositorio.",
+      "back": "git commit"
+    },
+    {
+      "id": 89,
+      "front": "Comando Git que descarga objetos y referencias de un repositorio remoto sin integrar automáticamente los cambios en la rama actual.",
+      "back": "git fetch"
+    },
+    {
+      "id": 90,
+      "front": "Comando Git que descarga cambios remotos y los integra en la rama actual según la configuración de fusión o rebase.",
+      "back": "git pull"
+    },
+    {
+      "id": 91,
+      "front": "Comando Git que envía objetos y actualiza referencias autorizadas en un repositorio remoto.",
+      "back": "git push"
+    },
+    {
+      "id": 92,
+      "front": "Comando Git que integra el historial de otra rama en la rama actual, pudiendo crear un commit de fusión.",
+      "back": "git merge"
+    },
+    {
+      "id": 93,
+      "front": "Comando Git que vuelve a aplicar una serie de commits sobre una nueva base, generando normalmente nuevos identificadores para ellos.",
+      "back": "git rebase"
+    },
+    {
+      "id": 94,
+      "front": "Comando Git que crea un nuevo commit cuyo efecto invierte los cambios introducidos por un commit anterior.",
+      "back": "git revert"
+    },
+    {
+      "id": 95,
+      "front": "Comando Git que guarda temporalmente modificaciones locales no confirmadas para poder recuperarlas más adelante.",
+      "back": "git stash"
+    },
+    {
+      "id": 96,
+      "front": "Solicitud de revisión e incorporación de cambios de una rama a otra en plataformas colaborativas como GitHub.",
+      "back": "Pull request"
+    },
+    {
+      "id": 97,
+      "front": "Plataforma de alojamiento de repositorios Git que integra incidencias, revisiones de código, automatización y publicación de versiones.",
+      "back": "GitHub"
+    },
+    {
+      "id": 98,
+      "front": "Plataforma de desarrollo colaborativo que combina alojamiento Git, merge requests, gestión de incidencias y pipelines propios.",
+      "back": "GitLab"
+    },
+    {
+      "id": 99,
+      "front": "Esquema de versionado que distingue cambios incompatibles, funcionalidades compatibles y correcciones mediante los componentes MAJOR, MINOR y PATCH.",
+      "back": "Semantic Versioning (SemVer)"
+    },
+    {
+      "id": 100,
+      "front": "Referencia de Git que identifica habitualmente un commit concreto de forma estable para marcar una versión publicada del proyecto.",
+      "back": "Tag"
+    }
+  ]
+}
