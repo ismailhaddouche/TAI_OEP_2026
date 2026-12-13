@@ -459,18 +459,18 @@
     },
     {
       "id": 92,
-      "front": "Certificación que clasifica la eficiencia energética de fuentes de alimentación bajo determinadas condiciones de carga.",
-      "back": "80 PLUS"
+      "front": "Frecuencia de funcionamiento del reloj de un procesador expresada habitualmente en gigahercios, sin equivaler necesariamente a instrucciones ejecutadas por segundo.",
+      "back": "Frecuencia de reloj"
     },
     {
       "id": 93,
-      "front": "Material aplicado entre el procesador y el disipador para reducir la resistencia térmica causada por las irregularidades de contacto.",
-      "back": "Pasta térmica"
+      "front": "Modo de direccionamiento en el que el valor del operando está incorporado directamente en la propia instrucción de máquina.",
+      "back": "Direccionamiento inmediato"
     },
     {
       "id": 94,
-      "front": "Mecanismo de protección que reduce automáticamente el rendimiento o la frecuencia de funcionamiento cuando se alcanzan límites térmicos.",
-      "back": "Thermal throttling"
+      "front": "Conjunto de líneas de comunicación que transporta los datos entre el procesador, la memoria y otros componentes de un ordenador.",
+      "back": "Bus de datos"
     },
     {
       "id": 95,
