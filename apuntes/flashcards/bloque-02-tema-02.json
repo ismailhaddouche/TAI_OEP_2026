@@ -144,13 +144,13 @@
     },
     {
       "id": 29,
-      "front": "Técnica de fabricación aditiva que deposita capas sucesivas de un filamento termoplástico calentado y extruido.",
-      "back": "FDM"
+      "front": "Interfaz de almacenamiento y periféricos cuyo conjunto de comandos se utiliza también sobre transportes como SAS e iSCSI.",
+      "back": "SCSI"
     },
     {
       "id": 30,
-      "front": "Técnica de fabricación aditiva que solidifica selectivamente una resina fotosensible mediante luz, habitualmente un láser.",
-      "back": "SLA"
+      "front": "Conjunto de pistas de igual radio situadas en las distintas superficies de los platos de un disco duro magnético.",
+      "back": "Cilindro"
     },
     {
       "id": 31,
@@ -344,8 +344,8 @@
     },
     {
       "id": 69,
-      "front": "Nivel RAID que distribuye los datos por bloques y mantiene la información de paridad en un disco dedicado.",
-      "back": "RAID 4"
+      "front": "Tipo de memoria flash NAND que almacena dos bits por celda en la clasificación comercial habitual, frente a SLC, TLC y QLC.",
+      "back": "MLC"
     },
     {
       "id": 70,
