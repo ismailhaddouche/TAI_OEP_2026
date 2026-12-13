@@ -1,0 +1,506 @@
+{
+  "id": "I.8",
+  "title": "Acceso electrónico de los ciudadanos a los servicios públicos y normativa de desarrollo. La gestión electrónica de los procedimientos administrativos: registros, notificaciones y uso de medios electrónicos. Esquema Nacional de Seguridad y de Interoperabilidad. Guías CCN-STIC 800. Normas técnicas de Interoperabilidad.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Ley que regula el procedimiento administrativo común, incluidos los derechos de relación electrónica, los registros y las notificaciones.",
+      "back": "Ley 39/2015 (LPAC)"
+    },
+    {
+      "id": 2,
+      "front": "Ley que regula el funcionamiento electrónico del sector público, las sedes y los sistemas de firma administrativa.",
+      "back": "Ley 40/2015 (LRJSP)"
+    },
+    {
+      "id": 3,
+      "front": "Reglamento que desarrolla la actuación y el funcionamiento del sector público por medios electrónicos.",
+      "back": "Real Decreto 203/2021"
+    },
+    {
+      "id": 4,
+      "front": "Principio de actuación electrónica que evita imponer tecnologías específicas injustificadamente y permite elegir alternativas compatibles.",
+      "back": "Neutralidad tecnológica"
+    },
+    {
+      "id": 5,
+      "front": "Principio de actuación electrónica que permite que todas las personas puedan utilizar los servicios electrónicos, incluidas las personas con discapacidad.",
+      "back": "Accesibilidad"
+    },
+    {
+      "id": 6,
+      "front": "Principio de actuación electrónica que exige evitar medidas de seguridad y garantías superiores a las adecuadas a la naturaleza de cada actuación.",
+      "back": "Proporcionalidad"
+    },
+    {
+      "id": 7,
+      "front": "Precepto de la Ley 39/2015 que recoge los derechos generales de las personas en sus relaciones con las Administraciones públicas.",
+      "back": "Artículo 13"
+    },
+    {
+      "id": 8,
+      "front": "Precepto de la Ley 39/2015 que reconoce los derechos específicos de quienes tienen la condición de interesados en un procedimiento administrativo.",
+      "back": "Artículo 53"
+    },
+    {
+      "id": 9,
+      "front": "Precepto de la Ley 39/2015 que regula el derecho y la obligación de relacionarse electrónicamente con las Administraciones públicas.",
+      "back": "Artículo 14"
+    },
+    {
+      "id": 10,
+      "front": "Tipo de sujeto obligado a relacionarse electrónicamente con las Administraciones por su propia naturaleza según el artículo 14.2.a de la LPAC.",
+      "back": "Persona jurídica"
+    },
+    {
+      "id": 11,
+      "front": "Empleado público que puede identificar o firmar electrónicamente en nombre de un interesado no obligado que carece de los medios necesarios y presta consentimiento expreso.",
+      "back": "Funcionario habilitado"
+    },
+    {
+      "id": 12,
+      "front": "Acto que permite otorgar representación mediante comparecencia personal en una oficina de asistencia o comparecencia electrónica en una sede.",
+      "back": "Apoderamiento apud acta"
+    },
+    {
+      "id": 13,
+      "front": "Período máximo de validez de los poderes inscritos en un registro electrónico de apoderamientos, sin perjuicio de su prórroga.",
+      "back": "Cinco años"
+    },
+    {
+      "id": 14,
+      "front": "Registro que permite acreditar la representación otorgada a otras personas para realizar actuaciones ante las Administraciones públicas.",
+      "back": "Registro electrónico de apoderamientos (REA)"
+    },
+    {
+      "id": 15,
+      "front": "Dirección electrónica disponible para la ciudadanía cuya titularidad corresponde a una Administración u organismo en el ejercicio de sus competencias.",
+      "back": "Sede electrónica"
+    },
+    {
+      "id": 16,
+      "front": "Dirección electrónica que permite acceder a información publicada y, cuando proceda, a la sede electrónica correspondiente.",
+      "back": "Portal de internet"
+    },
+    {
+      "id": 17,
+      "front": "Medio general que debe utilizarse para producir por escrito los actos administrativos, salvo que su naturaleza exija otra forma adecuada.",
+      "back": "Medios electrónicos"
+    },
+    {
+      "id": 18,
+      "front": "Precepto de la Ley 39/2015 que regula la organización y funcionamiento del registro electrónico general de cada Administración.",
+      "back": "Artículo 16"
+    },
+    {
+      "id": 19,
+      "front": "Constancia automática de la presentación registral que incluye fecha y hora, número de entrada y garantías de integridad del documento presentado.",
+      "back": "Recibo de presentación"
+    },
+    {
+      "id": 20,
+      "front": "Horario durante el cual los registros electrónicos permiten presentar documentos todos los días del año.",
+      "back": "24 horas al día"
+    },
+    {
+      "id": 21,
+      "front": "Día al que se imputa, a efectos del cumplimiento de plazos por los interesados, una presentación electrónica realizada en día inhábil, salvo disposición expresa contraria.",
+      "back": "Primer día hábil siguiente"
+    },
+    {
+      "id": 22,
+      "front": "Días excluidos del cómputo ordinario de plazos administrativos expresados en días hábiles conforme a la Ley 39/2015.",
+      "back": "Sábados, domingos y festivos"
+    },
+    {
+      "id": 23,
+      "front": "Regla que permite determinar el vencimiento de un plazo administrativo fijado en meses o años a partir de una notificación o publicación.",
+      "back": "Cómputo de fecha a fecha"
+    },
+    {
+      "id": 24,
+      "front": "Día al que se traslada el vencimiento de un plazo administrativo cuando su último día resulta inhábil.",
+      "back": "Primer día hábil siguiente"
+    },
+    {
+      "id": 25,
+      "front": "Fracción máxima del plazo ordinario en que puede ampliarse un plazo administrativo que todavía no ha vencido, salvo disposición contraria.",
+      "back": "La mitad"
+    },
+    {
+      "id": 26,
+      "front": "Reducción general de los plazos del procedimiento cuando se acuerda su tramitación de urgencia, salvo los de presentación de solicitudes y recursos.",
+      "back": "A la mitad"
+    },
+    {
+      "id": 27,
+      "front": "Precepto de la Ley 39/2015 que establece los requisitos de validez de los documentos electrónicos administrativos.",
+      "back": "Artículo 26"
+    },
+    {
+      "id": 28,
+      "front": "Reproducción de un documento realizada por un órgano competente que garantiza su identidad con el original y tiene la misma validez y eficacia.",
+      "back": "Copia auténtica"
+    },
+    {
+      "id": 29,
+      "front": "Proceso que convierte un documento en papel en un fichero electrónico que contiene una imagen codificada fiel e íntegra de aquel.",
+      "back": "Digitalización"
+    },
+    {
+      "id": 30,
+      "front": "Conjunto ordenado de documentos y actuaciones que sirven de antecedente y fundamento a una resolución administrativa y a las diligencias de ejecución.",
+      "back": "Expediente administrativo"
+    },
+    {
+      "id": 31,
+      "front": "Elemento firmado que garantiza la integridad del expediente electrónico y permite recuperar sus documentos cuando se remite a otro órgano.",
+      "back": "Índice electrónico autenticado"
+    },
+    {
+      "id": 32,
+      "front": "Sistema en el que cada Administración debe mantener los documentos electrónicos correspondientes a procedimientos finalizados conforme a su normativa.",
+      "back": "Archivo electrónico único"
+    },
+    {
+      "id": 33,
+      "front": "Acto realizado íntegramente por medios electrónicos dentro de un procedimiento administrativo sin intervención directa de un empleado público.",
+      "back": "Actuación administrativa automatizada"
+    },
+    {
+      "id": 34,
+      "front": "Sistema de firma administrativa que permite verificar la integridad del documento mediante cotejo con la sede electrónica correspondiente.",
+      "back": "Código seguro de verificación (CSV)"
+    },
+    {
+      "id": 35,
+      "front": "Sistema de identificación de una Administración que utiliza un certificado electrónico reconocido o cualificado y acredita el origen de sus datos.",
+      "back": "Sello electrónico"
+    },
+    {
+      "id": 36,
+      "front": "Plazo desde que se dicta un acto administrativo dentro del cual debe cursarse su notificación conforme al artículo 40.2 de la LPAC.",
+      "back": "Diez días"
+    },
+    {
+      "id": 37,
+      "front": "Canal electrónico en el que se pone a disposición del interesado una notificación para que acceda a ella mediante identificación.",
+      "back": "Comparecencia en sede electrónica"
+    },
+    {
+      "id": 38,
+      "front": "Servicio común en el que los interesados pueden acceder a las notificaciones electrónicas puestas a su disposición por organismos integrados.",
+      "back": "Dirección Electrónica Habilitada única (DEHú)"
+    },
+    {
+      "id": 39,
+      "front": "Momento en que se entiende practicada una notificación electrónica cuando el interesado o su representante accede a ella.",
+      "back": "Acceso a su contenido"
+    },
+    {
+      "id": 40,
+      "front": "Plazo desde la puesta a disposición sin acceder a una notificación electrónica obligatoria o elegida expresamente para que se entienda rechazada.",
+      "back": "Diez días naturales"
+    },
+    {
+      "id": 41,
+      "front": "Comunicación informativa enviada al dispositivo o dirección electrónica comunicada por el interesado para indicar que tiene una notificación disponible.",
+      "back": "Aviso de puesta a disposición"
+    },
+    {
+      "id": 42,
+      "front": "Momento que se toma como fecha de notificación cuando un mismo acto se notifica al interesado por diferentes cauces.",
+      "back": "Primera notificación practicada"
+    },
+    {
+      "id": 43,
+      "front": "Edad mínima de una persona que se encuentra en el domicilio del interesado y puede hacerse cargo de una notificación en papel identificándose.",
+      "back": "14 años"
+    },
+    {
+      "id": 44,
+      "front": "Plazo máximo para repetir una vez el intento de notificación en papel en el domicilio cuando nadie pudo hacerse cargo en el primer intento.",
+      "back": "Tres días siguientes"
+    },
+    {
+      "id": 45,
+      "front": "Diario oficial donde debe publicarse el anuncio de notificación cuando los interesados son desconocidos, se ignora su lugar de notificación o esta no ha podido practicarse.",
+      "back": "Boletín Oficial del Estado (BOE)"
+    },
+    {
+      "id": 46,
+      "front": "Marco normativo que establece los principios y requisitos mínimos de protección de la información y servicios electrónicos del sector público.",
+      "back": "Esquema Nacional de Seguridad (ENS)"
+    },
+    {
+      "id": 47,
+      "front": "Real decreto de 3 de mayo que regula el Esquema Nacional de Seguridad y sustituye al Real Decreto 3/2010.",
+      "back": "Real Decreto 311/2022"
+    },
+    {
+      "id": 48,
+      "front": "Anexo del Esquema Nacional de Seguridad que establece los criterios para determinar las categorías de los sistemas de información.",
+      "back": "Anexo I"
+    },
+    {
+      "id": 49,
+      "front": "Anexo del Esquema Nacional de Seguridad que recoge las medidas de seguridad aplicables según los riesgos y categoría del sistema.",
+      "back": "Anexo II"
+    },
+    {
+      "id": 50,
+      "front": "Anexo del Esquema Nacional de Seguridad que regula los aspectos relativos a la auditoría de la seguridad.",
+      "back": "Anexo III"
+    },
+    {
+      "id": 51,
+      "front": "Principio del ENS que considera conjuntamente los elementos humanos, materiales, técnicos, jurídicos y organizativos que intervienen en la seguridad.",
+      "back": "Seguridad como proceso integral"
+    },
+    {
+      "id": 52,
+      "front": "Principio del ENS que exige identificar, analizar, evaluar y tratar los riesgos antes de determinar las medidas de protección necesarias.",
+      "back": "Gestión basada en riesgos"
+    },
+    {
+      "id": 53,
+      "front": "Principio del ENS que establece varias capas de protección para reducir el efecto de los fallos en una medida de seguridad.",
+      "back": "Líneas de defensa"
+    },
+    {
+      "id": 54,
+      "front": "Principio del ENS que exige detectar continuamente anomalías y actividades susceptibles de comprometer la seguridad de los sistemas.",
+      "back": "Vigilancia continua"
+    },
+    {
+      "id": 55,
+      "front": "Dimensión de seguridad del ENS que garantiza el acceso a la información o a los servicios cuando se necesitan.",
+      "back": "Disponibilidad (D)"
+    },
+    {
+      "id": 56,
+      "front": "Dimensión de seguridad del ENS que permite comprobar la identidad de una entidad y el origen de la información.",
+      "back": "Autenticidad (A)"
+    },
+    {
+      "id": 57,
+      "front": "Dimensión de seguridad del ENS que protege la información frente a alteraciones no autorizadas.",
+      "back": "Integridad (I)"
+    },
+    {
+      "id": 58,
+      "front": "Dimensión de seguridad del ENS que impide que la información se revele a entidades no autorizadas.",
+      "back": "Confidencialidad (C)"
+    },
+    {
+      "id": 59,
+      "front": "Dimensión de seguridad del ENS que permite atribuir las actuaciones a una entidad y reconstruir las operaciones realizadas.",
+      "back": "Trazabilidad (T)"
+    },
+    {
+      "id": 60,
+      "front": "Categoría de seguridad de un sistema del ENS cuando su nivel máximo de impacto entre todas las dimensiones es MEDIO.",
+      "back": "MEDIA"
+    },
+    {
+      "id": 61,
+      "front": "Categoría de seguridad de un sistema del ENS cuando alguna dimensión tiene nivel ALTO por el perjuicio muy grave que podría causar un incidente.",
+      "back": "ALTA"
+    },
+    {
+      "id": 62,
+      "front": "Rol del ENS encargado de determinar los requisitos de seguridad de la información que se trata en el sistema.",
+      "back": "Responsable de la información"
+    },
+    {
+      "id": 63,
+      "front": "Rol del ENS encargado de determinar los requisitos de seguridad del servicio prestado por el sistema.",
+      "back": "Responsable del servicio"
+    },
+    {
+      "id": 64,
+      "front": "Rol del ENS encargado de decidir y supervisar las medidas necesarias para satisfacer los requisitos de seguridad.",
+      "back": "Responsable de la seguridad"
+    },
+    {
+      "id": 65,
+      "front": "Rol del ENS encargado de implantar las medidas de seguridad y supervisar el funcionamiento diario del sistema de información.",
+      "back": "Responsable del sistema"
+    },
+    {
+      "id": 66,
+      "front": "Requisito de seguridad que limita los permisos de los usuarios y procesos estrictamente a los necesarios para cumplir sus funciones.",
+      "back": "Mínimo privilegio"
+    },
+    {
+      "id": 67,
+      "front": "Grupo de medidas del anexo II del ENS identificado por el código org, que comprende política, normativa, procedimientos y autorización.",
+      "back": "Marco organizativo"
+    },
+    {
+      "id": 68,
+      "front": "Grupo de medidas del anexo II del ENS identificado por el código op, que comprende planificación, explotación, control de acceso y monitorización.",
+      "back": "Marco operacional"
+    },
+    {
+      "id": 69,
+      "front": "Grupo de medidas del anexo II del ENS identificado por el código mp, que protege instalaciones, equipos, comunicaciones, información y servicios.",
+      "back": "Medidas de protección"
+    },
+    {
+      "id": 70,
+      "front": "Forma ordinaria de acreditar la conformidad con el ENS de un sistema de categoría básica mediante autoevaluación.",
+      "back": "Declaración de conformidad"
+    },
+    {
+      "id": 71,
+      "front": "Forma de acreditar la conformidad con el ENS que exige auditoría para los sistemas de categorías media y alta.",
+      "back": "Certificación de conformidad"
+    },
+    {
+      "id": 72,
+      "front": "Periodicidad mínima ordinaria de las auditorías de seguridad de los sistemas de categoría media o alta conforme al ENS.",
+      "back": "Cada dos años"
+    },
+    {
+      "id": 73,
+      "front": "Capacidad de respuesta a incidentes del Centro Criptológico Nacional que presta apoyo técnico a los sistemas del sector público.",
+      "back": "CCN-CERT"
+    },
+    {
+      "id": 74,
+      "front": "Centro de respuesta que atiende a ciudadanos y entidades privadas y canaliza incidentes de proveedores privados del sector público hacia el CCN-CERT.",
+      "back": "INCIBE-CERT"
+    },
+    {
+      "id": 75,
+      "front": "Centro de respuesta a incidentes de seguridad de los sistemas de información del ámbito de la Defensa Nacional.",
+      "back": "ESPDEF-CERT"
+    },
+    {
+      "id": 76,
+      "front": "Disposiciones de obligado cumplimiento que desarrollan aspectos concretos del Esquema Nacional de Seguridad, como auditoría o notificación de incidentes.",
+      "back": "Instrucciones técnicas de seguridad (ITS)"
+    },
+    {
+      "id": 77,
+      "front": "Guía de la serie CCN-STIC 800 dedicada a las responsabilidades y funciones de los distintos roles de seguridad.",
+      "back": "CCN-STIC 801"
+    },
+    {
+      "id": 78,
+      "front": "Guía de la serie CCN-STIC 800 que orienta la preparación, ejecución y documentación de auditorías de cumplimiento del ENS.",
+      "back": "CCN-STIC 802"
+    },
+    {
+      "id": 79,
+      "front": "Guía de la serie CCN-STIC 800 dedicada a la valoración de los sistemas y determinación de sus niveles y categoría.",
+      "back": "CCN-STIC 803"
+    },
+    {
+      "id": 80,
+      "front": "Guía de la serie CCN-STIC 800 que trata la definición y el contenido de la política de seguridad de la información.",
+      "back": "CCN-STIC 805"
+    },
+    {
+      "id": 81,
+      "front": "Guía de la serie CCN-STIC 800 dedicada al uso de la criptografía dentro del Esquema Nacional de Seguridad.",
+      "back": "CCN-STIC 807"
+    },
+    {
+      "id": 82,
+      "front": "Guía de la serie CCN-STIC 800 que facilita la comprobación de medidas y evidencias para verificar el cumplimiento del ENS.",
+      "back": "CCN-STIC 808"
+    },
+    {
+      "id": 83,
+      "front": "Guía de la serie CCN-STIC 800 que aborda la declaración, certificación y aprobación provisional de conformidad.",
+      "back": "CCN-STIC 809"
+    },
+    {
+      "id": 84,
+      "front": "Guía de la serie CCN-STIC 800 especializada en la gestión, clasificación, respuesta y comunicación de ciberincidentes.",
+      "back": "CCN-STIC 817"
+    },
+    {
+      "id": 85,
+      "front": "Guía de la serie CCN-STIC 800 especializada en seguridad de servicios en la nube y responsabilidades de cliente y proveedor.",
+      "back": "CCN-STIC 823"
+    },
+    {
+      "id": 86,
+      "front": "Marco que establece criterios para garantizar la interoperabilidad de los sistemas, documentos y servicios electrónicos de las Administraciones públicas.",
+      "back": "Esquema Nacional de Interoperabilidad (ENI)"
+    },
+    {
+      "id": 87,
+      "front": "Real decreto de 8 de enero que regula el Esquema Nacional de Interoperabilidad en el ámbito de la administración electrónica.",
+      "back": "Real Decreto 4/2010"
+    },
+    {
+      "id": 88,
+      "front": "Dimensión de interoperabilidad que permite coordinar las competencias, los procesos y las condiciones de prestación de servicios de diferentes organismos.",
+      "back": "Interoperabilidad organizativa"
+    },
+    {
+      "id": 89,
+      "front": "Dimensión de interoperabilidad que garantiza que la información intercambiada por distintos sistemas se interprete con el mismo significado.",
+      "back": "Interoperabilidad semántica"
+    },
+    {
+      "id": 90,
+      "front": "Dimensión de interoperabilidad que posibilita conectar sistemas mediante estándares, formatos, interfaces y protocolos compatibles.",
+      "back": "Interoperabilidad técnica"
+    },
+    {
+      "id": 91,
+      "front": "Dimensión de interoperabilidad que garantiza el acceso y la interpretación de la información electrónica a lo largo del tiempo.",
+      "back": "Interoperabilidad temporal"
+    },
+    {
+      "id": 92,
+      "front": "Disposiciones técnicas de obligado cumplimiento que concretan los requisitos del ENI para documentos, expedientes, registros, firma y otros ámbitos.",
+      "back": "Normas técnicas de interoperabilidad (NTI)"
+    },
+    {
+      "id": 93,
+      "front": "Información estructurada que describe el contenido, contexto, características y gestión de un documento o expediente electrónico.",
+      "back": "Metadatos"
+    },
+    {
+      "id": 94,
+      "front": "Directorio que asigna códigos unívocos a las unidades orgánicas y oficinas de las Administraciones y permite identificarlas en intercambios interoperables.",
+      "back": "DIR3"
+    },
+    {
+      "id": 95,
+      "front": "Inventario de procedimientos y servicios administrativos que proporciona su descripción y permite clasificarlos dentro de expedientes electrónicos.",
+      "back": "SIA"
+    },
+    {
+      "id": 96,
+      "front": "Red de comunicaciones que conecta Administraciones públicas y facilita el acceso interoperable a infraestructuras y servicios comunes.",
+      "back": "Red SARA"
+    },
+    {
+      "id": 97,
+      "front": "Infraestructura que permite el intercambio electrónico de asientos registrales y documentos asociados entre registros integrados de distintas Administraciones.",
+      "back": "SIR"
+    },
+    {
+      "id": 98,
+      "front": "Plataforma que facilita consultar y verificar datos de otras Administraciones para evitar que los interesados aporten documentos que ya obran en su poder.",
+      "back": "Plataforma de Intermediación de Datos (PID)"
+    },
+    {
+      "id": 99,
+      "front": "Servicio que publica modelos de datos y definiciones comunes para asegurar que la información intercambiada tenga el mismo significado.",
+      "back": "Centro de Interoperabilidad Semántica (CISE)"
+    },
+    {
+      "id": 100,
+      "front": "Norma técnica de interoperabilidad que define el modelo de datos utilizado para intercambiar electrónicamente asientos entre entidades registrales.",
+      "back": "SICRES 4.0"
+    }
+  ]
+}
