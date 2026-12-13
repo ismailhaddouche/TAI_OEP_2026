@@ -59,7 +59,7 @@ Desde la raíz, con Python 3.12 y sin instalar las dependencias de exportación:
 python -m scripts.pdf.validar_fuentes
 ```
 
-Comprueba el inventario, las cabeceras de los apuntes y las estructuras de los tests, fichas, flashcards y supuestos con sus claves. No certifica la exactitud de las respuestas ni la maquetación. Para validar solo el banco de tests, usa `python -m scripts.pdf.validar_tests`.
+Comprueba el inventario, las cabeceras de los apuntes y las estructuras de los tests, fichas, flashcards y supuestos con sus claves. No certifica la exactitud de las respuestas ni la maquetación. Para validar solo el banco de tests, usa `python -m scripts.pdf.validar_tests`; para los mazos de tarjetas, `python -m scripts.pdf.validar_flashcards`.
 
 ## Adaptar el proyecto
 
@@ -69,7 +69,7 @@ El diseño usa la [hoja común](recursos/estilo.css) y los [recursos gráficos e
 
 ## Material por tema
 
-En cada fila están los apuntes, las preguntas, su solucionario la ficha de repaso y las 100 flashcards del tema. Como puntuación de entrenamiento, resta un tercio por cada error; las respuestas en blanco no penalizan.
+En cada fila están los apuntes, las preguntas, su solucionario, la ficha de repaso y las 100 flashcards del tema. Como puntuación de entrenamiento, resta un tercio por cada error; las respuestas en blanco no penalizan.
 
 ### Bloque I. Organización del Estado y Administración electrónica
 
