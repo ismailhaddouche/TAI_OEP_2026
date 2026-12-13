@@ -274,12 +274,12 @@
     },
     {
       "id": 55,
-      "front": "Elemento de XML Schema que define alternativas de contenido y permite seleccionar una de las partículas declaradas por ocurrencia.",
-      "back": "xs:choice"
+      "front": "Elemento XSD que define un grupo de componentes que deben aparecer en el orden establecido.",
+      "back": "xs:sequence"
     },
     {
       "id": 56,
-      "front": "Elemento XSD que permite seleccionar una de las alternativas de contenido declaradas en su interior.",
+      "front": "Elemento de XML Schema que define alternativas de contenido y permite seleccionar una de las partículas declaradas por ocurrencia.",
       "back": "xs:choice"
     },
     {
