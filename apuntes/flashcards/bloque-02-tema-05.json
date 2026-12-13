@@ -294,13 +294,13 @@
     },
     {
       "id": 59,
-      "front": "Motor de búsqueda y análisis distribuido basado en Apache Lucene que indexa documentos y permite realizar búsquedas de texto completo.",
+      "front": "Motor de búsqueda y análisis distribuido basado en Apache Lucene, orientado a indexación de documentos y consultas de texto completo.",
       "back": "Elasticsearch"
     },
     {
       "id": 60,
-      "front": "Tipo de gestor especializado en almacenar observaciones asociadas a instantes temporales y realizar consultas sobre intervalos de tiempo.",
-      "back": "Base de datos de series temporales"
+      "front": "Operación de MongoDB que recupera los documentos de una colección que cumplen un filtro expresado mediante un documento de consulta.",
+      "back": "db.collection.find()"
     },
     {
       "id": 61,
@@ -424,8 +424,8 @@
     },
     {
       "id": 85,
-      "front": "Unidad de almacenamiento y transferencia de datos de tamaño determinado que utiliza habitualmente un gestor para organizar su espacio físico.",
-      "back": "Página"
+      "front": "Operación de MongoDB que procesa documentos mediante etapas como $match, $group y $project para obtener resultados transformados o agregados.",
+      "back": "db.collection.aggregate()"
     },
     {
       "id": 86,
@@ -449,7 +449,7 @@
     },
     {
       "id": 90,
-      "front": "Estructura de almacenamiento que acumula escrituras en memoria y las vuelca en archivos ordenados que posteriormente se fusionan mediante compactación.",
+      "front": "Estructura de almacenamiento que acumula escrituras en memoria, las vuelca en archivos ordenados y los reorganiza mediante compactación.",
       "back": "Árbol LSM"
     },
     {
