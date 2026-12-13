@@ -259,8 +259,8 @@
     },
     {
       "id": 52,
-      "front": "Interfaz de almacenamiento y periféricos cuyo conjunto de comandos se utiliza también sobre transportes como SAS e iSCSI.",
-      "back": "SCSI"
+      "front": "Soporte óptico cuya variante CD-ROM se utiliza para almacenar datos y cuya capacidad típica es de 700 MB.",
+      "back": "CD"
     },
     {
       "id": 53,
@@ -369,13 +369,13 @@
     },
     {
       "id": 74,
-      "front": "Tipo de memoria flash NAND que almacena dos bits por celda en la clasificación comercial habitual, frente a SLC, TLC y QLC.",
-      "back": "MLC"
+      "front": "Disco de reserva que puede incorporarse automáticamente a un conjunto RAID cuando falla una de sus unidades activas.",
+      "back": "Hot spare"
     },
     {
       "id": 75,
-      "front": "Proceso de regeneración de los datos redundantes de un conjunto RAID en un disco de sustitución tras un fallo.",
-      "back": "Reconstrucción (rebuild)"
+      "front": "Interfaz de almacenamiento y periféricos cuyo conjunto de comandos se utiliza también sobre transportes como SAS e iSCSI.",
+      "back": "SCSI"
     },
     {
       "id": 76,
@@ -394,8 +394,8 @@
     },
     {
       "id": 79,
-      "front": "Tiempo que tarda un píxel de una pantalla en cambiar entre determinados estados de intensidad o color.",
-      "back": "Tiempo de respuesta"
+      "front": "Tipo de memoria flash NAND que almacena dos bits por celda en la clasificación comercial habitual, frente a SLC, TLC y QLC.",
+      "back": "MLC"
     },
     {
       "id": 80,
