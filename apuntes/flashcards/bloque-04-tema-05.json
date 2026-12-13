@@ -69,13 +69,13 @@
     },
     {
       "id": 14,
-      "front": "Modelo de control de acceso que asigna permisos a funciones organizativas y vincula los usuarios con dichas funciones.",
-      "back": "RBAC"
+      "front": "Solución del CCN-CERT para coordinar la gestión federada de tickets de ciberincidentes en entidades del ámbito de aplicación del ENS.",
+      "back": "LUCÍA"
     },
     {
       "id": 15,
-      "front": "Modelo de control de acceso que utiliza atributos del sujeto, del recurso y del contexto para determinar si se autoriza una operación.",
-      "back": "ABAC"
+      "front": "Solución del CCN-CERT que centraliza y analiza eventos y registros para facilitar la detección y respuesta ante incidentes de seguridad.",
+      "back": "GLORIA"
     },
     {
       "id": 16,
@@ -84,18 +84,18 @@
     },
     {
       "id": 17,
-      "front": "Estándar de federación de identidades que utiliza aserciones XML para intercambiar información de autenticación entre entidades.",
-      "back": "SAML 2.0"
+      "front": "Solución del CCN-CERT para evaluar configuraciones técnicas de seguridad y comprobar el cumplimiento de requisitos de sistemas Windows y Linux compatibles.",
+      "back": "CLARA"
     },
     {
       "id": 18,
-      "front": "Marco que permite delegar autorización para acceder a recursos protegidos mediante tokens con un alcance limitado.",
-      "back": "OAuth 2.0"
+      "front": "Solución de ciberseguridad del CCN dedicada al análisis avanzado de código dañino mediante técnicas estáticas y dinámicas.",
+      "back": "ADA"
     },
     {
       "id": 19,
-      "front": "Protocolo de autenticación que añade una capa de identidad sobre el marco de autorización OAuth 2.0.",
-      "back": "OpenID Connect"
+      "front": "Solución del CCN-CERT que analiza el tráfico de red para detectar amenazas persistentes avanzadas y otras actividades sospechosas.",
+      "back": "CARMEN"
     },
     {
       "id": 20,
@@ -164,8 +164,8 @@
     },
     {
       "id": 33,
-      "front": "Ataque que reutiliza mensajes o credenciales previamente transmitidos para intentar reproducir una operación válida sin autorización.",
-      "back": "Replay"
+      "front": "Mecanismo de seguridad de RDP que autentica al usuario antes de establecer la sesión completa de escritorio remoto.",
+      "back": "Network Level Authentication (NLA)"
     },
     {
       "id": 34,
@@ -289,7 +289,7 @@
     },
     {
       "id": 58,
-      "front": "Familia de funciones hash criptográficas que incluye las variantes SHA-224, SHA-256, SHA-384 y SHA-512.",
+      "front": "Familia de funciones hash criptográficas estandarizada por NIST que comprende variantes con salidas de 224, 256, 384 y 512 bits, distinta de la familia basada en Keccak.",
       "back": "SHA-2"
     },
     {
@@ -329,13 +329,13 @@
     },
     {
       "id": 66,
-      "front": "Protocolo de transferencia de archivos que funciona mediante un canal seguro proporcionado por SSH.",
-      "back": "SFTP"
+      "front": "Protocolo de Microsoft para acceder de forma remota a escritorios y aplicaciones gráficas, habitualmente mediante el puerto 3389.",
+      "back": "RDP"
     },
     {
       "id": 67,
-      "front": "Variante del protocolo de transferencia de archivos FTP que protege las comunicaciones mediante TLS.",
-      "back": "FTPS"
+      "front": "Implementación de Microsoft de WS-Management utilizada para administración remota de Windows, habitualmente mediante TCP 5985 y 5986.",
+      "back": "WinRM"
     },
     {
       "id": 68,
@@ -419,8 +419,8 @@
     },
     {
       "id": 84,
-      "front": "Utilidad de GNU/Linux que permite calcular y verificar resúmenes criptográficos SHA-256 de archivos.",
-      "back": "sha256sum"
+      "front": "Conjunto de herramientas de gestión de infraestructura de centros de datos que supervisa capacidad, energía, espacio físico y condiciones ambientales.",
+      "back": "DCIM"
     },
     {
       "id": 85,
@@ -469,7 +469,7 @@
     },
     {
       "id": 94,
-      "front": "Indicador de eficiencia de un centro de datos calculado dividiendo la energía total consumida entre la energía utilizada por los equipos informáticos.",
+      "front": "Indicador de eficiencia energética de un CPD que divide la energía total consumida por la instalación entre la energía consumida por sus equipos TI durante el mismo período.",
       "back": "PUE"
     },
     {
