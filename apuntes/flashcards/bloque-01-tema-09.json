@@ -214,7 +214,7 @@
     },
     {
       "id": 43,
-      "front": "Servicio web que permite comprobar la validez de certificados electrónicos, firmas y certificados de autenticación de sedes electrónicas.",
+      "front": "Servicio web ciudadano para comprobar certificados electrónicos, documentos firmados y certificados de autenticación de sitios web de sedes públicas.",
       "back": "VALIDe"
     },
     {
@@ -354,7 +354,7 @@
     },
     {
       "id": 71,
-      "front": "Servicio común de gestión y consulta de poderes inscritos en el Registro Electrónico de Apoderamientos.",
+      "front": "Servicio común que permite inscribir, consultar y gestionar los poderes conferidos para actuar ante la AGE en nombre de terceros.",
       "back": "Apodera"
     },
     {
@@ -364,7 +364,7 @@
     },
     {
       "id": 73,
-      "front": "Servicio que comprueba la habilitación de profesionales pertenecientes a colectivos que pueden realizar trámites en representación de otras personas.",
+      "front": "Servicio que permite consultar si un profesional pertenece a un colectivo habilitado para realizar trámites administrativos en nombre de terceros.",
       "back": "Representa"
     },
     {
