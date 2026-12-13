@@ -59,18 +59,18 @@
     },
     {
       "id": 12,
-      "front": "Método que proporciona acceso de lectura al valor de un atributo encapsulado sin exigir acceso directo al campo.",
-      "back": "Getter"
+      "front": "Patrón de comportamiento que concentra la coordinación entre objetos colaboradores en un objeto intermediario para reducir sus dependencias directas.",
+      "back": "Mediator"
     },
     {
       "id": 13,
-      "front": "Método que permite modificar controladamente el valor de un atributo encapsulado conforme a las reglas de la clase.",
-      "back": "Setter"
+      "front": "Patrón de comportamiento que separa las operaciones aplicadas a una estructura de objetos de las clases que componen dicha estructura.",
+      "back": "Visitor"
     },
     {
       "id": 14,
-      "front": "Palabra reservada de Java que identifica un método implementado mediante código externo a la máquina virtual, normalmente a través de JNI.",
-      "back": "native"
+      "front": "Patrón de comportamiento que encadena posibles receptores de una petición hasta que uno de ellos la atiende o finaliza la cadena.",
+      "back": "Chain of Responsibility"
     },
     {
       "id": 15,
@@ -239,13 +239,13 @@
     },
     {
       "id": 48,
-      "front": "Mecanismo de extensión de UML que especializa el significado de un elemento del modelo y suele representarse entre comillas angulares dobles.",
-      "back": "Estereotipo"
+      "front": "Patrón de comportamiento que conserva una representación del estado interno de un objeto para restaurarlo posteriormente sin revelar su implementación.",
+      "back": "Memento"
     },
     {
       "id": 49,
-      "front": "Formato de intercambio de modelos basado en XML definido por OMG y utilizado para transferir modelos entre herramientas UML.",
-      "back": "XMI"
+      "front": "Patrón de comportamiento que representa la gramática de un lenguaje mediante clases y permite evaluar expresiones de ese lenguaje.",
+      "back": "Interpreter"
     },
     {
       "id": 50,
