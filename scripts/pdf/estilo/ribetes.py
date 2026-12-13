@@ -1,4 +1,4 @@
-"""Ribete superior compartido por los tres PDF de estudio de TAI."""
+"""Ribete superior compartido por los PDF de estudio de TAI."""
 import re
 
 import fitz
