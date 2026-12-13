@@ -99,8 +99,8 @@
     },
     {
       "id": 20,
-      "front": "Cláusula de una consulta SQL que especifica los objetos y expresiones que actúan como origen de los datos.",
-      "back": "FROM"
+      "front": "Sentencia SQL que incorpora filas nuevas a una tabla especificando valores o el resultado de una consulta.",
+      "back": "INSERT INTO"
     },
     {
       "id": 21,
@@ -134,13 +134,13 @@
     },
     {
       "id": 27,
-      "front": "Comodín de LIKE que representa cualquier secuencia de caracteres, incluida una cadena vacía.",
-      "back": "%"
+      "front": "Sentencia SQL que modifica valores de columnas en las filas de una tabla que satisfacen una condición.",
+      "back": "UPDATE"
     },
     {
       "id": 28,
-      "front": "Comodín de LIKE que representa exactamente un carácter cualquiera en el patrón de búsqueda.",
-      "back": "_"
+      "front": "Sentencia SQL que elimina filas de una tabla y permite seleccionar las afectadas mediante una condición.",
+      "back": "DELETE"
     },
     {
       "id": 29,
@@ -174,8 +174,8 @@
     },
     {
       "id": 35,
-      "front": "Función de Oracle que convierte un valor de fecha o numérico en texto aplicando, opcionalmente, un modelo de formato.",
-      "back": "TO_CHAR"
+      "front": "Pseudocolumna de Oracle que representa la dirección de una fila y permite localizarla directamente en muchos tipos de tabla.",
+      "back": "ROWID"
     },
     {
       "id": 36,
@@ -289,8 +289,8 @@
     },
     {
       "id": 58,
-      "front": "Cuantificador SQL que exige que una comparación sea verdadera para todos los valores producidos por una subconsulta.",
-      "back": "ALL"
+      "front": "Sentencia SQL que otorga privilegios sobre objetos o permisos de sistema a usuarios y roles.",
+      "back": "GRANT"
     },
     {
       "id": 59,
@@ -329,13 +329,13 @@
     },
     {
       "id": 66,
-      "front": "Cláusula específica de Oracle que establece la relación entre filas padre e hija durante el recorrido de una consulta jerárquica.",
-      "back": "CONNECT BY"
+      "front": "Sentencia SQL que retira privilegios previamente concedidos, con efectos que dependen del gestor y del tipo de permiso.",
+      "back": "REVOKE"
     },
     {
       "id": 67,
-      "front": "Pseudocolumna de Oracle que indica la profundidad de una fila dentro del recorrido de una consulta jerárquica, comenzando en uno.",
-      "back": "LEVEL"
+      "front": "Cláusula de SQL que ordena las filas de un resultado de mayor a menor según una expresión.",
+      "back": "DESC"
     },
     {
       "id": 68,
