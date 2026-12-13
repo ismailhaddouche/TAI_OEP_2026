@@ -1,0 +1,506 @@
+{
+  "id": "IV.3",
+  "title": "Administración de servidores de correo electrónico y sus protocolos. Administración de contenedores y microservicios. Cloud Computing. IaaS, PaaS, SaaS. Nubes privadas, públicas e híbridas.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Agente de correo que proporciona al usuario una interfaz para redactar, enviar y leer mensajes electrónicos.",
+      "back": "MUA"
+    },
+    {
+      "id": 2,
+      "front": "Agente de correo que acepta mensajes enviados por clientes y aplica políticas de autenticación y envío.",
+      "back": "MSA"
+    },
+    {
+      "id": 3,
+      "front": "Agente encargado de transferir y encaminar mensajes de correo entre servidores mediante SMTP.",
+      "back": "MTA"
+    },
+    {
+      "id": 4,
+      "front": "Agente que realiza la entrega final de un mensaje al buzón de correo correspondiente.",
+      "back": "MDA"
+    },
+    {
+      "id": 5,
+      "front": "Protocolo de aplicación utilizado para transferir mensajes de correo electrónico entre servidores y para su envío desde clientes.",
+      "back": "SMTP"
+    },
+    {
+      "id": 6,
+      "front": "Puerto TCP habitual para transferir mensajes SMTP entre servidores de correo electrónico.",
+      "back": "25"
+    },
+    {
+      "id": 7,
+      "front": "Puerto TCP normalizado para la presentación autenticada de mensajes por clientes, habitualmente mediante STARTTLS.",
+      "back": "587"
+    },
+    {
+      "id": 8,
+      "front": "Puerto TCP utilizado para presentar mensajes SMTP mediante una conexión con TLS implícito.",
+      "back": "465"
+    },
+    {
+      "id": 9,
+      "front": "Comando ESMTP que inicia la identificación del cliente y permite conocer las extensiones admitidas por el servidor.",
+      "back": "EHLO"
+    },
+    {
+      "id": 10,
+      "front": "Comando SMTP que establece la dirección del remitente del sobre de transporte del mensaje.",
+      "back": "MAIL FROM"
+    },
+    {
+      "id": 11,
+      "front": "Comando SMTP que identifica uno de los destinatarios del sobre de transporte del mensaje.",
+      "back": "RCPT TO"
+    },
+    {
+      "id": 12,
+      "front": "Comando SMTP que indica el inicio de la transmisión de las cabeceras y el cuerpo del mensaje.",
+      "back": "DATA"
+    },
+    {
+      "id": 13,
+      "front": "Extensión de SMTP que permite negociar protección TLS después de establecer una conexión inicialmente sin cifrar.",
+      "back": "STARTTLS"
+    },
+    {
+      "id": 14,
+      "front": "Protocolo de acceso a buzones que facilita descargar mensajes desde un servidor al cliente y utiliza habitualmente TCP 110 o 995 con TLS implícito.",
+      "back": "POP3"
+    },
+    {
+      "id": 15,
+      "front": "Comando POP3 que recupera el contenido de un mensaje identificado mediante su número dentro del buzón.",
+      "back": "RETR"
+    },
+    {
+      "id": 16,
+      "front": "Comando POP3 que marca un mensaje para eliminarlo al completarse correctamente la fase de actualización del buzón.",
+      "back": "DELE"
+    },
+    {
+      "id": 17,
+      "front": "Protocolo que permite gestionar mensajes y carpetas conservados en el servidor y sincronizar el estado del buzón entre dispositivos.",
+      "back": "IMAP"
+    },
+    {
+      "id": 18,
+      "front": "Puerto TCP habitual de IMAP cuando se utiliza TLS implícito desde el inicio de la conexión.",
+      "back": "993"
+    },
+    {
+      "id": 19,
+      "front": "Comando IMAP que selecciona un buzón para acceder a su contenido en modo de solo lectura.",
+      "back": "EXAMINE"
+    },
+    {
+      "id": 20,
+      "front": "Comando IMAP que permite recibir notificaciones de cambios del buzón sin consultar repetidamente el servidor.",
+      "back": "IDLE"
+    },
+    {
+      "id": 21,
+      "front": "Estándar que amplía el formato de los mensajes de correo para incluir diferentes tipos de contenido y archivos adjuntos.",
+      "back": "MIME"
+    },
+    {
+      "id": 22,
+      "front": "Tipo de contenido MIME que agrupa partes independientes de un mensaje, como el texto principal y archivos adjuntos.",
+      "back": "multipart/mixed"
+    },
+    {
+      "id": 23,
+      "front": "Tipo de contenido MIME que ofrece representaciones alternativas de la misma información, como texto plano y HTML.",
+      "back": "multipart/alternative"
+    },
+    {
+      "id": 24,
+      "front": "Cabecera MIME que especifica la forma de representar los datos para su transmisión, como Base64 o quoted-printable.",
+      "back": "Content-Transfer-Encoding"
+    },
+    {
+      "id": 25,
+      "front": "Servidor de correo libre ampliamente utilizado como agente de transferencia SMTP en sistemas Unix y Linux.",
+      "back": "Postfix"
+    },
+    {
+      "id": 26,
+      "front": "Servidor de correo que proporciona acceso a buzones mediante IMAP y POP3 y puede intervenir en la entrega local.",
+      "back": "Dovecot"
+    },
+    {
+      "id": 27,
+      "front": "Registro DNS que identifica los servidores encargados de recibir correo para un dominio y sus preferencias relativas.",
+      "back": "MX"
+    },
+    {
+      "id": 28,
+      "front": "Mecanismo de autenticación de correo que comprueba si la IP del servidor emisor está autorizada para la identidad SMTP evaluada.",
+      "back": "SPF"
+    },
+    {
+      "id": 29,
+      "front": "Mecanismo de autenticación de correo que firma partes del mensaje y publica una clave de verificación mediante DNS.",
+      "back": "DKIM"
+    },
+    {
+      "id": 30,
+      "front": "Mecanismo que comprueba la alineación del dominio visible del remitente con SPF o DKIM válidos y permite publicar políticas e informes.",
+      "back": "DMARC"
+    },
+    {
+      "id": 31,
+      "front": "Mecanismo de autenticación de correo que conserva resultados de validación a través de intermediarios mediante una cadena de firmas.",
+      "back": "ARC"
+    },
+    {
+      "id": 32,
+      "front": "Mecanismo que permite publicar mediante registros TLSA protegidos por DNSSEC asociaciones de certificados o claves para autenticar TLS.",
+      "back": "DANE"
+    },
+    {
+      "id": 33,
+      "front": "Política publicada por un dominio receptor de correo para exigir transporte SMTP mediante TLS y validación de certificados en condiciones compatibles.",
+      "back": "MTA-STS"
+    },
+    {
+      "id": 34,
+      "front": "Tecnología que aísla procesos y dependencias de aplicaciones compartiendo normalmente el núcleo del sistema operativo anfitrión.",
+      "back": "Contenedores"
+    },
+    {
+      "id": 35,
+      "front": "Mecanismo del núcleo Linux que proporciona a grupos de procesos vistas aisladas de recursos como procesos, red y puntos de montaje.",
+      "back": "Namespaces"
+    },
+    {
+      "id": 36,
+      "front": "Mecanismo del núcleo Linux que permite organizar procesos y controlar su consumo de CPU, memoria y otros recursos.",
+      "back": "Control groups (cgroups)"
+    },
+    {
+      "id": 37,
+      "front": "Organización que mantiene especificaciones abiertas de formatos de imágenes, ejecución y distribución de contenedores.",
+      "back": "Open Container Initiative (OCI)"
+    },
+    {
+      "id": 38,
+      "front": "Motor que permite construir imágenes, crear contenedores y administrar su ejecución, almacenamiento y redes.",
+      "back": "Docker Engine"
+    },
+    {
+      "id": 39,
+      "front": "Herramienta de administración de contenedores compatible con formatos OCI que puede funcionar sin un demonio central permanente.",
+      "back": "Podman"
+    },
+    {
+      "id": 40,
+      "front": "Archivo de instrucciones que define los pasos necesarios para construir una imagen de contenedor Docker.",
+      "back": "Dockerfile"
+    },
+    {
+      "id": 41,
+      "front": "Artefacto distribuible que contiene capas de sistema de archivos y metadatos necesarios para crear un contenedor.",
+      "back": "Imagen"
+    },
+    {
+      "id": 42,
+      "front": "Identificador criptográfico de contenido que permite referenciar de forma precisa una imagen o manifiesto de contenedor.",
+      "back": "Digest"
+    },
+    {
+      "id": 43,
+      "front": "Servicio que almacena y distribuye imágenes de contenedores agrupadas en repositorios.",
+      "back": "Registry"
+    },
+    {
+      "id": 44,
+      "front": "Instrucción Dockerfile que establece la imagen base o el punto de partida de una etapa de construcción.",
+      "back": "FROM"
+    },
+    {
+      "id": 45,
+      "front": "Instrucción Dockerfile que ejecuta una orden durante la construcción de la imagen.",
+      "back": "RUN"
+    },
+    {
+      "id": 46,
+      "front": "Instrucción Dockerfile que incorpora archivos desde el contexto de construcción o desde otra etapa a la imagen.",
+      "back": "COPY"
+    },
+    {
+      "id": 47,
+      "front": "Instrucción Dockerfile que establece variables de entorno persistentes en la configuración de la imagen.",
+      "back": "ENV"
+    },
+    {
+      "id": 48,
+      "front": "Instrucción Dockerfile que documenta los puertos utilizados por un contenedor sin publicarlos automáticamente en el anfitrión.",
+      "back": "EXPOSE"
+    },
+    {
+      "id": 49,
+      "front": "Instrucción Dockerfile que establece el ejecutable principal que se invocará normalmente al iniciar el contenedor.",
+      "back": "ENTRYPOINT"
+    },
+    {
+      "id": 50,
+      "front": "Instrucción Dockerfile que establece el comando o los argumentos predeterminados que pueden reemplazarse al ejecutar el contenedor.",
+      "back": "CMD"
+    },
+    {
+      "id": 51,
+      "front": "Comando Docker que construye una imagen a partir de un contexto y un archivo de instrucciones de construcción.",
+      "back": "docker build"
+    },
+    {
+      "id": 52,
+      "front": "Comando Docker que crea e inicia un contenedor a partir de una imagen determinada.",
+      "back": "docker run"
+    },
+    {
+      "id": 53,
+      "front": "Comando Docker que permite consultar todos los contenedores existentes, incluidos los que se encuentran detenidos.",
+      "back": "docker ps -a"
+    },
+    {
+      "id": 54,
+      "front": "Comando Docker que ejecuta un proceso adicional dentro de un contenedor que se encuentra en funcionamiento.",
+      "back": "docker exec"
+    },
+    {
+      "id": 55,
+      "front": "Comando Docker que permite consultar la salida registrada de un contenedor según el controlador de registro configurado.",
+      "back": "docker logs"
+    },
+    {
+      "id": 56,
+      "front": "Comando Docker que muestra información detallada de configuración y metadatos de un objeto gestionado por el motor.",
+      "back": "docker inspect"
+    },
+    {
+      "id": 57,
+      "front": "Comando Docker que guarda imágenes y sus capas en un archivo para permitir su posterior carga.",
+      "back": "docker save"
+    },
+    {
+      "id": 58,
+      "front": "Mecanismo de almacenamiento Docker administrado por el motor que conserva datos independientemente de la capa escribible del contenedor.",
+      "back": "Volumen"
+    },
+    {
+      "id": 59,
+      "front": "Mecanismo de almacenamiento de contenedores que monta una ruta existente del sistema anfitrión dentro del contenedor.",
+      "back": "Bind mount"
+    },
+    {
+      "id": 60,
+      "front": "Herramienta que define y ejecuta aplicaciones Docker de múltiples servicios utilizando archivos de configuración YAML.",
+      "back": "Docker Compose"
+    },
+    {
+      "id": 61,
+      "front": "Plataforma de orquestación que administra aplicaciones en contenedores mediante un modelo declarativo de estado deseado.",
+      "back": "Kubernetes"
+    },
+    {
+      "id": 62,
+      "front": "Componente central de Kubernetes que expone la interfaz de programación utilizada para consultar y modificar recursos del clúster.",
+      "back": "kube-apiserver"
+    },
+    {
+      "id": 63,
+      "front": "Almacén distribuido de clave-valor que conserva el estado y la configuración del clúster Kubernetes.",
+      "back": "etcd"
+    },
+    {
+      "id": 64,
+      "front": "Componente del plano de control que selecciona los nodos donde deben ejecutarse los Pods pendientes de planificación.",
+      "back": "kube-scheduler"
+    },
+    {
+      "id": 65,
+      "front": "Agente que se ejecuta en cada nodo Kubernetes y garantiza la ejecución de los contenedores correspondientes a los Pods asignados.",
+      "back": "kubelet"
+    },
+    {
+      "id": 66,
+      "front": "Interfaz de Kubernetes que permite integrar diferentes entornos de ejecución de contenedores, como containerd o CRI-O.",
+      "back": "CRI"
+    },
+    {
+      "id": 67,
+      "front": "Interfaz de integración que permite a Kubernetes utilizar diferentes complementos de red para sus contenedores.",
+      "back": "CNI"
+    },
+    {
+      "id": 68,
+      "front": "Unidad mínima desplegable de Kubernetes que agrupa contenedores que comparten red y pueden compartir volúmenes.",
+      "back": "Pod"
+    },
+    {
+      "id": 69,
+      "front": "Controlador de Kubernetes que mantiene un número deseado de réplicas de Pods según un selector y una plantilla.",
+      "back": "ReplicaSet"
+    },
+    {
+      "id": 70,
+      "front": "Objeto Kubernetes que administra ReplicaSets y permite realizar actualizaciones declarativas de aplicaciones sin estado.",
+      "back": "Deployment"
+    },
+    {
+      "id": 71,
+      "front": "Controlador Kubernetes que proporciona identidades estables y almacenamiento asociado a las réplicas de cargas con estado.",
+      "back": "StatefulSet"
+    },
+    {
+      "id": 72,
+      "front": "Controlador Kubernetes que garantiza la ejecución de una copia de un Pod en los nodos que cumplen los criterios establecidos.",
+      "back": "DaemonSet"
+    },
+    {
+      "id": 73,
+      "front": "Objeto Kubernetes que programa ejecuciones de Jobs siguiendo una expresión de calendario.",
+      "back": "CronJob"
+    },
+    {
+      "id": 74,
+      "front": "Objeto Kubernetes que permite almacenar datos de configuración no confidenciales separados de las imágenes de contenedores.",
+      "back": "ConfigMap"
+    },
+    {
+      "id": 75,
+      "front": "Objeto Kubernetes destinado a almacenar datos sensibles, aunque su existencia no garantiza por sí sola el cifrado en reposo.",
+      "back": "Secret"
+    },
+    {
+      "id": 76,
+      "front": "Objeto Kubernetes que representa una solicitud de almacenamiento persistente realizada por una carga de trabajo.",
+      "back": "PersistentVolumeClaim (PVC)"
+    },
+    {
+      "id": 77,
+      "front": "Recurso Kubernetes que proporciona un punto de acceso estable a un conjunto de destinos, habitualmente Pods.",
+      "back": "Service"
+    },
+    {
+      "id": 78,
+      "front": "Tipo predeterminado de Service Kubernetes que proporciona una dirección estable accesible dentro del clúster.",
+      "back": "ClusterIP"
+    },
+    {
+      "id": 79,
+      "front": "Tipo de Service Kubernetes que expone el servicio mediante un puerto en los nodos del clúster.",
+      "back": "NodePort"
+    },
+    {
+      "id": 80,
+      "front": "Recurso Kubernetes que describe reglas de acceso HTTP y HTTPS hacia servicios mediante un controlador compatible.",
+      "back": "Ingress"
+    },
+    {
+      "id": 81,
+      "front": "Controlador Kubernetes que ajusta automáticamente el número de réplicas de una carga según métricas configuradas.",
+      "back": "HorizontalPodAutoscaler (HPA)"
+    },
+    {
+      "id": 82,
+      "front": "Sonda Kubernetes que determina si un contenedor está preparado para recibir tráfico a través de los servicios correspondientes.",
+      "back": "readinessProbe"
+    },
+    {
+      "id": 83,
+      "front": "Sonda Kubernetes que verifica si un contenedor sigue funcionando y puede provocar su reinicio tras fallos repetidos.",
+      "back": "livenessProbe"
+    },
+    {
+      "id": 84,
+      "front": "Comando de Kubernetes que crea o actualiza declarativamente recursos según un manifiesto especificado.",
+      "back": "kubectl apply -f"
+    },
+    {
+      "id": 85,
+      "front": "Herramienta de empaquetado y gestión de aplicaciones Kubernetes que distribuye configuraciones reutilizables denominadas charts.",
+      "back": "Helm"
+    },
+    {
+      "id": 86,
+      "front": "Estilo arquitectónico que separa una aplicación en servicios organizados por capacidades de negocio y desplegables independientemente.",
+      "back": "Microservicios"
+    },
+    {
+      "id": 87,
+      "front": "Patrón que utiliza modelos diferenciados para las operaciones que modifican el estado y las operaciones que consultan información.",
+      "back": "CQRS"
+    },
+    {
+      "id": 88,
+      "front": "Patrón de persistencia que conserva una secuencia de eventos como fuente del estado de una entidad.",
+      "back": "Event Sourcing"
+    },
+    {
+      "id": 89,
+      "front": "Patrón que coordina transacciones locales de diferentes servicios utilizando operaciones compensatorias cuando resulta necesario.",
+      "back": "Saga"
+    },
+    {
+      "id": 90,
+      "front": "Sistema de monitorización que recoge métricas como series temporales y permite consultarlas mediante PromQL.",
+      "back": "Prometheus"
+    },
+    {
+      "id": 91,
+      "front": "Modelo de nube que proporciona recursos de infraestructura virtualizados y deja al consumidor la administración del sistema operativo invitado.",
+      "back": "IaaS"
+    },
+    {
+      "id": 92,
+      "front": "Modelo de nube que ofrece una plataforma administrada para desplegar aplicaciones sin gestionar directamente los sistemas operativos subyacentes.",
+      "back": "PaaS"
+    },
+    {
+      "id": 93,
+      "front": "Modelo de nube que proporciona aplicaciones completas administradas por el proveedor y accesibles a los usuarios finales.",
+      "back": "SaaS"
+    },
+    {
+      "id": 94,
+      "front": "Modelo de nube que ejecuta funciones de código en respuesta a eventos sin exigir administrar directamente servidores permanentes.",
+      "back": "FaaS"
+    },
+    {
+      "id": 95,
+      "front": "Modelo de despliegue cloud destinado al uso exclusivo de una única organización, aunque pueda administrarlo un tercero.",
+      "back": "Nube privada"
+    },
+    {
+      "id": 96,
+      "front": "Modelo de despliegue cloud que integra infraestructuras de nube diferenciadas mediante mecanismos de interoperabilidad o portabilidad.",
+      "back": "Nube híbrida"
+    },
+    {
+      "id": 97,
+      "front": "Servicio de AWS que proporciona capacidad de almacenamiento de objetos organizada en buckets.",
+      "back": "Amazon S3"
+    },
+    {
+      "id": 98,
+      "front": "Servicio de Google Cloud que permite desplegar aplicaciones en contenedores sobre una plataforma de ejecución administrada.",
+      "back": "Cloud Run"
+    },
+    {
+      "id": 99,
+      "front": "Servicio de Microsoft Azure que proporciona clústeres Kubernetes administrados para desplegar aplicaciones en contenedores.",
+      "back": "Azure Kubernetes Service (AKS)"
+    },
+    {
+      "id": 100,
+      "front": "Componente de OpenStack encargado de gestionar la identidad, autenticación y autorización de los servicios de la plataforma.",
+      "back": "Keystone"
+    }
+  ]
+}
