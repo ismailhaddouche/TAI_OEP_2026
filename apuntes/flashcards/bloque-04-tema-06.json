@@ -244,12 +244,12 @@
     },
     {
       "id": 49,
-      "front": "Técnica que utiliza códigos con información redundante para que el receptor pueda corregir determinados errores sin solicitar una retransmisión.",
-      "back": "FEC"
+      "front": "Técnica de recuperación de errores en la que el receptor solicita retransmitir unidades de datos incorrectas o perdidas.",
+      "back": "ARQ"
     },
     {
       "id": 50,
-      "front": "Técnica que incorpora información redundante para que el receptor pueda corregir determinados errores sin solicitar retransmisiones.",
+      "front": "Técnica que utiliza códigos con información redundante para que el receptor pueda corregir determinados errores sin solicitar una retransmisión.",
       "back": "FEC"
     },
     {
@@ -369,13 +369,13 @@
     },
     {
       "id": 74,
-      "front": "Tecnología de reenvío que clasifica paquetes y utiliza etiquetas para dirigirlos a través de caminos establecidos en la red.",
+      "front": "Tecnología de reenvío que clasifica los paquetes en clases de equivalencia y utiliza etiquetas para transportarlos por caminos lógicos establecidos.",
       "back": "MPLS"
     },
     {
       "id": 75,
-      "front": "Tecnología de reenvío que clasifica los paquetes en clases de equivalencia y utiliza etiquetas para transportarlos por caminos lógicos establecidos.",
-      "back": "MPLS"
+      "front": "Camino unidireccional a través de una red MPLS por el que se reenvían paquetes mediante intercambio de etiquetas.",
+      "back": "LSP"
     },
     {
       "id": 76,
