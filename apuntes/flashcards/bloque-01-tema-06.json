@@ -174,8 +174,8 @@
     },
     {
       "id": 35,
-      "front": "Tipo de firma electrónica al que el Reglamento eIDAS atribuye expresamente un efecto jurídico equivalente al de una firma manuscrita.",
-      "back": "Firma electrónica cualificada"
+      "front": "Precepto del Reglamento eIDAS que prohíbe negar efectos jurídicos a una firma por el mero hecho de ser electrónica o no cualificada.",
+      "back": "Artículo 25.1"
     },
     {
       "id": 36,
@@ -349,7 +349,7 @@
     },
     {
       "id": 70,
-      "front": "Edad a partir de la cual es obligatorio obtener el DNI para las personas españolas residentes en España.",
+      "front": "Edad desde la que el DNI es obligatorio para españoles residentes en España y para quienes, residiendo fuera, se trasladen a España durante al menos seis meses.",
       "back": "14 años"
     },
     {
@@ -364,7 +364,7 @@
     },
     {
       "id": 73,
-      "front": "Período ordinario de validez del DNI expedido a una persona de cinco años cumplidos y menor de treinta.",
+      "front": "Período ordinario de vigencia del DNI de una persona cuya edad está comprendida entre los 5 años cumplidos y los 30 sin cumplir.",
       "back": "Cinco años"
     },
     {
