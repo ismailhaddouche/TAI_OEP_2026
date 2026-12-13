@@ -59,7 +59,7 @@
     },
     {
       "id": 12,
-      "front": "Duración inicial máxima de un programa temporal que puede justificar un nombramiento interino, sin contar la posible ampliación legal.",
+      "front": "Duración máxima inicial de los programas temporales que justifican el nombramiento interino, ampliable hasta doce meses por las leyes de función pública.",
       "back": "Tres años"
     },
     {
@@ -139,8 +139,8 @@
     },
     {
       "id": 28,
-      "front": "Instrumentos de negociación colectiva sobre materias de competencia del órgano administrativo que los suscribe y que son directamente aplicables.",
-      "back": "Pactos"
+      "front": "Instrumento negociado sobre materias de competencia del órgano administrativo que lo suscribe y que es directamente aplicable.",
+      "back": "Pacto"
     },
     {
       "id": 29,
@@ -149,7 +149,7 @@
     },
     {
       "id": 30,
-      "front": "Duración del mandato de los delegados y miembros de las juntas de personal de los funcionarios.",
+      "front": "Duración del mandato de los delegados y miembros de las juntas de personal de los funcionarios, que pueden ser reelegidos.",
       "back": "Cuatro años"
     },
     {
@@ -494,8 +494,8 @@
     },
     {
       "id": 99,
-      "front": "Programa de las Naciones Unidas aprobado en 2015 que establece objetivos globales de desarrollo sostenible hasta el año 2030.",
-      "back": "Agenda 2030"
+      "front": "Número total de metas asociadas a los 17 Objetivos de Desarrollo Sostenible aprobados por Naciones Unidas en la Agenda 2030.",
+      "back": "169 metas"
     },
     {
       "id": 100,
