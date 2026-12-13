@@ -1,0 +1,506 @@
+{
+  "id": "III.4",
+  "title": "Diseño y programación orientada a objetos. Elementos y componentes software: objetos, clases, herencia, métodos, sobrecarga. Ventajas e inconvenientes. Patrones de diseño y lenguaje de modelado unificado (UML).",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Paradigma de programación que organiza el software en unidades con identidad, estado y comportamiento que colaboran mediante operaciones.",
+      "back": "Programación orientada a objetos (POO)"
+    },
+    {
+      "id": 2,
+      "front": "Plantilla que declara los atributos y métodos comunes a un conjunto de objetos de un mismo tipo.",
+      "back": "Clase"
+    },
+    {
+      "id": 3,
+      "front": "Entidad individual en ejecución que posee identidad, estado y comportamiento de acuerdo con su tipo.",
+      "back": "Objeto"
+    },
+    {
+      "id": 4,
+      "front": "Conjunto de valores de los atributos de un objeto en un instante determinado de su existencia.",
+      "back": "Estado"
+    },
+    {
+      "id": 5,
+      "front": "Conjunto de operaciones que puede realizar un objeto o que otros objetos pueden solicitarle.",
+      "back": "Comportamiento"
+    },
+    {
+      "id": 6,
+      "front": "Propiedad que distingue un objeto de los demás incluso cuando todos sus atributos contienen valores iguales.",
+      "back": "Identidad"
+    },
+    {
+      "id": 7,
+      "front": "Mecanismo que permite representar únicamente las características relevantes de un elemento para el problema que se pretende resolver.",
+      "back": "Abstracción"
+    },
+    {
+      "id": 8,
+      "front": "Principio que reúne datos y operaciones y restringe el acceso directo a la representación interna de un objeto.",
+      "back": "Encapsulación"
+    },
+    {
+      "id": 9,
+      "front": "Mecanismo mediante el cual una clase especializada adquiere características de otra clase y puede ampliarlas o redefinirlas.",
+      "back": "Herencia"
+    },
+    {
+      "id": 10,
+      "front": "Capacidad de utilizar una misma operación o referencia con objetos de diferentes tipos compatibles y obtener comportamientos adecuados a cada uno.",
+      "back": "Polimorfismo"
+    },
+    {
+      "id": 11,
+      "front": "Operación especial que se ejecuta al crear una instancia de una clase y permite establecer su estado inicial.",
+      "back": "Constructor"
+    },
+    {
+      "id": 12,
+      "front": "Método que proporciona acceso de lectura al valor de un atributo encapsulado sin exigir acceso directo al campo.",
+      "back": "Getter"
+    },
+    {
+      "id": 13,
+      "front": "Método que permite modificar controladamente el valor de un atributo encapsulado conforme a las reglas de la clase.",
+      "back": "Setter"
+    },
+    {
+      "id": 14,
+      "front": "Condición lógica que debe mantenerse verdadera para el estado válido de un objeto entre las operaciones públicas que lo modifican.",
+      "back": "Invariante de clase"
+    },
+    {
+      "id": 15,
+      "front": "Modificador de acceso de Java y C# que restringe ordinariamente la utilización de un miembro al interior de su propio tipo.",
+      "back": "private"
+    },
+    {
+      "id": 16,
+      "front": "Modificador de acceso que permite utilizar un miembro desde código externo al tipo, siempre que este sea accesible.",
+      "back": "public"
+    },
+    {
+      "id": 17,
+      "front": "Modificador de acceso que permite utilizar un miembro desde clases derivadas y, en Java, también desde el mismo paquete.",
+      "back": "protected"
+    },
+    {
+      "id": 18,
+      "front": "Modificador de Java y C# que declara un miembro asociado al tipo en lugar de a cada instancia concreta del tipo.",
+      "back": "static"
+    },
+    {
+      "id": 19,
+      "front": "Palabra reservada de Java que, aplicada a una clase, impide que se creen subclases de ella mediante herencia.",
+      "back": "final"
+    },
+    {
+      "id": 20,
+      "front": "Clase que no puede instanciarse directamente y puede definir operaciones que deben completar las clases concretas derivadas.",
+      "back": "Clase abstracta"
+    },
+    {
+      "id": 21,
+      "front": "Tipo que define un contrato de operaciones que las clases implementadoras deben satisfacer, sin exigir que compartan una misma clase base concreta.",
+      "back": "Interfaz"
+    },
+    {
+      "id": 22,
+      "front": "Palabra reservada de Java que se utiliza para declarar que una clase deriva de otra clase.",
+      "back": "extends"
+    },
+    {
+      "id": 23,
+      "front": "Palabra reservada de Java que permite indicar que una clase satisface el contrato de una o varias interfaces.",
+      "back": "implements"
+    },
+    {
+      "id": 24,
+      "front": "Palabra reservada de Java que permite referirse a la implementación de la superclase o invocar su constructor.",
+      "back": "super"
+    },
+    {
+      "id": 25,
+      "front": "Palabra reservada que hace referencia a la instancia actual desde el interior de un método de instancia o constructor.",
+      "back": "this"
+    },
+    {
+      "id": 26,
+      "front": "Declaración de varios métodos con el mismo nombre que se distinguen por sus listas de parámetros y se resuelven según las reglas del lenguaje.",
+      "back": "Sobrecarga (overloading)"
+    },
+    {
+      "id": 27,
+      "front": "Redefinición en una clase derivada de una operación de instancia heredada con una firma compatible para proporcionar un comportamiento específico.",
+      "back": "Sobrescritura (overriding)"
+    },
+    {
+      "id": 28,
+      "front": "Anotación de Java que solicita al compilador verificar que un método redefine o implementa una operación válida de un supertipo.",
+      "back": "@Override"
+    },
+    {
+      "id": 29,
+      "front": "Mecanismo de selección de la implementación de un método durante la ejecución según el tipo real del objeto receptor.",
+      "back": "Enlace dinámico"
+    },
+    {
+      "id": 30,
+      "front": "Conversión de una referencia de un subtipo a una referencia de un supertipo compatible sin perder la identidad del objeto.",
+      "back": "Upcasting"
+    },
+    {
+      "id": 31,
+      "front": "Conversión explícita de una referencia de un supertipo a un subtipo que puede fallar en ejecución si el objeto no es compatible.",
+      "back": "Downcasting"
+    },
+    {
+      "id": 32,
+      "front": "Operador de Java que comprueba si el objeto al que se refiere una expresión es compatible con un tipo determinado.",
+      "back": "instanceof"
+    },
+    {
+      "id": 33,
+      "front": "Grado de relación y unidad funcional de los elementos y responsabilidades que se reúnen dentro de un módulo o clase.",
+      "back": "Cohesión"
+    },
+    {
+      "id": 34,
+      "front": "Grado de dependencia existente entre clases o módulos que condiciona la facilidad con la que pueden modificarse de manera independiente.",
+      "back": "Acoplamiento"
+    },
+    {
+      "id": 35,
+      "front": "Técnica de diseño en la que un objeto encomienda a otro objeto colaborador la ejecución de parte de sus responsabilidades.",
+      "back": "Delegación"
+    },
+    {
+      "id": 36,
+      "front": "Principio SOLID según el cual un módulo o clase debe tener una única razón de cambio vinculada a su responsabilidad.",
+      "back": "Responsabilidad única (SRP)"
+    },
+    {
+      "id": 37,
+      "front": "Principio SOLID según el cual las entidades software deben estar abiertas a extensiones, pero cerradas a modificaciones innecesarias.",
+      "back": "Abierto/cerrado (OCP)"
+    },
+    {
+      "id": 38,
+      "front": "Principio SOLID que exige que los objetos de un subtipo puedan sustituir a los de su supertipo sin romper los contratos esperados.",
+      "back": "Sustitución de Liskov (LSP)"
+    },
+    {
+      "id": 39,
+      "front": "Principio SOLID que favorece contratos específicos para evitar que los clientes dependan de operaciones que no necesitan.",
+      "back": "Segregación de interfaces (ISP)"
+    },
+    {
+      "id": 40,
+      "front": "Principio SOLID que exige que los módulos de alto nivel y los de bajo nivel dependan de abstracciones y no de detalles concretos.",
+      "back": "Inversión de dependencias (DIP)"
+    },
+    {
+      "id": 41,
+      "front": "Técnica que proporciona a un objeto sus colaboradores desde el exterior en lugar de exigirle que construya internamente sus dependencias.",
+      "back": "Inyección de dependencias (DI)"
+    },
+    {
+      "id": 42,
+      "front": "Principio GRASP que asigna una responsabilidad a la clase que posee la información necesaria para cumplirla.",
+      "back": "Experto en información"
+    },
+    {
+      "id": 43,
+      "front": "Principio GRASP que asigna a un objeto la responsabilidad de recibir y coordinar operaciones del sistema sin concentrar en él toda la lógica de negocio.",
+      "back": "Controlador"
+    },
+    {
+      "id": 44,
+      "front": "Antipatrón en el que una única clase concentra una cantidad excesiva de datos, responsabilidades y dependencias del sistema.",
+      "back": "God Object"
+    },
+    {
+      "id": 45,
+      "front": "Lenguaje gráfico normalizado por OMG para especificar, visualizar y documentar estructuras y comportamientos de sistemas.",
+      "back": "UML"
+    },
+    {
+      "id": 46,
+      "front": "Lenguaje declarativo complementario de UML utilizado para expresar restricciones e invariantes precisos sobre elementos de un modelo.",
+      "back": "OCL"
+    },
+    {
+      "id": 47,
+      "front": "Mecanismo de extensión de UML que permite adaptar su metamodelo a un dominio mediante estereotipos y restricciones.",
+      "back": "Perfil UML"
+    },
+    {
+      "id": 48,
+      "front": "Mecanismo de extensión de UML que especializa el significado de un elemento del modelo y suele representarse entre comillas angulares dobles.",
+      "back": "Estereotipo"
+    },
+    {
+      "id": 49,
+      "front": "Formato de intercambio de modelos basado en XML definido por OMG y utilizado para transferir modelos entre herramientas UML.",
+      "back": "XMI"
+    },
+    {
+      "id": 50,
+      "front": "Enfoque de desarrollo basado en modelos que distingue modelos independientes de plataforma y modelos específicos de plataforma.",
+      "back": "Model Driven Architecture (MDA)"
+    },
+    {
+      "id": 51,
+      "front": "Diagrama estructural UML que representa clases, atributos, operaciones y relaciones estáticas entre tipos.",
+      "back": "Diagrama de clases"
+    },
+    {
+      "id": 52,
+      "front": "Símbolo de visibilidad de UML que representa un miembro accesible públicamente desde otros elementos del modelo.",
+      "back": "+"
+    },
+    {
+      "id": 53,
+      "front": "Símbolo de visibilidad de UML que representa un miembro privado de una clase.",
+      "back": "-"
+    },
+    {
+      "id": 54,
+      "front": "Símbolo de visibilidad de UML que representa un miembro protegido de una clase.",
+      "back": "#"
+    },
+    {
+      "id": 55,
+      "front": "Relación estructural UML representada normalmente mediante una línea continua que indica vínculos entre instancias de clasificadores.",
+      "back": "Asociación"
+    },
+    {
+      "id": 56,
+      "front": "Especificación situada en un extremo de una asociación UML que indica el intervalo de instancias que pueden participar en un vínculo.",
+      "back": "Multiplicidad"
+    },
+    {
+      "id": 57,
+      "front": "Notación de multiplicidad UML que permite cualquier número de instancias asociadas, incluida la ausencia de ellas.",
+      "back": "0..*"
+    },
+    {
+      "id": 58,
+      "front": "Relación UML de todo y parte representada por un rombo vacío en el extremo correspondiente al agregado.",
+      "back": "Agregación compartida"
+    },
+    {
+      "id": 59,
+      "front": "Relación UML de todo y parte representada por un rombo relleno que establece una relación de propiedad fuerte entre compuesto y partes.",
+      "back": "Composición"
+    },
+    {
+      "id": 60,
+      "front": "Relación UML representada mediante línea discontinua con flecha que indica que un elemento utiliza otro y puede verse afectado por sus cambios.",
+      "back": "Dependencia"
+    },
+    {
+      "id": 61,
+      "front": "Relación UML representada por una línea continua con triángulo hueco orientado hacia el clasificador más general.",
+      "back": "Generalización"
+    },
+    {
+      "id": 62,
+      "front": "Relación UML representada mediante una línea discontinua con triángulo hueco orientado hacia la especificación que se satisface.",
+      "back": "Realización"
+    },
+    {
+      "id": 63,
+      "front": "Relación UML cuyos extremos conectan con el mismo clasificador, de modo que diferentes objetos de una clase pueden vincularse entre sí.",
+      "back": "Asociación reflexiva"
+    },
+    {
+      "id": 64,
+      "front": "Elemento UML que reúne características de clase y asociación para representar propiedades u operaciones de los propios vínculos.",
+      "back": "Clase de asociación"
+    },
+    {
+      "id": 65,
+      "front": "Diagrama UML que representa los servicios o funcionalidades observables de un sistema y los roles externos que interactúan con él.",
+      "back": "Diagrama de casos de uso"
+    },
+    {
+      "id": 66,
+      "front": "Rol externo al sistema modelado que participa en uno o varios casos de uso, ya sea una persona u otro sistema.",
+      "back": "Actor"
+    },
+    {
+      "id": 67,
+      "front": "Relación entre casos de uso que expresa la incorporación del comportamiento de otro caso como parte del comportamiento del caso base.",
+      "back": "include"
+    },
+    {
+      "id": 68,
+      "front": "Relación entre casos de uso que permite añadir comportamiento al caso base en determinadas condiciones o puntos de extensión.",
+      "back": "extend"
+    },
+    {
+      "id": 69,
+      "front": "Diagrama de interacción UML que representa mensajes intercambiados entre participantes enfatizando su orden temporal.",
+      "back": "Diagrama de secuencia"
+    },
+    {
+      "id": 70,
+      "front": "Elemento vertical de un diagrama de secuencia que representa la existencia de un participante a lo largo de la interacción.",
+      "back": "Línea de vida"
+    },
+    {
+      "id": 71,
+      "front": "Fragmento combinado de un diagrama de secuencia UML que representa alternativas de interacción condicionadas y mutuamente excluyentes.",
+      "back": "alt"
+    },
+    {
+      "id": 72,
+      "front": "Fragmento combinado de un diagrama de secuencia UML que representa la repetición de una interacción según una condición o límites.",
+      "back": "loop"
+    },
+    {
+      "id": 73,
+      "front": "Diagrama UML que representa los estados posibles de una entidad y las transiciones desencadenadas por eventos.",
+      "back": "Diagrama de máquina de estados"
+    },
+    {
+      "id": 74,
+      "front": "Diagrama UML que representa flujos de acciones, decisiones, concurrencia y posibles flujos de objetos dentro de un comportamiento.",
+      "back": "Diagrama de actividades"
+    },
+    {
+      "id": 75,
+      "front": "Nodo de un diagrama de actividades que divide un flujo de ejecución en varios flujos concurrentes.",
+      "back": "Fork"
+    },
+    {
+      "id": 76,
+      "front": "Nodo de un diagrama de actividades que sincroniza varios flujos concurrentes antes de continuar por un flujo común.",
+      "back": "Join"
+    },
+    {
+      "id": 77,
+      "front": "Diagrama UML que muestra instancias concretas de clasificadores, sus valores de atributos y sus vínculos en un momento determinado.",
+      "back": "Diagrama de objetos"
+    },
+    {
+      "id": 78,
+      "front": "Diagrama UML que muestra unidades modulares de software, sus interfaces proporcionadas o requeridas y las relaciones entre ellas.",
+      "back": "Diagrama de componentes"
+    },
+    {
+      "id": 79,
+      "front": "Diagrama UML que representa agrupaciones de elementos del modelo y sus relaciones de dependencia o importación.",
+      "back": "Diagrama de paquetes"
+    },
+    {
+      "id": 80,
+      "front": "Diagrama UML que representa nodos físicos o entornos de ejecución y la distribución de artefactos software sobre ellos.",
+      "back": "Diagrama de despliegue"
+    },
+    {
+      "id": 81,
+      "front": "Solución reutilizable a un problema recurrente de diseño que describe participantes, responsabilidades y colaboraciones sin imponer una implementación concreta.",
+      "back": "Patrón de diseño"
+    },
+    {
+      "id": 82,
+      "front": "Patrón creacional que define una operación para crear objetos y permite que las subclases determinen el tipo concreto que debe instanciarse.",
+      "back": "Factory Method"
+    },
+    {
+      "id": 83,
+      "front": "Patrón creacional que proporciona una interfaz para crear familias de objetos relacionados sin especificar sus clases concretas.",
+      "back": "Abstract Factory"
+    },
+    {
+      "id": 84,
+      "front": "Patrón creacional que separa el proceso de construcción de un objeto complejo de su representación final mediante pasos configurables.",
+      "back": "Builder"
+    },
+    {
+      "id": 85,
+      "front": "Patrón creacional que permite obtener nuevas instancias mediante la copia de un objeto representativo previamente existente.",
+      "back": "Prototype"
+    },
+    {
+      "id": 86,
+      "front": "Patrón creacional que restringe la creación de una clase a una instancia y proporciona un punto de acceso a ella dentro del ámbito previsto.",
+      "back": "Singleton"
+    },
+    {
+      "id": 87,
+      "front": "Patrón estructural que convierte la interfaz de un componente existente en otra interfaz esperada por el código cliente.",
+      "back": "Adapter"
+    },
+    {
+      "id": 88,
+      "front": "Patrón estructural que separa una abstracción de su implementación de modo que ambas puedan evolucionar independientemente.",
+      "back": "Bridge"
+    },
+    {
+      "id": 89,
+      "front": "Patrón estructural que organiza objetos en estructuras arbóreas y permite tratar de manera uniforme objetos individuales y agrupaciones.",
+      "back": "Composite"
+    },
+    {
+      "id": 90,
+      "front": "Patrón estructural que añade responsabilidades dinámicamente a un objeto mediante envoltorios compatibles con su interfaz.",
+      "back": "Decorator"
+    },
+    {
+      "id": 91,
+      "front": "Patrón estructural que proporciona un sustituto de otro objeto para controlar su acceso, creación o comunicación.",
+      "back": "Proxy"
+    },
+    {
+      "id": 92,
+      "front": "Patrón estructural que ofrece una interfaz simplificada y unificada para acceder a las operaciones de un subsistema complejo.",
+      "back": "Facade"
+    },
+    {
+      "id": 93,
+      "front": "Patrón estructural que permite reducir el consumo de memoria compartiendo el estado intrínseco común de numerosos objetos similares.",
+      "back": "Flyweight"
+    },
+    {
+      "id": 94,
+      "front": "Patrón de comportamiento que encapsula una familia de algoritmos intercambiables para que el cliente pueda elegir uno sin modificar su lógica principal.",
+      "back": "Strategy"
+    },
+    {
+      "id": 95,
+      "front": "Patrón de comportamiento que establece una dependencia de uno a muchos para notificar a objetos suscriptores cuando cambia el estado del sujeto observado.",
+      "back": "Observer"
+    },
+    {
+      "id": 96,
+      "front": "Patrón de comportamiento que permite modificar el comportamiento de un objeto según su estado interno mediante objetos especializados que representan esos estados.",
+      "back": "State"
+    },
+    {
+      "id": 97,
+      "front": "Patrón de comportamiento que define el esqueleto de un algoritmo y permite que las subclases redefinan algunos pasos sin alterar su estructura general.",
+      "back": "Template Method"
+    },
+    {
+      "id": 98,
+      "front": "Patrón de comportamiento que encapsula una petición como objeto para permitir su almacenamiento, parametrización o ejecución posterior.",
+      "back": "Command"
+    },
+    {
+      "id": 99,
+      "front": "Patrón de comportamiento que proporciona acceso secuencial a los elementos de una colección sin exponer su representación interna.",
+      "back": "Iterator"
+    },
+    {
+      "id": 100,
+      "front": "Patrón arquitectónico que separa los datos y la lógica de dominio, su presentación y el control de las interacciones con el usuario.",
+      "back": "Modelo-Vista-Controlador (MVC)"
+    }
+  ]
+}
