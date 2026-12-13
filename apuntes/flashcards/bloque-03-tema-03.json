@@ -124,8 +124,8 @@
     },
     {
       "id": 25,
-      "front": "Operador SQL que permite comprobar la pertenencia de un valor a una lista de valores o al resultado de una subconsulta.",
-      "back": "IN"
+      "front": "Predicado SQL que comprueba si un valor pertenece a una lista de valores o al conjunto de resultados de una subconsulta.",
+      "back": "IN (predicado SQL)"
     },
     {
       "id": 26,
@@ -194,7 +194,7 @@
     },
     {
       "id": 39,
-      "front": "Cláusula de limitación de filas de SQL admitida en Oracle 19c que permite recuperar un número determinado de filas a partir del comienzo del resultado ordenado.",
+      "front": "Cláusula SQL que limita el número de filas recuperadas desde el comienzo de un resultado, cuyo orden solo queda garantizado mediante ORDER BY.",
       "back": "FETCH FIRST"
     },
     {
@@ -369,23 +369,23 @@
     },
     {
       "id": 74,
-      "front": "Nivel de aislamiento predeterminado de Oracle Database que impide las lecturas sucias y proporciona consistencia a nivel de sentencia.",
-      "back": "READ COMMITTED"
+      "front": "Pseudorregistro de un disparador Oracle de nivel de fila que permite consultar los nuevos valores y, en un disparador BEFORE apropiado, asignarlos.",
+      "back": ":NEW"
     },
     {
       "id": 75,
-      "front": "Instrucción de Oracle que muestra el plan estimado de ejecución de una sentencia SQL para facilitar el análisis de su coste.",
+      "front": "Instrucción de Oracle que calcula el plan estimado de ejecución de una sentencia y lo guarda en una tabla de planes.",
       "back": "EXPLAIN PLAN"
     },
     {
       "id": 76,
-      "front": "Instrucción SQL que permite conceder privilegios sobre objetos o asignar roles a usuarios y otros roles según el gestor.",
-      "back": "GRANT"
+      "front": "Sentencia DDL que crea un subprograma PL/SQL almacenado invocable por su nombre y que puede devolver resultados mediante parámetros de salida.",
+      "back": "CREATE PROCEDURE"
     },
     {
       "id": 77,
-      "front": "Instrucción SQL que permite retirar privilegios o roles concedidos previamente a determinados usuarios o roles.",
-      "back": "REVOKE"
+      "front": "Sentencia DDL que crea un subprograma PL/SQL almacenado que declara un tipo de retorno y devuelve un valor mediante RETURN.",
+      "back": "CREATE FUNCTION"
     },
     {
       "id": 78,
@@ -419,8 +419,8 @@
     },
     {
       "id": 84,
-      "front": "Modo de parámetro PL/SQL que proporciona un valor de entrada al subprograma y no permite modificar el parámetro formal como variable de salida.",
-      "back": "IN"
+      "front": "Modo de parámetro PL/SQL predeterminado que proporciona un valor de entrada al subprograma sin permitir asignaciones al parámetro formal.",
+      "back": "IN (parámetro PL/SQL)"
     },
     {
       "id": 85,
