@@ -59,8 +59,8 @@
     },
     {
       "id": 12,
-      "front": "Archivo fuente que declara dependencias, paquetes exportados y nombre de un módulo Java.",
-      "back": "module-info.java"
+      "front": "Entorno de ejecución de Java que incluye la máquina virtual y las bibliotecas necesarias para ejecutar aplicaciones, sin requerir las herramientas de desarrollo del JDK.",
+      "back": "JRE"
     },
     {
       "id": 13,
@@ -69,8 +69,8 @@
     },
     {
       "id": 14,
-      "front": "Implementación de lista Java que almacena sus elementos en un array redimensionable.",
-      "back": "ArrayList"
+      "front": "Biblioteca de Google que permite serializar objetos Java a JSON y deserializarlos a objetos Java.",
+      "back": "Gson"
     },
     {
       "id": 15,
@@ -84,8 +84,8 @@
     },
     {
       "id": 17,
-      "front": "Implementación de mapa Java que mantiene las claves ordenadas mediante un árbol rojinegro.",
-      "back": "TreeMap"
+      "front": "API de Java que permite localizar recursos y objetos mediante servicios de nombres y directorios.",
+      "back": "JNDI"
     },
     {
       "id": 18,
@@ -109,13 +109,13 @@
     },
     {
       "id": 22,
-      "front": "Interfaz que administra la ejecución de tareas Java y permite obtener objetos Future.",
-      "back": "ExecutorService"
+      "front": "Framework de Java que facilita construir aplicaciones autónomas con configuración automática y servidores embebidos.",
+      "back": "Spring Boot"
     },
     {
       "id": 23,
-      "front": "Clase Java que permite combinar y encadenar resultados de cálculos asíncronos.",
-      "back": "CompletableFuture"
+      "front": "Módulo del framework Spring orientado al procesamiento por lotes de grandes volúmenes de registros mediante trabajos y pasos.",
+      "back": "Spring Batch"
     },
     {
       "id": 24,
@@ -129,8 +129,8 @@
     },
     {
       "id": 26,
-      "front": "Servidor de aplicaciones que constituye la implementación de referencia de Jakarta EE.",
-      "back": "Eclipse GlassFish"
+      "front": "Servidor de aplicaciones empresariales Java desarrollado por Oracle que implementa tecnologías de Java EE o Jakarta EE según su versión.",
+      "back": "Oracle WebLogic Server"
     },
     {
       "id": 27,
@@ -234,8 +234,8 @@
     },
     {
       "id": 47,
-      "front": "Estrategia de carga que aplaza la recuperación de una asociación persistente hasta su utilización cuando es posible.",
-      "back": "LAZY"
+      "front": "Implementación de Jakarta Persistence de código abierto desarrollada en el proyecto Eclipse, alternativa a Hibernate.",
+      "back": "EclipseLink"
     },
     {
       "id": 48,
@@ -289,8 +289,8 @@
     },
     {
       "id": 58,
-      "front": "Lenguaje de expresiones Jakarta para acceder de forma compacta a propiedades y otros valores.",
-      "back": "Expression Language (EL)"
+      "front": "Framework de persistencia que permite asociar sentencias SQL con métodos y objetos Java sin exigir un mapeo objeto-relacional completo.",
+      "back": "MyBatis"
     },
     {
       "id": 59,
@@ -324,8 +324,8 @@
     },
     {
       "id": 65,
-      "front": "Toolkit gráfico Java que permite declarar interfaces mediante FXML y utilizar propiedades enlazadas.",
-      "back": "JavaFX"
+      "front": "Biblioteca gráfica de Java basada en componentes nativos de la plataforma, sobre la que se apoya parte de Swing.",
+      "back": "AWT"
     },
     {
       "id": 66,
@@ -389,8 +389,8 @@
     },
     {
       "id": 78,
-      "front": "Lenguaje funcional integrado en .NET basado en la familia de lenguajes ML.",
-      "back": "F#"
+      "front": "Lenguaje de programación de la plataforma .NET que utiliza sintaxis de la familia C y admite programación orientada a objetos y genérica.",
+      "back": "C#"
     },
     {
       "id": 79,
