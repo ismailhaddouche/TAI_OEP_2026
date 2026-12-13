@@ -119,7 +119,7 @@
     },
     {
       "id": 24,
-      "front": "Órgano que ejecuta la acción del Gobierno en un sector concreto bajo la dirección del ministro o del presidente.",
+      "front": "Órgano superior de la AGE cuyo titular dirige y ejecuta la acción del Gobierno en un sector específico de actividad administrativa.",
       "back": "Secretaría de Estado"
     },
     {
@@ -319,7 +319,7 @@
     },
     {
       "id": 64,
-      "front": "Edad mínima exigida por la Ley del Gobierno para ser miembro del Gobierno.",
+      "front": "Edad mínima derivada del requisito de mayoría de edad que establece el artículo 11 de la Ley del Gobierno.",
       "back": "18 años"
     },
     {
