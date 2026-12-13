@@ -1,5 +1,9 @@
 # Editar y exportar
 
+Guía operativa para mantener las fuentes, generar los cinco volúmenes y publicar versiones completas. Los criterios de redacción y diseño se definen en [estilo.md](estilo.md); las reglas de trabajo en [AGENTS.md](../AGENTS.md).
+
+[GitHub](#en-github) · [Exportación local](#en-local) · [Validación](#validar-las-fuentes-sin-generar-un-pdf) · [Arquitectura](#dónde-cambiar-cada-cosa) · [Comprobación de publicación](#comprobar-una-publicación)
+
 ## En GitHub
 
 ### Repositorio original
@@ -34,19 +38,21 @@ python -m scripts.pdf
 
 En PowerShell, activa el entorno con `.venv\Scripts\Activate.ps1`. En Linux, si faltan bibliotecas de Chromium, usa `python -m playwright install --with-deps chromium`.
 
-El lanzador `scripts/pdf/todos.py` llama a los cinco generadores independientes. Si solo quieres regenerar uno, puedes llamarlo directamente:
+El lanzador `scripts/pdf/todos.py` llama a los cinco generadores independientes y no reemplaza los PDF existentes hasta que termina la generación de todos los volúmenes solicitados. Para generar solo uno, usa el subcomando o el módulo correspondiente:
 
-| PDF | Comando |
-| --- | --- |
-| Apuntes | `python -m scripts.pdf.apuntes` |
-| Resúmenes | `python -m scripts.pdf.resumenes` |
-| Supuestos prácticos | `python -m scripts.pdf.supuestos` |
-| Test | `python -m scripts.pdf.tests` |
-| Flashcards | `python -m scripts.pdf.flashcards` |
+| Volumen | Comando principal | Archivo de salida en `dist/` |
+| --- | --- | --- |
+| Apuntes | `python -m scripts.pdf apuntes` | `Apuntes-TAI-2026.pdf` |
+| Resúmenes | `python -m scripts.pdf resumenes` | `Resumenes-TAI-2026.pdf` |
+| Test | `python -m scripts.pdf tests` | `Test-TAI-2026.pdf` |
+| Supuestos prácticos | `python -m scripts.pdf supuestos` | `Supuestos-practicos-TAI-2026.pdf` |
+| Flashcards | `python -m scripts.pdf flashcards` | `Flashcards-TAI-2026.pdf` |
+
+También puedes invocar directamente los módulos `scripts.pdf.apuntes`, `scripts.pdf.resumenes`, `scripts.pdf.tests`, `scripts.pdf.supuestos` y `scripts.pdf.flashcards` mediante `python -m`.
 
 Para generar solo Resúmenes o Flashcards, instala las dependencias de Python de `requirements.txt` y las fuentes. No necesitas instalar Pandoc, Node.js ni el navegador Chromium.
 - `python -m scripts.pdf --help` muestra las opciones para cambiar la carpeta de salida, omitir el subtítulo de la portada o indicar un navegador o directorio de fuentes.
-- `python -m scripts.pdf --sin-cuadricula` exporta los cinco volúmenes sin cuadrícula (Flashcards siempre usa fondo liso). También puedes añadir `--sin-cuadricula` a cualquiera de los comandos de la tabla. La cuadrícula está activada por defecto.
+- `python -m scripts.pdf --sin-cuadricula` exporta los cinco volúmenes sin cuadrícula (Flashcards siempre usa fondo liso). También puedes añadir `--sin-cuadricula` a cualquiera de los comandos de la tabla. La cuadrícula está activada por defecto salvo en Flashcards.
 - La entrada `python scripts/exportar_pdf.py` sigue generando los tres volúmenes de Markdown.
 
 ## Validar las fuentes sin generar un PDF
@@ -57,7 +63,15 @@ Desde la raíz, con Python y sin dependencias externas:
 python -m scripts.pdf.validar_fuentes
 ```
 
-El control comprueba los 34 apuntes y su cabecera oficial, los 34 tests de 100 preguntas y sus claves, las 34 fichas JSON (identificador, dos páginas y entre cinco y ocho tarjetas por página), los 34 mazos de 100 flashcards (título oficial, identificadores consecutivos, textos no vacíos y anversos únicos) y los 15 supuestos de 20 preguntas con sus solucionarios. Rechaza archivos inesperados de los formatos previstos. El workflow lo ejecuta antes de instalar las dependencias de exportación.
+| Fuente | Inventario y comprobaciones |
+| --- | --- |
+| Apuntes | 34 temas; títulos, cabeceras e inventario. |
+| Test | 34 cuestionarios de 100 preguntas; cuatro alternativas, claves y numeración. |
+| Resúmenes | 34 fichas JSON; dos páginas con cinco a ocho recuadros por página. |
+| Supuestos | 15 casos de 20 preguntas; estructura, alternativas y solucionarios. |
+| Flashcards | 34 mazos de 100 tarjetas; título literal, ID consecutivo, textos no vacíos, reverso más breve, anversos únicos y reversos únicos en los bloques técnicos. |
+
+El validador general rechaza archivos inesperados de los formatos previstos. GitHub Actions lo ejecuta antes de instalar las dependencias de exportación.
 
 `python -m scripts.pdf.validar_flashcards` comprueba solo los mazos JSON. `python -m scripts.pdf.validar_tests` sigue disponible para comprobar únicamente los tests. Ninguno de estos controles certifica la veracidad, la dificultad, la unicidad semántica de la respuesta válida ni la maquetación A4. Esas comprobaciones requieren revisión editorial o visual, según corresponda.
 
@@ -79,7 +93,7 @@ El control comprueba los 34 apuntes y su cabecera oficial, los 34 tests de 100 p
 | Validación de fuentes | `scripts/pdf/validar_fuentes.py`, `scripts/pdf/validar_tests.py`, `scripts/pdf/validar_flashcards.py` |
 | Publicación en Releases | `.github/workflows/exportar-pdf.yml` |
 
-Para editar contenido, sigue la [guía editorial](estilo.md). Si cambias la cantidad de temas, revisa `scripts/pdf/programa.py`; los recuentos de preguntas, flashcards y supuestos se comprueban en sus propios generadores. Después de editar, valida las fuentes y revisa el diff. Genera el PDF correspondiente solo si se solicita una exportación local o una comprobación de diseño. En las revisiones ordinarias de contenido, la inspección visual del PDF corresponde al usuario; GitHub Actions conserva sus controles automáticos.
+Para editar contenido, sigue la [guía editorial](estilo.md). No alteres el inventario ni el programa oficial salvo autorización expresa. Los recuentos de preguntas, flashcards y supuestos se comprueban en sus validadores y generadores. Después de editar, valida las fuentes y revisa el diff. Genera el PDF correspondiente solo si se solicita una exportación local o una comprobación de diseño. En las revisiones ordinarias de contenido, la inspección visual del PDF corresponde al usuario; GitHub Actions conserva sus controles automáticos.
 
 ## Estilos e iconos
 
@@ -93,13 +107,19 @@ Si el exportador de Resúmenes o Flashcards no encuentra las fuentes DejaVu Sans
 
 Los diagramas principales son SVG vectoriales editables en `apuntes/practico/diagramas/`. El generador mide las etiquetas después de ajustar el SVG a A4 y exige un mínimo de 9 pt, mantiene el enunciado en la primera página y comprueba las 20 preguntas del caso y su solucionario. No reducir las fuentes para ganar espacio: compactar la distribución del diagrama. Las preguntas se mantienen juntas cuando caben en una página; las de mayor extensión pueden continuar en la siguiente conservando sus alternativas agrupadas.
 
-### Mantenimiento y publicación de flashcards
+### Fuentes de flashcards
 
-- Fuentes: `apuntes/flashcards/bloque-NN-tema-NN.json`, con 34 mazos y 100 tarjetas cada uno. Conserva los títulos oficiales, el esquema y los identificadores.
-- Valida con `python -m scripts.pdf.validar_flashcards` y `python -m scripts.pdf.validar_fuentes`. La revisión editorial se rige por el apartado 21.4 de [estilo.md](estilo.md).
-- Para exportar únicamente este volumen, utiliza `python -m scripts.pdf flashcards` o `python -m scripts.pdf.flashcards`. El archivo de salida es `dist/Flashcards-TAI-2026.pdf`.
-- El workflow sube el artefacto `Flashcards-TAI-2026` y publica `Flashcards-TAI-2026.pdf` junto a los otros cuatro PDF en la release del commit vigente de `main`. El [enlace directo](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Flashcards-TAI-2026.pdf) y la columna de enlaces JSON de los 34 temas deben mantenerse en el README.
+Cada mazo sigue el esquema de [estilo.md, apartado 21.4](estilo.md#214-flashcards). Los JSON están en `apuntes/flashcards/`. La edición del contenido no requiere modificar el generador ni el workflow. Valida con `python -m scripts.pdf.validar_flashcards` antes de la validación general.
 
 ### Maquetación de flashcards
 
 El volumen Flashcards usa A4 vertical, portada común, ribetes de bloque, firma y numeración propia. Cada tarjeta ocupa dos páginas consecutivas: anverso blanco con la definición y reverso verde claro con el término, centrados y con tipografía grande. No hay cuadrícula ni páginas separadoras entre tarjetas. El índice de marcadores del visor permite saltar a cualquiera de los 34 temas sin añadir páginas. En total: 3.400 tarjetas, 6.800 páginas de contenido y una portada. El generador comprueba el número de páginas, el orden, la lectura íntegra del texto, los marcadores y los elementos comunes antes de sustituir el PDF anterior.
+
+## Comprobar una publicación
+
+1. En [Actions](https://github.com/ismailhaddouche/TAI_OEP_2026/actions), abre la ejecución correspondiente al commit de `main`. Comprueba que los pasos de validación, generación y subida de los cinco artefactos hayan terminado correctamente.
+2. En los registros de generación, comprueba los recuentos fijos: Resúmenes, 69 páginas; Flashcards, 6.801 páginas. Los otros PDF pueden variar de extensión según el contenido.
+3. Comprueba el trabajo de publicación y verifica en [Releases](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest) que la etiqueta `pdf-<SHA>` corresponde al commit publicado y que figuran los cinco PDF no vacíos, con los nombres de la tabla de exportación.
+4. Comprueba los cinco enlaces de descarga del README y, cuando se modifique el inventario o las rutas, sus enlaces por tema. No confundas una ejecución exitosa que ha omitido la publicación por existir un commit posterior con una release nueva.
+
+Si falla la validación, corrige el archivo y vuelve a ejecutar los controles de fuentes. Si falla la exportación, revisa el mensaje del generador y las dependencias. Si falla la publicación, comprueba los registros del trabajo `publicar` y el estado de la release. No publiques una versión parcial ni edites los PDF generados como sustituto de corregir las fuentes. La versión anterior permanece disponible hasta que una nueva release completa se publica.

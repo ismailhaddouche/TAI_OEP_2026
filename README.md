@@ -1,6 +1,43 @@
-# Apuntes TAI 2026
+# TAI OEP 2026 · Material de preparación
 
-Material independiente para preparar el ingreso libre en el Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado. No es material oficial. Los supuestos están orientados a la opción de Desarrollo.
+Material independiente y gratuito para preparar el ingreso libre en el Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado (TAI). Producto colaborativo del Grupo TAI AGE. Los supuestos prácticos se centran en la opción de Desarrollo. No es material oficial.
+
+[Descargas PDF](#descargar-los-cinco-pdf) · [Material por tema](#material-por-tema) · [Supuestos prácticos](#supuestos-prácticos-de-desarrollo) · [Edición y mantenimiento](#adaptar-el-proyecto)
+
+## Descargar los cinco PDF
+
+| Volumen | Contenido | Descarga directa |
+| --- | --- | --- |
+| Apuntes | Temario completo, 34 temas. | [Apuntes-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Apuntes-TAI-2026.pdf) |
+| Resúmenes | 34 fichas de dos páginas por tema. | [Resumenes-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Resumenes-TAI-2026.pdf) |
+| Test | 3.400 preguntas y sus claves. | [Test-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Test-TAI-2026.pdf) |
+| Supuestos prácticos | 15 casos de 20 preguntas (300 preguntas). | [Supuestos-practicos-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Supuestos-practicos-TAI-2026.pdf) |
+| Flashcards | 3.400 tarjetas, 6.801 páginas incluida la portada. | [Flashcards-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Flashcards-TAI-2026.pdf) |
+
+Los enlaces apuntan a la [última release publicada](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest) y no requieren iniciar sesión. No es necesario clonar el repositorio ni instalar herramientas para descargar los PDF. Los cinco archivos se publican juntos después de superar la exportación y sus controles automáticos.
+
+## Material
+
+El [programa oficial](skills/contenido.md) establece los 34 temas, distribuidos en cuatro bloques:
+
+| Bloque | Temas | Acceso al material |
+| --- | ---: | --- |
+| I. Organización del Estado y Administración electrónica | 9 | [Bloque I](#bloque-i-organización-del-estado-y-administración-electrónica) |
+| II. Tecnología básica | 6 | [Bloque II](#bloque-ii-tecnología-básica) |
+| III. Desarrollo de sistemas | 9 | [Bloque III](#bloque-iii-desarrollo-de-sistemas) |
+| IV. Sistemas y comunicaciones | 10 | [Bloque IV](#bloque-iv-sistemas-y-comunicaciones) |
+
+| Volumen | Función | Fuentes editables |
+| --- | --- | --- |
+| Apuntes | Desarrollar y comprender los conceptos del programa. | [I](apuntes/bloque-01-organizacion-del-estado-y-administracion-electronica/) · [II](apuntes/bloque-02-tecnologia-basica/) · [III](apuntes/bloque-03-desarrollo-de-sistemas/) · [IV](apuntes/bloque-04-sistemas-y-comunicaciones/) |
+| Resúmenes | Sintetizar los conceptos en fichas visuales. | [JSON](apuntes/resumenes/) |
+| Test | Comprobar conocimientos con cuatro alternativas y una respuesta válida. | [Markdown](apuntes/tests/) |
+| Supuestos prácticos | Aplicar conocimientos de Desarrollo, con dos preguntas de Tecnología básica por caso y clave de respuestas. | [Markdown y diagramas](apuntes/practico/) |
+| Flashcards | Recuperar de memoria términos, tecnologías, fechas y datos. | [JSON](apuntes/flashcards/) |
+
+### Uso de las flashcards
+
+Abre el PDF en vista de una página y utiliza los marcadores del visor para elegir bloque y tema. Cada tarjeta tiene dos páginas consecutivas: pregunta sobre fondo blanco y respuesta sobre fondo verde claro. Intenta recordar el término antes de avanzar; pasa una página para revelar la respuesta y otra para continuar. Los JSON contienen los 100 pares de pregunta y respuesta de cada tema y pueden reutilizarse respetando la licencia del material. Los resúmenes y las tarjetas complementan, pero no sustituyen, los apuntes completos.
 
 ## Autoría
 
@@ -17,59 +54,40 @@ El material de estudio original (Apuntes, Test, Supuestos prácticos, Resúmenes
 
 La [licencia MIT](LICENSE) se aplica al código de los generadores, no al material de estudio. Los elementos de terceros siguen sujetos a las condiciones de sus titulares.
 
-## Material
+## Adaptar el proyecto
 
-| Volumen | Contenido | Archivos |
-| --- | --- | --- |
-| Apuntes | Temario completo: 34 temas de los cuatro bloques. | [Bloque I](apuntes/bloque-01-organizacion-del-estado-y-administracion-electronica/) · [Bloque II](apuntes/bloque-02-tecnologia-basica/) · [Bloque III](apuntes/bloque-03-desarrollo-de-sistemas/) · [Bloque IV](apuntes/bloque-04-sistemas-y-comunicaciones/) |
-| Resúmenes | 34 fichas visuales de dos páginas por tema. No sustituyen al temario completo. | [Carpeta de resúmenes](apuntes/resumenes/) |
-| Test | 34 cuestionarios de 100 preguntas, con cuatro alternativas y una respuesta válida. | [Carpeta de tests](apuntes/tests/) |
-| Supuestos prácticos | 15 casos de Desarrollo: 20 preguntas por caso, dos de Tecnología básica aplicadas al ejercicio. Clave de letras sin explicación. | [Carpeta de supuestos](apuntes/practico/) |
-| Flashcards | 3.400 tarjetas de memorización: 100 por tema, con una página blanca de pregunta y otra verde de respuesta. | [Carpeta de flashcards](apuntes/flashcards/) |
+- [AGENTS.md](AGENTS.md): instrucciones de mantenimiento y flujo de trabajo.
+- [Programa oficial](skills/contenido.md): referencia inmutable para títulos y numeración.
+- [Guía editorial](skills/estilo.md): reglas de contenido, estilo, diagramas y maquetación.
+- [Guía de edición y exportación](skills/editar-y-exportar.md): dependencias, comandos, validación y publicación.
 
-El [programa oficial](skills/contenido.md) es la referencia de los 34 temas (9 + 6 + 9 + 10). Los apuntes desarrollan el programa; las fichas sintetizan sus conceptos, las flashcards permiten memorizarlos mediante recuperación activa y los tests y supuestos permiten comprobar su comprensión. Los casos prácticos se centran en Desarrollo, no en la opción de Sistemas.
-
-## Descargar los cinco PDF
-
-- [Descargar Apuntes](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Apuntes-TAI-2026.pdf)
-- [Descargar Resúmenes](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Resumenes-TAI-2026.pdf)
-- [Descargar Test](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Test-TAI-2026.pdf)
-- [Descargar Supuestos prácticos](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Supuestos-practicos-TAI-2026.pdf)
-- [Descargar Flashcards](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Flashcards-TAI-2026.pdf)
-
-Los enlaces apuntan a la [última versión publicada](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest) y funcionan sin iniciar sesión.
+Los recursos editables se encuentran en [recursos/](recursos/), incluida la [hoja CSS común](recursos/estilo.css), los [iconos](recursos/iconos/tai.json) y el [ejemplo Mermaid](recursos/ejemplos/raid-1.mmd). Crear un fork no modifica la licencia del material.
 
 ## Generar los PDF
 
-GitHub Actions valida las fuentes y genera los PDF con cada push a `main` del repositorio original. La versión anterior sigue disponible hasta que se publican juntos los cinco PDF nuevos. La [guía de exportación](skills/editar-y-exportar.md#en-github) explica cómo ejecutar el workflow manualmente.
-
-En local, desde la raíz y con las dependencias de la [guía de edición y exportación](skills/editar-y-exportar.md) instaladas:
+Con las dependencias de la [guía de exportación](skills/editar-y-exportar.md#en-local) instaladas, ejecuta desde la raíz:
 
 ```bash
 python -m scripts.pdf
 ```
 
-El [lanzador](scripts/pdf/todos.py) invoca los cinco generadores independientes. Los PDF salen en `dist/`. Usa `--directorio-salida ruta` para cambiar la carpeta o `--sin-nota-portada` para omitir el subtítulo. Los cinco volúmenes tienen numeración propia. Resúmenes no tiene índice. Flashcards contiene una portada y 6.800 páginas de tarjetas (6.801 páginas en total), con marcadores por bloque y tema para navegar en el visor PDF. Avanza una página para revelar cada respuesta y otra para continuar con la siguiente pregunta.
+El [lanzador](scripts/pdf/todos.py) genera los cinco PDF en `dist/`. Para generar uno solo, añade `apuntes`, `resumenes`, `tests`, `supuestos` o `flashcards`. Consulta `--help` para conocer las opciones. GitHub Actions ejecuta automáticamente la [exportación](.github/workflows/exportar-pdf.yml) en cada push a `main`; la publicación anterior permanece disponible hasta que finalice correctamente la siguiente.
 
 ## Validar las fuentes sin generar PDF
 
-Desde la raíz, con Python 3.12 y sin instalar las dependencias de exportación:
+Desde la raíz, con Python 3.12 y sin instalar dependencias de exportación:
 
 ```bash
 python -m scripts.pdf.validar_fuentes
+python -m scripts.pdf.validar_tests
+python -m scripts.pdf.validar_flashcards
 ```
 
-Comprueba el inventario, las cabeceras de los apuntes y las estructuras de los tests, fichas, flashcards y supuestos con sus claves. No certifica la exactitud de las respuestas ni la maquetación. Para validar solo el banco de tests, usa `python -m scripts.pdf.validar_tests`; para los mazos de tarjetas, `python -m scripts.pdf.validar_flashcards`.
-
-## Adaptar el proyecto
-
-Consulta la [guía de edición y exportación](skills/editar-y-exportar.md) para trabajar desde un fork autorizado, cambiar el diseño y generar cada PDF por separado. La [norma editorial](skills/estilo.md) rige la edición. La posibilidad de hacer un fork no modifica las condiciones de uso del material de estudio.
-
-El diseño usa la [hoja común](recursos/estilo.css) y los [recursos gráficos editables](recursos/), incluidos el [paquete de iconos](recursos/iconos/tai.json) y el [ejemplo Mermaid](recursos/ejemplos/raid-1.mmd).
+El primer comando valida el inventario y los formatos de los cinco volúmenes; los otros dos permiten comprobar por separado tests y flashcards. Los controles estructurales no sustituyen la revisión de exactitud del contenido ni la inspección visual de los PDF.
 
 ## Material por tema
 
-En cada fila están los apuntes, las preguntas, su solucionario, la ficha de repaso y las 100 flashcards del tema. Como puntuación de entrenamiento, resta un tercio por cada error; las respuestas en blanco no penalizan.
+Cada fila reúne las fuentes de un tema, incluido el solucionario del test y su mazo de 100 flashcards. Como puntuación de entrenamiento, resta un tercio por cada error; las respuestas en blanco no penalizan.
 
 ### Bloque I. Organización del Estado y Administración electrónica
 

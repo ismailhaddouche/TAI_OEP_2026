@@ -1,16 +1,16 @@
 # Guía editorial y de maquetación · TAI 2026
 
-**Versión 1.7 · Norma editorial obligatoria del proyecto**
+**Versión 1.8 · Norma editorial obligatoria del proyecto**
 
-Esta guía regula los apuntes, los resúmenes visuales, los tests y los supuestos prácticos. Define su redacción, estructura, representación visual y controles de calidad. La [guía de edición y exportación](editar-y-exportar.md) documenta las herramientas y los comandos.
+Esta guía regula los apuntes, los resúmenes visuales, los tests, los supuestos prácticos y las flashcards. Define su redacción, estructura, representación visual y controles de calidad. La [guía de edición y exportación](editar-y-exportar.md) documenta las herramientas y los comandos.
 
-El programa oficial de referencia es [contenido.md](contenido.md), archivo protegido e inmutable. La guía determina **cómo se presentan los apuntes**, no modifica qué exige el programa ni sustituye la comprobación de los hechos y las normas.
+El programa oficial de referencia es [contenido.md](contenido.md), archivo protegido e inmutable. La guía determina **cómo se elaboran y presentan los cinco volúmenes**, no modifica qué exige el programa ni sustituye la comprobación de los hechos y las normas.
 
 ## 1. Organización de la publicación
 
 ### 1.1. Archivos y denominaciones
 
-En el temario completo, cada tema corresponde a un único archivo Markdown UTF-8 y cada bloque a una carpeta bajo `apuntes/`. Los materiales complementarios se guardan en `apuntes/resumenes/`, `apuntes/tests/` y `apuntes/practico/` (apartado 21). Los números de archivo llevan dos dígitos; la numeración que se muestra al lector no lleva ceros iniciales.
+En el temario completo, cada tema corresponde a un único archivo Markdown UTF-8 y cada bloque a una carpeta bajo `apuntes/`. Los materiales complementarios se guardan en `apuntes/resumenes/`, `apuntes/tests/`, `apuntes/practico/` y `apuntes/flashcards/` (apartado 21). Los números de archivo llevan dos dígitos; la numeración que se muestra al lector no lleva ceros iniciales.
 
 ```text
 apuntes/
@@ -21,8 +21,18 @@ apuntes/
 │   └── tema-01.md ... tema-06.md
 ├── bloque-03-desarrollo-de-sistemas/
 │   └── tema-01.md ... tema-09.md
-└── bloque-04-sistemas-y-comunicaciones/
-    └── tema-01.md ... tema-10.md
+├── bloque-04-sistemas-y-comunicaciones/
+│   └── tema-01.md ... tema-10.md
+├── tests/
+│   └── bloque-NN-tema-NN.md
+├── practico/
+│   ├── supuesto-NN-enunciado.md
+│   ├── supuesto-NN-solucion.md
+│   └── diagramas/
+├── resumenes/
+│   └── bloque-NN/tema-NN.json
+└── flashcards/
+    └── bloque-NN-tema-NN.json
 ```
 
 - Copiar literalmente el número y título oficial del tema de `skills/contenido.md`, incluida su puntuación y capitalización.
@@ -1407,7 +1417,7 @@ Antes de guardar o publicar cualquier tema, comprobar:
 - [ ] Se ha comprobado el renderizado y la maquetación A4 si se entrega una versión visual o impresa; si no ha sido posible, se ha comunicado la limitación fuera del archivo.
 - [ ] El cambio no altera archivos ajenos al alcance autorizado; se verifica el archivo guardado y se informa de las modificaciones.
 
-Las especificaciones de esta guía son obligatorias para los agentes. Las medidas de maquetación deben implementarse en el renderizador común, no mediante estilos aislados. Cualquier cambio de criterio editorial requiere actualizar expresamente esta guía antes de aplicarlo de manera general; no inventar excepciones por tema.
+Las especificaciones de esta guía son obligatorias para los agentes. Las medidas compartidas de maquetación deben implementarse en los módulos comunes; las específicas de cada volumen, en su generador, no mediante estilos aislados por tema. Cualquier cambio de criterio editorial requiere actualizar expresamente esta guía antes de aplicarlo de manera general; no inventar excepciones por tema.
 
 ## 21. Material complementario
 
@@ -1445,16 +1455,53 @@ Las especificaciones de esta guía son obligatorias para los agentes. Las medida
 
 ### 21.4. Flashcards
 
-- Un mazo por tema en `apuntes/flashcards/bloque-NN-tema-NN.json`. Mantener 34 archivos con exactamente 100 tarjetas por tema, 3.400 en total. El objeto contiene `id`, `title` (título oficial literal) y `flashcards`; cada tarjeta contiene `id` entero consecutivo del 1 al 100, `front` y `back`.
-- Anverso: definición, pregunta o enunciado autónomo, claro y preciso. Reverso: término, tecnología, biblioteca, comando, cifra, fecha o referencia normativa concreta, siempre más breve que el anverso. Evitar pistas, respuestas reveladas, duplicidades semánticas y formulaciones ambiguas. Se admiten respuestas numéricas coincidentes en legislación cuando corresponden a hechos diferentes.
-- Priorizar conceptos del programa, referencias oficiales y detalles examinables; los recursos de terceros orientan la selección, pero no se copian literalmente ni sustituyen el contraste con fuentes autorizadas. Mantener el texto plano para conservar símbolos técnicos y evitar marcado interpretado.
-- Exportación: A4 vertical, portada común y marcadores por bloque y tema. Cada tarjeta ocupa dos páginas consecutivas, sin páginas separadoras: anverso blanco con la pregunta y reverso verde claro con la respuesta. Texto centrado, tamaño amplio adaptado al contenido y contraste alto. Mantener ribete de bloque, identificador del tema, número de tarjeta, numeración de página y firma común. Flashcards usa siempre fondo liso, como excepción explícita a la cuadrícula y sin aplicar la paleta de énfasis de Resúmenes.
-- Comprobar inventario, títulos, identificadores, unicidad de anversos, brevedad de reversos y que el PDF conserve las 6.800 caras consecutivas más la portada. El generador verifica que el texto pueda recuperarse íntegro, sin pérdidas.
+**Inventario y esquema.** Un mazo por tema en `apuntes/flashcards/bloque-NN-tema-NN.json`: 34 archivos UTF-8 y 100 tarjetas por tema, 3.400 en total. El identificador del tema y el título oficial literal se conservan. Cada tarjeta tiene un identificador entero consecutivo del 1 al 100, un anverso (`front`) y un reverso (`back`).
 
-- **Auditoría editorial de las tarjetas.** Comprueba la exactitud y vigencia de cada definición, su correspondencia con el tema y que el reverso pueda deducirse de manera inequívoca. Evita repetir el término de la respuesta en la pregunta, utilizar una respuesta genérica cuando se evalúa una tecnología concreta o confundir siglas homónimas. Respeta las mayúsculas, símbolos, nombres de API y sintaxis literal de comandos y lenguajes.
-- **Cobertura.** Distribuye las 100 tarjetas entre los apartados del tema según su relevancia para TAI. Conserva los fundamentos y detalles preguntables antes de introducir tecnologías secundarias. Los mazos antiguos, incluidos los recursos Anki aportados por el usuario, sirven de referencia para detectar carencias; verifica los hechos con fuentes primarias y redacta definiciones originales. En legislación incluye artículos, plazos, mayorías, fechas y excepciones pertinentes; en los bloques técnicos, nombres concretos de tecnologías, librerías, frameworks, protocolos, comandos y estándares.
-- **Coherencia y validación.** Mantén anversos únicos dentro del tema y reversos únicos en los bloques II, III y IV. En el bloque I se permiten coincidencias justificadas por hechos distintos. Al actualizar el temario, revisa las tarjetas afectadas sin alterar sus identificadores ni el recuento. Ejecuta `python -m scripts.pdf.validar_flashcards` y la validación general de fuentes.
-- **Presentación digital.** Pregunta en blanco `#FFFFFF`, respuesta en verde claro `#DDF2E3`; ambas caras con texto oscuro de alto contraste. Cada par conserva el mismo número de tarjeta, y el reverso se presenta inmediatamente después del anverso. Mantén 6.801 páginas en total, incluida la portada. El color no sustituye los rótulos PREGUNTA y RESPUESTA.
+Ejemplo parcial del esquema (el mazo completo siempre contiene 100 tarjetas):
+
+```json
+{
+  "id": "III.1",
+  "title": "Modelado de datos, metodologías y reglas. Entidades, atributos y relaciones. Diseño de bases de datos. Diseño lógico y físico. El modelo lógico relacional. Normalización.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Atributo o conjunto de atributos que identifica de manera unívoca cada tupla de una relación y se ha elegido entre las claves candidatas.",
+      "back": "Clave primaria"
+    }
+  ]
+}
+```
+
+**Redacción y precisión.**
+
+- Anverso: definición, pregunta o enunciado autónomo de una frase u oración, con el contexto necesario para identificar una sola respuesta defendible.
+- Reverso: término, tecnología, biblioteca, comando, cifra, fecha o referencia normativa concreta, siempre más breve que el anverso.
+- Evitar pistas, respuestas reveladas, ambigüedades, siglas homónimas sin contexto, respuestas genéricas y duplicidades semánticas. Mantener el texto plano, las mayúsculas, los símbolos, los nombres de API y la sintaxis literal de lenguajes y comandos.
+
+**Selección y auditoría.**
+
+- Distribuir las tarjetas entre los apartados del tema según su relevancia para TAI. Conservar los fundamentos y detalles preguntables antes de introducir tecnologías secundarias.
+- En legislación, incluir artículos, plazos, mayorías, fechas, condiciones y excepciones pertinentes. En los bloques técnicos, priorizar también tecnologías, bibliotecas, frameworks, protocolos, comandos y estándares concretos.
+- Contrastar exactitud y vigencia con los apuntes y fuentes primarias. Utilizar recursos de terceros y mazos Anki antiguos como referencia para detectar carencias, sin copiar sus textos ni asumir su exactitud.
+- Revisar las tarjetas afectadas cuando cambien los apuntes o la normativa. Sustituir conceptos secundarios sin alterar el número de tarjetas ni sus identificadores.
+
+**Validación de fuentes.** Exigir textos no vacíos, anversos únicos por tema y reversos únicos en los bloques II, III y IV. En el bloque I se permiten coincidencias justificadas por hechos distintos, como plazos o mayorías. Ejecutar `python -m scripts.pdf.validar_flashcards` y `python -m scripts.pdf.validar_fuentes`. La revisión semántica es independiente de los controles estructurales.
+
+**Maquetación y navegación.**
+
+| Elemento | Especificación |
+| --- | --- |
+| Formato | A4 vertical, portada común y numeración propia. |
+| Anverso | Fondo blanco liso `#FFFFFF`, rótulo PREGUNTA, definición centrada. |
+| Reverso | Fondo verde claro liso `#DDF2E3`, rótulo RESPUESTA, término centrado. |
+| Tipografía | Texto oscuro de alto contraste, tamaño amplio adaptado al contenido. |
+| Identificación | Ribete de bloque, identificador y título del tema, mismo número de tarjeta en ambas caras, firma y número de página. |
+| Secuencia | Pregunta seguida inmediatamente de respuesta; sin cuadrícula ni páginas separadoras. |
+| Navegación | Marcadores PDF jerárquicos por bloque y tema, sin páginas adicionales de índice. |
+| Extensión | 6.800 páginas de tarjetas más una portada: 6.801 páginas. |
+
+Flashcards no utiliza la paleta semántica de Resúmenes. El generador comprueba el recuento, el orden de las caras, sus fondos, los marcadores y la recuperación íntegra del texto, además de los elementos comunes de estilo.
 
 ### 21.5. Verificación de la exportación
 
