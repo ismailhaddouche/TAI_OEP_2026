@@ -44,18 +44,18 @@
     },
     {
       "id": 9,
-      "front": "Herramienta de construcción Java que declara dependencias y fases del ciclo de vida mediante pom.xml.",
-      "back": "Maven"
+      "front": "Framework Java cuyo contenedor de inversión de control administra beans y facilita la inyección de dependencias, la programación orientada a aspectos y el acceso a datos.",
+      "back": "Spring Framework"
     },
     {
       "id": 10,
-      "front": "Herramienta de construcción que declara tareas y dependencias mediante scripts Kotlin o Groovy.",
-      "back": "Gradle"
+      "front": "Módulo del ecosistema Spring que implementa el patrón MVC para aplicaciones web y utiliza un controlador frontal denominado DispatcherServlet.",
+      "back": "Spring MVC"
     },
     {
       "id": 11,
-      "front": "Archivo XML que declara las dependencias, plugins y metadatos de un proyecto Maven.",
-      "back": "pom.xml"
+      "front": "Framework web Java basado en MVC que ofrece acciones, interceptores y un mecanismo de configuración de resultados.",
+      "back": "Apache Struts 2"
     },
     {
       "id": 12,
@@ -94,13 +94,13 @@
     },
     {
       "id": 19,
-      "front": "Operación intermedia de Java Stream API que transforma cada elemento aplicándole una función y produce otra secuencia.",
-      "back": "Stream.map()"
+      "front": "API Java de autenticación y autorización que permite asociar identidades y principales de seguridad a un sujeto mediante módulos de inicio de sesión.",
+      "back": "JAAS"
     },
     {
       "id": 20,
-      "front": "Operación intermedia de Java Stream API que conserva los elementos que satisfacen un predicado.",
-      "back": "Stream.filter()"
+      "front": "API Java que proporciona clases para establecer comunicaciones protegidas mediante SSL/TLS, como SSLSocket y SSLContext.",
+      "back": "JSSE"
     },
     {
       "id": 21,
@@ -114,8 +114,8 @@
     },
     {
       "id": 23,
-      "front": "Módulo del framework Spring orientado al procesamiento por lotes de grandes volúmenes de registros mediante trabajos y pasos.",
-      "back": "Spring Batch"
+      "front": "API Java, actualmente denominada Jakarta Mail en el ecosistema Jakarta EE, que permite construir, enviar y recibir mensajes de correo electrónico.",
+      "back": "JavaMail (Jakarta Mail)"
     },
     {
       "id": 24,
@@ -384,8 +384,8 @@
     },
     {
       "id": 77,
-      "front": "Comando de la CLI .NET que compila un proyecto o solución y sus dependencias.",
-      "back": "dotnet build"
+      "front": "Lenguaje de consultas propio de Hibernate que permite operar sobre entidades y sus propiedades en lugar de limitarse a nombres físicos de tablas.",
+      "back": "HQL"
     },
     {
       "id": 78,
@@ -499,8 +499,8 @@
     },
     {
       "id": 100,
-      "front": "Archivo JSON habitual de ASP.NET Core que contiene parámetros de configuración de la aplicación.",
-      "back": "appsettings.json"
+      "front": "Anotación de JPA que representa una asociación en la que varias instancias de una entidad se relacionan con varias instancias de otra.",
+      "back": "@ManyToMany"
     }
   ]
 }
