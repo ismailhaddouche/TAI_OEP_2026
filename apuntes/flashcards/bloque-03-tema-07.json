@@ -344,8 +344,8 @@
     },
     {
       "id": 69,
-      "front": "Motor de renderizado de código abierto utilizado por Chromium y navegadores como Chrome y Edge.",
-      "back": "Blink"
+      "front": "Motor de renderizado de código abierto utilizado por Safari y desarrollado a partir de KHTML.",
+      "back": "WebKit"
     },
     {
       "id": 70,
@@ -369,18 +369,18 @@
     },
     {
       "id": 74,
-      "front": "Operador JavaScript de igualdad que compara los operandos sin realizar coerciones de tipo propias de la igualdad no estricta.",
-      "back": "==="
+      "front": "API de procesamiento XML que utiliza eventos y no requiere cargar todo el árbol documental en memoria.",
+      "back": "SAX"
     },
     {
       "id": 75,
-      "front": "Operador JavaScript que devuelve el operando derecho únicamente cuando el izquierdo es null o undefined.",
-      "back": "??"
+      "front": "API de procesamiento XML mediante streaming que permite a la aplicación avanzar de forma explícita por los eventos del documento.",
+      "back": "StAX"
     },
     {
       "id": 76,
-      "front": "Operador JavaScript que permite acceder a una propiedad o invocar una operación evitando un error cuando la referencia correspondiente es nula o indefinida.",
-      "back": "?."
+      "front": "Framework de desarrollo de interfaces web que proporciona estilos CSS y componentes responsivos reutilizables.",
+      "back": "Bootstrap"
     },
     {
       "id": 77,
@@ -454,23 +454,23 @@
     },
     {
       "id": 91,
-      "front": "Variable superglobal PHP que contiene parámetros recibidos en la cadena de consulta de una petición HTTP.",
-      "back": "$_GET"
+      "front": "Elemento HTML que identifica el título de un documento mostrado habitualmente en la pestaña del navegador.",
+      "back": "title"
     },
     {
       "id": 92,
-      "front": "Variable superglobal PHP que contiene datos de formularios enviados mediante POST en los formatos de contenido compatibles.",
-      "back": "$_POST"
+      "front": "Elemento HTML semántico que agrupa contenido temáticamente relacionado, normalmente con su propio encabezado.",
+      "back": "section"
     },
     {
       "id": 93,
-      "front": "Función PHP utilizada para iniciar una sesión nueva o reanudar una sesión existente mediante su identificador.",
-      "back": "session_start()"
+      "front": "Elemento HTML semántico que representa contenido introductorio o ayudas de navegación de una página o sección.",
+      "back": "header"
     },
     {
       "id": 94,
-      "front": "Extensión PHP que proporciona una interfaz orientada a objetos común para acceder a distintos gestores de bases de datos mediante controladores.",
-      "back": "PDO"
+      "front": "Elemento HTML semántico que representa el pie de una página o de una sección de contenido.",
+      "back": "footer"
     },
     {
       "id": 95,
