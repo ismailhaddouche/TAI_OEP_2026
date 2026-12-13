@@ -139,8 +139,8 @@
     },
     {
       "id": 28,
-      "front": "Tipo de fraude que utiliza la suplantación o el compromiso del correo empresarial para inducir, por ejemplo, transferencias económicas fraudulentas.",
-      "back": "Business Email Compromise (BEC)"
+      "front": "Algoritmo de cifrado simétrico de bloques que utiliza claves de 128 bits y bloques de 64 bits, empleado históricamente en PGP.",
+      "back": "IDEA"
     },
     {
       "id": 29,
@@ -154,8 +154,8 @@
     },
     {
       "id": 31,
-      "front": "Técnica que utiliza herramientas legítimas del sistema para realizar actividades maliciosas, dificultando su diferenciación del uso administrativo normal.",
-      "back": "Living off the land"
+      "front": "Algoritmo de cifrado simétrico de bloques diseñado por Bruce Schneier que opera con bloques de 64 bits y admite claves de longitud variable.",
+      "back": "Blowfish"
     },
     {
       "id": 32,
@@ -189,13 +189,13 @@
     },
     {
       "id": 38,
-      "front": "Sistema que estima la probabilidad de observar actividad de explotación de una vulnerabilidad durante los próximos treinta días.",
-      "back": "EPSS"
+      "front": "Algoritmo de cifrado de flujo histórico utilizado en WEP y antiguas configuraciones TLS, actualmente inseguro para nuevos diseños.",
+      "back": "RC4"
     },
     {
       "id": 39,
-      "front": "Catálogo de CISA que identifica vulnerabilidades cuya explotación se ha observado y documentado.",
-      "back": "Known Exploited Vulnerabilities (KEV)"
+      "front": "Algoritmo histórico de firma digital normalizado por NIST que se basa en el problema del logaritmo discreto y no proporciona cifrado.",
+      "back": "DSA"
     },
     {
       "id": 40,
