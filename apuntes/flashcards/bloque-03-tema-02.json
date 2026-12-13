@@ -154,8 +154,8 @@
     },
     {
       "id": 31,
-      "front": "Operador lógico de Java y C# que devuelve verdadero si al menos un operando es verdadero y evita evaluar el segundo si el primero es verdadero.",
-      "back": "Operador OR condicional (doble barra vertical)"
+      "front": "Operador lógico de Java y C# que devuelve verdadero si al menos un operando es verdadero y omite la evaluación del segundo cuando el primero es verdadero.",
+      "back": "||"
     },
     {
       "id": 32,
@@ -184,8 +184,8 @@
     },
     {
       "id": 37,
-      "front": "Operador bit a bit de Java y C# que desplaza los bits hacia la izquierda introduciendo ceros en las posiciones liberadas.",
-      "back": "Desplazamiento izquierdo (doble menor que)"
+      "front": "Operador de desplazamiento de bits hacia la izquierda que introduce ceros en las posiciones liberadas en Java y C#.",
+      "back": "<<"
     },
     {
       "id": 38,
@@ -354,18 +354,18 @@
     },
     {
       "id": 71,
-      "front": "Estructura de datos que almacena una secuencia indexada de elementos de un mismo tipo, con longitud fija en Java una vez creada.",
+      "front": "Estructura de longitud fija en Java que almacena una secuencia indexada de elementos de un mismo tipo, primitivo o de referencia.",
       "back": "Array"
     },
     {
       "id": 72,
-      "front": "Propiedad de los arrays de Java que indica el número de elementos que pueden almacenarse en ellos.",
-      "back": "length"
+      "front": "Campo final de instancia de los arrays Java que devuelve el número de elementos que pueden contener y se consulta sin paréntesis.",
+      "back": "array.length (Java)"
     },
     {
       "id": 73,
-      "front": "Propiedad de los arrays de C# que devuelve el número total de elementos de todas sus dimensiones.",
-      "back": "Length"
+      "front": "Propiedad de System.Array en C# que devuelve el número total de elementos de todas las dimensiones.",
+      "back": "array.Length (C#)"
     },
     {
       "id": 74,
@@ -404,12 +404,12 @@
     },
     {
       "id": 81,
-      "front": "Palabra reservada de C y C# utilizada para definir un tipo compuesto con campos y, en C#, también otros miembros permitidos.",
+      "front": "Palabra reservada de C y C# utilizada para definir un tipo compuesto con campos; en C# también admite métodos y otros miembros.",
       "back": "struct"
     },
     {
       "id": 82,
-      "front": "Tipo especial de Java destinado a representar agregados de datos y que genera automáticamente miembros como accesores, constructor y métodos de igualdad.",
+      "front": "Tipo especial de Java destinado a representar agregados de datos con componentes finales, accesores generados y métodos de igualdad.",
       "back": "record"
     },
     {
@@ -479,7 +479,7 @@
     },
     {
       "id": 96,
-      "front": "Clase de Java que representa una secuencia inmutable de caracteres y proporciona operaciones como substring y charAt.",
+      "front": "Clase inmutable de la biblioteca estándar de Java que representa una secuencia de caracteres y permite extraer subcadenas o consultar caracteres por índice.",
       "back": "String"
     },
     {
@@ -489,8 +489,8 @@
     },
     {
       "id": 98,
-      "front": "Operación de Java que compara dos cadenas por su contenido en lugar de comprobar únicamente si ambas referencias señalan al mismo objeto.",
-      "back": "equals"
+      "front": "Método de java.lang.String que compara el contenido de dos cadenas de forma sensible a mayúsculas y minúsculas, en lugar de la identidad de las referencias.",
+      "back": "equals()"
     },
     {
       "id": 99,
