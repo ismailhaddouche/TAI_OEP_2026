@@ -164,18 +164,18 @@
     },
     {
       "id": 33,
-      "front": "Cmdlet de PowerShell que muestra las propiedades y los métodos disponibles en los objetos recibidos.",
-      "back": "Get-Member"
+      "front": "Comando de Unix/Linux que crea cuentas de usuario locales y admite opciones para indicar su grupo, directorio personal y shell.",
+      "back": "useradd"
     },
     {
       "id": 34,
-      "front": "Cmdlet de PowerShell que permite consultar registros de eventos del sistema mediante filtros y consultas.",
-      "back": "Get-WinEvent"
+      "front": "Comando de Unix/Linux que permite cambiar la contraseña de una cuenta de usuario según los privilegios de quien lo ejecuta.",
+      "back": "passwd"
     },
     {
       "id": 35,
-      "front": "Cmdlet de PowerShell que recupera información de las tareas registradas en el Programador de tareas.",
-      "back": "Get-ScheduledTask"
+      "front": "Comando de Unix/Linux que permite gestionar las tablas de tareas periódicas ejecutadas por el demonio cron.",
+      "back": "crontab"
     },
     {
       "id": 36,
@@ -299,8 +299,8 @@
     },
     {
       "id": 60,
-      "front": "Comando de Linux que permite supervisar la actividad de entrada y salida de procesos o hilos en tiempo real.",
-      "back": "iotop"
+      "front": "Comando que muestra dinámicamente los procesos en ejecución de Linux y sus consumos de CPU y memoria.",
+      "back": "top"
     },
     {
       "id": 61,
@@ -349,8 +349,8 @@
     },
     {
       "id": 70,
-      "front": "Comando LVM que permite mover extensiones físicas entre volúmenes físicos pertenecientes al mismo grupo.",
-      "back": "pvmove"
+      "front": "Comando de Unix/Linux que permite consultar y administrar tablas de particiones de dispositivos de almacenamiento.",
+      "back": "fdisk"
     },
     {
       "id": 71,
@@ -434,8 +434,8 @@
     },
     {
       "id": 87,
-      "front": "Iniciativa Android que permite actualizar determinados módulos del sistema sin instalar una actualización completa del sistema operativo.",
-      "back": "Project Mainline"
+      "front": "Herramienta de procesamiento de texto de Unix que aplica acciones a registros y campos según patrones y expresiones.",
+      "back": "awk"
     },
     {
       "id": 88,
@@ -469,8 +469,8 @@
     },
     {
       "id": 94,
-      "front": "Herramienta de infraestructura como código que declara el estado deseado de recursos y permite planificar su aprovisionamiento.",
-      "back": "Terraform"
+      "front": "Editor de flujo de texto que permite aplicar operaciones de sustitución, selección o eliminación sobre la entrada sin abrir un editor interactivo.",
+      "back": "sed"
     },
     {
       "id": 95,
