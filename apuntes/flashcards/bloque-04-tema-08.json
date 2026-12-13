@@ -119,7 +119,7 @@
     },
     {
       "id": 24,
-      "front": "Componente de una URI precedido por el signo de interrogación que puede contener parámetros destinados al recurso.",
+      "front": "Componente de una URI que empieza después del signo de interrogación y termina antes del fragmento, utilizado habitualmente para transmitir parámetros.",
       "back": "Query"
     },
     {
@@ -154,8 +154,8 @@
     },
     {
       "id": 31,
-      "front": "Protocolo abierto de mensajería instantánea y presencia basado históricamente en flujos XML.",
-      "back": "XMPP"
+      "front": "Código HTTP que indica que el servidor no puede procesar la petición debido a un problema atribuible al cliente, como una sintaxis incorrecta.",
+      "back": "400 Bad Request"
     },
     {
       "id": 32,
@@ -164,13 +164,13 @@
     },
     {
       "id": 33,
-      "front": "Tecnología de distribución adaptativa de vídeo de Apple que utiliza listas de reproducción y segmentos transferidos mediante HTTP.",
-      "back": "HLS"
+      "front": "Código HTTP de éxito que indica que la petición se ha aceptado para su procesamiento, pero este todavía no ha finalizado.",
+      "back": "202 Accepted"
     },
     {
       "id": 34,
-      "front": "Estándar de distribución adaptativa de contenido multimedia sobre HTTP que permite seleccionar representaciones de diferentes calidades.",
-      "back": "MPEG-DASH"
+      "front": "Código HTTP que indica que un servidor intermediario recibió una respuesta no válida del servidor al que acudió para completar la petición.",
+      "back": "502 Bad Gateway"
     },
     {
       "id": 35,
@@ -469,13 +469,13 @@
     },
     {
       "id": 94,
-      "front": "Ataque histórico relacionado con debilidades del modo CBC en SSL 3.0 que motivó la retirada de dicha versión.",
-      "back": "POODLE"
+      "front": "Código HTTP que indica que el servicio no está disponible temporalmente, por ejemplo por mantenimiento o sobrecarga.",
+      "back": "503 Service Unavailable"
     },
     {
       "id": 95,
-      "front": "Ataque histórico que aprovechaba filtraciones de información mediante la compresión de datos en TLS.",
-      "back": "CRIME"
+      "front": "Método HTTP que permite consultar las opciones de comunicación admitidas por un recurso o por el servidor.",
+      "back": "OPTIONS"
     },
     {
       "id": 96,
