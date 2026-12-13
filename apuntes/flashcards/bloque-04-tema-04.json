@@ -184,18 +184,18 @@
     },
     {
       "id": 37,
-      "front": "Comando de Windows utilizado para comprobar el estado y funcionamiento de los controladores de dominio.",
-      "back": "dcdiag"
+      "front": "Comando de Linux de la familia iproute2 que muestra las direcciones IPv4 e IPv6 asignadas a las interfaces de red.",
+      "back": "ip addr show"
     },
     {
       "id": 38,
-      "front": "Comando que presenta un resumen del estado de replicación entre los controladores de dominio de Active Directory.",
-      "back": "repadmin /replsummary"
+      "front": "Comando de Linux de la familia iproute2 que consulta las rutas de la tabla de encaminamiento seleccionada.",
+      "back": "ip route show"
     },
     {
       "id": 39,
-      "front": "Componente de Unix/Linux que determina las fuentes de resolución de identidades y otros nombres utilizadas por las aplicaciones.",
-      "back": "NSS"
+      "front": "Herramienta tradicional que muestra conexiones, puertos y estadísticas de red, sustituida en muchos usos por ss e ip en Linux.",
+      "back": "netstat"
     },
     {
       "id": 40,
@@ -319,13 +319,13 @@
     },
     {
       "id": 64,
-      "front": "Comando de Cisco IOS que permite consultar las VLAN configuradas y los puertos asignados a ellas.",
-      "back": "show vlan brief"
+      "front": "Herramienta de diagnóstico que envía solicitudes de eco ICMP para comprobar la alcanzabilidad de otro equipo IP.",
+      "back": "ping"
     },
     {
       "id": 65,
-      "front": "Comando de Cisco IOS que permite consultar la tabla de direcciones MAC aprendidas por el switch.",
-      "back": "show mac address-table"
+      "front": "Herramienta de diagnóstico de Unix/Linux que intenta identificar los saltos intermedios de una ruta mediante paquetes con límites de salto sucesivos.",
+      "back": "traceroute"
     },
     {
       "id": 66,
@@ -459,8 +459,8 @@
     },
     {
       "id": 92,
-      "front": "Herramienta que permite a Nagios solicitar la ejecución de comprobaciones previamente definidas en equipos remotos.",
-      "back": "NRPE"
+      "front": "Herramienta interactiva de Unix y Windows que realiza consultas al sistema de nombres de dominio y permite seleccionar el servidor DNS.",
+      "back": "nslookup"
     },
     {
       "id": 93,
