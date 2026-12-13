@@ -229,12 +229,12 @@
     },
     {
       "id": 46,
-      "front": "Operación LDAP que permite establecer la identidad de autenticación de un cliente dentro de una conexión.",
+      "front": "Operación del protocolo LDAP mediante la que un cliente establece su estado de autenticación dentro de una conexión.",
       "back": "Bind"
     },
     {
       "id": 47,
-      "front": "Operación LDAP utilizada para recuperar entradas y atributos que cumplen determinados criterios de búsqueda.",
+      "front": "Operación del protocolo LDAP destinada a recuperar entradas y atributos que coinciden con un ámbito, un filtro y otras condiciones de búsqueda.",
       "back": "Search"
     },
     {
@@ -269,8 +269,8 @@
     },
     {
       "id": 54,
-      "front": "Protocolo de gestión que permite acceder mediante HTTP a datos de dispositivos definidos utilizando modelos YANG.",
-      "back": "RESTCONF"
+      "front": "Comando de Windows que elimina las entradas almacenadas en la caché del cliente de resolución DNS.",
+      "back": "ipconfig /flushdns"
     },
     {
       "id": 55,
@@ -314,7 +314,7 @@
     },
     {
       "id": 63,
-      "front": "Función de switches Cisco que copia tráfico de determinados puertos o VLAN hacia un puerto destinado a monitorización.",
+      "front": "Función de un switch Cisco que replica el tráfico de puertos o VLAN seleccionados hacia un puerto de monitorización.",
       "back": "SPAN"
     },
     {
@@ -419,8 +419,8 @@
     },
     {
       "id": 84,
-      "front": "Modelo de monitorización remota que amplía las capacidades de supervisión de segmentos de red mediante grupos de objetos gestionados.",
-      "back": "RMON"
+      "front": "Comando de Windows que permite consultar la tabla de encaminamiento IP, incluidas las rutas activas.",
+      "back": "route print"
     },
     {
       "id": 85,
@@ -429,8 +429,8 @@
     },
     {
       "id": 86,
-      "front": "Nivel numérico de severidad de Syslog que corresponde a una situación de emergencia en la que el sistema resulta inutilizable.",
-      "back": "0 (Emergency)"
+      "front": "Cmdlet de PowerShell del módulo NetTCPIP que recupera la configuración de direcciones IPv4 e IPv6 de las interfaces de red.",
+      "back": "Get-NetIPAddress"
     },
     {
       "id": 87,
