@@ -2,15 +2,12 @@
 """Generar el PDF de flashcards: una pregunta y una respuesta en páginas consecutivas."""
 import argparse
 from pathlib import Path
-from xml.sax.saxutils import escape
 
 import fitz
 from reportlab.lib.colors import HexColor
 from reportlab.lib.pagesizes import A4
-from reportlab.lib.styles import ParagraphStyle
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfgen.canvas import Canvas
-from reportlab.platypus import Paragraph
 
 from .estilo import AUTOR
 from .estilo.pies import escribir_firma, comprobar_firma
@@ -36,18 +33,32 @@ def normalizar(texto):
     return " ".join(texto.split())
 
 
-def colocar(c, texto, y, size, font, color, ancho=WIDTH):
-    p = Paragraph(escape(texto), ParagraphStyle(
-        "flashcard", fontName=font, fontSize=size, leading=size * 1.28,
-        textColor=HexColor(color), alignment=1, splitLongWords=False,
-    ))
-    _, alto = p.wrap(ancho, H)
-    if alto > 115 * MM or any(pdfmetrics.stringWidth(s, font, size) > ancho
-                              for s in texto.split()):
+def colocar(c, texto, y, size, font, color, ancho=WIDTH, alto_max=115 * MM):
+    # Texto plano: no interpretar etiquetas, entidades, operadores ni comandos.
+    lineas, actual = [], ""
+    for palabra in texto.split():
+        if pdfmetrics.stringWidth(palabra, font, size) > ancho:
+            return False
+        candidata = f"{actual} {palabra}" if actual else palabra
+        if pdfmetrics.stringWidth(candidata, font, size) > ancho:
+            lineas.append(actual)
+            actual = palabra
+        else:
+            actual = candidata
+    if actual:
+        lineas.append(actual)
+    ascenso, descenso = pdfmetrics.getAscentDescent(font, size)
+    interlineado = size * 1.28
+    alto = (len(lineas) - 1) * interlineado + ascenso - descenso
+    if not lineas or alto > alto_max:
         return False
-    p.drawOn(c, CENTER - ancho / 2, y - alto / 2)
+    c.setFont(font, size)
+    c.setFillColor(HexColor(color))
+    base = y + alto / 2 - ascenso
+    for linea in lineas:
+        c.drawCentredString(CENTER, base, linea)
+        base -= interlineado
     return True
-
 
 def lado(c, mazo, tarjeta, reverso, numero):
     c.setFillColor(HexColor(GREEN if reverso else WHITE))
@@ -60,7 +71,7 @@ def lado(c, mazo, tarjeta, reverso, numero):
     c.setFont(REGULAR, 10)
     c.drawRightString(W - RIGHT, H - 15 * MM, f"TARJETA {tarjeta['id']:02d}/100")
     titulo = mazo["title"]
-    if not any(colocar(c, titulo, H - 31 * MM, size, REGULAR, MUTED)
+    if not any(colocar(c, titulo, H - 31 * MM, size, REGULAR, MUTED, alto_max=26 * MM)
                for size in (11, 10, 9)):
         raise ValueError(f"{mazo['id']}: título demasiado largo")
     c.setStrokeColor(HexColor("#A7B9AD" if reverso else "#CED8D0"))
@@ -103,12 +114,20 @@ def verificar(path, mazos, destinos, con_subtitulo):
                         raise ValueError(f"Formato incorrecto en página {numero}")
                     comprobar_firma(p)
                     comprobar_ribete(p, bloque)
+                    fondo = HexColor(GREEN if reverso else WHITE)
+                    rgb = (fondo.red, fondo.green, fondo.blue)
+                    fondos = [d["fill"] for d in p.get_drawings()
+                              if d.get("fill") and max(abs(x - y) for x, y in zip(d["rect"], p.rect)) < .2]
+                    if not any(max(abs(x - y) for x, y in zip(f, rgb)) < .005 for f in fondos):
+                        raise ValueError(f"Fondo incorrecto en página {numero}")
                     zona = fitz.Rect(LEFT - 2, 83 * MM, W - RIGHT + 2, 216 * MM)
                     texto = normalizar(p.get_text(clip=zona))
                     if texto != normalizar(tarjeta["back" if reverso else "front"]):
                         raise ValueError(f"Contenido incorrecto: {mazo['id']}/{tarjeta['id']} página {numero}: {texto!r}")
                     cabecera = p.get_text(clip=fitz.Rect(0, 0, W, 82 * MM))
-                    if ("RESPUESTA" if reverso else "PREGUNTA") not in cabecera:
+                    if (("RESPUESTA" if reverso else "PREGUNTA") not in cabecera
+                            or f"TEMA {mazo['id']}" not in cabecera
+                            or f"TARJETA {tarjeta['id']:02d}/100" not in cabecera):
                         raise ValueError(f"Lado incorrecto en página {numero}")
                     numero += 1
         return esperado
@@ -122,7 +141,7 @@ def main():
     parser.add_argument("--sin-cuadricula", action="store_true",
                         help="Compatibilidad: las flashcards siempre tienen fondo liso.")
     args = parser.parse_args()
-    glyphs = setup_fonts(args.directorio_fuentes)
+    setup_fonts(args.directorio_fuentes)
     mazos = leer_mazos()
     # La fuente DejaVu Sans se usa en ambos lados para conservar símbolos técnicos.
     from fontTools.ttLib import TTFont as FontFile
