@@ -184,13 +184,13 @@
     },
     {
       "id": 37,
-      "front": "Comando de Linux de la familia iproute2 que muestra las direcciones IPv4 e IPv6 asignadas a las interfaces de red.",
-      "back": "ip addr show"
+      "front": "Comando de Windows utilizado para comprobar el estado y funcionamiento de los controladores de dominio.",
+      "back": "dcdiag"
     },
     {
       "id": 38,
-      "front": "Comando de Linux de la familia iproute2 que consulta las rutas de la tabla de encaminamiento seleccionada.",
-      "back": "ip route show"
+      "front": "Comando que presenta un resumen del estado de replicación entre los controladores de dominio de Active Directory.",
+      "back": "repadmin /replsummary"
     },
     {
       "id": 39,
@@ -404,13 +404,13 @@
     },
     {
       "id": 81,
-      "front": "Tipo de dato SMIv2 que representa un contador de 64 bits que aumenta y vuelve a cero al desbordarse.",
-      "back": "Counter64"
+      "front": "Comando de Linux de la familia iproute2 que muestra las direcciones IPv4 e IPv6 asignadas a las interfaces de red.",
+      "back": "ip addr show"
     },
     {
       "id": 82,
-      "front": "Tipo de dato SMIv2 que representa un intervalo temporal medido en centésimas de segundo.",
-      "back": "TimeTicks"
+      "front": "Comando de Linux de la familia iproute2 que consulta las rutas de la tabla de encaminamiento seleccionada.",
+      "back": "ip route show"
     },
     {
       "id": 83,
