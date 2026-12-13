@@ -69,8 +69,8 @@
     },
     {
       "id": 14,
-      "front": "Condición lógica que debe mantenerse verdadera para el estado válido de un objeto entre las operaciones públicas que lo modifican.",
-      "back": "Invariante de clase"
+      "front": "Palabra reservada de Java que identifica un método implementado mediante código externo a la máquina virtual, normalmente a través de JNI.",
+      "back": "native"
     },
     {
       "id": 15,
@@ -219,8 +219,8 @@
     },
     {
       "id": 44,
-      "front": "Antipatrón en el que una única clase concentra una cantidad excesiva de datos, responsabilidades y dependencias del sistema.",
-      "back": "God Object"
+      "front": "Conjunto de patrones de asignación de responsabilidades a objetos que incluye Experto en Información, Creador y Controlador.",
+      "back": "GRASP"
     },
     {
       "id": 45,
@@ -234,8 +234,8 @@
     },
     {
       "id": 47,
-      "front": "Mecanismo de extensión de UML que permite adaptar su metamodelo a un dominio mediante estereotipos y restricciones.",
-      "back": "Perfil UML"
+      "front": "Método de interfaz Java con implementación declarada que puede heredarse sin que una clase concreta tenga que implementarlo de nuevo.",
+      "back": "default"
     },
     {
       "id": 48,
@@ -249,8 +249,8 @@
     },
     {
       "id": 50,
-      "front": "Enfoque de desarrollo basado en modelos que distingue modelos independientes de plataforma y modelos específicos de plataforma.",
-      "back": "Model Driven Architecture (MDA)"
+      "front": "Clase de la que derivan directa o indirectamente todas las clases Java y que define métodos como equals, hashCode y toString.",
+      "back": "java.lang.Object"
     },
     {
       "id": 51,
