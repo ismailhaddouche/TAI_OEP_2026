@@ -1,0 +1,506 @@
+{
+  "id": "III.8",
+  "title": "Accesibilidad, diseño universal y usabilidad. Acceso y usabilidad de las tecnologías, productos y servicios relacionados con la sociedad de la información. Confidencialidad y disponibilidad de la información en puestos de usuario final. Conceptos de seguridad en el desarrollo de los sistemas.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Condición que permite a todas las personas percibir, comprender y utilizar entornos, productos y servicios con independencia de sus capacidades.",
+      "back": "Accesibilidad"
+    },
+    {
+      "id": 2,
+      "front": "Enfoque que concibe productos y servicios desde el origen para que puedan utilizarse por el mayor número de personas sin adaptaciones específicas.",
+      "back": "Diseño universal"
+    },
+    {
+      "id": 3,
+      "front": "Grado en que usuarios específicos logran objetivos con eficacia, eficiencia y satisfacción en un contexto de uso determinado.",
+      "back": "Usabilidad"
+    },
+    {
+      "id": 4,
+      "front": "Conjunto de elementos visuales y controles mediante los que una persona interactúa directamente con un sistema.",
+      "back": "Interfaz de usuario (UI)"
+    },
+    {
+      "id": 5,
+      "front": "Conjunto de percepciones y respuestas que una persona experimenta antes, durante y después de utilizar un producto o servicio.",
+      "back": "Experiencia de usuario (UX)"
+    },
+    {
+      "id": 6,
+      "front": "Adaptación necesaria para garantizar la igualdad de acceso en un caso particular sin imponer una carga desproporcionada o indebida.",
+      "back": "Ajuste razonable"
+    },
+    {
+      "id": 7,
+      "front": "Lector de pantalla libre y de código abierto para Windows que proporciona acceso mediante voz sintetizada o dispositivos braille.",
+      "back": "NVDA"
+    },
+    {
+      "id": 8,
+      "front": "Lector de pantalla comercial para Windows desarrollado para facilitar el acceso de personas con discapacidad visual a aplicaciones y documentos.",
+      "back": "JAWS"
+    },
+    {
+      "id": 9,
+      "front": "Lector de pantalla integrado en los sistemas operativos de Apple, incluidos macOS e iOS.",
+      "back": "VoiceOver"
+    },
+    {
+      "id": 10,
+      "front": "Lector de pantalla integrado en Android que proporciona información hablada y navegación accesible mediante gestos.",
+      "back": "TalkBack"
+    },
+    {
+      "id": 11,
+      "front": "Lector de pantalla libre utilizado habitualmente en entornos gráficos de GNU/Linux.",
+      "back": "Orca"
+    },
+    {
+      "id": 12,
+      "front": "Dispositivo de apoyo que convierte caracteres digitales en combinaciones táctiles de puntos mediante celdas que se actualizan dinámicamente.",
+      "back": "Línea braille"
+    },
+    {
+      "id": 13,
+      "front": "Programa comercial de ampliación y mejora visual de la pantalla dirigido a usuarios con baja visión.",
+      "back": "ZoomText"
+    },
+    {
+      "id": 14,
+      "front": "Directiva europea que establece requisitos de accesibilidad para los sitios web y aplicaciones móviles de organismos del sector público.",
+      "back": "Directiva (UE) 2016/2102"
+    },
+    {
+      "id": 15,
+      "front": "Directiva europea conocida como Acta Europea de Accesibilidad que regula requisitos de accesibilidad de determinados productos y servicios.",
+      "back": "Directiva (UE) 2019/882"
+    },
+    {
+      "id": 16,
+      "front": "Real decreto español que regula la accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público.",
+      "back": "Real Decreto 1112/2018"
+    },
+    {
+      "id": 17,
+      "front": "Real decreto que establece condiciones básicas de accesibilidad y no discriminación para el acceso a tecnologías y servicios de la sociedad de la información.",
+      "back": "Real Decreto 1494/2007"
+    },
+    {
+      "id": 18,
+      "front": "Norma española cuyo título I transpone la Directiva europea sobre accesibilidad de determinados productos y servicios.",
+      "back": "Ley 11/2023"
+    },
+    {
+      "id": 19,
+      "front": "Norma europea armonizada que establece requisitos de accesibilidad aplicables a productos y servicios de tecnologías de la información y la comunicación.",
+      "back": "EN 301 549"
+    },
+    {
+      "id": 20,
+      "front": "Documento público que informa del estado de accesibilidad de un sitio web o aplicación, sus incumplimientos y los mecanismos de contacto.",
+      "back": "Declaración de accesibilidad"
+    },
+    {
+      "id": 21,
+      "front": "Iniciativa del W3C encargada de promover estándares, recursos y pautas para garantizar la accesibilidad de la web.",
+      "back": "Web Accessibility Initiative (WAI)"
+    },
+    {
+      "id": 22,
+      "front": "Conjunto de pautas del W3C que define criterios verificables para evaluar la accesibilidad de los contenidos web.",
+      "back": "WCAG"
+    },
+    {
+      "id": 23,
+      "front": "Especificación del W3C que aporta roles, estados y propiedades semánticas para facilitar la accesibilidad de interfaces dinámicas.",
+      "back": "WAI-ARIA"
+    },
+    {
+      "id": 24,
+      "front": "Pautas del W3C orientadas a garantizar tanto la accesibilidad de herramientas de autor como la creación de contenido accesible mediante ellas.",
+      "back": "ATAG"
+    },
+    {
+      "id": 25,
+      "front": "Pautas del W3C orientadas a la accesibilidad de navegadores y otros agentes de usuario.",
+      "back": "UAAG"
+    },
+    {
+      "id": 26,
+      "front": "Vocabulario basado en RDF destinado a representar de manera estructurada resultados de evaluaciones y pruebas de accesibilidad.",
+      "back": "EARL"
+    },
+    {
+      "id": 27,
+      "front": "Sigla que reúne los cuatro principios fundamentales de WCAG: perceptible, operable, comprensible y robusto.",
+      "back": "POUR"
+    },
+    {
+      "id": 28,
+      "front": "Principio WCAG que exige presentar información y componentes de interfaz de formas que los usuarios puedan percibir.",
+      "back": "Perceptible"
+    },
+    {
+      "id": 29,
+      "front": "Principio WCAG que exige que los componentes de interfaz y navegación puedan utilizarse mediante mecanismos de entrada accesibles.",
+      "back": "Operable"
+    },
+    {
+      "id": 30,
+      "front": "Principio WCAG que exige que la información y el funcionamiento de la interfaz sean inteligibles y predecibles para los usuarios.",
+      "back": "Comprensible"
+    },
+    {
+      "id": 31,
+      "front": "Principio WCAG que exige que el contenido pueda interpretarse de forma fiable mediante diferentes agentes de usuario y tecnologías de apoyo.",
+      "back": "Robusto"
+    },
+    {
+      "id": 32,
+      "front": "Nivel de conformidad WCAG que requiere satisfacer todos los criterios de éxito de nivel A y de nivel AA.",
+      "back": "AA"
+    },
+    {
+      "id": 33,
+      "front": "Nivel de conformidad WCAG que requiere satisfacer todos los criterios de éxito de los tres niveles establecidos.",
+      "back": "AAA"
+    },
+    {
+      "id": 34,
+      "front": "Relación mínima de contraste exigida por WCAG AA para texto de tamaño normal, salvo las excepciones previstas.",
+      "back": "4,5:1"
+    },
+    {
+      "id": 35,
+      "front": "Relación mínima de contraste exigida por WCAG AA para texto grande, salvo las excepciones previstas.",
+      "back": "3:1"
+    },
+    {
+      "id": 36,
+      "front": "Porcentaje hasta el cual debe poder ampliarse el texto sin pérdida de contenido o funcionalidad según el criterio 1.4.4 de WCAG.",
+      "back": "200 %"
+    },
+    {
+      "id": 37,
+      "front": "Criterio WCAG de nivel A que exige que el usuario pueda abandonar mediante teclado cualquier componente al que haya accedido de esa forma.",
+      "back": "Sin trampas de teclado (2.1.2)"
+    },
+    {
+      "id": 38,
+      "front": "Criterio WCAG de nivel AA que exige un indicador visual del elemento que recibe el foco de navegación mediante teclado.",
+      "back": "Foco visible (2.4.7)"
+    },
+    {
+      "id": 39,
+      "front": "Criterio WCAG 2.2 de nivel AA que impide que un elemento enfocado quede completamente oculto por contenido creado por el autor.",
+      "back": "Foco no oculto (2.4.11)"
+    },
+    {
+      "id": 40,
+      "front": "Dimensión mínima de referencia de los objetivos de puntero según el criterio 2.5.8 de WCAG 2.2, sin perjuicio de las excepciones.",
+      "back": "24 × 24 píxeles CSS"
+    },
+    {
+      "id": 41,
+      "front": "Atributo HTML que aporta una alternativa textual a las imágenes significativas para que puedan interpretarse mediante tecnologías de apoyo.",
+      "back": "alt"
+    },
+    {
+      "id": 42,
+      "front": "Atributo WAI-ARIA que proporciona directamente un nombre accesible textual a un componente cuando es necesario.",
+      "back": "aria-label"
+    },
+    {
+      "id": 43,
+      "front": "Atributo WAI-ARIA que obtiene el nombre accesible de un componente a partir de otros elementos identificados por sus IDs.",
+      "back": "aria-labelledby"
+    },
+    {
+      "id": 44,
+      "front": "Atributo WAI-ARIA que vincula un componente con elementos que proporcionan una descripción accesible adicional.",
+      "back": "aria-describedby"
+    },
+    {
+      "id": 45,
+      "front": "Atributo WAI-ARIA que indica si un componente expandible o el contenido que controla se encuentra desplegado o contraído.",
+      "back": "aria-expanded"
+    },
+    {
+      "id": 46,
+      "front": "Atributo WAI-ARIA que permite anunciar cambios dinámicos de una región sin exigir necesariamente que el usuario desplace el foco hasta ella.",
+      "back": "aria-live"
+    },
+    {
+      "id": 47,
+      "front": "Atributo WAI-ARIA cuyo valor verdadero excluye un elemento y sus descendientes del árbol de accesibilidad.",
+      "back": "aria-hidden"
+    },
+    {
+      "id": 48,
+      "front": "Estándar de la familia ISO 14289 que define requisitos para que los documentos PDF resulten accesibles mediante tecnologías de apoyo.",
+      "back": "PDF/UA"
+    },
+    {
+      "id": 49,
+      "front": "Motor automatizado de reglas de accesibilidad web de Deque que puede integrarse en herramientas de desarrollo y pruebas.",
+      "back": "axe"
+    },
+    {
+      "id": 50,
+      "front": "Herramienta de evaluación de accesibilidad web de WebAIM que identifica problemas y muestra anotaciones visuales sobre la página analizada.",
+      "back": "WAVE"
+    },
+    {
+      "id": 51,
+      "front": "Herramienta de Google que realiza auditorías automatizadas de páginas web en ámbitos como rendimiento, accesibilidad y buenas prácticas.",
+      "back": "Lighthouse"
+    },
+    {
+      "id": 52,
+      "front": "Metodología de diseño que incorpora las necesidades, características y contexto de usuarios reales durante el desarrollo iterativo de productos.",
+      "back": "Diseño centrado en las personas"
+    },
+    {
+      "id": 53,
+      "front": "Norma internacional que define la usabilidad en términos de eficacia, eficiencia y satisfacción dentro de un contexto de uso.",
+      "back": "ISO 9241-11"
+    },
+    {
+      "id": 54,
+      "front": "Conjunto de diez principios de inspección de interfaces que incluye visibilidad del estado, prevención de errores y consistencia.",
+      "back": "Heurísticas de Nielsen"
+    },
+    {
+      "id": 55,
+      "front": "Método de evaluación en el que especialistas inspeccionan una interfaz y determinan si incumple principios de diseño establecidos.",
+      "back": "Evaluación heurística"
+    },
+    {
+      "id": 56,
+      "front": "Método que analiza paso a paso la facilidad con que un usuario nuevo puede descubrir las acciones necesarias para realizar una tarea.",
+      "back": "Recorrido cognitivo"
+    },
+    {
+      "id": 57,
+      "front": "Cuestionario normalizado de diez ítems que produce una puntuación de usabilidad comprendida entre cero y cien.",
+      "back": "System Usability Scale (SUS)"
+    },
+    {
+      "id": 58,
+      "front": "Método experimental que compara dos variantes de una interfaz mediante indicadores observados en grupos de usuarios.",
+      "back": "Pruebas A/B"
+    },
+    {
+      "id": 59,
+      "front": "Propiedad de seguridad que impide que datos o información sean accesibles a personas o entidades no autorizadas.",
+      "back": "Confidencialidad"
+    },
+    {
+      "id": 60,
+      "front": "Propiedad de seguridad que garantiza que la información no ha sufrido modificaciones no autorizadas.",
+      "back": "Integridad"
+    },
+    {
+      "id": 61,
+      "front": "Propiedad de seguridad que permite utilizar información y servicios cuando los usuarios autorizados los necesitan.",
+      "back": "Disponibilidad"
+    },
+    {
+      "id": 62,
+      "front": "Modelo de control de acceso que permite a los propietarios autorizados decidir discrecionalmente quién puede acceder a sus recursos.",
+      "back": "DAC"
+    },
+    {
+      "id": 63,
+      "front": "Modelo de control de acceso que aplica políticas obligatorias del sistema, habitualmente mediante etiquetas de clasificación y niveles de autorización.",
+      "back": "MAC"
+    },
+    {
+      "id": 64,
+      "front": "Modelo de control de acceso que concede permisos a roles asociados a funciones y asigna dichos roles a los usuarios.",
+      "back": "RBAC"
+    },
+    {
+      "id": 65,
+      "front": "Modelo de control de acceso que evalúa atributos del sujeto, del recurso, de la operación y del contexto para decidir una autorización.",
+      "back": "ABAC"
+    },
+    {
+      "id": 66,
+      "front": "Tecnología de Windows que permite cifrar volúmenes completos para proteger los datos almacenados en un equipo.",
+      "back": "BitLocker"
+    },
+    {
+      "id": 67,
+      "front": "Tecnología de macOS que permite cifrar el almacenamiento para proteger la información frente al acceso no autorizado.",
+      "back": "FileVault"
+    },
+    {
+      "id": 68,
+      "front": "Especificación de cifrado de dispositivos de bloques utilizada habitualmente en sistemas GNU/Linux junto con dm-crypt.",
+      "back": "LUKS"
+    },
+    {
+      "id": 69,
+      "front": "Conjunto de herramientas y políticas que identifica información sensible y ayuda a evitar su divulgación o transferencia no autorizada.",
+      "back": "Data Loss Prevention (DLP)"
+    },
+    {
+      "id": 70,
+      "front": "Plataforma de protección preventiva de equipos finales que integra funciones como detección de malware y control de amenazas.",
+      "back": "EPP"
+    },
+    {
+      "id": 71,
+      "front": "Tecnología que recoge telemetría de los equipos finales para detectar amenazas, investigar incidentes y facilitar acciones de respuesta.",
+      "back": "EDR"
+    },
+    {
+      "id": 72,
+      "front": "Tecnología que amplía la detección y respuesta mediante la correlación de señales procedentes de endpoints, redes y otros ámbitos.",
+      "back": "XDR"
+    },
+    {
+      "id": 73,
+      "front": "Tecnología que facilita la configuración, supervisión y aplicación remota de políticas de seguridad a dispositivos móviles.",
+      "back": "MDM"
+    },
+    {
+      "id": 74,
+      "front": "Plataforma que centraliza la administración de distintos tipos de dispositivos finales, como móviles, portátiles y equipos de escritorio.",
+      "back": "UEM"
+    },
+    {
+      "id": 75,
+      "front": "Sistema que centraliza y correlaciona registros y eventos de seguridad procedentes de múltiples fuentes para identificar incidentes.",
+      "back": "SIEM"
+    },
+    {
+      "id": 76,
+      "front": "Principio de seguridad que limita los permisos de usuarios, servicios y procesos a los estrictamente necesarios para sus funciones.",
+      "back": "Mínimo privilegio"
+    },
+    {
+      "id": 77,
+      "front": "Principio de seguridad que utiliza varias capas de controles complementarios para limitar el impacto del fallo de una medida concreta.",
+      "back": "Defensa en profundidad"
+    },
+    {
+      "id": 78,
+      "front": "Modelo de amenazas de Microsoft que clasifica amenazas en suplantación, manipulación, repudio, revelación, denegación y elevación de privilegios.",
+      "back": "STRIDE"
+    },
+    {
+      "id": 79,
+      "front": "Marco de NIST SP 800-218 que organiza prácticas de desarrollo seguro para preparar, proteger, producir y responder a vulnerabilidades del software.",
+      "back": "SSDF"
+    },
+    {
+      "id": 80,
+      "front": "Proyecto de OWASP que identifica categorías relevantes de riesgos de seguridad de las aplicaciones web y orienta su prevención.",
+      "back": "OWASP Top 10"
+    },
+    {
+      "id": 81,
+      "front": "Vulnerabilidad que permite alterar la estructura de una consulta de base de datos cuando entradas no confiables se incorporan como instrucciones SQL.",
+      "back": "Inyección SQL"
+    },
+    {
+      "id": 82,
+      "front": "Vulnerabilidad que permite introducir contenido ejecutable en una página web y que puede afectar al navegador de otros usuarios.",
+      "back": "Cross-Site Scripting (XSS)"
+    },
+    {
+      "id": 83,
+      "front": "Vulnerabilidad que permite inducir al navegador de una víctima autenticada a enviar peticiones no deseadas a una aplicación.",
+      "back": "Cross-Site Request Forgery (CSRF)"
+    },
+    {
+      "id": 84,
+      "front": "Debilidad de autorización en la que una aplicación permite acceder a objetos identificados directamente sin verificar adecuadamente los permisos sobre ellos.",
+      "back": "IDOR"
+    },
+    {
+      "id": 85,
+      "front": "Vulnerabilidad que puede hacer que un servidor realice solicitudes a destinos no autorizados a partir de entradas controladas externamente.",
+      "back": "Server-Side Request Forgery (SSRF)"
+    },
+    {
+      "id": 86,
+      "front": "Vulnerabilidad que permite acceder a ubicaciones de archivos situadas fuera del directorio autorizado debido a un control inadecuado de rutas.",
+      "back": "Path traversal"
+    },
+    {
+      "id": 87,
+      "front": "Cabecera HTTP que permite definir políticas sobre los orígenes y tipos de recursos que un navegador está autorizado a cargar o ejecutar.",
+      "back": "Content-Security-Policy (CSP)"
+    },
+    {
+      "id": 88,
+      "front": "Atributo de cookie que impide su acceso directo mediante código JavaScript ejecutado en el navegador.",
+      "back": "HttpOnly"
+    },
+    {
+      "id": 89,
+      "front": "Atributo de cookie que restringe su transmisión a conexiones consideradas seguras por el navegador.",
+      "back": "Secure"
+    },
+    {
+      "id": 90,
+      "front": "Atributo de cookie que controla su inclusión en peticiones entre sitios y contribuye a mitigar ataques de falsificación de peticiones.",
+      "back": "SameSite"
+    },
+    {
+      "id": 91,
+      "front": "Técnica de pruebas de seguridad que analiza código fuente, bytecode u otras representaciones sin ejecutar la aplicación analizada.",
+      "back": "SAST"
+    },
+    {
+      "id": 92,
+      "front": "Técnica de pruebas de seguridad que examina externamente una aplicación en funcionamiento para detectar comportamientos vulnerables.",
+      "back": "DAST"
+    },
+    {
+      "id": 93,
+      "front": "Técnica de pruebas que combina la ejecución de la aplicación con instrumentación interna para identificar problemas de seguridad.",
+      "back": "IAST"
+    },
+    {
+      "id": 94,
+      "front": "Técnica que identifica bibliotecas y componentes de terceros y comprueba sus vulnerabilidades y otros riesgos asociados.",
+      "back": "SCA"
+    },
+    {
+      "id": 95,
+      "front": "Técnica de pruebas que introduce numerosas entradas variadas, inesperadas o malformadas en un entorno controlado para detectar comportamientos anómalos.",
+      "back": "Fuzzing"
+    },
+    {
+      "id": 96,
+      "front": "Sistema de identificadores normalizados para referenciar vulnerabilidades concretas de seguridad divulgadas públicamente.",
+      "back": "CVE"
+    },
+    {
+      "id": 97,
+      "front": "Catálogo de categorías de debilidades de software y hardware que permite clasificar los defectos que originan vulnerabilidades.",
+      "back": "CWE"
+    },
+    {
+      "id": 98,
+      "front": "Sistema de puntuación normalizado que estima la gravedad técnica de una vulnerabilidad mediante métricas y valores numéricos.",
+      "back": "CVSS"
+    },
+    {
+      "id": 99,
+      "front": "Inventario estructurado que identifica los componentes, versiones y dependencias que forman parte de un producto software.",
+      "back": "SBOM"
+    },
+    {
+      "id": 100,
+      "front": "Herramienta de análisis de composición de software de OWASP que detecta dependencias con vulnerabilidades conocidas en los proyectos.",
+      "back": "OWASP Dependency-Check"
+    }
+  ]
+}
