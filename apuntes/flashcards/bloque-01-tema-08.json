@@ -214,12 +214,12 @@
     },
     {
       "id": 43,
-      "front": "Edad mínima de una persona que se encuentra en el domicilio del interesado y puede hacerse cargo de una notificación en papel identificándose.",
-      "back": "14 años"
+      "front": "Requisito de edad de la persona presente en el domicilio del interesado que puede recibir una notificación en papel si este está ausente, conforme al artículo 42.2 LPAC.",
+      "back": "Mayor de 14 años"
     },
     {
       "id": 44,
-      "front": "Plazo máximo para repetir una vez el intento de notificación en papel en el domicilio cuando nadie pudo hacerse cargo en el primer intento.",
+      "front": "Período dentro del que debe efectuarse el segundo y único intento de notificación domiciliaria, en distinta hora, si el primero resultó infructuoso.",
       "back": "Tres días siguientes"
     },
     {
@@ -299,12 +299,12 @@
     },
     {
       "id": 60,
-      "front": "Categoría de seguridad de un sistema del ENS cuando su nivel máximo de impacto entre todas las dimensiones es MEDIO.",
+      "front": "Categoría ENS que corresponde a un sistema cuando algún incidente en una dimensión puede causar un perjuicio grave, pero ninguna alcanza el nivel de perjuicio muy grave.",
       "back": "MEDIA"
     },
     {
       "id": 61,
-      "front": "Categoría de seguridad de un sistema del ENS cuando alguna dimensión tiene nivel ALTO por el perjuicio muy grave que podría causar un incidente.",
+      "front": "Categoría ENS que corresponde a un sistema cuando un incidente en al menos una dimensión puede causar un perjuicio muy grave.",
       "back": "ALTA"
     },
     {
