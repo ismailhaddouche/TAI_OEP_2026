@@ -144,13 +144,13 @@
     },
     {
       "id": 29,
-      "front": "Comando que muestra el conjunto de reglas de filtrado actualmente configurado mediante nftables.",
-      "back": "nft list ruleset"
+      "front": "Protocolo histórico de protección de redes Wi-Fi que utiliza RC4 y presenta debilidades criptográficas graves que impiden recomendarlo.",
+      "back": "WEP"
     },
     {
       "id": 30,
-      "front": "Comando que consulta el estado de UFW y muestra información ampliada sobre sus reglas configuradas.",
-      "back": "ufw status verbose"
+      "front": "Generación de protección Wi-Fi basada en el uso de AES-CCMP como mecanismo criptográfico de referencia y vinculada al estándar IEEE 802.11i.",
+      "back": "WPA2"
     },
     {
       "id": 31,
@@ -259,13 +259,13 @@
     },
     {
       "id": 52,
-      "front": "Componente de una arquitectura de confianza cero que decide conceder, denegar o revocar el acceso a un recurso.",
-      "back": "Policy Engine (PE)"
+      "front": "Generación de seguridad Wi-Fi que emplea SAE para autenticar usuarios en su modalidad personal y mejora la resistencia frente a ataques de diccionario fuera de línea.",
+      "back": "WPA3"
     },
     {
       "id": 53,
-      "front": "Componente de una arquitectura de confianza cero que establece o cierra la ruta de comunicación según las decisiones de acceso.",
-      "back": "Policy Administrator (PA)"
+      "front": "Mecanismo de autenticación basado en contraseña utilizado por WPA3-Personal que establece claves mediante un intercambio autenticado.",
+      "back": "SAE"
     },
     {
       "id": 54,
