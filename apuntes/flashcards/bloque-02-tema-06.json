@@ -1,0 +1,506 @@
+{
+  "id": "II.6",
+  "title": "Fundamentos de inteligencia artificial, tecnologías asociadas y áreas de aplicación. Uso responsable y riesgos. Inteligencia de negocio y cuadros de mando. OLTP y OLAP.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Enfoque de inteligencia artificial que representa conocimientos explícitos mediante reglas y utiliza mecanismos de inferencia para deducir conclusiones.",
+      "back": "IA simbólica"
+    },
+    {
+      "id": 2,
+      "front": "Disciplina que permite ajustar modelos a partir de datos o experiencia sin programar explícitamente todas las reglas de decisión.",
+      "back": "Machine Learning (ML)"
+    },
+    {
+      "id": 3,
+      "front": "Rama del aprendizaje automático que utiliza redes neuronales con múltiples capas para aprender representaciones de los datos.",
+      "back": "Deep Learning (DL)"
+    },
+    {
+      "id": 4,
+      "front": "Tipo de inteligencia artificial orientado a producir nuevos contenidos, como texto, imágenes, sonido o código, a partir de patrones aprendidos.",
+      "back": "IA generativa"
+    },
+    {
+      "id": 5,
+      "front": "Tipo de inteligencia artificial especializada en tareas de un ámbito concreto, sin capacidades intelectuales generales equivalentes a las humanas.",
+      "back": "IA estrecha (ANI)"
+    },
+    {
+      "id": 6,
+      "front": "Concepto de inteligencia artificial con capacidad general para aprender y resolver tareas intelectuales en diferentes ámbitos.",
+      "back": "AGI"
+    },
+    {
+      "id": 7,
+      "front": "Sistema basado en una base de conocimientos y un motor de inferencia que reproduce procedimientos de razonamiento propios de un especialista.",
+      "back": "Sistema experto"
+    },
+    {
+      "id": 8,
+      "front": "Técnica de razonamiento que admite grados de pertenencia entre cero y uno para representar conceptos imprecisos.",
+      "back": "Lógica difusa"
+    },
+    {
+      "id": 9,
+      "front": "Método de optimización inspirado en la evolución biológica que aplica selección, cruzamiento y mutación a posibles soluciones.",
+      "back": "Algoritmo genético"
+    },
+    {
+      "id": 10,
+      "front": "Modelo probabilístico que representa variables y sus dependencias condicionales mediante un grafo dirigido acíclico.",
+      "back": "Red bayesiana"
+    },
+    {
+      "id": 11,
+      "front": "Modalidad de aprendizaje automático que ajusta un modelo mediante ejemplos de entrada acompañados de sus resultados objetivo conocidos.",
+      "back": "Aprendizaje supervisado"
+    },
+    {
+      "id": 12,
+      "front": "Modalidad de aprendizaje automático que identifica estructuras o patrones en conjuntos de datos sin etiquetas objetivo proporcionadas.",
+      "back": "Aprendizaje no supervisado"
+    },
+    {
+      "id": 13,
+      "front": "Modalidad de aprendizaje que combina datos etiquetados con otros datos sin etiquetar para ajustar un modelo.",
+      "back": "Aprendizaje semisupervisado"
+    },
+    {
+      "id": 14,
+      "front": "Modalidad en la que los objetivos de entrenamiento se obtienen de los propios datos, como la predicción de tokens ocultos o siguientes.",
+      "back": "Aprendizaje autosupervisado"
+    },
+    {
+      "id": 15,
+      "front": "Modalidad en la que un agente mejora sus decisiones mediante recompensas obtenidas al actuar sobre un entorno.",
+      "back": "Aprendizaje por refuerzo (RL)"
+    },
+    {
+      "id": 16,
+      "front": "Tarea de aprendizaje supervisado que asigna a una entrada una de las categorías discretas previamente definidas.",
+      "back": "Clasificación"
+    },
+    {
+      "id": 17,
+      "front": "Tarea de aprendizaje supervisado que estima un valor numérico continuo a partir de determinadas variables de entrada.",
+      "back": "Regresión"
+    },
+    {
+      "id": 18,
+      "front": "Tarea de aprendizaje no supervisado que agrupa observaciones según sus similitudes sin disponer previamente de etiquetas objetivo.",
+      "back": "Clustering"
+    },
+    {
+      "id": 19,
+      "front": "Algoritmo de aprendizaje conjunto que combina predicciones de múltiples árboles de decisión entrenados con elementos de aleatoriedad.",
+      "back": "Random Forest"
+    },
+    {
+      "id": 20,
+      "front": "Algoritmo de clasificación que busca una frontera de separación con margen máximo entre clases y puede utilizar funciones kernel.",
+      "back": "SVM"
+    },
+    {
+      "id": 21,
+      "front": "Algoritmo que estima una clase o un valor a partir de los ejemplos de entrenamiento más próximos a la observación analizada.",
+      "back": "k-NN"
+    },
+    {
+      "id": 22,
+      "front": "Algoritmo de agrupamiento que asigna observaciones a un número prefijado de grupos y ajusta iterativamente sus centroides.",
+      "back": "k-means"
+    },
+    {
+      "id": 23,
+      "front": "Algoritmo de agrupamiento que identifica regiones de alta densidad y detecta observaciones aisladas sin exigir un número de grupos prefijado.",
+      "back": "DBSCAN"
+    },
+    {
+      "id": 24,
+      "front": "Técnica de reducción dimensional que transforma las variables en componentes ortogonales ordenados por la varianza que explican.",
+      "back": "PCA"
+    },
+    {
+      "id": 25,
+      "front": "Variable de entrada que representa una propiedad de una observación utilizada por un modelo de aprendizaje automático.",
+      "back": "Feature"
+    },
+    {
+      "id": 26,
+      "front": "Valor interno de un modelo que se ajusta durante el entrenamiento, como los pesos de las conexiones de una red neuronal.",
+      "back": "Parámetro"
+    },
+    {
+      "id": 27,
+      "front": "Configuración del modelo o del procedimiento de aprendizaje establecida fuera del ajuste ordinario de parámetros, como la tasa de aprendizaje.",
+      "back": "Hiperparámetro"
+    },
+    {
+      "id": 28,
+      "front": "Proceso de aplicación de un modelo entrenado a nuevas entradas para producir clasificaciones, predicciones o contenidos.",
+      "back": "Inferencia"
+    },
+    {
+      "id": 29,
+      "front": "Fenómeno que se produce cuando un modelo aprende excesivamente las particularidades de los datos de entrenamiento y pierde capacidad de generalización.",
+      "back": "Sobreajuste (overfitting)"
+    },
+    {
+      "id": 30,
+      "front": "Técnica de evaluación que divide los datos en varios subconjuntos y alterna cuáles se utilizan para entrenar y cuáles para validar.",
+      "back": "Validación cruzada"
+    },
+    {
+      "id": 31,
+      "front": "Métrica de clasificación que representa la proporción de predicciones correctas sobre el total de observaciones evaluadas.",
+      "back": "Exactitud (accuracy)"
+    },
+    {
+      "id": 32,
+      "front": "Métrica que representa la proporción de casos realmente positivos entre todas las predicciones clasificadas como positivas.",
+      "back": "Precisión (precision)"
+    },
+    {
+      "id": 33,
+      "front": "Métrica que mide la proporción de casos positivos reales que han sido identificados correctamente como positivos por el modelo.",
+      "back": "Sensibilidad (recall)"
+    },
+    {
+      "id": 34,
+      "front": "Métrica que combina la precisión y la sensibilidad mediante su media armónica para penalizar valores bajos en cualquiera de ellas.",
+      "back": "F1-score"
+    },
+    {
+      "id": 35,
+      "front": "Tabla que compara las clases reales de las observaciones con las clases predichas por un modelo de clasificación.",
+      "back": "Matriz de confusión"
+    },
+    {
+      "id": 36,
+      "front": "Unidad de procesamiento de una red neuronal que combina entradas ponderadas mediante pesos y un sesgo y aplica una función de activación.",
+      "back": "Neurona artificial"
+    },
+    {
+      "id": 37,
+      "front": "Función de activación que devuelve cero para valores negativos y mantiene el valor de entrada cuando es positivo.",
+      "back": "ReLU"
+    },
+    {
+      "id": 38,
+      "front": "Función que transforma un vector de puntuaciones reales en valores positivos normalizados cuya suma es uno.",
+      "back": "Softmax"
+    },
+    {
+      "id": 39,
+      "front": "Función matemática que cuantifica la diferencia entre las predicciones de un modelo y los resultados objetivo utilizados para entrenarlo.",
+      "back": "Función de pérdida"
+    },
+    {
+      "id": 40,
+      "front": "Algoritmo de optimización que actualiza parámetros en la dirección opuesta al gradiente de una función de pérdida para reducir su valor.",
+      "back": "Descenso del gradiente"
+    },
+    {
+      "id": 41,
+      "front": "Procedimiento que utiliza la regla de la cadena para calcular gradientes de la pérdida respecto de los parámetros de una red neuronal.",
+      "back": "Retropropagación (backpropagation)"
+    },
+    {
+      "id": 42,
+      "front": "Red neuronal formada por varias capas de neuronas conectadas que transforman progresivamente los datos de entrada.",
+      "back": "Perceptrón multicapa (MLP)"
+    },
+    {
+      "id": 43,
+      "front": "Arquitectura de red neuronal que aprende filtros capaces de detectar patrones locales y se utiliza frecuentemente para analizar imágenes.",
+      "back": "CNN"
+    },
+    {
+      "id": 44,
+      "front": "Arquitectura neuronal que procesa secuencias utilizando un estado recurrente que transmite información entre pasos sucesivos.",
+      "back": "RNN"
+    },
+    {
+      "id": 45,
+      "front": "Variante de red neuronal recurrente que utiliza mecanismos de memoria y compuertas para gestionar dependencias a lo largo de secuencias.",
+      "back": "LSTM"
+    },
+    {
+      "id": 46,
+      "front": "Arquitectura neuronal basada en mecanismos de atención que permite establecer relaciones entre distintas posiciones de una secuencia.",
+      "back": "Transformer"
+    },
+    {
+      "id": 47,
+      "front": "Mecanismo neuronal que pondera la relevancia de distintas posiciones de una secuencia para construir representaciones dependientes del contexto.",
+      "back": "Atención"
+    },
+    {
+      "id": 48,
+      "front": "Red neuronal que aprende a codificar los datos en una representación interna y a reconstruirlos a partir de ella.",
+      "back": "Autoencoder"
+    },
+    {
+      "id": 49,
+      "front": "Arquitectura generativa que entrena conjuntamente una red generadora de muestras y otra discriminadora mediante un objetivo adversario.",
+      "back": "GAN"
+    },
+    {
+      "id": 50,
+      "front": "Familia de modelos generativos que aprende a producir contenido mediante la inversión progresiva de un proceso de introducción de ruido.",
+      "back": "Modelos de difusión"
+    },
+    {
+      "id": 51,
+      "front": "Unidad en la que se divide el texto para que un modelo de lenguaje pueda procesarlo, como una palabra, fragmento de palabra o símbolo.",
+      "back": "Token"
+    },
+    {
+      "id": 52,
+      "front": "Representación numérica vectorial aprendida que permite expresar relaciones semánticas entre palabras, documentos u otros elementos.",
+      "back": "Embedding"
+    },
+    {
+      "id": 53,
+      "front": "Familia de modelos Transformer que emplea un codificador bidireccional y se utiliza especialmente en tareas de comprensión del lenguaje.",
+      "back": "BERT"
+    },
+    {
+      "id": 54,
+      "front": "Familia de modelos Transformer de generación autorregresiva que predice sucesivamente tokens condicionados a los anteriores.",
+      "back": "GPT"
+    },
+    {
+      "id": 55,
+      "front": "Arquitectura que selecciona un subconjunto de componentes especializados para procesar cada entrada sin activar necesariamente todos los parámetros disponibles.",
+      "back": "Mixture of Experts (MoE)"
+    },
+    {
+      "id": 56,
+      "front": "Conjunto de instrucciones y datos de entrada proporcionados a un modelo generativo para orientar el contenido de su respuesta.",
+      "back": "Prompt"
+    },
+    {
+      "id": 57,
+      "front": "Procedimiento que continúa el entrenamiento de un modelo previamente entrenado para adaptar sus parámetros a una tarea o dominio específico.",
+      "back": "Fine-tuning"
+    },
+    {
+      "id": 58,
+      "front": "Técnica de adaptación eficiente que mantiene los pesos base de un modelo y aprende actualizaciones mediante matrices de bajo rango.",
+      "back": "LoRA"
+    },
+    {
+      "id": 59,
+      "front": "Técnica que utiliza preferencias humanas para orientar el comportamiento de un modelo mediante aprendizaje por refuerzo.",
+      "back": "RLHF"
+    },
+    {
+      "id": 60,
+      "front": "Técnica que recupera información de fuentes externas y la incorpora al contexto del modelo antes de generar una respuesta.",
+      "back": "RAG"
+    },
+    {
+      "id": 61,
+      "front": "Cantidad máxima de tokens que un modelo puede procesar conjuntamente dentro del contexto de una operación de generación.",
+      "back": "Ventana de contexto"
+    },
+    {
+      "id": 62,
+      "front": "Parámetro de generación que modifica la distribución de probabilidades de los tokens y permite controlar la diversidad del texto producido.",
+      "back": "Temperatura"
+    },
+    {
+      "id": 63,
+      "front": "Método de muestreo que restringe la selección a un conjunto mínimo de tokens cuya probabilidad acumulada alcanza un umbral.",
+      "back": "Top-p"
+    },
+    {
+      "id": 64,
+      "front": "Sistema de inteligencia artificial capaz de interpretar objetivos, planificar acciones, utilizar herramientas y observar resultados para continuar una tarea.",
+      "back": "Agente de IA"
+    },
+    {
+      "id": 65,
+      "front": "Protocolo que permite conectar aplicaciones de inteligencia artificial con fuentes externas de contexto, herramientas y plantillas de interacción.",
+      "back": "Model Context Protocol (MCP)"
+    },
+    {
+      "id": 66,
+      "front": "Protocolo orientado a facilitar la comunicación y delegación de tareas entre agentes de inteligencia artificial independientes.",
+      "back": "Agent2Agent (A2A)"
+    },
+    {
+      "id": 67,
+      "front": "Biblioteca de Python que proporciona estructuras de arrays multidimensionales y operaciones numéricas vectorizadas.",
+      "back": "NumPy"
+    },
+    {
+      "id": 68,
+      "front": "Biblioteca de Python que proporciona estructuras como DataFrame para manipular, limpiar y analizar datos tabulares.",
+      "back": "pandas"
+    },
+    {
+      "id": 69,
+      "front": "Biblioteca de Python que reúne algoritmos clásicos de aprendizaje automático y herramientas de preprocesamiento, validación y evaluación.",
+      "back": "scikit-learn"
+    },
+    {
+      "id": 70,
+      "front": "Framework de aprendizaje automático desarrollado inicialmente por Google que proporciona operaciones tensoriales y herramientas de entrenamiento de redes neuronales.",
+      "back": "TensorFlow"
+    },
+    {
+      "id": 71,
+      "front": "API de alto nivel para definir, entrenar y evaluar redes neuronales mediante una interfaz modular y compatible con distintos backends.",
+      "back": "Keras"
+    },
+    {
+      "id": 72,
+      "front": "Framework de aprendizaje profundo que proporciona operaciones con tensores, diferenciación automática y herramientas para construir y entrenar redes neuronales.",
+      "back": "PyTorch"
+    },
+    {
+      "id": 73,
+      "front": "Formato abierto de intercambio de modelos de aprendizaje automático que representa sus grafos de operaciones para utilizarlos en diferentes herramientas.",
+      "back": "ONNX"
+    },
+    {
+      "id": 74,
+      "front": "Herramienta que facilita la descarga, gestión y ejecución de modelos de lenguaje compatibles en equipos locales mediante una interfaz de comandos y API.",
+      "back": "Ollama"
+    },
+    {
+      "id": 75,
+      "front": "Proceso de reducción de la precisión numérica de pesos u otros componentes de un modelo para disminuir sus requisitos de memoria y cálculo.",
+      "back": "Cuantización"
+    },
+    {
+      "id": 76,
+      "front": "Riesgo de los modelos generativos consistente en producir afirmaciones incorrectas o referencias inventadas con apariencia de veracidad.",
+      "back": "Alucinación"
+    },
+    {
+      "id": 77,
+      "front": "Ataque contra aplicaciones de IA que introduce instrucciones maliciosas en entradas o datos recuperados para alterar su comportamiento previsto.",
+      "back": "Prompt injection"
+    },
+    {
+      "id": 78,
+      "front": "Ataque que modifica de manera maliciosa los datos de entrenamiento de un modelo para influir en su aprendizaje y comportamiento posterior.",
+      "back": "Data poisoning"
+    },
+    {
+      "id": 79,
+      "front": "Conjunto de técnicas y herramientas destinadas a integrar, analizar y presentar datos para facilitar la toma de decisiones de una organización.",
+      "back": "Inteligencia de negocio (BI)"
+    },
+    {
+      "id": 80,
+      "front": "Repositorio integrado de datos históricos procedentes de diferentes fuentes, diseñado para facilitar consultas analíticas y apoyar decisiones.",
+      "back": "Data warehouse (DWH)"
+    },
+    {
+      "id": 81,
+      "front": "Almacén de datos orientado a las necesidades analíticas de un departamento, área de negocio o finalidad específica.",
+      "back": "Data mart"
+    },
+    {
+      "id": 82,
+      "front": "Repositorio que permite almacenar grandes volúmenes de datos estructurados, semiestructurados y no estructurados en diferentes formatos.",
+      "back": "Data lake"
+    },
+    {
+      "id": 83,
+      "front": "Arquitectura que combina el almacenamiento flexible de un lago de datos con capacidades de gestión y análisis propias de un almacén de datos.",
+      "back": "Data lakehouse"
+    },
+    {
+      "id": 84,
+      "front": "Proceso de integración que extrae datos de sus fuentes, los transforma según reglas de negocio y finalmente los carga en el destino.",
+      "back": "ETL"
+    },
+    {
+      "id": 85,
+      "front": "Proceso de integración que carga primero los datos extraídos en un sistema de destino y realiza posteriormente las transformaciones necesarias.",
+      "back": "ELT"
+    },
+    {
+      "id": 86,
+      "front": "Herramienta de Microsoft para crear modelos semánticos, informes interactivos y cuadros de mando destinados al análisis empresarial.",
+      "back": "Power BI"
+    },
+    {
+      "id": 87,
+      "front": "Lenguaje de expresiones de Microsoft utilizado para definir medidas, columnas calculadas y cálculos analíticos en modelos de datos.",
+      "back": "DAX"
+    },
+    {
+      "id": 88,
+      "front": "Esquema dimensional que sitúa una tabla de hechos en el centro y la relaciona directamente con tablas de dimensiones generalmente desnormalizadas.",
+      "back": "Esquema en estrella"
+    },
+    {
+      "id": 89,
+      "front": "Esquema dimensional en el que las dimensiones se normalizan mediante tablas relacionadas para representar niveles de sus jerarquías.",
+      "back": "Esquema en copo de nieve"
+    },
+    {
+      "id": 90,
+      "front": "Indicador cuantificable seleccionado para medir el grado de cumplimiento de un objetivo relevante para la organización.",
+      "back": "KPI"
+    },
+    {
+      "id": 91,
+      "front": "Sistema de archivos distribuido de Hadoop que almacena archivos en bloques repartidos y replicados entre diferentes nodos de un clúster.",
+      "back": "HDFS"
+    },
+    {
+      "id": 92,
+      "front": "Modelo de procesamiento distribuido por lotes que aplica una fase de transformación de pares clave-valor y otra de agrupación y reducción.",
+      "back": "MapReduce"
+    },
+    {
+      "id": 93,
+      "front": "Motor de procesamiento distribuido que permite ejecutar análisis por lotes y de flujos y ofrece bibliotecas como Spark SQL y MLlib.",
+      "back": "Apache Spark"
+    },
+    {
+      "id": 94,
+      "front": "Plataforma distribuida que permite publicar, almacenar y consumir flujos de eventos mediante temas divididos en particiones.",
+      "back": "Apache Kafka"
+    },
+    {
+      "id": 95,
+      "front": "Tipo de procesamiento orientado a ejecutar numerosas operaciones breves y concurrentes de lectura y escritura sobre datos operativos.",
+      "back": "OLTP"
+    },
+    {
+      "id": 96,
+      "front": "Tipo de procesamiento destinado al análisis de grandes conjuntos de datos históricos mediante consultas complejas y agregaciones multidimensionales.",
+      "back": "OLAP"
+    },
+    {
+      "id": 97,
+      "front": "Modalidad de OLAP que utiliza estructuras multidimensionales especializadas para almacenar y consultar los datos analíticos.",
+      "back": "MOLAP"
+    },
+    {
+      "id": 98,
+      "front": "Modalidad de OLAP que utiliza tablas y mecanismos de consulta de gestores de bases de datos relacionales para realizar análisis multidimensional.",
+      "back": "ROLAP"
+    },
+    {
+      "id": 99,
+      "front": "Operación OLAP que desciende dentro de una jerarquía dimensional desde un nivel agregado hasta otro con un mayor grado de detalle.",
+      "back": "Drill-down"
+    },
+    {
+      "id": 100,
+      "front": "Operación OLAP que agrega los datos ascendiendo desde un nivel detallado de una jerarquía dimensional hacia un nivel superior.",
+      "back": "Roll-up"
+    }
+  ]
+}
