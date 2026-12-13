@@ -99,8 +99,8 @@
     },
     {
       "id": 20,
-      "front": "Sentencia SQL que incorpora filas nuevas a una tabla especificando valores o el resultado de una consulta.",
-      "back": "INSERT INTO"
+      "front": "Cláusula de una consulta SQL que especifica los objetos y expresiones que actúan como origen de los datos.",
+      "back": "FROM"
     },
     {
       "id": 21,
@@ -134,13 +134,13 @@
     },
     {
       "id": 27,
-      "front": "Sentencia SQL que modifica valores de columnas en las filas de una tabla que satisfacen una condición.",
-      "back": "UPDATE"
+      "front": "Comodín de LIKE que representa cualquier secuencia de caracteres, incluida una cadena vacía.",
+      "back": "%"
     },
     {
       "id": 28,
-      "front": "Sentencia SQL que elimina filas de una tabla y permite seleccionar las afectadas mediante una condición.",
-      "back": "DELETE"
+      "front": "Comodín de LIKE que representa exactamente un carácter cualquiera en el patrón de búsqueda.",
+      "back": "_"
     },
     {
       "id": 29,
@@ -184,8 +184,8 @@
     },
     {
       "id": 37,
-      "front": "Función de Oracle que calcula una fecha desplazada un número determinado de meses respecto de una fecha de referencia.",
-      "back": "ADD_MONTHS"
+      "front": "Sentencia SQL que modifica valores de columnas en las filas de una tabla que satisfacen una condición.",
+      "back": "UPDATE"
     },
     {
       "id": 38,
@@ -324,8 +324,8 @@
     },
     {
       "id": 65,
-      "front": "Función analítica que permite acceder al valor de una fila anterior dentro de la partición según el orden de la ventana.",
-      "back": "LAG"
+      "front": "Sentencia SQL que elimina filas de una tabla y permite seleccionar las afectadas mediante una condición.",
+      "back": "DELETE"
     },
     {
       "id": 66,
@@ -374,8 +374,8 @@
     },
     {
       "id": 75,
-      "front": "Instrucción de Oracle que calcula el plan estimado de ejecución de una sentencia y lo guarda en una tabla de planes.",
-      "back": "EXPLAIN PLAN"
+      "front": "Sentencia SQL que incorpora filas nuevas a una tabla especificando valores o el resultado de una consulta.",
+      "back": "INSERT INTO"
     },
     {
       "id": 76,
