@@ -1,0 +1,506 @@
+{
+  "id": "IV.2",
+  "title": "Administración de bases de datos. Sistemas de almacenamiento y su virtualización. Políticas, sistemas y procedimientos de backup y su recuperación. Backup de sistemas físicos y virtuales. Virtualización de sistemas y virtualización de puestos de usuario.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Conjunto de procesos y estructuras de memoria que ejecutan el motor de una base de datos Oracle.",
+      "back": "Instancia"
+    },
+    {
+      "id": 2,
+      "front": "Unidad lógica de almacenamiento de una base de datos Oracle que puede estar formada por varios archivos físicos.",
+      "back": "Tablespace"
+    },
+    {
+      "id": 3,
+      "front": "Área de memoria compartida por los procesos de una instancia Oracle que incluye cachés y el búfer de redo.",
+      "back": "SGA"
+    },
+    {
+      "id": 4,
+      "front": "Área de memoria privada asociada a un proceso de Oracle que contiene datos y estructuras de trabajo de ese proceso.",
+      "back": "PGA"
+    },
+    {
+      "id": 5,
+      "front": "Proceso de Oracle encargado de escribir bloques de datos modificados desde la memoria hacia los archivos de datos.",
+      "back": "DBWn"
+    },
+    {
+      "id": 6,
+      "front": "Proceso de Oracle que escribe los registros del búfer de redo en los archivos redo en línea.",
+      "back": "LGWR"
+    },
+    {
+      "id": 7,
+      "front": "Proceso de Oracle que coordina los puntos de control y actualiza información en cabeceras y archivos de control.",
+      "back": "CKPT"
+    },
+    {
+      "id": 8,
+      "front": "Proceso de Oracle que copia los registros redo en línea a archivos de redo archivados cuando corresponde.",
+      "back": "ARCn"
+    },
+    {
+      "id": 9,
+      "front": "Proceso de Oracle encargado, entre otras funciones, de realizar la recuperación de instancia cuando resulta necesaria.",
+      "back": "SMON"
+    },
+    {
+      "id": 10,
+      "front": "Componente de Oracle Net que recibe solicitudes de conexión de clientes y facilita su establecimiento con el servicio de base de datos.",
+      "back": "Listener"
+    },
+    {
+      "id": 11,
+      "front": "Modo de arranque de Oracle que inicia la instancia sin asociarla todavía a los archivos de control de una base de datos.",
+      "back": "STARTUP NOMOUNT"
+    },
+    {
+      "id": 12,
+      "front": "Modo de arranque de Oracle que abre los archivos de control y asocia la instancia a la base sin abrirla para uso ordinario.",
+      "back": "STARTUP MOUNT"
+    },
+    {
+      "id": 13,
+      "front": "Modo de arranque de Oracle que abre la base de datos para permitir el acceso ordinario de las sesiones.",
+      "back": "STARTUP OPEN"
+    },
+    {
+      "id": 14,
+      "front": "Modo de apagado de Oracle que finaliza sesiones y revierte transacciones pendientes sin esperar a que los usuarios se desconecten voluntariamente.",
+      "back": "SHUTDOWN IMMEDIATE"
+    },
+    {
+      "id": 15,
+      "front": "Tecnología Oracle que permite a varias instancias ejecutadas en nodos diferentes acceder simultáneamente a una base de datos compartida.",
+      "back": "Oracle RAC"
+    },
+    {
+      "id": 16,
+      "front": "Tecnología Oracle que mantiene bases de datos de reserva para facilitar la continuidad del servicio ante fallos o desastres.",
+      "back": "Data Guard"
+    },
+    {
+      "id": 17,
+      "front": "Motor de almacenamiento de MySQL que admite transacciones ACID, claves foráneas y bloqueo de filas.",
+      "back": "InnoDB"
+    },
+    {
+      "id": 18,
+      "front": "Motor de almacenamiento MySQL no transaccional que utiliza archivos MYD para los datos y MYI para los índices.",
+      "back": "MyISAM"
+    },
+    {
+      "id": 19,
+      "front": "Motor de MariaDB diseñado como alternativa a MyISAM con mejoras de recuperación ante fallos.",
+      "back": "Aria"
+    },
+    {
+      "id": 20,
+      "front": "Utilidad de MySQL que resume y agrupa consultas registradas en el archivo de consultas lentas.",
+      "back": "mysqldumpslow"
+    },
+    {
+      "id": 21,
+      "front": "Archivo de PostgreSQL que define las reglas de autenticación de los clientes y aplica la primera regla que coincide con la conexión.",
+      "back": "pg_hba.conf"
+    },
+    {
+      "id": 22,
+      "front": "Archivo principal de configuración de PostgreSQL que establece numerosos parámetros de funcionamiento del servidor.",
+      "back": "postgresql.conf"
+    },
+    {
+      "id": 23,
+      "front": "Operación PostgreSQL que recupera espacio reutilizable ocupado por versiones obsoletas de filas sin reducir necesariamente el tamaño físico de la tabla.",
+      "back": "VACUUM"
+    },
+    {
+      "id": 24,
+      "front": "Operación PostgreSQL que recopila estadísticas de los datos para facilitar la selección de planes de ejecución por el optimizador.",
+      "back": "ANALYZE"
+    },
+    {
+      "id": 25,
+      "front": "Instrucción de PostgreSQL que ejecuta una consulta y muestra su plan junto con medidas reales de ejecución.",
+      "back": "EXPLAIN ANALYZE"
+    },
+    {
+      "id": 26,
+      "front": "Vista de PostgreSQL que proporciona información sobre las sesiones conectadas y la actividad de sus procesos.",
+      "back": "pg_stat_activity"
+    },
+    {
+      "id": 27,
+      "front": "Extensión habitual del archivo principal de datos de una base de datos Microsoft SQL Server.",
+      "back": "MDF"
+    },
+    {
+      "id": 28,
+      "front": "Extensión habitual de los archivos que contienen el registro de transacciones de Microsoft SQL Server.",
+      "back": "LDF"
+    },
+    {
+      "id": 29,
+      "front": "Base de datos de sistema de SQL Server que conserva información sobre tareas programadas, copias y actividades administrativas.",
+      "back": "msdb"
+    },
+    {
+      "id": 30,
+      "front": "Base de datos de sistema de SQL Server que sirve como plantilla para crear nuevas bases de datos.",
+      "back": "model"
+    },
+    {
+      "id": 31,
+      "front": "Operación de alta disponibilidad que conmuta automáticamente o manualmente el servicio a un nodo alternativo cuando falla el activo.",
+      "back": "Failover"
+    },
+    {
+      "id": 32,
+      "front": "Operación de alta disponibilidad que cambia de nodo activo de forma planificada y controlada.",
+      "back": "Switchover"
+    },
+    {
+      "id": 33,
+      "front": "Situación de un clúster en la que varios nodos se consideran primarios simultáneamente de forma incompatible.",
+      "back": "Split-brain"
+    },
+    {
+      "id": 34,
+      "front": "Mecanismo de clúster que aísla un nodo para impedir que acceda indebidamente a recursos compartidos.",
+      "back": "Fencing"
+    },
+    {
+      "id": 35,
+      "front": "Indicador de rendimiento de almacenamiento que expresa el número de operaciones de entrada y salida realizadas por segundo.",
+      "back": "IOPS"
+    },
+    {
+      "id": 36,
+      "front": "Modelo de almacenamiento en el que los dispositivos se conectan directamente al equipo que utiliza sus bloques.",
+      "back": "DAS"
+    },
+    {
+      "id": 37,
+      "front": "Modelo de almacenamiento conectado a una red que proporciona acceso a archivos mediante protocolos como NFS y SMB.",
+      "back": "NAS"
+    },
+    {
+      "id": 38,
+      "front": "Red especializada que permite acceder a unidades de almacenamiento a nivel de bloque desde distintos servidores.",
+      "back": "SAN"
+    },
+    {
+      "id": 39,
+      "front": "Tecnología de almacenamiento que transporta comandos SCSI sobre TCP/IP y utiliza habitualmente el puerto TCP 3260.",
+      "back": "iSCSI"
+    },
+    {
+      "id": 40,
+      "front": "Tecnología de red especializada en almacenamiento que transmite tramas de alta velocidad y utiliza identificadores como WWPN.",
+      "back": "Fibre Channel (FC)"
+    },
+    {
+      "id": 41,
+      "front": "Identificador numérico que distingue una unidad lógica de almacenamiento accesible mediante comandos SCSI.",
+      "back": "LUN"
+    },
+    {
+      "id": 42,
+      "front": "Mecanismo de Fibre Channel que limita las comunicaciones entre los dispositivos autorizados de una red de almacenamiento.",
+      "back": "Zoning"
+    },
+    {
+      "id": 43,
+      "front": "Mecanismo de almacenamiento que controla qué unidades lógicas pueden ser descubiertas o utilizadas por un iniciador determinado.",
+      "back": "LUN masking"
+    },
+    {
+      "id": 44,
+      "front": "Técnica que utiliza varios caminos entre un servidor y su almacenamiento para mejorar disponibilidad y, en su caso, rendimiento.",
+      "back": "Multipathing"
+    },
+    {
+      "id": 45,
+      "front": "Técnica de aprovisionamiento que asigna capacidad física a medida que se utiliza el espacio lógico reservado.",
+      "back": "Thin provisioning"
+    },
+    {
+      "id": 46,
+      "front": "Técnica de almacenamiento que mueve o distribuye los datos entre niveles de diferente coste y rendimiento.",
+      "back": "Storage tiering"
+    },
+    {
+      "id": 47,
+      "front": "Técnica que reduce el espacio ocupado conservando una sola copia de fragmentos de datos idénticos.",
+      "back": "Deduplicación"
+    },
+    {
+      "id": 48,
+      "front": "Plataforma de almacenamiento distribuido que proporciona interfaces de bloques, archivos y objetos sobre RADOS.",
+      "back": "Ceph"
+    },
+    {
+      "id": 49,
+      "front": "Interfaz de Ceph que proporciona dispositivos virtuales de almacenamiento a nivel de bloque.",
+      "back": "RBD"
+    },
+    {
+      "id": 50,
+      "front": "Arquitectura de infraestructura que combina capacidad de cómputo y almacenamiento definido por software en los nodos de un clúster.",
+      "back": "HCI"
+    },
+    {
+      "id": 51,
+      "front": "Software que permite ejecutar máquinas virtuales administrando la asignación de recursos físicos y el aislamiento de los invitados.",
+      "back": "Hipervisor"
+    },
+    {
+      "id": 52,
+      "front": "Categoría de hipervisor que funciona directamente sobre el hardware, como VMware ESXi.",
+      "back": "Tipo 1 (bare metal)"
+    },
+    {
+      "id": 53,
+      "front": "Categoría de hipervisor que se ejecuta sobre un sistema operativo anfitrión, como VirtualBox.",
+      "back": "Tipo 2 (hosted)"
+    },
+    {
+      "id": 54,
+      "front": "Técnica de virtualización que permite utilizar sistemas operativos invitados sin exigir modificaciones específicas para cooperar con el hipervisor.",
+      "back": "Virtualización completa"
+    },
+    {
+      "id": 55,
+      "front": "Técnica de virtualización en la que el invitado utiliza interfaces adaptadas para cooperar con el hipervisor.",
+      "back": "Paravirtualización"
+    },
+    {
+      "id": 56,
+      "front": "Tecnologías de los procesadores Intel y AMD que proporcionan asistencia hardware para ejecutar sistemas operativos invitados.",
+      "back": "Intel VT-x / AMD-V"
+    },
+    {
+      "id": 57,
+      "front": "Componente que traduce y controla las direcciones utilizadas por dispositivos durante operaciones DMA y facilita su asignación directa a máquinas virtuales.",
+      "back": "IOMMU"
+    },
+    {
+      "id": 58,
+      "front": "Conjunto de interfaces de dispositivos paravirtualizados utilizado habitualmente en máquinas virtuales KVM/QEMU.",
+      "back": "virtio"
+    },
+    {
+      "id": 59,
+      "front": "Técnica que recupera o libera memoria de una máquina virtual mediante un controlador que coopera con el hipervisor.",
+      "back": "Ballooning"
+    },
+    {
+      "id": 60,
+      "front": "Práctica de asignar a máquinas virtuales más recursos virtuales que los recursos físicos disponibles simultáneamente.",
+      "back": "Overcommit"
+    },
+    {
+      "id": 61,
+      "front": "Formato de archivo de disco virtual utilizado habitualmente por los productos de virtualización de VMware.",
+      "back": "VMDK"
+    },
+    {
+      "id": 62,
+      "front": "Formato de disco virtual de Microsoft que sucede a VHD y ofrece mejoras de capacidad y resiliencia.",
+      "back": "VHDX"
+    },
+    {
+      "id": 63,
+      "front": "Formato de imagen de disco QEMU que admite asignación dinámica de espacio y snapshots internos.",
+      "back": "QCOW2"
+    },
+    {
+      "id": 64,
+      "front": "Formato de imagen de disco virtual característico de Oracle VirtualBox.",
+      "back": "VDI"
+    },
+    {
+      "id": 65,
+      "front": "Formato abierto que describe los componentes, discos y requisitos de una máquina virtual distribuible como appliance.",
+      "back": "OVF"
+    },
+    {
+      "id": 66,
+      "front": "Formato que empaqueta un descriptor OVF y sus archivos asociados en un único archivo distribuible.",
+      "back": "OVA"
+    },
+    {
+      "id": 67,
+      "front": "Hipervisor de VMware que ejecuta máquinas virtuales directamente sobre los servidores físicos.",
+      "back": "ESXi"
+    },
+    {
+      "id": 68,
+      "front": "Tecnología de virtualización integrada en el núcleo Linux que permite utilizar las extensiones de virtualización del procesador.",
+      "back": "KVM"
+    },
+    {
+      "id": 69,
+      "front": "Plataforma de virtualización que combina máquinas virtuales KVM, contenedores LXC, gestión web y funciones de clúster.",
+      "back": "Proxmox VE"
+    },
+    {
+      "id": 70,
+      "front": "Tecnología VMware que permite trasladar una máquina virtual en ejecución entre servidores compatibles.",
+      "back": "vMotion"
+    },
+    {
+      "id": 71,
+      "front": "Modelo de virtualización que proporciona escritorios individuales alojados centralmente en máquinas virtuales.",
+      "back": "Virtual Desktop Infrastructure (VDI)"
+    },
+    {
+      "id": 72,
+      "front": "Modelo que proporciona a varios usuarios sesiones independientes sobre un sistema operativo Windows Server compartido.",
+      "back": "Remote Desktop Services (RDS)"
+    },
+    {
+      "id": 73,
+      "front": "Modelo de prestación de escritorios virtuales cuya infraestructura se ofrece y administra como servicio.",
+      "back": "Desktop as a Service (DaaS)"
+    },
+    {
+      "id": 74,
+      "front": "Protocolo de presentación remota de Microsoft utilizado para acceder a sesiones y escritorios gráficos de Windows.",
+      "back": "RDP"
+    },
+    {
+      "id": 75,
+      "front": "Tecnología de presentación y optimización de sesiones remotas característica de las soluciones de virtualización de Citrix.",
+      "back": "ICA / HDX"
+    },
+    {
+      "id": 76,
+      "front": "Objetivo de continuidad que expresa la pérdida máxima admisible de datos en términos del tiempo transcurrido desde un punto recuperable.",
+      "back": "RPO"
+    },
+    {
+      "id": 77,
+      "front": "Objetivo de continuidad que expresa el tiempo máximo previsto para restablecer un servicio tras una interrupción.",
+      "back": "RTO"
+    },
+    {
+      "id": 78,
+      "front": "Copia de seguridad que incluye todos los datos del conjunto seleccionado independientemente de los cambios previos.",
+      "back": "Backup completo"
+    },
+    {
+      "id": 79,
+      "front": "Copia de seguridad que conserva los cambios producidos desde la copia de referencia inmediatamente anterior.",
+      "back": "Backup incremental"
+    },
+    {
+      "id": 80,
+      "front": "Copia de seguridad que conserva todos los cambios producidos desde la última copia completa.",
+      "back": "Backup diferencial"
+    },
+    {
+      "id": 81,
+      "front": "Copia completa construida en el repositorio de seguridad mediante la combinación de copias previas sin releer todos los datos originales.",
+      "back": "Completa sintética"
+    },
+    {
+      "id": 82,
+      "front": "Copia de seguridad que exporta objetos y datos interpretados por un gestor o aplicación en lugar de copiar sus bloques directamente.",
+      "back": "Backup lógico"
+    },
+    {
+      "id": 83,
+      "front": "Copia de seguridad que conserva archivos de datos, bloques o imágenes del almacenamiento original.",
+      "back": "Backup físico"
+    },
+    {
+      "id": 84,
+      "front": "Estado de una copia de seguridad equivalente al que habría quedado en el almacenamiento tras una interrupción brusca de la alimentación.",
+      "back": "Crash-consistent"
+    },
+    {
+      "id": 85,
+      "front": "Estado de una copia coordinada con la aplicación para preservar la coherencia de sus datos y operaciones.",
+      "back": "Application-consistent"
+    },
+    {
+      "id": 86,
+      "front": "Servicio de Windows que coordina la creación de instantáneas de volúmenes entre proveedores, escritores y solicitantes.",
+      "back": "VSS"
+    },
+    {
+      "id": 87,
+      "front": "Regla de copias de seguridad que establece mantener tres copias de los datos en dos tipos de soportes y una copia fuera de la ubicación principal.",
+      "back": "Regla 3-2-1"
+    },
+    {
+      "id": 88,
+      "front": "Propiedad de una copia protegida que impide su modificación o eliminación durante un período de retención establecido.",
+      "back": "Inmutabilidad"
+    },
+    {
+      "id": 89,
+      "front": "Medida que mantiene una copia separada de los sistemas accesibles ordinariamente para reducir la exposición a incidentes.",
+      "back": "Air gap"
+    },
+    {
+      "id": 90,
+      "front": "Procedimiento que restaura un sistema completo en hardware sin una instalación previa funcional del sistema operativo.",
+      "back": "Bare-metal recovery"
+    },
+    {
+      "id": 91,
+      "front": "Tecnología que identifica los bloques de discos virtuales modificados para facilitar copias incrementales eficientes de máquinas virtuales.",
+      "back": "Changed Block Tracking (CBT)"
+    },
+    {
+      "id": 92,
+      "front": "Utilidad de PostgreSQL que crea una copia lógica de una base de datos concreta.",
+      "back": "pg_dump"
+    },
+    {
+      "id": 93,
+      "front": "Utilidad PostgreSQL que permite restaurar copias generadas en formatos personalizados, tar o directorio.",
+      "back": "pg_restore"
+    },
+    {
+      "id": 94,
+      "front": "Utilidad PostgreSQL que realiza una copia física de un clúster de base de datos en funcionamiento.",
+      "back": "pg_basebackup"
+    },
+    {
+      "id": 95,
+      "front": "Herramienta Oracle para exportar lógicamente objetos y datos mediante archivos de volcado del servidor.",
+      "back": "expdp"
+    },
+    {
+      "id": 96,
+      "front": "Herramienta Oracle para importar objetos y datos previamente exportados mediante Data Pump.",
+      "back": "impdp"
+    },
+    {
+      "id": 97,
+      "front": "Herramienta Oracle que permite administrar copias físicas, restauraciones y recuperación de bases de datos.",
+      "back": "RMAN"
+    },
+    {
+      "id": 98,
+      "front": "Modo de funcionamiento Oracle que conserva copias archivadas de los registros redo para facilitar la recuperación de datos.",
+      "back": "ARCHIVELOG"
+    },
+    {
+      "id": 99,
+      "front": "Modelo de recuperación SQL Server que permite realizar copias del registro de transacciones y recuperar puntos temporales según la cadena disponible.",
+      "back": "Modelo completo (FULL)"
+    },
+    {
+      "id": 100,
+      "front": "Opción de restauración SQL Server que deja la base sin abrir para poder aplicar copias adicionales antes de finalizar la recuperación.",
+      "back": "NORECOVERY"
+    }
+  ]
+}
