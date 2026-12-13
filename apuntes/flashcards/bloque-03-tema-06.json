@@ -214,8 +214,8 @@
     },
     {
       "id": 43,
-      "front": "Código HTTP que indica que la petición ha sido aceptada para su procesamiento, pero este todavía no ha finalizado.",
-      "back": "202 Accepted"
+      "front": "API Java para crear y manipular mensajes SOAP, incluidos sus adjuntos.",
+      "back": "SAAJ"
     },
     {
       "id": 44,
@@ -269,8 +269,8 @@
     },
     {
       "id": 54,
-      "front": "Código HTTP que indica que un servidor intermediario recibió una respuesta no válida de un servidor situado aguas arriba.",
-      "back": "502 Bad Gateway"
+      "front": "Framework de Apache para desarrollar servicios web SOAP y REST con soporte de tecnologías Java como JAX-WS y JAX-RS.",
+      "back": "Apache CXF"
     },
     {
       "id": 55,
@@ -434,8 +434,8 @@
     },
     {
       "id": 87,
-      "front": "API Java para crear y manipular mensajes SOAP, incluidos sus adjuntos.",
-      "back": "SAAJ"
+      "front": "Tecnología web que permite a un servidor enviar eventos de texto unidireccionales a un cliente mediante una conexión HTTP persistente.",
+      "back": "Server-Sent Events (SSE)"
     },
     {
       "id": 88,
@@ -444,8 +444,8 @@
     },
     {
       "id": 89,
-      "front": "Framework de Apache para desarrollar servicios web SOAP y REST con soporte de tecnologías Java como JAX-WS y JAX-RS.",
-      "back": "Apache CXF"
+      "front": "Protocolo de mensajería ligero basado en publicación y suscripción, frecuente en dispositivos IoT.",
+      "back": "MQTT"
     },
     {
       "id": 90,
