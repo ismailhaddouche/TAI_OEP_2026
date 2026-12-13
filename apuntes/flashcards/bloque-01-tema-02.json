@@ -1,0 +1,506 @@
+{
+  "id": "I.2",
+  "title": "Las Cortes Generales: atribuciones del Congreso de los Diputados y del Senado. El Tribunal Constitucional: composición y atribuciones. El Defensor del Pueblo.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Órgano constitucional bicameral que representa al pueblo español y ejerce la potestad legislativa del Estado.",
+      "back": "Cortes Generales"
+    },
+    {
+      "id": 2,
+      "front": "Cámara de las Cortes Generales que otorga la confianza al candidato a la Presidencia del Gobierno.",
+      "back": "Congreso de los Diputados"
+    },
+    {
+      "id": 3,
+      "front": "Cámara que la Constitución define como cámara de representación territorial.",
+      "back": "Senado"
+    },
+    {
+      "id": 4,
+      "front": "Precepto constitucional que determina la representación del pueblo español por las Cortes y su inviolabilidad.",
+      "back": "Artículo 66 CE"
+    },
+    {
+      "id": 5,
+      "front": "Duración ordinaria del mandato de los diputados y senadores, salvo disolución anticipada.",
+      "back": "Cuatro años"
+    },
+    {
+      "id": 6,
+      "front": "Número mínimo de diputados que permite la Constitución para componer el Congreso.",
+      "back": "300"
+    },
+    {
+      "id": 7,
+      "front": "Número máximo de diputados que permite la Constitución para componer el Congreso.",
+      "back": "400"
+    },
+    {
+      "id": 8,
+      "front": "Número de escaños del Congreso establecido por la Ley Orgánica del Régimen Electoral General.",
+      "back": "350"
+    },
+    {
+      "id": 9,
+      "front": "Circunscripción electoral ordinaria para la elección de diputados al Congreso.",
+      "back": "Provincia"
+    },
+    {
+      "id": 10,
+      "front": "Número de diputados que corresponde inicialmente a cada provincia conforme a la LOREG.",
+      "back": "Dos"
+    },
+    {
+      "id": 11,
+      "front": "Número de diputados que elige cada una de las ciudades autónomas de Ceuta y Melilla.",
+      "back": "Uno"
+    },
+    {
+      "id": 12,
+      "front": "Método de reparto proporcional utilizado en las elecciones al Congreso entre las candidaturas que superan el umbral correspondiente.",
+      "back": "Método D'Hondt"
+    },
+    {
+      "id": 13,
+      "front": "Porcentaje mínimo de votos válidos en una circunscripción para participar en la atribución de escaños del Congreso.",
+      "back": "3 %"
+    },
+    {
+      "id": 14,
+      "front": "Sistema de elección al Congreso en que el elector no puede modificar el orden ni los nombres de los candidatos de la candidatura.",
+      "back": "Listas cerradas y bloqueadas"
+    },
+    {
+      "id": 15,
+      "front": "Número ordinario de senadores elegidos directamente en cada provincia peninsular.",
+      "back": "Cuatro"
+    },
+    {
+      "id": 16,
+      "front": "Número de senadores elegidos en cada una de las ciudades de Ceuta y Melilla.",
+      "back": "Dos"
+    },
+    {
+      "id": 17,
+      "front": "Número de senadores que elige cada isla mayor de Gran Canaria, Mallorca y Tenerife.",
+      "back": "Tres"
+    },
+    {
+      "id": 18,
+      "front": "Número adicional de senadores autonómicos que corresponde por cada millón de habitantes de la comunidad autónoma.",
+      "back": "Uno"
+    },
+    {
+      "id": 19,
+      "front": "Órgano que designa los senadores autonómicos de acuerdo con lo establecido en el estatuto de autonomía.",
+      "back": "Asamblea legislativa autonómica"
+    },
+    {
+      "id": 20,
+      "front": "Prohibición constitucional que impide que los parlamentarios estén vinculados jurídicamente por instrucciones de sus electores.",
+      "back": "Prohibición del mandato imperativo"
+    },
+    {
+      "id": 21,
+      "front": "Prerrogativa parlamentaria que protege las opiniones manifestadas por diputados y senadores en el ejercicio de sus funciones.",
+      "back": "Inviolabilidad parlamentaria"
+    },
+    {
+      "id": 22,
+      "front": "Prerrogativa que impide detener a un parlamentario durante su mandato salvo en caso de flagrante delito.",
+      "back": "Inmunidad parlamentaria"
+    },
+    {
+      "id": 23,
+      "front": "Autorización de la Cámara correspondiente necesaria para inculpar o procesar a uno de sus miembros durante el mandato.",
+      "back": "Suplicatorio"
+    },
+    {
+      "id": 24,
+      "front": "Órgano judicial competente en las causas penales contra diputados y senadores.",
+      "back": "Sala de lo Penal del Tribunal Supremo"
+    },
+    {
+      "id": 25,
+      "front": "Órgano de gobierno interno de una Cámara que califica los escritos y documentos de índole parlamentaria.",
+      "back": "Mesa"
+    },
+    {
+      "id": 26,
+      "front": "Órgano parlamentario integrado por los portavoces de los grupos que participa en la ordenación de los trabajos de la Cámara.",
+      "back": "Junta de Portavoces"
+    },
+    {
+      "id": 27,
+      "front": "Órgano parlamentario integrado por todos los miembros de la Cámara que delibera y vota los asuntos sometidos a su decisión.",
+      "back": "Pleno"
+    },
+    {
+      "id": 28,
+      "front": "Órgano parlamentario que vela por los poderes de la Cámara cuando esta no está reunida o ha expirado su mandato.",
+      "back": "Diputación Permanente"
+    },
+    {
+      "id": 29,
+      "front": "Número mínimo de miembros de la Diputación Permanente de cada Cámara según la Constitución.",
+      "back": "21"
+    },
+    {
+      "id": 30,
+      "front": "Meses comprendidos en el primer período ordinario de sesiones de las Cámaras.",
+      "back": "Septiembre a diciembre"
+    },
+    {
+      "id": 31,
+      "front": "Meses comprendidos en el segundo período ordinario de sesiones de las Cámaras.",
+      "back": "Febrero a junio"
+    },
+    {
+      "id": 32,
+      "front": "Mayoría necesaria para aprobar o reformar el Reglamento de una Cámara en una votación final sobre su totalidad.",
+      "back": "Mayoría absoluta"
+    },
+    {
+      "id": 33,
+      "front": "Regla general de adopción de acuerdos de las Cámaras, una vez reunidas reglamentariamente y con asistencia de la mayoría de sus miembros.",
+      "back": "Mayoría de los miembros presentes"
+    },
+    {
+      "id": 34,
+      "front": "Sesiones de las Cámaras que, como regla constitucional, son públicas salvo acuerdo en contrario en los términos previstos.",
+      "back": "Sesiones plenarias"
+    },
+    {
+      "id": 35,
+      "front": "Instrumento parlamentario para investigar asuntos de interés público cuyas conclusiones no vinculan a los tribunales.",
+      "back": "Comisión de investigación"
+    },
+    {
+      "id": 36,
+      "front": "Forma de presentar peticiones a las Cámaras que excluye su presentación directa mediante manifestaciones ciudadanas.",
+      "back": "Por escrito"
+    },
+    {
+      "id": 37,
+      "front": "Normas que desarrollan los derechos fundamentales y libertades públicas y aprueban estatutos de autonomía o el régimen electoral general.",
+      "back": "Leyes orgánicas"
+    },
+    {
+      "id": 38,
+      "front": "Mayoría necesaria en el Congreso en la votación final sobre el conjunto de un proyecto de ley orgánica.",
+      "back": "Mayoría absoluta"
+    },
+    {
+      "id": 39,
+      "front": "Facultad del Gobierno de dictar normas con rango de ley previa delegación expresa de las Cortes.",
+      "back": "Delegación legislativa"
+    },
+    {
+      "id": 40,
+      "front": "Tipo de ley que otorga al Gobierno la delegación para formar textos articulados.",
+      "back": "Ley de bases"
+    },
+    {
+      "id": 41,
+      "front": "Tipo de ley que otorga al Gobierno la delegación para refundir varios textos legales en uno solo.",
+      "back": "Ley ordinaria"
+    },
+    {
+      "id": 42,
+      "front": "Denominación de las normas del Gobierno que contienen legislación delegada.",
+      "back": "Decretos legislativos"
+    },
+    {
+      "id": 43,
+      "front": "Disposición legislativa provisional que puede dictar el Gobierno en caso de extraordinaria y urgente necesidad.",
+      "back": "Real decreto-ley"
+    },
+    {
+      "id": 44,
+      "front": "Plazo desde la promulgación del decreto-ley en que debe someterse a debate y votación de totalidad en el Congreso.",
+      "back": "30 días"
+    },
+    {
+      "id": 45,
+      "front": "Órgano que decide la convalidación o derogación de los decretos-leyes.",
+      "back": "Congreso de los Diputados"
+    },
+    {
+      "id": 46,
+      "front": "Iniciativa legislativa aprobada por el Consejo de Ministros y remitida al Congreso con exposición de motivos y antecedentes.",
+      "back": "Proyecto de ley"
+    },
+    {
+      "id": 47,
+      "front": "Denominación de las iniciativas legislativas no gubernamentales presentadas conforme a los reglamentos parlamentarios.",
+      "back": "Proposición de ley"
+    },
+    {
+      "id": 48,
+      "front": "Número mínimo de firmas acreditadas exigido constitucionalmente para la iniciativa legislativa popular.",
+      "back": "500.000"
+    },
+    {
+      "id": 49,
+      "front": "Materias que, por requerir este tipo de ley, quedan excluidas de la iniciativa legislativa popular.",
+      "back": "Materias propias de ley orgánica"
+    },
+    {
+      "id": 50,
+      "front": "Cámara a la que se remite un proyecto de ley después de que haya sido aprobado por el Congreso.",
+      "back": "Senado"
+    },
+    {
+      "id": 51,
+      "front": "Plazo ordinario del Senado para oponer veto o introducir enmiendas en un proyecto remitido por el Congreso.",
+      "back": "Dos meses"
+    },
+    {
+      "id": 52,
+      "front": "Plazo del Senado para vetar o enmendar un proyecto declarado urgente por el Gobierno o por el Congreso.",
+      "back": "20 días naturales"
+    },
+    {
+      "id": 53,
+      "front": "Mayoría que exige la Constitución para que el Senado pueda oponer veto a un proyecto de ley.",
+      "back": "Mayoría absoluta"
+    },
+    {
+      "id": 54,
+      "front": "Mayoría del Congreso necesaria para levantar inmediatamente el veto del Senado sin esperar dos meses.",
+      "back": "Mayoría absoluta"
+    },
+    {
+      "id": 55,
+      "front": "Mayoría del Congreso suficiente para levantar el veto del Senado transcurridos dos meses desde su interposición.",
+      "back": "Mayoría simple"
+    },
+    {
+      "id": 56,
+      "front": "Plazo del Rey para sancionar las leyes aprobadas por las Cortes Generales.",
+      "back": "15 días"
+    },
+    {
+      "id": 57,
+      "front": "Mecanismo de consulta de decisiones políticas de especial trascendencia a todos los ciudadanos previsto en el artículo 92.",
+      "back": "Referéndum consultivo"
+    },
+    {
+      "id": 58,
+      "front": "Órgano que autoriza previamente la convocatoria del referéndum consultivo propuesto por el presidente del Gobierno.",
+      "back": "Congreso de los Diputados"
+    },
+    {
+      "id": 59,
+      "front": "Norma necesaria para autorizar tratados que atribuyan a una organización internacional el ejercicio de competencias derivadas de la Constitución.",
+      "back": "Ley orgánica"
+    },
+    {
+      "id": 60,
+      "front": "Órgano constitucional que ejerce el control de constitucionalidad de las leyes y protege determinados derechos mediante el recurso de amparo.",
+      "back": "Tribunal Constitucional"
+    },
+    {
+      "id": 61,
+      "front": "Norma orgánica que regula el funcionamiento y procedimientos del Tribunal Constitucional.",
+      "back": "Ley Orgánica 2/1979"
+    },
+    {
+      "id": 62,
+      "front": "Número de miembros que componen el Tribunal Constitucional.",
+      "back": "12"
+    },
+    {
+      "id": 63,
+      "front": "Autoridad que nombra formalmente a los magistrados del Tribunal Constitucional.",
+      "back": "Rey"
+    },
+    {
+      "id": 64,
+      "front": "Número de magistrados del Tribunal Constitucional propuestos por el Congreso.",
+      "back": "Cuatro"
+    },
+    {
+      "id": 65,
+      "front": "Número de magistrados del Tribunal Constitucional propuestos por el Senado.",
+      "back": "Cuatro"
+    },
+    {
+      "id": 66,
+      "front": "Mayoría que deben alcanzar el Congreso y el Senado para proponer sus respectivos magistrados constitucionales.",
+      "back": "Tres quintos"
+    },
+    {
+      "id": 67,
+      "front": "Número de magistrados del Tribunal Constitucional propuestos por el Gobierno.",
+      "back": "Dos"
+    },
+    {
+      "id": 68,
+      "front": "Número de magistrados del Tribunal Constitucional propuestos por el Consejo General del Poder Judicial.",
+      "back": "Dos"
+    },
+    {
+      "id": 69,
+      "front": "Tiempo mínimo de ejercicio profesional exigido a los juristas de reconocida competencia para ser magistrados constitucionales.",
+      "back": "Más de 15 años"
+    },
+    {
+      "id": 70,
+      "front": "Duración del mandato de los magistrados del Tribunal Constitucional.",
+      "back": "Nueve años"
+    },
+    {
+      "id": 71,
+      "front": "Fracción de la composición del Tribunal Constitucional que se renueva cada tres años.",
+      "back": "Un tercio"
+    },
+    {
+      "id": 72,
+      "front": "Duración del mandato del presidente del Tribunal Constitucional elegido entre sus miembros.",
+      "back": "Tres años"
+    },
+    {
+      "id": 73,
+      "front": "Órgano del Tribunal Constitucional integrado por todos sus magistrados.",
+      "back": "Pleno"
+    },
+    {
+      "id": 74,
+      "front": "Número de Salas del Tribunal Constitucional, cada una compuesta por seis magistrados.",
+      "back": "Dos"
+    },
+    {
+      "id": 75,
+      "front": "Órgano del Tribunal Constitucional que conoce del despacho ordinario y de la admisibilidad de asuntos en los términos de su ley orgánica.",
+      "back": "Sección"
+    },
+    {
+      "id": 76,
+      "front": "Procedimiento que permite impugnar directamente leyes y disposiciones normativas con fuerza de ley por contradicción con la Constitución.",
+      "back": "Recurso de inconstitucionalidad"
+    },
+    {
+      "id": 77,
+      "front": "Número mínimo de diputados o de senadores legitimados para interponer un recurso de inconstitucionalidad.",
+      "back": "50"
+    },
+    {
+      "id": 78,
+      "front": "Plazo general para interponer un recurso de inconstitucionalidad desde la publicación de la norma impugnada.",
+      "back": "Tres meses"
+    },
+    {
+      "id": 79,
+      "front": "Procedimiento planteado por un juez o tribunal cuando duda de la constitucionalidad de una norma con rango de ley aplicable al caso y determinante del fallo.",
+      "back": "Cuestión de inconstitucionalidad"
+    },
+    {
+      "id": 80,
+      "front": "Procedimiento constitucional destinado a proteger los derechos de los artículos 14 a 29 y la objeción de conciencia del artículo 30.2.",
+      "back": "Recurso de amparo"
+    },
+    {
+      "id": 81,
+      "front": "Requisito general del recurso de amparo que exige justificar la relevancia constitucional de la demanda más allá de la lesión individual alegada.",
+      "back": "Especial trascendencia constitucional"
+    },
+    {
+      "id": 82,
+      "front": "Plazo para interponer amparo contra vulneraciones imputables de modo inmediato y directo a un órgano judicial, desde la notificación de la resolución.",
+      "back": "30 días"
+    },
+    {
+      "id": 83,
+      "front": "Plazo para interponer amparo frente a vulneraciones originadas por disposiciones o actos administrativos tras agotar la vía judicial procedente.",
+      "back": "20 días"
+    },
+    {
+      "id": 84,
+      "front": "Plazo para interponer amparo frente a decisiones o actos parlamentarios sin valor de ley, desde que sean firmes.",
+      "back": "Tres meses"
+    },
+    {
+      "id": 85,
+      "front": "Procedimiento ante el Tribunal Constitucional para resolver controversias sobre la titularidad de competencias entre el Estado y las comunidades autónomas.",
+      "back": "Conflicto de competencia"
+    },
+    {
+      "id": 86,
+      "front": "Publicación oficial en la que aparecen las sentencias del Tribunal Constitucional junto con los votos particulares, si los hubiera.",
+      "back": "BOE"
+    },
+    {
+      "id": 87,
+      "front": "Momento a partir del cual las sentencias del Tribunal Constitucional tienen valor de cosa juzgada conforme al artículo 164.",
+      "back": "Día siguiente a su publicación"
+    },
+    {
+      "id": 88,
+      "front": "Alto comisionado de las Cortes Generales encargado de defender los derechos comprendidos en el título I de la Constitución.",
+      "back": "Defensor del Pueblo"
+    },
+    {
+      "id": 89,
+      "front": "Norma orgánica que regula el estatuto y el funcionamiento del Defensor del Pueblo.",
+      "back": "Ley Orgánica 3/1981"
+    },
+    {
+      "id": 90,
+      "front": "Duración del mandato del Defensor del Pueblo elegido por las Cortes Generales.",
+      "back": "Cinco años"
+    },
+    {
+      "id": 91,
+      "front": "Mayoría exigida en el Congreso en la primera votación para designar al Defensor del Pueblo.",
+      "back": "Tres quintos"
+    },
+    {
+      "id": 92,
+      "front": "Mayoría exigida en el Senado para ratificar inicialmente la elección del Defensor del Pueblo.",
+      "back": "Tres quintos"
+    },
+    {
+      "id": 93,
+      "front": "Plazo máximo desde que la persona tiene conocimiento de los hechos para presentar una queja al Defensor del Pueblo.",
+      "back": "Un año"
+    },
+    {
+      "id": 94,
+      "front": "Característica del procedimiento ante el Defensor del Pueblo que permite al interesado actuar sin abogado ni procurador y sin pagar por la actuación.",
+      "back": "Gratuidad"
+    },
+    {
+      "id": 95,
+      "front": "Mecanismo mediante el cual el Defensor del Pueblo comunica a las autoridades propuestas de cambio, sin poder anular sus actos.",
+      "back": "Recomendaciones y sugerencias"
+    },
+    {
+      "id": 96,
+      "front": "Documento que el Defensor del Pueblo presenta anualmente a las Cortes Generales sobre la gestión realizada.",
+      "back": "Informe anual"
+    },
+    {
+      "id": 97,
+      "front": "Número de adjuntos que auxilian al Defensor del Pueblo y pueden sustituirlo por su orden.",
+      "back": "Dos"
+    },
+    {
+      "id": 98,
+      "front": "Atribución del Defensor del Pueblo que permite impugnar leyes ante el Tribunal Constitucional.",
+      "back": "Legitimación para recurso de inconstitucionalidad"
+    },
+    {
+      "id": 99,
+      "front": "Atribución del Defensor del Pueblo que permite solicitar al Tribunal Constitucional la protección de derechos fundamentales.",
+      "back": "Legitimación para recurso de amparo"
+    },
+    {
+      "id": 100,
+      "front": "Función asumida por el Defensor del Pueblo para prevenir la tortura mediante visitas a centros de privación de libertad.",
+      "back": "Mecanismo Nacional de Prevención de la Tortura"
+    }
+  ]
+}
