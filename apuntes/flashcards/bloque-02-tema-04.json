@@ -1,0 +1,506 @@
+{
+  "id": "II.4",
+  "title": "Sistemas operativos. Características y elementos constitutivos. Sistemas Windows. Sistemas Unix y Linux. Sistemas operativos para dispositivos móviles.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Software de base que administra los recursos físicos del equipo y proporciona servicios y abstracciones a los programas de aplicación.",
+      "back": "Sistema operativo"
+    },
+    {
+      "id": 2,
+      "front": "Componente central del sistema operativo que ejecuta funciones privilegiadas de gestión de memoria, procesador y dispositivos.",
+      "back": "Núcleo (kernel)"
+    },
+    {
+      "id": 3,
+      "front": "Interfaz que permite al usuario interactuar con el sistema operativo mediante comandos o instrucciones interpretadas.",
+      "back": "Shell"
+    },
+    {
+      "id": 4,
+      "front": "Mecanismo por el que un programa solicita al núcleo un servicio que requiere acceso a recursos gestionados por el sistema operativo.",
+      "back": "Llamada al sistema"
+    },
+    {
+      "id": 5,
+      "front": "Arquitectura de núcleo que integra la mayoría de los servicios del sistema operativo en un único espacio de ejecución privilegiado.",
+      "back": "Núcleo monolítico"
+    },
+    {
+      "id": 6,
+      "front": "Arquitectura que mantiene en modo privilegiado solamente mecanismos esenciales y traslada numerosos servicios a procesos separados.",
+      "back": "Micronúcleo"
+    },
+    {
+      "id": 7,
+      "front": "Arquitectura que combina características de los núcleos monolíticos y micronúcleos, como sucede en Windows NT.",
+      "back": "Núcleo híbrido"
+    },
+    {
+      "id": 8,
+      "front": "Programa en ejecución al que el sistema operativo asigna un espacio de direcciones y otros recursos propios.",
+      "back": "Proceso"
+    },
+    {
+      "id": 9,
+      "front": "Unidad de ejecución que comparte el espacio de memoria y los recursos de un proceso con otros elementos de su misma clase.",
+      "back": "Hilo (thread)"
+    },
+    {
+      "id": 10,
+      "front": "Estructura de datos del núcleo que conserva el estado, los registros y la información necesaria para gestionar un proceso.",
+      "back": "PCB"
+    },
+    {
+      "id": 11,
+      "front": "Operación que guarda el estado de una unidad de ejecución y restaura el de otra para continuar su procesamiento.",
+      "back": "Cambio de contexto"
+    },
+    {
+      "id": 12,
+      "front": "Estado de un proceso que dispone de los recursos necesarios para ejecutarse y está esperando que se le asigne procesador.",
+      "back": "Preparado"
+    },
+    {
+      "id": 13,
+      "front": "Estado de un proceso que no puede continuar hasta que se produzca un evento, como la finalización de una operación de entrada y salida.",
+      "back": "Bloqueado"
+    },
+    {
+      "id": 14,
+      "front": "Algoritmo de planificación que asigna el procesador a los procesos siguiendo su orden de llegada a la cola de preparados.",
+      "back": "FCFS"
+    },
+    {
+      "id": 15,
+      "front": "Algoritmo de planificación que selecciona el proceso con menor duración estimada de su siguiente ráfaga de CPU.",
+      "back": "SJF"
+    },
+    {
+      "id": 16,
+      "front": "Algoritmo de planificación expulsivo que asigna el procesador por turnos durante intervalos de tiempo limitados.",
+      "back": "Round Robin"
+    },
+    {
+      "id": 17,
+      "front": "Intervalo máximo de tiempo que puede utilizar el procesador un proceso en un turno de planificación Round Robin.",
+      "back": "Quantum"
+    },
+    {
+      "id": 18,
+      "front": "Técnica que incrementa gradualmente la prioridad de procesos que llevan mucho tiempo esperando para evitar su postergación indefinida.",
+      "back": "Envejecimiento (aging)"
+    },
+    {
+      "id": 19,
+      "front": "Situación en la que un proceso no obtiene los recursos necesarios para progresar porque otros procesos tienen preferencia continuamente.",
+      "back": "Inanición (starvation)"
+    },
+    {
+      "id": 20,
+      "front": "Mecanismo de sincronización que garantiza que solamente un hilo posea el bloqueo de acceso a un recurso en cada momento.",
+      "back": "Mutex"
+    },
+    {
+      "id": 21,
+      "front": "Primitiva de sincronización basada en un contador que permite controlar el acceso concurrente a uno o varios recursos disponibles.",
+      "back": "Semáforo"
+    },
+    {
+      "id": 22,
+      "front": "Sección de código que accede a recursos compartidos y cuya ejecución debe coordinarse para evitar inconsistencias.",
+      "back": "Sección crítica"
+    },
+    {
+      "id": 23,
+      "front": "Situación en la que el resultado de operaciones concurrentes sobre datos compartidos depende del orden o momento de su ejecución.",
+      "back": "Condición de carrera"
+    },
+    {
+      "id": 24,
+      "front": "Situación en la que un conjunto de procesos permanece esperando recursos retenidos por otros integrantes del mismo conjunto sin poder avanzar.",
+      "back": "Interbloqueo (deadlock)"
+    },
+    {
+      "id": 25,
+      "front": "Mecanismo de comunicación entre procesos que permite transmitir un flujo de bytes mediante un canal con extremos de lectura y escritura.",
+      "back": "Tubería (pipe)"
+    },
+    {
+      "id": 26,
+      "front": "Técnica de gestión de memoria que divide el espacio virtual en bloques de tamaño fijo y la memoria física en marcos del mismo tamaño.",
+      "back": "Paginación"
+    },
+    {
+      "id": 27,
+      "front": "Técnica de gestión de memoria que organiza el espacio de direcciones en regiones lógicas de tamaño variable.",
+      "back": "Segmentación"
+    },
+    {
+      "id": 28,
+      "front": "Evento que ocurre cuando se intenta acceder a una página cuya traducción o presencia no permite completar directamente la operación de memoria.",
+      "back": "Fallo de página"
+    },
+    {
+      "id": 29,
+      "front": "Problema de gestión de memoria que se produce cuando quedan espacios libres dispersos entre bloques asignados y no pueden satisfacer una petición contigua.",
+      "back": "Fragmentación externa"
+    },
+    {
+      "id": 30,
+      "front": "Fenómeno de degradación del rendimiento producido por un exceso de intercambios de páginas entre memoria principal y almacenamiento secundario.",
+      "back": "Thrashing"
+    },
+    {
+      "id": 31,
+      "front": "Algoritmo de sustitución de páginas que elige como víctima la que lleva más tiempo sin ser utilizada.",
+      "back": "LRU"
+    },
+    {
+      "id": 32,
+      "front": "Algoritmo de sustitución de páginas que selecciona la que lleva más tiempo cargada en la memoria, independientemente de sus accesos recientes.",
+      "back": "FIFO"
+    },
+    {
+      "id": 33,
+      "front": "Técnica que conserva un registro de operaciones pendientes o realizadas sobre el sistema de archivos para facilitar la recuperación tras fallos.",
+      "back": "Journaling"
+    },
+    {
+      "id": 34,
+      "front": "Referencia de un sistema de archivos que contiene una ruta hacia otro archivo o directorio y puede quedar rota si desaparece su destino.",
+      "back": "Enlace simbólico"
+    },
+    {
+      "id": 35,
+      "front": "Entrada de directorio adicional que hace referencia al mismo objeto del sistema de archivos que otra entrada existente.",
+      "back": "Enlace duro"
+    },
+    {
+      "id": 36,
+      "front": "Familia de sistemas operativos de Microsoft cuya arquitectura constituye la base de las versiones modernas de Windows de escritorio y servidor.",
+      "back": "Windows NT"
+    },
+    {
+      "id": 37,
+      "front": "Gestor de arranque de Windows que utiliza los datos de configuración de arranque para seleccionar e iniciar un sistema operativo.",
+      "back": "Windows Boot Manager"
+    },
+    {
+      "id": 38,
+      "front": "Almacén de configuración que contiene las opciones de arranque utilizadas por el gestor de arranque de Windows.",
+      "back": "BCD"
+    },
+    {
+      "id": 39,
+      "front": "Proceso de Windows encargado de administrar el inicio, detención y configuración de los servicios del sistema.",
+      "back": "Service Control Manager (SCM)"
+    },
+    {
+      "id": 40,
+      "front": "Base de datos jerárquica de Windows que conserva configuraciones del sistema, aplicaciones, dispositivos y usuarios.",
+      "back": "Registro de Windows"
+    },
+    {
+      "id": 41,
+      "front": "Sistema de archivos tradicional de Microsoft que utiliza una tabla de asignación de archivos y limita el tamaño individual de los archivos a menos de 4 GiB.",
+      "back": "FAT32"
+    },
+    {
+      "id": 42,
+      "front": "Sistema de archivos diseñado para memorias flash y soportes extraíbles que admite archivos de tamaño superior al límite de FAT32.",
+      "back": "exFAT"
+    },
+    {
+      "id": 43,
+      "front": "Sistema de archivos habitual de Windows que admite permisos detallados, cuotas, compresión, cifrado de archivos y registro de cambios de metadatos.",
+      "back": "NTFS"
+    },
+    {
+      "id": 44,
+      "front": "Estructura fundamental de NTFS que contiene registros con los atributos y referencias de los archivos y directorios de un volumen.",
+      "back": "MFT"
+    },
+    {
+      "id": 45,
+      "front": "Sistema de archivos de Microsoft diseñado para mejorar la integridad, resiliencia y escalabilidad del almacenamiento.",
+      "back": "ReFS"
+    },
+    {
+      "id": 46,
+      "front": "Tecnología de Windows que cifra volúmenes completos para proteger sus datos frente al acceso no autorizado fuera del sistema operativo.",
+      "back": "BitLocker"
+    },
+    {
+      "id": 47,
+      "front": "Tecnología de NTFS que permite cifrar archivos y directorios individuales utilizando las credenciales y certificados del usuario.",
+      "back": "EFS"
+    },
+    {
+      "id": 48,
+      "front": "Identificador de seguridad utilizado por Windows para distinguir de manera única cuentas, grupos y otros principales de seguridad.",
+      "back": "SID"
+    },
+    {
+      "id": 49,
+      "front": "Servicio de directorio de Microsoft que administra identidades, equipos y recursos de dominios mediante una estructura jerárquica.",
+      "back": "Active Directory Domain Services"
+    },
+    {
+      "id": 50,
+      "front": "Conjunto de configuraciones administrativas aplicables centralmente a usuarios y equipos en entornos Windows integrados en Active Directory.",
+      "back": "Directiva de grupo (GPO)"
+    },
+    {
+      "id": 51,
+      "front": "Mecanismo de Windows que solicita autorización o elevación de privilegios cuando una operación requiere permisos administrativos.",
+      "back": "UAC"
+    },
+    {
+      "id": 52,
+      "front": "Herramienta gráfica de Windows que permite consultar registros de aplicaciones, seguridad y eventos del sistema.",
+      "back": "Visor de eventos"
+    },
+    {
+      "id": 53,
+      "front": "Comando de Windows CMD utilizado para mostrar los archivos y subdirectorios que contiene un directorio.",
+      "back": "dir"
+    },
+    {
+      "id": 54,
+      "front": "Comando de Windows que permite copiar árboles de directorios con opciones avanzadas de reintento, sincronización y conservación de atributos.",
+      "back": "robocopy"
+    },
+    {
+      "id": 55,
+      "front": "Comando de Windows que comprueba la integridad lógica de un volumen y puede corregir determinados errores del sistema de archivos.",
+      "back": "chkdsk"
+    },
+    {
+      "id": 56,
+      "front": "Comando de Windows que comprueba los archivos protegidos del sistema y sustituye los dañados cuando es posible.",
+      "back": "sfc"
+    },
+    {
+      "id": 57,
+      "front": "Herramienta de línea de comandos de Windows que administra y mantiene imágenes del sistema operativo y sus componentes.",
+      "back": "DISM"
+    },
+    {
+      "id": 58,
+      "front": "Comando de Windows CMD que muestra la lista de procesos que se están ejecutando en un equipo.",
+      "back": "tasklist"
+    },
+    {
+      "id": 59,
+      "front": "Comando de Windows CMD que permite finalizar procesos identificados por su nombre de imagen o por su PID.",
+      "back": "taskkill"
+    },
+    {
+      "id": 60,
+      "front": "Entorno de administración y automatización de Microsoft cuya canalización transmite objetos estructurados en lugar de limitarse a texto.",
+      "back": "PowerShell"
+    },
+    {
+      "id": 61,
+      "front": "Cmdlet de PowerShell que obtiene los procesos en ejecución de un sistema y devuelve objetos que representan dichos procesos.",
+      "back": "Get-Process"
+    },
+    {
+      "id": 62,
+      "front": "Cmdlet de PowerShell utilizado para obtener los servicios del sistema y consultar su nombre y estado.",
+      "back": "Get-Service"
+    },
+    {
+      "id": 63,
+      "front": "Cmdlet de PowerShell que enumera los elementos contenidos en una ubicación de un proveedor, como archivos y directorios.",
+      "back": "Get-ChildItem"
+    },
+    {
+      "id": 64,
+      "front": "Cmdlet de PowerShell que selecciona elementos de una colección en función de una expresión o condición evaluada sobre sus propiedades.",
+      "back": "Where-Object"
+    },
+    {
+      "id": 65,
+      "front": "Cmdlet de PowerShell que permite seleccionar determinadas propiedades de los objetos recibidos o limitar el número de resultados.",
+      "back": "Select-Object"
+    },
+    {
+      "id": 66,
+      "front": "Familia de sistemas operativos cuyo diseño histórico se originó en los laboratorios Bell y dio lugar a numerosos sistemas compatibles.",
+      "back": "Unix"
+    },
+    {
+      "id": 67,
+      "front": "Núcleo de sistema operativo libre iniciado por Linus Torvalds en 1991 y utilizado en numerosas distribuciones de propósito general.",
+      "back": "Linux"
+    },
+    {
+      "id": 68,
+      "front": "Conjunto de estándares que define interfaces de programación y utilidades para facilitar la portabilidad de aplicaciones entre sistemas Unix.",
+      "back": "POSIX"
+    },
+    {
+      "id": 69,
+      "front": "Gestor de arranque habitual en distribuciones Linux que permite elegir y cargar diferentes núcleos y sistemas operativos.",
+      "back": "GRUB"
+    },
+    {
+      "id": 70,
+      "front": "Sistema de inicialización y gestión de servicios que actúa habitualmente como proceso PID 1 en numerosas distribuciones Linux.",
+      "back": "systemd"
+    },
+    {
+      "id": 71,
+      "front": "Directorio de la jerarquía Unix que contiene habitualmente los archivos de configuración específicos del sistema instalado.",
+      "back": "/etc"
+    },
+    {
+      "id": 72,
+      "front": "Directorio de la jerarquía Linux que contiene archivos especiales que representan dispositivos físicos o virtuales.",
+      "back": "/dev"
+    },
+    {
+      "id": 73,
+      "front": "Sistema de archivos virtual de Linux que expone información sobre procesos y parámetros del núcleo mediante una jerarquía de archivos.",
+      "back": "/proc"
+    },
+    {
+      "id": 74,
+      "front": "Sistema de archivos virtual que representa dispositivos, controladores y otros objetos del modelo de dispositivos del núcleo Linux.",
+      "back": "sysfs (/sys)"
+    },
+    {
+      "id": 75,
+      "front": "Archivo de configuración de Linux que contiene información básica sobre cuentas de usuario, incluidos sus identificadores y directorios personales.",
+      "back": "/etc/passwd"
+    },
+    {
+      "id": 76,
+      "front": "Archivo de acceso restringido de Linux que almacena los hashes de contraseñas y parámetros de caducidad de las cuentas locales.",
+      "back": "/etc/shadow"
+    },
+    {
+      "id": 77,
+      "front": "Archivo de configuración de Unix/Linux que describe sistemas de archivos y dispositivos que deben montarse y sus opciones de montaje.",
+      "back": "/etc/fstab"
+    },
+    {
+      "id": 78,
+      "front": "Estructura de datos de los sistemas de archivos Unix que almacena metadatos y referencias a los bloques de un archivo, pero no su nombre.",
+      "back": "Inodo"
+    },
+    {
+      "id": 79,
+      "front": "Sistema de archivos de Linux que sucede a ext3 e incorpora extensiones de bloques, journaling y mejoras de escalabilidad.",
+      "back": "ext4"
+    },
+    {
+      "id": 80,
+      "front": "Sistema de archivos de Linux que incorpora copia en escritura, instantáneas y sumas de comprobación de datos y metadatos.",
+      "back": "Btrfs"
+    },
+    {
+      "id": 81,
+      "front": "Sistema de archivos de alto rendimiento originado en SGI, habitual en Linux para volúmenes de gran tamaño.",
+      "back": "XFS"
+    },
+    {
+      "id": 82,
+      "front": "Identificador numérico que distingue las cuentas de usuario en sistemas Unix y Linux.",
+      "back": "UID"
+    },
+    {
+      "id": 83,
+      "front": "Cuenta privilegiada de Unix y Linux cuyo identificador numérico de usuario es cero.",
+      "back": "root"
+    },
+    {
+      "id": 84,
+      "front": "Permiso especial de Unix que hace que un ejecutable se ejecute con el identificador efectivo del propietario del archivo, cuando resulta aplicable.",
+      "back": "SUID"
+    },
+    {
+      "id": 85,
+      "front": "Permiso especial que en directorios compartidos restringe la eliminación o renombrado de archivos a sus propietarios, al propietario del directorio y a usuarios privilegiados.",
+      "back": "Sticky bit"
+    },
+    {
+      "id": 86,
+      "front": "Máscara que elimina determinados bits de permisos al crear nuevos archivos y directorios en Unix y Linux.",
+      "back": "umask"
+    },
+    {
+      "id": 87,
+      "front": "Comando de Unix/Linux que modifica los bits de permisos de acceso de archivos y directorios.",
+      "back": "chmod"
+    },
+    {
+      "id": 88,
+      "front": "Comando de Unix/Linux utilizado para cambiar el propietario de un archivo o directorio y, opcionalmente, su grupo.",
+      "back": "chown"
+    },
+    {
+      "id": 89,
+      "front": "Comando que busca patrones de texto en archivos o en la entrada estándar mediante expresiones regulares u otras modalidades de búsqueda.",
+      "back": "grep"
+    },
+    {
+      "id": 90,
+      "front": "Comando que recorre una jerarquía de directorios y localiza archivos según criterios como nombre, tipo, tamaño o fecha.",
+      "back": "find"
+    },
+    {
+      "id": 91,
+      "front": "Comando de Linux que muestra la ocupación y el espacio disponible de los sistemas de archivos montados.",
+      "back": "df"
+    },
+    {
+      "id": 92,
+      "front": "Comando de Linux que estima el espacio de almacenamiento ocupado por archivos y jerarquías de directorios.",
+      "back": "du"
+    },
+    {
+      "id": 93,
+      "front": "Comando que permite enviar señales a procesos identificados mediante su PID para solicitar acciones como su terminación.",
+      "back": "kill"
+    },
+    {
+      "id": 94,
+      "front": "Comando utilizado para administrar unidades y servicios de systemd, incluyendo su inicio, parada y habilitación en el arranque.",
+      "back": "systemctl"
+    },
+    {
+      "id": 95,
+      "front": "Comando que consulta y filtra los registros administrados por el servicio de journal de systemd.",
+      "back": "journalctl"
+    },
+    {
+      "id": 96,
+      "front": "Gestor de paquetes de alto nivel utilizado en Debian y Ubuntu para instalar, actualizar y eliminar paquetes y resolver dependencias.",
+      "back": "APT"
+    },
+    {
+      "id": 97,
+      "front": "Sistema operativo móvil basado en el núcleo Linux y desarrollado principalmente dentro del ecosistema de Google.",
+      "back": "Android"
+    },
+    {
+      "id": 98,
+      "front": "Entorno de ejecución de aplicaciones Android que sustituyó a Dalvik y emplea mecanismos de compilación anticipada y en tiempo de ejecución.",
+      "back": "Android Runtime (ART)"
+    },
+    {
+      "id": 99,
+      "front": "Núcleo utilizado por los sistemas operativos de Apple que combina componentes Mach y BSD junto con otras tecnologías del sistema.",
+      "back": "XNU"
+    },
+    {
+      "id": 100,
+      "front": "Formato de publicación de aplicaciones Android que contiene los recursos y código necesarios para que la tienda genere paquetes APK optimizados.",
+      "back": "Android App Bundle (AAB)"
+    }
+  ]
+}
