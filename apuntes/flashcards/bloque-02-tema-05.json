@@ -1,0 +1,506 @@
+{
+  "id": "II.5",
+  "title": "Sistemas de gestión de bases de datos relacionales, orientados a objetos y NoSQL: características y componentes.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Conjunto organizado de datos relacionados que se conserva de manera persistente para permitir su consulta y modificación.",
+      "back": "Base de datos"
+    },
+    {
+      "id": 2,
+      "front": "Software que permite definir, almacenar, consultar, modificar y administrar bases de datos controlando su integridad, seguridad y concurrencia.",
+      "back": "Sistema gestor de bases de datos (SGBD)"
+    },
+    {
+      "id": 3,
+      "front": "Conjunto de metadatos que describe las tablas, columnas, restricciones, usuarios y otros objetos administrados por un gestor de bases de datos.",
+      "back": "Catálogo del sistema"
+    },
+    {
+      "id": 4,
+      "front": "Arquitectura de bases de datos que distingue los niveles externo, conceptual e interno para facilitar la independencia de los datos.",
+      "back": "ANSI/SPARC"
+    },
+    {
+      "id": 5,
+      "front": "Nivel de la arquitectura ANSI/SPARC que describe las vistas particulares de la base de datos utilizadas por diferentes usuarios o aplicaciones.",
+      "back": "Nivel externo"
+    },
+    {
+      "id": 6,
+      "front": "Nivel de la arquitectura ANSI/SPARC que representa la estructura lógica global de los datos y sus relaciones y restricciones.",
+      "back": "Nivel conceptual"
+    },
+    {
+      "id": 7,
+      "front": "Nivel de la arquitectura ANSI/SPARC que describe la organización física de los datos, los archivos y las estructuras de acceso.",
+      "back": "Nivel interno"
+    },
+    {
+      "id": 8,
+      "front": "Capacidad de modificar las estructuras físicas de almacenamiento sin alterar el esquema conceptual ni las aplicaciones que lo utilizan.",
+      "back": "Independencia física"
+    },
+    {
+      "id": 9,
+      "front": "Capacidad de modificar el esquema conceptual sin exigir cambios en las vistas externas o aplicaciones que no resulten afectadas.",
+      "back": "Independencia lógica"
+    },
+    {
+      "id": 10,
+      "front": "Componente del gestor que compara diferentes planes de ejecución de una consulta para elegir uno con un coste estimado adecuado.",
+      "back": "Optimizador de consultas"
+    },
+    {
+      "id": 11,
+      "front": "Componente del gestor que administra el intercambio de páginas entre el almacenamiento persistente y una zona de memoria principal.",
+      "back": "Gestor de búferes"
+    },
+    {
+      "id": 12,
+      "front": "Sublenguaje SQL que permite crear, modificar y eliminar estructuras de base de datos mediante instrucciones como CREATE y ALTER.",
+      "back": "DDL"
+    },
+    {
+      "id": 13,
+      "front": "Sublenguaje SQL que permite insertar, actualizar y eliminar registros mediante instrucciones como INSERT, UPDATE y DELETE.",
+      "back": "DML"
+    },
+    {
+      "id": 14,
+      "front": "Sublenguaje SQL utilizado para conceder y revocar privilegios de acceso sobre los objetos de una base de datos.",
+      "back": "DCL"
+    },
+    {
+      "id": 15,
+      "front": "Conjunto de instrucciones SQL utilizadas para gestionar transacciones y establecer puntos de recuperación dentro de ellas.",
+      "back": "TCL"
+    },
+    {
+      "id": 16,
+      "front": "Interfaz estándar de acceso a bases de datos desde programas Java mediante controladores específicos de los gestores.",
+      "back": "JDBC"
+    },
+    {
+      "id": 17,
+      "front": "Interfaz estándar que permite acceder a diferentes gestores de bases de datos mediante controladores con una API común.",
+      "back": "ODBC"
+    },
+    {
+      "id": 18,
+      "front": "Modelo de bases de datos propuesto por Edgar F. Codd que organiza la información mediante relaciones representables como tablas.",
+      "back": "Modelo relacional"
+    },
+    {
+      "id": 19,
+      "front": "Elemento de una relación que representa una ocurrencia concreta de información mediante un conjunto de valores de atributos.",
+      "back": "Tupla"
+    },
+    {
+      "id": 20,
+      "front": "Conjunto de valores permitidos para un atributo de una relación en el modelo relacional.",
+      "back": "Dominio"
+    },
+    {
+      "id": 21,
+      "front": "Conjunto mínimo de atributos capaz de identificar unívocamente cada tupla de una relación.",
+      "back": "Clave candidata"
+    },
+    {
+      "id": 22,
+      "front": "Clave candidata seleccionada como identificador principal de cada fila de una tabla y que no admite valores nulos.",
+      "back": "Clave primaria"
+    },
+    {
+      "id": 23,
+      "front": "Conjunto de atributos de una tabla cuyos valores hacen referencia a una clave de otra tabla o de la misma tabla.",
+      "back": "Clave foránea"
+    },
+    {
+      "id": 24,
+      "front": "Regla del modelo relacional que exige que ningún componente de la clave primaria de una relación sea nulo.",
+      "back": "Integridad de entidad"
+    },
+    {
+      "id": 25,
+      "front": "Regla que exige que los valores de una clave foránea tengan una correspondencia válida con la clave referenciada, salvo nulos permitidos.",
+      "back": "Integridad referencial"
+    },
+    {
+      "id": 26,
+      "front": "Objeto de base de datos que representa el resultado de una consulta almacenada sin requerir normalmente guardar físicamente todas sus filas.",
+      "back": "Vista"
+    },
+    {
+      "id": 27,
+      "front": "Objeto que conserva físicamente el resultado de una consulta y puede actualizarse según una política de refresco.",
+      "back": "Vista materializada"
+    },
+    {
+      "id": 28,
+      "front": "Motor de almacenamiento predeterminado de MySQL que admite transacciones ACID, claves foráneas y bloqueo de filas.",
+      "back": "InnoDB"
+    },
+    {
+      "id": 29,
+      "front": "Motor de almacenamiento de MySQL que utiliza bloqueo de tabla y no admite transacciones ni restricciones de clave foránea.",
+      "back": "MyISAM"
+    },
+    {
+      "id": 30,
+      "front": "Gestor de bases de datos relacional embebido que almacena habitualmente la base de datos en un único archivo y no requiere servidor independiente.",
+      "back": "SQLite"
+    },
+    {
+      "id": 31,
+      "front": "Gestor de bases de datos objeto-relacional de código abierto que admite tipos definidos por el usuario, extensiones y consultas SQL.",
+      "back": "PostgreSQL"
+    },
+    {
+      "id": 32,
+      "front": "Gestor de bases de datos relacional comercial de Microsoft cuyo dialecto SQL característico es Transact-SQL.",
+      "back": "Microsoft SQL Server"
+    },
+    {
+      "id": 33,
+      "front": "Gestor de bases de datos comercial cuyo lenguaje procedural integrado para extender SQL se denomina PL/SQL.",
+      "back": "Oracle Database"
+    },
+    {
+      "id": 34,
+      "front": "Modelo de bases de datos que conserva objetos persistentes junto con características como identidad, encapsulación y relaciones entre objetos.",
+      "back": "Modelo orientado a objetos"
+    },
+    {
+      "id": 35,
+      "front": "Identificador independiente de los valores de los atributos que distingue de manera persistente cada objeto en una base de datos orientada a objetos.",
+      "back": "OID"
+    },
+    {
+      "id": 36,
+      "front": "Característica de los sistemas orientados a objetos que permite que los objetos permanezcan almacenados después de finalizar el programa que los creó.",
+      "back": "Persistencia"
+    },
+    {
+      "id": 37,
+      "front": "Característica de la orientación a objetos que permite definir tipos especializados que reutilizan atributos y operaciones de otros tipos.",
+      "back": "Herencia"
+    },
+    {
+      "id": 38,
+      "front": "Lenguaje de definición de objetos especificado por ODMG para describir tipos, atributos y relaciones en bases de datos de objetos.",
+      "back": "ODL"
+    },
+    {
+      "id": 39,
+      "front": "Lenguaje declarativo de consulta de objetos especificado por ODMG que permite recuperar objetos y recorrer sus relaciones.",
+      "back": "OQL"
+    },
+    {
+      "id": 40,
+      "front": "Técnica que transforma objetos de un lenguaje de programación en registros de tablas relacionales y realiza la conversión inversa.",
+      "back": "Mapeo objeto-relacional (ORM)"
+    },
+    {
+      "id": 41,
+      "front": "Familia de gestores que utiliza modelos alternativos al relacional tradicional, como documentos, grafos, clave-valor o columnas anchas.",
+      "back": "NoSQL"
+    },
+    {
+      "id": 42,
+      "front": "Modelo de almacenamiento que asocia cada identificador único a un valor recuperable directamente mediante dicho identificador.",
+      "back": "Clave-valor"
+    },
+    {
+      "id": 43,
+      "front": "Modelo de almacenamiento que conserva estructuras de datos semiestructuradas y permite consultar sus campos y elementos internos.",
+      "back": "Documental"
+    },
+    {
+      "id": 44,
+      "front": "Modelo de datos distribuido que organiza la información en filas identificadas por claves y familias de columnas potencialmente variables.",
+      "back": "Columnas anchas"
+    },
+    {
+      "id": 45,
+      "front": "Modelo que representa entidades como nodos y sus conexiones como relaciones que pueden incluir propiedades.",
+      "back": "Modelo de grafos"
+    },
+    {
+      "id": 46,
+      "front": "Gestor de estructuras de datos en memoria utilizado como caché, almacén clave-valor y sistema de mensajería, con opciones de persistencia.",
+      "back": "Redis"
+    },
+    {
+      "id": 47,
+      "front": "Estrategia de persistencia de Redis que genera instantáneas de su conjunto de datos en un archivo de almacenamiento.",
+      "back": "RDB"
+    },
+    {
+      "id": 48,
+      "front": "Estrategia de persistencia de Redis que registra las operaciones de modificación en un archivo de solo anexado para poder reproducirlas.",
+      "back": "AOF"
+    },
+    {
+      "id": 49,
+      "front": "Gestor NoSQL documental que almacena documentos en formato BSON organizados en colecciones y ofrece un motor de agregación.",
+      "back": "MongoDB"
+    },
+    {
+      "id": 50,
+      "front": "Representación binaria de documentos utilizada por MongoDB que amplía los tipos de datos habituales de JSON.",
+      "back": "BSON"
+    },
+    {
+      "id": 51,
+      "front": "Campo identificador único que MongoDB incorpora a cada documento de una colección y utiliza para crear un índice único por defecto.",
+      "back": "_id"
+    },
+    {
+      "id": 52,
+      "front": "Gestor distribuido de columnas anchas diseñado para ofrecer alta disponibilidad y escalabilidad mediante una arquitectura sin nodo maestro único.",
+      "back": "Apache Cassandra"
+    },
+    {
+      "id": 53,
+      "front": "Lenguaje de consulta utilizado por Cassandra que presenta una sintaxis similar a SQL adaptada a su modelo de columnas anchas.",
+      "back": "CQL"
+    },
+    {
+      "id": 54,
+      "front": "Gestor distribuido de columnas anchas del ecosistema Hadoop inspirado en Bigtable y que utiliza habitualmente HDFS como almacenamiento.",
+      "back": "Apache HBase"
+    },
+    {
+      "id": 55,
+      "front": "Gestor de bases de datos de grafos de propiedades que permite realizar consultas mediante el lenguaje declarativo Cypher.",
+      "back": "Neo4j"
+    },
+    {
+      "id": 56,
+      "front": "Lenguaje de consulta declarativo de grafos que representa patrones de nodos y relaciones mediante una sintaxis visual basada en caracteres.",
+      "back": "Cypher"
+    },
+    {
+      "id": 57,
+      "front": "Modelo de representación de recursos de la web semántica que expresa la información mediante tripletas sujeto, predicado y objeto.",
+      "back": "RDF"
+    },
+    {
+      "id": 58,
+      "front": "Lenguaje estandarizado de consultas para recuperar y manipular información representada mediante grafos RDF.",
+      "back": "SPARQL"
+    },
+    {
+      "id": 59,
+      "front": "Motor de búsqueda y análisis distribuido basado en Apache Lucene que indexa documentos y permite realizar búsquedas de texto completo.",
+      "back": "Elasticsearch"
+    },
+    {
+      "id": 60,
+      "front": "Tipo de gestor especializado en almacenar observaciones asociadas a instantes temporales y realizar consultas sobre intervalos de tiempo.",
+      "back": "Base de datos de series temporales"
+    },
+    {
+      "id": 61,
+      "front": "Unidad lógica de trabajo que agrupa operaciones de base de datos y debe ejecutarse respetando las propiedades transaccionales del gestor.",
+      "back": "Transacción"
+    },
+    {
+      "id": 62,
+      "front": "Conjunto de cuatro propiedades que garantizan la atomicidad, consistencia, aislamiento y durabilidad de las transacciones de una base de datos.",
+      "back": "ACID"
+    },
+    {
+      "id": 63,
+      "front": "Propiedad transaccional que garantiza que todas las operaciones de una transacción se confirman conjuntamente o se deshacen por completo.",
+      "back": "Atomicidad"
+    },
+    {
+      "id": 64,
+      "front": "Propiedad transaccional que exige que una transacción lleve la base de datos de un estado válido a otro respetando sus restricciones.",
+      "back": "Consistencia"
+    },
+    {
+      "id": 65,
+      "front": "Propiedad transaccional que regula la visibilidad de las operaciones concurrentes para evitar interferencias incompatibles con el nivel establecido.",
+      "back": "Aislamiento"
+    },
+    {
+      "id": 66,
+      "front": "Propiedad transaccional que garantiza que los efectos de una transacción confirmada sobrevivan a fallos posteriores según las garantías del sistema.",
+      "back": "Durabilidad"
+    },
+    {
+      "id": 67,
+      "front": "Instrucción SQL que confirma definitivamente los cambios realizados por una transacción y finaliza su ejecución ordinaria.",
+      "back": "COMMIT"
+    },
+    {
+      "id": 68,
+      "front": "Instrucción SQL que deshace los cambios no confirmados realizados durante una transacción o desde un punto de recuperación determinado.",
+      "back": "ROLLBACK"
+    },
+    {
+      "id": 69,
+      "front": "Instrucción SQL que establece un punto intermedio dentro de una transacción al que puede retrocederse sin cancelar necesariamente toda la operación.",
+      "back": "SAVEPOINT"
+    },
+    {
+      "id": 70,
+      "front": "Anomalía de concurrencia que ocurre cuando una transacción lee modificaciones efectuadas por otra que todavía no ha confirmado sus cambios.",
+      "back": "Lectura sucia"
+    },
+    {
+      "id": 71,
+      "front": "Anomalía que se produce cuando una transacción vuelve a leer una fila y encuentra valores modificados por otra transacción confirmada.",
+      "back": "Lectura no repetible"
+    },
+    {
+      "id": 72,
+      "front": "Anomalía que ocurre cuando una consulta repetida dentro de una transacción encuentra nuevas filas o deja de encontrar filas por cambios concurrentes.",
+      "back": "Lectura fantasma"
+    },
+    {
+      "id": 73,
+      "front": "Anomalía que ocurre cuando dos operaciones concurrentes modifican un mismo dato y una de ellas sobrescribe el resultado de la otra.",
+      "back": "Actualización perdida"
+    },
+    {
+      "id": 74,
+      "front": "Nivel de aislamiento estándar que impide leer cambios no confirmados de otras transacciones, pero permite lecturas no repetibles y fantasma.",
+      "back": "READ COMMITTED"
+    },
+    {
+      "id": 75,
+      "front": "Nivel de aislamiento estándar que impide lecturas sucias y no repetibles, aunque la especificación permite lecturas fantasma.",
+      "back": "REPEATABLE READ"
+    },
+    {
+      "id": 76,
+      "front": "Nivel de aislamiento más estricto del estándar SQL, que garantiza resultados equivalentes a una ejecución serial de las transacciones.",
+      "back": "SERIALIZABLE"
+    },
+    {
+      "id": 77,
+      "front": "Mecanismo de concurrencia que mantiene distintas versiones de los datos para permitir lecturas consistentes y reducir conflictos entre lectores y escritores.",
+      "back": "MVCC"
+    },
+    {
+      "id": 78,
+      "front": "Estrategia de concurrencia que comprueba la existencia de conflictos antes de confirmar cambios en lugar de bloquear preventivamente todos los datos afectados.",
+      "back": "Control optimista"
+    },
+    {
+      "id": 79,
+      "front": "Protocolo de concurrencia basado en una fase creciente de adquisición de bloqueos seguida de una fase decreciente de liberación.",
+      "back": "Bloqueo en dos fases (2PL)"
+    },
+    {
+      "id": 80,
+      "front": "Situación en la que dos o más transacciones mantienen bloqueos y esperan circularmente recursos retenidos por las demás.",
+      "back": "Interbloqueo (deadlock)"
+    },
+    {
+      "id": 81,
+      "front": "Técnica de recuperación que exige escribir los registros de cambios en un diario persistente antes de guardar las páginas de datos modificadas.",
+      "back": "Write-Ahead Logging (WAL)"
+    },
+    {
+      "id": 82,
+      "front": "Operación de recuperación que vuelve a aplicar cambios registrados para reconstruir los efectos que deben quedar reflejados en la base de datos.",
+      "back": "REDO"
+    },
+    {
+      "id": 83,
+      "front": "Operación de recuperación que revierte modificaciones que no deben permanecer en el estado recuperado de la base de datos.",
+      "back": "UNDO"
+    },
+    {
+      "id": 84,
+      "front": "Punto de control que registra información sobre el estado de recuperación del gestor para reducir el trabajo necesario después de un fallo.",
+      "back": "Checkpoint"
+    },
+    {
+      "id": 85,
+      "front": "Unidad de almacenamiento y transferencia de datos de tamaño determinado que utiliza habitualmente un gestor para organizar su espacio físico.",
+      "back": "Página"
+    },
+    {
+      "id": 86,
+      "front": "Estructura auxiliar que permite localizar filas mediante sus claves sin recorrer necesariamente todas las páginas de una tabla.",
+      "back": "Índice"
+    },
+    {
+      "id": 87,
+      "front": "Estructura de índice que mantiene claves ordenadas en un árbol multivía equilibrado cuyas hojas facilitan el recorrido de rangos de valores.",
+      "back": "Índice B+"
+    },
+    {
+      "id": 88,
+      "front": "Tipo de índice que aplica una función de dispersión a las claves y resulta especialmente adecuado para búsquedas por igualdad.",
+      "back": "Índice hash"
+    },
+    {
+      "id": 89,
+      "front": "Tipo de índice que representa la pertenencia de filas a determinados valores mediante vectores de bits, útil en determinados análisis.",
+      "back": "Índice bitmap"
+    },
+    {
+      "id": 90,
+      "front": "Estructura de almacenamiento que acumula escrituras en memoria y las vuelca en archivos ordenados que posteriormente se fusionan mediante compactación.",
+      "back": "Árbol LSM"
+    },
+    {
+      "id": 91,
+      "front": "Estructura probabilística que permite descartar con certeza la ausencia de elementos y que puede producir falsos positivos, pero no falsos negativos en su uso estándar.",
+      "back": "Filtro de Bloom"
+    },
+    {
+      "id": 92,
+      "front": "Técnica que divide horizontalmente los datos de una base de datos entre diferentes nodos de almacenamiento o servidores.",
+      "back": "Sharding"
+    },
+    {
+      "id": 93,
+      "front": "Técnica que mantiene copias de los datos en varios nodos para mejorar disponibilidad, tolerancia a fallos o capacidad de lectura.",
+      "back": "Replicación"
+    },
+    {
+      "id": 94,
+      "front": "Capacidad de ampliar un sistema incorporando más servidores o nodos que colaboran en el procesamiento o almacenamiento.",
+      "back": "Escalabilidad horizontal"
+    },
+    {
+      "id": 95,
+      "front": "Capacidad de ampliar un sistema aumentando la memoria, capacidad de procesamiento u otros recursos de un servidor existente.",
+      "back": "Escalabilidad vertical"
+    },
+    {
+      "id": 96,
+      "front": "Teorema que establece que ante una partición de red un sistema distribuido no puede garantizar simultáneamente consistencia linealizable y disponibilidad.",
+      "back": "Teorema CAP"
+    },
+    {
+      "id": 97,
+      "front": "Modelo en el que, si no se producen nuevas actualizaciones, las réplicas acabarán convergiendo hacia el mismo valor.",
+      "back": "Consistencia eventual"
+    },
+    {
+      "id": 98,
+      "front": "Modelo de sistemas distribuidos que prioriza disponibilidad básica, estado flexible y consistencia eventual frente a garantías ACID estrictas en determinados usos.",
+      "back": "BASE"
+    },
+    {
+      "id": 99,
+      "front": "Número mínimo de réplicas cuya participación o confirmación se requiere para completar una operación de lectura o escritura distribuida.",
+      "back": "Cuórum"
+    },
+    {
+      "id": 100,
+      "front": "Protocolo distribuido de confirmación en el que un coordinador solicita primero la preparación de los participantes y después comunica la decisión de confirmar o abortar.",
+      "back": "Confirmación en dos fases (2PC)"
+    }
+  ]
+}
