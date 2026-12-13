@@ -5,6 +5,7 @@ import sys
 from pathlib import Path
 
 from .marcado_resumenes import texto_visible
+from .validar_flashcards import leer_mazos
 from .programa import (
     CARPETAS_BLOQUES, ROMANOS, TEMAS_POR_BLOQUE,
     PRACTICE_COUNT, PREGUNTAS_SUPUESTO,
@@ -161,6 +162,7 @@ def validar(raiz=ROOT):
         comprobar(enunciado, lambda: validar_supuesto(leer(enunciado), leer(solucion), n))
     comprobar("Supuestos", lambda: rutas_iguales(
         esperados_supuestos, set(practico.glob("supuesto-*.md"))))
+    comprobar("Flashcards", lambda: leer_mazos(raiz))
     return errores
 
 
@@ -171,7 +173,7 @@ def main():
         return 1
     total = sum(TEMAS_POR_BLOQUE)
     print(f"Fuentes validadas: {total} apuntes, {total} tests, {total} fichas "
-          f"y {PRACTICE_COUNT} supuestos con sus claves.")
+          f"{total} mazos de flashcards y {PRACTICE_COUNT} supuestos con sus claves.")
     return 0
 
 
