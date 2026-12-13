@@ -44,13 +44,13 @@
     },
     {
       "id": 9,
-      "front": "Parte de la Constitución que comprende el título preliminar y el título I, relativos a principios y derechos.",
-      "back": "Parte dogmática"
+      "front": "Título constitucional que regula la organización y el ejercicio de la potestad jurisdiccional en los artículos 117 a 127.",
+      "back": "Título VI (Poder Judicial)"
     },
     {
       "id": 10,
-      "front": "Parte de la Constitución comprendida entre los títulos II y IX que regula las instituciones del Estado.",
-      "back": "Parte orgánica"
+      "front": "Título constitucional que regula los municipios, provincias y comunidades autónomas, comprendiendo los artículos 137 a 158.",
+      "back": "Título VIII (Organización territorial del Estado)"
     },
     {
       "id": 11,
@@ -444,8 +444,8 @@
     },
     {
       "id": 89,
-      "front": "Tipo de norma que debe resolver las abdicaciones, renuncias y dudas de hecho o de derecho en la sucesión a la Corona conforme al artículo 57.5 CE.",
-      "back": "Ley orgánica"
+      "front": "Precepto constitucional que reserva a una ley orgánica la resolución de abdicaciones, renuncias y dudas en la sucesión a la Corona.",
+      "back": "Artículo 57.5 CE"
     },
     {
       "id": 90,
