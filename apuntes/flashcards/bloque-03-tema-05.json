@@ -1,0 +1,506 @@
+{
+  "id": "III.5",
+  "title": "Arquitectura Java EE/Jakarta EE y plataforma.NET: componentes, persistencia y seguridad. Características, elementos, lenguajes y funciones en ambos entornos. Desarrollo de interfaces.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Edición de Java que proporciona el núcleo del lenguaje y las bibliotecas estándar para aplicaciones de propósito general.",
+      "back": "Java SE"
+    },
+    {
+      "id": 2,
+      "front": "Plataforma empresarial de especificaciones Java mantenida por la Fundación Eclipse tras la transferencia de Java EE.",
+      "back": "Jakarta EE"
+    },
+    {
+      "id": 3,
+      "front": "Conjunto de herramientas Java que incluye compilador, utilidades de desarrollo y entorno de ejecución.",
+      "back": "JDK"
+    },
+    {
+      "id": 4,
+      "front": "Máquina virtual que ejecuta bytecode de Java y administra los recursos del programa.",
+      "back": "JVM"
+    },
+    {
+      "id": 5,
+      "front": "Comando del JDK que traduce archivos de código fuente Java en archivos de clases.",
+      "back": "javac"
+    },
+    {
+      "id": 6,
+      "front": "Formato basado en ZIP que agrupa clases compiladas y recursos de una biblioteca Java.",
+      "back": "JAR"
+    },
+    {
+      "id": 7,
+      "front": "Formato de empaquetado para desplegar una aplicación web Java en un contenedor.",
+      "back": "WAR"
+    },
+    {
+      "id": 8,
+      "front": "Formato de empaquetado empresarial que agrupa módulos web, de negocio y otros recursos Java.",
+      "back": "EAR"
+    },
+    {
+      "id": 9,
+      "front": "Herramienta de construcción Java que declara dependencias y fases del ciclo de vida mediante pom.xml.",
+      "back": "Maven"
+    },
+    {
+      "id": 10,
+      "front": "Herramienta de construcción que declara tareas y dependencias mediante scripts Kotlin o Groovy.",
+      "back": "Gradle"
+    },
+    {
+      "id": 11,
+      "front": "Archivo XML que declara las dependencias, plugins y metadatos de un proyecto Maven.",
+      "back": "pom.xml"
+    },
+    {
+      "id": 12,
+      "front": "Archivo fuente que declara dependencias, paquetes exportados y nombre de un módulo Java.",
+      "back": "module-info.java"
+    },
+    {
+      "id": 13,
+      "front": "Interfaz Java que representa una secuencia ordenada de elementos con acceso por posición.",
+      "back": "List"
+    },
+    {
+      "id": 14,
+      "front": "Implementación de lista Java que almacena sus elementos en un array redimensionable.",
+      "back": "ArrayList"
+    },
+    {
+      "id": 15,
+      "front": "Interfaz Java que representa una colección que no admite elementos duplicados.",
+      "back": "Set"
+    },
+    {
+      "id": 16,
+      "front": "Implementación de mapa Java basada en dispersión que no garantiza el orden de iteración.",
+      "back": "HashMap"
+    },
+    {
+      "id": 17,
+      "front": "Implementación de mapa Java que mantiene las claves ordenadas mediante un árbol rojinegro.",
+      "back": "TreeMap"
+    },
+    {
+      "id": 18,
+      "front": "API Java que permite encadenar operaciones declarativas sobre secuencias de elementos.",
+      "back": "Stream API"
+    },
+    {
+      "id": 19,
+      "front": "Método de Stream que aplica una función de transformación a cada elemento de la secuencia.",
+      "back": "map"
+    },
+    {
+      "id": 20,
+      "front": "Método de Stream que conserva únicamente los elementos que satisfacen un predicado.",
+      "back": "filter"
+    },
+    {
+      "id": 21,
+      "front": "Clase Java que representa un valor que puede estar presente o ausente sin usar directamente null.",
+      "back": "Optional"
+    },
+    {
+      "id": 22,
+      "front": "Interfaz que administra la ejecución de tareas Java y permite obtener objetos Future.",
+      "back": "ExecutorService"
+    },
+    {
+      "id": 23,
+      "front": "Clase Java que permite combinar y encadenar resultados de cálculos asíncronos.",
+      "back": "CompletableFuture"
+    },
+    {
+      "id": 24,
+      "front": "Servidor de aplicaciones de código abierto de Red Hat que implementa especificaciones Jakarta EE.",
+      "back": "WildFly"
+    },
+    {
+      "id": 25,
+      "front": "Contenedor de servlets y aplicaciones web Java mantenido por la Fundación Apache.",
+      "back": "Apache Tomcat"
+    },
+    {
+      "id": 26,
+      "front": "Servidor de aplicaciones que constituye la implementación de referencia de Jakarta EE.",
+      "back": "Eclipse GlassFish"
+    },
+    {
+      "id": 27,
+      "front": "Especificación Jakarta que administra ámbitos de vida de objetos e inyección de dependencias.",
+      "back": "CDI"
+    },
+    {
+      "id": 28,
+      "front": "Anotación CDI que solicita al contenedor proporcionar automáticamente una dependencia.",
+      "back": "@Inject"
+    },
+    {
+      "id": 29,
+      "front": "Componente empresarial Java que encapsula lógica de negocio con servicios administrados de seguridad y transacciones.",
+      "back": "Enterprise Bean (EJB)"
+    },
+    {
+      "id": 30,
+      "front": "Bean de sesión que no conserva estado conversacional de un cliente entre invocaciones.",
+      "back": "Stateless Session Bean"
+    },
+    {
+      "id": 31,
+      "front": "API estándar Java para conectar con bases de datos y ejecutar sentencias SQL.",
+      "back": "JDBC"
+    },
+    {
+      "id": 32,
+      "front": "Interfaz JDBC que representa una sesión de comunicación establecida con una base de datos.",
+      "back": "Connection"
+    },
+    {
+      "id": 33,
+      "front": "Interfaz JDBC que representa una sentencia SQL con parámetros asignados separadamente.",
+      "back": "PreparedStatement"
+    },
+    {
+      "id": 34,
+      "front": "Interfaz JDBC que permite recorrer filas devueltas por una consulta y recuperar sus columnas.",
+      "back": "ResultSet"
+    },
+    {
+      "id": 35,
+      "front": "Método JDBC empleado para ejecutar una consulta que devuelve un conjunto de resultados.",
+      "back": "executeQuery()"
+    },
+    {
+      "id": 36,
+      "front": "Método JDBC que ejecuta modificaciones SQL y devuelve el número de filas afectadas.",
+      "back": "executeUpdate()"
+    },
+    {
+      "id": 37,
+      "front": "Interfaz JDBC que permite obtener conexiones y facilita su gestión mediante mecanismos como pools.",
+      "back": "DataSource"
+    },
+    {
+      "id": 38,
+      "front": "Especificación Jakarta que permite mapear objetos persistentes a estructuras de bases de datos relacionales.",
+      "back": "Jakarta Persistence (JPA)"
+    },
+    {
+      "id": 39,
+      "front": "Proveedor ORM Java que implementa JPA y ofrece capacidades adicionales de persistencia.",
+      "back": "Hibernate"
+    },
+    {
+      "id": 40,
+      "front": "Anotación JPA que identifica una clase cuyos objetos pueden almacenarse como entidades persistentes.",
+      "back": "@Entity"
+    },
+    {
+      "id": 41,
+      "front": "Anotación JPA que identifica el atributo o propiedad que constituye la clave de una entidad.",
+      "back": "@Id"
+    },
+    {
+      "id": 42,
+      "front": "Anotación JPA que permite generar valores de clave primaria mediante una estrategia configurada.",
+      "back": "@GeneratedValue"
+    },
+    {
+      "id": 43,
+      "front": "Anotación JPA que especifica la tabla relacional asociada a una clase de entidad.",
+      "back": "@Table"
+    },
+    {
+      "id": 44,
+      "front": "Anotación JPA que representa una relación desde varias entidades hacia una misma entidad.",
+      "back": "@ManyToOne"
+    },
+    {
+      "id": 45,
+      "front": "Anotación JPA que representa una asociación desde una entidad hacia una colección de entidades.",
+      "back": "@OneToMany"
+    },
+    {
+      "id": 46,
+      "front": "Atributo de anotaciones JPA que identifica la propiedad propietaria de una relación bidireccional.",
+      "back": "mappedBy"
+    },
+    {
+      "id": 47,
+      "front": "Estrategia de carga que aplaza la recuperación de una asociación persistente hasta su utilización cuando es posible.",
+      "back": "LAZY"
+    },
+    {
+      "id": 48,
+      "front": "Interfaz JPA que administra entidades y su contexto mediante operaciones como persist, find y merge.",
+      "back": "EntityManager"
+    },
+    {
+      "id": 49,
+      "front": "Lenguaje de consultas JPA que opera sobre entidades y atributos en lugar de directamente sobre tablas.",
+      "back": "JPQL"
+    },
+    {
+      "id": 50,
+      "front": "Archivo XML JPA que declara unidades de persistencia y sus propiedades de configuración.",
+      "back": "persistence.xml"
+    },
+    {
+      "id": 51,
+      "front": "Especificación Jakarta que coordina transacciones administradas, incluso entre diferentes recursos compatibles.",
+      "back": "Jakarta Transactions (JTA)"
+    },
+    {
+      "id": 52,
+      "front": "Componente Java que recibe peticiones y genera respuestas HTTP dentro de un contenedor web.",
+      "back": "Servlet"
+    },
+    {
+      "id": 53,
+      "front": "Método de HttpServlet que normalmente se invoca para procesar peticiones HTTP GET.",
+      "back": "doGet()"
+    },
+    {
+      "id": 54,
+      "front": "Componente web Java que intercepta peticiones y respuestas para aplicar operaciones transversales.",
+      "back": "Filter"
+    },
+    {
+      "id": 55,
+      "front": "Interfaz Jakarta Servlet que representa una sesión y permite conservar atributos entre peticiones.",
+      "back": "HttpSession"
+    },
+    {
+      "id": 56,
+      "front": "Tecnología Java de plantillas de páginas dinámicas que se traducen a servlets.",
+      "back": "JSP"
+    },
+    {
+      "id": 57,
+      "front": "Biblioteca estándar de etiquetas JSP con operaciones de iteración y control de flujo.",
+      "back": "JSTL"
+    },
+    {
+      "id": 58,
+      "front": "Lenguaje de expresiones Jakarta para acceder de forma compacta a propiedades y otros valores.",
+      "back": "Expression Language (EL)"
+    },
+    {
+      "id": 59,
+      "front": "Framework Jakarta de interfaces web basado en componentes de servidor y un ciclo de vida de vistas.",
+      "back": "Jakarta Faces (JSF)"
+    },
+    {
+      "id": 60,
+      "front": "Especificación Jakarta para implementar servicios web REST mediante anotaciones Java.",
+      "back": "Jakarta REST (JAX-RS)"
+    },
+    {
+      "id": 61,
+      "front": "Anotación Jakarta REST que define la ruta relativa de un recurso o método.",
+      "back": "@Path"
+    },
+    {
+      "id": 62,
+      "front": "Anotación Jakarta REST que indica los tipos de contenido que puede generar una operación.",
+      "back": "@Produces"
+    },
+    {
+      "id": 63,
+      "front": "Especificación Java que permite convertir objetos a documentos XML y reconstruirlos a partir de ellos.",
+      "back": "Jakarta XML Binding (JAXB)"
+    },
+    {
+      "id": 64,
+      "front": "Biblioteca Java de interfaces gráficas de escritorio con componentes JFrame, JPanel y JButton.",
+      "back": "Swing"
+    },
+    {
+      "id": 65,
+      "front": "Toolkit gráfico Java que permite declarar interfaces mediante FXML y utilizar propiedades enlazadas.",
+      "back": "JavaFX"
+    },
+    {
+      "id": 66,
+      "front": "Especificación Jakarta para declarar restricciones de datos mediante anotaciones como NotNull y Size.",
+      "back": "Jakarta Bean Validation"
+    },
+    {
+      "id": 67,
+      "front": "Anotación Jakarta que declara los roles autorizados para acceder a un componente o método.",
+      "back": "@RolesAllowed"
+    },
+    {
+      "id": 68,
+      "front": "Especificación Jakarta para intercambiar mensajes asíncronos mediante colas y temas.",
+      "back": "Jakarta Messaging (JMS)"
+    },
+    {
+      "id": 69,
+      "front": "Plataforma Microsoft de lenguajes, bibliotecas y entorno de ejecución administrado para aplicaciones.",
+      "back": ".NET"
+    },
+    {
+      "id": 70,
+      "front": "Especificación normalizada que define infraestructura común de ejecución, tipos y metadatos en .NET.",
+      "back": "Common Language Infrastructure (CLI)"
+    },
+    {
+      "id": 71,
+      "front": "Entorno de ejecución de .NET que administra código, memoria, tipos y excepciones.",
+      "back": "CLR"
+    },
+    {
+      "id": 72,
+      "front": "Lenguaje intermedio independiente del procesador al que suelen compilarse los lenguajes administrados .NET.",
+      "back": "CIL"
+    },
+    {
+      "id": 73,
+      "front": "Sistema de tipos común que define la representación y uso de tipos en lenguajes compatibles con .NET.",
+      "back": "CTS"
+    },
+    {
+      "id": 74,
+      "front": "Subconjunto de reglas que favorece la interoperabilidad de componentes escritos en diferentes lenguajes .NET.",
+      "back": "CLS"
+    },
+    {
+      "id": 75,
+      "front": "Unidad de despliegue .NET que contiene código, metadatos y un manifiesto de identificación.",
+      "back": "Ensamblado (assembly)"
+    },
+    {
+      "id": 76,
+      "front": "Gestor de paquetes de .NET que permite distribuir bibliotecas y resolver dependencias.",
+      "back": "NuGet"
+    },
+    {
+      "id": 77,
+      "front": "Comando de la CLI .NET que compila un proyecto o solución y sus dependencias.",
+      "back": "dotnet build"
+    },
+    {
+      "id": 78,
+      "front": "Lenguaje funcional integrado en .NET basado en la familia de lenguajes ML.",
+      "back": "F#"
+    },
+    {
+      "id": 79,
+      "front": "Tecnología .NET que integra operaciones de consulta sobre colecciones y otras fuentes de datos en el lenguaje.",
+      "back": "LINQ"
+    },
+    {
+      "id": 80,
+      "front": "Tipo C# que representa referencias seguras a métodos con firmas compatibles.",
+      "back": "Delegado"
+    },
+    {
+      "id": 81,
+      "front": "Palabras reservadas C# para declarar métodos asíncronos y esperar resultados sin bloquear necesariamente el hilo.",
+      "back": "async / await"
+    },
+    {
+      "id": 82,
+      "front": "Framework multiplataforma .NET para construir aplicaciones web y APIs HTTP.",
+      "back": "ASP.NET Core"
+    },
+    {
+      "id": 83,
+      "front": "Servidor web multiplataforma integrado habitualmente en aplicaciones ASP.NET Core.",
+      "back": "Kestrel"
+    },
+    {
+      "id": 84,
+      "front": "Componente del pipeline HTTP que puede procesar la petición, invocar el siguiente componente o finalizar la respuesta.",
+      "back": "Middleware"
+    },
+    {
+      "id": 85,
+      "front": "Tecnología de acceso a datos .NET que ofrece conexiones, comandos, lectores y conjuntos de datos.",
+      "back": "ADO.NET"
+    },
+    {
+      "id": 86,
+      "front": "Objeto ADO.NET de acceso conectado que permite leer secuencialmente los resultados de una consulta.",
+      "back": "DataReader"
+    },
+    {
+      "id": 87,
+      "front": "Objeto ADO.NET que representa en memoria tablas, relaciones y restricciones y permite acceso desconectado.",
+      "back": "DataSet"
+    },
+    {
+      "id": 88,
+      "front": "ORM multiplataforma Microsoft para persistir entidades .NET y consultar mediante LINQ.",
+      "back": "Entity Framework Core"
+    },
+    {
+      "id": 89,
+      "front": "Clase EF Core que representa una sesión de trabajo y permite consultar y guardar entidades.",
+      "back": "DbContext"
+    },
+    {
+      "id": 90,
+      "front": "Tipo EF Core que representa un conjunto de entidades de un tipo determinado.",
+      "back": "DbSet<T>"
+    },
+    {
+      "id": 91,
+      "front": "Método EF Core que aplica a la base de datos las modificaciones registradas por el contexto.",
+      "back": "SaveChanges()"
+    },
+    {
+      "id": 92,
+      "front": "Mecanismo EF Core que genera cambios de esquema versionados para sincronizar la base de datos con el modelo.",
+      "back": "Migraciones"
+    },
+    {
+      "id": 93,
+      "front": "Tecnología ASP.NET que combina marcado HTML con expresiones C# mediante una sintaxis basada en arroba.",
+      "back": "Razor"
+    },
+    {
+      "id": 94,
+      "front": "Framework .NET de interfaces web basadas en componentes escritos con C# y Razor.",
+      "back": "Blazor"
+    },
+    {
+      "id": 95,
+      "front": "Framework gráfico Windows que utiliza XAML y ofrece enlace avanzado de datos.",
+      "back": "WPF"
+    },
+    {
+      "id": 96,
+      "front": "Framework Microsoft para desarrollar aplicaciones nativas móviles y de escritorio utilizando .NET.",
+      "back": ".NET MAUI"
+    },
+    {
+      "id": 97,
+      "front": "Framework ASP.NET Core que proporciona gestión de usuarios, contraseñas y roles.",
+      "back": "ASP.NET Core Identity"
+    },
+    {
+      "id": 98,
+      "front": "Atributo ASP.NET Core que exige autenticación y permite aplicar restricciones de autorización.",
+      "back": "[Authorize]"
+    },
+    {
+      "id": 99,
+      "front": "Componente ASP.NET Core que permite proteger datos mediante servicios criptográficos y gestión de claves.",
+      "back": "Data Protection API"
+    },
+    {
+      "id": 100,
+      "front": "Archivo JSON habitual de ASP.NET Core que contiene parámetros de configuración de la aplicación.",
+      "back": "appsettings.json"
+    }
+  ]
+}
