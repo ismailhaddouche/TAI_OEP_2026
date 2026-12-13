@@ -119,7 +119,7 @@
     },
     {
       "id": 24,
-      "front": "Tecnología de impresión electrofotográfica que utiliza un haz de luz para generar una imagen latente sobre un tambor fotosensible y transferir tóner.",
+      "front": "Tecnología electrofotográfica que barre el tambor fotosensible mediante un haz láser para formar una imagen latente y transferir tóner al soporte.",
       "back": "Impresión láser"
     },
     {
@@ -179,7 +179,7 @@
     },
     {
       "id": 36,
-      "front": "Característica de una impresora que permite imprimir automáticamente en ambas caras de una hoja de papel.",
+      "front": "Característica de una impresora que permite imprimir en las dos caras de una hoja, mediante inversión manual o automática del papel.",
       "back": "Dúplex"
     },
     {
@@ -259,7 +259,7 @@
     },
     {
       "id": 52,
-      "front": "Familia de soportes de almacenamiento óptico que utiliza un láser para leer o escribir datos y cuya capacidad típica es de 700 MB.",
+      "front": "Soporte óptico cuya variante CD-ROM se utiliza para almacenar datos y cuya capacidad típica es de 700 MB.",
       "back": "CD"
     },
     {
@@ -379,7 +379,7 @@
     },
     {
       "id": 76,
-      "front": "Unidad que indica cuántas veces por segundo puede actualizarse la imagen de una pantalla.",
+      "front": "Unidad de frecuencia equivalente a un ciclo por segundo, utilizada para medir la frecuencia de refresco de una pantalla.",
       "back": "Hercio (Hz)"
     },
     {
