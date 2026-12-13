@@ -204,13 +204,13 @@
     },
     {
       "id": 41,
-      "front": "Trama de HTTP/2 utilizada para intercambiar parámetros de funcionamiento de una conexión entre sus extremos.",
-      "back": "SETTINGS"
+      "front": "Código de estado HTTP que indica que una petición ha sido procesada correctamente y que es habitual en respuestas satisfactorias a GET.",
+      "back": "200 OK"
     },
     {
       "id": 42,
-      "front": "Trama de HTTP/2 que permite terminar inmediatamente un flujo individual sin cerrar necesariamente toda la conexión.",
-      "back": "RST_STREAM"
+      "front": "Código HTTP que indica que el servidor no encuentra el recurso solicitado o no desea revelar su existencia.",
+      "back": "404 Not Found"
     },
     {
       "id": 43,
@@ -249,8 +249,8 @@
     },
     {
       "id": 50,
-      "front": "Método WebDAV que permite consultar propiedades asociadas a uno o varios recursos.",
-      "back": "PROPFIND"
+      "front": "Código HTTP que indica que la petición se ha entendido, pero el servidor se niega a satisfacerla.",
+      "back": "403 Forbidden"
     },
     {
       "id": 51,
@@ -259,8 +259,8 @@
     },
     {
       "id": 52,
-      "front": "Código HTTP que indica que el servidor acepta cambiar el protocolo utilizado en una conexión HTTP/1.1.",
-      "back": "101 Switching Protocols"
+      "front": "Código HTTP que indica que el recurso se ha trasladado de forma permanente a otra URI comunicada habitualmente mediante Location.",
+      "back": "301 Moved Permanently"
     },
     {
       "id": 53,
@@ -454,8 +454,8 @@
     },
     {
       "id": 91,
-      "front": "Extensión TLS que permite intercambiar contribuciones criptográficas necesarias para establecer claves compartidas.",
-      "back": "key_share"
+      "front": "Código HTTP que indica que el servidor encontró una condición inesperada que le impidió completar la solicitud.",
+      "back": "500 Internal Server Error"
     },
     {
       "id": 92,
