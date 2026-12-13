@@ -1,0 +1,506 @@
+{
+  "id": "IV.4",
+  "title": "Administración de redes de área local. Gestión de usuarios. Gestión de dispositivos. Monitorización y control de tráfico.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Modelo de gestión de redes que distingue cinco áreas funcionales: fallos, configuración, contabilidad, rendimiento y seguridad.",
+      "back": "FCAPS"
+    },
+    {
+      "id": 2,
+      "front": "Dirección del siguiente salto utilizado por un equipo para enviar paquetes hacia destinos sin una ruta más específica.",
+      "back": "Puerta de enlace predeterminada"
+    },
+    {
+      "id": 3,
+      "front": "Protocolo que permite asignar automáticamente direcciones IP y otros parámetros de configuración a los equipos de una red.",
+      "back": "DHCP"
+    },
+    {
+      "id": 4,
+      "front": "Secuencia de cuatro mensajes de DHCPv4 utilizada habitualmente para obtener una nueva concesión de dirección IP.",
+      "back": "DORA"
+    },
+    {
+      "id": 5,
+      "front": "Mensaje inicial de DHCPv4 que permite a un cliente localizar servidores disponibles en la red.",
+      "back": "DHCPDISCOVER"
+    },
+    {
+      "id": 6,
+      "front": "Mensaje DHCPv4 mediante el cual un servidor propone una dirección IP y otros parámetros al cliente.",
+      "back": "DHCPOFFER"
+    },
+    {
+      "id": 7,
+      "front": "Mensaje DHCPv4 que permite al cliente solicitar la configuración ofrecida por un servidor.",
+      "back": "DHCPREQUEST"
+    },
+    {
+      "id": 8,
+      "front": "Mensaje DHCPv4 que confirma la concesión y comunica los parámetros definitivos al cliente.",
+      "back": "DHCPACK"
+    },
+    {
+      "id": 9,
+      "front": "Asignación DHCP que vincula una dirección IP concreta con la identidad de un cliente determinado.",
+      "back": "Reserva"
+    },
+    {
+      "id": 10,
+      "front": "Componente que reenvía mensajes DHCP entre clientes y servidores situados en subredes distintas.",
+      "back": "DHCP relay"
+    },
+    {
+      "id": 11,
+      "front": "Puerto UDP habitual en el que escucha el servidor DHCPv4 para recibir mensajes de los clientes.",
+      "back": "67"
+    },
+    {
+      "id": 12,
+      "front": "Puerto UDP habitual utilizado por los clientes DHCPv4 para recibir las respuestas del servidor.",
+      "back": "68"
+    },
+    {
+      "id": 13,
+      "front": "Opción DHCPv4 que comunica a los clientes la dirección de los routers o puertas de enlace de su subred.",
+      "back": "Opción 3"
+    },
+    {
+      "id": 14,
+      "front": "Opción DHCPv4 utilizada para proporcionar las direcciones de los servidores de resolución de nombres a los clientes.",
+      "back": "Opción 6"
+    },
+    {
+      "id": 15,
+      "front": "Sistema distribuido y jerárquico que permite resolver nombres de dominio y consultar diferentes tipos de información asociados a ellos.",
+      "back": "DNS"
+    },
+    {
+      "id": 16,
+      "front": "Servidor DNS que obtiene las respuestas solicitadas en nombre de los clientes y puede mantenerlas temporalmente en caché.",
+      "back": "Servidor recursivo"
+    },
+    {
+      "id": 17,
+      "front": "Servidor DNS que proporciona respuestas basadas en los datos de las zonas bajo su autoridad.",
+      "back": "Servidor autoritativo"
+    },
+    {
+      "id": 18,
+      "front": "Registro DNS que asocia un nombre de dominio con una dirección IPv6.",
+      "back": "AAAA"
+    },
+    {
+      "id": 19,
+      "front": "Registro DNS que permite resolver una dirección IP en un nombre mediante una consulta inversa.",
+      "back": "PTR"
+    },
+    {
+      "id": 20,
+      "front": "Registro DNS que identifica un nombre como alias de otro nombre canónico.",
+      "back": "CNAME"
+    },
+    {
+      "id": 21,
+      "front": "Registro DNS que contiene información administrativa de una zona, incluido su número de serie y parámetros de actualización.",
+      "back": "SOA"
+    },
+    {
+      "id": 22,
+      "front": "Registro DNS que permite localizar servidores de un servicio determinado e indicar prioridades, pesos y puertos.",
+      "back": "SRV"
+    },
+    {
+      "id": 23,
+      "front": "Protocolo de sincronización de relojes de sistemas conectados a una red que utiliza habitualmente el puerto UDP 123.",
+      "back": "NTP"
+    },
+    {
+      "id": 24,
+      "front": "Protocolo de compartición de archivos e impresoras utilizado por Windows y Samba, normalmente mediante TCP 445.",
+      "back": "SMB"
+    },
+    {
+      "id": 25,
+      "front": "Protocolo de acceso a sistemas de archivos remotos habitual en entornos Unix y Linux, cuya versión 4 utiliza normalmente TCP 2049.",
+      "back": "NFS"
+    },
+    {
+      "id": 26,
+      "front": "Servicio de directorio de Microsoft que administra identidades, grupos, equipos y recursos dentro de dominios.",
+      "back": "Active Directory Domain Services"
+    },
+    {
+      "id": 27,
+      "front": "Conjunto de dominios de Active Directory que comparten un esquema y una configuración común y constituye una frontera de seguridad.",
+      "back": "Bosque"
+    },
+    {
+      "id": 28,
+      "front": "Agrupación jerárquica de dominios de Active Directory cuyos nombres DNS forman un espacio de nombres contiguo.",
+      "back": "Árbol"
+    },
+    {
+      "id": 29,
+      "front": "Contenedor lógico de Active Directory utilizado para agrupar objetos, delegar administración y aplicar directivas.",
+      "back": "Unidad organizativa (OU)"
+    },
+    {
+      "id": 30,
+      "front": "Servidor que almacena una réplica del directorio y proporciona servicios de autenticación y administración de un dominio de AD DS.",
+      "back": "Controlador de dominio (DC)"
+    },
+    {
+      "id": 31,
+      "front": "Componente de Active Directory que permite buscar objetos de todo el bosque mediante un conjunto parcial de sus atributos.",
+      "back": "Catálogo global"
+    },
+    {
+      "id": 32,
+      "front": "Rol FSMO de ámbito de bosque que controla las modificaciones del esquema de Active Directory.",
+      "back": "Schema Master"
+    },
+    {
+      "id": 33,
+      "front": "Rol FSMO de ámbito de bosque que controla la incorporación y retirada de dominios.",
+      "back": "Domain Naming Master"
+    },
+    {
+      "id": 34,
+      "front": "Rol FSMO de ámbito de dominio que distribuye bloques de identificadores relativos entre controladores.",
+      "back": "RID Master"
+    },
+    {
+      "id": 35,
+      "front": "Rol FSMO de Active Directory relacionado con la sincronización horaria, cambios de contraseñas y funciones de compatibilidad.",
+      "back": "PDC Emulator"
+    },
+    {
+      "id": 36,
+      "front": "Rol FSMO de dominio que se ocupa de actualizar determinadas referencias a objetos situados en otros dominios.",
+      "back": "Infrastructure Master"
+    },
+    {
+      "id": 37,
+      "front": "Comando de Windows utilizado para comprobar el estado y funcionamiento de los controladores de dominio.",
+      "back": "dcdiag"
+    },
+    {
+      "id": 38,
+      "front": "Comando que presenta un resumen del estado de replicación entre los controladores de dominio de Active Directory.",
+      "back": "repadmin /replsummary"
+    },
+    {
+      "id": 39,
+      "front": "Componente de Unix/Linux que determina las fuentes de resolución de identidades y otros nombres utilizadas por las aplicaciones.",
+      "back": "NSS"
+    },
+    {
+      "id": 40,
+      "front": "Servicio de Linux que integra identidades remotas y proporciona mecanismos de caché para autenticación y consulta de usuarios.",
+      "back": "SSSD"
+    },
+    {
+      "id": 41,
+      "front": "Conjunto de programas que implementa servicios SMB y permite integrar equipos Unix/Linux con dominios Windows.",
+      "back": "Samba"
+    },
+    {
+      "id": 42,
+      "front": "Protocolo de acceso ligero a directorios que permite buscar y administrar entradas organizadas jerárquicamente.",
+      "back": "LDAP"
+    },
+    {
+      "id": 43,
+      "front": "Nombre completo que identifica de manera unívoca una entrada dentro del árbol de información de un directorio LDAP.",
+      "back": "Distinguished Name (DN)"
+    },
+    {
+      "id": 44,
+      "front": "Nombre que identifica una entrada LDAP de forma relativa a su entrada superior dentro del árbol.",
+      "back": "Relative Distinguished Name (RDN)"
+    },
+    {
+      "id": 45,
+      "front": "Atributo LDAP que determina las clases de objeto a las que pertenece una entrada y condiciona sus atributos permitidos.",
+      "back": "objectClass"
+    },
+    {
+      "id": 46,
+      "front": "Operación LDAP que permite establecer la identidad de autenticación de un cliente dentro de una conexión.",
+      "back": "Bind"
+    },
+    {
+      "id": 47,
+      "front": "Operación LDAP utilizada para recuperar entradas y atributos que cumplen determinados criterios de búsqueda.",
+      "back": "Search"
+    },
+    {
+      "id": 48,
+      "front": "Formato textual utilizado para representar entradas y modificaciones de directorios LDAP e intercambiar su información.",
+      "back": "LDIF"
+    },
+    {
+      "id": 49,
+      "front": "Herramienta de línea de comandos de OpenLDAP utilizada para buscar entradas y recuperar atributos de un directorio.",
+      "back": "ldapsearch"
+    },
+    {
+      "id": 50,
+      "front": "Estándar IEEE que proporciona control de acceso a una red mediante autenticación basada en puertos.",
+      "back": "IEEE 802.1X"
+    },
+    {
+      "id": 51,
+      "front": "Protocolo AAA empleado habitualmente para autenticar usuarios y dispositivos que solicitan acceso a redes mediante 802.1X.",
+      "back": "RADIUS"
+    },
+    {
+      "id": 52,
+      "front": "Protocolo utilizado para administrar el acceso de operadores a dispositivos de red y que separa autenticación, autorización y contabilidad.",
+      "back": "TACACS+"
+    },
+    {
+      "id": 53,
+      "front": "Protocolo de gestión de dispositivos de red que permite consultar y modificar configuraciones estructuradas, habitualmente mediante SSH.",
+      "back": "NETCONF"
+    },
+    {
+      "id": 54,
+      "front": "Protocolo de gestión que permite acceder mediante HTTP a datos de dispositivos definidos utilizando modelos YANG.",
+      "back": "RESTCONF"
+    },
+    {
+      "id": 55,
+      "front": "Lenguaje de modelado de datos que describe configuraciones y estados de dispositivos gestionados mediante NETCONF y RESTCONF.",
+      "back": "YANG"
+    },
+    {
+      "id": 56,
+      "front": "Mecanismo de segmentación lógica que permite definir dominios de difusión independientes sobre una infraestructura de conmutación compartida.",
+      "back": "VLAN"
+    },
+    {
+      "id": 57,
+      "front": "Protocolo de capa de enlace que evita bucles en redes de switches construyendo una topología lógica sin ciclos.",
+      "back": "STP"
+    },
+    {
+      "id": 58,
+      "front": "Versión de Spanning Tree que mejora la velocidad de convergencia después de cambios en la topología de red.",
+      "back": "RSTP"
+    },
+    {
+      "id": 59,
+      "front": "Protocolo que permite negociar la agrupación de varios enlaces físicos Ethernet en un enlace lógico.",
+      "back": "LACP"
+    },
+    {
+      "id": 60,
+      "front": "Función de un switch que permite restringir las direcciones MAC autorizadas a utilizar un puerto de acceso.",
+      "back": "Port security"
+    },
+    {
+      "id": 61,
+      "front": "Mecanismo de los switches que valida mensajes DHCP según la confianza asignada a los puertos para evitar servidores no autorizados.",
+      "back": "DHCP snooping"
+    },
+    {
+      "id": 62,
+      "front": "Función de seguridad de switches que verifica mensajes ARP utilizando asociaciones confiables entre direcciones IP y MAC.",
+      "back": "Dynamic ARP Inspection (DAI)"
+    },
+    {
+      "id": 63,
+      "front": "Función de switches Cisco que copia tráfico de determinados puertos o VLAN hacia un puerto destinado a monitorización.",
+      "back": "SPAN"
+    },
+    {
+      "id": 64,
+      "front": "Comando de Cisco IOS que permite consultar las VLAN configuradas y los puertos asignados a ellas.",
+      "back": "show vlan brief"
+    },
+    {
+      "id": 65,
+      "front": "Comando de Cisco IOS que permite consultar la tabla de direcciones MAC aprendidas por el switch.",
+      "back": "show mac address-table"
+    },
+    {
+      "id": 66,
+      "front": "Indicador que mide el tiempo que tarda una petición de red en llegar a su destino y regresar al origen.",
+      "back": "RTT"
+    },
+    {
+      "id": 67,
+      "front": "Indicador de comunicaciones que expresa la variación del retardo experimentado por los paquetes transmitidos.",
+      "back": "Jitter"
+    },
+    {
+      "id": 68,
+      "front": "Tasa efectiva de transferencia de información obtenida durante una comunicación, considerando el tráfico realmente transportado.",
+      "back": "Throughput"
+    },
+    {
+      "id": 69,
+      "front": "Tasa de transferencia de datos útiles de aplicación que excluye cabeceras y retransmisiones.",
+      "back": "Goodput"
+    },
+    {
+      "id": 70,
+      "front": "Protocolo de gestión que permite consultar objetos de dispositivos de red y recibir notificaciones mediante agentes.",
+      "back": "SNMP"
+    },
+    {
+      "id": 71,
+      "front": "Puerto UDP habitual utilizado por los agentes SNMP para recibir solicitudes de consulta y modificación de objetos.",
+      "back": "161"
+    },
+    {
+      "id": 72,
+      "front": "Puerto UDP habitual utilizado por gestores SNMP para recibir notificaciones de agentes como traps e informs.",
+      "back": "162"
+    },
+    {
+      "id": 73,
+      "front": "Estructura lógica que describe los objetos gestionables de un dispositivo y sus tipos mediante módulos de información de gestión.",
+      "back": "MIB"
+    },
+    {
+      "id": 74,
+      "front": "Identificador jerárquico numérico que distingue un objeto gestionado dentro del espacio de nombres utilizado por SNMP.",
+      "back": "OID"
+    },
+    {
+      "id": 75,
+      "front": "Operación SNMP que recupera el objeto siguiente en el orden lexicográfico del árbol de identificadores.",
+      "back": "GETNEXT"
+    },
+    {
+      "id": 76,
+      "front": "Operación introducida en SNMPv2 que permite recuperar varios sucesores lexicográficos en una sola petición.",
+      "back": "GETBULK"
+    },
+    {
+      "id": 77,
+      "front": "Notificación SNMP que envía un agente sin requerir una confirmación de recepción a nivel de aplicación.",
+      "back": "TRAP"
+    },
+    {
+      "id": 78,
+      "front": "Notificación SNMP que requiere una confirmación de recepción por parte del destinatario.",
+      "back": "INFORM"
+    },
+    {
+      "id": 79,
+      "front": "Nivel de seguridad USM de SNMPv3 que proporciona autenticación e integridad, pero no cifrado de los mensajes.",
+      "back": "authNoPriv"
+    },
+    {
+      "id": 80,
+      "front": "Nivel de seguridad USM de SNMPv3 que proporciona autenticación, integridad y privacidad mediante cifrado.",
+      "back": "authPriv"
+    },
+    {
+      "id": 81,
+      "front": "Tipo de dato SMIv2 que representa un contador de 64 bits que aumenta y vuelve a cero al desbordarse.",
+      "back": "Counter64"
+    },
+    {
+      "id": 82,
+      "front": "Tipo de dato SMIv2 que representa un intervalo temporal medido en centésimas de segundo.",
+      "back": "TimeTicks"
+    },
+    {
+      "id": 83,
+      "front": "Herramienta de Net-SNMP que recorre sucesivamente objetos gestionados mediante solicitudes GETNEXT.",
+      "back": "snmpwalk"
+    },
+    {
+      "id": 84,
+      "front": "Modelo de monitorización remota que amplía las capacidades de supervisión de segmentos de red mediante grupos de objetos gestionados.",
+      "back": "RMON"
+    },
+    {
+      "id": 85,
+      "front": "Protocolo y formato de registro de eventos cuya escala de severidad comprende ocho niveles numerados del cero al siete.",
+      "back": "Syslog"
+    },
+    {
+      "id": 86,
+      "front": "Nivel numérico de severidad de Syslog que corresponde a una situación de emergencia en la que el sistema resulta inutilizable.",
+      "back": "0 (Emergency)"
+    },
+    {
+      "id": 87,
+      "front": "Tecnología originada en Cisco que exporta información agregada sobre flujos de tráfico de red.",
+      "back": "NetFlow"
+    },
+    {
+      "id": 88,
+      "front": "Estándar IETF que permite exportar información sobre flujos de paquetes IP a sistemas de análisis.",
+      "back": "IPFIX"
+    },
+    {
+      "id": 89,
+      "front": "Tecnología de monitorización que utiliza muestras de paquetes y contadores de interfaces para analizar tráfico de red.",
+      "back": "sFlow"
+    },
+    {
+      "id": 90,
+      "front": "Plataforma de monitorización de código abierto que admite agentes, SNMP, comprobaciones y alertas de infraestructura.",
+      "back": "Zabbix"
+    },
+    {
+      "id": 91,
+      "front": "Sistema de monitorización que ejecuta comprobaciones de equipos y servicios y permite ampliar sus funciones mediante plugins.",
+      "back": "Nagios"
+    },
+    {
+      "id": 92,
+      "front": "Herramienta que permite a Nagios solicitar la ejecución de comprobaciones previamente definidas en equipos remotos.",
+      "back": "NRPE"
+    },
+    {
+      "id": 93,
+      "front": "Aplicación de código abierto utilizada para representar gráficamente y analizar series de métricas procedentes de diferentes fuentes.",
+      "back": "Grafana"
+    },
+    {
+      "id": 94,
+      "front": "Analizador gráfico de protocolos de red que permite examinar paquetes capturados y aplicar filtros de visualización.",
+      "back": "Wireshark"
+    },
+    {
+      "id": 95,
+      "front": "Herramienta de línea de comandos de Unix/Linux destinada a capturar y analizar paquetes de red.",
+      "back": "tcpdump"
+    },
+    {
+      "id": 96,
+      "front": "Técnica de calidad de servicio que limita una tasa de tráfico mediante el descarte o remarcado de paquetes excedentes.",
+      "back": "Traffic policing"
+    },
+    {
+      "id": 97,
+      "front": "Técnica de calidad de servicio que utiliza colas para retrasar tráfico y ajustar su tasa de transmisión.",
+      "back": "Traffic shaping"
+    },
+    {
+      "id": 98,
+      "front": "Herramienta que permite medir el rendimiento de transferencia entre extremos de una conexión de red TCP o UDP.",
+      "back": "iperf3"
+    },
+    {
+      "id": 99,
+      "front": "Comando de Unix/Linux utilizado para consultar servidores DNS y analizar las respuestas de resolución de nombres.",
+      "back": "dig"
+    },
+    {
+      "id": 100,
+      "front": "Cmdlet de PowerShell que permite comprobar la conectividad de red y probar el acceso a un puerto TCP de destino.",
+      "back": "Test-NetConnection"
+    }
+  ]
+}
