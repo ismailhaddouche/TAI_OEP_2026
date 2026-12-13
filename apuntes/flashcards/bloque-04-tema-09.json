@@ -19,7 +19,7 @@
     },
     {
       "id": 4,
-      "front": "Captura no autorizada de información transmitida a través de un medio de comunicación sin modificar necesariamente el tráfico.",
+      "front": "Obtención no autorizada de información transmitida a través de un medio de comunicación sin alterar deliberadamente el tráfico observado.",
       "back": "Escucha pasiva"
     },
     {
@@ -109,7 +109,7 @@
     },
     {
       "id": 22,
-      "front": "Tipo de cortafuegos que integra identificación de aplicaciones y otras capacidades avanzadas de inspección y control.",
+      "front": "Tipo de cortafuegos que incorpora identificación de aplicaciones y capacidades avanzadas de inspección y control que dependen del producto.",
       "back": "NGFW"
     },
     {
@@ -209,7 +209,7 @@
     },
     {
       "id": 42,
-      "front": "Modelo de control de acceso que verifica identidad y estado de los dispositivos antes de permitir su conexión a recursos de red.",
+      "front": "Conjunto de políticas y tecnologías que verifica identidades, permisos y, según la configuración, el estado de los dispositivos antes de autorizar su conexión a la red.",
       "back": "NAC"
     },
     {
@@ -304,7 +304,7 @@
     },
     {
       "id": 61,
-      "front": "Red lógica que proporciona conectividad protegida entre equipos o redes a través de una infraestructura de comunicaciones compartida.",
+      "front": "Red lógica privada creada sobre una infraestructura de comunicaciones compartida que puede incorporar mecanismos criptográficos para garantizar la protección de los datos.",
       "back": "VPN"
     },
     {
@@ -349,12 +349,12 @@
     },
     {
       "id": 70,
-      "front": "Protocolo IPsec con identificador IP 50 que puede proporcionar confidencialidad, integridad y autenticación de origen.",
+      "front": "Protocolo IPsec con identificador IP 50 que puede aportar confidencialidad, integridad, autenticación de origen y protección frente a repeticiones según la configuración.",
       "back": "ESP"
     },
     {
       "id": 71,
-      "front": "Modalidad de IPsec que mantiene la cabecera IP original y protege principalmente la carga transportada según el protocolo utilizado.",
+      "front": "Modo IPsec que conserva la cabecera IP original y protege principalmente la carga transportada, con diferencias de alcance entre AH y ESP.",
       "back": "Modo transporte"
     },
     {
@@ -364,7 +364,7 @@
     },
     {
       "id": 73,
-      "front": "Relación lógica unidireccional de IPsec que contiene los parámetros criptográficos y operativos necesarios para proteger el tráfico.",
+      "front": "Relación unidireccional de seguridad de IPsec que contiene los parámetros criptográficos y operativos necesarios para proteger el tráfico de una dirección.",
       "back": "Security Association (SA)"
     },
     {
