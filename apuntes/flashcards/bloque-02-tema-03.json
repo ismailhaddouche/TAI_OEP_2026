@@ -14,7 +14,7 @@
     },
     {
       "id": 3,
-      "front": "Estructura de datos multidimensional cuyos elementos se localizan mediante dos índices correspondientes a filas y columnas.",
+      "front": "Estructura bidimensional cuyos elementos se localizan mediante dos índices correspondientes a filas y columnas.",
       "back": "Matriz"
     },
     {
@@ -109,7 +109,7 @@
     },
     {
       "id": 22,
-      "front": "Árbol binario de búsqueda que organiza las claves de modo que las menores quedan en el subárbol izquierdo y las mayores en el derecho, según su política de duplicados.",
+      "front": "Árbol con hasta dos hijos por nodo que mantiene las claves menores a la izquierda y las mayores a la derecha, según su política de duplicados.",
       "back": "Árbol binario de búsqueda (BST)"
     },
     {
@@ -139,7 +139,7 @@
     },
     {
       "id": 28,
-      "front": "Árbol de búsqueda equilibrado de múltiples vías que mantiene varias claves en cada nodo y se utiliza para organizar índices en almacenamiento secundario.",
+      "front": "Estructura de búsqueda equilibrada de múltiples vías que admite varias claves por nodo y puede almacenar datos o referencias tanto en nodos internos como en hojas.",
       "back": "Árbol B"
     },
     {
@@ -324,7 +324,7 @@
     },
     {
       "id": 65,
-      "front": "Orden de complejidad de un algoritmo que reduce el espacio de búsqueda a la mitad en cada paso, como la búsqueda binaria.",
+      "front": "Cota asintótica de tiempo de una búsqueda que realiza una cantidad constante de trabajo por iteración y reduce el espacio pendiente a la mitad.",
       "back": "O(log n)"
     },
     {
@@ -424,7 +424,7 @@
     },
     {
       "id": 85,
-      "front": "Algoritmo de programación dinámica que calcula las distancias mínimas entre todos los pares de vértices de un grafo.",
+      "front": "Algoritmo de programación dinámica que calcula caminos mínimos entre todos los pares de vértices, siempre que no existan ciclos de peso negativo relevantes.",
       "back": "Floyd-Warshall"
     },
     {
@@ -439,7 +439,7 @@
     },
     {
       "id": 88,
-      "front": "Formato textual tabular que representa registros mediante líneas y separa los campos mediante comas u otros delimitadores según la variante.",
+      "front": "Formato textual tabular que normalmente separa campos con comas, permite delimitar campos mediante comillas y admite variantes con otros separadores.",
       "back": "CSV"
     },
     {
