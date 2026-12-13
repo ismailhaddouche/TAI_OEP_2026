@@ -214,8 +214,8 @@
     },
     {
       "id": 43,
-      "front": "Identificador del área troncal que conecta las demás áreas de una arquitectura OSPF.",
-      "back": "Área 0"
+      "front": "Protocolo de encaminamiento interior que utiliza el algoritmo DUAL y una métrica compuesta, asociado históricamente a equipos Cisco.",
+      "back": "EIGRP"
     },
     {
       "id": 44,
@@ -324,8 +324,8 @@
     },
     {
       "id": 65,
-      "front": "Mensaje ICMP utilizado para solicitar una respuesta del destino durante una comprobación de conectividad mediante ping.",
-      "back": "Echo Request"
+      "front": "Protocolo de transferencia de archivos sencillo que utiliza UDP 69 para la petición inicial y no incorpora autenticación ni cifrado propios.",
+      "back": "TFTP"
     },
     {
       "id": 66,
@@ -434,8 +434,8 @@
     },
     {
       "id": 87,
-      "front": "Protocolo de transporte orientado a mensajes que admite múltiples flujos dentro de una asociación y mecanismos de multihoming.",
-      "back": "SCTP"
+      "front": "Puerto TCP utilizado por BGP para establecer conexiones entre pares que intercambian información de encaminamiento.",
+      "back": "179"
     },
     {
       "id": 88,
