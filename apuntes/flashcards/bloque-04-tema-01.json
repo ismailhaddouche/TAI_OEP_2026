@@ -1,0 +1,506 @@
+{
+  "id": "IV.1",
+  "title": "Administración del sistema operativo y software de base. Actualización, mantenimiento y reparación del sistema operativo.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Software de bajo nivel que inicializa y controla los componentes físicos de un equipo antes de iniciar el sistema operativo.",
+      "back": "Firmware"
+    },
+    {
+      "id": 2,
+      "front": "Programa que localiza el núcleo del sistema operativo y lo carga en memoria para comenzar su ejecución.",
+      "back": "Cargador de arranque"
+    },
+    {
+      "id": 3,
+      "front": "Almacén de configuración que contiene las opciones utilizadas por el gestor de arranque de Windows.",
+      "back": "BCD"
+    },
+    {
+      "id": 4,
+      "front": "Entorno ligero de Windows destinado a preparar equipos y realizar instalaciones o despliegues del sistema operativo.",
+      "back": "Windows PE"
+    },
+    {
+      "id": 5,
+      "front": "Entorno de recuperación de Windows que ofrece herramientas de diagnóstico y reparación cuando el sistema no arranca correctamente.",
+      "back": "Windows RE"
+    },
+    {
+      "id": 6,
+      "front": "Formato de imagen de Windows basado en archivos que permite capturar y desplegar instalaciones del sistema operativo.",
+      "back": "WIM"
+    },
+    {
+      "id": 7,
+      "front": "Conjunto de herramientas de Microsoft destinado a evaluar, preparar y desplegar instalaciones de Windows en organizaciones.",
+      "back": "Windows ADK"
+    },
+    {
+      "id": 8,
+      "front": "Herramienta de Windows que generaliza una instalación eliminando información específica del equipo antes de capturar una imagen reutilizable.",
+      "back": "Sysprep"
+    },
+    {
+      "id": 9,
+      "front": "Consola de administración de Windows que reúne utilidades de gestión de discos, usuarios locales, servicios y otras funciones administrativas.",
+      "back": "compmgmt.msc"
+    },
+    {
+      "id": 10,
+      "front": "Consola de Windows que permite consultar dispositivos instalados, su estado y los controladores asociados.",
+      "back": "devmgmt.msc"
+    },
+    {
+      "id": 11,
+      "front": "Consola de Windows utilizada para administrar discos, particiones, volúmenes y letras de unidad.",
+      "back": "diskmgmt.msc"
+    },
+    {
+      "id": 12,
+      "front": "Consola de Windows que permite iniciar, detener y configurar servicios del sistema operativo.",
+      "back": "services.msc"
+    },
+    {
+      "id": 13,
+      "front": "Consola de Windows que permite consultar y filtrar los registros de eventos del sistema, aplicaciones y seguridad.",
+      "back": "eventvwr.msc"
+    },
+    {
+      "id": 14,
+      "front": "Consola de Windows que permite crear y administrar tareas que se ejecutan según horarios o eventos determinados.",
+      "back": "taskschd.msc"
+    },
+    {
+      "id": 15,
+      "front": "Consola de Windows que permite registrar y analizar contadores de rendimiento de componentes del sistema.",
+      "back": "perfmon.msc"
+    },
+    {
+      "id": 16,
+      "front": "Utilidad de Windows que muestra información detallada sobre el uso de CPU, memoria, discos y red por los procesos.",
+      "back": "resmon.exe"
+    },
+    {
+      "id": 17,
+      "front": "Utilidad de Windows que permite modificar determinadas opciones de inicio y configuración de arranque para diagnóstico.",
+      "back": "msconfig.exe"
+    },
+    {
+      "id": 18,
+      "front": "Herramienta de Windows que permite consultar y editar la base de datos jerárquica de configuración del sistema.",
+      "back": "regedit.exe"
+    },
+    {
+      "id": 19,
+      "front": "Consola de Windows que permite editar directivas de grupo locales en las ediciones compatibles.",
+      "back": "gpedit.msc"
+    },
+    {
+      "id": 20,
+      "front": "Utilidad de Windows que presenta información detallada sobre el hardware, los componentes y el entorno de software instalado.",
+      "back": "msinfo32.exe"
+    },
+    {
+      "id": 21,
+      "front": "Herramienta web de Microsoft que permite administrar equipos y servidores Windows desde una interfaz centralizada.",
+      "back": "Windows Admin Center"
+    },
+    {
+      "id": 22,
+      "front": "Herramienta gráfica de Windows Server destinada a administrar servidores y agregar o quitar roles y características.",
+      "back": "Server Manager"
+    },
+    {
+      "id": 23,
+      "front": "Solución de Microsoft que administra y rota contraseñas de cuentas de administrador local de los equipos gestionados.",
+      "back": "Windows LAPS"
+    },
+    {
+      "id": 24,
+      "front": "Lista de control de acceso de Windows que especifica qué operaciones se permiten o deniegan a los principales de seguridad.",
+      "back": "DACL"
+    },
+    {
+      "id": 25,
+      "front": "Lista de control de acceso de Windows que permite especificar, entre otros aspectos, los eventos de acceso que deben auditarse.",
+      "back": "SACL"
+    },
+    {
+      "id": 26,
+      "front": "Rama del Registro de Windows que almacena la configuración general del equipo independientemente del usuario conectado.",
+      "back": "HKEY_LOCAL_MACHINE"
+    },
+    {
+      "id": 27,
+      "front": "Rama del Registro de Windows que almacena preferencias y configuraciones específicas del usuario conectado actualmente.",
+      "back": "HKEY_CURRENT_USER"
+    },
+    {
+      "id": 28,
+      "front": "Rama del Registro de Windows que contiene información sobre asociaciones de archivos y clases COM.",
+      "back": "HKEY_CLASSES_ROOT"
+    },
+    {
+      "id": 29,
+      "front": "Comando de Windows que muestra la identidad del usuario actual junto con sus grupos y privilegios.",
+      "back": "whoami /all"
+    },
+    {
+      "id": 30,
+      "front": "Comando de Windows que presenta un resumen de las directivas de grupo aplicadas al usuario y al equipo.",
+      "back": "gpresult /r"
+    },
+    {
+      "id": 31,
+      "front": "Comando de Windows que fuerza la reaplicación de las directivas de grupo del equipo y del usuario.",
+      "back": "gpupdate /force"
+    },
+    {
+      "id": 32,
+      "front": "Comando de Windows que consulta y modifica las listas de control de acceso discrecional de archivos y directorios NTFS.",
+      "back": "icacls"
+    },
+    {
+      "id": 33,
+      "front": "Cmdlet de PowerShell que muestra las propiedades y los métodos disponibles en los objetos recibidos.",
+      "back": "Get-Member"
+    },
+    {
+      "id": 34,
+      "front": "Cmdlet de PowerShell que permite consultar registros de eventos del sistema mediante filtros y consultas.",
+      "back": "Get-WinEvent"
+    },
+    {
+      "id": 35,
+      "front": "Cmdlet de PowerShell que recupera información de las tareas registradas en el Programador de tareas.",
+      "back": "Get-ScheduledTask"
+    },
+    {
+      "id": 36,
+      "front": "Cmdlet del módulo ActiveDirectory de PowerShell que permite recuperar objetos de usuario de un dominio AD DS.",
+      "back": "Get-ADUser"
+    },
+    {
+      "id": 37,
+      "front": "Cmdlet de PowerShell que establece una sesión remota interactiva con otro equipo autorizado.",
+      "back": "Enter-PSSession"
+    },
+    {
+      "id": 38,
+      "front": "Cmdlet de PowerShell que permite ejecutar bloques de instrucciones en uno o varios equipos remotos autorizados.",
+      "back": "Invoke-Command"
+    },
+    {
+      "id": 39,
+      "front": "Cliente de línea de comandos de Windows Package Manager utilizado para buscar, instalar y actualizar aplicaciones.",
+      "back": "winget"
+    },
+    {
+      "id": 40,
+      "front": "Utilidad de Windows que permite administrar paquetes de controladores Plug and Play del almacén de controladores.",
+      "back": "pnputil"
+    },
+    {
+      "id": 41,
+      "front": "Formato de paquete utilizado por Windows Installer para instalar y mantener aplicaciones mediante msiexec.",
+      "back": "MSI"
+    },
+    {
+      "id": 42,
+      "front": "Formato moderno de empaquetado y distribución de aplicaciones Windows que integra metadatos y mecanismos de firma.",
+      "back": "MSIX"
+    },
+    {
+      "id": 43,
+      "front": "Directorio de Linux que contiene archivos de configuración del sistema operativo y de los servicios instalados.",
+      "back": "/etc"
+    },
+    {
+      "id": 44,
+      "front": "Directorio de Linux que contiene datos variables como archivos de registro, cachés y colas de servicios.",
+      "back": "/var"
+    },
+    {
+      "id": 45,
+      "front": "Directorio de Linux que contiene archivos especiales que representan dispositivos físicos o virtuales.",
+      "back": "/dev"
+    },
+    {
+      "id": 46,
+      "front": "Archivo de Linux que identifica la distribución instalada mediante valores como ID, NAME y VERSION_ID.",
+      "back": "/etc/os-release"
+    },
+    {
+      "id": 47,
+      "front": "Archivo protegido de Linux que almacena hashes de contraseñas de cuentas locales y parámetros de caducidad.",
+      "back": "/etc/shadow"
+    },
+    {
+      "id": 48,
+      "front": "Archivo de configuración de Linux que establece las reglas de ejecución de comandos mediante sudo.",
+      "back": "/etc/sudoers"
+    },
+    {
+      "id": 49,
+      "front": "Comando que permite editar la configuración de sudo de forma segura y verificar su sintaxis antes de guardarla.",
+      "back": "visudo"
+    },
+    {
+      "id": 50,
+      "front": "Sistema de control obligatorio de acceso que utiliza etiquetas y políticas de seguridad y es habitual en RHEL.",
+      "back": "SELinux"
+    },
+    {
+      "id": 51,
+      "front": "Sistema de control obligatorio de acceso de Linux que restringe capacidades de programas mediante perfiles de seguridad.",
+      "back": "AppArmor"
+    },
+    {
+      "id": 52,
+      "front": "Marco de módulos de Linux que permite configurar mecanismos de autenticación y otros controles de cuentas y sesiones.",
+      "back": "PAM"
+    },
+    {
+      "id": 53,
+      "front": "Comando que consulta cuentas de usuario mediante las fuentes de información configuradas en NSS.",
+      "back": "getent passwd"
+    },
+    {
+      "id": 54,
+      "front": "Comando de Linux que permite modificar o consultar los parámetros de caducidad de la contraseña de un usuario.",
+      "back": "chage"
+    },
+    {
+      "id": 55,
+      "front": "Comando de Linux que permite consultar las listas de control de acceso extendidas de archivos y directorios.",
+      "back": "getfacl"
+    },
+    {
+      "id": 56,
+      "front": "Comando de Linux que permite modificar listas de control de acceso extendidas de archivos y directorios.",
+      "back": "setfacl"
+    },
+    {
+      "id": 57,
+      "front": "Comando de Linux que muestra los mensajes mantenidos en el búfer de registros del núcleo.",
+      "back": "dmesg"
+    },
+    {
+      "id": 58,
+      "front": "Comando de Linux que carga o descarga módulos del núcleo considerando sus dependencias y configuración.",
+      "back": "modprobe"
+    },
+    {
+      "id": 59,
+      "front": "Comando de Linux que permite consultar los archivos abiertos y los procesos que los utilizan.",
+      "back": "lsof"
+    },
+    {
+      "id": 60,
+      "front": "Comando de Linux que permite supervisar la actividad de entrada y salida de procesos o hilos en tiempo real.",
+      "back": "iotop"
+    },
+    {
+      "id": 61,
+      "front": "Comando de systemd que configura una unidad para iniciarse automáticamente y además la inicia en ese momento.",
+      "back": "systemctl enable --now"
+    },
+    {
+      "id": 62,
+      "front": "Comando que indica a systemd que vuelva a leer las definiciones de unidades sin reiniciar automáticamente los servicios.",
+      "back": "systemctl daemon-reload"
+    },
+    {
+      "id": 63,
+      "front": "Comando que consulta los registros de systemd correspondientes al arranque actual del equipo.",
+      "back": "journalctl -b"
+    },
+    {
+      "id": 64,
+      "front": "Opción de journalctl que permite filtrar los registros de una unidad o servicio determinado de systemd.",
+      "back": "-u"
+    },
+    {
+      "id": 65,
+      "front": "Comando de Linux que enumera dispositivos de bloques y muestra información sobre sus sistemas de archivos.",
+      "back": "lsblk -f"
+    },
+    {
+      "id": 66,
+      "front": "Comando de Linux que muestra la utilización de inodos en los sistemas de archivos montados.",
+      "back": "df -i"
+    },
+    {
+      "id": 67,
+      "front": "Archivo de configuración de Linux que especifica los sistemas de archivos y las opciones de montaje persistentes.",
+      "back": "/etc/fstab"
+    },
+    {
+      "id": 68,
+      "front": "Comando de Linux que permite obtener identificadores UUID, etiquetas y tipos de sistemas de archivos de dispositivos de bloques.",
+      "back": "blkid"
+    },
+    {
+      "id": 69,
+      "front": "Tecnología de Linux que abstrae el almacenamiento mediante volúmenes físicos, grupos de volúmenes y volúmenes lógicos.",
+      "back": "LVM"
+    },
+    {
+      "id": 70,
+      "front": "Comando LVM que permite mover extensiones físicas entre volúmenes físicos pertenecientes al mismo grupo.",
+      "back": "pvmove"
+    },
+    {
+      "id": 71,
+      "front": "Comando LVM que aumenta el tamaño de un volumen lógico y puede ajustar el sistema de archivos con una opción adicional.",
+      "back": "lvextend"
+    },
+    {
+      "id": 72,
+      "front": "Utilidad que permite ampliar un sistema de archivos XFS mientras se encuentra montado.",
+      "back": "xfs_growfs"
+    },
+    {
+      "id": 73,
+      "front": "Comando APT que actualiza los índices de paquetes disponibles sin instalar por sí mismo las actualizaciones.",
+      "back": "apt update"
+    },
+    {
+      "id": 74,
+      "front": "Comando APT que elimina un paquete y los archivos de configuración que administra su sistema de empaquetado.",
+      "back": "apt purge"
+    },
+    {
+      "id": 75,
+      "front": "Comando de bajo nivel de Debian que permite instalar un paquete DEB disponible localmente.",
+      "back": "dpkg -i"
+    },
+    {
+      "id": 76,
+      "front": "Gestor de paquetes de alto nivel utilizado en Fedora y RHEL para instalar software y resolver dependencias RPM.",
+      "back": "DNF"
+    },
+    {
+      "id": 77,
+      "front": "Gestor de paquetes de línea de comandos utilizado por las distribuciones openSUSE.",
+      "back": "Zypper"
+    },
+    {
+      "id": 78,
+      "front": "Gestor de paquetes característico de Arch Linux y de numerosas distribuciones derivadas de esta.",
+      "back": "Pacman"
+    },
+    {
+      "id": 79,
+      "front": "Comando que comprueba la validez sintáctica de la configuración del servidor OpenSSH.",
+      "back": "sshd -t"
+    },
+    {
+      "id": 80,
+      "front": "Comando de Linux que muestra sockets TCP y UDP en escucha con direcciones y puertos numéricos.",
+      "back": "ss -tuln"
+    },
+    {
+      "id": 81,
+      "front": "Comando de línea de órdenes utilizado para administrar perfiles y conexiones del servicio NetworkManager.",
+      "back": "nmcli"
+    },
+    {
+      "id": 82,
+      "front": "Núcleo híbrido utilizado en los sistemas operativos de Apple, entre ellos iOS y macOS.",
+      "back": "XNU"
+    },
+    {
+      "id": 83,
+      "front": "Sistema de archivos de Apple utilizado en versiones modernas de macOS, iOS y otros sistemas de la compañía.",
+      "back": "APFS"
+    },
+    {
+      "id": 84,
+      "front": "Modo de restauración de bajo nivel de dispositivos Apple que permite actualizar o reinstalar su firmware.",
+      "back": "DFU"
+    },
+    {
+      "id": 85,
+      "front": "Proyecto que proporciona la base de código abierto del sistema operativo Android sobre el núcleo Linux.",
+      "back": "AOSP"
+    },
+    {
+      "id": 86,
+      "front": "Arquitectura de Android que separa el framework del sistema de las implementaciones específicas de los fabricantes.",
+      "back": "Project Treble"
+    },
+    {
+      "id": 87,
+      "front": "Iniciativa Android que permite actualizar determinados módulos del sistema sin instalar una actualización completa del sistema operativo.",
+      "back": "Project Mainline"
+    },
+    {
+      "id": 88,
+      "front": "Comando de Android Debug Bridge que permite consultar los registros del sistema y de las aplicaciones.",
+      "back": "adb logcat"
+    },
+    {
+      "id": 89,
+      "front": "Mecanismo de Android que comprueba criptográficamente la integridad y autenticidad de los componentes del arranque.",
+      "back": "Android Verified Boot"
+    },
+    {
+      "id": 90,
+      "front": "Servicio tradicional de Windows Server que permite aprobar y distribuir actualizaciones de Microsoft de forma centralizada.",
+      "back": "WSUS"
+    },
+    {
+      "id": 91,
+      "front": "Servicio de Microsoft basado en la nube para administrar dispositivos, aplicaciones y políticas de configuración y actualización.",
+      "back": "Microsoft Intune"
+    },
+    {
+      "id": 92,
+      "front": "Técnica que permite aplicar determinados parches al núcleo del sistema operativo sin necesidad de reiniciar inmediatamente el equipo.",
+      "back": "Live patching"
+    },
+    {
+      "id": 93,
+      "front": "Herramienta de automatización que utiliza inventarios, módulos y playbooks YAML sin requerir un agente permanente en los nodos gestionados.",
+      "back": "Ansible"
+    },
+    {
+      "id": 94,
+      "front": "Herramienta de infraestructura como código que declara el estado deseado de recursos y permite planificar su aprovisionamiento.",
+      "back": "Terraform"
+    },
+    {
+      "id": 95,
+      "front": "Herramienta de automatización de sistemas que utiliza habitualmente una arquitectura de maestro y agentes denominados minions.",
+      "back": "SaltStack"
+    },
+    {
+      "id": 96,
+      "front": "Utilidad de Windows que comprueba y repara archivos protegidos del sistema operativo mediante la opción scannow.",
+      "back": "SFC"
+    },
+    {
+      "id": 97,
+      "front": "Herramienta de Windows que permite reparar el almacén de componentes de una imagen mediante la opción RestoreHealth.",
+      "back": "DISM"
+    },
+    {
+      "id": 98,
+      "front": "Utilidad de Windows que crea o reconstruye archivos de arranque a partir de una instalación del sistema operativo.",
+      "back": "BCDBoot"
+    },
+    {
+      "id": 99,
+      "front": "Utilidad de Linux que comprueba y repara sistemas de archivos de la familia ext2, ext3 y ext4.",
+      "back": "e2fsck"
+    },
+    {
+      "id": 100,
+      "front": "Utilidad de Unix/Linux que ejecuta un programa con un directorio diferente como raíz aparente de su sistema de archivos.",
+      "back": "chroot"
+    }
+  ]
+}
