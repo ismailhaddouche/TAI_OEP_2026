@@ -174,12 +174,12 @@
     },
     {
       "id": 35,
-      "front": "Número de direcciones de host ordinariamente utilizables en una subred IPv4 con prefijo de 27 bits.",
-      "back": "30"
+      "front": "Cantidad de direcciones de host asignables en una subred IPv4 /27 convencional, una vez excluidas las direcciones de red y difusión.",
+      "back": "30 hosts"
     },
     {
       "id": 36,
-      "front": "Prefijo IPv4 utilizado para enlaces punto a punto conforme a RFC 3021, aprovechando las dos direcciones del bloque.",
+      "front": "Prefijo IPv4 que permite aprovechar las dos direcciones de un enlace punto a punto conforme a RFC 3021.",
       "back": "/31"
     },
     {
@@ -214,7 +214,7 @@
     },
     {
       "id": 43,
-      "front": "Protocolo de encaminamiento interior que utiliza el algoritmo DUAL y una métrica compuesta, asociado históricamente a equipos Cisco.",
+      "front": "Protocolo de encaminamiento interior basado en el algoritmo DUAL, originado en Cisco, que utiliza una métrica compuesta.",
       "back": "EIGRP"
     },
     {
@@ -349,8 +349,8 @@
     },
     {
       "id": 70,
-      "front": "Identificador decimal del campo Protocol de IPv4 que corresponde al protocolo UDP.",
-      "back": "17"
+      "front": "Dirección de difusión de la subred IPv4 192.168.10.64/26, cuyo bloque comprende las direcciones comprendidas entre 64 y 127 del último octeto.",
+      "back": "192.168.10.127"
     },
     {
       "id": 71,
@@ -434,8 +434,8 @@
     },
     {
       "id": 87,
-      "front": "Puerto TCP utilizado por BGP para establecer conexiones entre pares que intercambian información de encaminamiento.",
-      "back": "179"
+      "front": "Puerto TCP predeterminado utilizado por BGP para establecer sesiones entre pares de encaminamiento.",
+      "back": "179/TCP"
     },
     {
       "id": 88,
