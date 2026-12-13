@@ -74,13 +74,13 @@
     },
     {
       "id": 15,
-      "front": "Puerto TCP predeterminado para acceder mediante POP3 sin TLS implícito, aunque el protocolo permite negociar protección posteriormente.",
-      "back": "110"
+      "front": "Comando POP3 que recupera el contenido de un mensaje identificado mediante su número dentro del buzón.",
+      "back": "RETR"
     },
     {
       "id": 16,
-      "front": "Puerto TCP predeterminado para acceder a buzones mediante IMAP sin TLS implícito.",
-      "back": "143"
+      "front": "Comando POP3 que marca un mensaje para eliminarlo al completarse correctamente la fase de actualización del buzón.",
+      "back": "DELE"
     },
     {
       "id": 17,
@@ -99,8 +99,8 @@
     },
     {
       "id": 20,
-      "front": "Puerto TCP habitual para acceder a buzones mediante POP3 con protección TLS implícita desde el comienzo de la conexión.",
-      "back": "995"
+      "front": "Comando IMAP que permite recibir notificaciones de cambios del buzón sin consultar repetidamente el servidor.",
+      "back": "IDLE"
     },
     {
       "id": 21,
@@ -119,8 +119,8 @@
     },
     {
       "id": 24,
-      "front": "Cabecera MIME que especifica la forma de representar los datos para su transmisión, como Base64 o quoted-printable.",
-      "back": "Content-Transfer-Encoding"
+      "front": "Puerto TCP predeterminado para acceder mediante POP3 sin TLS implícito, aunque el protocolo permite negociar protección posteriormente.",
+      "back": "110"
     },
     {
       "id": 25,
@@ -209,8 +209,8 @@
     },
     {
       "id": 42,
-      "front": "Identificador criptográfico de contenido que permite referenciar de forma precisa una imagen o manifiesto de contenedor.",
-      "back": "Digest"
+      "front": "Puerto TCP predeterminado para acceder a buzones mediante IMAP sin TLS implícito.",
+      "back": "143"
     },
     {
       "id": 43,
@@ -439,8 +439,8 @@
     },
     {
       "id": 88,
-      "front": "Patrón de persistencia que conserva una secuencia de eventos como fuente del estado de una entidad.",
-      "back": "Event Sourcing"
+      "front": "Puerto TCP habitual para acceder a buzones mediante POP3 con protección TLS implícita desde el comienzo de la conexión.",
+      "back": "995"
     },
     {
       "id": 89,
