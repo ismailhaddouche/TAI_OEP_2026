@@ -89,7 +89,7 @@
     },
     {
       "id": 18,
-      "front": "API Java que permite encadenar operaciones declarativas sobre secuencias de elementos.",
+      "front": "API de Java que permite encadenar operaciones de procesamiento de colecciones y otras fuentes, como filter(), map() y reduce(), mediante secuencias de elementos.",
       "back": "Stream API"
     },
     {
