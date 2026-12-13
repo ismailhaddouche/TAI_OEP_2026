@@ -44,7 +44,7 @@
     },
     {
       "id": 9,
-      "front": "Unidad de ejecución que comparte el espacio de memoria y los recursos de un proceso con otros elementos de su misma clase.",
+      "front": "Unidad de ejecución con pila y contexto propios que comparte el espacio de direcciones y otros recursos con las demás unidades del mismo proceso.",
       "back": "Hilo (thread)"
     },
     {
@@ -84,7 +84,7 @@
     },
     {
       "id": 17,
-      "front": "Intervalo máximo de tiempo que puede utilizar el procesador un proceso en un turno de planificación Round Robin.",
+      "front": "Intervalo máximo de CPU asignado a una unidad de ejecución en cada turno de planificación Round Robin.",
       "back": "Quantum"
     },
     {
@@ -139,7 +139,7 @@
     },
     {
       "id": 28,
-      "front": "Evento que ocurre cuando se intenta acceder a una página cuya traducción o presencia no permite completar directamente la operación de memoria.",
+      "front": "Excepción de memoria que se produce al acceder a una página ausente o cuando el acceso infringe determinadas condiciones de protección.",
       "back": "Fallo de página"
     },
     {
@@ -249,7 +249,7 @@
     },
     {
       "id": 50,
-      "front": "Conjunto de configuraciones administrativas aplicables centralmente a usuarios y equipos en entornos Windows integrados en Active Directory.",
+      "front": "Objeto de configuración de Windows que permite aplicar de forma centralizada directivas de equipo y usuario en un dominio de Active Directory.",
       "back": "Directiva de grupo (GPO)"
     },
     {
@@ -264,8 +264,8 @@
     },
     {
       "id": 53,
-      "front": "Comando de Windows CMD utilizado para mostrar los archivos y subdirectorios que contiene un directorio.",
-      "back": "dir"
+      "front": "Sistema operativo móvil de Apple para iPhone, basado en Darwin y el núcleo XNU, con un ecosistema de aplicaciones sometido a controles de seguridad.",
+      "back": "iOS"
     },
     {
       "id": 54,
@@ -279,13 +279,13 @@
     },
     {
       "id": 56,
-      "front": "Comando de Windows que comprueba los archivos protegidos del sistema y sustituye los dañados cuando es posible.",
-      "back": "sfc"
+      "front": "Formato de paquete instalable de Android que contiene el código, recursos y manifiesto de una aplicación.",
+      "back": "APK"
     },
     {
       "id": 57,
-      "front": "Herramienta de línea de comandos de Windows que administra y mantiene imágenes del sistema operativo y sus componentes.",
-      "back": "DISM"
+      "front": "Sistema de aislamiento de aplicaciones móviles que limita los recursos y datos accesibles por cada proceso o identidad de aplicación.",
+      "back": "Sandbox"
     },
     {
       "id": 58,
@@ -429,7 +429,7 @@
     },
     {
       "id": 86,
-      "front": "Máscara que elimina determinados bits de permisos al crear nuevos archivos y directorios en Unix y Linux.",
+      "front": "Máscara que elimina determinados bits de los permisos solicitados por un proceso al crear nuevos archivos o directorios en Unix y Linux.",
       "back": "umask"
     },
     {
