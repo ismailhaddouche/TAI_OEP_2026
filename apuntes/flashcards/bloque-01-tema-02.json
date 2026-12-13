@@ -94,7 +94,7 @@
     },
     {
       "id": 19,
-      "front": "Órgano que designa los senadores autonómicos de acuerdo con lo establecido en el estatuto de autonomía.",
+      "front": "Órgano autonómico que designa los senadores de la comunidad, salvo que su estatuto atribuya esta función al órgano colegiado superior.",
       "back": "Asamblea legislativa autonómica"
     },
     {
@@ -244,7 +244,7 @@
     },
     {
       "id": 49,
-      "front": "Materias que, por requerir este tipo de ley, quedan excluidas de la iniciativa legislativa popular.",
+      "front": "Además de las materias tributarias, internacionales y la prerrogativa de gracia, ¿qué materias quedan excluidas de la iniciativa legislativa popular según el artículo 87.3 CE?",
       "back": "Materias propias de ley orgánica"
     },
     {
