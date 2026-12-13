@@ -1,0 +1,506 @@
+{
+  "id": "IV.6",
+  "title": "Comunicaciones. Medios de transmisión. Modos de comunicación. Equipos terminales y equipos de interconexión y conmutación. Redes de comunicaciones. Redes de conmutación y redes de difusión. Comunicaciones móviles e inalámbricas.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Elemento de un sistema de comunicación que genera o transmite la información hacia otro extremo.",
+      "back": "Emisor"
+    },
+    {
+      "id": 2,
+      "front": "Elemento que recibe la señal transmitida y recupera la información enviada a través del canal.",
+      "back": "Receptor"
+    },
+    {
+      "id": 3,
+      "front": "Medio físico o lógico a través del cual se propaga una señal entre los extremos de una comunicación.",
+      "back": "Canal"
+    },
+    {
+      "id": 4,
+      "front": "Magnitud que expresa la diferencia entre las frecuencias superior e inferior de una banda de transmisión.",
+      "back": "Ancho de banda"
+    },
+    {
+      "id": 5,
+      "front": "Disminución de la potencia de una señal al propagarse a través de un medio de transmisión.",
+      "back": "Atenuación"
+    },
+    {
+      "id": 6,
+      "front": "Alteración no deseada de una señal por perturbaciones aleatorias que dificultan recuperar la información original.",
+      "back": "Ruido"
+    },
+    {
+      "id": 7,
+      "front": "Cociente entre la potencia de la señal útil y la potencia del ruido presente en un canal.",
+      "back": "SNR"
+    },
+    {
+      "id": 8,
+      "front": "Unidad logarítmica empleada para expresar relaciones entre magnitudes como potencias de señales.",
+      "back": "Decibelio (dB)"
+    },
+    {
+      "id": 9,
+      "front": "Unidad que representa el número de símbolos transmitidos por segundo, independientemente de cuántos bits codifica cada símbolo.",
+      "back": "Baudio"
+    },
+    {
+      "id": 10,
+      "front": "Teorema que establece la capacidad máxima teórica de un canal con ruido en función del ancho de banda y la relación señal-ruido.",
+      "back": "Shannon-Hartley"
+    },
+    {
+      "id": 11,
+      "front": "Medio de transmisión formado por conductores de cobre entrelazados para reducir interferencias electromagnéticas.",
+      "back": "Par trenzado"
+    },
+    {
+      "id": 12,
+      "front": "Tipo de cable de pares trenzados que carece de pantalla metálica general y de blindaje individual de los pares.",
+      "back": "U/UTP"
+    },
+    {
+      "id": 13,
+      "front": "Tipo de cable de pares trenzados que incorpora una pantalla general de lámina metálica y pares sin blindaje individual.",
+      "back": "F/UTP"
+    },
+    {
+      "id": 14,
+      "front": "Conector modular de ocho posiciones y ocho contactos utilizado habitualmente para conectar cables Ethernet de par trenzado.",
+      "back": "8P8C (RJ45)"
+    },
+    {
+      "id": 15,
+      "front": "Medio de transmisión que utiliza un conductor central rodeado por un aislante y una pantalla conductora concéntrica.",
+      "back": "Cable coaxial"
+    },
+    {
+      "id": 16,
+      "front": "Medio de transmisión que guía pulsos luminosos a través de un núcleo de vidrio o plástico rodeado por un revestimiento.",
+      "back": "Fibra óptica"
+    },
+    {
+      "id": 17,
+      "front": "Tipo de fibra óptica cuyo núcleo permite propagar fundamentalmente un solo modo de luz, apropiado para grandes distancias.",
+      "back": "Fibra monomodo"
+    },
+    {
+      "id": 18,
+      "front": "Tipo de fibra óptica que admite varios modos de propagación y se utiliza habitualmente en enlaces de menor distancia.",
+      "back": "Fibra multimodo"
+    },
+    {
+      "id": 19,
+      "front": "Fenómeno que produce el ensanchamiento temporal de los pulsos por la existencia de distintos caminos de propagación en la fibra multimodo.",
+      "back": "Dispersión modal"
+    },
+    {
+      "id": 20,
+      "front": "Conector óptico de formato compacto que utiliza una férula de 1,25 milímetros y es frecuente en transceptores de red.",
+      "back": "LC"
+    },
+    {
+      "id": 21,
+      "front": "Fenómeno de interferencia entre circuitos próximos que provoca la aparición de parte de una señal en otro circuito.",
+      "back": "Diafonía"
+    },
+    {
+      "id": 22,
+      "front": "Transceptor compacto intercambiable que permite adaptar un puerto de red a diferentes medios físicos y velocidades compatibles.",
+      "back": "SFP"
+    },
+    {
+      "id": 23,
+      "front": "Medio no guiado que transmite señales mediante radiación electromagnética a través del espacio libre.",
+      "back": "Radio"
+    },
+    {
+      "id": 24,
+      "front": "Sistema de comunicación inalámbrica terrestre que utiliza habitualmente antenas directivas y enlaces de visibilidad directa a frecuencias elevadas.",
+      "back": "Radioenlace de microondas"
+    },
+    {
+      "id": 25,
+      "front": "Modalidad de comunicación que transmite información en un único sentido sin posibilidad de respuesta por el mismo canal.",
+      "back": "Simplex"
+    },
+    {
+      "id": 26,
+      "front": "Modalidad de comunicación que permite transmitir en ambos sentidos, pero no de forma simultánea.",
+      "back": "Half-duplex"
+    },
+    {
+      "id": 27,
+      "front": "Modalidad de comunicación que permite enviar y recibir información simultáneamente entre ambos extremos.",
+      "back": "Full-duplex"
+    },
+    {
+      "id": 28,
+      "front": "Modalidad de transmisión que envía sucesivamente los bits por un canal de comunicación.",
+      "back": "Transmisión serie"
+    },
+    {
+      "id": 29,
+      "front": "Modalidad de transmisión que utiliza varias líneas para enviar simultáneamente distintos bits de una unidad de información.",
+      "back": "Transmisión paralela"
+    },
+    {
+      "id": 30,
+      "front": "Modalidad de transmisión que delimita unidades de datos mediante bits de inicio y parada sin compartir un reloj continuo entre extremos.",
+      "back": "Transmisión asíncrona"
+    },
+    {
+      "id": 31,
+      "front": "Modalidad de transmisión que mantiene la sincronización entre emisor y receptor durante el envío de bloques o tramas de información.",
+      "back": "Transmisión síncrona"
+    },
+    {
+      "id": 32,
+      "front": "Codificación de línea que mantiene un determinado nivel de señal durante cada intervalo de bit sin retorno intermedio obligatorio a cero.",
+      "back": "NRZ"
+    },
+    {
+      "id": 33,
+      "front": "Codificación de línea que introduce una transición en el centro de cada intervalo de bit para facilitar la recuperación del reloj.",
+      "back": "Manchester"
+    },
+    {
+      "id": 34,
+      "front": "Proceso de modificación de una señal portadora en función de la información que se desea transmitir.",
+      "back": "Modulación"
+    },
+    {
+      "id": 35,
+      "front": "Técnica de modulación digital que representa los símbolos mediante cambios discretos de amplitud de la portadora.",
+      "back": "ASK"
+    },
+    {
+      "id": 36,
+      "front": "Técnica de modulación digital que representa la información mediante diferentes frecuencias de una señal portadora.",
+      "back": "FSK"
+    },
+    {
+      "id": 37,
+      "front": "Técnica de modulación digital que representa los símbolos transmitidos mediante distintos desplazamientos de fase de la portadora.",
+      "back": "PSK"
+    },
+    {
+      "id": 38,
+      "front": "Modulación digital que utiliza cuatro estados de fase para representar dos bits por símbolo.",
+      "back": "QPSK"
+    },
+    {
+      "id": 39,
+      "front": "Técnica de modulación que combina variaciones de amplitud y fase para representar símbolos de una constelación.",
+      "back": "QAM"
+    },
+    {
+      "id": 40,
+      "front": "Técnica de transmisión multicarrier que distribuye los datos entre subportadoras ortogonales para aprovechar el espectro y combatir la propagación multitrayecto.",
+      "back": "OFDM"
+    },
+    {
+      "id": 41,
+      "front": "Técnica que combina varias señales o canales lógicos para transmitirlos por un medio físico compartido.",
+      "back": "Multiplexación"
+    },
+    {
+      "id": 42,
+      "front": "Técnica de multiplexación que separa diferentes señales asignándoles bandas de frecuencia distintas.",
+      "back": "FDM"
+    },
+    {
+      "id": 43,
+      "front": "Técnica de multiplexación que permite compartir un canal asignando intervalos de tiempo a las diferentes señales.",
+      "back": "TDM"
+    },
+    {
+      "id": 44,
+      "front": "Técnica de multiplexación óptica que transmite varios canales utilizando distintas longitudes de onda sobre la misma fibra.",
+      "back": "WDM"
+    },
+    {
+      "id": 45,
+      "front": "Variante de multiplexación óptica que emplea canales separados por intervalos de longitud de onda muy reducidos.",
+      "back": "DWDM"
+    },
+    {
+      "id": 46,
+      "front": "Método de acceso múltiple que distingue las transmisiones simultáneas de diferentes usuarios mediante códigos de expansión.",
+      "back": "CDMA"
+    },
+    {
+      "id": 47,
+      "front": "Método de acceso múltiple que asigna subconjuntos de subportadoras ortogonales a diferentes usuarios del sistema.",
+      "back": "OFDMA"
+    },
+    {
+      "id": 48,
+      "front": "Mecanismo de detección de errores que calcula un resto de división polinómica a partir de los datos transmitidos.",
+      "back": "CRC"
+    },
+    {
+      "id": 49,
+      "front": "Técnica de recuperación de errores en la que el receptor solicita retransmitir unidades de datos incorrectas o perdidas.",
+      "back": "ARQ"
+    },
+    {
+      "id": 50,
+      "front": "Técnica que incorpora información redundante para que el receptor pueda corregir determinados errores sin solicitar retransmisiones.",
+      "back": "FEC"
+    },
+    {
+      "id": 51,
+      "front": "Equipo terminal que genera o consume datos en una comunicación, como un ordenador conectado a una interfaz de transmisión.",
+      "back": "DTE"
+    },
+    {
+      "id": 52,
+      "front": "Equipo que proporciona funciones de adaptación del terminal de datos al medio de comunicación, como un módem tradicional.",
+      "back": "DCE"
+    },
+    {
+      "id": 53,
+      "front": "Dispositivo que convierte señales digitales en señales apropiadas para el medio de transmisión y realiza la conversión inversa.",
+      "back": "Módem"
+    },
+    {
+      "id": 54,
+      "front": "Dispositivo de capa física que regenera señales para extender el alcance de un enlace de comunicaciones.",
+      "back": "Repetidor"
+    },
+    {
+      "id": 55,
+      "front": "Dispositivo de capa física que repite la señal recibida en un puerto hacia los demás puertos de un segmento compartido.",
+      "back": "Hub"
+    },
+    {
+      "id": 56,
+      "front": "Dispositivo que conecta segmentos de red y filtra tramas atendiendo a las direcciones MAC de sus extremos.",
+      "back": "Puente (bridge)"
+    },
+    {
+      "id": 57,
+      "front": "Dispositivo multipuerto que aprende direcciones MAC y reenvía tramas hacia el puerto correspondiente a su destino.",
+      "back": "Switch"
+    },
+    {
+      "id": 58,
+      "front": "Dispositivo que interconecta redes IP y determina el siguiente salto de los paquetes según su tabla de encaminamiento.",
+      "back": "Router"
+    },
+    {
+      "id": 59,
+      "front": "Dispositivo o función de interconexión que puede traducir protocolos o formatos entre sistemas de comunicación diferentes.",
+      "back": "Pasarela (gateway)"
+    },
+    {
+      "id": 60,
+      "front": "Dispositivo que conecta estaciones inalámbricas con una red de distribución, normalmente una red local cableada.",
+      "back": "Punto de acceso (AP)"
+    },
+    {
+      "id": 61,
+      "front": "Red de comunicaciones de alcance personal que conecta dispositivos próximos a un mismo usuario.",
+      "back": "PAN"
+    },
+    {
+      "id": 62,
+      "front": "Red de alcance metropolitano que interconecta equipos o redes distribuidos en una ciudad o área urbana.",
+      "back": "MAN"
+    },
+    {
+      "id": 63,
+      "front": "Red de comunicaciones de gran alcance geográfico que interconecta redes situadas en diferentes regiones o países.",
+      "back": "WAN"
+    },
+    {
+      "id": 64,
+      "front": "Tipo de transmisión dirigido a un único destinatario identificado dentro de una red.",
+      "back": "Unicast"
+    },
+    {
+      "id": 65,
+      "front": "Tipo de transmisión dirigida a todos los dispositivos de un dominio de difusión determinado.",
+      "back": "Broadcast"
+    },
+    {
+      "id": 66,
+      "front": "Tipo de transmisión dirigida a un grupo de destinatarios que comparten una dirección de grupo.",
+      "back": "Multicast"
+    },
+    {
+      "id": 67,
+      "front": "Técnica de conmutación que reserva un camino o recursos de comunicación durante el establecimiento de una conexión.",
+      "back": "Conmutación de circuitos"
+    },
+    {
+      "id": 68,
+      "front": "Técnica de conmutación que divide la información en unidades discretas transmitidas a través de enlaces y nodos compartidos.",
+      "back": "Conmutación de paquetes"
+    },
+    {
+      "id": 69,
+      "front": "Modalidad de conmutación de paquetes en la que cada unidad se encamina de manera independiente sin establecer previamente un circuito virtual.",
+      "back": "Datagramas"
+    },
+    {
+      "id": 70,
+      "front": "Tecnología histórica de conmutación de paquetes que establece circuitos virtuales y realiza controles de error y flujo en la red.",
+      "back": "X.25"
+    },
+    {
+      "id": 71,
+      "front": "Tecnología de redes de área extensa basada en tramas de longitud variable y circuitos virtuales identificados mediante DLCI.",
+      "back": "Frame Relay"
+    },
+    {
+      "id": 72,
+      "front": "Tecnología de conmutación orientada a conexión que utiliza celdas de longitud fija de 53 bytes.",
+      "back": "ATM"
+    },
+    {
+      "id": 73,
+      "front": "Identificador de Frame Relay que distingue un circuito virtual dentro de un enlace o interfaz determinados.",
+      "back": "DLCI"
+    },
+    {
+      "id": 74,
+      "front": "Tecnología de reenvío que clasifica paquetes y utiliza etiquetas para dirigirlos a través de caminos establecidos en la red.",
+      "back": "MPLS"
+    },
+    {
+      "id": 75,
+      "front": "Camino unidireccional a través de una red MPLS por el que se reenvían paquetes mediante intercambio de etiquetas.",
+      "back": "LSP"
+    },
+    {
+      "id": 76,
+      "front": "Tecnología de acceso de banda ancha que utiliza frecuencias diferentes sobre el par telefónico y ofrece velocidades asimétricas.",
+      "back": "ADSL"
+    },
+    {
+      "id": 77,
+      "front": "Arquitectura de acceso de fibra óptica en la que la conexión óptica llega hasta la vivienda del abonado.",
+      "back": "FTTH"
+    },
+    {
+      "id": 78,
+      "front": "Red óptica de acceso punto a multipunto que utiliza divisores pasivos y no requiere equipos activos entre la central y los abonados.",
+      "back": "PON"
+    },
+    {
+      "id": 79,
+      "front": "Equipo situado en la central de una red óptica pasiva que controla las comunicaciones con los terminales ópticos de los abonados.",
+      "back": "OLT"
+    },
+    {
+      "id": 80,
+      "front": "Equipo situado en las instalaciones del usuario que termina el enlace óptico de una red PON y proporciona interfaces de acceso.",
+      "back": "ONT"
+    },
+    {
+      "id": 81,
+      "front": "Proceso que permite a un terminal móvil mantener una comunicación cuando cambia de celda o estación base de servicio.",
+      "back": "Handover"
+    },
+    {
+      "id": 82,
+      "front": "Tecnología celular digital de segunda generación que utiliza una combinación de acceso por frecuencia y tiempo.",
+      "back": "GSM"
+    },
+    {
+      "id": 83,
+      "front": "Tecnología de datos por paquetes que amplía las capacidades de transmisión de las redes GSM.",
+      "back": "GPRS"
+    },
+    {
+      "id": 84,
+      "front": "Tecnología móvil de tercera generación basada en acceso radio WCDMA y normalizada dentro de la familia 3GPP.",
+      "back": "UMTS"
+    },
+    {
+      "id": 85,
+      "front": "Tecnología móvil de cuarta generación que proporciona acceso radio de banda ancha mediante una arquitectura basada en paquetes IP.",
+      "back": "LTE"
+    },
+    {
+      "id": 86,
+      "front": "Red troncal de paquetes asociada a LTE que gestiona movilidad, sesiones y conectividad IP de los usuarios.",
+      "back": "Evolved Packet Core (EPC)"
+    },
+    {
+      "id": 87,
+      "front": "Tecnología de acceso radio desarrollada por 3GPP para las redes móviles de quinta generación.",
+      "back": "5G NR"
+    },
+    {
+      "id": 88,
+      "front": "Arquitectura de quinta generación que utiliza acceso radio 5G junto con un núcleo de red 5G propio.",
+      "back": "5G Standalone (SA)"
+    },
+    {
+      "id": 89,
+      "front": "Técnica que permite utilizar múltiples antenas transmisoras y receptoras para mejorar capacidad, diversidad o cobertura de un enlace radioeléctrico.",
+      "back": "MIMO"
+    },
+    {
+      "id": 90,
+      "front": "Técnica de procesamiento de antenas que concentra espacialmente la energía de la señal hacia determinadas direcciones.",
+      "back": "Beamforming"
+    },
+    {
+      "id": 91,
+      "front": "Familia de estándares IEEE que define las capas física y de acceso al medio de las redes locales inalámbricas.",
+      "back": "IEEE 802.11"
+    },
+    {
+      "id": 92,
+      "front": "Denominación comercial de la generación inalámbrica basada en IEEE 802.11ax.",
+      "back": "Wi-Fi 6"
+    },
+    {
+      "id": 93,
+      "front": "Denominación comercial de Wi-Fi 6 cuando incorpora el uso de la banda de 6 GHz en regiones autorizadas.",
+      "back": "Wi-Fi 6E"
+    },
+    {
+      "id": 94,
+      "front": "Denominación comercial de la generación inalámbrica basada en IEEE 802.11be.",
+      "back": "Wi-Fi 7"
+    },
+    {
+      "id": 95,
+      "front": "Tecnología de comunicación inalámbrica de corto alcance utilizada para conectar periféricos y dispositivos personales en la banda de 2,4 GHz.",
+      "back": "Bluetooth"
+    },
+    {
+      "id": 96,
+      "front": "Modalidad de Bluetooth orientada a dispositivos que necesitan transmitir información con consumo energético reducido.",
+      "back": "Bluetooth Low Energy (BLE)"
+    },
+    {
+      "id": 97,
+      "front": "Tecnología de redes inalámbricas de bajo consumo basada en IEEE 802.15.4 y utilizada frecuentemente en automatización doméstica.",
+      "back": "Zigbee"
+    },
+    {
+      "id": 98,
+      "front": "Tecnología de comunicación inalámbrica de proximidad que opera habitualmente a 13,56 MHz y se utiliza en pagos e identificación.",
+      "back": "NFC"
+    },
+    {
+      "id": 99,
+      "front": "Protocolo de red de largo alcance y bajo consumo que utiliza habitualmente la modulación LoRa y una arquitectura de pasarelas.",
+      "back": "LoRaWAN"
+    },
+    {
+      "id": 100,
+      "front": "Tipo de órbita de satélite cuya altitud relativamente reducida permite generalmente una latencia menor que la de sistemas geoestacionarios.",
+      "back": "LEO"
+    }
+  ]
+}
