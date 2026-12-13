@@ -124,8 +124,8 @@
     },
     {
       "id": 25,
-      "front": "Combinador CSS que selecciona el hermano inmediatamente posterior que cumple la condición del selector.",
-      "back": "Combinador +"
+      "front": "Método de jQuery que realiza peticiones HTTP asíncronas configurables mediante opciones como url, method y data.",
+      "back": "$.ajax()"
     },
     {
       "id": 26,
@@ -214,8 +214,8 @@
     },
     {
       "id": 43,
-      "front": "Regla CSS que declara los estados intermedios que puede atravesar un elemento durante una animación.",
-      "back": "@keyframes"
+      "front": "Biblioteca JavaScript que utiliza el selector $() y ofrece métodos para manipular el DOM, gestionar eventos y realizar peticiones AJAX.",
+      "back": "jQuery"
     },
     {
       "id": 44,
@@ -334,8 +334,8 @@
     },
     {
       "id": 67,
-      "front": "Elemento XSLT que calcula una expresión y genera su representación textual como parte del resultado.",
-      "back": "xsl:value-of"
+      "front": "API de procesamiento XML del ecosistema Java que proporciona interfaces para analizar y transformar documentos mediante DOM, SAX, StAX y XSLT.",
+      "back": "JAXP"
     },
     {
       "id": 68,
