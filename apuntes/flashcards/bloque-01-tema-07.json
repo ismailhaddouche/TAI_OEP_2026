@@ -1,0 +1,506 @@
+{
+  "id": "I.7",
+  "title": "La protección de datos personales y su régimen jurídico: principios, derechos y obligaciones. Derechos digitales. Reglamento europeo de inteligencia artificial y su adaptación al ordenamiento jurídico español.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Precepto constitucional que ordena limitar por ley el uso de la informática para garantizar el honor, la intimidad y el ejercicio de los derechos.",
+      "back": "Artículo 18.4 CE"
+    },
+    {
+      "id": 2,
+      "front": "Reglamento europeo directamente aplicable que establece el régimen general de protección de las personas físicas respecto del tratamiento de sus datos personales.",
+      "back": "Reglamento (UE) 2016/679 (RGPD)"
+    },
+    {
+      "id": 3,
+      "front": "Fecha desde la que resulta aplicable el Reglamento General de Protección de Datos en los Estados miembros de la Unión Europea.",
+      "back": "25 de mayo de 2018"
+    },
+    {
+      "id": 4,
+      "front": "Norma orgánica española que adapta el ordenamiento nacional al RGPD y garantiza los derechos digitales.",
+      "back": "Ley Orgánica 3/2018 (LOPDGDD)"
+    },
+    {
+      "id": 5,
+      "front": "Norma orgánica que regula el tratamiento de datos por las autoridades competentes con fines de prevención, investigación y enjuiciamiento de infracciones penales.",
+      "back": "Ley Orgánica 7/2021"
+    },
+    {
+      "id": 6,
+      "front": "Información relativa a una persona física cuya identidad puede determinarse directa o indirectamente, por ejemplo mediante un identificador.",
+      "back": "Dato personal"
+    },
+    {
+      "id": 7,
+      "front": "Persona física identificada o identificable a la que se refieren los datos objeto de tratamiento.",
+      "back": "Interesado"
+    },
+    {
+      "id": 8,
+      "front": "Operación o conjunto de operaciones efectuadas sobre datos personales, como su recogida, almacenamiento, consulta, comunicación o supresión.",
+      "back": "Tratamiento"
+    },
+    {
+      "id": 9,
+      "front": "Conjunto estructurado de datos personales que resulta accesible con arreglo a criterios específicos, independientemente de su distribución.",
+      "back": "Fichero"
+    },
+    {
+      "id": 10,
+      "front": "Tratamiento automatizado de datos personales que permite evaluar o predecir aspectos relativos al comportamiento, rendimiento o intereses de una persona.",
+      "back": "Elaboración de perfiles"
+    },
+    {
+      "id": 11,
+      "front": "Técnica que impide atribuir directamente datos a una persona sin utilizar información adicional conservada separadamente y protegida.",
+      "back": "Seudonimización"
+    },
+    {
+      "id": 12,
+      "front": "Proceso que elimina de forma efectiva la posibilidad razonable de identificar a las personas a las que se referían los datos.",
+      "back": "Anonimización"
+    },
+    {
+      "id": 13,
+      "front": "Principio que exige recoger datos personales para fines determinados, explícitos y legítimos y evitar tratamientos posteriores incompatibles.",
+      "back": "Limitación de la finalidad"
+    },
+    {
+      "id": 14,
+      "front": "Principio que exige que los datos personales sean adecuados, pertinentes y limitados a lo necesario para los fines del tratamiento.",
+      "back": "Minimización de datos"
+    },
+    {
+      "id": 15,
+      "front": "Principio que obliga a mantener correctos y actualizados los datos personales y a rectificar o suprimir los inexactos.",
+      "back": "Exactitud"
+    },
+    {
+      "id": 16,
+      "front": "Principio que restringe el período durante el cual se conservan datos en una forma que permite identificar al interesado.",
+      "back": "Limitación del plazo de conservación"
+    },
+    {
+      "id": 17,
+      "front": "Principio que exige proteger los datos personales frente al tratamiento ilícito y a la pérdida, destrucción o daño accidental.",
+      "back": "Integridad y confidencialidad"
+    },
+    {
+      "id": 18,
+      "front": "Principio por el que el responsable debe garantizar el cumplimiento del RGPD y estar en condiciones de demostrarlo.",
+      "back": "Responsabilidad proactiva"
+    },
+    {
+      "id": 19,
+      "front": "Manifestación libre, específica, informada e inequívoca mediante la que una persona acepta el tratamiento de sus datos personales.",
+      "back": "Consentimiento"
+    },
+    {
+      "id": 20,
+      "front": "Base jurídica que permite tratar datos cuando sea necesario para proteger la vida u otros intereses esenciales de una persona física.",
+      "back": "Intereses vitales"
+    },
+    {
+      "id": 21,
+      "front": "Base jurídica del tratamiento que requiere ponderar los intereses del responsable o de terceros frente a los derechos y libertades del interesado.",
+      "back": "Interés legítimo"
+    },
+    {
+      "id": 22,
+      "front": "Edad mínima general en España para que un menor pueda prestar por sí mismo el consentimiento al tratamiento de sus datos personales, salvo actos que requieran asistencia legal.",
+      "back": "14 años"
+    },
+    {
+      "id": 23,
+      "front": "Precepto del RGPD que regula las categorías especiales de datos personales y las excepciones a la prohibición general de su tratamiento.",
+      "back": "Artículo 9"
+    },
+    {
+      "id": 24,
+      "front": "Datos personales obtenidos mediante técnicas aplicadas a características físicas, fisiológicas o conductuales que permiten o confirman la identificación única de una persona.",
+      "back": "Datos biométricos"
+    },
+    {
+      "id": 25,
+      "front": "Datos personales relativos a características genéticas heredadas o adquiridas que proporcionan información singular sobre la fisiología o salud de una persona.",
+      "back": "Datos genéticos"
+    },
+    {
+      "id": 26,
+      "front": "Persona u organismo que determina los fines y los medios del tratamiento de datos personales.",
+      "back": "Responsable del tratamiento"
+    },
+    {
+      "id": 27,
+      "front": "Persona u organismo que trata datos personales por cuenta del responsable y conforme a sus instrucciones documentadas.",
+      "back": "Encargado del tratamiento"
+    },
+    {
+      "id": 28,
+      "front": "Sujetos que determinan conjuntamente las finalidades y los medios de una misma actividad de tratamiento.",
+      "back": "Corresponsables"
+    },
+    {
+      "id": 29,
+      "front": "Profesional que informa, asesora y supervisa con independencia el cumplimiento de la normativa de protección de datos dentro de una organización.",
+      "back": "Delegado de protección de datos (DPD)"
+    },
+    {
+      "id": 30,
+      "front": "Autoridad pública independiente que supervisa la aplicación del RGPD y ejerce potestades de investigación y corrección.",
+      "back": "Autoridad de control"
+    },
+    {
+      "id": 31,
+      "front": "Derecho que permite conocer si se están tratando datos personales propios y obtener información y una copia de esos datos.",
+      "back": "Derecho de acceso"
+    },
+    {
+      "id": 32,
+      "front": "Derecho que permite solicitar la corrección de datos personales inexactos y completar los que resulten incompletos.",
+      "back": "Derecho de rectificación"
+    },
+    {
+      "id": 33,
+      "front": "Derecho que permite solicitar la eliminación de los datos personales cuando concurre alguno de los motivos previstos en el RGPD.",
+      "back": "Derecho de supresión"
+    },
+    {
+      "id": 34,
+      "front": "Derecho que permite restringir determinados usos de los datos conservados en los supuestos previstos en el artículo 18 del RGPD.",
+      "back": "Derecho a la limitación del tratamiento"
+    },
+    {
+      "id": 35,
+      "front": "Derecho a recibir los datos proporcionados en un formato estructurado, de uso común y lectura mecánica cuando concurren los requisitos del artículo 20 del RGPD.",
+      "back": "Derecho a la portabilidad"
+    },
+    {
+      "id": 36,
+      "front": "Derecho a impedir determinados tratamientos de datos por motivos relacionados con la situación particular del interesado o por mercadotecnia directa.",
+      "back": "Derecho de oposición"
+    },
+    {
+      "id": 37,
+      "front": "Derecho que protege frente a decisiones basadas únicamente en tratamientos automatizados que producen efectos jurídicos o afectan significativamente de modo similar, salvo excepciones.",
+      "back": "Derecho a no ser objeto de decisiones automatizadas"
+    },
+    {
+      "id": 38,
+      "front": "Plazo ordinario del responsable para informar sobre las actuaciones derivadas de una solicitud de ejercicio de derechos del RGPD.",
+      "back": "Un mes"
+    },
+    {
+      "id": 39,
+      "front": "Ampliación máxima del plazo ordinario de respuesta a una solicitud de derechos cuando resulta necesaria por su complejidad o número.",
+      "back": "Dos meses adicionales"
+    },
+    {
+      "id": 40,
+      "front": "Medida prevista por la LOPDGDD que reserva los datos rectificados o suprimidos e impide su tratamiento ordinario mientras puedan exigirse responsabilidades.",
+      "back": "Bloqueo de datos"
+    },
+    {
+      "id": 41,
+      "front": "Enfoque que incorpora medidas de protección de datos desde la determinación de los medios de tratamiento y durante todo su ciclo de vida.",
+      "back": "Protección de datos desde el diseño"
+    },
+    {
+      "id": 42,
+      "front": "Enfoque que configura el tratamiento para utilizar por defecto únicamente los datos necesarios para cada finalidad específica.",
+      "back": "Protección de datos por defecto"
+    },
+    {
+      "id": 43,
+      "front": "Instrumento jurídico que vincula al encargado con el responsable y especifica las instrucciones, duración, finalidad y garantías del tratamiento.",
+      "back": "Contrato de encargo del tratamiento"
+    },
+    {
+      "id": 44,
+      "front": "Documento que identifica y describe las actividades de tratamiento de datos realizadas bajo la responsabilidad de una organización.",
+      "back": "Registro de actividades de tratamiento (RAT)"
+    },
+    {
+      "id": 45,
+      "front": "Incidente de seguridad que provoca destrucción, pérdida, alteración, comunicación o acceso no autorizado a datos personales de forma accidental o ilícita.",
+      "back": "Violación de seguridad de datos personales"
+    },
+    {
+      "id": 46,
+      "front": "Plazo máximo ordinario desde que el responsable conoce una violación de seguridad que debe notificar a la autoridad de control, cuando sea posible.",
+      "back": "72 horas"
+    },
+    {
+      "id": 47,
+      "front": "Nivel de riesgo para los derechos y libertades que obliga, como regla general, a comunicar una violación de seguridad al interesado sin dilación indebida.",
+      "back": "Alto riesgo"
+    },
+    {
+      "id": 48,
+      "front": "Análisis previo que examina los riesgos de un tratamiento susceptible de entrañar un alto riesgo para las personas y las medidas destinadas a reducirlos.",
+      "back": "Evaluación de impacto en protección de datos (EIPD)"
+    },
+    {
+      "id": 49,
+      "front": "Actuación ante la autoridad de control necesaria antes del tratamiento cuando la evaluación de impacto revela un alto riesgo que no se ha mitigado suficientemente.",
+      "back": "Consulta previa"
+    },
+    {
+      "id": 50,
+      "front": "Precepto del RGPD que establece las medidas técnicas y organizativas apropiadas para garantizar la seguridad del tratamiento.",
+      "back": "Artículo 32"
+    },
+    {
+      "id": 51,
+      "front": "Instrumento de autorregulación sectorial que concreta la aplicación del RGPD y puede someterse a aprobación de la autoridad de control.",
+      "back": "Código de conducta"
+    },
+    {
+      "id": 52,
+      "front": "Resolución de la Comisión Europea que reconoce que un tercer país, territorio u organización internacional garantiza un nivel adecuado de protección de datos.",
+      "back": "Decisión de adecuación"
+    },
+    {
+      "id": 53,
+      "front": "Instrumentos contractuales aprobados conforme al RGPD para ofrecer garantías apropiadas en transferencias internacionales de datos personales.",
+      "back": "Cláusulas contractuales tipo"
+    },
+    {
+      "id": 54,
+      "front": "Políticas vinculantes de protección de datos aprobadas para transferencias internacionales dentro de un grupo empresarial o de empresas con actividad económica conjunta.",
+      "back": "Normas corporativas vinculantes (BCR)"
+    },
+    {
+      "id": 55,
+      "front": "Autoridad administrativa independiente estatal que protege el derecho fundamental a la protección de datos personales en España.",
+      "back": "Agencia Española de Protección de Datos (AEPD)"
+    },
+    {
+      "id": 56,
+      "front": "Órgano de la Unión que garantiza la aplicación coherente del RGPD y reúne a representantes de las autoridades nacionales de protección de datos.",
+      "back": "Comité Europeo de Protección de Datos"
+    },
+    {
+      "id": 57,
+      "front": "Plazo máximo general de conservación de imágenes de videovigilancia según la LOPDGDD, salvo que deban preservarse para acreditar determinados hechos.",
+      "back": "Un mes"
+    },
+    {
+      "id": 58,
+      "front": "Sistema que permite a las personas inscribirse para evitar comunicaciones comerciales no deseadas en los términos del artículo 23 de la LOPDGDD.",
+      "back": "Sistema de exclusión publicitaria"
+    },
+    {
+      "id": 59,
+      "front": "Límite máximo superior de las multas del RGPD expresado en importe fijo o porcentaje del volumen de negocio anual mundial del ejercicio anterior de una empresa.",
+      "back": "20 millones de euros o 4 %"
+    },
+    {
+      "id": 60,
+      "front": "Límite máximo inferior de las multas del RGPD expresado en importe fijo o porcentaje del volumen de negocio anual mundial del ejercicio anterior de una empresa.",
+      "back": "10 millones de euros o 2 %"
+    },
+    {
+      "id": 61,
+      "front": "Plazo de prescripción de las infracciones muy graves de protección de datos conforme a la Ley Orgánica 3/2018.",
+      "back": "Tres años"
+    },
+    {
+      "id": 62,
+      "front": "Plazo de prescripción de las infracciones graves de protección de datos conforme a la Ley Orgánica 3/2018.",
+      "back": "Dos años"
+    },
+    {
+      "id": 63,
+      "front": "Plazo de prescripción de las infracciones leves de protección de datos conforme a la Ley Orgánica 3/2018.",
+      "back": "Un año"
+    },
+    {
+      "id": 64,
+      "front": "Sanción prevista por la LOPDGDD para las Administraciones públicas y demás entidades enumeradas en su artículo 77 en lugar de la multa administrativa.",
+      "back": "Apercibimiento"
+    },
+    {
+      "id": 65,
+      "front": "Título de la Ley Orgánica 3/2018 que regula las garantías de los derechos digitales en sus artículos 79 a 97.",
+      "back": "Título X"
+    },
+    {
+      "id": 66,
+      "front": "Derecho de los usuarios a que los proveedores de acceso a Internet ofrezcan un suministro transparente y sin discriminación por motivos técnicos o económicos.",
+      "back": "Neutralidad de Internet"
+    },
+    {
+      "id": 67,
+      "front": "Derecho de los trabajadores y empleados públicos a no atender comunicaciones profesionales fuera del tiempo de trabajo en los términos legalmente establecidos.",
+      "back": "Desconexión digital"
+    },
+    {
+      "id": 68,
+      "front": "Derecho que permite solicitar que los buscadores eliminen determinados enlaces de los resultados obtenidos mediante una búsqueda por el nombre de una persona.",
+      "back": "Derecho al olvido en búsquedas de Internet"
+    },
+    {
+      "id": 69,
+      "front": "Derecho que permite solicitar la eliminación de determinados datos personales publicados en servicios de redes sociales y servicios equivalentes.",
+      "back": "Derecho al olvido en redes sociales"
+    },
+    {
+      "id": 70,
+      "front": "Derecho digital que regula el acceso a contenidos de una persona fallecida y la gestión de sus instrucciones sobre su destino en los términos legales.",
+      "back": "Derecho al testamento digital"
+    },
+    {
+      "id": 71,
+      "front": "Reglamento europeo que armoniza las condiciones de comercialización, puesta en servicio y utilización de sistemas de inteligencia artificial para proteger derechos fundamentales.",
+      "back": "Reglamento (UE) 2024/1689 (RIA)"
+    },
+    {
+      "id": 72,
+      "front": "Sistema basado en una máquina que infiere a partir de entradas cómo generar predicciones, contenidos, recomendaciones o decisiones con distintos niveles de autonomía.",
+      "back": "Sistema de inteligencia artificial"
+    },
+    {
+      "id": 73,
+      "front": "Operador que desarrolla o encarga el desarrollo de un sistema o modelo de IA y lo comercializa bajo su propio nombre o marca.",
+      "back": "Proveedor"
+    },
+    {
+      "id": 74,
+      "front": "Operador que utiliza un sistema de IA bajo su propia autoridad, salvo cuando se emplea exclusivamente en actividades personales no profesionales.",
+      "back": "Responsable del despliegue"
+    },
+    {
+      "id": 75,
+      "front": "Operador establecido en la Unión que introduce en su mercado un sistema de IA procedente de un proveedor establecido fuera de ella.",
+      "back": "Importador"
+    },
+    {
+      "id": 76,
+      "front": "Operador de la cadena de suministro que comercializa un sistema de IA sin tener la condición de proveedor ni de importador.",
+      "back": "Distribuidor"
+    },
+    {
+      "id": 77,
+      "front": "Conjunto de conocimientos, competencias y comprensión que permite utilizar sistemas de IA de manera informada y reconocer sus riesgos y oportunidades.",
+      "back": "Alfabetización en IA"
+    },
+    {
+      "id": 78,
+      "front": "Precepto del Reglamento de Inteligencia Artificial que establece las prácticas de IA expresamente prohibidas.",
+      "back": "Artículo 5 RIA"
+    },
+    {
+      "id": 79,
+      "front": "Práctica prohibida que clasifica a personas según su comportamiento o características personales y produce un trato perjudicial injustificado o desproporcionado.",
+      "back": "Puntuación social"
+    },
+    {
+      "id": 80,
+      "front": "Práctica generalmente prohibida en centros de trabajo y educativos que utiliza IA para inferir estados emocionales, salvo los fines médicos o de seguridad previstos.",
+      "back": "Reconocimiento de emociones"
+    },
+    {
+      "id": 81,
+      "front": "Anexo del Reglamento de IA que enumera ámbitos de alto riesgo como empleo, educación, infraestructuras críticas, biometría y servicios públicos esenciales.",
+      "back": "Anexo III"
+    },
+    {
+      "id": 82,
+      "front": "Anexo del Reglamento de IA que recoge legislación armonizada de productos cuya evaluación de conformidad puede determinar su clasificación como alto riesgo.",
+      "back": "Anexo I"
+    },
+    {
+      "id": 83,
+      "front": "Requisito de los sistemas de IA de alto riesgo que permite a personas físicas controlar su funcionamiento e intervenir cuando sea necesario.",
+      "back": "Supervisión humana"
+    },
+    {
+      "id": 84,
+      "front": "Análisis exigido antes del primer uso de determinados sistemas de IA de alto riesgo por organismos públicos y otros responsables del despliegue previstos legalmente.",
+      "back": "Evaluación de impacto sobre los derechos fundamentales"
+    },
+    {
+      "id": 85,
+      "front": "Período mínimo ordinario de conservación de los registros automáticos de un sistema de alto riesgo bajo el control del responsable del despliegue.",
+      "back": "Seis meses"
+    },
+    {
+      "id": 86,
+      "front": "Precepto del Reglamento de IA que establece obligaciones de transparencia para sistemas interactivos, contenido sintético y determinados usos biométricos.",
+      "back": "Artículo 50 RIA"
+    },
+    {
+      "id": 87,
+      "front": "Contenido de imagen, audio o vídeo generado o manipulado mediante IA que se asemeja a personas, objetos o acontecimientos reales y puede parecer auténtico.",
+      "back": "Ultrafalsificación (deepfake)"
+    },
+    {
+      "id": 88,
+      "front": "Modelo de IA que presenta una generalidad significativa y puede realizar una amplia variedad de tareas e integrarse en diferentes sistemas posteriores.",
+      "back": "Modelo de IA de uso general (GPAI)"
+    },
+    {
+      "id": 89,
+      "front": "Categoría de riesgo de los modelos de IA de uso general que poseen capacidades de gran impacto y pueden producir efectos negativos de alcance significativo.",
+      "back": "Riesgo sistémico"
+    },
+    {
+      "id": 90,
+      "front": "Umbral de operaciones de coma flotante acumuladas de entrenamiento cuya superación permite presumir capacidades de gran impacto en un modelo de IA de uso general.",
+      "back": "10²⁵ FLOP"
+    },
+    {
+      "id": 91,
+      "front": "Entorno supervisado que permite desarrollar, probar y validar sistemas innovadores de inteligencia artificial en condiciones controladas.",
+      "back": "Espacio controlado de pruebas (sandbox)"
+    },
+    {
+      "id": 92,
+      "front": "Órgano integrado en la Comisión Europea que supervisa, entre otras materias, las obligaciones aplicables a los modelos de IA de uso general.",
+      "back": "Oficina de IA"
+    },
+    {
+      "id": 93,
+      "front": "Órgano europeo formado por representantes de los Estados miembros que facilita la coordinación y asesora sobre la aplicación del Reglamento de IA.",
+      "back": "Consejo Europeo de Inteligencia Artificial"
+    },
+    {
+      "id": 94,
+      "front": "Entidades designadas para realizar evaluaciones de conformidad de sistemas de IA por terceros cuando las exige el Reglamento.",
+      "back": "Organismos notificados"
+    },
+    {
+      "id": 95,
+      "front": "Agencia estatal española cuyo estatuto le atribuye funciones de supervisión, asesoramiento y formación en inteligencia artificial.",
+      "back": "Agencia Española de Supervisión de Inteligencia Artificial (AESIA)"
+    },
+    {
+      "id": 96,
+      "front": "Real decreto que aprueba el Estatuto de la Agencia Española de Supervisión de Inteligencia Artificial.",
+      "back": "Real Decreto 729/2023"
+    },
+    {
+      "id": 97,
+      "front": "Precepto del Reglamento de IA que permite presentar reclamaciones ante la autoridad de vigilancia del mercado por posibles infracciones del Reglamento.",
+      "back": "Artículo 85 RIA"
+    },
+    {
+      "id": 98,
+      "front": "Precepto del Reglamento de IA que reconoce el derecho a obtener una explicación de determinadas decisiones basadas en resultados de sistemas de alto riesgo.",
+      "back": "Artículo 86 RIA"
+    },
+    {
+      "id": 99,
+      "front": "Importe o porcentaje máximo general para empresas por incumplir la prohibición de prácticas de inteligencia artificial, con las reglas específicas para pymes.",
+      "back": "35 millones de euros o 7 %"
+    },
+    {
+      "id": 100,
+      "front": "Actuación administrativa realizada íntegramente por medios electrónicos sin intervención directa de un empleado público en un procedimiento administrativo.",
+      "back": "Actuación administrativa automatizada"
+    }
+  ]
+}
