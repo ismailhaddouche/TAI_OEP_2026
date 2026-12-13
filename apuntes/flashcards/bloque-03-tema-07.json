@@ -94,7 +94,7 @@
     },
     {
       "id": 19,
-      "front": "Atributo booleano HTML que impide validar un formulario mientras un control aplicable carezca de un valor obligatorio.",
+      "front": "Atributo booleano HTML que exige un valor en determinados controles y provoca un fallo de la validación de restricciones si ese requisito no se satisface.",
       "back": "required"
     },
     {
@@ -149,7 +149,7 @@
     },
     {
       "id": 30,
-      "front": "Propiedad de una declaración CSS que determina su prioridad relativa según la composición de su selector cuando los demás criterios pertinentes coinciden.",
+      "front": "Criterio de resolución de conflictos CSS que pondera la estructura de los selectores y permite comparar su prioridad cuando coinciden origen, importancia y capa.",
       "back": "Especificidad"
     },
     {
@@ -274,8 +274,8 @@
     },
     {
       "id": 55,
-      "front": "Elemento XSD que define un grupo de componentes que deben aparecer en el orden establecido.",
-      "back": "xs:sequence"
+      "front": "Elemento de XML Schema que define alternativas de contenido y permite seleccionar una de las partículas declaradas por ocurrencia.",
+      "back": "xs:choice"
     },
     {
       "id": 56,
@@ -309,7 +309,7 @@
     },
     {
       "id": 62,
-      "front": "Abreviatura XPath que permite seleccionar nodos descendientes sin especificar cada nivel intermedio de la jerarquía.",
+      "front": "Abreviatura XPath equivalente a insertar descendant-or-self::node() entre pasos de una ruta, permitiendo búsquedas a través de distintos niveles de profundidad.",
       "back": "//"
     },
     {
@@ -364,7 +364,7 @@
     },
     {
       "id": 73,
-      "front": "Palabra reservada JavaScript que declara una vinculación de ámbito de bloque que no puede reasignarse después de inicializarse.",
+      "front": "Palabra reservada de JavaScript que declara una vinculación de ámbito de bloque que no admite reasignación tras inicializarse, aunque el objeto referido pueda ser mutable.",
       "back": "const"
     },
     {
@@ -429,7 +429,7 @@
     },
     {
       "id": 86,
-      "front": "API del navegador que conserva pares clave-valor asociados a un origen y a la sesión de una pestaña concreta.",
+      "front": "API de almacenamiento web que conserva pares clave-valor separados por origen y contexto de navegación de nivel superior, normalmente durante la vida de la pestaña.",
       "back": "sessionStorage"
     },
     {
