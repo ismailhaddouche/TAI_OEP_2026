@@ -1,0 +1,506 @@
+{
+  "id": "IV.7",
+  "title": "El modelo TCP/IP y el modelo de referencia de interconexión de sistemas abiertos (OSI) de ISO. Protocolos TCP/IP.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Modelo de referencia de ISO que organiza las funciones de comunicación entre sistemas abiertos en siete capas.",
+      "back": "OSI"
+    },
+    {
+      "id": 2,
+      "front": "Capa OSI responsable de transmitir bits mediante señales eléctricas, ópticas o radioeléctricas sobre un medio físico.",
+      "back": "Física"
+    },
+    {
+      "id": 3,
+      "front": "Capa OSI que organiza bits en tramas y controla la comunicación entre nodos directamente conectados.",
+      "back": "Enlace de datos"
+    },
+    {
+      "id": 4,
+      "front": "Capa OSI que proporciona direccionamiento lógico y encaminamiento de paquetes entre redes diferentes.",
+      "back": "Red"
+    },
+    {
+      "id": 5,
+      "front": "Capa OSI que proporciona comunicación extremo a extremo entre procesos mediante mecanismos de segmentación y control de flujo.",
+      "back": "Transporte"
+    },
+    {
+      "id": 6,
+      "front": "Capa OSI que organiza el diálogo entre aplicaciones y permite establecer, gestionar y finalizar sesiones.",
+      "back": "Sesión"
+    },
+    {
+      "id": 7,
+      "front": "Capa OSI que adapta la representación de datos intercambiados mediante funciones como codificación y conversión de formatos.",
+      "back": "Presentación"
+    },
+    {
+      "id": 8,
+      "front": "Capa OSI que proporciona servicios de comunicación directamente a los procesos de aplicación.",
+      "back": "Aplicación"
+    },
+    {
+      "id": 9,
+      "front": "Proceso por el que cada capa incorpora información de control a los datos recibidos de la capa superior.",
+      "back": "Encapsulación"
+    },
+    {
+      "id": 10,
+      "front": "Unidad de datos del protocolo TCP que contiene una cabecera de transporte y los datos de aplicación correspondientes.",
+      "back": "Segmento"
+    },
+    {
+      "id": 11,
+      "front": "Unidad de datos de enlace que incorpora información de direccionamiento físico y mecanismos de comprobación de errores.",
+      "back": "Trama"
+    },
+    {
+      "id": 12,
+      "front": "Protocolo que obtiene una dirección MAC a partir de una dirección IPv4 dentro del enlace local.",
+      "back": "ARP"
+    },
+    {
+      "id": 13,
+      "front": "Dirección física Ethernet habitual cuya longitud es de 48 bits y que identifica una interfaz de red.",
+      "back": "MAC"
+    },
+    {
+      "id": 14,
+      "front": "Protocolo de red sin conexión que proporciona direccionamiento de 32 bits y entrega de datagramas sin garantías de fiabilidad.",
+      "back": "IPv4"
+    },
+    {
+      "id": 15,
+      "front": "Campo IPv4 de cuatro bits que indica la longitud de la cabecera en palabras de 32 bits.",
+      "back": "IHL"
+    },
+    {
+      "id": 16,
+      "front": "Campo IPv4 que se decrementa al atravesar routers para impedir que los paquetes circulen indefinidamente.",
+      "back": "TTL"
+    },
+    {
+      "id": 17,
+      "front": "Campo IPv4 que identifica el protocolo de nivel superior encapsulado dentro del paquete.",
+      "back": "Protocol"
+    },
+    {
+      "id": 18,
+      "front": "Campo de la cabecera IPv4 que verifica la integridad de la propia cabecera, pero no de los datos transportados.",
+      "back": "Header Checksum"
+    },
+    {
+      "id": 19,
+      "front": "Tamaño máximo de la unidad de datos que puede transmitirse por un enlace sin fragmentación en las condiciones establecidas.",
+      "back": "MTU"
+    },
+    {
+      "id": 20,
+      "front": "Indicador IPv4 que impide que un router fragmente un datagrama durante su encaminamiento.",
+      "back": "DF (Don't Fragment)"
+    },
+    {
+      "id": 21,
+      "front": "Indicador IPv4 que señala que existen fragmentos adicionales después del fragmento actual.",
+      "back": "MF (More Fragments)"
+    },
+    {
+      "id": 22,
+      "front": "Campo de IPv4 que expresa la posición de los datos de un fragmento respecto del datagrama original en unidades de ocho bytes.",
+      "back": "Fragment Offset"
+    },
+    {
+      "id": 23,
+      "front": "Tamaño máximo en bytes de un datagrama IPv4, incluida su cabecera, según el campo Total Length.",
+      "back": "65.535 bytes"
+    },
+    {
+      "id": 24,
+      "front": "Intervalo de direcciones IPv4 privadas correspondiente a un bloque con prefijo de ocho bits definido por RFC 1918.",
+      "back": "10.0.0.0/8"
+    },
+    {
+      "id": 25,
+      "front": "Intervalo privado IPv4 definido por RFC 1918 que abarca desde 172.16.0.0 hasta 172.31.255.255.",
+      "back": "172.16.0.0/12"
+    },
+    {
+      "id": 26,
+      "front": "Bloque privado IPv4 definido por RFC 1918 que comprende las direcciones cuyo comienzo es 192.168.",
+      "back": "192.168.0.0/16"
+    },
+    {
+      "id": 27,
+      "front": "Bloque IPv4 reservado para comunicaciones internas de retorno al propio equipo.",
+      "back": "127.0.0.0/8"
+    },
+    {
+      "id": 28,
+      "front": "Bloque de direcciones IPv4 de enlace local utilizado para autoconfiguración cuando no se obtiene una dirección convencional.",
+      "back": "169.254.0.0/16"
+    },
+    {
+      "id": 29,
+      "front": "Bloque IPv4 reservado para direccionamiento multicast que corresponde históricamente a la clase D.",
+      "back": "224.0.0.0/4"
+    },
+    {
+      "id": 30,
+      "front": "Dirección IPv4 de difusión limitada utilizada para transmitir a todos los equipos del enlace local sin atravesar routers.",
+      "back": "255.255.255.255"
+    },
+    {
+      "id": 31,
+      "front": "Notación que representa redes IP mediante una dirección seguida del número de bits correspondientes al prefijo de red.",
+      "back": "CIDR"
+    },
+    {
+      "id": 32,
+      "front": "Técnica que utiliza máscaras de subred de diferentes longitudes para adaptar el espacio de direcciones a distintas necesidades.",
+      "back": "VLSM"
+    },
+    {
+      "id": 33,
+      "front": "Máscara decimal IPv4 equivalente a un prefijo de red de 24 bits consecutivos.",
+      "back": "255.255.255.0"
+    },
+    {
+      "id": 34,
+      "front": "Máscara decimal IPv4 que representa un prefijo de 26 bits y deja seis bits para identificar posiciones dentro de la subred.",
+      "back": "255.255.255.192"
+    },
+    {
+      "id": 35,
+      "front": "Número de direcciones de host ordinariamente utilizables en una subred IPv4 con prefijo de 27 bits.",
+      "back": "30"
+    },
+    {
+      "id": 36,
+      "front": "Prefijo IPv4 utilizado para enlaces punto a punto conforme a RFC 3021, aprovechando las dos direcciones del bloque.",
+      "back": "/31"
+    },
+    {
+      "id": 37,
+      "front": "Dirección que identifica una subred IPv4 cuando todos los bits de la parte de host están a cero.",
+      "back": "Dirección de red"
+    },
+    {
+      "id": 38,
+      "front": "Regla de encaminamiento que selecciona la ruta coincidente cuyo prefijo tiene el mayor número de bits significativos.",
+      "back": "Longest Prefix Match"
+    },
+    {
+      "id": 39,
+      "front": "Prefijo IPv4 que representa la ruta utilizada cuando no existe otra coincidencia más específica en la tabla de encaminamiento.",
+      "back": "0.0.0.0/0"
+    },
+    {
+      "id": 40,
+      "front": "Protocolo de encaminamiento interior de vector distancia que utiliza el número de saltos como métrica.",
+      "back": "RIP"
+    },
+    {
+      "id": 41,
+      "front": "Número máximo de saltos que RIP considera alcanzable antes de declarar un destino inaccesible.",
+      "back": "15"
+    },
+    {
+      "id": 42,
+      "front": "Protocolo de encaminamiento interior de estado de enlace que calcula caminos mediante el algoritmo de Dijkstra.",
+      "back": "OSPF"
+    },
+    {
+      "id": 43,
+      "front": "Identificador del área troncal que conecta las demás áreas de una arquitectura OSPF.",
+      "back": "Área 0"
+    },
+    {
+      "id": 44,
+      "front": "Protocolo de encaminamiento entre sistemas autónomos que intercambia información de alcanzabilidad y atributos de trayectoria.",
+      "back": "BGP"
+    },
+    {
+      "id": 45,
+      "front": "Protocolo de encaminamiento interior de estado de enlace originado en el modelo OSI y empleado también para transportar rutas IP.",
+      "back": "IS-IS"
+    },
+    {
+      "id": 46,
+      "front": "Mecanismo que modifica las direcciones IP de los paquetes al atravesar un dispositivo de interconexión.",
+      "back": "NAT"
+    },
+    {
+      "id": 47,
+      "front": "Variante de traducción de direcciones que permite compartir una dirección IP pública mediante diferentes puertos de transporte.",
+      "back": "PAT (NAPT)"
+    },
+    {
+      "id": 48,
+      "front": "Protocolo de red que amplía las direcciones a 128 bits y utiliza una cabecera base de longitud fija.",
+      "back": "IPv6"
+    },
+    {
+      "id": 49,
+      "front": "Longitud en bytes de la cabecera base de IPv6, sin incluir las cabeceras de extensión.",
+      "back": "40 bytes"
+    },
+    {
+      "id": 50,
+      "front": "Notación IPv6 que permite sustituir una secuencia consecutiva de grupos de ceros una única vez dentro de una dirección.",
+      "back": "::"
+    },
+    {
+      "id": 51,
+      "front": "Dirección IPv6 reservada para comunicaciones de retorno al propio equipo dentro de la pila de red.",
+      "back": "::1"
+    },
+    {
+      "id": 52,
+      "front": "Dirección IPv6 que representa la ausencia de una dirección asignada y no puede utilizarse como destino ordinario.",
+      "back": "::"
+    },
+    {
+      "id": 53,
+      "front": "Prefijo IPv6 reservado para direcciones de enlace local que no se encaminan fuera del enlace correspondiente.",
+      "back": "fe80::/10"
+    },
+    {
+      "id": 54,
+      "front": "Bloque IPv6 reservado para direcciones locales únicas destinadas a comunicaciones internas de organizaciones.",
+      "back": "fc00::/7"
+    },
+    {
+      "id": 55,
+      "front": "Bloque IPv6 que identifica direcciones multicast destinadas a grupos de interfaces.",
+      "back": "ff00::/8"
+    },
+    {
+      "id": 56,
+      "front": "Campo IPv6 de ocho bits que limita el número de saltos que puede atravesar un paquete antes de descartarse.",
+      "back": "Hop Limit"
+    },
+    {
+      "id": 57,
+      "front": "Campo IPv6 que identifica la siguiente cabecera de extensión o el protocolo de nivel superior transportado.",
+      "back": "Next Header"
+    },
+    {
+      "id": 58,
+      "front": "Protocolo IPv6 basado en ICMPv6 que descubre vecinos, routers y direcciones de enlace.",
+      "back": "Neighbor Discovery (NDP)"
+    },
+    {
+      "id": 59,
+      "front": "Mecanismo de IPv6 que permite configurar automáticamente direcciones a partir de información anunciada por los routers.",
+      "back": "SLAAC"
+    },
+    {
+      "id": 60,
+      "front": "Mensaje ICMPv6 utilizado por routers para anunciar prefijos y parámetros de configuración a los equipos del enlace.",
+      "back": "Router Advertisement"
+    },
+    {
+      "id": 61,
+      "front": "Mecanismo de IPv6 que comprueba si una dirección ya está siendo utilizada antes de asignarla a una interfaz.",
+      "back": "Duplicate Address Detection (DAD)"
+    },
+    {
+      "id": 62,
+      "front": "Técnica de transición que permite a un equipo funcionar simultáneamente con las pilas de protocolos IPv4 e IPv6.",
+      "back": "Dual stack"
+    },
+    {
+      "id": 63,
+      "front": "Mecanismo de traducción que facilita la comunicación de clientes IPv6 con servicios que disponen únicamente de direcciones IPv4.",
+      "back": "NAT64"
+    },
+    {
+      "id": 64,
+      "front": "Protocolo que transporta mensajes de control y diagnóstico relacionados con el funcionamiento de IPv4.",
+      "back": "ICMP"
+    },
+    {
+      "id": 65,
+      "front": "Mensaje ICMP utilizado para solicitar una respuesta del destino durante una comprobación de conectividad mediante ping.",
+      "back": "Echo Request"
+    },
+    {
+      "id": 66,
+      "front": "Mensaje ICMP que indica que un paquete ha sido descartado por agotarse su tiempo de vida durante el encaminamiento.",
+      "back": "Time Exceeded"
+    },
+    {
+      "id": 67,
+      "front": "Protocolo que gestiona la pertenencia de equipos a grupos multicast en redes IPv4.",
+      "back": "IGMP"
+    },
+    {
+      "id": 68,
+      "front": "Mecanismo basado en ICMPv6 que permite a routers descubrir los receptores interesados en grupos multicast IPv6.",
+      "back": "MLD"
+    },
+    {
+      "id": 69,
+      "front": "Identificador decimal del campo Protocol de IPv4 que corresponde al protocolo TCP.",
+      "back": "6"
+    },
+    {
+      "id": 70,
+      "front": "Identificador decimal del campo Protocol de IPv4 que corresponde al protocolo UDP.",
+      "back": "17"
+    },
+    {
+      "id": 71,
+      "front": "Protocolo de transporte sin conexión que transmite datagramas sin garantizar entrega, orden ni retransmisión.",
+      "back": "UDP"
+    },
+    {
+      "id": 72,
+      "front": "Longitud en bytes de la cabecera fija de UDP que incluye puertos, longitud y suma de comprobación.",
+      "back": "8 bytes"
+    },
+    {
+      "id": 73,
+      "front": "Protocolo de transporte orientado a conexión que proporciona un flujo fiable y ordenado de bytes entre aplicaciones.",
+      "back": "TCP"
+    },
+    {
+      "id": 74,
+      "front": "Longitud mínima en bytes de la cabecera TCP cuando no contiene opciones adicionales.",
+      "back": "20 bytes"
+    },
+    {
+      "id": 75,
+      "front": "Identificador de 16 bits que permite distinguir los procesos o servicios de transporte asociados a una dirección IP.",
+      "back": "Puerto"
+    },
+    {
+      "id": 76,
+      "front": "Intervalo de puertos de transporte clasificados por IANA como puertos de sistema o bien conocidos.",
+      "back": "0–1023"
+    },
+    {
+      "id": 77,
+      "front": "Indicador TCP empleado para iniciar una conexión y sincronizar los números de secuencia iniciales.",
+      "back": "SYN"
+    },
+    {
+      "id": 78,
+      "front": "Indicador TCP que señala que el campo de número de confirmación contiene información válida.",
+      "back": "ACK"
+    },
+    {
+      "id": 79,
+      "front": "Indicador TCP que expresa que un extremo ha terminado de enviar datos y solicita el cierre de su sentido de transmisión.",
+      "back": "FIN"
+    },
+    {
+      "id": 80,
+      "front": "Indicador TCP que solicita el restablecimiento o terminación abrupta de una conexión.",
+      "back": "RST"
+    },
+    {
+      "id": 81,
+      "front": "Procedimiento de establecimiento de una conexión TCP mediante el intercambio de mensajes SYN, SYN-ACK y ACK.",
+      "back": "Three-way handshake"
+    },
+    {
+      "id": 82,
+      "front": "Campo TCP que identifica la posición del primer byte de datos del segmento dentro del flujo de comunicación.",
+      "back": "Sequence Number"
+    },
+    {
+      "id": 83,
+      "front": "Mecanismo TCP que regula la cantidad de datos pendientes de confirmación que puede enviar un extremo según la capacidad anunciada por el receptor.",
+      "back": "Ventana deslizante"
+    },
+    {
+      "id": 84,
+      "front": "Opción TCP que informa del tamaño máximo de datos que un extremo está dispuesto a recibir en un segmento.",
+      "back": "MSS"
+    },
+    {
+      "id": 85,
+      "front": "Opción TCP que permite informar de bloques de datos recibidos fuera de orden para facilitar retransmisiones selectivas.",
+      "back": "SACK"
+    },
+    {
+      "id": 86,
+      "front": "Mecanismo de control de congestión TCP que incrementa progresivamente la ventana de congestión al comienzo de una transmisión.",
+      "back": "Slow start"
+    },
+    {
+      "id": 87,
+      "front": "Protocolo de transporte orientado a mensajes que admite múltiples flujos dentro de una asociación y mecanismos de multihoming.",
+      "back": "SCTP"
+    },
+    {
+      "id": 88,
+      "front": "Protocolo de transporte seguro basado en UDP que integra TLS y permite múltiples flujos independientes, utilizado por HTTP/3.",
+      "back": "QUIC"
+    },
+    {
+      "id": 89,
+      "front": "Protocolo de aplicación que resuelve nombres de dominio y utiliza habitualmente los puertos TCP y UDP 53.",
+      "back": "DNS"
+    },
+    {
+      "id": 90,
+      "front": "Protocolo de transferencia de archivos que utiliza habitualmente TCP 21 para su conexión de control.",
+      "back": "FTP"
+    },
+    {
+      "id": 91,
+      "front": "Puerto TCP utilizado habitualmente para acceder a servicios HTTP sin protección TLS.",
+      "back": "80"
+    },
+    {
+      "id": 92,
+      "front": "Puerto TCP habitual de HTTPS y también puerto UDP empleado habitualmente por HTTP/3.",
+      "back": "443"
+    },
+    {
+      "id": 93,
+      "front": "Puerto TCP habitual utilizado por el protocolo SSH para acceso remoto seguro.",
+      "back": "22"
+    },
+    {
+      "id": 94,
+      "front": "Puerto TCP habitual utilizado por el protocolo Telnet para terminal remoto sin cifrado propio.",
+      "back": "23"
+    },
+    {
+      "id": 95,
+      "front": "Puerto TCP habitual utilizado por LDAP sin TLS implícito, con posibilidad de negociar StartTLS.",
+      "back": "389"
+    },
+    {
+      "id": 96,
+      "front": "Puerto TCP habitual de LDAP protegido mediante TLS implícito.",
+      "back": "636"
+    },
+    {
+      "id": 97,
+      "front": "Protocolo de sincronización de relojes de red que utiliza habitualmente el puerto UDP 123.",
+      "back": "NTP"
+    },
+    {
+      "id": 98,
+      "front": "Protocolo de señalización utilizado para iniciar, modificar y terminar sesiones multimedia sobre redes IP.",
+      "back": "SIP"
+    },
+    {
+      "id": 99,
+      "front": "Protocolo que transporta flujos multimedia en tiempo real mediante números de secuencia y marcas temporales.",
+      "back": "RTP"
+    },
+    {
+      "id": 100,
+      "front": "Protocolo complementario de RTP que intercambia informes sobre calidad de recepción y sincronización de flujos.",
+      "back": "RTCP"
+    }
+  ]
+}
