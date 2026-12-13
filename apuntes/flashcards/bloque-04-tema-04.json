@@ -289,13 +289,13 @@
     },
     {
       "id": 58,
-      "front": "Versión de Spanning Tree que mejora la velocidad de convergencia después de cambios en la topología de red.",
-      "back": "RSTP"
+      "front": "Versión original del protocolo de gestión SNMP que utiliza cadenas de comunidad y no incorpora autenticación ni privacidad criptográficas propias.",
+      "back": "SNMPv1"
     },
     {
       "id": 59,
-      "front": "Protocolo que permite negociar la agrupación de varios enlaces físicos Ethernet en un enlace lógico.",
-      "back": "LACP"
+      "front": "Versión de SNMP basada en comunidades que añade operaciones como GETBULK y contadores de mayor tamaño sin incorporar cifrado propio.",
+      "back": "SNMPv2c"
     },
     {
       "id": 60,
@@ -329,7 +329,7 @@
     },
     {
       "id": 66,
-      "front": "Indicador que mide el tiempo que tarda una petición de red en llegar a su destino y regresar al origen.",
+      "front": "Métrica de red que expresa el tiempo transcurrido desde el envío de una unidad o solicitud hasta recibir la respuesta del extremo remoto.",
       "back": "RTT"
     },
     {
@@ -364,7 +364,7 @@
     },
     {
       "id": 73,
-      "front": "Estructura lógica que describe los objetos gestionables de un dispositivo y sus tipos mediante módulos de información de gestión.",
+      "front": "Conjunto de definiciones de objetos gestionables y sus tipos, organizado en módulos para la supervisión y administración mediante SNMP.",
       "back": "MIB"
     },
     {
@@ -374,7 +374,7 @@
     },
     {
       "id": 75,
-      "front": "Operación SNMP que recupera el objeto siguiente en el orden lexicográfico del árbol de identificadores.",
+      "front": "Operación SNMP que recupera el objeto situado inmediatamente después del identificador solicitado en el orden lexicográfico del árbol de objetos.",
       "back": "GETNEXT"
     },
     {
@@ -394,7 +394,7 @@
     },
     {
       "id": 79,
-      "front": "Nivel de seguridad USM de SNMPv3 que proporciona autenticación e integridad, pero no cifrado de los mensajes.",
+      "front": "Nivel de seguridad USM de SNMPv3 que autentica mensajes y protege su integridad sin proporcionar privacidad mediante cifrado.",
       "back": "authNoPriv"
     },
     {
