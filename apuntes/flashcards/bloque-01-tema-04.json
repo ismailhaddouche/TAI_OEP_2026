@@ -1,0 +1,506 @@
+{
+  "id": "I.4",
+  "title": "El texto refundido del Estatuto Básico del Empleado Público y demás normativa de aplicación: derechos y deberes, formas de provisión de puestos, promoción interna y carrera profesional; situaciones administrativas, incompatibilidades y régimen sancionador. La Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno. La Agenda 2030 y los Objetivos de Desarrollo Sostenible.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Norma con rango de ley que aprueba el texto refundido del Estatuto Básico del Empleado Público.",
+      "back": "Real Decreto Legislativo 5/2015"
+    },
+    {
+      "id": 2,
+      "front": "Reglamento que regula el ingreso, la provisión de puestos y la promoción profesional de funcionarios civiles de la AGE.",
+      "back": "Real Decreto 364/1995"
+    },
+    {
+      "id": 3,
+      "front": "Reglamento que desarrolla las situaciones administrativas de los funcionarios civiles de la AGE.",
+      "back": "Real Decreto 365/1995"
+    },
+    {
+      "id": 4,
+      "front": "Norma que establece el régimen general de incompatibilidades del personal al servicio de las Administraciones públicas.",
+      "back": "Ley 53/1984"
+    },
+    {
+      "id": 5,
+      "front": "Reglamento disciplinario específico de los funcionarios de la Administración del Estado.",
+      "back": "Real Decreto 33/1986"
+    },
+    {
+      "id": 6,
+      "front": "Empleado público vinculado a una Administración mediante nombramiento legal y relación estatutaria permanente de derecho administrativo.",
+      "back": "Funcionario de carrera"
+    },
+    {
+      "id": 7,
+      "front": "Empleado nombrado temporalmente para realizar funciones de carrera por razones justificadas de necesidad y urgencia.",
+      "back": "Funcionario interino"
+    },
+    {
+      "id": 8,
+      "front": "Empleado público que presta servicios retribuidos en virtud de un contrato de trabajo formalizado por escrito.",
+      "back": "Personal laboral"
+    },
+    {
+      "id": 9,
+      "front": "Empleado nombrado con carácter no permanente para funciones expresamente calificadas de confianza o asesoramiento especial.",
+      "back": "Personal eventual"
+    },
+    {
+      "id": 10,
+      "front": "Duración máxima general del nombramiento interino por vacante que no puede cubrirse con funcionarios de carrera.",
+      "back": "Tres años"
+    },
+    {
+      "id": 11,
+      "front": "Duración máxima del nombramiento interino por exceso o acumulación de tareas dentro de un período de dieciocho meses.",
+      "back": "Nueve meses"
+    },
+    {
+      "id": 12,
+      "front": "Duración inicial máxima de un programa temporal que puede justificar un nombramiento interino, sin contar la posible ampliación legal.",
+      "back": "Tres años"
+    },
+    {
+      "id": 13,
+      "front": "Grupo de clasificación profesional para cuyo acceso se exige el título de Técnico Superior.",
+      "back": "Grupo B"
+    },
+    {
+      "id": 14,
+      "front": "Subgrupo de clasificación profesional que exige el título de Bachiller o Técnico.",
+      "back": "C1"
+    },
+    {
+      "id": 15,
+      "front": "Subgrupo de clasificación profesional que exige el título de Graduado en Educación Secundaria Obligatoria.",
+      "back": "C2"
+    },
+    {
+      "id": 16,
+      "front": "Edad mínima general establecida en el artículo 56 del EBEP para participar en procesos selectivos de empleo público.",
+      "back": "16 años"
+    },
+    {
+      "id": 17,
+      "front": "Principios constitucionales que rigen el acceso a funciones y cargos públicos y la selección de empleados públicos.",
+      "back": "Igualdad, mérito y capacidad"
+    },
+    {
+      "id": 18,
+      "front": "Sistema selectivo de funcionarios de carrera que puede utilizarse únicamente de forma excepcional en virtud de una ley.",
+      "back": "Concurso de méritos"
+    },
+    {
+      "id": 19,
+      "front": "Acto que culmina la adquisición de la condición de funcionario de carrera tras superar el proceso, el nombramiento y el acatamiento del ordenamiento.",
+      "back": "Toma de posesión"
+    },
+    {
+      "id": 20,
+      "front": "Edad máxima hasta la que puede prolongarse el servicio activo conforme a las leyes de función pública, salvo regímenes específicos.",
+      "back": "70 años"
+    },
+    {
+      "id": 21,
+      "front": "Derecho individual del funcionario de carrera a conservar su condición estatutaria, aunque pueda cambiar de puesto.",
+      "back": "Inamovilidad"
+    },
+    {
+      "id": 22,
+      "front": "Retribución básica que se devenga por cada período de tres años de servicio.",
+      "back": "Trienio"
+    },
+    {
+      "id": 23,
+      "front": "Retribución básica cuya cuantía corresponde al grupo o subgrupo de clasificación profesional.",
+      "back": "Sueldo"
+    },
+    {
+      "id": 24,
+      "front": "Número de pagas extraordinarias anuales previsto con carácter general por el artículo 22.4 del EBEP.",
+      "back": "Dos"
+    },
+    {
+      "id": 25,
+      "front": "Retribución destinada a compensar la dificultad técnica, responsabilidad, dedicación o condiciones de un puesto.",
+      "back": "Complemento específico"
+    },
+    {
+      "id": 26,
+      "front": "Retribución complementaria que remunera el especial rendimiento, la actividad extraordinaria y el interés o iniciativa.",
+      "back": "Productividad"
+    },
+    {
+      "id": 27,
+      "front": "Retribución de los funcionarios por servicios extraordinarios realizados fuera de la jornada normal, que no puede ser fija ni periódica.",
+      "back": "Gratificación"
+    },
+    {
+      "id": 28,
+      "front": "Instrumentos de negociación colectiva sobre materias de competencia del órgano administrativo que los suscribe y que son directamente aplicables.",
+      "back": "Pactos"
+    },
+    {
+      "id": 29,
+      "front": "Instrumentos de negociación colectiva sobre materias de competencia de los órganos de gobierno que necesitan su aprobación expresa y formal.",
+      "back": "Acuerdos"
+    },
+    {
+      "id": 30,
+      "front": "Duración del mandato de los delegados y miembros de las juntas de personal de los funcionarios.",
+      "back": "Cuatro años"
+    },
+    {
+      "id": 31,
+      "front": "Modalidad de prestación de servicios a distancia mediante tecnologías de la información, expresamente autorizada y compatible con la presencialidad.",
+      "back": "Teletrabajo"
+    },
+    {
+      "id": 32,
+      "front": "Precepto del EBEP que regula el teletrabajo como modalidad de prestación de servicios públicos.",
+      "back": "Artículo 47 bis"
+    },
+    {
+      "id": 33,
+      "front": "Número ordinario de días hábiles de vacaciones anuales retribuidas de los funcionarios públicos.",
+      "back": "22 días"
+    },
+    {
+      "id": 34,
+      "front": "Plazo máximo desde el final del año para disfrutar vacaciones impedidas por incapacidad temporal o determinados permisos protegidos.",
+      "back": "18 meses"
+    },
+    {
+      "id": 35,
+      "front": "Número ordinario de días anuales de permiso por asuntos particulares previsto por el EBEP.",
+      "back": "Seis días"
+    },
+    {
+      "id": 36,
+      "front": "Duración del permiso por traslado de domicilio sin cambio de residencia establecido en el artículo 48 del EBEP.",
+      "back": "Un día"
+    },
+    {
+      "id": 37,
+      "front": "Duración del permiso por matrimonio o pareja de hecho registrada o formalizada en documento público.",
+      "back": "15 días"
+    },
+    {
+      "id": 38,
+      "front": "Edad máxima del menor que da derecho a la reducción de jornada por guarda legal en el supuesto general del artículo 48.h.",
+      "back": "Menor de 12 años"
+    },
+    {
+      "id": 39,
+      "front": "Reducción máxima retribuida de jornada para atender a un familiar de primer grado con enfermedad muy grave durante un mes como máximo.",
+      "back": "50 %"
+    },
+    {
+      "id": 40,
+      "front": "Precepto del EBEP que recoge los principios éticos de los empleados públicos.",
+      "back": "Artículo 53"
+    },
+    {
+      "id": 41,
+      "front": "Instrumento de planificación que identifica las necesidades de recursos humanos con asignación presupuestaria que deben cubrirse mediante nuevo ingreso.",
+      "back": "Oferta de empleo público (OEP)"
+    },
+    {
+      "id": 42,
+      "front": "Plazo máximo improrrogable de ejecución de una oferta de empleo público conforme al régimen básico del artículo 70 del EBEP.",
+      "back": "Tres años"
+    },
+    {
+      "id": 43,
+      "front": "Porcentaje mínimo de vacantes de la oferta de empleo público reservado para personas con discapacidad según el régimen básico del EBEP.",
+      "back": "7 %"
+    },
+    {
+      "id": 44,
+      "front": "Porcentaje mínimo de plazas ofertadas reservado a personas con discapacidad intelectual conforme al artículo 59 del EBEP.",
+      "back": "2 %"
+    },
+    {
+      "id": 45,
+      "front": "Instrumento público de ordenación que identifica los puestos, sus grupos, sistemas de provisión y complementos retributivos.",
+      "back": "Relación de puestos de trabajo (RPT)"
+    },
+    {
+      "id": 46,
+      "front": "Instrumento normativo necesario para crear, modificar o suprimir cuerpos y escalas de funcionarios.",
+      "back": "Ley"
+    },
+    {
+      "id": 47,
+      "front": "Procedimiento ordinario de provisión de puestos que valora los méritos y capacidades de los aspirantes mediante un órgano colegiado técnico.",
+      "back": "Concurso"
+    },
+    {
+      "id": 48,
+      "front": "Procedimiento de provisión de puestos de especial responsabilidad y confianza basado en la apreciación discrecional y motivada de la idoneidad.",
+      "back": "Libre designación"
+    },
+    {
+      "id": 49,
+      "front": "Permanencia mínima general en un destino definitivo para participar en concursos de provisión en la AGE, salvo excepciones.",
+      "back": "Dos años"
+    },
+    {
+      "id": 50,
+      "front": "Plazo ordinario de presentación de solicitudes para participar en un concurso de provisión de puestos en la AGE.",
+      "back": "15 días hábiles"
+    },
+    {
+      "id": 51,
+      "front": "Forma temporal de provisión para cubrir una vacante de urgente e inaplazable necesidad, con reserva del puesto de origen.",
+      "back": "Comisión de servicios"
+    },
+    {
+      "id": 52,
+      "front": "Duración máxima inicial ordinaria de una comisión de servicios en la AGE, prorrogable por otro período igual.",
+      "back": "Un año"
+    },
+    {
+      "id": 53,
+      "front": "Forma de movilidad por necesidades del servicio que asigna un destino definitivo de igual naturaleza, nivel y complemento específico en el mismo municipio.",
+      "back": "Redistribución de efectivos"
+    },
+    {
+      "id": 54,
+      "front": "Procedimiento de movilidad que asigna otro puesto al funcionario cuyo puesto se suprime como consecuencia de un plan de empleo.",
+      "back": "Reasignación de efectivos"
+    },
+    {
+      "id": 55,
+      "front": "Forma de provisión no definitiva aplicable, entre otros supuestos, al cese o remoción y al reingreso sin reserva de puesto.",
+      "back": "Adscripción provisional"
+    },
+    {
+      "id": 56,
+      "front": "Modalidad de carrera que permite progresar en grado, categoría o escalón sin necesidad de cambiar de puesto de trabajo.",
+      "back": "Carrera horizontal"
+    },
+    {
+      "id": 57,
+      "front": "Modalidad de carrera basada en el ascenso dentro de la estructura de puestos mediante procedimientos de provisión.",
+      "back": "Carrera vertical"
+    },
+    {
+      "id": 58,
+      "front": "Acceso desde un cuerpo o escala a otro de grupo o subgrupo de clasificación superior mediante un proceso selectivo.",
+      "back": "Promoción interna vertical"
+    },
+    {
+      "id": 59,
+      "front": "Acceso desde un cuerpo o escala a otro del mismo grupo o subgrupo de clasificación mediante un proceso selectivo.",
+      "back": "Promoción interna horizontal"
+    },
+    {
+      "id": 60,
+      "front": "Antigüedad mínima general de servicio activo en el subgrupo inferior exigida para la promoción interna vertical conforme al EBEP.",
+      "back": "Dos años"
+    },
+    {
+      "id": 61,
+      "front": "Nivel de puesto consolidado por el funcionario conforme a las reglas de carrera profesional de la AGE.",
+      "back": "Grado personal"
+    },
+    {
+      "id": 62,
+      "front": "Tiempo ordinario continuado de desempeño de puestos de determinado nivel para consolidar el grado personal correspondiente.",
+      "back": "Dos años"
+    },
+    {
+      "id": 63,
+      "front": "Tiempo de desempeño con interrupción necesario como regla general para consolidar el grado personal correspondiente a un nivel.",
+      "back": "Tres años"
+    },
+    {
+      "id": 64,
+      "front": "Procedimiento que mide y valora la conducta profesional, el rendimiento y la consecución de resultados de los empleados públicos.",
+      "back": "Evaluación del desempeño"
+    },
+    {
+      "id": 65,
+      "front": "Situación administrativa del funcionario que desempeña servicios y no debe quedar en otra situación legalmente prevista.",
+      "back": "Servicio activo"
+    },
+    {
+      "id": 66,
+      "front": "Situación administrativa aplicable, entre otros supuestos, al funcionario que accede a determinados altos cargos o funciones institucionales.",
+      "back": "Servicios especiales"
+    },
+    {
+      "id": 67,
+      "front": "Situación del funcionario de carrera que obtiene destino en otra Administración por transferencia o procedimientos de provisión.",
+      "back": "Servicio en otras Administraciones Públicas"
+    },
+    {
+      "id": 68,
+      "front": "Excedencia que requiere, como regla básica, cinco años de servicios efectivos inmediatamente anteriores y está sujeta a las necesidades del servicio.",
+      "back": "Excedencia voluntaria por interés particular"
+    },
+    {
+      "id": 69,
+      "front": "Excedencia que puede solicitarse sin mínimo previo cuando el cónyuge tiene un destino definitivo en otra localidad en los términos del EBEP.",
+      "back": "Excedencia voluntaria por agrupación familiar"
+    },
+    {
+      "id": 70,
+      "front": "Duración máxima de la excedencia por cuidado de cada hijo o familiar en los supuestos previstos en el artículo 89.4 del EBEP.",
+      "back": "Tres años"
+    },
+    {
+      "id": 71,
+      "front": "Tiempo mínimo de reserva del puesto de trabajo durante la excedencia por cuidado de familiares prevista por el EBEP.",
+      "back": "Dos años"
+    },
+    {
+      "id": 72,
+      "front": "Período inicial de reserva del puesto durante la excedencia por violencia de género o sexual, ampliable judicialmente en los términos legales.",
+      "back": "Seis meses"
+    },
+    {
+      "id": 73,
+      "front": "Situación administrativa que priva temporalmente al funcionario del ejercicio de funciones y de los derechos inherentes a su condición.",
+      "back": "Suspensión de funciones"
+    },
+    {
+      "id": 74,
+      "front": "Duración máxima de la sanción disciplinaria de suspensión firme de funciones según el artículo 96 del EBEP.",
+      "back": "Seis años"
+    },
+    {
+      "id": 75,
+      "front": "Duración máxima general de la suspensión provisional en expediente disciplinario, salvo paralización imputable al interesado.",
+      "back": "Seis meses"
+    },
+    {
+      "id": 76,
+      "front": "Requisito general para desempeñar una segunda actividad pública en los supuestos permitidos por la Ley 53/1984.",
+      "back": "Autorización previa y expresa"
+    },
+    {
+      "id": 77,
+      "front": "Requisito general para ejercer actividades profesionales, laborales, mercantiles o industriales privadas sujetas al régimen de incompatibilidades.",
+      "back": "Reconocimiento previo y expreso"
+    },
+    {
+      "id": 78,
+      "front": "Período anterior durante el cual haber intervenido en un asunto por el cargo público impide ejercer en ese asunto una actividad privada.",
+      "back": "Dos años"
+    },
+    {
+      "id": 79,
+      "front": "Principio disciplinario que exige que las faltas y sanciones estén determinadas en una norma o convenio cuando corresponda.",
+      "back": "Legalidad y tipicidad"
+    },
+    {
+      "id": 80,
+      "front": "Sanción disciplinaria de los funcionarios de carrera que solo puede imponerse por la comisión de faltas muy graves y extingue su relación estatutaria.",
+      "back": "Separación del servicio"
+    },
+    {
+      "id": 81,
+      "front": "Sanción que penaliza la carrera, la promoción o la movilidad voluntaria del empleado público.",
+      "back": "Demérito"
+    },
+    {
+      "id": 82,
+      "front": "Plazo de prescripción de las faltas disciplinarias muy graves establecido por el artículo 97 del EBEP.",
+      "back": "Tres años"
+    },
+    {
+      "id": 83,
+      "front": "Plazo de prescripción de las faltas disciplinarias graves establecido por el artículo 97 del EBEP.",
+      "back": "Dos años"
+    },
+    {
+      "id": 84,
+      "front": "Plazo de prescripción de las faltas disciplinarias leves establecido por el artículo 97 del EBEP.",
+      "back": "Seis meses"
+    },
+    {
+      "id": 85,
+      "front": "Plazo de prescripción de las sanciones disciplinarias impuestas por faltas leves conforme al EBEP.",
+      "back": "Un año"
+    },
+    {
+      "id": 86,
+      "front": "Procedimiento disciplinario aplicable a las faltas leves que garantiza en todo caso la audiencia al interesado.",
+      "back": "Procedimiento sumario"
+    },
+    {
+      "id": 87,
+      "front": "Ley de 9 de diciembre que regula la transparencia, el acceso a la información pública y las obligaciones de buen gobierno.",
+      "back": "Ley 19/2013"
+    },
+    {
+      "id": 88,
+      "front": "Publicación periódica y actualizada de información relevante por los sujetos obligados, sin necesidad de solicitud previa.",
+      "back": "Publicidad activa"
+    },
+    {
+      "id": 89,
+      "front": "Contenidos o documentos que obran en poder de sujetos obligados y han sido elaborados o adquiridos en el ejercicio de sus funciones.",
+      "back": "Información pública"
+    },
+    {
+      "id": 90,
+      "front": "Precepto de la Ley 19/2013 que enumera los límites materiales del derecho de acceso a la información pública.",
+      "back": "Artículo 14"
+    },
+    {
+      "id": 91,
+      "front": "Modalidad de acceso que permite entregar la parte de información no afectada por un límite, siempre que conserve su sentido.",
+      "back": "Acceso parcial"
+    },
+    {
+      "id": 92,
+      "front": "Plazo concedido al solicitante para concretar la información cuando su solicitud de acceso no la identifica suficientemente.",
+      "back": "Diez días"
+    },
+    {
+      "id": 93,
+      "front": "Plazo de audiencia a terceros identificados cuyos derechos o intereses pueden resultar afectados por una solicitud de información pública.",
+      "back": "15 días"
+    },
+    {
+      "id": 94,
+      "front": "Plazo máximo ordinario para resolver y notificar una solicitud de acceso a información pública, ampliable otro mes por complejidad o volumen.",
+      "back": "Un mes"
+    },
+    {
+      "id": 95,
+      "front": "Efecto del silencio administrativo ante el vencimiento del plazo de resolución de una solicitud de acceso a información pública.",
+      "back": "Desestimatorio"
+    },
+    {
+      "id": 96,
+      "front": "Autoridad administrativa independiente estatal que promueve la transparencia y resuelve las reclamaciones de acceso en su ámbito de competencia.",
+      "back": "Consejo de Transparencia y Buen Gobierno (CTBG)"
+    },
+    {
+      "id": 97,
+      "front": "Plazo general para interponer una reclamación potestativa ante el Consejo de Transparencia y Buen Gobierno frente a una resolución de acceso.",
+      "back": "Un mes"
+    },
+    {
+      "id": 98,
+      "front": "Plazo máximo para resolver y notificar una reclamación de acceso a la información pública conforme a la Ley 19/2013.",
+      "back": "Tres meses"
+    },
+    {
+      "id": 99,
+      "front": "Programa de las Naciones Unidas aprobado en 2015 que establece objetivos globales de desarrollo sostenible hasta el año 2030.",
+      "back": "Agenda 2030"
+    },
+    {
+      "id": 100,
+      "front": "Número de Objetivos de Desarrollo Sostenible establecidos en la Agenda 2030 de las Naciones Unidas.",
+      "back": "17"
+    }
+  ]
+}
