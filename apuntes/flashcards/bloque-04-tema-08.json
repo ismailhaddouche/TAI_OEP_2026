@@ -1,0 +1,506 @@
+{
+  "id": "IV.8",
+  "title": "Internet: arquitectura de red. Origen, evolución y estado actual. Principales servicios. Protocolos HTTP, HTTPS y SSL/TLS.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Red mundial de redes interconectadas que intercambian información mediante la familia de protocolos TCP/IP.",
+      "back": "Internet"
+    },
+    {
+      "id": 2,
+      "front": "Infraestructura troncal de alta capacidad que interconecta redes y transporta grandes volúmenes de tráfico.",
+      "back": "Backbone"
+    },
+    {
+      "id": 3,
+      "front": "Servicio mediante el cual un operador proporciona a otra red conectividad hacia otros destinos de Internet.",
+      "back": "Tránsito IP"
+    },
+    {
+      "id": 4,
+      "front": "Acuerdo entre operadores de redes para intercambiar tráfico directamente según las condiciones establecidas.",
+      "back": "Peering"
+    },
+    {
+      "id": 5,
+      "front": "Infraestructura compartida que permite a diferentes sistemas autónomos intercambiar tráfico directamente.",
+      "back": "IXP"
+    },
+    {
+      "id": 6,
+      "front": "Tramo de infraestructura de comunicaciones que proporciona conectividad desde la red de acceso hasta el usuario final.",
+      "back": "Última milla"
+    },
+    {
+      "id": 7,
+      "front": "Infraestructura distribuida que sirve copias de contenidos desde nodos próximos a los usuarios para reducir latencia y carga del origen.",
+      "back": "CDN"
+    },
+    {
+      "id": 8,
+      "front": "Categoría de operador que alcanza Internet global mediante clientes y acuerdos de interconexión sin adquirir tránsito IP.",
+      "back": "Tier 1"
+    },
+    {
+      "id": 9,
+      "front": "Grupo de trabajo internacional que desarrolla especificaciones técnicas de Internet y publica estándares mediante RFC.",
+      "back": "IETF"
+    },
+    {
+      "id": 10,
+      "front": "Organismo que coordina los aspectos arquitectónicos de Internet y proporciona supervisión técnica dentro del ecosistema IETF.",
+      "back": "IAB"
+    },
+    {
+      "id": 11,
+      "front": "Organización dedicada a la investigación a largo plazo sobre tecnologías y protocolos de Internet.",
+      "back": "IRTF"
+    },
+    {
+      "id": 12,
+      "front": "Organización responsable de coordinar los identificadores únicos de Internet, incluido el sistema de nombres de dominio.",
+      "back": "ICANN"
+    },
+    {
+      "id": 13,
+      "front": "Conjunto de funciones de coordinación de la zona raíz DNS, recursos numéricos y parámetros de protocolos de Internet.",
+      "back": "IANA"
+    },
+    {
+      "id": 14,
+      "front": "Registro regional de Internet encargado de distribuir recursos numéricos en Europa, Oriente Medio y partes de Asia central.",
+      "back": "RIPE NCC"
+    },
+    {
+      "id": 15,
+      "front": "Consorcio internacional que desarrolla estándares y recomendaciones para tecnologías de la World Wide Web.",
+      "back": "W3C"
+    },
+    {
+      "id": 16,
+      "front": "Comunidad que mantiene estándares vivos de tecnologías web como HTML, DOM y Fetch.",
+      "back": "WHATWG"
+    },
+    {
+      "id": 17,
+      "front": "Red experimental de conmutación de paquetes cuyos primeros nodos se conectaron en 1969 y que contribuyó al desarrollo de Internet.",
+      "back": "ARPANET"
+    },
+    {
+      "id": 18,
+      "front": "Año en el que ARPANET realizó su transición oficial desde NCP hacia los protocolos TCP/IP.",
+      "back": "1983"
+    },
+    {
+      "id": 19,
+      "front": "Año en el que Tim Berners-Lee presentó en el CERN su primera propuesta de un sistema de hipertexto que se convertiría en la Web.",
+      "back": "1989"
+    },
+    {
+      "id": 20,
+      "front": "Red académica estadounidense cuya infraestructura troncal contribuyó a la expansión de Internet antes de su comercialización.",
+      "back": "NSFNET"
+    },
+    {
+      "id": 21,
+      "front": "Identificador uniforme que permite designar recursos mediante un esquema y una sintaxis normalizados.",
+      "back": "URI"
+    },
+    {
+      "id": 22,
+      "front": "Identificador que proporciona una localización de un recurso y un mecanismo para acceder a él.",
+      "back": "URL"
+    },
+    {
+      "id": 23,
+      "front": "Identificador uniforme de recursos concebido como nombre persistente e independiente de su ubicación concreta.",
+      "back": "URN"
+    },
+    {
+      "id": 24,
+      "front": "Componente de una URI precedido por el signo de interrogación que puede contener parámetros destinados al recurso.",
+      "back": "Query"
+    },
+    {
+      "id": 25,
+      "front": "Componente de una URI precedido por una almohadilla que identifica una parte o aspecto de una representación.",
+      "back": "Fragmento"
+    },
+    {
+      "id": 26,
+      "front": "Nombre de dominio completo que identifica un nodo dentro de la jerarquía DNS, incluyendo sus componentes hasta la raíz.",
+      "back": "FQDN"
+    },
+    {
+      "id": 27,
+      "front": "Sistema jerárquico y distribuido que traduce nombres de dominio y proporciona información asociada mediante registros.",
+      "back": "DNS"
+    },
+    {
+      "id": 28,
+      "front": "Mecanismo de seguridad que permite autenticar el origen y verificar la integridad de los datos publicados en el sistema DNS.",
+      "back": "DNSSEC"
+    },
+    {
+      "id": 29,
+      "front": "Protocolo que transporta consultas y respuestas DNS mediante conexiones HTTPS.",
+      "back": "DNS over HTTPS (DoH)"
+    },
+    {
+      "id": 30,
+      "front": "Protocolo que transporta consultas y respuestas DNS mediante TLS, habitualmente a través del puerto TCP 853.",
+      "back": "DNS over TLS (DoT)"
+    },
+    {
+      "id": 31,
+      "front": "Protocolo abierto de mensajería instantánea y presencia basado históricamente en flujos XML.",
+      "back": "XMPP"
+    },
+    {
+      "id": 32,
+      "front": "Protocolo de intercambio de archivos entre pares que distribuye partes de un contenido entre participantes de una red.",
+      "back": "BitTorrent"
+    },
+    {
+      "id": 33,
+      "front": "Tecnología de distribución adaptativa de vídeo de Apple que utiliza listas de reproducción y segmentos transferidos mediante HTTP.",
+      "back": "HLS"
+    },
+    {
+      "id": 34,
+      "front": "Estándar de distribución adaptativa de contenido multimedia sobre HTTP que permite seleccionar representaciones de diferentes calidades.",
+      "back": "MPEG-DASH"
+    },
+    {
+      "id": 35,
+      "front": "Versión de HTTP que introdujo cabeceras, métodos y códigos de estado, con conexiones no persistentes por defecto.",
+      "back": "HTTP/1.0"
+    },
+    {
+      "id": 36,
+      "front": "Versión de HTTP que utiliza conexiones persistentes por defecto y exige el campo Host en sus peticiones.",
+      "back": "HTTP/1.1"
+    },
+    {
+      "id": 37,
+      "front": "Versión de HTTP que representa sus mensajes mediante tramas binarias y permite multiplexar flujos sobre una conexión TCP.",
+      "back": "HTTP/2"
+    },
+    {
+      "id": 38,
+      "front": "Versión de HTTP normalizada originalmente mediante RFC 9114 que utiliza flujos del protocolo QUIC sobre UDP.",
+      "back": "HTTP/3"
+    },
+    {
+      "id": 39,
+      "front": "Formato de compresión de campos de cabecera utilizado por el protocolo HTTP/2.",
+      "back": "HPACK"
+    },
+    {
+      "id": 40,
+      "front": "Formato de compresión de campos de cabecera diseñado para HTTP/3 sobre los flujos de QUIC.",
+      "back": "QPACK"
+    },
+    {
+      "id": 41,
+      "front": "Trama de HTTP/2 utilizada para intercambiar parámetros de funcionamiento de una conexión entre sus extremos.",
+      "back": "SETTINGS"
+    },
+    {
+      "id": 42,
+      "front": "Trama de HTTP/2 que permite terminar inmediatamente un flujo individual sin cerrar necesariamente toda la conexión.",
+      "back": "RST_STREAM"
+    },
+    {
+      "id": 43,
+      "front": "Método HTTP seguro que solicita obtener una representación del recurso identificado sin modificar intencionadamente su estado.",
+      "back": "GET"
+    },
+    {
+      "id": 44,
+      "front": "Método HTTP que solicita los metadatos de una representación sin recibir el contenido que se devolvería con GET.",
+      "back": "HEAD"
+    },
+    {
+      "id": 45,
+      "front": "Método HTTP empleado para solicitar el procesamiento de los datos enviados según la semántica definida por el recurso.",
+      "back": "POST"
+    },
+    {
+      "id": 46,
+      "front": "Método HTTP idempotente destinado a crear o reemplazar el estado de un recurso en una URI conocida.",
+      "back": "PUT"
+    },
+    {
+      "id": 47,
+      "front": "Método HTTP destinado a aplicar modificaciones parciales a un recurso mediante un documento de cambios.",
+      "back": "PATCH"
+    },
+    {
+      "id": 48,
+      "front": "Método HTTP que solicita establecer un túnel a través de un servidor intermediario hacia un destino determinado.",
+      "back": "CONNECT"
+    },
+    {
+      "id": 49,
+      "front": "Extensión de HTTP que permite gestionar recursos web remotamente mediante métodos adicionales y mecanismos de bloqueo.",
+      "back": "WebDAV"
+    },
+    {
+      "id": 50,
+      "front": "Método WebDAV que permite consultar propiedades asociadas a uno o varios recursos.",
+      "back": "PROPFIND"
+    },
+    {
+      "id": 51,
+      "front": "Código HTTP provisional que indica que el cliente puede continuar enviando el contenido de su petición.",
+      "back": "100 Continue"
+    },
+    {
+      "id": 52,
+      "front": "Código HTTP que indica que el servidor acepta cambiar el protocolo utilizado en una conexión HTTP/1.1.",
+      "back": "101 Switching Protocols"
+    },
+    {
+      "id": 53,
+      "front": "Código HTTP que confirma la creación de uno o varios recursos como resultado de la petición.",
+      "back": "201 Created"
+    },
+    {
+      "id": 54,
+      "front": "Código HTTP de éxito que indica que la respuesta no contiene cuerpo con información adicional.",
+      "back": "204 No Content"
+    },
+    {
+      "id": 55,
+      "front": "Código HTTP que indica que la respuesta contiene una parte de la representación solicitada mediante una petición de rango.",
+      "back": "206 Partial Content"
+    },
+    {
+      "id": 56,
+      "front": "Código HTTP de redirección permanente que conserva el método de la petición al seguir la nueva dirección.",
+      "back": "308 Permanent Redirect"
+    },
+    {
+      "id": 57,
+      "front": "Código HTTP de redirección temporal que conserva el método y el contenido de la petición original.",
+      "back": "307 Temporary Redirect"
+    },
+    {
+      "id": 58,
+      "front": "Código HTTP que permite reutilizar una representación almacenada en caché tras validar que no ha cambiado.",
+      "back": "304 Not Modified"
+    },
+    {
+      "id": 59,
+      "front": "Código HTTP que indica la ausencia de credenciales de autenticación válidas y requiere un desafío de autenticación.",
+      "back": "401 Unauthorized"
+    },
+    {
+      "id": 60,
+      "front": "Código HTTP que indica que el método solicitado no está permitido para el recurso e incluye el campo Allow.",
+      "back": "405 Method Not Allowed"
+    },
+    {
+      "id": 61,
+      "front": "Código HTTP que indica que el servidor no dispone de una representación aceptable según la negociación solicitada.",
+      "back": "406 Not Acceptable"
+    },
+    {
+      "id": 62,
+      "front": "Código HTTP que indica que el contenido de la petición utiliza un formato no admitido por el servidor.",
+      "back": "415 Unsupported Media Type"
+    },
+    {
+      "id": 63,
+      "front": "Código HTTP que indica que el contenido se comprende sintácticamente pero sus instrucciones no pueden procesarse.",
+      "back": "422 Unprocessable Content"
+    },
+    {
+      "id": 64,
+      "front": "Código HTTP que indica que el cliente ha enviado demasiadas peticiones en un intervalo de tiempo determinado.",
+      "back": "429 Too Many Requests"
+    },
+    {
+      "id": 65,
+      "front": "Código HTTP que indica que un servidor intermediario no recibió a tiempo una respuesta necesaria de otro servidor.",
+      "back": "504 Gateway Timeout"
+    },
+    {
+      "id": 66,
+      "front": "Cabecera HTTP de petición que indica qué tipos de medios pueden aceptarse como representación de respuesta.",
+      "back": "Accept"
+    },
+    {
+      "id": 67,
+      "front": "Cabecera HTTP que identifica el tipo de medio del contenido transportado en el mensaje correspondiente.",
+      "back": "Content-Type"
+    },
+    {
+      "id": 68,
+      "front": "Cabecera HTTP que indica las preferencias de idioma del cliente durante la negociación de contenido.",
+      "back": "Accept-Language"
+    },
+    {
+      "id": 69,
+      "front": "Cabecera HTTP que especifica codificaciones de contenido aceptadas por el cliente, como gzip o Brotli.",
+      "back": "Accept-Encoding"
+    },
+    {
+      "id": 70,
+      "front": "Cabecera HTTP que indica la codificación aplicada al contenido transmitido, por ejemplo gzip.",
+      "back": "Content-Encoding"
+    },
+    {
+      "id": 71,
+      "front": "Cabecera HTTP utilizada para indicar que la selección de una representación depende de determinados campos de la petición.",
+      "back": "Vary"
+    },
+    {
+      "id": 72,
+      "front": "Cabecera HTTP de respuesta que identifica una versión de una representación mediante una etiqueta de entidad.",
+      "back": "ETag"
+    },
+    {
+      "id": 73,
+      "front": "Cabecera de petición HTTP que permite realizar una validación condicional utilizando una etiqueta de entidad conocida.",
+      "back": "If-None-Match"
+    },
+    {
+      "id": 74,
+      "front": "Directiva HTTP de caché que exige validar una respuesta almacenada antes de reutilizarla sin prohibir necesariamente su almacenamiento.",
+      "back": "no-cache"
+    },
+    {
+      "id": 75,
+      "front": "Directiva HTTP de caché que ordena no almacenar el mensaje o respuesta conforme a las reglas aplicables.",
+      "back": "no-store"
+    },
+    {
+      "id": 76,
+      "front": "Directiva HTTP de caché que expresa en segundos el período durante el cual una respuesta se considera fresca.",
+      "back": "max-age"
+    },
+    {
+      "id": 77,
+      "front": "Cabecera HTTP de respuesta que comunica al navegador una cookie junto con sus posibles atributos.",
+      "back": "Set-Cookie"
+    },
+    {
+      "id": 78,
+      "front": "Atributo de cookie que impide su lectura mediante las interfaces ordinarias de scripts del navegador.",
+      "back": "HttpOnly"
+    },
+    {
+      "id": 79,
+      "front": "Atributo de cookie que restringe su transmisión a conexiones consideradas seguras por el navegador.",
+      "back": "Secure"
+    },
+    {
+      "id": 80,
+      "front": "Atributo de cookie que restringe su inclusión en determinadas peticiones realizadas entre sitios distintos.",
+      "back": "SameSite"
+    },
+    {
+      "id": 81,
+      "front": "Política del navegador que exige aislar el acceso a recursos de orígenes diferentes salvo mecanismos de autorización previstos.",
+      "back": "Same-Origin Policy (SOP)"
+    },
+    {
+      "id": 82,
+      "front": "Mecanismo HTTP que permite a los servidores autorizar determinados accesos entre orígenes desde navegadores.",
+      "back": "CORS"
+    },
+    {
+      "id": 83,
+      "front": "Protocolo de seguridad obsoleto que precedió a TLS y cuyas versiones 2.0 y 3.0 no deben utilizarse.",
+      "back": "SSL"
+    },
+    {
+      "id": 84,
+      "front": "Protocolo que protege las comunicaciones de aplicación mediante mecanismos de autenticación, confidencialidad e integridad.",
+      "back": "TLS"
+    },
+    {
+      "id": 85,
+      "front": "Versión de TLS publicada originalmente en 2018 que simplifica el establecimiento de conexiones y elimina numerosos algoritmos heredados.",
+      "back": "TLS 1.3"
+    },
+    {
+      "id": 86,
+      "front": "Componente de TLS encargado de negociar parámetros criptográficos, autenticar participantes y establecer secretos de sesión.",
+      "back": "Handshake"
+    },
+    {
+      "id": 87,
+      "front": "Componente de TLS que protege los mensajes de aplicación y de control mediante registros y claves de tráfico.",
+      "back": "Record Protocol"
+    },
+    {
+      "id": 88,
+      "front": "Mensaje TLS utilizado para comunicar condiciones de error o notificar el cierre ordenado de una conexión.",
+      "back": "Alert"
+    },
+    {
+      "id": 89,
+      "front": "Extensión TLS que permite al cliente indicar el nombre del servidor para seleccionar el certificado apropiado.",
+      "back": "SNI"
+    },
+    {
+      "id": 90,
+      "front": "Extensión TLS que permite negociar el protocolo de aplicación utilizado sobre la conexión protegida.",
+      "back": "ALPN"
+    },
+    {
+      "id": 91,
+      "front": "Extensión TLS que permite intercambiar contribuciones criptográficas necesarias para establecer claves compartidas.",
+      "back": "key_share"
+    },
+    {
+      "id": 92,
+      "front": "Mecanismo que permite enviar datos tempranos durante determinadas reanudaciones TLS 1.3, sujeto a riesgos de repetición.",
+      "back": "0-RTT"
+    },
+    {
+      "id": 93,
+      "front": "Propiedad criptográfica que protege sesiones anteriores aunque se comprometan posteriormente determinadas claves de autenticación a largo plazo.",
+      "back": "Forward secrecy"
+    },
+    {
+      "id": 94,
+      "front": "Ataque histórico relacionado con debilidades del modo CBC en SSL 3.0 que motivó la retirada de dicha versión.",
+      "back": "POODLE"
+    },
+    {
+      "id": 95,
+      "front": "Ataque histórico que aprovechaba filtraciones de información mediante la compresión de datos en TLS.",
+      "back": "CRIME"
+    },
+    {
+      "id": 96,
+      "front": "Protocolo HTTP utilizado sobre un transporte protegido criptográficamente mediante TLS, normalmente en el puerto 443.",
+      "back": "HTTPS"
+    },
+    {
+      "id": 97,
+      "front": "Cabecera HTTP que ordena a navegadores compatibles acceder a un dominio mediante HTTPS durante un período determinado.",
+      "back": "Strict-Transport-Security (HSTS)"
+    },
+    {
+      "id": 98,
+      "front": "Mecanismo de transparencia que registra públicamente la emisión de certificados TLS para permitir detectar certificados incorrectos o no autorizados.",
+      "back": "Certificate Transparency (CT)"
+    },
+    {
+      "id": 99,
+      "front": "Herramienta de línea de comandos que permite consultar cabeceras HTTP, seguir redirecciones y diagnosticar peticiones web.",
+      "back": "curl"
+    },
+    {
+      "id": 100,
+      "front": "Subcomando de OpenSSL utilizado para establecer y examinar conexiones TLS durante el diagnóstico autorizado de servidores.",
+      "back": "openssl s_client"
+    }
+  ]
+}
