@@ -154,7 +154,7 @@
     },
     {
       "id": 31,
-      "front": "Enmienda IEEE que introdujo PoE de tipos 3 y 4 utilizando los cuatro pares del cableado para alcanzar mayores potencias.",
+      "front": "Enmienda IEEE que introdujo PoE de tipos 3 y 4 y permite utilizar los cuatro pares del cableado para alcanzar potencias de hasta 60 W y 90 W en el PSE, respectivamente.",
       "back": "IEEE 802.3bt"
     },
     {
@@ -164,7 +164,7 @@
     },
     {
       "id": 33,
-      "front": "Variante de ALOHA en la que las transmisiones únicamente pueden comenzar al inicio de intervalos de tiempo sincronizados.",
+      "front": "Variante de ALOHA en la que los participantes sincronizan sus transmisiones con intervalos temporales discretos para reducir la probabilidad de colisión.",
       "back": "Slotted ALOHA"
     },
     {
@@ -199,7 +199,7 @@
     },
     {
       "id": 40,
-      "front": "Tecnología histórica de LAN sobre fibra óptica que utiliza paso de testigo y dos anillos de sentido contrario a 100 Mbit/s.",
+      "front": "Tecnología histórica de redes locales y metropolitanas a 100 Mbit/s sobre fibra óptica que utiliza paso de testigo y dos anillos de sentido contrario.",
       "back": "FDDI"
     },
     {
@@ -289,7 +289,7 @@
     },
     {
       "id": 58,
-      "front": "Valor hexadecimal de EtherType que identifica paquetes del protocolo IPv6 encapsulados en Ethernet.",
+      "front": "Valor hexadecimal de EtherType que identifica paquetes del protocolo IPv6 transportados en tramas Ethernet.",
       "back": "0x86DD"
     },
     {
@@ -309,7 +309,7 @@
     },
     {
       "id": 62,
-      "front": "Longitud máxima del campo de datos y relleno de una trama Ethernet básica sin extensiones de tamaño.",
+      "front": "Tamaño máximo habitual del campo de datos y relleno de una trama Ethernet básica sin etiquetas ni extensiones de tamaño.",
       "back": "1500 bytes"
     },
     {
@@ -389,7 +389,7 @@
     },
     {
       "id": 78,
-      "front": "VLAN cuyo tráfico se transmite habitualmente sin etiqueta por un troncal 802.1Q en configuraciones tradicionales de Cisco.",
+      "front": "VLAN asociada a las tramas sin etiqueta de un enlace troncal 802.1Q en la configuración habitual de Cisco, salvo que se configure etiquetado de dicha VLAN.",
       "back": "VLAN nativa"
     },
     {
@@ -429,7 +429,7 @@
     },
     {
       "id": 86,
-      "front": "Técnica que utiliza subinterfaces etiquetadas de un router conectado a un troncal para encaminar tráfico entre VLAN.",
+      "front": "Técnica de encaminamiento entre VLAN que utiliza subinterfaces de un router conectado a un enlace troncal y distingue el tráfico mediante etiquetas VLAN.",
       "back": "Router-on-a-stick"
     },
     {
@@ -484,7 +484,7 @@
     },
     {
       "id": 97,
-      "front": "Conjunto básico de servicio de una red IEEE 802.11 que agrupa estaciones que participan en una misma comunicación inalámbrica.",
+      "front": "Conjunto básico de servicio de IEEE 802.11 que reúne las estaciones que comparten un mismo contexto de comunicación, con o sin punto de acceso según su modalidad.",
       "back": "BSS"
     },
     {
