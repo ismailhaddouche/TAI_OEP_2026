@@ -1,0 +1,506 @@
+{
+  "id": "III.7",
+  "title": "Aplicaciones web. Desarrollo web front-end y en servidor, multiplataforma y multidispositivo. Lenguajes: HTML, XML y sus derivaciones. Navegadores y lenguajes de programación web. Lenguajes de script.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Modelo de generación de páginas en el que el servidor produce el HTML de la vista antes de enviarlo al navegador.",
+      "back": "Server-Side Rendering (SSR)"
+    },
+    {
+      "id": 2,
+      "front": "Modelo de generación de vistas en el que el navegador ejecuta código JavaScript para construir la interfaz a partir de datos y componentes.",
+      "back": "Client-Side Rendering (CSR)"
+    },
+    {
+      "id": 3,
+      "front": "Modelo de aplicación web que actualiza dinámicamente su interfaz sin solicitar un documento HTML completo en cada navegación.",
+      "back": "Single-Page Application (SPA)"
+    },
+    {
+      "id": 4,
+      "front": "Lenguaje de marcado que describe la estructura y el significado de los contenidos de una página web.",
+      "back": "HTML"
+    },
+    {
+      "id": 5,
+      "front": "Declaración inicial de HTML que indica al navegador que debe interpretar el documento conforme al modo estándar moderno.",
+      "back": "<!DOCTYPE html>"
+    },
+    {
+      "id": 6,
+      "front": "Elemento HTML que contiene metadatos, enlaces a hojas de estilo y otros recursos no pertenecientes al contenido principal visible.",
+      "back": "head"
+    },
+    {
+      "id": 7,
+      "front": "Elemento HTML que contiene el contenido principal del documento que el navegador puede representar al usuario.",
+      "back": "body"
+    },
+    {
+      "id": 8,
+      "front": "Elemento semántico HTML que delimita el contenido dominante y específico de una página.",
+      "back": "main"
+    },
+    {
+      "id": 9,
+      "front": "Elemento semántico HTML que agrupa enlaces destinados principalmente a la navegación por un sitio o documento.",
+      "back": "nav"
+    },
+    {
+      "id": 10,
+      "front": "Elemento HTML que representa una composición de contenido autónoma, potencialmente distribuible de manera independiente.",
+      "back": "article"
+    },
+    {
+      "id": 11,
+      "front": "Elemento HTML que define un hipervínculo cuyo destino se especifica habitualmente mediante el atributo href.",
+      "back": "a"
+    },
+    {
+      "id": 12,
+      "front": "Atributo HTML que ofrece una alternativa textual a una imagen para usuarios que no pueden percibirla.",
+      "back": "alt"
+    },
+    {
+      "id": 13,
+      "front": "Elemento HTML que permite incorporar diferentes fuentes de imagen según las características del dispositivo o las condiciones de visualización.",
+      "back": "picture"
+    },
+    {
+      "id": 14,
+      "front": "Atributo HTML de una tabla que indica cuántas columnas ocupa una celda determinada.",
+      "back": "colspan"
+    },
+    {
+      "id": 15,
+      "front": "Atributo HTML de una tabla que indica cuántas filas ocupa una celda determinada.",
+      "back": "rowspan"
+    },
+    {
+      "id": 16,
+      "front": "Elemento HTML que asocia una descripción textual con un control de formulario, normalmente mediante el atributo for.",
+      "back": "label"
+    },
+    {
+      "id": 17,
+      "front": "Atributo HTML de un formulario que indica la URL a la que se enviarán los datos al realizar el envío.",
+      "back": "action"
+    },
+    {
+      "id": 18,
+      "front": "Atributo HTML de un control que identifica la clave con la que se transmite su valor durante el envío del formulario.",
+      "back": "name"
+    },
+    {
+      "id": 19,
+      "front": "Atributo booleano HTML que impide validar un formulario mientras un control aplicable carezca de un valor obligatorio.",
+      "back": "required"
+    },
+    {
+      "id": 20,
+      "front": "Tipo de codificación de formularios HTML necesario habitualmente para enviar archivos mediante una petición POST.",
+      "back": "multipart/form-data"
+    },
+    {
+      "id": 21,
+      "front": "Lenguaje que define la presentación visual, distribución y estilos de documentos estructurados como HTML o XML.",
+      "back": "CSS"
+    },
+    {
+      "id": 22,
+      "front": "Selector CSS que identifica un elemento mediante el valor de su atributo id utilizando el símbolo almohadilla.",
+      "back": "Selector de identificador (#)"
+    },
+    {
+      "id": 23,
+      "front": "Selector CSS que identifica elementos que contienen una clase determinada utilizando un punto seguido de su nombre.",
+      "back": "Selector de clase (.)"
+    },
+    {
+      "id": 24,
+      "front": "Combinador CSS que selecciona elementos que son hijos directos del elemento indicado en la parte izquierda del selector.",
+      "back": "Combinador >"
+    },
+    {
+      "id": 25,
+      "front": "Combinador CSS que selecciona el hermano inmediatamente posterior que cumple la condición del selector.",
+      "back": "Combinador +"
+    },
+    {
+      "id": 26,
+      "front": "Pseudoclase CSS que selecciona un elemento cuando el puntero se encuentra situado sobre él.",
+      "back": ":hover"
+    },
+    {
+      "id": 27,
+      "front": "Pseudoclase CSS que permite seleccionar elementos en función de su posición entre los hijos de su elemento padre.",
+      "back": ":nth-child()"
+    },
+    {
+      "id": 28,
+      "front": "Pseudoelemento CSS que permite generar contenido antes del contenido principal de un elemento.",
+      "back": "::before"
+    },
+    {
+      "id": 29,
+      "front": "Mecanismo CSS que resuelve conflictos entre declaraciones teniendo en cuenta origen, importancia, capas, especificidad y orden.",
+      "back": "Cascada"
+    },
+    {
+      "id": 30,
+      "front": "Propiedad de una declaración CSS que determina su prioridad relativa según la composición de su selector cuando los demás criterios pertinentes coinciden.",
+      "back": "Especificidad"
+    },
+    {
+      "id": 31,
+      "front": "Mecanismo CSS por el que determinados valores de propiedades se transmiten de un elemento padre a sus descendientes.",
+      "back": "Herencia"
+    },
+    {
+      "id": 32,
+      "front": "Área interior del modelo de caja CSS que separa el contenido de un elemento de su borde.",
+      "back": "padding"
+    },
+    {
+      "id": 33,
+      "front": "Área exterior del modelo de caja CSS que separa el borde de un elemento de las cajas adyacentes.",
+      "back": "margin"
+    },
+    {
+      "id": 34,
+      "front": "Valor de box-sizing que hace que la anchura y altura especificadas incluyan el contenido, el relleno y el borde.",
+      "back": "border-box"
+    },
+    {
+      "id": 35,
+      "front": "Valor de position que mantiene un elemento en el flujo normal y permite desplazarlo respecto de su posición original.",
+      "back": "relative"
+    },
+    {
+      "id": 36,
+      "front": "Valor de position que retira un elemento del flujo normal y lo sitúa respecto de su bloque contenedor correspondiente.",
+      "back": "absolute"
+    },
+    {
+      "id": 37,
+      "front": "Valor de position que sitúa normalmente un elemento respecto de la ventana gráfica y lo mantiene fijo durante el desplazamiento.",
+      "back": "fixed"
+    },
+    {
+      "id": 38,
+      "front": "Modelo de disposición CSS unidimensional que distribuye y alinea elementos a lo largo de un eje principal y otro transversal.",
+      "back": "Flexbox"
+    },
+    {
+      "id": 39,
+      "front": "Modelo de disposición CSS bidimensional que organiza elementos mediante una cuadrícula de filas y columnas.",
+      "back": "CSS Grid"
+    },
+    {
+      "id": 40,
+      "front": "Regla CSS que aplica estilos condicionalmente según características del medio, como el ancho de la pantalla.",
+      "back": "@media"
+    },
+    {
+      "id": 41,
+      "front": "Unidad CSS relativa al tamaño de fuente calculado del elemento raíz del documento.",
+      "back": "rem"
+    },
+    {
+      "id": 42,
+      "front": "Unidad CSS que equivale al uno por ciento del ancho de la ventana gráfica de referencia.",
+      "back": "vw"
+    },
+    {
+      "id": 43,
+      "front": "Regla CSS que declara los estados intermedios que puede atravesar un elemento durante una animación.",
+      "back": "@keyframes"
+    },
+    {
+      "id": 44,
+      "front": "Lenguaje de marcado extensible que representa datos jerárquicos mediante etiquetas, atributos y contenido textual.",
+      "back": "XML"
+    },
+    {
+      "id": 45,
+      "front": "Propiedad de un documento XML que exige respetar las reglas sintácticas básicas, incluida la existencia de un único elemento raíz.",
+      "back": "Buena formación"
+    },
+    {
+      "id": 46,
+      "front": "Mecanismo XML que permite distinguir vocabularios con nombres de elementos coincidentes mediante identificadores URI.",
+      "back": "Namespaces"
+    },
+    {
+      "id": 47,
+      "front": "Atributo XML reservado que permite declarar un espacio de nombres predeterminado o vincular un prefijo a una URI.",
+      "back": "xmlns"
+    },
+    {
+      "id": 48,
+      "front": "Sección XML que permite incluir texto sin interpretar sus caracteres de marcado, excepto la secuencia que la cierra.",
+      "back": "CDATA"
+    },
+    {
+      "id": 49,
+      "front": "Declaración XML que permite asociar un documento con una definición de tipo de documento interna o externa.",
+      "back": "DOCTYPE"
+    },
+    {
+      "id": 50,
+      "front": "Lenguaje de definición que especifica la estructura de un documento XML mediante declaraciones de elementos, atributos y entidades.",
+      "back": "DTD"
+    },
+    {
+      "id": 51,
+      "front": "Indicador de ocurrencia DTD que permite que un elemento aparezca cero o una vez.",
+      "back": "?"
+    },
+    {
+      "id": 52,
+      "front": "Indicador de ocurrencia DTD que exige que un elemento aparezca una o más veces.",
+      "back": "+"
+    },
+    {
+      "id": 53,
+      "front": "Indicador de ocurrencia DTD que permite que un elemento aparezca cero o más veces.",
+      "back": "*"
+    },
+    {
+      "id": 54,
+      "front": "Lenguaje de esquemas XML que permite definir estructuras, tipos de datos y restricciones mediante una sintaxis también basada en XML.",
+      "back": "XSD (XML Schema)"
+    },
+    {
+      "id": 55,
+      "front": "Elemento XSD que define un grupo de componentes que deben aparecer en el orden establecido.",
+      "back": "xs:sequence"
+    },
+    {
+      "id": 56,
+      "front": "Elemento XSD que permite seleccionar una de las alternativas de contenido declaradas en su interior.",
+      "back": "xs:choice"
+    },
+    {
+      "id": 57,
+      "front": "Atributo XSD que establece el número mínimo de ocurrencias permitidas para un elemento o grupo.",
+      "back": "minOccurs"
+    },
+    {
+      "id": 58,
+      "front": "Atributo XSD que establece el número máximo de ocurrencias permitidas, incluido el valor unbounded.",
+      "back": "maxOccurs"
+    },
+    {
+      "id": 59,
+      "front": "Faceta XSD que restringe valores de un tipo simple a un conjunto explícito de valores permitidos.",
+      "back": "xs:enumeration"
+    },
+    {
+      "id": 60,
+      "front": "Faceta XSD que restringe los valores de un tipo simple mediante una expresión regular propia de XML Schema.",
+      "back": "xs:pattern"
+    },
+    {
+      "id": 61,
+      "front": "Lenguaje de expresiones que permite seleccionar nodos y calcular valores sobre documentos XML.",
+      "back": "XPath"
+    },
+    {
+      "id": 62,
+      "front": "Abreviatura XPath que permite seleccionar nodos descendientes sin especificar cada nivel intermedio de la jerarquía.",
+      "back": "//"
+    },
+    {
+      "id": 63,
+      "front": "Símbolo XPath que precede al nombre de un atributo para seleccionarlo desde el nodo de contexto.",
+      "back": "@"
+    },
+    {
+      "id": 64,
+      "front": "Función XPath que devuelve el número de elementos o nodos de una secuencia seleccionada.",
+      "back": "count()"
+    },
+    {
+      "id": 65,
+      "front": "Lenguaje basado en XML que define reglas para transformar documentos XML en otros documentos o representaciones textuales.",
+      "back": "XSLT"
+    },
+    {
+      "id": 66,
+      "front": "Elemento XSLT que define una regla de transformación que puede aplicarse a nodos coincidentes con un patrón.",
+      "back": "xsl:template"
+    },
+    {
+      "id": 67,
+      "front": "Elemento XSLT que calcula una expresión y genera su representación textual como parte del resultado.",
+      "back": "xsl:value-of"
+    },
+    {
+      "id": 68,
+      "front": "Lenguaje de consultas diseñado para recuperar y transformar información representada mediante documentos y modelos XML.",
+      "back": "XQuery"
+    },
+    {
+      "id": 69,
+      "front": "Motor de renderizado de código abierto utilizado por Chromium y navegadores como Chrome y Edge.",
+      "back": "Blink"
+    },
+    {
+      "id": 70,
+      "front": "Motor de JavaScript desarrollado por Google y utilizado también por el entorno de ejecución Node.js.",
+      "back": "V8"
+    },
+    {
+      "id": 71,
+      "front": "Estándar que define la especificación del lenguaje JavaScript y sus características sintácticas y semánticas principales.",
+      "back": "ECMAScript"
+    },
+    {
+      "id": 72,
+      "front": "Palabra reservada JavaScript que declara una variable reasignable con ámbito de bloque.",
+      "back": "let"
+    },
+    {
+      "id": 73,
+      "front": "Palabra reservada JavaScript que declara una vinculación de ámbito de bloque que no puede reasignarse después de inicializarse.",
+      "back": "const"
+    },
+    {
+      "id": 74,
+      "front": "Operador JavaScript de igualdad que compara los operandos sin realizar coerciones de tipo propias de la igualdad no estricta.",
+      "back": "==="
+    },
+    {
+      "id": 75,
+      "front": "Operador JavaScript que devuelve el operando derecho únicamente cuando el izquierdo es null o undefined.",
+      "back": "??"
+    },
+    {
+      "id": 76,
+      "front": "Operador JavaScript que permite acceder a una propiedad o invocar una operación evitando un error cuando la referencia correspondiente es nula o indefinida.",
+      "back": "?."
+    },
+    {
+      "id": 77,
+      "front": "Modelo de objetos que representa los nodos de un documento HTML o XML y permite modificar su estructura mediante programas.",
+      "back": "DOM"
+    },
+    {
+      "id": 78,
+      "front": "Método DOM que devuelve el primer elemento del documento que coincide con un selector CSS indicado.",
+      "back": "querySelector()"
+    },
+    {
+      "id": 79,
+      "front": "Método DOM que registra una función para atender un determinado tipo de evento en un objeto.",
+      "back": "addEventListener()"
+    },
+    {
+      "id": 80,
+      "front": "Método de un evento DOM que cancela su comportamiento predeterminado cuando dicho evento es cancelable.",
+      "back": "preventDefault()"
+    },
+    {
+      "id": 81,
+      "front": "Objeto JavaScript que representa el resultado futuro de una operación que puede completarse satisfactoriamente o rechazarse.",
+      "back": "Promise"
+    },
+    {
+      "id": 82,
+      "front": "Palabra reservada JavaScript utilizada para esperar el resultado de una promesa dentro de un contexto que admite esta operación.",
+      "back": "await"
+    },
+    {
+      "id": 83,
+      "front": "API del navegador que permite realizar peticiones HTTP asíncronas y devuelve una promesa asociada a la respuesta.",
+      "back": "Fetch API"
+    },
+    {
+      "id": 84,
+      "front": "Técnica de desarrollo web que permite intercambiar datos con el servidor y actualizar parte de una página sin recargar todo el documento.",
+      "back": "AJAX"
+    },
+    {
+      "id": 85,
+      "front": "API del navegador que permite conservar pares clave-valor asociados a un origen incluso después de cerrar la sesión de navegación ordinaria.",
+      "back": "localStorage"
+    },
+    {
+      "id": 86,
+      "front": "API del navegador que conserva pares clave-valor asociados a un origen y a la sesión de una pestaña concreta.",
+      "back": "sessionStorage"
+    },
+    {
+      "id": 87,
+      "front": "Entorno de ejecución de JavaScript fuera del navegador basado en el motor V8 y orientado a operaciones de entrada y salida asíncronas.",
+      "back": "Node.js"
+    },
+    {
+      "id": 88,
+      "front": "Gestor de paquetes habitual del ecosistema Node.js que utiliza package.json para declarar las dependencias de un proyecto.",
+      "back": "npm"
+    },
+    {
+      "id": 89,
+      "front": "Framework web minimalista de Node.js que permite definir rutas HTTP y encadenar funciones middleware.",
+      "back": "Express"
+    },
+    {
+      "id": 90,
+      "front": "Lenguaje de script de servidor que puede integrarse con HTML y utiliza habitualmente la extensión de archivo .php.",
+      "back": "PHP"
+    },
+    {
+      "id": 91,
+      "front": "Variable superglobal PHP que contiene parámetros recibidos en la cadena de consulta de una petición HTTP.",
+      "back": "$_GET"
+    },
+    {
+      "id": 92,
+      "front": "Variable superglobal PHP que contiene datos de formularios enviados mediante POST en los formatos de contenido compatibles.",
+      "back": "$_POST"
+    },
+    {
+      "id": 93,
+      "front": "Función PHP utilizada para iniciar una sesión nueva o reanudar una sesión existente mediante su identificador.",
+      "back": "session_start()"
+    },
+    {
+      "id": 94,
+      "front": "Extensión PHP que proporciona una interfaz orientada a objetos común para acceder a distintos gestores de bases de datos mediante controladores.",
+      "back": "PDO"
+    },
+    {
+      "id": 95,
+      "front": "Framework PHP que ofrece enrutamiento, plantillas Blade, migraciones y un ORM denominado Eloquent.",
+      "back": "Laravel"
+    },
+    {
+      "id": 96,
+      "front": "Biblioteca JavaScript de Meta para construir interfaces declarativas mediante componentes y estado.",
+      "back": "React"
+    },
+    {
+      "id": 97,
+      "front": "Framework web de Google basado en TypeScript que ofrece componentes, enrutamiento e inyección de dependencias.",
+      "back": "Angular"
+    },
+    {
+      "id": 98,
+      "front": "Framework progresivo JavaScript que utiliza componentes reactivos para construir interfaces y aplicaciones web.",
+      "back": "Vue.js"
+    },
+    {
+      "id": 99,
+      "front": "Modelo de aplicación web que combina tecnologías como manifiestos y service workers para ofrecer experiencias instalables y capacidades sin conexión.",
+      "back": "Progressive Web App (PWA)"
+    },
+    {
+      "id": 100,
+      "front": "Script que se ejecuta en segundo plano en el navegador y puede interceptar peticiones para gestionar caché y otras capacidades de aplicaciones web.",
+      "back": "Service Worker"
+    }
+  ]
+}
