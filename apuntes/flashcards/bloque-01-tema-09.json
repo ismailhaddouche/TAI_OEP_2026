@@ -1,0 +1,506 @@
+{
+  "id": "I.9",
+  "title": "Instrumentos para el acceso electrónico a las Administraciones públicas: sedes electrónicas, canales y puntos de acceso, identificación y autenticación. Infraestructuras y servicios comunes en materia de administración electrónica.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Reglamento que desarrolla el funcionamiento del sector público por medios electrónicos y establece el contenido y servicios mínimos de las sedes electrónicas.",
+      "back": "Real Decreto 203/2021"
+    },
+    {
+      "id": 2,
+      "front": "Reglamento que aprueba el Estatuto de la Agencia Estatal de Administración Digital.",
+      "back": "Real Decreto 1118/2024"
+    },
+    {
+      "id": 3,
+      "front": "Reglamento que establece la organización e instrumentos operativos de la Administración digital del Estado.",
+      "back": "Real Decreto 1125/2024"
+    },
+    {
+      "id": 4,
+      "front": "Número telefónico general de información y asistencia de la Administración General del Estado.",
+      "back": "060"
+    },
+    {
+      "id": 5,
+      "front": "Punto de acceso electrónico de titularidad pública que permite consultar información y acceder, cuando exista, a la sede electrónica correspondiente.",
+      "back": "Portal de internet"
+    },
+    {
+      "id": 6,
+      "front": "Dominio que debe identificar la dirección de los portales de internet de nueva creación en el ámbito de la Administración General del Estado.",
+      "back": ".gob.es"
+    },
+    {
+      "id": 7,
+      "front": "Dirección electrónica de titularidad pública desde la que pueden realizarse actuaciones y trámites administrativos en el ejercicio de competencias.",
+      "back": "Sede electrónica"
+    },
+    {
+      "id": 8,
+      "front": "Sede electrónica vinculada a otra por motivos organizativos o técnicos que mantiene la consideración jurídica de sede a todos los efectos.",
+      "back": "Sede electrónica asociada"
+    },
+    {
+      "id": 9,
+      "front": "Sujeto que responde de la integridad, veracidad y actualización de la información y de los servicios de su competencia ofrecidos en una sede.",
+      "back": "Titular de la sede electrónica"
+    },
+    {
+      "id": 10,
+      "front": "Instrumento que permite identificar una sede electrónica y garantizar una comunicación segura con ella conforme al artículo 38 de la Ley 40/2015.",
+      "back": "Certificado cualificado de autenticación de sitio web o equivalente"
+    },
+    {
+      "id": 11,
+      "front": "Punto común de entrada del que dispone cada Administración para facilitar el acceso electrónico a sus trámites, servicios e información.",
+      "back": "Punto de Acceso General electrónico (PAGe)"
+    },
+    {
+      "id": 12,
+      "front": "Dirección web del portal de información que constituye el Punto de Acceso General de la Administración General del Estado.",
+      "back": "administracion.gob.es"
+    },
+    {
+      "id": 13,
+      "front": "Dirección web de la sede del Punto de Acceso General electrónico de la Administración General del Estado.",
+      "back": "sede.administracion.gob.es"
+    },
+    {
+      "id": 14,
+      "front": "Área personalizada que permite a los interesados consultar expedientes, datos personales, citas, avisos e intercambios de información con las Administraciones integradas.",
+      "back": "Mi Carpeta Ciudadana"
+    },
+    {
+      "id": 15,
+      "front": "Servicio al que dirige la Carpeta Ciudadana para acceder al contenido de una notificación electrónica pendiente de comparecencia.",
+      "back": "DEHú"
+    },
+    {
+      "id": 16,
+      "front": "Reglamento que establece las obligaciones de accesibilidad de los sitios web y aplicaciones móviles del sector público.",
+      "back": "Real Decreto 1112/2018"
+    },
+    {
+      "id": 17,
+      "front": "Documento que informa sobre el cumplimiento de los requisitos de accesibilidad de un sitio web o aplicación, sus contenidos no accesibles y las vías de comunicación.",
+      "back": "Declaración de accesibilidad"
+    },
+    {
+      "id": 18,
+      "front": "Unidad administrativa que coordina el cumplimiento de las obligaciones de accesibilidad de sitios web y aplicaciones móviles en su ámbito de actuación.",
+      "back": "Unidad Responsable de Accesibilidad (URA)"
+    },
+    {
+      "id": 19,
+      "front": "Servicio de seguimiento y diagnóstico de la accesibilidad de los sitios web y aplicaciones móviles del sector público mediante análisis, entre otros medios.",
+      "back": "Observatorio de Accesibilidad Web (OAW)"
+    },
+    {
+      "id": 20,
+      "front": "Norma europea armonizada de referencia para los requisitos de accesibilidad de los productos y servicios de tecnologías de la información y la comunicación.",
+      "back": "EN 301 549"
+    },
+    {
+      "id": 21,
+      "front": "Reglamento europeo que establece la pasarela digital única para acceder a información, procedimientos y servicios de asistencia del mercado interior.",
+      "back": "Reglamento (UE) 2018/1724"
+    },
+    {
+      "id": 22,
+      "front": "Portal europeo que sirve de punto de entrada a la Pasarela Digital Única para ciudadanos y empresas de los Estados miembros.",
+      "back": "Your Europe"
+    },
+    {
+      "id": 23,
+      "front": "Sistema técnico europeo que facilita el intercambio transfronterizo de pruebas entre autoridades para evitar que el usuario tenga que aportarlas repetidamente.",
+      "back": "OOTS (Once-Only Technical System)"
+    },
+    {
+      "id": 24,
+      "front": "Proceso mediante el cual se determina la identidad de una persona o entidad a partir de sus datos identificativos.",
+      "back": "Identificación"
+    },
+    {
+      "id": 25,
+      "front": "Proceso por el que se comprueba la identidad declarada por una persona o se acredita el origen de unos datos.",
+      "back": "Autenticación"
+    },
+    {
+      "id": 26,
+      "front": "Proceso que determina qué recursos puede utilizar y qué operaciones puede realizar una persona cuya identidad ha sido autenticada.",
+      "back": "Autorización"
+    },
+    {
+      "id": 27,
+      "front": "Tipo de factor de autenticación basado en información que el usuario conoce, como una contraseña o un código PIN.",
+      "back": "Conocimiento"
+    },
+    {
+      "id": 28,
+      "front": "Tipo de factor de autenticación basado en un elemento que el usuario posee, como una tarjeta criptográfica o un dispositivo móvil.",
+      "back": "Posesión"
+    },
+    {
+      "id": 29,
+      "front": "Tipo de factor de autenticación basado en características físicas o conductuales de la propia persona, como su huella dactilar.",
+      "back": "Inherencia"
+    },
+    {
+      "id": 30,
+      "front": "Mecanismo de autenticación que combina factores pertenecientes a dos o más categorías diferentes para reforzar la comprobación de identidad.",
+      "back": "Autenticación multifactor (MFA)"
+    },
+    {
+      "id": 31,
+      "front": "Plataforma común que permite identificar y autenticar a los ciudadanos ante los servicios electrónicos de las Administraciones mediante sistemas concertados.",
+      "back": "Cl@ve"
+    },
+    {
+      "id": 32,
+      "front": "Modalidad de identificación de Cl@ve que permite confirmar una solicitud de autenticación desde una aplicación móvil mediante QR o petición al teléfono.",
+      "back": "Cl@ve Móvil"
+    },
+    {
+      "id": 33,
+      "front": "Modalidad de identificación de Cl@ve basada en usuario y contraseña de duración limitada, orientada a personas que acceden habitualmente a servicios electrónicos.",
+      "back": "Cl@ve Permanente"
+    },
+    {
+      "id": 34,
+      "front": "Código de autenticación de un solo uso que puede reforzar la identificación mediante contraseña en un sistema de autenticación.",
+      "back": "OTP"
+    },
+    {
+      "id": 35,
+      "front": "Componente que permite reconocer en España los sistemas de identificación electrónica notificados por otros Estados miembros conforme al Reglamento eIDAS.",
+      "back": "Nodo eIDAS"
+    },
+    {
+      "id": 36,
+      "front": "Nivel de registro de Cl@ve que se obtiene mediante carta de invitación o videoidentificación automática sin revisión manual favorable.",
+      "back": "Básico"
+    },
+    {
+      "id": 37,
+      "front": "Nivel de registro de Cl@ve que puede obtenerse presencialmente, con certificado electrónico o mediante videoidentificación revisada favorablemente.",
+      "back": "Avanzado"
+    },
+    {
+      "id": 38,
+      "front": "Servicio que permite realizar firmas electrónicas en la nube con certificados centralizados y mecanismos de autenticación asociados a la plataforma Cl@ve.",
+      "back": "Cl@ve Firma"
+    },
+    {
+      "id": 39,
+      "front": "Sistema que permite comprobar la integridad de un documento administrativo mediante la introducción de un código en la sede electrónica correspondiente.",
+      "back": "Código seguro de verificación (CSV)"
+    },
+    {
+      "id": 40,
+      "front": "Instrumento electrónico que permite acreditar la identidad y firma de una persona al actuar en el ejercicio de sus funciones como empleado de la Administración.",
+      "back": "Certificado de empleado público"
+    },
+    {
+      "id": 41,
+      "front": "Plataforma común que proporciona servicios de validación de certificados y firmas electrónicas a las aplicaciones de las Administraciones públicas.",
+      "back": "@firma"
+    },
+    {
+      "id": 42,
+      "front": "Aplicación de escritorio que permite a los usuarios realizar firmas electrónicas de documentos utilizando los certificados disponibles en su equipo.",
+      "back": "AutoFirma"
+    },
+    {
+      "id": 43,
+      "front": "Servicio web que permite comprobar la validez de certificados electrónicos, firmas y certificados de autenticación de sedes electrónicas.",
+      "back": "VALIDe"
+    },
+    {
+      "id": 44,
+      "front": "Aplicación que permite gestionar circuitos de firma, remitir documentos a firmantes autorizados y controlar el estado de las solicitudes de firma.",
+      "back": "Portafirmas"
+    },
+    {
+      "id": 45,
+      "front": "Componente que facilita integrar la firma electrónica local y en la nube dentro de aplicaciones administrativas, incluida la firma mediante Cl@ve.",
+      "back": "FIRe"
+    },
+    {
+      "id": 46,
+      "front": "Plataforma de sellado de tiempo que aporta evidencia verificable de la existencia de determinados datos electrónicos en una fecha y hora.",
+      "back": "TS@"
+    },
+    {
+      "id": 47,
+      "front": "Conjunto de componentes y bibliotecas de integración que facilita incorporar los servicios de validación y firma electrónica en las aplicaciones.",
+      "back": "Integr@"
+    },
+    {
+      "id": 48,
+      "front": "Servicio que genera representaciones en PDF, copias auténticas e informes de firma electrónica conforme a su configuración.",
+      "back": "eVisor"
+    },
+    {
+      "id": 49,
+      "front": "Órgano de coordinación estratégica de las TIC que interviene en la declaración de servicios transversales y proyectos tecnológicos prioritarios.",
+      "back": "Comisión de Estrategia TIC (CETIC)"
+    },
+    {
+      "id": 50,
+      "front": "Agencia estatal que desarrolla, implanta y gestiona infraestructuras, medios y servicios comunes de administración digital dentro de sus competencias.",
+      "back": "Agencia Estatal de Administración Digital (AEAD)"
+    },
+    {
+      "id": 51,
+      "front": "Órganos que coordinan la transformación digital y las actuaciones de tecnologías de la información y las comunicaciones de cada departamento ministerial.",
+      "back": "Comisiones Ministeriales de Administración Digital (CMAD)"
+    },
+    {
+      "id": 52,
+      "front": "Órgano de cooperación técnica entre la AGE, las comunidades autónomas y las entidades locales en materia de administración electrónica.",
+      "back": "Comisión Sectorial de Administración Electrónica (CSAE)"
+    },
+    {
+      "id": 53,
+      "front": "Infraestructura de nube híbrida que forma parte de los servicios TIC comunes de la Administración digital del Estado.",
+      "back": "NubeSARA"
+    },
+    {
+      "id": 54,
+      "front": "Infraestructura de comunicaciones que interconecta las redes de las Administraciones españolas y facilita el acceso a servicios comunes de administración electrónica.",
+      "back": "Red SARA"
+    },
+    {
+      "id": 55,
+      "front": "Zonas controladas de interconexión de la Red SARA que proporcionan mecanismos de encaminamiento, filtrado y protección de las comunicaciones.",
+      "back": "Áreas de conexión (AC)"
+    },
+    {
+      "id": 56,
+      "front": "Infraestructura europea de comunicaciones telemáticas que facilita la interconexión segura entre Administraciones de los Estados miembros e instituciones europeas.",
+      "back": "TESTA"
+    },
+    {
+      "id": 57,
+      "front": "Institución que proporciona la referencia de la hora oficial española utilizada para sincronizar los sistemas de los servicios públicos electrónicos.",
+      "back": "Real Instituto y Observatorio de la Armada (ROA)"
+    },
+    {
+      "id": 58,
+      "front": "Protocolo de red que permite sincronizar los relojes de los sistemas informáticos con una referencia temporal común.",
+      "back": "NTP"
+    },
+    {
+      "id": 59,
+      "front": "Directorio común que asigna códigos identificativos unívocos a organismos, unidades orgánicas y oficinas de las Administraciones públicas.",
+      "back": "DIR3"
+    },
+    {
+      "id": 60,
+      "front": "Inventario de procedimientos y servicios administrativos que recoge su descripción, destinatarios y organismos responsables.",
+      "back": "Sistema de Información Administrativa (SIA)"
+    },
+    {
+      "id": 61,
+      "front": "Servicio que facilita la publicación de modelos de datos y definiciones comunes para asegurar el significado de la información intercambiada entre organismos.",
+      "back": "Centro de Interoperabilidad Semántica (CISE)"
+    },
+    {
+      "id": 62,
+      "front": "Registro que integra los asientos de las aplicaciones registrales y procedimientos específicos de la AGE, así como del servicio general de presentación de escritos.",
+      "back": "REG-AGE"
+    },
+    {
+      "id": 63,
+      "front": "Orden ministerial que regula el Registro Electrónico General en el ámbito de la Administración General del Estado.",
+      "back": "Orden PCM/1382/2021"
+    },
+    {
+      "id": 64,
+      "front": "Infraestructura común que permite intercambiar electrónicamente asientos registrales y documentación entre oficinas y registros de diferentes Administraciones.",
+      "back": "Sistema de Interconexión de Registros (SIR)"
+    },
+    {
+      "id": 65,
+      "front": "Versión de la norma técnica que define el modelo de datos normalizado utilizado para el intercambio de asientos registrales entre Administraciones.",
+      "back": "SICRES 4.0"
+    },
+    {
+      "id": 66,
+      "front": "Aplicación de gestión integrada que permite realizar asientos de entrada y salida y gestionar su remisión, recepción o reenvío en unidades tramitadoras.",
+      "back": "GEISER"
+    },
+    {
+      "id": 67,
+      "front": "Aplicación de registro en la nube que permite digitalizar documentación, gestionar el libro de registro de las oficinas y remitir asientos mediante SIR.",
+      "back": "ORVE"
+    },
+    {
+      "id": 68,
+      "front": "Oficinas que reciben y digitalizan documentos, expiden recibos y copias auténticas cuando proceda y prestan asistencia en identificación, firma y representación.",
+      "back": "OAMR"
+    },
+    {
+      "id": 69,
+      "front": "Registro que permite comprobar los empleados públicos autorizados para asistir a los ciudadanos en la identificación y firma electrónica o expedir copias auténticas.",
+      "back": "Registro de Funcionarios Habilitados (RFH)"
+    },
+    {
+      "id": 70,
+      "front": "Registro que contiene datos sobre el poderdante, apoderado, alcance, vigencia y estado de los poderes inscritos ante la Administración General del Estado.",
+      "back": "REA-AGE"
+    },
+    {
+      "id": 71,
+      "front": "Servicio común de gestión y consulta de poderes inscritos en el Registro Electrónico de Apoderamientos.",
+      "back": "Apodera"
+    },
+    {
+      "id": 72,
+      "front": "Servicio que facilita gestionar y consultar las habilitaciones inscritas en el Registro de Funcionarios Habilitados.",
+      "back": "Habilit@"
+    },
+    {
+      "id": 73,
+      "front": "Servicio que comprueba la habilitación de profesionales pertenecientes a colectivos que pueden realizar trámites en representación de otras personas.",
+      "back": "Representa"
+    },
+    {
+      "id": 74,
+      "front": "Plataforma que canaliza peticiones y respuestas de consulta de datos entre organismos para evitar exigir a los ciudadanos información que ya posee la Administración.",
+      "back": "Plataforma de Intermediación de Datos (PID)"
+    },
+    {
+      "id": 75,
+      "front": "Organismo que es titular de los datos y autoriza que otro organismo pueda consultarlos conforme a las condiciones aplicables.",
+      "back": "Cedente"
+    },
+    {
+      "id": 76,
+      "front": "Organismo que necesita consultar los datos de otro organismo para ejercer una competencia o tramitar un procedimiento administrativo.",
+      "back": "Cesionario"
+    },
+    {
+      "id": 77,
+      "front": "Participante que presta técnicamente el servicio de suministro de datos por cuenta del organismo titular de la información.",
+      "back": "Emisor"
+    },
+    {
+      "id": 78,
+      "front": "Participante que realiza técnicamente una petición de datos por cuenta del organismo que necesita la información para tramitar un procedimiento.",
+      "back": "Requirente"
+    },
+    {
+      "id": 79,
+      "front": "Modalidad de intermediación que comprueba si un dato declarado por una persona coincide con la información que posee la fuente autorizada.",
+      "back": "Verificación"
+    },
+    {
+      "id": 80,
+      "front": "Modalidad de intermediación que recupera información o datos disponibles en la fuente autorizada para incorporarlos a un procedimiento administrativo.",
+      "back": "Consulta"
+    },
+    {
+      "id": 81,
+      "front": "Servicio de gestión de notificaciones electrónicas que distribuye los envíos del organismo emisor por los canales configurados y devuelve su estado y resultado.",
+      "back": "Notific@ (Notifica)"
+    },
+    {
+      "id": 82,
+      "front": "Punto común de acceso a notificaciones y comunicaciones administrativas electrónicas para sus destinatarios y representantes habilitados.",
+      "back": "Dirección Electrónica Habilitada única (DEHú)"
+    },
+    {
+      "id": 83,
+      "front": "Sistema común que integra el envío de avisos y mensajes mediante correo electrónico, SMS y notificaciones en aplicaciones.",
+      "back": "Sistema Integral de Mensajería (SIM)"
+    },
+    {
+      "id": 84,
+      "front": "Infraestructura que permite generar, gestionar y remitir documentos y expedientes electrónicos conformes a las normas técnicas de interoperabilidad.",
+      "back": "InSide"
+    },
+    {
+      "id": 85,
+      "front": "Conjunto de servicios web que permite generar y validar documentos y expedientes conformes al ENI sin asumir su custodia como gestor documental.",
+      "back": "G-InSide"
+    },
+    {
+      "id": 86,
+      "front": "Servicio de archivo que permite gestionar y conservar documentos y expedientes electrónicos correspondientes a procedimientos administrativos finalizados.",
+      "back": "Archive"
+    },
+    {
+      "id": 87,
+      "front": "Punto general de entrada que recibe facturas electrónicas de proveedores y las distribuye a las Administraciones públicas adheridas.",
+      "back": "FACe"
+    },
+    {
+      "id": 88,
+      "front": "Solución común de sede electrónica, formularios y tramitación de expedientes que puede integrarse con los servicios de registro, firma y notificación.",
+      "back": "ACCEDA / Acceda2"
+    },
+    {
+      "id": 89,
+      "front": "Servicio que permite presentar por medios electrónicos solicitudes de participación en procesos selectivos y pagar las tasas correspondientes.",
+      "back": "Inscripción en Pruebas Selectivas (IPS)"
+    },
+    {
+      "id": 90,
+      "front": "Servicio que permite comunicar los cambios de domicilio a los organismos públicos participantes sin tener que hacerlo individualmente ante cada uno.",
+      "back": "Servicio de Comunicación de Cambio de Domicilio (SCCD)"
+    },
+    {
+      "id": 91,
+      "front": "Servicio que facilita localizar y reutilizar soluciones, aplicaciones, componentes y documentación tecnológica desarrollada por las Administraciones públicas.",
+      "back": "Centro de Transferencia de Tecnología (CTT)"
+    },
+    {
+      "id": 92,
+      "front": "Portal español que facilita localizar conjuntos de datos abiertos del sector público y consultar sus condiciones de reutilización.",
+      "back": "datos.gob.es"
+    },
+    {
+      "id": 93,
+      "front": "Portal que proporciona información técnica y normativa sobre administración digital y acceso al catálogo de soluciones tecnológicas públicas.",
+      "back": "Portal de Administración Electrónica (PAe)"
+    },
+    {
+      "id": 94,
+      "front": "Servicio que reúne indicadores y análisis destinados a estudiar la evolución de la administración electrónica.",
+      "back": "Observatorio de Administración Electrónica (OBSAE)"
+    },
+    {
+      "id": 95,
+      "front": "Herramienta común que permite la traducción automática de contenidos publicados en portales de las Administraciones públicas.",
+      "back": "PLATA"
+    },
+    {
+      "id": 96,
+      "front": "Servicio común que permite representar información geográfica y mapas en los portales de las Administraciones públicas.",
+      "back": "EGEO"
+    },
+    {
+      "id": 97,
+      "front": "Servicio común que permite crear formularios y encuestas destinados a su publicación en páginas web administrativas.",
+      "back": "FORMA"
+    },
+    {
+      "id": 98,
+      "front": "Plataforma de nómina estándar descentralizada que facilita el cálculo y la gestión de las nóminas del personal de la Administración del Estado.",
+      "back": "NEDAES"
+    },
+    {
+      "id": 99,
+      "front": "Sistema integrado que facilita la tramitación electrónica de procedimientos de recursos humanos de la Administración del Estado.",
+      "back": "SIGP"
+    },
+    {
+      "id": 100,
+      "front": "Portal interno del empleado público que proporciona acceso a información y servicios relacionados con su actividad en la Administración del Estado.",
+      "back": "Funciona"
+    }
+  ]
+}
