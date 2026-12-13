@@ -1,0 +1,506 @@
+{
+  "id": "I.5",
+  "title": "Políticas de igualdad y contra la violencia de género. Políticas de igualdad de trato y no discriminación de las personas LGTBI. Discapacidad y dependencia: régimen jurídico.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Precepto constitucional que reconoce la igualdad ante la ley y prohíbe la discriminación por condiciones personales o sociales.",
+      "back": "Artículo 14 CE"
+    },
+    {
+      "id": 2,
+      "front": "Precepto constitucional que encomienda a los poderes públicos promover la igualdad real y efectiva y remover los obstáculos que la dificulten.",
+      "back": "Artículo 9.2 CE"
+    },
+    {
+      "id": 3,
+      "front": "Precepto constitucional reformado en 2024 que exige promover la autonomía y la inclusión de las personas con discapacidad.",
+      "back": "Artículo 49 CE"
+    },
+    {
+      "id": 4,
+      "front": "Norma orgánica de 22 de marzo que regula la igualdad efectiva de mujeres y hombres.",
+      "back": "Ley Orgánica 3/2007"
+    },
+    {
+      "id": 5,
+      "front": "Modalidad de discriminación por sexo que consiste en tratar a una persona de manera menos favorable que a otra en situación comparable.",
+      "back": "Discriminación directa"
+    },
+    {
+      "id": 6,
+      "front": "Modalidad de discriminación por sexo derivada de una regla aparentemente neutra que causa desventaja sin justificación legítima y proporcionada.",
+      "back": "Discriminación indirecta"
+    },
+    {
+      "id": 7,
+      "front": "Conducta verbal o física de naturaleza sexual que tiene el propósito o produce el efecto de atentar contra la dignidad de una persona.",
+      "back": "Acoso sexual"
+    },
+    {
+      "id": 8,
+      "front": "Conducta realizada en función del sexo de una persona que atenta contra su dignidad y crea un entorno intimidatorio, degradante u ofensivo.",
+      "back": "Acoso por razón de sexo"
+    },
+    {
+      "id": 9,
+      "front": "Garantía que protege frente a represalias por presentar una reclamación, queja o denuncia por discriminación.",
+      "back": "Indemnidad"
+    },
+    {
+      "id": 10,
+      "front": "Medida razonable y proporcionada a favor de las mujeres que pretende corregir una desigualdad de hecho mientras esta subsista.",
+      "back": "Acción positiva"
+    },
+    {
+      "id": 11,
+      "front": "Consecuencia jurídica de los actos y cláusulas que constituyen o causan discriminación por razón de sexo conforme a la Ley Orgánica 3/2007.",
+      "back": "Nulidad"
+    },
+    {
+      "id": 12,
+      "front": "Persona exclusivamente legitimada para demandar en litigios sobre acoso sexual o acoso por razón de sexo.",
+      "back": "Persona acosada"
+    },
+    {
+      "id": 13,
+      "front": "Principio que exige integrar la perspectiva de igualdad entre mujeres y hombres en las normas, los presupuestos y las políticas públicas.",
+      "back": "Transversalidad"
+    },
+    {
+      "id": 14,
+      "front": "Instrumento que el Gobierno aprueba periódicamente para promover la igualdad de oportunidades en materias de competencia estatal.",
+      "back": "Plan Estratégico de Igualdad de Oportunidades"
+    },
+    {
+      "id": 15,
+      "front": "Institución a la que el Gobierno debe rendir información periódica sobre sus actuaciones en materia de igualdad entre mujeres y hombres.",
+      "back": "Cortes Generales"
+    },
+    {
+      "id": 16,
+      "front": "Documento exigido para proyectos de disposiciones generales y planes de especial relevancia sometidos al Consejo de Ministros conforme al artículo 19 de la LO 3/2007.",
+      "back": "Informe de impacto de género"
+    },
+    {
+      "id": 17,
+      "front": "Variable que debe incorporarse sistemáticamente en los estudios y estadísticas de los poderes públicos conforme al artículo 20 de la LO 3/2007.",
+      "back": "Sexo"
+    },
+    {
+      "id": 18,
+      "front": "Órgano colegiado encargado de coordinar las políticas y medidas de igualdad entre mujeres y hombres adoptadas por los departamentos ministeriales.",
+      "back": "Comisión Interministerial de Igualdad entre Mujeres y Hombres"
+    },
+    {
+      "id": 19,
+      "front": "Órganos de cada ministerio encargados de asesorar y apoyar la aplicación del principio de igualdad entre mujeres y hombres.",
+      "back": "Unidades de Igualdad"
+    },
+    {
+      "id": 20,
+      "front": "Órgano colegiado que canaliza la participación social en las políticas estatales de igualdad efectiva de mujeres y hombres.",
+      "back": "Consejo de Participación de la Mujer"
+    },
+    {
+      "id": 21,
+      "front": "Organismo estatal que promueve las condiciones para la igualdad de oportunidades entre mujeres y hombres y su participación social.",
+      "back": "Instituto de las Mujeres"
+    },
+    {
+      "id": 22,
+      "front": "Norma orgánica de 1 de agosto que regula la representación paritaria y la presencia equilibrada de mujeres y hombres.",
+      "back": "Ley Orgánica 2/2024"
+    },
+    {
+      "id": 23,
+      "front": "Intervalo ordinario de representación de cada sexo que caracteriza la presencia equilibrada conforme a la legislación de igualdad.",
+      "back": "40–60 %"
+    },
+    {
+      "id": 24,
+      "front": "Sistema de ordenación de candidaturas electorales sujetas a paridad que intercala sucesivamente mujeres y hombres.",
+      "back": "Listas cremallera"
+    },
+    {
+      "id": 25,
+      "front": "Conjunto ordenado de medidas negociadas, adoptadas tras un diagnóstico, destinadas a alcanzar la igualdad de trato y oportunidades en una empresa.",
+      "back": "Plan de igualdad"
+    },
+    {
+      "id": 26,
+      "front": "Tamaño mínimo de plantilla que obliga a una empresa a elaborar y aplicar un plan de igualdad por razón del número de trabajadores.",
+      "back": "50 personas trabajadoras"
+    },
+    {
+      "id": 27,
+      "front": "Reglamento que desarrolla los planes de igualdad de las empresas y su registro.",
+      "back": "Real Decreto 901/2020"
+    },
+    {
+      "id": 28,
+      "front": "Duración máxima que puede pactarse para la vigencia de un plan de igualdad de empresa conforme al Real Decreto 901/2020.",
+      "back": "Cuatro años"
+    },
+    {
+      "id": 29,
+      "front": "Reglamento que desarrolla la igualdad retributiva entre mujeres y hombres en las relaciones laborales.",
+      "back": "Real Decreto 902/2020"
+    },
+    {
+      "id": 30,
+      "front": "Instrumento obligatorio en todas las empresas que recoge información sobre las retribuciones de su plantilla desglosada por sexo.",
+      "back": "Registro retributivo"
+    },
+    {
+      "id": 31,
+      "front": "Instrumento incorporado al plan de igualdad para comprobar la aplicación efectiva del principio de igualdad de retribución por trabajo de igual valor.",
+      "back": "Auditoría retributiva"
+    },
+    {
+      "id": 32,
+      "front": "Regla general de composición de los órganos de selección del empleo público de la AGE, salvo razones fundadas y objetivas debidamente motivadas.",
+      "back": "Presencia equilibrada"
+    },
+    {
+      "id": 33,
+      "front": "Período durante el que se concede preferencia en la adjudicación de plazas de formación al reincorporarse de determinados permisos o excedencias de cuidado.",
+      "back": "Un año"
+    },
+    {
+      "id": 34,
+      "front": "Porcentaje mínimo de plazas reservado a empleadas públicas que reúnen los requisitos en cursos de promoción profesional y acceso a puestos directivos.",
+      "back": "40 %"
+    },
+    {
+      "id": 35,
+      "front": "Momento en que el Gobierno debe aprobar el plan de igualdad de la Administración General del Estado, previa negociación.",
+      "back": "Inicio de cada legislatura"
+    },
+    {
+      "id": 36,
+      "front": "Órgano que evalúa anualmente el cumplimiento del plan de igualdad de la Administración General del Estado.",
+      "back": "Consejo de Ministros"
+    },
+    {
+      "id": 37,
+      "front": "Norma orgánica de 28 de diciembre que establece medidas de protección integral contra la violencia de género ejercida en el ámbito de la pareja o expareja.",
+      "back": "Ley Orgánica 1/2004"
+    },
+    {
+      "id": 38,
+      "front": "Forma de violencia ejercida contra familiares o allegados menores de edad con el objetivo de causar daño a una mujer.",
+      "back": "Violencia vicaria"
+    },
+    {
+      "id": 39,
+      "front": "Norma orgánica de 6 de septiembre que garantiza integralmente la libertad sexual y protege frente a las violencias sexuales también fuera de la pareja.",
+      "back": "Ley Orgánica 10/2022"
+    },
+    {
+      "id": 40,
+      "front": "Órgano del Consejo Interterritorial del Sistema Nacional de Salud que orienta las actuaciones sanitarias contra la violencia de género.",
+      "back": "Comisión contra la Violencia de Género"
+    },
+    {
+      "id": 41,
+      "front": "Medida que reúne la atención de emergencia, el apoyo, la acogida y la recuperación de las víctimas de violencia de género en el ámbito social.",
+      "back": "Asistencia social integral"
+    },
+    {
+      "id": 42,
+      "front": "Resolución judicial que puede acreditar una situación de violencia de género y acordar medidas de protección penal y civil en los términos legales.",
+      "back": "Orden de protección"
+    },
+    {
+      "id": 43,
+      "front": "Documento del Ministerio Fiscal que acredita una situación de violencia de género al indicar la existencia de indicios de que la solicitante es víctima.",
+      "back": "Informe fiscal de indicios"
+    },
+    {
+      "id": 44,
+      "front": "Porcentaje máximo del salario mínimo interprofesional mensual, sin prorrata de dos extras, para acceder a la ayuda económica del artículo 27 de la LO 1/2004.",
+      "back": "75 %"
+    },
+    {
+      "id": 45,
+      "front": "Duración equivalente en meses de subsidio por desempleo de la ayuda económica general por violencia de género cuando no hay cargas ni discapacidad.",
+      "back": "Seis meses"
+    },
+    {
+      "id": 46,
+      "front": "Duración equivalente de la ayuda de pago único por violencia de género cuando la víctima no tiene discapacidad y tiene dos o más responsabilidades familiares.",
+      "back": "18 meses"
+    },
+    {
+      "id": 47,
+      "front": "Reglamento que desarrolla la ayuda económica de pago único prevista en el artículo 27 de la Ley Orgánica 1/2004.",
+      "back": "Real Decreto 1452/2005"
+    },
+    {
+      "id": 48,
+      "front": "Órgano estatal que formula la política del Gobierno contra la violencia de género y coordina las actuaciones en esta materia.",
+      "back": "Delegación del Gobierno contra la Violencia de Género"
+    },
+    {
+      "id": 49,
+      "front": "Órgano colegiado que asesora, evalúa y elabora un informe anual sobre la violencia contra las mujeres, presidido por el titular de la Delegación del Gobierno correspondiente.",
+      "back": "Observatorio Estatal de Violencia sobre la Mujer"
+    },
+    {
+      "id": 50,
+      "front": "Plazo máximo desde la solicitud de una orden de protección para celebrar la audiencia urgente prevista en el artículo 544 ter de la LECrim.",
+      "back": "72 horas"
+    },
+    {
+      "id": 51,
+      "front": "Duración inicial de las medidas de naturaleza civil contenidas en una orden de protección por violencia doméstica o de género.",
+      "back": "30 días"
+    },
+    {
+      "id": 52,
+      "front": "Ley integral de 12 de julio que garantiza la igualdad de trato y la no discriminación en los ámbitos públicos y privados.",
+      "back": "Ley 15/2022"
+    },
+    {
+      "id": 53,
+      "front": "Modalidad de discriminación en la que el trato desfavorable deriva de la relación de una persona con otra que presenta una característica protegida.",
+      "back": "Discriminación por asociación"
+    },
+    {
+      "id": 54,
+      "front": "Modalidad de discriminación basada en atribuir incorrectamente a una persona una característica protegida por la legislación.",
+      "back": "Discriminación por error"
+    },
+    {
+      "id": 55,
+      "front": "Modalidad de discriminación en la que concurren simultánea o sucesivamente dos o más causas protegidas.",
+      "back": "Discriminación múltiple"
+    },
+    {
+      "id": 56,
+      "front": "Modalidad de discriminación en la que varias causas protegidas interactúan y generan una forma específica de desigualdad.",
+      "back": "Discriminación interseccional"
+    },
+    {
+      "id": 57,
+      "front": "Conducta vinculada a una causa de discriminación que atenta contra la dignidad y crea un entorno intimidatorio, hostil o degradante.",
+      "back": "Acoso discriminatorio"
+    },
+    {
+      "id": 58,
+      "front": "Tipo de perjuicio que se presume existente una vez acreditada la discriminación conforme a la Ley 15/2022.",
+      "back": "Daño moral"
+    },
+    {
+      "id": 59,
+      "front": "Autoridad administrativa independiente estatal que asiste a víctimas de discriminación, investiga y puede mediar con el consentimiento de las partes.",
+      "back": "Autoridad Independiente para la Igualdad de Trato y la No Discriminación"
+    },
+    {
+      "id": 60,
+      "front": "Duración del mandato no renovable de la presidencia de la Autoridad Independiente para la Igualdad de Trato y la No Discriminación.",
+      "back": "Cinco años"
+    },
+    {
+      "id": 61,
+      "front": "Norma de 28 de febrero para la igualdad real y efectiva de las personas trans y la garantía de los derechos de las personas LGTBI.",
+      "back": "Ley 4/2023"
+    },
+    {
+      "id": 62,
+      "front": "Atracción física, sexual o afectiva que una persona siente hacia otras personas.",
+      "back": "Orientación sexual"
+    },
+    {
+      "id": 63,
+      "front": "Vivencia interna e individual del sexo con el que una persona se identifica.",
+      "back": "Identidad sexual"
+    },
+    {
+      "id": 64,
+      "front": "Manifestación externa que realiza una persona de su identidad sexual.",
+      "back": "Expresión de género"
+    },
+    {
+      "id": 65,
+      "front": "Persona cuya identidad sexual no se corresponde con el sexo que le fue asignado al nacer.",
+      "back": "Persona trans"
+    },
+    {
+      "id": 66,
+      "front": "Conjunto de características sexuales biológicas que no se ajustan a los patrones típicos masculinos o femeninos.",
+      "back": "Intersexualidad"
+    },
+    {
+      "id": 67,
+      "front": "Actitud de rechazo, prejuicio o discriminación hacia las personas por ser o parecer lesbianas, gais, trans, bisexuales o intersexuales.",
+      "back": "LGTBIfobia"
+    },
+    {
+      "id": 68,
+      "front": "Abandono del lugar de residencia como consecuencia del rechazo, la discriminación o la violencia por motivos relacionados con ser LGTBI.",
+      "back": "Sexilio"
+    },
+    {
+      "id": 69,
+      "front": "Vigencia de la estrategia estatal para la igualdad de trato y no discriminación de las personas LGTBI aprobada por el Consejo de Ministros.",
+      "back": "Cuatro años"
+    },
+    {
+      "id": 70,
+      "front": "Órgano consultivo mediante el que se institucionaliza la participación de las personas LGTBI y sus organizaciones representativas.",
+      "back": "Consejo de Participación de las Personas LGTBI"
+    },
+    {
+      "id": 71,
+      "front": "Reglamento que desarrolla las medidas planificadas para la igualdad y no discriminación de las personas LGTBI en las empresas.",
+      "back": "Real Decreto 1026/2024"
+    },
+    {
+      "id": 72,
+      "front": "Tamaño de plantilla a partir del cual las empresas están obligadas a contar con medidas planificadas LGTBI por razón de su número de trabajadores.",
+      "back": "Más de 50 personas trabajadoras"
+    },
+    {
+      "id": 73,
+      "front": "Edad a partir de la cual una persona española puede solicitar por sí misma la rectificación registral de la mención relativa al sexo.",
+      "back": "16 años"
+    },
+    {
+      "id": 74,
+      "front": "Edades en las que una persona menor puede solicitar la rectificación registral del sexo con asistencia de sus representantes legales.",
+      "back": "14 y 15 años"
+    },
+    {
+      "id": 75,
+      "front": "Edades en las que se requiere autorización judicial para solicitar la rectificación registral de la mención relativa al sexo.",
+      "back": "12 y 13 años"
+    },
+    {
+      "id": 76,
+      "front": "Institución ante cualquiera de cuyas oficinas puede presentarse la solicitud de rectificación registral de la mención relativa al sexo.",
+      "back": "Registro Civil"
+    },
+    {
+      "id": 77,
+      "front": "Tipo de efecto jurídico que produce la inscripción de la rectificación registral de la mención relativa al sexo.",
+      "back": "Efecto constitutivo"
+    },
+    {
+      "id": 78,
+      "front": "Plazo desde la inscripción de la rectificación registral tras el que se puede recuperar la mención anterior por el mismo procedimiento.",
+      "back": "Seis meses"
+    },
+    {
+      "id": 79,
+      "front": "Norma que aprueba el texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social.",
+      "back": "Real Decreto Legislativo 1/2013"
+    },
+    {
+      "id": 80,
+      "front": "Situación que resulta de la interacción entre deficiencias previsiblemente permanentes y barreras que limitan la participación plena en igualdad.",
+      "back": "Discapacidad"
+    },
+    {
+      "id": 81,
+      "front": "Condición que deben cumplir entornos, procesos, productos y servicios para resultar comprensibles, utilizables y practicables con seguridad y autonomía.",
+      "back": "Accesibilidad universal"
+    },
+    {
+      "id": 82,
+      "front": "Enfoque que concibe desde el origen los productos, entornos y servicios para que puedan ser utilizados por el mayor número de personas.",
+      "back": "Diseño universal"
+    },
+    {
+      "id": 83,
+      "front": "Modificaciones o adaptaciones necesarias para un caso concreto de discapacidad que no imponen una carga desproporcionada o indebida.",
+      "back": "Ajustes razonables"
+    },
+    {
+      "id": 84,
+      "front": "Principio de participación de las organizaciones representativas de personas con discapacidad en el diseño, aplicación y evaluación de las políticas públicas.",
+      "back": "Diálogo civil"
+    },
+    {
+      "id": 85,
+      "front": "Reglamento que regula la accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público.",
+      "back": "Real Decreto 1112/2018"
+    },
+    {
+      "id": 86,
+      "front": "Porcentaje mínimo reconocido de discapacidad que otorga la consideración legal de persona con discapacidad por razón del grado.",
+      "back": "33 %"
+    },
+    {
+      "id": 87,
+      "front": "Porcentaje mínimo de trabajadores con discapacidad exigido a las empresas de 50 o más empleados, salvo las excepciones legales.",
+      "back": "2 %"
+    },
+    {
+      "id": 88,
+      "front": "Reglamento que establece el procedimiento de reconocimiento, declaración y calificación del grado de discapacidad.",
+      "back": "Real Decreto 888/2022"
+    },
+    {
+      "id": 89,
+      "front": "Órgano colegiado que institucionaliza el diálogo civil entre las organizaciones representativas de personas con discapacidad y la Administración estatal.",
+      "back": "Consejo Nacional de la Discapacidad"
+    },
+    {
+      "id": 90,
+      "front": "Norma de 14 de diciembre que reconoce el derecho subjetivo a la promoción de la autonomía personal y atención a las personas en situación de dependencia.",
+      "back": "Ley 39/2006"
+    },
+    {
+      "id": 91,
+      "front": "Sistema que articula los servicios y prestaciones públicas para promover la autonomía personal y atender las necesidades de apoyo derivadas de la dependencia.",
+      "back": "SAAD"
+    },
+    {
+      "id": 92,
+      "front": "Situación permanente de pérdida de autonomía que requiere cuidados o apoyos importantes para realizar actividades básicas de la vida diaria.",
+      "back": "Dependencia"
+    },
+    {
+      "id": 93,
+      "front": "Período de residencia en España exigido como regla general para acceder a las prestaciones del sistema de atención a la dependencia.",
+      "back": "Cinco años"
+    },
+    {
+      "id": 94,
+      "front": "Nivel de protección de la dependencia que garantiza y financia la Administración General del Estado.",
+      "back": "Nivel mínimo"
+    },
+    {
+      "id": 95,
+      "front": "Grado de dependencia asociado a una puntuación de 25 a 49 y a la necesidad de ayuda al menos una vez al día o apoyo intermitente.",
+      "back": "Grado I (moderada)"
+    },
+    {
+      "id": 96,
+      "front": "Grado de dependencia asociado a una puntuación de 50 a 74 y a la necesidad de ayuda dos o tres veces al día sin apoyo permanente o con apoyo extenso.",
+      "back": "Grado II (severa)"
+    },
+    {
+      "id": 97,
+      "front": "Grado de dependencia asociado a una puntuación de 75 a 100 y a la necesidad de apoyo indispensable y continuo o generalizado.",
+      "back": "Grado III (gran dependencia)"
+    },
+    {
+      "id": 98,
+      "front": "Servicio complementario que facilita la respuesta inmediata a emergencias y necesidades de asistencia mediante tecnologías de comunicación.",
+      "back": "Teleasistencia"
+    },
+    {
+      "id": 99,
+      "front": "Prestación económica destinada a financiar un servicio cuando no sea posible acceder al recurso adecuado de la red pública o concertada.",
+      "back": "Prestación vinculada al servicio"
+    },
+    {
+      "id": 100,
+      "front": "Instrumento que concreta las modalidades de intervención, servicios y prestaciones más adecuados para la persona dependiente según sus necesidades.",
+      "back": "Programa Individual de Atención (PIA)"
+    }
+  ]
+}
