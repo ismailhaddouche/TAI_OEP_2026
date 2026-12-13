@@ -1,0 +1,506 @@
+{
+  "id": "IV.5",
+  "title": "Conceptos de seguridad de los sistemas de información. Seguridad física. Seguridad lógica. Amenazas y vulnerabilidades. Técnicas criptográficas y protocolos seguros. Mecanismos de firma digital. Infraestructura física de un CPD: acondicionamiento y equipamiento. Sistemas de gestión de incidencias. Control remoto de puestos de usuario.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Elemento de un sistema de información que posee valor para la organización y cuya protección debe considerarse en la gestión de riesgos.",
+      "back": "Activo"
+    },
+    {
+      "id": 2,
+      "front": "Causa potencial de un incidente que puede producir daños a un sistema de información o a una organización.",
+      "back": "Amenaza"
+    },
+    {
+      "id": 3,
+      "front": "Debilidad de un activo o control que puede ser aprovechada por una amenaza para producir un incidente.",
+      "back": "Vulnerabilidad"
+    },
+    {
+      "id": 4,
+      "front": "Consecuencia que tendría para una organización la materialización de una amenaza sobre uno o varios activos.",
+      "back": "Impacto"
+    },
+    {
+      "id": 5,
+      "front": "Medida técnica, organizativa o física que permite modificar un riesgo reduciendo su probabilidad o sus consecuencias.",
+      "back": "Salvaguarda"
+    },
+    {
+      "id": 6,
+      "front": "Riesgo que permanece después de aplicar las medidas de seguridad seleccionadas para tratarlo.",
+      "back": "Riesgo residual"
+    },
+    {
+      "id": 7,
+      "front": "Metodología española de análisis y gestión de riesgos de los sistemas de información utilizada en el ámbito de las Administraciones públicas.",
+      "back": "MAGERIT"
+    },
+    {
+      "id": 8,
+      "front": "Herramienta de análisis y gestión de riesgos desarrollada en el ámbito del Centro Criptológico Nacional y basada en MAGERIT.",
+      "back": "PILAR"
+    },
+    {
+      "id": 9,
+      "front": "Norma internacional que establece requisitos para implantar y mantener un sistema de gestión de la seguridad de la información.",
+      "back": "ISO/IEC 27001"
+    },
+    {
+      "id": 10,
+      "front": "Control de seguridad destinado a identificar incidentes o anomalías una vez que se producen, como las alarmas y la monitorización.",
+      "back": "Control detectivo"
+    },
+    {
+      "id": 11,
+      "front": "Control de seguridad que actúa después de producirse un incidente para reparar daños y restablecer condiciones normales de funcionamiento.",
+      "back": "Control correctivo"
+    },
+    {
+      "id": 12,
+      "front": "Sistema de protección física que utiliza dos puertas con acceso controlado para limitar la entrada simultánea de personas a un recinto.",
+      "back": "Esclusa de seguridad"
+    },
+    {
+      "id": 13,
+      "front": "Sistema de autenticación que exige utilizar factores pertenecientes a dos o más categorías diferentes para verificar una identidad.",
+      "back": "MFA"
+    },
+    {
+      "id": 14,
+      "front": "Modelo de control de acceso que asigna permisos a funciones organizativas y vincula los usuarios con dichas funciones.",
+      "back": "RBAC"
+    },
+    {
+      "id": 15,
+      "front": "Modelo de control de acceso que utiliza atributos del sujeto, del recurso y del contexto para determinar si se autoriza una operación.",
+      "back": "ABAC"
+    },
+    {
+      "id": 16,
+      "front": "Conjunto de tecnologías que permiten administrar, supervisar y restringir el uso de cuentas y credenciales con privilegios elevados.",
+      "back": "Privileged Access Management (PAM)"
+    },
+    {
+      "id": 17,
+      "front": "Estándar de federación de identidades que utiliza aserciones XML para intercambiar información de autenticación entre entidades.",
+      "back": "SAML 2.0"
+    },
+    {
+      "id": 18,
+      "front": "Marco que permite delegar autorización para acceder a recursos protegidos mediante tokens con un alcance limitado.",
+      "back": "OAuth 2.0"
+    },
+    {
+      "id": 19,
+      "front": "Protocolo de autenticación que añade una capa de identidad sobre el marco de autorización OAuth 2.0.",
+      "back": "OpenID Connect"
+    },
+    {
+      "id": 20,
+      "front": "Mecanismo de generación de contraseñas de un solo uso basado en un secreto compartido y el tiempo actual.",
+      "back": "TOTP"
+    },
+    {
+      "id": 21,
+      "front": "Tipo de código malicioso que se incorpora a otros archivos o programas y puede reproducirse al ejecutarlos.",
+      "back": "Virus"
+    },
+    {
+      "id": 22,
+      "front": "Tipo de código malicioso capaz de propagarse de forma autónoma entre sistemas sin necesitar un archivo anfitrión.",
+      "back": "Gusano"
+    },
+    {
+      "id": 23,
+      "front": "Programa malicioso que aparenta ofrecer una función legítima para inducir al usuario a instalarlo o ejecutarlo.",
+      "back": "Troyano"
+    },
+    {
+      "id": 24,
+      "front": "Código malicioso utilizado para extorsionar mediante bloqueo, cifrado o amenaza de divulgación de datos de una víctima.",
+      "back": "Ransomware"
+    },
+    {
+      "id": 25,
+      "front": "Conjunto de componentes maliciosos destinados a ocultar procesos, archivos o actividades dentro de un sistema comprometido.",
+      "back": "Rootkit"
+    },
+    {
+      "id": 26,
+      "front": "Conjunto de dispositivos comprometidos que pueden recibir instrucciones coordinadas desde una infraestructura de control.",
+      "back": "Botnet"
+    },
+    {
+      "id": 27,
+      "front": "Técnica de ingeniería social que utiliza comunicaciones engañosas para inducir a una persona a revelar información o realizar acciones perjudiciales.",
+      "back": "Phishing"
+    },
+    {
+      "id": 28,
+      "front": "Tipo de fraude que utiliza la suplantación o el compromiso del correo empresarial para inducir, por ejemplo, transferencias económicas fraudulentas.",
+      "back": "Business Email Compromise (BEC)"
+    },
+    {
+      "id": 29,
+      "front": "Ataque que intenta acceder a cuentas mediante la reutilización automatizada de credenciales previamente filtradas de otros servicios.",
+      "back": "Credential stuffing"
+    },
+    {
+      "id": 30,
+      "front": "Ataque que consiste en probar un número reducido de contraseñas comunes contra numerosas cuentas de usuario.",
+      "back": "Password spraying"
+    },
+    {
+      "id": 31,
+      "front": "Técnica que utiliza herramientas legítimas del sistema para realizar actividades maliciosas, dificultando su diferenciación del uso administrativo normal.",
+      "back": "Living off the land"
+    },
+    {
+      "id": 32,
+      "front": "Ataque en el que una entidad no autorizada se sitúa entre dos interlocutores para interceptar o alterar sus comunicaciones.",
+      "back": "Man-in-the-Middle (MitM)"
+    },
+    {
+      "id": 33,
+      "front": "Ataque que reutiliza mensajes o credenciales previamente transmitidos para intentar reproducir una operación válida sin autorización.",
+      "back": "Replay"
+    },
+    {
+      "id": 34,
+      "front": "Sistema de identificación normalizada que asigna referencias únicas a vulnerabilidades de seguridad divulgadas públicamente.",
+      "back": "CVE"
+    },
+    {
+      "id": 35,
+      "front": "Base de datos de NIST que enriquece registros de vulnerabilidades con información de análisis, productos afectados y métricas cuando están disponibles.",
+      "back": "NVD"
+    },
+    {
+      "id": 36,
+      "front": "Catálogo que clasifica los diferentes tipos de debilidades de software y hardware que pueden originar vulnerabilidades.",
+      "back": "CWE"
+    },
+    {
+      "id": 37,
+      "front": "Sistema de puntuación normalizado que estima la gravedad técnica de una vulnerabilidad mediante métricas estandarizadas.",
+      "back": "CVSS"
+    },
+    {
+      "id": 38,
+      "front": "Sistema que estima la probabilidad de observar actividad de explotación de una vulnerabilidad durante los próximos treinta días.",
+      "back": "EPSS"
+    },
+    {
+      "id": 39,
+      "front": "Catálogo de CISA que identifica vulnerabilidades cuya explotación se ha observado y documentado.",
+      "back": "Known Exploited Vulnerabilities (KEV)"
+    },
+    {
+      "id": 40,
+      "front": "Herramienta de análisis de vulnerabilidades utilizada para identificar deficiencias de seguridad en sistemas dentro de auditorías autorizadas.",
+      "back": "Nessus"
+    },
+    {
+      "id": 41,
+      "front": "Tipo de criptografía que utiliza una misma clave secreta para cifrar y descifrar información.",
+      "back": "Criptografía simétrica"
+    },
+    {
+      "id": 42,
+      "front": "Tipo de criptografía que utiliza pares de claves relacionadas matemáticamente, una pública y otra privada.",
+      "back": "Criptografía asimétrica"
+    },
+    {
+      "id": 43,
+      "front": "Algoritmo simétrico de bloques estandarizado por NIST que utiliza bloques de 128 bits y claves de 128, 192 o 256 bits.",
+      "back": "AES"
+    },
+    {
+      "id": 44,
+      "front": "Algoritmo simétrico histórico que utiliza bloques de 64 bits y una clave efectiva de 56 bits, actualmente obsoleto.",
+      "back": "DES"
+    },
+    {
+      "id": 45,
+      "front": "Algoritmo de cifrado de flujo utilizado habitualmente junto con Poly1305 para proporcionar cifrado autenticado.",
+      "back": "ChaCha20"
+    },
+    {
+      "id": 46,
+      "front": "Modo de cifrado de bloques en el que bloques de texto original iguales producen bloques cifrados iguales con la misma clave.",
+      "back": "ECB"
+    },
+    {
+      "id": 47,
+      "front": "Modo de cifrado de bloques que combina cada bloque de texto original con el bloque cifrado anterior y necesita un vector de inicialización adecuado.",
+      "back": "CBC"
+    },
+    {
+      "id": 48,
+      "front": "Modo de cifrado que utiliza bloques de contador cifrados para generar un flujo que se combina con los datos originales.",
+      "back": "CTR"
+    },
+    {
+      "id": 49,
+      "front": "Modo de cifrado autenticado que combina el modo contador con mecanismos de autenticación mediante operaciones en un campo finito.",
+      "back": "GCM"
+    },
+    {
+      "id": 50,
+      "front": "Categoría de cifrado que proporciona confidencialidad, autenticidad e integridad y permite autenticar datos asociados sin cifrarlos.",
+      "back": "AEAD"
+    },
+    {
+      "id": 51,
+      "front": "Algoritmo criptográfico asimétrico cuya seguridad se relaciona con problemas matemáticos de factorización de enteros de gran tamaño.",
+      "back": "RSA"
+    },
+    {
+      "id": 52,
+      "front": "Protocolo criptográfico que permite establecer un secreto compartido entre participantes a través de un canal de comunicación no confiable.",
+      "back": "Diffie-Hellman"
+    },
+    {
+      "id": 53,
+      "front": "Variante de acuerdo de claves Diffie-Hellman que utiliza operaciones matemáticas sobre curvas elípticas.",
+      "back": "ECDH"
+    },
+    {
+      "id": 54,
+      "front": "Algoritmo de firma digital que utiliza criptografía de curvas elípticas y deriva del esquema de firma DSA.",
+      "back": "ECDSA"
+    },
+    {
+      "id": 55,
+      "front": "Familia de algoritmos de firma digital sobre curvas de Edwards que incluye la variante Ed25519.",
+      "back": "EdDSA"
+    },
+    {
+      "id": 56,
+      "front": "Función criptográfica que transforma datos de longitud arbitraria en un resumen de longitud determinada y dificulta encontrar colisiones o preimágenes.",
+      "back": "Función hash criptográfica"
+    },
+    {
+      "id": 57,
+      "front": "Algoritmo histórico de resumen de 128 bits cuyas colisiones prácticas impiden recomendarlo para nuevas aplicaciones de seguridad.",
+      "back": "MD5"
+    },
+    {
+      "id": 58,
+      "front": "Familia de funciones hash criptográficas que incluye las variantes SHA-224, SHA-256, SHA-384 y SHA-512.",
+      "back": "SHA-2"
+    },
+    {
+      "id": 59,
+      "front": "Mecanismo que combina una función hash criptográfica con una clave secreta para autenticar mensajes y comprobar su integridad.",
+      "back": "HMAC"
+    },
+    {
+      "id": 60,
+      "front": "Componente especializado de seguridad que protege claves criptográficas y realiza operaciones sensibles dentro de un entorno controlado.",
+      "back": "HSM"
+    },
+    {
+      "id": 61,
+      "front": "Algoritmo de encapsulación de claves poscuántico basado en retículas y estandarizado por NIST mediante FIPS 203.",
+      "back": "ML-KEM"
+    },
+    {
+      "id": 62,
+      "front": "Algoritmo poscuántico de firma digital basado en retículas y estandarizado por NIST mediante FIPS 204.",
+      "back": "ML-DSA"
+    },
+    {
+      "id": 63,
+      "front": "Algoritmo poscuántico de firma digital sin estado basado en funciones hash y estandarizado mediante FIPS 205.",
+      "back": "SLH-DSA"
+    },
+    {
+      "id": 64,
+      "front": "Protocolo criptográfico que protege comunicaciones de aplicaciones mediante confidencialidad, integridad y autenticación de los extremos según su configuración.",
+      "back": "TLS"
+    },
+    {
+      "id": 65,
+      "front": "Protocolo que permite establecer sesiones de administración remota cifradas y utiliza habitualmente el puerto TCP 22.",
+      "back": "SSH"
+    },
+    {
+      "id": 66,
+      "front": "Protocolo de transferencia de archivos que funciona mediante un canal seguro proporcionado por SSH.",
+      "back": "SFTP"
+    },
+    {
+      "id": 67,
+      "front": "Variante del protocolo de transferencia de archivos FTP que protege las comunicaciones mediante TLS.",
+      "back": "FTPS"
+    },
+    {
+      "id": 68,
+      "front": "Protocolo de autenticación de red basado en tickets y criptografía que utiliza habitualmente el puerto TCP o UDP 88.",
+      "back": "Kerberos"
+    },
+    {
+      "id": 69,
+      "front": "Mecanismo criptográfico que utiliza la clave privada del firmante para generar una prueba verificable mediante su clave pública.",
+      "back": "Firma digital"
+    },
+    {
+      "id": 70,
+      "front": "Infraestructura que reúne autoridades, certificados, políticas y mecanismos de validación para gestionar la confianza en claves públicas.",
+      "back": "PKI"
+    },
+    {
+      "id": 71,
+      "front": "Entidad de una infraestructura de clave pública que emite y firma certificados digitales conforme a sus políticas.",
+      "back": "Autoridad de certificación (CA)"
+    },
+    {
+      "id": 72,
+      "front": "Entidad de una infraestructura de clave pública que verifica identidades y solicitudes de certificados antes de su emisión cuando corresponde.",
+      "back": "Autoridad de registro (RA)"
+    },
+    {
+      "id": 73,
+      "front": "Estándar que define estructuras de certificados digitales de clave pública y listas de revocación ampliamente utilizadas en infraestructuras PKI.",
+      "back": "X.509"
+    },
+    {
+      "id": 74,
+      "front": "Lista firmada y publicada que identifica certificados revocados antes de que finalice su período ordinario de validez.",
+      "back": "CRL"
+    },
+    {
+      "id": 75,
+      "front": "Protocolo que permite consultar en línea el estado de revocación de un certificado digital concreto.",
+      "back": "OCSP"
+    },
+    {
+      "id": 76,
+      "front": "Entidad que emite evidencias criptográficas sobre la existencia de determinados datos en un instante temporal.",
+      "back": "Autoridad de sellado de tiempo (TSA)"
+    },
+    {
+      "id": 77,
+      "front": "Codificación binaria canónica de estructuras ASN.1 utilizada habitualmente para representar certificados y otros objetos criptográficos.",
+      "back": "DER"
+    },
+    {
+      "id": 78,
+      "front": "Representación textual basada en Base64 con delimitadores que se utiliza habitualmente para certificados y claves criptográficas.",
+      "back": "PEM"
+    },
+    {
+      "id": 79,
+      "front": "Estándar de representación de solicitudes de certificados que contiene una clave pública e información firmada por el solicitante.",
+      "back": "PKCS#10"
+    },
+    {
+      "id": 80,
+      "front": "Formato de contenedor que permite almacenar certificados, cadenas de certificados y claves privadas, normalmente con protección mediante contraseña.",
+      "back": "PKCS#12"
+    },
+    {
+      "id": 81,
+      "front": "Formato de firma electrónica avanzada basado en estructuras criptográficas CMS y utilizado habitualmente con representación binaria.",
+      "back": "CAdES"
+    },
+    {
+      "id": 82,
+      "front": "Formato de firma electrónica avanzada basado en XML que incorpora propiedades adicionales a las firmas XML.",
+      "back": "XAdES"
+    },
+    {
+      "id": 83,
+      "front": "Formato de firma electrónica avanzada que incorpora firmas y datos de validación dentro de documentos PDF.",
+      "back": "PAdES"
+    },
+    {
+      "id": 84,
+      "front": "Utilidad de GNU/Linux que permite calcular y verificar resúmenes criptográficos SHA-256 de archivos.",
+      "back": "sha256sum"
+    },
+    {
+      "id": 85,
+      "front": "Conjunto de herramientas y bibliotecas de código abierto para operaciones criptográficas, certificados y comunicaciones TLS.",
+      "back": "OpenSSL"
+    },
+    {
+      "id": 86,
+      "front": "Herramienta de cifrado y firma de código abierto que implementa el estándar OpenPGP.",
+      "back": "GnuPG"
+    },
+    {
+      "id": 87,
+      "front": "Armario normalizado utilizado para alojar servidores, dispositivos de red y otros equipos en centros de procesamiento de datos.",
+      "back": "Rack"
+    },
+    {
+      "id": 88,
+      "front": "Unidad de altura normalizada utilizada en racks que equivale a 44,45 milímetros.",
+      "back": "1 U"
+    },
+    {
+      "id": 89,
+      "front": "Dispositivo que distribuye alimentación eléctrica entre los diferentes equipos instalados dentro de un armario de servidores.",
+      "back": "PDU"
+    },
+    {
+      "id": 90,
+      "front": "Sistema que proporciona alimentación eléctrica temporal y protección frente a determinadas anomalías de la red eléctrica.",
+      "back": "Sistema de alimentación ininterrumpida (SAI)"
+    },
+    {
+      "id": 91,
+      "front": "Tipo de SAI que alimenta normalmente los equipos mediante una conversión continua de corriente alterna a continua y de nuevo a alterna.",
+      "back": "Online de doble conversión"
+    },
+    {
+      "id": 92,
+      "front": "Clasificación de centros de datos del Uptime Institute que exige capacidad de mantenimiento concurrente sin interrumpir la operación prevista.",
+      "back": "Tier III"
+    },
+    {
+      "id": 93,
+      "front": "Clasificación de centros de datos del Uptime Institute que exige tolerancia a fallos según los criterios de su estándar.",
+      "back": "Tier IV"
+    },
+    {
+      "id": 94,
+      "front": "Indicador de eficiencia de un centro de datos calculado dividiendo la energía total consumida entre la energía utilizada por los equipos informáticos.",
+      "back": "PUE"
+    },
+    {
+      "id": 95,
+      "front": "Interrupción no planificada o reducción de la calidad de un servicio que debe gestionarse para restablecer su funcionamiento.",
+      "back": "Incidencia"
+    },
+    {
+      "id": 96,
+      "front": "Causa real o potencial de una o varias incidencias en el marco de la gestión de servicios de tecnologías de la información.",
+      "back": "Problema"
+    },
+    {
+      "id": 97,
+      "front": "Herramienta de código abierto utilizada para la gestión de servicios informáticos, inventarios, activos y tickets de soporte.",
+      "back": "GLPI"
+    },
+    {
+      "id": 98,
+      "front": "Equipo encargado de coordinar actividades de análisis, contención y respuesta ante incidentes de seguridad informática.",
+      "back": "CSIRT"
+    },
+    {
+      "id": 99,
+      "front": "Tecnología que automatiza y coordina operaciones de respuesta de seguridad mediante integraciones y flujos de trabajo predefinidos.",
+      "back": "SOAR"
+    },
+    {
+      "id": 100,
+      "front": "Protocolo de acceso remoto gráfico basado en la transmisión de información del framebuffer y utilizado por sistemas como VNC.",
+      "back": "RFB (Remote Framebuffer)"
+    }
+  ]
+}
