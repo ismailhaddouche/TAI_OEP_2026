@@ -94,13 +94,13 @@
     },
     {
       "id": 19,
-      "front": "Fenómeno que produce el ensanchamiento temporal de los pulsos por la existencia de distintos caminos de propagación en la fibra multimodo.",
-      "back": "Dispersión modal"
+      "front": "Técnica de multiplexación que separa transmisiones de varios usuarios asignando intervalos temporales diferentes sobre un canal compartido.",
+      "back": "TDMA"
     },
     {
       "id": 20,
-      "front": "Conector óptico de formato compacto que utiliza una férula de 1,25 milímetros y es frecuente en transceptores de red.",
-      "back": "LC"
+      "front": "Técnica de acceso múltiple que separa usuarios mediante la asignación de bandas de frecuencia diferentes.",
+      "back": "FDMA"
     },
     {
       "id": 21,
@@ -429,8 +429,8 @@
     },
     {
       "id": 86,
-      "front": "Red troncal de paquetes asociada a LTE que gestiona movilidad, sesiones y conectividad IP de los usuarios.",
-      "back": "Evolved Packet Core (EPC)"
+      "front": "Tecnología de acceso inalámbrico de banda ancha basada en IEEE 802.16, utilizada históricamente como alternativa a otras redes metropolitanas.",
+      "back": "WiMAX"
     },
     {
       "id": 87,
