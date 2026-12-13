@@ -64,8 +64,8 @@
     },
     {
       "id": 13,
-      "front": "Interfaz Java que representa una secuencia ordenada de elementos con acceso por posición.",
-      "back": "List"
+      "front": "Biblioteca gráfica de Java basada en componentes nativos de la plataforma, sobre la que se apoya parte de Swing.",
+      "back": "AWT"
     },
     {
       "id": 14,
@@ -74,13 +74,13 @@
     },
     {
       "id": 15,
-      "front": "Interfaz Java que representa una colección que no admite elementos duplicados.",
-      "back": "Set"
+      "front": "Implementación de Jakarta Persistence de código abierto desarrollada en el proyecto Eclipse, alternativa a Hibernate.",
+      "back": "EclipseLink"
     },
     {
       "id": 16,
-      "front": "Implementación de mapa Java basada en dispersión que no garantiza el orden de iteración.",
-      "back": "HashMap"
+      "front": "Servidor de aplicaciones empresariales Java desarrollado por Oracle que implementa tecnologías de Java EE o Jakarta EE según su versión.",
+      "back": "Oracle WebLogic Server"
     },
     {
       "id": 17,
@@ -129,8 +129,8 @@
     },
     {
       "id": 26,
-      "front": "Servidor de aplicaciones empresariales Java desarrollado por Oracle que implementa tecnologías de Java EE o Jakarta EE según su versión.",
-      "back": "Oracle WebLogic Server"
+      "front": "Servidor de aplicaciones que constituye la implementación de referencia de Jakarta EE.",
+      "back": "Eclipse GlassFish"
     },
     {
       "id": 27,
@@ -234,8 +234,8 @@
     },
     {
       "id": 47,
-      "front": "Implementación de Jakarta Persistence de código abierto desarrollada en el proyecto Eclipse, alternativa a Hibernate.",
-      "back": "EclipseLink"
+      "front": "Estrategia de carga que aplaza la recuperación de una asociación persistente hasta su utilización cuando es posible.",
+      "back": "LAZY"
     },
     {
       "id": 48,
@@ -324,8 +324,8 @@
     },
     {
       "id": 65,
-      "front": "Biblioteca gráfica de Java basada en componentes nativos de la plataforma, sobre la que se apoya parte de Swing.",
-      "back": "AWT"
+      "front": "Toolkit gráfico Java que permite declarar interfaces mediante FXML y utilizar propiedades enlazadas.",
+      "back": "JavaFX"
     },
     {
       "id": 66,
