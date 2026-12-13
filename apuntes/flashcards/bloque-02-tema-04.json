@@ -269,8 +269,8 @@
     },
     {
       "id": 54,
-      "front": "Comando de Windows que permite copiar árboles de directorios con opciones avanzadas de reintento, sincronización y conservación de atributos.",
-      "back": "robocopy"
+      "front": "Llamada al sistema Unix que crea un nuevo proceso hijo a partir del proceso que la invoca, devolviendo valores distintos en padre e hijo.",
+      "back": "fork()"
     },
     {
       "id": 55,
@@ -289,13 +289,13 @@
     },
     {
       "id": 58,
-      "front": "Comando de Windows CMD que muestra la lista de procesos que se están ejecutando en un equipo.",
-      "back": "tasklist"
+      "front": "Familia de protocolos y software de ventanas en sistemas Unix que proporciona la infraestructura gráfica sobre la que funcionan gestores y escritorios.",
+      "back": "X Window System (X11)"
     },
     {
       "id": 59,
-      "front": "Comando de Windows CMD que permite finalizar procesos identificados por su nombre de imagen o por su PID.",
-      "back": "taskkill"
+      "front": "Biblioteca de interfaces gráficas sobre la que se apoya tradicionalmente el entorno de escritorio GNOME.",
+      "back": "GTK"
     },
     {
       "id": 60,
@@ -319,13 +319,13 @@
     },
     {
       "id": 64,
-      "front": "Cmdlet de PowerShell que selecciona elementos de una colección en función de una expresión o condición evaluada sobre sus propiedades.",
-      "back": "Where-Object"
+      "front": "Comando de vi que guarda las modificaciones del archivo actual sin cerrar el editor.",
+      "back": ":w"
     },
     {
       "id": 65,
-      "front": "Cmdlet de PowerShell que permite seleccionar determinadas propiedades de los objetos recibidos o limitar el número de resultados.",
-      "back": "Select-Object"
+      "front": "Formato de paquete binario empleado por Debian y distribuciones derivadas, gestionado a bajo nivel por dpkg.",
+      "back": "DEB"
     },
     {
       "id": 66,
