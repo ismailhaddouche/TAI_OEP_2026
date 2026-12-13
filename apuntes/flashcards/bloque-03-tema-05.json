@@ -94,13 +94,13 @@
     },
     {
       "id": 19,
-      "front": "Método de Stream que aplica una función de transformación a cada elemento de la secuencia.",
-      "back": "map"
+      "front": "Operación intermedia de Java Stream API que transforma cada elemento aplicándole una función y produce otra secuencia.",
+      "back": "Stream.map()"
     },
     {
       "id": 20,
-      "front": "Método de Stream que conserva únicamente los elementos que satisfacen un predicado.",
-      "back": "filter"
+      "front": "Operación intermedia de Java Stream API que conserva los elementos que satisfacen un predicado.",
+      "back": "Stream.filter()"
     },
     {
       "id": 21,
@@ -269,8 +269,8 @@
     },
     {
       "id": 54,
-      "front": "Componente web Java que intercepta peticiones y respuestas para aplicar operaciones transversales.",
-      "back": "Filter"
+      "front": "Interfaz Jakarta Servlet que intercepta peticiones y respuestas y puede delegar el procesamiento al siguiente elemento de una cadena.",
+      "back": "jakarta.servlet.Filter"
     },
     {
       "id": 55,
@@ -374,7 +374,7 @@
     },
     {
       "id": 75,
-      "front": "Unidad de despliegue .NET que contiene código, metadatos y un manifiesto de identificación.",
+      "front": "Unidad de despliegue y versionado de .NET que contiene manifiesto, metadatos y, habitualmente, código ejecutable intermedio.",
       "back": "Ensamblado (assembly)"
     },
     {
@@ -459,8 +459,8 @@
     },
     {
       "id": 92,
-      "front": "Mecanismo EF Core que genera cambios de esquema versionados para sincronizar la base de datos con el modelo.",
-      "back": "Migraciones"
+      "front": "Método de EF Core que persiste en la base de datos las modificaciones registradas por el contexto y devuelve el número de entradas de estado escritas.",
+      "back": "SaveChanges()"
     },
     {
       "id": 93,
