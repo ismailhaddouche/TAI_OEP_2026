@@ -234,13 +234,13 @@
     },
     {
       "id": 47,
-      "front": "Estrategia de persistencia de Redis que genera instantáneas de su conjunto de datos en un archivo de almacenamiento.",
-      "back": "RDB"
+      "front": "Nivel de aislamiento SQL que admite lecturas de modificaciones de otras transacciones todavía no confirmadas, según el estándar.",
+      "back": "READ UNCOMMITTED"
     },
     {
       "id": 48,
-      "front": "Estrategia de persistencia de Redis que registra las operaciones de modificación en un archivo de solo anexado para poder reproducirlas.",
-      "back": "AOF"
+      "front": "Gestor relacional escrito en Java que puede ejecutarse de forma embebida y fue distribuido por Oracle bajo el nombre Java DB.",
+      "back": "Apache Derby"
     },
     {
       "id": 49,
@@ -254,8 +254,8 @@
     },
     {
       "id": 51,
-      "front": "Campo identificador único que MongoDB incorpora a cada documento de una colección y utiliza para crear un índice único por defecto.",
-      "back": "_id"
+      "front": "Sistema gestor de bases de datos relacional de código abierto mantenido como bifurcación de MySQL.",
+      "back": "MariaDB"
     },
     {
       "id": 52,
