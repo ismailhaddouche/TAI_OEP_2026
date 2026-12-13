@@ -57,7 +57,7 @@ Desde la raíz, con Python y sin dependencias externas:
 python -m scripts.pdf.validar_fuentes
 ```
 
-El control comprueba los 34 apuntes y su cabecera oficial, los 34 tests de 100 preguntas y sus claves, las 34 fichas JSON (identificador, dos páginas y entre cinco y ocho tarjetas por página) los 34 mazos de 100 flashcards (título oficial, identificadores consecutivos, textos no vacíos y anversos únicos) y los 15 supuestos de 20 preguntas con sus solucionarios. Rechaza archivos inesperados de los formatos previstos. El workflow lo ejecuta antes de instalar las dependencias de exportación.
+El control comprueba los 34 apuntes y su cabecera oficial, los 34 tests de 100 preguntas y sus claves, las 34 fichas JSON (identificador, dos páginas y entre cinco y ocho tarjetas por página), los 34 mazos de 100 flashcards (título oficial, identificadores consecutivos, textos no vacíos y anversos únicos) y los 15 supuestos de 20 preguntas con sus solucionarios. Rechaza archivos inesperados de los formatos previstos. El workflow lo ejecuta antes de instalar las dependencias de exportación.
 
 `python -m scripts.pdf.validar_flashcards` comprueba solo los mazos JSON. `python -m scripts.pdf.validar_tests` sigue disponible para comprobar únicamente los tests. Ninguno de estos controles certifica la veracidad, la dificultad, la unicidad semántica de la respuesta válida ni la maquetación A4. Esas comprobaciones requieren revisión editorial o visual, según corresponda.
 
@@ -87,7 +87,7 @@ Para editar contenido, sigue la [guía editorial](estilo.md). Si cambias la cant
 
 El [paquete local de iconos](../recursos/iconos/tai.json) y el [ejemplo RAID 1](../recursos/ejemplos/raid-1.mmd) complementan los nodos y conexiones de Mermaid. En un renderizador que admita iconos, registra el paquete `tai` antes de dibujar; donde no se pueda registrar (por ejemplo, en el visor nativo de GitHub), usa las formas nativas equivalentes. Consulta el [apartado 7.6 de la guía editorial](estilo.md#76-iconos-e-imágenes-integrados-en-mermaid).
 
-Si el exportador de Resúmenes o Flashcards no encuentra las fuentes DejaVu Sans, indica la carpeta que contiene `DejaVuSans.ttf` y `DejaVuSans-Bold.ttf` con `--directorio-fuentes carpeta`. Usa Liberation Sans cuando está disponible y DejaVu Sans para los símbolos restantes.
+Si el exportador de Resúmenes o Flashcards no encuentra las fuentes DejaVu Sans, indica la carpeta que contiene `DejaVuSans.ttf` y `DejaVuSans-Bold.ttf` con `--directorio-fuentes carpeta`. Resúmenes usa Liberation Sans cuando está disponible y DejaVu Sans para los símbolos restantes. Flashcards usa DejaVu Sans en ambas caras para preservar literalmente los símbolos técnicos.
 
 ### Maquetación de supuestos
 
