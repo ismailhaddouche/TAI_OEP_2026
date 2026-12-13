@@ -29,7 +29,7 @@
     },
     {
       "id": 6,
-      "front": "Alteración no deseada de una señal por perturbaciones aleatorias que dificultan recuperar la información original.",
+      "front": "Perturbación aleatoria de una señal que puede dificultar la recuperación de la información original y que se distingue de la interferencia de otras señales identificables.",
       "back": "Ruido"
     },
     {
@@ -109,7 +109,7 @@
     },
     {
       "id": 22,
-      "front": "Transceptor compacto intercambiable que permite adaptar un puerto de red a diferentes medios físicos y velocidades compatibles.",
+      "front": "Formato de transceptor modular compacto utilizado habitualmente en equipos de comunicaciones para conectar enlaces de fibra o cobre compatibles.",
       "back": "SFP"
     },
     {
@@ -199,7 +199,7 @@
     },
     {
       "id": 40,
-      "front": "Técnica de transmisión multicarrier que distribuye los datos entre subportadoras ortogonales para aprovechar el espectro y combatir la propagación multitrayecto.",
+      "front": "Técnica de modulación multicarrier que distribuye los datos entre subportadoras ortogonales para mejorar el aprovechamiento espectral y facilitar el tratamiento del multitrayecto.",
       "back": "OFDM"
     },
     {
@@ -244,8 +244,8 @@
     },
     {
       "id": 49,
-      "front": "Técnica de recuperación de errores en la que el receptor solicita retransmitir unidades de datos incorrectas o perdidas.",
-      "back": "ARQ"
+      "front": "Técnica que utiliza códigos con información redundante para que el receptor pueda corregir determinados errores sin solicitar una retransmisión.",
+      "back": "FEC"
     },
     {
       "id": 50,
@@ -374,8 +374,8 @@
     },
     {
       "id": 75,
-      "front": "Camino unidireccional a través de una red MPLS por el que se reenvían paquetes mediante intercambio de etiquetas.",
-      "back": "LSP"
+      "front": "Tecnología de reenvío que clasifica los paquetes en clases de equivalencia y utiliza etiquetas para transportarlos por caminos lógicos establecidos.",
+      "back": "MPLS"
     },
     {
       "id": 76,
@@ -424,7 +424,7 @@
     },
     {
       "id": 85,
-      "front": "Tecnología móvil de cuarta generación que proporciona acceso radio de banda ancha mediante una arquitectura basada en paquetes IP.",
+      "front": "Tecnología de acceso radio móvil de 3GPP asociada a la cuarta generación y basada en una arquitectura de paquetes IP; su evolución Advanced satisface los requisitos IMT-Advanced.",
       "back": "LTE"
     },
     {
@@ -439,7 +439,7 @@
     },
     {
       "id": 88,
-      "front": "Arquitectura de quinta generación que utiliza acceso radio 5G junto con un núcleo de red 5G propio.",
+      "front": "Modalidad de despliegue de quinta generación que utiliza acceso radio 5G NR y un núcleo de red 5G independiente de la red troncal LTE.",
       "back": "5G Standalone (SA)"
     },
     {
