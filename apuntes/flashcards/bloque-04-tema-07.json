@@ -54,8 +54,8 @@
     },
     {
       "id": 11,
-      "front": "Unidad de datos de enlace que incorpora información de direccionamiento físico y mecanismos de comprobación de errores.",
-      "back": "Trama"
+      "front": "Modelo de arquitectura de red que distingue habitualmente cuatro capas: aplicación, transporte, Internet y acceso a la red.",
+      "back": "TCP/IP (cuatro capas)"
     },
     {
       "id": 12,
@@ -169,8 +169,8 @@
     },
     {
       "id": 34,
-      "front": "Máscara decimal IPv4 que representa un prefijo de 26 bits y deja seis bits para identificar posiciones dentro de la subred.",
-      "back": "255.255.255.192"
+      "front": "Dirección de difusión de la subred IPv4 cuya dirección de red es 192.168.10.64 y cuya máscara es 255.255.255.192 (/26).",
+      "back": "192.168.10.127"
     },
     {
       "id": 35,
@@ -349,8 +349,8 @@
     },
     {
       "id": 70,
-      "front": "Dirección de difusión de la subred IPv4 192.168.10.64/26, cuyo bloque comprende las direcciones comprendidas entre 64 y 127 del último octeto.",
-      "back": "192.168.10.127"
+      "front": "Identificador decimal del campo Protocol de IPv4 y del campo Next Header de IPv6 asignado al protocolo de transporte UDP.",
+      "back": "17"
     },
     {
       "id": 71,
