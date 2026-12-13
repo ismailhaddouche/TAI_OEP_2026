@@ -189,7 +189,7 @@
     },
     {
       "id": 38,
-      "front": "Edad máxima del menor que da derecho a la reducción de jornada por guarda legal en el supuesto general del artículo 48.h.",
+      "front": "Límite de edad del menor cuyo cuidado directo da derecho a reducción de jornada por guarda legal conforme al artículo 48.h del EBEP.",
       "back": "Menor de 12 años"
     },
     {
@@ -214,7 +214,7 @@
     },
     {
       "id": 43,
-      "front": "Porcentaje mínimo de vacantes de la oferta de empleo público reservado para personas con discapacidad según el régimen básico del EBEP.",
+      "front": "Cupo mínimo de vacantes reservado a personas con discapacidad en la oferta de empleo público según el artículo 59.1 del EBEP.",
       "back": "7 %"
     },
     {
@@ -354,7 +354,7 @@
     },
     {
       "id": 71,
-      "front": "Tiempo mínimo de reserva del puesto de trabajo durante la excedencia por cuidado de familiares prevista por el EBEP.",
+      "front": "Período mínimo durante el que se reserva el puesto desempeñado en la excedencia del artículo 89.4 del EBEP; después se reserva otro en la misma localidad y de igual retribución.",
       "back": "Dos años"
     },
     {
