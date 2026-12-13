@@ -11,13 +11,14 @@ PDFS = {
     "resumenes": "Resumenes-TAI-2026.pdf",
     "supuestos": "Supuestos-practicos-TAI-2026.pdf",
     "tests": "Test-TAI-2026.pdf",
+    "flashcards": "Flashcards-TAI-2026.pdf",
 }
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("grupo", nargs="?", choices=("todos", *PDFS, "volumenes"),
-                        default="todos", help="Qué generar (por defecto, los cuatro PDF).")
+                        default="todos", help="Qué generar (por defecto, los cinco PDF).")
     parser.add_argument("--directorio-salida", "--salida", type=Path,
                         default=ROOT / "dist", help="Carpeta de destino.")
     parser.add_argument("--sin-nota-portada", action="store_true",
@@ -25,7 +26,7 @@ def main(argv=None):
     parser.add_argument("--autor", help="Firma para Apuntes, Tests y Supuestos.")
     parser.add_argument("--chromium", help="Ejecutable de Chromium para los PDF de Markdown.")
     parser.add_argument("--directorio-fuentes", type=Path,
-                        help="Directorio de fuentes para los resúmenes.")
+                        help="Directorio de fuentes para los resúmenes y flashcards.")
     parser.add_argument("--sin-cuadricula", action="store_true",
                         help="No dibujar la cuadricula.")
     args = parser.parse_args(argv)
@@ -47,7 +48,7 @@ def main(argv=None):
                 comando.append("--sin-nota-portada")
             if args.sin_cuadricula:
                 comando.append("--sin-cuadricula")
-            if grupo == "resumenes":
+            if grupo in ("resumenes", "flashcards"):
                 if args.directorio_fuentes:
                     comando.extend(("--directorio-fuentes", str(args.directorio_fuentes.resolve())))
             else:
