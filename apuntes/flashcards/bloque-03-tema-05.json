@@ -454,13 +454,13 @@
     },
     {
       "id": 91,
-      "front": "Método EF Core que aplica a la base de datos las modificaciones registradas por el contexto.",
+      "front": "Método de EF Core que persiste en la base de datos las modificaciones registradas por el contexto y devuelve el número de entradas de estado escritas.",
       "back": "SaveChanges()"
     },
     {
       "id": 92,
-      "front": "Método de EF Core que persiste en la base de datos las modificaciones registradas por el contexto y devuelve el número de entradas de estado escritas.",
-      "back": "SaveChanges()"
+      "front": "Mecanismo EF Core que genera cambios de esquema versionados para sincronizar la base de datos con el modelo.",
+      "back": "Migraciones"
     },
     {
       "id": 93,
