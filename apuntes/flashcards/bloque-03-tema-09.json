@@ -39,8 +39,8 @@
     },
     {
       "id": 8,
-      "front": "Documento que suele presentar la finalidad, requisitos, instalación y utilización de un proyecto de software.",
-      "back": "README.md"
+      "front": "Comando Git que crea la estructura de metadatos de un repositorio en un directorio nuevo o existente sin clonar otro repositorio.",
+      "back": "git init"
     },
     {
       "id": 9,
@@ -74,8 +74,8 @@
     },
     {
       "id": 15,
-      "front": "Gestor de paquetes de JavaScript que utiliza package.json y permite instalar dependencias de proyectos Node.js.",
-      "back": "npm"
+      "front": "Comando Git que muestra diferencias entre archivos del árbol de trabajo, el índice o las revisiones seleccionadas.",
+      "back": "git diff"
     },
     {
       "id": 16,
@@ -89,8 +89,8 @@
     },
     {
       "id": 18,
-      "front": "Herramienta habitual de documentación de proyectos Python que permite producir sitios HTML y otros formatos a partir de fuentes estructuradas.",
-      "back": "Sphinx"
+      "front": "Comando Git que muestra el historial de commits de una rama o de las referencias seleccionadas.",
+      "back": "git log"
     },
     {
       "id": 19,
@@ -99,8 +99,8 @@
     },
     {
       "id": 20,
-      "front": "Especificación independiente del lenguaje que describe operaciones, parámetros y respuestas de una API HTTP mediante documentos estructurados.",
-      "back": "OpenAPI"
+      "front": "Herramienta de pruebas unitarias para JavaScript y TypeScript que ofrece aserciones, dobles de prueba y ejecución automatizada.",
+      "back": "Jest"
     },
     {
       "id": 21,
