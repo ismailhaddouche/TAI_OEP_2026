@@ -449,23 +449,23 @@
     },
     {
       "id": 90,
-      "front": "Precepto de la Ley 19/2013 que enumera los límites materiales del derecho de acceso a la información pública.",
+      "front": "Precepto de la Ley 19/2013 que establece los límites del derecho de acceso, entre ellos la seguridad nacional, la investigación de ilícitos y la protección del medio ambiente.",
       "back": "Artículo 14"
     },
     {
       "id": 91,
-      "front": "Modalidad de acceso que permite entregar la parte de información no afectada por un límite, siempre que conserve su sentido.",
+      "front": "Modalidad de acceso que permite omitir la información afectada por un límite legal e indicar al solicitante qué parte se ha omitido, salvo que el resultado carezca de sentido.",
       "back": "Acceso parcial"
     },
     {
       "id": 92,
-      "front": "Plazo concedido al solicitante para concretar la información cuando su solicitud de acceso no la identifica suficientemente.",
-      "back": "Diez días"
+      "front": "Plazo hábil para concretar una solicitud de acceso a información pública insuficientemente identificada; si no se concreta, se tendrá al solicitante por desistido.",
+      "back": "Diez días hábiles"
     },
     {
       "id": 93,
-      "front": "Plazo de audiencia a terceros identificados cuyos derechos o intereses pueden resultar afectados por una solicitud de información pública.",
-      "back": "15 días"
+      "front": "Plazo hábil de audiencia que la Ley 19/2013 concede a terceros identificados cuyos derechos o intereses pueden resultar afectados por el acceso solicitado.",
+      "back": "15 días hábiles"
     },
     {
       "id": 94,
@@ -494,7 +494,7 @@
     },
     {
       "id": 99,
-      "front": "Número total de metas asociadas a los 17 Objetivos de Desarrollo Sostenible aprobados por Naciones Unidas en la Agenda 2030.",
+      "front": "Número total de metas que concretan los Objetivos de Desarrollo Sostenible de la Agenda 2030 de Naciones Unidas.",
       "back": "169 metas"
     },
     {
