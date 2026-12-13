@@ -93,6 +93,13 @@ Si el exportador de Resúmenes o Flashcards no encuentra las fuentes DejaVu Sans
 
 Los diagramas principales son SVG vectoriales editables en `apuntes/practico/diagramas/`. El generador mide las etiquetas después de ajustar el SVG a A4 y exige un mínimo de 9 pt, mantiene el enunciado en la primera página y comprueba las 20 preguntas del caso y su solucionario. No reducir las fuentes para ganar espacio: compactar la distribución del diagrama. Las preguntas se mantienen juntas cuando caben en una página; las de mayor extensión pueden continuar en la siguiente conservando sus alternativas agrupadas.
 
+### Mantenimiento y publicación de flashcards
+
+- Fuentes: `apuntes/flashcards/bloque-NN-tema-NN.json`, con 34 mazos y 100 tarjetas cada uno. Conserva los títulos oficiales, el esquema y los identificadores.
+- Valida con `python -m scripts.pdf.validar_flashcards` y `python -m scripts.pdf.validar_fuentes`. La revisión editorial se rige por el apartado 21.4 de [estilo.md](estilo.md).
+- Para exportar únicamente este volumen, utiliza `python -m scripts.pdf flashcards` o `python -m scripts.pdf.flashcards`. El archivo de salida es `dist/Flashcards-TAI-2026.pdf`.
+- El workflow sube el artefacto `Flashcards-TAI-2026` y publica `Flashcards-TAI-2026.pdf` junto a los otros cuatro PDF en la release del commit vigente de `main`. El [enlace directo](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Flashcards-TAI-2026.pdf) y la columna de enlaces JSON de los 34 temas deben mantenerse en el README.
+
 ### Maquetación de flashcards
 
 El volumen Flashcards usa A4 vertical, portada común, ribetes de bloque, firma y numeración propia. Cada tarjeta ocupa dos páginas consecutivas: anverso blanco con la definición y reverso verde claro con el término, centrados y con tipografía grande. No hay cuadrícula ni páginas separadoras entre tarjetas. El índice de marcadores del visor permite saltar a cualquiera de los 34 temas sin añadir páginas. En total: 3.400 tarjetas, 6.800 páginas de contenido y una portada. El generador comprueba el número de páginas, el orden, la lectura íntegra del texto, los marcadores y los elementos comunes antes de sustituir el PDF anterior.
