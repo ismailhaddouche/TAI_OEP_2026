@@ -38,6 +38,13 @@ Antes de editar cualquier material de estudio, lee íntegramente la guía editor
 4. **Comprueba los recursos visuales y técnicos.** Aplica la configuración común de Mermaid y las reglas de integración de imágenes e iconos del apartado 7.6. Usa la notación del apartado 8 que corresponda a cada diagrama y recurre a un formato editable compatible si Mermaid carece de los símbolos necesarios.
 5. **Valida el resultado.** Aplica los controles del apartado 20 y, cuando corresponda, del apartado 19 para bloques técnicos y del apartado 21 para material complementario. Comprueba los títulos, la numeración, las rutas, las anclas y la coherencia entre apuntes, fichas, flashcards, preguntas y claves cuando el cambio los afecte. Revisa el diff y comunica las comprobaciones realizadas y las limitaciones.
 
+### 3.1. Mantenimiento de flashcards
+
+- Mantén los 34 mazos JSON de `apuntes/flashcards/` y las 100 tarjetas por tema (3.400 en total), con títulos oficiales e identificadores consecutivos. No cambies el esquema `id`, `title`, `flashcards` ni los campos `id`, `front`, `back` de cada tarjeta.
+- Aplica el apartado 21.4 de la guía editorial: enunciados autónomos de una frase u oración, respuestas específicas y breves, sin pistas ni ambigüedades. Prioriza conceptos examinables, tecnologías, bibliotecas, comandos, normativa, fechas y cifras. Contrasta los recursos Anki y materiales antiguos con los apuntes y fuentes oficiales; no importes sus errores ni dupliques tarjetas.
+- Si se actualizan apuntes o normativa, revisa las flashcards afectadas junto con los demás materiales relacionados. Sustituye conceptos secundarios antes de alterar el número de tarjetas.
+- Conserva el quinto volumen `Flashcards-TAI-2026.pdf`: portada y 6.800 páginas de tarjetas, pregunta blanca seguida inmediatamente de respuesta verde claro, marcadores por bloque y tema, sin cuadrícula. Mantén en el README la descarga directa y la columna Flashcards con los 34 enlaces JSON.
+
 ## 4. Validación y exportación
 
 Las dependencias de Python están en [requirements.txt](requirements.txt). La guía de edición y exportación documenta el resto de la instalación.
