@@ -1,0 +1,506 @@
+{
+  "id": "I.6",
+  "title": "La sociedad de la información. Identidad y firma electrónica: régimen jurídico. El DNI electrónico. La Agenda Digital para España.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Modelo de sociedad en el que la creación, distribución y utilización de información mediante tecnologías digitales constituye un elemento central de la actividad económica y social.",
+      "back": "Sociedad de la información"
+    },
+    {
+      "id": 2,
+      "front": "Proceso de conversión de datos, documentos o actividades analógicas en formatos o medios digitales.",
+      "back": "Digitalización"
+    },
+    {
+      "id": 3,
+      "front": "Reorganización de procesos, servicios y modelos de actividad mediante la incorporación de tecnologías digitales.",
+      "back": "Transformación digital"
+    },
+    {
+      "id": 4,
+      "front": "Conjunto de actividades económicas basadas en la utilización de datos, redes y tecnologías digitales.",
+      "back": "Economía digital"
+    },
+    {
+      "id": 5,
+      "front": "Desigualdad entre personas o colectivos en el acceso, las competencias o el aprovechamiento de las tecnologías de la información.",
+      "back": "Brecha digital"
+    },
+    {
+      "id": 6,
+      "front": "Ley de 11 de julio que regula los servicios de la sociedad de la información y el comercio electrónico en España.",
+      "back": "Ley 34/2002 (LSSI-CE)"
+    },
+    {
+      "id": 7,
+      "front": "Norma de 1 de octubre que regula el procedimiento administrativo común y las relaciones electrónicas de las personas interesadas con las Administraciones.",
+      "back": "Ley 39/2015"
+    },
+    {
+      "id": 8,
+      "front": "Norma de 1 de octubre que regula la organización y el funcionamiento electrónico del sector público.",
+      "back": "Ley 40/2015"
+    },
+    {
+      "id": 9,
+      "front": "Reglamento europeo de 23 de julio de 2014 relativo a la identificación electrónica y los servicios de confianza para las transacciones electrónicas.",
+      "back": "Reglamento (UE) 910/2014 (eIDAS)"
+    },
+    {
+      "id": 10,
+      "front": "Reglamento europeo que modifica eIDAS y establece el marco europeo de identidad digital y las carteras europeas de identidad.",
+      "back": "Reglamento (UE) 2024/1183"
+    },
+    {
+      "id": 11,
+      "front": "Ley española de 11 de noviembre que regula determinados aspectos de los servicios electrónicos de confianza.",
+      "back": "Ley 6/2020"
+    },
+    {
+      "id": 12,
+      "front": "Reglamento que desarrolla la actuación y el funcionamiento del sector público por medios electrónicos conforme a las Leyes 39/2015 y 40/2015.",
+      "back": "Real Decreto 203/2021"
+    },
+    {
+      "id": 13,
+      "front": "Reglamento español que regula el Documento Nacional de Identidad en formato físico y digital.",
+      "back": "Real Decreto 255/2025"
+    },
+    {
+      "id": 14,
+      "front": "Precepto de la LSSI-CE que establece las obligaciones de información general sobre la identidad, domicilio, contacto y otros datos del prestador.",
+      "back": "Artículo 10"
+    },
+    {
+      "id": 15,
+      "front": "Precepto de la LSSI-CE que regula la entrega y eventual transmisión a otro proveedor de contenidos facilitados por el usuario a una red social.",
+      "back": "Artículo 12 ter"
+    },
+    {
+      "id": 16,
+      "front": "Plazo ordinario del prestador para confirmar mediante correo electrónico o medio equivalente la recepción de una aceptación contractual electrónica.",
+      "back": "24 horas"
+    },
+    {
+      "id": 17,
+      "front": "Lugar en que se presume celebrado un contrato electrónico cuando interviene como parte un consumidor.",
+      "back": "Residencia habitual del consumidor"
+    },
+    {
+      "id": 18,
+      "front": "Lugar en que se presume celebrado un contrato electrónico entre empresarios o profesionales, salvo pacto en contrario.",
+      "back": "Establecimiento del prestador"
+    },
+    {
+      "id": 19,
+      "front": "Cuantía máxima de la multa prevista para una infracción leve de la Ley de Servicios de la Sociedad de la Información.",
+      "back": "30.000 euros"
+    },
+    {
+      "id": 20,
+      "front": "Cuantía máxima de la multa prevista para una infracción muy grave de la Ley de Servicios de la Sociedad de la Información.",
+      "back": "600.000 euros"
+    },
+    {
+      "id": 21,
+      "front": "Proceso por el que se determina quién es una persona o entidad a partir de sus datos de identidad.",
+      "back": "Identificación"
+    },
+    {
+      "id": 22,
+      "front": "Proceso por el que se comprueba que un sujeto es quien afirma ser utilizando determinadas credenciales o evidencias.",
+      "back": "Autenticación"
+    },
+    {
+      "id": 23,
+      "front": "Proceso que determina qué recursos u operaciones puede utilizar un sujeto una vez establecida su identidad.",
+      "back": "Autorización"
+    },
+    {
+      "id": 24,
+      "front": "Datos en formato electrónico asociados a otros datos electrónicos que utiliza una persona física para firmarlos.",
+      "back": "Firma electrónica"
+    },
+    {
+      "id": 25,
+      "front": "Nivel de seguridad de identificación electrónica de eIDAS que proporciona una confianza limitada en la identidad declarada.",
+      "back": "Bajo"
+    },
+    {
+      "id": 26,
+      "front": "Nivel de seguridad de identificación electrónica de eIDAS que reduce considerablemente el riesgo de uso indebido o alteración de la identidad.",
+      "back": "Sustancial"
+    },
+    {
+      "id": 27,
+      "front": "Nivel de seguridad de identificación electrónica de eIDAS que ofrece mayor confianza e incorpora medidas destinadas a impedir el uso indebido.",
+      "back": "Alto"
+    },
+    {
+      "id": 28,
+      "front": "Instrumento digital previsto por el marco europeo de identidad para gestionar datos identificativos y acreditar atributos bajo el control del usuario.",
+      "back": "Cartera europea de identidad digital"
+    },
+    {
+      "id": 29,
+      "front": "Clave de un par criptográfico asimétrico que permanece bajo control de su titular y permite generar una firma digital.",
+      "back": "Clave privada"
+    },
+    {
+      "id": 30,
+      "front": "Clave de un par criptográfico asimétrico que permite a terceros verificar la firma digital realizada con la clave correspondiente.",
+      "back": "Clave pública"
+    },
+    {
+      "id": 31,
+      "front": "Huella de longitud determinada obtenida mediante una función criptográfica sobre los datos de un documento para detectar modificaciones.",
+      "back": "Hash criptográfico"
+    },
+    {
+      "id": 32,
+      "front": "Documento electrónico que vincula una clave pública con la identidad de su titular mediante la firma de un prestador de confianza.",
+      "back": "Certificado electrónico"
+    },
+    {
+      "id": 33,
+      "front": "Firma vinculada de forma única al firmante, que permite identificarlo, queda bajo su control con alta confianza y detecta cambios posteriores en los datos.",
+      "back": "Firma electrónica avanzada"
+    },
+    {
+      "id": 34,
+      "front": "Firma electrónica avanzada creada mediante un dispositivo cualificado y basada en un certificado cualificado de firma electrónica.",
+      "back": "Firma electrónica cualificada"
+    },
+    {
+      "id": 35,
+      "front": "Tipo de firma electrónica al que el Reglamento eIDAS atribuye expresamente un efecto jurídico equivalente al de una firma manuscrita.",
+      "back": "Firma electrónica cualificada"
+    },
+    {
+      "id": 36,
+      "front": "Datos electrónicos que una persona jurídica utiliza para garantizar el origen y la integridad de otros datos electrónicos.",
+      "back": "Sello electrónico"
+    },
+    {
+      "id": 37,
+      "front": "Instrumento cualificado al que eIDAS atribuye una presunción de integridad de los datos y de corrección de su origen.",
+      "back": "Sello electrónico cualificado"
+    },
+    {
+      "id": 38,
+      "front": "Formato de firma electrónica avanzada basado en la sintaxis criptográfica de mensajes CMS.",
+      "back": "CAdES"
+    },
+    {
+      "id": 39,
+      "front": "Formato de firma electrónica avanzada basado en la estructura de documentos XML.",
+      "back": "XAdES"
+    },
+    {
+      "id": 40,
+      "front": "Formato de firma electrónica avanzada diseñado para integrarse en documentos PDF.",
+      "back": "PAdES"
+    },
+    {
+      "id": 41,
+      "front": "Formato de firma electrónica avanzada basado en la tecnología JSON Web Signature.",
+      "back": "JAdES"
+    },
+    {
+      "id": 42,
+      "front": "Entidad de una infraestructura de clave pública que expide y firma certificados electrónicos.",
+      "back": "Autoridad de certificación (CA)"
+    },
+    {
+      "id": 43,
+      "front": "Entidad que verifica la identidad del solicitante y los requisitos de expedición antes de emitir un certificado electrónico.",
+      "back": "Autoridad de registro (RA)"
+    },
+    {
+      "id": 44,
+      "front": "Infraestructura que permite gestionar certificados y pares de claves para establecer relaciones de confianza criptográfica.",
+      "back": "PKI"
+    },
+    {
+      "id": 45,
+      "front": "Lista firmada y publicada periódicamente que recoge los números de serie de certificados revocados por una autoridad de certificación.",
+      "back": "CRL"
+    },
+    {
+      "id": 46,
+      "front": "Protocolo que permite consultar en línea el estado de un certificado electrónico sin descargar necesariamente una lista completa de revocación.",
+      "back": "OCSP"
+    },
+    {
+      "id": 47,
+      "front": "Estado de un certificado electrónico cuya eficacia se encuentra interrumpida temporalmente sin extinguirse de forma definitiva.",
+      "back": "Suspendido"
+    },
+    {
+      "id": 48,
+      "front": "Estado de un certificado electrónico cuya validez se ha extinguido anticipadamente por alguna de las causas legalmente previstas.",
+      "back": "Revocado"
+    },
+    {
+      "id": 49,
+      "front": "Estado de un certificado electrónico que ha alcanzado la fecha de finalización de su período de validez.",
+      "back": "Caducado"
+    },
+    {
+      "id": 50,
+      "front": "Servicio de confianza que vincula datos electrónicos a una fecha y hora y puede acreditar que existían en ese momento.",
+      "back": "Sello electrónico de tiempo"
+    },
+    {
+      "id": 51,
+      "front": "Servicio de confianza que proporciona pruebas sobre el envío y la recepción de datos electrónicos entre partes identificadas en su modalidad cualificada.",
+      "back": "Entrega electrónica certificada"
+    },
+    {
+      "id": 52,
+      "front": "Servicio de confianza que vincula un sitio web con la identidad de la persona física o jurídica a la que pertenece.",
+      "back": "Autenticación de sitio web"
+    },
+    {
+      "id": 53,
+      "front": "Servicio de confianza que permite acreditar electrónicamente características o cualidades de una persona, como una titulación académica.",
+      "back": "Declaración electrónica de atributos"
+    },
+    {
+      "id": 54,
+      "front": "Servicio de confianza destinado a conservar y recuperar datos y documentos electrónicos garantizando las propiedades exigidas por su régimen jurídico.",
+      "back": "Archivo electrónico"
+    },
+    {
+      "id": 55,
+      "front": "Servicio de confianza basado en un registro electrónico que permite conservar la integridad y el orden cronológico de sus datos.",
+      "back": "Libro mayor electrónico"
+    },
+    {
+      "id": 56,
+      "front": "Período máximo de vigencia de los certificados electrónicos cualificados que establece el artículo 4 de la Ley 6/2020.",
+      "back": "Cinco años"
+    },
+    {
+      "id": 57,
+      "front": "Período de conservación de información exigido a los prestadores cualificados desde la extinción del certificado o la finalización del servicio.",
+      "back": "15 años"
+    },
+    {
+      "id": 58,
+      "front": "Importe mínimo general de garantía económica exigido a un prestador privado de un tipo de servicio electrónico de confianza cualificado.",
+      "back": "1.500.000 euros"
+    },
+    {
+      "id": 59,
+      "front": "Plazo mínimo de antelación con que un prestador cualificado debe informar a sus clientes y al organismo supervisor del cese de actividad.",
+      "back": "Dos meses"
+    },
+    {
+      "id": 60,
+      "front": "Relación publicada por un Estado miembro que permite conocer los prestadores cualificados y los servicios de confianza para los que están cualificados.",
+      "back": "Lista de confianza (TSL)"
+    },
+    {
+      "id": 61,
+      "front": "Precepto de la Ley 39/2015 que establece los sistemas de identificación electrónica admitidos por las Administraciones públicas.",
+      "back": "Artículo 9"
+    },
+    {
+      "id": 62,
+      "front": "Precepto de la Ley 39/2015 que regula los sistemas de firma electrónica utilizables por las personas interesadas.",
+      "back": "Artículo 10"
+    },
+    {
+      "id": 63,
+      "front": "Precepto de la Ley 39/2015 que determina los supuestos en los que las Administraciones exigen obligatoriamente el uso de firma.",
+      "back": "Artículo 11"
+    },
+    {
+      "id": 64,
+      "front": "Manifestación de voluntad por la que una persona interesada abandona su solicitud y que requiere firma conforme al artículo 11 de la Ley 39/2015.",
+      "back": "Desistimiento"
+    },
+    {
+      "id": 65,
+      "front": "Actuación administrativa realizada íntegramente por medios electrónicos en el marco de un procedimiento sin intervención directa de un empleado público.",
+      "back": "Actuación administrativa automatizada"
+    },
+    {
+      "id": 66,
+      "front": "Sistema que permite comprobar la integridad de un documento administrativo electrónico mediante su cotejo en la sede electrónica correspondiente.",
+      "back": "Código seguro de verificación (CSV)"
+    },
+    {
+      "id": 67,
+      "front": "Precepto de la Ley 40/2015 que regula los sistemas de firma para la actuación administrativa automatizada.",
+      "back": "Artículo 42"
+    },
+    {
+      "id": 68,
+      "front": "Precepto de la Ley 40/2015 que regula la firma electrónica del personal al servicio de las Administraciones públicas.",
+      "back": "Artículo 43"
+    },
+    {
+      "id": 69,
+      "front": "Documento público, oficial, personal e intransferible que acredita la identidad y los datos de su titular de nacionalidad española.",
+      "back": "Documento Nacional de Identidad"
+    },
+    {
+      "id": 70,
+      "front": "Edad a partir de la cual es obligatorio obtener el DNI para las personas españolas residentes en España.",
+      "back": "14 años"
+    },
+    {
+      "id": 71,
+      "front": "Órgano del Ministerio del Interior competente para la expedición y gestión del Documento Nacional de Identidad.",
+      "back": "Dirección General de la Policía"
+    },
+    {
+      "id": 72,
+      "front": "Período ordinario de validez del DNI expedido a una persona que todavía no ha cumplido cinco años.",
+      "back": "Dos años"
+    },
+    {
+      "id": 73,
+      "front": "Período ordinario de validez del DNI expedido a una persona de cinco años cumplidos y menor de treinta.",
+      "back": "Cinco años"
+    },
+    {
+      "id": 74,
+      "front": "Período ordinario de validez del DNI expedido a una persona de treinta años cumplidos y menor de setenta.",
+      "back": "Diez años"
+    },
+    {
+      "id": 75,
+      "front": "Edad por debajo de la cual no se exige la toma de impresiones dactilares durante la expedición del DNI.",
+      "back": "Menor de seis años"
+    },
+    {
+      "id": 76,
+      "front": "Zona del chip del DNI electrónico que contiene los certificados de autenticación y firma, cuyo acceso se autoriza mediante PIN.",
+      "back": "Zona privada"
+    },
+    {
+      "id": 77,
+      "front": "Zona del chip del DNI electrónico que contiene información de filiación, imagen de fotografía y firma manuscrita accesible en los puntos de actualización.",
+      "back": "Zona de seguridad"
+    },
+    {
+      "id": 78,
+      "front": "Zona del chip del DNI electrónico que contiene, entre otros elementos, el certificado de componente y el de la autoridad intermedia emisora.",
+      "back": "Zona pública"
+    },
+    {
+      "id": 79,
+      "front": "Certificado del DNI electrónico utilizado para acreditar electrónicamente la identidad del titular y demostrar la posesión de su clave privada.",
+      "back": "Certificado de autenticación"
+    },
+    {
+      "id": 80,
+      "front": "Certificado del DNI electrónico utilizado para vincular al titular con los datos que firma electrónicamente.",
+      "back": "Certificado de firma"
+    },
+    {
+      "id": 81,
+      "front": "Certificado almacenado en el chip del DNI electrónico que permite autenticar la propia tarjeta en lugar de la persona titular.",
+      "back": "Certificado de componente"
+    },
+    {
+      "id": 82,
+      "front": "Credencial personal que permite al titular del DNI electrónico autorizar las operaciones que requieren el uso de sus claves privadas.",
+      "back": "PIN"
+    },
+    {
+      "id": 83,
+      "front": "Tecnología de comunicación inalámbrica de corto alcance que permite utilizar determinados modelos de DNI electrónico con dispositivos compatibles.",
+      "back": "NFC"
+    },
+    {
+      "id": 84,
+      "front": "Aplicación oficial de la Policía Nacional que permite acreditar presencialmente la identidad mediante la representación digital del DNI.",
+      "back": "MiDNI"
+    },
+    {
+      "id": 85,
+      "front": "Representación gráfica bidimensional generada por MiDNI para transmitir los datos de identidad correspondientes al perfil elegido y permitir su verificación.",
+      "back": "Código QR"
+    },
+    {
+      "id": 86,
+      "front": "Fecha en que, según el régimen transitorio del Real Decreto 255/2025, terminó el plazo de adaptación para aceptar el DNI digital en los usos previstos.",
+      "back": "2 de abril de 2026"
+    },
+    {
+      "id": 87,
+      "front": "Programa de la Unión Europea que define las metas de transformación digital en competencias, infraestructuras, empresas y servicios públicos para 2030.",
+      "back": "Década Digital 2030"
+    },
+    {
+      "id": 88,
+      "front": "Porcentaje mínimo de población europea de 16 a 74 años que debe disponer de competencias digitales básicas conforme a los objetivos para 2030.",
+      "back": "80 %"
+    },
+    {
+      "id": 89,
+      "front": "Porcentaje mínimo de empresas europeas que deben adoptar al menos una tecnología de nube, macrodatos o inteligencia artificial para 2030.",
+      "back": "75 %"
+    },
+    {
+      "id": 90,
+      "front": "Tecnología de comunicaciones móviles que constituye la referencia mínima de cobertura de redes inalámbricas de alta velocidad en zonas pobladas para 2030.",
+      "back": "5G"
+    },
+    {
+      "id": 91,
+      "front": "Plazo de prescripción de las infracciones leves tipificadas en la Ley de Servicios de la Sociedad de la Información.",
+      "back": "Seis meses"
+    },
+    {
+      "id": 92,
+      "front": "Plazo de prescripción de las infracciones graves tipificadas en la Ley de Servicios de la Sociedad de la Información.",
+      "back": "Dos años"
+    },
+    {
+      "id": 93,
+      "front": "Plazo de prescripción de las infracciones muy graves tipificadas en la Ley de Servicios de la Sociedad de la Información.",
+      "back": "Tres años"
+    },
+    {
+      "id": 94,
+      "front": "Precepto del Reglamento eIDAS que determina los efectos jurídicos de las firmas electrónicas y la equivalencia de la cualificada con la manuscrita.",
+      "back": "Artículo 25"
+    },
+    {
+      "id": 95,
+      "front": "Precepto del Reglamento eIDAS que recoge los cuatro requisitos que caracterizan a la firma electrónica avanzada.",
+      "back": "Artículo 26"
+    },
+    {
+      "id": 96,
+      "front": "Plazo máximo de antigüedad del certificado o volante de empadronamiento aportado para la expedición del DNI cuando es necesario acreditar el domicilio.",
+      "back": "Tres meses"
+    },
+    {
+      "id": 97,
+      "front": "Dimensiones reglamentarias de la fotografía que se presenta para la expedición del Documento Nacional de Identidad.",
+      "back": "32 × 26 mm"
+    },
+    {
+      "id": 98,
+      "front": "Lugar de almacenamiento protegido de las claves privadas de autenticación y firma del DNI electrónico, del que no pueden extraerse por lectura ordinaria.",
+      "back": "Chip del DNIe"
+    },
+    {
+      "id": 99,
+      "front": "Número mínimo de especialistas en tecnologías de la información y las comunicaciones previsto como objetivo europeo para el año 2030.",
+      "back": "20 millones"
+    },
+    {
+      "id": 100,
+      "front": "Porcentaje de pequeñas y medianas empresas europeas que debe superar el objetivo de intensidad digital básica para 2030.",
+      "back": "90 %"
+    }
+  ]
+}
