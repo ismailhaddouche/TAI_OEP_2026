@@ -109,13 +109,13 @@
     },
     {
       "id": 22,
-      "front": "Servidor de correo histórico de Unix que actúa como agente de transferencia de mensajes mediante SMTP.",
-      "back": "Sendmail"
+      "front": "Instrucción de Dockerfile que define variables de entorno en la configuración de una imagen y permite utilizarlas durante las etapas de construcción correspondientes.",
+      "back": "ENV"
     },
     {
       "id": 23,
-      "front": "Producto de Microsoft para gestionar correo electrónico, calendarios y contactos en entornos corporativos.",
-      "back": "Microsoft Exchange"
+      "front": "Instrucción de Dockerfile que documenta los puertos de escucha previstos de un contenedor, sin publicarlos automáticamente en el anfitrión.",
+      "back": "EXPOSE"
     },
     {
       "id": 24,
