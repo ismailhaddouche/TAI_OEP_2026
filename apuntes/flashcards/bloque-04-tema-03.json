@@ -159,8 +159,8 @@
     },
     {
       "id": 32,
-      "front": "Mecanismo que permite publicar mediante registros TLSA protegidos por DNSSEC asociaciones de certificados o claves para autenticar TLS.",
-      "back": "DANE"
+      "front": "Comando de Docker que descarga una imagen identificada por su nombre y etiqueta o digest desde un registro de imágenes.",
+      "back": "docker pull"
     },
     {
       "id": 33,
@@ -204,7 +204,7 @@
     },
     {
       "id": 41,
-      "front": "Artefacto distribuible que contiene capas de sistema de archivos y metadatos necesarios para crear un contenedor.",
+      "front": "Artefacto de contenedores compuesto por capas de sistema de archivos y metadatos de configuración, utilizado como plantilla para crear contenedores.",
       "back": "Imagen"
     },
     {
@@ -214,7 +214,7 @@
     },
     {
       "id": 43,
-      "front": "Servicio que almacena y distribuye imágenes de contenedores agrupadas en repositorios.",
+      "front": "Servicio de distribución de imágenes de contenedores organizado en repositorios del que pueden descargarse o al que pueden enviarse imágenes.",
       "back": "Registry"
     },
     {
@@ -234,13 +234,13 @@
     },
     {
       "id": 47,
-      "front": "Instrucción Dockerfile que establece variables de entorno persistentes en la configuración de la imagen.",
-      "back": "ENV"
+      "front": "Comando de Docker que crea un contenedor a partir de una imagen sin iniciarlo inmediatamente.",
+      "back": "docker create"
     },
     {
       "id": 48,
-      "front": "Instrucción Dockerfile que documenta los puertos utilizados por un contenedor sin publicarlos automáticamente en el anfitrión.",
-      "back": "EXPOSE"
+      "front": "Comando de Docker que copia archivos y directorios entre un contenedor y el sistema de archivos local.",
+      "back": "docker cp"
     },
     {
       "id": 49,
@@ -264,7 +264,7 @@
     },
     {
       "id": 53,
-      "front": "Comando Docker que permite consultar todos los contenedores existentes, incluidos los que se encuentran detenidos.",
+      "front": "Comando de Docker que enumera los contenedores existentes, incluidos los detenidos, mediante una opción que amplía el listado predeterminado.",
       "back": "docker ps -a"
     },
     {
@@ -279,7 +279,7 @@
     },
     {
       "id": 56,
-      "front": "Comando Docker que muestra información detallada de configuración y metadatos de un objeto gestionado por el motor.",
+      "front": "Comando de Docker que consulta los metadatos y la configuración detallada de imágenes, contenedores y otros objetos gestionados.",
       "back": "docker inspect"
     },
     {
@@ -434,8 +434,8 @@
     },
     {
       "id": 87,
-      "front": "Patrón que utiliza modelos diferenciados para las operaciones que modifican el estado y las operaciones que consultan información.",
-      "back": "CQRS"
+      "front": "Comando Docker Compose que crea e inicia los contenedores de los servicios definidos en su archivo de configuración y puede recrearlos si es necesario.",
+      "back": "docker compose up"
     },
     {
       "id": 88,
@@ -499,8 +499,8 @@
     },
     {
       "id": 100,
-      "front": "Componente de OpenStack encargado de gestionar la identidad, autenticación y autorización de los servicios de la plataforma.",
-      "back": "Keystone"
+      "front": "Comando de Kubernetes que consulta los recursos del clúster, por ejemplo, los Pods de un espacio de nombres.",
+      "back": "kubectl get pods"
     }
   ]
 }
