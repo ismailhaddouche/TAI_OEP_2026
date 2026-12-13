@@ -364,12 +364,12 @@
     },
     {
       "id": 73,
-      "front": "Restricción de REST por la que cada petición contiene toda la información necesaria para procesarla, sin depender de un estado de sesión previo mantenido por el servidor.",
-      "back": "Stateless"
+      "front": "Estilo arquitectónico de sistemas distribuidos que utiliza recursos, representaciones e interfaces uniformes, definido por Roy Fielding.",
+      "back": "REST"
     },
     {
       "id": 74,
-      "front": "Restricción REST según la cual cada petición contiene la información necesaria para procesarla sin depender del estado de sesión del servidor.",
+      "front": "Restricción REST por la que cada petición contiene toda la información necesaria para procesarla, sin depender de un estado de sesión previo mantenido por el servidor.",
       "back": "Stateless"
     },
     {
