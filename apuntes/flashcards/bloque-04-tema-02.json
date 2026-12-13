@@ -94,13 +94,13 @@
     },
     {
       "id": 19,
-      "front": "Motor de MariaDB diseñado como alternativa a MyISAM con mejoras de recuperación ante fallos.",
-      "back": "Aria"
+      "front": "Software de copia y sincronización de archivos que transfiere eficientemente diferencias entre origen y destino, tanto localmente como mediante conexiones remotas.",
+      "back": "rsync"
     },
     {
       "id": 20,
-      "front": "Utilidad de MySQL que resume y agrupa consultas registradas en el archivo de consultas lentas.",
-      "back": "mysqldumpslow"
+      "front": "Herramienta de Unix que agrupa archivos y directorios en un archivo contenedor y permite utilizar compresión mediante opciones adicionales.",
+      "back": "tar"
     },
     {
       "id": 21,
@@ -239,13 +239,13 @@
     },
     {
       "id": 48,
-      "front": "Plataforma de almacenamiento distribuido que proporciona interfaces de bloques, archivos y objetos sobre RADOS.",
-      "back": "Ceph"
+      "front": "Solución de código abierto para gestionar copias de seguridad y restauraciones mediante componentes Director, File Daemon y Storage Daemon.",
+      "back": "Bacula"
     },
     {
       "id": 49,
-      "front": "Interfaz de Ceph que proporciona dispositivos virtuales de almacenamiento a nivel de bloque.",
-      "back": "RBD"
+      "front": "Hipervisor de Microsoft integrado en las ediciones compatibles de Windows y Windows Server que ejecuta máquinas virtuales sobre la infraestructura del sistema.",
+      "back": "Hyper-V"
     },
     {
       "id": 50,
@@ -349,8 +349,8 @@
     },
     {
       "id": 70,
-      "front": "Tecnología VMware que permite trasladar una máquina virtual en ejecución entre servidores compatibles.",
-      "back": "vMotion"
+      "front": "Hipervisor de código abierto que utiliza un dominio privilegiado de administración denominado dom0 y admite invitados con virtualización asistida o paravirtualizada.",
+      "back": "Xen"
     },
     {
       "id": 71,
