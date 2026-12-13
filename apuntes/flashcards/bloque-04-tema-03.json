@@ -94,8 +94,8 @@
     },
     {
       "id": 19,
-      "front": "Comando IMAP que selecciona un buzón para acceder a su contenido en modo de solo lectura.",
-      "back": "EXAMINE"
+      "front": "Característica esencial de cloud computing según NIST que permite obtener capacidad y recursos informáticos automáticamente cuando se necesitan, sin intervención humana del proveedor para cada solicitud.",
+      "back": "Autoservicio bajo demanda"
     },
     {
       "id": 20,
@@ -154,8 +154,8 @@
     },
     {
       "id": 31,
-      "front": "Mecanismo de autenticación de correo que conserva resultados de validación a través de intermediarios mediante una cadena de firmas.",
-      "back": "ARC"
+      "front": "Característica esencial de cloud computing que permite acceder a los recursos mediante mecanismos de red normalizados y distintos tipos de clientes.",
+      "back": "Acceso amplio a la red"
     },
     {
       "id": 32,
@@ -164,8 +164,8 @@
     },
     {
       "id": 33,
-      "front": "Política publicada por un dominio receptor de correo para exigir transporte SMTP mediante TLS y validación de certificados en condiciones compatibles.",
-      "back": "MTA-STS"
+      "front": "Característica esencial de cloud computing por la que los recursos físicos y virtuales se agrupan y asignan dinámicamente a varios consumidores.",
+      "back": "Agrupación de recursos (resource pooling)"
     },
     {
       "id": 34,
@@ -284,8 +284,8 @@
     },
     {
       "id": 57,
-      "front": "Comando Docker que guarda imágenes y sus capas en un archivo para permitir su posterior carga.",
-      "back": "docker save"
+      "front": "Característica esencial de cloud computing que permite ampliar o reducir los recursos de forma rápida según la demanda, en ocasiones automáticamente.",
+      "back": "Elasticidad rápida"
     },
     {
       "id": 58,
@@ -444,17 +444,17 @@
     },
     {
       "id": 89,
-      "front": "Patrón que coordina transacciones locales de diferentes servicios utilizando operaciones compensatorias cuando resulta necesario.",
-      "back": "Saga"
+      "front": "Característica esencial de cloud computing que mide, controla e informa del consumo de recursos de forma adecuada al tipo de servicio.",
+      "back": "Servicio medido"
     },
     {
       "id": 90,
-      "front": "Sistema de monitorización que recoge métricas como series temporales y permite consultarlas mediante PromQL.",
-      "back": "Prometheus"
+      "front": "Modelo de despliegue cloud cuya infraestructura se ofrece para el uso abierto del público general, aunque el acceso concreto esté sujeto a condiciones.",
+      "back": "Nube pública"
     },
     {
       "id": 91,
-      "front": "Modelo de nube que proporciona recursos de infraestructura virtualizados y deja al consumidor la administración del sistema operativo invitado.",
+      "front": "Modelo de servicio cloud que entrega recursos de cómputo, red y almacenamiento y permite al consumidor controlar los sistemas operativos y aplicaciones desplegados.",
       "back": "IaaS"
     },
     {
