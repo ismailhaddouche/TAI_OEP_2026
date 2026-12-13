@@ -99,8 +99,8 @@
     },
     {
       "id": 20,
-      "front": "Utilidad de MySQL que resume y agrupa consultas registradas en el archivo de consultas lentas.",
-      "back": "mysqldumpslow"
+      "front": "Técnica de recuperación que restaura una copia base y aplica registros de transacciones hasta un instante objetivo anterior a una pérdida o modificación no deseada.",
+      "back": "Point-in-Time Recovery (PITR)"
     },
     {
       "id": 21,
@@ -274,8 +274,8 @@
     },
     {
       "id": 55,
-      "front": "Técnica de virtualización en la que el invitado utiliza interfaces adaptadas para cooperar con el hipervisor.",
-      "back": "Paravirtualización"
+      "front": "Formato de imagen de disco de Oracle VirtualBox, distinto de la infraestructura de escritorios virtuales que comparte sus siglas.",
+      "back": "VDI (VirtualBox Disk Image)"
     },
     {
       "id": 56,
@@ -304,8 +304,8 @@
     },
     {
       "id": 61,
-      "front": "Formato de archivo de disco virtual utilizado habitualmente por los productos de virtualización de VMware.",
-      "back": "VMDK"
+      "front": "Arquitectura de puestos virtuales en la que cada usuario accede a un escritorio centralizado ejecutado en una máquina virtual.",
+      "back": "VDI (Virtual Desktop Infrastructure)"
     },
     {
       "id": 62,
@@ -319,8 +319,8 @@
     },
     {
       "id": 64,
-      "front": "Formato de imagen de disco virtual característico de Oracle VirtualBox.",
-      "back": "VDI"
+      "front": "Utilidad de MySQL que exporta definiciones de objetos y datos de una base de datos en forma de volcado lógico, habitualmente mediante sentencias SQL.",
+      "back": "mysqldump"
     },
     {
       "id": 65,
@@ -329,13 +329,13 @@
     },
     {
       "id": 66,
-      "front": "Formato que empaqueta un descriptor OVF y sus archivos asociados en un único archivo distribuible.",
-      "back": "OVA"
+      "front": "Objetivo de recuperación que establece la pérdida máxima admisible de datos expresada como intervalo de tiempo anterior a una interrupción.",
+      "back": "RPO"
     },
     {
       "id": 67,
-      "front": "Hipervisor de VMware que ejecuta máquinas virtuales directamente sobre los servidores físicos.",
-      "back": "ESXi"
+      "front": "Objetivo de recuperación que fija el tiempo previsto para restablecer un servicio tras una interrupción.",
+      "back": "RTO"
     },
     {
       "id": 68,
@@ -379,8 +379,8 @@
     },
     {
       "id": 76,
-      "front": "Objetivo de continuidad que expresa la pérdida máxima admisible de datos en términos del tiempo transcurrido desde un punto recuperable.",
-      "back": "RPO"
+      "front": "Servicio de Windows que coordina la creación de instantáneas de volúmenes entre solicitantes, escritores de aplicaciones y proveedores de instantáneas.",
+      "back": "VSS"
     },
     {
       "id": 77,
