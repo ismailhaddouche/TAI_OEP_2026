@@ -254,18 +254,18 @@
     },
     {
       "id": 51,
-      "front": "Enmienda histórica IEEE que introdujo las especificaciones Fast Ethernet de 100 Mbit/s.",
-      "back": "IEEE 802.3u"
+      "front": "Estándar IEEE de descubrimiento de vecinos que permite intercambiar información de identificación y capacidades entre dispositivos conectados directamente.",
+      "back": "IEEE 802.1AB (LLDP)"
     },
     {
       "id": 52,
-      "front": "Enmienda histórica IEEE que normalizó Gigabit Ethernet sobre cable de pares trenzados de cobre.",
-      "back": "IEEE 802.3ab"
+      "front": "Protocolo propietario de Cisco que permite descubrir información sobre dispositivos vecinos directamente conectados.",
+      "back": "CDP"
     },
     {
       "id": 53,
-      "front": "Enmienda histórica IEEE que introdujo las especificaciones Ethernet de 10 Gbit/s.",
-      "back": "IEEE 802.3ae"
+      "front": "Estándar IEEE que introdujo históricamente el protocolo Spanning Tree en los puentes MAC, integrado posteriormente en IEEE 802.1Q.",
+      "back": "IEEE 802.1D"
     },
     {
       "id": 54,
@@ -479,8 +479,8 @@
     },
     {
       "id": 96,
-      "front": "Tecnología de puentes que utiliza caminos más cortos calculados mediante información de estado de enlace y se asocia a IEEE 802.1aq.",
-      "back": "Shortest Path Bridging (SPB)"
+      "front": "Protocolo de redundancia de puerta de enlace normalizado por IETF que permite a varios routers compartir una dirección IP virtual.",
+      "back": "VRRP"
     },
     {
       "id": 97,
