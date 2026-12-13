@@ -119,7 +119,7 @@
     },
     {
       "id": 24,
-      "front": "Palabra reservada de Java que permite referirse a la implementación de la superclase o invocar su constructor.",
+      "front": "Palabra reservada Java que permite acceder a miembros heredados de la clase padre o invocar su constructor.",
       "back": "super"
     },
     {
@@ -149,7 +149,7 @@
     },
     {
       "id": 30,
-      "front": "Conversión de una referencia de un subtipo a una referencia de un supertipo compatible sin perder la identidad del objeto.",
+      "front": "Conversión implícita de una referencia de un subtipo a su supertipo compatible que conserva el objeto referenciado.",
       "back": "Upcasting"
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "id": 32,
-      "front": "Operador de Java que comprueba si el objeto al que se refiere una expresión es compatible con un tipo determinado.",
+      "front": "Operador Java que comprueba la compatibilidad de una referencia no nula con un tipo y admite determinadas formas de reconocimiento de patrones.",
       "back": "instanceof"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "id": 58,
-      "front": "Relación UML de todo y parte representada por un rombo vacío en el extremo correspondiente al agregado.",
-      "back": "Agregación compartida"
+      "front": "Relación UML de todo y parte con propiedad fuerte, representada por un rombo relleno en el extremo del compuesto y que permite una sola pertenencia compuesta simultánea.",
+      "back": "Composición"
     },
     {
       "id": 59,
