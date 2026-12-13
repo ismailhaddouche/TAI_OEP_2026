@@ -149,8 +149,8 @@
     },
     {
       "id": 30,
-      "front": "Patrón que coordina transacciones locales distribuidas y utiliza acciones compensatorias cuando una etapa no puede completarse.",
-      "back": "Saga"
+      "front": "API histórica de Java para construir clientes y servicios web SOAP mediante contratos WSDL o clases Java.",
+      "back": "JAX-WS"
     },
     {
       "id": 31,
@@ -434,8 +434,8 @@
     },
     {
       "id": 87,
-      "front": "Tecnología web que permite a un servidor enviar eventos de texto unidireccionales a un cliente mediante una conexión HTTP persistente.",
-      "back": "Server-Sent Events (SSE)"
+      "front": "API Java para crear y manipular mensajes SOAP, incluidos sus adjuntos.",
+      "back": "SAAJ"
     },
     {
       "id": 88,
@@ -444,8 +444,8 @@
     },
     {
       "id": 89,
-      "front": "Protocolo de mensajería ligero basado en publicación y suscripción, frecuente en dispositivos IoT.",
-      "back": "MQTT"
+      "front": "Framework de Apache para desarrollar servicios web SOAP y REST con soporte de tecnologías Java como JAX-WS y JAX-RS.",
+      "back": "Apache CXF"
     },
     {
       "id": 90,
@@ -494,8 +494,8 @@
     },
     {
       "id": 99,
-      "front": "Técnica de observabilidad que permite seguir el recorrido de una petición a través de múltiples servicios correlacionando sus operaciones.",
-      "back": "Trazabilidad distribuida"
+      "front": "Especificación histórica basada en XML que permite descubrir documentos descriptivos de servicios web.",
+      "back": "WS-Inspection (WSIL)"
     },
     {
       "id": 100,
