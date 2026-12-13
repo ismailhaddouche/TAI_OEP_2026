@@ -1,0 +1,506 @@
+{
+  "id": "II.1",
+  "title": "Informática básica. Representación y comunicación de la información: elementos constitutivos de un sistema de información. Características y funciones. Arquitectura de ordenadores. Componentes internos de los equipos microinformáticos.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Representación de hechos o valores sin interpretar que puede ser procesada por un sistema informático.",
+      "back": "Dato"
+    },
+    {
+      "id": 2,
+      "front": "Resultado de interpretar y contextualizar datos de modo que adquieren significado para un destinatario.",
+      "back": "Información"
+    },
+    {
+      "id": 3,
+      "front": "Conjunto de componentes físicos y electrónicos que constituyen un sistema informático.",
+      "back": "Hardware"
+    },
+    {
+      "id": 4,
+      "front": "Conjunto de programas e instrucciones que permiten realizar tareas mediante un sistema informático.",
+      "back": "Software"
+    },
+    {
+      "id": 5,
+      "front": "Software de bajo nivel almacenado normalmente en memoria no volátil que controla el funcionamiento básico de un dispositivo.",
+      "back": "Firmware"
+    },
+    {
+      "id": 6,
+      "front": "Unidad mínima de información digital que puede adoptar dos valores posibles, cero o uno.",
+      "back": "Bit"
+    },
+    {
+      "id": 7,
+      "front": "Unidad de información digital formada por ocho bits y utilizada habitualmente para direccionar memoria.",
+      "back": "Byte"
+    },
+    {
+      "id": 8,
+      "front": "Unidad de información equivalente a cuatro bits, utilizada para representar un dígito hexadecimal.",
+      "back": "Nibble"
+    },
+    {
+      "id": 9,
+      "front": "Unidad binaria de almacenamiento que equivale exactamente a 1024 bytes según la convención IEC.",
+      "back": "KiB"
+    },
+    {
+      "id": 10,
+      "front": "Unidad decimal de almacenamiento que equivale exactamente a mil bytes según el Sistema Internacional.",
+      "back": "kB"
+    },
+    {
+      "id": 11,
+      "front": "Sistema de numeración posicional que utiliza dos símbolos y potencias de dos para representar valores.",
+      "back": "Binario"
+    },
+    {
+      "id": 12,
+      "front": "Sistema de numeración posicional que emplea dieciséis símbolos, del cero al nueve y de la A a la F.",
+      "back": "Hexadecimal"
+    },
+    {
+      "id": 13,
+      "front": "Representación de enteros con signo que permite obtener el negativo invirtiendo los bits y sumando una unidad.",
+      "back": "Complemento a dos"
+    },
+    {
+      "id": 14,
+      "front": "Representación de enteros con signo que utiliza un bit para indicar el signo y los restantes para expresar el valor absoluto.",
+      "back": "Signo y magnitud"
+    },
+    {
+      "id": 15,
+      "front": "Código que representa cada dígito decimal de un número por separado mediante cuatro bits.",
+      "back": "BCD"
+    },
+    {
+      "id": 16,
+      "front": "Código binario en el que dos valores consecutivos difieren en un único bit, útil en sensores de posición.",
+      "back": "Código Gray"
+    },
+    {
+      "id": 17,
+      "front": "Orden de almacenamiento de un dato multibyte en el que el byte menos significativo ocupa la dirección más baja.",
+      "back": "Little-endian"
+    },
+    {
+      "id": 18,
+      "front": "Orden de almacenamiento de un dato multibyte en el que el byte más significativo ocupa la dirección más baja.",
+      "back": "Big-endian"
+    },
+    {
+      "id": 19,
+      "front": "Estándar que define los formatos y reglas de operación habituales de los números en coma flotante.",
+      "back": "IEEE 754"
+    },
+    {
+      "id": 20,
+      "front": "Formato de coma flotante de precisión simple que utiliza 32 bits, distribuidos en signo, exponente y fracción.",
+      "back": "Binary32"
+    },
+    {
+      "id": 21,
+      "front": "Código de caracteres originalmente de siete bits que representa 128 valores, incluidos caracteres de control.",
+      "back": "ASCII"
+    },
+    {
+      "id": 22,
+      "front": "Estándar universal que asigna puntos de código a caracteres de múltiples sistemas de escritura.",
+      "back": "Unicode"
+    },
+    {
+      "id": 23,
+      "front": "Codificación de Unicode de longitud variable entre uno y cuatro bytes que conserva la compatibilidad con ASCII.",
+      "back": "UTF-8"
+    },
+    {
+      "id": 24,
+      "front": "Codificación de Unicode que utiliza una o dos unidades de código de 16 bits para representar un carácter.",
+      "back": "UTF-16"
+    },
+    {
+      "id": 25,
+      "front": "Codificación histórica de caracteres de ocho bits utilizada especialmente en sistemas centrales de IBM.",
+      "back": "EBCDIC"
+    },
+    {
+      "id": 26,
+      "front": "Modelo aditivo de color que combina intensidades de rojo, verde y azul para representar colores en pantallas.",
+      "back": "RGB"
+    },
+    {
+      "id": 27,
+      "front": "Modelo sustractivo de color que combina cian, magenta, amarillo y negro, utilizado habitualmente en impresión.",
+      "back": "CMYK"
+    },
+    {
+      "id": 28,
+      "front": "Proceso que convierte una señal analógica en valores discretos obtenidos a intervalos temporales determinados.",
+      "back": "Muestreo"
+    },
+    {
+      "id": 29,
+      "front": "Proceso que asigna a cada muestra de una señal uno de los valores discretos disponibles para su representación digital.",
+      "back": "Cuantificación"
+    },
+    {
+      "id": 30,
+      "front": "Representación de audio digital mediante muestras cuantificadas de amplitud, sin que necesariamente exista compresión.",
+      "back": "PCM"
+    },
+    {
+      "id": 31,
+      "front": "Operación lógica cuyo resultado es verdadero únicamente cuando todos sus operandos son verdaderos.",
+      "back": "AND"
+    },
+    {
+      "id": 32,
+      "front": "Operación lógica cuyo resultado es verdadero cuando al menos uno de sus operandos es verdadero.",
+      "back": "OR"
+    },
+    {
+      "id": 33,
+      "front": "Operación lógica unaria que invierte el valor de verdad de su único operando.",
+      "back": "NOT"
+    },
+    {
+      "id": 34,
+      "front": "Operación lógica binaria que produce un resultado verdadero únicamente si sus dos operandos son diferentes.",
+      "back": "XOR"
+    },
+    {
+      "id": 35,
+      "front": "Puerta lógica universal cuyo resultado corresponde a la negación de una conjunción lógica.",
+      "back": "NAND"
+    },
+    {
+      "id": 36,
+      "front": "Puerta lógica universal cuyo resultado corresponde a la negación de una disyunción lógica.",
+      "back": "NOR"
+    },
+    {
+      "id": 37,
+      "front": "Modalidad de comunicación que permite transmitir información en un único sentido sin posibilidad de respuesta por el mismo canal.",
+      "back": "Simplex"
+    },
+    {
+      "id": 38,
+      "front": "Modalidad de comunicación bidireccional que permite transmitir en ambos sentidos, pero no simultáneamente.",
+      "back": "Half-duplex"
+    },
+    {
+      "id": 39,
+      "front": "Modalidad de comunicación que permite transmitir información simultáneamente en ambos sentidos de una conexión.",
+      "back": "Full-duplex"
+    },
+    {
+      "id": 40,
+      "front": "Tiempo transcurrido entre el inicio de una operación de comunicación y la recepción o respuesta correspondiente.",
+      "back": "Latencia"
+    },
+    {
+      "id": 41,
+      "front": "Técnica de detección de errores que añade un bit para mantener par o impar el número total de unos transmitidos.",
+      "back": "Bit de paridad"
+    },
+    {
+      "id": 42,
+      "front": "Mecanismo de detección de errores que calcula un resto mediante división polinómica sobre los datos transmitidos.",
+      "back": "CRC"
+    },
+    {
+      "id": 43,
+      "front": "Código de corrección de errores que emplea bits redundantes para identificar la posición de determinados bits erróneos.",
+      "back": "Código Hamming"
+    },
+    {
+      "id": 44,
+      "front": "Sistema de información que registra y procesa las operaciones rutinarias de una organización, como ventas o cobros.",
+      "back": "TPS"
+    },
+    {
+      "id": 45,
+      "front": "Sistema de información que proporciona informes periódicos y resumidos para apoyar las tareas de gestión administrativa.",
+      "back": "MIS"
+    },
+    {
+      "id": 46,
+      "front": "Sistema de información que utiliza datos y modelos analíticos para apoyar decisiones no completamente estructuradas.",
+      "back": "DSS"
+    },
+    {
+      "id": 47,
+      "front": "Sistema integrado de gestión que reúne procesos empresariales como compras, producción, contabilidad y recursos humanos.",
+      "back": "ERP"
+    },
+    {
+      "id": 48,
+      "front": "Sistema de información destinado a gestionar las relaciones, interacciones y procesos comerciales con los clientes.",
+      "back": "CRM"
+    },
+    {
+      "id": 49,
+      "front": "Arquitectura de ordenador en la que las instrucciones y los datos comparten una memoria y un espacio de almacenamiento.",
+      "back": "Arquitectura de von Neumann"
+    },
+    {
+      "id": 50,
+      "front": "Arquitectura de ordenador que mantiene memorias o vías de acceso diferenciadas para instrucciones y datos.",
+      "back": "Arquitectura Harvard"
+    },
+    {
+      "id": 51,
+      "front": "Componente del procesador que ejecuta operaciones aritméticas y lógicas sobre datos binarios.",
+      "back": "ALU"
+    },
+    {
+      "id": 52,
+      "front": "Componente del procesador que interpreta instrucciones y coordina las señales necesarias para su ejecución.",
+      "back": "Unidad de control"
+    },
+    {
+      "id": 53,
+      "front": "Unidad del procesador especializada en operaciones aritméticas con números en coma flotante.",
+      "back": "FPU"
+    },
+    {
+      "id": 54,
+      "front": "Registro del procesador que conserva la dirección de la siguiente instrucción que debe buscarse.",
+      "back": "Contador de programa (PC)"
+    },
+    {
+      "id": 55,
+      "front": "Registro que contiene la instrucción que está siendo interpretada o ejecutada por el procesador.",
+      "back": "Registro de instrucción (IR)"
+    },
+    {
+      "id": 56,
+      "front": "Registro que conserva la dirección de memoria que se desea leer o escribir durante una operación de acceso.",
+      "back": "MAR"
+    },
+    {
+      "id": 57,
+      "front": "Registro que contiene temporalmente el dato leído de memoria o el que va a escribirse en ella.",
+      "back": "MDR"
+    },
+    {
+      "id": 58,
+      "front": "Registro del procesador que mantiene la dirección utilizada para gestionar la cima de la pila de ejecución.",
+      "back": "Puntero de pila (SP)"
+    },
+    {
+      "id": 59,
+      "front": "Especificación que define instrucciones, registros y modos de direccionamiento visibles para el software de un procesador.",
+      "back": "ISA"
+    },
+    {
+      "id": 60,
+      "front": "Familia de arquitecturas de instrucciones caracterizada por operaciones relativamente simples y habitualmente de formato regular.",
+      "back": "RISC"
+    },
+    {
+      "id": 61,
+      "front": "Familia de arquitecturas de instrucciones que admite operaciones complejas y, a menudo, instrucciones de longitud variable.",
+      "back": "CISC"
+    },
+    {
+      "id": 62,
+      "front": "Técnica de ejecución que divide el procesamiento de instrucciones en etapas superpuestas para aumentar el rendimiento.",
+      "back": "Pipeline"
+    },
+    {
+      "id": 63,
+      "front": "Técnica de microarquitectura que permite emitir o ejecutar más de una instrucción por ciclo mediante varias unidades funcionales.",
+      "back": "Ejecución superescalar"
+    },
+    {
+      "id": 64,
+      "front": "Categoría de Flynn en la que una misma instrucción opera simultáneamente sobre varios elementos de datos.",
+      "back": "SIMD"
+    },
+    {
+      "id": 65,
+      "front": "Categoría de Flynn en la que varias secuencias de instrucciones trabajan sobre diferentes secuencias de datos.",
+      "back": "MIMD"
+    },
+    {
+      "id": 66,
+      "front": "Principio de comportamiento de programas según el cual es probable volver a utilizar pronto un dato o instrucción recientemente accedido.",
+      "back": "Localidad temporal"
+    },
+    {
+      "id": 67,
+      "front": "Principio de comportamiento de programas según el cual es probable acceder a direcciones próximas a otra recientemente utilizada.",
+      "back": "Localidad espacial"
+    },
+    {
+      "id": 68,
+      "front": "Memoria de alta velocidad situada entre el procesador y la memoria principal para reducir el tiempo medio de acceso.",
+      "back": "Memoria caché"
+    },
+    {
+      "id": 69,
+      "front": "Política de escritura de caché que actualiza la memoria de nivel inferior inmediatamente al escribir un dato en caché.",
+      "back": "Write-through"
+    },
+    {
+      "id": 70,
+      "front": "Política de escritura de caché que aplaza la actualización del nivel inferior hasta que resulta necesario escribir el bloque modificado.",
+      "back": "Write-back"
+    },
+    {
+      "id": 71,
+      "front": "Componente que traduce direcciones virtuales en físicas y aplica mecanismos de protección de memoria.",
+      "back": "MMU"
+    },
+    {
+      "id": 72,
+      "front": "Caché especializada que almacena traducciones recientes de direcciones virtuales a físicas para acelerar los accesos a memoria.",
+      "back": "TLB"
+    },
+    {
+      "id": 73,
+      "front": "Mecanismo que permite a un proceso utilizar un espacio de direcciones virtual independiente de la disposición física de la memoria.",
+      "back": "Memoria virtual"
+    },
+    {
+      "id": 74,
+      "front": "Mecanismo que permite transferir datos entre un dispositivo y la memoria principal sin que la CPU copie individualmente cada dato.",
+      "back": "DMA"
+    },
+    {
+      "id": 75,
+      "front": "Señal o evento que solicita al procesador suspender temporalmente su ejecución ordinaria para atender una condición determinada.",
+      "back": "Interrupción"
+    },
+    {
+      "id": 76,
+      "front": "Técnica de entrada y salida que consiste en consultar repetidamente el estado de un dispositivo para saber si necesita atención.",
+      "back": "Polling"
+    },
+    {
+      "id": 77,
+      "front": "Placa de circuito impreso principal que interconecta el procesador, la memoria y otros componentes de un ordenador.",
+      "back": "Placa base"
+    },
+    {
+      "id": 78,
+      "front": "Componente de la plataforma Intel que concentra muchas funciones de entrada y salida anteriormente repartidas en el chipset.",
+      "back": "PCH"
+    },
+    {
+      "id": 79,
+      "front": "Conjunto de componentes de procesamiento, controladores e interfaces integrados en un único circuito integrado.",
+      "back": "SoC"
+    },
+    {
+      "id": 80,
+      "front": "Factor de forma de placa base de 305 por 244 milímetros muy extendido en ordenadores de sobremesa.",
+      "back": "ATX"
+    },
+    {
+      "id": 81,
+      "front": "Tipo de memoria volátil que utiliza biestables para almacenar bits sin necesidad de refresco periódico mientras recibe alimentación.",
+      "back": "SRAM"
+    },
+    {
+      "id": 82,
+      "front": "Tipo de memoria volátil que almacena bits mediante condensadores y requiere refrescar periódicamente su contenido.",
+      "back": "DRAM"
+    },
+    {
+      "id": 83,
+      "front": "Familia de memorias síncronas que realiza transferencias de datos en ambos flancos de la señal de reloj.",
+      "back": "DDR SDRAM"
+    },
+    {
+      "id": 84,
+      "front": "Formato de módulo de memoria de tamaño reducido utilizado habitualmente en ordenadores portátiles.",
+      "back": "SO-DIMM"
+    },
+    {
+      "id": 85,
+      "front": "Memoria que incorpora mecanismos para detectar y corregir determinados errores en los bits almacenados.",
+      "back": "Memoria ECC"
+    },
+    {
+      "id": 86,
+      "front": "Memoria no volátil reprogramable eléctricamente que permite borrar y escribir información por bloques.",
+      "back": "Memoria flash"
+    },
+    {
+      "id": 87,
+      "front": "Interfaz de expansión interna de alta velocidad basada en enlaces serie punto a punto y organizados en carriles.",
+      "back": "PCI Express (PCIe)"
+    },
+    {
+      "id": 88,
+      "front": "Protocolo de almacenamiento diseñado para unidades de estado sólido conectadas normalmente a través de PCI Express.",
+      "back": "NVMe"
+    },
+    {
+      "id": 89,
+      "front": "Interfaz serie utilizada para conectar unidades de almacenamiento como discos duros y determinadas unidades de estado sólido.",
+      "back": "SATA"
+    },
+    {
+      "id": 90,
+      "front": "Formato de conector y módulo compacto utilizado para instalar unidades de almacenamiento y otros dispositivos en placas base.",
+      "back": "M.2"
+    },
+    {
+      "id": 91,
+      "front": "Componente que transforma la corriente alterna de la red eléctrica en las tensiones continuas que necesitan los componentes del ordenador.",
+      "back": "Fuente de alimentación (PSU)"
+    },
+    {
+      "id": 92,
+      "front": "Certificación que clasifica la eficiencia energética de fuentes de alimentación bajo determinadas condiciones de carga.",
+      "back": "80 PLUS"
+    },
+    {
+      "id": 93,
+      "front": "Material aplicado entre el procesador y el disipador para reducir la resistencia térmica causada por las irregularidades de contacto.",
+      "back": "Pasta térmica"
+    },
+    {
+      "id": 94,
+      "front": "Mecanismo de protección que reduce automáticamente el rendimiento o la frecuencia de funcionamiento cuando se alcanzan límites térmicos.",
+      "back": "Thermal throttling"
+    },
+    {
+      "id": 95,
+      "front": "Firmware tradicional que inicializa el hardware del ordenador y proporciona servicios básicos durante la secuencia de arranque.",
+      "back": "BIOS"
+    },
+    {
+      "id": 96,
+      "front": "Interfaz moderna de firmware que define el entorno de arranque y permite ejecutar aplicaciones y gestores de arranque antes del sistema operativo.",
+      "back": "UEFI"
+    },
+    {
+      "id": 97,
+      "front": "Comprobación de diagnóstico inicial que realiza el firmware al encender un equipo para verificar sus componentes esenciales.",
+      "back": "POST"
+    },
+    {
+      "id": 98,
+      "front": "Mecanismo de UEFI que verifica las firmas de los componentes de arranque conforme a las claves y políticas de confianza configuradas.",
+      "back": "Secure Boot"
+    },
+    {
+      "id": 99,
+      "front": "Componente criptográfico que protege claves y permite realizar mediciones de integridad asociadas al arranque y a otras operaciones de seguridad.",
+      "back": "TPM"
+    },
+    {
+      "id": 100,
+      "front": "Esquema moderno de particionado de discos asociado habitualmente al arranque UEFI y que utiliza identificadores globalmente únicos.",
+      "back": "GPT"
+    }
+  ]
+}
