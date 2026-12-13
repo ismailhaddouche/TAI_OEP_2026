@@ -194,8 +194,8 @@
     },
     {
       "id": 39,
-      "front": "Estructura de control que ejecuta instrucciones en el orden en que aparecen sin bifurcaciones ni repeticiones adicionales.",
-      "back": "Secuencia"
+      "front": "Programa que transforma código fuente de un lenguaje de alto nivel en código fuente de otro lenguaje de nivel de abstracción similar.",
+      "back": "Transpilador"
     },
     {
       "id": 40,
@@ -239,18 +239,18 @@
     },
     {
       "id": 48,
-      "front": "Variable utilizada para registrar cuántas veces ha ocurrido una operación o se ha repetido una iteración.",
-      "back": "Contador"
+      "front": "Tipo primitivo de Java que representa enteros con signo de 64 bits, a diferencia del tipo int de 32 bits.",
+      "back": "long"
     },
     {
       "id": 49,
-      "front": "Variable que conserva un resultado parcial al combinar sucesivamente los valores procesados durante un recorrido.",
-      "back": "Acumulador"
+      "front": "Tipo primitivo de Java que representa enteros con signo de 8 bits, con rango comprendido entre −128 y 127.",
+      "back": "byte"
     },
     {
       "id": 50,
-      "front": "Valor especial que indica el fin de una secuencia de entradas y permite terminar un bucle sin conocer de antemano su longitud.",
-      "back": "Centinela"
+      "front": "Tipo primitivo de Java que representa enteros con signo de 16 bits, con rango comprendido entre −32768 y 32767.",
+      "back": "short"
     },
     {
       "id": 51,
@@ -324,8 +324,8 @@
     },
     {
       "id": 65,
-      "front": "Período durante la ejecución del programa en el que existe un objeto o ubicación de almacenamiento determinada.",
-      "back": "Tiempo de vida"
+      "front": "Tipo primitivo de Java que representa números en coma flotante IEEE 754 de precisión simple y 32 bits.",
+      "back": "float"
     },
     {
       "id": 66,
@@ -434,13 +434,13 @@
     },
     {
       "id": 87,
-      "front": "Método de Java de la interfaz Map que permite recuperar el valor asociado a una clave o devolver null si no existe una asociación aplicable.",
-      "back": "get"
+      "front": "Paquete de la biblioteca estándar de Java que proporciona clases para flujos de entrada y salida, archivos y serialización.",
+      "back": "java.io"
     },
     {
       "id": 88,
-      "front": "Método de la interfaz List de Java que devuelve el número de elementos presentes actualmente en una colección.",
-      "back": "size"
+      "front": "Paquete de Java que contiene clases para comunicaciones por red, direcciones IP y sockets.",
+      "back": "java.net"
     },
     {
       "id": 89,
@@ -499,8 +499,8 @@
     },
     {
       "id": 100,
-      "front": "Notación que describe una cota superior asintótica del coste temporal o espacial de un algoritmo en función del tamaño de sus entradas.",
-      "back": "Big O"
+      "front": "Paquete de Java que contiene las API de búferes y canales para operaciones de entrada y salida.",
+      "back": "java.nio"
     }
   ]
 }
