@@ -1,0 +1,506 @@
+{
+  "id": "III.6",
+  "title": "Arquitectura de sistemas cliente/servidor y multicapas: componentes y operación. Arquitecturas de servicios web y protocolos asociados.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Arquitectura distribuida donde un proceso solicita servicios y otro atiende las peticiones mediante una interfaz de comunicación.",
+      "back": "Cliente/servidor"
+    },
+    {
+      "id": 2,
+      "front": "Tipo de cliente que delega la mayor parte del procesamiento de negocio y almacenamiento en un servidor remoto.",
+      "back": "Cliente ligero"
+    },
+    {
+      "id": 3,
+      "front": "Tipo de cliente que ejecuta una parte significativa de la lógica y el procesamiento localmente.",
+      "back": "Cliente pesado"
+    },
+    {
+      "id": 4,
+      "front": "Organización de software en unidades lógicas con responsabilidades diferenciadas, independientemente de dónde se ejecuten.",
+      "back": "Arquitectura en capas"
+    },
+    {
+      "id": 5,
+      "front": "División física de una aplicación entre distintos procesos, equipos o entornos de ejecución.",
+      "back": "Arquitectura multinivel"
+    },
+    {
+      "id": 6,
+      "front": "Capa que gestiona la interacción con el usuario y la representación de los datos recibidos.",
+      "back": "Presentación"
+    },
+    {
+      "id": 7,
+      "front": "Capa que aplica las reglas y operaciones propias del dominio de una aplicación.",
+      "back": "Lógica de negocio"
+    },
+    {
+      "id": 8,
+      "front": "Capa que encapsula operaciones de acceso, almacenamiento y recuperación de información persistente.",
+      "back": "Acceso a datos"
+    },
+    {
+      "id": 9,
+      "front": "Patrón arquitectónico que separa la representación de los datos, las vistas y el control de las interacciones.",
+      "back": "MVC"
+    },
+    {
+      "id": 10,
+      "front": "Patrón que proporciona una interfaz para acceder a entidades persistentes ocultando detalles del almacenamiento.",
+      "back": "Repository"
+    },
+    {
+      "id": 11,
+      "front": "Software intermedio que facilita la comunicación y coordinación entre aplicaciones o componentes distribuidos.",
+      "back": "Middleware"
+    },
+    {
+      "id": 12,
+      "front": "Extremo de comunicación utilizado por un programa para enviar y recibir datos a través de una conexión de red.",
+      "back": "Socket"
+    },
+    {
+      "id": 13,
+      "front": "Mecanismo que permite invocar procedimientos ejecutados en otro proceso o equipo como operaciones remotas.",
+      "back": "RPC"
+    },
+    {
+      "id": 14,
+      "front": "Tecnología Java que permite invocar métodos de objetos remotos mediante interfaces y mecanismos de comunicación propios.",
+      "back": "RMI"
+    },
+    {
+      "id": 15,
+      "front": "Estándar de OMG para la interoperabilidad de objetos distribuidos implementados en distintos lenguajes y plataformas.",
+      "back": "CORBA"
+    },
+    {
+      "id": 16,
+      "front": "Lenguaje que describe contratos de interfaces remotas independientemente de su implementación concreta.",
+      "back": "IDL"
+    },
+    {
+      "id": 17,
+      "front": "Modelo de comunicación donde el solicitante espera la respuesta antes de continuar la operación dependiente.",
+      "back": "Comunicación síncrona"
+    },
+    {
+      "id": 18,
+      "front": "Modelo de comunicación donde emisor y receptor no necesitan completar su interacción simultáneamente.",
+      "back": "Comunicación asíncrona"
+    },
+    {
+      "id": 19,
+      "front": "Estructura de mensajería que permite conservar mensajes pendientes hasta que un consumidor los procesa.",
+      "back": "Cola de mensajes"
+    },
+    {
+      "id": 20,
+      "front": "Modelo de mensajería donde productores publican eventos en temas y los consumidores interesados reciben las publicaciones.",
+      "back": "Publicación/suscripción"
+    },
+    {
+      "id": 21,
+      "front": "Estilo arquitectónico que organiza funcionalidades reutilizables mediante servicios con contratos definidos y acoplamiento reducido.",
+      "back": "SOA"
+    },
+    {
+      "id": 22,
+      "front": "Infraestructura de integración que facilita encaminamiento, transformación y mediación de mensajes entre servicios empresariales.",
+      "back": "ESB"
+    },
+    {
+      "id": 23,
+      "front": "Modelo de coordinación en el que un componente central controla el orden de las operaciones de varios servicios.",
+      "back": "Orquestación"
+    },
+    {
+      "id": 24,
+      "front": "Modelo de coordinación distribuida en el que los servicios reaccionan a eventos sin un coordinador central del flujo.",
+      "back": "Coreografía"
+    },
+    {
+      "id": 25,
+      "front": "Arquitectura que estructura una aplicación como servicios independientes, desplegables y organizados alrededor de capacidades de negocio.",
+      "back": "Microservicios"
+    },
+    {
+      "id": 26,
+      "front": "Arquitectura que reúne la funcionalidad de una aplicación en una unidad de despliegue principal.",
+      "back": "Monolito"
+    },
+    {
+      "id": 27,
+      "front": "Componente que actúa como punto de entrada para clientes de APIs y puede aplicar autenticación, encaminamiento y límites de uso.",
+      "back": "API Gateway"
+    },
+    {
+      "id": 28,
+      "front": "Patrón de resiliencia que interrumpe temporalmente las llamadas a un servicio que acumula fallos para evitar su propagación.",
+      "back": "Circuit Breaker"
+    },
+    {
+      "id": 29,
+      "front": "Patrón de resiliencia que aísla recursos o grupos de operaciones para que un fallo no agote los recursos de todo el sistema.",
+      "back": "Bulkhead"
+    },
+    {
+      "id": 30,
+      "front": "Patrón que coordina transacciones locales distribuidas y utiliza acciones compensatorias cuando una etapa no puede completarse.",
+      "back": "Saga"
+    },
+    {
+      "id": 31,
+      "front": "Identificador de recursos que puede representar un nombre, una localización o ambos mediante una sintaxis normalizada.",
+      "back": "URI"
+    },
+    {
+      "id": 32,
+      "front": "Tipo de identificador que especifica una localización y un mecanismo de acceso a un recurso.",
+      "back": "URL"
+    },
+    {
+      "id": 33,
+      "front": "Protocolo de aplicación basado en peticiones y respuestas utilizado para transferir recursos en la web.",
+      "back": "HTTP"
+    },
+    {
+      "id": 34,
+      "front": "Método HTTP seguro e idempotente destinado a recuperar una representación de un recurso.",
+      "back": "GET"
+    },
+    {
+      "id": 35,
+      "front": "Método HTTP que recupera las cabeceras que corresponderían a GET sin incluir el cuerpo de respuesta.",
+      "back": "HEAD"
+    },
+    {
+      "id": 36,
+      "front": "Método HTTP que solicita procesar una representación según la semántica del recurso y se utiliza habitualmente para crear registros.",
+      "back": "POST"
+    },
+    {
+      "id": 37,
+      "front": "Método HTTP idempotente que solicita crear o reemplazar el estado de un recurso identificado por la URI.",
+      "back": "PUT"
+    },
+    {
+      "id": 38,
+      "front": "Método HTTP utilizado para aplicar modificaciones parciales a un recurso según un documento de cambios.",
+      "back": "PATCH"
+    },
+    {
+      "id": 39,
+      "front": "Método HTTP idempotente que solicita eliminar la asociación entre una URI y su funcionalidad actual.",
+      "back": "DELETE"
+    },
+    {
+      "id": 40,
+      "front": "Método HTTP que permite consultar las opciones de comunicación disponibles para un recurso o servidor.",
+      "back": "OPTIONS"
+    },
+    {
+      "id": 41,
+      "front": "Código HTTP de éxito que indica que la petición se ha procesado correctamente de forma general.",
+      "back": "200 OK"
+    },
+    {
+      "id": 42,
+      "front": "Código HTTP que indica que la petición ha creado uno o varios recursos.",
+      "back": "201 Created"
+    },
+    {
+      "id": 43,
+      "front": "Código HTTP que indica que la petición ha sido aceptada para su procesamiento, pero este todavía no ha finalizado.",
+      "back": "202 Accepted"
+    },
+    {
+      "id": 44,
+      "front": "Código HTTP de éxito que indica que no se incluye contenido en el cuerpo de la respuesta.",
+      "back": "204 No Content"
+    },
+    {
+      "id": 45,
+      "front": "Código HTTP que indica que el recurso solicitado tiene una nueva localización permanente.",
+      "back": "301 Moved Permanently"
+    },
+    {
+      "id": 46,
+      "front": "Código HTTP que permite reutilizar una representación almacenada en caché porque no ha sido modificada.",
+      "back": "304 Not Modified"
+    },
+    {
+      "id": 47,
+      "front": "Código HTTP que indica que el servidor no puede procesar la petición debido a un error atribuible al cliente.",
+      "back": "400 Bad Request"
+    },
+    {
+      "id": 48,
+      "front": "Código HTTP que indica que la petición carece de credenciales de autenticación válidas para el recurso solicitado.",
+      "back": "401 Unauthorized"
+    },
+    {
+      "id": 49,
+      "front": "Código HTTP que indica que el servidor comprende la petición, pero se niega a satisfacerla.",
+      "back": "403 Forbidden"
+    },
+    {
+      "id": 50,
+      "front": "Código HTTP que indica que el servidor no encuentra una representación actual del recurso solicitado.",
+      "back": "404 Not Found"
+    },
+    {
+      "id": 51,
+      "front": "Código HTTP que indica un conflicto entre la petición y el estado actual del recurso.",
+      "back": "409 Conflict"
+    },
+    {
+      "id": 52,
+      "front": "Código HTTP que indica que se ha superado el límite permitido de peticiones en un período determinado.",
+      "back": "429 Too Many Requests"
+    },
+    {
+      "id": 53,
+      "front": "Código HTTP que indica que una condición inesperada del servidor ha impedido completar la petición.",
+      "back": "500 Internal Server Error"
+    },
+    {
+      "id": 54,
+      "front": "Código HTTP que indica que un servidor intermediario recibió una respuesta no válida de un servidor situado aguas arriba.",
+      "back": "502 Bad Gateway"
+    },
+    {
+      "id": 55,
+      "front": "Código HTTP que indica que el servidor no está disponible temporalmente, por ejemplo por mantenimiento o sobrecarga.",
+      "back": "503 Service Unavailable"
+    },
+    {
+      "id": 56,
+      "front": "Cabecera HTTP que indica el tipo de medio de los datos incluidos en el cuerpo del mensaje.",
+      "back": "Content-Type"
+    },
+    {
+      "id": 57,
+      "front": "Cabecera HTTP mediante la que un cliente indica los tipos de contenido que puede aceptar en la respuesta.",
+      "back": "Accept"
+    },
+    {
+      "id": 58,
+      "front": "Cabecera HTTP que identifica una versión concreta de una representación para facilitar la validación de caché.",
+      "back": "ETag"
+    },
+    {
+      "id": 59,
+      "front": "Cabecera HTTP que permite condicionar una petición al valor de una etiqueta de entidad previamente conocida.",
+      "back": "If-None-Match"
+    },
+    {
+      "id": 60,
+      "front": "Versión de HTTP que utiliza tramas binarias y multiplexa varios flujos sobre una misma conexión TCP.",
+      "back": "HTTP/2"
+    },
+    {
+      "id": 61,
+      "front": "Versión de HTTP que utiliza QUIC como protocolo de transporte en lugar de TCP directamente.",
+      "back": "HTTP/3"
+    },
+    {
+      "id": 62,
+      "front": "Protocolo de mensajería estructurada basado en XML que define un sobre, cabeceras y cuerpo para intercambiar información.",
+      "back": "SOAP"
+    },
+    {
+      "id": 63,
+      "front": "Elemento raíz de un mensaje SOAP que delimita el documento y contiene el cuerpo y las cabeceras opcionales.",
+      "back": "Envelope"
+    },
+    {
+      "id": 64,
+      "front": "Elemento SOAP opcional destinado a información adicional de procesamiento, seguridad o direccionamiento.",
+      "back": "Header"
+    },
+    {
+      "id": 65,
+      "front": "Elemento obligatorio de SOAP que contiene los datos principales del mensaje intercambiado.",
+      "back": "Body"
+    },
+    {
+      "id": 66,
+      "front": "Elemento SOAP utilizado para representar errores producidos durante el procesamiento de un mensaje.",
+      "back": "Fault"
+    },
+    {
+      "id": 67,
+      "front": "Mecanismo que optimiza la transmisión de datos binarios en mensajes SOAP utilizando adjuntos MIME.",
+      "back": "MTOM"
+    },
+    {
+      "id": 68,
+      "front": "Lenguaje basado en XML que describe operaciones, mensajes, enlaces y puntos de acceso de servicios web.",
+      "back": "WSDL"
+    },
+    {
+      "id": 69,
+      "front": "Especificación que define un modelo de registro y descubrimiento de servicios web y sus proveedores.",
+      "back": "UDDI"
+    },
+    {
+      "id": 70,
+      "front": "Especificación WS-* que permite proteger mensajes SOAP mediante mecanismos como firmas, cifrado y tokens.",
+      "back": "WS-Security"
+    },
+    {
+      "id": 71,
+      "front": "Especificación WS-* que proporciona información de direccionamiento independiente del transporte utilizado para los mensajes.",
+      "back": "WS-Addressing"
+    },
+    {
+      "id": 72,
+      "front": "Especificación WS-* destinada a mejorar las garantías de entrega de mensajes entre servicios web.",
+      "back": "WS-ReliableMessaging"
+    },
+    {
+      "id": 73,
+      "front": "Estilo arquitectónico de sistemas distribuidos que utiliza recursos, representaciones e interfaces uniformes, definido por Roy Fielding.",
+      "back": "REST"
+    },
+    {
+      "id": 74,
+      "front": "Restricción REST según la cual cada petición contiene la información necesaria para procesarla sin depender del estado de sesión del servidor.",
+      "back": "Stateless"
+    },
+    {
+      "id": 75,
+      "front": "Restricción REST que permite a un cliente descubrir acciones disponibles mediante enlaces presentes en las representaciones recibidas.",
+      "back": "HATEOAS"
+    },
+    {
+      "id": 76,
+      "front": "Propiedad de una operación cuyo efecto previsto sobre el servidor es el mismo al repetirla que al ejecutarla una vez.",
+      "back": "Idempotencia"
+    },
+    {
+      "id": 77,
+      "front": "Especificación que permite describir contratos de APIs HTTP de forma estructurada mediante documentos JSON o YAML.",
+      "back": "OpenAPI"
+    },
+    {
+      "id": 78,
+      "front": "Conjunto de herramientas para documentar, visualizar y generar componentes a partir de descripciones de APIs OpenAPI.",
+      "back": "Swagger"
+    },
+    {
+      "id": 79,
+      "front": "Formato normalizado que representa modificaciones parciales de un documento JSON mediante operaciones como add, remove y replace.",
+      "back": "JSON Patch"
+    },
+    {
+      "id": 80,
+      "front": "Formato normalizado que permite describir cambios sobre un documento JSON mediante una estructura similar al documento final.",
+      "back": "JSON Merge Patch"
+    },
+    {
+      "id": 81,
+      "front": "Framework de llamadas a procedimientos remotos que utiliza normalmente HTTP/2 y mensajes Protocol Buffers.",
+      "back": "gRPC"
+    },
+    {
+      "id": 82,
+      "front": "Formato de serialización binaria con esquemas definidos habitualmente en archivos con extensión .proto.",
+      "back": "Protocol Buffers"
+    },
+    {
+      "id": 83,
+      "front": "Lenguaje de consultas para APIs que permite al cliente especificar los campos que desea obtener según un esquema tipado.",
+      "back": "GraphQL"
+    },
+    {
+      "id": 84,
+      "front": "Tipo de operación GraphQL utilizado para solicitar información sin expresar una modificación del estado de los datos.",
+      "back": "Query"
+    },
+    {
+      "id": 85,
+      "front": "Tipo de operación GraphQL utilizado para solicitar cambios en el estado de los datos del sistema.",
+      "back": "Mutation"
+    },
+    {
+      "id": 86,
+      "front": "Protocolo que permite establecer un canal persistente de comunicación bidireccional entre navegador y servidor.",
+      "back": "WebSocket"
+    },
+    {
+      "id": 87,
+      "front": "Tecnología web que permite a un servidor enviar eventos de texto unidireccionales a un cliente mediante una conexión HTTP persistente.",
+      "back": "Server-Sent Events (SSE)"
+    },
+    {
+      "id": 88,
+      "front": "Técnica donde el cliente mantiene una petición abierta hasta recibir nuevos datos o alcanzar un tiempo límite y después repite la petición.",
+      "back": "Long polling"
+    },
+    {
+      "id": 89,
+      "front": "Protocolo de mensajería ligero basado en publicación y suscripción, frecuente en dispositivos IoT.",
+      "back": "MQTT"
+    },
+    {
+      "id": 90,
+      "front": "Protocolo de seguridad de transporte utilizado para proteger la confidencialidad, integridad y autenticidad de las conexiones HTTPS.",
+      "back": "TLS"
+    },
+    {
+      "id": 91,
+      "front": "Marco de autorización que permite conceder acceso limitado a recursos mediante tokens sin entregar las credenciales del usuario a la aplicación cliente.",
+      "back": "OAuth 2.0"
+    },
+    {
+      "id": 92,
+      "front": "Protocolo de identidad construido sobre OAuth 2.0 que añade autenticación mediante tokens de identidad y otros mecanismos.",
+      "back": "OpenID Connect (OIDC)"
+    },
+    {
+      "id": 93,
+      "front": "Formato compacto de token que representa declaraciones mediante una estructura JSON y puede protegerse mediante firma o cifrado.",
+      "back": "JWT"
+    },
+    {
+      "id": 94,
+      "front": "Estándar que define la representación y protección mediante firma digital o MAC de contenido JSON.",
+      "back": "JWS"
+    },
+    {
+      "id": 95,
+      "front": "Estándar que define una representación cifrada de contenido mediante estructuras de datos JSON.",
+      "back": "JWE"
+    },
+    {
+      "id": 96,
+      "front": "Mecanismo de seguridad del navegador que permite a un servidor autorizar peticiones realizadas desde orígenes diferentes.",
+      "back": "CORS"
+    },
+    {
+      "id": 97,
+      "front": "Técnica que limita la cantidad de solicitudes que puede realizar un cliente en un intervalo para proteger los recursos del servicio.",
+      "back": "Rate limiting"
+    },
+    {
+      "id": 98,
+      "front": "Componente que distribuye las peticiones entre varias instancias de un servicio para mejorar capacidad y disponibilidad.",
+      "back": "Balanceador de carga"
+    },
+    {
+      "id": 99,
+      "front": "Técnica de observabilidad que permite seguir el recorrido de una petición a través de múltiples servicios correlacionando sus operaciones.",
+      "back": "Trazabilidad distribuida"
+    },
+    {
+      "id": 100,
+      "front": "Herramienta de línea de comandos que permite realizar peticiones HTTP y probar servicios web desde una terminal.",
+      "back": "curl"
+    }
+  ]
+}
