@@ -9,7 +9,7 @@
     },
     {
       "id": 2,
-      "front": "Repositorio que contiene la totalidad de la copia de trabajo y del historial disponible en el equipo de un desarrollador.",
+      "front": "Repositorio Git almacenado en el equipo de un desarrollador que conserva objetos y referencias del historial descargado, incluso si es una copia superficial.",
       "back": "Repositorio local"
     },
     {
@@ -19,8 +19,8 @@
     },
     {
       "id": 4,
-      "front": "Repositorio único que agrupa el código fuente de múltiples proyectos, servicios o módulos relacionados de una organización.",
-      "back": "Monorepo"
+      "front": "Comando Git que informa del estado del árbol de trabajo, el área de preparación y la rama actual sin modificar sus archivos.",
+      "back": "git status"
     },
     {
       "id": 5,
@@ -134,8 +134,8 @@
     },
     {
       "id": 27,
-      "front": "Proceso de desarrollo iterativo e incremental cuya estructura incluye inicio, elaboración, construcción y transición.",
-      "back": "Proceso Unificado (UP)"
+      "front": "Evento de Scrum en el que el equipo establece por qué es valioso el Sprint, qué puede completarse y cómo se realizará el trabajo seleccionado.",
+      "back": "Sprint Planning"
     },
     {
       "id": 28,
@@ -219,8 +219,8 @@
     },
     {
       "id": 44,
-      "front": "Indicador y restricción de Kanban que limita la cantidad de elementos de trabajo iniciados pero todavía no completados.",
-      "back": "Work in Progress (WIP)"
+      "front": "Restricción de Kanban que limita el número de elementos de trabajo iniciados y aún no completados en una etapa o sistema.",
+      "back": "Límite WIP"
     },
     {
       "id": 45,
@@ -264,7 +264,7 @@
     },
     {
       "id": 53,
-      "front": "Servidor de automatización de código abierto extensible mediante plugins que permite definir pipelines en archivos Jenkinsfile.",
+      "front": "Servidor de automatización de código abierto extensible mediante plugins que permite definir pipelines declarativos o mediante scripts Groovy.",
       "back": "Jenkins"
     },
     {
@@ -284,8 +284,8 @@
     },
     {
       "id": 57,
-      "front": "Artefacto de ejecución que se conserva al finalizar un trabajo de CI, como un paquete generado, un informe o un binario compilado.",
-      "back": "Build artifact"
+      "front": "Archivo generado durante un trabajo de integración continua y conservado para su descarga, distribución o uso en etapas posteriores.",
+      "back": "Artefacto de CI"
     },
     {
       "id": 58,
@@ -424,7 +424,7 @@
     },
     {
       "id": 85,
-      "front": "Referencia simbólica de Git que apunta habitualmente a la rama actualmente activa y permite identificar el commit actual.",
+      "front": "Referencia simbólica de Git que suele apuntar a la rama activa, pero también puede apuntar directamente a un commit en estado detached.",
       "back": "HEAD"
     },
     {
