@@ -1,0 +1,506 @@
+{
+  "id": "I.1",
+  "title": "La Constitución Española de 1978. Derechos y deberes fundamentales. Su garantía y suspensión. La Corona: funciones constitucionales del Rey.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Norma suprema del ordenamiento jurídico español a la que quedan sujetos los ciudadanos y los poderes públicos.",
+      "back": "Constitución Española"
+    },
+    {
+      "id": 2,
+      "front": "Ley que abrió el proceso constituyente durante la Transición española.",
+      "back": "Ley 1/1977, para la Reforma Política"
+    },
+    {
+      "id": 3,
+      "front": "Fecha en que las Cortes Generales aprobaron el texto definitivo de la Constitución de 1978.",
+      "back": "31 de octubre de 1978"
+    },
+    {
+      "id": 4,
+      "front": "Fecha en que el pueblo español ratificó la Constitución mediante referéndum.",
+      "back": "6 de diciembre de 1978"
+    },
+    {
+      "id": 5,
+      "front": "Fecha en que Juan Carlos I sancionó y promulgó la Constitución.",
+      "back": "27 de diciembre de 1978"
+    },
+    {
+      "id": 6,
+      "front": "Fecha de publicación en el BOE y de entrada en vigor de la Constitución Española.",
+      "back": "29 de diciembre de 1978"
+    },
+    {
+      "id": 7,
+      "front": "Número de artículos que integran la Constitución Española.",
+      "back": "169"
+    },
+    {
+      "id": 8,
+      "front": "Número de títulos de la Constitución si se incluye el preliminar.",
+      "back": "11"
+    },
+    {
+      "id": 9,
+      "front": "Parte de la Constitución que comprende el título preliminar y el título I, relativos a principios y derechos.",
+      "back": "Parte dogmática"
+    },
+    {
+      "id": 10,
+      "front": "Parte de la Constitución comprendida entre los títulos II y IX que regula las instituciones del Estado.",
+      "back": "Parte orgánica"
+    },
+    {
+      "id": 11,
+      "front": "Título de la Constitución que regula los procedimientos de reforma constitucional.",
+      "back": "Título X"
+    },
+    {
+      "id": 12,
+      "front": "Título de la Constitución que regula los derechos y deberes fundamentales.",
+      "back": "Título I"
+    },
+    {
+      "id": 13,
+      "front": "Título constitucional que comprende los artículos 56 a 65.",
+      "back": "Título II (Corona)"
+    },
+    {
+      "id": 14,
+      "front": "Capítulo del título I que recoge los principios rectores de la política social y económica.",
+      "back": "Capítulo III"
+    },
+    {
+      "id": 15,
+      "front": "Sección del capítulo II del título I que comprende los artículos 15 a 29.",
+      "back": "Sección 1.ª"
+    },
+    {
+      "id": 16,
+      "front": "Precepto constitucional que regula el procedimiento ordinario de reforma.",
+      "back": "Artículo 167 CE"
+    },
+    {
+      "id": 17,
+      "front": "Precepto constitucional que regula la revisión total o la reforma de las partes especialmente protegidas.",
+      "back": "Artículo 168 CE"
+    },
+    {
+      "id": 18,
+      "front": "Mayoría exigida en cada Cámara como regla general para aprobar una reforma constitucional ordinaria.",
+      "back": "Tres quintos"
+    },
+    {
+      "id": 19,
+      "front": "Mayoría exigida inicialmente en cada Cámara para aprobar el principio de una reforma constitucional agravada.",
+      "back": "Dos tercios"
+    },
+    {
+      "id": 20,
+      "front": "Fracción de miembros de cualquiera de las Cámaras que puede solicitar referéndum en una reforma constitucional ordinaria.",
+      "back": "Una décima parte"
+    },
+    {
+      "id": 21,
+      "front": "Plazo para solicitar el referéndum tras la aprobación parlamentaria de una reforma constitucional ordinaria.",
+      "back": "15 días"
+    },
+    {
+      "id": 22,
+      "front": "Año de la reforma constitucional que extendió el sufragio municipal de los extranjeros al sufragio pasivo.",
+      "back": "1992"
+    },
+    {
+      "id": 23,
+      "front": "Precepto constitucional reformado para incorporar el sufragio pasivo de los extranjeros en elecciones municipales.",
+      "back": "Artículo 13.2 CE"
+    },
+    {
+      "id": 24,
+      "front": "Precepto constitucional reformado en 2011 para consagrar la estabilidad presupuestaria.",
+      "back": "Artículo 135 CE"
+    },
+    {
+      "id": 25,
+      "front": "Precepto constitucional reformado en 2024 para actualizar la regulación relativa a las personas con discapacidad.",
+      "back": "Artículo 49 CE"
+    },
+    {
+      "id": 26,
+      "front": "Precepto constitucional reformado en 2026 para establecer circunscripciones senatoriales separadas para Ibiza y Formentera.",
+      "back": "Artículo 69.3 CE"
+    },
+    {
+      "id": 27,
+      "front": "Forma política del Estado español según el título preliminar de la Constitución.",
+      "back": "Monarquía parlamentaria"
+    },
+    {
+      "id": 28,
+      "front": "Modelo de Estado en el que se constituye España conforme al artículo 1.1 de la Constitución.",
+      "back": "Estado social y democrático de Derecho"
+    },
+    {
+      "id": 29,
+      "front": "Titular de la soberanía nacional del que emanan los poderes del Estado.",
+      "back": "Pueblo español"
+    },
+    {
+      "id": 30,
+      "front": "Precepto que consagra la indisoluble unidad de la Nación y reconoce el derecho a la autonomía de nacionalidades y regiones.",
+      "back": "Artículo 2 CE"
+    },
+    {
+      "id": 31,
+      "front": "Lengua española oficial del Estado cuyo conocimiento es un deber y cuyo uso constituye un derecho.",
+      "back": "Castellano"
+    },
+    {
+      "id": 32,
+      "front": "Capital del Estado establecida en el título preliminar de la Constitución.",
+      "back": "Madrid"
+    },
+    {
+      "id": 33,
+      "front": "Organizaciones que expresan el pluralismo político y son instrumento fundamental de participación política.",
+      "back": "Partidos políticos"
+    },
+    {
+      "id": 34,
+      "front": "Instituciones que garantizan la soberanía e independencia de España y defienden su integridad territorial y ordenamiento constitucional.",
+      "back": "Fuerzas Armadas"
+    },
+    {
+      "id": 35,
+      "front": "Precepto que obliga a los poderes públicos a promover que la libertad y la igualdad sean reales y efectivas.",
+      "back": "Artículo 9.2 CE"
+    },
+    {
+      "id": 36,
+      "front": "Precepto que garantiza la legalidad, la jerarquía normativa y la seguridad jurídica, entre otros principios.",
+      "back": "Artículo 9.3 CE"
+    },
+    {
+      "id": 37,
+      "front": "Fundamento del orden político y de la paz social vinculado al libre desarrollo de la personalidad y a los derechos inviolables.",
+      "back": "Dignidad de la persona"
+    },
+    {
+      "id": 38,
+      "front": "Declaración internacional conforme a la cual deben interpretarse las normas relativas a los derechos fundamentales, junto con los tratados ratificados.",
+      "back": "Declaración Universal de Derechos Humanos"
+    },
+    {
+      "id": 39,
+      "front": "Edad a la que los españoles alcanzan la mayoría de edad constitucional.",
+      "back": "18 años"
+    },
+    {
+      "id": 40,
+      "front": "Precepto constitucional que establece la igualdad ante la ley y prohíbe la discriminación por condiciones personales o sociales.",
+      "back": "Artículo 14 CE"
+    },
+    {
+      "id": 41,
+      "front": "Derecho fundamental que protege la existencia y la integridad física y moral frente a la tortura y los tratos degradantes.",
+      "back": "Derecho a la vida y a la integridad física y moral"
+    },
+    {
+      "id": 42,
+      "front": "Libertad fundamental que impide obligar a una persona a declarar sobre su ideología, religión o creencias.",
+      "back": "Libertad ideológica, religiosa y de culto"
+    },
+    {
+      "id": 43,
+      "front": "Precepto que reconoce el derecho a la libertad y a la seguridad personal y regula las garantías de la detención.",
+      "back": "Artículo 17 CE"
+    },
+    {
+      "id": 44,
+      "front": "Duración máxima constitucional de la detención preventiva antes de liberar al detenido o ponerlo a disposición judicial.",
+      "back": "72 horas"
+    },
+    {
+      "id": 45,
+      "front": "Procedimiento que permite obtener la inmediata puesta a disposición judicial de una persona detenida ilegalmente.",
+      "back": "Habeas corpus"
+    },
+    {
+      "id": 46,
+      "front": "Derecho que impide entrar o registrar un domicilio sin consentimiento o resolución judicial, salvo flagrante delito.",
+      "back": "Inviolabilidad del domicilio"
+    },
+    {
+      "id": 47,
+      "front": "Garantía constitucional de las comunicaciones postales, telegráficas y telefónicas, salvo resolución judicial.",
+      "back": "Secreto de las comunicaciones"
+    },
+    {
+      "id": 48,
+      "front": "Derecho fundamental que permite elegir libremente residencia y circular por el territorio nacional.",
+      "back": "Libertad de residencia y circulación"
+    },
+    {
+      "id": 49,
+      "front": "Derecho que permite expresar y difundir libremente pensamientos, ideas y opiniones por cualquier medio de reproducción.",
+      "back": "Libertad de expresión"
+    },
+    {
+      "id": 50,
+      "front": "Control previo de las publicaciones que la Constitución prohíbe en el ejercicio de las libertades del artículo 20.",
+      "back": "Censura previa"
+    },
+    {
+      "id": 51,
+      "front": "Derecho cuyo ejercicio pacífico y sin armas no necesita autorización previa.",
+      "back": "Derecho de reunión"
+    },
+    {
+      "id": 52,
+      "front": "Derecho que permite crear organizaciones con fines lícitos y que prohíbe las secretas y las de carácter paramilitar.",
+      "back": "Derecho de asociación"
+    },
+    {
+      "id": 53,
+      "front": "Precepto que reconoce la participación en asuntos públicos y el acceso a funciones y cargos públicos en condiciones de igualdad.",
+      "back": "Artículo 23 CE"
+    },
+    {
+      "id": 54,
+      "front": "Derecho fundamental que garantiza acudir a jueces y tribunales sin que pueda producirse indefensión.",
+      "back": "Tutela judicial efectiva"
+    },
+    {
+      "id": 55,
+      "front": "Garantía procesal que impide considerar culpable a una persona antes de que exista prueba de cargo suficiente.",
+      "back": "Presunción de inocencia"
+    },
+    {
+      "id": 56,
+      "front": "Principio que impide condenar o sancionar por hechos que no fueran infracción conforme a la legislación vigente cuando se produjeron.",
+      "back": "Principio de legalidad sancionadora"
+    },
+    {
+      "id": 57,
+      "front": "Finalidad constitucional de las penas privativas de libertad y las medidas de seguridad.",
+      "back": "Reeducación y reinserción social"
+    },
+    {
+      "id": 58,
+      "front": "Tribunales prohibidos en el ámbito de la Administración civil y de las organizaciones profesionales.",
+      "back": "Tribunales de honor"
+    },
+    {
+      "id": 59,
+      "front": "Derecho reconocido en el artículo 27 que obliga a los poderes públicos a garantizar la enseñanza básica obligatoria y gratuita.",
+      "back": "Derecho a la educación"
+    },
+    {
+      "id": 60,
+      "front": "Derecho fundamental de los trabajadores a constituir sindicatos y afiliarse libremente a ellos.",
+      "back": "Libertad sindical"
+    },
+    {
+      "id": 61,
+      "front": "Derecho de los trabajadores reconocido para la defensa de sus intereses mediante la interrupción colectiva del trabajo.",
+      "back": "Derecho de huelga"
+    },
+    {
+      "id": 62,
+      "front": "Derecho que permite dirigir solicitudes por escrito a los poderes públicos de forma individual o colectiva.",
+      "back": "Derecho de petición"
+    },
+    {
+      "id": 63,
+      "front": "Derecho reconocido en el artículo 30.2 respecto de las obligaciones militares de los españoles.",
+      "back": "Objeción de conciencia"
+    },
+    {
+      "id": 64,
+      "front": "Principios en que debe inspirarse un sistema tributario justo según el artículo 31.1 de la Constitución.",
+      "back": "Igualdad y progresividad"
+    },
+    {
+      "id": 65,
+      "front": "Derecho constitucional que admite la privación de bienes por causa justificada de utilidad pública o interés social con indemnización.",
+      "back": "Derecho a la propiedad privada"
+    },
+    {
+      "id": 66,
+      "front": "Derecho reconocido para el cumplimiento de fines de interés general conforme a la ley.",
+      "back": "Derecho de fundación"
+    },
+    {
+      "id": 67,
+      "front": "Derecho constitucional que comprende la libre elección de profesión u oficio y una remuneración suficiente.",
+      "back": "Derecho al trabajo"
+    },
+    {
+      "id": 68,
+      "front": "Libertad reconocida por la Constitución en el marco de la economía de mercado.",
+      "back": "Libertad de empresa"
+    },
+    {
+      "id": 69,
+      "front": "Principios constitucionales del capítulo III del título I que informan la legislación positiva, la práctica judicial y la actuación de los poderes públicos.",
+      "back": "Principios rectores de la política social y económica"
+    },
+    {
+      "id": 70,
+      "front": "Precepto constitucional que reconoce el derecho a la protección de la salud.",
+      "back": "Artículo 43 CE"
+    },
+    {
+      "id": 71,
+      "front": "Precepto que reconoce el derecho a disfrutar de un medio ambiente adecuado y el deber de conservarlo.",
+      "back": "Artículo 45 CE"
+    },
+    {
+      "id": 72,
+      "front": "Precepto que reconoce el derecho a disfrutar de una vivienda digna y adecuada.",
+      "back": "Artículo 47 CE"
+    },
+    {
+      "id": 73,
+      "front": "Precepto constitucional que determina los distintos niveles de garantía de los derechos y libertades del título I.",
+      "back": "Artículo 53 CE"
+    },
+    {
+      "id": 74,
+      "front": "Tipo de ley necesario para desarrollar directamente los derechos fundamentales y libertades públicas de la sección 1.ª del capítulo II.",
+      "back": "Ley orgánica"
+    },
+    {
+      "id": 75,
+      "front": "Procedimiento ante los tribunales ordinarios para tutelar el artículo 14 y los derechos de la sección 1.ª del capítulo II del título I.",
+      "back": "Procedimiento preferente y sumario"
+    },
+    {
+      "id": 76,
+      "front": "Recurso ante el Tribunal Constitucional para proteger determinados derechos fundamentales frente a vulneraciones de los poderes públicos.",
+      "back": "Recurso de amparo"
+    },
+    {
+      "id": 77,
+      "front": "Alto comisionado de las Cortes Generales que defiende los derechos del título I y supervisa la actividad de la Administración.",
+      "back": "Defensor del Pueblo"
+    },
+    {
+      "id": 78,
+      "front": "Precepto constitucional que regula la suspensión general e individual de determinados derechos fundamentales.",
+      "back": "Artículo 55 CE"
+    },
+    {
+      "id": 79,
+      "front": "Estado excepcional que declara el Gobierno mediante decreto por un plazo inicial máximo de quince días.",
+      "back": "Estado de alarma"
+    },
+    {
+      "id": 80,
+      "front": "Estado excepcional que declara el Gobierno mediante decreto previa autorización del Congreso por un máximo inicial de treinta días.",
+      "back": "Estado de excepción"
+    },
+    {
+      "id": 81,
+      "front": "Estado excepcional que declara el Congreso por mayoría absoluta a propuesta exclusiva del Gobierno.",
+      "back": "Estado de sitio"
+    },
+    {
+      "id": 82,
+      "front": "Precepto constitucional que regula los estados de alarma, excepción y sitio.",
+      "back": "Artículo 116 CE"
+    },
+    {
+      "id": 83,
+      "front": "Órgano que debe autorizar la prórroga del estado de alarma.",
+      "back": "Congreso de los Diputados"
+    },
+    {
+      "id": 84,
+      "front": "Jefatura del Estado que simboliza su unidad y permanencia y arbitra y modera el funcionamiento regular de las instituciones.",
+      "back": "Rey"
+    },
+    {
+      "id": 85,
+      "front": "Garantía constitucional de la persona del Rey que determina que no está sujeta a responsabilidad.",
+      "back": "Inviolabilidad y ausencia de responsabilidad"
+    },
+    {
+      "id": 86,
+      "front": "Acto que traslada la responsabilidad de los actos del Rey a quien los suscribe en los términos constitucionales.",
+      "back": "Refrendo"
+    },
+    {
+      "id": 87,
+      "front": "Precepto que establece el orden sucesorio hereditario de la Corona y sus reglas de preferencia.",
+      "back": "Artículo 57 CE"
+    },
+    {
+      "id": 88,
+      "front": "Dignidad que corresponde al heredero de la Corona desde el hecho que origina su llamamiento.",
+      "back": "Príncipe o Princesa de Asturias"
+    },
+    {
+      "id": 89,
+      "front": "Norma necesaria para resolver las abdicaciones, renuncias y dudas de hecho o de derecho en el orden de sucesión a la Corona.",
+      "back": "Ley orgánica"
+    },
+    {
+      "id": 90,
+      "front": "Institución que ejerce las funciones constitucionales en nombre del Rey durante su minoría de edad o inhabilitación reconocida.",
+      "back": "Regencia"
+    },
+    {
+      "id": 91,
+      "front": "Número de personas que pueden integrar la Regencia nombrada por las Cortes cuando no haya persona legitimada para ejercerla.",
+      "back": "Una, tres o cinco"
+    },
+    {
+      "id": 92,
+      "front": "Persona nombrada por el Rey difunto en su testamento para cuidar del Rey menor, si es mayor de edad y española de nacimiento.",
+      "back": "Tutor testamentario"
+    },
+    {
+      "id": 93,
+      "front": "Órgano ante el que el Rey presta juramento al ser proclamado.",
+      "back": "Cortes Generales"
+    },
+    {
+      "id": 94,
+      "front": "Función del Rey que supone formalizar las leyes aprobadas por las Cortes y ordenar su publicación.",
+      "back": "Sancionar y promulgar las leyes"
+    },
+    {
+      "id": 95,
+      "front": "Plazo constitucional del Rey para sancionar las leyes aprobadas por las Cortes Generales.",
+      "back": "15 días"
+    },
+    {
+      "id": 96,
+      "front": "Autoridad que refrenda la propuesta y nombramiento del presidente del Gobierno y la disolución prevista en el artículo 99.",
+      "back": "Presidente del Congreso de los Diputados"
+    },
+    {
+      "id": 97,
+      "front": "Acto de gracia que la Constitución atribuye al Rey conforme a la ley, sin poder autorizar indultos generales.",
+      "back": "Derecho de gracia"
+    },
+    {
+      "id": 98,
+      "front": "Mando de las Fuerzas Armadas que corresponde constitucionalmente al Rey.",
+      "back": "Mando supremo"
+    },
+    {
+      "id": 99,
+      "front": "Asignación que el Rey recibe de los Presupuestos del Estado para el sostenimiento de su Familia y Casa y distribuye libremente.",
+      "back": "Cantidad global"
+    },
+    {
+      "id": 100,
+      "front": "Facultad del Rey de designar sin refrendo a los integrantes civiles y militares de su Casa.",
+      "back": "Nombramiento y relevo libre"
+    }
+  ]
+}
