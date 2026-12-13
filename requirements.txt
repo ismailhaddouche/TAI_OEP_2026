@@ -1,4 +1,4 @@
-# Dependencias Python de los cuatro generadores PDF.
+# Dependencias Python de los cinco generadores PDF.
 playwright
 pymupdf==1.26.6
 reportlab==4.4.9
