@@ -1,0 +1,506 @@
+{
+  "id": "III.2",
+  "title": "Lenguajes de programación. Representación de tipos de datos. Operadores. Instrucciones condicionales. Bucles y recursividad. Procedimientos, funciones y parámetros. Vectores y registros. Estructura de un programa.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Secuencia finita de instrucciones precisas que transforma unos datos de entrada en resultados para resolver un problema determinado.",
+      "back": "Algoritmo"
+    },
+    {
+      "id": 2,
+      "front": "Conjunto de instrucciones expresadas en un lenguaje formal que pueden ejecutarse directa o indirectamente en un ordenador.",
+      "back": "Programa"
+    },
+    {
+      "id": 3,
+      "front": "Conjunto de reglas que determinan la forma válida de escribir las instrucciones y expresiones de un lenguaje de programación.",
+      "back": "Sintaxis"
+    },
+    {
+      "id": 4,
+      "front": "Conjunto de reglas que determina el significado y comportamiento de las construcciones de un lenguaje de programación.",
+      "back": "Semántica"
+    },
+    {
+      "id": 5,
+      "front": "Paradigma que describe la resolución de un problema mediante instrucciones que modifican el estado del programa.",
+      "back": "Programación imperativa"
+    },
+    {
+      "id": 6,
+      "front": "Paradigma que expresa el resultado deseado sin especificar necesariamente la secuencia exacta de pasos para obtenerlo.",
+      "back": "Programación declarativa"
+    },
+    {
+      "id": 7,
+      "front": "Paradigma que construye programas mediante evaluación y composición de funciones, favoreciendo la inmutabilidad de los datos.",
+      "back": "Programación funcional"
+    },
+    {
+      "id": 8,
+      "front": "Programa que traduce código fuente a otro lenguaje o representación antes de su ejecución.",
+      "back": "Compilador"
+    },
+    {
+      "id": 9,
+      "front": "Programa que ejecuta instrucciones de otro lenguaje a partir de su representación fuente o intermedia sin exigir un ejecutable nativo previo.",
+      "back": "Intérprete"
+    },
+    {
+      "id": 10,
+      "front": "Representación intermedia de instrucciones destinada a ser ejecutada o traducida por una máquina virtual, como la generada por el compilador Java.",
+      "back": "Bytecode"
+    },
+    {
+      "id": 11,
+      "front": "Máquina virtual que ejecuta los archivos de clases de Java y proporciona servicios como gestión de memoria y verificación del código.",
+      "back": "JVM"
+    },
+    {
+      "id": 12,
+      "front": "Entorno de ejecución de .NET que administra código intermedio, excepciones, tipos y recolección de memoria.",
+      "back": "CLR"
+    },
+    {
+      "id": 13,
+      "front": "Técnica de compilación que traduce código a instrucciones nativas durante la ejecución del programa.",
+      "back": "JIT"
+    },
+    {
+      "id": 14,
+      "front": "Técnica que traduce el código a instrucciones nativas antes de la ejecución efectiva del programa.",
+      "back": "AOT"
+    },
+    {
+      "id": 15,
+      "front": "Identificador asociado a un espacio o valor de almacenamiento cuyo contenido puede cambiar durante la ejecución de un programa.",
+      "back": "Variable"
+    },
+    {
+      "id": 16,
+      "front": "Identificador cuyo valor permanece inalterado una vez establecido, conforme a las reglas del lenguaje utilizado.",
+      "back": "Constante"
+    },
+    {
+      "id": 17,
+      "front": "Tipo de dato que representa exclusivamente los dos valores lógicos verdadero y falso.",
+      "back": "Booleano"
+    },
+    {
+      "id": 18,
+      "front": "Tipo de dato entero con signo de 32 bits definido por Java y C# con un intervalo de valores de menos dos elevado a 31 hasta dos elevado a 31 menos uno.",
+      "back": "int"
+    },
+    {
+      "id": 19,
+      "front": "Tipo primitivo de Java que representa una unidad de código UTF-16 sin signo de 16 bits.",
+      "back": "char"
+    },
+    {
+      "id": 20,
+      "front": "Tipo numérico de coma flotante de 64 bits que proporciona habitualmente precisión doble según IEEE 754.",
+      "back": "double"
+    },
+    {
+      "id": 21,
+      "front": "Sistema de tipos que comprueba la compatibilidad de las operaciones con los tipos de datos principalmente antes de ejecutar el programa.",
+      "back": "Tipado estático"
+    },
+    {
+      "id": 22,
+      "front": "Sistema de tipos en el que los tipos de los valores se determinan y comprueban principalmente durante la ejecución del programa.",
+      "back": "Tipado dinámico"
+    },
+    {
+      "id": 23,
+      "front": "Conversión automática entre tipos de datos realizada por el lenguaje sin exigir una operación de conversión explícita del programador.",
+      "back": "Conversión implícita"
+    },
+    {
+      "id": 24,
+      "front": "Operación explícita que convierte o interpreta un valor como perteneciente a otro tipo, según las reglas del lenguaje.",
+      "back": "Casting"
+    },
+    {
+      "id": 25,
+      "front": "Conversión automática de un valor de tipo primitivo Java en un objeto de su clase envoltorio correspondiente.",
+      "back": "Autoboxing"
+    },
+    {
+      "id": 26,
+      "front": "Conversión automática de un objeto envoltorio de Java a su valor de tipo primitivo correspondiente.",
+      "back": "Unboxing"
+    },
+    {
+      "id": 27,
+      "front": "Operador que calcula el resto de la división entera o el resto de otra operación numérica según las reglas del lenguaje.",
+      "back": "%"
+    },
+    {
+      "id": 28,
+      "front": "Operador que aumenta en una unidad el valor de una variable numérica y puede utilizarse como prefijo o sufijo en Java y C#.",
+      "back": "++"
+    },
+    {
+      "id": 29,
+      "front": "Variante del operador de incremento que devuelve el valor anterior de la variable como resultado de la expresión antes de incrementarla.",
+      "back": "Postincremento (i++)"
+    },
+    {
+      "id": 30,
+      "front": "Operador lógico de Java y C# que devuelve verdadero si ambos operandos son verdaderos y evita evaluar el segundo si el primero es falso.",
+      "back": "&&"
+    },
+    {
+      "id": 31,
+      "front": "Operador lógico de Java y C# que devuelve verdadero si al menos un operando es verdadero y evita evaluar el segundo si el primero es verdadero.",
+      "back": "Operador OR condicional (doble barra vertical)"
+    },
+    {
+      "id": 32,
+      "front": "Operador unario de Java y C# que invierte el valor lógico de una expresión booleana.",
+      "back": "!"
+    },
+    {
+      "id": 33,
+      "front": "Evaluación que omite el segundo operando de una expresión lógica cuando el valor del primero basta para determinar el resultado.",
+      "back": "Cortocircuito"
+    },
+    {
+      "id": 34,
+      "front": "Regla que determina qué operadores se agrupan antes cuando varios aparecen en una expresión sin paréntesis.",
+      "back": "Precedencia"
+    },
+    {
+      "id": 35,
+      "front": "Regla que determina cómo se agrupan operadores de igual precedencia, normalmente de izquierda a derecha o de derecha a izquierda.",
+      "back": "Asociatividad"
+    },
+    {
+      "id": 36,
+      "front": "Operador bit a bit que produce un uno en cada posición donde los bits de los dos operandos son diferentes.",
+      "back": "XOR (^)"
+    },
+    {
+      "id": 37,
+      "front": "Operador bit a bit de Java y C# que desplaza los bits hacia la izquierda introduciendo ceros en las posiciones liberadas.",
+      "back": "Desplazamiento izquierdo (doble menor que)"
+    },
+    {
+      "id": 38,
+      "front": "Operador que permite seleccionar uno de dos valores mediante una condición booleana y se escribe con los símbolos interrogación y dos puntos.",
+      "back": "Operador ternario"
+    },
+    {
+      "id": 39,
+      "front": "Estructura de control que ejecuta instrucciones en el orden en que aparecen sin bifurcaciones ni repeticiones adicionales.",
+      "back": "Secuencia"
+    },
+    {
+      "id": 40,
+      "front": "Estructura de control que permite ejecutar un conjunto de instrucciones únicamente cuando se cumple una condición booleana.",
+      "back": "if"
+    },
+    {
+      "id": 41,
+      "front": "Cláusula de una instrucción condicional que permite ejecutar un bloque alternativo cuando la condición evaluada resulta falsa.",
+      "back": "else"
+    },
+    {
+      "id": 42,
+      "front": "Estructura de selección múltiple que permite elegir entre varios casos a partir de una expresión o patrón de selección.",
+      "back": "switch"
+    },
+    {
+      "id": 43,
+      "front": "Bucle que comprueba la condición de continuación antes de ejecutar su cuerpo y puede realizar cero iteraciones.",
+      "back": "while"
+    },
+    {
+      "id": 44,
+      "front": "Bucle de Java y C# que ejecuta su cuerpo al menos una vez y comprueba la condición de continuación después de cada iteración.",
+      "back": "do-while"
+    },
+    {
+      "id": 45,
+      "front": "Bucle que agrupa habitualmente una inicialización, una condición y una operación de actualización para controlar las iteraciones.",
+      "back": "for"
+    },
+    {
+      "id": 46,
+      "front": "Estructura de Java que permite recorrer directamente los elementos de un array o de un objeto Iterable mediante dos puntos en su cabecera.",
+      "back": "Enhanced for"
+    },
+    {
+      "id": 47,
+      "front": "Palabra reservada de C# que permite recorrer los elementos de una colección compatible sin gestionar manualmente sus índices.",
+      "back": "foreach"
+    },
+    {
+      "id": 48,
+      "front": "Variable utilizada para registrar cuántas veces ha ocurrido una operación o se ha repetido una iteración.",
+      "back": "Contador"
+    },
+    {
+      "id": 49,
+      "front": "Variable que conserva un resultado parcial al combinar sucesivamente los valores procesados durante un recorrido.",
+      "back": "Acumulador"
+    },
+    {
+      "id": 50,
+      "front": "Valor especial que indica el fin de una secuencia de entradas y permite terminar un bucle sin conocer de antemano su longitud.",
+      "back": "Centinela"
+    },
+    {
+      "id": 51,
+      "front": "Instrucción de control que termina inmediatamente el bucle o bloque de selección correspondiente sin esperar a su finalización ordinaria.",
+      "back": "break"
+    },
+    {
+      "id": 52,
+      "front": "Instrucción de control que omite el resto del cuerpo de la iteración actual y continúa con la siguiente comprobación o iteración del bucle.",
+      "back": "continue"
+    },
+    {
+      "id": 53,
+      "front": "Técnica de programación que divide un programa en unidades reutilizables con responsabilidades concretas y definidas.",
+      "back": "Modularidad"
+    },
+    {
+      "id": 54,
+      "front": "Subprograma que realiza una serie de operaciones y que conceptualmente no devuelve un resultado directamente a la expresión que lo invoca.",
+      "back": "Procedimiento"
+    },
+    {
+      "id": 55,
+      "front": "Subprograma que recibe opcionalmente argumentos y devuelve un resultado a quien lo invoca.",
+      "back": "Función"
+    },
+    {
+      "id": 56,
+      "front": "Palabra reservada de Java y C# que indica que un método no devuelve un valor al código que lo invoca.",
+      "back": "void"
+    },
+    {
+      "id": 57,
+      "front": "Instrucción que finaliza la ejecución de un subprograma y, cuando corresponde, entrega un valor al código que lo invocó.",
+      "back": "return"
+    },
+    {
+      "id": 58,
+      "front": "Identificador declarado en la definición de un subprograma que permite recibir un valor o referencia durante su invocación.",
+      "back": "Parámetro formal"
+    },
+    {
+      "id": 59,
+      "front": "Expresión o valor que se proporciona efectivamente a un subprograma en una llamada concreta.",
+      "back": "Argumento"
+    },
+    {
+      "id": 60,
+      "front": "Mecanismo de paso de parámetros que inicializa el parámetro formal con una copia del valor proporcionado por el código llamante.",
+      "back": "Paso por valor"
+    },
+    {
+      "id": 61,
+      "front": "Mecanismo de paso de parámetros que permite al subprograma acceder a la variable original del código llamante y modificarla directamente.",
+      "back": "Paso por referencia"
+    },
+    {
+      "id": 62,
+      "front": "Palabra reservada de C# que permite pasar por referencia una variable previamente inicializada para que el método pueda leerla y modificarla.",
+      "back": "ref"
+    },
+    {
+      "id": 63,
+      "front": "Palabra reservada de C# que permite transmitir una variable por referencia sin exigir que esté inicializada antes de la llamada, obligando al método a asignarla.",
+      "back": "out"
+    },
+    {
+      "id": 64,
+      "front": "Región del código fuente dentro de la cual un identificador puede utilizarse conforme a las reglas de visibilidad del lenguaje.",
+      "back": "Ámbito (scope)"
+    },
+    {
+      "id": 65,
+      "front": "Período durante la ejecución del programa en el que existe un objeto o ubicación de almacenamiento determinada.",
+      "back": "Tiempo de vida"
+    },
+    {
+      "id": 66,
+      "front": "Estructura de memoria que mantiene los contextos de invocaciones activas de subprogramas y permite recuperar sus direcciones de retorno.",
+      "back": "Pila de llamadas"
+    },
+    {
+      "id": 67,
+      "front": "Técnica en la que un subprograma se llama a sí mismo directa o indirectamente para resolver instancias más pequeñas de un problema.",
+      "back": "Recursividad"
+    },
+    {
+      "id": 68,
+      "front": "Condición de una definición recursiva que permite obtener un resultado sin efectuar una llamada recursiva adicional.",
+      "back": "Caso base"
+    },
+    {
+      "id": 69,
+      "front": "Tipo de recursividad en el que la llamada recursiva constituye la última operación que debe realizar la función antes de devolver su resultado.",
+      "back": "Recursividad de cola"
+    },
+    {
+      "id": 70,
+      "front": "Error que puede producirse cuando una sucesión de llamadas anidadas consume todo el espacio de memoria disponible para la pila de ejecución.",
+      "back": "Desbordamiento de pila (stack overflow)"
+    },
+    {
+      "id": 71,
+      "front": "Estructura de datos que almacena una secuencia indexada de elementos de un mismo tipo, con longitud fija en Java una vez creada.",
+      "back": "Array"
+    },
+    {
+      "id": 72,
+      "front": "Propiedad de los arrays de Java que indica el número de elementos que pueden almacenarse en ellos.",
+      "back": "length"
+    },
+    {
+      "id": 73,
+      "front": "Propiedad de los arrays de C# que devuelve el número total de elementos de todas sus dimensiones.",
+      "back": "Length"
+    },
+    {
+      "id": 74,
+      "front": "Posición numérica que permite acceder a un elemento concreto de un array y que comienza en cero en Java y C#.",
+      "back": "Índice"
+    },
+    {
+      "id": 75,
+      "front": "Excepción de Java que se produce al intentar acceder a una posición de un array situada fuera de su intervalo de índices válidos.",
+      "back": "ArrayIndexOutOfBoundsException"
+    },
+    {
+      "id": 76,
+      "front": "Clase de la biblioteca estándar de Java que proporciona métodos estáticos para ordenar, buscar y manipular arrays.",
+      "back": "java.util.Arrays"
+    },
+    {
+      "id": 77,
+      "front": "Implementación de lista redimensionable de Java basada en un array interno cuyo tamaño se ajusta cuando resulta necesario.",
+      "back": "ArrayList"
+    },
+    {
+      "id": 78,
+      "front": "Colección genérica redimensionable de C# que permite almacenar elementos de un tipo determinado con acceso mediante índice.",
+      "back": "List<T>"
+    },
+    {
+      "id": 79,
+      "front": "Estructura bidimensional de datos cuyos elementos se localizan mediante índices de fila y columna.",
+      "back": "Matriz"
+    },
+    {
+      "id": 80,
+      "front": "Estructura compuesta que agrupa varios campos relacionados que pueden pertenecer a tipos de datos diferentes.",
+      "back": "Registro"
+    },
+    {
+      "id": 81,
+      "front": "Palabra reservada de C y C# utilizada para definir un tipo compuesto con campos y, en C#, también otros miembros permitidos.",
+      "back": "struct"
+    },
+    {
+      "id": 82,
+      "front": "Tipo especial de Java destinado a representar agregados de datos y que genera automáticamente miembros como accesores, constructor y métodos de igualdad.",
+      "back": "record"
+    },
+    {
+      "id": 83,
+      "front": "Estructura de datos lineal que permite añadir y retirar elementos por un mismo extremo siguiendo el orden inverso al de inserción.",
+      "back": "Pila (LIFO)"
+    },
+    {
+      "id": 84,
+      "front": "Estructura de datos lineal que permite añadir elementos por un extremo y retirarlos por el otro respetando el orden de llegada.",
+      "back": "Cola (FIFO)"
+    },
+    {
+      "id": 85,
+      "front": "Implementación de Java de una tabla hash que asocia claves y valores sin garantizar un orden de recorrido específico.",
+      "back": "HashMap"
+    },
+    {
+      "id": 86,
+      "front": "Implementación de Java de un conjunto que utiliza una tabla hash para almacenar elementos sin duplicados.",
+      "back": "HashSet"
+    },
+    {
+      "id": 87,
+      "front": "Método de Java de la interfaz Map que permite recuperar el valor asociado a una clave o devolver null si no existe una asociación aplicable.",
+      "back": "get"
+    },
+    {
+      "id": 88,
+      "front": "Método de la interfaz List de Java que devuelve el número de elementos presentes actualmente en una colección.",
+      "back": "size"
+    },
+    {
+      "id": 89,
+      "front": "Mecanismo de Java que permite declarar tipos parametrizados para comprobar la compatibilidad de los elementos de colecciones durante la compilación.",
+      "back": "Genéricos"
+    },
+    {
+      "id": 90,
+      "front": "Mecanismo que permite capturar y gestionar errores excepcionales durante la ejecución mediante bloques protegidos y manejadores.",
+      "back": "try-catch"
+    },
+    {
+      "id": 91,
+      "front": "Bloque de gestión de excepciones que se ejecuta ordinariamente al abandonar el bloque protegido, tanto si se produce una excepción como si no.",
+      "back": "finally"
+    },
+    {
+      "id": 92,
+      "front": "Instrucción de Java y C# que permite provocar explícitamente el lanzamiento de una excepción.",
+      "back": "throw"
+    },
+    {
+      "id": 93,
+      "front": "Clase base de las excepciones comprobadas y no comprobadas que suelen ser gestionables por las aplicaciones Java, distinta de Error.",
+      "back": "Exception"
+    },
+    {
+      "id": 94,
+      "front": "Método de entrada clásico de una aplicación Java que recibe un array de cadenas con los argumentos de línea de comandos.",
+      "back": "public static void main(String[] args)"
+    },
+    {
+      "id": 95,
+      "front": "Clase de Java que permite analizar texto de entrada y leer valores de tipos como enteros y cadenas mediante métodos específicos.",
+      "back": "Scanner"
+    },
+    {
+      "id": 96,
+      "front": "Clase de Java que representa una secuencia inmutable de caracteres y proporciona operaciones como substring y charAt.",
+      "back": "String"
+    },
+    {
+      "id": 97,
+      "front": "Clase de Java que permite construir y modificar secuencias de caracteres sin crear necesariamente un nuevo objeto por cada concatenación.",
+      "back": "StringBuilder"
+    },
+    {
+      "id": 98,
+      "front": "Operación de Java que compara dos cadenas por su contenido en lugar de comprobar únicamente si ambas referencias señalan al mismo objeto.",
+      "back": "equals"
+    },
+    {
+      "id": 99,
+      "front": "Método de Java String que devuelve el número de unidades de código UTF-16 que forman la cadena.",
+      "back": "length()"
+    },
+    {
+      "id": 100,
+      "front": "Notación que describe una cota superior asintótica del coste temporal o espacial de un algoritmo en función del tamaño de sus entradas.",
+      "back": "Big O"
+    }
+  ]
+}
