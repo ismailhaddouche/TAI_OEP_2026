@@ -1,0 +1,506 @@
+{
+  "id": "IV.9",
+  "title": "Seguridad y protección en redes de comunicaciones. Seguridad perimetral. Acceso remoto seguro a redes. Redes privadas virtuales (VPN). Seguridad en el puesto del usuario.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Conjunto de medidas que protege las comunicaciones frente a accesos, alteraciones e interrupciones no autorizados.",
+      "back": "Seguridad de redes"
+    },
+    {
+      "id": 2,
+      "front": "Principio que establece varias barreras de protección complementarias para reducir el efecto de los fallos individuales.",
+      "back": "Defensa en profundidad"
+    },
+    {
+      "id": 3,
+      "front": "Proceso de dividir una infraestructura en zonas con políticas de comunicación diferenciadas para limitar la propagación de incidentes.",
+      "back": "Segmentación"
+    },
+    {
+      "id": 4,
+      "front": "Captura no autorizada de información transmitida a través de un medio de comunicación sin modificar necesariamente el tráfico.",
+      "back": "Escucha pasiva"
+    },
+    {
+      "id": 5,
+      "front": "Técnica de suplantación en la que una entidad presenta una dirección o identidad que no le corresponde.",
+      "back": "Spoofing"
+    },
+    {
+      "id": 6,
+      "front": "Ataque que altera las asociaciones entre direcciones IPv4 y MAC mantenidas por equipos de una red local.",
+      "back": "ARP poisoning"
+    },
+    {
+      "id": 7,
+      "front": "Ataque en el que un servidor DHCP no autorizado proporciona parámetros de red fraudulentos a los clientes.",
+      "back": "DHCP spoofing"
+    },
+    {
+      "id": 8,
+      "front": "Ataque que introduce datos incorrectos en la caché de un resolvedor de nombres para alterar sus respuestas.",
+      "back": "DNS cache poisoning"
+    },
+    {
+      "id": 9,
+      "front": "Ataque contra la disponibilidad que utiliza múltiples orígenes para saturar recursos de un sistema o servicio.",
+      "back": "DDoS"
+    },
+    {
+      "id": 10,
+      "front": "Desplazamiento no autorizado desde un equipo comprometido hacia otros recursos dentro de la misma organización.",
+      "back": "Movimiento lateral"
+    },
+    {
+      "id": 11,
+      "front": "Infraestructura de certificación de recursos de Internet que permite verificar autorizaciones de origen de anuncios de rutas BGP.",
+      "back": "RPKI"
+    },
+    {
+      "id": 12,
+      "front": "Estándar IEEE 802.1AE que protege tramas Ethernet mediante mecanismos criptográficos de autenticidad, integridad y confidencialidad.",
+      "back": "MACsec"
+    },
+    {
+      "id": 13,
+      "front": "Zona perimetral separada de las redes internas que aloja servicios accesibles desde redes externas bajo políticas controladas.",
+      "back": "DMZ"
+    },
+    {
+      "id": 14,
+      "front": "Arquitectura clásica de seguridad perimetral que utiliza un router con filtrado para separar una red externa de una interna.",
+      "back": "Screening router"
+    },
+    {
+      "id": 15,
+      "front": "Arquitectura de seguridad perimetral que combina un router de filtrado con un host bastión protegido mediante reglas específicas.",
+      "back": "Screened host"
+    },
+    {
+      "id": 16,
+      "front": "Arquitectura clásica que utiliza un bastión con dos interfaces de red sin reenvío directo de paquetes entre ellas.",
+      "back": "Dual-homed host"
+    },
+    {
+      "id": 17,
+      "front": "Arquitectura perimetral que establece una subred separada mediante políticas de filtrado hacia redes externas e internas.",
+      "back": "Screened subnet"
+    },
+    {
+      "id": 18,
+      "front": "Equipo endurecido especialmente preparado para ofrecer un punto de acceso controlado desde redes de menor confianza.",
+      "back": "Host bastión"
+    },
+    {
+      "id": 19,
+      "front": "Dispositivo o software que permite o bloquea comunicaciones entre redes o zonas de acuerdo con reglas establecidas.",
+      "back": "Cortafuegos"
+    },
+    {
+      "id": 20,
+      "front": "Tipo de cortafuegos que evalúa individualmente paquetes atendiendo a campos como direcciones, protocolos y puertos.",
+      "back": "Filtrado de paquetes"
+    },
+    {
+      "id": 21,
+      "front": "Técnica de cortafuegos que mantiene información sobre el estado de las conexiones para evaluar la admisión de paquetes.",
+      "back": "Stateful inspection"
+    },
+    {
+      "id": 22,
+      "front": "Tipo de cortafuegos que integra identificación de aplicaciones y otras capacidades avanzadas de inspección y control.",
+      "back": "NGFW"
+    },
+    {
+      "id": 23,
+      "front": "Solución que integra varias funciones de protección de red, como cortafuegos, antimalware e IPS, en una misma plataforma.",
+      "back": "UTM"
+    },
+    {
+      "id": 24,
+      "front": "Tipo de cortafuegos especializado en analizar tráfico HTTP y proteger aplicaciones web frente a determinadas amenazas.",
+      "back": "WAF"
+    },
+    {
+      "id": 25,
+      "front": "Framework de filtrado de paquetes de Linux que utiliza una sintaxis común para gestionar reglas y sustituir herramientas tradicionales.",
+      "back": "nftables"
+    },
+    {
+      "id": 26,
+      "front": "Herramienta tradicional de Linux para administrar reglas de filtrado y traducción de paquetes IPv4 del subsistema Netfilter.",
+      "back": "iptables"
+    },
+    {
+      "id": 27,
+      "front": "Servicio Linux que administra dinámicamente el cortafuegos mediante zonas y políticas asociadas a interfaces o conexiones.",
+      "back": "firewalld"
+    },
+    {
+      "id": 28,
+      "front": "Herramienta de Ubuntu que facilita la configuración de un cortafuegos de host mediante una interfaz de comandos simplificada.",
+      "back": "UFW"
+    },
+    {
+      "id": 29,
+      "front": "Comando que muestra el conjunto de reglas de filtrado actualmente configurado mediante nftables.",
+      "back": "nft list ruleset"
+    },
+    {
+      "id": 30,
+      "front": "Comando que consulta el estado de UFW y muestra información ampliada sobre sus reglas configuradas.",
+      "back": "ufw status verbose"
+    },
+    {
+      "id": 31,
+      "front": "Intermediario de red que representa a los clientes al acceder a recursos externos y puede aplicar restricciones de navegación.",
+      "back": "Proxy directo"
+    },
+    {
+      "id": 32,
+      "front": "Intermediario que recibe solicitudes destinadas a servidores internos y las distribuye hacia los servicios correspondientes.",
+      "back": "Proxy inverso"
+    },
+    {
+      "id": 33,
+      "front": "Solución de seguridad que aplica políticas de navegación y protección frente a amenazas en el tráfico web de los usuarios.",
+      "back": "Secure Web Gateway (SWG)"
+    },
+    {
+      "id": 34,
+      "front": "Sistema que supervisa actividades y comunicaciones para identificar posibles intrusiones y generar alertas.",
+      "back": "IDS"
+    },
+    {
+      "id": 35,
+      "front": "Sistema que detecta posibles intrusiones y puede intervenir directamente para bloquear el tráfico identificado como malicioso.",
+      "back": "IPS"
+    },
+    {
+      "id": 36,
+      "front": "Categoría de sistema de detección de intrusiones que analiza los paquetes y comunicaciones observados en una red.",
+      "back": "NIDS"
+    },
+    {
+      "id": 37,
+      "front": "Categoría de sistema de detección de intrusiones que analiza actividad, registros y cambios producidos en un equipo concreto.",
+      "back": "HIDS"
+    },
+    {
+      "id": 38,
+      "front": "Método de detección de amenazas que compara las actividades observadas con patrones conocidos de comportamiento malicioso.",
+      "back": "Detección por firmas"
+    },
+    {
+      "id": 39,
+      "front": "Método de detección que identifica desviaciones significativas respecto de un modelo de comportamiento esperado.",
+      "back": "Detección de anomalías"
+    },
+    {
+      "id": 40,
+      "front": "Herramienta de código abierto para analizar tráfico de red mediante reglas de detección y prevención de intrusiones.",
+      "back": "Snort"
+    },
+    {
+      "id": 41,
+      "front": "Herramienta de análisis y detección de amenazas de red de código abierto que admite procesamiento multihilo de paquetes.",
+      "back": "Suricata"
+    },
+    {
+      "id": 42,
+      "front": "Modelo de control de acceso que verifica identidad y estado de los dispositivos antes de permitir su conexión a recursos de red.",
+      "back": "NAC"
+    },
+    {
+      "id": 43,
+      "front": "Estándar que proporciona control de acceso a redes mediante autenticación basada en puertos y mecanismos EAP.",
+      "back": "IEEE 802.1X"
+    },
+    {
+      "id": 44,
+      "front": "Marco de autenticación extensible que permite utilizar distintos métodos de autenticación en protocolos como 802.1X.",
+      "back": "EAP"
+    },
+    {
+      "id": 45,
+      "front": "Conjunto de funciones destinadas a verificar identidades, determinar permisos y registrar el uso de recursos de red.",
+      "back": "AAA"
+    },
+    {
+      "id": 46,
+      "front": "Protocolo AAA empleado habitualmente para autenticar usuarios en redes corporativas y accesos VPN.",
+      "back": "RADIUS"
+    },
+    {
+      "id": 47,
+      "front": "Puerto UDP habitual del servicio RADIUS destinado a las operaciones de autenticación y autorización.",
+      "back": "1812"
+    },
+    {
+      "id": 48,
+      "front": "Puerto UDP habitual del servicio RADIUS destinado a registrar y contabilizar el uso de los servicios.",
+      "back": "1813"
+    },
+    {
+      "id": 49,
+      "front": "Modalidad de transporte del protocolo RADIUS mediante una conexión protegida por TLS.",
+      "back": "RadSec"
+    },
+    {
+      "id": 50,
+      "front": "Protocolo AAA empleado en administración de dispositivos de red que separa las tres funciones y utiliza normalmente TCP 49.",
+      "back": "TACACS+"
+    },
+    {
+      "id": 51,
+      "front": "Modelo de seguridad que elimina la confianza implícita basada en la ubicación de red y exige evaluar cada solicitud de acceso.",
+      "back": "Zero Trust"
+    },
+    {
+      "id": 52,
+      "front": "Componente de una arquitectura de confianza cero que decide conceder, denegar o revocar el acceso a un recurso.",
+      "back": "Policy Engine (PE)"
+    },
+    {
+      "id": 53,
+      "front": "Componente de una arquitectura de confianza cero que establece o cierra la ruta de comunicación según las decisiones de acceso.",
+      "back": "Policy Administrator (PA)"
+    },
+    {
+      "id": 54,
+      "front": "Componente de una arquitectura de confianza cero que aplica las decisiones de acceso y controla las conexiones con los recursos.",
+      "back": "Policy Enforcement Point (PEP)"
+    },
+    {
+      "id": 55,
+      "front": "Tecnología que proporciona acceso contextual a aplicaciones autorizadas sin conceder necesariamente conectividad general a toda una red.",
+      "back": "ZTNA"
+    },
+    {
+      "id": 56,
+      "front": "Arquitectura que combina conectividad WAN gestionada por software con servicios de seguridad distribuidos.",
+      "back": "SASE"
+    },
+    {
+      "id": 57,
+      "front": "Conjunto de servicios cloud de seguridad de acceso que incorpora funciones como SWG, CASB y ZTNA sin incluir por sí mismo la WAN de SASE.",
+      "back": "SSE"
+    },
+    {
+      "id": 58,
+      "front": "Intermediario de seguridad que permite aplicar políticas de acceso, visibilidad y protección de datos en servicios de nube.",
+      "back": "CASB"
+    },
+    {
+      "id": 59,
+      "front": "Tecnología que facilita la gestión centralizada mediante software de la conectividad y selección de caminos de una red WAN.",
+      "back": "SD-WAN"
+    },
+    {
+      "id": 60,
+      "front": "Modalidad de servicio en la nube que proporciona funciones de filtrado y control de tráfico equivalentes a un cortafuegos.",
+      "back": "FWaaS"
+    },
+    {
+      "id": 61,
+      "front": "Red lógica que proporciona conectividad protegida entre equipos o redes a través de una infraestructura de comunicaciones compartida.",
+      "back": "VPN"
+    },
+    {
+      "id": 62,
+      "front": "Modalidad de VPN que conecta un dispositivo de usuario con una pasarela para acceder a recursos de una organización.",
+      "back": "Acceso remoto"
+    },
+    {
+      "id": 63,
+      "front": "Modalidad de VPN que interconecta dos redes completas mediante sus respectivas pasarelas de comunicaciones.",
+      "back": "Site-to-site"
+    },
+    {
+      "id": 64,
+      "front": "Configuración VPN que encamina generalmente el tráfico del cliente a través del túnel establecido con la red remota.",
+      "back": "Full tunnel"
+    },
+    {
+      "id": 65,
+      "front": "Configuración VPN que dirige únicamente determinados destinos por el túnel y permite otras comunicaciones mediante rutas diferentes.",
+      "back": "Split tunnel"
+    },
+    {
+      "id": 66,
+      "front": "Modalidad VPN que selecciona el tráfico que debe protegerse mediante reglas y selectores de seguridad.",
+      "back": "VPN basada en políticas"
+    },
+    {
+      "id": 67,
+      "front": "Modalidad VPN que selecciona el tráfico mediante tablas de encaminamiento e interfaces lógicas o equivalentes.",
+      "back": "VPN basada en rutas"
+    },
+    {
+      "id": 68,
+      "front": "Conjunto de protocolos que proporciona protección criptográfica a paquetes en la capa IP de una arquitectura de red.",
+      "back": "IPsec"
+    },
+    {
+      "id": 69,
+      "front": "Protocolo IPsec con identificador IP 51 que proporciona integridad y autenticación sin cifrar la información transportada.",
+      "back": "AH"
+    },
+    {
+      "id": 70,
+      "front": "Protocolo IPsec con identificador IP 50 que puede proporcionar confidencialidad, integridad y autenticación de origen.",
+      "back": "ESP"
+    },
+    {
+      "id": 71,
+      "front": "Modalidad de IPsec que mantiene la cabecera IP original y protege principalmente la carga transportada según el protocolo utilizado.",
+      "back": "Modo transporte"
+    },
+    {
+      "id": 72,
+      "front": "Modalidad de IPsec que encapsula un paquete IP original protegido dentro de otro paquete con una nueva cabecera IP.",
+      "back": "Modo túnel"
+    },
+    {
+      "id": 73,
+      "front": "Relación lógica unidireccional de IPsec que contiene los parámetros criptográficos y operativos necesarios para proteger el tráfico.",
+      "back": "Security Association (SA)"
+    },
+    {
+      "id": 74,
+      "front": "Identificador de IPsec que permite localizar una asociación de seguridad junto con otros parámetros de identificación pertinentes.",
+      "back": "SPI"
+    },
+    {
+      "id": 75,
+      "front": "Base de datos de IPsec que contiene las reglas para descartar, permitir o proteger paquetes según las políticas establecidas.",
+      "back": "SPD"
+    },
+    {
+      "id": 76,
+      "front": "Base de datos de IPsec que conserva los parámetros de las asociaciones de seguridad activas.",
+      "back": "SAD"
+    },
+    {
+      "id": 77,
+      "front": "Base de datos de IPsec que contiene información utilizada para autorizar y autenticar a los interlocutores.",
+      "back": "PAD"
+    },
+    {
+      "id": 78,
+      "front": "Protocolo que negocia claves y asociaciones de seguridad utilizadas para proteger comunicaciones mediante IPsec.",
+      "back": "IKE"
+    },
+    {
+      "id": 79,
+      "front": "Puerto UDP habitual utilizado por IKE antes de emplear mecanismos específicos de atravesamiento de NAT.",
+      "back": "500"
+    },
+    {
+      "id": 80,
+      "front": "Puerto UDP utilizado habitualmente para IKE y ESP encapsulado cuando se emplea NAT Traversal.",
+      "back": "4500"
+    },
+    {
+      "id": 81,
+      "front": "Intercambio inicial de IKEv2 que negocia algoritmos e intercambia contribuciones Diffie-Hellman y valores aleatorios.",
+      "back": "IKE_SA_INIT"
+    },
+    {
+      "id": 82,
+      "front": "Intercambio IKEv2 que autentica a los interlocutores y normalmente establece la primera asociación destinada a proteger datos.",
+      "back": "IKE_AUTH"
+    },
+    {
+      "id": 83,
+      "front": "Intercambio IKEv2 destinado a crear o renovar asociaciones de seguridad de los canales de datos.",
+      "back": "CREATE_CHILD_SA"
+    },
+    {
+      "id": 84,
+      "front": "Protocolo histórico de VPN basado en GRE y un canal de control TCP 1723 que no se considera seguro para nuevos despliegues.",
+      "back": "PPTP"
+    },
+    {
+      "id": 85,
+      "front": "Protocolo de tunelización de capa 2 que utiliza UDP 1701 y no proporciona cifrado por sí mismo.",
+      "back": "L2TP"
+    },
+    {
+      "id": 86,
+      "front": "Protocolo de VPN de Microsoft que encapsula tráfico PPP mediante HTTPS y utiliza habitualmente TCP 443.",
+      "back": "SSTP"
+    },
+    {
+      "id": 87,
+      "front": "Solución de VPN que utiliza TLS en su canal de control y admite transportar datos protegidos mediante TCP o UDP.",
+      "back": "OpenVPN"
+    },
+    {
+      "id": 88,
+      "front": "Protocolo VPN moderno que transporta paquetes IP sobre UDP y utiliza un conjunto criptográfico definido y claves públicas.",
+      "back": "WireGuard"
+    },
+    {
+      "id": 89,
+      "front": "Implementación de IPsec e IKE de código abierto habitual en sistemas Linux y otros sistemas Unix.",
+      "back": "strongSwan"
+    },
+    {
+      "id": 90,
+      "front": "Comando que consulta interfaces y pares WireGuard, incluidos datos sobre sus últimas negociaciones y transferencias.",
+      "back": "wg show"
+    },
+    {
+      "id": 91,
+      "front": "Conjunto de medidas que reduce los servicios, permisos y configuraciones innecesarios de un equipo para disminuir su exposición a amenazas.",
+      "back": "Hardening"
+    },
+    {
+      "id": 92,
+      "front": "Tecnología de protección preventiva de equipos finales que integra mecanismos de detección y bloqueo de código malicioso.",
+      "back": "EPP"
+    },
+    {
+      "id": 93,
+      "front": "Tecnología que recoge telemetría de equipos finales y facilita investigar y responder a incidentes detectados en ellos.",
+      "back": "EDR"
+    },
+    {
+      "id": 94,
+      "front": "Tecnología de seguridad que correlaciona señales de varios ámbitos, como endpoints, identidades, correo y redes.",
+      "back": "XDR"
+    },
+    {
+      "id": 95,
+      "front": "Tecnología que analiza telemetría de red para detectar comportamientos sospechosos y facilitar acciones de respuesta.",
+      "back": "NDR"
+    },
+    {
+      "id": 96,
+      "front": "Servicio gestionado por especialistas externos que combina detección, investigación y respuesta a amenazas.",
+      "back": "MDR"
+    },
+    {
+      "id": 97,
+      "front": "Sistema de políticas y herramientas que previene la divulgación o transferencia no autorizada de información sensible.",
+      "back": "DLP"
+    },
+    {
+      "id": 98,
+      "front": "Mecanismo que permite administrar de manera centralizada la configuración y seguridad de dispositivos móviles de una organización.",
+      "back": "MDM"
+    },
+    {
+      "id": 99,
+      "front": "Cmdlet de PowerShell que consulta el estado y las capacidades activas de Microsoft Defender Antivirus.",
+      "back": "Get-MpComputerStatus"
+    },
+    {
+      "id": 100,
+      "front": "Herramienta de Windows que permite consultar el estado de cifrado de los volúmenes protegidos mediante BitLocker.",
+      "back": "manage-bde -status"
+    }
+  ]
+}
