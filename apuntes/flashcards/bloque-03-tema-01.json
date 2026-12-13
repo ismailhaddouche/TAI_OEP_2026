@@ -1,0 +1,506 @@
+{
+  "id": "III.1",
+  "title": "Modelado de datos, metodologías y reglas. Entidades, atributos y relaciones. Diseño de bases de datos. Diseño lógico y físico. El modelo lógico relacional. Normalización.",
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Representación simplificada de la información de un dominio que identifica sus elementos, relaciones y restricciones sin depender de una implementación concreta.",
+      "back": "Modelo de datos"
+    },
+    {
+      "id": 2,
+      "front": "Nivel de diseño que describe las entidades, relaciones y reglas de negocio sin elegir un modelo de almacenamiento específico.",
+      "back": "Diseño conceptual"
+    },
+    {
+      "id": 3,
+      "front": "Nivel de diseño que transforma los requisitos conceptuales en estructuras de un modelo de datos concreto, como tablas relacionales.",
+      "back": "Diseño lógico"
+    },
+    {
+      "id": 4,
+      "front": "Nivel de diseño que determina tipos de almacenamiento, índices, particiones y otras decisiones de implementación en un gestor determinado.",
+      "back": "Diseño físico"
+    },
+    {
+      "id": 5,
+      "front": "Condición o restricción derivada del funcionamiento de una organización que debe satisfacerse en sus datos y procesos.",
+      "back": "Regla de negocio"
+    },
+    {
+      "id": 6,
+      "front": "Metodología española de planificación, desarrollo y mantenimiento de sistemas de información que contempla técnicas de modelado de datos y procesos.",
+      "back": "MÉTRICA Versión 3"
+    },
+    {
+      "id": 7,
+      "front": "Proceso de MÉTRICA v3 cuyo objetivo es obtener una especificación detallada del sistema de información a partir de sus requisitos.",
+      "back": "Análisis del Sistema de Información (ASI)"
+    },
+    {
+      "id": 8,
+      "front": "Proceso de MÉTRICA v3 que define la arquitectura y las especificaciones de construcción del sistema a partir del análisis.",
+      "back": "Diseño del Sistema de Información (DSI)"
+    },
+    {
+      "id": 9,
+      "front": "Representación gráfica que describe el movimiento y transformación de datos entre procesos, almacenes y entidades externas.",
+      "back": "Diagrama de flujo de datos (DFD)"
+    },
+    {
+      "id": 10,
+      "front": "Diagrama de flujo de datos de nivel superior que representa el sistema como un único proceso y sus intercambios con entidades externas.",
+      "back": "Diagrama de contexto"
+    },
+    {
+      "id": 11,
+      "front": "Regla de descomposición de un DFD que exige conservar las entradas y salidas externas del proceso al representarlo mediante procesos más detallados.",
+      "back": "Balanceo"
+    },
+    {
+      "id": 12,
+      "front": "Elemento de un DFD que transforma datos de entrada en datos de salida mediante una actividad del sistema.",
+      "back": "Proceso"
+    },
+    {
+      "id": 13,
+      "front": "Elemento de un DFD que representa información conservada para su utilización posterior por los procesos del sistema.",
+      "back": "Almacén de datos"
+    },
+    {
+      "id": 14,
+      "front": "Elemento de un DFD que representa una fuente o destino de información situado fuera de los límites del sistema.",
+      "back": "Entidad externa"
+    },
+    {
+      "id": 15,
+      "front": "Lenguaje gráfico de modelado de procesos de negocio que representa actividades, eventos, puertas de enlace y flujos.",
+      "back": "BPMN"
+    },
+    {
+      "id": 16,
+      "front": "Modelo conceptual propuesto por Peter Chen que representa objetos relevantes del dominio, sus propiedades y sus asociaciones.",
+      "back": "Modelo entidad-relación (ER)"
+    },
+    {
+      "id": 17,
+      "front": "Clase de objetos del dominio sobre los que se desea conservar información y que comparten características relevantes.",
+      "back": "Tipo de entidad"
+    },
+    {
+      "id": 18,
+      "front": "Ocurrencia concreta de una entidad que posee valores determinados para sus atributos.",
+      "back": "Instancia de entidad"
+    },
+    {
+      "id": 19,
+      "front": "Propiedad que describe una característica de una entidad o de una relación dentro del modelo conceptual.",
+      "back": "Atributo"
+    },
+    {
+      "id": 20,
+      "front": "Conjunto de valores permitidos para una propiedad o columna de acuerdo con su naturaleza y restricciones.",
+      "back": "Dominio"
+    },
+    {
+      "id": 21,
+      "front": "Atributo que no se descompone en otros atributos relevantes para el modelo conceptual considerado.",
+      "back": "Atributo simple"
+    },
+    {
+      "id": 22,
+      "front": "Atributo que puede descomponerse en varios componentes con significado propio, como una dirección dividida en calle y localidad.",
+      "back": "Atributo compuesto"
+    },
+    {
+      "id": 23,
+      "front": "Atributo que puede presentar varios valores para una misma instancia de entidad, como los teléfonos de una persona.",
+      "back": "Atributo multivaluado"
+    },
+    {
+      "id": 24,
+      "front": "Atributo cuyo valor puede calcularse a partir de otros datos almacenados, como la edad a partir de la fecha de nacimiento.",
+      "back": "Atributo derivado"
+    },
+    {
+      "id": 25,
+      "front": "Atributo o conjunto de atributos que permite distinguir de manera única las ocurrencias de un tipo de entidad.",
+      "back": "Identificador"
+    },
+    {
+      "id": 26,
+      "front": "Entidad cuya identificación completa depende de otra entidad propietaria y de un discriminante propio cuando resulta necesario.",
+      "back": "Entidad débil"
+    },
+    {
+      "id": 27,
+      "front": "Atributo de una entidad débil que distingue sus ocurrencias dentro de las asociadas a una misma entidad propietaria.",
+      "back": "Clave parcial"
+    },
+    {
+      "id": 28,
+      "front": "Asociación conceptual entre ocurrencias de uno o varios tipos de entidad que expresa un hecho relevante del dominio.",
+      "back": "Relación"
+    },
+    {
+      "id": 29,
+      "front": "Número de tipos de entidad o roles que intervienen en una relación del modelo entidad-relación.",
+      "back": "Grado de una relación"
+    },
+    {
+      "id": 30,
+      "front": "Relación en la que un mismo tipo de entidad participa más de una vez desempeñando papeles diferentes.",
+      "back": "Relación recursiva"
+    },
+    {
+      "id": 31,
+      "front": "Relación del modelo entidad-relación en la que intervienen tres roles de entidad simultáneamente.",
+      "back": "Relación ternaria"
+    },
+    {
+      "id": 32,
+      "front": "Nombre que describe la función desempeñada por cada participación de una entidad en una relación conceptual.",
+      "back": "Rol"
+    },
+    {
+      "id": 33,
+      "front": "Restricción que indica el número máximo de ocurrencias de una relación en las que puede participar una instancia de entidad.",
+      "back": "Cardinalidad máxima"
+    },
+    {
+      "id": 34,
+      "front": "Restricción que determina si una entidad debe participar obligatoriamente en una relación o puede no hacerlo.",
+      "back": "Participación mínima"
+    },
+    {
+      "id": 35,
+      "front": "Tipo de participación que exige que todas las instancias de una entidad intervengan al menos una vez en la relación.",
+      "back": "Participación total"
+    },
+    {
+      "id": 36,
+      "front": "Tipo de participación que admite instancias de una entidad que no intervienen en ninguna ocurrencia de la relación.",
+      "back": "Participación parcial"
+    },
+    {
+      "id": 37,
+      "front": "Correspondencia en la que cada instancia de cualquiera de dos entidades puede asociarse como máximo con una instancia de la otra.",
+      "back": "Uno a uno (1:1)"
+    },
+    {
+      "id": 38,
+      "front": "Correspondencia en la que una instancia de una entidad puede asociarse con muchas de la otra, pero estas con una sola de la primera.",
+      "back": "Uno a muchos (1:N)"
+    },
+    {
+      "id": 39,
+      "front": "Correspondencia que admite que varias instancias de cualquiera de las dos entidades estén relacionadas con varias instancias de la otra.",
+      "back": "Muchos a muchos (N:M)"
+    },
+    {
+      "id": 40,
+      "front": "Notación gráfica de modelado ER que representa entidades mediante rectángulos, atributos mediante elipses y relaciones mediante rombos.",
+      "back": "Notación de Chen"
+    },
+    {
+      "id": 41,
+      "front": "Notación gráfica de modelado ER que indica multiplicidades mediante círculos, barras y símbolos de tres ramificaciones en los extremos de las relaciones.",
+      "back": "Pata de gallo"
+    },
+    {
+      "id": 42,
+      "front": "Símbolo de la notación de pata de gallo que representa una participación mínima de cero en un extremo de una relación.",
+      "back": "Círculo"
+    },
+    {
+      "id": 43,
+      "front": "Símbolo de la notación de pata de gallo que representa una cardinalidad máxima de varios elementos en un extremo de una relación.",
+      "back": "Pata de gallo"
+    },
+    {
+      "id": 44,
+      "front": "Proceso de modelado que identifica características comunes de varios tipos de entidad y las reúne en un supertipo.",
+      "back": "Generalización"
+    },
+    {
+      "id": 45,
+      "front": "Proceso de modelado que define subtipos más específicos a partir de un tipo de entidad general.",
+      "back": "Especialización"
+    },
+    {
+      "id": 46,
+      "front": "Restricción de una especialización que impide que una misma instancia del supertipo pertenezca a más de un subtipo.",
+      "back": "Disyunción"
+    },
+    {
+      "id": 47,
+      "front": "Restricción de una especialización que permite que una instancia del supertipo pertenezca simultáneamente a varios subtipos.",
+      "back": "Solapamiento"
+    },
+    {
+      "id": 48,
+      "front": "Restricción de una especialización que exige que toda instancia del supertipo pertenezca al menos a uno de sus subtipos.",
+      "back": "Especialización total"
+    },
+    {
+      "id": 49,
+      "front": "Estructura del modelo relacional consistente en un conjunto de tuplas definidas sobre un conjunto de atributos.",
+      "back": "Relación"
+    },
+    {
+      "id": 50,
+      "front": "Conjunto de valores de atributos que constituye una ocurrencia o fila de una relación.",
+      "back": "Tupla"
+    },
+    {
+      "id": 51,
+      "front": "Número de atributos que forman parte del esquema de una relación del modelo lógico relacional.",
+      "back": "Grado de la relación"
+    },
+    {
+      "id": 52,
+      "front": "Número de tuplas que contiene una relación en una instancia concreta de la base de datos.",
+      "back": "Cardinalidad de la relación"
+    },
+    {
+      "id": 53,
+      "front": "Conjunto de atributos cuyos valores identifican unívocamente las tuplas de una relación, aunque pueda incluir atributos innecesarios.",
+      "back": "Superclave"
+    },
+    {
+      "id": 54,
+      "front": "Superclave mínima en la que ningún atributo puede eliminarse sin perder la capacidad de identificar unívocamente las tuplas.",
+      "back": "Clave candidata"
+    },
+    {
+      "id": 55,
+      "front": "Clave candidata elegida como identificador principal de las tuplas de una relación.",
+      "back": "Clave primaria"
+    },
+    {
+      "id": 56,
+      "front": "Clave candidata que no ha sido seleccionada como identificador principal de una relación.",
+      "back": "Clave alternativa"
+    },
+    {
+      "id": 57,
+      "front": "Clave que necesita dos o más atributos para identificar de manera única las tuplas de una relación.",
+      "back": "Clave compuesta"
+    },
+    {
+      "id": 58,
+      "front": "Clave cuyo valor procede de datos con significado propio dentro del dominio de aplicación, como un código oficial existente.",
+      "back": "Clave natural"
+    },
+    {
+      "id": 59,
+      "front": "Clave creada específicamente para identificar registros sin depender de un atributo con significado de negocio.",
+      "back": "Clave artificial o sustituta"
+    },
+    {
+      "id": 60,
+      "front": "Atributo que pertenece al menos a una clave candidata de una relación, con independencia de que esta se elija como primaria.",
+      "back": "Atributo primo"
+    },
+    {
+      "id": 61,
+      "front": "Restricción que establece que los componentes de la clave primaria de una relación no pueden contener valores nulos.",
+      "back": "Integridad de entidad"
+    },
+    {
+      "id": 62,
+      "front": "Restricción que exige que los valores de una clave foránea coincidan con valores de una clave referenciada, salvo nulos permitidos.",
+      "back": "Integridad referencial"
+    },
+    {
+      "id": 63,
+      "front": "Restricción que limita los valores de un atributo a los admitidos por su tipo, intervalo o conjunto de valores válidos.",
+      "back": "Integridad de dominio"
+    },
+    {
+      "id": 64,
+      "front": "Atributo o conjunto de atributos que establece una referencia a una clave de otra relación o de la misma relación.",
+      "back": "Clave foránea"
+    },
+    {
+      "id": 65,
+      "front": "Estructura relacional creada para transformar una relación conceptual muchos a muchos y que contiene las claves de las entidades participantes.",
+      "back": "Tabla asociativa"
+    },
+    {
+      "id": 66,
+      "front": "Lado de una relación conceptual uno a muchos cuya tabla recibe normalmente la clave foránea durante su transformación al modelo relacional.",
+      "back": "Lado N"
+    },
+    {
+      "id": 67,
+      "front": "Operación del álgebra relacional que obtiene únicamente las tuplas que satisfacen una condición determinada.",
+      "back": "Selección (σ)"
+    },
+    {
+      "id": 68,
+      "front": "Operación del álgebra relacional que conserva determinados atributos de una relación y elimina las tuplas duplicadas del resultado.",
+      "back": "Proyección (π)"
+    },
+    {
+      "id": 69,
+      "front": "Operación del álgebra relacional que combina todas las tuplas de una relación con todas las tuplas de otra relación.",
+      "back": "Producto cartesiano"
+    },
+    {
+      "id": 70,
+      "front": "Operación que combina tuplas de dos relaciones cuando cumplen una condición de correspondencia entre sus atributos.",
+      "back": "Reunión (join)"
+    },
+    {
+      "id": 71,
+      "front": "Operación del álgebra relacional que reúne dos conjuntos de tuplas compatibles eliminando duplicados en el resultado.",
+      "back": "Unión"
+    },
+    {
+      "id": 72,
+      "front": "Operación del álgebra relacional que devuelve las tuplas comunes a dos relaciones compatibles para operaciones de conjuntos.",
+      "back": "Intersección"
+    },
+    {
+      "id": 73,
+      "front": "Operación del álgebra relacional que devuelve las tuplas de una relación que no están presentes en otra relación compatible.",
+      "back": "Diferencia"
+    },
+    {
+      "id": 74,
+      "front": "Operación del álgebra relacional que obtiene los valores asociados con todos los elementos de otro conjunto, útil para consultas universales.",
+      "back": "División relacional"
+    },
+    {
+      "id": 75,
+      "front": "Lenguaje formal declarativo basado en lógica de predicados que especifica qué datos deben obtenerse sin indicar las operaciones concretas para recuperarlos.",
+      "back": "Cálculo relacional"
+    },
+    {
+      "id": 76,
+      "front": "Restricción que establece que dos tuplas con iguales valores en un conjunto de atributos deben tener iguales valores en otro conjunto.",
+      "back": "Dependencia funcional"
+    },
+    {
+      "id": 77,
+      "front": "Dependencia funcional en la que todos los atributos del determinante son necesarios para determinar el atributo o conjunto dependiente.",
+      "back": "Dependencia funcional completa"
+    },
+    {
+      "id": 78,
+      "front": "Dependencia funcional en la que un subconjunto propio del determinante compuesto basta para determinar el conjunto dependiente.",
+      "back": "Dependencia parcial"
+    },
+    {
+      "id": 79,
+      "front": "Dependencia funcional que se deriva de encadenar la determinación de atributos mediante un conjunto de atributos intermedio.",
+      "back": "Dependencia transitiva"
+    },
+    {
+      "id": 80,
+      "front": "Conjunto de reglas de inferencia formado por reflexividad, aumento y transitividad que permite deducir dependencias funcionales.",
+      "back": "Axiomas de Armstrong"
+    },
+    {
+      "id": 81,
+      "front": "Axioma de Armstrong que permite inferir X determina Y cuando Y es un subconjunto de X.",
+      "back": "Reflexividad"
+    },
+    {
+      "id": 82,
+      "front": "Axioma de Armstrong que permite inferir XZ determina YZ cuando X determina Y.",
+      "back": "Aumento"
+    },
+    {
+      "id": 83,
+      "front": "Axioma de Armstrong que permite inferir X determina Z cuando X determina Y e Y determina Z.",
+      "back": "Transitividad"
+    },
+    {
+      "id": 84,
+      "front": "Conjunto de atributos que pueden determinarse funcionalmente a partir de un conjunto inicial y de unas dependencias funcionales dadas.",
+      "back": "Cierre de atributos"
+    },
+    {
+      "id": 85,
+      "front": "Conjunto equivalente de dependencias funcionales con consecuentes unitarios y sin atributos ni dependencias redundantes.",
+      "back": "Recubrimiento mínimo"
+    },
+    {
+      "id": 86,
+      "front": "Proceso de organización del esquema relacional destinado a reducir redundancias innecesarias y evitar anomalías de modificación de los datos.",
+      "back": "Normalización"
+    },
+    {
+      "id": 87,
+      "front": "Problema que obliga a repetir una modificación en varias tuplas que contienen la misma información redundante para conservar la coherencia.",
+      "back": "Anomalía de actualización"
+    },
+    {
+      "id": 88,
+      "front": "Forma normal que exige que los valores de los atributos sean atómicos respecto de sus dominios y que no existan grupos repetitivos.",
+      "back": "Primera forma normal (1FN)"
+    },
+    {
+      "id": 89,
+      "front": "Forma normal que exige estar en 1FN y que cada atributo no primo dependa completamente de todas las claves candidatas.",
+      "back": "Segunda forma normal (2FN)"
+    },
+    {
+      "id": 90,
+      "front": "Forma normal que exige que, para cada dependencia funcional no trivial, el determinante sea superclave o cada atributo dependiente sea primo.",
+      "back": "Tercera forma normal (3FN)"
+    },
+    {
+      "id": 91,
+      "front": "Forma normal que exige que todo determinante de una dependencia funcional no trivial sea una superclave de la relación.",
+      "back": "Forma normal de Boyce-Codd (FNBC)"
+    },
+    {
+      "id": 92,
+      "front": "Restricción que expresa que para un valor del determinante existen conjuntos de valores de atributos que son independientes del resto de atributos.",
+      "back": "Dependencia multivaluada"
+    },
+    {
+      "id": 93,
+      "front": "Forma normal que exige que en toda dependencia multivaluada no trivial el determinante sea una superclave.",
+      "back": "Cuarta forma normal (4FN)"
+    },
+    {
+      "id": 94,
+      "front": "Forma normal que exige que las dependencias de reunión no triviales estén implicadas por las claves candidatas.",
+      "back": "Quinta forma normal (5FN)"
+    },
+    {
+      "id": 95,
+      "front": "Propiedad de una descomposición que permite recuperar exactamente la relación original mediante la reunión natural de sus proyecciones.",
+      "back": "Descomposición sin pérdida"
+    },
+    {
+      "id": 96,
+      "front": "Propiedad de una descomposición que permite verificar las dependencias funcionales originales mediante las dependencias de las relaciones resultantes sin reunirlas.",
+      "back": "Preservación de dependencias"
+    },
+    {
+      "id": 97,
+      "front": "Introducción deliberada de redundancias en un esquema previamente normalizado para satisfacer necesidades justificadas de rendimiento.",
+      "back": "Desnormalización"
+    },
+    {
+      "id": 98,
+      "front": "Restricción SQL que comprueba que los valores introducidos o modificados en una tabla cumplen una expresión booleana determinada.",
+      "back": "CHECK"
+    },
+    {
+      "id": 99,
+      "front": "Estructura física auxiliar de una base de datos que acelera el acceso a determinadas filas mediante claves de búsqueda.",
+      "back": "Índice"
+    },
+    {
+      "id": 100,
+      "front": "Estrategia de diseño físico que divide una tabla o índice en partes gestionables según criterios como rangos, listas o funciones de dispersión.",
+      "back": "Particionamiento"
+    }
+  ]
+}
