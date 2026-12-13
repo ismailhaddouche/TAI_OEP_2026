@@ -84,8 +84,8 @@
     },
     {
       "id": 17,
-      "front": "Herramienta que genera documentación técnica a partir de código fuente comentado de lenguajes como C++ y Java.",
-      "back": "Doxygen"
+      "front": "Sistema distribuido de control de versiones escrito principalmente en Python que utiliza el comando hg.",
+      "back": "Mercurial"
     },
     {
       "id": 18,
@@ -94,8 +94,8 @@
     },
     {
       "id": 19,
-      "front": "Herramienta de documentación .NET que puede generar sitios web a partir de archivos Markdown y metadatos de API.",
-      "back": "DocFX"
+      "front": "Herramienta de análisis de cobertura de pruebas de Java que permite medir instrucciones, ramas y otros elementos ejecutados.",
+      "back": "JaCoCo"
     },
     {
       "id": 20,
@@ -284,13 +284,13 @@
     },
     {
       "id": 57,
-      "front": "Archivo generado durante un trabajo de integración continua y conservado para su descarga, distribución o uso en etapas posteriores.",
-      "back": "Artefacto de CI"
+      "front": "Herramienta de automatización de compilaciones Java que define tareas y objetivos habitualmente en un archivo build.xml.",
+      "back": "Apache Ant (build.xml)"
     },
     {
       "id": 58,
-      "front": "Estrategia de despliegue que utiliza dos entornos equivalentes y conmuta el tráfico del entorno activo al que contiene la nueva versión.",
-      "back": "Blue-green deployment"
+      "front": "Sistema de seguimiento de incidencias desarrollado originalmente para el proyecto Mozilla y empleado para gestionar defectos de software.",
+      "back": "Bugzilla"
     },
     {
       "id": 59,
