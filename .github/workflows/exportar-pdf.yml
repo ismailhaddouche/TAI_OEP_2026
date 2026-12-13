@@ -1,4 +1,4 @@
-name: Exportar los cuatro PDF A4 de TAI
+name: Exportar los cinco PDF A4 de TAI
 
 on:
   workflow_dispatch:
@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Validar las fuentes de los cuatro volúmenes
+      - name: Validar las fuentes de los cinco volúmenes
         run: python -m scripts.pdf.validar_fuentes
       - uses: actions/setup-node@v4
         with:
@@ -30,7 +30,7 @@ jobs:
           python -m pip install -r requirements.txt
           python -m playwright install --with-deps chromium
           npm install --no-save --package-lock=false mermaid@11.12.0
-      - name: Generar y verificar los cuatro PDF
+      - name: Generar y verificar los cinco PDF
         run: |
           python scripts/exportar_pdf.py --help
           python -m scripts.pdf todos
@@ -63,6 +63,14 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
+      - name: Subir PDF de Flashcards
+        uses: actions/upload-artifact@v4
+        with:
+          name: Flashcards-TAI-2026
+          path: dist/Flashcards-TAI-2026.pdf
+          if-no-files-found: error
+          retention-days: 30
+
   publicar:
     if: github.repository == 'ismailhaddouche/TAI_OEP_2026' && github.ref == 'refs/heads/main'
     needs: exportar
@@ -73,7 +81,7 @@ jobs:
       group: publicar-pdf-tai
       queue: max
     steps:
-      - name: Descargar los cuatro PDF de la ejecución
+      - name: Descargar los cinco PDF de la ejecución
         uses: actions/download-artifact@v4
         with:
           pattern: '*-TAI-2026'
@@ -96,6 +104,7 @@ jobs:
             dist/Resumenes-TAI-2026.pdf
             dist/Test-TAI-2026.pdf
             dist/Supuestos-practicos-TAI-2026.pdf
+            dist/Flashcards-TAI-2026.pdf
           )
           for archivo in "${archivos[@]}"; do
             if [[ ! -s "$archivo" ]]; then
@@ -113,7 +122,7 @@ jobs:
           else
             gh release create "$etiqueta" --draft --target "$GITHUB_SHA" \
               --title "Material TAI 2026 · ${GITHUB_SHA:0:7}" \
-              --notes "Apuntes, Resúmenes, Test y Supuestos prácticos del Grupo TAI AGE."
+              --notes "Apuntes, Resúmenes, Test, Supuestos prácticos y Flashcards del Grupo TAI AGE."
           fi
 
           gh release upload "$etiqueta" --clobber "${archivos[@]}"
