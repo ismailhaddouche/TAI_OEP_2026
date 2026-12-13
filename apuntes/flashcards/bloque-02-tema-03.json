@@ -294,13 +294,13 @@
     },
     {
       "id": 59,
-      "front": "Técnica en la que una función se invoca directa o indirectamente a sí misma para resolver instancias más pequeñas de un problema.",
-      "back": "Recursividad"
+      "front": "Medida del crecimiento de la cantidad de memoria adicional utilizada por un algoritmo en función del tamaño de la entrada.",
+      "back": "Complejidad espacial"
     },
     {
       "id": 60,
-      "front": "Condición de una función recursiva que permite obtener un resultado sin efectuar una nueva llamada y evita una recursión indefinida.",
-      "back": "Caso base"
+      "front": "Medida del crecimiento del coste de ejecución de un algoritmo en función del tamaño de los datos de entrada.",
+      "back": "Complejidad temporal"
     },
     {
       "id": 61,
@@ -309,13 +309,13 @@
     },
     {
       "id": 62,
-      "front": "Medida del crecimiento de la cantidad de memoria adicional utilizada por un algoritmo en función del tamaño de la entrada.",
-      "back": "Complejidad espacial"
+      "front": "Notación asintótica que expresa una cota inferior del crecimiento de una función de coste.",
+      "back": "Omega grande"
     },
     {
       "id": 63,
-      "front": "Medida del crecimiento del coste de ejecución de un algoritmo en función del tamaño de los datos de entrada.",
-      "back": "Complejidad temporal"
+      "front": "Notación asintótica que expresa una cota ajustada tanto superior como inferior del orden de crecimiento de una función.",
+      "back": "Theta grande"
     },
     {
       "id": 64,
