@@ -44,7 +44,7 @@ El apartado 21 de [estilo.md](skills/estilo.md#21-material-complementario) es la
 
 En flashcards, conserva el esquema JSON y las 100 tarjetas por tema; enunciados autónomos y respuestas breves, específicas e inequívocas. Aplica la [norma de flashcards](skills/estilo.md#214-flashcards), que reúne cobertura, auditoría y formato. Los recursos antiguos y mazos Anki orientan la selección, pero no sustituyen las fuentes primarias.
 
-Las explicaciones de tests y supuestos se editan en `apuntes/explicaciones/`. Sigue el [formato de los anexos](skills/estilo.md#216-anexos-explicativos). Al modificar una pregunta, comprueba su clave, su explicación y los enlaces a los apartados citados.
+Los anexos en `apuntes/explicaciones/` se consultan en Markdown. Cada supuesto tiene un anexo completo y la cobertura de los anexos de tests se indica por tema en el README. Al modificar una pregunta con explicación, sincroniza el enunciado, la clave y la justificación. Si añades explicaciones o cambias su cobertura, actualiza el índice del README y comprueba los enlaces a los apartados citados. [Formato editorial de los anexos](skills/estilo.md#216-anexos-explicativos) · [Edición y validación](skills/editar-y-exportar.md#editar-un-anexo-explicativo).
 
 ## 4. Validación y exportación
 
@@ -53,7 +53,7 @@ Las dependencias de Python están en [requirements.txt](requirements.txt). La gu
 - En las revisiones de contenido, valida las fuentes y su coherencia, no generes ni inspecciones PDF localmente salvo petición expresa. El usuario se ocupa de la verificación visual y de maquetación de los PDF. Los controles automáticos del proceso de exportación en CI se mantienen.
 - Ejecuta `python -m scripts.pdf.validar_fuentes` al modificar material de estudio, inventarios, validadores o el workflow. No requiere dependencias externas. No confundas su resultado con una revisión semántica.
 - Si cambias flashcards, ejecuta `python -m scripts.pdf.validar_flashcards` y revisa la precisión de las definiciones. Las páginas de pregunta y respuesta se mantienen consecutivas, con fondo blanco y verde respectivamente.
-- Si cambias un test, ejecuta `python -m scripts.pdf.validar_tests` desde la raíz. Este comando valida los archivos Markdown. Comprueba aparte la exactitud de las respuestas y la concordancia de las claves con las opciones.
+- Si cambias un test o su anexo, ejecuta `python -m scripts.pdf.validar_tests` desde la raíz. Comprueba también la exactitud de las respuestas, la concordancia de las claves con las opciones y los enlaces de las explicaciones.
 - Para una exportación solicitada, usa `python -m scripts.pdf <volumen>` con `apuntes`, `tests`, `supuestos`, `resumenes` o `flashcards`. El comando `python -m scripts.pdf` exporta los cinco. La salida predeterminada es `dist/`, excluida de Git.
 - Para cambios exclusivamente documentales, revisa el diff, los enlaces y las referencias a rutas y comandos. No regeneres archivos localmente.
 - Antes de publicar, comprueba el alcance del diff y conserva los cambios preexistentes. Si se solicita push a `main`, comprueba el estado remoto y verifica el commit publicado. No crees ramas adicionales sin necesidad ni elimines ramas con trabajo no integrado.

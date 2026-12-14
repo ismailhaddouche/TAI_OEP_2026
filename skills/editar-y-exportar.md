@@ -2,7 +2,7 @@
 
 Guía operativa para mantener las fuentes, generar los cinco volúmenes y publicar versiones completas. Los criterios de redacción y diseño se definen en [estilo.md](estilo.md); las reglas de trabajo en [AGENTS.md](../AGENTS.md).
 
-[GitHub](#en-github) · [Exportación local](#en-local) · [Validación](#validar-las-fuentes-sin-generar-un-pdf) · [Arquitectura](#dónde-cambiar-cada-cosa) · [Comprobación de publicación](#comprobar-una-publicación)
+[GitHub](#en-github) · [Exportación local](#en-local) · [Validación](#validar-las-fuentes-sin-generar-un-pdf) · [Anexos explicativos](#editar-un-anexo-explicativo) · [Arquitectura](#dónde-cambiar-cada-cosa) · [Comprobación de publicación](#comprobar-una-publicación)
 
 ## En GitHub
 
@@ -76,7 +76,18 @@ python -m scripts.pdf.validar_fuentes
 
 El validador general rechaza archivos inesperados de los formatos previstos e imágenes sin referencia en `recursos/imagenes/`. GitHub Actions lo ejecuta antes de instalar las dependencias de exportación.
 
-`python -m scripts.pdf.validar_flashcards` comprueba solo los mazos JSON. `python -m scripts.pdf.validar_tests` sigue disponible para comprobar únicamente los tests. Ninguno de estos controles certifica la veracidad, la dificultad, la unicidad semántica de la respuesta válida ni la maquetación A4. Esas comprobaciones requieren revisión editorial o visual, según corresponda.
+`python -m scripts.pdf.validar_flashcards` comprueba los mazos JSON. `python -m scripts.pdf.validar_tests` comprueba el banco de tests y la concordancia de los números y las claves de sus anexos disponibles. La revisión editorial comprueba la exactitud, la dificultad, la unicidad de la respuesta válida y los enlaces a apartados del temario. La maquetación A4 se comprueba visualmente.
+
+## Editar un anexo explicativo
+
+| Material | Ruta del anexo | Cobertura |
+| --- | --- | --- |
+| Test por tema | `apuntes/explicaciones/tests/bloque-NN-tema-NN.md` | Puede ampliarse por preguntas. El README indica cuántas tienen explicación. |
+| Supuesto práctico | `apuntes/explicaciones/supuestos/supuesto-NN.md` | Veinte explicaciones por cada uno de los quince casos. |
+
+Conserva el número de la pregunta y la letra del solucionario. Si cambia la clave, actualiza también la letra del encabezado del anexo. Revisa la justificación y sigue el enlace al apartado de los apuntes para comprobar que respalda la respuesta. Si añades explicaciones a un test, actualiza el recuento en el README. [Convenciones de los anexos](estilo.md#216-anexos-explicativos).
+
+Ejecuta `python -m scripts.pdf.validar_fuentes` desde la raíz para comprobar la cobertura de los supuestos y la concordancia de las claves. Los anexos se consultan en Markdown y los generadores de Test y Supuestos prácticos exportan las preguntas y su tabla de claves.
 
 ## Dónde cambiar cada cosa
 

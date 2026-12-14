@@ -2,7 +2,7 @@
 
 Material independiente y gratuito para preparar el ingreso libre en el Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado (TAI). Producto colaborativo del Grupo TAI AGE. Los supuestos prácticos se centran en la opción de Desarrollo. No es material oficial.
 
-[Descargas PDF](#descargar-los-cinco-pdf) · [Material por tema](#material-por-tema) · [Supuestos prácticos](#supuestos-prácticos-de-desarrollo) · [Edición y mantenimiento](#adaptar-el-proyecto)
+[Descargas PDF](#descargar-los-cinco-pdf) · [Material por tema](#material-por-tema) · [Supuestos prácticos](#supuestos-prácticos-de-desarrollo) · [Respuestas explicadas](#respuestas-explicadas) · [Edición y mantenimiento](#adaptar-el-proyecto)
 
 ## Descargar los cinco PDF
 
@@ -37,13 +37,15 @@ El [programa oficial](skills/contenido.md) establece los 34 temas, distribuidos 
 
 ### Respuestas explicadas
 
+Los PDF de Test y Supuestos prácticos incluyen las claves de corrección. Consulta los anexos en Markdown para ver por qué es correcta cada respuesta explicada y localizar el apartado correspondiente de los apuntes.
+
 | Test | Preguntas explicadas |
 | --- | ---: |
-| [II.5. Sistemas de gestión de bases de datos](apuntes/explicaciones/tests/bloque-02-tema-05.md) | 100 |
-| [II.6. Inteligencia artificial e inteligencia de negocio](apuntes/explicaciones/tests/bloque-02-tema-06.md) | 13 |
-| [III.2. Lenguajes de programación](apuntes/explicaciones/tests/bloque-03-tema-02.md) | 15 |
+| [II.5. Sistemas de gestión de bases de datos](apuntes/explicaciones/tests/bloque-02-tema-05.md) | 100 de 100 |
+| [II.6. Inteligencia artificial e inteligencia de negocio](apuntes/explicaciones/tests/bloque-02-tema-06.md) | 13 de 100 |
+| [III.2. Lenguajes de programación](apuntes/explicaciones/tests/bloque-03-tema-02.md) | 15 de 100 |
 
-Los 15 supuestos de Desarrollo tienen las 20 respuestas justificadas. Cada explicación enlaza al apartado de los apuntes que la fundamenta. [Consultar los anexos por supuesto](#supuestos-prácticos-de-desarrollo).
+Los 15 supuestos de Desarrollo tienen sus 20 respuestas justificadas, con 300 explicaciones en total. [Consultar los anexos por supuesto](#supuestos-prácticos-de-desarrollo).
 
 ### Uso de las flashcards
 
@@ -93,7 +95,7 @@ python -m scripts.pdf.validar_tests
 python -m scripts.pdf.validar_flashcards
 ```
 
-El primer comando valida el inventario y los formatos de los cinco volúmenes. Los otros dos comprueban por separado tests y flashcards. GitHub Actions valida las fuentes en las solicitudes de cambio a `main` y antes de cada exportación. La exactitud del contenido y la maquetación de los PDF se revisan aparte.
+El primer comando valida las fuentes de los cinco volúmenes y sus anexos. También comprueba que estén las veinte explicaciones de cada supuesto y que las claves coincidan con el solucionario. Los otros dos comandos comprueban por separado los tests con sus anexos y las flashcards. GitHub Actions valida las fuentes en las solicitudes de cambio a `main` y antes de cada exportación. La exactitud del contenido y la maquetación de los PDF se revisan aparte.
 
 ## Material por tema
 
@@ -121,15 +123,15 @@ Cada fila reúne las fuentes de un tema, incluido el solucionario del test y su 
 | II.2. Periféricos: conectividad y administración. Elementos de impresión. Elementos de almacenamiento. Elementos de visualización y digitalización. Elementos de videoconferencia. | [Apuntes](apuntes/bloque-02-tecnologia-basica/tema-02.md) | [Preguntas](apuntes/tests/bloque-02-tema-02.md#1-cuestionario) | [Respuestas](apuntes/tests/bloque-02-tema-02.md#2-solucionario) | [Ficha](apuntes/resumenes/bloque-02/tema-02.json) | [Flashcards](apuntes/flashcards/bloque-02-tema-02.json) |
 | II.3. Tipos abstractos y estructuras de datos. Organizaciones de ficheros. Algoritmos. Formatos de información y ficheros. | [Apuntes](apuntes/bloque-02-tecnologia-basica/tema-03.md) | [Preguntas](apuntes/tests/bloque-02-tema-03.md#1-cuestionario) | [Respuestas](apuntes/tests/bloque-02-tema-03.md#2-solucionario) | [Ficha](apuntes/resumenes/bloque-02/tema-03.json) | [Flashcards](apuntes/flashcards/bloque-02-tema-03.json) |
 | II.4. Sistemas operativos. Características y elementos constitutivos. Sistemas Windows. Sistemas Unix y Linux. Sistemas operativos para dispositivos móviles. | [Apuntes](apuntes/bloque-02-tecnologia-basica/tema-04.md) | [Preguntas](apuntes/tests/bloque-02-tema-04.md#1-cuestionario) | [Respuestas](apuntes/tests/bloque-02-tema-04.md#2-solucionario) | [Ficha](apuntes/resumenes/bloque-02/tema-04.json) | [Flashcards](apuntes/flashcards/bloque-02-tema-04.json) |
-| II.5. Sistemas de gestión de bases de datos relacionales, orientados a objetos y NoSQL: características y componentes. | [Apuntes](apuntes/bloque-02-tecnologia-basica/tema-05.md) | [Preguntas](apuntes/tests/bloque-02-tema-05.md#1-cuestionario) | [Respuestas](apuntes/tests/bloque-02-tema-05.md#2-solucionario) | [Ficha](apuntes/resumenes/bloque-02/tema-05.json) | [Flashcards](apuntes/flashcards/bloque-02-tema-05.json) |
-| II.6. Fundamentos de inteligencia artificial, tecnologías asociadas y áreas de aplicación. Uso responsable y riesgos. Inteligencia de negocio y cuadros de mando. OLTP y OLAP. | [Apuntes](apuntes/bloque-02-tecnologia-basica/tema-06.md) | [Preguntas](apuntes/tests/bloque-02-tema-06.md#1-cuestionario) | [Respuestas](apuntes/tests/bloque-02-tema-06.md#2-solucionario) | [Ficha](apuntes/resumenes/bloque-02/tema-06.json) | [Flashcards](apuntes/flashcards/bloque-02-tema-06.json) |
+| II.5. Sistemas de gestión de bases de datos relacionales, orientados a objetos y NoSQL: características y componentes. | [Apuntes](apuntes/bloque-02-tecnologia-basica/tema-05.md) | [Preguntas](apuntes/tests/bloque-02-tema-05.md#1-cuestionario) | [Respuestas](apuntes/tests/bloque-02-tema-05.md#2-solucionario) · [Explicaciones](apuntes/explicaciones/tests/bloque-02-tema-05.md) | [Ficha](apuntes/resumenes/bloque-02/tema-05.json) | [Flashcards](apuntes/flashcards/bloque-02-tema-05.json) |
+| II.6. Fundamentos de inteligencia artificial, tecnologías asociadas y áreas de aplicación. Uso responsable y riesgos. Inteligencia de negocio y cuadros de mando. OLTP y OLAP. | [Apuntes](apuntes/bloque-02-tecnologia-basica/tema-06.md) | [Preguntas](apuntes/tests/bloque-02-tema-06.md#1-cuestionario) | [Respuestas](apuntes/tests/bloque-02-tema-06.md#2-solucionario) · [Explicaciones](apuntes/explicaciones/tests/bloque-02-tema-06.md) | [Ficha](apuntes/resumenes/bloque-02/tema-06.json) | [Flashcards](apuntes/flashcards/bloque-02-tema-06.json) |
 
 ### Bloque III. Desarrollo de sistemas
 
 | Tema | Apuntes | Test | Solucionario | Resumen | Flashcards |
 | --- | --- | --- | --- | --- | --- |
 | III.1. Modelado de datos, metodologías y reglas. Entidades, atributos y relaciones. Diseño de bases de datos. Diseño lógico y físico. El modelo lógico relacional. Normalización. | [Apuntes](apuntes/bloque-03-desarrollo-de-sistemas/tema-01.md) | [Preguntas](apuntes/tests/bloque-03-tema-01.md#1-cuestionario) | [Respuestas](apuntes/tests/bloque-03-tema-01.md#2-solucionario) | [Ficha](apuntes/resumenes/bloque-03/tema-01.json) | [Flashcards](apuntes/flashcards/bloque-03-tema-01.json) |
-| III.2. Lenguajes de programación. Representación de tipos de datos. Operadores. Instrucciones condicionales. Bucles y recursividad. Procedimientos, funciones y parámetros. Vectores y registros. Estructura de un programa. | [Apuntes](apuntes/bloque-03-desarrollo-de-sistemas/tema-02.md) | [Preguntas](apuntes/tests/bloque-03-tema-02.md#1-cuestionario) | [Respuestas](apuntes/tests/bloque-03-tema-02.md#2-solucionario) | [Ficha](apuntes/resumenes/bloque-03/tema-02.json) | [Flashcards](apuntes/flashcards/bloque-03-tema-02.json) |
+| III.2. Lenguajes de programación. Representación de tipos de datos. Operadores. Instrucciones condicionales. Bucles y recursividad. Procedimientos, funciones y parámetros. Vectores y registros. Estructura de un programa. | [Apuntes](apuntes/bloque-03-desarrollo-de-sistemas/tema-02.md) | [Preguntas](apuntes/tests/bloque-03-tema-02.md#1-cuestionario) | [Respuestas](apuntes/tests/bloque-03-tema-02.md#2-solucionario) · [Explicaciones](apuntes/explicaciones/tests/bloque-03-tema-02.md) | [Ficha](apuntes/resumenes/bloque-03/tema-02.json) | [Flashcards](apuntes/flashcards/bloque-03-tema-02.json) |
 | III.3. Lenguajes de interrogación de bases de datos. Estándar ANSI SQL. Procedimientos almacenados. Eventos y disparadores. | [Apuntes](apuntes/bloque-03-desarrollo-de-sistemas/tema-03.md) | [Preguntas](apuntes/tests/bloque-03-tema-03.md#1-cuestionario) | [Respuestas](apuntes/tests/bloque-03-tema-03.md#2-solucionario) | [Ficha](apuntes/resumenes/bloque-03/tema-03.json) | [Flashcards](apuntes/flashcards/bloque-03-tema-03.json) |
 | III.4. Diseño y programación orientada a objetos. Elementos y componentes software: objetos, clases, herencia, métodos, sobrecarga. Ventajas e inconvenientes. Patrones de diseño y lenguaje de modelado unificado (UML). | [Apuntes](apuntes/bloque-03-desarrollo-de-sistemas/tema-04.md) | [Preguntas](apuntes/tests/bloque-03-tema-04.md#1-cuestionario) | [Respuestas](apuntes/tests/bloque-03-tema-04.md#2-solucionario) | [Ficha](apuntes/resumenes/bloque-03/tema-04.json) | [Flashcards](apuntes/flashcards/bloque-03-tema-04.json) |
 | III.5. Arquitectura Java EE/Jakarta EE y plataforma.NET: componentes, persistencia y seguridad. Características, elementos, lenguajes y funciones en ambos entornos. Desarrollo de interfaces. | [Apuntes](apuntes/bloque-03-desarrollo-de-sistemas/tema-05.md) | [Preguntas](apuntes/tests/bloque-03-tema-05.md#1-cuestionario) | [Respuestas](apuntes/tests/bloque-03-tema-05.md#2-solucionario) | [Ficha](apuntes/resumenes/bloque-03/tema-05.json) | [Flashcards](apuntes/flashcards/bloque-03-tema-05.json) |
@@ -155,20 +157,20 @@ Cada fila reúne las fuentes de un tema, incluido el solucionario del test y su 
 
 ## Supuestos prácticos de Desarrollo
 
-| Enunciado | Solucionario |
-| --- | --- |
-| [1. Desarrollo de una aplicación para gestionar pedidos y existencias de material](apuntes/practico/supuesto-01-enunciado.md) | [Respuestas](apuntes/practico/supuesto-01-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-01.md) |
-| [2. Desarrollo de una aplicación para gestionar préstamos de equipamiento](apuntes/practico/supuesto-02-enunciado.md) | [Respuestas](apuntes/practico/supuesto-02-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-02.md) |
-| [3. Desarrollo de una aplicación para tramitar solicitudes de ayuda](apuntes/practico/supuesto-03-enunciado.md) | [Respuestas](apuntes/practico/supuesto-03-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-03.md) |
-| [4. Desarrollo de una aplicación para asistir en la consulta de documentación mediante inteligencia artificial](apuntes/practico/supuesto-04-enunciado.md) | [Respuestas](apuntes/practico/supuesto-04-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-04.md) |
-| [5. Desarrollo de una aplicación para importar y validar registros de inventario](apuntes/practico/supuesto-05-enunciado.md) | [Respuestas](apuntes/practico/supuesto-05-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-05.md) |
-| [6. Desarrollo de una aplicación para tramitar solicitudes electrónicas y emitir justificantes](apuntes/practico/supuesto-06-enunciado.md) | [Respuestas](apuntes/practico/supuesto-06-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-06.md) |
-| [7. Desarrollo de una aplicación para gestionar incidencias y notificar su resolución](apuntes/practico/supuesto-07-enunciado.md) | [Respuestas](apuntes/practico/supuesto-07-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-07.md) |
-| [8. Desarrollo de una aplicación para asignar y revisar expedientes](apuntes/practico/supuesto-08-enunciado.md) | [Respuestas](apuntes/practico/supuesto-08-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-08.md) |
-| [9. Desarrollo de una aplicación para controlar el acceso a expedientes electrónicos](apuntes/practico/supuesto-09-enunciado.md) | [Respuestas](apuntes/practico/supuesto-09-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-09.md) |
-| [10. Desarrollo de una aplicación para gestionar cursos e inscripciones del personal](apuntes/practico/supuesto-10-enunciado.md) | [Respuestas](apuntes/practico/supuesto-10-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-10.md) |
-| [11. Desarrollo de una aplicación para tramitar expedientes y vincular documentos](apuntes/practico/supuesto-11-enunciado.md) | [Respuestas](apuntes/practico/supuesto-11-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-11.md) |
-| [12. Desarrollo de una aplicación para gestionar documentos y controlar sus versiones](apuntes/practico/supuesto-12-enunciado.md) | [Respuestas](apuntes/practico/supuesto-12-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-12.md) |
-| [13. Desarrollo de una aplicación para reservar citas de atención al ciudadano](apuntes/practico/supuesto-13-enunciado.md) | [Respuestas](apuntes/practico/supuesto-13-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-13.md) |
-| [14. Desarrollo de una aplicación para clasificar y localizar solicitudes pendientes](apuntes/practico/supuesto-14-enunciado.md) | [Respuestas](apuntes/practico/supuesto-14-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-14.md) |
-| [15. Desarrollo de una aplicación para registrar y aprobar solicitudes internas de material](apuntes/practico/supuesto-15-enunciado.md) | [Respuestas](apuntes/practico/supuesto-15-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-15.md) |
+| Enunciado | Solucionario | Anexo explicativo |
+| --- | --- | --- |
+| [1. Desarrollo de una aplicación para gestionar pedidos y existencias de material](apuntes/practico/supuesto-01-enunciado.md) | [Claves](apuntes/practico/supuesto-01-solucion.md) | [Explicaciones](apuntes/explicaciones/supuestos/supuesto-01.md) |
+| [2. Desarrollo de una aplicación para gestionar préstamos de equipamiento](apuntes/practico/supuesto-02-enunciado.md) | [Claves](apuntes/practico/supuesto-02-solucion.md) | [Explicaciones](apuntes/explicaciones/supuestos/supuesto-02.md) |
+| [3. Desarrollo de una aplicación para tramitar solicitudes de ayuda](apuntes/practico/supuesto-03-enunciado.md) | [Claves](apuntes/practico/supuesto-03-solucion.md) | [Explicaciones](apuntes/explicaciones/supuestos/supuesto-03.md) |
+| [4. Desarrollo de una aplicación para asistir en la consulta de documentación mediante inteligencia artificial](apuntes/practico/supuesto-04-enunciado.md) | [Claves](apuntes/practico/supuesto-04-solucion.md) | [Explicaciones](apuntes/explicaciones/supuestos/supuesto-04.md) |
+| [5. Desarrollo de una aplicación para importar y validar registros de inventario](apuntes/practico/supuesto-05-enunciado.md) | [Claves](apuntes/practico/supuesto-05-solucion.md) | [Explicaciones](apuntes/explicaciones/supuestos/supuesto-05.md) |
+| [6. Desarrollo de una aplicación para tramitar solicitudes electrónicas y emitir justificantes](apuntes/practico/supuesto-06-enunciado.md) | [Claves](apuntes/practico/supuesto-06-solucion.md) | [Explicaciones](apuntes/explicaciones/supuestos/supuesto-06.md) |
+| [7. Desarrollo de una aplicación para gestionar incidencias y notificar su resolución](apuntes/practico/supuesto-07-enunciado.md) | [Claves](apuntes/practico/supuesto-07-solucion.md) | [Explicaciones](apuntes/explicaciones/supuestos/supuesto-07.md) |
+| [8. Desarrollo de una aplicación para asignar y revisar expedientes](apuntes/practico/supuesto-08-enunciado.md) | [Claves](apuntes/practico/supuesto-08-solucion.md) | [Explicaciones](apuntes/explicaciones/supuestos/supuesto-08.md) |
+| [9. Desarrollo de una aplicación para controlar el acceso a expedientes electrónicos](apuntes/practico/supuesto-09-enunciado.md) | [Claves](apuntes/practico/supuesto-09-solucion.md) | [Explicaciones](apuntes/explicaciones/supuestos/supuesto-09.md) |
+| [10. Desarrollo de una aplicación para gestionar cursos e inscripciones del personal](apuntes/practico/supuesto-10-enunciado.md) | [Claves](apuntes/practico/supuesto-10-solucion.md) | [Explicaciones](apuntes/explicaciones/supuestos/supuesto-10.md) |
+| [11. Desarrollo de una aplicación para tramitar expedientes y vincular documentos](apuntes/practico/supuesto-11-enunciado.md) | [Claves](apuntes/practico/supuesto-11-solucion.md) | [Explicaciones](apuntes/explicaciones/supuestos/supuesto-11.md) |
+| [12. Desarrollo de una aplicación para gestionar documentos y controlar sus versiones](apuntes/practico/supuesto-12-enunciado.md) | [Claves](apuntes/practico/supuesto-12-solucion.md) | [Explicaciones](apuntes/explicaciones/supuestos/supuesto-12.md) |
+| [13. Desarrollo de una aplicación para reservar citas de atención al ciudadano](apuntes/practico/supuesto-13-enunciado.md) | [Claves](apuntes/practico/supuesto-13-solucion.md) | [Explicaciones](apuntes/explicaciones/supuestos/supuesto-13.md) |
+| [14. Desarrollo de una aplicación para clasificar y localizar solicitudes pendientes](apuntes/practico/supuesto-14-enunciado.md) | [Claves](apuntes/practico/supuesto-14-solucion.md) | [Explicaciones](apuntes/explicaciones/supuestos/supuesto-14.md) |
+| [15. Desarrollo de una aplicación para registrar y aprobar solicitudes internas de material](apuntes/practico/supuesto-15-enunciado.md) | [Claves](apuntes/practico/supuesto-15-solucion.md) | [Explicaciones](apuntes/explicaciones/supuestos/supuesto-15.md) |
