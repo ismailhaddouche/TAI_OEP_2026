@@ -193,7 +193,7 @@ def validar(raiz=ROOT):
     for n in range(1, PRACTICE_COUNT + 1):
         enunciado = practico / f"supuesto-{n:02d}-enunciado.md"
         solucion = practico / f"supuesto-{n:02d}-solucion.md"
-        anexo = apuntes / "explicaciones" / "supuestos" / f"supuesto-{n:02d}.md"
+        anexo = practico / "explicaciones" / f"supuesto-{n:02d}.md"
         esperados_supuestos.update((enunciado, solucion))
         comprobar(enunciado, lambda: validar_supuesto(leer(enunciado), leer(solucion), n, anexo=anexo))
     comprobar("Supuestos", lambda: rutas_iguales(

@@ -1,6 +1,6 @@
 # Anexo explicativo de supuestos · Supuesto 14. Desarrollo de una aplicación para clasificar y localizar solicitudes pendientes
 
-[Enunciado y cuestionario](../../practico/supuesto-14-enunciado.md) · [Solucionario](../../practico/supuesto-14-solucion.md)
+[Enunciado y cuestionario](../supuesto-14-enunciado.md) · [Solucionario](../supuesto-14-solucion.md)
 
 ## Pregunta 1 · D
 

@@ -1,6 +1,6 @@
 # Anexo explicativo de supuestos · Supuesto 12. Desarrollo de una aplicación para gestionar documentos y controlar sus versiones
 
-[Enunciado y cuestionario](../../practico/supuesto-12-enunciado.md) · [Solucionario](../../practico/supuesto-12-solucion.md)
+[Enunciado y cuestionario](../supuesto-12-enunciado.md) · [Solucionario](../supuesto-12-solucion.md)
 
 ## Pregunta 1 · A
 

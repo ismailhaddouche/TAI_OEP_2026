@@ -44,7 +44,7 @@ El apartado 21 de [estilo.md](skills/estilo.md#21-material-complementario) es la
 
 En flashcards, conserva el esquema JSON y las 100 tarjetas por tema; enunciados autónomos y respuestas breves, específicas e inequívocas. Aplica la [norma de flashcards](skills/estilo.md#214-flashcards), que reúne cobertura, auditoría y formato. Los recursos antiguos y mazos Anki orientan la selección, pero no sustituyen las fuentes primarias.
 
-Los anexos en `apuntes/explicaciones/` se consultan en Markdown. Cada supuesto tiene un anexo completo y la cobertura de los anexos de tests se indica por tema en el README. Al modificar una pregunta con explicación, sincroniza el enunciado, la clave y la justificación. Si añades explicaciones o cambias su cobertura, actualiza el índice del README y comprueba los enlaces a los apartados citados. [Formato editorial de los anexos](skills/estilo.md#216-anexos-explicativos) · [Edición y validación](skills/editar-y-exportar.md#editar-un-anexo-explicativo).
+Los anexos de los supuestos se consultan en `apuntes/practico/explicaciones/` y los de tests en `apuntes/explicaciones/tests/`. Cada supuesto tiene un anexo completo y la cobertura de los anexos de tests se indica por tema en el README. Al modificar una pregunta con explicación, sincroniza el enunciado, la clave y la justificación. Si añades explicaciones o cambias su cobertura, actualiza el índice del README y comprueba los enlaces a los apartados citados. [Formato editorial de los anexos](skills/estilo.md#216-anexos-explicativos) · [Edición y validación](skills/editar-y-exportar.md#editar-un-anexo-explicativo).
 
 ## 4. Validación y exportación
 

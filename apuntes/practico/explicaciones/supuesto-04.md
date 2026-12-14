@@ -1,6 +1,6 @@
 # Anexo explicativo de supuestos · Supuesto 4. Desarrollo de una aplicación para asistir en la consulta de documentación mediante inteligencia artificial
 
-[Enunciado y cuestionario](../../practico/supuesto-04-enunciado.md) · [Solucionario](../../practico/supuesto-04-solucion.md)
+[Enunciado y cuestionario](../supuesto-04-enunciado.md) · [Solucionario](../supuesto-04-solucion.md)
 
 ## Pregunta 1 · D
 

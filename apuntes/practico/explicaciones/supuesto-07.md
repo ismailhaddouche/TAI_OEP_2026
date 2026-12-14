@@ -1,6 +1,6 @@
 # Anexo explicativo de supuestos · Supuesto 7. Desarrollo de una aplicación para gestionar incidencias y notificar su resolución
 
-[Enunciado y cuestionario](../../practico/supuesto-07-enunciado.md) · [Solucionario](../../practico/supuesto-07-solucion.md)
+[Enunciado y cuestionario](../supuesto-07-enunciado.md) · [Solucionario](../supuesto-07-solucion.md)
 
 ## Pregunta 1 · D
 

@@ -1,6 +1,6 @@
 # Anexo explicativo de supuestos · Supuesto 15. Desarrollo de una aplicación para registrar y aprobar solicitudes internas de material
 
-[Enunciado y cuestionario](../../practico/supuesto-15-enunciado.md) · [Solucionario](../../practico/supuesto-15-solucion.md)
+[Enunciado y cuestionario](../supuesto-15-enunciado.md) · [Solucionario](../supuesto-15-solucion.md)
 
 ## Pregunta 1 · A
 

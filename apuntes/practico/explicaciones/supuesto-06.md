@@ -1,6 +1,6 @@
 # Anexo explicativo de supuestos · Supuesto 6. Desarrollo de una aplicación para tramitar solicitudes electrónicas y emitir justificantes
 
-[Enunciado y cuestionario](../../practico/supuesto-06-enunciado.md) · [Solucionario](../../practico/supuesto-06-solucion.md)
+[Enunciado y cuestionario](../supuesto-06-enunciado.md) · [Solucionario](../supuesto-06-solucion.md)
 
 ## Pregunta 1 · C
 

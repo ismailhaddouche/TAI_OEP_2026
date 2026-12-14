@@ -1,6 +1,6 @@
 # Anexo explicativo de supuestos · Supuesto 2. Desarrollo de una aplicación para gestionar préstamos de equipamiento
 
-[Enunciado y cuestionario](../../practico/supuesto-02-enunciado.md) · [Solucionario](../../practico/supuesto-02-solucion.md)
+[Enunciado y cuestionario](../supuesto-02-enunciado.md) · [Solucionario](../supuesto-02-solucion.md)
 
 ## Pregunta 1 · A
 

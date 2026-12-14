@@ -1,6 +1,6 @@
 # Anexo explicativo de supuestos · Supuesto 5. Desarrollo de una aplicación para importar y validar registros de inventario
 
-[Enunciado y cuestionario](../../practico/supuesto-05-enunciado.md) · [Solucionario](../../practico/supuesto-05-solucion.md)
+[Enunciado y cuestionario](../supuesto-05-enunciado.md) · [Solucionario](../supuesto-05-solucion.md)
 
 ## Pregunta 1 · B
 

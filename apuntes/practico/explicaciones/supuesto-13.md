@@ -1,6 +1,6 @@
 # Anexo explicativo de supuestos · Supuesto 13. Desarrollo de una aplicación para reservar citas de atención al ciudadano
 
-[Enunciado y cuestionario](../../practico/supuesto-13-enunciado.md) · [Solucionario](../../practico/supuesto-13-solucion.md)
+[Enunciado y cuestionario](../supuesto-13-enunciado.md) · [Solucionario](../supuesto-13-solucion.md)
 
 ## Pregunta 1 · B
 

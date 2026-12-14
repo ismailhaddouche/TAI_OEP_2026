@@ -1,6 +1,6 @@
 # Anexo explicativo de supuestos · Supuesto 3. Desarrollo de una aplicación para tramitar solicitudes de ayuda
 
-[Enunciado y cuestionario](../../practico/supuesto-03-enunciado.md) · [Solucionario](../../practico/supuesto-03-solucion.md)
+[Enunciado y cuestionario](../supuesto-03-enunciado.md) · [Solucionario](../supuesto-03-solucion.md)
 
 ## Pregunta 1 · D
 

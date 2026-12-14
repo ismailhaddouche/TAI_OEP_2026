@@ -1,6 +1,6 @@
 # Anexo explicativo de supuestos · Supuesto 1. Desarrollo de una aplicación para gestionar pedidos y existencias de material
 
-[Enunciado y cuestionario](../../practico/supuesto-01-enunciado.md) · [Solucionario](../../practico/supuesto-01-solucion.md)
+[Enunciado y cuestionario](../supuesto-01-enunciado.md) · [Solucionario](../supuesto-01-solucion.md)
 
 ## Pregunta 1 · D
 

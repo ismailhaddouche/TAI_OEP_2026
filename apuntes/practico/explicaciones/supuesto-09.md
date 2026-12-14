@@ -1,6 +1,6 @@
 # Anexo explicativo de supuestos · Supuesto 9. Desarrollo de una aplicación para controlar el acceso a expedientes electrónicos
 
-[Enunciado y cuestionario](../../practico/supuesto-09-enunciado.md) · [Solucionario](../../practico/supuesto-09-solucion.md)
+[Enunciado y cuestionario](../supuesto-09-enunciado.md) · [Solucionario](../supuesto-09-solucion.md)
 
 ## Pregunta 1 · C
 

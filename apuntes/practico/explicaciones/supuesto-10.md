@@ -1,6 +1,6 @@
 # Anexo explicativo de supuestos · Supuesto 10. Cursos e inscripciones del personal
 
-[Enunciado y cuestionario](../../practico/supuesto-10-enunciado.md) · [Solucionario](../../practico/supuesto-10-solucion.md)
+[Enunciado y cuestionario](../supuesto-10-enunciado.md) · [Solucionario](../supuesto-10-solucion.md)
 
 ## Pregunta 1 · D
 

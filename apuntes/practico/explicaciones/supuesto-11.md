@@ -1,6 +1,6 @@
 # Anexo explicativo de supuestos · Supuesto 11. Desarrollo de una aplicación para tramitar expedientes y vincular documentos
 
-[Enunciado y cuestionario](../../practico/supuesto-11-enunciado.md) · [Solucionario](../../practico/supuesto-11-solucion.md)
+[Enunciado y cuestionario](../supuesto-11-enunciado.md) · [Solucionario](../supuesto-11-solucion.md)
 
 ## Pregunta 1 · D
 

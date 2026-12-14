@@ -1,6 +1,6 @@
 # Anexo explicativo de supuestos · Supuesto 8. Desarrollo de una aplicación para asignar y revisar expedientes
 
-[Enunciado y cuestionario](../../practico/supuesto-08-enunciado.md) · [Solucionario](../../practico/supuesto-08-solucion.md)
+[Enunciado y cuestionario](../supuesto-08-enunciado.md) · [Solucionario](../supuesto-08-solucion.md)
 
 ## Pregunta 1 · D
 
