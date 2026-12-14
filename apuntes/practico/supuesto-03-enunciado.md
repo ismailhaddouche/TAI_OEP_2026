@@ -255,9 +255,9 @@ var registros = await db.Solicitudes
 
 ### 2.20. Pregunta 20
 
-Se añade un método C# que obtiene de forma asíncrona un importe entero mediante `CalcularAsync()`, que retorna `Task<int>`. ¿Qué declaración e implementación son correctas?
+Al autorizar una ayuda, el controlador debe registrar un evento de nivel información con el valor de `id` en la propiedad estructurada `SolicitudId`. Con `logger` de tipo `ILogger<SolicitudesController>` y los métodos de extensión de `Microsoft.Extensions.Logging` en ámbito, ¿qué instrucción cumple ambos requisitos?
 
-- A) `async int ObtenerAsync() => await CalcularAsync();`
-- B) `async Task<int> ObtenerAsync() => await CalcularAsync();`
-- C) `Task<int> ObtenerAsync() => await CalcularAsync();`
-- D) `async Task ObtenerAsync() => await CalcularAsync();`
+- A) `logger.LogWarning("Solicitud {SolicitudId} autorizada", id);`
+- B) `logger.LogInformation("Solicitud {SolicitudId} autorizada", id);`
+- C) `logger.LogInformation($"Solicitud {id} autorizada");`
+- D) `logger.LogInformation("Solicitud {0} autorizada", id);`

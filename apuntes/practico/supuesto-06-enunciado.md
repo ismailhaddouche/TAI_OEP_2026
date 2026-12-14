@@ -114,7 +114,7 @@ Con `let total = 2;` dentro de `crearContador`, ¿qué expresión JavaScript deb
 
 ### 2.7. Pregunta 7
 
-Las variables `a` y `b` son promesas. ¿Qué expresión JavaScript devuelve una promesa que se cumple con un array de sus dos resultados en el orden de entrada, o se rechaza si alguna falla?
+Para completar la pantalla de alta, el navegador solicita de forma independiente el catálogo de material y los estados disponibles. Las promesas correspondientes son `a` y `b`. ¿Qué expresión las reúne en un array en ese orden y hace que la promesa resultante se rechace si alguna falla?
 
 - A) `Promise.all([a, b])`
 - B) `Promise.allSettled([a, b])`

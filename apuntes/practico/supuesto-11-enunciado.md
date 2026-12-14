@@ -161,12 +161,12 @@ Los expedientes 101, 102 y 103 comparten la unidad 10, y el atributo `Expediente
 
 ### 2.15. Pregunta 15
 
-Un POST a /api/expedientes crea un expediente con URI propia. ¿Qué respuesta indica la creación y comunica esa URI en una cabecera?
+Un controlador Spring MVC crea un expediente al recibir un POST a `/api/expedientes`. Con `uri` de tipo `URI`, ¿qué instrucción devuelve 201 con esa dirección en `Location` y cuerpo vacío?
 
-- A) 201 Created con `Location`.
-- B) 202 Accepted con `Retry-After`.
-- C) 200 OK con `Content-Type`.
-- D) 204 No Content con `ETag`.
+- A) `return ResponseEntity.created(uri).build();`
+- B) `return ResponseEntity.ok().location(uri).build();`
+- C) `return ResponseEntity.accepted().location(uri).build();`
+- D) `return ResponseEntity.noContent().location(uri).build();`
 
 ### 2.16. Pregunta 16
 
@@ -179,7 +179,7 @@ La unidad quiere digitalizar justificantes de varias páginas y hacer que su tex
 
 ### 2.17. Pregunta 17
 
-Cada documento empieza con un identificador de 128 bits. Si se guarda en binario sin relleno, ¿cuántos bytes ocupa ese identificador?
+El lector de documentos debe saltar un identificador binario inicial de 128 bits antes de leer el contenido. Si se almacena sin relleno, ¿a partir de qué desplazamiento en bytes comienza el contenido, contando desde cero?
 
 - A) 16.
 - B) 8.

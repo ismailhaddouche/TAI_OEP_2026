@@ -213,7 +213,7 @@ Los tamaños de tipos como entero o carácter dependen del lenguaje y la arquite
 | --- | --- |
 | Java SE 17 | byte (8), short (16), int (32), long (64 bits), todos con signo; char (16 bits sin signo, unidad UTF-16); boolean; float (32), double (64). |
 | Java | Integer es la clase envoltorio de int; String es un tipo de referencia; final impide reasignar una variable inicializada, no hace inmutable el objeto referenciado. |
-| C11 | `_Bool` es el tipo lógico; `enum` declara enumeraciones; `typedef` crea un alias de tipo. `<stdint.h>` proporciona tipos de ancho exacto cuando están disponibles, como `int32_t`. |
+| C11 | `_Bool` es el tipo lógico; `enum` declara enumeraciones; `typedef` crea un alias de tipo. `<stdint.h>` proporciona tipos de ancho exacto cuando están disponibles, como `int32_t` con signo y `uint32_t` sin signo. |
 | C# | long = System.Int64; decimal = System.Decimal (aritmética decimal de precisión finita). |
 | Python | int de precisión arbitraria limitada por memoria; float, bool, str, bytes (inmutable), bytearray (mutable), tuple (inmutable), list, dict, set, frozenset (conjunto inmutable). |
 
@@ -903,6 +903,8 @@ La llamada al procedimiento muestra Hola Ana. La función devuelve 25 y la asign
 
 Una función pura produce el mismo resultado para iguales argumentos y no modifica el estado externo observable. Las funciones pueden también tener efectos secundarios; estos deben formar parte de su contrato.
 
+En Python, `async def` declara una función de corrutina y `await` espera una operación asíncrona. `asyncio.wait_for(operacion, timeout)` fija un plazo en segundos. Si se agota, cancela la operación esperada y lanza `TimeoutError`.
+
 ### 6.3. Parámetros por valor y por referencia
 
 El <u>argumento</u> es lo que aparece en la llamada; el <u>parámetro</u> es el nombre que recibe dentro del subprograma. En `incrementar_valor(a)`, `a` es el argumento y `x`, el parámetro. Se pueden usar nombres distintos porque lo que importa es si `x` recibe una copia o queda vinculado a la variable `a`.
@@ -1238,7 +1240,7 @@ En un array contiguo de elementos de tamaño fijo s, con base de dirección B e 
 | C++17 | `std::array` (`<array>`): tamaño fijo conocido en compilación; `std::vector` (`<vector>`): tamaño dinámico; `at()` comprueba límites y lanza `std::out_of_range`. |
 | Java | Arrays de longitud fija; length indica longitud. Índice negativo o ≥ length: ArrayIndexOutOfBoundsException. |
 | C# | Array.Length; índice fuera de límites: IndexOutOfRangeException. |
-| Python | list: secuencia mutable; append añade un elemento; enumerate produce pares índice-elemento; zip combina elementos correspondientes de varios iterables. |
+| Python | `list`: secuencia mutable. `append` añade un elemento y `extend` añade los elementos del iterable. `enumerate` produce pares de índice y elemento. `zip` combina posiciones y, por defecto, se detiene al agotar el iterable más corto. |
 
 ### 8.2. Recorrido, suma, media y extremos
 
@@ -1602,6 +1604,8 @@ Un registro puede incluir otros registros o vectores. Por ejemplo, un expediente
 Un <u>tipo abstracto de datos</u> (TAD) especifica valores, operaciones y comportamiento sin imponer su representación. Por ejemplo, una pila puede implementarse con un vector o con nodos enlazados.
 
 Un diccionario puede implementarse mediante una tabla hash o un árbol de búsqueda. Un conjunto almacena elementos sin duplicados según el criterio de igualdad establecido; un multiconjunto admite repeticiones. Un mapa o diccionario asocia claves únicas con valores, en lugar de identificar posiciones mediante índices.
+
+En un diccionario de Python, la indexación mediante una clave ausente lanza `KeyError`. El método `get` devuelve `None` si la clave falta y no se indica otro valor por defecto.
 
 | Biblioteca | Colecciones |
 | --- | --- |
@@ -2409,3 +2413,4 @@ Análisis de valores límite: probar los extremos del intervalo válido y valore
 - [Oracle — API de Java SE 17](https://docs.oracle.com/en/java/javase/17/docs/api/index.html).
 - [Microsoft Learn — Referencia de C#](https://learn.microsoft.com/es-es/dotnet/csharp/language-reference/).
 - [Python — Biblioteca estándar](https://docs.python.org/es/3/library/index.html).
+- [Python 3.12 — Corrutinas y tareas asíncronas](https://docs.python.org/3.12/library/asyncio-task.html).

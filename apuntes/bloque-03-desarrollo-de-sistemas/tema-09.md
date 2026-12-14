@@ -115,7 +115,7 @@ Diátaxis distingue cuatro categorías: tutorial, guía práctica, referencia y 
 | Asciidoctor | Transformación de AsciiDoc en documentación publicable. |
 | GitHub Pages | Publicación de sitios estáticos de documentación. |
 
-Javadoc genera documentación desde declaraciones y comentarios Java; OpenAPI describe APIs HTTP y Swagger UI presenta el contrato. La generación automática no sustituye la documentación de requisitos y decisiones.
+Javadoc genera documentación desde declaraciones y comentarios Java. Sphinx puede extraer los docstrings de módulos Python mediante la extensión `autodoc`. OpenAPI describe API HTTP. Swagger UI presenta el contrato y OpenAPI Generator lo usa para generar clientes y otros artefactos en distintos lenguajes.
 
 ### 2.4. Generación asistida por IA
 
@@ -558,6 +558,7 @@ assertThrows(NumberFormatException.class,
 | Selenium y Playwright | Automatización de navegadores. |
 | Apache JMeter y LoadRunner | Pruebas de carga y rendimiento. |
 | SoapUI | Pruebas de servicios y API. |
+| Postman | Ejecución manual de peticiones HTTP, agrupadas en colecciones con variables de entorno. |
 | PMD | Análisis estático y detección de problemas de código. |
 | Checkstyle | Comprobación de convenciones de código Java. |
 | SpotBugs | Detección estática de patrones de defectos en Java; sucesor de FindBugs. |
@@ -570,6 +571,10 @@ assertThrows(NumberFormatException.class,
 | PIT | Pruebas de mutación en Java. |
 | k6 | Pruebas de carga y rendimiento. |
 | JaCoCo | Medición de cobertura de código Java. |
+
+En Mockito, `verify(doble, times(1)).operacion(valor)` comprueba una invocación con ese argumento. `never()` exige cero invocaciones que coincidan.
+
+En pytest, `@pytest.fixture` declara una fixture. Una función de prueba puede solicitarla usando su nombre como parámetro.
 
 ## 6. Programas para control de versiones
 
@@ -858,11 +863,15 @@ Release identifica entrega y puede asociar etiquetas, notas y artefactos. CHANGE
 - [OMG: Model Driven Architecture](https://www.omg.org/mda/).
 - [OpenAPI Specification](https://spec.openapis.org/oas/latest.html).
 - [Apache Maven: documentación](https://maven.apache.org/guides/).
+- [Mockito: modos de verificación](https://javadoc.io/static/org.mockito/mockito-core/5.2.0/org/mockito/verification/VerificationMode.html).
+- [Postman: colecciones de peticiones HTTP](https://learning.postman.com/v11/docs/use/use-collections/manage-collections).
 - [Gradle: documentación](https://docs.gradle.org/).
 - [Microsoft: MSBuild](https://learn.microsoft.com/visualstudio/msbuild/msbuild).
 - [Oracle: Javadoc](https://docs.oracle.com/en/java/javase/).
 - [Doxygen: manual](https://www.doxygen.nl/manual/).
 - [Sphinx: documentación](https://www.sphinx-doc.org/).
+- [pytest: fixtures](https://docs.pytest.org/en/stable/how-to/fixtures.html).
+- [OpenAPI Generator: documentación](https://openapi-generator.tech/).
 - [MkDocs: documentación](https://www.mkdocs.org/).
 - [Portal de Administración Electrónica](https://administracionelectronica.gob.es/).
 - [Manifiesto para el desarrollo ágil de software](https://agilemanifesto.org/iso/es/manifesto.html).

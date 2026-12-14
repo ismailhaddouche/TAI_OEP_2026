@@ -1325,7 +1325,7 @@ EXPLAIN PLAN FOR registra un plan estimado para sentencias como SELECT, INSERT, 
 
 Un índice compuesto suele ser especialmente útil por su prefijo inicial; el optimizador puede aplicar otras técnicas. No se garantiza un orden sin ORDER BY. Oracle no crea automáticamente índices para todas las claves foráneas. Un índice basado en funciones puede facilitar condiciones como UPPER(nombre_alumno).
 
-En PostgreSQL se utilizan EXPLAIN y EXPLAIN ANALYZE; este último ejecuta la instrucción, por lo que requiere precaución con DML.
+En PostgreSQL, `EXPLAIN` muestra el plan estimado. `EXPLAIN (FORMAT JSON)` devuelve el plan en JSON con las estimaciones de coste activadas por defecto. `COSTS FALSE` omite esas estimaciones. `EXPLAIN ANALYZE` ejecuta la instrucción y aporta medidas reales.
 
 ### 8.3. Privilegios y roles en Oracle
 
@@ -2306,6 +2306,7 @@ El diseño de consultas debe partir de la unidad que representa cada fila del re
 - [Oracle Database 19c: restricciones de integridad](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/constraint.html).
 - [Oracle Database 19c: MERGE](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/MERGE.html).
 - [PostgreSQL 18: lenguaje SQL](https://www.postgresql.org/docs/18/sql.html).
+- [PostgreSQL 17: opciones de EXPLAIN](https://www.postgresql.org/docs/17/sql-explain.html).
 - [PostgreSQL 18: expresiones de tabla](https://www.postgresql.org/docs/18/queries-table-expressions.html).
 - [PostgreSQL 18: CREATE PROCEDURE](https://www.postgresql.org/docs/18/sql-createprocedure.html).
 - [PostgreSQL 18: funciones de disparador](https://www.postgresql.org/docs/18/plpgsql-trigger.html).

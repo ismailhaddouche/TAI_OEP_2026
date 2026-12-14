@@ -287,7 +287,7 @@ Protocolo abierto cliente-servidor. Host: aplicación que administra clientes y 
 | Recursos (resources) | Proporcionar datos identificables para el contexto. | Leer el texto de un documento. |
 | Plantillas de interacción (prompts) | Reutilizar instrucciones preparadas para una tarea. | Redactar un acta a partir de campos. |
 
-Mensajes: JSON-RPC 2.0. Transportes principales: stdio (entrada y salida estándar) y Streamable HTTP. MCP no es modelo, herramienta de entrenamiento ni base de datos. A2A complementa MCP: comunicación agente-agente frente a integración de capacidades.
+Mensajes: JSON-RPC 2.0. En una sesión inicializada, `tools/list` solicita las herramientas anunciadas por el servidor. La respuesta a una petición conserva su `id` para que el cliente pueda correlacionarlas. Transportes principales: stdio (entrada y salida estándar) y Streamable HTTP. A2A complementa MCP en la comunicación entre agentes.
 
 ![Host de IA con dos clientes MCP conectados a servidores separados de herramientas y documentos; control de permisos en el host.](../../recursos/imagenes/mcp-host-clientes-servidores.svg)
 

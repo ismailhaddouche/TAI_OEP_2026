@@ -20,7 +20,7 @@ El contenedor gestiona las transacciones y la seguridad del servicio. En E1 la l
 
 ### 2.1. Pregunta 1
 
-El servidor almacena un texto en UTF-8. ¿Cuántos bytes ocupa la cadena `A€` sin BOM ni terminador?
+El equipo usa la cadena `A€` para comprobar la codificación UTF-8 en el fichero de intercambio de préstamos. ¿Cuántos bytes ocupa ese campo sin BOM ni terminador?
 
 - A) 4 bytes.
 - B) 3 bytes.
@@ -47,7 +47,7 @@ La clase de utilidades ya declara `static String tipo(int valor)`. ¿Qué segund
 
 ### 2.4. Pregunta 4
 
-¿Qué estructura abstracta permite atender las solicitudes por orden de entrada?
+Cuando se libera un ejemplar, el gestor recupera primero la solicitud de préstamo más antigua que sigue pendiente. ¿Qué estructura abstracta reproduce ese orden?
 
 - A) Árbol binario de búsqueda.
 - B) Cola FIFO.
@@ -298,9 +298,9 @@ Usa el fragmento E1 de la pregunta 15.
 
 ### 2.20. Pregunta 20
 
-En una prueba JUnit Jupiter, se quiere comprobar que `servicio.contarAbiertos()` devuelve 2. Con `Assertions` importada, ¿qué instrucción es correcta?
+En una prueba del servicio de préstamos se inyecta un doble `avisador` de tipo `Avisador` creado con Mockito. Después de confirmar el préstamo 101, ¿qué instrucción verifica que `avisar(101L)` se llamó exactamente una vez?
 
-- A) `Assertions.assertFalse(servicio.contarAbiertos() == 2);`
-- B) `Assertions.assertNotEquals(2, servicio.contarAbiertos());`
-- C) `Assertions.assertNull(servicio.contarAbiertos());`
-- D) `Assertions.assertEquals(2, servicio.contarAbiertos());`
+- A) `Mockito.verify(avisador, Mockito.never()).avisar(101L);`
+- B) `Mockito.verify(avisador, Mockito.times(2)).avisar(101L);`
+- C) `Mockito.verify(avisador, Mockito.times(1)).avisar(102L);`
+- D) `Mockito.verify(avisador, Mockito.times(1)).avisar(101L);`

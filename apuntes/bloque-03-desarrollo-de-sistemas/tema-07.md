@@ -1258,7 +1258,9 @@ El back-end enruta, valida, autoriza, aplica reglas y accede a datos. Puede devo
 | Perl | Procesamiento de texto y CGI histórico. |
 | VBScript | Scripting histórico de Microsoft; no es una opción web moderna multiplataforma. |
 
-TypeScript añade tipos estáticos a JavaScript; `tsc` transforma fuentes TypeScript a JavaScript. Las interfaces TypeScript no validan por sí solas datos de ejecución. Python usa sangría para bloques, listas indexadas desde cero, diccionarios por clave y comprensiones de lista. Beautiful Soup analiza HTML/XML; openpyxl libros XLSX; Keras aprendizaje profundo. Bash y PowerShell se usan principalmente en automatización.
+TypeScript añade tipos estáticos a JavaScript y `tsc` transforma sus fuentes. En una unión discriminada, comprobar una propiedad con valores literales como `ok: true` y `ok: false` permite acotar las variantes y el tipo de sus demás propiedades dentro de cada rama. Las interfaces TypeScript no validan por sí solas datos de ejecución.
+
+Python usa sangría para bloques, listas indexadas desde cero, diccionarios por clave y comprensiones de lista. Beautiful Soup analiza HTML/XML, openpyxl trabaja con libros XLSX y Keras se usa en aprendizaje profundo. Bash y PowerShell se usan principalmente en automatización.
 
 ### 10.2. Ecosistemas, herramientas y pilas
 

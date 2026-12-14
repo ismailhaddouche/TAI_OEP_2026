@@ -191,12 +191,12 @@ Se requiere actualizar `stock` restando dos unidades al producto 10, solo si hay
 
 ### 2.16. Pregunta 16
 
-El equipo quiere ver el plan estimado de Q3 sin ejecutarla en PostgreSQL. ¿Qué debe anteponer a la consulta?
+El equipo necesita guardar el plan estimado de Q3 como JSON para comparar costes entre versiones. En PostgreSQL 17, ¿qué debe anteponer a la consulta para obtenerlo con los costes estimados sin ejecutar Q3?
 
-- A) `EXPLAIN ANALYZE`.
-- B) `PREPARE`.
-- C) `EXPLAIN`.
-- D) `VACUUM ANALYZE`.
+- A) `EXPLAIN (ANALYZE TRUE, FORMAT JSON)`
+- B) `EXPLAIN (FORMAT JSON, COSTS FALSE)`
+- C) `EXPLAIN (FORMAT JSON)`
+- D) `EXPLAIN (FORMAT TEXT, COSTS TRUE)`
 
 ### 2.17. Pregunta 17
 

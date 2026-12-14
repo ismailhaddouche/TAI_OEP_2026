@@ -26,12 +26,12 @@
 - d) Regresión supervisada.
 
 
-**4.** Un equipo valora ajustar un modelo mediante fine-tuning en vez de añadir un documento al prompt. Señale la afirmación que distingue ambas alternativas.
+**4.** En un sistema de generación aumentada por recuperación (RAG) con el modelo congelado, todas estas acciones pueden formar parte de la respuesta, EXCEPTO una. Señálela.
 
-- a) El fine-tuning modifica el historial de mensajes de la aplicación.
-- b) El prompt ajusta los pesos durante la generación de la respuesta.
-- c) El fine-tuning ajusta parámetros del modelo.
-- d) Los dos métodos actualizan los pesos para incorporar la información nueva.
+- a) Identificar fragmentos relacionados con la consulta.
+- b) Incorporar texto recuperado a la entrada del modelo.
+- c) Ajustar mediante entrenamiento los pesos del modelo con los fragmentos.
+- d) Generar la respuesta usando los fragmentos incluidos en el contexto.
 
 **5.** El conjunto final de prueba se reserva para evaluar el resultado. Indique el conjunto de datos que se utiliza habitualmente para elegir los hiperparámetros.
 
@@ -40,12 +40,12 @@
 - c) Producción sin control.
 - d) Entrenamiento.
 
-**6.** Un cuadro de mando reúne medidas de actividad. Señale la condición que distingue a un KPI de una medida cualquiera.
+**6.** Al preparar un indicador clave de rendimiento (KPI), ¿qué decisión NO establece su relación con un objetivo clave?
 
-- a) Se distingue por representar un resultado financiero.
-- b) No requiere una definición reproducible.
-- c) Se define como un porcentaje sobre el total de observaciones.
-- d) Se vincula a un objetivo clave definido.
+- a) Definir la meta de cumplimiento a la que contribuye el indicador.
+- b) Vincularlo a un objetivo estratégico del organismo.
+- c) Usarlo para medir el avance hacia un objetivo operativo clave.
+- d) Actualizar el valor a diario sin relacionarlo con un objetivo definido.
 
 **7.** El objetivo habitual del preentrenamiento de un modelo de lenguaje autorregresivo es:
 
@@ -68,12 +68,12 @@
 - c) Shuffle.
 - d) Map.
 
-**10.** En un paso del muestreo se fija `top-k = 3`. Indique cómo afecta ese ajuste al conjunto de tokens candidatos.
+**10.** En un paso de generación se aplica `top-k = 3` y hay cinco tokens con puntuaciones distintas. ¿Cuál de los siguientes NO puede seleccionarse en ese paso?
 
-- a) Conserva el 3 % de la probabilidad acumulada.
-- b) Genera tres respuestas iguales a partir del mismo contexto.
-- c) Limita la respuesta completa a tres tokens.
-- d) Limita la selección a los tres tokens de mayor puntuación.
+- a) El de mayor puntuación.
+- b) El de segunda mayor puntuación.
+- c) El de tercera mayor puntuación.
+- d) El de cuarta mayor puntuación.
 
 **11.** ¿Qué describe Model Context Protocol (MCP)?
 
@@ -124,19 +124,19 @@
 - c) `AGENTS.md`.
 - d) `package.json`.
 
-**18.** Señale la carga de trabajo que mejor caracteriza a un sistema OLTP.
+**18.** ¿Qué operación NO es propia de la carga operativa de un sistema OLTP de gestión de pedidos?
 
-- a) Consultas históricas agregadas sobre millones de filas como finalidad principal.
-- b) Entrenamiento distribuido de redes neuronales.
-- c) Generación de cubos sin datos operativos.
-- d) Muchas transacciones breves y concurrentes de alta, consulta y modificación.
+- a) Insertar el pedido que acaba de confirmar un usuario.
+- b) Actualizar el stock asociado a un pedido dentro de una transacción.
+- c) Consultar por identificador el estado de un pedido pendiente.
+- d) Consolidar varios años de pedidos por territorio para construir series históricas.
 
-**19.** Al pasar de un esquema en estrella a uno en copo de nieve, señale el cambio que se introduce en las dimensiones.
+**19.** Al pasar de un esquema en estrella a uno en copo de nieve, ¿qué cambio va en sentido contrario a esa transformación?
 
-- a) Sustituye las dimensiones por registros de transacciones sin claves.
-- b) Elimina todas las relaciones entre hechos y dimensiones.
-- c) Normaliza determinadas dimensiones en tablas relacionadas.
-- d) Exige almacenar las medidas en cada dimensión.
+- a) Separar en otra tabla el país asociado a la dimensión de provincia.
+- b) Referenciar una dimensión auxiliar desde otra dimensión.
+- c) Fusionar con la dimensión principal las tablas de sus jerarquías para reducir uniones.
+- d) Introducir claves entre las tablas que componen una dimensión normalizada.
 
 **20.** ¿Qué caracteriza a una dimensión auxiliar (outrigger dimension) en el modelado dimensional?
 
@@ -145,19 +145,19 @@
 - c) Es referenciada desde otra dimensión.
 - d) Es la tabla de hechos a la que apuntan las dimensiones compartidas.
 
-**21.** Un servicio registra TTFT durante la inferencia generativa. ¿A qué magnitud corresponde esa métrica?
+**21.** Un equipo mide el tiempo hasta el primer token (TTFT) desde que el cliente envía la petición. ¿Qué intervalo NO forma parte de esa medida?
 
-- a) Número total de parámetros.
-- b) Tiempo hasta la emisión del primer token.
-- c) Exactitud factual de la respuesta.
-- d) Tamaño de los lotes de entrenamiento.
+- a) La espera en cola antes de procesar la petición.
+- b) La generación de los tokens posteriores al primero.
+- c) El procesamiento del contexto de entrada antes de emitir la respuesta.
+- d) El tiempo que tarda el primer token en llegar al cliente.
 
-**22.** ¿Qué es un embedding en un sistema de recuperación semántica?
+**22.** ¿Qué objetivo NO queda garantizado por un embedding semántico de texto?
 
-- a) Un archivo que contiene todos los documentos originales.
-- b) Una clave privada de autenticación.
-- c) Una etiqueta discreta de clasificación.
-- d) Una representación vectorial de un elemento.
+- a) Representar un fragmento mediante coordenadas numéricas.
+- b) Calcular proximidades entre representaciones del mismo modelo.
+- c) Ordenar candidatos según una medida de similitud con la consulta.
+- d) Recuperar exactamente todos los caracteres del texto a partir del vector.
 
 **23.** ¿Qué mecanismo caracteriza la arquitectura Transformer?
 
@@ -173,12 +173,12 @@
 - c) Generar código de barras.
 - d) Convertir texto en voz sintética.
 
-**25.** En un esquema en estrella, señale el contenido habitual de su tabla central.
+**25.** En un esquema en estrella para el análisis de pedidos, cada fila de la tabla de hechos representa una línea de pedido. ¿Qué campo se guarda normalmente en una dimensión y NO en la tabla de hechos?
 
-- a) Descripciones de dimensiones sin medidas ni referencias a otras tablas.
-- b) Medidas y claves de dimensiones.
-- c) Los pesos de un modelo predictivo.
-- d) Los metadatos de los usuarios que consultan el almacén.
+- a) Clave que enlaza con la dimensión de fecha.
+- b) Descripción de la familia comercial del producto.
+- c) Importe de la línea de pedido.
+- d) Cantidad de unidades de la línea de pedido.
 
 **26.** Una unidad resuelve 90 de 100 solicitudes en plazo y otra 60 de 200. ¿Cuál es el porcentaje global de cumplimiento?
 
@@ -201,13 +201,12 @@
 - c) La inferencia se realiza cerca del origen de los datos.
 - d) Traslada la inferencia a un centro remoto y reserva el dispositivo para capturar los datos.
 
-**29.** Se quiere estandarizar una variable antes de entrenar un clasificador. ¿De qué datos deben estimarse la media y la desviación típica para evitar que la prueba influya en el entrenamiento?
+**29.** Antes de entrenar un clasificador se divide el conjunto disponible en entrenamiento y prueba. ¿Qué práctica provoca fuga de información desde el conjunto de prueba?
 
-- a) Del conjunto de prueba, y se aplican sus valores al de entrenamiento.
-- b) Solo del conjunto de entrenamiento; luego se aplican los mismos valores al de prueba.
-- c) Por separado del conjunto de prueba para transformar cada una de sus filas.
-- d) Del conjunto de entrenamiento y del de prueba antes de separarlos.
-
+- a) Ajustar el escalado con las filas de entrenamiento.
+- b) Calcular la media del escalado con filas de entrenamiento y de prueba juntas.
+- c) Aplicar a prueba la transformación ajustada con entrenamiento.
+- d) Medir el rendimiento final sobre prueba después de entrenar.
 
 **30.** Durante el entrenamiento se introducen restricciones o penalizaciones para reducir el sobreajuste. Identifique la técnica.
 
@@ -237,12 +236,12 @@
 - c) Las posiciones posteriores, sin incluir la actual.
 - d) La propia y las anteriores.
 
-**34.** Una entidad implanta un data warehouse. Señale su finalidad frente a la del sistema transaccional.
+**34.** ¿Qué requisito NO caracteriza la función principal de un almacén de datos orientado a inteligencia de negocio?
 
-- a) Sustituir las bases operativas para gestionar sus transacciones en tiempo real.
-- b) Centralizar claves criptográficas para las aplicaciones de la entidad.
-- c) Ejecutar inferencia con una red neuronal sobre eventos en curso.
-- d) Integrar datos históricos orientados al análisis.
+- a) Integrar datos de distintos procesos de la organización.
+- b) Conservar series históricas para analizar su evolución.
+- c) Facilitar consultas analíticas por dimensiones de negocio.
+- d) Actualizar inmediatamente existencias por cada compra confirmada.
 
 **35.** En el entrenamiento de una red neuronal, seleccione la afirmación que describe la función de la retropropagación.
 
@@ -414,12 +413,12 @@
 - c) Hash criptográfico.
 - d) ReLU por sí sola.
 
-**59.** En MCP, ¿qué componente administra las conexiones de clientes con servidores y coordina su uso en la aplicación de IA?
+**59.** En una arquitectura MCP, ¿qué responsabilidad corresponde al servidor y NO al host de la aplicación?
 
-- a) Host.
-- b) Modelo de embeddings.
-- c) Servidor de base de datos.
-- d) Tokenizador.
+- a) Publicar las herramientas que ofrece el servicio remoto.
+- b) Administrar las conexiones de sus clientes MCP con los servidores.
+- c) Coordinar el uso de las capacidades en la aplicación de IA.
+- d) Centralizar las políticas de consentimiento de la aplicación.
 
 **60.** Se entrena un sistema para predecir la duración de una tramitación utilizando ejemplos con duración conocida. ¿Qué tarea realiza?
 
@@ -442,12 +441,12 @@
 - c) Aumenta la concentración de probabilidad en los tokens con mayor puntuación.
 - d) Amplía el número de tokens que el modelo puede retener en la ventana de contexto.
 
-**63.** En el diseño de una tabla de hechos se especifica su granularidad. Indique a qué se refiere esa decisión.
+**63.** Al diseñar una tabla de hechos, ¿qué decisión NO fija su granularidad?
 
-- a) La frecuencia de entrenamiento de un modelo.
-- b) El número de usuarios del cuadro de mando.
-- c) Qué representa cada fila de la tabla.
-- d) La memoria física del servidor.
+- a) Representar una línea de pedido por fila.
+- b) Representar el saldo de cada cuenta al cierre de un día por fila.
+- c) Elegir el tipo de compresión de los archivos que guardan la tabla.
+- d) Representar por fila el total mensual de una unidad.
 
 **64.** ¿Qué operación muestra la versión instalada de TensorFlow después de importar el módulo como `tf` en Python?
 
@@ -485,12 +484,12 @@
 - c) Pig Latin.
 - d) Spark SQL.
 
-**69.** Un analista pasa de solicitudes por año a solicitudes por trimestre y mes. ¿Qué operación OLAP realiza?
+**69.** ¿Cuál de las siguientes operaciones NO es un ejemplo de drill-down en un cubo OLAP?
 
-- a) Slice.
-- b) Pivot.
-- c) Drill-down.
-- d) Roll-up.
+- a) Pasar de solicitudes por año a solicitudes por trimestre.
+- b) Pasar de expedientes por comunidad autónoma a expedientes por provincia.
+- c) Pasar de ingresos por mes a ingresos por año.
+- d) Pasar de ventas por categoría a ventas por producto.
 
 **70.** ¿Qué diferencia la fecha de corte del conocimiento aprendido de la ventana de contexto?
 

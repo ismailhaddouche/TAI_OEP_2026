@@ -123,12 +123,12 @@
 - c) Asignar privilegios de acceso a los roles de base de datos.
 - d) Evaluar posibles órdenes de reunión de tablas.
 
-**18.** Al evaluar si conviene añadir un índice secundario, señale la afirmación que describe el efecto sobre consultas y escrituras.
+**18.** Respecto a un índice secundario, señale la afirmación INCORRECTA.
 
-- a) Reducen el coste de las escrituras porque la estructura auxiliar la mantiene el optimizador durante las consultas.
-- b) Garantizan orden de salida sin ORDER BY.
-- c) Aceleran las consultas sin ocupar espacio persistente porque residen en la memoria del optimizador.
-- d) Pueden acelerar consultas, pero introducen costes de mantenimiento en escrituras.
+- a) Puede acelerar las consultas que usan su clave de búsqueda.
+- b) Requiere espacio adicional para almacenar la estructura.
+- c) Una escritura que afecta al índice puede aumentar su coste de mantenimiento.
+- d) Su mantenimiento solo es necesario cuando se usa para consultar.
 
 **19.** Una aplicación atiende peticiones sucesivas al mismo SGBD y utiliza un pool de conexiones. Señale la ventaja de este recurso.
 
@@ -312,12 +312,12 @@
 - c) SPARQL.
 - d) T-SQL.
 
-**45.** La columna `importe` ya es `NOT NULL`. Seleccione la restricción que impide almacenar valores negativos.
+**45.** Una columna SQL entera `importe` admite valores nulos y tiene la restricción `CHECK (importe >= 0)`. ¿Qué valor NO puede almacenar?
 
-- a) `UNIQUE (importe)`.
-- b) `DEFAULT 0`.
-- c) `FOREIGN KEY (importe)`.
-- d) `CHECK (importe >= 0)`.
+- a) `NULL`.
+- b) `0`.
+- c) `1`.
+- d) `-1`.
 
 **46.** En una colección MongoDB, `departamento` es un documento anidado y `departamento.id` es un valor numérico escalar. ¿Qué filtro selecciona los documentos cuyo identificador de departamento es 10?
 
@@ -550,12 +550,12 @@
 - c) LSM.
 - d) Hash.
 
-**79.** ¿Qué característica tiene una vista materializada?
+**79.** ¿Qué afirmación NO describe el funcionamiento de una vista materializada?
 
-- a) Almacena resultados de una consulta que pueden requerir refresco.
-- b) Garantiza actualización inmediata en todos los gestores.
-- c) Es una clave candidata compuesta.
-- d) Almacena la definición de la consulta y calcula su resultado en cada lectura.
+- a) Recalcula la consulta base en cada lectura de la vista.
+- b) Puede mostrar datos anteriores a los de sus tablas base.
+- c) Conserva el resultado de una consulta como estructura persistente.
+- d) Puede incorporar cambios de las tablas base mediante un refresco.
 
 **80.** Una vista conserva la interfaz de una aplicación después de modificar el esquema conceptual. ¿Qué objetivo se persigue?
 

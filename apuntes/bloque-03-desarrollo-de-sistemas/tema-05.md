@@ -138,6 +138,8 @@ Las expresiones lambda implementan interfaces funcionales, como `Predicate<T>`, 
 
 Spring MVC desarrolla aplicaciones web mediante MVC; Spring Data facilita el acceso a datos; Spring Security aporta autenticación y autorización. Spring Boot simplifica la configuración y ejecución de aplicaciones, habitualmente con servidor incorporado.
 
+En un controlador Spring MVC, `ResponseEntity.created(uri).build()` devuelve una respuesta HTTP 201 sin cuerpo con `Location` apuntando a `uri`. Spring JDBC ofrece `JdbcTemplate` para ejecutar SQL con parámetros y gestionar operaciones repetitivas de JDBC.
+
 ### 1.6. Concurrencia y tareas
 
 Un hilo es una unidad de ejecución dentro de un proceso. `Thread.start()` inicia un hilo; llamar a `run()` directamente no crea otro hilo. `join()` espera su terminación y `sleep()` suspende temporalmente el hilo actual sin liberar los monitores que posee.
@@ -983,6 +985,8 @@ flowchart TD
 
 `Use()` incorpora middleware al procesamiento de solicitudes y puede delegar el trabajo al siguiente componente. `Run()` permite registrar un componente terminal que no continúa la cadena. El enrutamiento selecciona el endpoint que corresponde a la solicitud. Cuando se aplican ambas operaciones, primero se autentica al usuario y después se comprueban sus permisos.
 
+`ILogger<T>` permite registrar eventos con una categoría asociada al tipo `T`. `LogInformation("Solicitud {SolicitudId} autorizada", id)` registra un evento informativo y entrega al proveedor el argumento asociado al marcador `SolicitudId` para su tratamiento como dato estructurado.
+
 | Elemento | Función |
 | --- | --- |
 | Kestrel | Servidor HTTP multiplataforma de ASP.NET Core. |
@@ -1076,6 +1080,8 @@ while (lector.Read())
 
 Los índices de columnas del lector empiezan en **0**. El pool de conexiones del proveedor reutiliza conexiones físicas; liberar la conexión lógica permite su reutilización.
 
+Dapper añade métodos de extensión a la conexión de ADO.NET. `Query<T>()` ejecuta la consulta SQL indicada por la aplicación y mapea sus filas a objetos de tipo `T`.
+
 ### 8.2. Entity Framework y EF Core
 
 Entity Framework (EF) y Entity Framework Core son ORM de .NET. EF 6 corresponde a la rama anterior; EF Core constituye la evolución moderna con arquitectura y APIs propias. El ORM no sustituye al motor de datos.
@@ -1119,6 +1125,8 @@ EF Core configura el mapeo por convenciones, anotaciones de datos y Fluent API. 
 | `OnDelete()` | Comportamiento ante eliminación. |
 | `IsConcurrencyToken()` / `[Timestamp]` | Control de concurrencia optimista. |
 
+Con un token de concurrencia como `rowversion` en SQL Server, EF Core incluye la versión original en la condición de actualización. Si la fila ha cambiado y el predicado no coincide, lanza `DbUpdateConcurrencyException`.
+
 Ejemplo de fragmento Fluent API dentro de `OnModelCreating()`, con `modelBuilder` y la clase `Alumno` disponibles:
 
 ```csharp
@@ -1131,7 +1139,7 @@ modelBuilder.Entity<Alumno>()
 
 ### 8.4. Consultas, transacciones y migraciones
 
-EF Core integra LINQ para consultar entidades. La parametrización y traducción dependen del proveedor y del tipo de consulta; el SQL construido mediante concatenación de datos externos debe evitarse.
+EF Core integra LINQ para consultar entidades. En una consulta SQL mediante `FromSqlInterpolated`, los valores interpolados se envían como parámetros. La aplicación puede mantener fijos el texto y los identificadores de la consulta y pasar los datos externos como valores.
 
 `SaveChanges()` agrupa las modificaciones de una llamada en una transacción cuando el proveedor la admite. `Database.BeginTransaction()` permite delimitar varias operaciones explícitamente; `TransactionScope` coordina transacciones según los recursos y plataformas compatibles.
 
@@ -1163,6 +1171,8 @@ ASP.NET clásico dispone de estado de aplicación, estado de sesión, caché y c
 ### 9.3. APIs HTTP y comunicación
 
 ASP.NET Core Web API utiliza controladores y acciones; `[ApiController]` habilita comportamientos específicos de API. `[Route]`, `[HttpGet]`, `[HttpPost]` y otros atributos declaran rutas y métodos. `[FromRoute]`, `[FromQuery]` y `[FromBody]` indican orígenes de parámetros.
+
+La restricción de ruta `{id:int}` solo admite un segmento convertible a entero. Si el segmento incumple la restricción y ninguna otra ruta coincide, se devuelve 404.
 
 Minimal APIs permiten registrar endpoints directamente mediante `MapGet()`, `MapPost()` y métodos equivalentes. Ejemplo completo de `Program.cs` para un proyecto ASP.NET Core con SDK y referencias del framework web:
 
@@ -1320,6 +1330,10 @@ Las tecnologías ORM correspondientes son Jakarta Persistence y Entity Framework
 - [Microsoft Learn: Common Language Runtime](https://learn.microsoft.com/en-us/dotnet/standard/clr).
 - [Microsoft Learn: LINQ](https://learn.microsoft.com/en-us/dotnet/csharp/linq/).
 - [Microsoft Learn: ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/).
+- [Microsoft Learn: enrutamiento de ASP.NET Core](https://learn.microsoft.com/aspnet/core/fundamentals/routing).
+- [Microsoft Learn: concurrencia optimista en EF Core](https://learn.microsoft.com/ef/core/saving/concurrency).
+- [Microsoft Learn: consultas SQL en EF Core](https://learn.microsoft.com/ef/core/querying/sql-queries).
+- [Dapper: documentación](https://github.com/DapperLib/Dapper).
 - [Microsoft Learn: inyección de dependencias en .NET](https://learn.microsoft.com/en-us/dotnet/core/extensions/dependency-injection).
 - [Microsoft Learn: ADO.NET](https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/).
 - [Microsoft Learn: Entity Framework Core](https://learn.microsoft.com/en-us/ef/core/).
@@ -1348,6 +1362,8 @@ Las tecnologías ORM correspondientes son Jakarta Persistence y Entity Framework
 - [Microsoft Learn: Console.ReadLine](https://learn.microsoft.com/en-us/dotnet/api/system.console.readline).
 - [Microsoft Learn: SqlDataReader](https://learn.microsoft.com/en-us/dotnet/api/microsoft.data.sqlclient.sqldatareader).
 - [Spring Boot 3.2 — Getting Started](https://docs.spring.io/spring-boot/docs/3.2.x/reference/html/getting-started.html).
+- [Spring Framework: API de ResponseEntity](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/http/ResponseEntity.html).
+- [Spring Framework: JdbcTemplate](https://docs.spring.io/spring-framework/reference/data-access/jdbc/core.html).
 - [Microsoft Learn — AssemblyLoadContext](https://learn.microsoft.com/es-es/dotnet/core/dependency-loading/understanding-assemblyloadcontext).
 - [Apache Tomcat — Lifecycle listeners](https://tomcat.apache.org/tomcat-10.1-doc/config/listeners.html).
 - [Microsoft Learn — Logging in .NET](https://learn.microsoft.com/en-us/dotnet/core/extensions/logging).

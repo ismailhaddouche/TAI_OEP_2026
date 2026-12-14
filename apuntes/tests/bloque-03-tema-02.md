@@ -11,12 +11,12 @@
 - c) `std::sort`
 - d) `std::reverse`
 
-**2.** En C#, `nombre` es una cadena que puede ser nula. Complete `nombre ____ "sin nombre"` para obtener el literal solo cuando la variable sea nula.
+**2.** En C# se evalúa `nombre ?? "sin nombre"`. ¿En qué caso NO se devuelve el valor original de `nombre`?
 
-- a) `!!`
-- b) `?:`
-- c) `?.`
-- d) `??`
+- a) Contiene la cadena vacía.
+- b) Contiene un espacio.
+- c) Contiene la cadena `Ana`.
+- d) Contiene `null`.
 
 **3.** En Java se quiere provocar explícitamente una excepción en el cuerpo de un método cuando un argumento no es válido. Señale la palabra reservada que ejecuta ese lanzamiento.
 
@@ -53,12 +53,12 @@
 - c) SQL
 - d) Bash
 
-**8.** ¿Cuántos bits tiene el tipo primitivo long de Java SE 17?
+**8.** ¿Cuál de estos valores NO puede representarse con el tipo primitivo `long` de Java SE 17?
 
-- a) 16
-- b) 128
-- c) 64
-- d) 32
+- a) −2⁶³.
+- b) 2⁶³ − 1.
+- c) 2⁶³.
+- d) 0.
 
 **9.** Una validación acepta enteros desde 1 hasta 100. Un test prueba los valores 0, 1, 2, 99, 100 y 101. Indique la técnica aplicada.
 
@@ -109,12 +109,12 @@
 - c) Heapsort
 - d) Quicksort
 
-**16.** ¿En qué cabecera de C11 se declaran los tipos enteros de ancho exacto cuando están disponibles, como int32_t?
+**16.** En C11, suponiendo disponibles los tipos de ancho exacto siguientes de `<stdint.h>`, ¿cuál NO representa un entero con signo?
 
-- a) `<limits.h>`
-- b) `<float.h>`
-- c) `<stddef.h>`
-- d) `<stdint.h>`
+- a) `int8_t`.
+- b) `int16_t`.
+- c) `int32_t`.
+- d) `uint32_t`.
 
 **17.** En Python, la presencia en el cuerpo de una función de la siguiente palabra reservada hace que sea una función generadora:
 
@@ -123,12 +123,12 @@
 - c) `assert`
 - d) `yield`
 
-**18.** Se desea impedir que se reasigne en Java una variable ya inicializada. El modificador que se aplica a la variable es:
+**18.** En Java se declara `final ArrayList<String> nombres = new ArrayList<>();`. ¿Qué operación NO queda prohibida por `final`?
 
-- a) `static`
-- b) `volatile`
-- c) `final`
-- d) `transient`
+- a) `nombres = new ArrayList<>();`
+- b) `nombres = null;`
+- c) `nombres.add("Ana");`
+- d) `nombres = nombres;`
 
 **19.** ¿Qué palabra reservada de Java introduce la declaración de excepciones de un método?
 
@@ -165,12 +165,12 @@
 - c) `short`
 - d) `nint`
 
-**24.** Un programa Python recibe una secuencia de octetos y necesita modificar sus elementos por índice. Señale el tipo incorporado que lo permite.
+**24.** En Python, ¿qué operación puede realizarse con `bytearray` pero NO directamente con `bytes`?
 
-- a) `bytearray`
-- b) `tuple`
-- c) `bytes`
-- d) `str`
+- a) Asignar un nuevo valor a un octeto existente por índice.
+- b) Consultar el primer octeto mediante un índice válido.
+- c) Obtener el número de octetos con `len`.
+- d) Recorrer los octetos en el orden de la secuencia.
 
 **25.** En C11 se declara una variable local cuyo almacenamiento debe durar toda la ejecución, sin ampliar su ámbito al resto del programa. La palabra reservada que lo permite es:
 
@@ -179,12 +179,12 @@
 - c) `register`
 - d) `auto`
 
-**26.** ¿Qué excepción produce en Java el acceso a un índice negativo de un array no nulo?
+**26.** En Java, el array `datos` contiene tres elementos. ¿Qué acceso NO es válido para ese array?
 
-- a) `ArrayStoreException`
-- b) `ArrayIndexOutOfBoundsException`
-- c) `NegativeArraySizeException`
-- d) `IllegalArgumentException`
+- a) `datos[0]`.
+- b) `datos[-1]`.
+- c) `datos[1]`.
+- d) `datos[2]`.
 
 **27.** En Java se desplaza a la derecha un entero y se necesita rellenar con ceros las posiciones que se liberan, incluso si es negativo. Para ello se utiliza:
 
@@ -193,12 +193,12 @@
 - c) `>>>`
 - d) `^`
 
-**28.** En Python, `nueva_linea` es una lista que se quiere añadir como un único elemento al final de la lista `datos`, sin incorporar sus elementos uno a uno. Seleccione el método.
+**28.** En Python, `nueva_linea` contiene dos valores y `datos` es una lista. ¿Qué operación NO añade `nueva_linea` como un único elemento al final?
 
-- a) `insertAll`
-- b) `add`
-- c) `extend`
-- d) `append`
+- a) `datos.append(nueva_linea)`
+- b) `datos.extend([nueva_linea])`
+- c) `datos += [nueva_linea]`
+- d) `datos.extend(nueva_linea)`
 
 **29.** ¿Qué función de C11 permite convertir texto a entero largo e identificar dónde termina la conversión?
 
@@ -228,12 +228,12 @@
 - c) `find`
 - d) `binarySearch`
 
-**33.** Un programa C++17 necesita un contenedor estándar de tamaño fijo, conocido en compilación, para veinte elementos. Indique el tipo que ofrece esa estructura.
+**33.** En C++17 se declara `std::array<int, 20> valores{};`. ¿Qué operación NO proporciona ese contenedor?
 
-- a) `std::array`
-- b) `std::deque`
-- c) `std::vector`
-- d) `std::list`
+- a) Añadir un elemento y aumentar su tamaño a 21.
+- b) Consultar su tamaño mediante `size()`.
+- c) Acceder al primer elemento con un índice válido.
+- d) Obtener iteradores para recorrer sus elementos.
 
 **34.** ¿Qué algoritmo de ordenación utiliza un pivote para dividir el conjunto de elementos?
 
@@ -277,12 +277,12 @@
 - c) Secuencial
 - d) Interpolación
 
-**40.** En Python se necesita conservar una colección de elementos distintos, sin permitir adiciones ni eliminaciones. El tipo incorporado adecuado es:
+**40.** En Python se guarda `s = frozenset({1, 2})`. ¿Qué operación NO está disponible para ese objeto?
 
-- a) `dict`
-- b) `list`
-- c) `frozenset`
-- d) `set`
+- a) `1 in s`
+- b) `len(s)`
+- c) `s.add(3)`
+- d) `s.union({3})`
 
 **41.** ¿Qué palabra reservada permite asignar a una variable del ámbito envolvente de una función, excluyendo el global?
 
@@ -515,12 +515,12 @@
 - c) `<math.h>`
 - d) `<float.h>`
 
-**74.** Un programa Python recibe por separado nombres y puntuaciones en el mismo orden y necesita obtener los pares correspondientes. Entre las funciones propuestas, seleccione la que los forma.
+**74.** En Python 3.12 se evalúa `list(zip(["A", "B", "C", "D"], [2, 4, 6]))`. ¿Qué par NO figura en el resultado?
 
-- a) `enumerate`
-- b) `sorted`
-- c) `zip`
-- d) `reversed`
+- a) `("A", 2)`.
+- b) `("B", 4)`.
+- c) `("D", 6)`.
+- d) `("C", 6)`.
 
 **75.** ¿Qué tipo incorporado de Python almacena asociaciones de claves y valores?
 
@@ -529,12 +529,12 @@
 - c) `tuple`
 - d) `range`
 
-**76.** ¿Cuál es el mecanismo de paso de argumentos en Java?
+**76.** Un método Java recibe una lista mutable que se ha pasado como argumento. ¿Qué comportamiento NO produce por el mero hecho de recibir ese parámetro?
 
-- a) Por valor-resultado
-- b) Por valor, incluidas las referencias
-- c) Por referencia real para objetos y por valor para primitivos
-- d) Por nombre
+- a) Obtener una copia local de la referencia al objeto.
+- b) Reasignar la variable del llamador al asignar otra lista al parámetro.
+- c) Poder leer la lista a través de la referencia copiada.
+- d) Poder modificar el objeto compartido mediante una operación de la lista.
 
 **77.** ¿Qué mecanismo emplea Vala para su sistema de objetos?
 
@@ -550,12 +550,12 @@
 - c) Árbol binario
 - d) Cola FIFO convencional
 
-**79.** En Java se ejecuta `Integer.parseInt("12x")`. Entre las excepciones propuestas, indique la que se lanza.
+**79.** ¿Cuál de las cadenas siguientes NO puede convertirse con `Integer.parseInt` de Java en su forma decimal ordinaria?
 
-- a) `NumberFormatException`
-- b) `NullPointerException`
-- c) `ArithmeticException`
-- d) `ClassCastException`
+- a) `"12x"`.
+- b) `"012"`.
+- c) `"-12"`.
+- d) `"+12"`.
 
 **80.** ¿Qué palabra reservada de C# declara un parámetro que admite un número variable de argumentos mediante un array, en C# 12?
 
@@ -564,12 +564,12 @@
 - c) `dynamic`
 - d) `var`
 
-**81.** ¿Qué puntero inteligente de C++17 representa propiedad exclusiva de un objeto?
+**81.** En C++17 se tiene `std::unique_ptr<int> p` con un objeto válido. ¿Qué operación NO está permitida?
 
-- a) `std::weak_ptr`
-- b) `std::reference_wrapper`
-- c) `std::shared_ptr`
-- d) `std::unique_ptr`
+- a) `*p` para acceder al entero.
+- b) `p.get()` para obtener su puntero.
+- c) `std::move(p)` para ceder la propiedad al inicializar otro `unique_ptr`.
+- d) `std::unique_ptr<int> q = p;` para copiar el propietario.
 
 **82.** ¿Qué error de Java puede aparecer cuando una recursión agota la pila de llamadas?
 
@@ -578,12 +578,12 @@
 - c) `IllegalStateException`
 - d) `OutOfMemoryException`
 
-**83.** ¿Qué tipo primitivo de Java SE 17 representa una unidad de código UTF-16 sin signo?
+**83.** En Java SE 17, ¿qué valor NO puede representarse mediante `char` sin una conversión que lo altere?
 
-- a) `String`
-- b) `char`
-- c) `byte`
-- d) `short`
+- a) 0.
+- b) −1.
+- c) 65.
+- d) 65535.
 
 **84.** En C#, `datos` es un array `int[]` no nulo. Se intenta leer `datos[datos.Length]`. Seleccione la excepción que se produce.
 
@@ -634,12 +634,12 @@
 - c) `list`
 - d) `dict`
 
-**91.** En Python, `precios` es un `dict` ordinario. La expresión `precios["A3"]` se evalúa cuando la clave `"A3"` no está presente. Indique la excepción resultante.
+**91.** En Python, el diccionario `precios` no contiene la clave `"A3"`. ¿Qué expresión NO produce un resultado normal al evaluarse?
 
-- a) `KeyError`
-- b) `ValueError`
-- c) `NameError`
-- d) `IndexError`
+- a) `precios["A3"]`
+- b) `precios.get("A3")`
+- c) `"A3" in precios`
+- d) `len(precios)`
 
 **92.** ¿Qué espacio de nombres de .NET contiene `List<T>` y `Dictionary<TKey,TValue>`?
 
