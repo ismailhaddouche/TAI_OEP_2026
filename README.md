@@ -43,7 +43,7 @@ El [programa oficial](skills/contenido.md) establece los 34 temas, distribuidos 
 | [II.6. Inteligencia artificial e inteligencia de negocio](apuntes/explicaciones/tests/bloque-02-tema-06.md) | 13 |
 | [III.2. Lenguajes de programación](apuntes/explicaciones/tests/bloque-03-tema-02.md) | 15 |
 
-Los supuestos con anexo enlazan sus 20 explicaciones en la [tabla de supuestos](#supuestos-prácticos-de-desarrollo). Cada explicación remite al apartado de los apuntes que fundamenta la respuesta.
+Los 15 supuestos de Desarrollo tienen las 20 respuestas justificadas. Cada explicación enlaza al apartado de los apuntes que la fundamenta. [Consultar los anexos por supuesto](#supuestos-prácticos-de-desarrollo).
 
 ### Uso de las flashcards
 
@@ -161,14 +161,14 @@ Cada fila reúne las fuentes de un tema, incluido el solucionario del test y su 
 | [2. Desarrollo de una aplicación para gestionar préstamos de equipamiento](apuntes/practico/supuesto-02-enunciado.md) | [Respuestas](apuntes/practico/supuesto-02-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-02.md) |
 | [3. Desarrollo de una aplicación para tramitar solicitudes de ayuda](apuntes/practico/supuesto-03-enunciado.md) | [Respuestas](apuntes/practico/supuesto-03-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-03.md) |
 | [4. Desarrollo de una aplicación para asistir en la consulta de documentación mediante inteligencia artificial](apuntes/practico/supuesto-04-enunciado.md) | [Respuestas](apuntes/practico/supuesto-04-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-04.md) |
-| [5. Desarrollo de una aplicación para importar y validar registros de inventario](apuntes/practico/supuesto-05-enunciado.md) | [Respuestas](apuntes/practico/supuesto-05-solucion.md) |
+| [5. Desarrollo de una aplicación para importar y validar registros de inventario](apuntes/practico/supuesto-05-enunciado.md) | [Respuestas](apuntes/practico/supuesto-05-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-05.md) |
 | [6. Desarrollo de una aplicación para tramitar solicitudes electrónicas y emitir justificantes](apuntes/practico/supuesto-06-enunciado.md) | [Respuestas](apuntes/practico/supuesto-06-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-06.md) |
-| [7. Desarrollo de una aplicación para gestionar incidencias y notificar su resolución](apuntes/practico/supuesto-07-enunciado.md) | [Respuestas](apuntes/practico/supuesto-07-solucion.md) |
-| [8. Desarrollo de una aplicación para asignar y revisar expedientes](apuntes/practico/supuesto-08-enunciado.md) | [Respuestas](apuntes/practico/supuesto-08-solucion.md) |
-| [9. Desarrollo de una aplicación para controlar el acceso a expedientes electrónicos](apuntes/practico/supuesto-09-enunciado.md) | [Respuestas](apuntes/practico/supuesto-09-solucion.md) |
+| [7. Desarrollo de una aplicación para gestionar incidencias y notificar su resolución](apuntes/practico/supuesto-07-enunciado.md) | [Respuestas](apuntes/practico/supuesto-07-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-07.md) |
+| [8. Desarrollo de una aplicación para asignar y revisar expedientes](apuntes/practico/supuesto-08-enunciado.md) | [Respuestas](apuntes/practico/supuesto-08-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-08.md) |
+| [9. Desarrollo de una aplicación para controlar el acceso a expedientes electrónicos](apuntes/practico/supuesto-09-enunciado.md) | [Respuestas](apuntes/practico/supuesto-09-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-09.md) |
 | [10. Desarrollo de una aplicación para gestionar cursos e inscripciones del personal](apuntes/practico/supuesto-10-enunciado.md) | [Respuestas](apuntes/practico/supuesto-10-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-10.md) |
 | [11. Desarrollo de una aplicación para tramitar expedientes y vincular documentos](apuntes/practico/supuesto-11-enunciado.md) | [Respuestas](apuntes/practico/supuesto-11-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-11.md) |
-| [12. Desarrollo de una aplicación para gestionar documentos y controlar sus versiones](apuntes/practico/supuesto-12-enunciado.md) | [Respuestas](apuntes/practico/supuesto-12-solucion.md) |
-| [13. Desarrollo de una aplicación para reservar citas de atención al ciudadano](apuntes/practico/supuesto-13-enunciado.md) | [Respuestas](apuntes/practico/supuesto-13-solucion.md) |
-| [14. Desarrollo de una aplicación para clasificar y localizar solicitudes pendientes](apuntes/practico/supuesto-14-enunciado.md) | [Respuestas](apuntes/practico/supuesto-14-solucion.md) |
-| [15. Desarrollo de una aplicación para registrar y aprobar solicitudes internas de material](apuntes/practico/supuesto-15-enunciado.md) | [Respuestas](apuntes/practico/supuesto-15-solucion.md) |
+| [12. Desarrollo de una aplicación para gestionar documentos y controlar sus versiones](apuntes/practico/supuesto-12-enunciado.md) | [Respuestas](apuntes/practico/supuesto-12-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-12.md) |
+| [13. Desarrollo de una aplicación para reservar citas de atención al ciudadano](apuntes/practico/supuesto-13-enunciado.md) | [Respuestas](apuntes/practico/supuesto-13-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-13.md) |
+| [14. Desarrollo de una aplicación para clasificar y localizar solicitudes pendientes](apuntes/practico/supuesto-14-enunciado.md) | [Respuestas](apuntes/practico/supuesto-14-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-14.md) |
+| [15. Desarrollo de una aplicación para registrar y aprobar solicitudes internas de material](apuntes/practico/supuesto-15-enunciado.md) | [Respuestas](apuntes/practico/supuesto-15-solucion.md) · [Explicaciones](apuntes/explicaciones/supuestos/supuesto-15.md) |

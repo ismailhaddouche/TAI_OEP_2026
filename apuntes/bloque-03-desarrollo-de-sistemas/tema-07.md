@@ -307,6 +307,8 @@ El selector precede al bloque de declaraciones `propiedad: valor;`. Los comentar
 
 Sass (SCSS), Less y Stylus se transforman a CSS; PostCSS procesa hojas mediante complementos. Bootstrap y Foundation proporcionan estilos y componentes; Tailwind CSS utiliza clases de utilidad. No son versiones del estándar.
 
+La rejilla de Bootstrap tiene doce columnas y permite declarar anchos por punto de ruptura con clases como `col-md-6`.
+
 ### 3.2. Selectores
 
 Selectors Level 4 define selectores modernos. El espacio representa descendencia; `>`, hijo directo; `+`, hermano siguiente inmediato; `~`, hermanos posteriores.
@@ -1370,6 +1372,8 @@ Se emplean sentencias preparadas para entradas externas. Laravel usa Eloquent co
 
 PWA (Progressive Web Application) puede utilizar manifiesto, Service Worker y caché para instalación y funciones offline según plataforma. Service Worker requiere contexto seguro salvo excepciones de desarrollo local. Angular (desde versión 2) usa TypeScript; AngularJS 1.x usa JavaScript. React es una biblioteca de UI; Vue, un framework progresivo.
 
+Angular incorpora componentes, inyección de dependencias y bloques de control en las plantillas. El bloque `@if (...)` muestra contenido cuando se cumple una condición.
+
 | Tecnología | Característica |
 | --- | --- |
 | Ionic | Componentes web para interfaces con diseño móvil. |
@@ -1445,4 +1449,6 @@ Responsive adapta diseño, entrada, orientación y densidad. Progressive enhance
 - [W3C — Diferencias HTML5 respecto a HTML4](https://www.w3.org/TR/html5-diff/).
 - [Python — Estructuras de datos](https://docs.python.org/es/3/tutorial/datastructures.html).
 - [Angular — Documentación](https://angular.dev/).
+- [Angular — Control de flujo en plantillas](https://angular.dev/guide/templates/control-flow).
+- [Bootstrap — Sistema de rejilla](https://getbootstrap.com/docs/5.3/layout/grid/).
 - [Go — Documentación](https://go.dev/doc/).

@@ -78,6 +78,7 @@ Compilar traduce código; construir (build) puede incluir generación, compilaci
 | Herramienta | Función principal |
 | --- | --- |
 | Make | Automatización de tareas mediante reglas y dependencias. |
+| CMake | Generación de sistemas de construcción como Makefiles o Ninja a partir de una configuración común. |
 | Maven | Construcción y dependencias de proyectos Java mediante POM. |
 | Gradle | Automatización de construcción mediante scripts y tareas. |
 | MSBuild | Construcción de proyectos del ecosistema .NET. |
@@ -419,12 +420,12 @@ flowchart TD
 
 | Herramienta | Característica |
 | --- | --- |
-| Jenkins | Servidor de automatización extensible; Jenkinsfile para pipelines. |
+| Jenkins | Servidor de automatización. Un pipeline declarativo de Jenkinsfile usa bloques como `pipeline`, `agent`, `stages` y `steps`. |
 | GitHub Actions | Workflows YAML asociados a eventos de GitHub. |
 | GitLab CI/CD | Pipelines definidos habitualmente en .gitlab-ci.yml. |
 | Azure Pipelines | Automatización de construcción, pruebas y despliegue. |
 | CircleCI | Servicio de automatización de pipelines. |
-| SonarQube | Análisis de calidad y seguridad del código. |
+| SonarQube | Análisis de calidad y seguridad del código y evaluación mediante umbrales de aceptación (quality gates). |
 | Argo CD | Entrega continua declarativa para Kubernetes mediante GitOps. |
 
 Los workflows de GitHub Actions se definen en `.github/workflows/`. TeamCity, Bamboo y Travis CI son otras herramientas CI/CD. GitOps declara y versiona el estado deseado y lo reconcilia automáticamente; Argo CD lo aplica a Kubernetes.
@@ -571,8 +572,10 @@ assertThrows(NumberFormatException.class,
 | PIT | Pruebas de mutación en Java. |
 | k6 | Pruebas de carga y rendimiento. |
 | JaCoCo | Medición de cobertura de código Java. |
+| Testcontainers | Gestión de contenedores temporales para dependencias de las pruebas de integración. |
+| Docker Compose | Definición en YAML y gestión conjunta de servicios en contenedores. |
 
-En Mockito, `verify(doble, times(1)).operacion(valor)` comprueba una invocación con ese argumento. `never()` exige cero invocaciones que coincidan.
+En Mockito, `when(doble.consultar()).thenReturn(valor)` configura el resultado de una llamada al doble. `verify(doble, times(1)).operacion(valor)` comprueba una invocación con ese argumento y `never()` exige cero invocaciones que coincidan.
 
 En pytest, `@pytest.fixture` declara una fixture. Una función de prueba puede solicitarla usando su nombre como parámetro.
 
@@ -871,6 +874,8 @@ Release identifica entrega y puede asociar etiquetas, notas y artefactos. CHANGE
 - [Doxygen: manual](https://www.doxygen.nl/manual/).
 - [Sphinx: documentación](https://www.sphinx-doc.org/).
 - [pytest: fixtures](https://docs.pytest.org/en/stable/how-to/fixtures.html).
+- [Testcontainers: catálogo de módulos](https://testcontainers.com/modules/).
+- [Docker: documentación de Compose](https://docs.docker.com/compose/).
 - [OpenAPI Generator: documentación](https://openapi-generator.tech/).
 - [MkDocs: documentación](https://www.mkdocs.org/).
 - [Portal de Administración Electrónica](https://administracionelectronica.gob.es/).
@@ -879,6 +884,7 @@ Release identifica entrega y puede asociar etiquetas, notas y artefactos. CHANGE
 - [The Kanban Guide](https://kanbanguides.org/).
 - [Agile Alliance: Extreme Programming](https://agilealliance.org/glossary/xp/).
 - [Jenkins: documentación](https://www.jenkins.io/doc/).
+- [CMake: generadores](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html).
 - [GitHub Actions: documentación](https://docs.github.com/actions).
 - [GitLab CI/CD: documentación](https://docs.gitlab.com/ci/).
 - [OpenGitOps: principios](https://opengitops.dev/).

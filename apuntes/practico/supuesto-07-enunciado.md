@@ -143,7 +143,7 @@ COMMIT;
 
 ### 2.12. Pregunta 12
 
-Se quiere asegurar que las modificaciones de una incidencia sean visibles en la siguiente consulta. ¿Qué operación sobre Redis debe realizar el proyector tras guardar correctamente el cambio en MongoDB?
+Tras guardar correctamente el cambio en MongoDB, el proyector debe forzar que la siguiente consulta vuelva a leer la incidencia desde MongoDB. Suponga que la operación sobre Redis tiene éxito y que no hay lecturas concurrentes. ¿Qué debe hacer el proyector?
 
 - A) Eliminar la marca de procesamiento del evento.
 - B) Renovar la caducidad de la entrada anterior.

@@ -282,6 +282,7 @@ WAI-ARIA aporta nombres, roles, estados y propiedades accesibles cuando HTML nat
 | `aria-describedby` | Descripción adicional. |
 | `aria-expanded`, `aria-pressed` | Estado de componentes. |
 | `aria-live` | Anuncio de cambios dinámicos. |
+| `role="status"` | Anuncio no urgente de cambios de estado, sin desplazar el foco. |
 | `aria-hidden="true"` | Exclusión del árbol de accesibilidad; no debe usarse en elementos enfocados. |
 
 `aria-labelledby` define el nombre accesible mediante identificadores; `aria-describedby` una descripción adicional mediante referencias a otros elementos. `aria-expanded` indica expansión o contracción; `aria-live="polite"` anuncia cambios en una oportunidad adecuada y `assertive` puede interrumpir. `tabindex="0"` incorpora al orden natural de tabulación; `-1` permite foco programático sin tabulación secuencial ordinaria. Evitar valores positivos. Landmarks como main, navigation, banner y search permiten navegar por regiones.
@@ -644,6 +645,8 @@ Ocultar botones no sustituye autorización en servidor por recurso y operación.
 | NVD (National Vulnerability Database) | Base de datos del NIST que enriquece registros de vulnerabilidades. |
 | SBOM (Software Bill of Materials) | Inventario de componentes y dependencias; formatos SPDX y CycloneDX. |
 
+OWASP Dependency-Check aplica análisis de composición de software. Identifica dependencias y las coteja con información pública sobre vulnerabilidades conocidas.
+
 Las pruebas incluyen casos negativos de autorización y se realizan con alcance autorizado. La cadena de suministro comprende dependencias, herramientas, repositorios, compilación y publicación. Se verifican componentes y artefactos, cambios, permisos de CI/CD, secretos y avisos. Se separan entornos y se bloquea el despliegue si no se cumplen criterios de aceptación.
 
 ### 6.6. Desarrollo seguro en el ENS
@@ -708,6 +711,7 @@ La accesibilidad facilita el acceso legítimo y la adopción de controles sin su
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/).
 - [NIST SP 800-218: SSDF](https://csrc.nist.gov/pubs/sp/800/218/final).
 - [MITRE: CWE](https://cwe.mitre.org/).
+- [OWASP Dependency-Check](https://owasp.org/projects/dependency-check/).
 - [CVE Program](https://www.cve.org/).
 - [FIRST: CVSS](https://www.first.org/cvss/).
 - [CEAPAT (IMSERSO): catálogo de productos de apoyo, punteros](https://catalogoceapat.imserso.es/productos/producto/241815215).

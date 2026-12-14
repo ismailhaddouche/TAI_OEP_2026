@@ -86,7 +86,7 @@ Se quiere centrar un único elemento de tamaño fijo en ambos ejes de un contene
 
 ### 2.5. Pregunta 5
 
-En C2, se desea mantener tres columnas iguales en pantallas anchas y mostrar dos, también iguales, con un viewport de hasta 640 px. ¿Qué regla debe sustituir a la declaración `grid-template-columns` dentro de la consulta de medios?
+En C2, se desea mantener tres columnas iguales en pantallas anchas y mostrar dos, también iguales, con un viewport de hasta 640 px. El contenido cabe en las columnas resultantes sin imponer un mínimo mayor. ¿Qué regla debe sustituir a `grid-template-columns` dentro de la consulta de medios?
 
 ```css
 .catalogo {
@@ -175,7 +175,7 @@ formulario.addEventListener('submit', event => {
 
 ### 2.11. Pregunta 11
 
-Para organizar la interfaz TypeScript del portal, se busca un framework cuyo núcleo proporciona componentes, plantillas, inyección de dependencias y que utiliza habitualmente la directiva `*ngIf`. ¿Qué framework corresponde?
+Para organizar la interfaz TypeScript del portal, se busca un framework con componentes, plantillas e inyección de dependencias cuyo lenguaje de plantillas admite el bloque condicional `@if (...)`. ¿Qué framework corresponde?
 
 - A) Angular.
 - B) React.

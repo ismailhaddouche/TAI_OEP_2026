@@ -274,6 +274,8 @@ db.empleados.find(
 )
 ```
 
+El operador `$elemMatch` exige que un mismo elemento de un array cumpla todas las condiciones indicadas. Por ejemplo, puede seleccionar documentos que tengan una revisión del tipo requerido y con la puntuación mínima, ambas en la misma revisión.
+
 ### 5.4. Columnas anchas, Cassandra y HBase
 
 En **Apache Cassandra**, un **keyspace** agrupa tablas y define su estrategia de replicación. En la declaración CQL `PRIMARY KEY ((centro, equipo), instante)`, la **clave de partición** compuesta `(centro, equipo)` determina dónde se guardan las filas y la **columna de agrupación** `instante` establece su orden dentro de cada partición.
@@ -523,6 +525,7 @@ El **principio de mínimo privilegio** asigna a cada cuenta solo los permisos ne
 - [W3C — SPARQL 1.1 Overview](https://www.w3.org/TR/sparql11-overview/).
 - [MongoDB — Documentos e identificadores](https://www.mongodb.com/docs/manual/core/document/).
 - [MongoDB — Consultas mediante find](https://www.mongodb.com/docs/manual/reference/method/db.collection.find/).
+- [MongoDB — Operador de consulta $elemMatch](https://www.mongodb.com/docs/manual/reference/operator/query/elemmatch/).
 - [Redis — Referencia de comandos](https://redis.io/docs/latest/commands/).
 - [Apache CouchDB — Documentación](https://docs.couchdb.org/en/stable/).
 - [Amazon DynamoDB — Guía del desarrollador](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html).

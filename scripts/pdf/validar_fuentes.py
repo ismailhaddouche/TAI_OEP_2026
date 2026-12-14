@@ -122,8 +122,8 @@ def validar_supuesto(fuente, solucion, numero, *, anexo=None):
     exigir(set(claves) == set(range(1, PREGUNTAS_SUPUESTO + 1)),
            "Las claves no corresponden a todas las preguntas")
     validar_reparto_claves(claves, 3, 7)
-    if anexo is not None and anexo.exists():
-        validar_anexo(anexo, claves)
+    if anexo is not None:
+        validar_anexo(anexo, claves, completo=True)
 
 
 def validar_imagenes(raiz):

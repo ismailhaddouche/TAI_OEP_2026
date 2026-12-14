@@ -355,6 +355,8 @@ Los microservicios delimitan capacidades y contratos; su propiedad de datos pued
 
 Circuit breaker distingue estados cerrado (permite llamadas), abierto (las bloquea) y semiabierto (prueba recuperación). Saga no equivale a una única transacción ACID distribuida. El publicador outbox puede repetir eventos; el consumidor controla duplicados. Los reintentos se limitan y se aplican solo cuando la semántica lo permite.
 
+En el patrón Cache-Aside, la aplicación lee primero la caché. Si la entrada falta, consulta el almacén, guarda el resultado en caché y lo devuelve. Una opción tras actualizar el almacén es invalidar la entrada para que la próxima lectura la vuelva a cargar. Si hay lecturas concurrentes, la secuencia de invalidación y recarga requiere coordinación.
+
 ## 5. Servicios web
 
 ### 5.1. Tecnologías y contratos
@@ -827,6 +829,8 @@ HTTPS protege HTTP mediante TLS. Aporta confidencialidad, integridad y autentica
 
 OAuth 2.0 distingue propietario del recurso, cliente, servidor de autorización y servidor de recursos. Access token accede a recursos; refresh token permite solicitar nuevos tokens cuando se concede. OIDC añade ID token para el cliente, distinto del access token.
 
+En OpenID Connect Discovery, el documento `/.well-known/openid-configuration` publica metadatos del proveedor, incluidos los endpoints de autorización y token y la URI de las claves públicas. Keycloak es un proveedor de identidad de código abierto con inicio de sesión único y soporte de OpenID Connect y SAML 2.0.
+
 PKCE (Proof Key for Code Exchange, RFC 7636) vincula el canje del código de autorización con la solicitud original: se envía un challenge y posteriormente el code verifier correspondiente. El servidor comprueba su coincidencia. RFC 9700 recoge buenas prácticas de seguridad OAuth, incluida la prohibición del flujo de contraseña del propietario del recurso.
 
 ### 11.2. JWT
@@ -964,3 +968,5 @@ La latencia mide el tiempo de respuesta y el throughput (rendimiento o tasa de p
 - [IETF: RFC 8725, buenas prácticas JWT](https://www.rfc-editor.org/rfc/rfc8725).
 - [Kubernetes: Container Runtime Interface](https://kubernetes.io/docs/concepts/containers/cri/).
 - [IETF: RFC 7636, PKCE](https://www.rfc-editor.org/rfc/rfc7636).
+- [OpenID Foundation: OpenID Connect Discovery 1.0](https://openid.net/specs/openid-connect-discovery-1_0.html).
+- [Keycloak: protocolos e inicio de sesión único](https://www.keycloak.org/).

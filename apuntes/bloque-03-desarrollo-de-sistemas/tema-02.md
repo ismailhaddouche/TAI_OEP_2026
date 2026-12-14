@@ -258,6 +258,10 @@ Conversión de texto a número: Java `Integer.parseInt("42")` devuelve int y lan
 
 Para enteros no negativos a y b, con b mayor que cero, se cumple a = (a DIV b) × b + (a MOD b), y el resto está entre cero y b − 1. La división por cero no es una operación válida en estos algoritmos. Con operandos negativos, la definición de cociente y resto puede variar entre lenguajes.
 
+En C11, el cociente entero trunca hacia cero y el resto de un dividendo negativo puede ser negativo. La condición `n % 2 != 0` identifica un impar de cualquier signo.
+
+En Python, una asignación múltiple evalúa las expresiones de la derecha antes de efectuar las asignaciones. Así, `a, b = b, a` intercambia los valores.
+
 **Ejemplo de descomposición de una duración**
 
 ```text
@@ -1241,6 +1245,8 @@ En un array contiguo de elementos de tamaño fijo s, con base de dirección B e 
 | Java | Arrays de longitud fija; length indica longitud. Índice negativo o ≥ length: ArrayIndexOutOfBoundsException. |
 | C# | Array.Length; índice fuera de límites: IndexOutOfRangeException. |
 | Python | `list`: secuencia mutable. `append` añade un elemento y `extend` añade los elementos del iterable. `enumerate` produce pares de índice y elemento. `zip` combina posiciones y, por defecto, se detiene al agotar el iterable más corto. |
+
+En Python, `b = a[:]` crea una copia superficial de la lista `a`. Reemplazar un elemento en una lista conserva la posición correspondiente de la otra.
 
 ### 8.2. Recorrido, suma, media y extremos
 
@@ -2376,6 +2382,10 @@ Los errores pueden ser sintácticos (el programa no respeta la gramática), sem�
 
 Una traza manual sigue el valor de las variables y la rama ejecutada. Los casos de prueba deben cubrir entradas normales, límites, ausencia de datos y entradas no válidas según el contrato.
 
+GDB permite detener un programa en un punto de interrupción e inspeccionar sus variables. AddressSanitizer instrumenta la ejecución de programas en C y C++ para detectar errores de memoria, como un acceso a un bloque dinámico después de liberarlo.
+
+En Python, `re.fullmatch(patron, texto)` comprueba si el patrón coincide con toda la cadena. Devuelve un objeto de coincidencia si se cumple y `None` si falla.
+
 | Caso del resumen de notas | Resultado esperado |
 | --- | --- |
 | Vector vacío | Sin notas válidas. |
@@ -2400,6 +2410,8 @@ Análisis de valores límite: probar los extremos del intervalo válido y valore
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).
 - [NIST: Dictionary of Algorithms and Data Structures](https://www.nist.gov/dads/).
+- [GNU: manual de GDB](https://sourceware.org/gdb/current/onlinedocs/gdb.html).
+- [LLVM: AddressSanitizer](https://clang.llvm.org/docs/AddressSanitizer.html).
 - [ISO/IEC 14977:1996 — Notación sintáctica EBNF](https://www.iso.org/standard/26153.html).
 - [Böhm y Jacopini — Flow Diagrams, Turing Machines and Languages with Only Two Formation Rules](https://www.cs.unibo.it/~martini/PP/bohm-jac.pdf).
 - [Unicode Consortium: The Unicode Standard](https://www.unicode.org/standard/standard.html).
@@ -2414,3 +2426,4 @@ Análisis de valores límite: probar los extremos del intervalo válido y valore
 - [Microsoft Learn — Referencia de C#](https://learn.microsoft.com/es-es/dotnet/csharp/language-reference/).
 - [Python — Biblioteca estándar](https://docs.python.org/es/3/library/index.html).
 - [Python 3.12 — Corrutinas y tareas asíncronas](https://docs.python.org/3.12/library/asyncio-task.html).
+- [Python 3.12 — Sintaxis de expresiones regulares y fullmatch](https://docs.python.org/3.12/library/re.html#re.fullmatch).

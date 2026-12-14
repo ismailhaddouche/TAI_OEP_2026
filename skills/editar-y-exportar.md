@@ -72,7 +72,7 @@ python -m scripts.pdf.validar_fuentes
 | Resúmenes | 34 fichas JSON; dos páginas con cinco a ocho recuadros por página. |
 | Supuestos | 15 casos de 20 preguntas, alternativas y solucionarios con entre tres y siete claves de cada letra por caso. |
 | Flashcards | 34 mazos de 100 tarjetas, título literal, ID consecutivo, anversos únicos en todo el banco y reversos únicos en los bloques técnicos. |
-| Anexos explicativos | Orden de las preguntas y concordancia con las claves del test o supuesto correspondiente. |
+| Anexos explicativos | Presencia y cobertura de las veinte preguntas de cada supuesto. Orden y concordancia con las claves de cada test o supuesto con anexo. |
 
 El validador general rechaza archivos inesperados de los formatos previstos e imágenes sin referencia en `recursos/imagenes/`. GitHub Actions lo ejecuta antes de instalar las dependencias de exportación.
 

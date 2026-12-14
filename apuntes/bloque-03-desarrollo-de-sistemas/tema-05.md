@@ -93,6 +93,8 @@ Java Collections Framework define interfaces y clases para organizar objetos. Lo
 
 `Map` proporciona `put()`, `get()`, `containsKey()`, `keySet()`, `values()` y `entrySet()`. `LinkedList` también implementa `Deque`; `ArrayDeque` permite implementar pilas y colas.
 
+En `List<Integer>`, `remove(20)` elimina por índice y `remove(Integer.valueOf(20))` elimina por valor. En un `Deque`, `addLast()` inserta al final y `pollFirst()` extrae del principio o devuelve `null` si está vacío.
+
 Las expresiones lambda implementan interfaces funcionales, como `Predicate<T>`, `Function<T,R>`, `Consumer<T>` y `Supplier<T>`. Stream API procesa secuencias mediante operaciones intermedias, normalmente perezosas, y terminales.
 
 | Operación | Función |
@@ -138,7 +140,7 @@ Las expresiones lambda implementan interfaces funcionales, como `Predicate<T>`, 
 
 Spring MVC desarrolla aplicaciones web mediante MVC; Spring Data facilita el acceso a datos; Spring Security aporta autenticación y autorización. Spring Boot simplifica la configuración y ejecución de aplicaciones, habitualmente con servidor incorporado.
 
-En un controlador Spring MVC, `ResponseEntity.created(uri).build()` devuelve una respuesta HTTP 201 sin cuerpo con `Location` apuntando a `uri`. Spring JDBC ofrece `JdbcTemplate` para ejecutar SQL con parámetros y gestionar operaciones repetitivas de JDBC.
+En Spring MVC, `DispatcherServlet` actúa como controlador frontal y delega en los componentes que procesan la solicitud. `ResponseEntity.created(uri).build()` devuelve una respuesta HTTP 201 sin cuerpo con `Location` apuntando a `uri`. Spring JDBC ofrece `JdbcTemplate` para ejecutar SQL con parámetros y gestionar operaciones repetitivas de JDBC.
 
 ### 1.6. Concurrencia y tareas
 
@@ -1363,6 +1365,7 @@ Las tecnologías ORM correspondientes son Jakarta Persistence y Entity Framework
 - [Microsoft Learn: SqlDataReader](https://learn.microsoft.com/en-us/dotnet/api/microsoft.data.sqlclient.sqldatareader).
 - [Spring Boot 3.2 — Getting Started](https://docs.spring.io/spring-boot/docs/3.2.x/reference/html/getting-started.html).
 - [Spring Framework: API de ResponseEntity](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/http/ResponseEntity.html).
+- [Spring Framework: DispatcherServlet](https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-servlet.html).
 - [Spring Framework: JdbcTemplate](https://docs.spring.io/spring-framework/reference/data-access/jdbc/core.html).
 - [Microsoft Learn — AssemblyLoadContext](https://learn.microsoft.com/es-es/dotnet/core/dependency-loading/understanding-assemblyloadcontext).
 - [Apache Tomcat — Lifecycle listeners](https://tomcat.apache.org/tomcat-10.1-doc/config/listeners.html).

@@ -77,7 +77,7 @@ def validar_reparto_claves(claves, minimo, maximo):
         raise ValueError(f"reparto de claves fuera de {minimo}–{maximo} por letra ({reparto})")
 
 
-def validar_anexo(ruta, claves):
+def validar_anexo(ruta, claves, *, completo=False):
     lineas = ruta.read_text(encoding="utf-8").splitlines()
     encabezados = [
         linea for linea, visible in zip(lineas, lineas_fuera_de_codigo(lineas))
@@ -94,6 +94,8 @@ def validar_anexo(ruta, claves):
         anterior = numero
     if not encabezados:
         raise ValueError(f"{ruta.name}: el anexo debe explicar al menos una pregunta")
+    if completo and len(encabezados) != len(claves):
+        raise ValueError(f"{ruta.name}: el anexo debe explicar las {len(claves)} preguntas")
 
 
 def validar_cuestionario(
