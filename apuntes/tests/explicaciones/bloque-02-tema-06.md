@@ -1,6 +1,6 @@
 # Anexo explicativo de tests · II.6. Fundamentos de inteligencia artificial, tecnologías asociadas y áreas de aplicación. Uso responsable y riesgos. Inteligencia de negocio y cuadros de mando. OLTP y OLAP.
 
-[Cuestionario y solucionario](../../tests/bloque-02-tema-06.md)
+[Cuestionario y solucionario](../bloque-02-tema-06.md)
 
 ## Pregunta 4 · C
 

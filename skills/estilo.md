@@ -24,9 +24,8 @@ apuntes/
 ├── bloque-04-sistemas-y-comunicaciones/
 │   └── tema-01.md ... tema-10.md
 ├── tests/
-│   └── bloque-NN-tema-NN.md
-├── explicaciones/
-│   └── tests/bloque-NN-tema-NN.md
+│   ├── bloque-NN-tema-NN.md
+│   └── explicaciones/bloque-NN-tema-NN.md
 ├── practico/
 │   ├── supuesto-NN-enunciado.md
 │   ├── supuesto-NN-solucion.md
@@ -1515,7 +1514,7 @@ Flashcards no utiliza la paleta semántica de Resúmenes. El generador comprueba
 
 ### 21.6. Anexos explicativos
 
-- Guardar las explicaciones en Markdown, en `apuntes/explicaciones/tests/bloque-NN-tema-NN.md` y `apuntes/practico/explicaciones/supuesto-NN.md`. El README enlaza las explicaciones disponibles.
+- Guardar las explicaciones en Markdown, en `apuntes/tests/explicaciones/bloque-NN-tema-NN.md` y `apuntes/practico/explicaciones/supuesto-NN.md`. El README enlaza las explicaciones disponibles.
 - Empezar con un H1 que identifique el test o caso y enlazar su cuestionario y su solucionario. Cada respuesta comienza con `## Pregunta N · X`, donde `N` es el número del original y `X` la clave A–D. Ordenar las entradas por número.
 - Justificar la opción en una o dos frases. En preguntas de excepción, identificar el hecho que hace falsa la opción. En los supuestos, aplicar los datos del enunciado, la regla técnica, el cálculo o la traza que resuelve el ejercicio.
 - Cerrar cada explicación con enlaces al bloque, tema y apartado concreto de los apuntes. Añadir el precepto o estándar cuando delimite la respuesta. Comprobar el enlace, la corrección de la clave y la correspondencia con el enunciado.

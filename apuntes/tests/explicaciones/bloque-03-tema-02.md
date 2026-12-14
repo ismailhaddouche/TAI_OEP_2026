@@ -1,6 +1,6 @@
 # Anexo explicativo de tests · III.2. Lenguajes de programación. Representación de tipos de datos. Operadores. Instrucciones condicionales. Bucles y recursividad. Procedimientos, funciones y parámetros. Vectores y registros. Estructura de un programa.
 
-[Cuestionario y solucionario](../../tests/bloque-03-tema-02.md)
+[Cuestionario y solucionario](../bloque-03-tema-02.md)
 
 ## Pregunta 2 · D
 

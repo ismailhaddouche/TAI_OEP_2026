@@ -1,6 +1,6 @@
 # Anexo explicativo de tests · II.5. Sistemas de gestión de bases de datos
 
-[Cuestionario y solucionario](../../tests/bloque-02-tema-05.md)
+[Cuestionario y solucionario](../bloque-02-tema-05.md)
 
 ## Pregunta 1 · C
 

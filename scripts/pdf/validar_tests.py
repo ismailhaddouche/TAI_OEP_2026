@@ -219,7 +219,7 @@ def validar_banco(fichas):
     for ruta, identidad in fichas:
         try:
             fuente = ruta.read_text(encoding="utf-8")
-            anexo = ruta.parents[1] / "explicaciones" / "tests" / ruta.name
+            anexo = ruta.parent / "explicaciones" / ruta.name
             validar_cuestionario(
                 ruta.name, fuente, identidad=identidad, enunciados_banco=enunciados, anexo=anexo,
             )

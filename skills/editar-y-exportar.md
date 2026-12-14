@@ -82,7 +82,7 @@ El validador general rechaza archivos inesperados de los formatos previstos e im
 
 | Material | Ruta del anexo | Cobertura |
 | --- | --- | --- |
-| Test por tema | `apuntes/explicaciones/tests/bloque-NN-tema-NN.md` | Puede ampliarse por preguntas. El README indica cuántas tienen explicación. |
+| Test por tema | `apuntes/tests/explicaciones/bloque-NN-tema-NN.md` | Puede ampliarse por preguntas. El README indica cuántas tienen explicación. |
 | Supuesto práctico | `apuntes/practico/explicaciones/supuesto-NN.md` | Veinte explicaciones por cada uno de los quince casos. |
 
 Conserva el número de la pregunta y la letra del solucionario. Si cambia la clave, actualiza también la letra del encabezado del anexo. Revisa la justificación y sigue el enlace al apartado de los apuntes para comprobar que respalda la respuesta. Si añades explicaciones a un test, actualiza el recuento en el README. [Convenciones de los anexos](estilo.md#216-anexos-explicativos).
@@ -96,7 +96,7 @@ Ejecuta `python -m scripts.pdf.validar_fuentes` desde la raíz para comprobar la
 | Temas de los apuntes | `apuntes/bloque-*/` |
 | Tests y sus claves | `apuntes/tests/` |
 | Enunciados, diagramas y claves de los supuestos | `apuntes/practico/` |
-| Anexos explicativos de tests | `apuntes/explicaciones/tests/` |
+| Anexos explicativos de tests | `apuntes/tests/explicaciones/` |
 | Anexos explicativos de supuestos | `apuntes/practico/explicaciones/` |
 | Fichas visuales | `apuntes/resumenes/bloque-*/tema-*.json` |
 | Flashcards | `apuntes/flashcards/bloque-NN-tema-NN.json` |
