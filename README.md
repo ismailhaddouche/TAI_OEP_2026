@@ -10,8 +10,8 @@ Material independiente y gratuito para preparar el ingreso libre en el Cuerpo de
 | --- | --- | --- |
 | Apuntes | Temario completo, 34 temas. | [Apuntes-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Apuntes-TAI-2026.pdf) |
 | Resúmenes | 34 fichas de dos páginas por tema. | [Resumenes-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Resumenes-TAI-2026.pdf) |
-| Test | 3.400 preguntas y sus claves. | [Test-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Test-TAI-2026.pdf) |
-| Supuestos prácticos | 15 casos de 20 preguntas (300 preguntas). | [Supuestos-practicos-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Supuestos-practicos-TAI-2026.pdf) |
+| Test | 3.400 preguntas, sus claves y los anexos completos disponibles. | [Test-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Test-TAI-2026.pdf) |
+| Supuestos prácticos | 15 casos de 20 preguntas, con claves y 300 respuestas explicadas. | [Supuestos-practicos-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Supuestos-practicos-TAI-2026.pdf) |
 | Flashcards | 3.400 tarjetas, 6.801 páginas incluida la portada. | [Flashcards-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Flashcards-TAI-2026.pdf) |
 
 Los enlaces apuntan a la [última release publicada](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest) y no requieren iniciar sesión. No es necesario clonar el repositorio ni instalar herramientas para descargar los PDF. Los cinco archivos se publican juntos después de superar la exportación y sus controles automáticos.
@@ -37,13 +37,13 @@ El [programa oficial](skills/contenido.md) establece los 34 temas, distribuidos 
 
 ### Respuestas explicadas
 
-Los PDF de Test y Supuestos prácticos incluyen las claves de corrección. Consulta los anexos en Markdown para ver por qué es correcta cada respuesta explicada y localizar el apartado correspondiente de los apuntes.
+Los PDF de Test y Supuestos prácticos reúnen las explicaciones en la sección **Anexos explicativos** del índice. Las referencias enlazan al apartado correspondiente de los apuntes en GitHub. Las mismas explicaciones se pueden consultar en Markdown.
 
 | Test | Preguntas explicadas |
 | --- | ---: |
 | [II.5. Sistemas de gestión de bases de datos](apuntes/tests/explicaciones/bloque-02-tema-05.md) | 100 de 100 |
-| [II.6. Inteligencia artificial e inteligencia de negocio](apuntes/tests/explicaciones/bloque-02-tema-06.md) | 13 de 100 |
-| [III.2. Lenguajes de programación](apuntes/tests/explicaciones/bloque-03-tema-02.md) | 15 de 100 |
+| [II.6. Inteligencia artificial e inteligencia de negocio](apuntes/tests/explicaciones/bloque-02-tema-06.md) | 100 de 100 |
+| [III.2. Lenguajes de programación](apuntes/tests/explicaciones/bloque-03-tema-02.md) | 100 de 100 |
 
 Los 15 supuestos de Desarrollo tienen sus 20 respuestas justificadas, con 300 explicaciones en total. [Consultar los anexos por supuesto](#supuestos-prácticos-de-desarrollo).
 
@@ -95,7 +95,7 @@ python -m scripts.pdf.validar_tests
 python -m scripts.pdf.validar_flashcards
 ```
 
-El primer comando valida las fuentes de los cinco volúmenes y sus anexos. También comprueba que estén las veinte explicaciones de cada supuesto y que las claves coincidan con el solucionario. Los otros dos comandos comprueban por separado los tests con sus anexos y las flashcards. GitHub Actions valida las fuentes en las solicitudes de cambio a `main` y antes de cada exportación. La exactitud del contenido y la maquetación de los PDF se revisan aparte.
+El primer comando valida las fuentes de los cinco volúmenes, la cobertura de los anexos completos, la concordancia con las claves y los enlaces a los apartados citados. Los otros dos comandos comprueban por separado los tests con sus anexos y las flashcards. GitHub Actions valida las fuentes en las solicitudes de cambio a `main` y antes de cada exportación. La exactitud del contenido y la maquetación de los PDF se revisan aparte.
 
 ## Material por tema
 

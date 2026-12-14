@@ -1,17 +1,18 @@
 """Generar y verificar únicamente el PDF de Test y sus solucionarios."""
-from .motor_markdown import ROOT, guardar, navegador, open_pdf, opciones, pandoc, pdf_bytes
-from .validar_tests import inventario, validar_cuestionario
+from .motor_markdown import ROOT, entrada_anexo, guardar, navegador, open_pdf, opciones, pandoc, pdf_bytes
+from .validar_tests import ANEXO_PARCIAL, inventario, validar_cuestionario
 
 TEST_BLOCK = "Test"
 NOMBRE = "Test-TAI-2026.pdf"
 TEST_QUESTIONS = 100
 
 
-def test_parts(path, identidad):
+def test_parts(path, identidad, *, anexo=None):
     """Validar y separar las dos partes usando el encabezado fuera de cercas de código."""
     source = path.read_text(encoding="utf-8")
     try:
-        separator = validar_cuestionario(path.name, source, cantidad=TEST_QUESTIONS, identidad=identidad)
+        separator = validar_cuestionario(path.name, source, cantidad=TEST_QUESTIONS,
+                                         identidad=identidad, anexo=anexo)
     except ValueError as exc:
         raise RuntimeError(f"{path}: {exc}") from exc
     lines = source.splitlines(keepends=True)
@@ -25,7 +26,8 @@ def test_parts(path, identidad):
 
 
 def comprobar_entradas(doc, items):
-    for q, a in zip(items[::2], items[1::2]):
+    cuestionarios = [item for item in items if "test_code" in item]
+    for q, a in zip(cuestionarios[::2], cuestionarios[1::2]):
         if (q.get("solution") or not a.get("solution") or q["test_code"] != a["test_code"]
                 or a["start"] != q["start"] + q["pages"]
                 or "Solucionario" not in doc[a["start"] - 1].get_text()):
@@ -36,7 +38,14 @@ def main():
     args = opciones(__doc__)
     inventory = inventario(ROOT)
     tests = [path for path, _ in inventory]
-    test_documents = [(path, test_parts(path, identity)) for path, identity in inventory]
+    test_documents = []
+    anexos = []
+    for path, identity in inventory:
+        anexo = path.parent / "explicaciones" / path.name
+        partes = test_parts(path, identity, anexo=anexo)
+        test_documents.append((path, partes))
+        if anexo.is_file() and ANEXO_PARCIAL not in anexo.read_text(encoding="utf-8").splitlines():
+            anexos.append((partes[1], anexo))
     with navegador(args.chromium, tests) as (page, origin, css):
         items = []
         for path, (title, code, test_group, questionnaire, solution) in test_documents:
@@ -61,7 +70,9 @@ def main():
                     test_code=code, header=code + (" | Solucionario" if is_solution else " | Cuestionario")))
                 print(f"{path.relative_to(ROOT)} | {label}: {pages} páginas", flush=True)
 
-        guardar(page, origin, css, args, TEST_BLOCK, NOMBRE, items, 2 * len(tests),
+        for code, anexo in anexos:
+            items.append(entrada_anexo(page, origin, css, anexo, code, TEST_QUESTIONS))
+        guardar(page, origin, css, args, TEST_BLOCK, NOMBRE, items, 2 * len(tests) + len(anexos),
                 comprobar_entradas=comprobar_entradas)
 
 

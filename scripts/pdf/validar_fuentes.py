@@ -123,7 +123,7 @@ def validar_supuesto(fuente, solucion, numero, *, anexo=None):
            "Las claves no corresponden a todas las preguntas")
     validar_reparto_claves(claves, 3, 7)
     if anexo is not None:
-        validar_anexo(anexo, claves, completo=True)
+        validar_anexo(anexo, claves)
 
 
 def validar_imagenes(raiz):

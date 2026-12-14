@@ -5,11 +5,13 @@ from contextlib import contextmanager
 import functools
 import html
 import http.server
+import os
 import re
 import subprocess
 import tempfile
 import threading
 from pathlib import Path
+from urllib.parse import urljoin
 
 import fitz
 
@@ -112,6 +114,7 @@ body.tai-tema { max-width: none; }
   padding: 2.2mm; text-align: center;
 }
 .tai-tema .tai-solucionario table :is(th, td) { padding: 1mm; text-align: center; }
+.tai-tema .tai-anexo section.level2 { break-inside: avoid-page; page-break-inside: avoid; }
 """
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
@@ -648,8 +651,10 @@ def navegador(chromium, paths):
         server.server_close()
 
 
-def pandoc(*, path=None, source=None):
+def pandoc(*, path=None, source=None, secciones=False):
     cmd = ["pandoc", "--from=gfm+raw_html", "--to=html5", "--no-highlight"]
+    if secciones:
+        cmd.append("--section-divs")
     if path is not None:
         cmd.append(str(path))
     return subprocess.run(cmd, input=source, check=True, capture_output=True,
@@ -680,6 +685,31 @@ def entrada_markdown(page, origin, css, path, titulo, bloque, cabecera,
     print(f"{path.relative_to(ROOT)}: {pages} páginas, {diagrams} diagramas", flush=True)
     return dict(title=titulo, block=bloque, data=data, pages=pages, diagrams=diagrams,
                 solution=respuesta, header=cabecera)
+
+
+def html_anexo(path):
+    servidor = os.getenv("GITHUB_SERVER_URL", "https://github.com")
+    repositorio = os.getenv("GITHUB_REPOSITORY", "ismailhaddouche/TAI_OEP_2026")
+    revision = os.getenv("GITHUB_SHA", "main")
+    origen = path.relative_to(ROOT).as_posix()
+    base = f"{servidor}/{repositorio}/blob/{revision}/{origen}"
+    body = pandoc(path=path, secciones=True)
+    body = re.sub(r'(<a\b[^>]*\bhref=")([^"]+)(")',
+                  lambda m: m[1] + html.escape(urljoin(base, html.unescape(m[2]))) + m[3], body)
+    return '<main class="tai-anexo">' + body + '</main>'
+
+
+def entrada_anexo(page, origin, css, path, titulo, preguntas):
+    data, count = pdf_bytes(page, html_anexo(path), origin + "/", css)
+    with open_pdf(data) as doc:
+        texto = "\n".join(pagina.get_text() for pagina in doc)
+        encontradas = [int(n) for n in re.findall(r"\bPregunta\s+(\d+)\s*·\s*[A-D]\b", texto)]
+        if encontradas != list(range(1, preguntas + 1)):
+            raise RuntimeError(f"{path}: faltan respuestas explicadas o están fuera de orden en el PDF")
+        paginas = len(doc)
+    print(f"{path.relative_to(ROOT)}: {paginas} páginas de explicaciones", flush=True)
+    return dict(title=titulo, block="Anexos explicativos", data=data, pages=paginas,
+                diagrams=count, header=titulo)
 
 
 def guardar(page, origin, css, args, titulo, nombre, items, esperadas, **opciones_pdf):

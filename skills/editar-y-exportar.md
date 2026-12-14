@@ -72,22 +72,22 @@ python -m scripts.pdf.validar_fuentes
 | Resúmenes | 34 fichas JSON; dos páginas con cinco a ocho recuadros por página. |
 | Supuestos | 15 casos de 20 preguntas, alternativas y solucionarios con entre tres y siete claves de cada letra por caso. |
 | Flashcards | 34 mazos de 100 tarjetas, título literal, ID consecutivo, anversos únicos en todo el banco y reversos únicos en los bloques técnicos. |
-| Anexos explicativos | Presencia y cobertura de las veinte preguntas de cada supuesto. Orden y concordancia con las claves de cada test o supuesto con anexo. |
+| Anexos explicativos | Veinte explicaciones por supuesto y cien por anexo de test completo. Orden, concordancia con las claves, existencia de destinos y anclas de los enlaces Markdown y referencia a un apartado en cada explicación. |
 
 El validador general rechaza archivos inesperados de los formatos previstos e imágenes sin referencia en `recursos/imagenes/`. GitHub Actions lo ejecuta antes de instalar las dependencias de exportación.
 
-`python -m scripts.pdf.validar_flashcards` comprueba los mazos JSON. `python -m scripts.pdf.validar_tests` comprueba el banco de tests y la concordancia de los números y las claves de sus anexos disponibles. La revisión editorial comprueba la exactitud, la dificultad, la unicidad de la respuesta válida y los enlaces a apartados del temario. La maquetación A4 se comprueba visualmente.
+`python -m scripts.pdf.validar_flashcards` comprueba los mazos JSON. `python -m scripts.pdf.validar_tests` comprueba el banco de tests y verifica la cobertura, las claves y los enlaces de sus anexos. La revisión editorial comprueba la exactitud, la dificultad, la unicidad de la respuesta válida y que los apartados citados respalden cada explicación. La maquetación A4 se comprueba visualmente.
 
 ## Editar un anexo explicativo
 
 | Material | Ruta del anexo | Cobertura |
 | --- | --- | --- |
-| Test por tema | `apuntes/tests/explicaciones/bloque-NN-tema-NN.md` | Puede ampliarse por preguntas. El README indica cuántas tienen explicación. |
+| Test por tema | `apuntes/tests/explicaciones/bloque-NN-tema-NN.md` | Cien preguntas por anexo completo. Indica `**Cobertura parcial**` bajo el enlace al cuestionario si lo amplías por entregas. |
 | Supuesto práctico | `apuntes/practico/explicaciones/supuesto-NN.md` | Veinte explicaciones por cada uno de los quince casos. |
 
 Conserva el número de la pregunta y la letra del solucionario. Si cambia la clave, actualiza también la letra del encabezado del anexo. Revisa la justificación y sigue el enlace al apartado de los apuntes para comprobar que respalda la respuesta. Si añades explicaciones a un test, actualiza el recuento en el README. [Convenciones de los anexos](estilo.md#216-anexos-explicativos).
 
-Ejecuta `python -m scripts.pdf.validar_fuentes` desde la raíz para comprobar la cobertura de los supuestos y la concordancia de las claves. Los anexos se consultan en Markdown y los generadores de Test y Supuestos prácticos exportan las preguntas y su tabla de claves.
+Ejecuta `python -m scripts.pdf.validar_fuentes` desde la raíz para comprobar la cobertura, las claves y los enlaces. Los generadores añaden los anexos completos al final de `Test-TAI-2026.pdf` y `Supuestos-practicos-TAI-2026.pdf`, con una entrada en el índice por tema o supuesto. GitHub Actions fija los enlaces al commit de la exportación. En local apuntan a `main` del repositorio original. Los anexos parciales se consultan en Markdown.
 
 ## Dónde cambiar cada cosa
 

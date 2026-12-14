@@ -1,11 +1,13 @@
 """Validar el banco Markdown de tests sin dependencias de exportación."""
 from collections import Counter
+from html import unescape
 from pathlib import Path
 import re
 import sys
 import unicodedata
+from urllib.parse import unquote, urlsplit
 
-from .programa import TEMAS_POR_BLOQUE
+from .programa import CARPETAS_BLOQUES, TEMAS_POR_BLOQUE
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -16,6 +18,9 @@ OPCION = re.compile(r"- ([a-d])\)(?:[ \t]+(.*))?")
 CERCA = re.compile(r" {0,3}([~]{3,}|[`]{3,})(.*)")
 CABECERA = ["Pregunta", "Respuesta"] * 4
 SEPARADOR = ["---:", ":---:"] * 4
+ANEXO_PARCIAL = "**Cobertura parcial**"
+PREGUNTA_ANEXO = re.compile(r"## Pregunta ([1-9]\d*) · ([A-D])")
+ENLACE = re.compile(r"(?<!!)\[([^\]\n]+)\]\(\s*(?:<([^>]+)>|([^\s)]+))\)")
 
 
 def lineas_fuera_de_codigo(lineas):
@@ -77,25 +82,81 @@ def validar_reparto_claves(claves, minimo, maximo):
         raise ValueError(f"reparto de claves fuera de {minimo}–{maximo} por letra ({reparto})")
 
 
-def validar_anexo(ruta, claves, *, completo=False):
+def anclas_markdown(ruta):
+    """Obtener las anclas de GitHub para los encabezados ATX del material."""
+    anclas = set()
     lineas = ruta.read_text(encoding="utf-8").splitlines()
-    encabezados = [
-        linea for linea, visible in zip(lineas, lineas_fuera_de_codigo(lineas))
-        if visible and linea.startswith("## ")
-    ]
-    anterior = 0
-    for encabezado in encabezados:
-        entrada = re.fullmatch(r"## Pregunta ([1-9]\d*) · ([A-D])", encabezado)
-        if not entrada:
-            raise ValueError(f"{ruta.name}: encabezado de explicación no reconocido: {encabezado}")
-        numero = int(entrada[1])
-        if numero <= anterior or claves.get(numero) != entrada[2]:
-            raise ValueError(f"{ruta.name}: pregunta {numero} fuera de orden o con clave incorrecta")
-        anterior = numero
-    if not encabezados:
+    for linea, visible in zip(lineas, lineas_fuera_de_codigo(lineas)):
+        titulo = re.fullmatch(r" {0,3}#{1,6}[ \t]+(.+?)\s*", linea) if visible else None
+        if titulo is None:
+            continue
+        texto = re.sub(r"\s+#+$", "", titulo[1])
+        texto = ENLACE.sub(r"\1", texto)
+        texto = re.sub(r"<[^>]+>", "", texto)
+        texto = re.sub(r"(?<!\w)(_+)(\S(?:.*?\S)?)\1(?!\w)", r"\2", texto)
+        base = re.sub(r"[^\w -]", "", unicodedata.normalize("NFC", unescape(texto).lower()))
+        base = base.strip().replace(" ", "-")
+        ancla = base
+        sufijo = 1
+        while ancla in anclas:
+            ancla = f"{base}-{sufijo}"
+            sufijo += 1
+        anclas.add(ancla)
+    return anclas
+
+
+def validar_enlaces_anexo(ruta, linea, numero, anclas):
+    """Validar los destinos locales e indicar si la línea cita un apartado de apuntes."""
+    cita = False
+    for enlace in ENLACE.finditer(re.sub(r"(`+).*?\1", "", linea)):
+        destino = urlsplit(enlace[2] or enlace[3])
+        if destino.scheme or destino.netloc:
+            continue
+        archivo = (ruta.parent / unquote(destino.path)).resolve() if destino.path else ruta.resolve()
+        if not archivo.exists():
+            raise ValueError(f"{ruta.name}:{numero}: destino inexistente: {destino.path}")
+        if not destino.fragment or archivo.suffix != ".md":
+            continue
+        if archivo not in anclas:
+            anclas[archivo] = anclas_markdown(archivo)
+        if unquote(destino.fragment) not in anclas[archivo]:
+            raise ValueError(f"{ruta.name}:{numero}: ancla inexistente: {destino.path}#{destino.fragment}")
+        cita |= archivo.parent.name in CARPETAS_BLOQUES and archivo.name.startswith("tema-")
+    return cita
+
+
+def validar_anexo(ruta, claves, *, permitir_parcial=False):
+    lineas = ruta.read_text(encoding="utf-8").splitlines()
+    anclas = {}
+    citas = {}
+    pregunta = 0
+    parcial = False
+    for i, (linea, visible) in enumerate(zip(lineas, lineas_fuera_de_codigo(lineas)), 1):
+        if not visible:
+            continue
+        if linea == ANEXO_PARCIAL:
+            if not permitir_parcial or pregunta or parcial:
+                raise ValueError(f"{ruta.name}:{i}: aviso de cobertura parcial fuera de lugar")
+            parcial = True
+        if linea.startswith("## "):
+            entrada = PREGUNTA_ANEXO.fullmatch(linea)
+            if not entrada:
+                raise ValueError(f"{ruta.name}:{i}: encabezado de explicación no reconocido")
+            numero = int(entrada[1])
+            if numero <= pregunta or claves.get(numero) != entrada[2]:
+                raise ValueError(f"{ruta.name}: pregunta {numero} fuera de orden o con clave incorrecta")
+            pregunta = numero
+            citas[pregunta] = False
+        if validar_enlaces_anexo(ruta, linea, i, anclas) and pregunta:
+            citas[pregunta] = True
+    if not citas:
         raise ValueError(f"{ruta.name}: el anexo debe explicar al menos una pregunta")
-    if completo and len(encabezados) != len(claves):
+    if not parcial and len(citas) != len(claves):
         raise ValueError(f"{ruta.name}: el anexo debe explicar las {len(claves)} preguntas")
+    if parcial and len(citas) == len(claves):
+        raise ValueError(f"{ruta.name}: retirar el aviso de cobertura parcial al completar el anexo")
+    if faltan := [str(n) for n, citada in citas.items() if not citada]:
+        raise ValueError(f"{ruta.name}: preguntas sin enlace a un apartado: {', '.join(faltan)}")
 
 
 def validar_cuestionario(
@@ -178,7 +239,7 @@ def validar_cuestionario(
     if cantidad == 100:
         validar_reparto_claves(claves, 15, 35)
     if anexo is not None and anexo.exists():
-        validar_anexo(anexo, claves)
+        validar_anexo(anexo, claves, permitir_parcial=True)
     if enunciados_banco is not None:
         for huella, numero in enunciados.items():
             if huella in enunciados_banco:

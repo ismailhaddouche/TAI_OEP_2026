@@ -1,11 +1,12 @@
 """Generar y verificar únicamente el PDF de Supuestos prácticos."""
 import re
 
-from .motor_markdown import ROOT, entrada_markdown, guardar, navegador, opciones
+from .motor_markdown import ROOT, entrada_anexo, entrada_markdown, guardar, navegador, opciones
+from .programa import PRACTICE_COUNT, PREGUNTAS_SUPUESTO
+from .validar_fuentes import validar_supuesto
 
 TITULO = "Supuestos prácticos"
 NOMBRE = "Supuestos-practicos-TAI-2026.pdf"
-from .programa import PRACTICE_COUNT, PREGUNTAS_SUPUESTO
 
 
 def practical_paths():
@@ -26,7 +27,8 @@ def practical_paths():
 
 
 def comprobar_entradas(doc, items):
-    for q, a in zip(items[::2], items[1::2]):
+    casos = items[:2 * PRACTICE_COUNT]
+    for q, a in zip(casos[::2], casos[1::2]):
         if (q.get("solution") or not a.get("solution") or a["pages"] != 1
                 or a["start"] != q["start"] + q["pages"]
                 or "Solucionario" not in doc[a["start"] - 1].get_text()):
@@ -40,6 +42,12 @@ def comprobar_entradas(doc, items):
 def main():
     args = opciones(__doc__)
     paths = practical_paths()
+    anexos = []
+    for numero, (enunciado, solucion) in enumerate(zip(paths[::2], paths[1::2]), 1):
+        anexo = enunciado.parent / "explicaciones" / f"supuesto-{numero:02d}.md"
+        validar_supuesto(enunciado.read_text(encoding="utf-8"), solucion.read_text(encoding="utf-8"),
+                         numero, anexo=anexo)
+        anexos.append((numero, anexo))
     with navegador(args.chromium, paths) as (page, origin, css):
         items = []
         for path in paths:
@@ -48,7 +56,9 @@ def main():
             cabecera = titulo.split(".", 1)[0] + (" | Solucionario" if respuesta else " | Caso práctico")
             items.append(entrada_markdown(page, origin, css, path, titulo, TITULO, cabecera,
                                           respuesta=respuesta, enunciado=not respuesta))
-        guardar(page, origin, css, args, TITULO, NOMBRE, items, 2 * PRACTICE_COUNT,
+        for numero, anexo in anexos:
+            items.append(entrada_anexo(page, origin, css, anexo, f"Supuesto {numero}", PREGUNTAS_SUPUESTO))
+        guardar(page, origin, css, args, TITULO, NOMBRE, items, 3 * PRACTICE_COUNT,
                 con_ribete=False, comprobar_entradas=comprobar_entradas)
 
 
