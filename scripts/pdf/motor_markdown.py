@@ -559,7 +559,8 @@ def export_volume(page, title, path, items, origin, css, author, expected_entrie
             with open_pdf(item["data"]) as d:
                 out.insert_pdf(d)
                 headers.extend([group + " | " + item["header"]] * len(d))
-                bloque = bloque_de_titulo(item_group) if con_ribete else None
+                titulo_bloque = item.get("bloque_ribete", item_group)
+                bloque = bloque_de_titulo(titulo_bloque) if con_ribete else None
                 ribetes.extend([bloque] * len(d))
         for n, pdf_page in enumerate(out, 1):
             if dibujar_cuadricula:

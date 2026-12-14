@@ -45,7 +45,7 @@ def main():
         partes = test_parts(path, identity, anexo=anexo)
         test_documents.append((path, partes))
         if anexo.is_file() and ANEXO_PARCIAL not in anexo.read_text(encoding="utf-8").splitlines():
-            anexos.append((partes[1], anexo))
+            anexos.append((partes[1], partes[2], anexo))
     with navegador(args.chromium, tests) as (page, origin, css):
         items = []
         for path, (title, code, test_group, questionnaire, solution) in test_documents:
@@ -70,8 +70,10 @@ def main():
                     test_code=code, header=code + (" | Solucionario" if is_solution else " | Cuestionario")))
                 print(f"{path.relative_to(ROOT)} | {label}: {pages} páginas", flush=True)
 
-        for code, anexo in anexos:
-            items.append(entrada_anexo(page, origin, css, anexo, code, TEST_QUESTIONS))
+        for code, test_group, anexo in anexos:
+            item = entrada_anexo(page, origin, css, anexo, code, TEST_QUESTIONS)
+            item["bloque_ribete"] = test_group
+            items.append(item)
         guardar(page, origin, css, args, TEST_BLOCK, NOMBRE, items, 2 * len(tests) + len(anexos),
                 comprobar_entradas=comprobar_entradas)
 
