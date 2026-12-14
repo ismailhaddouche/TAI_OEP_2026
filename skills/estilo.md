@@ -2,7 +2,7 @@
 
 **Versión 1.8 · Norma editorial obligatoria del proyecto**
 
-Esta guía regula los apuntes, los resúmenes visuales, los tests, los supuestos prácticos y las flashcards. Define su redacción, estructura, representación visual y controles de calidad. La [guía de edición y exportación](editar-y-exportar.md) documenta las herramientas y los comandos.
+Esta guía regula los apuntes, los resúmenes visuales, los tests, los supuestos prácticos, las flashcards y sus anexos explicativos. Define su redacción, estructura, representación visual y controles de calidad. La [guía de edición y exportación](editar-y-exportar.md) documenta las herramientas y los comandos.
 
 El programa oficial de referencia es [contenido.md](contenido.md), archivo protegido e inmutable. La guía determina **cómo se elaboran y presentan los cinco volúmenes**, no modifica qué exige el programa ni sustituye la comprobación de los hechos y las normas.
 
@@ -1426,6 +1426,7 @@ Las especificaciones de esta guía son obligatorias para los agentes. Las medida
 - Un archivo en `apuntes/tests/bloque-NN-tema-NN.md` por tema: 34 tests de 100 preguntas. Mantener el título, la línea de bloque, `## 1. Cuestionario` y `## 2. Solucionario`, que reconoce el generador.
 - Preguntas consecutivas, cuatro alternativas `a)` a `d)` y una sola respuesta defendible. Combinar definiciones, comparaciones y aplicaciones breves. Reservar los ejercicios largos para los supuestos. Evitar pistas por longitud, preguntas que revelen otras respuestas y patrones mecánicos en las claves. Los distractores deben pertenecer al mismo ámbito conceptual, resultar plausibles y mantener una estructura gramatical comparable. No delatar la clave mediante tecnicismos exclusivos de la correcta, absolutos gratuitos, opciones caricaturescas o una precisión desproporcionada. Revisar la distribución de letras sin imponer una secuencia artificial ni cambiar la respuesta solo por equilibrar frecuencias.
 - Tomar como referencia las formas de los cuestionarios oficiales TAI de ingreso libre, sin copiar sus preguntas ni imponer cuotas: alternar interrogaciones directas, enunciados que completan las opciones, selección razonada, comparaciones y situaciones breves con datos relevantes. Evitar tanto las cadenas de «¿Qué…?» como reemplazarlas sistemáticamente por un mismo «Indique…» o «Señale…».
+- Alternar preguntas afirmativas con negaciones y excepciones pertinentes. Hacer visible la palabra que cambia el sentido («NO», «INCORRECTA», «EXCEPTO»), evitar la doble negación y comprobar las cuatro opciones con la polaridad del enunciado.
 - Añadir contexto solo si precisa la decisión o permite aplicar el concepto, no si anticipa la solución. Al reformular un enunciado, contrastarlo con sus cuatro alternativas y conservar el ámbito, las condiciones, la polaridad y la única respuesta válida. No convertir una afirmación correcta en una pregunta por la incorrecta sin volver a revisar todas las opciones.
 - Precisar contexto, norma, versión, dialecto, datos iniciales o condiciones cuando puedan cambiar la respuesta. Verificar la clave contra los apuntes del proyecto y las referencias autorizadas, sin convertir el test en el límite del temario.
 - Solucionario único al final, con número y letra, sin explicaciones ni marcas en el cuestionario. No incluir secciones de fuentes, bibliografía, comentarios editoriales ni instrucciones introductorias repetidas. La comprobación de fuentes se hace antes de editar.
@@ -1508,3 +1509,11 @@ Flashcards no utiliza la paleta semántica de Resúmenes. El generador comprueba
 - En las revisiones ordinarias de contenido, ejecutar `python -m scripts.pdf.validar_fuentes` y revisar las fuentes modificadas. No generar ni inspeccionar PDF localmente salvo solicitud expresa. Si se solicita exportar, usar el generador correspondiente; para cambios del motor, dependencias o estilo compartido, usar los cinco generadores. La [guía de edición y exportación](editar-y-exportar.md) documenta la generación local y la publicación en GitHub.
 - Cuando se revise el resultado visual de una exportación, comprobar portadas, cuadrícula, firma, ribetes, numeración e índices según el apartado 4.4. Revisar la lectura de los diagramas, el primer folio de cada enunciado afectado, la sincronización de respuestas, las dos páginas por ficha y la secuencia pregunta-respuesta de Flashcards. Las validaciones automáticas no sustituyen la revisión de exactitud ni una comprobación visual cuando cambie el diseño.
 - Para compartir los PDF publicados, usar los [enlaces directos del README](../README.md#descargar-los-cinco-pdf).
+
+### 21.6. Anexos explicativos
+
+- Guardar las explicaciones en Markdown, en `apuntes/explicaciones/tests/bloque-NN-tema-NN.md` y `apuntes/explicaciones/supuestos/supuesto-NN.md`. El README enlaza las explicaciones disponibles.
+- Empezar con un H1 que identifique el test o caso y enlazar su cuestionario y su solucionario. Cada respuesta comienza con `## Pregunta N · X`, donde `N` es el número del original y `X` la clave A–D. Ordenar las entradas por número.
+- Justificar la opción en una o dos frases. En preguntas de excepción, identificar el hecho que hace falsa la opción. En los supuestos, aplicar los datos del enunciado, la regla técnica, el cálculo o la traza que resuelve el ejercicio.
+- Cerrar cada explicación con enlaces al bloque, tema y apartado concreto de los apuntes. Añadir el precepto o estándar cuando delimite la respuesta. Comprobar el enlace, la corrección de la clave y la correspondencia con el enunciado.
+- Los solucionarios de corrección rápida conservan sus tablas de claves. Los anexos explicativos se consultan como material complementario en el repositorio.

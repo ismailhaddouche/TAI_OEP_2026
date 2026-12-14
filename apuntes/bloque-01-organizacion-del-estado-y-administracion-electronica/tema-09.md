@@ -220,6 +220,48 @@ La AEAD elabora el catálogo, que incluye los medios y servicios transversales y
 | Servicios administrativos | Atención multicanal, registro, notificaciones, identidad, firma y gestión documental. |
 | Gestión interna | Correo y colaboración, nómina, recursos humanos y gestión económico-presupuestaria. |
 
+**Servicios de administración electrónica por función**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    S["Servicios comunes de la AGE"]
+    S --> A["Acceso y firma"]
+    A --> A1["· PAGe<br/>· Carpeta Ciudadana<br/>· Cl@ve: identidad<br/>· @firma: validación"]
+    S --> R["Registro"]
+    R --> R1["· GEISER y ORVE:<br/>   gestión de asientos<br/>· SIR: intercambio"]
+    S --> N["Notificaciones"]
+    N --> N1["· Notific@: envío<br/>· DEHú: acceso"]
+    S --> I["Facturas y unidades"]
+    I --> I1["· FACe: facturas<br/>· DIR3: unidades"]
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class S principal;
+    class A,R,N,I categoria;
+    class A1,R1,N1,I1 detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
 ### 4.3. Red SARA y conectividad europea
 
 La <u>Red SARA</u> (Sistemas de Aplicaciones y Redes para las Administraciones) es la infraestructura de comunicaciones que interconecta las redes de las Administraciones españolas y facilita el acceso a servicios comunes.

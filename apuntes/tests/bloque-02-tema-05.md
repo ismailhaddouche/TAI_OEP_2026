@@ -39,12 +39,12 @@
 - c) RDF y SPARQL.
 - d) R y Python.
 
-**6.** En un árbol B+, los recorridos por intervalo se ven facilitados por:
+**6.** Señale la afirmación INCORRECTA sobre un árbol B+ usado como índice.
 
-- a) El enlace habitual entre hojas ordenadas.
-- b) El almacenamiento de todos los registros en la raíz.
-- c) La diferente profundidad de las hojas.
-- d) La ausencia de claves separadoras.
+- a) El recorrido ordenado de un intervalo exige volver a la raíz después de cada clave.
+- b) Las claves separadoras de los nodos internos orientan la búsqueda.
+- c) Las hojas se encuentran a la misma profundidad.
+- d) Las hojas se suelen enlazar para facilitar el recorrido secuencial.
 
 **7.** Se consultan con frecuencia los registros cuyas fechas están entre dos límites y se muestran en ese orden. Entre los índices propuestos, seleccione el que se ajusta a ambas operaciones.
 
@@ -116,12 +116,12 @@
 - c) Partición vertical.
 - d) Materialización de vistas.
 
-**17.** El SGBD compara planes posibles y elige uno mediante estimaciones de costes. Indique el componente que toma esa decisión.
+**17.** ¿Qué tarea NO corresponde al optimizador de consultas de un SGBD relacional?
 
-- a) Gestor de recuperación.
-- b) Gestor de búferes.
-- c) Optimizador.
-- d) Controlador JDBC.
+- a) Considerar el empleo de un índice para acceder a las filas.
+- b) Estimar el coste de los planes candidatos.
+- c) Asignar privilegios de acceso a los roles de base de datos.
+- d) Evaluar posibles órdenes de reunión de tablas.
 
 **18.** Al evaluar si conviene añadir un índice secundario, señale la afirmación que describe el efecto sobre consultas y escrituras.
 
@@ -165,12 +165,12 @@
 - c) Bag.
 - d) List como colección no ordenada.
 
-**24.** ¿Qué operación pertenece al lenguaje DDL?
+**24.** Todas las operaciones siguientes pertenecen al lenguaje DDL, EXCEPTO una. Señálela.
 
-- a) `COMMIT`.
-- b) `INSERT`.
-- c) `GRANT`.
-- d) `CREATE TABLE`.
+- a) `CREATE TABLE`.
+- b) `ALTER TABLE`.
+- c) `DROP TABLE`.
+- d) `COMMIT`.
 
 **25.** Tras un fallo se reaplican cambios registrados para reconstruir el estado confirmado. ¿Cómo se denomina esa operación de recuperación?
 
@@ -200,12 +200,12 @@
 - c) Una página que el gestor ha marcado por contener datos inválidos.
 - d) Una página que no tiene índice.
 
-**29.** En Redis, ¿qué comando establece una cadena asociada a una clave con caducidad de 60 segundos?
+**29.** En Redis, ¿qué variante NO fija un vencimiento de 60 segundos al escribir la cadena?
 
-- a) `SET sesion:1 activa PX 60`.
-- b) `SET sesion:1 activa EX 60`.
-- c) `HGET sesion:1 activa EX 60`.
-- d) `GET sesion:1 EX 60`.
+- a) `SET sesion:1 activa PX 60000`.
+- b) `SET sesion:1 activa PX 60`.
+- c) `SETEX sesion:1 60 activa`.
+- d) `SET sesion:1 activa EX 60`.
 
 **30.** El conjunto de valores admisibles para un atributo se denomina:
 
@@ -270,12 +270,12 @@
 - c) SQLite.
 - d) Microsoft SQL Server en su arquitectura ordinaria.
 
-**39.** ¿Qué caracteriza la replicación asíncrona?
+**39.** En una base de datos con un primario y réplicas asíncronas, señale la afirmación INCORRECTA.
 
-- a) Garantiza por sí sola linealizabilidad.
-- b) El primario puede confirmar una escritura sin esperar la confirmación de las réplicas asíncronas.
-- c) Impide que una réplica esté retrasada.
-- d) El primario confirma la escritura tras recibir la confirmación de las réplicas asíncronas.
+- a) Una réplica puede mostrar una versión anterior a la del primario.
+- b) La confirmación del primario depende de que todas las réplicas apliquen la escritura.
+- c) Una promoción tras un fallo puede dejar fuera escrituras aún pendientes de replicar.
+- d) El retraso entre la escritura y su aplicación en la réplica puede variar.
 
 **40.** En el modelo clásico de bloqueo compartido/exclusivo, ¿qué combinación es compatible sobre el mismo recurso?
 
@@ -368,12 +368,12 @@
 - c) Sustituta.
 - d) Alternativa.
 
-**53.** Se propone almacenar en un mismo documento MongoDB los datos que la aplicación suele consultar juntos. Señale la ventaja potencial de incrustarlos.
+**53.** Una aplicación MongoDB incrusta los datos de contacto en los documentos de sus usuarios. ¿Qué efecto NO se obtiene por el mero hecho de incrustar esos datos?
 
-- a) Recuperarlos juntos al leer el documento principal.
-- b) Eliminar toda redundancia entre documentos.
-- c) Impedir la creación de índices secundarios.
-- d) Propagar cada modificación a los demás documentos que conservan los mismos datos.
+- a) Propagar una modificación a las copias guardadas en otros documentos.
+- b) Leer los datos de contacto y del usuario en la misma operación.
+- c) Modificar varios campos de contacto del mismo documento de forma atómica.
+- d) Representar datos de contacto con campos y documentos anidados.
 
 **54.** Añadir un índice sin modificar el esquema lógico ni las aplicaciones es un ejemplo de:
 
@@ -396,12 +396,12 @@
 - c) Si cesan las modificaciones y se cumplen las condiciones de propagación, las réplicas convergen.
 - d) No se permiten escrituras concurrentes.
 
-**57.** ¿Qué afirmación es correcta respecto del modelo relacional matemático y SQL?
+**57.** ¿Qué propiedad NO es propia de una relación en el modelo relacional matemático?
 
-- a) SQL descarta las filas duplicadas al almacenarlas aunque no haya restricciones de unicidad.
-- b) Una relación es un conjunto de tuplas, mientras que SQL puede admitir multiplicidades.
-- c) SQL exige ordenar físicamente por la clave primaria.
-- d) Las relaciones matemáticas tienen orden intrínseco.
+- a) Las tuplas forman un conjunto.
+- b) Las tuplas tienen un orden intrínseco definido por la clave primaria.
+- c) Cada atributo se asocia a un dominio.
+- d) El grado indica cuántos atributos tiene la relación.
 
 **58.** T1 modifica una fila sin confirmar; T2 lee ese valor y T1 revierte. ¿Qué anomalía se produce?
 
@@ -438,12 +438,12 @@
 - c) Replicación asíncrona.
 - d) Partición vertical.
 
-**63.** Al comparar una vista ordinaria con una vista materializada, seleccione el enunciado que describe a la primera.
+**63.** ¿Qué afirmación NO describe una vista ordinaria de SQL?
 
-- a) Define una consulta sin necesitar almacenar sus resultados de forma independiente.
-- b) Es una estructura de consulta propia de los gestores NoSQL.
-- c) Conserva una copia física de los resultados para servir las consultas.
-- d) No puede representar datos de varias tablas.
+- a) Almacena por separado las filas que obtiene y las incorpora mediante refresco.
+- b) Ofrece una tabla virtual a partir de una consulta.
+- c) Puede exponer solo una parte de las columnas de la tabla de origen.
+- d) Puede reunir datos procedentes de varias tablas de origen.
 
 **64.** ¿Qué proyección MongoDB devuelve únicamente el campo nombre y excluye explícitamente `_id`?
 
@@ -480,12 +480,12 @@
 - c) Evita también lecturas fantasma, pero puede permitir anomalías de serialización.
 - d) Admite que una segunda lectura por el mismo predicado vea las nuevas filas que otra transacción acaba de confirmar.
 
-**69.** ¿Qué distingue la replicación de la partición?
+**69.** Sobre la partición y la replicación en un SGBD distribuido, señale la afirmación INCORRECTA.
 
-- a) La replicación reparte una copia única de los datos entre los nodos.
-- b) La partición exige mantener una copia completa en todos los nodos.
-- c) La replicación conserva copias de datos; la partición los divide en subconjuntos.
-- d) Ambas son equivalentes a una copia de seguridad.
+- a) La partición horizontal reparte filas entre fragmentos.
+- b) La partición vertical separa grupos de columnas.
+- c) La replicación exige que cada réplica guarde un subconjunto distinto.
+- d) Un fragmento puede tener copias en varios nodos.
 
 **70.** ¿Qué finalidad tiene la compactación en una estructura LSM?
 
@@ -529,12 +529,12 @@
 - c) instante.
 - d) centro.
 
-**76.** ¿Qué campo identifica de forma única un documento en una colección ordinaria de MongoDB no fragmentada?
+**76.** En una colección ordinaria de MongoDB no fragmentada se importan documentos con un campo `_id` explícito. ¿Qué operación NO puede completarse en esa colección?
 
-- a) `_id`.
-- b) `name`.
-- c) `_keyspace`.
-- d) `id`.
+- a) Insertar un documento con el mismo `_id` que otro ya presente.
+- b) Insertar un documento con un `_id` que aún no está presente.
+- c) Consultar un documento mediante su `_id`.
+- d) Modificar un campo ordinario de un documento identificado por su `_id`.
 
 **77.** Se repite una consulta por intervalo y aparece una fila nueva tras una inserción concurrente confirmada. La configuración ya protege frente a lecturas sucias y no repetibles. ¿Qué nivel mínimo del estándar SQL ofrece esas garantías y admite esa lectura fantasma?
 
@@ -655,12 +655,12 @@
 - c) Es mínima respecto a la identificación unívoca.
 - d) Consta de un atributo con valores únicos.
 
-**94.** ¿Qué principio establece Write-Ahead Logging (WAL)?
+**94.** ¿Qué secuencia de escritura es incompatible con Write-Ahead Logging (WAL)?
 
-- a) El registro necesario se hace persistente antes de escribir las páginas de datos que dependen de él.
-- b) El registro se elimina antes de confirmar la transacción.
-- c) El gestor escribe las páginas modificadas antes de asegurar la persistencia del registro.
-- d) Los cambios confirmados se conservan en memoria hasta que el sistema se reinicia.
+- a) Escribir una página modificada antes de asegurar la persistencia de su registro.
+- b) Antes de vaciar el búfer de datos, persistir los registros de los cambios pendientes.
+- c) Confirmar con los cambios en el registro persistente aunque las páginas sigan en el búfer.
+- d) Escribir páginas en distinto orden al del registro si este ya es persistente.
 
 **95.** ¿Qué propiedad ACID se refiere a preservar las restricciones de integridad mediante transacciones correctas?
 
@@ -697,12 +697,12 @@
 - c) Bag.
 - d) Array.
 
-**100.** En un filtro de Bloom estándar sin borrados, ¿qué resultado es posible?
+**100.** En un filtro de Bloom estándar sin borrados ni errores de funcionamiento, ¿qué resultado NO puede ocurrir?
 
-- a) Puede producir falsos negativos conforme se insertan nuevas claves.
-- b) Falso negativo, pero no falso positivo.
-- c) Falso positivo, pero no falso negativo en condiciones normales.
-- d) Ausencia garantizada de falsos positivos.
+- a) Un positivo para un elemento que se había insertado.
+- b) Un negativo para un elemento que no se había insertado.
+- c) Un negativo para un elemento que se había insertado.
+- d) Un positivo para un elemento que no se había insertado.
 
 ## 2. Solucionario
 

@@ -25,6 +25,7 @@ def leer_mazos(raiz=ROOT):
     if encontrados != set(esperados):
         raise ValueError(f"Inventario de flashcards incorrecto: faltan {sorted(set(esperados)-encontrados)}; sobran {sorted(encontrados-set(esperados))}")
     mazos = []
+    anversos = {}
     for nombre, (b, t) in esperados.items():
         ruta = base / nombre
         try:
@@ -37,7 +38,6 @@ def leer_mazos(raiz=ROOT):
             tarjetas = mazo.get("flashcards")
             if not isinstance(tarjetas, list) or len(tarjetas) != TARJETAS_POR_TEMA:
                 raise ValueError("Se esperan exactamente 100 tarjetas")
-            anversos = set()
             reversos = set()
             for i, tarjeta in enumerate(tarjetas, 1):
                 if not isinstance(tarjeta, dict) or type(tarjeta.get("id")) is not int or tarjeta["id"] != i:
@@ -45,11 +45,13 @@ def leer_mazos(raiz=ROOT):
                 a, r = tarjeta.get("front"), tarjeta.get("back")
                 if not all(isinstance(s, str) and s.strip() and s == s.strip() for s in (a, r)) or len(r) >= len(a):
                     raise ValueError(f"Tarjeta {i}: texto vacío, espacios exteriores o reverso no más breve")
-                if huella(a) in anversos:
-                    raise ValueError(f"Tarjeta {i}: anverso repetido")
+                anverso = huella(a)
+                if anverso in anversos:
+                    anterior, tarjeta_anterior = anversos[anverso]
+                    raise ValueError(f"Tarjeta {i}: anverso repetido en {anterior}, tarjeta {tarjeta_anterior}")
                 if b != 1 and huella(r) in reversos:
                     raise ValueError(f"Tarjeta {i}: reverso repetido")
-                anversos.add(huella(a))
+                anversos[anverso] = nombre, i
                 reversos.add(huella(r))
             mazos.append(mazo)
         except (OSError, ValueError, TypeError, KeyError) as exc:

@@ -2,6 +2,9 @@ name: Exportar los cinco PDF A4 de TAI
 
 on:
   workflow_dispatch:
+  pull_request:
+    branches:
+      - main
   push:
     branches:
       - main
@@ -10,9 +13,9 @@ permissions:
   contents: read
 
 jobs:
-  exportar:
+  validar:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,6 +23,17 @@ jobs:
           python-version: '3.12'
       - name: Validar las fuentes de los cinco volúmenes
         run: python -m scripts.pdf.validar_fuentes
+
+  exportar:
+    if: github.event_name != 'pull_request'
+    needs: validar
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

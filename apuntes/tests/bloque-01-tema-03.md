@@ -531,10 +531,10 @@
 
 **76.** ¿Cuál es una atribución de las Comisiones Delegadas conforme al artículo 6 LG?
 
-- a) Convalidar decretos-leyes.
+- a) Aprobar proyectos de ley para su remisión a las Cortes Generales.
 - b) Resolver asuntos interministeriales que no deban elevarse al Consejo de Ministros.
-- c) Resolver recursos de inconstitucionalidad.
-- d) Nombrar al presidente del Gobierno.
+- c) Resolver conflictos de atribuciones que surjan entre los ministerios.
+- d) Crear departamentos ministeriales y establecer su denominación mediante real decreto.
 
 **77.** La suplencia ministerial para el despacho ordinario se determina mediante:
 

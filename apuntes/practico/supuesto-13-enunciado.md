@@ -131,8 +131,8 @@ Se recibe un array `valores` con números o `null`. ¿Qué expresión JavaScript
 
 - A) `valores.map(v => v ?? 0).length`
 - B) `valores.reduce((a, v) => a + (v ?? 0))`
-- C) `valores.reduce((a, v) => a + (v ?? 0), 0)`
-- D) `valores.reduce((a, v) => a + (v ?? 1), 0)`
+- C) `valores.reduce((a, v) => a + (v ?? 1), 0)`
+- D) `valores.reduce((a, v) => a + (v ?? 0), 0)`
 
 ### 2.9. Pregunta 9
 
@@ -195,10 +195,10 @@ En TypeScript, la interfaz `Cita` declara `id: number`. ¿Qué función devuelve
 
 El equipo quiere utilizar un framework CSS con una cuadrícula de 12 columnas, clases como `col-md-6` y componentes visuales predefinidos. ¿Qué tecnología se ajusta a ese sistema de clases?
 
-- A) Bootstrap.
+- A) Foundation.
 - B) Tailwind CSS.
 - C) Bulma.
-- D) Foundation.
+- D) Bootstrap.
 
 ### 2.14. Pregunta 14
 

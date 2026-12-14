@@ -33,6 +33,7 @@ El **modelo** determina cómo se representan los datos. El relacional usa tablas
 | **MySQL** y **MariaDB** | Relacional | Gestores emparentados. MySQL admite motores de almacenamiento como InnoDB y MyISAM. |
 | **Microsoft SQL Server** | Relacional | Su dialecto es Transact-SQL (T-SQL). |
 | **SQLite** | Relacional embebido | La aplicación usa el motor en su propio proceso, sin servidor independiente. |
+| **H2** | Relacional en Java | Admite bases en memoria y acceso mediante JDBC. |
 | **IBM Db2** y **Firebird** | Relacional | Gestores de tablas consultables mediante SQL. |
 | **PostgreSQL** | Objeto-relacional | Amplía SQL con tipos definidos por el usuario. Su lenguaje procedimental propio es PL/pgSQL. |
 | **Oracle Database** | Relacional con extensiones objeto-relacionales | Admite tipos de objeto. Su lenguaje procedimental es PL/SQL. |
@@ -238,7 +239,7 @@ El **desajuste objeto-relacional** (impedance mismatch) aparece porque un progra
 
 ### 5.2. Clave-valor y Redis
 
-Cada clave identifica un valor, como una sesión o un contador. **Redis** admite valores de distintos tipos y un tiempo de vida (**TTL**, Time To Live). `SET sesion:42 activa EX 60` guarda una cadena que caduca en 60 segundos. La opción `NX` condiciona la escritura a que la clave esté ausente. `TTL` consulta el tiempo restante y `EXPIRE` establece o modifica la caducidad de una clave existente.
+Cada clave identifica un valor, como una sesión o un contador. **Redis** admite valores de distintos tipos y un tiempo de vida (**TTL**, Time To Live). En `SET`, `EX` expresa el vencimiento relativo en segundos y `PX` en milisegundos. `SET sesion:42 activa EX 60` y la forma anterior `SETEX sesion:42 60 activa` guardan una cadena que caduca en 60 segundos. La opción `NX` condiciona la escritura a que la clave esté ausente. `TTL` consulta el tiempo restante y `EXPIRE` establece o modifica la caducidad de una clave existente.
 
 | Tipo de valor | Operaciones |
 | --- | --- |
@@ -418,7 +419,7 @@ Un <u>índice</u> proporciona una vía de acceso por uno o varios atributos. Pue
 
 Un **índice compuesto** abarca varias columnas y un **índice único** impone unicidad. Un índice **primario** se asocia a la clave u orden principal y uno **secundario** ofrece una vía alternativa. Un índice **agrupado** (clustered) determina cómo se organizan los datos en el almacenamiento. Uno **no agrupado** mantiene una estructura separada con referencias a las filas.
 
-En un **árbol B+**, los nodos internos guían la búsqueda y las hojas ordenadas y enlazadas facilitan recorrer intervalos.
+En un **árbol B+**, los nodos internos guían la búsqueda. Las hojas se encuentran a la misma profundidad y se enlazan en orden para facilitar el recorrido de intervalos.
 
 ![Árbol B+ simplificado con claves separadoras 20 y 40, hojas enlazadas y búsqueda del rango de 20 a 45.](../../recursos/imagenes/arbol-bplus-rangos.svg)
 
@@ -453,7 +454,7 @@ El **escalado vertical** aumenta los recursos de un nodo. El **escalado horizont
 | Múltiples líderes | Varios nodos reciben escrituras. El sistema gestiona los conflictos. |
 | Sin líder fijo | Las operaciones se coordinan entre réplicas según el mecanismo del gestor. |
 
-En la **replicación síncrona**, se espera la confirmación de las réplicas exigidas antes de confirmar la operación al cliente. En la **asíncrona**, se puede confirmar al cliente mientras las réplicas aún tienen cambios pendientes.
+En la **replicación síncrona**, se espera la confirmación de las réplicas exigidas antes de confirmar la operación al cliente. En la **asíncrona**, se puede confirmar al cliente mientras las réplicas aún tienen cambios pendientes. Si el primario falla, una réplica que se promociona puede carecer de escrituras que el cliente ya dio por confirmadas.
 
 ### 8.3. Consistencia distribuida y teorema CAP
 
@@ -506,6 +507,7 @@ El **principio de mínimo privilegio** asigna a cada cuenta solo los permisos ne
 - [PostgreSQL — Tipos de índices](https://www.postgresql.org/docs/current/indexes-types.html).
 - [PostgreSQL — Write-Ahead Logging](https://www.postgresql.org/docs/current/wal-intro.html).
 - [SQLite — Arquitectura](https://www.sqlite.org/arch.html).
+- [H2 — Características y modos de funcionamiento](https://h2database.com/html/features.html).
 - [Oracle Database — Object-Relational Developer's Guide](https://docs.oracle.com/database/121/ADOBJ/toc.htm).
 - [ObjectDB — Manual](https://www.objectdb.com/java/jpa).
 - [GemTalk Systems — GemStone/S](https://gemtalksystems.com/products/gs64/).

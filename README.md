@@ -35,6 +35,13 @@ El [programa oficial](skills/contenido.md) establece los 34 temas, distribuidos 
 | Supuestos prácticos | Aplicar conocimientos de Desarrollo, con dos preguntas de Tecnología básica por caso y clave de respuestas. | [Markdown y diagramas](apuntes/practico/) |
 | Flashcards | Recuperar de memoria términos, tecnologías, fechas y datos. | [JSON](apuntes/flashcards/) |
 
+### Respuestas explicadas
+
+- [Anexo de tests · II.5. Sistemas de gestión de bases de datos](apuntes/explicaciones/tests/bloque-02-tema-05.md). 13 preguntas de negación o excepción.
+- [Anexo de supuestos · Caso 10. Cursos e inscripciones del personal](apuntes/explicaciones/supuestos/supuesto-10.md). Las 20 preguntas del caso.
+
+Cada explicación enlaza al apartado de los apuntes que fundamenta la respuesta.
+
 ### Uso de las flashcards
 
 Abre el PDF en vista de una página y utiliza los marcadores del visor para elegir bloque y tema. Cada tarjeta tiene dos páginas consecutivas: pregunta sobre fondo blanco y respuesta sobre fondo verde claro. Intenta recordar el término antes de avanzar; pasa una página para revelar la respuesta y otra para continuar. Los JSON contienen los 100 pares de pregunta y respuesta de cada tema y pueden reutilizarse respetando la licencia del material. Los resúmenes y las tarjetas complementan, pero no sustituyen, los apuntes completos.
@@ -50,7 +57,7 @@ Abre el PDF en vista de una página y utiliza los marcadores del visor para eleg
 
 ### Licencia de uso del material
 
-El material de estudio original (Apuntes, Test, Supuestos prácticos, Resúmenes y Flashcards) se ofrece bajo [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). Puedes compartirlo y adaptarlo para fines no comerciales con atribución. Si compartes una adaptación, indica los cambios y distribúyela bajo la misma licencia o una compatible.
+El material de estudio original, incluidos los cinco volúmenes y los anexos explicativos, se ofrece bajo [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). Puedes compartirlo y adaptarlo para fines no comerciales con atribución. Si compartes una adaptación, indica los cambios y distribúyela bajo la misma licencia o una compatible.
 
 La [licencia MIT](LICENSE) se aplica al código de los generadores, no al material de estudio. Los elementos de terceros siguen sujetos a las condiciones de sus titulares.
 
@@ -83,7 +90,7 @@ python -m scripts.pdf.validar_tests
 python -m scripts.pdf.validar_flashcards
 ```
 
-El primer comando valida el inventario y los formatos de los cinco volúmenes; los otros dos permiten comprobar por separado tests y flashcards. Los controles estructurales no sustituyen la revisión de exactitud del contenido ni la inspección visual de los PDF.
+El primer comando valida el inventario y los formatos de los cinco volúmenes. Los otros dos comprueban por separado tests y flashcards. GitHub Actions valida las fuentes en las solicitudes de cambio a `main` y antes de cada exportación. La exactitud del contenido y la maquetación de los PDF se revisan aparte.
 
 ## Material por tema
 

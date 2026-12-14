@@ -188,6 +188,8 @@ RAG: consulta → recuperación de documentos o fragmentos (p. ej., mediante emb
 
 Ventana de contexto: máximo de tokens procesables conjuntamente. Puede existir un presupuesto compartido de entrada y salida y un límite independiente de generación. Instrucciones, historial, documentos y resultados de herramientas consumen contexto. Un token no equivale a una cantidad fija de palabras.
 
+![En una ventana conjunta, los tokens de instrucciones, historial, datos recuperados y entrada actual ocupan parte del presupuesto. El resto queda disponible para la salida.](../../recursos/imagenes/ventana-contexto-tokens.svg)
+
 Ejemplo: ventana conjunta de 8 192 tokens; instrucciones 500, historial 2 000, documentos 4 000 → 1 692 tokens disponibles para generación y resto de contexto. Si se supera el límite, la aplicación puede rechazar, recortar, resumir o recuperar contenido seleccionado. Contexto extenso no garantiza recuperar todos los detalles. Fecha de corte del conocimiento: referencia temporal de la información aprendida durante el entrenamiento; distinta de la ventana de contexto y la memoria persistente. Incorporar datos al contexto no actualiza los pesos.
 
 | Parámetro | Efecto |

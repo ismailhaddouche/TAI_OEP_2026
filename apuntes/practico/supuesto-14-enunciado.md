@@ -111,8 +111,8 @@ while cola:
 
 - A) `A C B F E D`.
 - B) `A B D E C F`.
-- C) `A B C D E F`.
-- D) `A B C F E D`.
+- C) `A B C F E D`.
+- D) `A B C D E F`.
 
 ### 2.8. Pregunta 8
 
@@ -260,8 +260,8 @@ Con `frecuencias` un diccionario Python de identificadores a contadores y `codig
 
 - A) `frecuencias[codigo] = frecuencias.get(codigo, 1) + 1`
 - B) `frecuencias[codigo] = frecuencias[codigo] + 1`
-- C) `frecuencias[codigo] = frecuencias.get(codigo, 0) + 1`
-- D) `frecuencias.setdefault(codigo, 1)`
+- C) `frecuencias.setdefault(codigo, 1)`
+- D) `frecuencias[codigo] = frecuencias.get(codigo, 0) + 1`
 
 ### 2.20. Pregunta 20
 

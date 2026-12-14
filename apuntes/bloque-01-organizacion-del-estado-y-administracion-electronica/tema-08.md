@@ -138,7 +138,44 @@ El registro electrónico permite presentar documentos **24 horas al día, todos 
 
 A efectos del cumplimiento de plazos fijados en días hábiles por los interesados, la presentación en día inhábil se entiende realizada en la primera hora del primer día hábil siguiente, salvo norma que permita expresamente recepción en día inhábil. Se respeta el orden efectivo de presentación.
 
-Por ejemplo, tras una notificación en viernes, un plazo de **3 días hábiles** vence el miércoles si no hay festivos. Con **3 días naturales**, vence el lunes si es hábil.
+**Vencimiento de un plazo de tres días tras notificación en viernes, sin festivos**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    N["Viernes · Notificación"] -->|Días hábiles| H1["Lunes · Día 1"]
+    N -->|Días naturales| D1["Sábado · Día 1"]
+    H1 --> H2["Martes · Día 2"]
+    H2 --> H3(["Miércoles · Vencimiento"])
+    D1 --> D2["Domingo · Día 2"]
+    D2 --> D3(["Lunes · Vencimiento"])
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class N principal;
+    class H1,D1 categoria;
+    class H2,H3,D2,D3 detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
 
 Para los plazos que debe cumplir la Administración cuenta la fecha y hora de presentación en su registro electrónico. La fecha y hora efectivas de inicio del cómputo deben comunicarse a quien presenta el documento (art. 31.2.c LPAC).
 

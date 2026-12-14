@@ -394,8 +394,8 @@
     },
     {
       "id": 79,
-      "front": "Atributo de cookie que restringe su transmisión a conexiones consideradas seguras por el navegador.",
-      "back": "Secure"
+      "front": "Cabecera de respuesta HTTP que puede sugerir la descarga del contenido como adjunto y un nombre de archivo.",
+      "back": "Content-Disposition"
     },
     {
       "id": 80,

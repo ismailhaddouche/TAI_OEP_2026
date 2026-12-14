@@ -45,8 +45,8 @@ En la integración OpenID Connect del portal, ¿qué documento de configuración
 En F1, ¿qué parámetro se presenta al endpoint de token para demostrar que el cliente conoce el verificador asociado al desafío PKCE?
 
 - A) nonce.
-- B) code_verifier.
-- C) state.
+- B) state.
+- C) code_verifier.
 - D) code_challenge.
 
 ### 2.4. Pregunta 4

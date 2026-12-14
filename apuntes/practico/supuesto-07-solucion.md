@@ -3,7 +3,7 @@
 | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: |
 | 1 | D | 11 | B |
-| 2 | B | 12 | A |
+| 2 | B | 12 | D |
 | 3 | A | 13 | A |
 | 4 | C | 14 | C |
 | 5 | B | 15 | A |

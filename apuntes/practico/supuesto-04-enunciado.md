@@ -28,8 +28,8 @@ En la tabla de uso `resumen`, el mes se representa por su primer día y `consult
 
 - A) Ajuste fino supervisado (SFT).
 - B) Destilación de conocimiento.
-- C) Generación aumentada por recuperación (RAG).
-- D) Aprendizaje por refuerzo (RL).
+- C) Aprendizaje por refuerzo (RL).
+- D) Generación aumentada por recuperación (RAG).
 
 ### 2.2. Pregunta 2
 

@@ -255,9 +255,9 @@ END;
 Para una demostración local del catálogo se necesita una base de datos relacional embebida que guarde los datos en un fichero y no requiera un proceso servidor independiente. ¿Qué SGBD se ajusta a esa necesidad?
 
 - A) MariaDB.
-- B) SQLite.
+- B) Microsoft SQL Server.
 - C) MongoDB.
-- D) Microsoft SQL Server.
+- D) SQLite.
 
 ### 2.20. Pregunta 20
 

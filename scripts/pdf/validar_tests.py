@@ -1,4 +1,5 @@
 """Validar el banco Markdown de tests sin dependencias de exportación."""
+from collections import Counter
 from pathlib import Path
 import re
 import sys
@@ -20,13 +21,15 @@ SEPARADOR = ["---:", ":---:"] * 4
 def lineas_fuera_de_codigo(lineas):
     """Marcar líneas estructurales; no interpretar títulos o listas dentro de código."""
     cerca = None
-    for linea in lineas:
+    for numero, linea in enumerate(lineas, 1):
         marca = CERCA.fullmatch(linea)
         if cerca is not None:
             if marca and marca[1][0] == cerca[0] and len(marca[1]) >= len(cerca) and not marca[2].strip():
                 cerca = None
             yield False
         elif marca:
+            if not marca[2].strip():
+                raise ValueError(f"línea {numero}: bloque de código sin lenguaje (usar `text` para texto literal)")
             cerca = marca[1]
             yield False
         else:
@@ -67,7 +70,35 @@ def leer_programa(raiz=ROOT):
     return identidades
 
 
-def validar_cuestionario(nombre, fuente, cantidad=100, *, identidad=None):
+def validar_reparto_claves(claves, minimo, maximo):
+    frecuencias = Counter(claves.values())
+    if any(not minimo <= frecuencias[letra] <= maximo for letra in "ABCD"):
+        reparto = ", ".join(f"{letra}: {frecuencias[letra]}" for letra in "ABCD")
+        raise ValueError(f"reparto de claves fuera de {minimo}–{maximo} por letra ({reparto})")
+
+
+def validar_anexo(ruta, claves):
+    lineas = ruta.read_text(encoding="utf-8").splitlines()
+    encabezados = [
+        linea for linea, visible in zip(lineas, lineas_fuera_de_codigo(lineas))
+        if visible and linea.startswith("## ")
+    ]
+    anterior = 0
+    for encabezado in encabezados:
+        entrada = re.fullmatch(r"## Pregunta ([1-9]\d*) · ([A-D])", encabezado)
+        if not entrada:
+            raise ValueError(f"{ruta.name}: encabezado de explicación no reconocido: {encabezado}")
+        numero = int(entrada[1])
+        if numero <= anterior or claves.get(numero) != entrada[2]:
+            raise ValueError(f"{ruta.name}: pregunta {numero} fuera de orden o con clave incorrecta")
+        anterior = numero
+    if not encabezados:
+        raise ValueError(f"{ruta.name}: el anexo debe explicar al menos una pregunta")
+
+
+def validar_cuestionario(
+    nombre, fuente, cantidad=100, *, identidad=None, enunciados_banco=None, anexo=None,
+):
     """Comprobar el inventario de una ficha; las claves no se juzgan semánticamente."""
     archivo = NOMBRE.fullmatch(nombre)
     if not archivo or not 1 <= int(archivo[1]) <= len(ROMANOS):
@@ -142,6 +173,19 @@ def validar_cuestionario(nombre, fuente, cantidad=100, *, identidad=None):
     if set(claves) != set(range(1, cantidad + 1)):
         raise ValueError("la tabla de soluciones no coincide con las preguntas")
 
+    if cantidad == 100:
+        validar_reparto_claves(claves, 15, 35)
+    if anexo is not None and anexo.exists():
+        validar_anexo(anexo, claves)
+    if enunciados_banco is not None:
+        for huella, numero in enunciados.items():
+            if huella in enunciados_banco:
+                anterior, pregunta = enunciados_banco[huella]
+                raise ValueError(f"pregunta {numero}: enunciado repetido en {anterior}, pregunta {pregunta}")
+        enunciados_banco.update(
+            (huella, (nombre, numero)) for huella, numero in enunciados.items()
+        )
+
     return final
 
 
@@ -167,18 +211,28 @@ def inventario(raiz=ROOT):
     return [(carpeta / nombre, identidades[nombre]) for nombre in sorted(esperado)]
 
 
+def validar_banco(fichas):
+    enunciados = {}
+    problemas = []
+    for ruta, identidad in fichas:
+        try:
+            fuente = ruta.read_text(encoding="utf-8")
+            anexo = ruta.parents[1] / "explicaciones" / "tests" / ruta.name
+            validar_cuestionario(
+                ruta.name, fuente, identidad=identidad, enunciados_banco=enunciados, anexo=anexo,
+            )
+        except (OSError, ValueError) as exc:
+            problemas.append(f"{ruta.name}: {exc}")
+    return problemas
+
+
 def main():
     try:
         fichas = inventario()
     except (OSError, ValueError) as exc:
         print(exc, file=sys.stderr)
         return 1
-    problemas = []
-    for ruta, identidad in fichas:
-        try:
-            validar_cuestionario(ruta.name, ruta.read_text(encoding="utf-8"), identidad=identidad)
-        except (OSError, ValueError) as exc:
-            problemas.append(f"{ruta.name}: {exc}")
+    problemas = validar_banco(fichas)
     if problemas:
         print("\n".join(problemas), file=sys.stderr)
         return 1

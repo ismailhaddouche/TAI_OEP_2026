@@ -258,6 +258,47 @@ Un **proyecto de ley** procede del Gobierno; una **proposición de ley** procede
 
 La Mesa del Senado también puede acordar la urgencia (133 RS). Si se trata de una ley orgánica, se mantiene la exigencia de mayoría absoluta del Congreso en la votación final sobre el conjunto. Finalizada la tramitación, el Rey sanciona en 15 días, promulga y ordena la publicación inmediata de la ley (91 CE).
 
+**Revisión del texto por el Senado**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    C["Texto aprobado por el Congreso"] --> S{"Decisión del Senado"}
+    S -->|Veto| V["Mayoría absoluta del Senado"]
+    V --> R["Congreso: mayoría absoluta<br/>o simple tras dos meses"]
+    S -->|Enmiendas| E["Congreso: decide por mayoría simple"]
+    S -->|Sin veto ni enmiendas| F["Texto definitivo"]
+    R -->|Si levanta el veto| F
+    E --> F
+    F --> P(["Sanción en 15 días y promulgación"])
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class C principal;
+    class S,V,R,E categoria;
+    class F,P detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
 ### 4.3. Normas con rango de ley
 
 | Norma | Autor | Requisitos y límites |

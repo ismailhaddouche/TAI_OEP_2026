@@ -307,6 +307,8 @@ WCAG-EM (Website Accessibility Conformance Evaluation Methodology) estructura la
 | Productos de apoyo | Nombres, roles, estados, anuncios e interacción real. |
 | Pruebas con usuarios | Barreras en tareas y procesos completos. |
 
+Lighthouse, integrado en Chrome DevTools, audita rendimiento, accesibilidad, buenas prácticas y optimización para motores de búsqueda (SEO).
+
 Las herramientas automáticas no certifican toda la accesibilidad. El OAW ofrece diagnóstico en línea y el validador W3C comprueba sintaxis, no conformidad accesible completa. El informe identifica criterio, evidencia, impacto y corrección.
 
 ## 4. Usabilidad y servicios digitales inclusivos
@@ -690,6 +692,7 @@ La accesibilidad facilita el acceso legítimo y la adopción de controles sin su
 - [W3C: ACT Rules Format 1.1](https://www.w3.org/TR/act-rules-format/).
 - [W3C: EARL 1.0 Schema](https://www.w3.org/TR/EARL10-Schema/).
 - [W3C: WCAG-EM](https://www.w3.org/TR/WCAG-EM/).
+- [Chrome DevTools: Lighthouse](https://developer.chrome.com/docs/devtools/lighthouse).
 - [W3C: WCAG 2.1](https://www.w3.org/TR/WCAG21/).
 - [W3C: WCAG 2.2](https://www.w3.org/TR/WCAG22/).
 - [W3C: WAI-ARIA](https://www.w3.org/TR/wai-aria/).

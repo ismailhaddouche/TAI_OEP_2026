@@ -44,6 +44,8 @@ El apartado 21 de [estilo.md](skills/estilo.md#21-material-complementario) es la
 
 En flashcards, conserva el esquema JSON y las 100 tarjetas por tema; enunciados autónomos y respuestas breves, específicas e inequívocas. Aplica la [norma de flashcards](skills/estilo.md#214-flashcards), que reúne cobertura, auditoría y formato. Los recursos antiguos y mazos Anki orientan la selección, pero no sustituyen las fuentes primarias.
 
+Las explicaciones de tests y supuestos se editan en `apuntes/explicaciones/`. Sigue el [formato de los anexos](skills/estilo.md#216-anexos-explicativos). Al modificar una pregunta, comprueba su clave, su explicación y los enlaces a los apartados citados.
+
 ## 4. Validación y exportación
 
 Las dependencias de Python están en [requirements.txt](requirements.txt). La guía de edición y exportación documenta el resto de la instalación.
@@ -56,4 +58,4 @@ Las dependencias de Python están en [requirements.txt](requirements.txt). La gu
 - Para cambios exclusivamente documentales, revisa el diff, los enlaces y las referencias a rutas y comandos. No regeneres archivos localmente.
 - Antes de publicar, comprueba el alcance del diff y conserva los cambios preexistentes. Si se solicita push a `main`, comprueba el estado remoto y verifica el commit publicado. No crees ramas adicionales sin necesidad ni elimines ramas con trabajo no integrado.
 
-[Exportar los cinco PDF A4 de TAI](.github/workflows/exportar-pdf.yml) se ejecuta con cada push a `main` y admite la ejecución manual. Valida las fuentes de los cinco volúmenes antes de exportar y sube un artefacto por volumen. En `main` del repositorio original, publica los cinco PDF juntos en Releases. Los [enlaces directos del README](README.md#descargar-los-cinco-pdf) apuntan a la última versión publicada. La [guía de exportación](skills/editar-y-exportar.md#en-github) describe la publicación y la descarga de artefactos desde un fork.
+[Exportar los cinco PDF A4 de TAI](.github/workflows/exportar-pdf.yml) valida las fuentes en las solicitudes de cambio a `main`. En cada push a `main` y en la ejecución manual, valida, exporta y sube un artefacto por volumen. En `main` del repositorio original, publica los cinco PDF juntos en Releases. Los [enlaces directos del README](README.md#descargar-los-cinco-pdf) apuntan a la última versión publicada. La [guía de exportación](skills/editar-y-exportar.md#en-github) describe la publicación y la descarga de artefactos desde un fork.

@@ -28,12 +28,12 @@ El ETag actual del curso es `"v8"`. Si no se cumple una precondición de H1, la 
 
 ### 2.1. Pregunta 1
 
-Un escáner digitaliza una página de 8 por 10 pulgadas a 300 ppp en ambos ejes, sin remuestreo. ¿Cuántos píxeles tiene la imagen resultante?
+El importador debe adjuntar la captura digitalizada de cada justificante de asistencia como imagen de color verdadero de 24 bits, con compresión sin pérdidas. ¿Qué formato cumple ambos requisitos?
 
-- A) 2 400 000.
-- B) 720 000.
-- C) 24 000 000.
-- D) 7 200 000.
+- A) JPEG de línea base.
+- B) BMP con BI_RGB.
+- C) GIF de una sola imagen.
+- D) PNG de color verdadero.
 
 ### 2.2. Pregunta 2
 
@@ -191,7 +191,6 @@ Un POST a `/api/cursos` crea correctamente el curso 31. El servidor responde 201
 
 El formulario dispone de un objeto `seleccion` cuyas claves son identificadores y cuyos valores booleanos indican si están marcados. ¿Qué expresión JavaScript devuelve los identificadores seleccionados como números, en el orden de `Object.keys`?
 
-
 - A) `Object.keys(seleccion).filter(id => seleccion[id]).map(Number)`
 - B) `Object.keys(seleccion).map(Number)`
 - C) `Object.values(seleccion).filter(Boolean).map(Number)`
@@ -208,12 +207,12 @@ El equipo quiere ejecutar desde el navegador una auditoría automatizada del por
 
 ### 2.18. Pregunta 18
 
-El servicio Java necesita declarar una constante de clase `MAX_PLAZAS` accesible públicamente, de tipo entero, con valor 20 y que no pueda reasignarse. ¿Qué declaración es correcta?
+El método Java `validarPlazas` devuelve `void` y lanza `IllegalArgumentException` cuando el valor queda fuera de 1 a 20. ¿Qué aserción de JUnit Jupiter comprueba que al invocarlo con 21 se lanza una excepción de ese tipo o de un subtipo?
 
-- A) `public final int MAX_PLAZAS = 20;`
-- B) `public static int MAX_PLAZAS = 20;`
-- C) `public static final int MAX_PLAZAS = 20;`
-- D) `public const int MAX_PLAZAS = 20;`
+- A) `assertThrows(IllegalStateException.class, () -> validarPlazas(21));`
+- B) `assertThrows(IllegalArgumentException.class, () -> validarPlazas(20));`
+- C) `assertThrows(IllegalArgumentException.class, () -> validarPlazas(21));`
+- D) `assertDoesNotThrow(() -> validarPlazas(21));`
 
 ### 2.19. Pregunta 19
 

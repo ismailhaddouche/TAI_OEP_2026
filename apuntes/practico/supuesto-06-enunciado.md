@@ -91,8 +91,8 @@ Se quiere completar el formulario de elección de modalidad con un grupo de cont
 
 - A) 250 px y 250 px.
 - B) 150 px y 350 px.
-- C) 200 px y 300 px.
-- D) 100 px y 100 px.
+- C) 100 px y 100 px.
+- D) 200 px y 300 px.
 
 ### 2.5. Pregunta 5
 
@@ -138,10 +138,10 @@ function mostrar(r: Resultado): string {
 }
 ```
 
-- A) `number`.
+- A) `number | undefined`.
 - B) `never`.
 - C) `string`.
-- D) `number | undefined`.
+- D) `number`.
 
 ### 2.9. Pregunta 9
 

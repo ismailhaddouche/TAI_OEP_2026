@@ -495,6 +495,10 @@ La <u>complejidad ciclomática de McCabe</u> mide cuántos caminos linealmente i
 
 En un flujo conectado con una entrada y una salida, se calcula como aristas menos nodos más 2. Si todas las decisiones tienen dos salidas, equivale al número de decisiones más 1. Dos decisiones binarias sucesivas dan una complejidad de 3, aunque pueda haber cuatro combinaciones de resultados.
 
+El grafo del ejemplo tiene 8 aristas y 7 nodos. En su representación plana se distinguen dos regiones interiores y una exterior.
+
+![Dos decisiones sucesivas en A y D. Cada decisión abre dos ramas que vuelven a unirse, delimitando dos regiones interiores y una exterior.](../../recursos/imagenes/grafo-flujo-regiones-mccabe.svg)
+
 ### 5.4. Pruebas no funcionales
 
 | Prueba | Finalidad |

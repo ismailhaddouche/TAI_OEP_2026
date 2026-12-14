@@ -67,12 +67,12 @@
 - c) faultcode y faultstring.
 - d) Code y Reason.
 
-**10.** En un diseño se asigna a un componente la coordinación del flujo; en otro, los participantes colaboran sin ese coordinador. Señale la opción que distingue la orquestación de la coreografía.
+**10.** ¿Qué distingue la orquestación de la coreografía en un flujo de trabajo entre servicios?
 
-- a) La orquestación utiliza un coordinador; la coreografía distribuye la coordinación entre participantes.
-- b) En la coreografía un coordinador central dirige a los participantes.
-- c) La orquestación coordina a los participantes mediante el protocolo UDP.
-- d) Ambas son protocolos de transporte.
+- a) La orquestación dirige el flujo desde un coordinador y la coreografía lo distribuye entre los participantes.
+- b) La coreografía dirige el flujo desde un coordinador y la orquestación lo distribuye entre los participantes.
+- c) La orquestación requiere un coordinador por participante y la coreografía un coordinador por evento.
+- d) La orquestación y la coreografía dependen de un coordinador distinto para cada etapa del flujo.
 
 **11.** Una petición ha finalizado correctamente y como resultado se ha creado un recurso. Señale el código de respuesta que expresa esa creación.
 

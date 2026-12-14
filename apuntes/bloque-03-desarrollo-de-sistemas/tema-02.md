@@ -217,6 +217,8 @@ Los tamaños de tipos como entero o carácter dependen del lenguaje y la arquite
 | C# | long = System.Int64; decimal = System.Decimal (aritmética decimal de precisión finita). |
 | Python | int de precisión arbitraria limitada por memoria; float, bool, str, bytes (inmutable), bytearray (mutable), tuple (inmutable), list, dict, set, frozenset (conjunto inmutable). |
 
+En Python, `{fila["id"] for fila in filas}` recoge valores distintos. Con corchetes, la misma comprensión produce una lista. La forma `(fila["id"] for fila in filas)` devuelve un generador.
+
 ### 2.3. Representación binaria de enteros
 
 El ancho y la interpretación determinan el rango de un entero. En ocho bits, `11111111` vale 255 sin signo y −1 en complemento a dos.
@@ -2402,6 +2404,7 @@ Análisis de valores límite: probar los extremos del intervalo válido y valore
 - [Scratch: portal oficial](https://scratch.mit.edu/about).
 - [ISO C++: información y recursos del lenguaje](https://isocpp.org/).
 - [Python — Referencia léxica](https://docs.python.org/es/3/reference/lexical_analysis.html).
+- [Python — Expresiones de conjuntos y generadores](https://docs.python.org/es/3/reference/expressions.html#set-displays).
 - [Oracle — Java Language Specification, Java SE 17](https://docs.oracle.com/javase/specs/jls/se17/html/index.html).
 - [Oracle — API de Java SE 17](https://docs.oracle.com/en/java/javase/17/docs/api/index.html).
 - [Microsoft Learn — Referencia de C#](https://learn.microsoft.com/es-es/dotnet/csharp/language-reference/).

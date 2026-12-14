@@ -110,6 +110,51 @@ Ratificación de la decisión de reforma agravada: art. 147.4 del Reglamento del
 
 Art. 166: iniciativa conforme al 87.1 y 87.2 (Gobierno, Congreso, Senado y asambleas autonómicas; no iniciativa popular). Art. 169: no puede iniciarse en tiempo de guerra ni durante los estados del art. 116.
 
+**Tramitación de la reforma constitucional**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#FFFFFF'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#FFFFFF'
+    fontFamily: 'Arial, sans-serif'
+    fontSize: '15px'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 14
+    rankSpacing: 20
+    padding: 8
+    diagramPadding: 12
+    useMaxWidth: true
+    curve: linear
+---
+flowchart TD
+    R{"¿Se aplica el art. 168?"}
+    R -->|No| O["Art. 167 · Ordinario"]
+    R -->|Sí| A["Art. 168 · Agravado"]
+    O --> O1["Aprobación en las Cortes"]
+    O1 --> O2{"¿Referéndum solicitado?"}
+    O2 -->|Sí| O3(["Referéndum de ratificación"])
+    O2 -->|No| O4(["Sin referéndum"])
+    A --> A1["2/3 de cada Cámara"]
+    A1 --> A2["Disolución inmediata"]
+    A2 --> A3["Ratificación por las nuevas Cámaras"]
+    A3 --> A4["Nuevo texto: 2/3 de cada Cámara"]
+    A4 --> A5(["Referéndum obligatorio"])
+    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
+    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
+    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
+    class R principal;
+    class O,O2,A categoria;
+    class O1,O3,O4,A1,A2,A3,A4,A5 detalle;
+    linkStyle default stroke:#000000,stroke-width:1px;
+```
+
 ### 1.5. Principios constitucionales del título preliminar (artículos 1–9)
 
 Los artículos 1–9 establecen los principios básicos del Estado.

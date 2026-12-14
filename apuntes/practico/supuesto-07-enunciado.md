@@ -145,10 +145,10 @@ COMMIT;
 
 Se quiere asegurar que las modificaciones de una incidencia sean visibles en la siguiente consulta. ¿Qué operación sobre Redis debe realizar el proyector tras guardar correctamente el cambio en MongoDB?
 
-- A) Eliminar la entrada correspondiente a la incidencia.
+- A) Eliminar la marca de procesamiento del evento.
 - B) Renovar la caducidad de la entrada anterior.
 - C) Copiar el valor anterior a una entrada nueva.
-- D) Eliminar la marca de procesamiento del evento.
+- D) Eliminar la entrada correspondiente a la incidencia.
 
 ### 2.13. Pregunta 13
 

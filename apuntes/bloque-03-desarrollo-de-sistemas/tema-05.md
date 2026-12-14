@@ -482,9 +482,11 @@ em.createQuery(
 
 Una unidad de persistencia agrupa clases, proveedor y configuración de acceso a datos. Se declara habitualmente en `META-INF/persistence.xml`. `RESOURCE_LOCAL` identifica transacciones locales gestionadas mediante `EntityTransaction`; `JTA` utiliza Jakarta Transactions (históricamente Java Transaction API).
 
-JTA coordina transacciones, incluidas las que afectan a varios recursos compatibles mediante XA. `@Transactional` permite declarar límites transaccionales en componentes compatibles. En EJB, `@TransactionAttribute` configura la propagación; `REQUIRED` reutiliza una transacción existente o inicia una nueva y `REQUIRES_NEW` inicia otra.
+JTA coordina transacciones, incluidas las que afectan a varios recursos compatibles mediante XA. `@Transactional` permite declarar límites transaccionales en componentes compatibles. En EJB, `@TransactionAttribute` configura la propagación. `REQUIRED` reutiliza una transacción existente o inicia una nueva. Con `REQUIRES_NEW`, el contenedor suspende la transacción del invocador si existe, ejecuta el método en una nueva y reanuda la anterior al terminar.
 
-El bloqueo optimista supone que los conflictos son poco frecuentes: normalmente comprueba una versión de la entidad antes de actualizarla y detecta si otra transacción la ha modificado. El bloqueo pesimista solicita a la base de datos un bloqueo para controlar accesos concurrentes. La caché de primer nivel pertenece al contexto de persistencia; la de segundo nivel, cuando está configurada, puede reutilizar datos entre distintos contextos.
+El bloqueo optimista supone que los conflictos son poco frecuentes: normalmente comprueba una versión de la entidad antes de actualizarla y detecta si otra transacción la ha modificado. El bloqueo pesimista solicita a la base de datos un bloqueo para controlar accesos concurrentes. En Jakarta Persistence, el modo `PESSIMISTIC_WRITE` solicita un bloqueo de escritura sobre la entidad en la transacción activa.
+
+La caché de primer nivel pertenece al contexto de persistencia. La de segundo nivel, cuando está configurada, puede reutilizar datos entre distintos contextos.
 
 ## 4. Interfaces y servicios Java
 
@@ -1306,6 +1308,7 @@ Las tecnologías ORM correspondientes son Jakarta Persistence y Entity Framework
 - [Eclipse Foundation — Jakarta Batch, API de procesamiento por bloques](https://jakarta.ee/specifications/platform/10/apidocs/jakarta/batch/api/chunk/package-summary).
 - [GraalVM — Native Image](https://www.graalvm.org/jdk21/reference-manual/native-image/).
 - [Eclipse Foundation: Jakarta Persistence 3.1](https://jakarta.ee/specifications/persistence/3.1/).
+- [Eclipse Foundation: Jakarta Enterprise Beans 4.0](https://jakarta.ee/specifications/enterprise-beans/4.0/).
 - [Eclipse Foundation: especificación Jakarta Persistence 3.1](https://jakarta.ee/specifications/persistence/3.1/jakarta-persistence-spec-3.1).
 - [MicroProfile 7.1](https://microprofile.io/releases/7-1/).
 - [ECMA-334: C#](https://ecma-international.org/publications-and-standards/standards/ecma-334/).

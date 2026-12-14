@@ -8,6 +8,8 @@ Guía operativa para mantener las fuentes, generar los cinco volúmenes y public
 
 ### Repositorio original
 
+Las solicitudes de cambio con destino a `main` ejecutan la validación de fuentes en Python. La exportación y la publicación se ejecutan según los eventos descritos a continuación.
+
 Cada push a `main` activa el [workflow de exportación](../.github/workflows/exportar-pdf.yml). GitHub Actions valida las fuentes de los cinco volúmenes, genera los cinco PDF y publica la nueva versión en Releases cuando todos están subidos. Se crea una release borrador por commit y se comprueba que siga siendo el último de `main` antes de publicar; las ejecuciones antiguas no deben reemplazar la versión más reciente. Mientras tanto, los [enlaces directos del README](../README.md#descargar-los-cinco-pdf) siguen apuntando a la última versión publicada.
 
 Para ejecutar el workflow manualmente, abre **Actions → Exportar los cinco PDF A4 de TAI → Run workflow**. Elige la rama `main` para publicar en Releases. En otras ramas, los PDF quedan disponibles en **Artifacts** dentro de la ejecución.
@@ -65,13 +67,14 @@ python -m scripts.pdf.validar_fuentes
 
 | Fuente | Inventario y comprobaciones |
 | --- | --- |
-| Apuntes | 34 temas; títulos, cabeceras e inventario. |
-| Test | 34 cuestionarios de 100 preguntas; cuatro alternativas, claves y numeración. |
+| Apuntes | 34 temas, títulos, cabeceras, inventario, etiquetas de código y rutas de imágenes Markdown. |
+| Test | 34 cuestionarios de 100 preguntas, alternativas y claves, duplicados literales entre tests y entre 15 y 35 claves de cada letra por test. |
 | Resúmenes | 34 fichas JSON; dos páginas con cinco a ocho recuadros por página. |
-| Supuestos | 15 casos de 20 preguntas; estructura, alternativas y solucionarios. |
-| Flashcards | 34 mazos de 100 tarjetas; título literal, ID consecutivo, textos no vacíos, reverso más breve, anversos únicos y reversos únicos en los bloques técnicos. |
+| Supuestos | 15 casos de 20 preguntas, alternativas y solucionarios con entre tres y siete claves de cada letra por caso. |
+| Flashcards | 34 mazos de 100 tarjetas, título literal, ID consecutivo, anversos únicos en todo el banco y reversos únicos en los bloques técnicos. |
+| Anexos explicativos | Orden de las preguntas y concordancia con las claves del test o supuesto correspondiente. |
 
-El validador general rechaza archivos inesperados de los formatos previstos. GitHub Actions lo ejecuta antes de instalar las dependencias de exportación.
+El validador general rechaza archivos inesperados de los formatos previstos e imágenes sin referencia en `recursos/imagenes/`. GitHub Actions lo ejecuta antes de instalar las dependencias de exportación.
 
 `python -m scripts.pdf.validar_flashcards` comprueba solo los mazos JSON. `python -m scripts.pdf.validar_tests` sigue disponible para comprobar únicamente los tests. Ninguno de estos controles certifica la veracidad, la dificultad, la unicidad semántica de la respuesta válida ni la maquetación A4. Esas comprobaciones requieren revisión editorial o visual, según corresponda.
 
@@ -82,6 +85,7 @@ El validador general rechaza archivos inesperados de los formatos previstos. Git
 | Temas de los apuntes | `apuntes/bloque-*/` |
 | Tests y sus claves | `apuntes/tests/` |
 | Enunciados, diagramas y claves de los supuestos | `apuntes/practico/` |
+| Anexos explicativos de tests y supuestos | `apuntes/explicaciones/` |
 | Fichas visuales | `apuntes/resumenes/bloque-*/tema-*.json` |
 | Flashcards | `apuntes/flashcards/bloque-NN-tema-NN.json` |
 | Diseño y comprobaciones de las flashcards | `scripts/pdf/flashcards.py` |

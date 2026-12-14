@@ -60,8 +60,8 @@ Con `datos` de tipo `List<int>`, ¿qué expresión LINQ materializa en un array 
 
 - A) `datos.Where(x => x % 2 != 0).Select(x => x * 2).ToArray()`
 - B) `datos.Select(x => x * 2).Where(x => x % 2 == 0).ToArray()`
-- C) `datos.Where(x => x % 2 == 0).Select(x => x * 2).ToArray()`
-- D) `datos.Where(x => x % 2 == 0).Select(x => x * 2).ToList()`
+- C) `datos.Where(x => x % 2 == 0).Select(x => x * 2).ToList()`
+- D) `datos.Where(x => x % 2 == 0).Select(x => x * 2).ToArray()`
 
 ### 2.6. Pregunta 6
 
@@ -173,8 +173,8 @@ Al añadir `CalculadorAlternativo` para sustituir a `Calculador`, ¿qué relaci�
 
 - A) Composición de `ICalculador`.
 - B) Agregación de `ICalculador`.
-- C) Realización de `ICalculador`.
-- D) Generalización de una clase concreta.
+- C) Generalización de una clase concreta.
+- D) Realización de `ICalculador`.
 
 ### 2.16. Pregunta 16
 

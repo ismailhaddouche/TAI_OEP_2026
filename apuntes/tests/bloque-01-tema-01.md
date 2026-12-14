@@ -18,12 +18,12 @@
 - c) Una, tres o cinco.
 - d) Cualquier número sin límite constitucional.
 
-**3.** El artículo 26 de la Constitución prohíbe los tribunales de honor en los siguientes ámbitos:
+**3.** ¿Qué dos ámbitos menciona expresamente el artículo 26 de la Constitución al prohibir los tribunales de honor?
 
-- a) En la Administración civil y las organizaciones profesionales.
-- b) En el Senado.
-- c) En las Fuerzas Armadas.
-- d) En las empresas privadas.
+- a) La Administración civil y las organizaciones profesionales.
+- b) La Administración civil y los partidos políticos.
+- c) Las Fuerzas Armadas y las organizaciones profesionales.
+- d) Las Fuerzas Armadas y las organizaciones sindicales.
 
 **4.** Señale la combinación que recoge correctamente el artículo 1 de la CE:
 
@@ -690,12 +690,12 @@
 - c) 30.
 - d) 38.
 
-**99.** El artículo 19 de la Constitución reconoce a los españoles el derecho a:
+**99.** ¿Qué par de facultades reconoce a los españoles el artículo 19 de la Constitución?
 
-- a) Acceder a cargos públicos.
-- b) Ejercer la huelga.
-- c) Elegir libremente residencia y circular por el territorio nacional.
-- d) Asociarse con fines lícitos.
+- a) Participar en los asuntos públicos y acceder a funciones públicas.
+- b) Fundar sindicatos y afiliarse al de su elección.
+- c) Elegir libremente su residencia y circular por el territorio nacional.
+- d) Presentar peticiones individuales y colectivas por escrito.
 
 **100.** Según el artículo 57.2 de la CE, ¿Qué dignidad corresponde al heredero de la Corona desde el hecho que origine su llamamiento?
 

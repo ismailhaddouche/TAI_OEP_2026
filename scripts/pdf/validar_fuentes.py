@@ -2,7 +2,7 @@
 import json
 import re
 import sys
-from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
 from .marcado_resumenes import texto_visible
 from .validar_flashcards import leer_mazos
@@ -11,8 +11,11 @@ from .programa import (
     PRACTICE_COUNT, PREGUNTAS_SUPUESTO,
 )
 from .validar_tests import (
-    ROOT, celdas, inventario, lineas_fuera_de_codigo, validar_cuestionario,
+    ROOT, celdas, inventario, lineas_fuera_de_codigo, validar_banco,
+    validar_anexo, validar_reparto_claves,
 )
+
+IMAGEN = re.compile(r'!\[[^\]\n]*\]\(\s*(?:<([^>]+)>|([^\s)]+))')
 
 
 def exigir(condicion, mensaje):
@@ -71,7 +74,7 @@ def validar_resumen(fuente, identificador):
                 exigir(texto_no_vacio(texto_visible(linea)), "Marcado sin texto visible")
 
 
-def validar_supuesto(fuente, solucion, numero):
+def validar_supuesto(fuente, solucion, numero, *, anexo=None):
     lineas = fuente.splitlines()
     exigir(bool(lineas) and lineas[0].startswith(f"# Supuesto {numero}. "),
            "Título de supuesto incorrecto")
@@ -118,6 +121,39 @@ def validar_supuesto(fuente, solucion, numero):
             claves[int(n)] = letra
     exigir(set(claves) == set(range(1, PREGUNTAS_SUPUESTO + 1)),
            "Las claves no corresponden a todas las preguntas")
+    validar_reparto_claves(claves, 3, 7)
+    if anexo is not None and anexo.exists():
+        validar_anexo(anexo, claves)
+
+
+def validar_imagenes(raiz):
+    """Comprobar las imágenes locales enlazadas desde el material Markdown."""
+    recursos = raiz / "recursos" / "imagenes"
+    usadas = set()
+    errores = []
+    for ruta in sorted((raiz / "apuntes").rglob("*.md")):
+        try:
+            lineas = leer(ruta).splitlines()
+            visibles = list(lineas_fuera_de_codigo(lineas))
+            for numero, (linea, visible) in enumerate(zip(lineas, visibles), 1):
+                if not visible:
+                    continue
+                for imagen in IMAGEN.finditer(linea):
+                    enlace = imagen[1] or imagen[2]
+                    destino = urlsplit(enlace)
+                    if destino.scheme or destino.netloc:
+                        continue
+                    archivo = (ruta.parent / unquote(destino.path)).resolve()
+                    if archivo.is_file():
+                        usadas.add(archivo)
+                    else:
+                        errores.append(f"{ruta.relative_to(raiz)}:{numero}: imagen inexistente: {enlace}")
+        except (OSError, ValueError) as exc:
+            errores.append(f"{ruta.relative_to(raiz)}: {exc}")
+    for archivo in sorted(recursos.rglob("*")):
+        if archivo.is_file() and archivo.resolve() not in usadas:
+            errores.append(f"{archivo.relative_to(raiz)}: imagen sin referencia en apuntes")
+    return errores
 
 
 def validar(raiz=ROOT):
@@ -151,18 +187,19 @@ def validar(raiz=ROOT):
         esperados_apuntes, set(apuntes.glob("bloque-*/tema-*.md"))))
     comprobar("Resúmenes", lambda: rutas_iguales(
         esperados_resumenes, set((apuntes / "resumenes").glob("bloque-*/*.json"))))
-    for ruta, identidad in fichas:
-        comprobar(ruta, lambda: validar_cuestionario(ruta.name, leer(ruta), identidad=identidad))
+    errores.extend(validar_banco(fichas))
     practico = apuntes / "practico"
     esperados_supuestos = set()
     for n in range(1, PRACTICE_COUNT + 1):
         enunciado = practico / f"supuesto-{n:02d}-enunciado.md"
         solucion = practico / f"supuesto-{n:02d}-solucion.md"
+        anexo = apuntes / "explicaciones" / "supuestos" / f"supuesto-{n:02d}.md"
         esperados_supuestos.update((enunciado, solucion))
-        comprobar(enunciado, lambda: validar_supuesto(leer(enunciado), leer(solucion), n))
+        comprobar(enunciado, lambda: validar_supuesto(leer(enunciado), leer(solucion), n, anexo=anexo))
     comprobar("Supuestos", lambda: rutas_iguales(
         esperados_supuestos, set(practico.glob("supuesto-*.md"))))
     comprobar("Flashcards", lambda: leer_mazos(raiz))
+    errores.extend(validar_imagenes(raiz))
     return errores
 
 
@@ -172,7 +209,7 @@ def main():
         print("\n".join(errores), file=sys.stderr)
         return 1
     total = sum(TEMAS_POR_BLOQUE)
-    print(f"Fuentes validadas: {total} apuntes, {total} tests, {total} fichas "
+    print(f"Fuentes validadas: {total} apuntes, {total} tests, {total} fichas, "
           f"{total} mazos de flashcards y {PRACTICE_COUNT} supuestos con sus claves.")
     return 0
 

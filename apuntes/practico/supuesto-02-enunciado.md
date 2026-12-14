@@ -159,10 +159,10 @@ class Prestamo {
 }
 ```
 
-- A) Prestamo, mediante el atributo ejemplar.
+- A) Ambos lados por igual.
 - B) Ninguno, por tratarse de una relación bidireccional.
 - C) Ejemplar, mediante prestamos.
-- D) Ambos lados por igual.
+- D) Prestamo, mediante el atributo ejemplar.
 
 ### 2.11. Pregunta 11
 
