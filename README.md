@@ -35,10 +35,6 @@ El [programa oficial](skills/contenido.md) establece los 34 temas, distribuidos 
 | Supuestos prácticos | Aplicar conocimientos de Desarrollo, con dos preguntas de Tecnología básica por caso y clave de respuestas. | [Markdown y diagramas](apuntes/practico/) |
 | Flashcards | Recuperar de memoria términos, tecnologías, fechas y datos. | [JSON](apuntes/flashcards/) |
 
-### Uso de las flashcards
-
-Abre el PDF en vista de una página y utiliza los marcadores del visor para elegir bloque y tema. Cada tarjeta tiene dos páginas consecutivas: pregunta sobre fondo blanco y respuesta sobre fondo verde claro. Intenta recordar el término antes de avanzar; pasa una página para revelar la respuesta y otra para continuar. Los JSON contienen los 100 pares de pregunta y respuesta de cada tema y pueden reutilizarse respetando la licencia del material. Los resúmenes y las tarjetas complementan, pero no sustituyen, los apuntes completos.
-
 ## Autoría
 
 **Producto colaborativo del grupo TAI AGE**
