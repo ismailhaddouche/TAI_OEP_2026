@@ -2,7 +2,7 @@
 
 Material independiente y gratuito para preparar el ingreso libre en el Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado (TAI). Producto colaborativo del Grupo TAI AGE. Los supuestos prácticos se centran en la opción de Desarrollo. No es material oficial.
 
-[Descargas PDF](#descargar-los-cinco-pdf) · [Material por tema](#material-por-tema) · [Supuestos prácticos](#supuestos-prácticos-de-desarrollo) · [Respuestas explicadas](#respuestas-explicadas) · [Edición y mantenimiento](#adaptar-el-proyecto)
+[Descargas PDF](#descargar-los-cinco-pdf) · [Material por tema](#material-por-tema) · [Supuestos prácticos](#supuestos-prácticos-de-desarrollo) · [Edición y mantenimiento](#adaptar-el-proyecto)
 
 ## Descargar los cinco PDF
 
@@ -34,49 +34,6 @@ El [programa oficial](skills/contenido.md) establece los 34 temas, distribuidos 
 | Test | Comprobar conocimientos con cuatro alternativas y una respuesta válida. | [Markdown](apuntes/tests/) |
 | Supuestos prácticos | Aplicar conocimientos de Desarrollo, con dos preguntas de Tecnología básica por caso y clave de respuestas. | [Markdown y diagramas](apuntes/practico/) |
 | Flashcards | Recuperar de memoria términos, tecnologías, fechas y datos. | [JSON](apuntes/flashcards/) |
-
-### Respuestas explicadas
-
-Los PDF de Test y Supuestos prácticos reúnen las explicaciones en la sección **Anexos explicativos** del índice. Las referencias enlazan al apartado correspondiente de los apuntes en GitHub. Las mismas explicaciones se pueden consultar en Markdown.
-
-| Test | Preguntas explicadas |
-| --- | ---: |
-| [I.1. Constitución Española y Corona](apuntes/tests/explicaciones/bloque-01-tema-01.md) | 100 de 100 |
-| [I.2. Cortes Generales, Tribunal Constitucional y Defensor del Pueblo](apuntes/tests/explicaciones/bloque-01-tema-02.md) | 100 de 100 |
-| [I.3. Gobierno y relaciones con las Cortes Generales](apuntes/tests/explicaciones/bloque-01-tema-03.md) | 100 de 100 |
-| [I.4. Empleo público, transparencia y Agenda 2030](apuntes/tests/explicaciones/bloque-01-tema-04.md) | 100 de 100 |
-| [I.5. Igualdad, violencia de género, discapacidad y dependencia](apuntes/tests/explicaciones/bloque-01-tema-05.md) | 100 de 100 |
-| [I.6. Sociedad de la información, firma electrónica y DNIe](apuntes/tests/explicaciones/bloque-01-tema-06.md) | 100 de 100 |
-| [I.7. Protección de datos, derechos digitales y Reglamento de IA](apuntes/tests/explicaciones/bloque-01-tema-07.md) | 100 de 100 |
-| [I.8. Procedimiento electrónico, ENS y ENI](apuntes/tests/explicaciones/bloque-01-tema-08.md) | 100 de 100 |
-| [I.9. Acceso electrónico e infraestructuras comunes](apuntes/tests/explicaciones/bloque-01-tema-09.md) | 100 de 100 |
-| [II.1. Informática básica, representación y arquitectura de ordenadores](apuntes/tests/explicaciones/bloque-02-tema-01.md) | 100 de 100 |
-| [II.2. Periféricos, almacenamiento y videoconferencia](apuntes/tests/explicaciones/bloque-02-tema-02.md) | 100 de 100 |
-| [II.3. Estructuras de datos, algoritmos y formatos de fichero](apuntes/tests/explicaciones/bloque-02-tema-03.md) | 100 de 100 |
-| [II.4. Sistemas operativos Windows, Unix/Linux y móviles](apuntes/tests/explicaciones/bloque-02-tema-04.md) | 100 de 100 |
-| [II.5. Sistemas de gestión de bases de datos](apuntes/tests/explicaciones/bloque-02-tema-05.md) | 100 de 100 |
-| [II.6. Inteligencia artificial e inteligencia de negocio](apuntes/tests/explicaciones/bloque-02-tema-06.md) | 100 de 100 |
-| [III.1. Modelado de datos y normalización](apuntes/tests/explicaciones/bloque-03-tema-01.md) | 100 de 100 |
-| [III.2. Lenguajes de programación](apuntes/tests/explicaciones/bloque-03-tema-02.md) | 100 de 100 |
-| [III.3. SQL, procedimientos almacenados y disparadores](apuntes/tests/explicaciones/bloque-03-tema-03.md) | 100 de 100 |
-| [III.4. Diseño orientado a objetos, UML y patrones](apuntes/tests/explicaciones/bloque-03-tema-04.md) | 100 de 100 |
-| [III.5. Java EE, Jakarta EE y .NET](apuntes/tests/explicaciones/bloque-03-tema-05.md) | 100 de 100 |
-| [III.6. Arquitectura cliente/servidor y servicios web](apuntes/tests/explicaciones/bloque-03-tema-06.md) | 100 de 100 |
-| [III.7. Aplicaciones web, HTML, XML y lenguajes de script](apuntes/tests/explicaciones/bloque-03-tema-07.md) | 100 de 100 |
-| [III.8. Accesibilidad, usabilidad y desarrollo seguro](apuntes/tests/explicaciones/bloque-03-tema-08.md) | 100 de 100 |
-| [III.9. Repositorios, metodologías, integración y pruebas](apuntes/tests/explicaciones/bloque-03-tema-09.md) | 100 de 100 |
-| [IV.1. Administración, mantenimiento y reparación del sistema operativo](apuntes/tests/explicaciones/bloque-04-tema-01.md) | 100 de 100 |
-| [IV.2. Administración de bases de datos, almacenamiento, copias y virtualización](apuntes/tests/explicaciones/bloque-04-tema-02.md) | 100 de 100 |
-| [IV.3. Correo electrónico, contenedores, microservicios y cloud](apuntes/tests/explicaciones/bloque-04-tema-03.md) | 100 de 100 |
-| [IV.4. Administración, monitorización y control de redes locales](apuntes/tests/explicaciones/bloque-04-tema-04.md) | 100 de 100 |
-| [IV.5. Seguridad de la información, CPD, incidencias y control remoto](apuntes/tests/explicaciones/bloque-04-tema-05.md) | 100 de 100 |
-| [IV.6. Comunicaciones, medios de transmisión y redes móviles e inalámbricas](apuntes/tests/explicaciones/bloque-04-tema-06.md) | 100 de 100 |
-| [IV.7. Modelos TCP/IP y OSI, protocolos y direccionamiento](apuntes/tests/explicaciones/bloque-04-tema-07.md) | 100 de 100 |
-| [IV.8. Internet, servicios web y protocolos HTTP, HTTPS y SSL/TLS](apuntes/tests/explicaciones/bloque-04-tema-08.md) | 100 de 100 |
-| [IV.9. Seguridad perimetral, acceso remoto, VPN y protección del puesto](apuntes/tests/explicaciones/bloque-04-tema-09.md) | 100 de 100 |
-| [IV.10. Redes locales, métodos de acceso e interconexión](apuntes/tests/explicaciones/bloque-04-tema-10.md) | 100 de 100 |
-
-Los 15 supuestos de Desarrollo tienen sus 20 respuestas justificadas, con 300 explicaciones en total. [Consultar los anexos por supuesto](#supuestos-prácticos-de-desarrollo).
 
 ### Uso de las flashcards
 
