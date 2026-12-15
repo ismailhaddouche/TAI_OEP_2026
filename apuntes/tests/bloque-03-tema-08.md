@@ -102,12 +102,12 @@
 - c) 3.3.2.
 - d) 4.1.3.
 
-**15.** Un plan de recuperación prescribe disponer de tres copias de los datos, en dos tipos de soporte, con una de ellas fuera de la ubicación principal. Esta estrategia se denomina:
+**15.** Un formulario web produce un compromiso jurídico al enviarse. En relación con el criterio WCAG 2.2 3.3.4, ¿qué medida satisface por sí sola una de las alternativas previstas?
 
-- a) 3-1-2.
-- b) 3-2-1.
-- c) 1-2-3.
-- d) 2-3-1.
+- a) Mostrar el número de registro después del envío definitivo.
+- b) Permitir revisar, corregir y confirmar los datos antes del envío definitivo.
+- c) Guardar una copia local que el usuario pueda consultar después de enviar.
+- d) Añadir una descripción con ejemplos a los campos obligatorios.
 
 **16.** En una revisión con STRIDE se analiza el riesgo de que alguien actúe haciéndose pasar por otro usuario. Clasifique la amenaza.
 
@@ -354,12 +354,12 @@
 - c) UAAG.
 - d) ACT.
 
-**51.** Un centro de operaciones recibe registros de servidores y cortafuegos y necesita relacionarlos para reconstruir incidentes. Indique la categoría de sistemas orientada a esa correlación.
+**51.** Se detecta un fallo que permite enlazar una cuenta a un expediente ajeno. Para validar la corrección, el equipo quiere comprobar automáticamente en cada versión que el acceso vuelve a denegarse en ese caso. ¿Qué tipo de comprobación se incorpora?
 
-- a) SAI.
-- b) EFS.
-- c) MDM.
-- d) SIEM.
+- a) Una prueba de aceptación centrada en el alta normal del expediente.
+- b) Una prueba de rendimiento de las peticiones autorizadas.
+- c) Una prueba de usabilidad del flujo de consulta.
+- d) Una prueba de regresión de la autorización.
 
 **52.** ¿Qué artículo de la Convención de Naciones Unidas sobre los derechos de las personas con discapacidad se dedica a la accesibilidad?
 
@@ -389,12 +389,12 @@
 - c) JAWS.
 - d) Orca.
 
-**56.** Tras una interrupción, un servicio vuelve a estar operativo a las tres horas sin perder datos. El plan exigía recuperarlo en una hora como máximo. ¿Qué objetivo se ha incumplido?
+**56.** Una solicitud falla por un error interno. La persona usuaria debe saber cómo continuar y el equipo técnico necesita diagnosticar la causa. ¿Qué tratamiento cumple ambos objetivos sin divulgar detalles internos?
 
-- a) SUS.
-- b) RPO.
-- c) RTO.
-- d) CVSS.
+- a) Mostrar la traza completa en la interfaz y registrar solo el código de respuesta.
+- b) Mostrar la excepción en la interfaz si hay sesión y omitir el registro técnico.
+- c) Mostrar un mensaje comprensible y registrar los detalles necesarios con acceso restringido.
+- d) Mostrar un mensaje comprensible y adjuntar la configuración del servidor a la respuesta.
 
 **57.** Mientras se tramita una petición, la interfaz muestra al usuario el progreso y confirma cuándo termina. Seleccione la heurística de Nielsen que justifica esas señales.
 
@@ -648,12 +648,12 @@
 - c) Magnificador.
 - d) Línea braille.
 
-**93.** Una aplicación vuelve a funcionar en plazo, pero la última copia restaurable se hizo cuatro horas antes del incidente. El plan admite perder como máximo una hora de datos. ¿Qué objetivo se ha incumplido?
+**93.** En un portátil corporativo apagado y cifrado, se extrae físicamente la unidad. En otro equipo con la sesión iniciada, un programa adquiere los permisos del usuario. ¿En qué situación ofrece su protección principal el cifrado de disco?
 
-- a) RTO.
-- b) MTTR.
-- c) MTBF.
-- d) RPO.
+- a) En el acceso al volumen ya desbloqueado con permisos de sesión.
+- b) En la autorización de operaciones entre perfiles con sesión activa.
+- c) En la recuperación de los datos que haya borrado un proceso activo.
+- d) En la lectura de la unidad extraída, si se mantiene bloqueada.
 
 **94.** En una evaluación se compara la exactitud y completitud con las que los participantes cumplen el objetivo de una tarea. Señale la dimensión de usabilidad evaluada.
 

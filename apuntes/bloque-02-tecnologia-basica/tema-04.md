@@ -112,6 +112,8 @@ Arranque: firmware inicializa hardware y selecciona cargador; este carga núcleo
 
 Unix/Linux: `fork()` crea un hijo; devuelve su PID al padre y 0 al hijo. Error: −1 al padre, sin hijo. Copia lógica del espacio de direcciones, normalmente mediante copia en escritura (copy-on-write).
 
+Una llamada exitosa a `execve()` sustituye la imagen del proceso por la de otro programa y conserva su PID.
+
 Programa: código pasivo. <u>Proceso</u>: instancia en ejecución con recursos, espacio de direcciones y control. Hilo: unidad de ejecución del proceso; comparte recursos y espacio de direcciones, con pila y contexto propios.
 
 PCB (Process Control Block, bloque de control de proceso): PID, estado, prioridad, contexto de CPU, referencias a memoria y recursos abiertos. Representación según SO.
@@ -793,32 +795,9 @@ Un SID (Security Identifier) identifica usuarios, grupos y otras entidades de se
 
 Permisos efectivos: token, orden de ACE, herencia y privilegios. SMB: deben autorizar tanto el recurso compartido como el sistema de archivos. Una denegación explícita puede prevalecer según orden de evaluación de ACL.
 
-Un grupo de trabajo gestiona cuentas localmente. Un dominio de Active Directory permite gestión centralizada de identidades, equipos y políticas. Active Directory Domain Services utiliza, entre otros mecanismos, LDAP, Kerberos y DNS.
-
 #### 4.5.1. Active Directory y directivas de grupo
 
-AD DS organiza objetos en dominios, árboles y bosques. Un controlador de dominio (DC) mantiene una réplica del directorio; `ntds.dit` es su base de datos. SAM almacena información de cuentas locales, incluidos hashes de contraseña; no es la base de datos de cuentas de dominio.
-
-| Elemento | Función |
-| --- | --- |
-| Bosque | Conjunto de dominios con esquema y configuración comunes. |
-| Árbol | Dominios con espacio de nombres DNS contiguo. |
-| OU (unidad organizativa) | Contenedor para organizar objetos, delegar administración y vincular GPO. |
-| Catálogo global | Réplica de todos los objetos del bosque con conjunto parcial de atributos de otros dominios. |
-| Grupo global | Miembros principalmente del propio dominio; permite conceder permisos en dominios que confíen. |
-| Grupo local de dominio | Se utiliza para asignar permisos a recursos de su dominio. |
-| Grupo universal | Agrupa identidades de distintos dominios del bosque según reglas de pertenencia. |
-| GPO | Objeto de directiva de grupo, con configuraciones de usuario y equipo. |
-
-Confianza: autenticación entre dominios, no acceso automático a recursos. Grupos de seguridad: permisos; distribución: mensajes. GPO: orden local, sitio, dominio, OU (LSDOU), con excepciones de precedencia, herencia, filtrado y aplicación forzada.
-
-| Rol FSMO | Ámbito y función |
-| --- | --- |
-| Maestro de esquema (Schema Master) | Bosque; cambios del esquema. |
-| Maestro de nombres de dominio (Domain Naming Master) | Bosque; cambios en el espacio de nombres del bosque. |
-| Maestro RID (RID Master) | Dominio; asigna bloques de identificadores relativos a los DC. |
-| Emulador PDC (PDC Emulator) | Dominio; funciones de tiempo, contraseñas y compatibilidad. |
-| Maestro de infraestructura (Infrastructure Master) | Dominio; actualiza determinadas referencias entre dominios. |
+En un grupo de trabajo cada equipo gestiona sus cuentas locales. El hive `SAM` almacena la información de esas cuentas, incluidos los hashes de contraseña. Un dominio de Active Directory Domain Services (AD DS) centraliza cuentas, equipos y políticas. Los objetos de directiva de grupo (GPO) aplican configuraciones de usuario y equipo. [Administración de Active Directory en redes de área local](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services).
 
 #### 4.5.2. Protección y administración
 
@@ -955,15 +934,6 @@ SFC con `/verifyonly` verifica sin reparar y requiere una consola elevada. DISM 
 | `runas` | Ejecuta un programa con otras credenciales; no equivale a elevación UAC. |
 | `certutil` | Consulta certificados y realiza operaciones criptográficas, como `-hashfile`. |
 
-| Directivas y Active Directory | Función |
-| --- | --- |
-| `gpresult` | Directivas aplicadas; `/r` resumen, `/scope` USER o COMPUTER, `/h` HTML, `/x` XML. |
-| `gpupdate` | Actualiza directivas; `/force` reaplica, `/target` selecciona USER o COMPUTER. |
-| `dsquery` / `dsget` | Consultan objetos y atributos de AD DS; requieren herramientas y permisos adecuados. |
-| `dsadd` / `dsmod` / `dsmove` / `dsrm` | Crean, modifican, mueven y eliminan objetos de directorio. |
-| `ntdsutil` | Administración avanzada de AD DS; cambios reservados a administradores autorizados. |
-| `netdom query fsmo` | Consulta titulares de los roles FSMO. |
-
 | Red y acceso remoto | Función |
 | --- | --- |
 | `ipconfig` | Configuración IP; `/all` detalle, `/displaydns` caché DNS, `/flushdns` la vacía; `/release` y `/renew` liberan y renuevan DHCP, pudiendo interrumpir la conexión. |
@@ -990,8 +960,6 @@ ipconfig /all
 netstat -ano
 route print
 ```
-
-En herramientas de AD DS, `dsquery user domainroot -disabled` consulta cuentas deshabilitadas. Las operaciones de administración de dominio requieren RSAT (Remote Server Administration Tools) o herramientas de Windows Server y permisos específicos. Los modificadores de `gpupdate` `/boot` y `/logoff` pueden provocar reinicio o cierre de sesión cuando sea necesario.
 
 #### 4.7.5. Variables, operadores y redirecciones
 
@@ -1122,29 +1090,6 @@ Los gestores de paquetes de Windows incluyen WinGet, Chocolatey y Scoop. `winget
 | `-WhatIf` / `-Confirm` | Simula o solicita confirmación en comandos que admiten esos parámetros. |
 
 Variables `$`; `$_`: objeto actual; `$env:`: entorno. Comparación: `-eq`, `-ne`, `-gt`, `-lt`, `-ge`, `-le`. Scripts .ps1. Política de ejecución: condiciones de ejecución, no frontera de seguridad completa.
-
-#### 4.8.4. Administración de Active Directory y automatización
-
-| Cmdlet del módulo ActiveDirectory | Función |
-| --- | --- |
-| `Get-ADUser` / `Get-ADComputer` | Consulta usuarios y equipos. |
-| `New-ADUser` / `Set-ADUser` / `Remove-ADUser` | Crea, modifica y elimina cuentas de dominio. |
-| `Enable-ADAccount` / `Disable-ADAccount` | Habilita o deshabilita cuentas. |
-| `Search-ADAccount` | Busca cuentas bloqueadas, deshabilitadas o inactivas, entre otros estados. |
-| `Get-ADGroup` / `Get-ADGroupMember` | Consulta grupos y miembros. |
-| `New-ADGroup` / `Add-ADGroupMember` / `Remove-ADGroupMember` | Crea grupos y gestiona pertenencia. |
-| `Get-ADOrganizationalUnit` / `New-ADOrganizationalUnit` | Consulta o crea OU. |
-| `Get-ADDomain` / `Get-ADForest` | Consulta configuración del dominio y bosque. |
-| `Get-ADDomainController` | Consulta controladores de dominio. |
-
-Ejemplo de consulta, en un dominio autorizado con el módulo instalado:
-
-```powershell
-Get-ADUser -Filter 'Enabled -eq $true' -Properties Department |
-    Select-Object SamAccountName, Department
-Get-ADDomain | Select-Object PDCEmulator, RIDMaster, InfrastructureMaster
-Get-ADForest | Select-Object SchemaMaster, DomainNamingMaster
-```
 
 ## 5. Sistemas Unix y Linux
 
@@ -2093,7 +2038,7 @@ flowchart TD
 | HAL | Abstracción de componentes de hardware. |
 | Núcleo Linux | Procesos, memoria, red, dispositivos y protección. |
 
-Dalvik: entorno histórico anterior a ART. Aplicaciones con identidad y espacio aislados; SELinux: controles obligatorios. Permisos peligrosos: posible autorización del usuario según versión/API. APK es un paquete instalable; AAB es un formato de publicación para generar APK.
+Dalvik: entorno histórico anterior a ART. Android asigna por defecto un identificador de usuario Linux (UID) a cada aplicación para aislar sus recursos. SELinux añade controles obligatorios. Los permisos peligrosos pueden requerir autorización del usuario según la versión y la API. APK es un paquete instalable. AAB es un formato de publicación para generar APK.
 
 | Ubicación conceptual | Función |
 | --- | --- |
@@ -2159,7 +2104,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-APFS: CoW de metadatos, instantáneas y espacio compartido entre volúmenes. Protección de datos: claves, clases de protección y mecanismos hardware. Aplicaciones sin acceso libre a toda la jerarquía.
+APFS: CoW de metadatos e instantáneas. Los volúmenes de un contenedor APFS comparten el espacio disponible, sujeto a las reservas y cuotas que se configuren. La protección de datos utiliza claves, clases de protección y mecanismos hardware. Las aplicaciones tienen acceso restringido a la jerarquía de archivos.
 
 UIKit/SwiftUI (declarativo): interfaces; Foundation: tipos y servicios básicos; Xcode: IDE y simulación; Swift/Objective-C: lenguajes. Multiplataforma: React Native, Flutter (Dart), .NET MAUI, híbridas WebView. Históricas: Xamarin, PhoneGap. PWA: web con posible instalación y uso sin conexión según navegador/aplicación.
 
@@ -2221,8 +2166,7 @@ La administración debe distinguir datos personales y corporativos y respetar lo
 - [Apple — Platform Security](https://support.apple.com/guide/security/welcome/web).
 - [Apple — File system formats](https://support.apple.com/guide/disk-utility/file-system-formats-dsku19ed921c/mac).
 - [Microsoft Learn — Comparación de WSL 1 y WSL 2](https://learn.microsoft.com/en-us/windows/wsl/compare-versions/).
-- [Microsoft Learn — Roles FSMO](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-fsmo-roles).
-- [Microsoft Learn — Módulo ActiveDirectory](https://learn.microsoft.com/en-us/powershell/module/activedirectory/).
+- [Linux manual — execve(2)](https://man7.org/linux/man-pages/man2/execve.2.html).
 - [Microsoft Learn — Características retiradas de Windows](https://learn.microsoft.com/en-us/windows/whats-new/removed-features).
 - [Microsoft Learn — WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/).
 - [Netfilter — nftables y puntos de procesamiento](https://wiki.netfilter.org/wiki-nftables/index.php/Netfilter_hooks).

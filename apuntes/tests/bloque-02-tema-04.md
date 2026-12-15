@@ -42,8 +42,8 @@
 **6.** Seleccione el archivo de Windows en el que se almacena la información necesaria para reanudar el sistema tras hibernar.
 
 - a) `hiberfil.sys`.
-- b) `boot.ini`.
-- c) `ntds.dit`.
+- b) `swapfile.sys`.
+- c) `MEMORY.DMP`.
 - d) `pagefile.sys`.
 
 **7.** Un script de PowerShell debe filtrar una colección por el valor de una propiedad de sus objetos. El cmdlet adecuado es:
@@ -151,12 +151,12 @@
 - c) SUID.
 - d) SGID.
 
-**22.** ¿Qué archivo contiene la base de datos de Active Directory Domain Services en un controlador de dominio?
+**22.** En Windows se comparan los archivos que respaldan distintas ramas del Registro. ¿Cuál contiene la información de las cuentas locales?
 
-- a) `SAM`.
-- b) `pagefile.sys`.
-- c) `NTUSER.DAT`.
-- d) `ntds.dit`.
+- a) `SYSTEM`.
+- b) `NTUSER.DAT`.
+- c) `SOFTWARE`.
+- d) `SAM`.
 
 **23.** ¿Qué archivo contiene los hashes de contraseñas de cuentas locales en sistemas Linux con shadow?
 
@@ -433,10 +433,10 @@
 
 **62.** ¿Qué mecanismo de Android facilita la comunicación entre procesos?
 
-- a) APFS.
-- b) GPO.
+- a) ART.
+- b) Dalvik.
 - c) Binder.
-- d) UIKit.
+- d) HAL.
 
 **63.** Para tres procesos disponibles inicialmente de duración 6, 2 y 4 unidades, ¿cuál es la espera media con SJF no preventivo, sin sobrecarga?
 
@@ -543,12 +543,12 @@
 - c) `du -sh`.
 - d) `lsusb`.
 
-**78.** La empresa proporciona el dispositivo móvil, pero permite que el trabajador lo utilice también para fines personales. El modelo de gestión es:
+**78.** Un contenedor APFS aloja dos volúmenes ordinarios sin reservas ni cuotas. Uno crece mientras el otro apenas se utiliza. ¿De dónde procede normalmente el espacio adicional?
 
-- a) COPE.
-- b) COBO.
-- c) BYOD.
-- d) CYOD.
+- a) Del espacio libre común del contenedor.
+- b) De una partición fija asignada al primer volumen.
+- c) De una reserva exclusiva asignada al segundo volumen.
+- d) De un segundo contenedor creado al montar el volumen.
 
 **79.** ¿Qué característica distingue a un sistema de tiempo real duro?
 
@@ -648,12 +648,12 @@
 - c) `I`.
 - d) `R`.
 
-**93.** ¿Qué rol FSMO de Active Directory tiene ámbito de bosque y permite modificar el esquema?
+**93.** Un proceso Linux con PID 432 ejecuta correctamente `execve()` para iniciar otro programa. ¿Qué sucede con el proceso que hizo la llamada?
 
-- a) RID Master.
-- b) PDC Emulator.
-- c) Schema Master.
-- d) Infrastructure Master.
+- a) Conserva el PID 432 y ejecuta el nuevo programa en un hijo.
+- b) Recibe otro PID y continúa ejecutando el código original.
+- c) Conserva el PID 432 y sustituye su imagen por la del nuevo programa.
+- d) Recibe otro PID y deja un hijo con el código original.
 
 **94.** ¿Qué componente almacena la configuración moderna de arranque de Windows?
 
@@ -662,12 +662,12 @@
 - c) `SAM`.
 - d) `boot.ini en todas las versiones modernas`.
 
-**95.** ¿Cuál es el orden general de procesamiento de GPO, sin excepciones de herencia o precedencia?
+**95.** En Android, ¿qué base utiliza el núcleo para separar de forma predeterminada los archivos privados de dos aplicaciones instaladas que no comparten identidad?
 
-- a) Sitio, OU, local, dominio.
-- b) OU, dominio, sitio, local.
-- c) Dominio, local, OU, sitio.
-- d) Local, sitio, dominio, OU.
+- a) Perfiles SELinux creados a partir de la lista de permisos en tiempo de ejecución.
+- b) Identidades de usuario Linux distintas para cada actividad de una aplicación.
+- c) Identidades asignadas a cada biblioteca cargada por las aplicaciones.
+- d) Identidades de usuario Linux distintas para cada aplicación.
 
 **96.** ¿Qué comando consulta las ACL de un archivo en Linux cuando está instalada la utilidad correspondiente?
 

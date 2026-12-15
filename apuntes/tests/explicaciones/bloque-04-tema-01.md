@@ -268,7 +268,7 @@ El mantenimiento predictivo analiza medidas y tendencias del estado del equipo p
 
 ## Pregunta 67 · C
 
-El sticky bit de un directorio compartido restringe quién puede borrar o renombrar sus entradas. Esa acción queda reservada al propietario de la entrada, al del directorio o a un usuario con el privilegio correspondiente. [GNU Coreutils, modos de directorio](https://www.gnu.org/software/coreutils/manual/html_node/Mode-Structure.html) · [Bloque IV, tema 1, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#32-usuarios-y-permisos).
+El bit setgid en un directorio Linux hace que las nuevas entradas hereden su grupo. Los permisos de acceso de cada entrada se determinan por los modos y las ACL aplicables. [Bloque IV, tema 1, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#32-usuarios-y-permisos).
 
 ## Pregunta 68 · D
 
@@ -304,7 +304,7 @@ WIM (Windows Imaging Format) es un formato de imagen basado en archivos. Se util
 
 ## Pregunta 76 · B
 
-La DACL contiene entradas que permiten o deniegan el acceso a un objeto para identidades concretas. Windows evalúa esas entradas al comprobar los permisos solicitados. [Microsoft Learn, listas de control de acceso](https://learn.microsoft.com/en-us/windows/win32/secauthz/access-control-lists) · [Bloque IV, tema 1, § 2.3](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#23-identidad-permisos-y-registro).
+En el acceso por SMB deben autorizar la operación tanto los permisos del recurso compartido como los de NTFS. En el caso planteado, ambos permiten leer y solo el recurso compartido permite modificar. [Bloque IV, tema 1, § 2.3](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#23-identidad-permisos-y-registro).
 
 ## Pregunta 77 · B
 

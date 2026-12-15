@@ -178,6 +178,8 @@ AD DS (Active Directory Domain Services): directorio de dominio Windows Server; 
 | Catálogo global | Búsqueda de objetos del bosque mediante atributos parciales de otros dominios. |
 | Sitio | Representación de conectividad física mediante subredes. |
 
+Cada controlador almacena su réplica del directorio en `ntds.dit`. Las relaciones de confianza permiten autenticar identidades entre dominios, y el acceso a un recurso depende de sus permisos.
+
 **Jerarquía lógica de Active Directory**
 
 ```mermaid
@@ -235,7 +237,7 @@ Replicación ordinaria multimáster entre controladores escribibles. RODC: contr
 
 #### 3.2.2. Grupos y políticas
 
-Los grupos de seguridad permiten asignar permisos a sus miembros; los de distribución se utilizan para listas de correo. Active Directory distingue ámbitos local de dominio, global y universal. AGDLP (Accounts, Global groups, Domain Local groups, Permissions) es una estrategia de asignación de permisos: las cuentas se incorporan a grupos globales, estos a grupos locales de dominio y los permisos sobre los recursos se asignan a estos últimos. Así se administran permisos por funciones en lugar de hacerlo cuenta por cuenta.
+Los grupos de seguridad permiten asignar permisos a sus miembros. Los de distribución se utilizan para listas de correo. Active Directory distingue grupos globales, que incorporan principalmente identidades del propio dominio, locales de dominio, a los que se asignan permisos sobre recursos de su dominio, y universales, que agrupan identidades de distintos dominios del bosque. En la estrategia AGDLP (Accounts, Global groups, Domain Local groups, Permissions), las cuentas se incorporan a grupos globales, estos a grupos locales de dominio y los permisos sobre los recursos se asignan a estos últimos.
 
 GPO: configuraciones de usuario y equipo; vínculos a sitios, dominios y OU. Orden LSDOU: local, sitio, dominio, unidad organizativa; sujeto a excepciones.
 
@@ -247,11 +249,23 @@ ADUC (`dsa.msc`): usuarios y equipos. ADAC (`dsac.exe`): centro de administraci�
 | --- | --- |
 | `gpupdate /force` | Solicitar actualización de políticas. |
 | `gpresult /r` | Mostrar resultado de políticas aplicadas. |
-| `Get-ADUser -Filter *` | Consultar usuarios con módulo ActiveDirectory. |
+| `dsquery` / `dsget` | Consultar objetos y atributos del directorio. |
+| `dsadd` / `dsmod` / `dsmove` / `dsrm` | Crear, modificar, mover y eliminar objetos del directorio. |
+| `ntdsutil` | Administrar el almacenamiento y otros componentes de AD DS. |
+| `netdom query fsmo` | Consultar los titulares de los roles FSMO. |
+| `Get-ADUser` / `Get-ADComputer` | Consultar usuarios y equipos con el módulo ActiveDirectory. |
+| `New-ADUser` / `Set-ADUser` / `Remove-ADUser` | Crear, modificar y eliminar cuentas. |
+| `Enable-ADAccount` / `Disable-ADAccount` | Habilitar o deshabilitar cuentas. |
+| `Search-ADAccount` | Buscar cuentas bloqueadas, deshabilitadas o inactivas. |
+| `Get-ADGroup` / `New-ADGroup` / `Add-ADGroupMember` | Consultar grupos, crearlos y añadir miembros, respectivamente. |
 | `Get-ADGroupMember soporte` | Consultar miembros del grupo soporte. |
+| `Get-ADOrganizationalUnit` / `New-ADOrganizationalUnit` | Consultar y crear unidades organizativas. |
+| `Get-ADDomain` / `Get-ADForest` / `Get-ADDomainController` | Consultar dominios, bosques y controladores. |
 | `Get-ADUserResultantPasswordPolicy -Identity` | Consulta PSO resultante del usuario. |
 | `dcdiag` | Diagnóstico de controladores de dominio. |
 | `repadmin /replsummary` | Resumen de replicación. |
+
+La administración desde un equipo cliente emplea las herramientas RSAT (Remote Server Administration Tools) y permisos adecuados. `gpresult` también admite `/scope` para seleccionar usuario o equipo y `/h` o `/x` para exportar. En `gpupdate`, `/target` selecciona el ámbito y `/boot` o `/logoff` permiten reiniciar o cerrar sesión cuando sea necesario para aplicar las directivas.
 
 Microsoft Entra ID es un servicio de identidad cloud distinto de AD DS.
 
@@ -683,6 +697,9 @@ Incidencias: síntomas, alcance, evidencias, causa y resolución.
 - [RFC 8040: RESTCONF](https://www.rfc-editor.org/rfc/rfc8040).
 - [RFC 2474: DiffServ](https://www.rfc-editor.org/rfc/rfc2474).
 - [Microsoft: Active Directory Domain Services](https://learn.microsoft.com/windows-server/identity/ad-ds/).
+- [Microsoft Learn — Base de datos de Active Directory](https://learn.microsoft.com/en-us/troubleshoot/windows-server/active-directory/ad-database-offline-defragmentation).
+- [Microsoft Learn — Roles FSMO](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-fsmo-roles).
+- [Microsoft Learn — Módulo ActiveDirectory](https://learn.microsoft.com/en-us/powershell/module/activedirectory/).
 - [Microsoft: servicios de red Windows Server](https://learn.microsoft.com/windows-server/networking/).
 - [Samba: documentación](https://www.samba.org/samba/docs/).
 - [Wireshark: documentación](https://www.wireshark.org/docs/).

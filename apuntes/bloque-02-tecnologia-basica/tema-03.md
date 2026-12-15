@@ -585,6 +585,8 @@ La organización de los registros dentro de un fichero no equivale al sistema de
 
 Si los registros son de longitud fija y se numeran desde cero, su posición es **tamaño de la cabecera + índice × longitud del registro**. Con cabecera de 80 B y registros de 100 B, el registro 12 empieza en `80 + 12 × 100 = 1280 B`.
 
+Para acceder por número de orden a registros de longitud variable, una tabla de desplazamientos puede almacenar la posición de inicio de cada registro.
+
 El **factor de bloqueo** indica cuántos registros caben en un bloque. Con registros de 100 B que deben almacenarse enteros y bloques de 4096 B sin metadatos, se divide `4096 / 100` y se redondea hacia abajo. Caben 40 registros por bloque. Para guardar 1000 registros se divide `1000 / 40`, con redondeo hacia arriba si hay resto. Hacen falta 25 bloques.
 
 La organización **spanned** permite repartir un registro entre varios bloques, lo que aprovecha mejor el espacio. En **unspanned**, cada registro queda entero en un único bloque.

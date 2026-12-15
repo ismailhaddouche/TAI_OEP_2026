@@ -382,12 +382,12 @@
 - c) ARP.
 - d) SNI.
 
-**55.** ¿Qué interfaz de Kubernetes utiliza gRPC entre kubelet y el runtime de contenedores?
+**55.** Al invocar un servicio gRPC, el cliente quiere fijar el instante límite hasta el que está dispuesto a esperar la respuesta. ¿Qué mecanismo expresa ese límite por llamada?
 
-- a) OCI Image Specification.
-- b) CNI.
-- c) CRI.
-- d) CSI.
+- a) Keepalive.
+- b) Health check.
+- c) Deadline.
+- d) Client streaming.
 
 **56.** Una API recibe una petición de generación de informe y la acepta para su procesamiento posterior. Cuando responde, el informe todavía no está terminado. Indique el código HTTP que expresa esa situación.
 

@@ -550,12 +550,12 @@
 - c) 6.
 - d) 51.
 
-**79.** ¿Qué protocolo de telefonía IP se orienta al establecimiento, modificación y terminación de sesiones?
+**79.** El diagnóstico de un controlador de dominio distingue la base de datos del directorio, los registros de transacciones y la carpeta de políticas. ¿Qué archivo corresponde a la base de datos?
 
-- a) SIP
-- b) SNMP
-- c) RTP
-- d) RTCP
+- a) `ntds.dit`.
+- b) `edb.log`.
+- c) `edb.chk`.
+- d) `Registry.pol`.
 
 **80.** ¿Qué comando Cisco IOS muestra las VLAN y su asignación resumida a puertos de acceso?
 

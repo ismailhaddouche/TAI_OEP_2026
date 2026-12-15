@@ -312,12 +312,12 @@
 - c) Git tag.
 - d) Merge commit.
 
-**45.** ¿Qué registro de imágenes de contenedores puede instalarse en infraestructura propia?
+**45.** Antes de crear un commit, una desarrolladora quiere revisar las diferencias exactas entre el índice de Git y `HEAD`. Tiene también cambios sin preparar en el mismo archivo. ¿Qué orden muestra solo lo preparado?
 
-- a) Maven Central.
-- b) Harbor.
-- c) PyPI.
-- d) CPAN.
+- a) `git diff`.
+- b) `git diff --cached`.
+- c) `git diff HEAD`.
+- d) `git show HEAD`.
 
 **46.** Un equipo simula numerosas peticiones concurrentes y mide tiempos de respuesta. Entre las herramientas de Apache indicadas, ¿cuál se orienta a esa prueba de carga?
 

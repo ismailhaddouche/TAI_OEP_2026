@@ -36,7 +36,7 @@ Merge sort convencional genera Θ(log n) niveles al dividir repetidamente la ent
 
 ## Pregunta 9 · B
 
-PKCS #12 permite agrupar certificados y sus claves privadas en un contenedor con protección de integridad y privacidad. Las extensiones `.p12` y `.pfx` identifican habitualmente ese formato. [RFC 7292, PKCS #12](https://datatracker.ietf.org/doc/html/rfc7292) · [Bloque II, tema 3, § 4.8](../../bloque-02-tecnologia-basica/tema-03.md#48-formatos-de-correo-contactos-y-certificados).
+TIFF admite varias páginas y distintos métodos de compresión en un mismo archivo, características útiles al archivar documentos digitalizados. [Bloque II, tema 3, § 4.4](../../bloque-02-tecnologia-basica/tema-03.md#44-formatos-de-imagen).
 
 ## Pregunta 10 · A
 
@@ -284,7 +284,7 @@ En un AVL, las alturas de los subárboles izquierdo y derecho difieren como máx
 
 ## Pregunta 71 · B
 
-MyISAM almacena en `.MYD` los datos de la tabla y en `.MYI` sus índices. [MySQL 8.4, archivos de tabla](https://dev.mysql.com/doc/refman/8.4/en/create-table-files.html) · [Bloque II, tema 3, § 2.3](../../bloque-02-tecnologia-basica/tema-03.md#23-organización-y-modos-de-acceso).
+Las longitudes variables impiden calcular el comienzo con un salto fijo. Una tabla de desplazamientos permite acceder al registro por su posición. [Bloque II, tema 3, § 2.2](../../bloque-02-tecnologia-basica/tema-03.md#22-registros-claves-y-bloqueo).
 
 ## Pregunta 72 · B
 

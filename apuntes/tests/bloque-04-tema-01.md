@@ -466,12 +466,12 @@
 - c) Predictivo.
 - d) Perfectivo.
 
-**67.** En un directorio compartido, los usuarios tienen permiso de escritura, pero no se quiere que puedan borrar o renombrar libremente las entradas ajenas. El bit especial que aplica esa restricción es:
+**67.** En Linux, los miembros de dos equipos crean archivos en un directorio de grupo. El administrador quiere que los nuevos archivos pertenezcan al grupo de ese directorio aunque sus creadores tengan otro grupo principal. ¿Qué bit debe activar sobre el directorio?
 
 - a) Setuid.
-- b) Setgid.
-- c) Sticky bit.
-- d) Execute bit.
+- b) Sticky bit.
+- c) Setgid.
+- d) Ejecución para otros.
 
 **68.** ¿Qué servicio en la nube de Microsoft permite aplicar políticas de gestión de dispositivos y actualizaciones?
 
@@ -529,12 +529,12 @@
 - c) WIM
 - d) VHDX
 
-**76.** ¿Qué tipo de ACL de Windows define permisos de acceso permitidos o denegados?
+**76.** Una persona accede por SMB a una carpeta de Windows. El permiso del recurso compartido autoriza lectura y modificación, pero NTFS solo le concede lectura. Sin otros permisos aplicables, ¿qué puede hacer por esa conexión?
 
-- a) GPO
-- b) DACL
-- c) SACL
-- d) SID
+- a) Leer y modificar los archivos.
+- b) Leer los archivos, sin modificarlos.
+- c) Modificar los archivos, sin leerlos.
+- d) Enumerar la carpeta, sin abrir sus archivos.
 
 **77.** ¿Qué sistema de archivos virtual de Linux proporciona información sobre procesos y parámetros del núcleo?
 

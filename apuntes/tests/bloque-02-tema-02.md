@@ -277,12 +277,12 @@
 - c) 120 s.
 - d) 180 s.
 
-**40.** ¿Qué arquitectura proporciona habitualmente almacenamiento compartido a nivel de archivos mediante SMB o NFS?
+**40.** La placa de un equipo solo admite SATA en su ranura M.2. Un SSD M.2 PCIe/NVMe tiene las dimensiones adecuadas. ¿Qué determina su compatibilidad en este caso?
 
-- a) NAS.
-- b) SAN de bloques.
-- c) DAS sin compartición de archivos.
-- d) DMA.
+- a) La ranura debe admitir PCIe/NVMe además de alojar el módulo.
+- b) La ranura admite el módulo por el mero hecho de ser M.2.
+- c) El SSD cambia a SATA cuando se ajusta a la misma longitud.
+- d) La compatibilidad depende solo del sistema de archivos instalado.
 
 **41.** ¿Qué técnica de grabación magnética utiliza pistas parcialmente solapadas?
 
@@ -495,12 +495,12 @@
 - d) Inyección de aglutinante.
 
 
-**71.** Un servidor accede a almacenamiento remoto como dispositivo de bloques mediante comandos SCSI sobre TCP/IP. ¿Qué protocolo utiliza?
+**71.** Un escáner de 600 ppp ópticos genera por software una imagen a 1200 ppp. ¿Qué cambia al seleccionar este ajuste?
 
-- a) NFS.
-- b) iSCSI.
-- c) IPP.
-- d) SMB.
+- a) Aumenta el detalle óptico, con el mismo número de píxeles.
+- b) Aumenta el número de píxeles calculados, con el mismo detalle óptico.
+- c) Aumenta la profundidad de color, con el mismo número de píxeles.
+- d) Aumenta el rango dinámico, con el mismo detalle óptico.
 
 **72.** ¿Qué sistema de impresión se utiliza ampliamente en Unix y Linux y se basa en IPP?
 

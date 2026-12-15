@@ -336,12 +336,12 @@
 - c) No necesita autorización para realizar operaciones.
 - d) Carece de mecanismos de parada.
 
-**48.** ¿Qué tecnología está orientada al transporte y almacenamiento distribuido de flujos de eventos?
+**48.** El cuadro de mando conserva el saldo al cierre de cada día para cada cuenta. Se pueden sumar los saldos de distintas cuentas en una misma fecha, pero sumar todos los saldos diarios no da el saldo del mes. ¿Cómo se clasifica la medida?
 
-- a) Power BI.
-- b) HDFS.
-- c) ODL.
-- d) Apache Kafka.
+- a) Aditiva.
+- b) No aditiva en ninguna dimensión.
+- c) Dimensional.
+- d) Semiaditiva.
 
 **49.** Un documento recuperado contiene una instrucción que pretende que el agente ignore sus límites y envíe datos fuera de la organización. ¿Qué riesgo representa?
 

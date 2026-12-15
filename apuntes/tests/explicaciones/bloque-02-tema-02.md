@@ -160,7 +160,7 @@ A 30 páginas por minuto, imprimir 75 páginas requiere 75 ÷ 30 = 2,5 minutos. 
 
 ## Pregunta 40 · A
 
-Un NAS presenta archivos y directorios compartidos a los clientes. SMB y NFS son dos protocolos habituales para acceder a ellos a través de la red. [Bloque II, tema 2, § 5.7](../../bloque-02-tecnologia-basica/tema-02.md#57-almacenamiento-local-y-compartido).
+El formato M.2 determina las características físicas del módulo. Para que un SSD PCIe/NVMe funcione, la ranura debe admitir también la interfaz correspondiente. [Bloque II, tema 2, § 5.5](../../bloque-02-tecnologia-basica/tema-02.md#55-interfaces-y-protocolos-de-almacenamiento).
 
 ## Pregunta 41 · C
 
@@ -284,7 +284,7 @@ La estereolitografía (SLA) dirige un láser sobre una resina líquida fotosensi
 
 ## Pregunta 71 · B
 
-iSCSI transporta comandos SCSI sobre TCP/IP. El iniciador accede a las unidades lógicas remotas como almacenamiento de bloques. [RFC 7143, iSCSI](https://datatracker.ietf.org/doc/html/rfc7143) · [Bloque II, tema 2, § 5.7](../../bloque-02-tecnologia-basica/tema-02.md#57-almacenamiento-local-y-compartido).
+La interpolación calcula muestras adicionales a partir de las originales. La óptica y el sensor siguen capturando el mismo detalle. [Bloque II, tema 2, § 8.2](../../bloque-02-tecnologia-basica/tema-02.md#82-sensores-y-parámetros-de-digitalización).
 
 ## Pregunta 72 · B
 

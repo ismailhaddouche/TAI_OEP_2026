@@ -192,7 +192,7 @@ Un agente integra el modelo en un ciclo que mantiene el estado, decide pasos y p
 
 ## Pregunta 48 · D
 
-Apache Kafka mantiene flujos de eventos en registros particionados. Los productores publican eventos y los consumidores los leen de forma independiente. [Bloque II, tema 6, § 10.1](../../bloque-02-tecnologia-basica/tema-06.md#101-características-y-tecnologías).
+Una medida semiaditiva puede agregarse por suma en algunas dimensiones. En el ejemplo se pueden sumar cuentas para una fecha, pero para conocer el saldo de cierre mensual se toma la fecha de cierre. [Bloque II, tema 6, § 9.3](../../bloque-02-tecnologia-basica/tema-06.md#93-modelado-dimensional).
 
 ## Pregunta 49 · D
 

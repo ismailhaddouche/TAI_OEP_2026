@@ -60,7 +60,7 @@ El criterio 4.1.2 exige que el nombre y la función del control puedan determina
 
 ## Pregunta 15 · B
 
-La regla 3-2-1 prescribe tres copias de los datos contando el original, en dos tipos de soporte y con una copia en otra ubicación. Así se reduce el riesgo de perderlas todas en un mismo incidente. [CISA, regla 3-2-1 de copias de seguridad](https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf) · [Bloque III, tema 8, § 5.3](../../bloque-03-desarrollo-de-sistemas/tema-08.md#53-confidencialidad-y-disponibilidad).
+El criterio admite, entre otras alternativas, un mecanismo para revisar, corregir y confirmar la información antes de finalizar el envío. [W3C, WCAG 2.2, criterio 3.3.4](https://www.w3.org/TR/WCAG22/#error-prevention-legal-financial-data) · [Bloque III, tema 8, § 3.2](../../bloque-03-desarrollo-de-sistemas/tema-08.md#32-criterios-de-conformidad).
 
 ## Pregunta 16 · B
 
@@ -204,7 +204,7 @@ UAAG contiene pautas para agentes de usuario, incluidos navegadores y reproducto
 
 ## Pregunta 51 · D
 
-Un SIEM centraliza y correlaciona eventos de seguridad de fuentes distintas. Permite unir los registros de servidores y cortafuegos para estudiar una secuencia común. [Bloque III, tema 8, § 5.4](../../bloque-03-desarrollo-de-sistemas/tema-08.md#54-gestión-del-endpoint-e-incidentes).
+Una prueba de regresión conserva un caso que verifica un comportamiento ya corregido. Aquí comprueba que la solicitud siga siendo denegada cuando falta autorización. [Bloque III, tema 8, § 6.5](../../bloque-03-desarrollo-de-sistemas/tema-08.md#65-pruebas-debilidades-y-dependencias).
 
 ## Pregunta 52 · A
 
@@ -224,7 +224,7 @@ VoiceOver es el lector de pantalla integrado de Apple. Verbaliza los elementos d
 
 ## Pregunta 56 · C
 
-RTO fija el tiempo máximo objetivo para restablecer el servicio. Recuperar la operación tras tres horas supera el objetivo de una hora, aunque se hayan conservado los datos. [Bloque III, tema 8, § 5.3](../../bloque-03-desarrollo-de-sistemas/tema-08.md#53-confidencialidad-y-disponibilidad).
+La interfaz puede explicar la situación y ofrecer un siguiente paso sin exponer información interna. El registro restringido conserva los datos técnicos necesarios para diagnosticar el fallo y excluye credenciales y secretos. [Bloque III, tema 8, § 6.4](../../bloque-03-desarrollo-de-sistemas/tema-08.md#64-autenticación-sesiones-y-datos).
 
 ## Pregunta 57 · B
 
@@ -372,7 +372,7 @@ El licornio es un puntero ajustado a la cabeza. Permite señalar o accionar elem
 
 ## Pregunta 93 · D
 
-RPO mide cuántos datos se admite perder, expresados como tiempo entre el incidente y el punto recuperable. Restaurar una copia de cuatro horas atrás supera el máximo de una hora. [Bloque III, tema 8, § 5.3](../../bloque-03-desarrollo-de-sistemas/tema-08.md#53-confidencialidad-y-disponibilidad).
+El cifrado de disco protege el contenido en reposo cuando el volumen está bloqueado. Con el volumen desbloqueado, el acceso depende de permisos y controles del sistema. [Bloque III, tema 8, § 5.3](../../bloque-03-desarrollo-de-sistemas/tema-08.md#53-confidencialidad-y-disponibilidad).
 
 ## Pregunta 94 · D
 

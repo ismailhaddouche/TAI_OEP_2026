@@ -180,7 +180,7 @@ Una feature flag controla si una capacidad ya desplegada está activa para sus u
 
 ## Pregunta 45 · B
 
-Harbor es un registro instalable en infraestructura propia para imágenes de contenedores y otros artefactos compatibles con OCI. [Proyecto Harbor](https://goharbor.io/) · [Bloque III, tema 9, § 1.1](../../bloque-03-desarrollo-de-sistemas/tema-09.md#11-tipos-y-organización) · [Bloque III, tema 9, § 4.2](../../bloque-03-desarrollo-de-sistemas/tema-09.md#42-herramientas-y-despliegue).
+`git diff --cached` compara el índice con `HEAD` de forma predeterminada. `git diff` compara el árbol de trabajo con el índice, mientras que `git diff HEAD` compara el árbol de trabajo con `HEAD`. [Git, documentación de git diff](https://git-scm.com/docs/git-diff) · [Bloque III, tema 9, § 6.3](../../bloque-03-desarrollo-de-sistemas/tema-09.md#63-comandos-principales).
 
 ## Pregunta 46 · D
 

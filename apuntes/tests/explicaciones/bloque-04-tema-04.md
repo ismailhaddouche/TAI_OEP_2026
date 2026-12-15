@@ -316,7 +316,7 @@ La opción 6 de DHCPv4 comunica las direcciones de los servidores DNS que el cli
 
 ## Pregunta 79 · A
 
-SIP señaliza el establecimiento, modificación y terminación de sesiones, como una llamada de telefonía IP. [RFC 3261](https://www.rfc-editor.org/rfc/rfc3261.html) · [Bloque IV, tema 4, § 2.3](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#23-otros-servicios-de-infraestructura).
+`ntds.dit` almacena la réplica local del directorio. Los archivos de registro y de punto de control respaldan el procesamiento de transacciones de la base de datos. [Microsoft Learn, base de datos de Active Directory](https://learn.microsoft.com/en-us/troubleshoot/windows-server/active-directory/ad-database-offline-defragmentation) · [Bloque IV, tema 4, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services).
 
 ## Pregunta 80 · D
 

@@ -60,12 +60,12 @@
 - c) Θ(log n).
 - d) Θ(n).
 
-**9.** Para guardar certificados junto con sus claves privadas en un contenedor protegido, habitualmente `.p12` o `.pfx`, se utiliza:
+**9.** Un escáner produce varias imágenes rasterizadas de un expediente. Se quiere guardarlas en un solo archivo de imagen con varias páginas y poder elegir el método de compresión. Seleccione el formato adecuado.
 
-- a) CSV.
-- b) PKCS #12.
-- c) DER como contenedor obligatorio de varias claves privadas.
-- d) PKCS #10.
+- a) JPEG/JFIF.
+- b) TIFF.
+- c) BMP.
+- d) PNG.
 
 **10.** En inserción directa ascendente, partiendo de [4, 7, 2, 6], ¿cuál es el estado tras insertar el elemento inicialmente situado en el índice 2 (numeración desde cero)?
 
@@ -494,12 +494,12 @@
 - c) El factor coincide con la profundidad del nodo.
 - d) El factor pertenece a {−1, 0, 1}.
 
-**71.** En MyISAM, ¿qué extensiones corresponden a los ficheros de datos e índices, respectivamente?
+**71.** En un fichero de registros de longitud variable se quiere ir directamente al registro 500 por su número de orden. ¿Qué estructura auxiliar permite localizar su comienzo sin leer los 499 anteriores?
 
-- a) .IBD y .FRM.
-- b) .MYD y .MYI.
-- c) .DBF y .SHX.
-- d) .MYI y .MYD.
+- a) Una tabla con el tipo de cada campo del formato de registro.
+- b) Una tabla con el desplazamiento de inicio de cada registro.
+- c) Una cabecera con la longitud media de los registros.
+- d) Una cabecera con el tamaño máximo reservado por campo.
 
 **72.** En bloques de 4096 bytes sin metadatos se guardan registros de 120 bytes que no pueden partirse entre bloques. ¿Cuántos registros completos caben en cada bloque?
 

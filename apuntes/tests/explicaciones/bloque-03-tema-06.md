@@ -220,7 +220,7 @@ ALPN permite acordar el protocolo de aplicación durante el establecimiento de T
 
 ## Pregunta 55 · C
 
-Container Runtime Interface (CRI) define la comunicación entre `kubelet` y el entorno de ejecución de contenedores. Kubernetes utiliza una API gRPC para ese contrato. [Kubernetes, Container Runtime Interface](https://kubernetes.io/docs/concepts/containers/cri/) · [Bloque III, tema 6, § 10.1](../../bloque-03-desarrollo-de-sistemas/tema-06.md#101-grpc-y-protocol-buffers).
+Un deadline fija el límite temporal de una llamada para el cliente. Si vence mientras espera el resultado, el cliente puede recibir `DEADLINE_EXCEEDED`. [gRPC, plazos de llamada](https://grpc.io/docs/guides/deadlines/) · [Bloque III, tema 6, § 10.1](../../bloque-03-desarrollo-de-sistemas/tema-06.md#101-grpc-y-protocol-buffers).
 
 ## Pregunta 56 · A
 

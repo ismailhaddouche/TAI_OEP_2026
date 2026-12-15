@@ -770,7 +770,7 @@ SOAP no garantiza seguridad, transacciones ni fiabilidad sin los mecanismos corr
 
 ### 10.1. gRPC y Protocol Buffers
 
-gRPC es un framework RPC originado en Google que normalmente utiliza HTTP/2 y Protocol Buffers. Los archivos `.proto` describen mensajes y servicios; las herramientas generan código cliente y servidor. gRPC dispone de deadlines y códigos de estado propios.
+gRPC es un framework RPC originado en Google que normalmente utiliza HTTP/2 y Protocol Buffers. Los archivos `.proto` describen mensajes y servicios. Las herramientas generan código cliente y servidor. El cliente puede fijar un plazo límite de espera por llamada (deadline). Si vence antes de recibir respuesta, el estado para el cliente es `DEADLINE_EXCEEDED`.
 
 | Modalidad | Intercambio |
 | --- | --- |

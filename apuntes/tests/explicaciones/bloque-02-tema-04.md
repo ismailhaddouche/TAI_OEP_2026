@@ -88,7 +88,7 @@ El sticky bit de un directorio escribible restringe el borrado y renombrado de e
 
 ## Pregunta 22 · D
 
-`ntds.dit` es el fichero de base de datos de Active Directory Domain Services en un controlador de dominio. Guarda objetos del directorio y sus atributos. [Microsoft Learn, conceptos de AD DS](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview) · [Bloque II, tema 4, § 4.5](../../bloque-02-tecnologia-basica/tema-04.md#45-registro-usuarios-y-seguridad).
+El hive `SAM` almacena información de cuentas locales. `SYSTEM` se destina a configuración del sistema y `NTUSER.DAT` respalda gran parte de la configuración de un perfil de usuario. [Microsoft Learn, archivos del Registro](https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry-hives) · [Bloque II, tema 4, § 4.5](../../bloque-02-tecnologia-basica/tema-04.md#45-registro-usuarios-y-seguridad).
 
 ## Pregunta 23 · C
 
@@ -312,7 +312,7 @@ La DACL contiene entradas de control de acceso que conceden o deniegan permisos 
 
 ## Pregunta 78 · A
 
-COPE significa Corporate-Owned, Personally Enabled. El dispositivo pertenece a la organización, que permite un uso personal dentro de sus políticas de gestión. [Bloque II, tema 4, § 7.4](../../bloque-02-tecnologia-basica/tema-04.md#74-otras-plataformas-y-administración-móvil).
+Los volúmenes de un contenedor APFS comparten su capacidad disponible. Un volumen puede crecer utilizando espacio libre del mismo contenedor. [Apple, formatos de sistemas de archivos](https://support.apple.com/guide/disk-utility/file-system-formats-dsku19ed921c/mac) · [Bloque II, tema 4, § 7.3](../../bloque-02-tecnologia-basica/tema-04.md#73-ios-y-ipados).
 
 ## Pregunta 79 · A
 
@@ -372,7 +372,7 @@ El código principal `R` de `ps` aplica a tareas que se están ejecutando o que 
 
 ## Pregunta 93 · C
 
-Schema Master es el rol FSMO de alcance forestal encargado de autorizar los cambios en el esquema de Active Directory. Hay uno por bosque. [Microsoft Learn, funciones FSMO](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-fsmo-roles) · [Bloque II, tema 4, § 4.5](../../bloque-02-tecnologia-basica/tema-04.md#45-registro-usuarios-y-seguridad).
+`execve()` sustituye la imagen del proceso que hizo la llamada y mantiene su PID. La creación de un proceso hijo corresponde a una operación como `fork()`. [Manual de Linux, execve](https://man7.org/linux/man-pages/man2/execve.2.html) · [Bloque II, tema 4, § 2.1](../../bloque-02-tecnologia-basica/tema-04.md#21-procesos-e-hilos).
 
 ## Pregunta 94 · B
 
@@ -380,7 +380,7 @@ BCD significa Boot Configuration Data. Contiene las entradas y parámetros que c
 
 ## Pregunta 95 · D
 
-En el caso general, las directivas de grupo se aplican en orden local, sitio, dominio y unidad organizativa. Si existe anidamiento de unidades, se procesan desde la superior hacia la más cercana al objeto. [Microsoft Learn, procesamiento de directivas de grupo](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing) · [Bloque II, tema 4, § 4.5](../../bloque-02-tecnologia-basica/tema-04.md#45-registro-usuarios-y-seguridad).
+Por defecto, Android asigna un UID Linux propio a cada aplicación. El núcleo usa esa identidad y los permisos de los archivos para hacer cumplir el aislamiento. [Android Open Source Project, aislamiento de aplicaciones](https://source.android.com/docs/security/app-sandbox) · [Bloque II, tema 4, § 7.2](../../bloque-02-tecnologia-basica/tema-04.md#72-android).
 
 ## Pregunta 96 · B
 
