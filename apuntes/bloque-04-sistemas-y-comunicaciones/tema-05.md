@@ -425,43 +425,7 @@ PKI (Public Key Infrastructure) comprende entidades, políticas y mecanismos par
 | OCSP (Online Certificate Status Protocol) | Consulta del estado de un certificado. |
 | TSA (Time-Stamping Authority) | Emite sellos de tiempo. |
 
-**Cadena de certificación de clave pública**
-
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    A["CA raíz de confianza"] --> B["CA intermedia"]
-    B --> C["Certificado final"]
-    C --> D["Clave pública del sujeto"]
-    C --> E["Identidad y extensiones"]
-    C --> F["Vigencia y firma de la CA"]
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class A principal;
-    class B,C categoria;
-    class D,E,F detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
+![Cadena de certificación con raíz de confianza, CA intermedia y certificado del titular; la validación comprueba la cadena de firmas.](../../recursos/imagenes/pki-cadena-certificados.svg)
 
 Validación: firmas, anclaje de confianza, vigencia, restricciones, usos de clave, identidad y revocación según política. Autofirmado no significa confiable.
 
@@ -611,14 +575,14 @@ Un incidente de seguridad compromete o amenaza información o servicios. Ciclo o
 | --- | --- |
 | SOC (Security Operations Center) | Supervisión y operación de seguridad. |
 | CSIRT (Computer Security Incident Response Team) | Coordinación y respuesta a incidentes. |
-| SIEM (Security Information and Event Management) | Recogida y correlación de eventos de seguridad. |
+| SIEM (Security Information and Event Management) | Recogida, normalización y correlación de eventos de seguridad. Ejemplos: IBM QRadar y OSSIM. |
 | SOAR (Security Orchestration, Automation and Response) | Orquestación y automatización de respuestas mediante flujos o playbooks. |
 | CTI (Cyber Threat Intelligence) | Inteligencia sobre amenazas. |
 | TIP (Threat Intelligence Platform) | Gestión y correlación de inteligencia. |
 | CERT (Computer Emergency Response Team) | Denominación de equipos de respuesta. |
 | STIX / TAXII | Representación e intercambio de inteligencia de amenazas, respectivamente. |
 
-La preservación de evidencias requiere origen, integridad, acceso y cadena de custodia. La contención limita la propagación; la erradicación elimina la causa y la recuperación restablece el servicio. La notificación se realiza según el régimen aplicable, el ENS y los procedimientos del CCN-CERT. Ante ransomware: aislar sistemas afectados, preservar evidencias, coordinar respuesta y recuperar desde copias verificadas.
+Elastic Stack puede utilizarse para centralizar y analizar registros. La preservación de evidencias requiere origen, integridad, acceso y cadena de custodia. La contención limita la propagación; la erradicación elimina la causa y la recuperación restablece el servicio. La notificación se realiza según el régimen aplicable, el ENS y los procedimientos del CCN-CERT. Ante ransomware: aislar sistemas afectados, preservar evidencias, coordinar respuesta y recuperar desde copias verificadas.
 
 ### 9.4. Soluciones de ciberseguridad del CCN
 

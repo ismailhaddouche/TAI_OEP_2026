@@ -340,7 +340,7 @@ El SO administra las tablas de páginas de la MMU y trata las excepciones por p�
 
 Con páginas de 4096 B, la dirección virtual 12300 corresponde a la página 3 y desplazamiento 12. Si la página está asignada al marco 7, la dirección física es 7 × 4096 + 12 = 28684 B.
 
-![TLB con acierto para página 3 y fallo para página 4, consulta a tabla de páginas, conservación del desplazamiento y distinción respecto al fallo de página.](../../recursos/imagenes/tlb-aciertos-fallos-traduccion.svg)
+Un fallo de página provoca una excepción que atiende el sistema operativo. Si el acceso es válido y la página aún no está en memoria, el sistema la carga en un marco y actualiza la tabla de páginas. La [traducción de direcciones y la TLB](tema-01.md#63-direccionamiento-y-memoria-virtual) describen el papel de la MMU en ese acceso.
 
 | Reemplazo de páginas | Criterio |
 | --- | --- |
@@ -797,7 +797,7 @@ Permisos efectivos: token, orden de ACE, herencia y privilegios. SMB: deben auto
 
 #### 4.5.1. Active Directory y directivas de grupo
 
-En un grupo de trabajo cada equipo gestiona sus cuentas locales. El hive `SAM` almacena la información de esas cuentas, incluidos los hashes de contraseña. Un dominio de Active Directory Domain Services (AD DS) centraliza cuentas, equipos y políticas. Los objetos de directiva de grupo (GPO) aplican configuraciones de usuario y equipo. [Administración de Active Directory en redes de área local](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services).
+En un grupo de trabajo, cada equipo gestiona sus cuentas locales. El hive `SAM` almacena la información de esas cuentas, incluidos los hashes de contraseña. En un dominio, las identidades se administran de forma centralizada mediante [Active Directory Domain Services](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services).
 
 #### 4.5.2. Protección y administración
 
@@ -1439,7 +1439,7 @@ Swap: intercambio de memoria, no sistema de archivos de documentos.
 
 UUID/LABEL: identifican sistemas de archivos independientemente de cambios de nombre del dispositivo. PARTUUID: identifica partición, no sistema de archivos.
 
-LVM (Logical Volume Manager): volúmenes físicos (PV) → grupos (VG) → volúmenes lógicos (LV) → sistemas de archivos → puntos de montaje.
+Un volumen lógico de LVM puede alojar un sistema de archivos que se incorpora al árbol de directorios mediante un punto de montaje. La [administración de volúmenes LVM](../bloque-04-sistemas-y-comunicaciones/tema-01.md#34-discos-y-sistemas-de-archivos) incluye la gestión de sus capas y la ampliación de un volumen.
 
 El archivo `/etc/fstab` contiene seis campos: origen, punto de montaje, tipo, opciones, frecuencia dump y orden de comprobación `fsck`. Ejemplo ilustrativo, con UUID ficticio:
 
@@ -1456,7 +1456,6 @@ En Linux, las particiones lógicas MBR suelen numerarse desde 5. GPT admite habi
 | `fdisk -l` / `parted -l` | Consulta tablas de particiones con permisos adecuados. |
 | `gdisk` | Administración GPT. |
 | `mdadm` | Consulta y administración de RAID software Linux. |
-| `pvdisplay` / `vgdisplay` / `lvdisplay` | Información detallada de capas LVM. |
 | `mount -t tipo origen destino` | Montaje explícito según tipo. |
 | `mount -a` | Monta entradas elegibles de fstab; no se recomienda probar sobre configuraciones desconocidas. |
 
@@ -1670,7 +1669,6 @@ El primer `chmod` establece rw-r-----; el segundo añade ejecución al propietar
 | `tune2fs` | Consulta y ajusta parámetros de ext. |
 | `xfs_repair` | Repara XFS, normalmente desmontado. |
 | `btrfs filesystem` / `btrfs subvolume` | Consulta y administra sistemas Btrfs y subvolúmenes. |
-| `pvs` / `vgs` / `lvs` | Consulta volúmenes físicos, grupos y volúmenes lógicos LVM. |
 | `swapon --show` | Muestra áreas de intercambio activas. |
 | `sync` | Solicita escritura de datos pendientes en almacenamiento. |
 | `dd` | Copia datos a bajo nivel; puede sobrescribir un dispositivo completo. |

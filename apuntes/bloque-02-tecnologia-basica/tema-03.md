@@ -976,7 +976,7 @@ El estándar excluye los comentarios, las comas finales, `NaN` e `Infinity`, y e
 
 #### 4.2.3. XML
 
-**XML** (Extensible Markup Language) es un lenguaje de marcado sensible a mayúsculas. Un XML **bien formado** respeta su sintaxis, incluida una raíz única, etiquetas bien cerradas y anidadas, y valores de atributos entre comillas. Un XML **válido** cumple además las reglas de la DTD o del esquema aplicable.
+**XML** (Extensible Markup Language) es un lenguaje de marcado sensible a mayúsculas. Un documento **bien formado** respeta la sintaxis de XML. Un documento **válido** satisface además la DTD o el esquema aplicable. La [sintaxis de XML y sus espacios de nombres](../bloque-03-desarrollo-de-sistemas/tema-07.md#5-xml-sintaxis-y-namespaces) se aplican al desarrollo web.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>

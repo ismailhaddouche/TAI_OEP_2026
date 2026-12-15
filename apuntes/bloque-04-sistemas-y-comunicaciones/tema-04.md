@@ -99,7 +99,7 @@ El intercambio DORA de DHCPv4 comienza cuando el cliente busca servidores (DISCO
 | 15 | Nombre de dominio. |
 | 51 | Duración de concesión. |
 
-DHCPv6: UDP 546 cliente y 547 servidor/relay. Windows Server DHCP y Kea son servidores; DHCP snooping controla mensajes en switches.
+DHCPv6 utiliza UDP 546 en el cliente y 547 en el servidor o relay. Windows Server DHCP y Kea son implementaciones de servidor. El [filtrado de mensajes DHCP](#43-administración-de-switches) se aplica en los switches de la red.
 
 ### 2.2. DNS
 
@@ -239,7 +239,7 @@ Replicación ordinaria multimáster entre controladores escribibles. RODC: contr
 
 Los grupos de seguridad permiten asignar permisos a sus miembros. Los de distribución se utilizan para listas de correo. Active Directory distingue grupos globales, que incorporan principalmente identidades del propio dominio, locales de dominio, a los que se asignan permisos sobre recursos de su dominio, y universales, que agrupan identidades de distintos dominios del bosque. En la estrategia AGDLP (Accounts, Global groups, Domain Local groups, Permissions), las cuentas se incorporan a grupos globales, estos a grupos locales de dominio y los permisos sobre los recursos se asignan a estos últimos.
 
-GPO: configuraciones de usuario y equipo; vínculos a sitios, dominios y OU. Orden LSDOU: local, sitio, dominio, unidad organizativa; sujeto a excepciones.
+Un objeto de directiva de grupo (GPO) contiene configuraciones de usuario y equipo. Las GPO de dominio pueden vincularse a sitios, dominios y unidades organizativas (OU). El orden ordinario de procesamiento es **LSDOU**: directiva local, sitio, dominio y unidad organizativa. Dentro de las OU se procesa antes la de nivel superior. Si dos directivas aplicables configuran el mismo parámetro de forma incompatible, normalmente prevalece la última. Los vínculos forzados y el bloqueo de herencia pueden alterar el resultado.
 
 FGPP (Fine-Grained Password Policies) se representan mediante PSO (Password Settings Objects). Se asignan a usuarios y grupos globales de seguridad, no directamente a OU. La asignación directa a usuario prevalece sobre grupos. Entre PSO del mismo nivel, se elige el menor valor de msDS-PasswordSettingsPrecedence (en empate, menor `objectGUID`). `msDS-ResultantPSO` identifica el PSO efectivo; si no existe se aplica la política del dominio.
 
@@ -382,8 +382,8 @@ YANG modela datos de configuración y estado; Ansible automatiza configuraciones
 | STP / RSTP | Prevención de bucles de capa 2 mediante Spanning Tree Protocol y Rapid STP. |
 | LACP (Link Aggregation Control Protocol) | Negociación de agregación de enlaces. |
 | Port security | Restricción de direcciones MAC según capacidades del equipo. Sticky incorpora MAC aprendidas a configuración en ejecución. |
-| DHCP snooping | Control de mensajes DHCP en puertos de confianza y no confianza. |
-| Dynamic ARP Inspection | Validación de mensajes ARP mediante información de confianza. |
+| DHCP snooping | Filtra mensajes DHCP según la confianza del puerto y puede mantener una tabla de asociaciones IP–MAC obtenidas de concesiones válidas. |
+| Dynamic ARP Inspection (DAI) | Verifica asociaciones IP–MAC anunciadas en mensajes ARP mediante información de confianza, como la tabla de DHCP snooping. |
 | SPAN (Switched Port Analyzer) | Copia de tráfico hacia un puerto de monitorización. |
 
 | Comando Cisco IOS | Función |
@@ -697,6 +697,9 @@ Incidencias: síntomas, alcance, evidencias, causa y resolución.
 - [RFC 8040: RESTCONF](https://www.rfc-editor.org/rfc/rfc8040).
 - [RFC 2474: DiffServ](https://www.rfc-editor.org/rfc/rfc2474).
 - [Microsoft: Active Directory Domain Services](https://learn.microsoft.com/windows-server/identity/ad-ds/).
+- [Microsoft Learn: orden de procesamiento de GPO](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing).
+- [Microsoft Learn: Get-ADUser](https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-aduser).
+- [Cisco: Dynamic ARP Inspection y asociaciones de DHCP snooping](https://www.cisco.com/c/en/us/td/docs/switches/connectedgrid/cgsswitch_master/software/configuration/guide/security/Security/sec_dynarp.html).
 - [Microsoft Learn — Base de datos de Active Directory](https://learn.microsoft.com/en-us/troubleshoot/windows-server/active-directory/ad-database-offline-defragmentation).
 - [Microsoft Learn — Roles FSMO](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-fsmo-roles).
 - [Microsoft Learn — Módulo ActiveDirectory](https://learn.microsoft.com/en-us/powershell/module/activedirectory/).

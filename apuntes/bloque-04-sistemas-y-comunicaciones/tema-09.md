@@ -25,8 +25,8 @@ Eavesdropping: escucha no autorizada. MAC spoofing: suplantación de dirección 
 | Escucha pasiva | Captura no autorizada de comunicaciones. | Cifrado y control de acceso. |
 | Spoofing | Suplantación de direcciones o identidades. | Validación de origen y autenticación. |
 | MitM (Man-in-the-Middle) | Interposición entre interlocutores. | Autenticación criptográfica de extremos. |
-| ARP poisoning | Manipulación de asociaciones IPv4-MAC. | Dynamic ARP Inspection. |
-| DHCP spoofing | Servidor DHCP no autorizado. | DHCP snooping. |
+| ARP poisoning | Manipulación de asociaciones IPv4-MAC. | [Dynamic ARP Inspection](tema-04.md#43-administración-de-switches). |
+| DHCP spoofing | Servidor DHCP no autorizado. | [DHCP snooping](tema-04.md#43-administración-de-switches). |
 | DNS poisoning | Alteración de respuestas o caché DNS. | DNSSEC y protección del resolvedor. |
 | DoS / DDoS | Agotamiento de recursos desde uno o varios orígenes. | Limitación, filtrado y mitigación distribuida. |
 | Secuestro de sesión | Uso indebido de identificadores de sesión. | TLS, gestión segura de tokens y sesiones. |
@@ -509,7 +509,7 @@ MDM/UEM: perfiles de trabajo, separación de datos, cifrado, cumplimiento y borr
 
 ### 8.1. Telemetría y herramientas
 
-Telemetría: cortafuegos, VPN, DNS, autenticación y endpoints. NetFlow/IPFIX: flujos; sFlow: muestreo. SOAR: orquesta y automatiza respuestas (temas 4 y 5).
+Las fuentes de telemetría incluyen cortafuegos, VPN, DNS, sistemas de autenticación y puestos de usuario. Para investigar tráfico anómalo, se pueden relacionar las horas de autenticación de la VPN con los destinos y volúmenes observados en los [registros y datos de flujo](tema-04.md#53-registros-y-telemetría).
 
 | Herramienta | Uso |
 | --- | --- |
@@ -517,11 +517,11 @@ Telemetría: cortafuegos, VPN, DNS, autenticación y endpoints. NetFlow/IPFIX: f
 | Nmap | Inventario y comprobación autorizada de servicios. |
 | Windows Defender Firewall | Cortafuegos de host en Windows. |
 
-SIEM: recoge, normaliza y correlaciona registros de múltiples fuentes; genera alertas. Elastic Stack, IBM QRadar y OSSIM: análisis/correlación.
+Un SIEM puede generar una alerta al relacionar eventos de acceso y comunicaciones de distintas fuentes. Puede utilizarse un SOAR para coordinar la revisión de la alerta y las medidas aprobadas. La [gestión de incidentes de ciberseguridad](tema-05.md#93-incidentes-de-ciberseguridad) distingue las funciones de ambos sistemas.
 
 ### 8.2. Respuesta a incidentes
 
-Respuesta: detección/análisis → contención → erradicación → recuperación → aprendizaje. Conservar evidencias y registrar acciones. Contención: aislamiento, bloqueo de flujos y revocación de credenciales.
+Durante la contención de un incidente de red, se pueden aislar equipos afectados, bloquear determinados flujos y revocar credenciales comprometidas. Se preservan las evidencias disponibles y se registran las medidas adoptadas. Estas actuaciones forman parte del [ciclo de respuesta a incidentes](tema-05.md#93-incidentes-de-ciberseguridad).
 
 AGE: ENS (Real Decreto 311/2022) y procedimientos CCN-CERT según régimen aplicable.
 

@@ -69,46 +69,9 @@ flowchart TD
 
 El nivel conceptual es independiente del SGBD. El diseño lógico depende del modelo de datos seleccionado, pero puede mantenerse independiente de un producto concreto. El físico incorpora decisiones del producto y del entorno de explotación.
 
-Esta división no es idéntica a la arquitectura de tres esquemas ANSI/SPARC (externo, conceptual e interno): esta última distingue las vistas de usuario, el esquema global y el almacenamiento. La independencia física permite modificar la organización interna sin cambiar el esquema lógico ni las aplicaciones que lo utilizan; la independencia lógica permite modificar el esquema global sin modificar las vistas externas cuando la transformación puede mantenerse.
+El diseño conceptual, lógico y físico describe decisiones de modelado. Los tres esquemas de [ANSI/SPARC](../bloque-02-tecnologia-basica/tema-05.md#21-arquitectura-de-tres-niveles) distinguen el nivel externo de las vistas de usuario, el esquema conceptual global y la organización interna del almacenamiento.
 
 La decisión sobre el modelo lógico puede dar lugar a estructuras diferentes: jerárquica (árbol de registros), de red (registros vinculados mediante múltiples asociaciones), relacional (relaciones y claves), orientada a objetos u otros modelos de datos. Un mismo modelo conceptual puede transformarse en diferentes modelos lógicos.
-
-**Arquitectura de tres esquemas ANSI/SPARC**
-
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    E1["Vista de registro"] --> C["Esquema conceptual global"]
-    E2["Vista de consulta"] --> C
-    C --> I["Esquema interno"]
-    I --> A[("Datos almacenados")]
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class C principal;
-    class E1,E2,I categoria;
-    class A detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
 
 Por ejemplo, un usuario de registro visualiza los datos necesarios para tramitar expedientes, mientras que otro usuario solo consulta el número y el estado. Las dos vistas externas pueden obtenerse del mismo esquema conceptual global. Cambiar la organización de los archivos o añadir un índice es un ejemplo de independencia física. Dividir una tabla lógica y mantener la vista anterior mediante una reunión ilustra la independencia lógica, si conserva sus resultados y operaciones admitidas.
 

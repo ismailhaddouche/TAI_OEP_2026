@@ -69,7 +69,7 @@ MMC (Microsoft Management Console) aloja complementos administrativos.
 | DACL (Discretionary Access Control List) | Permite o deniega acceso. |
 | SACL (System Access Control List) | Entre otros usos, auditoría de acceso. |
 
-Las directivas de grupo (GPO) se procesan habitualmente en orden LSDOU: local, sitio, dominio y unidad organizativa. Si varias directivas configuran el mismo parámetro de forma incompatible, normalmente prevalece la aplicada en último lugar, salvo excepciones como los vínculos forzados o determinadas reglas de herencia.
+Para diagnosticar una diferencia entre la configuración prevista y la efectiva, se consultan las directivas aplicadas al equipo con las herramientas del apartado 2.4. El [procesamiento de directivas del dominio](tema-04.md#322-grupos-y-políticas) determina cómo se resuelven los conflictos.
 
 NTFS admite listas de control de acceso (ACL), cuotas, compresión y EFS (Encrypting File System), cifrado de archivos. FAT32 y exFAT no tienen ACL de NTFS. BitLocker cifra volúmenes. Microsoft Defender Antivirus protege frente a malware y Firewall de Windows filtra tráfico. Por SMB se aplican los permisos del recurso compartido y de NTFS.
 
@@ -127,7 +127,6 @@ CMD interpreta órdenes y scripts `.bat`. PowerShell trabaja con objetos, cmdlet
 | `Get-NetIPConfiguration` | Consultar configuración IP. |
 | `Get-WinEvent` | Consultar eventos. |
 | `Get-ScheduledTask` | Consultar tareas programadas. |
-| `Get-ADUser` | Consultar usuarios de AD DS (módulo ActiveDirectory). |
 | `Get-AppxPackage` | Consultar paquetes Appx/MSIX instalados para perfiles; `-AllUsers` incluye todos los usuarios con permisos. |
 | `Enter-PSSession` | Sesión remota interactiva. |
 | `Invoke-Command` | Ejecutar órdenes remotas. |
@@ -568,7 +567,6 @@ RPO (Recovery Point Objective): pérdida máxima admisible de datos expresada en
 - [Terraform: documentación](https://developer.hashicorp.com/terraform/docs).
 - [Linux man-pages: fsck(8)](https://man7.org/linux/man-pages/man8/fsck.8.html).
 - [Microsoft Learn: Windows LAPS](https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-overview).
-- [Microsoft Learn: Get-ADUser](https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-aduser).
 - [Microsoft Learn: Get-AppxPackage](https://learn.microsoft.com/en-us/powershell/module/appx/get-appxpackage).
 - [Debian: manual de apt-get](https://manpages.debian.org/stable/apt/apt-get.8.en.html).
 - [GNU Coreutils: dd](https://www.gnu.org/software/coreutils/manual/html_node/dd-invocation.html).

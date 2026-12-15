@@ -119,17 +119,9 @@ El plan indica cómo obtener el resultado. Por ejemplo, el optimizador puede ele
 
 ### 2.3. Lenguajes e interfaces
 
-<u>SQL</u> (Structured Query Language) permite definir, consultar y modificar datos relacionales. La [clasificación de sentencias y la sintaxis](../bloque-03-desarrollo-de-sistemas/tema-03.md) se desarrollan en el tema 3 del bloque III.
+<u>SQL</u> (Structured Query Language) permite definir estructuras (DDL), consultar y modificar datos (DQL y DML), gestionar privilegios (DCL) y controlar transacciones (TCL). DQL es la denominación convencional para las consultas, que también pueden incluirse en DML. Entre las [categorías de instrucciones SQL](../bloque-03-desarrollo-de-sistemas/tema-03.md#13-categorías-de-instrucciones), `REVOKE` retira privilegios y `SAVEPOINT` marca un punto de retorno en una transacción.
 
-| Categoría | Finalidad | Sentencias |
-| --- | --- | --- |
-| DDL (Data Definition Language) | Definir estructuras. | `CREATE`, `ALTER`, `DROP` |
-| DML (Data Manipulation Language) | Modificar datos. | `INSERT`, `UPDATE`, `DELETE` |
-| DQL (Data Query Language) | Consultar datos. | `SELECT` |
-| DCL (Data Control Language) | Gestionar privilegios. | `GRANT`, `REVOKE` |
-| TCL (Transaction Control Language) | Controlar transacciones. | `COMMIT`, `ROLLBACK`, `SAVEPOINT` |
-
-En clasificaciones amplias, DML también incluye `SELECT`. **ODBC** (Open Database Connectivity) y **JDBC** (Java Database Connectivity) permiten acceder al gestor mediante un controlador. **ADO.NET** proporciona acceso a datos desde .NET. Un **pool de conexiones** reutiliza conexiones abiertas y reduce el coste de establecerlas en cada petición.
+**ODBC** (Open Database Connectivity) y **JDBC** (Java Database Connectivity) permiten acceder al gestor mediante un controlador. **ADO.NET** proporciona acceso a datos desde .NET. Un **pool de conexiones** reutiliza conexiones abiertas y reduce el coste de establecerlas en cada petición.
 
 ## 3. Sistemas de gestión de bases de datos relacionales
 
@@ -145,22 +137,11 @@ El modelo de Edgar F. Codd representa los datos mediante <u>relaciones</u>. Una 
 | Grado | Número de atributos. |
 | Cardinalidad | Número de tuplas. |
 
-En el modelo matemático, cada tupla es única. En SQL pueden aparecer filas duplicadas y se solicita un orden explícito con `ORDER BY`. El modelo lógico, la normalización y las [reglas de Codd](../bloque-03-desarrollo-de-sistemas/tema-01.md#34-las-reglas-de-codd) se desarrollan en el tema 1 del bloque III.
+En el modelo matemático, las tuplas son únicas y carecen de orden intrínseco. El [modelo lógico relacional](../bloque-03-desarrollo-de-sistemas/tema-01.md#31-relación-tupla-atributo-esquema-e-instancia) precisa esta distinción respecto de las tablas y resultados de SQL.
 
 ### 3.2. Claves e integridad
 
-| Clave | Qué la caracteriza |
-| --- | --- |
-| Superclave | Atributo o conjunto de atributos que identifica de manera única una tupla. |
-| Candidata | Superclave mínima. Cada atributo es necesario para identificar la tupla. |
-| Primaria (PK, primary key) | Candidata elegida como identificador principal. |
-| Alternativa | Candidata que queda como otra opción de identificación. |
-| Compuesta | Clave formada por más de un atributo. |
-| Foránea (FK, foreign key) | Referencia una clave admitida de otra tabla o de la misma. |
-| Natural | Tiene significado en el ámbito de los datos. |
-| Artificial o sustituta | Se genera como identificador, como un número correlativo de empleado. |
-
-Si `empleado.departamento_id` referencia `departamento.id`, varios empleados pueden pertenecer al mismo departamento. Si la pertenencia es obligatoria, el atributo también se declara `NOT NULL`.
+Una superclave identifica de forma unívoca cada tupla. Es candidata si ningún subconjunto propio permite identificarla. La clave primaria es la candidata elegida por el diseñador como identificador principal. Las [clases de claves y sus criterios de elección](../bloque-03-desarrollo-de-sistemas/tema-01.md#32-claves) forman parte del diseño lógico.
 
 | Regla de integridad | Qué protege | Restricciones habituales |
 | --- | --- | --- |
@@ -168,7 +149,7 @@ Si `empleado.departamento_id` referencia `departamento.id`, varios empleados pue
 | Referencial | Una referencia con valor debe apuntar a una clave existente. | `FOREIGN KEY` |
 | De dominio | Los valores respetan el tipo y el conjunto permitido. | Tipo, `NOT NULL`, `CHECK` |
 
-`UNIQUE` impone unicidad. El tratamiento de los nulos depende del gestor. `NULL` indica un valor desconocido o ausente. Se comprueba con `IS NULL` o `IS NOT NULL`. En una columna `importe` que ya es `NOT NULL`, `CHECK (importe >= 0)` impide guardar importes negativos.
+El gestor aplica las restricciones a las escrituras de todas las aplicaciones. Por ejemplo, un `CHECK` puede impedir que se guarden importes negativos. El significado de `NULL` y la comprobación mediante `IS NULL` o `IS NOT NULL` se desarrollan en [SQL y lógica ternaria](../bloque-03-desarrollo-de-sistemas/tema-03.md#34-null-y-lógica-ternaria). `UNIQUE` impone unicidad, con un tratamiento de los nulos que depende del gestor.
 
 ### 3.3. Tablas y vistas
 

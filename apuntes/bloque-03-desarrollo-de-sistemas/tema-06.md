@@ -476,13 +476,7 @@ Las familias 2xx, 4xx y 5xx identifican éxito, errores de solicitud y errores d
 
 ### 6.5. Versiones y estándares
 
-| Versión | Características |
-| --- | --- |
-| HTTP/1.1 (RFC 9112) | Mensajes textuales, TCP y conexiones persistentes. |
-| HTTP/2 (RFC 9113) | Tramas binarias, multiplexación sobre TCP y compresión HPACK. |
-| HTTP/3 (RFC 9114) | QUIC sobre UDP, TLS 1.3 integrado y compresión QPACK. |
-
-RFC 9110 define semántica HTTP y RFC 9111 la caché. ALPN (Application-Layer Protocol Negotiation) negocia el protocolo de aplicación durante el establecimiento de TLS.
+Los métodos y códigos de estado de una API HTTP tienen la semántica común del RFC 9110. La gestión de caché se especifica en el RFC 9111. La versión negociada cambia el transporte de la petición, mientras que el contrato del recurso sigue siendo el mismo. HTTP/2 (RFC 9113) multiplexa intercambios sobre TCP y emplea HPACK. HTTP/3 (RFC 9114) emplea QUIC y QPACK. Las [versiones y el transporte de HTTP](../bloque-04-sistemas-y-comunicaciones/tema-08.md#51-fundamentos-y-versiones) y las [extensiones TLS, incluida ALPN](../bloque-04-sistemas-y-comunicaciones/tema-08.md#65-extensiones-relevantes), se tratan en el tema de Internet.
 
 ## 7. SOAP
 

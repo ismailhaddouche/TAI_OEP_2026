@@ -119,55 +119,7 @@ Su uso es **voluntario**. Para las personas físicas, la expedición, el uso y l
 
 ### 4.1. Funcionamiento básico
 
-| Concepto | Función |
-| --- | --- |
-| Clave privada | Permite crear la firma; debe permanecer bajo control del titular. |
-| Clave pública | Permite verificar la firma. |
-| Resumen criptográfico (hash) | Huella digital del documento que permite detectar alteraciones. |
-| Certificado electrónico | Vincula la clave pública con la identidad del titular. |
-
-En la <u>firma digital</u>, el algoritmo suele operar sobre un resumen del contenido. La verificación falla si se alteran los datos firmados. Si se utiliza un certificado, se valida conforme al apartado 5.2 para acreditar la identidad asociada a la clave pública. La firma protege la integridad y permite acreditar el origen. La confidencialidad requiere cifrado u otro mecanismo de protección.
-
-**Generación y validación de una firma digital**
-
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    A["Documento original"] --> H["Resumen<br/>criptográfico"]
-    H --> F["Algoritmo de firma<br/>Clave privada"]
-    A --> S["Documento y firma<br/>Certificado, si procede"]
-    F --> S
-    S --> V["Verificar firma sobre<br/>documento recibido<br/>con clave pública"]
-    S --> C["Validar certificado<br/>cuando proceda<br/>· Cadena<br/>· Vigencia<br/>· Estado"]
-    V --> R["Resultado<br/>de validación"]
-    C --> R
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class A principal;
-    class H,F,V,C categoria;
-    class S,R detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
+La firma digital permite comprobar la integridad del documento y acreditar su origen. Se genera con la clave privada y se verifica con la clave pública correspondiente. Cuando se utiliza un certificado, la verificación criptográfica y la comprobación de la identidad asociada a la clave forman parte de la validación. Los [mecanismos técnicos de generación y verificación](../bloque-04-sistemas-y-comunicaciones/tema-05.md#71-firma-y-verificación) se complementan con los requisitos jurídicos de los apartados siguientes.
 
 ### 4.2. Tipos de firma (arts. 3, 25 y 26 eIDAS)
 
@@ -221,7 +173,7 @@ La <u>infraestructura de clave pública</u> (PKI) organiza la expedición y vali
 
 Un certificado de identificación o firma contiene la identidad del titular, su clave pública, el emisor, el número de serie, el período de vigencia y la firma del emisor.
 
-![Cadena de certificación con raíz de confianza, CA intermedia y certificado del titular; la validación comprueba la cadena de firmas.](../../recursos/imagenes/pki-cadena-certificados.svg)
+La [validación de cadenas X.509](../bloque-04-sistemas-y-comunicaciones/tema-05.md#72-infraestructura-de-clave-pública) comprueba el vínculo con un anclaje de confianza. La identificación y los atributos de representación de los titulares se regulan en la Ley 6/2020, que se desarrolla en el apartado 5.4.
 
 ### 5.2. Vigencia, estado y validación
 

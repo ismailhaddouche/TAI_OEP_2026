@@ -371,7 +371,7 @@ Teorema de muestreo: para reconstrucción ideal de una señal limitada en banda,
 | Sin pérdida | Permite recuperar los datos originales exactamente. |
 | Con pérdida | Descarta información según criterios perceptuales o de aproximación; la reconstrucción puede diferir del original. |
 
-Huffman: códigos de longitud variable, más cortos para símbolos frecuentes y sin prefijos ambiguos. DEFLATE (gzip) combina LZ77 y Huffman.
+Huffman asigna códigos de longitud variable más cortos a los símbolos frecuentes, sin prefijos ambiguos. Los [algoritmos de compresión y formatos de archivo](tema-03.md#46-compresión-y-empaquetado) desarrollan DEFLATE y su uso en GZIP.
 
 ### 2.9. Álgebra de Boole y puertas lógicas
 
@@ -919,51 +919,9 @@ Una memoria de 1 024 posiciones, cada una de 16 bits, necesita 10 bits para sele
 
 Ejemplo: dirección virtual de 32 bits y páginas de 16 KiB (2¹⁴ B) → 18 bits de página y 14 de desplazamiento; 2¹⁸ páginas virtuales. RAM de 1 GiB → 2¹⁶ marcos. Fallo de página: excepción gestionada por el SO.
 
-**Traducción de direcciones virtuales**
+![Acierto y fallo de TLB, consulta de la tabla de páginas y conservación del desplazamiento al traducir la dirección virtual.](../../recursos/imagenes/tlb-aciertos-fallos-traduccion.svg)
 
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    A["Dirección virtual<br/>Página + desplazamiento"] --> B["MMU: consultar TLB"]
-    B --> C{"¿Acierto en TLB?"}
-    C -->|Sí| P{"¿Acceso permitido?"}
-    C -->|No| E["Consultar tablas de páginas"]
-    E --> V{"¿Traducción válida?"}
-    V -->|Sí| T["Actualizar TLB"]
-    T --> P
-    V -->|No| F["Excepción<br/>Sistema operativo"]
-    P -->|No| F
-    P -->|Sí| D["Marco + desplazamiento"]
-    D --> G["Dirección física"]
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class A principal;
-    class B,C,E,V,T,P categoria;
-    class D,F,G detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
-
-TLB: traducciones, no datos. Fallo de TLB ≠ necesariamente fallo de página.
+Si la traducción no está en la TLB, se consulta la tabla de páginas. Si la traducción está disponible, se puede actualizar la TLB y continuar el acceso tras comprobar los permisos. Una página no presente o un acceso no permitido se trata mediante una excepción. La [gestión de memoria del sistema operativo](tema-04.md#24-gestión-de-memoria) desarrolla el tratamiento de los fallos de página.
 
 **Capacidad (bytes) = número de palabras × bits por palabra / 8.** Ejemplo: 8 192 palabras de 32 bits = 8 192 × 4 B = 32 KiB.
 
