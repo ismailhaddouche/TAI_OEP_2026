@@ -1525,7 +1525,7 @@ Ejemplo: [5, 2, 4, 1] → [5, 2] y [4, 1] → [2, 5] y [1, 4] → [1, 2, 4, 5].
 
 Cada nivel de mezcla procesa n elementos y la altura de división es O(log n). En la implementación habitual con arrays, el tiempo es O(n log n) en todos los casos y el espacio auxiliar O(n). Es estable si al empatar se toma primero el elemento de la mitad izquierda.
 
-Quicksort (ordenación rápida) elige un pivote, particiona los datos y ordena recursivamente las partes. En una variante conceptual con partición en tres grupos, [5, 2, 4, 1] con pivote 4 produce [2, 1], [4] y [5]; al ordenar las partes se obtiene [1, 2, 4, 5]. En una implementación in situ habitual se reorganiza el propio vector mediante intercambios. Si las particiones están equilibradas, el tiempo es O(n log n); si reiteradamente una parte tiene n − 1 elementos y otra ninguno, es O(n²). El espacio auxiliar de pila de una implementación recursiva ordinaria es O(log n) con particiones equilibradas y O(n) en el peor caso.
+[Quicksort](../bloque-02-tecnologia-basica/tema-03.md#35-algoritmos-de-ordenación) es un ejemplo de ordenación recursiva. El tamaño de las particiones determina la profundidad de las llamadas y el consumo de pila.
 
 #### 8.8.4. Comparación de complejidades de ordenación
 

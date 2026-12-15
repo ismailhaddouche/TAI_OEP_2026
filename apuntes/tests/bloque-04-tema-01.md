@@ -158,12 +158,12 @@
 - c) AppArmor
 - d) LVM
 
-**23.** ¿Qué sistema de archivos utiliza iOS desde la migración a Apple File System?
+**23.** Una organización quiere incorporar dispositivos iOS personales a la gestión corporativa con la modalidad de Apple prevista específicamente para ese uso. ¿Qué modalidad corresponde?
 
-- a) HFS+
-- b) APFS
-- c) ext4
-- d) NTFS
+- a) Automated Device Enrollment.
+- b) User Enrollment.
+- c) Device Firmware Update.
+- d) Android Zero-touch Enrollment.
 
 **24.** Durante un pico de entrada y salida de disco se necesita saber qué procesos o hilos lo producen. Indique la utilidad más adecuada:
 
@@ -186,12 +186,12 @@
 - c) `logcat`
 - d) `fastboot`
 
-**27.** ¿Qué directorio contiene habitualmente la configuración general del sistema en Linux?
+**27.** Para inventariar equipos Linux de varias distribuciones, un script necesita leer los campos `ID` y `VERSION_ID` en la ruta habitual definida para identificar el sistema. ¿Qué archivo debe consultar primero?
 
-- a) `/run`
-- b) `/usr`
-- c) `/var`
-- d) `/etc`
+- a) `/etc/fstab`.
+- b) `/etc/hostname`.
+- c) `/proc/cmdline`.
+- d) `/etc/os-release`.
 
 **28.** Una cuenta de Windows cambia de nombre, pero los permisos siguen vinculados a su identidad anterior al cambio. ¿Qué siglas identifican ese valor estable?
 
@@ -284,12 +284,12 @@
 - c) Inicio rápido.
 - d) Suspensión híbrida.
 
-**41.** ¿Qué entorno de ejecución sustituyó a Dalvik como runtime predeterminado en Android 5.0?
+**41.** En un dispositivo Android de pruebas autorizado se necesita generar un informe que reúna registros y datos de diagnóstico del sistema. ¿Qué comando de ADB cubre esa tarea?
 
-- a) ART
-- b) GMS
-- c) AOSP
-- d) HAL
+- a) `adb bugreport`.
+- b) `adb logcat`.
+- c) `adb devices`.
+- d) `adb shell pm list packages`.
 
 **42.** Para conservar un montaje y sus opciones tras reiniciar un sistema Linux, el fichero de configuración tradicional es:
 
@@ -431,19 +431,19 @@
 - c) `apache2ctl -M`
 - d) `a2enmod`
 
-**62.** Al liberar espacio, un sistema de archivos puede avisar al SSD de qué bloques lógicos ya no necesita. El mecanismo que permite comunicarlo es:
+**62.** En Linux se necesita comunicar a la unidad los bloques que ya no están en uso en un sistema de archivos montado que admite descarte. ¿Qué utilidad realiza esa operación?
 
-- a) SMART
-- b) TRIM
-- c) RAID
-- d) AHCI
+- a) `fsck`.
+- b) `fstrim`.
+- c) `blkid`.
+- d) `lsblk`.
 
-**63.** ¿Qué mecanismo del núcleo Linux permite contabilizar y limitar recursos de grupos de procesos?
+**63.** Tras instalar un controlador, se quiere comprobar qué módulos están cargados en el núcleo Linux, sin solicitar la carga de otro. Indique la utilidad adecuada.
 
-- a) namespaces
-- b) ACL POSIX
-- c) cgroups
-- d) inodos
+- a) `modinfo`.
+- b) `modprobe`.
+- c) `lsmod`.
+- d) `depmod`.
 
 **64.** ¿Qué comando consulta las dependencias de bibliotecas dinámicas de un ejecutable confiable?
 
@@ -536,12 +536,12 @@
 - c) Modificar los archivos, sin leerlos.
 - d) Enumerar la carpeta, sin abrir sus archivos.
 
-**77.** ¿Qué sistema de archivos virtual de Linux proporciona información sobre procesos y parámetros del núcleo?
+**77.** Se necesita averiguar qué dispositivo está montado en `/datos` y con qué opciones efectivas, aunque el montaje se haya realizado manualmente. Seleccione el comando específico para consultar montajes activos.
 
-- a) `/media`
-- b) `/proc`
-- c) `/opt`
-- d) `/home`
+- a) `blkid /datos`.
+- b) `findmnt /datos`.
+- c) `du -sh /datos`.
+- d) `ls /datos`.
 
 **78.** Antes de instalar un sistema operativo se necesita arrancar un entorno reducido de Windows para preparar el equipo. Seleccione el entorno de preinstalación:
 

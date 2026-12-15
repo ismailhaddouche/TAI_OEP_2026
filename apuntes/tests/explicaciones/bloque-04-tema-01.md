@@ -92,7 +92,7 @@ SELinux aplica control obligatorio de acceso mediante políticas y etiquetas de 
 
 ## Pregunta 23 · B
 
-Apple File System, abreviado APFS, es el sistema de archivos que Apple adoptó en iOS. Está diseñado para almacenamiento flash y funciones como cifrado e instantáneas. [Apple, Apple File System](https://support.apple.com/en-bh/guide/security/seca6147599e/web) · [Bloque IV, tema 1, § 4.1](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#41-ios).
+User Enrollment está orientado a dispositivos personales en programas BYOD. Automated Device Enrollment se utiliza para dispositivos propiedad de la organización. [Apple, User Enrollment](https://support.apple.com/guide/deployment/user-enrollment-and-device-management-dep23db2037d/web) · [Bloque IV, tema 1, § 4.1](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#41-ios).
 
 ## Pregunta 24 · A
 
@@ -108,7 +108,7 @@ Apple File System, abreviado APFS, es el sistema de archivos que Apple adoptó e
 
 ## Pregunta 27 · D
 
-`/etc` reúne la configuración general del sistema y la de muchos servicios instalados, con archivos como `fstab` para el montaje de sistemas de archivos. [Filesystem Hierarchy Standard, /etc](https://refspecs.linuxfoundation.org/FHS_3.0/fhs/ch03s07.html) · [Bloque IV, tema 1, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#31-arranque-y-directorios).
+`/etc/os-release` identifica el sistema instalado mediante campos normalizados. La configuración de montajes, el nombre del equipo y los parámetros del núcleo se consultan en otros archivos. [systemd, os-release](https://www.freedesktop.org/software/systemd/man/latest/os-release.html) · [Bloque IV, tema 1, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#31-arranque-y-directorios).
 
 ## Pregunta 28 · B
 
@@ -164,7 +164,7 @@ El modo seguro inicia Windows con un conjunto limitado de controladores y servic
 
 ## Pregunta 41 · A
 
-Desde Android 5.0, ART sustituyó a Dalvik como entorno de ejecución predeterminado de las aplicaciones. Ambos trabajan con el formato de código DEX. [Android Open Source Project, runtime ART](https://source.android.com/docs/core/runtime) · [Bloque IV, tema 1, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#42-android).
+`adb bugreport` reúne datos de diagnóstico en un informe. `adb logcat` se centra en consultar los registros disponibles. [Android Developers, informes de errores](https://developer.android.com/studio/debug/bug-report) · [Bloque IV, tema 1, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#42-android).
 
 ## Pregunta 42 · C
 
@@ -248,11 +248,11 @@ Salt llama Grains a los datos que describen al minion, como arquitectura, sistem
 
 ## Pregunta 62 · B
 
-TRIM permite comunicar a un SSD que determinados bloques lógicos han dejado de usarse. El dispositivo puede gestionar ese espacio como disponible para su reutilización. [Microsoft Learn, TRIM y notificaciones de borrado](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-behavior) · [Bloque IV, tema 1, § 3.4](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#34-discos-y-sistemas-de-archivos).
+`fstrim` solicita el descarte de bloques libres en un sistema de archivos montado. Las otras utilidades comprueban estructuras o consultan información de los dispositivos. [Manual de Linux, fstrim](https://man7.org/linux/man-pages/man8/fstrim.8.html) · [Bloque IV, tema 1, § 5.1](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#51-actualizaciones-y-mantenimiento).
 
 ## Pregunta 63 · C
 
-Los grupos de control de Linux o cgroups organizan procesos en jerarquías para medir y aplicar límites de recursos. Pueden controlar recursos como CPU, memoria y entrada/salida. [Linux Kernel, cgroup v2](https://docs.kernel.org/admin-guide/cgroup-v2.html) · [Bloque IV, tema 1, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#33-procesos-servicios-y-registros).
+`lsmod` muestra los módulos actualmente cargados. `modinfo` describe módulos, `modprobe` los administra y `depmod` genera información de dependencias. [Bloque IV, tema 1, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#33-procesos-servicios-y-registros).
 
 ## Pregunta 64 · A
 
@@ -308,7 +308,7 @@ En el acceso por SMB deben autorizar la operación tanto los permisos del recurs
 
 ## Pregunta 77 · B
 
-`/proc` es el punto de montaje habitual de procfs. Sus entradas virtuales ofrecen información de procesos y del estado del núcleo. [Linux Kernel, sistema de archivos procfs](https://docs.kernel.org/filesystems/proc.html) · [Bloque IV, tema 1, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#31-arranque-y-directorios) · [Bloque IV, tema 1, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#33-procesos-servicios-y-registros).
+`findmnt` consulta los montajes efectivos y puede mostrar su origen y opciones. La configuración de `fstab` por sí sola no acredita qué hay montado actualmente. [Bloque IV, tema 1, § 3.4](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#34-discos-y-sistemas-de-archivos).
 
 ## Pregunta 78 · B
 

@@ -217,7 +217,7 @@ WPS (Wi-Fi Protected Setup): incorporación por PIN, PBC (botón) u otros métod
 
 Acceso remoto: autenticar usuario y dispositivo cuando proceda, cifrar, limitar privilegios y registrar actividad.
 
-MFA: factores de categorías distintas; contraseña y llave física de seguridad sí, contraseña y PIN no. FIDO2/WebAuthn: autenticación resistente al phishing.
+La [autenticación multifactor](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#32-factores-y-niveles-de-autenticación) combina factores de categorías distintas. Con WebAuthn, la credencial se vincula al servicio para el que se registró. Esa vinculación protege la autenticación si el usuario llega a un sitio que intenta hacerse pasar por el portal de acceso remoto.
 
 ### 3.2. Tecnologías de acceso remoto
 

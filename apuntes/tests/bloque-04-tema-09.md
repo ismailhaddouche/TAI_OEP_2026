@@ -494,12 +494,12 @@
 - c) Policy Enforcement Point.
 - d) Policy Engine.
 
-**71.** Para exigir dos factores no basta con pedir dos secretos memorizados. Indique la combinación que pertenece a dos categorías diferentes:
+**71.** Para autenticar a quienes acceden a una aplicación remota se necesita que la credencial quede vinculada al sitio legítimo y resista la suplantación de ese sitio por phishing. ¿Qué mecanismo de la lista ofrece esa propiedad?
 
-- a) Dos contraseñas independientes.
-- b) Contraseña y PIN.
-- c) PIN y pregunta secreta.
-- d) Contraseña y llave física de seguridad.
+- a) Contraseña con código por SMS.
+- b) Contraseña con código TOTP.
+- c) Contraseña acompañada de un PIN memorizado.
+- d) WebAuthn con clave de seguridad.
 
 **72.** ¿Qué RFC define el marco Extensible Authentication Protocol?
 

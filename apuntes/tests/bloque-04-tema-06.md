@@ -487,12 +487,12 @@
 - c) 53 octetos.
 - d) 64 bits.
 
-**70.** ¿Qué equipo funciona como repetidor multipuerto y comparte el dominio de colisión?
+**70.** Un enlace combina varias señales de entrada. Cada señal dispone de una ranura fija dentro de una trama periódica que viaja por el mismo medio. ¿Qué técnica permite separarlas en el receptor?
 
-- a) Bridge.
-- b) Switch de capa 2.
-- c) Hub.
-- d) Router.
+- a) Multiplexación por división de frecuencia (FDM).
+- b) Multiplexación por división de longitud de onda (WDM).
+- c) Multiplexación por división de tiempo (TDM).
+- d) Multiplexación por división de código (CDM).
 
 **71.** ¿Qué siglas inglesas identifican un equipo terminal que origina o consume datos en el modelo DTE/DCE?
 
@@ -564,12 +564,12 @@
 - c) APC.
 - d) UPC.
 
-**81.** ¿Qué técnica de detección de errores utiliza operaciones polinómicas sobre secuencias binarias?
+**81.** El receptor de un enlace detecta una trama dañada y solicita que el emisor vuelva a enviarla. ¿Qué mecanismo describe la recuperación de la transmisión?
 
-- a) HMAC.
-- b) CRC.
-- c) PCM.
-- d) QAM.
+- a) FEC.
+- b) ARQ.
+- c) CRC.
+- d) Paridad simple.
 
 **82.** ¿Qué elemento del núcleo GSM almacena el registro principal de información de abonados?
 

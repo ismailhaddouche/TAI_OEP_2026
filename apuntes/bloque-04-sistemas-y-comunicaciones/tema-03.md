@@ -397,7 +397,7 @@ Service admite TCP (predeterminado), UDP y SCTP cuando existe soporte; campo `sp
 | `readinessProbe` | Determina si recibe tráfico; un fallo no implica reinicio. |
 | `livenessProbe` | Comprueba vitalidad; fallos repetidos pueden causar reinicio. |
 
-Requests: intervienen en planificación; limits: restringen recursos. Helm empaqueta aplicaciones en charts; Docker Swarm es otra alternativa.
+Requests: intervienen en planificación; limits: restringen recursos. En un Deployment con actualización gradual, `maxSurge` limita los Pods adicionales y `maxUnavailable` limita los que pueden faltar respecto a las réplicas deseadas. Helm empaqueta aplicaciones en charts; Docker Swarm es otra alternativa.
 
 ### 4.4. Comandos de administración
 
@@ -461,10 +461,10 @@ Istio y Linkerd: service mesh. Envoy: proxy. Netflix OSS histórico: Eureka (des
 | CQRS (Command Query Responsibility Segregation) | Separa modelos de escritura y consulta. |
 | Event Sourcing | Conserva eventos como fuente del estado. |
 | 2PC (Two-Phase Commit) | Protocolo de confirmación distribuida en fases de preparación y confirmación. |
-| Saga | Secuencia de transacciones locales con acciones compensatorias. |
+| [Saga](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia) | Permite compensar efectos de operaciones locales que ya se confirmaron. |
 | Transactional outbox | Registra cambios y eventos pendientes en una transacción local. |
 
-CQRS puede utilizarse sin Event Sourcing. 2PC coordina la confirmación conjunta de una transacción distribuida. En una saga, cada transacción local se confirma por separado; si falla un paso posterior, las acciones compensatorias corrigen sus efectos, en lugar de revertir una única transacción global.
+CQRS puede utilizarse sin Event Sourcing. 2PC coordina la confirmación conjunta de una transacción distribuida. Al operar una saga conviene registrar los pasos confirmados y el resultado de cada compensación para poder investigar los fallos sin confundir los estados intermedios con el estado final.
 
 Orquestación: coordinador central; coreografía: coordinación por eventos.
 
@@ -475,7 +475,7 @@ Orquestación: coordinador central; coreografía: coordinación por eventos.
 | Timeout | Limitar espera de una operación. |
 | Retry | Reintentar fallos temporales con un límite de intentos y esperas entre ellos (backoff). El jitter introduce una variación aleatoria para evitar reintentos simultáneos. |
 | Circuit breaker | Interrumpir llamadas ante fallos repetidos. |
-| Bulkhead | Aislar recursos y limitar propagación de fallos. |
+| [Bulkhead](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia) | Separar recursos para que la saturación de un servicio no agote los de otro. |
 | Rate limiting | Limitar frecuencia de peticiones. |
 | Idempotencia | Repetir una operación sin alterar su efecto previsto. |
 
@@ -483,7 +483,7 @@ Escalado vertical: más recursos por instancia; horizontal: más instancias. Cir
 
 ### 5.5. Despliegue, observabilidad y seguridad
 
-CI/CD e IaC automatizan despliegue. Rolling update: sustitución gradual; blue-green: dos entornos alternativos; canary: despliegue a una fracción de usuarios o tráfico.
+CI/CD e IaC automatizan despliegues. Un rolling update sustituye instancias gradualmente y un canary expone la versión nueva a una parte del tráfico. En blue-green se conmuta entre dos entornos completos. Si el entorno anterior sigue operativo y los datos son compatibles, se puede revertir el despliegue redirigiendo el tráfico hacia ese entorno.
 
 | Señal | Herramientas y función |
 | --- | --- |

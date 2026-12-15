@@ -192,7 +192,7 @@ User-based Security Model (USM) define los mecanismos de autenticación y privac
 
 ## Pregunta 48 · A
 
-LACP intercambia información entre los extremos para acordar qué enlaces forman parte de una agregación. [IEEE 802.1, agregación de enlaces](https://standards.ieee.org/ieee/802.1AX/6768/) · [Bloque IV, tema 4, § 4.3](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#43-administración-de-switches).
+`show etherchannel summary` muestra los canales lógicos, su estado y los puertos miembros. Las demás consultas muestran enlaces troncales, STP o aprendizaje de direcciones MAC. [Bloque IV, tema 4, § 4.3](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#43-administración-de-switches).
 
 ## Pregunta 49 · D
 
@@ -396,7 +396,7 @@ RMON2 amplía la monitorización para distinguir protocolos de capas superiores,
 
 ## Pregunta 99 · D
 
-El campo Priority Code Point (PCP) tiene tres bits en la etiqueta 802.1Q. Puede representar ocho valores de prioridad, de 0 a 7. [IEEE 802.1, bridges y VLAN](https://1.ieee802.org/maintenance/p802-1q-rev/) · [Bloque IV, tema 4, § 4.3](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#43-administración-de-switches) · [Bloque IV, tema 4, § 6.2](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#62-calidad-de-servicio).
+`show interfaces trunk` consulta la configuración efectiva de los enlaces troncales, incluidas su VLAN nativa y las VLAN permitidas. [Bloque IV, tema 4, § 4.3](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#43-administración-de-switches).
 
 ## Pregunta 100 · A
 

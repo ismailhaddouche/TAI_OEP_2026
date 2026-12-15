@@ -224,7 +224,7 @@ GPT conserva estructuras primarias y de respaldo en el disco. Sus cabeceras incl
 
 ## Pregunta 56 · B
 
-`lsblk` enumera dispositivos de bloques y permite ver su organización, por ejemplo, qué particiones cuelgan de cada disco. [Manual de lsblk](https://man7.org/linux/man-pages/man8/lsblk.8.html) · [Bloque II, tema 2, § 3.1](../../bloque-02-tecnologia-basica/tema-02.md#31-detección-instalación-y-controladores) · [Bloque II, tema 2, § 5.6](../../bloque-02-tecnologia-basica/tema-02.md#56-administración-de-unidades-particiones-y-volúmenes).
+Thunderbolt transporta DisplayPort y PCI Express. Una base puede ofrecer HDMI mediante adaptación sin que HDMI sea un protocolo nativo del enlace Thunderbolt. [Bloque II, tema 2, § 2.3](../../bloque-02-tecnologia-basica/tema-02.md#23-thunderbolt-y-firewire).
 
 ## Pregunta 57 · C
 

@@ -37,7 +37,7 @@ Un formulario puede ser operable con teclado y aun así resultar poco usable si 
 
 Las limitaciones pueden ser permanentes, temporales o situacionales. La accesibilidad cognitiva comprende lectura fácil, pictogramas y sistemas alternativos y aumentativos de comunicación. Lectura fácil no equivale simplemente a resumir.
 
-El Center for Universal Design de la Universidad Estatal de Carolina del Norte formuló siete principios:
+El Center for Universal Design de la Universidad Estatal de Carolina del Norte formuló siete principios. En una interfaz pueden aplicarse a las barreras de la tabla anterior. El [régimen general de los derechos y la accesibilidad de las personas con discapacidad](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#61-derechos-y-accesibilidad) establece sus garantías jurídicas.
 
 | Principio | Aplicación a las TIC |
 | --- | --- |

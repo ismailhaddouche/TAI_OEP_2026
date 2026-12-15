@@ -361,12 +361,12 @@
 - c) Al secretario de Estado de Relaciones con las Cortes.
 - d) Al ministro de la Presidencia.
 
-**52.** Desatendido el requerimiento previo del artículo 155 CE, ¿ante cuál de estos órganos debe obtenerse la autorización por mayoría absoluta de las medidas?
+**52.** Durante una comparecencia en una comisión parlamentaria, un ministro quiere que un funcionario de su departamento informe sobre aspectos técnicos del asunto. ¿Qué permite el artículo 110.2 de la Constitución?
 
-- a) Senado.
-- b) Consejo de Estado.
-- c) Congreso.
-- d) Tribunal Constitucional.
+- a) Solicitar que el funcionario informe ante la comisión.
+- b) Delegar en el funcionario la condición de miembro del Gobierno durante la sesión.
+- c) Transferir la comparecencia al funcionario mediante una comunicación del ministerio.
+- d) Exigir que la comisión se convierta en una comisión de investigación.
 
 **53.** Identifique el supremo órgano consultivo del Gobierno al que se refiere el artículo 107 CE.
 

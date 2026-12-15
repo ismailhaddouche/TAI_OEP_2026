@@ -615,11 +615,10 @@ Formateo: crea estructuras de archivos, no garantiza borrado seguro. Montaje: ha
 | --- | --- |
 | `diskmgmt.msc` (Windows) | Administración gráfica de discos, particiones y volúmenes. |
 | `diskpart` (Windows) | Administración de almacenamiento mediante comandos. |
-| `lsblk` (Linux) | Información de dispositivos de bloques. |
 | `df` (Linux) | Espacio utilizado y disponible en sistemas de archivos montados. |
 | `mount` y `umount` (Linux) | Montaje y desmontaje de sistemas de archivos. |
 
-Inicialización, eliminación de particiones y formateo pueden destruir datos; requieren identificar dispositivo, permisos y copias.
+En Linux, la [consulta y administración de discos](../bloque-04-sistemas-y-comunicaciones/tema-01.md#34-discos-y-sistemas-de-archivos) permite identificar el dispositivo y comprobar su sistema de archivos. Inicialización, eliminación de particiones y formateo pueden destruir datos; requieren identificar dispositivo, permisos y copias.
 
 ### 5.7. Almacenamiento local y compartido
 

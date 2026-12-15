@@ -579,15 +579,9 @@ La NTI de Digitalización de documentos fija una resolución mínima de **200 p�
 
 ### 6.3. Intermediación de datos y política de firma
 
-La NTI de Protocolos de intermediación de datos regula el intercambio de información entre organismos mediante plataformas de intermediación. SCSP (Sustitución de Certificados en Soporte Papel) proporciona especificaciones comunes para el intercambio de datos estructurados en XML, con información común del intercambio y datos específicos del servicio. La PID aplica este modelo para facilitar las consultas administrativas.
+La NTI de Protocolos de intermediación de datos regula el intercambio de información entre organismos mediante plataformas de intermediación. El [servicio común de intermediación y las especificaciones SCSP](tema-09.md#62-scsp-y-servicios-de-verificación-y-consulta) aplican este esquema a las consultas administrativas.
 
-| Formato de firma electrónica | Característica |
-| --- | --- |
-| XAdES | Extensión de firma basada en XML. |
-| CAdES | Perfil de firma avanzada basado en Cryptographic Message Syntax (CMS), con representación binaria. |
-| PAdES | Firma integrada en documentos PDF. |
-
-Una política de firma establece condiciones de creación, validación y conservación de firmas, incluyendo algoritmos, formatos y referencias temporales. Los perfiles concretos dependen de la política aplicable; los formatos no determinan por sí solos que una firma sea cualificada.
+Una política de firma establece las condiciones de creación, validación y conservación de las firmas. Incluye algoritmos, perfiles de formato y referencias temporales. Los [formatos de firma y los requisitos de reconocimiento](tema-06.md#45-formatos-técnicos-y-reconocimiento) se aplican según la política y la normativa correspondiente.
 
 ### 6.4. SICRES y el intercambio registral
 

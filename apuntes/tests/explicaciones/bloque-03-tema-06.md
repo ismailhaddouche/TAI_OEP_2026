@@ -24,7 +24,7 @@ El estilo `document` lleva al cuerpo SOAP elementos de documento. El uso `litera
 
 ## Pregunta 6 · D
 
-Object Management Group mantiene BPMN, la notación para representar procesos y colaboraciones entre participantes. [OMG, BPMN](https://www.omg.org/spec/BPMN/) · [Bloque III, tema 6, § 4.2](../../bloque-03-desarrollo-de-sistemas/tema-06.md#42-orquestación-y-coreografía).
+En contract-first se define primero la interfaz que compartirán los equipos. En code-first, la descripción se obtiene a partir de la implementación. [Bloque III, tema 6, § 5.1](../../bloque-03-desarrollo-de-sistemas/tema-06.md#51-tecnologías-y-contratos).
 
 ## Pregunta 7 · D
 
@@ -120,11 +120,11 @@ At-least-once garantiza al menos una entrega dentro de las condiciones del siste
 
 ## Pregunta 30 · D
 
-`HEAD` solicita metadatos de la representación sin recibir el cuerpo que enviaría `GET`. Su semántica es segura e idempotente. [RFC 9110, métodos HTTP](https://www.rfc-editor.org/rfc/rfc9110.html#section-9) · [Bloque III, tema 6, § 6.2](../../bloque-03-desarrollo-de-sistemas/tema-06.md#62-métodos-http).
+`Retry-After` permite comunicar cuándo conviene reintentar la solicitud, mediante una fecha HTTP o un número de segundos. [RFC 9110, § 10.2.3](https://www.rfc-editor.org/rfc/rfc9110#section-10.2.3) · [Bloque III, tema 6, § 6.4](../../bloque-03-desarrollo-de-sistemas/tema-06.md#64-cabeceras-caché-y-negociación).
 
 ## Pregunta 31 · B
 
-RFC 9111 define cuándo se pueden almacenar, reutilizar y validar respuestas en caché HTTP. La semántica de métodos y estados se recoge en el RFC 9110. [RFC 9111, caché HTTP](https://www.rfc-editor.org/rfc/rfc9111) · [Bloque III, tema 6, § 6.4](../../bloque-03-desarrollo-de-sistemas/tema-06.md#64-cabeceras-caché-y-negociación) · [Bloque III, tema 6, § 6.5](../../bloque-03-desarrollo-de-sistemas/tema-06.md#65-versiones-y-estándares).
+En cache-aside la aplicación comprueba la caché y carga desde el almacén cuando necesita rellenarla. Los demás patrones abordan consistencia de eventos o aislamiento de fallos. [Bloque III, tema 6, § 4.4](../../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia).
 
 ## Pregunta 32 · C
 
@@ -268,7 +268,7 @@ Bulkhead separa los recursos de distintos subsistemas, por ejemplo, sus grupos d
 
 ## Pregunta 67 · B
 
-Object Management Group mantiene la especificación de CORBA, que describe la interoperabilidad de objetos distribuidos y sus mecanismos de comunicación. [OMG, CORBA](https://www.omg.org/spec/CORBA/) · [Bloque III, tema 6, § 3.2](../../bloque-03-desarrollo-de-sistemas/tema-06.md#32-llamadas-remotas).
+El vencimiento del plazo informa de que el cliente no recibió el resultado a tiempo. Puede deberse a retrasos, pérdida de la solicitud o pérdida de la respuesta. [Bloque III, tema 6, § 3.2](../../bloque-03-desarrollo-de-sistemas/tema-06.md#32-llamadas-remotas).
 
 ## Pregunta 68 · C
 
@@ -324,7 +324,7 @@ Transactional Outbox escribe el evento pendiente en el mismo commit que el cambi
 
 ## Pregunta 81 · C
 
-HTTP/2 usa HPACK para comprimir los campos de cabecera. QPACK desempeña esa función para HTTP/3, cuyo transporte gestiona los flujos de manera diferente. [RFC 7541, HPACK](https://www.rfc-editor.org/rfc/rfc7541) · [Bloque III, tema 6, § 6.5](../../bloque-03-desarrollo-de-sistemas/tema-06.md#65-versiones-y-estándares).
+La interfaz uniforme permite interactuar con recursos mediante representaciones y una semántica común. En HTTP, los métodos y códigos de estado proporcionan parte de esa semántica. [Bloque III, tema 6, § 9.1](../../bloque-03-desarrollo-de-sistemas/tema-06.md#91-restricciones).
 
 ## Pregunta 82 · C
 
@@ -360,7 +360,7 @@ Un flujo Server-Sent Events se publica con `Content-Type: text/event-stream`. Co
 
 ## Pregunta 90 · B
 
-RFC 9113 especifica el formato de tramas, la gestión de conexiones y la multiplexación de HTTP/2. Los significados de métodos y códigos de estado se definen en el RFC común de semántica HTTP. [RFC 9113, HTTP/2](https://www.rfc-editor.org/rfc/rfc9113) · [Bloque III, tema 6, § 6.5](../../bloque-03-desarrollo-de-sistemas/tema-06.md#65-versiones-y-estándares).
+El identificador de correlación se conserva a través de los servicios para asociar eventos de una misma interacción. El puerto, la instancia o un código de estado no identifican por sí solos esa petición. [Bloque III, tema 6, § 11.4](../../bloque-03-desarrollo-de-sistemas/tema-06.md#114-escalado-y-observabilidad).
 
 ## Pregunta 91 · C
 

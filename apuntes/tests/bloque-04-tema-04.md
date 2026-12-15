@@ -333,12 +333,12 @@
 - c) USM
 - d) VACM
 
-**48.** Dos equipos deben negociar automáticamente la agregación de varios enlaces físicos. El protocolo empleado para esa negociación es:
+**48.** Dos enlaces físicos entre conmutadores Cisco IOS deberían formar un único EtherChannel. ¿Qué comando resume los grupos de agregación e indica qué interfaces participan en ellos?
 
-- a) LACP
-- b) 802.1X
-- c) LLDP
-- d) STP
+- a) `show etherchannel summary`.
+- b) `show interfaces trunk`.
+- c) `show spanning-tree`.
+- d) `show mac address-table`.
 
 **49.** ¿Qué modelo controla el acceso a objetos SNMP mediante vistas de la MIB?
 
@@ -690,12 +690,12 @@
 - c) CMIP.
 - d) RMON2.
 
-**99.** ¿Cuántos bits ocupa PCP en una etiqueta VLAN IEEE 802.1Q?
+**99.** En un conmutador Cisco IOS, un enlace entre dos switches debería quedar operativo como troncal. ¿Qué comando muestra la VLAN nativa y las VLAN permitidas en los enlaces troncales?
 
-- a) 6.
-- b) 16.
-- c) 12.
-- d) 3.
+- a) `show vlan brief`.
+- b) `show mac address-table`.
+- c) `show interfaces status`.
+- d) `show interfaces trunk`.
 
 **100.** ¿Qué puerto TCP utiliza habitualmente SMB directamente sobre TCP/IP?
 

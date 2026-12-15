@@ -235,12 +235,12 @@
 - c) Acceder al primer elemento con un índice válido.
 - d) Obtener iteradores para recorrer sus elementos.
 
-**34.** ¿Qué algoritmo de ordenación utiliza un pivote para dividir el conjunto de elementos?
+**34.** En Java se inicializa `int cuenta = 0;`. Después se ejecuta `for (int i = 0; i < 3; i++) for (int j = 0; j < 2; j++) cuenta++;`. ¿Qué valor queda en `cuenta`?
 
-- a) Burbuja
-- b) Inserción directa
-- c) Quicksort
-- d) Merge sort
+- a) 5.
+- b) 4.
+- c) 6.
+- d) 3.
 
 **35.** En C++17 se necesita almacenar enteros en un contenedor estándar de tamaño dinámico, con acceso aleatorio y almacenamiento contiguo. Indique la cabecera que lo declara.
 
@@ -431,12 +431,12 @@
 - c) `native`
 - d) `static`
 
-**62.** Una función recursiva vuelve a recibir argumentos para los que ya calculó el resultado. Se guardan esas soluciones para no resolver de nuevo el mismo subproblema. Esta técnica se denomina:
+**62.** Una función recursiva calcula el máximo común divisor mediante `mcd(a,b) = mcd(b,a % b)` mientras `b` es distinto de cero. ¿Qué llamada sigue a `mcd(30,18)`?
 
-- a) Enlace estático
-- b) Sombreado
-- c) Memoización
-- d) Sondeo lineal
+- a) `mcd(18,6)`.
+- b) `mcd(12,18)`.
+- c) `mcd(18,12)`.
+- d) `mcd(30,12)`.
 
 **63.** ¿Qué paquete de Java contiene Arrays, Collections y Scanner?
 

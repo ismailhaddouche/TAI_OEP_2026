@@ -360,7 +360,7 @@ WCAG 2.1 partía de 78 criterios. Al añadir nueve y eliminar el 4.1.1, WCAG 2.2
 
 ## Pregunta 90 · D
 
-El diseño universal incorpora desde el principio las necesidades de personas diversas. Aspira a que entornos, productos y servicios sean utilizables por el mayor número de personas posible. [Convención de Naciones Unidas, art. 2](https://www.boe.es/buscar/doc.php?id=BOE-A-2008-6963) · [Bloque III, tema 8, § 1.1](../../bloque-03-desarrollo-de-sistemas/tema-08.md#11-conceptos-fundamentales) · [Bloque III, tema 8, § 1.2](../../bloque-03-desarrollo-de-sistemas/tema-08.md#12-barreras-y-principios-del-diseño-universal).
+El criterio 3.2.6 exige un orden relativo coherente para los mecanismos de ayuda que se repiten en un conjunto de páginas. [W3C, WCAG 2.2, criterio 3.2.6](https://www.w3.org/TR/WCAG22/#consistent-help) · [Bloque III, tema 8, § 3.3](../../bloque-03-desarrollo-de-sistemas/tema-08.md#33-novedades-de-wcag-22).
 
 ## Pregunta 91 · C
 

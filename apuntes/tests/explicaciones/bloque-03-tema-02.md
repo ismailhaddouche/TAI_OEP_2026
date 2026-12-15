@@ -136,7 +136,7 @@ El tamaño de `std::array` forma parte de su tipo y se fija en la declaración. 
 
 ## Pregunta 34 · C
 
-Quicksort toma un pivote y particiona la secuencia en función de su comparación con los demás elementos. Las particiones se ordenan con el mismo procedimiento. [Bloque III, tema 2, § 8.8.3](../../bloque-03-desarrollo-de-sistemas/tema-02.md#883-ordenación-por-mezcla-y-rápida).
+Las tres iteraciones exteriores ejecutan dos veces el cuerpo interior. El incremento se realiza seis veces. [Bloque III, tema 2, § 5.7](../../bloque-03-desarrollo-de-sistemas/tema-02.md#57-bucles-anidados).
 
 ## Pregunta 35 · A
 
@@ -248,7 +248,7 @@ Un miembro declarado `static` pertenece a la clase. Su acceso no requiere una in
 
 ## Pregunta 62 · C
 
-La memoización guarda el resultado asociado a cada argumento o estado. Cuando reaparece ese estado, la función reutiliza el valor almacenado. [Bloque III, tema 2, § 7.4](../../bloque-03-desarrollo-de-sistemas/tema-02.md#74-fibonacci-y-recursividad-múltiple).
+El primer argumento pasa a ser el divisor, 18. El segundo es el resto de dividir 30 entre 18, que vale 12. [Bloque III, tema 2, § 7.5](../../bloque-03-desarrollo-de-sistemas/tema-02.md#75-ejemplo-de-reducción-máximo-común-divisor).
 
 ## Pregunta 63 · C
 

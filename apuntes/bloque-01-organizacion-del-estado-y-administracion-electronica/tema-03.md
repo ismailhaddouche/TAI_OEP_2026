@@ -499,7 +499,7 @@ Las Cámaras quedan convocadas automáticamente si están fuera del período de 
 | Decretos-leyes (art. 86 CE) | El Consejo de Ministros aprueba el real decreto-ley. | El Congreso convalida o deroga en **30 días desde su promulgación**. Dentro de ese plazo, las Cortes pueden tramitarlo como proyecto de ley por urgencia. |
 | Referéndum consultivo (art. 92 CE y art. 6 LO 2/1980) | El presidente propone al Rey la convocatoria. | El Congreso autoriza previamente por **mayoría absoluta**. |
 | Tratados internacionales (arts. 93–96 CE) | El Consejo de Ministros acuerda la negociación, firma y, en su caso, aplicación provisional. | **Ley orgánica** si atribuyen a una organización internacional el ejercicio de competencias constitucionales. Autorización previa de las Cortes en los supuestos del art. 94.1 e información inmediata en los demás. |
-| Medidas ante una comunidad autónoma (art. 155 CE) | El Gobierno requiere a su presidente y, si el requerimiento se desatiende, solicita autorización para las medidas necesarias. | El Senado autoriza por **mayoría absoluta**. |
+| Medidas ante una comunidad autónoma (art. 155 CE) | El Gobierno formula el requerimiento previo y, si se desatiende, solicita autorización para las medidas necesarias. | La [autorización corresponde al Senado](tema-02.md#3-el-senado). |
 
 ### 5.6. Responsabilidad penal (art. 102 CE)
 

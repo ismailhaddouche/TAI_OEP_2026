@@ -320,7 +320,7 @@ El valor numérico más bajo indica el MX preferido. Los de valor más alto perm
 
 ## Pregunta 80 · C
 
-Una saga encadena transacciones locales. Si falla el pago, una transacción de compensación libera la reserva de stock que ya se había confirmado. [Microsoft Azure, patrón Saga](https://learn.microsoft.com/en-us/azure/architecture/patterns/saga) · [Bloque IV, tema 3, § 5.3](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#53-datos-y-transacciones-distribuidas).
+`maxSurge` acota las réplicas adicionales durante una actualización gradual. `maxUnavailable` limita cuántas pueden faltar respecto al objetivo de disponibilidad. [Kubernetes, RollingUpdate](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/#rolling-update-deployment) · [Bloque IV, tema 3, § 4.3](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#43-acceso-y-escalado).
 
 ## Pregunta 81 · A
 
@@ -328,7 +328,7 @@ Deployment gestiona ReplicaSets y despliega cambios declarativos sobre sus Pods.
 
 ## Pregunta 82 · B
 
-Bulkhead separa recursos, como conexiones o capacidad de ejecución, entre componentes. Si una parte se satura, el resto puede seguir disponiendo de sus propios recursos. [Microsoft Azure, patrón Bulkhead](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead) · [Bloque IV, tema 3, § 5.4](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#54-resiliencia-y-escalabilidad).
+El entorno anterior puede volver a recibir tráfico de inmediato mientras se investiga el fallo. Se aprovecha la separación que proporciona blue-green. [Bloque IV, tema 3, § 5.5](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#55-despliegue-observabilidad-y-seguridad).
 
 ## Pregunta 83 · B
 

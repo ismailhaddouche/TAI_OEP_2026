@@ -80,7 +80,7 @@ El Reglamento de Mercados Digitales regula a los guardianes de acceso y fija obl
 
 ## Pregunta 20 · C
 
-El nodo eIDAS facilita que el servicio de un Estado miembro reconozca un medio notificado por otro Estado. La interoperabilidad permite intercambiar la información necesaria para autenticar a la persona. [Art. 6 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822) · [Art. 12 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822) · [Bloque I, tema 6, § 3.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#32-reglamento-eidas).
+El artículo 27.1.c exige información previa sobre los medios técnicos para detectar y corregir errores al introducir datos. [Ley 34/2002, art. 27.1.c](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a27) · [Bloque I, tema 6, § 2.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#24-contratación-electrónica-arts-2329).
 
 ## Pregunta 21 · B
 
@@ -244,7 +244,7 @@ RETECH apoya proyectos de especialización tecnológica y cooperación entre ter
 
 ## Pregunta 61 · D
 
-La tarjeta es un factor de posesión y el PIN, de conocimiento. La combinación emplea dos categorías distintas de autenticación. [Bloque I, tema 6, § 3.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#31-conceptos).
+El artículo 28.1.b admite un medio equivalente si la confirmación se da al completar el procedimiento y el destinatario puede archivarla. [Ley 34/2002, art. 28.1.b](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a28) · [Bloque I, tema 6, § 2.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#24-contratación-electrónica-arts-2329).
 
 ## Pregunta 62 · A
 

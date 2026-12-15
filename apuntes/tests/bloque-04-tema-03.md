@@ -557,12 +557,12 @@
 - c) La de valor numérico menor.
 - d) La del registro publicado más recientemente.
 
-**80.** En una compra, el servicio de inventario confirma la reserva de stock. Si después falla el pago, se libera la reserva mediante otra transacción local. ¿Qué patrón coordina esos pasos?
+**80.** En un Deployment de Kubernetes con estrategia RollingUpdate, ¿qué parámetro controla cuántos Pods adicionales pueden crearse por encima del número de réplicas deseado durante la actualización?
 
-- a) Rate Limiting.
-- b) 2PL.
-- c) Saga.
-- d) Cache Aside.
+- a) `maxUnavailable`.
+- b) `minReadySeconds`.
+- c) `maxSurge`.
+- d) `revisionHistoryLimit`.
 
 **81.** ¿Qué recurso administra ReplicaSets y actualizaciones declarativas de cargas normalmente sin estado?
 
@@ -571,12 +571,12 @@
 - c) Job
 - d) Service
 
-**82.** ¿Qué patrón limita la propagación de fallos aislando conjuntos de recursos entre componentes?
+**82.** En un despliegue blue-green se detecta un fallo minutos después de conmutar el tráfico al entorno nuevo. El entorno anterior se conserva operativo y el cambio no afectó al esquema de datos. ¿Cómo puede restablecerse con mayor rapidez la versión anterior?
 
-- a) Circuit Breaker.
-- b) Bulkhead.
-- c) Service Discovery.
-- d) Retry.
+- a) Eliminar los dos entornos y volver a desplegar la versión anterior.
+- b) Reencaminar el tráfico hacia el entorno anterior.
+- c) Aumentar las réplicas de la nueva versión mientras se sustituye el entorno anterior.
+- d) Reducir las réplicas del entorno anterior y volver a reiniciar el nuevo.
 
 **83.** ¿Qué comando IMAP selecciona un buzón en modo de solo lectura?
 

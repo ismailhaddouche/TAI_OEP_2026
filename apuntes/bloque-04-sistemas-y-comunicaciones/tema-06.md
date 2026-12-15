@@ -223,7 +223,7 @@ ETD o DTE (Data Terminal Equipment): origina o consume datos. ETCD o DCE (Data C
 | Punto de acceso | Conexión de estaciones inalámbricas con una red de distribución. | Principalmente 2 |
 | Gateway | Interconexión o traducción entre sistemas; significado dependiente del contexto. | Variable |
 
-Amplificador: aumenta señal y ruido. Repetidor: regenera símbolos. Hub: dominio de colisión compartido; switch: separa colisiones y utiliza MAC; router: separa dominios de difusión.
+Un amplificador incrementa la potencia de la señal y del ruido. Un repetidor regenera los símbolos. Los [equipos de interconexión de redes locales](tema-10.md#61-dispositivos) distinguen el medio compartido del concentrador, la conmutación por direcciones MAC y el encaminamiento entre redes.
 
 ## 5. Redes de comunicaciones
 

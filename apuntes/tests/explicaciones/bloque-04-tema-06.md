@@ -280,7 +280,7 @@ La celda ATM tiene longitud fija de 53 octetos. Cinco octetos corresponden a la 
 
 ## Pregunta 70 · C
 
-El hub es un repetidor multipuerto que reproduce la señal recibida en los demás puertos. Los equipos que lo comparten forman un solo dominio de colisión. [Bloque IV, tema 6, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#42-equipos-de-interconexión).
+TDM intercala las señales en intervalos de tiempo. El receptor recupera cada una atendiendo a su posición en la trama. [Bloque IV, tema 6, § 3.4](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#34-multiplexación-y-acceso-múltiple).
 
 ## Pregunta 71 · A
 
@@ -324,7 +324,7 @@ APC (Angled Physical Contact) designa un pulido de contacto angulado. El ángulo
 
 ## Pregunta 81 · B
 
-CRC (Cyclic Redundancy Check) calcula un resto mediante división polinómica sobre los bits. El receptor verifica ese valor para detectar alteraciones accidentales de la trama. [Bloque IV, tema 6, § 3.5](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#35-detección-y-corrección-de-errores).
+ARQ recupera la transmisión mediante reenvíos. CRC y paridad detectan errores, mientras que FEC añade redundancia para corregir ciertos errores sin retransmitir. [Bloque IV, tema 6, § 3.5](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#35-detección-y-corrección-de-errores).
 
 ## Pregunta 82 · C
 

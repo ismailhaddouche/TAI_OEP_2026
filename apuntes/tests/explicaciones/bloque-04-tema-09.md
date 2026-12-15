@@ -284,7 +284,7 @@ El Policy Engine evalúa la solicitud conforme a la política y toma la decisió
 
 ## Pregunta 71 · D
 
-La contraseña aporta un factor de conocimiento y la llave física aporta un factor de posesión. La combinación cubre dos categorías de autenticación diferentes. [Bloque IV, tema 9, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#31-requisitos-y-arquitectura).
+WebAuthn vincula la credencial al servicio que la registra y el navegador media la comprobación del origen. Los códigos de un solo uso introducidos manualmente pueden retransmitirse en tiempo real antes de que caduquen. [NIST SP 800-63B, resistencia al phishing](https://pages.nist.gov/800-63-4/sp800-63b.html#phishresist) · [Bloque IV, tema 9, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#31-requisitos-y-arquitectura).
 
 ## Pregunta 72 · B
 

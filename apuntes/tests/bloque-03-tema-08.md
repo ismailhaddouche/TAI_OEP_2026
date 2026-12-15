@@ -627,12 +627,12 @@
 - c) 87.
 - d) 78.
 
-**90.** ¿Qué concepto exige concebir productos y servicios utilizables por todas las personas en la mayor medida posible desde su origen?
+**90.** Un portal incluye los mismos canales de ayuda en varias páginas. El equipo quiere mantener su orden relativo para que se encuentren de forma previsible. ¿Qué criterio de WCAG 2.2 aborda específicamente esta situación?
 
-- a) Evaluación heurística.
-- b) Diseño exclusivo.
-- c) Ajuste razonable.
-- d) Diseño universal.
+- a) 3.2.3 Navegación coherente.
+- b) 3.3.2 Etiquetas o instrucciones.
+- c) 3.3.7 Entrada redundante.
+- d) 3.2.6 Ayuda coherente.
 
 **91.** Se entrega junto a una aplicación un inventario de sus componentes representado en SPDX o CycloneDX. Indique las siglas con las que se conoce ese inventario.
 

@@ -476,7 +476,7 @@ Las familias 2xx, 4xx y 5xx identifican éxito, errores de solicitud y errores d
 
 ### 6.5. Versiones y estándares
 
-Los métodos y códigos de estado de una API HTTP tienen la semántica común del RFC 9110. La gestión de caché se especifica en el RFC 9111. La versión negociada cambia el transporte de la petición, mientras que el contrato del recurso sigue siendo el mismo. HTTP/2 (RFC 9113) multiplexa intercambios sobre TCP y emplea HPACK. HTTP/3 (RFC 9114) emplea QUIC y QPACK. Las [versiones y el transporte de HTTP](../bloque-04-sistemas-y-comunicaciones/tema-08.md#51-fundamentos-y-versiones) y las [extensiones TLS, incluida ALPN](../bloque-04-sistemas-y-comunicaciones/tema-08.md#65-extensiones-relevantes), se tratan en el tema de Internet.
+Los métodos y códigos de estado conservan su semántica entre versiones de HTTP. Un servicio puede mantener el mismo contrato al cambiar el transporte utilizado por sus clientes. HTTP/3, por ejemplo, utiliza QUIC para transportar las peticiones y respuestas. La [evolución de HTTP, incluida la compresión de cabeceras](../bloque-04-sistemas-y-comunicaciones/tema-08.md#51-fundamentos-y-versiones), y las [extensiones TLS, incluida ALPN](../bloque-04-sistemas-y-comunicaciones/tema-08.md#65-extensiones-relevantes), se tratan en el tema de Internet.
 
 ## 7. SOAP
 

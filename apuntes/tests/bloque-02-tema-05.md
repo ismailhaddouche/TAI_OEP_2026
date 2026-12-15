@@ -102,12 +102,12 @@
 - c) WAL.
 - d) 2PC.
 
-**15.** Seleccione el predicado SQL que filtra las filas en las que una columna contiene un valor nulo.
+**15.** Una escritura de MongoDB modifica varios campos de un mismo documento. Aunque la colección contenga otros documentos, ¿qué garantía corresponde a esa escritura individual?
 
-- a) `= NULL`.
-- b) `<> NULL`.
-- c) `LIKE NULL`.
-- d) `IS NULL`.
+- a) Cada campo se confirma en una transacción independiente.
+- b) Se bloquean todos los documentos hasta que se confirme el cambio.
+- c) Se requiere una transacción multidocumento para modificar dos campos.
+- d) El cambio de los campos del documento es atómico.
 
 **16.** Una tabla de empleados se distribuye entre nodos según el identificador de departamento, conservando todas las columnas en cada fragmento. ¿Qué técnica se utiliza?
 
@@ -214,19 +214,19 @@
 - c) `updateOne()`.
 - d) `deleteOne()`.
 
-**31.** Dentro de una transacción, se quiere marcar un punto al que se pueda volver sin revertir todo el trabajo previo. Indique la instrucción que establece ese punto.
+**31.** Un proceso de facturación tiene tres pasos dentro de la misma transacción. Antes del último se establece un punto de retorno. Si ese último paso falla y se revierte hasta el punto, ¿qué ocurre con los dos primeros?
 
-- a) `SAVEPOINT`.
-- b) `GRANT`.
-- c) `CREATE INDEX`.
-- d) `COMMIT`.
+- a) Sus cambios permanecen en la transacción, pendientes de confirmación.
+- b) Sus cambios se confirman automáticamente al volver al punto.
+- c) Sus cambios se descartan con los del último paso.
+- d) Sus cambios pasan a una transacción nueva ya confirmada.
 
-**32.** ¿Qué instrucción corresponde al control de privilegios (DCL)?
+**32.** Varias cuentas de una aplicación necesitan los mismos permisos de lectura. Se quiere poder retirar un permiso a todo el grupo con una sola modificación. ¿Qué mecanismo del SGBD se ajusta al caso?
 
-- a) `UPDATE`.
-- b) `ALTER TABLE`.
-- c) `ROLLBACK`.
-- d) `REVOKE`.
+- a) Asignar el mismo privilegio directamente a cada cuenta.
+- b) Dar a todas las cuentas la propiedad de las tablas consultadas.
+- c) Crear una copia independiente de la tabla para cada cuenta.
+- d) Asignar privilegios a un rol y asociar las cuentas a ese rol.
 
 **33.** Una transacción confirmada debe conservar sus cambios ante los fallos cubiertos por el mecanismo de persistencia. Indique la propiedad ACID a la que corresponde este requisito.
 
@@ -620,12 +620,12 @@
 - c) `a`, `b` y `c`.
 - d) `a`.
 
-**89.** ¿Qué práctica reduce el riesgo de inyección SQL al tratar valores aportados por usuarios?
+**89.** Una aplicación necesita un SGBD documental que almacene documentos JSON y exponga una API HTTP para operar sobre ellos. ¿Cuál de los productos propuestos corresponde a ese modelo?
 
-- a) Asignar privilegios de administrador a la aplicación.
-- b) Concatenar directamente las entradas en la consulta.
-- c) Replicar la base de datos en otro servidor.
-- d) Consultas parametrizadas correctamente utilizadas.
+- a) Apache Cassandra.
+- b) Redis.
+- c) GemStone/S.
+- d) Apache CouchDB.
 
 **90.** Con N=5 réplicas fijas, R=2 y W=3, ¿qué puede afirmarse?
 

@@ -375,12 +375,12 @@
 - c) Apodera.
 - d) NEDAES.
 
-**54.** Para saber cómo deben estructurarse los datos de un asiento que se va a intercambiar entre registros, indique el instrumento que especifica el modelo de datos.
+**54.** Una persona comunica un cambio de domicilio y quiere trasladarlo en un único trámite a los organismos públicos participantes. ¿Qué servicio se ha previsto para esa finalidad?
 
-- a) EN 301 549.
-- b) SICRES 4.0.
-- c) e-EMGDE.
-- d) SAML 2.0.
+- a) Sistema de Información Administrativa (SIA).
+- b) Servicio de Comunicación de Cambio de Domicilio (SCCD).
+- c) Sistema de Interconexión de Registros (SIR).
+- d) Directorio Común de Unidades Orgánicas y Oficinas (DIR3).
 
 **55.** ¿Qué organismo proporciona, entre otros, datos de situación de desempleo a través de servicios de intermediación?
 
@@ -669,12 +669,12 @@
 - c) DEHú.
 - d) PID.
 
-**96.** ¿Cuál de estas combinaciones constituye autenticación multifactor al utilizar categorías de factores distintas?
+**96.** Un grupo de trabajo interadministrativo necesita compartir documentos en espacios de colaboración de una plataforma abierta de la Comisión Europea. ¿Qué servicio corresponde?
 
-- a) Contraseña y PIN memorizado.
-- b) Reconocimiento facial y huella dactilar.
-- c) Contraseña y token físico que genera códigos de un solo uso.
-- d) Dos contraseñas independientes.
+- a) Corinto.
+- b) Reúnete.
+- c) CIRCABC.
+- d) Correo.gob.es.
 
 **97.** Según el artículo 9 RD 1125/2024, ¿qué órgano propone a la CETIC la declaración de medios y servicios comunes como transversales?
 
@@ -697,12 +697,12 @@
 - c) Cl@ve Firma.
 - d) VALIDe.
 
-**100.** El artículo 42 LRJSP prevé los siguientes sistemas para la firma de actuaciones administrativas automatizadas:
+**100.** Una unidad de personal quiere registrar la presencia, tramitar permisos y controlar incidencias horarias desde un servicio común. Identifique el servicio correspondiente.
 
-- a) Firma manuscrita escaneada o certificado de sede.
-- b) Huella biométrica del ciudadano o código de sesión.
-- c) Certificado de autenticación de sitio web o contraseña de usuario.
-- d) Sello electrónico o código seguro de verificación.
+- a) NEDAES.
+- b) Servinómina.
+- c) Registro Central de Personal.
+- d) TRAMA.
 
 ## 2. Solucionario
 

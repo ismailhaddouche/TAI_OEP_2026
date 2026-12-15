@@ -308,7 +308,7 @@ El índice electrónico vincula los documentos al expediente mediante sus identi
 
 ## Pregunta 77 · D
 
-SCSP reúne las especificaciones para intercambiar datos estructurados y sustituir certificados en papel. Permite consultar la información en su fuente sin volver a pedir el certificado al interesado. [NTI de protocolos de intermediación](https://www.boe.es/buscar/act.php?id=BOE-A-2012-10049) · [Bloque I, tema 8, § 6.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#63-intermediación-de-datos-y-política-de-firma).
+El artículo 26.3 dispensa de firma a los documentos electrónicos meramente informativos y exige identificar su origen. [Ley 39/2015, art. 26.3](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a26) · [Bloque I, tema 8, § 2.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#24-documentos-electrónicos-y-copias-auténticas-arts-2628-lpac).
 
 ## Pregunta 78 · A
 

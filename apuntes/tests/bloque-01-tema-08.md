@@ -536,12 +536,12 @@
 - c) Número de teléfono del interesado.
 - d) Registro de apoderamientos.
 
-**77.** Se desea sustituir certificados en papel por intercambios de datos estructurados. Identifique las especificaciones asociadas a esos intercambios.
+**77.** Una Administración publica un documento electrónico meramente informativo. Según el artículo 26.3 de la Ley 39/2015, ¿qué requisito se mantiene aunque pueda prescindirse de firma electrónica?
 
-- a) PAdES.
-- b) DIR3.
-- c) SICRES.
-- d) SCSP.
+- a) Asignar al documento número de entrada en un registro.
+- b) Autenticar el índice del expediente al que pertenece.
+- c) Emitir una copia auténtica previa a la publicación.
+- d) Identificar el origen del documento.
 
 **78.** ¿En qué anexo del RD 311/2022 se regulan las categorías de seguridad de los sistemas?
 

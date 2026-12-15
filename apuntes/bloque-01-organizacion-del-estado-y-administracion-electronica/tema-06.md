@@ -93,13 +93,13 @@ La reiteración de dos o más infracciones muy graves sancionadas firmemente en 
 
 Al acceder a un expediente, el nombre de usuario declara una identidad, la credencial la acredita y los permisos determinan si puede consultarlo.
 
-La autenticación puede utilizar factores de conocimiento (contraseña o PIN), posesión (tarjeta o dispositivo) e inherencia (biometría). La autenticación multifactor combina categorías distintas: una contraseña y un PIN son dos credenciales, pero las dos son factores de conocimiento.
+La [autenticación mediante factores de categorías distintas](tema-09.md#32-factores-y-niveles-de-autenticación) se aplica a los instrumentos de acceso electrónico.
 
 ### 3.2. Reglamento eIDAS
 
 El Reglamento (UE) 910/2014 (eIDAS) regula la identificación electrónica y los servicios de confianza. El Reglamento (UE) 2024/1183 lo modifica para establecer el marco europeo de identidad digital.
 
-El <u>nodo eIDAS</u> facilita el acceso a un servicio público en línea de otro Estado miembro con un medio de identificación del país de origen. El art. 6 exige su reconocimiento si el sistema está notificado y publicado por la Comisión, el servicio exige un nivel sustancial o alto y el medio ofrece un nivel igual o superior. El plazo máximo para reconocerlo es de **12 meses** desde la publicación del sistema. Los medios de nivel bajo pueden admitirse voluntariamente.
+El art. 6 establece el reconocimiento transfronterizo de un medio de identificación si el sistema está notificado y publicado por la Comisión, el servicio exige un nivel sustancial o alto y el medio ofrece un nivel igual o superior. El [nodo eIDAS español](tema-09.md#33-plataforma-clve) traslada ese reconocimiento a los servicios que lo integran. El plazo máximo para reconocerlo es de **12 meses** desde la publicación del sistema. Los medios de nivel bajo pueden admitirse voluntariamente.
 
 | Nivel de seguridad de la identificación (art. 8) | Garantía |
 | --- | --- |

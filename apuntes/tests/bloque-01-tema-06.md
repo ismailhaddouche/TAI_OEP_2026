@@ -137,12 +137,12 @@
 - c) Reglamento (UE) 2022/1925 (DMA).
 - d) Reglamento (UE) 910/2014 (eIDAS).
 
-**20.** Una Administración necesita admitir la identificación electrónica de una persona mediante un medio de otro Estado miembro. Señale qué función del nodo eIDAS facilita esta operación.
+**20.** Antes de que un consumidor acepte un contrato en una tienda en línea, ¿qué información concreta debe facilitar el prestador sobre la introducción de los datos, según la LSSI-CE?
 
-- a) Sustituir la autorización de acceso a cada servicio.
-- b) Expedir los certificados de firma de los prestadores nacionales.
-- c) Facilitar el reconocimiento transfronterizo de la identificación electrónica.
-- d) Actuar como repositorio único europeo de todos los expedientes.
+- a) La identidad de la entidad bancaria que procesará la liquidación.
+- b) El identificador de cada fichero que se genere durante la compra.
+- c) Los medios técnicos para identificar y corregir los errores de introducción de datos.
+- d) El plazo interno de conservación del registro de incidencias técnicas.
 
 **21.** El reconocimiento transfronterizo de sistemas nacionales de identificación notificados se establece en eIDAS:
 
@@ -424,12 +424,12 @@
 - c) Impulsar proyectos de especialización tecnológica y cooperación territorial.
 - d) Emitir certificados cualificados para todos los empleados públicos.
 
-**61.** ¿Cuál de las siguientes combinaciones utiliza dos categorías distintas de factores de autenticación?
+**61.** Un prestador celebra un contrato electrónico con un consumidor. ¿En qué condiciones puede confirmar la aceptación por un medio equivalente al empleado para contratar, en vez de enviar el acuse por correo electrónico?
 
-- a) Contraseña y PIN.
-- b) Huella dactilar y reconocimiento facial.
-- c) Contraseña y respuesta a una pregunta secreta.
-- d) Tarjeta criptográfica y PIN.
+- a) En los diez días siguientes, si el prestador conserva su registro de la aceptación.
+- b) Al entregar el bien o servicio, si el interesado puede consultar la factura.
+- c) En el momento de la oferta, si el consumidor tiene acceso a las condiciones generales.
+- d) Tan pronto como el aceptante complete el procedimiento, si puede archivar la confirmación.
 
 **62.** ¿Cuál es la multa máxima prevista con carácter general para infracciones muy graves por el artículo 19 de la Ley 6/2020?
 

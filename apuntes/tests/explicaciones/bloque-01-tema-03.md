@@ -208,7 +208,7 @@ El ministro de la Presidencia actúa como secretario del Consejo de Ministros. E
 
 ## Pregunta 52 · A
 
-Desatendido el requerimiento al presidente de la comunidad autónoma, el Gobierno necesita la aprobación por mayoría absoluta del Senado para adoptar las medidas del artículo 155. [Art. 155.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a155) · [Bloque I, tema 3, § 5.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#55-otras-decisiones-con-intervención-de-las-cámaras).
+Los miembros del Gobierno pueden solicitar que funcionarios de sus departamentos informen ante las Cámaras o sus comisiones. [Constitución Española, art. 110.2](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a110) · [Bloque I, tema 3, § 5.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#51-responsabilidad-política-y-control-ordinario-arts-108111-ce).
 
 ## Pregunta 53 · D
 

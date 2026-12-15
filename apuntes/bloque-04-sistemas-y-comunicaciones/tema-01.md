@@ -161,7 +161,7 @@ El Filesystem Hierarchy Standard (FHS) describe la organización de directorios.
 | `/tmp`, `/run` | Temporales y datos volátiles de ejecución. |
 | `/boot` | Arranque. |
 | `/dev` | Dispositivos. |
-| `/proc` | Información virtual de procesos y parámetros del núcleo. |
+| `/proc` | Consulta del estado de procesos y parámetros del núcleo mediante [procfs](../bloque-02-tecnologia-basica/tema-04.md#554-sistemas-virtuales-remotos-y-especiales). |
 | `/sys` | Dispositivos y subsistemas del núcleo. |
 | `/opt` | Software adicional. |
 | `/mnt`, `/media` | Puntos de montaje. |
@@ -334,7 +334,7 @@ Apache: `/etc/apache2/apache2.conf` (Debian) o `/etc/httpd/conf/httpd.conf` (RHE
 | Concepto | Función |
 | --- | --- |
 | XNU | Núcleo de iOS. |
-| APFS (Apple File System) | Sistema de archivos. |
+| [APFS (Apple File System)](../bloque-02-tecnologia-basica/tema-04.md#73-ios-y-ipados) | Sistema de archivos de iOS. |
 | Secure Enclave | Protección de material criptográfico. |
 | App Store / TestFlight | Distribución ordinaria / pruebas beta. |
 | MDM (Mobile Device Management) | Gestión de dispositivos, perfiles y aplicaciones. |
@@ -353,7 +353,6 @@ Finder (macOS), Apple Devices (Windows) e iTunes en entornos antiguos permiten a
 | --- | --- |
 | AOSP (Android Open Source Project) | Base abierta sobre núcleo Linux. |
 | GMS (Google Mobile Services) | Servicios de Google en dispositivos compatibles. |
-| ART (Android Runtime) | Sustituyó a Dalvik como runtime predeterminado en Android 5.0. |
 | HAL (Hardware Abstraction Layer) | Abstracción del hardware. |
 | APK (Android Package) | Paquete instalable. |
 | AAB (Android App Bundle) | Formato de publicación que genera APK adaptados. |
@@ -414,7 +413,7 @@ El inventario indica qué equipos y versiones están afectados. Antes de despleg
 | Adaptativo | Ajustar ante cambios del entorno. |
 | Perfectivo | Mejorar rendimiento y operatividad. |
 
-SMART (Self-Monitoring, Analysis and Reporting Technology) aporta indicadores de salud de discos. TRIM comunica al SSD qué bloques lógicos ya no necesita el sistema de archivos.
+SMART aporta indicadores para el mantenimiento predictivo de las unidades. En Linux, `fstrim` comunica los bloques libres de un sistema de archivos montado a un dispositivo que admite descarte. La [gestión interna de las unidades SSD](../bloque-02-tecnologia-basica/tema-02.md#53-unidades-de-estado-sólido-ssd) explica esta operación.
 
 ### 5.2. Automatización de sistemas
 
@@ -566,6 +565,7 @@ RPO (Recovery Point Objective): pérdida máxima admisible de datos expresada en
 - [Salt: documentación](https://docs.saltproject.io/).
 - [Terraform: documentación](https://developer.hashicorp.com/terraform/docs).
 - [Linux man-pages: fsck(8)](https://man7.org/linux/man-pages/man8/fsck.8.html).
+- [Linux man-pages: fstrim(8)](https://man7.org/linux/man-pages/man8/fstrim.8.html).
 - [Microsoft Learn: Windows LAPS](https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-overview).
 - [Microsoft Learn: Get-AppxPackage](https://learn.microsoft.com/en-us/powershell/module/appx/get-appxpackage).
 - [Debian: manual de apt-get](https://manpages.debian.org/stable/apt/apt-get.8.en.html).

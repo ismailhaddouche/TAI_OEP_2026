@@ -174,8 +174,8 @@
     },
     {
       "id": 35,
-      "front": "Método HTTP que recupera las cabeceras que corresponderían a GET sin incluir el cuerpo de respuesta.",
-      "back": "HEAD"
+      "front": "Cabecera de respuesta HTTP que puede indicar cuánto debe esperar un cliente antes de volver a enviar una solicitud.",
+      "back": "Retry-After"
     },
     {
       "id": 36,

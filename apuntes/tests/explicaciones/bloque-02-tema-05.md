@@ -60,7 +60,7 @@ En 2PC, el coordinador solicita primero que los participantes se preparen. Despu
 
 ## Pregunta 15 · D
 
-El predicado `IS NULL` comprueba la presencia del marcador nulo. Una comparación ordinaria con `NULL` da un resultado desconocido. [Bloque II, tema 5, § 3.2](../../bloque-02-tecnologia-basica/tema-05.md#32-claves-e-integridad).
+MongoDB garantiza la atomicidad a nivel de un solo documento. Las garantías que abarcan varios documentos requieren otros mecanismos. [Bloque II, tema 5, § 5.3](../../bloque-02-tecnologia-basica/tema-05.md#53-documentos-y-mongodb).
 
 ## Pregunta 16 · B
 
@@ -124,11 +124,11 @@ Una página sucia contiene cambios en memoria que todavía deben volcarse al alm
 
 ## Pregunta 31 · A
 
-Un `SAVEPOINT` establece un punto de recuperación dentro de la transacción activa. `ROLLBACK TO` permite deshacer el trabajo posterior a ese punto. [Bloque II, tema 5, § 6.1](../../bloque-02-tecnologia-basica/tema-05.md#61-transacciones-y-propiedades-acid).
+Un punto de retorno permite revertir parte de una transacción sin confirmar ni deshacer los cambios hechos antes de él. [Bloque II, tema 5, § 6.1](../../bloque-02-tecnologia-basica/tema-05.md#61-transacciones-y-propiedades-acid).
 
 ## Pregunta 32 · D
 
-La sentencia `REVOKE` retira un privilegio previamente concedido y pertenece al lenguaje de control de datos. [Bloque II, tema 5, § 2.3](../../bloque-02-tecnologia-basica/tema-05.md#23-lenguajes-e-interfaces).
+Un rol agrupa privilegios reutilizables. Los cambios en las concesiones del rol afectan a las cuentas que lo tienen, según las reglas del gestor. [Bloque II, tema 5, § 9](../../bloque-02-tecnologia-basica/tema-05.md#9-seguridad-y-acceso).
 
 ## Pregunta 33 · B
 
@@ -356,7 +356,7 @@ Redis numera la lista desde cero y `LRANGE` incluye el índice final. Los índic
 
 ## Pregunta 89 · D
 
-Los parámetros vinculan los datos externos como valores separados de la estructura de la sentencia. El gestor los procesa como datos de la consulta parametrizada. [Bloque II, tema 5, § 9](../../bloque-02-tecnologia-basica/tema-05.md#9-seguridad-y-acceso).
+Apache CouchDB es un gestor documental que almacena documentos JSON y proporciona una interfaz HTTP. Cassandra, Redis y GemStone/S siguen modelos distintos. [Bloque II, tema 5, § 1.3](../../bloque-02-tecnologia-basica/tema-05.md#13-tecnologías-por-modelo).
 
 ## Pregunta 90 · B
 

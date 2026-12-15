@@ -39,12 +39,12 @@
 - c) `application/merge-patch+json`
 - d) `application/json-patch+json`
 
-**6.** ¿Qué organismo mantiene BPMN?
+**6.** Dos equipos acuerdan los tipos, operaciones y errores de un servicio antes de implementar el servidor. La implementación deberá ajustarse a esa descripción. ¿Qué enfoque siguen?
 
-- a) OASIS.
-- b) IETF.
-- c) ECMA.
-- d) OMG.
+- a) Code-first.
+- b) Circuit breaker.
+- c) Descubrimiento dinámico.
+- d) Contract-first.
 
 **7.** Un cliente hace un `GET` condicional con `If-None-Match`; la etiqueta de su copia coincide con la versión actual. Indique el código con el que el servidor señala que no necesita retransmitir la representación.
 
@@ -207,19 +207,19 @@
 - c) At-most-once.
 - d) Exactly-once como ausencia de duplicados en el ámbito garantizado.
 
-**30.** Una API ofrece obtener solo las cabeceras que devolvería un GET. El cliente quiere repetir la petición sin solicitar cambios de estado. Seleccione el método que cumple ambas condiciones.
+**30.** Una API limita las peticiones y quiere indicar al cliente cuánto debe esperar antes de intentar otra solicitud. ¿Qué cabecera de respuesta puede comunicar ese plazo?
 
-- a) DELETE.
-- b) PATCH.
-- c) POST.
-- d) HEAD.
+- a) `Age`.
+- b) `ETag`.
+- c) `If-Match`.
+- d) `Retry-After`.
 
-**31.** ¿Qué RFC de la serie HTTP 9110–9114 especifica el almacenamiento en caché?
+**31.** Una aplicación busca los datos de un expediente en caché. Si la entrada falta, los lee de la base de datos, guarda el resultado en caché y lo devuelve. ¿Qué patrón sigue?
 
-- a) RFC 9114.
-- b) RFC 9111.
-- c) RFC 9110.
-- d) RFC 9113.
+- a) Transactional outbox.
+- b) Cache-aside.
+- c) Bulkhead.
+- d) Circuit breaker.
 
 **32.** ¿Cuál de las restricciones de REST tiene carácter opcional?
 
@@ -466,12 +466,12 @@
 - c) Bulkhead.
 - d) Adapter.
 
-**67.** ¿Qué organismo mantiene CORBA?
+**67.** Un cliente remoto agota el tiempo de espera al invocar un procedimiento. Sin un mecanismo adicional de confirmación, ¿qué puede concluir sobre la ejecución en el servidor?
 
-- a) OASIS.
-- b) OMG.
-- c) W3C.
-- d) IETF.
+- a) Que el servidor descartó necesariamente la solicitud antes de ejecutarla.
+- b) Que no puede determinar si el servidor llegó a ejecutar el procedimiento.
+- c) Que el servidor terminó la operación antes de que expirara la espera.
+- d) Que el servidor deshizo la operación al agotarse el tiempo en el cliente.
 
 **68.** El código de negocio define contratos para la entrada y la salida, y se conecta a HTTP o a la base de datos mediante componentes que pueden sustituirse sin modificar el dominio. Seleccione la arquitectura.
 
@@ -564,12 +564,12 @@
 - c) Event sourcing.
 - d) Transactional Outbox.
 
-**81.** El equipo encuentra una implementación con una capa binaria de HTTP sobre TCP que multiplexa flujos de HTTP/2. Identifique el mecanismo que comprime sus cabeceras.
+**81.** Un contrato REST permite acceder a recursos identificados mediante URI. ¿Qué regla de diseño concuerda con la interfaz uniforme de REST?
 
-- a) QPACK.
-- b) GZIP.
-- c) HPACK.
-- d) LZW.
+- a) Definir una sesión de servidor que recuerde todas las peticiones del cliente.
+- b) Sustituir los métodos HTTP por operaciones codificadas en un único método.
+- c) Usar métodos HTTP con su semántica y representaciones de los recursos.
+- d) Asignar una conexión persistente exclusiva a cada recurso.
 
 **82.** ¿Qué estándar OASIS se denomina Advanced Message Queuing Protocol?
 
@@ -627,12 +627,12 @@
 - c) `text/event-stream`
 - d) `application/grpc`
 
-**90.** ¿Qué RFC especifica HTTP/2?
+**90.** Un equipo quiere reunir en el buscador de registros las entradas que pertenecen a la misma petición, incluso si se generaron en servicios distintos. ¿Qué dato debe propagarse y registrarse en cada salto?
 
-- a) RFC 9000.
-- b) RFC 9113.
-- c) RFC 9112.
-- d) RFC 9114.
+- a) El número del puerto local de cada servicio.
+- b) Un identificador de correlación de la petición.
+- c) El nombre de la instancia que arrancó primero.
+- d) El código HTTP asignado a cada operación local.
 
 **91.** ¿Qué siglas identifican la utilización de hipermedia como motor del estado de la aplicación?
 

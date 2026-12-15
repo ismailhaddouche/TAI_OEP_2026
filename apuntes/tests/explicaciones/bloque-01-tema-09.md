@@ -216,7 +216,7 @@ InSide permite generar, gestionar y remitir documentos y expedientes electrónic
 
 ## Pregunta 54 · B
 
-SICRES 4.0 especifica qué datos contiene un asiento y cómo deben estructurarse para intercambiarlo. SIR es el sistema que transporta los asientos entre registros. [NTI SICRES 4.0](https://www.boe.es/buscar/act.php?id=BOE-A-2021-13749) · [Bloque I, tema 9, § 5.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#52-interconexión-de-registros-y-aplicaciones-de-registro).
+El SCCD distribuye el cambio de domicilio comunicado por el interesado a los organismos participantes. Los directorios y el sistema registral tienen otras finalidades. [Bloque I, tema 9, § 8.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#82-apoyo-a-la-tramitación-y-atención-ciudadana).
 
 ## Pregunta 55 · B
 
@@ -384,7 +384,7 @@ FIRe permite a la aplicación invocar una solución común para la firma local y
 
 ## Pregunta 96 · C
 
-La contraseña es un factor de conocimiento y el token físico es un factor de posesión. Utilizarlos juntos combina dos categorías distintas. [Bloque I, tema 9, § 3.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#32-factores-y-niveles-de-autenticación).
+CIRCABC proporciona espacios colaborativos de la Comisión Europea para compartir información, documentos y recursos. [Bloque I, tema 9, § 9.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#93-comunicación-y-colaboración-interna).
 
 ## Pregunta 97 · D
 
@@ -400,4 +400,4 @@ Cl@ve Permanente está orientada al acceso habitual y utiliza usuario y contrase
 
 ## Pregunta 100 · D
 
-El artículo 42 permite firmar una actuación automatizada mediante sello electrónico o código seguro de verificación. El CSV debe permitir comprobar la integridad del documento en la sede correspondiente. [Art. 42 Ley 40/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a42) · [Bloque I, tema 9, § 3.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#35-identificación-y-autenticación-de-las-administraciones-arts-4045-lrjsp-y-arts-1528-rd-2032021).
+TRAMA gestiona la presencia, los permisos y las incidencias horarias. NEDAES y Servinómina se ocupan de la nómina, y el RCP practica inscripciones y anotaciones administrativas. [Bloque I, tema 9, § 9.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#94-recursos-humanos-y-nóminas).

@@ -389,12 +389,12 @@
 - c) Tablas primaria y de respaldo con comprobaciones de integridad.
 - d) Ausencia de identificadores de partición.
 
-**56.** ¿Qué comando Linux muestra los dispositivos de bloques y su organización?
+**56.** Una base Thunderbolt ofrece una salida de vídeo y acceso a dispositivos de expansión con conexión PCI Express. ¿Qué dos protocolos de la lista transporta de forma nativa el enlace Thunderbolt?
 
-- a) df.
-- b) lsblk.
-- c) lsusb.
-- d) lspci.
+- a) HDMI y PCI Express.
+- b) DisplayPort y PCI Express.
+- c) DisplayPort y SATA.
+- d) HDMI y SATA.
 
 **57.** ¿Qué técnica reconoce marcas realizadas en posiciones predefinidas de formularios?
 

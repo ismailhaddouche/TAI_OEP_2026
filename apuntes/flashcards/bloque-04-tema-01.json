@@ -414,8 +414,8 @@
     },
     {
       "id": 83,
-      "front": "Sistema de archivos de Apple utilizado en versiones modernas de macOS, iOS y otros sistemas de la compañía.",
-      "back": "APFS"
+      "front": "Utilidad de Linux que solicita el descarte de bloques libres en un sistema de archivos montado que admite esa operación.",
+      "back": "fstrim"
     },
     {
       "id": 84,

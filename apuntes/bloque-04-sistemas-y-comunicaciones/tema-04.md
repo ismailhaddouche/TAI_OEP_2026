@@ -22,7 +22,7 @@ La gestión en banda (in-band) utiliza la red de producción. La gestión fuera 
 
 ### 1.2. Organización de la red
 
-VLAN (Virtual Local Area Network): dominio de difusión de capa 2. Comunicación entre VLAN: capa 3. Puerto access: una VLAN; trunk: varias VLAN, etiquetadas mediante IEEE 802.1Q.
+Una VLAN delimita un dominio de difusión de capa 2. En la gestión de un switch se asignan las VLAN a los puertos de acceso y se comprueba cuáles admite cada enlace troncal. El [etiquetado IEEE 802.1Q y la VLAN nativa](tema-10.md#71-vlan-ieee-8021q) explican cómo se identifican las tramas en el troncal.
 
 IPAM (IP Address Management): gestión centralizada de direcciones.
 
@@ -390,10 +390,10 @@ YANG modela datos de configuración y estado; Ansible automatiza configuraciones
 | --- | --- |
 | `show interfaces status` | Estado de interfaces. |
 | `show vlan brief` | VLAN y puertos. |
-| `show interfaces trunk` | Enlaces troncales. |
+| `show interfaces trunk` | Troncal, VLAN nativa y VLAN permitidas. |
 | `show mac address-table` | Tabla MAC. |
 | `show spanning-tree` | Estado de STP. |
-| `show etherchannel summary` | Agregación de enlaces. |
+| `show etherchannel summary` | Grupos de agregación, estado y puertos miembros. |
 
 Sintaxis dependiente del fabricante. Transmisión y conmutación: temas 6 y 10.
 

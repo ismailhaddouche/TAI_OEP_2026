@@ -119,7 +119,7 @@ El plan indica cómo obtener el resultado. Por ejemplo, el optimizador puede ele
 
 ### 2.3. Lenguajes e interfaces
 
-<u>SQL</u> (Structured Query Language) permite definir estructuras (DDL), consultar y modificar datos (DQL y DML), gestionar privilegios (DCL) y controlar transacciones (TCL). DQL es la denominación convencional para las consultas, que también pueden incluirse en DML. Entre las [categorías de instrucciones SQL](../bloque-03-desarrollo-de-sistemas/tema-03.md#13-categorías-de-instrucciones), `REVOKE` retira privilegios y `SAVEPOINT` marca un punto de retorno en una transacción.
+<u>SQL</u> (Structured Query Language) permite definir estructuras (DDL), consultar y modificar datos (DQL y DML), gestionar privilegios (DCL) y controlar transacciones (TCL). DQL es la denominación convencional para las consultas, que también pueden incluirse en DML. La [clasificación de instrucciones SQL](../bloque-03-desarrollo-de-sistemas/tema-03.md#13-categorías-de-instrucciones) distingue estas operaciones y desarrolla su sintaxis.
 
 **ODBC** (Open Database Connectivity) y **JDBC** (Java Database Connectivity) permiten acceder al gestor mediante un controlador. **ADO.NET** proporciona acceso a datos desde .NET. Un **pool de conexiones** reutiliza conexiones abiertas y reduce el coste de establecerlas en cada petición.
 
@@ -149,7 +149,7 @@ Una superclave identifica de forma unívoca cada tupla. Es candidata si ningún 
 | Referencial | Una referencia con valor debe apuntar a una clave existente. | `FOREIGN KEY` |
 | De dominio | Los valores respetan el tipo y el conjunto permitido. | Tipo, `NOT NULL`, `CHECK` |
 
-El gestor aplica las restricciones a las escrituras de todas las aplicaciones. Por ejemplo, un `CHECK` puede impedir que se guarden importes negativos. El significado de `NULL` y la comprobación mediante `IS NULL` o `IS NOT NULL` se desarrollan en [SQL y lógica ternaria](../bloque-03-desarrollo-de-sistemas/tema-03.md#34-null-y-lógica-ternaria). `UNIQUE` impone unicidad, con un tratamiento de los nulos que depende del gestor.
+El gestor aplica las restricciones a las escrituras de todas las aplicaciones. Por ejemplo, un `CHECK` puede impedir que se guarden importes negativos. El [tratamiento de valores ausentes en las consultas SQL](../bloque-03-desarrollo-de-sistemas/tema-03.md#34-null-y-lógica-ternaria) distingue una comparación de la comprobación de nulidad. `UNIQUE` impone unicidad, con un tratamiento de los nulos que depende del gestor.
 
 ### 3.3. Tablas y vistas
 
@@ -331,7 +331,7 @@ Una <u>transacción</u> agrupa operaciones en una unidad de trabajo. Por ejemplo
 | Aislamiento (Isolation) | Limita lo que unas transacciones observan de otras durante su ejecución. | Las lecturas de otras sesiones se rigen por el nivel de aislamiento. |
 | Durabilidad (Durability) | Los cambios confirmados sobreviven a los fallos cubiertos por el mecanismo de persistencia. | Si falla el proceso tras confirmar, se conserva la transferencia. |
 
-`COMMIT` confirma la transacción y `ROLLBACK` la revierte. `SAVEPOINT` establece un punto al que se puede volver con `ROLLBACK TO SAVEPOINT` para deshacer solo los cambios posteriores y continuar la transacción.
+Confirmar una transacción hace definitivos sus cambios. Revertirla deshace su trabajo pendiente. Volver a un punto de retorno deshace los cambios posteriores y deja los anteriores pendientes de confirmación. La [sintaxis de control de transacciones](../bloque-03-desarrollo-de-sistemas/tema-03.md#74-transacciones-y-propiedades-acid) se aplica según el gestor.
 
 ### 6.2. Anomalías y niveles de aislamiento
 

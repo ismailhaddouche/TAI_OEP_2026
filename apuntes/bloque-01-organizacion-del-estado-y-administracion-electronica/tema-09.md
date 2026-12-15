@@ -136,7 +136,7 @@ El art. 9.2 LPAC admite sistemas basados en certificados cualificados de firma o
 
 La <u>autenticación multifactor</u> combina factores de naturaleza distinta. Una contraseña y una tarjeta criptográfica cuya posesión se acredita combinan conocimiento y posesión. Una contraseña y un PIN memorizado son dos credenciales del mismo tipo.
 
-eIDAS distingue tres niveles de seguridad para los sistemas de identificación electrónica notificados: **bajo, sustancial y alto**. El nivel eIDAS expresa la confianza ofrecida por el medio de identificación. En Cl@ve, el nivel de registro depende de cómo se acreditó inicialmente la identidad.
+En Cl@ve, el nivel de registro depende de cómo se acreditó inicialmente la identidad y condiciona el acceso a determinados servicios. Los [niveles de garantía eIDAS](tema-06.md#32-reglamento-eidas) expresan la confianza que ofrece un medio de identificación notificado.
 
 ### 3.3. Plataforma Cl@ve
 
@@ -295,7 +295,7 @@ El Registro Electrónico General de la AGE (REG-AGE), regulado por la Orden PCM/
 | Sistema | Función |
 | --- | --- |
 | SIR (Sistema de Interconexión de Registros) | Intercambio electrónico de asientos registrales y documentación entre oficinas y registros integrados. |
-| SICRES 4.0 | Norma técnica que define el modelo de datos utilizado para el intercambio de asientos. |
+| [SICRES 4.0](tema-08.md#64-sicres-y-el-intercambio-registral) | Modelo de datos y mensajes de control utilizados en el intercambio por SIR. |
 | GEISER (Gestión Integrada de Servicios de Registro) | Aplicación que gestiona los asientos de entrada y salida de las oficinas y su recepción, remisión o reenvío en las unidades tramitadoras. |
 | ORVE (Oficina de Registro Virtual) | Aplicación en la nube para gestionar el libro de registro de las oficinas, digitalizar documentación e intercambiar asientos por SIR conforme a SICRES 4.0. |
 
