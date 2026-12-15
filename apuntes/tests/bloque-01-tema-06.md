@@ -151,12 +151,12 @@
 - c) Para cualquier sistema privado sin necesidad de cumplir condiciones.
 - d) Para las transacciones entre empresas, con exclusión de los servicios públicos electrónicos.
 
-**22.** Según el artículo 41 de la Ley 40/2015, la actuación administrativa automatizada se caracteriza por:
+**22.** Un prestador cualificado de servicios de confianza delega en un tercero una función necesaria para prestar el servicio. ¿Quién responde frente a terceros por el ejercicio de esa función?
 
-- a) Realizarse íntegramente por medios electrónicos sin intervención directa de un empleado público.
-- b) Consistir en una resolución emitida por un sistema de inteligencia artificial.
-- c) Requerir intervención directa de un empleado en cada operación.
-- d) No requerir determinación previa de los órganos responsables.
+- a) El prestador que delegó la función.
+- b) El supervisor que autorizó la actividad del prestador.
+- c) El titular de cada certificado afectado.
+- d) El tercero delegado, con exclusión del prestador.
 
 **23.** De las siguientes presunciones, seleccione la que el artículo 35 eIDAS atribuye al sello electrónico cualificado.
 
@@ -522,12 +522,12 @@
 - c) Más del 60 %.
 - d) Más del 70 %.
 
-**75.** Para verificar una firma digital asimétrica se utiliza normalmente:
+**75.** ¿Qué requisito de la firma electrónica avanzada permite saber si se ha alterado el contenido tras la firma?
 
-- a) La contraseña del destinatario.
-- b) La clave pública correspondiente a la clave privada con la que se firmó.
-- c) La clave privada del firmante.
-- d) La clave privada de la autoridad de certificación.
+- a) Que la identidad del firmante se compruebe por un segundo canal antes de cada firma.
+- b) Que la firma quede vinculada a los datos de modo que cualquier modificación posterior sea detectable.
+- c) Que los datos firmados se cifren con la clave pública del destinatario.
+- d) Que el documento se conserve durante toda la vigencia del certificado.
 
 **76.** Un prestador cualificado prevé cesar su actividad. ¿Con qué antelación mínima debe comunicarlo a sus clientes y al órgano de supervisión según la Ley 6/2020?
 
@@ -648,12 +648,12 @@
 - c) Tiene la misma vigencia que la tarjeta, con independencia de la fecha de renovación.
 - d) Cinco años.
 
-**93.** Una aplicación comprueba si un usuario ya autenticado puede modificar un expediente. ¿Qué proceso está realizando?
+**93.** Hay dudas sobre si se ha comprometido la clave privada asociada a un certificado electrónico. La declaración de prácticas del prestador permite suspender certificados. ¿Qué medida procede mientras se comprueba la situación?
 
-- a) Expedición de certificados.
-- b) Autorización.
-- c) Autenticación primaria.
-- d) Identificación del emisor del certificado.
+- a) Renovar la vigencia del certificado.
+- b) Suspender la vigencia del certificado.
+- c) Extinguir el certificado por caducidad.
+- d) Expedir un nuevo certificado con la misma vigencia.
 
 **94.** El artículo 9 de la Ley 39/2015 contempla como sistema de identificación electrónica:
 
@@ -669,12 +669,12 @@
 - c) En el lugar de emisión del certificado del consumidor.
 - d) En el establecimiento del prestador como lugar fijado por defecto.
 
-**96.** En la firma digital asimétrica, ¿qué clave del firmante se utiliza para generar la firma?
+**96.** Se expide un certificado cualificado de firma electrónica a una persona física. ¿Qué alternativa al nombre y los apellidos admite la Ley 6/2020 para consignar la identidad del titular?
 
-- a) La clave privada del destinatario.
-- b) La pública.
-- c) La clave pública de la autoridad de registro.
-- d) La privada.
+- a) La denominación social del prestador que emite el certificado.
+- b) Una dirección de correo electrónico consignada como titular.
+- c) El cargo que ocupa la persona en una entidad jurídica.
+- d) Un seudónimo que conste de manera inequívoca como tal.
 
 **97.** ¿Qué función cumple una autoridad de certificación (CA)?
 

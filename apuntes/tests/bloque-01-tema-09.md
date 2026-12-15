@@ -249,12 +249,12 @@
 - c) Recuperar todos los datos disponibles para incorporarlos a expedientes futuros de la misma unidad.
 - d) Bastar la autenticación del empleado cuando la consulta se realice desde la red corporativa.
 
-**36.** ¿Qué niveles de seguridad distingue eIDAS para los sistemas de identificación electrónica notificados?
+**36.** Según el artículo 11.3 del Real Decreto 203/2021, ¿qué información debe mantener actualizada una sede electrónica sobre sus órganos, centros y unidades?
 
-- a) Básico, avanzado y cualificado.
-- b) Bajo, medio, alto y extremo.
-- c) Básico, medio y avanzado.
-- d) Bajo, sustancial y alto.
+- a) El inventario de sus aplicaciones instaladas.
+- b) La relación nominal de todos sus empleados.
+- c) La asignación presupuestaria de cada ejercicio.
+- d) Los códigos de identificación vigentes.
 
 **37.** En una sede electrónica se debe informar sobre las actuaciones administrativas automatizadas de su ámbito. Indique el contenido que corresponde publicar.
 

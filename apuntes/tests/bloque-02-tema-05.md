@@ -165,12 +165,12 @@
 - c) Bag.
 - d) List como colección no ordenada.
 
-**24.** Todas las operaciones siguientes pertenecen al lenguaje DDL, EXCEPTO una. Señálela.
+**24.** Un SGBD revisa si la tabla y las columnas citadas en una consulta existen antes de elegir el plan de ejecución. ¿Qué componente realiza esa comprobación?
 
-- a) `CREATE TABLE`.
-- b) `ALTER TABLE`.
-- c) `DROP TABLE`.
-- d) `COMMIT`.
+- a) El optimizador de consultas.
+- b) El motor de ejecución.
+- c) El gestor de búferes.
+- d) El analizador de consultas.
 
 **25.** Tras un fallo se reaplican cambios registrados para reconstruir el estado confirmado. ¿Cómo se denomina esa operación de recuperación?
 
@@ -207,12 +207,12 @@
 - c) `SETEX sesion:1 60 activa`.
 - d) `SET sesion:1 activa EX 60`.
 
-**30.** El conjunto de valores admisibles para un atributo se denomina:
+**30.** En MongoDB, un filtro de actualización cumple la condición para varios documentos. ¿Qué operación actualiza como máximo uno de los documentos que satisfacen el filtro?
 
-- a) Cardinalidad.
-- b) Instancia.
-- c) Dominio.
-- d) Tupla.
+- a) `updateMany()`.
+- b) `insertOne()`.
+- c) `updateOne()`.
+- d) `deleteOne()`.
 
 **31.** Dentro de una transacción, se quiere marcar un punto al que se pueda volver sin revertir todo el trabajo previo. Indique la instrucción que establece ese punto.
 
@@ -242,19 +242,19 @@
 - c) 120 y 840.
 - d) 120 y 7.
 
-**35.** En SQL, ¿qué cláusula solicita explícitamente el orden de las filas del resultado?
+**35.** Hay una copia de lectura de la tabla de centros en cada sede. Una modificación en el servidor principal se transmite a las demás sedes para conservar esas copias. ¿Qué técnica utiliza el gestor?
 
-- a) `DISTINCT`.
-- b) `WHERE`.
-- c) `ORDER BY`.
-- d) `GROUP BY`.
+- a) Partición horizontal.
+- b) Partición vertical.
+- c) Replicación.
+- d) Normalización.
 
-**36.** En la arquitectura ANSI/SPARC, ¿qué nivel describe las representaciones particulares de los datos para cada usuario?
+**36.** Muchos documentos de MongoDB comparten un dato que se modifica con frecuencia. Se quiere actualizarlo en un solo lugar. ¿Cómo deberían representarlo los documentos que lo usan?
 
-- a) Físico.
-- b) Conceptual.
-- c) Interno.
-- d) Externo.
+- a) Mediante una copia incrustada en cada documento.
+- b) Mediante un valor predeterminado en cada documento.
+- c) Mediante un índice de texto sobre las copias del dato.
+- d) Mediante una referencia al documento común.
 
 **37.** ¿Qué comando Redis recupera el valor de un campo de un hash?
 
@@ -312,12 +312,12 @@
 - c) SPARQL.
 - d) T-SQL.
 
-**45.** Una columna SQL entera `importe` admite valores nulos y tiene la restricción `CHECK (importe >= 0)`. ¿Qué valor NO puede almacenar?
+**45.** ¿Qué mecanismo del SGBD permite rechazar importes incompatibles con una regla de la tabla aunque dos aplicaciones distintas escriban en ella?
 
-- a) `NULL`.
-- b) `0`.
-- c) `1`.
-- d) `-1`.
+- a) Una validación de formulario en la aplicación principal.
+- b) Un índice no único sobre el importe.
+- c) Un valor predeterminado para el importe.
+- d) Una restricción de comprobación en la tabla.
 
 **46.** En una colección MongoDB, `departamento` es un documento anidado y `departamento.id` es un valor numérico escalar. ¿Qué filtro selecciona los documentos cuyo identificador de departamento es 10?
 
@@ -361,12 +361,12 @@
 - c) `insertOne()`.
 - d) `deleteMany()`.
 
-**52.** Una tabla tiene dos claves candidatas, DNI e id_empleado, y se elige id_empleado como primaria. ¿Qué clase de clave es DNI?
+**52.** Un SGBD orientado a objetos necesita guardar y recuperar instancias cuando se cierra y vuelve a iniciar la aplicación. ¿Qué componente cumple esa función?
 
-- a) Compuesta.
-- b) No candidata.
-- c) Sustituta.
-- d) Alternativa.
+- a) El gestor de identidad de objetos.
+- b) El analizador de consultas.
+- c) El gestor de bloqueos.
+- d) El gestor de persistencia.
 
 **53.** Una aplicación MongoDB incrusta los datos de contacto en los documentos de sus usuarios. ¿Qué efecto NO se obtiene por el mero hecho de incrustar esos datos?
 
@@ -508,12 +508,12 @@
 - c) Actualización perdida.
 - d) Lectura no repetible.
 
-**73.** Se asigna a cada expediente un identificador generado sin significado de negocio. ¿Qué tipo de clave representa?
+**73.** Una instancia Redis debe restaurar los datos reproduciendo operaciones de escritura registradas desde su inicio o desde la reescritura del archivo. ¿Qué mecanismo de persistencia utiliza?
 
-- a) Natural.
-- b) Foránea hacia la tabla de tipos de expediente.
-- c) Artificial o sustituta.
-- d) Derivada del número de identificación del solicitante.
+- a) RDB.
+- b) TTL.
+- c) AOF.
+- d) LRU.
 
 **74.** ¿Qué caracteriza a MVCC?
 
@@ -648,12 +648,12 @@
 - c) `ZADD`.
 - d) `HSET`.
 
-**93.** ¿Qué propiedad distingue a una clave candidata de una superclave cualquiera?
+**93.** En un motor que organiza el almacenamiento mediante un árbol LSM, ¿qué estructura recibe las escrituras en memoria antes de volcarlas a ficheros ordenados?
 
-- a) Se distingue por ser la clave que el diseñador elige como primaria.
-- b) Debe estar formada por atributos numéricos.
-- c) Es mínima respecto a la identificación unívoca.
-- d) Consta de un atributo con valores únicos.
+- a) La SSTable.
+- b) El filtro de Bloom.
+- c) La Memtable.
+- d) El catálogo del motor.
 
 **94.** ¿Qué secuencia de escritura es incompatible con Write-Ahead Logging (WAL)?
 

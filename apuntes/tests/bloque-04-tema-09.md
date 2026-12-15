@@ -95,12 +95,12 @@
 - c) Confidencialidad de las tramas protegidas.
 - d) Anonimato universal en Internet.
 
-**14.** Un switch debe impedir que las respuestas DHCP procedentes de puertos no autorizados lleguen a los clientes. ¿Cuál de los siguientes controles clasifica los puertos según su confianza para aplicar esa protección?
+**14.** Una red inalámbrica ya autentica correctamente a sus clientes. Se busca proteger determinadas tramas de gestión frente a falsificación. ¿Qué mecanismo cumple esa función?
 
-- a) LLDP.
-- b) Dynamic ARP Inspection.
-- c) Spanning Tree.
-- d) DHCP snooping.
+- a) SAE.
+- b) 802.1X.
+- c) WPS.
+- d) PMF.
 
 **15.** ¿Qué vulnerabilidad divulgada en 2017 se relaciona con la reinstalación de claves en intercambios WPA/WPA2?
 
@@ -179,12 +179,12 @@
 - c) Aggressive Mode.
 - d) CREATE_CHILD_SA.
 
-**26.** ¿Qué mecanismo comprueba la confianza de los componentes de arranque conforme a una política de firmas?
+**26.** Dentro de una misma red de servidores se requiere que cada carga solo pueda comunicarse con los servicios concretos que necesita. ¿Qué enfoque aplica políticas de acceso a esa granularidad?
 
-- a) DNSSEC.
-- b) Secure Boot.
-- c) BitLocker.
-- d) NAC.
+- a) Segmentación por edificio.
+- b) Microsegmentación.
+- c) Filtrado en el enlace de Internet.
+- d) Separación de tablas de rutas por delegación.
 
 **27.** ¿Qué tecnología VPN trabaja sobre UDP en capa IP y utiliza claves públicas con un conjunto criptográfico predefinido?
 
@@ -319,12 +319,12 @@
 - c) DHCP.
 - d) LDP.
 
-**46.** ¿Qué sistema centraliza y correlaciona registros de múltiples fuentes para analizar eventos de seguridad?
+**46.** Un cortafuegos aplica la primera regla coincidente. Una regla permite HTTPS desde toda una subred y la siguiente deniega HTTPS desde uno de sus equipos. ¿Qué ocurrirá con el tráfico de ese equipo que coincida con ambas reglas?
 
-- a) SAD.
-- b) PKI.
-- c) SOAR.
-- d) SIEM.
+- a) Se denegará porque prevalece la regla con el origen más específico.
+- b) Se denegará porque las reglas de denegación tienen prioridad.
+- c) Se denegará porque dos reglas coincidentes anulan el permiso.
+- d) Se permitirá porque la primera regla aplicable concede el acceso.
 
 **47.** ¿Qué tipo de pasarela tiene como función característica intermediar conexiones a nivel de transporte, sin interpretar los mensajes en el protocolo de aplicación?
 
@@ -417,12 +417,12 @@
 - c) SELinux.
 - d) Systemd.
 
-**60.** Un colector de monitorización necesita recibir información de flujos IP mediante un protocolo normalizado. Señale el protocolo apropiado:
+**60.** En una VPN entre dos pasarelas, la selección del tráfico que debe cifrarse se hace mediante selectores de origen y destino, sin enviar los paquetes a una interfaz de túnel asociada a una ruta. ¿Qué configuración describe el caso?
 
-- a) TACACS+.
-- b) L2TP.
-- c) IPFIX.
-- d) RFB.
+- a) VPN basada en rutas.
+- b) VPN host-to-host.
+- c) VPN basada en políticas.
+- d) VPN de acceso remoto de usuario.
 
 **61.** ¿Qué publicación del NIST describe la arquitectura Zero Trust?
 
@@ -529,12 +529,12 @@
 - c) 802.1Q.
 - d) 802.1AB.
 
-**76.** ¿Qué mecanismo de conmutación verifica asociaciones IPv4-MAC de confianza para proteger frente a ARP poisoning?
+**76.** Un administrador necesita acceder por RDP a varios equipos internos sin publicar el puerto RDP de cada uno en Internet. ¿Qué componente intermedia específicamente esas sesiones según una política de acceso?
 
-- a) DHCP relay.
-- b) Link Aggregation.
-- c) Dynamic ARP Inspection.
-- d) Port mirroring.
+- a) Un proxy HTTP de salida.
+- b) Un servidor de nombres autoritativo.
+- c) Una pasarela de Escritorio remoto.
+- d) Un servidor de archivos de la red interna.
 
 **77.** ¿Qué mecanismo de autenticación utiliza WPA3-Personal?
 
@@ -606,12 +606,12 @@
 - c) IKE_AUTH.
 - d) Main Mode.
 
-**87.** El equipo quiere coordinar y automatizar procedimientos de respuesta autorizados, no limitarse a centralizar eventos. Esta función corresponde a:
+**87.** Se confirma que un puesto comprometido intenta comunicarse con otros equipos de la red. ¿Qué actuación corresponde a la fase de contención inmediata?
 
-- a) SNMP.
-- b) MDM.
-- c) SOAR.
-- d) SIEM.
+- a) Reinstalar el puesto para eliminar la causa de la infección.
+- b) Volver a integrar el puesto cuando se compruebe su funcionamiento.
+- c) Aislar el puesto de la red conservando las evidencias.
+- d) Revisar el procedimiento tras el cierre de la incidencia.
 
 **88.** ¿Qué herramienta de análisis de tráfico permite examinar protocolos mediante capturas autorizadas de paquetes?
 

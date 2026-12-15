@@ -204,7 +204,7 @@ RAML significa RESTful API Modeling Language. Permite describir recursos, métod
 
 ## Pregunta 51 · C
 
-HTTP/3 utiliza QPACK para comprimir campos de cabecera. Su diseño tiene en cuenta que los flujos QUIC pueden progresar y recibir datos de forma independiente. [RFC 9204, QPACK](https://www.rfc-editor.org/rfc/rfc9204) · [Bloque III, tema 6, § 6.5](../../bloque-03-desarrollo-de-sistemas/tema-06.md#65-versiones-y-estándares).
+El backoff aumenta la espera entre reintentos. Un tiempo de espera fijo por llamada limita su duración, pero no introduce una separación creciente entre intentos. [Bloque III, tema 6, § 4.4](../../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia).
 
 ## Pregunta 52 · A
 
@@ -216,7 +216,7 @@ DTO significa objeto de transferencia de datos. Agrupa los datos que necesitan v
 
 ## Pregunta 54 · B
 
-ALPN permite acordar el protocolo de aplicación durante el establecimiento de TLS. El cliente anuncia los protocolos que admite y el servidor selecciona uno apropiado. [RFC 7301, ALPN](https://www.rfc-editor.org/rfc/rfc7301) · [Bloque III, tema 6, § 6.5](../../bloque-03-desarrollo-de-sistemas/tema-06.md#65-versiones-y-estándares) · [Bloque III, tema 6, § 11.1](../../bloque-03-desarrollo-de-sistemas/tema-06.md#111-identidad-autorización-y-transporte).
+La respuesta de ejecución de GraphQL puede incluir `data` con los datos que pudieron resolverse y `errors` con los errores de ejecución. [Especificación GraphQL, formato de respuesta](https://spec.graphql.org/September2025/#sec-Response-Format) · [Bloque III, tema 6, § 10.2](../../bloque-03-desarrollo-de-sistemas/tema-06.md#102-graphql).
 
 ## Pregunta 55 · C
 
@@ -288,7 +288,7 @@ Repository expone al dominio operaciones para recuperar y guardar entidades medi
 
 ## Pregunta 72 · A
 
-`@Consumes` declara los tipos de medio que acepta un recurso o método de Jakarta REST en el contenido de la petición. `@Produces` describe los que puede emitir en la respuesta. [Jakarta REST 3.1](https://jakarta.ee/specifications/restful-ws/3.1/jakarta-restful-ws-spec-3.1) · [Bloque III, tema 6, § 8.2](../../bloque-03-desarrollo-de-sistemas/tema-06.md#82-implementación-y-generación) · [Bloque III, tema 6, § 9.3](../../bloque-03-desarrollo-de-sistemas/tema-06.md#93-descripción-e-implementación).
+Problem Details define `application/problem+json` para describir errores de forma estructurada. El código de estado HTTP sigue formando parte de la respuesta. [RFC 9457, § 3](https://www.rfc-editor.org/rfc/rfc9457#section-3) · [Bloque III, tema 6, § 9.2](../../bloque-03-desarrollo-de-sistemas/tema-06.md#92-operaciones-parches-y-errores).
 
 ## Pregunta 73 · B
 
@@ -368,7 +368,7 @@ HATEOAS designa el uso de hipermedia como motor del estado de la aplicación. El
 
 ## Pregunta 92 · A
 
-RFC 9110 define la semántica que comparten las distintas versiones de HTTP. HTTP/2 y HTTP/3 cambian el transporte y el encuadre, manteniendo el significado de métodos y códigos. [RFC 9110, semántica HTTP](https://www.rfc-editor.org/rfc/rfc9110.html) · [Bloque III, tema 6, § 6.2](../../bloque-03-desarrollo-de-sistemas/tema-06.md#62-métodos-http) · [Bloque III, tema 6, § 6.3](../../bloque-03-desarrollo-de-sistemas/tema-06.md#63-códigos-de-estado) · [Bloque III, tema 6, § 6.5](../../bloque-03-desarrollo-de-sistemas/tema-06.md#65-versiones-y-estándares).
+El despliegue separado permite escalar el servicio que soporta más carga sin aumentar el número de instancias de los demás. [Bloque III, tema 6, § 4.3](../../bloque-03-desarrollo-de-sistemas/tema-06.md#43-monolito-y-microservicios).
 
 ## Pregunta 93 · B
 

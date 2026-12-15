@@ -158,12 +158,12 @@
 - c) BitLocker.
 - d) FileVault.
 
-**23.** ¿Qué real decreto transpone al ordenamiento español la Directiva (UE) 2016/2102?
+**23.** Una búsqueda actualiza en pantalla el número de resultados y debe comunicarlo a quienes usan lector de pantalla sin mover el foco. ¿Qué atributo o rol cumple esa finalidad?
 
-- a) Real Decreto 1494/2007.
-- b) Real Decreto 1112/2018.
-- c) Real Decreto 193/2023.
-- d) Real Decreto 311/2022.
+- a) `aria-describedby`.
+- b) `role="status"`.
+- c) `aria-expanded`.
+- d) `tabindex="0"`.
 
 **24.** Un equipo necesita un catálogo para clasificar clases de debilidades de software y hardware, no un registro de vulnerabilidades concretas. Indique el catálogo adecuado.
 
@@ -375,12 +375,12 @@
 - c) Conocimiento.
 - d) Localización.
 
-**54.** ¿Qué artículo del RGPD regula específicamente la protección de datos desde el diseño y por defecto?
+**54.** La aplicación consulta un servicio de autorización para aprobar solicitudes. Si el servicio no responde, ¿qué comportamiento aplica el principio de fallo seguro?
 
-- a) Artículo 35.
-- b) Artículo 32.
-- c) Artículo 25.
-- d) Artículo 30.
+- a) Aprobar la solicitud y comprobar los permisos cuando se recupere el servicio.
+- b) Reutilizar la última autorización registrada para otro solicitante.
+- c) Denegar la aprobación mientras no pueda verificarse la autorización.
+- d) Aprobar las peticiones procedentes de la red interna mientras dure el fallo.
 
 **55.** ¿Qué lector de pantalla integra Apple en macOS e iOS?
 
@@ -508,12 +508,12 @@
 - c) UEM.
 - d) JIT.
 
-**73.** ¿Qué dimensiones forman la tríada CIA de seguridad de la información?
+**73.** Se pierden los datos de trabajo de un puesto cuando falla su disco. Para volver a utilizarlos sin conservar continuamente un segundo disco sincronizado, ¿qué medida debe haberse preparado y probado?
 
-- a) Control, integridad y auditoría.
-- b) Cifrado, identidad y autorización.
-- c) Confidencialidad, identidad y autenticación.
-- d) Confidencialidad, integridad y disponibilidad.
+- a) El cifrado del disco con las claves almacenadas fuera del puesto.
+- b) Una lista de control de acceso para los directorios de trabajo.
+- c) La firma digital de los archivos utilizados en el puesto.
+- d) La restauración de copias de seguridad de los datos de trabajo.
 
 **74.** ¿Qué lector de pantalla para Windows es libre y de código abierto?
 

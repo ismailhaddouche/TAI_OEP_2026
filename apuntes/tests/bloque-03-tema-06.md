@@ -354,12 +354,12 @@
 - c) BPEL.
 - d) WADL.
 
-**51.** Un cliente utiliza la versión de HTTP que funciona sobre QUIC. ¿Qué mecanismo de compresión de cabeceras deben admitir el cliente y el servidor?
+**51.** Un servicio reintenta una operación que ha fallado temporalmente. Se desea que cada intento espere más que el anterior para aliviar la carga sobre la dependencia. ¿Qué estrategia aplica?
 
-- a) DEFLATE.
-- b) Brotli.
-- c) QPACK.
-- d) HPACK.
+- a) Tiempo de espera fijo por llamada.
+- b) Aislamiento por grupos de recursos.
+- c) Reintento con backoff.
+- d) Reintento inmediato en cada fallo.
 
 **52.** ¿Qué siglas identifican un objeto destinado principalmente a transferir datos entre componentes?
 
@@ -375,12 +375,12 @@
 - c) Fault.
 - d) Header.
 
-**54.** ¿Qué mecanismo permite negociar un protocolo de aplicación durante el establecimiento de TLS?
+**54.** Una consulta GraphQL puede devolver algunos campos aunque se haya producido un error al resolver otro. ¿En qué miembros de la respuesta se comunican conjuntamente los resultados parciales y el error?
 
-- a) OCSP.
-- b) ALPN.
-- c) ARP.
-- d) SNI.
+- a) `data` y `schema`.
+- b) `data` y `errors`.
+- c) `result` y `errorCode`.
+- d) `extensions` y `operationName`.
 
 **55.** Al invocar un servicio gRPC, el cliente quiere fijar el instante límite hasta el que está dispuesto a esperar la respuesta. ¿Qué mecanismo expresa ese límite por llamada?
 
@@ -501,12 +501,12 @@
 - c) View Helper.
 - d) Repository.
 
-**72.** Una operación Jakarta REST admite contenidos de petición de un tipo de medio concreto. La anotación que permite declarar los tipos aceptados es:
+**72.** Una API REST envía errores mediante un objeto con campos `type`, `title`, `status` y `detail`. ¿Qué tipo de medio identifica este formato en JSON?
 
-- a) `@Consumes`
-- b) `@PathParam`
-- c) `@Produces`
-- d) `@HeaderParam`
+- a) `application/problem+json`.
+- b) `application/json-patch+json`.
+- c) `application/merge-patch+json`.
+- d) `application/schema+json`.
 
 **73.** ¿Qué marco de autorización delegada se define originalmente en RFC 6749?
 
@@ -641,12 +641,12 @@
 - c) HATEOAS.
 - d) WADL.
 
-**92.** Un servicio utiliza HTTP/2 en producción y HTTP/3 en pruebas. La interpretación de los métodos y los códigos de estado no cambia. Señale el RFC que define esa semántica común.
+**92.** En una arquitectura de microservicios, solo el servicio de búsqueda necesita más capacidad. ¿Qué cambio aprovecha directamente su independencia de despliegue?
 
-- a) RFC 9110.
-- b) RFC 9111.
-- c) RFC 9114.
-- d) RFC 9112.
+- a) Añadir instancias del servicio de búsqueda.
+- b) Añadir una réplica completa de todos los servicios.
+- c) Aumentar los recursos de la base de datos de todos los servicios.
+- d) Trasladar la lógica de búsqueda a todos los consumidores.
 
 **93.** ¿Qué elemento de WSDL 2.0 sustituye funcionalmente a portType de WSDL 1.1?
 

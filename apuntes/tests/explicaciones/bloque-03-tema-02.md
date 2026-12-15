@@ -36,7 +36,7 @@ En Java, `long` es un entero de 64 bits con signo. Su extremo positivo es 2⁶³
 
 ## Pregunta 9 · D
 
-Los valores 1 y 100 son los extremos admitidos. Los valores 0, 2, 99 y 101 comprueban las posiciones inmediatamente adyacentes a cada límite. [Bloque III, tema 2, § 10.3](../../bloque-03-desarrollo-de-sistemas/tema-02.md#103-corrección-pruebas-y-complejidad).
+Un centinela señala el fin de los datos y se comprueba antes de incorporarlos al cálculo. El acumulador guarda la suma de los valores válidos. [Bloque III, tema 2, § 5.6](../../bloque-03-desarrollo-de-sistemas/tema-02.md#56-contadores-acumuladores-centinelas-y-banderas).
 
 ## Pregunta 10 · C
 

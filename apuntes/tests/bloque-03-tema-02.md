@@ -60,12 +60,12 @@
 - c) 2⁶³.
 - d) 0.
 
-**9.** Una validación acepta enteros desde 1 hasta 100. Un test prueba los valores 0, 1, 2, 99, 100 y 101. Indique la técnica aplicada.
+**9.** Un programa lee números en orden. Debe sumar los valores hasta encontrar `-1`, que señala el final de los datos y queda fuera de la suma. ¿Qué papel cumple `-1`?
 
-- a) Análisis de mutaciones
-- b) Prueba de carga
-- c) Prueba de recuperación
-- d) Análisis de valores límite
+- a) Contador de iteraciones.
+- b) Acumulador parcial.
+- c) Valor inicial de la suma.
+- d) Valor centinela.
 
 **10.** Dos unidades se han compilado en archivos objeto separados. Una contiene una llamada a una función definida en la otra. La herramienta que combina los módulos y resuelve ese símbolo externo es:
 

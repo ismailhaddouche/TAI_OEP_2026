@@ -36,7 +36,7 @@ Windows PowerShell 5.1 es la edición basada en .NET Framework y distribuida con
 
 ## Pregunta 9 · C
 
-iOS utiliza el núcleo XNU, que forma parte de Darwin. Se describe como híbrido porque integra componentes de Mach y BSD junto con otros subsistemas. [Apple, código fuente de XNU](https://github.com/apple-oss-distributions/xnu) · [Bloque IV, tema 1, § 4.1](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#41-ios).
+El arranque limpio permite aislar conflictos reduciendo servicios ajenos a Microsoft y aplicaciones de inicio. El modo seguro carga un conjunto reducido de servicios y controladores. [Microsoft Support, arranque limpio](https://support.microsoft.com/en-us/topic/how-to-perform-a-clean-boot-in-windows-da2f9573-6eec-00ad-2f8a-a97a1807f3dd) · [Bloque IV, tema 1, § 6.1](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#61-windows).
 
 ## Pregunta 10 · A
 
@@ -232,7 +232,7 @@ Ansible ejecuta tareas definidas en playbooks YAML desde un nodo de control. En 
 
 ## Pregunta 58 · A
 
-Secure Boot verifica si las imágenes UEFI satisfacen la política de confianza configurada antes de ejecutarlas. Usa los datos de autorización de la plataforma, como claves y firmas. [UEFI Forum, Secure Boot](https://uefi.org/specs/UEFI/2.11/32_Secure_Boot_and_Driver_Signing.html) · [Bloque IV, tema 1, § 2.1](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#21-arranque-instalación-y-despliegue) · [Bloque IV, tema 1, § 6.1](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#61-windows).
+Cuando la fuente de reparación de SFC está dañada, primero se repara el almacén de componentes con DISM. Después, SFC puede verificar y reparar los archivos protegidos. [Bloque IV, tema 1, § 6.1](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#61-windows).
 
 ## Pregunta 59 · D
 
@@ -328,7 +328,7 @@ Una operación idempotente logra el estado deseado y, al repetirse sobre ese mis
 
 ## Pregunta 82 · C
 
-El orden general es local, sitio, dominio y unidad organizativa. Si hay unidades organizativas anidadas, las directivas se procesan desde la superior hacia la que contiene al objeto, salvo reglas especiales. [Microsoft Learn, procesamiento de directivas de grupo](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing) · [Bloque IV, tema 1, § 2.3](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#23-identidad-permisos-y-registro).
+Las pruebas posteriores comprueban que los servicios y aplicaciones siguen funcionando tras la actualización. El resultado del instalador acredita la instalación, pero no la continuidad del servicio. [Bloque IV, tema 1, § 5.1](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#51-actualizaciones-y-mantenimiento).
 
 ## Pregunta 83 · A
 
@@ -356,7 +356,7 @@ PnPUtil administra paquetes de controladores Plug and Play del almacén de Windo
 
 ## Pregunta 89 · C
 
-`/etc/shadow` conserva la información protegida de las contraseñas locales y sus plazos de caducidad. La ficha general de cada cuenta se mantiene en `/etc/passwd`. [Manual de shadow](https://man7.org/linux/man-pages/man5/shadow.5.html) · [Bloque IV, tema 1, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#32-usuarios-y-permisos).
+La opción `-u` desbloquea la contraseña de la cuenta eliminando la marca añadida por el bloqueo. `-l` bloquea, `-S` muestra el estado y `-e` fuerza la caducidad. [Bloque IV, tema 1, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#32-usuarios-y-permisos).
 
 ## Pregunta 90 · A
 
@@ -368,7 +368,7 @@ PnPUtil administra paquetes de controladores Plug and Play del almacén de Windo
 
 ## Pregunta 92 · D
 
-`Get-ADUser` es el cmdlet del módulo ActiveDirectory para consultar objetos de usuario de AD DS. Devuelve sus propiedades conforme a los permisos de la cuenta que realiza la consulta. [Microsoft Learn, Get-ADUser](https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-aduser) · [Bloque IV, tema 1, § 2.3](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#23-identidad-permisos-y-registro) · [Bloque IV, tema 1, § 2.4](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#24-cmd-y-powershell).
+`xfs_repair` repara sistemas de archivos XFS. `xfs_growfs` amplía su capacidad y las otras utilidades se emplean con sistemas de la familia ext. [Bloque IV, tema 1, § 6.2](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#62-linux-y-móviles).
 
 ## Pregunta 93 · D
 
@@ -384,7 +384,7 @@ DNF es el gestor de alto nivel utilizado habitualmente en RHEL 9. Resuelve depen
 
 ## Pregunta 96 · C
 
-`Where-Object` conserva los objetos que satisfacen una condición. Sirve, por ejemplo, para filtrar los objetos devueltos por otro cmdlet según una propiedad. [Microsoft Learn, Where-Object](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/where-object) · [Bloque IV, tema 1, § 2.4](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#24-cmd-y-powershell).
+El desplazamiento `-1` selecciona el arranque anterior entre los conservados. El valor cero selecciona el actual y `-r` cambia el orden de presentación. [Manual de systemd, journalctl](https://www.freedesktop.org/software/systemd/man/latest/journalctl.html) · [Bloque IV, tema 1, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#33-procesos-servicios-y-registros).
 
 ## Pregunta 97 · B
 

@@ -168,7 +168,7 @@ SNI (Server Name Indication) permite al cliente señalar el nombre del servidor 
 
 ## Pregunta 42 · C
 
-Un proxy inverso recibe solicitudes dirigidas a los servidores de origen y las reenvía al servidor correspondiente. Presenta hacia los clientes un punto de entrada común. [Bloque IV, tema 8, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#42-arquitectura-de-la-web).
+La directiva `private` impide que una caché compartida almacene la respuesta. Una caché privada puede almacenarla si cumple las demás reglas. [RFC 9111, § 5.2.2.7](https://www.rfc-editor.org/rfc/rfc9111#section-5.2.2.7) · [Bloque IV, tema 8, § 5.6](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#56-caché-http).
 
 ## Pregunta 43 · B
 

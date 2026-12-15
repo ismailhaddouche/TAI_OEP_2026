@@ -193,12 +193,12 @@
 - c) 5.
 - d) 6.
 
-**28.** Según el artículo 54 de la CE, ¿Qué institución actúa como alto comisionado de las Cortes Generales para la defensa de los derechos del título I?
+**28.** Conforme al artículo 33.2 de la Constitución, ¿qué delimita el contenido de los derechos a la propiedad privada y a la herencia?
 
-- a) Consejo de Estado.
-- b) Tribunal de Cuentas.
-- c) Fiscal general del Estado.
-- d) Defensor del Pueblo.
+- a) La capacidad económica de cada titular.
+- b) La autorización administrativa de cada transmisión.
+- c) La naturaleza pública o privada del adquirente.
+- d) Su función social, de acuerdo con las leyes.
 
 **29.** Según el artículo 28.1 de la CE, señale la opción INCORRECTA:
 

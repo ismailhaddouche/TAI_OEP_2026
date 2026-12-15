@@ -92,7 +92,7 @@ LUKS define un formato de almacenamiento cifrado usado habitualmente en GNU/Linu
 
 ## Pregunta 23 · B
 
-El Real Decreto 1112/2018 transpone la Directiva (UE) 2016/2102 en España. Regula la accesibilidad de los sitios web y las aplicaciones móviles del sector público. [Real Decreto 1112/2018](https://www.boe.es/buscar/act.php?id=BOE-A-2018-12699) · [Bloque III, tema 8, § 2.2](../../bloque-03-desarrollo-de-sistemas/tema-08.md#22-real-decreto-11122018).
+El rol `status` hace que las tecnologías de apoyo anuncien cambios de estado sin trasladar el foco. Es apropiado para un aviso no urgente como el número de resultados. [W3C, WCAG 4.1.3](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html) · [Bloque III, tema 8, § 3.4](../../bloque-03-desarrollo-de-sistemas/tema-08.md#34-html-semántico-y-wai-aria).
 
 ## Pregunta 24 · B
 
@@ -216,7 +216,7 @@ Una llave criptográfica física representa un factor de posesión porque el usu
 
 ## Pregunta 54 · C
 
-El artículo 25 del RGPD regula la protección de datos desde el diseño y por defecto. Exige integrar medidas desde la determinación de los medios de tratamiento y limitar por defecto los datos a los necesarios. [Reglamento (UE) 2016/679, art. 25](https://eur-lex.europa.eu/eli/reg/2016/679/oj) · [Bloque III, tema 8, § 5.5](../../bloque-03-desarrollo-de-sistemas/tema-08.md#55-ens-y-protección-de-datos) · [Bloque III, tema 8, § 6.1](../../bloque-03-desarrollo-de-sistemas/tema-08.md#61-diseño-y-ciclo-de-vida-seguros).
+El fallo seguro mantiene la protección durante un error. En este caso, la aplicación impide que una indisponibilidad del servicio equivalga a conceder autorización. [Bloque III, tema 8, § 6.1](../../bloque-03-desarrollo-de-sistemas/tema-08.md#61-diseño-y-ciclo-de-vida-seguros).
 
 ## Pregunta 55 · A
 
@@ -292,7 +292,7 @@ Unified Endpoint Management (UEM) reúne la gestión de equipos de escritorio, p
 
 ## Pregunta 73 · D
 
-La tríada CIA reúne confidencialidad, integridad y disponibilidad. Limita la divulgación a quien está autorizado, protege los datos de cambios indebidos y garantiza su acceso cuando se necesita. [Bloque III, tema 8, § 5.1](../../bloque-03-desarrollo-de-sistemas/tema-08.md#51-dimensiones-riesgos-y-amenazas).
+La capacidad de restaurar copias recuperables protege la disponibilidad de los datos tras la avería del disco. Cifrado, permisos y firma cubren otras propiedades. [Bloque III, tema 8, § 5.3](../../bloque-03-desarrollo-de-sistemas/tema-08.md#53-confidencialidad-y-disponibilidad).
 
 ## Pregunta 74 · D
 

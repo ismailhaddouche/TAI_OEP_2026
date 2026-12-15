@@ -46,11 +46,11 @@
 - c) `MEMORY.DMP`.
 - d) `pagefile.sys`.
 
-**7.** Un script de PowerShell debe filtrar una colección por el valor de una propiedad de sus objetos. El cmdlet adecuado es:
+**7.** Desde una consola de PowerShell se quiere guardar en una variable el número de objetos de una colección, sin contar las líneas de la tabla que se muestra en pantalla. ¿Qué cmdlet proporciona ese recuento en su propiedad `Count`?
 
-- a) `Out-File`.
-- b) `Where-Object`.
-- c) `Select-Object`.
+- a) `Select-Object`.
+- b) `Measure-Object`.
+- c) `Get-Member`.
 - d) `Format-Table`.
 
 **8.** Un disco externo se utilizará para intercambiar archivos de más de 4 GiB entre Windows y macOS. Seleccione el formato con soporte nativo habitual de lectura y escritura en ambos sistemas.
@@ -312,12 +312,12 @@
 - c) `SIGKILL`.
 - d) `SIGINT`.
 
-**45.** En un sistema Debian, ¿qué comando actualiza los índices de paquetes sin actualizar por sí mismo todos los paquetes instalados?
+**45.** En un sistema Linux basado en paquetes DEB, ¿qué diferencia a APT de `dpkg` al instalar software desde un repositorio?
 
-- a) `dpkg -i`.
-- b) `apt upgrade`.
-- c) `rpm -qa`.
-- d) `apt update`.
+- a) APT registra archivos instalados, mientras que `dpkg` gestiona los repositorios remotos.
+- b) APT administra paquetes RPM y `dpkg` administra paquetes DEB.
+- c) `dpkg` descarga las dependencias y APT instala solamente los archivos ya descargados.
+- d) APT puede localizar y descargar del repositorio las dependencias necesarias.
 
 **46.** ¿Qué componente ejecuta habitualmente código DEX en versiones modernas de Android?
 
@@ -340,12 +340,12 @@
 - c) 49352.
 - d) 49552.
 
-**49.** ¿Qué archivo contiene las declaraciones de sistemas de archivos y opciones de montaje?
+**49.** Después de volver a conectar una unidad, Linux le asigna otro nombre en `/dev`. ¿Qué identificador permite seguir refiriéndose al mismo sistema de archivos sin depender del nuevo nombre?
 
-- a) `/etc/nsswitch.conf`.
-- b) `/etc/login.defs`.
-- c) `/etc/fstab`.
-- d) `/etc/hosts`.
+- a) El nombre de dispositivo de bloques original.
+- b) El número de la partición dentro de la unidad.
+- c) El UUID del sistema de archivos.
+- d) El tipo de sistema de archivos.
 
 **50.** La política de reemplazo conserva las páginas consultadas más recientemente. Con tres marcos vacíos y referencias 1, 2, 3, 1, 4 y 2, calcule los fallos de página si se aplica LRU.
 
@@ -480,12 +480,12 @@
 - c) El mutex permite que una tarea distinta de la que lo adquirió lo libere; el semáforo exige un propietario.
 - d) Los dos almacenan una cuenta de recursos disponibles, pero el semáforo no permite esperar.
 
-**69.** ¿Qué comando permite consultar las listas de control de acceso de archivos NTFS desde la consola?
+**69.** Una carpeta de NTFS tiene habilitada la herencia de permisos. ¿De dónde procede una entrada marcada como heredada en la lista de acceso de un archivo de esa carpeta?
 
-- a) `icacls`.
-- b) `tasklist`.
-- c) `netstat`.
-- d) `ipconfig`.
+- a) De la configuración de permisos de una carpeta superior.
+- b) Del identificador de seguridad del usuario que creó el archivo.
+- c) De la configuración de compresión del volumen.
+- d) De los atributos que el archivo copió de su nombre original.
 
 **70.** Varios hilos pertenecen al mismo proceso. De los recursos siguientes, indique el que es propio de cada hilo en el modelo habitual.
 
@@ -508,12 +508,12 @@
 - c) MFT.
 - d) BCD.
 
-**73.** ¿Qué raíz del Registro de Windows contiene la configuración del usuario actual?
+**73.** Cuando una aplicación guarda preferencias del usuario en el Registro de Windows, ¿qué elemento almacena el dato asociado a un nombre dentro de una clave?
 
-- a) `HKEY_CURRENT_USER`.
-- b) `HKEY_CURRENT_CONFIG`.
-- c) `HKEY_CLASSES_ROOT`.
-- d) `HKEY_LOCAL_MACHINE`.
+- a) Un valor.
+- b) Una rama raíz.
+- c) Una subclave.
+- d) Un subárbol cargado.
 
 **74.** El sistema necesita determinar qué clústeres de un volumen NTFS están asignados y cuáles están libres. Identifique la estructura que contiene esa información.
 
@@ -536,12 +536,12 @@
 - c) `%PATH%`.
 - d) `%SystemRoot%`.
 
-**77.** ¿Qué comando muestra la ocupación de inodos de los sistemas de archivos montados?
+**77.** ¿Qué estructura guarda información global de un sistema de archivos de la familia ext, como su tamaño y el tamaño de bloque?
 
-- a) `free -h`.
-- b) `df -i`.
-- c) `du -sh`.
-- d) `lsusb`.
+- a) Un inodo de archivo.
+- b) El superbloque.
+- c) Una entrada de directorio.
+- d) Un bloque de datos de usuario.
 
 **78.** Un contenedor APFS aloja dos volúmenes ordinarios sin reservas ni cuotas. Uno crece mientras el otro apenas se utiliza. ¿De dónde procede normalmente el espacio adicional?
 
@@ -557,19 +557,19 @@
 - c) Los plazos son recomendaciones sin consecuencias funcionales.
 - d) Todas las tareas se ejecutan por orden de llegada.
 
-**80.** ¿Cuál es el orden correcto de las capas de LVM desde el almacenamiento físico hasta los volúmenes lógicos?
+**80.** Se prepara una imagen de Linux que debe montar un sistema de archivos local comprimido y de solo lectura. ¿Qué formato se usa habitualmente para este fin?
 
-- a) LV, PV, VG.
-- b) VG, LV, PV.
-- c) PV, VG, LV.
-- d) PV, LV, VG.
+- a) XFS.
+- b) F2FS.
+- c) SquashFS.
+- d) JFS.
 
-**81.** ¿Qué orden permite consultar el diario del arranque actual para la unidad ejemplo.service?
+**81.** En un sistema con systemd se quiere alcanzar un estado multiusuario que no requiera iniciar un entorno gráfico. ¿Qué objetivo corresponde a ese estado?
 
-- a) `dmesg -u ejemplo.service`.
-- b) `systemctl enable ejemplo.service`.
-- c) `crontab -l ejemplo.service`.
-- d) `journalctl -b -u ejemplo.service`.
+- a) `graphical.target`.
+- b) `rescue.target`.
+- c) `reboot.target`.
+- d) `multi-user.target`.
 
 **82.** ¿Qué comando GNU grep selecciona líneas que contienen literalmente ERROR, sin distinguir mayúsculas de minúsculas?
 
@@ -585,12 +585,12 @@
 - c) Cifrar los datos de las particiones administradas por el sistema.
 - d) Evitar cualquier pérdida de escrituras pendientes.
 
-**84.** Seleccione la estructura que actúa como caché de traducciones recientes de direcciones virtuales a físicas.
+**84.** En paginación por demanda, un proceso accede a una página válida que reside en el almacenamiento y todavía no está cargada en RAM. ¿Qué debe hacer el sistema operativo para que continúe el acceso?
 
-- a) GPT.
-- b) PCB.
-- c) MFT.
-- d) TLB.
+- a) Invalidar la dirección del proceso y terminarlo.
+- b) Reemplazar la dirección lógica por el número de sector del dispositivo.
+- c) Marcar la página como presente sin cambiar el contenido de la RAM.
+- d) Cargar la página en un marco y actualizar la tabla de páginas.
 
 **85.** A y B llegan en t=0 con ráfagas de 5 y 3 unidades, respectivamente. Round Robin usa quantum 2, cola inicial A,B y coste de cambio nulo. ¿Cuándo termina B?
 
@@ -620,12 +620,12 @@
 - c) Exclusión mutua.
 - d) Espera circular.
 
-**89.** ¿Qué herramienta permite desarrollar partes nativas de aplicaciones Android en C y C++?
+**89.** En un dispositivo Android, ¿qué proporciona el cifrado basado en archivos cuando se configura la protección ligada a las credenciales del usuario?
 
-- a) ADB.
-- b) SwiftUI.
-- c) Android NDK.
-- d) Xcode.
+- a) Que el almacenamiento de cada usuario se monte como un sistema de archivos de solo lectura.
+- b) Que el aislamiento entre aplicaciones dependa de la extensión de sus archivos.
+- c) Que ciertos datos permanezcan inaccesibles hasta que el usuario desbloquee el dispositivo.
+- d) Que las aplicaciones compartan la misma clave para acceder a la memoria privada.
 
 **90.** ¿Qué directorio Linux contiene habitualmente la configuración específica del equipo?
 
@@ -655,12 +655,12 @@
 - c) Conserva el PID 432 y sustituye su imagen por la del nuevo programa.
 - d) Recibe otro PID y deja un hijo con el código original.
 
-**94.** ¿Qué componente almacena la configuración moderna de arranque de Windows?
+**94.** En el arranque de Windows, ¿qué componente carga el núcleo y los controladores necesarios para iniciar la instalación seleccionada por el gestor de arranque?
 
-- a) `NTUSER.DAT`.
-- b) `BCD`.
-- c) `SAM`.
-- d) `boot.ini en todas las versiones modernas`.
+- a) El almacén de configuración BCD.
+- b) El cargador de Windows (`winload`).
+- c) El administrador de control de servicios.
+- d) El administrador de sesiones de Windows.
 
 **95.** En Android, ¿qué base utiliza el núcleo para separar de forma predeterminada los archivos privados de dos aplicaciones instaladas que no comparten identidad?
 
@@ -669,12 +669,12 @@
 - c) Identidades asignadas a cada biblioteca cargada por las aplicaciones.
 - d) Identidades de usuario Linux distintas para cada aplicación.
 
-**96.** ¿Qué comando consulta las ACL de un archivo en Linux cuando está instalada la utilidad correspondiente?
+**96.** En Linux, un usuario que no es el dueño de un archivo coincide con una entrada ACL nominal. Si la entrada concede lectura y escritura, pero la máscara permite solo lectura, ¿qué permisos efectivos obtiene por esa entrada?
 
-- a) `getent`.
-- b) `getfacl`.
-- c) `chgrp`.
-- d) `umask`.
+- a) Lectura y escritura.
+- b) Solo lectura.
+- c) Solo escritura.
+- d) Ningún permiso.
 
 **97.** ¿Qué proceso de Windows implementa el administrador de control de servicios?
 
@@ -697,12 +697,12 @@
 - c) `dir /b`.
 - d) `dir /o`.
 
-**100.** Para examinar los eventos de aplicaciones, sistema y seguridad de un equipo Windows, seleccione la consola correspondiente.
+**100.** En un sistema de procesamiento por lotes, ¿cómo se ejecutan normalmente los trabajos una vez enviados?
 
-- a) `diskmgmt.msc`.
-- b) `taskschd.msc`.
-- c) `devmgmt.msc`.
-- d) `eventvwr.msc`.
+- a) Cada trabajo requiere que un operador confirme interactivamente sus pasos.
+- b) Cada trabajo debe atenderse en una sesión de diálogo hasta que termina.
+- c) El sistema ejecuta cada instrucción tras recibirla de una terminal remota.
+- d) Se ejecutan de forma no interactiva y sus resultados se recogen después.
 
 ## 2. Solucionario
 

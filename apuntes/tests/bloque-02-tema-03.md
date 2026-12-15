@@ -585,12 +585,12 @@
 - c) Kruskal.
 - d) Dijkstra clásico.
 
-**84.** ¿Cuál de los siguientes elementos es obligatorio para que un documento XML esté bien formado?
+**84.** Una extensión de fichero se ha modificado por error. ¿Qué elemento permite a un identificador de formatos comprobar si los bytes iniciales coinciden con un patrón propio del formato esperado?
 
-- a) Un único elemento raíz.
-- b) Un esquema XSD asociado.
-- c) Una DTD externa.
-- d) Una declaración XML con codificación UTF-16.
+- a) La firma binaria o número mágico.
+- b) El tipo MIME asignado en la transferencia.
+- c) La codificación de caracteres declarada.
+- d) La extensión escrita en el nombre.
 
 **85.** ¿Qué organización VSAM se basa en el orden de incorporación de los registros?
 

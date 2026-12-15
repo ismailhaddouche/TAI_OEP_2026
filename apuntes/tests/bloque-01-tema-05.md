@@ -536,12 +536,12 @@
 - c) Procesos penales y procedimientos administrativos sancionadores.
 - d) Todos los procesos contencioso-administrativos.
 
-**77.** La reforma constitucional de 2024 relativa a los derechos de las personas con discapacidad afecta al:
+**77.** Una persona con grado de dependencia reconocido cambia su residencia a otra comunidad autónoma. ¿Qué alcance tiene la resolución que reconoce su situación de dependencia?
 
-- a) Artículo 14.
-- b) Artículo 49.
-- c) Artículo 50.
-- d) Artículo 43.
+- a) Se limita a la comunidad autónoma que la dictó.
+- b) Tiene validez en todo el territorio del Estado.
+- c) Se limita al municipio donde se practicó la valoración.
+- d) Surte efectos en otra comunidad solo si se le vuelve a reconocer el grado.
 
 **78.** Conforme a la organización judicial introducida por la LO 1/2025, ¿qué unidades asumen las competencias especializadas de los anteriores Juzgados de Violencia sobre la Mujer?
 

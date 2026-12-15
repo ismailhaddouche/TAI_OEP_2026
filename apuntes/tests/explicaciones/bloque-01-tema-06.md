@@ -88,7 +88,7 @@ El reconocimiento obligatorio presupone un sistema notificado y publicado y el c
 
 ## Pregunta 22 · A
 
-La actuación automatizada se ejecuta íntegramente por medios electrónicos sin intervención directa de un empleado público. La Administración debe identificar los órganos responsables del sistema y a efectos de impugnación. [Art. 41.1 Ley 40/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a41) · [Bloque I, tema 6, § 6.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#63-firma-de-las-administraciones-ley-402015).
+La delegación no traslada la responsabilidad del prestador frente a terceros. La Ley 6/2020 mantiene esa responsabilidad en el prestador. [Ley 6/2020, art. 10](https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046#a10) · [Bloque I, tema 6, § 5.4.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#542-obligaciones-de-los-prestadores-arts-813).
 
 ## Pregunta 23 · D
 
@@ -300,7 +300,7 @@ La meta para las pymes exige que más del 90 % alcance al menos un nivel básico
 
 ## Pregunta 75 · B
 
-La verificación de una firma asimétrica usa la clave pública que corresponde a la clave privada empleada para crearla. Así puede comprobarse la firma sin conocer el secreto del firmante. [Bloque I, tema 6, § 4.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#41-funcionamiento-básico).
+El artículo 26.d de eIDAS exige que pueda detectarse cualquier modificación ulterior de los datos firmados. El cifrado del contenido y su plazo de conservación tienen finalidades distintas. [Reglamento eIDAS, art. 26](https://eur-lex.europa.eu/eli/reg/2014/910/oj?locale=es) · [Bloque I, tema 6, § 4.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#42-tipos-de-firma-arts-3-25-y-26-eidas).
 
 ## Pregunta 76 · C
 
@@ -372,7 +372,7 @@ Los certificados electrónicos del DNI tienen una validez de dos años. El plazo
 
 ## Pregunta 93 · B
 
-La aplicación está autorizando una operación específica. La autenticación ya comprobó la identidad del usuario y ahora se valoran sus permisos. [Bloque I, tema 6, § 3.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#31-conceptos).
+El artículo 5.2 prevé la suspensión si se duda de que se haya comprometido la clave privada y la declaración de prácticas admite esta medida. [Ley 6/2020, art. 5](https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046#a5) · [Bloque I, tema 6, § 5.4.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#541-vigencia-revocación-y-comprobación-de-identidad-arts-47).
 
 ## Pregunta 94 · D
 
@@ -384,7 +384,7 @@ Si interviene un consumidor, el contrato electrónico se presume celebrado en el
 
 ## Pregunta 96 · D
 
-La firma se genera con la clave privada del firmante. La clave pública correspondiente se utiliza después para verificarla. [Bloque I, tema 6, § 4.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#41-funcionamiento-básico).
+El artículo 6 permite consignar un seudónimo si queda identificado inequívocamente como tal. La denominación de una entidad y los atributos de representación cumplen otras funciones. [Ley 6/2020, art. 6](https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046#a6) · [Bloque I, tema 6, § 5.4.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#541-vigencia-revocación-y-comprobación-de-identidad-arts-47).
 
 ## Pregunta 97 · B
 

@@ -112,7 +112,7 @@ Dynamic ARP Inspection comprueba mensajes ARP frente a asociaciones de direccion
 
 ## Pregunta 28 · C
 
-IEEE 802.1Q especifica el etiquetado de VLAN en Ethernet. En un enlace troncal, la etiqueta identifica a qué VLAN pertenece cada trama etiquetada. [IEEE 802.1, bridges y VLAN](https://1.ieee802.org/maintenance/p802-1q-rev/) · [Bloque IV, tema 4, § 4.3](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#43-administración-de-switches).
+`Get-ADUser` recupera objetos de usuario. Para conocer la directiva de contraseña granular resultante se usa `Get-ADUserResultantPasswordPolicy`. [Microsoft Learn, Get-ADUser](https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-aduser) · [Bloque IV, tema 4, § 3.2.2](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#322-grupos-y-políticas).
 
 ## Pregunta 29 · A
 
@@ -148,7 +148,7 @@ El jitter mide la variabilidad del retardo entre paquetes. Dos flujos pueden ten
 
 ## Pregunta 37 · A
 
-El Real Instituto y Observatorio de la Armada mantiene UTC(ROA). Esa escala constituye la referencia de la hora legal española. [Armada, Sección de Hora del Observatorio](https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/cienciaobservatorio/prefLang-es/06Hora--00Hora) · [Bloque IV, tema 4, § 2.3](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#23-otros-servicios-de-infraestructura).
+El orden LSDOU procesa primero la directiva local, seguida de las de sitio, dominio y unidad organizativa. En condiciones ordinarias, la última directiva aplicable prevalece en caso de conflicto. [Bloque IV, tema 4, § 3.2.2](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#322-grupos-y-políticas).
 
 ## Pregunta 38 · B
 

@@ -60,12 +60,12 @@
 - c) `taskschd.msc`
 - d) `perfmon.msc`
 
-**9.** ¿Qué núcleo utiliza iOS?
+**9.** Un equipo Windows sufre conflictos con aplicaciones o servicios de terceros durante el inicio. Se quiere iniciar Windows manteniendo los servicios de Microsoft y desactivando de forma selectiva los demás elementos de inicio. ¿Qué procedimiento corresponde?
 
-- a) Linux
-- b) NT
-- c) XNU
-- d) FreeRTOS
+- a) Modo seguro.
+- b) Restaurar sistema.
+- c) Arranque limpio.
+- d) Restablecer este PC.
 
 **10.** Se ha diagnosticado corrupción en el almacén de componentes de la instalación de Windows en ejecución. Indique las opciones de DISM destinadas a repararlo:
 
@@ -403,12 +403,12 @@
 - c) `Get-Help`
 - d) `Get-Member`
 
-**58.** ¿Qué mecanismo UEFI comprueba la confianza de los componentes del arranque mediante firmas y claves autorizadas?
+**58.** Tras una corrupción de archivos protegidos de Windows, se comprueba que también está dañado el almacén de componentes. ¿Qué orden de reparación corresponde?
 
-- a) Secure Boot
-- b) BitLocker
-- c) UAC
-- d) EFS
+- a) Reparar el almacén con DISM y luego comprobar los archivos protegidos con SFC.
+- b) Comprobar los archivos con SFC y luego ejecutar DISM únicamente para inventariar controladores.
+- c) Comprobar el volumen con CHKDSK y luego regenerar el entorno de arranque con BCDBoot.
+- d) Reconstruir el almacén con BCDEdit y luego comprobar las aplicaciones con SFC.
 
 **59.** ¿Qué herramienta está específicamente destinada a reparar archivos protegidos del sistema de Windows?
 
@@ -571,12 +571,12 @@
 - c) `ausearch -k`
 - d) `auditctl -l`
 
-**82.** ¿Cuál es el orden habitual de procesamiento de GPO en Active Directory, sin considerar excepciones de herencia o aplicación forzada?
+**82.** Se instala un parche con éxito en el grupo piloto. Antes de ampliar el despliegue, ¿qué comprobación aporta evidencia de que los equipos siguen prestando servicio?
 
-- a) Local, unidad organizativa, dominio, sitio.
-- b) Sitio, dominio, unidad organizativa, local.
-- c) Local, sitio, dominio, unidad organizativa.
-- d) Dominio, sitio, local, unidad organizativa.
+- a) Comprobar únicamente que el instalador devolvió un código de éxito.
+- b) Verificar el número de equipos que aún no han recibido el parche.
+- c) Ejecutar pruebas funcionales de las aplicaciones y los servicios afectados.
+- d) Comparar la fecha de publicación con la del parche anterior.
 
 **83.** ¿Qué comando muestra un resumen de las directivas de grupo resultantes?
 
@@ -620,12 +620,12 @@
 - c) `Robocopy`
 - d) `BCDBoot`
 
-**89.** Se busca el archivo protegido de Linux donde se conserva información sobre contraseñas y caducidad de cuentas locales, en lugar del archivo general de cuentas. Indique la ruta:
+**89.** Una cuenta local de Linux está bloqueada solo para la autenticación por contraseña y su hash se ha conservado. ¿Qué opción de `passwd` permite reactivar la contraseña previa?
 
-- a) `/etc/fstab`
-- b) `/etc/passwd`
-- c) `/etc/shadow`
-- d) `/etc/group`
+- a) `-l`.
+- b) `-S`.
+- c) `-u`.
+- d) `-e`.
 
 **90.** ¿Qué comando systemd enumera las unidades cuyo estado es fallido?
 
@@ -641,12 +641,12 @@
 - c) `groups`
 - d) `getent passwd`
 
-**92.** ¿Qué cmdlet permite consultar una cuenta de usuario de Active Directory DS mediante el módulo ActiveDirectory?
+**92.** Se detectan inconsistencias en un sistema de archivos XFS. Ya se ha desmontado y se quiere utilizar la herramienta específica para repararlo. ¿Cuál corresponde?
 
-- a) `Get-LocalUser`
-- b) `Get-Service`
-- c) `Get-ADGroup`
-- d) `Get-ADUser`
+- a) `xfs_growfs`.
+- b) `e2fsck`.
+- c) `resize2fs`.
+- d) `xfs_repair`.
 
 **93.** Se ha editado a mano el fichero de una unidad de systemd. Para que el gestor vuelva a leer las definiciones, la orden apropiada es:
 
@@ -669,12 +669,12 @@
 - c) `lsmod`
 - d) `stat`
 
-**96.** ¿Qué cmdlet permite filtrar objetos de la canalización mediante una condición?
+**96.** En Linux con el diario de systemd configurado como persistente, un equipo acaba de reiniciarse tras una incidencia. ¿Qué opción de `journalctl` selecciona el arranque inmediatamente anterior?
 
-- a) `Export-Csv`
-- b) `Select-String`
-- c) `Where-Object`
-- d) `Format-Table`
+- a) `-b 0`.
+- b) `-b -2`.
+- c) `-b -1`.
+- d) `-r`.
 
 **97.** Durante el arranque de Linux todavía no está montada la raíz definitiva. El entorno temporal que permite localizarla y montarla se denomina:
 

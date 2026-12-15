@@ -56,7 +56,7 @@ Con el cifrado activado, MACsec protege la confidencialidad de los datos de las 
 
 ## Pregunta 14 · D
 
-DHCP snooping clasifica los puertos como confiables o no confiables conforme a una política. Los mensajes de servidor DHCP recibidos por puertos no confiables se descartan. [Cisco, DHCP snooping](https://www.cisco.com/c/en/us/support/docs/switches/catalyst-9600-series-switches/226185-understanding-dhcp-snooping-for-packets.html) · [Bloque IV, tema 9, § 2.5](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#25-segmentación-y-control-de-acceso).
+Protected Management Frames protege determinadas tramas de gestión. SAE y 802.1X intervienen en la autenticación y WPS facilita la incorporación de dispositivos. [Bloque IV, tema 9, § 2.5](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#25-segmentación-y-control-de-acceso).
 
 ## Pregunta 15 · B
 
@@ -104,7 +104,7 @@ Un falso positivo es una alerta que clasifica una actividad legítima como amena
 
 ## Pregunta 26 · B
 
-Secure Boot verifica que los componentes de arranque se ajustan a la política de confianza del firmware. La verificación utiliza firmas y listas de elementos autorizados o revocados. [UEFI Forum, Secure Boot](https://uefi.org/specs/UEFI/2.11/32_Secure_Boot_and_Driver_Signing.html) · [Bloque IV, tema 9, § 7.1](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#71-endurecimiento-del-equipo).
+La microsegmentación aplica controles por carga de trabajo o servicio. Permite limitar las comunicaciones internas incluso entre equipos del mismo segmento de red. [Bloque IV, tema 9, § 2.5](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#25-segmentación-y-control-de-acceso).
 
 ## Pregunta 27 · D
 
@@ -184,7 +184,7 @@ DLP (Data Loss Prevention) identifica datos sensibles y aplica políticas para i
 
 ## Pregunta 46 · D
 
-Un SIEM (Security Information and Event Management) centraliza y correlaciona eventos de varias fuentes. Así pueden analizarse señales de autenticación, red y equipos como parte de un mismo incidente. [Bloque IV, tema 9, § 8.1](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#81-telemetría-y-herramientas).
+El cortafuegos descrito termina la evaluación en la primera coincidencia. Para aplicar la excepción, la denegación del equipo debe preceder al permiso general. [Bloque IV, tema 9, § 2.2](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#22-cortafuegos).
 
 ## Pregunta 47 · C
 
@@ -240,7 +240,7 @@ Netfilter es la infraestructura del núcleo Linux que proporciona puntos para tr
 
 ## Pregunta 60 · C
 
-IPFIX (IP Flow Information Export) define un protocolo para exportar registros de flujos desde los dispositivos de observación a un colector. Las plantillas identifican los campos de los registros que recibe el colector. [RFC 7011](https://www.rfc-editor.org/rfc/rfc7011.html) · [Bloque IV, tema 9, § 8.1](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#81-telemetría-y-herramientas).
+La VPN basada en políticas aplica selectores para determinar qué tráfico se protege. La basada en rutas utiliza el encaminamiento por una interfaz lógica o un mecanismo equivalente. [Bloque IV, tema 9, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#42-túneles-y-encaminamiento).
 
 ## Pregunta 61 · B
 
@@ -304,7 +304,7 @@ IEEE 802.1AE define MACsec, la seguridad de tramas en la capa MAC. Incluye la pr
 
 ## Pregunta 76 · C
 
-Dynamic ARP Inspection comprueba mensajes ARP frente a asociaciones IPv4-MAC de confianza, que pueden proceder de DHCP snooping. El switch descarta los mensajes que incumplen sus comprobaciones. [Cisco, Dynamic ARP Inspection](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/sec-crypto/fhs-sisf/fhs-and-sisf-configuration-guide/dynamic-arp-inspection.html) · [Bloque IV, tema 9, § 1.2](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#12-amenazas-específicas-de-red) · [Bloque IV, tema 9, § 2.5](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#25-segmentación-y-control-de-acceso).
+La pasarela de Escritorio remoto controla el acceso a los equipos internos e intermedia las conexiones. Los equipos de destino no precisan puertos RDP expuestos directamente. [Bloque IV, tema 9, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#32-tecnologías-de-acceso-remoto).
 
 ## Pregunta 77 · B
 
@@ -348,7 +348,7 @@ SSTP (Secure Socket Tunneling Protocol) transporta tramas PPP a través de HTTPS
 
 ## Pregunta 87 · C
 
-SOAR (Security Orchestration, Automation and Response) coordina herramientas y automatiza tareas de respuesta definidas en procedimientos autorizados. Por ejemplo, puede reunir evidencias o registrar la asignación de una incidencia. [Bloque IV, tema 9, § 8.1](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#81-telemetría-y-herramientas) · [Bloque IV, tema 9, § 8.2](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#82-respuesta-a-incidentes).
+Aislar el puesto limita la propagación y ayuda a preservar evidencias. La eliminación de la causa y la vuelta al servicio pertenecen a la erradicación y la recuperación. [Bloque IV, tema 9, § 8.2](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#82-respuesta-a-incidentes).
 
 ## Pregunta 88 · B
 

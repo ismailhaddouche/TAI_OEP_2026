@@ -28,7 +28,7 @@ En FCFS, A comienza de inmediato, B espera 6 unidades y C espera las 6 de A más
 
 ## Pregunta 7 · B
 
-`Where-Object` aplica un predicado a cada objeto recibido y devuelve los que satisfacen la condición. El predicado puede evaluarse sobre las propiedades del objeto. [Microsoft Learn, Where-Object](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/where-object) · [Bloque II, tema 4, § 4.8](../../bloque-02-tecnologia-basica/tema-04.md#48-powershell).
+`Measure-Object` calcula medidas sobre los objetos recibidos y proporciona el recuento en `Count`. La representación de esos objetos en pantalla puede ocupar un número distinto de líneas. [Microsoft Learn, Measure-Object](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/measure-object) · [Bloque II, tema 4, § 4.8](../../bloque-02-tecnologia-basica/tema-04.md#48-powershell).
 
 ## Pregunta 8 · C
 
@@ -180,7 +180,7 @@ Cuando `kill` se invoca sin indicar una señal, envía `SIGTERM`. Es una solicit
 
 ## Pregunta 45 · D
 
-`apt update` descarga los índices de paquetes de los repositorios configurados. La actualización de los paquetes instalados se ordena mediante una operación de actualización separada. [Debian, manual de apt](https://manpages.debian.org/stable/apt/apt.8.en.html) · [Bloque II, tema 4, § 5.8](../../bloque-02-tecnologia-basica/tema-04.md#58-shell-y-comandos-unixlinux).
+APT trabaja con repositorios y resuelve dependencias. `dpkg` realiza las operaciones de bajo nivel sobre los paquetes DEB del sistema. [Bloque II, tema 4, § 5.8](../../bloque-02-tecnologia-basica/tema-04.md#58-shell-y-comandos-unixlinux).
 
 ## Pregunta 46 · C
 
@@ -196,7 +196,7 @@ La base física del marco 12 es 12 × 4096 = 49 152. Al sumar el desplazamiento 
 
 ## Pregunta 49 · C
 
-`/etc/fstab` contiene las declaraciones de sistemas de archivos, puntos de montaje y opciones que usa el sistema para organizar los montajes previstos. [Manual de fstab](https://man7.org/linux/man-pages/man5/fstab.5.html) · [Bloque II, tema 4, § 5.4](../../bloque-02-tecnologia-basica/tema-04.md#54-archivos-de-configuración-fundamentales) · [Bloque II, tema 4, § 5.6](../../bloque-02-tecnologia-basica/tema-04.md#56-dispositivos-particiones-y-montaje).
+El UUID está asociado al sistema de archivos. Los nombres de dispositivo pueden cambiar y el tipo de sistema de archivos puede coincidir en varias unidades. [Bloque II, tema 4, § 5.6](../../bloque-02-tecnologia-basica/tema-04.md#56-dispositivos-particiones-y-montaje).
 
 ## Pregunta 50 · B
 
@@ -276,7 +276,7 @@ Un mutex controla la entrada exclusiva y asocia la liberación a reglas de propi
 
 ## Pregunta 69 · A
 
-`icacls` permite ver y administrar las listas de control de acceso de archivos y directorios de Windows. En su invocación de consulta presenta las entradas asociadas a la ruta indicada. [Microsoft Learn, icacls](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/icacls) · [Bloque II, tema 4, § 4.5](../../bloque-02-tecnologia-basica/tema-04.md#45-registro-usuarios-y-seguridad) · [Bloque II, tema 4, § 4.7](../../bloque-02-tecnologia-basica/tema-04.md#47-consola-cmd).
+Las entradas heredadas de una lista de acceso proceden de contenedores superiores. La herencia se aplica según las reglas de propagación de las entradas. [Bloque II, tema 4, § 4.4](../../bloque-02-tecnologia-basica/tema-04.md#44-sistemas-de-archivos-de-windows).
 
 ## Pregunta 70 · C
 
@@ -292,7 +292,7 @@ La Hardware Abstraction Layer (HAL) oculta a otras partes del núcleo de Windows
 
 ## Pregunta 73 · A
 
-`HKEY_CURRENT_USER` presenta la configuración del usuario bajo cuyo contexto se accede al Registro. Es una vista de la rama correspondiente de los perfiles cargados. [Microsoft Learn, claves predefinidas del Registro](https://learn.microsoft.com/en-us/windows/win32/sysinfo/predefined-keys) · [Bloque II, tema 4, § 4.5](../../bloque-02-tecnologia-basica/tema-04.md#45-registro-usuarios-y-seguridad).
+Los valores del Registro guardan datos de configuración. Las claves y subclaves sirven para organizarlos jerárquicamente. [Bloque II, tema 4, § 4.5](../../bloque-02-tecnologia-basica/tema-04.md#45-registro-usuarios-y-seguridad).
 
 ## Pregunta 74 · D
 
@@ -308,7 +308,7 @@ La DACL contiene entradas de control de acceso que conceden o deniegan permisos 
 
 ## Pregunta 77 · B
 
-`df -i` informa del uso de inodos en sistemas de archivos montados. Muestra cifras de inodos totales, usados y disponibles. [GNU Coreutils, df](https://www.gnu.org/software/coreutils/manual/html_node/df-invocation.html) · [Bloque II, tema 4, § 5.5](../../bloque-02-tecnologia-basica/tema-04.md#55-sistemas-de-archivos-unix-y-linux) · [Bloque II, tema 4, § 5.8](../../bloque-02-tecnologia-basica/tema-04.md#58-shell-y-comandos-unixlinux).
+El superbloque contiene parámetros globales del sistema de archivos. Los inodos describen objetos individuales y las entradas de directorio relacionan nombres con ellos. [Documentación del núcleo Linux, superbloque ext4](https://docs.kernel.org/filesystems/ext4/super.html) · [Bloque II, tema 4, § 5.5](../../bloque-02-tecnologia-basica/tema-04.md#55-sistemas-de-archivos-unix-y-linux).
 
 ## Pregunta 78 · A
 
@@ -320,11 +320,11 @@ En tiempo real duro, cumplir el plazo es una condición de corrección de la tar
 
 ## Pregunta 80 · C
 
-LVM incorpora los dispositivos o particiones como volúmenes físicos (PV). Agrupa su capacidad en un grupo de volúmenes (VG) y crea de ese espacio los volúmenes lógicos (LV). [Red Hat, gestión de volúmenes lógicos](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_and_managing_logical_volumes/) · [Bloque II, tema 4, § 5.6](../../bloque-02-tecnologia-basica/tema-04.md#56-dispositivos-particiones-y-montaje).
+SquashFS permite empaquetar un sistema de archivos comprimido de solo lectura. Se utiliza habitualmente en imágenes de distribución. [Bloque II, tema 4, § 5.5.3](../../bloque-02-tecnologia-basica/tema-04.md#553-otros-sistemas-locales).
 
 ## Pregunta 81 · D
 
-`journalctl -b -u ejemplo.service` aplica dos filtros. `-b` selecciona el arranque actual y `-u` restringe los registros a la unidad indicada. [systemd, manual de journalctl](https://www.freedesktop.org/software/systemd/man/latest/journalctl.html) · [Bloque II, tema 4, § 5.2](../../bloque-02-tecnologia-basica/tema-04.md#52-arranque-y-servicios) · [Bloque II, tema 4, § 5.8](../../bloque-02-tecnologia-basica/tema-04.md#58-shell-y-comandos-unixlinux).
+El objetivo `multi-user.target` representa el funcionamiento multiusuario sin requerir el inicio gráfico. `graphical.target` añade el entorno gráfico. [Bloque II, tema 4, § 5.2](../../bloque-02-tecnologia-basica/tema-04.md#52-arranque-y-servicios).
 
 ## Pregunta 82 · D
 
@@ -336,7 +336,7 @@ El journaling registra operaciones previstas en un diario. Tras una interrupció
 
 ## Pregunta 84 · D
 
-La TLB conserva traducciones recientes de direcciones virtuales a físicas. Cuando la traducción está en esa caché se evita recorrer la tabla de páginas. [Linux Kernel, conceptos de memoria](https://docs.kernel.org/admin-guide/mm/concepts.html) · [Bloque II, tema 4, § 2.4](../../bloque-02-tecnologia-basica/tema-04.md#24-gestión-de-memoria).
+El acceso provoca un fallo de página. El sistema operativo carga la página válida y actualiza la traducción antes de reanudar el acceso. [Bloque II, tema 4, § 2.4](../../bloque-02-tecnologia-basica/tema-04.md#24-gestión-de-memoria).
 
 ## Pregunta 85 · D
 
@@ -356,7 +356,7 @@ Las condiciones de Coffman son exclusión mutua, retención y espera, ausencia d
 
 ## Pregunta 89 · C
 
-Android NDK permite compilar componentes nativos en C y C++. La aplicación puede integrar sus bibliotecas compiladas con el resto del código Android. [Android Developers, documentación del NDK](https://developer.android.com/ndk/guides) · [Bloque II, tema 4, § 7.2](../../bloque-02-tecnologia-basica/tema-04.md#72-android).
+Con el cifrado basado en archivos, los datos pueden estar protegidos por claves diferentes. Los datos protegidos por credenciales siguen inaccesibles hasta el desbloqueo del usuario. [Android Open Source Project, cifrado basado en archivos](https://source.android.com/docs/security/features/encryption/file-based) · [Bloque II, tema 4, § 7.2](../../bloque-02-tecnologia-basica/tema-04.md#72-android).
 
 ## Pregunta 90 · B
 
@@ -376,7 +376,7 @@ El código principal `R` de `ps` aplica a tareas que se están ejecutando o que 
 
 ## Pregunta 94 · B
 
-BCD significa Boot Configuration Data. Contiene las entradas y parámetros que consulta el entorno de arranque de Windows para seleccionar y cargar el sistema. [Microsoft Learn, datos de configuración de arranque](https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/bcd-boot-options-reference) · [Bloque II, tema 4, § 4.2](../../bloque-02-tecnologia-basica/tema-04.md#42-arranque-procesos-y-servicios).
+Windows Boot Manager transfiere el control al cargador de la instalación elegida. `winload` carga el núcleo y los controladores de inicio aplicables. [Bloque II, tema 4, § 4.2](../../bloque-02-tecnologia-basica/tema-04.md#42-arranque-procesos-y-servicios).
 
 ## Pregunta 95 · D
 
@@ -384,7 +384,7 @@ Por defecto, Android asigna un UID Linux propio a cada aplicación. El núcleo u
 
 ## Pregunta 96 · B
 
-`getfacl` muestra las entradas de la lista de control de acceso de un archivo o directorio de Linux, incluidas las asignadas a usuarios y grupos concretos cuando existen. [Manual de getfacl](https://man7.org/linux/man-pages/man1/getfacl.1.html) · [Bloque II, tema 4, § 5.7](../../bloque-02-tecnologia-basica/tema-04.md#57-usuarios-grupos-y-permisos) · [Bloque II, tema 4, § 5.8](../../bloque-02-tecnologia-basica/tema-04.md#58-shell-y-comandos-unixlinux).
+Los permisos efectivos de una entrada de usuario nominal están limitados por la máscara ACL. En este caso, la intersección conserva solo la lectura. [Bloque II, tema 4, § 5.7](../../bloque-02-tecnologia-basica/tema-04.md#57-usuarios-grupos-y-permisos).
 
 ## Pregunta 97 · A
 
@@ -400,4 +400,4 @@ Al dividir 16 400 entre 4096, el cociente es 4 y el resto es 16. El cociente ide
 
 ## Pregunta 100 · D
 
-`eventvwr.msc` abre el Visor de eventos. Desde esa consola se pueden examinar los registros de aplicación, sistema y seguridad, según los permisos del usuario. [Microsoft Learn, registro de eventos de Windows](https://learn.microsoft.com/en-us/windows/win32/wes/windows-event-log) · [Bloque II, tema 4, § 4.6](../../bloque-02-tecnologia-basica/tema-04.md#46-herramientas-gráficas-de-administración).
+El procesamiento por lotes agrupa trabajos para ejecutarlos sin diálogo continuo con el usuario. La interacción se concentra en el envío del trabajo y la consulta de resultados. [Bloque II, tema 4, § 1.2](../../bloque-02-tecnologia-basica/tema-04.md#12-clasificación).

@@ -305,12 +305,12 @@
 - c) Inmediato.
 - d) Indirecto.
 
-**44.** ¿Qué algoritmo utiliza DEFLATE junto con la codificación Huffman?
+**44.** Un equipo reduce automáticamente la frecuencia del procesador al superar el umbral térmico. ¿Cómo se denomina este mecanismo de protección?
 
-- a) RSA.
-- b) LZ77.
-- c) AES.
-- d) CRC-32.
+- a) Turbo boost.
+- b) Thermal throttling.
+- c) Overclocking.
+- d) Ventilación pasiva.
 
 **45.** Un fichero de 24 MB se transmite a 96 Mbit/s. Usando unidades decimales y sin contar sobrecargas ni retardos, ¿cuánto tarda la transmisión?
 

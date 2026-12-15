@@ -32,7 +32,7 @@ OCSP consulta el estado de un certificado individual mediante un respondedor que
 
 ## Pregunta 8 · C
 
-El anexo I del Esquema Nacional de Seguridad contempla cinco dimensiones. La autenticidad permite comprobar la identidad o el origen y la trazabilidad permite atribuir y reconstruir actuaciones. [Real Decreto 311/2022, anexo I](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ani) · [Bloque IV, tema 5, § 1.1](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#11-dimensiones-de-seguridad).
+Las entradas de aire se sitúan frente al suministro frío. Las salidas se orientan al pasillo caliente para separar las dos corrientes. [Bloque IV, tema 5, § 8.3](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#83-climatización-y-protección-ambiental).
 
 ## Pregunta 9 · C
 
@@ -100,7 +100,7 @@ Una sal distinta por verificador hace que una misma contraseña produzca resulta
 
 ## Pregunta 25 · C
 
-La primera publicación de TLS 1.3 fue el RFC 8446 de agosto de 2018. El RFC 9846 lo sustituyó en julio de 2026 como especificación de TLS 1.3. [RFC 8446](https://www.rfc-editor.org/rfc/rfc8446.html) · [RFC 9846](https://www.rfc-editor.org/rfc/rfc9846.html) · [Bloque IV, tema 5, § 6](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#6-protocolos-seguros).
+Se necesitan tres módulos para cubrir la carga, que representan N. El cuarto añade una unidad redundante, por lo que la configuración es N+1. [Bloque IV, tema 5, § 8.2](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#82-alimentación-eléctrica).
 
 ## Pregunta 26 · A
 

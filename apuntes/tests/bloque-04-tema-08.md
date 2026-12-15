@@ -291,12 +291,12 @@
 - c) ALPN.
 - d) SNI.
 
-**42.** Delante de los servidores de origen se instala un intermediario que acepta las peticiones dirigidas a ellos y las reenvía. Este intermediario actúa como:
+**42.** Una caché HTTP compartida recibe una respuesta que el servidor quiere reservar para el almacenamiento en la caché privada del navegador. ¿Qué directiva de respuesta comunica esa condición?
 
-- a) Proxy directo del cliente.
-- b) Servidor DHCP relay.
-- c) Proxy inverso.
-- d) Resolver DNS recursivo.
+- a) `public`.
+- b) `max-age`.
+- c) `private`.
+- d) `must-revalidate`.
 
 **43.** ¿Qué mensaje TLS 1.3 demuestra la posesión de la clave privada asociada al certificado mediante una firma del contexto del intercambio?
 

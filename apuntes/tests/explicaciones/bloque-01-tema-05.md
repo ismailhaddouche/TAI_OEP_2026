@@ -308,7 +308,7 @@ La regla de redistribución de la carga de la prueba cuando hay indicios fundado
 
 ## Pregunta 77 · B
 
-La reforma de 2024 modificó el artículo 49 de la Constitución. Su nueva redacción reconoce los derechos de las personas con discapacidad y exige condiciones reales y efectivas de libertad e igualdad. [Art. 49 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a49) · [Reforma del art. 49 CE de 2024](https://www.boe.es/buscar/doc.php?id=BOE-A-2024-3099) · [Bloque I, tema 5, § 1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#1-marco-constitucional) · [Bloque I, tema 5, § 6.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#61-derechos-y-accesibilidad).
+El reconocimiento de la situación de dependencia tiene validez estatal. El traslado puede dar lugar a la revisión del Programa Individual de Atención. [Ley 39/2006, arts. 28 y 29](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990#a28) · [Bloque I, tema 5, § 7.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#74-reconocimiento-y-programa-individual-de-atención).
 
 ## Pregunta 78 · A
 

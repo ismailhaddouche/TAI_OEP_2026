@@ -53,12 +53,12 @@
 - c) SAML.
 - d) SFTP.
 
-**8.** ¿Qué dos dimensiones añade el ENS a la tríada de confidencialidad, integridad y disponibilidad?
+**8.** En un CPD con pasillos fríos y calientes alternos, ¿qué parte de los racks debe quedar enfrentada en un pasillo frío?
 
-- a) Autorización y no repudio.
-- b) Auditabilidad y portabilidad.
-- c) Autenticidad y trazabilidad.
-- d) Privacidad y resiliencia.
+- a) Las salidas de aire de los equipos.
+- b) La entrada de una fila y la salida de la fila de enfrente.
+- c) Las entradas de aire de los equipos.
+- d) Las entradas y salidas orientadas indistintamente.
 
 **9.** Desde un equipo Windows se abre una sesión de escritorio remoto RDP con la configuración de puerto predeterminada. ¿Qué número corresponde al servicio?
 
@@ -172,12 +172,12 @@
 - c) Sustituir la función de derivación por cifrado reversible.
 - d) Mantener secreta la clave pública.
 
-**25.** ¿Qué RFC publicó por primera vez la especificación de TLS 1.3 en agosto de 2018?
+**25.** Un CPD necesita tres módulos de SAI para alimentar su carga. Tiene cuatro módulos de la misma capacidad y puede perder uno sin interrumpir el suministro. ¿Qué esquema de redundancia de módulos describe el caso?
 
-- a) RFC 5246.
-- b) RFC 4253.
-- c) RFC 8446.
-- d) RFC 4301.
+- a) N.
+- b) 2N.
+- c) N+1.
+- d) 2N+1.
 
 **26.** ¿Qué protocolo de administración Windows utiliza habitualmente WinRM?
 

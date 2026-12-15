@@ -96,7 +96,7 @@ Un Bag es una colección sin orden posicional que admite ocurrencias repetidas d
 
 ## Pregunta 24 · D
 
-`COMMIT` confirma una transacción. `CREATE TABLE`, `ALTER TABLE` y `DROP TABLE` operan sobre la definición del esquema. [Bloque II, tema 5, § 2.3](../../bloque-02-tecnologia-basica/tema-05.md#23-lenguajes-e-interfaces).
+El análisis de la consulta comprueba su estructura y resuelve referencias a objetos del esquema. La selección del plan corresponde al optimizador. [Bloque II, tema 5, § 2.2](../../bloque-02-tecnologia-basica/tema-05.md#22-procesamiento-de-consultas-y-gestión-de-datos).
 
 ## Pregunta 25 · A
 
@@ -120,7 +120,7 @@ Una página sucia contiene cambios en memoria que todavía deben volcarse al alm
 
 ## Pregunta 30 · C
 
-El dominio delimita los valores que puede tomar el atributo. [Bloque II, tema 5, § 3.1](../../bloque-02-tecnologia-basica/tema-05.md#31-modelo-relacional).
+`updateOne()` limita la actualización a un documento que coincida con el filtro. `updateMany()` actualiza todos los que coincidan. [Bloque II, tema 5, § 5.3](../../bloque-02-tecnologia-basica/tema-05.md#53-documentos-y-mongodb).
 
 ## Pregunta 31 · A
 
@@ -140,11 +140,11 @@ La cardinalidad cuenta las tuplas y el grado cuenta los atributos. La relación 
 
 ## Pregunta 35 · C
 
-La cláusula `ORDER BY` especifica el orden de las filas devueltas por la consulta. [Bloque II, tema 5, § 3.1](../../bloque-02-tecnologia-basica/tema-05.md#31-modelo-relacional).
+La replicación mantiene copias de los mismos datos en varios nodos. La partición reparte filas o atributos en fragmentos distintos. [Bloque II, tema 5, § 8.1](../../bloque-02-tecnologia-basica/tema-05.md#81-partición-replicación-y-escalabilidad).
 
 ## Pregunta 36 · D
 
-El nivel externo presenta vistas adaptadas a cada usuario o aplicación en la arquitectura de tres niveles. [Bloque II, tema 5, § 2.1](../../bloque-02-tecnologia-basica/tema-05.md#21-arquitectura-de-tres-niveles).
+Las referencias permiten que varios documentos remitan a un único documento común. Incrustar copias puede facilitar la lectura conjunta, pero obliga a mantener todas las copias al cambiar el dato. [Bloque II, tema 5, § 5.3](../../bloque-02-tecnologia-basica/tema-05.md#53-documentos-y-mongodb).
 
 ## Pregunta 37 · D
 
@@ -180,7 +180,7 @@ OQL, Object Query Language, es el lenguaje histórico de consulta del modelo ODM
 
 ## Pregunta 45 · D
 
-El predicado `importe >= 0` es falso para -1. Con `NULL` resulta desconocido y `CHECK` solo rechaza las filas en las que resulta falso. [Bloque II, tema 5, § 3.2](../../bloque-02-tecnologia-basica/tema-05.md#32-claves-e-integridad) y [Bloque III, tema 3, § 3.4](../../bloque-03-desarrollo-de-sistemas/tema-03.md#34-null-y-lógica-ternaria).
+La restricción de comprobación se evalúa en el SGBD con independencia de la aplicación que escribe. El índice y el valor predeterminado cumplen otras funciones. [Bloque II, tema 5, § 3.2](../../bloque-02-tecnologia-basica/tema-05.md#32-claves-e-integridad).
 
 ## Pregunta 46 · A
 
@@ -208,7 +208,7 @@ El método `updateOne()` actualiza como máximo un documento que satisfaga el fi
 
 ## Pregunta 52 · D
 
-DNI sigue siendo una candidata mínima y única. Al designar `id_empleado` como primaria, DNI queda como clave alternativa. [Bloque II, tema 5, § 3.2](../../bloque-02-tecnologia-basica/tema-05.md#32-claves-e-integridad).
+El gestor de persistencia se encarga de conservar los objetos entre ejecuciones y recuperarlos cuando la aplicación los necesita. [Bloque II, tema 5, § 4.2](../../bloque-02-tecnologia-basica/tema-05.md#42-componentes-y-lenguajes-de-objetos).
 
 ## Pregunta 53 · A
 
@@ -292,7 +292,7 @@ T1 lee dos veces la misma fila y obtiene valores distintos por una actualizació
 
 ## Pregunta 73 · C
 
-El identificador se genera para distinguir expedientes y carece de significado propio para el negocio. Es una clave artificial o sustituta. [Bloque II, tema 5, § 3.2](../../bloque-02-tecnologia-basica/tema-05.md#32-claves-e-integridad).
+AOF registra operaciones que Redis puede reproducir al cargar los datos. RDB guarda instantáneas y TTL y LRU están relacionados con caducidad y expulsión. [Bloque II, tema 5, § 5.2](../../bloque-02-tecnologia-basica/tema-05.md#52-clave-valor-y-redis).
 
 ## Pregunta 74 · A
 
@@ -372,7 +372,7 @@ El comando `ZADD` asigna una puntuación a un miembro nuevo o actualiza la puntu
 
 ## Pregunta 93 · C
 
-Una candidata identifica cada fila y es mínima: quitar cualquiera de sus atributos impide que siga identificando unívocamente. [Bloque II, tema 5, § 3.2](../../bloque-02-tecnologia-basica/tema-05.md#32-claves-e-integridad).
+Una Memtable agrupa en memoria las escrituras antes de su volcado. Las SSTables son los ficheros ordenados que resultan de ese proceso. [Bloque II, tema 5, § 7.3](../../bloque-02-tecnologia-basica/tema-05.md#73-árboles-lsm-y-filtro-de-bloom).
 
 ## Pregunta 94 · A
 

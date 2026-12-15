@@ -193,12 +193,12 @@
 - c) STP.
 - d) LACP.
 
-**28.** ¿Qué estándar permite transportar múltiples VLAN etiquetadas por un enlace troncal Ethernet?
+**28.** Con el módulo ActiveDirectory, una técnica necesita consultar los atributos de una cuenta de usuario del dominio a partir de su identidad. ¿Qué cmdlet consulta el objeto de usuario?
 
-- a) IEEE 802.1AB.
-- b) IEEE 802.1X.
-- c) IEEE 802.1Q.
-- d) IEEE 802.3af.
+- a) `Get-ADComputer`.
+- b) `Get-ADGroup`.
+- c) `Get-ADUser`.
+- d) `Get-ADUserResultantPasswordPolicy`.
 
 **29.** ¿Qué algoritmo de privacidad especifica RFC 3826 para SNMP USM?
 
@@ -256,12 +256,12 @@
 - c) Disponibilidad.
 - d) RTT.
 
-**37.** ¿Qué organismo mantiene la escala UTC(ROA), utilizada como base de la hora legal española?
+**37.** En Active Directory, un mismo parámetro tiene valores incompatibles en directivas local, de sitio, de dominio y de unidad organizativa. ¿En qué orden se procesan habitualmente si no hay excepciones de herencia ni vínculos forzados?
 
-- a) Real Instituto y Observatorio de la Armada.
-- b) Instituto Geográfico Nacional.
-- c) Centro Criptológico Nacional.
-- d) Instituto Nacional de Estadística.
+- a) Local, sitio, dominio, unidad organizativa.
+- b) Local, dominio, sitio, unidad organizativa.
+- c) Sitio, local, unidad organizativa, dominio.
+- d) Dominio, sitio, local, unidad organizativa.
 
 **38.** Antes de modificar el esquema de todo un bosque de Active Directory debe identificarse el rol FSMO que controla esos cambios. Indique cuál:
 

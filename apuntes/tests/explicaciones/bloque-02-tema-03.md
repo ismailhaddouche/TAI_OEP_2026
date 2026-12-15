@@ -336,7 +336,7 @@ Bellman-Ford relaja todas las aristas hasta V − 1 veces. Si posteriormente aú
 
 ## Pregunta 84 · A
 
-Un XML bien formado contiene exactamente un elemento documento. Los demás elementos aparecen anidados dentro de esa única raíz. [W3C, XML 1.0](https://www.w3.org/TR/xml/) · [Bloque II, tema 3, § 4.2](../../bloque-02-tecnologia-basica/tema-03.md#42-formatos-de-texto-y-datos-estructurados).
+El número mágico es un patrón de bytes empleado para reconocer formatos a partir del contenido. Una extensión o un tipo MIME declarado puede ser incorrecto. [Bloque II, tema 3, § 4.1](../../bloque-02-tecnologia-basica/tema-03.md#41-concepto-identificación-y-codificación).
 
 ## Pregunta 85 · D
 

@@ -176,7 +176,7 @@ En el modo inmediato, la propia instrucción contiene el valor literal del opera
 
 ## Pregunta 44 · B
 
-DEFLATE combina referencias LZ77 a secuencias ya aparecidas con codificación Huffman. Las referencias compactan repeticiones y Huffman representa los símbolos con códigos de longitud variable. [RFC 1951, DEFLATE](https://datatracker.ietf.org/doc/html/rfc1951) · [Bloque II, tema 1, § 2.8](../../bloque-02-tecnologia-basica/tema-01.md#28-representación-de-imágenes-sonido-y-vídeo).
+El thermal throttling reduce la frecuencia o la potencia del procesador para limitar su temperatura. La ventilación pasiva disipa calor sin un ventilador. [Bloque II, tema 1, § 8.12](../../bloque-02-tecnologia-basica/tema-01.md#812-refrigeración-y-protección-térmica).
 
 ## Pregunta 45 · C
 

@@ -112,7 +112,7 @@ El título preliminar reserva el artículo 5 a la capitalidad del Estado, que at
 
 ## Pregunta 28 · D
 
-El Defensor del Pueblo recibe de las Cortes el cometido de defender los derechos del título I. Para ello puede supervisar la Administración y dar cuenta a las Cámaras. [Art. 54 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54) · [Bloque I, tema 1, § 3.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#31-protección-constitucional-artículos-5354-y-811).
+El artículo 33.2 vincula la delimitación del contenido de esos derechos a su función social, de acuerdo con las leyes. [Constitución Española, art. 33](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a33) · [Bloque I, tema 1, § 2.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#23-derechos-y-deberes-de-los-ciudadanos-artículos-3038).
 
 ## Pregunta 29 · A
 
