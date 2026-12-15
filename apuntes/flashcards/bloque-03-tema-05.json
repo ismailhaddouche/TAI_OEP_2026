@@ -129,7 +129,7 @@
     },
     {
       "id": 26,
-      "front": "Servidor de aplicaciones que constituye la implementación de referencia de Jakarta EE.",
+      "front": "Servidor de aplicaciones de código abierto de la Fundación Eclipse, compatible con Jakarta EE e implementación de referencia histórica de Java EE.",
       "back": "Eclipse GlassFish"
     },
     {

@@ -128,6 +128,7 @@ funcion buscar(v, clave)
 
         si v[medio] = clave
             devolver medio
+        fin si
         si v[medio] < clave
             izq ← medio + 1
         si no

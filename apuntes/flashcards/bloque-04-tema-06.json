@@ -94,7 +94,7 @@
     },
     {
       "id": 19,
-      "front": "Técnica de multiplexación que separa transmisiones de varios usuarios asignando intervalos temporales diferentes sobre un canal compartido.",
+      "front": "Técnica de acceso múltiple que asigna intervalos temporales distintos a los usuarios de un canal compartido.",
       "back": "TDMA"
     },
     {

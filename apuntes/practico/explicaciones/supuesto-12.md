@@ -12,7 +12,7 @@ El operador `??` toma el entero cuando valor no es nulo y usa cero en otro caso.
 
 ## Pregunta 3 · A
 
-WCF Client aporta a .NET moderno las bibliotecas cliente de System.ServiceModel. El adaptador puede invocar el servicio mediante un proxy generado a partir de su contrato. [Bloque III, tema 5, § 7.1](../../bloque-03-desarrollo-de-sistemas/tema-05.md#71-modelos-de-aplicación) y [Bloque III, tema 5, § 9.3](../../bloque-03-desarrollo-de-sistemas/tema-05.md#93-apis-http-y-comunicación).
+WCF Client aporta a .NET 8 las bibliotecas cliente de `System.ServiceModel`. El cliente invoca al adaptador SOAP mediante un proxy generado a partir del WSDL del servicio. [Bloque III, tema 5, § 7.1](../../bloque-03-desarrollo-de-sistemas/tema-05.md#71-modelos-de-aplicación) y [Bloque III, tema 5, § 9.3](../../bloque-03-desarrollo-de-sistemas/tema-05.md#93-apis-http-y-comunicación).
 
 ## Pregunta 4 · D
 

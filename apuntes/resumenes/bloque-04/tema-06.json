@@ -29,7 +29,7 @@
             "**Símplex**: un sentido; **semidúplex**: ambos por turnos; **dúplex completo**: ambos simultáneamente.",
             "**PCM**: muestreo → cuantificación → codificación.",
             "**Multiplexar reúne señales**: TDM por tiempo, FDM por frecuencia y WDM por longitud de onda.",
-            "**Muestreo ideal**: frecuencia ≥ 2 veces la máxima frecuencia de la señal limitada en banda. CDM separa códigos; OFDM usa subportadoras ortogonales."
+            "**Muestreo ideal**: frecuencia superior al doble de la frecuencia máxima de la señal limitada en banda. CDM separa códigos; OFDM usa subportadoras ortogonales."
           ]
         },
         {

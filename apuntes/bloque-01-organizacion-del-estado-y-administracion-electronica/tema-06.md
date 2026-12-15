@@ -315,7 +315,9 @@ Para los incumplimientos de eIDAS, su art. 16 obliga a los Estados a prever un m
 
 Los certificados de la tabla deben proceder de prestadores incluidos en la lista de confianza. Debe estar disponible un sistema basado en esos certificados en todo procedimiento, incluso cuando se admita un sistema adicional.
 
-Los sistemas adicionales exigen registro previo de la persona usuaria y comunicación a la Secretaría General de Administración Digital con declaración responsable. La eficacia jurídica requiere **2 meses** desde la comunicación. Los recursos técnicos de estos sistemas deben estar en la UE y, si tratan categorías especiales de datos, en España (arts. 9–10).
+Los sistemas adicionales exigen registro previo de la persona usuaria y comunicación previa con declaración responsable. Los arts. 9.2.c y 10.2.c de la Ley 39/2015 identifican como destinataria a la Secretaría General de Administración Digital, cuyas funciones asumió la Agencia Estatal de Administración Digital (AEAD) conforme al RD 1118/2024.
+
+La eficacia jurídica requiere **2 meses** desde la comunicación. Los recursos técnicos de estos sistemas deben estar en la UE y, si tratan categorías especiales de datos, en España (arts. 9–10).
 
 La firma acredita la autenticidad de la voluntad y el consentimiento y debe preservar la integridad del documento (art. 10.1). Un sistema de firma admitido acredita también la identidad. El inicio de sesión mediante un sistema de identificación admitido acredita la identidad. Ese sistema puede utilizarse para firmar si la normativa aplicable lo admite y acredita la autenticidad de la voluntad y el consentimiento.
 
@@ -462,6 +464,7 @@ Los Estados miembros elaboran hojas de ruta nacionales y la Comisión Europea re
 - [Orden ETD/465/2021, identificación remota por vídeo](https://www.boe.es/eli/es/o/2021/05/06/etd465).
 - [Ley 39/2015, del Procedimiento Administrativo Común](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565).
 - [Ley 40/2015, de Régimen Jurídico del Sector Público](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566).
+- [Real Decreto 1118/2024, Estatuto de la Agencia Estatal de Administración Digital](https://www.boe.es/buscar/act.php?id=BOE-A-2024-22929), disposición adicional primera.
 - [Real Decreto 203/2021, actuación y funcionamiento del sector público por medios electrónicos](https://www.boe.es/eli/es/rd/2021/03/30/203/con).
 - [Ley Orgánica 4/2015, de protección de la seguridad ciudadana](https://www.boe.es/eli/es/lo/2015/03/30/4/con).
 - [Real Decreto 255/2025, por el que se regula el DNI](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601).

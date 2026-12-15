@@ -399,7 +399,7 @@
     },
     {
       "id": 80,
-      "front": "Indicador TCP que solicita el restablecimiento o terminación abrupta de una conexión.",
+      "front": "Indicador TCP que rechaza un intento de conexión o aborta de forma inmediata una conexión activa.",
       "back": "RST"
     },
     {
