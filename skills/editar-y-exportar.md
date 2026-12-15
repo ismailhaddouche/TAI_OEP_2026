@@ -72,7 +72,7 @@ python -m scripts.pdf.validar_fuentes
 | Resúmenes | 34 fichas JSON; dos páginas con cinco a ocho recuadros por página. |
 | Supuestos | 15 casos de 20 preguntas, alternativas y solucionarios con entre tres y siete claves de cada letra por caso. |
 | Flashcards | 34 mazos de 100 tarjetas, título literal, ID consecutivo, anversos únicos en todo el banco y reversos únicos en los bloques técnicos. |
-| Anexos explicativos | Veinte explicaciones por supuesto y cien por anexo de test completo. Orden, concordancia con las claves, existencia de destinos y anclas de los enlaces Markdown y referencia a un apartado en cada explicación. |
+| Anexos explicativos | Inventario obligatorio de 34 anexos de test con 100 explicaciones por tema y 20 explicaciones por supuesto. Orden, concordancia con las claves y enlaces válidos al apartado citado en cada explicación. |
 
 El validador general rechaza archivos inesperados de los formatos previstos e imágenes sin referencia en `recursos/imagenes/`. GitHub Actions lo ejecuta antes de instalar las dependencias de exportación.
 
@@ -82,12 +82,12 @@ El validador general rechaza archivos inesperados de los formatos previstos e im
 
 | Material | Ruta del anexo | Cobertura |
 | --- | --- | --- |
-| Test por tema | `apuntes/tests/explicaciones/bloque-NN-tema-NN.md` | Cien preguntas por anexo completo. Indica `**Cobertura parcial**` bajo el enlace al cuestionario si lo amplías por entregas. |
+| Test por tema | `apuntes/tests/explicaciones/bloque-NN-tema-NN.md` | 34 anexos obligatorios con 100 respuestas explicadas cada uno. |
 | Supuesto práctico | `apuntes/practico/explicaciones/supuesto-NN.md` | Veinte explicaciones por cada uno de los quince casos. |
 
-Conserva el número de la pregunta y la letra del solucionario. Si cambia la clave, actualiza también la letra del encabezado del anexo. Revisa la justificación y sigue el enlace al apartado de los apuntes para comprobar que respalda la respuesta. Si añades explicaciones a un test, actualiza el recuento en el README. [Convenciones de los anexos](estilo.md#216-anexos-explicativos).
+Conserva el número de la pregunta y la letra del solucionario. Si cambia la clave, actualiza también la letra del encabezado del anexo. Revisa la justificación y sigue el enlace al apartado de los apuntes para comprobar que respalda la respuesta. [Convenciones de los anexos](estilo.md#216-anexos-explicativos).
 
-Ejecuta `python -m scripts.pdf.validar_fuentes` desde la raíz para comprobar la cobertura, las claves y los enlaces. Los generadores añaden los anexos completos al final de `Test-TAI-2026.pdf` y `Supuestos-practicos-TAI-2026.pdf`, con una entrada en el índice por tema o supuesto. GitHub Actions fija los enlaces al commit de la exportación. En local apuntan a `main` del repositorio original. Los anexos parciales se consultan en Markdown.
+Ejecuta `python -m scripts.pdf.validar_fuentes` desde la raíz para comprobar el inventario, la cobertura, las claves y los enlaces. Los generadores añaden los anexos al final de `Test-TAI-2026.pdf` y `Supuestos-practicos-TAI-2026.pdf`, con una entrada en el índice por tema o supuesto. GitHub Actions fija los enlaces al commit de la exportación. En local apuntan a `main` del repositorio original.
 
 ## Dónde cambiar cada cosa
 

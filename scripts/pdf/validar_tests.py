@@ -18,7 +18,6 @@ OPCION = re.compile(r"- ([a-d])\)(?:[ \t]+(.*))?")
 CERCA = re.compile(r" {0,3}([~]{3,}|[`]{3,})(.*)")
 CABECERA = ["Pregunta", "Respuesta"] * 4
 SEPARADOR = ["---:", ":---:"] * 4
-ANEXO_PARCIAL = "**Cobertura parcial**"
 PREGUNTA_ANEXO = re.compile(r"## Pregunta ([1-9]\d*) · ([A-D])")
 ENLACE = re.compile(r"(?<!!)\[([^\]\n]+)\]\(\s*(?:<([^>]+)>|([^\s)]+))\)")
 
@@ -125,19 +124,16 @@ def validar_enlaces_anexo(ruta, linea, numero, anclas):
     return cita
 
 
-def validar_anexo(ruta, claves, *, permitir_parcial=False):
+def validar_anexo(ruta, claves):
     lineas = ruta.read_text(encoding="utf-8").splitlines()
     anclas = {}
     citas = {}
     pregunta = 0
-    parcial = False
     for i, (linea, visible) in enumerate(zip(lineas, lineas_fuera_de_codigo(lineas)), 1):
         if not visible:
             continue
-        if linea == ANEXO_PARCIAL:
-            if not permitir_parcial or pregunta or parcial:
-                raise ValueError(f"{ruta.name}:{i}: aviso de cobertura parcial fuera de lugar")
-            parcial = True
+        if linea.strip() == "**Cobertura parcial**":
+            raise ValueError(f"{ruta.name}:{i}: se exige un anexo completo")
         if linea.startswith("## "):
             entrada = PREGUNTA_ANEXO.fullmatch(linea)
             if not entrada:
@@ -149,12 +145,8 @@ def validar_anexo(ruta, claves, *, permitir_parcial=False):
             citas[pregunta] = False
         if validar_enlaces_anexo(ruta, linea, i, anclas) and pregunta:
             citas[pregunta] = True
-    if not citas:
-        raise ValueError(f"{ruta.name}: el anexo debe explicar al menos una pregunta")
-    if not parcial and len(citas) != len(claves):
+    if len(citas) != len(claves):
         raise ValueError(f"{ruta.name}: el anexo debe explicar las {len(claves)} preguntas")
-    if parcial and len(citas) == len(claves):
-        raise ValueError(f"{ruta.name}: retirar el aviso de cobertura parcial al completar el anexo")
     if faltan := [str(n) for n, citada in citas.items() if not citada]:
         raise ValueError(f"{ruta.name}: preguntas sin enlace a un apartado: {', '.join(faltan)}")
 
@@ -238,8 +230,8 @@ def validar_cuestionario(
 
     if cantidad == 100:
         validar_reparto_claves(claves, 15, 35)
-    if anexo is not None and anexo.exists():
-        validar_anexo(anexo, claves, permitir_parcial=True)
+    if anexo is not None:
+        validar_anexo(anexo, claves)
     if enunciados_banco is not None:
         for huella, numero in enunciados.items():
             if huella in enunciados_banco:
@@ -253,7 +245,7 @@ def validar_cuestionario(
 
 
 def inventario(raiz=ROOT):
-    """Devolver rutas e identidades canónicas para el control y el exportador."""
+    """Comprobar el inventario de tests y anexos y devolver los cuestionarios."""
     carpeta = raiz / "apuntes" / "tests"
     esperado = {
         f"bloque-{bloque:02d}-tema-{tema:02d}.md"
@@ -263,12 +255,16 @@ def inventario(raiz=ROOT):
     identidades = leer_programa(raiz)
     if set(identidades) != esperado:
         raise ValueError("skills/contenido.md no coincide con el inventario de tests")
-    hallado = {p.name for p in carpeta.glob("*.md")}
     problemas = []
-    if faltan := esperado - hallado:
-        problemas.append("Faltan tests: " + ", ".join(sorted(faltan)))
-    if sobran := hallado - esperado:
-        problemas.append("Archivos de test inesperados: " + ", ".join(sorted(sobran)))
+    for directorio, material in (
+        (carpeta, "tests"),
+        (carpeta / "explicaciones", "anexos de tests"),
+    ):
+        hallado = {p.name for p in directorio.glob("*.md") if p.is_file()}
+        if faltan := esperado - hallado:
+            problemas.append(f"Faltan {material}: " + ", ".join(sorted(faltan)))
+        if sobran := hallado - esperado:
+            problemas.append(f"Archivos inesperados de {material}: " + ", ".join(sorted(sobran)))
     if problemas:
         raise ValueError("; ".join(problemas))
     return [(carpeta / nombre, identidades[nombre]) for nombre in sorted(esperado)]
@@ -299,7 +295,8 @@ def main():
     if problemas:
         print("\n".join(problemas), file=sys.stderr)
         return 1
-    print(f"Tests validados: {len(fichas)} archivos, {len(fichas) * 100} preguntas y claves.")
+    print(f"Tests validados: {len(fichas)} cuestionarios, {len(fichas)} anexos completos "
+          f"y {len(fichas) * 100} preguntas con sus claves.")
     return 0
 
 

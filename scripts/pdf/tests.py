@@ -1,13 +1,13 @@
 """Generar y verificar únicamente el PDF de Test y sus solucionarios."""
 from .motor_markdown import ROOT, entrada_anexo, guardar, navegador, open_pdf, opciones, pandoc, pdf_bytes
-from .validar_tests import ANEXO_PARCIAL, inventario, validar_cuestionario
+from .validar_tests import inventario, validar_cuestionario
 
 TEST_BLOCK = "Test"
 NOMBRE = "Test-TAI-2026.pdf"
 TEST_QUESTIONS = 100
 
 
-def test_parts(path, identidad, *, anexo=None):
+def test_parts(path, identidad, *, anexo):
     """Validar y separar las dos partes usando el encabezado fuera de cercas de código."""
     source = path.read_text(encoding="utf-8")
     try:
@@ -44,8 +44,7 @@ def main():
         anexo = path.parent / "explicaciones" / path.name
         partes = test_parts(path, identity, anexo=anexo)
         test_documents.append((path, partes))
-        if anexo.is_file() and ANEXO_PARCIAL not in anexo.read_text(encoding="utf-8").splitlines():
-            anexos.append((partes[1], partes[2], anexo))
+        anexos.append((partes[1], partes[2], anexo))
     with navegador(args.chromium, tests) as (page, origin, css):
         items = []
         for path, (title, code, test_group, questionnaire, solution) in test_documents:

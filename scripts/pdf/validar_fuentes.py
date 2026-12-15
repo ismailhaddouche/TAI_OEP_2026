@@ -209,8 +209,8 @@ def main():
         print("\n".join(errores), file=sys.stderr)
         return 1
     total = sum(TEMAS_POR_BLOQUE)
-    print(f"Fuentes validadas: {total} apuntes, {total} tests, {total} fichas, "
-          f"{total} mazos de flashcards y {PRACTICE_COUNT} supuestos con sus claves.")
+    print(f"Fuentes validadas: {total} apuntes, {total} tests y sus {total} anexos completos, "
+          f"{total} fichas, {total} mazos de flashcards y {PRACTICE_COUNT} supuestos con sus claves.")
     return 0
 
 

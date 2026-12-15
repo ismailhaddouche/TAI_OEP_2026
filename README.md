@@ -79,7 +79,7 @@ python -m scripts.pdf.validar_tests
 python -m scripts.pdf.validar_flashcards
 ```
 
-El primer comando valida las fuentes de los cinco volúmenes, la cobertura de los anexos completos, la concordancia con las claves y los enlaces a los apartados citados. Los otros dos comandos comprueban por separado los tests con sus anexos y las flashcards. GitHub Actions valida las fuentes en las solicitudes de cambio a `main` y antes de cada exportación. La exactitud del contenido y la maquetación de los PDF se revisan aparte.
+El primer comando valida las fuentes de los cinco volúmenes y exige un anexo con 100 explicaciones para cada uno de los 34 tests. También comprueba la concordancia con las claves y los enlaces a los apartados citados. Los otros dos comandos comprueban por separado los tests con sus anexos y las flashcards. GitHub Actions valida las fuentes en las solicitudes de cambio a `main` y antes de cada exportación. La exactitud del contenido y la maquetación de los PDF se revisan aparte.
 
 ## Material por tema
 
