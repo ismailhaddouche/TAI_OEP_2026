@@ -1,0 +1,74 @@
+    <section id="quiz" class="quiz-layout session" hidden aria-labelledby="position">
+      <div class="panel stack">
+        <div id="case-panel" class="case-panel row" hidden>
+          <p id="case-label" class="topic"></p>
+          <button id="open-case" type="button">Consultar enunciado</button>
+        </div>
+        <dialog id="case-dialog" class="case-dialog" aria-labelledby="case-title">
+          <header class="row">
+            <h2 id="case-title"></h2>
+            <form method="dialog"><button type="submit" autofocus>Cerrar enunciado</button></form>
+          </header>
+          <div id="case-description" class="case-description"></div>
+        </dialog>
+        <div class="progress-group">
+          <div class="row"><h2 id="position" tabindex="-1"></h2><p id="answered" class="status push"></p></div>
+          <progress id="progress" aria-label="Preguntas respondidas"></progress>
+          <p id="topic" class="topic"></p>
+          <div class="mobile-map"><button id="jump-map" type="button">Ir a las preguntas</button></div>
+        </div>
+        <div id="prompt" class="prompt"></div>
+        <fieldset id="choices" aria-describedby="prompt">
+          <legend class="visually-hidden">Elige una respuesta</legend>
+          <div id="options" class="stack options"></div>
+        </fieldset>
+        <section id="feedback" class="feedback" hidden>
+          <h3 id="verdict" tabindex="-1"></h3>
+          <div id="explanation" class="explanation"></div>
+        </section>
+        <div class="row controls">
+          <button id="previous" type="button">Anterior</button>
+          <button id="next" type="button">Siguiente</button>
+          <button id="check" type="button" class="primary">Comprobar respuesta</button>
+          <button id="finish" type="button" class="primary push">Finalizar test</button>
+          <button id="back-summary" type="button" class="push" hidden>Ver resultado</button>
+        </div>
+      </div>
+      <aside class="panel stack question-map" aria-labelledby="map-heading">
+        <h3 id="map-heading" tabindex="-1">Preguntas</h3>
+        <p id="map-hint" class="hint"></p>
+        <div id="question-grid" class="question-grid" role="group" aria-labelledby="map-heading"></div>
+        <div id="map-pages" class="map-pages" hidden>
+          <button id="map-previous" type="button" aria-label="Mostrar números anteriores">‹</button>
+          <p id="map-range" class="status" aria-live="polite"></p>
+          <button id="map-next" type="button" aria-label="Mostrar números siguientes">›</button>
+        </div>
+        <button id="mark" type="button" aria-pressed="false">Marcar duda</button>
+        <button id="leave" type="button">Salir del test</button>
+      </aside>
+    </section>
+
+    <section id="summary" class="panel stack session" hidden aria-labelledby="summary-heading">
+      <h2 id="summary-heading" tabindex="-1">Resultado</h2>
+      <div>
+        <p id="score" class="score"></p>
+        <p id="totals" class="status"></p>
+      </div>
+      <ul class="metrics" aria-label="Resumen de respuestas">
+        <li><strong id="correct-total"></strong><span>Correctas</span></li>
+        <li><strong id="incorrect-total"></strong><span>Incorrectas</span></li>
+        <li><strong id="unanswered-total"></strong><span>Sin responder</span></li>
+      </ul>
+      <section id="block-results" class="stack breakdown">
+        <h3>Aciertos por bloque</h3>
+        <ul id="breakdown"></ul>
+      </section>
+      <div class="row">
+        <button id="review" type="button">Revisar todas</button>
+        <button id="review-missed" type="button">Revisar errores y omisiones</button>
+      </div>
+      <div class="row summary-actions">
+        <button id="retry" class="primary" type="button">Sortear otro test</button>
+        <button id="restart" type="button">Cambiar configuración</button>
+      </div>
+    </section>

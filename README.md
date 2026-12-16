@@ -8,8 +8,11 @@ Material independiente y gratuito para preparar el ingreso libre en el Cuerpo de
 
 | App | Cómo se usa |
 | --- | --- |
-| [Tests TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/tests/) | Elige bloques y una cantidad. En cada test se sortean las preguntas. Consulta la respuesta y su explicación en cada pregunta o al finalizar el test. |
-| [Flashcards TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/flashcards/) | Elige bloques y número de tarjetas para un repaso aleatorio. Pulsa para girar una tarjeta y desliza a la derecha si ya la sabes. El progreso solo dura la sesión. |
+| [Tests TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/tests/) | Sortea preguntas por bloques o por tema. Corrige al momento o al finalizar y revisa los errores y las omisiones. |
+| [Supuestos prácticos TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/practico/) | Elige uno de los 15 casos de Desarrollo. Consulta el enunciado y el diagrama durante sus 20 preguntas y corrige al momento o al finalizar. |
+| [Flashcards TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/flashcards/) | Sortea tarjetas por bloques o por tema. Gira cada tarjeta y deslízala a la izquierda para repetirla o a la derecha si ya la sabes. Puedes deshacer la última decisión. |
+
+Cada intento dura hasta que reinicias, recargas o cierras la página.
 
 ## Descargar los cinco PDF
 

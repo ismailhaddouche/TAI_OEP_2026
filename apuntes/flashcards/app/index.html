@@ -3,68 +3,84 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Repasa el temario de TAI con tarjetas aleatorias por bloque o tema.">
   <title>Flashcards TAI AGE</title>
   <link rel="stylesheet" href="../assets/base.css">
   <link rel="stylesheet" href="./styles.css">
   <script type="module" src="./app.js"></script>
 </head>
-<body>
+<body class="flashcards">
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="../">Grupo TAI AGE</a>
       <nav aria-label="Apps de estudio">
-        <a href="../tests/">Tests</a><a href="./" aria-current="page">Flashcards</a>
+        <a href="../tests/">Tests</a><a href="../practico/">Supuestos</a><a href="./" aria-current="page">Flashcards</a>
       </nav>
     </div>
   </header>
   <main>
-    <h1>Flashcards TAI AGE</h1>
-    <p class="intro">Elige qué bloques quieres repasar.</p>
+    <div class="page-intro">
+      <h1>Flashcards TAI AGE</h1>
+      <p class="intro">Intenta recordar la respuesta antes de girar cada tarjeta.</p>
+    </div>
     <p id="load-status" class="status" role="status">Cargando las tarjetas…</p>
+    <noscript>Activa JavaScript para usar las tarjetas.</noscript>
 
-    <form id="setup" class="panel stack" hidden autocomplete="off">
+    <form id="setup" class="panel stack setup" hidden autocomplete="off">
       <fieldset>
         <legend>Bloques</legend>
         <div id="blocks" class="block-list"></div>
       </fieldset>
-      <div class="stack selector">
-        <label for="deck">Tema (opcional)</label>
-        <select id="deck"><option value="">Todos los temas de los bloques elegidos</option></select>
+      <div class="setup-fields">
+        <div class="stack selector">
+          <label for="deck">Tema (opcional)</label>
+          <select id="deck"><option value="">Todos los temas de los bloques elegidos</option></select>
+        </div>
+        <div class="stack count">
+          <label for="quantity">Número de tarjetas</label>
+          <div class="row presets">
+            <input id="quantity" type="number" value="20" required aria-describedby="range">
+            <button type="button" data-quantity="10" aria-label="10 tarjetas">10</button>
+            <button type="button" data-quantity="20" aria-label="20 tarjetas">20</button>
+            <button type="button" data-quantity="50" aria-label="50 tarjetas">50</button>
+            <button type="button" data-quantity="100" aria-label="100 tarjetas">100</button>
+          </div>
+          <p id="range" class="hint" aria-live="polite"></p>
+        </div>
       </div>
-      <div class="stack count">
-        <label for="quantity">Número de tarjetas</label>
-        <input id="quantity" type="number" value="20" step="1" required aria-describedby="range">
-        <p id="range" class="hint" aria-live="polite"></p>
-      </div>
-      <p class="hint">El progreso se conserva hasta que reinicies, recargues o cierres la página.</p>
       <div><button id="start" class="primary" type="submit">Empezar repaso</button></div>
     </form>
 
-    <section id="study" class="panel stack" hidden aria-label="Repasar tarjetas">
-      <div class="stack counts">
-        <p id="counts" class="status" role="status"></p>
-        <progress id="progress" aria-label="Tarjetas aprendidas"></progress>
-        <p id="topic" class="status"></p>
+    <section id="study" class="panel stack session" hidden aria-label="Repasar tarjetas">
+      <div class="progress-group">
+        <div class="row">
+          <h2 id="counts" class="counts" aria-live="polite"></h2>
+          <p id="pending" class="status push"></p>
+        </div>
+        <progress id="progress" aria-label="Tarjetas que ya sabes"></progress>
       </div>
       <div id="surface" class="surface" hidden>
-        <p class="hint swipe-hint">Desliza a la izquierda para repasar o a la derecha si ya la sabes.</p>
+        <p id="topic" class="topic"></p>
         <button id="card" class="card" type="button" aria-describedby="hint">
           <span id="side" class="side"></span>
           <span id="text" class="card-text"></span>
+          <span id="swipe-label" class="swipe-label" aria-hidden="true"></span>
         </button>
         <p id="hint" class="hint card-hint">Toca para ver la respuesta.</p>
-        <div class="row swipe-controls">
-          <button id="again" type="button"><span aria-hidden="true">←</span> Repasar</button>
-          <button id="known" type="button" class="primary">La sé <span aria-hidden="true">→</span></button>
+        <div class="swipe-controls">
+          <button id="again" type="button">← Repasar</button>
+          <button id="known" type="button" class="primary">La sé →</button>
         </div>
+        <p class="hint swipe-hint">Desliza la tarjeta o usa las flechas del teclado.</p>
       </div>
       <section id="done" class="done stack" hidden aria-labelledby="done-heading">
         <h2 id="done-heading" tabindex="-1">Repaso completo</h2>
-        <p>Ya sabes todas las tarjetas de esta selección.</p>
+        <p>Has marcado todas las tarjetas como aprendidas.</p>
       </section>
-      <div class="row">
-        <button id="reset" type="button" class="reset">Reiniciar sesión</button>
-        <button id="configure" type="button" class="reset">Configurar otra sesión</button>
+      <div class="row session-actions">
+        <button id="undo" type="button" disabled>Deshacer</button>
+        <button id="reset" type="button">Reiniciar repaso</button>
+        <button id="configure" type="button">Cambiar configuración</button>
       </div>
     </section>
   </main>

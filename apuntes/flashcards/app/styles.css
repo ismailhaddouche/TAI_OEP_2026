@@ -1,18 +1,61 @@
-:root { --accent: #216247; --tint: #e7f4e9; }
-.selector, .counts { gap: 6px; }
-.selector select { width: 100%; }
-.swipe-hint { margin-bottom: 8px; }
+:root {
+  --bg: #f2f7f4;
+  --accent: #216247;
+  --tint: #e6f4eb;
+  --line: #cddcd4;
+  --soft: #f0f7f3;
+}
+
+.counts { font-variant-numeric: tabular-nums; }
 .surface { min-width: 0; overflow: clip; }
-.card { display: grid; width: 100%; min-height: clamp(194px, 42vw, 270px); padding: clamp(18px, 5vw, 36px); place-content: center; justify-items: center; gap: 10px; text-align: center; background: #fcfcf8; border: 1px solid var(--line); border-radius: 13px; font-weight: 500; touch-action: pan-y; user-select: none; cursor: grab; }
+.topic { margin-bottom: 8px; color: var(--accent); font-size: .9rem; font-weight: 680; overflow-wrap: anywhere; }
+.card {
+  position: relative;
+  display: grid;
+  width: 100%;
+  min-height: clamp(214px, 42vw, 300px);
+  padding: 45px clamp(18px, 5vw, 40px);
+  place-content: center;
+  justify-items: center;
+  gap: 12px;
+  text-align: center;
+  background: #fcfdfc;
+  border-radius: 17px;
+  font-weight: 550;
+  touch-action: pan-y;
+  user-select: none;
+  cursor: grab;
+}
 .card:focus-visible { outline-offset: -5px; }
 .card.revealed { background: var(--tint); border-color: var(--accent); }
 .card.dragging { cursor: grabbing; }
-.card[data-swipe="repasar"] { background: #fff3e1; border-color: #9e6d2d; }
+.card[data-swipe="repasar"] { background: var(--warn-bg); border-color: var(--warn); }
 .card[data-swipe="aprendida"] { background: var(--tint); border-color: var(--accent); }
 .card-text { font-size: clamp(1.13rem, 3.8vw, 1.65rem); line-height: 1.35; overflow-wrap: anywhere; }
 .revealed .card-text { font-weight: 750; color: var(--good); }
-.side { font-size: .8rem; color: var(--muted); font-weight: 760; }
-.card-hint { margin: 8px 0 12px; text-align: center; }
-.swipe-controls { justify-content: space-between; }
-.reset { font-size: .92rem; color: var(--muted); }
-.done { padding: 18px; border-radius: 10px; background: var(--tint); gap: 6px; }
+.side {
+  font-size: .82rem;
+  color: var(--muted);
+  font-weight: 750;
+  border-radius: 20px;
+  background: var(--paper);
+  padding: 2px 10px;
+}
+.swipe-label {
+  position: absolute;
+  inset: 9px auto auto 50%;
+  transform: translateX(-50%);
+  color: var(--good);
+  white-space: nowrap;
+}
+.card[data-swipe="repasar"] .swipe-label { color: var(--warn); }
+.card-hint, .swipe-hint { margin: 8px 0; text-align: center; }
+.swipe-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+#again { color: var(--warn); background: var(--warn-bg); border-color: var(--warn); }
+#again:hover { background: #ffe9ba; }
+.session-actions { border-top: 1px solid var(--line); padding-top: 12px; }
+.done { padding: 18px; border-radius: 12px; background: var(--tint); gap: 6px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .card.dragging { transform: none !important; }
+}

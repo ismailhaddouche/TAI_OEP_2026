@@ -22,29 +22,83 @@ export function sampleByBlock(groups, count) {
   return shuffle([...required, ...remaining]);
 }
 
-export function renderBlockChoices(container) {
+export function configureBank(topics, key, form, unit) {
+  const blockList = form.querySelector("#blocks");
+  const topicSelect = form.querySelector("#deck");
+  const quantity = form.querySelector("#quantity");
+  const range = form.querySelector("#range");
+  const start = form.querySelector("#start");
+  const presets = form.querySelectorAll("[data-quantity]");
+  const byBlock = new Map();
+  const byTopic = new Map();
+
   for (const [id, title] of blocks) {
+    const optionGroup = document.createElement("optgroup");
+    optionGroup.label = `Bloque ${id} · ${title}`;
     const label = document.createElement("label");
     const toggle = document.createElement("input");
     toggle.type = "checkbox";
     toggle.value = id;
     toggle.checked = true;
-    label.append(toggle, `${id}. ${title}`);
-    container.append(label);
+    const name = document.createElement("span");
+    name.textContent = `${id}. ${title}`;
+    label.append(toggle, name);
+    blockList.append(label);
+    topicSelect.append(optionGroup);
+    byBlock.set(id, { entries: [], optionGroup, toggle });
   }
-}
 
-export function updateQuantity({ quantity, start, range }, groups, unit) {
-  const total = groups.reduce((sum, group) => sum + group.length, 0);
-  quantity.disabled = start.disabled = total === 0;
-  if (total === 0) {
-    range.textContent = "Selecciona al menos un bloque.";
-    return;
+  for (const { id, title, [key]: items } of topics) {
+    const block = byBlock.get(id.split(".")[0]);
+    const entries = items.map((item) => ({ ...item, topic: { id, title } }));
+    block.entries.push(...entries);
+    block.optionGroup.append(new Option(`${id}. ${title}`, id));
+    byTopic.set(id, entries);
   }
-  quantity.min = String(groups.length);
-  quantity.max = String(total);
-  quantity.value = String(Math.min(total, Math.max(groups.length, quantity.valueAsNumber || 20)));
-  range.textContent = `Entre ${groups.length} y ${total.toLocaleString("es-ES")} ${unit}.`;
+
+  let groups = [];
+  function updatePresets() {
+    for (const preset of presets) {
+      preset.setAttribute("aria-pressed", Number(preset.dataset.quantity) === quantity.valueAsNumber);
+    }
+  }
+
+  function updateSelection() {
+    for (const { optionGroup, toggle } of byBlock.values()) optionGroup.disabled = !toggle.checked;
+    const topicBlock = byBlock.get(topicSelect.value.split(".")[0]);
+    if (topicBlock && !topicBlock.toggle.checked) topicSelect.value = "";
+    const selected = [...byBlock.values()].filter(({ toggle }) => toggle.checked);
+    groups = topicSelect.value ? [byTopic.get(topicSelect.value)] : selected.map(({ entries }) => entries);
+    const total = groups.reduce((sum, group) => sum + group.length, 0);
+    topicSelect.disabled = quantity.disabled = start.disabled = total === 0;
+    quantity.min = String(groups.length);
+    quantity.max = String(total);
+    if (total) {
+      quantity.value = String(Math.min(total, Math.max(groups.length, quantity.valueAsNumber || 20)));
+    }
+    range.textContent = total
+      ? `Entre ${groups.length} y ${total.toLocaleString("es-ES")} ${unit}.`
+      : "Selecciona al menos un bloque.";
+
+    for (const preset of presets) {
+      const count = Number(preset.dataset.quantity);
+      preset.disabled = count < groups.length || count > total;
+    }
+    updatePresets();
+  }
+
+  for (const preset of presets) {
+    preset.addEventListener("click", () => {
+      quantity.value = preset.dataset.quantity;
+      updatePresets();
+    });
+  }
+  quantity.addEventListener("input", updatePresets);
+  blockList.addEventListener("change", updateSelection);
+  topicSelect.addEventListener("change", updateSelection);
+  updateSelection();
+
+  return () => sampleByBlock(groups, quantity.valueAsNumber);
 }
 
 export async function fetchBank() {
@@ -94,11 +148,28 @@ export function renderText(element, source, multiline = false) {
       code.textContent = codeLines.join("\n");
       pre.append(code);
       element.append(pre);
-    } else {
-      const paragraph = document.createElement("p");
-      appendInline(paragraph, line);
-      element.append(paragraph);
+      continue;
     }
+    const diagram = line.match(/^!\[([^\]]+)\]\((\.\/diagramas\/[\w-]+\.svg)\)$/);
+    if (diagram) {
+      const figure = document.createElement("figure");
+      const link = document.createElement("a");
+      const image = document.createElement("img");
+      image.alt = diagram[1];
+      image.src = diagram[2];
+      link.href = diagram[2];
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.title = "Abrir diagrama a tamaño completo";
+      link.append(image);
+      figure.append(link);
+      element.append(figure);
+      continue;
+    }
+    const heading = line.match(/^### (.+)$/);
+    const paragraph = document.createElement(heading ? "h4" : "p");
+    appendInline(paragraph, heading ? heading[1] : line);
+    element.append(paragraph);
   }
 }
 

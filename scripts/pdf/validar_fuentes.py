@@ -79,29 +79,37 @@ def validar_supuesto(fuente, solucion, numero, *, anexo=None):
     exigir(bool(lineas) and lineas[0].startswith(f"# Supuesto {numero}. "),
            "Título de supuesto incorrecto")
     visibles = list(lineas_fuera_de_codigo(lineas))
-    estructura = [s for s, visible in zip(lineas, visibles) if visible]
-    exigir(estructura.count("## 1. Enunciado") == 1
-           and estructura.count("## 2. Cuestionario") == 1,
+    enunciados = [i for i, (s, visible) in enumerate(zip(lineas, visibles))
+                  if visible and s == "## 1. Enunciado"]
+    cuestionarios = [i for i, (s, visible) in enumerate(zip(lineas, visibles))
+                     if visible and s == "## 2. Cuestionario"]
+    exigir(len(enunciados) == len(cuestionarios) == 1,
            "Secciones de enunciado y cuestionario incorrectas")
-    inicio = estructura.index("## 2. Cuestionario")
-    exigir(estructura.index("## 1. Enunciado") < inicio, "Secciones fuera de orden")
+    inicio = cuestionarios[0]
+    exigir(enunciados[0] < inicio, "Secciones fuera de orden")
+    enunciado = "\n".join(lineas[enunciados[0] + 1:inicio]).strip()
     preguntas = []
-    for linea in estructura[inicio + 1:]:
-        pregunta = re.fullmatch(r"### 2\.(\d+)\. Pregunta (\d+)", linea)
-        opcion = re.fullmatch(r"- ([A-D])\) (\S.*)", linea)
+    for linea, visible in zip(lineas[inicio + 1:], visibles[inicio + 1:]):
+        pregunta = re.fullmatch(r"### 2\.(\d+)\. Pregunta (\d+)", linea) if visible else None
+        opcion = re.fullmatch(r"- ([A-D])\) (\S.*)", linea) if visible else None
         if pregunta:
             esperado = len(preguntas) + 1
             exigir(tuple(map(int, pregunta.groups())) == (esperado, esperado),
                    f"Numeración incorrecta de pregunta {esperado}")
-            preguntas.append([])
+            preguntas.append(([], []))
         elif opcion:
             exigir(bool(preguntas), "Alternativa sin pregunta")
-            alternativas = preguntas[-1]
+            _, alternativas = preguntas[-1]
             exigir(len(alternativas) < 4 and opcion[1] == "ABCD"[len(alternativas)],
                    f"Alternativas fuera de orden en pregunta {len(preguntas)}")
             alternativas.append(opcion[2])
+        elif preguntas:
+            texto, alternativas = preguntas[-1]
+            if not alternativas:
+                texto.append(linea)
     exigir(len(preguntas) == PREGUNTAS_SUPUESTO, "Número de preguntas incorrecto")
-    for i, alternativas in enumerate(preguntas, 1):
+    for i, (texto, alternativas) in enumerate(preguntas, 1):
+        exigir(any(s.strip() for s in texto), f"Pregunta {i}: enunciado vacío")
         exigir(len(alternativas) == 4 and len(set(alternativas)) == 4,
                f"Pregunta {i}: faltan alternativas o hay alternativas repetidas")
 
@@ -122,8 +130,8 @@ def validar_supuesto(fuente, solucion, numero, *, anexo=None):
     exigir(set(claves) == set(range(1, PREGUNTAS_SUPUESTO + 1)),
            "Las claves no corresponden a todas las preguntas")
     validar_reparto_claves(claves, 3, 7)
-    if anexo is not None:
-        validar_anexo(anexo, claves)
+    explicaciones = validar_anexo(anexo, claves) if anexo is not None else None
+    return enunciado, preguntas, claves, explicaciones
 
 
 def validar_imagenes(raiz):

@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Practica para TAI con tests por bloque o tema y respuestas explicadas.">
   <title>Tests TAI AGE</title>
   <link rel="stylesheet" href="../assets/base.css">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="../assets/quiz.css">
   <script type="module" src="./app.js"></script>
 </head>
 <body>
@@ -13,66 +14,57 @@
     <div class="topbar-inner">
       <a class="brand" href="../">Grupo TAI AGE</a>
       <nav aria-label="Apps de estudio">
-        <a href="./" aria-current="page">Tests</a><a href="../flashcards/">Flashcards</a>
+        <a href="./" aria-current="page">Tests</a><a href="../practico/">Supuestos</a><a href="../flashcards/">Flashcards</a>
       </nav>
     </div>
   </header>
   <main>
-    <h1>Tests TAI AGE</h1>
-    <p class="intro">Combina bloques y elige cuándo ver la corrección.</p>
+    <div class="page-intro">
+      <h1>Tests TAI AGE</h1>
+      <p class="intro">Practica por bloque o tema con preguntas y respuestas explicadas.</p>
+    </div>
     <p id="load-status" class="status" role="status">Cargando el banco de preguntas…</p>
+    <noscript>Activa JavaScript para hacer los tests.</noscript>
 
-    <form id="setup" class="panel stack" hidden>
+    <form id="setup" class="panel stack setup" hidden autocomplete="off">
       <fieldset>
         <legend>Bloques</legend>
         <div id="blocks" class="block-list"></div>
       </fieldset>
-      <div class="stack count">
-        <label for="quantity">Número de preguntas</label>
-        <input id="quantity" type="number" value="20" step="1" required aria-describedby="range">
-        <p id="range" class="hint" aria-live="polite"></p>
+      <div class="setup-fields">
+        <div class="stack selector">
+          <label for="deck">Tema (opcional)</label>
+          <select id="deck"><option value="">Todos los temas de los bloques elegidos</option></select>
+        </div>
+        <div class="stack count">
+          <label for="quantity">Número de preguntas</label>
+          <div class="row presets">
+            <input id="quantity" type="number" value="20" required aria-describedby="range">
+            <button type="button" data-quantity="10" aria-label="10 preguntas">10</button>
+            <button type="button" data-quantity="20" aria-label="20 preguntas">20</button>
+            <button type="button" data-quantity="40" aria-label="40 preguntas">40</button>
+            <button type="button" data-quantity="80" aria-label="80 preguntas">80</button>
+          </div>
+          <p id="range" class="hint" aria-live="polite"></p>
+        </div>
       </div>
-      <fieldset class="modes">
+      <fieldset>
         <legend>Modo de corrección</legend>
-        <label><input type="radio" name="mode" value="immediate" checked> Pregunta a pregunta</label>
-        <label><input type="radio" name="mode" value="exam"> Al finalizar el test</label>
+        <div class="modes">
+          <label class="choice">
+            <input type="radio" name="mode" value="immediate" checked>
+            <span>Pregunta a pregunta <small>Comprueba cada respuesta antes de avanzar.</small></span>
+          </label>
+          <label class="choice">
+            <input type="radio" name="mode" value="exam">
+            <span>Al finalizar el test <small>Vuelve a cualquier pregunta y cambia la respuesta.</small></span>
+          </label>
+        </div>
       </fieldset>
       <div><button id="start" class="primary" type="submit">Empezar test</button></div>
     </form>
 
-    <section id="quiz" class="panel stack" hidden aria-labelledby="position">
-      <div class="stack quiz-progress">
-        <div class="row"><h2 id="position" tabindex="-1"></h2><p id="answered" class="status push"></p></div>
-        <progress id="progress" aria-label="Preguntas respondidas"></progress>
-        <p id="topic" class="status"></p>
-      </div>
-      <div id="prompt" class="prompt"></div>
-      <fieldset id="choices" aria-describedby="prompt">
-        <legend class="visually-hidden">Elige una respuesta</legend>
-        <div id="options" class="stack options"></div>
-      </fieldset>
-      <section id="feedback" class="feedback" hidden aria-live="polite">
-        <h2 id="verdict"></h2>
-        <div id="explanation" class="explanation"></div>
-      </section>
-      <div class="row controls">
-        <button id="previous" type="button">Anterior</button>
-        <button id="next" type="button">Siguiente</button>
-        <button id="check" type="button" class="primary">Comprobar respuesta</button>
-        <button id="finish" type="button" class="primary push">Finalizar test</button>
-        <button id="back-summary" type="button" class="push" hidden>Ver resultado</button>
-      </div>
-    </section>
-
-    <section id="summary" class="panel stack" hidden aria-labelledby="summary-heading">
-      <h2 id="summary-heading" tabindex="-1">Resultado del test</h2>
-      <p id="score" class="score"></p>
-      <p id="totals"></p>
-      <div class="row">
-        <button id="review" type="button">Revisar respuestas</button>
-        <button id="restart" class="primary" type="button">Configurar otro test</button>
-      </div>
-    </section>
+    <!-- examen -->
   </main>
 </body>
 </html>

@@ -1,39 +1,19 @@
-import { announceLoadError, blocks, fetchBank, renderBlockChoices, renderText, sampleByBlock, updateQuantity } from "../assets/common.js";
+import { announceLoadError, configureBank, fetchBank, renderText } from "../assets/common.js";
 
 const get = (id) => document.getElementById(id);
 const setup = get("setup");
 const study = get("study");
-const blockList = get("blocks");
-const quantity = get("quantity");
-const deck = get("deck");
 const card = get("card");
 const surface = get("surface");
+const undo = get("undo");
 
-const cardsByBlock = new Map(Array.from(blocks.keys(), (block) => [block, []]));
-const cardsByTopic = new Map();
-const deckGroups = new Map();
+let sample;
 let queue = [];
 let total = 0;
 let revealed = false;
+let lastRating = null;
 let gesture = null;
 let suppressClick = false;
-
-function selectedBlocks() {
-  return [...blockList.querySelectorAll("input:checked")].map((input) => input.value);
-}
-
-function selectedGroups() {
-  if (deck.value) return [cardsByTopic.get(deck.value)];
-  return selectedBlocks().map((block) => cardsByBlock.get(block));
-}
-
-function updateLimits() {
-  const selected = selectedBlocks();
-  for (const [block, group] of deckGroups) group.disabled = !selected.includes(block);
-  if (deck.value && !selected.includes(deck.value.split(".")[0])) deck.value = "";
-  deck.disabled = selected.length === 0;
-  updateQuantity({ quantity, start: get("start"), range: get("range") }, selectedGroups(), "tarjetas");
-}
 
 function renderSide() {
   const current = queue[0];
@@ -44,44 +24,50 @@ function renderSide() {
   renderText(get("text"), revealed ? current.back : current.front);
 }
 
-function showCard(moveFocus = false) {
-  revealed = false;
+function showCard(showAnswer = false) {
+  revealed = showAnswer;
   const current = queue[0];
   surface.hidden = !current;
   get("done").hidden = Boolean(current);
 
-  get("counts").textContent = `${total - queue.length} de ${total} aprendidas · ${queue.length} pendientes`;
+  const learned = total - queue.length;
+  get("counts").textContent = `${learned} de ${total} aprendidas`;
+  get("pending").textContent = queue.length === 1 ? "1 pendiente" : `${queue.length} pendientes`;
   get("progress").max = total;
-  get("progress").value = total - queue.length;
-  get("topic").textContent = current ? `Tema ${current.topic.id} · ${current.topic.title}` : "";
+  get("progress").value = learned;
+  undo.disabled = !lastRating;
+  if (current) get("topic").textContent = `Tema ${current.topic.id} · ${current.topic.title}`;
   renderSide();
-  if (moveFocus) (current ? card : get("done-heading")).focus();
+  (current ? card : get("done-heading")).focus();
 }
 
 function startStudy() {
-  total = quantity.valueAsNumber;
-  queue = sampleByBlock(selectedGroups(), total);
+  queue = sample();
+  total = queue.length;
+  lastRating = null;
   clearGesture();
   suppressClick = false;
   setup.hidden = true;
   study.hidden = false;
-  showCard(true);
+  showCard();
 }
 
 function showSetup() {
   queue = [];
   total = 0;
+  lastRating = null;
   clearGesture();
   study.hidden = true;
   setup.hidden = false;
-  blockList.querySelector("input").focus();
+  get("blocks").querySelector("input").focus();
 }
 
-function grade(known, moveFocus = false) {
+function grade(known) {
   const current = queue.shift();
   if (!current) return;
+  lastRating = { current, known, revealed };
   if (!known) queue.push(current);
-  showCard(moveFocus);
+  showCard();
 }
 
 function clearGesture() {
@@ -89,6 +75,7 @@ function clearGesture() {
   card.classList.remove("dragging");
   card.style.removeProperty("transform");
   delete card.dataset.swipe;
+  get("swipe-label").textContent = "";
 }
 
 card.addEventListener("pointerdown", (event) => {
@@ -114,6 +101,7 @@ card.addEventListener("pointermove", (event) => {
   if (gesture.horizontal) {
     card.style.transform = `translateX(${x * 0.62}px) rotate(${Math.max(-8, Math.min(8, x / 24))}deg)`;
     card.dataset.swipe = x > 0 ? "aprendida" : "repasar";
+    get("swipe-label").textContent = x > 0 ? "La sé" : "Repasar";
   }
 });
 
@@ -124,7 +112,12 @@ card.addEventListener("pointerup", (event) => {
   const swiped = Math.abs(x) >= 55 && Math.abs(x) > Math.abs(y);
   suppressClick = swiped || gesture.horizontal;
   clearGesture();
-  if (swiped) grade(x > 0, true);
+  if (swiped) {
+    const current = queue[0];
+    requestAnimationFrame(() => {
+      if (queue[0] === current) grade(x > 0);
+    });
+  }
 });
 
 for (const name of ["pointercancel", "lostpointercapture"]) {
@@ -145,12 +138,17 @@ surface.addEventListener("keydown", (event) => {
   if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
   if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
   event.preventDefault();
-  if (!event.repeat) grade(event.key === "ArrowRight", true);
+  if (!event.repeat) grade(event.key === "ArrowRight");
 });
-get("again").addEventListener("click", () => grade(false, true));
-get("known").addEventListener("click", () => grade(true, true));
-blockList.addEventListener("change", updateLimits);
-deck.addEventListener("change", updateLimits);
+get("again").addEventListener("click", () => grade(false));
+get("known").addEventListener("click", () => grade(true));
+undo.addEventListener("click", () => {
+  const rating = lastRating;
+  if (!rating.known) queue.pop();
+  queue.unshift(rating.current);
+  lastRating = null;
+  showCard(rating.revealed);
+});
 setup.addEventListener("submit", (event) => {
   event.preventDefault();
   startStudy();
@@ -162,23 +160,7 @@ window.addEventListener("pageshow", (event) => {
 });
 
 try {
-  const data = await fetchBank();
-  for (const [id, title] of blocks) {
-    const group = document.createElement("optgroup");
-    group.label = `Bloque ${id}. ${title}`;
-    deckGroups.set(id, group);
-  }
-  for (const { id, title, flashcards } of data) {
-    const block = id.split(".")[0];
-    const topic = { id, title };
-    const cards = flashcards.map((item) => ({ ...item, topic }));
-    cardsByBlock.get(block).push(...cards);
-    cardsByTopic.set(id, cards);
-    deckGroups.get(block).append(new Option(`${id}. ${title}`, id));
-  }
-  deck.append(...deckGroups.values());
-  renderBlockChoices(blockList);
-  updateLimits();
+  sample = configureBank(await fetchBank(), "flashcards", setup, "tarjetas");
   get("load-status").hidden = true;
   setup.hidden = false;
 } catch {
