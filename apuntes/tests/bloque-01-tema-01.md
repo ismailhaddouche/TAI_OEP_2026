@@ -433,10 +433,10 @@
 
 **62.** ¿Cuál es la condición del Rey según el artículo 56.1?
 
-- a) Jefe del Estado, símbolo de su unidad y permanencia.
-- b) Jefe del Poder Judicial.
-- c) Presidente del Gobierno.
-- d) Presidente del Congreso.
+- a) Jefe del Estado y símbolo de su unidad y permanencia.
+- b) Jefe del Poder Judicial y presidente de su Consejo General.
+- c) Presidente del Gobierno y director de su acción política.
+- d) Presidente de las Cortes Generales en todas sus sesiones.
 
 **63.** La pena de muerte en tiempo de guerra prevista por la legislación penal militar quedó abolida por la siguiente norma:
 
@@ -538,9 +538,9 @@
 
 **77.** ¿Cuál de las siguientes afirmaciones NO se corresponde con una garantía del artículo 9.3 de la CE?
 
-- a) La jerarquía normativa.
-- b) La retroactividad de las disposiciones sancionadoras no favorables.
-- c) La publicidad de las normas.
+- a) La jerarquía entre las normas del ordenamiento.
+- b) La retroactividad de las sanciones no favorables.
+- c) La publicidad de las normas jurídicas.
 - d) La responsabilidad de los poderes públicos.
 
 **78.** Según el artículo 61.2 de la CE, el heredero de la Corona debe prestar juramento:
@@ -550,12 +550,12 @@
 - c) Al alcanzar la mayoría de edad, incluyendo fidelidad al Rey.
 - d) En el momento de ser llamado a la sucesión, sin exigencia de fidelidad al Rey.
 
-**79.** Conforme al artículo 116.3 de la CE, el estado de excepción podrá declararse por un plazo máximo de:
+**79.** ¿Cuál es la duración inicial máxima del estado de excepción y su posible prórroga, con los mismos requisitos, conforme al artículo 116.3 CE?
 
-- a) Treinta días, prorrogables por otros treinta con los mismos requisitos.
-- b) Quince días, prorrogables por otros quince.
-- c) Treinta días, prorrogables por otros quince.
-- d) Sesenta días, sin posibilidad de prórroga.
+- a) Treinta días, con posible prórroga de otros treinta.
+- b) Quince días, con posible prórroga de otros quince.
+- c) Treinta días, con posible prórroga de otros quince.
+- d) Sesenta días, con posible prórroga de otros treinta.
 
 **80.** De acuerdo con el artículo 116.2 de la CE, el estado de alarma será declarado:
 

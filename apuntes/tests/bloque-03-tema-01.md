@@ -552,10 +552,10 @@
 
 **79.** ¿Qué caracteriza un recubrimiento mínimo de dependencias funcionales?
 
-- a) Una única dependencia por relación.
-- b) Inclusión obligatoria de todas las dependencias de su cierre.
-- c) Se reduce cada determinante a un atributo aunque cambie el cierre.
-- d) Equivalencia con el original, lados derechos unitarios y ausencia de atributos extraños o dependencias redundantes.
+- a) Equivalencia con el original, una dependencia por relación y determinantes unitarios.
+- b) Equivalencia con el original e inclusión de todas las dependencias de su cierre.
+- c) Consecuentes unitarios y determinantes de un solo atributo aunque cambie el cierre.
+- d) Equivalencia, consecuentes unitarios y ausencia de atributos o dependencias redundantes.
 
 **80.** ¿Qué pareja de reglas de Codd corresponde, respectivamente, a independencia física y lógica?
 

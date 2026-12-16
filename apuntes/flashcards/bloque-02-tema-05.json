@@ -69,8 +69,8 @@
     },
     {
       "id": 14,
-      "front": "Sublenguaje SQL utilizado para conceder y revocar privilegios de acceso sobre los objetos de una base de datos.",
-      "back": "DCL"
+      "front": "Operación que vuelve a calcular o actualiza el resultado almacenado en una vista materializada para recoger cambios de las tablas base.",
+      "back": "Refresco de la vista materializada"
     },
     {
       "id": 15,
@@ -339,8 +339,8 @@
     },
     {
       "id": 68,
-      "front": "Instrucción SQL que deshace los cambios no confirmados realizados durante una transacción o desde un punto de recuperación determinado.",
-      "back": "ROLLBACK"
+      "front": "Opción de actualización de MongoDB que inserta un documento cuando el filtro no encuentra coincidencias.",
+      "back": "upsert: true"
     },
     {
       "id": 69,

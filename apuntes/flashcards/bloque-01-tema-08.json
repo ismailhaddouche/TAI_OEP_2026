@@ -169,8 +169,8 @@
     },
     {
       "id": 34,
-      "front": "Sistema de firma administrativa que permite verificar la integridad del documento mediante cotejo con la sede electrónica correspondiente.",
-      "back": "Código seguro de verificación (CSV)"
+      "front": "Datos añadidos a una copia electrónica o digitalizada para que conste su condición de copia auténtica.",
+      "back": "Metadatos de copia auténtica"
     },
     {
       "id": 35,
@@ -220,7 +220,7 @@
     {
       "id": 44,
       "front": "Período dentro del que debe efectuarse el segundo y único intento de notificación domiciliaria, en distinta hora, si el primero resultó infructuoso.",
-      "back": "Tres días siguientes"
+      "back": "Tres días hábiles siguientes"
     },
     {
       "id": 45,
@@ -329,8 +329,8 @@
     },
     {
       "id": 66,
-      "front": "Requisito de seguridad que limita los permisos de los usuarios y procesos estrictamente a los necesarios para cumplir sus funciones.",
-      "back": "Mínimo privilegio"
+      "front": "Principio del ENS que distingue las responsabilidades sobre información, servicios, seguridad y operación del sistema.",
+      "back": "Diferenciación de responsabilidades"
     },
     {
       "id": 67,
@@ -494,8 +494,8 @@
     },
     {
       "id": 99,
-      "front": "Servicio que publica modelos de datos y definiciones comunes para asegurar que la información intercambiada tenga el mismo significado.",
-      "back": "Centro de Interoperabilidad Semántica (CISE)"
+      "front": "Valor calculado sobre cada documento que el índice electrónico de intercambio incluye junto al identificador y a la función resumen utilizada.",
+      "back": "Huella digital"
     },
     {
       "id": 100,

@@ -114,8 +114,8 @@
     },
     {
       "id": 23,
-      "front": "Protocolo de sincronización de relojes de sistemas conectados a una red que utiliza habitualmente el puerto UDP 123.",
-      "back": "NTP"
+      "front": "Opción DHCPv4 que indica al cliente la duración de la concesión de su dirección, expresada en segundos.",
+      "back": "Opción 51"
     },
     {
       "id": 24,

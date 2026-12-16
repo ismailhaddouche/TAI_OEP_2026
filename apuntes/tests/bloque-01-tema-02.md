@@ -62,10 +62,10 @@
 
 **9.** Si no se aprueba la ley de Presupuestos antes del primer día del ejercicio correspondiente:
 
-- a) El Senado aprueba provisionalmente los nuevos presupuestos.
-- b) Se suspende todo gasto público hasta la aprobación de los nuevos.
-- c) El Gobierno debe aprobarlos por decreto legislativo.
-- d) Se consideran automáticamente prorrogados los presupuestos anteriores hasta la aprobación de los nuevos.
+- a) El Senado aprueba provisionalmente el proyecto hasta su ratificación por el Congreso.
+- b) Se paraliza la ejecución presupuestaria hasta que las Cortes aprueben la nueva ley.
+- c) El Gobierno debe reproducir los presupuestos anteriores por decreto legislativo.
+- d) Los presupuestos anteriores se prorrogan automáticamente hasta aprobar los nuevos.
 
 **10.** En un proyecto declarado urgente por el Gobierno o el Congreso, el plazo constitucional del Senado se reduce a:
 
@@ -308,9 +308,9 @@
 **44.** Según el artículo 79 LOTC, el recurso previo de inconstitucionalidad contra el texto definitivo de un proyecto de estatuto de autonomía se interpone en:
 
 - a) Tres días desde su publicación en el Boletín Oficial de las Cortes Generales.
-- b) Tres meses desde su entrada en vigor.
-- c) Veinte días desde su aprobación en el Senado.
-- d) Diez días desde su publicación en el BOE.
+- b) Tres meses desde su publicación en el Boletín Oficial del Estado.
+- c) Veinte días desde la última votación del texto en las Cortes Generales.
+- d) Diez días desde su publicación en el boletín oficial de la comunidad autónoma.
 
 **45.** ¿En qué situación quedan los funcionarios públicos nombrados magistrados constitucionales respecto de su carrera de origen?
 
@@ -328,10 +328,10 @@
 
 **47.** Según el artículo 134.7 CE, la Ley de Presupuestos:
 
-- a) Puede crear tributos si lo autoriza el Senado.
-- b) Puede crear tributos por mayoría absoluta del Congreso.
-- c) No puede crear tributos; puede modificarlos cuando una ley tributaria sustantiva lo prevea.
-- d) No puede modificar tributos en ningún supuesto.
+- a) Puede crear tributos y modificar los existentes cuando lo autorice el Senado.
+- b) Puede crear tributos, pero necesita una ley separada para modificarlos.
+- c) Puede modificar tributos si lo prevé una ley tributaria sustantiva y carece de potestad para crearlos.
+- d) Puede crear o modificar tributos si lo autoriza una ley tributaria sustantiva.
 
 **48.** ¿Cuántas Salas tiene el Tribunal Constitucional y cuántos magistrados integran cada una?
 

@@ -99,8 +99,9 @@ La accesibilidad comprende las condiciones que permiten utilizar sitios web y ap
 | Instrumento | Función |
 | --- | --- |
 | Declaración de accesibilidad | Informa del grado de cumplimiento, contenidos no accesibles y vías de comunicación. |
-| Mecanismo de comunicación | Permite informar de incumplimientos y solicitar información accesible. |
-| Procedimiento de reclamación | Permite reclamar ante una respuesta insatisfactoria o ausencia de respuesta. |
+| Comunicaciones sobre requisitos de accesibilidad (art. 10.2.a) | Permiten informar de incumplimientos o dificultades, consultar y sugerir mejoras. |
+| Solicitudes de información accesible y quejas (art. 10.2.b) | Permiten pedir información sobre contenidos excluidos o exentos por carga desproporcionada, o presentar una queja sobre el cumplimiento del real decreto. |
+| Procedimiento de reclamación (art. 13) | Puede utilizarse si una solicitud o queja se desestima, si la respuesta resulta insatisfactoria o si vence el plazo sin respuesta. |
 | Unidad Responsable de Accesibilidad (URA) | Coordina el cumplimiento de las obligaciones en su ámbito. |
 | Observatorio de Accesibilidad Web (OAW) | Seguimiento y diagnóstico de la accesibilidad digital, incluidos análisis automáticos. |
 

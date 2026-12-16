@@ -152,7 +152,7 @@ La primera posición media del vector es el índice 3, con valor 14. La búsqued
 
 ## Pregunta 38 · C
 
-El preorden visita la raíz antes del subárbol izquierdo y del derecho. Se obtiene 20, luego [10, 5, 15] y finalmente [30, 25]. [Bloque II, tema 3, § 1.7](../../bloque-02-tecnologia-basica/tema-03.md#17-árboles).
+En preorden se visita la raíz antes del subárbol izquierdo y del derecho. La clave 12 queda como hija izquierda de 15, por lo que la secuencia es 20, 10, 5, 15, 12 y 30. [Bloque II, tema 3, § 1.7](../../bloque-02-tecnologia-basica/tema-03.md#17-árboles).
 
 ## Pregunta 39 · B
 
@@ -300,7 +300,7 @@ Para cada valor fijo de i, el cuerpo interior se ejecuta i veces. El total es la
 
 ## Pregunta 75 · A
 
-En cada bloque caben 34 registros completos. Veintinueve bloques solo contienen 986 registros, de modo que hace falta un bloque adicional para guardar los 1000. [Bloque II, tema 3, § 2.2](../../bloque-02-tecnologia-basica/tema-03.md#22-registros-claves-y-bloqueo).
+Los registros ocupan 122 880 bytes, que llenan exactamente treinta bloques de 4096 bytes. Si se exigiera mantener cada registro entero en un bloque, cabrían 34 por bloque y harían falta 31 bloques. [Bloque II, tema 3, § 2.2](../../bloque-02-tecnologia-basica/tema-03.md#22-registros-claves-y-bloqueo).
 
 ## Pregunta 76 · C
 

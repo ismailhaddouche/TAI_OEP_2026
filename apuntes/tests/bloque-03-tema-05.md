@@ -195,10 +195,10 @@
 
 **28.** ¿Qué es .NET Standard?
 
-- a) Una especificación de superficie de APIs compartidas.
-- b) Un runtime independiente.
-- c) Un ORM.
-- d) Un compilador de C#.
+- a) Una especificación de API comunes a varias implementaciones de .NET.
+- b) Un entorno que ejecuta exclusivamente aplicaciones antiguas de .NET.
+- c) Un conjunto de herramientas de acceso relacional compartido por los runtimes.
+- d) Un compilador intermedio que traduce los lenguajes compatibles con .NET.
 
 **29.** ¿Qué mecanismo de .NET moderno permite controlar contextos de carga y aislamiento de ensamblados?
 
@@ -284,12 +284,12 @@
 - c) `SqlParameter`
 - d) `SqlConnection`
 
-**41.** ¿Qué herramienta y ecosistema gestiona paquetes y dependencias de proyectos .NET?
+**41.** En un proyecto .NET con las referencias NuGet declaradas, ¿qué comando del SDK resuelve y descarga las dependencias necesarias sin compilar ni ejecutar la aplicación?
 
-- a) Gradle.
-- b) npm.
-- c) Maven.
-- d) NuGet.
+- a) `dotnet clean`.
+- b) `dotnet run`.
+- c) `dotnet publish`.
+- d) `dotnet restore`.
 
 **42.** ¿Qué interfaz Java representa una asociación de claves con valores y no deriva de Collection?
 

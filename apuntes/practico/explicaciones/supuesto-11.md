@@ -52,7 +52,7 @@ La sobrescritura conserva el tipo de retorno `void`, el parámetro `String` y la
 
 ## Pregunta 13 · A
 
-Strategy permite sustituir el canal de notificación por otro que cumpla la misma interfaz. El componente que delega en el canal queda independiente de su clase concreta. [Bloque III, tema 4, § 9.4.1](../../bloque-03-desarrollo-de-sistemas/tema-04.md#941-strategy).
+`filter` conserva los expedientes 101, 103 y 105, y `map` extrae el asunto de cada uno. `forEachOrdered` los pasa al notificador en el orden de la lista. [Bloque III, tema 5, § 1.4](../../bloque-03-desarrollo-de-sistemas/tema-05.md#14-colecciones-genéricos-y-stream).
 
 ## Pregunta 14 · B
 

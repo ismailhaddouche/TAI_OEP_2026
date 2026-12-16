@@ -499,8 +499,8 @@
     },
     {
       "id": 100,
-      "front": "Actuación administrativa realizada íntegramente por medios electrónicos sin intervención directa de un empleado público en un procedimiento administrativo.",
-      "back": "Actuación administrativa automatizada"
+      "front": "Garantía del artículo 22.3 RGPD que permite solicitar que una persona revise una decisión exclusivamente automatizada amparada en un contrato o en el consentimiento explícito.",
+      "back": "Intervención humana"
     }
   ]
 }

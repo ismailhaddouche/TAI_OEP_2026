@@ -104,6 +104,7 @@ Las expresiones lambda implementan interfaces funcionales, como `Predicate<T>`, 
 | `sorted()` / `distinct()` | Ordenar / eliminar repetidos. |
 | `reduce()` / `collect()` | Combinar resultados / agruparlos. |
 | `count()` / `forEach()` | Contar / realizar una acción por elemento. |
+| `forEachOrdered()` | Realizar una acción por elemento siguiendo el orden de encuentro, si la secuencia lo tiene definido. |
 
 ### 1.5. Bibliotecas estándar y herramientas externas
 

@@ -164,7 +164,7 @@ En Jakarta Persistence 3.1 el valor predeterminado de `fetch` para `@OneToMany` 
 
 ## Pregunta 41 · D
 
-NuGet distribuye paquetes y resuelve las dependencias que necesita un proyecto .NET. La restauración descarga los paquetes referenciados y sus dependencias transitivas. [Microsoft Learn, NuGet](https://learn.microsoft.com/en-us/nuget/what-is-nuget) · [Bloque III, tema 5, § 6.3](../../bloque-03-desarrollo-de-sistemas/tema-05.md#63-sdk-y-herramientas).
+`dotnet restore` resuelve las dependencias directas y transitivas con NuGet y descarga las necesarias. Los comandos de ejecución y publicación pueden restaurar como paso previo, pero realizan además otras operaciones. [Microsoft Learn, dotnet restore](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-restore) · [Bloque III, tema 5, § 6.3](../../bloque-03-desarrollo-de-sistemas/tema-05.md#63-sdk-y-herramientas).
 
 ## Pregunta 42 · A
 

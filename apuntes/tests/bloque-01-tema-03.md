@@ -223,10 +223,10 @@
 
 **32.** Los secretarios de Estado son:
 
-- a) Órganos directivos que forman parte del Gobierno.
-- b) Órganos superiores con potestad legislativa propia.
-- c) Órganos superiores responsables de ejecutar la acción gubernamental en un sector específico.
-- d) Órganos consultivos del Consejo de Estado.
+- a) Órganos directivos que coordinan horizontalmente la actividad de todos los ministerios.
+- b) Órganos superiores que aprueban reglamentos con rango de ley en su sector.
+- c) Órganos superiores que ejecutan la acción del Gobierno en un sector determinado.
+- d) Órganos consultivos que dictaminan los proyectos del Consejo de Ministros.
 
 **33.** ¿Cuál es una atribución del Consejo de Ministros y no del presidente individualmente?
 
@@ -291,12 +291,12 @@
 - c) Senado.
 - d) Congreso de los Diputados.
 
-**42.** En defecto de vicepresidentes, suplen al presidente:
+**42.** El presidente del Gobierno está enfermo y no hay vicepresidentes. ¿Quién asume sus funciones conforme al artículo 13.1 de la Ley del Gobierno?
 
-- a) El secretario de Estado más antiguo.
-- b) El subsecretario de la Presidencia.
-- c) El presidente del Senado.
-- d) Los ministros según el orden de precedencia de los departamentos.
+- a) Los secretarios de Estado, de acuerdo con su antigüedad en el nombramiento.
+- b) Los subsecretarios, según el orden de los respectivos departamentos.
+- c) La Presidencia del Senado, por su orden protocolario entre las instituciones.
+- d) Los ministros, según el orden de precedencia de los departamentos.
 
 **43.** ¿En qué plazo pueden presentarse mociones alternativas a una moción de censura?
 
@@ -671,17 +671,17 @@
 
 **96.** Antes de proponer un candidato a presidente tras la renovación del Congreso, el Rey consulta a:
 
-- a) Miembros del Consejo de Estado.
-- b) Presidentes de todas las comunidades autónomas.
-- c) Representantes designados por los grupos políticos con representación parlamentaria.
-- d) Presidentes de los órganos judiciales superiores.
+- a) Los consejeros permanentes del Consejo de Estado propuestos por su presidencia.
+- b) Los presidentes autonómicos designados por las respectivas asambleas legislativas.
+- c) Los representantes designados por los grupos políticos con representación parlamentaria.
+- d) Los portavoces de los grupos constituidos exclusivamente en el Senado.
 
 **97.** En la primera votación de investidura, con 350 diputados, se obtienen 175 votos a favor, 150 en contra y 25 abstenciones. Señale la opción correcta:
 
-- a) No se obtiene confianza; procede segunda votación 48 horas después.
-- b) Debe votarse en el Senado.
-- c) Se obtiene confianza por mayoría simple.
-- d) Se obtiene confianza por mayoría absoluta.
+- a) No obtiene la confianza y se somete la propuesta a otra votación 48 horas después.
+- b) No obtiene la confianza y se remite la propuesta al Senado para que la vote.
+- c) Obtiene la confianza por mayoría simple en esa primera votación.
+- d) Obtiene la confianza por mayoría absoluta en esa primera votación.
 
 **98.** El Gobierno en funciones limita su gestión al despacho ordinario salvo:
 

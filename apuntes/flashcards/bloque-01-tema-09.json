@@ -74,8 +74,8 @@
     },
     {
       "id": 15,
-      "front": "Servicio al que dirige la Carpeta Ciudadana para acceder al contenido de una notificación electrónica pendiente de comparecencia.",
-      "back": "DEHú"
+      "front": "Servicio mínimo de la sede electrónica que permite localizar los puntos donde se presta asistencia para la presentación de escritos y documentos.",
+      "back": "Directorio geográfico de oficinas de asistencia"
     },
     {
       "id": 16,
@@ -99,8 +99,8 @@
     },
     {
       "id": 20,
-      "front": "Norma europea armonizada de referencia para los requisitos de accesibilidad de los productos y servicios de tecnologías de la información y la comunicación.",
-      "back": "EN 301 549"
+      "front": "Vía prevista en el artículo 10.2.b del Real Decreto 1112/2018 para pedir información de contenidos excluidos o exentos por carga desproporcionada.",
+      "back": "Solicitud de información accesible"
     },
     {
       "id": 21,
@@ -194,8 +194,8 @@
     },
     {
       "id": 39,
-      "front": "Sistema que permite comprobar la integridad de un documento administrativo mediante la introducción de un código en la sede electrónica correspondiente.",
-      "back": "Código seguro de verificación (CSV)"
+      "front": "Acto por el que un organismo público estatal crea o suprime su sede electrónica conforme al artículo 10.3 del Real Decreto 203/2021.",
+      "back": "Resolución de su Presidencia o Dirección"
     },
     {
       "id": 40,

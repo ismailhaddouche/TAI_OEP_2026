@@ -34,10 +34,10 @@
 
 **5.** Al delimitar la ISA de un procesador, señale el aspecto que se está especificando.
 
-- a) El proceso de fabricación física de los transistores.
-- b) El contrato funcional entre software y procesador, incluidos registros e instrucciones.
-- c) La geometría mecánica de la placa base.
-- d) El sistema de refrigeración de la CPU.
+- a) La tecnología de fabricación, el tamaño de los transistores y su disposición física.
+- b) El repertorio de instrucciones y los registros que el procesador expone al software.
+- c) Las dimensiones del encapsulado y los requisitos de refrigeración del chip.
+- d) La profundidad del cauce y el número de unidades de ejecución de un modelo concreto.
 
 **6.** ¿Cómo se amplía 10110110 de 8 a 16 bits conservando su valor en complemento a dos?
 
@@ -340,12 +340,12 @@
 - c) Dos valores consecutivos difieren en todos los bits.
 - d) Corrige cualquier error de dos bits.
 
-**49.** En transmisión asíncrona clásica, ¿qué elementos permiten delimitar una unidad de transmisión?
+**49.** Un enlace serie asíncrono transmite 1200 bit/s sin pausas. Cada carácter ocupa un bit de inicio, ocho de datos y uno de parada. ¿Cuántos bits de datos de usuario se transmiten por segundo?
 
-- a) Una dirección física de memoria.
-- b) Pulsos de una señal de reloj compartida.
-- c) Un registro de propósito general.
-- d) Bits de inicio y parada.
+- a) 1200 bit/s.
+- b) 120 bit/s.
+- c) 1040 bit/s.
+- d) 960 bit/s.
 
 **50.** Un equipo tiene Secure Boot habilitado y correctamente configurado en UEFI. Indique para qué se utiliza durante el arranque.
 
@@ -529,12 +529,12 @@
 - c) Desbordamiento con signo sin acarreo de salida.
 - d) Ambos indicadores.
 
-**76.** Una dirección virtual de 32 bits utiliza páginas de 4 KiB. ¿Cuántos bits corresponden al número de página?
+**76.** Un procesador puede emitir direcciones físicas de 20 bits y cada dirección identifica un octeto. ¿Qué capacidad total de espacio de direcciones puede representar?
 
-- a) 16.
-- b) 12.
-- c) 22.
-- d) 20.
+- a) 20 KiB.
+- b) 512 KiB.
+- c) 2 MiB.
+- d) 1 MiB.
 
 **77.** Cuatro núcleos ejecutan flujos independientes de instrucciones sobre datos diferentes. ¿Qué clasificación de Flynn describe el conjunto?
 
@@ -671,10 +671,10 @@
 
 **96.** ¿Qué implica necesariamente un fallo de TLB?
 
-- a) Se ha producido una interrupción de disco.
-- b) La memoria física está llena.
-- c) La página no está presente en RAM.
-- d) No se ha encontrado la traducción solicitada en esa caché de traducciones.
+- a) La traducción apunta a una página que reside en el almacenamiento secundario.
+- b) La traducción apunta a un marco físico que está reservado al núcleo.
+- c) El acceso ha agotado las entradas disponibles en la tabla de páginas.
+- d) La traducción solicitada no estaba en la caché de traducciones.
 
 **97.** En una imagen RGB de 800 × 600 píxeles y 24 bits por píxel, sin relleno ni cabeceras, ¿qué tamaño ocupan los datos?
 

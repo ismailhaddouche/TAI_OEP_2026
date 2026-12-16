@@ -214,8 +214,8 @@
     },
     {
       "id": 43,
-      "front": "Estándar que proporciona control de acceso a redes mediante autenticación basada en puertos y mecanismos EAP.",
-      "back": "IEEE 802.1X"
+      "front": "Equipo de acceso que media entre el suplicante y el servidor de autenticación en IEEE 802.1X y controla la admisión del puerto.",
+      "back": "Autenticador"
     },
     {
       "id": 44,

@@ -394,8 +394,8 @@
     },
     {
       "id": 79,
-      "front": "Estructura bidimensional de datos cuyos elementos se localizan mediante índices de fila y columna.",
-      "back": "Matriz"
+      "front": "Expresión C para obtener el número de elementos de un array local llamado vector a partir de su tamaño y del tamaño de su primer elemento.",
+      "back": "sizeof vector / sizeof vector[0]"
     },
     {
       "id": 80,

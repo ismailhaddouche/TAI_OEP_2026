@@ -6,10 +6,10 @@
 
 **1.** ¿Cuál es la naturaleza de la Carta de Derechos Digitales española de 2021?
 
-- a) Marco orientativo sobre derechos en el entorno digital, sin carácter normativo.
-- b) Ley orgánica que sustituye a la LOPDGDD.
-- c) Reglamento europeo de aplicación directa.
-- d) Real decreto que deroga el RGPD.
+- a) Marco de referencia sobre derechos en el entorno digital, sin rango normativo.
+- b) Desarrollo reglamentario directamente aplicable de los derechos de la LOPDGDD.
+- c) Convenio internacional ratificado por España sobre derechos digitales.
+- d) Norma con rango de ley que crea derechos digitales de aplicación directa.
 
 **2.** Conforme a la disposición adicional sexta LOPDGDD, ¿qué principal mínimo debe tener una deuda para que no quede excluida por razón de cuantía de los sistemas de información crediticia?
 
@@ -228,12 +228,12 @@
 - c) Transparencia de contenido sintético.
 - d) Sanciones por prácticas prohibidas.
 
-**33.** Para una empresa que no sea pyme, ¿qué límite máximo prevé el artículo 99 RIA por incumplir las prohibiciones del artículo 5?
+**33.** El artículo 99 RIA combina un importe fijo y un porcentaje del volumen de negocios mundial del ejercicio anterior. Para una empresa que no sea pyme, ¿qué límite establece por incumplir las prohibiciones del artículo 5?
 
-- a) 15 millones de euros o el 3 %, si es inferior.
-- b) 20 millones de euros o el 4 %, si es superior.
-- c) 35 millones de euros o el 7 % del volumen mundial anual anterior, si es superior.
-- d) 7,5 millones de euros o el 1 %, si es superior.
+- a) 15 millones de euros o el 3 % de dicha facturación, el mayor de ambos.
+- b) 20 millones de euros o el 4 % de dicha facturación, el mayor de ambos.
+- c) 35 millones de euros o el 7 % de dicha facturación, el mayor de ambos.
+- d) 7,5 millones de euros o el 1 % de dicha facturación, el mayor de ambos.
 
 **34.** ¿En qué plazo deben comunicarse las designaciones y ceses del delegado de protección de datos, conforme al artículo 34.3 y a la disposición adicional tercera LOPDGDD?
 
@@ -319,12 +319,12 @@
 - c) Evaluación de impacto presupuestario del despliegue.
 - d) Evaluación de impacto sobre los derechos fundamentales.
 
-**46.** Una empresa infringe los principios básicos de tratamiento del artículo 5 RGPD. ¿Cuál es el límite superior de multa del artículo 83.5 aplicable a empresas?
+**46.** Una empresa infringe los principios básicos del artículo 5 RGPD. ¿Qué límite establece el artículo 83.5 si el porcentaje de las alternativas se calcula sobre el volumen de negocios total mundial del ejercicio anterior?
 
-- a) 35 millones de euros o el 7 %, si es superior.
-- b) 10 millones de euros o el 2 %, si es superior.
-- c) 20 millones de euros o el 4 % del volumen mundial anual anterior, si es superior.
-- d) 20 millones de euros o el 4 %, si es inferior.
+- a) 35 millones de euros o el 7 % de esa facturación, el mayor de ambos.
+- b) 10 millones de euros o el 2 % de esa facturación, el mayor de ambos.
+- c) 20 millones de euros o el 4 % de esa facturación, el mayor de ambos.
+- d) 20 millones de euros o el 4 % de esa facturación, el menor de ambos.
 
 **47.** Según el artículo 51 RIA, ¿qué umbral de cálculo acumulado de entrenamiento genera la presunción de capacidades de gran impacto en un modelo de IA de uso general?
 
@@ -440,10 +440,10 @@
 
 **63.** ¿Cuál es la duración del mandato de la Presidencia de la AEPD?
 
-- a) Seis años, renovable indefinidamente.
-- b) Cinco años, renovable una vez por otro período de igual duración.
-- c) Cuatro años, no renovable.
-- d) Nueve años, no renovable.
+- a) Seis años, con posibilidad de renovar el mandato por otros seis.
+- b) Cinco años, con posibilidad de renovarlo una vez por otros cinco.
+- c) Cuatro años, sin posibilidad de renovar el mandato al vencer.
+- d) Cinco años, sin posibilidad de renovar el mandato al vencer.
 
 **64.** El deber del responsable de cumplir los principios de protección de datos y poder acreditarlo se denomina:
 
@@ -552,10 +552,10 @@
 
 **79.** ¿Cuál de estas funciones NO corresponde al delegado de protección de datos según el artículo 39 RGPD?
 
-- a) Asesorar sobre evaluaciones de impacto.
-- b) Supervisar el cumplimiento de la normativa.
-- c) Determinar por sí mismo las finalidades del tratamiento como función propia del cargo.
-- d) Cooperar con la autoridad de control.
+- a) Asesorar al responsable en la evaluación de impacto.
+- b) Supervisar la aplicación de la normativa de protección de datos.
+- c) Fijar las finalidades para las que se tratarán los datos.
+- d) Cooperar con la autoridad de control en materia de protección de datos.
 
 **80.** En el régimen de corresponsabilidad, el interesado puede ejercer sus derechos:
 

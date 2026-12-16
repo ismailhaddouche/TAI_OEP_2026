@@ -14,8 +14,8 @@
     },
     {
       "id": 3,
-      "front": "Almacén de configuración que contiene las opciones utilizadas por el gestor de arranque de Windows.",
-      "back": "BCD"
+      "front": "Utilidad de Windows que permite consultar y editar el almacén BCD para diagnosticar la configuración de arranque.",
+      "back": "BCDEdit"
     },
     {
       "id": 4,
@@ -224,8 +224,8 @@
     },
     {
       "id": 45,
-      "front": "Directorio de Linux que contiene archivos especiales que representan dispositivos físicos o virtuales.",
-      "back": "/dev"
+      "front": "Comando Linux que enumera los módulos del núcleo ya cargados, sin solicitar la carga de otro módulo.",
+      "back": "lsmod"
     },
     {
       "id": 46,
@@ -234,8 +234,8 @@
     },
     {
       "id": 47,
-      "front": "Archivo protegido de Linux que almacena hashes de contraseñas de cuentas locales y parámetros de caducidad.",
-      "back": "/etc/shadow"
+      "front": "Archivo de configuración de Linux que contiene las definiciones de los grupos locales, con sus nombres, identificadores y miembros.",
+      "back": "/etc/group"
     },
     {
       "id": 48,

@@ -36,7 +36,7 @@ Al esperar `Task.WhenAll(a, b)`, se obtiene el array con ambos resultados una ve
 
 ## Pregunta 9 · B
 
-El constructor depende de `ICalculador`, el contrato común. El contenedor puede proporcionar otro implementador sin modificar el controlador. [Bloque III, tema 5, § 7.2](../../bloque-03-desarrollo-de-sistemas/tema-05.md#72-host-capas-e-inyección-de-dependencias).
+El constructor del servicio depende del contrato `ICalculador`. Al cambiar su registro, el contenedor proporciona `CalculadorAlternativo` al mismo consumidor por petición. [Bloque III, tema 5, § 7.2](../../bloque-03-desarrollo-de-sistemas/tema-05.md#72-host-capas-e-inyección-de-dependencias).
 
 ## Pregunta 10 · C
 

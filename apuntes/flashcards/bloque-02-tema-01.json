@@ -184,18 +184,18 @@
     },
     {
       "id": 37,
-      "front": "Modalidad de comunicación que permite transmitir información en un único sentido sin posibilidad de respuesta por el mismo canal.",
-      "back": "Simplex"
+      "front": "Número de unidades de información binarias transmitidas por segundo en un enlace.",
+      "back": "Tasa binaria"
     },
     {
       "id": 38,
-      "front": "Modalidad de comunicación bidireccional que permite transmitir en ambos sentidos, pero no simultáneamente.",
-      "back": "Half-duplex"
+      "front": "Número de símbolos enviados por segundo, con independencia de cuántos bits codifica cada símbolo.",
+      "back": "Tasa de símbolos"
     },
     {
       "id": 39,
-      "front": "Modalidad de comunicación que permite transmitir información simultáneamente en ambos sentidos de una conexión.",
-      "back": "Full-duplex"
+      "front": "Representación de una secuencia de bits mediante niveles o transiciones de señal para transmitirla por un medio.",
+      "back": "Codificación de línea"
     },
     {
       "id": 40,
@@ -209,8 +209,8 @@
     },
     {
       "id": 42,
-      "front": "Mecanismo de detección de errores que calcula un resto mediante división polinómica sobre los datos transmitidos.",
-      "back": "CRC"
+      "front": "Modalidad de detección de errores que ajusta un bit para que el número total de unos de la palabra transmitida sea par.",
+      "back": "Paridad par"
     },
     {
       "id": 43,

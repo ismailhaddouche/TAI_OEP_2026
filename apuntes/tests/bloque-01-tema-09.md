@@ -139,10 +139,10 @@
 
 **20.** Señale cuál de las siguientes funciones corresponde a las áreas de conexión de Red SARA.
 
-- a) Asignación de poderes de representación.
-- b) Generación de índices electrónicos de expedientes.
-- c) Interconexión controlada con mecanismos de encaminamiento y protección de comunicaciones.
-- d) Expedición de copias auténticas en papel.
+- a) Expedir credenciales de representación para el acceso de usuarios externos.
+- b) Generar los índices de los expedientes que se intercambian entre organismos.
+- c) Interconectar las redes administrativas con control de encaminamiento y protección.
+- d) Resolver la validación jurídica de la firma de los expedientes que circulan.
 
 **21.** Una entidad pública quiere informar del grado de cumplimiento de los requisitos de accesibilidad y de los contenidos de su sitio web que no son accesibles. Indique el instrumento que debe utilizar.
 
@@ -258,10 +258,10 @@
 
 **37.** En una sede electrónica se debe informar sobre las actuaciones administrativas automatizadas de su ámbito. Indique el contenido que corresponde publicar.
 
-- a) Su relación, descripción del funcionamiento, mecanismos de transparencia y rendición de cuentas y datos utilizados.
-- b) La fecha de adquisición y la fecha de puesta en servicio de los equipos.
-- c) El nombre comercial del proveedor del software y la versión instalada.
-- d) El número anual de actuaciones, desglosado por departamento.
+- a) Relación de actuaciones, funcionamiento, mecanismos de transparencia y rendición de cuentas y datos utilizados.
+- b) Relación de actuaciones, costes de licitación, equipos instalados y entidades proveedoras.
+- c) Relación de actuaciones, inventario de licencias, fecha de adquisición y versiones del software.
+- d) Relación de actuaciones, número de expedientes y relación nominal de los operadores.
 
 **38.** El RD 1112/2018 atribuye la coordinación de las obligaciones de accesibilidad web en su ámbito a una unidad. Identifíquela entre las opciones.
 
@@ -426,10 +426,10 @@
 
 **61.** ¿Cuál es la finalidad del sistema técnico OOTS (Once-Only Technical System)?
 
-- a) Facilitar el intercambio transfronterizo de pruebas documentales entre autoridades en los procedimientos previstos.
-- b) Asignar identificadores DNS a las sedes nacionales.
-- c) Publicar las licitaciones de las Administraciones europeas.
-- d) Emitir certificados de firma para todos los ciudadanos europeos.
+- a) Intercambiar pruebas documentales entre autoridades de distintos países para los procedimientos previstos.
+- b) Obtener datos sobre licitaciones nacionales y publicarlos en un portal común europeo.
+- c) Verificar certificados electrónicos de operadores extranjeros en procedimientos de firma transfronteriza.
+- d) Registrar los dominios oficiales utilizados para identificar las sedes de los Estados miembros.
 
 **62.** En la modalidad reforzada de Cl@ve Permanente, además de usuario y contraseña se utiliza:
 

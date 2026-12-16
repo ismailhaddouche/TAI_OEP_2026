@@ -74,12 +74,12 @@
 - c) Builder.
 - d) Prototype.
 
-**11.** ¿Qué símbolo representa una interfaz provista en la notación de componentes UML denominada lollipop?
+**11.** ¿Cómo se representa una interfaz provista por un componente en un diagrama UML?
 
-- a) Semicírculo o socket.
-- b) Triángulo hueco.
-- c) Rombo negro.
-- d) Círculo unido al componente mediante un segmento.
+- a) Un semicírculo unido al componente mediante un segmento.
+- b) Un triángulo hueco unido al componente mediante un segmento.
+- c) Un rombo relleno unido al componente mediante un segmento.
+- d) Un círculo unido al componente mediante un segmento.
 
 **12.** ¿Qué palabra reservada de C# indica que un método sustituye la implementación de un miembro virtual heredado?
 

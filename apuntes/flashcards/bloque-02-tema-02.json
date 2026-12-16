@@ -79,13 +79,13 @@
     },
     {
       "id": 16,
-      "front": "Tecnología inalámbrica de corto alcance en la banda de 2,4 GHz utilizada para conectar auriculares, teclados y otros periféricos personales.",
-      "back": "Bluetooth"
+      "front": "Campo de un descriptor USB que identifica al fabricante del dispositivo en la enumeración.",
+      "back": "VID (Vendor ID)"
     },
     {
       "id": 17,
-      "front": "Modalidad de Bluetooth diseñada para dispositivos que necesitan intercambiar datos con un consumo energético reducido.",
-      "back": "Bluetooth Low Energy (BLE)"
+      "front": "Campo de un descriptor USB que identifica el producto dentro del espacio de identificadores del fabricante.",
+      "back": "PID (Product ID)"
     },
     {
       "id": 18,
@@ -499,8 +499,8 @@
     },
     {
       "id": 100,
-      "front": "Protocolo de transporte utilizado habitualmente para transmitir flujos multimedia en tiempo real mediante marcas temporales y números de secuencia.",
-      "back": "RTP"
+      "front": "Protocolo que acompaña a RTP en videoconferencia para comunicar estadísticas de recepción y datos de sincronización de los flujos.",
+      "back": "RTCP"
     }
   ]
 }

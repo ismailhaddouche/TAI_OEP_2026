@@ -517,10 +517,10 @@
 
 **74.** ¿Qué caracteriza a MVCC?
 
-- a) Mantiene versiones de datos que permiten lecturas coherentes según el aislamiento.
-- b) Sustituye los índices por tablas hash.
-- c) Elimina todos los conflictos entre escritores.
-- d) Impide toda lectura concurrente con una escritura.
+- a) Mantiene versiones de los datos para dar lecturas coherentes según el aislamiento.
+- b) Mantiene un bloqueo de lectura global mientras cada escritor confirma sus cambios.
+- c) Mantiene una sola versión que solo puede leerse si no hay ninguna escritura activa.
+- d) Mantiene una copia de respaldo completa por cada transacción de escritura.
 
 **75.** En Cassandra, con `PRIMARY KEY ((centro, equipo), instante)`, ¿cuál es la clave de partición?
 
@@ -627,19 +627,19 @@
 - c) GemStone/S.
 - d) Apache CouchDB.
 
-**90.** Con N=5 réplicas fijas, R=2 y W=3, ¿qué puede afirmarse?
+**90.** Con cinco réplicas fijas se exige confirmación de tres para cada escritura y de una para cada lectura. ¿Qué solapamiento queda garantizado por esos tamaños?
 
-- a) La suma de los cuórums basta para garantizar linealizabilidad.
-- b) No se garantiza el solapamiento de lectura y escritura.
-- c) Se garantiza el solapamiento porque R+W=N.
-- d) Se garantiza que todas las réplicas tengan la última versión.
+- a) Lectura y escritura comparten réplica; dos escrituras pueden ser disjuntas.
+- b) Dos escrituras comparten réplica; lectura y escritura pueden ser disjuntas.
+- c) Tanto dos escrituras como una lectura y una escritura comparten réplica.
+- d) Los conjuntos de confirmación pueden ser disjuntos en ambos casos.
 
 **91.** ¿Qué finalidad tiene un checkpoint en la recuperación de un SGBD?
 
-- a) Eliminar la necesidad de persistir transacciones.
-- b) Establecer un punto de referencia que limite parte del trabajo de recuperación.
-- c) Crear una clave primaria para cada tabla.
-- d) Sustituir todas las copias de seguridad.
+- a) Marcar todas las transacciones en curso como confirmadas antes de un fallo.
+- b) Fijar un punto de referencia que reduzca el trabajo de recuperación.
+- c) Eliminar el historial del registro y repetir todas las operaciones al reiniciar.
+- d) Crear un volcado completo que sustituya a la última copia de seguridad.
 
 **92.** ¿Qué comando Redis añade o actualiza un miembro de un conjunto ordenado con una puntuación?
 

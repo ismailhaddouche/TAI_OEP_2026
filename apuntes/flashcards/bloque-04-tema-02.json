@@ -84,13 +84,13 @@
     },
     {
       "id": 17,
-      "front": "Motor de almacenamiento de MySQL que admite transacciones ACID, claves foráneas y bloqueo de filas.",
-      "back": "InnoDB"
+      "front": "Opción de SQL Server que permite una copia completa extraordinaria sin cambiar la base de las copias diferenciales ordinarias.",
+      "back": "COPY_ONLY"
     },
     {
       "id": 18,
-      "front": "Motor de almacenamiento MySQL no transaccional que utiliza archivos MYD para los datos y MYI para los índices.",
-      "back": "MyISAM"
+      "front": "Motor de MariaDB con mecanismos de recuperación ante fallos, concebido como alternativa a MyISAM.",
+      "back": "Aria"
     },
     {
       "id": 19,

@@ -237,7 +237,7 @@ Ya existe un justificante de la solicitud 101. Se intenta insertar otro con un `
 
 ### 2.16. Pregunta 16
 
-Para incorporar al servidor PHP una biblioteca de generación de justificantes, se desea gestionar las dependencias mediante los archivos `composer.json` y `composer.lock`. ¿Qué herramienta corresponde?
+El servidor PHP incorpora una biblioteca de generación de justificantes. En cada despliegue se deben instalar las versiones de las dependencias directas y transitivas fijadas en el archivo de bloqueo del proyecto. ¿Qué gestor se utiliza en este ecosistema?
 
 - A) npm.
 - B) NuGet.

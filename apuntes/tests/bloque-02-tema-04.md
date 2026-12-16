@@ -62,10 +62,10 @@
 
 **9.** Un segmento tiene dirección base 8000 y longitud de 600 bytes. Si los desplazamientos válidos empiezan en cero, ¿qué ocurre al intentar acceder al desplazamiento 600?
 
-- a) Dirección física 8600 válida.
-- b) Dirección física 600 válida.
-- c) Dirección física 8000 válida.
-- d) El acceso es inválido: el último desplazamiento válido es 599.
+- a) El acceso es válido y se obtiene la dirección 8600.
+- b) El acceso es válido y se obtiene la dirección 600.
+- c) El acceso es válido y se obtiene la dirección 8000.
+- d) El acceso rebasa el límite del segmento.
 
 **10.** En los estados de hilo documentados de Windows NT, ¿qué significa Standby?
 
@@ -419,10 +419,10 @@
 
 **60.** En la organización de un sistema de archivos, un extent se describe como:
 
-- a) Un rango de bloques consecutivos identificado mediante inicio y longitud.
-- b) Una tabla de procesos bloqueados.
-- c) Una cadena de nombres de usuario.
-- d) Una copia del directorio raíz.
+- a) Un rango de bloques contiguos descrito por inicio y longitud.
+- b) Un mapa que registra individualmente todos los bloques libres.
+- c) Una entrada de directorio que asocia un nombre a su inodo.
+- d) Una cadena que enlaza cada bloque de un archivo con el siguiente.
 
 **61.** ¿Qué comando permite consultar los procesos en ejecución desde CMD?
 

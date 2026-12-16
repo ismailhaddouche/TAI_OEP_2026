@@ -308,7 +308,7 @@ USB Type-C define el conector. El soporte de USB4 y de salida de vídeo depende 
 
 ## Pregunta 77 · A
 
-El miembro menor limita a 2 TB el espacio utilizado en cada disco. Con tres miembros en RAID 5, quedan (3 − 1) × 2 = 4 TB útiles después de dedicar una capacidad equivalente a la paridad. [IBM, niveles RAID](https://www.ibm.com/docs/en/power10/9786-42H?topic=overview-raid-level-summary) · [Bloque II, tema 2, § 6.3](../../bloque-02-tecnologia-basica/tema-02.md#63-raid-4-raid-5-y-raid-6).
+En el disco de 3 TB queda 1 TB fuera del conjunto y en el de 4 TB quedan 2 TB. Los 3 TB no utilizados por la diferencia de tamaños son independientes del espacio que ocupa la paridad. [IBM, niveles RAID](https://www.ibm.com/docs/en/power10/9786-42H?topic=overview-raid-level-summary) · [Bloque II, tema 2, § 6.3](../../bloque-02-tecnologia-basica/tema-02.md#63-raid-4-raid-5-y-raid-6).
 
 ## Pregunta 78 · D
 

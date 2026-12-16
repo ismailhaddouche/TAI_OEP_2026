@@ -360,7 +360,7 @@ Apache CouchDB es un gestor documental que almacena documentos JSON y proporcion
 
 ## Pregunta 90 · B
 
-Si las escrituras se confirman en tres réplicas y se leen las otras dos, ambos conjuntos son disjuntos. Su suma iguala el total disponible y el solapamiento queda sin garantizar. [Bloque II, tema 5, § 8.4](../../bloque-02-tecnologia-basica/tema-05.md#84-consistencia-eventual-base-y-cuórum).
+Dos conjuntos de tres réplicas entre cinco se cruzan porque 3 + 3 supera 5. Una lectura de una sola réplica puede elegir cualquiera de las dos que no confirmaron una escritura. [Bloque II, tema 5, § 8.4](../../bloque-02-tecnologia-basica/tema-05.md#84-consistencia-eventual-base-y-cuórum).
 
 ## Pregunta 91 · B
 

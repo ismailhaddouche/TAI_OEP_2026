@@ -196,7 +196,7 @@ En el código Gray reflejado, dos valores consecutivos tienen distancia de Hammi
 
 ## Pregunta 49 · D
 
-La transmisión asíncrona clásica usa un bit de inicio para sincronizar la recepción de cada carácter y uno o más bits de parada para marcar su final. [Bloque II, tema 1, § 3.2](../../bloque-02-tecnologia-basica/tema-01.md#32-modalidades-de-transmisión).
+Cada carácter ocupa diez intervalos de bit, de los que ocho corresponden a datos. El caudal útil es 1200 × 8 ÷ 10 = 960 bit/s. [Bloque II, tema 1, § 3.2](../../bloque-02-tecnologia-basica/tema-01.md#32-modalidades-de-transmisión).
 
 ## Pregunta 50 · D
 
@@ -304,7 +304,7 @@ SIMD significa una sola instrucción sobre múltiples datos. La misma operación
 
 ## Pregunta 76 · D
 
-Una página de 4 KiB tiene 2¹² bytes, así que hacen falta 12 bits de desplazamiento. Los 20 bits restantes de la dirección virtual de 32 bits identifican la página. [Bloque II, tema 1, § 6.3](../../bloque-02-tecnologia-basica/tema-01.md#63-direccionamiento-y-memoria-virtual).
+Veinte bits permiten formar 2²⁰ direcciones. Como cada una identifica un octeto, el espacio direccionable es de 2²⁰ octetos, es decir, 1 MiB. [Bloque II, tema 1, § 6.3](../../bloque-02-tecnologia-basica/tema-01.md#63-direccionamiento-y-memoria-virtual).
 
 ## Pregunta 77 · A
 

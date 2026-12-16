@@ -384,10 +384,10 @@
 
 **55.** En la firma de una actuación administrativa automatizada, ¿cuál de los sistemas enumerados está previsto en el artículo 42 de la Ley 40/2015?
 
-- a) Contraseña compartida entre todos los empleados.
-- b) Identificador de sesión del navegador del ciudadano.
-- c) Código seguro de verificación vinculado a la administración u órgano correspondiente.
-- d) Firma manuscrita escaneada de cualquier funcionario.
+- a) Identificación por clave concertada de la persona interesada.
+- b) Número de registro asociado al asiento de entrada del documento.
+- c) Código seguro de verificación vinculado a la entidad actuante.
+- d) Certificado personal del funcionario que supervisa el sistema.
 
 **56.** La Comisión publica un sistema de identificación electrónica notificado que cumple las condiciones de reconocimiento del artículo 6 de eIDAS. ¿Cuál es el plazo máximo de reconocimiento desde esa publicación?
 
@@ -398,10 +398,10 @@
 
 **57.** Salvo las excepciones legales, ¿en qué plazo puede confirmarse mediante correo electrónico la recepción de una aceptación contractual conforme al artículo 28 LSSI-CE?
 
-- a) Dentro de las 48 horas siguientes.
-- b) En los diez días naturales siguientes.
-- c) Dentro de las 24 horas siguientes a la recepción de la aceptación.
-- d) En los cinco días hábiles siguientes.
+- a) Dentro de las 48 horas siguientes a la recepción.
+- b) Dentro de los diez días naturales siguientes a la recepción.
+- c) Dentro de las 24 horas siguientes a la recepción.
+- d) Dentro de los cinco días hábiles siguientes a la recepción.
 
 **58.** ¿A qué ministerio corresponde la competencia de expedición y gestión del DNI, ejercida mediante la Dirección General de la Policía?
 

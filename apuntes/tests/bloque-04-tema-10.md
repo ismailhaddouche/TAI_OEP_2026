@@ -655,12 +655,12 @@
 - c) 100 %.
 - d) 50 %.
 
-**94.** ¿Cuál es el tamaño mínimo de una trama Ethernet básica sin VLAN desde la MAC de destino hasta FCS?
+**94.** Una trama Ethernet II básica sin VLAN transporta 37 octetos de datos de capa superior. ¿Cuántos octetos de relleno necesita para alcanzar la longitud mínima de la trama?
 
-- a) 46 octetos.
-- b) 64 octetos.
-- c) 60 octetos.
-- d) 72 octetos.
+- a) 23 octetos.
+- b) 9 octetos.
+- c) 13 octetos.
+- d) 27 octetos.
 
 **95.** Dos interfaces Ethernet compatibles deben acordar la velocidad y el dúplex del enlace. El procedimiento previsto para ello se denomina:
 

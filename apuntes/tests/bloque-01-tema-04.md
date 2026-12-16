@@ -375,12 +375,12 @@
 - c) Adjudicación por sorteo entre quienes cumplan requisitos.
 - d) Elección mediante oposición.
 
-**54.** ¿Cuál es uno de los supuestos de sujeción de entidades privadas a publicidad activa por el criterio relativo a sus ingresos anuales?
+**54.** Cuando la sujeción a publicidad activa de una entidad privada se determina por la proporción de ingresos anuales procedente de ayudas o subvenciones públicas, ¿qué umbrales exige el artículo 3.b de la Ley 19/2013?
 
-- a) Al menos el 30 % y alcanza 10.000 euros.
-- b) Al menos el 40 % procede de ayudas públicas y alcanza 5.000 euros.
-- c) Al menos el 50 % y alcanza 1.000 euros.
-- d) Al menos el 25 % y alcanza 5.000 euros.
+- a) El 30 % o más de ayudas públicas, con un mínimo de 10.000 euros.
+- b) El 40 % o más de ayudas públicas, con un mínimo de 5.000 euros.
+- c) El 50 % o más de ayudas públicas, con un mínimo de 1.000 euros.
+- d) El 25 % o más de ayudas públicas, con un mínimo de 5.000 euros.
 
 **55.** Según el artículo 20 EBEP, ¿cuál NO es un principio de los sistemas de evaluación del desempeño?
 
@@ -503,10 +503,10 @@
 
 **72.** La comisión de servicios regulada en el artículo 64 RD 364/1995 para cobertura urgente de una vacante tiene duración máxima de:
 
-- a) Tres años improrrogables.
-- b) Dos años, prorrogables otros dos.
-- c) Seis meses improrrogables.
-- d) Un año, prorrogable otro si no se ha cubierto definitivamente.
+- a) Tres años, con posible prórroga si continúa vacante el puesto.
+- b) Dos años, con posible prórroga por un período adicional idéntico.
+- c) Seis meses, con posible prórroga hasta que se convoque el puesto.
+- d) Un año, con posible prórroga de otro si sigue sin cobertura definitiva.
 
 **73.** Conforme al artículo 23 EBEP, ¿qué conceptos integran las retribuciones básicas?
 
@@ -545,10 +545,10 @@
 
 **78.** Según el artículo 54 EBEP, ante una orden profesional que constituya infracción manifiesta del ordenamiento, el empleado debe:
 
-- a) No obedecerla y ponerla inmediatamente en conocimiento de los órganos de inspección procedentes.
-- b) Solicitar autorización sindical antes de actuar.
-- c) Ejecutarla y formular impugnación después de haberla cumplido.
-- d) Obedecerla si es escrita.
+- a) Abstenerse de cumplirla e informar de inmediato a los órganos de inspección procedentes.
+- b) Abstenerse de cumplirla y esperar la decisión de la representación sindical.
+- c) Cumplirla si procede de un superior y comunicarla después a la inspección.
+- d) Cumplirla una vez ratificada por escrito y pedir su revisión posterior.
 
 **79.** El permiso por lactancia de un menor de doce meses constituye un derecho:
 

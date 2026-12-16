@@ -89,8 +89,8 @@
     },
     {
       "id": 18,
-      "front": "Familia IEEE de especificaciones de capa física y acceso al medio para redes locales inalámbricas.",
-      "back": "IEEE 802.11"
+      "front": "Observación de mensajes de pertenencia a grupos que usa un switch para limitar el reenvío de multicast IPv6 a los puertos interesados.",
+      "back": "MLD snooping"
     },
     {
       "id": 19,

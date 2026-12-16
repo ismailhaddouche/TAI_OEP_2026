@@ -232,7 +232,7 @@ El contrato de J1 exige que `publicado` sea booleano sin conversiones implícita
 
 ### 2.16. Pregunta 16
 
-En el mensaje SOAP S1, ¿qué elemento contiene la operación de aplicación ObtenerDocumento?
+Si el servicio que recibe S1 debe devolver un fallo SOAP 1.2, ¿dónde coloca `soap:Fault` para que se interprete como el error del mensaje?
 
 ```xml
 <soap:Envelope
@@ -246,10 +246,10 @@ En el mensaje SOAP S1, ¿qué elemento contiene la operación de aplicación Obt
 </soap:Envelope>
 ```
 
-- A) soap:Body.
-- B) soap:Header.
-- C) soap:Fault.
-- D) soap:Envelope directamente, sin contenedor.
+- A) Como único elemento hijo de `soap:Body`.
+- B) Como único elemento hijo de `soap:Header`.
+- C) Dentro de `doc:ObtenerDocumento`, junto a `doc:id`.
+- D) Como hijo directo de `soap:Envelope`, después de `soap:Body`.
 
 ### 2.17. Pregunta 17
 

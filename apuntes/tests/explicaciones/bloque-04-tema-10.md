@@ -376,7 +376,7 @@ En las hipótesis clásicas de Slotted ALOHA, el rendimiento máximo es 1/e. Equ
 
 ## Pregunta 94 · B
 
-Una trama Ethernet básica de tamaño mínimo consta de 14 octetos de cabecera MAC, al menos 46 de datos y relleno, y 4 de FCS. El total es de 64 octetos entre la MAC de destino y FCS. [IEEE 802.3, estándar Ethernet](https://standards.ieee.org/ieee/802.3/10422/) · [Bloque IV, tema 10, § 5.2](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#52-trama-ethernet).
+Los 14 octetos de cabecera MAC y los cuatro de FCS dejan 46 octetos mínimos para datos y relleno. Con 37 octetos de datos faltan nueve. [IEEE 802.3, estándar Ethernet](https://standards.ieee.org/ieee/802.3/10422/) · [Bloque IV, tema 10, § 5.2](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#52-trama-ethernet).
 
 ## Pregunta 95 · B
 

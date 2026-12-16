@@ -412,10 +412,10 @@
 
 **59.** Al diseñar un servicio `stateless`, se establece cómo manejar el estado de una petición a otra. Seleccione la afirmación que describe ese diseño.
 
-- a) No puede acceder a datos persistentes.
-- b) No puede utilizar conexiones TCP.
-- c) No admite autenticación.
-- d) No depende de estado conversacional de solicitudes anteriores conservado en el servidor.
+- a) El servidor reconstruye cada petición a partir de la sesión que dejó la anterior.
+- b) El servidor conserva el contexto de la conversación mientras siga abierta la conexión.
+- c) Cada petición aporta solo los cambios sobre el estado de sesión previo.
+- d) Cada petición aporta el contexto necesario para procesarla de forma independiente.
 
 **60.** Después de varios fallos de una dependencia, un servicio deja de llamarla temporalmente y comprueba más adelante si se ha recuperado. Identifique el patrón aplicado.
 

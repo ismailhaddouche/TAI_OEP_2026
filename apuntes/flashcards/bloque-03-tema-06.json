@@ -199,8 +199,8 @@
     },
     {
       "id": 40,
-      "front": "Método HTTP que permite consultar las opciones de comunicación disponibles para un recurso o servidor.",
-      "back": "OPTIONS"
+      "front": "Consulta previa que el navegador envía con OPTIONS antes de determinadas peticiones entre orígenes para saber si el servidor las admite.",
+      "back": "Preflight CORS"
     },
     {
       "id": 41,
@@ -244,8 +244,8 @@
     },
     {
       "id": 49,
-      "front": "Código HTTP que indica que el servidor comprende la petición, pero se niega a satisfacerla.",
-      "back": "403 Forbidden"
+      "front": "Cabecera de respuesta que permite indicar, tras crear un recurso con 201, la URI del recurso creado.",
+      "back": "Location"
     },
     {
       "id": 50,
@@ -274,8 +274,8 @@
     },
     {
       "id": 55,
-      "front": "Código HTTP que indica que el servidor no está disponible temporalmente, por ejemplo por mantenimiento o sobrecarga.",
-      "back": "503 Service Unavailable"
+      "front": "Operación de una saga que contrarresta el efecto de una transacción local ya confirmada cuando falla una etapa posterior.",
+      "back": "Compensación"
     },
     {
       "id": 56,
@@ -299,13 +299,13 @@
     },
     {
       "id": 60,
-      "front": "Versión de HTTP que utiliza tramas binarias y multiplexa varios flujos sobre una misma conexión TCP.",
-      "back": "HTTP/2"
+      "front": "Patrón que registra en una misma transacción local el cambio de negocio y el evento pendiente de publicar.",
+      "back": "Transactional outbox"
     },
     {
       "id": 61,
-      "front": "Versión de HTTP que utiliza QUIC como protocolo de transporte en lugar de TCP directamente.",
-      "back": "HTTP/3"
+      "front": "Patrón en el que la aplicación lee primero la caché y carga desde el almacén persistente las entradas que faltan.",
+      "back": "Cache-Aside"
     },
     {
       "id": 62,

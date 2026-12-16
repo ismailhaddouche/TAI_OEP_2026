@@ -161,9 +161,9 @@
 **23.** Con carácter general, ¿en qué plazo se expide una copia auténtica solicitada de un documento público administrativo válidamente emitido?
 
 - a) Quince días hábiles desde la recepción en el registro electrónico competente.
-- b) Tres meses desde la solicitud.
-- c) Un mes desde la emisión del documento.
-- d) Diez días desde la emisión del documento.
+- b) Diez días hábiles desde la recepción en el registro electrónico competente.
+- c) Quince días naturales desde la recepción en el registro electrónico competente.
+- d) Un mes desde la recepción en el registro electrónico competente.
 
 **24.** Una notificación electrónica válida se pone a disposición del interesado, pero no se envía el aviso a su teléfono. Conforme al artículo 41.6 LPAC:
 
@@ -342,10 +342,10 @@
 
 **49.** Un órgano propone sustituir una medida del anexo II del ENS por otra compensatoria. Seleccione la condición que debe cumplir la sustitución.
 
-- a) Coste inferior, aunque disminuya la protección.
-- b) Autorización verbal del proveedor.
-- c) Aplicación temporal sin evaluación del riesgo.
-- d) Protección al menos equivalente, justificada documentalmente y compatible con principios y requisitos mínimos.
+- a) Protección de menor alcance si el coste de la medida original resulta desproporcionado.
+- b) Protección equivalente y validación del proveedor, sin documentar la decisión.
+- c) Protección temporal mientras se aplaza la evaluación de la medida original.
+- d) Protección al menos equivalente, con justificación documentada y respeto de los requisitos mínimos.
 
 **50.** ¿Durante cuánto tiempo puede extenderse el plazo de dos años de auditoría si concurren impedimentos de fuerza mayor no imputables al titular?
 
@@ -601,10 +601,10 @@
 
 **86.** A efectos del artículo 43 LPAC, la comparecencia en sede electrónica se produce mediante:
 
-- a) Consulta de la página principal de la sede sin identificación.
-- b) Acceso del interesado o su representante debidamente identificado al contenido de la notificación.
-- c) Descarga de cualquier documento público de la sede.
-- d) Envío del aviso de disponibilidad por correo electrónico.
+- a) Acceso de una persona identificada a la página principal de la sede.
+- b) Acceso del interesado o su representante identificados al contenido de la notificación.
+- c) Acceso a la lista de notificaciones, sin abrir la que se ha puesto a disposición.
+- d) Acceso del destinatario al aviso enviado por correo electrónico o al móvil.
 
 **87.** De las siguientes descripciones, seleccione la que identifica una actuación administrativa automatizada conforme al artículo 41 LRJSP.
 

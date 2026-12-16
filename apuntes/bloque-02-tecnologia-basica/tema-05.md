@@ -455,7 +455,7 @@ Según el <u>teorema CAP</u>, durante una partición de red resulta imposible ga
 
 Con **consistencia eventual**, las réplicas convergen si dejan de llegar escrituras y se pueden propagar las actualizaciones pendientes. **BASE** reúne tres ideas. Basically Available da prioridad a la disponibilidad. Soft State implica que el estado puede cambiar al propagarse una actualización. Eventually Consistent describe la convergencia eventual. Un sistema puede combinar transacciones ACID con replicación de consistencia eventual.
 
-Un **cuórum** fija cuántas réplicas deben responder. Si hay **N** réplicas fijas, se piden **R** respuestas para leer y **W** para escribir. **R + W > N** garantiza que una lectura y una escritura compartan al menos una réplica. Con N = 5 y W = 3, hacen falta al menos R = 3. Con R = 2, los dos grupos podrían ser disjuntos. La linealizabilidad requiere garantías adicionales del protocolo.
+Un **cuórum** fija cuántas réplicas deben responder. Si hay **N** réplicas fijas, se piden **R** respuestas para leer y **W** para escribir. **R + W > N** garantiza que una lectura y una escritura compartan al menos una réplica. **2 × W > N** garantiza el solapamiento entre dos escrituras. Con N = 5 y W = 3, dos escrituras se solapan y para garantizar también el solapamiento con una lectura hace falta al menos R = 3. La linealizabilidad requiere garantías adicionales del protocolo.
 
 ### 8.5. Confirmación distribuida en dos fases
 

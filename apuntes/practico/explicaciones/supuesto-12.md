@@ -64,7 +64,7 @@ En JSON, true sin comillas es un literal booleano. Con comillas se convierte en 
 
 ## Pregunta 16 · A
 
-El cuerpo SOAP contiene la operación de aplicación ObtenerDocumento y su parámetro. Envelope es el contenedor general del mensaje. [Bloque III, tema 6, § 7.1](../../bloque-03-desarrollo-de-sistemas/tema-06.md#71-estructura-y-versiones).
+Para representar un fallo SOAP 1.2, `soap:Fault` debe ser el único elemento hijo del cuerpo de la respuesta. [W3C, SOAP 1.2, § 5.4](https://www.w3.org/TR/soap12-part1/#soapfault) · [Bloque III, tema 6, § 7.1](../../bloque-03-desarrollo-de-sistemas/tema-06.md#71-estructura-y-versiones).
 
 ## Pregunta 17 · A
 

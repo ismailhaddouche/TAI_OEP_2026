@@ -265,9 +265,9 @@
 
 **38.** ¿Cuáles son los tres grandes procesos o grupos de procesos de MÉTRICA versión 3?
 
-- a) Construcción, pruebas y retirada.
-- b) Planificación, desarrollo y mantenimiento de sistemas de información.
-- c) Análisis, diseño y programación.
+- a) Planificación, construcción y explotación.
+- b) Planificación, desarrollo y mantenimiento.
+- c) Análisis, diseño e implantación.
 - d) Inicio, elaboración y transición.
 
 **39.** ¿Qué herramienta se asocia a documentación técnica y referencia de API del ecosistema .NET?

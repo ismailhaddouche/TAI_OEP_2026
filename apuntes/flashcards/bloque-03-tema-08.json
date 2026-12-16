@@ -479,18 +479,18 @@
     },
     {
       "id": 96,
-      "front": "Sistema de identificadores normalizados para referenciar vulnerabilidades concretas de seguridad divulgadas públicamente.",
-      "back": "CVE"
+      "front": "Defensa que mantiene separados los valores externos y la instrucción SQL al enviarlos al motor de datos.",
+      "back": "Consultas parametrizadas"
     },
     {
       "id": 97,
-      "front": "Catálogo de categorías de debilidades de software y hardware que permite clasificar los defectos que originan vulnerabilidades.",
-      "back": "CWE"
+      "front": "Defensa que representa el texto no confiable como datos según el contexto en el que se mostrará, por ejemplo, como texto HTML.",
+      "back": "Codificación contextual de salida"
     },
     {
       "id": 98,
-      "front": "Sistema de puntuación normalizado que estima la gravedad técnica de una vulnerabilidad mediante métricas y valores numéricos.",
-      "back": "CVSS"
+      "front": "Comprobación de que los datos recibidos cumplen el formato, longitud, tipo y reglas aceptados antes de procesarlos.",
+      "back": "Validación de entradas"
     },
     {
       "id": 99,

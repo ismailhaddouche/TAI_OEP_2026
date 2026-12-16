@@ -90,9 +90,9 @@
 
 **13.** El artículo 16 de la Ley Orgánica 1/2004 prevé, en el Consejo Interterritorial del Sistema Nacional de Salud, un órgano que apoya técnicamente y orienta la planificación de las medidas sanitarias frente a la violencia de género. Identifíquelo.
 
-- a) Consejo de Participación de la Mujer.
-- b) Comisión Interministerial de Igualdad.
-- c) Consejo Nacional de la Discapacidad.
+- a) Comisión de Salud Pública del Consejo Interterritorial.
+- b) Comisión de Recursos Humanos del Consejo Interterritorial.
+- c) Comisión Delegada del Consejo Interterritorial.
 - d) Comisión contra la Violencia de Género del Consejo Interterritorial.
 
 **14.** La manifestación externa de la identidad sexual de una persona recibe la siguiente denominación:
@@ -202,9 +202,9 @@
 
 **29.** Una política pública incorpora el principio de igualdad desde su diseño hasta la evaluación. ¿Cómo denomina el artículo 15 de la LO 3/2007 esa integración?
 
-- a) Acción positiva individual.
-- b) Representación equilibrada.
-- c) Evaluación disciplinaria.
+- a) Acción positiva en favor de colectivos con desventajas.
+- b) Representación equilibrada de mujeres y hombres.
+- c) Evaluación del impacto de género en proyectos normativos.
 - d) Transversalidad del principio de igualdad de trato.
 
 **30.** La accesibilidad universal comprende, conforme al TRLGDPD:
@@ -377,9 +377,9 @@
 
 **54.** Según el RD 752/2022, ¿quién preside el Observatorio Estatal de Violencia sobre la Mujer?
 
-- a) La persona titular del Instituto de las Mujeres.
-- b) La persona titular del Consejo de Estado.
-- c) La persona titular de la Presidencia del Congreso.
+- a) La persona titular de la Dirección del Instituto de las Mujeres.
+- b) La persona titular de la Secretaría de Estado de Igualdad.
+- c) La persona titular del Ministerio de Igualdad.
 - d) La persona titular de la Delegación del Gobierno contra la Violencia de Género.
 
 **55.** Una persona sufre trato discriminatorio porque se le atribuye equivocadamente una característica protegida. ¿Cómo se denomina esta modalidad?

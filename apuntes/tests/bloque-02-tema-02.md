@@ -384,10 +384,10 @@
 
 **55.** En comparación con MBR, es una característica de GPT:
 
-- a) Uso obligatorio de partición extendida.
-- b) Cuatro entradas de partición primaria.
+- a) Uso de una partición extendida para superar las cuatro entradas primarias.
+- b) Reparto entre cuatro particiones primarias sin una tabla de respaldo.
 - c) Tablas primaria y de respaldo con comprobaciones de integridad.
-- d) Ausencia de identificadores de partición.
+- d) Identificación de las particiones mediante su posición, sin identificador único.
 
 **56.** Una base Thunderbolt ofrece una salida de vídeo y acceso a dispositivos de expansión con conexión PCI Express. ¿Qué dos protocolos de la lista transporta de forma nativa el enlace Thunderbolt?
 
@@ -537,12 +537,12 @@
 - c) Las prestaciones dependen también del cable y los dispositivos.
 - d) Puede admitir USB Power Delivery.
 
-**77.** Tres discos de 2, 3 y 4 TB se agrupan en un RAID 5 convencional que limita cada miembro al tamaño del menor. Sin contar metadatos ni reservas, ¿qué capacidad útil se obtiene?
+**77.** Un RAID 5 convencional combina discos de 2, 3 y 4 TB y limita el espacio usado en cada miembro al del disco menor. ¿Cuánta capacidad bruta de esos discos queda fuera del conjunto por esa diferencia de tamaños?
 
-- a) 4 TB.
-- b) 6 TB.
-- c) 7 TB.
-- d) 9 TB.
+- a) 3 TB.
+- b) 2 TB.
+- c) 5 TB.
+- d) 4 TB.
 
 **78.** ¿Qué arquitectura central de videoconferencia mezcla o compone los flujos multimedia antes de distribuirlos?
 

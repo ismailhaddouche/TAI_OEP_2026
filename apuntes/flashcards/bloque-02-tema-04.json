@@ -244,8 +244,8 @@
     },
     {
       "id": 49,
-      "front": "Servicio de directorio de Microsoft que administra identidades, equipos y recursos de dominios mediante una estructura jerárquica.",
-      "back": "Active Directory Domain Services"
+      "front": "Subárbol del Registro de Windows que conserva la información de autenticación de las cuentas locales del equipo.",
+      "back": "SAM"
     },
     {
       "id": 50,

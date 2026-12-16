@@ -263,12 +263,12 @@
 - c) 14, 18, 21.
 - d) 9, 21.
 
-**38.** Un ABB vacío recibe, por orden, las claves 20, 10, 30, 5, 15, 25. ¿Cuál es su preorden?
+**38.** Un árbol binario de búsqueda vacío recibe en este orden las claves 20, 10, 30, 5, 15 y 12. ¿En qué orden se visitan sus claves en preorden?
 
-- a) 20, 10, 30, 5, 15, 25.
-- b) 5, 15, 10, 25, 30, 20.
-- c) 20, 10, 5, 15, 30, 25.
-- d) 5, 10, 15, 20, 25, 30.
+- a) 20, 10, 30, 5, 15, 12.
+- b) 5, 12, 15, 10, 30, 20.
+- c) 20, 10, 5, 15, 12, 30.
+- d) 5, 10, 12, 15, 20, 30.
 
 **39.** ¿Qué combinación de algoritmos caracteriza a DEFLATE?
 
@@ -482,10 +482,10 @@
 
 **69.** Señale la afirmación INCORRECTA sobre árboles rojo-negro:
 
-- a) Las hojas externas NIL son negras.
-- b) Mantienen altura O(log n).
-- c) Los hijos de un nodo rojo son negros.
-- d) Todo nodo debe satisfacer exactamente el factor de equilibrio de un AVL.
+- a) Las hojas externas NIL se consideran de color negro.
+- b) Su altura está acotada por un orden logarítmico.
+- c) Los hijos de un nodo rojo son de color negro.
+- d) La altura de sus subárboles difiere a lo sumo en uno en cada nodo.
 
 **70.** ¿Qué condición mantiene un AVL en cada nodo, tomando el factor de equilibrio como altura izquierda menos altura derecha?
 
@@ -522,12 +522,12 @@
 - c) n(n−1)/2.
 - d) n(n+1)/2.
 
-**75.** Con bloques de 4096 bytes y registros no fragmentados de 120 bytes, ¿cuántos bloques se necesitan para 1000 registros, sin metadatos?
+**75.** Se guardan 1024 registros de 120 bytes en bloques de 4096 bytes sin metadatos. Los registros pueden continuar en el bloque siguiente sin dejar huecos entre ellos. ¿Cuántos bloques hacen falta?
 
 - a) 30.
 - b) 29.
-- c) 25.
-- d) 34.
+- c) 32.
+- d) 31.
 
 **76.** Un algoritmo de ordenación divide la entrada en particiones y puede tardar un tiempo cuadrático si estas son reiteradamente muy desequilibradas. Identifíquelo.
 

@@ -14,7 +14,7 @@ El exportador genera un fichero de 256 registros consecutivos de 32 bytes, sin c
 
 Cada solicitud tiene una clave primaria `id` y una clave foránea obligatoria `unidad_id` que referencia `unidad.id`. Los importes son enteros en euros. La unidad 1 tiene las solicitudes abiertas 101 (20 €) y 102 (30 €), y la cerrada 103 (20 €). La unidad 2 tiene la abierta 104 (40 €) y la cerrada 105 (10 €). L2 usa estos cinco registros en memoria.
 
-El contenedor registra `ICalculador` por petición con `AddScoped` y configura `AyudasContext` para SQL Server. En E2 se usa un contexto nuevo con seguimiento predeterminado. La propiedad `Version` es un token de concurrencia mapeado a `rowversion`. Si otra sesión modifica la fila después de la lectura, SQL Server cambia ese valor y EF Core conserva el original. En R1 la petición supera los controles de acceso al recurso y el servicio devuelve `null` si la solicitud no existe. R2 delega la validación del importe y el control sobre la solicitud concreta.
+El contenedor registra el contrato de cálculo con ciclo de vida por petición y configura `AyudasContext` para SQL Server. En E2 se usa un contexto nuevo con seguimiento predeterminado. La propiedad `Version` es un token de concurrencia mapeado a `rowversion`. Si otra sesión modifica la fila después de la lectura, SQL Server cambia ese valor y EF Core conserva el original. En R1 la petición supera los controles de acceso al recurso y el servicio devuelve `null` si la solicitud no existe. R2 delega la validación del importe y el control sobre la solicitud concreta.
 
 ## 2. Cuestionario
 
@@ -105,12 +105,12 @@ En un método `async Task<int>` se dispone de `Task<int> a` y `Task<int> b`. ¿Q
 
 ### 2.9. Pregunta 9
 
-El controlador delega el cálculo en `ServicioAyudas`. Según el diagrama, ¿qué tipo debe recibir el constructor del servicio para permitir cambiar la implementación sin modificar el controlador?
+La nueva clase `CalculadorAlternativo` ya satisface el contrato de cálculo del diagrama. ¿Qué cambio permite utilizarla sin modificar el código del controlador ni el de `ServicioAyudas`?
 
-- A) `Calculador`.
-- B) `ICalculador`.
-- C) `AyudasContext`.
-- D) `SolicitudesController`.
+- A) Registrar `CalculadorAlternativo` por su tipo concreto y conservar el registro anterior del contrato.
+- B) Cambiar la implementación registrada para `ICalculador`, manteniendo su ciclo de vida.
+- C) Cambiar el registro de `AyudasContext` a ciclo de vida transitorio y dejar el cálculo como estaba.
+- D) Registrar el controlador como servicio de instancia única y conservar el mismo calculador.
 
 ### 2.10. Pregunta 10
 

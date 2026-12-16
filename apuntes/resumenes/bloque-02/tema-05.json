@@ -99,7 +99,7 @@
           "lines": [
             "Ante partición de red, no se puede garantizar simultáneamente consistencia fuerte y disponibilidad según CAP.",
             "**Consistencia eventual**: sin nuevas escrituras, las réplicas convergen con el tiempo.",
-            "R + W > N garantiza solapamiento con N réplicas fijas; <u>no garantiza por sí solo linealizabilidad</u>.",
+            "**Cuórums**: R + W > N cruza lectura y escritura; 2W > N cruza escrituras. El solapamiento por sí solo no garantiza linealizabilidad.",
             "**BASE**: disponibilidad básica, estado blando y consistencia eventual. Escalar horizontalmente: añadir nodos; **verticalmente**: ampliar recursos."
           ]
         },

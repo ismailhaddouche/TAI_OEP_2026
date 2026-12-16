@@ -234,8 +234,8 @@
     },
     {
       "id": 47,
-      "front": "Método HTTP destinado a aplicar modificaciones parciales a un recurso mediante un documento de cambios.",
-      "back": "PATCH"
+      "front": "Cabecera condicional de HTTP que exige una coincidencia fuerte con la etiqueta de entidad antes de efectuar la operación.",
+      "back": "If-Match"
     },
     {
       "id": 48,
