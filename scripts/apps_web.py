@@ -12,6 +12,8 @@ from .pdf.validar_tests import ENLACE, ROOT, inventario, leer_cuestionario, vali
 
 REPOSITORIO = "https://github.com/ismailhaddouche/TAI_OEP_2026"
 SALIDA = ROOT / "dist" / "apps"
+PRACTICO = ROOT / "apuntes" / "practico"
+MARCADOR_EXAMEN = "    <!-- examen -->\n"
 
 
 def publicar_enlaces(texto, fuente, repositorio, referencia):
@@ -28,11 +30,25 @@ def publicar_enlaces(texto, fuente, repositorio, referencia):
     return ENLACE.sub(reemplazar, texto)
 
 
+def serializar_preguntas(preguntas, claves, explicaciones, anexo, repositorio, referencia):
+    """Preparar el mismo formato de pregunta para tests y supuestos."""
+    return [
+        {
+            "id": numero,
+            "prompt": "\n".join(lineas).strip(),
+            "options": opciones,
+            "correct": "ABCD".index(claves[numero]),
+            "explanation": publicar_enlaces(explicaciones[numero], anexo, repositorio, referencia),
+        }
+        for numero, lineas, opciones in preguntas
+    ]
+
+
 def leer_tests(repositorio, referencia):
     temas = []
     enunciados = {}
     for ruta, identidad in inventario():
-        _, grupos, claves = leer_cuestionario(
+        _, preguntas, claves = leer_cuestionario(
             ruta.name, ruta.read_text(encoding="utf-8"), identidad=identidad,
             enunciados_banco=enunciados,
         )
@@ -42,42 +58,25 @@ def leer_tests(repositorio, referencia):
         temas.append({
             "id": tema,
             "title": titulo,
-            "questions": [
-                {
-                    "id": numero,
-                    "prompt": "\n".join(lineas),
-                    "options": opciones,
-                    "correct": "ABCD".index(claves[numero]),
-                    "explanation": publicar_enlaces(explicaciones[numero], anexo, repositorio, referencia),
-                }
-                for numero, lineas, opciones in grupos
-            ],
+            "questions": serializar_preguntas(preguntas, claves, explicaciones, anexo, repositorio, referencia),
         })
     return temas
 
 
-def leer_supuestos(carpeta, repositorio, referencia):
+def leer_supuestos(repositorio, referencia):
     casos = []
     for numero in range(1, PRACTICE_COUNT + 1):
         nombre = f"supuesto-{numero:02d}"
-        fuente = (carpeta / f"{nombre}-enunciado.md").read_text(encoding="utf-8")
-        solucion = (carpeta / f"{nombre}-solucion.md").read_text(encoding="utf-8")
-        anexo = carpeta / "explicaciones" / f"{nombre}.md"
+        fuente = (PRACTICO / f"{nombre}-enunciado.md").read_text(encoding="utf-8")
+        solucion = (PRACTICO / f"{nombre}-solucion.md").read_text(encoding="utf-8")
+        anexo = PRACTICO / "explicaciones" / f"{nombre}.md"
         enunciado, preguntas, claves, explicaciones = validar_supuesto(fuente, solucion, numero, anexo=anexo)
+        numeradas = [(orden, lineas, opciones) for orden, (lineas, opciones) in enumerate(preguntas, 1)]
         casos.append({
             "id": numero,
             "title": fuente.splitlines()[0].removeprefix(f"# Supuesto {numero}. "),
             "statement": enunciado,
-            "questions": [
-                {
-                    "id": orden,
-                    "prompt": "\n".join(lineas).strip(),
-                    "options": opciones,
-                    "correct": "ABCD".index(claves[orden]),
-                    "explanation": publicar_enlaces(explicaciones[orden], anexo, repositorio, referencia),
-                }
-                for orden, (lineas, opciones) in enumerate(preguntas, 1)
-            ],
+            "questions": serializar_preguntas(numeradas, claves, explicaciones, anexo, repositorio, referencia),
         })
     return casos
 
@@ -87,10 +86,9 @@ def guardar_json(ruta, datos):
 
 
 def construir(repositorio, referencia):
-    practico = ROOT / "apuntes" / "practico"
     tests = leer_tests(repositorio, referencia)
     mazos = leer_mazos()
-    supuestos = leer_supuestos(practico, repositorio, referencia)
+    supuestos = leer_supuestos(repositorio, referencia)
     SALIDA.mkdir(parents=True, exist_ok=True)
     recursos = ROOT / "recursos" / "apps"
     examen = (recursos / "examen.html").read_text(encoding="utf-8")
@@ -102,9 +100,11 @@ def construir(repositorio, referencia):
         if nombre in ("tests", "practico"):
             pagina = salida / "index.html"
             html = pagina.read_text(encoding="utf-8")
-            pagina.write_text(html.replace("    <!-- examen -->\n", examen), encoding="utf-8")
+            if html.count(MARCADOR_EXAMEN) != 1:
+                raise ValueError(f"{pagina}: falta el marcador del examen o está repetido")
+            pagina.write_text(html.replace(MARCADOR_EXAMEN, examen), encoding="utf-8")
         guardar_json(salida / "data.json", datos)
-    shutil.copytree(practico / "diagramas", SALIDA / "practico" / "diagramas", dirs_exist_ok=True)
+    shutil.copytree(PRACTICO / "diagramas", SALIDA / "practico" / "diagramas", dirs_exist_ok=True)
     (SALIDA / ".nojekyll").touch()
     print(f"Apps listas en {SALIDA}")
     print(f"{sum(len(tema['questions']) for tema in tests)} preguntas y "

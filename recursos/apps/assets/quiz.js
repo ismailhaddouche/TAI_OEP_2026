@@ -1,30 +1,30 @@
-import { blocks, renderText } from "./common.js";
+import { BLOCKS } from "./bank.js";
+import { getElement } from "./common.js";
+import { renderInline, renderMarkdown } from "./markdown.js";
 
-const get = (id) => document.getElementById(id);
-const letters = "ABCD";
-const pageSize = 20;
+const ANSWER_LETTERS = "ABCD";
+const MAP_PAGE_SIZE = 20;
 
-export function createQuiz(prepare) {
-  const setup = get("setup");
-  const quiz = get("quiz");
-  const summary = get("summary");
-  const casePanel = get("case-panel");
-  const caseDialog = get("case-dialog");
-  const check = get("check");
-  const previous = get("previous");
-  const next = get("next");
-  const finish = get("finish");
-  const mark = get("mark");
-  const grid = get("question-grid");
+export function createQuiz(setup, prepareAttempt) {
+  const quiz = getElement("quiz");
+  const summary = getElement("summary");
+  const casePanel = getElement("case-panel");
+  const caseDialog = getElement("case-dialog");
+  const check = getElement("check");
+  const previous = getElement("previous");
+  const next = getElement("next");
+  const finish = getElement("finish");
+  const mark = getElement("mark");
+  const grid = getElement("question-grid");
 
   let questions = [];
   let answers = [];
   let checked = [];
   let marked = new Set();
-  let order = [];
-  let indices = [];
-  let index = 0;
-  let page = 0;
+  let questionIndices = [];
+  let navigationIndices = [];
+  let questionIndex = 0;
+  let mapPage = 0;
   let immediate = true;
   let completed = false;
 
@@ -35,17 +35,17 @@ export function createQuiz(prepare) {
 
   function updateProgress() {
     const responded = immediate ? checked.filter(Boolean).length : answers.filter((answer) => answer !== null).length;
-    get("answered").textContent = `${responded} de ${questions.length} respondidas`;
-    get("progress").max = questions.length;
-    get("progress").value = responded;
+    getElement("answered").textContent = `${responded} de ${questions.length} respondidas`;
+    getElement("progress").max = questions.length;
+    getElement("progress").value = responded;
   }
 
   function renderMap() {
-    const start = page * pageSize;
-    const visible = indices.slice(start, start + pageSize);
+    const start = mapPage * MAP_PAGE_SIZE;
+    const visible = navigationIndices.slice(start, start + MAP_PAGE_SIZE);
     const unlocked = immediate && !completed ? checked.indexOf(false) : -1;
-    get("map-hint").textContent = completed
-      ? (indices.length === order.length ? "Revisión de respuestas" : "Errores y omisiones")
+    getElement("map-hint").textContent = completed
+      ? (navigationIndices.length === questionIndices.length ? "Revisión de respuestas" : "Errores y omisiones")
       : (immediate ? "Comprueba la respuesta para desbloquear la siguiente." : "Salta a cualquier pregunta.");
 
     grid.replaceChildren();
@@ -66,32 +66,32 @@ export function createQuiz(prepare) {
       }
       button.classList.toggle("marked", isMarked);
       button.disabled = unlocked !== -1 && offset > unlocked;
-      if (offset === index) button.setAttribute("aria-current", "true");
+      if (offset === questionIndex) button.setAttribute("aria-current", "true");
       button.setAttribute("aria-label", `Pregunta ${offset + 1}. ${status}${isMarked ? ". Marcada como duda" : ""}`);
       button.addEventListener("click", () => showQuestion(offset));
       grid.append(button);
     }
 
-    get("map-pages").hidden = indices.length <= pageSize;
-    get("map-range").textContent = `${start + 1}–${start + visible.length}`;
-    get("map-previous").disabled = page === 0;
-    get("map-next").disabled = start + pageSize >= indices.length;
+    getElement("map-pages").hidden = navigationIndices.length <= MAP_PAGE_SIZE;
+    getElement("map-range").textContent = `${start + 1}–${start + visible.length}`;
+    getElement("map-previous").disabled = mapPage === 0;
+    getElement("map-next").disabled = start + MAP_PAGE_SIZE >= navigationIndices.length;
   }
 
   function renderQuestion() {
-    const question = questions[index];
-    const graded = completed || checked[index];
-    const selected = answers[index];
-    const position = indices.indexOf(index);
-    const last = position === indices.length - 1;
-    get("position").textContent = `Pregunta ${index + 1} de ${questions.length}`;
-    const topic = get("topic");
+    const question = questions[questionIndex];
+    const graded = completed || checked[questionIndex];
+    const selected = answers[questionIndex];
+    const position = navigationIndices.indexOf(questionIndex);
+    const last = position === navigationIndices.length - 1;
+    getElement("position").textContent = `Pregunta ${questionIndex + 1} de ${questions.length}`;
+    const topic = getElement("topic");
     topic.hidden = !question.topic;
     if (question.topic) topic.textContent = `Tema ${question.topic.id} · ${question.topic.title}`;
-    renderText(get("prompt"), question.prompt, true);
-    const options = get("options");
+    renderMarkdown(getElement("prompt"), question.prompt);
+    const options = getElement("options");
     options.replaceChildren();
-    get("choices").disabled = graded;
+    getElement("choices").disabled = graded;
 
     question.options.forEach((text, option) => {
       const label = document.createElement("label");
@@ -101,15 +101,15 @@ export function createQuiz(prepare) {
       radio.name = "answer";
       radio.checked = selected === option;
       radio.addEventListener("change", () => {
-        answers[index] = option;
+        answers[questionIndex] = option;
         check.disabled = false;
         updateProgress();
         renderMap();
       });
       const letter = document.createElement("span");
-      letter.textContent = `${letters[option]}.`;
+      letter.textContent = `${ANSWER_LETTERS[option]}.`;
       const content = document.createElement("span");
-      renderText(content, text);
+      renderInline(content, text);
 
       const correct = graded && option === question.correct;
       const incorrect = graded && option === selected && !correct;
@@ -124,15 +124,15 @@ export function createQuiz(prepare) {
       options.append(label);
     });
 
-    const feedback = get("feedback");
+    const feedback = getElement("feedback");
     feedback.hidden = !graded;
     if (graded) {
       const correct = selected === question.correct;
       feedback.classList.toggle("correct", correct);
       feedback.classList.toggle("incorrect", selected !== null && !correct);
       const verdict = selected === null ? "Sin responder" : correct ? "Correcta" : "Incorrecta";
-      get("verdict").textContent = `${verdict}. Respuesta correcta: ${letters[question.correct]}`;
-      renderText(get("explanation"), question.explanation, true);
+      getElement("verdict").textContent = `${verdict}. Respuesta correcta: ${ANSWER_LETTERS[question.correct]}`;
+      renderMarkdown(getElement("explanation"), question.explanation);
     }
     updateProgress();
     previous.disabled = position === 0;
@@ -141,40 +141,40 @@ export function createQuiz(prepare) {
     check.disabled = selected === null;
     finish.hidden = completed || (immediate && !last);
     finish.disabled = immediate && !graded;
-    get("back-summary").hidden = !completed;
-    get("leave").hidden = completed;
+    getElement("back-summary").hidden = !completed;
+    getElement("leave").hidden = completed;
     mark.hidden = completed;
-    mark.setAttribute("aria-pressed", marked.has(index));
+    mark.setAttribute("aria-pressed", marked.has(questionIndex));
     renderMap();
   }
 
-  function showQuestion(offset, focus = get("position")) {
-    index = offset;
-    page = Math.floor(indices.indexOf(index) / pageSize);
+  function showQuestion(offset, focus = getElement("position")) {
+    questionIndex = offset;
+    mapPage = Math.floor(navigationIndices.indexOf(questionIndex) / MAP_PAGE_SIZE);
     renderQuestion();
     show(quiz, focus);
   }
 
   function missedQuestions() {
-    return order.filter((offset) => answers[offset] !== questions[offset].correct);
+    return questionIndices.filter((offset) => answers[offset] !== questions[offset].correct);
   }
 
   function showSummary() {
     const missed = missedQuestions().length;
     const correct = questions.length - missed;
     const unanswered = answers.filter((answer) => answer === null).length;
-    get("score").textContent = `${Math.round(100 * correct / questions.length)} %`;
-    get("totals").textContent = `${correct} de ${questions.length} aciertos`;
-    get("correct-total").textContent = correct;
-    get("incorrect-total").textContent = missed - unanswered;
-    get("unanswered-total").textContent = unanswered;
-    get("review-missed").hidden = missed === 0;
+    getElement("score").textContent = `${Math.round(100 * correct / questions.length)} %`;
+    getElement("totals").textContent = `${correct} de ${questions.length} aciertos`;
+    getElement("correct-total").textContent = correct;
+    getElement("incorrect-total").textContent = missed - unanswered;
+    getElement("unanswered-total").textContent = unanswered;
+    getElement("review-missed").hidden = missed === 0;
 
-    const breakdown = get("breakdown");
+    const breakdown = getElement("breakdown");
     breakdown.replaceChildren();
-    get("block-results").hidden = !questions[0].topic;
+    getElement("block-results").hidden = !questions[0].topic;
     if (questions[0].topic) {
-      const tally = new Map(Array.from(blocks.keys(), (block) => [block, { correct: 0, total: 0 }]));
+      const tally = new Map(Array.from(BLOCKS.keys(), (block) => [block, { correct: 0, total: 0 }]));
       questions.forEach((question, offset) => {
         const block = tally.get(question.topic.id.split(".")[0]);
         block.total++;
@@ -185,37 +185,37 @@ export function createQuiz(prepare) {
         const row = document.createElement("li");
         const label = document.createElement("span");
         const count = document.createElement("strong");
-        label.textContent = `${id}. ${blocks.get(id)}`;
+        label.textContent = `${id}. ${BLOCKS.get(id)}`;
         count.textContent = `${correct} / ${total}`;
         row.append(label, count);
         breakdown.append(row);
       }
     }
-    show(summary, get("summary-heading"));
+    show(summary, getElement("summary-heading"));
   }
 
   function start() {
-    const attempt = prepare();
+    const attempt = prepareAttempt();
     questions = attempt.questions;
     answers = Array(questions.length).fill(null);
     checked = Array(questions.length).fill(false);
     marked = new Set();
-    order = questions.map((_, offset) => offset);
-    indices = order;
+    questionIndices = questions.map((_, offset) => offset);
+    navigationIndices = questionIndices;
     immediate = new FormData(setup).get("mode") === "immediate";
     completed = false;
     casePanel.hidden = !attempt.context;
     if (attempt.context) {
-      get("case-title").textContent = attempt.context.title;
-      get("case-label").textContent = attempt.context.title;
-      renderText(get("case-description"), attempt.context.statement, true);
+      getElement("case-title").textContent = attempt.context.title;
+      getElement("case-label").textContent = attempt.context.title;
+      renderMarkdown(getElement("case-description"), attempt.context.statement);
     }
-    showQuestion(0, attempt.context ? get("open-case") : undefined);
+    showQuestion(0, attempt.context ? getElement("open-case") : undefined);
   }
 
   function reset() {
     if (caseDialog.open) caseDialog.close();
-    questions = answers = checked = order = indices = [];
+    questions = answers = checked = questionIndices = navigationIndices = [];
     marked.clear();
     show(setup, setup.querySelector("input, select"));
   }
@@ -224,22 +224,25 @@ export function createQuiz(prepare) {
     event.preventDefault();
     start();
   });
-  previous.addEventListener("click", () => showQuestion(indices[indices.indexOf(index) - 1]));
-  next.addEventListener("click", () => showQuestion(indices[indices.indexOf(index) + 1]));
-  get("open-case").addEventListener("click", () => caseDialog.showModal());
-  get("jump-map").addEventListener("click", () => get("map-heading").focus());
-  get("map-previous").addEventListener("click", () => { page--; renderMap(); });
-  get("map-next").addEventListener("click", () => { page++; renderMap(); });
+  previous.addEventListener("click", () => showQuestion(navigationIndices[navigationIndices.indexOf(questionIndex) - 1]));
+  next.addEventListener("click", () => showQuestion(navigationIndices[navigationIndices.indexOf(questionIndex) + 1]));
+  getElement("open-case").addEventListener("click", () => caseDialog.showModal());
+  getElement("jump-map").addEventListener("click", () => getElement("map-heading").focus());
+  getElement("map-previous").addEventListener("click", () => { page--; renderMap(); });
+  getElement("map-next").addEventListener("click", () => {
+    mapPage++;
+    renderMap();
+  });
   mark.addEventListener("click", () => {
-    if (marked.has(index)) marked.delete(index);
-    else marked.add(index);
-    mark.setAttribute("aria-pressed", marked.has(index));
+    if (marked.has(questionIndex)) marked.delete(questionIndex);
+    else marked.add(questionIndex);
+    mark.setAttribute("aria-pressed", marked.has(questionIndex));
     renderMap();
   });
   check.addEventListener("click", () => {
-    checked[index] = true;
+    checked[questionIndex] = true;
     renderQuestion();
-    get("verdict").focus();
+    getElement("verdict").focus();
   });
   finish.addEventListener("click", () => {
     const pending = answers.filter((answer) => answer === null).length;
@@ -248,14 +251,20 @@ export function createQuiz(prepare) {
     completed = true;
     showSummary();
   });
-  get("leave").addEventListener("click", () => {
+  getElement("leave").addEventListener("click", () => {
     if (window.confirm("¿Volver a la configuración? Se perderán las respuestas de este intento.")) reset();
   });
-  get("review").addEventListener("click", () => { indices = order; showQuestion(indices[0]); });
-  get("review-missed").addEventListener("click", () => { indices = missedQuestions(); showQuestion(indices[0]); });
-  get("back-summary").addEventListener("click", showSummary);
-  get("retry").addEventListener("click", start);
-  get("restart").addEventListener("click", reset);
+  getElement("review").addEventListener("click", () => {
+    navigationIndices = questionIndices;
+    showQuestion(navigationIndices[0]);
+  });
+  getElement("review-missed").addEventListener("click", () => {
+    navigationIndices = missedQuestions();
+    showQuestion(navigationIndices[0]);
+  });
+  getElement("back-summary").addEventListener("click", showSummary);
+  getElement("retry").addEventListener("click", start);
+  getElement("restart").addEventListener("click", reset);
   window.addEventListener("pageshow", (event) => {
     if (event.persisted && setup.hidden) reset();
   });

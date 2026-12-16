@@ -17,7 +17,11 @@ Las apps son la versión interactiva de los tests, supuestos prácticos y flashc
 
 ## Editar
 
-Cambia las preguntas, claves y explicaciones en los cuestionarios, solucionarios y anexos. Cambia las tarjetas en los JSON por tema. Los tests y las flashcards conservan los 34 títulos del programa oficial. El constructor incorpora también los 15 supuestos, con los enunciados y las preguntas en el orden de cada fuente, y vuelca los datos en `dist/apps/`. El marcado y la lógica que comparten los tests y los supuestos viven en `recursos/apps/examen.html` y `recursos/apps/assets/quiz.js`.
+Cambia las preguntas, claves y explicaciones en los cuestionarios, solucionarios y anexos. Cambia las tarjetas en los JSON por tema. Los tests y las flashcards conservan los 34 títulos del programa oficial. El constructor incorpora también los 15 supuestos, con los enunciados y las preguntas en el orden de cada fuente, y vuelca los datos en `dist/apps/`. Tests y supuestos comparten el formato de pregunta en la exportación web.
+
+El `app.js` de cada app configura su sesión a través de [`common.js`](../recursos/apps/assets/common.js), que carga el banco y gestiona los errores. El [selector y el sorteo por bloque o tema](../recursos/apps/assets/bank.js) se comparten entre tests y flashcards. El [renderizado Markdown](../recursos/apps/assets/markdown.js) se comparte entre las tres apps.
+
+Tests y supuestos comparten la [plantilla del examen](../recursos/apps/examen.html) y su [controlador](../recursos/apps/assets/quiz.js). Las flashcards gestionan su cola, gestos y la opción de deshacer en [`study.js`](../apuntes/flashcards/app/study.js). Los nombres del JavaScript usan `camelCase` y las constantes usan `UPPER_CASE`. El constructor Python usa `snake_case` para funciones y variables. Los textos de la interfaz están en español.
 
 Conserva las rutas relativas de los recursos para que funcionen bajo el prefijo del repositorio o en un fork. El contenido didáctico se inserta como texto y se da formato a los fragmentos de código y a los enlaces. Las citas de los anexos apuntan a los archivos del repositorio y al apartado correspondiente.
 
