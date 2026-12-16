@@ -18,7 +18,7 @@
 - c) Divisor óptico pasivo.
 - d) Switch Ethernet PoE.
 
-**3.** ¿Qué valor VID está reservado y no constituye un identificador ordinario de VLAN?
+**3.** Según IEEE 802.1Q, ¿qué valor de VID está reservado por la norma y no identifica una VLAN?
 
 - a) 1.
 - b) 1002.
@@ -221,12 +221,12 @@
 - c) FIFO.
 - d) Asignación fija de ranuras.
 
-**32.** Una trama llega sin etiqueta a un puerto configurado para asignarle una VLAN. El identificador de esa VLAN en la configuración del puerto se denomina:
+**32.** Un puerto 802.1Q con PVID 20 admite una trama sin etiqueta y otra con etiqueta de prioridad, VID 0 y PCP 5. ¿En qué VLAN se clasifican?
 
-- a) PCP.
-- b) DEI.
-- c) PVID.
-- d) TPID.
+- a) En la VLAN 20 y en la VLAN 5, respectivamente.
+- b) En la VLAN 20 y en la VLAN 0, respectivamente.
+- c) Ambas en la VLAN 20.
+- d) Ambas en la VLAN 1.
 
 **33.** ¿Qué velocidades se asocian a IEEE 802.3df-2024?
 

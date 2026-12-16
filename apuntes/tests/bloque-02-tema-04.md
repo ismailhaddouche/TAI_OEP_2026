@@ -466,12 +466,12 @@
 - c) A las 08:30 de lunes a viernes.
 - d) A las 08:30 los cinco primeros días del mes.
 
-**67.** Un programa solicita modo 0666 para un archivo nuevo con umask 0027, sin ACL predeterminadas. ¿Qué modo resulta?
+**67.** En Linux, un proceso con umask 0077 crea un archivo solicitando modo 0666. El directorio padre tiene una ACL predeterminada con permisos `rwx` para el propietario, `r-x` para el grupo y `---` para otros, sin entradas adicionales. ¿Qué modo recibe el archivo?
 
-- a) `0639`.
-- b) `0750`.
+- a) `0600`.
+- b) `0650`.
 - c) `0640`.
-- d) `0647`.
+- d) `0660`.
 
 **68.** Compare un mutex con un semáforo contador en el modelo clásico. Señale la afirmación correcta.
 

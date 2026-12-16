@@ -166,7 +166,7 @@ IPv4: cabecera mínima de 20 octetos y máxima de 60 octetos; datagrama máximo 
 
 MTU (Maximum Transmission Unit): máximo tamaño de paquete IP admitido por el enlace sin fragmentación; Ethernet habitual: 1500 octetos.
 
-IPv4: fragmentación en origen o routers si DF (Don't Fragment) no lo impide; MF (More Fragments) indica fragmentos posteriores; reensamblado en destino. Fragment Offset: bloques de 8 octetos.
+En IPv4, el origen o un router puede fragmentar el datagrama si DF (Don't Fragment) lo permite. MF (More Fragments) indica fragmentos posteriores. El destino reensambla los fragmentos. La carga útil de cada fragmento salvo el último ocupa un múltiplo de 8 octetos. Para calcular la carga máxima de un fragmento no final, se resta su cabecera a la MTU y se redondea hacia abajo al múltiplo de 8 más próximo. Fragment Offset indica el desplazamiento desde el comienzo de la carga original, dividido entre 8.
 
 Ejemplo: datagrama IPv4 de 4000 octetos, cabecera de 20 octetos sin opciones y MTU de 1500. La carga original es de 3980 octetos; cada fragmento no final puede llevar 1480 octetos.
 
@@ -350,6 +350,7 @@ Ejemplo: `2001:0db8:0000:0000:0000:0000:0000:0025` se representa como `2001:db8:
 | fc00::/7 | Unique Local Address; fd00::/8 para asignación local. |
 | ff00::/8 | Multicast. |
 | 2001:db8::/32 | Documentación. |
+| 3fff::/20 | Prefijo adicional para documentación (RFC 9637). |
 
 IPv6: unicast, multicast y anycast; sin broadcast. /64 habitual para SLAAC; /127 en enlaces punto a punto.
 
@@ -567,7 +568,7 @@ SYN y FIN consumen un número de secuencia. Cierre ordenado por sentido con FIN/
 
 Límite de envío: ventanas rwnd y cwnd. Algoritmos de congestión: Reno, CUBIC, BBR.
 
-ACK acumulativo = siguiente número de secuencia esperado. Ventana cero: receptor no admite más datos ordinarios temporalmente.
+El ACK acumulativo indica el primer número de secuencia que falta y confirma los octetos anteriores recibidos de forma contigua. Si llegan datos posteriores a un hueco, SACK permite informar de esos bloques sin adelantar el ACK acumulativo. Una ventana anunciada de cero indica que temporalmente el receptor no admite más datos ordinarios.
 
 ### 7.6. Comparación y otros transportes
 
@@ -679,6 +680,7 @@ RTP: multimedia con secuencia y marcas temporales, sin garantía de entrega. RTC
 - [RFC 3021: prefijos /31](https://www.rfc-editor.org/rfc/rfc3021).
 - [RFC 8200: IPv6](https://www.rfc-editor.org/rfc/rfc8200).
 - [RFC 4291: direccionamiento IPv6](https://www.rfc-editor.org/rfc/rfc4291).
+- [RFC 9637: ampliación del espacio IPv6 para documentación](https://www.rfc-editor.org/rfc/rfc9637.html).
 - [RFC 5952: representación textual IPv6](https://www.rfc-editor.org/rfc/rfc5952).
 - [RFC 4861: Neighbor Discovery](https://www.rfc-editor.org/rfc/rfc4861).
 - [RFC 4862: SLAAC](https://www.rfc-editor.org/rfc/rfc4862).

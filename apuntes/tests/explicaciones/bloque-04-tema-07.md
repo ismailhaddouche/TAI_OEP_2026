@@ -96,7 +96,7 @@ La dirección IPv6 `::1` identifica el bucle local del equipo. Permite que una a
 
 ## Pregunta 24 · B
 
-Cuando `ACK` está activo, Acknowledgment Number expresa el siguiente número de secuencia esperado. La confirmación es acumulativa e incluye los octetos recibidos en orden hasta el inmediatamente anterior. [RFC 9293](https://www.rfc-editor.org/rfc/rfc9293.html) · [Bloque IV, tema 7, § 7.3](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#73-tcp).
+El primer octeto pendiente es el 1200, por lo que ese es el valor del ACK acumulativo. El bloque posterior puede notificarse mediante SACK si se negoció la opción, pero no adelanta el ACK mientras siga el hueco. [RFC 9293](https://www.rfc-editor.org/rfc/rfc9293.html) · [RFC 2018](https://www.rfc-editor.org/rfc/rfc2018.html) · [Bloque IV, tema 7, § 7.5](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#75-fiabilidad-flujo-y-congestión).
 
 ## Pregunta 25 · B
 
@@ -192,7 +192,7 @@ La cabecera IPv4 sin opciones ocupa cinco palabras de 32 bits. Por tanto, el mí
 
 ## Pregunta 48 · B
 
-Fragment Offset indica la posición de los datos del fragmento dentro del datagrama original en unidades de 8 octetos. Un valor de 2 corresponde a un desplazamiento de 16 octetos. [RFC 791](https://www.rfc-editor.org/rfc/rfc791.html) · [Bloque IV, tema 7, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#32-fragmentación-y-mtu).
+Tras descontar los 20 octetos de cabecera quedan 1479. El mayor múltiplo de 8 que cabe es 1472, por lo que el segundo fragmento empieza en el octeto 1472 de la carga original y su Fragment Offset vale 1472 ÷ 8 = 184. [RFC 791](https://www.rfc-editor.org/rfc/rfc791.html) · [Bloque IV, tema 7, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#32-fragmentación-y-mtu).
 
 ## Pregunta 49 · B
 

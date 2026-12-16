@@ -165,12 +165,12 @@
 - c) `::`
 - d) `ff02::1`
 
-**24.** En un segmento TCP con `ACK` válido, el campo `Acknowledgment Number` indica:
+**24.** En una conexión TCP establecida, el receptor ha recibido en orden hasta el octeto de secuencia 1199 y recibe después los octetos 1400 a 1599. Todavía faltan los octetos 1200 a 1399. ¿Qué valor anuncia en el campo `Acknowledgment Number`?
 
-- a) El número del último segmento recibido.
-- b) El siguiente número de secuencia esperado.
-- c) El total de segmentos transmitidos.
-- d) El número del puerto de destino.
+- a) 1400.
+- b) 1200.
+- c) 1600.
+- d) 1199.
 
 **25.** ¿Qué puerto UDP utiliza RIPng?
 
@@ -333,12 +333,12 @@
 - c) 20 octetos.
 - d) 60 octetos.
 
-**48.** ¿En qué unidades se expresa el campo Fragment Offset de IPv4?
+**48.** Un datagrama IPv4 de 3000 octetos sin opciones se fragmenta para un enlace con MTU de 1499 octetos. Si el primer fragmento lleva la mayor carga útil posible, ¿cuál es esa carga y qué valor tendrá Fragment Offset en el segundo?
 
-- a) Palabras de 32 bits.
-- b) Bloques de 8 octetos.
-- c) Octetos individuales.
-- d) Bloques de 16 octetos.
+- a) 1479 octetos y 184.
+- b) 1472 octetos y 184.
+- c) 1472 octetos y 1472.
+- d) 1480 octetos y 185.
 
 **49.** Un emisor necesita que los routers descarten el datagrama IPv4 si resulta demasiado grande, en vez de dividirlo. Indique el indicador que debe activar.
 

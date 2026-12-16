@@ -1519,7 +1519,9 @@ Borrar un nombre: normalmente permisos del directorio contenedor, no escritura d
 
 Un directorio de temporales puede tener modo 1777; la escritura compartida no implica permiso para eliminar archivos ajenos. SUID y SGID se muestran como s o S; sticky como t o T, según exista el permiso de ejecución correspondiente.
 
-Umask: elimina bits al crear, no añade permisos ni modifica existentes. Modo = solicitado AND NOT umask (no resta). Sin ACL predeterminadas, en octal: 0666 con 0003 → 0664, no 0663; con 0027, archivo 0666 → 0640 y directorio 0777 → 0750.
+Sin ACL predeterminada en el directorio padre, la umask elimina bits del modo solicitado al crear un archivo o directorio. Se calcula con una operación AND con la máscara complementada. Con umask 0027, un archivo solicitado con 0666 queda en 0640 y un directorio solicitado con 0777 queda en 0750.
+
+Si el directorio padre tiene una ACL predeterminada, Linux hereda esa ACL y elimina los permisos que el modo solicitado excluye. En ese caso, la umask no interviene. El modo solicitado sigue marcando el máximo de permisos en la creación.
 
 | Control de acceso obligatorio (MAC) | Características |
 | --- | --- |
@@ -2165,6 +2167,7 @@ La administración debe distinguir datos personales y corporativos y respetar lo
 - [Apple — File system formats](https://support.apple.com/guide/disk-utility/file-system-formats-dsku19ed921c/mac).
 - [Microsoft Learn — Comparación de WSL 1 y WSL 2](https://learn.microsoft.com/en-us/windows/wsl/compare-versions/).
 - [Linux manual — execve(2)](https://man7.org/linux/man-pages/man2/execve.2.html).
+- [Linux manual — umask(2)](https://man7.org/linux/man-pages/man2/umask.2.html).
 - [Microsoft Learn — Características retiradas de Windows](https://learn.microsoft.com/en-us/windows/whats-new/removed-features).
 - [Microsoft Learn — WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/).
 - [Netfilter — nftables y puntos de procesamiento](https://wiki.netfilter.org/wiki-nftables/index.php/Netfilter_hooks).

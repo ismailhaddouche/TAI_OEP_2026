@@ -12,7 +12,7 @@ En una red óptica pasiva, un divisor reparte la potencia de una señal entre va
 
 ## Pregunta 3 · D
 
-IEEE 802.1Q reserva el VID 4095. Los valores ordinarios de VLAN van de 1 a 4094 y el valor 0 identifica una etiqueta de prioridad sin asignación explícita de VLAN. [IEEE 802.1Q, redes de puentes](https://1.ieee802.org/bridges/) · [Bloque IV, tema 10, § 7.1](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#71-vlan-ieee-8021q).
+IEEE 802.1Q reserva el VID 4095 y admite identificadores de VLAN del 1 al 4094. La reserva de 1002 a 1005 para FDDI y Token Ring corresponde a determinadas plataformas Cisco. [IEEE 802.1Q, redes de puentes](https://1.ieee802.org/bridges/) · [Cisco, rangos de VLAN](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst1000/software/releases/15_2_7_e/configuration_guides/vlan/b_1527e_vlan_c1000_cg/configuring_vlan.pdf) · [Bloque IV, tema 10, § 7.1](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#71-vlan-ieee-8021q).
 
 ## Pregunta 4 · D
 
@@ -128,7 +128,7 @@ El retroceso exponencial binario truncado elige al azar una espera expresada en 
 
 ## Pregunta 32 · C
 
-PVID (Port VLAN Identifier) es el identificador de VLAN que el puerto asigna al clasificar una trama de entrada sin etiqueta. La clasificación determina el dominio de capa 2 en el que se procesa. [IEEE 802.1Q, redes de puentes](https://1.ieee802.org/bridges/) · [Bloque IV, tema 10, § 7.1](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#71-vlan-ieee-8021q).
+El puerto utiliza el PVID 20 para clasificar tanto la trama sin etiqueta como la trama con VID 0. En la segunda, PCP 5 expresa prioridad, no pertenencia a la VLAN 5. [RFC 4363, PVID y clasificación de entrada](https://www.rfc-editor.org/rfc/rfc4363.html) · [Bloque IV, tema 10, § 7.1](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#71-vlan-ieee-8021q).
 
 ## Pregunta 33 · A
 

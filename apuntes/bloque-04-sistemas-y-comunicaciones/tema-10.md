@@ -327,11 +327,11 @@ Access: normalmente una VLAN sin etiqueta. Trunk: varias VLAN etiquetadas; puede
 | TPID | 16 | Identifica el protocolo de etiqueta; normalmente 0x8100. |
 | PCP | 3 | Prioridad de tráfico, valores 0–7. |
 | DEI | 1 | Indicador de elegibilidad de descarte. |
-| VID | 12 | Identificador de VLAN. |
+| VID | 12 | Identificador de VLAN cuando vale de 1 a 4094. |
 
-Etiqueta IEEE 802.1Q: 4 octetos. VID 0: solo prioridad; 4095 reservado; ordinarios 1–4094. QinQ: apilado de etiquetas, TPID externo habitual 0x88A8.
+La etiqueta IEEE 802.1Q ocupa 4 octetos. Con VID 0, la etiqueta indica la prioridad sin identificar una VLAN. El VID 4095 está reservado por IEEE. Algunos equipos Cisco reservan además los valores 1002 a 1005 para VLAN históricas de FDDI y Token Ring. QinQ apila etiquetas y emplea habitualmente 0x88A8 como TPID exterior.
 
-VLAN estática por puerto o dinámica; terminal compatible puede etiquetar. PVID (Port VLAN Identifier): VLAN asignada a entrada sin etiqueta.
+Una VLAN puede asignarse de forma estática o dinámica. Un terminal compatible puede etiquetar tramas. El PVID (Port VLAN Identifier) es la VLAN que el puerto asigna al admitir tramas sin etiqueta o con etiqueta de prioridad y VID 0.
 
 | Protocolo | Función |
 | --- | --- |
@@ -541,6 +541,8 @@ DHCPv4: UDP 67 servidor/68 cliente; asignación manual, automática permanente o
 - [IEEE 802.3 Ethernet](https://www.ieee802.org/3/).
 - [IEEE 802.11 Wireless LAN](https://www.ieee802.org/11/).
 - [IEEE 802.1Q: Bridges and Bridged Networks](https://1.ieee802.org/bridges/).
+- [RFC 4363: PVID y clasificación de tramas de entrada](https://www.rfc-editor.org/rfc/rfc4363.html).
+- [Cisco: configuración y rangos de VLAN en Catalyst 1000](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst1000/software/releases/15_2_7_e/configuration_guides/vlan/b_1527e_vlan_c1000_cg/configuring_vlan.pdf).
 - [IEEE Registration Authority](https://standards.ieee.org/products-programs/regauth/).
 - [Ethernet Alliance](https://ethernetalliance.org/).
 - [Wi-Fi Alliance](https://www.wi-fi.org/).

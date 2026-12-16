@@ -268,7 +268,7 @@ Los campos se leen como minuto 30, hora 8, cualquier día de mes, cualquier mes 
 
 ## Pregunta 67 · C
 
-La máscara 0027 retira al grupo el permiso de escritura y elimina todos los permisos de otros. Aplicada al modo 0666, deja 0640. [Manual de umask](https://man7.org/linux/man-pages/man2/umask.2.html) · [Bloque II, tema 4, § 5.7](../../bloque-02-tecnologia-basica/tema-04.md#57-usuarios-grupos-y-permisos).
+Linux hereda la ACL predeterminada del directorio y prescinde de la umask. El modo solicitado 0666 retira los permisos de ejecución de la ACL heredada. Quedan `rw-r-----`, es decir, 0640. [Manual de umask](https://man7.org/linux/man-pages/man2/umask.2.html) · [Bloque II, tema 4, § 5.7.3](../../bloque-02-tecnologia-basica/tema-04.md#573-permisos-especiales-umask-y-acl).
 
 ## Pregunta 68 · A
 

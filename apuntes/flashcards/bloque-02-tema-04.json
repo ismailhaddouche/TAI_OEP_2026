@@ -429,7 +429,7 @@
     },
     {
       "id": 86,
-      "front": "Máscara que elimina determinados bits de los permisos solicitados por un proceso al crear nuevos archivos o directorios en Unix y Linux.",
+      "front": "Máscara de proceso que Linux aplica al modo solicitado al crear un archivo cuando el directorio padre carece de ACL predeterminada.",
       "back": "umask"
     },
     {

@@ -67,7 +67,7 @@
           "lines": [
             "Una VLAN delimita un dominio de difusión lógico; enrutar entre VLAN requiere capa 3.",
             "**Acceso**: típicamente una VLAN sin etiqueta hacia el equipo; **troncal**: varias VLAN, normalmente etiquetadas.",
-            "**VID de 12 bits**: 1–4094 para VLAN ordinarias; 0 indica prioridad sin pertenencia a VLAN y 4095 está reservado."
+            "**VID de 12 bits**: 1–4094 identifican VLAN; 4095 reservado. Sin etiqueta o con VID 0, el puerto aplica su **PVID** si admite la trama."
           ]
         },
         {

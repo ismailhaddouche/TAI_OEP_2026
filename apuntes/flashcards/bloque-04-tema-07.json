@@ -109,7 +109,7 @@
     },
     {
       "id": 22,
-      "front": "Campo de IPv4 que expresa la posición de los datos de un fragmento respecto del datagrama original en unidades de ocho bytes.",
+      "front": "Campo IPv4 que indica el desplazamiento de un fragmento desde el inicio de la carga útil original en unidades de ocho octetos.",
       "back": "Fragment Offset"
     },
     {
