@@ -277,7 +277,7 @@
 - c) NVMe-oF
 - d) NFS
 
-**40.** En SQL Server se necesita una copia completa que no altere la base de las copias diferenciales ordinarias. Indique la opción que lo permite:
+**40.** En SQL Server, la copia completa del domingo es la base de las diferenciales. El martes se hará otra copia completa para pruebas. ¿Qué opción permite que la diferencial del miércoles siga dependiendo de la copia del domingo?
 
 - a) CHECKSUM
 - b) DIFFERENTIAL

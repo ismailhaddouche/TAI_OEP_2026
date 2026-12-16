@@ -229,6 +229,8 @@ El <u>desbordamiento</u> se produce cuando el resultado matemático queda fuera 
 
 En [coma flotante](../bloque-02-tecnologia-basica/tema-01.md#25-representación-de-números-reales), la precisión es finita. Como 0,1 no tiene representación binaria exacta, comparar resultados de operaciones aproximadas puede requerir una tolerancia adecuada al problema. Cuando se necesita exactitud decimal, se utiliza un tipo decimal (por ejemplo, `BigDecimal` en Java o `decimal.Decimal` en Python) o se trabaja en unidades enteras mínimas, como céntimos.
 
+En Java, `new BigDecimal("0.1")` representa exactamente una décima. `new BigDecimal(0.1)` recibe un `double` ya aproximado y convierte a decimal ese valor binario. En cálculos con importes recibidos como texto, conviene construir el decimal directamente a partir del texto.
+
 La longitud de una cadena depende de si se cuentan bytes, unidades de código, puntos de código o caracteres visibles. [Codificación de caracteres](../bloque-02-tecnologia-basica/tema-01.md#27-codificación-de-caracteres) explica esas diferencias. En Java, los índices de `String.substring(inicio, fin)` cuentan unidades de código UTF-16 y el final es excluyente; en C, una cadena termina con el carácter nulo `\0`.
 
 ### 2.5. Tipado, conversiones y referencias
@@ -907,7 +909,9 @@ La llamada al procedimiento muestra Hola Ana. La función devuelve 25 y la asign
 
 Una función pura produce el mismo resultado para iguales argumentos y no modifica el estado externo observable. Las funciones pueden también tener efectos secundarios; estos deben formar parte de su contrato.
 
-En Python, `async def` declara una función de corrutina y `await` espera una operación asíncrona. `asyncio.wait_for(operacion, timeout)` fija un plazo en segundos. Si se agota, cancela la operación esperada y lanza `TimeoutError`.
+En Python, al llamar a una función declarada con `async def` sin `yield` se obtiene una corrutina. `await` permite esperar su resultado. Si el cuerpo contiene `yield`, la llamada devuelve un generador asíncrono que puede recorrerse con `async for`.
+
+En Python 3.12, `asyncio.wait_for(operacion, timeout)` solicita cancelar la operación si vence el plazo. Si la operación acepta la cancelación, `wait_for` lanza `TimeoutError`. El tiempo total puede superar el plazo mientras se completa la cancelación. Si la corrutina captura la señal de cancelación y devuelve un valor, `wait_for` devuelve ese valor.
 
 ### 6.3. Parámetros por valor y por referencia
 
@@ -2423,6 +2427,7 @@ Análisis de valores límite: probar los extremos del intervalo válido y valore
 - [Python — Expresiones de conjuntos y generadores](https://docs.python.org/es/3/reference/expressions.html#set-displays).
 - [Oracle — Java Language Specification, Java SE 17](https://docs.oracle.com/javase/specs/jls/se17/html/index.html).
 - [Oracle — API de Java SE 17](https://docs.oracle.com/en/java/javase/17/docs/api/index.html).
+- [Oracle — BigDecimal en Java SE 17](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/math/BigDecimal.html).
 - [Microsoft Learn — Referencia de C#](https://learn.microsoft.com/es-es/dotnet/csharp/language-reference/).
 - [Python — Biblioteca estándar](https://docs.python.org/es/3/library/index.html).
 - [Python 3.12 — Corrutinas y tareas asíncronas](https://docs.python.org/3.12/library/asyncio-task.html).

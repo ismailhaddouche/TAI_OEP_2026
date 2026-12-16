@@ -25,12 +25,12 @@
 - c) `finally`
 - d) `throws`
 
-**4.** Una aplicación Java necesita operar con importes decimales usando precisión arbitraria y escala. La clase adecuada es:
+**4.** En Java SE 17 se ha importado `java.math.BigDecimal`. ¿Qué expresión representa exactamente el importe de una décima?
 
-- a) `BigInteger`
-- b) `Double`
-- c) `Float`
-- d) `BigDecimal`
+- a) `new BigDecimal(0.1)`
+- b) `new BigDecimal("1").scaleByPowerOfTen(1)`
+- c) `new BigDecimal(1).setScale(1)`
+- d) `new BigDecimal("0.1")`
 
 **5.** En C11 se desea que `contador_t` sea únicamente otro nombre para un tipo existente, no una variable. La declaración del alias se realiza con:
 

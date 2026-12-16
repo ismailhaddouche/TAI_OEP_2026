@@ -14,7 +14,7 @@ El alta `POST /api/incidencias` acepta la petición para procesarla más adelant
 
 La incidencia y su evento se guardan en la misma transacción local. El publicador envía después los eventos pendientes al broker. En `outbox`, E1 de I1 y E3 de I3 siguen pendientes; E2 de I2 está publicado. La clave de `incidencia` es `id`; la de `outbox`, `evento_id`. La tabla `procesado` tiene una clave compuesta no diferible y válida como objetivo de conflicto; `recibido_en` es solo una marca temporal. En Q2 ya existe el par `(notificador, E1)`. Antes de T1 no existen I4 ni E4.
 
-En C1 el servicio devuelve la entrada de Redis si existe. Si falta, consulta MongoDB, guarda el resultado con una expiración y lo devuelve. Tras actualizar con éxito la proyección se debe impedir que las consultas posteriores devuelvan el valor obsoleto. En R1 se ejecuta `SET precarga:I3 pendiente NX EX 60`. La clave ya tiene un valor y una caducidad; no expira durante la prueba.
+En C1 el servicio devuelve la entrada de Redis si existe. Si falta, consulta MongoDB, guarda el resultado con una expiración y lo devuelve. En R1 se ejecuta `SET precarga:I3 pendiente NX EX 60`. La clave ya tiene un valor y una caducidad. La clave no expira durante la prueba.
 
 El broker puede entregar un evento más de una vez. El consumidor registra la marca de procesamiento y aplica el cambio dentro de la misma transacción; si la marca ya existe, omite el cambio.
 

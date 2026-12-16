@@ -128,7 +128,7 @@ La API recibe una solicitud bien formada con credenciales válidas, pero el usua
 
 ### 2.11. Pregunta 11
 
-¿Qué devuelve P2 cuando el cliente simulado tarda más de 0,1 segundos y no ocurre ningún otro error?
+En P2, ¿qué devuelve `await consultar()` con la demora indicada y sin cancelaciones externas?
 
 ```python
 import asyncio

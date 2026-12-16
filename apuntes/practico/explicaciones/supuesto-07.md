@@ -48,7 +48,7 @@ En Cache-Aside, la aplicación lee la caché y consulta el almacén cuando una e
 
 ## Pregunta 12 · D
 
-Eliminar esa entrada obliga a la consulta siguiente a obtener la incidencia desde MongoDB. La invalidación se hace después de guardar el cambio en la proyección. [Bloque III, tema 6, § 4.4](../../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia).
+Si Redis elimina la entrada después de guardar el cambio en MongoDB y no hay lecturas concurrentes, la siguiente consulta encuentra la caché vacía para esa clave y recarga la versión actualizada. [Bloque III, tema 6, § 4.4](../../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia).
 
 ## Pregunta 13 · A
 

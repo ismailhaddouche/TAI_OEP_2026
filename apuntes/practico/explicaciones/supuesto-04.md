@@ -44,7 +44,7 @@ La solicitud se entiende y la identidad ya está acreditada. El rechazo por falt
 
 ## Pregunta 11 · C
 
-El plazo de 0,1 s se agota antes de que la corrutina alcance su retorno a los 0,2 s. `wait_for` lanza `TimeoutError` y la rama de excepción devuelve `"NO_DISPONIBLE"`. [Bloque III, tema 2, § 6.2](../../bloque-03-desarrollo-de-sistemas/tema-02.md#62-procedimientos-y-funciones).
+El plazo de 0,1 s vence durante el `sleep` de 0,2 s. La corrutina `cliente()` acepta la cancelación, por lo que `wait_for` lanza `TimeoutError` y `consultar()` devuelve `"NO_DISPONIBLE"`. [Bloque III, tema 2, § 6.2](../../bloque-03-desarrollo-de-sistemas/tema-02.md#62-procedimientos-y-funciones).
 
 ## Pregunta 12 · B
 

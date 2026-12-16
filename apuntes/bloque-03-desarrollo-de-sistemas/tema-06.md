@@ -355,7 +355,7 @@ Los microservicios delimitan capacidades y contratos; su propiedad de datos pued
 
 Circuit breaker distingue estados cerrado (permite llamadas), abierto (las bloquea) y semiabierto (prueba recuperación). Saga no equivale a una única transacción ACID distribuida. El publicador outbox puede repetir eventos; el consumidor controla duplicados. Los reintentos se limitan y se aplican solo cuando la semántica lo permite.
 
-En el patrón Cache-Aside, la aplicación lee primero la caché. Si la entrada falta, consulta el almacén, guarda el resultado en caché y lo devuelve. Una opción tras actualizar el almacén es invalidar la entrada para que la próxima lectura la vuelva a cargar. Si hay lecturas concurrentes, la secuencia de invalidación y recarga requiere coordinación.
+En el patrón Cache-Aside, la aplicación lee primero la caché. Si la entrada falta, consulta el almacén, guarda el resultado en caché y lo devuelve. Tras actualizar el almacén se puede invalidar la entrada para que la próxima lectura la vuelva a cargar. Una lectura concurrente puede obtener el valor anterior del almacén antes de la actualización y escribirlo en la caché después de la invalidación. Si se necesita garantizar la frescura, hay que coordinar las escrituras y las recargas.
 
 ## 5. Servicios web
 
@@ -929,6 +929,7 @@ La latencia mide el tiempo de respuesta y el throughput (rendimiento o tasa de p
 - [W3C: WS-Policy](https://www.w3.org/TR/ws-policy/).
 - [Roy Fielding: Architectural Styles and the Design of Network-based Software Architectures, capítulo 5](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm).
 - [Microsoft Learn — Diseño de API web y modelo de madurez de Richardson](https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design).
+- [Microsoft Learn — Patrón Cache-Aside](https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside).
 - [IETF: RFC 3986, URI](https://www.rfc-editor.org/rfc/rfc3986).
 - [IETF: RFC 9110, semántica HTTP](https://www.rfc-editor.org/rfc/rfc9110).
 - [IETF: RFC 9111, caché HTTP](https://www.rfc-editor.org/rfc/rfc9111).

@@ -160,7 +160,7 @@ NVMe over Fabrics lleva el acceso NVMe a subsistemas remotos sobre una red de al
 
 ## Pregunta 40 · C
 
-Una copia completa con `COPY_ONLY` es independiente de la secuencia de copias convencionales. Las diferenciales que se hagan después siguen tomando como base la copia completa convencional anterior. [Microsoft Learn, copias COPY_ONLY](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/copy-only-backups-sql-server) · [Bloque IV, tema 2, § 6.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#63-mysql-mariadb-y-sql-server).
+Con `COPY_ONLY`, la copia completa del martes sirve para restaurar el estado de ese día y deja la del domingo como base de la diferencial del miércoles. [Microsoft Learn, copias COPY_ONLY](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/copy-only-backups-sql-server) · [Bloque IV, tema 2, § 6.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#63-mysql-mariadb-y-sql-server).
 
 ## Pregunta 41 · A
 

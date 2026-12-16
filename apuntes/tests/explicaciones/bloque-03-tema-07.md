@@ -20,7 +20,7 @@
 
 ## Pregunta 5 · D
 
-`Promise.any()` se cumple con el valor de la primera promesa de entrada que se cumpla. Rechaza con `AggregateError` si ninguna promesa se cumple, como sucede cuando todas rechazan o cuando se pasa un iterable vacío. [ECMA-262, especificación de ECMAScript](https://tc39.es/ecma262/) · [Bloque III, tema 7, § 9.5](../../bloque-03-desarrollo-de-sistemas/tema-07.md#95-scripts-y-asincronía).
+`Promise.any()` espera el primer cumplimiento. Rechaza con `AggregateError` si todas las promesas rechazan o el iterable está vacío. En el enunciado, `Promise.race()` rechazaría al terminar la primera promesa. [ECMA-262, especificación de ECMAScript](https://tc39.es/ecma262/) · [Bloque III, tema 7, § 9.5](../../bloque-03-desarrollo-de-sistemas/tema-07.md#95-scripts-y-asincronía).
 
 ## Pregunta 6 · D
 

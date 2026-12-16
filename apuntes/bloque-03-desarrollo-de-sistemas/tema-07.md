@@ -1171,10 +1171,10 @@ La propagación distingue captura, destino y burbujeo. `event.target` identifica
 | Método | Comportamiento |
 | --- | --- |
 | `then` / `catch` / `finally` | Cumplimiento / rechazo / finalización. |
-| `Promise.all` | Todos los cumplimientos, en orden de entrada, o primer rechazo. |
-| `Promise.allSettled` | Todos los resultados finales. |
-| `Promise.race` | Primer resultado finalizado. |
-| `Promise.any` | Primer cumplimiento; rechaza si todos rechazan. |
+| `Promise.all` | Devuelve todos los valores en orden de entrada o rechaza cuando alguna promesa rechaza. |
+| `Promise.allSettled` | Espera todos los resultados y devuelve en orden de entrada los estados con su valor o causa de rechazo. |
+| `Promise.race` | Adopta el primer cumplimiento o rechazo. Con un iterable vacío queda pendiente. |
+| `Promise.any` | Se cumple con el primer resultado satisfactorio. Rechaza con `AggregateError` si todas las promesas rechazan o el iterable está vacío. |
 
 `async` devuelve promesa; `await` suspende la continuación de la función. El rechazo de una promesa combinada no cancela otras operaciones.
 

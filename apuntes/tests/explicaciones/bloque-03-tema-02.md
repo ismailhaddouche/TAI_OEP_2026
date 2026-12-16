@@ -16,7 +16,7 @@ La instrucción `throw` lanza la excepción en el punto en que se ejecuta. La cl
 
 ## Pregunta 4 · D
 
-La clase `BigDecimal` representa un valor decimal mediante un entero de precisión arbitraria y una escala. Permite controlar el redondeo de operaciones que lo requieren. [Bloque III, tema 2, § 2.4](../../bloque-03-desarrollo-de-sistemas/tema-02.md#24-representación-de-reales-y-texto).
+`new BigDecimal("0.1")` interpreta el valor decimal del texto. El constructor con `double` conserva la aproximación binaria de `0.1`, `scaleByPowerOfTen(1)` multiplica 1 por 10 y `setScale(1)` presenta el 1 como `1.0` sin cambiar su valor numérico. [Oracle, API de BigDecimal](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/math/BigDecimal.html) · [Bloque III, tema 2, § 2.4](../../bloque-03-desarrollo-de-sistemas/tema-02.md#24-representación-de-reales-y-texto).
 
 ## Pregunta 5 · A
 

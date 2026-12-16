@@ -488,7 +488,7 @@ Una copia lógica por sí sola no permite PITR mediante WAL.
 | Modelo simple | No admite cadena de copias del registro. |
 | Modelo completo | Admite copias del registro y recuperación temporal según cadena. |
 | Bulk-logged | Puede limitar recuperación temporal durante operaciones mínimamente registradas. |
-| COPY_ONLY | Copia completa que no altera base diferencial habitual. |
+| COPY_ONLY | En una copia completa, conserva la base diferencial anterior. En una copia del registro, conserva la secuencia de copias ordinarias del registro. |
 | NORECOVERY | Deja base sin abrir para aplicar más copias. |
 | RECOVERY | Finaliza recuperación y abre base. |
 
@@ -501,6 +501,7 @@ Una copia lógica por sí sola no permite PITR mediante WAL.
 - [PostgreSQL: documentación](https://www.postgresql.org/docs/).
 - [MySQL: documentación](https://dev.mysql.com/doc/).
 - [Microsoft Learn: SQL Server](https://learn.microsoft.com/sql/).
+- [Microsoft Learn: copias de seguridad COPY_ONLY en SQL Server](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/copy-only-backups-sql-server).
 - [Oracle Database: documentación](https://docs.oracle.com/en/database/).
 - [MongoDB: documentación](https://www.mongodb.com/docs/).
 - [SNIA: diccionario de almacenamiento](https://www.snia.org/education/online-dictionary).
