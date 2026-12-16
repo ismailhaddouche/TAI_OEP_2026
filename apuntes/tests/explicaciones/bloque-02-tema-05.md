@@ -116,11 +116,11 @@ Una página sucia contiene cambios en memoria que todavía deben volcarse al alm
 
 ## Pregunta 29 · B
 
-`PX 60` fija 60 milisegundos. Para fijar 60 segundos se puede usar `PX 60000`, `EX 60` o la forma `SETEX` con 60 como tiempo de vida. [Bloque II, tema 5, § 5.2](../../bloque-02-tecnologia-basica/tema-05.md#52-clave-valor-y-redis).
+`PX 60` fija 60 milisegundos. Los otros tres comandos fijan 60 segundos, que equivalen a 60 000 milisegundos. [Bloque II, tema 5, § 5.2](../../bloque-02-tecnologia-basica/tema-05.md#52-clave-valor-y-redis).
 
 ## Pregunta 30 · C
 
-`updateOne()` limita la actualización a un documento que coincida con el filtro. `updateMany()` actualiza todos los que coincidan. [Bloque II, tema 5, § 5.3](../../bloque-02-tecnologia-basica/tema-05.md#53-documentos-y-mongodb).
+Al no encontrar coincidencias, `upsert: true` hace que MongoDB inserte un documento. La igualdad del filtro aporta `codigo: "A1"` y `$set` añade `estado: "activo"`. [MongoDB, updateOne](https://www.mongodb.com/docs/manual/reference/method/db.collection.updateone/) · [Bloque II, tema 5, § 5.3](../../bloque-02-tecnologia-basica/tema-05.md#53-documentos-y-mongodb).
 
 ## Pregunta 31 · A
 

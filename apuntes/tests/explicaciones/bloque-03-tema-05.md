@@ -292,7 +292,7 @@ Un proyecto que apunta a .NET 10 usa de forma predeterminada C# 14. La configura
 
 ## Pregunta 73 · A
 
-`@NotNull` exige que el valor de `referencia` sea distinto de `null`. Acepta una cadena vacía si no se añaden otras restricciones. [Jakarta Bean Validation 3.0](https://jakarta.ee/specifications/bean-validation/3.0/) · [Bloque III, tema 5, § 5.2](../../bloque-03-desarrollo-de-sistemas/tema-05.md#52-validación-y-protección-de-datos).
+`@NotNull` rechaza `null` y admite una cadena vacía. Las otras opciones comprueban tamaño, patrón o signo y admiten `null`. [Jakarta Validation 3.1](https://jakarta.ee/specifications/bean-validation/3.1/) · [Bloque III, tema 5, § 5.2](../../bloque-03-desarrollo-de-sistemas/tema-05.md#52-validación-y-protección-de-datos).
 
 ## Pregunta 74 · B
 

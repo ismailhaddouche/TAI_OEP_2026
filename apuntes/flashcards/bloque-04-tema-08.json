@@ -364,7 +364,7 @@
     },
     {
       "id": 73,
-      "front": "Cabecera de petición HTTP que permite realizar una validación condicional utilizando una etiqueta de entidad conocida.",
+      "front": "Cabecera en la que una caché envía el ETag guardado para revalidar una respuesta mediante comparación débil.",
       "back": "If-None-Match"
     },
     {

@@ -229,7 +229,7 @@ CIDR /n: n bits de red (unos consecutivos en máscara). Red = dirección AND má
 | /31 | 255.255.255.254 | 2 | 2 en enlace punto a punto RFC 3021 |
 | /32 | 255.255.255.255 | 1 | Ruta de host |
 
-Para una subred convencional con h bits de host existen 2^h direcciones y 2^h − 2 asignables, excluyendo red y broadcast. /31 y /32 son excepciones a esa regla.
+Para una subred convencional con h bits de host existen 2^h direcciones y 2^h − 2 asignables, excluyendo la dirección de red y la de difusión. En un enlace punto a punto con /31, las dos direcciones se asignan a los extremos, incluido el extremo cuyo bit de host vale 0. Un prefijo /32 identifica una sola dirección.
 
 Wildcard inversa = 255 menos cada octeto de máscara; /26: 0.0.0.63. Algunas ACL permiten wildcard no contigua.
 

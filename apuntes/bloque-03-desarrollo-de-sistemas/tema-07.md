@@ -565,6 +565,8 @@ El modelo de caja comprende contenido, padding, borde y margen.
 
 `flex-grow` reparte espacio libre; `flex-shrink` participa en la reducción y `flex-basis` fija el tamaño base. `fr` representa una fracción del espacio flexible disponible. `grid-column: 1 / 3` ocupa dos pistas; `grid-auto-rows` define pistas implícitas. `auto-fit` y `auto-fill` generan pistas repetidas según espacio; auto-fit colapsa pistas vacías. Las áreas nombradas han de ser rectangulares.
 
+En un contenedor de ancho definido, `repeat(3, 1fr)` da tres columnas iguales mientras los mínimos automáticos no obliguen a ensanchar alguna. `repeat(3, minmax(0, 1fr))` permite repartir el ancho en tres partes iguales aunque el contenido tenga distintos mínimos intrínsecos. El contenido demasiado ancho puede desbordar su pista.
+
 ### 4.4. Responsive y animación
 
 Responsive adapta la interfaz al espacio disponible. Mobile-first empieza por pantallas estrechas y amplía mediante `min-width`.

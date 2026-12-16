@@ -472,7 +472,9 @@ Las familias 2xx, 4xx y 5xx identifican éxito, errores de solicitud y errores d
 | `Cache-Control` | Política de caché. |
 | `Retry-After` | Momento o plazo para reintentar. |
 
-`If-None-Match: "v1"` permite revalidar una representación; si no cambia, GET o HEAD devuelve 304. `If-Match: "v1"` condiciona una modificación; si falla, puede devolver 412. `no-cache` exige revalidación; `no-store` impide almacenamiento conforme a la directiva; `max-age` indica frescura y `private` restringe almacenamiento compartido. La caché puede estar en navegador, proxy o CDN (Content Delivery Network).
+`If-None-Match: "v1"` compara las etiquetas de forma débil. Si coinciden al evaluar la precondición, el servidor devuelve `304 Not Modified` ante GET o HEAD y `412 Precondition Failed` ante otros métodos. Por ejemplo, `If-None-Match: *` en un PUT permite crear el recurso solo si aún no existe. `If-Match: "v1"` usa comparación fuerte y permite condicionar una modificación a la versión que vio el cliente. Si se rechaza por esa precondición, el servidor devuelve 412.
+
+La caché puede estar en el navegador, un proxy o una CDN (Content Delivery Network). Las [directivas y reglas de reutilización de respuestas](../bloque-04-sistemas-y-comunicaciones/tema-08.md#56-caché-http) se aplican según el tipo de caché y el estado de la respuesta almacenada.
 
 ### 6.5. Versiones y estándares
 

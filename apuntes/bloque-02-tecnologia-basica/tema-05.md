@@ -246,6 +246,8 @@ MongoDB representa los documentos en **BSON**, que admite tipos adicionales resp
 | `deleteOne()` / `deleteMany()` | Elimina uno o varios documentos que cumplen el filtro. |
 | `createIndex()` | Crea un índice. |
 
+Con `updateOne()`, si el filtro no encuentra coincidencias, la colección queda igual por defecto. Con `{ upsert: true }`, MongoDB puede insertar un documento. Al usar operadores de actualización como `$set`, el documento nuevo se construye a partir de las igualdades del filtro y de los cambios indicados.
+
 Ejemplo en mongosh. La colección `empleados` contiene a Ana y Luis con `departamento.id` igual a 10, y a Marta con `departamento.id` igual a 20. El filtro elige los dos primeros documentos y la proyección devuelve solo sus nombres.
 
 ```javascript
@@ -506,6 +508,7 @@ El **principio de mínimo privilegio** asigna a cada cuenta solo los permisos ne
 - [W3C — SPARQL 1.1 Overview](https://www.w3.org/TR/sparql11-overview/).
 - [MongoDB — Documentos e identificadores](https://www.mongodb.com/docs/manual/core/document/).
 - [MongoDB — Consultas mediante find](https://www.mongodb.com/docs/manual/reference/method/db.collection.find/).
+- [MongoDB — Actualización de un documento y opción upsert](https://www.mongodb.com/docs/manual/reference/method/db.collection.updateone/).
 - [MongoDB — Operador de consulta $elemMatch](https://www.mongodb.com/docs/manual/reference/operator/query/elemmatch/).
 - [Redis — Referencia de comandos](https://redis.io/docs/latest/commands/).
 - [Apache CouchDB — Documentación](https://docs.couchdb.org/en/stable/).

@@ -184,7 +184,7 @@
     },
     {
       "id": 37,
-      "front": "Dirección que identifica una subred IPv4 cuando todos los bits de la parte de host están a cero.",
+      "front": "En una subred IPv4 /24, dirección reservada que resulta de poner a cero los ocho bits de host.",
       "back": "Dirección de red"
     },
     {

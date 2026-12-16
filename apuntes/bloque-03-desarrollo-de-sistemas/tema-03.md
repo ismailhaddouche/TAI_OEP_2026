@@ -847,7 +847,7 @@ FROM alumno;
 | --- | --- | --- |
 | 4 | 2 | 2 |
 
-Sin GROUP BY, una consulta agregada sobre una entrada vacía produce una fila: COUNT devuelve cero y SUM, AVG, MIN y MAX devuelven NULL. Con GROUP BY ordinario no se crea un grupo inexistente; las extensiones de agrupación pueden generar un total general. AVG divide por la cantidad de valores no nulos, no necesariamente por COUNT(*).
+Sin `GROUP BY`, una entrada vacía produce una fila con los recuentos a cero y `SUM`, `AVG`, `MIN` y `MAX` a `NULL`. Si la entrada contiene tres filas y todas tienen `email` a `NULL`, `COUNT(*)` devuelve 3 y `COUNT(email)` devuelve 0. `AVG` divide por el número de valores no nulos y devuelve `NULL` cuando todos son nulos. Con `GROUP BY` ordinario, una entrada vacía produce cero grupos. Las extensiones de agrupación pueden generar un total general.
 
 ### 5.2. GROUP BY y HAVING
 

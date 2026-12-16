@@ -462,14 +462,14 @@ flowchart TD
 | --- | --- |
 | `persist()` | Hace gestionada una entidad nueva. |
 | `find()` | Busca por clave primaria; devuelve `null` si no existe. |
-| `getReference()` | Obtiene referencia cuyo estado puede cargarse posteriormente. |
-| `merge()` | Copia el estado y devuelve la instancia gestionada; no convierte necesariamente el objeto de origen en gestionado. |
+| `getReference()` | Obtiene una referencia cuyo estado puede cargarse posteriormente. Si falta la entidad, lanza `EntityNotFoundException` al acceder a su estado o al pedir la referencia. |
+| `merge()` | Devuelve la instancia gestionada que contiene el estado de la entidad pasada como argumento. |
 | `remove()` | Marca una entidad gestionada para eliminarla. |
 | `flush()` | Sincroniza el contexto con la base; no confirma por sí solo la transacción. |
 | `detach()` / `clear()` | Separa una entidad / todas las entidades del contexto. |
 | `refresh()` / `contains()` | Recarga el estado / comprueba si la entidad está gestionada. |
 
-Si `alumno` está separado y se llama a `em.merge(alumno)`, se debe usar el objeto devuelto para continuar trabajando con la instancia gestionada. `flush()` sincroniza los cambios de esa instancia con la base; `commit` confirma la transacción. Son operaciones distintas.
+Si `alumno` está separado, `em.merge(alumno)` copia su estado a la instancia gestionada que devuelve. Cualquier cambio posterior destinado a la base debe realizarse sobre esa instancia. `alumno` sigue separado.
 
 JPQL (Jakarta Persistence Query Language, históricamente Java Persistence Query Language) opera sobre entidades y atributos. SQL nativo opera sobre tablas y columnas. Criteria API construye consultas programáticamente. Ejemplo de consulta JPQL parametrizada, con `em` como `EntityManager`:
 
@@ -480,7 +480,9 @@ em.createQuery(
     .getResultList();
 ```
 
-`getSingleResult()` espera exactamente un resultado; `getResultList()` devuelve una lista, posiblemente vacía. `@Query` de Spring Data no pertenece a la especificación JPA. Las anotaciones `@PrePersist`, `@PostPersist`, `@PreUpdate`, `@PostUpdate`, `@PreRemove`, `@PostRemove` y `@PostLoad` identifican callbacks.
+`getResultList()` devuelve una lista, posiblemente vacía. `getSingleResult()` lanza `NoResultException` si no hay resultados y `NonUniqueResultException` si hay varios. Desde Jakarta Persistence 3.2, `getSingleResultOrNull()` devuelve `null` si la consulta no produce resultados y también lanza `NonUniqueResultException` si hay varios.
+
+`@Query` de Spring Data pertenece a esa biblioteca. Las anotaciones `@PrePersist`, `@PostPersist`, `@PreUpdate`, `@PostUpdate`, `@PreRemove`, `@PostRemove` y `@PostLoad` identifican callbacks de JPA.
 
 ### 3.5. Unidades de persistencia y transacciones
 
@@ -639,7 +641,7 @@ Las restricciones pueden establecerse mediante anotaciones o descriptores. Los m
 
 ### 5.2. Validación y protección de datos
 
-Jakarta Validation (Bean Validation) declara restricciones mediante anotaciones: `@NotNull` (no nulo), `@NotBlank` (texto no vacío ni solo espacios), `@Size` (longitud o tamaño), `@Min` / `@Max` (límites), `@Pattern` (expresión regular), `@Email` (formato de correo) y `@Valid` (validación en cascada).
+Jakarta Validation (Bean Validation) declara restricciones mediante anotaciones. `@NotNull` exige un valor distinto de `null`. `@NotBlank` exige texto con al menos un carácter que no sea de espacio en blanco y también rechaza `null`. `@Size` controla la longitud o el tamaño, `@Min` y `@Max` fijan límites, `@Pattern` comprueba una expresión regular y `@Email` comprueba el formato de correo. Estas cinco restricciones admiten `null`. Por ejemplo, un correo obligatorio puede validarse con `@NotBlank @Email`. `@Valid` activa la validación en cascada.
 
 | Riesgo | Control |
 | --- | --- |
@@ -1375,6 +1377,7 @@ Las tecnologías ORM correspondientes son Jakarta Persistence y Entity Framework
 - [Apache Commons IO](https://commons.apache.org/proper/commons-io/).
 - [Eclipse Foundation: Jakarta EE 11, novedades](https://jakarta.ee/release/11/).
 - [Eclipse Foundation: Jakarta Persistence 3.2](https://jakarta.ee/specifications/persistence/3.2/).
+- [Eclipse Foundation: Jakarta Validation 3.1](https://jakarta.ee/specifications/bean-validation/3.1/).
 - [Microsoft Learn: versiones del lenguaje C#](https://learn.microsoft.com/dotnet/csharp/language-reference/language-versioning).
 - [Microsoft Learn: versiones y soporte de .NET](https://learn.microsoft.com/en-us/dotnet/core/releases-and-support).
 - [Microsoft Learn: middleware de ASP.NET Core](https://learn.microsoft.com/aspnet/core/fundamentals/middleware).

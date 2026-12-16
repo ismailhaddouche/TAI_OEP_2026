@@ -363,7 +363,7 @@
 - c) `GROUPING`.
 - d) `DISTINCT`.
 
-**52.** Una tabla de tres filas tiene dos valores nulos en la columna `columna`. Si el informe debe devolver 3, seleccione la expresión de agregación que obtiene ese total.
+**52.** Una tabla de tres filas contiene los valores `7`, `NULL` y `NULL` en la columna numérica `columna`. ¿Qué expresión devuelve el número total de filas de la tabla?
 
 - a) `COUNT(columna)`.
 - b) `AVG(columna)`.

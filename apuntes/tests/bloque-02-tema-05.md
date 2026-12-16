@@ -200,19 +200,19 @@
 - c) Una página que el gestor ha marcado por contener datos inválidos.
 - d) Una página que no tiene índice.
 
-**29.** En Redis, ¿qué variante NO fija un vencimiento de 60 segundos al escribir la cadena?
+**29.** En Redis, ¿qué comando guarda la cadena con un tiempo de vida de 60 milisegundos?
 
 - a) `SET sesion:1 activa PX 60000`.
 - b) `SET sesion:1 activa PX 60`.
 - c) `SETEX sesion:1 60 activa`.
 - d) `SET sesion:1 activa EX 60`.
 
-**30.** En MongoDB, un filtro de actualización cumple la condición para varios documentos. ¿Qué operación actualiza como máximo uno de los documentos que satisfacen el filtro?
+**30.** En una colección ordinaria de MongoDB se ejecuta `updateOne({ codigo: "A1" }, { $set: { estado: "activo" } }, { upsert: true })`. Ningún documento cumple el filtro y la operación finaliza sin errores. ¿Qué resultado se obtiene?
 
-- a) `updateMany()`.
-- b) `insertOne()`.
-- c) `updateOne()`.
-- d) `deleteOne()`.
+- a) La colección queda como estaba.
+- b) Se inserta un documento con `codigo: "A1"` y sin campo `estado`.
+- c) Se inserta un documento con `codigo: "A1"` y `estado: "activo"`.
+- d) Se inserta un documento con `estado: "activo"` y sin campo `codigo`.
 
 **31.** Un proceso de facturación tiene tres pasos dentro de la misma transacción. Antes del último se establece un punto de retorno. Si ese último paso falla y se revierte hasta el punto, ¿qué ocurre con los dos primeros?
 

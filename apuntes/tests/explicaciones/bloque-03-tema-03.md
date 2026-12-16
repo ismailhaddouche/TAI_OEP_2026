@@ -208,7 +208,7 @@ PL/pgSQL es un lenguaje procedimental de PostgreSQL. Amplía SQL con variables, 
 
 ## Pregunta 52 · D
 
-`COUNT(*)` cuenta las tres filas. `COUNT(columna)` contaría únicamente la fila cuyo valor en esa columna no es nulo. [Bloque III, tema 3, § 5.1](../../bloque-03-desarrollo-de-sistemas/tema-03.md#51-funciones-de-agregación).
+`COUNT(*)` cuenta las tres filas. `COUNT(columna)` devuelve 1 y tanto `SUM(columna)` como `AVG(columna)` devuelven 7, pues las tres funciones omiten los valores nulos de la columna. [Bloque III, tema 3, § 5.1](../../bloque-03-desarrollo-de-sistemas/tema-03.md#51-funciones-de-agregación).
 
 ## Pregunta 53 · A
 

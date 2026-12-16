@@ -294,7 +294,7 @@
     },
     {
       "id": 59,
-      "front": "Cabecera HTTP que permite condicionar una petición al valor de una etiqueta de entidad previamente conocida.",
+      "front": "Cabecera de un GET condicional que permite recibir 304 cuando la etiqueta de entidad guardada coincide con la actual.",
       "back": "If-None-Match"
     },
     {

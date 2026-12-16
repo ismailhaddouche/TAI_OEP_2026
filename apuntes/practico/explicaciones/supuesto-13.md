@@ -20,7 +20,7 @@ Con border-box, los 240 px declarados incluyen el ancho del contenido, el rellen
 
 ## Pregunta 5 · A
 
-Dentro de la consulta de medios, `repeat(2, 1fr)` crea dos pistas con la misma fracción del espacio disponible. Fuera de ese intervalo de anchuras se conservan las tres pistas de C2. [Bloque III, tema 7, § 4.3](../../bloque-03-desarrollo-de-sistemas/tema-07.md#43-flexbox-y-grid) y [Bloque III, tema 7, § 4.4](../../bloque-03-desarrollo-de-sistemas/tema-07.md#44-responsive-y-animación).
+Con el contenido indicado, `repeat(2, 1fr)` reparte entre dos columnas el ancho disponible tras descontar la separación. Por encima de 640 px se conservan las tres columnas de C2. [Bloque III, tema 7, § 4.3](../../bloque-03-desarrollo-de-sistemas/tema-07.md#43-flexbox-y-grid) y [Bloque III, tema 7, § 4.4](../../bloque-03-desarrollo-de-sistemas/tema-07.md#44-responsive-y-animación).
 
 ## Pregunta 6 · D
 
