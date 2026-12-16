@@ -222,6 +222,8 @@ La limitación debe constar en los sistemas de información. Salvo conservación
 
 El <u>bloqueo</u> (art. 32 LOPDGDD) es una obligación del responsable al rectificar o suprimir datos. Impide el tratamiento y la visualización ordinarios. Los datos se reservan a jueces, tribunales, Ministerio Fiscal o Administraciones competentes para exigir responsabilidades y se destruyen al concluir su plazo de prescripción.
 
+Si el sistema no permite bloquear los datos o adaptarlo supone un esfuerzo desproporcionado, se hace una copia segura. Debe quedar evidencia de la autenticidad de la información, la fecha del bloqueo y que los datos se mantuvieron sin cambios durante él (art. 32.4 LOPDGDD).
+
 El art. 19 RGPD obliga a comunicar rectificaciones, supresiones y limitaciones a los destinatarios, salvo imposibilidad o esfuerzo desproporcionado, y a informar al interesado de dichos destinatarios si lo solicita.
 
 #### 4.2.3. Portabilidad, oposición y decisiones automatizadas
@@ -275,7 +277,7 @@ El responsable solo puede recurrir a encargados que ofrezcan garantías suficien
 | Tratamiento | Objeto, duración, naturaleza, finalidad, tipos de datos y categorías de interesados. |
 | Instrucciones | Tratar datos únicamente conforme a instrucciones documentadas, también para transferencias. |
 | Confidencialidad y seguridad | Personal autorizado sujeto a compromiso de confidencialidad o deber legal de secreto. Medidas de seguridad apropiadas. |
-| Subcontratación | Autorización previa específica o general por escrito; en este último caso, posibilidad de oponerse a cambios. |
+| Subcontratación | Autorización previa por escrito, específica o general. Si es general, el encargado informa de toda incorporación o sustitución prevista para que el responsable pueda oponerse. |
 | Asistencia | Colaborar en ejercicio de derechos, seguridad, incidentes y evaluaciones de impacto. |
 | Finalización | A elección del responsable, devolver o suprimir los datos y eliminar las copias, salvo obligación legal de conservarlas. |
 | Control | Facilitar información y auditorías que acrediten el cumplimiento. |

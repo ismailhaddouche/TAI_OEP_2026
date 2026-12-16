@@ -221,12 +221,12 @@
 - c) Cesa en el puesto cuando cesa la autoridad a la que presta confianza o asesoramiento.
 - d) Su nombramiento y cese son libres.
 
-**32.** Si no puede formalizarse el acceso en el momento de la notificación de la resolución, el artículo 22.1 establece un plazo máximo de:
+**32.** La Administración concede el acceso a información pública pese a la oposición de un tercero. El plazo para recurrir en vía contencioso-administrativa sigue abierto. ¿Cuándo puede entregar la información conforme al artículo 22 de la Ley 19/2013?
 
-- a) Veinte días.
-- b) Diez días.
-- c) Un mes.
-- d) Quince días.
+- a) Al notificar la resolución favorable a todos los interesados, si está motivada.
+- b) Al vencer el plazo sin recurso o al resolverse el recurso confirmando el derecho de acceso.
+- c) Diez días después de notificar la resolución, aunque el plazo de recurso siga abierto.
+- d) Al formalizarse el recurso, siempre que el tercero no solicite una medida cautelar.
 
 **33.** Según el artículo 97 EBEP, el plazo de prescripción de las faltas leves y de las sanciones por faltas leves es, respectivamente:
 

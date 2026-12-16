@@ -132,11 +132,11 @@ El Registro Electrónico General de la AGE (REG-AGE), regulado por la Orden PCM/
 | Inicio de plazo en días, meses o años | Día siguiente a notificación, publicación o producción del silencio, según proceda. |
 | Plazos en meses o años | Vencen el mismo ordinal del día de notificación, publicación o silencio en el mes o año de vencimiento; si no existe, el último día del mes. |
 | Último día inhábil | Prórroga hasta el primer hábil siguiente. |
-| Día hábil en un municipio o comunidad e inhábil en otro | Se considera inhábil, salvo la regla especial aplicable a registros electrónicos. |
+| Discrepancia entre el calendario de la residencia del interesado y el de la sede del órgano | El día se considera inhábil si lo es en uno de los dos lugares. Para los registros electrónicos se aplica su calendario propio (arts. 30.6 y 31.3). |
 
 El registro electrónico permite presentar documentos **24 horas al día, todos los días del año**. Se rige por la fecha y hora oficial de la sede electrónica y por el calendario de días inhábiles publicado en ella (único para ese registro).
 
-A efectos del cumplimiento de plazos fijados en días hábiles por los interesados, la presentación en día inhábil se entiende realizada en la primera hora del primer día hábil siguiente, salvo norma que permita expresamente recepción en día inhábil. Se respeta el orden efectivo de presentación.
+A efectos del cumplimiento de plazos fijados en días hábiles por los interesados, la presentación en día inhábil se entiende realizada en la primera hora del primer día hábil siguiente, salvo norma que permita expresamente recepción en día inhábil. Los documentos del día inhábil conservan su orden efectivo de presentación y preceden a los presentados el primer día hábil posterior.
 
 **Vencimiento de un plazo de tres días tras notificación en viernes, sin festivos**
 
@@ -178,6 +178,8 @@ flowchart TD
 ```
 
 Para los plazos que debe cumplir la Administración cuenta la fecha y hora de presentación en su registro electrónico. La fecha y hora efectivas de inicio del cómputo deben comunicarse a quien presenta el documento (art. 31.2.c LPAC).
+
+Salvo previsión en contrario, la Administración puede acordar una ampliación ordinaria de hasta la mitad del plazo, de oficio o a petición del interesado, si las circunstancias lo aconsejan y no se perjudican derechos de terceros. La petición y el acuerdo deben producirse antes del vencimiento y el acuerdo debe notificarse (art. 32.1 y 3 LPAC).
 
 Si una incidencia técnica impide el funcionamiento ordinario de una aplicación o sistema, la Administración puede ampliar los plazos no vencidos y debe publicar en sede la incidencia y la ampliación concreta. Si un ciberincidente afecta gravemente a los servicios o sistemas de tramitación y al ejercicio de los derechos de los interesados, puede acordar una ampliación general de plazos (art. 32.4–5 LPAC).
 
@@ -226,6 +228,8 @@ La <u>notificación administrativa</u> comunica al interesado los actos y resolu
 ### 3.1. Requisitos generales (arts. 40–41 LPAC)
 
 La notificación debe cursarse dentro de los **10 días hábiles** siguientes a la fecha del acto. Debe contener el texto íntegro, indicar si pone fin a la vía administrativa y especificar los recursos administrativos o judiciales procedentes, el órgano ante el que se interponen y el plazo (art. 40.2 LPAC).
+
+Si la notificación contiene el texto íntegro pero omite otro requisito, surte efecto cuando el interesado realiza una actuación que demuestra que conoce el contenido y el alcance del acto, o cuando interpone un recurso procedente (art. 40.3 LPAC).
 
 La vía electrónica es preferente y resulta obligatoria para quienes deban recibir notificaciones por ella. En procedimientos iniciados a solicitud del interesado se usa el medio que este indique, salvo obligación electrónica. Quien pueda elegir puede cambiar el medio de las notificaciones sucesivas. En el expediente debe quedar acreditado el envío o puesta a disposición, la recepción o el acceso, las fechas y horas, el contenido íntegro y la identidad del remitente y del destinatario.
 

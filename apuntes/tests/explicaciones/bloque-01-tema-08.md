@@ -276,7 +276,7 @@ Si el primer intento fue antes de las quince horas, el segundo debe ser después
 
 ## Pregunta 69 · B
 
-Si el último día es inhábil, el vencimiento se traslada al primer día hábil siguiente. [Art. 30.5 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30) · [Bloque I, tema 8, § 2.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#23-cómputo-de-plazos-arts-3032-lpac).
+Para el cómputo en el registro electrónico se utiliza el calendario de su sede. Si ese calendario marca el martes como hábil, el festivo del municipio de residencia no cambia la fecha a estos efectos. [Art. 31.3 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a31) · [Bloque I, tema 8, § 2.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#23-cómputo-de-plazos-arts-3032-lpac).
 
 ## Pregunta 70 · A
 
@@ -320,7 +320,7 @@ El anexo III establece los criterios de auditoría de seguridad. Distingue el r�
 
 ## Pregunta 80 · B
 
-La notificación debe indicar si el acto pone fin a la vía administrativa. Debe contener también el texto íntegro y la información sobre los recursos que procedan. [Art. 40.2 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a40) · [Bloque I, tema 8, § 3.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#31-requisitos-generales-arts-4041-lpac).
+Al incluir el texto íntegro, la notificación puede surtir efecto cuando el interesado interpone el recurso procedente o realiza antes una actuación que demuestra que conoce el contenido y el alcance de la resolución. En este caso, surte efecto el jueves. [Art. 40.3 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a40) · [Bloque I, tema 8, § 3.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#31-requisitos-generales-arts-4041-lpac).
 
 ## Pregunta 81 · B
 

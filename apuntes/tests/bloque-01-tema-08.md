@@ -480,12 +480,12 @@
 - c) 16:00.
 - d) 14:30.
 
-**69.** Si el último día de un plazo administrativo es inhábil, conforme al artículo 30.5 LPAC se entiende prorrogado:
+**69.** Un martes es festivo en el municipio de residencia del interesado, pero figura como hábil en el calendario publicado por la sede del registro electrónico donde presenta su escrito. A efectos del cómputo en ese registro, ¿cómo se considera el martes conforme al artículo 31 LPAC?
 
-- a) Al mismo día de la semana siguiente.
-- b) Al primer día hábil siguiente.
-- c) Al día hábil inmediatamente anterior.
-- d) A los tres días naturales siguientes.
+- a) Inhábil, por ser festivo en el municipio de residencia.
+- b) Hábil, según el calendario del registro electrónico.
+- c) Inhábil para el interesado y hábil para la Administración.
+- d) Hábil solo si el interesado presenta el escrito antes de las 15:00.
 
 **70.** Un acto se notifica el 31 de enero de un año no bisiesto y se concede un mes de plazo. Si el último día de febrero es hábil, señale la fecha de vencimiento.
 
@@ -557,12 +557,12 @@
 - c) III.
 - d) IV.
 
-**80.** El órgano que dicta un acto revisa su notificación antes de cursarla. Indique cuál de los extremos enumerados debe incluir conforme al artículo 40.2 LPAC.
+**80.** El lunes, el interesado recibe el texto íntegro de una resolución cuya notificación omite los recursos procedentes. El jueves interpone el recurso que corresponde, sin haber realizado antes actuaciones que acrediten su conocimiento del contenido y alcance de la resolución. ¿Cuándo surte efecto la notificación conforme al artículo 40.3 LPAC?
 
-- a) La identidad de todos los funcionarios del órgano.
-- b) Si el acto pone fin o no a la vía administrativa.
-- c) Las alegaciones que el interesado deberá formular.
-- d) El resultado previsto del recurso que pueda interponerse.
+- a) El lunes, al recibir el texto íntegro.
+- b) El jueves, al interponer el recurso.
+- c) El viernes, al día siguiente de interponer el recurso.
+- d) Cuando la Administración vuelva a notificar la resolución con todos los requisitos.
 
 **81.** En un procedimiento iniciado de oficio, el destinatario está obligado a relacionarse electrónicamente, pero se desconocen sus datos de contacto para enviar avisos. Conforme al artículo 43 del RD 203/2021, la primera notificación:
 

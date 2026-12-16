@@ -242,19 +242,19 @@
 - c) Dos meses.
 - d) Diez días hábiles.
 
-**35.** El bloqueo de datos del artículo 32 LOPDGDD tiene por finalidad:
+**35.** Una entidad debe bloquear unos datos suprimidos. Su sistema no permite bloquearlos y adaptarlo supone un esfuerzo desproporcionado. ¿Qué exige el artículo 32.4 LOPDGDD?
 
-- a) Mantener accesibles los datos para su consulta por los usuarios que ya estaban autorizados.
-- b) Reservar los datos para posibles responsabilidades durante el plazo de prescripción e impedir su uso ordinario.
-- c) Resolver la solicitud de rectificación sin modificar los datos accesibles para el tratamiento ordinario.
-- d) Facilitar el uso de los datos en campañas comerciales durante un plazo de cinco años.
+- a) Conservar los datos accesibles para quienes ya podían consultarlos y registrar sus accesos.
+- b) Hacer una copia segura con evidencia de su autenticidad, la fecha del bloqueo y la ausencia de manipulación.
+- c) Borrar definitivamente los datos y conservar únicamente el justificante de borrado.
+- d) Aplicar un plazo fijo de cinco años para conservar la información en el sistema original.
 
-**36.** Para recurrir a otro encargado, el encargado inicial necesita:
+**36.** El responsable ha dado al encargado una autorización general por escrito para subcontratar. El encargado prevé sustituir a uno de sus subencargados. ¿Qué debe hacer conforme al artículo 28.2 RGPD?
 
-- a) Autorización previa específica o general por escrito del responsable.
-- b) Autorización individual del DPD en lugar del responsable.
-- c) Autorización judicial obligatoria.
-- d) Reportarlo después de realizar el cambio, sin solicitar autorización al responsable.
+- a) Informar al responsable del cambio previsto y darle la oportunidad de oponerse.
+- b) Solicitar exclusivamente la autorización del delegado de protección de datos.
+- c) Informar al responsable después de realizar el cambio.
+- d) Comunicar el cambio únicamente a la autoridad de control.
 
 **37.** Un grupo empresarial quiere establecer garantías para transferir datos entre sus entidades mediante el mecanismo del capítulo V RGPD específicamente concebido para ese ámbito. Señálelo.
 

@@ -104,8 +104,8 @@
     },
     {
       "id": 21,
-      "front": "Día al que se imputa, a efectos del cumplimiento de plazos por los interesados, una presentación electrónica realizada en día inhábil, salvo disposición expresa contraria.",
-      "back": "Primer día hábil siguiente"
+      "front": "Momento al que se imputa una presentación en registro electrónico en día inhábil, para cumplir un plazo del interesado fijado en días hábiles y salvo norma expresa contraria.",
+      "back": "Primera hora del primer día hábil siguiente"
     },
     {
       "id": 22,
@@ -180,7 +180,7 @@
     {
       "id": 36,
       "front": "Plazo desde que se dicta un acto administrativo dentro del cual debe cursarse su notificación conforme al artículo 40.2 de la LPAC.",
-      "back": "Diez días"
+      "back": "Diez días hábiles"
     },
     {
       "id": 37,

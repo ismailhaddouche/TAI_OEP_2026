@@ -765,7 +765,8 @@ La aplicación debe ser justificada y proporcionada, atendiendo al caso concreto
 | Terceros afectados (19.3) | 15 días para alegaciones; suspensión del plazo e información al solicitante. |
 | Resolución (20) | Notificación en máximo **1 mes** desde recepción por órgano competente; ampliable otro mes por volumen o complejidad, previa notificación. |
 | Silencio (20.4) | Desestimatorio. |
-| Formalización (22) | Preferentemente electrónica, salvo imposibilidad o elección expresa de otro medio. Si no se entrega con la resolución, máximo 10 días. |
+| Formalización (22.1) | Preferentemente electrónica, salvo imposibilidad o elección expresa de otro medio. Si la información no puede entregarse al notificar la resolución, máximo 10 días, con la excepción siguiente. |
+| Oposición de tercero (22.2) | Concedido el acceso, la entrega se aplaza hasta que venza el plazo del recurso contencioso sin que se haya formalizado o hasta que se resuelva el recurso confirmando el derecho de acceso. |
 | Coste (22.4) | Acceso gratuito; copias o transposición a otro formato pueden generar exacciones legales. |
 
 #### 8.5.1. Causas de inadmisión (art. 18)
@@ -776,7 +777,7 @@ La aplicación debe ser justificada y proporcionada, atendiendo al caso concreto
 - Solicitud dirigida a órgano que no posee la información cuando se desconoce el competente; se indica el que se considere competente.
 - Solicitudes manifiestamente repetitivas o abusivas no justificadas por la finalidad de transparencia.
 
-La inadmisión impide examinar el fondo. La denegación aplica un límite material. Deben motivarse ambas, así como el acceso parcial, el acceso en una modalidad distinta de la pedida y el acceso pese a la oposición de terceros. En este último caso, se entrega la información al vencer el plazo de recurso contencioso sin que se presente recurso, o cuando este confirme el derecho de acceso.
+La inadmisión impide examinar el fondo. La denegación aplica un límite material. Deben motivarse ambas, así como el acceso parcial, el acceso en una modalidad distinta de la pedida y el acceso pese a la oposición de terceros.
 
 ### 8.6. Reclamación y recurso (arts. 23–24)
 

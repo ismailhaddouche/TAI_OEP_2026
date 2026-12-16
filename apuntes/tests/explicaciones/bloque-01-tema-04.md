@@ -128,7 +128,7 @@ La condición de personal eventual no puede valorarse como mérito para el acces
 
 ## Pregunta 32 · B
 
-Si no se facilita la información al notificar la resolución, debe darse acceso en un máximo de diez días. Este plazo corresponde a la formalización del acceso. [Art. 22.1 Ley 19/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a22) · [Bloque I, tema 4, § 8.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#85-ejercicio-del-derecho-de-acceso-arts-1722).
+Cuando se concede acceso pese a la oposición de un tercero, el artículo 22.2 aplaza la entrega hasta que expire el plazo de recurso contencioso sin que se formalice o hasta que se resuelva el recurso confirmando el derecho de acceso. Los diez días corresponden al supuesto ordinario del artículo 22.1. [Art. 22 Ley 19/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a22) · [Bloque I, tema 4, § 8.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#85-ejercicio-del-derecho-de-acceso-arts-1722).
 
 ## Pregunta 33 · A
 

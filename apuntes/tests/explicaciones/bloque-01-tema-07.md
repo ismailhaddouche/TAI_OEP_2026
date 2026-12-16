@@ -140,11 +140,11 @@ La designación y el cese del delegado se comunican a la autoridad de protecció
 
 ## Pregunta 35 · B
 
-El bloqueo conserva una copia protegida para atender las posibles responsabilidades durante su prescripción. Impide el uso ordinario de esos datos y, una vez agotado el plazo, procede destruirlos. [Art. 32 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-4) · [Bloque I, tema 7, § 4.2.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#422-supresión-limitación-y-bloqueo).
+La copia segura se exige cuando el sistema no permite bloquear los datos o su adaptación supone un esfuerzo desproporcionado. La evidencia debe acreditar la autenticidad, la fecha del bloqueo y la ausencia de manipulación de los datos mientras estén bloqueados. [Art. 32.4 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-4) · [Bloque I, tema 7, § 4.2.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#422-supresión-limitación-y-bloqueo).
 
 ## Pregunta 36 · A
 
-El encargado solo puede recurrir a otro encargado con autorización previa por escrito, específica o general, del responsable. Con autorización general, debe informar de los cambios previstos y permitir la oposición. [Art. 28.2 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 5.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#52-contrato-de-encargo-art-28-rgpd).
+La autorización general ya consta por escrito. Antes de sustituir al subencargado, el encargado debe informar al responsable y darle ocasión de oponerse al cambio. [Art. 28.2 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 5.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#52-contrato-de-encargo-art-28-rgpd).
 
 ## Pregunta 37 · B
 
