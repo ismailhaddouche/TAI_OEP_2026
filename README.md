@@ -4,6 +4,13 @@ Material independiente y gratuito para preparar el ingreso libre en el Cuerpo de
 
 [Descargas PDF](#descargar-los-cinco-pdf) · [Material por tema](#material-por-tema) · [Supuestos prácticos](#supuestos-prácticos-de-desarrollo) · [Edición y mantenimiento](#adaptar-el-proyecto)
 
+## Practicar en línea
+
+| App | Cómo se usa |
+| --- | --- |
+| [Tests TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/tests/) | Elige bloques y número de preguntas. Consulta la respuesta y su explicación en cada pregunta o al finalizar el test. |
+| [Flashcards TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/flashcards/) | Pulsa la tarjeta para girarla. Desliza a la izquierda para repasarla o a la derecha para marcarla como aprendida. |
+
 ## Descargar los cinco PDF
 
 | Volumen | Contenido | Descarga directa |
@@ -58,6 +65,8 @@ La [licencia MIT](LICENSE) se aplica al código de los generadores, no al materi
 - [Guía de edición y exportación](skills/editar-y-exportar.md): dependencias, comandos, validación y publicación.
 
 Los recursos editables se encuentran en [recursos/](recursos/), incluida la [hoja CSS común](recursos/estilo.css), los [iconos](recursos/iconos/tai.json) y el [ejemplo Mermaid](recursos/ejemplos/raid-1.mmd). Crear un fork no modifica la licencia del material.
+
+Las [apps de estudio](skills/apps-web/SKILL.md) tienen su propia guía de edición, prueba y despliegue en GitHub Pages.
 
 ## Generar los PDF
 

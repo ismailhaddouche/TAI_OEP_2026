@@ -1,0 +1,17 @@
+:root { --accent: #216247; --tint: #e7f4e9; }
+.selector, .counts { gap: 6px; }
+.selector select { width: 100%; }
+.surface { min-width: 0; overflow: clip; }
+.card { display: grid; width: 100%; min-height: clamp(194px, 42vw, 270px); padding: clamp(18px, 5vw, 36px); place-content: center; justify-items: center; gap: 10px; text-align: center; background: #fcfcf8; border: 1px solid var(--line); border-radius: 13px; font-weight: 500; touch-action: pan-y; user-select: none; cursor: grab; }
+.card:focus-visible { outline-offset: -5px; }
+.card.revealed { background: var(--tint); border-color: var(--accent); }
+.card.dragging { cursor: grabbing; }
+.card[data-swipe="repasar"] { background: #fff3e1; border-color: #9e6d2d; }
+.card[data-swipe="aprendida"] { background: var(--tint); border-color: var(--accent); }
+.card-text { font-size: clamp(1.13rem, 3.8vw, 1.65rem); line-height: 1.35; overflow-wrap: anywhere; }
+.revealed .card-text { font-weight: 750; color: var(--good); }
+.side { font-size: .8rem; color: var(--muted); font-weight: 760; }
+.card-hint { margin: 8px 0 12px; text-align: center; }
+.swipe-controls { justify-content: space-between; }
+.reset { font-size: .92rem; color: var(--muted); }
+.done { padding: 18px; border-radius: 10px; background: var(--tint); gap: 6px; }

@@ -128,6 +128,7 @@ def validar_anexo(ruta, claves):
     lineas = ruta.read_text(encoding="utf-8").splitlines()
     anclas = {}
     citas = {}
+    inicios = []
     pregunta = 0
     for i, (linea, visible) in enumerate(zip(lineas, lineas_fuera_de_codigo(lineas)), 1):
         if not visible:
@@ -143,6 +144,7 @@ def validar_anexo(ruta, claves):
                 raise ValueError(f"{ruta.name}: pregunta {numero} fuera de orden o con clave incorrecta")
             pregunta = numero
             citas[pregunta] = False
+            inicios.append((pregunta, i))
         if validar_enlaces_anexo(ruta, linea, i, anclas) and pregunta:
             citas[pregunta] = True
     if len(citas) != len(claves):
@@ -150,8 +152,14 @@ def validar_anexo(ruta, claves):
     if faltan := [str(n) for n, citada in citas.items() if not citada]:
         raise ValueError(f"{ruta.name}: preguntas sin enlace a un apartado: {', '.join(faltan)}")
 
+    explicaciones = {}
+    limites = [inicio - 1 for _, inicio in inicios[1:]] + [len(lineas)]
+    for (numero, inicio), fin in zip(inicios, limites):
+        explicaciones[numero] = "\n".join(lineas[inicio:fin]).strip()
+    return explicaciones
 
-def validar_cuestionario(
+
+def leer_cuestionario(
     nombre, fuente, cantidad=100, *, identidad=None, enunciados_banco=None, anexo=None,
 ):
     """Comprobar el inventario de una ficha; las claves no se juzgan semánticamente."""
@@ -241,6 +249,17 @@ def validar_cuestionario(
             (huella, (nombre, numero)) for huella, numero in enunciados.items()
         )
 
+    return final, grupos, claves
+
+
+def validar_cuestionario(
+    nombre, fuente, cantidad=100, *, identidad=None, enunciados_banco=None, anexo=None,
+):
+    """Validar la ficha y devolver la posición de su solucionario para la exportación."""
+    final, _, _ = leer_cuestionario(
+        nombre, fuente, cantidad, identidad=identidad,
+        enunciados_banco=enunciados_banco, anexo=anexo,
+    )
     return final
 
 

@@ -139,3 +139,7 @@ El volumen Flashcards usa A4 vertical, portada común, ribetes de bloque, firma 
 4. Comprueba los cinco enlaces de descarga del README y, cuando se modifique el inventario o las rutas, sus enlaces por tema. No confundas una ejecución exitosa que ha omitido la publicación por existir un commit posterior con una release nueva.
 
 Si falla la validación, corrige el archivo y vuelve a ejecutar los controles de fuentes. Si falla la exportación, revisa el mensaje del generador y las dependencias. Si falla la publicación, comprueba los registros del trabajo `publicar` y el estado de la release. No publiques una versión parcial ni edites los PDF generados como sustituto de corregir las fuentes. La versión anterior permanece disponible hasta que una nueva release completa se publica.
+
+## Apps de tests y flashcards
+
+La [guía de las apps](apps-web/SKILL.md) describe la prueba en local y su publicación conjunta en GitHub Pages.

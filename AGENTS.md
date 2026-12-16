@@ -8,6 +8,7 @@ Estas instrucciones se aplican al mantenimiento del repositorio de preparación 
 | --- | --- |
 | [Programa oficial](skills/contenido.md) | Bloques, numeración, títulos y alcance de cada tema. |
 | [Guía editorial](skills/estilo.md) | Reglas obligatorias de redacción, estructura, diagramas, fuentes, maquetación y control de calidad. |
+| [Apps de estudio](skills/apps-web/SKILL.md) | Fuentes, validación y publicación de las apps de tests y flashcards. |
 | [Guía de edición y exportación](skills/editar-y-exportar.md) | Dependencias, comandos, publicación en Releases y exportación desde un fork. |
 | [README.md](README.md) | Autoría del Grupo TAI AGE, enlaces a la web y Telegram, licencias, mapa del material y descarga de los PDF. Es el único README del repositorio. |
 
@@ -59,3 +60,5 @@ Las dependencias de Python están en [requirements.txt](requirements.txt). La gu
 - Antes de publicar, comprueba el alcance del diff y conserva los cambios preexistentes. Si se solicita push a `main`, comprueba el estado remoto y verifica el commit publicado. No crees ramas adicionales sin necesidad ni elimines ramas con trabajo no integrado.
 
 [Exportar los cinco PDF A4 de TAI](.github/workflows/exportar-pdf.yml) valida las fuentes en las solicitudes de cambio a `main`. En cada push a `main` y en la ejecución manual, valida, exporta y sube un artefacto por volumen. En `main` del repositorio original, publica los cinco PDF juntos en Releases. Los [enlaces directos del README](README.md#descargar-los-cinco-pdf) apuntan a la última versión publicada. La [guía de exportación](skills/editar-y-exportar.md#en-github) describe la publicación y la descarga de artefactos desde un fork.
+
+Las apps se construyen con `python -m scripts.apps_web` a partir de las fuentes de tests y flashcards. El [workflow de GitHub Pages](.github/workflows/publicar-apps.yml) publica las dos apps desde `main`.
