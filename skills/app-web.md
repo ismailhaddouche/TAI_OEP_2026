@@ -7,6 +7,8 @@ description: Mantener, validar y publicar las apps estáticas de tests, supuesto
 
 Las interfaces usan HTML, CSS y módulos JavaScript sin dependencias externas. El portal y los recursos compartidos viven en `recursos/apps/`.
 
+Las apps son la versión interactiva de los tests, supuestos prácticos y flashcards que se publican en PDF. Ambos formatos se generan a partir de las mismas fuentes del repositorio. El README reúne los [accesos para practicar en línea](../README.md#practicar-en-línea) y las [descargas en PDF](../README.md#descargar-los-cinco-pdf).
+
 | App | Interfaz | Fuente de datos |
 | --- | --- | --- |
 | Tests | `apuntes/tests/app/` | Cuestionarios Markdown y sus anexos en `apuntes/tests/` |
