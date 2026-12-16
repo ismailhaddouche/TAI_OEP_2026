@@ -6,6 +6,8 @@ Material independiente y gratuito para preparar el ingreso libre en el Cuerpo de
 
 ## Practicar en línea
 
+Las apps son un formato interactivo para practicar con los mismos tests, flashcards y supuestos prácticos del repositorio. Las preguntas, las tarjetas, los enunciados y las soluciones también están disponibles en los [PDF descargables](#descargar-los-cinco-pdf).
+
 | App | Cómo se usa |
 | --- | --- |
 | [Tests TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/tests/) | Sortea preguntas por bloques o por tema. Corrige al momento o al finalizar y revisa los errores y las omisiones. |
