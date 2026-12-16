@@ -69,7 +69,7 @@ La [licencia MIT](LICENSE) se aplica al código de los generadores, no al materi
 
 Los recursos editables se encuentran en [recursos/](recursos/), incluida la [hoja CSS común](recursos/estilo.css), los [iconos](recursos/iconos/tai.json) y el [ejemplo Mermaid](recursos/ejemplos/raid-1.mmd). Crear un fork no modifica la licencia del material.
 
-Las [apps de estudio](skills/apps-web/SKILL.md) tienen su propia guía de edición, prueba y despliegue en GitHub Pages.
+Las [apps de estudio](skills/app-web.md) tienen su propia guía de edición, prueba y despliegue en GitHub Pages.
 
 ## Generar los PDF
 

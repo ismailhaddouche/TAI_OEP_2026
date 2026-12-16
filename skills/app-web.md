@@ -36,4 +36,4 @@ Abre [el portal de las apps](http://localhost:8000/) para comprobar las tres int
 
 ## Publicar
 
-En **Settings → Pages → Build and deployment**, elige **GitHub Actions** como origen. El [workflow de las apps](../../.github/workflows/publicar-apps.yml) se ejecuta en cada push a `main` y de forma manual en **Actions**. Publica el portal, `tests/`, `practico/` y `flashcards/` en la URL de Pages del repositorio. Usa las URL del fork si lo publicas en otro repositorio.
+En **Settings → Pages → Build and deployment**, elige **GitHub Actions** como origen. El [workflow de las apps](../.github/workflows/publicar-apps.yml) se ejecuta en cada push a `main` y de forma manual en **Actions**. Publica el portal, `tests/`, `practico/` y `flashcards/` en la URL de Pages del repositorio. Usa las URL del fork si lo publicas en otro repositorio.

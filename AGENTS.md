@@ -8,7 +8,7 @@ Estas instrucciones se aplican al mantenimiento del repositorio de preparación 
 | --- | --- |
 | [Programa oficial](skills/contenido.md) | Bloques, numeración, títulos y alcance de cada tema. |
 | [Guía editorial](skills/estilo.md) | Reglas obligatorias de redacción, estructura, diagramas, fuentes, maquetación y control de calidad. |
-| [Apps de estudio](skills/apps-web/SKILL.md) | Fuentes, validación y publicación de las apps de tests, supuestos prácticos y flashcards. |
+| [Apps de estudio](skills/app-web.md) | Fuentes, validación y publicación de las apps de tests, supuestos prácticos y flashcards. |
 | [Guía de edición y exportación](skills/editar-y-exportar.md) | Dependencias, comandos, publicación en Releases y exportación desde un fork. |
 | [README.md](README.md) | Autoría del Grupo TAI AGE, enlaces a la web y Telegram, licencias, mapa del material y descarga de los PDF. Es el único README del repositorio. |
 

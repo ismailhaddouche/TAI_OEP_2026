@@ -142,4 +142,4 @@ Si falla la validación, corrige el archivo y vuelve a ejecutar los controles de
 
 ## Apps de tests, supuestos prácticos y flashcards
 
-La [guía de las apps](apps-web/SKILL.md) describe la prueba en local y su publicación conjunta en GitHub Pages.
+La [guía de las apps](app-web.md) describe la prueba en local y su publicación conjunta en GitHub Pages.
