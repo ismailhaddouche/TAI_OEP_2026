@@ -1,40 +1,38 @@
-import { announceLoadError, blocks, fetchBank, renderText, shuffle } from "../assets/common.js";
+import { announceLoadError, blocks, fetchBank, renderBlockChoices, renderText, sampleByBlock, updateQuantity } from "../assets/common.js";
 
 const get = (id) => document.getElementById(id);
+const setup = get("setup");
+const study = get("study");
+const blockList = get("blocks");
+const quantity = get("quantity");
 const deck = get("deck");
 const card = get("card");
 const surface = get("surface");
-const storageKey = "tai-age-flashcards-aprendidas-v1";
 
-let cards = [];
-let learned = new Set();
+const cardsByBlock = new Map(Array.from(blocks.keys(), (block) => [block, []]));
+const cardsByTopic = new Map();
+const deckGroups = new Map();
 let queue = [];
 let total = 0;
 let revealed = false;
 let gesture = null;
 let suppressClick = false;
 
-function indicateStorageError() {
-  const status = get("storage-status");
-  status.textContent = "El navegador no guarda el progreso. Se mantendrá mientras esta página siga abierta.";
-  status.hidden = false;
+function selectedBlocks() {
+  return [...blockList.querySelectorAll("input:checked")].map((input) => input.value);
 }
 
-function readProgress() {
-  try {
-    const saved = JSON.parse(localStorage.getItem(storageKey) ?? "[]");
-    if (Array.isArray(saved)) learned = new Set(saved);
-  } catch {
-    indicateStorageError();
-  }
+function selectedGroups() {
+  if (deck.value) return [cardsByTopic.get(deck.value)];
+  return selectedBlocks().map((block) => cardsByBlock.get(block));
 }
 
-function saveProgress() {
-  try {
-    localStorage.setItem(storageKey, JSON.stringify([...learned]));
-  } catch {
-    indicateStorageError();
-  }
+function updateLimits() {
+  const selected = selectedBlocks();
+  for (const [block, group] of deckGroups) group.disabled = !selected.includes(block);
+  if (deck.value && !selected.includes(deck.value.split(".")[0])) deck.value = "";
+  deck.disabled = selected.length === 0;
+  updateQuantity({ quantity, start: get("start"), range: get("range") }, selectedGroups(), "tarjetas");
 }
 
 function renderSide() {
@@ -56,27 +54,33 @@ function showCard(moveFocus = false) {
   get("progress").max = total;
   get("progress").value = total - queue.length;
   get("topic").textContent = current ? `Tema ${current.topic.id} · ${current.topic.title}` : "";
-  get("reset").disabled = learned.size === 0;
   renderSide();
   if (moveFocus) (current ? card : get("done-heading")).focus();
 }
 
-function loadDeck() {
-  const selected = deck.value ? cards.filter((item) => item.topic.id === deck.value) : cards;
-  total = selected.length;
-  queue = shuffle(selected.filter((item) => !learned.has(item.key)));
-  showCard();
+function startStudy() {
+  total = quantity.valueAsNumber;
+  queue = sampleByBlock(selectedGroups(), total);
+  clearGesture();
+  suppressClick = false;
+  setup.hidden = true;
+  study.hidden = false;
+  showCard(true);
+}
+
+function showSetup() {
+  queue = [];
+  total = 0;
+  clearGesture();
+  study.hidden = true;
+  setup.hidden = false;
+  blockList.querySelector("input").focus();
 }
 
 function grade(known, moveFocus = false) {
   const current = queue.shift();
   if (!current) return;
-  if (known) {
-    learned.add(current.key);
-    saveProgress();
-  } else {
-    queue.push(current);
-  }
+  if (!known) queue.push(current);
   showCard(moveFocus);
 }
 
@@ -145,32 +149,38 @@ surface.addEventListener("keydown", (event) => {
 });
 get("again").addEventListener("click", () => grade(false, true));
 get("known").addEventListener("click", () => grade(true, true));
-deck.addEventListener("change", loadDeck);
-get("reset").addEventListener("click", () => {
-  if (!window.confirm("¿Volver a incluir todas las tarjetas marcadas como aprendidas?")) return;
-  learned.clear();
-  saveProgress();
-  loadDeck();
-  deck.focus();
+blockList.addEventListener("change", updateLimits);
+deck.addEventListener("change", updateLimits);
+setup.addEventListener("submit", (event) => {
+  event.preventDefault();
+  startStudy();
+});
+get("reset").addEventListener("click", startStudy);
+get("configure").addEventListener("click", showSetup);
+window.addEventListener("pageshow", (event) => {
+  if (event.persisted && !study.hidden) showSetup();
 });
 
 try {
   const data = await fetchBank();
-  readProgress();
-  const options = new Map(Array.from(blocks, ([id, title]) => {
+  for (const [id, title] of blocks) {
     const group = document.createElement("optgroup");
     group.label = `Bloque ${id}. ${title}`;
-    return [id, group];
-  }));
-  cards = data.flatMap(({ id, title, flashcards }) => {
-    const option = new Option(`${id}. ${title}`, id);
-    options.get(id.split(".")[0]).append(option);
-    return flashcards.map((item) => ({ ...item, key: `${id}:${item.id}`, topic: { id, title } }));
-  });
-  deck.append(...options.values());
-  loadDeck();
+    deckGroups.set(id, group);
+  }
+  for (const { id, title, flashcards } of data) {
+    const block = id.split(".")[0];
+    const topic = { id, title };
+    const cards = flashcards.map((item) => ({ ...item, topic }));
+    cardsByBlock.get(block).push(...cards);
+    cardsByTopic.set(id, cards);
+    deckGroups.get(block).append(new Option(`${id}. ${title}`, id));
+  }
+  deck.append(...deckGroups.values());
+  renderBlockChoices(blockList);
+  updateLimits();
   get("load-status").hidden = true;
-  get("study").hidden = false;
+  setup.hidden = false;
 } catch {
   announceLoadError(get("load-status"));
 }

@@ -29,8 +29,8 @@ python -m http.server 8000 --directory dist/apps
 
 Abre [el portal de las apps](http://localhost:8000/) para comprobar ambas interfaces. El constructor comprueba los 34 cuestionarios, los 34 anexos y los 34 mazos. Si cambias los validadores, ejecuta también `python -m scripts.pdf.validar_fuentes`.
 
-- En tests, inicia una sesión con uno o varios bloques. El muestreo incluye al menos una pregunta de cada bloque seleccionado. Comprueba la respuesta y su justificación en el modo inmediato. En el modo final, cambia alguna respuesta con **Anterior** y **Siguiente**, finaliza y revisa la corrección.
-- En flashcards, elige un tema, pulsa para revelar una respuesta y prueba ambos deslizamientos. La izquierda devuelve la tarjeta al final de las pendientes. La derecha la marca como aprendida en el navegador. Comprueba también los botones, las flechas de teclado, la recarga y el reinicio del progreso.
+- En tests, inicia una sesión con uno o varios bloques. Cada inicio vuelve a sortear las preguntas sin repetirlas dentro del test. El muestreo incluye al menos una pregunta de cada bloque seleccionado. Comprueba la respuesta y su justificación en el modo inmediato. En el modo final, cambia alguna respuesta con **Anterior** y **Siguiente**, finaliza y revisa la corrección.
+- En flashcards, elige bloques y número de tarjetas. Puedes limitar el repaso a un tema de los bloques marcados. La izquierda devuelve la tarjeta al final de la cola y la derecha la retira de la sesión. Al reiniciar se sortea una nueva selección con la misma configuración y el contador vuelve a cero. Recargar o cerrar la página descarta la sesión. Comprueba también los botones y las flechas del teclado.
 
 ## Publicar
 

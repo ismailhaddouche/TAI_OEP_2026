@@ -1,4 +1,4 @@
-import { announceLoadError, blocks, fetchBank, renderText, shuffle } from "../assets/common.js";
+import { announceLoadError, blocks, fetchBank, renderBlockChoices, renderText, sampleByBlock, updateQuantity } from "../assets/common.js";
 
 const get = (id) => document.getElementById(id);
 const setup = get("setup");
@@ -26,26 +26,7 @@ function selectedGroups() {
 }
 
 function updateLimits() {
-  const groups = selectedGroups();
-  const total = groups.reduce((sum, group) => sum + group.length, 0);
-  get("start").disabled = total === 0;
-  quantity.disabled = total === 0;
-  if (total === 0) {
-    get("range").textContent = "Selecciona al menos un bloque.";
-    return;
-  }
-  quantity.min = String(groups.length);
-  quantity.max = String(total);
-  quantity.value = String(Math.min(total, Math.max(groups.length, quantity.valueAsNumber || 20)));
-  get("range").textContent = `Entre ${groups.length} y ${total.toLocaleString("es-ES")} preguntas.`;
-}
-
-function sampleQuestions(groups, count) {
-  const shuffled = groups.map(shuffle);
-  // Reserva una pregunta por bloque para respetar todas las selecciones.
-  const required = shuffled.map((group) => group.pop());
-  const remaining = shuffle(shuffled.flat()).slice(0, count - required.length);
-  return shuffle([...required, ...remaining]);
+  updateQuantity({ quantity, start: get("start"), range: get("range") }, selectedGroups(), "preguntas");
 }
 
 function show(view, heading) {
@@ -130,7 +111,7 @@ function showSummary() {
 
 setup.addEventListener("submit", (event) => {
   event.preventDefault();
-  questions = sampleQuestions(selectedGroups(), quantity.valueAsNumber);
+  questions = sampleByBlock(selectedGroups(), quantity.valueAsNumber);
   answers = Array(questions.length).fill(null);
   checked = Array(questions.length).fill(false);
   index = 0;
@@ -164,15 +145,7 @@ try {
     const group = questionsByBlock.get(id.split(".")[0]);
     group.push(...items.map((question) => ({ ...question, topic: { id, title } })));
   }
-  for (const [id, title] of blocks) {
-    const label = document.createElement("label");
-    const toggle = document.createElement("input");
-    toggle.type = "checkbox";
-    toggle.value = id;
-    toggle.checked = true;
-    label.append(toggle, `${id}. ${title}`);
-    blockList.append(label);
-  }
+  renderBlockChoices(blockList);
   updateLimits();
   get("load-status").hidden = true;
   setup.hidden = false;

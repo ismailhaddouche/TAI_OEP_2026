@@ -19,20 +19,35 @@
   </header>
   <main>
     <h1>Flashcards TAI AGE</h1>
-    <p class="intro">Toca la tarjeta para girarla. Desliza a la izquierda para repasarla o a la derecha si ya la sabes.</p>
+    <p class="intro">Elige qué bloques quieres repasar.</p>
     <p id="load-status" class="status" role="status">Cargando las tarjetas…</p>
 
-    <section id="study" class="panel stack" hidden aria-label="Repasar tarjetas">
+    <form id="setup" class="panel stack" hidden autocomplete="off">
+      <fieldset>
+        <legend>Bloques</legend>
+        <div id="blocks" class="block-list"></div>
+      </fieldset>
       <div class="stack selector">
-        <label for="deck">Tema</label>
-        <select id="deck"><option value="">Todos los temas</option></select>
+        <label for="deck">Tema (opcional)</label>
+        <select id="deck"><option value="">Todos los temas de los bloques elegidos</option></select>
       </div>
+      <div class="stack count">
+        <label for="quantity">Número de tarjetas</label>
+        <input id="quantity" type="number" value="20" step="1" required aria-describedby="range">
+        <p id="range" class="hint" aria-live="polite"></p>
+      </div>
+      <p class="hint">El progreso se conserva hasta que reinicies, recargues o cierres la página.</p>
+      <div><button id="start" class="primary" type="submit">Empezar repaso</button></div>
+    </form>
+
+    <section id="study" class="panel stack" hidden aria-label="Repasar tarjetas">
       <div class="stack counts">
         <p id="counts" class="status" role="status"></p>
         <progress id="progress" aria-label="Tarjetas aprendidas"></progress>
         <p id="topic" class="status"></p>
       </div>
       <div id="surface" class="surface" hidden>
+        <p class="hint swipe-hint">Desliza a la izquierda para repasar o a la derecha si ya la sabes.</p>
         <button id="card" class="card" type="button" aria-describedby="hint">
           <span id="side" class="side"></span>
           <span id="text" class="card-text"></span>
@@ -48,8 +63,8 @@
         <p>Ya sabes todas las tarjetas de esta selección.</p>
       </section>
       <div class="row">
-        <button id="reset" type="button" class="reset">Reiniciar todo el progreso</button>
-        <p id="storage-status" class="hint error" role="status" hidden></p>
+        <button id="reset" type="button" class="reset">Reiniciar sesión</button>
+        <button id="configure" type="button" class="reset">Configurar otra sesión</button>
       </div>
     </section>
   </main>

@@ -1,9 +1,7 @@
-.block-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); gap: 8px; }
-.block-list label, .option { display: flex; align-items: flex-start; gap: 9px; border: 1px solid var(--line); padding: 10px 12px; border-radius: 9px; cursor: pointer; }
-.block-list label:has(input:checked), .option:has(input:checked) { border-color: var(--accent); background: var(--tint); }
+.option { display: flex; align-items: flex-start; gap: 9px; border: 1px solid var(--line); padding: 10px 12px; border-radius: 9px; cursor: pointer; }
+.option:has(input:checked) { border-color: var(--accent); background: var(--tint); }
 input[type="radio"], input[type="checkbox"] { margin: .35em 0 0; flex: none; accent-color: var(--accent); }
-.count, .quiz-progress, .options { gap: 7px; }
-.count input { width: min(100%, 135px); }
+.quiz-progress, .options { gap: 7px; }
 .modes label { display: block; font-weight: 500; padding: 4px 0; cursor: pointer; }
 .modes input { margin-inline-end: 6px; }
 .prompt { font-weight: 650; font-size: 1.13rem; }

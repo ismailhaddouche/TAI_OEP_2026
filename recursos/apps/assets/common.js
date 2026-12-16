@@ -14,6 +14,39 @@ export function shuffle(items) {
   return shuffled;
 }
 
+export function sampleByBlock(groups, count) {
+  const shuffled = groups.map(shuffle);
+  // Reserva una entrada por bloque para cubrir todas las selecciones.
+  const required = shuffled.map((group) => group.pop());
+  const remaining = shuffle(shuffled.flat()).slice(0, count - required.length);
+  return shuffle([...required, ...remaining]);
+}
+
+export function renderBlockChoices(container) {
+  for (const [id, title] of blocks) {
+    const label = document.createElement("label");
+    const toggle = document.createElement("input");
+    toggle.type = "checkbox";
+    toggle.value = id;
+    toggle.checked = true;
+    label.append(toggle, `${id}. ${title}`);
+    container.append(label);
+  }
+}
+
+export function updateQuantity({ quantity, start, range }, groups, unit) {
+  const total = groups.reduce((sum, group) => sum + group.length, 0);
+  quantity.disabled = start.disabled = total === 0;
+  if (total === 0) {
+    range.textContent = "Selecciona al menos un bloque.";
+    return;
+  }
+  quantity.min = String(groups.length);
+  quantity.max = String(total);
+  quantity.value = String(Math.min(total, Math.max(groups.length, quantity.valueAsNumber || 20)));
+  range.textContent = `Entre ${groups.length} y ${total.toLocaleString("es-ES")} ${unit}.`;
+}
+
 export async function fetchBank() {
   const response = await fetch("./data.json");
   if (!response.ok) throw new Error(`HTTP ${response.status}`);

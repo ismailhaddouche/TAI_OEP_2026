@@ -1,6 +1,7 @@
 :root { --accent: #216247; --tint: #e7f4e9; }
 .selector, .counts { gap: 6px; }
 .selector select { width: 100%; }
+.swipe-hint { margin-bottom: 8px; }
 .surface { min-width: 0; overflow: clip; }
 .card { display: grid; width: 100%; min-height: clamp(194px, 42vw, 270px); padding: clamp(18px, 5vw, 36px); place-content: center; justify-items: center; gap: 10px; text-align: center; background: #fcfcf8; border: 1px solid var(--line); border-radius: 13px; font-weight: 500; touch-action: pan-y; user-select: none; cursor: grab; }
 .card:focus-visible { outline-offset: -5px; }
