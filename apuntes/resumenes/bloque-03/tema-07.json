@@ -18,7 +18,7 @@
           "lines": [
             "**Usa elementos según su función**: button para acciones, a para enlaces, label para identificar campos.",
             "Los controles admitidos se envían según name; id no lo sustituye.",
-            "**GET** suele transmitir parámetros en la URL; POST puede llevar datos en el cuerpo. Valida en servidor.",
+            "**GET** envía los datos en la consulta de la URL; POST, en el cuerpo. method=dialog cierra el diálogo sin petición.",
             "**Tabla**: tr, th, td; **colspan/rowspan. input**: type, name, value, required; label for apunta al id; disabled no se envía."
           ]
         },

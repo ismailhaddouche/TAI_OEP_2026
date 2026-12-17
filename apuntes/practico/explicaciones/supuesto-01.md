@@ -54,9 +54,9 @@ El pedido 101 contiene 10 y 20, y el 102 contiene 20. `INTERSECT` sin `ALL` devu
 
 La subconsulta devuelve 1 y `NULL`. La unidad 1 coincide con un valor de la lista, y las otras comparaciones conservan un resultado desconocido por el nulo. Ninguna fila satisface el `WHERE`. [Bloque III, tema 3, § 6.3](../../bloque-03-desarrollo-de-sistemas/tema-03.md#63-not-in-y-el-problema-de-los-nulos).
 
-## Pregunta 14 · A
+## Pregunta 14 · D
 
-Los importes en orden descendente son 60, 50, 30 y 20 euros. Como no hay empates, `DENSE_RANK` asigna rangos 3 y 4 a los pedidos 102 y 103. [Bloque III, tema 3, § 6.6](../../bloque-03-desarrollo-de-sistemas/tema-03.md#66-funciones-de-ventana).
+Los pedidos 101 y 104 empatan a 50 euros y comparten el rango 1. `DENSE_RANK` continúa sin saltos: asigna el rango 2 al pedido 102 (30 euros) y el rango 3 al 103 (20 euros). [PostgreSQL 17, funciones de ventana](https://www.postgresql.org/docs/17/functions-window.html) · [Bloque III, tema 3, § 6.6](../../bloque-03-desarrollo-de-sistemas/tema-03.md#66-funciones-de-ventana).
 
 ## Pregunta 15 · B
 

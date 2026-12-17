@@ -627,7 +627,7 @@
 - c) `application/xml`
 - d) `text/html`
 
-**90.** Un campo de texto con nombre debe permanecer visible y enviarse en el formulario, pero el usuario no debe poder editarlo. Seleccione el atributo apropiado.
+**90.** Un campo de texto con nombre está habilitado. Se debe impedir que el usuario lo edite y conservar su valor en el envío nativo. Seleccione el atributo apropiado.
 
 - a) `hidden`
 - b) `inert`

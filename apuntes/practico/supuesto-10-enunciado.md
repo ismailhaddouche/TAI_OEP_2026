@@ -22,7 +22,7 @@ Q3 se confirma sin modificaciones concurrentes. En producción, reducir plazas y
 
 Las solicitudes de exportación encapsulan la operación y sus parámetros para ejecutarla más adelante. Los registros de aplicación se utilizan para investigar incidencias de exportación.
 
-El ETag actual del curso es `"v8"`. Si no se cumple una precondición de H1, la API no modifica el recurso. Un POST que crea un curso responde 201 e indica su URI en una cabecera. El formulario tiene un problema de orden secuencial del foco que altera su significado y operabilidad. T1 comprueba la capacidad inicial permitida de 1 a 20, inclusive, con los valores 0, 1, 20 y 21.
+El ETag actual de la representación de las plazas del curso es `"v8"`. En H1 el usuario está autorizado, el cuerpo de la petición es válido y es el primer envío del cambio. La API solo aplica el cambio si se cumple la precondición. Un POST que crea un curso responde 201 e indica su URI en una cabecera. El formulario tiene un problema de orden secuencial del foco que altera su significado y operabilidad. T1 comprueba la capacidad inicial permitida de 1 a 20, inclusive, con los valores 0, 1, 20 y 21.
 
 ## 2. Cuestionario
 
@@ -164,13 +164,16 @@ Para las pruebas aisladas del catálogo Java se busca un motor de bases de datos
 
 ### 2.14. Pregunta 14
 
-En H1, si el ETag fuerte actual es "v8" y no se cumple If-Match, ¿qué estado devuelve el servidor según el contrato?
+Con la etiqueta fuerte actual indicada en el enunciado, ¿qué estado HTTP debe devolver el servidor al evaluar la precondición de H1?
 
 ```http
-PUT /api/cursos/10 HTTP/1.1
+PUT /api/cursos/10/plazas HTTP/1.1
 Host: formacion.example.org
 If-Match: "v7"
 Content-Type: application/json
+Content-Length: 13
+
+{"plazas": 4}
 ```
 
 - A) 412 Precondition Failed.

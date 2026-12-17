@@ -56,7 +56,7 @@ H2 es un gestor relacional implementado en Java que puede abrir bases de datos e
 
 ## Pregunta 14 · A
 
-La etiqueta fuerte `"v7"` de `If-Match` difiere de la etiqueta actual `"v8"`. Fallida la precondición, el servidor rechaza la modificación con `412 Precondition Failed`. [Bloque III, tema 6, § 6.4](../../bloque-03-desarrollo-de-sistemas/tema-06.md#64-cabeceras-caché-y-negociación).
+La comparación fuerte de `If-Match` falla porque el cliente presenta `"v7"` y la representación actual tiene `"v8"`. Como es el primer envío y los demás requisitos se cumplen, el servidor responde `412 Precondition Failed` sin aplicar el cambio. [Bloque III, tema 6, § 6.4](../../bloque-03-desarrollo-de-sistemas/tema-06.md#64-cabeceras-caché-y-negociación).
 
 ## Pregunta 15 · B
 

@@ -436,7 +436,7 @@ POST y PATCH pueden ser idempotentes bajo un contrato concreto. DELETE puede res
 | 1xx | Información provisional. |
 | 200 OK | Operación correcta. |
 | 201 Created | Uno o varios recursos creados. |
-| 202 Accepted | Trabajo aceptado, no necesariamente finalizado. |
+| 202 Accepted | Petición aceptada para su procesamiento, aún pendiente de completar. |
 | 204 No Content | Éxito sin contenido de respuesta. |
 | 3xx | Redirección u otra acción sobre la representación. |
 | 304 Not Modified | GET o HEAD condicional; representación no modificada. |
@@ -472,7 +472,7 @@ Las familias 2xx, 4xx y 5xx identifican éxito, errores de solicitud y errores d
 | `Cache-Control` | Política de caché. |
 | `Retry-After` | Momento o plazo para reintentar. |
 
-`If-None-Match: "v1"` compara las etiquetas de forma débil. Si coinciden al evaluar la precondición, el servidor devuelve `304 Not Modified` ante GET o HEAD y `412 Precondition Failed` ante otros métodos. Por ejemplo, `If-None-Match: *` en un PUT permite crear el recurso solo si aún no existe. `If-Match: "v1"` usa comparación fuerte y permite condicionar una modificación a la versión que vio el cliente. Si se rechaza por esa precondición, el servidor devuelve 412.
+`If-None-Match: "v1"` compara las etiquetas de forma débil. Si coinciden al evaluar la precondición, el servidor devuelve `304 Not Modified` ante GET o HEAD y `412 Precondition Failed` ante otros métodos. Por ejemplo, `If-None-Match: *` en un PUT permite crear el recurso solo si aún no existe. `If-Match: "v1"` usa comparación fuerte y permite condicionar una modificación a la versión que vio el cliente. Si falla esa precondición, el servidor no aplica la modificación y devuelve `412 Precondition Failed`. Puede responder con un código 2xx si determina que el cambio solicitado ya está aplicado (RFC 9110, apartados 13.1.1 y 13.2.2).
 
 La caché puede estar en el navegador, un proxy o una CDN (Content Delivery Network). Las [directivas y reglas de reutilización de respuestas](../bloque-04-sistemas-y-comunicaciones/tema-08.md#56-caché-http) se aplican según el tipo de caché y el estado de la respuesta almacenada.
 

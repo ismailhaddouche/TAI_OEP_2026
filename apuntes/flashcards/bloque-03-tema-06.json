@@ -224,8 +224,8 @@
     },
     {
       "id": 45,
-      "front": "Código HTTP que indica que el recurso solicitado tiene una nueva localización permanente.",
-      "back": "301 Moved Permanently"
+      "front": "Código HTTP que indica que el servidor rechaza una modificación porque la etiqueta fuerte exigida por If-Match no coincide con la versión actual del recurso.",
+      "back": "412 Precondition Failed"
     },
     {
       "id": 46,

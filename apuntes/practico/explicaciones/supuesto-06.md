@@ -8,7 +8,7 @@ Base64 agrupa hasta tres octetos por bloque de cuatro caracteres. Con siete octe
 
 ## Pregunta 2 · B
 
-En el envío nativo, `readonly` impide editar `codigo` pero conserva su valor como dato del formulario. El campo `unidad`, marcado `disabled`, se omite. [Bloque III, tema 7, § 2.6](../../bloque-03-desarrollo-de-sistemas/tema-07.md#26-envío-y-validación).
+El campo `codigo` está habilitado y tiene nombre, por lo que su valor se envía aunque sea de solo lectura. El `fieldset` deshabilitado excluye a `unidad` porque ese campo queda fuera de su primer `legend`. [Bloque III, tema 7, § 2.6](../../bloque-03-desarrollo-de-sistemas/tema-07.md#26-envío-y-validación).
 
 ## Pregunta 3 · C
 

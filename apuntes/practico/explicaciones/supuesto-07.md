@@ -12,7 +12,7 @@ El API Gateway recibe las solicitudes del cliente en una entrada común y las di
 
 ## Pregunta 3 · A
 
-El estado 202 indica que el servidor ha aceptado procesar la petición y que el trabajo aún puede estar pendiente. El identificador permite consultar su evolución. [Bloque III, tema 6, § 6.3](../../bloque-03-desarrollo-de-sistemas/tema-06.md#63-códigos-de-estado).
+El estado 202 indica que el servidor acepta la petición para un procesamiento que aún no ha concluido. El identificador permite consultar su evolución y la aceptación no garantiza que el alta termine correctamente. [Bloque III, tema 6, § 6.3](../../bloque-03-desarrollo-de-sistemas/tema-06.md#63-códigos-de-estado).
 
 ## Pregunta 4 · C
 

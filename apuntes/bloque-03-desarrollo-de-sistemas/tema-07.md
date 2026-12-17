@@ -195,7 +195,7 @@ Las rutas relativas se resuelven respecto a la URL base; una ruta que comienza p
 
 ### 2.5. Formularios
 
-Un <u>formulario</u> reúne controles para enviar datos. `action` indica destino; `method` determina GET o POST; `enctype`, codificación. `name` determina la clave transmitida, no `id`. `label for` se vincula al identificador del control. `fieldset` y `legend` agrupan controles relacionados.
+Un <u>formulario</u> reúne controles para enviar datos. `action` indica el destino y `enctype` determina la codificación. Para un envío HTTP nativo, `method` selecciona GET o POST. Dentro de `dialog`, `method="dialog"` cierra el diálogo al completar el envío sin hacer una petición HTTP. `name` determina la clave transmitida, no `id`. `label for` se vincula al identificador del control. `fieldset` y `legend` agrupan controles relacionados.
 
 | Método o codificación | Comportamiento |
 | --- | --- |
@@ -228,7 +228,7 @@ Un <u>formulario</u> reúne controles para enviar datos. `action` indica destino
 | pattern | Expresión regular para tipos de texto compatibles; se exige coincidencia completa. |
 | placeholder | Pista temporal, no sustituye a label. |
 | checked / selected | Selección inicial de radio, checkbox u option. |
-| disabled | Impide interacción y normalmente excluye el control del envío. |
+| disabled | Deshabilita el control y lo excluye de los datos del envío nativo. |
 | readonly | Impide modificación en controles compatibles, pero puede enviarse su valor. |
 | multiple | Admite varios valores o archivos en tipos compatibles. |
 | autocomplete | Sugiere finalidad de autocompletado. |
@@ -269,7 +269,7 @@ Al activar Guardar sin cambios, se transmite:
 id=A1&turno=m&curso=C1&curso=C2&accion=guardar
 ```
 
-Los controles sin `name`, deshabilitados o checkbox/radio no marcados no se incluyen en el caso habitual. `readonly` no impide el envío. Un checkbox marcado sin valor explícito suele enviar `on`; `select multiple` aporta varias entradas. Solo el botón de envío activado aporta su nombre/valor. `pattern` valida el valor completo; `required` controla ausencia. `checkValidity()` comprueba, `reportValidity()` muestra errores y `setCustomValidity()` establece un error adicional. `novalidate` y `formnovalidate` desactivan validación interactiva, no la validación del servidor.
+En el envío nativo se omiten los controles deshabilitados y los checkbox o radio sin marcar. Por regla general, también se omiten los controles sin `name`. Un `fieldset` deshabilitado deshabilita sus controles descendientes, excepto los que están dentro de su primer `legend`. Un campo de texto con `readonly` y `name` puede enviarse si está habilitado. Un checkbox marcado sin valor explícito suele enviar `on`; `select multiple` aporta varias entradas. Solo el botón de envío activado aporta su nombre/valor. `pattern` valida el valor completo; `required` controla ausencia. `checkValidity()` comprueba, `reportValidity()` muestra errores y `setCustomValidity()` establece un error adicional. `novalidate` y `formnovalidate` desactivan validación interactiva, no la validación del servidor.
 
 ## 3. CSS: reglas, selectores y cascada
 

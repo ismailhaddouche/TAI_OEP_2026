@@ -26,7 +26,7 @@
         {
           "title": "Respuestas frecuentes",
           "lines": [
-            "201 creado; 202 aceptado para procesamiento; 204 sin contenido.",
+            "201 creado; 202 aceptado y pendiente; 204 sin contenido.",
             "304 representación no modificada en consulta condicional; 303 dirige a recuperar otro recurso.",
             "401 requiere autenticación válida; 403 deniega; 404 no encontrado; 412 precondición fallida.",
             "1xx información; 2xx éxito; 3xx redirección; 4xx cliente; 5xx servidor. [[301/308]] permanentes; [[307/308]] conservan método; 429 exceso de solicitudes."

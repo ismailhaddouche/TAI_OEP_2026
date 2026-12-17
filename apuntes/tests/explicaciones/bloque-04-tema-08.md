@@ -324,7 +324,7 @@ Con 0-RTT los datos tempranos pueden repetirse, por lo que su recepción no gara
 
 ## Pregunta 81 · A
 
-308 (Permanent Redirect) comunica un traslado permanente. Si el cliente sigue automáticamente la redirección, debe mantener el método original. [RFC 9110, § 15.4.9](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.4.9) · [Bloque IV, tema 8, § 5.4](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado).
+308 (Permanent Redirect) comunica un traslado permanente y obliga a mantener el método original si el cliente sigue la redirección automáticamente. Con un 301, el cliente puede convertir un POST en GET. [RFC 9110, § 15.4.9](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.4.9) · [Bloque IV, tema 8, § 5.4](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado).
 
 ## Pregunta 82 · A
 

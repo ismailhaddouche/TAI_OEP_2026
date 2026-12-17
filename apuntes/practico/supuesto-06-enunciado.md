@@ -33,24 +33,27 @@ En un formulario, el error de validación solo se indica con un borde rojo, sin 
 
 ### 2.2. Pregunta 2
 
-Al enviar H1 de forma nativa, ¿qué ocurre con los campos codigo y unidad?
+Al enviar H1 de forma nativa pulsando Presentar, ¿qué ocurre con los campos `codigo` y `unidad`?
 
 ```html
 <form action="/solicitudes" method="post">
   <label for="codigo">Código</label>
   <input id="codigo" name="codigo" value="101" readonly>
 
-  <label for="unidad">Unidad</label>
-  <input id="unidad" name="unidad" value="2" disabled>
+  <fieldset disabled>
+    <legend>Datos internos</legend>
+    <label for="unidad">Unidad</label>
+    <input id="unidad" name="unidad" value="2">
+  </fieldset>
 
   <button type="submit">Presentar</button>
 </form>
 ```
 
 - A) Se envían ambos.
-- B) Se envía codigo; unidad se omite.
+- B) Se envía `codigo` y se omite `unidad`.
 - C) Se omiten ambos.
-- D) Se envía unidad; codigo se omite.
+- D) Se envía `unidad` y se omite `codigo`.
 
 ### 2.3. Pregunta 3
 

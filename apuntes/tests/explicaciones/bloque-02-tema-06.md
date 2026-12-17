@@ -164,7 +164,7 @@ MOLAP utiliza un almacenamiento multidimensional para los datos y las agregacion
 
 ## Pregunta 41 · C
 
-La entrada incorpora información indisponible en el momento real de la predicción. Esta fuga puede inflar el rendimiento medido durante la evaluación. [Bloque II, tema 6, § 2.3](../../bloque-02-tecnologia-basica/tema-06.md#23-ciclo-de-vida-y-evaluación).
+El preprocesamiento incorpora al ajuste información del conjunto reservado para la prueba. Para mantener la evaluación independiente, se calculan los parámetros con el conjunto de entrenamiento y se reutilizan al transformar el de prueba. [scikit-learn, fuga de datos](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage) [Bloque II, tema 6, § 2.3](../../bloque-02-tecnologia-basica/tema-06.md#23-ciclo-de-vida-y-evaluación).
 
 ## Pregunta 42 · C
 

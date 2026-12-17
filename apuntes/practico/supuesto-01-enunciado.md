@@ -18,7 +18,7 @@ Las claves foráneas del diagrama son obligatorias; la tabla auxiliar `revision`
 
 **Unidades y pedidos.** La unidad 1 (Registro) tiene los pedidos 101 `APROBADO` y 102 `PENDIENTE`; la 2 (Personal), el 103 `PENDIENTE`; la 3 (Informática), el 104 `APROBADO`; y la 4 (Archivo), ninguno.
 
-**Productos (precio; stock).** 10, Carpeta (10 €; 20); 20, Tóner (30 €; 15); 30, Caja (10 €; 25); 40, Cable (20 €; 12).
+**Productos (precio; stock).** 10, Carpeta (10 €; 20); 20, Tóner (30 €; 15); 30, Caja (10 €; 25); 40, Cable (10 €; 12).
 
 **Líneas (producto × cantidad).** Pedido 101: 10 × 2 y 20 × 1; 102: 20 × 1; 103: 10 × 2; 104: 10 × 2, 30 × 2 y 40 × 1. La tabla `revision` contiene dos filas: la 1 referencia a la unidad 1 y la 2 tiene `unidad_id = NULL`.
 
@@ -160,7 +160,7 @@ ORDER BY id;
 
 ### 2.14. Pregunta 14
 
-¿Qué rango asigna DENSE_RANK en Q7 a los pedidos 102 y 103, respectivamente?
+Con los importes del caso, ¿qué rangos asigna `DENSE_RANK` en Q7 a los pedidos 102 y 103, respectivamente?
 
 ```sql
 WITH importes AS (
@@ -176,8 +176,8 @@ ORDER BY rango, pedido_id;
 ```
 
 - A) 3 y 4.
-- B) 3 y 3.
-- C) 4 y 5.
+- B) 1 y 2.
+- C) 2 y 2.
 - D) 2 y 3.
 
 ### 2.15. Pregunta 15

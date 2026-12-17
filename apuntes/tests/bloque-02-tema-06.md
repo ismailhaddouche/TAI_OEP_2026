@@ -286,12 +286,12 @@
 - c) HOLAP.
 - d) ROLAP.
 
-**41.** Un predictor utiliza como entrada un dato que solo se conoce después del resultado que debe predecir. ¿Qué problema puede producirse?
+**41.** Antes de evaluar un clasificador, se estandarizan las variables con la media y la desviación calculadas sobre los conjuntos de entrenamiento y prueba juntos. ¿Qué problema introduce esa decisión?
 
-- a) Cuantización.
-- b) Infraajuste.
+- a) Desequilibrio de clases.
+- b) Deriva de datos.
 - c) Fuga de datos.
-- d) Reducción de dimensionalidad.
+- d) Sesgo de muestreo.
 
 **42.** Se plantea cuantizar un modelo de 16 a 8 bits por parámetro. ¿Qué cambio es razonable esperar?
 

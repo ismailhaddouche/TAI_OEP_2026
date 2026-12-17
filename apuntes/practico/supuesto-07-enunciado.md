@@ -10,7 +10,7 @@ El servicio de informática de un organismo de la Administración General del Es
 
 ![Arquitectura de servicios de incidencias](./diagramas/supuesto-07-arquitectura-incidencias.svg)
 
-El alta `POST /api/incidencias` acepta la petición para procesarla más adelante y devuelve un identificador de operación. La consulta de I3 devuelve 200 si existe y el usuario está autorizado, o 403 si carece de permiso. `PUT /api/incidencias/I3/estado` sustituye el estado completo del subrecurso.
+El alta `POST /api/incidencias` deja la petición en cola y devuelve un identificador de seguimiento en el cuerpo. La respuesta informa de la aceptación para procesamiento posterior. La consulta de I3 devuelve 200 si existe y el usuario está autorizado, o 403 si carece de permiso. `PUT /api/incidencias/I3/estado` sustituye el estado completo del subrecurso.
 
 La incidencia y su evento se guardan en la misma transacción local. El publicador envía después los eventos pendientes al broker. En `outbox`, E1 de I1 y E3 de I3 siguen pendientes; E2 de I2 está publicado. La clave de `incidencia` es `id`; la de `outbox`, `evento_id`. La tabla `procesado` tiene una clave compuesta no diferible y válida como objetivo de conflicto; `recibido_en` es solo una marca temporal. En Q2 ya existe el par `(notificador, E1)`. Antes de T1 no existen I4 ni E4.
 
@@ -44,7 +44,7 @@ T2 usa PostgreSQL, el broker y el consumidor reales de laboratorio, sin navegado
 
 ### 2.3. Pregunta 3
 
-La API admite un alta y devuelve un identificador para consultar su evolución. En ese momento todavía no se ha completado el procesamiento. Indique el estado HTTP que corresponde.
+En el alta descrita, la incidencia aún no se ha creado y la API solo comunica que acepta la petición para procesarla después. Indique el estado HTTP que corresponde.
 
 - A) 202 Accepted.
 - B) 204 No Content.

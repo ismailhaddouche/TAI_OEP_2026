@@ -389,7 +389,7 @@
 - c) Deadline.
 - d) Client streaming.
 
-**56.** Una API recibe una petición de generación de informe y la acepta para su procesamiento posterior. Cuando responde, el informe todavía no está terminado. Indique el código HTTP que expresa esa situación.
+**56.** Una API acepta una petición de generación de informe y la deja en cola. La respuesta se limita a comunicar que la petición se procesará más adelante. ¿Qué código HTTP expresa esa aceptación?
 
 - a) 202.
 - b) 304.

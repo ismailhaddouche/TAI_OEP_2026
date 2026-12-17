@@ -114,8 +114,8 @@
     },
     {
       "id": 23,
-      "front": "Medida de uso responsable de IA que exige limitar el tratamiento de datos personales a los adecuados, pertinentes y necesarios para la finalidad prevista.",
-      "back": "Minimización de datos"
+      "front": "Problema de evaluación que aparece cuando el ajuste del modelo o de su preprocesamiento incorpora información de los datos reservados para la prueba.",
+      "back": "Fuga de datos (data leakage)"
     },
     {
       "id": 24,

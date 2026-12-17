@@ -85,7 +85,9 @@ Ciclo de vida: definición de finalidad → preparación de datos → entrenamie
 
 Preparación de datos: limpieza, tratamiento de ausencias, codificación de categorías y escalado. Normalización min-max: lleva valores a un intervalo; estandarización: resta media y divide por desviación típica. Ajustar transformaciones con datos de entrenamiento.
 
-Sobreajuste (overfitting): buen resultado en entrenamiento y mala generalización. La regularización limita la complejidad mediante restricciones o penalizaciones; la validación cruzada ayuda a detectar el sobreajuste. Infraajuste (underfitting): modelo insuficiente incluso en entrenamiento. Fuga de datos (data leakage): uso indebido de información no disponible en las condiciones reales de predicción. Deriva (drift): cambio en datos o relaciones con el objetivo tras el despliegue.
+Sobreajuste (overfitting): buen resultado en entrenamiento y mala generalización. La regularización limita la complejidad mediante restricciones o penalizaciones; la validación cruzada ayuda a detectar el sobreajuste. Infraajuste (underfitting): modelo insuficiente incluso en entrenamiento. Deriva (drift): cambio en datos o relaciones con el objetivo tras el despliegue.
+
+La <u>fuga de datos</u> (data leakage) aparece cuando el ajuste aprovecha información que debería quedar fuera. Puede ocurrir si se emplea como entrada un dato posterior al resultado que se quiere predecir o si se calculan parámetros de preprocesamiento con el conjunto de prueba. Por ejemplo, al estandarizar variables se calculan la media y la desviación típica solo en entrenamiento y se aplican esos mismos valores a validación y prueba.
 
 ### 2.4. Métricas
 
@@ -718,6 +720,7 @@ MDX (Multidimensional Expressions): consultas a modelos multidimensionales. DAX:
 - [Ollama — Integración con OpenCode](https://github.com/ollama/ollama/blob/main/docs/integrations/opencode.mdx).
 - [Google for Developers — Fundamentos de aprendizaje automático](https://developers.google.com/machine-learning/crash-course/).
 - [scikit-learn — Guía de usuario](https://scikit-learn.org/stable/user_guide.html).
+- [scikit-learn — Prevención de fugas de datos](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage).
 - [IBM — Almacenes de datos](https://www.ibm.com/es-es/think/topics/data-warehouse).
 - [IBM — Procesamiento OLAP](https://www.ibm.com/es-es/think/topics/olap).
 - [Apache Hadoop — Configuración de clúster](https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-common/ClusterSetup.html).

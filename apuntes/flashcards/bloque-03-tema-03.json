@@ -339,7 +339,7 @@
     },
     {
       "id": 68,
-      "front": "Instrucción DML que combina de forma condicional operaciones de actualización e inserción según la correspondencia con los datos de origen.",
+      "front": "Sentencia DML que compara filas de un origen y un destino para decidir si las inserta, actualiza o elimina, según las acciones admitidas por el motor.",
       "back": "MERGE"
     },
     {

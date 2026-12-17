@@ -53,7 +53,7 @@
             "**CREATE/ALTER/DROP** definen objetos. INSERT/UPDATE/DELETE modifican filas.",
             "**PK** identifica; FK mantiene referencias; UNIQUE controla duplicados; NOT NULL impide nulos.",
             "El comportamiento de TRUNCATE y del DDL transaccional depende del SGBD.",
-            "DELETE borra filas; TRUNCATE vacía tabla; **DROP elimina objeto. GRANT/REVOKE**: DCL. MERGE: combina actualización e inserción según condición."
+            "DELETE borra filas; TRUNCATE vacía tabla; **DROP elimina objeto. GRANT/REVOKE**: DCL. MERGE: acciones según correspondencia origen-destino y motor."
           ]
         }
       ]

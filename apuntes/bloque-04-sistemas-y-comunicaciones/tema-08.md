@@ -265,7 +265,7 @@ WebDAV (RFC 4918) amplía HTTP para gestionar recursos remotos, propiedades y co
 | 101 Switching Protocols | Cambio de protocolo en HTTP/1.1. |
 | 200 OK | Petición satisfactoria. |
 | 201 Created | Recurso creado. |
-| 202 Accepted | Procesamiento aceptado, no necesariamente terminado. |
+| 202 Accepted | Petición aceptada para su procesamiento, aún pendiente de completar. |
 | 204 No Content | Éxito sin contenido. |
 | 206 Partial Content | Representación parcial. |
 | 207 Multi-Status | Resultados de varios recursos (WebDAV). |

@@ -179,12 +179,12 @@
 - c) Notificación de una resolución sancionadora sin elementos físicos.
 - d) Notificación dirigida a una sociedad mercantil con certificado vigente.
 
-**26.** Una persona física no obligada a relacionarse electrónicamente con la Administración elige inicialmente el canal presencial. Según el artículo 14 LPAC:
+**26.** Durante un procedimiento, una persona física no obligada comunica que deja de utilizar el canal electrónico. El órgano competente tiene constancia ese mismo día. Según el artículo 3.2 del Real Decreto 203/2021, ¿cuándo surte efecto el cambio?
 
-- a) Debe mantener el canal hasta finalizar todos sus procedimientos.
-- b) Puede modificar posteriormente su elección.
-- c) Puede cambiarlo una sola vez por año.
-- d) El cambio requiere autorización judicial.
+- a) Desde el primer día hábil siguiente.
+- b) Desde el quinto día hábil siguiente.
+- c) Desde el quinto día natural siguiente.
+- d) Desde el décimo día hábil siguiente.
 
 **27.** En una notificación domiciliaria en papel, si el interesado está ausente, ¿quién puede hacerse cargo de ella según el artículo 42 LPAC?
 

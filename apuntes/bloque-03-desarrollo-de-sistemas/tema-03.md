@@ -1120,7 +1120,9 @@ La consulta intermedia devuelve 6. INSERT también puede recibir el resultado de
 
 ### 7.2. MERGE y operaciones de inserción o actualización
 
-MERGE permite comparar una fuente con una tabla destino y ejecutar acciones según la correspondencia. El ejemplo Oracle utiliza una fuente definida mediante dos consultas a DUAL.
+`MERGE` compara una fuente con una tabla destino y permite aplicar acciones diferentes según la correspondencia entre filas. Las acciones admitidas dependen del SGBD. En Oracle 19c, `DELETE WHERE` dentro de la rama de actualización solo puede borrar filas que el propio `MERGE` ha actualizado y evalúa sus valores nuevos. En PostgreSQL 17, `DELETE` puede ser una acción independiente de una rama.
+
+El ejemplo Oracle utiliza una fuente definida mediante dos consultas a `DUAL`.
 
 ```sql
 MERGE INTO matricula m
@@ -2306,6 +2308,7 @@ El diseño de consultas debe partir de la unidad que representa cada fila del re
 - [Oracle Database 19c: restricciones de integridad](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/constraint.html).
 - [Oracle Database 19c: MERGE](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/MERGE.html).
 - [PostgreSQL 18: lenguaje SQL](https://www.postgresql.org/docs/18/sql.html).
+- [PostgreSQL 17: MERGE](https://www.postgresql.org/docs/17/sql-merge.html).
 - [PostgreSQL 17: opciones de EXPLAIN](https://www.postgresql.org/docs/17/sql-explain.html).
 - [PostgreSQL 18: expresiones de tabla](https://www.postgresql.org/docs/18/queries-table-expressions.html).
 - [PostgreSQL 18: CREATE PROCEDURE](https://www.postgresql.org/docs/18/sql-createprocedure.html).

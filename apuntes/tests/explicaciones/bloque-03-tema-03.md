@@ -168,7 +168,7 @@ En PostgreSQL, una función de disparador DML ordinaria se declara con `RETURNS 
 
 ## Pregunta 42 · D
 
-`MERGE` cruza el origen y el destino según la condición de correspondencia. Permite actualizar coincidencias con `WHEN MATCHED` e insertar ausencias con `WHEN NOT MATCHED`. [Oracle 19c, MERGE](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/MERGE.html) · [Bloque III, tema 3, § 7.2](../../bloque-03-desarrollo-de-sistemas/tema-03.md#72-merge-y-operaciones-de-inserción-o-actualización).
+`MERGE` permite actualizar coincidencias con `WHEN MATCHED` e insertar ausencias con `WHEN NOT MATCHED`. En Oracle 19c, la rama de actualización también puede eliminar las filas que acaba de actualizar si sus nuevos valores cumplen `DELETE WHERE`. [Oracle 19c, MERGE](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/MERGE.html) · [Bloque III, tema 3, § 7.2](../../bloque-03-desarrollo-de-sistemas/tema-03.md#72-merge-y-operaciones-de-inserción-o-actualización).
 
 ## Pregunta 43 · B
 

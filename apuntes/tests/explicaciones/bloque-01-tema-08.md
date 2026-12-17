@@ -104,7 +104,7 @@ Se excluye la vía electrónica cuando la notificación contiene un medio de pag
 
 ## Pregunta 26 · B
 
-La persona física no obligada puede elegir cómo comunicarse con la Administración. Puede modificar el medio elegido posteriormente. [Art. 14.1 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a14) · [Bloque I, tema 8, § 1.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#14-derecho-y-obligación-de-relacionarse-electrónicamente-art-14-lpac).
+El cambio de canal comunicado durante el procedimiento surte efecto a partir del quinto día hábil siguiente a aquel en que el órgano competente tuvo constancia. Se aplica tanto al elegir la vía electrónica como al dejar de utilizarla. [Art. 3.2 RD 203/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a3) · [Bloque I, tema 8, § 1.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#14-derecho-y-obligación-de-relacionarse-electrónicamente-art-14-lpac).
 
 ## Pregunta 27 · D
 
@@ -308,7 +308,7 @@ El índice electrónico vincula los documentos al expediente mediante sus identi
 
 ## Pregunta 77 · D
 
-El artículo 26.3 dispensa de firma a los documentos electrónicos meramente informativos y exige identificar su origen. [Ley 39/2015, art. 26.3](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a26) · [Bloque I, tema 8, § 2.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#24-documentos-electrónicos-y-copias-auténticas-arts-2628-lpac).
+Los documentos electrónicos publicados con mero fin informativo están exentos de firma electrónica. Se debe identificar su origen. [Ley 39/2015, art. 26.3](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a26) · [Bloque I, tema 8, § 2.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#24-documentos-electrónicos-y-copias-auténticas-arts-2628-lpac).
 
 ## Pregunta 78 · A
 

@@ -84,7 +84,7 @@
     },
     {
       "id": 17,
-      "front": "Atributo HTML de un formulario que indica la URL a la que se enviarán los datos al realizar el envío.",
+      "front": "Atributo HTML de un formulario que fija la URL de destino del envío HTTP y que el botón de envío puede reemplazar mediante formaction.",
       "back": "action"
     },
     {

@@ -259,7 +259,7 @@
     },
     {
       "id": 52,
-      "front": "Código HTTP que indica que el recurso se ha trasladado de forma permanente a otra URI comunicada habitualmente mediante Location.",
+      "front": "Código HTTP de redirección permanente que permite al cliente cambiar el método de POST a GET al seguirla automáticamente.",
       "back": "301 Moved Permanently"
     },
     {

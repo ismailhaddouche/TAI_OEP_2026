@@ -64,7 +64,9 @@ Los interesados que se relacionen electrónicamente pueden consultar la informac
 | Empleados públicos | Obligación en actuaciones derivadas de su condición, en la forma reglamentariamente establecida por cada Administración. |
 | Otros colectivos de personas físicas | Pueden quedar obligados reglamentariamente para determinados procedimientos si se acredita su acceso y disponibilidad de medios electrónicos. |
 
-Si un sujeto obligado presenta una solicitud en papel, se le requiere para que la presente electrónicamente. La fecha que cuenta es la de la subsanación electrónica (art. 68.4 LPAC). El plazo de subsanación es de **10 días hábiles**. Si no se atiende, procede declarar el desistimiento de la solicitud o la pérdida del derecho al trámite, según corresponda, mediante resolución previa (art. 14 RD 203/2021).
+Una persona física no obligada puede comunicar al órgano competente, de forma que quede constancia, que opta por la vía electrónica o que deja de utilizarla durante el procedimiento. La comunicación surte efectos desde el **quinto día hábil siguiente** a aquel en que el órgano tuvo constancia de ella (art. 3.2 RD 203/2021).
+
+Cuando el interesado obligado utiliza un medio no electrónico, el órgano competente requiere la subsanación en **10 días hábiles**. Este régimen se aplica también a las personas físicas no obligadas mientras esté vigente su opción por la vía electrónica. En las solicitudes de iniciación, se toma como fecha de presentación la fecha de la subsanación electrónica. Si el interesado no subsana, previa resolución se le tiene por desistido de su solicitud o se le puede declarar decaído en el derecho al trámite, según corresponda (art. 68.4 LPAC y art. 14.1 RD 203/2021).
 
 ### 1.5. Asistencia, identificación y firma (arts. 9–12 LPAC)
 
@@ -185,7 +187,7 @@ Si una incidencia técnica impide el funcionamiento ordinario de una aplicación
 
 ### 2.4. Documentos electrónicos y copias auténticas (arts. 26–28 LPAC)
 
-El documento administrativo electrónico válido contiene información en formato identificable y tratable, datos de identificación, referencia temporal, metadatos mínimos y las firmas que correspondan (art. 26). No requieren firma los documentos meramente informativos o ajenos al expediente, pero debe identificarse su origen. Su estructura técnica se regula en las NTI.
+El documento administrativo electrónico válido contiene información en formato identificable y tratable, datos de identificación, referencia temporal, metadatos mínimos y las firmas que correspondan (art. 26). Los documentos publicados con un fin meramente informativo y los que no forman parte de un expediente administrativo quedan exentos de firma electrónica. En ambos casos debe identificarse su origen (art. 26.3). Su estructura técnica se regula en las NTI.
 
 | Concepto | Características |
 | --- | --- |

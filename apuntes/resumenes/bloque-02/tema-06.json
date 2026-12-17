@@ -17,7 +17,7 @@
           "title": "Entrenar y evaluar",
           "lines": [
             "Entrenamiento ajusta parámetros; validación orienta la configuración; prueba estima generalización.",
-            "**Fuga de datos**: uso de información que no estaría disponible en el uso real. Sobreajuste: aprender ruido o detalles del entrenamiento.",
+            "**Fuga de datos**: ajustar con datos de prueba o usar variables indisponibles al predecir. Sobreajuste: aprender ruido o detalles del entrenamiento.",
             "Lote reúne ejemplos; época = pasada por el conjunto; inferencia aplica el modelo entrenado."
           ]
         },
