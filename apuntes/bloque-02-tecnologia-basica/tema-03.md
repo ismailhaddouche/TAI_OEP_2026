@@ -757,7 +757,7 @@ Para un vector de `n` elementos con `n ≥ 1`, el máximo es **⌊log₂ n⌋ + 
 
 ### 3.5. Algoritmos de ordenación
 
-Una ordenación **estable** mantiene el orden relativo de los elementos con la misma clave. Una ordenación **in situ** modifica los datos en su ubicación original y usa espacio auxiliar constante para ordenar. En algoritmos recursivos como Quicksort, el espacio de la pila se contabiliza aparte.
+Una ordenación **estable** mantiene el orden relativo de los elementos con la misma clave. Una ordenación **in situ** deja los elementos ordenados en el vector original sin crear otro vector proporcional al tamaño de la entrada para almacenar los elementos. Para calcular el espacio auxiliar total se incluye la pila de llamadas. Por ejemplo, la partición de Quicksort puede usar espacio constante y su versión recursiva directa llegar a necesitar O(n) de pila en el peor caso.
 
 Por ejemplo, al ordenar `(2, A), (1, B), (2, C)` por su clave numérica, una ordenación estable mantiene `(2, A)` delante de `(2, C)`.
 
@@ -853,7 +853,7 @@ Ejemplo de Radix LSD. Para [21, 12, 11], la pasada por unidades deja [21, 11, 12
 | Selección | Θ(n²) | Θ(n²) | Θ(n²) | No | O(1) |
 | Inserción | Θ(n) | Θ(n²) | Θ(n²) | Sí | O(1) |
 | Merge sort | Θ(n log n) | Θ(n log n) | Θ(n log n) | Sí | O(n) |
-| Quicksort in situ | Θ(n log n) | Θ(n log n) | Θ(n²) | No | O(log n) esperado; O(n) peor |
+| Quicksort con partición in situ y recursión directa | Θ(n log n) | Θ(n log n) | Θ(n²) | No | O(log n) esperado; O(n) peor por la pila |
 | Heapsort iterativo | O(n log n) | O(n log n) | O(n log n) | No | O(1) |
 
 La tabla describe implementaciones habituales sobre vectores con comparaciones de coste constante. Quicksort alcanza el peor caso cuando sus particiones quedan repetidamente muy desequilibradas.
@@ -1244,6 +1244,7 @@ Conservación: formatos documentados, validación periódica, copias verificadas
 - [RFC Editor — RFC 7292, PKCS #12](https://www.rfc-editor.org/rfc/rfc7292).
 - [RFC Editor — RFC 7468, Textual Encodings of PKIX, PKCS, and CMS Structures](https://www.rfc-editor.org/rfc/rfc7468).
 - [Microsoft Learn — Referencia de formatos de Office](https://learn.microsoft.com/en-us/office/compatibility/office-file-format-reference).
+- [NIST — Ordenación in situ](https://xlinux.nist.gov/dads/HTML/inplacesort.html).
 - [NIST — Radix sort](https://xlinux.nist.gov/dads/HTML/radixsort.html).
 - [NIST: Dictionary of Algorithms and Data Structures, 2-3-4 tree](https://xlinux.nist.gov/dads/HTML/two34tree.html).
 - [Esri: formato Shapefile](https://support.esri.com/es-es/gis-dictionary/shapefile).

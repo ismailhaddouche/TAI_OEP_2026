@@ -344,7 +344,7 @@ ESDS almacena los registros en su orden de entrada. Su posición física refleja
 
 ## Pregunta 86 · C
 
-Heapsort construye el montículo en el propio vector y coloca repetidamente su extremo en la zona ya ordenada. Los reajustes iterativos dan O(n log n) en el peor caso con O(1) de espacio auxiliar. [NIST, Heapsort](https://xlinux.nist.gov/dads/HTML/heapSort.html) · [Bloque II, tema 3, § 1.8](../../bloque-02-tecnologia-basica/tema-03.md#18-colas-de-prioridad-y-montículos) · [Bloque II, tema 3, § 3.5](../../bloque-02-tecnologia-basica/tema-03.md#35-algoritmos-de-ordenación).
+Heapsort construye el montículo en el propio vector y coloca repetidamente su extremo en la zona ya ordenada. Con reajustes iterativos, el total es O(n log n) en tiempo y O(1) en espacio auxiliar. Quicksort con la recursión directa puede acumular un número lineal de llamadas y tardar tiempo cuadrático en el peor caso. [NIST, Heapsort](https://xlinux.nist.gov/dads/HTML/heapSort.html) · [Bloque II, tema 3, § 1.8](../../bloque-02-tecnologia-basica/tema-03.md#18-colas-de-prioridad-y-montículos) · [Bloque II, tema 3, § 3.5](../../bloque-02-tecnologia-basica/tema-03.md#35-algoritmos-de-ordenación).
 
 ## Pregunta 87 · D
 

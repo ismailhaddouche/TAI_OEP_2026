@@ -71,7 +71,7 @@
           "title": "Ordenación",
           "lines": [
             "**Inserción usual**: estable, útil con entrada casi ordenada. Selección usual: pocos intercambios, no estable.",
-            "**Mezcla**: Θ(n log n), estable con desempate adecuado. Quicksort: media Θ(n log n), peor Θ(n²).",
+            "**Mezcla**: Θ(n log n), estable con desempate adecuado. Quicksort: media Θ(n log n), peor Θ(n²) y pila O(n) con recursión directa.",
             "**Heapsort**: O(n log n) en peor caso.",
             "**Burbuja**: intercambia adyacentes; suele ser estable. Counting/radix no se basan exclusivamente en comparar claves."
           ]

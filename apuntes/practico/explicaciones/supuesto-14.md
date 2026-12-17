@@ -32,7 +32,7 @@ Desde A se encolan B y C. B añade D y E, y C encuentra E ya marcado y añade F.
 
 ## Pregunta 8 · C
 
-El primer índice medio es 2, donde está 14, así que se descartan las posiciones de 0 a 2. El siguiente medio es 4 y contiene 31. [Bloque III, tema 2, § 8.6](../../bloque-03-desarrollo-de-sistemas/tema-02.md#86-búsqueda-binaria).
+B1 agota su intervalo sin encontrar 23 y devuelve `-1`. En Java, 23 se insertaría delante de 31, en el índice 4, así que `Arrays.binarySearch` devuelve `-4 - 1 = -5`. [Bloque III, tema 2, § 8.6](../../bloque-03-desarrollo-de-sistemas/tema-02.md#86-búsqueda-binaria).
 
 ## Pregunta 9 · B
 

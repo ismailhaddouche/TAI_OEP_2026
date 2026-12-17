@@ -52,7 +52,7 @@ Strategy encapsula algoritmos alternativos bajo una interfaz. El servicio delega
 
 ## Pregunta 13 · C
 
-`git revert c2` aplica una inversión de los cambios de c2 en un commit nuevo. Los commits anteriores conservan sus identificadores y su posición en el historial. [Bloque III, tema 9, § 6.5](../../bloque-03-desarrollo-de-sistemas/tema-09.md#65-recuperación-y-conflictos).
+`git revert -m 1 c2` invierte la diferencia entre `c2` y `c1`, su primer padre, y registra otro commit. Los cambios independientes de `c3` se conservan. Con `--no-commit` se prepararía la inversión sin crear ese commit. [Git, git-revert](https://git-scm.com/docs/git-revert) · [Bloque III, tema 9, § 6.5](../../bloque-03-desarrollo-de-sistemas/tema-09.md#65-recuperación-y-conflictos).
 
 ## Pregunta 14 · B
 

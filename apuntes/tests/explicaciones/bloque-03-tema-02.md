@@ -128,7 +128,7 @@ La biblioteca estándar de C declara `sqrt` en la cabecera `<math.h>`. La funci�
 
 ## Pregunta 32 · D
 
-El método `Arrays.binarySearch` reduce sucesivamente el intervalo de búsqueda a partir del elemento central. El array debe estar ordenado según el mismo criterio empleado en la búsqueda. [Bloque III, tema 2, § 8.6](../../bloque-03-desarrollo-de-sistemas/tema-02.md#86-búsqueda-binaria) y [Bloque III, tema 2, § 8.8.4](../../bloque-03-desarrollo-de-sistemas/tema-02.md#884-comparación-de-complejidades-de-ordenación).
+La clave 7 ocupa los índices 1 y 2. El contrato de `Arrays.binarySearch` permite devolver una coincidencia cualquiera cuando existen valores repetidos. [Oracle, API de Arrays en Java SE 17](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Arrays.html) · [Bloque III, tema 2, § 8.6](../../bloque-03-desarrollo-de-sistemas/tema-02.md#86-búsqueda-binaria).
 
 ## Pregunta 33 · A
 

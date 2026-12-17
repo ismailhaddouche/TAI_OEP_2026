@@ -16,7 +16,7 @@ En Sprints de dos semanas, el registro (HU-01), el cálculo (HU-02) y los avisos
 
 `ServicioSolicitud` puede elegir en tiempo de ejecución entre varios algoritmos de prioridad que implementan el mismo contrato. Delega el cálculo en el algoritmo elegido.
 
-La rama publicada `main` tiene los commits `c1`, `c2` y `c3`, en ese orden. Se dispone de un historial compartido sin conflictos pendientes.
+La rama publicada `main` contiene `c1`, el commit de fusión `c2` y, después, `c3`. El primer padre de `c2` es `c1` y su segundo padre es la punta de la rama incorporada. `c3` cambia archivos independientes de la fusión. El equipo trabaja en `main` con el árbol y el índice limpios.
 
 ### Integración y entrega continua
 
@@ -142,12 +142,12 @@ El ServicioSolicitud permite intercambiar el algoritmo de cálculo de prioridad 
 
 ### 2.13. Pregunta 13
 
-En Git, ¿qué comando genera una confirmación nueva que invierte los cambios introducidos por el commit c2, sin reescribir los commits publicados?
+¿Qué comando crea en `main` un commit nuevo que deshace los cambios incorporados por la fusión `c2`, tomando la versión previa de `main` como referencia y conservando los cambios de `c3`?
 
-- A) `git checkout c2`
-- B) `git commit --amend`
-- C) `git revert c2`
-- D) `git reset --hard c1`
+- A) `git revert -m 2 c2`
+- B) `git revert c2`
+- C) `git revert -m 1 c2`
+- D) `git revert --no-commit -m 1 c2`
 
 ### 2.14. Pregunta 14
 

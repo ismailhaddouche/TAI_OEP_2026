@@ -96,7 +96,7 @@
           "title": "Integrar y corregir",
           "lines": [
             "merge integra historias; rebase reaplica commits y cambia sus identificadores.",
-            "revert crea un commit que invierte cambios; reset puede mover la referencia y modificar índice o trabajo según opción.",
+            "revert crea un commit inverso. En una fusión, -m selecciona el padre de referencia. reset puede mover una referencia, según el modo.",
             "Evita reescribir historial ya compartido.",
             "**git pull**: fetch + integración; **git stash**: guarda temporalmente cambios; cherry-pick reaplica un commit; reset --soft conserva índice y trabajo; --hard los restablece."
           ]

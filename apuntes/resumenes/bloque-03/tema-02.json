@@ -80,7 +80,7 @@
           "title": "Búsqueda",
           "lines": [
             "**Lineal**: no exige ordenar; **peor caso Θ(n). Binaria**: exige orden, y reduce a la mitad el tramo activo.",
-            "Con accesos por índice de coste constante, la binaria tiene peor caso Θ(log n)."
+            "Binaria sobre vector: peor caso Θ(log n). En Java, Arrays.binarySearch devuelve −(punto de inserción) − 1 si falta la clave."
           ]
         },
         {

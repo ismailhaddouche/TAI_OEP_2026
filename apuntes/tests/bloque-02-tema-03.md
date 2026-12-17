@@ -599,12 +599,12 @@
 - c) RRDS.
 - d) ESDS.
 
-**86.** ¿Qué algoritmo de comparación garantiza O(n log n) en el peor caso y puede ordenar un vector con espacio auxiliar O(1), usando ajuste iterativo del montículo?
+**86.** Se requiere ordenar un vector por comparaciones en O(n log n) en el peor caso y con O(1) de espacio auxiliar total, incluida la pila. ¿Cuál de las siguientes variantes habituales reúne ambas condiciones?
 
 - a) Inserción directa.
-- b) Merge sort convencional sobre vectores.
-- c) Heapsort.
-- d) Quicksort convencional.
+- b) Merge sort sobre vectores con fusión auxiliar.
+- c) Heapsort con reajuste iterativo.
+- d) Quicksort con partición in situ y recursión directa.
 
 **87.** ¿Cuál es la cota temporal amortizada ajustada (Θ) de añadir un elemento al final de un vector dinámico cuya capacidad crece geométricamente?
 
@@ -669,7 +669,7 @@
 - c) Prim.
 - d) BFS convencional desde un único origen.
 
-**96.** En un árbol binario de búsqueda sin equilibrio se insertan n claves distintas en orden estrictamente creciente. ¿Cuál es su altura final en aristas?
+**96.** Se insertan n claves distintas en orden estrictamente creciente en un árbol binario de búsqueda inicialmente vacío y sin reequilibrio. Si n ≥ 1, ¿cuál es su altura final en aristas?
 
 - a) n.
 - b) log₂ n exactamente.

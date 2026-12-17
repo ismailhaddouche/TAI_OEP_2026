@@ -469,7 +469,7 @@
     },
     {
       "id": 94,
-      "front": "Comando Git que crea un nuevo commit cuyo efecto invierte los cambios introducidos por un commit anterior.",
+      "front": "Comando Git que registra en un commit nuevo la inversión de cambios y que, para revertir una fusión, usa la opción -m para elegir el padre de referencia.",
       "back": "git revert"
     },
     {

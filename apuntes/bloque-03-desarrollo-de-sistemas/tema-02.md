@@ -1358,7 +1358,7 @@ Para v = [8, 3, 11, 3, 6], buscar(v,3) devuelve 1, no 3: devuelve la primera pos
 
 ### 8.6. Búsqueda binaria
 
-La búsqueda binaria exige un vector ordenado de forma ascendente. Mantiene un intervalo de índices en el que todavía puede encontrarse el objetivo y elimina aproximadamente la mitad en cada iteración.
+En este ejemplo, la búsqueda binaria exige un vector ordenado de forma ascendente. En general, el método de búsqueda debe utilizar el mismo criterio con el que se ordenó el vector. Mantiene un intervalo de índices en el que todavía puede encontrarse el objetivo y elimina aproximadamente la mitad en cada iteración.
 
 ```text
 FUNCIÓN buscar_binaria(v, objetivo)
@@ -1433,6 +1433,8 @@ Vector ordenado: [2, 5, 8, 11, 14, 17, 20]. Objetivo: 14.
 | 4 | 4 | 4 | 14 | Retornar 4. |
 
 El cálculo del índice medio evita sumar directamente dos índices grandes. Si existen duplicados, el algoritmo devuelve una posición que contiene el objetivo, no necesariamente la primera. La búsqueda binaria tiene coste temporal O(log n) en el peor caso para n ≥ 2, frente a O(n) de la búsqueda secuencial.
+
+En Java, `Arrays.binarySearch` devuelve un índice de la clave si la encuentra. Si hay varias coincidencias, puede devolver cualquiera de ellas. Si la clave falta, devuelve `-(puntoDeInsercion) - 1`. En un vector ascendente, el punto de inserción es el índice del primer elemento mayor que la clave o la longitud del vector si todos son menores. Por ejemplo, buscar 3 en `[2, 4, 6]` da `-2` porque su punto de inserción sería 1. El código de búsqueda del ejemplo usa `-1` para cualquier ausencia.
 
 ### 8.7. Elección de un algoritmo de búsqueda
 
@@ -1547,7 +1549,7 @@ La tabla se refiere a las implementaciones habituales descritas, con comparacion
 
 | Lenguaje | Operaciones de búsqueda y ordenación |
 | --- | --- |
-| Java | java.util.Arrays.binarySearch(array, clave) requiere orden; Arrays.sort(array) ordena el array. |
+| Java | `Arrays.sort(array)` ordena el vector. `Arrays.binarySearch(array, clave)` exige que esté ordenado según el mismo criterio. |
 | C++17 | `<algorithm>`: `std::sort` ordena sin garantizar estabilidad; `std::stable_sort` conserva el orden relativo de equivalentes. |
 | Python | sorted(iterable) devuelve una lista nueva ordenada; list.sort() modifica la lista; ambas son estables. |
 
@@ -2427,6 +2429,7 @@ Análisis de valores límite: probar los extremos del intervalo válido y valore
 - [Python — Expresiones de conjuntos y generadores](https://docs.python.org/es/3/reference/expressions.html#set-displays).
 - [Oracle — Java Language Specification, Java SE 17](https://docs.oracle.com/javase/specs/jls/se17/html/index.html).
 - [Oracle — API de Java SE 17](https://docs.oracle.com/en/java/javase/17/docs/api/index.html).
+- [Oracle — Arrays en Java SE 17](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Arrays.html).
 - [Oracle — BigDecimal en Java SE 17](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/math/BigDecimal.html).
 - [Microsoft Learn — Referencia de C#](https://learn.microsoft.com/es-es/dotnet/csharp/language-reference/).
 - [Python — Biblioteca estándar](https://docs.python.org/es/3/library/index.html).

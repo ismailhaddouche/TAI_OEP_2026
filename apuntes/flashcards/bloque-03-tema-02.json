@@ -379,8 +379,8 @@
     },
     {
       "id": 76,
-      "front": "Clase de la biblioteca estándar de Java que proporciona métodos estáticos para ordenar, buscar y manipular arrays.",
-      "back": "java.util.Arrays"
+      "front": "Método estático de Java que busca en un vector ordenado y, si falta la clave, devuelve el negativo del punto de inserción menos uno.",
+      "back": "Arrays.binarySearch()"
     },
     {
       "id": 77,

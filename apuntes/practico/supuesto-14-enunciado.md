@@ -116,7 +116,7 @@ while cola:
 
 ### 2.8. Pregunta 8
 
-¿Qué índice devuelve el algoritmo B1 al buscar 31 en el vector indicado?
+Se busca 23 en el vector indicado. ¿Qué valores devuelven, respectivamente, B1 y `Arrays.binarySearch(v, 23)` en Java SE 17 si `v` es un `int[]` con los mismos valores?
 
 ```text
 funcion buscar(v, clave)
@@ -140,10 +140,10 @@ funcion buscar(v, clave)
 fin funcion
 ```
 
-- A) -1.
-- B) 5.
-- C) 4.
-- D) 3.
+- A) −1 y −1.
+- B) −1 y −4.
+- C) −1 y −5.
+- D) −5 y −1.
 
 ### 2.9. Pregunta 9
 

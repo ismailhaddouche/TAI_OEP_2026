@@ -186,12 +186,12 @@
 - c) ODS 15.
 - d) ODS 17.
 
-**27.** La reclamación ante el Consejo de Transparencia y Buen Gobierno del artículo 24 tiene carácter:
+**27.** Una solicitud de acceso dirigida a la Administración General del Estado se ha desestimado por silencio y, dos meses después, el solicitante sigue sin resolución expresa notificada. Según el criterio del Consejo de Transparencia y Buen Gobierno, ¿qué puede hacer?
 
-- a) Obligatorio y posterior a la sentencia judicial.
-- b) Obligatorio y sustitutivo del control judicial.
-- c) Potestativo y previo a la impugnación contencioso-administrativa.
-- d) Consultivo y ajeno a la impugnación de resoluciones.
+- a) Reclamar solo si el órgano vuelve a abrir el plazo mediante una resolución.
+- b) Reclamar únicamente si el órgano le notifica antes una resolución desestimatoria.
+- c) Presentar una reclamación potestativa ante el Consejo mientras persista el silencio.
+- d) Presentar una reclamación ante el Consejo únicamente durante el mes siguiente al silencio.
 
 **28.** El artículo 13 de la Ley 19/2013 considera información pública:
 

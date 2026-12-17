@@ -738,7 +738,7 @@ Fast-forward mueve una referencia si su commit es antecesor del destino. Merge n
 | mixed (predeterminado) | Actualiza referencia e índice; conserva árbol. |
 | hard | Actualiza los tres; puede destruir cambios locales. |
 
-`git reset --soft HEAD~1` retrocede un commit (si existe padre) conservando índice y árbol. `git revert HEAD` crea un nuevo commit que invierte los cambios del anterior ordinario; es preferible para deshacer en historia compartida. En conflictos se editan diferencias, se preparan archivos y se completa o cancela la operación correspondiente.
+`git reset --soft HEAD~1` retrocede un commit (si existe padre) conservando índice y árbol. `git revert HEAD` crea un nuevo commit que invierte los cambios de un commit ordinario y conserva el historial previo. Para revertir un commit de fusión se indica con `-m` el número de su padre principal, empezando en 1. Git invierte la diferencia entre el commit de fusión y ese padre. Por ejemplo, `git revert -m 1 M` deshace el efecto de integrar otra rama en la rama que aporta el primer padre de M. En conflictos se resuelven las diferencias, se preparan los archivos y se completa o cancela la operación.
 
 ### 6.6. Estrategias y versionado
 
@@ -909,6 +909,7 @@ Release identifica entrega y puede asociar etiquetas, notas y artefactos. CHANGE
 - [Microsoft: Azure DevOps](https://learn.microsoft.com/azure/devops/).
 - [Gitea: documentación](https://docs.gitea.com/).
 - [Forgejo: documentación](https://forgejo.org/docs/).
+- [Git: git-revert y selección del padre principal](https://git-scm.com/docs/git-revert).
 - [Git: git-init y opción --bare](https://git-scm.com/docs/git-init).
 - [Eclipse EGit](https://eclipse.dev/egit/).
 - [MantisBT: documentación](https://mantisbt.org/documentation.php).

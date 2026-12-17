@@ -785,12 +785,14 @@ La inadmisión impide examinar el fondo. La denegación aplica un límite materi
 | --- | --- |
 | Naturaleza | Reclamación potestativa y previa al recurso contencioso-administrativo, sustitutiva de recursos administrativos. |
 | Órgano | Consejo de Transparencia y Buen Gobierno o autoridad autonómica competente conforme a la DA 4.ª. |
-| Plazo de interposición | **1 mes** desde el día siguiente a notificación del acto o producción de efectos del silencio. |
+| Plazo de interposición (art. 24.2) | **1 mes** desde el día siguiente a la notificación de la resolución expresa. El artículo fija también un mes desde el día siguiente a la producción de efectos del silencio. |
 | Tramitación | Conforme a legislación de procedimiento; audiencia a terceros afectados cuando proceda. |
 | Resolución y notificación | Máximo **3 meses**; silencio desestimatorio. |
 | Publicación | Resoluciones publicadas electrónicamente previa disociación de datos personales, después de su notificación. |
 | Excepción | Frente a resoluciones de los sujetos del art. 2.1.f solo cabe recurso contencioso-administrativo. |
 | Recurso judicial | Frente a resolución expresa, plazo general de **2 meses** desde el día siguiente a la notificación o publicación (art. 46 Ley 29/1998). Por silencio desestimatorio no se aplica el plazo de seis meses del art. 46.1: el silencio no equivale a un acto presunto que ponga fin al procedimiento (STC 52/2014). |
+
+Según el criterio interpretativo 1/2016 del CTBG, puede presentarse la reclamación ante ese Consejo en cualquier momento a partir de la desestimación por silencio, mientras no se notifique una resolución expresa. Frente a la resolución expresa notificada se aplica el plazo de un mes.
 
 Los procedimientos específicos de acceso se rigen por su normativa propia y la Ley 19/2013 con carácter supletorio, conforme a su disposición adicional primera.
 
@@ -822,7 +824,7 @@ flowchart TD
     B --> C["Resolución<br/>· 1 mes + posible 1 mes<br/>· Silencio desestimatorio"]
     C --> E["Entrega, si procede<br/>Hasta 10 días"]
     C --> Q["Impugnación<br/>Si existe disconformidad"]
-    Q --> F["Reclamación potestativa<br/>1 mes"]
+    Q --> F["Reclamación potestativa<br/>· Resolución expresa: 1 mes<br/>· Silencio: criterio CTBG"]
     F --> G["Resolución o silencio<br/>Máximo 3 meses"]
     G --> H["Recurso contencioso-<br/>administrativo"]
     Q -->|Directo| H
@@ -995,6 +997,7 @@ La Agenda sucede a los ocho Objetivos de Desarrollo del Milenio (ODM), cuyo hori
 - [Real Decreto 598/1985, sobre incompatibilidades](https://www.boe.es/buscar/act.php?id=BOE-A-1985-7820).
 - [Real Decreto 33/1986, régimen disciplinario](https://www.boe.es/buscar/act.php?id=BOE-A-1986-1216).
 - [Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887).
+- [Consejo de Transparencia y Buen Gobierno: plazos para reclamar](https://consejodetransparencia.es/reclamaciones/como_reclamar/que-debes-saber).
 - [Real Decreto 615/2024, Estatuto del Consejo de Transparencia y Buen Gobierno](https://www.boe.es/buscar/act.php?id=BOE-A-2024-15944).
 - [Naciones Unidas — Agenda 2030, Resolución A/RES/70/1](https://sdgs.un.org/es/2030agenda).
 - [Naciones Unidas — Los 17 Objetivos de Desarrollo Sostenible](https://sdgs.un.org/es/goals).

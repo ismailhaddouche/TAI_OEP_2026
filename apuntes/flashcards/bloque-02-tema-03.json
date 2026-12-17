@@ -364,7 +364,7 @@
     },
     {
       "id": 73,
-      "front": "Algoritmo de ordenación que construye un montículo y extrae sucesivamente sus elementos extremos para obtener una secuencia ordenada.",
+      "front": "Algoritmo de ordenación por comparaciones que construye un montículo dentro del vector y sitúa su raíz al final del tramo pendiente. Con reajuste iterativo usa espacio auxiliar constante.",
       "back": "Heap sort"
     },
     {

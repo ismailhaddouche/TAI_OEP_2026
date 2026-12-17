@@ -221,12 +221,12 @@
 - c) `<stdlib.h>`
 - d) `<math.h>`
 
-**32.** ¿Qué método de java.util.Arrays busca un elemento mediante búsqueda binaria en un array ordenado?
+**32.** En Java SE 17 se ejecuta `Arrays.binarySearch(new int[] {2, 7, 7, 9}, 7)`. ¿Qué resultado garantiza el contrato?
 
-- a) `searchSorted`
-- b) `indexOf`
-- c) `find`
-- d) `binarySearch`
+- a) Devuelve siempre el índice 1.
+- b) Devuelve siempre el índice 2.
+- c) Devuelve −1 porque hay más de una coincidencia.
+- d) Devuelve un índice de una coincidencia, sin garantizar si es 1 o 2.
 
 **33.** En C++17 se declara `std::array<int, 20> valores{};`. ¿Qué operación NO proporciona ese contenedor?
 

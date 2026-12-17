@@ -108,7 +108,7 @@ El ODS 16 reúne paz, justicia e instituciones sólidas. Incluye el acceso a la 
 
 ## Pregunta 27 · C
 
-La persona interesada puede optar por la reclamación ante el Consejo de Transparencia y Buen Gobierno. Si utiliza esta vía, la reclamación precede a la impugnación judicial. [Art. 23.1 Ley 19/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a23) · [Art. 24.1 Ley 19/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a24) · [Bloque I, tema 4, § 8.6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#86-reclamación-y-recurso-arts-2324).
+El art. 24.2 menciona un mes desde el día siguiente a los efectos del silencio. El CTBG aplica su criterio 1/2016 y admite la reclamación en cualquier momento tras la desestimación por silencio mientras siga sin notificarse resolución expresa. [Art. 24 Ley 19/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a24) · [CTBG, plazos para reclamar](https://consejodetransparencia.es/reclamaciones/como_reclamar/que-debes-saber) · [Bloque I, tema 4, § 8.6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#86-reclamación-y-recurso-arts-2324).
 
 ## Pregunta 28 · B
 
