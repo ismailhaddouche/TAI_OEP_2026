@@ -200,7 +200,7 @@ La aprobación, modificación o derogación de una ley orgánica requiere mayor�
 
 ## Pregunta 50 · A
 
-La impugnación por el Gobierno al amparo de este precepto suspende la disposición o resolución autonómica. El Tribunal debe pronunciarse sobre mantener o levantar la suspensión en un máximo de cinco meses. [Art. 161.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161) · [Bloque I, tema 2, § 5.8](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#58-conflictos-constitucionales-e-impugnaciones-autonómicas).
+La comunicación de la impugnación suspende la disposición o resolución. Los cinco meses son el plazo para decidir sobre la suspensión. Una sentencia anterior hace innecesario ese pronunciamiento separado. [Art. 77 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaysiete) · [Bloque I, tema 2, § 5.8](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#58-conflictos-constitucionales-e-impugnaciones-autonómicas).
 
 ## Pregunta 51 · A
 

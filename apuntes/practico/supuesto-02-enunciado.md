@@ -65,12 +65,17 @@ El módulo de avisos dispone de una `List<String> datos` sin elementos nulos. ¿
 
 ### 2.6. Pregunta 6
 
-En `doPost`, con `req` de tipo `HttpServletRequest`, ¿qué instrucción Servlet obtiene como `String` el valor del parámetro de formulario `codigo`?
+En Jakarta Servlet 6.0, un POST llega a `/prestamos?codigo=Q` con el cuerpo `codigo=F` y tipo `application/x-www-form-urlencoded`. El servlet no ha leído el cuerpo y ningún filtro ha modificado la petición. ¿Qué valores tienen `codigo` y `codigos` tras ejecutar el fragmento en `doPost`?
 
-- A) `String codigo = req.getParameterValues("codigo");`
-- B) `String codigo = req.getAttribute("codigo");`
-- C) `String codigo = req.getParameter("codigo");`
-- D) `String codigo = req.getHeader("codigo");`
+```java
+String codigo = req.getParameter("codigo");
+String[] codigos = req.getParameterValues("codigo");
+```
+
+- A) `"F"` y `["F", "Q"]`.
+- B) `"F"` y `["F"]`.
+- C) `"Q"` y `["Q", "F"]`.
+- D) `"Q"` y `["Q"]`.
 
 ### 2.7. Pregunta 7
 

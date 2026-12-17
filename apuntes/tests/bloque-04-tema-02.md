@@ -669,12 +669,12 @@
 - c) FSLogix
 - d) Windows LAPS
 
-**96.** Una copia contiene solo los cambios acumulados desde la copia de referencia inmediatamente anterior de la misma cadena. En el esquema tradicional se trata de una copia:
+**96.** En SQL Server con el modelo `BULK_LOGGED`, una copia del registro cubre de 10:00 a 11:00 y contiene cambios de registro mínimo. La copia base y el resto de la cadena están disponibles. ¿Hasta dónde puede recuperarse usando esa copia?
 
-- a) Diferencial.
-- b) Completa.
-- c) Completa sintética.
-- d) Incremental.
+- a) Hasta cualquier instante del intervalo, igual que con una copia sin cambios de registro mínimo.
+- b) Hasta las 10:30, siempre que los cambios de registro mínimo hayan empezado después.
+- c) Solo hasta la hora en que se produjo el primer cambio de registro mínimo.
+- d) Hasta el final de esa copia del registro, aplicándola entera.
 
 **97.** ¿Qué vista PostgreSQL proporciona información sobre la actividad de las sesiones del servidor?
 

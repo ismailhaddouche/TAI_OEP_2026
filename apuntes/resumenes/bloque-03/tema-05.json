@@ -23,7 +23,7 @@
         {
           "title": "Web, interfaces y colecciones",
           "lines": [
-            "Servlet atiende peticiones; filtro intercepta la cadena; JSP genera vistas; Faces ofrece componentes de interfaz.",
+            "Servlet atiende peticiones; filtro intercepta; JSP y Faces generan interfaz. Parámetro repetido: getParameter devuelve el primer valor.",
             "Jakarta REST publica recursos HTTP; JavaFX y Swing se usan para escritorio.",
             "**Jakarta XML Binding (JAXB)**: XML↔objetos; **JSON-B**: JSON↔objetos. Jakarta REST: @Path, @GET, @POST; **Servlet**: doGet/doPost.",
             "**Java**: List (orden, duplicados), Set (sin duplicados), Map (claves únicas). ArrayList, HashSet, HashMap. Stream: filter/map/reduce."

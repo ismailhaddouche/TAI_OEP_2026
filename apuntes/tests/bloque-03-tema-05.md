@@ -256,7 +256,7 @@
 - c) `EntityManager`
 - d) `ServletContext`
 
-**37.** ¿Qué pareja representa las tecnologías ORM correspondientes a Java empresarial y .NET moderno, respectivamente?
+**37.** ¿Qué pareja identifica, respectivamente, la especificación de persistencia objeto–relacional de Java empresarial y un ORM de .NET moderno?
 
 - a) Jakarta Faces y SignalR.
 - b) Jakarta Persistence y Entity Framework Core.

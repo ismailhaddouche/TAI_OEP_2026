@@ -41,7 +41,7 @@
         {
           "title": "Otros motores",
           "lines": [
-            "**SQL Server**: copias completas, diferenciales y de log según modelo de recuperación.",
+            "**SQL Server**: SIMPLE carece de copias de log. BULK_LOGGED obliga a aplicar entera la copia de log si contiene cambios de registro mínimo.",
             "**MySQL**: una copia base y binlog permiten recuperar hasta un punto compatible.",
             "Comprueba coherencia, dependencias y retención antes de dar una copia por válida."
           ]

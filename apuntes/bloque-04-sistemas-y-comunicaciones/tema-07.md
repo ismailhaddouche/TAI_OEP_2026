@@ -337,7 +337,7 @@ NAT no equivale a firewall ni cifra.
 
 ### 5.1. Direccionamiento
 
-IPv6 (RFC 8200, sustituye RFC 2460): 128 bits, ocho grupos de 16 bits hexadecimales. Omitir ceros iniciales; `::` comprime una única secuencia de grupos nulos.
+El RFC 8200 especifica IPv6 y sustituye al RFC 2460. Una dirección IPv6 tiene 128 bits y se escribe como ocho grupos de 16 bits en hexadecimal. El RFC 4291 permite omitir ceros iniciales de cada grupo y usar `::` una sola vez. La representación canónica del RFC 5952 escribe las letras en minúscula y omite los ceros iniciales. Usa `::` para la secuencia más larga de al menos dos grupos nulos consecutivos. Si hay empate, comprime la primera secuencia.
 
 Ejemplo: `2001:0db8:0000:0000:0000:0000:0000:0025` se representa como `2001:db8::25`.
 
@@ -395,7 +395,7 @@ NDP (Neighbor Discovery Protocol): ICMPv6 para vecinos, routers, direcciones de 
 | Neighbor Advertisement | 136 | Anunciar información de vecino. |
 | Redirect | 137 | Indicar un siguiente salto mejor. |
 
-SLAAC: autoconfiguración con anuncios de router; DAD: detección de duplicados; DHCPv6: direcciones o parámetros. Puerta de enlace mediante Router Advertisement.
+SLAAC (Stateless Address Autoconfiguration) forma direcciones a partir de un prefijo apto para autoconfiguración que el router anuncia con el indicador A activado. DAD comprueba si una dirección unicast tentativa ya se usa en el enlace. DHCPv6 proporciona direcciones o parámetros. Para aprender un router por defecto mediante NDP, el host utiliza el campo `Router Lifetime` del anuncio. Un valor cero excluye al emisor como router por defecto, aunque el anuncio puede seguir proporcionando prefijos válidos.
 
 Identificador de interfaz: estable opaco, temporal de privacidad o EUI-64 modificado histórico (inserta ff:fe en MAC e invierte bit universal/local). No es obligatorio derivarlo de MAC.
 
@@ -509,7 +509,7 @@ La cabecera mide entre 20 y 60 octetos.
 | URG | Campo Urgent Pointer significativo. |
 | ECE / CWR | Señalización de congestión explícita (ECN). |
 
-MSS: cada extremo anuncia su límite; con MTU 1500, 1460 octetos en IPv4 y 1440 en IPv6. Opciones/extensiones reducen datos efectivos. Window Scale amplía ventana de recepción mediante factor negociado.
+La opción MSS anuncia el máximo de datos TCP que el receptor admite por segmento. Su cálculo parte de la MTU y descuenta las cabeceras fijas de IP y TCP. Con MTU de 1500 octetos, son 1460 octetos en IPv4 y 1440 en IPv6. Al enviar un segmento, las opciones o extensiones presentes reducen la carga útil efectiva (RFC 6691). Window Scale amplía ventana de recepción mediante factor negociado.
 
 ![Cabecera TCP mínima de 20 octetos, campos y tamaños proporcionales por palabra de 32 bits.](../../recursos/imagenes/tcp-cabecera-bits.svg)
 
@@ -687,6 +687,7 @@ RTP: multimedia con secuencia y marcas temporales, sin garantía de entrega. RTC
 - [RFC 4443: ICMPv6](https://www.rfc-editor.org/rfc/rfc4443).
 - [RFC 792: ICMP](https://www.rfc-editor.org/rfc/rfc792).
 - [RFC 768: UDP](https://www.rfc-editor.org/rfc/rfc768).
+- [RFC 6691: cálculo de MSS en TCP](https://www.rfc-editor.org/rfc/rfc6691).
 - [RFC 9293: TCP](https://www.rfc-editor.org/rfc/rfc9293).
 - [RFC 9000: QUIC](https://www.rfc-editor.org/rfc/rfc9000).
 - [RFC 4271: BGP-4](https://www.rfc-editor.org/rfc/rfc4271).

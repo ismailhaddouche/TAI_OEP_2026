@@ -24,7 +24,7 @@ El filtro descarta `A`, `distinct()` conserva la primera aparición de cada valo
 
 ## Pregunta 6 · C
 
-`getParameter("codigo")` obtiene un único valor de formulario como `String`. Los valores múltiples se consultan con `getParameterValues`, que devuelve un array. [Bloque III, tema 5, § 4.1](../../bloque-03-desarrollo-de-sistemas/tema-05.md#41-servlet-filtros-y-sesiones).
+El contenedor agrega ambos valores y coloca primero el de la consulta. `getParameter("codigo")` devuelve `"Q"` y `getParameterValues("codigo")` devuelve los dos valores en el orden `"Q"`, `"F"`. [Jakarta Servlet 6.0, § 3.1](https://jakarta.ee/specifications/servlet/6.0/jakarta-servlet-spec-6.0) · [Bloque III, tema 5, § 4.1](../../bloque-03-desarrollo-de-sistemas/tema-05.md#41-servlet-filtros-y-sesiones).
 
 ## Pregunta 7 · B
 

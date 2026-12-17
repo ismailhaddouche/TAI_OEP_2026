@@ -515,13 +515,16 @@ El contenedor puede atender peticiones concurrentes sobre la misma instancia; lo
 
 | Operación | Función |
 | --- | --- |
-| `getParameter()` / `getHeader()` | Lee parámetro / cabecera. |
+| `getParameter()` / `getParameterValues()` | Devuelve el primer valor del parámetro o el conjunto de sus valores como un array, respectivamente. |
+| `getHeader()` | Lee una cabecera HTTP por su nombre. |
 | `getSession()` | Obtiene o crea sesión; `getSession(false)` no la crea. |
 | `setAttribute()` | Almacena un atributo en el ámbito correspondiente. |
 | `RequestDispatcher.forward()` | Reenvío interno en servidor, sin nueva petición del navegador. |
 | `sendRedirect()` | Redirección del cliente; normalmente HTTP 302. |
 | `sendError()` | Respuesta de error. |
 | `addCookie()` | Añade una cookie de respuesta. |
+
+En Jakarta Servlet 6.0, los parámetros de la cadena de consulta preceden a los del cuerpo de un POST con `application/x-www-form-urlencoded`. Para un mismo nombre, `getParameter()` devuelve el primer valor de `getParameterValues()`. Los cuerpos JSON se leen como contenido de la petición.
 
 `ServletContext` representa la aplicación web y permite compartir información entre sus componentes. `ServletConfig` contiene la configuración de un Servlet concreto. `HttpSession` conserva atributos asociados a una sesión en el servidor; habitualmente el navegador envía la cookie `JSESSIONID` para identificarla. La cookie contiene el identificador de sesión, no necesariamente los datos almacenados en ella.
 
@@ -1130,7 +1133,7 @@ EF Core configura el mapeo por convenciones, anotaciones de datos y Fluent API. 
 | `OnDelete()` | Comportamiento ante eliminación. |
 | `IsConcurrencyToken()` / `[Timestamp]` | Control de concurrencia optimista. |
 
-Con un token de concurrencia como `rowversion` en SQL Server, EF Core incluye la versión original en la condición de actualización. Si la fila ha cambiado y el predicado no coincide, lanza `DbUpdateConcurrencyException`.
+En SQL Server, `rowversion` es un valor binario de 8 octetos generado a partir de un contador de la base de datos. Se renueva con cada actualización de la fila, incluso si se asignan los valores que ya tenía. Al guardar cambios, EF Core incluye el token original en la condición de actualización o borrado. Si la operación esperaba afectar a una fila y el predicado no encuentra ninguna, lanza `DbUpdateConcurrencyException`.
 
 Ejemplo de fragmento Fluent API dentro de `OnModelCreating()`, con `modelBuilder` y la clase `Alumno` disponibles:
 
@@ -1323,6 +1326,7 @@ Las tecnologías ORM correspondientes son Jakarta Persistence y Entity Framework
 - [Eclipse Foundation — Jakarta Batch, API de procesamiento por bloques](https://jakarta.ee/specifications/platform/10/apidocs/jakarta/batch/api/chunk/package-summary).
 - [GraalVM — Native Image](https://www.graalvm.org/jdk21/reference-manual/native-image/).
 - [Eclipse Foundation: Jakarta Persistence 3.1](https://jakarta.ee/specifications/persistence/3.1/).
+- [Eclipse Foundation: Jakarta Servlet 6.0, parámetros de petición](https://jakarta.ee/specifications/servlet/6.0/jakarta-servlet-spec-6.0).
 - [Eclipse Foundation: Jakarta Enterprise Beans 4.0](https://jakarta.ee/specifications/enterprise-beans/4.0/).
 - [Eclipse Foundation: especificación Jakarta Persistence 3.1](https://jakarta.ee/specifications/persistence/3.1/jakarta-persistence-spec-3.1).
 - [MicroProfile 7.1](https://microprofile.io/releases/7-1/).
@@ -1337,6 +1341,7 @@ Las tecnologías ORM correspondientes son Jakarta Persistence y Entity Framework
 - [Microsoft Learn: ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/).
 - [Microsoft Learn: enrutamiento de ASP.NET Core](https://learn.microsoft.com/aspnet/core/fundamentals/routing).
 - [Microsoft Learn: concurrencia optimista en EF Core](https://learn.microsoft.com/ef/core/saving/concurrency).
+- [Microsoft Learn: tipo rowversion en SQL Server](https://learn.microsoft.com/en-us/sql/t-sql/data-types/rowversion-transact-sql).
 - [Microsoft Learn: consultas SQL en EF Core](https://learn.microsoft.com/ef/core/querying/sql-queries).
 - [Dapper: documentación](https://github.com/DapperLib/Dapper).
 - [Microsoft Learn: inyección de dependencias en .NET](https://learn.microsoft.com/en-us/dotnet/core/extensions/dependency-injection).

@@ -429,8 +429,8 @@
     },
     {
       "id": 86,
-      "front": "Publicación oficial en la que aparecen las sentencias del Tribunal Constitucional junto con los votos particulares, si los hubiera.",
-      "back": "BOE"
+      "front": "Plazo máximo del artículo 77 LOTC para ratificar o levantar la suspensión de una disposición autonómica sin fuerza de ley impugnada por el Gobierno, si el Tribunal Constitucional aún no ha dictado sentencia.",
+      "back": "Cinco meses"
     },
     {
       "id": 87,

@@ -139,8 +139,8 @@
     },
     {
       "id": 28,
-      "front": "Extensión habitual de los archivos que contienen el registro de transacciones de Microsoft SQL Server.",
-      "back": "LDF"
+      "front": "Modelo de recuperación de SQL Server en el que una copia del registro que contiene cambios de registro mínimo solo puede restaurarse completa, sin detenerse en un instante de su intervalo.",
+      "back": "BULK_LOGGED"
     },
     {
       "id": 29,

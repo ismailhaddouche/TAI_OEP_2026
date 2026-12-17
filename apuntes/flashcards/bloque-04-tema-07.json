@@ -49,7 +49,7 @@
     },
     {
       "id": 10,
-      "front": "Unidad de datos del protocolo TCP que contiene una cabecera de transporte y los datos de aplicación correspondientes.",
+      "front": "Unidad de datos de TCP formada por una cabecera de transporte y, cuando procede, una carga útil.",
       "back": "Segmento"
     },
     {
@@ -249,8 +249,8 @@
     },
     {
       "id": 50,
-      "front": "Regla de escritura abreviada IPv6 que permite omitir una única secuencia contigua de grupos de ceros mediante dos caracteres de dos puntos consecutivos.",
-      "back": "Compresión de ceros (::)"
+      "front": "Forma canónica según el RFC 5952 de la dirección IPv6 2001:0DB8:0000:0000:000F:0000:0000:0020.",
+      "back": "2001:db8::f:0:0:20"
     },
     {
       "id": 51,

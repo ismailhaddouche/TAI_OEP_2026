@@ -368,7 +368,7 @@ En ONC RPC, `rpcbind` asocia números de programa y versión con direcciones de 
 
 ## Pregunta 92 · A
 
-Las direcciones IPv6 tienen 128 bits. En la notación hexadecimal expandida se representan como ocho grupos de 16 bits. [RFC 4291](https://www.rfc-editor.org/rfc/rfc4291.html) · [Bloque IV, tema 7, § 5.1](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#51-direccionamiento).
+Las dos secuencias de ceros tienen la misma longitud. Se comprime la primera, se omiten los ceros iniciales y las letras se escriben en minúscula. [RFC 5952, apartado 4](https://www.rfc-editor.org/rfc/rfc5952.html#section-4) · [Bloque IV, tema 7, § 5.1](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#51-direccionamiento).
 
 ## Pregunta 93 · B
 
@@ -380,7 +380,7 @@ QUIC funciona sobre UDP y multiplexa flujos con entrega fiable. Integra el estab
 
 ## Pregunta 95 · D
 
-SLAAC (Stateless Address Autoconfiguration) forma direcciones IPv6 a partir de prefijos aptos para autoconfiguración anunciados por routers. El host combina el prefijo con un identificador de interfaz. [RFC 4862](https://www.rfc-editor.org/rfc/rfc4862.html) · [Bloque IV, tema 7, § 5.3](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#53-neighbor-discovery-y-configuración).
+El indicador A permite usar el prefijo anunciado para SLAAC. Un `Router Lifetime` de cero excluye al emisor como router por defecto y es independiente de la validez del prefijo. [RFC 4861, apartado 4.2](https://www.rfc-editor.org/rfc/rfc4861.html#section-4.2) · [RFC 4862, apartado 5.5.3](https://www.rfc-editor.org/rfc/rfc4862.html#section-5.5.3) · [Bloque IV, tema 7, § 5.3](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#53-neighbor-discovery-y-configuración).
 
 ## Pregunta 96 · C
 

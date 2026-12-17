@@ -264,8 +264,8 @@
     },
     {
       "id": 53,
-      "front": "Método de HttpServlet que normalmente se invoca para procesar peticiones HTTP GET.",
-      "back": "doGet()"
+      "front": "Método de ServletRequest que devuelve todos los valores de un parámetro de petición con un nombre determinado en un array de cadenas.",
+      "back": "getParameterValues()"
     },
     {
       "id": 54,

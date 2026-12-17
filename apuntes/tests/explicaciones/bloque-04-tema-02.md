@@ -384,7 +384,7 @@ FSLogix puede guardar el perfil de usuario en un contenedor VHD o VHDX alojado e
 
 ## Pregunta 96 · D
 
-En una cadena incremental tradicional, cada copia guarda solo lo que cambió desde la copia de referencia inmediatamente anterior. Para reconstruir el punto se aplica la base y los incrementos necesarios. [Bloque IV, tema 2, § 4.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#41-objetivos-y-tipos-de-copia).
+En `BULK_LOGGED`, basta con que una copia del registro contenga cambios de registro mínimo para que no se pueda detener la restauración dentro de esa copia. Puede recuperarse hasta su final aplicándola completa. [Microsoft Learn, restauración y recuperación en SQL Server](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/restore-and-recovery-overview-sql-server) · [Bloque IV, tema 2, § 6.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#63-mysql-mariadb-y-sql-server).
 
 ## Pregunta 97 · B
 

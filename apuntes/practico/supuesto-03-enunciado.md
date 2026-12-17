@@ -14,7 +14,7 @@ El exportador genera un fichero de 256 registros consecutivos de 32 bytes, sin c
 
 Cada solicitud tiene una clave primaria `id` y una clave foránea obligatoria `unidad_id` que referencia `unidad.id`. Los importes son enteros en euros. La unidad 1 tiene las solicitudes abiertas 101 (20 €) y 102 (30 €), y la cerrada 103 (20 €). La unidad 2 tiene la abierta 104 (40 €) y la cerrada 105 (10 €). L2 usa estos cinco registros en memoria.
 
-El contenedor registra el contrato de cálculo con ciclo de vida por petición y configura `AyudasContext` para SQL Server. En E2 se usa un contexto nuevo con seguimiento predeterminado. La propiedad `Version` es un token de concurrencia mapeado a `rowversion`. Si otra sesión modifica la fila después de la lectura, SQL Server cambia ese valor y EF Core conserva el original. En R1 la petición supera los controles de acceso al recurso y el servicio devuelve `null` si la solicitud no existe. R2 delega la validación del importe y el control sobre la solicitud concreta.
+El contenedor registra el contrato de cálculo con ciclo de vida por petición y configura `AyudasContext` para SQL Server. En E2 se usa un contexto nuevo con seguimiento predeterminado. La propiedad `Version` es un token de concurrencia mapeado a `rowversion`. En R1 la petición supera los controles de acceso al recurso y el servicio devuelve `null` si la solicitud no existe. R2 delega la validación del importe y el control sobre la solicitud concreta.
 
 ## 2. Cuestionario
 
@@ -158,14 +158,14 @@ await db.SaveChangesAsync();
 
 ### 2.14. Pregunta 14
 
-Si otra sesión actualiza la fila de E2 tras la lectura y modifica su rowversion, ¿qué excepción debe gestionar la aplicación si la actualización no afecta a ninguna fila por el token de concurrencia?
+Después de la lectura de E2 y antes de guardar, otra sesión ejecuta y confirma un `UPDATE` sobre la fila 101 que le asigna el mismo importe que ya tenía. ¿Qué sucede cuando E2 guarda sus cambios?
 
 Usa el fragmento E2 de la pregunta 13.
 
-- A) `NullReferenceException`.
-- B) `FormatException`.
-- C) `DbUpdateConcurrencyException`.
-- D) `IndexOutOfRangeException`.
+- A) Guarda correctamente porque SQL Server conserva la versión cuando se asigna el mismo valor.
+- B) Guarda correctamente porque EF Core vuelve a leer la última versión antes de actualizar la fila.
+- C) Lanza `DbUpdateConcurrencyException` porque la versión original ya no coincide.
+- D) Omite la actualización como innecesaria porque el importe anterior se mantuvo.
 
 ### 2.15. Pregunta 15
 

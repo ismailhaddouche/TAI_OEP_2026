@@ -416,7 +416,7 @@ La docencia, la investigación jurídica y la creación literaria, artística, c
 | Salas Primera y Segunda | 6 magistrados cada una; presididas por presidente y vicepresidente, respectivamente. | Amparo y demás asuntos atribuidos por los arts. 10–11 LOTC. |
 | Secciones | 3 magistrados cada una; cuatro secciones ordinarias. | Despacho ordinario, admisión o inadmisión y resolución de amparos en supuestos legalmente previstos. |
 
-Presidencia y vicepresidencia: elección por el Pleno durante **3 años**, con una reelección posible. Votación secreta: mayoría absoluta en primera votación; mayor número de votos en segunda. El presidente es nombrado por el Rey (art. 9 LOTC).
+Presidencia y vicepresidencia: elección por el Pleno durante **3 años**, con una reelección posible. La votación es secreta. Se exige mayoría absoluta en la primera votación. En la segunda se elige a quien obtiene más votos. Si hay empate, se celebra una última votación. Si persiste, prevalece la antigüedad en el cargo de magistrado y, a igual antigüedad, la edad. El Rey nombra al presidente (art. 9 LOTC).
 
 | Órgano | Cuórum | Con composición completa |
 | --- | --- | ---: |
@@ -446,7 +446,7 @@ Los acuerdos se adoptan por mayoría de los participantes salvo regla especial; 
 | Elemento | Recurso de inconstitucionalidad | Cuestión de inconstitucionalidad |
 | --- | --- | --- |
 | Naturaleza | Se impugna directamente una ley, sin necesidad de un proceso judicial previo. | Surge en un proceso judicial cuando el juez duda de la constitucionalidad de una ley necesaria para resolverlo. |
-| Legitimación | Presidente del Gobierno, Defensor del Pueblo, 50 diputados, 50 senadores y ejecutivos colegiados y asambleas autonómicas en los términos del art. 32 LOTC. | Juez o tribunal, de oficio o a instancia de parte; las partes no la plantean directamente ante TC. |
+| Legitimación | Presidente del Gobierno, Defensor del Pueblo, 50 diputados, 50 senadores y, frente a normas estatales con fuerza de ley que puedan afectar a su ámbito de autonomía, los ejecutivos colegiados y las asambleas de las comunidades autónomas, previo acuerdo (art. 32 LOTC). | Juez o tribunal, de oficio o a instancia de parte; las partes no la plantean directamente ante TC. |
 | Legitimación autonómica | Contra leyes y actos estatales con fuerza de ley que puedan afectar al propio ámbito de autonomía. | No aplicable. |
 | Plazo | 3 meses desde publicación; excepcionalmente 9 meses para presidente del Gobierno y ejecutivos autonómicos si cumplen requisitos de negociación bilateral y publicidad (33.2 LOTC). | Terminado el procedimiento judicial y antes de dictar la resolución correspondiente. |
 | Requisito | Identificar norma y preceptos constitucionales infringidos. | La norma debe aplicarse al caso y de su validez debe depender la resolución judicial. |
@@ -493,7 +493,7 @@ Los amparos electorales tienen plazos especiales regulados en la LOREG.
 | Conflicto positivo de competencia (62–66 LOTC) | Gobierno o ejecutivo autonómico considera invadido su ámbito competencial. | 2 meses desde publicación o comunicación. El Gobierno puede acudir directamente al TC o requerir antes al otro ente; el ejecutivo autonómico debe requerirlo. Respuesta en 1 mes; tras rechazo o silencio, otro mes para acudir al TC. |
 | Conflicto negativo (68–71 LOTC) | Ninguna de las Administraciones acepta ser competente. Puede promoverlo la persona interesada (68) o el Gobierno en el supuesto del art. 71. | A instancia de particular: segunda Administración, 1 mes para asumir o rechazar; tras negativa o falta de aceptación, 1 mes para acudir al TC. |
 | Conflicto de atribuciones (73–75 LOTC) | Gobierno, Congreso, Senado o CGPJ estima que otro órgano ha asumido sus atribuciones. | 1 mes desde conocimiento para pedir revocación; 1 mes para rectificar; tras negativa o silencio, 1 mes para acudir al TC. |
-| Impugnación autonómica (161.2 CE; 76–77 LOTC) | Gobierno impugna disposiciones sin fuerza de ley o resoluciones de órganos autonómicos. | 2 meses desde publicación o conocimiento. Suspensión y decisión del TC en máximo 5 meses. |
+| Impugnación autonómica (161.2 CE; 76–77 LOTC) | Gobierno impugna disposiciones sin fuerza de ley o resoluciones de órganos autonómicos. | 2 meses desde la publicación o, a falta de esta, desde que el Gobierno conoce el acto. Comunicada la impugnación por el TC, se suspende la disposición o resolución. El TC dispone de 5 meses como máximo para ratificar o levantar la suspensión, salvo que dicte sentencia antes. |
 
 En el conflicto positivo, el fallo atribuye la competencia y puede anular la actuación controvertida (66 LOTC). Cuando el Gobierno invoca el artículo 161.2 CE para impugnar leyes autonómicas, también se produce la suspensión prevista en el art. 30 LOTC. El Tribunal debe ratificarla o levantarla en un máximo de cinco meses.
 

@@ -641,12 +641,12 @@
 - c) 111.
 - d) 135.
 
-**92.** ¿Cuántos bits contiene una dirección IPv6?
+**92.** Según la representación canónica del RFC 5952, ¿cómo debe abreviarse `2001:0DB8:0000:0000:00AA:0000:0000:0001`?
 
-- a) 128.
-- b) 32.
-- c) 64.
-- d) 48.
+- a) `2001:db8::aa:0:0:1`
+- b) `2001:db8:0:0:aa::1`
+- c) `2001:0db8::00aa:0:0:1`
+- d) `2001:DB8::AA:0:0:1`
 
 **93.** ¿Qué mecanismo histórico encapsula IPv6 en UDP sobre IPv4 para atravesar determinados NAT?
 
@@ -662,12 +662,12 @@
 - c) SCTP clásico.
 - d) QUIC.
 
-**95.** ¿Qué mecanismo permite configurar direcciones IPv6 autónomamente a partir de información anunciada por routers?
+**95.** Un host IPv6 recibe un Router Advertisement con un prefijo /64 apto para SLAAC, indicador A activo y tiempos de vida del prefijo positivos. El campo `Router Lifetime` vale cero. ¿Qué puede hacer el host a partir de ese anuncio?
 
-- a) DHCPv4.
-- b) ARP.
-- c) NAT64.
-- d) SLAAC.
+- a) Usar el emisor como router por defecto y descartar el prefijo para SLAAC.
+- b) Usar el emisor como router por defecto y formar una dirección mediante SLAAC.
+- c) Descartar tanto el prefijo para SLAAC como al emisor como router por defecto.
+- d) Formar una dirección mediante SLAAC sin usar al emisor como router por defecto.
 
 **96.** ¿Qué campo de Ethernet II identifica el protocolo encapsulado?
 

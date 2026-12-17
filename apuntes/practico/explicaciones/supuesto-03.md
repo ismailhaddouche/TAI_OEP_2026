@@ -56,7 +56,7 @@ La entidad leída está en seguimiento. Al detectar el nuevo importe, `SaveChang
 
 ## Pregunta 14 · C
 
-La actualización incluye la versión original en su condición. Al cambiar `rowversion` en la base, la condición no encuentra la fila y EF Core lanza `DbUpdateConcurrencyException`. [Bloque III, tema 5, § 8.3](../../bloque-03-desarrollo-de-sistemas/tema-05.md#83-entidades-configuración-y-relaciones).
+El `UPDATE` de la otra sesión cambia `rowversion` aunque conserve el importe. E2 intenta guardar con el token que leyó originalmente, por lo que su actualización afecta a cero filas y EF Core lanza `DbUpdateConcurrencyException`. [Bloque III, tema 5, § 8.3](../../bloque-03-desarrollo-de-sistemas/tema-05.md#83-entidades-configuración-y-relaciones).
 
 ## Pregunta 15 · D
 

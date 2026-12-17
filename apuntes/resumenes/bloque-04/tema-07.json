@@ -101,7 +101,7 @@
           "title": "IPv6 y multicast",
           "lines": [
             "**RA** anuncia prefijos y routers; SLAAC permite autoconfiguración.",
-            "DHCPv6 <u>no sustituye al RA para determinar el router por defecto</u>.",
+            "**RA**: Router Lifetime = 0 excluye al emisor como router por defecto. El indicador A permite SLAAC con un prefijo válido.",
             "**IGMP** gestiona membresía multicast IPv4; MLD es el equivalente funcional en IPv6."
           ]
         },

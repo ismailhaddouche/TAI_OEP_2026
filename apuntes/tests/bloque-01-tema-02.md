@@ -347,7 +347,7 @@
 - c) Simple del Congreso en votación final sobre el conjunto.
 - d) Absoluta del Congreso en votación final sobre el conjunto.
 
-**50.** Cuando el Gobierno impugna una disposición autonómica al amparo del artículo 161.2 CE, el Tribunal Constitucional debe ratificar o levantar su suspensión en un máximo de:
+**50.** El Tribunal Constitucional comunica la impugnación del Gobierno contra una disposición autonómica sin fuerza de ley. Si todavía no ha dictado sentencia, ¿en qué plazo máximo debe decidir si mantiene o levanta la suspensión, según la LOTC?
 
 - a) Cinco meses.
 - b) Un año.
