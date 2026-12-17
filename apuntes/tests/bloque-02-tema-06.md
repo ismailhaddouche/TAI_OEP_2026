@@ -279,19 +279,19 @@
 - c) 80 %.
 - d) 60 %.
 
-**40.** ¿Qué modalidad OLAP almacena los datos y agregaciones en estructuras multidimensionales?
+**40.** En Analysis Services, una partición guarda tanto una copia de los datos de detalle como sus agregaciones en el almacenamiento multidimensional. ¿Qué modo usa?
 
-- a) OLTP.
+- a) ROLAP.
 - b) MOLAP.
 - c) HOLAP.
-- d) ROLAP.
+- d) WOLAP.
 
-**41.** Antes de evaluar un clasificador, se estandarizan las variables con la media y la desviación calculadas sobre los conjuntos de entrenamiento y prueba juntos. ¿Qué problema introduce esa decisión?
+**41.** Tras una reorganización, un modelo que estima tiempos de tramitación observa expedientes con la misma distribución de características que antes. Sin embargo, para expedientes de iguales características, los tiempos reales son sistemáticamente menores. ¿Qué fenómeno describe el cambio?
 
-- a) Desequilibrio de clases.
-- b) Deriva de datos.
-- c) Fuga de datos.
-- d) Sesgo de muestreo.
+- a) Fuga de datos durante la evaluación.
+- b) Deriva de la distribución de las variables de entrada.
+- c) Deriva de concepto.
+- d) Sobreajuste al conjunto de entrenamiento.
 
 **42.** Se plantea cuantizar un modelo de 16 a 8 bits por parámetro. ¿Qué cambio es razonable esperar?
 
@@ -399,12 +399,12 @@
 - c) Proporcionar instrucciones de proyecto a los agentes que trabajan sobre él.
 - d) Definir la topología de una base de datos distribuida.
 
-**57.** ¿Qué modalidad OLAP utiliza almacenamiento relacional para datos y agregaciones?
+**57.** Una partición de Analysis Services consulta el detalle en la base de datos relacional y también guarda allí las agregaciones que materializa. ¿Qué modo de almacenamiento utiliza?
 
 - a) HOLAP.
 - b) ROLAP.
 - c) MOLAP.
-- d) OLTP como modalidad de almacenamiento OLAP.
+- d) WOLAP.
 
 **58.** Para convertir los logits de los tokens en una distribución de probabilidad normalizada sobre todo el vocabulario, se utiliza:
 
@@ -434,12 +434,12 @@
 - c) Slice y pivot.
 - d) Roll-up y dice.
 
-**62.** En el muestreo de un modelo de lenguaje, ¿qué efecto tiene reducir la temperatura manteniendo las mismas puntuaciones de entrada?
+**62.** Durante el muestreo, el modelo asigna puntuaciones fijas y un único token tiene la puntuación máxima. Sin aplicar otros filtros, ¿qué ocurre al reducir la temperatura de un valor positivo a otro menor?
 
-- a) Conserva las probabilidades de los tokens y modifica los pesos del modelo.
-- b) Provoca que los tokens con peor puntuación ganen probabilidad frente a los mejores.
-- c) Aumenta la concentración de probabilidad en los tokens con mayor puntuación.
-- d) Amplía el número de tokens que el modelo puede retener en la ventana de contexto.
+- a) Se igualan las probabilidades de los tokens candidatos.
+- b) Baja la probabilidad del token mejor puntuado.
+- c) Sube la probabilidad del token mejor puntuado.
+- d) El token mejor puntuado mantiene su probabilidad.
 
 **63.** Al diseñar una tabla de hechos, ¿qué decisión NO fija su granularidad?
 

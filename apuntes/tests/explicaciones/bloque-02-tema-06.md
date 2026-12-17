@@ -160,11 +160,11 @@ La exactitud cuenta todos los aciertos, positivos y negativos, entre todos los c
 
 ## Pregunta 40 · B
 
-MOLAP utiliza un almacenamiento multidimensional para los datos y las agregaciones del análisis. Las consultas operan sobre esa organización. [Bloque II, tema 6, § 11.2](../../bloque-02-tecnologia-basica/tema-06.md#112-modalidades).
+MOLAP almacena las agregaciones y una copia de los datos de detalle en la estructura multidimensional. Con HOLAP, los datos de detalle permanecen en la base relacional. [Microsoft Learn, modos de almacenamiento](https://learn.microsoft.com/es-es/analysis-services/multidimensional-models-olap-logical-cube-objects/partitions-partition-storage-modes-and-processing) · [Bloque II, tema 6, § 11.2](../../bloque-02-tecnologia-basica/tema-06.md#112-modalidades).
 
 ## Pregunta 41 · C
 
-El preprocesamiento incorpora al ajuste información del conjunto reservado para la prueba. Para mantener la evaluación independiente, se calculan los parámetros con el conjunto de entrenamiento y se reutilizan al transformar el de prueba. [scikit-learn, fuga de datos](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage) [Bloque II, tema 6, § 2.3](../../bloque-02-tecnologia-basica/tema-06.md#23-ciclo-de-vida-y-evaluación).
+La relación entre las características de los expedientes y su duración ha cambiado, aunque se mantenga la distribución de las entradas. Ese cambio es deriva de concepto. [IBM, monitorización de modelos](https://www.ibm.com/think/insights/monitoring-machine-learning) · [Bloque II, tema 6, § 2.3](../../bloque-02-tecnologia-basica/tema-06.md#23-ciclo-de-vida-y-evaluación).
 
 ## Pregunta 42 · C
 
@@ -228,7 +228,7 @@ El archivo `AGENTS.md` comunica a los agentes las convenciones del repositorio y
 
 ## Pregunta 57 · B
 
-ROLAP representa los datos y las agregaciones en estructuras relacionales. La consulta puede usar tablas de hechos y dimensiones. [Bloque II, tema 6, § 11.2](../../bloque-02-tecnologia-basica/tema-06.md#112-modalidades).
+En ROLAP, el detalle se consulta en el origen relacional y las agregaciones materializadas también tienen almacenamiento relacional. HOLAP almacena sus agregaciones en una estructura multidimensional. [Microsoft Learn, modos de almacenamiento](https://learn.microsoft.com/es-es/analysis-services/multidimensional-models-olap-logical-cube-objects/partitions-partition-storage-modes-and-processing) · [Bloque II, tema 6, § 11.2](../../bloque-02-tecnologia-basica/tema-06.md#112-modalidades).
 
 ## Pregunta 58 · A
 
@@ -248,7 +248,7 @@ Roll-up agrega los meses a un nivel superior de la jerarquía temporal. Dice res
 
 ## Pregunta 62 · C
 
-Reducir la temperatura amplifica las diferencias entre puntuaciones antes de normalizarlas. Los tokens mejor puntuados concentran una proporción mayor de la probabilidad. [Bloque II, tema 6, § 4.3](../../bloque-02-tecnologia-basica/tema-06.md#43-contexto-memoria-y-generación).
+Al dividir las puntuaciones por una temperatura positiva menor, se amplía la ventaja del máximo sobre las demás puntuaciones. Tras aplicar softmax, aumenta la probabilidad del token mejor puntuado. [Hugging Face, temperatura en generación](https://huggingface.co/docs/transformers/internal/generation_utils#transformers.TemperatureLogitsWarper) · [Bloque II, tema 6, § 4.3](../../bloque-02-tecnologia-basica/tema-06.md#43-contexto-memoria-y-generación).
 
 ## Pregunta 63 · C
 

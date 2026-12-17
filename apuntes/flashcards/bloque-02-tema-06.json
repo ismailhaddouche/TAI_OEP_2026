@@ -309,12 +309,12 @@
     },
     {
       "id": 62,
-      "front": "Parámetro de generación que modifica la distribución de probabilidades de los tokens y permite controlar la diversidad del texto producido.",
+      "front": "Parámetro positivo por el que se dividen los logits antes de aplicar softmax para modificar la concentración de las probabilidades de muestreo.",
       "back": "Temperatura"
     },
     {
       "id": 63,
-      "front": "Método de muestreo que restringe la selección a un conjunto mínimo de tokens cuya probabilidad acumulada alcanza un umbral.",
+      "front": "Filtro de muestreo que conserva los tokens más probables, en orden decreciente, hasta alcanzar un umbral de probabilidad acumulada.",
       "back": "Top-p"
     },
     {
@@ -484,12 +484,12 @@
     },
     {
       "id": 97,
-      "front": "Modalidad OLAP que almacena datos analíticos en estructuras multidimensionales especializadas.",
+      "front": "Modalidad de almacenamiento OLAP que guarda el detalle y las agregaciones en estructuras multidimensionales.",
       "back": "MOLAP"
     },
     {
       "id": 98,
-      "front": "Modalidad OLAP que utiliza tablas y mecanismos de consulta de gestores de bases de datos relacionales.",
+      "front": "Modalidad de almacenamiento OLAP que consulta el detalle en la base relacional y mantiene allí las agregaciones que materializa.",
       "back": "ROLAP"
     },
     {

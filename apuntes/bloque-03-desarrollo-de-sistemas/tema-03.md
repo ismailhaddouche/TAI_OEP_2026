@@ -867,7 +867,9 @@ ORDER BY id_curso;
 
 WHERE elimina filas antes de agrupar; HAVING elimina grupos. La regla portable es seleccionar columnas agrupadas o expresiones agregadas. Algunos gestores admiten otras columnas si existe dependencia funcional demostrable.
 
-Si WHERE nota >= 7 se aplicara antes, C2 conservaría una sola fila y no superaría HAVING. No debe utilizarse WHERE COUNT(*) >= 2 para filtrar agregados del mismo nivel.
+Si WHERE nota >= 7 se aplicara antes, C2 conservaría una sola fila y no superaría HAVING. Para filtrar grupos por agregados del mismo nivel se utiliza `HAVING`.
+
+`GROUPING SETS` calcula agregados para varios conjuntos de agrupación en una consulta. `ROLLUP(mes, unidad_id)` agrupa por mes y unidad, por mes y por el conjunto vacío, que da el total general. El orden de las columnas determina los subtotales. `CUBE` añade todas las combinaciones, incluido en este ejemplo el subtotal por unidad. El soporte varía entre gestores.
 
 ### 5.3. Agrupar incluyendo filas sin correspondencia
 
@@ -909,8 +911,6 @@ ORDER BY id_alumno;
 ```
 
 Resultado: A1. UNION daría A1, A2 y A3; UNION ALL devolvería cuatro filas, dos de ellas A1. MINUS en Oracle (EXCEPT en otros dialectos), con C1 como primera consulta y C2 como segunda, devolvería A2.
-
-GROUPING SETS, ROLLUP y CUBE permiten obtener varios niveles de agregación en una consulta. ROLLUP calcula subtotales jerárquicos; CUBE genera combinaciones de dimensiones. El soporte varía entre motores.
 
 ## 6. Subconsultas, CTE y funciones de ventana
 

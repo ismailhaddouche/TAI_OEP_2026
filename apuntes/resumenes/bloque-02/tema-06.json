@@ -43,7 +43,7 @@
             "Token no siempre es palabra. Los modelos autorregresivos predicen el siguiente token según el contexto.",
             "Greedy elige el más probable; muestreo introduce variabilidad.",
             "Cuantizar reduce precisión numérica y memoria; <u>no garantiza la misma calidad</u>.",
-            "**Embedding**: vector numérico de significado o rasgos. Temperatura alta aumenta diversidad; ventana de contexto limita la entrada procesable."
+            "**Embedding**: vector de rasgos. Temperatura baja concentra el muestreo. La ventana limita los tokens procesables conjuntamente."
           ]
         },
         {
@@ -62,7 +62,7 @@
         {
           "title": "Riesgos y controles",
           "lines": [
-            "Sesgo, alucinaciones, fuga de datos, deriva y respuestas inseguras.",
+            "Sesgo, alucinaciones y fuga de datos. **Deriva de datos**: cambian las entradas. **De concepto**: cambia su relación con el objetivo.",
             "Validar con datos representativos, vigilar deriva y revisar decisiones sensibles.",
             "Minimizar datos y permisos; un texto recuperado no autoriza acciones."
           ]
@@ -97,7 +97,7 @@
           "lines": [
             "**OLTP**: operaciones breves y concurrentes; **OLAP**: consultas y agregaciones históricas.",
             "**Roll-up** agrega; drill-down baja al detalle. Slice fija un valor; dice toma un subconjunto.",
-            "**ROLAP**: relacional; **MOLAP**: multidimensional; **HOLAP**: híbrido.",
+            "**ROLAP**: relacional. **MOLAP**: multidimensional. **HOLAP**: detalle relacional y agregados multidimensionales.",
             "**Pivot**: gira ejes; **drill-through**: consulta detalle subyacente. MDX: multidimensional; **DAX**: expresiones analíticas en modelos tabulares."
           ]
         },

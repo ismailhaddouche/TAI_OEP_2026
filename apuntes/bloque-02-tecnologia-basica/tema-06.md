@@ -85,7 +85,9 @@ Ciclo de vida: definición de finalidad → preparación de datos → entrenamie
 
 Preparación de datos: limpieza, tratamiento de ausencias, codificación de categorías y escalado. Normalización min-max: lleva valores a un intervalo; estandarización: resta media y divide por desviación típica. Ajustar transformaciones con datos de entrenamiento.
 
-Sobreajuste (overfitting): buen resultado en entrenamiento y mala generalización. La regularización limita la complejidad mediante restricciones o penalizaciones; la validación cruzada ayuda a detectar el sobreajuste. Infraajuste (underfitting): modelo insuficiente incluso en entrenamiento. Deriva (drift): cambio en datos o relaciones con el objetivo tras el despliegue.
+Sobreajuste (overfitting): buen resultado en entrenamiento y mala generalización. La regularización limita la complejidad mediante restricciones o penalizaciones; la validación cruzada ayuda a detectar el sobreajuste. Infraajuste (underfitting): modelo insuficiente incluso en entrenamiento.
+
+La <u>deriva de datos</u> (data drift) ocurre cuando cambia la distribución de las variables de entrada. En la <u>deriva de concepto</u> (concept drift) cambia la relación entre las entradas y el resultado que se quiere predecir. Por ejemplo, con expedientes de características similares, una reorganización puede cambiar la duración habitual de su tramitación.
 
 La <u>fuga de datos</u> (data leakage) aparece cuando el ajuste aprovecha información que debería quedar fuera. Puede ocurrir si se emplea como entrada un dato posterior al resultado que se quiere predecir o si se calculan parámetros de preprocesamiento con el conjunto de prueba. Por ejemplo, al estandarizar variables se calculan la media y la desviación típica solo en entrenamiento y se aplican esos mismos valores a validación y prueba.
 
@@ -197,9 +199,9 @@ Ejemplo: ventana conjunta de 8 192 tokens; instrucciones 500, historial 2 000, d
 | Parámetro | Efecto |
 | --- | --- |
 | Decodificación voraz (greedy) | Selecciona el token de mayor probabilidad. |
-| Temperatura | Baja: favorece opciones más probables; alta: aumenta diversidad. |
+| Temperatura | En el muestreo, divide los logits por un factor positivo antes de aplicar softmax. Al reducirlo, aumenta la probabilidad del token mejor puntuado si hay un máximo único. |
 | Top-k | Restringe a los k tokens más probables. |
-| Top-p | Restringe al conjunto mínimo de tokens con probabilidad acumulada suficiente. |
+| Top-p | Conserva los tokens en orden de probabilidad decreciente hasta alcanzar el umbral acumulado. |
 | Límite de salida | Restringe tokens generados. |
 | Secuencia de parada | Finaliza al aparecer una secuencia definida, si se admite. |
 
@@ -632,9 +634,9 @@ El cubo OLAP representa medidas en función de dimensiones y jerarquías (año, 
 
 | Modalidad | Significado y característica |
 | --- | --- |
-| MOLAP (Multidimensional OLAP) | Estructuras multidimensionales. |
-| ROLAP (Relational OLAP) | Almacenamiento relacional. |
-| HOLAP (Hybrid OLAP) | Combina relacional y multidimensional. |
+| MOLAP (Multidimensional OLAP) | Copia del detalle y agregaciones en estructuras multidimensionales. |
+| ROLAP (Relational OLAP) | Datos de detalle y, si se materializan, agregaciones en estructuras relacionales. |
+| HOLAP (Hybrid OLAP) | Combina ambos almacenamientos. En Analysis Services, conserva el detalle en el origen relacional y las agregaciones en estructuras multidimensionales. |
 | WOLAP (Web OLAP) | Acceso mediante tecnologías web. |
 | RTOLAP (Real-Time OLAP) | Análisis con datos actualizados en tiempo real. |
 | SOLAP (Spatial OLAP) | Análisis multidimensional de datos espaciales. |
@@ -721,6 +723,7 @@ MDX (Multidimensional Expressions): consultas a modelos multidimensionales. DAX:
 - [Google for Developers — Fundamentos de aprendizaje automático](https://developers.google.com/machine-learning/crash-course/).
 - [scikit-learn — Guía de usuario](https://scikit-learn.org/stable/user_guide.html).
 - [scikit-learn — Prevención de fugas de datos](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage).
+- [IBM — Deriva de datos y de concepto en la monitorización de modelos](https://www.ibm.com/think/insights/monitoring-machine-learning).
 - [IBM — Almacenes de datos](https://www.ibm.com/es-es/think/topics/data-warehouse).
 - [IBM — Procesamiento OLAP](https://www.ibm.com/es-es/think/topics/olap).
 - [Apache Hadoop — Configuración de clúster](https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-common/ClusterSetup.html).

@@ -10,7 +10,7 @@ Un organismo de la Administración General del Estado proyecta incorporar un asi
 
 ![Modelo de datos del asistente documental](./diagramas/supuesto-04-modelo-documental.svg)
 
-El servicio verifica la identidad y solo recupera fragmentos autorizados. Para el usuario de la unidad 1 se consideran sus documentos con similitud de al menos 0,75. Se admiten hasta dos resultados, ordenados por similitud descendente y, en caso de empate, por identificador ascendente. Los fragmentos no pueden cambiar la política de acceso. El servicio depende del contrato `Generador` y admite dos proveedores con interfaces distintas. Sin fuentes autorizadas suficientes, se devuelve el estado interno `SIN_FUENTES` y no se invoca al generador.
+El servicio verifica la identidad. El usuario de la unidad 1 puede recuperar fragmentos de documentos de su unidad cuya similitud con la consulta sea de al menos 0,75. Se admiten hasta dos fragmentos, ordenados por similitud descendente y, en caso de empate, por identificador de fragmento ascendente. Los fragmentos no pueden cambiar la política de acceso. El servicio depende del contrato `Generador` y admite dos proveedores con interfaces distintas. Si ningún fragmento cumple ambos criterios, el servicio devuelve `SIN_FUENTES`. Si al menos uno cumple ambos, invoca al generador.
 
 Un cliente MCP consulta herramientas autorizadas. La operación `buscar_documento` recibe un argumento `consulta` de tipo cadena. M1 pertenece a una sesión ya inicializada. Las posibles escrituras sensibles exigirían permisos verificados y aprobación explícita. La API HTTP es independiente de MCP y no oculta la existencia de recursos al denegar el acceso.
 
@@ -231,9 +231,9 @@ Un documento nuevo se incorpora al índice documental, pero el proceso que lo di
 
 ### 2.20. Pregunta 20
 
-Se quiere probar la ausencia de fuentes autorizadas. ¿Qué conjunto de entrada permite comprobar que se aplica simultáneamente el filtro de unidad y el umbral de similitud?
+Se necesita una prueba que devuelva `SIN_FUENTES` con ambos filtros activos, pero encuentre al menos un fragmento si se omite cualquiera de ellos. ¿Qué datos de entrada cumplen esa condición?
 
-- A) Dos documentos de la unidad autorizada con similitudes 0,80 y 0,90.
-- B) Un documento de otra unidad con 0,90 y uno autorizado con 0,60.
-- C) Dos documentos autorizados con similitudes 0,75 y 0,80.
-- D) Un documento autorizado con 0,80 y otro de distinta unidad con 0,90.
+- A) Dos fragmentos de documentos de la unidad autorizada, con similitudes 0,80 y 0,90.
+- B) Un fragmento de un documento de otra unidad con 0,90 y otro de la unidad autorizada con 0,60.
+- C) Dos fragmentos de documentos de la unidad autorizada, con similitudes 0,75 y 0,80.
+- D) Un fragmento de un documento de la unidad autorizada con 0,80 y otro de una unidad distinta con 0,90.

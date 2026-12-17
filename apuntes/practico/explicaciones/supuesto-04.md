@@ -44,7 +44,7 @@ La solicitud se entiende y la identidad ya está acreditada. El rechazo por falt
 
 ## Pregunta 11 · C
 
-El plazo de 0,1 s vence durante el `sleep` de 0,2 s. La corrutina `cliente()` acepta la cancelación, por lo que `wait_for` lanza `TimeoutError` y `consultar()` devuelve `"NO_DISPONIBLE"`. [Bloque III, tema 2, § 6.2](../../bloque-03-desarrollo-de-sistemas/tema-02.md#62-procedimientos-y-funciones).
+El plazo de 0,1 s vence durante el `sleep` de 0,2 s. La corrutina `cliente()` acepta la cancelación, por lo que `wait_for` lanza `TimeoutError` y `consultar()` devuelve `"NO_DISPONIBLE"`. [Python 3.12, asyncio.wait_for](https://docs.python.org/3.12/library/asyncio-task.html#asyncio.wait_for) · [Bloque III, tema 2, § 6.2](../../bloque-03-desarrollo-de-sistemas/tema-02.md#62-procedimientos-y-funciones).
 
 ## Pregunta 12 · B
 
@@ -60,7 +60,7 @@ Agrupar por `unidad_id` produce un grupo por unidad. `SUM(consultas)` totaliza t
 
 ## Pregunta 15 · B
 
-El rollup genera cuatro combinaciones de mes y unidad, dos subtotales por mes y un total general. El resultado contiene siete filas. [Bloque III, tema 3, § 5.4](../../bloque-03-desarrollo-de-sistemas/tema-03.md#54-operaciones-de-conjuntos).
+`ROLLUP(mes, unidad_id)` genera cuatro combinaciones de mes y unidad, dos subtotales por mes y un total general. El resultado contiene siete filas. [PostgreSQL 17, conjuntos de agrupación](https://www.postgresql.org/docs/17/queries-table-expressions.html#QUERIES-GROUPING-SETS) · [Bloque III, tema 3, § 5.2](../../bloque-03-desarrollo-de-sistemas/tema-03.md#52-group-by-y-having).
 
 ## Pregunta 16 · C
 
@@ -68,7 +68,7 @@ La extensión `autodoc` de Sphinx incorpora los docstrings de módulos y objetos
 
 ## Pregunta 17 · A
 
-El modelo representa cada mes mediante su primer día. Comparar `mes` con el literal de fecha `DATE '2026-01-01'` selecciona enero de 2026. [Bloque III, tema 3, § 3.6](../../bloque-03-desarrollo-de-sistemas/tema-03.md#36-funciones-específicas-de-oracle).
+El modelo representa cada mes mediante su primer día. Comparar `mes` con el literal de fecha `DATE '2026-01-01'` selecciona enero de 2026. [Bloque III, tema 3, § 1.4](../../bloque-03-desarrollo-de-sistemas/tema-03.md#14-sintaxis-identificadores-y-literales).
 
 ## Pregunta 18 · A
 
@@ -80,4 +80,4 @@ La multiplicidad del extremo de fragmento admite cero. Se puede almacenar el doc
 
 ## Pregunta 20 · B
 
-El caso aísla los dos motivos de rechazo. El fragmento con 0,90 supera el umbral pero falla la autorización, y el de 0,60 está autorizado pero no supera el umbral. El resultado esperado es la ausencia de fuentes. [Bloque III, tema 9, § 5.3](../../bloque-03-desarrollo-de-sistemas/tema-09.md#53-técnicas-de-prueba).
+Con ambos filtros se descartan los dos fragmentos. Si se omite el filtro de unidad, pasa el de 0,90. Si se omite el umbral, pasa el autorizado con 0,60. [Bloque III, tema 9, § 5.3](../../bloque-03-desarrollo-de-sistemas/tema-09.md#53-técnicas-de-prueba).
