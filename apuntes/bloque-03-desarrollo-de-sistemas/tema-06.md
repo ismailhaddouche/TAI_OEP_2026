@@ -743,7 +743,8 @@ Otras descripciones: RAML (RESTful API Modeling Language, habitualmente YAML), W
 | `@GET`, `@POST`, `@PUT`, `@DELETE`, `@PATCH` | Método HTTP. |
 | `@Consumes` / `@Produces` | Medios admitidos de petición / respuesta. |
 | `@PathParam` / `@QueryParam` | Variable de ruta / consulta. |
-| `@HeaderParam` / `@CookieParam` / `@MatrixParam` | Cabecera / cookie / segmento de ruta. |
+| `@HeaderParam` / `@CookieParam` | Parámetro de cabecera / de cookie. |
+| `@MatrixParam` | Valor de un parámetro de matriz (`;clave=valor`) del último segmento coincidente de la ruta. |
 | `@FormParam` / `@DefaultValue` / `@Context` | Formulario / valor alternativo / contexto. |
 
 JAX-RS es una API de programación, no REST. Define componentes para exponer servicios HTTP en Java.
@@ -962,6 +963,7 @@ La latencia mide el tiempo de respuesta y el throughput (rendimiento o tasa de p
 - [Oracle: wsimport del JDK 8](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/wsimport.html).
 - [Jakarta EE: Jakarta XML Web Services 4.0](https://jakarta.ee/specifications/xml-web-services/4.0/).
 - [Jakarta EE: Jakarta RESTful Web Services 3.1](https://jakarta.ee/specifications/restful-ws/3.1/jakarta-restful-ws-spec-3.1).
+- [Jakarta REST 3.1: anotación MatrixParam](https://jakarta.ee/specifications/restful-ws/3.1/apidocs/jakarta.ws.rs/jakarta/ws/rs/matrixparam).
 - [IETF: RFC 8725, buenas prácticas JWT](https://www.rfc-editor.org/rfc/rfc8725).
 - [Kubernetes: Container Runtime Interface](https://kubernetes.io/docs/concepts/containers/cri/).
 - [IETF: RFC 7636, PKCE](https://www.rfc-editor.org/rfc/rfc7636).

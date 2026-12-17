@@ -56,7 +56,7 @@ El oráculo de prueba proporciona el resultado esperado contra el que se compara
 
 ## Pregunta 14 · D
 
-`package.json` declara metadatos de un proyecto npm, sus dependencias y los scripts que se pueden invocar. El archivo de bloqueo guarda por separado la resolución exacta de versiones. [npm, package.json](https://docs.npmjs.com/cli/v11/configuring-npm/package-json/) · [Bloque III, tema 9, § 2.2](../../bloque-03-desarrollo-de-sistemas/tema-09.md#22-construcción-y-dependencias).
+`package.json` declara metadatos de un proyecto npm, sus dependencias y los scripts que se pueden invocar. El archivo de bloqueo guarda por separado la resolución exacta de versiones. [npm, package.json](https://docs.npmjs.com/cli/v11/configuring-npm/package-json/) · [Bloque III, tema 9, § 1.1](../../bloque-03-desarrollo-de-sistemas/tema-09.md#11-tipos-y-organización).
 
 ## Pregunta 15 · A
 
@@ -276,7 +276,7 @@ Argo CD es una herramienta declarativa de entrega continua para Kubernetes. Comp
 
 ## Pregunta 69 · A
 
-`CODEOWNERS` asocia patrones de rutas con sus responsables. GitHub utiliza esas asignaciones para solicitar automáticamente su revisión cuando una solicitud de cambios afecta a las rutas correspondientes. [GitHub, propietarios de código](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) · [Bloque III, tema 9, § 7.1](../../bloque-03-desarrollo-de-sistemas/tema-09.md#71-forjas-herramientas-y-colaboración).
+`CODEOWNERS` asocia patrones de rutas con sus responsables. GitHub utiliza esas asignaciones para solicitar automáticamente su revisión cuando una solicitud de cambios afecta a las rutas correspondientes. [GitHub, propietarios de código](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) · [Bloque III, tema 9, § 7.3](../../bloque-03-desarrollo-de-sistemas/tema-09.md#73-automatización-y-publicación).
 
 ## Pregunta 70 · B
 
@@ -372,7 +372,7 @@ El Product Owner responde de maximizar el valor del producto y de gestionar efic
 
 ## Pregunta 93 · B
 
-Object-Oriented Software Engineering (OOSE), asociado a Ivar Jacobson, usa casos de uso para capturar cómo interactúan los actores con el sistema. Esa perspectiva orienta su análisis y diseño. [OMG, orígenes de UML y OOSE](https://www.omg.org/uml/why-uml-is-important.htm) · [Bloque III, tema 9, § 3.2](../../bloque-03-desarrollo-de-sistemas/tema-09.md#32-proceso-unificado).
+Object-Oriented Software Engineering (OOSE), asociado a Ivar Jacobson, usa casos de uso para capturar cómo interactúan los actores con el sistema. Esa perspectiva orienta su análisis y diseño. [OMG, orígenes de UML y OOSE](https://www.omg.org/uml/why-uml-is-important.htm) · [Bloque III, tema 9, § 3.1](../../bloque-03-desarrollo-de-sistemas/tema-09.md#31-ciclo-de-vida-y-modelos-clásicos).
 
 ## Pregunta 94 · C
 

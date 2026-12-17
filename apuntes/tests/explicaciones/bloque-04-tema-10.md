@@ -32,7 +32,7 @@ La familia ISO 9314 corresponde a FDDI (Fiber Distributed Data Interface). Defin
 
 ## Pregunta 8 · C
 
-El mapeo de grupos IPv4 multicast en Ethernet comienza con `01:00:5E`. Como solo se trasladan los 23 bits inferiores de la dirección del grupo, varios grupos IP pueden compartir una misma MAC. [RFC 1112](https://www.rfc-editor.org/rfc/rfc1112.html) · [Bloque IV, tema 10, § 5.3](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#53-direccionamiento-mac).
+En Ethernet, la MAC de un grupo multicast IPv4 empieza con `01:00:5E`, seguido de un bit a cero y los 23 bits inferiores de la dirección del grupo. Varios grupos IPv4 pueden compartir la misma MAC. [RFC 1112](https://www.rfc-editor.org/rfc/rfc1112.html) · [Bloque IV, tema 10, § 5.3](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#53-direccionamiento-mac).
 
 ## Pregunta 9 · D
 

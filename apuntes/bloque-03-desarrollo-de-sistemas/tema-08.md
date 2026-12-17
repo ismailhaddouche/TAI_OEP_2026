@@ -483,9 +483,9 @@ La respuesta a incidentes comprende identificación, notificación, análisis, c
 | mp.per | Gestión del personal, deberes y formación. |
 | mp.eq.1 | Puesto despejado. |
 | mp.eq.2 | Bloqueo del puesto por inactividad. |
-| mp.eq.3 | Protección de equipos portátiles. |
+| mp.eq.3 | Protección de dispositivos portátiles. |
 | mp.si | Protección de soportes. |
-| mp.info.9 | Copias de seguridad. |
+| mp.info.6 | Copias de seguridad. |
 | op.acc | Control de acceso. |
 | op.exp | Explotación segura del sistema. |
 

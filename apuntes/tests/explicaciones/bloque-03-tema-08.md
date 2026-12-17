@@ -152,7 +152,7 @@ El criterio 2.5.7 de WCAG 2.2 exige que la funcionalidad basada en arrastre tamb
 
 ## Pregunta 38 · D
 
-ACT Rules Format establece la estructura común de las reglas que comprueban aspectos de accesibilidad. La estructura permite especificar su alcance, expectativas y resultados de manera interoperable. [W3C, ACT Rules Format](https://www.w3.org/TR/act-rules-format/) · [Bloque III, tema 8, § 3.6](../../bloque-03-desarrollo-de-sistemas/tema-08.md#36-evaluación-de-accesibilidad).
+ACT Rules Format establece la estructura común de las reglas que comprueban aspectos de accesibilidad. La estructura permite especificar su alcance, expectativas y resultados de manera interoperable. [W3C, ACT Rules Format](https://www.w3.org/TR/act-rules-format/) · [Bloque III, tema 8, § 3.1](../../bloque-03-desarrollo-de-sistemas/tema-08.md#31-wai-y-wcag).
 
 ## Pregunta 39 · C
 
@@ -164,7 +164,7 @@ La tolerancia al error busca reducir tanto los peligros como las consecuencias d
 
 ## Pregunta 41 · B
 
-EARL es un vocabulario RDF para representar afirmaciones y resultados de evaluación. Puede registrar qué se comprobó, con qué criterio y cuál fue el resultado. [W3C, EARL 1.0 Schema](https://www.w3.org/TR/EARL10-Schema/) · [Bloque III, tema 8, § 3.6](../../bloque-03-desarrollo-de-sistemas/tema-08.md#36-evaluación-de-accesibilidad).
+EARL es un vocabulario RDF para representar afirmaciones y resultados de evaluación. Puede registrar qué se comprobó, con qué criterio y cuál fue el resultado. [W3C, EARL 1.0 Schema](https://www.w3.org/TR/EARL10-Schema/) · [Bloque III, tema 8, § 3.1](../../bloque-03-desarrollo-de-sistemas/tema-08.md#31-wai-y-wcag).
 
 ## Pregunta 42 · B
 
@@ -232,7 +232,7 @@ La visibilidad del estado del sistema pide mantener informada a la persona media
 
 ## Pregunta 58 · D
 
-DALCO reúne los criterios de deambulación, aprehensión, localización y comunicación. La familia UNE 170001 los utiliza para considerar distintas capacidades al evaluar la accesibilidad de un entorno. [UNE, accesibilidad universal y diseño para todos](https://revista.une.org/68/ctn-une-170-comite-une-de-accesibilidad-universal-y-diseno-p.html) · [Bloque III, tema 8, § 1.2](../../bloque-03-desarrollo-de-sistemas/tema-08.md#12-barreras-y-principios-del-diseño-universal) · [Bloque III, tema 8, § 2.4](../../bloque-03-desarrollo-de-sistemas/tema-08.md#24-accesibilidad-de-productos-y-servicios).
+DALCO reúne los criterios de deambulación, aprehensión, localización y comunicación. La familia UNE 170001 los utiliza para considerar distintas capacidades al evaluar la accesibilidad de un entorno. [UNE, accesibilidad universal y diseño para todos](https://revista.une.org/68/ctn-une-170-comite-une-de-accesibilidad-universal-y-diseno-p.html) · [Bloque III, tema 8, § 2.1](../../bloque-03-desarrollo-de-sistemas/tema-08.md#21-normas-generales).
 
 ## Pregunta 59 · A
 
@@ -316,7 +316,7 @@ ISO 9241-210:2019 establece principios y actividades de diseño centrado en las 
 
 ## Pregunta 79 · A
 
-UNE 170001-2 establece los requisitos de un sistema de gestión de la accesibilidad universal. La primera parte de la familia recoge los criterios DALCO. [UNE, accesibilidad universal y diseño para todos](https://revista.une.org/68/ctn-une-170-comite-une-de-accesibilidad-universal-y-diseno-p.html) · [Bloque III, tema 8, § 1.2](../../bloque-03-desarrollo-de-sistemas/tema-08.md#12-barreras-y-principios-del-diseño-universal) · [Bloque III, tema 8, § 2.4](../../bloque-03-desarrollo-de-sistemas/tema-08.md#24-accesibilidad-de-productos-y-servicios).
+UNE 170001-2 establece los requisitos de un sistema de gestión de la accesibilidad universal. La primera parte de la familia recoge los criterios DALCO. [UNE, accesibilidad universal y diseño para todos](https://revista.une.org/68/ctn-une-170-comite-une-de-accesibilidad-universal-y-diseno-p.html) · [Bloque III, tema 8, § 2.1](../../bloque-03-desarrollo-de-sistemas/tema-08.md#21-normas-generales).
 
 ## Pregunta 80 · C
 
@@ -348,7 +348,7 @@ La conformidad de nivel AA exige satisfacer los criterios de nivel A y AA que se
 
 ## Pregunta 87 · A
 
-La medida `mp.info.9` del anexo II del ENS regula las copias de seguridad. Busca disponer de datos recuperables cuando se pierde o queda inutilizada la información original. [Real Decreto 311/2022, anexo II](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai-2) · [Bloque III, tema 8, § 5.3](../../bloque-03-desarrollo-de-sistemas/tema-08.md#53-confidencialidad-y-disponibilidad) · [Bloque III, tema 8, § 5.5](../../bloque-03-desarrollo-de-sistemas/tema-08.md#55-ens-y-protección-de-datos).
+La medida `mp.info.6` del anexo II del ENS regula las copias de seguridad. Busca disponer de datos recuperables cuando se pierde o queda inutilizada la información original. [Real Decreto 311/2022, anexo II](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai-2) · [Bloque III, tema 8, § 5.3](../../bloque-03-desarrollo-de-sistemas/tema-08.md#53-confidencialidad-y-disponibilidad) · [Bloque III, tema 8, § 5.5](../../bloque-03-desarrollo-de-sistemas/tema-08.md#55-ens-y-protección-de-datos).
 
 ## Pregunta 88 · B
 
@@ -396,7 +396,7 @@ El PAe identifica EN 301 549 V3.2.1 como la versión armonizada para la aplicaci
 
 ## Pregunta 99 · B
 
-OWASP ASVS es un estándar de requisitos comprobables de seguridad de aplicaciones. Sirve para diseñar controles y evaluar si una implementación los cumple. [OWASP ASVS](https://asvs.owasp.org/) · [Bloque III, tema 8, § 6.5](../../bloque-03-desarrollo-de-sistemas/tema-08.md#65-pruebas-debilidades-y-dependencias).
+OWASP ASVS es un estándar de requisitos comprobables de seguridad de aplicaciones. Sirve para diseñar controles y evaluar si una implementación los cumple. [OWASP ASVS](https://asvs.owasp.org/) · [Bloque III, tema 8, § 6.3](../../bloque-03-desarrollo-de-sistemas/tema-08.md#63-vulnerabilidades-y-owasp).
 
 ## Pregunta 100 · D
 

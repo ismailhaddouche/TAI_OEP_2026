@@ -220,7 +220,7 @@ Un IXP (Internet Exchange Point) facilita que varios sistemas autónomos se inte
 
 ## Pregunta 55 · A
 
-IDNA (Internationalized Domain Names in Applications) representa etiquetas de dominio con caracteres internacionales en un formato compatible con DNS. Las etiquetas ASCII equivalentes usan el prefijo `xn--`. [RFC 5890](https://www.rfc-editor.org/rfc/rfc5890.html) · [Bloque IV, tema 8, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#32-sistema-de-nombres-de-dominio).
+IDNA (Internationalized Domain Names in Applications) representa etiquetas de dominio con caracteres internacionales en un formato compatible con DNS. Las etiquetas ASCII equivalentes usan el prefijo `xn--`. [RFC 5890](https://www.rfc-editor.org/rfc/rfc5890.html) · [Bloque IV, tema 8, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#31-uri-url-y-urn).
 
 ## Pregunta 56 · C
 
@@ -264,7 +264,7 @@ Finished verifica el historial del establecimiento TLS con un código de autenti
 
 ## Pregunta 66 · D
 
-WebRTC proporciona API de navegador para comunicaciones en tiempo real de audio, vídeo y datos. Puede emplearse para videollamadas entre participantes de una aplicación web. [W3C, especificación WebRTC](https://www.w3.org/TR/webrtc/) · [Bloque IV, tema 8, § 5.8](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#58-comunicación-web-y-políticas-del-navegador).
+WebRTC proporciona API de navegador para comunicaciones en tiempo real de audio, vídeo y datos. Puede emplearse para videollamadas entre participantes de una aplicación web. [W3C, especificación WebRTC](https://www.w3.org/TR/webrtc/) · [Bloque IV, tema 8, § 4.1](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#41-servicios-y-protocolos).
 
 ## Pregunta 67 · B
 

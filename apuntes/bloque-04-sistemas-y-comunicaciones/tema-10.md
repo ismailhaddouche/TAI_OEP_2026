@@ -273,7 +273,7 @@ Ethernet II (DIX): EtherType; IEEE 802.3 con longitud: LLC/SNAP. IPv4 0x0800, AR
 
 MAC: 48 bits. I/G: individual/grupo; U/L: universal/local. Broadcast: FF:FF:FF:FF:FF:FF.
 
-I/G: bit menos significativo del primer octeto; U/L: siguiente. Multicast IPv4: 01:00:5E + 23 bits inferiores del grupo; IPv6: 33:33 + 32 bits inferiores.
+I/G es el bit menos significativo del primer octeto y U/L es el siguiente. La MAC de un grupo multicast IPv4 se forma con `01:00:5E`, un bit a cero y los 23 bits inferiores de la dirección del grupo. El rango resultante va de `01:00:5E:00:00:00` a `01:00:5E:7F:FF:FF`. En IPv6 se antepone `33:33` a los 32 bits inferiores de la dirección del grupo.
 
 IEEE asigna bloques de identificadores universales; no toda MAC contiene un OUI de fabricante de 24 bits.
 
@@ -300,7 +300,7 @@ Ejemplo: cuatro equipos en cuatro puertos, dos VLAN → cuatro segmentos separad
 
 ### 6.2. Aprendizaje y reenvío
 
-FDB (Forwarding Database): tabla MAC por puerto y contexto VLAN. Switch aprende MAC de origen y reenvía según destino.
+La FDB (Filtering Database en IEEE 802.1Q, Forwarding Database en Linux) asocia direcciones MAC a puertos en un contexto de filtrado. El conmutador aprende a partir de la MAC de origen y decide el reenvío según la MAC de destino.
 
 Destino conocido: puerto correspondiente; si coincide con entrada, filtra. Unicast desconocido/broadcast: flooding por los puertos elegibles excepto el de entrada, dentro de VLAN. IGMP snooping (IPv4) y MLD snooping (IPv6) limitan multicast. Entradas dinámicas caducan.
 
@@ -552,6 +552,7 @@ DHCPv4: UDP 67 servidor/68 cliente; asignación manual, automática permanente o
 - [RFC 5415: CAPWAP](https://www.rfc-editor.org/rfc/rfc5415).
 - [RFC 4541: IGMP y MLD snooping](https://www.rfc-editor.org/rfc/rfc4541).
 - [Linux kernel: Ethernet bridging](https://docs.kernel.org/networking/bridge.html).
+- [iproute2: manual de bridge(8)](https://man7.org/linux/man-pages/man8/bridge.8.html).
 - [Microsoft Learn: Get-NetAdapter](https://learn.microsoft.com/powershell/module/netadapter/get-netadapter).
 - [Nokia: redes locales ópticas pasivas](https://www.nokia.com/networks/solutions/optical-lan-pol-for-industrial-sites/).
 - [UIT-T: redes de acceso de banda ancha e interiores](https://www.itu.int/epublications/es/publication/itu-t-gstp-bain-2025-03-broadband-access-and-in-premises-networks).

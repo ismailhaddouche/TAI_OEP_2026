@@ -336,7 +336,7 @@
 **48.** ¿Qué medida del anexo II del ENS se aplica a la aceptación y puesta en servicio en categoría básica y añade el refuerzo R1 en media y alta?
 
 - a) `mp.eq.2`
-- b) `mp.info.9`
+- b) `mp.info.6`
 - c) `mp.sw.1`
 - d) `mp.sw.2`
 
@@ -497,7 +497,7 @@
 **71.** Una unidad del sector público exige que al terminar la jornada se retiren los documentos y soportes del puesto. Indique la medida del anexo II del ENS a la que corresponde.
 
 - a) `mp.eq.3`
-- b) `mp.info.9`
+- b) `mp.info.6`
 - c) `mp.eq.2`
 - d) `mp.eq.1`
 
@@ -608,7 +608,7 @@
 
 **87.** ¿Qué medida del anexo II del ENS regula las copias de seguridad?
 
-- a) `mp.info.9`
+- a) `mp.info.6`
 - b) `mp.info.2`
 - c) `mp.eq.3`
 - d) `mp.sw.1`

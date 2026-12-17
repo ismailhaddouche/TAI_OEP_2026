@@ -8,7 +8,7 @@
 
 ## Pregunta 2 · D
 
-`tsc` es el compilador de TypeScript. Puede comprobar tipos y emitir JavaScript al compilar un archivo o un proyecto según su configuración. [TypeScript, opciones del compilador](https://www.typescriptlang.org/docs/handbook/compiler-options.html) · [Bloque III, tema 7, § 9.2](../../bloque-03-desarrollo-de-sistemas/tema-07.md#92-ecmascript-y-sintaxis) · [Bloque III, tema 7, § 10.2](../../bloque-03-desarrollo-de-sistemas/tema-07.md#102-ecosistemas-herramientas-y-pilas).
+`tsc` es el compilador de TypeScript. Puede comprobar tipos y emitir JavaScript al compilar un archivo o un proyecto según su configuración. [TypeScript, opciones del compilador](https://www.typescriptlang.org/docs/handbook/compiler-options.html) · [Bloque III, tema 7, § 10.1](../../bloque-03-desarrollo-de-sistemas/tema-07.md#101-entornos-y-lenguajes).
 
 ## Pregunta 3 · C
 
@@ -28,7 +28,7 @@
 
 ## Pregunta 7 · B
 
-`mixed="true"` permite que un tipo complejo contenga texto intercalado con elementos. Los elementos siguen sujetos al compositor y a las ocurrencias declaradas. [W3C, XML Schema 1.0, estructuras](https://www.w3.org/TR/xmlschema-1/) · [Bloque III, tema 7, § 6.2](../../bloque-03-desarrollo-de-sistemas/tema-07.md#62-xsd-tipos-restricciones-y-estructura).
+`mixed="true"` permite que un tipo complejo contenga texto intercalado con elementos. Los elementos siguen sujetos al compositor y a las ocurrencias declaradas. [W3C, XML Schema 1.0, estructuras](https://www.w3.org/TR/xmlschema-1/) · [Bloque III, tema 7, § 6.3](../../bloque-03-desarrollo-de-sistemas/tema-07.md#63-namespaces-reutilización-e-identidad).
 
 ## Pregunta 8 · B
 
@@ -252,7 +252,7 @@ El combinador `+` selecciona un elemento que sigue inmediatamente, como hermano,
 
 ## Pregunta 63 · A
 
-`rel="canonical"` identifica la URL preferente como representante del contenido duplicado. Ofrece a los motores de búsqueda una señal de canonicalización. [RFC 6596, relación canonical](https://www.rfc-editor.org/rfc/rfc6596.html) · [Bloque III, tema 7, § 2.3](../../bloque-03-desarrollo-de-sistemas/tema-07.md#23-enlaces-imágenes-y-multimedia).
+`rel="canonical"` identifica la URL preferente como representante del contenido duplicado. Ofrece a los motores de búsqueda una señal de canonicalización. [RFC 6596, relación canonical](https://www.rfc-editor.org/rfc/rfc6596.html) · [Bloque III, tema 7, § 2.1](../../bloque-03-desarrollo-de-sistemas/tema-07.md#21-documento-html).
 
 ## Pregunta 64 · A
 
@@ -260,7 +260,7 @@ Schematron valida documentos mediante aserciones aplicadas a nodos de contexto. 
 
 ## Pregunta 65 · C
 
-`details` aporta un control de divulgación que se puede abrir y cerrar. Su elemento `summary` permite definir el texto o contenido que lo identifica en el estado contraído. [HTML Living Standard, details](https://html.spec.whatwg.org/multipage/interactive-elements.html#the-details-element) · [Bloque III, tema 7, § 2.2](../../bloque-03-desarrollo-de-sistemas/tema-07.md#22-atributos-semántica-y-texto).
+`details` aporta un control de divulgación que se puede abrir y cerrar. Su elemento `summary` permite definir el texto o contenido que lo identifica en el estado contraído. [HTML Living Standard, details](https://html.spec.whatwg.org/multipage/interactive-elements.html#the-details-element) · [Bloque III, tema 7, § 2.3](../../bloque-03-desarrollo-de-sistemas/tema-07.md#23-enlaces-imágenes-y-multimedia).
 
 ## Pregunta 66 · A
 
@@ -336,7 +336,7 @@ La unidad `fr` asigna una fracción del espacio disponible a una pista flexible 
 
 ## Pregunta 84 · A
 
-`rem` mide un múltiplo del tamaño de fuente del elemento raíz. Por ejemplo, con una fuente raíz de 16 píxeles, `1.5rem` corresponde a 24 píxeles. [W3C, CSS Values and Units](https://www.w3.org/TR/css-values-3/#font-relative-lengths) · [Bloque III, tema 7, § 3.1](../../bloque-03-desarrollo-de-sistemas/tema-07.md#31-reglas-y-hojas-de-estilo) · [Bloque III, tema 7, § 4.4](../../bloque-03-desarrollo-de-sistemas/tema-07.md#44-responsive-y-animación).
+`rem` mide un múltiplo del tamaño de fuente del elemento raíz. Por ejemplo, con una fuente raíz de 16 píxeles, `1.5rem` corresponde a 24 píxeles. [W3C, CSS Values and Units](https://www.w3.org/TR/css-values-3/#font-relative-lengths) · [Bloque III, tema 7, § 4.1](../../bloque-03-desarrollo-de-sistemas/tema-07.md#41-modelo-de-caja-y-flujo).
 
 ## Pregunta 85 · D
 

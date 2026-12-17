@@ -52,7 +52,7 @@ En iptables, `-S` presenta las reglas como especificaciones, con el formato usad
 
 ## Pregunta 13 · C
 
-Con el cifrado activado, MACsec protege la confidencialidad de los datos de las tramas en el enlace Ethernet. La protección se aplica a nivel de enlace entre entidades que participan en la asociación de seguridad. [IEEE 802.1AE, MACsec](https://1.ieee802.org/security/802-1ae/) · [Bloque IV, tema 9, § 2.5](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#25-segmentación-y-control-de-acceso).
+Con el cifrado activado, MACsec protege la confidencialidad de los datos de las tramas en el enlace Ethernet. La protección se aplica a nivel de enlace entre entidades que participan en la asociación de seguridad. [IEEE 802.1AE, MACsec](https://1.ieee802.org/security/802-1ae/) · [Bloque IV, tema 9, § 1.3](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#13-protección-por-capas).
 
 ## Pregunta 14 · D
 
@@ -112,7 +112,7 @@ WireGuard transporta paquetes IP encapsulados sobre UDP. Identifica los pares me
 
 ## Pregunta 28 · B
 
-Una interfaz virtual TAP entrega y recibe tramas Ethernet, por lo que actúa en capa 2. Una interfaz TUN opera en capa 3 y entrega paquetes IP. [Linux Kernel, dispositivos TUN y TAP](https://docs.kernel.org/networking/tuntap.html) · [Bloque IV, tema 9, § 6.1](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#61-comparación-de-protocolos).
+Una interfaz virtual TAP entrega y recibe tramas Ethernet, por lo que actúa en capa 2. Una interfaz TUN opera en capa 3 y entrega paquetes IP. [Linux Kernel, dispositivos TUN y TAP](https://docs.kernel.org/networking/tuntap.html) · [Bloque IV, tema 9, § 6.2](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#62-vpn-basadas-en-tls).
 
 ## Pregunta 29 · D
 
@@ -300,7 +300,7 @@ Las asociaciones de seguridad de AH y ESP son unidireccionales. Una comunicació
 
 ## Pregunta 75 · B
 
-IEEE 802.1AE define MACsec, la seguridad de tramas en la capa MAC. Incluye la protección de integridad y permite activar la protección de la confidencialidad del tráfico de enlace. [IEEE 802.1AE, MACsec](https://1.ieee802.org/security/802-1ae/) · [Bloque IV, tema 9, § 2.5](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#25-segmentación-y-control-de-acceso).
+IEEE 802.1AE define MACsec, la seguridad de tramas en la capa MAC. Incluye la protección de integridad y permite activar la protección de la confidencialidad del tráfico de enlace. [IEEE 802.1AE, MACsec](https://1.ieee802.org/security/802-1ae/) · [Bloque IV, tema 9, § 1.3](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#13-protección-por-capas).
 
 ## Pregunta 76 · C
 

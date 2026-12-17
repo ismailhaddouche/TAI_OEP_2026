@@ -200,7 +200,7 @@ DF (Don't Fragment) indica que el datagrama IPv4 debe conservarse entero. Si sup
 
 ## Pregunta 50 · D
 
-El RFC 8200 especifica IPv6 y sustituye al RFC 2460. Define la cabecera base, las extensiones y el comportamiento de fragmentación. [RFC 8200](https://www.rfc-editor.org/rfc/rfc8200.html) · [Bloque IV, tema 7, § 5.2](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#52-cabecera-y-extensiones).
+El RFC 8200 especifica IPv6 y sustituye al RFC 2460. Define la cabecera base, las extensiones y el comportamiento de fragmentación. [RFC 8200](https://www.rfc-editor.org/rfc/rfc8200.html) · [Bloque IV, tema 7, § 5.1](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#51-direccionamiento).
 
 ## Pregunta 51 · A
 

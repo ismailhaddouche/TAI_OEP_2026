@@ -148,7 +148,7 @@ OpenID Connect añade una capa de autenticación sobre OAuth 2.0. El cliente pue
 
 ## Pregunta 37 · A
 
-En el binding HTTP de SOAP 1.1, la cabecera `SOAPAction` identifica la intención de la petición. El contrato WSDL puede declarar su valor para una operación. [W3C, SOAP 1.1](https://www.w3.org/TR/2000/NOTE-SOAP-20000508/) · [Bloque III, tema 6, § 7.2](../../bloque-03-desarrollo-de-sistemas/tema-06.md#72-binding-y-datos-binarios) · [Bloque III, tema 6, § 8.1](../../bloque-03-desarrollo-de-sistemas/tema-06.md#81-wsdl).
+En el binding HTTP de SOAP 1.1, la cabecera `SOAPAction` identifica la intención de la petición. El contrato WSDL puede declarar su valor para una operación. [W3C, SOAP 1.1](https://www.w3.org/TR/2000/NOTE-SOAP-20000508/) · [Bloque III, tema 6, § 7.1](../../bloque-03-desarrollo-de-sistemas/tema-06.md#71-estructura-y-versiones).
 
 ## Pregunta 38 · B
 
@@ -344,7 +344,7 @@ Los archivos `.proto` contienen definiciones de mensajes, tipos y, cuando proced
 
 ## Pregunta 86 · A
 
-MQTT es un protocolo ligero de publicación y suscripción mediante temas. Su bajo coste de comunicación lo hace habitual en dispositivos IoT con recursos limitados. [OASIS, MQTT 5.0](https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html) · [Bloque III, tema 6, § 10.3](../../bloque-03-desarrollo-de-sistemas/tema-06.md#103-comunicación-continua-y-otros-protocolos).
+MQTT es un protocolo ligero de publicación y suscripción mediante temas. Su bajo coste de comunicación lo hace habitual en dispositivos IoT con recursos limitados. [OASIS, MQTT 5.0](https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html) · [Bloque III, tema 6, § 3.3](../../bloque-03-desarrollo-de-sistemas/tema-06.md#33-comunicación-síncrona-y-asíncrona).
 
 ## Pregunta 87 · A
 
@@ -380,7 +380,7 @@ En WSDL 2.0, `interface` agrupa las operaciones abstractas del servicio. Cumple 
 
 ## Pregunta 95 · A
 
-Un API Gateway ofrece una entrada común para varias APIs. Puede autenticar a los consumidores, aplicar cuotas y encaminar la petición al servicio correspondiente. [Bloque III, tema 6, § 2.3](../../bloque-03-desarrollo-de-sistemas/tema-06.md#23-patrones-de-organización) · [Bloque III, tema 6, § 11.4](../../bloque-03-desarrollo-de-sistemas/tema-06.md#114-escalado-y-observabilidad).
+Un API Gateway ofrece una entrada común para varias APIs. Puede autenticar a los consumidores, aplicar cuotas y encaminar la petición al servicio correspondiente. [Bloque III, tema 6, § 4.1](../../bloque-03-desarrollo-de-sistemas/tema-06.md#41-soa-e-integración).
 
 ## Pregunta 96 · D
 
