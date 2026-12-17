@@ -93,7 +93,9 @@ Java Collections Framework define interfaces y clases para organizar objetos. Lo
 
 `Map` proporciona `put()`, `get()`, `containsKey()`, `keySet()`, `values()` y `entrySet()`. `LinkedList` también implementa `Deque`; `ArrayDeque` permite implementar pilas y colas.
 
-En `List<Integer>`, `remove(20)` elimina por índice y `remove(Integer.valueOf(20))` elimina por valor. En un `Deque`, `addLast()` inserta al final y `pollFirst()` extrae del principio o devuelve `null` si está vacío.
+En una `List<Integer>` que admite borrados, `remove(20)` elimina el elemento situado en el índice 20 y `remove(Integer.valueOf(20))` elimina la primera aparición del valor 20 si existe. El borrado es opcional en `List`. `ArrayList` lo admite. `List.of()` crea listas no modificables y `Arrays.asList()` crea listas de tamaño fijo que permiten sustituir elementos mediante `set()`.
+
+En un `Deque`, `addLast()` inserta al final y `pollFirst()` extrae del principio o devuelve `null` si está vacío.
 
 Las expresiones lambda implementan interfaces funcionales, como `Predicate<T>`, `Function<T,R>`, `Consumer<T>` y `Supplier<T>`. Stream API procesa secuencias mediante operaciones intermedias, normalmente perezosas, y terminales.
 
@@ -411,7 +413,9 @@ public class Alumno {
 | `@OneToMany` | Uno a muchos; `LAZY`. |
 | `@ManyToMany` | Muchos a muchos; `LAZY`. |
 
-`EAGER` exige carga anticipada; `LAZY` es una indicación de carga diferida al proveedor. En una asociación bidireccional, `mappedBy` identifica, desde el lado inverso, el atributo del lado propietario. El lado propietario controla la actualización del vínculo.
+`EAGER` exige carga anticipada. `LAZY` es una indicación de carga diferida al proveedor. En una asociación bidireccional, `mappedBy` se declara en el lado inverso y apunta al atributo del lado propietario, que controla la actualización del vínculo.
+
+En `@ManyToOne`, `optional` vale `true` por defecto. `optional = false` exige que la entidad tenga una referencia asociada. `@JoinColumn(nullable = false)` declara no anulable la columna de unión al generar el esquema. Si el esquema ya existe, la base de datos debe aplicar su propia restricción `NOT NULL`.
 
 `cascade` propaga operaciones como `PERSIST`, `MERGE` y `REMOVE`; `orphanRemoval` puede eliminar entidades dependientes separadas de su relación cuando se aplica a asociaciones compatibles. Cascada, carga y propiedad de la asociación son conceptos independientes.
 
@@ -1311,6 +1315,8 @@ Las tecnologías ORM correspondientes son Jakarta Persistence y Entity Framework
 - [Oracle: Java SE 17, especificación del lenguaje](https://docs.oracle.com/javase/specs/jls/se17/html/index.html).
 - [Oracle: Java SE 17, especificación de la máquina virtual](https://docs.oracle.com/javase/specs/jvms/se17/html/index.html).
 - [Oracle: Java SE 17, documentación de APIs](https://docs.oracle.com/en/java/javase/17/docs/api/index.html).
+- [Oracle: Java SE 17, interfaz List](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html).
+- [Oracle: Java SE 17, clase Arrays](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Arrays.html).
 - [Oracle: tutorial de JDBC](https://docs.oracle.com/javase/tutorial/jdbc/).
 - [Oracle: herramientas JDK 17](https://docs.oracle.com/en/java/javase/17/docs/specs/man/index.html).
 - [Oracle: herramientas y componentes retirados del JDK](https://docs.oracle.com/en/java/javase/17/migrate/removed-tools-and-components.html).

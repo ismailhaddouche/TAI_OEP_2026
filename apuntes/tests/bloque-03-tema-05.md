@@ -480,7 +480,7 @@
 - c) C# 15.
 - d) C# 14.
 
-**69.** En una asociación bidireccional de JPA, el lado inverso debe indicar la propiedad que define la relación en el lado propietario. El atributo que hace esa referencia es:
+**69.** En una asociación bidireccional de JPA, el lado inverso indica el nombre del campo o propiedad que define la relación en el lado propietario. ¿Qué elemento de la anotación contiene ese nombre?
 
 - a) `mappedBy`
 - b) `fetch`

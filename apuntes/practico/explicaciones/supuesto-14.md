@@ -64,7 +64,7 @@ El bucle acumula una vez cada entero entre 1 y n, que son los mismos sumandos de
 
 ## Pregunta 16 · A
 
-El argumento `Integer.valueOf(20)` selecciona la sobrecarga `remove(Object)`. Esta elimina la primera aparición del valor, mientras que `remove(20)` con un int seleccionaría el índice. [Bloque III, tema 5, § 1.4](../../bloque-03-desarrollo-de-sistemas/tema-05.md#14-colecciones-genéricos-y-stream) y [Bloque III, tema 4, § 3.4](../../bloque-03-desarrollo-de-sistemas/tema-04.md#34-sobrecarga-overloading).
+El argumento `Integer.valueOf(20)` selecciona `remove(Object)` y la `ArrayList` elimina la primera aparición del valor. `remove(20)` intenta borrar el índice 20, `removeAll` borra ambas apariciones y `lastIndexOf(20)` devuelve el índice de la última. [Bloque III, tema 5, § 1.4](../../bloque-03-desarrollo-de-sistemas/tema-05.md#14-colecciones-genéricos-y-stream) y [Bloque III, tema 4, § 3.4](../../bloque-03-desarrollo-de-sistemas/tema-04.md#34-sobrecarga-overloading).
 
 ## Pregunta 17 · B
 

@@ -20,7 +20,7 @@ La clave foránea exige una fila de unidad con identificador 99. Como no existe 
 
 ## Pregunta 5 · B
 
-Con `GROUP BY u.id` se forma un grupo por unidad y `ORDER BY u.id` ordena por su identificador. `COUNT(e.id)` descarta la fila de reunión con identificador de expediente nulo de Contratación. [Bloque III, tema 3, § 5.3](../../bloque-03-desarrollo-de-sistemas/tema-03.md#53-agrupar-incluyendo-filas-sin-correspondencia).
+`GROUP BY u.id` forma un grupo por unidad y `ORDER BY u.id` los ordena por identificador. El `LEFT JOIN` conserva Contratación con `e.id` nulo y `COUNT(e.id)` da cero para esa unidad. [Bloque III, tema 3, § 5.3](../../bloque-03-desarrollo-de-sistemas/tema-03.md#53-agrupar-incluyendo-filas-sin-correspondencia).
 
 ## Pregunta 6 · B
 
@@ -56,7 +56,7 @@ La sobrescritura conserva el tipo de retorno `void`, el parámetro `String` y la
 
 ## Pregunta 14 · B
 
-`@ManyToOne` expresa que varios expedientes pueden referirse a la misma unidad y que cada expediente apunta a una sola. [Bloque III, tema 5, § 3.3](../../bloque-03-desarrollo-de-sistemas/tema-05.md#33-relaciones-carga-y-cascadas).
+`@ManyToOne(optional = false)` exige una unidad por expediente y permite compartirla entre varios. `nullable = false` declara la columna obligatoria y omitir `unique = true` permite repetir su valor. [Bloque III, tema 5, § 3.3](../../bloque-03-desarrollo-de-sistemas/tema-05.md#33-relaciones-carga-y-cascadas).
 
 ## Pregunta 15 · A
 

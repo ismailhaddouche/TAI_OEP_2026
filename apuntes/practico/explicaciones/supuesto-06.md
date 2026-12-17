@@ -24,7 +24,7 @@ Las comillas dobles agrupan `Cable, adaptador` en un solo campo. Las dos comas e
 
 ## Pregunta 6 · B
 
-La función flecha forma una clausura sobre la variable `total`. `total += n` actualiza esa misma variable y el cuerpo de expresión devuelve su valor actualizado. [Bloque III, tema 7, § 9.3](../../bloque-03-desarrollo-de-sistemas/tema-07.md#93-funciones-objetos-y-arrays).
+La función flecha conserva el acceso a la variable `total` de `crearContador`. Con `total += n` se guarda la suma en esa variable y se devuelve su nuevo valor en cada llamada. [Bloque III, tema 7, § 9.3](../../bloque-03-desarrollo-de-sistemas/tema-07.md#93-funciones-objetos-y-arrays).
 
 ## Pregunta 7 · A
 
@@ -32,7 +32,7 @@ La función flecha forma una clausura sobre la variable `total`. `total += n` ac
 
 ## Pregunta 8 · D
 
-Al comprobar `r.ok`, TypeScript acota la unión a la variante con `ok: true`. En esa variante, `id` es un `number`. [Bloque III, tema 7, § 10.1](../../bloque-03-desarrollo-de-sistemas/tema-07.md#101-entornos-y-lenguajes).
+La comparación `r.ok === true` selecciona la variante con `ok: true`. En esa rama, `r.id` tiene tipo `number`. [Bloque III, tema 7, § 10.1](../../bloque-03-desarrollo-de-sistemas/tema-07.md#101-entornos-y-lenguajes).
 
 ## Pregunta 9 · A
 

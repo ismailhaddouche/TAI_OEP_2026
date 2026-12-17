@@ -47,7 +47,7 @@
         {
           "title": "Relaciones, seguridad y mensajes",
           "lines": [
-            "@ManyToOne identifica el lado de muchos a uno; mappedBy señala el lado inverso en una relación bidireccional.",
+            "@ManyToOne expresa muchos a uno. mappedBy se declara en el lado inverso y apunta al atributo propietario.",
             "@Version facilita el bloqueo optimista. @RolesAllowed controla roles.",
             "Jakarta Messaging distingue cola punto a punto y tema de publicación/suscripción."
           ]

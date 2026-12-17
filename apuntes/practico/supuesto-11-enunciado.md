@@ -152,12 +152,12 @@ El servicio dispone de una lista `expedientes` con los datos iniciales en orden 
 
 ### 2.14. Pregunta 14
 
-Los expedientes 101, 102 y 103 comparten la unidad 10, y el atributo `Expediente.unidad` apunta a una sola unidad. Seleccione la anotación Jakarta Persistence que corresponde a ese atributo.
+Los expedientes 101, 102 y 103 comparten la unidad 10. Cada expediente debe referenciar una unidad mediante la columna `unidad_id`. ¿Qué anotaciones de Jakarta Persistence reflejan esa regla en el atributo `Expediente.unidad` y declaran la columna no anulable?
 
-- A) @OneToOne
-- B) @ManyToOne
-- C) @ManyToMany
-- D) @OneToMany
+- A) `@OneToOne(optional = false)` y `@JoinColumn(name = "unidad_id", nullable = false)`.
+- B) `@ManyToOne(optional = false)` y `@JoinColumn(name = "unidad_id", nullable = false)`.
+- C) `@ManyToOne(optional = true)` y `@JoinColumn(name = "unidad_id", nullable = true)`.
+- D) `@ManyToOne(optional = false)` y `@JoinColumn(name = "unidad_id", nullable = false, unique = true)`.
 
 ### 2.15. Pregunta 15
 

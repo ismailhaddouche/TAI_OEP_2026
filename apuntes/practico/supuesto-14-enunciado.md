@@ -222,12 +222,12 @@ Usa la función R1 de la pregunta 14.
 
 ### 2.16. Pregunta 16
 
-Una `List<Integer> ids` contiene identificadores. ¿Qué llamada Java elimina la primera aparición del valor 20 si existe, en lugar de eliminar por índice?
+La lista `List<Integer> ids = new ArrayList<>(List.of(10, 20, 30, 20));` contiene dos apariciones del valor 20. ¿Qué llamada Java elimina solo la primera y deja la lista `[10, 30, 20]`?
 
 - A) `ids.remove(Integer.valueOf(20));`
 - B) `ids.remove(20);`
 - C) `ids.removeAll(List.of(20));`
-- D) `ids.set(20, null);`
+- D) `ids.remove(ids.lastIndexOf(20));`
 
 ### 2.17. Pregunta 17
 

@@ -108,7 +108,7 @@ En el registro CSV del apartado «Modelo relacional y datos», ¿cuántos campos
 
 ### 2.6. Pregunta 6
 
-Con `let total = 2;` dentro de `crearContador`, ¿qué expresión JavaScript debe retornar la función para que cada llamada al contador incremente y devuelva ese mismo acumulador?
+Dentro de `crearContador` se declara `let total = 2;`. Cada llamada a la función devuelta recibe un entero positivo pequeño `n`. ¿Qué expresión debe retornar `crearContador` para sumar `n` al total acumulado y devolver el valor actualizado?
 
 - A) `n => total + n`
 - B) `n => (total += n)`
@@ -134,7 +134,7 @@ type Resultado =
   | { ok: false; error: string };
 
 function mostrar(r: Resultado): string {
-  if (r.ok) {
+  if (r.ok === true) {
     return r.id.toString();
   }
   return r.error;
@@ -222,7 +222,7 @@ En un esquema con el prefijo `xs` asociado a XML Schema 1.0, ¿qué declaración
 
 ### 2.14. Pregunta 14
 
-En una plantilla XSLT 1.0 que procesa X1, dentro de un `xsl:for-each` con `select="/d:tramites/d:tramite"`, ¿qué instrucción, situada antes de las demás, ordena los trámites numéricamente por prioridad ascendente?
+Una plantilla XSLT 1.0 procesa X1 con `d` vinculado al mismo espacio de nombres que en la pregunta 11. Dentro de `xsl:for-each` con `select="/d:tramites/d:tramite"`, ¿qué instrucción inicial ordena los trámites numéricamente por prioridad ascendente?
 
 - A) `<xsl:sort select="d:prioridad" data-type="number" order="ascending"/>`
 - B) `<xsl:sort select="d:prioridad" data-type="text" order="ascending"/>`

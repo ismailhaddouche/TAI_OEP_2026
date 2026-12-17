@@ -219,7 +219,7 @@
     },
     {
       "id": 44,
-      "front": "Anotación JPA que representa una relación desde varias entidades hacia una misma entidad.",
+      "front": "Anotación de Jakarta Persistence para una asociación en la que cada instancia referencia como máximo un destino y varias instancias pueden compartir ese mismo destino.",
       "back": "@ManyToOne"
     },
     {
@@ -229,12 +229,12 @@
     },
     {
       "id": 46,
-      "front": "Atributo de anotaciones JPA que identifica la propiedad propietaria de una relación bidireccional.",
+      "front": "Atributo de Jakarta Persistence declarado en el lado inverso de una asociación bidireccional, cuyo valor es el nombre del atributo del lado propietario.",
       "back": "mappedBy"
     },
     {
       "id": 47,
-      "front": "Estrategia de carga que aplaza la recuperación de una asociación persistente hasta su utilización cuando es posible.",
+      "front": "Estrategia de Jakarta Persistence que indica al proveedor que puede aplazar la carga de una asociación hasta que se acceda a ella.",
       "back": "LAZY"
     },
     {
