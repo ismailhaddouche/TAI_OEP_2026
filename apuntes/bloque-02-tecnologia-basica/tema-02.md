@@ -219,18 +219,56 @@ FireWire (IEEE 1394): interfaz histórica con comunicación entre dispositivos y
 
 ### 2.4. Bluetooth, Wi-Fi y otras conexiones inalámbricas
 
+#### 2.4.1. Bluetooth
+
+<u>Bluetooth</u> opera en la banda de 2,4 GHz. Bluetooth Classic (BR/EDR) es habitual en audio y conexiones de corto alcance. Bluetooth Low Energy (LE) está diseñado para reducir el consumo y se utiliza en sensores, periféricos de interacción y aplicaciones de audio compatibles.
+
+| Versión | Característica principal |
+| --- | --- |
+| 1.x | Bluetooth clásico con tasa bruta básica (BR) de 1 Mbit/s. La versión 1.2 incorporó el salto de frecuencia adaptativo para evitar canales con interferencias. |
+| 2.0 + EDR y 2.1 + EDR | EDR (Enhanced Data Rate) elevó la tasa bruta hasta 3 Mbit/s. La versión 2.1 incorporó Secure Simple Pairing (SSP) para simplificar el emparejamiento. |
+| 3.0 + HS | El modo de alta velocidad (High Speed) permitía utilizar un enlace IEEE 802.11 para transferir datos entre equipos compatibles. |
+| 4.0 | Introdujo Bluetooth LE, con un modo de radio de 1 Mbit/s y funcionamiento optimizado para bajo consumo. |
+| 4.1 | Amplió las posibilidades de conexión y los roles que pueden desempeñar los dispositivos LE. |
+| 4.2 | Amplió la longitud de los paquetes de datos LE e introdujo mejoras de privacidad y emparejamiento seguro. |
+| 5.0 | Añadió a LE el modo de 2 Mbit/s, el modo codificado de mayor alcance y menor velocidad, y los anuncios extendidos para el descubrimiento y la difusión. |
+| 5.1 | Añadió la detección de dirección mediante el ángulo de llegada (AoA) o de salida (AoD) de la señal. |
+| 5.2 | Introdujo canales isócronos en LE, que permiten transportar audio sincronizado y sirven de base para LE Audio. |
+| 5.3 | Mejoró la clasificación de canales y la adaptación de la conexión LE a distintos niveles de actividad. |
+| 5.4 | Incorporó anuncios periódicos con respuestas (PAwR, Periodic Advertising with Responses) y datos de anuncio cifrados. |
+| 6.0 | Introdujo Channel Sounding para estimar la distancia entre dispositivos compatibles. |
+| 6.1 | Introdujo intervalos aleatorios de renovación de las direcciones privadas resolubles (RPA) para mejorar la privacidad. |
+| 6.2 | Redujo el intervalo mínimo de conexión LE, lo que permite responder antes en ratones, teclados y otros periféricos compatibles. |
+| 6.3 | Mejoró la precisión de las mediciones de distancia mediante Channel Sounding. |
+| 7.0 | Introdujo HDT (High Data Throughput) en LE, con una tasa de hasta 7,5 Mbit/s en la capa física de dispositivos compatibles. |
+
+El emparejamiento establece una relación entre los dispositivos. Para utilizar una función, ambos deben admitir el modo y el perfil correspondientes. Por ejemplo, los teclados y ratones compatibles se comunican mediante el perfil HID en Bluetooth Classic o el perfil HID over GATT (HOGP) en Bluetooth LE.
+
+#### 2.4.2. Wi-Fi
+
+<u>Wi-Fi</u> permite conectar equipos a una red de área local inalámbrica basada en la familia de estándares IEEE 802.11. La generación indica las funciones de la conexión y las bandas que pueden utilizar los equipos compatibles.
+
+| Generación | Estándar IEEE | Bandas | Característica principal |
+| --- | --- | --- | --- |
+| Histórica | 802.11a | 5 GHz | Hasta 54 Mbit/s de tasa física. |
+| Histórica | 802.11b | 2,4 GHz | Hasta 11 Mbit/s de tasa física. |
+| Histórica | 802.11g | 2,4 GHz | Elevó la tasa física en 2,4 GHz hasta 54 Mbit/s. |
+| Wi-Fi 4 | 802.11n | 2,4 y 5 GHz | Usa varias antenas mediante MIMO (Multiple Input Multiple Output) y admite canales de hasta 40 MHz. |
+| Wi-Fi 5 | 802.11ac | 5 GHz | Admite canales de hasta 160 MHz y MIMO multiusuario (MU-MIMO) en sentido descendente con equipos compatibles. |
+| Wi-Fi 6 | 802.11ax | 2,4 y 5 GHz | Utiliza OFDMA (acceso múltiple por división ortogonal de frecuencias) para repartir el canal entre varios equipos. |
+| Wi-Fi 6E | 802.11ax | Añade 6 GHz | Extiende Wi-Fi 6 a la banda de 6 GHz, con más espectro disponible donde la regulación lo permite. |
+| Wi-Fi 7 | 802.11be | 2,4, 5 y 6 GHz | Admite MLO (Multi-Link Operation) para usar varios enlaces y canales de hasta 320 MHz en 6 GHz donde se autoricen. |
+
+La conexión utiliza una banda y unas funciones compatibles con ambos extremos. IEEE 802.11bn (Wi-Fi 8) está en fase de borrador y se orienta a mejorar la fiabilidad y reducir la latencia. Las tasas físicas máximas y los modos de red se desarrollan en el [Bloque IV, tema 6, apartado 7.1](../bloque-04-sistemas-y-comunicaciones/tema-06.md#71-wi-fi).
+
+Wi-Fi Direct permite la comunicación directa entre dispositivos compatibles sin un punto de acceso externo convencional.
+
+#### 2.4.3. Otras conexiones inalámbricas
+
 | Tecnología | Características |
 | --- | --- |
-| Bluetooth Classic (BR/EDR) | Comunicaciones de corto alcance, audio y perfiles de datos. |
-| Bluetooth Low Energy (LE) | Comunicaciones optimizadas para bajo consumo y diferentes topologías; admite perfiles de interacción y audio compatibles. |
-| Wi-Fi | Conexión mediante redes inalámbricas locales basadas en IEEE 802.11. |
-| Wi-Fi Direct | Comunicación directa entre dispositivos compatibles sin un punto de acceso externo convencional. |
 | NFC (Near Field Communication) | Comunicación a muy corta distancia, identificación y establecimiento de intercambios. |
 | Infrarrojos | Comunicación óptica de corto alcance, generalmente condicionada por la alineación. |
-
-Bluetooth: 2,4 GHz. Emparejamiento: relación entre dispositivos. Los perfiles y servicios dependen de la compatibilidad, no solo de la versión.
-
-Los teclados y ratones compatibles se comunican mediante el perfil HID en Bluetooth Classic o el perfil HID over GATT (HOGP) en Bluetooth Low Energy.
 
 ## 3. Administración de periféricos
 
@@ -1598,8 +1636,14 @@ Configuración: cámara, micrófono, altavoces, permisos, actualizaciones y cone
 - [Linux Kernel — Kbuild y módulos integrados](https://docs.kernel.org/kbuild/kbuild.html#modules-builtin).
 - [kmod — Manual de lsmod](https://man7.org/linux/man-pages/man8/lsmod.8.html).
 - [Bluetooth SIG — Visión general de la tecnología Bluetooth](https://www.bluetooth.com/learn-about-Bluetooth/tech-overview/).
+- [Bluetooth SIG — Historial de cambios de la especificación Bluetooth Core](https://www.bluetooth.com/wp-content/uploads/Files/Specification/HTML/Core_v7.0/out/en/architecture,-change-history,-and-conventions/core-specification-change-history.html).
+- [Bluetooth SIG — Bluetooth Core 7.0 y High Data Throughput](https://www.bluetooth.com/bluetooth-core-7-0-feature-overview/).
 - [Bluetooth SIG — Human Interface Device Profile](https://www.bluetooth.com/specifications/specs/human-interface-device-profile-1-0/).
 - [Bluetooth SIG — HID over GATT Profile](https://www.bluetooth.com/specifications/specs/hid-over-gatt-profile-hogp/).
+- [Cisco — Estándares IEEE 802.11 y bandas de Wi-Fi](https://www.cisco.com/c/en/us/td/docs/wireless/controller/9800/technical-reference/wireless-rf-reference-guide.html).
+- [Wi-Fi Alliance — Wi-Fi 6E y la banda de 6 GHz](https://www.globenewswire.com/news-release/2020/01/03/1965987/0/en/Wi-Fi-Alliance-brings-Wi-Fi-6-into-6-GHz.html).
+- [Wi-Fi Alliance — Funciones de Wi-Fi CERTIFIED 7](https://www.globenewswire.com/news-release/2024/01/08/2805409/0/en/wi-fi-alliance-introduces-wi-fi-certified-7.html).
+- [IEEE 802.11 — Proyecto P802.11bn de alta fiabilidad](https://www.ieee802.org/11/PARs/P802.11bn_PAR.pdf).
 - [Apple — Conectores de iPhone 14 y iPhone 15](https://www.apple.com/es/iphone/compare/?modelList=iphone-15%2Ciphone-15-pro%2Ciphone-14).
 - [Apple — Conectores FireWire](https://help.apple.com/logicpro/mac/9.1.6/en/logicpro/usermanual/chapter_2_section_2.html).
 - [Apple — Información del Sistema del Mac](https://support.apple.com/es-es/guide/mac-help/syspr35536/mac).

@@ -471,7 +471,7 @@ Infraestructura: mediante AP; ad hoc (IBSS): sin AP; Wi-Fi Direct: conexión ent
 | Tecnología | Características |
 | --- | --- |
 | Bluetooth Classic | Banda de 2,4 GHz; audio y conexiones personales, hasta 3 Mbit/s brutos con EDR. |
-| Bluetooth LE | Bajo consumo, sensores y servicios personales; PHY de 1 o 2 Mbit/s y modos codificados de menor tasa. Bluetooth Mesh se basa en LE. |
+| Bluetooth LE | Bajo consumo, sensores y servicios personales; modos de radio de 1 o 2 Mbit/s y modos codificados de menor tasa. Bluetooth 7.0 añade modos HDT de mayor tasa. Bluetooth Mesh se basa en LE. |
 | NFC (Near Field Communication) | 13,56 MHz; comunicación a muy corta distancia. |
 | RFID (Radio Frequency Identification) | Identificación por radio mediante etiquetas y lectores; distintas bandas y modalidades. |
 | Zigbee | Redes de bajo consumo sobre IEEE 802.15.4, con soporte de malla. |
@@ -537,5 +537,6 @@ LPWAN: largo alcance y bajo consumo, baja capacidad. Satélite: LEO (baja), MEO 
 - [ITU-T G.9807.1: XGS-PON](https://www.itu.int/rec/T-REC-G.9807.1/en).
 - [IEEE Technology Navigator: fibra óptica plástica](https://technav.ieee.org/topic/plastic-optical-fiber/).
 - [Bluetooth SIG — Bluetooth Low Energy Primer](https://www.bluetooth.com/bluetooth-le-primer/).
+- [Bluetooth SIG — Bluetooth Core 7.0 y High Data Throughput](https://www.bluetooth.com/bluetooth-core-7-0-feature-overview/).
 - [IEEE 802.15.7](https://standards.ieee.org/ieee/802.15.7/6820/).
 - [oneM2M](https://www.onem2m.org/).

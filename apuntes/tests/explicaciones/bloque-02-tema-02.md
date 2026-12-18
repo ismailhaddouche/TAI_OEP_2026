@@ -260,7 +260,7 @@ El wear leveling distribuye ciclos de escritura y borrado entre los bloques fís
 
 ## Pregunta 65 · D
 
-Wi-Fi Direct permite a dispositivos compatibles formar un grupo para comunicarse entre sí. Uno de ellos coordina el grupo, sin requerir un punto de acceso externo convencional. [Microsoft Learn, Wi-Fi Direct](https://learn.microsoft.com/en-us/windows/win32/nativewifi/about-the-wi-fi-direct-api) · [Bloque II, tema 2, § 2.4](../../bloque-02-tecnologia-basica/tema-02.md#24-bluetooth-wi-fi-y-otras-conexiones-inalámbricas).
+Wi-Fi Direct permite a dispositivos compatibles formar un grupo para comunicarse entre sí. Uno de ellos coordina el grupo, sin requerir un punto de acceso externo convencional. [Microsoft Learn, Wi-Fi Direct](https://learn.microsoft.com/en-us/windows/win32/nativewifi/about-the-wi-fi-direct-api) · [Bloque II, tema 2, § 2.4.2](../../bloque-02-tecnologia-basica/tema-02.md#242-wi-fi).
 
 ## Pregunta 66 · B
 
@@ -376,7 +376,7 @@ CPS significa caracteres por segundo. Es una unidad habitual para la velocidad d
 
 ## Pregunta 94 · D
 
-Bluetooth utiliza la banda ISM de 2,4 GHz. Dentro de esa banda, sus modos distribuyen la comunicación entre distintos canales. [Bluetooth SIG, banda de operación](https://www.bluetooth.com/learn-about-bluetooth/key-attributes/reliability/) · [Bloque II, tema 2, § 2.4](../../bloque-02-tecnologia-basica/tema-02.md#24-bluetooth-wi-fi-y-otras-conexiones-inalámbricas).
+Bluetooth utiliza la banda ISM de 2,4 GHz. Dentro de esa banda, sus modos distribuyen la comunicación entre distintos canales. [Bluetooth SIG, banda de operación](https://www.bluetooth.com/learn-about-bluetooth/key-attributes/reliability/) · [Bloque II, tema 2, § 2.4.1](../../bloque-02-tecnologia-basica/tema-02.md#241-bluetooth).
 
 ## Pregunta 95 · A
 
