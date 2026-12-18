@@ -64,7 +64,7 @@ MongoDB garantiza la atomicidad a nivel de un solo documento. Las garantías que
 
 ## Pregunta 16 · B
 
-Cada fragmento conserva la estructura de la tabla y recibe un grupo de sus filas según el departamento. [Bloque II, tema 5, § 8.1](../../bloque-02-tecnologia-basica/tema-05.md#81-partición-replicación-y-escalabilidad).
+Cada fragmento mantiene todas las columnas y recibe las filas de su departamento. La distribución de esos fragmentos entre nodos recibe el nombre de sharding. [Bloque II, tema 5, § 8.1](../../bloque-02-tecnologia-basica/tema-05.md#81-partición-replicación-y-escalabilidad).
 
 ## Pregunta 17 · C
 
@@ -80,11 +80,11 @@ El pool mantiene conexiones reutilizables que la aplicación toma y devuelve. As
 
 ## Pregunta 20 · B
 
-La instancia es la parte en ejecución que gestiona los archivos de la base de datos. Una sesión corresponde al contexto de trabajo de un usuario. [Bloque II, tema 5, § 2.4](../../bloque-02-tecnologia-basica/tema-05.md#24-instancia-conexiones-y-sesiones).
+La instancia de Oracle Database 19c reúne la SGA y los procesos de fondo que gestionan los archivos. La sesión mantiene el contexto de trabajo de un usuario. [Bloque II, tema 5, § 2.4](../../bloque-02-tecnologia-basica/tema-05.md#24-instancia-conexiones-y-sesiones).
 
 ## Pregunta 21 · C
 
-El motor aplica las restricciones y coordina las operaciones concurrentes de los clientes. El catálogo conserva la descripción de las reglas que utiliza el gestor. [Bloque II, tema 5, § 1.1](../../bloque-02-tecnologia-basica/tema-05.md#11-concepto-y-componentes).
+El motor aplica las restricciones y coordina las operaciones concurrentes de los clientes. El catálogo conserva la descripción de las reglas que utiliza el gestor. [Bloque II, tema 5, § 1.1](../../bloque-02-tecnologia-basica/tema-05.md#11-base-de-datos-y-funciones-del-sgbd).
 
 ## Pregunta 22 · B
 
@@ -96,7 +96,7 @@ Un Bag es una colección sin orden posicional que admite ocurrencias repetidas d
 
 ## Pregunta 24 · D
 
-La VDBE ejecuta el programa de instrucciones que resulta de compilar la consulta. El pager gestiona las páginas y el módulo B-tree organiza los datos de las tablas y los índices. [Bloque II, tema 5, ` 2.2](../../bloque-02-tecnologia-basica/tema-05.md#22-procesamiento-de-consultas-y-gestión-de-datos).
+La VDBE ejecuta el programa de instrucciones que resulta de compilar la consulta. El pager gestiona las páginas y el módulo B-tree organiza los datos de las tablas y los índices. [Bloque II, tema 5, § 2.2](../../bloque-02-tecnologia-basica/tema-05.md#22-procesamiento-de-consultas-y-gestión-de-datos).
 
 ## Pregunta 25 · A
 
@@ -172,7 +172,7 @@ Cada transacción espera un recurso retenido por la otra y ninguna puede continu
 
 ## Pregunta 43 · A
 
-El identificador de objeto distingue la identidad persistente de los valores de sus atributos. Por eso dos objetos con el mismo estado pueden tener OID distintos. [Bloque II, tema 5, § 4.1](../../bloque-02-tecnologia-basica/tema-05.md#41-bases-de-datos-orientadas-a-objetos).
+El OID representa la identidad persistente y es independiente de los valores de los atributos. Por eso dos objetos con el mismo estado pueden tener OID distintos. [Bloque II, tema 5, § 4.1](../../bloque-02-tecnologia-basica/tema-05.md#41-bases-de-datos-orientadas-a-objetos).
 
 ## Pregunta 44 · B
 
@@ -188,7 +188,7 @@ Una copia de seguridad que conserva un estado anterior permite recuperar los dat
 
 ## Pregunta 47 · B
 
-El OID representa la identidad persistente que asigna el gestor y permanece independiente del contenido de los atributos. [Bloque II, tema 5, § 4.1](../../bloque-02-tecnologia-basica/tema-05.md#41-bases-de-datos-orientadas-a-objetos).
+Stone supervisa el repositorio de objetos y Gem atiende una sesión del cliente. LGWR y DBW son procesos de Oracle Database. [Bloque II, tema 5, § 4.2](../../bloque-02-tecnologia-basica/tema-05.md#42-componentes-y-lenguajes-de-objetos) y [§ 2.4](../../bloque-02-tecnologia-basica/tema-05.md#24-instancia-conexiones-y-sesiones).
 
 ## Pregunta 48 · B
 
@@ -292,7 +292,7 @@ T1 lee dos veces la misma fila y obtiene valores distintos por una actualizació
 
 ## Pregunta 73 · C
 
-AOF registra operaciones que Redis puede reproducir al cargar los datos. RDB guarda instantáneas y TTL y LRU están relacionados con caducidad y expulsión. [Bloque II, tema 5, § 5.2](../../bloque-02-tecnologia-basica/tema-05.md#52-clave-valor-y-redis).
+AOF registra las operaciones de escritura que Redis puede reproducir al recuperar los datos. RDB guarda instantáneas. TTL indica el tiempo restante hasta la caducidad y Sentinel supervisa las réplicas. [Bloque II, tema 5, § 5.2](../../bloque-02-tecnologia-basica/tema-05.md#52-clave-valor-y-redis) y [§ 9.2](../../bloque-02-tecnologia-basica/tema-05.md#92-monitorización-disponibilidad-y-copias).
 
 ## Pregunta 74 · A
 
@@ -328,7 +328,7 @@ En la replicación síncrona, el cliente espera a que se reciban las confirmacio
 
 ## Pregunta 82 · B
 
-WiredTiger es el motor de almacenamiento predeterminado de MongoDB 8.0. InnoDB y Aria son motores de MySQL y MariaDB, respectivamente. H2 utiliza MVStore para su almacenamiento persistente. [Bloque II, tema 5, ` 5.3](../../bloque-02-tecnologia-basica/tema-05.md#53-documentos-y-mongodb).
+WiredTiger es el motor de almacenamiento predeterminado de MongoDB 8.0. InnoDB y Aria son motores de MySQL y MariaDB, respectivamente. H2 utiliza MVStore para su almacenamiento persistente. [Bloque II, tema 5, § 5.3](../../bloque-02-tecnologia-basica/tema-05.md#53-documentos-y-mongodb).
 
 ## Pregunta 83 · B
 
@@ -336,7 +336,7 @@ Las versiones de una celda HBase comparten su identificador de fila, familia y c
 
 ## Pregunta 84 · B
 
-Query Store mantiene un historial de consultas, planes y estadísticas de ejecución. Permite comparar el rendimiento de una consulta antes y después de un cambio de plan. [Bloque II, tema 5, ` 9.2](../../bloque-02-tecnologia-basica/tema-05.md#92-monitorización-disponibilidad-y-copias).
+Query Store mantiene un historial de consultas, planes y estadísticas de ejecución. Permite comparar el rendimiento de una consulta antes y después de un cambio de plan. [Bloque II, tema 5, § 9.2](../../bloque-02-tecnologia-basica/tema-05.md#92-monitorización-disponibilidad-y-copias).
 
 ## Pregunta 85 · A
 
@@ -344,11 +344,11 @@ ODL, Object Definition Language, define los tipos, clases y relaciones del model
 
 ## Pregunta 86 · A
 
-`mongos` enruta las peticiones del cliente. Los servidores de configuración conservan los metadatos de distribución y las instancias `mongod` de los fragmentos guardan los datos. [Bloque II, tema 5, ` 8.1](../../bloque-02-tecnologia-basica/tema-05.md#81-partición-replicación-y-escalabilidad).
+`mongos` enruta las peticiones del cliente. Los servidores de configuración conservan los metadatos de distribución y las instancias `mongod` de los fragmentos guardan los datos. [Bloque II, tema 5, § 8.1](../../bloque-02-tecnologia-basica/tema-05.md#81-partición-replicación-y-escalabilidad).
 
 ## Pregunta 87 · D
 
-Las dos sesiones partieron del mismo valor. La segunda escritura sobrescribió la primera y su efecto quedó fuera del saldo final. [Bloque II, tema 5, § 6.2](../../bloque-02-tecnologia-basica/tema-05.md#62-anomalías-y-niveles-de-aislamiento).
+Las dos sesiones partieron del mismo valor. La segunda escritura sobrescribió la primera y se perdió el efecto de la primera actualización. [Bloque II, tema 5, § 6.2](../../bloque-02-tecnologia-basica/tema-05.md#62-anomalías-y-niveles-de-aislamiento).
 
 ## Pregunta 88 · A
 
@@ -356,7 +356,7 @@ Un hash agrupa varios campos identificados por nombre bajo la misma clave. Una l
 
 ## Pregunta 89 · D
 
-Apache CouchDB es un gestor documental que almacena documentos JSON y proporciona una interfaz HTTP. Cassandra, Redis y GemStone/S siguen modelos distintos. [Bloque II, tema 5, § 1.3](../../bloque-02-tecnologia-basica/tema-05.md#13-tecnologías-por-modelo).
+Apache CouchDB almacena documentos JSON y permite operar sobre ellos mediante su API HTTP. Redis 8.0 también admite JSON, dentro de su modelo clave-valor. [Bloque II, tema 5, § 1.3](../../bloque-02-tecnologia-basica/tema-05.md#13-tecnologías-por-modelo).
 
 ## Pregunta 90 · B
 
@@ -368,7 +368,7 @@ Un checkpoint establece una referencia de recuperación que permite acotar qué 
 
 ## Pregunta 92 · C
 
-El failover o conmutación por fallo transfiere el servicio a un nodo preparado para sustituir al que ha fallado. Así se recupera la disponibilidad del servicio. [Bloque II, tema 5, § 9.2](../../bloque-02-tecnologia-basica/tema-05.md#92-monitorización-disponibilidad-y-copias).
+La conmutación por fallo (failover) transfiere el servicio a una réplica. Redis Sentinel supervisa el primario y coordina la promoción si detecta un fallo. [Bloque II, tema 5, § 9.2](../../bloque-02-tecnologia-basica/tema-05.md#92-monitorización-disponibilidad-y-copias).
 
 ## Pregunta 93 · C
 

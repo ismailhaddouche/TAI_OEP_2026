@@ -4,9 +4,9 @@
 
 ## 1. Cuestionario
 
-**1.** Se necesita un motor de MySQL que admita transacciones ACID y bloqueo a nivel de fila. Seleccione el adecuado.
+**1.** En MySQL 8.4 se necesita un motor que admita transacciones ACID y bloqueos por filas. ¿Cuál cumple ambos requisitos?
 
-- a) MEMORY como motor transaccional.
+- a) MEMORY.
 - b) MyISAM.
 - c) InnoDB.
 - d) CSV.
@@ -18,7 +18,7 @@
 - c) Existen modelos clave-valor, documentales y de grafos.
 - d) Ningún sistema NoSQL admite transacciones ACID.
 
-**3.** En una transferencia bancaria se confirma el cargo pero no el abono debido a un fallo. ¿Qué propiedad ACID se incumple principalmente?
+**3.** El cargo y el abono de una transferencia bancaria forman una sola transacción. Tras un fallo solo queda aplicado el cargo. ¿Qué propiedad ACID se incumple principalmente?
 
 - a) Atomicidad.
 - b) Aislamiento.
@@ -137,7 +137,7 @@
 - c) Sustituir el gestor de recuperación.
 - d) Eliminar todas las transacciones concurrentes.
 
-**20.** En Oracle Database, ¿qué término designa las estructuras de memoria y los procesos que gestionan los archivos de la base de datos?
+**20.** En Oracle Database 19c, ¿qué término designa las estructuras de memoria y los procesos que gestionan los archivos de la base de datos?
 
 - a) Esquema de usuario.
 - b) Instancia de base de datos.
@@ -165,7 +165,7 @@
 - c) Bag.
 - d) List como colección no ordenada.
 
-**24.** ¿Qué componente de SQLite 3.50 ejecuta las instrucciones a las que el gestor ha compilado una consulta SQL?
+**24.** ¿Qué componente de SQLite 3.50 ejecuta el código generado al compilar una consulta SQL?
 
 - a) El analizador sintáctico.
 - b) El gestor de páginas (pager).
@@ -182,7 +182,7 @@
 **26.** En Redis se quiere recuperar una clasificación en la que cada miembro tenga una puntuación y pueda consultarse en ese orden. Seleccione la estructura adecuada.
 
 - a) Hash sin orden de puntuación.
-- b) Sorted set.
+- b) Conjunto ordenado (sorted set).
 - c) String.
 - d) Set ordinario.
 
@@ -326,12 +326,12 @@
 - c) Una copia de seguridad capaz de restaurar un estado anterior al borrado.
 - d) La promoción a primario de una réplica actualizada.
 
-**47.** ¿Qué distingue al OID de una base de datos orientada a objetos?
+**47.** En GemStone/S 64 Bit 3.7, ¿qué proceso supervisa el repositorio de objetos?
 
-- a) Se obtiene a partir de la dirección de memoria física del objeto.
-- b) Lo genera el gestor con independencia de los valores de los atributos.
-- c) Equivale al conjunto completo de atributos del objeto.
-- d) Cambia cada vez que se modifica un atributo.
+- a) Gem.
+- b) Stone.
+- c) LGWR.
+- d) DBW.
 
 **48.** Al utilizar Hibernate como ORM en una aplicación, su función consiste en:
 
@@ -508,12 +508,12 @@
 - c) Actualización perdida.
 - d) Lectura no repetible.
 
-**73.** Una instancia Redis debe restaurar los datos reproduciendo operaciones de escritura registradas desde su inicio o desde la reescritura del archivo. ¿Qué mecanismo de persistencia utiliza?
+**73.** Tras reiniciar Redis 8.0 se reconstruye el estado de los datos reproduciendo las operaciones que quedaron registradas. ¿Qué mecanismo de persistencia registra esas operaciones?
 
 - a) RDB.
 - b) TTL.
 - c) AOF.
-- d) LRU.
+- d) Redis Sentinel.
 
 **74.** ¿Qué caracteriza a MVCC?
 
@@ -620,7 +620,7 @@
 - c) Conjunto.
 - d) Conjunto ordenado.
 
-**89.** Una aplicación necesita un SGBD documental que almacene documentos JSON y exponga una API HTTP para operar sobre ellos. ¿Cuál de los productos propuestos corresponde a ese modelo?
+**89.** Una aplicación necesita un SGBD documental cuya interfaz nativa de acceso a documentos JSON sea una API HTTP. ¿Cuál de los productos propuestos corresponde a ese modelo?
 
 - a) Apache Cassandra.
 - b) Redis.
@@ -641,7 +641,7 @@
 - c) Eliminar el historial del registro y repetir todas las operaciones al reiniciar.
 - d) Crear un volcado completo que sustituya a la última copia de seguridad.
 
-**92.** Un SGBD cuenta con una réplica prevista para asumir el servicio cuando falla el primario. ¿Cómo se denomina el paso del servicio a esa réplica?
+**92.** En un despliegue con Redis Sentinel, una réplica se promociona para asumir el servicio tras un fallo del primario. ¿Qué operación ha coordinado Sentinel?
 
 - a) Refresco de una vista materializada.
 - b) Reparto horizontal de los datos.

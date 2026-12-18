@@ -6,10 +6,11 @@
       "subtitle": "Arquitectura, integridad y transacciones",
       "cards": [
         {
-          "title": "Arquitectura y acceso",
+          "title": "SGBD, arquitectura y acceso",
           "lines": [
+            "La **base de datos** reúne la información. El **SGBD** aplica reglas de integridad, coordina accesos y facilita la recuperación.",
             "**Externo**: vistas. **Conceptual**: esquema lógico global. **Interno**: almacenamiento físico.",
-            "**Independencia física**: cambiar índices manteniendo el esquema. La lógica permite conservar vistas ante cambios del esquema.",
+            "**Independencia física**: cambia el almacenamiento sin alterar el esquema. **Lógica**: conserva las vistas ante cambios del esquema.",
             "**SQLite**: embebido. **Cliente-servidor**: la conexión es el canal y la sesión mantiene el contexto de la cuenta.",
             "**Oracle 19c**: la instancia reúne memoria **SGA** y procesos como **DBW** (datos) y **LGWR** (registro redo)."
           ]
@@ -20,7 +21,7 @@
             "**Analizador** valida. **Optimizador** elige el plan. **Ejecutor** lo aplica.",
             "**SQLite 3.50** ejecuta con **VDBE**. **PostgreSQL 17** cataloga relaciones en **pg_class**.",
             "**B+**: rangos. **Hash**: igualdad. Mantener índices añade trabajo a las escrituras.",
-            "**LSM**: Memtable, SSTables y compactación. **Bloom** descarta ausencias y admite falsos positivos."
+            "**LSM**: Memtable, SSTables y compactación. En **Bloom**, un negativo confirma la ausencia. Puede haber falsos positivos."
           ]
         },
         {
@@ -45,7 +46,7 @@
           "lines": [
             "**Sucia**: leer sin confirmar; **no repetible**: releer fila modificada; **fantasma**: cambia el conjunto que satisface la condición.",
             "Serializable equivale a algún orden serial de las transacciones confirmadas; puede exigir reintentos.",
-            "**PostgreSQL**: Read Uncommitted equivale a Read Committed; Repeatable Read evita fantasmas, no todas las anomalías."
+            "**PostgreSQL 17**: Read Uncommitted equivale a Read Committed. Repeatable Read evita fantasmas, aunque admite otras anomalías de serialización."
           ]
         },
         {
@@ -81,7 +82,7 @@
           "title": "Columnas anchas y grafos",
           "lines": [
             "**Cassandra 5.0**: la clave de partición ubica las filas. Las columnas de agrupación ordenan cada partición.",
-            "**HBase**: familias de columnas y versiones de celda por marca temporal.",
+            "**HBase 2.5**: familias de columnas y versiones de celda por marca temporal.",
             "**Neo4j 5.26 LTS** consulta con Cypher. **RDF** representa triples consultables con SPARQL."
           ]
         },
@@ -91,15 +92,15 @@
             "**Partición**: reparte subconjuntos. **Replicación**: mantiene copias.",
             "**Síncrona**: espera confirmaciones. **Asíncrona**: una réplica puede ir retrasada.",
             "**Failover**: una réplica asume el servicio. **2PC** coordina la confirmación entre nodos.",
-            "**mongos** dirige consultas a fragmentos. **Redis Sentinel** coordina el failover."
+            "**mongos** dirige consultas a fragmentos. **Redis Sentinel** supervisa réplicas y coordina la promoción."
           ]
         },
         {
           "title": "Consistencia distribuida",
           "lines": [
-            "**CAP**: ante una partición de red, consistencia y disponibilidad simultáneas son incompatibles.",
+            "**CAP**: ante una partición de red, es imposible garantizar a la vez linealizabilidad y disponibilidad.",
             "**BASE**: disponibilidad básica, estado blando y consistencia eventual.",
-            "**Cuórum**: R + W > N solapa lectura y escritura. 2W > N solapa dos escrituras."
+            "**Cuórum**: R + W > N solapa lectura y escritura. 2W > N solapa dos escrituras. La linealizabilidad exige garantías adicionales."
           ]
         },
         {

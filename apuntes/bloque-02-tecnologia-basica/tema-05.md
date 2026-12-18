@@ -4,7 +4,7 @@
 
 ## 1. Bases de datos y sistemas de gestión
 
-### 1.1. Concepto y componentes
+### 1.1. Base de datos y funciones del SGBD
 
 Una <u>base de datos</u> reúne datos relacionados para un fin, como gestionar expedientes. El <u>sistema de gestión de bases de datos</u> (SGBD, Database Management System o DBMS) es el software que permite definir su estructura, almacenar los datos, consultarlos y modificarlos.
 
@@ -117,7 +117,7 @@ flowchart TD
 | Catálogo o diccionario de datos | Conserva los metadatos de tablas, restricciones, permisos y estadísticas. |
 | Control de acceso | Comprueba los privilegios de la sesión. |
 
-El optimizador estima el coste de alternativas como recorrer la tabla o consultar un índice. El ejecutor aplica las operaciones elegidas en el plan.
+El optimizador compara planes que pueden diferir en la vía de acceso a los datos o en el orden de combinación de las tablas. El ejecutor aplica las operaciones elegidas en el plan.
 
 | SGBD | Componente concreto | Función |
 | --- | --- | --- |
