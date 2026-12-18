@@ -489,7 +489,7 @@ El **principio de mínimo privilegio** asigna a cada cuenta solo los permisos ne
 | Disponibilidad | Estado de las réplicas y retraso respecto al primario. Redis Sentinel puede detectar la caída del primario y coordinar la promoción de una réplica en un despliegue sin Redis Cluster. |
 | Copia y restauración | La copia conserva un estado recuperable de los datos. Una prueba de restauración permite comprobar que puede utilizarse y que los datos recuperados son coherentes. |
 
-La **conmutación por fallo** (failover) transfiere el servicio a una réplica preparada para asumirlo. El registro de transacciones ayuda a recuperar el estado tras un fallo del motor. Las copias permiten restaurar un estado anterior, por ejemplo si se pierde el almacenamiento o se propaga un borrado a las réplicas. Las [tareas de administración](../bloque-04-sistemas-y-comunicaciones/tema-02.md#11-funciones-rendimiento-y-disponibilidad) y los [procedimientos de copia y recuperación](../bloque-04-sistemas-y-comunicaciones/tema-02.md#6-backup-y-recuperación-de-bases-de-datos) se desarrollan en el tema 2 del bloque IV.
+La **conmutación por fallo** (failover) transfiere el servicio a una réplica preparada para asumirlo. El registro de transacciones ayuda a recuperar el estado tras un fallo del motor. Las copias permiten restaurar un estado anterior, por ejemplo si se pierde el almacenamiento o se propaga un borrado a las réplicas. Las [tareas de administración](../bloque-04-sistemas-y-comunicaciones/tema-02.md#11-funciones-rendimiento-y-disponibilidad) y los [procedimientos de copia y recuperación](../bloque-04-sistemas-y-comunicaciones/tema-02.md#34-backup-y-recuperación-de-bases-de-datos) se desarrollan en el tema 2 del bloque IV.
 
 ## Fuentes normativas y oficiales
 

@@ -159,7 +159,7 @@ Logins: identidad de instancia; usuarios: identidad de base. SSMS (SQL Server Ma
 
 Los puertos son configurables. MongoDB: mongosh y Compass para administración.
 
-## 2. Sistemas de almacenamiento
+## 2. Sistemas de almacenamiento y su virtualización
 
 ### 2.1. Modalidades de almacenamiento
 
@@ -220,132 +220,9 @@ La <u>virtualización del almacenamiento</u> abstrae los dispositivos físicos y
 | CI (Converged Infrastructure) | Integra cómputo, red y almacenamiento prevalidado. |
 | HCI (Hyper-Converged Infrastructure) | Cómputo y almacenamiento definido por software en nodos de clúster. |
 
-## 3. Virtualización de sistemas y puestos de usuario
+## 3. Políticas, sistemas y procedimientos de backup y su recuperación
 
-### 3.1. Hipervisores y técnicas
-
-La <u>virtualización</u> permite presentar recursos físicos como recursos lógicos. Una **máquina virtual** (VM, Virtual Machine) recibe procesadores, memoria y dispositivos virtuales, y arranca su propio sistema operativo **invitado**. El **hipervisor** o VMM (Virtual Machine Monitor) gestiona su ejecución y el acceso al equipo **anfitrión**.
-
-| Tipo | Característica | Ejemplos |
-| --- | --- | --- |
-| Tipo 1 (bare metal) | Sobre hardware; puede tener entorno de gestión. | ESXi, Hyper-V, Xen, KVM. |
-| Tipo 2 (hosted) | Sobre SO anfitrión. | Oracle VirtualBox, VMware Workstation. |
-
-![Hipervisor tipo 1 directamente sobre hardware y tipo 2 sobre un sistema operativo anfitrión.](../../recursos/imagenes/hipervisores-tipo-1-2.svg)
-
-Por ejemplo, **VirtualBox** permite instalar y arrancar Debian en una máquina virtual desde un equipo que ya ejecuta Windows. Windows es el anfitrión, Debian es el invitado y VirtualBox es el hipervisor de tipo 2.
-
-| Técnica | Función |
-| --- | --- |
-| Virtualización completa | Invitado sin modificaciones específicas. |
-| Paravirtualización | Invitado coopera mediante interfaces adaptadas. |
-| Asistencia hardware | Intel VT-x, AMD-V. |
-| EPT / NPT | Asistencia a traducción de memoria de invitados. |
-| IOMMU | Control DMA y asignación directa de dispositivos. |
-| virtio | Controladores paravirtualizados KVM/QEMU. |
-| Emulación | Reproduce otra arquitectura o dispositivo mediante software. |
-
-KVM (Kernel-based Virtual Machine) integra virtualización en núcleo Linux; QEMU complementa emulación y dispositivos; libvirt administra virtualización. Hyper-V utiliza partición raíz de administración.
-
-### 3.2. Recursos, formatos y redes
-
-| Concepto | Función |
-| --- | --- |
-| vCPU | Procesador virtual. |
-| Ballooning | Controlador invitado solicita o libera páginas según instrucciones del hipervisor. |
-| Overcommit | Asignación virtual superior a recursos físicos. |
-| NUMA | Acceso no uniforme a memoria. |
-| Plantilla | Imagen base para nuevas VM. |
-| Snapshot / clon | Estado puntual / copia utilizable. |
-
-| Formato | Uso |
-| --- | --- |
-| VMDK | Discos VMware. |
-| VHD / VHDX | Discos Hyper-V. |
-| QCOW2 | Discos QEMU; asignación dinámica y snapshots internos. |
-| RAW | Bloques sin formato de imagen complejo. |
-| VDI | Formato de disco VirtualBox. |
-| OVF (Open Virtualization Format) | Descriptor y archivos de appliance virtual. |
-| OVA (Open Virtual Appliance) | Empaqueta OVF y archivos asociados en un archivo. |
-
-| Red virtual | Función |
-| --- | --- |
-| Bridge | Puente a red externa. |
-| NAT | Traducción de direcciones. |
-| Host-only | Comunicación con anfitrión e invitados del segmento. |
-| Interna | Comunicación entre invitados aislados. |
-| VLAN | Segmentación lógica de red. |
-
-### 3.3. Plataformas, clúster y migración
-
-| Plataforma | Herramientas |
-| --- | --- |
-| VMware vSphere | ESXi: hipervisor; vCenter Server: gestión centralizada. |
-| Microsoft Hyper-V | Hyper-V Manager, Failover Clustering y PowerShell. |
-| KVM/QEMU | libvirt y `virsh`. |
-| Proxmox VE | KVM, contenedores LXC, clúster y gestión web. |
-| VirtualBox | Gestor gráfico y `VBoxManage`. |
-
-| Comando | Función |
-| --- | --- |
-| `virsh list --all` | Enumera máquinas activas e inactivas de libvirt. |
-| `virsh dominfo` | Consulta información de una máquina. |
-| `Get-VM` | Enumera máquinas Hyper-V. |
-| `Get-VMHardDiskDrive -VMName` | Consulta discos virtuales asociados a la VM indicada. |
-
-| Operación | Función |
-| --- | --- |
-| Migración en frío | Traslado de VM detenida. |
-| Migración en vivo | Traslado de VM en ejecución; vMotion (VMware), Live Migration (Hyper-V). |
-| Migración de almacenamiento | Traslado de discos virtuales. |
-| HA (High Availability) | Recupera o reinicia cargas tras fallo. |
-| Balanceo | Distribuye cargas. |
-| Fault tolerance | Ejecución redundante según plataforma. |
-
-### 3.4. Máquinas virtuales, contenedores y orquestación
-
-En la **virtualización a nivel de sistema operativo**, un **contenedor** ejecuta una aplicación y sus dependencias en un entorno aislado que comparte el núcleo del sistema que lo ejecuta. Una **imagen de contenedor** es el paquete a partir del cual se crean contenedores. Por ejemplo, una imagen de Nginx incluye el servidor web y los archivos que necesita para arrancar.
-
-| Tecnología o concepto | Qué hace |
-| --- | --- |
-| **VirtualBox** | Crea y ejecuta máquinas virtuales con su propio sistema operativo invitado. |
-| **Docker Engine** | Construye imágenes y ejecuta contenedores a partir de ellas. |
-| **Docker Compose** | Define y ejecuta juntos varios servicios de una aplicación, como un servidor web y una base de datos. |
-| **Podman** | Permite gestionar imágenes, contenedores y grupos de contenedores llamados pods. |
-| **Kubernetes** (K8s) | Orquesta aplicaciones en un clúster: asigna Pods a nodos y mantiene el estado declarado, como el número de réplicas. |
-| **Pod de Kubernetes** | Unidad mínima de despliegue. Agrupa uno o más contenedores que se ejecutan juntos en el mismo nodo, comparten la red del Pod y pueden compartir volúmenes. |
-| **containerd** y **CRI-O** | Entornos de ejecución que arrancan los contenedores de los Pods en cada nodo. |
-
-Una web se puede probar con **Docker** ejecutando un contenedor desde su imagen. Para desplegar tres copias en **Kubernetes**, un **Deployment** puede mantener tres Pods, cada uno con un contenedor de la web. Si desaparece un Pod, el controlador crea otro para recuperar el número deseado.
-
-Los nodos pueden ser equipos físicos o máquinas virtuales. Un mismo nodo puede alojar varios Pods. Un clúster con **containerd** puede ejecutar imágenes construidas con Docker cuando son compatibles con la plataforma del nodo. La [administración de contenedores y la arquitectura de Kubernetes](tema-03.md) se desarrollan en el tema 3 del bloque IV.
-
-### 3.5. Virtualización de puestos de usuario
-
-| Modelo | Característica |
-| --- | --- |
-| VDI (Virtual Desktop Infrastructure) | Escritorios centralizados en VM. |
-| VDI persistente | Conserva estado según política. |
-| VDI no persistente | Recrea escritorio desde imagen base. |
-| RDS (Remote Desktop Services) | Sesiones compartidas de SO servidor; también escritorios según arquitectura. |
-| Aplicación publicada | Acceso remoto a aplicación sin escritorio completo. |
-| DaaS (Desktop as a Service) | Escritorio gestionado como servicio. |
-
-El connection broker selecciona y asigna escritorios o sesiones; el gateway facilita acceso externo controlado. FSLogix conserva perfiles en contenedores; los clientes ligeros delegan procesamiento al servidor. Boot storm y login storm son picos por arranques e inicios de sesión simultáneos.
-
-| Protocolo | Plataforma |
-| --- | --- |
-| RDP (Remote Desktop Protocol) | Microsoft y compatibles. |
-| ICA / HDX | Citrix. |
-| Blast Extreme | Horizon. |
-| PCoIP | Presentación remota en plataformas compatibles. |
-| SPICE | Acceso gráfico a VM. |
-
-Ventajas: gestión centralizada, aprovisionamiento y acceso multidispositivo. Limitaciones: dependencia de red, latencia, recursos centrales y licencias.
-
-## 4. Políticas y sistemas de backup
-
-### 4.1. Objetivos y tipos de copia
+### 3.1. Objetivos y tipos de copia
 
 Una <u>copia de seguridad</u> (backup) conserva información recuperable frente a pérdida, corrupción o indisponibilidad. Restaurar recupera datos; recuperar servicio incluye dependencias y comprobación.
 
@@ -365,7 +242,7 @@ Una <u>copia de seguridad</u> (backup) conserva información recuperable frente 
 
 ![Cuatro días de copias completas, incrementales y diferenciales y dependencias de restauración.](../../recursos/imagenes/copias-completa-incremental-diferencial.svg)
 
-### 4.2. Consistencia, protección y retención
+### 3.2. Consistencia, protección y retención
 
 Una copia física o lógica indica **qué se copia**. Una copia en frío o en caliente indica **si la aplicación sigue en ejecución** durante la captura. La consistencia describe **qué estado se puede recuperar**. Para capturar una instantánea coherente con una aplicación en ejecución, se coordina la captura con ella.
 
@@ -395,7 +272,7 @@ La política fija alcance, frecuencia, retención, ubicación, cifrado, responsa
 
 RAID aporta redundancia frente a determinados fallos de disco según el nivel. Una copia de seguridad permite restaurar una versión anterior, por ejemplo, tras un borrado accidental.
 
-### 4.3. Medios, herramientas y continuidad
+### 3.3. Medios, herramientas y continuidad
 
 | Medio | Característica |
 | --- | --- |
@@ -414,28 +291,7 @@ BCP (Business Continuity Plan): continuidad de actividades. DRP (Disaster Recove
 | Warm site | Recursos parcialmente preparados. |
 | Hot site | Recursos operativos o listos para conmutación rápida. |
 
-## 5. Backup y recuperación de sistemas físicos y virtuales
-
-### 5.1. Copias de sistemas físicos
-
-| Concepto | Función |
-| --- | --- |
-| Copia de archivos | Recuperación selectiva. |
-| Copia de imagen | Copia de bloques o volúmenes; recuperación integral. |
-| Bare-metal recovery | Restauración completa sobre hardware sin instalación previa funcional. |
-
-### 5.2. Copias de máquinas virtuales
-
-| Concepto | Función |
-| --- | --- |
-| Agente invitado | Copia desde el sistema operativo de una VM. |
-| Backup de hipervisor | Copia de discos y metadatos mediante interfaces de virtualización. |
-| CBT (Changed Block Tracking) | Identifica bloques modificados de discos virtuales. |
-| Instant recovery | Arranque desde repositorio o mecanismo equivalente. |
-
-Según la herramienta, una copia de la VM permite recuperar la máquina completa, un disco, archivos o aplicaciones concretas. Para restaurar la máquina completa se necesitan sus discos y su configuración. Una instantánea puede servir como punto de captura para generar después una copia independiente. Los discos excluidos o el almacenamiento externo pueden requerir copias separadas.
-
-## 6. Backup y recuperación de bases de datos
+### 3.4. Backup y recuperación de bases de datos
 
 PITR (Point-in-Time Recovery) recupera hasta un instante objetivo mediante copia base y registros necesarios: WAL en PostgreSQL, binary log en MySQL/MariaDB, redo archivado en Oracle y registro de transacciones en SQL Server.
 
@@ -447,7 +303,7 @@ PITR (Point-in-Time Recovery) recupera hasta un instante objetivo mediante copia
 | SQL Server | `BACKUP DATABASE`, `BACKUP LOG`, `RESTORE`. |
 | MongoDB | `mongodump`, `mongorestore`. |
 
-### 6.1. PostgreSQL
+#### 3.4.1. PostgreSQL
 
 | Utilidad | Función |
 | --- | --- |
@@ -463,7 +319,7 @@ PITR (Point-in-Time Recovery) recupera hasta un instante objetivo mediante copia
 
 Una copia lógica por sí sola no permite PITR mediante WAL.
 
-### 6.2. Oracle
+#### 3.4.2. Oracle
 
 | Elemento | Función |
 | --- | --- |
@@ -479,7 +335,7 @@ Una copia lógica por sí sola no permite PITR mediante WAL.
 | ARCHIVELOG | Conserva redo archivado; facilita recuperación más allá de redo en línea. |
 | NOARCHIVELOG | No archiva redo de forma ordinaria. |
 
-### 6.3. MySQL, MariaDB y SQL Server
+#### 3.4.3. MySQL, MariaDB y SQL Server
 
 `mysqldump --single-transaction` facilita exportación consistente de tablas InnoDB; no garantiza consistencia de motores no transaccionales. `--no-data` exporta estructuras; `--databases` selecciona bases y `--all-databases` todas las bases. `mysqldump -u` selecciona usuario y `-p` solicita contraseña si no se proporciona. El cliente `mysql` importa un volcado SQL. MariaDB Backup realiza copias físicas.
 
@@ -491,6 +347,150 @@ Una copia lógica por sí sola no permite PITR mediante WAL.
 | COPY_ONLY | En una copia completa, conserva la base diferencial anterior. En una copia del registro, conserva la secuencia de copias ordinarias del registro. |
 | NORECOVERY | Deja base sin abrir para aplicar más copias. |
 | RECOVERY | Finaliza recuperación y abre base. |
+
+## 4. Backup de sistemas físicos y virtuales
+
+### 4.1. Copias de sistemas físicos
+
+| Concepto | Función |
+| --- | --- |
+| Copia de archivos | Recuperación selectiva. |
+| Copia de imagen | Copia de bloques o volúmenes; recuperación integral. |
+| Bare-metal recovery | Restauración completa sobre hardware sin instalación previa funcional. |
+
+### 4.2. Copias de máquinas virtuales
+
+| Concepto | Función |
+| --- | --- |
+| Agente invitado | Copia desde el sistema operativo de una VM. |
+| Backup de hipervisor | Copia de discos y metadatos mediante interfaces de virtualización. |
+| CBT (Changed Block Tracking) | Identifica bloques modificados de discos virtuales. |
+| Instant recovery | Arranque desde repositorio o mecanismo equivalente. |
+
+Según la herramienta, una copia de la VM permite recuperar la máquina completa, un disco, archivos o aplicaciones concretas. Para restaurar la máquina completa se necesitan sus discos y su configuración. Una instantánea puede servir como punto de captura para generar después una copia independiente. Los discos excluidos o el almacenamiento externo pueden requerir copias separadas.
+
+## 5. Virtualización de sistemas y virtualización de puestos de usuario
+
+### 5.1. Hipervisores y técnicas
+
+La <u>virtualización</u> permite presentar recursos físicos como recursos lógicos. Una **máquina virtual** (VM, Virtual Machine) recibe procesadores, memoria y dispositivos virtuales, y arranca su propio sistema operativo **invitado**. El **hipervisor** o VMM (Virtual Machine Monitor) gestiona su ejecución y el acceso al equipo **anfitrión**.
+
+| Tipo | Característica | Ejemplos |
+| --- | --- | --- |
+| Tipo 1 (bare metal) | Sobre hardware; puede tener entorno de gestión. | ESXi, Hyper-V, Xen, KVM. |
+| Tipo 2 (hosted) | Sobre SO anfitrión. | Oracle VirtualBox, VMware Workstation. |
+
+![Hipervisor tipo 1 directamente sobre hardware y tipo 2 sobre un sistema operativo anfitrión.](../../recursos/imagenes/hipervisores-tipo-1-2.svg)
+
+Por ejemplo, **VirtualBox** permite instalar y arrancar Debian en una máquina virtual desde un equipo que ya ejecuta Windows. Windows es el anfitrión, Debian es el invitado y VirtualBox es el hipervisor de tipo 2.
+
+| Técnica | Función |
+| --- | --- |
+| Virtualización completa | Invitado sin modificaciones específicas. |
+| Paravirtualización | Invitado coopera mediante interfaces adaptadas. |
+| Asistencia hardware | Intel VT-x, AMD-V. |
+| EPT / NPT | Asistencia a traducción de memoria de invitados. |
+| IOMMU | Control DMA y asignación directa de dispositivos. |
+| virtio | Controladores paravirtualizados KVM/QEMU. |
+| Emulación | Reproduce otra arquitectura o dispositivo mediante software. |
+
+KVM (Kernel-based Virtual Machine) integra virtualización en núcleo Linux; QEMU complementa emulación y dispositivos; libvirt administra virtualización. Hyper-V utiliza partición raíz de administración.
+
+### 5.2. Recursos, formatos y redes
+
+| Concepto | Función |
+| --- | --- |
+| vCPU | Procesador virtual. |
+| Ballooning | Controlador invitado solicita o libera páginas según instrucciones del hipervisor. |
+| Overcommit | Asignación virtual superior a recursos físicos. |
+| NUMA | Acceso no uniforme a memoria. |
+| Plantilla | Imagen base para nuevas VM. |
+| Snapshot / clon | Estado puntual / copia utilizable. |
+
+| Formato | Uso |
+| --- | --- |
+| VMDK | Discos VMware. |
+| VHD / VHDX | Discos Hyper-V. |
+| QCOW2 | Discos QEMU; asignación dinámica y snapshots internos. |
+| RAW | Bloques sin formato de imagen complejo. |
+| VDI | Formato de disco VirtualBox. |
+| OVF (Open Virtualization Format) | Descriptor y archivos de appliance virtual. |
+| OVA (Open Virtual Appliance) | Empaqueta OVF y archivos asociados en un archivo. |
+
+| Red virtual | Función |
+| --- | --- |
+| Bridge | Puente a red externa. |
+| NAT | Traducción de direcciones. |
+| Host-only | Comunicación con anfitrión e invitados del segmento. |
+| Interna | Comunicación entre invitados aislados. |
+| VLAN | Segmentación lógica de red. |
+
+### 5.3. Plataformas, clúster y migración
+
+| Plataforma | Herramientas |
+| --- | --- |
+| VMware vSphere | ESXi: hipervisor; vCenter Server: gestión centralizada. |
+| Microsoft Hyper-V | Hyper-V Manager, Failover Clustering y PowerShell. |
+| KVM/QEMU | libvirt y `virsh`. |
+| Proxmox VE | KVM, contenedores LXC, clúster y gestión web. |
+| VirtualBox | Gestor gráfico y `VBoxManage`. |
+
+| Comando | Función |
+| --- | --- |
+| `virsh list --all` | Enumera máquinas activas e inactivas de libvirt. |
+| `virsh dominfo` | Consulta información de una máquina. |
+| `Get-VM` | Enumera máquinas Hyper-V. |
+| `Get-VMHardDiskDrive -VMName` | Consulta discos virtuales asociados a la VM indicada. |
+
+| Operación | Función |
+| --- | --- |
+| Migración en frío | Traslado de VM detenida. |
+| Migración en vivo | Traslado de VM en ejecución; vMotion (VMware), Live Migration (Hyper-V). |
+| Migración de almacenamiento | Traslado de discos virtuales. |
+| HA (High Availability) | Recupera o reinicia cargas tras fallo. |
+| Balanceo | Distribuye cargas. |
+| Fault tolerance | Ejecución redundante según plataforma. |
+
+### 5.4. Máquinas virtuales, contenedores y orquestación
+
+En la **virtualización a nivel de sistema operativo**, un **contenedor** ejecuta una aplicación y sus dependencias en un entorno aislado que comparte el núcleo del sistema que lo ejecuta. Una **imagen de contenedor** es el paquete a partir del cual se crean contenedores. Por ejemplo, una imagen de Nginx incluye el servidor web y los archivos que necesita para arrancar.
+
+| Tecnología o concepto | Qué hace |
+| --- | --- |
+| **VirtualBox** | Crea y ejecuta máquinas virtuales con su propio sistema operativo invitado. |
+| **Docker Engine** | Construye imágenes y ejecuta contenedores a partir de ellas. |
+| **Docker Compose** | Define y ejecuta juntos varios servicios de una aplicación, como un servidor web y una base de datos. |
+| **Podman** | Permite gestionar imágenes, contenedores y grupos de contenedores llamados pods. |
+| **Kubernetes** (K8s) | Orquesta aplicaciones en un clúster: asigna Pods a nodos y mantiene el estado declarado, como el número de réplicas. |
+| **Pod de Kubernetes** | Unidad mínima de despliegue. Agrupa uno o más contenedores que se ejecutan juntos en el mismo nodo, comparten la red del Pod y pueden compartir volúmenes. |
+| **containerd** y **CRI-O** | Entornos de ejecución que arrancan los contenedores de los Pods en cada nodo. |
+
+Una web se puede probar con **Docker** ejecutando un contenedor desde su imagen. Para desplegar tres copias en **Kubernetes**, un **Deployment** puede mantener tres Pods, cada uno con un contenedor de la web. Si desaparece un Pod, el controlador crea otro para recuperar el número deseado.
+
+Los nodos pueden ser equipos físicos o máquinas virtuales. Un mismo nodo puede alojar varios Pods. Un clúster con **containerd** puede ejecutar imágenes construidas con Docker cuando son compatibles con la plataforma del nodo. La [administración de contenedores y la arquitectura de Kubernetes](tema-03.md) se desarrollan en el tema 3 del bloque IV.
+
+### 5.5. Virtualización de puestos de usuario
+
+| Modelo | Característica |
+| --- | --- |
+| VDI (Virtual Desktop Infrastructure) | Escritorios centralizados en VM. |
+| VDI persistente | Conserva estado según política. |
+| VDI no persistente | Recrea escritorio desde imagen base. |
+| RDS (Remote Desktop Services) | Sesiones compartidas de SO servidor; también escritorios según arquitectura. |
+| Aplicación publicada | Acceso remoto a aplicación sin escritorio completo. |
+| DaaS (Desktop as a Service) | Escritorio gestionado como servicio. |
+
+El connection broker selecciona y asigna escritorios o sesiones; el gateway facilita acceso externo controlado. FSLogix conserva perfiles en contenedores; los clientes ligeros delegan procesamiento al servidor. Boot storm y login storm son picos por arranques e inicios de sesión simultáneos.
+
+| Protocolo | Plataforma |
+| --- | --- |
+| RDP (Remote Desktop Protocol) | Microsoft y compatibles. |
+| ICA / HDX | Citrix. |
+| Blast Extreme | Horizon. |
+| PCoIP | Presentación remota en plataformas compatibles. |
+| SPICE | Acceso gráfico a VM. |
+
+Ventajas: gestión centralizada, aprovisionamiento y acceso multidispositivo. Limitaciones: dependencia de red, latencia, recursos centrales y licencias.
 
 ## Fuentes normativas y oficiales
 

@@ -4,7 +4,7 @@
 
 ## Pregunta 1 · A
 
-OVA reúne en un solo archivo el descriptor OVF y sus ficheros asociados, como los discos virtuales. El paquete se puede transportar e importar como una unidad. [DMTF, especificación OVF](https://www.dmtf.org/sites/default/files/standards/documents/DSP0243_2.1.0.pdf#page=13) · [Bloque IV, tema 2, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#32-recursos-formatos-y-redes).
+OVA reúne en un solo archivo el descriptor OVF y sus ficheros asociados, como los discos virtuales. El paquete se puede transportar e importar como una unidad. [DMTF, especificación OVF](https://www.dmtf.org/sites/default/files/standards/documents/DSP0243_2.1.0.pdf#page=13) · [Bloque IV, tema 2, § 5.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#52-recursos-formatos-y-redes).
 
 ## Pregunta 2 · B
 
@@ -16,11 +16,11 @@ MariaDB diseñó Aria como alternativa a MyISAM con mecanismos para recuperar la
 
 ## Pregunta 4 · B
 
-Un hot site es un emplazamiento alternativo equipado con sistemas listos para asumir el servicio. Requiere menos preparación técnica para la reanudación que un emplazamiento sin infraestructura operativa. [NIST SP 800-34 Rev. 1, planificación de contingencias](https://csrc.nist.gov/pubs/sp/800/34/r1/final) · [Bloque IV, tema 2, § 4.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#43-medios-herramientas-y-continuidad).
+Un hot site es un emplazamiento alternativo equipado con sistemas listos para asumir el servicio. Requiere menos preparación técnica para la reanudación que un emplazamiento sin infraestructura operativa. [NIST SP 800-34 Rev. 1, planificación de contingencias](https://csrc.nist.gov/pubs/sp/800/34/r1/final) · [Bloque IV, tema 2, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#33-medios-herramientas-y-continuidad).
 
 ## Pregunta 5 · C
 
-La deduplicación identifica fragmentos de contenido idéntico. Conserva una sola instancia de cada fragmento y mantiene referencias para reconstruir las copias que lo comparten. [Bloque IV, tema 2, § 2.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#23-virtualización-y-optimización-del-almacenamiento) · [Bloque IV, tema 2, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#42-consistencia-protección-y-retención).
+La deduplicación identifica fragmentos de contenido idéntico. Conserva una sola instancia de cada fragmento y mantiene referencias para reconstruir las copias que lo comparten. [Bloque IV, tema 2, § 2.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#23-virtualización-y-optimización-del-almacenamiento) · [Bloque IV, tema 2, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#32-consistencia-protección-y-retención).
 
 ## Pregunta 6 · D
 
@@ -36,15 +36,15 @@ Con `STARTUP NOMOUNT` Oracle inicia la instancia, reserva memoria y activa proce
 
 ## Pregunta 9 · C
 
-Una copia completa sintética se construye en el repositorio a partir de copias ya almacenadas. Su contenido representa una copia completa para restaurar sin tener que volver a leer todo el origen. [Veeam, copias completas sintéticas](https://helpcenter.veeam.com/docs/vbr/userguide/synthetic_full_backup.html) · [Bloque IV, tema 2, § 4.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#41-objetivos-y-tipos-de-copia) · [Bloque IV, tema 2, § 4.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#43-medios-herramientas-y-continuidad).
+Una copia completa sintética se construye en el repositorio a partir de copias ya almacenadas. Su contenido representa una copia completa para restaurar sin tener que volver a leer todo el origen. [Veeam, copias completas sintéticas](https://helpcenter.veeam.com/docs/vbr/userguide/synthetic_full_backup.html) · [Bloque IV, tema 2, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#31-objetivos-y-tipos-de-copia) · [Bloque IV, tema 2, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#33-medios-herramientas-y-continuidad).
 
 ## Pregunta 10 · D
 
-Bare-metal recovery restaura un sistema completo en hardware o almacenamiento sin un sistema operativo previamente funcional. Puede incluir la estructura de disco, el entorno de arranque y el sistema. [Microsoft Learn, recuperación bare-metal](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wbadmin-start-sysrecovery) · [Bloque IV, tema 2, § 4.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#43-medios-herramientas-y-continuidad) · [Bloque IV, tema 2, § 5.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#51-copias-de-sistemas-físicos).
+Bare-metal recovery restaura un sistema completo en hardware o almacenamiento sin un sistema operativo previamente funcional. Puede incluir la estructura de disco, el entorno de arranque y el sistema. [Microsoft Learn, recuperación bare-metal](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wbadmin-start-sysrecovery) · [Bloque IV, tema 2, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#33-medios-herramientas-y-continuidad) · [Bloque IV, tema 2, § 4.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#41-copias-de-sistemas-físicos).
 
 ## Pregunta 11 · B
 
-Un switchover es un intercambio planificado entre el sistema principal y su réplica. Se coordina mientras ambos están disponibles para intervenir con una interrupción controlada. [Oracle 19c, transiciones de rol en Data Guard](https://docs.oracle.com/en/database/oracle/oracle-database/19/sbydb/managing-oracle-data-guard-role-transitions.html) · [Bloque IV, tema 2, § 1.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#11-funciones-rendimiento-y-disponibilidad) · [Bloque IV, tema 2, § 6.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#62-oracle).
+Un switchover es un intercambio planificado entre el sistema principal y su réplica. Se coordina mientras ambos están disponibles para intervenir con una interrupción controlada. [Oracle 19c, transiciones de rol en Data Guard](https://docs.oracle.com/en/database/oracle/oracle-database/19/sbydb/managing-oracle-data-guard-role-transitions.html) · [Bloque IV, tema 2, § 1.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#11-funciones-rendimiento-y-disponibilidad) · [Bloque IV, tema 2, § 3.4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#342-oracle).
 
 ## Pregunta 12 · C
 
@@ -60,7 +60,7 @@ iSCSI transporta órdenes SCSI a través de TCP/IP. El host iniciador puede acce
 
 ## Pregunta 15 · B
 
-El plan de recuperación ante desastres (DRP) organiza la recuperación de los sistemas tecnológicos. Establece prioridades, responsables y procedimientos para restablecerlos. [NIST SP 800-34 Rev. 1, planificación de contingencias](https://csrc.nist.gov/pubs/sp/800/34/r1/final) · [Bloque IV, tema 2, § 4.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#43-medios-herramientas-y-continuidad).
+El plan de recuperación ante desastres (DRP) organiza la recuperación de los sistemas tecnológicos. Establece prioridades, responsables y procedimientos para restablecerlos. [NIST SP 800-34 Rev. 1, planificación de contingencias](https://csrc.nist.gov/pubs/sp/800/34/r1/final) · [Bloque IV, tema 2, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#33-medios-herramientas-y-continuidad).
 
 ## Pregunta 16 · B
 
@@ -76,35 +76,35 @@ InnoDB es el motor predeterminado de MySQL 8.4. Admite transacciones y restricci
 
 ## Pregunta 19 · A
 
-En modo `ARCHIVELOG`, Oracle conserva copias archivadas de los registros redo que va completando. Con una copia de datos y los registros correspondientes se puede recuperar más allá de los redo que sigan en línea. [Oracle 19c, registros redo archivados](https://docs.oracle.com/en/database/oracle/oracle-database/19/admin/managing-archived-redo-log-files.html) · [Bloque IV, tema 2, § 1.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#12-oracle-database) · [Bloque IV, tema 2, § 6.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#62-oracle).
+En modo `ARCHIVELOG`, Oracle conserva copias archivadas de los registros redo que va completando. Con una copia de datos y los registros correspondientes se puede recuperar más allá de los redo que sigan en línea. [Oracle 19c, registros redo archivados](https://docs.oracle.com/en/database/oracle/oracle-database/19/admin/managing-archived-redo-log-files.html) · [Bloque IV, tema 2, § 1.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#12-oracle-database) · [Bloque IV, tema 2, § 3.4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#342-oracle).
 
 ## Pregunta 20 · C
 
-LTO es una familia de cintas magnéticas orientada a copias y archivo. Para alcanzar una posición de datos, la unidad desplaza el soporte de manera secuencial. [LTO Program, generaciones LTO](https://www.lto.org/technology/) · [Bloque IV, tema 2, § 2.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#21-modalidades-de-almacenamiento) · [Bloque IV, tema 2, § 4.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#43-medios-herramientas-y-continuidad).
+LTO es una familia de cintas magnéticas orientada a copias y archivo. Para alcanzar una posición de datos, la unidad desplaza el soporte de manera secuencial. [LTO Program, generaciones LTO](https://www.lto.org/technology/) · [Bloque IV, tema 2, § 2.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#21-modalidades-de-almacenamiento) · [Bloque IV, tema 2, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#33-medios-herramientas-y-continuidad).
 
 ## Pregunta 21 · A
 
-VDI aloja escritorios de usuario en máquinas virtuales centralizadas. El dispositivo cliente presenta la sesión mientras su ejecución tiene lugar en el centro de datos. [Microsoft Azure, infraestructura VDI](https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-virtual-desktop-infrastructure-vdi) · [Bloque IV, tema 2, § 3.5](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#35-virtualización-de-puestos-de-usuario).
+VDI aloja escritorios de usuario en máquinas virtuales centralizadas. El dispositivo cliente presenta la sesión mientras su ejecución tiene lugar en el centro de datos. [Microsoft Azure, infraestructura VDI](https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-virtual-desktop-infrastructure-vdi) · [Bloque IV, tema 2, § 5.5](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#55-virtualización-de-puestos-de-usuario).
 
 ## Pregunta 22 · B
 
-`pg_basebackup` toma una copia base física del clúster PostgreSQL en ejecución. Se puede combinar con WAL para restauración o usar como punto de partida de una réplica física. [PostgreSQL 18, pg_basebackup](https://www.postgresql.org/docs/18/app-pgbasebackup.html) · [Bloque IV, tema 2, § 1.4](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#14-postgresql) · [Bloque IV, tema 2, § 6.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#61-postgresql).
+`pg_basebackup` toma una copia base física del clúster PostgreSQL en ejecución. Se puede combinar con WAL para restauración o usar como punto de partida de una réplica física. [PostgreSQL 18, pg_basebackup](https://www.postgresql.org/docs/18/app-pgbasebackup.html) · [Bloque IV, tema 2, § 1.4](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#14-postgresql) · [Bloque IV, tema 2, § 3.4.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#341-postgresql).
 
 ## Pregunta 23 · A
 
-El ballooning emplea un controlador dentro del invitado para reservar páginas según la demanda del hipervisor. Este puede reutilizar la memoria física asociada y devolverla al invitado cuando disminuye esa demanda. [Red Hat, memoria y ballooning de máquinas virtuales](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_and_managing_virtualization/optimizing-virtual-machine-performance-in-rhel_configuring-and-managing-virtualization) · [Bloque IV, tema 2, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#32-recursos-formatos-y-redes).
+El ballooning emplea un controlador dentro del invitado para reservar páginas según la demanda del hipervisor. Este puede reutilizar la memoria física asociada y devolverla al invitado cuando disminuye esa demanda. [Red Hat, memoria y ballooning de máquinas virtuales](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_and_managing_virtualization/optimizing-virtual-machine-performance-in-rhel_configuring-and-managing-virtualization) · [Bloque IV, tema 2, § 5.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#52-recursos-formatos-y-redes).
 
 ## Pregunta 24 · D
 
-vCenter Server concentra la gestión de hosts ESXi, clústeres y máquinas virtuales de vSphere. Ofrece un inventario y un punto común de administración. [VMware, vCenter Server](https://www.vmware.com/products/vcenter-server) · [Bloque IV, tema 2, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#33-plataformas-clúster-y-migración).
+vCenter Server concentra la gestión de hosts ESXi, clústeres y máquinas virtuales de vSphere. Ofrece un inventario y un punto común de administración. [VMware, vCenter Server](https://www.vmware.com/products/vcenter-server) · [Bloque IV, tema 2, § 5.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#53-plataformas-clúster-y-migración).
 
 ## Pregunta 25 · D
 
-RTO es el objetivo de tiempo de recuperación. Expresa cuánto puede prolongarse la interrupción antes de que el servicio deba volver a estar disponible. [NIST SP 800-34 Rev. 1, planificación de contingencias](https://csrc.nist.gov/pubs/sp/800/34/r1/final) · [Bloque IV, tema 2, § 4.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#41-objetivos-y-tipos-de-copia).
+RTO es el objetivo de tiempo de recuperación. Expresa cuánto puede prolongarse la interrupción antes de que el servicio deba volver a estar disponible. [NIST SP 800-34 Rev. 1, planificación de contingencias](https://csrc.nist.gov/pubs/sp/800/34/r1/final) · [Bloque IV, tema 2, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#31-objetivos-y-tipos-de-copia).
 
 ## Pregunta 26 · C
 
-Volume Shadow Copy Service coordina al solicitante de la copia, a los escritores que preparan sus aplicaciones y al proveedor que crea la instantánea del volumen. [Microsoft Learn, Volume Shadow Copy Service](https://learn.microsoft.com/en-us/windows-server/storage/file-server/volume-shadow-copy-service) · [Bloque IV, tema 2, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#42-consistencia-protección-y-retención) · [Bloque IV, tema 2, § 5.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#52-copias-de-máquinas-virtuales).
+Volume Shadow Copy Service coordina al solicitante de la copia, a los escritores que preparan sus aplicaciones y al proveedor que crea la instantánea del volumen. [Microsoft Learn, Volume Shadow Copy Service](https://learn.microsoft.com/en-us/windows-server/storage/file-server/volume-shadow-copy-service) · [Bloque IV, tema 2, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#32-consistencia-protección-y-retención) · [Bloque IV, tema 2, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#42-copias-de-máquinas-virtuales).
 
 ## Pregunta 27 · D
 
@@ -112,11 +112,11 @@ RADOS Gateway (RGW) presenta una interfaz de almacenamiento de objetos de Ceph. 
 
 ## Pregunta 28 · C
 
-`virsh` es un cliente de terminal de libvirt. Permite consultar los dominios o máquinas virtuales visibles para la conexión de administración elegida. [libvirt, manual de virsh](https://libvirt.org/manpages/virsh.html) · [Bloque IV, tema 2, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#33-plataformas-clúster-y-migración).
+`virsh` es un cliente de terminal de libvirt. Permite consultar los dominios o máquinas virtuales visibles para la conexión de administración elegida. [libvirt, manual de virsh](https://libvirt.org/manpages/virsh.html) · [Bloque IV, tema 2, § 5.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#53-plataformas-clúster-y-migración).
 
 ## Pregunta 29 · B
 
-La IOMMU traduce y delimita las direcciones de memoria accesibles mediante DMA desde el dispositivo. Así se puede aislar su acceso cuando se asigna a una máquina virtual. [Linux Kernel, VFIO e IOMMU](https://docs.kernel.org/driver-api/vfio.html) · [Bloque IV, tema 2, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#32-recursos-formatos-y-redes).
+La IOMMU traduce y delimita las direcciones de memoria accesibles mediante DMA desde el dispositivo. Así se puede aislar su acceso cuando se asigna a una máquina virtual. [Linux Kernel, VFIO e IOMMU](https://docs.kernel.org/driver-api/vfio.html) · [Bloque IV, tema 2, § 5.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#52-recursos-formatos-y-redes).
 
 ## Pregunta 30 · D
 
@@ -124,15 +124,15 @@ Ceph utiliza RADOS como almacén distribuido de objetos. Sobre esa base ofrece i
 
 ## Pregunta 31 · A
 
-Changed Block Tracking (CBT) registra qué bloques de un disco virtual se modifican. Las herramientas de copia pueden consultar esos cambios para seleccionar los bloques de una copia incremental. [Broadcom, seguimiento de bloques modificados](https://knowledge.broadcom.com/external/article/320557/) · [Bloque IV, tema 2, § 5.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#52-copias-de-máquinas-virtuales).
+Changed Block Tracking (CBT) registra qué bloques de un disco virtual se modifican. Las herramientas de copia pueden consultar esos cambios para seleccionar los bloques de una copia incremental. [Broadcom, seguimiento de bloques modificados](https://knowledge.broadcom.com/external/article/320557/) · [Bloque IV, tema 2, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#42-copias-de-máquinas-virtuales).
 
 ## Pregunta 32 · A
 
-Point-in-time recovery (PITR) restaura primero una copia base. Después reproduce los registros de cambios hasta el punto de recuperación elegido. [PostgreSQL 18, archivado continuo y PITR](https://www.postgresql.org/docs/18/continuous-archiving.html) · [Bloque IV, tema 2, § 4.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#41-objetivos-y-tipos-de-copia) · [Bloque IV, tema 2, § 6.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#61-postgresql).
+Point-in-time recovery (PITR) restaura primero una copia base. Después reproduce los registros de cambios hasta el punto de recuperación elegido. [PostgreSQL 18, archivado continuo y PITR](https://www.postgresql.org/docs/18/continuous-archiving.html) · [Bloque IV, tema 2, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#31-objetivos-y-tipos-de-copia) · [Bloque IV, tema 2, § 3.4.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#341-postgresql).
 
 ## Pregunta 33 · D
 
-En modo bridge, la interfaz virtual se une a un puente de red que conecta con la red externa. El invitado puede aparecer en esa red como un equipo con dirección propia. [Oracle, manual de VirtualBox](https://www.virtualbox.org/manual/) · [Bloque IV, tema 2, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#32-recursos-formatos-y-redes).
+En modo bridge, la interfaz virtual se une a un puente de red que conecta con la red externa. El invitado puede aparecer en esa red como un equipo con dirección propia. [Oracle, manual de VirtualBox](https://www.virtualbox.org/manual/) · [Bloque IV, tema 2, § 5.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#52-recursos-formatos-y-redes).
 
 ## Pregunta 34 · A
 
@@ -140,7 +140,7 @@ NAS ofrece a clientes de red almacenamiento a nivel de archivos. Protocolos como
 
 ## Pregunta 35 · D
 
-Los procesos ARCn de Oracle copian el contenido de los grupos de redo en línea que deben archivarse. Generan los registros redo archivados que pueden usarse en recuperación. [Oracle 19c, arquitectura de procesos](https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/process-architecture.html) · [Bloque IV, tema 2, § 1.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#12-oracle-database) · [Bloque IV, tema 2, § 6.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#62-oracle).
+Los procesos ARCn de Oracle copian el contenido de los grupos de redo en línea que deben archivarse. Generan los registros redo archivados que pueden usarse en recuperación. [Oracle 19c, arquitectura de procesos](https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/process-architecture.html) · [Bloque IV, tema 2, § 1.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#12-oracle-database) · [Bloque IV, tema 2, § 3.4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#342-oracle).
 
 ## Pregunta 36 · D
 
@@ -160,7 +160,7 @@ NVMe over Fabrics lleva el acceso NVMe a subsistemas remotos sobre una red de al
 
 ## Pregunta 40 · C
 
-Con `COPY_ONLY`, la copia completa del martes sirve para restaurar el estado de ese día y deja la del domingo como base de la diferencial del miércoles. [Microsoft Learn, copias COPY_ONLY](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/copy-only-backups-sql-server) · [Bloque IV, tema 2, § 6.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#63-mysql-mariadb-y-sql-server).
+Con `COPY_ONLY`, la copia completa del martes sirve para restaurar el estado de ese día y deja la del domingo como base de la diferencial del miércoles. [Microsoft Learn, copias COPY_ONLY](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/copy-only-backups-sql-server) · [Bloque IV, tema 2, § 3.4.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#343-mysql-mariadb-y-sql-server).
 
 ## Pregunta 41 · A
 
@@ -168,15 +168,15 @@ La Program Global Area (PGA) es la región de memoria privada de un proceso de O
 
 ## Pregunta 42 · D
 
-QCOW2 permite que un archivo de disco virtual crezca a medida que se escriben datos. También admite instantáneas internas que conservan estados del disco dentro del mismo archivo. [QEMU, formatos de imágenes de disco](https://www.qemu.org/docs/master/system/images.html) · [Bloque IV, tema 2, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#32-recursos-formatos-y-redes).
+QCOW2 permite que un archivo de disco virtual crezca a medida que se escriben datos. También admite instantáneas internas que conservan estados del disco dentro del mismo archivo. [QEMU, formatos de imágenes de disco](https://www.qemu.org/docs/master/system/images.html) · [Bloque IV, tema 2, § 5.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#52-recursos-formatos-y-redes).
 
 ## Pregunta 43 · C
 
-Intel VT-x proporciona extensiones del procesador para la ejecución de máquinas virtuales. La asistencia para traducir y aislar DMA corresponde a la virtualización de entrada y salida. [Intel, tecnología de virtualización](https://www.intel.com/content/www/us/en/virtualization/virtualization-technology/intel-virtualization-technology.html) · [Bloque IV, tema 2, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#31-hipervisores-y-técnicas) · [Bloque IV, tema 2, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#32-recursos-formatos-y-redes).
+Intel VT-x proporciona extensiones del procesador para la ejecución de máquinas virtuales. La asistencia para traducir y aislar DMA corresponde a la virtualización de entrada y salida. [Intel, tecnología de virtualización](https://www.intel.com/content/www/us/en/virtualization/virtualization-technology/intel-virtualization-technology.html) · [Bloque IV, tema 2, § 5.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#51-hipervisores-y-técnicas) · [Bloque IV, tema 2, § 5.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#52-recursos-formatos-y-redes).
 
 ## Pregunta 44 · C
 
-`NORECOVERY` deja la base de datos en estado de restauración y permite aplicar más copias después. La fase final de recuperación es la que la vuelve a abrir para su uso. [Microsoft Learn, argumentos de RESTORE](https://learn.microsoft.com/en-us/sql/t-sql/statements/restore-statements-arguments-transact-sql) · [Bloque IV, tema 2, § 6.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#63-mysql-mariadb-y-sql-server).
+`NORECOVERY` deja la base de datos en estado de restauración y permite aplicar más copias después. La fase final de recuperación es la que la vuelve a abrir para su uso. [Microsoft Learn, argumentos de RESTORE](https://learn.microsoft.com/en-us/sql/t-sql/statements/restore-statements-arguments-transact-sql) · [Bloque IV, tema 2, § 3.4.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#343-mysql-mariadb-y-sql-server).
 
 ## Pregunta 45 · B
 
@@ -188,15 +188,15 @@ Intel VT-x proporciona extensiones del procesador para la ejecución de máquina
 
 ## Pregunta 47 · B
 
-`pg_dumpall` genera un script SQL con todas las bases de datos del clúster. Incluye objetos globales como roles y definiciones de espacios de tablas. [PostgreSQL 18, pg_dumpall](https://www.postgresql.org/docs/18/app-pg-dumpall.html) · [Bloque IV, tema 2, § 6.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#61-postgresql).
+`pg_dumpall` genera un script SQL con todas las bases de datos del clúster. Incluye objetos globales como roles y definiciones de espacios de tablas. [PostgreSQL 18, pg_dumpall](https://www.postgresql.org/docs/18/app-pg-dumpall.html) · [Bloque IV, tema 2, § 3.4.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#341-postgresql).
 
 ## Pregunta 48 · C
 
-WAL exige que el registro correspondiente se haga persistente antes de escribir en disco una página de datos modificada. Así se pueden rehacer los cambios necesarios después de un fallo. [PostgreSQL 18, WAL](https://www.postgresql.org/docs/18/wal-intro.html) · [Bloque IV, tema 2, § 1.4](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#14-postgresql) · [Bloque IV, tema 2, § 6.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#61-postgresql).
+WAL exige que el registro correspondiente se haga persistente antes de escribir en disco una página de datos modificada. Así se pueden rehacer los cambios necesarios después de un fallo. [PostgreSQL 18, WAL](https://www.postgresql.org/docs/18/wal-intro.html) · [Bloque IV, tema 2, § 1.4](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#14-postgresql) · [Bloque IV, tema 2, § 3.4.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#341-postgresql).
 
 ## Pregunta 49 · B
 
-Con `COMPRESSION=METADATA_ONLY`, Oracle Data Pump comprime los metadatos de la exportación. Los datos de las tablas quedan fuera de esa compresión. [Oracle 19c, Data Pump Export](https://docs.oracle.com/en/database/oracle/oracle-database/19/sutil/oracle-data-pump-export-utility.html) · [Bloque IV, tema 2, § 6.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#62-oracle).
+Con `COMPRESSION=METADATA_ONLY`, Oracle Data Pump comprime los metadatos de la exportación. Los datos de las tablas quedan fuera de esa compresión. [Oracle 19c, Data Pump Export](https://docs.oracle.com/en/database/oracle/oracle-database/19/sutil/oracle-data-pump-export-utility.html) · [Bloque IV, tema 2, § 3.4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#342-oracle).
 
 ## Pregunta 50 · B
 
@@ -212,7 +212,7 @@ Storage Spaces agrupa unidades físicas en un pool. Sobre esa capacidad, Windows
 
 ## Pregunta 53 · D
 
-La copia del miércoles acumula todos los cambios desde la completa del domingo. Esa referencia fija a la última completa es la característica de una copia diferencial. [Bloque IV, tema 2, § 4.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#41-objetivos-y-tipos-de-copia).
+La copia del miércoles acumula todos los cambios desde la completa del domingo. Esa referencia fija a la última completa es la característica de una copia diferencial. [Bloque IV, tema 2, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#31-objetivos-y-tipos-de-copia).
 
 ## Pregunta 54 · B
 
@@ -220,7 +220,7 @@ La copia del miércoles acumula todos los cambios desde la completa del domingo.
 
 ## Pregunta 55 · A
 
-El connection broker relaciona al usuario con el escritorio o la sesión que le corresponde. También puede reenviarlo a una sesión previa cuando se reconecta. [Microsoft Learn, funciones de Remote Desktop Services](https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-roles) · [Bloque IV, tema 2, § 3.5](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#35-virtualización-de-puestos-de-usuario).
+El connection broker relaciona al usuario con el escritorio o la sesión que le corresponde. También puede reenviarlo a una sesión previa cuando se reconecta. [Microsoft Learn, funciones de Remote Desktop Services](https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-roles) · [Bloque IV, tema 2, § 5.5](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#55-virtualización-de-puestos-de-usuario).
 
 ## Pregunta 56 · D
 
@@ -228,7 +228,7 @@ El connection broker relaciona al usuario con el escritorio o la sesión que le 
 
 ## Pregunta 57 · D
 
-Kernel-based Virtual Machine (KVM) aporta virtualización asistida por hardware al núcleo Linux. QEMU puede usarla para ejecutar el código del invitado y proporcionar los dispositivos virtuales. [Linux Kernel, documentación de KVM](https://docs.kernel.org/virt/kvm/index.html) · [Bloque IV, tema 2, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#31-hipervisores-y-técnicas) · [Bloque IV, tema 2, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#33-plataformas-clúster-y-migración).
+Kernel-based Virtual Machine (KVM) aporta virtualización asistida por hardware al núcleo Linux. QEMU puede usarla para ejecutar el código del invitado y proporcionar los dispositivos virtuales. [Linux Kernel, documentación de KVM](https://docs.kernel.org/virt/kvm/index.html) · [Bloque IV, tema 2, § 5.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#51-hipervisores-y-técnicas) · [Bloque IV, tema 2, § 5.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#53-plataformas-clúster-y-migración).
 
 ## Pregunta 58 · D
 
@@ -236,7 +236,7 @@ Un destino iSCSI escucha habitualmente en el puerto TCP 3260. El iniciador estab
 
 ## Pregunta 59 · B
 
-ESXi es el hipervisor de VMware que se instala directamente sobre el hardware del host. Esa ejecución sobre el equipo físico lo sitúa en el tipo 1. [Broadcom, documentación de VMware vSphere](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere.html) · [Bloque IV, tema 2, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#31-hipervisores-y-técnicas) · [Bloque IV, tema 2, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#33-plataformas-clúster-y-migración).
+ESXi es el hipervisor de VMware que se instala directamente sobre el hardware del host. Esa ejecución sobre el equipo físico lo sitúa en el tipo 1. [Broadcom, documentación de VMware vSphere](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere.html) · [Bloque IV, tema 2, § 5.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#51-hipervisores-y-técnicas) · [Bloque IV, tema 2, § 5.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#53-plataformas-clúster-y-migración).
 
 ## Pregunta 60 · C
 
@@ -252,11 +252,11 @@ IQN significa iSCSI Qualified Name. Es un formato de nombre que identifica entid
 
 ## Pregunta 63 · A
 
-RPO es el objetivo de punto de recuperación. Expresa el intervalo de datos recientes que se admite perder, medido hacia atrás desde el incidente. [NIST SP 800-34 Rev. 1, planificación de contingencias](https://csrc.nist.gov/pubs/sp/800/34/r1/final) · [Bloque IV, tema 2, § 4.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#41-objetivos-y-tipos-de-copia).
+RPO es el objetivo de punto de recuperación. Expresa el intervalo de datos recientes que se admite perder, medido hacia atrás desde el incidente. [NIST SP 800-34 Rev. 1, planificación de contingencias](https://csrc.nist.gov/pubs/sp/800/34/r1/final) · [Bloque IV, tema 2, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#31-objetivos-y-tipos-de-copia).
 
 ## Pregunta 64 · A
 
-vMotion traslada la ejecución de una máquina virtual entre hosts compatibles. Coordina el traspaso de su estado para que la máquina pueda seguir en funcionamiento durante el traslado. [VMware, vSphere vMotion](https://blogs.vmware.com/cloud-foundation/2019/07/09/the-vmotion-process-under-the-hood/) · [Bloque IV, tema 2, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#33-plataformas-clúster-y-migración).
+vMotion traslada la ejecución de una máquina virtual entre hosts compatibles. Coordina el traspaso de su estado para que la máquina pueda seguir en funcionamiento durante el traslado. [VMware, vSphere vMotion](https://blogs.vmware.com/cloud-foundation/2019/07/09/the-vmotion-process-under-the-hood/) · [Bloque IV, tema 2, § 5.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#53-plataformas-clúster-y-migración).
 
 ## Pregunta 65 · A
 
@@ -268,19 +268,19 @@ Fibre Channel over Ethernet (FCoE) encapsula tramas Fibre Channel para transport
 
 ## Pregunta 67 · A
 
-virtio define interfaces para dispositivos paravirtualizados, como discos y adaptadores de red. Un controlador en el invitado coopera con el hipervisor para prestar el servicio. [OASIS, especificación virtio 1.2](https://docs.oasis-open.org/virtio/virtio/v1.2/virtio-v1.2.html) · [Bloque IV, tema 2, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#31-hipervisores-y-técnicas) · [Bloque IV, tema 2, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#32-recursos-formatos-y-redes).
+virtio define interfaces para dispositivos paravirtualizados, como discos y adaptadores de red. Un controlador en el invitado coopera con el hipervisor para prestar el servicio. [OASIS, especificación virtio 1.2](https://docs.oasis-open.org/virtio/virtio/v1.2/virtio-v1.2.html) · [Bloque IV, tema 2, § 5.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#51-hipervisores-y-técnicas) · [Bloque IV, tema 2, § 5.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#52-recursos-formatos-y-redes).
 
 ## Pregunta 68 · C
 
-El cero de la regla 3-2-1-1-0 indica el objetivo de cero errores en las comprobaciones de recuperabilidad. Verificar las copias y realizar restauraciones de prueba permite detectar problemas antes de necesitarlas. [Veeam, estrategias de copia y recuperación](https://www.veeam.com/blog/data-backup-recovery.html) · [Bloque IV, tema 2, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#42-consistencia-protección-y-retención) · [Bloque IV, tema 2, § 5.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#52-copias-de-máquinas-virtuales).
+El cero de la regla 3-2-1-1-0 indica el objetivo de cero errores en las comprobaciones de recuperabilidad. Verificar las copias y realizar restauraciones de prueba permite detectar problemas antes de necesitarlas. [Veeam, estrategias de copia y recuperación](https://www.veeam.com/blog/data-backup-recovery.html) · [Bloque IV, tema 2, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#32-consistencia-protección-y-retención) · [Bloque IV, tema 2, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#42-copias-de-máquinas-virtuales).
 
 ## Pregunta 69 · D
 
-Veeam Backup & Replication ofrece copia y recuperación de máquinas virtuales. También integra la protección de sistemas físicos mediante agentes gestionados. [Veeam, Backup & Replication](https://helpcenter.veeam.com/docs/vbr/userguide/overview.html) · [Bloque IV, tema 2, § 4.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#43-medios-herramientas-y-continuidad) · [Bloque IV, tema 2, § 5.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#51-copias-de-sistemas-físicos) · [Bloque IV, tema 2, § 5.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#52-copias-de-máquinas-virtuales).
+Veeam Backup & Replication ofrece copia y recuperación de máquinas virtuales. También integra la protección de sistemas físicos mediante agentes gestionados. [Veeam, Backup & Replication](https://helpcenter.veeam.com/docs/vbr/userguide/overview.html) · [Bloque IV, tema 2, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#33-medios-herramientas-y-continuidad) · [Bloque IV, tema 2, § 4.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#41-copias-de-sistemas-físicos) · [Bloque IV, tema 2, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#42-copias-de-máquinas-virtuales).
 
 ## Pregunta 70 · A
 
-En la paravirtualización, el invitado usa interfaces adaptadas para comunicarse con el hipervisor. Esta cooperación puede reducir la sobrecarga de algunas operaciones, como la E/S. [Bloque IV, tema 2, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#31-hipervisores-y-técnicas).
+En la paravirtualización, el invitado usa interfaces adaptadas para comunicarse con el hipervisor. Esta cooperación puede reducir la sobrecarga de algunas operaciones, como la E/S. [Bloque IV, tema 2, § 5.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#51-hipervisores-y-técnicas).
 
 ## Pregunta 71 · D
 
@@ -292,7 +292,7 @@ La tabla de sistema `mysql.user` contiene registros de cuentas MySQL. El par for
 
 ## Pregunta 73 · A
 
-Oracle VirtualBox funciona como una aplicación sobre un sistema anfitrión instalado. Se clasifica como hipervisor alojado o de tipo 2. [Oracle, manual de VirtualBox](https://www.virtualbox.org/manual/) · [Bloque IV, tema 2, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#31-hipervisores-y-técnicas) · [Bloque IV, tema 2, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#33-plataformas-clúster-y-migración).
+Oracle VirtualBox funciona como una aplicación sobre un sistema anfitrión instalado. Se clasifica como hipervisor alojado o de tipo 2. [Oracle, manual de VirtualBox](https://www.virtualbox.org/manual/) · [Bloque IV, tema 2, § 5.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#51-hipervisores-y-técnicas) · [Bloque IV, tema 2, § 5.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#53-plataformas-clúster-y-migración).
 
 ## Pregunta 74 · A
 
@@ -308,11 +308,11 @@ LGWR escribe las entradas acumuladas en el redo log buffer en los registros redo
 
 ## Pregunta 77 · C
 
-`FLASHBACK_SCN` indica el número de cambio del sistema que Data Pump utiliza como referencia temporal de Flashback Query. Fija el punto consistente del que se leen los datos exportados. [Oracle 19c, Data Pump Export](https://docs.oracle.com/en/database/oracle/oracle-database/19/sutil/oracle-data-pump-export-utility.html) · [Bloque IV, tema 2, § 6.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#62-oracle).
+`FLASHBACK_SCN` indica el número de cambio del sistema que Data Pump utiliza como referencia temporal de Flashback Query. Fija el punto consistente del que se leen los datos exportados. [Oracle 19c, Data Pump Export](https://docs.oracle.com/en/database/oracle/oracle-database/19/sutil/oracle-data-pump-export-utility.html) · [Bloque IV, tema 2, § 3.4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#342-oracle).
 
 ## Pregunta 78 · A
 
-Una copia crash-consistent refleja los datos persistidos como después de un apagado brusco. Al arrancar desde ella, las aplicaciones pueden necesitar sus mecanismos de recuperación para restablecer la coherencia interna. [Veeam, copias crash-consistent](https://helpcenter.veeam.com/docs/vbr/userguide/crash_consistent_backup.html) · [Bloque IV, tema 2, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#42-consistencia-protección-y-retención) · [Bloque IV, tema 2, § 5.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#52-copias-de-máquinas-virtuales).
+Una copia crash-consistent refleja los datos persistidos como después de un apagado brusco. Al arrancar desde ella, las aplicaciones pueden necesitar sus mecanismos de recuperación para restablecer la coherencia interna. [Veeam, copias crash-consistent](https://helpcenter.veeam.com/docs/vbr/userguide/crash_consistent_backup.html) · [Bloque IV, tema 2, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#32-consistencia-protección-y-retención) · [Bloque IV, tema 2, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#42-copias-de-máquinas-virtuales).
 
 ## Pregunta 79 · A
 
@@ -328,15 +328,15 @@ El motor MyISAM de MySQL utiliza `.MYD` para el fichero de datos y `.MYI` para e
 
 ## Pregunta 82 · D
 
-En VDI no persistente, el escritorio vuelve a una imagen base tras el uso según la política del servicio. Los perfiles o datos que se gestionen fuera del disco local pueden conservarse entre sesiones. [Bloque IV, tema 2, § 3.5](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#35-virtualización-de-puestos-de-usuario).
+En VDI no persistente, el escritorio vuelve a una imagen base tras el uso según la política del servicio. Los perfiles o datos que se gestionen fuera del disco local pueden conservarse entre sesiones. [Bloque IV, tema 2, § 5.5](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#55-virtualización-de-puestos-de-usuario).
 
 ## Pregunta 83 · B
 
-GFS significa abuelo, padre e hijo. La retención clasifica los puntos de recuperación en generaciones de distinta frecuencia, habitualmente mensual, semanal y diaria. [Veeam, retención GFS](https://helpcenter.veeam.com/docs/vbr/userguide/gfs_retention_policy.html) · [Bloque IV, tema 2, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#42-consistencia-protección-y-retención).
+GFS significa abuelo, padre e hijo. La retención clasifica los puntos de recuperación en generaciones de distinta frecuencia, habitualmente mensual, semanal y diaria. [Veeam, retención GFS](https://helpcenter.veeam.com/docs/vbr/userguide/gfs_retention_policy.html) · [Bloque IV, tema 2, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#32-consistencia-protección-y-retención).
 
 ## Pregunta 84 · B
 
-Fencing aísla a un nodo que ha perdido su pertenencia al clúster. Su finalidad es impedirle acceder a los recursos compartidos mientras otro nodo presta el servicio. [Red Hat, configuración de fencing en clústeres](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_and_managing_high_availability_clusters/assembly_configuring-fencing-configuring-and-managing-high-availability-clusters) · [Bloque IV, tema 2, § 1.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#11-funciones-rendimiento-y-disponibilidad) · [Bloque IV, tema 2, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#33-plataformas-clúster-y-migración).
+Fencing aísla a un nodo que ha perdido su pertenencia al clúster. Su finalidad es impedirle acceder a los recursos compartidos mientras otro nodo presta el servicio. [Red Hat, configuración de fencing en clústeres](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_and_managing_high_availability_clusters/assembly_configuring-fencing-configuring-and-managing-high-availability-clusters) · [Bloque IV, tema 2, § 1.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#11-funciones-rendimiento-y-disponibilidad) · [Bloque IV, tema 2, § 5.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#53-plataformas-clúster-y-migración).
 
 ## Pregunta 85 · D
 
@@ -348,15 +348,15 @@ Thin provisioning presenta a un volumen una capacidad lógica y asigna espacio f
 
 ## Pregunta 87 · B
 
-Citrix utiliza ICA para la comunicación de la sesión remota. HDX agrupa tecnologías de Citrix que optimizan aspectos de la presentación y la experiencia del usuario. [Citrix, tecnología HDX](https://docs.citrix.com/us/en/citrix-virtual-apps-desktops/2511/technical-overview/hdx.html) · [Bloque IV, tema 2, § 3.5](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#35-virtualización-de-puestos-de-usuario).
+Citrix utiliza ICA para la comunicación de la sesión remota. HDX agrupa tecnologías de Citrix que optimizan aspectos de la presentación y la experiencia del usuario. [Citrix, tecnología HDX](https://docs.citrix.com/us/en/citrix-virtual-apps-desktops/2511/technical-overview/hdx.html) · [Bloque IV, tema 2, § 5.5](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#55-virtualización-de-puestos-de-usuario).
 
 ## Pregunta 88 · B
 
-`--single-transaction` hace que `mysqldump` utilice una instantánea transaccional para las tablas que la admiten, como InnoDB. La consistencia de las tablas no transaccionales queda fuera de esa garantía. [MySQL 8.4, mysqldump](https://dev.mysql.com/doc/refman/8.4/en/mysqldump.html) · [Bloque IV, tema 2, § 6.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#63-mysql-mariadb-y-sql-server).
+`--single-transaction` hace que `mysqldump` utilice una instantánea transaccional para las tablas que la admiten, como InnoDB. La consistencia de las tablas no transaccionales queda fuera de esa garantía. [MySQL 8.4, mysqldump](https://dev.mysql.com/doc/refman/8.4/en/mysqldump.html) · [Bloque IV, tema 2, § 3.4.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#343-mysql-mariadb-y-sql-server).
 
 ## Pregunta 89 · B
 
-Un air gap separa una copia del acceso ordinario de los sistemas protegidos. Esa separación reduce la posibilidad de que un incidente que alcance la producción afecte también a la copia. [CISA, guía de protección frente a ransomware](https://www.cisa.gov/stopransomware/ransomware-guide) · [Bloque IV, tema 2, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#42-consistencia-protección-y-retención).
+Un air gap separa una copia del acceso ordinario de los sistemas protegidos. Esa separación reduce la posibilidad de que un incidente que alcance la producción afecte también a la copia. [CISA, guía de protección frente a ransomware](https://www.cisa.gov/stopransomware/ransomware-guide) · [Bloque IV, tema 2, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#32-consistencia-protección-y-retención).
 
 ## Pregunta 90 · D
 
@@ -364,11 +364,11 @@ World Wide Port Name (WWPN) identifica un puerto en una red Fibre Channel. El no
 
 ## Pregunta 91 · D
 
-Proxmox VE integra máquinas virtuales KVM y contenedores LXC. Su interfaz web permite gestionar nodos, recursos y huéspedes desde la misma plataforma. [Proxmox VE, documentación](https://pve.proxmox.com/pve-docs/) · [Bloque IV, tema 2, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#33-plataformas-clúster-y-migración) · [Bloque IV, tema 2, § 3.4](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#34-máquinas-virtuales-contenedores-y-orquestación).
+Proxmox VE integra máquinas virtuales KVM y contenedores LXC. Su interfaz web permite gestionar nodos, recursos y huéspedes desde la misma plataforma. [Proxmox VE, documentación](https://pve.proxmox.com/pve-docs/) · [Bloque IV, tema 2, § 5.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#53-plataformas-clúster-y-migración) · [Bloque IV, tema 2, § 5.4](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#54-máquinas-virtuales-contenedores-y-orquestación).
 
 ## Pregunta 92 · D
 
-`expdp` es el cliente de línea de comandos de Oracle Data Pump Export. Genera exportaciones lógicas de datos y metadatos según el alcance elegido. [Oracle 19c, Data Pump Export](https://docs.oracle.com/en/database/oracle/oracle-database/19/sutil/oracle-data-pump-export-utility.html) · [Bloque IV, tema 2, § 6.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#62-oracle).
+`expdp` es el cliente de línea de comandos de Oracle Data Pump Export. Genera exportaciones lógicas de datos y metadatos según el alcance elegido. [Oracle 19c, Data Pump Export](https://docs.oracle.com/en/database/oracle/oracle-database/19/sutil/oracle-data-pump-export-utility.html) · [Bloque IV, tema 2, § 3.4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#342-oracle).
 
 ## Pregunta 93 · A
 
@@ -380,11 +380,11 @@ En SQL Server, `.ldf` es la extensión habitual de un fichero de registro de tra
 
 ## Pregunta 95 · C
 
-FSLogix puede guardar el perfil de usuario en un contenedor VHD o VHDX alojado en almacenamiento compatible. El contenedor se vincula a la sesión para conservar el estado del perfil. [Microsoft Learn, contenedores de perfil con FSLogix](https://learn.microsoft.com/en-us/fslogix/concepts-profile-container) · [Bloque IV, tema 2, § 3.5](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#35-virtualización-de-puestos-de-usuario).
+FSLogix puede guardar el perfil de usuario en un contenedor VHD o VHDX alojado en almacenamiento compatible. El contenedor se vincula a la sesión para conservar el estado del perfil. [Microsoft Learn, contenedores de perfil con FSLogix](https://learn.microsoft.com/en-us/fslogix/concepts-profile-container) · [Bloque IV, tema 2, § 5.5](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#55-virtualización-de-puestos-de-usuario).
 
 ## Pregunta 96 · D
 
-En `BULK_LOGGED`, basta con que una copia del registro contenga cambios de registro mínimo para que no se pueda detener la restauración dentro de esa copia. Puede recuperarse hasta su final aplicándola completa. [Microsoft Learn, restauración y recuperación en SQL Server](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/restore-and-recovery-overview-sql-server) · [Bloque IV, tema 2, § 6.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#63-mysql-mariadb-y-sql-server).
+En `BULK_LOGGED`, basta con que una copia del registro contenga cambios de registro mínimo para que no se pueda detener la restauración dentro de esa copia. Puede recuperarse hasta su final aplicándola completa. [Microsoft Learn, restauración y recuperación en SQL Server](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/restore-and-recovery-overview-sql-server) · [Bloque IV, tema 2, § 3.4.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#343-mysql-mariadb-y-sql-server).
 
 ## Pregunta 97 · B
 
@@ -392,12 +392,12 @@ En `BULK_LOGGED`, basta con que una copia del registro contenga cambios de regis
 
 ## Pregunta 98 · A
 
-Una infraestructura hiperconvergente (HCI) combina cómputo y almacenamiento definido por software en los nodos de un clúster. La capacidad local de esos nodos puede gestionarse como almacenamiento compartido. [Bloque IV, tema 2, § 2.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#23-virtualización-y-optimización-del-almacenamiento) · [Bloque IV, tema 2, § 3.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#33-plataformas-clúster-y-migración).
+Una infraestructura hiperconvergente (HCI) combina cómputo y almacenamiento definido por software en los nodos de un clúster. La capacidad local de esos nodos puede gestionarse como almacenamiento compartido. [Bloque IV, tema 2, § 2.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#23-virtualización-y-optimización-del-almacenamiento) · [Bloque IV, tema 2, § 5.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#53-plataformas-clúster-y-migración).
 
 ## Pregunta 99 · B
 
-Recovery Manager (RMAN) es la herramienta de Oracle para administrar copias físicas y realizar restauración y recuperación de bases de datos. Mantiene información sobre las copias que puede utilizar. [Oracle 19c, copias y recuperación con RMAN](https://docs.oracle.com/en/database/oracle/oracle-database/19/bradv/) · [Bloque IV, tema 2, § 6.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#62-oracle).
+Recovery Manager (RMAN) es la herramienta de Oracle para administrar copias físicas y realizar restauración y recuperación de bases de datos. Mantiene información sobre las copias que puede utilizar. [Oracle 19c, copias y recuperación con RMAN](https://docs.oracle.com/en/database/oracle/oracle-database/19/bradv/) · [Bloque IV, tema 2, § 3.4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#342-oracle).
 
 ## Pregunta 100 · D
 
-Data Guard mantiene bases standby a partir de los cambios redo de la base principal. Permite una conmutación planificada o por fallo según la configuración y el estado de las réplicas. [Oracle 19c, conceptos de Data Guard](https://docs.oracle.com/en/database/oracle/oracle-database/19/sbydb/introduction-to-oracle-data-guard-concepts.html) · [Bloque IV, tema 2, § 1.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#12-oracle-database) · [Bloque IV, tema 2, § 6.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#62-oracle).
+Data Guard mantiene bases standby a partir de los cambios redo de la base principal. Permite una conmutación planificada o por fallo según la configuración y el estado de las réplicas. [Oracle 19c, conceptos de Data Guard](https://docs.oracle.com/en/database/oracle/oracle-database/19/sbydb/introduction-to-oracle-data-guard-concepts.html) · [Bloque IV, tema 2, § 1.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#12-oracle-database) · [Bloque IV, tema 2, § 3.4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#342-oracle).
