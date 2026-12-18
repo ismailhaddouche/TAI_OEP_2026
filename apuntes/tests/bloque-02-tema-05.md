@@ -32,12 +32,12 @@
 - c) Namespace XML.
 - d) Collection.
 
-**5.** En SQL Server Machine Learning Services, ¿qué lenguajes se emplean para ejecutar scripts de análisis y aprendizaje automático junto a los datos?
+**5.** Dos tablas de MySQL 8.4 se consultan con SQL, pero solo una permite revertir cambios y validar claves foráneas. ¿Qué diferencia del gestor explica ese comportamiento?
 
-- a) CQL y Cypher.
-- b) HTML y CSS.
-- c) RDF y SPARQL.
-- d) R y Python.
+- a) El controlador empleado para abrir la conexión.
+- b) La versión del dialecto SQL asignada a cada tabla.
+- c) El tipo de vista utilizado para leer la tabla.
+- d) El motor de almacenamiento que utiliza cada tabla.
 
 **6.** Señale la afirmación INCORRECTA sobre un árbol B+ usado como índice.
 
@@ -137,19 +137,19 @@
 - c) Sustituir el gestor de recuperación.
 - d) Eliminar todas las transacciones concurrentes.
 
-**20.** ¿Cuál de los siguientes es el dialecto SQL característico de Microsoft SQL Server?
+**20.** En Oracle Database, ¿qué término designa las estructuras de memoria y los procesos que gestionan los archivos de la base de datos?
 
-- a) Transact-SQL.
-- b) Cypher.
-- c) OQL.
-- d) CQL.
+- a) Esquema de usuario.
+- b) Instancia de base de datos.
+- c) Sesión de usuario.
+- d) Catálogo del sistema.
 
-**21.** Si {A,B} identifica de forma única cada fila y A también lo hace por sí solo, ¿qué puede afirmarse de {A,B}?
+**21.** Dos aplicaciones escriben sobre la misma base de expedientes. ¿Qué elemento debe comprobar las reglas del esquema para todas las escrituras y coordinar el acceso concurrente?
 
-- a) Es clave candidata por contener dos atributos.
-- b) No es superclave.
-- c) Es superclave, pero no clave candidata.
-- d) Es una clave foránea por el hecho de identificar de forma única cada fila.
+- a) El controlador que carga cada aplicación.
+- b) El catálogo que describe las tablas.
+- c) El motor del sistema gestor.
+- d) La interfaz que muestra los expedientes.
 
 **22.** Se necesita un índice orientado a búsquedas por igualdad que no conserve un orden útil para recorrer intervalos. Seleccione el tipo correspondiente.
 
@@ -165,12 +165,12 @@
 - c) Bag.
 - d) List como colección no ordenada.
 
-**24.** Un SGBD revisa si la tabla y las columnas citadas en una consulta existen antes de elegir el plan de ejecución. ¿Qué componente realiza esa comprobación?
+**24.** ¿Qué componente de SQLite 3.50 ejecuta las instrucciones a las que el gestor ha compilado una consulta SQL?
 
-- a) El optimizador de consultas.
-- b) El motor de ejecución.
-- c) El gestor de búferes.
-- d) El analizador de consultas.
+- a) El analizador sintáctico.
+- b) El gestor de páginas (pager).
+- c) El módulo B-tree.
+- d) La máquina virtual VDBE.
 
 **25.** Tras un fallo se reaplican cambios registrados para reconstruir el estado confirmado. ¿Cómo se denomina esa operación de recuperación?
 
@@ -200,19 +200,19 @@
 - c) Una página que el gestor ha marcado por contener datos inválidos.
 - d) Una página que no tiene índice.
 
-**29.** En Redis, ¿qué comando guarda la cadena con un tiempo de vida de 60 milisegundos?
+**29.** Se quiere que Redis elimine automáticamente una sesión temporal al terminar su tiempo de validez. ¿Qué capacidad del gestor permite conseguirlo?
 
-- a) `SET sesion:1 activa PX 60000`.
-- b) `SET sesion:1 activa PX 60`.
-- c) `SETEX sesion:1 60 activa`.
-- d) `SET sesion:1 activa EX 60`.
+- a) Limitar el estado de cada sesión a una cadena.
+- b) Asignar una caducidad a la clave de la sesión.
+- c) Persistir la sesión en una instantánea del servidor.
+- d) Replicar la sesión en otro nodo.
 
-**30.** En una colección ordinaria de MongoDB se ejecuta `updateOne({ codigo: "A1" }, { $set: { estado: "activo" } }, { upsert: true })`. Ningún documento cumple el filtro y la operación finaliza sin errores. ¿Qué resultado se obtiene?
+**30.** Una colección de MongoDB admite campos opcionales, pero las nuevas escrituras deben incluir un código de expediente entero. ¿Qué capacidad del gestor permite aplicar la regla?
 
-- a) La colección queda como estaba.
-- b) Se inserta un documento con `codigo: "A1"` y sin campo `estado`.
-- c) Se inserta un documento con `codigo: "A1"` y `estado: "activo"`.
-- d) Se inserta un documento con `estado: "activo"` y sin campo `codigo`.
+- a) Una vista que devuelva solo documentos con código entero.
+- b) Un índice sobre el código del expediente.
+- c) Un validador de esquema para la colección.
+- d) Una réplica secundaria que reciba las escrituras.
 
 **31.** Un proceso de facturación tiene tres pasos dentro de la misma transacción. Antes del último se establece un punto de retorno. Si ese último paso falla y se revierte hasta el punto, ¿qué ocurre con los dos primeros?
 
@@ -256,12 +256,12 @@
 - c) Mediante un índice de texto sobre las copias del dato.
 - d) Mediante una referencia al documento común.
 
-**37.** ¿Qué comando Redis recupera el valor de un campo de un hash?
+**37.** En un SGBD cliente-servidor, ¿qué término identifica el contexto mantenido para un usuario autenticado, con sus permisos y parámetros de trabajo?
 
-- a) `GET`.
-- b) `SADD`.
-- c) `ZRANGE`.
-- d) `HGET`.
+- a) Instancia.
+- b) Conexión.
+- c) Transacción.
+- d) Sesión.
 
 **38.** Una aplicación necesita integrar un gestor relacional sin poner en marcha un servidor de bases de datos independiente. Entre las siguientes, seleccione la opción adecuada.
 
@@ -319,12 +319,12 @@
 - c) Un valor predeterminado para el importe.
 - d) Una restricción de comprobación en la tabla.
 
-**46.** En una colección MongoDB, `departamento` es un documento anidado y `departamento.id` es un valor numérico escalar. ¿Qué filtro selecciona los documentos cuyo identificador de departamento es 10?
+**46.** Tras un borrado accidental, el cambio ya se ha propagado a todas las réplicas. ¿Qué recurso permite volver a una versión anterior recuperable?
 
-- a) `{ "departamento.id": 10 }`.
-- b) `{ id: "departamento.10" }`.
-- c) `{ departamento: 10 }`.
-- d) `{ "departamento.id": { $ne: 10 } }`.
+- a) Una réplica asíncrona que ya aplicó el borrado.
+- b) El aumento del número de réplicas activas.
+- c) Una copia de seguridad capaz de restaurar un estado anterior al borrado.
+- d) La promoción a primario de una réplica actualizada.
 
 **47.** ¿Qué distingue al OID de una base de datos orientada a objetos?
 
@@ -354,12 +354,12 @@
 - c) Repeatable Read.
 - d) Serializable.
 
-**51.** ¿Qué método de mongosh modifica como máximo un documento que satisfaga el filtro?
+**51.** En PostgreSQL 17 se investiga una consulta que parece estar bloqueada. ¿Dónde conviene comprobar qué sesiones están activas y qué esperas tienen?
 
-- a) `updateOne()`.
-- b) `find()`.
-- c) `insertOne()`.
-- d) `deleteMany()`.
+- a) En la definición de las claves primarias.
+- b) En la configuración de retención de copias.
+- c) En las estadísticas de distribución de los valores de una columna.
+- d) En una vista de actividad del servidor, como pg_stat_activity.
 
 **52.** Un SGBD orientado a objetos necesita guardar y recuperar instancias cuando se cierra y vuelve a iniciar la aplicación. ¿Qué componente cumple esa función?
 
@@ -368,12 +368,12 @@
 - c) El gestor de bloqueos.
 - d) El gestor de persistencia.
 
-**53.** Una aplicación MongoDB incrusta los datos de contacto en los documentos de sus usuarios. ¿Qué efecto NO se obtiene por el mero hecho de incrustar esos datos?
+**53.** Las copias de seguridad del SGBD se completan sin errores. ¿Qué comprobación permite saber si los datos de una copia se pueden recuperar y quedan coherentes?
 
-- a) Propagar una modificación a las copias guardadas en otros documentos.
-- b) Leer los datos de contacto y del usuario en la misma operación.
-- c) Modificar varios campos de contacto del mismo documento de forma atómica.
-- d) Representar datos de contacto con campos y documentos anidados.
+- a) Restaurar la copia en un entorno de prueba y verificar los datos restaurados.
+- b) Comparar el tamaño de la copia con el espacio libre del servidor.
+- c) Consultar si el primario y su réplica tienen la misma configuración.
+- d) Comprobar si existe un checkpoint posterior a la última copia.
 
 **54.** Añadir un índice sin modificar el esquema lógico ni las aplicaciones es un ejemplo de:
 
@@ -445,12 +445,12 @@
 - c) Puede exponer solo una parte de las columnas de la tabla de origen.
 - d) Puede reunir datos procedentes de varias tablas de origen.
 
-**64.** ¿Qué proyección MongoDB devuelve únicamente el campo nombre y excluye explícitamente `_id`?
+**64.** La política de seguridad exige registrar qué cuenta modificó permisos y cuándo lo hizo. ¿Qué mecanismo del gestor cubre esa necesidad?
 
-- a) `{ _id: 0, nombre: 1 }`.
-- b) `{ nombre: 1 }`.
-- c) `{ _id: 0, nombre: 0 }`.
-- d) `{ _id: 1, nombre: 0 }`.
+- a) Cifrado en reposo.
+- b) Auditoría.
+- c) Autenticación.
+- d) Autorización.
 
 **65.** ¿Qué componente mantiene páginas de datos en memoria para reducir accesos al almacenamiento?
 
@@ -459,12 +459,12 @@
 - c) Analizador sintáctico.
 - d) Gestor de búferes.
 
-**66.** En Cassandra, con `PRIMARY KEY ((centro, equipo), instante)`, ¿qué columna determina el orden de agrupación de filas dentro de la partición?
+**66.** En Cassandra, las mediciones de un equipo ya están agrupadas en una misma partición. ¿Qué elemento puede ordenar esas filas por la fecha de la medición?
 
-- a) `instante`.
-- b) `equipo`.
-- c) `Todas por igual`.
-- d) `centro`.
+- a) Una columna de agrupación.
+- b) La estrategia de replicación del keyspace.
+- c) Una copia adicional de la partición.
+- d) El nivel de consistencia.
 
 **67.** ¿Qué nivel de la arquitectura ANSI/SPARC define el esquema lógico global?
 
@@ -522,12 +522,12 @@
 - c) Mantiene una sola versión que solo puede leerse si no hay ninguna escritura activa.
 - d) Mantiene una copia de respaldo completa por cada transacción de escritura.
 
-**75.** En Cassandra, con `PRIMARY KEY ((centro, equipo), instante)`, ¿cuál es la clave de partición?
+**75.** Un clúster de Cassandra reparte las mediciones de distintos equipos entre sus nodos. ¿Qué elemento de la tabla determina a qué partición va cada fila?
 
-- a) El par centro y equipo.
-- b) El conjunto de los tres atributos.
-- c) instante.
-- d) centro.
+- a) La clave de partición.
+- b) La primera columna de agrupación.
+- c) El factor de replicación.
+- d) El nombre del keyspace.
 
 **76.** En una colección ordinaria de MongoDB no fragmentada se importan documentos con un campo `_id` explícito. ¿Qué operación NO puede completarse en esa colección?
 
@@ -564,19 +564,19 @@
 - c) Durabilidad.
 - d) Independencia física.
 
-**81.** Con N=5 réplicas fijas y W=3, ¿cuál es el mínimo R que garantiza solapamiento entre conjuntos de lectura y escritura?
+**81.** ¿Qué contrapartida puede tener exigir confirmación síncrona de una réplica antes de responder al cliente?
 
-- a) 3.
-- b) 5.
-- c) 1.
-- d) 2.
+- a) Evita que el gestor tenga que registrar las escrituras.
+- b) Impide que el líder procese nuevas transacciones.
+- c) Reduce por sí sola el tiempo de respuesta de cada escritura.
+- d) El tiempo de confirmación puede aumentar si la réplica o la red se ralentizan.
 
-**82.** ¿Qué se entiende por desajuste objeto-relacional (impedance mismatch)?
+**82.** ¿Qué motor de almacenamiento utiliza MongoDB 8.0 de forma predeterminada para gestionar sus documentos e índices?
 
-- a) La falta de sincronización de relojes entre réplicas.
-- b) Las diferencias de representación entre los modelos de objetos y relacional.
-- c) La diferencia entre la velocidad del procesador y la RAM.
-- d) La incompatibilidad de dos claves foráneas idénticas.
+- a) InnoDB.
+- b) WiredTiger.
+- c) Aria.
+- d) MVStore.
 
 **83.** ¿Qué elementos permiten distinguir versiones de una celda en Apache HBase?
 
@@ -585,12 +585,12 @@
 - c) Puntuaciones de conjuntos ordenados.
 - d) OID de objetos Java.
 
-**84.** Una tabla contiene 10 000 filas y una condición selecciona 50. ¿Qué proporción de filas satisface la condición?
+**84.** Después de que una consulta se ralentizara en SQL Server 2022, se quiere comparar su plan anterior con el actual y revisar las estadísticas de ejecución. ¿Qué funcionalidad conserva esa información?
 
-- a) 5 %.
-- b) 0,5 %.
-- c) 0,05 %.
-- d) 50 %.
+- a) El catálogo de tablas del sistema.
+- b) Query Store.
+- c) El búfer de páginas de datos.
+- d) El registro de transacciones.
 
 **85.** ¿Qué lenguaje histórico de ODMG se utiliza para definir tipos y clases?
 
@@ -599,26 +599,26 @@
 - c) CQL.
 - d) Cypher.
 
-**86.** T1 ejecuta dos veces la misma consulta por intervalo y la segunda obtiene una fila adicional insertada y confirmada por T2. ¿Qué anomalía se observa?
+**86.** En un clúster fragmentado de MongoDB 8.0, ¿qué componente recibe la consulta del cliente y decide a qué fragmentos enviarla?
 
-- a) Lectura fantasma.
-- b) Lectura no repetible de una misma fila.
-- c) Lectura sucia.
-- d) Interbloqueo.
+- a) `mongos`.
+- b) El servidor de configuración.
+- c) El proceso `mongod` de un fragmento.
+- d) WiredTiger.
 
-**87.** Dos transacciones leen un saldo de 200 y calculan por separado saldos de 170 y 150. Sin protección contra actualizaciones perdidas, ambas escriben y confirman sus valores en ese orden. ¿Qué saldo queda y qué anomalía se produce?
+**87.** Dos sesiones calculan un nuevo saldo a partir del mismo valor inicial. Ambas confirman y solo la segunda modificación queda reflejada. ¿Cómo se denomina esta anomalía?
 
-- a) 120; lectura sucia.
-- b) 170; lectura fantasma.
-- c) 200; interbloqueo.
-- d) 150; actualización perdida.
+- a) Lectura sucia.
+- b) Lectura no repetible.
+- c) Lectura fantasma.
+- d) Actualización perdida.
 
-**88.** En Redis, la lista `lista` contiene `a`, `b` y `c`, en ese orden. Indique los elementos devueltos por `LRANGE lista 0 1`.
+**88.** En Redis se quiere almacenar la configuración de cada usuario bajo una sola clave y consultar sus campos individualmente por nombre. ¿Qué tipo de valor se ajusta al requisito?
 
-- a) `a` y `b`.
-- b) `b` y `c`.
-- c) `a`, `b` y `c`.
-- d) `a`.
+- a) Hash.
+- b) Lista.
+- c) Conjunto.
+- d) Conjunto ordenado.
 
 **89.** Una aplicación necesita un SGBD documental que almacene documentos JSON y exponga una API HTTP para operar sobre ellos. ¿Cuál de los productos propuestos corresponde a ese modelo?
 
@@ -627,12 +627,12 @@
 - c) GemStone/S.
 - d) Apache CouchDB.
 
-**90.** Con cinco réplicas fijas se exige confirmación de tres para cada escritura y de una para cada lectura. ¿Qué solapamiento queda garantizado por esos tamaños?
+**90.** En un conjunto fijo de N réplicas, una lectura exige R respuestas y una escritura exige W. ¿Qué condición asegura que ambos conjuntos de réplicas tengan al menos un miembro en común?
 
-- a) Lectura y escritura comparten réplica; dos escrituras pueden ser disjuntas.
-- b) Dos escrituras comparten réplica; lectura y escritura pueden ser disjuntas.
-- c) Tanto dos escrituras como una lectura y una escritura comparten réplica.
-- d) Los conjuntos de confirmación pueden ser disjuntos en ambos casos.
+- a) R + W = N.
+- b) R + W > N.
+- c) R = W.
+- d) 2 × W > N, con independencia de R.
 
 **91.** ¿Qué finalidad tiene un checkpoint en la recuperación de un SGBD?
 
@@ -641,12 +641,12 @@
 - c) Eliminar el historial del registro y repetir todas las operaciones al reiniciar.
 - d) Crear un volcado completo que sustituya a la última copia de seguridad.
 
-**92.** ¿Qué comando Redis añade o actualiza un miembro de un conjunto ordenado con una puntuación?
+**92.** Un SGBD cuenta con una réplica prevista para asumir el servicio cuando falla el primario. ¿Cómo se denomina el paso del servicio a esa réplica?
 
-- a) `LPUSH`.
-- b) `SADD`.
-- c) `ZADD`.
-- d) `HSET`.
+- a) Refresco de una vista materializada.
+- b) Reparto horizontal de los datos.
+- c) Conmutación por fallo.
+- d) Recuperación a un punto en el tiempo.
 
 **93.** En un motor que organiza el almacenamiento mediante un árbol LSM, ¿qué estructura recibe las escrituras en memoria antes de volcarlas a ficheros ordenados?
 
@@ -708,12 +708,12 @@
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | C | 26 | B | 51 | A | 76 | A |
+| 1 | C | 26 | B | 51 | D | 76 | A |
 | 2 | D | 27 | A | 52 | D | 77 | D |
 | 3 | A | 28 | A | 53 | A | 78 | B |
 | 4 | B | 29 | B | 54 | A | 79 | A |
 | 5 | D | 30 | C | 55 | B | 80 | A |
-| 6 | A | 31 | A | 56 | C | 81 | A |
+| 6 | A | 31 | A | 56 | C | 81 | D |
 | 7 | A | 32 | D | 57 | B | 82 | B |
 | 8 | A | 33 | B | 58 | C | 83 | B |
 | 9 | B | 34 | D | 59 | C | 84 | B |
@@ -721,14 +721,14 @@
 | 11 | B | 36 | D | 61 | D | 86 | A |
 | 12 | C | 37 | D | 62 | B | 87 | D |
 | 13 | C | 38 | C | 63 | A | 88 | A |
-| 14 | D | 39 | B | 64 | A | 89 | D |
+| 14 | D | 39 | B | 64 | B | 89 | D |
 | 15 | D | 40 | C | 65 | D | 90 | B |
 | 16 | B | 41 | A | 66 | A | 91 | B |
 | 17 | C | 42 | D | 67 | D | 92 | C |
 | 18 | D | 43 | A | 68 | C | 93 | C |
 | 19 | A | 44 | B | 69 | C | 94 | A |
-| 20 | A | 45 | D | 70 | B | 95 | B |
-| 21 | C | 46 | A | 71 | B | 96 | A |
+| 20 | B | 45 | D | 70 | B | 95 | B |
+| 21 | C | 46 | C | 71 | B | 96 | A |
 | 22 | B | 47 | B | 72 | D | 97 | D |
 | 23 | C | 48 | B | 73 | C | 98 | D |
 | 24 | D | 49 | A | 74 | A | 99 | A |

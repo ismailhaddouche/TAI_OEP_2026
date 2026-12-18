@@ -59,13 +59,13 @@
     },
     {
       "id": 12,
-      "front": "Sublenguaje SQL que permite crear, modificar y eliminar estructuras de base de datos mediante instrucciones como CREATE y ALTER.",
-      "back": "DDL"
+      "front": "Componente que comprueba la sintaxis de una consulta y verifica que existan la tabla y las columnas citadas antes de elegir el plan.",
+      "back": "Analizador de consultas"
     },
     {
       "id": 13,
-      "front": "Sublenguaje SQL que permite insertar, actualizar y eliminar registros mediante instrucciones como INSERT, UPDATE y DELETE.",
-      "back": "DML"
+      "front": "Máquina virtual que ejecuta las instrucciones a las que SQLite 3.50 compila las sentencias SQL.",
+      "back": "VDBE"
     },
     {
       "id": 14,
@@ -74,8 +74,8 @@
     },
     {
       "id": 15,
-      "front": "Conjunto de instrucciones SQL utilizadas para gestionar transacciones y establecer puntos de recuperación dentro de ellas.",
-      "back": "TCL"
+      "front": "Parte del SGBD que organiza los registros, las páginas, los archivos y los índices que se escriben y leen.",
+      "back": "Gestor de almacenamiento"
     },
     {
       "id": 16,
@@ -104,8 +104,8 @@
     },
     {
       "id": 21,
-      "front": "Conjunto mínimo de atributos capaz de identificar unívocamente cada tupla de una relación.",
-      "back": "Clave candidata"
+      "front": "Regla del gestor que comprueba que los datos almacenados sean de un tipo permitido y respeten las condiciones definidas para sus valores.",
+      "back": "Integridad de dominio"
     },
     {
       "id": 22,
@@ -139,12 +139,12 @@
     },
     {
       "id": 28,
-      "front": "Motor de almacenamiento predeterminado de MySQL que admite transacciones ACID, claves foráneas y bloqueo de filas.",
+      "front": "Motor de almacenamiento predeterminado de MySQL 8.4 que admite transacciones, claves foráneas y bloqueos a nivel de fila.",
       "back": "InnoDB"
     },
     {
       "id": 29,
-      "front": "Motor de almacenamiento de MySQL que utiliza bloqueo de tabla y no admite transacciones ni restricciones de clave foránea.",
+      "front": "Motor de almacenamiento de MySQL 8.4 que emplea bloqueo de tabla y carece de transacciones y de claves foráneas.",
       "back": "MyISAM"
     },
     {
@@ -184,8 +184,8 @@
     },
     {
       "id": 37,
-      "front": "Característica de la orientación a objetos que permite definir tipos especializados que reutilizan atributos y operaciones de otros tipos.",
-      "back": "Herencia"
+      "front": "Proceso de GemStone/S 64 Bit 3.7 que supervisa el repositorio de objetos.",
+      "back": "Stone"
     },
     {
       "id": 38,
@@ -229,7 +229,7 @@
     },
     {
       "id": 46,
-      "front": "Gestor de estructuras de datos en memoria utilizado como caché, almacén clave-valor y sistema de mensajería, con opciones de persistencia.",
+      "front": "Gestor clave-valor en memoria que puede persistir mediante RDB y AOF y que integra JSON y búsqueda a partir de la versión 8.0.",
       "back": "Redis"
     },
     {
@@ -239,12 +239,12 @@
     },
     {
       "id": 48,
-      "front": "Gestor relacional escrito en Java que puede ejecutarse de forma embebida y fue distribuido por Oracle bajo el nombre Java DB.",
-      "back": "Apache Derby"
+      "front": "Conjunto de estructuras de memoria y procesos con los que Oracle Database gestiona los archivos de la base de datos.",
+      "back": "Instancia de Oracle Database"
     },
     {
       "id": 49,
-      "front": "Gestor NoSQL documental que almacena documentos en formato BSON organizados en colecciones y ofrece un motor de agregación.",
+      "front": "Gestor NoSQL que organiza documentos en colecciones, los representa en BSON y admite validación de esquema.",
       "back": "MongoDB"
     },
     {
@@ -254,8 +254,8 @@
     },
     {
       "id": 51,
-      "front": "Sistema gestor de bases de datos relacional de código abierto mantenido como bifurcación de MySQL.",
-      "back": "MariaDB"
+      "front": "Motor de MariaDB 11.4 que admite recuperación de la tabla tras un fallo cuando está activado su modo de protección por sentencia.",
+      "back": "Aria"
     },
     {
       "id": 52,
@@ -294,13 +294,13 @@
     },
     {
       "id": 59,
-      "front": "Motor de búsqueda y análisis distribuido basado en Apache Lucene, orientado a indexación de documentos y consultas de texto completo.",
-      "back": "Elasticsearch"
+      "front": "Motor de almacenamiento predeterminado de MongoDB 8.0 que gestiona la caché, la compresión y el registro de recuperación.",
+      "back": "WiredTiger"
     },
     {
       "id": 60,
-      "front": "Operación de MongoDB que recupera los documentos de una colección que cumplen un filtro expresado mediante un documento de consulta.",
-      "back": "db.collection.find()"
+      "front": "En una conexión con el servidor de bases de datos, contexto de trabajo que el gestor mantiene para el usuario autenticado, con sus permisos y parámetros.",
+      "back": "Sesión"
     },
     {
       "id": 61,
@@ -334,18 +334,18 @@
     },
     {
       "id": 67,
-      "front": "Instrucción SQL que confirma definitivamente los cambios realizados por una transacción y finaliza su ejecución ordinaria.",
-      "back": "COMMIT"
+      "front": "Funcionalidad de SQL Server 2022 que conserva el historial de consultas, planes y estadísticas de ejecución para analizar cambios de rendimiento.",
+      "back": "Query Store"
     },
     {
       "id": 68,
-      "front": "Opción de actualización de MongoDB que inserta un documento cuando el filtro no encuentra coincidencias.",
-      "back": "upsert: true"
+      "front": "Capacidad de una colección de MongoDB para exigir campos o tipos a los documentos que se insertan o modifican.",
+      "back": "Validación de esquema"
     },
     {
       "id": 69,
-      "front": "Instrucción SQL que establece un punto intermedio dentro de una transacción al que puede retrocederse sin cancelar necesariamente toda la operación.",
-      "back": "SAVEPOINT"
+      "front": "Registro de las operaciones realizadas en el SGBD para poder revisar quién hizo cada cambio y cuándo.",
+      "back": "Auditoría"
     },
     {
       "id": 70,
@@ -424,8 +424,8 @@
     },
     {
       "id": 85,
-      "front": "Operación de MongoDB que procesa documentos mediante etapas como $match, $group y $project para obtener resultados transformados o agregados.",
-      "back": "db.collection.aggregate()"
+      "front": "Mecanismo de persistencia de Redis que guarda operaciones de escritura en un registro que puede reproducirse al recuperar los datos.",
+      "back": "AOF"
     },
     {
       "id": 86,

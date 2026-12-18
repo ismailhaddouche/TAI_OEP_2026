@@ -20,7 +20,7 @@ Repetir la misma sustitución mediante PUT conserva el mismo efecto pretendido s
 
 ## Pregunta 5 · B
 
-El operador `$elemMatch` aplica las dos condiciones a un único elemento de revisiones. El documento coincide cuando una revisión TEC tiene ocho puntos o más. [Bloque II, tema 5, § 5.3](../../bloque-02-tecnologia-basica/tema-05.md#53-documentos-y-mongodb).
+El operador `$elemMatch` aplica las dos condiciones a un único elemento de revisiones. El documento coincide cuando una revisión TEC tiene ocho puntos o más. [Bloque III, tema 3, § 1.1.1](../../bloque-03-desarrollo-de-sistemas/tema-03.md#111-consultas-y-operaciones-en-gestores-nosql).
 
 ## Pregunta 6 · A
 
@@ -40,7 +40,7 @@ La incidencia y su evento pendiente forman parte de la misma transacción local.
 
 ## Pregunta 10 · A
 
-Con `NX`, la escritura solo puede ejecutarse si la clave está ausente. Como la clave existe, tampoco se aplica la nueva caducidad de 60 segundos. [Bloque II, tema 5, § 5.2](../../bloque-02-tecnologia-basica/tema-05.md#52-clave-valor-y-redis).
+Con `NX`, la escritura solo puede ejecutarse si la clave está ausente. Como la clave existe, tampoco se aplica la nueva caducidad de 60 segundos. [Bloque III, tema 3, § 1.1.1](../../bloque-03-desarrollo-de-sistemas/tema-03.md#111-consultas-y-operaciones-en-gestores-nosql).
 
 ## Pregunta 11 · B
 

@@ -6,16 +6,16 @@
 
 ### 1.1. Concepto y componentes
 
-Una <u>base de datos</u> reúne datos relacionados y los organiza para un fin, como gestionar expedientes. El <u>sistema de gestión de bases de datos</u> (SGBD, Database Management System o DBMS) es el software que permite definirlos, almacenarlos, consultarlos y modificarlos.
+Una <u>base de datos</u> reúne datos relacionados para un fin, como gestionar expedientes. El <u>sistema de gestión de bases de datos</u> (SGBD, Database Management System o DBMS) es el software que permite definir su estructura, almacenar los datos, consultarlos y modificarlos.
 
 | Concepto | Qué representa |
 | --- | --- |
 | Esquema | Describe las estructuras, tipos, relaciones y restricciones. |
 | Instancia de datos | Contenido de la base en un momento determinado. |
 | Metadatos | Información que describe los datos, como el tipo de una columna. |
-| Aplicación | Usa el SGBD para ofrecer funciones como registrar o consultar expedientes. |
+| Motor | Procesa las peticiones, gestiona el almacenamiento y hace cumplir las garantías del SGBD. |
 
-El SGBD permite que varias aplicaciones compartan los datos. Mantiene su persistencia entre ejecuciones, comprueba las restricciones de integridad, coordina el acceso simultáneo, controla los permisos y facilita la recuperación tras fallos.
+Varias aplicaciones pueden compartir una base de datos a través del mismo SGBD. El gestor conserva los datos entre ejecuciones, comprueba la integridad, coordina el acceso simultáneo y proporciona mecanismos de seguridad y recuperación. Por ejemplo, cada aplicación de expedientes puede tener una cuenta con permisos distintos y escribir con las mismas reglas de integridad.
 
 ### 1.2. Modelos y despliegue
 
@@ -28,24 +28,26 @@ El **modelo** determina cómo se representan los datos. El relacional usa tablas
 
 ### 1.3. Tecnologías por modelo
 
-| Tecnología | Modelo | Rasgo distintivo |
+| SGBD y versión de referencia | Modelo | Rasgo distintivo |
 | --- | --- | --- |
-| **MySQL** y **MariaDB** | Relacional | Gestores emparentados. MySQL admite motores de almacenamiento como InnoDB y MyISAM. |
-| **Microsoft SQL Server** | Relacional | Su dialecto es Transact-SQL (T-SQL). |
-| **SQLite** | Relacional embebido | La aplicación usa el motor en su propio proceso, sin servidor independiente. |
-| **H2** | Relacional en Java | Admite bases en memoria y acceso mediante JDBC. |
-| **IBM Db2** y **Firebird** | Relacional | Gestores de tablas consultables mediante SQL. |
-| **PostgreSQL** | Objeto-relacional | Amplía SQL con tipos definidos por el usuario. Su lenguaje procedimental propio es PL/pgSQL. |
-| **Oracle Database** | Relacional con extensiones objeto-relacionales | Admite tipos de objeto. Su lenguaje procedimental es PL/SQL. |
-| **ObjectDB** | Orientado a objetos | Persiste objetos Java y ofrece acceso mediante JPA (Java Persistence API). |
-| **GemStone/S** | Orientado a objetos | Persiste objetos en un entorno Smalltalk. |
-| **Redis** | NoSQL clave-valor | Admite valores como listas y conjuntos ordenados, y permite fijar su caducidad. |
-| **Amazon DynamoDB** | NoSQL clave-valor y documental | Servicio gestionado que permite recuperar elementos por clave y almacenar atributos anidados. |
-| **MongoDB** | NoSQL documental | Agrupa documentos BSON (Binary JSON) en colecciones. |
-| **Apache CouchDB** | NoSQL documental | Guarda documentos JSON y ofrece acceso mediante una API HTTP. |
-| **Apache Cassandra** | NoSQL de columnas anchas | Organiza filas por clave de partición y usa CQL (Cassandra Query Language). |
-| **Apache HBase** y **Bigtable** | NoSQL de columnas anchas | Agrupan columnas en familias. |
-| **Neo4j** | NoSQL de grafos | Usa Cypher para consultar patrones de nodos y relaciones con propiedades. |
+| **MySQL 8.4 LTS** | Relacional | Usa InnoDB por defecto y admite otros motores de almacenamiento como MyISAM. |
+| **MariaDB 11.4** | Relacional | Gestor derivado de MySQL que también incluye el motor Aria. |
+| **Microsoft SQL Server 2022 (16.x)** | Relacional | Usa Transact-SQL. Query Store conserva el historial de planes y estadísticas de ejecución. |
+| **SQLite 3.50** | Relacional embebido | La aplicación usa el gestor en su propio proceso, sin servidor independiente. |
+| **H2 2.5** | Relacional en Java | Admite bases en memoria, almacenamiento persistente con MVStore y acceso mediante JDBC. |
+| **IBM Db2 11.5** y **Firebird 5.0** | Relacional | Gestionan tablas consultables mediante SQL. Firebird también tiene un modo embebido. |
+| **PostgreSQL 17** | Objeto-relacional | Amplía SQL con tipos definidos por el usuario. Incorpora el lenguaje procedimental PL/pgSQL. |
+| **Oracle Database 19c** | Relacional con extensiones objeto-relacionales | Admite tipos de objeto. Incorpora el lenguaje procedimental PL/SQL. |
+| **ObjectDB 2.9** | Orientado a objetos | Persiste objetos Java y ofrece acceso mediante JPA (Java Persistence API). |
+| **GemStone/S 64 Bit 3.7** | Orientado a objetos | Persiste objetos en un entorno Smalltalk. |
+| **Redis Open Source 8.0** | NoSQL clave-valor | Gestiona estructuras en memoria con caducidad. La rama 8.0 integra JSON y búsqueda. |
+| **MongoDB 8.0** | NoSQL documental | Agrupa documentos BSON (Binary JSON) en colecciones. Su motor por defecto es WiredTiger. |
+| **Apache CouchDB 3.4** | NoSQL documental | Guarda documentos JSON y ofrece acceso mediante una API HTTP. |
+| **Apache Cassandra 5.0** | NoSQL de columnas anchas | Organiza filas por clave de partición y usa CQL (Cassandra Query Language). |
+| **Apache HBase 2.5** | NoSQL de columnas anchas | Agrupa columnas en familias y distingue versiones de celda por marca temporal. |
+| **Neo4j 5.26 LTS** | NoSQL de grafos | Usa Cypher para consultar patrones de nodos y relaciones con propiedades. |
+
+**Amazon DynamoDB** y **Google Cloud Bigtable** son servicios gestionados. DynamoDB combina acceso clave-valor con datos anidados. Bigtable usa familias de columnas.
 
 ## 2. Arquitectura y componentes de los SGBD
 
@@ -115,7 +117,14 @@ flowchart TD
 | Catálogo o diccionario de datos | Conserva los metadatos de tablas, restricciones, permisos y estadísticas. |
 | Control de acceso | Comprueba los privilegios de la sesión. |
 
-El plan indica cómo obtener el resultado. Por ejemplo, el optimizador puede elegir entre recorrer la tabla o consultar un índice si el filtro selecciona pocas filas.
+El optimizador estima el coste de alternativas como recorrer la tabla o consultar un índice. El ejecutor aplica las operaciones elegidas en el plan.
+
+| SGBD | Componente concreto | Función |
+| --- | --- | --- |
+| PostgreSQL 17 | Planificador u optimizador (planner) | Compara vías de acceso a los datos y selecciona un plan de ejecución. |
+| PostgreSQL 17 | `pg_class` | Catálogo de tablas, índices, secuencias y otros objetos. |
+| SQLite 3.50 | VDBE (Virtual Database Engine) | Máquina virtual que ejecuta las instrucciones en que SQLite compila una consulta SQL. |
+| MySQL 8.4 | Buffer pool de InnoDB | Mantiene páginas de datos e índices en memoria para reducir accesos al disco. |
 
 ### 2.3. Lenguajes e interfaces
 
@@ -123,45 +132,48 @@ El plan indica cómo obtener el resultado. Por ejemplo, el optimizador puede ele
 
 **ODBC** (Open Database Connectivity) y **JDBC** (Java Database Connectivity) permiten acceder al gestor mediante un controlador. **ADO.NET** proporciona acceso a datos desde .NET. Un **pool de conexiones** reutiliza conexiones abiertas y reduce el coste de establecerlas en cada petición.
 
+### 2.4. Instancia, conexiones y sesiones
+
+En un despliegue cliente-servidor, la **conexión** es el canal entre el cliente y el SGBD. La **sesión** es el contexto de trabajo que el gestor mantiene para el usuario autenticado, con sus permisos y parámetros. El servidor puede atender varias sesiones a la vez.
+
+El término **instancia de servidor** se refiere al gestor en ejecución. En **Oracle Database 19c**, la instancia reúne la **SGA** (System Global Area), memoria compartida que incluye la caché de bloques, y los procesos de fondo. **DBW** (Database Writer) escribe los bloques modificados en los archivos de datos. **LGWR** (Log Writer) escribe las entradas de recuperación en los archivos del registro redo. Una **instancia de datos** describe el contenido en un momento dado.
+
 ## 3. Sistemas de gestión de bases de datos relacionales
 
 ### 3.1. Modelo relacional
 
-El modelo de Edgar F. Codd representa los datos mediante <u>relaciones</u>. Una relación es un conjunto de tuplas con la misma estructura y se representa habitualmente como una tabla.
+Un **SGBD relacional** organiza los datos mediante relaciones, que se representan habitualmente como tablas. Una **tupla** es una fila, un **atributo** es una columna y su **dominio** es el conjunto de valores admitidos. El **grado** cuenta los atributos y la **cardinalidad** cuenta las tuplas. En el modelo introducido por Edgar F. Codd, las tuplas son únicas y carecen de orden intrínseco.
 
-| Concepto | Significado |
-| --- | --- |
-| Tupla | Una fila de la relación. |
-| Atributo | Una columna identificada por un nombre. |
-| Dominio | Conjunto de valores admitidos por un atributo. |
-| Grado | Número de atributos. |
-| Cardinalidad | Número de tuplas. |
-
-En el modelo matemático, las tuplas son únicas y carecen de orden intrínseco. El [modelo lógico relacional](../bloque-03-desarrollo-de-sistemas/tema-01.md#31-relación-tupla-atributo-esquema-e-instancia) precisa esta distinción respecto de las tablas y resultados de SQL.
+El gestor combina datos de varias tablas al ejecutar las consultas y aplica las restricciones definidas en el esquema. El [modelo lógico relacional](../bloque-03-desarrollo-de-sistemas/tema-01.md#31-relación-tupla-atributo-esquema-e-instancia) desarrolla el diseño de las relaciones.
 
 ### 3.2. Claves e integridad
 
-Una superclave identifica de forma unívoca cada tupla. Es candidata si ningún subconjunto propio permite identificarla. La clave primaria es la candidata elegida por el diseñador como identificador principal. Las [clases de claves y sus criterios de elección](../bloque-03-desarrollo-de-sistemas/tema-01.md#32-claves) forman parte del diseño lógico.
+El gestor puede imponer identificadores únicos y comprobar que las referencias entre tablas sean válidas. Las [clases de claves y cómo elegirlas](../bloque-03-desarrollo-de-sistemas/tema-01.md#32-claves) se estudian en el diseño lógico.
 
-| Regla de integridad | Qué protege | Restricciones habituales |
+| Regla de integridad | Qué comprueba el SGBD | Restricciones habituales |
 | --- | --- | --- |
 | De entidad | Cada fila se identifica de forma única mediante una clave primaria sin nulos. | `PRIMARY KEY` |
-| Referencial | Una referencia con valor debe apuntar a una clave existente. | `FOREIGN KEY` |
+| Referencial | Una referencia con valor apunta a una clave existente. | `FOREIGN KEY` |
 | De dominio | Los valores respetan el tipo y el conjunto permitido. | Tipo, `NOT NULL`, `CHECK` |
 
-El gestor aplica las restricciones a las escrituras de todas las aplicaciones. Por ejemplo, un `CHECK` puede impedir que se guarden importes negativos. El [tratamiento de valores ausentes en las consultas SQL](../bloque-03-desarrollo-de-sistemas/tema-03.md#34-null-y-lógica-ternaria) distingue una comparación de la comprobación de nulidad. `UNIQUE` impone unicidad, con un tratamiento de los nulos que depende del gestor.
+El SGBD aplica las restricciones a las escrituras de todas las aplicaciones. Por ejemplo, un `CHECK` puede impedir que se guarden importes negativos. `UNIQUE` impone unicidad, con un tratamiento de los nulos que depende del gestor.
 
 ### 3.3. Tablas y vistas
 
 Una **tabla base** contiene datos gestionados por el motor. Una <u>vista ordinaria</u> guarda una consulta y ofrece su resultado como una tabla virtual. Una **vista materializada** almacena el resultado y necesita un refresco para incorporar cambios, con el mecanismo que ofrezca el gestor.
 
-### 3.4. Motores de MySQL y Machine Learning Services de SQL Server
+### 3.4. Motores de almacenamiento relacionales
 
-En MySQL, **InnoDB** admite transacciones, claves foráneas y bloqueo de filas. **MyISAM** usa bloqueo de tablas y carece de soporte transaccional y de claves foráneas.
+El **motor de almacenamiento** lee y escribe los datos de las tablas y mantiene sus índices. MySQL y MariaDB permiten elegirlo por tabla. La versión del gestor determina qué motores incorpora y qué funciones ofrecen.
 
-**SQL Server Machine Learning Services** permite ejecutar scripts de **R y Python** con los datos del gestor. **RevoScaleR** y **revoscalepy** ofrecen análisis escalable para R y Python, respectivamente. Algunos entornos de R incluyen **MicrosoftML** para modelos de aprendizaje automático y **sqlrutils** para integrar scripts de R en procedimientos almacenados.
+| Motor | Gestor de referencia | Garantías y uso |
+| --- | --- | --- |
+| **InnoDB** | MySQL 8.4 | Motor predeterminado. Admite transacciones, claves foráneas y bloqueos por filas. |
+| **MyISAM** | MySQL 8.4 | Bloquea por tablas y carece de transacciones y de claves foráneas. |
+| **Aria** | MariaDB 11.4 | Puede recuperar una tabla tras un fallo del servidor cuando está activado su modo de protección. Ese modo actúa por sentencia y carece de reversión de una transacción de varias sentencias. |
+| **MVStore** | H2 2.5 | Almacén persistente de H2. Puede conservar los datos en un archivo. |
 
-Las [herramientas de administración y copia](../bloque-04-sistemas-y-comunicaciones/tema-02.md) se desarrollan en el tema 2 del bloque IV.
+PostgreSQL 17 llama **método de acceso a tablas** a la implementación que gestiona su almacenamiento y usa **heap** de forma predeterminada. SQLite 3.50 usa estructuras **B-tree** y su **pager** lee, almacena en caché y escribe las páginas del archivo de la base de datos.
 
 ## 4. Sistemas orientados a objetos y objeto-relacionales
 
@@ -184,6 +196,8 @@ Dos objetos con los mismos valores pueden tener OID distintos. Un empleado puede
 
 El **gestor de objetos** administra su identidad y acceso. El **gestor de persistencia** los guarda y recupera. El **motor de consultas** permite localizarlos por sus atributos o navegar siguiendo referencias. El gestor de transacciones coordina las modificaciones concurrentes.
 
+En **GemStone/S 64 Bit 3.7**, el proceso **Stone** supervisa el repositorio de objetos y el proceso **Gem** atiende una sesión del cliente.
+
 La especificación histórica **ODMG** (Object Data Management Group) distingue **ODL** (Object Definition Language) para definir tipos, **OQL** (Object Query Language) para consultarlos, **OML** (Object Manipulation Language) para manipular objetos desde un lenguaje anfitrión y **OIF** (Object Interchange Format) para intercambiarlos.
 
 | Colección ODMG | Característica |
@@ -201,7 +215,7 @@ La especificación histórica **ODMG** (Object Data Management Group) distingue 
 | Gestor objeto-relacional | Conserva las tablas y amplía el modelo relacional con tipos definidos por el usuario, colecciones o referencias. | **PostgreSQL** y **Oracle Database** |
 | ORM (Object-Relational Mapping) | Capa de la aplicación que traduce entre objetos y tablas de un gestor relacional. | **Hibernate** |
 
-El **desajuste objeto-relacional** (impedance mismatch) aparece porque un programa usa objetos, referencias y herencia, mientras la base relacional usa filas y claves. Un ORM realiza esa traducción. Los gestores de objetos se aplican a modelos complejos, por ejemplo, en ingeniería y simulación.
+El gestor de objetos conserva la identidad y las referencias como parte de su modelo de almacenamiento. Un ORM realiza la traducción en la aplicación. La [persistencia con ORM y Jakarta Persistence](../bloque-03-desarrollo-de-sistemas/tema-05.md#32-orm-y-jakarta-persistence-jpa) desarrolla el mapeo de objetos al modelo relacional.
 
 ## 5. Sistemas de gestión NoSQL
 
@@ -220,56 +234,40 @@ El **desajuste objeto-relacional** (impedance mismatch) aparece porque un progra
 
 ### 5.2. Clave-valor y Redis
 
-Cada clave identifica un valor, como una sesión o un contador. **Redis** admite valores de distintos tipos y un tiempo de vida (**TTL**, Time To Live). En `SET`, `EX` expresa el vencimiento relativo en segundos y `PX` en milisegundos. `SET sesion:42 activa EX 60` y la forma anterior `SETEX sesion:42 60 activa` guardan una cadena que caduca en 60 segundos. La opción `NX` condiciona la escritura a que la clave esté ausente. `TTL` consulta el tiempo restante y `EXPIRE` establece o modifica la caducidad de una clave existente.
+Cada clave identifica un valor, como una sesión o un contador. **Redis** atiende las operaciones sobre datos en memoria. Además de cadenas, puede almacenar listas ordenadas por posición, conjuntos de miembros únicos, hashes que agrupan campos por clave y conjuntos ordenados por puntuación. El gestor puede asignar una caducidad a una clave. El **TTL** (Time To Live) indica el tiempo que le queda antes de caducar.
 
-| Tipo de valor | Operaciones |
+| Mecanismo de persistencia | Qué conserva |
 | --- | --- |
-| Cadena | `SET` guarda un valor y `GET` lo recupera. |
-| Lista | `LPUSH` inserta al principio y `LRANGE` lee un intervalo desde el índice cero, con ambos extremos incluidos. |
-| Conjunto | `SADD` añade elementos y `SMEMBERS` devuelve sus miembros. |
-| Hash | Agrupa campos bajo una clave. `HSET` escribe un campo y `HGET` lo lee. |
-| Conjunto ordenado (sorted set) | Cada miembro tiene una puntuación. `ZADD` añade o actualiza miembros y `ZRANGE` consulta el orden. |
+| RDB | Instantáneas del estado de los datos. |
+| AOF (Append Only File) | Registra operaciones de escritura que el gestor puede reproducir al recuperar los datos. |
 
-Redis puede persistir datos con **RDB** (instantáneas) o **AOF** (Append Only File, registro de escrituras). Puede usar ambos mecanismos.
+Redis Open Source 8.0 puede usar ambos mecanismos. Los [comandos de acceso y caducidad de Redis](../bloque-03-desarrollo-de-sistemas/tema-03.md#111-consultas-y-operaciones-en-gestores-nosql) permiten operar sobre esas estructuras desde un cliente.
 
 ### 5.3. Documentos y MongoDB
 
-Los documentos se agrupan en **colecciones**. Se pueden **incrustar** datos para recuperarlos juntos, como el departamento dentro de un empleado. Si varios documentos comparten información que cambia con frecuencia, se pueden guardar **referencias** a un documento común y actualizarlo por separado.
+**MongoDB 8.0** agrupa documentos **BSON** en **colecciones**. **WiredTiger**, su motor de almacenamiento predeterminado, gestiona la caché, la compresión y el registro de recuperación. BSON admite tipos adicionales respecto a JSON. El campo `_id` identifica el documento en una colección ordinaria no fragmentada. Si se omite, normalmente se genera un ObjectId.
 
-MongoDB representa los documentos en **BSON**, que admite tipos adicionales respecto a JSON. El campo `_id` identifica el documento en una colección ordinaria no fragmentada. Si se omite, normalmente se genera un ObjectId. Una escritura sobre un solo documento es atómica. MongoDB admite transacciones multidocumento en configuraciones compatibles.
-
-| Operación en mongosh | Función |
+| Capacidad del gestor | Para qué sirve |
 | --- | --- |
-| `insertOne()` | Inserta un documento. |
-| `find()` | Consulta mediante filtro y proyección. |
-| `updateOne()` | Actualiza como máximo un documento que cumple el filtro. |
-| `deleteOne()` / `deleteMany()` | Elimina uno o varios documentos que cumplen el filtro. |
-| `createIndex()` | Crea un índice. |
+| Documentos anidados | Conservan juntos los campos que se suelen recuperar en una sola operación, como los datos de contacto de un usuario. |
+| Referencias | Vinculan un documento con otro que puede compartirse y actualizarse por separado. |
+| Validación de esquema | Permite exigir campos o tipos a las escrituras de una colección con documentos de estructura flexible. |
+| Índices | Aceleran búsquedas por campos, incluidos los anidados. |
+| Atomicidad y transacciones | Una escritura sobre un solo documento es atómica. Las configuraciones compatibles admiten transacciones multidocumento. |
 
-Con `updateOne()`, si el filtro no encuentra coincidencias, la colección queda igual por defecto. Con `{ upsert: true }`, MongoDB puede insertar un documento. Al usar operadores de actualización como `$set`, el documento nuevo se construye a partir de las igualdades del filtro y de los cambios indicados.
-
-Ejemplo en mongosh. La colección `empleados` contiene a Ana y Luis con `departamento.id` igual a 10, y a Marta con `departamento.id` igual a 20. El filtro elige los dos primeros documentos y la proyección devuelve solo sus nombres.
-
-```javascript
-db.empleados.find(
-    { "departamento.id": 10 },
-    { _id: 0, nombre: 1 }
-)
-```
-
-El operador `$elemMatch` exige que un mismo elemento de un array cumpla todas las condiciones indicadas. Por ejemplo, puede seleccionar documentos que tengan una revisión del tipo requerido y con la puntuación mínima, ambas en la misma revisión.
+El [lenguaje de consulta y actualización de MongoDB](../bloque-03-desarrollo-de-sistemas/tema-03.md#111-consultas-y-operaciones-en-gestores-nosql) permite filtrar documentos y seleccionar los campos que se devuelven.
 
 ### 5.4. Columnas anchas, Cassandra y HBase
 
-En **Apache Cassandra**, un **keyspace** agrupa tablas y define su estrategia de replicación. En la declaración CQL `PRIMARY KEY ((centro, equipo), instante)`, la **clave de partición** compuesta `(centro, equipo)` determina dónde se guardan las filas y la **columna de agrupación** `instante` establece su orden dentro de cada partición.
+En **Apache Cassandra 5.0**, un **keyspace** agrupa tablas y define su estrategia de replicación. La **clave de partición** determina dónde se guardan las filas. Las **columnas de agrupación** determinan el orden dentro de la partición. Por ejemplo, un gestor puede agrupar mediciones por centro y equipo y ordenarlas por fecha dentro de cada grupo. La [declaración de claves en CQL](../bloque-03-desarrollo-de-sistemas/tema-03.md#111-consultas-y-operaciones-en-gestores-nosql) distingue cada parte de la clave.
 
-**Apache HBase** identifica cada fila mediante su **clave de fila** y agrupa columnas en **familias**. El **calificador** identifica una columna dentro de la familia y la **marca temporal** distingue las versiones de la celda.
+**Apache HBase 2.5** identifica cada fila mediante su **clave de fila** y agrupa columnas en **familias**. El **calificador** identifica una columna dentro de la familia y la **marca temporal** distingue las versiones de la celda.
 
 Las columnas anchas describen un modelo lógico de acceso a los datos. El almacenamiento por columnas agrupa físicamente valores de un atributo para facilitar consultas analíticas.
 
 ### 5.5. Grafos, Neo4j y RDF
 
-En un **grafo de propiedades**, los nodos representan entidades, las relaciones tienen un tipo y ambos pueden contener propiedades. **Neo4j** usa **Cypher** para consultar patrones, por ejemplo empleados que colaboran en un mismo proyecto.
+En un **grafo de propiedades**, los nodos representan entidades, las relaciones tienen un tipo y ambos pueden contener propiedades. **Neo4j 5.26 LTS** usa **Cypher** para consultar patrones, por ejemplo empleados que colaboran en un mismo proyecto.
 
 **Ejemplo de relaciones en un grafo de propiedades**
 
@@ -345,8 +343,6 @@ Confirmar una transacción hace definitivos sus cambios. Revertirla deshace su t
 | Actualización perdida | Dos transacciones calculan desde el mismo valor y la última escritura sobrescribe la primera. |
 | Anomalía de serialización | Las transacciones confirmadas producen un resultado imposible si se ejecutaran una tras otra en cualquier orden. |
 
-Por ejemplo, dos transacciones leen un saldo de 100 y retiran 10 y 20. Si ambas calculan por separado y escriben 90 y luego 80, el saldo queda en 80. Se ha perdido la retirada de 10.
-
 | Nivel según el estándar SQL | Lectura sucia | Lectura no repetible | Fantasmas |
 | --- | --- | --- | --- |
 | Read Uncommitted | Puede ocurrir | Puede ocurrir | Puede ocurrir |
@@ -369,7 +365,7 @@ En el bloqueo clásico, varios **bloqueos compartidos** pueden coexistir sobre e
 
 ### 6.4. Registro y recuperación
 
-Con **WAL** (Write-Ahead Logging), el gestor persiste primero el registro del cambio y después puede escribir la página de datos modificada. Así puede recuperar la base tras un fallo.
+Con **WAL** (Write-Ahead Logging), el gestor persiste primero el registro del cambio y después puede escribir la página de datos modificada. Así puede recuperar la base tras un fallo. Por ejemplo, PostgreSQL 17 mantiene los segmentos del WAL en el directorio `pg_wal` de la instancia.
 
 | Concepto | Función |
 | --- | --- |
@@ -408,11 +404,11 @@ En un **árbol B+**, los nodos internos guían la búsqueda. Las hojas se encuen
 
 ![Árbol B+ simplificado con claves separadoras 20 y 40, hojas enlazadas y búsqueda del rango de 20 a 45.](../../recursos/imagenes/arbol-bplus-rangos.svg)
 
-La **selectividad** de una condición es la proporción de filas que la cumplen. Si selecciona 50 filas de 10 000, la proporción es `50 / 10 000 = 0,005`, es decir, **0,5 %**. Seleccionar pocas filas suele favorecer un índice.
+La proporción de filas que cumple un filtro afecta al coste de la consulta. Si la mayoría de las filas cumple la condición, al optimizador puede resultarle más barato recorrer la tabla que acceder a las filas por un índice.
 
 ### 7.3. Árboles LSM y filtro de Bloom
 
-Un árbol **LSM** (Log-Structured Merge-tree) agrupa escrituras en memoria (Memtable) y las vuelca a ficheros ordenados (SSTables). La **compactación** fusiona ficheros y puede eliminar versiones obsoletas. Un **filtro de Bloom** ayuda a descartar ficheros cuando la clave está ausente. El filtro estándar sin borrados admite falsos positivos y descarta con certeza cuando responde que la clave está ausente.
+Un árbol **LSM** (Log-Structured Merge-tree) agrupa escrituras en memoria (Memtable) y las vuelca a ficheros ordenados (SSTables). En Cassandra 5.0, el **commit log** conserva las escrituras para recuperarlas si se pierden los cambios pendientes en la Memtable. La **compactación** fusiona SSTables y puede eliminar versiones obsoletas. Un **filtro de Bloom** ayuda a descartar ficheros cuando la clave está ausente. El filtro estándar sin borrados admite falsos positivos y descarta con certeza cuando responde que la clave está ausente.
 
 ## 8. Bases de datos distribuidas
 
@@ -428,6 +424,8 @@ Una **base de datos distribuida** coordina datos en varios nodos. La <u>partici�
 | Replicación | Mantiene varias copias para mejorar disponibilidad o repartir consultas de lectura. |
 
 ![Comparación con datos de ejemplo: partición horizontal por filas, vertical por columnas conservando clave y replicación de la tabla completa.](../../recursos/imagenes/particion-horizontal-vertical-replicacion.svg)
+
+En un clúster fragmentado de **MongoDB 8.0**, `mongos` recibe las peticiones del cliente y las dirige a los fragmentos. Los servidores de configuración conservan los metadatos de distribución y los fragmentos almacenan los datos en instancias `mongod`.
 
 El **escalado vertical** aumenta los recursos de un nodo. El **escalado horizontal** aumenta el número de nodos. La **clave de partición** influye en el reparto de datos y de carga. Una copia de seguridad conserva estados anteriores recuperables. Si se borra un dato por error, la replicación puede propagar ese borrado.
 
@@ -455,7 +453,7 @@ Según el <u>teorema CAP</u>, durante una partición de red resulta imposible ga
 
 Con **consistencia eventual**, las réplicas convergen si dejan de llegar escrituras y se pueden propagar las actualizaciones pendientes. **BASE** reúne tres ideas. Basically Available da prioridad a la disponibilidad. Soft State implica que el estado puede cambiar al propagarse una actualización. Eventually Consistent describe la convergencia eventual. Un sistema puede combinar transacciones ACID con replicación de consistencia eventual.
 
-Un **cuórum** fija cuántas réplicas deben responder. Si hay **N** réplicas fijas, se piden **R** respuestas para leer y **W** para escribir. **R + W > N** garantiza que una lectura y una escritura compartan al menos una réplica. **2 × W > N** garantiza el solapamiento entre dos escrituras. Con N = 5 y W = 3, dos escrituras se solapan y para garantizar también el solapamiento con una lectura hace falta al menos R = 3. La linealizabilidad requiere garantías adicionales del protocolo.
+Un **cuórum** fija cuántas réplicas deben responder. Si hay **N** réplicas fijas, se piden **R** respuestas para leer y **W** para escribir. **R + W > N** garantiza que una lectura y una escritura compartan al menos una réplica. **2 × W > N** garantiza el solapamiento entre dos escrituras. La linealizabilidad requiere garantías adicionales del protocolo.
 
 ### 8.5. Confirmación distribuida en dos fases
 
@@ -466,7 +464,9 @@ La **confirmación en dos fases** (2PC, Two-Phase Commit) coordina una transacci
 
 Un fallo del coordinador puede dejar a los participantes esperando la decisión. **2PC** coordina la decisión de confirmar o revertir. **2PL** regula cuándo se adquieren y liberan bloqueos.
 
-## 9. Seguridad y acceso
+## 9. Seguridad y operación
+
+### 9.1. Protección y control de acceso
 
 | Mecanismo | Qué protege o controla |
 | --- | --- |
@@ -478,12 +478,27 @@ Un fallo del coordinador puede dejar a los participantes esperando la decisión.
 | Cifrado en reposo | Protege datos almacenados. |
 | Auditoría | Registra operaciones para su revisión. |
 
-El **principio de mínimo privilegio** asigna a cada cuenta solo los permisos necesarios. Las **consultas parametrizadas** separan la sentencia SQL de los valores aportados por el usuario y reducen el riesgo de inyección SQL.
+El **principio de mínimo privilegio** asigna a cada cuenta solo los permisos necesarios.
+
+### 9.2. Monitorización, disponibilidad y copias
+
+| Tarea de administración | Qué se comprueba |
+| --- | --- |
+| Actividad y contención | Sesiones activas, consultas en curso y esperas por bloqueos. En PostgreSQL 17, la vista `pg_stat_activity` muestra la actividad actual de sus procesos. |
+| Rendimiento y capacidad | Latencia de las consultas, uso de memoria, conexiones y espacio libre. En SQL Server 2022, Query Store permite revisar si una consulta se ralentizó después de un cambio de plan. |
+| Disponibilidad | Estado de las réplicas y retraso respecto al primario. Redis Sentinel puede detectar la caída del primario y coordinar la promoción de una réplica en un despliegue sin Redis Cluster. |
+| Copia y restauración | La copia conserva un estado recuperable de los datos. Una prueba de restauración permite comprobar que puede utilizarse y que los datos recuperados son coherentes. |
+
+La **conmutación por fallo** (failover) transfiere el servicio a una réplica preparada para asumirlo. El registro de transacciones ayuda a recuperar el estado tras un fallo del motor. Las copias permiten restaurar un estado anterior, por ejemplo si se pierde el almacenamiento o se propaga un borrado a las réplicas. Las [tareas de administración](../bloque-04-sistemas-y-comunicaciones/tema-02.md#11-funciones-rendimiento-y-disponibilidad) y los [procedimientos de copia y recuperación](../bloque-04-sistemas-y-comunicaciones/tema-02.md#6-backup-y-recuperación-de-bases-de-datos) se desarrollan en el tema 2 del bloque IV.
 
 ## Fuentes normativas y oficiales
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).
-- [PostgreSQL — Tutorial SQL](https://www.postgresql.org/docs/current/tutorial-sql.html).
+- [PostgreSQL — Estadísticas y actividad del servidor](https://www.postgresql.org/docs/current/monitoring-stats.html).
+- [PostgreSQL 17 — Planificación y ejecución de consultas](https://www.postgresql.org/docs/17/query-path.html).
+- [PostgreSQL 17 — Catálogo pg_class](https://www.postgresql.org/docs/17/catalog-pg-class.html).
+- [PostgreSQL 17 — Método de acceso a tablas](https://www.postgresql.org/docs/17/runtime-config-client.html#GUC-DEFAULT-TABLE-ACCESS-METHOD).
+- [PostgreSQL 17 — Archivos WAL](https://www.postgresql.org/docs/17/wal-internals.html).
 - [PostgreSQL — Gestor objeto-relacional](https://www.postgresql.org/about/).
 - [PostgreSQL — PL/pgSQL](https://www.postgresql.org/docs/current/plpgsql-overview.html).
 - [PostgreSQL — Definición de datos y restricciones](https://www.postgresql.org/docs/current/ddl.html).
@@ -492,35 +507,52 @@ El **principio de mínimo privilegio** asigna a cada cuenta solo los permisos ne
 - [PostgreSQL — Tipos de índices](https://www.postgresql.org/docs/current/indexes-types.html).
 - [PostgreSQL — Write-Ahead Logging](https://www.postgresql.org/docs/current/wal-intro.html).
 - [SQLite — Arquitectura](https://www.sqlite.org/arch.html).
+- [SQLite — Rama 3.50](https://www.sqlite.org/releaselog/3_50_0.html).
+- [SQLite — Máquina virtual VDBE](https://www.sqlite.org/opcode.html).
 - [H2 — Características y modos de funcionamiento](https://h2database.com/html/features.html).
+- [H2 — Historial de versiones](https://h2database.com/html/changelog.html).
+- [H2 — MVStore](https://h2database.com/html/mvstore.html).
+- [Oracle Database — Instancia de base de datos](https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/oracle-database-instance.html).
+- [Oracle Database 19c — Arquitectura de procesos](https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/process-architecture.html).
+- [Oracle Database 19c — Arquitectura de memoria](https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/memory-architecture.html).
 - [Oracle Database — Object-Relational Developer's Guide](https://docs.oracle.com/database/121/ADOBJ/toc.htm).
 - [ObjectDB — Manual](https://www.objectdb.com/java/jpa).
+- [ObjectDB — Versiones](https://www.objectdb.com/download).
 - [GemTalk Systems — GemStone/S](https://gemtalksystems.com/products/gs64/).
+- [GemStone/S 64 Bit 3.7 — Guía de administración](https://docs.gemtalksystems.com/GemStone64/3.7.x/GS64-SysAdminGuide-3.7.pdf).
 - [MongoDB — Modelado de datos](https://www.mongodb.com/docs/manual/data-modeling/).
+- [MongoDB — Validación de esquema](https://www.mongodb.com/docs/manual/core/schema-validation/).
 - [MongoDB — Transacciones](https://www.mongodb.com/docs/manual/core/transactions/).
+- [MongoDB 8.0 — Motor WiredTiger](https://www.mongodb.com/docs/v8.0/core/wiredtiger/).
+- [MongoDB 8.0 — Componentes de un clúster fragmentado](https://www.mongodb.com/docs/v8.0/core/sharded-cluster-components/).
 - [Redis — Tipos de datos](https://redis.io/docs/latest/develop/data-types/).
 - [Apache Cassandra — Arquitectura y técnicas de distribución](https://cassandra.apache.org/doc/latest/cassandra/architecture/overview.html).
 - [Apache Cassandra — Modelo de datos](https://cassandra.apache.org/doc/latest/cassandra/developing/data-modeling/intro.html).
 - [Apache Cassandra — Replicación y niveles de consistencia](https://cassandra.apache.org/doc/stable/cassandra/architecture/dynamo.html).
 - [Apache HBase — Documentación de referencia](https://hbase.apache.org/book.html).
+- [Apache HBase — Ramas y requisitos](https://hbase.apache.org/docs/configuration/basic-prerequisites/).
 - [Neo4j — Conceptos de bases de datos de grafos](https://neo4j.com/docs/getting-started/appendix/graphdb-concepts/).
+- [Neo4j — Versión 5.26 LTS](https://neo4j.com/blog/developer/neo4j-v5-lts-evolution/).
 - [W3C — RDF 1.1 Concepts and Abstract Syntax](https://www.w3.org/TR/rdf11-concepts/).
 - [W3C — SPARQL 1.1 Overview](https://www.w3.org/TR/sparql11-overview/).
 - [MongoDB — Documentos e identificadores](https://www.mongodb.com/docs/manual/core/document/).
-- [MongoDB — Consultas mediante find](https://www.mongodb.com/docs/manual/reference/method/db.collection.find/).
-- [MongoDB — Actualización de un documento y opción upsert](https://www.mongodb.com/docs/manual/reference/method/db.collection.updateone/).
-- [MongoDB — Operador de consulta $elemMatch](https://www.mongodb.com/docs/manual/reference/operator/query/elemmatch/).
-- [Redis — Referencia de comandos](https://redis.io/docs/latest/commands/).
-- [Apache CouchDB — Documentación](https://docs.couchdb.org/en/stable/).
+- [Apache CouchDB — Rama 3.4](https://docs.couchdb.org/en/stable/whatsnew/3.4.html).
 - [Amazon DynamoDB — Guía del desarrollador](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html).
 - [Google Cloud — Bigtable](https://cloud.google.com/bigtable/docs/overview).
-- [Microsoft Learn: SQL Server Machine Learning Services](https://learn.microsoft.com/es-es/sql/machine-learning/sql-server-machine-learning-services).
 - [Microsoft Learn — Referencia de Transact-SQL](https://learn.microsoft.com/en-us/sql/t-sql/language-reference).
-- [Microsoft Learn — Paquetes R de Machine Learning Services](https://learn.microsoft.com/en-us/sql/machine-learning/package-management/r-package-information).
+- [Microsoft — Versiones de SQL Server](https://support.microsoft.com/en-us/servicing/sql/kb321185-download-and-install-latest-updates).
+- [Microsoft Learn — Supervisión del rendimiento con Query Store](https://learn.microsoft.com/en-us/sql/relational-databases/performance/monitoring-performance-by-using-the-query-store?view=sql-server-ver16).
+- [IBM — Versiones de Db2](https://www.ibm.com/docs/es/db2/11.5.x?topic=database-db2-eos-dates).
+- [Firebird — Rama 5.0](https://firebirdsql.org/en/firebird-5-0/).
 - [MySQL — Métodos de bloqueo interno](https://dev.mysql.com/doc/refman/8.0/en/internal-locking.html).
 - [MySQL — Motores de almacenamiento](https://dev.mysql.com/doc/refman/8.4/en/storage-engines.html).
-- [Redis — Persistencia RDB y AOF](https://redis.io/docs/latest/management/persistence/).
-- [Apache Cassandra — Motor de almacenamiento](https://cassandra.apache.org/doc/latest/cassandra/architecture/storage-engine.html).
+- [MySQL 8.4 — Búfer de InnoDB](https://dev.mysql.com/doc/refman/8.4/en/innodb-buffer-pool.html).
+- [MariaDB — Rama 11.4](https://mariadb.com/docs/release-notes/community-server/11.4/what-is-mariadb-114).
+- [MariaDB — Motor Aria](https://mariadb.com/docs/server/server-usage/storage-engines/aria/aria-storage-engine).
+- [Redis — Persistencia RDB y AOF](https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/).
+- [Redis — Novedades de la versión 8.0](https://redis.io/docs/latest/develop/whats-new/8-0/).
+- [Redis — Alta disponibilidad con Sentinel](https://redis.io/docs/latest/operate/oss_and_stack/management/sentinel/).
+- [Apache Cassandra — Motor de almacenamiento](https://cassandra.apache.org/doc/stable/cassandra/architecture/storage-engine.html).
 - [ODMG — Estándar de persistencia de objetos](https://www.odbms.org/odmg-standard/reading-room/odmg-2-0-a-standard-for-object-storage/).
 - [InfluxData — Documentación de InfluxDB](https://docs.influxdata.com/).
 - [Elastic — Documentación de Elasticsearch](https://www.elastic.co/docs/products/elasticsearch).

@@ -4,7 +4,7 @@
 
 ## Pregunta 1 · C
 
-InnoDB admite transacciones, claves foráneas y bloqueos a nivel de fila. MyISAM trabaja con bloqueos de tabla y carece de soporte transaccional. [Bloque II, tema 5, § 3.4](../../bloque-02-tecnologia-basica/tema-05.md#34-motores-de-mysql-y-machine-learning-services-de-sql-server).
+InnoDB admite transacciones, claves foráneas y bloqueos a nivel de fila. MyISAM trabaja con bloqueos de tabla y carece de soporte transaccional. [Bloque II, tema 5, § 3.4](../../bloque-02-tecnologia-basica/tema-05.md#34-motores-de-almacenamiento-relacionales).
 
 ## Pregunta 2 · D
 
@@ -20,7 +20,7 @@ El keyspace agrupa las tablas de Cassandra y determina su estrategia de replicac
 
 ## Pregunta 5 · D
 
-SQL Server Machine Learning Services permite ejecutar scripts de R y Python junto a los datos que gestiona el servidor. [Bloque II, tema 5, § 3.4](../../bloque-02-tecnologia-basica/tema-05.md#34-motores-de-mysql-y-machine-learning-services-de-sql-server).
+MySQL 8.4 permite elegir un motor de almacenamiento por tabla. InnoDB y MyISAM exponen tablas consultables con SQL, pero ofrecen garantías distintas de transacciones y de integridad referencial. [Bloque II, tema 5, § 3.4](../../bloque-02-tecnologia-basica/tema-05.md#34-motores-de-almacenamiento-relacionales).
 
 ## Pregunta 6 · A
 
@@ -52,7 +52,7 @@ PostgreSQL 17 trata Read Uncommitted como Read Committed. Respecto de otras tran
 
 ## Pregunta 13 · C
 
-TLS protege la confidencialidad de los datos durante el transporte. La configuración y la validación del certificado condicionan la protección del canal. [Bloque II, tema 5, § 9](../../bloque-02-tecnologia-basica/tema-05.md#9-seguridad-y-acceso).
+TLS protege la confidencialidad de los datos durante el transporte. La configuración y la validación del certificado condicionan la protección del canal. [Bloque II, tema 5, § 9.1](../../bloque-02-tecnologia-basica/tema-05.md#91-protección-y-control-de-acceso).
 
 ## Pregunta 14 · D
 
@@ -68,7 +68,7 @@ Cada fragmento conserva la estructura de la tabla y recibe un grupo de sus filas
 
 ## Pregunta 17 · C
 
-El optimizador estima el coste de planes de ejecución, incluidas las opciones de acceso y de reunión. Los privilegios regulan las operaciones que un rol puede realizar sobre la base de datos. [Bloque II, tema 5, § 2.2](../../bloque-02-tecnologia-basica/tema-05.md#22-procesamiento-de-consultas-y-gestión-de-datos) y [§ 9](../../bloque-02-tecnologia-basica/tema-05.md#9-seguridad-y-acceso).
+El optimizador estima el coste de planes de ejecución, incluidas las opciones de acceso y de reunión. Los privilegios regulan las operaciones que un rol puede realizar sobre la base de datos. [Bloque II, tema 5, § 2.2](../../bloque-02-tecnologia-basica/tema-05.md#22-procesamiento-de-consultas-y-gestión-de-datos) y [§ 9.1](../../bloque-02-tecnologia-basica/tema-05.md#91-protección-y-control-de-acceso).
 
 ## Pregunta 18 · D
 
@@ -78,13 +78,13 @@ El motor actualiza el índice cuando una escritura afecta a su contenido. Manten
 
 El pool mantiene conexiones reutilizables que la aplicación toma y devuelve. Así reduce el coste de negociar y abrir una conexión por petición. [Bloque II, tema 5, § 2.3](../../bloque-02-tecnologia-basica/tema-05.md#23-lenguajes-e-interfaces).
 
-## Pregunta 20 · A
+## Pregunta 20 · B
 
-Transact-SQL es el dialecto de Microsoft SQL Server. Añade construcciones y extensiones al SQL común. [Bloque II, tema 5, § 1.3](../../bloque-02-tecnologia-basica/tema-05.md#13-tecnologías-por-modelo).
+La instancia es la parte en ejecución que gestiona los archivos de la base de datos. Una sesión corresponde al contexto de trabajo de un usuario. [Bloque II, tema 5, § 2.4](../../bloque-02-tecnologia-basica/tema-05.md#24-instancia-conexiones-y-sesiones).
 
 ## Pregunta 21 · C
 
-El conjunto de atributos identifica de forma unívoca y, por tanto, es superclave. Como se puede quitar B sin perder esa propiedad, el conjunto carece de minimalidad. [Bloque II, tema 5, § 3.2](../../bloque-02-tecnologia-basica/tema-05.md#32-claves-e-integridad).
+El motor aplica las restricciones y coordina las operaciones concurrentes de los clientes. El catálogo conserva la descripción de las reglas que utiliza el gestor. [Bloque II, tema 5, § 1.1](../../bloque-02-tecnologia-basica/tema-05.md#11-concepto-y-componentes).
 
 ## Pregunta 22 · B
 
@@ -96,7 +96,7 @@ Un Bag es una colección sin orden posicional que admite ocurrencias repetidas d
 
 ## Pregunta 24 · D
 
-El análisis de la consulta comprueba su estructura y resuelve referencias a objetos del esquema. La selección del plan corresponde al optimizador. [Bloque II, tema 5, § 2.2](../../bloque-02-tecnologia-basica/tema-05.md#22-procesamiento-de-consultas-y-gestión-de-datos).
+La VDBE ejecuta el programa de instrucciones que resulta de compilar la consulta. El pager gestiona las páginas y el módulo B-tree organiza los datos de las tablas y los índices. [Bloque II, tema 5, ` 2.2](../../bloque-02-tecnologia-basica/tema-05.md#22-procesamiento-de-consultas-y-gestión-de-datos).
 
 ## Pregunta 25 · A
 
@@ -116,11 +116,11 @@ Una página sucia contiene cambios en memoria que todavía deben volcarse al alm
 
 ## Pregunta 29 · B
 
-`PX 60` fija 60 milisegundos. Los otros tres comandos fijan 60 segundos, que equivalen a 60 000 milisegundos. [Bloque II, tema 5, § 5.2](../../bloque-02-tecnologia-basica/tema-05.md#52-clave-valor-y-redis).
+Una clave puede tener caducidad. Su TTL expresa el tiempo de vida restante y permite que Redis gestione el vencimiento sin una corrección manual de cada registro. [Bloque II, tema 5, § 5.2](../../bloque-02-tecnologia-basica/tema-05.md#52-clave-valor-y-redis).
 
 ## Pregunta 30 · C
 
-Al no encontrar coincidencias, `upsert: true` hace que MongoDB inserte un documento. La igualdad del filtro aporta `codigo: "A1"` y `$set` añade `estado: "activo"`. [MongoDB, updateOne](https://www.mongodb.com/docs/manual/reference/method/db.collection.updateone/) · [Bloque II, tema 5, § 5.3](../../bloque-02-tecnologia-basica/tema-05.md#53-documentos-y-mongodb).
+La validación de esquema comprueba la presencia y el tipo de campos en las escrituras. Una consulta o una vista puede filtrar documentos existentes, pero esa selección no valida nuevas escrituras. [Bloque II, tema 5, § 5.3](../../bloque-02-tecnologia-basica/tema-05.md#53-documentos-y-mongodb).
 
 ## Pregunta 31 · A
 
@@ -128,7 +128,7 @@ Un punto de retorno permite revertir parte de una transacción sin confirmar ni 
 
 ## Pregunta 32 · D
 
-Un rol agrupa privilegios reutilizables. Los cambios en las concesiones del rol afectan a las cuentas que lo tienen, según las reglas del gestor. [Bloque II, tema 5, § 9](../../bloque-02-tecnologia-basica/tema-05.md#9-seguridad-y-acceso).
+Un rol agrupa privilegios reutilizables. Los cambios en las concesiones del rol afectan a las cuentas que lo tienen, según las reglas del gestor. [Bloque II, tema 5, § 9.1](../../bloque-02-tecnologia-basica/tema-05.md#91-protección-y-control-de-acceso).
 
 ## Pregunta 33 · B
 
@@ -148,7 +148,7 @@ Las referencias permiten que varios documentos remitan a un único documento com
 
 ## Pregunta 37 · D
 
-El comando `HGET` recibe la clave del hash y el nombre del campo, y recupera su valor. [Bloque II, tema 5, § 5.2](../../bloque-02-tecnologia-basica/tema-05.md#52-clave-valor-y-redis).
+La conexión es el canal de comunicación con el gestor. La sesión contiene el contexto de trabajo del usuario autenticado. Dentro de una sesión pueden ejecutarse transacciones. [Bloque II, tema 5, § 2.4](../../bloque-02-tecnologia-basica/tema-05.md#24-instancia-conexiones-y-sesiones).
 
 ## Pregunta 38 · C
 
@@ -182,9 +182,9 @@ OQL, Object Query Language, es el lenguaje histórico de consulta del modelo ODM
 
 La restricción de comprobación se evalúa en el SGBD con independencia de la aplicación que escribe. El índice y el valor predeterminado cumplen otras funciones. [Bloque II, tema 5, § 3.2](../../bloque-02-tecnologia-basica/tema-05.md#32-claves-e-integridad).
 
-## Pregunta 46 · A
+## Pregunta 46 · C
 
-En un filtro de MongoDB, la ruta con puntos `"departamento.id"` identifica el campo `id` del documento anidado `departamento`. [Bloque II, tema 5, § 5.3](../../bloque-02-tecnologia-basica/tema-05.md#53-documentos-y-mongodb).
+Una copia de seguridad que conserva un estado anterior permite recuperar los datos borrados. Las réplicas que ya han aplicado el borrado sirven el estado posterior. [Bloque II, tema 5, § 9.2](../../bloque-02-tecnologia-basica/tema-05.md#92-monitorización-disponibilidad-y-copias).
 
 ## Pregunta 47 · B
 
@@ -202,9 +202,9 @@ Un almacén clave-valor recupera la sesión directamente por su identificador. U
 
 Serializable exige que el efecto de las transacciones confirmadas sea compatible con algún orden de ejecución en serie. [Bloque II, tema 5, § 6.2](../../bloque-02-tecnologia-basica/tema-05.md#62-anomalías-y-niveles-de-aislamiento).
 
-## Pregunta 51 · A
+## Pregunta 51 · D
 
-El método `updateOne()` actualiza como máximo un documento que satisfaga el filtro. Para actualizar todos los que coincidan se usa `updateMany()`. [Bloque II, tema 5, § 5.3](../../bloque-02-tecnologia-basica/tema-05.md#53-documentos-y-mongodb).
+Las vistas de actividad permiten consultar el estado de las sesiones y sus esperas. Por ejemplo, pg_stat_activity muestra la actividad actual de los procesos del servidor PostgreSQL 17. [Bloque II, tema 5, § 9.2](../../bloque-02-tecnologia-basica/tema-05.md#92-monitorización-disponibilidad-y-copias).
 
 ## Pregunta 52 · D
 
@@ -212,7 +212,7 @@ El gestor de persistencia se encarga de conservar los objetos entre ejecuciones 
 
 ## Pregunta 53 · A
 
-Incrustar los datos permite recuperarlos con el documento principal y modificar sus campos en una escritura atómica. Las copias del mismo dato en otros documentos requieren actualizaciones propias. [Bloque II, tema 5, § 5.3](../../bloque-02-tecnologia-basica/tema-05.md#53-documentos-y-mongodb).
+Una restauración de prueba verifica que la copia se puede usar y permite comprobar la coherencia de los datos recuperados. La finalización de la tarea de copia solo acredita que se ejecutó. [Bloque II, tema 5, § 9.2](../../bloque-02-tecnologia-basica/tema-05.md#92-monitorización-disponibilidad-y-copias).
 
 ## Pregunta 54 · A
 
@@ -254,9 +254,9 @@ El control optimista comprueba que la versión original del registro sigue vigen
 
 La vista ordinaria define una tabla virtual a partir de una consulta. La vista materializada almacena el resultado y necesita un mecanismo de refresco. [Bloque II, tema 5, § 3.3](../../bloque-02-tecnologia-basica/tema-05.md#33-tablas-y-vistas).
 
-## Pregunta 64 · A
+## Pregunta 64 · B
 
-La proyección incluye `nombre` con valor 1 y excluye explícitamente `_id` con valor 0. De otro modo, el identificador se devolvería también en una proyección inclusiva. [Bloque II, tema 5, § 5.3](../../bloque-02-tecnologia-basica/tema-05.md#53-documentos-y-mongodb).
+La auditoría registra operaciones para revisarlas posteriormente. La autenticación identifica la cuenta y la autorización comprueba sus privilegios. [Bloque II, tema 5, § 9.1](../../bloque-02-tecnologia-basica/tema-05.md#91-protección-y-control-de-acceso).
 
 ## Pregunta 65 · D
 
@@ -264,7 +264,7 @@ El gestor de búferes conserva páginas en memoria y evita solicitar al almacena
 
 ## Pregunta 66 · A
 
-En esa declaración, `instante` es la columna de agrupación. Determina el orden de las filas dentro de cada partición. [Bloque II, tema 5, § 5.4](../../bloque-02-tecnologia-basica/tema-05.md#54-columnas-anchas-cassandra-y-hbase).
+Las columnas de agrupación ordenan las filas dentro de cada partición. La clave de partición determina el reparto entre particiones. [Bloque II, tema 5, § 5.4](../../bloque-02-tecnologia-basica/tema-05.md#54-columnas-anchas-cassandra-y-hbase).
 
 ## Pregunta 67 · D
 
@@ -300,7 +300,7 @@ MVCC mantiene versiones para que cada operación pueda leer las que correspondan
 
 ## Pregunta 75 · A
 
-Los paréntesis internos encierran la clave de partición compuesta `(centro, equipo)`. Cassandra usa ambos valores para identificar la partición. [Bloque II, tema 5, § 5.4](../../bloque-02-tecnologia-basica/tema-05.md#54-columnas-anchas-cassandra-y-hbase).
+La clave de partición identifica el grupo de filas y determina su ubicación en el clúster. La replicación se configura por keyspace y determina cuántas copias se mantienen. [Bloque II, tema 5, § 5.4](../../bloque-02-tecnologia-basica/tema-05.md#54-columnas-anchas-cassandra-y-hbase).
 
 ## Pregunta 76 · A
 
@@ -322,13 +322,13 @@ Una vista materializada conserva filas calculadas, que pueden quedar desactualiz
 
 La independencia lógica permite modificar el esquema conceptual y conservar las interfaces externas, por ejemplo mediante una vista estable. [Bloque II, tema 5, § 2.1](../../bloque-02-tecnologia-basica/tema-05.md#21-arquitectura-de-tres-niveles).
 
-## Pregunta 81 · A
+## Pregunta 81 · D
 
-Para garantizar que los conjuntos de lectura y escritura compartan alguna réplica se exige `R + W > N`. Con `W = 3` y `N = 5`, el mínimo es `R = 3`. [Bloque II, tema 5, § 8.4](../../bloque-02-tecnologia-basica/tema-05.md#84-consistencia-eventual-base-y-cuórum).
+En la replicación síncrona, el cliente espera a que se reciban las confirmaciones exigidas. La latencia de red y el estado de las réplicas pueden prolongar esa espera. [Bloque II, tema 5, § 8.2](../../bloque-02-tecnologia-basica/tema-05.md#82-topologías-y-confirmación-de-las-réplicas).
 
 ## Pregunta 82 · B
 
-El modelo de objetos usa referencias, identidad y herencia, mientras que el relacional organiza valores en filas y claves. El ORM traduce entre esas representaciones. [Bloque II, tema 5, § 4.3](../../bloque-02-tecnologia-basica/tema-05.md#43-modelo-objeto-relacional-y-orm).
+WiredTiger es el motor de almacenamiento predeterminado de MongoDB 8.0. InnoDB y Aria son motores de MySQL y MariaDB, respectivamente. H2 utiliza MVStore para su almacenamiento persistente. [Bloque II, tema 5, ` 5.3](../../bloque-02-tecnologia-basica/tema-05.md#53-documentos-y-mongodb).
 
 ## Pregunta 83 · B
 
@@ -336,7 +336,7 @@ Las versiones de una celda HBase comparten su identificador de fila, familia y c
 
 ## Pregunta 84 · B
 
-La selectividad es la fracción de filas que cumplen la condición. Aquí `50 / 10000 = 0,005`, que equivale al 0,5 %. [Bloque II, tema 5, § 7.2](../../bloque-02-tecnologia-basica/tema-05.md#72-tipos-de-índices).
+Query Store mantiene un historial de consultas, planes y estadísticas de ejecución. Permite comparar el rendimiento de una consulta antes y después de un cambio de plan. [Bloque II, tema 5, ` 9.2](../../bloque-02-tecnologia-basica/tema-05.md#92-monitorización-disponibilidad-y-copias).
 
 ## Pregunta 85 · A
 
@@ -344,15 +344,15 @@ ODL, Object Definition Language, define los tipos, clases y relaciones del model
 
 ## Pregunta 86 · A
 
-El conjunto de filas que cumple la consulta cambia por una inserción concurrente confirmada. La nueva fila constituye una lectura fantasma. [Bloque II, tema 5, § 6.2](../../bloque-02-tecnologia-basica/tema-05.md#62-anomalías-y-niveles-de-aislamiento).
+`mongos` enruta las peticiones del cliente. Los servidores de configuración conservan los metadatos de distribución y las instancias `mongod` de los fragmentos guardan los datos. [Bloque II, tema 5, ` 8.1](../../bloque-02-tecnologia-basica/tema-05.md#81-partición-replicación-y-escalabilidad).
 
 ## Pregunta 87 · D
 
-Ambas transacciones calcularon sobre 200. La escritura de 150 sustituye a la de 170 sin incorporar su reducción de 30, que se pierde. [Bloque II, tema 5, § 6.2](../../bloque-02-tecnologia-basica/tema-05.md#62-anomalías-y-niveles-de-aislamiento).
+Las dos sesiones partieron del mismo valor. La segunda escritura sobrescribió la primera y su efecto quedó fuera del saldo final. [Bloque II, tema 5, § 6.2](../../bloque-02-tecnologia-basica/tema-05.md#62-anomalías-y-niveles-de-aislamiento).
 
 ## Pregunta 88 · A
 
-Redis numera la lista desde cero y `LRANGE` incluye el índice final. Los índices 0 y 1 devuelven `a` y `b`. [Bloque II, tema 5, § 5.2](../../bloque-02-tecnologia-basica/tema-05.md#52-clave-valor-y-redis).
+Un hash agrupa varios campos identificados por nombre bajo la misma clave. Una lista organiza sus elementos por posición y un conjunto ordenado ordena sus miembros por puntuación. [Bloque II, tema 5, § 5.2](../../bloque-02-tecnologia-basica/tema-05.md#52-clave-valor-y-redis).
 
 ## Pregunta 89 · D
 
@@ -360,7 +360,7 @@ Apache CouchDB es un gestor documental que almacena documentos JSON y proporcion
 
 ## Pregunta 90 · B
 
-Dos conjuntos de tres réplicas entre cinco se cruzan porque 3 + 3 supera 5. Una lectura de una sola réplica puede elegir cualquiera de las dos que no confirmaron una escritura. [Bloque II, tema 5, § 8.4](../../bloque-02-tecnologia-basica/tema-05.md#84-consistencia-eventual-base-y-cuórum).
+Si lectura y escritura suman más participantes que el total de réplicas, ambas deben compartir al menos una. La condición 2 × W > N garantiza el solapamiento entre dos escrituras. [Bloque II, tema 5, § 8.4](../../bloque-02-tecnologia-basica/tema-05.md#84-consistencia-eventual-base-y-cuórum).
 
 ## Pregunta 91 · B
 
@@ -368,7 +368,7 @@ Un checkpoint establece una referencia de recuperación que permite acotar qué 
 
 ## Pregunta 92 · C
 
-El comando `ZADD` asigna una puntuación a un miembro nuevo o actualiza la puntuación del que ya existe en el conjunto ordenado. [Bloque II, tema 5, § 5.2](../../bloque-02-tecnologia-basica/tema-05.md#52-clave-valor-y-redis).
+El failover o conmutación por fallo transfiere el servicio a un nodo preparado para sustituir al que ha fallado. Así se recupera la disponibilidad del servicio. [Bloque II, tema 5, § 9.2](../../bloque-02-tecnologia-basica/tema-05.md#92-monitorización-disponibilidad-y-copias).
 
 ## Pregunta 93 · C
 

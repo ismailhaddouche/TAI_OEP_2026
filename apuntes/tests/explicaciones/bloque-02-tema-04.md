@@ -14,9 +14,9 @@ Una página de 4 KiB contiene 4096 = 2¹² bytes. Se necesitan doce bits para el
 
 En una condición de carrera, el resultado depende de cómo se intercalan accesos concurrentes que necesitan coordinación. La sincronización establece qué operaciones pueden solaparse con seguridad. [Bloque II, tema 4, § 2.3.2](../../bloque-02-tecnologia-basica/tema-04.md#232-sincronización-y-espera-por-recursos).
 
-## Pregunta 4 · D
+## Pregunta 4 · C
 
-`ipconfig /all` muestra la configuración detallada de los adaptadores, incluidos los datos de IP, DHCP y DNS que tengan configurados. [Microsoft Learn, ipconfig](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) · [Bloque II, tema 4, § 4.7](../../bloque-02-tecnologia-basica/tema-04.md#47-consola-cmd).
+`CreateProcess` crea un proceso para el ejecutable indicado junto con su hilo principal. [Microsoft Learn, funciones de procesos e hilos](https://learn.microsoft.com/en-us/windows/win32/procthread/process-and-thread-functions) · [Bloque II, tema 4, § 4.2.2](../../bloque-02-tecnologia-basica/tema-04.md#422-creación-de-procesos-y-memoria-en-windows).
 
 ## Pregunta 5 · C
 
@@ -28,11 +28,11 @@ En FCFS, A comienza de inmediato, B espera 6 unidades y C espera las 6 de A más
 
 ## Pregunta 7 · B
 
-`Measure-Object` calcula medidas sobre los objetos recibidos y proporciona el recuento en `Count`. La representación de esos objetos en pantalla puede ocupar un número distinto de líneas. [Microsoft Learn, Measure-Object](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/measure-object) · [Bloque II, tema 4, § 4.8](../../bloque-02-tecnologia-basica/tema-04.md#48-powershell).
+`Measure-Object` calcula medidas sobre los objetos recibidos y proporciona el recuento en `Count`. La representación de esos objetos en pantalla puede ocupar un número distinto de líneas. [Microsoft Learn, Measure-Object](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/measure-object) · [Bloque II, tema 4, § 4.8.3](../../bloque-02-tecnologia-basica/tema-04.md#483-sintaxis-y-automatización).
 
 ## Pregunta 8 · C
 
-exFAT tiene soporte habitual de lectura y escritura tanto en Windows como en macOS. Admite ficheros mayores de 4 GiB, que es el requisito del intercambio planteado. [Apple, formatos compatibles en Utilidad de Discos](https://support.apple.com/guide/disk-utility/file-system-formats-dsku19ed921c/mac) · [Bloque II, tema 4, § 4.4](../../bloque-02-tecnologia-basica/tema-04.md#44-sistemas-de-archivos-de-windows) · [Bloque II, tema 4, § 6](../../bloque-02-tecnologia-basica/tema-04.md#6-comparación-de-windows-y-unixlinux).
+exFAT tiene soporte habitual de lectura y escritura tanto en Windows como en macOS. Admite ficheros mayores de 4 GiB, que es el requisito del intercambio planteado. [Apple, formatos compatibles en Utilidad de Discos](https://support.apple.com/guide/disk-utility/file-system-formats-dsku19ed921c/mac) · [Bloque II, tema 4, § 4.4.1](../../bloque-02-tecnologia-basica/tema-04.md#441-fat-y-exfat).
 
 ## Pregunta 9 · D
 
@@ -44,7 +44,7 @@ En el modelo de planificación de Windows, Standby identifica al hilo selecciona
 
 ## Pregunta 11 · A
 
-`Get-CimInstance` consulta instancias del modelo CIM desde PowerShell. Es el equivalente recomendado para muchas consultas que antes se realizaban con la utilidad WMIC. [Microsoft Learn, Get-CimInstance](https://learn.microsoft.com/en-us/powershell/module/cimcmdlets/get-ciminstance) · [Bloque II, tema 4, § 4.8](../../bloque-02-tecnologia-basica/tema-04.md#48-powershell).
+`Get-CimInstance` consulta instancias del modelo CIM desde PowerShell. Es el equivalente recomendado para muchas consultas que antes se realizaban con la utilidad WMIC. [Microsoft Learn, Get-CimInstance](https://learn.microsoft.com/en-us/powershell/module/cimcmdlets/get-ciminstance) · [Bloque II, tema 4, § 4.8.2](../../bloque-02-tecnologia-basica/tema-04.md#482-administración-del-sistema).
 
 ## Pregunta 12 · A
 
@@ -52,7 +52,7 @@ El envejecimiento aumenta progresivamente la prioridad efectiva de una tarea en 
 
 ## Pregunta 13 · B
 
-La Master File Table, identificada como `$MFT`, contiene registros y atributos de archivos y directorios de un volumen NTFS. [Microsoft Learn, tabla maestra de archivos](https://learn.microsoft.com/en-us/windows/win32/fileio/master-file-table) · [Bloque II, tema 4, § 4.4](../../bloque-02-tecnologia-basica/tema-04.md#44-sistemas-de-archivos-de-windows).
+La Master File Table, identificada como `$MFT`, contiene registros y atributos de archivos y directorios de un volumen NTFS. [Microsoft Learn, tabla maestra de archivos](https://learn.microsoft.com/en-us/windows/win32/fileio/master-file-table) · [Bloque II, tema 4, § 4.4.2](../../bloque-02-tecnologia-basica/tema-04.md#442-ntfs).
 
 ## Pregunta 14 · B
 
@@ -68,7 +68,7 @@ WSL 2 ejecuta un núcleo Linux real en una máquina virtual ligera gestionada po
 
 ## Pregunta 17 · B
 
-procfs ofrece una vista virtual del estado del sistema y de sus procesos. Cuando está montado en `/proc`, Linux expone información de cada proceso a través de entradas correspondientes a su PID. [Linux Kernel, sistema de archivos procfs](https://docs.kernel.org/filesystems/proc.html) · [Bloque II, tema 4, § 5.3](../../bloque-02-tecnologia-basica/tema-04.md#53-jerarquía-de-directorios) · [Bloque II, tema 4, § 5.5](../../bloque-02-tecnologia-basica/tema-04.md#55-sistemas-de-archivos-unix-y-linux).
+procfs ofrece una vista virtual del estado del sistema y de sus procesos. Cuando está montado en `/proc`, Linux expone información de cada proceso a través de entradas correspondientes a su PID. [Linux Kernel, sistema de archivos procfs](https://docs.kernel.org/filesystems/proc.html) · [Bloque II, tema 4, § 5.5.4](../../bloque-02-tecnologia-basica/tema-04.md#554-sistemas-virtuales-remotos-y-especiales) · [Bloque II, tema 4, § 5.3](../../bloque-02-tecnologia-basica/tema-04.md#53-jerarquía-de-directorios).
 
 ## Pregunta 18 · A
 
@@ -76,7 +76,7 @@ procfs ofrece una vista virtual del estado del sistema y de sus procesos. Cuando
 
 ## Pregunta 19 · B
 
-En `usermod -aG soporte ana`, `-G` indica el grupo suplementario y `-a` lo añade a las pertenencias existentes del usuario. [Manual de usermod](https://man7.org/linux/man-pages/man8/usermod.8.html) · [Bloque II, tema 4, § 5.7](../../bloque-02-tecnologia-basica/tema-04.md#57-usuarios-grupos-y-permisos) · [Bloque II, tema 4, § 5.8](../../bloque-02-tecnologia-basica/tema-04.md#58-shell-y-comandos-unixlinux).
+En `usermod -aG soporte ana`, `-G` indica el grupo suplementario y `-a` lo añade a las pertenencias existentes del usuario. [Manual de usermod](https://man7.org/linux/man-pages/man8/usermod.8.html) · [Bloque II, tema 4, § 5.8.3](../../bloque-02-tecnologia-basica/tema-04.md#583-permisos-y-administración-de-cuentas).
 
 ## Pregunta 20 · B
 
@@ -84,7 +84,7 @@ Tras una llamada correcta a `fork()`, el proceso hijo recibe 0 y el padre recibe
 
 ## Pregunta 21 · A
 
-El sticky bit de un directorio escribible restringe el borrado y renombrado de entradas. Pueden efectuarlo, con los permisos pertinentes, el propietario del archivo, el propietario del directorio o un usuario privilegiado. [GNU Coreutils, modos de directorio](https://www.gnu.org/software/coreutils/manual/html_node/Mode-Structure.html) · [Bloque II, tema 4, § 3.3](../../bloque-02-tecnologia-basica/tema-04.md#33-rutas-enlaces-y-acceso) · [Bloque II, tema 4, § 5.7](../../bloque-02-tecnologia-basica/tema-04.md#57-usuarios-grupos-y-permisos).
+El sticky bit de un directorio escribible restringe el borrado y renombrado de entradas. Pueden efectuarlo, con los permisos pertinentes, el propietario del archivo, el propietario del directorio o un usuario privilegiado. [GNU Coreutils, modos de directorio](https://www.gnu.org/software/coreutils/manual/html_node/Mode-Structure.html) · [Bloque II, tema 4, § 5.7.3](../../bloque-02-tecnologia-basica/tema-04.md#573-permisos-especiales-umask-y-acl).
 
 ## Pregunta 22 · D
 
@@ -104,7 +104,7 @@ El sistema operativo asigna a ambos procesos acceso a la misma región de memori
 
 ## Pregunta 26 · B
 
-`Get-Service` devuelve objetos de servicio de Windows. Se pueden consultar sus propiedades de nombre, estado y nombre para mostrar, entre otras. [Microsoft Learn, Get-Service](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-service) · [Bloque II, tema 4, § 4.8](../../bloque-02-tecnologia-basica/tema-04.md#48-powershell).
+`Get-Service` devuelve objetos de servicio de Windows. Se pueden consultar sus propiedades de nombre, estado y nombre para mostrar, entre otras. [Microsoft Learn, Get-Service](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-service) · [Bloque II, tema 4, § 4.8.2](../../bloque-02-tecnologia-basica/tema-04.md#482-administración-del-sistema).
 
 ## Pregunta 27 · D
 
@@ -112,7 +112,7 @@ Linux utiliza un núcleo monolítico modular. Los módulos que se cargan amplía
 
 ## Pregunta 28 · D
 
-La máscara 0022 elimina el permiso de escritura para el grupo y para otros. Al aplicarla al modo solicitado 0777 se obtiene 0755, dadas las condiciones del enunciado. [Manual de umask](https://man7.org/linux/man-pages/man2/umask.2.html) · [Bloque II, tema 4, § 5.7](../../bloque-02-tecnologia-basica/tema-04.md#57-usuarios-grupos-y-permisos).
+La máscara 0022 elimina el permiso de escritura para el grupo y para otros. Al aplicarla al modo solicitado 0777 se obtiene 0755, dadas las condiciones del enunciado. [Manual de umask](https://man7.org/linux/man-pages/man2/umask.2.html) · [Bloque II, tema 4, § 5.7.3](../../bloque-02-tecnologia-basica/tema-04.md#573-permisos-especiales-umask-y-acl).
 
 ## Pregunta 29 · C
 
@@ -120,7 +120,7 @@ Windows 98 pertenece a la rama Windows 9x, de origen MS-DOS. La familia Windows 
 
 ## Pregunta 30 · C
 
-Los permisos de lectura, escritura y ejecución valen 4, 2 y 1. Propietario `rwx` suma 7, grupo `r-x` suma 5 y otros `---` valen 0: el modo es 750. [Bloque II, tema 4, § 5.7](../../bloque-02-tecnologia-basica/tema-04.md#57-usuarios-grupos-y-permisos).
+Los permisos de lectura, escritura y ejecución valen 4, 2 y 1. Propietario `rwx` suma 7, grupo `r-x` suma 5 y otros `---` valen 0: el modo es 750. [Bloque II, tema 4, § 5.7.2](../../bloque-02-tecnologia-basica/tema-04.md#572-permisos-ordinarios).
 
 ## Pregunta 31 · B
 
@@ -132,7 +132,7 @@ NRU agrupa páginas por sus bits de referencia y modificación. Si la clase R=0,
 
 ## Pregunta 33 · D
 
-La tubería de PowerShell permite transferir objetos estructurados entre cmdlets y filtrar por sus propiedades. La tubería habitual de CMD encadena flujos de texto. [Microsoft Learn, tuberías de PowerShell](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_pipelines) · [Bloque II, tema 4, § 4.7](../../bloque-02-tecnologia-basica/tema-04.md#47-consola-cmd) · [Bloque II, tema 4, § 4.8](../../bloque-02-tecnologia-basica/tema-04.md#48-powershell).
+La tubería de PowerShell permite transferir objetos estructurados entre cmdlets y filtrar por sus propiedades. La tubería habitual de CMD encadena flujos de texto. [Microsoft Learn, tuberías de PowerShell](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_pipelines) · [Bloque II, tema 4, § 4.8.3](../../bloque-02-tecnologia-basica/tema-04.md#483-sintaxis-y-automatización) · [Bloque II, tema 4, § 4.7.5](../../bloque-02-tecnologia-basica/tema-04.md#475-variables-operadores-y-redirecciones).
 
 ## Pregunta 34 · B
 
@@ -160,7 +160,7 @@ Para tareas normales en Linux, un valor nice menor se traduce en una prioridad r
 
 ## Pregunta 40 · D
 
-`find . -type f -name '*.log'` recorre desde el directorio actual. Selecciona solo archivos regulares cuyos nombres coinciden con el patrón; las comillas reservan la evaluación del patrón a `find`. [GNU Findutils, manual](https://www.gnu.org/software/findutils/manual/html_mono/find.html) · [Bloque II, tema 4, § 5.8](../../bloque-02-tecnologia-basica/tema-04.md#58-shell-y-comandos-unixlinux).
+`find . -type f -name '*.log'` recorre desde el directorio actual. Selecciona solo archivos regulares cuyos nombres coinciden con el patrón; las comillas reservan la evaluación del patrón a `find`. [GNU Findutils, manual](https://www.gnu.org/software/findutils/manual/html_mono/find.html) · [Bloque II, tema 4, § 5.8.1](../../bloque-02-tecnologia-basica/tema-04.md#581-navegación-archivos-y-directorios).
 
 ## Pregunta 41 · C
 
@@ -168,19 +168,19 @@ Un proceso preparado dispone de lo necesario para ejecutarse y espera CPU. Pasa 
 
 ## Pregunta 42 · B
 
-Btrfs es un sistema de archivos Linux que utiliza copy-on-write. Proporciona subvolúmenes e instantáneas basados en las capacidades de ese diseño. [Btrfs, características documentadas](https://btrfs.readthedocs.io/en/latest/Introduction.html) · [Bloque II, tema 4, § 5.5](../../bloque-02-tecnologia-basica/tema-04.md#55-sistemas-de-archivos-unix-y-linux).
+Btrfs es un sistema de archivos Linux que utiliza copy-on-write. Proporciona subvolúmenes e instantáneas basados en las capacidades de ese diseño. [Btrfs, características documentadas](https://btrfs.readthedocs.io/en/latest/Introduction.html) · [Bloque II, tema 4, § 5.5.3](../../bloque-02-tecnologia-basica/tema-04.md#553-otros-sistemas-locales).
 
 ## Pregunta 43 · D
 
-El campo de tamaño de archivo en FAT32 admite como máximo 2³² − 1 bytes. Ese límite equivale a 4 GiB menos un byte. [Microsoft Learn, comparación de sistemas de archivos](https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison) · [Bloque II, tema 4, § 4.4](../../bloque-02-tecnologia-basica/tema-04.md#44-sistemas-de-archivos-de-windows).
+El campo de tamaño de archivo en FAT32 admite como máximo 2³² − 1 bytes. Ese límite equivale a 4 GiB menos un byte. [Microsoft Learn, comparación de sistemas de archivos](https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison) · [Bloque II, tema 4, § 4.4.1](../../bloque-02-tecnologia-basica/tema-04.md#441-fat-y-exfat).
 
 ## Pregunta 44 · A
 
-Cuando `kill` se invoca sin indicar una señal, envía `SIGTERM`. Es una solicitud de terminación que el proceso puede gestionar según su configuración. [Manual de kill](https://man7.org/linux/man-pages/man1/kill.1.html) · [Bloque II, tema 4, § 5.8](../../bloque-02-tecnologia-basica/tema-04.md#58-shell-y-comandos-unixlinux).
+Cuando `kill` se invoca sin indicar una señal, envía `SIGTERM`. Es una solicitud de terminación que el proceso puede gestionar según su configuración. [Manual de kill](https://man7.org/linux/man-pages/man1/kill.1.html) · [Bloque II, tema 4, § 5.8.6](../../bloque-02-tecnologia-basica/tema-04.md#586-procesos-memoria-y-rendimiento).
 
 ## Pregunta 45 · D
 
-APT trabaja con repositorios y resuelve dependencias. `dpkg` realiza las operaciones de bajo nivel sobre los paquetes DEB del sistema. [Bloque II, tema 4, § 5.8](../../bloque-02-tecnologia-basica/tema-04.md#58-shell-y-comandos-unixlinux).
+APT trabaja con repositorios y resuelve dependencias. `dpkg` realiza las operaciones de bajo nivel sobre los paquetes DEB del sistema. [Bloque II, tema 4, § 5.8.7](../../bloque-02-tecnologia-basica/tema-04.md#587-servicios-registros-y-paquetes).
 
 ## Pregunta 46 · C
 
@@ -204,7 +204,7 @@ Las tres primeras referencias fallan. Volver a consultar 1 lo hace reciente, as�
 
 ## Pregunta 51 · B
 
-En `tar -tzf copia.tar.gz`, `-t` lista las entradas, `-z` indica GZIP y `-f` introduce el nombre del archivo. Es una consulta del contenido del paquete. [GNU, manual de TAR](https://www.gnu.org/software/tar/manual/) · [Bloque II, tema 4, § 5.8](../../bloque-02-tecnologia-basica/tema-04.md#58-shell-y-comandos-unixlinux).
+En `tar -tzf copia.tar.gz`, `-t` lista las entradas, `-z` indica GZIP y `-f` introduce el nombre del archivo. Es una consulta del contenido del paquete. [GNU, manual de TAR](https://www.gnu.org/software/tar/manual/) · [Bloque II, tema 4, § 5.8.5](../../bloque-02-tecnologia-basica/tema-04.md#585-compresión-y-copias).
 
 ## Pregunta 52 · D
 
@@ -212,11 +212,11 @@ POSIX normaliza interfaces, utilidades y comportamientos de sistemas operativos 
 
 ## Pregunta 53 · A
 
-`ctime` registra cambios en los metadatos del inodo, como la propiedad o los permisos. `chown` cambia la propiedad aunque los bytes del archivo se mantengan. [Manual de inode](https://man7.org/linux/man-pages/man7/inode.7.html) · [Bloque II, tema 4, § 3.1](../../bloque-02-tecnologia-basica/tema-04.md#31-organización-lógica-y-física) · [Bloque II, tema 4, § 5.5](../../bloque-02-tecnologia-basica/tema-04.md#55-sistemas-de-archivos-unix-y-linux).
+`ctime` registra cambios en los metadatos del inodo, como la propiedad o los permisos. `chown` cambia la propiedad aunque los bytes del archivo se mantengan. [Manual de inode](https://man7.org/linux/man-pages/man7/inode.7.html) · [Bloque II, tema 4, § 5.5.1](../../bloque-02-tecnologia-basica/tema-04.md#551-vfs-inodos-y-tipos-de-archivos).
 
-## Pregunta 54 · A
+## Pregunta 54 · B
 
-`/etc/redhat-release` es el archivo tradicional de identificación de Red Hat Enterprise Linux y de distribuciones compatibles. Su contenido indica la distribución y su versión. [Red Hat, identificación de la versión de RHEL](https://access.redhat.com/solutions/21224) · [Bloque II, tema 4, § 5.4](../../bloque-02-tecnologia-basica/tema-04.md#54-archivos-de-configuración-fundamentales).
+La sección Memoria del Monitor de Actividad muestra la presión de memoria, la memoria comprimida y el espacio de intercambio que utiliza macOS. [Apple, uso de memoria en el Monitor de Actividad](https://support.apple.com/es-es/guide/activity-monitor/-actmntr1004/mac) · [Bloque II, tema 4, § 5.1](../../bloque-02-tecnologia-basica/tema-04.md#51-origen-familias-y-arquitectura).
 
 ## Pregunta 55 · B
 
@@ -228,11 +228,11 @@ El planificador selecciona el proceso o hilo. El dispatcher aplica esa decisión
 
 ## Pregunta 57 · D
 
-BitLocker cifra volúmenes de Windows para proteger los datos almacenados. En un volumen del sistema puede integrarse con mecanismos de validación del arranque como el TPM. [Microsoft Learn, BitLocker](https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/) · [Bloque II, tema 4, § 4.4](../../bloque-02-tecnologia-basica/tema-04.md#44-sistemas-de-archivos-de-windows) · [Bloque II, tema 4, § 4.5](../../bloque-02-tecnologia-basica/tema-04.md#45-registro-usuarios-y-seguridad).
+BitLocker cifra volúmenes de Windows para proteger los datos almacenados. En un volumen del sistema puede integrarse con mecanismos de validación del arranque como el TPM. [Microsoft Learn, BitLocker](https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/) · [Bloque II, tema 4, § 4.4.2](../../bloque-02-tecnologia-basica/tema-04.md#442-ntfs) · [Bloque II, tema 4, § 4.5](../../bloque-02-tecnologia-basica/tema-04.md#45-registro-usuarios-y-seguridad).
 
 ## Pregunta 58 · A
 
-Cada enlace duro es un nombre que referencia el mismo inodo. `unlink` elimina uno de esos nombres y el otro sigue dando acceso al contenido. [POSIX, unlink](https://pubs.opengroup.org/onlinepubs/9799919799/functions/unlink.html) · [Bloque II, tema 4, § 3.3](../../bloque-02-tecnologia-basica/tema-04.md#33-rutas-enlaces-y-acceso) · [Bloque II, tema 4, § 5.5](../../bloque-02-tecnologia-basica/tema-04.md#55-sistemas-de-archivos-unix-y-linux).
+Cada enlace duro es un nombre que referencia el mismo inodo. `unlink` elimina uno de esos nombres y el otro sigue dando acceso al contenido. [POSIX, unlink](https://pubs.opengroup.org/onlinepubs/9799919799/functions/unlink.html) · [Bloque II, tema 4, § 3.3](../../bloque-02-tecnologia-basica/tema-04.md#33-rutas-enlaces-y-acceso) · [Bloque II, tema 4, § 5.5.1](../../bloque-02-tecnologia-basica/tema-04.md#551-vfs-inodos-y-tipos-de-archivos).
 
 ## Pregunta 59 · C
 
@@ -244,7 +244,7 @@ Un extent describe una región de bloques consecutivos mediante su inicio y su l
 
 ## Pregunta 61 · C
 
-`tasklist` lista los procesos en ejecución desde la consola de Windows. Su salida habitual incluye el nombre de imagen y el PID. [Microsoft Learn, tasklist](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/tasklist) · [Bloque II, tema 4, § 4.7](../../bloque-02-tecnologia-basica/tema-04.md#47-consola-cmd).
+`tasklist` lista los procesos en ejecución desde la consola de Windows. Su salida habitual incluye el nombre de imagen y el PID. [Microsoft Learn, tasklist](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/tasklist) · [Bloque II, tema 4, § 4.7.3](../../bloque-02-tecnologia-basica/tema-04.md#473-procesos-servicios-y-sistema).
 
 ## Pregunta 62 · C
 
@@ -260,11 +260,11 @@ Una llamada al sistema cruza la interfaz controlada entre modo usuario y núcleo
 
 ## Pregunta 65 · C
 
-`systemctl enable ejemplo.service` crea los enlaces de instalación que incorporan la unidad al arranque previsto. Para arrancarla en esa misma operación se puede añadir `--now`. [systemd, manual de systemctl](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html) · [Bloque II, tema 4, § 5.2](../../bloque-02-tecnologia-basica/tema-04.md#52-arranque-y-servicios) · [Bloque II, tema 4, § 5.8](../../bloque-02-tecnologia-basica/tema-04.md#58-shell-y-comandos-unixlinux).
+`systemctl enable ejemplo.service` crea los enlaces de instalación que incorporan la unidad al arranque previsto. Para arrancarla en esa misma operación se puede añadir `--now`. [systemd, manual de systemctl](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html) · [Bloque II, tema 4, § 5.8.7](../../bloque-02-tecnologia-basica/tema-04.md#587-servicios-registros-y-paquetes).
 
 ## Pregunta 66 · C
 
-Los campos se leen como minuto 30, hora 8, cualquier día de mes, cualquier mes y días de semana del 1 al 5. La ejecución es a las 08:30 de lunes a viernes. [Manual de crontab](https://man7.org/linux/man-pages/man5/crontab.5.html) · [Bloque II, tema 4, § 5.2](../../bloque-02-tecnologia-basica/tema-04.md#52-arranque-y-servicios) · [Bloque II, tema 4, § 5.8](../../bloque-02-tecnologia-basica/tema-04.md#58-shell-y-comandos-unixlinux).
+Los campos se leen como minuto 30, hora 8, cualquier día de mes, cualquier mes y días de semana del 1 al 5. La ejecución es a las 08:30 de lunes a viernes. [Manual de crontab](https://man7.org/linux/man-pages/man5/crontab.5.html) · [Bloque II, tema 4, § 5.8.7](../../bloque-02-tecnologia-basica/tema-04.md#587-servicios-registros-y-paquetes).
 
 ## Pregunta 67 · C
 
@@ -276,7 +276,7 @@ Un mutex controla la entrada exclusiva y asocia la liberación a reglas de propi
 
 ## Pregunta 69 · A
 
-Las entradas heredadas de una lista de acceso proceden de contenedores superiores. La herencia se aplica según las reglas de propagación de las entradas. [Bloque II, tema 4, § 4.4](../../bloque-02-tecnologia-basica/tema-04.md#44-sistemas-de-archivos-de-windows).
+Las entradas heredadas de una lista de acceso proceden de contenedores superiores. La herencia se aplica según las reglas de propagación de las entradas. [Bloque II, tema 4, § 4.4.2](../../bloque-02-tecnologia-basica/tema-04.md#442-ntfs) · [Bloque II, tema 4, § 4.5](../../bloque-02-tecnologia-basica/tema-04.md#45-registro-usuarios-y-seguridad).
 
 ## Pregunta 70 · C
 
@@ -296,19 +296,19 @@ Los valores del Registro guardan datos de configuración. Las claves y subclaves
 
 ## Pregunta 74 · D
 
-El metarchivo `$Bitmap` representa la ocupación de los clústeres del volumen NTFS. Su mapa de bits distingue el espacio asignado del que se puede utilizar para nuevas asignaciones. [Microsoft Learn, metarchivos reservados de NTFS](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-fscc/b04c3bd0-79dc-4e58-b8ed-74f19fc2ea0a) · [Bloque II, tema 4, § 4.4](../../bloque-02-tecnologia-basica/tema-04.md#44-sistemas-de-archivos-de-windows).
+El metarchivo `$Bitmap` representa la ocupación de los clústeres del volumen NTFS. Su mapa de bits distingue el espacio asignado del que se puede utilizar para nuevas asignaciones. [Microsoft Learn, metarchivos reservados de NTFS](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-fscc/b04c3bd0-79dc-4e58-b8ed-74f19fc2ea0a) · [Bloque II, tema 4, § 4.4.2](../../bloque-02-tecnologia-basica/tema-04.md#442-ntfs).
 
 ## Pregunta 75 · B
 
 La DACL contiene entradas de control de acceso que conceden o deniegan permisos sobre un objeto a usuarios o grupos. El sistema las usa al decidir si concede el acceso solicitado. [Microsoft Learn, ACL y DACL](https://learn.microsoft.com/en-us/windows/win32/secauthz/access-control-lists) · [Bloque II, tema 4, § 4.5](../../bloque-02-tecnologia-basica/tema-04.md#45-registro-usuarios-y-seguridad).
 
-## Pregunta 76 · B
+## Pregunta 76 · D
 
-`%USERPROFILE%` se expande en CMD a la ruta del perfil del usuario. A partir de esa ruta se pueden localizar sus directorios de uso habitual. [Microsoft Learn, variables de entorno de Windows](https://learn.microsoft.com/en-us/windows/deployment/usmt/usmt-recognized-environment-variables) · [Bloque II, tema 4, § 4.3](../../bloque-02-tecnologia-basica/tema-04.md#43-directorios-y-rutas-de-windows) · [Bloque II, tema 4, § 4.7](../../bloque-02-tecnologia-basica/tema-04.md#47-consola-cmd).
+Cuando persiste la presión de memoria en iOS o iPadOS, el sistema puede terminar aplicaciones para recuperar memoria. El informe jetsam registra las circunstancias de esa terminación. [Apple Developer, informes jetsam](https://developer.apple.com/documentation/xcode/identifying-high-memory-use-with-jetsam-event-reports) · [Bloque II, tema 4, § 7.3](../../bloque-02-tecnologia-basica/tema-04.md#73-ios-y-ipados).
 
 ## Pregunta 77 · B
 
-El superbloque contiene parámetros globales del sistema de archivos. Los inodos describen objetos individuales y las entradas de directorio relacionan nombres con ellos. [Documentación del núcleo Linux, superbloque ext4](https://docs.kernel.org/filesystems/ext4/super.html) · [Bloque II, tema 4, § 5.5](../../bloque-02-tecnologia-basica/tema-04.md#55-sistemas-de-archivos-unix-y-linux).
+El superbloque contiene parámetros globales del sistema de archivos. Los inodos describen objetos individuales y las entradas de directorio relacionan nombres con ellos. [Documentación del núcleo Linux, superbloque ext4](https://docs.kernel.org/filesystems/ext4/super.html) · [Bloque II, tema 4, § 5.5.2](../../bloque-02-tecnologia-basica/tema-04.md#552-familia-ext).
 
 ## Pregunta 78 · A
 
@@ -328,11 +328,11 @@ El objetivo `multi-user.target` representa el funcionamiento multiusuario sin re
 
 ## Pregunta 82 · D
 
-`grep -Fi ERROR registro.log` usa `-F` para buscar la cadena como texto literal y `-i` para ignorar la diferencia entre mayúsculas y minúsculas. [GNU, manual de grep](https://www.gnu.org/software/grep/manual/grep.html) · [Bloque II, tema 4, § 5.8](../../bloque-02-tecnologia-basica/tema-04.md#58-shell-y-comandos-unixlinux).
+`grep -Fi ERROR registro.log` usa `-F` para buscar la cadena como texto literal y `-i` para ignorar la diferencia entre mayúsculas y minúsculas. [GNU, manual de grep](https://www.gnu.org/software/grep/manual/grep.html) · [Bloque II, tema 4, § 5.8.2](../../bloque-02-tecnologia-basica/tema-04.md#582-texto-búsqueda-y-filtrado).
 
 ## Pregunta 83 · B
 
-El journaling registra operaciones previstas en un diario. Tras una interrupción, el sistema de archivos puede usar ese registro para recuperar una estructura coherente. [Bloque II, tema 4, § 3.2](../../bloque-02-tecnologia-basica/tema-04.md#32-asignación-espacio-libre-y-recuperación) · [Bloque II, tema 4, § 5.5](../../bloque-02-tecnologia-basica/tema-04.md#55-sistemas-de-archivos-unix-y-linux).
+El journaling registra operaciones previstas en un diario. Tras una interrupción, el sistema de archivos puede usar ese registro para recuperar una estructura coherente. [Bloque II, tema 4, § 3.2](../../bloque-02-tecnologia-basica/tema-04.md#32-asignación-espacio-libre-y-recuperación) · [Bloque II, tema 4, § 5.5.2](../../bloque-02-tecnologia-basica/tema-04.md#552-familia-ext).
 
 ## Pregunta 84 · D
 
@@ -344,7 +344,7 @@ A ejecuta de 0 a 2, B de 2 a 4 y A de 4 a 6. En su segundo turno, B necesita una
 
 ## Pregunta 86 · A
 
-`REG_MULTI_SZ` representa una lista de cadenas en un único valor del Registro. Se usa cuando un ajuste necesita guardar varios elementos de texto. [Microsoft Learn, tipos de valores del Registro](https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry-value-types) · [Bloque II, tema 4, § 4.5](../../bloque-02-tecnologia-basica/tema-04.md#45-registro-usuarios-y-seguridad).
+`pagefile.sys` respalda determinadas páginas modificadas y su capacidad contribuye al límite de memoria comprometida en Windows. [Microsoft Learn, archivo de paginación](https://learn.microsoft.com/en-us/windows/client-management/introduction-page-file) · [Bloque II, tema 4, § 4.2.2](../../bloque-02-tecnologia-basica/tema-04.md#422-creación-de-procesos-y-memoria-en-windows).
 
 ## Pregunta 87 · A
 
@@ -358,17 +358,17 @@ Si todas las solicitudes avanzan en el mismo orden, la cadena de espera siempre 
 
 Con el cifrado basado en archivos, los datos pueden estar protegidos por claves diferentes. Los datos protegidos por credenciales siguen inaccesibles hasta el desbloqueo del usuario. [Android Open Source Project, cifrado basado en archivos](https://source.android.com/docs/security/features/encryption/file-based) · [Bloque II, tema 4, § 7.2](../../bloque-02-tecnologia-basica/tema-04.md#72-android).
 
-## Pregunta 90 · B
+## Pregunta 90 · C
 
-`/etc` reúne archivos de configuración específicos del equipo. Incluye ajustes generales y configuraciones de servicios instalados. [Filesystem Hierarchy Standard, directorio etc](https://refspecs.linuxfoundation.org/FHS_3.0/fhs/ch03s07.html) · [Bloque II, tema 4, § 5.3](../../bloque-02-tecnologia-basica/tema-04.md#53-jerarquía-de-directorios) · [Bloque II, tema 4, § 5.4](../../bloque-02-tecnologia-basica/tema-04.md#54-archivos-de-configuración-fundamentales).
+Android clasifica los procesos según la importancia de sus componentes. Los procesos en caché pueden finalizarse para liberar memoria que necesitan aplicaciones activas. [Android Developers, procesos y ciclo de vida de aplicaciones](https://developer.android.com/guide/components/activities/process-lifecycle) · [Bloque II, tema 4, § 7.2](../../bloque-02-tecnologia-basica/tema-04.md#72-android).
 
 ## Pregunta 91 · C
 
-ext3 evolucionó a partir de ext2 añadiendo un diario de cambios. El diario facilita recuperar la consistencia del sistema de archivos tras una interrupción. [Linux Kernel, ext3](https://docs.kernel.org/filesystems/ext3.html) · [Bloque II, tema 4, § 5.5](../../bloque-02-tecnologia-basica/tema-04.md#55-sistemas-de-archivos-unix-y-linux).
+ext3 evolucionó a partir de ext2 añadiendo un diario de cambios. El diario facilita recuperar la consistencia del sistema de archivos tras una interrupción. [Linux Kernel, ext3](https://docs.kernel.org/filesystems/ext3.html) · [Bloque II, tema 4, § 5.5.2](../../bloque-02-tecnologia-basica/tema-04.md#552-familia-ext).
 
 ## Pregunta 92 · D
 
-El código principal `R` de `ps` aplica a tareas que se están ejecutando o que están listas para ejecutarse en una CPU disponible. [Manual de ps, códigos de estado](https://man7.org/linux/man-pages/man1/ps.1.html) · [Bloque II, tema 4, § 5.8](../../bloque-02-tecnologia-basica/tema-04.md#58-shell-y-comandos-unixlinux).
+El código principal `R` de `ps` aplica a tareas que se están ejecutando o que están listas para ejecutarse en una CPU disponible. [Manual de ps, códigos de estado](https://man7.org/linux/man-pages/man1/ps.1.html) · [Bloque II, tema 4, § 5.8.6](../../bloque-02-tecnologia-basica/tema-04.md#586-procesos-memoria-y-rendimiento).
 
 ## Pregunta 93 · C
 
@@ -384,19 +384,19 @@ Por defecto, Android asigna un UID Linux propio a cada aplicación. El núcleo u
 
 ## Pregunta 96 · B
 
-Los permisos efectivos de una entrada de usuario nominal están limitados por la máscara ACL. En este caso, la intersección conserva solo la lectura. [Bloque II, tema 4, § 5.7](../../bloque-02-tecnologia-basica/tema-04.md#57-usuarios-grupos-y-permisos).
+Los permisos efectivos de una entrada de usuario nominal están limitados por la máscara ACL. En este caso, la intersección conserva solo la lectura. [Bloque II, tema 4, § 5.7.3](../../bloque-02-tecnologia-basica/tema-04.md#573-permisos-especiales-umask-y-acl).
 
 ## Pregunta 97 · A
 
 `services.exe` ejecuta el Administrador de control de servicios. Este administra la configuración y las operaciones del ciclo de vida de los servicios de Windows. [Microsoft Learn, Administrador de control de servicios](https://learn.microsoft.com/en-us/windows/win32/services/service-control-manager) · [Bloque II, tema 4, § 4.2](../../bloque-02-tecnologia-basica/tema-04.md#42-arranque-procesos-y-servicios).
 
-## Pregunta 98 · C
+## Pregunta 98 · B
 
-Al dividir 16 400 entre 4096, el cociente es 4 y el resto es 16. El cociente identifica la página y el resto, el desplazamiento dentro de ella. [Bloque II, tema 4, § 2.4](../../bloque-02-tecnologia-basica/tema-04.md#24-gestión-de-memoria).
+Las tareas progresan en intervalos solapados porque el planificador alterna sus turnos. El núcleo ejecuta una tarea cada vez. [Bloque II, tema 4, § 2.3.1](../../bloque-02-tecnologia-basica/tema-04.md#231-concurrencia-y-comunicación-entre-procesos).
 
 ## Pregunta 99 · A
 
-`dir /a` muestra entradas con todos los atributos, incluidas las ocultas y las de sistema. Se pueden añadir atributos al modificador para seleccionar categorías concretas. [Microsoft Learn, dir](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/dir) · [Bloque II, tema 4, § 4.7](../../bloque-02-tecnologia-basica/tema-04.md#47-consola-cmd).
+`dir /a` muestra entradas con todos los atributos, incluidas las ocultas y las de sistema. Se pueden añadir atributos al modificador para seleccionar categorías concretas. [Microsoft Learn, dir](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/dir) · [Bloque II, tema 4, § 4.7.1](../../bloque-02-tecnologia-basica/tema-04.md#471-archivos-y-directorios).
 
 ## Pregunta 100 · D
 

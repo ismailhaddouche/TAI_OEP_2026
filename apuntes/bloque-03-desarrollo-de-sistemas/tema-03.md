@@ -20,6 +20,35 @@ El <u>lenguaje SQL</u> (Structured Query Language) es principalmente declarativo
 
 SQL trabaja habitualmente con multiconjuntos de filas: los duplicados pueden mantenerse, a diferencia de las relaciones matemáticas clásicas. No se garantiza el orden de las filas sin una ordenación explícita.
 
+#### 1.1.1. Consultas y operaciones en gestores NoSQL
+
+Los gestores NoSQL usan interfaces de consulta adaptadas a sus modelos. En [MongoDB, Redis y Cassandra](../bloque-02-tecnologia-basica/tema-05.md#5-sistemas-de-gestión-nosql) se almacenan, respectivamente, documentos, valores asociados a claves y filas organizadas por particiones.
+
+En **MongoDB**, el método `find()` recibe un filtro y una proyección. La ruta `"departamento.id"` selecciona un campo anidado. En el ejemplo se recupera solo el nombre de los empleados del departamento 10 y se excluye el identificador `_id`.
+
+```javascript
+db.empleados.find(
+    { "departamento.id": 10 },
+    { _id: 0, nombre: 1 }
+)
+```
+
+El operador `$elemMatch` exige que un único elemento de un array cumpla todas las condiciones. Por ejemplo, para filtrar un expediente con una revisión de tipo TEC y al menos ocho puntos, ambas condiciones deben cumplirse en la misma revisión. `updateOne()` modifica como máximo un documento que coincida con el filtro. Si no encuentra ninguno, la opción `{ upsert: true }` permite insertar uno. Con `$set`, el documento insertado incorpora las condiciones de igualdad del filtro y los valores de la actualización.
+
+`insertOne()` añade un documento y `deleteOne()` o `deleteMany()` eliminan uno o varios que cumplan un filtro. `createIndex()` permite crear un índice sobre los campos que se consultan con frecuencia.
+
+En **Redis**, `SET sesion:42 activa NX EX 60` asigna el valor y la caducidad solo si la clave está ausente. `EX` indica segundos y `PX` indica milisegundos. `TTL` consulta el tiempo restante y `EXPIRE` fija una caducidad en segundos a una clave que ya existe.
+
+| Tipo de valor de Redis | Comandos de acceso |
+| --- | --- |
+| Cadena | `SET` y `GET` escriben y recuperan el valor. |
+| Lista | `LPUSH` inserta al principio y `LRANGE` lee posiciones desde cero, con ambos extremos incluidos. |
+| Conjunto | `SADD` añade miembros y `SMEMBERS` devuelve todos sus miembros. |
+| Hash | `HSET` escribe un campo y `HGET` lo lee. |
+| Conjunto ordenado | `ZADD` añade un miembro o actualiza su puntuación y `ZRANGE` recupera miembros según el intervalo pedido. |
+
+En **Cassandra**, `PRIMARY KEY ((centro, equipo), instante)` declara en CQL una clave de partición compuesta por `centro` y `equipo`. La columna de agrupación `instante` ordena las filas dentro de cada partición. En **Neo4j**, Cypher consulta patrones de nodos y relaciones. SPARQL consulta grafos RDF.
+
 ### 1.2. ANSI SQL e ISO/IEC 9075
 
 ANSI (American National Standards Institute) adoptó el estándar SQL en 1986; posteriormente se publicó como norma internacional ISO. La familia ISO/IEC 9075 define el lenguaje SQL y sus distintas partes. La edición SQL:2023 incluye la parte 2, SQL/Foundation (ISO/IEC 9075-2:2023).
@@ -2334,3 +2363,8 @@ El diseño de consultas debe partir de la unidad que representa cada fila del re
 - [MySQL 8.4 — RENAME USER](https://dev.mysql.com/doc/refman/8.4/en/rename-user.html).
 - [Microsoft Learn: sp_add_job (Transact-SQL)](https://learn.microsoft.com/es-es/sql/relational-databases/system-stored-procedures/sp-add-job-transact-sql).
 - [Oracle Database 19c: Bulk SQL and Bulk Binding](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/bulk-sql-and-bulk-binding.html).
+- [MongoDB — Consultas mediante find](https://www.mongodb.com/docs/manual/reference/method/db.collection.find/).
+- [MongoDB — Actualización de un documento y opción upsert](https://www.mongodb.com/docs/manual/reference/method/db.collection.updateone/).
+- [MongoDB — Operador de consulta $elemMatch](https://www.mongodb.com/docs/manual/reference/operator/query/elemmatch/).
+- [Redis — Referencia de comandos](https://redis.io/docs/latest/commands/).
+- [Apache Cassandra — Definición de datos en CQL](https://cassandra.apache.org/doc/latest/cassandra/developing/cql/ddl.html).

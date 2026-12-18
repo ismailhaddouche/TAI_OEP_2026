@@ -25,12 +25,12 @@
 - c) Cada proceso trabaja con una copia privada y el resultado es independiente del orden.
 - d) El sistema sustituye una página de memoria por otra.
 
-**4.** Para diagnosticar la conectividad de un equipo Windows, se necesita ver la configuración IP detallada de sus adaptadores. Indique el comando adecuado.
+**4.** Una aplicación de Windows necesita iniciar otro ejecutable como un proceso independiente. ¿Qué función de Win32 crea el nuevo proceso y su hilo principal?
 
-- a) `ipconfig /flushdns`.
-- b) `hostname`.
-- c) `net use`.
-- d) `ipconfig /all`.
+- a) `OpenProcess`.
+- b) `CreateThread`.
+- c) `CreateProcess`.
+- d) `GetCurrentProcessId`.
 
 **5.** Tres procesos A, B y C llegan simultáneamente y requieren 6, 2 y 4 unidades de CPU. Si FCFS los atiende en ese orden sin sobrecarga, ¿cuál es su espera media?
 
@@ -46,7 +46,7 @@
 - c) `MEMORY.DMP`.
 - d) `pagefile.sys`.
 
-**7.** Desde una consola de PowerShell se quiere guardar en una variable el número de objetos de una colección, sin contar las líneas de la tabla que se muestra en pantalla. ¿Qué cmdlet proporciona ese recuento en su propiedad `Count`?
+**7.** En PowerShell se envía por la tubería una colección de objetos para contar sus elementos. ¿Qué cmdlet proporciona ese recuento en su propiedad `Count`?
 
 - a) `Select-Object`.
 - b) `Measure-Object`.
@@ -58,7 +58,7 @@
 - a) FAT32.
 - b) ext2.
 - c) exFAT.
-- d) NTFS en cualquier configuración.
+- d) NTFS.
 
 **9.** Un segmento tiene dirección base 8000 y longitud de 600 bytes. Si los desplazamientos válidos empiezan en cero, ¿qué ocurre al intentar acceder al desplazamiento 600?
 
@@ -144,7 +144,7 @@
 - c) `El PID del padre`.
 - d) `−1`.
 
-**21.** En un directorio escribible por varios usuarios se quiere restringir quién puede borrar o renombrar las entradas. Indique el bit especial adecuado.
+**21.** En Unix/Linux, en un directorio escribible por varios usuarios se quiere restringir quién puede borrar o renombrar las entradas. Indique el bit especial adecuado.
 
 - a) Sticky bit.
 - b) Bit de lectura del propietario.
@@ -219,7 +219,7 @@
 - a) `classes.dex`.
 - b) `AndroidManifest.xml`.
 - c) `resources.arsc`.
-- d) `lib/ como archivo único`.
+- d) `classes2.dex`.
 
 **32.** En NRU, ¿qué clase de página se prefiere sustituir si están presentes todas las clases?
 
@@ -249,7 +249,7 @@
 - c) 8192 bytes.
 - d) 3288 bytes.
 
-**36.** Un proceso ya ha terminado y su padre todavía no ha recogido su estado de salida. Seleccione el código de estado principal que mostraría `ps`.
+**36.** En Linux, un proceso ya ha terminado y su padre todavía no ha recogido su estado de salida. Seleccione el código de estado principal que mostraría `ps`.
 
 - a) `Z`.
 - b) `D`.
@@ -322,7 +322,7 @@
 **46.** ¿Qué componente ejecuta habitualmente código DEX en versiones modernas de Android?
 
 - a) XNU.
-- b) Dalvik como entorno actual obligatorio.
+- b) Dalvik.
 - c) ART.
 - d) Binder.
 
@@ -375,12 +375,12 @@
 - c) `atime`.
 - d) `btime`.
 
-**54.** ¿Qué archivo contiene la identificación específica de Red Hat Enterprise Linux y distribuciones compatibles?
+**54.** En macOS se necesita consultar la presión de memoria, la cantidad de memoria comprimida y el espacio de intercambio utilizado. ¿Qué herramienta reúne esos indicadores?
 
-- a) `/etc/redhat-release`.
-- b) `/proc/version`.
-- c) `/etc/resolv.conf`.
-- d) `/etc/fstab`.
+- a) Utilidad de Discos.
+- b) Monitor de Actividad.
+- c) Información del Sistema.
+- d) Consola.
 
 **55.** En el modelo clásico, el PCB mantiene información de control sobre cada proceso. Señale cuál se conserva en ese bloque.
 
@@ -529,12 +529,12 @@
 - c) SACL.
 - d) BCD.
 
-**76.** ¿Qué variable de entorno de CMD identifica el directorio del perfil del usuario?
+**76.** Tras el cierre de una aplicación de iOS, el sistema genera un informe jetsam. ¿Qué situación explica ese informe?
 
-- a) `%SystemDrive%`.
-- b) `%USERPROFILE%`.
-- c) `%PATH%`.
-- d) `%SystemRoot%`.
+- a) El sistema rechazó el ejecutable al comprobar su firma.
+- b) La aplicación falló al atender una excepción de entrada/salida.
+- c) El sistema interrumpió la aplicación al perderse su conexión de red.
+- d) El sistema terminó la aplicación para recuperar memoria.
 
 **77.** ¿Qué estructura guarda información global de un sistema de archivos de la familia ext, como su tamaño y el tamaño de bloque?
 
@@ -599,12 +599,12 @@
 - c) En t=5.
 - d) En t=7.
 
-**86.** ¿Qué tipo de valor del Registro contiene una secuencia de cadenas?
+**86.** ¿Qué archivo puede utilizar Windows para respaldar páginas modificadas y ampliar el límite de memoria comprometida del sistema?
 
-- a) `REG_MULTI_SZ`.
-- b) `REG_SZ`.
-- c) `REG_QWORD`.
-- d) `REG_DWORD`.
+- a) `pagefile.sys`.
+- b) `hiberfil.sys`.
+- c) `MEMORY.DMP`.
+- d) `BCD`.
 
 **87.** Hay memoria libre repartida en huecos separados entre regiones ocupadas. Indique cómo se denomina esta clase de fragmentación.
 
@@ -627,12 +627,12 @@
 - c) Que ciertos datos permanezcan inaccesibles hasta que el usuario desbloquee el dispositivo.
 - d) Que las aplicaciones compartan la misma clave para acceder a la memoria privada.
 
-**90.** ¿Qué directorio Linux contiene habitualmente la configuración específica del equipo?
+**90.** Android necesita liberar memoria para una aplicación activa. ¿Qué proceso es, en condiciones normales, el primer candidato de los siguientes a ser finalizado?
 
-- a) `/home`.
-- b) `/etc`.
-- c) `/proc`.
-- d) `/dev`.
+- a) El que ejecuta la actividad que recibe la interacción del usuario.
+- b) El que mantiene un servicio de primer plano activo.
+- c) El que permanece en caché sin componentes activos.
+- d) El que aloja una actividad visible que no recibe la interacción.
 
 **91.** ¿Qué sistema incorporó journaling a la familia ext respecto de ext2?
 
@@ -641,7 +641,7 @@
 - c) ext3.
 - d) UFS.
 
-**92.** ¿Qué código principal de ps representa tanto una tarea en ejecución como una lista para ejecutar?
+**92.** En Linux, ¿qué código principal de `ps` representa tanto una tarea en ejecución como una lista para ejecutar?
 
 - a) `S`.
 - b) `D`.
@@ -683,12 +683,12 @@
 - c) `winlogon.exe`.
 - d) `explorer.exe`.
 
-**98.** Con páginas de 4096 bytes, ¿qué número de página y desplazamiento corresponden a la dirección virtual decimal 16400?
+**98.** Un procesador con un solo núcleo alterna dos tareas mediante cambios de contexto. Ambas progresan antes de que termine la otra. ¿Qué describe ese comportamiento?
 
-- a) 16 y 4.
-- b) 3 y 16.
-- c) 4 y 16.
-- d) 4 y 400.
+- a) Procesamiento secuencial de tareas completas.
+- b) Concurrencia por alternancia de tareas.
+- c) Multiprocesamiento simétrico.
+- d) Ejecución paralela en varios núcleos.
 
 **99.** ¿Qué comando CMD muestra también los archivos ocultos de un directorio?
 
@@ -708,10 +708,10 @@
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | C | 26 | B | 51 | B | 76 | B |
+| 1 | C | 26 | B | 51 | B | 76 | D |
 | 2 | A | 27 | D | 52 | D | 77 | B |
 | 3 | A | 28 | D | 53 | A | 78 | A |
-| 4 | D | 29 | C | 54 | A | 79 | A |
+| 4 | C | 29 | C | 54 | B | 79 | A |
 | 5 | C | 30 | C | 55 | B | 80 | C |
 | 6 | A | 31 | B | 56 | C | 81 | D |
 | 7 | B | 32 | C | 57 | D | 82 | D |
@@ -722,7 +722,7 @@
 | 12 | A | 37 | C | 62 | C | 87 | A |
 | 13 | B | 38 | B | 63 | C | 88 | A |
 | 14 | B | 39 | D | 64 | D | 89 | C |
-| 15 | C | 40 | D | 65 | C | 90 | B |
+| 15 | C | 40 | D | 65 | C | 90 | C |
 | 16 | B | 41 | C | 66 | C | 91 | C |
 | 17 | B | 42 | B | 67 | C | 92 | D |
 | 18 | A | 43 | D | 68 | A | 93 | C |
@@ -730,6 +730,6 @@
 | 20 | B | 45 | D | 70 | C | 95 | D |
 | 21 | A | 46 | C | 71 | A | 96 | B |
 | 22 | D | 47 | B | 72 | A | 97 | A |
-| 23 | C | 48 | C | 73 | A | 98 | C |
+| 23 | C | 48 | C | 73 | A | 98 | B |
 | 24 | B | 49 | C | 74 | D | 99 | A |
 | 25 | D | 50 | B | 75 | B | 100 | D |

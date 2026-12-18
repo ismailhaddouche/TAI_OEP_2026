@@ -3,41 +3,41 @@
   "title": "Sistemas gestores de bases de datos",
   "pages": [
     {
-      "subtitle": "Relacional, arquitectura e integridad",
+      "subtitle": "Arquitectura, integridad y transacciones",
       "cards": [
         {
-          "title": "Tres niveles",
+          "title": "Arquitectura y acceso",
           "lines": [
-            "**Externo**: vistas; **conceptual**: esquema lógico global; **interno**: almacenamiento físico.",
-            "**Independencia física**: cambiar índices sin cambiar esquema lógico. La lógica protege vistas frente a cambios conceptuales compatibles.",
-            "El SGBD gestiona seguridad, integridad, concurrencia y recuperación.",
-            "**Relacionales**: Oracle, SQL Server, MySQL, PostgreSQL, SQLite. JDBC/ODBC: interfaces de conexión."
+            "**Externo**: vistas. **Conceptual**: esquema lógico global. **Interno**: almacenamiento físico.",
+            "**Independencia física**: cambiar índices manteniendo el esquema. La lógica permite conservar vistas ante cambios del esquema.",
+            "**SQLite**: embebido. **Cliente-servidor**: la conexión es el canal y la sesión mantiene el contexto de la cuenta.",
+            "**Oracle 19c**: la instancia reúne memoria **SGA** y procesos como **DBW** (datos) y **LGWR** (registro redo)."
           ]
         },
         {
-          "title": "Consulta y persistencia",
+          "title": "Componentes e índices",
           "lines": [
-            "Analizador valida; optimizador elige un plan; ejecutor aplica operadores.",
-            "Almacenamiento y búfer gestionan páginas; catálogo conserva metadatos.",
-            "Índice B+ favorece rangos; hash, igualdad. El índice tiene coste en escrituras.",
-            "**Árbol LSM**: escrituras por niveles y compactación; **Bloom**: descarta ausencias con posibles falsos positivos, no falsos negativos en uso ordinario."
+            "**Analizador** valida. **Optimizador** elige el plan. **Ejecutor** lo aplica.",
+            "**SQLite 3.50** ejecuta con **VDBE**. **PostgreSQL 17** cataloga relaciones en **pg_class**.",
+            "**B+**: rangos. **Hash**: igualdad. Mantener índices añade trabajo a las escrituras.",
+            "**LSM**: Memtable, SSTables y compactación. **Bloom** descarta ausencias y admite falsos positivos."
           ]
         },
         {
-          "title": "Relación y restricciones",
+          "title": "Garantías relacionales",
           "lines": [
-            "Fila/tupla; columna/atributo; grado = atributos; cardinalidad = tuplas.",
-            "**Candidata**: superclave mínima; **primaria**: candidata elegida; **foránea**: referencia con integridad.",
-            "**Vista ordinaria**: consulta guardada. Materializada: conserva resultado según su refresco.",
-            "**MySQL**: InnoDB admite transacciones y FK; MyISAM no ofrece esas garantías. PostgreSQL: objeto-relacional."
+            "**Primaria**: identifica filas. **Foránea**: valida referencias. **CHECK**: limita valores admitidos.",
+            "**Vista**: consulta guardada. **Materializada**: resultado almacenado que se refresca.",
+            "**MySQL 8.4**: InnoDB admite transacciones, claves foráneas y bloqueos por filas. MyISAM bloquea tablas.",
+            "**MariaDB 11.4** incluye Aria. **H2 2.5** usa MVStore."
           ]
         },
         {
-          "title": "Transacciones y registro",
+          "title": "Transacciones y recuperación",
           "lines": [
-            "**ACID**: atomicidad, consistencia, aislamiento, durabilidad. La transferencia <u>no puede quedar aplicada a medias</u>.",
+            "**ACID**: atomicidad, consistencia, aislamiento y durabilidad.",
             "**WAL**: el registro se asegura antes de persistir las páginas afectadas.",
-            "Redo reaplica; undo deshace cuando lo exige el mecanismo de recuperación."
+            "**Redo** reaplica. **Undo** deshace cuando procede. El **checkpoint** acota el trabajo de recuperación."
           ]
         },
         {
@@ -59,56 +59,55 @@
       ]
     },
     {
-      "subtitle": "Objetos, NoSQL y distribución",
+      "subtitle": "Objetos, NoSQL y operación distribuida",
       "cards": [
         {
-          "title": "Objetos y mapeo",
+          "title": "Objetos y modelos relacionales",
           "lines": [
-            "**SGBD de objetos**: identidad, clases, persistencia, relaciones y navegación.",
-            "**Objeto-relacional**: conserva base relacional y amplía tipos/capacidades.",
-            "**ORM** traduce entre objetos y tablas; no convierte el motor en orientado a objetos."
+            "**ObjectDB 2.9** y **GemStone/S 3.7** persisten objetos con identidad propia (OID) y referencias.",
+            "**PostgreSQL y Oracle**: gestores con extensiones objeto-relacionales.",
+            "**ORM**: traduce entre objetos y tablas desde la aplicación."
           ]
         },
         {
           "title": "Clave-valor y documentos",
           "lines": [
-            "**Redis**: clave → valor o estructura; TTL indica el tiempo restante; SET admite EX para fijar caducidad.",
-            "**MongoDB**: documentos BSON; admite campos anidados y consultas sobre ellos.",
-            "Documento flexible no significa ausencia de validación."
+            "**Redis 8.0**: estructuras en memoria con TTL. **RDB** guarda instantáneas y **AOF** registra escrituras.",
+            "**MongoDB 8.0**: BSON, motor **WiredTiger** y validación de esquema.",
+            "MongoDB garantiza escrituras atómicas en un documento. Admite transacciones multidocumento en configuraciones compatibles."
           ]
         },
         {
           "title": "Columnas anchas y grafos",
           "lines": [
-            "Cassandra usa la clave de partición para agrupar filas y las columnas de clustering para ordenarlas dentro de la partición.",
-            "Columnas anchas no son almacenamiento columnar analítico.",
-            "**Neo4j**: nodos, relaciones y propiedades.",
-            "**HBase**: columnas anchas; **RDF**: triples sujeto–predicado–objeto; SPARQL consulta grafos RDF."
+            "**Cassandra 5.0**: la clave de partición ubica las filas. Las columnas de agrupación ordenan cada partición.",
+            "**HBase**: familias de columnas y versiones de celda por marca temporal.",
+            "**Neo4j 5.26 LTS** consulta con Cypher. **RDF** representa triples consultables con SPARQL."
           ]
         },
         {
-          "title": "Partición y replicación",
+          "title": "Distribución y disponibilidad",
           "lines": [
-            "Partición reparte subconjuntos; replicación mantiene varias copias. Se pueden combinar.",
-            "Líder-seguidores centraliza escrituras en el líder; varios líderes exigen resolver conflictos.",
-            "Replicar <u>no sustituye una copia recuperable</u>."
+            "**Partición**: reparte subconjuntos. **Replicación**: mantiene copias.",
+            "**Síncrona**: espera confirmaciones. **Asíncrona**: una réplica puede ir retrasada.",
+            "**Failover**: una réplica asume el servicio. **2PC** coordina la confirmación entre nodos.",
+            "**mongos** dirige consultas a fragmentos. **Redis Sentinel** coordina el failover."
           ]
         },
         {
-          "title": "CAP y cuórum",
+          "title": "Consistencia distribuida",
           "lines": [
-            "Ante partición de red, no se puede garantizar simultáneamente consistencia fuerte y disponibilidad según CAP.",
-            "**Consistencia eventual**: sin nuevas escrituras, las réplicas convergen con el tiempo.",
-            "**Cuórums**: R + W > N cruza lectura y escritura; 2W > N cruza escrituras. El solapamiento por sí solo no garantiza linealizabilidad.",
-            "**BASE**: disponibilidad básica, estado blando y consistencia eventual. Escalar horizontalmente: añadir nodos; **verticalmente**: ampliar recursos."
+            "**CAP**: ante una partición de red, consistencia y disponibilidad simultáneas son incompatibles.",
+            "**BASE**: disponibilidad básica, estado blando y consistencia eventual.",
+            "**Cuórum**: R + W > N solapa lectura y escritura. 2W > N solapa dos escrituras."
           ]
         },
         {
-          "title": "Elegir según el problema",
+          "title": "Seguridad y operación",
           "lines": [
-            "**Relacional**: restricciones, transacciones y consultas cruzadas. Documental: datos agregados con estructura variable.",
-            "**Grafo**: relaciones y recorridos. Clave-valor: accesos directos.",
-            "2PC coordina confirmación distribuida; <u>no es una política de backup</u>."
+            "**Roles** agrupan privilegios. **Auditoría** registra operaciones. **TLS** protege la conexión.",
+            "**pg_stat_activity** muestra actividad actual. **Query Store** guarda planes y estadísticas de SQL Server 2022.",
+            "La **copia** conserva estados recuperables. Una restauración de prueba comprueba que puede utilizarse."
           ]
         }
       ]

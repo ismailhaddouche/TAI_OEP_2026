@@ -16,7 +16,7 @@
         {
           "title": "Proceso, hilo y estados",
           "lines": [
-            "Hilos de un proceso comparten memoria y archivos, no pila ni registros.",
+            "Cada proceso tiene su espacio de direcciones. Sus hilos lo comparten y cada uno conserva pila y registros.",
             "Listo espera CPU; bloqueado espera un evento. Finalizar E/S <u>no implica ejecutar inmediatamente</u>.",
             "Un cambio de contexto guarda y restaura el estado."
           ]
@@ -32,6 +32,7 @@
         {
           "title": "IPC e interbloqueo",
           "lines": [
+            "La **concurrencia** permite alternar tareas en un núcleo. El **paralelismo** implica ejecución simultánea.",
             "Tuberías, colas, sockets y memoria compartida permiten **IPC**. Mutex da acceso exclusivo y semáforo controla permisos.",
             "**Coffman** reúne exclusión mutua, retención y espera, ausencia de expropiación y espera circular.",
             "En el **interbloqueo** las tareas se bloquean entre sí. En la **inanición** una espera mientras otras progresan."
@@ -43,7 +44,7 @@
             "Páginas y marcos de tamaño fijo. Tabla traduce; TLB guarda traducciones.",
             "Fallo de página <u>no equivale a fallo de TLB</u>. FIFO expulsa la más antigua; LRU, la menos recientemente usada.",
             "**Paginación**: posible fragmentación interna; **segmentación variable**: externa.",
-            "**Thrashing**: exceso de fallos de página; **working set**: páginas activas. Paginación bajo demanda carga páginas cuando se necesitan."
+            "La **paginación bajo demanda** carga páginas cuando se necesitan. El exceso de fallos y transferencias provoca **thrashing**."
           ]
         },
         {
@@ -57,31 +58,32 @@
       ]
     },
     {
-      "subtitle": "Windows, Unix/Linux y móviles",
+      "subtitle": "Windows, Unix/Linux, macOS y móviles",
       "cards": [
         {
-          "title": "Windows",
+          "title": "Procesos y memoria en Windows",
           "lines": [
-            "**NTFS**: ACL, journaling y compresión. exFAT favorece intercambio. El Registro de Windows guarda configuración.",
-            "En Windows x64, System32 contiene binarios nativos; SysWOW64, componentes de [[32 bits]].",
-            "Los servicios los administra el SCM.",
-            "**FAT32**: archivo máximo [[4 GiB]]−1 byte. NTFS: archivos grandes y permisos. HKLM: configuración del equipo; **HKCU**: usuario."
+            "**CreateProcess** crea un proceso y su hilo principal. Windows planifica hilos por prioridad.",
+            "**Ready** espera CPU. **Standby** ya ha sido elegido para el próximo turno de un procesador.",
+            "**pagefile.sys** respalda páginas y amplía el límite de memoria comprometida. **hiberfil.sys** guarda el estado para hibernar.",
+            "**SCM** gestiona los servicios de Windows."
           ]
         },
         {
-          "title": "Consolas y administración",
+          "title": "Archivos y administración de Windows",
           "lines": [
-            "**CMD** trabaja principalmente con texto; PowerShell canaliza objetos entre cmdlets.",
-            "**Get-Process**: procesos; **Get-Service**: servicios; **Get-ChildItem**: archivos y directorios.",
-            "UAC facilita elevar privilegios, <u>no sustituye las ACL de NTFS</u>."
+            "**NTFS** admite ACL, journaling y compresión. **FAT32** limita cada archivo a [[4 GiB]]−1 byte. exFAT facilita el intercambio.",
+            "En Windows x64, System32 aloja binarios nativos y SysWOW64 aloja componentes de [[32 bits]].",
+            "**HKLM** guarda ajustes del equipo y **HKCU** los del usuario. UAC permite solicitar elevación.",
+            "**CMD** canaliza texto y PowerShell canaliza objetos. Get-Process consulta procesos y Get-Service, servicios."
           ]
         },
         {
           "title": "Unix y Linux",
           "lines": [
-            "Kernel, shell y utilidades son capas distintas; Linux usa un núcleo monolítico modular.",
-            "**UEFI/BIOS** → cargador → kernel y entorno inicial → proceso PID 1 (p. ej., systemd).",
-            "systemctl gestiona unidades; journalctl consulta registros."
+            "Linux usa un núcleo monolítico modular. El proceso **PID 1** arranca los servicios (p. ej., systemd).",
+            "**fork()** crea un hijo. **execve()** sustituye el programa y conserva el PID.",
+            "**wait()** o **waitpid()** recogen el estado de salida. Linux usa swap como respaldo de memoria."
           ]
         },
         {
@@ -96,17 +98,20 @@
         {
           "title": "Herramientas Linux",
           "lines": [
-            "**ps/top**: procesos; **df**: uso por sistema de archivos; **du**: espacio ocupado por archivos y directorios.",
+            "**ps** y top muestran procesos. En ps, R indica ejecución o listo y Z indica zombi.",
+            "**df** muestra uso por sistema de archivos y **du** el espacio ocupado por archivos y directorios.",
             "**lsblk**: dispositivos de bloque; **mount**: montar; **chown**: propietario; chmod: modo.",
             "Una tubería conecta salida y entrada estándar; > trunca y >> añade.",
-            "**grep**: filtra texto; **find**: localiza; **kill**: envía señal; sudo: ejecuta con privilegios autorizados. APT/dpkg y DNF/RPM gestionan paquetes."
+            "**grep** filtra texto, find localiza archivos y **kill** envía señales.",
+            "**systemctl** gestiona unidades y journalctl consulta registros. APT/dpkg y DNF/RPM gestionan paquetes."
           ]
         },
         {
-          "title": "Móviles",
+          "title": "macOS y sistemas móviles",
           "lines": [
-            "**Android**: núcleo Linux y runtime ART; aísla apps y controla permisos.",
-            "**iOS/iPadOS**: núcleo XNU y APFS; sandbox, permisos y firma de código.",
+            "En **macOS**, Monitor de Actividad muestra presión de memoria, compresión e intercambio.",
+            "**Android** usa Linux y ART, aísla las apps y puede liberar memoria terminando procesos en caché.",
+            "**iOS/iPadOS** usa XNU y APFS. Un informe **jetsam** registra la terminación de una app por presión de memoria.",
             "**MDM** administra dispositivos y políticas."
           ]
         }
