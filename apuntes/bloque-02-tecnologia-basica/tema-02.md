@@ -51,7 +51,7 @@ Una <u>interfaz de conexión</u> define cómo se enlazan dos equipos o component
 | Conexión inalámbrica | Bluetooth conecta periféricos cercanos, como ratones o auriculares. Wi-Fi conecta equipos como impresoras a una red local inalámbrica. |
 | Puertos históricos | RS-232 es una interfaz serie utilizada en terminales y equipos industriales. El puerto paralelo LPT se usaba sobre todo para impresoras y PS/2 para teclados y ratones. |
 
-La generación de una interfaz influye en la velocidad y las funciones disponibles. HDMI 1.4, 2.0 y 2.1, y DisplayPort 1.2, 1.4 y 2.1 identifican versiones de interfaces audiovisuales. Las velocidades se desarrollan en [2.3](#23-thunderbolt-y-firewire) y [7.4](#74-interfaces-de-vídeo).
+La generación de una interfaz influye en la velocidad y las funciones disponibles. HDMI 1.4, 2.0 y 2.1, y DisplayPort 1.2, 1.4 y 2.1 identifican versiones de interfaces audiovisuales. Las velocidades se desarrollan en [2.3](#23-thunderbolt-y-firewire) y [8.4](#84-interfaces-de-vídeo).
 
 La <u>conexión en caliente</u> (hot plug) permite conectar o desconectar un dispositivo sin apagar el equipo cuando la interfaz, el dispositivo y el sistema lo admiten. Una desconexión durante una transferencia puede interrumpirla y causar pérdida de datos.
 
@@ -70,7 +70,7 @@ Un <u>conector</u> es la pieza física que permite acoplar un cable o un módulo
 | Puertos históricos | PS/2 utiliza mini-DIN de 6 contactos. Son habituales el DE-9 para RS-232 en PC, el DB-25 en el puerto paralelo del PC y el Centronics de 36 contactos en la impresora. |
 | Lightning | Conector reversible propietario de Apple para datos y carga, con una forma distinta de USB Type-C. Apple adoptó USB Type-C en el iPhone 15. |
 
-Las formas de los conectores de vídeo se ilustran en [7.4](#74-interfaces-de-vídeo).
+Las formas de los conectores de vídeo se ilustran en [8.4](#84-interfaces-de-vídeo).
 
 #### 2.1.3. Protocolos de comunicación
 
@@ -82,7 +82,7 @@ Un <u>protocolo</u> establece el formato, el orden y el significado de los mensa
 | Supervisión en red | SNMP (Simple Network Management Protocol) consulta y notifica estados, contadores y alertas de dispositivos como impresoras. |
 | Acceso a SSD | NVMe (Non-Volatile Memory Express) define cómo el equipo envía órdenes a la unidad. En un PC se usa habitualmente sobre PCIe. |
 
-El uso de estos protocolos se desarrolla en [4.5. Impresión local y en red](#45-impresión-local-y-en-red) y [5.5. Interfaces y protocolos de almacenamiento](#55-interfaces-y-protocolos-de-almacenamiento).
+El uso de estos protocolos se desarrolla en [4.5. Impresión local y en red](#45-impresión-local-y-en-red) y [6.5. Interfaces y protocolos de almacenamiento](#65-interfaces-y-protocolos-de-almacenamiento).
 
 ### 2.2. USB
 
@@ -97,6 +97,8 @@ El uso de estos protocolos se desarrolla en [4.5. Impresión local y en red](#45
 | USB Mini-B y Micro-B | Formatos reducidos de generaciones anteriores. Se usaban en dispositivos portátiles. |
 | USB Type-C | Compacto y reversible. Se usa en ordenadores y periféricos. |
 
+Las vistas frontales permiten reconocer por el contorno de cada puerto qué clavija encaja y cómo orientarla.
+
 ![Siluetas frontales de conectores USB-A, USB-B, USB-C y Micro-USB B para distinguir su forma física.](../../recursos/imagenes/conectores-usb-formas.svg)
 
 USB Type-C identifica la forma del conector. USB 2.0, USB 3.2 y USB4 identifican especificaciones del enlace. La velocidad de datos, la potencia y la salida de vídeo dependen de la compatibilidad del puerto, el cable y el dispositivo. Por ejemplo, un cable USB Type-C limitado a USB 2.0 restringe la transferencia a los modos de esa especificación aunque ambos equipos admitan USB4. Para conectar un monitor mediante DisplayPort Alt Mode, el puerto de salida y el cable deben admitir ese modo. La longitud admisible del cable depende de la velocidad y de sus características eléctricas.
@@ -104,6 +106,8 @@ USB Type-C identifica la forma del conector. USB 2.0, USB 3.2 y USB4 identifican
 #### 2.2.2. Topología, enumeración y clases
 
 USB se organiza en estrella jerárquica. El equipo anfitrión (host) controla la comunicación con los periféricos a través del concentrador raíz y, si los hay, de concentradores intermedios.
+
+En el esquema, el teclado y la unidad de almacenamiento se conectan al concentrador raíz, mientras que el ratón y el escáner se conectan a través de un concentrador externo.
 
 **Topología USB en estrella jerárquica**
 
@@ -157,7 +161,7 @@ La clase <u>HID</u> (Human Interface Device) de USB define cómo intercambian da
 
 Un dispositivo compuesto puede presentar varias interfaces de clases distintas.
 
-Los modos de transporte de órdenes de la clase Mass Storage se explican con el almacenamiento en [5.5](#55-interfaces-y-protocolos-de-almacenamiento).
+Los modos de transporte de órdenes de la clase Mass Storage se explican con el almacenamiento en [6.5](#65-interfaces-y-protocolos-de-almacenamiento).
 
 #### 2.2.3. Generaciones y velocidades
 
@@ -471,9 +475,93 @@ IPP Everywhere: impresión interoperable sin drivers específicos. Descubrimient
 
 Windows: servicio de cola de impresión. Unix/Linux: CUPS (Common UNIX Printing System), basado en IPP. Administración: permisos, colas, atascos, errores, consumibles y protección de trabajos.
 
-## 5. Elementos de almacenamiento
+## 5. Elementos de digitalización
 
-### 5.1. Conceptos y clasificación
+### 5.1. Escáneres y captura de documentos
+
+<u>Escáner</u>: convierte información física en imagen digital mediante iluminación, sensor y conversión analógico-digital.
+
+Captura: iluminación y óptica → sensor CCD/CIS → conversión analógico-digital → procesamiento (orientación y contraste) → imagen TIFF/PNG/JPEG o documento PDF. OCR opcional: texto reconocido o capa de texto.
+
+| Tipo | Características |
+| --- | --- |
+| Plano | Original situado sobre una superficie de cristal. |
+| De alimentación de hojas | Transporta automáticamente documentos a través del mecanismo de captura. |
+| De mano o portátil | Captura mediante desplazamiento del dispositivo o del documento. |
+| De tambor | Tecnología especializada de alta calidad basada en un tambor giratorio. |
+| De película | Diseñado para negativos y transparencias. |
+| Multifunción | Integra escaneado, impresión y, según modelo, otras funciones. |
+
+ADF (Automatic Document Feeder): alimentador automático para lotes. Dúplex: ambas caras por inversión o sensores separados.
+
+![Corte esquemático de un escáner plano con original, cristal, iluminación, trayectoria óptica, sensor, conversión ADC y carro móvil.](../../recursos/imagenes/escaner-plano-captura.svg)
+
+Escáner cenital o planetario: captura superior de libros y originales frágiles, sin alimentador; puede incorporar cuna y cristal con control de presión.
+
+### 5.2. Sensores y parámetros de digitalización
+
+| Sensor | Características |
+| --- | --- |
+| CCD (Charge-Coupled Device) | Convierte la luz en carga eléctrica y utiliza una cadena de lectura; en escáneres suele asociarse a un sistema óptico. |
+| CIS (Contact Image Sensor) | Sensor próximo al original, con óptica e iluminación compactas. |
+| CMOS | Sensor semiconductor de captura utilizado ampliamente en cámaras y otros dispositivos de imagen. |
+
+| Parámetro | Significado |
+| --- | --- |
+| Resolución óptica | Muestras físicas capturadas por pulgada; determina el detalle real de captura. |
+| Resolución interpolada | Aumento mediante cálculo de muestras; no recupera detalle óptico no capturado. |
+| Profundidad de bits | Número de bits utilizados para representar cada muestra o canal. |
+| Velocidad de captura | Páginas o imágenes por minuto, según modo y condiciones. |
+| Rango dinámico | Diferencias de luminosidad que el dispositivo puede registrar. |
+
+DPI: resolución de captura; PPI: densidad de píxeles. Resolución según tamaño, detalle y finalidad.
+
+| Modo de captura | Profundidad habitual | Valores representables |
+| --- | --- | --- |
+| Bitonal | 1 bit por píxel | Dos niveles (blanco y negro). |
+| Escala de grises | 8 bits por píxel | 256 niveles de gris. |
+| RGB (color) | 24 bits por píxel | 16 777 216 combinaciones. |
+
+Tamaño ideal (B) = ancho × alto (píxeles) × bits/píxel / 8. Ejemplo: 8 × 10 pulgadas a 300 ppp → 2 400 × 3 000 píxeles; RGB 24 bits: 21 600 000 B (21,6 MB); grises 8 bits: 7 200 000 B (7,2 MB), sin metadatos ni relleno. Duplicar ppp en ambos ejes cuadruplica píxeles y tamaño a igual profundidad.
+
+### 5.3. Formatos, tratamiento y reconocimiento
+
+TIFF (según compresión) y PNG: sin pérdidas; JPEG: fotografía; PDF: documentos paginados; PDF/A: conservación.
+
+Tratamiento: recorte, rotación, corrección de inclinación, ruido y contraste. Formato y compresión según calidad necesaria.
+
+OCR (Optical Character Recognition): caracteres → texto procesable o capa textual. ICR (Intelligent Character Recognition): ciertas escrituras manuscritas. OMR (Optical Mark Recognition): marcas en formularios. Requieren comprobar posibles errores.
+
+Digitalizar un documento no basta para que la imagen obtenida tenga la condición de copia auténtica administrativa.
+
+### 5.4. Conectividad y administración de escáneres
+
+| Interfaz o arquitectura | Función |
+| --- | --- |
+| TWAIN | Estándar de comunicación entre aplicaciones y dispositivos de adquisición de imágenes. |
+| WIA (Windows Image Acquisition) | Arquitectura de adquisición de imágenes de Windows. |
+| ISIS (Image and Scanner Interface Specification) | Interfaz para adquisición de imágenes, utilizada en digitalización documental. |
+| SANE (Scanner Access Now Easy) | Interfaz de acceso a dispositivos de digitalización en sistemas Unix y compatibles. |
+| Escaneado en red | Adquisición a través de servicios y protocolos compatibles, como eSCL. |
+
+Administración: detección, drivers, perfiles, resolución, formato, destino y calidad. En multifunción, compatibilidad de impresión ≠ escaneado.
+
+### 5.5. Otros dispositivos de captura
+
+| Dispositivo | Función |
+| --- | --- |
+| Cámara digital y webcam | Capturan imágenes y vídeo mediante sensores. |
+| Lector de códigos de barras | Interpreta códigos lineales o bidimensionales compatibles. |
+| Lector de tarjetas | Lee información codificada en tarjetas magnéticas, chips o memorias. |
+| Lector RFID | Intercambia información por radiofrecuencia con etiquetas compatibles. |
+| Sensor biométrico | Captura rasgos físicos o de comportamiento para su tratamiento. |
+| Digitalizador de audio | Convierte señales de audio analógicas en muestras digitales. |
+
+QR: matriz bidimensional y corrección de errores. RFID: no exige visión directa de etiqueta; NFC: campo cercano. El tratamiento de datos biométricos debe respetar las garantías de protección de datos aplicables a su finalidad.
+
+## 6. Elementos de almacenamiento
+
+### 6.1. Conceptos y clasificación
 
 <u>Almacenamiento secundario</u>: conservación persistente de datos; se clasifica por soporte, lectura/escritura, capacidad y acceso.
 
@@ -497,7 +585,7 @@ Acceso directo: localizar bloques sin recorrer los anteriores; no implica latenc
 
 Rendimiento según operación, bloque, profundidad de cola y tecnología.
 
-### 5.2. Discos duros magnéticos (HDD)
+### 6.2. Discos duros magnéticos (HDD)
 
 HDD (Hard Disk Drive): platos magnéticos, motor, cabezales de lectura/escritura y actuador.
 
@@ -523,7 +611,7 @@ Acceso HDD: búsqueda + latencia rotacional + transferencia + retardos del contr
 
 S.M.A.R.T. (Self-Monitoring, Analysis and Reporting Technology): diagnóstico de la unidad; atributos y umbrales específicos, sin predecir todos los fallos.
 
-### 5.3. Unidades de estado sólido (SSD)
+### 6.3. Unidades de estado sólido (SSD)
 
 SSD (Solid-State Drive): sin partes móviles; normalmente NAND, controlador y circuitos auxiliares. NAND: escritura por páginas, borrado por bloques de páginas.
 
@@ -553,9 +641,9 @@ TBW (Terabytes Written): volumen de escritura. DWPD (Drive Writes Per Day): escr
 
 ![SSD con controlador y chips NAND; ampliación de un bloque de borrado dividido en páginas de escritura.](../../recursos/imagenes/ssd-nand-paginas.svg)
 
-### 5.4. Soportes ópticos, cintas y memorias extraíbles
+### 6.4. Soportes ópticos, cintas y memorias extraíbles
 
-#### 5.4.1. Discos ópticos
+#### 6.4.1. Discos ópticos
 
 | Formato | Capacidad nominal habitual | Características |
 | --- | --- | --- |
@@ -576,7 +664,7 @@ ROM: solo lectura; R: una grabación; RW/RE: regrabables. DVD-R y DVD+R son est�
 
 HVD (Holographic Versatile Disc): almacenamiento holográfico experimental, distinto de Blu-ray.
 
-#### 5.4.2. Cintas magnéticas
+#### 6.4.2. Cintas magnéticas
 
 LTO (Linear Tape-Open): cintas de acceso secuencial para archivo y copias. Capacidad nativa ≠ comprimida, dependiente de los datos.
 
@@ -591,7 +679,7 @@ Compresión nominal: LTO-3–5, 2:1; LTO-6, 2,5:1. Valores históricos, no garan
 
 Bibliotecas: selección robotizada de cartuchos. Los cartuchos extraídos permiten conservación desconectada.
 
-#### 5.4.3. Memorias flash extraíbles
+#### 6.4.3. Memorias flash extraíbles
 
 USB y tarjetas: flash y controlador. Capacidad SD independiente del tamaño físico (SD/microSD) y clase de velocidad.
 
@@ -611,7 +699,7 @@ Escritura secuencial mínima (MB/s): C2/4/6/10 = 2/4/6/10; U1/U3 = 10/30; V6/10/
 
 Valores según estándar; A2 requiere soporte del host. Compatibilidad: capacidad, interfaz, sistema de archivos y lector.
 
-### 5.5. Interfaces y protocolos de almacenamiento
+### 6.5. Interfaces y protocolos de almacenamiento
 
 | Interfaz | Características |
 | --- | --- |
@@ -634,7 +722,7 @@ USB: BOT (Bulk-Only Transport), transporte tradicional de órdenes; UAS/UASP (US
 
 mSATA: SATA en módulos compactos. U.2: conexión SSD PCIe/NVMe de servidor; hot plug según plataforma. M.2 NVMe suele usar hasta cuatro carriles PCIe, no exigidos por NVMe.
 
-### 5.6. Administración de unidades, particiones y volúmenes
+### 6.6. Administración de unidades, particiones y volúmenes
 
 Organización lógica: particiones, volúmenes y sistemas de archivos.
 
@@ -662,7 +750,7 @@ Formateo: crea estructuras de archivos, no garantiza borrado seguro. Montaje: ha
 
 En Linux, la [consulta y administración de discos](../bloque-04-sistemas-y-comunicaciones/tema-01.md#34-discos-y-sistemas-de-archivos) permite identificar el dispositivo y comprobar su sistema de archivos. Inicialización, eliminación de particiones y formateo pueden destruir datos; requieren identificar dispositivo, permisos y copias.
 
-### 5.7. Almacenamiento local y compartido
+### 6.7. Almacenamiento local y compartido
 
 | Arquitectura | Características |
 | --- | --- |
@@ -712,7 +800,7 @@ flowchart TD
 
 SMB/NFS: archivos compartidos. iSCSI: comandos SCSI sobre TCP/IP. Fibre Channel: interconexión SAN.
 
-### 5.8. Conservación, disponibilidad y diagnóstico
+### 6.8. Conservación, disponibilidad y diagnóstico
 
 Administración: capacidad, temperatura, errores, estado y rendimiento; S.M.A.R.T. y registros. Ausencia de alertas ≠ integridad garantizada.
 
@@ -720,7 +808,7 @@ Snapshot: estado puntual, posiblemente dependiente del origen. Backup: datos rec
 
 Protección: cifrado, permisos, retirada y eliminación seguras frente a pérdida, acceso y deterioro.
 
-## 6. Sistemas RAID
+## 7. Sistemas RAID
 
 Una matriz <u>RAID</u> (Redundant Array of Independent Disks) agrupa varios discos físicos en una unidad lógica. Puede gestionarla el sistema operativo por software o una controladora dedicada. Cada nivel determina cómo se reparten los datos y qué averías admite el conjunto. La <u>redundancia</u> permite recuperar bloques perdidos gracias a copias de los datos o a información de paridad.
 
@@ -728,7 +816,7 @@ Un <u>bloque</u> es un fragmento de datos. Una <u>banda</u> reúne los bloques q
 
 En las fórmulas, **n** es el número de discos activos y **C** es la capacidad de cada disco si todos son iguales. Con tamaños distintos, las configuraciones convencionales suelen usar la capacidad del disco más pequeño como C. La capacidad útil teórica excluye metadatos y discos de reserva.
 
-### 6.1. RAID 0 y RAID 1
+### 7.1. RAID 0 y RAID 1
 
 - **RAID 0 (reparto por bandas).** Divide los datos en bloques y los reparte entre los discos (*striping*), que pueden leer o escribir en paralelo. Cada bloque se guarda una sola vez. Requiere **2 discos** como mínimo y **cualquier fallo de disco** deja inaccesible el conjunto. La capacidad útil es **n × C**.
 - **RAID 1 (espejo).** Escribe los mismos bloques en todos los discos del espejo (*mirroring*). Requiere **2 discos** como mínimo y admite **hasta n − 1 fallos** si cada disco contiene una copia completa. La capacidad útil es **C**.
@@ -835,7 +923,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-### 6.2. RAID 2 y RAID 3
+### 7.2. RAID 2 y RAID 3
 
 Estos niveles históricos reparten la información en unidades pequeñas. Los discos de datos trabajan de forma coordinada para atender cada operación de lectura o escritura.
 
@@ -941,7 +1029,7 @@ flowchart TD
     linkStyle 0,1,2 stroke:#000000,stroke-width:1px;
 ```
 
-### 6.3. RAID 4, RAID 5 y RAID 6
+### 7.3. RAID 4, RAID 5 y RAID 6
 
 Estos niveles reparten los datos por bloques. En un conjunto sano, se pueden leer bloques situados en discos distintos de forma independiente.
 
@@ -1139,7 +1227,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-### 6.4. RAID anidados (RAID 0+1 y RAID 1+0)
+### 7.4. RAID anidados (RAID 0+1 y RAID 1+0)
 
 Estos niveles combinan el reparto de RAID 0 con el espejo de RAID 1. En las configuraciones convencionales de dos grupos equivalentes o de parejas, requieren **un mínimo de 4 discos**, usan un número par de discos y tienen una capacidad útil de **n × C / 2**.
 
@@ -1276,21 +1364,21 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-### 6.5. Discos independientes y concatenados (JBOD)
+### 7.5. Discos independientes y concatenados (JBOD)
 
 <u>JBOD</u> (Just a Bunch of Disks) puede designar discos que el sistema ve por separado o un volumen que concatena sus capacidades, colocando el espacio de un disco a continuación del de otro. En ambos casos se utiliza la capacidad completa, sin duplicación ni paridad.
 
 Al concatenar discos de 120 y 320 GB, se obtiene un volumen de **440 GB**. Con esos mismos discos, RAID 0 convencional ofrece **240 GB** y RAID 1 ofrece **120 GB**. La avería de un disco puede dejar inaccesible todo el volumen concatenado. Si los discos se presentan por separado, la avería afecta a la unidad que falla.
 
-### 6.6. Reconstrucción tras el fallo de un disco
+### 7.6. Reconstrucción tras el fallo de un disco
 
 Un RAID funciona en <u>estado degradado</u> si sigue prestando servicio después de perder uno o más discos dentro de la tolerancia del nivel. Si dispone de un <u>disco de reserva</u> (hot spare), puede incorporarlo automáticamente en lugar del disco averiado. El disco de reserva aporta espacio para reconstruir los bloques perdidos a partir del espejo o de la paridad cuando se produce el fallo. Mientras está en reserva, queda fuera de la capacidad útil.
 
 La reconstrucción consume recursos y el conjunto tiene menos margen frente a nuevos fallos hasta completarla. La redundancia mantiene el servicio ante determinadas averías. Una copia de seguridad permite recuperar archivos borrados, corrompidos o cifrados por ransomware, o recuperar los datos si se pierde todo el conjunto.
 
-## 7. Elementos de visualización
+## 8. Elementos de visualización
 
-### 7.1. Características de las pantallas
+### 8.1. Características de las pantallas
 
 Pantalla: representación visual de señales de imagen. Píxel: unidad espacial, habitualmente con subpíxeles de color.
 
@@ -1309,7 +1397,7 @@ PPI = √(anchura² + altura²) / diagonal en pulgadas (dimensiones en píxeles)
 
 Refresco (Hz) ≠ FPS de la aplicación. Tiempo de respuesta del píxel ≠ latencia total de entrada.
 
-### 7.2. Resoluciones y representación del color
+### 8.2. Resoluciones y representación del color
 
 | Denominación habitual | Resolución en píxeles |
 | --- | --- |
@@ -1333,7 +1421,7 @@ HDR (High Dynamic Range): mayor rango de luminancia; requiere contenido, procesa
 
 Progresivo (p): todas las líneas; entrelazado (i): campos alternos pares/impares. Ejemplo: 1080p y 1080i. CRT raster: recorrido de líneas; vectorial histórico: trazos directos.
 
-### 7.3. Tecnologías de visualización
+### 8.3. Tecnologías de visualización
 
 | Tecnología | Principio |
 | --- | --- |
@@ -1356,7 +1444,7 @@ Propiedades según diseño. OLED: negros profundos, posible retención/desgaste 
 
 ![Capas conceptuales de LCD con retroiluminación y OLED con píxeles emisivos.](../../recursos/imagenes/pantallas-lcd-oled.svg)
 
-### 7.4. Interfaces de vídeo
+### 8.4. Interfaces de vídeo
 
 | Interfaz o modo | Características |
 | --- | --- |
@@ -1385,7 +1473,7 @@ Tasas nominales, no caudal útil. HDMI 2.2: hasta 12K a 120 Hz y 16K a 60 Hz seg
 
 ![Formas de VGA, DVI-D de doble enlace, HDMI tipo A y DisplayPort, vistas frontales esquemáticas.](../../recursos/imagenes/conectores-video-formas.svg)
 
-### 7.5. Configuración y pantallas táctiles
+### 8.5. Configuración y pantallas táctiles
 
 Configuración: resolución nativa, refresco, orientación, escala, perfiles de color y multimonitor. Duplicación: mismo contenido; extensión: amplía escritorio.
 
@@ -1399,90 +1487,6 @@ Las pantallas táctiles integran un dispositivo de salida con un sistema de capt
 | Lápiz digital activo | Interactúa con un digitalizador compatible y puede detectar presión e inclinación. |
 
 Calibración, accesibilidad y brillo según usuario y entorno. Captura táctil independiente de la tecnología de imagen.
-
-## 8. Elementos de digitalización
-
-### 8.1. Escáneres y captura de documentos
-
-<u>Escáner</u>: convierte información física en imagen digital mediante iluminación, sensor y conversión analógico-digital.
-
-Captura: iluminación y óptica → sensor CCD/CIS → conversión analógico-digital → procesamiento (orientación y contraste) → imagen TIFF/PNG/JPEG o documento PDF. OCR opcional: texto reconocido o capa de texto.
-
-| Tipo | Características |
-| --- | --- |
-| Plano | Original situado sobre una superficie de cristal. |
-| De alimentación de hojas | Transporta automáticamente documentos a través del mecanismo de captura. |
-| De mano o portátil | Captura mediante desplazamiento del dispositivo o del documento. |
-| De tambor | Tecnología especializada de alta calidad basada en un tambor giratorio. |
-| De película | Diseñado para negativos y transparencias. |
-| Multifunción | Integra escaneado, impresión y, según modelo, otras funciones. |
-
-ADF (Automatic Document Feeder): alimentador automático para lotes. Dúplex: ambas caras por inversión o sensores separados.
-
-![Corte esquemático de un escáner plano con original, cristal, iluminación, trayectoria óptica, sensor, conversión ADC y carro móvil.](../../recursos/imagenes/escaner-plano-captura.svg)
-
-Escáner cenital o planetario: captura superior de libros y originales frágiles, sin alimentador; puede incorporar cuna y cristal con control de presión.
-
-### 8.2. Sensores y parámetros de digitalización
-
-| Sensor | Características |
-| --- | --- |
-| CCD (Charge-Coupled Device) | Convierte la luz en carga eléctrica y utiliza una cadena de lectura; en escáneres suele asociarse a un sistema óptico. |
-| CIS (Contact Image Sensor) | Sensor próximo al original, con óptica e iluminación compactas. |
-| CMOS | Sensor semiconductor de captura utilizado ampliamente en cámaras y otros dispositivos de imagen. |
-
-| Parámetro | Significado |
-| --- | --- |
-| Resolución óptica | Muestras físicas capturadas por pulgada; determina el detalle real de captura. |
-| Resolución interpolada | Aumento mediante cálculo de muestras; no recupera detalle óptico no capturado. |
-| Profundidad de bits | Número de bits utilizados para representar cada muestra o canal. |
-| Velocidad de captura | Páginas o imágenes por minuto, según modo y condiciones. |
-| Rango dinámico | Diferencias de luminosidad que el dispositivo puede registrar. |
-
-DPI: resolución de captura; PPI: densidad de píxeles. Resolución según tamaño, detalle y finalidad.
-
-| Modo de captura | Profundidad habitual | Valores representables |
-| --- | --- | --- |
-| Bitonal | 1 bit por píxel | Dos niveles (blanco y negro). |
-| Escala de grises | 8 bits por píxel | 256 niveles de gris. |
-| RGB (color) | 24 bits por píxel | 16 777 216 combinaciones. |
-
-Tamaño ideal (B) = ancho × alto (píxeles) × bits/píxel / 8. Ejemplo: 8 × 10 pulgadas a 300 ppp → 2 400 × 3 000 píxeles; RGB 24 bits: 21 600 000 B (21,6 MB); grises 8 bits: 7 200 000 B (7,2 MB), sin metadatos ni relleno. Duplicar ppp en ambos ejes cuadruplica píxeles y tamaño a igual profundidad.
-
-### 8.3. Formatos, tratamiento y reconocimiento
-
-TIFF (según compresión) y PNG: sin pérdidas; JPEG: fotografía; PDF: documentos paginados; PDF/A: conservación.
-
-Tratamiento: recorte, rotación, corrección de inclinación, ruido y contraste. Formato y compresión según calidad necesaria.
-
-OCR (Optical Character Recognition): caracteres → texto procesable o capa textual. ICR (Intelligent Character Recognition): ciertas escrituras manuscritas. OMR (Optical Mark Recognition): marcas en formularios. Requieren comprobar posibles errores.
-
-Digitalizar un documento no basta para que la imagen obtenida tenga la condición de copia auténtica administrativa.
-
-### 8.4. Conectividad y administración de escáneres
-
-| Interfaz o arquitectura | Función |
-| --- | --- |
-| TWAIN | Estándar de comunicación entre aplicaciones y dispositivos de adquisición de imágenes. |
-| WIA (Windows Image Acquisition) | Arquitectura de adquisición de imágenes de Windows. |
-| ISIS (Image and Scanner Interface Specification) | Interfaz para adquisición de imágenes, utilizada en digitalización documental. |
-| SANE (Scanner Access Now Easy) | Interfaz de acceso a dispositivos de digitalización en sistemas Unix y compatibles. |
-| Escaneado en red | Adquisición a través de servicios y protocolos compatibles, como eSCL. |
-
-Administración: detección, drivers, perfiles, resolución, formato, destino y calidad. En multifunción, compatibilidad de impresión ≠ escaneado.
-
-### 8.5. Otros dispositivos de captura
-
-| Dispositivo | Función |
-| --- | --- |
-| Cámara digital y webcam | Capturan imágenes y vídeo mediante sensores. |
-| Lector de códigos de barras | Interpreta códigos lineales o bidimensionales compatibles. |
-| Lector de tarjetas | Lee información codificada en tarjetas magnéticas, chips o memorias. |
-| Lector RFID | Intercambia información por radiofrecuencia con etiquetas compatibles. |
-| Sensor biométrico | Captura rasgos físicos o de comportamiento para su tratamiento. |
-| Digitalizador de audio | Convierte señales de audio analógicas en muestras digitales. |
-
-QR: matriz bidimensional y corrección de errores. RFID: no exige visión directa de etiqueta; NFC: campo cercano. El tratamiento de datos biométricos debe respetar las garantías de protección de datos aplicables a su finalidad.
 
 ## 9. Elementos de videoconferencia
 

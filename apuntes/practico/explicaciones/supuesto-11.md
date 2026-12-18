@@ -64,7 +64,7 @@ La sobrescritura conserva el tipo de retorno `void`, el parámetro `String` y la
 
 ## Pregunta 16 · D
 
-El alimentador permite pasar varias hojas y el escáner dúplex capta las dos caras. OCR convierte el texto de las imágenes en caracteres consultables. [Bloque II, tema 2, § 8.1](../../bloque-02-tecnologia-basica/tema-02.md#81-escáneres-y-captura-de-documentos) y [Bloque II, tema 2, § 8.3](../../bloque-02-tecnologia-basica/tema-02.md#83-formatos-tratamiento-y-reconocimiento).
+El alimentador permite pasar varias hojas y el escáner dúplex capta las dos caras. OCR convierte el texto de las imágenes en caracteres consultables. [Bloque II, tema 2, § 5.1](../../bloque-02-tecnologia-basica/tema-02.md#51-escáneres-y-captura-de-documentos) y [Bloque II, tema 2, § 5.3](../../bloque-02-tecnologia-basica/tema-02.md#53-formatos-tratamiento-y-reconocimiento).
 
 ## Pregunta 17 · A
 

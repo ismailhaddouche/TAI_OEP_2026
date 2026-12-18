@@ -4,7 +4,7 @@
 
 ## Pregunta 1 · D
 
-PNG de color verdadero permite almacenar los canales rojo, verde y azul con 8 bits por canal y compresión sin pérdidas. BMP con `BI_RGB` carece de compresión, JPEG de línea base aplica compresión con pérdidas y cada imagen GIF utiliza una paleta de hasta 256 colores. [Bloque II, tema 2, § 8.3](../../bloque-02-tecnologia-basica/tema-02.md#83-formatos-tratamiento-y-reconocimiento) y [tema 3, § 4.4](../../bloque-02-tecnologia-basica/tema-03.md#44-formatos-de-imagen).
+PNG de color verdadero permite almacenar los canales rojo, verde y azul con 8 bits por canal y compresión sin pérdidas. BMP con `BI_RGB` carece de compresión, JPEG de línea base aplica compresión con pérdidas y cada imagen GIF utiliza una paleta de hasta 256 colores. [Bloque II, tema 2, § 5.3](../../bloque-02-tecnologia-basica/tema-02.md#53-formatos-tratamiento-y-reconocimiento) y [tema 3, § 4.4](../../bloque-02-tecnologia-basica/tema-03.md#44-formatos-de-imagen).
 
 ## Pregunta 2 · A
 

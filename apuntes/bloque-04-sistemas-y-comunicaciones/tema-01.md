@@ -413,7 +413,7 @@ El inventario indica qué equipos y versiones están afectados. Antes de despleg
 | Adaptativo | Ajustar ante cambios del entorno. |
 | Perfectivo | Mejorar rendimiento y operatividad. |
 
-SMART aporta indicadores para el mantenimiento predictivo de las unidades. En Linux, `fstrim` comunica los bloques libres de un sistema de archivos montado a un dispositivo que admite descarte. La [gestión interna de las unidades SSD](../bloque-02-tecnologia-basica/tema-02.md#53-unidades-de-estado-sólido-ssd) explica esta operación.
+SMART aporta indicadores para el mantenimiento predictivo de las unidades. En Linux, `fstrim` comunica los bloques libres de un sistema de archivos montado a un dispositivo que admite descarte. La [gestión interna de las unidades SSD](../bloque-02-tecnologia-basica/tema-02.md#63-unidades-de-estado-sólido-ssd) explica esta operación.
 
 ### 5.2. Automatización de sistemas
 
