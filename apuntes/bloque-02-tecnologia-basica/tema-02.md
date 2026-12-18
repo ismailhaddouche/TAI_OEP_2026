@@ -18,7 +18,7 @@ Un <u>periférico</u> permite intercambiar información, almacenarla o comunicar
 
 Un dispositivo puede pertenecer a varias categorías.
 
-### 1.2. Periféricos de entrada y salida
+### 1.2. Principales periféricos de entrada y salida
 
 | Dispositivo | Características |
 | --- | --- |
@@ -31,30 +31,70 @@ Un dispositivo puede pertenecer a varias categorías.
 | Cámara | Captura imágenes mediante un sensor fotosensible. |
 | Altavoz | Convierte señales eléctricas en sonido. |
 
-HID (Human Interface Device): clase USB de dispositivos de interacción, utilizada también en perfiles Bluetooth.
-
 ## 2. Conectividad de los periféricos
 
 ### 2.1. Interfaces, conectores y protocolos
 
-<u>Interfaz</u>: características de comunicación. Conector: unión física. Protocolo: reglas de intercambio. Un mismo conector puede admitir varias interfaces y prestaciones.
+Una impresora de red puede usar Ethernet como interfaz de red, un conector RJ‑45 para enchufar el cable e IPP como protocolo para recibir y gestionar trabajos de impresión. Cada denominación describe un aspecto distinto de la conexión.
 
-| Interfaz | Características |
+#### 2.1.1. Interfaces de conexión
+
+Una <u>interfaz de conexión</u> define cómo se enlazan dos equipos o componentes y qué señales pueden intercambiar. Las interfaces cableadas pueden transmitir en serie, como USB o SATA, o en paralelo, como el puerto LPT. Las interfaces inalámbricas, como Bluetooth o Wi-Fi, utilizan ondas de radio.
+
+| Uso | Interfaces y ejemplos |
 | --- | --- |
-| RS-232 | Comunicación serie tradicional; habitual en terminales y equipos industriales. |
-| Puerto paralelo (LPT) | Interfaz histórica de impresoras, basada en varias líneas de datos. |
-| PS/2 | Interfaz serie con conector mini-DIN de seis contactos, empleada tradicionalmente para teclado y ratón. |
-| USB | Bus serie de propósito general para datos y alimentación. |
-| IEEE 1394 (FireWire) | Interfaz serie utilizada en equipos audiovisuales y almacenamiento de generaciones anteriores. |
-| Thunderbolt | Interfaz de alta velocidad que integra transporte de datos y vídeo según la generación. |
-| Ethernet | Conectividad de red cableada, frecuente en impresoras y almacenamiento compartido. |
-| Bluetooth y Wi-Fi | Comunicación inalámbrica de corto alcance o mediante redes locales. |
+| Periféricos de propósito general | USB transporta datos y alimentación. Se usa con teclados, impresoras, escáneres y unidades externas. |
+| Bases de expansión y equipos audiovisuales | Thunderbolt transporta datos y vídeo a alta velocidad. FireWire (IEEE 1394) se empleó en cámaras, interfaces de audio y discos externos. |
+| Monitores y proyectores | HDMI y DisplayPort transportan vídeo y audio digitales. VGA transmite vídeo analógico. DVI admite señal digital, analógica o ambas, según la variante. |
+| Almacenamiento | SATA conecta HDD y SSD. SAS es habitual en servidores. PCI Express (PCIe) se utiliza, entre otros usos, para conectar SSD NVMe. |
+| Red cableada | Ethernet conecta a la red impresoras y equipos de almacenamiento compartido. 100BASE-TX y 1000BASE-T funcionan sobre par trenzado y ofrecen 100 Mbit/s y 1 Gbit/s respectivamente. |
+| Conexión inalámbrica | Bluetooth conecta periféricos cercanos, como ratones o auriculares. Wi-Fi conecta equipos como impresoras a una red local inalámbrica. |
+| Puertos históricos | RS-232 es una interfaz serie utilizada en terminales y equipos industriales. El puerto paralelo LPT se usaba sobre todo para impresoras y PS/2 para teclados y ratones. |
 
-Hot plug (conexión en caliente): conectar o desconectar sin apagar, con soporte de interfaz, dispositivo y sistema. No garantiza transferencias sin pérdida.
+La generación de una interfaz influye en la velocidad y las funciones disponibles. Las denominaciones USB 2.0, USB 3.2 y USB4 identifican especificaciones del enlace. HDMI 1.4, 2.0 y 2.1, y DisplayPort 1.2, 1.4 y 2.1 identifican generaciones de interfaces audiovisuales. Las velocidades se desarrollan en [2.2.1](#221-generaciones-y-velocidades), [2.3](#23-thunderbolt-y-firewire) y [7.4](#74-interfaces-de-vídeo).
+
+La <u>conexión en caliente</u> (hot plug) permite conectar o desconectar un dispositivo sin apagar el equipo cuando la interfaz, el dispositivo y el sistema lo admiten. Una desconexión durante una transferencia puede interrumpirla y causar pérdida de datos.
+
+#### 2.1.2. Conectores físicos
+
+Un <u>conector</u> es la pieza física que permite acoplar un cable o un módulo a un puerto o una ranura. Su tipo identifica la forma y la disposición de los contactos.
+
+| Familia | Tipos y usos habituales |
+| --- | --- |
+| USB | Type-A para puertos de equipos y concentradores, Type-B para impresoras y escáneres, Mini-B y Micro-B en dispositivos compactos de generaciones anteriores, y Type-C reversible en equipos y periféricos. |
+| HDMI | Tipo A de tamaño estándar para monitores y televisores, tipo C (Mini HDMI) y tipo D (Micro HDMI) para dispositivos compactos. |
+| DisplayPort | DisplayPort estándar y Mini DisplayPort. También se puede transportar la señal DisplayPort por USB Type-C mediante DisplayPort Alt Mode si los equipos y el cable lo admiten. |
+| DVI y VGA | DVI-D lleva señal digital, DVI-A analógica y DVI-I incluye ambas. DVI-D y DVI-I pueden tener enlace digital simple o doble. VGA usa habitualmente DE-15 de 15 contactos. |
+| Thunderbolt y FireWire | Thunderbolt 1 y 2 usan el conector Mini DisplayPort, y desde Thunderbolt 3 se usa USB Type-C. FireWire 400 emplea conectores de 4 o 6 contactos y FireWire 800, de 9. |
+| Ethernet sobre par trenzado | Conector modular de ocho posiciones y ocho contactos (8P8C), denominado habitualmente RJ‑45. |
+| Almacenamiento interno | SATA estándar dispone de 7 contactos para datos y 15 para alimentación. M.2 es un formato de módulo y conector que admite SATA o PCIe según el módulo y la ranura. |
+| Puertos históricos | PS/2 utiliza mini-DIN de 6 contactos. Son habituales el DE-9 para RS-232 en PC, el DB-25 en el puerto paralelo del PC y el Centronics de 36 contactos en la impresora. |
+
+![Siluetas frontales de conectores USB-A, USB-B, USB-C y Micro-USB B para distinguir su forma física.](../../recursos/imagenes/conectores-usb-formas.svg)
+
+Lightning es un conector reversible propietario de Apple para datos y carga, con una forma distinta de USB Type-C. Apple adoptó USB Type-C en el iPhone 15. Las formas de los conectores de vídeo se ilustran en [7.4](#74-interfaces-de-vídeo).
+
+Dos puertos USB Type-C pueden ofrecer distintas prestaciones de datos, vídeo y alimentación. Por ejemplo, uno puede admitir USB 2.0 y otro USB4. Para conectar un monitor mediante DisplayPort Alt Mode, el puerto debe admitir ese modo.
+
+#### 2.1.3. Protocolos de comunicación
+
+Un <u>protocolo</u> establece el formato, el orden y el significado de los mensajes que intercambian los equipos. Un mismo protocolo de aplicación puede funcionar sobre distintos enlaces de red, como Ethernet y Wi-Fi.
+
+| Función | Protocolos y variantes |
+| --- | --- |
+| Impresión en red | IPP (Internet Printing Protocol) permite enviar, consultar y cancelar trabajos. IPP 1.1 es la base de las versiones 2.0, 2.1 y 2.2, que amplían los requisitos para distintos entornos de impresión. |
+| Supervisión en red | SNMP (Simple Network Management Protocol) consulta y notifica estados, contadores y alertas de dispositivos como impresoras. |
+| Almacenamiento por USB | BOT (Bulk-Only Transport) transporta órdenes de almacenamiento de forma secuencial. UAS (USB Attached SCSI) admite varias órdenes pendientes con equipos compatibles. Son mecanismos de transporte de órdenes que pueden existir en distintas generaciones de USB. |
+| Acceso a SSD | NVMe (Non-Volatile Memory Express) define cómo el equipo envía órdenes a la unidad. En un PC se usa habitualmente sobre PCIe. |
+| Alimentación por USB | USB Power Delivery (USB PD) negocia tensión y corriente entre equipos compatibles. La revisión 3.1 introdujo EPR (Extended Power Range), con hasta 240 W si los equipos y el cable lo admiten. |
+
+El uso de estos protocolos se desarrolla en [2.2.2. Conectores y alimentación](#222-conectores-y-alimentación), [4.5. Impresión local y en red](#45-impresión-local-y-en-red) y [5.5. Interfaces y protocolos de almacenamiento](#55-interfaces-y-protocolos-de-almacenamiento).
 
 ### 2.2. USB
 
 <u>USB</u> (Universal Serial Bus): estrella jerárquica controlada por el host, con concentrador raíz y hubs intermedios.
+
+La clase <u>HID</u> (Human Interface Device) de USB define cómo intercambian datos con el equipo periféricos como teclados y ratones. Un teclado USB de clase HID es un periférico de entrada y comunica las pulsaciones mediante informes normalizados.
 
 **Topología USB en estrella jerárquica**
 
@@ -125,30 +165,11 @@ USB 3.0 = USB 3.1 Gen 1 = USB 3.2 Gen 1 (5 Gbit/s). USB 3.1 Gen 2: 10 Gbit/s. Mo
 
 #### 2.2.2. Conectores y alimentación
 
-| Conector | Uso habitual |
-| --- | --- |
-| USB Type-A | Conexión tradicional en el host o concentrador. |
-| USB Type-B | Dispositivos como impresoras y escáneres. |
-| Mini-USB y Micro-USB | Equipos portátiles de generaciones anteriores. |
-| USB Type-C | Conector reversible para datos y alimentación; puede admitir otros protocolos. |
-
-Lightning: conector reversible propietario de Apple para datos y carga, anterior a USB-C en iPhone (desde iPhone 15). No es intercambiable con USB-C. Type-C no garantiza USB4, vídeo ni potencia concreta.
-
-| Denominación | Aspecto que identifica |
-| --- | --- |
-| USB Type-C | Forma del conector y características de conexión. |
-| USB 2.0, USB 3.2, USB4 | Especificaciones de transferencia de datos. |
-| USB Power Delivery (USB PD) | Negociación de potencia eléctrica entre equipos compatibles. |
-| DisplayPort Alt Mode | Transporte de vídeo DisplayPort mediante un conector compatible. |
-| Thunderbolt | Tecnología de conexión que integra datos y vídeo, según generación. |
-
-Ejemplo: un cable Type-C USB 2.0 limita la conexión a ese modo aunque los extremos admitan USB4. Potencia, datos y vídeo dependen de puerto, cable y dispositivo.
+Los tipos de conector se describen en [2.1.2](#212-conectores-físicos). La potencia, los datos y el vídeo disponibles dependen del puerto, el cable y el dispositivo. Por ejemplo, un cable USB Type-C limitado a USB 2.0 restringe la transferencia de datos a esa especificación aunque los extremos admitan USB4.
 
 Alimentación convencional de periférico configurado: USB 2.0, 500 mA a 5 V; USB 3.0, 900 mA a 5 V. No son máximos universales de carga.
 
 USB PD (Power Delivery): negociación de tensión y corriente. SPR (Standard Power Range): hasta 100 W; EPR (Extended Power Range), desde USB PD 3.1: hasta 240 W con equipos y cables compatibles. Quick Charge es otra familia de carga rápida, con posible interoperabilidad. Longitud de cable según velocidad y características eléctricas.
-
-![Siluetas frontales de conectores USB-A, USB-B, USB-C y Micro-USB B para distinguir su forma física.](../../recursos/imagenes/conectores-usb-formas.svg)
 
 #### 2.2.3. Tipos de transferencia
 
@@ -194,7 +215,7 @@ FireWire (IEEE 1394): interfaz histórica con comunicación entre dispositivos y
 
 Bluetooth: 2,4 GHz. Emparejamiento: relación entre dispositivos. Los perfiles y servicios dependen de la compatibilidad, no solo de la versión.
 
-Ethernet y Wi-Fi son medios de acceso; no protocolos de impresión.
+Los teclados y ratones compatibles se comunican mediante el perfil HID en Bluetooth Classic o el perfil HID over GATT (HOGP) en Bluetooth Low Energy.
 
 ## 3. Administración de periféricos
 
@@ -577,7 +598,7 @@ Valores según estándar; A2 requiere soporte del host. Compatibilidad: capacida
 | SCSI | Familia de comandos e interfaces, con implementaciones paralelas históricas. |
 | SATA | Interfaz serie ATA para unidades HDD y SSD. |
 | SAS (Serial Attached SCSI) | Interconexión serie basada en comandos SCSI; frecuente en servidores. |
-| PCIe/NVMe | Acceso a memoria no volátil mediante PCIe y protocolo NVMe, entre otros transportes. |
+| PCIe | Enlace utilizado habitualmente por los SSD NVMe en PC. |
 | USB | Conexión de unidades externas y lectores. |
 
 SATA de 1,5, 3 y 6 Gbit/s permite tasas nominales de datos de 150, 300 y 600 MB/s respectivamente, tras la codificación 8b/10b y antes de otras sobrecargas. AHCI (Advanced Host Controller Interface) define una interfaz de programación del controlador SATA.
@@ -1316,13 +1337,13 @@ Propiedades según diseño. OLED: negros profundos, posible retención/desgaste 
 
 ### 7.4. Interfaces de vídeo
 
-| Interfaz | Características |
+| Interfaz o modo | Características |
 | --- | --- |
 | VGA | Señal de vídeo analógica. |
 | DVI | Interfaz digital (DVI-D), analógica (DVI-A) o combinada (DVI-I). |
 | HDMI | Transporte digital de vídeo y audio; prestaciones según versión y modo. |
 | DisplayPort | Interfaz digital de vídeo y audio. MST (Multi-Stream Transport) permite usar una salida para varias pantallas mediante un concentrador o una conexión en cadena, con equipos compatibles. |
-| USB Type-C | Puede transportar vídeo mediante DisplayPort Alternate Mode u otras modalidades compatibles. |
+| DisplayPort Alternate Mode | Permite transmitir DisplayPort por un conector USB Type-C compatible con ese modo. |
 | Thunderbolt | Puede transportar vídeo y datos a través de interfaces compatibles. |
 
 EDID (Extended Display Identification Data): comunica características y modos admitidos. Caudal necesario según resolución, frecuencia, color y compresión.
@@ -1542,14 +1563,23 @@ Configuración: cámara, micrófono, altavoces, permisos, actualizaciones y cone
 - [USB Implementers Forum — USB4](https://usb.org/usb4).
 - [USB Implementers Forum — USB Power Delivery](https://usb.org/usb-charger-pd).
 - [USB Implementers Forum — Clases USB](https://usb.org/defined-class-codes).
+- [USB Implementers Forum — Cables y conectores USB](https://usb.org/cable_connector).
+- [USB Implementers Forum — Especificaciones HID](https://www.usb.org/hid).
 - [USB Implementers Forum — Requisitos de conformidad y alimentación](https://compliance.usb.org/index.asp?UpdateFile=Policies).
 - [Microsoft Learn — USB en Windows y protocolos de almacenamiento](https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/usb-faq--introductory-level).
 - [Bluetooth SIG — Visión general de la tecnología Bluetooth](https://www.bluetooth.com/learn-about-Bluetooth/tech-overview/).
+- [Bluetooth SIG — Human Interface Device Profile](https://www.bluetooth.com/specifications/specs/human-interface-device-profile-1-0/).
+- [Bluetooth SIG — HID over GATT Profile](https://www.bluetooth.com/specifications/specs/hid-over-gatt-profile-hogp/).
+- [Apple — Conectores de iPhone 14 y iPhone 15](https://www.apple.com/es/iphone/compare/?modelList=iphone-15%2Ciphone-15-pro%2Ciphone-14).
+- [Apple — Conectores FireWire](https://help.apple.com/logicpro/mac/9.1.6/en/logicpro/usermanual/chapter_2_section_2.html).
+- [Epson — Conexiones de impresoras por puerto paralelo y USB](https://files.support.epson.com/htmldocs/sc87__/sc87__ug6/notes.htm).
 - [Printer Working Group — IPP Everywhere](https://www.pwg.org/ipp/everywhere.html).
 - [Printer Working Group — Internet Printing Protocol](https://www.pwg.org/ipp/).
+- [Printer Working Group — Internet Printing Protocol/2.x](https://ftp.pwg.org/pub/pwg/standards/std-ippbase23-20241108-5100.12.pdf).
 - [OpenPrinting — CUPS](https://openprinting.github.io/cups/).
 - [Microsoft Learn — Monitor de puerto estándar TCP/IP](https://learn.microsoft.com/es-es/troubleshoot/windows-server/printing/standard-port-monitor-for-tcpip).
 - [NVM Express — Especificaciones NVMe](https://nvmexpress.org/specifications/).
+- [Serial ATA International Organization — Especificación SATA, revisión 3.3](https://sata-io.org/system/files/specifications/SerialATA_Revision_3_3_Gold.pdf).
 - [SD Association — Clases de capacidad](https://www.sdcard.org/developers/sd-standard-overview/capacity-sd-sdhc-sdxc-sduc/).
 - [SD Association — Clases de velocidad de grabación](https://www.sdcard.org/consumers/about-sd-memory-card-choices/speed-class-standards-for-video-recording/).
 - [SD Association — Clases de rendimiento de aplicaciones](https://www.sdcard.org/developers/sd-standard-overview/application-performance-class/).
@@ -1559,6 +1589,9 @@ Configuración: cámara, micrófono, altavoces, permisos, actualizaciones y cone
 - [Oracle Linux — Niveles de RAID por software](https://docs.oracle.com/en/operating-systems/oracle-linux/10/stordev/stordev-SoftwareRAIDLevels.html).
 - [Universidad de California en Berkeley — A Case for Redundant Arrays of Inexpensive Disks (RAID)](https://www2.eecs.berkeley.edu/Pubs/TechRpts/1987/CSD-87-391.html).
 - [HDMI Licensing Administrator — Especificaciones HDMI](https://www.hdmi.org/spec/).
+- [HDMI Licensing Administrator — Tipos de conector HDMI](https://www.hdmi.org/spec/passive).
+- [VESA — Conectores DisplayPort y DisplayPort por USB Type-C](https://www.displayport.org/how-to-choose-a-displayport-cable-and-not-get-a-bad-one/).
+- [Dell — Variantes de DVI](https://www.dell.com/en-us/shopping/dvi-adapters).
 - [VESA — Display Compression Codecs](https://vesa.org/VESA%20Display%20Compression%20Codecs/).
 - [TWAIN Working Group — Especificación TWAIN](https://twain.org/specification/).
 - [Microsoft Learn — Windows Image Acquisition](https://learn.microsoft.com/es-es/windows-hardware/drivers/image/windows-image-acquisition-drivers).

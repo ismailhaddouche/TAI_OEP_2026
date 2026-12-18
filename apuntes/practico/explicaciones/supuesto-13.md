@@ -72,7 +72,7 @@ El rol status permite anunciar actualizaciones de estado mediante tecnologías d
 
 ## Pregunta 18 · A
 
-La pantalla presenta la interfaz al usuario y el sensor táctil remite sus selecciones al equipo. El dispositivo participa en ambos sentidos del flujo de información. [Bloque II, tema 2, § 1.2](../../bloque-02-tecnologia-basica/tema-02.md#12-periféricos-de-entrada-y-salida).
+La pantalla presenta la interfaz al usuario y el sensor táctil remite sus selecciones al equipo. El dispositivo participa en ambos sentidos del flujo de información. [Bloque II, tema 2, § 1.1](../../bloque-02-tecnologia-basica/tema-02.md#11-concepto-y-clasificación).
 
 ## Pregunta 19 · A
 
