@@ -3,69 +3,104 @@
   "title": "Periféricos y almacenamiento",
   "pages": [
     {
-      "subtitle": "Conectividad, impresión y discos",
+      "subtitle": "Periféricos, conectividad, impresión y digitalización",
       "cards": [
         {
-          "title": "Interfaz, conector y protocolo",
+          "title": "Periféricos y USB",
           "lines": [
-            "El conector define la forma; la interfaz, el enlace; el protocolo, las reglas de intercambio.",
-            "USB-C <u>no garantiza USB4</u>, vídeo ni una potencia concreta. Dependen de puerto, cable y equipo.",
-            "**USB 2.0**: 480 Mbit/s; **USB 3.2 Gen 2**: 10 Gbit/s; **Thunderbolt 4**: 40 Gbit/s. Bluetooth/BLE: corto alcance."
+            "La **interfaz** define el enlace, el **conector** la forma y el protocolo las reglas. Ejemplo de impresora con Ethernet, RJ‑45 e IPP.",
+            "**USB Type-C** identifica el conector. Datos, vídeo y potencia dependen del puerto, el cable y el equipo.",
+            "USB se organiza en **estrella jerárquica**. **HID** normaliza los datos de teclados y ratones.",
+            "USB 2.0 High-Speed alcanza [[480 Mbit/s]], USB 3.2 Gen 2×2 llega a 20 Gbit/s y USB4 v2, a 80 Gbit/s simétricos.",
+            "Thunderbolt 4 alcanza 40 Gbit/s. USB PD 3.1 admite hasta [[240 W]] en EPR."
+          ]
+        },
+        {
+          "title": "Bluetooth",
+          "lines": [
+            "Classic y LE usan [[2,4 GHz]]. **4.0** introdujo LE de bajo consumo.",
+            "**5.0** añadió LE 2M y LE Coded. **5.2** incorporó la base para LE Audio.",
+            "**6.0** estima distancias con Channel Sounding. **7.0** añade HDT de hasta 7,5 Mbit/s."
+          ]
+        },
+        {
+          "title": "Wi-Fi",
+          "lines": [
+            "**Wi-Fi 4** (802.11n) admite 2,4 y 5 GHz. **Wi-Fi 5** (802.11ac) usa 5 GHz.",
+            "**Wi-Fi 6** (802.11ax) usa OFDMA. **6E** añade 6 GHz al mismo estándar.",
+            "**Wi-Fi 7** (802.11be) admite MLO y 320 MHz donde se autorice en 6 GHz. Wi-Fi 8 (802.11bn) está en borrador."
           ]
         },
         {
           "title": "Gestión de dispositivos",
           "lines": [
-            "**Controlador físico**: electrónica. Driver: software del sistema operativo.",
-            "Búfer absorbe diferencias de ritmo; caché reutiliza datos; spool encola trabajos.",
-            "Plug and Play detecta y configura; puede requerir un driver compatible."
+            "El **controlador físico** es hardware. El driver permite al sistema acceder al dispositivo.",
+            "**Windows** administra dispositivos con devmgmt.msc y los enumera con pnputil.",
+            "**macOS** usa Información del Sistema. **Linux** enumera USB con lsusb y módulos con lsmod.",
+            "El **búfer** regula el ritmo, la caché reutiliza datos y el spool encola trabajos.",
+            "**Plug and Play** automatiza la detección y la configuración."
           ]
         },
         {
           "title": "Impresión",
           "lines": [
-            "**Láser**: carga, exposición, revelado, transferencia y fijación con calor/presión.",
-            "**Inyección**: tinta. Impacto: permite formularios multicopia.",
-            "ppp mide resolución; ppm, velocidad. PCL y PostScript describen páginas; IPP permite imprimir en red."
+            "**Láser** sigue carga, exposición, revelado, transferencia y fijación mediante fusor.",
+            "La **matricial** usa impacto y admite formularios autocopiativos. La inyección deposita gotas de tinta.",
+            "**DPI** mide resolución y PPM, velocidad. PCL y PostScript describen páginas. **IPP** usa TCP 631."
           ]
         },
         {
-          "title": "HDD frente a SSD",
+          "title": "Digitalización",
           "lines": [
-            "**HDD**: búsqueda mecánica, latencia rotacional y transferencia; a 6 000 rpm, latencia media ideal de [[5 ms]].",
-            "**SSD**: NAND, controlador y FTL; TRIM indica bloques lógicos que ya no se usan.",
-            "**TBW** y DWPD expresan resistencia de escritura; SMART ayuda a diagnosticar.",
-            "**NAND**: SLC [[1 bit]]/celda; MLC 2, TLC 3, QLC 4. Más bits por celda suelen reducir resistencia."
+            "**ADF** alimenta hojas y dúplex captura ambas caras. El escáner cenital capta libros.",
+            "Píxeles por eje = pulgadas × ppp. Bytes de imagen = píxeles × bits/píxel ÷ 8, sin sobrecarga ni compresión.",
+            "Duplicar los ppp en ambos ejes cuadruplica el tamaño a igual profundidad. Interpolar <u>no añade detalle óptico</u>."
           ]
         },
         {
-          "title": "Interfaces y organización",
+          "title": "Reconocimiento y formatos",
           "lines": [
-            "M.2 nombra el formato, <u>no garantiza el protocolo</u>; NVMe suele usar PCIe.",
-            "Partición, volumen y sistema de archivos son conceptos distintos.",
-            "MBR con sectores de 512 B y [[32 bits]] direcciona hasta [[2 TiB]]; GPT evita esa limitación clásica."
-          ]
-        },
-        {
-          "title": "Local o compartido",
-          "lines": [
-            "**DAS**: conexión directa; **NAS**: archivos (SMB/NFS); **SAN**: bloques (p. ej., iSCSI).",
-            "**Cinta**: acceso secuencial; flash y disco permiten acceso directo por bloques.",
-            "CD ≈ 700 MB; DVD monocapa 4,7 GB; **Blu-ray monocapa 25 GB. LTO**: cinta de archivo."
+            "**OCR** reconoce caracteres y OMR, marcas. WIA es de Windows y TWAIN facilita la captura.",
+            "**JPEG** habitual pierde información. PNG conserva los datos. TIFF admite distintas compresiones."
           ]
         }
       ]
     },
     {
-      "subtitle": "RAID, pantallas y captura",
+      "subtitle": "Almacenamiento, RAID, visualización y videoconferencia",
       "cards": [
+        {
+          "title": "HDD frente a SSD",
+          "lines": [
+            "**HDD** tiene búsqueda mecánica y latencia rotacional. A 6 000 rpm la latencia media ideal es de [[5 ms]].",
+            "**SSD** usa NAND y FTL. TRIM indica bloques lógicos liberados. TBW y DWPD miden resistencia de escritura.",
+            "**S.M.A.R.T.** ayuda a diagnosticar el estado de la unidad.",
+            "**NAND** por celda: SLC 1 bit, MLC 2, TLC 3 y QLC 4."
+          ]
+        },
+        {
+          "title": "Soportes y organización",
+          "lines": [
+            "**LTO** es cinta secuencial. CD ≈ 700 MB, DVD monocapa 4,7 GB y Blu-ray monocapa [[25 GB]].",
+            "**M.2** es el formato. NVMe suele usar PCIe. Partición, volumen y sistema de archivos son conceptos distintos.",
+            "**MBR** con sectores de 512 B y 32 bits direcciona hasta [[2 TiB]]. GPT supera ese límite."
+          ]
+        },
+        {
+          "title": "Local o compartido",
+          "lines": [
+            "**DAS** conecta directamente al equipo, **NAS** sirve archivos (SMB/NFS) y SAN ofrece bloques (iSCSI).",
+            "**UAS** admite varias órdenes pendientes. BOT las procesa secuencialmente."
+          ]
+        },
         {
           "title": "RAID de un vistazo",
           "lines": [
-            "Con n discos equivalentes de capacidad C: RAID 0 = nC, sin tolerancia; RAID 1 (espejo completo) = C.",
-            "**RAID** 5 = (n − 1)C, tolera 1 fallo; RAID 6 = (n − 2)C, tolera 2.",
-            "**RAID** 10 por parejas = nC/2: admite varios fallos si no se pierde una pareja completa.",
-            "**RAID 4**: paridad dedicada; **RAID 5**: distribuida. JBOD: discos independientes o concatenados, sin redundancia intrínseca."
+            "Con n discos iguales de capacidad C, **RAID 0** ofrece nC sin tolerancia y RAID 1 ofrece C.",
+            "En **RAID 3** se reparten bytes y en **RAID 4**, bloques. Ambos usan un disco de paridad dedicado.",
+            "**RAID 5** reparte la paridad, tiene (n − 1)C útiles y tolera un fallo. **RAID 6** tiene (n − 2)C y tolera dos.",
+            "**RAID 1+0** reparte datos entre espejos y tolera un fallo por pareja. RAID 0+1 duplica grupos. Ambos ofrecen nC/2.",
+            "**JBOD** permite discos separados o concatenados, sin redundancia."
           ]
         },
         {
@@ -79,35 +114,19 @@
         {
           "title": "Pantallas",
           "lines": [
-            "Densidad (PPI) = diagonal en píxeles ÷ diagonal en pulgadas. Hz mide refresco, no tiempo de respuesta.",
-            "**1080p**: progresivo; **1080i**: entrelazado. LCD usa retroiluminación; OLED es autoemisivo.",
-            "**VGA** es analógico; HDMI y DisplayPort, digitales.",
-            "**HD**: 1280×720; **Full HD**: 1920×1080; **UHD**: 3840×2160. IPS/TN/VA son tecnologías de panel LCD."
-          ]
-        },
-        {
-          "title": "Escaneado",
-          "lines": [
-            "Píxeles por eje = pulgadas × ppp. Tamaño sin compresión, cabeceras ni relleno = píxeles × bits/píxel ÷ 8.",
-            "Duplicar los ppp en ambos ejes cuadruplica el tamaño a igual profundidad.",
-            "**ADF** alimenta hojas; dúplex captura caras; OCR obtiene texto a partir de imagen."
-          ]
-        },
-        {
-          "title": "Formatos y captura",
-          "lines": [
-            "**JPEG** habitual comprime con pérdida; PNG sin pérdida; TIFF se usa en flujos de archivo.",
-            "Resolución interpolada no recupera detalle óptico.",
-            "Una pantalla táctil añade entrada a la visualización."
+            "**PPI** = diagonal en píxeles ÷ diagonal en pulgadas. Hz mide refresco.",
+            "**1080p** es progresivo y 1080i, entrelazado. LCD usa retroiluminación y OLED es autoemisivo.",
+            "**VGA** es analógico. HDMI y DisplayPort son digitales. EDID indica modos de la pantalla.",
+            "HD es 1280×720, Full HD es 1920×1080 y **UHD** es 3840×2160.",
+            "La **pantalla táctil** combina visualización y entrada."
           ]
         },
         {
           "title": "Videoconferencia",
           "lines": [
-            "Cámara, micrófono, altavoces y códec. La cancelación de eco evita recapturar el audio reproducido.",
-            "**RTP** transporta medios; RTCP informa de la sesión; WebRTC integra comunicación en tiempo real.",
-            "Importan latencia, pérdidas y fluctuación del retardo.",
-            "**SIP** señaliza sesiones; H.323 es otra familia. STUN/TURN/ICE ayudan a establecer comunicación a través de NAT."
+            "Cámara, micrófono, altavoces y códec. La cancelación de eco reduce el audio recapturado.",
+            "**RTP** transporta medios y RTCP informa de la sesión. SIP señaliza sesiones.",
+            "**WebRTC** usa ICE, STUN y TURN para facilitar conexiones a través de NAT. Importan latencia, jitter y pérdidas."
           ]
         }
       ]

@@ -40,7 +40,7 @@ Una longitud de 600 bytes admite desplazamientos de 0 a 599. El desplazamiento 6
 
 ## Pregunta 10 · A
 
-En el modelo de planificación de Windows, Standby identifica al hilo seleccionado para ejecutarse a continuación en un procesador. El hilo está a la espera de que se realice la transferencia de control. [Microsoft Learn, estados de Win32_Thread](https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/win32-thread) · [Bloque II, tema 4, § 2.1](../../bloque-02-tecnologia-basica/tema-04.md#21-procesos-e-hilos) · [Bloque II, tema 4, § 4.2](../../bloque-02-tecnologia-basica/tema-04.md#42-arranque-procesos-y-servicios).
+En el modelo de planificación de Windows, Standby identifica al hilo seleccionado para ejecutarse a continuación en un procesador. El hilo está a la espera de que se realice la transferencia de control. [Microsoft Learn, estados de Win32_Thread](https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/win32-thread) · [Bloque II, tema 4, § 4.2.1](../../bloque-02-tecnologia-basica/tema-04.md#421-estados-y-planificación-de-hilos-en-windows-nt).
 
 ## Pregunta 11 · A
 
@@ -80,7 +80,7 @@ En `usermod -aG soporte ana`, `-G` indica el grupo suplementario y `-a` lo añad
 
 ## Pregunta 20 · B
 
-Tras una llamada correcta a `fork()`, el proceso hijo recibe 0 y el padre recibe el PID del hijo. Cada proceso puede distinguir con ese valor qué rama de ejecución sigue. [POSIX, fork](https://pubs.opengroup.org/onlinepubs/9799919799/functions/fork.html) · [Bloque II, tema 4, § 2.1](../../bloque-02-tecnologia-basica/tema-04.md#21-procesos-e-hilos) · [Bloque II, tema 4, § 5.1](../../bloque-02-tecnologia-basica/tema-04.md#51-origen-familias-y-arquitectura).
+Tras una llamada correcta a `fork()`, el proceso hijo recibe 0 y el padre recibe el PID del hijo. Cada proceso puede distinguir con ese valor qué rama de ejecución sigue. [POSIX, fork](https://pubs.opengroup.org/onlinepubs/9799919799/functions/fork.html) · [Bloque II, tema 4, § 5.1.1](../../bloque-02-tecnologia-basica/tema-04.md#511-creación-de-procesos-y-memoria-en-unix-y-linux).
 
 ## Pregunta 21 · A
 
@@ -144,7 +144,7 @@ El archivo necesita tres clústeres y recibe 3 × 4096 = 12 288 bytes de espacio
 
 ## Pregunta 36 · A
 
-El código `Z` de `ps` identifica un proceso zombi. Ya ha terminado y queda una entrada para conservar su estado de salida hasta que el padre lo recoja. [Manual de ps, códigos de estado](https://man7.org/linux/man-pages/man1/ps.1.html) · [Bloque II, tema 4, § 2.1](../../bloque-02-tecnologia-basica/tema-04.md#21-procesos-e-hilos) · [Bloque II, tema 4, § 5.8](../../bloque-02-tecnologia-basica/tema-04.md#58-shell-y-comandos-unixlinux).
+El código `Z` de `ps` identifica un proceso zombi. Ya ha terminado y queda una entrada para conservar su estado de salida hasta que el padre lo recoja. [Manual de ps, códigos de estado](https://man7.org/linux/man-pages/man1/ps.1.html) · [Bloque II, tema 4, § 5.8.6](../../bloque-02-tecnologia-basica/tema-04.md#586-procesos-memoria-y-rendimiento).
 
 ## Pregunta 37 · C
 
@@ -156,7 +156,7 @@ Con Round Robin, las tareas que todavía tienen trabajo vuelven a la cola al ago
 
 ## Pregunta 39 · D
 
-Para tareas normales en Linux, un valor nice menor se traduce en una prioridad relativa más favorable. −20 es el extremo que más favorece al proceso dentro de ese intervalo. [Manual de nice en Linux](https://man7.org/linux/man-pages/man2/nice.2.html) · [Bloque II, tema 4, § 2.2](../../bloque-02-tecnologia-basica/tema-04.md#22-planificación-del-procesador) · [Bloque II, tema 4, § 5.8](../../bloque-02-tecnologia-basica/tema-04.md#58-shell-y-comandos-unixlinux).
+Para tareas normales en Linux, un valor nice menor se traduce en una prioridad relativa más favorable. −20 es el extremo que más favorece al proceso dentro de ese intervalo. [Manual de nice en Linux](https://man7.org/linux/man-pages/man2/nice.2.html) · [Bloque II, tema 4, § 5.8.6](../../bloque-02-tecnologia-basica/tema-04.md#586-procesos-memoria-y-rendimiento).
 
 ## Pregunta 40 · D
 
@@ -372,7 +372,7 @@ El código principal `R` de `ps` aplica a tareas que se están ejecutando o que 
 
 ## Pregunta 93 · C
 
-`execve()` sustituye la imagen del proceso que hizo la llamada y mantiene su PID. La creación de un proceso hijo corresponde a una operación como `fork()`. [Manual de Linux, execve](https://man7.org/linux/man-pages/man2/execve.2.html) · [Bloque II, tema 4, § 2.1](../../bloque-02-tecnologia-basica/tema-04.md#21-procesos-e-hilos).
+`execve()` sustituye la imagen del proceso que hizo la llamada y mantiene su PID. La creación de un proceso hijo corresponde a una operación como `fork()`. [Manual de Linux, execve](https://man7.org/linux/man-pages/man2/execve.2.html) · [Bloque II, tema 4, § 5.1.1](../../bloque-02-tecnologia-basica/tema-04.md#511-creación-de-procesos-y-memoria-en-unix-y-linux).
 
 ## Pregunta 94 · B
 

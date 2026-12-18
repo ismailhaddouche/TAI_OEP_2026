@@ -108,17 +108,13 @@ Arranque: firmware inicializa hardware y selecciona cargador; este carga núcleo
 
 ## 2. Gestión de recursos
 
+La gestión de recursos determina cuándo puede ejecutarse una tarea, qué memoria puede utilizar y cómo accede a los dispositivos. Al terminar la tarea, el sistema recupera los recursos que dejan de estar en uso.
+
 ### 2.1. Procesos e hilos
 
-Unix/Linux: `fork()` crea un hijo; devuelve su PID al padre y 0 al hijo. Error: −1 al padre, sin hijo. Copia lógica del espacio de direcciones, normalmente mediante copia en escritura (copy-on-write).
+Un <u>programa</u> contiene instrucciones y datos. Un <u>proceso</u> es una instancia de un programa que el sistema ha puesto en marcha, con un espacio de direcciones y recursos asociados. Un <u>hilo</u> es una secuencia de ejecución dentro de un proceso. Los hilos de un mismo proceso comparten su espacio de direcciones y sus recursos abiertos, y cada uno conserva su pila y su contexto de CPU.
 
-Una llamada exitosa a `execve()` sustituye la imagen del proceso por la de otro programa y conserva su PID.
-
-Programa: código pasivo. <u>Proceso</u>: instancia en ejecución con recursos, espacio de direcciones y control. Hilo: unidad de ejecución del proceso; comparte recursos y espacio de direcciones, con pila y contexto propios.
-
-PCB (Process Control Block, bloque de control de proceso): PID, estado, prioridad, contexto de CPU, referencias a memoria y recursos abiertos. Representación según SO.
-
-Estados específicos: hilos de Windows (4.2.1) y tareas de Linux (5.8.6).
+En el modelo general, el bloque de control de proceso (PCB, Process Control Block) reúne datos como el identificador de proceso (PID), el estado, la prioridad, la información de contexto de CPU y las referencias a memoria y recursos abiertos. El sistema utiliza estos datos para gestionar el proceso y reanudar su ejecución.
 
 **Modelo teórico de cinco estados de un proceso**
 
@@ -163,14 +159,16 @@ Cambio de contexto: guarda y restaura estados de ejecución; tiene coste y puede
 
 | Región del espacio de direcciones | Contenido |
 | --- | --- |
-| Text | Instrucciones del programa. |
-| Data / BSS | Datos estáticos inicializados o inicialmente a cero. |
-| Heap | Memoria de asignación dinámica. |
-| Stack | Pila de ejecución con información de llamadas, retornos y datos locales. |
+| Código (text) | Instrucciones del programa. |
+| Datos estáticos (data y BSS) | Datos con valores iniciales y datos que se inicializan a cero. |
+| Memoria dinámica (heap) | Espacio para asignaciones de memoria durante la ejecución. |
+| Pilas (stack) | Información de llamadas, retornos y datos locales de cada hilo. |
 
 TCB (Thread Control Block): TID, registros y estado de planificación. Modelos usuario/núcleo: muchos a uno (varios hilos de usuario por hilo del núcleo, sin paralelismo entre ellos), uno a uno (una entidad del núcleo por hilo) y muchos a muchos.
 
 Suspendido: temporalmente no planificable; distinto de bloqueado. Puede asociarse al intercambio de memoria, sin exigir que todas sus páginas estén en disco.
+
+Los estados concretos de ejecución se desarrollan en [4.2.1. Estados y planificación de hilos en Windows NT](#421-estados-y-planificación-de-hilos-en-windows-nt) y [5.8.6. Procesos, memoria y rendimiento en Unix/Linux](#586-procesos-memoria-y-rendimiento).
 
 ### 2.2. Planificación del procesador
 
@@ -216,7 +214,7 @@ Finalización: A = 9, B = 8, C = 5. Esperas: 4, 5 y 4; media 13/3 ≈ 4,33. Resp
 
 ### 2.3. Comunicación, sincronización e interbloqueo
 
-IPC (Inter-Process Communication): memoria compartida, tuberías, sockets, colas de mensajes y señales. Sección crítica: código que accede a recursos compartidos y requiere coordinación.
+La <u>comunicación entre procesos</u> (IPC, Inter-Process Communication) permite intercambiar datos mediante mecanismos como memoria compartida, tuberías, sockets y colas de mensajes. Una <u>sección crítica</u> es una parte del código que accede a recursos compartidos y requiere coordinación.
 
 | Mecanismo | Función |
 | --- | --- |
@@ -364,7 +362,7 @@ NRU (Not Recently Used) agrupa las páginas mediante bits R (referencia) y M (mo
 
 R se reinicia periódicamente según implementación. Página modificada: posible escritura. Anomalía de Belady: más marcos pueden causar más fallos con FIFO; no con LRU ni óptimo clásicos.
 
-Swap: intercambio con almacenamiento auxiliar. Hiperpaginación (thrashing): exceso de fallos y transferencias de páginas. Memoria virtual ≠ caché.
+El sistema puede utilizar almacenamiento auxiliar como respaldo de algunas páginas y recuperarlas cuando se necesiten. La <u>hiperpaginación</u> (thrashing) ocurre cuando el exceso de fallos y transferencias de páginas reduce el tiempo dedicado a trabajo útil. La memoria virtual organiza y protege espacios de direcciones. Una caché conserva datos reutilizables para acelerar accesos posteriores.
 
 ![Correspondencia de cuatro páginas virtuales con marcos físicos no contiguos mediante una tabla de páginas implícita.](../../recursos/imagenes/paginacion-marcos.svg)
 
@@ -503,7 +501,7 @@ En el arranque moderno, Windows Boot Manager lee la configuración de BCD (Boot 
 | `winlogon.exe` | Gestión del inicio de sesión interactivo. |
 | `explorer.exe` | Shell gráfico habitual del usuario. |
 
-SCM (Service Control Manager): servicios automáticos, manuales o condicionados. Administrador de tareas: procesos y consumo. `pagefile.sys`: respaldo de memoria comprometida y diagnóstico; `hiberfil.sys`: hibernación e inicio rápido cuando procede.
+SCM (Service Control Manager): servicios automáticos, manuales o condicionados. Administrador de tareas: procesos y consumo. `hiberfil.sys`: hibernación e inicio rápido cuando procede.
 
 Las versiones de Windows NT anteriores a Vista utilizaban NTLDR y `boot.ini`. `winresume` reanuda el equipo tras hibernar y `svchost.exe` aloja servicios implementados como bibliotecas.
 
@@ -580,6 +578,12 @@ flowchart TD
 ```
 
 Flechas continuas: ciclo principal; discontinuas: transiciones posibles. Planificación preventiva por prioridad de hilo; reparto de intervalos entre listos de igual prioridad. Suspensión mediante contador ≠ Standby/Transition. «No responde» no es un estado del planificador.
+
+#### 4.2.2. Creación de procesos y memoria en Windows
+
+La API Win32 `CreateProcess` crea un proceso nuevo para el ejecutable indicado, junto con su hilo principal. Devuelve identificadores y manejadores del proceso y del hilo. Objetos de sincronización de Win32 como los eventos, los mutex y los semáforos permiten coordinar hilos y procesos.
+
+El archivo de paginación `pagefile.sys` sirve de respaldo para determinadas páginas modificadas, amplía el límite de memoria comprometida del sistema y puede utilizarse para volcados de diagnóstico, según la configuración.
 
 ### 4.3. Directorios y rutas de Windows
 
@@ -1151,6 +1155,16 @@ flowchart TD
 Linux: núcleo monolítico modular; VFS (Virtual File System): interfaz común de sistemas de archivos. Espacio usuario: aplicaciones, bibliotecas, demonios. X11/Wayland: interacción gráfica; GNOME/KDE Plasma: escritorios.
 
 macOS: Darwin/XNU; Finder, Aqua, Cocoa, llavero, FileVault (cifrado de volumen), Time Machine (copias). APFS sucedió a HFS+. Homebrew: gestor de terceros. Boot Camp: Mac Intel, no todos los Mac.
+
+En macOS, el Monitor de Actividad muestra la presión de memoria, la memoria comprimida y el espacio de intercambio utilizado. El sistema puede comprimir datos en RAM para dejar espacio libre a otras aplicaciones.
+
+#### 5.1.1. Creación de procesos y memoria en Unix y Linux
+
+En sistemas Unix y compatibles con POSIX, `fork()` crea un proceso hijo. Si la llamada tiene éxito, el padre recibe el PID del hijo y el hijo recibe 0. Si falla, devuelve −1 al padre y la creación se cancela. En Linux, la copia en escritura (copy-on-write) permite compartir inicialmente páginas privadas y copiarlas cuando se modifican.
+
+Una llamada exitosa a `execve()` sustituye la imagen del proceso por la de otro programa y conserva el PID. Cuando un hijo termina, el padre puede recoger su estado de salida con `wait()` o `waitpid()`. El hijo terminado permanece como proceso zombi mientras el sistema conserva ese estado pendiente de recogida. Las señales notifican eventos a los procesos, como una petición de terminación.
+
+En Linux, un archivo o una partición de intercambio (swap) permite respaldar páginas de memoria que el sistema retira de la RAM. La prioridad relativa y los estados de las tareas se explican en [5.8.6. Procesos, memoria y rendimiento](#586-procesos-memoria-y-rendimiento).
 
 ### 5.2. Arranque y servicios
 
@@ -2040,6 +2054,8 @@ flowchart TD
 
 Dalvik: entorno histórico anterior a ART. Android asigna por defecto un identificador de usuario Linux (UID) a cada aplicación para aislar sus recursos. SELinux añade controles obligatorios. Los permisos peligrosos pueden requerir autorización del usuario según la versión y la API. APK es un paquete instalable. AAB es un formato de publicación para generar APK.
 
+Android clasifica los procesos según su importancia para el usuario. Protege los procesos de primer plano y puede finalizar los procesos que mantiene en caché para liberar memoria cuando la necesitan aplicaciones activas.
+
 | Ubicación conceptual | Función |
 | --- | --- |
 | `/system` | Componentes del sistema Android. |
@@ -2106,6 +2122,8 @@ flowchart TD
 
 APFS: CoW de metadatos e instantáneas. Los volúmenes de un contenedor APFS comparten el espacio disponible, sujeto a las reservas y cuotas que se configuren. La protección de datos utiliza claves, clases de protección y mecanismos hardware. Las aplicaciones tienen acceso restringido a la jerarquía de archivos.
 
+iOS y iPadOS pueden avisar a las aplicaciones de que hay poca memoria para que liberen recursos. Si la presión de memoria persiste, el sistema puede terminar una aplicación para recuperar memoria e identificarlo en un informe jetsam.
+
 UIKit/SwiftUI (declarativo): interfaces; Foundation: tipos y servicios básicos; Xcode: IDE y simulación; Swift/Objective-C: lenguajes. Multiplataforma: React Native, Flutter (Dart), .NET MAUI, híbridas WebView. Históricas: Xamarin, PhoneGap. PWA: web con posible instalación y uso sin conexión según navegador/aplicación.
 
 ### 7.4. Otras plataformas y administración móvil
@@ -2130,6 +2148,9 @@ La administración debe distinguir datos personales y corporativos y respetar lo
 
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).
 - [Microsoft Learn — Processes and Threads](https://learn.microsoft.com/en-us/windows/win32/procthread/processes-and-threads).
+- [Microsoft Learn — Creación de procesos](https://learn.microsoft.com/en-us/windows/win32/procthread/creating-processes).
+- [Microsoft Learn — Objetos de sincronización de Win32](https://learn.microsoft.com/en-us/windows/desktop/Sync/synchronization-objects).
+- [Microsoft Learn — Archivo de paginación](https://learn.microsoft.com/en-us/windows/client-management/introduction-page-file).
 - [Microsoft Learn — Win32_Thread](https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/win32-thread).
 - [Microsoft Learn — ETW CSwitch](https://learn.microsoft.com/en-us/windows/win32/etw/cswitch).
 - [Linux Kernel — The /proc Filesystem](https://docs.kernel.org/filesystems/proc.html).
@@ -2152,6 +2173,7 @@ La administración debe distinguir datos personales y corporativos y respetar lo
 - [Linux Kernel — Virtual File System](https://docs.kernel.org/filesystems/vfs.html).
 - [Linux Kernel — ext4](https://docs.kernel.org/filesystems/ext4/index.html).
 - [Linux Kernel — Memory management](https://docs.kernel.org/admin-guide/mm/index.html).
+- [Linux Kernel — Conceptos de gestión de memoria](https://docs.kernel.org/admin-guide/mm/concepts.html).
 - [Btrfs — Documentación](https://btrfs.readthedocs.io/).
 - [OpenZFS — Documentación](https://openzfs.github.io/openzfs-docs/).
 - [GNU — Coreutils manual](https://www.gnu.org/software/coreutils/manual/coreutils.html).
@@ -2161,12 +2183,17 @@ La administración debe distinguir datos personales y corporativos y respetar lo
 - [Debian — Reference](https://www.debian.org/doc/manuals/debian-reference/).
 - [Red Hat — Documentation](https://docs.redhat.com/).
 - [Android Developers — Arquitectura de la plataforma](https://developer.android.com/guide/platform).
+- [Android Developers — Procesos y ciclo de vida de aplicaciones](https://developer.android.com/guide/components/activities/process-lifecycle).
 - [Android Open Source Project — Security](https://source.android.com/docs/security).
 - [Android Open Source Project — File-based encryption](https://source.android.com/docs/security/features/encryption/file-based).
 - [Apple — Platform Security](https://support.apple.com/guide/security/welcome/web).
+- [Apple — Uso de memoria en Monitor de Actividad](https://support.apple.com/es-es/guide/activity-monitor/-actmntr1004/mac).
+- [Apple Developer — Presión de memoria e informes jetsam](https://developer.apple.com/documentation/xcode/identifying-high-memory-use-with-jetsam-event-reports).
 - [Apple — File system formats](https://support.apple.com/guide/disk-utility/file-system-formats-dsku19ed921c/mac).
 - [Microsoft Learn — Comparación de WSL 1 y WSL 2](https://learn.microsoft.com/en-us/windows/wsl/compare-versions/).
 - [Linux manual — execve(2)](https://man7.org/linux/man-pages/man2/execve.2.html).
+- [Linux manual — fork(2)](https://man7.org/linux/man-pages/man2/fork.2.html).
+- [Linux manual — wait(2) y waitpid(2)](https://man7.org/linux/man-pages/man2/wait.2.html).
 - [Linux manual — umask(2)](https://man7.org/linux/man-pages/man2/umask.2.html).
 - [Microsoft Learn — Características retiradas de Windows](https://learn.microsoft.com/en-us/windows/whats-new/removed-features).
 - [Microsoft Learn — WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/).
