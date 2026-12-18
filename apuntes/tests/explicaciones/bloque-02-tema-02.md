@@ -40,7 +40,7 @@ RAID 0 reparte los datos entre los discos sin reservar espacio para copia ni par
 
 ## Pregunta 10 · A
 
-`lsusb` enumera los dispositivos USB que Linux ha detectado. Los datos de identificación de la salida permiten localizar el periférico conectado. [Manual de lsusb](https://man7.org/linux/man-pages/man8/lsusb.8.html) · [Bloque II, tema 2, § 3.1](../../bloque-02-tecnologia-basica/tema-02.md#31-detección-instalación-y-controladores).
+`lsusb` enumera los dispositivos USB que Linux ha detectado. Los datos de identificación de la salida permiten localizar el periférico conectado. [Manual de lsusb](https://man7.org/linux/man-pages/man8/lsusb.8.html) · [Bloque II, tema 2, § 3.1.1](../../bloque-02-tecnologia-basica/tema-02.md#311-herramientas-de-administración-de-hardware-y-periféricos).
 
 ## Pregunta 11 · A
 
@@ -172,7 +172,7 @@ El búfer de jitter retiene paquetes brevemente para reproducirlos a intervalos 
 
 ## Pregunta 43 · C
 
-`dmesg` muestra los mensajes del búfer de registro del núcleo de Linux, si se dispone de los permisos correspondientes. Puede mostrar detecciones y errores de dispositivos. [Manual de dmesg](https://man7.org/linux/man-pages/man1/dmesg.1.html) · [Bloque II, tema 2, § 3.1](../../bloque-02-tecnologia-basica/tema-02.md#31-detección-instalación-y-controladores).
+`dmesg` muestra los mensajes del búfer de registro del núcleo de Linux, si se dispone de los permisos correspondientes. Puede mostrar detecciones y errores de dispositivos. [Manual de dmesg](https://man7.org/linux/man-pages/man1/dmesg.1.html) · [Bloque II, tema 2, § 3.1.1](../../bloque-02-tecnologia-basica/tema-02.md#311-herramientas-de-administración-de-hardware-y-periféricos).
 
 ## Pregunta 44 · D
 
@@ -368,7 +368,7 @@ Una impresora LED usa una matriz de diodos para exponer el fotoconductor. Esa et
 
 ## Pregunta 92 · B
 
-`devmgmt.msc` abre el complemento Administrador de dispositivos de la consola de Microsoft. Desde allí se pueden consultar los dispositivos y sus controladores. [Microsoft Learn, Administrador de dispositivos](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/using-device-manager) · [Bloque II, tema 2, § 3.1](../../bloque-02-tecnologia-basica/tema-02.md#31-detección-instalación-y-controladores).
+`devmgmt.msc` abre el complemento Administrador de dispositivos de la consola de Microsoft. Desde allí se pueden consultar los dispositivos y sus controladores. [Microsoft Learn, Administrador de dispositivos](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/using-device-manager) · [Bloque II, tema 2, § 3.1.1](../../bloque-02-tecnologia-basica/tema-02.md#311-herramientas-de-administración-de-hardware-y-periféricos).
 
 ## Pregunta 93 · A
 

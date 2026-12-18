@@ -247,18 +247,28 @@ Plug and Play (PnP): detección, configuración y asignación automática de rec
 | Mantenimiento | Aplicar actualizaciones autorizadas y conservar la configuración necesaria. |
 | Retirada | Liberar recursos y desconectar de forma segura. |
 
-En Linux, los drivers pueden integrarse en el núcleo o cargarse como módulos.
-
-| Herramienta | Función |
-| --- | --- |
-| `devmgmt.msc` (Windows) | Administrador de dispositivos. |
-| `lsusb` (Linux) | Información sobre dispositivos USB. |
-| `lspci` (Linux) | Información sobre dispositivos PCI y PCIe. |
-| `dmesg` (Linux) | Consulta de mensajes del núcleo, según los permisos del usuario. |
-
 Diagnóstico: conexión y alimentación → detección → controlador → recursos y permisos → aplicación y registros.
 
 Retirada segura: completar escrituras pendientes de caché y desmontar el volumen.
+
+#### 3.1.1. Herramientas de administración de hardware y periféricos
+
+| Sistema | Herramienta | Función |
+| --- | --- | --- |
+| Windows | Administrador de dispositivos (`devmgmt.msc`) | Muestra los dispositivos detectados, su estado y el controlador asociado. Permite administrar dispositivos y controladores. |
+| Windows | Información del sistema (`msinfo32`) | Reúne datos del hardware, los componentes del sistema y el entorno de software. |
+| Windows | `pnputil /enum-devices` | Enumera los dispositivos Plug and Play. La opción `/connected` filtra los conectados. |
+| Windows | Visor de eventos (`eventvwr.msc`) | Consulta los registros de Windows, incluido el registro Sistema para investigar avisos y errores. |
+| macOS | Información del Sistema y `system_profiler` | Generan un informe de hardware y software, desde la aplicación gráfica o desde Terminal. El informe incluye hardware instalado y conectado. |
+| macOS | Consola | Permite consultar y filtrar los mensajes de registro, incluidos errores y eventos del sistema. |
+| macOS | Utilidad de Discos | Muestra las unidades y sus volúmenes. Primera Ayuda permite comprobar la estructura del almacenamiento y reparar ciertos errores. |
+| macOS | Diagnóstico Apple | Ejecuta pruebas para identificar problemas en componentes internos del Mac. |
+| Linux | `lsusb` | Enumera dispositivos USB detectados. |
+| Linux | `lspci` | Enumera dispositivos PCI y PCIe. |
+| Linux | `lsmod` | Lista los módulos del núcleo cargados en ese momento. |
+| Linux | `dmesg` | Muestra mensajes del núcleo, según los permisos del usuario. |
+
+En Linux, los controladores pueden integrarse en el núcleo o cargarse como módulos. `lsmod` permite comprobar los controladores cargados como módulos.
 
 ### 3.2. Controlador físico e interacción con la CPU
 
@@ -1578,11 +1588,21 @@ Configuración: cámara, micrófono, altavoces, permisos, actualizaciones y cone
 - [USB Implementers Forum — Especificaciones HID](https://www.usb.org/hid).
 - [USB Implementers Forum — Requisitos de conformidad y alimentación](https://compliance.usb.org/index.asp?UpdateFile=Policies).
 - [Microsoft Learn — USB en Windows y protocolos de almacenamiento](https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/usb-faq--introductory-level).
+- [Microsoft Learn — Inventario de dispositivos y controladores en Windows](https://learn.microsoft.com/es-es/windows-hardware/drivers/driversecurity/create-a-driver-inventory).
+- [Microsoft Learn — Sintaxis de PnPUtil](https://learn.microsoft.com/es-es/windows-hardware/drivers/devtest/pnputil-command-syntax).
+- [Microsoft Learn — Consulta de registros en el Visor de eventos](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/chkdsk#viewing-chkdsk-logs).
+- [Linux Kernel — Kbuild y módulos integrados](https://docs.kernel.org/kbuild/kbuild.html#modules-builtin).
+- [kmod — Manual de lsmod](https://man7.org/linux/man-pages/man8/lsmod.8.html).
 - [Bluetooth SIG — Visión general de la tecnología Bluetooth](https://www.bluetooth.com/learn-about-Bluetooth/tech-overview/).
 - [Bluetooth SIG — Human Interface Device Profile](https://www.bluetooth.com/specifications/specs/human-interface-device-profile-1-0/).
 - [Bluetooth SIG — HID over GATT Profile](https://www.bluetooth.com/specifications/specs/hid-over-gatt-profile-hogp/).
 - [Apple — Conectores de iPhone 14 y iPhone 15](https://www.apple.com/es/iphone/compare/?modelList=iphone-15%2Ciphone-15-pro%2Ciphone-14).
 - [Apple — Conectores FireWire](https://help.apple.com/logicpro/mac/9.1.6/en/logicpro/usermanual/chapter_2_section_2.html).
+- [Apple — Información del Sistema del Mac](https://support.apple.com/es-es/guide/mac-help/syspr35536/mac).
+- [macOS — Manual de system_profiler](https://manp.gs/mac/8/system_profiler).
+- [Apple — Mensajes de registro en Consola](https://support.apple.com/es-es/guide/console/cnsl1012/mac).
+- [Apple — Primera Ayuda en Utilidad de Discos](https://support.apple.com/es-es/102611).
+- [Apple — Diagnóstico Apple](https://support.apple.com/es-es/102550).
 - [Epson — Conexiones de impresoras por puerto paralelo y USB](https://files.support.epson.com/htmldocs/sc87__/sc87__ug6/notes.htm).
 - [Printer Working Group — IPP Everywhere](https://www.pwg.org/ipp/everywhere.html).
 - [Printer Working Group — Internet Printing Protocol](https://www.pwg.org/ipp/).
