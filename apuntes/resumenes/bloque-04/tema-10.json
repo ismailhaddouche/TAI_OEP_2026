@@ -52,7 +52,7 @@
         {
           "title": "Topologías",
           "lines": [
-            "**Estrella**: nodos conectados a un punto central; malla aporta caminos alternativos.",
+            "**Bus** (terminadores), **estrella** (nodo central), **anillo**/doble, **árbol**, **malla** (completa/parcial) e **híbrida**.",
             "Acceso conecta equipos; distribución agrega redes; núcleo transporta entre áreas.",
             "Topología física no siempre coincide con el flujo lógico."
           ]

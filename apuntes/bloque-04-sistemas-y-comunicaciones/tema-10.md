@@ -33,16 +33,18 @@ Topología física: disposición de enlaces. Lógica: circulación de informaci�
 
 | Topología | Características |
 | --- | --- |
-| Bus | Medio compartido; fallo troncal afecta segmento. Terminador de impedancia en ambos extremos del coaxial evita reflexiones. |
+| Punto a punto | Enlace directo dedicado entre dos nodos. |
+| Bus | Medio compartido; fallo troncal afecta al segmento. Terminador de impedancia en ambos extremos del coaxial evita reflexiones. |
 | Estrella | Enlaces individuales hacia un dispositivo central. |
-| Anillo | Cada nodo conecta con otros dos formando un circuito. |
-| Árbol | Estrellas o ramas conectadas jerárquicamente. |
-| Malla | Caminos redundantes; malla completa: enlace entre cada par de nodos. |
-| Híbrida | Combinación de topologías. |
+| Árbol | Estrellas o ramas conectadas jerárquicamente (estrella extendida). |
+| Anillo | Cada nodo conecta con otros dos formando un circuito cerrado. |
+| Doble anillo | Dos anillos concéntricos que aportan redundancia frente a fallos (como en FDDI). |
+| Malla | Caminos redundantes; malla completa conecta cada par de nodos (`n(n - 1)/2` enlaces) y malla parcial solo algunos pares. |
+| Híbrida | Combinación de distintas topologías (por ejemplo, estrella y bus). |
 
 Una red Ethernet con hub puede presentar una estrella física, pero todos sus equipos comparten el medio lógico y el dominio de colisión. Un switch establece enlaces independientes por puerto; en funcionamiento full-duplex no hay colisiones en esos enlaces. Los indicadores LED suelen informar del estado del enlace, actividad o velocidad, según el fabricante.
 
-![Cuatro topologías físicas esquemáticas: bus, estrella, anillo y malla completa de cuatro nodos.](../../recursos/imagenes/topologias-fisicas-red.svg)
+![Ocho topologías físicas esquemáticas: punto a punto, bus, estrella, árbol, anillo, doble anillo, malla completa e híbrida.](../../recursos/imagenes/topologias-fisicas-red.svg)
 
 POL (Passive Optical LAN o POLAN) aplica una red óptica pasiva (PON) a la red local de un edificio. Una OLT (Optical Line Terminal) central transmite por fibra hasta un divisor óptico pasivo, que distribuye la señal hacia las unidades o terminales ópticos ONU/ONT. El divisor no necesita alimentación eléctrica; los equipos de los extremos sí.
 
