@@ -619,47 +619,65 @@ Batch: conjuntos delimitados (estadísticas diarias). Streaming: procesamiento d
 
 ### 11.1. Características
 
+El <u>procesamiento transaccional en línea</u> (OLTP, Online Transaction Processing) gestiona la operativa cotidiana de un sistema de información mediante transacciones breves, frecuentes y concurrentes. El <u>procesamiento analítico en línea</u> (OLAP, Online Analytical Processing) consulta grandes volúmenes de datos históricos e integrados para analizar tendencias, comparar indicadores y apoyar la toma de decisiones.
+
 | Aspecto | OLTP | OLAP |
 | --- | --- | --- |
-| Denominación | Online Transaction Processing | Online Analytical Processing |
-| Finalidad | Registrar transacciones. | Analizar datos y tendencias. |
-| Datos | Actuales, detallados, operativos. | Integrados, históricos, detallados o agregados. |
-| Operaciones | Lecturas y escrituras breves, concurrentes. | Consultas complejas y agregaciones. |
-| Diseño habitual | Normalizado; integridad ACID. | Dimensional u optimizado para análisis. |
-| Ejemplo | Alta de solicitud. | Solicitudes por servicio, región y año. |
+| Finalidad | Registrar y actualizar transacciones operativas. | Analizar datos históricos, tendencias y agregaciones. |
+| Usuarios | Personal operativo, ciudadanía y aplicaciones de gestión. | Analistas, gestores y dirección. |
+| Datos | Actuales, detallados y volátiles. | Integrados, históricos, detallados o agregados, no volátiles. |
+| Operaciones | Lecturas y escrituras breves (alta, baja, modificación), muy concurrentes. | Lecturas masivas, consultas complejas y agregaciones multidimensionales. |
+| Volumen por consulta | Pocos registros por transacción. | Miles o millones de registros agregados. |
+| Diseño y modelo | Normalizado (habitualmente hasta 3FN) para evitar anomalías de actualización. | Dimensional (estrella, copo de nieve) o desnormalizado para reducir uniones. |
+| Integridad y rendimiento | Propiedades ACID, baja latencia de escritura, bloqueo fino o control multiversión. | Cargas periódicas o incrementales, escaneo masivo y almacenamiento columnar o precalculado. |
+| Ejemplo | Alta o modificación de una solicitud. | Solicitudes resueltas por servicio, provincia y año. |
 
-El cubo OLAP representa medidas en función de dimensiones y jerarquías (año, trimestre, mes, día). No requiere almacenamiento físico multidimensional. OLTP alimenta almacenes analíticos mediante integración de datos.
+En producción, las cargas OLTP y OLAP suelen separarse porque las consultas analíticas pesadas consumen memoria, entrada/salida y bloqueos que degradarían la latencia transaccional. Los sistemas OLTP alimentan al almacén analítico mediante procesos ETL, ELT o captura de cambios (CDC), descritos en el apartado 9.2. No obstante, existen arquitecturas HTAP (Hybrid Transactional/Analytical Processing) que combinan ambas cargas sobre datos recientes para reducir el retardo del análisis sin depender exclusivamente de cargas por lotes.
+
+El análisis OLAP se apoya en el <u>cubo OLAP</u> (o hipercubo cuando supera tres dimensiones), una abstracción lógica que organiza <u>medidas</u> numéricas cuantificables (como número de solicitudes o importe) según <u>dimensiones</u> de análisis (como tiempo, servicio o territorio). Cada dimensión contiene miembros concretos y puede estructurarse en jerarquías de agregación (por ejemplo, año → trimestre → mes → día). El cubo es una representación lógica y no exige almacenamiento físico multidimensional.
 
 ### 11.2. Modalidades
 
+Las modalidades de almacenamiento OLAP se diferencian según dónde residen los datos de detalle y las agregaciones precalculadas.
+
 | Modalidad | Significado y característica |
 | --- | --- |
-| MOLAP (Multidimensional OLAP) | Copia del detalle y agregaciones en estructuras multidimensionales. |
-| ROLAP (Relational OLAP) | Datos de detalle y, si se materializan, agregaciones en estructuras relacionales. |
-| HOLAP (Hybrid OLAP) | Combina ambos almacenamientos. En Analysis Services, conserva el detalle en el origen relacional y las agregaciones en estructuras multidimensionales. |
-| WOLAP (Web OLAP) | Acceso mediante tecnologías web. |
-| RTOLAP (Real-Time OLAP) | Análisis con datos actualizados en tiempo real. |
-| SOLAP (Spatial OLAP) | Análisis multidimensional de datos espaciales. |
-| DOLAP (Desktop OLAP) | Análisis en escritorio, habitualmente con datos locales. |
+| MOLAP (Multidimensional OLAP) | Copia el detalle y almacena las agregaciones en estructuras multidimensionales propias. |
+| ROLAP (Relational OLAP) | Mantiene el detalle en un SGBD relacional y, si materializa agregaciones, las guarda en tablas o vistas relacionales. |
+| HOLAP (Hybrid OLAP) | Combina ambos almacenamientos; en Analysis Services conserva el detalle en el origen relacional y las agregaciones en estructuras multidimensionales. |
+| WOLAP (Web OLAP) | Acceso a funciones OLAP mediante navegador y tecnologías web. |
+| RTOLAP (Real-Time OLAP) | Análisis multidimensional con datos actualizados en tiempo real o casi real. |
+| SOLAP (Spatial OLAP) | Análisis multidimensional combinado con datos geográficos y sistemas de información geográfica (SIG). |
+| DOLAP (Desktop OLAP) | Análisis en el puesto de escritorio, habitualmente descargando un subconjunto de datos en local. |
 
-Las cuatro últimas modalidades describen características adicionales, compatibles con los modelos de almacenamiento principales.
+MOLAP ofrece tiempos de respuesta muy rápidos en consultas complejas al precalcular y comprimir las agregaciones, aunque exige un procesamiento previo, escala peor con volúmenes masivos de detalle y puede sufrir un crecimiento desproporcionado en cubos muy dispersos. ROLAP aprovecha la escalabilidad del SGBD relacional (esquemas en estrella o copo de nieve, índices y particionado) sin duplicar toda la base, a costa de mayor latencia cuando resuelve uniones y agregaciones en tiempo de ejecución. HOLAP equilibra ambos enfoques al evitar la duplicación completa del detalle sin renunciar a agregaciones multidimensionales rápidas, aunque añade complejidad de administración y sincronización.
+
+Las cuatro últimas modalidades (WOLAP, RTOLAP, SOLAP y DOLAP) describen características de acceso, actualidad, naturaleza espacial o despliegue compatibles con los modelos de almacenamiento principales. En plataformas modernas como Power BI o Analysis Services en modo tabular, el almacenamiento columnar comprimido en memoria RAM permite obtener respuestas rápidas directamente sobre modelos tabulares relacionales.
 
 ### 11.3. Operaciones y lenguajes
 
 | Operación | Función |
 | --- | --- |
-| Drill-down | Descender a mayor detalle (año → trimestre → mes). |
-| Roll-up / drill-up | Agregar a un nivel superior. |
-| Slice | Fijar un valor de una dimensión. |
-| Dice | Seleccionar subconjunto de varias dimensiones o valores. |
-| Pivot | Reorientar ejes de presentación. |
-| Drill-through | Acceder a registros subyacentes a un valor agregado. |
+| Drill-down | Descender a mayor detalle dentro de una jerarquía (año → trimestre → mes). |
+| Roll-up / drill-up | Agregar a un nivel superior de la jerarquía. |
+| Slice | Fijar un único valor en una dimensión para obtener un corte del cubo. |
+| Dice | Seleccionar un subconjunto de varios valores o rangos en varias dimensiones. |
+| Pivot | Reorientar los ejes de presentación del análisis. |
+| Drill-through | Acceder a los registros individuales subyacentes a un valor agregado. |
 
 ![Cubo conceptual con dimensiones producto, tiempo y región, y corte slice para un producto que conserva tiempo y región.](../../recursos/imagenes/olap-cubo-slice.svg)
 
-Ejemplo: ventas trimestrales de 12, 18, 15 y 25 unidades. Roll-up: total anual de 70 unidades; drill-down: consulta de los cuatro valores trimestrales originales, si se conserva ese detalle.
+Ejemplo numérico: ventas trimestrales de 12, 18, 15 y 25 unidades. Roll-up calcula el total anual de 70 unidades; drill-down recupera los cuatro valores trimestrales originales, si se conserva ese detalle. En el ejemplo gráfico, un slice fija un producto concreto y reduce la vista a tiempo y región; un dice restringe simultáneamente varios productos, trimestres y regiones. A diferencia de drill-down, que navega por niveles de una jerarquía, drill-through salta del dato agregado a las filas detalladas de la tabla de hechos o del origen. Cuando se combinan medidas de distintas tablas de hechos mediante dimensiones conformadas se habla de drill-across.
 
-MDX (Multidimensional Expressions): consultas a modelos multidimensionales. DAX: expresiones y consultas analíticas, especialmente modelos tabulares de Analysis Services y Power BI. SQL: consultas relacionales. OLTP y OLAP son cargas complementarias, no categorías excluyentes de SGBD.
+Para consultar datos analíticos se utilizan extensiones de SQL y lenguajes especializados. En SQL estándar, la cláusula `GROUP BY` admite `ROLLUP` (subtotales jerárquicos y total general), `CUBE` (todas las combinaciones de subtotales) y `GROUPING SETS`, además de funciones ventana con `OVER` para acumulados y clasificaciones sin colapsar filas.
+
+```sql
+SELECT servicio, anio, COUNT(*) AS total_solicitudes
+FROM hechos_solicitudes
+GROUP BY ROLLUP (servicio, anio);
+```
+
+MDX (Multidimensional Expressions) es el lenguaje orientado a consultar cubos multidimensionales mediante ejes, tuplas y conjuntos de miembros. DAX (Data Analysis Expressions) se utiliza para definir medidas y consultas analíticas en modelos tabulares de Analysis Services, Power BI y Power Pivot, apoyándose en el contexto de fila y el contexto de filtro. OLTP y OLAP describen cargas de trabajo complementarias y no categorías excluyentes de SGBD.
 
 ## Fuentes normativas y oficiales
 
