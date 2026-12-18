@@ -453,10 +453,12 @@ La <u>inteligencia de negocio</u> (BI, Business Intelligence) integra, transform
 
 | Sistema | Finalidad |
 | --- | --- |
-| TPS (Transaction Processing System) | Operaciones cotidianas y transacciones (OLTP). |
-| MIS (Management Information System) | Informes periódicos para gestión. |
-| DSS (Decision Support System) | Apoyo a decisiones mediante modelos y análisis, habitualmente en el nivel táctico. |
-| EIS (Executive Information System) | Información agregada e indicadores para dirección estratégica. |
+| TPS (Transaction Processing System) | Nivel operativo: operaciones cotidianas y transacciones (OLTP). |
+| MIS (Management Information System) | Nivel de gestión: informes periódicos y seguimiento operativo-táctico. |
+| DSS (Decision Support System) | Nivel táctico (corto y medio plazo): apoyo a decisiones mediante modelos, análisis y OLAP. |
+| EIS (Executive Information System) | Nivel estratégico (medio y largo plazo): información agregada, cuadros de mando, estadística y ML. |
+
+TPS corresponde al plano transaccional, mientras que MIS, DSS y EIS conforman la vertiente analítica apoyada en el almacén de datos (data warehouse, DWH), el procesamiento OLAP, la minería de datos y las herramientas de informes y cuadros de mando.
 
 **Flujo de información operativa y analítica**
 
@@ -521,7 +523,7 @@ Minería de datos (data mining): descubre patrones mediante estadística y ML (�
 | SSIS (SQL Server Integration Services) | Integración y transformación de datos. |
 | SSAS (SQL Server Analysis Services) | Modelos analíticos tabulares y multidimensionales. |
 | SSRS (SQL Server Reporting Services) | Informes. |
-| Power BI | Modelos semánticos, informes y cuadros de mando. |
+| Power BI | Conexión a DWH y modelos dimensionales para crear modelos semánticos, informes y cuadros de mando. |
 | Power Query / lenguaje M | Conexión y transformación de datos. |
 | DAX (Data Analysis Expressions) | Expresiones para medidas y cálculos analíticos. |
 | Tableau / Qlik | Visualización y análisis de datos. |
@@ -634,7 +636,7 @@ El <u>procesamiento transaccional en línea</u> (OLTP, Online Transaction Proces
 
 En producción, las cargas OLTP y OLAP suelen separarse porque las consultas analíticas pesadas consumen memoria, entrada/salida y bloqueos que degradarían la latencia transaccional. Los sistemas OLTP alimentan al almacén analítico mediante procesos ETL, ELT o captura de cambios (CDC), descritos en el apartado 9.2. No obstante, existen arquitecturas HTAP (Hybrid Transactional/Analytical Processing) que combinan ambas cargas sobre datos recientes para reducir el retardo del análisis sin depender exclusivamente de cargas por lotes.
 
-El análisis OLAP se apoya en el <u>cubo OLAP</u> (o hipercubo cuando supera tres dimensiones), una abstracción lógica que organiza <u>medidas</u> numéricas cuantificables (como número de solicitudes o importe) según <u>dimensiones</u> de análisis (como tiempo, servicio o territorio). Cada dimensión contiene miembros concretos y puede estructurarse en jerarquías de agregación (por ejemplo, año → trimestre → mes → día). El cubo es una representación lógica y no exige almacenamiento físico multidimensional.
+El análisis OLAP se apoya en el <u>cubo OLAP</u> (o hipercubo cuando supera tres dimensiones), una abstracción lógica que organiza <u>medidas</u> numéricas cuantificables (como número de solicitudes o importe) según <u>dimensiones</u> de análisis (como tiempo, servicio o territorio). En un modelo dimensional subyacente, las medidas proceden de la tabla de hechos y los ejes de segmentación de las tablas de dimensiones (como fechas, zonas geográficas o tipos de usuario). Cada dimensión contiene miembros concretos y puede estructurarse en jerarquías de agregación (por ejemplo, año → trimestre → mes → día). El cubo es una representación lógica y no exige almacenamiento físico multidimensional.
 
 ### 11.2. Modalidades
 
@@ -677,7 +679,7 @@ FROM hechos_solicitudes
 GROUP BY ROLLUP (servicio, anio);
 ```
 
-MDX (Multidimensional Expressions) es el lenguaje orientado a consultar cubos multidimensionales mediante ejes, tuplas y conjuntos de miembros. DAX (Data Analysis Expressions) se utiliza para definir medidas y consultas analíticas en modelos tabulares de Analysis Services, Power BI y Power Pivot, apoyándose en el contexto de fila y el contexto de filtro. OLTP y OLAP describen cargas de trabajo complementarias y no categorías excluyentes de SGBD.
+MDX (Multidimensional Expressions) es el lenguaje de consulta orientado a navegar por cubos multidimensionales mediante una sintaxis inspirada en SQL, pero con operadores propios para ejes, tuplas y conjuntos de miembros. DAX (Data Analysis Expressions) se utiliza para definir medidas y consultas analíticas en modelos tabulares de Analysis Services, Power BI y Power Pivot, apoyándose en el contexto de fila y el contexto de filtro. OLTP y OLAP describen cargas de trabajo complementarias y no categorías excluyentes de SGBD.
 
 ## Fuentes normativas y oficiales
 

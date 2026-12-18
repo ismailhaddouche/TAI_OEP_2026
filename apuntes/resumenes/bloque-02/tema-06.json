@@ -70,10 +70,10 @@
         {
           "title": "Arquitectura de BI",
           "lines": [
-            "Fuentes → integración y calidad → almacén → modelo analítico → cuadros de mando.",
-            "**ETL** transforma antes de cargar; ELT, después.",
+            "**TPS** (operativo) → ETL/ELT → DWH → **MIS, DSS, EIS** (gestión, táctico, estratégico).",
+            "**ETL** transforma antes de cargar; ELT, después. PDI (Kettle) y SSIS: integración.",
             "Data warehouse integra históricos; data mart focaliza un área.",
-            "**Data lake**: datos de formatos diversos; **lakehouse**: combina lago y gestión analítica. Power BI, Tableau y Qlik: visualización/BI."
+            "**Data lake**: formatos diversos; **lakehouse**: lago y gestión analítica. Power BI, Tableau y Qlik: BI."
           ]
         },
         {
@@ -98,7 +98,7 @@
             "**OLTP**: operaciones breves y concurrentes; **OLAP**: consultas y agregaciones históricas.",
             "**Roll-up** agrega; drill-down baja al detalle. Slice fija un valor; dice toma un subconjunto.",
             "**ROLAP**: relacional. **MOLAP**: multidimensional. **HOLAP**: detalle relacional y agregados multidimensionales.",
-            "**Pivot**: gira ejes; **drill-through**: consulta detalle subyacente. MDX: multidimensional; **DAX**: expresiones analíticas en modelos tabulares."
+            "**Pivot**: gira ejes; **drill-through**: detalle subyacente. **MDX**: cubos; **DAX**: tabulares; SQL: ROLLUP/CUBE."
           ]
         },
         {

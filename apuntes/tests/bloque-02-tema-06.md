@@ -399,12 +399,12 @@
 - c) Proporcionar instrucciones de proyecto a los agentes que trabajan sobre él.
 - d) Definir la topología de una base de datos distribuida.
 
-**57.** Una partición de Analysis Services consulta el detalle en la base de datos relacional y también guarda allí las agregaciones que materializa. ¿Qué modo de almacenamiento utiliza?
+**57.** ¿Qué sistema de información empresarial se sitúa en el nivel táctico para apoyar decisiones mediante modelos, análisis y procesamiento OLAP?
 
-- a) HOLAP.
-- b) ROLAP.
-- c) MOLAP.
-- d) WOLAP.
+- a) TPS (Transaction Processing System).
+- b) DSS (Decision Support System).
+- c) MIS (Management Information System).
+- d) EIS (Executive Information System).
 
 **58.** Para convertir los logits de los tokens en una distribución de probabilidad normalizada sobre todo el vocabulario, se utiliza:
 
@@ -484,12 +484,12 @@
 - c) Pig Latin.
 - d) Spark SQL.
 
-**69.** ¿Cuál de las siguientes operaciones NO es un ejemplo de drill-down en un cubo OLAP?
+**69.** En un cubo OLAP, ¿qué operación permite abandonar el nivel agregado para consultar los registros individuales subyacentes en la tabla de hechos o en el origen?
 
-- a) Pasar de solicitudes por año a solicitudes por trimestre.
-- b) Pasar de expedientes por comunidad autónoma a expedientes por provincia.
-- c) Pasar de ingresos por mes a ingresos por año.
-- d) Pasar de ventas por categoría a ventas por producto.
+- a) Roll-up.
+- b) Slice.
+- c) Drill-through.
+- d) Pivot.
 
 **70.** ¿Qué diferencia la fecha de corte del conocimiento aprendido de la ventana de contexto?
 

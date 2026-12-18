@@ -228,7 +228,7 @@ El archivo `AGENTS.md` comunica a los agentes las convenciones del repositorio y
 
 ## Pregunta 57 · B
 
-En ROLAP, el detalle se consulta en el origen relacional y las agregaciones materializadas también tienen almacenamiento relacional. HOLAP almacena sus agregaciones en una estructura multidimensional. [Microsoft Learn, modos de almacenamiento](https://learn.microsoft.com/es-es/analysis-services/multidimensional-models-olap-logical-cube-objects/partitions-partition-storage-modes-and-processing) · [Bloque II, tema 6, § 11.2](../../bloque-02-tecnologia-basica/tema-06.md#112-modalidades).
+El DSS apoya la toma de decisiones en el nivel táctico mediante modelos, análisis y OLAP. TPS gestiona transacciones operativas cotidianas, MIS emite informes periódicos de gestión y EIS se orienta a la dirección estratégica. [Bloque II, tema 6, § 9.1](../../bloque-02-tecnologia-basica/tema-06.md#91-sistemas-de-información-y-arquitectura-bi).
 
 ## Pregunta 58 · A
 
@@ -276,7 +276,7 @@ Spark SQL es el componente orientado al procesamiento de datos estructurados. Co
 
 ## Pregunta 69 · C
 
-Pasar de meses a años agrega niveles y corresponde a roll-up. Drill-down va hacia el detalle dentro de una jerarquía. [Bloque II, tema 6, § 11.3](../../bloque-02-tecnologia-basica/tema-06.md#113-operaciones-y-lenguajes).
+Drill-through accede a los registros individuales subyacentes a un valor agregado en la tabla de hechos o en el origen. Roll-up agrega niveles, slice fija un valor de una dimensión y pivot reorienta los ejes. [Bloque II, tema 6, § 11.3](../../bloque-02-tecnologia-basica/tema-06.md#113-operaciones-y-lenguajes).
 
 ## Pregunta 70 · C
 
