@@ -188,7 +188,7 @@ Los estados concretos de ejecución se desarrollan en [4.2.1. Estados y planific
 | Medio plazo | Regula suspensión y reanudación, tradicionalmente vinculadas al intercambio. |
 | Corto plazo | Selecciona una tarea preparada para ejecutarse. |
 
-Dispatcher: materializa la planificación mediante cambio de contexto y transferencia de control. FCFS: posible efecto convoy; SJF: puede perjudicar tareas largas.
+Dispatcher: materializa la planificación mediante cambio de contexto y transferencia de control. FCFS: posible efecto convoy; SJF: puede perjudicar tareas largas. El envejecimiento (aging) aumenta gradualmente la prioridad de las tareas que llevan tiempo esperando.
 
 Retorno = finalización − llegada; respuesta = primera ejecución − llegada; espera = retorno − tiempo de CPU (tareas sin E/S). Quantum pequeño: mejor respuesta, más cambios de contexto.
 
@@ -214,111 +214,27 @@ Finalización: A = 9, B = 8, C = 5. Esperas: 4, 5 y 4; media 13/3 ≈ 4,33. Resp
 
 ### 2.3. Comunicación, sincronización e interbloqueo
 
-La <u>comunicación entre procesos</u> (IPC, Inter-Process Communication) permite intercambiar datos mediante mecanismos como memoria compartida, tuberías, sockets y colas de mensajes. Una <u>sección crítica</u> es una parte del código que accede a recursos compartidos y requiere coordinación.
+#### 2.3.1. Concurrencia y comunicación entre procesos
 
-| Mecanismo | Función |
+La <u>concurrencia</u> permite que varias tareas progresen en intervalos solapados. En un único núcleo, el sistema operativo puede alternarlas mediante cambios de contexto. El <u>paralelismo</u> requiere que se ejecuten simultáneamente, por ejemplo, en núcleos distintos.
+
+En la ejecución multihilo, los hilos del mismo proceso comparten el espacio de direcciones. En la ejecución multiproceso, cada proceso dispone de su propio espacio y puede intercambiar datos mediante <u>comunicación entre procesos</u> (IPC, Inter-Process Communication). Son mecanismos de IPC las tuberías, las colas de mensajes, los sockets y la memoria compartida. En esta última, el sistema permite que varios procesos accedan a la misma región desde sus respectivos espacios de direcciones.
+
+#### 2.3.2. Sincronización y espera por recursos
+
+Una <u>sección crítica</u> es una parte del código que accede a un recurso compartido y requiere coordinación. Un mutex da acceso exclusivo a quien lo posee y un semáforo contador gestiona los permisos disponibles. Si una tarea debe esperar a que se libere un recurso, el sistema puede bloquearla y volver a dejarla preparada cuando se cumpla la condición de espera.
+
+| Problema | Efecto |
 | --- | --- |
-| Mutex | Exclusión mutua con reglas de propiedad. |
-| Semáforo | Contador de recursos o mecanismo de señalización. |
-| Monitor | Encapsula recursos compartidos y sincronización. |
-| Variable de condición | Permite esperar hasta que se cumpla una condición. |
-| Barrera | Coordina la llegada de varios participantes a un punto. |
+| Condición de carrera (race condition) | El resultado depende del orden de accesos concurrentes sin coordinar. |
+| Interbloqueo (deadlock) | Las tareas quedan esperando recursos retenidos por otras tareas que también esperan. |
+| Inanición (starvation) | Una tarea espera indefinidamente mientras otras siguen progresando. |
+| Bloqueo activo (livelock) | Las tareas siguen actuando, pero su actividad no produce progreso útil. |
+| Inversión de prioridad | Una tarea prioritaria espera un recurso retenido por otra de menor prioridad. La herencia de prioridad puede elevar temporalmente la prioridad de quien retiene el recurso. |
 
-Las **condiciones de Coffman** para el interbloqueo por recursos son exclusión mutua, retención y espera, ausencia de expropiación y espera circular.
+Las **condiciones de Coffman** para el interbloqueo por recursos son exclusión mutua, retención y espera, ausencia de expropiación y espera circular. Adquirir siempre los recursos en un orden común elimina la espera circular. El algoritmo del banquero es un modelo de evitación que comprueba si conceder una petición mantiene un estado seguro.
 
-**Espera circular entre dos procesos**
-
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    A["Proceso A"] -->|solicita| B["Recurso 2"]
-    B -->|asignado a| C["Proceso B"]
-    C -->|solicita| D["Recurso 1"]
-    D -->|asignado a| A
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class A,C principal;
-    class B,D categoria;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
-
-Un semáforo binario admite los valores 0 y 1; un semáforo contador representa varias unidades disponibles. Las operaciones de espera y señalización son atómicas. Dekker, Peterson y el algoritmo de la panadería de Lamport son algoritmos clásicos de exclusión mutua.
-
-#### 2.3.1. Programación concurrente, multihilo y multiproceso
-
-Concurrencia: progreso en intervalos solapados; paralelismo: ejecución simultánea. Multihilo: varias ejecuciones dentro de un proceso; multiproceso: procesos separados. Ambos admiten concurrencia sin paralelismo.
-
-| Característica | Multiproceso | Multihilo |
-| --- | --- | --- |
-| Memoria | Espacios separados por defecto. | Memoria común dentro del proceso. |
-| Comunicación | IPC: tuberías, sockets, memoria compartida explícita. | Variables compartidas y mecanismos de sincronización. |
-| Aislamiento | Mayor separación de fallos y recursos. | Un fallo grave puede afectar al proceso completo. |
-| Coste | Generalmente mayor en creación y comunicación. | Generalmente menor, según entorno. |
-
-Asincronía: el llamador puede continuar sin esperar la operación; no exige hilo nuevo ni paralelismo. Pool: reutiliza trabajadores y reduce costes de creación. E/S: evitar bloqueos innecesarios; cálculo intensivo: aprovechar varios núcleos.
-
-#### 2.3.2. Condiciones de carrera y progreso
-
-contador = 0; dos hilos lo incrementan sin sincronización (lectura, cálculo y escritura).
-
-| Paso | Hilo A | Hilo B | contador |
-| --- | --- | --- | ---: |
-| 1 | Lee 0. | — | 0 |
-| 2 | — | Lee 0. | 0 |
-| 3 | Escribe 1. | — | 1 |
-| 4 | — | Escribe 1. | 1 |
-
-Resultado 1 en vez de 2: actualización perdida. Solución: mutex para todo el incremento u operación atómica adecuada. Atomicidad individual ≠ atomicidad de una secuencia. Visibilidad según modelo de memoria y sincronización.
-
-| Problema | Comportamiento |
-| --- | --- |
-| Race condition (condición de carrera) | El resultado depende de un orden de ejecución no controlado. |
-| Deadlock (interbloqueo) | Los participantes esperan indefinidamente recursos retenidos entre sí. |
-| Starvation (inanición) | Un participante espera indefinidamente mientras otros progresan. |
-| Livelock (bloqueo activo) | Los participantes siguen actuando, pero sus reacciones impiden el progreso útil. |
-| Priority inversion (inversión de prioridad) | Una tarea prioritaria espera un recurso de otra de menor prioridad; tareas intermedias pueden prolongar la espera. |
-
-**Inanición.** Un reparto equitativo da turno a las tareas en espera. Por ejemplo, un recurso puede asignarse por orden de llegada. En la planificación por prioridades, el envejecimiento (aging) aumenta gradualmente la prioridad de las tareas que llevan tiempo esperando la CPU.
-
-**Inversión de prioridad.** Si una tarea de alta prioridad espera un mutex retenido por otra de baja prioridad, la herencia de prioridad eleva temporalmente la prioridad de quien tiene el mutex hasta igualar la de quien espera. Así, la tarea que tiene el bloqueo puede ejecutarse por delante de las tareas de prioridad intermedia hasta liberarlo.
-
-El **interbloqueo** se puede tratar de tres formas.
-
-- **Prevención.** Se imponen reglas que impiden al menos una de las condiciones de Coffman. Por ejemplo, si todos los hilos que necesitan los recursos A y B deben adquirir primero A y después B, se elimina la espera circular entre ambos. Un hilo que ya tiene B no puede quedarse esperando A.
-- **Evitación.** El algoritmo del banquero comprueba que conceder una petición dejaría al sistema en un estado seguro. El estado es seguro si existe un orden en el que todos los procesos pueden terminar con los recursos disponibles y los que liberen los procesos anteriores, teniendo en cuenta sus necesidades máximas. Si el estado resultante sería inseguro, se aplaza la petición.
-- **Detección y recuperación.** El sistema analiza qué recursos tiene y espera cada proceso para detectar interbloqueos. Si detecta uno, puede finalizar un proceso implicado para liberar sus recursos y permitir que otros continúen.
-
-#### 2.3.3. Productor-consumidor y búfer limitado
-
-Un productor deposita datos en un búfer compartido y un consumidor los extrae. Si el búfer está lleno, el productor espera; si está vacío, espera el consumidor. Un mutex protege el acceso al búfer y dos semáforos contadores representan los huecos libres (empty) y los elementos disponibles (full). En un búfer inicialmente vacío de capacidad N, los valores iniciales son empty = N, full = 0 y mutex = 1.
-
-#### 2.3.4. Lectores y escritores
-
-Varios lectores pueden consultar simultáneamente un recurso compartido. Un escritor necesita acceso exclusivo, sin otros escritores ni lectores activos. Una política que favorezca indefinidamente a un grupo puede causar inanición en el otro.
-
-#### 2.3.5. Problema de los filósofos comensales
-
-Cinco participantes comparten cinco recursos dispuestos en círculo. Cada uno necesita dos recursos contiguos. Si todos retienen uno y esperan el siguiente, se produce interbloqueo por espera circular. Adquirir los recursos en un orden común o concederlos conjuntamente permite evitar esa espera circular.
+La coordinación en aplicaciones se desarrolla en los apartados de [concurrencia en Java](../bloque-03-desarrollo-de-sistemas/tema-05.md#16-concurrencia-y-tareas) y [concurrencia en .NET](../bloque-03-desarrollo-de-sistemas/tema-05.md#67-delegados-eventos-y-concurrencia).
 
 ### 2.4. Gestión de memoria
 

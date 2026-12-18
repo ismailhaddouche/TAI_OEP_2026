@@ -32,9 +32,9 @@
         {
           "title": "IPC e interbloqueo",
           "lines": [
-            "Mutex protege la sección crítica. Semáforo controla permisos; tuberías, colas y memoria compartida permiten IPC.",
-            "**Interbloqueo**: exclusión mutua, retención y espera, no expropiación y espera circular.",
-            "**Inanición**: uno espera indefinidamente mientras otros progresan."
+            "Tuberías, colas, sockets y memoria compartida permiten **IPC**. Mutex da acceso exclusivo y semáforo controla permisos.",
+            "**Coffman** reúne exclusión mutua, retención y espera, ausencia de expropiación y espera circular.",
+            "En el **interbloqueo** las tareas se bloquean entre sí. En la **inanición** una espera mientras otras progresan."
           ]
         },
         {

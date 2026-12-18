@@ -166,6 +166,10 @@ Un hilo es una unidad de ejecución dentro de un proceso. `Thread.start()` inici
 | `BlockingQueue` | Cola con operaciones bloqueantes para productor-consumidor. |
 | `ProcessBuilder` | Inicia procesos externos. |
 
+Si dos hilos leen el valor 0 de un contador entero antes de que se realice la primera escritura, ambos pueden guardar 1 al ejecutar `contador++`. El método `AtomicInteger.incrementAndGet()` realiza el incremento como una operación atómica.
+
+En un patrón productor-consumidor con una `BlockingQueue` de capacidad limitada, `put()` espera si la cola está llena y `take()` espera si está vacía.
+
 Los estados de `Thread.State` son `NEW`, `RUNNABLE`, `BLOCKED`, `WAITING`, `TIMED_WAITING` y `TERMINATED`. Los hilos virtuales de Java 21 permiten gestionar gran número de tareas bloqueantes con menor coste por hilo; no incrementan por sí mismos la capacidad de cálculo de la CPU.
 
 ### 1.7. Construcción y empaquetado
@@ -881,6 +885,8 @@ Un <u>delegado</u> es un tipo seguro que representa referencias a métodos compa
 | `Parallel` / `ThreadPool` | Paralelismo y reutilización de hilos. |
 | `Process` / `ProcessStartInfo` | Procesos externos. |
 
+Con `Channel.CreateBounded<T>(capacidad)`, el productor y el consumidor pueden intercambiar datos mediante un canal de capacidad limitada. Con el modo `BoundedChannelFullMode.Wait`, `WriteAsync()` espera de forma asíncrona a que haya espacio cuando el canal está lleno.
+
 ## 7. Arquitectura de aplicaciones .NET
 
 ### 7.1. Modelos de aplicación
@@ -1363,6 +1369,8 @@ Las tecnologías ORM correspondientes son Jakarta Persistence y Entity Framework
 - [Microsoft Learn: estructura de un programa C#](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure).
 - [Microsoft Learn: bibliotecas principales de .NET](https://learn.microsoft.com/en-us/dotnet/standard/class-library-overview).
 - [Oracle: Java SE 17, java.util.concurrent](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/concurrent/package-summary.html).
+- [Oracle — BlockingQueue](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/BlockingQueue.html).
+- [Microsoft Learn — Canales de .NET](https://learn.microsoft.com/es-es/dotnet/core/extensions/channels).
 - [Oracle: Java SE 17, ProcessBuilder](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/ProcessBuilder.html).
 - [Microsoft Learn: primitivas de sincronización](https://learn.microsoft.com/en-us/dotnet/standard/threading/overview-of-synchronization-primitives).
 - [Microsoft Learn: biblioteca paralela de tareas](https://learn.microsoft.com/en-us/dotnet/standard/parallel-programming/task-parallel-library-tpl).

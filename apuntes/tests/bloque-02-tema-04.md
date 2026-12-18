@@ -18,7 +18,7 @@
 - c) 20.
 - d) 16.
 
-**3.** En un programa concurrente se sospecha que existe una condición de carrera. Señale el comportamiento que la caracteriza.
+**3.** Dos hilos acceden al mismo recurso mutable. ¿Qué comportamiento indica una condición de carrera?
 
 - a) El resultado depende del orden temporal de accesos concurrentes no coordinados.
 - b) Dos hilos mantienen recursos y esperan circularmente los que retiene el otro.
@@ -172,12 +172,12 @@
 - c) El proceso ya ha terminado y su padre no lo ha recogido.
 - d) Las tareas relevantes forman un ciclo de espera y dejan de avanzar.
 
-**25.** En el problema productor-consumidor, un búfer vacío de capacidad 10 utiliza semáforos empty, full y mutex. ¿Cuáles son sus valores iniciales habituales?
+**25.** Un proceso produce una imagen y otro necesita acceder directamente a los mismos bytes desde su propio espacio de direcciones. ¿Qué mecanismo de comunicación entre procesos permite ese acceso?
 
-- a) 10, 10 y 0.
-- b) 1, 0 y 10.
-- c) 0, 10 y 1.
-- d) 10, 0 y 1.
+- a) Una cola de mensajes.
+- b) Una tubería.
+- c) Un socket local.
+- d) Una región de memoria compartida.
 
 **26.** ¿Qué cmdlet consulta los servicios de Windows?
 
@@ -613,12 +613,12 @@
 - c) Lógica por inodos.
 - d) Interna.
 
-**88.** ¿Cuál de las siguientes NO es una de las cuatro condiciones necesarias clásicas de Coffman para que pueda producirse un interbloqueo?
+**88.** El sistema impone un orden global para adquirir recursos. Una tarea que ya tiene un recurso solo puede solicitar otros de orden superior. ¿Qué condición de Coffman elimina esta regla?
 
-- a) Planificación Round Robin.
+- a) Espera circular.
 - b) Retención y espera.
 - c) Exclusión mutua.
-- d) Espera circular.
+- d) Ausencia de expropiación.
 
 **89.** En un dispositivo Android, ¿qué proporciona el cifrado basado en archivos cuando se configura la protección ligada a las credenciales del usuario?
 

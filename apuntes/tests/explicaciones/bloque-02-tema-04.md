@@ -12,7 +12,7 @@ Una página de 4 KiB contiene 4096 = 2¹² bytes. Se necesitan doce bits para el
 
 ## Pregunta 3 · A
 
-En una condición de carrera, el resultado depende de cómo se intercalan accesos concurrentes que necesitan coordinación. La sincronización establece qué operaciones pueden solaparse con seguridad. [Bloque II, tema 4, § 2.3](../../bloque-02-tecnologia-basica/tema-04.md#23-comunicación-sincronización-e-interbloqueo).
+En una condición de carrera, el resultado depende de cómo se intercalan accesos concurrentes que necesitan coordinación. La sincronización establece qué operaciones pueden solaparse con seguridad. [Bloque II, tema 4, § 2.3.2](../../bloque-02-tecnologia-basica/tema-04.md#232-sincronización-y-espera-por-recursos).
 
 ## Pregunta 4 · D
 
@@ -96,11 +96,11 @@ El hive `SAM` almacena información de cuentas locales. `SYSTEM` se destina a co
 
 ## Pregunta 24 · B
 
-La inanición ocurre cuando una tarea sigue esperando indefinidamente mientras otras continúan obteniendo procesador o recursos. Puede producirse incluso si el sistema en su conjunto sigue avanzando. [Bloque II, tema 4, § 2.2](../../bloque-02-tecnologia-basica/tema-04.md#22-planificación-del-procesador) · [Bloque II, tema 4, § 2.3](../../bloque-02-tecnologia-basica/tema-04.md#23-comunicación-sincronización-e-interbloqueo).
+La inanición ocurre cuando una tarea sigue esperando indefinidamente mientras otras continúan obteniendo procesador o recursos. Puede producirse incluso si el sistema en su conjunto sigue avanzando. [Bloque II, tema 4, § 2.3.2](../../bloque-02-tecnologia-basica/tema-04.md#232-sincronización-y-espera-por-recursos).
 
 ## Pregunta 25 · D
 
-Al principio hay diez huecos libres, cero posiciones ocupadas y un acceso exclusivo disponible. Por eso `empty`, `full` y `mutex` empiezan respectivamente en 10, 0 y 1. [Bloque II, tema 4, § 2.3](../../bloque-02-tecnologia-basica/tema-04.md#23-comunicación-sincronización-e-interbloqueo).
+El sistema operativo asigna a ambos procesos acceso a la misma región de memoria. Cada uno puede leer los bytes de esa región desde su propio espacio de direcciones. [Bloque II, tema 4, § 2.3.1](../../bloque-02-tecnologia-basica/tema-04.md#231-concurrencia-y-comunicación-entre-procesos).
 
 ## Pregunta 26 · B
 
@@ -272,7 +272,7 @@ Linux hereda la ACL predeterminada del directorio y prescinde de la umask. El mo
 
 ## Pregunta 68 · A
 
-Un mutex controla la entrada exclusiva y asocia la liberación a reglas de propiedad. Un semáforo contador tiene un número de permisos y puede representar varias unidades disponibles de un recurso. [Bloque II, tema 4, § 2.3](../../bloque-02-tecnologia-basica/tema-04.md#23-comunicación-sincronización-e-interbloqueo).
+Un mutex controla la entrada exclusiva y asocia la liberación a reglas de propiedad. Un semáforo contador tiene un número de permisos y puede representar varias unidades disponibles de un recurso. [Bloque II, tema 4, § 2.3.2](../../bloque-02-tecnologia-basica/tema-04.md#232-sincronización-y-espera-por-recursos).
 
 ## Pregunta 69 · A
 
@@ -352,7 +352,7 @@ La fragmentación externa distribuye el espacio libre en huecos separados. Puede
 
 ## Pregunta 88 · A
 
-Las condiciones de Coffman son exclusión mutua, retención y espera, ausencia de expropiación y espera circular. Round Robin organiza turnos de CPU y queda fuera de ese conjunto. [Bloque II, tema 4, § 2.3](../../bloque-02-tecnologia-basica/tema-04.md#23-comunicación-sincronización-e-interbloqueo).
+Si todas las solicitudes avanzan en el mismo orden, la cadena de espera siempre apunta a recursos de orden superior. Así resulta imposible cerrar un ciclo de espera. [Bloque II, tema 4, § 2.3.2](../../bloque-02-tecnologia-basica/tema-04.md#232-sincronización-y-espera-por-recursos).
 
 ## Pregunta 89 · C
 
