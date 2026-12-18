@@ -52,7 +52,7 @@ Exchange ActiveSync sincroniza correo, contactos y calendarios entre Exchange y 
 
 ## Pregunta 13 · D
 
-Para NIST, una nube híbrida combina infraestructuras que conservan sus identidades y están conectadas mediante tecnología que permite portar datos y aplicaciones entre ellas. [NIST SP 800-145, definición de cloud](https://csrc.nist.gov/pubs/sp/800/145/final) · [Bloque IV, tema 3, § 6.3](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#63-modelos-de-despliegue).
+Para NIST, una nube híbrida combina infraestructuras que conservan sus identidades y están conectadas mediante tecnología que permite portar datos y aplicaciones entre ellas. [NIST SP 800-145, definición de cloud](https://csrc.nist.gov/pubs/sp/800/145/final) · [Bloque IV, tema 3, § 6.3](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#63-nubes-privadas-públicas-e-híbridas).
 
 ## Pregunta 14 · A
 
@@ -196,7 +196,7 @@ La `startupProbe` comprueba si ha terminado el arranque. Las sondas de vitalidad
 
 ## Pregunta 49 · C
 
-NIST SP 800-145 organiza la definición de cloud en cinco características esenciales, tres modelos de servicio y cuatro modelos de despliegue. [NIST SP 800-145, definición de cloud](https://csrc.nist.gov/pubs/sp/800/145/final) · [Bloque IV, tema 3, § 6.1](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#61-características-esenciales) · [Bloque IV, tema 3, § 6.2](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#62-modelos-de-servicio) · [Bloque IV, tema 3, § 6.3](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#63-modelos-de-despliegue).
+NIST SP 800-145 organiza la definición de cloud en cinco características esenciales, tres modelos de servicio y cuatro modelos de despliegue. [NIST SP 800-145, definición de cloud](https://csrc.nist.gov/pubs/sp/800/145/final) · [Bloque IV, tema 3, § 6.1](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#61-características-esenciales) · [Bloque IV, tema 3, § 6.2](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#62-modelos-de-servicio) · [Bloque IV, tema 3, § 6.3](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#63-nubes-privadas-públicas-e-híbridas).
 
 ## Pregunta 50 · A
 
@@ -292,7 +292,7 @@ Azure Kubernetes Service (AKS) es la oferta de Kubernetes gestionado de Microsof
 
 ## Pregunta 73 · B
 
-En la clasificación del NIST, la nube comunitaria se reserva a una comunidad de organizaciones con requisitos o intereses compartidos. [NIST SP 800-145, definición de cloud](https://csrc.nist.gov/pubs/sp/800/145/final) · [Bloque IV, tema 3, § 6.3](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#63-modelos-de-despliegue).
+En la clasificación del NIST, la nube comunitaria se reserva a una comunidad de organizaciones con requisitos o intereses compartidos. [NIST SP 800-145, definición de cloud](https://csrc.nist.gov/pubs/sp/800/145/final) · [Bloque IV, tema 3, § 6.3](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#63-nubes-privadas-públicas-e-híbridas).
 
 ## Pregunta 74 · D
 

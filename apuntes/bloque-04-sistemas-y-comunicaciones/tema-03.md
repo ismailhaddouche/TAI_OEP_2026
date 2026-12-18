@@ -517,16 +517,20 @@ Los tres modelos principales de NIST son IaaS, PaaS y SaaS. Serverless abstrae a
 
 ![Capas de gestión de una instalación local, IaaS, PaaS y SaaS, indicando cliente o proveedor en cada capa.](../../recursos/imagenes/cloud-responsabilidades.svg)
 
-### 6.3. Modelos de despliegue
+### 6.3. Nubes privadas, públicas e híbridas
 
-| Despliegue NIST | Característica |
-| --- | --- |
-| Nube pública | Uso abierto al público general. |
-| Nube privada | Uso exclusivo de una organización, dentro o fuera de ella. |
-| Nube comunitaria | Organizaciones con requisitos comunes. |
-| Nube híbrida | Nubes diferenciadas integradas mediante interoperabilidad o portabilidad. |
+Según los modelos de despliegue definidos en NIST SP 800-145, la infraestructura en la nube se clasifica en cuatro tipos según quién accede a ella, dónde se aloja y cómo se gestiona.
 
-Multicloud utiliza varios proveedores; no implica integración híbrida.
+| Modelo de despliegue | Titularidad y acceso | Ubicación y gestión habitual |
+| --- | --- | --- |
+| Nube pública | Uso abierto al público general o a múltiples organizaciones (multitenant). | Alojada y operada fuera de la organización por un proveedor externo. |
+| Nube privada | Uso exclusivo de una única organización. | Local (on-premises) o alojada y gestionada por un tercero en infraestructura dedicada. |
+| Nube comunitaria | Uso compartido por organizaciones con requisitos, misión o cumplimiento comunes. | Gestionada por una o varias organizaciones de la comunidad o por un tercero. |
+| Nube híbrida | Dos o más nubes diferenciadas (privada, comunitaria o pública) integradas. | Conectadas mediante tecnología que permite portabilidad de datos y aplicaciones. |
+
+La **nube pública** reduce la inversión inicial y aporta elasticidad rápida bajo pago por uso al delegar el mantenimiento físico en el proveedor, a cambio de menor control sobre la infraestructura subyacente y mayor exposición a dependencia de proveedor. La **nube privada** prioriza el control, el aislamiento, la personalización y el cumplimiento normativo estricto, pero exige mayor inversión y capacidad operativa propia (por ejemplo, plataformas como OpenStack).
+
+La **nube híbrida** combina ambos enfoques conservando la identidad propia de cada entorno: permite mantener datos sensibles o cargas estables en nube privada y desbordar picos de demanda hacia nube pública (*cloud bursting*). La **nube comunitaria** resulta habitual en el sector público cuando varios organismos comparten requisitos de seguridad o normativa, como la Nube SARA en la Administración General del Estado. Por su parte, **multicloud** implica utilizar servicios de varios proveedores de nube pública simultáneamente, lo cual no equivale por sí solo a una nube híbrida si no existe integración y portabilidad entre entornos.
 
 ### 6.4. Plataformas y servicios
 

@@ -107,7 +107,7 @@
           "title": "Nube y responsabilidad",
           "lines": [
             "**IaaS**: infraestructura; **PaaS**: plataforma de ejecución; **SaaS**: aplicación.",
-            "Pública, privada e híbrida describen el despliegue, no el modelo de servicio.",
+            "**Pública** (abierta), **privada** (exclusiva), **comunitaria** (común) e **híbrida** (integrada; <u>≠ multicloud</u>) describen el despliegue.",
             "Autoservicio, acceso por red, recursos compartidos, elasticidad y medición caracterizan la nube.",
             "**AWS EC2/Azure VM**: IaaS; **Cloud Run/App Service**: PaaS gestionada; **Microsoft 365**: SaaS. FaaS: Lambda/Azure Functions; Terraform: IaC."
           ]
