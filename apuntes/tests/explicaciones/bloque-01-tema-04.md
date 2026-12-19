@@ -160,7 +160,7 @@ En servicios especiales se perciben las retribuciones del cargo efectivo. Se con
 
 ## Pregunta 40 · A
 
-Si vence el plazo máximo sin que se haya notificado una resolución expresa, la solicitud de acceso se entiende desestimada. [Art. 20.4 Ley 19/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a20) · [Bloque I, tema 4, § 8.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#85-ejercicio-del-derecho-de-acceso-arts-1722).
+Si vence el plazo máximo sin que se haya notificado una resolución expresa, la solicitud se entiende desestimada. Mientras persista el silencio, el CTBG estatal admite la reclamación sin plazo límite. [Art. 20.4 Ley 19/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a20) · [CTBG: plazos para reclamar](https://consejodetransparencia.es/reclamaciones/como_reclamar/que-debes-saber) · [Bloque I, tema 4, § 8.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#85-ejercicio-del-derecho-de-acceso-arts-1722) · [§ 8.6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#86-reclamación-y-recurso-arts-2324).
 
 ## Pregunta 41 · D
 

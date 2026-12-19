@@ -228,7 +228,7 @@ El título V de la Ley Orgánica 3/2007 regula la igualdad en el empleo público
 
 ## Pregunta 57 · B
 
-La regla general exige cinco años de residencia en España. Dos deben ser inmediatamente anteriores a la solicitud. [Art. 5.1.c Ley 39/2006](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990#a5) · [Bloque I, tema 5, § 7.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#71-derecho-requisitos-y-organización).
+La regla general exige cinco años de residencia en España, dos inmediatamente anteriores a la solicitud. Los solicitantes de asilo con la documentación exigida y los beneficiarios de asilo, protección subsidiaria o temporal están exentos del periodo de cinco años. [Art. 5.1.c Ley 39/2006](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990#a5) · [Bloque I, tema 5, § 7.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#71-derecho-requisitos-y-organización).
 
 ## Pregunta 58 · A
 

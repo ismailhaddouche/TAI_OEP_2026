@@ -515,7 +515,14 @@ La inadmisión impide examinar el fondo. La denegación aplica un límite materi
 
 ### 8.6. Reclamación y recurso (arts. 23–24)
 
-La reclamación ante el CTBG o el órgano autonómico competente es **potestativa** y previa al contencioso-administrativo (arts. 23–24 y DA 4.ª). El art. 24.2 fija **1 mes** desde el día siguiente a la notificación de la resolución expresa o a la producción de efectos del silencio. El plazo máximo para resolver y notificar es de **3 meses**, con silencio desestimatorio. Frente a resoluciones de los órganos del art. 2.1.f solo cabe recurso contencioso-administrativo. Los regímenes específicos de acceso se aplican con carácter preferente y la Ley 19/2013, supletoriamente (DA 1.ª).
+La reclamación ante el CTBG o el órgano autonómico competente es **potestativa** y previa al recurso contencioso-administrativo (arts. 23–24 y DA 4.ª).
+
+| Supuesto | Plazo para reclamar |
+| --- | --- |
+| Resolución expresa | **1 mes** desde el día siguiente al de la notificación (art. 24.2). |
+| Desestimación por silencio | El art. 24.2 también menciona el plazo de **1 mes** desde el día siguiente a aquel en que se produzcan los efectos del silencio. El **CTBG estatal** admite la reclamación **en cualquier momento** una vez vencido el plazo máximo de la solicitud, mientras siga sin notificarse resolución expresa. |
+
+El plazo máximo para **resolver y notificar la reclamación** es de **3 meses**. Si vence sin notificación, la reclamación se entiende desestimada (art. 24.4). Frente a resoluciones de los órganos del art. 2.1.f solo cabe recurso contencioso-administrativo. Los regímenes específicos de acceso se aplican con carácter preferente y la Ley 19/2013, supletoriamente (DA 1.ª).
 
 ## 9. Buen gobierno y Consejo de Transparencia y Buen Gobierno
 

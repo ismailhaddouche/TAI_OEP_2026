@@ -42,7 +42,7 @@ La <u>presencia equilibrada</u> sitúa a cada sexo entre el **40 % y el 60 %**. 
 
 | Empresa | Regla |
 | --- | --- |
-| Plan de igualdad | Obligatorio desde **50 personas**, por convenio o por decisión de la autoridad laboral en el régimen del art. 45. |
+| Plan de igualdad | Obligatorio para empresas de **50 o más** personas trabajadoras, cuando lo exija el convenio aplicable o cuando la autoridad laboral acuerde sustituir las sanciones accesorias por el plan (art. 45). |
 | Registro | Incluye los planes voluntarios. Vigencia pactada de hasta **4 años** (RD 901/2020). |
 | Igualdad retributiva | Registro para todas las empresas y auditoría en las que elaboran un plan (RD 902/2020). |
 | Acoso | Todas las empresas deben prevenirlo, incluido el digital, y contar con procedimientos de prevención y denuncia (art. 48 LO 3/2007 y art. 12 LO 10/2022). |
@@ -179,11 +179,13 @@ El RD 1112/2018 regula la accesibilidad de sitios web y aplicaciones móviles p�
 | Situación | Efecto |
 | --- | --- |
 | Grado de discapacidad reconocido de al menos el **33 %** | Consideración legal de persona con discapacidad por razón del grado. |
-| Dependencia reconocida de **grado I** | Asimilación al **33 %**. |
-| Dependencia reconocida de **grado II o III** | Asimilación al **65 %**. |
+| Dependencia reconocida de **grado I** | Asimilación legal al **33 %** de discapacidad. |
+| Dependencia reconocida de **grado II o III** | Asimilación legal al **65 %** de discapacidad. |
 | Pensión de incapacidad permanente total, absoluta o gran incapacidad, o de clases pasivas por incapacidad permanente para el servicio | Asimilación a un mínimo del **33 %** en los ámbitos de empleo ordinario, participación pública e igualdad de oportunidades que delimita el art. 4.2. |
 
-La asimilación por dependencia surte efectos en los ámbitos previstos por ley o norma expresa, **sin efectos tributarios**. Cabe solicitar una valoración individual. La comunidad autónoma o, en su ámbito, el Instituto de Mayores y Servicios Sociales (IMSERSO) resuelve y notifica el grado en un máximo ordinario de **6 meses**. El reconocimiento tiene efectos desde la solicitud y validez en toda España (Real Decreto 888/2022).
+La asimilación por dependencia se aplica en los ámbitos previstos por ley o por otra norma que la contemple expresamente. Queda excluido el ámbito **tributario** y se puede solicitar una valoración individual de la discapacidad (art. 4.2).
+
+La comunidad autónoma o, en su ámbito, el Instituto de Mayores y Servicios Sociales (IMSERSO) resuelve y notifica el **grado de discapacidad** en un máximo ordinario de **6 meses**. El reconocimiento tiene efectos desde la solicitud y validez en toda España (Real Decreto 888/2022).
 
 ### 6.3. Empleo, órganos y sanciones
 
@@ -203,7 +205,9 @@ El **Consejo Nacional de la Discapacidad** canaliza el diálogo civil. Su **Ofic
 
 La **Ley 39/2006** reconoce el derecho subjetivo a la promoción de la autonomía personal y a la atención a través del <u>Sistema para la Autonomía y Atención a la Dependencia</u> (SAAD). La <u>dependencia</u> es una situación permanente de pérdida de autonomía que requiere cuidados o apoyos importantes para realizar actividades de la vida diaria. Se valora por **grados** y la discapacidad por **porcentaje**.
 
-Como regla general se exige grado reconocido y residencia en España durante **5 años**, de los cuales **2** deben preceder inmediatamente a la solicitud. Para menores de 5 años, se exige la residencia a quien ejerza la guarda y custodia. Las personas extranjeras se rigen por la normativa de extranjería, los tratados y convenios aplicables (art. 5).
+El **art. 5** exige, con carácter general, nacionalidad española, situación de dependencia y residencia en España durante **5 años**, de los cuales **2** deben preceder inmediatamente a la solicitud. Para menores de **5 años**, el periodo se exige a quien ejerza la guarda y custodia.
+
+El mismo artículo exime de la nacionalidad española y del periodo de cinco años a los solicitantes de asilo que hayan presentado la documentación exigida y a los beneficiarios de asilo, protección subsidiaria o protección temporal. En los demás casos, las personas extranjeras se rigen por la normativa de extranjería y los tratados y convenios aplicables.
 
 | Nivel de protección | Responsable |
 | --- | --- |
@@ -240,7 +244,9 @@ La **teleasistencia** es complementaria en todos los grados. Las comunidades aut
 
 La Administración reconoce la situación de dependencia con validez en toda España. La valoración, la prescripción y la gestión de prestaciones económicas corresponden directamente a las Administraciones, sin delegación, contratación ni concierto con entidades privadas (art. 28.6). El **Programa Individual de Atención** determina las modalidades y prestaciones tras consultar a la persona. Se revisa a solicitud, de oficio y por traslado en los términos del art. 29.
 
-El plazo máximo desde la solicitud hasta la resolución de reconocimiento de la prestación es de **3 meses**, incluso en procedimientos diferenciados. El derecho nace con la resolución o al transcurrir esos tres meses sin que se haya dictado y notificado resolución expresa de reconocimiento (DF 1.ª, apartados 2 y 3). La aportación depende de la capacidad económica y del servicio. Se excluye la vivienda habitual en los términos legales y la falta de recursos no impide el acceso (arts. 32 bis y 33).
+El plazo máximo para resolver el **reconocimiento de la prestación de dependencia** es de **3 meses** desde la entrada de la solicitud, también si se tramitan por separado el reconocimiento del grado y el de la prestación. El derecho a la prestación se genera desde la resolución que la reconoce o, en su caso, al vencer ese plazo sin que se haya dictado y notificado resolución expresa de reconocimiento (DF 1.ª, apartados 2 y 3).
+
+La aportación depende de la capacidad económica y del servicio. Se excluye la vivienda habitual en los términos legales y la falta de recursos no impide el acceso (arts. 32 bis y 33).
 
 ## Fuentes normativas y oficiales
 

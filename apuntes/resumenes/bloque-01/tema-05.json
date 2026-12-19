@@ -83,9 +83,9 @@
         {
           "title": "Dependencia",
           "lines": [
-            "Necesidad de apoyos vinculada a pérdida de autonomía; se clasifica en grados I, II y III.",
-            "I moderada, II severa, III gran dependencia. La valoración corresponde a órganos públicos autonómicos.",
-            "**Grado I**: ayuda al menos una vez al día o apoyo intermitente; **II**: dos o tres veces; **III**: varias veces al día y apoyo indispensable o generalizado."
+            "**I, moderada**: ayuda al menos una vez al día o apoyo intermitente o limitado. **II, severa**: dos o tres veces al día sin apoyo permanente o apoyo extenso.",
+            "**III, gran dependencia**: ayuda varias veces al día y apoyo indispensable y continuo o generalizado. Valoración autonómica.",
+            "**Residencia**: [[5 años]], los [[2 últimos]] antes de solicitar. El art. 5 exime del periodo en los casos previstos de asilo o protección."
           ]
         },
         {
@@ -94,14 +94,14 @@
             "Incluye prevención, teleasistencia, ayuda a domicilio, centros de día o noche y atención residencial.",
             "El Programa Individual de Atención concreta la intervención adecuada; <u>no es el baremo con que se valora el grado</u>.",
             "**Prestaciones económicas**: vinculada al servicio, cuidados en el entorno familiar, asistencia personal y cuidados y apoyos en viviendas.",
-            "**Reconocimiento de prestación**: máximo [[3 meses]] desde la solicitud, según la disposición final primera de la Ley [[39/2006]]."
+            "**Prestación de dependencia**: máximo [[3 meses]] desde la solicitud (DF 1.ª Ley 39/2006)."
           ]
         },
         {
-          "title": "No son equivalentes",
+          "title": "Discapacidad y dependencia",
           "lines": [
-            "**Discapacidad**: reconocimiento y porcentaje. Dependencia: necesidad de apoyo y grado.",
-            "A efectos del TRLGDPD, dependencia de grado I equivale al [[33 %]]; los grados II y III, al [[65 %]]. <u>No sustituye una valoración exigida por otra norma</u>."
+            "**Grado de discapacidad**: se expresa en porcentaje. Plazo ordinario de resolución y notificación: [[6 meses]].",
+            "**Asimilación legal**: dependencia I → [[33 %]], II o III → [[65 %]]. Rige en los ámbitos previstos expresamente, <u>sin efectos tributarios</u>."
           ]
         }
       ]
