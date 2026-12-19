@@ -16,7 +16,7 @@ La **Ley Orgánica 3/2007** se aplica a personas físicas y jurídicas que se en
 | --- | --- |
 | <u>Discriminación directa</u> | Trato menos favorable por sexo respecto de otra persona en situación comparable. Incluye el perjuicio por embarazo o maternidad (arts. 6 y 8). |
 | <u>Discriminación indirecta</u> | Regla aparentemente neutra que causa desventaja por sexo, salvo que exista una finalidad legítima y se empleen medios adecuados y necesarios (art. 6). |
-| Acoso sexual | Conducta verbal o física de naturaleza sexual que atenta contra la dignidad por su finalidad o efecto (art. 7). |
+| Acoso sexual | Conducta verbal o física de naturaleza sexual cuyo propósito o efecto es atentar contra la dignidad. Puede manifestarse mediante la creación de un entorno intimidatorio, degradante u ofensivo (art. 7.1). |
 | Acoso por razón de sexo | Conducta basada en el sexo cuyo propósito o efecto es atentar contra la dignidad y crear un entorno intimidatorio, degradante u ofensivo (art. 7). |
 | Indemnidad | Protección frente a represalias por reclamar o denunciar una discriminación (art. 9). |
 | Acción positiva | Medida razonable y proporcionada a favor de las mujeres mientras subsista la desigualdad de hecho (art. 11). |
@@ -40,20 +40,16 @@ La <u>presencia equilibrada</u> sitúa a cada sexo entre el **40 % y el 60 %**. 
 
 ### 2.3. Empresas y empleo público
 
-El <u>plan de igualdad de empresa</u> reúne medidas negociadas a partir de un diagnóstico, con objetivos, seguimiento y evaluación.
-
-| Medida en la empresa | Regla |
+| Empresa | Regla |
 | --- | --- |
-| Plan de igualdad | Obligatorio con **50 o más** personas trabajadoras, cuando lo exige el convenio o si lo impone la autoridad laboral en un procedimiento sancionador (art. 45). |
-| Registro del plan y vigencia | Inscripción obligatoria, incluso para planes voluntarios. Vigencia pactada de hasta **4 años** (Real Decreto 901/2020). |
-| Igualdad retributiva | Igual retribución por trabajo de igual valor. Registro retributivo en todas las empresas y auditoría retributiva en las que elaboren un plan (Real Decreto 902/2020). |
-| Prevención del acoso | Todas las empresas deben prevenir el acoso sexual y por razón de sexo y establecer procedimientos para tramitar denuncias (art. 48). |
+| Plan de igualdad | Obligatorio desde **50 personas**, por convenio o por decisión de la autoridad laboral en el régimen del art. 45. |
+| Registro | Incluye los planes voluntarios. Vigencia pactada de hasta **4 años** (RD 901/2020). |
+| Igualdad retributiva | Registro para todas las empresas y auditoría en las que elaboran un plan (RD 902/2020). |
+| Acoso | Todas las empresas deben prevenirlo, incluido el digital, y contar con procedimientos de prevención y denuncia (art. 48 LO 3/2007 y art. 12 LO 10/2022). |
 
-El **título V** regula el empleo público. En la AGE se exige composición equilibrada de los órganos de selección, salvo razones fundadas y objetivas motivadas, e informe de impacto de género en convocatorias, salvo urgencia (arts. 53 y 55). También se protege la conciliación y se negocia un protocolo contra el acoso (arts. 56–59 y 62).
+El **título V** regula el empleo público. Exige composición equilibrada de los órganos de selección y evaluación del impacto de género en convocatorias, con las excepciones legales. El art. 60 establece preferencia durante **1 año** al volver de los permisos o excedencias de cuidado previstos y reserva al menos el **40 %** de plazas para empleadas públicas que reúnan los requisitos en los cursos de promoción profesional y acceso a puestos directivos.
 
-En formación se concede preferencia durante **1 año** al volver de los permisos de maternidad o paternidad o de las excedencias de cuidado previstas en el art. 60. En cursos de promoción profesional y acceso a puestos directivos se reserva al menos el **40 %** de las plazas a empleadas públicas que reúnan los requisitos.
-
-El **Gobierno** aprueba el plan de igualdad de la AGE al **inicio de cada legislatura**, previa negociación. El **Consejo de Ministros** evalúa su cumplimiento cada año (art. 64). El IV Plan incluye formación, corresponsabilidad y prevención de la violencia contra las mujeres.
+El Gobierno aprueba, previa negociación, el plan de igualdad de la AGE al **inicio de cada legislatura**. El **Consejo de Ministros** lo evalúa anualmente (art. 64).
 
 ## 3. Protección integral contra la violencia de género
 
@@ -143,46 +139,15 @@ Las empresas con **más de 50** personas trabajadoras deben negociar medidas LGT
 
 ### 5.2. Rectificación registral de la mención relativa al sexo
 
-Las personas con nacionalidad española pueden solicitar la rectificación por sí mismas **desde los 16 años**, con asistencia de sus representantes legales **a los 14 y 15 años**, o con **autorización judicial a los 12 y 13 años** mediante expediente de jurisdicción voluntaria. Si hay desacuerdo entre representantes o con la persona menor, se nombra defensor judicial (art. 43).
+| Solicitante con nacionalidad española | Requisito (art. 43) |
+| --- | --- |
+| Desde **16 años** | Solicitud por sí mismo. |
+| **14–15 años** | Solicitud con asistencia de sus representantes legales. En caso de desacuerdo, defensor judicial. |
+| **12–13 años** | Autorización judicial por expediente de jurisdicción voluntaria. |
 
-**Comparecencias y resolución en el Registro Civil (art. 44)**
+La solicitud puede presentarse ante cualquier oficina del Registro Civil. Quedan excluidos los informes médicos o psicológicos y la exigencia de modificar previamente la apariencia o las funciones corporales. El Registro requiere una primera comparecencia y cita a la persona para ratificar en un máximo de **3 meses**. Resuelve en máximo **1 mes** desde la segunda comparecencia (art. 44).
 
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    A["Comparecencia inicial<br/>Información y solicitud"]
-    A --> B["Citación en un máximo<br/>de 3 meses"]
-    B --> C["Segunda comparecencia<br/>Ratificación de la solicitud"]
-    C --> D["Resolución en un máximo<br/>de 1 mes"]
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class A principal;
-    class B,C categoria;
-    class D detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
-
-La solicitud puede presentarse en **cualquier oficina del Registro Civil**. Se garantizan los apoyos y la accesibilidad. La tramitación prescinde de diagnósticos médicos o psicológicos y de modificaciones corporales previas. La inscripción tiene **efectos constitutivos**. La resolución es recurrible en alzada ante la Dirección General de Seguridad Jurídica y Fe Pública. Se conserva el régimen jurídico anterior a efectos de la protección contra la violencia de género. Transcurridos **6 meses** desde la inscripción, puede recuperarse la mención anterior por el mismo procedimiento. Una rectificación posterior requiere expediente judicial (arts. 44–47).
+La inscripción produce efectos constitutivos (art. 46). Transcurridos **6 meses**, cabe recuperar la mención anterior por el mismo procedimiento (art. 47).
 
 ### 5.3. Protección y sanciones
 
@@ -198,16 +163,16 @@ La ley prevé asistencia a las víctimas y reparación. Cada Administración san
 
 ### 6.1. Derechos y accesibilidad
 
-El **Real Decreto Legislativo 1/2013** aprueba el texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social (TRLGDPD). La <u>discapacidad</u> surge de la interacción entre deficiencias previsiblemente permanentes y barreras que limitan la participación en igualdad. El texto protege la autonomía, la vida independiente y la inclusión en la comunidad. Reconoce derechos en educación, empleo, salud, participación y protección social.
+El texto refundido aprobado por el **RDL 1/2013** (TRLGDPD) protege la autonomía, la vida independiente y la inclusión. La discapacidad surge de la interacción entre deficiencias previsiblemente permanentes y barreras que limitan la participación en igualdad.
 
-| Concepto | Significado |
+| Concepto | Regla |
 | --- | --- |
 | Accesibilidad universal | Entornos, productos y servicios comprensibles y utilizables con seguridad y autonomía. Incluye la **accesibilidad cognitiva**. |
-| Diseño universal | Concebir desde el origen entornos, productos y servicios para que pueda utilizarlos el mayor número de personas. |
-| Ajustes razonables | Adaptaciones necesarias para un caso concreto, sin carga desproporcionada o indebida. |
-| Diálogo civil | Participación de las organizaciones representativas en la elaboración, ejecución, seguimiento y evaluación de políticas. |
+| Diseño universal | Concebir desde el origen para que pueda utilizarlo el mayor número de personas. |
+| Ajustes razonables | Adaptaciones para un caso concreto, sin carga desproporcionada o indebida. |
+| Diálogo civil | Participación de organizaciones representativas en las políticas públicas. |
 
-El **Real Decreto 1112/2018** regula la accesibilidad de webs y aplicaciones móviles del sector público. Los proyectos de vivienda protegida deben prever un mínimo del **4 %** de viviendas accesibles (art. 32 TRLGDPD). La Ley 8/2021 regula apoyos para ejercer la capacidad jurídica respetando la voluntad, los deseos y las preferencias de la persona.
+El RD 1112/2018 regula la accesibilidad de sitios web y aplicaciones móviles públicos. El art. 32 TRLGDPD exige al menos un **4 %** de viviendas accesibles en los proyectos de vivienda protegida.
 
 ### 6.2. Reconocimiento y asimilaciones
 
@@ -273,13 +238,9 @@ La **teleasistencia** es complementaria en todos los grados. Las comunidades aut
 
 ### 7.4. Reconocimiento y Programa Individual de Atención
 
-1. **Solicitud y valoración.** Un órgano público evalúa los apoyos necesarios. La valoración, la prescripción y la gestión de las prestaciones económicas son funciones directas de las Administraciones públicas, sin delegación, contratación ni concierto con entidades privadas (art. 28).
-2. **Reconocimiento.** La Administración autonómica resuelve el grado, con validez en toda España.
-3. **Programa Individual de Atención (PIA).** Determina las modalidades de apoyo y las prestaciones, con consulta accesible y atendiendo a la voluntad y preferencias de la persona. Se revisa a solicitud, de oficio o por traslado a otra comunidad autónoma o a Ceuta o Melilla (arts. 29–30).
+La Administración reconoce la situación de dependencia con validez en toda España. La valoración, la prescripción y la gestión de prestaciones económicas corresponden directamente a las Administraciones, sin delegación, contratación ni concierto con entidades privadas (art. 28.6). El **Programa Individual de Atención** determina las modalidades y prestaciones tras consultar a la persona. Se revisa a solicitud, de oficio y por traslado en los términos del art. 29.
 
-Desde la entrada de la solicitud hasta la resolución de reconocimiento de la prestación hay un máximo de **3 meses**, incluso si el grado y la prestación se tramitan por separado. El derecho de acceso nace con dicha resolución o al transcurrir **3 meses** desde la solicitud sin resolución expresa de reconocimiento de la prestación dictada y notificada (disposición final primera, apartados 2 y 3).
-
-La aportación de la persona depende del tipo de prestación y de su capacidad económica. En el patrimonio se excluye la vivienda habitual. La falta de recursos no impide acceder al sistema (arts. 32 bis y 33).
+El plazo máximo desde la solicitud hasta la resolución de reconocimiento de la prestación es de **3 meses**, incluso en procedimientos diferenciados. El derecho nace con la resolución o al transcurrir esos tres meses sin que se haya dictado y notificado resolución expresa de reconocimiento (DF 1.ª, apartados 2 y 3). La aportación depende de la capacidad económica y del servicio. Se excluye la vivienda habitual en los términos legales y la falta de recursos no impide el acceso (arts. 32 bis y 33).
 
 ## Fuentes normativas y oficiales
 

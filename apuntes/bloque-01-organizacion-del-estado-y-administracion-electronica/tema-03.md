@@ -10,45 +10,15 @@ El título IV de la Constitución Española (CE) regula la organización y las f
 
 ### 1.1. Marco normativo
 
-| Norma | Ámbito |
-| --- | --- |
-| CE, título IV, arts. 97–107 | Gobierno y Administración. |
-| CE, título V, arts. 108–116 | Relaciones entre el Gobierno y las Cortes Generales. |
-| Ley 50/1997, del Gobierno (LG) | Composición, estatuto, organización, competencias, funcionamiento y control. |
-| Ley 3/2015, reguladora del ejercicio del alto cargo de la Administración General del Estado | Requisitos de idoneidad, incompatibilidades y conflictos de intereses. |
-| Ley 40/2015, de Régimen Jurídico del Sector Público | Organización y régimen jurídico de la Administración General del Estado (AGE). |
-| Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas | Principios de buena regulación y ejercicio de la iniciativa normativa. |
-
-#### 1.1.1. Estructura de la Ley 50/1997
-
-| Título | Materia | Artículos |
-| --- | --- | --- |
-| I | Composición, organización y órganos de colaboración y apoyo | 1–10 |
-| II | Estatuto de miembros del Gobierno, secretarios de Estado y directores de gabinetes | 11–16 |
-| III | Funcionamiento y delegación de competencias | 17–20 |
-| IV | Gobierno en funciones | 21 |
-| V | Iniciativa legislativa y potestad reglamentaria | 22–28 |
-| VI | Control del Gobierno | 29 |
+El título IV de la Constitución Española (CE) regula el Gobierno y la Administración. El título V regula sus relaciones con las Cortes. La Ley **50/1997**, del Gobierno (LG), desarrolla el estatuto, la organización y el funcionamiento del Gobierno.
 
 ### 1.2. Principios de organización
 
-| Principio | Contenido |
-| --- | --- |
-| Dirección presidencial | El presidente fija las directrices políticas y coordina a los miembros del Gobierno. |
-| Colegialidad | La actuación conjunta se articula mediante el Consejo de Ministros y las Comisiones Delegadas. |
-| Principio departamental | Los miembros del Gobierno conservan su competencia y responsabilidad directa en la gestión (art. 98.2 CE). |
+El presidente dirige y coordina la acción del Gobierno, con competencia y responsabilidad directa de cada ministro (art. 98.2 CE). El Gobierno responde solidariamente de su gestión política ante el Congreso (art. 108 CE).
 
 ### 1.3. Gobierno y Administración Pública
 
-El Gobierno dirige la Administración, pero ambas instituciones no se identifican jurídicamente. La Administración Pública constituye la organización instrumental al servicio de los intereses generales.
-
-| Artículo CE | Régimen de la Administración |
-| --- | --- |
-| 103 | Objetividad, eficacia, jerarquía, descentralización, desconcentración y coordinación, con pleno sometimiento a la ley y al Derecho. Creación y régimen de los órganos conforme a la ley; acceso a la función pública según mérito y capacidad y garantías de imparcialidad. |
-| 104 | Las Fuerzas y Cuerpos de Seguridad, bajo dependencia del Gobierno, protegen el libre ejercicio de los derechos y libertades y garantizan la seguridad ciudadana. |
-| 105 | Audiencia ciudadana en la elaboración de disposiciones administrativas, acceso a archivos y registros con las excepciones legales y regulación del procedimiento de producción de actos administrativos. |
-| 106 | Control judicial de la potestad reglamentaria, de la legalidad administrativa y de su sometimiento a los fines que la justifican. Responsabilidad patrimonial en los términos legales, salvo fuerza mayor. |
-| 107 | Consejo de Estado: órgano consultivo regulado por ley orgánica. |
+El Gobierno dirige la Administración (art. 97 CE). La Administración sirve con objetividad los intereses generales y actúa con eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho (art. 103 CE). Los tribunales controlan su actuación y la potestad reglamentaria (art. 106 CE).
 
 ## 2. Composición y organización del Gobierno
 
@@ -111,18 +81,7 @@ Son órganos colegiados especializados en asuntos que afectan a varios departame
 
 #### 2.4.1. Secretarios de Estado (arts. 7 y 15 LG y 62 de la Ley 40/2015)
 
-Los secretarios de Estado ejecutan la acción gubernamental en un sector de actividad bajo la dirección del ministro correspondiente o del presidente, si están adscritos a la Presidencia.
-
-| Elemento | Régimen |
-| --- | --- |
-| Suplencia dentro de un ministerio | Orden de precedencia establecido por su real decreto de estructura. |
-| Suplencia en Presidencia | Persona que designe el presidente del Gobierno. |
-| Incompatibilidades | Régimen de los altos cargos de la AGE (Ley 3/2015). |
-| Dirección | Coordina los órganos directivos dependientes y responde ante el ministro de los objetivos asignados. |
-| Personal | Nombra y separa a los subdirectores generales de su Secretaría de Estado. |
-| Representación | Puede representar al ministro por delegación expresa, incluso en asuntos de proyección internacional, en su ámbito de competencia. |
-| Gestión | Contratos, convenios, subvenciones y créditos conforme a los límites legales. |
-| Recursos | Resuelve recursos contra actos de órganos directivos dependientes que no agoten la vía administrativa y sus conflictos de atribuciones. |
+Los secretarios de Estado son **órganos superiores de la AGE**. Ejecutan la acción del Gobierno en un sector bajo la dirección del ministro o del presidente. El Consejo de Ministros los nombra y separa por real decreto, a propuesta del presidente o del miembro del Gobierno del departamento (art. 15 LG). Su suplencia sigue la precedencia del ministerio o la designación del presidente si dependen de la Presidencia.
 
 #### 2.4.2. Comisión General de Secretarios de Estado y Subsecretarios (art. 8 LG)
 
@@ -140,42 +99,15 @@ Los secretarios de Estado ejecutan la acción gubernamental en un sector de acti
 
 #### 2.4.3. Secretariado del Gobierno (art. 9 LG)
 
-Órgano de apoyo al Consejo de Ministros, a las Comisiones Delegadas y a la Comisión General de Secretarios de Estado y Subsecretarios. Se integra en la estructura del Ministerio de la Presidencia.
-
-| Función | Contenido |
-| --- | --- |
-| Asistencia y convocatoria | Asistencia al ministro-secretario del Consejo de Ministros, envío de convocatorias y colaboración con secretarías técnicas. |
-| Documentación | Archivo y custodia de convocatorias, órdenes del día y actas. |
-| Calidad normativa | Supervisión de los principios de buena regulación y mejora técnica de las disposiciones. |
-| Publicación | Garantía de correcta publicación de normas y disposiciones gubernamentales en el Boletín Oficial del Estado (BOE). |
-| Tramitación | Sanción y promulgación de leyes, expedición de reales decretos, actos del Rey refrendados por el presidente y actos atribuidos a este. |
-
-Su director ejerce la secretaría adjunta de la Comisión General de Secretarios de Estado y Subsecretarios. El Secretariado propone al ministro de la Presidencia las instrucciones de tramitación de asuntos (art. 9.4 LG).
+El <u>Secretariado del Gobierno</u> apoya al Consejo de Ministros, a las Comisiones Delegadas y a la Comisión General de Secretarios de Estado y Subsecretarios. Envía convocatorias, custodia convocatorias, órdenes del día y actas, y vela por la publicación de normas del Gobierno. Su dirección ejerce la secretaría adjunta de la Comisión General (art. 9 LG).
 
 #### 2.4.4. Gabinetes (arts. 10 y 16 LG)
 
-Son órganos de apoyo político y técnico al presidente, vicepresidentes, ministros y secretarios de Estado. Desempeñan tareas de confianza y asesoramiento especial. No pueden dictar actos o resoluciones legalmente atribuidos a órganos de la AGE, sin perjuicio de las facultades propias de las jefaturas de las unidades que dirigen.
-
-| Elemento | Régimen |
-| --- | --- |
-| Gabinete de Presidencia | Estructura y funciones reguladas por real decreto del presidente del Gobierno. |
-| Directores de gabinetes de miembros del Gobierno | Nombrados y separados mediante real decreto aprobado en Consejo de Ministros. |
-| Directores de gabinetes de secretarios de Estado | Nombrados por orden ministerial, previo conocimiento del Consejo de Ministros. |
-| Cese | Automático al cesar el titular del que dependen; con Gobierno en funciones, permanecen hasta formarse el nuevo Gobierno. |
-| Personal funcionario | Servicios especiales, salvo opción por mantenerse en servicio activo en su Administración de origen. |
-| Personal no funcionario | Reserva de puesto y antigüedad conforme a su legislación específica. |
+Los <u>gabinetes</u> prestan apoyo político y técnico, confianza y asesoramiento al presidente, vicepresidentes, ministros y secretarios de Estado. Las resoluciones atribuidas por ley a órganos de la AGE corresponden a dichos órganos. Los directores de los gabinetes del presidente, vicepresidentes y ministros se nombran y separan por real decreto aprobado en Consejo de Ministros. Los de secretarios de Estado se nombran por orden ministerial, previo conocimiento del Consejo (arts. 10 y 16 LG).
 
 ### 2.5. Subsecretarios y estructura administrativa de los ministerios (arts. 55, 58–60 y 63 de la Ley 40/2015)
 
-Cada ministerio cuenta necesariamente con una <u>Subsecretaría</u>, bajo dependencia directa del ministro. Su titular ostenta la representación ordinaria del departamento.
-
-| Elemento | Régimen del subsecretario |
-| --- | --- |
-| Planificación y control | Asesora a los órganos superiores, asiste al ministro en el control de eficacia y establece programas de inspección. |
-| Servicios comunes | Dirige la organización interna, el asesoramiento jurídico, la gestión de recursos humanos y materiales y el apoyo presupuestario y tecnológico. |
-| Personal | Jefatura superior del personal; nombramiento y cese de subdirectores dependientes, personal de libre designación y eventual; convocatoria y resolución de procesos selectivos y concursos; potestad disciplinaria por faltas graves y muy graves, excepto separación del servicio. |
-| Gestión económica | Administra los créditos propios de la Subsecretaría y concede subvenciones y ayudas en los términos del art. 63.1.i–j. |
-| Secretaría General Técnica | Depende inmediatamente de la Subsecretaría; ejerce las funciones de producción normativa, asistencia jurídica y publicaciones (art. 65 de la Ley 40/2015). |
+Cada ministerio cuenta con una <u>Subsecretaría</u> bajo dependencia del ministro. Su titular ostenta la representación ordinaria del ministerio y dirige los servicios comunes y el personal. La Secretaría General Técnica depende directamente de la Subsecretaría y ejerce funciones sobre producción normativa, asistencia jurídica y publicaciones (arts. 63 y 65 LRJSP).
 
 #### 2.5.1. Clasificación y nombramiento de los órganos centrales de la AGE (arts. 55 y 61–67 de la Ley 40/2015)
 
@@ -208,62 +140,7 @@ En ambos casos se exige que los participantes estén en territorio español, que
 
 ### 2.7. Consejo de Estado (art. 107 CE y Ley Orgánica 3/1980)
 
-El <u>Consejo de Estado</u> es el supremo órgano consultivo del Gobierno. Su autonomía orgánica y funcional garantiza la objetividad e independencia de su función consultiva (art. 1 de su ley orgánica). Es distinto de los órganos colegiados del Gobierno.
-
-| Órgano | Composición |
-| --- | --- |
-| Pleno | Presidencia, consejeros permanentes, natos y electivos, y secretario general. |
-| Comisión Permanente | Presidencia, consejeros permanentes y secretario general. |
-| Comisión de Estudios | Presidencia, dos consejeros de cada clase (permanentes, natos y electivos) y secretario general, sin perjuicio de las incorporaciones previstas legalmente. |
-| Secciones | Mínimo de ocho; presididas por un consejero permanente. |
-
-| Elemento | Régimen |
-| --- | --- |
-| Presidencia | Libre nombramiento por real decreto acordado en Consejo de Ministros y refrendado por su presidente, entre juristas de reconocido prestigio y experiencia en asuntos de Estado. |
-| Consejeros permanentes | Nombrados por real decreto sin límite temporal; su número coincide con el de secciones. Son inamovibles en los términos del art. 11. |
-| Consejeros natos | Por razón del cargo; los expresidentes del Gobierno adquieren esta condición con carácter vitalicio. |
-| Consejeros electivos | Diez, nombrados por real decreto. Ocho por cuatro años; los otros dos, que deben haber presidido un ejecutivo autonómico durante al menos ocho años, por ocho años (art. 9). |
-| Secretario general | Nombrado por real decreto entre los letrados mayores, a propuesta de la Comisión Permanente aprobada por el Pleno; voz sin voto en los tres órganos colegiados (art. 10). |
-| Dictámenes | Consulta preceptiva cuando la ley lo exige, facultativa en los demás casos. Dictamen no vinculante salvo disposición legal contraria. |
-| Discrepancia | En asuntos de consulta preceptiva, si el ministro consultante discrepa del parecer del Consejo, resuelve el Consejo de Ministros. |
-
-### 2.8. Esquema de la organización del Gobierno
-
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart LR
-    G["Gobierno"]
-    G --- M["Miembros"] --- M1["· Presidente<br/>· Vicepresidentes, si existen<br/>· Ministros"]
-    G --- C["Órganos<br/>colegiados"] --- C1["· Consejo de Ministros<br/>· Comisiones Delegadas"]
-    G --- A["Colaboración<br/>y apoyo"] --- A1["· Secretarios de Estado<br/>· Comisión General de<br/>   Secretarios de Estado<br/>   y Subsecretarios<br/>· Secretariado<br/>· Gabinetes"]
-    G -.- E["Órgano<br/>consultivo"] --- E1["Consejo de Estado<br/>Autonomía orgánica<br/>y funcional"]
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class G principal;
-    class M,C,A,E categoria;
-    class M1,C1,A1,E1 detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
+El <u>Consejo de Estado</u> es el **supremo órgano consultivo del Gobierno** (art. 107 CE). Actúa en Pleno, Comisión Permanente o Comisión de Estudios, en los términos de la LO 3/1980. Los expresidentes del Gobierno son consejeros natos de carácter vitalicio. Los dictámenes carecen de efecto vinculante salvo disposición legal en contrario. La consulta puede ser preceptiva o facultativa.
 
 ## 3. Nombramiento, estatuto y cese
 
@@ -294,48 +171,6 @@ El procedimiento se aplica tras la renovación del Congreso o en otros supuestos
 | Propuestas sucesivas | Si fracasan ambas votaciones, pueden tramitarse nuevas candidaturas por el mismo procedimiento. |
 | Nombramiento | Si se obtiene la confianza, el Rey nombra presidente al candidato. La propuesta y el nombramiento son refrendados por el presidente del Congreso (art. 64.1 CE). |
 | Investidura fallida | Si pasan **2 meses desde la primera votación de investidura** sin que ningún candidato obtenga la confianza, el Rey disuelve ambas Cámaras y convoca elecciones, con refrendo del presidente del Congreso. |
-
-**Procedimiento de investidura**
-
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    R["Consultas del Rey"] --> C["Propuesta de candidato<br/>por medio del presidente<br/>del Congreso"]
-    C --> P0["Programa y solicitud<br/>de confianza"]
-    P0 --> V{"1.ª votación<br/>Mayoría absoluta"}
-    V -->|Sí| N["Nombramiento<br/>por el Rey"]
-    V -->|No| S{"2.ª votación · 48 h<br/>Mayoría simple"}
-    S -->|Sí| N
-    S -->|No| P{"¿Han pasado 2 meses<br/>desde la 1.ª votación?"}
-    P -->|No| C
-    P -->|Sí| D["Disolución de ambas Cámaras<br/>y nuevas elecciones"]
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class R principal;
-    class V,S,P categoria;
-    class C,P0,N,D detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
 
 ### 3.3. Nombramiento y separación de los demás miembros (art. 100 CE y art. 12 LG)
 
@@ -426,39 +261,20 @@ Dentro de la jerarquía reglamentaria, los **reales decretos reglamentarios** de
 
 ### 4.5. Elaboración y vigencia de las normas (arts. 22–28 LG)
 
-La elaboración normativa se rige por los principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia (art. 22 LG y art. 129 de la Ley 39/2015).
-
-El <u>Plan Anual Normativo</u> recoge las iniciativas legislativas y reglamentarias del año siguiente. El ministro de la Presidencia lo eleva al Consejo de Ministros para su aprobación antes del **30 de abril**. Las iniciativas no previstas se justifican en la memoria. Antes de esa misma fecha, el Consejo aprueba el **informe anual** sobre el cumplimiento del plan anterior y la evaluación de las normas que corresponda.
-
-| Fase | Contenido |
+| Trámite | Regla de la LG |
 | --- | --- |
-| Consulta pública previa (art. 26.2) | Se realiza **antes de redactar el texto** para conocer el problema, los objetivos y las alternativas. Dura al menos **15 días naturales**. Puede omitirse en los casos del art. 26.2, como normas presupuestarias u organizativas y tramitación urgente, justificándolo en la memoria. |
-| Memoria del Análisis de Impacto Normativo (art. 26.3) | Es preceptiva. Explica la necesidad, las alternativas y el contenido jurídico. Examina las competencias, los impactos previstos y las cargas administrativas, y recoge las aportaciones de la consulta. |
-| Examen inicial (art. 26.4) | Para los anteproyectos de ley y proyectos de real decreto legislativo, el Consejo de Ministros decide los trámites posteriores tras el examen de la Comisión General. Cabe prescindir de esta fase por urgencia si se han cumplido los trámites preceptivos. |
-| Informes y dictámenes (art. 26.5) | Es preceptivo el informe de la Secretaría General Técnica. A falta de plazo específico, los informes preceptivos se emiten en **10 días**, o en **1 mes** si se piden a otra Administración o a un órgano u organismo con especial independencia o autonomía. Una petición motivada de emisión urgente reduce el plazo a la mitad como máximo. |
-| Audiencia e información pública (art. 26.6) | Se publica el **texto ya redactado** si afecta a derechos e intereses legítimos. El plazo ordinario es de al menos **15 días hábiles**. Puede reducirse a **7 días hábiles** con motivación o por tramitación urgente. Cabe omitirlo por graves razones de interés público justificadas. Quedan fuera las disposiciones presupuestarias y las organizativas que indica el precepto. |
-| Controles adicionales (art. 26.5–7) | Se recaban cuando proceda la aprobación previa en materia de organización administrativa, el informe sobre distribución territorial de competencias y el dictamen del Consejo de Estado. |
-| Aprobación (art. 26.8–10) | La propuesta pasa por la Comisión General de Secretarios de Estado y Subsecretarios y se eleva al Consejo de Ministros. Los proyectos de ley aprobados se remiten a la Cámara que corresponda con su documentación. Se conserva el expediente electrónico. |
-
-**Tramitación urgente (art. 27).** El Consejo de Ministros puede acordarla, a propuesta del titular del departamento competente, para cumplir un plazo legal o de la Unión Europea o por circunstancias extraordinarias e imprevisibles. El acuerdo y su motivo constan en la memoria. Se reducen los plazos a la mitad, se dispensa de la consulta previa y, si procede la audiencia e información pública, su plazo es de **7 días hábiles**. La demora de un informe o dictamen preceptivo permite continuar el procedimiento y considerar el documento cuando se reciba.
-
-El real decreto-ley se tramita conforme al art. 26.11. Se exigen la memoria abreviada y los trámites de los apartados 1, 8, 9 y 10 del art. 26.
-
-**Entrada en vigor (art. 23).** Cuando su propuesta o aprobación corresponda al Gobierno o a sus miembros, las leyes y reglamentos que impongan nuevas obligaciones ligadas a una actividad económica o profesional deben prever su vigencia el **2 de enero** o el **1 de julio** siguientes a su aprobación. Se exceptúan los reales decretos-leyes y los casos justificados en la memoria por plazos de transposición u otras razones.
+| Plan Anual Normativo (art. 25) | Iniciativas legislativas y reglamentarias previstas para el año siguiente. |
+| Consulta pública previa (art. 26.2) | Antes de redactar la propuesta, plazo mínimo de **15 días naturales**, con las excepciones legales. |
+| Memoria del Análisis de Impacto Normativo (art. 26.3) | Oportunidad, alternativas, contenido, impactos y cargas, entre otros elementos. |
+| Audiencia e información pública (art. 26.6) | Mínimo **15 días hábiles**, reducible a **7** en los supuestos legales. |
+| Tramitación urgente (art. 27) | Consejo de Ministros a propuesta del titular del departamento. Tiene efectos sobre plazos y trámites en los términos del artículo. |
+| Entrada en vigor (art. 23) | Nuevas obligaciones económicas o profesionales: **2 de enero o 1 de julio** siguientes a la aprobación, salvo las excepciones del precepto. |
 
 ## 5. Relaciones entre el Gobierno y las Cortes Generales
 
 ### 5.1. Responsabilidad política y control ordinario (arts. 108–111 CE)
 
-El Gobierno responde **solidariamente de su gestión política ante el Congreso** (art. 108 CE). El **Congreso y el Senado** controlan los actos y omisiones del Gobierno, también cuando está en funciones (arts. 66.2 CE y 29 LG y STC 124/2018).
-
-| Instrumento | Función |
-| --- | --- |
-| Información y comparecencias (arts. 109–110 CE) | Las Cámaras y sus comisiones pueden pedir información y reclamar la presencia de miembros del Gobierno. Estos pueden asistir, intervenir y solicitar que informen funcionarios de sus departamentos. |
-| Preguntas e interpelaciones (art. 111 CE) | Las preguntas recaban información sobre asuntos concretos. Las interpelaciones debaten los motivos o propósitos de la actuación política y pueden dar lugar a una moción. Los reglamentos reservan tiempo semanal para ambas. |
-| Comisiones de investigación (art. 76 CE) | El Congreso, el Senado o ambas Cámaras conjuntamente pueden constituirlas sobre asuntos de interés público. |
-
-El control jurídico comprende la impugnación de actos, inactividad y vías de hecho ante la jurisdicción contencioso-administrativa y la impugnación ante el Tribunal Constitucional en los supuestos de su ley orgánica (art. 29.3–4 LG).
+El Gobierno responde solidariamente ante el **Congreso** (art. 108 CE). Las dos Cámaras y sus comisiones pueden pedir información por medio de sus presidencias y reclamar la presencia de miembros del Gobierno. Estos pueden asistir, ser oídos y pedir que informen funcionarios de sus departamentos (arts. 109–110). El art. 111 prevé preguntas e interpelaciones y permite que una interpelación dé lugar a una moción. Los actos, la inactividad y las vías de hecho del Gobierno pueden impugnarse ante la jurisdicción contencioso-administrativa en los términos de su ley reguladora (art. 29.3 LG).
 
 ### 5.2. Cuestión de confianza y moción de censura (arts. 112–114 CE)
 
@@ -468,7 +284,7 @@ El **Congreso** decide ambos procedimientos. La moción de censura es <u>constru
 | --- | --- | --- |
 | Iniciativa y objeto | Presidente del Gobierno, previa deliberación del Consejo de Ministros, sobre su programa o una declaración de política general. | Al menos **1/10 de los diputados** (35), con candidato alternativo. |
 | Mayoría | **Simple**, más votos a favor que en contra. | **Absoluta**, 176 votos en un Congreso de 350 diputados. |
-| Votación | Transcurridas **24 horas** desde la presentación (art. 174.4 del Reglamento del Congreso). | Transcurridos **5 días** desde la presentación. Pueden presentarse alternativas en los **2 primeros días**. |
+| Votación | La Presidencia del Congreso anuncia la hora. Deben haber transcurrido al menos **24 horas** desde la presentación (art. 174.4 del Reglamento del Congreso). | Deben haber transcurrido al menos **5 días** desde la presentación. Pueden presentarse alternativas en los **2 primeros días**. |
 | Si se aprueba | El Gobierno conserva la confianza. | El Gobierno dimite ante el Rey. El candidato queda investido y el Rey lo nombra presidente. |
 | Si se rechaza | El Gobierno dimite ante el Rey y se abre una investidura según el art. 99 CE. | El Gobierno permanece. Los firmantes quedan impedidos de presentar otra en el mismo período de sesiones. |
 
@@ -517,6 +333,4 @@ Las causas penales contra el presidente y los demás miembros del Gobierno corre
 - [Reglamento del Congreso de los Diputados](https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196).
 - [Ley Orgánica 2/1980, sobre regulación de las distintas modalidades de referéndum](https://www.boe.es/buscar/act.php?id=BOE-A-1980-1564).
 - [Ley Orgánica 3/1980, del Consejo de Estado](https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648).
-- [Sentencia del Tribunal Constitucional 124/2018, sobre el control parlamentario al Gobierno en funciones](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2018-17131).
 - [Ley Orgánica 4/1981, de los estados de alarma, excepción y sitio](https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774).
-- [Ley Orgánica 3/1980, del Consejo de Estado](https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648).

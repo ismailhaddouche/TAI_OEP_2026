@@ -319,12 +319,12 @@
 - c) Simple, avanzada y cualificada.
 - d) Bajo, moderado, alto y crítico.
 
-**46.** Una aplicación necesita consultar en línea el estado de un certificado concreto. Señale el mecanismo previsto para esa consulta.
+**46.** Durante la validación de un certificado X.509, el servicio OCSP devuelve el estado good. ¿Qué indica por sí sola esta respuesta?
 
-- a) SFTP.
-- b) DHCP.
-- c) SMTP.
-- d) OCSP.
+- a) Que en la fecha de consulta el certificado estaba dentro de su período de validez.
+- b) Que la cadena de certificación se verificó hasta un anclaje de confianza.
+- c) Que la autoridad de certificación confirma haber emitido el certificado.
+- d) Que el servicio no tiene constancia de revocación en los términos del protocolo.
 
 **47.** ¿Con qué periodicidad mínima deben someterse a auditoría de conformidad los prestadores cualificados conforme al artículo 20 eIDAS?
 
@@ -417,12 +417,12 @@
 - c) En el lugar donde se emita la aceptación.
 - d) En el domicilio del destinatario como punto previsto para la entrega electrónica.
 
-**60.** ¿Qué finalidad tienen las Redes Territoriales de Especialización Tecnológica (RETECH)?
+**60.** Varios Estados miembros quieren ejecutar un proyecto plurinacional de la Década Digital. ¿Qué instrumento prevé para ello la Decisión (UE) 2022/2481 en sus artículos 13 a 21?
 
-- a) Sustituir la infraestructura europea de identificación electrónica.
-- b) Custodiar en un único repositorio todos los expedientes de las comunidades autónomas.
-- c) Impulsar proyectos de especialización tecnológica y cooperación territorial.
-- d) Emitir certificados cualificados para todos los empleados públicos.
+- a) El Comité Europeo de Protección de Datos.
+- b) El Espacio Europeo de Datos Sanitarios.
+- c) Un Consorcio de Infraestructuras Digitales Europeas.
+- d) El Consejo Europeo de Inteligencia Artificial.
 
 **61.** Un prestador celebra un contrato electrónico con un consumidor. ¿En qué condiciones puede confirmar la aceptación por un medio equivalente al empleado para contratar, en vez de enviar el acuse por correo electrónico?
 

@@ -244,7 +244,7 @@ Cl@ve reconoce el alta en línea mediante certificado electrónico o DNIe como r
 
 ## Pregunta 61 · A
 
-El sistema técnico de solo una vez facilita el intercambio transfronterizo de pruebas entre autoridades competentes en los procedimientos previstos. Evita volver a aportar documentos que pueden obtenerse por esa vía. [Reglamento de Ejecución (UE) 2022/1463](https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-81303) · [NTI del dominio español de OOTS](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24271) · [Bloque I, tema 9, § 2.7](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#27-pasarela-digital-única-europea).
+El Reglamento europeo admite excepciones a la previsualización. En el ámbito del RD 203/2021, su art. 61.6 permite que el órgano tramitador use los datos transmitidos sin que el solicitante los haya previsualizado. [Art. 14.5 Reglamento (UE) 2018/1724](https://www.boe.es/buscar/doc.php?id=DOUE-L-2018-81848) · [Art. 61.6 RD 203/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a6-3) · [NTI del dominio español de OOTS](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24271) · [Bloque I, tema 9, § 2.7](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#27-pasarela-digital-única-europea).
 
 ## Pregunta 62 · C
 

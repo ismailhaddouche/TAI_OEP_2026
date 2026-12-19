@@ -113,7 +113,7 @@ Redactar en español, con un tono impersonal, expositivo, neutral y preciso, pro
 - Una revisión editorial no debe suprimir hechos, excepciones o referencias relevantes para conseguir una reducción arbitraria de longitud.
 - Integrar aportaciones externas de forma orgánica: incorporar el término, la definición o la distinción dentro del apartado donde se estudia el concepto. No reproducir la estructura de otro temario, ni crear epígrafes de relleno para justificar una fuente.
 - En tecnología básica, desarrollo y sistemas, incluir ejemplos representativos de tecnologías, productos, estándares, protocolos y herramientas cuando ayuden a reconocer familias y diferencias preguntables; no convertirlos en inventarios de marcas ni tutoriales de instalación.
-- En legislación, sintetizar requisitos, sujetos, competencias, mayorías, plazos y excepciones con su fundamento; mantener especial cobertura de las normas técnicas y servicios de administración electrónica. Evitar afirmaciones absolutas («siempre», «nunca», «únicamente») cuando existan condiciones o excepciones.
+- En legislación, sintetizar requisitos, sujetos, competencias, mayorías, plazos y excepciones con su fundamento. En el bloque I, dar prioridad al programa oficial y a las reglas de fuentes primarias que permiten resolver preguntas del nivel de los cuestionarios de ingreso libre. Limitar los antecedentes, catálogos y explicaciones repetidas. Formular las reglas jurídicas desde el precepto aplicable y prescindir de desarrollos doctrinales y criterios interpretativos. Conservar la cobertura de las normas técnicas, guías y servicios expresamente incluidos en el programa. Evitar afirmaciones absolutas cuando existan condiciones o excepciones.
 - Los cálculos y la sintaxis se conservan cuando permiten resolver ejercicios propios de TAI; la formulación matemática interna de técnicas se limita al nivel necesario para identificar y aplicar el concepto.
 
 ### 2.3. Normas, fechas y terminología
@@ -309,7 +309,7 @@ Integrar cada diagrama en el apartado al que pertenece, normalmente después de 
 
 ### 7.2. Configuración obligatoria de flowcharts
 
-Los 32 diagramas del bloque I utilizan una única configuración. Reproducir literalmente este bloque de configuración y las tres clases visuales en los nuevos diagramas de flujo, jerarquía o bloques basados en Mermaid. Solo varían los identificadores, etiquetas, relaciones, formas, asignación de clases y la dirección justificada del diagrama. Los iconos e imágenes técnicas integrados se rigen por el apartado 7.6.
+Los diagramas de flujo, jerarquía y bloques del bloque I utilizan una configuración común. Reproducir literalmente este bloque de configuración y las tres clases visuales en los nuevos diagramas de flujo, jerarquía o bloques basados en Mermaid. Solo varían los identificadores, etiquetas, relaciones, formas, asignación de clases y la dirección justificada del diagrama. Los iconos e imágenes técnicas integrados se rigen por el apartado 7.6.
 
 ```mermaid
 ---

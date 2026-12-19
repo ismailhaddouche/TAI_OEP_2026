@@ -60,14 +60,14 @@
 - c) 45.
 - d) 47.
 
-**9.** Según el artículo 25.2 de la CE, ¿A qué finalidad deben orientarse las penas privativas de libertad y las medidas de seguridad?
+**9.** Según el artículo 25.2 de la CE, ¿a qué finalidad deben orientarse las penas privativas de libertad y las medidas de seguridad?
 
 - a) Reeducación y reinserción social.
 - b) Trabajo forzoso.
 - c) Expulsión obligatoria del territorio.
 - d) Privación permanente de derechos políticos.
 
-**10.** Según el artículo 60.2 de la CE, ¿Con qué resulta incompatible la tutela del Rey menor?
+**10.** Según el artículo 60.2 de la CE, ¿con qué resulta incompatible la tutela del Rey menor?
 
 - a) Con la mayoría de edad.
 - b) Con la nacionalidad española.

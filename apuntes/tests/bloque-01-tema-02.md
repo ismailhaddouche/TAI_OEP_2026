@@ -613,12 +613,12 @@
 - c) Inmunidad.
 - d) Indemnidad presupuestaria.
 
-**88.** Conforme a la LODP, señale la afirmación correcta sobre las quejas:
+**88.** El Defensor del Pueblo está examinando una queja cuando la persona interesada interpone un recurso judicial sobre el mismo asunto. Según la LO 3/1981, ¿cómo debe actuar?
 
-- a) Las personas jurídicas no pueden formularlas.
-- b) Su presentación es gratuita y no requiere abogado ni procurador.
-- c) La presentación interrumpe el cómputo de los plazos para recurrir.
-- d) La minoría de edad impide formularlas.
+- a) Continuar el examen individual hasta que el tribunal admita el recurso.
+- b) Suspender el examen individual y mantener, si procede, la investigación de los problemas generales.
+- c) Archivar tanto el examen individual como la investigación sobre los problemas generales.
+- d) Suspender los plazos del recurso judicial y continuar el examen individual.
 
 **89.** Según el artículo 44 LOTC, el plazo de amparo frente a actos u omisiones judiciales es de:
 

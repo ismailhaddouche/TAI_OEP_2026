@@ -424,12 +424,12 @@
 - c) Toda videoidentificación automática proporciona registro avanzado sin revisión adicional.
 - d) El certificado electrónico permite el alta por Internet en el nivel básico.
 
-**61.** ¿Cuál es la finalidad del sistema técnico OOTS (Once-Only Technical System)?
+**61.** Una autoridad española recibe datos de otro Estado miembro mediante el sistema técnico de solo una vez (OOTS). ¿Qué dispone el artículo 61.6 del RD 203/2021 sobre su uso en el procedimiento?
 
-- a) Intercambiar pruebas documentales entre autoridades de distintos países para los procedimientos previstos.
-- b) Obtener datos sobre licitaciones nacionales y publicarlos en un portal común europeo.
-- c) Verificar certificados electrónicos de operadores extranjeros en procedimientos de firma transfronteriza.
-- d) Registrar los dominios oficiales utilizados para identificar las sedes de los Estados miembros.
+- a) El órgano tramitador puede utilizarlos sin exigir que el solicitante los previsualice.
+- b) El órgano tramitador debe esperar a que el solicitante confirme su previsualización.
+- c) El órgano tramitador debe solicitar al usuario que presente una copia adicional de la prueba.
+- d) El órgano tramitador solo puede usarlos tras obtener autorización del proveedor para cada trámite.
 
 **62.** En la modalidad reforzada de Cl@ve Permanente, además de usuario y contraseña se utiliza:
 

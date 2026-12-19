@@ -6,154 +6,44 @@
 
 ### 1.1. Concepto y proceso constituyente
 
-La Constitución Española de 1978 es la <u>norma suprema del ordenamiento jurídico español</u>: escrita, normativa y rígida (reforma: artículos 166–169). La Ley 1/1977, para la Reforma Política, abrió el proceso constituyente; las Cortes elegidas en 1977 elaboraron el texto mediante una Ponencia Constitucional de siete diputados. División tripartita de poderes (Montesquieu): legislativo (Cortes Generales), ejecutivo (Gobierno) y judicial (jueces y tribunales).
+La Constitución Española (CE) vincula a la ciudadanía y a los poderes públicos (art. 9.1). Regula los derechos, la organización del Estado y los procedimientos de reforma.
 
 ### 1.2. Cronología del proceso constituyente
 
-| Fecha exacta | Acontecimiento |
-| --- | --- |
-| **20 de noviembre de 1975** | Fallecimiento de Francisco Franco. |
-| **22 de noviembre de 1975** | Proclamación de Juan Carlos I como Rey de España. |
-| **18 de noviembre de 1976** | Aprobación del proyecto de Ley para la Reforma Política por las Cortes Españolas. |
-| **15 de diciembre de 1976** | Referéndum sobre el proyecto de Ley para la Reforma Política. |
-| **4 de enero de 1977** | Sanción de la Ley 1/1977, para la Reforma Política. |
-| **5 de enero de 1977** | Publicación de la Ley para la Reforma Política en el BOE. |
-| **15 de junio de 1977** | Elecciones generales a las Cortes Constituyentes. |
-| **1 de agosto de 1977** | Designación de los siete miembros de la Ponencia Constitucional. |
-| **5 de enero de 1978** | Publicación del anteproyecto de Constitución en el Boletín Oficial de las Cortes. |
-| **21 de julio de 1978** | Aprobación del proyecto de Constitución por el Pleno del Congreso de los Diputados. |
-| **31 de octubre de 1978** | Aprobación del texto definitivo por el Congreso de los Diputados y el Senado. |
-| **6 de diciembre de 1978** | Referéndum de ratificación de la Constitución. |
-| **27 de diciembre de 1978** | Sanción y promulgación por el rey Juan Carlos I. |
-| **29 de diciembre de 1978** | Publicación de la Constitución en el BOE, núm. 311, y **entrada en vigor**. |
+Las Cortes aprobaron el texto el **31 de octubre de 1978**. El pueblo lo ratificó el **6 de diciembre**, el Rey lo sancionó el **27 de diciembre** y se publicó y entró en vigor el **29 de diciembre de 1978**.
 
 ### 1.3. Estructura formal y material
 
-La Constitución Española se compone de un preámbulo, **169 artículos, 11 títulos** (incluido el preliminar), **11 capítulos, 2 secciones y 15 disposiciones**.
+La Constitución contiene un preámbulo, **169 artículos**, **4 disposiciones adicionales**, **9 transitorias**, **1 derogatoria** y **1 final**.
 
-El preámbulo carece de artículos y expresa los fines de la Constitución.
+| Título | Materia y artículos |
+| --- | --- |
+| Preliminar | Principios constitucionales (1–9). |
+| I | Derechos y deberes fundamentales (10–55). |
+| II | Corona (56–65). |
+| III | Cortes Generales (66–96). |
+| IV y V | Gobierno y Administración (97–107) y relaciones con las Cortes (108–116). |
+| VI y VII | Poder Judicial (117–127) y economía y Hacienda (128–136). |
+| VIII, IX y X | Organización territorial (137–158), Tribunal Constitucional (159–165) y reforma (166–169). |
 
-**Estructura material**
-
-| Parte | Títulos o contenido | Artículos |
-| --- | --- | --- |
-| Introductoria | Preámbulo | Sin artículos |
-| Dogmática | Título preliminar y título I | 1–55 |
-| Orgánica | Títulos II a IX | 56–165 |
-| Modificativa | Título X | 166–169 |
-| Final | Disposiciones adicionales, transitorias, derogatoria y final | 15 disposiciones |
-
-**Estructura formal**
-
-| División | Denominación | Arts. |
-| --- | --- | ---: |
-| **Título preliminar** | Principios constitucionales | **1–9** |
-| **Título I** | **De los derechos y deberes fundamentales** | **10–55** |
-| Artículo introductorio | Dignidad de la persona | 10 |
-| Capítulo I | De los españoles y los extranjeros | 11–13 |
-| Capítulo II | Derechos y libertades | 14–38 |
-| Artículo previo a las secciones | Igualdad ante la ley | 14 |
-| Sección 1.ª | De los derechos fundamentales y de las libertades públicas | 15–29 |
-| Sección 2.ª | De los derechos y deberes de los ciudadanos | 30–38 |
-| Capítulo III | De los principios rectores de la política social y económica | 39–52 |
-| Capítulo IV | De las garantías de las libertades y derechos fundamentales | 53–54 |
-| Capítulo V | De la suspensión de los derechos y libertades | 55 |
-| **Título II** | **De la Corona** | **56–65** |
-| **Título III** | **De las Cortes Generales** | **66–96** |
-| Capítulo I | De las Cámaras | 66–80 |
-| Capítulo II | De la elaboración de las leyes | 81–92 |
-| Capítulo III | De los tratados internacionales | 93–96 |
-| **Título IV** | **Del Gobierno y de la Administración** | **97–107** |
-| **Título V** | **De las relaciones entre el Gobierno y las Cortes Generales** | **108–116** |
-| **Título VI** | **Del Poder Judicial** | **117–127** |
-| **Título VII** | **Economía y Hacienda** | **128–136** |
-| **Título VIII** | **De la organización territorial del Estado** | **137–158** |
-| Capítulo I | Principios generales | 137–139 |
-| Capítulo II | De la Administración Local | 140–142 |
-| Capítulo III | De las Comunidades Autónomas | 143–158 |
-| **Título IX** | **Del Tribunal Constitucional** | **159–165** |
-| **Título X** | **De la reforma constitucional** | **166–169** |
-
-Únicamente los títulos **I, III y VIII** se dividen en capítulos. Las dos secciones pertenecen al capítulo II del título I.
-
-El artículo 10 pertenece al título I, pero no a ningún capítulo. El artículo 14 pertenece al capítulo II, pero no a ninguna de sus dos secciones.
-
-**Disposiciones constitucionales**
-
-| Disposición | Cantidad |
-| --- | ---: |
-| Adicionales | 4 |
-| Transitorias | 9 |
-| Derogatoria | 1 |
-| Final | 1 |
-| **Total** | **15** |
+Dentro del título I, el capítulo II comprende la igualdad (art. 14), los derechos fundamentales y libertades públicas (sección 1.ª, arts. 15–29) y los derechos y deberes de los ciudadanos (sección 2.ª, arts. 30–38). El capítulo III recoge los principios rectores (arts. 39–52). Los capítulos IV y V regulan las garantías (53–54) y la suspensión (55).
 
 ### 1.4. Reformas constitucionales
 
-La Constitución ha sido reformada cuatro veces, todas por el procedimiento ordinario del artículo 167.
+| Reforma | Precepto y materia |
+| --- | --- |
+| Sanción de **27 de agosto de 1992**, publicación el **28 de agosto** | **Art. 13.2**. Incorpora el sufragio pasivo de extranjeros en municipales, por tratado o ley con reciprocidad. |
+| **27 de septiembre de 2011** | **Art. 135**. Estabilidad presupuestaria y prioridad absoluta del pago de intereses y capital de la deuda pública. |
+| Sanción de **15 de febrero de 2024**, publicación el **17 de febrero** | **Art. 49**. Derechos de las personas con discapacidad, autonomía, inclusión y accesibilidad. |
+| Sanción de **19 de mayo de 2026**, publicación el **20 de mayo** | **Art. 69.3**. Una circunscripción y un senador para cada una de las islas de Ibiza y Formentera. Eficacia electoral desde la primera convocatoria al Senado posterior a la reforma. |
 
-| Fecha de sanción y promulgación | Publicación en el BOE y entrada en vigor | Precepto modificado | Modificación |
-| --- | --- | --- | --- |
-| **27 de agosto de 1992** | **28 de agosto de 1992** | **Artículo 13.2** (título I) | Incorporación de las palabras **«y pasivo»** al artículo 13.2: los extranjeros pueden ser electores y elegibles en elecciones municipales según tratado o ley y criterios de reciprocidad. |
-| **27 de septiembre de 2011** | **27 de septiembre de 2011** | **Artículo 135** (título VII) | Sustitución del artículo para consagrar la **estabilidad presupuestaria**, los límites al déficit estructural y a la deuda pública, y **prioridad absoluta** del pago de intereses y capital de la deuda pública. |
-| **15 de febrero de 2024** | **17 de febrero de 2024** | **Artículo 49** (título I) | Sustitución íntegra del artículo: nueva terminología (**personas con discapacidad**), ejercicio de derechos en libertad e igualdad reales y efectivas, autonomía, inclusión y accesibilidad universal. |
-| **19 de mayo de 2026** | **20 de mayo de 2026** | **Artículo 69.3** (título III) | Separación de **Ibiza y Formentera** como circunscripciones senatoriales, con un senador por isla. Se suprime también la referencia a las agrupaciones de islas. La aplicación de las nuevas circunscripciones queda diferida hasta la convocatoria de las primeras elecciones al Senado posteriores a la entrada en vigor de la reforma. |
-
-| Procedimiento de reforma | Art. 167: ordinario | Art. 168: agravado |
+| Trámite | Art. 167, procedimiento ordinario | Art. 168, procedimiento agravado |
 | --- | --- | --- |
-| Ámbito | Reformas no comprendidas en el artículo 168. | **Revisión total de la Constitución** o **reforma parcial** que afecte al título preliminar (1–9), a la sección 1.ª del capítulo II del título I (15–29) o al título II (56–65). |
-| Aprobación | Tres quintos de cada Cámara. | Dos tercios de cada Cámara y disolución inmediata de las Cortes. |
-| Desacuerdo | Comisión paritaria; si fracasa y el Senado aprueba por mayoría absoluta, Congreso por dos tercios. | Nuevas Cámaras ratifican la decisión (Congreso: mayoría simple; Senado: mayoría absoluta). Después, aprobación del nuevo texto por dos tercios de cada Cámara. |
-| Referéndum | Si lo solicita una décima parte de los miembros de cualquiera de las Cámaras dentro de los 15 días siguientes a la aprobación. | Obligatorio. |
+| Ámbito | Restantes reformas. | Revisión total o reforma parcial del título preliminar, sección 1.ª del capítulo II del título I o título II. |
+| Mayorías | **3/5 de cada Cámara**. En desacuerdo, comisión paritaria. Si su texto no prospera y el Senado aprobó por mayoría absoluta, el Congreso puede aprobar por **2/3**. | **2/3 de cada Cámara** para aprobar el principio y disolución inmediata. Las nuevas Cámaras ratifican la decisión y aprueban el texto por **2/3 de cada Cámara**. |
+| Referéndum | Si lo pide **1/10** de cualquier Cámara en **15 días**. | Obligatorio. |
 
-Ratificación de la decisión de reforma agravada: art. 147.4 del Reglamento del Congreso y regla general de mayoría del art. 79.2 CE; art. 159 del Reglamento del Senado. La ratificación y la aprobación del texto definitivo son actos distintos; esta última exige dos tercios de cada Cámara.
-
-Art. 166: iniciativa conforme al 87.1 y 87.2 (Gobierno, Congreso, Senado y asambleas autonómicas; no iniciativa popular). Art. 169: no puede iniciarse en tiempo de guerra ni durante los estados del art. 116.
-
-**Tramitación de la reforma constitucional**
-
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    R{"¿Se aplica el art. 168?"}
-    R -->|No| O["Art. 167 · Ordinario"]
-    R -->|Sí| A["Art. 168 · Agravado"]
-    O --> O1["Aprobación en las Cortes"]
-    O1 --> O2{"¿Referéndum solicitado?"}
-    O2 -->|Sí| O3(["Referéndum de ratificación"])
-    O2 -->|No| O4(["Sin referéndum"])
-    A --> A1["2/3 de cada Cámara"]
-    A1 --> A2["Disolución inmediata"]
-    A2 --> A3["Ratificación por las nuevas Cámaras"]
-    A3 --> A4["Nuevo texto: 2/3 de cada Cámara"]
-    A4 --> A5(["Referéndum obligatorio"])
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class R principal;
-    class O,O2,A categoria;
-    class O1,O3,O4,A1,A2,A3,A4,A5 detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
+La ratificación del art. 168 exige mayoría simple del Congreso y absoluta del Senado conforme a sus reglamentos. La iniciativa corresponde al Gobierno, Congreso, Senado y asambleas autonómicas (arts. 166 y 87.1–2 CE). El art. 169 impide iniciar la reforma en tiempo de guerra o durante los estados del art. 116.
 
 ### 1.5. Principios constitucionales del título preliminar (artículos 1–9)
 
@@ -186,7 +76,7 @@ Título I (10–55): los regímenes de protección se diferencian en el artícul
 | **10** | Dignidad | Dignidad, derechos inviolables, libre desarrollo de la personalidad, respeto a la ley y a derechos ajenos: fundamento del orden político y de la paz social. Interpretación conforme a DUDH y tratados ratificados. |
 | **11** | Nacionalidad | Adquisición, conservación y pérdida según ley. Ningún español de origen podrá ser privado de su nacionalidad. Convenios de doble nacionalidad. |
 | **12** | Mayoría de edad | Mayoría de edad a los **18 años**. Distinta de la edad mínima general de acceso al empleo público: 16 años (art. 56.1.c TREBEP). |
-| **13** | Extranjería | 13.1: libertades públicas según tratados y ley. 13.2: art. 23 reservado a españoles, salvo sufragio activo y pasivo en elecciones municipales por tratado o ley, atendiendo a criterios de reciprocidad. 13.3: extradición según tratado o ley, con reciprocidad; excluidos delitos políticos (no terrorismo). 13.4: asilo de extranjeros y apátridas según ley. |
+| **13** | Extranjería | 13.1: libertades públicas según tratados y ley. 13.2: art. 23 reservado a españoles, salvo sufragio activo y pasivo en elecciones municipales por tratado o ley, atendiendo a criterios de reciprocidad. 13.3: extradición según tratado o ley y atendiendo a la reciprocidad. Se excluyen los delitos políticos. El terrorismo queda fuera de la categoría de delito político. 13.4: asilo de extranjeros y apátridas según ley. |
 | **14** | Igualdad | Igualdad de los españoles ante la ley y prohibición de discriminación por nacimiento, raza, sexo, religión, opinión u otras condiciones o circunstancias personales o sociales. |
 
 ### 2.2. Derechos fundamentales y libertades públicas (artículos 15–29)
@@ -203,7 +93,7 @@ Título I (10–55): los regímenes de protección se diferencian en el artícul
 | **22** | Asociación | Inscripción a efectos de publicidad; ilegales fines o medios delictivos; disolución o suspensión por resolución judicial motivada; prohibidas secretas y paramilitares. |
 | **23** | Participación | 23.1: directamente o por representantes elegidos periódicamente por sufragio universal. 23.2: acceso a funciones y cargos públicos en condiciones de igualdad y con los requisitos legales. |
 | **24** | Tutela judicial | 24.1: tutela judicial efectiva sin indefensión. 24.2: juez ordinario predeterminado por ley, defensa y abogado, información de acusación, proceso público sin dilaciones indebidas y con garantías, prueba pertinente, no declarar contra sí mismo ni confesarse culpable, presunción de inocencia. |
-| **25** | Legalidad sancionadora | 25.1: no condena ni sanción por actos u omisiones que no fueran delito, falta o infracción administrativa según la ley vigente al producirse. 25.2: penas y medidas de seguridad: reeducación y reinserción social; no trabajos forzados; derechos fundamentales salvo límites de sentencia, sentido de pena y ley penitenciaria. 25.3: Administración civil no puede imponer sanciones que directa o subsidiariamente impliquen privación de libertad. |
+| **25** | Legalidad sancionadora | 25.1: no condena ni sanción por actos u omisiones que no fueran delito, falta o infracción administrativa según la ley vigente al producirse. 25.2: las penas privativas de libertad y las medidas de seguridad se orientan a la reeducación y la reinserción social. Se prohíben los trabajos forzados. Quien cumple pena de prisión conserva sus derechos fundamentales con los límites del fallo, el sentido de la pena y la ley penitenciaria. 25.3: Administración civil no puede imponer sanciones que directa o subsidiariamente impliquen privación de libertad. |
 | **26** | **Garantía institucional** | Prohibición de tribunales de honor en la Administración civil y las organizaciones profesionales. |
 | **27** | Educación | Educación y libertad de enseñanza; formación religiosa y moral conforme a convicciones de padres; enseñanza básica obligatoria y gratuita; libertad de creación de centros docentes, participación en control y gestión según ley; autonomía de las universidades (27.10). |
 | **28** | Sindicación y huelga | 28.1: fundar sindicatos, afiliarse libremente o no hacerlo; los sindicatos pueden formar confederaciones y organizaciones internacionales o afiliarse a ellas; posibles limitaciones/excepciones a fuerzas armadas y cuerpos de disciplina militar, peculiaridades de funcionarios. 28.2: huelga de los trabajadores para defender sus intereses; garantía de servicios esenciales. |
@@ -225,38 +115,27 @@ Título I (10–55): los regímenes de protección se diferencian en el artícul
 
 ### 2.4. Principios rectores de la política social y económica (artículos 39–52)
 
-| Artículo | Ámbito | Contenido |
-| --- | --- | --- |
-| **39** | Familia e infancia | Protección social, económica y jurídica de la familia, de los hijos y de las madres. |
-| **40** | Política social y laboral | Progreso social y económico, pleno empleo, formación profesional, seguridad e higiene en el trabajo y descanso laboral. |
-| **41** | Seguridad Social | Régimen público de Seguridad Social y prestaciones ante situaciones de necesidad. |
-| **42** | Emigración | Salvaguarda de los derechos económicos y sociales de los trabajadores españoles en el extranjero y orientación al retorno. |
-| **43** | Salud | Protección de la salud, salud pública, educación sanitaria y promoción del deporte. |
-| **44** | Cultura y ciencia | Acceso a la cultura y promoción de la ciencia y la investigación. |
-| **45** | Medio ambiente | Derecho a un medio ambiente adecuado y deber de conservarlo; utilización racional de recursos y consecuencias de su deterioro. |
-| **46** | Patrimonio histórico y cultural | Conservación y enriquecimiento del patrimonio histórico, cultural y artístico. |
-| **47** | Vivienda | Vivienda digna y adecuada; regulación del suelo para impedir la especulación y participación comunitaria en plusvalías urbanísticas. |
-| **48** | Juventud | Participación libre y eficaz de la juventud en el desarrollo político, social, económico y cultural. |
-| **49** | Discapacidad | Derechos en condiciones de libertad e igualdad reales y efectivas; protección especial por ley. Autonomía personal e inclusión social en entornos universalmente accesibles; participación de sus organizaciones; atención a mujeres y menores con discapacidad. |
-| **50** | Personas mayores | Pensiones adecuadas y periódicamente actualizadas y sistema de servicios sociales para atender sus problemas específicos. |
-| **51** | Consumidores y usuarios | Protección de seguridad, salud e intereses económicos legítimos; información, educación y participación. |
-| **52** | Organizaciones profesionales | Régimen legal de organizaciones profesionales para la defensa de intereses económicos y funcionamiento democrático. |
+| Artículos | Materias |
+| --- | --- |
+| 39–42 | Familia e infancia, empleo y condiciones laborales, Seguridad Social y emigrantes. |
+| 43–44 | Protección de la salud, acceso a la cultura y promoción de la ciencia. |
+| 45–46 | Medio ambiente y patrimonio histórico, cultural y artístico. |
+| 47–49 | Vivienda digna, participación juvenil y derechos de las personas con discapacidad. |
+| 50–52 | Personas mayores, defensa de consumidores y usuarios y organizaciones profesionales. |
+
+El art. 49 dispone que las personas con discapacidad ejerzan sus derechos en condiciones de libertad e igualdad reales y efectivas. Los poderes públicos impulsan su autonomía e inclusión en entornos accesibles y atienden especialmente a las mujeres y a los menores con discapacidad.
 
 ## 3. Garantías de los derechos y libertades
 
 ### 3.1. Protección constitucional (artículos 53–54 y 81.1)
 
-El artículo 53 distingue tres niveles de garantía. La reserva de ley protege el capítulo II; la tutela reforzada se aplica a un grupo más reducido; los principios rectores siguen un régimen distinto. La objeción de conciencia del artículo 30.2 es un caso específico: tiene acceso al amparo sin quedar incluida en la sección 1.ª.
-
-| Precepto | Garantía | Alcance |
-| --- | --- | --- |
-| **53.1** | Vinculación de los poderes públicos y reserva de ley | Los derechos y libertades del **capítulo II (artículos 14–38)** vinculan a todos los poderes públicos. Su ejercicio solo puede regularse mediante **ley**, con respeto al **contenido esencial**. Tutela mediante el recurso de inconstitucionalidad del artículo 161.1.a. |
-| **53.2** | Tutela reforzada | Los derechos del **artículo 14 y de los artículos 15–29** pueden defenderse ante los tribunales ordinarios mediante procedimiento preferente y sumario y, en su caso, mediante **recurso de amparo** ante el Tribunal Constitucional. El amparo constitucional se extiende también a la objeción de conciencia del **artículo 30.2**, sin que por ello quede incluida en la sección 1.ª. |
-| **53.3** | Garantía de los principios rectores | Los **artículos 39–52** informan la legislación, la práctica judicial y la actuación pública; solo son alegables ante la jurisdicción ordinaria conforme a sus leyes de desarrollo. |
-| **54** | Defensor del Pueblo | Garantía institucional de los derechos del título I mediante la supervisión de la Administración. La [regulación y funciones del Defensor del Pueblo](tema-02.md#6-el-defensor-del-pueblo) se desarrollan conforme a la LO 3/1981. |
-| **81.1** | Reserva de ley orgánica | El desarrollo directo de los derechos fundamentales y libertades públicas de los artículos 15–29 está reservado a **ley orgánica**; no toda regulación que incida en dichos derechos exige este rango. |
-
-El artículo 30.2 es la excepción expresa de amparo fuera del artículo 14 y la sección 1.ª; no queda incluido por ello en el procedimiento preferente y sumario del primer inciso del 53.2.
+| Precepto | Alcance de la garantía |
+| --- | --- |
+| **53.1** | Los arts. **14–38** vinculan a los poderes públicos. Su ejercicio se regula por ley con respeto al **contenido esencial**. |
+| **53.2** | Los arts. **14 y 15–29** tienen tutela judicial preferente y sumaria y, en su caso, amparo ante el **Tribunal Constitucional**. El amparo se extiende también a la objeción de conciencia del **art. 30.2**. |
+| **53.3** | Los arts. **39–52** informan la legislación positiva, la práctica judicial y la actuación pública. Son alegables ante la jurisdicción ordinaria según las leyes que los desarrollen. |
+| **54** | El Defensor del Pueblo supervisa la Administración para defender los derechos del título I. |
+| **81.1** | El desarrollo de los derechos fundamentales y libertades públicas de la sección 1.ª se reserva a **ley orgánica**. |
 
 ### 3.2. Detención y privación de libertad (artículo 17)
 
@@ -378,7 +257,7 @@ La preferencia por sexo solo opera dentro del mismo grado.
 | **57.4** | Matrimonio expresamente prohibido | Quedan excluidas de la sucesión las personas con derecho a suceder que contraigan matrimonio pese a la prohibición expresa del Rey **y** de las Cortes Generales, así como sus descendientes. |
 | **57.5** | Abdicación, renuncia y dudas sucesorias | Resolución mediante **ley orgánica**. |
 
-Abdicación: abandono de la Corona por el titular. Renuncia: derecho a suceder. Reforma del título II: procedimiento agravado del art. 168.
+La abdicación supone dejar la Corona que ya se ostenta. La renuncia supone desistir del derecho a suceder. La reforma del título II sigue el procedimiento agravado del art. 168.
 
 ### 5.4. Regencia (artículo 59)
 
@@ -427,32 +306,11 @@ La acumulación de los cargos de tutor y regente solo se permite en el padre, la
 
 ### 5.8. Relaciones de la Corona con las instituciones del Estado
 
-| Precepto | Acto o relación |
-| --- | --- |
-| 74.1 | Sesión conjunta de las Cámaras: competencias no legislativas del título II. |
-| 91 | Sanción de leyes en **15 días**, promulgación y publicación inmediata. Sin veto. |
-| 92.2 | Referéndum consultivo: propuesta del presidente del Gobierno, autorización previa del Congreso y convocatoria por el Rey. |
-| 99 | Propone al candidato a la Presidencia y lo nombra si obtiene la confianza del Congreso. |
-| 100–101 | Ministros: nombramiento y separación a propuesta del presidente. Gobierno cesante en funciones hasta toma de posesión del nuevo. |
-| 114 | Confianza perdida: dimisión ante el Rey y art. 99. Censura aprobada: dimisión; candidato se entiende investido y es nombrado por el Rey. |
-| 115 | Disolución por decreto del Rey a propuesta del presidente, previa deliberación del Consejo de Ministros. No durante moción de censura; no antes de un año desde anterior disolución, salvo 99.5. |
-| 117.1 | Justicia emana del pueblo y se administra en nombre del Rey por jueces y magistrados independientes. |
-| 122.3 | CGPJ: Rey nombra 20 vocales por 5 años; 12 jueces/magistrados según LO; 4 Congreso y 4 Senado por 3/5 de cada Cámara, juristas de reconocida competencia con más de 15 años de ejercicio. |
-| 123.2 | Presidente del Tribunal Supremo: propuesta CGPJ, nombramiento real. |
-| 124.4 | Fiscal general del Estado: propuesta Gobierno, oído CGPJ, nombramiento real. |
-| 152.1 | Presidente autonómico elegido por Asamblea Legislativa entre sus miembros, nombrado por Rey. |
-| 159–160 | Tribunal Constitucional: Rey nombra 12 magistrados (4 Congreso y 4 Senado por 3/5, 2 Gobierno, 2 CGPJ), 9 años, renovación por tercios cada 3. Presidente: propuesta del Pleno entre sus miembros, nombramiento real por 3 años. |
+El Rey sanciona las leyes en **15 días**, las promulga y ordena su publicación inmediata (art. 91 CE). Para el nombramiento y la disolución, se aplican los arts. 99 y 115, con los refrendos del art. 64.
 
 #### 5.8.1. Procedimiento de nombramiento del presidente del Gobierno (artículo 99)
 
-| Fase | Actuación | Precepto |
-| --- | --- | --- |
-| **1. Consultas y propuesta** | El Rey consulta a los representantes de los grupos políticos con representación parlamentaria y propone un candidato a través del presidente del Congreso. | **99.1** |
-| **2. Programa y confianza** | El candidato expone su programa y solicita la confianza del Congreso. | **99.2** |
-| **3. Primera votación** | Se exige mayoría absoluta de los miembros del Congreso. | **99.3** |
-| **4. Segunda votación** | Si no se alcanza la mayoría absoluta, nueva votación **48 horas** después, con mayoría simple. | **99.3** |
-| **5. Nombramiento** | Obtenida la confianza, el Rey nombra al presidente del Gobierno, con refrendo del presidente del Congreso. | **99.3 y 64.1** |
-| **6. Investidura fallida** | Pueden formularse nuevas propuestas. Si transcurren **dos meses desde la primera votación de investidura** sin que ningún candidato obtenga la confianza, el Rey disuelve ambas Cámaras y convoca elecciones, con refrendo del presidente del Congreso. | **99.4–5** |
+El nombramiento de la Presidencia del Gobierno y la disolución de ambas Cámaras del art. 99.5 se refrendan por la Presidencia del Congreso. El [procedimiento de investidura](tema-03.md#32-nombramiento-del-presidente-del-gobierno-art-99-ce) se desarrolla en el [tema 3](tema-03.md).
 
 ## Fuentes normativas y oficiales
 

@@ -352,7 +352,7 @@ La inviolabilidad protege las opiniones manifestadas durante el ejercicio de la 
 
 ## Pregunta 88 · B
 
-La actuación del Defensor del Pueblo es gratuita para la persona interesada. La presentación de la queja puede hacerse sin asistencia de abogado ni procurador. [Art. 15.2 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aquince) · [Bloque I, tema 2, § 6.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#65-quejas-presentación-tramitación-y-resolución-artículos-926-lodp).
+La interposición de la demanda o recurso impide continuar el examen individual. El Defensor puede investigar los problemas generales y vela por que la Administración resuelva las peticiones y recursos en tiempo y forma. [Art. 17.2 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecisiete) · [Bloque I, tema 2, § 6.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#65-quejas-presentación-tramitación-y-resolución-artículos-926-lodp).
 
 ## Pregunta 89 · B
 

@@ -578,7 +578,7 @@
 - c) Los procesos contencioso-administrativos.
 - d) Los procesos civiles.
 
-**83.** El artículo 48 de la LO 3/2007 exige medidas de prevención del acoso sexual y por razón de sexo:
+**83.** El artículo 48 de la LO 3/2007 exige prevenir el acoso sexual y por razón de sexo, incluido el cometido en el ámbito digital:
 
 - a) A todas las empresas, con independencia de su plantilla.
 - b) A las entidades del sector público, con exclusión de las empresas privadas.

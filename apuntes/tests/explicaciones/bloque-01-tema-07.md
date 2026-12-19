@@ -4,7 +4,7 @@
 
 ## Pregunta 1 · A
 
-La Carta de Derechos Digitales reúne criterios orientativos para aplicar y proteger los derechos en el entorno digital. Carece de rango normativo propio. [Carta de Derechos Digitales](https://digital.gob.es/funcion-publica/secretaria/actualidad/detalle-noticia/2021/07/2021-07-19_01.html) · [Bloque I, tema 7, § 9.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#94-carta-de-derechos-digitales).
+El artículo 86 permite solicitar motivadamente un aviso de actualización visible junto a la noticia cuando circunstancias posteriores a su publicación hacen que deje de reflejar la situación actual y causan un perjuicio. [Art. 86 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673) · [Bloque I, tema 7, § 9.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#91-derechos-de-acceso-seguridad-y-protección-en-internet-arts-7986).
 
 ## Pregunta 2 · D
 
@@ -180,7 +180,7 @@ El Consejo Consultivo asesora a la Presidencia de la AEPD. Sus dictámenes son c
 
 ## Pregunta 45 · D
 
-Un organismo público que despliega IA de alto riesgo para seleccionar personal debe evaluar el impacto sobre los derechos fundamentales antes del primer uso. Es una evaluación del despliegue y de sus posibles efectos. [Art. 27.1 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Anexo III del Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Bloque I, tema 7, § 11.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#114-requisitos-y-obligaciones-de-los-sistemas-de-alto-riesgo).
+El despliegue por un organismo público en este supuesto del anexo III exige evaluar el impacto sobre los derechos fundamentales antes del primer uso. La obligación es aplicable desde el 2 de diciembre de 2027 y complementa la evaluación de protección de datos cuando esta ya cubre parte de lo exigido. [Art. 27.1 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Anexo III del Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Art. 113.c.i del Reglamento de IA, texto consolidado](https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27) · [Bloque I, tema 7, § 11.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#114-requisitos-y-obligaciones-de-los-sistemas-de-alto-riesgo).
 
 ## Pregunta 46 · C
 

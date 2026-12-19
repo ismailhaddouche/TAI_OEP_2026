@@ -8,20 +8,7 @@ La <u>administración electrónica</u> emplea medios digitales para prestar serv
 
 ### 1.1. Marco normativo
 
-| Norma | Materia |
-| --- | --- |
-| Ley 39/2015, de 1 de octubre (LPAC) | Procedimiento administrativo común y relaciones con los interesados. |
-| Ley 40/2015, de 1 de octubre (LRJSP) | Régimen jurídico, funcionamiento electrónico y relaciones entre Administraciones. |
-| Real Decreto 203/2021, de 30 de marzo | Reglamento de actuación y funcionamiento del sector público por medios electrónicos. |
-| Real Decreto 311/2022, de 3 de mayo | Esquema Nacional de Seguridad (ENS). |
-| Real Decreto 4/2010, de 8 de enero | Esquema Nacional de Interoperabilidad (ENI). |
-| Real Decreto 1112/2018, de 7 de septiembre | Accesibilidad de sitios web y aplicaciones móviles del sector público. |
-| Reglamento (UE) 910/2014 (eIDAS), modificado por el Reglamento (UE) 2024/1183, y Ley 6/2020 | Identificación electrónica y servicios de confianza. |
-| Reglamento General de Protección de Datos (RGPD) y Ley Orgánica 3/2018 (LOPDGDD) | Protección de datos personales y derechos digitales. |
-
-El RD 203/2021 entró en vigor el **2 de abril de 2021**. Desde esa fecha produjeron efectos también las previsiones de la LPAC sobre registros electrónicos, registro de apoderamientos y de empleados públicos habilitados, Punto de Acceso General electrónico y archivo único electrónico.
-
-El art. 156 LRJSP establece el ENI en su apartado 1 y el ENS en el apartado 2. El art. 3.2 exige que las Administraciones se relacionen entre sí y con sus entidades vinculadas o dependientes por vía electrónica, con garantías de interoperabilidad, seguridad y protección de datos.
+La Ley **39/2015** (LPAC) regula la relación con las personas y el procedimiento. La Ley **40/2015** (LRJSP) regula la organización y el funcionamiento del sector público. El **RD 203/2021** desarrolla la actuación electrónica. El art. 156 LRJSP fundamenta el **ENS** (RD 311/2022) y el **ENI** (RD 4/2010).
 
 ### 1.2. Principios de actuación electrónica (art. 2 RD 203/2021)
 
@@ -90,16 +77,7 @@ Los poderes inscritos tienen una validez máxima de **5 años** desde su inscrip
 
 ### 1.7. Portales, sedes y canales de acceso (arts. 38–39 LRJSP y 4–12 RD 203/2021)
 
-| Elemento | Función |
-| --- | --- |
-| Portal de internet (art. 39 LRJSP) | Punto de acceso a información publicada y, en su caso, a la sede electrónica. |
-| Sede electrónica (art. 38 LRJSP) | Dirección electrónica de titularidad pública para actuaciones y servicios que requieren garantías jurídicas. |
-| Sede electrónica asociada | Sede vinculada a otra sede por razones técnicas u organizativas. |
-| PAGe | Facilita el acceso a información, servicios, trámites y sedes de una Administración. |
-| Carpeta Ciudadana | Área personalizada del sector público estatal para consultar expedientes, datos y comunicaciones, entre otros servicios. |
-| Oficina de asistencia en materia de registros (OAMR) | Asistencia presencial, recepción y digitalización de documentos, expedición de copias y otras funciones previstas legalmente. |
-
-El titular de una sede responde de la integridad, veracidad y actualización de su información y servicios. En la Administración General del Estado (AGE), [administracion.gob.es](https://administracion.gob.es/) es el PAGe y [Mi Carpeta Ciudadana](https://carpetaciudadana.gob.es/) facilita el acceso personalizado.
+El portal informa y puede dar acceso a la sede. La sede identifica a su titular y permite realizar actuaciones y trámites. El Punto de Acceso General electrónico (PAGe) facilita el acceso y dispone de sede propia. Los [instrumentos y servicios comunes](tema-09.md#2-sedes-electrónicas-y-puntos-de-acceso) se desarrollan en el tema 9.
 
 ## 2. Gestión electrónica de los procedimientos administrativos
 
@@ -109,97 +87,34 @@ Los actos administrativos se producen por escrito a través de medios electróni
 
 ### 2.2. Registro electrónico (art. 16 LPAC)
 
-Cada Administración dispone de un <u>Registro Electrónico General</u>, en el que se anotan los documentos recibidos o presentados en cualquier órgano, organismo o entidad vinculada o dependiente, y pueden anotarse las salidas de documentos oficiales. Los organismos pueden contar con registros propios plenamente interoperables e interconectados con el general.
+Cada Administración dispone de un <u>Registro Electrónico General</u>. Los organismos pueden disponer de un registro propio, interoperable e interconectado con el general (art. 16 LPAC). La disposición de creación se publica en el diario oficial y queda accesible en la sede.
 
-La disposición de creación se publica en el diario oficial y su texto íntegro queda disponible en la sede. Identifica el órgano o unidad gestora, la fecha y hora oficiales y los días inhábiles. El asiento recoge el número, la naturaleza, la fecha y hora de presentación, el interesado, el destinatario y, cuando proceda, el remitente y una referencia al contenido. El recibo automático incluye copia autenticada del documento, fecha y hora de presentación y número de entrada. Si hay adjuntos, el registro expide también recibo acreditativo con garantías de integridad y no repudio (art. 16.3 LPAC).
-
-Los documentos pueden presentarse (art. 16.4):
-
-- En el registro electrónico de la Administración u organismo destinatario o en los restantes registros electrónicos de los sujetos del art. 2.1 LPAC.
-- En oficinas de Correos, según la normativa aplicable.
-- En representaciones diplomáticas u oficinas consulares españolas en el extranjero.
-- En oficinas de asistencia en materia de registros.
-- En otros lugares establecidos por las disposiciones vigentes.
-
-Los documentos presentados presencialmente se digitalizan para incorporarlos al expediente electrónico y se devuelven los originales, salvo los supuestos de custodia o de objetos y soportes no susceptibles de digitalización. Los documentos cuyo régimen especial establezca otra forma de presentación no se consideran presentados en el registro.
-
-El Registro Electrónico General de la AGE (REG-AGE), regulado por la Orden PCM/1382/2021, admite escritos dirigidos a sus órganos y a otros destinatarios integrados. El intercambio de asientos entre registros se desarrolla en el apartado 6.4.
+El asiento identifica presentación, interesado y destino. El recibo automático incluye copia autenticada, fecha y hora y número de entrada. Se acredita la entrega de los documentos acompañantes con garantías de integridad y no repudio. Las oficinas digitalizan los originales aportados presencialmente y los devuelven salvo custodia exigida o imposibilidad de digitalización. Los documentos sujetos a forma especial de presentación se rigen por ese régimen.
 
 ### 2.3. Cómputo de plazos (arts. 30–32 LPAC)
 
-| Supuesto | Regla |
+| Supuesto | Regla de los arts. 30–31 LPAC |
 | --- | --- |
-| Plazos en horas | Se cuentan desde la hora y minuto de la notificación o publicación. Salvo previsión distinta por ley o Derecho de la UE, son hábiles todas las horas de los días hábiles. Los plazos superiores a 24 horas se expresan en días. |
-| Plazos en días | Hábiles por defecto. Se excluyen sábados, domingos y festivos. Si son naturales por ley o Derecho de la UE, debe indicarse en la notificación. |
-| Inicio de plazo en días, meses o años | Día siguiente a notificación, publicación o producción del silencio, según proceda. |
-| Plazos en meses o años | Vencen el mismo ordinal del día de notificación, publicación o silencio en el mes o año de vencimiento; si no existe, el último día del mes. |
-| Último día inhábil | Prórroga hasta el primer hábil siguiente. |
-| Discrepancia entre el calendario de la residencia del interesado y el de la sede del órgano | El día se considera inhábil si lo es en uno de los dos lugares. Para los registros electrónicos se aplica su calendario propio (arts. 30.6 y 31.3). |
+| Horas | Se cuentan desde la hora y minuto de la notificación o publicación. Son hábiles las horas de los días hábiles salvo previsión distinta. Un plazo superior a **24 horas** se expresa en días. |
+| Días | Hábiles por defecto: se excluyen sábados, domingos y festivos. Los días naturales deben resultar de ley o Derecho de la UE e indicarse al notificar. |
+| Días, meses y años | Comienzan al día siguiente de la notificación, publicación o silencio. En meses y años vence el día equivalente al del hecho inicial, o el último del mes si no existe. |
+| Último día inhábil | Vencimiento en el primer día hábil siguiente. |
+| Calendarios | Fuera del registro electrónico, el día es inhábil si lo es en la residencia del interesado o en la sede del órgano. El registro electrónico se rige exclusivamente por su calendario publicado. |
 
-El registro electrónico permite presentar documentos **24 horas al día, todos los días del año**. Se rige por la fecha y hora oficial de la sede electrónica y por el calendario de días inhábiles publicado en ella (único para ese registro).
+El registro admite escritos **24 horas todos los días del año**. En plazos del interesado en días hábiles, lo presentado en inhábil se imputa a la primera hora del siguiente día hábil, salvo regla expresa. Se mantiene el orden de entrada. Para los plazos de la Administración cuenta la presentación en su registro. Un plazo de tres días hábiles tras notificación en viernes, sin festivos, vence el miércoles.
 
-A efectos del cumplimiento de plazos fijados en días hábiles por los interesados, la presentación en día inhábil se entiende realizada en la primera hora del primer día hábil siguiente, salvo norma que permita expresamente recepción en día inhábil. Los documentos del día inhábil conservan su orden efectivo de presentación y preceden a los presentados el primer día hábil posterior.
-
-**Vencimiento de un plazo de tres días tras notificación en viernes, sin festivos**
-
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    N["Viernes · Notificación"] -->|Días hábiles| H1["Lunes · Día 1"]
-    N -->|Días naturales| D1["Sábado · Día 1"]
-    H1 --> H2["Martes · Día 2"]
-    H2 --> H3(["Miércoles · Vencimiento"])
-    D1 --> D2["Domingo · Día 2"]
-    D2 --> D3(["Lunes · Vencimiento"])
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class N principal;
-    class H1,D1 categoria;
-    class H2,H3,D2,D3 detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
-
-Para los plazos que debe cumplir la Administración cuenta la fecha y hora de presentación en su registro electrónico. La fecha y hora efectivas de inicio del cómputo deben comunicarse a quien presenta el documento (art. 31.2.c LPAC).
-
-Salvo previsión en contrario, la Administración puede acordar una ampliación ordinaria de hasta la mitad del plazo, de oficio o a petición del interesado, si las circunstancias lo aconsejan y no se perjudican derechos de terceros. La petición y el acuerdo deben producirse antes del vencimiento y el acuerdo debe notificarse (art. 32.1 y 3 LPAC).
-
-Si una incidencia técnica impide el funcionamiento ordinario de una aplicación o sistema, la Administración puede ampliar los plazos no vencidos y debe publicar en sede la incidencia y la ampliación concreta. Si un ciberincidente afecta gravemente a los servicios o sistemas de tramitación y al ejercicio de los derechos de los interesados, puede acordar una ampliación general de plazos (art. 32.4–5 LPAC).
+La ampliación ordinaria es de hasta **la mitad** del plazo si se cumplen las condiciones del art. 32. Puede acordarse de oficio o a petición del interesado, sin perjuicio de terceros. La petición y el acuerdo deben ser anteriores al vencimiento. El acuerdo se notifica. Se aplica por el máximo en los supuestos del art. 32.2, como los procedimientos consulares. Una incidencia técnica permite ampliar plazos **no vencidos** y obliga a publicar en sede la incidencia y la ampliación acordada. El art. 32.5 permite acordar ampliaciones generales por ciberincidentes graves en los supuestos previstos. En la tramitación de urgencia, los plazos del procedimiento ordinario se reducen a la mitad, salvo los de presentación de solicitudes y recursos (art. 33).
 
 ### 2.4. Documentos electrónicos y copias auténticas (arts. 26–28 LPAC)
 
-El documento administrativo electrónico válido contiene información en formato identificable y tratable, datos de identificación, referencia temporal, metadatos mínimos y las firmas que correspondan (art. 26). Los documentos publicados con un fin meramente informativo y los que no forman parte de un expediente administrativo quedan exentos de firma electrónica. En ambos casos debe identificarse su origen (art. 26.3). Su estructura técnica se regula en las NTI.
-
-| Concepto | Características |
+| Materia | Regla |
 | --- | --- |
-| Copia auténtica | Copia realizada por órgano competente que garantiza la identidad del órgano y el contenido del documento; tiene la misma validez y eficacia que el original. |
-| Digitalización | Conversión de un documento en papel a imagen electrónica fiel e íntegra. La copia auténtica digitalizada requiere además los metadatos de copia y las garantías previstas en el art. 27 LPAC. |
-| CSV | Código Seguro de Verificación que permite comprobar la autenticidad o integridad del documento en la sede correspondiente. |
+| Documento electrónico (art. 26) | Información en formato identificable, referencia temporal, metadatos mínimos y firma cuando proceda. Los documentos informativos o ajenos a un expediente pueden ir sin firma, con su origen identificado. |
+| Copia auténtica (art. 27) | Identidad del órgano y del contenido. Tiene la eficacia del original. La copia de un documento privado produce efectos administrativos. |
+| Expedición de copia | A solicitud del interesado, **15 días hábiles** desde la recepción en el registro del órgano competente, salvo las excepciones legales. |
+| Derecho a no aportar (art. 28) | Documentos ya en poder de las Administraciones o elaborados por ellas. La Administración puede consultarlos salvo oposición en los términos del artículo. El ejercicio de potestades sancionadoras o de inspección excluye la oposición. |
 
-Las copias auténticas de documentos privados producen únicamente efectos administrativos. Las realizadas por una Administración son válidas ante las restantes Administraciones. Las copias electrónicas y digitalizadas deben incorporar los metadatos que acrediten su condición; las copias en papel de originales electrónicos deben incluir un código u otro sistema de verificación.
-
-Los interesados pueden pedir copias auténticas de documentos públicos administrativos al órgano que emitió el original. Deben expedirse en **15 días hábiles** desde la recepción de la solicitud en el registro electrónico competente, salvo las excepciones derivadas de la normativa de transparencia.
-
-Conforme al art. 28, los interesados tienen derecho a no aportar documentos ya en poder de la Administración actuante o elaborados por otra Administración. Esta debe recabarlos electrónicamente, salvo oposición cuando sea admisible; no cabe oposición cuando la aportación se exige en el ejercicio de potestades sancionadoras o de inspección. No deben solicitarse originales salvo excepción normativa. Si excepcionalmente no puede obtenerse un documento, puede pedirse al interesado que lo aporte.
+La digitalización de documentos aportados en oficina se realiza conforme al art. 16.5 LPAC. Se devuelve el papel salvo custodia exigida o documento no digitalizable.
 
 ### 2.5. Expediente y archivo electrónico (arts. 17 y 70 LPAC; art. 46 LRJSP)
 
@@ -229,72 +144,20 @@ La <u>notificación administrativa</u> comunica al interesado los actos y resolu
 
 ### 3.1. Requisitos generales (arts. 40–41 LPAC)
 
-La notificación debe cursarse dentro de los **10 días hábiles** siguientes a la fecha del acto. Debe contener el texto íntegro, indicar si pone fin a la vía administrativa y especificar los recursos administrativos o judiciales procedentes, el órgano ante el que se interponen y el plazo (art. 40.2 LPAC).
+La notificación se cursa en **10 días hábiles** desde que se dicta el acto. Incluye texto íntegro, indicación de si pone fin a la vía administrativa y recursos, órgano y plazo. Si se ha comunicado el texto íntegro y faltan otros requisitos, surte efecto cuando el interesado actúa demostrando conocer contenido y alcance o interpone el recurso procedente.
 
-Si la notificación contiene el texto íntegro pero omite otro requisito, surte efecto cuando el interesado realiza una actuación que demuestra que conoce el contenido y el alcance del acto, o cuando interpone un recurso procedente (art. 40.3 LPAC).
-
-La vía electrónica es preferente y resulta obligatoria para quienes deban recibir notificaciones por ella. En procedimientos iniciados a solicitud del interesado se usa el medio que este indique, salvo obligación electrónica. Quien pueda elegir puede cambiar el medio de las notificaciones sucesivas. En el expediente debe quedar acreditado el envío o puesta a disposición, la recepción o el acceso, las fechas y horas, el contenido íntegro y la identidad del remitente y del destinatario.
-
-| Supuesto | Régimen |
-| --- | --- |
-| Comparecencia espontánea del interesado o representante en oficina de asistencia y solicitud de notificación personal | Puede notificarse por medios no electrónicos. |
-| Necesidad de entrega directa por empleado público para asegurar la eficacia | Puede notificarse por medios no electrónicos. |
-| Acto acompañado de elementos no convertibles a formato electrónico | No se notifica electrónicamente. |
-| Notificación con medios de pago a favor del obligado (p. ej., cheques) | No se notifica electrónicamente. |
-
-El correo electrónico o el móvil comunicados por el interesado sirven para enviar el <u>aviso de puesta a disposición</u>. La validez de la notificación es independiente de que ese aviso se envíe. Si se practica por varios cauces, cuenta la primera notificación producida (art. 41.6–7 LPAC).
+La vía electrónica es preferente y obligatoria si corresponde. Puede usarse medio no electrónico por comparecencia espontánea en una oficina de asistencia con solicitud de entrega personal o para asegurar eficacia mediante entrega directa. Se excluye la notificación electrónica cuando contiene elementos no convertibles o medios de pago a favor del obligado. El aviso por correo o teléfono informa de la puesta a disposición. Su ausencia deja subsistente la notificación. Si se practica por varios cauces, cuenta la primera efectuada (arts. 40–41 LPAC).
 
 ### 3.2. Práctica electrónica (art. 43 LPAC; arts. 42–45 RD 203/2021)
 
-La notificación electrónica se realiza mediante comparecencia en sede electrónica o sede asociada, por la Dirección Electrónica Habilitada única (DEHú) o en ambos sistemas. La <u>comparecencia</u> consiste en que el interesado o su representante, debidamente identificado, accede al contenido. En ese momento se practica la notificación. Si está disponible en sede y en DEHú, cuenta el primer acceso o rechazo que se produzca (art. 42 RD 203/2021).
+| Hecho | Efecto |
+| --- | --- |
+| Puesta a disposición en sede, sede asociada o Dirección Electrónica Habilitada única (DEHú) | Cumple el plazo máximo del procedimiento si se pone a disposición el texto íntegro en los términos de los arts. 40.4 y 43.3 LPAC. |
+| Acceso identificado del interesado o representante | Practica la notificación por comparecencia. |
+| Falta de acceso durante **10 días naturales** | Rechazo si el medio electrónico era obligatorio o se eligió expresamente. |
+| Disponible en sede y DEHú | Cuenta el primer acceso o rechazo que se produzca. |
 
-**Práctica de la notificación electrónica**
-
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    A["Notificación electrónica<br/>Puesta a disposición"] --> B{"¿Qué ocurre?"}
-    B -->|Acceso| C["Notificada en<br/>la fecha de acceso"]
-    B -->|Sin acceso| E{"¿Obligatoria o<br/>elegida expresamente?"}
-    B -->|Rechazo expreso| D["Trámite efectuado<br/>Continúa el<br/>procedimiento"]
-    E -->|Sí| F["10 días naturales<br/>sin acceso<br/>Rechazo presunto"]
-    E -->|No| G["Régimen de<br/>notificación aplicable"]
-    F --> D
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class A principal;
-    class B,E,F categoria;
-    class C,D,G detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
-
-Si la notificación electrónica es obligatoria o se ha elegido expresamente, el rechazo se presume tras **10 días naturales** sin acceso desde la puesta a disposición. El sistema informa de los efectos antes de mostrar el contenido y deja constancia de la fecha y hora del acceso, rechazo expreso o vencimiento del plazo, según proceda (arts. 44–45 RD 203/2021).
-
-En procedimientos iniciados de oficio, si el interesado está obligado a relacionarse electrónicamente y se desconocen sus datos de contacto para el aviso, la primera notificación se practica en papel. Se indica que las siguientes serán electrónicas y que puede facilitar un dispositivo o un correo para recibir avisos (art. 43 RD 203/2021).
-
-La puesta a disposición de la notificación con el texto íntegro de la resolución dentro del plazo máximo permite a la Administración cumplir su obligación de notificar (arts. 40.4 y 43.3 LPAC). Por ejemplo, si la pone a disposición el lunes y el interesado accede el jueves, la fecha de práctica es el jueves. El plazo para recurrir en días, meses o años se cuenta desde el día siguiente a la notificación.
-
-En el ámbito estatal, las notificaciones se ponen a disposición en la [DEHú](https://dehu.redsara.es/), sin perjuicio de su disponibilidad adicional en sede electrónica.
+Se deja constancia de la fecha y hora del acceso, rechazo expreso o vencimiento. En procedimientos iniciados de oficio, si faltan datos de contacto para el aviso a una persona obligada a relacionarse electrónicamente, la primera notificación se hace en papel e indica que las siguientes serán electrónicas (art. 43.2 RD 203/2021). El plazo para recurrir se computa desde el día siguiente a la notificación.
 
 ### 3.3. Notificación en papel (art. 42 LPAC)
 
@@ -372,23 +235,7 @@ La responsabilidad de seguridad y la del sistema corresponden a personas distint
 
 ### 4.5. Requisitos mínimos (art. 12.6)
 
-| Requisito mínimo | Aplicación |
-| --- | --- |
-| Organización e implantación del proceso de seguridad | Asignación de funciones y responsabilidades. |
-| Análisis y gestión de los riesgos | Identificar, analizar, evaluar y tratar los riesgos. |
-| Gestión de personal | Formación e información sobre obligaciones de seguridad. |
-| Profesionalidad | Personal cualificado para gestión, revisión y auditoría. |
-| Autorización y control de los accesos | Acceso limitado a usuarios y funciones autorizados. |
-| Protección de las instalaciones | Áreas protegidas según los riesgos. |
-| Adquisición de productos y contratación de servicios de seguridad | Selección con las garantías exigibles. |
-| Mínimo privilegio | Conceder únicamente los permisos necesarios. |
-| Integridad y actualización del sistema | Control de cambios y mantenimiento seguro. |
-| Protección de la información almacenada y en tránsito | Protección de datos en soportes y comunicaciones. |
-| Prevención ante otros sistemas interconectados | Control de riesgos derivados de conexiones externas. |
-| Registro de la actividad y detección de código dañino | Trazas y mecanismos de detección de amenazas. |
-| Incidentes de seguridad | Procedimientos de detección, gestión y comunicación. |
-| Continuidad de la actividad | Copias de seguridad y mecanismos de recuperación. |
-| Mejora continua del proceso de seguridad | Revisión y actualización de la protección. |
+El art. 12.6 reúne los requisitos mínimos del ENS: organización, análisis de riesgos, gestión del personal, profesionalidad, control de accesos, protección de instalaciones, adquisición y contratación seguras, **mínimo privilegio**, integridad y actualización, protección de la información almacenada y en tránsito, interconexiones, registro y detección de código dañino, incidentes, continuidad y mejora continua.
 
 ### 4.6. Medidas de seguridad (art. 28 y anexo II)
 
@@ -433,22 +280,7 @@ El anexo IV define el <u>compromiso de la seguridad</u> como un incidente que, p
 
 ### 4.9. Desarrollo normativo y técnico del ENS
 
-La disposición adicional segunda del RD 311/2022, modificada por el Real Decreto 1125/2024, distingue las instrucciones técnicas de seguridad (ITS) y las guías de seguridad de las tecnologías de la información y la comunicación (CCN-STIC).
-
-| Instrumento | Naturaleza y función |
-| --- | --- |
-| RD 311/2022 | Norma reglamentaria que establece principios, requisitos y medidas del ENS. |
-| ITS | Disposiciones de obligado cumplimiento que concretan procedimientos y requisitos. |
-| Guías CCN-STIC | Orientaciones técnicas del CCN para aplicar el ENS. Se incorporan a la documentación de auditoría, en particular las de la serie 800. |
-
-La persona titular del Ministerio para la Transformación Digital y de la Función Pública aprueba las ITS a propuesta de la Comisión Sectorial de Administración Electrónica y a iniciativa del CCN. Se publican en el BOE por resolución de la persona titular de la Secretaría de Estado de Función Pública. Cuando una disposición remite a una guía, esta concreta cómo aplicar su exigencia técnica. Así ocurre con el refuerzo R1 de `org.2`, que vincula la documentación de seguridad a las guías CCN-STIC aplicables.
-
-| Instrucción técnica de seguridad | Objeto |
-| --- | --- |
-| Conformidad con el ENS (Resolución de 13 de octubre de 2016) | Acreditación y publicidad de la conformidad. |
-| Auditoría de la seguridad de los sistemas de información (Resolución de 27 de marzo de 2018) | Procedimiento, evidencias y resultados de auditoría. |
-| Informe del Estado de la Seguridad (Resolución de 7 de octubre de 2016) | Recopilación y comunicación de datos sobre el estado de la seguridad. |
-| Notificación de incidentes de seguridad (Resolución de 13 de abril de 2018) | Comunicación de incidentes conforme a su ámbito de aplicación. |
+Las <u>instrucciones técnicas de seguridad</u> (ITS) son de obligado cumplimiento. Desarrollan, entre otras materias, la conformidad, la auditoría, el informe del estado de seguridad y la notificación de incidentes. Las guías CCN-STIC son elaboradas y difundidas por el **Centro Criptológico Nacional (CCN)** y sirven para aplicar y verificar las exigencias técnicas del ENS.
 
 ### 4.10. Guías CCN-STIC de la serie 800
 
@@ -456,42 +288,24 @@ La <u>serie CCN-STIC 800</u> cubre la adecuación, implantación y verificación
 
 #### 4.10.1. Guías generales de adecuación y conformidad
 
-| Guía | Materia | Aplicación |
-| --- | --- | --- |
-| CCN-STIC 800 | Glosario de términos y abreviaturas | Terminología del ENS. |
-| CCN-STIC 801 | Responsabilidades y funciones | Organización de la seguridad y reparto de responsabilidades. |
-| CCN-STIC 802 | Auditorías de cumplimiento | Preparación y ejecución de auditorías, evidencias e informe. |
-| CCN-STIC 803 | Valoración de los sistemas | Determinación de niveles y categoría. |
-| CCN-STIC 804 | Medidas de implantación | Aplicación práctica de los controles. |
-| CCN-STIC 805 | Política de seguridad de la información | Definición y contenido de la política. |
-| CCN-STIC 806 | Plan de adecuación | Organización de las actuaciones para alcanzar el cumplimiento. |
-| CCN-STIC 808 | Verificación del cumplimiento | Comprobación de medidas y evidencias mediante criterios y tablas de verificación. |
-| CCN-STIC 809 | Declaración, certificación y aprobación provisional de conformidad | Modelos y distintivos del procedimiento correspondiente. |
-| CCN-STIC 815 | Indicadores y métricas | Medición del estado de seguridad y seguimiento de mejoras. |
-| CCN-STIC 819 | Medidas compensatorias | Justificación y evaluación de alternativas a las medidas del anexo II. |
-| CCN-STIC 821 | Normas de seguridad | Desarrollo de reglas de seguridad de la organización. |
-| CCN-STIC 822 | Procedimientos de seguridad | Documentación de la ejecución de las tareas de seguridad. |
-| CCN-STIC 824 | Informe del Estado de la Seguridad | Datos e indicadores para elaborar el informe. |
-| CCN-STIC 825 | Certificaciones ISO/IEC 27001 y ENS | Correspondencias entre ambos marcos. |
-
-La guía 825 relaciona los requisitos de ISO/IEC 27001:2022 con los del RD 311/2022. La conformidad con el ENS se determina por el procedimiento del art. 38 de ese real decreto.
+| Guía | Materia | Guía | Materia |
+| --- | --- | --- | --- |
+| **800** | Glosario | **806** | Plan de adecuación |
+| **801** | Responsabilidades y funciones | **808** | Verificación del cumplimiento |
+| **802** | Auditorías | **809** | Declaración y certificación de conformidad |
+| **803** | Valoración y categoría | **819** | Medidas compensatorias |
+| **804** | Implantación de medidas | **824** | Informe del Estado de la Seguridad |
+| **805** | Política de seguridad | **825** | Correspondencias ISO/IEC 27001–ENS |
 
 #### 4.10.2. Guías especializadas
 
-| Guía | Materia y finalidad |
+| Guía | Materia |
 | --- | --- |
-| CCN-STIC 807 | Uso de criptografía en el ENS. |
-| CCN-STIC 811 | Interconexión segura de sistemas. |
-| CCN-STIC 812 | Seguridad de entornos y aplicaciones web. |
-| CCN-STIC 813 | Ciberseguridad de espacios de datos. |
-| CCN-STIC 814 | Protección de servicios de correo electrónico. |
-| CCN-STIC 816 | Seguridad de redes inalámbricas. |
-| CCN-STIC 817 | Gestión de ciberincidentes: clasificación, respuesta, evidencias y comunicación. |
-| CCN-STIC 818 | Herramientas de seguridad en el ENS. |
-| CCN-STIC 820 | Protección frente a denegaciones de servicio. |
-| CCN-STIC 823 | Seguridad de servicios en la nube a lo largo del ciclo de vida y responsabilidades de cliente y proveedor. |
-| CCN-STIC 836 | Seguridad de redes privadas virtuales (VPN). |
-| CCN-STIC 858 | Implantación de soluciones externalizadas en la infraestructura local del cliente. |
+| **807** | Criptografía. |
+| **811** | Interconexión. |
+| **812** | Entornos y aplicaciones web. |
+| **817** | Gestión de ciberincidentes. |
+| **823** | Seguridad de servicios en la nube. |
 
 #### 4.10.3. Guías sectoriales y perfiles de cumplimiento específico
 
@@ -526,21 +340,7 @@ En la actuación electrónica de las Administraciones públicas, el ENI y sus no
 
 ### 5.2. Estándares, infraestructuras y servicios comunes
 
-Las Administraciones utilizan estándares abiertos y, de forma complementaria cuando proceda, estándares de uso generalizado por los ciudadanos. Los servicios y documentos electrónicos se ofrecen como mínimo mediante estándares abiertos (art. 11). El catálogo de estándares concreta los formatos y criterios aplicables. La NTI de catálogo de estándares establece una revisión anual del catálogo.
-
-| Servicio o instrumento | Finalidad |
-| --- | --- |
-| Red SARA | Red de comunicaciones que interconecta las Administraciones y facilita acceso a servicios comunes. |
-| DIR3 (Directorio Común de Unidades Orgánicas y Oficinas) | Codificación unívoca de unidades y oficinas. |
-| SIA (Sistema de Información Administrativa) | Inventario de procedimientos y servicios administrativos. |
-| Sistema de Interconexión de Registros (SIR) | Intercambio de asientos registrales. |
-| Plataforma de Intermediación de Datos (PID) | Consulta y verificación de datos de otras Administraciones. |
-| Nodo de interoperabilidad | Organismo que proporciona interconexión técnica, organizativa y jurídica entre sistemas de varias Administraciones conforme a las condiciones que acuerden (glosario ENI). |
-| Centro de Interoperabilidad Semántica (CISE) | Publicación de modelos de datos y definiciones comunes. |
-| CTT (Centro de Transferencia de Tecnología) | Difusión y reutilización de soluciones tecnológicas públicas. |
-| @firma | Servicios de validación de certificados y firmas electrónicas. |
-
-Antes de adquirir, desarrollar o mantener una aplicación se consulta el directorio general de aplicaciones, siempre que los requisitos tecnológicos de seguridad e interoperabilidad lo permitan. Si hay una solución reutilizable total o parcialmente, debe usarse salvo que la decisión de no reutilizarla se justifique en términos de eficiencia (arts. 157–158 LRJSP).
+El art. 11 ENI exige usar <u>estándares abiertos</u> y, si procede, complementarlos con estándares de uso generalizado. El catálogo se revisa **anualmente**. Red SARA, el Sistema de Interconexión de Registros (SIR) y la Plataforma de Intermediación de Datos (PID) facilitan el intercambio. La reutilización de aplicaciones se rige por los arts. 157–158 LRJSP.
 
 ### 5.3. Gestión documental y conservación (arts. 21–24 ENI)
 
@@ -568,20 +368,13 @@ La disposición adicional primera prevé además NTI sobre bases de datos, direc
 
 ### 6.2. Documento, expediente y digitalización
 
-Las NTI de documento y expediente electrónico, aprobadas por resoluciones de 19 de julio de 2011, concretan sus estructuras de intercambio.
+| NTI | Regla |
+| --- | --- |
+| Documento electrónico | Intercambia contenido, firma cuando proceda y metadatos. |
+| Expediente electrónico | Documentos, índice, firma del índice y metadatos. El índice contiene su fecha de generación y, por documento, identificador, huella y función de resumen. La fecha de incorporación y el orden del documento son opcionales. |
+| Digitalización | Imagen del original de al menos **200 píxeles por pulgada**, con metadatos y firma cuando proceda. |
 
-| Componente | Documento electrónico | Expediente electrónico |
-| --- | --- | --- |
-| Contenido | Fichero o información del documento. | Documentos, carpetas y posibles expedientes anidados. |
-| Firma | Firma del documento cuando corresponda. | Firma del índice electrónico. |
-| Metadatos de identificación | Versión NTI, identificador, órgano (DIR3). | Versión NTI, identificador, órgano (DIR3). |
-| Otros metadatos | Fecha de captura, origen, estado de elaboración, formato, tipo documental y datos de firma según proceda. | Fecha de apertura, clasificación (SIA), estado, interesado y datos de firma del índice según proceda. |
-
-El índice de intercambio contiene su fecha de generación y, por cada documento, su identificador, huella digital y función resumen utilizada. La fecha de incorporación y el orden de cada documento son opcionales en la NTI. La autenticación del índice vincula los documentos al expediente y permite verificar su integridad. Lo firma el titular del órgano que lo conforma o, si se forma automáticamente, puede autenticarse mediante sello electrónico (art. 51 RD 203/2021).
-
-El origen de un documento distingue ciudadano (0) y Administración (1). El estado de elaboración diferencia el original de las copias auténticas, entre otros supuestos. El expediente puede encontrarse abierto, cerrado o con índice cerrado para remisión.
-
-La NTI de Digitalización de documentos fija una resolución mínima de **200 píxeles por pulgada (ppp)** en blanco y negro, escala de grises o color. La imagen debe ser fiel al original y utilizar formatos admitidos por el catálogo de estándares. Para producir una copia auténtica deben cumplirse también las condiciones de la NTI de copiado auténtico y conversión.
+El <u>índice electrónico autenticado</u> vincula los documentos al expediente y garantiza su integridad al firmarse. Si se forma automáticamente, puede autenticarse mediante sello electrónico (art. 51 RD 203/2021).
 
 ### 6.3. Intermediación de datos y política de firma
 
@@ -593,42 +386,6 @@ Una política de firma establece las condiciones de creación, validación y con
 
 El Sistema de Información Común de Registros de Entrada y Salida (SICRES) normaliza el modelo de datos, los mensajes de control y las condiciones de intercambio entre entidades registrales. SICRES **4.0** se aprobó por Resolución de 22 de julio de 2021 y se aplicó desde el 11 de agosto de 2021, con un año de coexistencia con SICRES 3.0 contado desde la publicación de la resolución. El Sistema de Interconexión de Registros (SIR) proporciona la infraestructura que transporta los asientos.
 
-**Intercambio de asientos registrales**
-
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    A["Registro de origen"] --> B["Asiento y documentos<br/>Modelo SICRES 4.0"]
-    C["DIR3<br/>Códigos de unidades<br/>y oficinas"] -.-> B
-    B --> S["SIR<br/>Intercambio de asientos"]
-    S --> D["Registro de destino"]
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class A principal;
-    class B,C,S categoria;
-    class D detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
 
 En SICRES 4.0, el acuse técnico acredita la recepción del mensaje. La confirmación del registro de destino y su acuse cierran el intercambio cuando el asiento se acepta.
 

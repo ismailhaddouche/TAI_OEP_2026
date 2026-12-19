@@ -108,7 +108,7 @@ El ODS 16 reúne paz, justicia e instituciones sólidas. Incluye el acceso a la 
 
 ## Pregunta 27 · C
 
-El art. 24.2 menciona un mes desde el día siguiente a los efectos del silencio. El CTBG aplica su criterio 1/2016 y admite la reclamación en cualquier momento tras la desestimación por silencio mientras siga sin notificarse resolución expresa. [Art. 24 Ley 19/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a24) · [CTBG, plazos para reclamar](https://consejodetransparencia.es/reclamaciones/como_reclamar/que-debes-saber) · [Bloque I, tema 4, § 8.6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#86-reclamación-y-recurso-arts-2324).
+La reclamación es potestativa y previa al contencioso-administrativo. Su plazo ante una resolución expresa es de un mes desde el día siguiente al de la notificación. [Arts. 23–24 Ley 19/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a24) · [Bloque I, tema 4, § 8.6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#86-reclamación-y-recurso-arts-2324).
 
 ## Pregunta 28 · B
 
@@ -212,7 +212,7 @@ El mandato de los miembros de las juntas y de los delegados de personal dura cua
 
 ## Pregunta 53 · B
 
-La libre designación exige una convocatoria pública. El órgano competente aprecia discrecionalmente la idoneidad de las personas candidatas en relación con los requisitos del puesto. [Art. 80.1 EBEP](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a80) · [Bloque I, tema 4, § 3.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#32-procedimientos-ordinarios-de-provisión-arts-7880) · [Bloque I, tema 4, § 3.2.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#322-libre-designación-en-la-age-rd-3641995-arts-5158).
+Vencido el primer mes sin adscripción en destino, la funcionaria tiene otro mes para pedir el reingreso en origen. Si deja pasar este segundo plazo, la Administración la declara de oficio en excedencia voluntaria por interés particular. [Art. 84.3 EBEP](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a84) · [Bloque I, tema 4, § 3.2.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#322-libre-designación-en-la-age-rd-3641995-arts-5158).
 
 ## Pregunta 54 · B
 

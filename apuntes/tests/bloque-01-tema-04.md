@@ -186,12 +186,12 @@
 - c) ODS 15.
 - d) ODS 17.
 
-**27.** Una solicitud de acceso dirigida a la Administración General del Estado se ha desestimado por silencio y, dos meses después, el solicitante sigue sin resolución expresa notificada. Según el criterio del Consejo de Transparencia y Buen Gobierno, ¿qué puede hacer?
+**27.** Un ministerio notifica una resolución expresa que deniega el acceso a información pública. Según los artículos 23 y 24 de la Ley 19/2013, ¿qué vía puede utilizar la persona solicitante antes de acudir a la jurisdicción contencioso-administrativa?
 
-- a) Reclamar solo si el órgano vuelve a abrir el plazo mediante una resolución.
-- b) Reclamar únicamente si el órgano le notifica antes una resolución desestimatoria.
-- c) Presentar una reclamación potestativa ante el Consejo mientras persista el silencio.
-- d) Presentar una reclamación ante el Consejo únicamente durante el mes siguiente al silencio.
+- a) Reclamación obligatoria ante el CTBG en el plazo de un mes.
+- b) Reclamación potestativa ante el CTBG en el plazo de tres meses.
+- c) Reclamación potestativa ante el CTBG en el plazo de un mes.
+- d) Recurso de alzada ante el CTBG en el plazo de un mes.
 
 **28.** El artículo 13 de la Ley 19/2013 considera información pública:
 
@@ -368,12 +368,12 @@
 - c) Cuatro años.
 - d) Dos años.
 
-**53.** La libre designación con convocatoria pública consiste en:
+**53.** Una funcionaria de carrera cesa en un puesto que obtuvo por libre designación en otra Administración. Ha vencido el mes del que disponía la Administración de destino sin que se haya acordado adscribirla a otro puesto. Según el artículo 84.3 del EBEP, ¿qué debe hacer la funcionaria?
 
-- a) Asignación automática al aspirante de mayor antigüedad.
-- b) Apreciación discrecional de la idoneidad por el órgano competente.
-- c) Adjudicación por sorteo entre quienes cumplan requisitos.
-- d) Elección mediante oposición.
+- a) Solicitar la adscripción a otro puesto en la Administración de destino en el plazo de un mes.
+- b) Solicitar el reingreso al servicio activo en su Administración de origen en el plazo de un mes.
+- c) Solicitar el reingreso al servicio activo en su Administración de origen en el plazo de tres meses.
+- d) Esperar a que la Administración de origen acuerde de oficio su reincorporación al servicio activo.
 
 **54.** Cuando la sujeción a publicidad activa de una entidad privada se determina por la proporción de ingresos anuales procedente de ayudas o subvenciones públicas, ¿qué umbrales exige el artículo 3.b de la Ley 19/2013?
 

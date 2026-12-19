@@ -37,17 +37,9 @@ La ley se aplica a los prestadores establecidos en España y, en los supuestos d
 
 ### 2.2. Obligaciones y responsabilidad
 
-| Materia | Régimen |
-| --- | --- |
-| Información general (art. 10) | Acceso permanente, fácil, directo y gratuito a datos como la identidad, el domicilio, el contacto, el número de identificación fiscal (NIF), la inscripción registral y los precios, cuando proceda. |
-| Colaboración (art. 11) | Cumplimiento de órdenes de retirada de contenidos o interrupción del servicio, con garantías legales. |
-| Seguridad (art. 12 bis) | Información a los usuarios de acceso a Internet sobre medidas de protección y riesgos. |
-| Portabilidad (art. 12 ter) | Entrega al usuario, a su solicitud, de los contenidos que hubiera facilitado a una red social o servicio equivalente. Si es técnicamente posible, se transmiten al proveedor que designe el usuario. |
-| Responsabilidad (arts. 13–17) | Responsabilidad civil, penal y administrativa. Las exenciones de los intermediarios se interpretan conforme al régimen europeo aplicable. |
+El art. 10 de la LSSI-CE exige acceso **permanente, fácil, directo y gratuito** a la identidad, domicilio, contacto, NIF, datos registrales y precios del prestador, cuando proceda. El art. 11 regula la colaboración con la autoridad competente.
 
-La libre prestación de servicios admite restricciones proporcionadas por motivos de orden público, seguridad, salud pública, protección de consumidores, dignidad, no discriminación, protección de menores y propiedad intelectual (art. 8).
-
-El Reglamento (UE) 2022/2065, de Servicios Digitales (DSA), armoniza las obligaciones de los intermediarios y establece exenciones condicionadas para la mera transmisión, el almacenamiento temporal y el alojamiento de datos (arts. 4–6). Su art. 8 excluye una obligación general de supervisión de la información. El Reglamento (UE) 2022/1925, de Mercados Digitales (DMA), establece obligaciones específicas para los guardianes de acceso.
+El Reglamento (UE) **2022/2065** de Servicios Digitales (DSA) establece exenciones condicionadas para la mera transmisión, el almacenamiento temporal y el alojamiento de datos (arts. 4–6). Su art. 8 excluye el deber general de supervisión de la información. El Reglamento (UE) 2022/1925 de Mercados Digitales (DMA) establece obligaciones para los guardianes de acceso.
 
 ### 2.3. Comunicaciones comerciales (arts. 19–22)
 
@@ -58,17 +50,14 @@ El Reglamento (UE) 2022/2065, de Servicios Digitales (DSA), armoniza las obligac
 
 ### 2.4. Contratación electrónica (arts. 23–29)
 
-| Elemento | Régimen |
+| Materia | Regla |
 | --- | --- |
-| Validez | Consentimiento y demás requisitos legales; no exige acuerdo previo sobre uso de medios electrónicos. |
-| Forma y prueba | El soporte electrónico satisface el requisito de forma escrita y se admite como prueba documental. Las formalidades públicas se rigen por la normativa específica. |
-| Información previa | Trámites, archivo, corrección de errores, lenguas y condiciones generales. |
-| Confirmación | Acuse por correo electrónico o medio equivalente en las **24 horas** desde la recepción de la aceptación. También cabe confirmarla por un medio equivalente al empleado para contratar, tan pronto como el aceptante complete el procedimiento, si puede archivar la confirmación. |
-| Lugar | Si interviene un consumidor, se presume celebrado en su residencia habitual. Entre empresarios o profesionales, se presume celebrado en el establecimiento del prestador, salvo pacto. |
+| Validez y prueba | El contrato electrónico sigue los requisitos generales y puede celebrarse sin acuerdo previo sobre el medio. El soporte electrónico sirve como forma escrita y prueba documental. |
+| Información previa | Trámites, archivo, medios para corregir datos, lenguas y condiciones generales. |
+| Confirmación | Acuse por correo en **24 horas** desde la recepción de la aceptación. También por un medio equivalente al de contratación, al finalizar el proceso, si el aceptante puede archivar la confirmación. |
+| Lugar | Con consumidor, su residencia habitual. Entre profesionales o empresas, el establecimiento del prestador salvo pacto. |
 
-El título IV excluye los contratos de Derecho de familia y sucesiones. La intervención de autoridades se rige por su normativa específica. Los arts. 27–28 prevén excepciones a las obligaciones de información y confirmación, por ejemplo, cuando ambas partes lo acuerdan y ninguna es consumidora.
-
-La facturación electrónica entre empresarios y profesionales, regulada en el art. 2 bis de la Ley 56/2007 y el Real Decreto 238/2026, tiene su propio calendario frente a la facturación a las Administraciones Públicas. La aplicación general se cuenta desde la entrada en vigor de la Orden HAC/1028/2026, el **6 de octubre de 2026**. El plazo es de **12 meses** si el volumen de operaciones del año natural anterior supera los **8 millones de euros**, y de **24 meses** para el resto.
+El título IV excluye los contratos de familia y sucesiones. Los arts. 27–28 prevén excepciones a la información o confirmación, por ejemplo, por acuerdo cuando ninguna parte es consumidora.
 
 ### 2.5. Infracciones y sanciones (arts. 37–45)
 
@@ -177,16 +166,7 @@ La [validación de cadenas X.509](../bloque-04-sistemas-y-comunicaciones/tema-05
 
 ### 5.2. Vigencia, estado y validación
 
-| Estado | Significado |
-| --- | --- |
-| Vigente | Dentro de su período de validez y no suspendido ni revocado. |
-| Suspendido | Eficacia temporalmente interrumpida. |
-| Revocado | Extinción anticipada. |
-| Caducado | Finalización del período de vigencia. |
-
-La validación comprueba la cadena de firmas hasta una raíz de confianza, la vigencia y el estado. La lista de revocación de certificados (CRL) publica los números de serie de los certificados revocados por un emisor y puede reflejar una suspensión como retención temporal. OCSP permite consultar en línea el estado de un certificado concreto. Una respuesta favorable se limita a indicar que el servicio no lo señala como revocado en su período de validez.
-
-Al valorar una firma ya realizada, se comprueba el estado del certificado al firmar con las evidencias disponibles, como un sello de tiempo y los datos de validación conservados. La caducidad posterior del certificado, por sí sola, no invalida automáticamente una firma que era válida al crearse.
+Para validar un certificado se comprueban su cadena de confianza, vigencia y estado. Un certificado puede estar vigente, suspendido, revocado o caducado. La <u>lista de revocación</u> (CRL) publica los números de serie revocados. El protocolo **OCSP** consulta el estado de un certificado concreto. El estado good indica como mínimo que no consta su revocación en las condiciones del protocolo (RFC 6960). Para validar una firma ya realizada se comprueba el estado del certificado al firmar con las evidencias disponibles.
 
 ### 5.3. Servicios de confianza (Reglamento eIDAS)
 
@@ -216,15 +196,9 @@ La **Ley 6/2020** complementa eIDAS en las materias de competencia nacional y de
 
 #### 5.4.1. Vigencia, revocación y comprobación de identidad (arts. 4–7)
 
-| Materia | Régimen |
-| --- | --- |
-| Vigencia máxima | Certificados cualificados: **5 años** (art. 4). |
-| Revocación | Solicitud autorizada, compromiso de claves, resolución judicial o administrativa, fallecimiento, extinción de entidad o representación, falsedad o cambio de datos, cese del prestador sin transferencia y mecanismos criptográficos inseguros (art. 5). |
-| Suspensión | Interrupción temporal en los supuestos del art. 5, entre ellos las dudas fundadas sobre una causa de revocación. Debe reflejarse en el servicio de consulta. |
-| Identificación | Presencia física con DNI, pasaporte u otro medio admitido, o solicitud con firma legitimada en presencia notarial. También se prevé la identificación remota con las garantías del art. 7 y de eIDAS. |
-| Renovación | El art. 7.6 permite reutilizar la identificación practicada conforme al art. 7.1 en una relación preexistente con el prestador si han transcurrido menos de **5 años**. El preámbulo precisa que el encadenamiento mediante el certificado vigente se admite una sola vez. |
+Los certificados cualificados tienen vigencia máxima de **5 años**. La <u>revocación</u> extingue anticipadamente su eficacia, por ejemplo si se compromete la clave privada. La <u>suspensión</u> la interrumpe temporalmente y se refleja en la consulta del estado (arts. 4–5).
 
-Los certificados cualificados de firma incluyen el nombre y los apellidos y, cuando exista, el DNI, el número de identidad de extranjero (NIE) o el NIF. El art. 6 también permite identificar mediante un seudónimo inequívoco. Los certificados cualificados de sello incluyen la denominación y el NIF, cuando exista. Si el certificado incorpora un atributo de representación, se comprueban las facultades. La Orden ETD/465/2021 regula la identificación remota por vídeo. Los métodos de verificación de identidad y atributos se aplican conforme al art. 24 de eIDAS.
+El certificado cualificado de **firma** puede identificar mediante nombre y apellidos o un **seudónimo inequívoco**. El de **sello** identifica a la persona jurídica con su denominación y NIF cuando exista. El prestador comprueba identidad y, en su caso, representación (arts. 6–7). La comprobación puede ser presencial o emplear los métodos admitidos por eIDAS. En una relación preexistente puede reutilizarse la identificación del art. 7.1 si han transcurrido menos de **5 años** (art. 7.6).
 
 #### 5.4.2. Obligaciones de los prestadores (arts. 8–13)
 
@@ -245,15 +219,13 @@ La <u>lista de confianza</u> (TSL) identifica qué prestadores y qué servicios 
 
 #### 5.4.4. Régimen sancionador (arts. 18–20)
 
-| Gravedad | Ejemplos de infracciones (art. 18) | Multa (art. 19) |
-| --- | --- | ---: |
-| Leve | Información no veraz, falta de comunicación de actividad o incumplimiento del informe anual. | Hasta 50.000 € |
-| Grave | Obstrucción a inspección, prestación como cualificado sin cualificación, incumplimiento de obligaciones de seguridad, comprobación de identidad o garantía económica. | 50.001–150.000 € |
-| Muy grave | Nueva infracción grave de igual naturaleza en **2 años** desde la sanción firme. Falta de comprobaciones previas que afecte a la mayoría de los certificados cualificados del año previo al procedimiento, o desde el inicio de la actividad si es más reciente. | 150.001–300.000 € |
+| Gravedad | Multa (art. 19 Ley 6/2020) |
+| --- | --- |
+| Leve | Hasta **50.000 €**. |
+| Grave | **50.001–150.000 €**. |
+| Muy grave | **150.001–300.000 €**. |
 
-Las cuantías se gradúan atendiendo a culpabilidad, persistencia, daños, reincidencia, facturación, personas afectadas, riesgo y medidas de mitigación. El procedimiento ordinario dura un máximo de **9 meses** desde la incoación y el simplificado, de **3 meses**. La ley contempla el apercibimiento para infracciones leves o graves en los supuestos del art. 19 bis.
-
-Para los incumplimientos de eIDAS, su art. 16 obliga a los Estados a prever un máximo legal de al menos **5 millones de euros** para prestadores que sean personas físicas. Para personas jurídicas, el máximo debe alcanzar al menos la mayor de estas cuantías, **5 millones de euros** o el **1 %** del volumen de negocio anual mundial de la empresa durante el ejercicio anterior al incumplimiento. La tabla recoge las cuantías del art. 19 de la Ley 6/2020.
+El procedimiento ordinario tiene un máximo de **9 meses** desde la incoación y el simplificado, de **3 meses**. El art. 19 bis regula el apercibimiento para determinados supuestos.
 
 ## 6. Identificación y firma en las Administraciones Públicas
 
@@ -269,7 +241,7 @@ Los certificados de la tabla deben proceder de prestadores incluidos en la lista
 
 Los sistemas adicionales exigen registro previo de la persona usuaria y comunicación previa con declaración responsable. Los arts. 9.2.c y 10.2.c de la Ley 39/2015 identifican como destinataria a la Secretaría General de Administración Digital, cuyas funciones asumió la Agencia Estatal de Administración Digital (AEAD) conforme al RD 1118/2024.
 
-La eficacia jurídica requiere **2 meses** desde la comunicación. Los recursos técnicos de estos sistemas deben estar en la UE y, si tratan categorías especiales de datos, en España (arts. 9–10).
+Deben transcurrir **2 meses** desde la comunicación para que el sistema tenga eficacia jurídica. Durante ese plazo, el órgano estatal competente puede acudir a los tribunales por motivos de seguridad pública, previo informe vinculante de la Secretaría de Estado de Seguridad. Esta debe emitirlo en **10 días** desde que se solicita. Los recursos técnicos de estos sistemas deben estar en la UE y, si tratan categorías especiales de datos, en España (arts. 9–10).
 
 La firma acredita la autenticidad de la voluntad y el consentimiento y debe preservar la integridad del documento (art. 10.1). Un sistema de firma admitido acredita también la identidad. El inicio de sesión mediante un sistema de identificación admitido acredita la identidad. Ese sistema puede utilizarse para firmar si la normativa aplicable lo admite y acredita la autenticidad de la voluntad y el consentimiento.
 
@@ -314,55 +286,30 @@ El DNI electrónico (DNIe) incorpora en la tarjeta física certificados y claves
 
 ### 7.3. Expedición, renovación y vigencia (arts. 6–10)
 
-La primera expedición requiere presencia física, pago de tasa salvo exención y los requisitos del art. 6. La documentación se recaba electrónicamente salvo oposición; si no puede obtenerse, se puede requerir al interesado.
+La primera expedición requiere presencia física, tasa salvo exención y acreditación de identidad y domicilio. La fotografía es de **32 × 26 mm** y se recogen huellas salvo para menores de **6 años** o imposibilidad física (art. 6 RD 255/2025).
 
-| Documento o requisito | Condición |
+| Edad | Validez ordinaria de la tarjeta |
 | --- | --- |
-| Registro Civil | Datos del registro individual; si no existe por el régimen transitorio, certificación literal de nacimiento específica para DNI expedida como máximo 6 meses antes. |
-| Domicilio | Certificado o volante de empadronamiento, o certificación consular para residentes en el extranjero; máximo 3 meses de antigüedad. |
-| Fotografía | Reciente, en color, 32 × 26 mm, fondo blanco uniforme. |
-| Huellas | Dos impresiones, normalmente de ambos índices, salvo para menores de **6 años** o cuando sea físicamente imposible. Si falta un índice, el orden de sustitución por mano es medio, anular y pulgar. |
-| Menores | Presencia de titular de patria potestad, tutela, medida de apoyo o persona apoderada en los términos del art. 6. |
+| Menos de 5 años | **2 años**. |
+| De 5 a menos de 30 | **5 años**. |
+| De 30 a menos de 70 | **10 años**. |
+| Desde 70 | **Más de 10 años**, con fecha de caducidad. |
 
-| Edad en la expedición o renovación | Validez ordinaria del documento (art. 7) |
-| --- | --- |
-| Menos de 5 años | 2 años |
-| Desde 5 y menos de 30 años | 5 años |
-| Desde 30 y menos de 70 años | 10 años |
-| Desde 70 años | Más de 10 años, consignando fecha de caducidad |
-
-Puede otorgarse **1 año** de validez si temporalmente resulta imposible tomar huellas de cualquier dedo o falta documentación por circunstancias ajenas al solicitante y sus datos pueden acreditarse por otro medio. En este segundo caso, al aportar y verificar la documentación se aplica la validez que corresponde a su edad (arts. 6.2.e y 7.2).
-
-La renovación puede tramitarse en los últimos **180 días** de vigencia y es obligatoria por caducidad o modificación de datos. El duplicado conserva la validez anterior, salvo que se expida en los últimos **90 días**, en cuyo caso se aplica la vigencia de una renovación.
+El DNI puede expedirse por **1 año** en los supuestos excepcionales del art. 7.2. La renovación se puede pedir en los **180 días** anteriores al vencimiento. El duplicado conserva el vencimiento anterior, salvo expedición en los últimos **90 días**, cuando se aplica la vigencia de la renovación.
 
 ### 7.4. Características y certificados del DNIe (arts. 11–12)
 
-La tarjeta física incorpora un chip seguro con datos de identificación, biometría y elementos criptográficos para identificación y firma. Los datos visibles incluyen número y carácter de verificación, nombre y apellidos, nacimiento, nacionalidad, emisión y validez, fotografía y demás datos del art. 12.
+El chip del DNIe contiene los certificados y sus claves para **autenticación** y **firma**. El titular autoriza su uso según el mecanismo previsto. El certificado de componente permite autenticar la tarjeta.
 
-La documentación técnica de la Dirección General de la Policía distingue, para el DNIe 3.0, las siguientes zonas de acceso:
-
-| Zona | Contenido y acceso |
+| Zona del DNIe 3.0 | Contenido y acceso según la Policía Nacional |
 | --- | --- |
-| Pública | Lectura sin restricciones en el contexto de acceso al chip; certificado de la CA intermedia emisora, claves Diffie-Hellman y certificado de componente. |
-| Privada | Lectura por el titular mediante PIN; certificados de firma y autenticación. |
-| De seguridad | Lectura por el titular en los puntos de actualización del DNI; datos de filiación, imagen de fotografía y firma manuscrita. |
+| Pública | Certificados de la CA intermedia y de componente y claves públicas Diffie-Hellman. Lectura sin restricciones en el chip. |
+| Privada | Certificados de firma y autenticación, accesibles por el titular mediante PIN. |
+| De seguridad | Datos de filiación, imagen de fotografía y de firma manuscrita. Lectura por el titular en los puntos de actualización. |
 
-El chip protege otros datos criptográficos y de gestión. La compatibilidad criptográfica del DNIe 3.0 incluye RSA, SHA-256, Triple DES y AES.
+La vigencia de los certificados electrónicos del DNI es de **2 años** (art. 11.3 RD 255/2025). La tarjeta tiene los plazos del art. 7. La Dirección General de la Policía es responsable de la certificación.
 
-| Elemento | Función |
-| --- | --- |
-| Certificado de autenticación | Identificación electrónica y demostración de posesión de la clave privada correspondiente. |
-| Certificado de firma | Firma electrónica avanzada o cualificada conforme a los requisitos de eIDAS. |
-| Claves privadas | Permanecen protegidas en el chip y excluidas de la lectura ordinaria. Su uso requiere los mecanismos de autorización previstos. |
-| PIN | Credencial personal para autorizar operaciones con las claves cuando corresponda. |
-| Certificado de componente | Autentica la tarjeta. |
-| Certificados de la cadena | Permiten comprobar la cadena de confianza. Para consultar el estado se aplican los mecanismos del apartado 5.2. |
-
-**La validez de los certificados electrónicos del DNI es de dos años** (art. 11.3 RD 255/2025). Es diferente de la duración de la tarjeta y del máximo general de cinco años de los certificados cualificados en la Ley 6/2020. La caducidad de los certificados puede requerir renovación sin que haya caducado necesariamente el documento físico.
-
-La Dirección General de la Policía es responsable de la certificación.
-
-![Representación conceptual del chip del DNIe: área de datos de identidad y biometría y área criptográfica para autenticación y firma.](../../recursos/imagenes/dnie-chip-funciones.svg)
+![Funciones del chip del DNIe para identificación y firma.](../../recursos/imagenes/dnie-chip-funciones.svg)
 
 ### 7.5. Utilización del DNI electrónico
 
@@ -389,16 +336,16 @@ La DGP gestiona la versión digital del DNI. Para activar MiDNI se requiere un *
 
 ## 8. La Agenda Digital para España
 
-La Decisión (UE) 2022/2481 establece el programa estratégico de la Década Digital para 2030. Los objetivos generales se organizan en cuatro ámbitos:
+La Decisión (UE) **2022/2481** establece la Década Digital para 2030. Las metas se agrupan en cuatro ámbitos:
 
-| Ámbito | Metas europeas de referencia para 2030 |
+| Ámbito | Metas de referencia |
 | --- | --- |
-| Competencias | Al menos 80 % de población de 16–74 años con competencias digitales básicas y al menos 20 millones de especialistas TIC, con atención a igualdad de género. |
-| Infraestructuras | Conectividad gigabit para usuarios finales en ubicación fija y cobertura de redes de alta velocidad equivalentes al menos a 5G en zonas pobladas; refuerzo de semiconductores, nodos de borde y computación cuántica. |
-| Empresas | Adopción de al menos una tecnología de nube, macrodatos o IA por el **75 %** de las empresas como mínimo. Más del **90 %** de las pymes con intensidad digital básica. |
-| Servicios públicos | Acceso en línea a servicios públicos esenciales, historiales médicos electrónicos e identificación electrónica segura reconocida en la UE en los términos del programa. |
+| Competencias | Al menos **80 %** de la población de 16–74 años con competencias digitales básicas y al menos **20 millones** de especialistas TIC. |
+| Infraestructuras | Conectividad gigabit en ubicaciones fijas y cobertura al menos equivalente a 5G en zonas pobladas. |
+| Empresas | Al menos **75 %** con nube, macrodatos o IA. Más del **90 %** de las pymes con intensidad digital básica. |
+| Servicios públicos | Acceso en línea a servicios esenciales, historiales médicos electrónicos e identificación electrónica segura reconocida en la UE. |
 
-Los Estados miembros elaboran hojas de ruta nacionales y la Comisión Europea realiza el seguimiento mediante indicadores y su informe sobre el estado de la Década Digital. El programa incluye cooperación para proyectos multinacionales. La **hoja de ruta nacional de España** recoge las prioridades, medidas y trayectorias españolas hasta 2030.
+Los Estados concretan su aportación en hojas de ruta nacionales. La Decisión regula también los <u>proyectos plurinacionales</u> y permite ejecutarlos mediante un **Consorcio de Infraestructuras Digitales Europeas (EDIC)**, entre otros mecanismos (arts. 10–13).
 
 ## Fuentes normativas y oficiales
 

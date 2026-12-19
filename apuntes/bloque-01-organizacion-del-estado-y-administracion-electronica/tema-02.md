@@ -4,19 +4,11 @@
 
 ## 1. Las Cortes Generales
 
-Las <u>Cortes Generales</u> representan al pueblo español y están formadas por el Congreso de los Diputados y el Senado. El título III de la Constitución (CE) regula las Cámaras (arts. 66–80), la elaboración de las leyes (81–92) y los tratados internacionales (93–96). El bicameralismo español es <u>asimétrico</u>: ambas Cámaras participan en las funciones parlamentarias, pero el Congreso tiene atribuciones que el Senado no posee.
+Las <u>Cortes Generales</u> representan al pueblo español y se componen del Congreso de los Diputados y del Senado. Las regula el **título III** de la Constitución Española (CE).
 
 ### 1.1. Funciones constitucionales (artículo 66 CE)
 
-| Función | Contenido |
-| --- | --- |
-| Representativa | Representan al pueblo español. |
-| Legislativa | Ejercen la potestad legislativa del Estado. |
-| Presupuestaria | Aprueban los Presupuestos Generales del Estado (PGE). |
-| Control | Controlan la acción del Gobierno. |
-| Otras | Ejercen las demás competencias atribuidas por la Constitución. |
-
-Las Cortes Generales son inviolables. Cada Cámara aprueba su presupuesto y reglamento de forma autónoma; ambas regulan de común acuerdo el Estatuto del Personal. Sus presidentes ejercen los poderes administrativos y de policía en sus respectivas sedes (art. 72 CE).
+Las Cortes ejercen la potestad legislativa del Estado, aprueban sus Presupuestos Generales (PGE), controlan al Gobierno y tienen las demás competencias constitucionales (art. 66). Cada Cámara aprueba su presupuesto y reglamento. Ambas regulan de común acuerdo el Estatuto del Personal (art. 72).
 
 ### 1.2. Composición, elección y mandato
 
@@ -48,15 +40,15 @@ Nadie puede pertenecer simultáneamente al Congreso y al Senado (art. 67.1 CE). 
 
 ### 1.4. Mayorías parlamentarias
 
-| Mayoría o umbral | Criterio | Congreso (350) | Senado (266, XV legislatura) |
-| --- | --- | ---: | ---: |
-| **Simple** | Más votos favorables que contrarios. | Variable | Variable |
-| **Absoluta** | Más de la mitad del total de miembros. | **176** | **134** |
-| **Tres quintos** | Al menos 3/5 del total. | **210** | **160** |
-| **Dos tercios** | Al menos 2/3 del total. | **234** | **178** |
-| **Décima parte** | Al menos 1/10 del total; umbral de iniciativa. | **35** | **27** |
+| Mayoría o iniciativa | Regla | Congreso de 350 |
+| --- | --- | --- |
+| Simple | Más votos favorables que contrarios. | Depende de la votación. |
+| Absoluta | Más de la mitad de los miembros. | **176** |
+| Tres quintos | Al menos 3/5 de los miembros. | **210** |
+| Dos tercios | Al menos 2/3 de los miembros. | **234** |
+| Décima parte | Al menos 1/10 de los miembros. | **35** |
 
-Los 266 senadores corresponden a la XV legislatura. El número total del Senado puede variar por la designación autonómica; sus umbrales se calculan sobre la composición aplicable. La décima parte es un umbral de iniciativa, no una mayoría. En los cálculos por fracciones se redondea hacia arriba si el resultado no es entero. Las abstenciones no son votos contrarios: 170 votos favorables, 160 contrarios y 20 abstenciones constituyen mayoría simple, pero no absoluta en un Congreso de 350 diputados.
+Los umbrales del Senado dependen del número de senadores. Las abstenciones se distinguen de los votos en contra.
 
 ### 1.5. Sesiones, acuerdos y control común (artículos 72–80 y 109–111 CE)
 
@@ -74,15 +66,14 @@ Los 266 senadores corresponden a la XV legislatura. El número total del Senado 
 
 ### 1.6. Organización interna
 
-RCD: Reglamento del Congreso de los Diputados. RS: Reglamento del Senado.
+| Órgano | Composición o función |
+| --- | --- |
+| Mesa del Congreso | Presidencia, **4 vicepresidencias y 4 secretarías**. |
+| Mesa del Senado | Presidencia, **2 vicepresidencias y 4 secretarías**. |
+| Junta de Portavoces | Presidencia y portavoces de los grupos. En el Congreso, voto ponderado. |
+| Pleno | Integrado por todos los miembros de la Cámara. |
 
-| Órgano | Función | Congreso | Senado |
-| --- | --- | --- | --- |
-| Presidencia | Representa la Cámara y dirige sus debates. | Mayoría absoluta; si no se alcanza, segunda votación entre los dos más votados y elección del que obtenga más votos. | Mismo procedimiento. |
-| Mesa | Organiza el trabajo de la Cámara y decide cómo se tramitan las iniciativas. | **9 miembros**: presidente, 4 vicepresidentes, 4 secretarios. | **7 miembros**: presidente, 2 vicepresidentes, 4 secretarios. |
-| Elección de vicepresidencias y secretarías | Elección por votación separada para cada categoría. | Un nombre por diputado; los cuatro más votados en cada categoría. | Un nombre para vicepresidencias y dos para secretarías (arts. 8–9 RS). |
-| Junta de Portavoces | Representación de grupos y programación parlamentaria. | Presidente y portavoces; voto ponderado (según el número de diputados de cada grupo). | Presidente y portavoces; pueden participar representantes de los grupos territoriales. |
-| Pleno | Deliberación y adopción de acuerdos. | Todos los diputados. | Todos los senadores. |
+La Presidencia se elige por mayoría absoluta. Si nadie la obtiene, los dos más votados pasan a una segunda votación, en la que resulta elegido quien obtenga más votos.
 
 ### 1.7. Grupos parlamentarios
 
@@ -101,66 +92,21 @@ La reforma del art. 23 RCD de 23 de julio de 2026 (BOE de 28 de julio) entra en 
 
 ### 1.8. Comisiones y ponencias (artículos 75–76 CE)
 
-Las comisiones son órganos especializados que preparan o desarrollan las tareas parlamentarias. Las ponencias son grupos de trabajo de una comisión encargados de estudiar iniciativas y elaborar informes.
+El Pleno puede delegar la aprobación de leyes en las comisiones legislativas permanentes y recuperar la competencia en cualquier momento. Quedan excluidas la reforma constitucional, las cuestiones internacionales, las leyes orgánicas y de bases y los PGE (art. 75 CE).
 
-| Aspecto | Congreso (arts. 40–55 RCD) | Senado (arts. 49–68 RS) |
-| --- | --- | --- |
-| Composición | Proporcional a los grupos; número fijado por la Mesa, oída la Junta de Portavoces. | Proporcional a los grupos; al menos un representante de cada grupo. Mesa fija número y distribución, oída la Junta. |
-| Permanentes legislativas | 23 previstas en el art. 46.1 RCD; constitución dentro de 10 días de sesión constitutiva. | Comisiones Generales de Comunidades Autónomas y Entidades Locales, más las aprobadas por el Pleno por mayoría absoluta al inicio de legislatura. |
-| Permanentes no legislativas | Reglamento, Estatuto de los Diputados, Peticiones y las previstas por ley. | Entre otras: Reglamento, Incompatibilidades, Nombramientos, Peticiones y Suplicatorios. |
-| Investigación | Creación por el Pleno a propuesta del Gobierno, Mesa, dos grupos o 1/5 de diputados. | Creación a propuesta del Gobierno o 25 senadores. |
-| No permanentes | Se crean para una finalidad concreta y se extinguen al cumplirla o concluir la legislatura. | Comisiones especiales o de investigación, hasta concluir su tarea o plazo. |
-| Mesa de comisión | Regla general: presidente, 2 vicepresidentes y 2 secretarios. | Regla general: presidente, 2 vicepresidentes y 2 secretarios; especialidades de las Comisiones Generales. |
-
-Las comisiones legislativas tramitan iniciativas y pueden aprobar leyes por delegación del Pleno, que puede recuperar en cualquier momento la competencia delegada. No se pueden delegar la reforma constitucional, las cuestiones internacionales, las leyes orgánicas y de bases ni los PGE (art. 75.3 CE).
-
-Las comisiones de investigación estudian asuntos de interés público; sus conclusiones no vinculan a los tribunales ni afectan a sus resoluciones. Pueden comunicarse al Ministerio Fiscal. La comparecencia requerida es obligatoria. Las comisiones mixtas están integradas por diputados y senadores.
-
-El Senado cuenta con dos Comisiones Generales: la de las Comunidades Autónomas (asuntos autonómicos) y la de las Entidades Locales (asuntos locales), creada en 2025. En ambas, la Mesa tiene presidente, 2 vicepresidentes y 4 secretarios.
+El Congreso, el Senado o ambas Cámaras juntas pueden crear comisiones de investigación sobre asuntos de interés público. La comparecencia requerida es obligatoria. Las conclusiones carecen de efecto vinculante para los tribunales y pueden remitirse al Ministerio Fiscal (art. 76 CE). El Senado cuenta con Comisiones Generales de Comunidades Autónomas y de Entidades Locales.
 
 ### 1.9. Diputaciones Permanentes (artículo 78 CE)
 
-Cada Cámara tiene una Diputación Permanente, presidida por su presidente, con un mínimo de **21 miembros** y representación proporcional de los grupos. Vela por los poderes de la Cámara cuando no se encuentra reunida y puede solicitar sesiones extraordinarias. Tras la disolución o expiración del mandato continúa hasta la constitución de las nuevas Cortes, a cuya Cámara da cuenta de su actuación.
+Cada Cámara tiene una **Diputación Permanente** de al menos **21 miembros**, presidida por la Presidencia de la Cámara y con representación proporcional de los grupos. Vela por sus poderes cuando la Cámara está fuera de sesión y puede pedir sesiones extraordinarias. Disuelta la Cámara o expirado el mandato, continúa hasta que se constituyen las nuevas Cortes, a las que rinde cuenta (art. 78).
 
-| Elemento | Congreso (arts. 56–59 RCD) | Senado (arts. 45–48 RS) |
-| --- | --- | --- |
-| Designación | Titulares y suplentes por grupos. | Mesa fija número y distribución, oída la Junta; titulares y suplentes por grupos. |
-| Mesa | Presidente de la Cámara, 2 vicepresidentes y 2 secretarios. | Igual composición. |
-| Convocatoria | Presidente, 2 grupos o 1/5 de miembros. | Presidente; convocatoria obligatoria a petición del Gobierno o de 1/4 de miembros, y antes de la constitución del nuevo Senado. |
-| Función tras disolución o expiración del mandato | Asume las competencias de los arts. 86 y 116 CE. | Tramita como proyectos de ley los decretos-leyes convalidados cuando el Congreso haya acordado esa tramitación. |
+Tras la disolución o expiración del mandato, la Diputación Permanente del Congreso ejerce las competencias de los arts. **86 y 116 CE**. En el Senado ejerce la función de tramitación de decretos-leyes convalidados como proyectos cuando proceda según su reglamento.
 
 ### 1.10. Competencias compartidas y ejercicio conjunto
 
-| Materia | Congreso | Senado |
-| --- | --- | --- |
-| Vocales del CGPJ (122.3 CE y 567 LOPJ) | Elige 10 por 3/5: 6 del turno judicial y 4 juristas de reconocida competencia con más de 15 años de ejercicio. | Elige 10 por 3/5 con la misma distribución. |
-| Leyes de armonización (150.3 CE) | Aprecia su necesidad por mayoría absoluta. | Aprecia su necesidad por mayoría absoluta. |
+El art. 74.2 CE exige mayoría de cada Cámara para las autorizaciones de tratados del art. 94.1, los acuerdos de cooperación autonómica y la distribución del Fondo de Compensación. En tratados comienza el **Congreso**. En cooperación autonómica y Fondo comienza el **Senado**. Si discrepan, se forma una comisión mixta paritaria. Si el texto carece de la aprobación de las dos Cámaras, decide el Congreso por **mayoría absoluta**.
 
-Ambas Cámaras intervienen también en la designación de magistrados del Tribunal Constitucional y del Defensor del Pueblo.
-
-Las competencias no legislativas de las Cortes relativas a la Corona se ejercen en sesión conjunta, presidida por el presidente del Congreso (arts. 72.2 y 74.1 CE).
-
-| Artículo | Competencia conjunta |
-| --- | --- |
-| 57.3 | Proveer a la sucesión al extinguirse las líneas sucesorias. |
-| 57.4 | Prohibir expresamente un matrimonio junto con el Rey: si se contrae pese a la prohibición, el contrayente con derecho a suceder y sus descendientes quedan excluidos de la sucesión. |
-| 59.2 | Reconocer la imposibilidad del Rey de ejercer su autoridad. |
-| 59.3 | Nombrar regencia de una, tres o cinco personas en defecto de persona legitimada. |
-| 60.1 | Nombrar tutor del Rey menor en defecto de tutor testamentario o legítimo. |
-| 61 | Recibir proclamación y juramentos del Rey, heredero y regentes. |
-| 63.3 | Autorizar declaración de guerra y conclusión de paz. |
-
-La abdicación, renuncia y dudas sobre la sucesión se resuelven mediante ley orgánica (57.5 CE).
-
-El artículo 74.2 CE exige la mayoría de cada Cámara para las siguientes decisiones:
-
-| Decisión | Artículo CE | Cámara que inicia |
-| --- | --- | --- |
-| Autorización de tratados | 94.1 | Congreso |
-| Autorización de acuerdos de cooperación autonómica | 145.2 | Senado |
-| Distribución del Fondo de Compensación | 158.2 | Senado |
-
-Si no hay acuerdo, una comisión mixta paritaria de diputados y senadores presenta un texto a ambas Cámaras. Si no lo aprueban, decide el Congreso por mayoría absoluta. Este procedimiento no es el del veto legislativo del art. 90 CE.
+La Presidencia del Congreso dirige las sesiones conjuntas. Las competencias no legislativas del título II se ejercen en sesión conjunta. Cada Cámara elige por **3/5** a diez vocales del CGPJ: seis del turno judicial y cuatro juristas (art. 122.3 CE y art. 567 LOPJ).
 
 ## 2. El Congreso de los Diputados
 
@@ -249,55 +195,9 @@ Un **proyecto de ley** procede del Gobierno; una **proposición de ley** procede
 
 ### 4.2. Procedimiento legislativo ordinario (artículos 88–91 CE)
 
-| Fase | Congreso | Senado |
-| --- | --- | --- |
-| Tramitación inicial | Admisión, debate, propuestas de modificación (enmiendas), ponencia, comisión y aprobación. | Recibe el texto aprobado por el Congreso para su revisión. |
-| Revisión del texto aprobado | Su presidente remite el texto al presidente del Senado. | Dispone de **2 meses** desde recepción para vetar o enmendar; **20 días naturales** en proyectos urgentes declarados por Gobierno o Congreso. |
-| Veto | Puede levantarlo por mayoría absoluta o, transcurridos 2 meses desde su interposición, por mayoría simple. | Requiere mayoría absoluta y mensaje motivado. |
-| Enmiendas | Decide su aceptación por mayoría simple. | Puede introducirlas dentro de su plazo de revisión. |
+El Congreso aprueba el texto y su Presidencia lo remite al Senado. Desde la recepción, el Senado dispone de **2 meses** para vetar o enmendar, o **20 días naturales** en proyectos declarados urgentes por el Gobierno o el Congreso. El veto exige **mayoría absoluta y mensaje motivado**.
 
-La Mesa del Senado también puede acordar la urgencia (133 RS). Si se trata de una ley orgánica, se mantiene la exigencia de mayoría absoluta del Congreso en la votación final sobre el conjunto. Finalizada la tramitación, el Rey sanciona en 15 días, promulga y ordena la publicación inmediata de la ley (91 CE).
-
-**Revisión del texto por el Senado**
-
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    C["Texto aprobado por el Congreso"] --> S{"Decisión del Senado"}
-    S -->|Veto| V["Mayoría absoluta del Senado"]
-    V --> R["Congreso: mayoría absoluta<br/>o simple tras dos meses"]
-    S -->|Enmiendas| E["Congreso: decide por mayoría simple"]
-    S -->|Sin veto ni enmiendas| F["Texto definitivo"]
-    R -->|Si levanta el veto| F
-    E --> F
-    F --> P(["Sanción en 15 días y promulgación"])
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class C principal;
-    class S,V,R,E categoria;
-    class F,P detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
+El Congreso puede levantar el veto inmediatamente por mayoría absoluta o, pasados **2 meses desde el veto**, por mayoría simple. Acepta o rechaza las enmiendas por mayoría simple. Las leyes orgánicas exigen además mayoría absoluta del Congreso en la votación final de conjunto. El Rey sanciona en **15 días** y ordena la publicación inmediata (art. 91).
 
 ### 4.3. Normas con rango de ley
 
@@ -322,40 +222,13 @@ flowchart TD
 
 ### 4.5. Tratados internacionales y reforma constitucional
 
-| Precepto | Competencia |
-| --- | --- |
-| 93 CE | Ley orgánica para autorizar tratados que atribuyan a organizaciones internacionales el ejercicio de competencias derivadas de la Constitución. |
-| 94.1 CE | Autorización previa de Cortes para tratados políticos, militares, que afecten a integridad territorial o derechos y deberes del título I, impliquen obligaciones financieras para Hacienda Pública o exijan modificación legislativa o medidas legislativas de ejecución. |
-| 94.2 CE | Información inmediata a ambas Cámaras sobre restantes tratados. |
-| 95 CE | Revisión constitucional previa si tratado contiene cláusulas contrarias a CE; Gobierno o cualquiera de las Cámaras puede requerir declaración del TC. |
+Los tratados que atribuyen a una organización internacional el ejercicio de competencias constitucionales requieren autorización por **ley orgánica** (art. 93). Los supuestos del art. 94.1 requieren autorización previa de las Cortes. De los restantes se informa inmediatamente. Una estipulación contraria a la Constitución exige revisión previa (art. 95).
 
-| Procedimiento | Congreso | Senado |
-| --- | --- | --- |
-| Reforma ordinaria (167 CE) | 3/5; si persiste desacuerdo tras comisión paritaria y Senado aprobó por absoluta, puede aprobar por 2/3. | 3/5; en la vía subsidiaria, mayoría absoluta. |
-| Reforma agravada (168 CE) | 2/3 para aprobar el principio; tras disolución, ratificación por mayoría simple y 2/3 del nuevo Congreso para aprobar el texto. | 2/3 para aprobar el principio; tras disolución, ratificación por mayoría absoluta y 2/3 del nuevo Senado para aprobar el texto. |
-
-En el procedimiento ordinario se celebra referéndum si lo solicita una décima parte de cualquiera de las Cámaras dentro de 15 días desde la aprobación. El agravado se aplica a la revisión total de la Constitución o a reformas parciales del título preliminar, sección 1.ª del capítulo II del título I o título II; exige referéndum obligatorio. No puede iniciarse reforma en tiempo de guerra o durante estados del art. 116 (169 CE).
+En la reforma ordinaria, **1/10** de cualquier Cámara puede pedir referéndum en los **15 días** siguientes a la aprobación. La reforma agravada exige referéndum obligatorio. Las mayorías se recogen en el [tema 1](tema-01.md#14-reformas-constitucionales).
 
 ### 4.6. Fuentes del Derecho y eficacia de las normas
 
-| Fuente (art. 1 CC) | Régimen |
-| --- | --- |
-| Ley | Norma escrita. Constitución: norma suprema; leyes y normas con fuerza de ley; reglamentos subordinados. Ley orgánica y ordinaria se distinguen por materia y procedimiento, no por una jerarquía general. |
-| Costumbre | En defecto de ley aplicable, probada y no contraria a moral u orden público. |
-| Principios generales | En defecto de ley o costumbre; informan el ordenamiento. |
-| Jurisprudencia | Complementa el ordenamiento mediante doctrina reiterada del Tribunal Supremo. |
-| Tratados | Aplicación interna tras publicación íntegra en BOE. |
-
-Las leyes entran en vigor a los **20 días naturales** de su publicación íntegra en el BOE, salvo que dispongan otra cosa (arts. 2 y 5 CC). La derogación de una norma no recupera automáticamente las normas que esta derogó. Las leyes no tienen efecto retroactivo salvo que dispongan lo contrario, con los límites del art. 9.3 CE. En Derecho administrativo, apartarse de un precedente exige motivación (art. 35.1.c LPAC); un acto particular no puede vulnerar un reglamento, aunque lo dicte un órgano superior (inderogabilidad singular, art. 37 LPAC).
-
-| Derecho de la UE (art. 288 TFUE) | Efectos |
-| --- | --- |
-| Reglamento | Alcance general; obligatorio en todos sus elementos y directamente aplicable. |
-| Directiva | Obliga al Estado destinatario en cuanto al resultado; autoridades nacionales eligen forma y medios. |
-| Decisión | Obligatoria en todos sus elementos; si identifica destinatarios, solo obliga a estos. |
-| Recomendaciones y dictámenes | No vinculantes. |
-
-Primacía: en su ámbito de aplicación, el Derecho de la UE prevalece frente a las normas nacionales incompatibles. Los actos sujetos a publicación entran en vigor en la fecha fijada o, en su defecto, a los 20 días de publicación en el DOUE (art. 297 TFUE). Las directivas y decisiones sujetas a notificación surten efecto al notificarse. El TJUE resuelve los recursos por incumplimiento de los Estados miembros (arts. 258–260 TFUE).
+El Código Civil establece como fuentes la ley, la costumbre y los principios generales del Derecho (art. 1). Las leyes entran en vigor a los **20 días** de su publicación completa en el BOE salvo previsión distinta (art. 2). El art. 288 TFUE distingue reglamento, directamente aplicable, directiva, obligatoria en el resultado, y decisión, obligatoria en todos sus elementos para sus destinatarios cuando los designe. Recomendaciones y dictámenes carecen de fuerza vinculante.
 
 ## 5. El Tribunal Constitucional
 
@@ -388,43 +261,17 @@ Cada órgano proponente garantiza una presencia mínima del 40 % de cada sexo (1
 
 ### 5.2. Estatuto jurídico y cese (artículos 19–26 LOTC)
 
-| Materia | Régimen |
-| --- | --- |
-| Incompatibilidades | Defensor del Pueblo, mandatos parlamentarios, cargos políticos o administrativos, actividad judicial o fiscal, empleos en juzgados y tribunales, dirección o empleo en partidos, sindicatos, asociaciones, fundaciones y colegios profesionales, y actividades profesionales o mercantiles. Se aplican también las incompatibilidades judiciales. |
-| Incompatibilidad previa | Cese en cargo o actividad incompatible antes de tomar posesión y en los 10 días siguientes a la propuesta; en otro caso se entiende que no acepta. La misma regla se aplica a incompatibilidades sobrevenidas (19). |
-| Funcionarios y carreras judicial y fiscal | Situación de servicios especiales en su carrera de origen (20). |
-| Toma de posesión | Juramento o promesa ante el Rey de observar y hacer observar la Constitución, lealtad a la Corona y cumplimiento de sus deberes (21). |
-| Garantías | Independencia e inamovilidad durante el mandato; imparcialidad, dignidad y protección por opiniones emitidas en ejercicio del cargo (159.5 CE y 22 LOTC). |
-| Aforamiento penal | Sala de lo Penal del Tribunal Supremo (26). |
-| Suspensión | Pleno por tres cuartas partes de sus miembros en los supuestos del art. 24 LOTC. |
-
-La docencia, la investigación jurídica y la creación literaria, artística, científica o técnica pueden ser compatibles en las condiciones legales.
-
-| Causa de cese (23 LOTC) | Órgano y mayoría |
-| --- | --- |
-| Renuncia aceptada, expiración del plazo o fallecimiento | Presidente del TC. |
-| Incapacidad o incompatibilidad sobrevenida | Pleno por mayoría simple. |
-| Falta de diligencia, vulneración de la reserva de la función, responsabilidad civil por dolo o condena por delito doloso o culpa grave | Pleno por tres cuartas partes de sus miembros. |
+La Constitución y los arts. 19–26 de la Ley Orgánica del Tribunal Constitucional (LOTC) regulan la independencia, la inamovilidad y las incompatibilidades con mandatos, cargos políticos o administrativos, actividad judicial o fiscal y actividades profesionales o mercantiles. Los funcionarios nombrados magistrados pasan a **servicios especiales**. El plazo ordinario para cesar en la actividad incompatible es de **10 días** desde la propuesta, antes de tomar posesión.
 
 ### 5.3. Organización y funcionamiento (artículos 6–15 LOTC)
 
-| Órgano | Composición | Funciones |
-| --- | --- | --- |
-| Presidencia | Magistrado elegido por Pleno y nombrado por Rey. | Representa al Tribunal; convoca y preside Pleno y Sala Primera. |
-| Vicepresidencia | Magistrado elegido por Pleno. | Sustituye al presidente y preside Sala Segunda. |
-| Pleno | 12 magistrados. | Control de tratados, recurso previo estatutario, recursos de inconstitucionalidad, cuestiones que reserve para sí, conflictos y demás atribuciones del art. 10 LOTC. |
-| Salas Primera y Segunda | 6 magistrados cada una; presididas por presidente y vicepresidente, respectivamente. | Amparo y demás asuntos atribuidos por los arts. 10–11 LOTC. |
-| Secciones | 3 magistrados cada una; cuatro secciones ordinarias. | Despacho ordinario, admisión o inadmisión y resolución de amparos en supuestos legalmente previstos. |
+| Órgano | Composición y cuórum |
+| --- | --- |
+| Pleno | Todos los magistrados. Al menos **2/3** de sus miembros, **8** con la composición completa. |
+| Salas | **2**, de **6 magistrados** cada una. Cuórum de **2/3**. |
+| Secciones | Presidencia y dos magistrados. Bastan dos salvo discrepancia. |
 
-Presidencia y vicepresidencia: elección por el Pleno durante **3 años**, con una reelección posible. La votación es secreta. Se exige mayoría absoluta en la primera votación. En la segunda se elige a quien obtiene más votos. Si hay empate, se celebra una última votación. Si persiste, prevalece la antigüedad en el cargo de magistrado y, a igual antigüedad, la edad. El Rey nombra al presidente (art. 9 LOTC).
-
-| Órgano | Cuórum | Con composición completa |
-| --- | --- | ---: |
-| Pleno | Dos tercios de sus miembros. | 8 |
-| Sala | Dos tercios de sus miembros. | 4 |
-| Sección | Dos miembros; los tres si hay discrepancia. | 2 o 3 |
-
-Los acuerdos se adoptan por mayoría de los participantes salvo regla especial; en caso de empate decide el voto del presidente (90 LOTC). El Pleno y las Salas pueden encomendar determinados asuntos a órganos inferiores en los casos previstos por la LOTC.
+La Presidencia es propuesta por el Pleno y nombrada por el Rey por **3 años**. Puede reelegirse una vez. Los acuerdos se toman por mayoría de los participantes salvo regla especial. En caso de empate, decide la Presidencia.
 
 ### 5.4. Atribuciones (artículos 161–165 CE y 2 LOTC)
 
@@ -582,28 +429,11 @@ Los adjuntos tienen los mismos requisitos, prerrogativas e incompatibilidades qu
 
 ### 6.5. Quejas: presentación, tramitación y resolución (artículos 9–26 LODP)
 
-| Elemento | Régimen |
-| --- | --- |
-| Legitimación | Persona física o jurídica con interés legítimo; también diputados, senadores y comisiones en términos del art. 10.2. |
-| Ausencia de discriminación | Nacionalidad, residencia, sexo, minoría de edad, incapacidad legal, internamiento o especial relación de sujeción o dependencia no impiden acudir al Defensor. |
-| Exclusión | Autoridades administrativas no pueden presentar quejas sobre asuntos de su competencia. |
-| Presentación | Escrito razonado, firmado e identificado con nombre, apellidos y domicilio; canales electrónicos habilitados. |
-| Plazo | **1 año** desde conocimiento de los hechos. |
-| Coste | Gratuito; no requiere abogado ni procurador. |
-| Admisión | Rechazo de quejas anónimas; pueden rechazarse las de mala fe, sin fundamento, sin pretensión o que perjudiquen derecho legítimo de tercero. |
-| Asuntos judicializados | No examina individualmente asuntos pendientes de resolución judicial. Si se inicia un proceso, suspende su actuación individual, aunque puede investigar problemas generales. |
-| Investigación | Tramitación sencilla y sin formalidades rígidas; solicita información a los órganos correspondientes. |
-| Comunicaciones desde centros de detención | Correspondencia no censurada ni conversaciones con Defensor o delegados intervenidas (16). |
-| Decisiones | Registro y acuse de recibo; rechazo motivado por escrito; decisiones no susceptibles de recurso (17). |
+Cualquier persona física o jurídica con interés legítimo puede presentar queja. Es gratuita, sin abogado ni procurador, y se formula por escrito e identificada dentro de **1 año** desde que se conocen los hechos. Las quejas anónimas se rechazan. Las autoridades administrativas quedan excluidas en asuntos de su competencia (arts. 10 y 15–17).
 
-El Defensor puede formular advertencias, recomendaciones, recordatorios de deberes legales y sugerencias, incluidos cambios normativos o de criterio. No puede anular ni modificar directamente actos o resoluciones administrativas. Sus recomendaciones no son vinculantes, pero las autoridades deben responder (28–30 LODP).
+Si el asunto está pendiente de resolución judicial, el Defensor se abstiene del examen individual. Si se interpone demanda o recurso después de iniciada su actuación, lo suspende. Puede investigar los problemas generales y vela por que la Administración resuelva en tiempo y forma (art. 17.2).
 
-| Actuación | Plazo |
-| --- | --- |
-| Informe escrito de la dependencia administrativa tras admisión de queja (18.1) | Máximo 15 días, ampliable. |
-| Respuesta escrita a advertencias, recomendaciones, recordatorios o sugerencias (30.1) | Máximo 1 mes. |
-
-**Presentar una queja no suspende los plazos de los recursos administrativos o judiciales.** La actividad del Defensor continúa sin Cortes reunidas, disueltas o con mandato expirado, en relación con las Diputaciones Permanentes. La declaración de los estados de excepción o sitio tampoco interrumpe su actividad ni el acceso de la ciudadanía a la institución, sin perjuicio del art. 55 CE (11 LODP).
+Puede formular advertencias, recomendaciones, recordatorios y sugerencias, sin anular ni modificar actos administrativos. La autoridad debe responder por escrito en **1 mes** (art. 30.1). Presentar una queja deja correr los plazos de recurso.
 
 ## Fuentes normativas y oficiales
 

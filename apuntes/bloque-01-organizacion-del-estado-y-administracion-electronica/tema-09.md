@@ -6,31 +6,11 @@
 
 ### 1.1. Marco normativo
 
-| Norma | Materia |
-| --- | --- |
-| Ley 39/2015 (LPAC) | Derechos, asistencia, identificación, firma, representación y registros. |
-| Ley 40/2015 (LRJSP) | Sedes y portales, identificación administrativa, actuación automatizada e intercambio electrónico. |
-| RD 203/2021 | Reglamento de actuación y funcionamiento del sector público por medios electrónicos. |
-| RD 1118/2024 y RD 1125/2024 | Estatuto de la Agencia Estatal de Administración Digital y organización de la Administración digital del Estado. |
-| RD 4/2010 y RD 311/2022 | Esquemas nacionales de Interoperabilidad (ENI) y Seguridad (ENS). |
-| RD 1112/2018 | Accesibilidad de sitios web y aplicaciones móviles del sector público. |
-| Reglamento (UE) 910/2014 (eIDAS), modificado por el Reglamento (UE) 2024/1183 | Identificación electrónica y servicios de confianza. |
-| Reglamento (UE) 2018/1724 | Pasarela Digital Única europea. |
+La Ley 40/2015 (LRJSP) regula sede y portal en los arts. 38–39. El **RD 203/2021** desarrolla los instrumentos de acceso y asistencia. El **RD 1125/2024** regula la organización e instrumentos de la Administración digital del Estado.
 
 ### 1.2. Canales de asistencia (art. 4 RD 203/2021)
 
-Las Administraciones prestan asistencia para facilitar el acceso a los servicios electrónicos mediante uno o varios canales.
-
-| Canal | Función |
-| --- | --- |
-| Presencial | Oficinas de asistencia y atención al público. |
-| Portales de internet y sedes electrónicas | Información y acceso a servicios por internet. |
-| Redes sociales | Información, orientación y comunicación institucional. |
-| Telefónico | Información y asistencia a distancia. El número general de la Administración General del Estado (AGE) es el 060. |
-| Correo electrónico | Consultas y orientación. |
-| Otros canales | Los que se establezcan conforme a la normativa de asistencia electrónica. |
-
-La atención 060 combina el teléfono, los servicios electrónicos de información y las oficinas integradas. La asistencia facilita el uso de los medios electrónicos en los supuestos del art. 12 LPAC.
+El art. 4 del RD 203/2021 prevé asistencia presencial, portales y sedes, redes sociales, teléfono, correo electrónico y otros canales. El teléfono general de información de la Administración General del Estado (AGE) es el **060**. La asistencia del art. 12 de la Ley 39/2015 (LPAC) facilita el uso de los medios electrónicos.
 
 ### 1.3. Portales de internet (art. 39 LRJSP y arts. 5–6 RD 203/2021)
 
@@ -94,24 +74,13 @@ Se accede mediante identificación electrónica sin alta adicional en la Carpeta
 
 ### 2.6. Accesibilidad de los servicios electrónicos (RD 1112/2018)
 
-La accesibilidad comprende las condiciones que permiten utilizar sitios web y aplicaciones móviles del sector público a todas las personas, incluidas aquellas con discapacidad y las personas mayores.
-
-| Instrumento | Función |
-| --- | --- |
-| Declaración de accesibilidad | Informa del grado de cumplimiento, contenidos no accesibles y vías de comunicación. |
-| Comunicaciones sobre requisitos de accesibilidad (art. 10.2.a) | Permiten informar de incumplimientos o dificultades, consultar y sugerir mejoras. |
-| Solicitudes de información accesible y quejas (art. 10.2.b) | Permiten pedir información sobre contenidos excluidos o exentos por carga desproporcionada, o presentar una queja sobre el cumplimiento del real decreto. |
-| Procedimiento de reclamación (art. 13) | Puede utilizarse si una solicitud o queja se desestima, si la respuesta resulta insatisfactoria o si vence el plazo sin respuesta. |
-| Unidad Responsable de Accesibilidad (URA) | Coordina el cumplimiento de las obligaciones en su ámbito. |
-| Observatorio de Accesibilidad Web (OAW) | Seguimiento y diagnóstico de la accesibilidad digital, incluidos análisis automáticos. |
-
-Los requisitos técnicos se apoyan en las normas europeas armonizadas aplicables, entre ellas la familia EN 301 549, que incorpora criterios de accesibilidad web.
+El RD 1112/2018 regula la accesibilidad de sitios web y aplicaciones móviles públicos. La declaración de accesibilidad informa del cumplimiento y de las vías de comunicación. El art. 10 distingue la comunicación de problemas y sugerencias de la solicitud de información accesible o queja. El art. 13 permite reclamar por denegación, respuesta insatisfactoria o falta de respuesta. La Unidad Responsable de Accesibilidad coordina el cumplimiento y el Observatorio de Accesibilidad Web lo supervisa mediante análisis y seguimiento.
 
 ### 2.7. Pasarela Digital Única europea
 
 El Reglamento (UE) 2018/1724 establece una pasarela digital única para facilitar el acceso a información, procedimientos y servicios de asistencia en el mercado interior de la Unión Europea. Su portal de entrada es [Your Europe](https://europa.eu/youreurope/).
 
-El <u>sistema técnico de solo una vez</u> (OOTS, <i>Once-Only Technical System</i>) facilita el intercambio transfronterizo de pruebas entre autoridades competentes en los procedimientos previstos. Como regla general, el usuario solicita el intercambio de forma expresa y puede revisar las pruebas antes de decidir si las utiliza (art. 14 del Reglamento y Reglamento de Ejecución (UE) 2022/1463).
+El <u>sistema técnico de solo una vez</u> (STSUV u OOTS, <i>Once-Only Technical System</i>) facilita el intercambio transfronterizo de pruebas entre autoridades competentes. Como regla general, el usuario puede aportar la prueba por otra vía o pedir expresamente el intercambio y decidir si sigue adelante tras previsualizarla (art. 14.3–5 del Reglamento). La normativa aplicable puede establecer excepciones. En España, el art. 61.6 del RD 203/2021 permite al órgano tramitador usar los datos transmitidos por este sistema sin exigir su previsualización por el solicitante.
 
 ## 3. Identificación, autenticación y firma
 
@@ -196,72 +165,17 @@ El CSV debe ser único por documento y permitir comprobar su origen e integridad
 
 ### 4.1. Gobernanza de la Administración digital
 
-La <u>Agencia Estatal de Administración Digital</u> (AEAD) está adscrita al Ministerio para la Transformación Digital y de la Función Pública a través de la Secretaría de Estado de Función Pública. Su Estatuto se aprobó por el RD 1118/2024. La Agencia sucede a la Secretaría General de Administración Digital (SGAD). Su estructura vigente incluye las direcciones de Administración Digital, de Prestación de Infraestructuras y Operaciones, de Ciberseguridad y de Tecnologías Disruptivas e Integridad de los Datos, además de la Secretaría General (art. 15 del Estatuto, modificado por el RD 466/2026).
-
 | Órgano | Función |
 | --- | --- |
-| Comisión de Estrategia TIC (CETIC) | Coordinación estratégica de las tecnologías de la información y las comunicaciones; declaración de servicios transversales y proyectos prioritarios. |
-| AEAD | Desarrollo, implantación y gestión de medios y servicios comunes dentro de sus competencias. |
-| Comisiones Ministeriales de Administración Digital (CMAD) | Coordinación de la transformación digital en cada departamento. |
-| Comité de Dirección de las TIC | Órgano de apoyo presidido por la persona titular de la Dirección de la AEAD, con responsables de las unidades TIC. |
-| Unidades TIC | Implantación y gestión de soluciones y servicios tecnológicos en sus ámbitos. |
-| Comisión Sectorial de Administración Electrónica (CSAE) | Cooperación técnica entre AGE, comunidades autónomas y entidades locales en administración electrónica (DA 9.ª Ley 40/2015). |
-
-La Estrategia TIC se aprueba por el Gobierno a iniciativa de la CETIC y a propuesta del ministerio competente (art. 8 RD 1125/2024). La CSAE depende de la Conferencia Sectorial de Administración Pública y promueve la planificación conjunta y la interoperabilidad.
+| Gobierno | Aprueba la Estrategia TIC. |
+| Comisión de Estrategia TIC (CETIC) | Coordinación estratégica de las TIC en la Administración del Estado y declaración de servicios transversales. |
+| Agencia Estatal de Administración Digital (AEAD) | Servicios comunes y apoyo a la transformación digital. Estatuto aprobado por el **RD 1118/2024**. |
+| Comisiones Ministeriales de Administración Digital | Coordinación digital dentro de cada departamento. |
+| Comisión Sectorial de Administración Electrónica | Cooperación de la AGE, comunidades autónomas y entidades locales (DA 9.ª LRJSP). |
 
 ### 4.2. Medios y servicios comunes y transversales (art. 9 RD 1125/2024)
 
-Un <u>servicio común</u> ofrece funcionalidades que pueden compartir varias unidades. La CETIC puede declararlo <u>transversal</u> a propuesta del Consejo Rector de la AEAD, tras analizar su valor estratégico y sus efectos económicos. Su uso es **obligatorio y sustitutivo** del servicio particular en el ámbito correspondiente. La CETIC puede excepcionarlo por razones económicas, técnicas o de oportunidad, a propuesta del mismo Consejo Rector. Los servicios antes declarados compartidos pasan a denominarse transversales (disposición adicional primera RD 1125/2024).
-
-La AEAD elabora el catálogo, que incluye los medios y servicios transversales y otros comunes cuya provisión compartida permite aprovechar economías de escala. La disposición adicional segunda excluye de la propuesta de declaración como transversales determinados servicios específicos, entre otros, los de defensa, seguridad pública, sistema tributario y aduanero, Seguridad Social y Sistema Nacional de Salud.
-
-| Familia de servicios | Ejemplos |
-| --- | --- |
-| Infraestructura TIC | Telecomunicaciones unificadas, seguridad gestionada, alojamiento de sistemas y nube híbrida (NubeSARA). |
-| Servicios administrativos | Atención multicanal, registro, notificaciones, identidad, firma y gestión documental. |
-| Gestión interna | Correo y colaboración, nómina, recursos humanos y gestión económico-presupuestaria. |
-
-**Servicios de administración electrónica por función**
-
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    S["Servicios comunes de la AGE"]
-    S --> A["Acceso y firma"]
-    A --> A1["· PAGe<br/>· Carpeta Ciudadana<br/>· Cl@ve: identidad<br/>· @firma: validación"]
-    S --> R["Registro"]
-    R --> R1["· GEISER y ORVE:<br/>   gestión de asientos<br/>· SIR: intercambio"]
-    S --> N["Notificaciones"]
-    N --> N1["· Notific@: envío<br/>· DEHú: acceso"]
-    S --> I["Facturas y unidades"]
-    I --> I1["· FACe: facturas<br/>· DIR3: unidades"]
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class S principal;
-    class A,R,N,I categoria;
-    class A1,R1,N1,I1 detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
+La AEAD elabora el <u>Catálogo de Medios y Servicios Comunes</u>. Su Consejo Rector propone a la CETIC qué medios y servicios comunes deben declararse **transversales**. Su uso es obligatorio y sustitutivo de los medios particulares dentro del ámbito de la declaración. Los servicios antes declarados compartidos pasan a denominarse transversales (art. 9 y DA 1.ª RD 1125/2024).
 
 ### 4.3. Red SARA y conectividad europea
 
@@ -320,61 +234,15 @@ El Registro Electrónico de Apoderamientos de la AGE (REA-AGE), regulado por la 
 
 ### 6.1. Plataforma de Intermediación de Datos (PID)
 
-La <u>Plataforma de Intermediación de Datos</u> (PID) permite sustituir la aportación de documentos por la consulta o verificación de datos de otro organismo cuando existe habilitación para obtenerlos (art. 28 LPAC y art. 155 LRJSP).
-
-| Servicio o categoría de consulta | Organismo cedente |
-| --- | --- |
-| Datos de identidad | Dirección General de la Policía (DGP). |
-| Datos de desempleo | Servicio Público de Empleo Estatal (SEPE). |
-| Titulaciones oficiales | Ministerio competente en educación o universidades, según el servicio. |
-| Residencia y empadronamiento | Instituto Nacional de Estadística (INE), según el servicio disponible. |
+La <u>Plataforma de Intermediación de Datos</u> (PID) permite consultar o verificar información disponible en otras Administraciones conforme al art. 28 LPAC y al art. 155 LRJSP. La consulta requiere finalidad y habilitación jurídica y queda sometida a control de acceso y trazabilidad.
 
 | Participante | Función |
 | --- | --- |
-| Cedente | Organismo titular de los datos que autoriza y proporciona su consulta. |
-| Cesionario | Organismo que necesita los datos para ejercer una competencia o tramitar un procedimiento. |
-| Emisor | Presta técnicamente el servicio de datos por cuenta del cedente. |
-| Requirente | Realiza técnicamente la consulta por cuenta del cesionario. |
-| Plataforma de intermediación | Canaliza las peticiones y respuestas y facilita controles y trazabilidad. |
+| Cedente | Es titular de los datos y autoriza su consulta. |
+| Cesionario | Necesita y utiliza los datos en el ejercicio de su competencia. |
+| Emisor y requirente | Ejecutan técnicamente la puesta a disposición y la consulta, respectivamente. |
 
-El organismo consulta los datos necesarios para una finalidad y un procedimiento autorizados, con controles de acceso y trazabilidad. El cedente y el cesionario pueden desempeñar también las funciones técnicas de emisor y requirente, respectivamente.
-
-**Intercambio de datos mediante la PID**
-
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    A["Organismo cesionario<br/>Requirente"] -->|Petición| P["PID<br/>Control e intermediación"]
-    P -->|Consulta| C["Organismo cedente<br/>Emisor"]
-    C -->|Datos o verificación| R["PID<br/>Respuesta"]
-    R -->|Entrega| E["Organismo cesionario<br/>Incorpora al trámite"]
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class A principal;
-    class P,C,R categoria;
-    class E detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
+La Dirección General de la Policía proporciona datos de identidad asociados al DNI. El SEPE proporciona información sobre desempleo. La relación entre dato solicitado y fuente se rige por el servicio habilitado.
 
 ### 6.2. SCSP y servicios de verificación y consulta
 
@@ -387,58 +255,14 @@ flowchart TD
 
 ## 7. Notificaciones y comunicaciones electrónicas
 
-| Elemento | Función |
+| Componente | Función |
 | --- | --- |
-| Organismo emisor | Dicta el acto y responde de su notificación. |
-| Notifica (Notific@) | Gestiona los envíos del emisor, los distribuye por los canales configurados y devuelve su estado y resultado. En la AGE actúa como punto de concentración para DEHú. |
-| Dirección Electrónica Habilitada única (DEHú) | Punto común de acceso a notificaciones y comunicaciones para destinatarios y representantes habilitados. |
-| Sede electrónica | Canal de comparecencia electrónica, cuando proceda. |
-| SIM (Sistema Integral de Mensajería) | Integra el envío de mensajes por SMS, correo electrónico y avisos en aplicaciones. |
+| Organismo emisor | Dicta el acto y mantiene la responsabilidad de notificarlo. |
+| Notific@ | Gestiona y distribuye notificaciones y devuelve estados y evidencias al emisor. |
+| DEHú | Acceso común de destinatarios y representantes a notificaciones y comunicaciones. |
+| SIM | Integración de avisos por SMS y correo electrónico. |
 
-La comparecencia en sede o en [DEHú](https://dehu.redsara.es/) produce los efectos del art. 43 LPAC. El [apartado de notificaciones del tema 8](tema-08.md#3-notificaciones-electrónicas) desarrolla el acceso, el rechazo y el aviso.
-
-**Distribución de notificaciones mediante Notific@**
-
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    A["Organismo emisor"] --> N["Notific@<br/>Gestión y distribución"]
-    N --> D["DEHú<br/>Puesta a disposición"]
-    N --> S["Sede electrónica<br/>Si está integrada"]
-    N --> P["Canal postal<br/>Si procede"]
-    D --> C["Destinatario<br/>o representante"]
-    S --> C
-    P --> C
-    N -.-> V["Aviso informativo<br/>SMS o correo"]
-    V -.-> C
-    N --> E["Estados y evidencias<br/>al organismo emisor"]
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class A principal;
-    class N,D,S,P categoria;
-    class C,V,E detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
+La comparecencia se produce al acceder al contenido en la sede o en DEHú. El [tema 8](tema-08.md#3-notificaciones-electrónicas) recoge los plazos, efectos y condiciones.
 
 ## 8. Gestión documental y apoyo a la tramitación
 
@@ -524,6 +348,7 @@ El portal [datos.gob.es](https://datos.gob.es/) facilita localizar datos abierto
 - [Reglamento (UE) 2024/1183, marco europeo de identidad digital](https://eur-lex.europa.eu/eli/reg/2024/1183/oj?locale=es).
 - [Reglamento (UE) 2018/1724, Pasarela Digital Única](https://eur-lex.europa.eu/eli/reg/2018/1724/oj?locale=es).
 - [Reglamento de Ejecución (UE) 2022/1463, sistema técnico de solo una vez](https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-81303).
+- [Resolución de 16 de noviembre de 2026, norma técnica del dominio español del sistema técnico de solo una vez](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24271).
 - [Resolución de 28 de junio de 2012, NTI de protocolos de intermediación de datos](https://www.boe.es/buscar/act.php?id=BOE-A-2012-10049).
 - [Ley 37/2007, reutilización de la información del sector público](https://www.boe.es/eli/es/l/2007/11/16/37/con).
 - [Ley 25/2013, impulso de la factura electrónica](https://www.boe.es/eli/es/l/2013/12/27/25/con).

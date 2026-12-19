@@ -4,50 +4,17 @@
 
 ## 1. El empleo público
 
-El <u>empleo público</u> es la prestación profesional y retribuida de servicios a las Administraciones Públicas para atender los intereses generales. Lo regula con carácter básico el Estatuto Básico del Empleado Público (**EBEP**), cuyo texto refundido se aprueba por el Real Decreto Legislativo 5/2015.
-
 ### 1.1. Marco normativo
 
-| Norma | Materia |
-| --- | --- |
-| Constitución Española (CE), arts. 23.2 y 103.3 | Igualdad en el acceso, mérito y capacidad. Estatuto, sindicación, incompatibilidades e imparcialidad. |
-| Real Decreto Legislativo 5/2015 | Bases del régimen funcionarial y normas aplicables al personal laboral. |
-| Real Decreto-ley 6/2023 (RDL 6/2023), libro segundo | Planificación, acceso, evaluación del desempeño, carrera y dirección pública profesional en la Administración del Estado. |
-| Real Decreto 364/1995 (RD 364/1995) | Ingreso, provisión y promoción de los funcionarios civiles de la Administración General del Estado (AGE). |
-| Real Decreto 365/1995 | Situaciones administrativas de los funcionarios civiles de la AGE. |
-| Ley 53/1984 y Real Decreto 598/1985 | Incompatibilidades. |
-| Real Decreto 33/1986 | Disciplina de los funcionarios de la Administración del Estado. |
-| Real Decreto Legislativo 2/2015 | Estatuto de los Trabajadores. |
-
-La normativa específica de la AGE se aplica en cuanto sea compatible con la legislación posterior de rango superior.
+El texto refundido del Estatuto Básico del Empleado Público (EBEP), aprobado por el Real Decreto Legislativo 5/2015, fija las bases del empleo público. Los arts. 23.2 y 103.3 de la Constitución Española (CE) garantizan igualdad, mérito y capacidad en el acceso. El Real Decreto-ley 6/2023 (RDL 6/2023) contiene especialidades de la Administración del Estado.
 
 ### 1.2. Estructura del EBEP
 
-| Título | Materia | Artículos |
-| --- | --- | --- |
-| I | Objeto y ámbito de aplicación | 1–7 |
-| II | Personal al servicio de las Administraciones Públicas | 8–13 |
-| III | Derechos y deberes. Código de conducta | 14–54 (incluido 47 bis) |
-| IV | Adquisición y pérdida de la relación de servicio | 55–68 |
-| V | Ordenación de la actividad profesional | 69–84 |
-| VI | Situaciones administrativas | 85–92 |
-| VII | Régimen disciplinario | 93–98 |
-| VIII | Cooperación entre las Administraciones Públicas | 99–100 |
+El EBEP regula las clases de personal (arts. 8–13), los derechos y deberes (14–54), el ingreso y la pérdida de la condición de funcionario (55–68), la ordenación profesional (69–84), las situaciones (85–92) y la disciplina (93–98).
 
 ### 1.3. Objeto, fundamentos y ámbito (arts. 1–7)
 
-El art. 1.3 recoge la legalidad, la **igualdad, el mérito y la capacidad** en el acceso, la objetividad, la profesionalidad, la imparcialidad, la eficacia, la igualdad entre mujeres y hombres, la formación permanente, la responsabilidad, la jerarquía, la negociación colectiva y la cooperación administrativa.
-
-| Ámbito | Régimen |
-| --- | --- |
-| Aplicación directa (art. 2) | AGE, comunidades autónomas, Ceuta y Melilla, entidades locales, organismos y entidades de derecho público vinculados o dependientes y universidades públicas. |
-| Personal local (art. 3) | Legislación estatal y autonómica, con respeto a la autonomía local. Especialidades de policía local. |
-| Personal con legislación específica (art. 4) | Aplicación directa solo si su legislación lo dispone: Cortes y órganos constitucionales o estatutarios, Justicia, Fuerzas Armadas, Fuerzas y Cuerpos de Seguridad, retribuidos por arancel, Centro Nacional de Inteligencia, Banco de España y Fondo de Garantía de Depósitos. |
-| Correos (art. 5) | Funcionarios: normas específicas y EBEP supletorio. Laborales: legislación laboral y normas convencionales. |
-| Personal docente y estatutario sanitario | Legislación específica y EBEP, con las excepciones del art. 2.3. |
-| Personal investigador | Posibles normas singulares. |
-| Personal fuera del ámbito | EBEP supletorio (art. 2.5). |
-| Personal laboral (art. 7) | Legislación laboral, normas convencionales y preceptos del EBEP aplicables. |
+El EBEP se aplica a la Administración General del Estado (AGE), comunidades autónomas, Ceuta y Melilla, entidades locales, organismos y entidades de derecho público vinculados o dependientes y universidades públicas. El personal del art. 4, como el de Justicia o las Fuerzas Armadas, se rige directamente por el EBEP cuando así lo disponga su legislación específica. El personal laboral se rige por la legislación laboral, los convenios y los preceptos del EBEP que le resulten aplicables.
 
 ### 1.4. Clases de empleados públicos (arts. 8–12) y personal directivo (art. 13)
 
@@ -62,24 +29,20 @@ El art. 1.3 recoge la legalidad, la **igualdad, el mérito y la capacidad** en e
 
 #### 1.4.1. Funcionarios interinos (art. 10)
 
-| Causa de nombramiento | Duración |
+| Causa del nombramiento interino | Límite (art. 10) |
 | --- | --- |
-| Vacante que no puede cubrirse por funcionario de carrera | Hasta **3 años**, con las excepciones del art. 10.4. |
+| Vacante que no puede cubrirse por funcionario de carrera | **3 años**. |
 | Sustitución del titular | Tiempo estrictamente necesario. |
-| Programa temporal | Hasta **3 años** más **12 meses** si lo prevé la ley de función pública. |
-| Exceso o acumulación de tareas | Hasta **9 meses dentro de 18 meses**. |
+| Programa temporal | **3 años**, ampliables **12 meses** por ley de función pública. |
+| Exceso o acumulación de tareas | **9 meses dentro de 18 meses**. |
 
-- **Selección.** Pública, por igualdad, mérito, capacidad, publicidad y celeridad. La selección solo surte efectos para el nombramiento interino.
-- **Cese.** Cobertura o supresión del puesto, vencimiento del plazo, desaparición de la causa y, cuando proceda, causas del art. 63.
-- **Vacante tras 3 años.** Cesa el interino y la cubre un funcionario de carrera. Cabe otro interino si la selección queda desierta. Si la convocatoria se publicó dentro de esos **3 años** y se resuelve en los plazos del **art. 70**, el interino puede continuar hasta su resolución.
-- **Régimen (10.5).** El de carrera en lo compatible con el nombramiento temporal, extraordinario y urgente. Se excluyen los derechos propios de la condición de funcionario de carrera.
-- **Incumplimiento del máximo de permanencia (DA 17.ª).** **20 días** de retribuciones fijas por año, hasta **12 mensualidades**. Se excluyen la renuncia voluntaria y el cese disciplinario.
+Si se publica la convocatoria de la vacante antes de los tres años y se resuelve en plazo, el interino puede seguir hasta su resolución. Si se declara desierta, puede haber nuevo nombramiento interino. El incumplimiento del máximo genera, con las salvedades de la DA 17.ª, **20 días de retribuciones fijas por año**, hasta **12 mensualidades**.
 
 #### 1.4.2. Personal eventual y directivo profesional
 
-**Eventual (art. 12).** Número máximo y retribuciones públicos. Cese automático con la autoridad a la que asiste. La condición de eventual carece de valor como mérito de acceso o promoción interna.
+El <u>personal eventual</u> realiza funciones de confianza o asesoramiento especial. Su nombramiento y cese son libres. Cesa al cesar la autoridad a la que asiste y su condición carece de valor como mérito de acceso o promoción.
 
-**Directivo profesional (art. 13).** Figura regulada aparte de las cuatro clases del art. 8. Cada Administración define sus funciones. Designación por mérito, capacidad e idoneidad, con publicidad y concurrencia. Evaluación de eficacia, eficiencia, responsabilidad y resultados. Condiciones de empleo excluidas de negociación colectiva. Si es laboral, relación especial de alta dirección.
+El <u>personal directivo profesional</u> se designa por mérito, capacidad e idoneidad, con publicidad y concurrencia. Sus condiciones de empleo quedan fuera de la negociación colectiva. Si es personal laboral, queda sujeto a la relación especial de alta dirección.
 
 ### 1.5. Grupos de clasificación profesional (art. 76)
 
@@ -111,33 +74,13 @@ El art. 1.3 recoge la legalidad, la **igualdad, el mérito y la capacidad** en e
 
 #### 1.6.1. Jubilación e inhabilitación (arts. 65–67 EBEP)
 
-| Modalidad | Régimen |
-| --- | --- |
-| Voluntaria | A solicitud del funcionario. Requisitos del régimen de Seguridad Social aplicable. |
-| Forzosa | **65 años** como regla estatutaria. En el Régimen General, edad de acceso a la pensión contributiva sin coeficiente reductor por edad. |
-| Prolongación del servicio activo | Hasta **70 años** según las leyes de función pública, por resolución motivada. Quedan fuera los funcionarios con normas estatales específicas de jubilación. |
-| Incapacidad permanente | Incapacidad para las funciones del cuerpo o escala o pensión de incapacidad permanente absoluta o total en relación con esas funciones. |
-
-- **Nacionalidad.** Se conserva la condición funcionarial si se adquiere simultáneamente otra nacionalidad que habilite para el acceso.
-- **Inhabilitación.** La absoluta afecta a todos los empleos y cargos. La especial, a los señalados en la sentencia.
+La jubilación puede ser voluntaria, forzosa o por incapacidad permanente. El art. 67 fija los **65 años** como regla estatutaria de jubilación forzosa y permite prolongar el servicio hasta los **70** en los términos legales. En el Régimen General se aplica la edad de acceso a la pensión contributiva sin coeficiente reductor. La inhabilitación absoluta afecta a todos los empleos y cargos y la especial a los señalados en la sentencia.
 
 ## 2. Derechos y deberes de los empleados públicos
 
 ### 2.1. Derechos individuales (art. 14)
 
-| Ámbito | Derechos |
-| --- | --- |
-| Estabilidad | Inamovilidad en la **condición de funcionario de carrera**, aunque cambie el puesto. |
-| Desempeño y desarrollo | Funciones efectivas según condición y carrera. Progresión y promoción por igualdad, mérito y capacidad. |
-| Económico | Retribuciones e indemnizaciones por servicio. |
-| Participación | Intervención en los objetivos de la unidad e información sobre las tareas. |
-| Protección | Defensa jurídica y protección por el ejercicio legítimo de funciones. |
-| Formación | Continua y preferentemente en horario laboral. |
-| Dignidad e igualdad | Intimidad, orientación e identidad sexual, expresión de género, características sexuales, imagen y dignidad. Protección frente al acoso y la discriminación. |
-| Conciliación y derechos digitales | Conciliación, intimidad en dispositivos digitales, garantías frente a videovigilancia y geolocalización, y desconexión digital. |
-| Libertades y salud | Libertad de expresión dentro del ordenamiento, seguridad y salud laboral. |
-| Descanso y protección social | Vacaciones, descansos, permisos, licencias, jubilación y Seguridad Social. |
-| Asociación | Libre asociación profesional y demás derechos reconocidos. |
+El art. 14 reconoce, entre otros, la **inamovilidad en la condición de funcionario de carrera**, el desempeño efectivo de funciones, la carrera y promoción, la retribución, la formación, las vacaciones y permisos, la conciliación y la protección de la salud, la intimidad y la desconexión digital.
 
 ### 2.2. Derechos individuales ejercidos colectivamente (art. 15)
 
@@ -145,41 +88,26 @@ Libertad sindical, negociación colectiva y participación en las condiciones de
 
 ### 2.3. Retribuciones (arts. 21–30)
 
-| Concepto | Funcionario de carrera |
+| Concepto | Regla |
 | --- | --- |
-| Básicas (23) | Sueldo según grupo o subgrupo y trienios por cada **3 años** de servicio. |
-| Complementarias (24) | Carrera alcanzada. Puesto: dificultad, responsabilidad, dedicación, incompatibilidad y condiciones. Rendimiento: interés, iniciativa, esfuerzo y resultados. Servicios extraordinarios fuera de jornada. |
-| Pagas extraordinarias (22.4) | **2 al año**. Una mensualidad de básicas y complementarias, salvo rendimiento y servicios extraordinarios (art. 24.c–d). |
-| Indemnizaciones (28) | Por razón del servicio. |
-| Diferidas (29) | Aportaciones a planes de pensiones de empleo o seguros colectivos, según límites presupuestarios. |
+| Básicas (art. 23) | Sueldo según grupo o subgrupo y trienios. |
+| Complementarias (art. 24) | Carrera alcanzada, características del puesto, rendimiento y servicios extraordinarios. |
+| Pagas extraordinarias (art. 22.4) | **2 al año**. Incluyen una mensualidad de básicas y las complementarias, salvo rendimiento y servicios extraordinarios (art. 24.c–d). |
 
-- **Interinos (25).** Básicas y pagas extraordinarias de su grupo o subgrupo. Complementarias del art. 24.b–d y de la categoría de entrada que proceda.
-- **Laborales (27).** Legislación laboral, convenio y contrato, dentro de los límites presupuestarios.
-- **Deducción (30).** Jornada no realizada y tiempo de huelga, sin carácter sancionador.
+Los interinos perciben básicas, pagas extraordinarias y complementarias en los términos del art. 25. La deducción por jornada no realizada o huelga carece de carácter sancionador (art. 30).
 
 ### 2.4. Negociación colectiva, representación y participación (arts. 31–46)
 
-| Institución | Régimen |
-| --- | --- |
-| Mesas de negociación | Administración y sindicatos legitimados. Mesas Generales en los ámbitos de los arts. 34 y 36. |
-| Negociable (37) | Incrementos y complementos retributivos, criterios generales de carrera, acceso, provisión y evaluación, formación, acción social, jornada, horarios, vacaciones y permisos. |
-| Excluido (37.2) | Organización, derechos de ciudadanos, condiciones de directivos, dirección jerárquica y sistemas y órganos concretos de acceso y promoción. Se negocian las repercusiones sobre condiciones de trabajo que procedan. |
-| Pactos (38) | Competencia del órgano administrativo firmante. **Aplicación directa**. |
-| Acuerdos (38) | Competencia de órganos de gobierno. **Aprobación expresa y formal**. |
-| Representación unitaria (39 y 42) | Delegados y Juntas de Personal. Mandato de **4 años**, con reelección. |
+La Administración y los sindicatos legitimados negocian criterios generales sobre retribuciones, carrera, acceso, provisión, evaluación, jornada y permisos (arts. 31–37). Quedan excluidas, entre otras, las potestades organizativas y las decisiones concretas sobre sistemas y órganos de acceso. Los <u>pactos</u> se aplican directamente dentro de la competencia del órgano firmante. Los <u>acuerdos</u> requieren aprobación expresa y formal del órgano de gobierno (art. 38).
 
-| Censo de funcionarios de la unidad electoral | Representantes |
+| Funcionarios en la unidad electoral | Representación (art. 39) |
 | --- | --- |
-| 6–30 | **1** delegado de personal. |
-| 31–49 | **3** delegados, con representación conjunta. |
-| 50–100 | Junta de Personal de **5** miembros. |
-| 101–250 | **9** miembros. |
-| 251–500 | **13** miembros. |
-| 501–750 | **17** miembros. |
-| 751–1.000 | **21** miembros. |
-| Desde 1.001 | **2** por cada 1.000 o fracción, con máximo de **75**. |
+| De 6 a 30 / de 31 a 49 | **1 / 3** delegados. |
+| De 50 a 100 / 101 a 250 / 251 a 500 | Junta de **5 / 9 / 13** miembros. |
+| De 501 a 750 / 751 a 1.000 | Junta de **17 / 21** miembros. |
+| Desde 1.001 | **2** por cada mil o fracción hasta **75**. |
 
-**Reuniones (46).** Convocan sindicatos, delegados, juntas, comités de empresa o al menos el **40 %** del colectivo. Fuera de jornada, salvo acuerdo con el órgano competente.
+El mandato es de **4 años**, con reelección (art. 42).
 
 ### 2.5. Jornada, teletrabajo y vacaciones (arts. 47, 47 bis y 50)
 
@@ -195,93 +123,44 @@ Libertad sindical, negociación colectiva y participación en las condiciones de
 
 #### 2.5.1. Jornada y horarios en la AGE
 
-Ámbito y especialidades de la Resolución de **14 de abril de 2026**, apartado 1.
-
-| Modalidad | Jornada o franja fija de presencia |
-| --- | --- |
-| General | **35 h semanales** de promedio anual. **1.533 h anuales**. |
-| Especial dedicación | **37,5 h semanales**, salvo aumento excepcional por servicio. |
-| Mañana | Lunes a viernes **9:00–14:00**. |
-| Mañana y tarde | Lunes a jueves **9:00–16:30**, con pausa de comida de al menos **30 min** no computables. Viernes **9:00–14:30**. |
-| Tarde | Lunes a viernes **15:00–20:00**. |
-| Pausa | **30 min** de trabajo efectivo, sin afectar al servicio. |
-| Verano | **16 de junio–15 de septiembre**. Posible intensiva de **6,5 h** continuadas, entre **8:00 y 15:00** en jornada de mañana. |
-| Ampliación por conciliación | **1 de junio–30 de septiembre** por descendientes, tutelados o acogidos de hasta **12 años** o personas con discapacidad de al menos **33 %**, con los requisitos de convivencia y dependencia aplicables. |
+En la AGE, la Resolución de 14 de abril de 2026 fija la jornada general en **35 horas semanales** de promedio anual (**1.533** al año) y la especial dedicación en **37,5 horas**, con las especialidades de su ámbito. Prevé una pausa computable de **30 minutos** y jornada intensiva de verano, con carácter general entre el **16 de junio y el 15 de septiembre**.
 
 #### 2.5.2. Vacaciones y asuntos particulares en la AGE
 
-| Servicios prestados | Vacaciones anuales |
-| --- | --- |
-| Menos de 15 años | **22 días hábiles** |
-| 15 años | **23 días hábiles** |
-| 20 años | **24 días hábiles** |
-| 25 años | **25 días hábiles** |
-| 30 años o más | **26 días hábiles** |
-
-- **Vacaciones.** Con autorización, hasta el **31 de enero** siguiente. Bloques mínimos de **5 días hábiles** consecutivos y hasta **5** días sueltos. Por regla general, la mitad o más entre el **16 de junio y el 15 de septiembre**. Los días adicionales se disfrutan desde el día siguiente a cumplir la antigüedad.
-- **Asuntos particulares.** **+2 días** al sexto trienio y **+1** por trienio desde el octavo. Hasta el **31 de enero** siguiente si el servicio impidió disfrutarlos. Acumulables solo a días sueltos de vacaciones cuando el servicio lo permita (Resolución de 14 de abril de 2026, apdo. 9).
-- **Bases.** Las DA 13.ª y 14.ª permiten días adicionales por trienios y hasta **4 días** extra de vacaciones por antigüedad.
+La AGE concede **23, 24, 25 y 26 días hábiles** de vacaciones al cumplir **15, 20, 25 y 30 años** de servicios, respectivamente. A los seis días de asuntos particulares del EBEP se añaden **2** al sexto trienio y **1** por cada trienio desde el octavo (Resolución de 14 de abril de 2026).
 
 ### 2.6. Permisos de los funcionarios (art. 48)
 
-| Causa | Requisito y duración |
+| Permiso | Regla |
 | --- | --- |
-| Accidente o enfermedad grave, hospitalización o intervención ambulatoria con reposo | **5 días hábiles**: cónyuge, pareja de hecho, primer grado o conviviente con cuidado efectivo. **4 días hábiles**: segundo grado. |
-| Duelo (48.a bis) | **10 días hábiles**: cónyuge, pareja de hecho o primer grado por consanguinidad, con independencia de la localidad. Primer grado por afinidad o segundo por consanguinidad o afinidad: **3** en la misma localidad y **5** en distinta. |
-| Traslado de domicilio sin cambio de residencia | **1 día**. |
-| Funciones sindicales o de representación | Según la normativa aplicable. |
-| Exámenes finales y pruebas definitivas de aptitud | Días de celebración. |
-| Exámenes prenatales, preparación al parto y trámites preceptivos de adopción, guarda o acogimiento | Tiempo indispensable dentro de la jornada. |
-| Lactancia de menor de **12 meses** | **1 h** de ausencia divisible o reducción equivalente. Derecho individual e intransferible. Acumulación retribuida tras agotar los dos primeros tramos del art. 49.1.a–b, incluidas las ampliaciones. Incremento proporcional en supuestos múltiples. |
-| Prematuridad u hospitalización tras el parto | Hasta **2 h diarias** de ausencia retribuida. Reducción adicional de hasta **2 h** con rebaja proporcional. |
-| Guarda legal o cuidado directo | Reducción con disminución retributiva. Menor de **12 años**, mayor con especial dedicación o persona con discapacidad sin actividad retribuida. Incluye cónyuge, pareja de hecho o familiares hasta **2.º grado** por consanguinidad o afinidad, también consanguíneos de la pareja, cuando carezcan de autonomía y actividad retribuida o requieran cuidados paliativos. |
-| Enfermedad muy grave de familiar de primer grado | Hasta **50 %** de reducción retribuida durante un máximo de **1 mes**. |
-| Deber inexcusable o de conciliación | Tiempo indispensable. |
-| Asuntos particulares | **6 días al año**, más los adicionales que procedan. |
+| Enfermedad o accidente graves, hospitalización o intervención sin ingreso con reposo | **5 días hábiles** para cónyuge, pareja de hecho, primer grado o conviviente que requiera cuidado efectivo. **4 días hábiles** para segundo grado. |
+| Fallecimiento | **10 días hábiles** para cónyuge, pareja de hecho o primer grado por consanguinidad. Primer grado por afinidad o segundo grado: **3** en la misma localidad y **5** en distinta. Inicio dentro de las **4 semanas** posteriores. Puede ser discontinuo si lo permite el servicio. |
+| Lactancia | Menor de **12 meses**. **1 hora** divisible o reducción equivalente. Derecho individual e intransferible. Acumulable en jornadas completas tras los dos primeros tramos del art. 49.1.a–b y sus ampliaciones. |
+| Prematuridad u hospitalización tras el parto | Hasta **2 horas** de ausencia retribuida y hasta otras **2** de reducción proporcional. |
+| Guarda legal o cuidado | Reducción de jornada con merma retributiva en los casos del art. 48.h, incluido el cuidado directo de un menor de **12 años**. |
+| Enfermedad muy grave de familiar de primer grado | Reducción retribuida de hasta **50 %** durante **1 mes** como máximo. |
+| Traslado sin cambio de residencia | **1 día**. |
+| Asuntos particulares | **6 días** al año. |
 | Matrimonio o pareja de hecho registrada o formalizada en documento público | **15 días**. |
-| Preparación de donación de órganos o tejidos | Tiempo indispensable si debe realizarse en jornada. |
-| Ayuda para morir (48.n) | **El día** de la prestación para la persona funcionaria designada por quien la recibe. |
 
-**Duelo.** Inicio dentro de las **4 semanas** siguientes al fallecimiento. Posible disfrute discontinuo si lo permite el servicio y se inicia dentro de ese plazo.
+El art. 48 prevé también permisos para exámenes, funciones sindicales, deber inexcusable, conciliación, trámites prenatales o de adopción, donación de órganos o tejidos y el día de la prestación de ayuda para morir en el supuesto del art. 48.n.
 
 ### 2.7. Permisos de conciliación y protección (art. 49)
 
-Nacimiento, adopción, guarda con fines de adopción o acogimiento (arts. 49.1.a–b y 49.2). Duración **por titular**. Si fallece un titular, el otro puede usar el permiso restante o completo si aún no empezó.
+| Tramo por titular (art. 49.1.a–b) | General | Monoparental |
+| --- | ---: | ---: |
+| Inmediato, obligatorio y a jornada completa | **6 semanas** | **6 semanas** |
+| Flexible hasta los 12 meses | **11 semanas** | **22 semanas** |
+| Cuidado hasta los 8 años | **3 semanas** | **6 semanas** |
+| Total en la redacción del RDL 42/2026 | **20 semanas** | **34 semanas** |
 
-| Tramo | General: **20 semanas** | Monoparental: **34 semanas** |
-| --- | --- | --- |
-| Obligatorio: inmediato y a jornada completa | **6 semanas** | **6 semanas** |
-| Flexible por semanas: hasta **12 meses** desde el nacimiento, resolución de adopción o decisión de guarda o acogimiento | **11 semanas** | **22 semanas** |
-| Cuidado por semanas: hasta los **8 años** | **3 semanas** | **6 semanas** |
+Nacimiento, adopción, guarda con fines de adopción o acogimiento. Los tramos flexibles se disfrutan por semanas completas y, si son interrumpidos, requieren **15 días** de preaviso. La semana adicional del RDL 42/2026, dos en monoparentalidad, corresponde a hechos desde el **26 de noviembre de 2026** y se puede solicitar desde el **1 de marzo de 2027**. Las dos semanas hasta los ocho años del RDL 9/2025, cuatro en monoparentalidad, se pueden solicitar desde el **1 de enero de 2026** para hechos desde el **2 de agosto de 2024**.
 
-- **Tramos flexibles.** Posible jornada parcial si lo permite el servicio. Disfrute interrumpido en semanas completas, con **15 días** de preaviso por período.
-- **Ampliaciones.** Prematuridad u hospitalización neonatal: días de ingreso, hasta **13 semanas**. Discapacidad del menor o cada hijo desde el segundo en supuestos múltiples: **2 semanas** más, una por titular o ambas si solo hay uno.
-- **Fallecimiento del menor.** Se mantiene el permiso salvo reincorporación solicitada después de las **6 semanas** obligatorias.
-- **Desplazamiento internacional.** Hasta **2 meses** con retribuciones básicas. El permiso principal puede anticiparse hasta **4 semanas** en los términos del art. 49.1.b.
-- **Efectos.** Cómputo como servicio efectivo y reincorporación en condiciones al menos equivalentes (art. 49.2).
-- **RDL 42/2026.** La **semana adicional**, o **2** en monoparentalidad, se aplica a hechos desde **26 de noviembre de 2026**. Solicitud desde **1 de marzo de 2027**, sin nuevo reconocimiento.
-- **RDL 9/2025.** Las **2 semanas** de cuidado hasta los **8 años**, o **4** en monoparentalidad, pueden pedirse desde **1 de enero de 2026** para hechos desde **2 de agosto de 2024**.
-
-| Otro permiso | Régimen |
-| --- | --- |
-| Violencia de género o sexual | Ausencias justificadas por servicios sociales o sanitarios. Reducción con disminución proporcional o reordenación. Retribución íntegra si la reducción es de **1/3 o menos**. |
-| Hijo con cáncer u otra enfermedad grave | Reducción de al menos **1/2** con retribución íntegra si trabajan ambos titulares o hay progenitor único y se acredita cuidado directo, continuo y permanente. Hasta **23 años** en los términos legales, o **26** con discapacidad de al menos **65 %** acreditada antes de los 23. |
-| Víctimas del terrorismo y familiares directos | Reducción con disminución retributiva o reordenación mientras sea necesaria para protección y asistencia. |
-| Permiso parental (49.1.c) | Hasta **8 semanas** continuas o discontinuas y **sin retribución**. Hijo o menor acogido por más de **1 año**, hasta cumplir **8 años**. Individual e intransferible. Semanas completas y preaviso de **15 días**. Jornada parcial según servicio y desarrollo reglamentario. |
+El <u>permiso parental</u> es individual, intransferible y no retribuido. Dura hasta **8 semanas** y se puede disfrutar hasta que el menor cumpla **8 años**, con preaviso de **15 días**. El art. 49 también regula los permisos por violencia de género o sexual, cuidado por cáncer u otra enfermedad grave y víctimas del terrorismo. Por violencia de género o sexual se mantiene la retribución íntegra si la reducción es de **un tercio o menos**. El cuidado por cáncer u otra enfermedad grave permite reducir al menos **la mitad** de la jornada con retribución íntegra, hasta los **23 años** o **26** con discapacidad de al menos el **65 %**, si se cumplen los requisitos legales.
 
 ### 2.8. Deberes y código de conducta (arts. 52–54)
 
-**Deber general (art. 52).** Diligencia al servicio de los intereses generales. El código orienta el régimen disciplinario.
-
-| Principios éticos (art. 53) | Principios de conducta (art. 54) |
-| --- | --- |
-| Constitución, derechos fundamentales y libertades públicas. | Trato atento y respetuoso. |
-| Objetividad, imparcialidad, neutralidad, lealtad y buena fe. | Diligencia y cumplimiento de jornada y horario. |
-| Abstención y prevención de conflictos de intereses. | Obediencia salvo infracción manifiesta, que se comunica a inspección. |
-| Rechazo de trato de favor y de obligaciones económicas incompatibles. | Información y facilitación de derechos de la ciudadanía. |
-| Eficacia, economía y eficiencia. Ausencia de influencias injustificadas. | Austeridad y uso de bienes públicos para su fin. |
-| Resolución diligente y cumplimiento de plazos. | Rechazo de regalos o ventajas ajenos a la cortesía habitual. |
-| Secreto de materias clasificadas y discreción. | Custodia documental, formación, seguridad y salud, propuestas de mejora y atención en lengua oficial solicitada. |
+Los arts. 52–54 exigen diligencia, objetividad, imparcialidad, integridad, sigilo y servicio al interés general. Se obedece a los superiores salvo infracción manifiesta del ordenamiento, que se comunica de inmediato a los órganos de inspección. Se rechazan regalos que excedan los usos de cortesía y se custodian los recursos y documentos públicos.
 
 ## 3. Ordenación, provisión de puestos y movilidad
 
@@ -320,44 +199,25 @@ El <u>ingreso</u> da acceso a un cuerpo o escala. La <u>provisión</u> asigna un
 
 #### 3.2.1. Concurso en la AGE (RD 364/1995, arts. 39–50)
 
-| Elemento | Régimen |
-| --- | --- |
-| Méritos | Adecuación al puesto, grado, trabajo desarrollado, formación y antigüedad, entre otros. |
-| Concurso específico | Posibles **2 fases**: méritos generales y específicos. Memoria o entrevista si se prevén. |
-| Solicitudes | **15 días hábiles** desde el día siguiente a la publicación. |
-| Permanencia | **2 años** en destino definitivo para concursar, salvo excepciones. |
-| Resolución | **2 meses** desde el día siguiente al cierre de solicitudes, salvo que la convocatoria disponga otro plazo. |
-| Toma de posesión | **3 días hábiles** sin cambio de residencia. **1 mes** con cambio o reingreso. |
-| Cese anterior | **3 días hábiles** desde publicación de resolución, salvo aplazamiento. |
-| Destino | Irrenunciable salvo otro destino por convocatoria pública antes de vencer el plazo posesorio. |
-
-**Remoción (50).** Expediente contradictorio por cambio del contenido del puesto en la RPT o falta de capacidad manifestada en rendimiento insuficiente que no constituya inhibición.
+En los concursos de la AGE, el plazo de solicitud es de **15 días hábiles** desde el día siguiente a la publicación. Salvo excepción, hay que permanecer **2 años** en el destino definitivo antes de concursar. El plazo ordinario de resolución es de **2 meses** desde que termina el de solicitudes. La toma de posesión se realiza en **3 días hábiles** si no hay cambio de residencia ni reingreso, y en **1 mes** en caso contrario. La remoción exige expediente contradictorio (art. 50 RD 364/1995).
 
 #### 3.2.2. Libre designación en la AGE (RD 364/1995, arts. 51–58)
 
-| Elemento | Régimen |
-| --- | --- |
-| Puestos | Los de especial responsabilidad y confianza que indique la RPT, incluidas las subdirecciones generales. |
-| Solicitudes | **15 días hábiles** desde la publicación. |
-| Nombramiento | Hasta **1 mes** desde el cierre de solicitudes, prorrogable otro. |
-| Informes | Del titular del centro, organismo o unidad y los demás exigidos. |
-| Toma de posesión | Plazos del concurso (art. 48). |
-| Cese | Discrecional, con adscripción provisional a puesto del cuerpo o escala. |
+El cese es discrecional. En la AGE, el art. 58.2 RD 364/1995 prevé adscripción provisional en el mismo municipio a un puesto del cuerpo o escala, como máximo **2 niveles** inferior al grado personal.
+
+Si el puesto se obtuvo en otra Administración, esta dispone de **1 mes** desde el día siguiente al cese para readscribir o comunicar que no lo hará. Ante esa comunicación o el vencimiento sin adscripción, la persona funcionaria tiene **1 mes** para pedir el reingreso en origen. Si deja pasar el plazo, procede la excedencia voluntaria por interés particular de oficio (art. 84.3 EBEP).
 
 ### 3.3. Otras formas de provisión y movilidad
 
-| Figura | Característica |
+| Figura | Efecto |
 | --- | --- |
-| Redistribución (art. 59 RD 364/1995) | Necesidades del servicio. Destino definitivo con misma naturaleza, nivel, complemento específico, forma de provisión y municipio. |
-| Reasignación (60) | Nuevo puesto por supresión del anterior en un plan de empleo. |
-| Adscripción provisional (63) | Remoción o cese, supresión del puesto o reingreso sin reserva. |
-| Comisión de servicios (64) | Vacante de urgente e inaplazable cobertura. Voluntaria o forzosa. **1 año**, prorrogable otro si sigue sin cubrirse. Reserva del puesto de origen. |
-| Atribución temporal de funciones (66) | Funciones especiales ajenas a puestos de RPT o incremento temporal de actividad. |
-| Necesidades del servicio (81 EBEP) | Traslado motivado que respeta retribuciones y condiciones esenciales. Indemnización cuando proceda. |
-| Violencia de género o sexual y terrorismo (82 EBEP) | Derecho a traslado a puesto del mismo cuerpo, escala o categoría y características análogas, según la ley. |
-| Movilidad interadministrativa (84) | Destinos en otras Administraciones mediante acuerdos u otros instrumentos. |
+| Redistribución (art. 59 RD 364/1995) | Destino definitivo con misma naturaleza, nivel, complemento, provisión y municipio. |
+| Reasignación (art. 60) | Nuevo puesto por supresión del anterior en un plan de empleo. |
+| Adscripción provisional (art. 63) | Remoción, cese, supresión o reingreso sin reserva. |
+| Comisión de servicios (art. 64) | Vacante urgente, **1 año** prorrogable otro, con reserva de origen. |
+| Atribución temporal (art. 66) | Funciones especiales o incremento temporal de actividad. |
 
-**Personal laboral (83).** Convenio colectivo y, en su defecto, sistema de provisión y movilidad del personal funcionario de carrera.
+El EBEP distingue movilidad por necesidades del servicio (81), violencia de género o sexual y terrorismo (82) y movilidad voluntaria entre Administraciones (84).
 
 #### 3.3.1. Comisión de servicios en la AGE
 
@@ -371,16 +231,7 @@ El <u>ingreso</u> da acceso a un cuerpo o escala. La <u>provisión</u> asigna un
 
 #### 3.3.2. Fases de reasignación de efectivos (art. 60 RD 364/1995 y arts. 12–13 RD 365/1995)
 
-| Fase | Duración máxima | Ámbito y retribuciones |
-| --- | --- | --- |
-| Primera | **6 meses** desde supresión | Mismo departamento u organismos adscritos. Retribuciones del puesto anterior. |
-| Segunda | **3 meses** tras la primera | Otros departamentos. Retribuciones del puesto anterior. |
-| Expectativa de destino | **1 año** | Puesto similar. Básicas, complemento de destino del grado o, en su caso, del puesto anterior, y **50 %** del específico anterior. |
-| Excedencia forzosa | Mientras subsista la causa | Básicas y prestaciones familiares por hijo a cargo, en su caso. |
-
-- **Fases primera y segunda.** Reasignación obligatoria en el mismo municipio y voluntaria en otro.
-- **Expectativa de destino.** Aceptar puestos similares en la provincia, concursar cuando se notifique y asistir a cursos. Vencimiento o incumplimiento: excedencia forzosa.
-- **Excedencia forzosa.** El incumplimiento de obligaciones da lugar a excedencia voluntaria por interés particular.
+La <u>reasignación de efectivos</u> permite destinar a otro puesto a quien ha visto suprimido el suyo en un plan de empleo. El art. 60 del RD 364/1995 distingue la reasignación en el propio departamento, la realizada en otros departamentos y la adscripción posterior. Sin destino en las dos primeras fases, procede la expectativa de destino.
 
 ## 4. Promoción interna y carrera profesional
 
@@ -439,18 +290,7 @@ Intervalos de puestos hasta el desarrollo reglamentario (DT 6.ª RDL 6/2023).
 
 ### 4.5. Desarrollo de la carrera horizontal en la Administración del Estado (art. 122 RDL 6/2023)
 
-| Elemento | Régimen |
-| --- | --- |
-| Carácter | Voluntario. |
-| Estructura | **4 tramos** por grupo o subgrupo. |
-| Permanencia mínima | **5 años** de servicios efectivos para el primero y **6** para cada tramo siguiente. |
-| Méritos | Trayectoria y desempeño, formación y competencias, gestión del conocimiento, docencia e investigación cuando proceda. |
-| Procedimiento | Convocatoria anual a solicitud, con acreditación objetiva según desarrollo reglamentario. |
-| Efectos económicos | Desde el **1 de enero** siguiente al año del reconocimiento. Igual complemento con el mismo grupo o subgrupo y tramo. |
-
-- **Cómputo.** Incluye servicios especiales y las excedencias por cuidado, violencia de género o terrorismo.
-- **Promoción interna.** Se mantienen los tramos consolidados. La fracción de tiempo pendiente pasa al nuevo grupo (art. 122.4).
-- **Implantación.** Sujeta al desarrollo normativo correspondiente.
+El art. 122 del RDL 6/2023 establece una carrera horizontal voluntaria con **4 tramos** por grupo o subgrupo. Se exigen **5 años** para el primero y **6** para cada tramo siguiente. Se valoran trayectoria, desempeño y formación, entre otros méritos. Los efectos económicos se producen el **1 de enero** siguiente al año del reconocimiento. La promoción interna conserva los tramos consolidados y permite computar la fracción de tiempo pendiente conforme al art. 122.4.
 
 ## 5. Situaciones administrativas
 
@@ -498,14 +338,7 @@ Las leyes de función pública pueden añadir situaciones (art. 85.2). **Persona
 
 #### 5.4.1. Situaciones adicionales y especialidades de la AGE (RD 365/1995)
 
-| Situación | Régimen específico |
-| --- | --- |
-| Excedencia por prestación de servicios en el sector público (15) | Otro puesto como funcionario de carrera o laboral fijo, sin otra situación aplicable ni compatibilidad autorizada. |
-| Interés particular (16) | Mínimo **2 años** continuados. |
-| Agrupación familiar (17) | Mínimo **2 años** y máximo **15**. |
-| Excedencia incentivada (18) | **5 años** y compensación en los términos reglamentarios. Vinculada a reasignación. |
-| Expectativa de destino (12) | Puede seguir a la supresión del puesto. Equivale al servicio activo a los restantes efectos, incluidas incompatibilidades. |
-| Excedencia forzosa (13) | Desde expectativa de destino (3.3.2) o si el suspenso firme sin reserva solicita reingreso y no se concede en **6 meses** desde el fin de su responsabilidad. Obligación de concursar y aceptar el reingreso obligatorio. |
+El RD 365/1995 regula para la AGE la excedencia por prestación de servicios en el sector público, la expectativa de destino y la excedencia forzosa. La expectativa de destino dura como máximo **1 año**. Su vencimiento o el incumplimiento de obligaciones da paso a la excedencia forzosa. La excedencia por interés particular exige una permanencia mínima de **2 años** y la de agrupación familiar va de **2 a 15 años**.
 
 ### 5.5. Suspensión de funciones (arts. 90 y 98)
 
@@ -535,52 +368,15 @@ Las leyes de función pública pueden añadir situaciones (art. 85.2). **Persona
 
 ### 6.2. Compatibilidad con actividades públicas (arts. 3–10)
 
-| Supuesto | Condición |
-| --- | --- |
-| Segundo puesto público | **Autorización previa y expresa**. Supuestos legales, especialmente docencia y sanidad, o interés público declarado por Consejo de Ministros u órgano autonómico. |
-| Profesor universitario asociado | Hasta tiempo parcial. |
-| Investigación o asesoramiento científico-técnico | Excepcional y no permanente (art. 6). |
-| Cargos electivos autonómicos o locales | Según art. 5, con límites de dedicación y retribución. |
-| Consejos de administración de entidades públicas | Dietas o indemnizaciones de asistencia. Máximo ordinario de **2 consejos**, salvo autorización excepcional. |
-| Tope económico (7) | Ambas retribuciones deben respetar el tope de director general y el incremento máximo sobre el puesto principal, salvo acuerdo excepcional por interés público. |
-
-| Grupo de referencia (equivalencias actuales) | Incremento máximo sobre el puesto principal |
-| --- | --- |
-| A1 | **30 %** |
-| A2 | **35 %** |
-| C1 | **40 %** |
-| C2 | **45 %** |
-| Agrupaciones profesionales | **50 %** |
-
-Los porcentajes se refieren a los antiguos grupos A, B, C, D y E. La compatibilidad respeta las jornadas y horarios.
-
-- **Puestos incompatibles (10).** Opción durante el plazo posesorio. Sin opción expresa, se entiende elegido el nuevo y procede excedencia voluntaria en el anterior.
-- **Puestos compatibles (10).** Solicitud en los **10 primeros días** del plazo posesorio. Se prorroga el plazo hasta la resolución.
+El segundo puesto público requiere **autorización previa y expresa** en los supuestos legales o por interés público declarado (art. 3 Ley 53/1984). El puesto de profesor universitario asociado se desempeña a tiempo parcial (art. 4). El art. 7 fija los límites retributivos y el art. 10 regula la opción: ante puestos incompatibles se elige dentro del plazo posesorio. Si no se opta, se entiende elegido el nuevo. Para puestos compatibles se solicita la autorización en los **10 primeros días** del plazo posesorio, que queda prorrogado hasta la resolución.
 
 ### 6.3. Compatibilidad con actividades privadas (arts. 11–16)
 
-| Materia | Régimen |
-| --- | --- |
-| Reconocimiento | **Previo y expreso** para actividad profesional, laboral, mercantil o industrial. Se mantiene el horario público. |
-| Relación con el destino | Prohibidas actividades directamente relacionadas con las del departamento, organismo o entidad, salvo excepción legal. |
-| Asuntos concretos | Prohibición si interviene, intervino en los **2 últimos años** o debe intervenir por el puesto público. |
-| Empresas | Prohibidos cargos en sociedades directamente relacionadas con la actividad del departamento o en empresas del art. 12.1.c, como determinadas contratistas o concesionarias. En estas últimas se prohíbe una participación superior al **10 %**. |
-| Jornada privada | Si exige al menos **1/2** de la jornada ordinaria pública, solo puede autorizarse con puesto público a tiempo parcial en los términos legales. |
-| Factor de incompatibilidad | Prohibición en los supuestos del art. 16. Cabe reconocimiento para actividad privada si el específico o equivalente es de hasta **30 %** de la básica sin antigüedad, sujeto a las demás prohibiciones. |
-| Resolución y cambio de puesto (14) | Motivada en **2 meses** por el órgano competente. El reconocimiento se extingue al cambiar de puesto público. |
-
-Puestos directivos y demás supuestos de incompatibilidad en los términos del art. 16.
+Para ejercer actividades privadas se requiere **reconocimiento previo de compatibilidad**, sin modificar la jornada pública (art. 14 Ley 53/1984). Quedan prohibidas las actividades directamente relacionadas con el departamento y la intervención en asuntos de los que se ocupa, se ocupó en los últimos **2 años** o debe ocuparse en el puesto público (arts. 11–12). El art. 16 condiciona el reconocimiento al factor de incompatibilidad y al complemento específico. El reconocimiento queda sin efecto al cambiar de puesto público.
 
 ### 6.4. Actividades exceptuadas (art. 19)
 
-- Administración del patrimonio personal o familiar, con los límites del art. 12.
-- Seminarios, cursos o conferencias en centros oficiales de formación de funcionarios o profesorado. Sin habitualidad y hasta **75 h/año**. Preparación de aspirantes en los términos reglamentarios.
-- Tribunales calificadores de procesos selectivos.
-- Exámenes o evaluaciones docentes distintos de los habituales, según reglamento.
-- Cargos no remunerados en mutualidades o patronatos de funcionarios.
-- Creación literaria, artística, científica o técnica y publicaciones, fuera de una relación de empleo o de servicios.
-- Coloquios o programas de medios de comunicación, de forma ocasional.
-- Colaboración o asistencia ocasional a congresos, seminarios, conferencias o cursos profesionales.
+El art. 19 exceptúa la administración del patrimonio personal o familiar, con los límites del art. 12, la participación en tribunales selectivos, determinadas funciones docentes y la producción artística, científica o técnica ajena a una relación de empleo o servicios. Los cursos o conferencias en centros oficiales de formación están exceptuados cuando carecen de habitualidad y no exceden de **75 horas al año**. También se prevén colaboraciones ocasionales y cargos no remunerados en mutualidades o patronatos de funcionarios.
 
 ### 6.5. Incumplimiento
 
@@ -604,40 +400,11 @@ Puestos directivos y demás supuestos de incompatibilidad en los términos del a
 
 ### 7.2. Faltas disciplinarias (art. 95)
 
-**Muy graves:** EBEP y otras previstas por ley o convenio para laborales. **Graves:** ley o convenio, según infracción, daño y descrédito. **Leves:** leyes de función pública.
-
-| Letra del art. 95.2 | Falta muy grave |
-| --- | --- |
-| a | Incumplir el deber de respeto a la Constitución y los estatutos de autonomía en las funciones. |
-| b | Discriminación y acoso por causas protegidas. Acoso moral, sexual o por razón de sexo. |
-| c | Abandono del servicio o negativa voluntaria a asumir tareas. |
-| d | Acuerdos manifiestamente ilegales con perjuicio grave. |
-| e | Publicar o usar indebidamente información o documentos conocidos por el cargo. |
-| f | Custodia negligente de secretos oficiales que provoque divulgación indebida. |
-| g | Incumplimiento notorio de funciones esenciales. |
-| h | Usar facultades para influir en procesos electorales. |
-| i | Desobediencia abierta, salvo orden manifiestamente ilegal. |
-| j | Aprovechar el cargo para obtener beneficio indebido propio o ajeno. |
-| k | Obstaculizar libertades públicas o derechos sindicales. |
-| l | Coartar la huelga. |
-| m | Incumplir servicios esenciales en huelga. |
-| n | Incumplir incompatibilidades si genera una situación incompatible. |
-| ñ | Incomparecencia injustificada ante comisiones de investigación de Cortes o asambleas autonómicas. |
-| o | Acoso laboral. |
-| p | Otras muy graves por ley o convenio para laborales. |
+Las faltas <u>muy graves</u> se tipifican en el art. 95.2 y en otras leyes o convenios colectivos para el personal laboral. Entre ellas están la discriminación y el acoso, el abandono del servicio, los acuerdos manifiestamente ilegales con perjuicio grave, el uso indebido de información, la desobediencia abierta salvo orden manifiestamente ilegal y el incumplimiento de incompatibilidades que origine una situación incompatible. Las faltas graves se establecen por ley o convenio y las leves se determinan en las leyes de función pública.
 
 #### 7.2.1. Faltas graves y leves en la AGE (arts. 7–8 RD 33/1986)
 
-| Materia | Faltas graves |
-| --- | --- |
-| Jerarquía | Desobediencia no muy grave, abuso de autoridad o tolerancia de faltas graves o muy graves de subordinados. |
-| Legalidad | Delito doloso relacionado con el servicio o perjudicial, incumplimiento de abstención o informes o acuerdos manifiestamente ilegales perjudiciales que no sean muy graves. |
-| Sigilo e incompatibilidad | Vulnerar el sigilo con perjuicio o provecho. Incumplir plazos u otras reglas de incompatibilidades sin situación incompatible. |
-| Funcionamiento | Rendimiento insuficiente que afecte al servicio, perturbación grave o daños graves a locales, material o documentos. |
-| Relaciones | Grave desconsideración con superiores, compañeros, subordinados o administrados. Atentado grave a la dignidad de los funcionarios o la Administración. |
-| Jornada y asistencia | Al menos **10 h injustificadas en un mes**. **Tercera ausencia** en **3 meses** si las dos anteriores se sancionaron como leves. Evasión del control horario. |
-
-**Leves.** Incumplimiento horario no grave, **1 día** de ausencia injustificada, incorrección, descuido o negligencia e incumplimientos de deberes de menor gravedad.
+El RD 33/1986 incluye como faltas graves el abuso de autoridad, la perturbación grave del servicio y al menos **10 horas** de incumplimiento injustificado de la jornada en un mes. Son leves la falta injustificada de asistencia de **un día**, el incumplimiento horario que carezca de gravedad y la incorrección o negligencia en los términos del art. 8.
 
 ### 7.3. Sanciones (art. 96)
 
@@ -671,29 +438,13 @@ Puestos directivos y demás supuestos de incompatibilidad en los términos del a
 
 #### 7.5.1. Fases y plazos en la AGE (RD 33/1986)
 
-| Fase | Actuación o plazo |
-| --- | --- |
-| Incoación | De oficio. Instructor y, cuando proceda, secretario. |
-| Pliego de cargos (35) | Hasta **1 mes** desde incoación, ampliable justificadamente. |
-| Contestación (36) | **10 días** para alegar, aportar documentos y proponer pruebas. |
-| Pruebas (37) | **1 mes**. |
-| Propuesta y audiencia | Propuesta motivada y audiencia al interesado. |
-| Resolución (45) | Órgano distinto del instructor. **10 días**, salvo separación del servicio. Motivación y notificación. |
-
-**Plazo total en la AGE.** **12 meses** para resolver y notificar el procedimiento ordinario (DA 29.ª Ley 14/2000).
+En la AGE, el RD 33/1986 prevé incoación de oficio y nombramiento de instructor. El pliego de cargos se formula en **1 mes**, ampliable por causa justificada. La contestación dispone de **10 días** y la prueba de **1 mes**. Sigue la propuesta, la audiencia y la resolución por el órgano competente. El plazo total ordinario de resolución y notificación es de **12 meses** (DA 29.ª de la Ley 14/2000).
 
 ## 8. Transparencia, acceso a la información pública y buen gobierno
 
 ### 8.1. Estructura de la Ley 19/2013
 
-| División | Materia | Artículos |
-| --- | --- | --- |
-| Título preliminar | Objeto | 1 |
-| Título I, capítulo I | Ámbito subjetivo | 2–4 |
-| Título I, capítulo II | Publicidad activa | 5–11, incluido 6 bis |
-| Título I, capítulo III | Derecho de acceso a la información pública | 12–24 |
-| Título II | Buen gobierno | 25–32 |
-| Título III | Consejo de Transparencia y Buen Gobierno | 33–40 |
+El título I de la Ley 19/2013 regula los sujetos obligados, la publicidad activa (arts. 5–11) y el acceso previa solicitud (arts. 12–24). El título II regula el buen gobierno y el III, el Consejo de Transparencia y Buen Gobierno (CTBG).
 
 ### 8.2. Ámbito subjetivo (arts. 2–4)
 
@@ -710,24 +461,7 @@ Puestos directivos y demás supuestos de incompatibilidad en los términos del a
 
 ### 8.3. Publicidad activa (arts. 5–11)
 
-La <u>publicidad activa</u> es la publicación periódica de información relevante sin solicitud previa. Se difunde en sedes electrónicas o páginas web. Debe ser clara, estructurada, comprensible, accesible y gratuita, y preferiblemente reutilizable. Se aplican los límites de acceso y de protección de datos.
-
-| Categoría | Información |
-| --- | --- |
-| Institucional y organizativa (6) | Funciones, normativa, estructura y organigrama con responsables, perfil y trayectoria profesional. |
-| Planificación (6) | Planes y programas anuales y plurianuales, objetivos, actividades, medios, tiempos y evaluación periódica. |
-| Protección de datos (6 bis) | Inventario de actividades de tratamiento de los sujetos obligados por la legislación de protección de datos. |
-| Relevancia jurídica (7) | Directrices, instrucciones, acuerdos, circulares, respuestas interpretativas; anteproyectos, proyectos normativos, memorias e informes y documentos sometidos a información pública. |
-| Contratos (8) | Objeto, duración, importes, procedimiento, publicidad, licitadores, adjudicatario, modificaciones, desistimientos y renuncias. Contratos menores: publicación trimestral posible. |
-| Convenios y encomiendas (8) | Partes, objeto, plazo, modificaciones, obligaciones económicas y demás información exigida. |
-| Subvenciones (8) | Importe, objetivo y beneficiarios. |
-| Presupuestos y cuentas (8) | Principales partidas, ejecución, estabilidad, cuentas anuales, auditorías y fiscalización. |
-| Altos cargos (8) | Retribuciones anuales, indemnizaciones por abandono de cargo y resoluciones de compatibilidad o autorización de actividad posterior al cese. |
-| Otros (8) | Declaraciones de bienes y actividades de representantes locales en términos legales, estadísticas de servicios y bienes inmuebles de titularidad o con derecho real de las Administraciones. |
-
-El Consejo de Transparencia y Buen Gobierno (CTBG) puede dictar resoluciones con medidas para poner fin al incumplimiento de publicidad activa en el ámbito estatal (art. 9). El incumplimiento reiterado de la publicidad activa constituye infracción grave a efectos disciplinarios.
-
-El Portal de la Transparencia de la AGE facilita el acceso a la información y a la solicitada con mayor frecuencia. Se rige por accesibilidad, interoperabilidad y reutilización (arts. 10–11).
+La <u>publicidad activa</u> obliga a difundir información de oficio, periódicamente y en formato accesible. Las categorías principales son información institucional, organizativa y de planificación (art. 6), de relevancia jurídica (art. 7) y económica, presupuestaria y estadística (art. 8). El inventario de tratamientos se publica en los términos del art. 6 bis. Los contratos menores pueden publicarse **trimestralmente**. El Portal de la Transparencia se rige por **accesibilidad, interoperabilidad y reutilización** (art. 11).
 
 ### 8.4. Derecho de acceso a la información pública (arts. 12–16)
 
@@ -781,205 +515,63 @@ La inadmisión impide examinar el fondo. La denegación aplica un límite materi
 
 ### 8.6. Reclamación y recurso (arts. 23–24)
 
-| Elemento | Régimen |
-| --- | --- |
-| Naturaleza | Reclamación potestativa y previa al recurso contencioso-administrativo, sustitutiva de recursos administrativos. |
-| Órgano | Consejo de Transparencia y Buen Gobierno o autoridad autonómica competente conforme a la DA 4.ª. |
-| Plazo de interposición (art. 24.2) | **1 mes** desde el día siguiente a la notificación de la resolución expresa. El artículo fija también un mes desde el día siguiente a la producción de efectos del silencio. |
-| Tramitación | Conforme a legislación de procedimiento; audiencia a terceros afectados cuando proceda. |
-| Resolución y notificación | Máximo **3 meses**; silencio desestimatorio. |
-| Publicación | Resoluciones publicadas electrónicamente previa disociación de datos personales, después de su notificación. |
-| Excepción | Frente a resoluciones de los sujetos del art. 2.1.f solo cabe recurso contencioso-administrativo. |
-| Recurso judicial | Frente a resolución expresa, plazo general de **2 meses** desde el día siguiente a la notificación o publicación (art. 46 Ley 29/1998). Por silencio desestimatorio no se aplica el plazo de seis meses del art. 46.1: el silencio no equivale a un acto presunto que ponga fin al procedimiento (STC 52/2014). |
-
-Según el criterio interpretativo 1/2016 del CTBG, puede presentarse la reclamación ante ese Consejo en cualquier momento a partir de la desestimación por silencio, mientras no se notifique una resolución expresa. Frente a la resolución expresa notificada se aplica el plazo de un mes.
-
-Los procedimientos específicos de acceso se rigen por su normativa propia y la Ley 19/2013 con carácter supletorio, conforme a su disposición adicional primera.
-
-**Procedimiento de acceso a la información pública**
-
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    A["Solicitud de acceso"] --> B["Tramitación<br/>· Concreción: 10 días<br/>· Terceros: 15 días<br/>· Suspensión del plazo<br/>   cuando proceda"]
-    B --> C["Resolución<br/>· 1 mes + posible 1 mes<br/>· Silencio desestimatorio"]
-    C --> E["Entrega, si procede<br/>Hasta 10 días"]
-    C --> Q["Impugnación<br/>Si existe disconformidad"]
-    Q --> F["Reclamación potestativa<br/>· Resolución expresa: 1 mes<br/>· Silencio: criterio CTBG"]
-    F --> G["Resolución o silencio<br/>Máximo 3 meses"]
-    G --> H["Recurso contencioso-<br/>administrativo"]
-    Q -->|Directo| H
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class A principal;
-    class C,Q categoria;
-    class B,E,F,G,H detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
-
-El <u>gobierno abierto</u> promueve la transparencia, la participación ciudadana, la colaboración y la integridad pública. España participa en la Alianza para el Gobierno Abierto desde 2011. El V Plan de Gobierno Abierto de España abarca 2025–2029.
+La reclamación ante el CTBG o el órgano autonómico competente es **potestativa** y previa al contencioso-administrativo (arts. 23–24 y DA 4.ª). El art. 24.2 fija **1 mes** desde el día siguiente a la notificación de la resolución expresa o a la producción de efectos del silencio. El plazo máximo para resolver y notificar es de **3 meses**, con silencio desestimatorio. Frente a resoluciones de los órganos del art. 2.1.f solo cabe recurso contencioso-administrativo. Los regímenes específicos de acceso se aplican con carácter preferente y la Ley 19/2013, supletoriamente (DA 1.ª).
 
 ## 9. Buen gobierno y Consejo de Transparencia y Buen Gobierno
 
 ### 9.1. Buen gobierno (arts. 25–26)
 
-El título II se aplica en el ámbito estatal a miembros del Gobierno, secretarios de Estado y restantes altos cargos de la AGE y del sector público estatal, así como a altos cargos o asimilados autonómicos y locales en los términos de su normativa.
-
-| Principios generales | Principios de actuación |
-| --- | --- |
-| Transparencia, eficacia, economía y eficiencia. | Dedicación al servicio público y abstención ante conflictos de intereses. |
-| Respeto a imparcialidad e igualdad de trato. | Reserva sobre información y comunicación de irregularidades. |
-| Diligencia, conducta digna y respeto a derechos fundamentales. | Ejercicio de potestades para su finalidad, sin abuso ni ventajas indebidas. |
-| Responsabilidad por decisiones y actuaciones. | No aceptar regalos o favores que excedan usos de cortesía; protección de recursos públicos y rendición de cuentas. |
+El título II se aplica a los miembros del Gobierno, secretarios de Estado y demás altos cargos estatales, y a los altos cargos autonómicos y locales en los términos de su normativa. El art. 26 exige transparencia, eficacia, economía, eficiencia, imparcialidad, dedicación al servicio y abstención en conflictos de intereses, entre otros principios.
 
 ### 9.2. Infracciones y sanciones (arts. 27–32)
 
-| Tipo de infracción | Regulación |
-| --- | --- |
-| Conflicto de intereses (27) | Incumplimientos de las normas de incompatibilidades y declaraciones; sanción según legislación específica. |
-| Gestión económico-presupuestaria (28) | Infracciones muy graves relativas a gestión de fondos, compromisos sin crédito, omisión de fiscalización, estabilidad presupuestaria, endeudamiento y demás supuestos tipificados. |
-| Disciplinarias (29) | Muy graves, graves y leves; entre otras, vulneración de Constitución, discriminación, acuerdos manifiestamente ilegales con perjuicio grave, abuso de autoridad e incorrección. |
+El buen gobierno distingue infracciones por conflicto de intereses (art. 27), económico-presupuestarias (art. 28) y disciplinarias (art. 29).
 
-| Gravedad | Sanciones (art. 30) | Prescripción de infracción y sanción (32) |
+| Gravedad | Sanciones principales (art. 30) | Prescripción de la infracción y la sanción (art. 32) |
 | --- | --- | --- |
-| Leve | Amonestación. | 1 año |
-| Grave | Declaración y publicación del incumplimiento o pérdida de indemnización de cese, según proceda. | 3 años |
-| Muy grave | Las previstas para graves; destitución si no se ha cesado y prohibición de nombramiento como alto cargo durante 5–10 años. | 5 años |
-
-Las infracciones económico-presupuestarias conllevan la restitución de cantidades indebidamente percibidas o satisfechas, cuando proceda, y la indemnización a la Hacienda Pública. El procedimiento se inicia de oficio; la competencia de incoación, instrucción y sanción depende de la categoría y Administración del alto cargo (art. 31). Las resoluciones son recurribles ante la jurisdicción contencioso-administrativa.
-
-Este régimen sancionador de altos cargos es distinto del régimen disciplinario de los empleados públicos del título VII del EBEP.
+| Leve | Amonestación. | **1 año** |
+| Grave | Declaración y publicación del incumplimiento o pérdida de indemnización por cese. | **3 años** |
+| Muy grave | Las de las graves, además de destitución si procede y prohibición de nuevo nombramiento de alto cargo entre **5 y 10 años**. | **5 años** |
 
 ### 9.3. Consejo de Transparencia y Buen Gobierno (arts. 33–40)
 
-El <u>Consejo de Transparencia y Buen Gobierno</u> es una autoridad administrativa independiente (AAI), con personalidad jurídica propia y autonomía funcional. Su estatuto se aprueba por el Real Decreto 615/2024.
+El CTBG es una **autoridad administrativa independiente**. Se integra por la Presidencia y la Comisión de Transparencia y Buen Gobierno. Forman la Comisión la Presidencia, un diputado, un senador y un representante de cada uno: Tribunal de Cuentas, Defensor del Pueblo, Agencia Española de Protección de Datos, Secretaría de Estado competente en función pública y Autoridad Independiente de Responsabilidad Fiscal.
 
-| Órgano | Composición |
-| --- | --- |
-| Presidencia | Preside también la Comisión. |
-| Comisión de Transparencia y Buen Gobierno | Presidencia, un diputado, un senador y un representante de cada uno: Tribunal de Cuentas, Defensor del Pueblo, Agencia Española de Protección de Datos, Secretaría de Estado competente en función pública y Autoridad Independiente de Responsabilidad Fiscal. Total: 8 integrantes. |
-
-Los miembros de la Comisión, salvo la presidencia, no tienen dedicación exclusiva ni remuneración por tal condición. Se convoca al menos anualmente a autoridades autonómicas de transparencia; puede convocarse representación local.
-
-| Presidencia (art. 37) | Régimen |
-| --- | --- |
-| Nombramiento | Real decreto, a propuesta del titular ministerial competente, entre personas de reconocido prestigio y competencia profesional. |
-| Control parlamentario | Comparecencia previa; refrendo por mayoría absoluta de la Comisión competente del Congreso dentro de 1 mes natural desde la comunicación. |
-| Mandato | 5 años, no renovable. |
-| Estatuto personal | Alto cargo con rango de subsecretario, dedicación exclusiva y sujeción a incompatibilidades de altos cargos (art. 12 RD 615/2024). |
-| Cese | Expiración, petición propia o separación por Gobierno tras procedimiento por incumplimiento grave, incapacidad permanente, incompatibilidad sobrevenida o condena por delito doloso. |
+La Presidencia se nombra por real decreto, previa comparecencia y refrendo de la comisión competente del Congreso por mayoría absoluta. El mandato es de **5 años no renovables** (arts. 36–37).
 
 #### 9.3.1. Distribución de funciones (art. 38 Ley 19/2013 y Estatuto)
 
-| Consejo (art. 38.1) | Presidencia (art. 38.2 y art. 13 del Estatuto) |
-| --- | --- |
-| Recomendaciones y asesoramiento; informes preceptivos de proyectos normativos estatales relacionados con la ley. | Criterios uniformes de interpretación; respuesta a consultas de órganos de acceso. |
-| Evaluación del cumplimiento; directrices y buenas prácticas. | Control de publicidad activa y resolución de reclamaciones de acceso. |
-| Formación, sensibilización y cooperación con organismos análogos. | Representación del Consejo, impulso de procedimientos sancionadores y aprobación del anteproyecto de presupuesto. |
-| Memoria anual de cumplimiento remitida a las Cortes Generales. | Comparecencia ante la comisión parlamentaria correspondiente (art. 40). |
+El Consejo asesora, evalúa y emite recomendaciones e informes preceptivos. Remite una memoria anual a las Cortes. La Presidencia resuelve las reclamaciones de acceso, controla la publicidad activa y adopta criterios uniformes en el ámbito de sus competencias (arts. 38–40).
 
 ## 10. Agenda 2030 y Objetivos de Desarrollo Sostenible
 
 ### 10.1. Naturaleza y características
 
-La <u>Agenda 2030 para el Desarrollo Sostenible</u> fue aprobada por la Asamblea General de las Naciones Unidas mediante la Resolución A/RES/70/1, de 25 de septiembre de 2015. Sus objetivos entraron en vigor el 1 de enero de 2016 y tienen horizonte general en 2030.
-
-| Elemento | Contenido |
-| --- | --- |
-| Objetivos | 17 Objetivos de Desarrollo Sostenible (ODS). |
-| Metas | 169 metas vinculadas a los objetivos. |
-| Alcance | Universal, aplicable a todos los países. |
-| Dimensiones | Económica, social y ambiental, integradas e indivisibles. |
-| Principio transversal | No dejar a nadie atrás, atendiendo prioritariamente a quienes se encuentran en mayor situación de vulnerabilidad. |
-| Naturaleza | Compromiso internacional de carácter político, no tratado internacional jurídicamente vinculante por sí mismo. |
-
-La Agenda sucede a los ocho Objetivos de Desarrollo del Milenio (ODM), cuyo horizonte era 2015.
+La Asamblea General de las Naciones Unidas aprobó la <u>Agenda 2030</u> el **25 de septiembre de 2015** mediante la Resolución A/RES/70/1. Incluye **17 objetivos y 169 metas**. Tiene alcance universal y reúne las dimensiones económica, social y ambiental. Su compromiso transversal es no dejar a nadie atrás.
 
 ### 10.2. Los cinco ámbitos de actuación
 
-| Ámbito (5 P) | Finalidad |
-| --- | --- |
-| Personas | Superar pobreza y hambre; garantizar dignidad, igualdad y bienestar. |
-| Planeta | Proteger recursos naturales, ecosistemas y clima. |
-| Prosperidad | Desarrollo económico, social y tecnológico compatible con el medio ambiente. |
-| Paz | Sociedades pacíficas, justas e inclusivas. |
-| Alianzas | Movilizar recursos y cooperación para ejecutar la Agenda. |
+Los cinco ámbitos de actuación son **personas, planeta, prosperidad, paz y alianzas**.
 
 ### 10.3. Los 17 Objetivos de Desarrollo Sostenible
 
-| N.º | Objetivo | Alcance | Metas |
-| ---: | --- | --- | ---: |
-| 1 | Fin de la pobreza | Eliminar la pobreza y reforzar la protección social. | 7 |
-| 2 | Hambre cero | Seguridad alimentaria, nutrición y agricultura sostenible. | 8 |
-| 3 | Salud y bienestar | Vida saludable y bienestar para todas las edades. | 13 |
-| 4 | Educación de calidad | Educación inclusiva, equitativa y aprendizaje permanente. | 10 |
-| 5 | Igualdad de género | Igualdad y empoderamiento de mujeres y niñas. | 9 |
-| 6 | Agua limpia y saneamiento | Acceso al agua y gestión sostenible del saneamiento. | 8 |
-| 7 | Energía asequible y no contaminante | Acceso a energía fiable, moderna y sostenible. | 5 |
-| 8 | Trabajo decente y crecimiento económico | Empleo productivo, derechos laborales y crecimiento inclusivo. | 12 |
-| 9 | Industria, innovación e infraestructura | Infraestructuras resilientes, industrialización sostenible e innovación. | 8 |
-| 10 | Reducción de las desigualdades | Reducir desigualdades dentro de los países y entre ellos. | 10 |
-| 11 | Ciudades y comunidades sostenibles | Asentamientos inclusivos, seguros, resilientes y sostenibles. | 10 |
-| 12 | Producción y consumo responsables | Uso eficiente de recursos y reducción de residuos. | 11 |
-| 13 | Acción por el clima | Mitigación, adaptación y respuesta al cambio climático. | 5 |
-| 14 | Vida submarina | Conservación y uso sostenible de océanos y recursos marinos. | 10 |
-| 15 | Vida de ecosistemas terrestres | Bosques, suelos, biodiversidad y lucha contra desertificación. | 12 |
-| 16 | Paz, justicia e instituciones sólidas | Acceso a justicia, instituciones eficaces, responsables e inclusivas. | 12 |
-| 17 | Alianzas para lograr los objetivos | Financiación, tecnología, capacidades, comercio y cooperación internacional. | 19 |
+| ODS | Denominación | ODS | Denominación |
+| --- | --- | --- | --- |
+| 1 | Fin de la pobreza | 10 | Reducción de las desigualdades |
+| 2 | Hambre cero | 11 | Ciudades y comunidades sostenibles |
+| 3 | Salud y bienestar | 12 | Producción y consumo responsables |
+| 4 | Educación de calidad | 13 | Acción por el clima |
+| 5 | Igualdad de género | 14 | Vida submarina |
+| 6 | Agua limpia y saneamiento | 15 | Vida de ecosistemas terrestres |
+| 7 | Energía asequible y no contaminante | 16 | Paz, justicia e instituciones sólidas |
+| 8 | Trabajo decente y crecimiento económico | 17 | Alianzas para lograr los objetivos |
+| 9 | Industria, innovación e infraestructura | | |
+
+El ODS 17 incluye el fortalecimiento de los medios de implementación y la alianza mundial para el desarrollo sostenible.
 
 ### 10.4. Seguimiento y aplicación
 
-| Instrumento | Función |
-| --- | --- |
-| Indicadores mundiales | Marco de indicadores aprobado por la Asamblea General en la Resolución 71/313; revisado periódicamente y complementado por indicadores nacionales. |
-| Financiación | Agenda de Acción de Addis Abeba de 2015, parte integrante de la Agenda 2030: financiación, recursos internos, cooperación, inversión y otros medios de implementación. |
-| Foro Político de Alto Nivel sobre Desarrollo Sostenible | Plataforma central de seguimiento y examen internacional. |
-| Exámenes nacionales voluntarios | Presentación de avances, dificultades y políticas nacionales ante el foro. |
-| Informes de progreso | Seguimiento mundial y nacional basado en información estadística, con desagregación cuando proceda. |
-| Administración española | Integración transversal de objetivos en planificación, políticas públicas, presupuestos, cooperación y evaluación; coordinación entre niveles administrativos. |
-| Instituto Nacional de Estadística (INE) | Difusión de indicadores de seguimiento de los ODS para España. |
-
-### 10.5. Metas relacionadas con el empleo público y la Administración electrónica
-
-| Meta | Materia |
-| --- | --- |
-| 4.4 | Competencias técnicas y profesionales para empleo y emprendimiento. |
-| 5.b | Tecnologías habilitadoras, en particular tecnologías de la información y la comunicación (TIC), para el empoderamiento de las mujeres. |
-| 8.5 y 8.8 | Empleo pleno y productivo, igualdad retributiva, derechos laborales y entornos de trabajo seguros. |
-| 9.5 y 9.c | Investigación, capacidad tecnológica, innovación y acceso a TIC e Internet. |
-| 10.2 y 10.3 | Inclusión social, económica y política; igualdad de oportunidades y no discriminación. |
-| 12.7 | Contratación pública sostenible. |
-| 13.2 | Incorporación de medidas relativas al cambio climático en políticas, estrategias y planes. |
-| 16.3 | Estado de derecho y acceso igualitario a la justicia. |
-| 16.5 | Reducción de corrupción y soborno. |
-| 16.6 | Instituciones eficaces, responsables y transparentes. |
-| 16.7 | Decisiones inclusivas, participativas, representativas y sensibles a necesidades. |
-| 16.9 | Identidad jurídica, incluido registro de nacimientos. |
-| 16.10 | Acceso público a información y protección de libertades fundamentales. |
-| 16.b | Leyes y políticas no discriminatorias. |
-| 17.6–17.8 | Cooperación científica y tecnológica, transferencia de tecnología y acceso a tecnologías habilitadoras. |
-| 17.14 y 17.17 | Coherencia de políticas y alianzas públicas, público-privadas y con sociedad civil. |
-| 17.18–17.19 | Capacidad estadística, datos fiables y medidas de progreso complementarias al producto interior bruto (PIB). |
+El **Foro Político de Alto Nivel** realiza el seguimiento internacional, con exámenes nacionales voluntarios e indicadores globales.
 
 ## Fuentes normativas y oficiales
 

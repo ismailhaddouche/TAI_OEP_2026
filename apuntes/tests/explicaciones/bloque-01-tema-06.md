@@ -184,7 +184,7 @@ eIDAS distingue tres niveles de garantía para la identificación electrónica, 
 
 ## Pregunta 46 · D
 
-OCSP permite consultar el estado de un certificado concreto en línea. El cliente formula una consulta y recibe una respuesta del servicio de estado. [RFC 6960 del IETF](https://datatracker.ietf.org/doc/html/rfc6960) · [Bloque I, tema 6, § 5.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#52-vigencia-estado-y-validación).
+El estado good indica como mínimo que no consta revocación en los términos del protocolo. La emisión, el período de validez y la cadena de confianza requieren comprobaciones independientes. [RFC 6960 del IETF](https://datatracker.ietf.org/doc/html/rfc6960) · [Bloque I, tema 6, § 5.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#52-vigencia-estado-y-validación).
 
 ## Pregunta 47 · B
 
@@ -240,7 +240,7 @@ Salvo pacto, en un contrato electrónico entre empresarios o profesionales se pr
 
 ## Pregunta 60 · C
 
-RETECH apoya proyectos de especialización tecnológica y cooperación entre territorios. Las redes permiten coordinar capacidades y actuaciones de distintas comunidades autónomas. [Programa RETECH](https://ciberseguretat.gencat.cat/es/lagencia/projectes/retech) · [Bloque I, tema 6, § 8](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#8-la-agenda-digital-para-españa).
+El Consorcio de Infraestructuras Digitales Europeas es uno de los instrumentos previstos para ejecutar proyectos plurinacionales de la Década Digital. [Arts. 12–21 Decisión (UE) 2022/2481](https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-81885) · [Bloque I, tema 6, § 8](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#8-la-agenda-digital-para-españa).
 
 ## Pregunta 61 · D
 

@@ -4,12 +4,12 @@
 
 ## 1. Cuestionario
 
-**1.** ¿Cuál es la naturaleza de la Carta de Derechos Digitales española de 2021?
+**1.** Una noticia digital era exacta al publicarse, pero hechos posteriores hacen que deje de reflejar la situación actual de la persona afectada y le causan un perjuicio. Según el artículo 86 de la LOPDGDD, ¿qué puede solicitar al medio?
 
-- a) Marco de referencia sobre derechos en el entorno digital, sin rango normativo.
-- b) Desarrollo reglamentario directamente aplicable de los derechos de la LOPDGDD.
-- c) Convenio internacional ratificado por España sobre derechos digitales.
-- d) Norma con rango de ley que crea derechos digitales de aplicación directa.
+- a) Que incluya un aviso de actualización visible junto a la noticia.
+- b) Que sustituya la noticia por un comunicado redactado por la persona afectada.
+- c) Que cancele el acceso a la hemeroteca completa en la que apareció la noticia.
+- d) Que traslade a los buscadores la obligación de redactar y publicar un aviso.
 
 **2.** Conforme a la disposición adicional sexta LOPDGDD, ¿qué principal mínimo debe tener una deuda para que no quede excluida por razón de cuantía de los sistemas de información crediticia?
 
@@ -312,7 +312,7 @@
 - c) Judicial y firme.
 - d) Vinculante en todos los procedimientos sancionadores.
 
-**45.** Un organismo público va a desplegar un sistema de IA de alto riesgo para seleccionar personal, supuesto del anexo III. ¿Qué evaluación exige el artículo 27 RIA antes del primer uso?
+**45.** En enero de 2028, un organismo público va a utilizar por primera vez para seleccionar personal un sistema de IA de alto riesgo introducido en el mercado ese mismo mes. ¿Qué evaluación exige el artículo 27 RIA para este supuesto del anexo III?
 
 - a) Evaluación de impacto de protección de datos del artículo 35 RGPD.
 - b) Evaluación de riesgos laborales.

@@ -49,7 +49,7 @@
           "lines": [
             "El certificado vincula identidad y clave pública. Validar exige revisar vigencia, cadena y estado.",
             "**Sello de tiempo**: vincula datos a fecha y hora. <u>No equivale a autenticación ni a firma</u>.",
-            "**PKI**: CA emite; CRL lista revocados; OCSP consulta estado. Prestadores cualificados: listas de confianza. Ley [[6/2020]] complementa eIDAS."
+            "**PKI**: CA emite; CRL lista revocados; OCSP consulta el estado de revocación; good indica ausencia de revocación conocida. Prestadores cualificados: listas de confianza. Ley [[6/2020]] complementa eIDAS."
           ]
         }
       ]

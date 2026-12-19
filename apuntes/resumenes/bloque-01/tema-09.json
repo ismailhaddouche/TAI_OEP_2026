@@ -59,7 +59,8 @@
           "title": "Intermediación de datos",
           "lines": [
             "**PID** permite consultar datos de otras Administraciones cuando procede, evitando solicitar al ciudadano documentos ya disponibles.",
-            "SCSP facilita el intercambio de datos y certificados; <u>no equivale a un registro de entrada</u>."
+            "**SCSP** facilita el intercambio de datos y certificados.",
+            "**STSUV (OOTS)**: intercambio de pruebas entre Estados. El art. 61.6 RD 203/2021 permite usar los datos sin previsualización."
           ]
         },
         {

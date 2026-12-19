@@ -328,11 +328,11 @@ El grado III+ protege determinados casos de ELA avanzada y otros procesos de alt
 
 ## Pregunta 82 · B
 
-La inversión de la carga probatoria por indicios que regula la Ley Orgánica 3/2007 se excluye expresamente en los procesos penales. [Art. 13.1 LO 3/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a13) · [Bloque I, tema 5, § 2.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#21-conceptos-y-tutela).
+La inversión de la carga probatoria por indicios que regula la Ley Orgánica 3/2007 se excluye expresamente en los procesos penales. [Art. 13.2 LO 3/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a13) · [Bloque I, tema 5, § 2.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#21-conceptos-y-tutela).
 
 ## Pregunta 83 · A
 
-El deber de prevenir el acoso sexual y el acoso por razón de sexo alcanza a todas las empresas. El número de personas trabajadoras condiciona el plan de igualdad, pero no esta obligación preventiva. [Art. 48 LO 3/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a48) · [Bloque I, tema 5, § 2.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#23-empresas-y-empleo-público).
+Todas las empresas tienen este deber de prevención, también en el ámbito digital. La Ley Orgánica 10/2022 exige procedimientos para prevenir estas conductas y tramitar denuncias o reclamaciones. [Art. 48 LO 3/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a48) · [Art. 12 LO 10/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-14630#a1-4) · [Bloque I, tema 5, § 2.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#23-empresas-y-empleo-público).
 
 ## Pregunta 84 · D
 
