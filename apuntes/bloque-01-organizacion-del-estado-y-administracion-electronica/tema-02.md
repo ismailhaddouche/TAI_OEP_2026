@@ -40,15 +40,15 @@ Nadie puede pertenecer simultáneamente al Congreso y al Senado (art. 67.1 CE). 
 
 ### 1.4. Mayorías parlamentarias
 
-| Mayoría o iniciativa | Regla | Congreso de 350 |
-| --- | --- | --- |
-| Simple | Más votos favorables que contrarios. | Depende de la votación. |
-| Absoluta | Más de la mitad de los miembros. | **176** |
-| Tres quintos | Al menos 3/5 de los miembros. | **210** |
-| Dos tercios | Al menos 2/3 de los miembros. | **234** |
-| Décima parte | Al menos 1/10 de los miembros. | **35** |
+| Mayoría o iniciativa | Regla | Congreso (350) | Senado (266) |
+| --- | --- | --- | --- |
+| Simple | Más votos favorables que contrarios. | Sin cifra fija. | Sin cifra fija. |
+| Absoluta | Más de la mitad de los miembros. | **176** | **134** |
+| Tres quintos | Al menos 3/5 de los miembros. | **210** | **160** |
+| Dos tercios | Al menos 2/3 de los miembros. | **234** | **178** |
+| Décima parte | Al menos 1/10 de los miembros. | **35** | **27** |
 
-Los umbrales del Senado dependen del número de senadores. Las abstenciones se distinguen de los votos en contra.
+Los **266 senadores** corresponden a la composición del Pleno al cierre de la XV Legislatura (5 de octubre de 2026). Los umbrales del Senado varían con el número de miembros. Disuelta la Cámara, sigue en funciones la Diputación Permanente hasta la constitución de las nuevas Cortes (art. 78.3 CE). Las abstenciones se distinguen de los votos en contra.
 
 ### 1.5. Sesiones, acuerdos y control común (artículos 72–80 y 109–111 CE)
 
@@ -57,7 +57,7 @@ Los umbrales del Senado dependen del número de senadores. Las abstenciones se d
 | Reglamentos (72.1) | Aprobación y reforma mediante votación final de totalidad por mayoría absoluta. |
 | Sesiones ordinarias (73.1) | Septiembre–diciembre y febrero–junio. |
 | Sesiones extraordinarias (73.2) | A petición del Gobierno, Diputación Permanente o mayoría absoluta de miembros de cualquiera de las Cámaras; orden del día determinado y cierre al agotarlo. |
-| Cuórum (79.1) | Número mínimo de asistentes para adoptar acuerdos válidos: reunión reglamentaria y presencia de más de la mitad de los miembros. |
+| Cuórum (79.1) | Para adoptar acuerdos, la Cámara debe estar reunida reglamentariamente y contar con más de la mitad de sus miembros presentes: **176 de 350** en el Congreso y **134 de 266** en el Senado (véase apartado 1.4). |
 | Acuerdos (79.2) | Regla general: mayoría de los miembros presentes. Excepciones: mayorías especiales de la Constitución o de leyes orgánicas, y las previstas reglamentariamente para elegir personas. |
 | Voto (79.3) | Personal e indelegable; el voto telemático autorizado no supone delegación. |
 | Publicidad (80) | Plenos públicos salvo acuerdo contrario por mayoría absoluta o conforme al reglamento. |
@@ -92,15 +92,25 @@ La reforma del art. 23 RCD de 23 de julio de 2026 (BOE de 28 de julio) entra en 
 
 ### 1.8. Comisiones y ponencias (artículos 75–76 CE)
 
-El Pleno puede delegar la aprobación de leyes en las comisiones legislativas permanentes y recuperar la competencia en cualquier momento. Quedan excluidas la reforma constitucional, las cuestiones internacionales, las leyes orgánicas y de bases y los PGE (art. 75 CE).
+| Aspecto | Congreso | Senado |
+| --- | --- | --- |
+| Comisiones | Permanentes legislativas y no legislativas; también no permanentes, como las de investigación (arts. 46 y 51–53 RCD). | Permanentes legislativas y no legislativas; también de investigación o especiales (arts. 49–50 RS). Entre las legislativas están las Comisiones Generales de Comunidades Autónomas y de Entidades Locales. |
+| Composición | Miembros designados por los grupos en proporción a su peso en la Cámara (art. 40 RCD). | Miembros designados proporcionalmente por los grupos, con al menos un representante de cada grupo (art. 51 RS). |
+| Ponencia legislativa | En el trámite ordinario, la comisión la nombra entre sus miembros tras el plazo de enmiendas. La ponencia redacta un informe en **15 días**, prorrogables por la Mesa de la comisión si el asunto lo exige (art. 113 RCD). | Los grupos pueden designarla entre los miembros de la comisión en **5 días** desde que esta recibe el texto. La comisión la ratifica como primer punto de la sesión en que dictamina (arts. 110 y 113 RS). Si no hay ponencia, la comisión elabora directamente el dictamen. |
 
-El Congreso, el Senado o ambas Cámaras juntas pueden crear comisiones de investigación sobre asuntos de interés público. La comparecencia requerida es obligatoria. Las conclusiones carecen de efecto vinculante para los tribunales y pueden remitirse al Ministerio Fiscal (art. 76 CE). El Senado cuenta con Comisiones Generales de Comunidades Autónomas y de Entidades Locales.
+En ambas Cámaras, el Pleno puede delegar la aprobación de leyes en las comisiones legislativas permanentes y recuperar la competencia en cualquier momento. Quedan excluidas la reforma constitucional, las cuestiones internacionales, las leyes orgánicas y de bases y los PGE (art. 75 CE).
+
+El Congreso, el Senado o ambas Cámaras juntas pueden crear comisiones de investigación sobre asuntos de interés público. La comparecencia requerida es obligatoria. Las conclusiones no vinculan a los tribunales y pueden remitirse al Ministerio Fiscal (art. 76 CE).
 
 ### 1.9. Diputaciones Permanentes (artículo 78 CE)
 
-Cada Cámara tiene una **Diputación Permanente** de al menos **21 miembros**, presidida por la Presidencia de la Cámara y con representación proporcional de los grupos. Vela por sus poderes cuando la Cámara está fuera de sesión y puede pedir sesiones extraordinarias. Disuelta la Cámara o expirado el mandato, continúa hasta que se constituyen las nuevas Cortes, a las que rinde cuenta (art. 78).
+Cada Cámara tiene una **Diputación Permanente** de al menos **21 miembros**, presidida por la Presidencia de la Cámara y con representación proporcional de los grupos. Vela por los poderes de la Cámara cuando no está reunida. Tras la disolución o el fin del mandato sigue en funciones hasta que se constituyen las nuevas Cortes, a las que rinde cuenta.
 
-Tras la disolución o expiración del mandato, la Diputación Permanente del Congreso ejerce las competencias de los arts. **86 y 116 CE**. En el Senado ejerce la función de tramitación de decretos-leyes convalidados como proyectos cuando proceda según su reglamento.
+| Aspecto | Congreso (arts. 56–59 RCD) | Senado (arts. 45–48 RS) |
+| --- | --- | --- |
+| Reunión de la Diputación Permanente | La Presidencia la convoca por iniciativa propia o a petición de **2 grupos parlamentarios** o **1/5 de sus miembros**. | Se reúne cuando lo decide la Presidencia. Es obligatorio reunirla la víspera de la Junta Preparatoria o si lo pide el Gobierno o al menos **1/4 de sus miembros**. |
+| Sesiones extraordinarias de la Cámara | Puede solicitar su celebración entre períodos de sesiones (art. 73.2 CE). | Puede acordar su celebración para el Pleno o las comisiones fuera del período ordinario. |
+| Tras la disolución o el fin del mandato | Asume las competencias del Congreso sobre decretos-leyes y estados de alarma, excepción y sitio (**arts. 86 y 116 CE**). | Tramita como proyectos de ley los decretos-leyes que el Congreso haya convalidado y acordado tramitar como proyectos (**art. 86.3 CE**). No los convalida. |
 
 ### 1.10. Competencias compartidas y ejercicio conjunto
 
@@ -437,6 +447,7 @@ Puede formular advertencias, recomendaciones, recordatorios y sugerencias, sin a
 
 ## Fuentes normativas y oficiales
 
+- [Composición del Senado al cierre de la XV Legislatura](https://www.senado.es/web/composicionorganizacion/gruposparlamentarios/gruposparlamentariosdesde1977/index.html).
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).
 - [Constitución Española de 1978 — texto consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229).
 - [Ley Orgánica 2/1980, de 18 de enero, sobre las distintas modalidades de referéndum](https://www.boe.es/buscar/act.php?id=BOE-A-1980-1564).

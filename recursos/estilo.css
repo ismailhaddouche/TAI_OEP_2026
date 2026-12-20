@@ -99,6 +99,25 @@
   padding-inline: 1mm;
 }
 :is(.tai-tema, .markdown-body) td { color: var(--tai-negro); }
+/* Las etiquetas de estas tablas solo saltan entre palabras. */
+:is(.tai-tema, .markdown-body) h3:is(
+  [id="21-fundamento-nacionalidad-e-igualdad-artículos-1014"],
+  [id="22-derechos-fundamentales-y-libertades-públicas-artículos-1529"],
+  [id="43-normas-con-rango-de-ley"]
+) + table > tbody > tr > td:nth-child(2),
+:is(.tai-tema, .markdown-body) h3[id="55-tutela-del-rey-menor-artículo-60"] + p + table > tbody > tr > td:first-child,
+:is(.tai-tema, .markdown-body) h3[id="12-composición-elección-y-mandato"] + table > tbody > tr > td:first-child,
+:is(.tai-tema, .markdown-body) h3[id="13-estatuto-de-diputados-y-senadores-artículos-67-70-y-71-ce"] + table > tbody > tr > td:first-child,
+:is(.tai-tema, .markdown-body) h3[id="55-control-de-constitucionalidad-de-las-leyes"] + table > tbody > tr > td:first-child,
+:is(.tai-tema, .markdown-body) h3[id="56-control-previo-de-constitucionalidad"] + table > tbody > tr > td:first-child,
+:is(.tai-tema, .markdown-body) h3[id="62-estatuto-jurídico-y-cese"] + table > tbody > tr > td:first-child,
+:is(.tai-tema, .markdown-body) h4[id="251-clasificación-y-nombramiento-de-los-órganos-centrales-de-la-age-arts-55-y-6167-de-la-ley-402015"] + table > tbody > tr > td:first-child,
+:is(.tai-tema, .markdown-body) h3[id="72-derechos-obligaciones-y-competencia-arts-45-rd-2552025"] + table > tbody > tr > td:first-child,
+:is(.tai-tema, .markdown-body) h3[id="93-comunicación-y-colaboración-interna"] + table > tbody > tr > td:first-child {
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+}
 :is(.tai-tema, .markdown-body) [align="right"] { text-align: right; }
 :is(.tai-tema, .markdown-body) [align="center"] { text-align: center; }
 :is(.tai-tema, .markdown-body) [valign="middle"] { vertical-align: middle; }

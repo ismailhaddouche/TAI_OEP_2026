@@ -10,23 +10,56 @@ La Constitución Española (CE) vincula a la ciudadanía y a los poderes públic
 
 ### 1.2. Cronología del proceso constituyente
 
-Las Cortes aprobaron el texto el **31 de octubre de 1978**. El pueblo lo ratificó el **6 de diciembre**, el Rey lo sancionó el **27 de diciembre** y se publicó y entró en vigor el **29 de diciembre de 1978**.
+| Fecha | Hito |
+| --- | --- |
+| **15 de junio de 1977** | Elecciones generales. |
+| **1 de agosto de 1977** | Designación de la ponencia constitucional por la Comisión Constitucional del Congreso. |
+| **5 de enero de 1978** | Publicación del anteproyecto en el Boletín Oficial de las Cortes. |
+| **31 de octubre de 1978** | Aprobación del texto definitivo por el Congreso y el Senado. |
+| **6 de diciembre de 1978** | Ratificación en referéndum. |
+| **27 de diciembre de 1978** | Sanción y promulgación por el Rey. |
+| **29 de diciembre de 1978** | Publicación en el BOE y entrada en vigor. |
 
 ### 1.3. Estructura formal y material
 
-La Constitución contiene un preámbulo, **169 artículos**, **4 disposiciones adicionales**, **9 transitorias**, **1 derogatoria** y **1 final**.
+La Constitución consta de un preámbulo, un título preliminar y diez títulos numerados (I–X), con **169 artículos**. Al final figuran **4 disposiciones adicionales**, **9 transitorias**, **1 derogatoria** y **1 final**.
 
-| Título | Materia y artículos |
-| --- | --- |
-| Preliminar | Principios constitucionales (1–9). |
-| I | Derechos y deberes fundamentales (10–55). |
-| II | Corona (56–65). |
-| III | Cortes Generales (66–96). |
-| IV y V | Gobierno y Administración (97–107) y relaciones con las Cortes (108–116). |
-| VI y VII | Poder Judicial (117–127) y economía y Hacienda (128–136). |
-| VIII, IX y X | Organización territorial (137–158), Tribunal Constitucional (159–165) y reforma (166–169). |
+En la división material habitual, la <u>parte dogmática</u> comprende el preámbulo y los artículos 1–55. Recoge los principios constitucionales, los derechos y deberes y sus garantías.
 
-Dentro del título I, el capítulo II comprende la igualdad (art. 14), los derechos fundamentales y libertades públicas (sección 1.ª, arts. 15–29) y los derechos y deberes de los ciudadanos (sección 2.ª, arts. 30–38). El capítulo III recoge los principios rectores (arts. 39–52). Los capítulos IV y V regulan las garantías (53–54) y la suspensión (55).
+| División | Materia | Artículos |
+| --- | --- | --- |
+| **Preámbulo** | Fines de la Constitución. | Sin artículos. |
+| **Título preliminar** | Principios constitucionales. | 1–9 |
+| **Título I** | Derechos y deberes fundamentales. | 10–55 |
+| Inicio del título I | Dignidad e interpretación de los derechos. Precede al capítulo I. | 10 |
+| Capítulo I | Españoles y extranjeros. | 11–13 |
+| Capítulo II | Derechos y libertades. | 14–38 |
+| Inicio del capítulo II | Igualdad ante la ley. Precede a la sección 1.ª. | 14 |
+| Sección 1.ª del capítulo II | Derechos fundamentales y libertades públicas. | 15–29 |
+| Sección 2.ª del capítulo II | Derechos y deberes de los ciudadanos. | 30–38 |
+| Capítulo III | Principios rectores de la política social y económica. | 39–52 |
+| Capítulo IV | Garantías de derechos y libertades. | 53–54 |
+| Capítulo V | Suspensión de derechos y libertades. | 55 |
+
+La <u>parte orgánica</u> comprende los títulos II–X (arts. 56–169). Regula las instituciones y poderes del Estado, su organización territorial y la reforma constitucional.
+
+| División | Materia | Artículos |
+| --- | --- | --- |
+| **Título II** | Corona. | 56–65 |
+| **Título III** | Cortes Generales. | 66–96 |
+| Capítulo I del título III | Cámaras. | 66–80 |
+| Capítulo II del título III | Elaboración de las leyes. | 81–92 |
+| Capítulo III del título III | Tratados internacionales. | 93–96 |
+| **Título IV** | Gobierno y Administración. | 97–107 |
+| **Título V** | Relaciones entre el Gobierno y las Cortes Generales. | 108–116 |
+| **Título VI** | Poder Judicial. | 117–127 |
+| **Título VII** | Economía y Hacienda. | 128–136 |
+| **Título VIII** | Organización territorial del Estado. | 137–158 |
+| Capítulo I del título VIII | Principios generales. | 137–139 |
+| Capítulo II del título VIII | Administración local. | 140–142 |
+| Capítulo III del título VIII | Comunidades autónomas. | 143–158 |
+| **Título IX** | Tribunal Constitucional. | 159–165 |
+| **Título X** | Reforma constitucional. | 166–169 |
 
 ### 1.4. Reformas constitucionales
 
@@ -167,22 +200,24 @@ Art. 116.5–6: no se disuelve el Congreso; Cámaras automáticamente convocadas
 
 ### 4.2. Derechos susceptibles de suspensión general (artículo 55.1)
 
-No hay suspensión automática: la declaración determina los derechos afectados.
+El estado de alarma **no permite suspender derechos**. Puede limitar la circulación o permanencia de personas o vehículos en horas y lugares determinados, o condicionarlas al cumplimiento de requisitos (art. 11.a de la Ley Orgánica 4/1981). En excepción y sitio, la suspensión de los derechos del art. 55.1 CE no es automática.
 
-| Artículo | Derecho o garantía | Excepción | Sitio |
-| --- | --- | --- | --- |
-| 17.1, 17.2, 17.4 | Libertad y seguridad personal | Sí | Sí |
-| 17.3 | Información de derechos, no declarar, abogado | **No** | Sí |
-| 18.2 | Inviolabilidad del domicilio | Sí | Sí |
-| 18.3 | Secreto de comunicaciones | Sí | Sí |
-| 19 | Residencia y circulación | Sí | Sí |
-| 20.1.a y d | Expresión e información veraz | Sí | Sí |
-| 20.5 | Secuestro de publicaciones solo por resolución judicial | Sí | Sí |
-| 21 | Reunión y manifestación | Sí | Sí |
-| 28.2 | Huelga | Sí | Sí |
-| 37.2 | Medidas de conflicto colectivo | Sí | Sí |
+| Artículo | Derecho o garantía | Alarma | Excepción | Sitio |
+| --- | --- | --- | --- | --- |
+| 17.1, 17.2, 17.4 | Libertad y seguridad personal | No | Sí | Sí |
+| 17.3 | Información de derechos, no declarar, abogado | No | **No** | Sí |
+| 18.2 | Inviolabilidad del domicilio | No | Sí | Sí |
+| 18.3 | Secreto de comunicaciones | No | Sí | Sí |
+| 19 | Residencia y circulación | No | Sí | Sí |
+| 20.1.a y d | Expresión e información veraz | No | Sí | Sí |
+| 20.5 | Secuestro de publicaciones solo por resolución judicial | No | Sí | Sí |
+| 21 | Reunión y manifestación | No | Sí | Sí |
+| 28.2 | Huelga | No | Sí | Sí |
+| 37.2 | Medidas de conflicto colectivo | No | Sí | Sí |
 
-Lista taxativa: no incluye 15, 16, 18.1, 20.1.b–c, 24 ni 27. En excepción (LO 4/1981, art. 16), si se suspende el art. 17: detención necesaria para conservar el orden ante sospechas fundadas, máximo **10 días**, comunicación al juez en **24 horas**; se conserva el 17.3.
+Solo pueden suspenderse los derechos marcados con «Sí» en la tabla (art. 55.1 CE). Quedan fuera, por ejemplo, los arts. 15, 16, 24 y 27 completos y los apartados 18.1, 18.4, 20.1.b y 20.1.c.
+
+En excepción (LO 4/1981, art. 16), si se suspende el art. 17: detención necesaria para conservar el orden ante sospechas fundadas, máximo **10 días**, comunicación al juez en **24 horas**; se conserva el 17.3.
 
 ### 4.3. Suspensión individual vinculada a investigaciones terroristas (artículo 55.2)
 

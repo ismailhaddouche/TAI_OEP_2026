@@ -83,7 +83,11 @@ Son órganos colegiados especializados en asuntos que afectan a varios departame
 
 Los secretarios de Estado son **órganos superiores de la AGE**. Ejecutan la acción del Gobierno en un sector bajo la dirección del ministro o del presidente. El Consejo de Ministros los nombra y separa por real decreto, a propuesta del presidente o del miembro del Gobierno del departamento (art. 15 LG). Su suplencia sigue la precedencia del ministerio o la designación del presidente si dependen de la Presidencia.
 
-#### 2.4.2. Comisión General de Secretarios de Estado y Subsecretarios (art. 8 LG)
+#### 2.4.2. Subsecretarios (arts. 55 y 63 de la Ley 40/2015)
+
+Los subsecretarios son **órganos directivos de la AGE**. Bajo la dependencia del ministro, ostentan la representación ordinaria del ministerio y dirigen sus servicios comunes. Ejercen la jefatura superior del personal del departamento y forman parte de la Comisión General de Secretarios de Estado y Subsecretarios (arts. 63 LRJSP y 8 LG).
+
+#### 2.4.3. Comisión General de Secretarios de Estado y Subsecretarios (art. 8 LG)
 
 | Elemento | Régimen |
 | --- | --- |
@@ -97,17 +101,17 @@ Los secretarios de Estado son **órganos superiores de la AGE**. Ejecutan la acc
 | Función de coordinación | Analiza asuntos interministeriales sometidos por su presidente que no sean competencia del Consejo de Ministros ni de las Comisiones Delegadas. |
 | Límite | No puede adoptar decisiones o acuerdos por delegación del Gobierno. |
 
-#### 2.4.3. Secretariado del Gobierno (art. 9 LG)
+#### 2.4.4. Secretariado del Gobierno (art. 9 LG)
 
 El <u>Secretariado del Gobierno</u> apoya al Consejo de Ministros, a las Comisiones Delegadas y a la Comisión General de Secretarios de Estado y Subsecretarios. Envía convocatorias, custodia convocatorias, órdenes del día y actas, y vela por la publicación de normas del Gobierno. Su dirección ejerce la secretaría adjunta de la Comisión General (art. 9 LG).
 
-#### 2.4.4. Gabinetes (arts. 10 y 16 LG)
+#### 2.4.5. Gabinetes (arts. 10 y 16 LG)
 
 Los <u>gabinetes</u> prestan apoyo político y técnico, confianza y asesoramiento al presidente, vicepresidentes, ministros y secretarios de Estado. Las resoluciones atribuidas por ley a órganos de la AGE corresponden a dichos órganos. Los directores de los gabinetes del presidente, vicepresidentes y ministros se nombran y separan por real decreto aprobado en Consejo de Ministros. Los de secretarios de Estado se nombran por orden ministerial, previo conocimiento del Consejo (arts. 10 y 16 LG).
 
-### 2.5. Subsecretarios y estructura administrativa de los ministerios (arts. 55, 58–60 y 63 de la Ley 40/2015)
+### 2.5. Estructura administrativa de los ministerios
 
-Cada ministerio cuenta con una <u>Subsecretaría</u> bajo dependencia del ministro. Su titular ostenta la representación ordinaria del ministerio y dirige los servicios comunes y el personal. La Secretaría General Técnica depende directamente de la Subsecretaría y ejerce funciones sobre producción normativa, asistencia jurídica y publicaciones (arts. 63 y 65 LRJSP).
+La estructura de cada ministerio distingue órganos superiores y directivos. Todo ministerio cuenta con una <u>Subsecretaría</u> y, bajo su dependencia directa, una <u>Secretaría General Técnica</u>. Esta ejerce funciones de producción normativa, asistencia jurídica y publicaciones (arts. 55, 58 y 65 LRJSP).
 
 #### 2.5.1. Clasificación y nombramiento de los órganos centrales de la AGE (arts. 55 y 61–67 de la Ley 40/2015)
 

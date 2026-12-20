@@ -8,7 +8,7 @@ La segunda votación se celebra cuarenta y ocho horas después de la primera si 
 
 ## Pregunta 2 · A
 
-El régimen de las deliberaciones de la Comisión General es reservado. Las deliberaciones del Consejo de Ministros y de las Comisiones Delegadas se califican como secretas. [Art. 8.4 LG](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a8) · [Bloque I, tema 3, § 2.4.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#242-comisión-general-de-secretarios-de-estado-y-subsecretarios-art-8-lg).
+El régimen de las deliberaciones de la Comisión General es reservado. Las deliberaciones del Consejo de Ministros y de las Comisiones Delegadas se califican como secretas. [Art. 8.4 LG](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a8) · [Bloque I, tema 3, § 2.4.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#243-comisión-general-de-secretarios-de-estado-y-subsecretarios-art-8-lg).
 
 ## Pregunta 3 · D
 
@@ -36,7 +36,7 @@ En la jerarquía de los reglamentos, el real decreto del presidente o acordado e
 
 ## Pregunta 9 · C
 
-El Secretariado del Gobierno presta apoyo a los órganos colegiados gubernamentales. Entre sus tareas figura archivar y custodiar sus convocatorias, órdenes del día y actas. [Art. 9.1 LG](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a9) · [Bloque I, tema 3, § 2.4.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#243-secretariado-del-gobierno-art-9-lg).
+El Secretariado del Gobierno presta apoyo a los órganos colegiados gubernamentales. Entre sus tareas figura archivar y custodiar sus convocatorias, órdenes del día y actas. [Art. 9.1 LG](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a9) · [Bloque I, tema 3, § 2.4.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#244-secretariado-del-gobierno-art-9-lg).
 
 ## Pregunta 10 · A
 
@@ -48,7 +48,7 @@ La moción de censura es constructiva. Debe proponer un candidato a la Presidenc
 
 ## Pregunta 12 · C
 
-Los nombramientos y ceses se exceptúan de la revisión preparatoria de la Comisión General. El artículo exceptúa también determinados ascensos militares y asuntos de excepcional urgencia. [Art. 8.5 LG](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a8) · [Bloque I, tema 3, § 2.4.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#242-comisión-general-de-secretarios-de-estado-y-subsecretarios-art-8-lg).
+Los nombramientos y ceses se exceptúan de la revisión preparatoria de la Comisión General. El artículo exceptúa también determinados ascensos militares y asuntos de excepcional urgencia. [Art. 8.5 LG](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a8) · [Bloque I, tema 3, § 2.4.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#243-comisión-general-de-secretarios-de-estado-y-subsecretarios-art-8-lg).
 
 ## Pregunta 13 · B
 
@@ -96,7 +96,7 @@ La cuestión de confianza está entre las facultades vedadas al presidente en fu
 
 ## Pregunta 24 · C
 
-La Secretaría General Técnica depende directamente de la Subsecretaría del ministerio. Desempeña, entre otras, las funciones de producción normativa, asistencia jurídica y publicaciones. [Art. 58.2 LRJSP](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a58) · [Art. 65.1 LRJSP](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a65) · [Bloque I, tema 3, § 2.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#25-subsecretarios-y-estructura-administrativa-de-los-ministerios-arts-55-5860-y-63-de-la-ley-402015).
+La Secretaría General Técnica depende directamente de la Subsecretaría del ministerio. Desempeña, entre otras, las funciones de producción normativa, asistencia jurídica y publicaciones. [Art. 58.2 LRJSP](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a58) · [Art. 65.1 LRJSP](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a65) · [Bloque I, tema 3, § 2.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#25-estructura-administrativa-de-los-ministerios).
 
 ## Pregunta 25 · D
 
@@ -216,7 +216,7 @@ El Consejo de Estado es el supremo órgano consultivo del Gobierno. Una ley org�
 
 ## Pregunta 54 · A
 
-La Comisión General examina y coordina asuntos con carácter preparatorio. La Ley del Gobierno le impide adoptar decisiones o acuerdos por delegación del Gobierno. [Art. 8.4 LG](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a8) · [Bloque I, tema 3, § 2.4.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#242-comisión-general-de-secretarios-de-estado-y-subsecretarios-art-8-lg).
+La Comisión General examina y coordina asuntos con carácter preparatorio. La Ley del Gobierno le impide adoptar decisiones o acuerdos por delegación del Gobierno. [Art. 8.4 LG](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a8) · [Bloque I, tema 3, § 2.4.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#243-comisión-general-de-secretarios-de-estado-y-subsecretarios-art-8-lg).
 
 ## Pregunta 55 · A
 
@@ -264,7 +264,7 @@ El Gobierno puede constituirse sin vicepresidencias o incluir una o varias. La e
 
 ## Pregunta 66 · C
 
-La Subsecretaría ostenta la representación ordinaria del ministerio. Entre sus funciones está también dirigir los servicios comunes. [Art. 63.1 LRJSP](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a63) · [Bloque I, tema 3, § 2.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#25-subsecretarios-y-estructura-administrativa-de-los-ministerios-arts-55-5860-y-63-de-la-ley-402015).
+La Subsecretaría ostenta la representación ordinaria del ministerio. Entre sus funciones está también dirigir los servicios comunes. [Art. 63.1 LRJSP](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a63) · [Bloque I, tema 3, § 2.4.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#242-subsecretarios-arts-55-y-63-de-la-ley-402015).
 
 ## Pregunta 67 · A
 
@@ -316,7 +316,7 @@ Aprobada la moción, el Gobierno dimite y el candidato incluido en ella queda in
 
 ## Pregunta 79 · B
 
-La Presidencia de la Comisión General se encomienda a un vicepresidente. Si no lo hay, corresponde al ministro de la Presidencia. [Art. 8.2 LG](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a8) · [Bloque I, tema 3, § 2.4.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#242-comisión-general-de-secretarios-de-estado-y-subsecretarios-art-8-lg).
+La Presidencia de la Comisión General se encomienda a un vicepresidente. Si no lo hay, corresponde al ministro de la Presidencia. [Art. 8.2 LG](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a8) · [Bloque I, tema 3, § 2.4.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#243-comisión-general-de-secretarios-de-estado-y-subsecretarios-art-8-lg).
 
 ## Pregunta 80 · B
 
@@ -344,7 +344,7 @@ La dirección y la coordinación corresponden al presidente. Cada miembro del Go
 
 ## Pregunta 86 · B
 
-Los directores de los gabinetes del presidente, de los vicepresidentes y de los ministros se nombran por real decreto aprobado en Consejo de Ministros. Para directores de gabinetes de secretarios de Estado se emplea orden ministerial. [Art. 16.1 LG](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a16) · [Bloque I, tema 3, § 2.4.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#244-gabinetes-arts-10-y-16-lg).
+Los directores de los gabinetes del presidente, de los vicepresidentes y de los ministros se nombran por real decreto aprobado en Consejo de Ministros. Para directores de gabinetes de secretarios de Estado se emplea orden ministerial. [Art. 16.1 LG](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a16) · [Bloque I, tema 3, § 2.4.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#245-gabinetes-arts-10-y-16-lg).
 
 ## Pregunta 87 · A
 
@@ -368,7 +368,7 @@ Los dictámenes del Consejo de Estado carecen de efecto vinculante como regla ge
 
 ## Pregunta 92 · C
 
-La función de apoyo y asesoramiento de los gabinetes no les transfiere las potestades resolutorias de otros órganos. Sus directores pueden dictar únicamente los actos propios de la jefatura de la unidad que dirigen en ese ámbito. [Art. 10.1 LG](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a10) · [Bloque I, tema 3, § 2.4.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#244-gabinetes-arts-10-y-16-lg).
+La función de apoyo y asesoramiento de los gabinetes no les transfiere las potestades resolutorias de otros órganos. Sus directores pueden dictar únicamente los actos propios de la jefatura de la unidad que dirigen en ese ámbito. [Art. 10.1 LG](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a10) · [Bloque I, tema 3, § 2.4.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#245-gabinetes-arts-10-y-16-lg).
 
 ## Pregunta 93 · B
 
@@ -400,4 +400,4 @@ La moción de censura solo puede votarse después de que transcurran cinco días
 
 ## Pregunta 100 · C
 
-El subsecretario de la Presidencia ejerce ordinariamente la secretaría de la Comisión General. Suple sus ausencias el director del Secretariado del Gobierno en los supuestos establecidos. [Art. 8.3 LG](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a8) · [Bloque I, tema 3, § 2.4.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#242-comisión-general-de-secretarios-de-estado-y-subsecretarios-art-8-lg).
+El subsecretario de la Presidencia ejerce ordinariamente la secretaría de la Comisión General. Suple sus ausencias el director del Secretariado del Gobierno en los supuestos establecidos. [Art. 8.3 LG](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a8) · [Bloque I, tema 3, § 2.4.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#243-comisión-general-de-secretarios-de-estado-y-subsecretarios-art-8-lg).
