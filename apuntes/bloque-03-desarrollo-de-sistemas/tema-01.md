@@ -513,24 +513,11 @@ Un círculo aislado solo indica opcionalidad; sin la marca de máximo no permite
 
 #### 2.7.2. Combinaciones de multiplicidades
 
-En una relación binaria hay cuatro terminadores posibles en cada extremo. Hay dieciséis combinaciones ordenadas, o diez si no se cuentan dos veces las que solo intercambian las entidades A y B. El tipo 1∶1, 1∶N o N∶M se deduce de los máximos; los mínimos indican si la relación es obligatoria u opcional.
+La correspondencia se obtiene combinando los <u>máximos</u> de los dos extremos: **1∶1**, **1∶N** (o **N∶1** en sentido inverso) o **N∶M**. Los mínimos indican si la participación es opcional (**0**) u obligatoria (**1**).
 
-| Extremo A | Extremo B | Correspondencia |
-| --- | --- | --- |
-| 0..1 | 0..1 | 1∶1 |
-| 0..1 | 1..1 | 1∶1 |
-| 0..1 | 0..N | 1∶N |
-| 0..1 | 1..N | 1∶N |
-| 1..1 | 1..1 | 1∶1 |
-| 1..1 | 0..N | 1∶N |
-| 1..1 | 1..N | 1∶N |
-| 0..N | 0..N | N∶M |
-| 0..N | 1..N | N∶M |
-| 1..N | 1..N | N∶M |
+Por ejemplo, **0..1** en ambos extremos da una correspondencia **1∶1**: cada entidad puede relacionarse con cero o una instancia de la otra.
 
-Ejemplos de interpretación: si A es PERSONA y B es TARJETA, A = 1..1 y B = 0..1 significa que cada tarjeta pertenece a una persona y que cada persona tiene cero o una tarjeta. Si A es ÓRGANO y B es EXPEDIENTE, A = 1..1 y B = 0..N significa que cada expediente tiene un órgano y cada órgano puede tramitar cero o muchos expedientes. Si A es ALUMNO y B es CURSO, A = 0..N y B = 0..N permite alumnos sin cursos y cursos sin alumnos, además de asociaciones múltiples en ambas direcciones.
-
-En una relación N∶M con ambos mínimos iguales a uno, cada instancia de ambas entidades debe participar al menos una vez. Una tabla de asociación con dos claves foráneas no garantiza por sí sola esos mínimos inversos.
+En una relación N∶M, las dos claves foráneas de la tabla de asociación no garantizan por sí solas que cada instancia participe al menos una vez.
 
 #### 2.7.3. Lectura de un diagrama y equivalencia con Chen
 
