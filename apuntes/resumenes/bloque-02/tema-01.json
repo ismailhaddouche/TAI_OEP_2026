@@ -21,10 +21,10 @@
           ]
         },
         {
-          "title": "Reales y orden de bytes",
+          "title": "Reales y códigos numéricos",
           "lines": [
             "**IEEE 754**: binary32 → [[1/8]]/[[23 bits]]; binary64 → 1/11/52 (signo, exponente y fracción).",
-            "**Little-endian** guarda el byte menos significativo en la dirección más baja.",
+            "**Gray**: dos valores consecutivos difieren en un solo bit.",
             "**BCD** codifica cada dígito decimal, no el número entero completo."
           ]
         },

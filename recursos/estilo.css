@@ -113,7 +113,8 @@
 :is(.tai-tema, .markdown-body) h3[id="62-estatuto-jurídico-y-cese"] + table > tbody > tr > td:first-child,
 :is(.tai-tema, .markdown-body) h4[id="251-clasificación-y-nombramiento-de-los-órganos-centrales-de-la-age-arts-55-y-6167-de-la-ley-402015"] + table > tbody > tr > td:first-child,
 :is(.tai-tema, .markdown-body) h3[id="72-derechos-obligaciones-y-competencia-arts-45-rd-2552025"] + table > tbody > tr > td:first-child,
-:is(.tai-tema, .markdown-body) h3[id="93-comunicación-y-colaboración-interna"] + table > tbody > tr > td:first-child {
+:is(.tai-tema, .markdown-body) h3[id="93-comunicación-y-colaboración-interna"] + table > tbody > tr > td:first-child,
+:is(.tai-tema, .markdown-body) h3[id="11-concepto-y-clasificación"] + p + table > tbody > tr > td:first-child {
   overflow-wrap: normal;
   word-break: normal;
   hyphens: none;

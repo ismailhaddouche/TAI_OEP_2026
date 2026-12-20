@@ -218,37 +218,9 @@ Entre binario, octal y hexadecimal, agrupar desde la coma hacia los extremos; co
 
 #### 2.3.2. Aritmética binaria
 
-Se suman las columnas de derecha a izquierda. **Acarreo (carry)**: el 1 que se lleva a la columna siguiente cuando la suma alcanza 2. En decimal, 9 + 1 = 10; en binario, 1 + 1 = 10₂ (2₁₀). Se escribe 0 en la columna actual y se lleva 1 a la izquierda.
+La suma binaria se hace de derecha a izquierda. En cada columna, incluido el acarreo que llega, se escribe **0 y se lleva 1** si el total es 2, o se escribe **1 y se lleva 1** si es 3. Con 0 o 1, se escribe ese bit y no se lleva nada.
 
-| Suma | Total binario | Bit escrito | Acarreo |
-| --- | --- | --- | --- |
-| 0 + 0 | 0 | 0 | 0 |
-| 0 + 1 o 1 + 0 | 1 | 1 | 0 |
-| 1 + 1 | 10 | 0 | 1 |
-| 1 + 1 + 1 | 11 | 1 | 1 |
-
-La última fila incluye un acarreo recibido de la columna anterior.
-
-**Ejemplo: 5 + 3**
-
-```text
-Acarreos:   1 1 1 0
-            0 1 0 1  (5)
-          + 0 0 1 1  (3)
-          ---------
-            1 0 0 0  (8)
-```
-
-| Columna | Suma (incluido acarreo) | Escribir | Llevar |
-| --- | --- | --- | --- |
-| 2⁰ | 1 + 1 = 10₂ | 0 | 1 |
-| 2¹ | 0 + 1 + 1 = 10₂ | 0 | 1 |
-| 2² | 1 + 0 + 1 = 10₂ | 0 | 1 |
-| 2³ | 0 + 0 + 1 = 1₂ | 1 | 0 |
-
-Resultado: 0101₂ + 0011₂ = 1000₂ = 8₁₀. Otro ejemplo: 3 + 3 = 011₂ + 011₂ = 110₂ (suma de tres unos).
-
-**Acarreo de salida:** 1111₂ + 1₂ = 10000₂. Si solo se conservan cuatro bits, el resultado es 0000₂ y el acarreo final es 1.
+**Ejemplo:** 0011₂ + 0011₂ = 0110₂ (3 + 3 = 6). El <u>acarreo de salida</u> es el que rebasa el bit de más a la izquierda cuando el número de bits está fijado.
 
 ### 2.4. Representación de números enteros
 
@@ -300,13 +272,6 @@ El exponente de todo ceros se reserva para ceros y subnormales; el de todo unos,
 | Little-endian | Almacena el byte menos significativo en la dirección más baja. |
 
 El número decimal 45 se representa en BCD como `0100 0101`, mientras su representación binaria ordinaria es `0010 1101` con ocho bits.
-
-Para el valor hexadecimal de 32 bits `0x12345678`, almacenado a partir de una dirección A:
-
-| Orden | A | A + 1 | A + 2 | A + 3 |
-| --- | --- | --- | --- | --- |
-| Big-endian | 12 | 34 | 56 | 78 |
-| Little-endian | 78 | 56 | 34 | 12 |
 
 El orden de bytes no implica invertir los bits dentro de cada byte.
 
@@ -478,7 +443,7 @@ Criterios independientes: sentido, organización de bits y temporización (p. ej
 | Latencia | Retardo de una operación; s, ms, µs o ns. |
 | Rendimiento efectivo (throughput) | Datos útiles por unidad de tiempo: bit/s o B/s. |
 
-R = fₛ × log₂ M, con M símbolos (potencia de dos), log₂ M bits/símbolo y fₛ símbolos/s. Codificación, corrección y cabeceras reducen la tasa útil.
+Un símbolo puede representar varios bits. El rendimiento efectivo solo cuenta los datos útiles, no las cabeceras ni otras sobrecargas.
 
 Tiempo ideal (s) = tamaño (bits) / tasa (bit/s). En la práctica se añaden propagación, procesamiento y espera.
 
@@ -494,7 +459,10 @@ Tiempo ideal (s) = tamaño (bits) / tasa (bit/s). En la práctica se añaden pro
 
 La detección de errores accidentales no garantiza autenticidad ni sustituye una firma digital.
 
-Hamming (distancia mínima 3): corrige 1 bit. Hamming extendido añade paridad global: SECDED (Single Error Correction, Double Error Detection), corrige 1 y detecta 2 bits. Reed-Solomon corrige errores de símbolos, incluidos errores en ráfaga.
+- **Hamming:** dos palabras válidas difieren en al menos **3 bits** (distancia mínima 3). Si se altera un solo bit, puede localizarlo y corregirlo.
+- **Hamming extendido:** añade un bit de paridad global. Si falla **1 bit**, lo corrige; si fallan **2 bits**, los detecta, pero no los corrige. Esto es SECDED (Single Error Correction, Double Error Detection).
+
+Reed-Solomon corrige errores de símbolos, incluidos errores en ráfaga.
 
 Hash criptográfico: resumen de longitud definida; comprueba integridad frente a una referencia fiable, no autenticidad por sí solo.
 
@@ -619,6 +587,9 @@ config:
     fontSize: '15px'
   flowchart:
     htmlLabels: false
+    subGraphTitleMargin:
+      top: 6
+      bottom: 24
     nodeSpacing: 14
     rankSpacing: 20
     padding: 8

@@ -16,7 +16,7 @@ PCI-SIG especifica una tasa nominal de 128 GT/s por carril para PCIe 7.0. Las tr
 
 ## Pregunta 4 · A
 
-Little-endian coloca primero el byte de menor peso en la dirección más baja. Desde esa dirección se leen D4, C3, B2 y A1. [Bloque II, tema 1, § 2.6](../../bloque-02-tecnologia-basica/tema-01.md#26-otros-códigos-numéricos-y-orden-de-bytes).
+Es serie porque los bits viajan sucesivamente por la línea de datos. Es síncrona porque el emisor y el receptor comparten la referencia temporal del reloj. [Bloque II, tema 1, § 3.2](../../bloque-02-tecnologia-basica/tema-01.md#32-modalidades-de-transmisión).
 
 ## Pregunta 5 · B
 

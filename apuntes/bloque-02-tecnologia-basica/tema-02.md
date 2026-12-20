@@ -74,15 +74,17 @@ Las formas de los conectores de vídeo se ilustran en [8.4](#84-interfaces-de-v�
 
 #### 2.1.3. Protocolos de comunicación
 
-Un <u>protocolo</u> establece el formato, el orden y el significado de los mensajes que intercambian los equipos. Un mismo protocolo de aplicación puede funcionar sobre distintos enlaces de red, como Ethernet y Wi-Fi.
+Un <u>protocolo</u> define cómo se comunican dos equipos: qué mensajes intercambian, en qué orden y qué significan. No identifica la forma del conector. Por ejemplo, IPP puede funcionar sobre una red Ethernet o Wi-Fi.
 
-| Función | Protocolos y variantes |
+| Función | Protocolos y uso |
 | --- | --- |
-| Impresión en red | IPP (Internet Printing Protocol) permite enviar, consultar y cancelar trabajos. IPP 1.1 es la base de las versiones 2.0, 2.1 y 2.2, que amplían los requisitos para distintos entornos de impresión. |
-| Supervisión en red | SNMP (Simple Network Management Protocol) consulta y notifica estados, contadores y alertas de dispositivos como impresoras. |
-| Acceso a SSD | NVMe (Non-Volatile Memory Express) define cómo el equipo envía órdenes a la unidad. En un PC se usa habitualmente sobre PCIe. |
-
-El uso de estos protocolos se desarrolla en [4.5. Impresión local y en red](#45-impresión-local-y-en-red) y [6.5. Interfaces y protocolos de almacenamiento](#65-interfaces-y-protocolos-de-almacenamiento).
+| Impresión en red | **IPP** envía, consulta y cancela trabajos; IPP 1.1 sirve de base a las versiones 2.x. **LPR/LPD** envía trabajos a una cola remota; **RAW/JetDirect** los envía directamente a la impresora, normalmente por TCP 9100. |
+| Supervisión en red | **SNMP** consulta el estado y los contadores de dispositivos, como impresoras, y permite recibir avisos. |
+| Escaneado en red | **eSCL** permite a un cliente solicitar un escaneo y recibir la imagen. |
+| Acceso a SSD | **NVMe** define las órdenes que usa un equipo para acceder a la unidad; en un PC se utiliza habitualmente sobre PCIe. |
+| Almacenamiento por USB | **BOT** y **UAS (UASP)** transportan órdenes de almacenamiento por USB; UAS admite varias órdenes pendientes. |
+| Almacenamiento en red | **iSCSI** transporta comandos SCSI sobre TCP/IP para acceder a bloques. **SMB** y **NFS** permiten acceder a archivos compartidos. |
+| Videoconferencia | **SIP** establece y finaliza sesiones; **RTP** transporta audio y vídeo en tiempo real; **RTCP** informa sobre la recepción. |
 
 ### 2.2. USB
 
@@ -1621,6 +1623,8 @@ Configuración: cámara, micrófono, altavoces, permisos, actualizaciones y cone
 
 ## Fuentes normativas y oficiales
 
+- [Mopria Alliance — Especificación eSCL](https://mopria.org/specifications).
+- [IETF — RFC 7143, iSCSI](https://datatracker.ietf.org/doc/html/rfc7143).
 - [Boletín Oficial del Estado, convocatoria del Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado, anexo V (BOE-A-2026-24839)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).
 - [USB Implementers Forum — USB 3.2](https://www.usb.org/usb-32-0).
 - [USB Implementers Forum — USB4](https://usb.org/usb4).

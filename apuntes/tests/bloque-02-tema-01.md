@@ -25,12 +25,12 @@
 - c) 64 GT/s.
 - d) 32 GT/s.
 
-**4.** Se almacena 0xA1B2C3D4 en cuatro bytes en little-endian. ¿Cuál es el orden desde la dirección menor?
+**4.** Un enlace envía un bit detrás de otro por una línea de datos y usa una línea de reloj común para indicar cuándo leerlos. ¿Cómo se clasifica la transmisión?
 
-- a) D4 C3 B2 A1.
-- b) A1 B2 C3 D4.
-- c) 4D 3C 2B 1A.
-- d) B2 A1 D4 C3.
+- a) Serie y síncrona.
+- b) Serie y asíncrona.
+- c) Paralela y síncrona.
+- d) Paralela y asíncrona.
 
 **5.** Al delimitar la ISA de un procesador, señale el aspecto que se está especificando.
 
