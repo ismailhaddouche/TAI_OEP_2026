@@ -359,18 +359,20 @@ JDBC proporciona una API estándar para ejecutar SQL mediante controladores espe
 Los parámetros JDBC usan índices desde **1**. La parametrización separa datos e instrucciones SQL y ayuda a prevenir inyección SQL. Ejemplo de fragmento JDBC dentro de un método con conexión `con` disponible:
 
 ```java
-String sql = "SELECT nombre FROM alumno WHERE id = ?";
+String sql = "SELECT nombre_alumno FROM alumno WHERE id_alumno = ?";
 try (PreparedStatement ps = con.prepareStatement(sql)) {
-    ps.setInt(1, 10);
+    ps.setString(1, "A1");
     try (ResultSet rs = ps.executeQuery()) {
         while (rs.next()) {
-            System.out.println(rs.getString("nombre"));
+            System.out.println(rs.getString("nombre_alumno"));
         }
     }
 }
 ```
 
-El cursor del resultado comienza antes de la primera fila. El fragmento requiere importaciones de `java.sql` y gestión de `SQLException`. Un pool reutiliza conexiones físicas: cerrar la conexión lógica la devuelve normalmente al pool. `DataSource` no implica necesariamente pooling.
+`setString(1, "A1")` asocia `A1` al primer `?`. `executeQuery()` devuelve un cursor situado antes de la primera fila. Cada `next()` avanza: si hay una fila, se imprime su nombre; si no, termina el bucle. El ejemplo requiere `java.sql` y gestión de `SQLException`.
+
+Si hay un pool, cerrar la conexión lógica suele devolverla al pool para reutilizar la conexión física. `DataSource` por sí solo no garantiza pooling.
 
 ### 3.2. ORM y Jakarta Persistence (JPA)
 
@@ -812,6 +814,22 @@ Visual Basic .NET utiliza `Dim`, `Sub`, `Function`, `Imports`, `ByVal` y `ByRef`
 | `String` / `boolean` | `string` / `bool` |
 | `System.out.println()` | `Console.WriteLine()` |
 | `try-with-resources` | Sentencia `using` |
+
+El mismo contrato de notificación del [tema 4](tema-04.md#33-realización-de-interfaces) se expresa en C# con `:` en lugar de `implements`:
+
+```csharp
+interface INotificador
+{
+    void Enviar(string mensaje);
+}
+
+class NotificadorConsola : INotificador
+{
+    public void Enviar(string mensaje) => System.Console.WriteLine(mensaje);
+}
+```
+
+Dentro de `Main`, `INotificador canal = new NotificadorConsola();` crea el objeto y guarda su referencia. `canal.Enviar("Matrícula registrada");` está permitido por la interfaz, pero se ejecuta el método de la clase concreta y se imprime el mensaje. Implementar una interfaz no exige usar `override`.
 
 ### 6.6. Colecciones, LINQ y bibliotecas
 

@@ -23,7 +23,7 @@ ISO/IEC 25010:2023 describe la calidad del producto software. Dentro de ese mode
 | Experiencia de usuario (UX, User Experience) | Considerar percepciones y respuestas derivadas del uso. | Confianza durante el trámite. |
 | Ajuste razonable | Adaptación necesaria en un caso particular sin carga desproporcionada o indebida. | Formato alternativo accesible. |
 
-Un formulario puede ser operable con teclado y aun así resultar poco usable si su orden es confuso o los mensajes de error no ayudan a corregir el problema. Prever esas necesidades desde el inicio pertenece al diseño universal; resolver una barrera concreta con una adaptación individual puede requerir un ajuste razonable.
+Un formulario operable por teclado puede seguir siendo poco usable si no explica cómo corregir un error. El teclado elimina una barrera de acceso; el mensaje claro facilita completar el trámite. Diseñar ambas opciones desde el principio no excluye adaptar un caso particular.
 
 ### 1.2. Barreras y principios del diseño universal
 

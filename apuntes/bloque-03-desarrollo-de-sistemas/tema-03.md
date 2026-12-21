@@ -162,7 +162,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-Cada matrícula pertenece a un alumno y a un curso. El par de identificadores constituye la clave primaria compuesta. Cada alumno pertenece a un centro; un centro, curso o alumno puede no tener filas dependientes.
+Un alumno puede matricularse en varios cursos y un curso admite varios alumnos: es una [relación N∶M](tema-01.md#44-transformación-de-una-relación-muchos-a-muchos-nm). Se lleva a SQL mediante `matricula`: cada fila enlaza un alumno y un curso, y guarda la nota. La PK compuesta impide repetir el mismo par; cada identificador es también una FK. Un alumno sin matrícula existe en `alumno`, no en `matricula`. En cambio, cada alumno pertenece a un centro, así que la FK `id_centro` va directamente en `alumno`.
 
 ### 2.2. Tipos y restricciones
 
@@ -648,7 +648,7 @@ ROWID representa la localización de una fila en una tabla ordinaria; no es una 
 
 ### 4.1. CROSS JOIN y producto cartesiano
 
-Un <u>JOIN</u> (reunión) combina filas de dos fuentes; salvo CROSS JOIN, la correspondencia se establece mediante una condición explícita o implícita. Una reunión no modifica los datos originales. El producto cartesiano CROSS JOIN genera todas las parejas posibles. Si hay n y m filas, genera n × m parejas.
+Un <u>JOIN</u> (reunión) combina filas de dos fuentes sin modificarlas. `CROSS JOIN` no busca coincidencias: genera todas las parejas posibles (n × m si las fuentes tienen n y m filas).
 
 ```sql
 SELECT a.id_alumno, c.id_curso
@@ -681,38 +681,7 @@ No se obtiene Pablo ni Redes porque no tienen matrícula. La correspondencia ent
 
 ### 4.3. LEFT JOIN, RIGHT JOIN y FULL OUTER JOIN
 
-El tipo de unión decide qué filas sobreviven cuando no hay pareja. `INNER JOIN` conserva solo parejas; `LEFT JOIN` conserva todas las filas de la tabla izquierda; `RIGHT JOIN`, las de la derecha; `FULL OUTER JOIN`, las de ambos lados. En el ejemplo se emparejan filas por igualdad de sus identificadores, que son únicos y no nulos.
-
-| A.id | A.valor |
-| --- | --- |
-| 1 | A1 |
-| 2 | A2 |
-
-| B.id | B.valor |
-| --- | --- |
-| 2 | B2 |
-| 3 | B3 |
-
-**Representación gráfica de los tipos de JOIN**
-
-![Tipos de JOIN: INNER, LEFT, RIGHT, FULL y CROSS](../../recursos/ejemplos/sql-joins.svg)
-
-Rayado azul: parejas o filas incluidas; blanco: excluidas. Con claves repetidas, cada pareja coincidente genera una fila. CROSS JOIN genera todas las parejas. Sin ORDER BY no se garantiza el orden.
-
-| Tipo | A.id | B.id | A.valor | B.valor |
-| --- | --- | --- | --- | --- |
-| `INNER JOIN` | 2 | 2 | A2 | B2 |
-| `LEFT JOIN` | 1 | NULL | A1 | NULL |
-| `LEFT JOIN` | 2 | 2 | A2 | B2 |
-| `RIGHT JOIN` | 2 | 2 | A2 | B2 |
-| `RIGHT JOIN` | NULL | 3 | NULL | B3 |
-| `FULL OUTER JOIN` | 1 | NULL | A1 | NULL |
-| `FULL OUTER JOIN` | 2 | 2 | A2 | B2 |
-| `FULL OUTER JOIN` | NULL | 3 | NULL | B3 |
-
-Un OUTER JOIN completa con NULL las columnas de la fuente sin correspondencia. No equivale a UNION, que combina filas de resultados compatibles.
-
-Número de filas: INNER JOIN = parejas coincidentes; LEFT JOIN = parejas coincidentes + filas izquierdas sin pareja; RIGHT JOIN = parejas coincidentes + filas derechas sin pareja; FULL OUTER JOIN = parejas coincidentes + filas sin pareja de ambos lados. LEFT JOIN puede devolver más filas que la tabla izquierda si una fila tiene varias coincidencias.
+`LEFT JOIN` conserva todas las filas de la fuente izquierda. Por ejemplo, al partir de `alumno` y unir `matricula`, se obtiene una fila por matrícula coincidente. Si un alumno no tiene ninguna, se conserva su fila y SQL completa las columnas de `matricula` con `NULL`.
 
 ```sql
 SELECT a.id_alumno, m.id_curso, m.nota
@@ -729,7 +698,22 @@ ORDER BY a.id_alumno, m.id_curso;
 | A3 | C2 | 6 |
 | A4 | NULL | NULL |
 
-RIGHT JOIN conserva todas las filas de la derecha; se puede reescribir intercambiando las tablas y utilizando LEFT JOIN. FULL OUTER JOIN conserva las no coincidentes de ambos lados; MySQL 8.4 no dispone de FULL OUTER JOIN nativo.
+A1 aparece dos veces porque tiene dos matrículas. A4 aparece una vez sin curso ni nota: esos nulos los genera el `JOIN`, no proceden de una matrícula guardada. Un `INNER JOIN` omitiría A4.
+
+**Representación gráfica de los tipos de JOIN**
+
+![Tipos de JOIN: INNER, LEFT, RIGHT, FULL y CROSS](../../recursos/ejemplos/sql-joins.svg)
+
+Si A contiene los identificadores 1 y 2, y B contiene 2 y 3 (todos únicos y no nulos), al unirlos por igualdad se obtiene:
+
+| Unión | Pares de identificadores (A.id, B.id) |
+| --- | --- |
+| `INNER JOIN` | (2, 2) |
+| `LEFT JOIN` | (1, NULL), (2, 2) |
+| `RIGHT JOIN` | (2, 2), (NULL, 3) |
+| `FULL OUTER JOIN` | (1, NULL), (2, 2), (NULL, 3) |
+
+`RIGHT JOIN` equivale a intercambiar las fuentes y usar `LEFT JOIN`. MySQL 8.4 no ofrece `FULL OUTER JOIN` nativo. Una reunión combina columnas de filas emparejadas; `UNION` reúne filas de resultados compatibles. Sin `ORDER BY`, no se garantiza el orden.
 
 ### 4.4. Diferencia entre ON y WHERE en OUTER JOIN
 
@@ -751,47 +735,7 @@ ORDER BY a.id_alumno;
 | A3 | NULL |
 | A4 | NULL |
 
-Si la condición m.id_curso = 'C1' se traslada a WHERE, se eliminan A3 y A4: el resultado queda limitado a las dos coincidencias. ON decide qué parejas se consideran coincidentes; WHERE filtra las filas resultantes, incluidas las que se completaron con nulos.
-
-**Efecto de la posición del filtro en LEFT JOIN**
-
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    A["Alumnos y matrículas"] --> B["Filtro de C1 en ON"]
-    A --> C["Filtro de C1 en WHERE"]
-    B --> D["LEFT JOIN: conserva alumnos"]
-    C --> E["LEFT JOIN sin filtro de curso"]
-    E --> F["WHERE: elimina otras filas"]
-    D --> G["A1: C1<br/>A2: C1<br/>A3: NULL<br/>A4: NULL"]
-    F --> H["A1: C1<br/>A2: C1"]
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class A principal;
-    class B,C categoria;
-    class D,E,F,G,H detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
+El filtro en `ON` deja a A3 sin coincidencia porque solo tiene matrícula en C2; a A4 tampoco le encuentra pareja. Ambos se conservan con `NULL`. Si el filtro `m.id_curso = 'C1'` se coloca en `WHERE`, se aplica después de la unión: elimina tanto la fila de A3 en C2 como la fila de A4 con `NULL`. Solo quedan A1 y A2.
 
 ### 4.5. OUTER JOIN y WHERE IS NULL
 
@@ -945,9 +889,7 @@ Resultado: A1. UNION daría A1, A2 y A3; UNION ALL devolvería cuatro filas, dos
 
 ### 6.1. Subconsultas escalares y de varias filas
 
-Los predicados cuantificados comparan un valor con un conjunto: `x > ALL (subconsulta)` exige que x sea mayor que todos los valores devueltos; `x > ANY (subconsulta)` exige al menos una comparación verdadera. ALL sobre un conjunto vacío es verdadero y ANY es falso; los valores NULL pueden producir resultado desconocido conforme a la lógica trivaluada. Una subconsulta con `GROUP BY` puede devolver un valor agregado por grupo.
-
-Una subconsulta es una consulta incluida en otra expresión o consulta. Una subconsulta escalar devuelve una columna y como máximo una fila; si no devuelve filas, su valor es NULL, y si devuelve varias, Oracle genera el error ORA-01427.
+Una <u>subconsulta</u> es una consulta dentro de otra. Una subconsulta escalar devuelve una sola columna: si da una fila, se toma su valor; si no da ninguna, se toma `NULL`; si da varias, Oracle devuelve ORA-01427. Con `GROUP BY` puede haber una fila agregada por grupo.
 
 ```sql
 SELECT id_alumno, id_curso, nota
@@ -969,7 +911,7 @@ WHERE id_alumno IN (
 ORDER BY id_alumno;
 ```
 
-Resultado: Ana y Luis. IN comprueba pertenencia; ANY o SOME comprueba si al menos una comparación es verdadera y ALL exige todas. Para una subconsulta vacía, ANY es falso y ALL verdadero; los valores nulos pueden producir UNKNOWN.
+Resultado: Ana y Luis. `IN` comprueba pertenencia. `x > ANY` (también `SOME`) exige superar al menos un valor; `x > ALL`, superarlos todos. Si la subconsulta está vacía, `ANY` es falso y `ALL`, verdadero. Los nulos pueden dar `UNKNOWN`.
 
 ### 6.2. Subconsultas correlacionadas y EXISTS
 

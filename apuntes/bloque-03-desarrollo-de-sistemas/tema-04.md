@@ -8,8 +8,6 @@
 
 La <u>programación orientada a objetos</u> (POO, Object-Oriented Programming u OOP) organiza el software mediante objetos que mantienen estado y ofrecen operaciones para colaborar entre sí. Una clase describe un conjunto de objetos con propiedades y comportamiento comunes. El diseño orientado a objetos decide qué responsabilidades corresponden a cada objeto y cómo se relacionan.
 
-La POO utiliza algoritmos, funciones y estructuras de datos dentro de abstracciones. Ejemplo: Alumno tiene identificador y nombre; Matricula vincula alumno y curso y permite calificar.
-
 | Enfoque | Organización principal |
 | --- | --- |
 | Procedimental | Funciones y procedimientos que operan sobre datos. |
@@ -135,9 +133,7 @@ El signo ~ indica acceso de paquete del constructor; - identifica atributos priv
 
 #### 2.1.2. Creación de objetos y referencias
 
-La expresión `new Alumno("A1", "Ana")` crea una instancia e invoca su constructor. En la declaración `Alumno a = new Alumno("A1", "Ana");`, Alumno es el tipo declarado, a es la variable que almacena la referencia y new inicia la creación del objeto. Los argumentos A1 y Ana son los valores con los que se inicializa.
-
-Los fragmentos de uso del tema se sitúan dentro de un método ejecutable, por ejemplo main; las declaraciones de clases se sitúan fuera de él. Los ejemplos son independientes salvo cuando se indica que reutilizan clases anteriores.
+El siguiente fragmento puede ejecutarse dentro de `main` con la clase `Alumno` ya declarada.
 
 ```java
 Alumno a = new Alumno("A1", "Ana");
@@ -145,7 +141,7 @@ Alumno b = new Alumno("A2", "Luis");
 Alumno c = a;
 ```
 
-Las tres variables contienen referencias; existen dos objetos. La asignación c = a copia la referencia, no crea un tercer alumno. En Java, a == c es verdadero; a == b es falso. Una referencia null no identifica ningún objeto y no permite invocar un método de instancia.
+Cada `new Alumno(...)` crea un objeto. Su constructor guarda el identificador y el nombre recibidos. `a` apunta al objeto de Ana y `b`, a otro objeto. `c = a` copia solo la referencia: hay tres variables, pero dos objetos. Por eso `a == c` es verdadero y `a == b`, falso. Con `null` no hay objeto al que llamar.
 
 **Referencias y objetos en memoria (representación conceptual)**
 
@@ -730,14 +726,18 @@ class NotificadorConsola implements Notificador {
 }
 ```
 
-NotificadorCorreo puede implementar el mismo contrato mediante un servicio de correo. El cliente puede declarar una referencia de tipo Notificador e inicializarla con una instancia de NotificadorConsola. No puede crear directamente una instancia con new Notificador() sin proporcionar una implementación.
+El cliente declara una referencia del tipo de la interfaz, pero crea un objeto de una clase concreta:
 
 ```java
 Notificador canal = new NotificadorConsola();
 canal.enviar("Matrícula registrada");
 ```
 
-La salida es «Matrícula registrada». El tipo de la referencia (`Notificador`) determina qué operaciones puede invocar el cliente. La clase del objeto (`NotificadorConsola`) determina qué implementación de `enviar` se ejecuta. En Java 17, una interfaz puede declarar métodos abstractos, default, static y privados conforme a las reglas del lenguaje; sus campos son constantes public static final. Una interfaz no posee un constructor de instancia. Una clase abstracta puede implementar parcialmente una interfaz y dejar que las subclases concretas completen el contrato. La línea discontinua con triángulo hueco se dirige a la interfaz. En Java se emplea implements para realizar una interfaz y extends para extender una clase o una interfaz según corresponda.
+1. `new NotificadorConsola()` crea el objeto y `canal` guarda su referencia. La interfaz no se puede instanciar directamente.
+2. El compilador admite `canal.enviar(...)` porque `enviar` forma parte del contrato de `Notificador`.
+3. Se ejecuta el método de `NotificadorConsola` y se imprime «Matrícula registrada». Si se inicializa `canal` con un `NotificadorCorreo`, la misma llamada usa el método de esa clase.
+
+En Java 17, una interfaz admite métodos abstractos, `default`, `static` y privados según las reglas del lenguaje; sus campos son `public static final`. Una clase abstracta puede dejar parte del contrato sin implementar. En UML, el triángulo hueco con línea discontinua apunta a la interfaz. Una clase usa `implements`; una interfaz que amplía otra usa `extends`.
 
 | Característica | Clase abstracta | Interfaz |
 | --- | --- | --- |
@@ -813,17 +813,13 @@ for (Figura figura : figuras) {
 System.out.println(total);
 ```
 
-El tipo declarado de la variable del bucle es Figura en las tres iteraciones.
-
 | Iteración | Tipo real | Área | Total |
 | --- | --- | ---: | ---: |
 | 1 | Rectangulo | 12 | 12 |
 | 2 | Circulo | 12,56637 | 24,56637 |
 | 3 | Rectangulo | 10 | 34,56637 |
 
-La salida numérica es aproximadamente 34,56637. Cada objeto conoce su forma de calcular el área. El bucle no necesita comprobar si se trata de un círculo o un rectángulo; al añadir una nueva Figura concreta que implemente area, puede procesarla sin modificar el bucle.
-
-En compilación se comprueba que la operación existe en el tipo declarado; en ejecución se selecciona el método según el tipo real del receptor.
+El compilador comprueba que `Figura` declara `area()`; en cada iteración se ejecuta el método del objeto concreto. Así, el mismo bucle admite nuevas figuras sin comprobar su clase ni cambiar la llamada.
 
 #### 3.5.2. Enlace estático y dinámico
 

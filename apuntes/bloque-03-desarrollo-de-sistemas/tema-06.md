@@ -19,7 +19,9 @@ La <u>arquitectura cliente/servidor</u> distribuye responsabilidades entre clien
 | Red o IPC (Inter-Process Communication) | Comunicación entre procesos. |
 | Almacenamiento | Conservación de datos persistentes. |
 
-El servidor atiende peticiones concurrentes mediante procesos, hilos, pools o bucles de eventos. Los límites de concurrencia protegen recursos compartidos. Frente al modelo centralizado, que concentra el procesamiento en un ordenador central, los sistemas distribuidos reparten funciones. En P2P (Peer-to-Peer), los nodos pueden desempeñar ambos roles.
+En una consulta de matrículas, el navegador pide los datos a la aplicación. Esta responde al navegador como servidor, pero actúa como cliente al consultar el sistema gestor de bases de datos (SGBD).
+
+El servidor atiende peticiones concurrentes con procesos, hilos, pools o bucles de eventos y puede limitar su número para proteger recursos. Un sistema centralizado concentra el procesamiento; uno distribuido lo reparte. En P2P (Peer-to-Peer), los nodos pueden ejercer ambos roles.
 
 ### 1.2. Tipos de clientes y servidores
 
@@ -83,7 +85,7 @@ En el modelo clásico, presentación, negocio y datos constituyen las tres capas
 | Three-tier | Cliente, servidor de aplicaciones y servidor de datos. |
 | N-tier | Niveles adicionales: frontal web, proxy inverso, caché y servicios especializados. |
 
-SGBD (sistema gestor de bases de datos) administra datos persistentes. En dos niveles, JDBC o ADO.NET permiten acceder directamente al SGBD. Tres niveles centraliza reglas y permisos y evita exponer la base de datos a cada cliente.
+En dos niveles el cliente llega directamente al SGBD, por ejemplo mediante JDBC o ADO.NET. En tres niveles solo el servidor de aplicaciones accede al SGBD: centraliza reglas y permisos.
 
 **Arquitectura de tres niveles**
 

@@ -34,7 +34,7 @@ npm, PyPI, Maven Central y NuGet distribuyen dependencias. Nexus Repository y JF
 | Monorepo | Varios componentes en un repositorio; facilita cambios coordinados. |
 | Multirepo | Repositorios independientes; favorece autonomía y permisos separados. |
 
-En un proyecto se separan habitualmente `src/` (código), `tests/` (pruebas), `docs/` (documentación) y configuración. `package.json` declara dependencias y scripts npm; `package-lock.json` registra versiones resueltas. `.gitignore` no deja de rastrear archivos ya versionados. No deben incluirse secretos ni datos de producción.
+En un proyecto, `src/`, `tests/` y `docs/` separan código, pruebas y documentación. En npm, `package.json` declara dependencias y scripts; `package-lock.json` fija sus versiones resueltas. `.gitignore` no deja de rastrear archivos ya versionados. El repositorio no debe contener secretos ni datos de producción.
 
 ### 1.2. Gestión de configuración
 
@@ -477,7 +477,7 @@ Integración top-down (arriba abajo), bottom-up (abajo arriba), combinada o big 
 
 ### 5.3. Técnicas de prueba
 
-Las pruebas estáticas examinan los productos del desarrollo sin ejecutar el software, mediante revisiones o análisis estático. Las dinámicas requieren su ejecución. Las técnicas de caja negra derivan los casos de prueba de la especificación, mientras que las de caja blanca utilizan la estructura interna del programa. La caja gris combina la perspectiva externa con un conocimiento parcial de la implementación. Las técnicas basadas en la experiencia incluyen las pruebas exploratorias, la predicción de errores y las listas de comprobación.
+Revisar el código sin ejecutarlo es una prueba estática; ejecutarlo es una prueba dinámica. Para comprobar un requisito que admite usuarios desde los 18 años, caja negra elige edades a partir del requisito (17, 18 y 19); caja blanca examina el código y busca ejecutar ambos resultados de su condición. Caja gris parte de la perspectiva externa con conocimiento parcial del interior. Las técnicas basadas en la experiencia incluyen exploración, predicción de errores y listas de comprobación.
 
 | Caja negra | Finalidad |
 | --- | --- |
@@ -492,13 +492,11 @@ Caja blanca: cobertura de sentencias, cobertura de ramas y caminos de control. C
 
 #### 5.3.1. Complejidad ciclomática
 
-La <u>complejidad ciclomática de McCabe</u> mide cuántos caminos linealmente independientes forman una base del flujo de control. No es el número total de rutas que puede seguir el programa. Sirve para diseñar pruebas estructurales.
+La <u>complejidad ciclomática de McCabe</u> mide cuántos caminos independientes forman una base del flujo de un programa. Se usa para preparar pruebas de sus ramas; no cuenta todas las combinaciones posibles.
 
-En un flujo conectado con una entrada y una salida, se calcula como aristas menos nodos más 2. Si todas las decisiones tienen dos salidas, equivale al número de decisiones más 1. Dos decisiones binarias sucesivas dan una complejidad de 3, aunque pueda haber cuatro combinaciones de resultados.
+Si un flujo conectado tiene una entrada, una salida y todas las decisiones son binarias, se cuenta **una unidad más que el número de decisiones**. En el dibujo hay dos decisiones, A y D: la complejidad es **3**, aunque se puedan combinar las respuestas de ambas de cuatro maneras.
 
-El grafo del ejemplo tiene 8 aristas y 7 nodos. En su representación plana se distinguen dos regiones interiores y una exterior.
-
-![Dos decisiones sucesivas en A y D. Cada decisión abre dos ramas que vuelven a unirse, delimitando dos regiones interiores y una exterior.](../../recursos/imagenes/grafo-flujo-regiones-mccabe.svg)
+![Dos decisiones sucesivas en A y D. Cada decisión abre dos ramas que vuelven a unirse.](../../recursos/imagenes/grafo-flujo-regiones-mccabe.svg)
 
 ### 5.4. Pruebas no funcionales
 

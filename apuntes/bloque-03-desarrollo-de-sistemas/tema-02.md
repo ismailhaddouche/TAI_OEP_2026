@@ -152,29 +152,19 @@ Las variables se inicializan antes de leerlas. DIV y MOD se aplican a enteros no
 
 ### 1.5. Complejidad temporal y espacial
 
-La <u>complejidad temporal</u> expresa cómo crece el número de operaciones con el tamaño n de la entrada; la espacial expresa cómo crece la memoria utilizada. La complejidad espacial auxiliar mide la memoria adicional a la entrada, incluyendo la pila de llamadas cuando existe recursividad. Las operaciones elementales se consideran de coste constante salvo que se especifique otro modelo.
+La <u>complejidad temporal</u> describe cómo crece el trabajo cuando aumenta el número de entradas, representado por n. La <u>complejidad espacial</u> describe cómo crece la memoria; la auxiliar cuenta solo la memoria adicional, incluida la pila de llamadas de una función recursiva. No expresan segundos ni bytes concretos.
 
-| Notación | Significado |
+| Crecimiento | Ejemplo |
 | --- | --- |
-| O(f(n)) | Cota superior asintótica. |
-| Ω(f(n)) | Cota inferior asintótica. |
-| Θ(f(n)) | Cota ajustada: superior e inferior del mismo orden. |
+| Constante, O(1) | Leer un elemento del vector por su índice. |
+| Logarítmico, O(log n) | Buscar en un vector ordenado descartando la mitad en cada paso. |
+| Lineal, O(n) | Recorrer un vector de principio a fin. |
+| O(n log n) | Dividir los datos en mitades y recorrerlos en cada nivel al mezclarlos. |
+| Cuadrático, O(n²) | Comparar todos los elementos de un vector con todos los de otro del mismo tamaño. |
 
-Estas notaciones no son sinónimos de peor, mejor y caso medio: cualquiera de ellas puede describir el crecimiento de un caso concreto. El peor caso considera el máximo coste entre entradas del mismo tamaño; el mejor, el mínimo; el caso medio requiere una distribución de entradas. El análisis amortizado estudia el coste total de una secuencia de operaciones sin necesidad de probabilidades.
+Si recorres n elementos dos veces seguidas, haces dos recorridos de n pasos: el crecimiento sigue siendo lineal. Si dentro de cada uno de los n pasos haces otro recorrido de n pasos, el crecimiento es cuadrático. Se supone que cada paso básico cuesta lo mismo.
 
-| Complejidad | Ejemplo | Número de operaciones representativo |
-| --- | --- | --- |
-| O(1) | Acceder a una posición de array. | Constante. |
-| O(log n) | Búsqueda binaria. | Reducción a la mitad. |
-| O(√n) | Búsqueda por salto. | Bloques de tamaño próximo a √n. |
-| O(n) | Sumar un vector. | Una operación principal por elemento. |
-| O(n log n) | Ordenación por mezcla. | Recorridos por niveles de división. |
-| O(n²) | Burbuja o dos recorridos completos anidados. | Proporcional al cuadrado. |
-| O(2ⁿ) | Cota de una recursión binaria ingenua. | Crecimiento exponencial. |
-
-Para n = 1.024, log₂ n = 10, n = 1.024 y n² = 1.048.576. Son órdenes de crecimiento, no tiempos reales.
-
-Un bucle con n iteraciones de coste constante tiene tiempo Θ(n); dos recorridos completos consecutivos tienen coste Θ(n + n) = Θ(n), mientras que dos recorridos anidados de n iteraciones cada uno tienen Θ(n²). Un bucle que divide repetidamente un tamaño positivo por dos hasta llegar a uno tiene Θ(log n). Si el cuerpo llama a otra operación, se incluye el coste de esta. No basta contar la cantidad de bucles escritos: importa cuántas veces se ejecuta cada operación.
+**O** indica hasta qué orden puede crecer el coste, **Ω** indica el límite inferior y **Θ** indica que ambos coinciden. Por ejemplo, dos recorridos consecutivos de n pasos tienen coste Θ(n); dos recorridos de n pasos anidados, Θ(n²). El peor caso es la entrada que exige más trabajo para un mismo tamaño; no es sinónimo de O. El coste amortizado se obtiene repartiendo el trabajo total entre una secuencia de operaciones; por ejemplo, muchas inserciones en un vector dinámico son rápidas aunque alguna obligue a copiar todos sus datos.
 
 ## 2. Representación de los datos
 
@@ -258,7 +248,7 @@ Conversión de texto a número: Java `Integer.parseInt("42")` devuelve int y lan
 | Negación aritmética | `-x` | −(−3) = 3 |
 | Asignación | `←` | x ← x + 1 |
 
-Para enteros no negativos a y b, con b mayor que cero, se cumple a = (a DIV b) × b + (a MOD b), y el resto está entre cero y b − 1. La división por cero no es una operación válida en estos algoritmos. Con operandos negativos, la definición de cociente y resto puede variar entre lenguajes.
+Con enteros no negativos, `7 DIV 2` da 3: caben tres grupos de dos. `7 MOD 2` da 1: es lo que sobra y siempre es menor que el divisor. No se puede dividir entre cero. Con negativos, el cociente y el resto dependen del lenguaje.
 
 En C11, el cociente entero trunca hacia cero y el resto de un dividendo negativo puede ser negativo. La condición `n % 2 != 0` identifica un impar de cualquier signo.
 
@@ -332,7 +322,9 @@ La asignación se expresa como instrucción independiente. Las operaciones aritm
 | 10 − 3 − 2 | (10 − 3) − 2 | 5 |
 | NO (5 < 3 O 2 = 2) | NO verdadero | Falso |
 
-La <u>evaluación en cortocircuito</u> permite no evaluar el segundo operando de Y cuando el primero es falso, ni el segundo de O cuando el primero es verdadero. En Java y C#, `&&` y `||` tienen esta propiedad; `&` y `|` con operandos booleanos evalúan ambos. En Python, `and` y `or` también cortocircuitan, pero devuelven uno de sus operandos en vez de convertir necesariamente el resultado a un booleano. Con cortocircuito de izquierda a derecha, la condición b ≠ 0 Y a / b > 2 no ejecuta la división cuando b es cero. En los lenguajes concretos se deben comprobar los operadores que tienen esta propiedad.
+En `b != 0 && a / b > 2`, si `b` vale cero, la primera condición es falsa y no se ejecuta la división. Es la <u>evaluación en cortocircuito</u>: Y se detiene ante un primer operando falso; O, ante uno verdadero.
+
+En Java y C#, `&&` y `||` cortocircuitan; `&` y `|` con operandos booleanos evalúan ambos. En Python, `and` y `or` cortocircuitan y devuelven uno de los operandos, no necesariamente un booleano.
 
 ### 3.4. Operadores sobre bits y otros operadores
 
@@ -1535,17 +1527,14 @@ Cada nivel de mezcla procesa n elementos y la altura de división es O(log n). E
 
 #### 8.8.4. Comparación de complejidades de ordenación
 
-| Algoritmo | Mejor tiempo | Medio | Peor tiempo | Espacio auxiliar habitual | Estable |
-| --- | --- | --- | --- | --- | --- |
-| Burbuja sin optimizar | Θ(n²) | Θ(n²) | Θ(n²) | O(1) | Sí |
-| Burbuja optimizada | Θ(n) | Θ(n²) | Θ(n²) | O(1) | Sí |
-| Selección | Θ(n²) | Θ(n²) | Θ(n²) | O(1) | No |
-| Inserción | Θ(n) | Θ(n²) | Θ(n²) | O(1) | Sí |
-| Merge sort sobre arrays | Θ(n log n) | Θ(n log n) | Θ(n log n) | O(n) | Sí |
-| Quicksort clásico de dos particiones | Θ(n log n) | Θ(n log n) | Θ(n²) | O(log n) medio; O(n) peor | No |
-| Heapsort | O(n log n) | O(n log n) | Θ(n log n) | O(1) con ajuste iterativo | No |
+| Algoritmo habitual | Peor tiempo | ¿Estable? |
+| --- | --- | --- |
+| Burbuja, selección e inserción | O(n²) | Burbuja e inserción sí; selección no. |
+| Ordenación por mezcla (merge sort) | O(n log n) | Sí. |
+| Ordenación rápida (quicksort clásico) | O(n²) | No. |
+| Heapsort | O(n log n) | No. |
 
-La tabla se refiere a las implementaciones habituales descritas, con comparaciones de coste constante, claves distintas para el análisis de quicksort clásico y entradas equiprobables en el caso medio (o pivotes aleatorios). La estabilidad de burbuja e inserción requiere intercambiar o desplazar únicamente elementos estrictamente mayores; merge sort debe tomar primero el elemento izquierdo cuando las claves empatan. Heapsort construye un montículo (apartado 9.6.3) y extrae sucesivamente sus elementos prioritarios. También existen métodos que no se basan exclusivamente en comparar pares, como counting sort (O(n + k) en tiempo y espacio auxiliar para una variante estable, con k valores posibles) y radix sort, que ordena por grupos de dígitos mediante pasadas estables. Estos requieren supuestos específicos sobre las claves.
+Una ordenación es <u>estable</u> si conserva el orden original de elementos con la misma clave. Por ejemplo, si el registro A estaba antes que B y ambos tienen la misma nota, A debe seguir antes que B. Burbuja e inserción mantienen ese orden si no mueven claves iguales entre sí; mezcla debe tomar primero el elemento de la izquierda cuando hay empate. En quicksort, una partición equilibrada reduce el coste a O(n log n); un pivote que separa repetidamente un solo elemento produce el peor caso.
 
 | Lenguaje | Operaciones de búsqueda y ordenación |
 | --- | --- |
@@ -2113,7 +2102,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-Una matriz de adyacencia representa las conexiones mediante una tabla de V × V posiciones. Una lista de adyacencia almacena para cada vértice sus vecinos; requiere O(V + E) espacio, donde V es el número de vértices y E el número de aristas.
+Una matriz de adyacencia indica si dos vértices están conectados, con una fila y una columna por vértice. Una lista de adyacencia guarda junto a cada vértice solo sus vecinos.
 
 | Vértice | Vecinos en orden alfabético |
 | --- | --- |
@@ -2165,9 +2154,7 @@ En DFS se comienza con el conjunto visitados vacío. Ambos algoritmos presuponen
 | 4 | D | E |
 | 5 | E | Vacía |
 
-Con listas de adyacencia y marcas de visitado de acceso constante, BFS y DFS tienen tiempo O(V + E) para recorrer todo el grafo alcanzable y espacio auxiliar O(V). Con matriz de adyacencia, el tiempo puede ser O(V²). Si el grafo no está conectado, una llamada desde un origen solo recorre su componente alcanzable; un recorrido completo requiere iniciar nuevas búsquedas desde los vértices no visitados.
-
-BFS permite obtener caminos mínimos en número de aristas en grafos no ponderados; si todos los pesos son iguales y positivos, también minimiza el coste total. Para reconstruir un camino se registra el predecesor de cada vértice al descubrirlo. Para pesos no negativos distintos se utiliza, entre otros, el algoritmo de Dijkstra; para pesos negativos se requieren otros métodos. DFS permite estudiar conectividad, ciclos y ordenación topológica en grafos dirigidos acíclicos mediante procedimientos específicos.
+Desde un origen solo se visitan los vértices a los que se puede llegar. Si se quiere recorrer todo un grafo desconectado, hay que arrancar otra búsqueda en los vértices que queden sin visitar. BFS encuentra caminos con el mínimo número de aristas; si cada conexión tiene un coste distinto, ese mínimo no garantiza el menor coste. DFS permite explorar ramas y estudiar si hay ciclos.
 
 ### 9.9. Tablas hash y búsqueda por clave
 
@@ -2218,7 +2205,7 @@ flowchart TD
 
 En encadenamiento separado, cada cubeta contiene una colección de las claves asignadas a ella. Buscar 17 calcula primero el índice 2 y recorre la cadena hasta encontrarlo. En direccionamiento abierto se buscan posiciones alternativas dentro del propio array, por ejemplo mediante sondeo lineal.
 
-El factor de carga α = n/m relaciona el número de elementos n con el número de cubetas m. Con una distribución adecuada, un factor de carga controlado y operaciones de hash e igualdad de coste constante, la búsqueda, inserción y eliminación tienen coste esperado O(1) sin contar redimensionamientos. En el peor caso pueden ser O(n), por ejemplo si todas las claves colisionan. Redimensionar la tabla requiere reconstruir su distribución, con coste O(n).
+El factor de carga es la proporción entre elementos y cubetas. Si las claves se reparten bien y la tabla no se satura, buscar, insertar o borrar tiene coste esperado constante. Si todas las claves acaban en la misma cadena, buscar puede exigir recorrerlas todas. Al ampliar la tabla se redistribuyen las claves.
 
 Las tablas hash son apropiadas para búsquedas exactas por clave; no proporcionan necesariamente un orden de claves ni permiten realizar eficientemente consultas por intervalo.
 

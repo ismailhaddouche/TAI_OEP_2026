@@ -6,17 +6,11 @@
 
 ### 1.1. Arquitectura y tecnologías
 
-Una <u>aplicación web</u> es un sistema cuya interfaz utiliza tecnologías web, normalmente desde un navegador. Una página es un documento; un sitio agrupa recursos; una aplicación aporta funcionalidades. El navegador solicita recursos, analiza marcado, aplica estilos y ejecuta scripts. El servidor entrega recursos estáticos o genera respuestas dinámicas; no transmite necesariamente su código fuente.
+Una <u>aplicación web</u> ofrece funciones mediante una interfaz web. Una página es un documento y un sitio agrupa recursos. El servidor puede entregar archivos estáticos o generar respuestas dinámicas sin entregar su código fuente.
 
-| Tecnología | Función |
-| --- | --- |
-| HTML (HyperText Markup Language) | Estructura y significado del contenido. |
-| CSS (Cascading Style Sheets) | Presentación, distribución y adaptación visual. |
-| JavaScript | Comportamiento, eventos y comunicación desde el cliente. |
-| Back-end | Reglas de negocio, autenticación, persistencia y APIs. |
-| Full stack | Desarrollo de componentes de cliente y servidor. |
+En un formulario de matrícula, HTML (HyperText Markup Language) define los campos y sus etiquetas; CSS (Cascading Style Sheets) organiza su presentación; JavaScript puede reaccionar al envío y mostrar el resultado. Forman el front-end. El back-end aplica permisos y reglas, ofrece APIs y guarda la matrícula. Full stack abarca ambos lados.
 
-HTML y XML son lenguajes de marcado; CSS es un lenguaje de hojas de estilo; JavaScript es un lenguaje de programación. El front-end comprende la interfaz y comportamiento del cliente; el back-end, la lógica de servidor.
+HTML estructura el documento que ve el usuario. XML también es marcado, pero permite definir un vocabulario de datos propio, por ejemplo para intercambiar la matrícula con otro sistema.
 
 ### 1.2. Modelos de generación de páginas
 
@@ -285,7 +279,7 @@ p.aviso {
 }
 ```
 
-El selector precede al bloque de declaraciones `propiedad: valor;`. Los comentarios utilizan `/* ... */`.
+`p.aviso` selecciona párrafos con la clase `aviso`. Entre llaves, cada declaración asigna un valor a una propiedad, como `color`. Los comentarios usan `/* ... */`.
 
 | Forma de incorporación | Ejemplo |
 | --- | --- |
@@ -1389,7 +1383,7 @@ Web Push, APNs y FCM entregan notificaciones sujetas a permisos y restricciones;
 
 ### 11.2. Adaptación y calidad
 
-Responsive adapta diseño, entrada, orientación y densidad. Progressive enhancement ofrece funcionalidad básica y añade capacidades; graceful degradation conserva un funcionamiento aceptable si fallan. Es preferible detectar características a inferirlas solo por agente de usuario. Imágenes adaptables, carga diferida, compresión y reducción de recursos bloqueantes mejoran rendimiento.
+El [diseño adaptable](#44-responsive-y-animación) considera también la entrada, la orientación y la densidad. Progressive enhancement parte de una función básica y añade capacidades; graceful degradation mantiene una alternativa si fallan. Se prefiere detectar capacidades concretas a inferirlas del agente de usuario. Imágenes adaptables, carga diferida, compresión y menos recursos bloqueantes mejoran el rendimiento.
 
 ## Fuentes normativas y oficiales
 

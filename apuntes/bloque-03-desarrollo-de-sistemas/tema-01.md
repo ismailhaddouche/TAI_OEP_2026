@@ -1026,9 +1026,7 @@ erDiagram
 | E102 | O1 |
 | E103 | O2 |
 
-Cada expediente contiene el código de su órgano. El código O1 puede aparecer en varias filas de expediente sin dejar de ser único en organo. Si el expediente debe tener órgano, la clave foránea es obligatoria. Si se admite un expediente sin órgano asignado, la clave foránea puede aceptar `NULL`.
-
-La FK se sitúa en expediente (lado N): un único id_expediente en organo no representaría todos los expedientes. La FK no garantiza que cada órgano tenga al menos un expediente. Si existe ese mínimo inverso, debe imponerse mediante una restricción adicional.
+En el diagrama, un órgano puede tramitar varios expedientes. Por eso se escribe su identificador en cada fila de `expediente`: E101 y E102 apuntan a la misma fila O1 de `organo`. Si cada expediente necesita un órgano, se declara la FK `NOT NULL`; si puede quedar sin asignar, se admite `NULL`. La FK no obliga a que un órgano tenga algún expediente: ese mínimo requiere otra restricción.
 
 ### 4.3. Transformación de una relación 1∶1
 
@@ -1294,7 +1292,7 @@ Para el producto, sean R(A) = {a, b} y T(B) = {1, 2, 3}. La relación R × T tie
 | b | 2 |
 | b | 3 |
 
-Una reunión con condición equivale a R ⋈θ S = σθ(R × S); si θ contiene únicamente igualdades, es una equirreunión. La reunión natural añade una proyección que elimina las columnas comunes repetidas. Para esquemas sin atributos homónimos, equivale al producto cartesiano.
+Una reunión con condición conserva solo las parejas que cumplen la comparación. Si esta solo usa igualdades, es una equirreunión. La reunión natural compara las columnas del mismo nombre y las muestra una sola vez; si no hay columnas comunes, devuelve todas las parejas.
 
 #### 5.1.2. División relacional: ejemplo resuelto
 
@@ -1401,81 +1399,24 @@ XZ indica la unión de los conjuntos de atributos X y Z. De estos axiomas se ded
 | Unión | Si X → Y y X → Z, entonces X → YZ. |
 | Descomposición | Si X → YZ, entonces X → Y y X → Z. |
 
-Los axiomas de Armstrong son correctos y completos para inferir dependencias funcionales: solo permiten deducir dependencias válidas y permiten obtener todas las que se deducen de F. El cierre F⁺ es el conjunto de esas dependencias. El cierre X⁺ de un conjunto de atributos X es el conjunto de atributos que X determina conforme a F. No son el mismo concepto.
+Estas reglas permiten deducir todas las dependencias válidas a partir de las conocidas. **F⁺** reúne las dependencias que se deducen de F; **X⁺** reúne los atributos que X determina.
 
 ### 6.4. Cierre de atributos y obtención de claves candidatas
 
-Para calcular X⁺ se parte de X y se añaden sucesivamente los atributos de cada dependencia cuyo determinante ya está incluido en el cierre. El proceso termina cuando no se pueden añadir más atributos.
+El <u>cierre de atributos</u> indica qué columnas se pueden conocer a partir de un conjunto inicial. Se empieza con sus columnas, se añaden las que estas determinan y se repite hasta que no se pueda añadir ninguna más.
 
-**Ejemplo resuelto: relación R(A, B, C, D, E)**
+Por ejemplo, en una tabla con pedido, producto, cliente, nombre del cliente y cantidad:
 
-Dependencias: A → B; C → D; BD → E.
-
-Se desea obtener el cierre de AC.
-
-| Paso | Dependencia aplicada | Cierre |
-| --- | --- | --- |
-| 0 | Atributos iniciales | A, C |
-| 1 | A → B | A, B, C |
-| 2 | C → D | A, B, C, D |
-| 3 | BD → E | A, B, C, D, E |
-
-AC es superclave porque determina todos los atributos. A⁺ = AB y C⁺ = CD; por tanto, ninguno de sus componentes por separado es superclave. AC es clave candidata.
-
-Además, A y C no aparecen en el lado derecho de ninguna dependencia no trivial del conjunto dado, de modo que no pueden deducirse a partir de otros atributos. Toda clave debe contenerlos. AC es la única clave candidata en este supuesto.
-
-**Procedimiento de comprobación de una clave**
-
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#FFFFFF'
-    primaryTextColor: '#000000'
-    primaryBorderColor: '#000000'
-    lineColor: '#000000'
-    edgeLabelBackground: '#FFFFFF'
-    fontFamily: 'Arial, sans-serif'
-    fontSize: '15px'
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 14
-    rankSpacing: 20
-    padding: 8
-    diagramPadding: 12
-    useMaxWidth: true
-    curve: linear
----
-flowchart TD
-    A["Conjunto inicial X"] --> B["Calcular cierre X⁺"]
-    B --> C{"¿Contiene todos los atributos?"}
-    C -->|No| D["No es superclave"]
-    C -->|Sí| E{"¿Algún subconjunto propio es superclave?"}
-    E -->|Sí| F["Superclave no mínima"]
-    E -->|No| G["Clave candidata"]
-    classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
-    classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
-    classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
-    class A principal;
-    class B,C,E categoria;
-    class D,F,G detalle;
-    linkStyle default stroke:#000000,stroke-width:1px;
-```
-
-Para obtener todas las claves candidatas: comenzar por los atributos que no aparecen en ningún lado derecho después de separar los lados derechos y eliminar dependencias triviales. Calcular su cierre. Si no determina todos los atributos, añadir combinaciones de los restantes en orden creciente de tamaño, descartando superconjuntos de claves ya encontradas. Un conjunto es candidato si X⁺ = R y, al quitar cualquiera de sus atributos, el cierre deja de ser R. Los atributos presentes a la derecha también pueden pertenecer a claves candidatas.
+1. Se parte de **pedido y producto**.
+2. El pedido determina el cliente, y el cliente determina su nombre. Se añaden ambos datos.
+3. La pareja pedido-producto determina la cantidad. Ya se han obtenido todas las columnas: la pareja es una **superclave**.
+4. Si se quita pedido o producto, ya no se determina toda la fila con esas reglas. La pareja es mínima y, por tanto, es una **clave candidata**.
 
 ### 6.5. Recubrimiento mínimo
 
-Un recubrimiento mínimo es un conjunto equivalente de dependencias funcionales simplificado. Permite reducir reglas redundantes y construir descomposiciones.
+Un <u>recubrimiento mínimo</u> conserva las mismas dependencias con reglas más simples: cada regla determina un solo atributo, no tiene atributos sobrantes a la izquierda y no se puede eliminar sin perder información.
 
-1. Separar los lados derechos de las dependencias hasta que contengan un único atributo.
-2. Eliminar atributos extraños en los determinantes comprobando los cierres correspondientes.
-3. Eliminar dependencias redundantes si se deducen de las restantes.
-
-Ejemplo: F = {A → BC, B → C, AB → D}. Se descompone A → BC en A → B y A → C. En AB → D, B es extraño porque A determina B y, por tanto, puede determinar D aplicando AB → D. Se sustituye por A → D. Finalmente A → C es redundante porque se deduce de A → B y B → C.
-
-Un recubrimiento mínimo resultante es {A → B, B → C, A → D}. Pueden existir recubrimientos mínimos diferentes pero equivalentes.
+Ejemplo: si el empleado determina su departamento y este determina su nombre, no hace falta guardar como tercera regla que el empleado determina el nombre del departamento. Se deduce de las dos primeras.
 
 ## 7. Normalización
 
@@ -1549,7 +1490,7 @@ Las formas normales clásicas son acumulativas: 5FN implica 4FN, 4FN implica FNB
 
 Una descomposición es <u>sin pérdida</u> cuando es posible reconstruir exactamente la relación original mediante la reunión natural de sus proyecciones, sin eliminar tuplas ni generar tuplas espurias.
 
-Criterio para una descomposición binaria de R en R1 y R2, respecto de dependencias funcionales: la reunión es sin pérdida si y solo si (R1 ∩ R2) → R1 o (R1 ∩ R2) → R2 pertenece a F⁺. En la práctica, calcular el cierre de los atributos comunes y comprobar que contiene una de las relaciones completas.
+Al dividir una tabla en dos, la descomposición es sin pérdida respecto de las dependencias funcionales si las columnas comunes determinan todas las columnas de al menos una de las dos tablas.
 
 Ejemplo: R(A, B, C), con A → B, se descompone en R1(A, B) y R2(A, C). El atributo común A determina R1; la reunión es sin pérdida.
 
@@ -1630,13 +1571,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-Las comprobaciones de 2FN y 3FN se realizan respecto de todas las claves candidatas y las dependencias implicadas, no únicamente respecto de la clave primaria. Una relación en FNBC todavía debe examinarse respecto de dependencias multivaluadas y de reunión para verificar 4FN y 5FN. El diagrama permite diagnosticar hasta FNBC. A partir de ese nivel se aplican las siguientes comprobaciones, en este orden.
-
-| Comprobación | Si existe una infracción | Si no existe |
-| --- | --- | --- |
-| Dependencia multivaluada no trivial con determinante que no es superclave | FNBC. | Se alcanza 4FN. |
-| Dependencia de reunión no trivial no implicada por las claves candidatas | 4FN. | Se alcanza 5FN. |
-| Cualquier dependencia de reunión no trivial | 5FN. | Se alcanza 6FN. |
+Para comprobar 2FN y 3FN se consideran todas las claves candidatas y todas las dependencias pertinentes, no solo la clave primaria. Cumplir FNBC no garantiza 4FN ni 5FN: también se comprueban las dependencias multivaluadas y de reunión, respectivamente.
 
 ### 7.10. Caso práctico integrado: normalización de un sistema de formación
 
@@ -2250,15 +2185,7 @@ En `suministro(id_proveedor, id_material, id_curso)`, la regla de negocio establ
 | V1 | M2 | C1 |
 | V2 | M1 | C1 |
 
-La terna completa es la única clave candidata según las reglas del supuesto; no se presume que ninguna pareja determine el atributo restante. La muestra permite descartar las dependencias multivaluadas no triviales con determinante de un único atributo, y también las dependencias funcionales de una pareja hacia el atributo restante. Para una relación de tres atributos, las dependencias multivaluadas con determinantes de dos atributos son triviales; las de determinante vacío no se cumplen en este supuesto.
-
-| Determinante fijado | Combinación que falta |
-| --- | --- |
-| V1: proveedor | M2 y C2 no forman una terna autorizada, aunque ambos aparecen con V1. |
-| M1: material | V2 y C2 no forman una terna autorizada, aunque ambos aparecen con M1. |
-| C1: curso | V2 y M2 no forman una terna autorizada, aunque ambos aparecen con C1. |
-
-Por tanto, ninguno de esos determinantes obliga a combinar independientemente los otros dos atributos. La relación cumple 4FN bajo las reglas indicadas. Sin embargo, se puede reconstruir exactamente mediante la reunión de tres proyecciones binarias. Esta dependencia de reunión no se deduce de las claves candidatas y es la que impide alcanzar 5FN.
+La clave es la terna completa. La tabla no obliga a combinar valores de forma independiente: V1 suministra M2 y participa en C2, pero no está autorizada la combinación V1-M2-C2. Bajo las reglas del caso, el problema no es de 4FN: es una dependencia de reunión, porque las tres autorizaciones por parejas bastan para reconstruir las ternas.
 
 **Descomposición mediante tres proyecciones**
 
@@ -2318,22 +2245,11 @@ flowchart TD
 | M2 | C1 |
 | M1 | C2 |
 
-Cada pareja es una clave compuesta de su relación. La reunión de las tres relaciones devuelve exactamente las cuatro ternas originales. La regla de negocio garantiza que esta reconstrucción de las ternas es correcta para cualquier instancia válida, no solo para la muestra. Si las autorizaciones binarias tienen significado propio y pueden existir sin participar en ninguna terna, deben conservarse directamente como hechos independientes: proyectar solo las ternas no permite recuperar esas autorizaciones aisladas. La comprobación puede realizarse combinando las proyecciones:
+1. Cada tabla tiene como clave su pareja de columnas. Para reconstruir una terna se comprueba que las tres parejas existen.
+2. V1-M1-C2 es válida: están V1-M1, V1-C2 y M1-C2.
+3. V2-M1-C2 no es válida: aunque están V2-M1 y M1-C2, falta V2-C2. Con solo dos tablas aparecería una terna falsa.
 
-| Terna evaluada | Resultado |
-| --- | --- |
-| V1, M1, C1 | Válida: existen las tres parejas. |
-| V1, M2, C1 | Válida: existen las tres parejas. |
-| V2, M1, C1 | Válida: existen las tres parejas. |
-| V1, M1, C2 | Válida: existen las tres parejas. |
-| V2, M1, C2 | Inválida: falta V2-C2. |
-| V2, M2, C1 | Inválida: falta V2-M2. |
-| V1, M2, C2 | Inválida: falta M2-C2. |
-| V2, M2, C2 | Inválida: faltan V2-M2, V2-C2 y M2-C2. |
-
-No basta con reunir dos de las tres proyecciones. Por ejemplo, proveedor_material y material_curso permitirían V2-M1-C2, que no estaba autorizada. La tercera relación proveedor_curso descarta esa terna.
-
-Si el dominio exigiera una autorización específica por cada terna, la descomposición no estaría justificada. La 5FN no consiste en dividir cualquier relación ternaria en tres relaciones binarias, sino en comprobar la dependencia de reunión.
+La reunión de las tres tablas recupera exactamente las ternas por la regla de negocio, no por casualidad en la muestra. Si la autorización dependiera de la terna completa, no se podría dividir así. Las autorizaciones por parejas que existan por separado se guardan aunque aún no formen ninguna terna.
 
 #### 7.10.8. Resultado global y comprobación de las transformaciones
 
@@ -2378,27 +2294,17 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-Las once relaciones obtenidas hasta 5FN representan los cuatro grupos de hechos. El sistema completo puede requerir tablas maestras adicionales (profesor, proveedor, material y catálogos de idiomas o competencias) y sus correspondientes FK.
+Las once tablas del diagrama conservan los hechos de partida. Cambiar el nombre de F1 solo exige actualizar una fila. Pueden añadirse tablas maestras para profesores, proveedores, materiales, idiomas y competencias, con sus FK.
 
-El objetivo es conservar los hechos y evitar las anomalías, no alcanzar una cantidad predeterminada de tablas. Cambiar el nombre del centro F1 requiere una sola actualización. Un curso puede existir sin matrículas. La nota queda asociada a la pareja alumno-curso. Los idiomas se pueden añadir independientemente de las competencias y las autorizaciones de suministro se mantienen mediante parejas.
-
-La comprobación final distingue las propiedades de cada grupo: la descomposición de matrículas preserva dependencias y es sin pérdida; la de docencia en FNBC es sin pérdida, pero requiere una restricción adicional para mantener la unicidad de profesor por alumno y curso; la de perfil es sin pérdida por la independencia multivaluada; la de suministro es sin pérdida por la regla de reunión ternaria.
+Las cuatro descomposiciones permiten reconstruir los datos. Eso no garantiza que todas las reglas se puedan comprobar tabla por tabla: en docencia hace falta una restricción adicional para mantener un solo profesor por alumno y curso.
 
 ### 7.11. Caso adicional con varias claves candidatas
 
-Sea R(A, B, C, D) con dependencias A → B, B → A y C → D. Se supone que no existen otras dependencias independientes.
+En R(A, B, C, D), las únicas dependencias de partida son A → B, B → A y C → D. Hace falta C y basta añadir A o B para obtener todos los atributos. Por eso AC y BC son claves candidatas: A, B y C son primos; D no lo es.
 
-| Conjunto | Cierre |
-| --- | --- |
-| A | A, B |
-| B | A, B |
-| C | C, D |
-| AC | A, B, C, D |
-| BC | A, B, C, D |
-
-Las claves candidatas son AC y BC. Los atributos primos son A, B y C; D no es primo. C → D es una dependencia parcial de ambas claves, por lo que R no está en 2FN con independencia de cuál se elija como clave primaria.
-
-Se descompone primero en R1(C, D) y R2(A, B, C). R2 está en 3FN, pero A → B y B → A incumplen FNBC porque sus determinantes no determinan C. Una descomposición adicional en R3(A, B) y R4(A, C) satisface FNBC y preserva las dependencias del supuesto. Las reuniones son sin pérdida porque C determina R1 y A determina R3.
+1. D depende solo de C, una parte de ambas claves. No hay 2FN, se escoja la clave que se escoja. Se separa (C, D).
+2. En (A, B, C), A y B son primos: se cumple 3FN, pero no FNBC, porque ni A ni B determinan C. Se separa en (A, B) y (A, C).
+3. Se llega a FNBC sin perder filas o dependencias: al reconstruir, C identifica su pareja (C, D) y A identifica su pareja (A, B).
 
 ### 7.12. Normalización y desnormalización
 
