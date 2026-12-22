@@ -14,18 +14,18 @@
     },
     {
       "id": 3,
-      "front": "Entidad individual en ejecución que posee identidad, estado y comportamiento de acuerdo con su tipo.",
+      "front": "Entidad individual con identidad, estado (valores de sus atributos) y comportamiento (operaciones que puede realizar).",
       "back": "Objeto"
     },
     {
       "id": 4,
-      "front": "Conjunto de valores de los atributos de un objeto en un instante determinado de su existencia.",
-      "back": "Estado"
+      "front": "Patrón arquitectónico de presentación en el que un presentador recibe las acciones de la vista y coordina sus actualizaciones mediante un contrato de interfaz.",
+      "back": "Modelo-Vista-Presentador (MVP)"
     },
     {
       "id": 5,
-      "front": "Conjunto de operaciones que puede realizar un objeto o que otros objetos pueden solicitarle.",
-      "back": "Comportamiento"
+      "front": "Patrón arquitectónico de presentación que expone propiedades y comandos de un modelo de vista, habitualmente conectado a los controles mediante enlace de datos.",
+      "back": "Modelo-Vista-Modelo de vista (MVVM)"
     },
     {
       "id": 6,

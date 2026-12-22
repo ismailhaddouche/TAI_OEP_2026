@@ -1239,7 +1239,7 @@ En WCF, el endpoint se caracteriza por ABC: Address (dirección), Binding (cómo
 | Xamarin.Forms | Tecnología anterior continuada por .NET MAUI. |
 | WinUI | Tecnología de interfaz moderna para Windows. |
 
-WPF utiliza XAML (Extensible Application Markup Language) para declarar interfaces. El patrón MVVM (Model-View-ViewModel) separa la vista, el modelo de presentación y los datos o reglas.
+WPF utiliza XAML (Extensible Application Markup Language) para declarar interfaces. El [patrón MVVM (Model-View-ViewModel)](tema-04.md#961-principales-patrones-arquitectónicos) separa la vista, el modelo de presentación y los datos o reglas.
 
 **Patrón MVVM**
 

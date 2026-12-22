@@ -2737,7 +2737,7 @@ La forma del diagrama por sí sola no basta para identificar un patrón: Strateg
 
 ### 9.6. Patrones arquitectónicos y de aplicación
 
-MVC (Model-View-Controller): modelo de datos y reglas, vista de presentación y controlador de acciones. Es un patrón arquitectónico, no uno de los 23 GoF.
+Los patrones arquitectónicos organizan los componentes y sus responsabilidades. MVC, MVP y MVVM separan la presentación de los datos y las reglas de negocio. No pertenecen al catálogo de los 23 patrones GoF.
 
 Repository abstrae colecciones del dominio; DAO encapsula acceso a datos; DTO (Data Transfer Object) transporta datos; Service Layer coordina casos de uso. Capas de presentación, negocio y persistencia son separaciones lógicas, no necesariamente físicas (temas 5 y 6).
 
@@ -2752,11 +2752,22 @@ Repository abstrae colecciones del dominio; DAO encapsula acceso a datos; DTO (D
 | Broker | Un intermediario facilita la comunicación distribuida. |
 | Peer-to-Peer | Nodos que pueden actuar como proveedores y consumidores. |
 | Event Bus | Productores emiten eventos y consumidores se suscriben. |
-| MVC | Separa modelo, vista y controlador. |
+| MVC, MVP y MVVM | Separan la lógica de presentación de la lógica de negocio. |
+| Arquitectura hexagonal (Ports and Adapters) | Aísla la lógica de negocio de tecnologías externas mediante puertos y adaptadores (tema 6). |
 | Blackboard | Componentes especializados colaboran sobre un espacio común de conocimiento. |
 | Interpreter (nivel arquitectónico) | Organiza la ejecución alrededor de la interpretación de un lenguaje. |
 
 Interpreter también es un patrón GoF. Event Bus desacopla productores y consumidores; ESB (Enterprise Service Bus) integra, enruta y transforma mensajes entre sistemas.
+
+En los tres patrones de presentación, el modelo representa el estado y las reglas de la aplicación; no equivale únicamente a la base de datos. La vista muestra información y recoge acciones del usuario. La diferencia se encuentra en el componente que coordina esa interacción.
+
+| Patrón | Componente de coordinación | Ejemplo de funcionamiento |
+| --- | --- | --- |
+| MVC (Model-View-Controller, modelo-vista-controlador) | Controller: recibe acciones, consulta o modifica el modelo y coordina la presentación. | En ASP.NET Core MVC o Spring MVC, al solicitar un expediente, el controlador obtiene sus datos y selecciona la vista que los muestra. |
+| MVP (Model-View-Presenter, modelo-vista-presentador) | Presenter: contiene la lógica de presentación y coordina la vista mediante una interfaz. El modelo no depende de la vista. | Al pulsar Buscar, la vista delega en el presentador, que consulta el modelo y pide a la vista mostrar el resultado. |
+| MVVM (Model-View-ViewModel, modelo-vista-modelo de vista) | ViewModel: expone propiedades con el estado de presentación y acciones o comandos; no necesita conocer los controles concretos de la vista. | Al pulsar Buscar, un comando del ViewModel obtiene los datos y modifica una propiedad enlazada a la interfaz, que refleja el cambio. |
+
+En MVP, la variante vista pasiva (Passive View) delega también la actualización de la interfaz en el presentador; otras variantes permiten que la vista realice parte de esa tarea. En MVVM, el enlace de datos (data binding) conecta propiedades de la vista y del ViewModel, y puede ser unidireccional o bidireccional. WPF y .NET MAUI son ejemplos de tecnologías que permiten aplicar MVVM mediante XAML (tema 5, apartado 9.4). La separación facilita probar la lógica de presentación sin ejecutar los controles gráficos.
 
 #### 9.6.2. Patrones de aplicaciones empresariales
 
@@ -2867,6 +2878,9 @@ Las vistas pueden omitir detalles diferentes, pero no contradecirse sobre una mi
 - [ISO/IEC 19505-1:2012, UML Infrastructure](https://www.iso.org/standard/32624.html).
 - [ISO/IEC 19505-2:2012, UML Superstructure](https://www.iso.org/standard/52854.html).
 - [Oracle: Core J2EE Patterns](https://www.oracle.com/java/technologies/design-patterns-catalog.html).
+- [Microsoft Learn: arquitectura MVC en ASP.NET Core](https://learn.microsoft.com/es-es/aspnet/core/mvc/overview).
+- [Martin Fowler: arquitecturas de interfaz gráfica (MVC y variantes de MVP)](https://martinfowler.com/eaaDev/uiArchs.html).
+- [Microsoft Learn: patrón MVVM](https://learn.microsoft.com/es-es/dotnet/architecture/maui/mvvm).
 - [Oracle: Java SE 17, Iterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Iterator.html).
 - [Oracle: Java SE 17, Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html).
 - [ISO/IEC 19501:2005, UML 1.4.2](https://www.iso.org/standard/32620.html).

@@ -108,7 +108,7 @@ El diagrama de comunicación resalta los enlaces entre los participantes. La num
 
 ## Pregunta 27 · A
 
-MVC asigna al modelo los datos y reglas, a la vista su representación y al controlador la gestión de las acciones del usuario. La separación permite modificar esas responsabilidades con menor acoplamiento. [Bloque III, tema 4, § 9.6.1](../../bloque-03-desarrollo-de-sistemas/tema-04.md#961-principales-patrones-arquitectónicos).
+MVC utiliza un controlador; MVP emplea un presentador que coordina la vista y el modelo, y MVVM expone propiedades y comandos enlazados a la vista. Ninguno pertenece al catálogo GoF. [Bloque III, tema 4, § 9.6.1](../../bloque-03-desarrollo-de-sistemas/tema-04.md#961-principales-patrones-arquitectónicos).
 
 ## Pregunta 28 · B
 

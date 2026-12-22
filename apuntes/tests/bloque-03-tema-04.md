@@ -186,12 +186,12 @@
 - c) Casos de uso.
 - d) Actividades.
 
-**27.** ¿Qué patrón arquitectónico separa modelo, vista y controlador?
+**27.** Tres interfaces de una aplicación de gestión organizan su lógica de presentación de distinta forma: la primera asigna al controlador la gestión de las peticiones; la segunda delega las acciones en un presentador que actualiza una vista pasiva; la tercera enlaza los controles a propiedades y comandos de un modelo de vista. Indique, respectivamente, los patrones empleados.
 
-- a) MVC.
-- b) DTO.
-- c) DAO.
-- d) Data Mapper.
+- a) MVC, MVP y MVVM.
+- b) MVC, MVVM y MVP.
+- c) MVP, MVC y MVVM.
+- d) MVVM, MVP y MVC.
 
 **28.** Un objeto local se presenta como sustituto de un servicio remoto y controla el acceso antes de delegar la llamada. Esta solución aplica:
 

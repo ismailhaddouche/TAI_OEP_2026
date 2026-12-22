@@ -92,7 +92,7 @@
           "lines": [
             "Adapter traduce interfaces. Facade simplifica un subsistema. Decorator añade conducta envolviendo el objeto.",
             "Proxy controla acceso. Composite trata partes y conjuntos mediante una interfaz común.",
-            "Bridge separa abstracción de implementación; Flyweight comparte estado intrínseco. MVC separa modelo, vista y controlador."
+            "Bridge separa abstracción de implementación; Flyweight comparte estado intrínseco."
           ]
         },
         {
@@ -100,8 +100,13 @@
           "lines": [
             "Strategy intercambia algoritmos. State cambia la conducta según el estado. Observer notifica suscriptores.",
             "Command encapsula una petición. Memento conserva un estado recuperable.",
-            "En examen, identifica la intención, no solo el parecido del diagrama.",
             "Template Method fija el esqueleto de un algoritmo; Iterator recorre sin exponer estructura; Chain of Responsibility encadena manejadores; Mediator centraliza interacción."
+          ]
+        },
+        {
+          "title": "Patrones de presentación (no GoF)",
+          "lines": [
+            "**MVC**: controlador coordina acciones. **MVP**: presentador coordina vista y modelo. **MVVM**: modelo de vista ofrece propiedades enlazadas y comandos."
           ]
         }
       ]

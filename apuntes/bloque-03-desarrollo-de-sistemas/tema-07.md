@@ -1292,7 +1292,7 @@ Python usa sangría para bloques, listas indexadas desde cero, diccionarios por 
 | MERN | MongoDB, Express, React, Node.js. |
 | MEVN | MongoDB, Express, Vue, Node.js. |
 
-Un gestor instala dependencias; los lockfiles registran versiones resueltas. Transpilar transforma código fuente; minificar reduce su representación y empaquetar agrupa módulos. Una biblioteca se invoca desde la aplicación; un framework puede dirigir el flujo. MongoDB almacena BSON. MVC separa modelo, vista y controlador; MVVM añade un modelo de vista. WordPress, Joomla y Drupal son CMS; Moodle es una plataforma de aprendizaje; PrestaShop, comercio electrónico.
+Un gestor instala dependencias; los lockfiles registran versiones resueltas. Transpilar transforma código fuente; minificar reduce su representación y empaquetar agrupa módulos. Una biblioteca se invoca desde la aplicación; un framework puede dirigir el flujo. MongoDB almacena BSON. [MVC y MVVM](tema-04.md#961-principales-patrones-arquitectónicos) separan presentación y negocio: MVC utiliza un controlador; MVVM, un modelo de vista. WordPress, Joomla y Drupal son CMS; Moodle es una plataforma de aprendizaje; PrestaShop, comercio electrónico.
 
 ### 10.3. PHP: sintaxis y datos
 
