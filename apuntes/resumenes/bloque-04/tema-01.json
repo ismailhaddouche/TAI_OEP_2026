@@ -93,7 +93,7 @@
         {
           "title": "Automatización",
           "lines": [
-            "Ansible automatiza tareas de configuración; Terraform declara infraestructura.",
+            "Ansible configura sistemas; Terraform aprovisiona infraestructura; **Vagrant** reproduce entornos sobre un proveedor.",
             "Gestionar configuración <u>no es lo mismo que aprovisionar infraestructura</u>.",
             "**Puppet/Chef**: configuración; **PowerShell/Bash**: scripts; **cron y Task Scheduler**: programación de tareas."
           ]

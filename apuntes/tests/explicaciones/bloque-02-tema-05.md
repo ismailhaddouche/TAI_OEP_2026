@@ -152,7 +152,7 @@ La conexión es el canal de comunicación con el gestor. La sesión contiene el 
 
 ## Pregunta 38 · C
 
-SQLite integra el motor en el proceso de la aplicación. La aplicación accede a la base sin instalar un servidor separado. [Bloque II, tema 5, § 1.2](../../bloque-02-tecnologia-basica/tema-05.md#12-modelos-y-despliegue).
+HSQLDB es un motor relacional escrito en Java con modos embebido y servidor. SQLite se integra en la aplicación y puede guardar toda la base en un archivo. Amazon Aurora forma parte de Amazon RDS y ofrece ediciones compatibles con MySQL o PostgreSQL. [Bloque II, tema 5, §§ 1.2 y 1.3](../../bloque-02-tecnologia-basica/tema-05.md#12-modelos-y-despliegue).
 
 ## Pregunta 39 · B
 

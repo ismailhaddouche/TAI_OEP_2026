@@ -174,9 +174,9 @@
 
 **25.** El plan de recuperación establece el plazo para volver a poner un servicio en funcionamiento tras una interrupción. ¿Con qué objetivo se identifica ese plazo?
 
-- a) MTBF
+- a) MTTR
 - b) RPO
-- c) IOPS
+- c) MTD
 - d) RTO
 
 **26.** Para crear una instantánea del volumen en Windows se coordinan el solicitante, los escritores de aplicaciones y el proveedor. El servicio que lleva a cabo la coordinación es:
@@ -459,12 +459,12 @@
 - c) Zoning
 - d) Deduplicación
 
-**66.** ¿Qué tecnología encapsula tramas Fibre Channel sobre Ethernet?
+**66.** Se quieren enlazar redes Fibre Channel encapsulando sus tramas en TCP/IP, sin convertirlas en comandos SCSI transportados directamente sobre IP. ¿Qué protocolo permite tunelizar las tramas?
 
-- a) NFS
+- a) FCoE
 - b) iSCSI
 - c) SMB
-- d) FCoE
+- d) FCIP
 
 **67.** ¿Qué familia de controladores paravirtualizados se utiliza habitualmente en máquinas KVM/QEMU?
 

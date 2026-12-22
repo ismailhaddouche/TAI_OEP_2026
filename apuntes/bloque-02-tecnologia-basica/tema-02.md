@@ -31,6 +31,8 @@ Un dispositivo puede pertenecer a varias categorías.
 | Cámara | Captura imágenes mediante un sensor fotosensible. |
 | Altavoz | Convierte señales eléctricas en sonido. |
 
+QWERTY, QWERTZ, AZERTY y Dvorak son distribuciones de teclado. QWERTZ intercambia las posiciones de Y y Z respecto a QWERTY; AZERTY comienza por A y Z en lugar de Q y W. La distribución determina la asignación de caracteres a las teclas; no determina el mecanismo físico de pulsación.
+
 ## 2. Conectividad de los periféricos
 
 ### 2.1. Interfaces, conectores y protocolos

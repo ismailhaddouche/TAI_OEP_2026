@@ -634,12 +634,12 @@
 - c) HTTP/1.0.
 - d) HTTP/2.
 
-**91.** ¿Qué denominación comercial se aplica normalmente al operador que alcanza Internet global sin comprar tránsito IP?
+**91.** Para consultar el nombre asociado a la dirección IPv4 192.0.2.18, ¿qué nombre se consulta en DNS con un registro PTR?
 
-- a) Tier 2.
-- b) Tier IV de Uptime Institute.
-- c) Tier 1.
-- d) Tier 3.
+- a) 192.0.2.18.in-addr.arpa.
+- b) 18.2.0.192.ip6.arpa.
+- c) 18.2.0.192.in-addr.arpa.
+- d) 192.0.2.18.ip6.arpa.
 
 **92.** ¿Qué mecanismo protege información del ClientHello interno, incluidos nombres de servicio en despliegues compatibles?
 

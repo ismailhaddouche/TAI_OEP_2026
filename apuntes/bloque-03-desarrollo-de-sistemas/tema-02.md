@@ -40,8 +40,11 @@ Los lenguajes también pueden clasificarse por su paradigma de programación. Un
 | Procedimental o estructurado | Organiza las instrucciones en bloques, procedimientos y estructuras de control. |
 | Orientado a objetos | Organiza comportamiento y estado mediante objetos y clases. |
 | Funcional | Expresa cálculos mediante funciones y composición; favorece funciones puras e inmutabilidad. |
+| Orientado a aspectos (AOP, Aspect-Oriented Programming) | Modulariza responsabilidades transversales, como la auditoría o las transacciones, sin repetirlas en cada operación. |
 | Lógico | Expresa hechos y reglas para deducir respuestas. |
 | Declarativo | Especifica qué resultado se desea, sin prescribir necesariamente el procedimiento de ejecución. |
+
+Por ejemplo, Spring AOP permite aplicar una misma política de auditoría a operaciones de varias clases sin que cada método implemente el registro por separado.
 
 Las clasificaciones se solapan. Un mismo lenguaje puede admitir varios paradigmas. Java y C# admiten, entre otros, programación imperativa y orientada a objetos; SQL es principalmente declarativo.
 
@@ -2249,6 +2252,8 @@ El programa principal coordina las operaciones. Las funciones encapsulan cálcul
 
 C: comprobar el resultado de malloc y realloc; ante fallo de realloc con tamaño positivo, el bloque original permanece válido. Liberar cada reserva una sola vez. C++: RAII (Resource Acquisition Is Initialization) liga la vida de recursos a objetos; los punteros inteligentes ayudan a gestionar propiedad. Java, C# y Python gestionan memoria automáticamente; los recursos externos requieren cierre o mecanismos de gestión de recursos.
 
+En C y C++, el preprocesador actúa antes de la compilación: `#include` incorpora el contenido de otro fichero, `#define` define macros y `#if` o `#ifdef` seleccionan código según constantes o macros. En C, `getchar()` lee un carácter y devuelve un `int` para poder representar `EOF`; `putchar()` escribe un carácter. `fgets()` lee como máximo un carácter menos que el tamaño indicado y conserva el salto de línea si lo lee; `puts()` añade un salto de línea a la salida. `gets()` se eliminó en C11.
+
 ### 10.2. Caso integrado: procesamiento de calificaciones
 
 El programa recibe un vector de registros de alumnos con identificador y nota, comprueba sus notas y calcula el número de aprobados, la media de las notas válidas y la nota máxima. Una nota es válida si pertenece al intervalo cerrado de 0 a 10. El vector puede estar vacío.
@@ -2422,3 +2427,5 @@ Análisis de valores límite: probar los extremos del intervalo válido y valore
 - [Python — Biblioteca estándar](https://docs.python.org/es/3/library/index.html).
 - [Python 3.12 — Corrutinas y tareas asíncronas](https://docs.python.org/3.12/library/asyncio-task.html).
 - [Python 3.12 — Sintaxis de expresiones regulares y fullmatch](https://docs.python.org/3.12/library/re.html#re.fullmatch).
+- [Spring AOP](https://docs.spring.io/spring-framework/reference/core/aop.html).
+- [ISO C11, borrador WG14 N1570](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf).

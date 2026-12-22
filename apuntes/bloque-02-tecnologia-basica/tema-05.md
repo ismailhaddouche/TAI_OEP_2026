@@ -35,6 +35,8 @@ El **modelo** determina cómo se representan los datos. El relacional usa tablas
 | **Microsoft SQL Server 2022 (16.x)** | Relacional | Usa Transact-SQL. Query Store conserva el historial de planes y estadísticas de ejecución. |
 | **SQLite 3.50** | Relacional embebido | La aplicación usa el gestor en su propio proceso, sin servidor independiente. |
 | **H2 2.5** | Relacional en Java | Admite bases en memoria, almacenamiento persistente con MVStore y acceso mediante JDBC. |
+| **HSQLDB (HyperSQL)** | Relacional en Java | Motor embebible en una aplicación o ejecutable como servidor. |
+| **Amazon Aurora** | Relacional gestionado | Motor de Amazon RDS con ediciones compatibles con MySQL o PostgreSQL. |
 | **IBM Db2 11.5** y **Firebird 5.0** | Relacional | Gestionan tablas consultables mediante SQL. Firebird también tiene un modo embebido. |
 | **PostgreSQL 17** | Objeto-relacional | Amplía SQL con tipos definidos por el usuario. Incorpora el lenguaje procedimental PL/pgSQL. |
 | **Oracle Database 19c** | Relacional con extensiones objeto-relacionales | Admite tipos de objeto. Incorpora el lenguaje procedimental PL/SQL. |
@@ -559,3 +561,5 @@ La **conmutación por fallo** (failover) transfiere el servicio a una réplica p
 - [Qdrant — Arquitectura y modelo de datos](https://qdrant.tech/documentation/overview/).
 - [ArangoDB — Modelos de datos](https://docs.arango.ai/arangodb/stable/concepts/data-models/).
 - [MIT — Gilbert y Lynch, Perspectives on the CAP Theorem](https://dspace.mit.edu/entities/publication/dfcb6512-af44-4fc9-8e8b-1a8f28f1b53a).
+- [HyperSQL: documentación oficial](https://hsqldb.org/doc/).
+- [AWS: Amazon Aurora](https://docs.aws.amazon.com/es_es/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html).

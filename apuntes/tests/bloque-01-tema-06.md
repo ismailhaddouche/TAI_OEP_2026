@@ -655,12 +655,12 @@
 - c) Extinguir el certificado por caducidad.
 - d) Expedir un nuevo certificado con la misma vigencia.
 
-**94.** El artículo 9 de la Ley 39/2015 contempla como sistema de identificación electrónica:
+**94.** Una resolución de la Secretaría General de Administración Digital establece un sistema de firma no basado en certificados para las relaciones con la AGE (DA 8.ª de la Ley 39/2015). Si la resolución no prevé otra fecha, ¿cuándo adquiere eficacia jurídica el sistema?
 
-- a) Firmas manuscritas digitalizadas como medio de acreditación de la identidad.
-- b) Certificados de autenticación de sitios web.
-- c) Certificados emitidos por autoridades extranjeras no reconocidas.
-- d) Sistemas basados en certificados cualificados de firma electrónica.
+- a) Dos meses después de la comunicación del sistema.
+- b) En el mismo momento en que se aprueba la resolución.
+- c) Veinte días después de publicarse la resolución.
+- d) Al día siguiente de publicarse la resolución.
 
 **95.** Según el artículo 29 LSSI-CE, ¿dónde se presume celebrado un contrato electrónico en el que interviene como parte un consumidor?
 
@@ -697,12 +697,12 @@
 - c) Quedan exentos de responsabilidad por la información que transmitan o almacenen, con independencia de su conducta.
 - d) Deben verificar mediante certificado cualificado la identidad de cada destinatario antes de prestarle el servicio.
 
-**100.** De acuerdo con el marco eIDAS reformado, ¿qué carácter tiene el uso de la cartera europea de identidad digital por los usuarios?
+**100.** Conforme a eIDAS, ¿qué combinación corresponde a la vigencia máxima de la certificación de la cartera europea y a la periodicidad de la evaluación de vulnerabilidades?
 
-- a) Obligatorio desde la primera expedición de un DNI.
-- b) Voluntario.
-- c) Obligatorio para toda compra electrónica.
-- d) Obligatorio para cualquier relación laboral.
+- a) Dos años y un año, respectivamente.
+- b) Cinco años y dos años, respectivamente.
+- c) Cinco años y cinco años, respectivamente.
+- d) Diez años y dos años, respectivamente.
 
 ## 2. Solucionario
 

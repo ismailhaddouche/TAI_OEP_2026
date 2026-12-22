@@ -606,12 +606,12 @@
 - c) Designated port.
 - d) Root port.
 
-**87.** Una técnica histórica de conmutación espera los primeros 64 octetos antes de reenviar, con el fin de reducir el paso de fragmentos de colisión. ¿Cómo se denomina?
+**87.** ¿Qué mecanismo histórico opcional de IEEE 802.11 permite que un coordinador sondee a las estaciones en un periodo sin contienda?
 
-- a) Fragment-free.
-- b) Fast retransmit.
-- c) Store-and-forward.
-- d) Split horizon.
+- a) PCF.
+- b) DCF.
+- c) EDCA.
+- d) CSMA/CD.
 
 **88.** ¿Qué enmienda histórica IEEE 802.11 se asocia a comunicaciones vehiculares?
 

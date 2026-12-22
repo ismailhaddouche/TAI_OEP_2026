@@ -263,12 +263,12 @@
 - c) Transacción.
 - d) Sesión.
 
-**38.** Una aplicación necesita integrar un gestor relacional sin poner en marcha un servidor de bases de datos independiente. Entre las siguientes, seleccione la opción adecuada.
+**38.** Un equipo busca tres motores: (1) un motor relacional en Java con modos embebido y servidor; (2) un motor SQL embebido que accede directamente a un archivo sin servidor independiente; (3) un motor relacional gestionado de AWS con ediciones compatibles con MySQL o PostgreSQL. Indique, respectivamente, los productos.
 
-- a) Oracle Database en su arquitectura ordinaria.
-- b) PostgreSQL en su arquitectura ordinaria.
-- c) SQLite.
-- d) Microsoft SQL Server en su arquitectura ordinaria.
+- a) PostgreSQL, HSQLDB y Amazon Aurora.
+- b) SQLite, HSQLDB y Amazon Aurora.
+- c) HSQLDB, SQLite y Amazon Aurora.
+- d) HSQLDB, Amazon Aurora y SQLite.
 
 **39.** En una base de datos con un primario y réplicas asíncronas, señale la afirmación INCORRECTA.
 

@@ -422,6 +422,7 @@ flowchart TD
 | --- | --- |
 | Jenkins | Servidor de automatización. Un pipeline declarativo de Jenkinsfile usa bloques como `pipeline`, `agent`, `stages` y `steps`. |
 | GitHub Actions | Workflows YAML asociados a eventos de GitHub. |
+| AWS CodePipeline, CodeBuild y CodeDeploy | Coordinan el pipeline, compilan y prueban, y automatizan el despliegue, respectivamente. |
 | GitLab CI/CD | Pipelines definidos habitualmente en .gitlab-ci.yml. |
 | Azure Pipelines | Automatización de construcción, pruebas y despliegue. |
 | CircleCI | Servicio de automatización de pipelines. |
@@ -915,3 +916,4 @@ Release identifica entrega y puede asociar etiquetas, notas y artefactos. CHANGE
 - [Avocado — Documentación](https://avocado-framework.readthedocs.io/).
 - [Git — Modelo de datos](https://git-scm.com/docs/gitdatamodel).
 - [JUnit 5 — User Guide](https://junit.org/junit5/docs/current/user-guide/).
+- [AWS: casos de uso de CodePipeline](https://docs.aws.amazon.com/es_es/codepipeline/latest/userguide/best-practices.html).

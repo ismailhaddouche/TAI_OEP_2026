@@ -384,7 +384,7 @@ El principio de inversión de dependencias (DIP) pide que la política de alto n
 
 ## Pregunta 96 · C
 
-Object Management Group (OMG) adopta y mantiene la especificación de UML y publica sus versiones. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 5.1](../../bloque-03-desarrollo-de-sistemas/tema-04.md#51-definición-y-alcance).
+La ley de Demeter limita el conocimiento del servicio sobre la estructura interna del pedido. [Bloque III, tema 4, § 4.1](../../bloque-03-desarrollo-de-sistemas/tema-04.md#41-cohesión-acoplamiento-y-delegación).
 
 ## Pregunta 97 · B
 

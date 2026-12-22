@@ -4,8 +4,8 @@
   "flashcards": [
     {
       "id": 1,
-      "front": "Conjunto de medidas que protege las comunicaciones frente a accesos, alteraciones e interrupciones no autorizados.",
-      "back": "Seguridad de redes"
+      "front": "Software VPN multiprotocolo cuyo servidor admite un protocolo propio, OpenVPN, SSTP y L2TP/IPsec.",
+      "back": "SoftEther VPN"
     },
     {
       "id": 2,

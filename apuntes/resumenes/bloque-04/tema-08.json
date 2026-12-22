@@ -9,8 +9,8 @@
           "title": "Internet frente a Web",
           "lines": [
             "Internet interconecta redes IP; la Web es uno de sus servicios.",
-            "**URI** identifica; URL indica localización; URN designa por nombre durable.",
-            "**DNS** resuelve nombres; un fragmento de URL se procesa normalmente en el cliente.",
+            "**URI** identifica; URL indica localización; URN designa por nombre durable. El fragmento se procesa en el cliente.",
+            "DNS resuelve nombres; PTR inverso: in-addr.arpa (IPv4), ip6.arpa (IPv6).",
             "**ARPANET**: antecedente; TCP/IP adoptado en 1983; **Web**: Tim Berners-Lee. IETF publica RFC; DNS jerárquico; ICANN coordina nombres y números."
           ]
         },

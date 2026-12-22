@@ -164,7 +164,7 @@ Las firmas de los presidentes del Congreso y del Senado acreditan conjuntamente 
 
 ## Pregunta 41 · B
 
-La fracción se calcula sobre los 350 miembros de la Cámara. Multiplicar 350 por tres y dividir el resultado entre cinco da 210. [Art. 162.1 LOREG](https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a162) · [Bloque I, tema 2, § 1.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#14-mayorías-parlamentarias).
+La necesidad de dictar una ley de armonización debe ser apreciada por mayoría absoluta de cada Cámara, incluso cuando afecte a materias de competencia autonómica. [Art. 150.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a150) · [Bloque I, tema 2, § 4.6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#46-fuentes-del-derecho-y-eficacia-de-las-normas).
 
 ## Pregunta 42 · D
 

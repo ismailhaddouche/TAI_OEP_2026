@@ -464,8 +464,8 @@
     },
     {
       "id": 93,
-      "front": "Clase base de las excepciones comprobadas y no comprobadas que suelen ser gestionables por las aplicaciones Java, distinta de Error.",
-      "back": "Exception"
+      "front": "Paradigma que concentra en un aspecto una responsabilidad aplicada transversalmente a operaciones de varias clases, como la auditoría.",
+      "back": "Programación orientada a aspectos (AOP)"
     },
     {
       "id": 94,

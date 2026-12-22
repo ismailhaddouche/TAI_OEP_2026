@@ -663,6 +663,7 @@ JAXR (Java API for XML Registries) era la API histórica Java EE para registros 
 | WS-ReliableMessaging | Secuencias y confirmaciones para entrega fiable. |
 | WS-Coordination | Coordinación de actividades distribuidas. |
 | WS-AtomicTransaction | Transacciones atómicas compatibles. |
+| WS-Federation | Federación de identidades entre dominios de confianza. |
 | WS-Trust | Emisión e intercambio de tokens. |
 | WS-SecureConversation | Contextos de seguridad de mensajes. |
 
@@ -971,3 +972,4 @@ La latencia mide el tiempo de respuesta y el throughput (rendimiento o tasa de p
 - [IETF: RFC 7636, PKCE](https://www.rfc-editor.org/rfc/rfc7636).
 - [OpenID Foundation: OpenID Connect Discovery 1.0](https://openid.net/specs/openid-connect-discovery-1_0.html).
 - [Keycloak: protocolos e inicio de sesión único](https://www.keycloak.org/).
+- [OASIS: WS-Federation 1.2](https://docs.oasis-open.org/wsfed/federation/v1.2/os/ws-federation-1.2-spec-os.html).

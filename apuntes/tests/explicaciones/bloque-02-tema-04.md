@@ -200,7 +200,7 @@ El UUID está asociado al sistema de archivos. Los nombres de dispositivo pueden
 
 ## Pregunta 50 · B
 
-Las tres primeras referencias fallan. Volver a consultar 1 lo hace reciente, así que 4 sustituye a 2. La última referencia a 2 también falla y eleva el total a cinco. [Bloque II, tema 4, § 2.4](../../bloque-02-tecnologia-basica/tema-04.md#24-gestión-de-memoria).
+NFU estima la frecuencia de acceso contando los intervalos en que el bit de referencia estuvo activo. LFU contabiliza referencias, mientras que LRU se basa en el momento del último uso. [Bloque II, tema 4, § 2.4](../../bloque-02-tecnologia-basica/tema-04.md#24-gestión-de-memoria).
 
 ## Pregunta 51 · B
 

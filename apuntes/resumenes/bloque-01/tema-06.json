@@ -82,8 +82,8 @@
         {
           "title": "Cartera europea",
           "lines": [
-            "eIDAS regula la cartera europea de identidad digital para identificarse y presentar atributos verificables.",
-            "**DNI** físico, MiDNI, Cl@ve y cartera europea no son el mismo instrumento."
+            "Cartera eIDAS: identidad y atributos. Certificación: [[5 años]]; evaluación de vulnerabilidades cada [[2 años]].",
+            "Uso voluntario, nivel de garantía alto. DA 8.ª LPAC: firma sin certificado por resolución en la AGE, eficaz al día siguiente de publicarse salvo previsión distinta."
           ]
         },
         {

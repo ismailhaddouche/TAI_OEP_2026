@@ -72,7 +72,8 @@
           "lines": [
             "**WSDL** describe operaciones, mensajes, vinculación y punto de acceso. UDDI es un mecanismo histórico de registro y descubrimiento.",
             "**WS-Security** protege mensajes; HTTPS protege el canal. No son equivalentes.",
-            "**WSDL 1.1**: types, message, portType, binding, service. JAX-WS/Jakarta XML Web Services y Apache CXF implementan servicios SOAP."
+            "**WSDL 1.1**: types, message, portType, binding, service. JAX-WS/Jakarta XML Web Services y Apache CXF implementan servicios SOAP.",
+            "**WS-Federation**: federación de identidades."
           ]
         },
         {

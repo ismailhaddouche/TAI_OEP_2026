@@ -347,12 +347,12 @@
 - c) El UUID del sistema de archivos.
 - d) El tipo de sistema de archivos.
 
-**50.** La política de reemplazo conserva las páginas consultadas más recientemente. Con tres marcos vacíos y referencias 1, 2, 3, 1, 4 y 2, calcule los fallos de página si se aplica LRU.
+**50.** Un sistema operativo inspecciona el bit de referencia de cada página a intervalos, incrementa un contador si detecta actividad y expulsa la página con el contador más bajo. ¿Qué política aplica?
 
-- a) 3.
-- b) 5.
-- c) 6.
-- d) 4.
+- a) LRU.
+- b) NFU.
+- c) FIFO.
+- d) LFU, con recuento individual de accesos.
 
 **51.** ¿Qué comando GNU tar lista el contenido de un archivo TAR comprimido con GZIP indicando explícitamente la opción de descompresión GZIP, sin extraerlo?
 

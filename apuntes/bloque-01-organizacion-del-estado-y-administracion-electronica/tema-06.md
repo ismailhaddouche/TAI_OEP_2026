@@ -104,6 +104,8 @@ Cada Estado miembro debe proporcionar al menos una <u>cartera europea de identid
 
 Su uso es **voluntario**. Para las personas físicas, la expedición, el uso y la revocación son gratuitos, al igual que las firmas cualificadas para uso no profesional en las condiciones del Reglamento. La cartera es interoperable entre Estados miembros y permite a la persona controlar qué datos comparte.
 
+La cartera se ofrece en un sistema de identificación electrónica con nivel de garantía **alto** (art. 5 bis). La certificación tiene una validez máxima de **5 años**, condicionada a una evaluación de vulnerabilidades cada **2 años** (art. 5 quater.3).
+
 ## 4. Firma electrónica: régimen jurídico y funcionamiento
 
 ### 4.1. Funcionamiento básico
@@ -175,7 +177,7 @@ Para validar un certificado se comprueban su cadena de confianza, vigencia y est
 | Firma y sello | Expedición de certificados y servicios de creación, validación y conservación de firmas y sellos, incluida la gestión a distancia de dispositivos de creación cuando proceda. |
 | Sello de tiempo | Vincula datos a una fecha y una hora. En el cualificado se presumen la exactitud temporal y la integridad de los datos vinculados. |
 | Entrega electrónica certificada | Ofrece prueba del envío y la recepción. En la cualificada se presumen la integridad, el envío por el remitente identificado, la recepción por el destinatario identificado y la exactitud de la fecha y hora indicadas. |
-| Autenticación de sitio web | Vincula el sitio web con su titular. |
+| Autenticación de sitio web | Vincula el sitio web con su titular. Su versión cualificada se conoce como QWAC (Qualified Website Authentication Certificate). |
 | Declaración electrónica de atributos | Acredita atributos, como titulaciones. |
 | Archivo electrónico | Conservación y recuperación de datos o documentos. |
 | Libro mayor electrónico | Registro electrónico con integridad y ordenación cronológica. |
@@ -211,6 +213,8 @@ Los prestadores deben ofrecer información accesible y veraz, proteger los datos
 | Cese del prestador cualificado | Aviso a clientes y supervisor con al menos dos meses de antelación. |
 | Actividad del prestador no cualificado | Comunicación de inicio, cambios o cese en tres meses, sin verificación previa. |
 
+La Fábrica Nacional de Moneda y Timbre-Real Casa de la Moneda (FNMT-RCM) ofrece, entre otros, certificados electrónicos de persona física y de representante.
+
 #### 5.4.3. Supervisión y listas de confianza
 
 El órgano nacional de supervisión controla el cumplimiento de la normativa. Los prestadores cualificados se someten a una auditoría de conformidad al menos cada **24 meses**. Avisan al supervisor al menos **1 mes** antes de cada auditoría prevista y le remiten el informe en **3 días hábiles** desde su recepción (art. 20 eIDAS). Los no cualificados están sujetos a supervisión posterior.
@@ -241,7 +245,11 @@ Los certificados de la tabla deben proceder de prestadores incluidos en la lista
 
 Los sistemas adicionales exigen registro previo de la persona usuaria y comunicación previa con declaración responsable. Los arts. 9.2.c y 10.2.c de la Ley 39/2015 identifican como destinataria a la Secretaría General de Administración Digital, cuyas funciones asumió la Agencia Estatal de Administración Digital (AEAD) conforme al RD 1118/2024.
 
-Deben transcurrir **2 meses** desde la comunicación para que el sistema tenga eficacia jurídica. Durante ese plazo, el órgano estatal competente puede acudir a los tribunales por motivos de seguridad pública, previo informe vinculante de la Secretaría de Estado de Seguridad. Esta debe emitirlo en **10 días** desde que se solicita. Los recursos técnicos de estos sistemas deben estar en la UE y, si tratan categorías especiales de datos, en España (arts. 9–10).
+Como regla general, deben transcurrir **2 meses** desde la comunicación para que el sistema tenga eficacia jurídica. Durante ese plazo, el órgano estatal competente puede acudir a los tribunales por motivos de seguridad pública, previo informe vinculante de la Secretaría de Estado de Seguridad. Esta debe emitirlo en **10 días** desde que se solicita. Los recursos técnicos de estos sistemas deben estar en la UE y, si tratan categorías especiales de datos, en España (arts. 9–10).
+
+La disposición adicional octava de la Ley 39/2015 exceptúa del plazo de dos meses los sistemas de firma no basados en certificados establecidos por resolución de la Secretaría General de Administración Digital al amparo del art. 10.2.c, en las relaciones de los interesados con los órganos administrativos de la AGE, sus organismos públicos y las entidades de Derecho Público vinculadas o dependientes. El sistema adquiere eficacia **al día siguiente de publicarse** la resolución, salvo que esta disponga otra cosa.
+
+La Resolución de 14 de julio de 2017 permite la <u>firma electrónica no criptográfica</u> en sistemas asociados al procedimiento de categoría **básica** del ENS y en los de categoría **media** que no requieran firma electrónica avanzada, cuando lo permita la normativa aplicable.
 
 La firma acredita la autenticidad de la voluntad y el consentimiento y debe preservar la integridad del documento (art. 10.1). Un sistema de firma admitido acredita también la identidad. El inicio de sesión mediante un sistema de identificación admitido acredita la identidad. Ese sistema puede utilizarse para firmar si la normativa aplicable lo admite y acredita la autenticidad de la voluntad y el consentimiento.
 
@@ -381,3 +389,5 @@ Los Estados concretan su aportación en hojas de ruta nacionales. La Decisión r
 - [IETF, RFC 5280, certificados y listas de revocación X.509](https://datatracker.ietf.org/doc/html/rfc5280).
 - [IETF, RFC 6960, consulta de estado mediante OCSP](https://datatracker.ietf.org/doc/html/rfc6960).
 - [Policía Nacional, portal MiDNI y preguntas frecuentes](https://midni.gob.es/).
+- [Resolución de 14 de julio de 2017, condiciones de uso de la firma electrónica no criptográfica](https://www.boe.es/buscar/act.php?id=BOE-A-2017-8393).
+- [FNMT-RCM: certificados electrónicos](https://www.sede.fnmt.gob.es/certificados).

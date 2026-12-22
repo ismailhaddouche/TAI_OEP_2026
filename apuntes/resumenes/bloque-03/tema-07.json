@@ -82,9 +82,10 @@
         {
           "title": "JavaScript esencial",
           "lines": [
-            "let y const tienen alcance de bloque; const impide reasignar, no vuelve inmutable el objeto.",
+            "let y const: ámbito de bloque; const impide reasignar, no mutar.",
             "=== compara sin conversión implícita de tipo. map transforma; filter selecciona; reduce acumula.",
-            "**var**: alcance de función; **null**: ausencia intencional; **undefined**: valor no asignado. JSON.parse / JSON.stringify; addEventListener."
+            "**var**: ámbito de función; null: ausencia intencional; undefined: sin valor. JSON.parse / JSON.stringify; addEventListener.",
+            "**Flux**: acciones y estado en un solo sentido."
           ]
         },
         {
@@ -98,10 +99,11 @@
         {
           "title": "Servidor y acceso a datos",
           "lines": [
-            "El servidor aplica acceso, validación y persistencia. PHP puede acceder a bases de datos mediante PDO y consultas parametrizadas.",
-            "Serializa formatos según contrato y escapa la salida según el contexto.",
-            "Las comprobaciones del navegador mejoran la experiencia, no sustituyen controles del servidor.",
-            "**PWA**: manifest y service worker (offline/caché cuando procede). Flutter/Dart, React Native, Ionic, .NET MAUI: multiplataforma. PHP: $variable, -> miembro."
+            "Servidor: acceso, validación y persistencia. PDO: consultas parametrizadas en PHP.",
+            "Serialización según contrato y escape contextual.",
+            "Validar en cliente no sustituye al servidor.",
+            "**PWA**: manifest y service worker (offline/caché cuando procede). Flutter/Dart, React Native, Ionic, .NET MAUI: multiplataforma. PHP: $variable, -> miembro.",
+            "PHP: strpos da 0 al inicio y false si no encuentra."
           ]
         }
       ]

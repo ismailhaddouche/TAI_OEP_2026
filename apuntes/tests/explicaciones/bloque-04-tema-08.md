@@ -364,7 +364,7 @@ HTTP/2 representa los mensajes mediante tramas binarias y permite multiplexar va
 
 ## Pregunta 91 · C
 
-Tier 1 es una denominación comercial de operadores capaces de alcanzar el conjunto de Internet mediante sus propias redes y acuerdos de interconexión sin comprar tránsito IP. El término describe el alcance de su conectividad. [Bloque IV, tema 8, § 1.2](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#12-redes-de-acceso-transporte-e-interconexión).
+En IPv4 se invierte el orden de los octetos y se añade in-addr.arpa. IPv6 utiliza ip6.arpa con los dígitos hexadecimales invertidos. [Bloque IV, tema 8, § 3.2](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#32-sistema-de-nombres-de-dominio).
 
 ## Pregunta 92 · C
 

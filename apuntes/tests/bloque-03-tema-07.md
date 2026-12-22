@@ -655,12 +655,12 @@
 - c) `nofollow`
 - d) `external`
 
-**94.** ¿De qué lenguaje de marcado deriva históricamente HTML?
+**94.** En PHP, `strpos('abc', 'a')` localiza una coincidencia al inicio de la cadena. ¿Qué valor devuelve?
 
-- a) JSON.
-- b) SGML.
-- c) CSS.
-- d) Markdown.
+- a) `false`.
+- b) `0`.
+- c) `1`.
+- d) `null`.
 
 **95.** ¿En qué edición de ECMAScript se introdujeron las funciones async y await?
 

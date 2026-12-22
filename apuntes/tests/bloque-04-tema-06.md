@@ -690,12 +690,12 @@
 - c) 2000 MHz.
 - d) 250 MHz.
 
-**99.** ¿Qué denominación identifica el formato de transceptor óptico histórico anterior a SFP?
+**99.** Una versión histórica de Wi-Fi cambia de frecuencia de portadora según una secuencia conocida por emisor y receptor. ¿Qué técnica utiliza?
 
-- a) QSFP28.
-- b) GBIC.
-- c) OTN.
-- d) MPO.
+- a) DSSS.
+- b) FHSS.
+- c) OFDM.
+- d) TDMA.
 
 **100.** ¿Qué impurezas provocan el denominado pico de agua en fibras de sílice?
 

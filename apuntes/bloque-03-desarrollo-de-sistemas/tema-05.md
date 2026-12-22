@@ -538,6 +538,8 @@ En Jakarta Servlet 6.0, los parámetros de la cadena de consulta preceden a los 
 
 `ServletContext` representa la aplicación web y permite compartir información entre sus componentes. `ServletConfig` contiene la configuración de un Servlet concreto. `HttpSession` conserva atributos asociados a una sesión en el servidor; habitualmente el navegador envía la cookie `JSESSIONID` para identificarla. La cookie contiene el identificador de sesión, no necesariamente los datos almacenados en ella.
 
+AJP (Apache JServ Protocol) conecta un servidor web frontal, por ejemplo Apache HTTP Server con `mod_jk`, con un backend Tomcat. El navegador utiliza HTTP, no AJP.
+
 ### 4.2. JSP, JSTL y Expression Language
 
 Jakarta Pages (JSP, JavaServer Pages) permite generar contenido dinámico en el servidor. El contenedor traduce la página a un Servlet y lo compila. La página puede combinar marcado, expresiones, etiquetas y datos.
@@ -1419,3 +1421,4 @@ Las tecnologías ORM correspondientes son Jakarta Persistence y Entity Framework
 - [Microsoft Learn: versiones del lenguaje C#](https://learn.microsoft.com/dotnet/csharp/language-reference/language-versioning).
 - [Microsoft Learn: versiones y soporte de .NET](https://learn.microsoft.com/en-us/dotnet/core/releases-and-support).
 - [Microsoft Learn: middleware de ASP.NET Core](https://learn.microsoft.com/aspnet/core/fundamentals/middleware).
+- [Apache Tomcat Connectors: AJP](https://tomcat.apache.org/connectors-doc/).

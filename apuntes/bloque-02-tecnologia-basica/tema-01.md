@@ -1013,6 +1013,7 @@ Factor de forma: dimensiones y montaje de la placa.
 | ATX | 305 × 244 mm. |
 | Micro-ATX | Derivado de ATX; hasta 244 × 244 mm. |
 | Mini-ITX | 170 × 170 mm. |
+| BTX (Balanced Technology Extended) | Familia histórica de Intel que reorganizó la placa y sus componentes para favorecer la refrigeración. |
 
 Compatibilidad: factor de forma, socket, chipset, firmware, generación de RAM, potencia y refrigeración. Un mismo socket no garantiza compatibilidad.
 
@@ -1332,3 +1333,4 @@ Secure Boot: autoriza código de arranque; arranque medido: registra mediciones,
 - [ISO — ISO 8601-1:2019, representación de fechas y horas](https://www.iso.org/standard/70907.html).
 - [PCI-SIG — Especificación PCI Express 6.0](https://pcisig.com/pci-express-6.0-specification).
 - [PCI-SIG — Características de PCI Express 7.0](https://pcisig.com/what-data-rate-pcie-70-specification).
+- [Intel: presentación de BTX](https://www.intel.com/pressroom/archive/releases/2004/20041115comp_a.htm).

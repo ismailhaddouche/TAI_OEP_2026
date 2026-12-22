@@ -48,7 +48,8 @@
           "lines": [
             "Alta cohesión y bajo acoplamiento. Composición y delegación ayudan cuando no hay un «es un» sustituible.",
             "Programar contra una interfaz e inyectar dependencias separa contrato y construcción.",
-            "**GRASP**: experto en información, creador, controlador, bajo acoplamiento, alta cohesión. Una interfaz define contrato; clase abstracta puede aportar estado e implementación."
+            "**GRASP**: experto en información, creador, controlador, bajo acoplamiento, alta cohesión. Una interfaz define contrato; clase abstracta puede aportar estado e implementación.",
+            "**Demeter**: pedir la operación sin navegar por los objetos internos."
           ]
         }
       ]

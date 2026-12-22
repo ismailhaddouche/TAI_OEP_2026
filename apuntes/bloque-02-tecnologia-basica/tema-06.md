@@ -304,6 +304,9 @@ Mensajes: JSON-RPC 2.0. En una sesión inicializada, `tools/list` solicita las h
 | NumPy | Cálculo numérico y matrices. |
 | pandas | Manipulación de datos tabulares. |
 | scikit-learn | Algoritmos ML, preprocesamiento y evaluación. |
+| SciPy | Algoritmos de cálculo científico, por ejemplo estadística y optimización. |
+| Matplotlib | Visualización de datos mediante gráficos. |
+| Pillow | Lectura, transformación y guardado de imágenes. |
 | TensorFlow | Cálculo y entrenamiento de modelos. |
 | Keras | API de alto nivel para redes neuronales. |
 | PyTorch | Tensores, diferenciación automática y redes neuronales. |
@@ -749,3 +752,6 @@ MDX (Multidimensional Expressions) es el lenguaje de consulta orientado a navega
 - [Apache Hadoop — Configuración de clúster](https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-common/ClusterSetup.html).
 - [Pentaho — Repositorio oficial de Pentaho Data Integration (Kettle)](https://github.com/pentaho/pentaho-kettle).
 - [IBM — Minería de datos y técnicas de análisis](https://www.ibm.com/think/topics/data-mining).
+- [SciPy: documentación](https://docs.scipy.org/doc/scipy/).
+- [Matplotlib: documentación](https://matplotlib.org/stable/).
+- [Pillow: documentación](https://pillow.readthedocs.io/en/stable/).

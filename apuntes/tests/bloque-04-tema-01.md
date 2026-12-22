@@ -375,12 +375,12 @@
 - c) `SFC`
 - d) `BCDEdit`
 
-**54.** Un administrador define tareas en playbooks YAML y las ejecuta desde el controlador contra nodos sin un agente permanente. ¿Qué herramienta encaja en ese modelo?
+**54.** Un equipo quiere reproducir entornos locales de desarrollo a partir de archivos de configuración y cajas reutilizables (boxes), utilizando VirtualBox como proveedor. ¿Qué herramienta gestiona ese entorno mediante el subcomando `up`?
 
-- a) Chef.
+- a) Terraform.
 - b) Puppet.
-- c) Ansible.
-- d) CFEngine.
+- c) Vagrant.
+- d) Ansible.
 
 **55.** ¿Qué comando enumera dispositivos de bloques e información sobre sus sistemas de archivos?
 

@@ -34,7 +34,7 @@
         {
           "title": "Dominios y reenvío",
           "lines": [
-            "Hub repite señal; switch segmenta colisiones; router separa dominios de difusión.",
+            "Hub repite señal; switch segmenta colisiones; router separa dominios de difusión. Brouter: puente y router histórico.",
             "Unicast conocido sale por el puerto aprendido; desconocido se difunde dentro de la VLAN.",
             "**Store-and-forward** puede verificar FCS; cut-through empieza antes de recibir toda la trama.",
             "Tabla MAC/CAM asocia MAC, puerto y VLAN; envejecimiento elimina entradas inactivas. Switch multicapa también enruta."
@@ -92,7 +92,7 @@
           "lines": [
             "**BSS**: conjunto básico de servicio; BSSID identifica ese BSS; SSID es el nombre de red.",
             "**ESS** reúne varios BSS para ofrecer una red ampliada.",
-            "El canal se planifica según interferencias, cobertura, ancho y densidad.",
+            "Canal según interferencias, cobertura y densidad. DCF: contienda; PCF clásico: sondeo.",
             "**802.11a**: 5 GHz; **b/g**: 2,4 GHz; **n**: 2,4/5; ac: 5; ax: 2,4/5/6 (6E); be: Wi-Fi 7. OFDMA y MU-MIMO mejoran uso del medio."
           ]
         },

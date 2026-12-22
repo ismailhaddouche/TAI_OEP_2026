@@ -84,8 +84,8 @@
     },
     {
       "id": 17,
-      "front": "Estándar histórico IEEE de redes metropolitanas basado en una arquitectura de doble bus con colas distribuidas.",
-      "back": "IEEE 802.6"
+      "front": "Función opcional histórica de IEEE 802.11 que coordina el acceso al medio mediante sondeo centralizado.",
+      "back": "PCF"
     },
     {
       "id": 18,

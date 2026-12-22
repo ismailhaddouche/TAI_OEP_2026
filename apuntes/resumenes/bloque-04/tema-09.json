@@ -99,7 +99,7 @@
         {
           "title": "Otras VPN",
           "lines": [
-            "**OpenVPN** utiliza TLS para el canal de control; WireGuard funciona sobre UDP.",
+            "**SoftEther**: servidor multiprotocolo (propio, OpenVPN, SSTP y L2TP/IPsec).",
             "**PPTP** es histórico y no debe elegirse para nuevos despliegues seguros.",
             "L2TP puede combinarse con IPsec; no confundas túnel con protección criptográfica.",
             "**WireGuard**: claves públicas y criptografía fija moderna; **OpenVPN**: TLS, TCP o UDP; **SSTP**: túnel sobre HTTPS. MPLS VPN no implica cifrado."

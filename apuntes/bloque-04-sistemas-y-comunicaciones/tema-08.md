@@ -155,9 +155,11 @@ Cuando no existe una respuesta en caché, el cliente consulta a su resolvedor re
 | MX | Servidor de correo. |
 | NS | Servidor de nombres. |
 | SOA | Información de autoridad de zona. |
-| PTR | Resolución inversa. |
+| PTR | Resolución inversa: dirección IP a nombre. |
 | TXT | Datos textuales. |
 | HTTPS / SVCB | Parámetros de acceso a servicios compatibles. |
+
+La resolución inversa consulta un PTR bajo `in-addr.arpa` en IPv4 (octetos en orden inverso) o bajo `ip6.arpa` en IPv6 (dígitos hexadecimales en orden inverso). Por ejemplo, para 192.0.2.18 se consulta `18.2.0.192.in-addr.arpa.`.
 
 TLD genéricos (.org) y territoriales (.es); registrador tramita registros, registro gestiona TLD. DNSSEC autentica datos; DoT/DoH cifran transporte.
 
@@ -678,3 +680,5 @@ No exponer contraseñas en comandos, registros o repositorios. Almacenes de conf
 - [RFC 9849: TLS Encrypted Client Hello (ECH), marzo de 2026](https://www.rfc-editor.org/rfc/rfc9849).
 - [OpenSSL: s_client](https://docs.openssl.org/master/man1/openssl-s_client/).
 - [curl: manual](https://curl.se/docs/manpage.html).
+- [RFC 1035: DNS e in-addr.arpa](https://www.rfc-editor.org/rfc/rfc1035.html).
+- [RFC 3596: extensiones DNS para IPv6](https://www.rfc-editor.org/rfc/rfc3596.html).

@@ -376,7 +376,7 @@ MEAN combina MongoDB como base de datos, Express y Node.js en el servidor, y Ang
 
 ## Pregunta 94 · B
 
-Las primeras especificaciones de HTML se definieron como aplicaciones de SGML. El HTML moderno especifica su propio algoritmo de análisis. [W3C, introducción a HTML 4](https://www.w3.org/TR/html401/intro/intro.html) · [Bloque III, tema 7, § 2.1](../../bloque-03-desarrollo-de-sistemas/tema-07.md#21-documento-html).
+La primera posición es 0. Solo se identifica la ausencia al comparar estrictamente el resultado con `false`. [Bloque III, tema 7, § 10.3](../../bloque-03-desarrollo-de-sistemas/tema-07.md#103-php-sintaxis-y-datos).
 
 ## Pregunta 95 · A
 

@@ -316,6 +316,8 @@ this identifica el objeto actual; this(...) invoca otro constructor de la misma 
 
 La gestión automática de memoria recupera objetos inalcanzables según el recolector; no garantiza liberación inmediata ni sustituye el cierre de archivos, conexiones o recursos externos. Java dispone de try-with-resources para AutoCloseable; C# utiliza IDisposable y using. En lenguajes como C++ los destructores siguen reglas de duración y propiedad diferentes.
 
+En C++, el destructor `~Clase()` se ejecuta al terminar la vida del objeto. La técnica RAII aprovecha este comportamiento: un objeto local puede liberar el recurso que posee al abandonar su ámbito. No equivale a esperar que un recolector de basura recupere un objeto inalcanzable.
+
 ### 2.4. Encapsulación, visibilidad e invariantes
 
 Una invariante es una propiedad que debe cumplirse en los estados válidos de un objeto. Ocultar un campo no es suficiente si un método público permite asignarle cualquier valor. Los métodos deben ofrecer operaciones que representen reglas del dominio.
@@ -923,6 +925,8 @@ La <u>cohesión</u> mide hasta qué punto las responsabilidades de un módulo gu
 Esta clasificación clásica de diseño estructurado no equivale a los tipos de relación UML.
 
 Una clase Matricula debe aplicar sus reglas de calificación; una clase MatriculaRepository gestiona persistencia y un servicio coordina el caso de uso. Delegar consiste en solicitar a otro objeto que realice una tarea en lugar de implementarla en el objeto llamador.
+
+La ley de Demeter o principio de conocimiento mínimo limita el conocimiento que un objeto tiene de la estructura interna de otros. Si un servicio necesita la localidad de entrega, puede pedírsela al pedido mediante `pedido.localidadEntrega()` en vez de navegar por `pedido.getCliente().getDireccion().getLocalidad()`. Reduce acoplamiento; no prohíbe mecánicamente encadenar métodos.
 
 ### 4.2. Principios SOLID
 
@@ -2885,3 +2889,5 @@ Las vistas pueden omitir detalles diferentes, pero no contradecirse sobre una mi
 - [Oracle: Java SE 17, Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html).
 - [ISO/IEC 19501:2005, UML 1.4.2](https://www.iso.org/standard/32620.html).
 - [Microsoft Learn: Type.IsInstanceOfType](https://learn.microsoft.com/dotnet/api/system.type.isinstanceoftype).
+- [Microsoft: destructores de C++](https://learn.microsoft.com/es-es/cpp/cpp/destructors-cpp).
+- [Northeastern University: ley de Demeter](https://khoury.northeastern.edu/home/lieber/LoD.html).

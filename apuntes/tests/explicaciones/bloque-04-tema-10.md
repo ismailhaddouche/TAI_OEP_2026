@@ -348,7 +348,7 @@ En un puente no raíz, el root port es el puerto seleccionado para el mejor cami
 
 ## Pregunta 87 · A
 
-Fragment-free es una modalidad histórica de conmutación temprana que espera los primeros 64 octetos. Busca reducir el reenvío de tramas cortas causadas por colisiones. [Bloque IV, tema 10, § 6.3](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#63-técnicas-de-conmutación).
+PCF coordina el acceso por sondeo desde un punto coordinador. DCF emplea contienda distribuida. [Bloque IV, tema 10, § 4.3](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#43-csmaca).
 
 ## Pregunta 88 · C
 

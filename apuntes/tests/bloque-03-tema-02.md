@@ -648,12 +648,12 @@
 - c) `System.Text`
 - d) `System.Collections.Generic`
 
-**93.** ¿Qué clase estática de .NET proporciona métodos como Sqrt y Pow?
+**93.** Un equipo quiere registrar la duración de operaciones de clases distintas sin repetir el código de registro dentro de cada método. ¿Qué enfoque modulariza esa responsabilidad transversal?
 
-- a) `System.Convert`
-- b) `System.Decimal`
-- c) `System.Array`
-- d) `System.Math`
+- a) Programación lógica.
+- b) Programación estructurada.
+- c) Programación funcional.
+- d) Programación orientada a aspectos.
 
 **94.** ¿Qué función de C11 libera memoria obtenida mediante malloc o calloc?
 

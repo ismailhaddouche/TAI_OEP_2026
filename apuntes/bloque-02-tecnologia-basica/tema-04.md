@@ -261,7 +261,11 @@ Un fallo de página provoca una excepción que atiende el sistema operativo. Si 
 | FIFO | Sustituye la página que lleva más tiempo cargada. |
 | Óptimo | Sustituye la que se utilizará más tarde; referencia teórica. |
 | LRU | Sustituye la menos recientemente utilizada. |
+| LFU (Least Frequently Used) | Sustituye la página con menos referencias acumuladas. |
+| NFU (Not Frequently Used) | Aproxima la frecuencia muestreando periódicamente el bit de referencia; sustituye la página con menor contador. |
 | Reloj (Clock) | Aproxima LRU mediante bits de referencia. |
+
+NFU contabiliza intervalos con algún acceso, no cada acceso individual. Una variante con envejecimiento reduce el peso de los intervalos antiguos.
 
 Segmentación: número de segmento y desplazamiento. Tabla de segmentos: base y longitud. Si 0 ≤ desplazamiento < longitud, dirección física = base + desplazamiento (modelo simple). Segmentación paginada: cada segmento dividido en páginas.
 
@@ -2125,3 +2129,4 @@ La administración debe distinguir datos personales y corporativos y respetar lo
 - [GNU Bash: variables](https://www.gnu.org/software/bash/manual/html_node/Bash-Variables.html).
 - [Microsoft Learn — Copy-Item](https://learn.microsoft.com/powershell/module/microsoft.powershell.management/copy-item).
 - [Microsoft — Process interoperability](https://learn.microsoft.com/en-us/windows/win32/winprog64/process-interoperability).
+- [NYU: sustitución de páginas y NFU](https://cs.nyu.edu/~gottlieb/courses/2000s/2007-08-spring/os/lectures/lecture-08.html).

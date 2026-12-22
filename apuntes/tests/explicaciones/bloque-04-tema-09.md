@@ -332,7 +332,7 @@ Zeek se denominaba originalmente Bro. Es una plataforma de monitorización que t
 
 ## Pregunta 83 · C
 
-OpenVPN puede utilizar interfaces TUN para paquetes IP y TAP para tramas Ethernet en plataformas compatibles. En modo TLS emplea un canal de control con TLS para negociar y administrar la sesión. [OpenVPN, manual 2.6](https://openvpn.net/community-docs/community-articles/openvpn-2-6-manual/) · [Bloque IV, tema 9, § 6.1](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#61-comparación-de-protocolos) · [Bloque IV, tema 9, § 6.2](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#62-vpn-basadas-en-tls).
+SoftEther aporta un protocolo propio y funciones de servidor para varios protocolos, entre ellos OpenVPN, SSTP y L2TP/IPsec. [Bloque IV, tema 9, § 6.1](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#61-comparación-de-protocolos).
 
 ## Pregunta 84 · A
 

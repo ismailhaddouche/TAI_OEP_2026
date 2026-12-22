@@ -62,9 +62,10 @@
           "title": "CI, entrega y despliegue",
           "lines": [
             "**Integración continua**: integrar a menudo y validar automáticamente.",
-            "**Entrega continua**: versión desplegable; pasar a producción puede requerir decisión manual.",
-            "**Despliegue continuo**: promoción a producción automatizada si supera controles.",
-            "Jenkins, GitHub Actions, GitLab CI, Azure Pipelines. Pipeline: build → test → análisis → paquete → despliegue; canary/blue-green reducen riesgo."
+            "**Entrega continua**: siempre desplegable; producción puede ser manual.",
+            "**Despliegue continuo**: pasa a producción al superar controles.",
+            "Jenkins, GitHub Actions, GitLab CI, Azure Pipelines. Build → test → análisis → paquete → despliegue. Canary/blue-green reducen riesgo.",
+            "**AWS**: CodePipeline coordina; CodeBuild compila/prueba; CodeDeploy despliega."
           ]
         },
         {

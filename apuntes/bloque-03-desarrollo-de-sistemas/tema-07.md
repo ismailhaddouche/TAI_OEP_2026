@@ -12,6 +12,8 @@ En un formulario de matrícula, HTML (HyperText Markup Language) define los camp
 
 HTML estructura el documento que ve el usuario. XML también es marcado, pero permite definir un vocabulario de datos propio, por ejemplo para intercambiar la matrícula con otro sistema.
 
+Flux organiza la actualización de la interfaz con flujo unidireccional: una acción llega al despachador, se actualizan los almacenes de estado y la vista se vuelve a representar. Redux aplica un flujo unidireccional relacionado mediante acciones, un almacén y reductores.
+
 ### 1.2. Modelos de generación de páginas
 
 | Modelo | Operación |
@@ -1015,7 +1017,7 @@ XHTML 1.0 reformula HTML 4 como XML; `application/xhtml+xml` se analiza con regl
 | Jakarta JSON Binding (JSON-B) | Vinculación entre JSON y objetos Java. |
 | Markdown / reStructuredText | Marcado ligero para documentación. |
 
-RDF representa tripletas; OWL ontologías y SPARQL consulta grafos RDF. WebM es un contenedor multimedia. JSON (ECMA-404 y RFC 8259) representa objetos, arrays, cadenas, números, booleanos y null. Exige comillas dobles en claves y cadenas; no admite comentarios, comas finales, NaN ni Infinity. JSON Schema valida instancias JSON. YAML usa mapeos, secuencias e indentación; CSV representa datos tabulares. `btoa()` codifica octetos en Base64 y `atob()` decodifica; para Unicode arbitrario se convierten antes a bytes. Base64 no cifra.
+SKOS (Simple Knowledge Organization System) es un vocabulario RDF para representar tesauros y otros esquemas de conceptos. RDF representa tripletas; OWL ontologías y SPARQL consulta grafos RDF. WebM es un contenedor multimedia. JSON (ECMA-404 y RFC 8259) representa objetos, arrays, cadenas, números, booleanos y null. Exige comillas dobles en claves y cadenas; no admite comentarios, comas finales, NaN ni Infinity. JSON Schema valida instancias JSON. YAML usa mapeos, secuencias e indentación; CSV representa datos tabulares. `btoa()` codifica octetos en Base64 y `atob()` decodifica; para Unicode arbitrario se convierten antes a bytes. Base64 no cifra.
 
 ## 9. Navegadores y JavaScript
 
@@ -1338,6 +1340,8 @@ $seguro = htmlspecialchars($nombre, ENT_QUOTES, "UTF-8");
 
 `htmlspecialchars()` escapa caracteres relevantes en texto HTML según opciones; no sustituye validación. `php://input` permite leer cuerpo bruto; `json_decode()` analiza JSON, que no se incorpora automáticamente a `$_POST`. `getallheaders()` obtiene cabeceras según entorno. `preg_match()` devuelve 1, 0 o false ante error.
 
+En PHP, `include` incorpora y ejecuta un archivo; si no puede cargarlo, emite una advertencia. `require` provoca un error en ese caso. `include_once` y `require_once` evitan volver a incluir el mismo archivo. Desde PHP 8, `$cliente?->getNombre()` devuelve `null` si `$cliente` es `null`. `strlen()` cuenta bytes; `substr()` extrae un fragmento; `strpos()` devuelve la posición de la primera coincidencia o `false`. Una coincidencia inicial produce `0`, por lo que la ausencia se comprueba con `=== false`. `trim()`, `ltrim()` y `rtrim()` recortan caracteres en ambos extremos, al inicio o al final, respectivamente.
+
 ### 10.4. Clases, acceso a datos e infraestructura PHP
 
 PHP admite herencia simple de clases, interfaces y traits. `__construct` es constructor; `$this->` accede a miembros de instancia; `::` a miembros estáticos y constantes según contexto. `insteadof` resuelve conflictos de traits y `as` crea alias. Precedencia: método de clase, trait, heredado. Métodos mágicos: `__get`, `__set`, `__call`, `__destruct`; `spl_autoload_register()` registra cargadores.
@@ -1375,6 +1379,7 @@ Angular incorpora componentes, inyección de dependencias y bloques de control e
 | Ionic | Componentes web para interfaces con diseño móvil. |
 | Capacitor / Apache Cordova | Ejecutan la interfaz web en una vista integrada (WebView). Los complementos exponen funciones nativas, como la cámara, a JavaScript. |
 | Flutter | Framework multiplataforma de Google con Dart. |
+| NativeScript | Interfaces nativas para móviles mediante JavaScript o TypeScript. |
 | React Native | Interfaces nativas mediante JavaScript/TypeScript. |
 | .NET MAUI | Desarrollo multiplataforma .NET. |
 | Material Design | Sistema de diseño de Google, no lenguaje. |
@@ -1448,3 +1453,8 @@ El [diseño adaptable](#44-responsive-y-animación) considera también la entrad
 - [Angular — Control de flujo en plantillas](https://angular.dev/guide/templates/control-flow).
 - [Bootstrap — Sistema de rejilla](https://getbootstrap.com/docs/5.3/layout/grid/).
 - [Go — Documentación](https://go.dev/doc/).
+- [Redux: conceptos y flujo de datos](https://redux.js.org/tutorials/fundamentals/part-2-concepts-data-flow).
+- [W3C: SKOS Primer](https://www.w3.org/TR/skos-primer/).
+- [NativeScript: documentación](https://docs.nativescript.org/).
+- [PHP: strpos](https://www.php.net/manual/es/function.strpos.php).
+- [PHP: sintaxis de objetos y operador nullsafe](https://www.php.net/manual/es/language.oop5.basic.php).

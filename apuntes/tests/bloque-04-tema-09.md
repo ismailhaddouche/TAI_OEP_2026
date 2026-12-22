@@ -578,12 +578,12 @@
 - c) Sagan.
 - d) Tripwire.
 
-**83.** Se necesita un software de VPN que admita tanto interfaces TUN como TAP y utilice TLS en su canal de control. Seleccione la solución:
+**83.** ¿Qué software servidor VPN ofrece un protocolo propio además de compatibilidad con OpenVPN, SSTP y L2TP/IPsec?
 
-- a) GRE.
-- b) PPTP.
-- c) OpenVPN.
-- d) WireGuard.
+- a) WireGuard.
+- b) OpenVPN.
+- c) SoftEther VPN.
+- d) strongSwan.
 
 **84.** ¿Qué arquitectura clásica utiliza una subred perimetral entre redes de distinta confianza?
 

@@ -17,7 +17,8 @@
           "lines": [
             "El contenedor gestiona ciclo de vida, seguridad, inyección y transacciones según el componente.",
             "**CDI**: beans, ámbitos y calificadores. EJB: componentes con servicios empresariales; <u>no equivale a un JavaBean</u>.",
-            "WildFly, Payara y Open Liberty: servidores Jakarta EE; **Tomcat**: contenedor Servlet. Spring Boot: framework independiente de la plataforma EE."
+            "WildFly, Payara y Open Liberty: servidores Jakarta EE; **Tomcat**: contenedor Servlet. Spring Boot: framework independiente de la plataforma EE.",
+            "**AJP**: comunicación entre el frontal web y Tomcat."
           ]
         },
         {

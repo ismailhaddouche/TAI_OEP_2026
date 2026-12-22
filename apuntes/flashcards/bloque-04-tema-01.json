@@ -464,7 +464,7 @@
     },
     {
       "id": 93,
-      "front": "Herramienta de automatización que utiliza inventarios, módulos y playbooks YAML sin requerir un agente permanente en los nodos gestionados.",
+      "front": "Herramienta de automatización que utiliza inventarios, módulos y playbooks YAML sin agente permanente en los nodos gestionados y que puede configurar invitados creados con Vagrant.",
       "back": "Ansible"
     },
     {

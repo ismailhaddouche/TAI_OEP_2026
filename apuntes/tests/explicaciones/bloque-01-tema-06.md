@@ -376,7 +376,7 @@ El artículo 5.2 prevé la suspensión si se duda de que se haya comprometido la
 
 ## Pregunta 94 · D
 
-La ley admite para la identificación electrónica sistemas basados en certificados cualificados de firma emitidos por prestadores incluidos en la lista de confianza. [Art. 9.2.a Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a9) · [Bloque I, tema 6, § 6.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#61-sistemas-admitidos-arts-910-ley-392015).
+La DA 8.ª dispensa del plazo habitual de dos meses del art. 10.2.c. El sistema es eficaz al día siguiente de publicarse la resolución, salvo previsión distinta. [DA 8.ª Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#da-3) · [Bloque I, tema 6, § 6.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#61-sistemas-admitidos-arts-910-ley-392015).
 
 ## Pregunta 95 · A
 
@@ -400,4 +400,4 @@ Los intermediarios carecen de un deber general de supervisar la información que
 
 ## Pregunta 100 · B
 
-El uso de la cartera es voluntario. Las personas que no la utilicen deben poder acceder a los servicios por otros medios de identificación y autenticación existentes en los términos del Reglamento. [Art. 5 bis eIDAS reformado](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80608) · [Bloque I, tema 6, § 3.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#33-cartera-europea-de-identidad-digital-art-5-bis).
+La certificación tiene una validez máxima de cinco años si se evalúan las vulnerabilidades cada dos años. [Art. 5 quater.3 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80608) · [Bloque I, tema 6, § 3.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#33-cartera-europea-de-identidad-digital-art-5-bis).

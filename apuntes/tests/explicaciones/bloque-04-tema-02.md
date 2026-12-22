@@ -100,7 +100,7 @@ vCenter Server concentra la gestión de hosts ESXi, clústeres y máquinas virtu
 
 ## Pregunta 25 · D
 
-RTO es el objetivo de tiempo de recuperación. Expresa cuánto puede prolongarse la interrupción antes de que el servicio deba volver a estar disponible. [NIST SP 800-34 Rev. 1, planificación de contingencias](https://csrc.nist.gov/pubs/sp/800/34/r1/final) · [Bloque IV, tema 2, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#31-objetivos-y-tipos-de-copia).
+RTO es el objetivo de tiempo de recuperación. Fija el plazo objetivo para recuperar el servicio; no es una media de recuperación (MTTR) ni el máximo tolerable de interrupción (MTD/MTPD). [NIST SP 800-34 Rev. 1, planificación de contingencias](https://csrc.nist.gov/pubs/sp/800/34/r1/final) · [Bloque IV, tema 2, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#31-objetivos-y-tipos-de-copia).
 
 ## Pregunta 26 · C
 
@@ -252,7 +252,7 @@ IQN significa iSCSI Qualified Name. Es un formato de nombre que identifica entid
 
 ## Pregunta 63 · A
 
-RPO es el objetivo de punto de recuperación. Expresa el intervalo de datos recientes que se admite perder, medido hacia atrás desde el incidente. [NIST SP 800-34 Rev. 1, planificación de contingencias](https://csrc.nist.gov/pubs/sp/800/34/r1/final) · [Bloque IV, tema 2, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#31-objetivos-y-tipos-de-copia).
+RPO es el objetivo de punto de recuperación. Expresa el intervalo de datos recientes que se admite perder, medido hacia atrás desde el incidente. MTTR y MTBF son medias observadas y RTO fija un tiempo objetivo de recuperación. [NIST SP 800-34 Rev. 1, planificación de contingencias](https://csrc.nist.gov/pubs/sp/800/34/r1/final) · [Bloque IV, tema 2, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#31-objetivos-y-tipos-de-copia).
 
 ## Pregunta 64 · A
 
@@ -264,7 +264,7 @@ LUN masking decide qué unidades lógicas puede ver cada iniciador. Es un contro
 
 ## Pregunta 66 · D
 
-Fibre Channel over Ethernet (FCoE) encapsula tramas Fibre Channel para transportarlas sobre Ethernet. Conserva el modelo de almacenamiento Fibre Channel en ese tramo de red. [SNIA, diccionario de almacenamiento](https://www.snia.org/education/online-dictionary) · [Bloque IV, tema 2, § 2.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#22-protocolos-y-componentes).
+FCIP lleva tramas Fibre Channel por TCP/IP para unir redes Fibre Channel. FCoE utiliza Ethernet e iSCSI transporta comandos SCSI sobre TCP/IP. [IETF, RFC 3821](https://www.rfc-editor.org/rfc/rfc3821.html) · [Bloque IV, tema 2, § 2.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#22-protocolos-y-componentes).
 
 ## Pregunta 67 · A
 
@@ -392,7 +392,7 @@ En `BULK_LOGGED`, basta con que una copia del registro contenga cambios de regis
 
 ## Pregunta 98 · A
 
-Una infraestructura hiperconvergente (HCI) combina cómputo y almacenamiento definido por software en los nodos de un clúster. La capacidad local de esos nodos puede gestionarse como almacenamiento compartido. [Bloque IV, tema 2, § 2.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#23-virtualización-y-optimización-del-almacenamiento) · [Bloque IV, tema 2, § 5.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#53-plataformas-clúster-y-migración).
+Una infraestructura hiperconvergente (HCI) combina cómputo y almacenamiento definido por software en los nodos de un clúster. La capacidad local de esos nodos puede gestionarse como almacenamiento compartido. SDS identifica la capa de gestión y vSAN es un producto, no el nombre de la arquitectura. [Bloque IV, tema 2, § 2.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#23-virtualización-y-optimización-del-almacenamiento) · [Bloque IV, tema 2, § 5.3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#53-plataformas-clúster-y-migración).
 
 ## Pregunta 99 · B
 

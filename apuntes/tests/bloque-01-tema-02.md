@@ -284,12 +284,12 @@
 - c) El Rey y el presidente del Gobierno.
 - d) El presidente del Tribunal Constitucional.
 
-**41.** En el Congreso de 350 diputados, ¿cuántos votos favorables constituyen tres quintos de sus miembros?
+**41.** Se pretende armonizar las disposiciones normativas de las comunidades autónomas por razones de interés general conforme al artículo 150.3 CE. ¿Qué mayoría se exige para apreciar la necesidad de esta medida?
 
-- a) 200.
-- b) 210.
-- c) 176.
-- d) 234.
+- a) Absoluta del Congreso y simple del Senado.
+- b) Absoluta de cada Cámara.
+- c) Tres quintos de cada Cámara.
+- d) Absoluta del Senado, sin votación en el Congreso.
 
 **42.** La aprobación y reforma de los reglamentos de las Cámaras exige, según el artículo 72 CE:
 

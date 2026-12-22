@@ -249,7 +249,7 @@
     },
     {
       "id": 50,
-      "front": "Arquitectura de infraestructura que combina capacidad de cómputo y almacenamiento definido por software en los nodos de un clúster.",
+      "front": "Arquitectura que integra cómputo y SDS en los mismos nodos de un clúster, en lugar de limitarse a abstraer el almacenamiento.",
       "back": "HCI"
     },
     {
@@ -379,7 +379,7 @@
     },
     {
       "id": 76,
-      "front": "Objetivo de recuperación que establece la pérdida máxima admisible de datos expresada como intervalo de tiempo anterior a una interrupción.",
+      "front": "Objetivo de recuperación que establece la pérdida admisible de datos, expresada como tiempo hacia atrás desde el incidente, no como duración de la restauración.",
       "back": "RPO"
     },
     {

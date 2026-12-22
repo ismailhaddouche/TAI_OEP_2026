@@ -396,7 +396,7 @@ La categoría 8 especifica prestaciones hasta 2 000 MHz, equivalentes a 2 GHz. E
 
 ## Pregunta 99 · B
 
-GBIC (Gigabit Interface Converter) es un formato histórico de transceptor intercambiable. SFP (Small Form-factor Pluggable) introdujo un formato físico más compacto. [Bloque IV, tema 6, § 2.4](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#24-fibra-óptica).
+FHSS extiende el espectro mediante saltos de frecuencia; DSSS usa una secuencia de chips sin realizar esos saltos. [Bloque IV, tema 6, § 7](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#7-comunicaciones-inalámbricas).
 
 ## Pregunta 100 · D
 

@@ -372,7 +372,7 @@ El espacio de nombres `System.Collections.Generic` reúne las colecciones genér
 
 ## Pregunta 93 · D
 
-La clase estática `System.Math` ofrece operaciones matemáticas comunes. `Sqrt` calcula raíces cuadradas y `Pow` potencias. [Bloque III, tema 2, § 10.1](../../bloque-03-desarrollo-de-sistemas/tema-02.md#101-organización-general-de-un-programa).
+AOP encapsula responsabilidades transversales para aplicarlas a operaciones de varias clases. [Bloque III, tema 2, § 1.2](../../bloque-03-desarrollo-de-sistemas/tema-02.md#12-clasificación-de-los-lenguajes).
 
 ## Pregunta 94 · C
 

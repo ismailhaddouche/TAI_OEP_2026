@@ -10,7 +10,8 @@
           "lines": [
             "Un algoritmo es un procedimiento definido y finito; el programa lo expresa en un lenguaje y un entorno concretos.",
             "Compilación, interpretación y JIT son estrategias de implementación, no categorías excluyentes de lenguajes.",
-            "**Paradigmas**: imperativo/procedimental (C), POO (Java/C#), funcional (Haskell), lógico (Prolog). Tipado estático: antes de ejecutar; **dinámico**: durante ejecución."
+            "**Paradigmas**: imperativo/procedimental (C), POO (Java/C#), funcional (Haskell), lógico (Prolog). Tipado estático: antes de ejecutar; **dinámico**: durante ejecución.",
+            "**AOP**: agrupa lógica transversal, como la auditoría."
           ]
         },
         {

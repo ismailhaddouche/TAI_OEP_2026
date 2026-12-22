@@ -451,6 +451,8 @@ Wi-Fi: WLAN IEEE 802.11. SSID: identificador de red; BSSID: identificador del co
 | Wi-Fi 6E | 802.11ax | Extensión a 6 GHz. |
 | Wi-Fi 7 | 802.11be | 2,4, 5 y 6 GHz según regulación. |
 
+FHSS (Frequency Hopping Spread Spectrum) expande el espectro cambiando de canal según una secuencia común al emisor y al receptor. DSSS (Direct Sequence Spread Spectrum) distribuye cada símbolo mediante una secuencia de chips más rápida. Ambas técnicas aparecieron en variantes históricas de IEEE 802.11; no identifican a todas las generaciones de Wi-Fi.
+
 Wi-Fi: CSMA/CA. Wi-Fi 6: OFDMA; Wi-Fi 7: MLO (Multi-Link Operation) y hasta 320 MHz donde se autorice. WPA2 y WPA3 protegen el acceso inalámbrico; WEP está obsoleto.
 
 | Estándar | Tasa máxima teórica de capa física (PHY) |
@@ -540,3 +542,4 @@ LPWAN: largo alcance y bajo consumo, baja capacidad. Satélite: LEO (baja), MEO 
 - [Bluetooth SIG — Bluetooth Core 7.0 y High Data Throughput](https://www.bluetooth.com/bluetooth-core-7-0-feature-overview/).
 - [IEEE 802.15.7](https://standards.ieee.org/ieee/802.15.7/6820/).
 - [oneM2M](https://www.onem2m.org/).
+- [IEEE 802: técnicas históricas 802.11 FHSS y DSSS](https://www.ieee802.org/16/human/docs/80216hp-00_08.pdf#page=43).

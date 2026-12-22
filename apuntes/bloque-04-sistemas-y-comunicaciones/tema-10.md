@@ -206,7 +206,7 @@ CSMA/CA (Carrier Sense Multiple Access with Collision Avoidance): IEEE 802.11; e
 
 RTS/CTS (Request to Send/Clear to Send): reducen problema del terminal oculto (estaciones que no se oyen entre sí). NAV (Network Allocation Vector): reserva virtual del medio.
 
-DCF: acceso distribuido clásico. EDCA: categorías de tráfico con distinta contienda. OFDMA: asignación de recursos a varias estaciones.
+DCF (Distributed Coordination Function): acceso distribuido clásico mediante contienda. PCF (Point Coordination Function): mecanismo histórico opcional, con un coordinador en el punto de acceso que sondea a las estaciones durante un periodo sin contienda. EDCA diferencia categorías de tráfico. OFDMA asigna recursos a varias estaciones.
 
 ### 4.4. Paso de testigo y tecnologías históricas
 
@@ -290,6 +290,7 @@ IEEE asigna bloques de identificadores universales; no toda MAC contiene un OUI 
 | Bridge | Enlace | Filtra y reenvía tramas entre segmentos. |
 | Switch | Enlace | Puente multipuerto con aprendizaje MAC. |
 | Router | Red | Encaminamiento entre redes. |
+| Brouter (bridge-router) | Enlace y red | Dispositivo histórico que enruta protocolos compatibles y actúa como puente para otros. |
 | Switch multicapa | Enlace y red | Conmutación Ethernet y encaminamiento IP. |
 | Gateway | Variable | Intermediación o traducción según contexto; una puerta de enlace IP es un router. |
 | Cortafuegos | Variable | Aplica políticas de comunicación entre zonas. |
@@ -561,3 +562,4 @@ DHCPv4: UDP 67 servidor/68 cliente; asignación manual, automática permanente o
 - [Ubiquiti: alimentación PoE normalizada y pasiva](https://help.ui.com/hc/en-us/articles/115000263008-PoE-Availability-and-Modes).
 - [NIST: glosario de ciberseguridad, SOHO](https://csrc.nist.gov/glossary/term/small_office_home_office).
 - [eduroam — Servicio de movilidad académica](https://www.eduroam.es/inicio).
+- [IEEE 802: acceso DCF y PCF](https://www.ieee802.org/minutes/nov2001/MinutesFri11162001.pdf#page=56).

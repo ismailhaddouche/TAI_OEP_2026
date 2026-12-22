@@ -182,6 +182,8 @@ El almacenamiento de objetos guarda datos con un identificador y metadatos. Amaz
 | FC (Fibre Channel) | Transporte de almacenamiento, habitualmente FCP para SCSI. |
 | iSCSI | Transporta comandos SCSI sobre TCP/IP; puerto TCP 3260. |
 | FCoE | Encapsula tramas Fibre Channel sobre Ethernet. |
+| FCIP | Encapsula tramas Fibre Channel en TCP/IP para enlazar redes Fibre Channel. |
+| iFCP | Interconecta dispositivos Fibre Channel mediante pasarelas que transportan sus sesiones por TCP/IP. |
 | NVMe-oF (NVMe over Fabrics) | Acceso remoto a NVMe mediante red. |
 | NFS / SMB | Acceso a archivos por red. |
 | HBA (Host Bus Adapter) | Adaptador del host a la infraestructura. |
@@ -196,7 +198,7 @@ El almacenamiento de objetos guarda datos con un identificador y metadatos. Amaz
 
 ### 2.3. Virtualización y optimización del almacenamiento
 
-La <u>virtualización del almacenamiento</u> abstrae los dispositivos físicos y presenta recursos lógicos.
+La <u>virtualización del almacenamiento</u> abstrae los dispositivos físicos y presenta recursos lógicos. El <u>almacenamiento definido por software</u> (SDS, Software-Defined Storage) gestiona esa capacidad y sus políticas mediante una capa de software separada del hardware. VMware vSAN es un producto SDS; HCI es la arquitectura que integra cómputo y almacenamiento en los mismos nodos.
 
 | Técnica | Función |
 | --- | --- |
@@ -232,6 +234,13 @@ Una <u>copia de seguridad</u> (backup) conserva información recuperable frente 
 | RTO (Recovery Time Objective) | Tiempo objetivo para restablecer servicio. |
 | Retención | Tiempo de conservación de versiones. |
 | Ventana de backup | Intervalo disponible para realizar copias. |
+
+| Indicador | Qué mide |
+| --- | --- |
+| MTTF (Mean Time to Failure) | Tiempo medio hasta el fallo, habitual para elementos no reparables. |
+| MTBF (Mean Time Between Failures) | Tiempo medio entre fallos de un elemento reparable. |
+| MTTR (Mean Time to Repair o Mean Time to Recovery) | Tiempo medio de reparación o de recuperación, según la definición usada. No es el objetivo RTO. |
+| MTD (Maximum Tolerable Downtime) / MTPD (Maximum Tolerable Period of Disruption) | Tiempo máximo tolerable de inactividad o periodo máximo tolerable de interrupción, respectivamente. Ambos expresan un límite de impacto, no un objetivo de recuperación. |
 
 | Tipo | Datos copiados | Restauración |
 | --- | --- | --- |
@@ -533,3 +542,8 @@ Ventajas: gestión centralizada, aprovisionamiento y acceso multidispositivo. Li
 - [MySQL 8.4: mysqladmin](https://dev.mysql.com/doc/refman/8.4/en/mysqladmin.html).
 - [MariaDB: mariadb-secure-installation](https://mariadb.com/docs/server/clients-and-utilities/deployment-tools/mariadb-secure-installation).
 - [Oracle Database 19c — V$VERSION](https://docs.oracle.com/en/database/oracle/oracle-database/19/refrn/V-VERSION.html).
+- [IBM: almacenamiento definido por software](https://www.ibm.com/es-es/think/topics/software-defined-storage).
+- [IBM: tiempo medio hasta el fallo](https://www.ibm.com/think/topics/mttf).
+- [NIST: tiempo máximo tolerable de inactividad](https://csrc.nist.gov/glossary/term/maximum_tolerable_downtime).
+- [IETF: FCIP, RFC 3821](https://www.rfc-editor.org/rfc/rfc3821.html).
+- [IETF: iFCP, RFC 4172](https://www.rfc-editor.org/rfc/rfc4172.html).

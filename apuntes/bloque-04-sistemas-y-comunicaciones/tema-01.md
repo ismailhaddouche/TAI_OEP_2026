@@ -434,6 +434,8 @@ IaC (Infrastructure as Code) describe infraestructura mediante archivos versiona
 | Terraform | Aprovisionamiento declarativo de infraestructura. |
 | StackStorm | Automatización orientada a eventos. |
 
+Vagrant crea entornos reproducibles descritos en un `Vagrantfile`. `vagrant up` prepara e inicia el entorno a través de un proveedor como VirtualBox, que aporta la virtualización. Terraform aprovisiona infraestructura; Ansible puede configurar el sistema invitado. Vagrant no es un hipervisor.
+
 Ansible: SSH para Linux y WinRM o PSRP para Windows. `ansible.builtin.ping` comprueba conectividad y disponibilidad de Python en nodos Linux; no usa ICMP. `ansible-playbook --check` simula cambios compatibles; `--syntax-check` valida sintaxis. Inventario habitual: `/etc/ansible/hosts`. `ansible.cfg` configura opciones y `group_vars/` contiene variables de grupo. Estados habituales: `present`, `absent` y `latest`.
 
 | Ansible | Función |
@@ -572,3 +574,4 @@ RPO (Recovery Point Objective): pérdida máxima admisible de datos expresada en
 - [GNU Coreutils: dd](https://www.gnu.org/software/coreutils/manual/html_node/dd-invocation.html).
 - [Debian: popularity-contest](https://popcon.debian.org/).
 - [Red Hat — Auditing the system](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/security_hardening/auditing-the-system_security-hardening).
+- [HashiCorp: introducción a Vagrant](https://developer.hashicorp.com/vagrant/intro).

@@ -29,8 +29,8 @@
     },
     {
       "id": 6,
-      "front": "Propiedad que distingue un objeto de los demás incluso cuando todos sus atributos contienen valores iguales.",
-      "back": "Identidad"
+      "front": "Principio de diseño que limita el conocimiento de la estructura interna de otros objetos y favorece pedirles una operación directamente.",
+      "back": "Ley de Demeter"
     },
     {
       "id": 7,

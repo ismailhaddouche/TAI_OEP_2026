@@ -66,7 +66,7 @@
           "title": "Objetos y modelos relacionales",
           "lines": [
             "**ObjectDB 2.9** y **GemStone/S 3.7** persisten objetos con identidad propia (OID) y referencias.",
-            "**PostgreSQL y Oracle**: gestores con extensiones objeto-relacionales.",
+            "**PostgreSQL y Oracle**: extensiones objeto-relacionales. **HSQLDB**: Java embebido o servidor. **Aurora**: relacional gestionado, compatible con MySQL o PostgreSQL.",
             "**ORM**: traduce entre objetos y tablas desde la aplicación."
           ]
         },

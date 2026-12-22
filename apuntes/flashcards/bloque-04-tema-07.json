@@ -149,8 +149,8 @@
     },
     {
       "id": 30,
-      "front": "Dirección IPv4 de difusión limitada utilizada para transmitir a todos los equipos del enlace local sin atravesar routers.",
-      "back": "255.255.255.255"
+      "front": "Mecanismo TCP que comprueba periódicamente si se ha reabierto la ventana anunciada por el receptor.",
+      "back": "Sondeo de ventana cero"
     },
     {
       "id": 31,

@@ -216,7 +216,7 @@ Sysprep prepara una instalación de Windows para la captura y reutilización com
 
 ## Pregunta 54 · C
 
-Ansible ejecuta tareas definidas en playbooks YAML desde un nodo de control. En su modelo habitual para Linux se conecta a los nodos gestionados sin instalar un agente permanente. [Ansible, introducción a los playbooks](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_intro.html) · [Bloque IV, tema 1, § 5.2](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#52-automatización-de-sistemas).
+Vagrant describe y levanta entornos reproducibles mediante un `Vagrantfile`. VirtualBox aporta la virtualización y Ansible puede configurar el invitado. [HashiCorp, introducción a Vagrant](https://developer.hashicorp.com/vagrant/intro) · [Bloque IV, tema 1, § 5.2](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#52-automatización-de-sistemas).
 
 ## Pregunta 55 · C
 

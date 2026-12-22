@@ -550,6 +550,8 @@ La Presidencia se nombra por real decreto, previa comparecencia y refrendo de la
 
 El Consejo asesora, evalúa y emite recomendaciones e informes preceptivos. Remite una memoria anual a las Cortes. La Presidencia resuelve las reclamaciones de acceso, controla la publicidad activa y adopta criterios uniformes en el ámbito de sus competencias (arts. 38–40).
 
+España participa desde **2011** en la Alianza para el Gobierno Abierto (OGP). Su **V Plan de Gobierno Abierto 2025–2029** reúne compromisos de transparencia, participación y rendición de cuentas.
+
 ## 10. Agenda 2030 y Objetivos de Desarrollo Sostenible
 
 ### 10.1. Naturaleza y características

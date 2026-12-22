@@ -86,7 +86,7 @@
         {
           "title": "Inalámbricas de corto alcance",
           "lines": [
-            "**Wi-Fi 6/6E**: 802.11ax; **Wi-Fi 7**: 802.11be.",
+            "**Wi-Fi 6/6E**: 802.11ax; **Wi-Fi 7**: 802.11be. **FHSS**: saltos de frecuencia; **DSSS**: secuencia directa. Son técnicas clásicas de Wi-Fi.",
             "**BLE** prioriza bajo consumo; NFC funciona a muy corta distancia.",
             "**Zigbee/Thread**: IEEE 802.15.4; **LoRaWAN**: largo alcance y bajo caudal; **Bluetooth clásico/BLE**: WPAN. Wi-Fi 6E añade banda de 6 GHz."
           ]

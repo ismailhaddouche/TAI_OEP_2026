@@ -352,7 +352,7 @@ La clase D histórica abarca `224.0.0.0/4`, el espacio de destinos multicast IPv
 
 ## Pregunta 88 · D
 
-FTAM significa File Transfer, Access and Management. Es el servicio histórico de aplicación OSI para transferir, consultar y gestionar archivos. [ISO 8571-1, referencia histórica](https://www.iso.org/standard/15836.html) · [Bloque IV, tema 7, § 1.2](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#12-modelo-osi).
+El sondeo de ventana cero (persistencia) obtiene el estado de la ventana aunque se pierda el anuncio de reapertura. No se usa para comprobar la inactividad de la conexión, como keepalive. [Bloque IV, tema 7, § 7.5](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#75-fiabilidad-flujo-y-congestión).
 
 ## Pregunta 89 · D
 

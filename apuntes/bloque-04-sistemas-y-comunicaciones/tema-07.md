@@ -559,6 +559,7 @@ SYN y FIN consumen un número de secuencia. Cierre ordenado por sentido con FIN/
 | --- | --- |
 | Números de secuencia y ACK | Orden y confirmación de datos. |
 | RTO (Retransmission Timeout) | Retransmisión tras expiración del temporizador. |
+| Persistencia (sondeo de ventana cero) | Cuando el receptor anuncia ventana cero, el emisor realiza sondeos periódicos para conocer si se ha reabierto. Así evita quedar bloqueado si se pierde el anuncio de reapertura. No es keepalive. |
 | SACK (Selective Acknowledgment) | Informa de bloques recibidos fuera de orden. |
 | Ventana de recepción (rwnd) | Control de flujo para no saturar al receptor. |
 | Ventana de congestión (cwnd) | Limita datos pendientes según condiciones de red. |

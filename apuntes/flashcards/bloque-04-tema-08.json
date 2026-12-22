@@ -94,8 +94,8 @@
     },
     {
       "id": 19,
-      "front": "Año en el que Tim Berners-Lee presentó en el CERN su primera propuesta de un sistema de hipertexto que se convertiría en la Web.",
-      "back": "1989"
+      "front": "Sufijo DNS utilizado por las consultas PTR de resolución inversa para direcciones IPv4.",
+      "back": "in-addr.arpa"
     },
     {
       "id": 20,

@@ -77,7 +77,7 @@
           "lines": [
             "**Inicio**: SYN → SYN/ACK → ACK. FIN cierra un sentido; RST rechaza o aborta la conexión, no la restablece.",
             "**Número de ACK**: siguiente número de secuencia esperado cuando ACK es válido.",
-            "Ventana anunciada controla flujo; congestión limita según condiciones de red."
+            "Ventana anunciada: flujo (sondeo si es cero); congestión: condiciones de red."
           ]
         },
         {

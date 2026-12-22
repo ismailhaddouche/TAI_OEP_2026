@@ -369,6 +369,8 @@ flowchart TD
 
 El diseño parte del conocimiento de usuarios, tareas y contextos; incorpora participación de usuarios, evaluación iterativa, experiencia completa y equipos multidisciplinares.
 
+La ley de Hick-Hyman relaciona el tiempo de decisión con el número y la complejidad de las alternativas. Agrupar opciones relacionadas o mostrar primero las más útiles facilita encontrar la adecuada.
+
 ### 4.2. Heurísticas de Nielsen
 
 Jakob Nielsen formuló diez heurísticas para evaluar interfaces:
@@ -723,3 +725,4 @@ La accesibilidad facilita el acceso legítimo y la adopción de controles sin su
 - [ETSI: publicación de la cuarta edición de EN 301 549](https://www.etsi.org/newsroom/press-releases/etsi-advances-digital-accessibility-across-europe-with-two-standards/).
 - [NIST: publicaciones SSDF, incluida revisión 1.2 en borrador](https://csrc.nist.gov/projects/ssdf/publications).
 - [NIST: National Vulnerability Database](https://nvd.nist.gov/).
+- [W. E. Hick: On the Rate of Gain of Information](https://doi.org/10.1080/17470215208416600).

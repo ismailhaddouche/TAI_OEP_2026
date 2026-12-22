@@ -49,7 +49,8 @@
             "Visibilidad del estado, lenguaje familiar, consistencia y prevención de errores.",
             "Invisibilidad del foco o navegación rota no se resuelven cambiando colores.",
             "Evalúa con tareas reales y usuarios, además de revisión heurística.",
-            "**Nielsen**: control/libertad, reconocimiento antes que recuerdo, flexibilidad, diseño minimalista, recuperación de errores y ayuda."
+            "**Nielsen**: control/libertad, reconocimiento antes que recuerdo, flexibilidad, diseño minimalista, recuperación de errores y ayuda.",
+            "**Ley de Hick-Hyman**: más alternativas suelen aumentar el tiempo de decisión."
           ]
         }
       ]

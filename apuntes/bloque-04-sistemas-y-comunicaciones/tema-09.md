@@ -423,6 +423,8 @@ IKEv2 admite extensiones para combinar intercambios de claves clásicos y poscu�
 | WireGuard | Túnel IP sobre UDP, basado en claves públicas y conjunto criptográfico definido. |
 | IKEv2/IPsec | Negociación IKEv2 y protección de paquetes IPsec. |
 
+SoftEther VPN es software multiprotocolo. Su servidor admite el protocolo propio y, entre otros, OpenVPN, SSTP y L2TP/IPsec; no todos esos protocolos ofrecen las mismas propiedades.
+
 OpenVPN: puerto 1194 habitual, configurable. WireGuard: UDP 51820 habitual, no obligatorio.
 
 PPTP (RFC 2637): MPPE histórico, inseguro. L2TP (Layer 2 Tunneling Protocol): combina ideas PPTP/L2F; requiere protección adicional. SSTP: TLS; SSH: túneles de puertos.
@@ -565,3 +567,4 @@ AGE: ENS (Real Decreto 311/2022) y procedimientos CCN-CERT según régimen aplic
 - [RFC 9370: múltiples intercambios de claves en IKEv2](https://www.rfc-editor.org/rfc/rfc9370).
 - [RFC 8784: claves precompartidas poscuánticas en IKEv2](https://www.rfc-editor.org/rfc/rfc8784).
 - [RFC 9867: claves precompartidas poscuánticas en intercambios IKEv2](https://www.rfc-editor.org/rfc/rfc9867).
+- [SoftEther VPN Project: especificaciones](https://www.softether.org/spec).

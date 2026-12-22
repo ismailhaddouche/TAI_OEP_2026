@@ -214,8 +214,8 @@
     },
     {
       "id": 43,
-      "front": "Biblioteca JavaScript que utiliza el selector $() y ofrece métodos para manipular el DOM, gestionar eventos y realizar peticiones AJAX.",
-      "back": "jQuery"
+      "front": "Función de PHP que devuelve la posición de la primera coincidencia de una subcadena, incluido cero, o false si no la encuentra.",
+      "back": "strpos()"
     },
     {
       "id": 44,

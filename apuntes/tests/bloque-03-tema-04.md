@@ -669,12 +669,12 @@
 - c) SRP.
 - d) LSP.
 
-**96.** ¿Qué organización mantiene la especificación UML?
+**96.** Un servicio sustituye `pedido.getCliente().getDireccion().getLocalidad()` por `pedido.localidadEntrega()`. ¿Qué principio motiva directamente el cambio?
 
-- a) IEEE.
-- b) W3C.
-- c) Object Management Group (OMG).
-- d) IETF.
+- a) Sustitución de Liskov.
+- b) Abierto/cerrado.
+- c) Ley de Demeter.
+- d) Segregación de interfaces.
 
 **97.** En el siguiente diagrama de clases, ¿qué permite la asociación entre `Cliente` y `Pedido`?
 

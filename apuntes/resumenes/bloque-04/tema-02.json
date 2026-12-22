@@ -10,7 +10,7 @@
           "lines": [
             "**RPO**: antigüedad máxima admisible de los datos recuperados.",
             "**RTO**: tiempo objetivo para recuperar el servicio.",
-            "Copiar cada hora puede ayudar al RPO: <u>no implica restaurar en una hora</u>."
+            "**MTTF**: hasta el fallo; **MTBF**: entre fallos; **MTTR**: reparación o recuperación media. **MTD/MTPD**: interrupción máxima tolerable."
           ]
         },
         {
@@ -63,14 +63,14 @@
         {
           "title": "Bloques, archivos y objetos",
           "lines": [
-            "**DAS**: conexión directa; **NAS**: archivos (SMB/NFS); **SAN**: bloques (Fibre Channel/iSCSI).",
+            "**DAS**: conexión directa; **NAS**: archivos (SMB/NFS); **SAN**: bloques (Fibre Channel/iSCSI); **FCIP**: tramas Fibre Channel por TCP/IP.",
             "**Objetos**: API S3 y compatibles, identificadores y metadatos; <u>no equivale a un disco local</u>. LVM agrupa volúmenes en Linux."
           ]
         },
         {
           "title": "Virtualización del almacenamiento",
           "lines": [
-            "Agrupa capacidad física y la presenta como recursos lógicos.",
+            "Presenta recursos lógicos. **SDS** gestiona almacenamiento por software (p. ej., vSAN).",
             "**Thin provisioning**: asignación física a medida que se utiliza; vigila la capacidad real.",
             "Deduplicación evita bloques repetidos; compresión reduce su representación."
           ]

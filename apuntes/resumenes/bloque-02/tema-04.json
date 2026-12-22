@@ -42,7 +42,7 @@
           "title": "Memoria virtual",
           "lines": [
             "Páginas y marcos de tamaño fijo. Tabla traduce; TLB guarda traducciones.",
-            "Fallo de página <u>no equivale a fallo de TLB</u>. FIFO expulsa la más antigua; LRU, la menos recientemente usada.",
+            "Fallo de página <u>no equivale a fallo de TLB</u>. FIFO: antigüedad de carga; LRU: último uso; LFU: frecuencia; NFU: frecuencia estimada por muestreo.",
             "**Paginación**: posible fragmentación interna; **segmentación variable**: externa.",
             "La **paginación bajo demanda** carga páginas cuando se necesitan. El exceso de fallos y transferencias provoca **thrashing**."
           ]

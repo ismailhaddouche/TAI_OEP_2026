@@ -240,6 +240,14 @@ En la reforma ordinaria, **1/10** de cualquier Cámara puede pedir referéndum e
 
 El Código Civil establece como fuentes la ley, la costumbre y los principios generales del Derecho (art. 1). Las leyes entran en vigor a los **20 días** de su publicación completa en el BOE salvo previsión distinta (art. 2). El art. 288 TFUE distingue reglamento, directamente aplicable, directiva, obligatoria en el resultado, y decisión, obligatoria en todos sus elementos para sus destinatarios cuando los designe. Recomendaciones y dictámenes carecen de fuerza vinculante.
 
+El art. 150 CE distingue tres instrumentos:
+
+| Instrumento | Regla |
+| --- | --- |
+| Ley marco | Las Cortes permiten a una o varias comunidades autónomas legislar para sí en materias estatales, dentro de los principios, bases y directrices de una ley estatal. La ley marco establece el control de las Cortes. |
+| Ley orgánica de transferencia o delegación | El Estado puede transferir o delegar facultades de titularidad estatal que lo permitan por su naturaleza. La ley prevé medios financieros y controles reservados al Estado. |
+| Ley de armonización | Si lo exige el interés general, el Estado fija principios de armonización, incluso en materias de competencia autonómica. La necesidad requiere mayoría absoluta de cada Cámara. |
+
 ## 5. El Tribunal Constitucional
 
 El <u>Tribunal Constitucional (TC)</u> es el intérprete supremo de la Constitución. Es independiente de los demás órganos constitucionales, está sometido a la Constitución y a su ley orgánica y ejerce jurisdicción en toda España. No pertenece al Poder Judicial. Se regula en el título IX CE (arts. 159–165) y la Ley Orgánica 2/1979, de 3 de octubre (LOTC).

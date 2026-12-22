@@ -613,12 +613,12 @@
 - c) Clase A.
 - d) Clase B.
 
-**88.** ¿Qué protocolo histórico OSI se orienta a la transferencia, acceso y gestión de archivos?
+**88.** En una conexión TCP el receptor anuncia ventana cero. ¿Qué mecanismo permite conocer su reapertura aunque se pierda el anuncio correspondiente?
 
-- a) CLNP.
-- b) CMIP.
-- c) X.400.
-- d) FTAM.
+- a) Sondeo keepalive.
+- b) Fast retransmit.
+- c) TIME_WAIT.
+- d) Sondeo de ventana cero.
 
 **89.** Para inspeccionar la secuencia de sistemas autónomos por los que ha pasado una ruta BGP-4 se consulta el atributo:
 
