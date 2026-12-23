@@ -382,7 +382,7 @@ flowchart TD
     A["Aplicaciones y servicios"]
     A --> B["API Win32 y bibliotecas"]
     B --> C["Interfaz de servicios nativos"]
-    C --> D["Ejecutivo de Windows"]
+    C --> D["Capa ejecutiva<br/>(Windows Executive)"]
     D --> E["Núcleo y controladores"]
     E --> F["HAL y hardware"]
     classDef principal fill:#FFFFFF,stroke:#000000,color:#C00000,stroke-width:1.5px,font-weight:bold;
@@ -394,7 +394,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-Ejecutivo: gestores de objetos, memoria, procesos/hilos, E/S y seguridad. Núcleo: mecanismos de bajo nivel, planificación e interrupciones. HAL (Hardware Abstraction Layer): abstracción del hardware. Win32: API, no núcleo.
+La <u>capa ejecutiva</u> (Windows Executive) agrupa los gestores de objetos, memoria, procesos e hilos, E/S y seguridad. El núcleo de bajo nivel se encarga de la planificación de hilos y las interrupciones. Ambos forman parte de `ntoskrnl.exe`. Los controladores en modo núcleo y la HAL (Hardware Abstraction Layer) no pertenecen a la capa ejecutiva. La HAL abstrae el hardware; Win32 es una API, no el núcleo.
 
 | Interfaz o tecnología | Contexto |
 | --- | --- |
@@ -412,7 +412,7 @@ En el arranque moderno, Windows Boot Manager lee la configuración de BCD (Boot 
 
 | Componente | Función |
 | --- | --- |
-| `ntoskrnl.exe` | Núcleo y Ejecutivo. |
+| `ntoskrnl.exe` | Núcleo de bajo nivel y capa ejecutiva. |
 | `smss.exe` | Administrador de sesiones. |
 | `csrss.exe` | Subsistema de ejecución cliente/servidor de Windows. |
 | `wininit.exe` | Inicialización de la sesión del sistema. |
@@ -2079,6 +2079,7 @@ La administración debe distinguir datos personales y corporativos y respetar lo
 - [The Open Group — POSIX, especificación de interfaces](https://pubs.opengroup.org/onlinepubs/9799919799/).
 - [The Open Group — UNIX](https://www.opengroup.org/membership/forums/platform/unix).
 - [Microsoft Learn — Windows kernel-mode architecture](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/windows-kernel-mode-architecture).
+- [Microsoft Learn — Capa ejecutiva en modo núcleo de Windows](https://learn.microsoft.com/es-es/windows-hardware/drivers/kernel/windows-kernel-mode-executive-support-library).
 - [Microsoft Learn — File System Functionality Comparison](https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison).
 - [Microsoft Learn — ReFS overview](https://learn.microsoft.com/en-us/windows-server/storage/refs/refs-overview).
 - [Microsoft Learn — exFAT specification](https://learn.microsoft.com/en-us/windows/win32/fileio/exfat-specification).

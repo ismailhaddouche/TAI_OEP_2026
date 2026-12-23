@@ -61,8 +61,9 @@
       "subtitle": "Windows, Unix/Linux, macOS y móviles",
       "cards": [
         {
-          "title": "Procesos y memoria en Windows",
+          "title": "Arquitectura, procesos y memoria en Windows",
           "lines": [
+            "NT: **capa ejecutiva** (Windows Executive), gestores; núcleo, planificación e interrupciones; HAL, abstracción de hardware.",
             "**CreateProcess** crea un proceso y su hilo principal. Windows planifica hilos por prioridad.",
             "**Ready** espera CPU. **Standby** ya ha sido elegido para el próximo turno de un procesador.",
             "**pagefile.sys** respalda páginas y amplía el límite de memoria comprometida. **hiberfil.sys** guarda el estado para hibernar.",
