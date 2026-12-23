@@ -6,15 +6,16 @@ Material independiente y gratuito para preparar el ingreso libre en el Cuerpo de
 
 ## Practicar en línea
 
-Las apps son un formato interactivo para practicar con los mismos tests, flashcards y supuestos prácticos del repositorio. Las preguntas, las tarjetas, los enunciados y las soluciones también están disponibles en los [PDF descargables](#descargar-los-cinco-pdf).
+Las apps son un formato interactivo para estudiar los apuntes y practicar con los mismos tests, flashcards y supuestos prácticos del repositorio. El contenido también está disponible en los [PDF descargables](#descargar-los-cinco-pdf).
 
 | App | Cómo se usa |
 | --- | --- |
+| [Apuntes TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/apuntes/) | Elige bloque, tema y apartado; avanza por párrafos, tablas y diagramas en el orden original. |
 | [Tests TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/tests/) | Sortea preguntas por bloques o por tema. Corrige al momento o al finalizar y revisa los errores y las omisiones. |
 | [Supuestos prácticos TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/practico/) | Elige uno de los 15 casos de Desarrollo. Consulta el enunciado y el diagrama durante sus 20 preguntas y corrige al momento o al finalizar. |
 | [Flashcards TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/flashcards/) | Sortea tarjetas por bloques o por tema. Gira cada tarjeta y deslízala a la izquierda para repetirla o a la derecha si ya la sabes. Puedes deshacer la última decisión. |
 
-Cada intento dura hasta que reinicias, recargas o cierras la página.
+Cada sesión dura hasta que reinicias, recargas o cierras la página. Las cuatro apps se reconstruyen automáticamente desde las fuentes con cada publicación.
 
 ## Descargar los cinco PDF
 

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lee los apuntes TAI por apartados y píldoras, con tablas y diagramas.">
+  <title>Apuntes TAI AGE</title>
+  <link rel="stylesheet" href="../assets/base.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body class="reader">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../">Grupo TAI AGE</a>
+      <nav aria-label="Apps de estudio">
+        <a href="./" aria-current="page">Apuntes</a><a href="../tests/">Tests</a><a href="../practico/">Supuestos</a><a href="../flashcards/">Flashcards</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="page-intro"><h1>Apuntes TAI AGE</h1>
+      <p class="intro">Lee a tu ritmo, una píldora cada vez.</p>
+    </div>
+    <p id="status" class="status" role="status">Cargando el temario…</p>
+    <noscript>Activa JavaScript para usar el lector.</noscript>
+    <form id="setup" class="panel stack setup" hidden>
+      <div class="stack selector"><label for="block">Bloque</label><select id="block"></select></div>
+      <div class="stack selector"><label for="topic">Tema</label><select id="topic"></select></div>
+      <div class="stack selector"><label for="section">Apartado</label><select id="section"></select></div>
+      <p class="hint" id="selection-count"></p>
+      <button class="primary" type="submit">Empezar a leer</button>
+    </form>
+    <section id="session" class="session stack" hidden aria-label="Lector de apuntes">
+      <div class="row"><button id="back" type="button">Cambiar apartado</button><span id="position" class="status push" aria-live="polite"></span></div>
+      <progress id="progress" aria-label="Progreso de lectura"></progress>
+      <div id="trail" class="trail"></div>
+      <article id="card" class="panel pill" tabindex="0" aria-label="Píldora de estudio">
+        <div id="kind" class="kind"></div>
+        <div id="content" class="pill-content"></div>
+        <p id="gesture-note" class="hint gesture-note" hidden></p>
+      </article>
+      <div class="row controls">
+        <button id="prev" type="button">← Anterior</button>
+        <button id="next" type="button" class="primary">Siguiente →</button>
+      </div>
+      <p class="hint swipe-hint">Desliza a la izquierda para avanzar o a la derecha para volver. También puedes usar las flechas del teclado.</p>
+    </section>
+  </main>
+</body>
+</html>

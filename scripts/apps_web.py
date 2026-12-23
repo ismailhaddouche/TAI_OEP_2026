@@ -85,7 +85,8 @@ def guardar_json(ruta, datos):
     ruta.write_text(json.dumps(datos, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
 
 
-def construir(repositorio, referencia):
+def construir(repositorio, referencia, chromium=None):
+    from .apps_apuntes import construir_apuntes
     tests = leer_tests(repositorio, referencia)
     mazos = leer_mazos()
     supuestos = leer_supuestos(repositorio, referencia)
@@ -105,6 +106,7 @@ def construir(repositorio, referencia):
             pagina.write_text(html.replace(MARCADOR_EXAMEN, examen), encoding="utf-8")
         guardar_json(salida / "data.json", datos)
     shutil.copytree(PRACTICO / "diagramas", SALIDA / "practico" / "diagramas", dirs_exist_ok=True)
+    construir_apuntes(SALIDA / "apuntes", repositorio, referencia, chromium)
     (SALIDA / ".nojekyll").touch()
     print(f"Apps listas en {SALIDA}")
     print(f"{sum(len(tema['questions']) for tema in tests)} preguntas y "
@@ -116,5 +118,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repositorio", default=REPOSITORIO, help="URL del repositorio de las fuentes")
     parser.add_argument("--referencia", default="main", help="Rama o commit de los enlaces a los apuntes")
+    parser.add_argument("--chromium", help="Ruta opcional al ejecutable de Chromium")
     args = parser.parse_args()
-    construir(args.repositorio.rstrip("/"), args.referencia)
+    construir(args.repositorio.rstrip("/"), args.referencia, args.chromium)
