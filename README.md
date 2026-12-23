@@ -2,7 +2,9 @@
 
 Material independiente y gratuito para preparar el ingreso libre en el Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado (TAI). Producto colaborativo del Grupo TAI AGE. Los supuestos prácticos se centran en la opción de Desarrollo. No es material oficial.
 
-[Descargas PDF](#descargar-los-cinco-pdf) · [Material por tema](#material-por-tema) · [Supuestos prácticos](#supuestos-prácticos-de-desarrollo) · [Edición y mantenimiento](#adaptar-el-proyecto)
+[Apps de estudio](#practicar-en-línea) · [Descargas PDF](#descargar-los-cinco-pdf) · [Organización del material](#material) · [Autoría](#autoría) · [Licencia](#licencia-de-uso-del-material)
+
+[Adaptar el proyecto](#adaptar-el-proyecto) · [Publicar desde un fork](#publicar-las-apps-desde-un-fork) · [Generar PDF](#generar-los-pdf) · [Validar fuentes](#validar-las-fuentes-sin-generar-pdf) · [Material por tema](#material-por-tema) · [Supuestos prácticos](#supuestos-prácticos-de-desarrollo)
 
 ## Practicar en línea
 
