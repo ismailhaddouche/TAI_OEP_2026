@@ -1,4 +1,4 @@
-"""Comprobar el color efectivo del contenido en las cuatro apps."""
+"""Comprobar la identidad visual y el color del contenido en las apps."""
 import argparse
 import functools
 import http.server
@@ -28,10 +28,38 @@ def verificar(chromium=None):
             errores = []
             page.on("pageerror", lambda e: errores.append(str(e)))
 
+            # Portal y cuatro apps: mismo logotipo y cuadrícula, sin cajas
+            # redondeadas ni bordes desiguales. Comprobar tamaños reales.
+            for width in (320, 390, 1280):
+                page.set_viewport_size({"width":width,"height":920})
+                for ruta in ("", "apuntes/", "tests/", "practico/", "flashcards/"):
+                    page.goto(base + ruta)
+                    if ruta:
+                        page.locator("#setup").wait_for(state="visible")
+                    logo = page.locator(".brand img")
+                    assert logo.get_attribute("src").endswith("/tortuga.svg")
+                    page.wait_for_function("() => document.querySelector('.brand img').naturalWidth > 0")
+                    assert page.locator('link[rel=icon]').get_attribute("href") == logo.get_attribute("src")
+                    assert page.evaluate("""() => {
+                        const css = getComputedStyle(document.documentElement);
+                        return css.backgroundImage.includes('linear-gradient') &&
+                          css.getPropertyValue('--graph-step').trim() === '5mm' &&
+                          document.documentElement.scrollWidth <= innerWidth + 1;
+                    }"""), (ruta, width)
+                    assert page.locator(".panel:visible, button:visible, select:visible, .choice:visible, a.button:visible").evaluate_all(
+                        "els => els.every(e => getComputedStyle(e).borderRadius === '0px')"
+                    ), (ruta,width)
+            page.set_viewport_size({"width":390,"height":844})
+
             def comprobar(neutro, selector, bloque):
                 assert page.locator(neutro).get_attribute("data-block") == bloque
-                border = page.locator(selector).evaluate("e => getComputedStyle(e).borderTopColor")
-                assert border == rgb(COLORES_BLOQUES[bloque]), (selector,bloque,border)
+                estilos = page.locator(selector).evaluate("""e => {
+                    const css = getComputedStyle(e);
+                    return [css.borderTopColor, css.borderRightColor, css.borderBottomColor, css.borderLeftColor,
+                            css.borderTopWidth, css.borderRightWidth, css.borderBottomWidth, css.borderLeftWidth,
+                            css.borderRadius];
+                }""")
+                assert estilos == [rgb(COLORES_BLOQUES[bloque])] * 4 + ["1px"] * 4 + ["0px"], (selector,bloque,estilos)
                 # La navegación no cambia con el bloque.
                 color = page.locator("nav a[aria-current=page]").evaluate("e => getComputedStyle(e).color")
                 assert color == rgb("#174A9C"), color
@@ -91,13 +119,13 @@ def verificar(chromium=None):
                 if q.get("block"): comprobar("#question-panel","#question-panel",q["block"])
                 if i < len(caso["questions"])-1: page.locator("#next").click()
             page.locator("#open-case").click()
-            comprobar("#case-dialog","#case-dialog header","III")
+            comprobar("#case-dialog","#case-dialog","III")
             assert not errores, errores
             browser.close()
     finally:
         servidor.shutdown()
         servidor.server_close()
-    print("Paleta común y colores de bloque verificados en las cuatro apps.")
+    print("Identidad de cuaderno, logo y colores de bloque verificados en portal y cuatro apps.")
 
 
 if __name__=="__main__":

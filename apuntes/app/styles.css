@@ -9,7 +9,7 @@
 .kind { color: var(--block-color); font-size: .78rem; font-weight: 780; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 15px; }
 .pill-content { font-size: clamp(1rem, 3.8vw, 1.16rem); line-height: 1.65; }
 .pill-content :is(h1,h2,h3,h4,h5,h6) { color: var(--block-color); font-size: clamp(1.35rem, 5vw, 2.2rem); line-height: 1.25; letter-spacing: -.025em; }
-.pill[data-type="heading"] { background: var(--block-tint); border-color: var(--block-color); display: grid; align-content: center; }
+.pill[data-type="heading"] { background-color: var(--block-tint); background-image: var(--graph-paper); background-size: var(--graph-step) var(--graph-step); border-color: var(--block-color); display: grid; align-content: center; }
 .pill-content p + p { margin-top: 1em; }
 .pill-content :is(ul,ol) { padding-inline-start: 1.4em; }
 .pill-content li + li { margin-top: .5em; }
@@ -27,7 +27,7 @@
 @media (max-width: 640px) {
   .reader main { margin-top: 18px; }
   .pill { min-height: 225px; padding: 18px; }
-  .reader nav a { padding-inline: 8px; }
+
 }
 
 .gesture-note { margin-top: 12px; }

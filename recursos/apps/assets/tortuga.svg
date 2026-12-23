@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 98 64">
+  <title>Tortuga con gorra</title>
+  <g stroke="#174A9C" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Cola, patas y cuerpo de la tortuga. -->
+    <path d="M16 43 5 38 9 47 20 48" fill="#fff"/>
+    <path d="M28 46 23 55 35 55 40 48M61 46 58 55 70 55 74 47" fill="#fff"/>
+    <path d="M61 34Q66 27 72 26Q74 16 84 19Q92 20 92 30Q92 41 80 42L71 43 66 49 23 49Q13 49 16 41Z" fill="#fff"/>
+    <!-- Caparazón: silueta y placas, como un dibujo a bolígrafo. -->
+    <path d="M13 44Q14 15 39 13Q66 10 73 44Z" fill="#edf2fa"/>
+    <path d="M13 44H73M29 43 26 29 40 18 55 29 52 43M26 29 15 31M55 29 68 31M40 18 39 13" fill="none"/>
+    <circle cx="85" cy="27" r="1.8" fill="#174A9C" stroke="none"/>
+    <path d="M82 34Q86 37 90 33" fill="none"/>
+    <!-- Gorra con visera, en rojo de corrección. -->
+    <path d="M72 22Q70 8 81 7Q91 7 92 19L92 22Z" fill="#C00000"/>
+    <path d="M82 9Q85 13 85 21" fill="none" stroke="#fff" stroke-width="1.4"/>
+    <path d="M80 22 94 22Q96 22 94 25L83 25Z" fill="#C00000"/>
+  </g>
+</svg>

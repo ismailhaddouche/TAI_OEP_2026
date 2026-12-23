@@ -12,8 +12,10 @@
   gap: 12px;
   text-align: center;
   background: var(--paper);
-  border-top: 4px solid var(--block-color);
-  border-radius: 17px;
+  border: 1px solid var(--block-color);
+  border-radius: 0;
+  background-image: var(--graph-paper);
+  background-size: var(--graph-step) var(--graph-step);
   font-weight: 550;
   touch-action: pan-y;
   user-select: none;
@@ -21,17 +23,17 @@
 }
 .card:hover:not(:disabled):not([data-swipe]) { border-color: var(--block-color); }
 .card:focus-visible { outline-offset: -5px; }
-.card.revealed { background: var(--block-tint); border-color: var(--block-color); }
+.card.revealed { background-color: var(--block-tint); border-color: var(--block-color); }
 .card.dragging { cursor: grabbing; }
-.card[data-swipe="repasar"] { background: var(--warn-bg); border-color: var(--warn); }
-.card[data-swipe="aprendida"] { background: var(--good-bg); border-color: var(--good); }
+.card[data-swipe="repasar"] { background-color: var(--warn-bg); border-color: var(--warn); }
+.card[data-swipe="aprendida"] { background-color: var(--good-bg); border-color: var(--good); }
 .card-text { font-size: clamp(1.13rem, 3.8vw, 1.65rem); line-height: 1.35; overflow-wrap: anywhere; }
 .revealed .card-text { font-weight: 750; color: var(--block-color); }
 .side {
   font-size: .82rem;
   color: var(--muted);
   font-weight: 750;
-  border-radius: 20px;
+  border-radius: 0;
   background: var(--paper);
   padding: 2px 10px;
 }
@@ -48,7 +50,7 @@
 #again { color: var(--warn); background: var(--warn-bg); border-color: var(--warn); }
 #again:hover { filter: brightness(.96); }
 .session-actions { border-top: 1px solid var(--line); padding-top: 12px; }
-.done { padding: 18px; border-radius: 12px; background: var(--tint); gap: 6px; }
+.done { padding: 18px; border-radius: 0; background: var(--tint); gap: 6px; }
 
 @media (prefers-reduced-motion: reduce) {
   .card.dragging { transform: none !important; }

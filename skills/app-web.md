@@ -30,7 +30,9 @@ Conserva las rutas relativas de los recursos para que funcionen bajo el prefijo 
 
 Las cuatro apps y el portal usan `recursos/apps/assets/base.css`: fondo blanco, texto negro, azul bolígrafo (`#174A9C`) para navegación y acciones principales y rojo (`#C00000`) para títulos, avisos y errores. La corrección de respuestas añade siempre una etiqueta textual, no depende solo del color.
 
-Los acentos de bloque se generan en `dist/apps/assets/bloques.css` desde `COLORES_BLOQUES` en [scripts/pdf/estilo/__init__.py](../scripts/pdf/estilo/__init__.py), la misma paleta que usa el ribete superior de los PDF. No dupliques sus valores en CSS ni JavaScript. El atributo `data-block` y las variables `--block-color` y `--block-tint` aplican un ribete superior, etiquetas y fondos suaves al contenido activo, sin cambiar la navegación general.
+La estética es la de un cuaderno: cuadrícula gris #EEEEEE de 5 mm como los PDF, contornos rectos de grosor uniforme y sin sombras decorativas. Los controles conservan superficies de alto contraste. El logotipo compartido y favicon es [tortuga.svg](../recursos/apps/assets/tortuga.svg), una tortuga con gorra; usa siempre rutas relativas. El portal funciona como índice de cuatro secciones.
+
+Los acentos de bloque se generan en `dist/apps/assets/bloques.css` desde `COLORES_BLOQUES` en [scripts/pdf/estilo/__init__.py](../scripts/pdf/estilo/__init__.py), la misma paleta que usa el ribete superior de los PDF. No dupliques sus valores en CSS ni JavaScript. El atributo `data-block` y las variables `--block-color` y `--block-tint` aplican contornos de grosor uniforme, etiquetas y fondos suaves, sin destacar un único borde al contenido activo, sin cambiar la navegación general.
 
 - Apuntes: el tema seleccionado determina el bloque de todas sus píldoras.
 - Tests y flashcards: el bloque se actualiza con cada pregunta o tarjeta, incluso en sesiones mezcladas. El mapa de preguntas y el desglose de resultados conservan el color de cada bloque.
@@ -61,7 +63,7 @@ python -m scripts.validar_app_estilo
 python -m http.server 8000 --directory dist/apps
 ```
 
-Abre [el portal de las apps](http://localhost:8000/) para comprobar las cuatro interfaces. El validador del lector contrasta todos los bloques de texto, tablas y diagramas con la fuente, verifica sus recursos y prueba la navegación en Chromium móvil. El constructor comprueba los 34 cuestionarios, los 34 mazos, los 15 supuestos y sus anexos. Si cambias los validadores, ejecuta también `python -m scripts.pdf.validar_fuentes`.
+Abre [el portal de las apps](http://localhost:8000/) para comprobar las cuatro interfaces. El validador del lector contrasta todos los bloques de texto, tablas y diagramas con la fuente, verifica sus recursos y prueba la navegación en Chromium móvil. El validador de estilo comprueba el logotipo, la cuadrícula, los bordes uniformes, la navegación y los colores de bloque en las cinco páginas en móvil y escritorio. El constructor comprueba los 34 cuestionarios, los 34 mazos, los 15 supuestos y sus anexos. Si cambias los validadores, ejecuta también `python -m scripts.pdf.validar_fuentes`.
 
 - En apuntes, selecciona un apartado con subapartados, verifica que se anuncien sus encabezados y que las tablas e imágenes se vean completas. Prueba los botones, las flechas y los gestos, incluyendo la última píldora.
 - En tests, inicia una sesión por bloques o por tema. Cada inicio vuelve a sortear preguntas sin repetirlas dentro del test. Cuando eliges varios bloques, el muestreo incluye al menos una pregunta de cada uno. Comprueba la corrección inmediata y usa el navegador de preguntas en el modo final para cambiar una respuesta. Finaliza y revisa los errores y las omisiones.
