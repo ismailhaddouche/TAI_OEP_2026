@@ -1,11 +1,13 @@
 """Preparar el sitio estático a partir de las fuentes de estudio del repositorio."""
 import argparse
 import json
+import re
 import shutil
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
 from .pdf.programa import PRACTICE_COUNT
+from .pdf.estilo import COLORES_BLOQUES
 from .pdf.validar_flashcards import leer_mazos
 from .pdf.validar_fuentes import validar_supuesto
 from .pdf.validar_tests import ENLACE, ROOT, inventario, leer_cuestionario, validar_anexo
@@ -72,17 +74,33 @@ def leer_supuestos(repositorio, referencia):
         anexo = PRACTICO / "explicaciones" / f"{nombre}.md"
         enunciado, preguntas, claves, explicaciones = validar_supuesto(fuente, solucion, numero, anexo=anexo)
         numeradas = [(orden, lineas, opciones) for orden, (lineas, opciones) in enumerate(preguntas, 1)]
+        # El bloque de cada pregunta se deduce de sus referencias a los
+        # apuntes. Si cita varios bloques, la interfaz conserva la base neutra.
+        serializadas = serializar_preguntas(numeradas, claves, explicaciones, anexo, repositorio, referencia)
+        for pregunta in serializadas:
+            bloques = set(re.findall(r"\[Bloque (IV|III|II|I), tema ", pregunta["explanation"]))
+            pregunta["block"] = next(iter(bloques)) if len(bloques) == 1 else None
         casos.append({
             "id": numero,
             "title": fuente.splitlines()[0].removeprefix(f"# Supuesto {numero}. "),
             "statement": enunciado,
-            "questions": serializar_preguntas(numeradas, claves, explicaciones, anexo, repositorio, referencia),
+            "questions": serializadas,
         })
     return casos
 
 
 def guardar_json(ruta, datos):
     ruta.write_text(json.dumps(datos, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
+def generar_colores_bloques(ruta):
+    """Generar la paleta CSS desde los mismos valores que los ribetes PDF."""
+    reglas = ["/* Generado desde scripts/pdf/estilo/__init__.py. */"]
+    for bloque, color in COLORES_BLOQUES.items():
+        canales = [int(color[i:i+2], 16) for i in (1, 3, 5)]
+        suave = "#" + "".join(f"{round(c * .09 + 255 * .91):02X}" for c in canales)
+        reglas.append(f'[data-block="{bloque}"] {{ --block-color: {color}; --block-tint: {suave}; }}')
+    ruta.write_text("\n".join(reglas) + "\n", encoding="utf-8")
 
 
 def construir(repositorio, referencia, chromium=None):
@@ -95,6 +113,7 @@ def construir(repositorio, referencia, chromium=None):
     examen = (recursos / "examen.html").read_text(encoding="utf-8")
     shutil.copyfile(recursos / "index.html", SALIDA / "index.html")
     shutil.copytree(recursos / "assets", SALIDA / "assets", dirs_exist_ok=True)
+    generar_colores_bloques(SALIDA / "assets" / "bloques.css")
     for nombre, datos in (("tests", tests), ("practico", supuestos), ("flashcards", mazos)):
         salida = SALIDA / nombre
         shutil.copytree(ROOT / "apuntes" / nombre / "app", salida, dirs_exist_ok=True)

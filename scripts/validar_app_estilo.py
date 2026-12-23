@@ -1,0 +1,106 @@
+"""Comprobar el color efectivo del contenido en las cuatro apps."""
+import argparse
+import functools
+import http.server
+import json
+import threading
+
+from playwright.sync_api import sync_playwright
+
+from .apps_web import SALIDA
+from .pdf.estilo import COLORES_BLOQUES
+
+
+def rgb(hexadecimal):
+    return "rgb(" + ", ".join(str(int(hexadecimal[i:i+2],16)) for i in (1,3,5)) + ")"
+
+
+def verificar(chromium=None):
+    servidor = http.server.ThreadingHTTPServer(
+        ("127.0.0.1", 0), functools.partial(http.server.SimpleHTTPRequestHandler,
+                                            directory=str(SALIDA)))
+    threading.Thread(target=servidor.serve_forever, daemon=True).start()
+    base = f"http://127.0.0.1:{servidor.server_port}/"
+    try:
+        with sync_playwright() as pw:
+            browser = pw.chromium.launch(**({"executable_path": chromium} if chromium else {}))
+            page = browser.new_page(viewport={"width":390,"height":844}, has_touch=True, is_mobile=True)
+            errores = []
+            page.on("pageerror", lambda e: errores.append(str(e)))
+
+            def comprobar(neutro, selector, bloque):
+                assert page.locator(neutro).get_attribute("data-block") == bloque
+                border = page.locator(selector).evaluate("e => getComputedStyle(e).borderTopColor")
+                assert border == rgb(COLORES_BLOQUES[bloque]), (selector,bloque,border)
+                # La navegación no cambia con el bloque.
+                color = page.locator("nav a[aria-current=page]").evaluate("e => getComputedStyle(e).color")
+                assert color == rgb("#174A9C"), color
+
+            # Apuntes: probar selección real de un tema de cada bloque.
+            page.goto(base + "apuntes/")
+            page.locator("#setup").wait_for(state="visible")
+            for number, block in enumerate(COLORES_BLOQUES, 1):
+                page.select_option("#block",str(number))
+                page.locator("#setup button[type=submit]").click()
+                page.locator("#session").wait_for(state="visible")
+                comprobar("#session","#card",block)
+                page.locator("#back").click()
+
+            # Tests: el muestreo de cuatro preguntas garantiza una por bloque.
+            page.goto(base + "tests/")
+            page.locator("#setup").wait_for(state="visible")
+            page.locator("#quantity").fill("4")
+            page.locator("input[name=mode][value=exam]").check()
+            page.locator("#start").click()
+            page.locator("#quiz").wait_for(state="visible")
+            seen = set()
+            for i in range(4):
+                bloque=page.locator("#topic").inner_text().split()[1].split(".")[0]
+                comprobar("#question-panel","#question-panel",bloque)
+                seen.add(bloque)
+                if i < 3: page.locator("#next").click()
+            assert seen == set(COLORES_BLOQUES)
+
+            # Flashcards: cuatro bloques en una misma sesión, avance y giro.
+            page.goto(base + "flashcards/")
+            page.locator("#setup").wait_for(state="visible")
+            page.locator("#quantity").fill("4")
+            page.locator("#start").click()
+            page.locator("#study").wait_for(state="visible")
+            seen = set()
+            for _ in range(4):
+                bloque=page.locator("#topic").inner_text().split()[1].split(".")[0]
+                comprobar("#study","#card",bloque)
+                page.locator("#card").click()
+                comprobar("#study","#card",bloque)
+                seen.add(bloque)
+                page.locator("#known").click()
+            assert seen == set(COLORES_BLOQUES)
+            assert page.locator("#done").is_visible()
+
+            # Supuesto de desarrollo: alternancia entre II y III según el anexo.
+            casos=json.loads((SALIDA/"practico/data.json").read_text(encoding="utf-8"))
+            caso=next(c for c in casos if {"II","III"} <= {q.get("block") for q in c["questions"]})
+            page.goto(base + "practico/")
+            page.locator("#setup").wait_for(state="visible")
+            page.select_option("#case-select",str(caso["id"]))
+            page.locator("input[name=mode][value=exam]").check()
+            page.locator("#start").click()
+            page.locator("#quiz").wait_for(state="visible")
+            for i,q in enumerate(caso["questions"]):
+                if q.get("block"): comprobar("#question-panel","#question-panel",q["block"])
+                if i < len(caso["questions"])-1: page.locator("#next").click()
+            page.locator("#open-case").click()
+            comprobar("#case-dialog","#case-dialog header","III")
+            assert not errores, errores
+            browser.close()
+    finally:
+        servidor.shutdown()
+        servidor.server_close()
+    print("Paleta común y colores de bloque verificados en las cuatro apps.")
+
+
+if __name__=="__main__":
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--chromium")
+    verificar(parser.parse_args().chromium)

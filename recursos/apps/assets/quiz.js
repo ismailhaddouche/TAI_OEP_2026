@@ -1,4 +1,5 @@
 import { BLOCKS } from "./bank.js";
+import { blockFromTopic, setStudyBlock } from "./blocks.js";
 import { getElement } from "./common.js";
 import { renderInline, renderMarkdown } from "./markdown.js";
 
@@ -28,6 +29,8 @@ export function createQuiz(setup, prepareAttempt) {
   let immediate = true;
   let completed = false;
 
+  const questionBlock = question => blockFromTopic(question.topic?.id) || question.block;
+
   function show(view, focus) {
     for (const section of [setup, quiz, summary]) section.hidden = section !== view;
     focus.focus();
@@ -53,6 +56,7 @@ export function createQuiz(setup, prepareAttempt) {
       const button = document.createElement("button");
       button.type = "button";
       button.textContent = String(offset + 1);
+      setStudyBlock(button, questionBlock(questions[offset]));
       const hasAnswer = immediate ? checked[offset] : answers[offset] !== null;
       const isMarked = marked.has(offset);
       let status = "Pendiente";
@@ -80,14 +84,16 @@ export function createQuiz(setup, prepareAttempt) {
 
   function renderQuestion() {
     const question = questions[questionIndex];
+    setStudyBlock(getElement("question-panel"), questionBlock(question));
     const graded = completed || checked[questionIndex];
     const selected = answers[questionIndex];
     const position = navigationIndices.indexOf(questionIndex);
     const last = position === navigationIndices.length - 1;
     getElement("position").textContent = `Pregunta ${questionIndex + 1} de ${questions.length}`;
     const topic = getElement("topic");
-    topic.hidden = !question.topic;
+    topic.hidden = !question.topic && !question.block;
     if (question.topic) topic.textContent = `Tema ${question.topic.id} · ${question.topic.title}`;
+    else if (question.block) topic.textContent = `Bloque ${question.block} · ${BLOCKS.get(question.block)}`;
     renderMarkdown(getElement("prompt"), question.prompt);
     const options = getElement("options");
     options.replaceChildren();
@@ -185,6 +191,8 @@ export function createQuiz(setup, prepareAttempt) {
         const row = document.createElement("li");
         const label = document.createElement("span");
         const count = document.createElement("strong");
+        setStudyBlock(row, id);
+        label.classList.add("block-label");
         label.textContent = `${id}. ${BLOCKS.get(id)}`;
         count.textContent = `${correct} / ${total}`;
         row.append(label, count);
@@ -206,6 +214,8 @@ export function createQuiz(setup, prepareAttempt) {
     completed = false;
     casePanel.hidden = !attempt.context;
     if (attempt.context) {
+      setStudyBlock(casePanel, "III");
+      setStudyBlock(caseDialog, "III");
       getElement("case-title").textContent = attempt.context.title;
       getElement("case-label").textContent = attempt.context.title;
       renderMarkdown(getElement("case-description"), attempt.context.statement);
@@ -228,7 +238,7 @@ export function createQuiz(setup, prepareAttempt) {
   next.addEventListener("click", () => showQuestion(navigationIndices[navigationIndices.indexOf(questionIndex) + 1]));
   getElement("open-case").addEventListener("click", () => caseDialog.showModal());
   getElement("jump-map").addEventListener("click", () => getElement("map-heading").focus());
-  getElement("map-previous").addEventListener("click", () => { page--; renderMap(); });
+  getElement("map-previous").addEventListener("click", () => { mapPage--; renderMap(); });
   getElement("map-next").addEventListener("click", () => {
     mapPage++;
     renderMap();

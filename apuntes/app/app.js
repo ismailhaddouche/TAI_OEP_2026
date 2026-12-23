@@ -1,3 +1,5 @@
+import { setStudyBlock } from "../assets/blocks.js";
+
 const $ = id => document.getElementById(id);
 const setup = $("setup"), session = $("session"), block = $("block"), topic = $("topic"), section = $("section");
 const status = $("status"), card = $("card"), content = $("content");
@@ -36,6 +38,7 @@ async function load(url) {
 }
 function show() {
   const item = cards[current];
+  setStudyBlock(session, selected.block);
   $("position").textContent = `${current-start+1} de ${end-start}`;
   $("progress").max = end-start;
   $("progress").value = current-start+1;

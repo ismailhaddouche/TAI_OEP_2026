@@ -1,3 +1,5 @@
+import { setStudyBlock } from "./blocks.js";
+
 export const BLOCKS = new Map([
   ["I", "Organización del Estado y Administración electrónica"],
   ["II", "Tecnología básica"],
@@ -42,6 +44,8 @@ export function configureTopicSampler(form, topics, entryKey, unit) {
     toggle.checked = true;
     const name = document.createElement("span");
     name.textContent = `${id}. ${title}`;
+    label.classList.add("block-chip");
+    setStudyBlock(label, id);
     label.append(toggle, name);
     blockList.append(label);
     topicSelect.append(optionGroup);

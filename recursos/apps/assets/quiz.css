@@ -1,13 +1,13 @@
 .modes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 8px; }
 .modes small { display: block; color: var(--muted); font-weight: 450; margin-top: 2px; }
 .quiz-layout { display: grid; grid-template-columns: minmax(0, 1fr) 238px; gap: 16px; align-items: start; }
-.topic { font-size: .9rem; color: var(--accent); font-weight: 680; overflow-wrap: anywhere; }
+.topic { font-size: .9rem; color: var(--block-color); font-weight: 680; overflow-wrap: anywhere; }
 .prompt { font-weight: 650; font-size: clamp(1.05rem, 3vw, 1.18rem); overflow-wrap: anywhere; }
 .prompt pre { font-weight: 450; }
 .prompt p + p, .explanation p + p { margin-top: .5em; }
 .options { gap: 8px; }
 .option { font-weight: 500; overflow-wrap: anywhere; }
-.option input + span { font-weight: 800; }
+.option input + span { font-weight: 800; flex: none; white-space: nowrap; }
 .option.correct, .feedback.correct { border-color: var(--good); background: var(--good-bg); }
 .option.incorrect, .feedback.incorrect { border-color: var(--bad); background: var(--bad-bg); }
 fieldset:disabled .option { cursor: auto; }
@@ -23,10 +23,12 @@ fieldset:disabled .option { cursor: auto; }
 .question-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; }
 .question-grid button, .map-pages button { padding: 3px; font-size: .9rem; }
 .question-grid button { position: relative; }
+.question-grid button[data-block] { border-top: 3px solid var(--block-color); }
+.question-grid button[data-block]:hover:not(:disabled) { border-top-color: var(--block-color); }
 .question-grid button.answered { background: var(--tint); color: var(--accent); }
 .question-grid button.correct { background: var(--good-bg); color: var(--good); }
 .question-grid button.incorrect { background: var(--bad-bg); color: var(--bad); }
-.question-grid button[aria-current="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.question-grid button[aria-current="true"] { border-color: var(--block-color); box-shadow: inset 0 0 0 1px var(--block-color); }
 .question-grid button.marked::after {
   content: "";
   position: absolute;
@@ -54,7 +56,7 @@ fieldset:disabled .option { cursor: auto; }
 .breakdown strong { white-space: nowrap; }
 .summary-actions { border-top: 1px solid var(--line); padding-top: 12px; }
 
-.case-panel { border: 1px solid var(--line); background: var(--soft); border-radius: 12px; padding: 10px 12px; }
+.case-panel { border: 1px solid var(--line); background: var(--block-tint); border-top: 3px solid var(--block-color); border-radius: 12px; padding: 10px 12px; }
 .case-panel .topic { flex: 1 1 250px; }
 .case-dialog {
   border: 1px solid var(--line);
@@ -65,11 +67,12 @@ fieldset:disabled .option { cursor: auto; }
   padding: 0;
   background: var(--paper);
 }
-.case-dialog::backdrop { background: rgb(26 32 51 / .56); }
+.case-dialog::backdrop { background: rgb(0 0 0 / .56); }
 .case-dialog header {
   position: sticky;
   top: 0;
   background: var(--paper);
+  border-top: 4px solid var(--block-color);
   border-bottom: 1px solid var(--line);
   padding: 12px clamp(14px, 3vw, 22px);
 }

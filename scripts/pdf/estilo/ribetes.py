@@ -3,13 +3,9 @@ import re
 
 import fitz
 
+from . import COLORES_BLOQUES as COLORES
+
 _MM = 72 / 25.4
-COLORES = {
-    "I": "#4F3A87",   # Morado
-    "II": "#126458",  # Verde
-    "III": "#214F8B", # Azul
-    "IV": "#8B4354",  # Granate
-}
 
 
 def bloque_de_titulo(titulo):

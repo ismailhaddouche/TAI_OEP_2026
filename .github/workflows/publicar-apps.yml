@@ -33,6 +33,8 @@ jobs:
       - run: python -m scripts.apps_web --repositorio "${{ github.server_url }}/${{ github.repository }}" --referencia "${{ github.sha }}"
       - name: Validar el lector de apuntes
         run: python -m scripts.validar_app_apuntes
+      - name: Validar el estilo común y los cambios de bloque
+        run: python -m scripts.validar_app_estilo
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/apps

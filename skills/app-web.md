@@ -26,6 +26,16 @@ Tests y supuestos comparten la [plantilla del examen](../recursos/apps/examen.ht
 
 Conserva las rutas relativas de los recursos para que funcionen bajo el prefijo del repositorio o en un fork. El contenido didáctico se inserta como texto y se da formato a los fragmentos de código y a los enlaces. Las citas de los anexos apuntan a los archivos del repositorio y al apartado correspondiente.
 
+## Estilo compartido
+
+Las cuatro apps y el portal usan `recursos/apps/assets/base.css`: fondo blanco, texto negro, azul bolígrafo (`#174A9C`) para navegación y acciones principales y rojo (`#C00000`) para títulos, avisos y errores. La corrección de respuestas añade siempre una etiqueta textual, no depende solo del color.
+
+Los acentos de bloque se generan en `dist/apps/assets/bloques.css` desde `COLORES_BLOQUES` en [scripts/pdf/estilo/__init__.py](../scripts/pdf/estilo/__init__.py), la misma paleta que usa el ribete superior de los PDF. No dupliques sus valores en CSS ni JavaScript. El atributo `data-block` y las variables `--block-color` y `--block-tint` aplican un ribete superior, etiquetas y fondos suaves al contenido activo, sin cambiar la navegación general.
+
+- Apuntes: el tema seleccionado determina el bloque de todas sus píldoras.
+- Tests y flashcards: el bloque se actualiza con cada pregunta o tarjeta, incluso en sesiones mezcladas. El mapa de preguntas y el desglose de resultados conservan el color de cada bloque.
+- Supuestos: el enunciado es de Desarrollo (III). Cada pregunta toma el bloque de las referencias de su anexo explicativo; si cita varios bloques o ninguno, conserva la base neutra.
+
 ## Lector de apuntes
 
 El constructor descubre los temas de las carpetas de bloques por su numeración, obtiene los encabezados del Markdown (todos los niveles) y genera un índice y un JSON por tema. No se editan los JSON generados ni se mantienen listas manuales de apartados.
@@ -47,6 +57,7 @@ python -m playwright install chromium
 npm install --no-save --package-lock=false mermaid@11.12.0
 python -m scripts.apps_web
 python -m scripts.validar_app_apuntes
+python -m scripts.validar_app_estilo
 python -m http.server 8000 --directory dist/apps
 ```
 

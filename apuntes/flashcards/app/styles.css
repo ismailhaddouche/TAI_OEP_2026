@@ -1,14 +1,6 @@
-:root {
-  --bg: #f2f7f4;
-  --accent: #216247;
-  --tint: #e6f4eb;
-  --line: #cddcd4;
-  --soft: #f0f7f3;
-}
-
 .counts { font-variant-numeric: tabular-nums; }
 .surface { min-width: 0; overflow: clip; }
-.topic { margin-bottom: 8px; color: var(--accent); font-size: .9rem; font-weight: 680; overflow-wrap: anywhere; }
+.topic { margin-bottom: 8px; color: var(--block-color); font-size: .9rem; font-weight: 680; overflow-wrap: anywhere; }
 .card {
   position: relative;
   display: grid;
@@ -19,20 +11,22 @@
   justify-items: center;
   gap: 12px;
   text-align: center;
-  background: #fcfdfc;
+  background: var(--paper);
+  border-top: 4px solid var(--block-color);
   border-radius: 17px;
   font-weight: 550;
   touch-action: pan-y;
   user-select: none;
   cursor: grab;
 }
+.card:hover:not(:disabled):not([data-swipe]) { border-color: var(--block-color); }
 .card:focus-visible { outline-offset: -5px; }
-.card.revealed { background: var(--tint); border-color: var(--accent); }
+.card.revealed { background: var(--block-tint); border-color: var(--block-color); }
 .card.dragging { cursor: grabbing; }
 .card[data-swipe="repasar"] { background: var(--warn-bg); border-color: var(--warn); }
-.card[data-swipe="aprendida"] { background: var(--tint); border-color: var(--accent); }
+.card[data-swipe="aprendida"] { background: var(--good-bg); border-color: var(--good); }
 .card-text { font-size: clamp(1.13rem, 3.8vw, 1.65rem); line-height: 1.35; overflow-wrap: anywhere; }
-.revealed .card-text { font-weight: 750; color: var(--good); }
+.revealed .card-text { font-weight: 750; color: var(--block-color); }
 .side {
   font-size: .82rem;
   color: var(--muted);
@@ -52,7 +46,7 @@
 .card-hint, .swipe-hint { margin: 8px 0; text-align: center; }
 .swipe-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 #again { color: var(--warn); background: var(--warn-bg); border-color: var(--warn); }
-#again:hover { background: #ffe9ba; }
+#again:hover { filter: brightness(.96); }
 .session-actions { border-top: 1px solid var(--line); padding-top: 12px; }
 .done { padding: 18px; border-radius: 12px; background: var(--tint); gap: 6px; }
 

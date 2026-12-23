@@ -1,3 +1,4 @@
+import { blockFromTopic, setStudyBlock } from "../assets/blocks.js";
 import { getElement } from "../assets/common.js";
 import { renderInline } from "../assets/markdown.js";
 
@@ -38,6 +39,7 @@ export function createCardStudy(setup, sampleCards) {
     getElement("progress").max = total;
     getElement("progress").value = learned;
     undo.disabled = !lastRating;
+    setStudyBlock(study, blockFromTopic(current?.topic.id));
     if (current) getElement("topic").textContent = `Tema ${current.topic.id} · ${current.topic.title}`;
     renderSide();
     (current ? card : getElement("done-heading")).focus();

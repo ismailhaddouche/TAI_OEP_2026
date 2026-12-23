@@ -15,7 +15,7 @@ Las apps son un formato interactivo para estudiar los apuntes y practicar con lo
 | [Supuestos prácticos TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/practico/) | Elige uno de los 15 casos de Desarrollo. Consulta el enunciado y el diagrama durante sus 20 preguntas y corrige al momento o al finalizar. |
 | [Flashcards TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/flashcards/) | Sortea tarjetas por bloques o por tema. Gira cada tarjeta y deslízala a la izquierda para repetirla o a la derecha si ya la sabes. Puedes deshacer la última decisión. |
 
-Cada sesión dura hasta que reinicias, recargas o cierras la página. Las cuatro apps se reconstruyen automáticamente desde las fuentes con cada publicación.
+Las cuatro apps comparten el estilo de los PDF y muestran el ribete correspondiente al bloque activo. Cada sesión dura hasta que reinicias, recargas o cierras la página. Las cuatro apps se reconstruyen automáticamente desde las fuentes con cada publicación.
 
 ## Descargar los cinco PDF
 
