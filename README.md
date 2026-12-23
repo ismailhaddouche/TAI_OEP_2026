@@ -6,6 +6,8 @@ Material independiente y gratuito para preparar el ingreso libre en el Cuerpo de
 
 ## Practicar en línea
 
+<!-- FORK: sustituye la base https://ismailhaddouche.github.io/TAI_OEP_2026/ en los cuatro enlaces de esta tabla por la URL de Pages de tu copia. -->
+
 Las apps son un formato interactivo para estudiar los apuntes y practicar con los mismos tests, flashcards y supuestos prácticos del repositorio. El contenido también está disponible en los [PDF descargables](#descargar-los-cinco-pdf).
 
 | App | Cómo se usa |
@@ -18,6 +20,8 @@ Las apps son un formato interactivo para estudiar los apuntes y practicar con lo
 Las cuatro apps comparten el estilo de los PDF y muestran el ribete correspondiente al bloque activo. Cada sesión dura hasta que reinicias, recargas o cierras la página. Las cuatro apps se reconstruyen automáticamente desde las fuentes con cada publicación.
 
 ## Descargar los cinco PDF
+
+<!-- FORK: si publicas tus propias Releases, sustituye https://github.com/ismailhaddouche/TAI_OEP_2026/releases/ en los seis enlaces de esta sección por la URL de Releases de tu copia. -->
 
 | Volumen | Contenido | Descarga directa |
 | --- | --- | --- |
@@ -73,6 +77,54 @@ La [licencia MIT](LICENSE) se aplica al código de los generadores, no al materi
 Los recursos editables se encuentran en [recursos/](recursos/), incluida la [hoja CSS común](recursos/estilo.css), los [iconos](recursos/iconos/tai.json) y el [ejemplo Mermaid](recursos/ejemplos/raid-1.mmd). Crear un fork no modifica la licencia del material.
 
 Las [apps de estudio](skills/app-web.md) tienen su propia guía de edición, prueba y despliegue en GitHub Pages.
+
+### Publicar las apps desde un fork
+
+No necesitas cambiar ningún identificador en el JavaScript, las rutas de imágenes ni el workflow de Pages si mantienes la rama `main`.
+
+1. Crea tu copia con **Fork**. Puedes elegir otro nombre de repositorio.
+2. En **Actions**, habilita los workflows de tu copia. Si están restringidos por una organización, consulta sus permisos.
+3. En **Settings → Pages → Build and deployment → Source**, selecciona **GitHub Actions**. Si configuras el entorno `github-pages`, permite desplegar desde `main`.
+4. Haz un push a `main` o lanza **Actions → Publicar apps de estudio → Run workflow → main**. El workflow construye las cuatro apps y las publica juntas desde `dist/apps/`. No necesitas crear una rama `gh-pages`, subir los archivos generados ni configurar un token o secreto personal.
+5. Copia la URL que aparece en **Settings → Pages**. Normalmente es `https://TU_USUARIO.github.io/TU_REPOSITORIO/`; las cuatro apps están en `apuntes/`, `tests/`, `practico/` y `flashcards/`. Si el repositorio es el sitio de usuario o usas un dominio personalizado, usa directamente la URL que indica Pages.
+
+Consulta la [guía oficial de publicación](https://docs.github.com/es/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) y la [guía de las apps](skills/app-web.md#publicar). Pages es público por defecto; la disponibilidad depende del plan y la configuración del repositorio.
+
+#### Parámetros que se deben adaptar
+
+| Parámetro | Dónde | Qué cambiar en el fork |
+| --- | --- | --- |
+| Propietario y nombre del repositorio | [publicar-apps.yml](.github/workflows/publicar-apps.yml) | Nada: `github.server_url` y `github.repository` identifican automáticamente tu copia. `github.sha` fija los enlaces de cada exportación al commit correspondiente. |
+| Enlaces de las cuatro apps | [README.md](README.md#practicar-en-línea) | Cambia la base `https://ismailhaddouche.github.io/TAI_OEP_2026/` por la URL de Pages de tu copia, conservando las cuatro rutas. |
+| Publicación opcional de PDF en Releases | [exportar-pdf.yml](.github/workflows/exportar-pdf.yml) | Por defecto, los forks reciben los PDF en Artifacts. Para publicar también tus Releases, crea una **variable de repositorio** llamada `PUBLICAR_PDF_EN_RELEASES` con valor `true` en **Settings → Secrets and variables → Actions → Variables**. No cambies la condición del original. |
+| Enlaces de descarga de los PDF | [README.md](README.md#descargar-los-cinco-pdf) | Si habilitas tus propias Releases, reemplaza la base de las seis URL de Releases por la de tu copia. Si no, deja claro que los enlaces corresponden al original y descarga tus PDF desde Artifacts. |
+| Enlaces al temario al generar en local | [configuracion.py](scripts/configuracion.py) | El valor por defecto es el repositorio original; puedes sustituirlo mediante las variables de entorno indicadas abajo, sin editar código. |
+| Rama de publicación | [.github/workflows/](.github/workflows/) | Mantén `main` para no tocar nada. Si la renombras, ajusta los disparadores, la condición y las dos comprobaciones de rama en el workflow PDF, el entorno de Pages y la referencia local. |
+
+Para generar las apps localmente con enlaces a tu copia, instala las dependencias de la [guía](skills/app-web.md#probar-en-local) y ejecuta:
+
+```bash
+python -m scripts.apps_web --repositorio https://github.com/TU_USUARIO/TU_REPOSITORIO --referencia main
+python -m http.server 8000 --directory dist/apps
+```
+
+Para cambiar la referencia local de **ambos** generadores (apps y PDF), establece `GITHUB_REPOSITORY=TU_USUARIO/TU_REPOSITORIO` y `GITHUB_SHA=main` o el SHA del commit. `GITHUB_SERVER_URL` es opcional; por defecto es `https://github.com`. Los argumentos explícitos de `scripts.apps_web` prevalecen sobre estas variables. En GitHub Actions no debes configurarlas: GitHub las suministra automáticamente.
+
+En Bash:
+
+```bash
+export GITHUB_REPOSITORY=TU_USUARIO/TU_REPOSITORIO
+export GITHUB_SHA=main
+```
+
+En PowerShell:
+
+```powershell
+$env:GITHUB_REPOSITORY = "TU_USUARIO/TU_REPOSITORIO"
+$env:GITHUB_SHA = "main"
+```
+
+La atribución al Grupo TAI AGE y la licencia del material se conservan; indica los cambios de tu adaptación.
 
 ## Generar los PDF
 

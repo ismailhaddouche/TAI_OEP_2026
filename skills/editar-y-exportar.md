@@ -21,7 +21,7 @@ Para ejecutar el workflow manualmente, abre **Actions → Exportar los cinco PDF
 3. Ve a **Exportar los cinco PDF A4 de TAI → Run workflow** y elige la rama.
 4. Abre esa ejecución y descarga los cinco volúmenes en **Artifacts**. Cada ZIP contiene un PDF.
 
-La exportación desde un fork usa los permisos de lectura del workflow. Los artefactos se conservan durante 30 días. La publicación automática en Releases está configurada para la rama `main` del repositorio original.
+La exportación desde un fork usa los permisos de lectura del workflow. Los artefactos se conservan durante 30 días. La publicación automática en Releases está activada para la rama `main` del repositorio original. En un fork, puedes habilitarla en **Settings → Secrets and variables → Actions → Variables** creando la variable de repositorio `PUBLICAR_PDF_EN_RELEASES=true`. No es necesario editar el workflow ni aportar tokens personales. Actualiza en ese caso los enlaces de Releases en el README. Consulta [cómo adaptar el fork](../README.md#publicar-las-apps-desde-un-fork).
 
 Esto describe la parte técnica. La [licencia del material de estudio](../README.md#licencia-de-uso-del-material) no cambia por crear un fork; el permiso para crear un fork privado depende de la configuración del repositorio y de la organización en GitHub.
 
@@ -87,7 +87,7 @@ El validador general rechaza archivos inesperados de los formatos previstos e im
 
 Conserva el número de la pregunta y la letra del solucionario. Si cambia la clave, actualiza también la letra del encabezado del anexo. Revisa la justificación y sigue el enlace al apartado de los apuntes para comprobar que respalda la respuesta. [Convenciones de los anexos](estilo.md#216-anexos-explicativos).
 
-Ejecuta `python -m scripts.pdf.validar_fuentes` desde la raíz para comprobar el inventario, la cobertura, las claves y los enlaces. Los generadores añaden los anexos al final de `Test-TAI-2026.pdf` y `Supuestos-practicos-TAI-2026.pdf`, con una entrada en el índice por tema o supuesto. GitHub Actions fija los enlaces al commit de la exportación. En local apuntan a `main` del repositorio original.
+Ejecuta `python -m scripts.pdf.validar_fuentes` desde la raíz para comprobar el inventario, la cobertura, las claves y los enlaces. Los generadores añaden los anexos al final de `Test-TAI-2026.pdf` y `Supuestos-practicos-TAI-2026.pdf`, con una entrada en el índice por tema o supuesto. GitHub Actions fija los enlaces al commit de la exportación. En local apuntan por defecto a `main` del repositorio original; para un fork define `GITHUB_REPOSITORY` y `GITHUB_SHA` como se indica en el [README](../README.md#parámetros-que-se-deben-adaptar). La configuración está centralizada en [scripts/configuracion.py](../scripts/configuracion.py).
 
 ## Dónde cambiar cada cosa
 
@@ -133,13 +133,13 @@ El volumen Flashcards usa A4 vertical, portada común, ribetes de bloque, firma 
 
 ## Comprobar una publicación
 
-1. En [Actions](https://github.com/ismailhaddouche/TAI_OEP_2026/actions), abre la ejecución correspondiente al commit de `main`. Comprueba que los pasos de validación, generación y subida de los cinco artefactos hayan terminado correctamente.
+1. En la pestaña **Actions** del repositorio que mantienes, abre la ejecución correspondiente al commit de `main`. Comprueba que los pasos de validación, generación y subida de los cinco artefactos hayan terminado correctamente.
 2. En los registros de generación, comprueba los recuentos fijos: Resúmenes, 69 páginas; Flashcards, 6.801 páginas. Los otros PDF pueden variar de extensión según el contenido.
-3. Comprueba el trabajo de publicación y verifica en [Releases](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest) que la etiqueta `pdf-<SHA>` corresponde al commit publicado y que figuran los cinco PDF no vacíos, con los nombres de la tabla de exportación.
+3. Comprueba el trabajo de publicación y verifica en **Releases** de ese mismo repositorio que la etiqueta `pdf-<SHA>` corresponde al commit publicado y que figuran los cinco PDF no vacíos, con los nombres de la tabla de exportación.
 4. Comprueba los cinco enlaces de descarga del README y, cuando se modifique el inventario o las rutas, sus enlaces por tema. No confundas una ejecución exitosa que ha omitido la publicación por existir un commit posterior con una release nueva.
 
 Si falla la validación, corrige el archivo y vuelve a ejecutar los controles de fuentes. Si falla la exportación, revisa el mensaje del generador y las dependencias. Si falla la publicación, comprueba los registros del trabajo `publicar` y el estado de la release. No publiques una versión parcial ni edites los PDF generados como sustituto de corregir las fuentes. La versión anterior permanece disponible hasta que una nueva release completa se publica.
 
-## Apps de tests, supuestos prácticos y flashcards
+## Apps de apuntes, tests, supuestos prácticos y flashcards
 
 La [guía de las apps](app-web.md) describe la prueba en local y su publicación conjunta en GitHub Pages.

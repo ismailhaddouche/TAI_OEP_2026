@@ -5,7 +5,6 @@ from contextlib import contextmanager
 import functools
 import html
 import http.server
-import os
 import re
 import subprocess
 import tempfile
@@ -15,6 +14,7 @@ from urllib.parse import urljoin
 
 import fitz
 
+from ..configuracion import origen_github
 from .estilo import AUTOR
 from .estilo.cuadricula import Cuadricula, comprobar_cuadricula
 from .estilo.pies import FIRMA, comprobar_firma, escribir_firma
@@ -689,11 +689,9 @@ def entrada_markdown(page, origin, css, path, titulo, bloque, cabecera,
 
 
 def html_anexo(path):
-    servidor = os.getenv("GITHUB_SERVER_URL", "https://github.com")
-    repositorio = os.getenv("GITHUB_REPOSITORY", "ismailhaddouche/TAI_OEP_2026")
-    revision = os.getenv("GITHUB_SHA", "main")
+    repositorio, revision = origen_github()
     origen = path.relative_to(ROOT).as_posix()
-    base = f"{servidor}/{repositorio}/blob/{revision}/{origen}"
+    base = f"{repositorio}/blob/{revision}/{origen}"
     body = pandoc(path=path, secciones=True)
     body = re.sub(r'(<a\b[^>]*\bhref=")([^"]+)(")',
                   lambda m: m[1] + html.escape(urljoin(base, html.unescape(m[2]))) + m[3], body)

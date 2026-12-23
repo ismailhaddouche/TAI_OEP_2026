@@ -4,10 +4,10 @@ on:
   workflow_dispatch:
   pull_request:
     branches:
-      - main
+      - main # Rama de validación de cambios; adaptar solo si cambia en el fork.
   push:
     branches:
-      - main
+      - main # Rama de exportación y publicación.
 
 permissions:
   contents: read
@@ -86,7 +86,10 @@ jobs:
           retention-days: 30
 
   publicar:
-    if: github.repository == 'ismailhaddouche/TAI_OEP_2026' && github.ref == 'refs/heads/main'
+    # El original publica por defecto. En un fork, activa voluntariamente
+    # la variable PUBLICAR_PDF_EN_RELEASES=true en Settings > Secrets and
+    # variables > Actions > Variables. No se necesitan secretos personales.
+    if: (github.repository == 'ismailhaddouche/TAI_OEP_2026' || vars.PUBLICAR_PDF_EN_RELEASES == 'true') && github.ref == 'refs/heads/main'
     needs: exportar
     runs-on: ubuntu-latest
     permissions:
@@ -107,6 +110,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
+          # Si cambias la rama de publicación, ajusta también ambas guardas de main.
           commit_main=$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)
           if [[ "$commit_main" != "$GITHUB_SHA" ]]; then
             echo "Hay un commit posterior en main. Se omite la publicación de $GITHUB_SHA."

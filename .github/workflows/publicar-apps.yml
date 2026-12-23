@@ -2,7 +2,7 @@ name: Publicar apps de estudio
 
 on:
   push:
-    branches: [main]
+    branches: [main] # Cambia solo si la rama de publicación de tu fork no es main.
   workflow_dispatch:
 
 permissions:
@@ -30,6 +30,8 @@ jobs:
           python -m pip install playwright
           python -m playwright install --with-deps chromium
           npm install --no-save --package-lock=false mermaid@11.12.0
+      # Portátil: GitHub inyecta el propietario, el repositorio y el commit.
+      # No sustituyas estos contextos por URL de Pages ni por tu usuario.
       - run: python -m scripts.apps_web --repositorio "${{ github.server_url }}/${{ github.repository }}" --referencia "${{ github.sha }}"
       - name: Validar el lector de apuntes
         run: python -m scripts.validar_app_apuntes
@@ -46,6 +48,7 @@ jobs:
       pages: write
       id-token: write
     environment:
+      # Configurar Settings > Pages > Source: GitHub Actions en cada fork.
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:

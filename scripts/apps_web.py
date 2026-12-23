@@ -6,13 +6,14 @@ import shutil
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
+from .configuracion import origen_github
 from .pdf.programa import PRACTICE_COUNT
 from .pdf.estilo import COLORES_BLOQUES
 from .pdf.validar_flashcards import leer_mazos
 from .pdf.validar_fuentes import validar_supuesto
 from .pdf.validar_tests import ENLACE, ROOT, inventario, leer_cuestionario, validar_anexo
 
-REPOSITORIO = "https://github.com/ismailhaddouche/TAI_OEP_2026"
+REPOSITORIO, REFERENCIA = origen_github()  # Valores por defecto; los argumentos CLI prevalecen.
 SALIDA = ROOT / "dist" / "apps"
 PRACTICO = ROOT / "apuntes" / "practico"
 MARCADOR_EXAMEN = "    <!-- examen -->\n"
@@ -136,7 +137,7 @@ def construir(repositorio, referencia, chromium=None):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repositorio", default=REPOSITORIO, help="URL del repositorio de las fuentes")
-    parser.add_argument("--referencia", default="main", help="Rama o commit de los enlaces a los apuntes")
+    parser.add_argument("--referencia", default=REFERENCIA, help="Rama o commit de los enlaces a los apuntes")
     parser.add_argument("--chromium", help="Ruta opcional al ejecutable de Chromium")
     args = parser.parse_args()
     construir(args.repositorio.rstrip("/"), args.referencia, args.chromium)
