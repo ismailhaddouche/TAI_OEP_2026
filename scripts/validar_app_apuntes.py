@@ -79,10 +79,14 @@ def verificar(chromium=None):
                     }
                     if (mermaid(body.firstElementChild || body)) throw Error("Mermaid sin renderizar");
                   }
-                  return {same:JSON.stringify(sourceText)===JSON.stringify(outputText), counts, assets};
+                  const marks = body => [...body.querySelectorAll("mark")].map(e=>normal(e.textContent));
+                  return {same:JSON.stringify(sourceText)===JSON.stringify(outputText),
+                          sameMarks:JSON.stringify(marks(original))===JSON.stringify(marks(rendered)),
+                          counts, assets};
                 }""", {"html": html, "cards": cards})
                 tipos = Counter(c["type"] for c in cards)
                 assert control["same"], f"Texto omitido o reordenado: {fuente}"
+                assert control["sameMarks"], f"Resaltado perdido o alterado: {fuente}"
                 assert tipos["heading"] == control["counts"]["headings"]
                 assert tipos["table"] == control["counts"]["tables"]
                 assert tipos["diagram"] == control["counts"]["diagrams"]

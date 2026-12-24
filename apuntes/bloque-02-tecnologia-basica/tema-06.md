@@ -6,7 +6,7 @@
 
 ### 1.1. Concepto y clasificación
 
-La <u>inteligencia artificial</u> (IA) comprende métodos computacionales capaces de inferir, aprender, percibir, generar contenido, recomendar o tomar decisiones. Un sistema de IA transforma entradas en resultados mediante reglas, modelos o combinaciones de técnicas.
+<mark>La <u>inteligencia artificial</u> (IA) comprende métodos computacionales capaces de inferir, aprender, percibir, generar contenido, recomendar o tomar decisiones. Un sistema de IA transforma entradas en resultados mediante reglas, modelos o combinaciones de técnicas.</mark>
 
 | Concepto | Característica |
 | --- | --- |
@@ -25,7 +25,7 @@ Alan Turing propuso en 1950 el juego de imitación (prueba de Turing), basado en
 
 ### 1.2. Sistemas expertos, razonamiento y búsqueda
 
-Un <u>sistema experto</u> clásico comprende base de conocimiento (reglas), base de hechos y motor de inferencia. Encadenamiento hacia delante: parte de hechos y aplica reglas; hacia atrás: parte de una hipótesis y busca hechos que la justifiquen.
+<mark>Un <u>sistema experto</u> clásico comprende base de conocimiento (reglas), base de hechos y motor de inferencia. Encadenamiento hacia delante: parte de hechos y aplica reglas; hacia atrás: parte de una hipótesis y busca hechos que la justifiquen.</mark>
 
 | Técnica | Función |
 | --- | --- |
@@ -41,13 +41,13 @@ Un <u>sistema experto</u> clásico comprende base de conocimiento (reglas), base
 
 | Modalidad | Señal de aprendizaje | Aplicación |
 | --- | --- | --- |
-| Supervisado | Ejemplos con resultado conocido. | Clasificación y regresión. |
-| No supervisado | Sin etiquetas de objetivo. | Clustering y reducción dimensional. |
-| Semisupervisado | Datos etiquetados y no etiquetados. | Clasificación con pocas etiquetas. |
-| Autosupervisado | Objetivos derivados de los propios datos. | Preentrenamiento de modelos de lenguaje. |
-| Por refuerzo (RL, Reinforcement Learning) | Recompensas por acciones en un entorno. | Aprendizaje de políticas de decisión. |
+| <mark>Supervisado</mark> | <mark>Ejemplos con resultado conocido.</mark> | <mark>Clasificación y regresión.</mark> |
+| <mark>No supervisado</mark> | <mark>Sin etiquetas de objetivo.</mark> | <mark>Clustering y reducción dimensional.</mark> |
+| <mark>Semisupervisado</mark> | <mark>Datos etiquetados y no etiquetados.</mark> | <mark>Clasificación con pocas etiquetas.</mark> |
+| <mark>Autosupervisado</mark> | <mark>Objetivos derivados de los propios datos.</mark> | <mark>Preentrenamiento de modelos de lenguaje.</mark> |
+| <mark>Por refuerzo (RL, Reinforcement Learning)</mark> | <mark>Recompensas por acciones en un entorno.</mark> | <mark>Aprendizaje de políticas de decisión.</mark> |
 
-La clasificación predice una categoría (por ejemplo, correo deseado o no deseado); la regresión estima un valor numérico (por ejemplo, el tiempo de tramitación de una solicitud). El agrupamiento (clustering) reúne datos semejantes sin categorías predefinidas, mientras que la detección de anomalías identifica observaciones que se apartan del comportamiento habitual. En el aprendizaje por refuerzo, un agente observa el estado del entorno, elige una acción y recibe una recompensa. La política determina cómo selecciona las acciones.
+<mark>La clasificación predice una categoría (por ejemplo, correo deseado o no deseado); la regresión estima un valor numérico (por ejemplo, el tiempo de tramitación de una solicitud).</mark> El agrupamiento (clustering) reúne datos semejantes sin categorías predefinidas, mientras que la detección de anomalías identifica observaciones que se apartan del comportamiento habitual. En el aprendizaje por refuerzo, un agente observa el estado del entorno, elige una acción y recibe una recompensa. La política determina cómo selecciona las acciones.
 
 ![Nube de puntos: aprendizaje supervisado con clases conocidas representadas por círculos y cuadrados; clustering no supervisado con grupos inferidos.](../../recursos/imagenes/aprendizaje-clasificacion-clustering.svg)
 
@@ -66,19 +66,19 @@ La clasificación predice una categoría (por ejemplo, correo deseado o no desea
 | DBSCAN (Density-Based Spatial Clustering of Applications with Noise) | Agrupa por densidad y detecta ruido sin fijar k. |
 | PCA (Principal Component Analysis) | Reducción dimensional mediante componentes de máxima varianza. |
 
-Bagging combina modelos entrenados sobre distintas muestras de los datos para reducir la variabilidad de las predicciones. Boosting construye modelos sucesivos que intentan corregir los errores de los anteriores. Random Forest combina árboles de decisión mediante muestreo y selección aleatoria de características; AdaBoost y gradient boosting son técnicas de boosting. Aunque sus nombres se parecen, k-NN utiliza vecinos etiquetados para predecir una clase o un valor, mientras que k-means agrupa datos sin etiquetas.
+<mark>Bagging combina modelos entrenados sobre distintas muestras de los datos para reducir la variabilidad de las predicciones.</mark> Boosting construye modelos sucesivos que intentan corregir los errores de los anteriores. Random Forest combina árboles de decisión mediante muestreo y selección aleatoria de características; AdaBoost y gradient boosting son técnicas de boosting. Aunque sus nombres se parecen, k-NN utiliza vecinos etiquetados para predecir una clase o un valor, mientras que k-means agrupa datos sin etiquetas.
 
 ### 2.3. Ciclo de vida y evaluación
 
-Ciclo de vida: definición de finalidad → preparación de datos → entrenamiento → validación y ajuste → prueba independiente → despliegue e inferencia → monitorización y, cuando proceda, revisión y reentrenamiento.
+<mark>Ciclo de vida: definición de finalidad → preparación de datos → entrenamiento → validación y ajuste → prueba independiente → despliegue e inferencia → monitorización y, cuando proceda, revisión y reentrenamiento.</mark>
 
 | Concepto | Función |
 | --- | --- |
 | Característica (feature) | Variable de entrada del modelo. |
-| Etiqueta (label) | Resultado objetivo conocido. |
+| <mark>Etiqueta (label)</mark> | <mark>Resultado objetivo conocido.</mark> |
 | Parámetro | Valor aprendido, como un peso. |
 | Hiperparámetro | Configuración del entrenamiento o modelo, como tasa de aprendizaje o k. |
-| Entrenamiento | Ajusta parámetros a partir de datos. |
+| <mark>Entrenamiento</mark> | <mark>Ajusta parámetros a partir de datos.</mark> |
 | Validación | Selecciona configuraciones e hiperparámetros. |
 | Prueba (test) | Evalúa el modelo final con datos independientes de su selección. |
 | Inferencia | Aplica el modelo entrenado a nuevas entradas. |
@@ -87,21 +87,21 @@ Preparación de datos: limpieza, tratamiento de ausencias, codificación de cate
 
 Sobreajuste (overfitting): buen resultado en entrenamiento y mala generalización. La regularización limita la complejidad mediante restricciones o penalizaciones; la validación cruzada ayuda a detectar el sobreajuste. Infraajuste (underfitting): modelo insuficiente incluso en entrenamiento.
 
-La <u>deriva de datos</u> (data drift) ocurre cuando cambia la distribución de las variables de entrada. En la <u>deriva de concepto</u> (concept drift) cambia la relación entre las entradas y el resultado que se quiere predecir. Por ejemplo, con expedientes de características similares, una reorganización puede cambiar la duración habitual de su tramitación.
+<mark>La <u>deriva de datos</u> (data drift) ocurre cuando cambia la distribución de las variables de entrada. En la <u>deriva de concepto</u> (concept drift) cambia la relación entre las entradas y el resultado que se quiere predecir.</mark> Por ejemplo, con expedientes de características similares, una reorganización puede cambiar la duración habitual de su tramitación.
 
 La <u>fuga de datos</u> (data leakage) aparece cuando el ajuste aprovecha información que debería quedar fuera. Puede ocurrir si se emplea como entrada un dato posterior al resultado que se quiere predecir o si se calculan parámetros de preprocesamiento con el conjunto de prueba. Por ejemplo, al estandarizar variables se calculan la media y la desviación típica solo en entrenamiento y se aplican esos mismos valores a validación y prueba.
 
 ### 2.4. Métricas
 
-En un filtro de correo, un verdadero positivo es un mensaje no deseado detectado; un falso positivo, un correo legítimo que se bloquea; un falso negativo, un mensaje no deseado que se deja pasar. Un verdadero negativo es un correo legítimo que se entrega.
+<mark>En un filtro de correo, un verdadero positivo es un mensaje no deseado detectado; un falso positivo, un correo legítimo que se bloquea; un falso negativo, un mensaje no deseado que se deja pasar. Un verdadero negativo es un correo legítimo que se entrega.</mark>
 
 | Métrica | Qué mide |
 | --- | --- |
-| Exactitud (accuracy) | Aciertos entre todos los casos. |
-| Precisión (precision) | Aciertos entre los casos marcados como positivos. |
-| Sensibilidad (recall) | Positivos detectados entre todos los positivos reales. |
-| Especificidad | Negativos bien identificados entre todos los negativos reales. |
-| F1 | Media armónica de precisión y sensibilidad; penaliza que una de ellas sea baja. |
+| <mark>Exactitud (accuracy)</mark> | <mark>Aciertos entre todos los casos.</mark> |
+| <mark>Precisión (precision)</mark> | <mark>Aciertos entre los casos marcados como positivos.</mark> |
+| <mark>Sensibilidad (recall)</mark> | <mark>Positivos detectados entre todos los positivos reales.</mark> |
+| <mark>Especificidad</mark> | <mark>Negativos bien identificados entre todos los negativos reales.</mark> |
+| <mark>F1</mark> | <mark>Media armónica de precisión y sensibilidad; penaliza que una de ellas sea baja.</mark> |
 
 Si hay 10 mensajes no deseados y el filtro marca 12, de los que 9 lo son, la precisión es 9/12 (75 %) y la sensibilidad es 9/10 (90 %). Un sistema que no marca ninguno puede tener una exactitud alta si el correo no deseado es poco frecuente, pero su sensibilidad será cero si existe al menos un positivo real.
 
@@ -111,7 +111,7 @@ La curva ROC compara sensibilidad y tasa de falsos positivos al variar el umbral
 
 ### 3.1. Neurona y arquitectura
 
-Una <u>neurona artificial</u> calcula una suma de entradas ponderadas más un sesgo y aplica una función de activación. Perceptrón: unidad clásica de clasificación lineal con activación umbral. Una red combina capas de entrada, ocultas y salida; el aprendizaje profundo utiliza múltiples capas.
+<mark>Una <u>neurona artificial</u> calcula una suma de entradas ponderadas más un sesgo y aplica una función de activación. Perceptrón: unidad clásica de clasificación lineal con activación umbral. Una red combina capas de entrada, ocultas y salida; el aprendizaje profundo utiliza múltiples capas.</mark>
 
 | Activación | Función |
 | --- | --- |
@@ -127,12 +127,12 @@ Ejemplo: si la suma ponderada más el sesgo vale −2, ReLU devuelve 0; si vale 
 
 ### 3.2. Entrenamiento e inferencia
 
-1. Propagación hacia delante: calcula predicciones.
+1. <mark>Propagación hacia delante: calcula predicciones.</mark>
 2. Función de pérdida: mide discrepancia respecto al objetivo.
-3. Retropropagación (backpropagation): calcula los gradientes: indican cómo cambia la pérdida al variar los parámetros. No actualiza los pesos por sí sola.
+3. <mark>Retropropagación (backpropagation): calcula los gradientes: indican cómo cambia la pérdida al variar los parámetros. No actualiza los pesos por sí sola.</mark>
 4. Optimizador: actualiza pesos y sesgos; la tasa de aprendizaje (learning rate) controla el tamaño del paso.
 
-Lote (batch): conjunto de ejemplos procesados en una iteración. Época (epoch): recorrido completo por los datos de entrenamiento. Inferencia: utiliza los parámetros entrenados sin ajustarlos ordinariamente.
+<mark>Lote (batch): conjunto de ejemplos procesados en una iteración. Época (epoch): recorrido completo por los datos de entrenamiento. Inferencia: utiliza los parámetros entrenados sin ajustarlos ordinariamente.</mark>
 
 SGD (Stochastic Gradient Descent): descenso de gradiente estocástico; Adam: optimizador con tasas adaptativas. Dropout: desactiva aleatoriamente unidades durante el entrenamiento para regularizar.
 
@@ -140,14 +140,14 @@ SGD (Stochastic Gradient Descent): descenso de gradiente estocástico; Adam: opt
 
 | Arquitectura | Característica |
 | --- | --- |
-| MLP (Multilayer Perceptron) | Red de capas conectadas para transformar entradas. |
-| CNN (Convolutional Neural Network) | Filtros aprendidos, detección de patrones locales. |
-| RNN (Recurrent Neural Network) | Secuencias mediante estado recurrente. |
-| LSTM (Long Short-Term Memory) | Variante recurrente con mecanismos de memoria y compuertas. |
-| Transformer | Atención entre posiciones de una secuencia. |
-| Autoencoder | Codifica y reconstruye datos; aprende representaciones. |
-| GAN (Generative Adversarial Network) | Generador y discriminador entrenados de forma adversaria. |
-| Difusión | Generación mediante eliminación progresiva de ruido aprendido. |
+| <mark>MLP (Multilayer Perceptron)</mark> | <mark>Red de capas conectadas para transformar entradas.</mark> |
+| <mark>CNN (Convolutional Neural Network)</mark> | <mark>Filtros aprendidos, detección de patrones locales.</mark> |
+| <mark>RNN (Recurrent Neural Network)</mark> | <mark>Secuencias mediante estado recurrente.</mark> |
+| <mark>LSTM (Long Short-Term Memory)</mark> | <mark>Variante recurrente con mecanismos de memoria y compuertas.</mark> |
+| <mark>Transformer</mark> | <mark>Atención entre posiciones de una secuencia.</mark> |
+| <mark>Autoencoder</mark> | <mark>Codifica y reconstruye datos; aprende representaciones.</mark> |
+| <mark>GAN (Generative Adversarial Network)</mark> | <mark>Generador y discriminador entrenados de forma adversaria.</mark> |
+| <mark>Difusión</mark> | <mark>Generación mediante eliminación progresiva de ruido aprendido.</mark> |
 
 ## 4. IA generativa y modelos de lenguaje
 
@@ -164,11 +164,11 @@ Un <u>modelo de lenguaje de gran tamaño</u> (LLM, Large Language Model) aprende
 | Multimodal | Procesa o genera diferentes modalidades, como texto, imagen y audio. |
 | Modelo de razonamiento | Optimizado para tareas de varios pasos mediante entrenamiento o inferencia específicos. |
 
-El tokenizador divide el texto en unidades llamadas tokens y les asigna identificadores numéricos. Un token puede ser una palabra, una parte de ella o un símbolo. Un embedding es un vector numérico que representa información; permite comparar, por ejemplo, textos con significados semejantes. El Transformer utiliza mecanismos de atención para relacionar tokens y representa su posición en la secuencia. En la generación autorregresiva con atención causal, cada posición puede utilizar su propio contenido y el de las posiciones anteriores, pero no el de las posteriores.
+<mark>El tokenizador divide el texto en unidades llamadas tokens y les asigna identificadores numéricos. Un token puede ser una palabra, una parte de ella o un símbolo.</mark> Un embedding es un vector numérico que representa información; permite comparar, por ejemplo, textos con significados semejantes. <mark>El Transformer utiliza mecanismos de atención para relacionar tokens y representa su posición en la secuencia.</mark> En la generación autorregresiva con atención causal, cada posición puede utilizar su propio contenido y el de las posiciones anteriores, pero no el de las posteriores.
 
 ![Ejemplo de división de texto en tokens, identificadores simbólicos y vectores de embeddings, sin asumir un vocabulario real.](../../recursos/imagenes/tokenizacion-embeddings.svg)
 
-En el <u>preentrenamiento autorregresivo</u>, el modelo ve un fragmento, predice el token que le sigue y compara la predicción con el token real. La diferencia orienta el ajuste de los parámetros. Es autosupervisado porque el objetivo sale del propio texto, sin etiquetarlo a mano.
+<mark>En el <u>preentrenamiento autorregresivo</u>, el modelo ve un fragmento, predice el token que le sigue y compara la predicción con el token real. La diferencia orienta el ajuste de los parámetros. Es autosupervisado porque el objetivo sale del propio texto, sin etiquetarlo a mano.</mark>
 
 En la generación, el modelo asigna puntuaciones (logits) al vocabulario; softmax las transforma en probabilidades. El método de decodificación elige un token, lo añade al contexto y repite el paso hasta que se alcanza el fin o un límite. Producir una continuación probable no equivale a comprobar los hechos que contiene.
 
@@ -184,13 +184,13 @@ En la generación, el modelo asigna puntuaciones (logits) al vocabulario; softma
 | RLHF (Reinforcement Learning from Human Feedback) | Aprendizaje por refuerzo a partir de preferencias humanas. |
 | RAG (Retrieval-Augmented Generation) | Recupera información externa y la incorpora al contexto. |
 
-RAG: consulta → recuperación de documentos o fragmentos (p. ej., mediante embeddings e índice vectorial) → contexto → generación. No exige reentrenar ni modificar pesos; tampoco garantiza exactitud.
+<mark>RAG: consulta → recuperación de documentos o fragmentos (p. ej., mediante embeddings e índice vectorial) → contexto → generación. No exige reentrenar ni modificar pesos; tampoco garantiza exactitud.</mark>
 
 ![Arquitectura RAG: pregunta, búsqueda de fragmentos en un índice y generación con contexto recuperado; no requiere reentrenar el modelo.](../../recursos/imagenes/rag-recuperacion-contexto.svg)
 
 ### 4.3. Contexto, memoria y generación
 
-Ventana de contexto: máximo de tokens procesables conjuntamente. Puede existir un presupuesto compartido de entrada y salida y un límite independiente de generación. Instrucciones, historial, documentos y resultados de herramientas consumen contexto. Un token no equivale a una cantidad fija de palabras.
+<mark>Ventana de contexto: máximo de tokens procesables conjuntamente. Puede existir un presupuesto compartido de entrada y salida y un límite independiente de generación. Instrucciones, historial, documentos y resultados de herramientas consumen contexto. Un token no equivale a una cantidad fija de palabras.</mark>
 
 ![En una ventana conjunta, los tokens de instrucciones, historial, datos recuperados y entrada actual ocupan parte del presupuesto. El resto queda disponible para la salida.](../../recursos/imagenes/ventana-contexto-tokens.svg)
 
@@ -198,8 +198,8 @@ Ejemplo: ventana conjunta de 8 192 tokens; instrucciones 500, historial 2 000, d
 
 | Parámetro | Efecto |
 | --- | --- |
-| Decodificación voraz (greedy) | Selecciona el token de mayor probabilidad. |
-| Temperatura | En el muestreo, divide los logits por un factor positivo antes de aplicar softmax. Al reducirlo, aumenta la probabilidad del token mejor puntuado si hay un máximo único. |
+| <mark>Decodificación voraz (greedy)</mark> | <mark>Selecciona el token de mayor probabilidad.</mark> |
+| <mark>Temperatura</mark> | <mark>En el muestreo, divide los logits por un factor positivo antes de aplicar softmax. Al reducirlo, aumenta la probabilidad del token mejor puntuado si hay un máximo único.</mark> |
 | Top-k | Restringe a los k tokens más probables. |
 | Top-p | Conserva los tokens en orden de probabilidad decreciente hasta alcanzar el umbral acumulado. |
 | Límite de salida | Restringe tokens generados. |
@@ -211,7 +211,7 @@ Temperatura baja no garantiza verdad ni reproducibilidad absoluta. Ingeniería d
 
 ### 5.1. Componentes, autonomía y memoria
 
-Un <u>agente de IA</u> percibe un entorno, selecciona acciones orientadas a un objetivo y adapta su ejecución según resultados. Puede integrar reglas, búsqueda, ML o LLM. El modelo no es el agente completo.
+<mark>Un <u>agente de IA</u> percibe un entorno, selecciona acciones orientadas a un objetivo y adapta su ejecución según resultados. Puede integrar reglas, búsqueda, ML o LLM. El modelo no es el agente completo.</mark>
 
 **Ciclo de decisión y actuación de un agente**
 
@@ -259,7 +259,7 @@ flowchart TD
 | Objetivo e instrucciones | Finalidad y restricciones. |
 | Modelo o mecanismo de decisión | Interpreta observaciones y propone acciones. |
 | Planificación | Organiza pasos y dependencias. |
-| Memoria de trabajo | Estado de la tarea, resultados y pasos pendientes. |
+| <mark>Memoria de trabajo</mark> | <mark>Estado de la tarea, resultados y pasos pendientes.</mark> |
 | Memoria persistente | Datos autorizados conservados entre sesiones. |
 | Herramientas | Consultas y operaciones externas. |
 | Agent harness | Entorno de ejecución: bucle, contexto, herramientas, permisos y verificación. |
@@ -268,22 +268,22 @@ Workflow: secuencia de etapas predeterminada. Agente: planificación parcialment
 
 ### 5.2. Herramientas, skills e instrucciones de proyecto
 
-Tool calling o function calling: la aplicación presenta herramientas y esquemas de argumentos; el modelo propone una llamada; la aplicación valida argumentos y permisos, ejecuta la operación y devuelve el resultado. Una llamada estructurada no constituye ejecución ni autorización.
+<mark>Tool calling o function calling: la aplicación presenta herramientas y esquemas de argumentos; el modelo propone una llamada; la aplicación valida argumentos y permisos, ejecuta la operación y devuelve el resultado. Una llamada estructurada no constituye ejecución ni autorización.</mark>
 
 | Tecnología | Función |
 | --- | --- |
 | API (Application Programming Interface) | Interfaz de comunicación entre programas. |
 | Skill | Procedimiento reutilizable con instrucciones y recursos especializados. |
-| `SKILL.md` | Archivo obligatorio de Agent Skills; cabecera YAML con `name` y `description`. |
+| <mark>`SKILL.md`</mark> | <mark>Archivo obligatorio de Agent Skills; cabecera YAML con `name` y `description`.</mark> |
 | `AGENTS.md` | Instrucciones de trabajo para agentes en un proyecto: estructura, pruebas y restricciones. |
-| MCP (Model Context Protocol) | Conecta aplicaciones de IA con herramientas y fuentes de contexto. |
+| <mark>MCP (Model Context Protocol)</mark> | <mark>Conecta aplicaciones de IA con herramientas y fuentes de contexto.</mark> |
 | A2A (Agent2Agent) | Comunicación y delegación entre sistemas agénticos independientes. |
 
 Una skill puede incluir `references/`, `scripts/` y `assets/`. Carga progresiva: consultar metadatos primero e instrucciones y recursos cuando resulten necesarios. `AGENTS.md` puede concretar instrucciones por directorio según implementación. Estos archivos no conceden permisos.
 
 ### 5.3. Model Context Protocol (MCP)
 
-Protocolo abierto cliente-servidor. Host: aplicación que administra clientes y controla acceso; cliente: mantiene conexión con un servidor; servidor: ofrece capacidades locales o remotas. Un servidor puede encapsular API, archivos o bases de datos.
+<mark>Protocolo abierto cliente-servidor. Host: aplicación que administra clientes y controla acceso; cliente: mantiene conexión con un servidor; servidor: ofrece capacidades locales o remotas. Un servidor puede encapsular API, archivos o bases de datos.</mark>
 
 | Capacidad del servidor | Función | Ejemplo |
 | --- | --- | --- |
@@ -307,14 +307,14 @@ Mensajes: JSON-RPC 2.0. En una sesión inicializada, `tools/list` solicita las h
 | SciPy | Algoritmos de cálculo científico, por ejemplo estadística y optimización. |
 | Matplotlib | Visualización de datos mediante gráficos. |
 | Pillow | Lectura, transformación y guardado de imágenes. |
-| TensorFlow | Cálculo y entrenamiento de modelos. |
+| <mark>TensorFlow</mark> | <mark>Cálculo y entrenamiento de modelos.</mark> |
 | Keras | API de alto nivel para redes neuronales. |
 | PyTorch | Tensores, diferenciación automática y redes neuronales. |
 | Hugging Face | Repositorio y bibliotecas de modelos y datasets. |
 | ONNX (Open Neural Network Exchange) | Formato de intercambio de modelos. |
 | Ollama / llama.cpp | Ejecución de modelos compatibles, también local. |
 
-TensorFlow: instalación mediante `python -m pip install tensorflow` en entorno Python compatible.
+<mark>TensorFlow: instalación mediante `python -m pip install tensorflow` en entorno Python compatible.</mark>
 
 ```python
 import tensorflow as tf
@@ -341,11 +341,11 @@ Agentes de programación: analizan repositorios, generan código y utilizan herr
 | Híbrida | Combina ejecución local y remota. |
 | Edge AI | Inferencia cerca del origen de datos, con menor dependencia de red. |
 
-Lugar de entrenamiento, inferencia y licencia son criterios independientes. Un agente local puede llamar a modelos remotos. IA local no garantiza confidencialidad si utiliza conexiones externas.
+<mark>Lugar de entrenamiento, inferencia y licencia son criterios independientes. Un agente local puede llamar a modelos remotos. IA local no garantiza confidencialidad si utiliza conexiones externas.</mark>
 
 CPU: cálculo general; GPU: paralelismo; NPU (Neural Processing Unit) y TPU (Tensor Processing Unit): aceleración especializada. RAM/VRAM, precisión y contexto condicionan la inferencia. Cuantización: reduce bits por parámetro, con posible pérdida de calidad. Memoria ideal de pesos = parámetros × bits / 8. Para 7 000 millones de parámetros: 16 bits → 14 GB; 8 bits → 7 GB; 4 bits → 3,5 GB. Sin memoria auxiliar ni metadatos.
 
-La caché KV (Key-Value) conserva resultados intermedios de la atención correspondientes a los tokens ya procesados. Reduce los cálculos repetidos al generar nuevos tokens, a cambio de ocupar memoria. TTFT (Time To First Token) mide el tiempo hasta recibir el primer token; los tokens por segundo indican la velocidad de generación y la latencia total mide el tiempo hasta completar la respuesta.
+<mark>La caché KV (Key-Value) conserva resultados intermedios de la atención correspondientes a los tokens ya procesados. Reduce los cálculos repetidos al generar nuevos tokens, a cambio de ocupar memoria. TTFT (Time To First Token) mide el tiempo hasta recibir el primer token; los tokens por segundo indican la velocidad de generación y la latencia total mide el tiempo hasta completar la respuesta.</mark>
 
 MLOps (Machine Learning Operations): automatización, versionado, despliegue, monitorización y mantenimiento de modelos.
 
@@ -357,14 +357,14 @@ MLOps (Machine Learning Operations): automatización, versionado, despliegue, mo
 | Pesos disponibles (open weights) | Parámetros descargables; código, datos y derechos según licencia. |
 | Propietaria | Componentes o derechos restringidos; acceso mediante API, aplicación o licencia. |
 
-Open Source Initiative (OSI), definición Open Source AI 1.0: exige parámetros, código e información sobre datos suficiente para estudiar y modificar el sistema; no necesariamente todos los datos originales. Pesos descargables, licencia permisiva, gratuidad y código abierto no son equivalentes. Modelo frontera: situado entre los sistemas de capacidades más avanzadas de su momento; no es una clasificación permanente.
+<mark>Open Source Initiative (OSI), definición Open Source AI 1.0: exige parámetros, código e información sobre datos suficiente para estudiar y modificar el sistema; no necesariamente todos los datos originales.</mark> Pesos descargables, licencia permisiva, gratuidad y código abierto no son equivalentes. Modelo frontera: situado entre los sistemas de capacidades más avanzadas de su momento; no es una clasificación permanente.
 
 | Familia propietaria representativa | Desarrollador | País |
 | --- | --- | --- |
 | GPT | OpenAI | EE. UU. |
 | Claude | Anthropic | EE. UU. |
 | Gemini | Google DeepMind | Reino Unido / EE. UU. |
-| Grok | xAI | EE. UU. |
+| <mark>Grok</mark> | <mark>xAI</mark> | <mark>EE. UU.</mark> |
 | ERNIE | Baidu | China |
 | Nova | Amazon (AWS) | EE. UU. |
 
@@ -383,7 +383,7 @@ Open Source Initiative (OSI), definición Open Source AI 1.0: exige parámetros,
 | Command | Cohere | Canadá |
 | Olmo | Allen Institute for AI (Ai2) | EE. UU. |
 | Falcon | Technology Innovation Institute | Emiratos Árabes Unidos |
-| Salamandra | Barcelona Supercomputing Center (BSC-CNS) | España |
+| <mark>Salamandra</mark> | <mark>Barcelona Supercomputing Center (BSC-CNS)</mark> | <mark>España</mark> |
 
 Las licencias dependen de la versión: gpt-oss y Salamandra tienen ejemplos Apache 2.0; DeepSeek-R1, MIT; Llama y Gemma, condiciones propias. Olmo publica pesos, código, datos y recetas de entrenamiento. Salamandra se relaciona con ALIA, iniciativa pública española de IA. ChatGPT es una aplicación; GPT, una familia de modelos. Google DeepMind combina equipos de origen británico y estadounidense.
 
@@ -403,7 +403,7 @@ Las licencias dependen de la versión: gpt-oss y Salamandra tienen ejemplos Apac
 | Robótica | Percepción, planificación y control. |
 | RPA (Robotic Process Automation) | Automatiza operaciones predefinidas; no requiere ML. |
 
-En la Administración: clasificación de solicitudes, OCR de documentos, accesibilidad, búsqueda de información, apoyo al personal, análisis de servicios y detección de incidencias. Apoyo a decisiones no equivale a sustitución automática de la competencia administrativa.
+<mark>En la Administración: clasificación de solicitudes, OCR de documentos, accesibilidad, búsqueda de información, apoyo al personal, análisis de servicios y detección de incidencias. Apoyo a decisiones no equivale a sustitución automática de la competencia administrativa.</mark>
 
 ## 8. Uso responsable y riesgos
 
@@ -426,7 +426,7 @@ En la Administración: clasificación de solicitudes, OCR de documentos, accesib
 | Dependencia excesiva | Supervisión y verificación humana efectiva. |
 | Deriva de rendimiento | Monitorizar y reevaluar. |
 
-XAI (Explainable Artificial Intelligence): técnicas para explicar resultados o comportamiento de sistemas. Una explicación generada no prueba que refleje el mecanismo interno. Una respuesta segura en apariencia no garantiza calibración ni exactitud. Los modelos requieren herramientas o información externa autorizada para consultar estados reales.
+<mark>XAI (Explainable Artificial Intelligence): técnicas para explicar resultados o comportamiento de sistemas. Una explicación generada no prueba que refleje el mecanismo interno. Una respuesta segura en apariencia no garantiza calibración ni exactitud. Los modelos requieren herramientas o información externa autorizada para consultar estados reales.</mark>
 
 ### 8.2. Seguridad de agentes y evaluación
 
@@ -440,11 +440,11 @@ XAI (Explainable Artificial Intelligence): técnicas para explicar resultados o 
 | Bucles y errores encadenados | Límites de pasos, tiempo y recursos; condiciones de parada. |
 | Falta de trazabilidad | Registro de operaciones y resultados, sin secretos innecesarios. |
 
-HITL (Human-in-the-loop): intervención humana en decisiones, autorización o revisión. Guardrails: controles de entradas, salidas y acciones; sandbox: aislamiento de ejecución. Evaluación: exactitud factual, fidelidad a fuentes, argumentos y herramientas correctos, cumplimiento de permisos, tasa de éxito de tareas, latencia y recursos.
+<mark>HITL (Human-in-the-loop): intervención humana en decisiones, autorización o revisión. Guardrails: controles de entradas, salidas y acciones; sandbox: aislamiento de ejecución. Evaluación: exactitud factual, fidelidad a fuentes, argumentos y herramientas correctos, cumplimiento de permisos, tasa de éxito de tareas, latencia y recursos.</mark>
 
 ### 8.3. Gestión organizativa
 
-NIST AI RMF (Artificial Intelligence Risk Management Framework) 1.0: Govern (gobernar), Map (contextualizar), Measure (medir) y Manage (gestionar). Marco técnico voluntario, distinto de obligaciones legales.
+<mark>NIST AI RMF (Artificial Intelligence Risk Management Framework) 1.0: Govern (gobernar), Map (contextualizar), Measure (medir) y Manage (gestionar). Marco técnico voluntario, distinto de obligaciones legales.</mark>
 
 Uso responsable: seguridad, equidad, transparencia, responsabilidad, privacidad y supervisión humana. Establecer finalidades, herramientas autorizadas y controles de datos. Los resultados generados no son automáticamente hechos verificados ni decisiones administrativas válidas.
 
@@ -452,16 +452,16 @@ Uso responsable: seguridad, equidad, transparencia, responsabilidad, privacidad 
 
 ### 9.1. Sistemas de información y arquitectura BI
 
-La <u>inteligencia de negocio</u> (BI, Business Intelligence) integra, transforma, analiza y presenta datos para apoyar decisiones. No requiere IA necesariamente.
+<mark>La <u>inteligencia de negocio</u> (BI, Business Intelligence) integra, transforma, analiza y presenta datos para apoyar decisiones. No requiere IA necesariamente.</mark>
 
 | Sistema | Finalidad |
 | --- | --- |
-| TPS (Transaction Processing System) | Nivel operativo: operaciones cotidianas y transacciones (OLTP). |
-| MIS (Management Information System) | Nivel de gestión: informes periódicos y seguimiento operativo-táctico. |
-| DSS (Decision Support System) | Nivel táctico (corto y medio plazo): apoyo a decisiones mediante modelos, análisis y OLAP. |
-| EIS (Executive Information System) | Nivel estratégico (medio y largo plazo): información agregada, cuadros de mando, estadística y ML. |
+| <mark>TPS (Transaction Processing System)</mark> | <mark>Nivel operativo: operaciones cotidianas y transacciones (OLTP).</mark> |
+| <mark>MIS (Management Information System)</mark> | <mark>Nivel de gestión: informes periódicos y seguimiento operativo-táctico.</mark> |
+| <mark>DSS (Decision Support System)</mark> | <mark>Nivel táctico (corto y medio plazo): apoyo a decisiones mediante modelos, análisis y OLAP.</mark> |
+| <mark>EIS (Executive Information System)</mark> | <mark>Nivel estratégico (medio y largo plazo): información agregada, cuadros de mando, estadística y ML.</mark> |
 
-TPS corresponde al plano transaccional, mientras que MIS, DSS y EIS conforman la vertiente analítica apoyada en el almacén de datos (data warehouse, DWH), el procesamiento OLAP, la minería de datos y las herramientas de informes y cuadros de mando.
+<mark>TPS corresponde al plano transaccional, mientras que MIS, DSS y EIS conforman la vertiente analítica apoyada en el almacén de datos (data warehouse, DWH), el procesamiento OLAP, la minería de datos y las herramientas de informes y cuadros de mando.</mark>
 
 **Flujo de información operativa y analítica**
 
@@ -516,14 +516,14 @@ Características clásicas del DWH según Bill Inmon: orientado a temas, integra
 
 ### 9.2. Integración y herramientas
 
-ETL (Extract, Transform and Load): extraer, transformar, cargar. ELT (Extract, Load and Transform): extraer, cargar, transformar. Transformación: limpieza, deduplicación, unificación y calidad. Staging area: almacenamiento intermedio para preparar datos. CDC (Change Data Capture): captura cambios para sincronización incremental.
+<mark>ETL (Extract, Transform and Load): extraer, transformar, cargar. ELT (Extract, Load and Transform): extraer, cargar, transformar. Transformación: limpieza, deduplicación, unificación y calidad. Staging area: almacenamiento intermedio para preparar datos. CDC (Change Data Capture): captura cambios para sincronización incremental.</mark>
 
 Minería de datos (data mining): descubre patrones mediante estadística y ML (árboles de decisión, redes neuronales, entre otras técnicas); OLAP explora y agrega datos por dimensiones. KDD (Knowledge Discovery in Databases): proceso de descubrimiento de conocimiento, incluida preparación, minería e interpretación.
 
 | Herramienta | Función |
 | --- | --- |
 | Pentaho Data Integration (PDI / Kettle) | Herramienta ETL desarrollada en Java. |
-| SSIS (SQL Server Integration Services) | Integración y transformación de datos. |
+| <mark>SSIS (SQL Server Integration Services)</mark> | <mark>Integración y transformación de datos.</mark> |
 | SSAS (SQL Server Analysis Services) | Modelos analíticos tabulares y multidimensionales. |
 | SSRS (SQL Server Reporting Services) | Informes. |
 | Power BI | Conexión a DWH y modelos dimensionales para crear modelos semánticos, informes y cuadros de mando. |
@@ -533,7 +533,7 @@ Minería de datos (data mining): descubre patrones mediante estadística y ML (�
 
 ### 9.3. Modelado dimensional
 
-Tabla de hechos: medidas y claves de dimensiones. Tabla de dimensiones: atributos descriptivos, filtros y jerarquías. Granularidad: qué representa una fila de hechos.
+<mark>Tabla de hechos: medidas y claves de dimensiones. Tabla de dimensiones: atributos descriptivos, filtros y jerarquías. Granularidad: qué representa una fila de hechos.</mark>
 
 **Modelo dimensional en estrella**
 
@@ -573,18 +573,18 @@ flowchart TD
 
 | Esquema | Característica |
 | --- | --- |
-| Estrella (star) | Hechos centrales y dimensiones generalmente desnormalizadas. |
-| Copo de nieve (snowflake) | Dimensiones normalizadas en tablas relacionadas. |
-| Constelación (galaxy) | Varias tablas de hechos con dimensiones compartidas. |
-| Dimensión auxiliar (outrigger) | Referenciada desde otra dimensión, no directamente desde los hechos. |
+| <mark>Estrella (star)</mark> | <mark>Hechos centrales y dimensiones generalmente desnormalizadas.</mark> |
+| <mark>Copo de nieve (snowflake)</mark> | <mark>Dimensiones normalizadas en tablas relacionadas.</mark> |
+| <mark>Constelación (galaxy)</mark> | <mark>Varias tablas de hechos con dimensiones compartidas.</mark> |
+| <mark>Dimensión auxiliar (outrigger)</mark> | <mark>Referenciada desde otra dimensión, no directamente desde los hechos.</mark> |
 
 Medidas aditivas: sumables en todas las dimensiones pertinentes; semiaditivas: sumables solo en algunas (p. ej., saldo no sumable a través del tiempo); no aditivas: porcentajes y razones que deben recalcularse. SCD (Slowly Changing Dimensions): gestión de cambios históricos en dimensiones; tipo 1 sobrescribe, tipo 2 conserva versiones en nuevas filas, tipo 3 guarda información anterior limitada.
 
 ### 9.4. Indicadores y cuadros de mando
 
-KPI (Key Performance Indicator): indicador clave vinculado a un objetivo. Un dashboard muestra información relevante y permite seguimiento operativo, táctico o estratégico. Elementos: indicador, objetivo, umbral, periodicidad, dimensiones, filtros, fuente y responsable.
+<mark>KPI (Key Performance Indicator): indicador clave vinculado a un objetivo. Un dashboard muestra información relevante y permite seguimiento operativo, táctico o estratégico. Elementos: indicador, objetivo, umbral, periodicidad, dimensiones, filtros, fuente y responsable.</mark>
 
-Ejemplo: 920 solicitudes en plazo de 1 000 evaluables → 92 %. Dos unidades con 90/100 y 60/200 → total 150/300 = 50 %, no media simple de porcentajes. Líneas: evolución temporal; barras: comparación; tablas: detalle.
+<mark>Ejemplo: 920 solicitudes en plazo de 1 000 evaluables → 92 %. Dos unidades con 90/100 y 60/200 → total 150/300 = 50 %, no media simple de porcentajes. Líneas: evolución temporal; barras: comparación; tablas: detalle.</mark>
 
 BSC (Balanced Scorecard), cuadro de mando integral de Kaplan y Norton: relaciona estrategia, objetivos e indicadores de cuatro perspectivas clásicas: financiera, clientes, procesos internos, aprendizaje y crecimiento. En el sector público se adapta a misión, ciudadanía y recursos. No todo dashboard constituye un BSC.
 
@@ -592,22 +592,22 @@ BSC (Balanced Scorecard), cuadro de mando integral de Kaplan y Norton: relaciona
 
 ### 10.1. Características y tecnologías
 
-Big Data: tratamiento de datos que requieren arquitecturas adecuadas por volumen, velocidad o diversidad. Cinco V: volumen (cantidad), velocidad (ritmo), variedad (formatos), veracidad (fiabilidad) y valor (utilidad). No exige IA ni un tamaño fijo.
+<mark>Big Data: tratamiento de datos que requieren arquitecturas adecuadas por volumen, velocidad o diversidad. Cinco V: volumen (cantidad), velocidad (ritmo), variedad (formatos), veracidad (fiabilidad) y valor (utilidad). No exige IA ni un tamaño fijo.</mark>
 
 | Tecnología | Función |
 | --- | --- |
-| Hadoop | Almacenamiento y procesamiento distribuido. |
+| <mark>Hadoop</mark> | <mark>Almacenamiento y procesamiento distribuido.</mark> |
 | HDFS (Hadoop Distributed File System) | Ficheros en bloques distribuidos y replicados. |
 | NameNode | Metadatos y espacio de nombres de HDFS. |
 | DataNode | Almacena bloques de HDFS. |
 | YARN (Yet Another Resource Negotiator) | Gestión de recursos y aplicaciones. |
-| ResourceManager / NodeManager | Gestión global y por nodo en YARN. |
-| MapReduce | Procesamiento distribuido por lotes. |
-| Spark | Motor distribuido para lotes y flujos. |
-| Spark SQL | Datos estructurados y consultas SQL. |
+| <mark>ResourceManager / NodeManager</mark> | <mark>Gestión global y por nodo en YARN.</mark> |
+| <mark>MapReduce</mark> | <mark>Procesamiento distribuido por lotes.</mark> |
+| <mark>Spark</mark> | <mark>Motor distribuido para lotes y flujos.</mark> |
+| <mark>Spark SQL</mark> | <mark>Datos estructurados y consultas SQL.</mark> |
 | Hive / HiveQL | Consulta sobre datos distribuidos mediante SQL. |
-| Kafka | Transporte y almacenamiento distribuido de eventos. |
-| Flink | Procesamiento distribuido de flujos y lotes. |
+| <mark>Kafka</mark> | <mark>Transporte y almacenamiento distribuido de eventos.</mark> |
+| <mark>Flink</mark> | <mark>Procesamiento distribuido de flujos y lotes.</mark> |
 | Pig / Pig Latin | Procesamiento de datos; referencia histórica. |
 | Mahout | Aprendizaje y cálculo distribuido. |
 | Mesos | Gestión de recursos de clúster. |
@@ -616,7 +616,7 @@ HDFS: SecondaryNameNode realiza checkpoints de metadatos, no es sustituto autom�
 
 ### 10.2. MapReduce y tipos de procesamiento
 
-Map: genera pares clave-valor; Shuffle: distribuye y agrupa por clave; Reduce: agrega o transforma grupos. Ejemplo: Informática, Personal, Informática → (Informática, 1), (Personal, 1), (Informática, 1) → Informática = 2, Personal = 1.
+<mark>Map: genera pares clave-valor; Shuffle: distribuye y agrupa por clave; Reduce: agrega o transforma grupos. Ejemplo: Informática, Personal, Informática → (Informática, 1), (Personal, 1), (Informática, 1) → Informática = 2, Personal = 1.</mark>
 
 Batch: conjuntos delimitados (estadísticas diarias). Streaming: procesamiento de eventos conforme llegan. Kafka conecta productores y consumidores; Spark o Flink procesan datos. NoSQL, almacenamiento distribuido y motores de procesamiento cumplen funciones diferentes.
 
@@ -624,36 +624,36 @@ Batch: conjuntos delimitados (estadísticas diarias). Streaming: procesamiento d
 
 ### 11.1. Características
 
-El <u>procesamiento transaccional en línea</u> (OLTP, Online Transaction Processing) gestiona la operativa cotidiana de un sistema de información mediante transacciones breves, frecuentes y concurrentes. El <u>procesamiento analítico en línea</u> (OLAP, Online Analytical Processing) consulta grandes volúmenes de datos históricos e integrados para analizar tendencias, comparar indicadores y apoyar la toma de decisiones.
+<mark>El <u>procesamiento transaccional en línea</u> (OLTP, Online Transaction Processing) gestiona la operativa cotidiana de un sistema de información mediante transacciones breves, frecuentes y concurrentes.</mark> El <u>procesamiento analítico en línea</u> (OLAP, Online Analytical Processing) consulta grandes volúmenes de datos históricos e integrados para analizar tendencias, comparar indicadores y apoyar la toma de decisiones.
 
 | Aspecto | OLTP | OLAP |
 | --- | --- | --- |
-| Finalidad | Registrar y actualizar transacciones operativas. | Analizar datos históricos, tendencias y agregaciones. |
-| Usuarios | Personal operativo, ciudadanía y aplicaciones de gestión. | Analistas, gestores y dirección. |
-| Datos | Actuales, detallados y volátiles. | Integrados, históricos, detallados o agregados, no volátiles. |
-| Operaciones | Lecturas y escrituras breves (alta, baja, modificación), muy concurrentes. | Lecturas masivas, consultas complejas y agregaciones multidimensionales. |
-| Volumen por consulta | Pocos registros por transacción. | Miles o millones de registros agregados. |
-| Diseño y modelo | Normalizado (habitualmente hasta 3FN) para evitar anomalías de actualización. | Dimensional (estrella, copo de nieve) o desnormalizado para reducir uniones. |
-| Integridad y rendimiento | Propiedades ACID, baja latencia de escritura, bloqueo fino o control multiversión. | Cargas periódicas o incrementales, escaneo masivo y almacenamiento columnar o precalculado. |
-| Ejemplo | Alta o modificación de una solicitud. | Solicitudes resueltas por servicio, provincia y año. |
+| <mark>Finalidad</mark> | <mark>Registrar y actualizar transacciones operativas.</mark> | <mark>Analizar datos históricos, tendencias y agregaciones.</mark> |
+| <mark>Usuarios</mark> | <mark>Personal operativo, ciudadanía y aplicaciones de gestión.</mark> | <mark>Analistas, gestores y dirección.</mark> |
+| <mark>Datos</mark> | <mark>Actuales, detallados y volátiles.</mark> | <mark>Integrados, históricos, detallados o agregados, no volátiles.</mark> |
+| <mark>Operaciones</mark> | <mark>Lecturas y escrituras breves (alta, baja, modificación), muy concurrentes.</mark> | <mark>Lecturas masivas, consultas complejas y agregaciones multidimensionales.</mark> |
+| <mark>Volumen por consulta</mark> | <mark>Pocos registros por transacción.</mark> | <mark>Miles o millones de registros agregados.</mark> |
+| <mark>Diseño y modelo</mark> | <mark>Normalizado (habitualmente hasta 3FN) para evitar anomalías de actualización.</mark> | <mark>Dimensional (estrella, copo de nieve) o desnormalizado para reducir uniones.</mark> |
+| <mark>Integridad y rendimiento</mark> | <mark>Propiedades ACID, baja latencia de escritura, bloqueo fino o control multiversión.</mark> | <mark>Cargas periódicas o incrementales, escaneo masivo y almacenamiento columnar o precalculado.</mark> |
+| <mark>Ejemplo</mark> | <mark>Alta o modificación de una solicitud.</mark> | <mark>Solicitudes resueltas por servicio, provincia y año.</mark> |
 
 En producción, las cargas OLTP y OLAP suelen separarse porque las consultas analíticas pesadas consumen memoria, entrada/salida y bloqueos que degradarían la latencia transaccional. Los sistemas OLTP alimentan al almacén analítico mediante procesos ETL, ELT o captura de cambios (CDC), descritos en el apartado 9.2. No obstante, existen arquitecturas HTAP (Hybrid Transactional/Analytical Processing) que combinan ambas cargas sobre datos recientes para reducir el retardo del análisis sin depender exclusivamente de cargas por lotes.
 
-El análisis OLAP se apoya en el <u>cubo OLAP</u> (o hipercubo cuando supera tres dimensiones), una abstracción lógica que organiza <u>medidas</u> numéricas cuantificables (como número de solicitudes o importe) según <u>dimensiones</u> de análisis (como tiempo, servicio o territorio). En un modelo dimensional subyacente, las medidas proceden de la tabla de hechos y los ejes de segmentación de las tablas de dimensiones (como fechas, zonas geográficas o tipos de usuario). Cada dimensión contiene miembros concretos y puede estructurarse en jerarquías de agregación (por ejemplo, año → trimestre → mes → día). El cubo es una representación lógica y no exige almacenamiento físico multidimensional.
+El análisis OLAP se apoya en el <u>cubo OLAP</u> (o hipercubo cuando supera tres dimensiones), una abstracción lógica que organiza <u>medidas</u> numéricas cuantificables (como número de solicitudes o importe) según <u>dimensiones</u> de análisis (como tiempo, servicio o territorio). <mark>En un modelo dimensional subyacente, las medidas proceden de la tabla de hechos y los ejes de segmentación de las tablas de dimensiones (como fechas, zonas geográficas o tipos de usuario).</mark> Cada dimensión contiene miembros concretos y puede estructurarse en jerarquías de agregación (por ejemplo, año → trimestre → mes → día). El cubo es una representación lógica y no exige almacenamiento físico multidimensional.
 
 ### 11.2. Modalidades
 
-Las modalidades de almacenamiento OLAP se diferencian según dónde residen los datos de detalle y las agregaciones precalculadas.
+<mark>Las modalidades de almacenamiento OLAP se diferencian según dónde residen los datos de detalle y las agregaciones precalculadas.</mark>
 
 | Modalidad | Significado y característica |
 | --- | --- |
-| MOLAP (Multidimensional OLAP) | Copia el detalle y almacena las agregaciones en estructuras multidimensionales propias. |
-| ROLAP (Relational OLAP) | Mantiene el detalle en un SGBD relacional y, si materializa agregaciones, las guarda en tablas o vistas relacionales. |
-| HOLAP (Hybrid OLAP) | Combina ambos almacenamientos; en Analysis Services conserva el detalle en el origen relacional y las agregaciones en estructuras multidimensionales. |
-| WOLAP (Web OLAP) | Acceso a funciones OLAP mediante navegador y tecnologías web. |
-| RTOLAP (Real-Time OLAP) | Análisis multidimensional con datos actualizados en tiempo real o casi real. |
-| SOLAP (Spatial OLAP) | Análisis multidimensional combinado con datos geográficos y sistemas de información geográfica (SIG). |
-| DOLAP (Desktop OLAP) | Análisis en el puesto de escritorio, habitualmente descargando un subconjunto de datos en local. |
+| <mark>MOLAP (Multidimensional OLAP)</mark> | <mark>Copia el detalle y almacena las agregaciones en estructuras multidimensionales propias.</mark> |
+| <mark>ROLAP (Relational OLAP)</mark> | <mark>Mantiene el detalle en un SGBD relacional y, si materializa agregaciones, las guarda en tablas o vistas relacionales.</mark> |
+| <mark>HOLAP (Hybrid OLAP)</mark> | <mark>Combina ambos almacenamientos; en Analysis Services conserva el detalle en el origen relacional y las agregaciones en estructuras multidimensionales.</mark> |
+| <mark>WOLAP (Web OLAP)</mark> | <mark>Acceso a funciones OLAP mediante navegador y tecnologías web.</mark> |
+| <mark>RTOLAP (Real-Time OLAP)</mark> | <mark>Análisis multidimensional con datos actualizados en tiempo real o casi real.</mark> |
+| <mark>SOLAP (Spatial OLAP)</mark> | <mark>Análisis multidimensional combinado con datos geográficos y sistemas de información geográfica (SIG).</mark> |
+| <mark>DOLAP (Desktop OLAP)</mark> | <mark>Análisis en el puesto de escritorio, habitualmente descargando un subconjunto de datos en local.</mark> |
 
 MOLAP ofrece tiempos de respuesta muy rápidos en consultas complejas al precalcular y comprimir las agregaciones, aunque exige un procesamiento previo, escala peor con volúmenes masivos de detalle y puede sufrir un crecimiento desproporcionado en cubos muy dispersos. ROLAP aprovecha la escalabilidad del SGBD relacional (esquemas en estrella o copo de nieve, índices y particionado) sin duplicar toda la base, a costa de mayor latencia cuando resuelve uniones y agregaciones en tiempo de ejecución. HOLAP equilibra ambos enfoques al evitar la duplicación completa del detalle sin renunciar a agregaciones multidimensionales rápidas, aunque añade complejidad de administración y sincronización.
 
@@ -663,16 +663,16 @@ Las cuatro últimas modalidades (WOLAP, RTOLAP, SOLAP y DOLAP) describen caracte
 
 | Operación | Función |
 | --- | --- |
-| Drill-down | Descender a mayor detalle dentro de una jerarquía (año → trimestre → mes). |
-| Roll-up / drill-up | Agregar a un nivel superior de la jerarquía. |
-| Slice | Fijar un único valor en una dimensión para obtener un corte del cubo. |
-| Dice | Seleccionar un subconjunto de varios valores o rangos en varias dimensiones. |
-| Pivot | Reorientar los ejes de presentación del análisis. |
-| Drill-through | Acceder a los registros individuales subyacentes a un valor agregado. |
+| <mark>Drill-down</mark> | <mark>Descender a mayor detalle dentro de una jerarquía (año → trimestre → mes).</mark> |
+| <mark>Roll-up / drill-up</mark> | <mark>Agregar a un nivel superior de la jerarquía.</mark> |
+| <mark>Slice</mark> | <mark>Fijar un único valor en una dimensión para obtener un corte del cubo.</mark> |
+| <mark>Dice</mark> | <mark>Seleccionar un subconjunto de varios valores o rangos en varias dimensiones.</mark> |
+| <mark>Pivot</mark> | <mark>Reorientar los ejes de presentación del análisis.</mark> |
+| <mark>Drill-through</mark> | <mark>Acceder a los registros individuales subyacentes a un valor agregado.</mark> |
 
 ![Cubo conceptual con dimensiones producto, tiempo y región, y corte slice para un producto que conserva tiempo y región.](../../recursos/imagenes/olap-cubo-slice.svg)
 
-Ejemplo numérico: ventas trimestrales de 12, 18, 15 y 25 unidades. Roll-up calcula el total anual de 70 unidades; drill-down recupera los cuatro valores trimestrales originales, si se conserva ese detalle. En el ejemplo gráfico, un slice fija un producto concreto y reduce la vista a tiempo y región; un dice restringe simultáneamente varios productos, trimestres y regiones. A diferencia de drill-down, que navega por niveles de una jerarquía, drill-through salta del dato agregado a las filas detalladas de la tabla de hechos o del origen. Cuando se combinan medidas de distintas tablas de hechos mediante dimensiones conformadas se habla de drill-across.
+Ejemplo numérico: ventas trimestrales de 12, 18, 15 y 25 unidades. Roll-up calcula el total anual de 70 unidades; drill-down recupera los cuatro valores trimestrales originales, si se conserva ese detalle. En el ejemplo gráfico, un slice fija un producto concreto y reduce la vista a tiempo y región; un dice restringe simultáneamente varios productos, trimestres y regiones. A diferencia de drill-down, que navega por niveles de una jerarquía, drill-through salta del dato agregado a las filas detalladas de la tabla de hechos o del origen. <mark>Cuando se combinan medidas de distintas tablas de hechos mediante dimensiones conformadas se habla de drill-across.</mark>
 
 Para consultar datos analíticos se utilizan extensiones de SQL y lenguajes especializados. En SQL estándar, la cláusula `GROUP BY` admite `ROLLUP` (subtotales jerárquicos y total general), `CUBE` (todas las combinaciones de subtotales) y `GROUPING SETS`, además de funciones ventana con `OVER` para acumulados y clasificaciones sin colapsar filas.
 

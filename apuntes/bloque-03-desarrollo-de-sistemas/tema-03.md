@@ -8,7 +8,7 @@
 
 Un lenguaje de interrogación permite solicitar información almacenada en una base de datos. En un sistema relacional, las consultas trabajan con tablas y expresiones que producen resultados tabulares.
 
-El <u>lenguaje SQL</u> (Structured Query Language) es principalmente declarativo: una consulta describe qué datos se necesitan, mientras que el sistema gestor de bases de datos (SGBD) decide cómo obtenerlos. SQL suele clasificarse como lenguaje de cuarta generación (4GL) por su elevado nivel de abstracción y su carácter declarativo. No se limita a consultar: permite definir estructuras, modificar datos, administrar permisos y controlar transacciones. Las extensiones procedimentales incorporan variables, decisiones y bucles.
+<mark>El <u>lenguaje SQL</u> (Structured Query Language) es principalmente declarativo: una consulta describe qué datos se necesitan, mientras que el sistema gestor de bases de datos (SGBD) decide cómo obtenerlos.</mark> SQL suele clasificarse como lenguaje de cuarta generación (4GL) por su elevado nivel de abstracción y su carácter declarativo. No se limita a consultar: permite definir estructuras, modificar datos, administrar permisos y controlar transacciones. Las extensiones procedimentales incorporan variables, decisiones y bucles.
 
 | Lenguaje o mecanismo | Características |
 | --- | --- |
@@ -51,7 +51,7 @@ En **Cassandra**, `PRIMARY KEY ((centro, equipo), instante)` declara en CQL una 
 
 ### 1.2. ANSI SQL e ISO/IEC 9075
 
-ANSI (American National Standards Institute) adoptó el estándar SQL en 1986; posteriormente se publicó como norma internacional ISO. La familia ISO/IEC 9075 define el lenguaje SQL y sus distintas partes. La edición SQL:2023 incluye la parte 2, SQL/Foundation (ISO/IEC 9075-2:2023).
+<mark>ANSI (American National Standards Institute) adoptó el estándar SQL en 1986; posteriormente se publicó como norma internacional ISO. La familia ISO/IEC 9075 define el lenguaje SQL y sus distintas partes. La edición SQL:2023 incluye la parte 2, SQL/Foundation (ISO/IEC 9075-2:2023).</mark>
 
 | Edición | Evolución destacada |
 | --- | --- |
@@ -63,7 +63,7 @@ ANSI (American National Standards Institute) adoptó el estándar SQL en 1986; p
 | SQL:2008 | Incorpora, entre otras instrucciones, `TRUNCATE TABLE`. |
 | SQL:2011 | Capacidades temporales y otras ampliaciones. |
 | SQL:2016 | Entre otras novedades, soporte de consultas y operaciones sobre JSON. |
-| SQL:2023 | Evolución de SQL/JSON y consultas sobre grafos de propiedades mediante SQL/PGQ. |
+| <mark>SQL:2023</mark> | <mark>Evolución de SQL/JSON y consultas sobre grafos de propiedades mediante SQL/PGQ.</mark> |
 
 | Parte de la familia | Finalidad |
 | --- | --- |
@@ -73,7 +73,7 @@ ANSI (American National Standards Institute) adoptó el estándar SQL en 1986; p
 | SQL/PSM | Módulos almacenados persistentes y programación procedimental. |
 | SQL/MED | Gestión de datos externos. |
 | SQL/XML | Integración de SQL y XML. |
-| SQL/PGQ | Consultas sobre grafos de propiedades. |
+| <mark>SQL/PGQ</mark> | <mark>Consultas sobre grafos de propiedades.</mark> |
 
 Una edición del estándar no implica que todos los SGBD implementen todas sus características. PostgreSQL, MySQL, Oracle Database y Microsoft SQL Server tienen dialectos propios. Por ejemplo, el concepto de limitar filas existe en todos ellos, pero las formas FETCH FIRST, LIMIT y TOP no son intercambiables universalmente.
 
@@ -83,17 +83,17 @@ Oracle Database 19c utiliza PL/SQL (Procedural Language/SQL) como extensión pro
 
 | Categoría | Finalidad |
 | --- | --- |
-| DDL (Data Definition Language) | Definir estructuras: CREATE, ALTER, DROP, TRUNCATE. |
-| DML (Data Manipulation Language) | Consultar y modificar datos: SELECT, INSERT, UPDATE, DELETE, MERGE. |
-| DQL (Data Query Language) | Clasificación convencional de SELECT como consulta. |
-| DCL (Data Control Language) | Privilegios: GRANT, REVOKE; DENY en Transact-SQL. |
-| TCL (Transaction Control Language) | Transacciones: COMMIT, ROLLBACK, SAVEPOINT, SET TRANSACTION. |
+| <mark>DDL (Data Definition Language)</mark> | <mark>Definir estructuras: CREATE, ALTER, DROP, TRUNCATE.</mark> |
+| <mark>DML (Data Manipulation Language)</mark> | <mark>Consultar y modificar datos: SELECT, INSERT, UPDATE, DELETE, MERGE.</mark> |
+| <mark>DQL (Data Query Language)</mark> | <mark>Clasificación convencional de SELECT como consulta.</mark> |
+| <mark>DCL (Data Control Language)</mark> | <mark>Privilegios: GRANT, REVOKE; DENY en Transact-SQL.</mark> |
+| <mark>TCL (Transaction Control Language)</mark> | <mark>Transacciones: COMMIT, ROLLBACK, SAVEPOINT, SET TRANSACTION.</mark> |
 
-DQL es una clasificación convencional, no una división universal del estándar. TRUNCATE suele clasificarse como DDL, aunque su comportamiento transaccional depende del motor.
+<mark>DQL es una clasificación convencional, no una división universal del estándar. TRUNCATE suele clasificarse como DDL, aunque su comportamiento transaccional depende del motor.</mark>
 
 ### 1.4. Sintaxis, identificadores y literales
 
-Las palabras reservadas generalmente no distinguen mayúsculas y minúsculas; se escriben habitualmente en mayúsculas por convención. Los identificadores no delimitados siguen las reglas del motor; el estándar utiliza comillas dobles para identificadores delimitados y comillas simples para literales de texto.
+<mark>Las palabras reservadas generalmente no distinguen mayúsculas y minúsculas; se escriben habitualmente en mayúsculas por convención. Los identificadores no delimitados siguen las reglas del motor; el estándar utiliza comillas dobles para identificadores delimitados y comillas simples para literales de texto.</mark>
 
 | Elemento | Ejemplo |
 | --- | --- |
@@ -117,15 +117,15 @@ El punto separa componentes de nombres cualificados, como esquema.tabla o alias.
 | PostgreSQL | SGBD objeto-relacional de código abierto; PL/pgSQL. |
 | MySQL y MariaDB | SGBD relacionados históricamente, con evolución y dialectos propios. |
 | IBM Db2, Informix y SAP MaxDB | Otros gestores relacionales cliente-servidor. |
-| SQLite | Motor SQL embebido como biblioteca en el proceso de la aplicación, sin servidor independiente. |
+| <mark>SQLite</mark> | <mark>Motor SQL embebido como biblioteca en el proceso de la aplicación, sin servidor independiente.</mark> |
 
-SQLite proporciona transacciones ACID, bases en fichero o memoria y ejecución embebida, habitual en aplicaciones móviles (por ejemplo, Android). No incorpora un servidor de base de datos independiente.
+<mark>SQLite proporciona transacciones ACID, bases en fichero o memoria y ejecución embebida, habitual en aplicaciones móviles (por ejemplo, Android). No incorpora un servidor de base de datos independiente.</mark>
 
 ## 2. Esquema de trabajo y definición de datos
 
 ### 2.1. Base de datos de ejemplo
 
-El sistema de formación incluye un alumno sin matrícula, un curso sin alumnos y un centro sin alumnos. Hay consultas que deben conservar esas filas aunque no tengan correspondencia en otra tabla.
+<mark>El sistema de formación incluye un alumno sin matrícula, un curso sin alumnos y un centro sin alumnos. Hay consultas que deben conservar esas filas aunque no tengan correspondencia en otra tabla.</mark>
 
 **Esquema lógico de formación**
 
@@ -170,34 +170,34 @@ Un alumno puede matricularse en varios cursos y un curso admite varios alumnos: 
 
 | Tipo SQL | Finalidad |
 | --- | --- |
-| SMALLINT, INTEGER, BIGINT | Enteros de distintos rangos. |
-| DECIMAL(p,s), NUMERIC(p,s) | Números exactos; p es precisión total y s escala. |
-| REAL, DOUBLE PRECISION | Números aproximados. |
-| CHAR(n), VARCHAR(n) | Texto de longitud fija o variable. |
-| DATE, TIME, TIMESTAMP | Fecha, hora y fecha con hora. |
-| INTERVAL | Duración o intervalo temporal; soporte y sintaxis variables. |
-| BOOLEAN | Valores lógicos; no todos los motores lo exponen del mismo modo. |
-| BLOB, CLOB | Objetos grandes binarios o textuales; tipos concretos dependientes del motor. |
+| <mark>SMALLINT, INTEGER, BIGINT</mark> | <mark>Enteros de distintos rangos.</mark> |
+| <mark>DECIMAL(p,s), NUMERIC(p,s)</mark> | <mark>Números exactos; p es precisión total y s escala.</mark> |
+| <mark>REAL, DOUBLE PRECISION</mark> | <mark>Números aproximados.</mark> |
+| <mark>CHAR(n), VARCHAR(n)</mark> | <mark>Texto de longitud fija o variable.</mark> |
+| <mark>DATE, TIME, TIMESTAMP</mark> | <mark>Fecha, hora y fecha con hora.</mark> |
+| <mark>INTERVAL</mark> | <mark>Duración o intervalo temporal; soporte y sintaxis variables.</mark> |
+| <mark>BOOLEAN</mark> | <mark>Valores lógicos; no todos los motores lo exponen del mismo modo.</mark> |
+| <mark>BLOB, CLOB</mark> | <mark>Objetos grandes binarios o textuales; tipos concretos dependientes del motor.</mark> |
 
 DECIMAL(4,2), equivalente a NUMBER(4,2) en Oracle, admite hasta dos dígitos enteros y dos fraccionarios. La restricción de rango de las notas se establece por separado. DEFAULT establece un valor predeterminado, no una restricción de integridad propiamente dicha. Las claves candidatas pertenecen al modelo lógico y se materializan mediante restricciones adecuadas. Las restricciones pueden declararse junto a una columna o como restricciones de tabla; esta última forma permite expresar claves compuestas. Ambas formas admiten nombres mediante `CONSTRAINT`, según las reglas del motor.
 
 | Restricción | Efecto |
 | --- | --- |
-| PRIMARY KEY | Identifica filas, garantiza unicidad y ausencia de nulos. |
-| UNIQUE | Impide duplicados de la combinación, con tratamiento de nulos dependiente del motor. |
-| NOT NULL | Exige un valor no nulo. |
-| FOREIGN KEY | Referencia una clave válida de la tabla objetivo. |
-| CHECK | Rechaza condiciones falsas; una condición desconocida no se rechaza por CHECK por sí sola. |
-| DEFAULT | Valor utilizado cuando se omite la columna o se solicita DEFAULT; no sustituye un NULL explícito salvo modalidades específicas como DEFAULT ON NULL. |
+| <mark>PRIMARY KEY</mark> | <mark>Identifica filas, garantiza unicidad y ausencia de nulos.</mark> |
+| <mark>UNIQUE</mark> | <mark>Impide duplicados de la combinación, con tratamiento de nulos dependiente del motor.</mark> |
+| <mark>NOT NULL</mark> | <mark>Exige un valor no nulo.</mark> |
+| <mark>FOREIGN KEY</mark> | <mark>Referencia una clave válida de la tabla objetivo.</mark> |
+| <mark>CHECK</mark> | <mark>Rechaza condiciones falsas; una condición desconocida no se rechaza por CHECK por sí sola.</mark> |
+| <mark>DEFAULT</mark> | <mark>Valor utilizado cuando se omite la columna o se solicita DEFAULT; no sustituye un NULL explícito salvo modalidades específicas como DEFAULT ON NULL.</mark> |
 
-En Oracle 19c una restricción UNIQUE de una sola columna admite varios NULL. En una clave UNIQUE compuesta se admiten varias filas con todas sus columnas nulas; dos combinaciones parcialmente nulas con los mismos valores no nulos y nulos en las mismas posiciones infringen la unicidad. Una FK compuesta con algún componente nulo no exige correspondencia con la tabla referenciada; se utiliza NOT NULL en todos sus componentes cuando la referencia es obligatoria. Una restricción UNIQUE no equivale necesariamente a una clave candidata: debe garantizarse también NOT NULL cuando se pretende identificar todas las filas. PostgreSQL admite por defecto varios nulos en una columna UNIQUE y ofrece NULLS NOT DISTINCT; MySQL también admite varios. SQL Server, en una restricción única de una sola columna nullable, admite normalmente un único NULL. No debe generalizarse esa última regla a todos los gestores.
+En Oracle 19c una restricción UNIQUE de una sola columna admite varios NULL. En una clave UNIQUE compuesta se admiten varias filas con todas sus columnas nulas; dos combinaciones parcialmente nulas con los mismos valores no nulos y nulos en las mismas posiciones infringen la unicidad. <mark>Una FK compuesta con algún componente nulo no exige correspondencia con la tabla referenciada; se utiliza NOT NULL en todos sus componentes cuando la referencia es obligatoria.</mark> Una restricción UNIQUE no equivale necesariamente a una clave candidata: debe garantizarse también NOT NULL cuando se pretende identificar todas las filas. <mark>PostgreSQL admite por defecto varios nulos en una columna UNIQUE y ofrece NULLS NOT DISTINCT; MySQL también admite varios.</mark> SQL Server, en una restricción única de una sola columna nullable, admite normalmente un único NULL. No debe generalizarse esa última regla a todos los gestores.
 
 #### 2.2.2. Tipos de datos de Oracle 19c
 
 | Tipo | Significado |
 | --- | --- |
 | NUMBER(p,s) | Número decimal; precisión máxima de 38 dígitos cuando se especifica p. |
-| VARCHAR2(n BYTE o CHAR) | Texto variable; longitud medida en bytes o caracteres. |
+| <mark>VARCHAR2(n BYTE o CHAR)</mark> | <mark>Texto variable; longitud medida en bytes o caracteres.</mark> |
 | CHAR(n) | Texto de longitud fija, con relleno. |
 | DATE | Fecha y hora hasta segundos, sin zona horaria. |
 | TIMESTAMP | Fecha y hora con fracciones de segundo. |
@@ -206,11 +206,11 @@ En Oracle 19c una restricción UNIQUE de una sola columna admite varios NULL. En
 | RAW, BLOB | Datos binarios. |
 | CLOB, NCLOB | Objetos grandes de texto. |
 
-Oracle 19c admite BOOLEAN en PL/SQL, pero no como tipo de columna SQL; se puede representar un indicador mediante NUMBER(1) con CHECK o CHAR. No debe confundirse DATE de Oracle con un tipo que almacena exclusivamente la fecha. VARCHAR2 es el tipo de texto variable recomendado en Oracle. El tamaño máximo depende de MAX_STRING_SIZE y del contexto SQL o PL/SQL.
+<mark>Oracle 19c admite BOOLEAN en PL/SQL, pero no como tipo de columna SQL; se puede representar un indicador mediante NUMBER(1) con CHECK o CHAR.</mark> No debe confundirse DATE de Oracle con un tipo que almacena exclusivamente la fecha. VARCHAR2 es el tipo de texto variable recomendado en Oracle. El tamaño máximo depende de MAX_STRING_SIZE y del contexto SQL o PL/SQL.
 
 ### 2.3. Creación de tablas y carga inicial
 
-En MySQL, `DROP DATABASE IF EXISTS nombre` elimina la base de datos y sus objetos si existe; IF EXISTS evita el error por ausencia. Es una operación destructiva distinta de DROP TABLE y requiere privilegios; no debe aplicarse a datos reales sin autorización y copia de seguridad.
+<mark>En MySQL, `DROP DATABASE IF EXISTS nombre` elimina la base de datos y sus objetos si existe; IF EXISTS evita el error por ausencia.</mark> Es una operación destructiva distinta de DROP TABLE y requiere privilegios; no debe aplicarse a datos reales sin autorización y copia de seguridad.
 
 Los siguientes bloques están escritos para un esquema vacío de Oracle Database 19c, con permisos de creación de objetos y autocommit desactivado. Los ejemplos de PL/SQL utilizan la barra aislada de SQL*Plus, SQLcl o un cliente compatible en modo script. Los datos son ficticios. Ejecútese la creación y carga inicial una sola vez. Las consultas de los apartados 3 a 6 y 12 parten de este estado; las pruebas de modificación de matrícula terminan con ROLLBACK. Las tablas auxiliares y rutinas se crean cuando se presentan y se conservan para los ejemplos que las reutilizan. Los bloques administrativos requieren permisos adicionales. Los ejemplos de otros SGBD se ejecutan por separado.
 
@@ -307,7 +307,7 @@ COMMIT;
 
 ### 2.4. Modificación y eliminación de estructuras
 
-Modificación y borrado de la tabla independiente practica_ddl (Oracle 19c).
+<mark>Modificación y borrado de la tabla independiente practica_ddl (Oracle 19c).</mark>
 
 ```sql
 CREATE TABLE practica_ddl (
@@ -327,7 +327,7 @@ ALTER TABLE añade, cambia o elimina columnas y restricciones. La sintaxis depen
 
 ### 2.5. Objetos de esquema, secuencias e identidades
 
-En Oracle, cada usuario posee un esquema del mismo nombre, que agrupa sus objetos. CREATE SCHEMA en Oracle no crea un usuario ni un espacio de nombres independiente como en PostgreSQL; permite agrupar determinadas creaciones y concesiones en un esquema existente.
+<mark>En Oracle, cada usuario posee un esquema del mismo nombre, que agrupa sus objetos. CREATE SCHEMA en Oracle no crea un usuario ni un espacio de nombres independiente como en PostgreSQL; permite agrupar determinadas creaciones y concesiones en un esquema existente.</mark>
 
 | Objeto | Finalidad |
 | --- | --- |
@@ -366,13 +366,13 @@ SELECT seq_revision.CURRVAL FROM dual;
 COMMIT;
 ```
 
-Si la secuencia es nueva y no tiene otros consumidores, se obtienen los identificadores 1 y 2; CURRVAL devuelve 2 en esa sesión. NEXTVAL avanza la secuencia y CURRVAL devuelve el último valor obtenido por la sesión; requiere una llamada previa a NEXTVAL en ella. Una secuencia no garantiza ausencia de huecos ni se revierte con ROLLBACK. CACHE reserva valores para mejorar el rendimiento; NOCYCLE evita reiniciar al alcanzar el límite.
+Si la secuencia es nueva y no tiene otros consumidores, se obtienen los identificadores 1 y 2; CURRVAL devuelve 2 en esa sesión. <mark>NEXTVAL avanza la secuencia y CURRVAL devuelve el último valor obtenido por la sesión; requiere una llamada previa a NEXTVAL en ella.</mark> Una secuencia no garantiza ausencia de huecos ni se revierte con ROLLBACK. CACHE reserva valores para mejorar el rendimiento; NOCYCLE evita reiniciar al alcanzar el límite.
 
 Una alternativa desde Oracle 12c es una columna de identidad, por ejemplo `id NUMBER GENERATED ALWAYS AS IDENTITY PRIMARY KEY`. BY DEFAULT permite proporcionar valores explícitos; BY DEFAULT ON NULL genera valor también si se proporciona NULL. Las identidades y secuencias no reemplazan las restricciones de unicidad. PostgreSQL utiliza nextval y SQL Server NEXT VALUE FOR.
 
 ### 2.6. Modificación de columnas y acciones referenciales
 
-Modificación de columnas de revision en Oracle 19c.
+<mark>Modificación de columnas de revision en Oracle 19c.</mark>
 
 ```sql
 ALTER TABLE revision ADD (prioridad NUMBER(5));
@@ -396,13 +396,13 @@ Oracle utiliza MODIFY para cambiar tipo, valor predeterminado y obligatoriedad. 
 | SET NULL | Asigna NULL a columnas dependientes que lo permitan. |
 | SET DEFAULT | Asigna el valor predeterminado, que debe satisfacer la referencia. |
 
-Oracle 19c permite ON DELETE CASCADE y ON DELETE SET NULL; si no se especifica una acción, impide borrar la fila padre referenciada. No admite ON UPDATE CASCADE ni ON DELETE SET DEFAULT. En el esquema de formación las referencias no incluyen borrado en cascada.
+<mark>Oracle 19c permite ON DELETE CASCADE y ON DELETE SET NULL; si no se especifica una acción, impide borrar la fila padre referenciada. No admite ON UPDATE CASCADE ni ON DELETE SET DEFAULT. En el esquema de formación las referencias no incluyen borrado en cascada.</mark>
 
 ## 3. Consultas SELECT, expresiones y filtros
 
 ### 3.1. Estructura y orden de procesamiento
 
-SELECT determina las expresiones y columnas del resultado; FROM identifica las tablas o fuentes de datos. WHERE filtra filas antes de agruparlas con GROUP BY. HAVING filtra los grupos obtenidos y ORDER BY ordena el resultado. Por ejemplo, WHERE puede seleccionar las matrículas de un curso y HAVING conservar únicamente los grupos con más de diez matrículas.
+<mark>SELECT determina las expresiones y columnas del resultado; FROM identifica las tablas o fuentes de datos. WHERE filtra filas antes de agruparlas con GROUP BY. HAVING filtra los grupos obtenidos y ORDER BY ordena el resultado.</mark> Por ejemplo, WHERE puede seleccionar las matrículas de un curso y HAVING conservar únicamente los grupos con más de diez matrículas.
 
 **Orden lógico simplificado de una consulta**
 
@@ -469,7 +469,7 @@ FROM alumno
 ORDER BY id_centro;
 ```
 
-Resultado: F1, F2. Sin DISTINCT, la consulta devolvería cuatro filas. DISTINCT actúa sobre la combinación completa de expresiones seleccionadas, no exclusivamente sobre la primera columna.
+<mark>Resultado: F1, F2. Sin DISTINCT, la consulta devolvería cuatro filas. DISTINCT actúa sobre la combinación completa de expresiones seleccionadas, no exclusivamente sobre la primera columna.</mark>
 
 ```sql
 SELECT id_alumno, id_curso, nota
@@ -483,7 +483,7 @@ FETCH FIRST 2 ROWS ONLY;
 | A2 | C1 | 9 |
 | A1 | C1 | 8 |
 
-ASC indica ascendente y DESC descendente. Para obtener resultados reproducibles en paginación debe establecerse una ordenación total, incluyendo claves de desempate. OFFSET omite filas; FETCH FIRST o FETCH NEXT limita la cantidad. PostgreSQL y MySQL también ofrecen LIMIT; SQL Server utiliza TOP o OFFSET/FETCH según el caso. Oracle y PostgreSQL ordenan por defecto los nulos al final en ASC y al principio en DESC; `NULLS FIRST` y `NULLS LAST` permiten indicarlo expresamente. MySQL 8.4 y SQL Server consideran los nulos menores que los valores no nulos en una ordenación ascendente. Una alternativa portable para situar nulos al final es `ORDER BY CASE WHEN nota IS NULL THEN 1 ELSE 0 END, nota ASC`.
+ASC indica ascendente y DESC descendente. Para obtener resultados reproducibles en paginación debe establecerse una ordenación total, incluyendo claves de desempate. <mark>OFFSET omite filas; FETCH FIRST o FETCH NEXT limita la cantidad. PostgreSQL y MySQL también ofrecen LIMIT; SQL Server utiliza TOP o OFFSET/FETCH según el caso.</mark> Oracle y PostgreSQL ordenan por defecto los nulos al final en ASC y al principio en DESC; `NULLS FIRST` y `NULLS LAST` permiten indicarlo expresamente. MySQL 8.4 y SQL Server consideran los nulos menores que los valores no nulos en una ordenación ascendente. Una alternativa portable para situar nulos al final es `ORDER BY CASE WHEN nota IS NULL THEN 1 ELSE 0 END, nota ASC`.
 
 ### 3.3. Predicados y operadores
 
@@ -505,13 +505,13 @@ WHERE nota BETWEEN 7 AND 9
 ORDER BY id_alumno, id_curso;
 ```
 
-Se obtienen A1-C1 (8), A1-C2 (7) y A2-C1 (9). BETWEEN incluye ambos extremos. NOT tiene mayor precedencia que AND, y AND mayor que OR; se recomienda utilizar paréntesis en expresiones compuestas. No debe suponerse un orden físico fijo de evaluación de predicados ni que AND garantice cortocircuito como en un lenguaje procedimental.
+<mark>Se obtienen A1-C1 (8), A1-C2 (7) y A2-C1 (9). BETWEEN incluye ambos extremos.</mark> NOT tiene mayor precedencia que AND, y AND mayor que OR; se recomienda utilizar paréntesis en expresiones compuestas. No debe suponerse un orden físico fijo de evaluación de predicados ni que AND garantice cortocircuito como en un lenguaje procedimental.
 
-En LIKE, % representa cero o más caracteres y _ exactamente uno. ESCAPE permite especificar un carácter de escape para buscar esos símbolos literalmente. Por ejemplo, nombre_alumno LIKE 'A%' encuentra Ana. La distinción entre mayúsculas, minúsculas y acentos depende de la intercalación y el motor. LIKE no es una expresión regular.
+<mark>En LIKE, % representa cero o más caracteres y _ exactamente uno. ESCAPE permite especificar un carácter de escape para buscar esos símbolos literalmente.</mark> Por ejemplo, nombre_alumno LIKE 'A%' encuentra Ana. La distinción entre mayúsculas, minúsculas y acentos depende de la intercalación y el motor. LIKE no es una expresión regular.
 
 ### 3.4. NULL y lógica ternaria
 
-NULL no equivale a cero. En SQL estándar una cadena vacía es distinta de NULL; Oracle 19c trata las cadenas de caracteres de longitud cero como NULL. En comparaciones ordinarias, una comparación con NULL produce UNKNOWN (desconocido). WHERE conserva únicamente las filas cuyo predicado es TRUE.
+<mark>NULL no equivale a cero. En SQL estándar una cadena vacía es distinta de NULL; Oracle 19c trata las cadenas de caracteres de longitud cero como NULL. En comparaciones ordinarias, una comparación con NULL produce UNKNOWN (desconocido). WHERE conserva únicamente las filas cuyo predicado es TRUE.</mark>
 
 | P | NOT P |
 | --- | --- |
@@ -540,7 +540,7 @@ ORDER BY id_alumno;
 
 Resultado: A2 y A4. La expresión email = NULL no devuelve esas filas, porque el resultado de la comparación es desconocido. La expresión email <> NULL tampoco es una comprobación de no nulidad.
 
-COALESCE devuelve el primer argumento no nulo; NULLIF(a,b) devuelve NULL si a = b y, en otro caso, a. Por ejemplo:
+<mark>COALESCE devuelve el primer argumento no nulo; NULLIF(a,b) devuelve NULL si a = b y, en otro caso, a. Por ejemplo:</mark>
 
 ```sql
 SELECT id_alumno,
@@ -553,7 +553,7 @@ El resultado muestra Sin correo para A2 y A4, sin modificar los valores almacena
 
 ### 3.5. Funciones escalares y CASE
 
-En MySQL, `DATE_FORMAT(fecha, formato)` genera una cadena con el formato indicado; `STR_TO_DATE(cadena, formato)` realiza la conversión inversa conforme al tipo de componentes del formato. `MONTH(fecha)` devuelve el mes numérico. Por ejemplo, `DATE_FORMAT(CURRENT_DATE, '%d/%m/%Y')` presenta la fecha actual como día, mes y año; `%m` representa el mes numérico, `%M` su nombre completo, `%d` el día del mes y `%Y` el año de cuatro cifras. El nombre del mes depende de la configuración regional. `STR_TO_DATE('25/03/2026', '%d/%m/%Y')` representa la fecha 25 de marzo de 2026.
+<mark>En MySQL, `DATE_FORMAT(fecha, formato)` genera una cadena con el formato indicado; `STR_TO_DATE(cadena, formato)` realiza la conversión inversa conforme al tipo de componentes del formato. `MONTH(fecha)` devuelve el mes numérico.</mark> Por ejemplo, `DATE_FORMAT(CURRENT_DATE, '%d/%m/%Y')` presenta la fecha actual como día, mes y año; `%m` representa el mes numérico, `%M` su nombre completo, `%d` el día del mes y `%Y` el año de cuatro cifras. El nombre del mes depende de la configuración regional. `STR_TO_DATE('25/03/2026', '%d/%m/%Y')` representa la fecha 25 de marzo de 2026.
 
 Una función escalar produce un valor por evaluación. No debe confundirse con una función de agregación que resume varias filas.
 
@@ -593,16 +593,16 @@ CASE en una consulta es una expresión que devuelve un valor, no una instrucció
 
 | Función | Ejemplo Oracle | Resultado |
 | --- | --- | --- |
-| NVL | NVL(NULL, 0) | 0 |
-| NVL2 | NVL2(NULL, 'Sí', 'No') | No |
-| DECODE | DECODE('A', 'A', 1, 0) | 1 |
-| SUBSTR | SUBSTR('Oracle', 2, 3) | rac |
-| INSTR | INSTR('Oracle', 'a') | 3 |
-| LENGTH | LENGTH('Oracle') | 6 |
-| TRUNC | TRUNC(7.89, 1) | 7,8 |
-| TO_NUMBER | TO_NUMBER('123') | 123 |
+| <mark>NVL</mark> | <mark>NVL(NULL, 0)</mark> | <mark>0</mark> |
+| <mark>NVL2</mark> | <mark>NVL2(NULL, 'Sí', 'No')</mark> | <mark>No</mark> |
+| <mark>DECODE</mark> | <mark>DECODE('A', 'A', 1, 0)</mark> | <mark>1</mark> |
+| <mark>SUBSTR</mark> | <mark>SUBSTR('Oracle', 2, 3)</mark> | <mark>rac</mark> |
+| <mark>INSTR</mark> | <mark>INSTR('Oracle', 'a')</mark> | <mark>3</mark> |
+| <mark>LENGTH</mark> | <mark>LENGTH('Oracle')</mark> | <mark>6</mark> |
+| <mark>TRUNC</mark> | <mark>TRUNC(7.89, 1)</mark> | <mark>7,8</mark> |
+| <mark>TO_NUMBER</mark> | <mark>TO_NUMBER('123')</mark> | <mark>123</mark> |
 
-DUAL es una tabla auxiliar de Oracle que permite evaluar expresiones sin consultar una tabla de negocio. NVL recibe dos argumentos; NVL2 distingue valor nulo de no nulo; COALESCE admite varios argumentos y es estándar. DECODE compara valores con alternativas y trata dos nulos como equivalentes; CASE es más general y portable. NVL puede realizar conversiones implícitas: deben controlarse los tipos.
+<mark>DUAL es una tabla auxiliar de Oracle que permite evaluar expresiones sin consultar una tabla de negocio. NVL recibe dos argumentos; NVL2 distingue valor nulo de no nulo; COALESCE admite varios argumentos y es estándar.</mark> DECODE compara valores con alternativas y trata dos nulos como equivalentes; CASE es más general y portable. NVL puede realizar conversiones implícitas: deben controlarse los tipos.
 
 ```sql
 SELECT NVL(email, 'Sin correo') AS correo,
@@ -623,11 +623,11 @@ SELECT TO_CHAR(DATE '2026-01-15', 'DD/MM/YYYY') AS fecha,
 FROM dual;
 ```
 
-Con calendario gregoriano (NLS_CALENDAR), los dos primeros valores son 15/01/2026 y 15/03/2026. El tercero es un DATE cuya visualización depende de la configuración del cliente. TO_CHAR formatea, TO_DATE convierte texto a fecha y TO_TIMESTAMP convierte texto a marca temporal. SYSDATE devuelve la fecha y hora del servidor como DATE; SYSTIMESTAMP incluye fracciones y zona; CURRENT_DATE utiliza la zona horaria de sesión. TRUNC(fecha) devuelve la fecha a medianoche. Sumar 1 a un DATE añade un día. ADD_MONTHS suma meses; MONTHS_BETWEEN calcula una diferencia en meses con reglas específicas de Oracle. Conviene usar formatos explícitos para evitar depender de NLS_DATE_FORMAT.
+Con calendario gregoriano (NLS_CALENDAR), los dos primeros valores son 15/01/2026 y 15/03/2026. El tercero es un DATE cuya visualización depende de la configuración del cliente. TO_CHAR formatea, TO_DATE convierte texto a fecha y TO_TIMESTAMP convierte texto a marca temporal. <mark>SYSDATE devuelve la fecha y hora del servidor como DATE; SYSTIMESTAMP incluye fracciones y zona; CURRENT_DATE utiliza la zona horaria de sesión.</mark> TRUNC(fecha) devuelve la fecha a medianoche. Sumar 1 a un DATE añade un día. ADD_MONTHS suma meses; MONTHS_BETWEEN calcula una diferencia en meses con reglas específicas de Oracle. Conviene usar formatos explícitos para evitar depender de NLS_DATE_FORMAT.
 
 ### 3.7. Pseudocolumnas y limitación de filas
 
-ROWNUM asigna números según el orden en que se seleccionan filas en un bloque de consulta. No equivale a ROW_NUMBER, que es una función analítica.
+<mark>ROWNUM asigna números según el orden en que se seleccionan filas en un bloque de consulta. No equivale a ROW_NUMBER, que es una función analítica.</mark>
 
 ```sql
 SELECT id_alumno, id_curso, nota
@@ -648,7 +648,7 @@ ROWID representa la localización de una fila en una tabla ordinaria; no es una 
 
 ### 4.1. CROSS JOIN y producto cartesiano
 
-Un <u>JOIN</u> (reunión) combina filas de dos fuentes sin modificarlas. `CROSS JOIN` no busca coincidencias: genera todas las parejas posibles (n × m si las fuentes tienen n y m filas).
+<mark>Un <u>JOIN</u> (reunión) combina filas de dos fuentes sin modificarlas. `CROSS JOIN` no busca coincidencias: genera todas las parejas posibles (n × m si las fuentes tienen n y m filas).</mark>
 
 ```sql
 SELECT a.id_alumno, c.id_curso
@@ -660,7 +660,7 @@ Con cuatro alumnos y tres cursos, se obtienen doce parejas, aunque solo cuatro s
 
 ### 4.2. INNER JOIN
 
-INNER JOIN conserva las parejas que satisfacen ON.
+<mark>INNER JOIN conserva las parejas que satisfacen ON.</mark>
 
 ```sql
 SELECT a.nombre_alumno, c.nombre_curso, m.nota
@@ -681,7 +681,7 @@ No se obtiene Pablo ni Redes porque no tienen matrícula. La correspondencia ent
 
 ### 4.3. LEFT JOIN, RIGHT JOIN y FULL OUTER JOIN
 
-`LEFT JOIN` conserva todas las filas de la fuente izquierda. Por ejemplo, al partir de `alumno` y unir `matricula`, se obtiene una fila por matrícula coincidente. Si un alumno no tiene ninguna, se conserva su fila y SQL completa las columnas de `matricula` con `NULL`.
+<mark>`LEFT JOIN` conserva todas las filas de la fuente izquierda. Por ejemplo, al partir de `alumno` y unir `matricula`, se obtiene una fila por matrícula coincidente. Si un alumno no tiene ninguna, se conserva su fila y SQL completa las columnas de `matricula` con `NULL`.</mark>
 
 ```sql
 SELECT a.id_alumno, m.id_curso, m.nota
@@ -708,16 +708,16 @@ Si A contiene los identificadores 1 y 2, y B contiene 2 y 3 (todos únicos y no 
 
 | Unión | Pares de identificadores (A.id, B.id) |
 | --- | --- |
-| `INNER JOIN` | (2, 2) |
-| `LEFT JOIN` | (1, NULL), (2, 2) |
-| `RIGHT JOIN` | (2, 2), (NULL, 3) |
-| `FULL OUTER JOIN` | (1, NULL), (2, 2), (NULL, 3) |
+| <mark>`INNER JOIN`</mark> | <mark>(2, 2)</mark> |
+| <mark>`LEFT JOIN`</mark> | <mark>(1, NULL), (2, 2)</mark> |
+| <mark>`RIGHT JOIN`</mark> | <mark>(2, 2), (NULL, 3)</mark> |
+| <mark>`FULL OUTER JOIN`</mark> | <mark>(1, NULL), (2, 2), (NULL, 3)</mark> |
 
 `RIGHT JOIN` equivale a intercambiar las fuentes y usar `LEFT JOIN`. MySQL 8.4 no ofrece `FULL OUTER JOIN` nativo. Una reunión combina columnas de filas emparejadas; `UNION` reúne filas de resultados compatibles. Sin `ORDER BY`, no se garantiza el orden.
 
 ### 4.4. Diferencia entre ON y WHERE en OUTER JOIN
 
-Supóngase que se desean todos los alumnos, pero solo las matrículas del curso C1.
+<mark>Supóngase que se desean todos los alumnos, pero solo las matrículas del curso C1.</mark>
 
 ```sql
 SELECT a.id_alumno, m.id_curso
@@ -739,7 +739,7 @@ El filtro en `ON` deja a A3 sin coincidencia porque solo tiene matrícula en C2;
 
 ### 4.5. OUTER JOIN y WHERE IS NULL
 
-Un OUTER JOIN genera valores NULL en las columnas de la tabla que no aporta una fila coincidente. Para localizar esas filas, se comprueba mediante IS NULL una columna que no pueda ser nula en la tabla de origen, normalmente su clave primaria. Se utilizan los mismos datos A y B del apartado 4.3, suponiendo que ambos identificadores son no nulos.
+<mark>Un OUTER JOIN genera valores NULL en las columnas de la tabla que no aporta una fila coincidente.</mark> Para localizar esas filas, se comprueba mediante IS NULL una columna que no pueda ser nula en la tabla de origen, normalmente su clave primaria. Se utilizan los mismos datos A y B del apartado 4.3, suponiendo que ambos identificadores son no nulos.
 
 **Representación gráfica de las reuniones externas con WHERE IS NULL**
 
@@ -747,9 +747,9 @@ Un OUTER JOIN genera valores NULL en las columnas de la tabla que no aporta una 
 
 | Tipo de JOIN | Filtro posterior a ON | Filas resultantes (A.id, B.id) |
 | --- | --- | --- |
-| LEFT JOIN | `WHERE b.id IS NULL` | (1, NULL) |
-| RIGHT JOIN | `WHERE a.id IS NULL` | (NULL, 3) |
-| FULL OUTER JOIN | `WHERE a.id IS NULL OR b.id IS NULL` | (1, NULL), (NULL, 3) |
+| <mark>LEFT JOIN</mark> | <mark>`WHERE b.id IS NULL`</mark> | <mark>(1, NULL)</mark> |
+| <mark>RIGHT JOIN</mark> | <mark>`WHERE a.id IS NULL`</mark> | <mark>(NULL, 3)</mark> |
+| <mark>FULL OUTER JOIN</mark> | <mark>`WHERE a.id IS NULL OR b.id IS NULL`</mark> | <mark>(1, NULL), (NULL, 3)</mark> |
 
 En Oracle 19c se puede reproducir el ejemplo sin crear tablas adicionales, mediante dos expresiones comunes de tabla.
 
@@ -776,13 +776,13 @@ ORDER BY COALESCE(a.id, b.id);
 | 1 | NULL |
 | NULL | 3 |
 
-FULL OUTER JOIN con el filtro IS NULL identifica filas sin pareja de ambos lados. COALESCE(a.id, b.id) conserva el identificador disponible; seleccionar solo a.id devuelve NULL para las filas exclusivas de B.
+<mark>FULL OUTER JOIN con el filtro IS NULL identifica filas sin pareja de ambos lados. COALESCE(a.id, b.id) conserva el identificador disponible; seleccionar solo a.id devuelve NULL para las filas exclusivas de B.</mark>
 
 En INNER JOIN con igualdad sobre estos identificadores, un filtro WHERE b.id IS NULL no devuelve filas, porque solo se conservan las parejas que satisfacen la igualdad. CROSS JOIN no genera nulos por falta de correspondencia, ya que no comprueba ninguna condición de reunión. Sin embargo, IS NULL sí puede utilizarse en INNER JOIN y CROSS JOIN para filtrar columnas que contengan nulos en los datos originales. Para consultar las filas de A sin pareja, también puede emplearse NOT EXISTS (apartado 6.2).
 
 ### 4.6. USING, NATURAL JOIN y SELF JOIN
 
-USING (columna) permite un JOIN por igualdad cuando las fuentes tienen una columna con el mismo nombre. En Oracle, la columna indicada en USING se selecciona sin el prefijo de tabla. NATURAL JOIN utiliza todas las columnas homónimas; añadir una columna a una tabla puede cambiar inesperadamente la condición, por lo que es preferible una condición explícita.
+<mark>USING (columna) permite un JOIN por igualdad cuando las fuentes tienen una columna con el mismo nombre.</mark> En Oracle, la columna indicada en USING se selecciona sin el prefijo de tabla. NATURAL JOIN utiliza todas las columnas homónimas; añadir una columna a una tabla puede cambiar inesperadamente la condición, por lo que es preferible una condición explícita.
 
 Un SELF JOIN (autorreunión) utiliza la misma tabla con alias distintos. Para hallar parejas de alumnos del mismo centro, evitando la repetición simétrica y la coincidencia consigo mismo:
 
@@ -820,7 +820,7 @@ FROM alumno;
 | --- | --- | --- |
 | 4 | 2 | 2 |
 
-Sin `GROUP BY`, una entrada vacía produce una fila con los recuentos a cero y `SUM`, `AVG`, `MIN` y `MAX` a `NULL`. Si la entrada contiene tres filas y todas tienen `email` a `NULL`, `COUNT(*)` devuelve 3 y `COUNT(email)` devuelve 0. `AVG` divide por el número de valores no nulos y devuelve `NULL` cuando todos son nulos. Con `GROUP BY` ordinario, una entrada vacía produce cero grupos. Las extensiones de agrupación pueden generar un total general.
+<mark>Sin `GROUP BY`, una entrada vacía produce una fila con los recuentos a cero y `SUM`, `AVG`, `MIN` y `MAX` a `NULL`. Si la entrada contiene tres filas y todas tienen `email` a `NULL`, `COUNT(*)` devuelve 3 y `COUNT(email)` devuelve 0. `AVG` divide por el número de valores no nulos y devuelve `NULL` cuando todos son nulos.</mark> Con `GROUP BY` ordinario, una entrada vacía produce cero grupos. Las extensiones de agrupación pueden generar un total general.
 
 ### 5.2. GROUP BY y HAVING
 
@@ -838,7 +838,7 @@ ORDER BY id_curso;
 | C1 | 2 | 8,5 |
 | C2 | 2 | 6,5 |
 
-WHERE elimina filas antes de agrupar; HAVING elimina grupos. La regla portable es seleccionar columnas agrupadas o expresiones agregadas. Algunos gestores admiten otras columnas si existe dependencia funcional demostrable.
+<mark>WHERE elimina filas antes de agrupar; HAVING elimina grupos. La regla portable es seleccionar columnas agrupadas o expresiones agregadas. Algunos gestores admiten otras columnas si existe dependencia funcional demostrable.</mark>
 
 Si WHERE nota >= 7 se aplicara antes, C2 conservaría una sola fila y no superaría HAVING. Para filtrar grupos por agregados del mismo nivel se utiliza `HAVING`.
 
@@ -861,18 +861,18 @@ ORDER BY c.id_curso;
 | C2 | 2 | 6,5 |
 | C3 | 0 | NULL |
 
-Para C3, COUNT(*) devolvería 1 debido a la fila completada con nulos. COUNT(m.id_alumno) devuelve cero porque ese identificador solo es no nulo cuando hay una matrícula real.
+<mark>Para C3, COUNT(*) devolvería 1 debido a la fila completada con nulos. COUNT(m.id_alumno) devuelve cero porque ese identificador solo es no nulo cuando hay una matrícula real.</mark>
 
 ### 5.4. Operaciones de conjuntos
 
-UNION, INTERSECT y EXCEPT (MINUS en Oracle 19c) combinan resultados con igual número de columnas y tipos compatibles. Las columnas se corresponden por posición, no por nombre.
+<mark>UNION, INTERSECT y EXCEPT (MINUS en Oracle 19c) combinan resultados con igual número de columnas y tipos compatibles. Las columnas se corresponden por posición, no por nombre.</mark>
 
 | Operación | Resultado habitual |
 | --- | --- |
-| UNION | Filas de ambas consultas sin duplicados. |
-| UNION ALL | Filas de ambas, conservando multiplicidades. |
-| INTERSECT | Filas comunes, sin duplicados. |
-| EXCEPT / MINUS | Filas de la primera que no aparecen en la segunda, sin duplicados. |
+| <mark>UNION</mark> | <mark>Filas de ambas consultas sin duplicados.</mark> |
+| <mark>UNION ALL</mark> | <mark>Filas de ambas, conservando multiplicidades.</mark> |
+| <mark>INTERSECT</mark> | <mark>Filas comunes, sin duplicados.</mark> |
+| <mark>EXCEPT / MINUS</mark> | <mark>Filas de la primera que no aparecen en la segunda, sin duplicados.</mark> |
 
 Los modificadores ALL de INTERSECT y EXCEPT conservan multiplicidades según las reglas de multiconjuntos cuando están soportados. Oracle 19c utiliza MINUS para diferencia en lugar de EXCEPT, y no admite INTERSECT ALL ni MINUS ALL. El ORDER BY final se aplica al resultado compuesto.
 
@@ -889,7 +889,7 @@ Resultado: A1. UNION daría A1, A2 y A3; UNION ALL devolvería cuatro filas, dos
 
 ### 6.1. Subconsultas escalares y de varias filas
 
-Una <u>subconsulta</u> es una consulta dentro de otra. Una subconsulta escalar devuelve una sola columna: si da una fila, se toma su valor; si no da ninguna, se toma `NULL`; si da varias, Oracle devuelve ORA-01427. Con `GROUP BY` puede haber una fila agregada por grupo.
+<mark>Una <u>subconsulta</u> es una consulta dentro de otra. Una subconsulta escalar devuelve una sola columna: si da una fila, se toma su valor; si no da ninguna, se toma `NULL`; si da varias, Oracle devuelve ORA-01427.</mark> Con `GROUP BY` puede haber una fila agregada por grupo.
 
 ```sql
 SELECT id_alumno, id_curso, nota
@@ -915,7 +915,7 @@ Resultado: Ana y Luis. `IN` comprueba pertenencia. `x > ANY` (también `SOME`) e
 
 ### 6.2. Subconsultas correlacionadas y EXISTS
 
-Una subconsulta correlacionada hace referencia a columnas del nivel exterior. Conceptualmente se evalúa con los valores de cada fila exterior, aunque el optimizador puede transformarla.
+<mark>Una subconsulta correlacionada hace referencia a columnas del nivel exterior. Conceptualmente se evalúa con los valores de cada fila exterior, aunque el optimizador puede transformarla.</mark>
 
 ```sql
 SELECT a.id_alumno, a.nombre_alumno
@@ -946,7 +946,7 @@ Resultado: A4. NOT EXISTS suele ser una forma clara de expresar ausencia de corr
 
 ### 6.3. NOT IN y el problema de los nulos
 
-Si una lista contiene NULL, la expresión 2 NOT IN (1, NULL) equivale a comprobar 2 <> 1 AND 2 <> NULL, cuyo resultado es UNKNOWN. Por ello, un NOT IN con una subconsulta nullable puede eliminar filas inesperadamente. Se puede utilizar NOT EXISTS con la correlación apropiada o excluir explícitamente los valores nulos si esa es la semántica buscada.
+<mark>Si una lista contiene NULL, la expresión 2 NOT IN (1, NULL) equivale a comprobar 2 <> 1 AND 2 <> NULL, cuyo resultado es UNKNOWN. Por ello, un NOT IN con una subconsulta nullable puede eliminar filas inesperadamente.</mark> Se puede utilizar NOT EXISTS con la correlación apropiada o excluir explícitamente los valores nulos si esa es la semántica buscada.
 
 ### 6.4. Consultas universales: división relacional
 
@@ -967,11 +967,11 @@ WHERE NOT EXISTS (
 );
 ```
 
-En la base de ejemplo no se devuelve ninguna fila, pues C3 no tiene matrículas. Si el universo de cursos estuviera vacío, todos los alumnos satisfarían la condición universal. Este comportamiento se denomina verdad vacía. No equivale a consultar alumnos matriculados en cualquiera de los cursos.
+<mark>En la base de ejemplo no se devuelve ninguna fila, pues C3 no tiene matrículas. Si el universo de cursos estuviera vacío, todos los alumnos satisfarían la condición universal. Este comportamiento se denomina verdad vacía. No equivale a consultar alumnos matriculados en cualquiera de los cursos.</mark>
 
 ### 6.5. Tablas derivadas y expresiones comunes de tabla
 
-Una tabla derivada es una subconsulta en FROM. Una expresión común de tabla (CTE, Common Table Expression) se define mediante WITH y facilita descomponer consultas complejas.
+<mark>Una tabla derivada es una subconsulta en FROM. Una expresión común de tabla (CTE, Common Table Expression) se define mediante WITH y facilita descomponer consultas complejas.</mark>
 
 ```sql
 WITH medias AS (
@@ -1002,7 +1002,7 @@ Resultado: 1, 2, 3 y 4. La condición n < 4 limita la generación. En consultas 
 
 ### 6.6. Funciones de ventana
 
-Una función de ventana calcula un valor utilizando un conjunto de filas relacionado con cada fila actual sin reducir necesariamente el número de filas. OVER especifica la ventana; PARTITION BY separa grupos y ORDER BY define su orden interno.
+<mark>Una función de ventana calcula un valor utilizando un conjunto de filas relacionado con cada fila actual sin reducir necesariamente el número de filas. OVER especifica la ventana; PARTITION BY separa grupos y ORDER BY define su orden interno.</mark>
 
 ```sql
 SELECT id_alumno, id_curso, nota,
@@ -1023,17 +1023,17 @@ ORDER BY id_curso, posicion;
 
 | Función | Comportamiento |
 | --- | --- |
-| ROW_NUMBER | Numera filas consecutivamente; necesita desempate para un orden determinista. |
-| RANK | Empates con mismo rango y saltos posteriores. |
-| DENSE_RANK | Empates con mismo rango sin saltos. |
-| LAG / LEAD | Accede a valores de filas anteriores o posteriores dentro de la ventana. |
-| SUM / AVG OVER | Agrega sobre la ventana sin colapsar sus filas. |
+| <mark>ROW_NUMBER</mark> | <mark>Numera filas consecutivamente; necesita desempate para un orden determinista.</mark> |
+| <mark>RANK</mark> | <mark>Empates con mismo rango y saltos posteriores.</mark> |
+| <mark>DENSE_RANK</mark> | <mark>Empates con mismo rango sin saltos.</mark> |
+| <mark>LAG / LEAD</mark> | <mark>Accede a valores de filas anteriores o posteriores dentro de la ventana.</mark> |
+| <mark>SUM / AVG OVER</mark> | <mark>Agrega sobre la ventana sin colapsar sus filas.</mark> |
 
 Para valores ordenados 10, 10, 8, ROW_NUMBER produce 1, 2, 3, RANK produce 1, 1, 3 y DENSE_RANK produce 1, 1, 2. Las cláusulas ROWS y RANGE delimitan marcos dentro de la partición; ROWS cuenta posiciones físicas en el orden de la ventana, RANGE considera valores de ordenación y pares equivalentes según el marco. Un acumulado puede expresarse con ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW. Para filtrar rangos se utiliza una subconsulta o CTE, ya que WHERE se resuelve antes de la ventana.
 
 ### 6.7. Consultas jerárquicas en Oracle
 
-Oracle dispone de START WITH y CONNECT BY PRIOR para recorrer jerarquías padre-hijo. Se utiliza una tabla independiente.
+<mark>Oracle dispone de START WITH y CONNECT BY PRIOR para recorrer jerarquías padre-hijo. Se utiliza una tabla independiente.</mark>
 
 ```sql
 CREATE TABLE unidad (
@@ -1068,7 +1068,7 @@ START WITH identifica las raíces; PRIOR id referencia el identificador de la fi
 
 ### 7.1. INSERT, UPDATE y DELETE
 
-INSERT añade filas; UPDATE modifica filas existentes; DELETE elimina filas. En UPDATE y DELETE, omitir WHERE afecta a todas las filas de la tabla objetivo. Los siguientes ejemplos Oracle se ejecutan con autocommit desactivado, en una sesión sin cambios pendientes. La primera modificación inicia implícitamente una transacción que finalmente se revierte.
+<mark>INSERT añade filas; UPDATE modifica filas existentes; DELETE elimina filas. En UPDATE y DELETE, omitir WHERE afecta a todas las filas de la tabla objetivo.</mark> Los siguientes ejemplos Oracle se ejecutan con autocommit desactivado, en una sesión sin cambios pendientes. La primera modificación inicia implícitamente una transacción que finalmente se revierte.
 
 ```sql
 INSERT INTO matricula (id_alumno, id_curso, nota)
@@ -1091,7 +1091,7 @@ La consulta intermedia devuelve 6. INSERT también puede recibir el resultado de
 
 ### 7.2. MERGE y operaciones de inserción o actualización
 
-`MERGE` compara una fuente con una tabla destino y permite aplicar acciones diferentes según la correspondencia entre filas. Las acciones admitidas dependen del SGBD. En Oracle 19c, `DELETE WHERE` dentro de la rama de actualización solo puede borrar filas que el propio `MERGE` ha actualizado y evalúa sus valores nuevos. En PostgreSQL 17, `DELETE` puede ser una acción independiente de una rama.
+<mark>`MERGE` compara una fuente con una tabla destino y permite aplicar acciones diferentes según la correspondencia entre filas. Las acciones admitidas dependen del SGBD. En Oracle 19c, `DELETE WHERE` dentro de la rama de actualización solo puede borrar filas que el propio `MERGE` ha actualizado y evalúa sus valores nuevos.</mark> En PostgreSQL 17, `DELETE` puede ser una acción independiente de una rama.
 
 El ejemplo Oracle utiliza una fuente definida mediante dos consultas a `DUAL`.
 
@@ -1118,11 +1118,11 @@ Se actualizaría A1-C1 a 9 y se insertaría A4-C3 con 5. Debe evitarse que varia
 
 | Instrucción | Filas | Estructura | WHERE |
 | --- | --- | --- | --- |
-| DELETE | Elimina las seleccionadas o todas. | Conservada. | Sí. |
-| TRUNCATE | Vacía la tabla o conjunto especificado. | Conservada. | No. |
-| DROP TABLE | Elimina la tabla y sus datos. | Eliminada. | No. |
+| <mark>DELETE</mark> | <mark>Elimina las seleccionadas o todas.</mark> | <mark>Conservada.</mark> | <mark>Sí.</mark> |
+| <mark>TRUNCATE</mark> | <mark>Vacía la tabla o conjunto especificado.</mark> | <mark>Conservada.</mark> | <mark>No.</mark> |
+| <mark>DROP TABLE</mark> | <mark>Elimina la tabla y sus datos.</mark> | <mark>Eliminada.</mark> | <mark>No.</mark> |
 
-TRUNCATE evita normalmente el borrado fila a fila. Conserva la definición de tabla e índices, pero vacía sus datos. Puede estar limitado por FK, reiniciar identidades y activar disparadores específicos según el motor. Se registran las operaciones necesarias para la recuperación; no equivale a ausencia de registro.
+<mark>TRUNCATE evita normalmente el borrado fila a fila. Conserva la definición de tabla e índices, pero vacía sus datos.</mark> Puede estar limitado por FK, reiniciar identidades y activar disparadores específicos según el motor. Se registran las operaciones necesarias para la recuperación; no equivale a ausencia de registro.
 
 | Motor | TRUNCATE y transacciones | Particularidad |
 | --- | --- | --- |
@@ -1134,9 +1134,9 @@ No debe confundirse la atomicidad de determinadas operaciones DDL frente a fallo
 
 ### 7.4. Transacciones y propiedades ACID
 
-Una <u>transacción</u> agrupa operaciones en una unidad lógica de trabajo, con garantías de atomicidad, consistencia, aislamiento y durabilidad (ACID). Las instrucciones de control de transacciones permiten aplicar estas garantías desde SQL.
+<mark>Una <u>transacción</u> agrupa operaciones en una unidad lógica de trabajo, con garantías de atomicidad, consistencia, aislamiento y durabilidad (ACID). Las instrucciones de control de transacciones permiten aplicar estas garantías desde SQL.</mark>
 
-En Oracle la transacción se inicia implícitamente con las operaciones pertinentes o mediante SET TRANSACTION; START TRANSACTION o BEGIN se emplean en otros motores. COMMIT confirma; ROLLBACK revierte; SAVEPOINT marca un punto de recuperación parcial. El modo autocommit confirma automáticamente instrucciones individuales, salvo que exista una transacción explícita o una configuración diferente.
+En Oracle la transacción se inicia implícitamente con las operaciones pertinentes o mediante SET TRANSACTION; START TRANSACTION o BEGIN se emplean en otros motores. <mark>COMMIT confirma; ROLLBACK revierte; SAVEPOINT marca un punto de recuperación parcial. El modo autocommit confirma automáticamente instrucciones individuales, salvo que exista una transacción explícita o una configuración diferente.</mark>
 
 ```sql
 UPDATE matricula SET nota = 9
@@ -1166,11 +1166,11 @@ SELECT COUNT(*) FROM matricula;
 COMMIT;
 ```
 
-La consulta devuelve 4 en el estado inicial. SET TRANSACTION establece características de la transacción actual, como aislamiento o modo de acceso READ ONLY o READ WRITE. Debe configurarse antes de las consultas cuando lo exijan las reglas del gestor. En Oracle no se inicia una transacción con BEGIN: BEGIN abre un bloque PL/SQL. SET TRANSACTION debe ser la primera instrucción de la transacción; también se puede utilizar SET TRANSACTION ISOLATION LEVEL SERIALIZABLE. Oracle no dispone de RELEASE SAVEPOINT como instrucción SQL. PostgreSQL admite BEGIN, START TRANSACTION y RELEASE SAVEPOINT; esta última elimina el punto indicado y los posteriores sin revertir los cambios.
+La consulta devuelve 4 en el estado inicial. SET TRANSACTION establece características de la transacción actual, como aislamiento o modo de acceso READ ONLY o READ WRITE. <mark>Debe configurarse antes de las consultas cuando lo exijan las reglas del gestor. En Oracle no se inicia una transacción con BEGIN: BEGIN abre un bloque PL/SQL.</mark> SET TRANSACTION debe ser la primera instrucción de la transacción; también se puede utilizar SET TRANSACTION ISOLATION LEVEL SERIALIZABLE. Oracle no dispone de RELEASE SAVEPOINT como instrucción SQL. PostgreSQL admite BEGIN, START TRANSACTION y RELEASE SAVEPOINT; esta última elimina el punto indicado y los posteriores sin revertir los cambios.
 
 ### 7.5. Concurrencia y niveles de aislamiento
 
-La lectura sucia, la lectura no repetible, la lectura fantasma, la actualización perdida y las anomalías de serialización son fenómenos de concurrencia. Las garantías concretas dependen del motor y de su configuración.
+<mark>La lectura sucia, la lectura no repetible, la lectura fantasma, la actualización perdida y las anomalías de serialización son fenómenos de concurrencia. Las garantías concretas dependen del motor y de su configuración.</mark>
 
 Oracle 19c ofrece READ COMMITTED (predeterminado) y SERIALIZABLE, además de transacciones READ ONLY. Utiliza consistencia de lectura por sentencia en READ COMMITTED y por transacción en SERIALIZABLE; un conflicto de actualización puede causar ORA-08177 y requerir reintento. No ofrece READ UNCOMMITTED ni REPEATABLE READ como niveles seleccionables. En PostgreSQL, READ UNCOMMITTED se comporta como READ COMMITTED y REPEATABLE READ también impide lecturas fantasma, pero puede admitir anomalías de serialización. La ejecución serializable puede abortar una transacción que deberá reintentarse completa.
 
@@ -1198,9 +1198,9 @@ La lectura no repetible se refiere a cambios sobre filas ya observadas; la lectu
 
 ### 7.6. Transacciones locales y distribuidas
 
-Transacción local: un recurso transaccional. <u>Transacción distribuida</u>: varios recursos coordinados para confirmar o revertir conjuntamente.
+<mark>Transacción local: un recurso transaccional. <u>Transacción distribuida</u>: varios recursos coordinados para confirmar o revertir conjuntamente.</mark>
 
-El protocolo de confirmación en dos fases (2PC, Two-Phase Commit) utiliza un coordinador:
+<mark>El protocolo de confirmación en dos fases (2PC, Two-Phase Commit) utiliza un coordinador:</mark>
 
 **Protocolo de confirmación en dos fases (2PC)**
 
@@ -1252,7 +1252,7 @@ Oracle coordina transacciones distribuidas, por ejemplo mediante enlaces de base
 
 ### 7.7. Registro de transacciones y operaciones masivas
 
-Registro de transacciones: recuperación y durabilidad. Oracle: redo para recuperar cambios; undo para revertirlos y mantener consistencia de lectura. PostgreSQL: WAL (Write-Ahead Logging). Agotar espacio puede impedir nuevas operaciones, según el gestor y su configuración.
+<mark>Registro de transacciones: recuperación y durabilidad. Oracle: redo para recuperar cambios; undo para revertirlos y mantener consistencia de lectura. PostgreSQL: WAL (Write-Ahead Logging). Agotar espacio puede impedir nuevas operaciones, según el gestor y su configuración.</mark>
 
 Procesar por lotes reduce el tamaño de las transacciones y la duración de bloqueos. Confirmar cada lote permite resultados parciales: se pierde atomicidad global y se necesitan criterios estables de reanudación. LIMIT, TOP y ROWID tienen sintaxis y disponibilidad propias de cada motor.
 
@@ -1260,7 +1260,7 @@ Procesar por lotes reduce el tamaño de las transacciones y la duración de bloq
 
 ### 8.1. Vistas
 
-Una <u>vista</u> es una consulta almacenada que se utiliza como fuente de datos. Una vista ordinaria no guarda normalmente una copia independiente del resultado.
+<mark>Una <u>vista</u> es una consulta almacenada que se utiliza como fuente de datos. Una vista ordinaria no guarda normalmente una copia independiente del resultado.</mark>
 
 ```sql
 CREATE VIEW v_matriculas AS
@@ -1281,7 +1281,7 @@ Una vista materializada conserva resultados físicamente y requiere actualizaci�
 
 ### 8.2. Índices y optimización en Oracle
 
-Un índice puede reducir el coste de acceso a los datos. Oracle utiliza habitualmente índices B-tree, adecuados para igualdad y rangos. También dispone de índices bitmap (útiles en ciertos entornos analíticos, no apropiados para toda carga concurrente), índices basados en funciones e índices compuestos.
+<mark>Un índice puede reducir el coste de acceso a los datos. Oracle utiliza habitualmente índices B-tree, adecuados para igualdad y rangos. También dispone de índices bitmap (útiles en ciertos entornos analíticos, no apropiados para toda carga concurrente), índices basados en funciones e índices compuestos.</mark>
 
 ```sql
 CREATE INDEX idx_matricula_curso ON matricula (id_curso);
@@ -1302,7 +1302,7 @@ En PostgreSQL, `EXPLAIN` muestra el plan estimado. `EXPLAIN (FORMAT JSON)` devue
 
 ### 8.3. Privilegios y roles en Oracle
 
-Se distinguen privilegios de sistema (por ejemplo CREATE SESSION, CREATE TABLE, CREATE PROCEDURE) y privilegios sobre objetos (SELECT, INSERT, UPDATE, DELETE, REFERENCES, EXECUTE). Los roles agrupan privilegios. GRANT concede y REVOKE retira; debe aplicarse mínimo privilegio. En Transact-SQL, `DENY` deniega explícitamente un permiso y, como regla general, prevalece sobre una concesión obtenida por pertenencia a roles; existen excepciones documentadas, como determinados permisos de columna y propietarios de objetos.
+<mark>Se distinguen privilegios de sistema (por ejemplo CREATE SESSION, CREATE TABLE, CREATE PROCEDURE) y privilegios sobre objetos (SELECT, INSERT, UPDATE, DELETE, REFERENCES, EXECUTE). Los roles agrupan privilegios. GRANT concede y REVOKE retira; debe aplicarse mínimo privilegio. En Transact-SQL, `DENY` deniega explícitamente un permiso y, como regla general, prevalece sobre una concesión obtenida por pertenencia a roles; existen excepciones documentadas, como determinados permisos de columna y propietarios de objetos.</mark>
 
 En Oracle Database, `CREATE USER nombre IDENTIFIED BY contraseña` crea una cuenta autenticada mediante contraseña. En una base de datos conectable (PDB), un administrador autorizado puede crear un usuario local y concederle separadamente el privilegio de conexión `CREATE SESSION`. El identificador `contraseña` representa una credencial individual segura que debe sustituirse antes de ejecutar la sentencia; la creación de la cuenta no otorga automáticamente el permiso de iniciar sesión.
 
@@ -1328,7 +1328,7 @@ WITH GRANT OPTION permite delegar privilegios de objeto a usuarios cuando proced
 
 ### 8.4. SQL estático, dinámico y parametrizado
 
-SQL estático tiene estructura conocida previamente. SQL dinámico construye o selecciona instrucciones durante la ejecución. Los parámetros separan valores de código y ayudan a impedir inyección SQL.
+<mark>SQL estático tiene estructura conocida previamente. SQL dinámico construye o selecciona instrucciones durante la ejecución. Los parámetros separan valores de código y ayudan a impedir inyección SQL.</mark>
 
 **Variable de enlace en un cliente Oracle compatible con SQL*Plus**
 
@@ -1347,7 +1347,7 @@ VARIABLE y EXEC son órdenes del cliente; :p_id es una variable de enlace. Devue
 
 ### 9.1. Concepto, finalidad y diferencias
 
-Una <u>rutina almacenada</u> es un objeto de base de datos que contiene lógica reutilizable ejecutada en el servidor. Los procedimientos y las funciones pueden recibir parámetros, consultar datos y realizar operaciones permitidas por su dialecto.
+<mark>Una <u>rutina almacenada</u> es un objeto de base de datos que contiene lógica reutilizable ejecutada en el servidor. Los procedimientos y las funciones pueden recibir parámetros, consultar datos y realizar operaciones permitidas por su dialecto.</mark>
 
 | Elemento | Procedimiento | Función |
 | --- | --- | --- |
@@ -1360,11 +1360,11 @@ No es correcto afirmar que una función nunca puede modificar datos en ningún S
 
 ### 9.2. Fundamentos de PL/SQL
 
-PL/SQL (Procedural Language/SQL) es la extensión procedimental de Oracle. Integra SQL con variables, estructuras de control, excepciones y subprogramas. SQL/PSM define un modelo normalizado de módulos almacenados, pero PL/SQL tiene su propia sintaxis.
+<mark>PL/SQL (Procedural Language/SQL) es la extensión procedimental de Oracle. Integra SQL con variables, estructuras de control, excepciones y subprogramas. SQL/PSM define un modelo normalizado de módulos almacenados, pero PL/SQL tiene su propia sintaxis.</mark>
 
 #### 9.2.1. Bloques, declaraciones y asignaciones
 
-Un bloque anónimo se ejecuta sin crear una rutina almacenada. DECLARE introduce las declaraciones opcionales, BEGIN inicia la parte ejecutable, EXCEPTION permite tratar errores y END cierra el bloque. En una rutina con AS o IS las declaraciones se sitúan después de esa palabra, sin DECLARE adicional. El punto y coma de END; cierra el bloque; la barra aislada ordena al cliente ejecutar el bloque almacenado en su búfer.
+<mark>Un bloque anónimo se ejecuta sin crear una rutina almacenada. DECLARE introduce las declaraciones opcionales, BEGIN inicia la parte ejecutable, EXCEPTION permite tratar errores y END cierra el bloque.</mark> En una rutina con AS o IS las declaraciones se sitúan después de esa palabra, sin DECLARE adicional. El punto y coma de END; cierra el bloque; la barra aislada ordena al cliente ejecutar el bloque almacenado en su búfer.
 
 ```sql
 SET SERVEROUTPUT ON
@@ -1384,9 +1384,9 @@ END;
 /
 ```
 
-La salida es Ana y 9. %TYPE adopta el tipo de una columna o variable; %ROWTYPE define un registro con los campos de una fila o cursor. No heredan necesariamente todas las restricciones de la columna, como NOT NULL. La asignación usa := y la comparación de igualdad usa =. SET SERVEROUTPUT ON habilita la visualización en clientes compatibles; DBMS_OUTPUT no es una instrucción SQL ni una salida de consulta.
+<mark>La salida es Ana y 9. %TYPE adopta el tipo de una columna o variable; %ROWTYPE define un registro con los campos de una fila o cursor.</mark> No heredan necesariamente todas las restricciones de la columna, como NOT NULL. La asignación usa := y la comparación de igualdad usa =. SET SERVEROUTPUT ON habilita la visualización en clientes compatibles; DBMS_OUTPUT no es una instrucción SQL ni una salida de consulta.
 
-Los parámetros y variables pueden declararse con NUMBER, VARCHAR2, DATE, BOOLEAN y PLS_INTEGER, entre otros. CONSTANT impide reasignar el valor. En Oracle 19c, BOOLEAN es propio de PL/SQL y no puede utilizarse directamente como tipo de columna SQL.
+<mark>Los parámetros y variables pueden declararse con NUMBER, VARCHAR2, DATE, BOOLEAN y PLS_INTEGER, entre otros. CONSTANT impide reasignar el valor. En Oracle 19c, BOOLEAN es propio de PL/SQL y no puede utilizarse directamente como tipo de columna SQL.</mark>
 
 #### 9.2.2. Condicionales y bucles
 
@@ -1423,11 +1423,11 @@ La suma vale 10 y se muestra Umbral alcanzado. La variable de un FOR numérico e
 
 | Modo Oracle | Función |
 | --- | --- |
-| IN | Entrada; modo predeterminado. |
-| OUT | Devuelve información al llamador. |
-| IN OUT | Recibe un valor y permite devolverlo modificado. |
+| <mark>IN</mark> | <mark>Entrada; modo predeterminado.</mark> |
+| <mark>OUT</mark> | <mark>Devuelve información al llamador.</mark> |
+| <mark>IN OUT</mark> | <mark>Recibe un valor y permite devolverlo modificado.</mark> |
 
-Los argumentos OUT e IN OUT requieren variables adecuadas en la llamada. NOCOPY es una sugerencia al compilador para evitar ciertas copias de parámetros OUT e IN OUT; puede tener efectos observables si se produce una excepción. No equivale a garantizar paso por referencia en todos los casos. Los parámetros pueden asociarse por posición o por nombre mediante =>.
+<mark>Los argumentos OUT e IN OUT requieren variables adecuadas en la llamada. NOCOPY es una sugerencia al compilador para evitar ciertas copias de parámetros OUT e IN OUT; puede tener efectos observables si se produce una excepción.</mark> No equivale a garantizar paso por referencia en todos los casos. Los parámetros pueden asociarse por posición o por nombre mediante =>.
 
 #### 9.2.4. SQL dinámico nativo en PL/SQL
 
@@ -1448,7 +1448,7 @@ Con la salida del cliente habilitada se muestra Ana. EXECUTE IMMEDIATE ejecuta S
 
 ### 9.3. Procedimientos almacenados en Oracle
 
-Se define una operación que valida la nota y comprueba la existencia de la matrícula. CREATE OR REPLACE permite sustituir la definición de una rutina existente.
+<mark>Se define una operación que valida la nota y comprueba la existencia de la matrícula. CREATE OR REPLACE permite sustituir la definición de una rutina existente.</mark>
 
 ```sql
 CREATE OR REPLACE PROCEDURE cambiar_nota(
@@ -1545,13 +1545,13 @@ ORDER BY id_alumno;
 | A3 | 6 |
 | A4 | NULL |
 
-En PL/SQL una función declara RETURN seguido del tipo y devuelve el resultado mediante RETURN expresión. Un procedimiento no declara ese tipo de retorno, aunque puede proporcionar datos por parámetros OUT. Una función llamada desde una consulta debe cumplir las restricciones de Oracle sobre efectos secundarios; no debe confirmar la transacción del llamador. DETERMINISTIC es una declaración que exige resultados iguales para iguales argumentos; no debe aplicarse a media_alumno, que depende del estado de la tabla.
+<mark>En PL/SQL una función declara RETURN seguido del tipo y devuelve el resultado mediante RETURN expresión. Un procedimiento no declara ese tipo de retorno, aunque puede proporcionar datos por parámetros OUT.</mark> Una función llamada desde una consulta debe cumplir las restricciones de Oracle sobre efectos secundarios; no debe confirmar la transacción del llamador. DETERMINISTIC es una declaración que exige resultados iguales para iguales argumentos; no debe aplicarse a media_alumno, que depende del estado de la tabla.
 
 ### 9.5. Cursores y excepciones en PL/SQL
 
 #### 9.5.1. Cursores implícitos y SELECT INTO
 
-Oracle gestiona un cursor implícito al ejecutar instrucciones SQL directamente desde PL/SQL. SELECT INTO escalar, sin BULK COLLECT, espera exactamente una fila; si no existe, produce NO_DATA_FOUND, y si hay más de una, TOO_MANY_ROWS. Una consulta agregada sin GROUP BY normalmente devuelve una fila aunque no haya datos coincidentes.
+<mark>Oracle gestiona un cursor implícito al ejecutar instrucciones SQL directamente desde PL/SQL. SELECT INTO escalar, sin BULK COLLECT, espera exactamente una fila; si no existe, produce NO_DATA_FOUND, y si hay más de una, TOO_MANY_ROWS.</mark> Una consulta agregada sin GROUP BY normalmente devuelve una fila aunque no haya datos coincidentes.
 
 | Atributo | Significado |
 | --- | --- |
@@ -1560,11 +1560,11 @@ Oracle gestiona un cursor implícito al ejecutar instrucciones SQL directamente 
 | SQL%ROWCOUNT | Número de filas afectadas o recuperadas. |
 | SQL%ISOPEN | Siempre FALSE para el cursor SQL implícito. |
 
-Deben consultarse los atributos antes de que otra instrucción SQL cambie su valor. SELECT INTO con cero o varias filas se trata mediante excepciones, no comprobando posteriormente SQL%NOTFOUND.
+<mark>Deben consultarse los atributos antes de que otra instrucción SQL cambie su valor. SELECT INTO con cero o varias filas se trata mediante excepciones, no comprobando posteriormente SQL%NOTFOUND.</mark>
 
 #### 9.5.2. Cursores explícitos
 
-Un cursor explícito permite recorrer el resultado de una consulta fila a fila. CURSOR declara la consulta; OPEN abre el cursor y prepara el conjunto de resultados; FETCH recupera la fila siguiente en variables y CLOSE libera los recursos. En PL/SQL, un bucle FOR sobre un cursor puede gestionar automáticamente la apertura, la recuperación de filas y el cierre.
+<mark>Un cursor explícito permite recorrer el resultado de una consulta fila a fila. CURSOR declara la consulta; OPEN abre el cursor y prepara el conjunto de resultados; FETCH recupera la fila siguiente en variables y CLOSE libera los recursos. En PL/SQL, un bucle FOR sobre un cursor puede gestionar automáticamente la apertura, la recuperación de filas y el cierre.</mark>
 
 **Ciclo de vida de un cursor**
 
@@ -1631,12 +1631,12 @@ Se muestran A1 C1, A1 C2, A2 C1 y A3 C2. La comprobación de %NOTFOUND debe efec
 
 | Atributo de cursor explícito | Significado |
 | --- | --- |
-| cur_notas%ISOPEN | Indica si está abierto. |
-| cur_notas%FOUND | El último FETCH recuperó una fila. |
-| cur_notas%NOTFOUND | El último FETCH no recuperó una fila. |
-| cur_notas%ROWCOUNT | Número de filas recuperadas hasta el momento. |
+| <mark>cur_notas%ISOPEN</mark> | <mark>Indica si está abierto.</mark> |
+| <mark>cur_notas%FOUND</mark> | <mark>El último FETCH recuperó una fila.</mark> |
+| <mark>cur_notas%NOTFOUND</mark> | <mark>El último FETCH no recuperó una fila.</mark> |
+| <mark>cur_notas%ROWCOUNT</mark> | <mark>Número de filas recuperadas hasta el momento.</mark> |
 
-Antes del primer FETCH, %FOUND y %NOTFOUND son NULL y %ROWCOUNT vale cero en un cursor abierto. Tras cerrarlo, solo %ISOPEN puede consultarse sin provocar INVALID_CURSOR.
+<mark>Antes del primer FETCH, %FOUND y %NOTFOUND son NULL y %ROWCOUNT vale cero en un cursor abierto. Tras cerrarlo, solo %ISOPEN puede consultarse sin provocar INVALID_CURSOR.</mark>
 
 #### 9.5.3. Cursor FOR LOOP y cursores parametrizados
 
@@ -1655,7 +1655,7 @@ END;
 /
 ```
 
-Muestra A1: 8 y A2: 9. El FOR abre, recupera y cierra automáticamente el cursor; el registro fila se declara implícitamente. También puede recorrerse directamente una consulta con FOR fila IN (SELECT ...). SYS_REFCURSOR es un tipo flexible de variable cursor. BULK COLLECT recupera varias filas en colecciones; FORALL ejecuta DML por lotes. FETCH ... BULK COLLECT INTO ... LIMIT n limita las filas recuperadas en cada lote. JDBC ResultSet y ADO.NET DataReader recorren resultados sin garantizar un cursor de servidor.
+Muestra A1: 8 y A2: 9. El FOR abre, recupera y cierra automáticamente el cursor; el registro fila se declara implícitamente. También puede recorrerse directamente una consulta con FOR fila IN (SELECT ...). SYS_REFCURSOR es un tipo flexible de variable cursor. <mark>BULK COLLECT recupera varias filas en colecciones; FORALL ejecuta DML por lotes. FETCH ... BULK COLLECT INTO ...</mark> LIMIT n limita las filas recuperadas en cada lote. JDBC ResultSet y ADO.NET DataReader recorren resultados sin garantizar un cursor de servidor.
 
 #### 9.5.4. Excepciones
 
@@ -1681,18 +1681,18 @@ Se muestra Alumno inexistente. Los manejadores de excepciones transfieren el con
 
 | Excepción predefinida | Causa |
 | --- | --- |
-| NO_DATA_FOUND | SELECT INTO sin filas, entre otros casos. |
-| TOO_MANY_ROWS | SELECT INTO de una fila obtiene varias. |
-| DUP_VAL_ON_INDEX | Infracción de unicidad. |
-| ZERO_DIVIDE | División por cero. |
-| VALUE_ERROR | Error de conversión, tamaño u otro valor PL/SQL. |
-| INVALID_CURSOR | Operación no válida sobre un cursor. |
+| <mark>NO_DATA_FOUND</mark> | <mark>SELECT INTO sin filas, entre otros casos.</mark> |
+| <mark>TOO_MANY_ROWS</mark> | <mark>SELECT INTO de una fila obtiene varias.</mark> |
+| <mark>DUP_VAL_ON_INDEX</mark> | <mark>Infracción de unicidad.</mark> |
+| <mark>ZERO_DIVIDE</mark> | <mark>División por cero.</mark> |
+| <mark>VALUE_ERROR</mark> | <mark>Error de conversión, tamaño u otro valor PL/SQL.</mark> |
+| <mark>INVALID_CURSOR</mark> | <mark>Operación no válida sobre un cursor.</mark> |
 
-Se pueden declarar excepciones propias y lanzarlas mediante RAISE. PRAGMA EXCEPTION_INIT asocia una excepción declarada con un código Oracle. SQLCODE y SQLERRM proporcionan información del error dentro del manejador. WHEN OTHERS captura las restantes excepciones; no debe ocultar fallos sin tratarlos. RAISE sin argumento dentro del manejador vuelve a propagar el error. Un error no implica necesariamente la reversión de todos los cambios previos del llamador: la atomicidad de la sentencia y el control de transacciones deben distinguirse.
+<mark>Se pueden declarar excepciones propias y lanzarlas mediante RAISE. PRAGMA EXCEPTION_INIT asocia una excepción declarada con un código Oracle.</mark> SQLCODE y SQLERRM proporcionan información del error dentro del manejador. WHEN OTHERS captura las restantes excepciones; no debe ocultar fallos sin tratarlos. RAISE sin argumento dentro del manejador vuelve a propagar el error. Un error no implica necesariamente la reversión de todos los cambios previos del llamador: la atomicidad de la sentencia y el control de transacciones deben distinguirse.
 
 ### 9.6. Paquetes PL/SQL
 
-Un paquete agrupa subprogramas, tipos, constantes y otros elementos relacionados. PACKAGE declara la interfaz pública; PACKAGE BODY contiene las implementaciones y puede definir elementos privados. Se accede mediante nombre_paquete.nombre_subprograma.
+<mark>Un paquete agrupa subprogramas, tipos, constantes y otros elementos relacionados. PACKAGE declara la interfaz pública; PACKAGE BODY contiene las implementaciones y puede definir elementos privados. Se accede mediante nombre_paquete.nombre_subprograma.</mark>
 
 ```sql
 CREATE OR REPLACE PACKAGE pkg_formacion AS
@@ -1753,7 +1753,7 @@ DELIMITER ;
 CALL cambiar_nota_mysql('A1', 'C1', 9);
 ```
 
-DELIMITER es una orden del cliente mysql, no una sentencia del servidor. El procedimiento valida la nota, pero no comprueba si existe la matrícula; requiere el esquema equivalente en MySQL.
+<mark>DELIMITER es una orden del cliente mysql, no una sentencia del servidor. El procedimiento valida la nota, pero no comprueba si existe la matrícula; requiere el esquema equivalente en MySQL.</mark>
 
 **SQL Server: T-SQL**
 
@@ -1801,8 +1801,8 @@ CALL cambiar_nota_pg('A1', 'C1', 9);
 
 | Motor | Parámetros de entrada/salida | Filas afectadas y errores |
 | --- | --- | --- |
-| Oracle | IN OUT | SQL%ROWCOUNT; RAISE_APPLICATION_ERROR. |
-| PostgreSQL | INOUT | FOUND indica si se afectaron filas; RAISE EXCEPTION. |
+| <mark>Oracle</mark> | <mark>IN OUT</mark> | <mark>SQL%ROWCOUNT; RAISE_APPLICATION_ERROR.</mark> |
+| <mark>PostgreSQL</mark> | <mark>INOUT</mark> | <mark>FOUND indica si se afectaron filas; RAISE EXCEPTION.</mark> |
 | MySQL | INOUT | ROW_COUNT(); SIGNAL y manejadores. |
 | SQL Server | @parámetro OUTPUT | @@ROWCOUNT; THROW y TRY...CATCH. |
 
@@ -1810,7 +1810,7 @@ Cada rutina requiere el esquema de su motor. Las variantes no comprueban la ause
 
 ### 9.8. Seguridad, rendimiento y mantenimiento
 
-Las rutinas pueden reducir viajes entre aplicación y base de datos, centralizar lógica y limitar el acceso directo a las tablas. No garantizan automáticamente mayor rendimiento: influyen el plan de ejecución, los datos y la cantidad de operaciones. También introducen dependencia del dialecto y pueden dificultar pruebas, versionado y depuración.
+<mark>Las rutinas pueden reducir viajes entre aplicación y base de datos, centralizar lógica y limitar el acceso directo a las tablas.</mark> No garantizan automáticamente mayor rendimiento: influyen el plan de ejecución, los datos y la cantidad de operaciones. También introducen dependencia del dialecto y pueden dificultar pruebas, versionado y depuración.
 
 Debe distinguirse la ejecución con permisos del invocador y con permisos del definidor. Oracle utiliza AUTHID DEFINER (predeterminado) o AUTHID CURRENT_USER. PostgreSQL y MySQL ofrecen mecanismos equivalentes con sintaxis propia, como SECURITY DEFINER o SQL SECURITY DEFINER. Una rutina privilegiada debe validar sus entradas, controlar la resolución de objetos y conceder EXECUTE únicamente a los roles autorizados. No se debe utilizar para eludir controles de integridad.
 
@@ -1818,7 +1818,7 @@ Debe distinguirse la ejecución con permisos del invocador y con permisos del de
 
 ### 10.1. Concepto y mecanismo evento-condición-acción
 
-Un <u>disparador</u> (trigger) es un objeto que ejecuta automáticamente una acción al producirse un evento definido. No requiere una llamada explícita desde la aplicación. Se utiliza para auditoría, validaciones especiales y mantenimiento de datos derivados cuando una restricción declarativa no es suficiente.
+<mark>Un <u>disparador</u> (trigger) es un objeto que ejecuta automáticamente una acción al producirse un evento definido. No requiere una llamada explícita desde la aplicación. Se utiliza para auditoría, validaciones especiales y mantenimiento de datos derivados cuando una restricción declarativa no es suficiente.</mark>
 
 **Modelo evento-condición-acción**
 
@@ -1867,7 +1867,7 @@ flowchart TD
 
 ### 10.2. BEFORE, AFTER e INSTEAD OF
 
-BEFORE se ejecuta antes de realizar el cambio de la fila o instrucción según el tipo de disparador. Puede validar o ajustar valores en los motores que lo permiten. AFTER se activa después del cambio correspondiente; no significa después del COMMIT. INSTEAD OF ejecuta una acción en lugar de la operación original, especialmente en vistas.
+<mark>BEFORE se ejecuta antes de realizar el cambio de la fila o instrucción según el tipo de disparador.</mark> Puede validar o ajustar valores en los motores que lo permiten. AFTER se activa después del cambio correspondiente; no significa después del COMMIT. <mark>INSTEAD OF ejecuta una acción en lugar de la operación original, especialmente en vistas.</mark>
 
 **Momento de ejecución de los disparadores DML**
 
@@ -1910,7 +1910,7 @@ El esquema simplifica un DML ordinario con disparadores BEFORE y AFTER. El orden
 
 ### 10.3. Nivel de fila y nivel de instrucción
 
-Si una instrucción UPDATE modifica 100 filas, un disparador por fila se activa normalmente 100 veces; uno por instrucción, una vez aunque no se modifique ninguna fila. En Oracle, FOR EACH ROW indica nivel de fila; si se omite, el disparador DML ordinario es de instrucción. Oracle no utiliza la cláusula FOR EACH STATEMENT.
+<mark>Si una instrucción UPDATE modifica 100 filas, un disparador por fila se activa normalmente 100 veces; uno por instrucción, una vez aunque no se modifique ninguna fila.</mark> En Oracle, FOR EACH ROW indica nivel de fila; si se omite, el disparador DML ordinario es de instrucción. Oracle no utiliza la cláusula FOR EACH STATEMENT.
 
 | Evento por fila | OLD (anterior) | NEW (nuevo) |
 | --- | --- | --- |
@@ -1922,7 +1922,7 @@ PostgreSQL y MySQL utilizan OLD y NEW en disparadores por fila. Oracle utiliza :
 
 ### 10.4. Auditoría de notas en Oracle
 
-Se registra cada modificación efectiva de una nota. El historial no referencia mediante FK a la matrícula, para poder conservarlo si esta se elimina.
+<mark>Se registra cada modificación efectiva de una nota. El historial no referencia mediante FK a la matrícula, para poder conservarlo si esta se elimina.</mark>
 
 ```sql
 CREATE TABLE historial_nota (
@@ -1965,7 +1965,7 @@ ROLLBACK;
 
 Se obtiene A1, C1, 8, 9 si el historial estaba vacío. ROLLBACK revierte tanto el cambio como su historial; la identidad puede dejar huecos. AFTER no significa después del COMMIT.
 
-En Oracle se omiten los dos puntos en OLD y NEW dentro de WHEN, pero se utilizan :OLD y :NEW dentro del cuerpo PL/SQL. El predicado <> es suficiente porque nota es NOT NULL. En columnas anulables se deben comprobar también las transiciones entre NULL y valores no nulos. INSERTING, UPDATING y DELETING permiten distinguir el evento dentro de un disparador que responde a varios tipos de DML. UPDATE OF indica las columnas incluidas en la instrucción, no que sus valores necesariamente cambien.
+<mark>En Oracle se omiten los dos puntos en OLD y NEW dentro de WHEN, pero se utilizan :OLD y :NEW dentro del cuerpo PL/SQL.</mark> El predicado <> es suficiente porque nota es NOT NULL. En columnas anulables se deben comprobar también las transiciones entre NULL y valores no nulos. INSERTING, UPDATING y DELETING permiten distinguir el evento dentro de un disparador que responde a varios tipos de DML. UPDATE OF indica las columnas incluidas en la instrucción, no que sus valores necesariamente cambien.
 
 ### 10.5. Disparadores BEFORE e INSTEAD OF
 
@@ -1990,7 +1990,7 @@ SELECT texto FROM etiqueta WHERE id = 1;
 COMMIT;
 ```
 
-Resultado: Formación. BEFORE por fila permite asignar a :NEW en inserciones y actualizaciones. AFTER no permite cambiar :NEW. Si el texto solo contiene espacios, TRIM produce una cadena vacía que Oracle trata como NULL y NOT NULL rechaza. No se usa CHECK (texto <> '') porque en Oracle la comparación con cadena vacía se transforma en una comparación con NULL.
+<mark>Resultado: Formación. BEFORE por fila permite asignar a :NEW en inserciones y actualizaciones. AFTER no permite cambiar :NEW. Si el texto solo contiene espacios, TRIM produce una cadena vacía que Oracle trata como NULL y NOT NULL rechaza.</mark> No se usa CHECK (texto <> '') porque en Oracle la comparación con cadena vacía se transforma en una comparación con NULL.
 
 #### 10.5.2. INSTEAD OF sobre una vista
 
@@ -2019,13 +2019,13 @@ La consulta devuelve REDES. El disparador inserta en la tabla base en lugar de e
 
 | Característica | PostgreSQL | MySQL 8.4 | Oracle | SQL Server |
 | --- | --- | --- | --- | --- |
-| BEFORE / AFTER DML | Sí | Sí | Sí | AFTER, no BEFORE DML |
+| <mark>BEFORE / AFTER DML</mark> | <mark>Sí</mark> | <mark>Sí</mark> | <mark>Sí</mark> | <mark>AFTER, no BEFORE DML</mark> |
 | INSTEAD OF | Vistas, por fila | No | Vistas según tipo | Tablas y vistas según restricciones |
 | Granularidad DML | Fila e instrucción | Fila | Fila e instrucción | Instrucción |
-| Valores de cambio | OLD, NEW | OLD, NEW | :OLD, :NEW | deleted, inserted |
+| <mark>Valores de cambio</mark> | <mark>OLD, NEW</mark> | <mark>OLD, NEW</mark> | <mark>:OLD, :NEW</mark> | <mark>deleted, inserted</mark> |
 | DDL | Event triggers específicos | No como trigger DML | Disparadores de sistema/DDL | DDL triggers |
 
-En SQL Server, una actualización masiva debe tratar las tablas inserted y deleted como conjuntos. Supuesto: identificadores de matrícula inmutables y tabla histórica en SQL Server con las columnas indicadas y un valor predeterminado para la fecha.
+<mark>En SQL Server, una actualización masiva debe tratar las tablas inserted y deleted como conjuntos. Supuesto: identificadores de matrícula inmutables y tabla histórica en SQL Server con las columnas indicadas y un valor predeterminado para la fecha.</mark>
 
 ```sql
 CREATE TRIGGER dbo.trg_historial
@@ -2051,11 +2051,11 @@ La consulta registra todas las filas con cambios. La nota es NOT NULL en el mode
 
 ### 10.7. Riesgos y criterios de uso
 
-Los disparadores no se invocan mediante CALL con parámetros IN y OUT como procedimientos ordinarios: reciben el contexto del evento. PostgreSQL permite argumentos de configuración en CREATE TRIGGER, consultables mediante TG_ARGV, aunque la función de disparador se declara sin parámetros formales. No se debe iniciar, confirmar ni revertir independientemente la transacción ordinaria del cambio desde su cuerpo. Existen particularidades de los motores, como las transacciones autónomas de Oracle, que no constituyen el comportamiento general de un trigger.
+<mark>Los disparadores no se invocan mediante CALL con parámetros IN y OUT como procedimientos ordinarios: reciben el contexto del evento.</mark> PostgreSQL permite argumentos de configuración en CREATE TRIGGER, consultables mediante TG_ARGV, aunque la función de disparador se declara sin parámetros formales. No se debe iniciar, confirmar ni revertir independientemente la transacción ordinaria del cambio desde su cuerpo. Existen particularidades de los motores, como las transacciones autónomas de Oracle, que no constituyen el comportamiento general de un trigger.
 
 Los disparadores pueden encadenarse o provocar recursión si sus acciones modifican otras tablas con disparadores. Deben evitarse ciclos no controlados y depender de órdenes de ejecución que no estén garantizados. Un fallo en la acción puede impedir la operación original; en motores transaccionales las modificaciones se confirman o revierten conjuntamente según sus reglas.
 
-En Oracle, un disparador DML simple por fila no puede normalmente consultar ni modificar la tabla que está siendo modificada (tabla mutante, error ORA-04091). Un disparador compuesto (COMPOUND TRIGGER) puede compartir estado entre BEFORE STATEMENT, BEFORE EACH ROW, AFTER EACH ROW y AFTER STATEMENT, y diferir determinadas operaciones hasta terminar la instrucción. No es una solución automática para todos los problemas de concurrencia. PRAGMA AUTONOMOUS_TRANSACTION crea una transacción independiente, cuyo COMMIT no se revierte con el cambio original; no debe utilizarse para auditorías que requieran atomicidad conjunta.
+En Oracle, un disparador DML simple por fila no puede normalmente consultar ni modificar la tabla que está siendo modificada (tabla mutante, error ORA-04091). <mark>Un disparador compuesto (COMPOUND TRIGGER) puede compartir estado entre BEFORE STATEMENT, BEFORE EACH ROW, AFTER EACH ROW y AFTER STATEMENT, y diferir determinadas operaciones hasta terminar la instrucción.</mark> No es una solución automática para todos los problemas de concurrencia. PRAGMA AUTONOMOUS_TRANSACTION crea una transacción independiente, cuyo COMMIT no se revierte con el cambio original; no debe utilizarse para auditorías que requieran atomicidad conjunta.
 
 Las restricciones declarativas PRIMARY KEY, FOREIGN KEY, UNIQUE y CHECK son preferibles cuando expresan directamente la regla. Un disparador que consulta otras filas para impedir una infracción concurrente requiere considerar aislamiento y bloqueo; comprobar una condición no garantiza por sí solo su cumplimiento bajo concurrencia.
 
@@ -2063,7 +2063,7 @@ Las restricciones declarativas PRIMARY KEY, FOREIGN KEY, UNIQUE y CHECK son pref
 
 ### 11.1. Diferencia entre evento, disparador y tarea programada
 
-La palabra evento puede referirse al hecho que activa un disparador, a una operación DDL o del sistema, o a una tarea temporal programada. No debe confundirse una tarea periódica con una reacción inmediata a cambios de filas.
+<mark>La palabra evento puede referirse al hecho que activa un disparador, a una operación DDL o del sistema, o a una tarea temporal programada. No debe confundirse una tarea periódica con una reacción inmediata a cambios de filas.</mark>
 
 | Objeto | Activación | Ejemplo |
 | --- | --- | --- |
@@ -2074,7 +2074,7 @@ La palabra evento puede referirse al hecho que activa un disparador, a una opera
 
 ### 11.2. Oracle DBMS_SCHEDULER
 
-Oracle no emplea CREATE EVENT para programar tareas. El paquete DBMS_SCHEDULER permite definir trabajos (jobs), programas y calendarios. Un trabajo puede ejecutar un bloque PL/SQL o un procedimiento almacenado, entre otros tipos de acción. Se necesita el privilegio CREATE JOB para crear trabajos en el esquema propio.
+<mark>Oracle no emplea CREATE EVENT para programar tareas. El paquete DBMS_SCHEDULER permite definir trabajos (jobs), programas y calendarios.</mark> Un trabajo puede ejecutar un bloque PL/SQL o un procedimiento almacenado, entre otros tipos de acción. Se necesita el privilegio CREATE JOB para crear trabajos en el esquema propio.
 
 **Ejemplo de trabajo diario, inicialmente deshabilitado**
 
@@ -2117,7 +2117,7 @@ USER_SCHEDULER_JOBS consulta trabajos; USER_SCHEDULER_JOB_RUN_DETAILS, su histor
 
 ### 11.3. Disparadores DDL y eventos del sistema en Oracle
 
-Oracle puede activar disparadores asociados a operaciones como CREATE, ALTER o DROP, así como eventos de sistema (LOGON, LOGOFF, STARTUP o SHUTDOWN según alcance y permisos). No son tareas periódicas.
+<mark>Oracle puede activar disparadores asociados a operaciones como CREATE, ALTER o DROP, así como eventos de sistema (LOGON, LOGOFF, STARTUP o SHUTDOWN según alcance y permisos). No son tareas periódicas.</mark>
 
 ```sql
 CREATE TABLE historial_ddl (
@@ -2147,7 +2147,7 @@ Ejemplo independiente en el propio esquema de prácticas, con permisos suficient
 
 ### 11.4. MySQL Event Scheduler
 
-MySQL 8.4 dispone de un planificador interno (Event Scheduler). CREATE EVENT define una tarea ejecutada una vez mediante AT o periódicamente mediante EVERY. No forma parte del SQL portable universal.
+<mark>MySQL 8.4 dispone de un planificador interno (Event Scheduler). CREATE EVENT define una tarea ejecutada una vez mediante AT o periódicamente mediante EVERY. No forma parte del SQL portable universal.</mark>
 
 Ejemplo independiente en MySQL 8.4, sobre una base distinta de la utilizada para Oracle, con una tabla de control que recibe una marca de ejecución cada día:
 
@@ -2183,24 +2183,24 @@ Son operaciones de consulta y mantenimiento de ese evento de práctica. Activar 
 
 | SGBD | Programación temporal | Otros eventos |
 | --- | --- | --- |
-| MySQL | Event Scheduler y CREATE EVENT. | Disparadores DML. |
-| PostgreSQL | Planificador externo o extensión instalada como pg_cron. | CREATE EVENT TRIGGER para eventos específicos del servidor. |
+| <mark>MySQL</mark> | <mark>Event Scheduler y CREATE EVENT.</mark> | <mark>Disparadores DML.</mark> |
+| <mark>PostgreSQL</mark> | <mark>Planificador externo o extensión instalada como pg_cron.</mark> | <mark>CREATE EVENT TRIGGER para eventos específicos del servidor.</mark> |
 | Oracle Database | DBMS_SCHEDULER y trabajos (jobs). | Disparadores DDL y del sistema. |
 | SQL Server | SQL Server Agent, según edición y entorno. | Disparadores DDL y de inicio de sesión. |
 
-PostgreSQL CREATE EVENT TRIGGER no programa una fecha ni una periodicidad. Se vincula a eventos específicos, por ejemplo ddl_command_start o ddl_command_end. Requiere privilegios adecuados; en PostgreSQL la creación de event triggers está reservada a superusuarios.
+<mark>PostgreSQL CREATE EVENT TRIGGER no programa una fecha ni una periodicidad. Se vincula a eventos específicos, por ejemplo ddl_command_start o ddl_command_end. Requiere privilegios adecuados; en PostgreSQL la creación de event triggers está reservada a superusuarios.</mark>
 
 SQL Server Agent organiza trabajos, pasos y calendarios; su disponibilidad depende de la edición y el entorno. En la base msdb: `sp_add_job` crea un trabajo, `sp_add_jobstep` añade pasos, `sp_add_jobschedule` define su programación y `sp_add_jobserver` asigna la instancia de ejecución.
 
 ### 11.6. Diseño fiable de tareas
 
-Una tarea periódica requiere frecuencia, permisos, control de errores y de ejecuciones solapadas. Idempotencia: repetirla no añade efectos incorrectos; un resumen diario con fecha única evita duplicados al reintentar. Las eliminaciones automáticas requieren criterios de conservación y recuperación.
+<mark>Una tarea periódica requiere frecuencia, permisos, control de errores y de ejecuciones solapadas. Idempotencia: repetirla no añade efectos incorrectos; un resumen diario con fecha única evita duplicados al reintentar. Las eliminaciones automáticas requieren criterios de conservación y recuperación.</mark>
 
 ## 12. Caso práctico integrado de interrogación
 
 ### 12.1. Requisitos y traducción a SQL
 
-Se desea elaborar un informe de centros que incluya todos los centros, incluso los vacíos, el número de alumnos, el número de matrículas y la media de notas de sus matrículas.
+<mark>Se desea elaborar un informe de centros que incluya todos los centros, incluso los vacíos, el número de alumnos, el número de matrículas y la media de notas de sus matrículas.</mark>
 
 ```sql
 SELECT c.id_centro, c.nombre_centro,
@@ -2243,7 +2243,7 @@ ORDER BY id_curso, id_alumno;
 | C1 | A2 | 9 |
 | C2 | A1 | 7 |
 
-Se conserva cualquier empate en la nota máxima. C3 no aparece porque carece de matrículas. Se podría obtener también mediante una subconsulta correlacionada con MAX. ROW_NUMBER con desempate seleccionaría una sola fila por curso, lo que resolvería un requisito distinto.
+<mark>Se conserva cualquier empate en la nota máxima. C3 no aparece porque carece de matrículas. Se podría obtener también mediante una subconsulta correlacionada con MAX. ROW_NUMBER con desempate seleccionaría una sola fila por curso, lo que resolvería un requisito distinto.</mark>
 
 ### 12.3. Comprobaciones de resultados
 
@@ -2258,7 +2258,7 @@ Se conserva cualquier empate en la nota máxima. C3 no aparece porque carece de 
 | Registrar cambios automáticamente | Disparador AFTER UPDATE. |
 | Ejecutar un control periódico | Planificador de tareas. |
 
-El diseño de consultas debe partir de la unidad que representa cada fila del resultado. Una reunión puede multiplicar filas; una agregación puede reducirlas; una función de ventana puede conservarlas. La combinación correcta depende del significado solicitado, no solo de que la instrucción sea sintácticamente válida.
+<mark>El diseño de consultas debe partir de la unidad que representa cada fila del resultado. Una reunión puede multiplicar filas; una agregación puede reducirlas; una función de ventana puede conservarlas. La combinación correcta depende del significado solicitado, no solo de que la instrucción sea sintácticamente válida.</mark>
 
 ## Fuentes normativas y oficiales
 

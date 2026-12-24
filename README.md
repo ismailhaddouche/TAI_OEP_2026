@@ -27,13 +27,13 @@ Las cuatro apps comparten el estilo de cuaderno cuadriculado de los PDF, con con
 
 | Volumen | Contenido | Descarga directa |
 | --- | --- | --- |
-| Apuntes | Temario completo, 34 temas. | [Apuntes-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Apuntes-TAI-2026.pdf) |
+| Apuntes | Temario completo, 34 temas, con resaltado fluorescente de lo esencial. | [Apuntes-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Apuntes-TAI-2026.pdf) |
 | Resúmenes | 34 fichas de dos páginas por tema. | [Resumenes-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Resumenes-TAI-2026.pdf) |
 | Test | 34 tests de 100 preguntas, con claves y 3.400 respuestas explicadas. | [Test-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Test-TAI-2026.pdf) |
 | Supuestos prácticos | 15 casos de 20 preguntas, con claves y 300 respuestas explicadas. | [Supuestos-practicos-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Supuestos-practicos-TAI-2026.pdf) |
 | Flashcards | 3.400 tarjetas, 6.801 páginas incluida la portada. | [Flashcards-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Flashcards-TAI-2026.pdf) |
 
-Los enlaces apuntan a la [última release publicada](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest) y no requieren iniciar sesión. No es necesario clonar el repositorio ni instalar herramientas para descargar los PDF. Los cinco archivos se publican juntos después de superar la exportación y sus controles automáticos.
+Los enlaces apuntan a la [última release publicada](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest) y no requieren iniciar sesión. No es necesario clonar el repositorio ni instalar herramientas para descargar los PDF. Los cinco archivos se publican juntos después de superar la exportación y sus controles automáticos. Si prefieres estudiar sin resaltado, puedes [generar tu propia copia del PDF](#apuntes-con-o-sin-resaltado).
 
 ## Material
 
@@ -136,7 +136,31 @@ Con las dependencias de la [guía de exportación](skills/editar-y-exportar.md#e
 python -m scripts.pdf
 ```
 
-El [lanzador](scripts/pdf/todos.py) genera los cinco PDF en `dist/`. Para generar uno solo, añade `apuntes`, `resumenes`, `tests`, `supuestos` o `flashcards`. Consulta `--help` para conocer las opciones. GitHub Actions ejecuta automáticamente la [exportación](.github/workflows/exportar-pdf.yml) en cada push a `main`; la publicación anterior permanece disponible hasta que finalice correctamente la siguiente.
+El [lanzador](scripts/pdf/todos.py) genera los cinco PDF en `dist/`. Para generar un volumen individual, añade `apuntes`, `resumenes`, `tests`, `supuestos` o `flashcards`.
+
+### Apuntes con o sin resaltado
+
+Los PDF publicados incluyen el resaltado fluorescente en los párrafos y celdas de las tablas que contienen los conceptos esenciales. Esto permite una lectura comprensiva intermedia entre las fichas de resúmenes y el temario completo.
+
+| Resultado | Comando |
+| --- | --- |
+| Solo Apuntes con resaltado (predeterminado) | `python -m scripts.pdf apuntes` |
+| Solo Apuntes sin resaltado | `python -m scripts.pdf apuntes --sin-resaltado` |
+| Los cinco PDF, con Apuntes resaltados | `python -m scripts.pdf todos` |
+| Los cinco PDF, con Apuntes sin resaltado | `python -m scripts.pdf todos --sin-resaltado` |
+
+`--sin-resaltado` elimina únicamente el fondo amarillo, sin cambiar el contenido, las tablas, las imágenes, la negrita ni el color del texto. No afecta a Resúmenes, Test, Supuestos prácticos ni Flashcards.
+
+Para conservar las dos versiones sin sobrescribir una con la otra, usa carpetas de salida independientes:
+
+```bash
+python -m scripts.pdf apuntes --salida dist/con-resaltado
+python -m scripts.pdf apuntes --sin-resaltado --salida dist/sin-resaltado
+```
+
+Otras opciones de exportación: `--sin-cuadricula` elimina la cuadrícula, `--sin-nota-portada` omite el subtítulo de la portada y `--help` muestra todos los parámetros. Se pueden combinar con `--sin-resaltado`.
+
+GitHub Actions ejecuta automáticamente la [exportación](.github/workflows/exportar-pdf.yml) en cada push a `main`, usando el resaltado predeterminado. La publicación anterior permanece disponible hasta que finalice correctamente la siguiente.
 
 ## Validar las fuentes sin generar PDF
 

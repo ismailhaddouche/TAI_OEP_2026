@@ -6,7 +6,7 @@
 
 ### 1.1. Funciones de administración
 
-Una <u>red de área local (LAN, Local Area Network)</u> interconecta dispositivos en un ámbito limitado. Su administración abarca configuración, inventario, disponibilidad, rendimiento y seguridad.
+<mark>Una <u>red de área local (LAN, Local Area Network)</u> interconecta dispositivos en un ámbito limitado. Su administración abarca configuración, inventario, disponibilidad, rendimiento y seguridad.</mark>
 
 El modelo FCAPS, procedente de la gestión de redes OSI, distingue cinco áreas:
 
@@ -22,7 +22,7 @@ La gestión en banda (in-band) utiliza la red de producción. La gestión fuera 
 
 ### 1.2. Organización de la red
 
-Una VLAN delimita un dominio de difusión de capa 2. En la gestión de un switch se asignan las VLAN a los puertos de acceso y se comprueba cuáles admite cada enlace troncal. El [etiquetado IEEE 802.1Q y la VLAN nativa](tema-10.md#71-vlan-ieee-8021q) explican cómo se identifican las tramas en el troncal.
+<mark>Una VLAN delimita un dominio de difusión de capa 2. En la gestión de un switch se asignan las VLAN a los puertos de acceso y se comprueba cuáles admite cada enlace troncal.</mark> El [etiquetado IEEE 802.1Q y la VLAN nativa](tema-10.md#71-vlan-ieee-8021q) explican cómo se identifican las tramas en el troncal.
 
 IPAM (IP Address Management): gestión centralizada de direcciones.
 
@@ -36,13 +36,13 @@ IPAM (IP Address Management): gestión centralizada de direcciones.
 | Servidores DNS | Resolución de nombres. |
 | Sufijo DNS | Complemento de nombres no cualificados según configuración. |
 
-IPv6: SLAAC autoconfigura mediante anuncios de router; DHCPv6 asigna direcciones o parámetros. La puerta de enlace se aprende normalmente mediante anuncios de router.
+<mark>IPv6: SLAAC autoconfigura mediante anuncios de router; DHCPv6 asigna direcciones o parámetros. La puerta de enlace se aprende normalmente mediante anuncios de router.</mark>
 
 ## 2. Servicios de red
 
 ### 2.1. DHCP
 
-DHCP (Dynamic Host Configuration Protocol) proporciona parámetros de red mediante concesiones. En IPv4 utiliza UDP 67 en servidor y UDP 68 en cliente.
+<mark>DHCP (Dynamic Host Configuration Protocol) proporciona parámetros de red mediante concesiones. En IPv4 utiliza UDP 67 en servidor y UDP 68 en cliente.</mark>
 
 **Obtención inicial de una concesión IPv4 (DORA)**
 
@@ -83,13 +83,13 @@ flowchart TD
 
 | Concepto | Función |
 | --- | --- |
-| Ámbito | Conjunto de direcciones y parámetros para una subred. |
-| Exclusión | Dirección o intervalo no asignable dinámicamente. |
-| Reserva | Asignación asociada a una identidad de cliente. |
-| Concesión | Asignación válida durante un tiempo determinado. |
-| Relay | Reenvío de mensajes entre subredes y servidor. En Cisco IOS, `ip helper-address` reenvía determinadas difusiones UDP, incluido DHCP, a un servidor. |
+| <mark>Ámbito</mark> | <mark>Conjunto de direcciones y parámetros para una subred.</mark> |
+| <mark>Exclusión</mark> | <mark>Dirección o intervalo no asignable dinámicamente.</mark> |
+| <mark>Reserva</mark> | <mark>Asignación asociada a una identidad de cliente.</mark> |
+| <mark>Concesión</mark> | <mark>Asignación válida durante un tiempo determinado.</mark> |
+| <mark>Relay</mark> | <mark>Reenvío de mensajes entre subredes y servidor. En Cisco IOS, `ip helper-address` reenvía determinadas difusiones UDP, incluido DHCP, a un servidor.</mark> |
 
-El intercambio DORA de DHCPv4 comienza cuando el cliente busca servidores (DISCOVER), recibe una oferta (OFFER), solicita la configuración elegida (REQUEST) y recibe su confirmación (ACK). T1 marca el inicio de la renovación con el servidor original, normalmente al 50 % de la concesión. T2 marca el inicio de la revinculación con cualquier servidor disponible, normalmente al 87,5 %. DHCPNAK rechaza una solicitud; DHCPDECLINE informa de que la dirección ofrecida parece estar ocupada.
+<mark>El intercambio DORA de DHCPv4 comienza cuando el cliente busca servidores (DISCOVER), recibe una oferta (OFFER), solicita la configuración elegida (REQUEST) y recibe su confirmación (ACK).</mark> T1 marca el inicio de la renovación con el servidor original, normalmente al 50 % de la concesión. T2 marca el inicio de la revinculación con cualquier servidor disponible, normalmente al 87,5 %. DHCPNAK rechaza una solicitud; DHCPDECLINE informa de que la dirección ofrecida parece estar ocupada.
 
 | Opción DHCPv4 | Información |
 | --- | --- |
@@ -103,7 +103,7 @@ DHCPv6 utiliza UDP 546 en el cliente y 547 en el servidor o relay. Windows Serve
 
 ### 2.2. DNS
 
-DNS (Domain Name System): resolución de nombres, UDP y TCP 53; TCP no se limita a transferencias de zona.
+<mark>DNS (Domain Name System): resolución de nombres, UDP y TCP 53; TCP no se limita a transferencias de zona.</mark>
 
 | Elemento | Función |
 | --- | --- |
@@ -125,7 +125,7 @@ DNS (Domain Name System): resolución de nombres, UDP y TCP 53; TCP no se limita
 | MX | Servidores receptores de correo de un dominio y sus preferencias. |
 | TXT | Información textual y políticas. |
 
-TTL (Time To Live): tiempo de caché. AXFR: transferencia completa; IXFR: incremental.
+<mark>TTL (Time To Live): tiempo de caché. AXFR: transferencia completa; IXFR: incremental.</mark>
 
 BIND, Unbound y Windows DNS Server son productos DNS. DNSSEC autentica datos, no cifra; DoT y DoH protegen el transporte mediante TLS y HTTPS.
 
@@ -135,14 +135,14 @@ BIND, Unbound y Windows DNS Server son productos DNS. DNSSEC autentica datos, no
 
 | Servicio | Aplicación administrativa |
 | --- | --- |
-| NTP (Network Time Protocol) | Sincronización horaria, normalmente UDP 123. El Real Instituto y Observatorio de la Armada mantiene la escala UTC(ROA), base de la hora legal española, y ofrece sincronización mediante NTP (por ejemplo, `hora.roa.es`). |
+| <mark>NTP (Network Time Protocol)</mark> | <mark>Sincronización horaria, normalmente UDP 123. El Real Instituto y Observatorio de la Armada mantiene la escala UTC(ROA), base de la hora legal española, y ofrece sincronización mediante NTP (por ejemplo, `hora.roa.es`).</mark> |
 | SMB (Server Message Block) | Compartición de archivos e impresoras, habitualmente TCP 445. |
 | NFS (Network File System) | Acceso a archivos en red; NFSv4 utiliza habitualmente TCP 2049. |
 | SSH (Secure Shell) | Administración remota cifrada, normalmente TCP 22. |
 | IPP (Internet Printing Protocol) | Gestión e impresión en red, habitualmente TCP 631. |
 | VoIP (Voice over IP) | Telefonía sobre IP; SIP (Session Initiation Protocol) establece sesiones y RTP (Real-time Transport Protocol) transporta habitualmente medios. |
 
-Asterisk es una PBX (Private Branch Exchange) IP; SIP establece sesiones y RTP transporta medios.
+<mark>Asterisk es una PBX (Private Branch Exchange) IP; SIP establece sesiones y RTP transporta medios.</mark>
 
 NTP facilita Kerberos y correlación de registros. Los permisos de compartición y de archivos se evalúan conjuntamente.
 
@@ -150,7 +150,7 @@ NTP facilita Kerberos y correlación de registros. Los permisos de compartición
 
 ### 3.1. Identidad y control de acceso
 
-AAA: Authentication (identidad), Authorization (permisos) y Accounting (registro o contabilización).
+<mark>AAA: Authentication (identidad), Authorization (permisos) y Accounting (registro o contabilización).</mark>
 
 | Elemento | Función |
 | --- | --- |
@@ -166,17 +166,17 @@ Ciclo de identidad: alta, modificación, baja y revisión de privilegios. Separa
 
 ### 3.2. Active Directory Domain Services
 
-AD DS (Active Directory Domain Services): directorio de dominio Windows Server; identidades, objetos, autenticación y políticas.
+<mark>AD DS (Active Directory Domain Services): directorio de dominio Windows Server; identidades, objetos, autenticación y políticas.</mark>
 
 | Componente | Función |
 | --- | --- |
-| Bosque | Conjunto de dominios que comparten esquema y configuración; frontera de seguridad de AD DS. |
-| Árbol | Dominios con espacio de nombres DNS contiguo. |
-| Dominio | Partición administrativa y de replicación de objetos. |
-| OU (Organizational Unit) | Contenedor para delegación y aplicación de políticas. |
-| DC (Domain Controller) | Controlador que aloja el directorio y presta servicios de dominio. |
-| Catálogo global | Búsqueda de objetos del bosque mediante atributos parciales de otros dominios. |
-| Sitio | Representación de conectividad física mediante subredes. |
+| <mark>Bosque</mark> | <mark>Conjunto de dominios que comparten esquema y configuración; frontera de seguridad de AD DS.</mark> |
+| <mark>Árbol</mark> | <mark>Dominios con espacio de nombres DNS contiguo.</mark> |
+| <mark>Dominio</mark> | <mark>Partición administrativa y de replicación de objetos.</mark> |
+| <mark>OU (Organizational Unit)</mark> | <mark>Contenedor para delegación y aplicación de políticas.</mark> |
+| <mark>DC (Domain Controller)</mark> | <mark>Controlador que aloja el directorio y presta servicios de dominio.</mark> |
+| <mark>Catálogo global</mark> | <mark>Búsqueda de objetos del bosque mediante atributos parciales de otros dominios.</mark> |
+| <mark>Sitio</mark> | <mark>Representación de conectividad física mediante subredes.</mark> |
 
 Cada controlador almacena su réplica del directorio en `ntds.dit`. Las relaciones de confianza permiten autenticar identidades entre dominios, y el acceso a un recurso depende de sus permisos.
 
@@ -219,19 +219,19 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-AD DS utiliza LDAP (TCP 389, LDAPS TCP 636), Kerberos (tickets, TCP/UDP 88) y DNS (localización de servicios). StartTLS protege LDAP sobre 389.
+<mark>AD DS utiliza LDAP (TCP 389, LDAPS TCP 636), Kerberos (tickets, TCP/UDP 88) y DNS (localización de servicios). StartTLS protege LDAP sobre 389.</mark>
 
 #### 3.2.1. Roles FSMO
 
-FSMO (Flexible Single Master Operations): cinco roles, 2 por bosque y 3 por dominio.
+<mark>FSMO (Flexible Single Master Operations): cinco roles, 2 por bosque y 3 por dominio.</mark>
 
 | Ámbito | Rol | Función |
 | --- | --- | --- |
-| Bosque | Schema Master | Cambios del esquema. |
-| Bosque | Domain Naming Master | Altas y bajas de dominios. |
-| Dominio | RID Master | Distribución de bloques de identificadores relativos. |
-| Dominio | PDC Emulator | Funciones de tiempo, contraseñas y compatibilidad. |
-| Dominio | Infrastructure Master | Actualización de referencias entre dominios. |
+| <mark>Bosque</mark> | <mark>Schema Master</mark> | <mark>Cambios del esquema.</mark> |
+| <mark>Bosque</mark> | <mark>Domain Naming Master</mark> | <mark>Altas y bajas de dominios.</mark> |
+| <mark>Dominio</mark> | <mark>RID Master</mark> | <mark>Distribución de bloques de identificadores relativos.</mark> |
+| <mark>Dominio</mark> | <mark>PDC Emulator</mark> | <mark>Funciones de tiempo, contraseñas y compatibilidad.</mark> |
+| <mark>Dominio</mark> | <mark>Infrastructure Master</mark> | <mark>Actualización de referencias entre dominios.</mark> |
 
 Replicación ordinaria multimáster entre controladores escribibles. RODC: controlador de dominio de solo lectura.
 
@@ -239,7 +239,7 @@ Replicación ordinaria multimáster entre controladores escribibles. RODC: contr
 
 Los grupos de seguridad permiten asignar permisos a sus miembros. Los de distribución se utilizan para listas de correo. Active Directory distingue grupos globales, que incorporan principalmente identidades del propio dominio, locales de dominio, a los que se asignan permisos sobre recursos de su dominio, y universales, que agrupan identidades de distintos dominios del bosque. En la estrategia AGDLP (Accounts, Global groups, Domain Local groups, Permissions), las cuentas se incorporan a grupos globales, estos a grupos locales de dominio y los permisos sobre los recursos se asignan a estos últimos.
 
-Un objeto de directiva de grupo (GPO) contiene configuraciones de usuario y equipo. Las GPO de dominio pueden vincularse a sitios, dominios y unidades organizativas (OU). El orden ordinario de procesamiento es **LSDOU**: directiva local, sitio, dominio y unidad organizativa. Dentro de las OU se procesa antes la de nivel superior. Si dos directivas aplicables configuran el mismo parámetro de forma incompatible, normalmente prevalece la última. Los vínculos forzados y el bloqueo de herencia pueden alterar el resultado.
+Un objeto de directiva de grupo (GPO) contiene configuraciones de usuario y equipo. Las GPO de dominio pueden vincularse a sitios, dominios y unidades organizativas (OU). <mark>El orden ordinario de procesamiento es **LSDOU**: directiva local, sitio, dominio y unidad organizativa. Dentro de las OU se procesa antes la de nivel superior. Si dos directivas aplicables configuran el mismo parámetro de forma incompatible, normalmente prevalece la última.</mark> Los vínculos forzados y el bloqueo de herencia pueden alterar el resultado.
 
 FGPP (Fine-Grained Password Policies) se representan mediante PSO (Password Settings Objects). Se asignan a usuarios y grupos globales de seguridad, no directamente a OU. La asignación directa a usuario prevalece sobre grupos. Entre PSO del mismo nivel, se elige el menor valor de msDS-PasswordSettingsPrecedence (en empate, menor `objectGUID`). `msDS-ResultantPSO` identifica el PSO efectivo; si no existe se aplica la política del dominio.
 
@@ -271,13 +271,13 @@ Microsoft Entra ID es un servicio de identidad cloud distinto de AD DS.
 
 ### 3.3. Gestión de identidades en Linux
 
-Linux integra identidades mediante LDAP, Kerberos, SSSD, Samba o FreeIPA.
+<mark>Linux integra identidades mediante LDAP, Kerberos, SSSD, Samba o FreeIPA.</mark>
 
 | Componente | Función |
 | --- | --- |
-| NSS (Name Service Switch) | Resolución de identidades y otros nombres según fuentes configuradas. |
-| PAM (Pluggable Authentication Modules) | Módulos para autenticación y gestión de sesiones. |
-| SSSD | Integración y caché de identidades de servicios remotos. |
+| <mark>NSS (Name Service Switch)</mark> | <mark>Resolución de identidades y otros nombres según fuentes configuradas.</mark> |
+| <mark>PAM (Pluggable Authentication Modules)</mark> | <mark>Módulos para autenticación y gestión de sesiones.</mark> |
+| <mark>SSSD</mark> | <mark>Integración y caché de identidades de servicios remotos.</mark> |
 | Samba | Servicios SMB e integración con dominios; puede actuar como DC compatible con AD. |
 
 | Comando | Función |
@@ -290,11 +290,11 @@ Linux integra identidades mediante LDAP, Kerberos, SSSD, Samba o FreeIPA.
 
 ### 3.4. Directorios LDAP
 
-LDAPv3: acceso a directorios basado en X.500; codificación BER de ASN.1.
+<mark>LDAPv3: acceso a directorios basado en X.500; codificación BER de ASN.1.</mark>
 
 #### 3.4.1. Estructura y esquema
 
-DIT (Directory Information Tree): árbol de entradas con atributos definidos en esquema.
+<mark>DIT (Directory Information Tree): árbol de entradas con atributos definidos en esquema.</mark>
 
 | Elemento | Significado |
 | --- | --- |
@@ -311,14 +311,14 @@ Ejemplo DN: `cn=Ana Ruiz,ou=personas,dc=example,dc=org`. Clases de objeto: abstr
 
 | Operación | Función |
 | --- | --- |
-| Bind / Unbind | Establecer identidad de autenticación y finalizar la sesión LDAP. |
-| Search | Buscar entradas y recuperar atributos. |
-| Compare | Comprobar un valor de atributo. |
-| Add / Delete | Crear o eliminar entradas. |
-| Modify | Modificar atributos. |
-| Modify DN | Renombrar o mover una entrada cuando se permite. |
-| Abandon | Solicitar abandono de una operación. |
-| Extended | Operaciones ampliadas, como StartTLS. |
+| <mark>Bind / Unbind</mark> | <mark>Establecer identidad de autenticación y finalizar la sesión LDAP.</mark> |
+| <mark>Search</mark> | <mark>Buscar entradas y recuperar atributos.</mark> |
+| <mark>Compare</mark> | <mark>Comprobar un valor de atributo.</mark> |
+| <mark>Add / Delete</mark> | <mark>Crear o eliminar entradas.</mark> |
+| <mark>Modify</mark> | <mark>Modificar atributos.</mark> |
+| <mark>Modify DN</mark> | <mark>Renombrar o mover una entrada cuando se permite.</mark> |
+| <mark>Abandon</mark> | <mark>Solicitar abandono de una operación.</mark> |
+| <mark>Extended</mark> | <mark>Operaciones ampliadas, como StartTLS.</mark> |
 
 URL: `ldap://host:port/dn?attributes?scope?filter?extensions`. Ámbitos `base` (entrada), `one` (hijos directos), `sub` (entrada y descendientes). Filtro: `(&(objectClass=person)(cn=Ana*))`.
 
@@ -326,23 +326,23 @@ Bind simple o SASL (Simple Authentication and Security Layer); proteger contrase
 
 #### 3.4.3. LDIF y herramientas
 
-LDIF (LDAP Data Interchange Format): representación textual de entradas y cambios; campos dn, changetype, objectClass y atributos.
+<mark>LDIF (LDAP Data Interchange Format): representación textual de entradas y cambios; campos dn, changetype, objectClass y atributos.</mark>
 
 | Comando u opción | Función |
 | --- | --- |
-| `ldapsearch` | Buscar entradas. |
-| `ldapadd` / `ldapmodify` / `ldapdelete` | Añadir, modificar y eliminar. |
-| `-H` | URI del servidor LDAP. |
-| `-ZZ` | Exige que StartTLS tenga éxito. |
-| `-x` | Autenticación simple. |
-| `-D` / `-W` | DN de autenticación / solicita contraseña. |
-| `-b` / `-s` | Base y ámbito de búsqueda (base, one, sub). |
+| <mark>`ldapsearch`</mark> | <mark>Buscar entradas.</mark> |
+| <mark>`ldapadd` / `ldapmodify` / `ldapdelete`</mark> | <mark>Añadir, modificar y eliminar.</mark> |
+| <mark>`-H`</mark> | <mark>URI del servidor LDAP.</mark> |
+| <mark>`-ZZ`</mark> | <mark>Exige que StartTLS tenga éxito.</mark> |
+| <mark>`-x`</mark> | <mark>Autenticación simple.</mark> |
+| <mark>`-D` / `-W`</mark> | <mark>DN de autenticación / solicita contraseña.</mark> |
+| <mark>`-b` / `-s`</mark> | <mark>Base y ámbito de búsqueda (base, one, sub).</mark> |
 
 OpenLDAP, Apache Directory Server y Red Hat Directory Server: servidores LDAP. JNDI: acceso Java a servicios de nombres y directorio.
 
 ### 3.5. Control de acceso a la red
 
-IEEE 802.1X: control de acceso basado en puerto; suplicante, autenticador y servidor de autenticación. EAP (Extensible Authentication Protocol) transporta métodos; RADIUS comunica autenticador y servidor.
+<mark>IEEE 802.1X: control de acceso basado en puerto; suplicante, autenticador y servidor de autenticación. EAP (Extensible Authentication Protocol) transporta métodos; RADIUS comunica autenticador y servidor.</mark>
 
 RADIUS: UDP 1812 autenticación, 1813 contabilización. TACACS+: TCP 49, administración de equipos. NAC (Network Access Control) combina identidad, estado y política. EAP-TLS utiliza certificados.
 
@@ -350,7 +350,7 @@ RADIUS: UDP 1812 autenticación, 1813 contabilización. TACACS+: TCP 49, adminis
 
 ### 4.1. Inventario y configuración
 
-Inventario: dirección, ubicación, modelo, versión, interfaces, VLAN y responsable. CMDB (Configuration Management Database): elementos de configuración y relaciones.
+<mark>Inventario: dirección, ubicación, modelo, versión, interfaces, VLAN y responsable. CMDB (Configuration Management Database): elementos de configuración y relaciones.</mark>
 
 | Fase | Actividad |
 | --- | --- |
@@ -365,14 +365,14 @@ LLDP (Link Layer Discovery Protocol, IEEE 802.1AB): descubrimiento de vecinos. C
 
 | Interfaz | Uso |
 | --- | --- |
-| Consola local | Configuración inicial y recuperación. |
-| SSH | Acceso remoto a consola. |
-| HTTPS | Interfaz web de gestión. |
-| SNMP | Consulta, notificaciones y determinadas modificaciones. |
-| NETCONF | Gestión estructurada de configuración, habitualmente sobre SSH. |
-| RESTCONF | Acceso HTTP a datos modelados mediante YANG. |
+| <mark>Consola local</mark> | <mark>Configuración inicial y recuperación.</mark> |
+| <mark>SSH</mark> | <mark>Acceso remoto a consola.</mark> |
+| <mark>HTTPS</mark> | <mark>Interfaz web de gestión.</mark> |
+| <mark>SNMP</mark> | <mark>Consulta, notificaciones y determinadas modificaciones.</mark> |
+| <mark>NETCONF</mark> | <mark>Gestión estructurada de configuración, habitualmente sobre SSH.</mark> |
+| <mark>RESTCONF</mark> | <mark>Acceso HTTP a datos modelados mediante YANG.</mark> |
 
-YANG modela datos de configuración y estado; Ansible automatiza configuraciones.
+<mark>YANG modela datos de configuración y estado; Ansible automatiza configuraciones.</mark>
 
 ### 4.3. Administración de switches
 
@@ -384,22 +384,22 @@ YANG modela datos de configuración y estado; Ansible automatiza configuraciones
 | Port security | Restricción de direcciones MAC según capacidades del equipo. Sticky incorpora MAC aprendidas a configuración en ejecución. |
 | DHCP snooping | Filtra mensajes DHCP según la confianza del puerto y puede mantener una tabla de asociaciones IP–MAC obtenidas de concesiones válidas. |
 | Dynamic ARP Inspection (DAI) | Verifica asociaciones IP–MAC anunciadas en mensajes ARP mediante información de confianza, como la tabla de DHCP snooping. |
-| SPAN (Switched Port Analyzer) | Copia de tráfico hacia un puerto de monitorización. |
+| <mark>SPAN (Switched Port Analyzer)</mark> | <mark>Copia de tráfico hacia un puerto de monitorización.</mark> |
 
 | Comando Cisco IOS | Función |
 | --- | --- |
 | `show interfaces status` | Estado de interfaces. |
-| `show vlan brief` | VLAN y puertos. |
-| `show interfaces trunk` | Troncal, VLAN nativa y VLAN permitidas. |
+| <mark>`show vlan brief`</mark> | <mark>VLAN y puertos.</mark> |
+| <mark>`show interfaces trunk`</mark> | <mark>Troncal, VLAN nativa y VLAN permitidas.</mark> |
 | `show mac address-table` | Tabla MAC. |
 | `show spanning-tree` | Estado de STP. |
-| `show etherchannel summary` | Grupos de agregación, estado y puertos miembros. |
+| <mark>`show etherchannel summary`</mark> | <mark>Grupos de agregación, estado y puertos miembros.</mark> |
 
 Sintaxis dependiente del fabricante. Transmisión y conmutación: temas 6 y 10.
 
 ### 4.4. Gestión de puestos y periféricos
 
-MDM (Mobile Device Management): gestión de móviles. UEM (Unified Endpoint Management): gestión unificada de distintos puestos; inventario, políticas, aplicaciones y cumplimiento.
+<mark>MDM (Mobile Device Management): gestión de móviles. UEM (Unified Endpoint Management): gestión unificada de distintos puestos; inventario, políticas, aplicaciones y cumplimiento.</mark>
 
 Microsoft Intune y Configuration Manager administran puestos; servidores de impresión centralizan colas y permisos.
 
@@ -407,16 +407,16 @@ Microsoft Intune y Configuration Manager administran puestos; servidores de impr
 
 ### 5.1. Indicadores y métodos
 
-La <u>monitorización</u> recoge estado, rendimiento y eventos. Activa: genera sondas; pasiva: observa tráfico o telemetría existente.
+<mark>La <u>monitorización</u> recoge estado, rendimiento y eventos. Activa: genera sondas; pasiva: observa tráfico o telemetría existente.</mark>
 
 | Indicador | Significado |
 | --- | --- |
 | Disponibilidad | Proporción de tiempo en que el servicio cumple la condición definida. |
 | Latencia | Tiempo de tránsito o respuesta. |
 | RTT (Round-Trip Time) | Tiempo de ida y vuelta. |
-| Jitter | Variación del retardo. |
+| <mark>Jitter</mark> | <mark>Variación del retardo.</mark> |
 | Throughput | Tasa efectiva de transferencia. |
-| Goodput | Tasa de datos útiles, excluyendo sobrecarga y retransmisiones. |
+| <mark>Goodput</mark> | <mark>Tasa de datos útiles, excluyendo sobrecarga y retransmisiones.</mark> |
 | Pérdida | Proporción de paquetes no recibidos. |
 | Utilización | Fracción de capacidad empleada. |
 | Errores y descartes | Fallos de transmisión o paquetes descartados por distintas causas. |
@@ -425,24 +425,24 @@ Utilización = tasa observada / capacidad de enlace × 100.
 
 ### 5.2. SNMP
 
-SNMP (Simple Network Management Protocol): gestor, agente, MIB (Management Information Base) y OID (Object Identifier). Puertos UDP 161 (consultas) y 162 (notificaciones).
+<mark>SNMP (Simple Network Management Protocol): gestor, agente, MIB (Management Information Base) y OID (Object Identifier). Puertos UDP 161 (consultas) y 162 (notificaciones).</mark>
 
 | Operación | Función |
 | --- | --- |
-| GET | Obtener valores. |
-| GETNEXT | Obtener siguiente objeto en orden lexicográfico. |
-| GETBULK | Recuperar sucesores lexicográficos en lotes, desde SNMPv2. |
-| SET | Modificar objetos escribibles. |
-| TRAP | Notificación sin confirmación de aplicación. |
-| INFORM | Notificación con confirmación. |
+| <mark>GET</mark> | <mark>Obtener valores.</mark> |
+| <mark>GETNEXT</mark> | <mark>Obtener siguiente objeto en orden lexicográfico.</mark> |
+| <mark>GETBULK</mark> | <mark>Recuperar sucesores lexicográficos en lotes, desde SNMPv2.</mark> |
+| <mark>SET</mark> | <mark>Modificar objetos escribibles.</mark> |
+| <mark>TRAP</mark> | <mark>Notificación sin confirmación de aplicación.</mark> |
+| <mark>INFORM</mark> | <mark>Notificación con confirmación.</mark> |
 
 | Versión | Seguridad |
 | --- | --- |
-| SNMPv1 | Comunidades, sin protección criptográfica propia. |
-| SNMPv2c | Comunidades y mejoras de operaciones y contadores. |
-| SNMPv3 | Modelo de seguridad con autenticación y privacidad configurables. |
+| <mark>SNMPv1</mark> | <mark>Comunidades, sin protección criptográfica propia.</mark> |
+| <mark>SNMPv2c</mark> | <mark>Comunidades y mejoras de operaciones y contadores.</mark> |
+| <mark>SNMPv3</mark> | <mark>Modelo de seguridad con autenticación y privacidad configurables.</mark> |
 
-SNMPv3 USM (User-based Security Model) define tres niveles. RFC 3826: AES-128 en modo CFB para privacidad.
+<mark>SNMPv3 USM (User-based Security Model) define tres niveles. RFC 3826: AES-128 en modo CFB para privacidad.</mark>
 
 | Nivel USM | Autenticación e integridad | Cifrado |
 | --- | --- | --- |
@@ -450,7 +450,7 @@ SNMPv3 USM (User-based Security Model) define tres niveles. RFC 3826: AES-128 en
 | authNoPriv | Sí | No |
 | authPriv | Sí | Sí |
 
-VACM (View-based Access Control Model): limita objetos y operaciones accesibles. USM protege mensajes; no determina permisos sobre objetos.
+<mark>VACM (View-based Access Control Model): limita objetos y operaciones accesibles. USM protege mensajes; no determina permisos sobre objetos.</mark>
 
 IF-MIB proporciona información de interfaces y contadores, incluidos contadores de alta capacidad.
 
@@ -513,14 +513,14 @@ MIB-II: `1.3.6.1.2.1`; enterprises: `1.3.6.1.4.1`. Instancia escalar: sufijo `.0
 
 | Tipo SMIv2 | Función |
 | --- | --- |
-| Integer32 | Entero con signo de 32 bits. |
-| Counter32 / Counter64 | Contador creciente con retorno a cero al desbordarse. |
-| Gauge32 | Valor no negativo que puede aumentar o disminuir. |
-| TimeTicks | Tiempo en centésimas de segundo. |
-| IpAddress | Dirección IPv4. |
-| OCTET STRING | Secuencia de octetos. |
-| OBJECT IDENTIFIER | Identificador de objeto. |
-| Opaque | Encapsulación de datos por compatibilidad. |
+| <mark>Integer32</mark> | <mark>Entero con signo de 32 bits.</mark> |
+| <mark>Counter32 / Counter64</mark> | <mark>Contador creciente con retorno a cero al desbordarse.</mark> |
+| <mark>Gauge32</mark> | <mark>Valor no negativo que puede aumentar o disminuir.</mark> |
+| <mark>TimeTicks</mark> | <mark>Tiempo en centésimas de segundo.</mark> |
+| <mark>IpAddress</mark> | <mark>Dirección IPv4.</mark> |
+| <mark>OCTET STRING</mark> | <mark>Secuencia de octetos.</mark> |
+| <mark>OBJECT IDENTIFIER</mark> | <mark>Identificador de objeto.</mark> |
+| <mark>Opaque</mark> | <mark>Encapsulación de datos por compatibilidad.</mark> |
 
 OBJECT-TYPE: sintaxis, acceso, estado, descripción y OID. SMIv2 utiliza MAX-ACCESS y STATUS; varbind asocia OID y valor o excepción.
 
@@ -532,12 +532,12 @@ AgentX (Agent Extensibility Protocol): agente principal y subagentes. Net-SNMP: 
 
 | Herramienta | Función |
 | --- | --- |
-| `snmpget` | Consulta de una instancia concreta. |
-| `snmpwalk` | Recorrido de sucesores mediante GETNEXT. |
-| `snmpbulkwalk` | Recorrido mediante GETBULK. |
-| `snmpset` | Modificación de objetos autorizados. |
-| `snmptranslate` | Traducción entre nombres simbólicos y OID numéricos. |
-| `snmptrapd` | Recepción de notificaciones. |
+| <mark>`snmpget`</mark> | <mark>Consulta de una instancia concreta.</mark> |
+| <mark>`snmpwalk`</mark> | <mark>Recorrido de sucesores mediante GETNEXT.</mark> |
+| <mark>`snmpbulkwalk`</mark> | <mark>Recorrido mediante GETBULK.</mark> |
+| <mark>`snmpset`</mark> | <mark>Modificación de objetos autorizados.</mark> |
+| <mark>`snmptranslate`</mark> | <mark>Traducción entre nombres simbólicos y OID numéricos.</mark> |
+| <mark>`snmptrapd`</mark> | <mark>Recepción de notificaciones.</mark> |
 
 Opciones Net-SNMP: `-v3` selecciona SNMPv3; `-l` nivel de seguridad (noAuthNoPriv, authNoPriv, authPriv); `-u` usuario; `-c` comunidad en v1/v2c. `sysUpTime.0` mide tiempo desde última reinicialización de la parte de gestión. SNMPv3 no requiere SSH.
 
@@ -555,7 +555,7 @@ RowStatus: permite crear/eliminar filas si la MIB lo admite.
 
 ### 5.3. Registros y telemetría
 
-Syslog: eventos a colectores. RFC 5424: formato estructurado; UDP 514 habitual, TCP 6514 sobre TLS.
+<mark>Syslog: eventos a colectores. RFC 5424: formato estructurado; UDP 514 habitual, TCP 6514 sobre TLS.</mark>
 
 | Severidad | Nombre |
 | --- | --- |
@@ -586,7 +586,7 @@ Flujos: direcciones, puertos, protocolo, contadores y tiempos; no equivalen a ca
 | Zabbix | Monitorización mediante agentes, SNMP y comprobaciones. |
 | Nagios / Icinga | Comprobaciones y alertas de servicios. NRPE permite a Nagios ejecutar comprobaciones definidas en equipos remotos. |
 | Checkmk (Check_MK) | Monitorización de infraestructura y servicios mediante agentes y otros mecanismos. |
-| Nagstamon | Visualización de estados y alertas procedentes de sistemas de monitorización. |
+| <mark>Nagstamon</mark> | <mark>Visualización de estados y alertas procedentes de sistemas de monitorización.</mark> |
 | HP OpenView | Familia histórica de herramientas de gestión y monitorización de sistemas y redes. |
 | LibreNMS / OpenNMS | Descubrimiento y supervisión de redes. |
 | Cacti | Recogida y representación histórica de métricas. |
@@ -595,13 +595,13 @@ Flujos: direcciones, puertos, protocolo, contadores y tiempos; no equivalen a ca
 | Prometheus | Recogida de métricas y reglas de alerta. |
 | Grafana | Visualización de datos de diversas fuentes. |
 
-Línea base: comportamiento habitual; umbrales y correlación reducen falsas alarmas.
+<mark>Línea base: comportamiento habitual; umbrales y correlación reducen falsas alarmas.</mark>
 
 ## 6. Control y análisis de tráfico
 
 ### 6.1. Captura y diagnóstico
 
-Wireshark: análisis gráfico de paquetes. tcpdump: captura desde consola. SPAN/TAP: copia de tráfico. Filtro de captura: antes de almacenar; filtro de visualización: sobre paquetes capturados. Promiscuo: tramas recibidas incluso con otra MAC; monitor Wi-Fi: tramas de radio del canal.
+<mark>Wireshark: análisis gráfico de paquetes. tcpdump: captura desde consola. SPAN/TAP: copia de tráfico. Filtro de captura: antes de almacenar; filtro de visualización: sobre paquetes capturados. Promiscuo: tramas recibidas incluso con otra MAC; monitor Wi-Fi: tramas de radio del canal.</mark>
 
 | Comando u opción | Función |
 | --- | --- |
@@ -617,16 +617,16 @@ Wireshark: filtro de visualización `dns` identifica DNS reconocido. Capturar ú
 
 ### 6.2. Calidad de servicio
 
-QoS (Quality of Service) agrupa mecanismos para gestionar tráfico cuando existen recursos limitados.
+<mark>QoS (Quality of Service) agrupa mecanismos para gestionar tráfico cuando existen recursos limitados.</mark>
 
 | Mecanismo | Función |
 | --- | --- |
-| Clasificación | Identificar clases de tráfico. |
-| Marcado | Asociar una prioridad o clase. |
-| Traffic policing | Limitar tasa mediante descarte o remarcado del exceso. |
-| Traffic shaping | Retardar tráfico mediante colas para ajustar tasa. |
-| Scheduling | Seleccionar el orden de transmisión. |
-| Gestión de congestión | Controlar ocupación de colas y descartes. |
+| <mark>Clasificación</mark> | <mark>Identificar clases de tráfico.</mark> |
+| <mark>Marcado</mark> | <mark>Asociar una prioridad o clase.</mark> |
+| <mark>Traffic policing</mark> | <mark>Limitar tasa mediante descarte o remarcado del exceso.</mark> |
+| <mark>Traffic shaping</mark> | <mark>Retardar tráfico mediante colas para ajustar tasa.</mark> |
+| <mark>Scheduling</mark> | <mark>Seleccionar el orden de transmisión.</mark> |
+| <mark>Gestión de congestión</mark> | <mark>Controlar ocupación de colas y descartes.</mark> |
 
 DiffServ: DSCP de 6 bits en IP. IEEE 802.1Q: PCP de 3 bits en etiqueta VLAN.
 
@@ -634,7 +634,7 @@ FIFO: orden de llegada. Prioridad estricta: riesgo de inanición; ponderada: rep
 
 ### 6.3. Filtrado y limitación
 
-ACL: permite o deniega tráfico por direcciones, protocolos y puertos; una ACL sin estado no equivale a firewall stateful.
+<mark>ACL: permite o deniega tráfico por direcciones, protocolos y puertos; una ACL sin estado no equivale a firewall stateful.</mark>
 
 Control de tormentas, limitación de tasa y segmentación estabilizan la red.
 
@@ -655,15 +655,15 @@ Control de tormentas, limitación de tasa y segmentación estabilizan la red.
 | Prueba TCP | `Test-NetConnection` | `nc -vz HOST PUERTO` |
 | Rendimiento | Contadores de rendimiento | `iperf3`, `ethtool` |
 
-iproute2 sustituye a utilidades históricas `ifconfig` y `route`. Ausencia de ICMP no prueba caída de equipo. Netcat: `-v` información detallada, `-z` prueba de conexión sin datos de aplicación.
+<mark>iproute2 sustituye a utilidades históricas `ifconfig` y `route`. Ausencia de ICMP no prueba caída de equipo. Netcat: `-v` información detallada, `-z` prueba de conexión sin datos de aplicación.</mark>
 
 ### 7.2. Procedimiento de diagnóstico
 
-Diagnóstico: enlace → dirección y ruta → DNS → puerto y servicio → registros. Confirmar con prueba del servicio, no solo ping.
+<mark>Diagnóstico: enlace → dirección y ruta → DNS → puerto y servicio → registros. Confirmar con prueba del servicio, no solo ping.</mark>
 
 ### 7.3. Mantenimiento y continuidad
 
-Mantenimiento: capacidad, firmware, copias de configuración, restauración, redundancia y accesos; ventana de cambio y reversión.
+<mark>Mantenimiento: capacidad, firmware, copias de configuración, restauración, redundancia y accesos; ventana de cambio y reversión.</mark>
 
 Incidencias: síntomas, alcance, evidencias, causa y resolución.
 

@@ -1,6 +1,6 @@
 # Guía editorial y de maquetación · TAI 2026
 
-**Versión 1.9 · Norma editorial obligatoria del proyecto**
+**Versión 1.10 · Norma editorial obligatoria del proyecto**
 
 Esta guía regula los apuntes, los resúmenes visuales, los tests, los supuestos prácticos, las flashcards y sus anexos explicativos. Define su redacción, estructura, representación visual y controles de calidad. La [guía de edición y exportación](editar-y-exportar.md) documenta las herramientas y los comandos.
 
@@ -156,9 +156,12 @@ El título inicial no lleva línea vacía previa. No utilizar tabulaciones, salt
 | `<u>concepto</u>` | Conceptos fundamentales en su primera definición relevante; subrayar solo la expresión precisa. |
 | `**dato**` | Fechas, plazos, mayorías, cifras, condiciones decisivas y énfasis puntual; también la línea de bloque y los títulos independientes de diagramas. |
 | `*texto*` | Uso excepcional, conforme a convenciones ortográficas o denominaciones; no sustituye la jerarquía de títulos. |
+| `<mark>fragmento</mark>` | Solo en Apuntes: fondo fluorescente para la capa de estudio intermedia; conserva la negrita, el subrayado, los enlaces y los colores originales. |
 | Acentos graves | Comandos, identificadores, nombres de archivos, rutas, expresiones de código y sintaxis literal. |
 
 No poner párrafos enteros en negrita o subrayado. No subrayar cada repetición de un término. La jerarquía se expresa mediante encabezados, no mediante líneas en negrita que actúen como apartados sin numeración. La única excepción habitual son los títulos de tablas y diagramas.
+
+**Capa de estudio resaltada (Apuntes).** Seleccionar pasajes completos que puedan leerse con sentido: definiciones, reglas, contrastes, condiciones, excepciones, cifras, procedimientos y resultados de ejemplos representativos. Priorizar todos los epígrafes del programa, con más detalle que los Resúmenes y menos que el temario completo. Mantener sin resaltar el contexto secundario, los desarrollos largos, las repeticiones, las tablas de referencia poco prioritarias y las fuentes. En tablas, resaltar celdas que conserven la relación entre concepto y explicación; no alterar encabezados ni delimitadores. No marcar código cercado, diagramas, rótulos ni títulos. No resaltar únicamente palabras aisladas ni todas las negritas. Usar etiquetas `<mark>...</mark>` sin atributos, bien cerradas, en el mismo párrafo o celda; no anidarlas. La capa se revisa al modificar el temario y puede quitarse en la exportación con `--sin-resaltado` sin perder texto. Mantener el resaltado en una fracción minoritaria y útil de la lectura; no imponer una cuota por página o tema.
 
 El código de varias líneas se incluye en bloques cercados con su lenguaje (por ejemplo, `sql`, `python`, `java`, `bash`, `text`). Mantener la indentación propia del lenguaje; usar ejemplos breves, válidos y relacionados con la explicación.
 
@@ -166,7 +169,7 @@ El código de varias líneas se incluye en bloques cercados con su lenguaje (por
 
 ### 4.1. Paleta
 
-En Apuntes, Test y Supuestos prácticos se mantiene la siguiente paleta. Solo las fichas de Resúmenes pueden utilizar una paleta semántica ampliada y un énfasis visual más intenso dentro del texto (apartado 21.3):
+En Apuntes, Test y Supuestos prácticos se mantiene la siguiente paleta. Las fichas de Resúmenes pueden utilizar una paleta semántica ampliada (apartado 21.3); Apuntes admite el fondo fluorescente de estudio indicado en 3.3:
 
 | Función | Color |
 | --- | --- |
@@ -174,7 +177,7 @@ En Apuntes, Test y Supuestos prácticos se mantiene la siguiente paleta. Solo la
 | Encabezados secundarios, términos destacados y categorías de esquemas | Azul tinta `#174A9C` |
 | Cuerpo, bordes, flechas y texto explicativo | Negro `#000000` |
 
-El soporte habitual es blanco (`#FFFFFF`) con cuadrícula escolar tenue. Flashcards usa fondo liso blanco en los anversos y verde claro (`#DDF2E3`) en los reversos, según el apartado 21.4. El blanco y el gris neutro de la cuadrícula se reservan al fondo, no constituyen colores de contenido adicionales. Los enlaces, encabezados de tablas y términos destacados respetan la paleta. No usar degradados, sombras, rellenos de colores, fondos de aviso, ilustraciones ornamentales ni iconos decorativos. La única excepción para sombras es la distinción funcional de planos en imágenes independientes, conforme al apartado 6.2. Los ribetes y recuadros funcionales son elementos de diseño. La excepción cromática y tipográfica para el contenido de las fichas de Resúmenes se regula exclusivamente en el apartado 21.3; no se extiende al resto de volúmenes.
+El soporte habitual es blanco (`#FFFFFF`) con cuadrícula escolar tenue. Flashcards usa fondo liso blanco en los anversos y verde claro (`#DDF2E3`) en los reversos, según el apartado 21.4. El blanco y el gris neutro de la cuadrícula se reservan al fondo, no constituyen colores de contenido adicionales. Los enlaces, encabezados de tablas y términos destacados respetan la paleta. No usar degradados, sombras, rellenos de colores, fondos de aviso, ilustraciones ornamentales ni iconos decorativos. La única excepción para sombras es la distinción funcional de planos en imágenes independientes, conforme al apartado 6.2. Los ribetes y recuadros funcionales son elementos de diseño. La excepción cromática y tipográfica para las fichas de Resúmenes se regula en el apartado 21.3. En Apuntes se admite exclusivamente el fondo fluorescente amarillo semitransparente del marcado de estudio (apartado 3.3), sin alterar los colores de texto ni las medidas. No se aplica a los demás volúmenes.
 
 ### 4.2. Geometría y tipografía de impresión
 

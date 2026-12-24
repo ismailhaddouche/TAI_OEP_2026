@@ -6,7 +6,7 @@
 
 ### 1.1. Objetivos y principios
 
-La <u>seguridad de red</u> protege comunicaciones, dispositivos y servicios: confidencialidad, integridad, disponibilidad, autenticidad y trazabilidad.
+<mark>La <u>seguridad de red</u> protege comunicaciones, dispositivos y servicios: confidencialidad, integridad, disponibilidad, autenticidad y trazabilidad.</mark>
 
 Defensa en profundidad: controles complementarios. Mínimo privilegio: limita permisos. Segmentación: reduce alcance del incidente.
 
@@ -18,7 +18,7 @@ Defensa en profundidad: controles complementarios. Mínimo privilegio: limita pe
 
 ### 1.2. Amenazas específicas de red
 
-Eavesdropping: escucha no autorizada. MAC spoofing: suplantación de dirección MAC. DNS sinkholing: resolución de dominios maliciosos a destinos controlados para bloquear o detectar tráfico.
+<mark>Eavesdropping: escucha no autorizada. MAC spoofing: suplantación de dirección MAC. DNS sinkholing: resolución de dominios maliciosos a destinos controlados para bloquear o detectar tráfico.</mark>
 
 | Amenaza | Descripción | Protección |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ Eavesdropping: escucha no autorizada. MAC spoofing: suplantación de dirección 
 | DNS poisoning | Alteración de respuestas o caché DNS. | DNSSEC y protección del resolvedor. |
 | DoS / DDoS | Agotamiento de recursos desde uno o varios orígenes. | Limitación, filtrado y mitigación distribuida. |
 | Secuestro de sesión | Uso indebido de identificadores de sesión. | TLS, gestión segura de tokens y sesiones. |
-| Movimiento lateral | Propagación desde un equipo comprometido. | Segmentación, mínimo privilegio y EDR. |
+| <mark>Movimiento lateral</mark> | <mark>Propagación desde un equipo comprometido.</mark> | <mark>Segmentación, mínimo privilegio y EDR.</mark> |
 | Secuestro BGP | Anuncios de rutas no autorizados. | Filtrado y validación de origen RPKI. |
 
 RPKI (Resource Public Key Infrastructure): valida origen de prefijos mediante ROA (Route Origin Authorization), que autoriza un AS a originar un prefijo. ROV (Route Origin Validation): clasifica anuncios como válidos, inválidos o no encontrados según los datos disponibles. No valida todo AS_PATH.
@@ -46,7 +46,7 @@ CVE: vulnerabilidad identificada; CWE: tipo de debilidad; día cero: no se defin
 | Transporte y aplicación | TLS, SSH, proxies y WAF. |
 | Gestión | SSH, SNMPv3, autenticación multifactor y redes de administración. |
 
-MACsec (IEEE 802.1AE): integridad y autenticidad de tramas Ethernet; con cifrado, confidencialidad de las tramas protegidas. IPsec: paquetes IP. TLS: comunicaciones de aplicaciones.
+<mark>MACsec (IEEE 802.1AE): integridad y autenticidad de tramas Ethernet; con cifrado, confidencialidad de las tramas protegidas. IPsec: paquetes IP. TLS: comunicaciones de aplicaciones.</mark>
 
 | Escenario | Mecanismo y alcance |
 | --- | --- |
@@ -61,7 +61,7 @@ Las protecciones pueden combinarse; cada una termina en sus respectivos extremos
 
 ### 2.1. Arquitectura y zonas de seguridad
 
-Perímetro: puntos de comunicación entre zonas de distinta confianza. DMZ (Demilitarized Zone): aloja servicios publicados con acceso restringido a la red interna.
+<mark>Perímetro: puntos de comunicación entre zonas de distinta confianza. DMZ (Demilitarized Zone): aloja servicios publicados con acceso restringido a la red interna.</mark>
 
 **Arquitectura perimetral segmentada**
 
@@ -121,18 +121,18 @@ NAT/PAT: opcionales, no requisitos de DMZ.
 
 ### 2.2. Cortafuegos
 
-Un <u>cortafuegos</u> (firewall) aplica políticas de comunicación entre redes o equipos.
+<mark>Un <u>cortafuegos</u> (firewall) aplica políticas de comunicación entre redes o equipos.</mark>
 
 | Tipo | Características |
 | --- | --- |
-| Filtrado de paquetes | Examina direcciones, protocolos y puertos. |
-| Stateful inspection | Mantiene información del estado de conexiones. |
-| Circuit-level gateway | Intermedia conexiones y controla su establecimiento sin inspección completa de la aplicación. |
-| Proxy de aplicación | Intermedia comunicaciones de aplicación. |
-| NGFW (Next-Generation Firewall) | Integra identificación de aplicaciones y funciones avanzadas según producto. |
-| UTM (Unified Threat Management) | Integra funciones como cortafuegos, antimalware e IPS en una solución. |
-| WAF (Web Application Firewall) | Inspecciona tráfico HTTP y protege aplicaciones web frente a determinados ataques. |
-| Cortafuegos de host | Controla comunicaciones de un equipo concreto. |
+| <mark>Filtrado de paquetes</mark> | <mark>Examina direcciones, protocolos y puertos.</mark> |
+| <mark>Stateful inspection</mark> | <mark>Mantiene información del estado de conexiones.</mark> |
+| <mark>Circuit-level gateway</mark> | <mark>Intermedia conexiones y controla su establecimiento sin inspección completa de la aplicación.</mark> |
+| <mark>Proxy de aplicación</mark> | <mark>Intermedia comunicaciones de aplicación.</mark> |
+| <mark>NGFW (Next-Generation Firewall)</mark> | <mark>Integra identificación de aplicaciones y funciones avanzadas según producto.</mark> |
+| <mark>UTM (Unified Threat Management)</mark> | <mark>Integra funciones como cortafuegos, antimalware e IPS en una solución.</mark> |
+| <mark>WAF (Web Application Firewall)</mark> | <mark>Inspecciona tráfico HTTP y protege aplicaciones web frente a determinados ataques.</mark> |
+| <mark>Cortafuegos de host</mark> | <mark>Controla comunicaciones de un equipo concreto.</mark> |
 
 ACL (Access Control List): reglas según origen, destino, protocolo, puerto, interfaz, dirección y estado. Orden dependiente de plataforma.
 
@@ -165,9 +165,9 @@ Windows: `netsh advfirewall` administra cortafuegos. `set allprofiles state on` 
 
 ### 2.3. Proxies y protección de aplicaciones
 
-El <u>proxy directo</u> actúa delante de los clientes: por ejemplo, tramita la salida a Internet de los equipos de una oficina. El <u>proxy inverso</u> actúa delante de los servidores: recibe peticiones al portal publicado y las envía al servidor que corresponda. La diferencia es a quién representa el intermediario.
+El <u>proxy directo</u> actúa delante de los clientes: por ejemplo, tramita la salida a Internet de los equipos de una oficina. <mark>El <u>proxy inverso</u> actúa delante de los servidores: recibe peticiones al portal publicado y las envía al servidor que corresponda. La diferencia es a quién representa el intermediario.</mark>
 
-Squid es un ejemplo de proxy directo; Nginx y HAProxy pueden actuar como proxies inversos; Varnish se orienta a caché HTTP. ModSecurity es un motor WAF que puede utilizar reglas OWASP Core Rule Set.
+<mark>Squid es un ejemplo de proxy directo; Nginx y HAProxy pueden actuar como proxies inversos; Varnish se orienta a caché HTTP. ModSecurity es un motor WAF que puede utilizar reglas OWASP Core Rule Set.</mark>
 
 | Elemento | Función |
 | --- | --- |
@@ -181,7 +181,7 @@ Inspección TLS intermediaria: exige confianza específica, autorización y cont
 
 ### 2.4. IDS e IPS
 
-IDS (Intrusion Detection System): detecta y alerta. IPS (Intrusion Prevention System): puede bloquear tráfico en línea.
+<mark>IDS (Intrusion Detection System): detecta y alerta. IPS (Intrusion Prevention System): puede bloquear tráfico en línea.</mark>
 
 | Clasificación | Características |
 | --- | --- |
@@ -191,7 +191,7 @@ IDS (Intrusion Detection System): detecta y alerta. IPS (Intrusion Prevention Sy
 | Detección de anomalías | Detecta desviaciones de comportamiento esperado. |
 | Análisis de protocolo | Identifica incumplimientos o usos sospechosos. |
 
-Snort/Suricata: detección y prevención. Zeek: monitorización y análisis de red. Falso positivo: actividad legítima marcada como maliciosa; falso negativo: amenaza no detectada.
+<mark>Snort/Suricata: detección y prevención. Zeek: monitorización y análisis de red. Falso positivo: actividad legítima marcada como maliciosa; falso negativo: amenaza no detectada.</mark>
 
 WIDS/WIPS: detección/prevención inalámbrica. NBA: análisis de comportamiento de red. OSSEC: HIDS; Tripwire/Samhain: integridad; Sagan: registros; Fail2ban: respuestas según registros. Bro: nombre histórico de Zeek.
 
@@ -201,7 +201,7 @@ Honeypot: recurso señuelo; honeynet: red de señuelos aislada y monitorizada.
 
 ### 2.5. Segmentación y control de acceso
 
-VLAN: dominio de difusión separado; VRF (Virtual Routing and Forwarding): tablas de rutas separadas. Microsegmentación: políticas por carga o servicio. VLAN no cifra.
+<mark>VLAN: dominio de difusión separado; VRF (Virtual Routing and Forwarding): tablas de rutas separadas. Microsegmentación: políticas por carga o servicio. VLAN no cifra.</mark>
 
 NAC (Network Access Control): acceso por identidad y estado de dispositivo. IEEE 802.1X: suplicante, autenticador, servidor de autenticación (habitualmente RADIUS). EAP-TLS: certificados y autenticación mutua.
 
@@ -215,7 +215,7 @@ WPS (Wi-Fi Protected Setup): incorporación por PIN, PBC (botón) u otros métod
 
 ### 3.1. Requisitos y arquitectura
 
-Acceso remoto: autenticar usuario y dispositivo cuando proceda, cifrar, limitar privilegios y registrar actividad.
+<mark>Acceso remoto: autenticar usuario y dispositivo cuando proceda, cifrar, limitar privilegios y registrar actividad.</mark>
 
 La [autenticación multifactor](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#32-factores-y-niveles-de-autenticación) combina factores de categorías distintas. Con WebAuthn, la credencial se vincula al servicio para el que se registró. Esa vinculación protege la autenticación si el usuario llega a un sitio que intenta hacerse pasar por el portal de acceso remoto.
 
@@ -223,32 +223,32 @@ La [autenticación multifactor](../bloque-01-organizacion-del-estado-y-administr
 
 | Tecnología | Uso |
 | --- | --- |
-| SSH | Administración remota y túneles protegidos. |
-| RDP mediante pasarela | Escritorios remotos sin exposición directa general del servicio. |
-| VPN | Conectividad protegida entre equipos o redes. |
-| ZTNA (Zero Trust Network Access) | Acceso contextual a aplicaciones o recursos autorizados. |
-| Bastión / jump server | Punto controlado de administración. |
-| VDI | Ejecución centralizada de escritorios virtuales. |
+| <mark>SSH</mark> | <mark>Administración remota y túneles protegidos.</mark> |
+| <mark>RDP mediante pasarela</mark> | <mark>Escritorios remotos sin exposición directa general del servicio.</mark> |
+| <mark>VPN</mark> | <mark>Conectividad protegida entre equipos o redes.</mark> |
+| <mark>ZTNA (Zero Trust Network Access)</mark> | <mark>Acceso contextual a aplicaciones o recursos autorizados.</mark> |
+| <mark>Bastión / jump server</mark> | <mark>Punto controlado de administración.</mark> |
+| <mark>VDI</mark> | <mark>Ejecución centralizada de escritorios virtuales.</mark> |
 
-SSH: claves de host autentican servidor; claves públicas pueden autenticar usuario. SFTP sobre SSH, no FTPS.
+<mark>SSH: claves de host autentican servidor; claves públicas pueden autenticar usuario. SFTP sobre SSH, no FTPS.</mark>
 
 #### 3.2.1. Autenticación y servicios AAA
 
-AAA: autenticación, autorización y contabilización.
+<mark>AAA: autenticación, autorización y contabilización.</mark>
 
 | Tecnología | Función |
 | --- | --- |
-| RADIUS | AAA de red/VPN; UDP 1812 autenticación, 1813 contabilización. |
-| RadSec | RADIUS sobre TLS; TCP 2083 habitual. |
-| TACACS+ | Administración de dispositivos, TCP 49, separación AAA; RFC 8907. |
-| Diameter | Marco AAA extensible, utilizado en telecomunicaciones. |
-| Kerberos | Autenticación mediante tickets; no constituye por sí solo un sistema AAA completo. |
+| <mark>RADIUS</mark> | <mark>AAA de red/VPN; UDP 1812 autenticación, 1813 contabilización.</mark> |
+| <mark>RadSec</mark> | <mark>RADIUS sobre TLS; TCP 2083 habitual.</mark> |
+| <mark>TACACS+</mark> | <mark>Administración de dispositivos, TCP 49, separación AAA; RFC 8907.</mark> |
+| <mark>Diameter</mark> | <mark>Marco AAA extensible, utilizado en telecomunicaciones.</mark> |
+| <mark>Kerberos</mark> | <mark>Autenticación mediante tickets; no constituye por sí solo un sistema AAA completo.</mark> |
 
 PPP: PAP (Password Authentication Protocol) sin protección criptográfica propia; CHAP (Challenge Handshake Authentication Protocol), desafío/respuesta. EAP (Extensible Authentication Protocol, RFC 3748): marco de métodos; EAP-TLS usa certificados.
 
 ### 3.3. Confianza cero
 
-Zero Trust (NIST SP 800-207): sin confianza implícita por ubicación o propiedad del equipo. Acceso por identidad, dispositivo, recurso, contexto y política; mínimo privilegio y reevaluación.
+<mark>Zero Trust (NIST SP 800-207): sin confianza implícita por ubicación o propiedad del equipo. Acceso por identidad, dispositivo, recurso, contexto y política; mínimo privilegio y reevaluación.</mark>
 
 | Componente | Función |
 | --- | --- |
@@ -263,17 +263,17 @@ ZTNA: acceso contextual a aplicaciones autorizadas, sin conectividad IP general 
 
 | Tecnología | Función |
 | --- | --- |
-| SASE (Secure Access Service Edge) | Conectividad WAN (habitualmente SD-WAN) y seguridad distribuida. |
-| SSE (Security Service Edge) | Seguridad de acceso: SWG, CASB y ZTNA, sin componente WAN propio de SASE. |
-| CASB (Cloud Access Security Broker) | Intermediario de seguridad para servicios cloud; visibilidad y políticas de acceso y datos. |
+| <mark>SASE (Secure Access Service Edge)</mark> | <mark>Conectividad WAN (habitualmente SD-WAN) y seguridad distribuida.</mark> |
+| <mark>SSE (Security Service Edge)</mark> | <mark>Seguridad de acceso: SWG, CASB y ZTNA, sin componente WAN propio de SASE.</mark> |
+| <mark>CASB (Cloud Access Security Broker)</mark> | <mark>Intermediario de seguridad para servicios cloud; visibilidad y políticas de acceso y datos.</mark> |
 | SD-WAN (Software-Defined WAN) | Gestión y selección centralizada de caminos WAN mediante software. |
-| FWaaS (Firewall as a Service) | Funciones de cortafuegos prestadas como servicio. |
+| <mark>FWaaS (Firewall as a Service)</mark> | <mark>Funciones de cortafuegos prestadas como servicio.</mark> |
 
 ## 4. Redes privadas virtuales
 
 ### 4.1. Concepto y modalidades
 
-Una <u>VPN</u> (Virtual Private Network) crea conectividad lógica privada sobre infraestructura compartida. VPN criptográfica: autenticación y cifrado. VPN de operador (RFC 4026): L2VPN ofrece servicio de enlace; L3VPN, encaminamiento IP separado (por ejemplo MPLS). Aislamiento no garantiza cifrado.
+<mark>Una <u>VPN</u> (Virtual Private Network) crea conectividad lógica privada sobre infraestructura compartida. VPN criptográfica: autenticación y cifrado. VPN de operador (RFC 4026): L2VPN ofrece servicio de enlace; L3VPN, encaminamiento IP separado (por ejemplo MPLS). Aislamiento no garantiza cifrado.</mark>
 
 | Modalidad | Extremos |
 | --- | --- |
@@ -283,7 +283,7 @@ Una <u>VPN</u> (Virtual Private Network) crea conectividad lógica privada sobre
 
 ### 4.2. Túneles y encaminamiento
 
-Encapsulación: paquete dentro de otro; no implica cifrado. GRE (Generic Routing Encapsulation, protocolo IP 47): túnel multiprotocolo sin cifrado propio.
+<mark>Encapsulación: paquete dentro de otro; no implica cifrado. GRE (Generic Routing Encapsulation, protocolo IP 47): túnel multiprotocolo sin cifrado propio.</mark>
 
 | Modalidad | Características |
 | --- | --- |
@@ -300,12 +300,12 @@ Full tunnel: controles centralizados, mayor carga. Split tunnel: reduce carga, r
 
 ### 5.1. Arquitectura
 
-IPsec (Internet Protocol Security): protege tráfico IP. Arquitectura: RFC 4301.
+<mark>IPsec (Internet Protocol Security): protege tráfico IP. Arquitectura: RFC 4301.</mark>
 
 | Protocolo | Número IP | Función |
 | --- | ---: | --- |
-| AH (Authentication Header) | 51 | Integridad sin conexión, autenticación del origen y protección antirrepetición opcional; no cifra. |
-| ESP (Encapsulating Security Payload) | 50 | Confidencialidad, integridad y autenticación del origen, según configuración; admite protección antirrepetición. |
+| <mark>AH (Authentication Header)</mark> | <mark>51</mark> | <mark>Integridad sin conexión, autenticación del origen y protección antirrepetición opcional; no cifra.</mark> |
+| <mark>ESP (Encapsulating Security Payload)</mark> | <mark>50</mark> | <mark>Confidencialidad, integridad y autenticación del origen, según configuración; admite protección antirrepetición.</mark> |
 
 AH (RFC 4302): protege campos IP inmutables o predecibles; incompatible con NAT ordinario que los modifique. ESP (RFC 4303): opción habitual con cifrado autenticado.
 
@@ -327,12 +327,12 @@ AH autentica carga y campos IP inmutables o predecibles; TTL mutable. ESP: AES-G
 
 ### 5.2. Modos transporte y túnel
 
-<u>Modo transporte</u>: protege principalmente carga IP original. Modo túnel: encapsula paquete IP original completo.
+<mark><u>Modo transporte</u>: protege principalmente carga IP original. Modo túnel: encapsula paquete IP original completo.</mark>
 
 | Modo | Estructura simplificada con ESP |
 | --- | --- |
-| Transporte | Cabecera IP original · ESP · carga protegida · datos finales ESP. |
-| Túnel | Nueva cabecera IP · ESP · paquete IP original protegido · datos finales ESP. |
+| <mark>Transporte</mark> | <mark>Cabecera IP original · ESP · carga protegida · datos finales ESP.</mark> |
+| <mark>Túnel</mark> | <mark>Nueva cabecera IP · ESP · paquete IP original protegido · datos finales ESP.</mark> |
 
 ESP no cifra cabecera IP externa; modo túnel puede ocultar direcciones internas.
 
@@ -340,20 +340,20 @@ ESP no cifra cabecera IP externa; modo túnel puede ocultar direcciones internas
 
 ### 5.3. Asociaciones de seguridad
 
-SA (Security Association): parámetros de protección. Las SA de AH/ESP son unidireccionales; comunicación bidireccional requiere ambas direcciones.
+<mark>SA (Security Association): parámetros de protección. Las SA de AH/ESP son unidireccionales; comunicación bidireccional requiere ambas direcciones.</mark>
 
 | Elemento | Función |
 | --- | --- |
-| SPI (Security Parameters Index) | Identificador utilizado para localizar la SA junto con los parámetros pertinentes. |
-| SPD (Security Policy Database) | Políticas de descarte, paso sin protección o protección IPsec. |
-| SAD (Security Association Database) | Parámetros de asociaciones activas. |
-| PAD (Peer Authorization Database) | Información de autorización de interlocutores. |
+| <mark>SPI (Security Parameters Index)</mark> | <mark>Identificador utilizado para localizar la SA junto con los parámetros pertinentes.</mark> |
+| <mark>SPD (Security Policy Database)</mark> | <mark>Políticas de descarte, paso sin protección o protección IPsec.</mark> |
+| <mark>SAD (Security Association Database)</mark> | <mark>Parámetros de asociaciones activas.</mark> |
+| <mark>PAD (Peer Authorization Database)</mark> | <mark>Información de autorización de interlocutores.</mark> |
 
 Ventana antirrepetición: detecta duplicados sin exigir orden estricto; habilitable por SA. ESP admite integridad sin cifrado; antirrepetición requiere integridad.
 
 ### 5.4. IKE
 
-IKE (Internet Key Exchange): negocia asociaciones y claves. IKEv2: RFC 7296. IKEv1: deprecado por RFC 9395.
+<mark>IKE (Internet Key Exchange): negocia asociaciones y claves. IKEv2: RFC 7296. IKEv1: deprecado por RFC 9395.</mark>
 
 **Establecimiento simplificado IKEv2**
 
@@ -400,7 +400,7 @@ flowchart TD
 | CREATE_CHILD_SA | Crea o renueva asociaciones. |
 | INFORMATIONAL | Notifica, elimina asociaciones y comprueba actividad. |
 
-IKE: UDP 500; NAT Traversal (NAT-T): UDP 4500, encapsulación ESP en UDP (RFC 3948). Autenticación: certificados, PSK o EAP según configuración.
+<mark>IKE: UDP 500; NAT Traversal (NAT-T): UDP 4500, encapsulación ESP en UDP (RFC 3948). Autenticación: certificados, PSK o EAP según configuración.</mark>
 
 #### 5.4.1. Evolución de IKE
 
@@ -414,16 +414,16 @@ IKEv2 admite extensiones para combinar intercambios de claves clásicos y poscu�
 
 | Tecnología | Características |
 | --- | --- |
-| PPTP | Protocolo histórico basado en GRE y control TCP 1723; inseguro para despliegues modernos. |
-| L2F (Layer 2 Forwarding) | Tecnología histórica de tunelización PPP sin cifrado propio. |
-| L2TP | Túnel de capa 2, UDP 1701; no cifra por sí mismo. |
-| L2TP/IPsec | Combina túnel L2TP y protección IPsec. |
-| SSTP | Encapsula PPP sobre HTTPS, normalmente TCP 443. |
-| OpenVPN | Utiliza TLS para el canal de control y protección criptográfica del canal de datos; admite UDP o TCP. |
-| WireGuard | Túnel IP sobre UDP, basado en claves públicas y conjunto criptográfico definido. |
-| IKEv2/IPsec | Negociación IKEv2 y protección de paquetes IPsec. |
+| <mark>PPTP</mark> | <mark>Protocolo histórico basado en GRE y control TCP 1723; inseguro para despliegues modernos.</mark> |
+| <mark>L2F (Layer 2 Forwarding)</mark> | <mark>Tecnología histórica de tunelización PPP sin cifrado propio.</mark> |
+| <mark>L2TP</mark> | <mark>Túnel de capa 2, UDP 1701; no cifra por sí mismo.</mark> |
+| <mark>L2TP/IPsec</mark> | <mark>Combina túnel L2TP y protección IPsec.</mark> |
+| <mark>SSTP</mark> | <mark>Encapsula PPP sobre HTTPS, normalmente TCP 443.</mark> |
+| <mark>OpenVPN</mark> | <mark>Utiliza TLS para el canal de control y protección criptográfica del canal de datos; admite UDP o TCP.</mark> |
+| <mark>WireGuard</mark> | <mark>Túnel IP sobre UDP, basado en claves públicas y conjunto criptográfico definido.</mark> |
+| <mark>IKEv2/IPsec</mark> | <mark>Negociación IKEv2 y protección de paquetes IPsec.</mark> |
 
-SoftEther VPN es software multiprotocolo. Su servidor admite el protocolo propio y, entre otros, OpenVPN, SSTP y L2TP/IPsec; no todos esos protocolos ofrecen las mismas propiedades.
+<mark>SoftEther VPN es software multiprotocolo. Su servidor admite el protocolo propio y, entre otros, OpenVPN, SSTP y L2TP/IPsec; no todos esos protocolos ofrecen las mismas propiedades.</mark>
 
 OpenVPN: puerto 1194 habitual, configurable. WireGuard: UDP 51820 habitual, no obligatorio.
 
@@ -431,13 +431,13 @@ PPTP (RFC 2637): MPPE histórico, inseguro. L2TP (Layer 2 Tunneling Protocol): c
 
 ### 6.2. VPN basadas en TLS
 
-VPN TLS: portal web de aplicaciones o túnel con cliente. SSL VPN es denominación comercial; SSL obsoleto no debe utilizarse.
+<mark>VPN TLS: portal web de aplicaciones o túnel con cliente. SSL VPN es denominación comercial; SSL obsoleto no debe utilizarse.</mark>
 
 OpenVPN: TUN (paquetes IP, capa 3), TAP (tramas Ethernet, capa 2). WireGuard: capa IP; no incorpora MFA de usuario ni gestión centralizada de políticas.
 
 ### 6.3. Administración de VPN
 
-Administración VPN: inventario, claves, revocación, algoritmos, rutas, DNS, actualización y monitorización.
+<mark>Administración VPN: inventario, claves, revocación, algoritmos, rutas, DNS, actualización y monitorización.</mark>
 
 | Incidencia | Comprobación |
 | --- | --- |
@@ -461,7 +461,7 @@ Administración VPN: inventario, claves, revocación, algoritmos, rutas, DNS, ac
 
 ### 7.1. Endurecimiento del equipo
 
-Hardening: configuración segura y eliminación de funciones innecesarias.
+<mark>Hardening: configuración segura y eliminación de funciones innecesarias.</mark>
 
 | Área | Medidas |
 | --- | --- |
@@ -487,15 +487,15 @@ Secure Boot: verifica componentes de arranque según política de firmas. TPM (T
 | DLP (Data Loss Prevention) | Controla transferencias de información según políticas. |
 | MDM / UEM | Gestiona dispositivos móviles y otros endpoints. |
 
-Microsoft Defender for Endpoint: EDR, investigación y aislamiento según configuración. Coordinar aislamiento con respuesta a incidentes.
+<mark>Microsoft Defender for Endpoint: EDR, investigación y aislamiento según configuración. Coordinar aislamiento con respuesta a incidentes.</mark>
 
 ### 7.3. Seguridad del navegador y correo
 
-Navegador y extensiones actualizados; permisos mínimos, verificación de destinos, filtrado de descargas y adjuntos; formación frente a phishing.
+<mark>Navegador y extensiones actualizados; permisos mínimos, verificación de destinos, filtrado de descargas y adjuntos; formación frente a phishing.</mark>
 
 ### 7.4. Gestión de dispositivos y teletrabajo
 
-BYOD (Bring Your Own Device): equipo personal bajo política. COPE (Corporate-Owned, Personally Enabled): equipo corporativo con uso personal autorizado. CYOD (Choose Your Own Device): elección entre equipos aprobados. COBO (Corporate-Owned, Business Only): corporativo solo profesional.
+<mark>BYOD (Bring Your Own Device): equipo personal bajo política. COPE (Corporate-Owned, Personally Enabled): equipo corporativo con uso personal autorizado. CYOD (Choose Your Own Device): elección entre equipos aprobados. COBO (Corporate-Owned, Business Only): corporativo solo profesional.</mark>
 
 MDM/UEM: perfiles de trabajo, separación de datos, cifrado, cumplimiento y borrado selectivo según plataforma. Pérdida: revocar sesiones/credenciales, bloquear o borrar conforme a política.
 
@@ -511,7 +511,7 @@ MDM/UEM: perfiles de trabajo, separación de datos, cifrado, cumplimiento y borr
 
 ### 8.1. Telemetría y herramientas
 
-Las fuentes de telemetría incluyen cortafuegos, VPN, DNS, sistemas de autenticación y puestos de usuario. Para investigar tráfico anómalo, se pueden relacionar las horas de autenticación de la VPN con los destinos y volúmenes observados en los [registros y datos de flujo](tema-04.md#53-registros-y-telemetría).
+<mark>Las fuentes de telemetría incluyen cortafuegos, VPN, DNS, sistemas de autenticación y puestos de usuario. Para investigar tráfico anómalo, se pueden relacionar las horas de autenticación de la VPN con los destinos y volúmenes observados en los [registros y datos de flujo](tema-04.md#53-registros-y-telemetría).</mark>
 
 | Herramienta | Uso |
 | --- | --- |
@@ -523,7 +523,7 @@ Un SIEM puede generar una alerta al relacionar eventos de acceso y comunicacione
 
 ### 8.2. Respuesta a incidentes
 
-Durante la contención de un incidente de red, se pueden aislar equipos afectados, bloquear determinados flujos y revocar credenciales comprometidas. Se preservan las evidencias disponibles y se registran las medidas adoptadas. Estas actuaciones forman parte del [ciclo de respuesta a incidentes](tema-05.md#93-incidentes-de-ciberseguridad).
+<mark>Durante la contención de un incidente de red, se pueden aislar equipos afectados, bloquear determinados flujos y revocar credenciales comprometidas. Se preservan las evidencias disponibles y se registran las medidas adoptadas. Estas actuaciones forman parte del [ciclo de respuesta a incidentes](tema-05.md#93-incidentes-de-ciberseguridad).</mark>
 
 AGE: ENS (Real Decreto 311/2022) y procedimientos CCN-CERT según régimen aplicable.
 

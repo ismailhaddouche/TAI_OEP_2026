@@ -42,6 +42,7 @@ Los acentos de bloque se generan en `dist/apps/assets/bloques.css` desde `COLORE
 
 El constructor descubre los temas de las carpetas de bloques por su numeración, obtiene los encabezados del Markdown (todos los niveles) y genera un índice y un JSON por tema. No se editan los JSON generados ni se mantienen listas manuales de apartados.
 
+- El lector conserva el marcado fluorescente `<mark>` de las fuentes de Apuntes, sin alterar sus colores de texto.
 - Cada encabezado tiene una píldora propia para anunciar el cambio de apartado. La jerarquía se conserva y el selector incluye sus descendientes.
 - Cada párrafo ocupa una píldora; si suma menos de 50 palabras, se añade el siguiente párrafo del mismo encabezado hasta alcanzar 50 palabras o encontrar otro tipo de bloque. No se corta un párrafo largo ni se mezclan secciones.
 - Las tablas, listas, fragmentos de código e imágenes se mantienen completos en píldoras independientes; las tablas se desplazan horizontalmente y las imágenes se pueden abrir a tamaño completo. Las leyendas en negrita que preceden inmediatamente a una figura o tabla se conservan con ella.

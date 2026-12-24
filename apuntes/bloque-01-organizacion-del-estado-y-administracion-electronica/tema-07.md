@@ -6,15 +6,15 @@
 
 ### 1.1. Fundamento constitucional y legislación aplicable
 
-El art. **18.4 CE** ordena limitar por ley el uso de la informática para garantizar el honor, la intimidad y los derechos. El Reglamento (UE) **2016/679** (RGPD) es directamente aplicable desde el **25 de mayo de 2018**. La Ley Orgánica **3/2018** (LOPDGDD) desarrolla su aplicación en España y regula los derechos digitales. La Ley Orgánica **7/2021** regula los tratamientos de autoridades competentes con fines penales y de prevención de amenazas a la seguridad pública.
+<mark>El art. **18.4 CE** ordena limitar por ley el uso de la informática para garantizar el honor, la intimidad y los derechos. El Reglamento (UE) **2016/679** (RGPD) es directamente aplicable desde el **25 de mayo de 2018**.</mark> La Ley Orgánica **3/2018** (LOPDGDD) desarrolla su aplicación en España y regula los derechos digitales. La Ley Orgánica **7/2021** regula los tratamientos de autoridades competentes con fines penales y de prevención de amenazas a la seguridad pública.
 
 ### 1.2. Estructura del RGPD y de la LOPDGDD
 
-En el RGPD, los principios se regulan en los arts. 5–11, los derechos en los arts. 12–23 y las obligaciones en los arts. 24–43. El **título X** de la LOPDGDD (arts. 79–97) regula los derechos digitales.
+<mark>En el RGPD, los principios se regulan en los arts. 5–11, los derechos en los arts. 12–23 y las obligaciones en los arts. 24–43. El **título X** de la LOPDGDD (arts. 79–97) regula los derechos digitales.</mark>
 
 ### 1.3. Ámbito de aplicación del RGPD (arts. 2–3)
 
-El RGPD se aplica al tratamiento total o parcialmente automatizado y al manual que forma parte de un fichero o está destinado a integrarse en él. Comprende las actividades de establecimientos en la Unión, aunque el tratamiento se realice fuera. También alcanza a responsables o encargados sin establecimiento en la Unión que ofrecen bienes o servicios a personas que se encuentren en ella o controlan su comportamiento dentro de ella. La oferta puede ser gratuita.
+<mark>El RGPD se aplica al tratamiento total o parcialmente automatizado y al manual que forma parte de un fichero o está destinado a integrarse en él.</mark> Comprende las actividades de establecimientos en la Unión, aunque el tratamiento se realice fuera. También alcanza a responsables o encargados sin establecimiento en la Unión que ofrecen bienes o servicios a personas que se encuentren en ella o controlan su comportamiento dentro de ella. La oferta puede ser gratuita.
 
 Quedan fuera las actividades exclusivamente personales o domésticas y los tratamientos con fines penales sujetos a su régimen específico. Las instituciones y organismos de la Unión se rigen por el Reglamento (UE) 2018/1725.
 
@@ -28,7 +28,7 @@ Quedan fuera las actividades exclusivamente personales o domésticas y los trata
 | Elaboración de perfiles | Tratamiento automatizado que evalúa aspectos personales. |
 | Seudonimización | Los datos solo se atribuyen a una persona mediante información adicional, que se guarda por separado y se protege. |
 
-Los datos seudonimizados siguen siendo personales cuando la persona puede identificarse con información adicional. Los datos anónimos quedan fuera del RGPD si la persona ya no es identificable por medios razonablemente utilizables (considerando 26).
+<mark>Los datos seudonimizados siguen siendo personales cuando la persona puede identificarse con información adicional. Los datos anónimos quedan fuera del RGPD si la persona ya no es identificable por medios razonablemente utilizables (considerando 26).</mark>
 
 ![Comparación de datos seudonimizados mediante códigos y datos anonimizados.](../../recursos/imagenes/seudonimizacion-anonimizacion.svg)
 
@@ -38,7 +38,7 @@ Los datos seudonimizados siguen siendo personales cuando la persona puede identi
 
 | Principio (art. 5 RGPD) | Regla |
 | --- | --- |
-| Licitud, lealtad y transparencia | Base jurídica, trato leal e información comprensible. |
+| <mark>Licitud, lealtad y transparencia</mark> | <mark>Base jurídica, trato leal e información comprensible.</mark> |
 | Limitación de finalidad | Fines determinados, explícitos y legítimos y usos compatibles. |
 | Minimización | Solo los datos necesarios. |
 | Exactitud | Datos correctos y actualizados cuando proceda. |
@@ -46,7 +46,7 @@ Los datos seudonimizados siguen siendo personales cuando la persona puede identi
 | Integridad y confidencialidad | Protección frente a tratamiento ilícito y pérdida o daño. |
 | Responsabilidad proactiva | Cumplir y demostrar el cumplimiento. |
 
-El archivo en interés público, la investigación y la estadística son usos ulteriores compatibles cuando se cumplen las garantías del art. 89. El deber de confidencialidad subsiste al finalizar la relación (art. 5 LOPDGDD).
+<mark>El archivo en interés público, la investigación y la estadística son usos ulteriores compatibles cuando se cumplen las garantías del art. 89. El deber de confidencialidad subsiste al finalizar la relación (art. 5 LOPDGDD).</mark>
 
 ### 2.2. Bases jurídicas (art. 6 RGPD)
 
@@ -59,21 +59,21 @@ El archivo en interés público, la investigación y la estadística son usos ul
 | Interés público o poderes públicos (e) | Necesario para una misión de interés público o para ejercer potestades atribuidas al responsable. |
 | Interés legítimo (f) | Necesario para intereses legítimos del responsable o de terceros, siempre que no prevalezcan los derechos e intereses del afectado. |
 
-En España, la obligación legal requiere norma de la UE o con rango de ley; la misión de interés público o el ejercicio de poderes públicos requiere una competencia atribuida por norma con rango de ley (art. 8 LOPDGDD).
+<mark>En España, la obligación legal requiere norma de la UE o con rango de ley; la misión de interés público o el ejercicio de poderes públicos requiere una competencia atribuida por norma con rango de ley (art. 8 LOPDGDD).</mark>
 
 Las autoridades públicas no pueden utilizar la base del interés legítimo para tratamientos realizados en el ejercicio de sus funciones. El consentimiento no es un requisito general cuando existe otra base jurídica válida.
 
 ### 2.3. Consentimiento (arts. 7–8 RGPD y 6–7 LOPDGDD)
 
-El consentimiento debe ser **libre, específico, informado e inequívoco**, mediante declaración o acción afirmativa. El silencio y las casillas premarcadas quedan excluidos. El responsable debe poder acreditarlo y su retirada ha de ser tan fácil como otorgarlo. La retirada respeta la licitud del tratamiento anterior.
+<mark>El consentimiento debe ser **libre, específico, informado e inequívoco**, mediante declaración o acción afirmativa. El silencio y las casillas premarcadas quedan excluidos. El responsable debe poder acreditarlo y su retirada ha de ser tan fácil como otorgarlo. La retirada respeta la licitud del tratamiento anterior.</mark>
 
 En servicios digitales ofrecidos directamente a menores, el RGPD fija **16 años** y permite a los Estados reducir la edad hasta **13**. En España el umbral general es **14 años**, con la excepción de los actos para los que la ley exige asistencia. Por debajo de esa edad consienten quienes ejercen la patria potestad o tutela.
 
 ### 2.4. Categorías especiales de datos (art. 9 RGPD)
 
-El art. 9 RGPD prohíbe, como regla general, tratar datos de origen racial o étnico, opiniones políticas, convicciones religiosas o filosóficas, afiliación sindical, datos genéticos, biométricos dirigidos a identificar unívocamente, datos de salud, vida sexual u orientación sexual.
+<mark>El art. 9 RGPD prohíbe, como regla general, tratar datos de origen racial o étnico, opiniones políticas, convicciones religiosas o filosóficas, afiliación sindical, datos genéticos, biométricos dirigidos a identificar unívocamente, datos de salud, vida sexual u orientación sexual.</mark>
 
-El tratamiento exige una base del art. 6 y una excepción del art. 9.2, como el consentimiento explícito, intereses vitales cuando la persona no puede consentir, reclamaciones, interés público esencial, asistencia sanitaria o investigación con garantías. El art. 9 LOPDGDD impide levantar la prohibición con el solo consentimiento si la finalidad principal es identificar ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico.
+El tratamiento exige una base del art. 6 y una excepción del art. 9.2, como el consentimiento explícito, intereses vitales cuando la persona no puede consentir, reclamaciones, interés público esencial, asistencia sanitaria o investigación con garantías. <mark>El art. 9 LOPDGDD impide levantar la prohibición con el solo consentimiento si la finalidad principal es identificar ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico.</mark>
 
 Las condenas e infracciones penales tienen un régimen propio en el **art. 10 RGPD**: control de una autoridad pública o habilitación por el Derecho de la Unión o nacional con garantías adecuadas.
 
@@ -81,27 +81,27 @@ Las condenas e infracciones penales tienen un régimen propio en el **art. 10 RG
 
 ### 3.1. Sujetos del tratamiento y distribución de responsabilidades
 
-El <u>responsable</u> determina los fines y medios. El <u>encargado</u> trata los datos por cuenta del responsable y conforme a sus instrucciones. Si determina fines y medios infringiendo el RGPD, se convierte en responsable de ese tratamiento (art. 28.10).
+<mark>El <u>responsable</u> determina los fines y medios. El <u>encargado</u> trata los datos por cuenta del responsable y conforme a sus instrucciones. Si determina fines y medios infringiendo el RGPD, se convierte en responsable de ese tratamiento (art. 28.10).</mark>
 
 Los <u>corresponsables</u> determinan conjuntamente fines y medios y distribuyen obligaciones en un acuerdo. El interesado puede ejercer los derechos frente a cualquiera de ellos (art. 26). El destinatario es quien recibe los datos. El representante del art. 27 es la persona física o jurídica establecida en la Unión que el operador no establecido designa por escrito cuando corresponde.
 
 ### 3.2. Delegado de protección de datos (arts. 37–39 RGPD y 34–37 LOPDGDD)
 
-El <u>delegado de protección de datos</u> (DPD) es obligatorio si trata datos una autoridad u organismo público, salvo los tribunales en su función judicial, o si las actividades principales implican observación habitual y sistemática a gran escala o tratamiento a gran escala de datos especiales o penales (art. 37 RGPD). El art. 34.1 LOPDGDD enumera otros sujetos obligados, como colegios profesionales y centros docentes.
+<mark>El <u>delegado de protección de datos</u> (DPD) es obligatorio si trata datos una autoridad u organismo público, salvo los tribunales en su función judicial, o si las actividades principales implican observación habitual y sistemática a gran escala o tratamiento a gran escala de datos especiales o penales (art. 37 RGPD).</mark> El art. 34.1 LOPDGDD enumera otros sujetos obligados, como colegios profesionales y centros docentes.
 
-El DPD informa, asesora, supervisa, coopera con la autoridad y asesora sobre la evaluación de impacto. Actúa sin instrucciones y rinde cuentas al nivel directivo más alto. Sus datos de contacto se publican. En España, las designaciones, nombramientos y ceses se comunican en **10 días hábiles** (art. 34.3 y DA 3.ª LOPDGDD).
+<mark>El DPD informa, asesora, supervisa, coopera con la autoridad y asesora sobre la evaluación de impacto.</mark> Actúa sin instrucciones y rinde cuentas al nivel directivo más alto. Sus datos de contacto se publican. En España, las designaciones, nombramientos y ceses se comunican en **10 días hábiles** (art. 34.3 y DA 3.ª LOPDGDD).
 
 ## 4. Derechos de las personas
 
 ### 4.1. Transparencia y derecho de información (arts. 12–14 RGPD y 11 LOPDGDD)
 
-Se informa sobre responsable, finalidad, base jurídica, destinatarios, conservación, derechos y demás extremos de los arts. 13–14 RGPD. Si los datos se obtienen del interesado, se informa **en la recogida**. Si proceden de otras fuentes, se informa en un plazo razonable de hasta **1 mes**, antes o en el primer contacto con el interesado o en la primera comunicación de datos a otro destinatario, si ocurren antes. En la información por capas, la primera indica responsable, finalidad y posibilidad de ejercer derechos. Para datos de otras fuentes se añaden categorías y procedencia (art. 11 LOPDGDD).
+<mark>Se informa sobre responsable, finalidad, base jurídica, destinatarios, conservación, derechos y demás extremos de los arts. 13–14 RGPD. Si los datos se obtienen del interesado, se informa **en la recogida**. Si proceden de otras fuentes, se informa en un plazo razonable de hasta **1 mes**, antes o en el primer contacto con el interesado o en la primera comunicación de datos a otro destinatario, si ocurren antes.</mark> En la información por capas, la primera indica responsable, finalidad y posibilidad de ejercer derechos. Para datos de otras fuentes se añaden categorías y procedencia (art. 11 LOPDGDD).
 
 ### 4.2. Derechos del interesado (arts. 15–22 RGPD y 12–18 LOPDGDD)
 
 #### 4.2.1. Acceso y rectificación
 
-El <u>acceso</u> (art. 15) permite saber si se tratan los datos, obtener una copia y conocer aspectos como la finalidad, los destinatarios y el plazo de conservación. La primera copia es gratuita. La <u>rectificación</u> (art. 16) permite corregir datos inexactos y completar los incompletos sin dilación indebida.
+<mark>El <u>acceso</u> (art. 15) permite saber si se tratan los datos, obtener una copia y conocer aspectos como la finalidad, los destinatarios y el plazo de conservación.</mark> La primera copia es gratuita. La <u>rectificación</u> (art. 16) permite corregir datos inexactos y completar los incompletos sin dilación indebida.
 
 #### 4.2.2. Supresión, limitación y bloqueo
 
@@ -127,11 +127,11 @@ Las limitaciones legislativas de derechos deben respetar su contenido esencial, 
 
 ### 4.3. Ejercicio de los derechos (art. 12 RGPD)
 
-El responsable facilita medios accesibles para ejercer los derechos y responde en **1 mes** desde la recepción. Puede ampliar hasta **2 meses adicionales** por complejidad o número de solicitudes, informando de los motivos dentro del primer mes. La actuación es gratuita por regla general. Ante solicitudes manifiestamente infundadas o excesivas, puede cobrar un canon razonable o negarse a actuar. Si no actúa, debe comunicar los motivos y las vías de reclamación en un mes. Si existen dudas razonables sobre la identidad, puede pedir información adicional.
+<mark>El responsable facilita medios accesibles para ejercer los derechos y responde en **1 mes** desde la recepción.</mark> Puede ampliar hasta **2 meses adicionales** por complejidad o número de solicitudes, informando de los motivos dentro del primer mes. La actuación es gratuita por regla general. Ante solicitudes manifiestamente infundadas o excesivas, puede cobrar un canon razonable o negarse a actuar. Si no actúa, debe comunicar los motivos y las vías de reclamación en un mes. Si existen dudas razonables sobre la identidad, puede pedir información adicional.
 
 ### 4.4. Datos de personas fallecidas (art. 3 LOPDGDD)
 
-Aunque el RGPD no protege directamente los datos de fallecidos, la ley española permite a familiares, personas vinculadas de hecho y herederos solicitar acceso, rectificación o supresión, salvo prohibición expresa del fallecido o establecida por ley. La prohibición no afecta al acceso de herederos a datos patrimoniales.
+<mark>Aunque el RGPD no protege directamente los datos de fallecidos, la ley española permite a familiares, personas vinculadas de hecho y herederos solicitar acceso, rectificación o supresión, salvo prohibición expresa del fallecido o establecida por ley.</mark> La prohibición no afecta al acceso de herederos a datos patrimoniales.
 
 También pueden actuar las personas expresamente designadas por el fallecido y, en los supuestos legales, representantes de menores, Ministerio Fiscal y personas con funciones de apoyo a personas con discapacidad.
 
@@ -139,7 +139,7 @@ También pueden actuar las personas expresamente designadas por el fallecido y, 
 
 ### 5.1. Responsabilidad proactiva y protección desde el diseño (arts. 24–25 RGPD)
 
-El responsable implanta y revisa medidas técnicas y organizativas adecuadas a la naturaleza, alcance, contexto, finalidad y riesgos del tratamiento, y puede demostrar su cumplimiento.
+<mark>El responsable implanta y revisa medidas técnicas y organizativas adecuadas a la naturaleza, alcance, contexto, finalidad y riesgos del tratamiento, y puede demostrar su cumplimiento.</mark>
 
 | Garantía | Finalidad |
 | --- | --- |
@@ -148,39 +148,39 @@ El responsable implanta y revisa medidas técnicas y organizativas adecuadas a l
 
 ### 5.2. Contrato de encargo (art. 28 RGPD)
 
-El encargo se regula mediante contrato u otro acto vinculante, **por escrito**, también en formato electrónico (art. 28 RGPD). Concreta objeto, duración, finalidad, datos y obligaciones. El encargado sigue instrucciones documentadas, garantiza confidencialidad y seguridad y ayuda al responsable a cumplir sus obligaciones. Al acabar, devuelve o suprime los datos según la elección del responsable y elimina las copias, salvo obligación legal de conservación.
+<mark>El encargo se regula mediante contrato u otro acto vinculante, **por escrito**, también en formato electrónico (art. 28 RGPD).</mark> Concreta objeto, duración, finalidad, datos y obligaciones. El encargado sigue instrucciones documentadas, garantiza confidencialidad y seguridad y ayuda al responsable a cumplir sus obligaciones. Al acabar, devuelve o suprime los datos según la elección del responsable y elimina las copias, salvo obligación legal de conservación.
 
 El subencargo exige autorización previa escrita, específica o general. Si es general, el encargado comunica los cambios previstos para que el responsable pueda oponerse.
 
 ### 5.3. Registro de actividades de tratamiento (art. 30 RGPD y 31 LOPDGDD)
 
-El <u>registro de actividades de tratamiento</u> consta por escrito, también en formato electrónico, y queda a disposición de la autoridad. El responsable registra, entre otros datos, fines, categorías de interesados y datos, y destinatarios. El encargado registra las categorías de tratamientos por cuenta de cada responsable.
+<mark>El <u>registro de actividades de tratamiento</u> consta por escrito, también en formato electrónico, y queda a disposición de la autoridad. El responsable registra, entre otros datos, fines, categorías de interesados y datos, y destinatarios. El encargado registra las categorías de tratamientos por cuenta de cada responsable.</mark>
 
 La excepción para organizaciones con menos de **250 trabajadores** solo alcanza a tratamientos ocasionales sin riesgo para las personas y sin datos especiales ni penales. Los sujetos del art. 77.1 LOPDGDD publican un inventario electrónico con la **base jurídica** de cada actividad (art. 31).
 
 ### 5.4. Seguridad del tratamiento (art. 32 RGPD)
 
-Responsable y encargado adoptan medidas **adecuadas al riesgo** según el estado de la técnica, los costes y las características del tratamiento. El art. 32 RGPD contempla seudonimización, cifrado, confidencialidad, integridad, disponibilidad, resiliencia, restauración y verificación periódica. En el sector público se aplica también el Esquema Nacional de Seguridad (DA 1.ª LOPDGDD).
+<mark>Responsable y encargado adoptan medidas **adecuadas al riesgo** según el estado de la técnica, los costes y las características del tratamiento.</mark> El art. 32 RGPD contempla seudonimización, cifrado, confidencialidad, integridad, disponibilidad, resiliencia, restauración y verificación periódica. En el sector público se aplica también el Esquema Nacional de Seguridad (DA 1.ª LOPDGDD).
 
 ### 5.5. Violaciones de seguridad (arts. 33–34 RGPD)
 
-Una <u>violación de seguridad</u> causa destrucción, pérdida, alteración, divulgación o acceso no autorizado a datos personales.
+<mark>Una <u>violación de seguridad</u> causa destrucción, pérdida, alteración, divulgación o acceso no autorizado a datos personales.</mark>
 
 | Comunicación | Umbral y plazo |
 | --- | --- |
-| Encargado al responsable | Sin dilación indebida desde que tenga constancia. |
-| Responsable a la autoridad | Sin dilación indebida y, si es posible, dentro de **72 horas** desde que tenga constancia, salvo que sea improbable un riesgo para los derechos y libertades de las personas. Si se retrasa, explica los motivos. |
-| Responsable a las personas afectadas | Sin dilación indebida si es probable un **alto riesgo** para sus derechos y libertades. El art. 34.3 exime, entre otros supuestos, si los datos eran ininteligibles gracias a medidas como el cifrado o el alto riesgo ha desaparecido. Si el esfuerzo es desproporcionado, procede una comunicación pública o equivalente. |
+| <mark>Encargado al responsable</mark> | <mark>Sin dilación indebida desde que tenga constancia.</mark> |
+| <mark>Responsable a la autoridad</mark> | <mark>Sin dilación indebida y, si es posible, dentro de **72 horas** desde que tenga constancia, salvo que sea improbable un riesgo para los derechos y libertades de las personas. Si se retrasa, explica los motivos.</mark> |
+| <mark>Responsable a las personas afectadas</mark> | <mark>Sin dilación indebida si es probable un **alto riesgo** para sus derechos y libertades. El art. 34.3 exime, entre otros supuestos, si los datos eran ininteligibles gracias a medidas como el cifrado o el alto riesgo ha desaparecido. Si el esfuerzo es desproporcionado, procede una comunicación pública o equivalente.</mark> |
 
 El responsable documenta **todas** las brechas, con hechos, efectos y medidas de corrección, aunque no deba notificarlas (art. 33.5).
 
 ### 5.6. Evaluación de impacto y consulta previa (arts. 35–36 RGPD)
 
-La <u>evaluación de impacto</u> se hace antes de iniciar un tratamiento que probablemente entrañe un **alto riesgo**. Es obligatoria, entre otros casos, al evaluar sistemáticamente aspectos personales para decisiones significativas, tratar a gran escala datos especiales o penales, u observar a gran escala zonas de acceso público (art. 35.3). Si persiste un alto riesgo aun con las medidas previstas, se consulta antes del tratamiento a la autoridad de control (art. 36).
+<mark>La <u>evaluación de impacto</u> se hace antes de iniciar un tratamiento que probablemente entrañe un **alto riesgo**.</mark> Es obligatoria, entre otros casos, al evaluar sistemáticamente aspectos personales para decisiones significativas, tratar a gran escala datos especiales o penales, u observar a gran escala zonas de acceso público (art. 35.3). Si persiste un alto riesgo aun con las medidas previstas, se consulta antes del tratamiento a la autoridad de control (art. 36).
 
 ### 5.7. Códigos de conducta, certificación y acreditación (arts. 40–43 RGPD y 38–39 LOPDGDD)
 
-Los códigos de conducta concretan la aplicación del RGPD en determinados sectores. La certificación es voluntaria, dura hasta **3 años** y puede renovarse mientras se cumplan los requisitos (art. 42). La certificación no altera la responsabilidad del responsable ni del encargado.
+<mark>Los códigos de conducta concretan la aplicación del RGPD en determinados sectores. La certificación es voluntaria, dura hasta **3 años** y puede renovarse mientras se cumplan los requisitos (art. 42). La certificación no altera la responsabilidad del responsable ni del encargado.</mark>
 
 ## 6. Tratamientos específicos y transferencias internacionales
 
@@ -194,13 +194,13 @@ La LOPDGDD regula los datos de contacto profesional (art. 19), las operaciones m
 
 La inclusión de deudas en sistemas de información crediticia exige, entre otras condiciones, deuda cierta, vencida y exigible, no sometida a reclamación en los términos del art. 20, e información previa al deudor sobre la posibilidad de inclusión. No pueden incorporarse deudas cuyo principal sea inferior a 50 euros (DA 6.ª).
 
-Los datos se conservan mientras persista el incumplimiento, con máximo de cinco años desde el vencimiento. La entidad gestora notifica la inclusión e informa de los derechos dentro de los 30 días siguientes a la comunicación de la deuda al sistema; los datos permanecen bloqueados durante ese plazo.
+<mark>Los datos se conservan mientras persista el incumplimiento, con máximo de cinco años desde el vencimiento.</mark> La entidad gestora notifica la inclusión e informa de los derechos dentro de los 30 días siguientes a la comunicación de la deuda al sistema; los datos permanecen bloqueados durante ese plazo.
 
 #### 6.1.3. Videovigilancia (art. 22)
 
 La videovigilancia tiene por finalidad preservar la seguridad de personas, bienes e instalaciones. Las imágenes solo pueden abarcar la vía pública en la medida imprescindible para la finalidad de seguridad, salvo supuestos específicos de instalaciones estratégicas. Se informa mediante distintivo visible con existencia del tratamiento, identidad del responsable y posibilidad de ejercer derechos.
 
-El plazo máximo ordinario de conservación es de **1 mes** desde captación. Cuando se conservan imágenes para acreditar actos contra personas, bienes o instalaciones, deben ponerse a disposición de la autoridad competente en un máximo de **72 horas** desde el conocimiento de la existencia de la grabación. No se aplica a estos tratamientos el bloqueo del art. 32.
+<mark>El plazo máximo ordinario de conservación es de **1 mes** desde captación. Cuando se conservan imágenes para acreditar actos contra personas, bienes o instalaciones, deben ponerse a disposición de la autoridad competente en un máximo de **72 horas** desde el conocimiento de la existencia de la grabación.</mark> No se aplica a estos tratamientos el bloqueo del art. 32.
 
 La videovigilancia laboral se rige adicionalmente por el art. 89 LOPDGDD.
 
@@ -212,17 +212,17 @@ Quien pretenda realizar mercadotecnia directa debe consultar previamente los sis
 
 ### 6.2. Transferencias internacionales (arts. 44–50 RGPD)
 
-El capítulo V del RGPD distingue las <u>decisiones de adecuación</u> adoptadas por la **Comisión Europea** (art. 45), las garantías adecuadas, como cláusulas tipo y normas corporativas vinculantes aprobadas para un grupo (arts. 46–47), y las excepciones para situaciones específicas (art. 49).
+<mark>El capítulo V del RGPD distingue las <u>decisiones de adecuación</u> adoptadas por la **Comisión Europea** (art. 45), las garantías adecuadas, como cláusulas tipo y normas corporativas vinculantes aprobadas para un grupo (arts. 46–47), y las excepciones para situaciones específicas (art. 49).</mark>
 
 ## 7. Autoridades de protección de datos y tutela
 
 ### 7.1. Autoridades de control (arts. 51–59 RGPD)
 
-Cada Estado miembro establece una o varias autoridades independientes de control. Sus funciones incluyen investigar, resolver reclamaciones, ordenar medidas correctoras y asesorar (arts. 51, 57–58). En tratamientos transfronterizos puede intervenir una autoridad principal (art. 56). El Comité Europeo de Protección de Datos promueve la aplicación coherente del RGPD.
+<mark>Cada Estado miembro establece una o varias autoridades independientes de control. Sus funciones incluyen investigar, resolver reclamaciones, ordenar medidas correctoras y asesorar (arts. 51, 57–58).</mark> En tratamientos transfronterizos puede intervenir una autoridad principal (art. 56). El Comité Europeo de Protección de Datos promueve la aplicación coherente del RGPD.
 
 ### 7.2. Agencia Española de Protección de Datos (AEPD)
 
-La AEPD es una autoridad administrativa independiente de ámbito estatal, con personalidad jurídica propia, plena capacidad pública y privada y autonomía en el ejercicio de sus competencias. Se relaciona con el Gobierno a través del Ministerio de Justicia (arts. 44–50 LOPDGDD y RD 389/2021).
+<mark>La AEPD es una autoridad administrativa independiente de ámbito estatal, con personalidad jurídica propia, plena capacidad pública y privada y autonomía en el ejercicio de sus competencias. Se relaciona con el Gobierno a través del Ministerio de Justicia (arts. 44–50 LOPDGDD y RD 389/2021).</mark>
 
 Ejerce las funciones y potestades de los arts. 57–58 RGPD, además de las atribuidas por otras normas (art. 47 LOPDGDD). Las autoridades autonómicas actúan dentro de las competencias del art. 57 LOPDGDD.
 
@@ -232,15 +232,15 @@ La Presidencia y su Adjunto se nombran por real decreto conforme al procedimient
 
 #### 7.2.2. Consejo Consultivo (art. 49)
 
-El Consejo Consultivo asesora a la Presidencia de la AEPD. Sus dictámenes **no son vinculantes** (art. 49 LOPDGDD).
+<mark>El Consejo Consultivo asesora a la Presidencia de la AEPD. Sus dictámenes **no son vinculantes** (art. 49 LOPDGDD).</mark>
 
 ### 7.3. Reclamaciones y procedimientos (arts. 63–69 LOPDGDD)
 
-La LOPDGDD distingue los procedimientos iniciados por falta de atención a los derechos y los relativos a una posible infracción (arts. 63–69). La admisión, inadmisión o remisión a la autoridad principal debe notificarse en **3 meses**. Si vence el plazo sin notificación, prosigue la tramitación, sin perjuicio del archivo expreso posterior (art. 65.5).
+<mark>La LOPDGDD distingue los procedimientos iniciados por falta de atención a los derechos y los relativos a una posible infracción (arts. 63–69).</mark> La admisión, inadmisión o remisión a la autoridad principal debe notificarse en **3 meses**. Si vence el plazo sin notificación, prosigue la tramitación, sin perjuicio del archivo expreso posterior (art. 65.5).
 
 ### 7.4. Tutela judicial e indemnización (arts. 78–82 RGPD)
 
-El RGPD reconoce la reclamación ante una autoridad de control (art. 77), la tutela judicial frente a sus decisiones o frente al responsable o encargado (arts. 78–79) y la indemnización por daños materiales o inmateriales (art. 82).
+<mark>El RGPD reconoce la reclamación ante una autoridad de control (art. 77), la tutela judicial frente a sus decisiones o frente al responsable o encargado (arts. 78–79) y la indemnización por daños materiales o inmateriales (art. 82).</mark>
 
 ## 8. Régimen sancionador
 
@@ -251,7 +251,7 @@ El RGPD reconoce la reclamación ante una autoridad de control (art. 77), la tut
 | Obligaciones de responsables y encargados, seguridad, DPD, certificación y otros supuestos del art. 83.4 | 10 millones de euros o, para empresas, 2 % del volumen de negocio total anual global del ejercicio financiero anterior, si es superior. |
 | Principios, bases jurídicas, derechos, transferencias internacionales y supuestos de los arts. 83.5–6, incluido incumplimiento de órdenes de la autoridad | 20 millones de euros o, para empresas, 4 % del volumen de negocio total anual global del ejercicio financiero anterior, si es superior. |
 
-Si una misma operación o varias operaciones vinculadas infringen distintas disposiciones de forma dolosa o negligente, la multa total tiene como tope el de la infracción más grave (art. 83.3). La cuantía depende de naturaleza, gravedad, duración, intencionalidad o negligencia, daños, cooperación, reincidencia y demás criterios legales. El art. 76 LOPDGDD añade factores como beneficios obtenidos, afectación de menores y designación voluntaria de DPD. Si la AEPD impone a una persona jurídica una sanción superior a un millón de euros, se publica en el BOE su identificación, infracción e importe.
+<mark>Si una misma operación o varias operaciones vinculadas infringen distintas disposiciones de forma dolosa o negligente, la multa total tiene como tope el de la infracción más grave (art. 83.3).</mark> La cuantía depende de naturaleza, gravedad, duración, intencionalidad o negligencia, daños, cooperación, reincidencia y demás criterios legales. El art. 76 LOPDGDD añade factores como beneficios obtenidos, afectación de menores y designación voluntaria de DPD. Si la AEPD impone a una persona jurídica una sanción superior a un millón de euros, se publica en el BOE su identificación, infracción e importe.
 
 ### 8.2. Prescripción de infracciones y sanciones (arts. 72–75 y 78 LOPDGDD)
 
@@ -273,11 +273,11 @@ La ley española clasifica las infracciones a efectos de prescripción, sin sust
 | 40.001–300.000 € | 2 años |
 | Más de 300.000 € | 3 años |
 
-La prescripción de la infracción comienza con su comisión; la de la sanción, al día siguiente de que la resolución sea ejecutable o finalice el plazo de recurso. Interrumpe la prescripción el inicio del procedimiento sancionador o de ejecución, respectivamente, con conocimiento del interesado. Vuelve a transcurrir el plazo si queda paralizado más de seis meses por causa no imputable al infractor.
+<mark>La prescripción de la infracción comienza con su comisión; la de la sanción, al día siguiente de que la resolución sea ejecutable o finalice el plazo de recurso.</mark> Interrumpe la prescripción el inicio del procedimiento sancionador o de ejecución, respectivamente, con conocimiento del interesado. Vuelve a transcurrir el plazo si queda paralizado más de seis meses por causa no imputable al infractor.
 
 ### 8.3. Régimen de determinadas entidades públicas (art. 77 LOPDGDD)
 
-Se aplica, entre otras entidades, a órganos constitucionales y análogos autonómicos, órganos jurisdiccionales, Administraciones estatal, autonómica y local, organismos públicos y entidades de Derecho público vinculadas, autoridades administrativas independientes, Banco de España, corporaciones de Derecho público en ejercicio de potestades públicas, fundaciones del sector público, universidades públicas, consorcios y grupos parlamentarios o políticos de corporaciones locales.
+<mark>Se aplica, entre otras entidades, a órganos constitucionales y análogos autonómicos, órganos jurisdiccionales, Administraciones estatal, autonómica y local, organismos públicos y entidades de Derecho público vinculadas, autoridades administrativas independientes, Banco de España, corporaciones de Derecho público en ejercicio de potestades públicas, fundaciones del sector público, universidades públicas, consorcios y grupos parlamentarios o políticos de corporaciones locales.</mark>
 
 Ante una infracción, la autoridad declara su existencia y establece, cuando proceda, medidas para cesar la conducta o corregir sus efectos, **sin multa administrativa** del art. 58.2.i RGPD. Si existen indicios suficientes, propone actuaciones disciplinarias. Cuando la infracción sea imputable a autoridades o directivos y se acredite que desatendieron informes técnicos o recomendaciones, se incluye amonestación con identificación del cargo y publicación oficial. Puede proceder la indemnización por los daños sufridos en los términos del art. 82 RGPD.
 
@@ -292,21 +292,21 @@ Las actuaciones y resoluciones se comunican al Defensor del Pueblo o institució
 | 79 | Los derechos constitucionales y de los tratados son plenamente aplicables en Internet. |
 | 80–82 | Neutralidad de Internet, acceso universal y seguridad digital. |
 | 83–84 | Educación digital y protección de menores en Internet. |
-| 85–86 | Rectificación en Internet y aviso visible de actualización si hechos posteriores dejan desfasada una noticia y causan perjuicio a la persona afectada, previa solicitud motivada. |
+| <mark>85–86</mark> | <mark>Rectificación en Internet y aviso visible de actualización si hechos posteriores dejan desfasada una noticia y causan perjuicio a la persona afectada, previa solicitud motivada.</mark> |
 
 ### 9.2. Derechos digitales en el ámbito laboral (arts. 87–91)
 
 | Art. LOPDGDD | Regla |
 | --- | --- |
 | 87 | Intimidad en dispositivos de trabajo. El empleador establece criterios de uso e informa. |
-| 88 | Desconexión digital fuera del tiempo de trabajo. Política interna previa audiencia de la representación de los trabajadores. |
+| <mark>88</mark> | <mark>Desconexión digital fuera del tiempo de trabajo. Política interna previa audiencia de la representación de los trabajadores.</mark> |
 | 89 | Videovigilancia laboral con información previa. Quedan excluidos vestuarios, aseos, comedores y lugares análogos de descanso o esparcimiento. |
 | 90 | Geolocalización: información previa, expresa, clara e inequívoca sobre su existencia y características. |
 | 91 | Garantías adicionales por negociación colectiva. |
 
 ### 9.3. Menores, olvido, portabilidad y testamento digital (arts. 92–97)
 
-Los arts. 92 y 94 protegen los datos de menores en Internet y redes sociales. El art. 93 permite retirar, en los supuestos legales, enlaces en resultados de búsquedas por el nombre del interesado. El art. 94 regula la supresión en redes, incluidos los datos facilitados durante la minoría de edad. El art. 95 regula la portabilidad de contenidos en redes sociales. El art. 96 regula el testamento digital y el art. 97, las políticas de impulso.
+<mark>Los arts. 92 y 94 protegen los datos de menores en Internet y redes sociales.</mark> El art. 93 permite retirar, en los supuestos legales, enlaces en resultados de búsquedas por el nombre del interesado. <mark>El art. 94 regula la supresión en redes, incluidos los datos facilitados durante la minoría de edad.</mark> El art. 95 regula la portabilidad de contenidos en redes sociales. El art. 96 regula el testamento digital y el art. 97, las políticas de impulso.
 
 #### 9.3.1. Testamento digital y datos de fallecidos
 
@@ -318,20 +318,20 @@ Se respetan las prohibiciones expresas, sin afectar al acceso de los herederos a
 
 ### 10.1. Objeto y legislación aplicable
 
-El Reglamento (UE) 2024/1689, Reglamento de Inteligencia Artificial (RIA o AI Act), es directamente aplicable. Armoniza la introducción en el mercado, la puesta en servicio y el uso de sistemas de IA en la Unión para proteger la salud, la seguridad y los derechos fundamentales, y facilitar la innovación y el funcionamiento del mercado interior.
+<mark>El Reglamento (UE) 2024/1689, Reglamento de Inteligencia Artificial (RIA o AI Act), es directamente aplicable.</mark> Armoniza la introducción en el mercado, la puesta en servicio y el uso de sistemas de IA en la Unión para proteger la salud, la seguridad y los derechos fundamentales, y facilitar la innovación y el funcionamiento del mercado interior.
 
 ### 10.2. Calendario de aplicación
 
 | Calendario del RIA (art. 113, modificado por Reglamento (UE) 2026/1744) | Fecha |
 | --- | --- |
-| Disposiciones generales y primeras prohibiciones | **2 de febrero de 2025**. |
-| Organismos notificados, modelos de uso general, gobernanza, confidencialidad y sanciones, salvo art. 101 | **2 de agosto de 2025**. |
-| Aplicación general | **2 de agosto de 2026**. |
-| Nuevas prohibiciones del art. 5 | **2 de diciembre de 2026**. |
-| Alto riesgo del art. 6.2 y anexo III, capítulo III, secciones 1–3 salvo art. 6.5 | **2 de diciembre de 2027**. |
-| Alto riesgo del art. 6.1 y anexo I, mismas secciones y excepción | **2 de agosto de 2028**. |
+| <mark>Disposiciones generales y primeras prohibiciones</mark> | <mark>**2 de febrero de 2025**.</mark> |
+| <mark>Organismos notificados, modelos de uso general, gobernanza, confidencialidad y sanciones, salvo art. 101</mark> | <mark>**2 de agosto de 2025**.</mark> |
+| <mark>Aplicación general</mark> | <mark>**2 de agosto de 2026**.</mark> |
+| <mark>Nuevas prohibiciones del art. 5</mark> | <mark>**2 de diciembre de 2026**.</mark> |
+| <mark>Alto riesgo del art. 6.2 y anexo III, capítulo III, secciones 1–3 salvo art. 6.5</mark> | <mark>**2 de diciembre de 2027**.</mark> |
+| <mark>Alto riesgo del art. 6.1 y anexo I, mismas secciones y excepción</mark> | <mark>**2 de agosto de 2028**.</mark> |
 
-El art. 111 establece reglas transitorias para los sistemas y modelos ya introducidos, incluidas fechas específicas para usos de autoridades públicas y modelos de uso general preexistentes.
+<mark>El art. 111 establece reglas transitorias para los sistemas y modelos ya introducidos, incluidas fechas específicas para usos de autoridades públicas y modelos de uso general preexistentes.</mark>
 
 ### 10.3. Ámbito, conceptos y sujetos (arts. 2–4)
 
@@ -343,13 +343,13 @@ El Reglamento se aplica a proveedores que introducen sistemas o modelos en el me
 | Responsable del despliegue | Utiliza el sistema bajo su autoridad, fuera del uso personal no profesional. |
 | Importador y distribuidor | El importador introduce un sistema de un proveedor externo en la UE. El distribuidor lo comercializa dentro de la cadena de suministro. |
 
-El art. 4 exige que proveedores y responsables del despliegue adopten medidas de apoyo a la <u>alfabetización en IA</u> del personal y de quienes operen los sistemas en su nombre, según el contexto de uso.
+<mark>El art. 4 exige que proveedores y responsables del despliegue adopten medidas de apoyo a la <u>alfabetización en IA</u> del personal y de quienes operen los sistemas en su nombre, según el contexto de uso.</mark>
 
 ## 11. Clasificación de riesgos y obligaciones
 
 ### 11.1. Enfoque basado en el riesgo
 
-La finalidad y las condiciones de uso determinan la clasificación. Las obligaciones de transparencia pueden coexistir con las de alto riesgo. Los modelos de uso general tienen obligaciones propias.
+<mark>La finalidad y las condiciones de uso determinan la clasificación. Las obligaciones de transparencia pueden coexistir con las de alto riesgo. Los modelos de uso general tienen obligaciones propias.</mark>
 
 ### 11.2. Prácticas prohibidas (art. 5)
 
@@ -364,7 +364,7 @@ La finalidad y las condiciones de uso determinan la clasificación. Las obligaci
 | Categorización biométrica | Inferencia de determinadas categorías sensibles, con las excepciones legales. |
 | Identificación biométrica remota en tiempo real | En espacios de acceso público con fines policiales, salvo excepciones estrictamente tasadas. |
 
-Desde el **2 de diciembre de 2026** se aplican también las prohibiciones introducidas por el Reglamento (UE) 2026/1744 relativas a la generación o manipulación de material íntimo sexualmente explícito sin consentimiento y material de abuso sexual infantil, según los supuestos y excepciones del art. 5 modificado.
+<mark>Desde el **2 de diciembre de 2026** se aplican también las prohibiciones introducidas por el Reglamento (UE) 2026/1744 relativas a la generación o manipulación de material íntimo sexualmente explícito sin consentimiento y material de abuso sexual infantil, según los supuestos y excepciones del art. 5 modificado.</mark>
 
 ### 11.3. Sistemas de alto riesgo (art. 6 y anexos I y III)
 
@@ -373,18 +373,18 @@ Desde el **2 de diciembre de 2026** se aplican también las prohibiciones introd
 | Art. 6.1 y anexo I | El sistema es un producto regulado o componente de su seguridad y el producto requiere evaluación de conformidad por tercero. |
 | Art. 6.2 y anexo III | El uso está enumerado en el anexo, como biometría, infraestructuras críticas, educación, empleo, servicios esenciales, policía, migración, justicia o procesos democráticos. |
 
-Un uso del anexo III puede quedar fuera del alto riesgo si cumple las condiciones del art. 6.3. Si el sistema elabora perfiles de personas físicas, se considera de **alto riesgo**. Cuando el proveedor aplica la excepción, documenta la evaluación y registra el sistema conforme al art. 49.2.
+<mark>Un uso del anexo III puede quedar fuera del alto riesgo si cumple las condiciones del art. 6.3. Si el sistema elabora perfiles de personas físicas, se considera de **alto riesgo**.</mark> Cuando el proveedor aplica la excepción, documenta la evaluación y registra el sistema conforme al art. 49.2.
 
 ### 11.4. Requisitos y obligaciones de los sistemas de alto riesgo
 
-Los arts. 9–15 exigen gestión de riesgos, gobernanza de datos, documentación técnica, registros automáticos, transparencia e instrucciones de uso, **supervisión humana** (art. 14) y niveles adecuados de precisión, solidez y ciberseguridad.
+<mark>Los arts. 9–15 exigen gestión de riesgos, gobernanza de datos, documentación técnica, registros automáticos, transparencia e instrucciones de uso, **supervisión humana** (art. 14) y niveles adecuados de precisión, solidez y ciberseguridad.</mark>
 
 | Proveedor (art. 16 y ss.) | Responsable del despliegue (art. 26) |
 | --- | --- |
 | Garantiza la evaluación de conformidad, el marcado CE y el registro cuando procedan. | Sigue las instrucciones, asigna supervisión humana y vigila el funcionamiento. |
 | Mantiene la documentación y el sistema de calidad, adopta medidas correctoras y coopera con las autoridades. | Conserva los registros automáticos bajo su control al menos **6 meses**, salvo que la normativa aplicable disponga otra cosa. Informa de riesgos e incidentes en los supuestos legales. |
 
-El art. 27 exige al responsable del despliegue una **evaluación de impacto sobre los derechos fundamentales** antes del primer uso en determinados casos del anexo III. Afecta a organismos de Derecho público y entidades privadas que prestan servicios públicos, salvo los sistemas para infraestructuras críticas, y a usos de evaluación de solvencia o calificación crediticia y de evaluación de riesgos y fijación de precios en seguros de vida y salud. Si una evaluación de impacto de protección de datos ya cubre parte de esas obligaciones, la evaluación de derechos fundamentales la complementa (art. 27.4). Para los sistemas de alto riesgo del anexo III, esta obligación se aplica desde el **2 de diciembre de 2027** en los términos del art. 113.c.i.
+<mark>El art. 27 exige al responsable del despliegue una **evaluación de impacto sobre los derechos fundamentales** antes del primer uso en determinados casos del anexo III.</mark> Afecta a organismos de Derecho público y entidades privadas que prestan servicios públicos, salvo los sistemas para infraestructuras críticas, y a usos de evaluación de solvencia o calificación crediticia y de evaluación de riesgos y fijación de precios en seguros de vida y salud. Si una evaluación de impacto de protección de datos ya cubre parte de esas obligaciones, la evaluación de derechos fundamentales la complementa (art. 27.4). <mark>Para los sistemas de alto riesgo del anexo III, esta obligación se aplica desde el **2 de diciembre de 2027** en los términos del art. 113.c.i.</mark>
 
 ### 11.5. Transparencia (art. 50)
 
@@ -396,29 +396,29 @@ El art. 27 exige al responsable del despliegue una **evaluación de impacto sobr
 | Ultrafalsificaciones (deepfakes) | Revelación del carácter artificial o manipulado por el responsable del despliegue, con especialidades legales. |
 | Texto de interés público | Información sobre generación o manipulación artificial, con las excepciones legales de revisión humana y responsabilidad editorial. |
 
-La información a las personas se facilita de forma clara y accesible a más tardar en la primera interacción o exposición (art. 50.5). Los proveedores de sistemas que generan contenido sintético comercializados antes del 2 de agosto de 2026 debían adaptarse al marcado del art. 50.2 a más tardar el **2 de diciembre de 2026** (art. 111.4). Las directrices de la Comisión orientan la interpretación del art. 50.
+<mark>La información a las personas se facilita de forma clara y accesible a más tardar en la primera interacción o exposición (art. 50.5).</mark> Los proveedores de sistemas que generan contenido sintético comercializados antes del 2 de agosto de 2026 debían adaptarse al marcado del art. 50.2 a más tardar el **2 de diciembre de 2026** (art. 111.4). Las directrices de la Comisión orientan la interpretación del art. 50.
 
 ### 11.6. Modelos de IA de uso general (arts. 51–56)
 
-Los proveedores tienen deberes de documentación técnica, información a quienes integren el modelo, política de respeto de los derechos de autor y publicación de un resumen del contenido de entrenamiento (art. 53). Ciertos modelos abiertos sin riesgo sistémico están exentos de las dos primeras obligaciones si cumplen las condiciones del art. 53.2.
+<mark>Los proveedores tienen deberes de documentación técnica, información a quienes integren el modelo, política de respeto de los derechos de autor y publicación de un resumen del contenido de entrenamiento (art. 53).</mark> Ciertos modelos abiertos sin riesgo sistémico están exentos de las dos primeras obligaciones si cumplen las condiciones del art. 53.2.
 
 Los proveedores de modelos con <u>riesgo sistémico</u> deben evaluar el modelo, mitigar esos riesgos, notificar incidentes graves y garantizar su ciberseguridad (art. 55). El art. 51 presume capacidades de gran impacto cuando el cálculo acumulado de entrenamiento supera **10²⁵ operaciones de coma flotante**. La Comisión también puede designar modelos con riesgo sistémico conforme a los criterios del Reglamento y revisar el umbral por acto delegado.
 
 ### 11.7. Innovación y vigilancia poscomercialización
 
-Los <u>espacios controlados de pruebas</u> permiten desarrollar y ensayar sistemas bajo supervisión (arts. 57–59). Los Estados deben disponer de al menos uno operativo el **2 de agosto de 2027**. Los arts. 72–73 regulan el seguimiento y la notificación de incidentes graves en sistemas de alto riesgo.
+<mark>Los <u>espacios controlados de pruebas</u> permiten desarrollar y ensayar sistemas bajo supervisión (arts. 57–59).</mark> Los Estados deben disponer de al menos uno operativo el **2 de agosto de 2027**. Los arts. 72–73 regulan el seguimiento y la notificación de incidentes graves en sistemas de alto riesgo.
 
 ## 12. Gobernanza, derechos y sanciones
 
 ### 12.1. Autoridades y organismos
 
-La **Oficina de IA** forma parte de la Comisión Europea y supervisa, entre otras materias de su competencia, los modelos de uso general. El **Consejo Europeo de Inteligencia Artificial** coordina y asesora. Los Estados designan al menos una autoridad notificante y una de vigilancia del mercado (art. 70): la primera evalúa y supervisa a los organismos notificados y la segunda controla el cumplimiento. Los organismos notificados realizan evaluaciones de conformidad de terceros.
+<mark>La **Oficina de IA** forma parte de la Comisión Europea y supervisa, entre otras materias de su competencia, los modelos de uso general.</mark> El **Consejo Europeo de Inteligencia Artificial** coordina y asesora. Los Estados designan al menos una autoridad notificante y una de vigilancia del mercado (art. 70): la primera evalúa y supervisa a los organismos notificados y la segunda controla el cumplimiento. Los organismos notificados realizan evaluaciones de conformidad de terceros.
 
 ### 12.2. Derechos de las personas (arts. 85–86)
 
-El art. 85 permite a personas físicas y jurídicas reclamar ante la autoridad de vigilancia del mercado si consideran que se ha infringido el RIA.
+<mark>El art. 85 permite a personas físicas y jurídicas reclamar ante la autoridad de vigilancia del mercado si consideran que se ha infringido el RIA.</mark>
 
-El art. 86 permite pedir al responsable del despliegue una explicación clara del papel de la IA y de los elementos principales de la decisión. Se aplica a decisiones basadas en resultados de sistemas de alto riesgo del anexo III, con excepción de su punto 2, que produzcan efectos jurídicos o de importancia equivalente y que la persona afectada considere perjudiciales para su salud, seguridad o derechos fundamentales. El derecho opera en la medida en que esa explicación no esté ya prevista en el Derecho de la Unión y puede quedar sujeto a excepciones o restricciones legales.
+<mark>El art. 86 permite pedir al responsable del despliegue una explicación clara del papel de la IA y de los elementos principales de la decisión.</mark> Se aplica a decisiones basadas en resultados de sistemas de alto riesgo del anexo III, con excepción de su punto 2, que produzcan efectos jurídicos o de importancia equivalente y que la persona afectada considere perjudiciales para su salud, seguridad o derechos fundamentales. El derecho opera en la medida en que esa explicación no esté ya prevista en el Derecho de la Unión y puede quedar sujeto a excepciones o restricciones legales.
 
 ### 12.3. Régimen sancionador (arts. 99–101)
 
@@ -428,9 +428,9 @@ El art. 86 permite pedir al responsable del despliegue una explicación clara de
 | Obligaciones enumeradas en el art. 99.4 | 15 millones de euros | 3 % |
 | Información inexacta, incompleta o engañosa ante solicitud de autoridades u organismos competentes | 7,5 millones de euros | 1 % |
 
-El porcentaje se calcula sobre el volumen de negocios mundial del ejercicio financiero anterior. Para empresas se aplica, como regla general, el mayor de ambos límites. Para pymes, incluidas las empresas emergentes, se aplica el menor (art. 99.6). Para pequeñas empresas de mediana capitalización se aplica el menor solo en las multas de los apartados 4 y 5 (art. 99.6 bis).
+<mark>El porcentaje se calcula sobre el volumen de negocios mundial del ejercicio financiero anterior. Para empresas se aplica, como regla general, el mayor de ambos límites.</mark> Para pymes, incluidas las empresas emergentes, se aplica el menor (art. 99.6). Para pequeñas empresas de mediana capitalización se aplica el menor solo en las multas de los apartados 4 y 5 (art. 99.6 bis).
 
-El art. 100 fija multas específicas para instituciones, órganos y organismos de la Unión de hasta 1,5 millones de euros por prácticas prohibidas y 750.000 euros por otros incumplimientos. El art. 101 permite a la Comisión multar a proveedores de modelos de uso general con hasta 15 millones de euros o el 3 % de su volumen de negocios mundial anual anterior, si el porcentaje da un importe superior, en los supuestos previstos.
+El art. 100 fija multas específicas para instituciones, órganos y organismos de la Unión de hasta 1,5 millones de euros por prácticas prohibidas y 750.000 euros por otros incumplimientos. <mark>El art. 101 permite a la Comisión multar a proveedores de modelos de uso general con hasta 15 millones de euros o el 3 % de su volumen de negocios mundial anual anterior, si el porcentaje da un importe superior, en los supuestos previstos.</mark>
 
 Cada Estado miembro establece su régimen sancionador en los márgenes del RIA y decide si pueden multarse sus propias autoridades y organismos públicos y en qué medida.
 
@@ -438,17 +438,17 @@ Cada Estado miembro establece su régimen sancionador en los márgenes del RIA y
 
 ### 13.1. Marco institucional y normativo
 
-La Ley 28/2022 autoriza la creación de la <u>Agencia Española de Supervisión de Inteligencia Artificial</u> (AESIA). Su estatuto se aprueba por el **RD 729/2023**. La vigilancia de mercado se distribuye por ámbitos conforme al Reglamento. El RD 817/2023 regula el entorno español de ensayo de la propuesta europea.
+<mark>La Ley 28/2022 autoriza la creación de la <u>Agencia Española de Supervisión de Inteligencia Artificial</u> (AESIA).</mark> Su estatuto se aprueba por el **RD 729/2023**. La vigilancia de mercado se distribuye por ámbitos conforme al Reglamento. El RD 817/2023 regula el entorno español de ensayo de la propuesta europea.
 
 ### 13.2. Relación con la protección de datos y los derechos digitales
 
-Si un sistema de IA trata datos personales, se aplican las obligaciones del **RIA** y las del **RGPD**. El art. 22 RGPD se refiere a decisiones exclusivamente automatizadas en sus supuestos. El art. 86 RIA reconoce una explicación de determinadas decisiones basadas en IA de alto riesgo.
+<mark>Si un sistema de IA trata datos personales, se aplican las obligaciones del **RIA** y las del **RGPD**.</mark> El art. 22 RGPD se refiere a decisiones exclusivamente automatizadas en sus supuestos. El art. 86 RIA reconoce una explicación de determinadas decisiones basadas en IA de alto riesgo.
 
 El art. 4 bis RIA permite tratar categorías especiales de datos de forma excepcional para detectar y corregir sesgos, cuando sea estrictamente necesario, los demás datos sean insuficientes y se cumplan las condiciones y garantías del artículo.
 
 ### 13.3. Inteligencia artificial en la Administración pública
 
-La <u>actuación administrativa automatizada</u> se realiza íntegramente por medios electrónicos en un procedimiento, sin intervención directa de un empleado público. Deben designarse previamente los responsables del sistema y el órgano responsable a efectos de impugnación (art. 41 de la Ley 40/2015).
+<mark>La <u>actuación administrativa automatizada</u> se realiza íntegramente por medios electrónicos en un procedimiento, sin intervención directa de un empleado público. Deben designarse previamente los responsables del sistema y el órgano responsable a efectos de impugnación (art. 41 de la Ley 40/2015).</mark>
 
 ## Fuentes normativas y oficiales
 

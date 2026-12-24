@@ -6,18 +6,18 @@
 
 ### 1.1. Comunicación por capas
 
-Una <u>arquitectura de protocolos</u> organiza la comunicación en capas. Cada capa ofrece servicios a la superior y usa los de la inferior. Protocolo: reglas entre entidades pares. Interfaz: acceso a servicios.
+<mark>Una <u>arquitectura de protocolos</u> organiza la comunicación en capas. Cada capa ofrece servicios a la superior y usa los de la inferior. Protocolo: reglas entre entidades pares. Interfaz: acceso a servicios.</mark>
 
-SDU (Service Data Unit): unidad entregada por el usuario a una capa. PDU (Protocol Data Unit): unidad intercambiada entre entidades pares.
+<mark>SDU (Service Data Unit): unidad entregada por el usuario a una capa. PDU (Protocol Data Unit): unidad intercambiada entre entidades pares.</mark>
 
 | Concepto | Significado |
 | --- | --- |
-| SAP (Service Access Point) | Punto de acceso a los servicios de una capa. |
-| PCI (Protocol Control Information) | Información de control incorporada por el protocolo. |
-| ICI (Interface Control Information) | Información de control intercambiada localmente en la interfaz. |
-| IDU (Interface Data Unit) | Unidad intercambiada a través de la interfaz, que incluye información de control y datos de interfaz. |
+| <mark>SAP (Service Access Point)</mark> | <mark>Punto de acceso a los servicios de una capa.</mark> |
+| <mark>PCI (Protocol Control Information)</mark> | <mark>Información de control incorporada por el protocolo.</mark> |
+| <mark>ICI (Interface Control Information)</mark> | <mark>Información de control intercambiada localmente en la interfaz.</mark> |
+| <mark>IDU (Interface Data Unit)</mark> | <mark>Unidad intercambiada a través de la interfaz, que incluye información de control y datos de interfaz.</mark> |
 
-En el caso sencillo, la capa recibe una SDU y añade la información de control de su protocolo (PCI) para formar la PDU. Por ejemplo, TCP recibe datos de una aplicación y les añade una cabecera para formar un segmento. El segmento TCP completo se entrega a IP como datos para la capa siguiente. La información de control de interfaz (ICI) es local y no se transmite necesariamente.
+<mark>En el caso sencillo, la capa recibe una SDU y añade la información de control de su protocolo (PCI) para formar la PDU.</mark> Por ejemplo, TCP recibe datos de una aplicación y les añade una cabecera para formar un segmento. El segmento TCP completo se entrega a IP como datos para la capa siguiente. La información de control de interfaz (ICI) es local y no se transmite necesariamente.
 
 Primitivas OSI: Request (solicita), Indication (notifica al usuario remoto), Response (responde), Confirm (informa al solicitante del resultado). Servicio confirmado: las cuatro; no confirmado: Request e Indication.
 
@@ -31,7 +31,7 @@ Primitivas OSI: Request (solicita), Indication (notifica al usuario remoto), Res
 
 ### 1.2. Modelo OSI
 
-El modelo OSI (Open Systems Interconnection), normalizado por ISO/IEC 7498-1 y la recomendación UIT-T X.200, es un modelo de referencia de siete capas.
+<mark>El modelo OSI (Open Systems Interconnection), normalizado por ISO/IEC 7498-1 y la recomendación UIT-T X.200, es un modelo de referencia de siete capas.</mark>
 
 | Capa | Función | Ejemplos orientativos |
 | --- | --- | --- |
@@ -49,7 +49,7 @@ Protocolos OSI históricos: FTAM (transferencia, acceso y gestión de archivos),
 
 ### 1.3. Modelo TCP/IP
 
-RFC 1122: cuatro capas (aplicación, transporte, Internet y enlace). Modelo didáctico de cinco: separa enlace y física.
+<mark>RFC 1122: cuatro capas (aplicación, transporte, Internet y enlace). Modelo didáctico de cinco: separa enlace y física.</mark>
 
 **Correspondencia funcional entre modelos**
 
@@ -98,7 +98,7 @@ Correspondencia aproximada; TLS opera entre aplicación y transporte fiable.
 
 ### 1.4. Encapsulación
 
-En recepción se realiza la desencapsulación: cada capa interpreta y retira la información de control correspondiente. Un router reenvía el paquete IP dentro de una nueva trama de enlace, con las direcciones de enlace correspondientes al siguiente salto. En el encaminamiento ordinario mantiene las direcciones IP de origen y destino, salvo mecanismos como NAT, y reduce el TTL (IPv4) o Hop Limit (IPv6).
+<mark>En recepción se realiza la desencapsulación: cada capa interpreta y retira la información de control correspondiente.</mark> Un router reenvía el paquete IP dentro de una nueva trama de enlace, con las direcciones de enlace correspondientes al siguiente salto. En el encaminamiento ordinario mantiene las direcciones IP de origen y destino, salvo mecanismos como NAT, y reduce el TTL (IPv4) o Hop Limit (IPv6).
 
 ![Encapsulación conceptual de datos con cabeceras de transporte, IP y Ethernet, más el FCS de la trama.](../../recursos/imagenes/encapsulacion-cabeceras.svg)
 
@@ -106,7 +106,7 @@ En recepción se realiza la desencapsulación: cada capa interpreta y retira la 
 
 ### 2.1. Direcciones y tramas
 
-MAC Ethernet: 48 bits; individual o de grupo, universal o local. Difusión: `ff:ff:ff:ff:ff:ff`.
+<mark>MAC Ethernet: 48 bits; individual o de grupo, universal o local. Difusión: `ff:ff:ff:ff:ff:ff`.</mark>
 
 | Campo Ethernet II | Longitud |
 | --- | --- |
@@ -131,7 +131,7 @@ IEEE 802: LLC (Logical Link Control), interfaz lógica; MAC (Medium Access Contr
 
 ### 2.2. ARP
 
-ARP (Address Resolution Protocol, RFC 826) resuelve la dirección IPv4 del siguiente salto a su dirección de enlace.
+<mark>ARP (Address Resolution Protocol, RFC 826) resuelve la dirección IPv4 del siguiente salto a su dirección de enlace.</mark>
 
 Si la dirección IPv4 de destino pertenece a una red directamente conectada, ARP obtiene la dirección MAC del propio destino. Si pertenece a una red remota, ARP obtiene la dirección MAC del siguiente router, no la del equipo final. La solicitud ARP suele difundirse a toda la red local (broadcast) y la respuesta suele enviarse al solicitante (unicast). El ARP gratuito permite anunciar la propia dirección o comprobar conflictos, según el mensaje utilizado. ARP no autentica sus mensajes; Dynamic ARP Inspection ayuda a evitar asociaciones fraudulentas.
 
@@ -141,12 +141,12 @@ RARP: resolución inversa de enlace a dirección de red; histórico, sustituido 
 
 ### 3.1. Características y cabecera
 
-IP: datagramas sin conexión, de mejor esfuerzo; no garantiza entrega ni orden. IPv4: 32 bits (RFC 791).
+<mark>IP: datagramas sin conexión, de mejor esfuerzo; no garantiza entrega ni orden. IPv4: 32 bits (RFC 791).</mark>
 
 | Campo | Bits | Función |
 | --- | --- | --- |
 | Version | 4 | Valor 4. |
-| IHL | 4 | Longitud de cabecera en palabras de 32 bits. |
+| <mark>IHL</mark> | <mark>4</mark> | <mark>Longitud de cabecera en palabras de 32 bits.</mark> |
 | DSCP / ECN | 6 / 2 | Clase de tráfico y notificación explícita de congestión. |
 | Total Length | 16 | Longitud total del datagrama en octetos. |
 | Identification | 16 | Identificación para fragmentación. |
@@ -158,15 +158,15 @@ IP: datagramas sin conexión, de mejor esfuerzo; no garantiza entrega ni orden. 
 | Source / Destination | 32 cada uno | Direcciones IPv4. |
 | Options y Padding | Variable | Opciones y alineación. |
 
-IPv4: cabecera mínima de 20 octetos y máxima de 60 octetos; datagrama máximo 65 535 octetos. Header Checksum protege únicamente la cabecera IPv4.
+<mark>IPv4: cabecera mínima de 20 octetos y máxima de 60 octetos; datagrama máximo 65 535 octetos. Header Checksum protege únicamente la cabecera IPv4.</mark>
 
 ![Cabecera IPv4 mínima de 20 bytes representada proporcionalmente en filas de 32 bits, con opciones no incluidas.](../../recursos/imagenes/ipv4-cabecera-bits.svg)
 
 ### 3.2. Fragmentación y MTU
 
-MTU (Maximum Transmission Unit): máximo tamaño de paquete IP admitido por el enlace sin fragmentación; Ethernet habitual: 1500 octetos.
+<mark>MTU (Maximum Transmission Unit): máximo tamaño de paquete IP admitido por el enlace sin fragmentación; Ethernet habitual: 1500 octetos.</mark>
 
-En IPv4, el origen o un router puede fragmentar el datagrama si DF (Don't Fragment) lo permite. MF (More Fragments) indica fragmentos posteriores. El destino reensambla los fragmentos. La carga útil de cada fragmento salvo el último ocupa un múltiplo de 8 octetos. Para calcular la carga máxima de un fragmento no final, se resta su cabecera a la MTU y se redondea hacia abajo al múltiplo de 8 más próximo. Fragment Offset indica el desplazamiento desde el comienzo de la carga original, dividido entre 8.
+<mark>En IPv4, el origen o un router puede fragmentar el datagrama si DF (Don't Fragment) lo permite.</mark> MF (More Fragments) indica fragmentos posteriores. El destino reensambla los fragmentos. La carga útil de cada fragmento salvo el último ocupa un múltiplo de 8 octetos. Para calcular la carga máxima de un fragmento no final, se resta su cabecera a la MTU y se redondea hacia abajo al múltiplo de 8 más próximo. Fragment Offset indica el desplazamiento desde el comienzo de la carga original, dividido entre 8.
 
 Ejemplo: datagrama IPv4 de 4000 octetos, cabecera de 20 octetos sin opciones y MTU de 1500. La carga original es de 3980 octetos; cada fragmento no final puede llevar 1480 octetos.
 
@@ -192,7 +192,7 @@ Con MTU 1500 y cabeceras mínimas: MSS habitual IPv4 = 1460; IPv6 = 1440 octetos
 | D | 224–239 | /4 | Multicast. |
 | E | 240–255 | /4 | Reservado, con excepciones especiales. |
 
-Patrones iniciales A/B/C/D/E: 0, 10, 110, 1110, 1111. Clase D: multicast. CIDR (Classless Inter-Domain Routing) sustituye clases; no inferir máscara del primer octeto.
+<mark>Patrones iniciales A/B/C/D/E: 0, 10, 110, 1110, 1111. Clase D: multicast. CIDR (Classless Inter-Domain Routing) sustituye clases; no inferir máscara del primer octeto.</mark>
 
 ### 3.4. Direcciones especiales
 
@@ -208,13 +208,13 @@ Patrones iniciales A/B/C/D/E: 0, 10, 110, 1110, 1111. Clase D: multicast. CIDR (
 | 255.255.255.255 | Difusión limitada. |
 | 192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24 | Documentación. |
 
-Los bloques privados no se encaminan globalmente. IP pública no implica accesibilidad.
+<mark>Los bloques privados no se encaminan globalmente. IP pública no implica accesibilidad.</mark>
 
 ## 4. Subredes y encaminamiento IPv4
 
 ### 4.1. Máscaras y prefijos
 
-CIDR /n: n bits de red (unos consecutivos en máscara). Red = dirección AND máscara.
+<mark>CIDR /n: n bits de red (unos consecutivos en máscara). Red = dirección AND máscara.</mark>
 
 | Prefijo | Máscara | Direcciones | Hosts convencionales |
 | --- | --- | --- | --- |
@@ -226,8 +226,8 @@ CIDR /n: n bits de red (unos consecutivos en máscara). Red = dirección AND má
 | /28 | 255.255.255.240 | 16 | 14 |
 | /29 | 255.255.255.248 | 8 | 6 |
 | /30 | 255.255.255.252 | 4 | 2 |
-| /31 | 255.255.255.254 | 2 | 2 en enlace punto a punto RFC 3021 |
-| /32 | 255.255.255.255 | 1 | Ruta de host |
+| <mark>/31</mark> | <mark>255.255.255.254</mark> | <mark>2</mark> | <mark>2 en enlace punto a punto RFC 3021</mark> |
+| <mark>/32</mark> | <mark>255.255.255.255</mark> | <mark>1</mark> | <mark>Ruta de host</mark> |
 
 Para una subred convencional con h bits de host existen 2^h direcciones y 2^h − 2 asignables, excluyendo la dirección de red y la de difusión. En un enlace punto a punto con /31, las dos direcciones se asignan a los extremos, incluido el extremo cuyo bit de host vale 0. Un prefijo /32 identifica una sola dirección.
 
@@ -237,7 +237,7 @@ Wildcard inversa = 255 menos cada octeto de máscara; /26: 0.0.0.63. Algunas ACL
 
 ### 4.2. Ejemplo de cálculo
 
-Dirección: 192.168.10.77/26. El tamaño de bloque es 64, por lo que el último octeto pertenece al intervalo 64–127.
+<mark>Dirección: 192.168.10.77/26. El tamaño de bloque es 64, por lo que el último octeto pertenece al intervalo 64–127.</mark>
 
 | Resultado | Valor |
 | --- | --- |
@@ -246,7 +246,7 @@ Dirección: 192.168.10.77/26. El tamaño de bloque es 64, por lo que el último 
 | Primer host | 192.168.10.65 |
 | Último host | 192.168.10.126 |
 | Broadcast | 192.168.10.127 |
-| Hosts convencionales | 62 |
+| <mark>Hosts convencionales</mark> | <mark>62</mark> |
 
 **División en subredes de tamaño fijo (FLSM)**
 
@@ -258,7 +258,7 @@ Ejemplo FLSM: /16 → /26 = 1024 subredes de 62 hosts convencionales.
 
 ### 4.3. VLSM y agregación
 
-VLSM (Variable Length Subnet Mask): máscaras distintas dentro de un bloque, alineadas y sin solapamiento. Asignar primero las subredes mayores.
+<mark>VLSM (Variable Length Subnet Mask): máscaras distintas dentro de un bloque, alineadas y sin solapamiento. Asignar primero las subredes mayores.</mark>
 
 Ejemplo: dividir 192.168.20.0/24 para redes de 100, 50 y 20 hosts.
 
@@ -274,7 +274,7 @@ Libre: 192.168.20.224/27. Agregación: prefijos contiguos y alineados; 192.168.2
 
 ### 4.4. Tabla de rutas
 
-Ruta: prefijo destino, siguiente salto/interfaz y atributos. Coincidencia de prefijo más largo (Longest Prefix Match). Ruta por defecto: IPv4 0.0.0.0/0; IPv6 ::/0.
+<mark>Ruta: prefijo destino, siguiente salto/interfaz y atributos. Coincidencia de prefijo más largo (Longest Prefix Match). Ruta por defecto: IPv4 0.0.0.0/0; IPv6 ::/0.</mark>
 
 | Prefijo de una tabla de ejemplo | Siguiente salto |
 | --- | --- |
@@ -298,15 +298,15 @@ Rutas conectadas, estáticas o dinámicas. IANA coordina recursos numéricos; ci
 
 ### 4.5. Protocolos de encaminamiento
 
-MPLS: reenvío por etiquetas; LER (borde), LSR (conmutación), LSP (camino), FEC (clase de equivalencia). No cifra por sí mismo.
+<mark>MPLS: reenvío por etiquetas; LER (borde), LSR (conmutación), LSP (camino), FEC (clase de equivalencia). No cifra por sí mismo.</mark>
 
 | Protocolo | Tipo | Características |
 | --- | --- | --- |
-| RIP v2 | Vector distancia | Métrica de saltos; máximo útil 15, 16 indica inalcanzable; UDP 520. |
-| OSPF | Estado de enlace | Algoritmo SPF de Dijkstra, áreas; protocolo IP 89. |
-| IS-IS | Estado de enlace | Niveles 1 y 2; directamente sobre enlace, sin encapsulación IP. |
-| EIGRP | Vector distancia avanzado | Algoritmo DUAL; protocolo IP 88. |
-| BGP-4 | Vector de caminos | Políticas y atributos como AS_PATH; TCP 179. |
+| <mark>RIP v2</mark> | <mark>Vector distancia</mark> | <mark>Métrica de saltos; máximo útil 15, 16 indica inalcanzable; UDP 520.</mark> |
+| <mark>OSPF</mark> | <mark>Estado de enlace</mark> | <mark>Algoritmo SPF de Dijkstra, áreas; protocolo IP 89.</mark> |
+| <mark>IS-IS</mark> | <mark>Estado de enlace</mark> | <mark>Niveles 1 y 2; directamente sobre enlace, sin encapsulación IP.</mark> |
+| <mark>EIGRP</mark> | <mark>Vector distancia avanzado</mark> | <mark>Algoritmo DUAL; protocolo IP 88.</mark> |
+| <mark>BGP-4</mark> | <mark>Vector de caminos</mark> | <mark>Políticas y atributos como AS_PATH; TCP 179.</mark> |
 
 IGP: dentro de AS (sistema autónomo); BGP: eBGP entre AS, iBGP dentro de AS. OSPF: backbone área 0; RIPng UDP 521; OSPFv3 admite IPv6.
 
@@ -318,7 +318,7 @@ RIP: hold-down limita temporalmente anuncios alternativos sobre ruta inalcanzabl
 
 ### 4.6. NAT
 
-NAT (Network Address Translation): modifica direcciones. NAPT o PAT: también puertos. Masquerading: SNAT con dirección de interfaz de salida, útil si cambia.
+<mark>NAT (Network Address Translation): modifica direcciones. NAPT o PAT: también puertos. Masquerading: SNAT con dirección de interfaz de salida, útil si cambia.</mark>
 
 | Modalidad | Función |
 | --- | --- |
@@ -337,28 +337,28 @@ NAT no equivale a firewall ni cifra.
 
 ### 5.1. Direccionamiento
 
-El RFC 8200 especifica IPv6 y sustituye al RFC 2460. Una dirección IPv6 tiene 128 bits y se escribe como ocho grupos de 16 bits en hexadecimal. El RFC 4291 permite omitir ceros iniciales de cada grupo y usar `::` una sola vez. La representación canónica del RFC 5952 escribe las letras en minúscula y omite los ceros iniciales. Usa `::` para la secuencia más larga de al menos dos grupos nulos consecutivos. Si hay empate, comprime la primera secuencia.
+<mark>El RFC 8200 especifica IPv6 y sustituye al RFC 2460. Una dirección IPv6 tiene 128 bits y se escribe como ocho grupos de 16 bits en hexadecimal.</mark> El RFC 4291 permite omitir ceros iniciales de cada grupo y usar `::` una sola vez. La representación canónica del RFC 5952 escribe las letras en minúscula y omite los ceros iniciales. Usa `::` para la secuencia más larga de al menos dos grupos nulos consecutivos. Si hay empate, comprime la primera secuencia.
 
 Ejemplo: `2001:0db8:0000:0000:0000:0000:0000:0025` se representa como `2001:db8::25`.
 
 | Prefijo o dirección | Uso |
 | --- | --- |
-| ::/128 | No especificada. |
-| ::1/128 | Loopback. |
-| 2000::/3 | Espacio principal de asignación unicast global. |
-| fe80::/10 | Link-local. |
-| fc00::/7 | Unique Local Address; fd00::/8 para asignación local. |
-| ff00::/8 | Multicast. |
-| 2001:db8::/32 | Documentación. |
-| 3fff::/20 | Prefijo adicional para documentación (RFC 9637). |
+| <mark>::/128</mark> | <mark>No especificada.</mark> |
+| <mark>::1/128</mark> | <mark>Loopback.</mark> |
+| <mark>2000::/3</mark> | <mark>Espacio principal de asignación unicast global.</mark> |
+| <mark>fe80::/10</mark> | <mark>Link-local.</mark> |
+| <mark>fc00::/7</mark> | <mark>Unique Local Address; fd00::/8 para asignación local.</mark> |
+| <mark>ff00::/8</mark> | <mark>Multicast.</mark> |
+| <mark>2001:db8::/32</mark> | <mark>Documentación.</mark> |
+| <mark>3fff::/20</mark> | <mark>Prefijo adicional para documentación (RFC 9637).</mark> |
 
 IPv6: unicast, multicast y anycast; sin broadcast. /64 habitual para SLAAC; /127 en enlaces punto a punto.
 
 | Multicast IPv6 | Destinatarios |
 | --- | --- |
-| ff02::1 | Todos los nodos del enlace. |
-| ff02::2 | Todos los routers del enlace. |
-| ff02::1:ff00:0/104 | Grupo solicited-node, completado con los 24 bits inferiores de la dirección correspondiente. |
+| <mark>ff02::1</mark> | <mark>Todos los nodos del enlace.</mark> |
+| <mark>ff02::2</mark> | <mark>Todos los routers del enlace.</mark> |
+| <mark>ff02::1:ff00:0/104</mark> | <mark>Grupo solicited-node, completado con los 24 bits inferiores de la dirección correspondiente.</mark> |
 
 ULA local: fd00::/8, identificador global 40 bits, subred 16 e interfaz 64. fec0::/10 (site-local): obsoleto.
 
@@ -377,15 +377,15 @@ Un /48 permite 65 536 subredes /64.
 | Source Address | 128 |
 | Destination Address | 128 |
 
-Cabecera IPv6: 40 octetos, sin checksum ni campos de fragmentación. Next Header encadena extensiones (Hop-by-Hop, Routing, Fragment, Destination Options, AH, ESP) o identifica protocolo superior.
+<mark>Cabecera IPv6: 40 octetos, sin checksum ni campos de fragmentación. Next Header encadena extensiones (Hop-by-Hop, Routing, Fragment, Destination Options, AH, ESP) o identifica protocolo superior.</mark>
 
-Solo el nodo de origen fragmenta IPv6 mediante cabecera Fragment; routers no fragmentan. MTU mínima: 1280 octetos. ICMPv6 Packet Too Big facilita PMTUD.
+<mark>Solo el nodo de origen fragmenta IPv6 mediante cabecera Fragment; routers no fragmentan. MTU mínima: 1280 octetos. ICMPv6 Packet Too Big facilita PMTUD.</mark>
 
 ![Cabecera IPv6 base de 40 octetos con campos iniciales en palabras de 32 bits y dos direcciones de 128 bits agrupadas.](../../recursos/imagenes/ipv6-cabecera-bits.svg)
 
 ### 5.3. Neighbor Discovery y configuración
 
-NDP (Neighbor Discovery Protocol): ICMPv6 para vecinos, routers, direcciones de enlace y alcanzabilidad.
+<mark>NDP (Neighbor Discovery Protocol): ICMPv6 para vecinos, routers, direcciones de enlace y alcanzabilidad.</mark>
 
 | Mensaje | Tipo ICMPv6 | Función |
 | --- | --- | --- |
@@ -395,7 +395,7 @@ NDP (Neighbor Discovery Protocol): ICMPv6 para vecinos, routers, direcciones de 
 | Neighbor Advertisement | 136 | Anunciar información de vecino. |
 | Redirect | 137 | Indicar un siguiente salto mejor. |
 
-SLAAC (Stateless Address Autoconfiguration) forma direcciones a partir de un prefijo apto para autoconfiguración que el router anuncia con el indicador A activado. DAD comprueba si una dirección unicast tentativa ya se usa en el enlace. DHCPv6 proporciona direcciones o parámetros. Para aprender un router por defecto mediante NDP, el host utiliza el campo `Router Lifetime` del anuncio. Un valor cero excluye al emisor como router por defecto, aunque el anuncio puede seguir proporcionando prefijos válidos.
+SLAAC (Stateless Address Autoconfiguration) forma direcciones a partir de un prefijo apto para autoconfiguración que el router anuncia con el indicador A activado. DAD comprueba si una dirección unicast tentativa ya se usa en el enlace. DHCPv6 proporciona direcciones o parámetros. Para aprender un router por defecto mediante NDP, el host utiliza el campo `Router Lifetime` del anuncio. <mark>Un valor cero excluye al emisor como router por defecto, aunque el anuncio puede seguir proporcionando prefijos válidos.</mark>
 
 Identificador de interfaz: estable opaco, temporal de privacidad o EUI-64 modificado histórico (inserta ff:fe en MAC e invierte bit universal/local). No es obligatorio derivarlo de MAC.
 
@@ -408,7 +408,7 @@ Identificador de interfaz: estable opaco, temporal de privacidad o EUI-64 modifi
 | NAT64 / DNS64 | Acceso de clientes IPv6 a servicios IPv4 mediante traducción y síntesis DNS. |
 | 464XLAT | Traducción combinada para aplicaciones IPv4 sobre redes IPv6. |
 
-6to4: IPv6 sobre IPv4 (protocolo IP 41), prefijo 2002::/16. Teredo: IPv6 en UDP/IPv4 para atravesar determinados NAT. Ambos históricos. IPv6 no garantiza cifrado.
+<mark>6to4: IPv6 sobre IPv4 (protocolo IP 41), prefijo 2002::/16. Teredo: IPv6 en UDP/IPv4 para atravesar determinados NAT. Ambos históricos. IPv6 no garantiza cifrado.</mark>
 
 IPv4-mapped (`::ffff:192.0.2.10`): representación en determinadas API IPv6, no traducción por sí sola.
 
@@ -416,22 +416,22 @@ IPv4-mapped (`::ffff:192.0.2.10`): representación en determinadas API IPv6, no 
 
 ### 6.1. ICMP e ICMPv6
 
-ICMP (Internet Control Message Protocol): errores y condiciones de red; no usa puertos TCP/UDP.
+<mark>ICMP (Internet Control Message Protocol): errores y condiciones de red; no usa puertos TCP/UDP.</mark>
 
 | Mensaje | ICMPv4 | ICMPv6 |
 | --- | --- | --- |
 | Echo Request | 8 | 128 |
-| Echo Reply | 0 | 129 |
+| <mark>Echo Reply</mark> | <mark>0</mark> | <mark>129</mark> |
 | Destination Unreachable | 3 | 1 |
 | Time Exceeded | 11 | 3 |
 | Parameter Problem | 12 | 4 |
 | Packet Too Big | Tipo 3, código 4 para fragmentación necesaria | 2 |
 
-Ping: Echo Request/Reply; traceroute: expiración TTL/Hop Limit, sondas UDP/ICMP/TCP según herramienta. El descubrimiento por sondeos de la capa de paquetización puede funcionar sin recibir esos mensajes ICMP (RFC 8899).
+<mark>Ping: Echo Request/Reply; traceroute: expiración TTL/Hop Limit, sondas UDP/ICMP/TCP según herramienta. El descubrimiento por sondeos de la capa de paquetización puede funcionar sin recibir esos mensajes ICMP (RFC 8899).</mark>
 
 ### 6.2. Multicast
 
-IGMP: pertenencia multicast IPv4; IGMPv3 filtra por fuentes. MLD (Multicast Listener Discovery): equivalente IPv6 sobre ICMPv6. PIM: encaminamiento multicast.
+<mark>IGMP: pertenencia multicast IPv4; IGMPv3 filtra por fuentes. MLD (Multicast Listener Discovery): equivalente IPv6 sobre ICMPv6. PIM: encaminamiento multicast.</mark>
 
 ### 6.3. Identificadores de protocolo IP
 
@@ -452,7 +452,7 @@ IGMP: pertenencia multicast IPv4; IGMPv3 filtra por fuentes. MLD (Multicast List
 | VRRP | 112 |
 | SCTP | 132 |
 
-Los números de protocolo identifican el contenido IP y son independientes de los números de puerto.
+<mark>Los números de protocolo identifican el contenido IP y son independientes de los números de puerto.</mark>
 
 RSVP (RFC 2205, protocolo IP 46): señalización de reservas de recursos (IntServ), no transporta datos ni garantiza admisión.
 
@@ -460,13 +460,13 @@ RSVP (RFC 2205, protocolo IP 46): señalización de reservas de recursos (IntSer
 
 ### 7.1. Puertos y sockets
 
-Puertos TCP/UDP: 16 bits. IANA: sistema 0–1023, usuario 1024–49151, dinámicos/privados 49152–65535. Rango efímero depende del SO.
+<mark>Puertos TCP/UDP: 16 bits. IANA: sistema 0–1023, usuario 1024–49151, dinámicos/privados 49152–65535. Rango efímero depende del SO.</mark>
 
 Flujo: IP y puerto origen, IP y puerto destino, protocolo (5-tupla). Socket: abstracción de comunicación del SO.
 
 ### 7.2. UDP
 
-UDP (RFC 768): datagramas sin conexión ni garantías propias de entrega u orden.
+<mark>UDP (RFC 768): datagramas sin conexión ni garantías propias de entrega u orden.</mark>
 
 | Campo | Bits |
 | --- | --- |
@@ -475,22 +475,22 @@ UDP (RFC 768): datagramas sin conexión ni garantías propias de entrega u orden
 | Length | 16 |
 | Checksum | 16 |
 
-UDP: cabecera de 8 octetos. `Length` incluye cabecera y datos, salvo en jumbogramas UDP que superan 65 535 octetos, donde vale 0 (RFC 2675). Checksum opcional en IPv4, generalmente obligatorio en IPv6 (excepciones normativas).
+<mark>UDP: cabecera de 8 octetos. `Length` incluye cabecera y datos, salvo en jumbogramas UDP que superan 65 535 octetos, donde vale 0 (RFC 2675). Checksum opcional en IPv4, generalmente obligatorio en IPv6 (excepciones normativas).</mark>
 
 ![Cabecera UDP de ocho octetos, cuatro campos de 16 bits.](../../recursos/imagenes/udp-cabecera-bits.svg)
 
 ### 7.3. TCP
 
-TCP keepalive: sondeos opcionales de conexión inactiva; distinto de HTTP keep-alive.
+<mark>TCP keepalive: sondeos opcionales de conexión inactiva; distinto de HTTP keep-alive.</mark>
 
-TCP (Transmission Control Protocol, RFC 9293, sustituye RFC 793): flujo de octetos fiable, ordenado, bidireccional y orientado a conexión; no conserva fronteras de mensajes.
+<mark>TCP (Transmission Control Protocol, RFC 9293, sustituye RFC 793): flujo de octetos fiable, ordenado, bidireccional y orientado a conexión; no conserva fronteras de mensajes.</mark>
 
 | Campo | Bits | Función |
 | --- | --- | --- |
 | Source / Destination Port | 16 cada uno | Multiplexación. |
 | Sequence Number | 32 | Posición de datos en el flujo. |
 | Acknowledgment Number | 32 | El siguiente número de secuencia esperado. |
-| Data Offset | 4 | Longitud de cabecera en palabras de 32 bits. |
+| <mark>Data Offset</mark> | <mark>4</mark> | <mark>Longitud de cabecera en palabras de 32 bits.</mark> |
 | Reserved y flags | 12 en conjunto | Bits reservados e indicadores de control. |
 | Window | 16 | Ventana de recepción anunciada. |
 | Checksum | 16 | Comprobación de cabecera y datos con pseudocabecera. |
@@ -551,7 +551,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-SYN y FIN consumen un número de secuencia. Cierre ordenado por sentido con FIN/ACK (habitualmente cuatro segmentos); RST aborta; TIME_WAIT trata segmentos retrasados y retransmisiones de cierre.
+<mark>SYN y FIN consumen un número de secuencia. Cierre ordenado por sentido con FIN/ACK (habitualmente cuatro segmentos); RST aborta; TIME_WAIT trata segmentos retrasados y retransmisiones de cierre.</mark>
 
 ### 7.5. Fiabilidad, flujo y congestión
 
@@ -560,16 +560,16 @@ SYN y FIN consumen un número de secuencia. Cierre ordenado por sentido con FIN/
 | Números de secuencia y ACK | Orden y confirmación de datos. |
 | RTO (Retransmission Timeout) | Retransmisión tras expiración del temporizador. |
 | Persistencia (sondeo de ventana cero) | Cuando el receptor anuncia ventana cero, el emisor realiza sondeos periódicos para conocer si se ha reabierto. Así evita quedar bloqueado si se pierde el anuncio de reapertura. No es keepalive. |
-| SACK (Selective Acknowledgment) | Informa de bloques recibidos fuera de orden. |
+| <mark>SACK (Selective Acknowledgment)</mark> | <mark>Informa de bloques recibidos fuera de orden.</mark> |
 | Ventana de recepción (rwnd) | Control de flujo para no saturar al receptor. |
-| Ventana de congestión (cwnd) | Limita datos pendientes según condiciones de red. |
+| <mark>Ventana de congestión (cwnd)</mark> | <mark>Limita datos pendientes según condiciones de red.</mark> |
 | Slow start | Incremento inicial rápido de ventana de congestión. |
 | Congestion avoidance | Ajuste de ventana para limitar congestión. |
 | Fast retransmit / recovery | Recuperación ante indicios de pérdida sin esperar necesariamente al RTO. |
 
-Límite de envío: ventanas rwnd y cwnd. Algoritmos de congestión: Reno, CUBIC, BBR.
+<mark>Límite de envío: ventanas rwnd y cwnd. Algoritmos de congestión: Reno, CUBIC, BBR.</mark>
 
-El ACK acumulativo indica el primer número de secuencia que falta y confirma los octetos anteriores recibidos de forma contigua. Si llegan datos posteriores a un hueco, SACK permite informar de esos bloques sin adelantar el ACK acumulativo. Una ventana anunciada de cero indica que temporalmente el receptor no admite más datos ordinarios.
+<mark>El ACK acumulativo indica el primer número de secuencia que falta y confirma los octetos anteriores recibidos de forma contigua. Si llegan datos posteriores a un hueco, SACK permite informar de esos bloques sin adelantar el ACK acumulativo.</mark> Una ventana anunciada de cero indica que temporalmente el receptor no admite más datos ordinarios.
 
 ### 7.6. Comparación y otros transportes
 
@@ -578,16 +578,16 @@ El ACK acumulativo indica el primer número de secuencia que falta y confirma lo
 | Servicio | Flujo de octetos. | Datagramas. |
 | Conexión | Sí. | No en el protocolo. |
 | Orden y retransmisión | Incorporados. | No incorporados. |
-| Cabecera mínima | 20 octetos. | 8 octetos. |
+| <mark>Cabecera mínima</mark> | <mark>20 octetos.</mark> | <mark>8 octetos.</mark> |
 | Ejemplos | SSH, SMTP, HTTP/1.1 y HTTP/2. | DNS habitual, DHCP, RTP, QUIC. |
 
-SCTP: mensajes, múltiples flujos y multihoming. QUIC (RFC 9000): sobre UDP, TLS 1.3, congestión y flujos fiables multiplexados; base de HTTP/3.
+<mark>SCTP: mensajes, múltiples flujos y multihoming. QUIC (RFC 9000): sobre UDP, TLS 1.3, congestión y flujos fiables multiplexados; base de HTTP/3.</mark>
 
 ## 8. Protocolos de aplicación
 
 ### 8.1. Resolución y configuración
 
-DNS: resolución y registros distribuidos; UDP/TCP 53, TCP no solo para transferencias. DHCP: configuración de red; DHCPv6 UDP 546 cliente y 547 servidor.
+<mark>DNS: resolución y registros distribuidos; UDP/TCP 53, TCP no solo para transferencias. DHCP: configuración de red; DHCPv6 UDP 546 cliente y 547 servidor.</mark>
 
 ### 8.2. Protocolos y puertos habituales
 
@@ -603,17 +603,17 @@ DNS: resolución y registros distribuidos; UDP/TCP 53, TCP no solo para transfer
 | HTTP | TCP 80 | Servicios web. |
 | Kerberos | UDP/TCP 88 | Autenticación. |
 | POP3 | TCP 110/995 | Acceso a correo. |
-| NTP | UDP 123 | Sincronización temporal. |
+| <mark>NTP</mark> | <mark>UDP 123</mark> | <mark>Sincronización temporal.</mark> |
 | IMAP | TCP 143/993 | Acceso a correo. |
 | SNMP | UDP 161/162 habitualmente | Gestión y notificaciones. |
 | LDAP | TCP 389/636 | Directorios. |
-| HTTPS | TCP 443; UDP 443 para HTTP/3 habitual | Web protegida. |
+| <mark>HTTPS</mark> | <mark>TCP 443; UDP 443 para HTTP/3 habitual</mark> | <mark>Web protegida.</mark> |
 | SMB | TCP 445 | Compartición de recursos. |
 | Syslog | UDP 514; TCP 6514 con TLS | Registro de eventos. |
 | SIP | UDP/TCP 5060; TLS 5061 habitual | Señalización multimedia. |
 | DHCPv6 | UDP 546/547 | Configuración IPv6. |
 | RDP | TCP/UDP 3389 habitualmente | Escritorio remoto. |
-| DNS sobre TLS (DoT) | TCP 853 | Resolución DNS cifrada. |
+| <mark>DNS sobre TLS (DoT)</mark> | <mark>TCP 853</mark> | <mark>Resolución DNS cifrada.</mark> |
 | FTPS implícito | TCP 990 control, 989 datos activo convencional | Transferencia FTP protegida mediante TLS. |
 | NNTP / NNTPS | TCP 119 / 563 | Distribución de noticias. |
 | ONC RPC rpcbind | TCP/UDP 111 | Localización de servicios RPC. |
@@ -624,17 +624,17 @@ DNS: resolución y registros distribuidos; UDP/TCP 53, TCP no solo para transfer
 | MySQL / PostgreSQL | TCP 3306 / 5432 | Acceso a bases de datos. |
 | SQL Server / Oracle Listener | TCP 1433 / 1521 | Acceso a bases de datos. |
 
-Puertos: convenciones, no prueba de aplicación. TFTP usa otros identificadores de transferencia tras solicitud inicial.
+<mark>Puertos: convenciones, no prueba de aplicación. TFTP usa otros identificadores de transferencia tras solicitud inicial.</mark>
 
 RPC: familia de invocación remota, sin puerto universal. ONC RPC usa XDR y sirve de base a NFS. CIFS: denominación histórica relacionada con SMB1.
 
-FTP activo: cliente indica extremo de datos (PORT/EPRT), servidor inicia conexión. Pasivo: servidor anuncia extremo (PASV/EPSV), cliente inicia control y datos.
+<mark>FTP activo: cliente indica extremo de datos (PORT/EPRT), servidor inicia conexión. Pasivo: servidor anuncia extremo (PASV/EPSV), cliente inicia control y datos.</mark>
 
 FTP (RFC 959): `TYPE A` ASCII (conversión de texto), `TYPE I` imagen/binario (preserva octetos). FTP no cifra; FTPS añade TLS; SFTP usa SSH.
 
 ### 8.3. Comunicación multimedia
 
-RTP: multimedia con secuencia y marcas temporales, sin garantía de entrega. RTCP: control y calidad; SIP: establece/modifica/termina sesiones; SDP: describe parámetros; SRTP: protección de RTP.
+<mark>RTP: multimedia con secuencia y marcas temporales, sin garantía de entrega. RTCP: control y calidad; SIP: establece/modifica/termina sesiones; SDP: describe parámetros; SRTP: protección de RTP.</mark>
 
 ## 9. Diagnóstico integrado
 
@@ -644,7 +644,7 @@ RTP: multimedia con secuencia y marcas temporales, sin garantía de entrega. RTC
 | --- | --- |
 | Física | Enlace, señal, cableado. |
 | Enlace | VLAN, MAC, vecinos y errores de trama. |
-| Internet | Dirección, prefijo, puerta de enlace, rutas e ICMP. |
+| <mark>Internet</mark> | <mark>Dirección, prefijo, puerta de enlace, rutas e ICMP.</mark> |
 | Transporte | Puertos, establecimiento TCP, pérdidas y retransmisiones. |
 | Aplicación | DNS, respuesta del servicio, autenticación y configuración. |
 
@@ -660,7 +660,7 @@ RTP: multimedia con secuencia y marcas temporales, sin garantía de entrega. RTC
 | Conectividad | `ping` / `traceroute` | `ping` / `tracert` |
 | Puerto TCP | `nc -vz` | `Test-NetConnection -Port` |
 
-`ss -tan`: TCP, todos los estados, sin resolución de nombres ni servicios. Una conexión TCP correcta no garantiza TLS ni aplicación. Wireshark: filtros `arp`, `icmpv6`, `tcp.flags.syn == 1` y `dns` (capturas autorizadas).
+<mark>`ss -tan`: TCP, todos los estados, sin resolución de nombres ni servicios. Una conexión TCP correcta no garantiza TLS ni aplicación. Wireshark: filtros `arp`, `icmpv6`, `tcp.flags.syn == 1` y `dns` (capturas autorizadas).</mark>
 
 ## Fuentes normativas y oficiales
 

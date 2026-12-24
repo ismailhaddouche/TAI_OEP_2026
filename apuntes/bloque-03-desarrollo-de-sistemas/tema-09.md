@@ -6,17 +6,17 @@
 
 ### 1.1. Tipos y organización
 
-Un <u>repositorio</u> almacena y organiza elementos de un proyecto. El control de versiones añade historial, identificación de cambios y relaciones entre versiones.
+<mark>Un <u>repositorio</u> almacena y organiza elementos de un proyecto. El control de versiones añade historial, identificación de cambios y relaciones entre versiones.</mark>
 
 | Tipo | Contenido |
 | --- | --- |
-| Código fuente | Programas, pruebas, configuración y documentación versionada. |
-| Artefactos | Binarios, bibliotecas y paquetes construidos. |
+| <mark>Código fuente</mark> | <mark>Programas, pruebas, configuración y documentación versionada.</mark> |
+| <mark>Artefactos</mark> | <mark>Binarios, bibliotecas y paquetes construidos.</mark> |
 | Registro de imágenes | Imágenes de contenedores y sus metadatos. |
-| Modelos y metadatos | Modelos de diseño, esquemas, diccionarios de datos y trazabilidad. |
-| Documentación | Manuales, especificaciones y referencias técnicas. |
+| <mark>Modelos y metadatos</mark> | <mark>Modelos de diseño, esquemas, diccionarios de datos y trazabilidad.</mark> |
+| <mark>Documentación</mark> | <mark>Manuales, especificaciones y referencias técnicas.</mark> |
 
-npm, PyPI, Maven Central y NuGet distribuyen dependencias. Nexus Repository y JFrog Artifactory gestionan repositorios de artefactos y paquetes; Harbor es un registro de imágenes de contenedores instalable en infraestructura propia.
+<mark>npm, PyPI, Maven Central y NuGet distribuyen dependencias. Nexus Repository y JFrog Artifactory gestionan repositorios de artefactos y paquetes; Harbor es un registro de imágenes de contenedores instalable en infraestructura propia.</mark>
 
 | Elemento | Función |
 | --- | --- |
@@ -38,13 +38,13 @@ En un proyecto, `src/`, `tests/` y `docs/` separan código, pruebas y documentac
 
 ### 1.2. Gestión de configuración
 
-La gestión de configuración identifica elementos, establece una línea base (baseline), configuración aprobada de referencia, controla cambios, registra su estado y verifica la configuración. Actualizar supone recuperar cambios, resolver incompatibilidades, revisar dependencias y comprobar pruebas. La trazabilidad vincula requisitos, incidencias, commits, pruebas y entregas. La reproducibilidad exige controlar versiones del código, dependencias, herramientas y configuración. El historial no sustituye las copias de seguridad.
+<mark>La gestión de configuración identifica elementos, establece una línea base (baseline), configuración aprobada de referencia, controla cambios, registra su estado y verifica la configuración.</mark> Actualizar supone recuperar cambios, resolver incompatibilidades, revisar dependencias y comprobar pruebas. La trazabilidad vincula requisitos, incidencias, commits, pruebas y entregas. La reproducibilidad exige controlar versiones del código, dependencias, herramientas y configuración. El historial no sustituye las copias de seguridad.
 
 ## 2. Generación de código y documentación
 
 ### 2.1. Generación, ingeniería y herramientas CASE
 
-La generación de código transforma modelos, especificaciones o plantillas en implementación. El scaffolding crea una estructura inicial modificable; la regeneración puede sobrescribir archivos, por lo que se separa código generado de extensiones manuales.
+<mark>La generación de código transforma modelos, especificaciones o plantillas en implementación. El scaffolding crea una estructura inicial modificable; la regeneración puede sobrescribir archivos, por lo que se separa código generado de extensiones manuales.</mark>
 
 | Técnica | Ejemplo |
 | --- | --- |
@@ -56,24 +56,24 @@ La generación de código transforma modelos, especificaciones o plantillas en i
 
 | Técnica | Finalidad |
 | --- | --- |
-| Ingeniería directa | De requisitos y modelos a implementación. |
-| Ingeniería inversa | Recuperar información de diseño a partir de una implementación existente. |
+| <mark>Ingeniería directa</mark> | <mark>De requisitos y modelos a implementación.</mark> |
+| <mark>Ingeniería inversa</mark> | <mark>Recuperar información de diseño a partir de una implementación existente.</mark> |
 | Reingeniería | Transformar un sistema existente para mejorarlo o adaptarlo. |
-| Refactorización | Mejorar estructura interna conservando comportamiento observable. |
+| <mark>Refactorización</mark> | <mark>Mejorar estructura interna conservando comportamiento observable.</mark> |
 
 CASE (Computer-Aided Software Engineering) apoya actividades del ciclo de vida.
 
 | Tipo | Ámbito |
 | --- | --- |
-| Upper CASE | Planificación, análisis y diseño. |
-| Lower CASE | Implementación, pruebas y mantenimiento. |
-| Integrated CASE | Integración de actividades y modelos del ciclo de vida. |
+| <mark>Upper CASE</mark> | <mark>Planificación, análisis y diseño.</mark> |
+| <mark>Lower CASE</mark> | <mark>Implementación, pruebas y mantenimiento.</mark> |
+| <mark>Integrated CASE</mark> | <mark>Integración de actividades y modelos del ciclo de vida.</mark> |
 
 Altova UModel es una herramienta comercial UML con generación de código e ingeniería inversa. MDA (Model Driven Architecture, OMG) distingue CIM (independiente de computación), PIM (independiente de plataforma) y PSM (específico de plataforma). XMI (XML Metadata Interchange, OMG) intercambia modelos y metadatos. UML es lenguaje de modelado, no metodología.
 
 ### 2.2. Construcción y dependencias
 
-Compilar traduce código; construir (build) puede incluir generación, compilación, pruebas y empaquetado. Un artefacto es un resultado identificable.
+<mark>Compilar traduce código; construir (build) puede incluir generación, compilación, pruebas y empaquetado. Un artefacto es un resultado identificable.</mark>
 
 | Herramienta | Función principal |
 | --- | --- |
@@ -102,11 +102,11 @@ POM (Project Object Model) de Maven se declara en `pom.xml`; Gradle emplea scrip
 | Changelog y notas de versión | Cambios relevantes y novedades. |
 | Guía de migración | Actualización, compatibilidad y recuperación. |
 
-Diátaxis distingue cuatro categorías: tutorial, guía práctica, referencia y explicación. Sus objetivos son, respectivamente, aprender, resolver tareas, consultar y comprender. Docs as code (documentación como código) utiliza texto versionado, revisiones y construcción automatizada.
+<mark>Diátaxis distingue cuatro categorías: tutorial, guía práctica, referencia y explicación. Sus objetivos son, respectivamente, aprender, resolver tareas, consultar y comprender. Docs as code (documentación como código) utiliza texto versionado, revisiones y construcción automatizada.</mark>
 
 | Herramienta | Aplicación |
 | --- | --- |
-| Javadoc | Documentación de declaraciones Java. |
+| <mark>Javadoc</mark> | <mark>Documentación de declaraciones Java.</mark> |
 | Doxygen | Documentación de código en diversos lenguajes. |
 | Sphinx | Generación de documentación técnica, frecuente en Python. |
 | MkDocs | Sitios de documentación a partir de Markdown. |
@@ -120,23 +120,23 @@ Javadoc genera documentación desde declaraciones y comentarios Java. Sphinx pue
 
 ### 2.4. Generación asistida por IA
 
-Los asistentes y agentes pueden proponer código, documentación, pruebas y refactorizaciones. Se revisan resultados, seguridad, dependencias, licencias y tratamiento de información confidencial.
+<mark>Los asistentes y agentes pueden proponer código, documentación, pruebas y refactorizaciones. Se revisan resultados, seguridad, dependencias, licencias y tratamiento de información confidencial.</mark>
 
 ## 3. Metodologías de desarrollo
 
 ### 3.1. Ciclo de vida y modelos clásicos
 
-ISO/IEC/IEEE 12207 establece procesos del ciclo de vida del software: desde concepción hasta retirada. Un modelo organiza las actividades; una metodología define procedimientos, técnicas y productos; un framework proporciona una estructura adaptable.
+<mark>ISO/IEC/IEEE 12207 establece procesos del ciclo de vida del software: desde concepción hasta retirada. Un modelo organiza las actividades; una metodología define procedimientos, técnicas y productos; un framework proporciona una estructura adaptable.</mark>
 
 | Modelo | Características |
 | --- | --- |
-| Cascada | Fases principalmente secuenciales: requisitos, diseño, implementación, pruebas, implantación y mantenimiento. |
-| Modelo en V | Relaciona especificaciones y diseño con niveles de prueba; planifica pruebas tempranamente. |
-| Iterativo | Revisa y mejora una solución en ciclos. |
-| Incremental | Añade funcionalidades utilizables en sucesivas entregas. |
-| Prototipos | Explora requisitos; desechable o evolutivo. |
-| RAD (Rapid Application Development) | Desarrollo rápido, prototipos y reutilización. |
-| Espiral | Barry Boehm; ciclos de objetivos, alternativas, análisis de riesgos, desarrollo/verificación y planificación. |
+| <mark>Cascada</mark> | <mark>Fases principalmente secuenciales: requisitos, diseño, implementación, pruebas, implantación y mantenimiento.</mark> |
+| <mark>Modelo en V</mark> | <mark>Relaciona especificaciones y diseño con niveles de prueba; planifica pruebas tempranamente.</mark> |
+| <mark>Iterativo</mark> | <mark>Revisa y mejora una solución en ciclos.</mark> |
+| <mark>Incremental</mark> | <mark>Añade funcionalidades utilizables en sucesivas entregas.</mark> |
+| <mark>Prototipos</mark> | <mark>Explora requisitos; desechable o evolutivo.</mark> |
+| <mark>RAD (Rapid Application Development)</mark> | <mark>Desarrollo rápido, prototipos y reutilización.</mark> |
+| <mark>Espiral</mark> | <mark>Barry Boehm; ciclos de objetivos, alternativas, análisis de riesgos, desarrollo/verificación y planificación.</mark> |
 
 Iterativo e incremental son compatibles. Cascada facilita planificación con requisitos estables, pero dificulta cambios tardíos; espiral se orienta a incertidumbre y riesgos.
 
@@ -196,7 +196,7 @@ Booch enfatiza diseño, OMT (James Rumbaugh) análisis y modelado, y OOSE (Ivar 
 
 ### 3.2. Proceso unificado
 
-RUP (Rational Unified Process) es iterativo e incremental, dirigido por casos de uso, centrado en arquitectura y orientado a riesgos.
+<mark>RUP (Rational Unified Process) es iterativo e incremental, dirigido por casos de uso, centrado en arquitectura y orientado a riesgos.</mark>
 
 | Fase | Finalidad |
 | --- | --- |
@@ -209,7 +209,7 @@ Las fases siguen el orden inicio, elaboración, construcción y transición. Cad
 
 ### 3.3. MÉTRICA versión 3
 
-Metodología de la Administración española para planificación, desarrollo y mantenimiento de sistemas de información. Sus tres grandes grupos son PSI, Desarrollo de Sistemas de Información y MSI.
+<mark>Metodología de la Administración española para planificación, desarrollo y mantenimiento de sistemas de información. Sus tres grandes grupos son PSI, Desarrollo de Sistemas de Información y MSI.</mark>
 
 | Proceso | Finalidad |
 | --- | --- |
@@ -219,11 +219,11 @@ Metodología de la Administración española para planificación, desarrollo y m
 
 | Proceso de desarrollo | Finalidad |
 | --- | --- |
-| EVS: Estudio de Viabilidad del Sistema | Evaluar alternativas y viabilidad. |
-| ASI: Análisis del Sistema de Información | Requisitos y modelo de análisis. |
-| DSI: Diseño del Sistema de Información | Arquitectura y diseño detallado. |
-| CSI: Construcción del Sistema de Información | Construcción, pruebas y manuales. |
-| IAS: Implantación y Aceptación del Sistema | Instalación, pruebas de implantación y aceptación. |
+| <mark>EVS: Estudio de Viabilidad del Sistema</mark> | <mark>Evaluar alternativas y viabilidad.</mark> |
+| <mark>ASI: Análisis del Sistema de Información</mark> | <mark>Requisitos y modelo de análisis.</mark> |
+| <mark>DSI: Diseño del Sistema de Información</mark> | <mark>Arquitectura y diseño detallado.</mark> |
+| <mark>CSI: Construcción del Sistema de Información</mark> | <mark>Construcción, pruebas y manuales.</mark> |
+| <mark>IAS: Implantación y Aceptación del Sistema</mark> | <mark>Instalación, pruebas de implantación y aceptación.</mark> |
 
 Procesos → actividades → tareas, con productos de entrada/salida, participantes y técnicas. La elaboración de manuales de usuario en CSI corresponde al Equipo de Proyecto.
 
@@ -242,11 +242,11 @@ Procesos → actividades → tareas, con productos de entrada/salida, participan
 | JAD (Joint Application Design) | Facilitar la definición conjunta del sistema con usuarios y técnicos. |
 | JRP (Joint Requirements Planning) | Identificar necesidades y prioridades con participación de responsables de negocio y dirección. |
 
-Las cuatro interfaces transversales son gestión de proyectos, seguridad, aseguramiento de la calidad y gestión de configuración (identificación y control de cambios de elementos de configuración). Pruebas: unitarias, integración, sistema, implantación, aceptación y regresión.
+<mark>Las cuatro interfaces transversales son gestión de proyectos, seguridad, aseguramiento de la calidad y gestión de configuración (identificación y control de cambios de elementos de configuración). Pruebas: unitarias, integración, sistema, implantación, aceptación y regresión.</mark>
 
 ### 3.4. Desarrollo ágil
 
-El Manifiesto Ágil (2001) recoge cuatro valores y doce principios. Valores: individuos e interacciones sobre procesos y herramientas; software funcionando sobre documentación extensiva; colaboración con el cliente sobre negociación contractual; respuesta ante el cambio sobre seguimiento de un plan. Los elementos de la derecha también tienen valor.
+<mark>El Manifiesto Ágil (2001) recoge cuatro valores y doce principios. Valores: individuos e interacciones sobre procesos y herramientas; software funcionando sobre documentación extensiva; colaboración con el cliente sobre negociación contractual; respuesta ante el cambio sobre seguimiento de un plan. Los elementos de la derecha también tienen valor.</mark>
 
 | Principios | Contenido |
 | --- | --- |
@@ -257,21 +257,21 @@ El Manifiesto Ágil (2001) recoge cuatro valores y doce principios. Valores: ind
 
 ### 3.5. Scrum
 
-Scrum es un marco de trabajo ligero basado en empirismo y pensamiento Lean. Guía Scrum 2020: tres pilares (transparencia, inspección y adaptación) y cinco valores (compromiso, foco, apertura, respeto y coraje). Scrum Team multifuncional, autogestionado y normalmente de diez personas o menos: Product Owner, Scrum Master y Developers.
+<mark>Scrum es un marco de trabajo ligero basado en empirismo y pensamiento Lean. Guía Scrum 2020: tres pilares (transparencia, inspección y adaptación) y cinco valores (compromiso, foco, apertura, respeto y coraje). Scrum Team multifuncional, autogestionado y normalmente de diez personas o menos: Product Owner, Scrum Master y Developers.</mark>
 
 | Responsabilidad | Función |
 | --- | --- |
-| Product Owner | Maximizar valor y gestionar eficazmente el Product Backlog. |
-| Scrum Master | Establecer Scrum y favorecer la eficacia del equipo. |
-| Developers | Crear un incremento utilizable y adaptar el plan de trabajo. |
+| <mark>Product Owner</mark> | <mark>Maximizar valor y gestionar eficazmente el Product Backlog.</mark> |
+| <mark>Scrum Master</mark> | <mark>Establecer Scrum y favorecer la eficacia del equipo.</mark> |
+| <mark>Developers</mark> | <mark>Crear un incremento utilizable y adaptar el plan de trabajo.</mark> |
 
 | Evento | Duración máxima para Sprint de un mes |
 | --- | --- |
-| Sprint | Un mes o menos. |
-| Sprint Planning | 8 horas. |
-| Daily Scrum | 15 minutos. |
-| Sprint Review | Cuatro horas. |
-| Sprint Retrospective | 3 horas. |
+| <mark>Sprint</mark> | <mark>Un mes o menos.</mark> |
+| <mark>Sprint Planning</mark> | <mark>8 horas.</mark> |
+| <mark>Daily Scrum</mark> | <mark>15 minutos.</mark> |
+| <mark>Sprint Review</mark> | <mark>Cuatro horas.</mark> |
+| <mark>Sprint Retrospective</mark> | <mark>3 horas.</mark> |
 
 | Artefacto | Compromiso |
 | --- | --- |
@@ -325,15 +325,15 @@ flowchart TD
 
 ### 3.6. Kanban, XP y otros enfoques
 
-Kanban visualiza el flujo, establece políticas explícitas y mejora con datos. El control del WIP (Work in Progress) limita elementos iniciados y no terminados. Un sistema pull inicia trabajo cuando existe capacidad.
+<mark>Kanban visualiza el flujo, establece políticas explícitas y mejora con datos. El control del WIP (Work in Progress) limita elementos iniciados y no terminados. Un sistema pull inicia trabajo cuando existe capacidad.</mark>
 
 | Métrica de flujo | Significado |
 | --- | --- |
-| WIP | Elementos iniciados y no terminados. |
-| Cycle time | Tiempo desde el inicio hasta la finalización de un elemento. |
-| Throughput | Elementos terminados por unidad de tiempo. |
-| Work item age | Tiempo transcurrido desde el inicio de un elemento aún abierto. |
-| Lead time | Tiempo desde la solicitud hasta la entrega, según los límites definidos. |
+| <mark>WIP</mark> | <mark>Elementos iniciados y no terminados.</mark> |
+| <mark>Cycle time</mark> | <mark>Tiempo desde el inicio hasta la finalización de un elemento.</mark> |
+| <mark>Throughput</mark> | <mark>Elementos terminados por unidad de tiempo.</mark> |
+| <mark>Work item age</mark> | <mark>Tiempo transcurrido desde el inicio de un elemento aún abierto.</mark> |
+| <mark>Lead time</mark> | <mark>Tiempo desde la solicitud hasta la entrega, según los límites definidos.</mark> |
 
 Extreme Programming (XP) prioriza programación por parejas, pruebas primero, propiedad colectiva, integración continua, refactorización, diseño simple y entregas pequeñas. Valores: comunicación, simplicidad, retroalimentación, coraje y respeto. Roles clásicos: cliente (prioriza), programador (estima y construye), tester, tracker (seguimiento de estimaciones y progreso), coach, consultor y gestor.
 
@@ -346,19 +346,19 @@ Extreme Programming (XP) prioriza programación por parejas, pruebas primero, pr
 
 ### 3.7. Planificación ágil
 
-Historia de usuario: «Como [rol], quiero [capacidad], para [beneficio]». Los criterios de aceptación son condiciones verificables. Planning Poker estima colectivamente; puntos de historia expresan esfuerzo relativo; velocidad, puntos completados por iteración (no productividad universal). Burndown muestra trabajo restante; burnup, trabajo completado y alcance total.
+<mark>Historia de usuario: «Como [rol], quiero [capacidad], para [beneficio]». Los criterios de aceptación son condiciones verificables. Planning Poker estima colectivamente; puntos de historia expresan esfuerzo relativo; velocidad, puntos completados por iteración (no productividad universal). Burndown muestra trabajo restante; burnup, trabajo completado y alcance total.</mark>
 
 ## 4. Integración continua
 
 ### 4.1. CI/CD y pipelines
 
-La <u>integración continua</u> (CI, Continuous Integration) integra cambios frecuentes en una línea compartida y los verifica con construcción y pruebas automatizadas.
+<mark>La <u>integración continua</u> (CI, Continuous Integration) integra cambios frecuentes en una línea compartida y los verifica con construcción y pruebas automatizadas.</mark>
 
 | Práctica | Resultado |
 | --- | --- |
-| Integración continua | Cambios integrados y verificados. |
-| Entrega continua (Continuous Delivery) | Software preparado para desplegar bajo demanda. |
-| Despliegue continuo (Continuous Deployment) | Cambios que superan controles desplegados automáticamente en producción. |
+| <mark>Integración continua</mark> | <mark>Cambios integrados y verificados.</mark> |
+| <mark>Entrega continua (Continuous Delivery)</mark> | <mark>Software preparado para desplegar bajo demanda.</mark> |
+| <mark>Despliegue continuo (Continuous Deployment)</mark> | <mark>Cambios que superan controles desplegados automáticamente en producción.</mark> |
 
 | Concepto | Función |
 | --- | --- |
@@ -370,7 +370,7 @@ La <u>integración continua</u> (CI, Continuous Integration) integra cambios fre
 | Quality gate | Condición que determina si se permite continuar. |
 | Webhook | Notificación HTTP de un evento a otro sistema. |
 
-CD puede significar entrega o despliegue continuos. La entrega continua mantiene el software desplegable bajo demanda; el despliegue continuo publica automáticamente los cambios que superan los controles. DevOps integra desarrollo y operaciones. Un pipeline encadena tareas con dependencias y condiciones; runner o agente ejecuta jobs y un orquestador coordina resultados. Se promociona el mismo artefacto validado entre entornos.
+<mark>CD puede significar entrega o despliegue continuos. La entrega continua mantiene el software desplegable bajo demanda; el despliegue continuo publica automáticamente los cambios que superan los controles.</mark> DevOps integra desarrollo y operaciones. Un pipeline encadena tareas con dependencias y condiciones; runner o agente ejecuta jobs y un orquestador coordina resultados. Se promociona el mismo artefacto validado entre entornos.
 
 **Pipeline de integración y entrega**
 
@@ -420,16 +420,16 @@ flowchart TD
 
 | Herramienta | Característica |
 | --- | --- |
-| Jenkins | Servidor de automatización. Un pipeline declarativo de Jenkinsfile usa bloques como `pipeline`, `agent`, `stages` y `steps`. |
-| GitHub Actions | Workflows YAML asociados a eventos de GitHub. |
-| AWS CodePipeline, CodeBuild y CodeDeploy | Coordinan el pipeline, compilan y prueban, y automatizan el despliegue, respectivamente. |
-| GitLab CI/CD | Pipelines definidos habitualmente en .gitlab-ci.yml. |
-| Azure Pipelines | Automatización de construcción, pruebas y despliegue. |
-| CircleCI | Servicio de automatización de pipelines. |
-| SonarQube | Análisis de calidad y seguridad del código y evaluación mediante umbrales de aceptación (quality gates). |
-| Argo CD | Entrega continua declarativa para Kubernetes mediante GitOps. |
+| <mark>Jenkins</mark> | <mark>Servidor de automatización. Un pipeline declarativo de Jenkinsfile usa bloques como `pipeline`, `agent`, `stages` y `steps`.</mark> |
+| <mark>GitHub Actions</mark> | <mark>Workflows YAML asociados a eventos de GitHub.</mark> |
+| <mark>AWS CodePipeline, CodeBuild y CodeDeploy</mark> | <mark>Coordinan el pipeline, compilan y prueban, y automatizan el despliegue, respectivamente.</mark> |
+| <mark>GitLab CI/CD</mark> | <mark>Pipelines definidos habitualmente en .gitlab-ci.yml.</mark> |
+| <mark>Azure Pipelines</mark> | <mark>Automatización de construcción, pruebas y despliegue.</mark> |
+| <mark>CircleCI</mark> | <mark>Servicio de automatización de pipelines.</mark> |
+| <mark>SonarQube</mark> | <mark>Análisis de calidad y seguridad del código y evaluación mediante umbrales de aceptación (quality gates).</mark> |
+| <mark>Argo CD</mark> | <mark>Entrega continua declarativa para Kubernetes mediante GitOps.</mark> |
 
-Los workflows de GitHub Actions se definen en `.github/workflows/`. TeamCity, Bamboo y Travis CI son otras herramientas CI/CD. GitOps declara y versiona el estado deseado y lo reconcilia automáticamente; Argo CD lo aplica a Kubernetes.
+<mark>Los workflows de GitHub Actions se definen en `.github/workflows/`. TeamCity, Bamboo y Travis CI son otras herramientas CI/CD. GitOps declara y versiona el estado deseado y lo reconcilia automáticamente; Argo CD lo aplica a Kubernetes.</mark>
 
 | Estrategia | Funcionamiento |
 | --- | --- |
@@ -447,7 +447,7 @@ Rollback restaura una versión anterior cuando es viable; roll-forward corrige m
 
 ### 5.1. Fundamentos y principios
 
-La verificación comprueba que el producto cumple los requisitos especificados. La validación comprueba que satisface las necesidades del usuario y el uso previsto. Un error humano puede introducir un defecto en el código o en otro producto del desarrollo; ese defecto puede provocar un fallo observable cuando concurren determinadas condiciones durante la ejecución.
+<mark>La verificación comprueba que el producto cumple los requisitos especificados. La validación comprueba que satisface las necesidades del usuario y el uso previsto.</mark> Un error humano puede introducir un defecto en el código o en otro producto del desarrollo; ese defecto puede provocar un fallo observable cuando concurren determinadas condiciones durante la ejecución.
 
 ISTQB establece siete principios: las pruebas muestran presencia de defectos, no su ausencia; prueba exhaustiva imposible salvo casos triviales; pruebas tempranas ahorran coste; los defectos se agrupan; las pruebas pierden eficacia si no evolucionan; dependen del contexto; ausencia de defectos no garantiza satisfacer necesidades.
 
@@ -465,20 +465,20 @@ Proceso: planificación, monitorización y control, análisis, diseño, implemen
 
 | Tipo | Objetivo |
 | --- | --- |
-| Funcional | Comprobar qué hace el sistema. |
-| No funcional | Evaluar rendimiento, seguridad, accesibilidad u otras propiedades. |
-| Confirmación | Verificar que un defecto concreto se ha corregido. |
-| Regresión | Detectar efectos adversos de cambios en funciones existentes. |
-| Smoke | Comprobar de forma amplia y superficial las funciones esenciales antes de pruebas más profundas. |
-| Sanity | Comprobación rápida y focalizada de un área modificada antes de ampliar las pruebas. |
+| <mark>Funcional</mark> | <mark>Comprobar qué hace el sistema.</mark> |
+| <mark>No funcional</mark> | <mark>Evaluar rendimiento, seguridad, accesibilidad u otras propiedades.</mark> |
+| <mark>Confirmación</mark> | <mark>Verificar que un defecto concreto se ha corregido.</mark> |
+| <mark>Regresión</mark> | <mark>Detectar efectos adversos de cambios en funciones existentes.</mark> |
+| <mark>Smoke</mark> | <mark>Comprobar de forma amplia y superficial las funciones esenciales antes de pruebas más profundas.</mark> |
+| <mark>Sanity</mark> | <mark>Comprobación rápida y focalizada de un área modificada antes de ampliar las pruebas.</mark> |
 
-E2E (End-to-End) comprueba flujos completos; pruebas de contrato verifican acuerdos consumidor-proveedor. UAT (User Acceptance Testing) verifica necesidades de negocio; aceptación también puede ser operativa, contractual o reglamentaria. Alfa: entorno controlado del desarrollador; beta: usuarios externos en contextos representativos.
+<mark>E2E (End-to-End) comprueba flujos completos; pruebas de contrato verifican acuerdos consumidor-proveedor. UAT (User Acceptance Testing) verifica necesidades de negocio; aceptación también puede ser operativa, contractual o reglamentaria. Alfa: entorno controlado del desarrollador; beta: usuarios externos en contextos representativos.</mark>
 
 Integración top-down (arriba abajo), bottom-up (abajo arriba), combinada o big bang (simultánea). Stub sustituye componente llamado; driver simula llamante.
 
 ### 5.3. Técnicas de prueba
 
-Revisar el código sin ejecutarlo es una prueba estática; ejecutarlo es una prueba dinámica. Para comprobar un requisito que admite usuarios desde los 18 años, caja negra elige edades a partir del requisito (17, 18 y 19); caja blanca examina el código y busca ejecutar ambos resultados de su condición. Caja gris parte de la perspectiva externa con conocimiento parcial del interior. Las técnicas basadas en la experiencia incluyen exploración, predicción de errores y listas de comprobación.
+<mark>Revisar el código sin ejecutarlo es una prueba estática; ejecutarlo es una prueba dinámica. Para comprobar un requisito que admite usuarios desde los 18 años, caja negra elige edades a partir del requisito (17, 18 y 19); caja blanca examina el código y busca ejecutar ambos resultados de su condición.</mark> Caja gris parte de la perspectiva externa con conocimiento parcial del interior. Las técnicas basadas en la experiencia incluyen exploración, predicción de errores y listas de comprobación.
 
 | Caja negra | Finalidad |
 | --- | --- |
@@ -505,7 +505,7 @@ Si un flujo conectado tiene una entrada, una salida y todas las decisiones son b
 | --- | --- |
 | Carga | Comportamiento bajo demanda prevista. |
 | Estrés | Comportamiento al superar límites normales. |
-| Resistencia (soak testing) | Comportamiento bajo carga durante periodos prolongados. |
+| <mark>Resistencia (soak testing)</mark> | <mark>Comportamiento bajo carga durante periodos prolongados.</mark> |
 | Picos (spike) | Respuesta ante aumentos o descensos bruscos de demanda. |
 | Volumen | Comportamiento con grandes cantidades de datos. |
 | Escalabilidad | Capacidad de adaptación al aumento de recursos o demanda. |
@@ -516,7 +516,7 @@ Si un flujo conectado tiene una entrada, una salida y todas las decisiones son b
 
 ### 5.5. Automatización y desarrollo guiado por pruebas
 
-TDD (Test-Driven Development) sigue el ciclo red, green, refactor: escribir una prueba que falla, implementar lo mínimo para superarla y refactorizar sin cambiar comportamiento. BDD (Behavior-Driven Development) especifica ejemplos de comportamiento, habitualmente mediante Gherkin (Given, When, Then). ATDD (Acceptance Test-Driven Development) define pruebas de aceptación colaborativamente antes de implementar.
+<mark>TDD (Test-Driven Development) sigue el ciclo red, green, refactor: escribir una prueba que falla, implementar lo mínimo para superarla y refactorizar sin cambiar comportamiento.</mark> BDD (Behavior-Driven Development) especifica ejemplos de comportamiento, habitualmente mediante Gherkin (Given, When, Then). ATDD (Acceptance Test-Driven Development) define pruebas de aceptación colaborativamente antes de implementar.
 
 Una pirámide de pruebas propone muchas unitarias rápidas, menos de integración y pocas E2E; no prescribe proporción fija. Las pruebas manuales y automatizadas se complementan. Flaky test: prueba que pasa o falla inconsistentemente sin cambios relevantes. Shift-left adelanta calidad; shift-right incorpora observación y comprobaciones controladas en operación.
 
@@ -532,7 +532,7 @@ class TestSuma(unittest.TestCase):
 
 `python -m unittest discover -s tests` descubre pruebas en el directorio indicado, si el archivo se guarda allí con nombre compatible.
 
-En JUnit Jupiter (JUnit 5), `assertEquals` compara valores y `assertThrows` comprueba excepción del tipo indicado o compatible:
+<mark>En JUnit Jupiter (JUnit 5), `assertEquals` compara valores y `assertThrows` comprueba excepción del tipo indicado o compatible:</mark>
 
 ```java
 assertThrows(NumberFormatException.class,
@@ -556,7 +556,7 @@ assertThrows(NumberFormatException.class,
 | pytest y unittest | Pruebas Python. |
 | Jest | Pruebas JavaScript. |
 | Selenium y Playwright | Automatización de navegadores. |
-| Apache JMeter y LoadRunner | Pruebas de carga y rendimiento. |
+| <mark>Apache JMeter y LoadRunner</mark> | <mark>Pruebas de carga y rendimiento.</mark> |
 | SoapUI | Pruebas de servicios y API. |
 | Postman | Ejecución manual de peticiones HTTP, agrupadas en colecciones con variables de entorno. |
 | PMD | Análisis estático y detección de problemas de código. |
@@ -566,7 +566,7 @@ assertThrows(NumberFormatException.class,
 | Avocado | Marco de automatización y ejecución de pruebas, especialmente utilizado en entornos de sistemas. |
 | TestLink | Gestión de casos, planes, ejecuciones y resultados de pruebas. |
 | OneTrust | Plataforma de privacidad, gestión de riesgos y cumplimiento; no es un marco general de ejecución de pruebas de software. |
-| Mockito | Dobles de prueba en Java. |
+| <mark>Mockito</mark> | <mark>Dobles de prueba en Java.</mark> |
 | Pact | Pruebas de contratos entre servicios. |
 | PIT | Pruebas de mutación en Java. |
 | k6 | Pruebas de carga y rendimiento. |
@@ -574,7 +574,7 @@ assertThrows(NumberFormatException.class,
 | Testcontainers | Gestión de contenedores temporales para dependencias de las pruebas de integración. |
 | Docker Compose | Definición en YAML y gestión conjunta de servicios en contenedores. |
 
-En Mockito, `when(doble.consultar()).thenReturn(valor)` configura el resultado de una llamada al doble. `verify(doble, times(1)).operacion(valor)` comprueba una invocación con ese argumento y `never()` exige cero invocaciones que coincidan.
+<mark>En Mockito, `when(doble.consultar()).thenReturn(valor)` configura el resultado de una llamada al doble. `verify(doble, times(1)).operacion(valor)` comprueba una invocación con ese argumento y `never()` exige cero invocaciones que coincidan.</mark>
 
 En pytest, `@pytest.fixture` declara una fixture. Una función de prueba puede solicitarla usando su nombre como parámetro.
 
@@ -582,7 +582,7 @@ En pytest, `@pytest.fixture` declara una fixture. Una función de prueba puede s
 
 ### 6.1. Modelos y Git
 
-Un <u>VCS</u> (Version Control System) registra cambios, recupera estados y facilita colaboración. SCM puede significar Source Code Management o Software Configuration Management; CMS suele significar Content Management System.
+<mark>Un <u>VCS</u> (Version Control System) registra cambios, recupera estados y facilita colaboración. SCM puede significar Source Code Management o Software Configuration Management; CMS suele significar Content Management System.</mark>
 
 | Modelo | Ejemplos | Característica |
 | --- | --- | --- |
@@ -605,13 +605,13 @@ Una rama es una referencia móvil a un commit; HEAD normalmente identifica la ra
 
 | Concepto | Significado |
 | --- | --- |
-| Working tree | Archivos que se editan en el equipo. |
-| Stage, staging area o índice | Selección del contenido que se registrará en el siguiente commit. |
-| Add | Copia al índice el contenido seleccionado; no crea un commit. |
-| Commit | Registra una instantánea del índice en el repositorio local. |
-| Push | Envía objetos y solicita actualizar referencias del remoto. No incluye cambios sin commit. |
-| Fetch | Descarga objetos y actualiza referencias según la configuración, sin modificar por sí mismo el árbol de trabajo. |
-| Pull | Recupera e integra cambios en la rama actual mediante merge, rebase u otra política configurada. |
+| <mark>Working tree</mark> | <mark>Archivos que se editan en el equipo.</mark> |
+| <mark>Stage, staging area o índice</mark> | <mark>Selección del contenido que se registrará en el siguiente commit.</mark> |
+| <mark>Add</mark> | <mark>Copia al índice el contenido seleccionado; no crea un commit.</mark> |
+| <mark>Commit</mark> | <mark>Registra una instantánea del índice en el repositorio local.</mark> |
+| <mark>Push</mark> | <mark>Envía objetos y solicita actualizar referencias del remoto. No incluye cambios sin commit.</mark> |
+| <mark>Fetch</mark> | <mark>Descarga objetos y actualiza referencias según la configuración, sin modificar por sí mismo el árbol de trabajo.</mark> |
+| <mark>Pull</mark> | <mark>Recupera e integra cambios en la rama actual mediante merge, rebase u otra política configurada.</mark> |
 
 | Estado | Significado |
 | --- | --- |
@@ -658,7 +658,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-Si se edita un archivo, se ejecuta `git add` y luego se vuelve a editar, el índice conserva la versión preparada. El `commit` registra esa versión; la segunda edición permanece en el árbol de trabajo hasta volver a prepararla. `origin` es el nombre convencional de un remoto; `origin/main` es una referencia local de seguimiento remoto. Un repositorio puede tener varios remotos.
+<mark>Si se edita un archivo, se ejecuta `git add` y luego se vuelve a editar, el índice conserva la versión preparada.</mark> El `commit` registra esa versión; la segunda edición permanece en el árbol de trabajo hasta volver a prepararla. `origin` es el nombre convencional de un remoto; `origin/main` es una referencia local de seguimiento remoto. Un repositorio puede tener varios remotos.
 
 | Protocolo | Característica |
 | --- | --- |
@@ -672,13 +672,13 @@ Si se edita un archivo, se ejecuta `git add` y luego se vuelve a editar, el índ
 | Comando | Función |
 | --- | --- |
 | `git init` | Inicializar un repositorio con árbol de trabajo por defecto. |
-| `git init --bare` | Inicializar un repositorio sin árbol de trabajo. |
+| <mark>`git init --bare`</mark> | <mark>Inicializar un repositorio sin árbol de trabajo.</mark> |
 | `git clone` | Clonar un repositorio. |
 | `git status` | Mostrar estado del árbol de trabajo y del índice. |
 | `git add archivo.txt` | Preparar el contenido actual de un archivo. |
 | `git add .` | Preparar cambios bajo el directorio actual, incluidas eliminaciones. |
 | `git add -p` | Seleccionar fragmentos de cambios interactivamente. |
-| `git restore --staged archivo.txt` | Retirar del índice los cambios respecto a HEAD, conservando el árbol de trabajo. |
+| <mark>`git restore --staged archivo.txt`</mark> | <mark>Retirar del índice los cambios respecto a HEAD, conservando el árbol de trabajo.</mark> |
 | `git commit -m "Mensaje"` | Registrar una instantánea del índice con un mensaje. |
 | `git commit -am "Mensaje"` | Preparar modificaciones y eliminaciones de archivos rastreados y registrar el commit; no añade archivos nuevos sin rastrear. |
 | `git log` | Consultar historial. |
@@ -698,7 +698,7 @@ Si se edita un archivo, se ejecuta `git add` y luego se vuelve a editar, el índ
 | `git fetch --all` | Recuperar cambios de los remotos configurados según sus refspecs y opciones. |
 | `git commit --amend` | Sustituir el último commit por otro. |
 
-`git config --global` aplica configuración de usuario, no credenciales de autenticación remota.
+<mark>`git config --global` aplica configuración de usuario, no credenciales de autenticación remota.</mark>
 
 ### 6.4. Ramas e integración
 
@@ -716,7 +716,7 @@ Si se edita un archivo, se ejecuta `git add` y luego se vuelve a editar, el índ
 | `git cherry-pick` | Aplicar cambios de commits seleccionados. |
 | `git tag` | Gestionar etiquetas. |
 
-Fast-forward mueve una referencia si su commit es antecesor del destino. Merge no fast-forward puede crear un commit con varios padres; `--no-ff` fuerza commit de integración aunque sea posible avanzar directamente. Rebase reaplica commits, normalmente creando nuevos identificadores; no reescribir historial compartido sin coordinación. `git rebase -i HEAD~3` permite editar, reordenar o combinar los últimos tres commits en un historial lineal adecuado.
+<mark>Fast-forward mueve una referencia si su commit es antecesor del destino. Merge no fast-forward puede crear un commit con varios padres; `--no-ff` fuerza commit de integración aunque sea posible avanzar directamente.</mark> Rebase reaplica commits, normalmente creando nuevos identificadores; no reescribir historial compartido sin coordinación. `git rebase -i HEAD~3` permite editar, reordenar o combinar los últimos tres commits en un historial lineal adecuado.
 
 ![Comparación de merge no fast-forward con commit de unión M y rebase de D y E sobre C, que crea D prima y E prima.](../../recursos/imagenes/git-merge-rebase-historial.svg)
 
@@ -724,12 +724,12 @@ Fast-forward mueve una referencia si su commit es antecesor del destino. Merge n
 
 | Comando | Efecto |
 | --- | --- |
-| `git restore` | Restaurar contenido del árbol de trabajo o del índice según opciones. |
-| `git reset` | Cambiar el índice y, según modo, referencias o árbol de trabajo. |
-| `git revert` | Crear un commit que invierte cambios de otro. |
-| `git stash` | Guardar temporalmente cambios locales. |
-| `git reflog` | Consultar movimientos de referencias registrados localmente. |
-| `git bisect` | Localizar mediante búsqueda binaria un cambio asociado a un defecto. |
+| <mark>`git restore`</mark> | <mark>Restaurar contenido del árbol de trabajo o del índice según opciones.</mark> |
+| <mark>`git reset`</mark> | <mark>Cambiar el índice y, según modo, referencias o árbol de trabajo.</mark> |
+| <mark>`git revert`</mark> | <mark>Crear un commit que invierte cambios de otro.</mark> |
+| <mark>`git stash`</mark> | <mark>Guardar temporalmente cambios locales.</mark> |
+| <mark>`git reflog`</mark> | <mark>Consultar movimientos de referencias registrados localmente.</mark> |
+| <mark>`git bisect`</mark> | <mark>Localizar mediante búsqueda binaria un cambio asociado a un defecto.</mark> |
 
 | Modo de reset | Referencia / índice / árbol de trabajo |
 | --- | --- |
@@ -737,7 +737,7 @@ Fast-forward mueve una referencia si su commit es antecesor del destino. Merge n
 | mixed (predeterminado) | Actualiza referencia e índice; conserva árbol. |
 | hard | Actualiza los tres; puede destruir cambios locales. |
 
-`git reset --soft HEAD~1` retrocede un commit (si existe padre) conservando índice y árbol. `git revert HEAD` crea un nuevo commit que invierte los cambios de un commit ordinario y conserva el historial previo. Para revertir un commit de fusión se indica con `-m` el número de su padre principal, empezando en 1. Git invierte la diferencia entre el commit de fusión y ese padre. Por ejemplo, `git revert -m 1 M` deshace el efecto de integrar otra rama en la rama que aporta el primer padre de M. En conflictos se resuelven las diferencias, se preparan los archivos y se completa o cancela la operación.
+<mark>`git reset --soft HEAD~1` retrocede un commit (si existe padre) conservando índice y árbol. `git revert HEAD` crea un nuevo commit que invierte los cambios de un commit ordinario y conserva el historial previo.</mark> Para revertir un commit de fusión se indica con `-m` el número de su padre principal, empezando en 1. Git invierte la diferencia entre el commit de fusión y ese padre. Por ejemplo, `git revert -m 1 M` deshace el efecto de integrar otra rama en la rama que aporta el primer padre de M. En conflictos se resuelven las diferencias, se preparan los archivos y se completa o cancela la operación.
 
 ### 6.6. Estrategias y versionado
 
@@ -747,13 +747,13 @@ Fast-forward mueve una referencia si su commit es antecesor del destino. Merge n
 | GitHub Flow | Ramas de trabajo, revisión mediante pull request e integración en la principal. |
 | Gitflow | Ramas main y develop, junto con ramas feature, release y hotfix. |
 
-SemVer 2.0.0 (API pública declarada): MAJOR.MINOR.PATCH. MAJOR: incompatibilidad; MINOR: funcionalidad compatible; PATCH: corrección compatible. Admite prelanzamiento y metadatos de construcción; versión mayor cero indica desarrollo inicial, API no estable.
+<mark>SemVer 2.0.0 (API pública declarada): MAJOR.MINOR.PATCH. MAJOR: incompatibilidad; MINOR: funcionalidad compatible; PATCH: corrección compatible. Admite prelanzamiento y metadatos de construcción; versión mayor cero indica desarrollo inicial, API no estable.</mark>
 
 ## 7. Plataformas de desarrollo colaborativo
 
 ### 7.1. Forjas, herramientas y colaboración
 
-Una forja aloja repositorios y ofrece incidencias, revisión, automatización y permisos. Git es VCS; GitHub es plataforma. Jira, Redmine y MantisBT gestionan incidencias (no VCS); Sourcetree y TortoiseSVN son clientes gráficos; EGit integra Git en Eclipse.
+<mark>Una forja aloja repositorios y ofrece incidencias, revisión, automatización y permisos. Git es VCS; GitHub es plataforma. Jira, Redmine y MantisBT gestionan incidencias (no VCS); Sourcetree y TortoiseSVN son clientes gráficos; EGit integra Git en Eclipse.</mark>
 
 | Plataforma | Características |
 | --- | --- |
@@ -827,7 +827,7 @@ git commit -m "Mejorar documentación"
 git push -u origin mejora
 ```
 
-Se abre una PR desde mejora hacia main. En colaboración mediante fork, origin suele identificar el fork y upstream el original añadido mediante `git remote add upstream URL`; `git fetch upstream` recupera sus cambios. Las ramas protegidas pueden exigir revisiones y controles satisfactorios; la aprobación no sustituye las pruebas.
+<mark>Se abre una PR desde mejora hacia main. En colaboración mediante fork, origin suele identificar el fork y upstream el original añadido mediante `git remote add upstream URL`; `git fetch upstream` recupera sus cambios.</mark> Las ramas protegidas pueden exigir revisiones y controles satisfactorios; la aprobación no sustituye las pruebas.
 
 ### 7.3. Automatización y publicación
 
@@ -849,9 +849,9 @@ jobs:
       - run: python -m unittest discover -s tests
 ```
 
-El workflow ejecuta pruebas Python en push y pull request; requiere los casos de prueba en el directorio tests/. Las etiquetas de versiones mayores de acciones pueden cambiar; reproducibilidad estricta requiere fijar identificadores inmutables verificados. Los fallos devuelven estado de ejecución incorrecto.
+<mark>El workflow ejecuta pruebas Python en push y pull request; requiere los casos de prueba en el directorio tests/. Las etiquetas de versiones mayores de acciones pueden cambiar; reproducibilidad estricta requiere fijar identificadores inmutables verificados. Los fallos devuelven estado de ejecución incorrecto.</mark>
 
-Release identifica entrega y puede asociar etiquetas, notas y artefactos. CHANGELOG registra cambios; CONTRIBUTING.md documenta contribuciones y CODEOWNERS responsables de rutas y revisión. Revisar dependencias, proteger secretos y aplicar permisos mínimos. Heroku, Google App Engine y AWS Elastic Beanstalk son plataformas de despliegue; OpenShift se basa en Kubernetes. No equivalen a forjas.
+<mark>Release identifica entrega y puede asociar etiquetas, notas y artefactos. CHANGELOG registra cambios; CONTRIBUTING.md documenta contribuciones y CODEOWNERS responsables de rutas y revisión.</mark> Revisar dependencias, proteger secretos y aplicar permisos mínimos. Heroku, Google App Engine y AWS Elastic Beanstalk son plataformas de despliegue; OpenShift se basa en Kubernetes. No equivalen a forjas.
 
 ## Fuentes normativas y oficiales
 

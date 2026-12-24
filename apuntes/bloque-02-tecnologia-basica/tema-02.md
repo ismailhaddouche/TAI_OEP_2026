@@ -6,7 +6,7 @@
 
 ### 1.1. Concepto y clasificación
 
-Un <u>periférico</u> permite intercambiar información, almacenarla o comunicarse con otros sistemas. Su clasificación depende de su función, no de su ubicación dentro o fuera del equipo.
+<mark>Un <u>periférico</u> permite intercambiar información, almacenarla o comunicarse con otros sistemas. Su clasificación depende de su función, no de su ubicación dentro o fuera del equipo.</mark>
 
 | Tipo | Función | Ejemplos |
 | --- | --- | --- |
@@ -26,18 +26,18 @@ Un dispositivo puede pertenecer a varias categorías.
 | Ratón | Detecta desplazamientos relativos y acciones sobre botones. |
 | Trackball | Desplaza el puntero mediante una bola manejada por el usuario. |
 | Touchpad | Detecta movimientos y gestos sobre una superficie sensible. |
-| Tableta digitalizadora | Registra posición del lápiz y, según el modelo, presión e inclinación. |
+| <mark>Tableta digitalizadora</mark> | <mark>Registra posición del lápiz y, según el modelo, presión e inclinación.</mark> |
 | Micrófono | Convierte ondas sonoras en señales eléctricas susceptibles de digitalización. |
 | Cámara | Captura imágenes mediante un sensor fotosensible. |
 | Altavoz | Convierte señales eléctricas en sonido. |
 
-QWERTY, QWERTZ, AZERTY y Dvorak son distribuciones de teclado. QWERTZ intercambia las posiciones de Y y Z respecto a QWERTY; AZERTY comienza por A y Z en lugar de Q y W. La distribución determina la asignación de caracteres a las teclas; no determina el mecanismo físico de pulsación.
+<mark>QWERTY, QWERTZ, AZERTY y Dvorak son distribuciones de teclado. QWERTZ intercambia las posiciones de Y y Z respecto a QWERTY; AZERTY comienza por A y Z en lugar de Q y W.</mark> La distribución determina la asignación de caracteres a las teclas; no determina el mecanismo físico de pulsación.
 
 ## 2. Conectividad de los periféricos
 
 ### 2.1. Interfaces, conectores y protocolos
 
-Una impresora de red puede usar Ethernet como interfaz de red, un conector RJ‑45 para enchufar el cable e IPP como protocolo para recibir y gestionar trabajos de impresión. Cada denominación describe un aspecto distinto de la conexión.
+<mark>Una impresora de red puede usar Ethernet como interfaz de red, un conector RJ‑45 para enchufar el cable e IPP como protocolo para recibir y gestionar trabajos de impresión. Cada denominación describe un aspecto distinto de la conexión.</mark>
 
 #### 2.1.1. Interfaces de conexión
 
@@ -47,7 +47,7 @@ Una <u>interfaz de conexión</u> define cómo se enlazan dos equipos o component
 | --- | --- |
 | Periféricos de propósito general | [USB (apartado 2.2)](#22-usb). |
 | Bases de expansión y equipos audiovisuales | Thunderbolt transporta datos y vídeo a alta velocidad. FireWire (IEEE 1394) se empleó en cámaras, interfaces de audio y discos externos. |
-| Monitores y proyectores | HDMI y DisplayPort transportan vídeo y audio digitales. VGA transmite vídeo analógico. DVI admite señal digital, analógica o ambas, según la variante. |
+| <mark>Monitores y proyectores</mark> | <mark>HDMI y DisplayPort transportan vídeo y audio digitales. VGA transmite vídeo analógico. DVI admite señal digital, analógica o ambas, según la variante.</mark> |
 | Almacenamiento | SATA conecta HDD y SSD. SAS es habitual en servidores. PCI Express (PCIe) se utiliza, entre otros usos, para conectar SSD NVMe. |
 | Red cableada | Ethernet conecta a la red impresoras y equipos de almacenamiento compartido. 100BASE-TX y 1000BASE-T funcionan sobre par trenzado y ofrecen 100 Mbit/s y 1 Gbit/s respectivamente. |
 | Conexión inalámbrica | Bluetooth conecta periféricos cercanos, como ratones o auriculares. Wi-Fi conecta equipos como impresoras a una red local inalámbrica. |
@@ -59,7 +59,7 @@ La <u>conexión en caliente</u> (hot plug) permite conectar o desconectar un dis
 
 #### 2.1.2. Conectores físicos
 
-Un <u>conector</u> es la pieza física que permite acoplar un cable o un módulo a un puerto o una ranura. Su tipo identifica la forma y la disposición de los contactos.
+<mark>Un <u>conector</u> es la pieza física que permite acoplar un cable o un módulo a un puerto o una ranura. Su tipo identifica la forma y la disposición de los contactos.</mark>
 
 | Familia | Tipos y usos habituales |
 | --- | --- |
@@ -76,21 +76,21 @@ Las formas de los conectores de vídeo se ilustran en [8.4](#84-interfaces-de-v�
 
 #### 2.1.3. Protocolos de comunicación
 
-Un <u>protocolo</u> define cómo se comunican dos equipos: qué mensajes intercambian, en qué orden y qué significan. No identifica la forma del conector. Por ejemplo, IPP puede funcionar sobre una red Ethernet o Wi-Fi.
+<mark>Un <u>protocolo</u> define cómo se comunican dos equipos: qué mensajes intercambian, en qué orden y qué significan. No identifica la forma del conector. Por ejemplo, IPP puede funcionar sobre una red Ethernet o Wi-Fi.</mark>
 
 | Función | Protocolos y uso |
 | --- | --- |
 | Impresión en red | **IPP** envía, consulta y cancela trabajos; IPP 1.1 sirve de base a las versiones 2.x. **LPR/LPD** envía trabajos a una cola remota; **RAW/JetDirect** los envía directamente a la impresora, normalmente por TCP 9100. |
-| Supervisión en red | **SNMP** consulta el estado y los contadores de dispositivos, como impresoras, y permite recibir avisos. |
+| <mark>Supervisión en red</mark> | <mark>**SNMP** consulta el estado y los contadores de dispositivos, como impresoras, y permite recibir avisos.</mark> |
 | Escaneado en red | **eSCL** permite a un cliente solicitar un escaneo y recibir la imagen. |
-| Acceso a SSD | **NVMe** define las órdenes que usa un equipo para acceder a la unidad; en un PC se utiliza habitualmente sobre PCIe. |
-| Almacenamiento por USB | **BOT** y **UAS (UASP)** transportan órdenes de almacenamiento por USB; UAS admite varias órdenes pendientes. |
-| Almacenamiento en red | **iSCSI** transporta comandos SCSI sobre TCP/IP para acceder a bloques. **SMB** y **NFS** permiten acceder a archivos compartidos. |
-| Videoconferencia | **SIP** establece y finaliza sesiones; **RTP** transporta audio y vídeo en tiempo real; **RTCP** informa sobre la recepción. |
+| <mark>Acceso a SSD</mark> | <mark>**NVMe** define las órdenes que usa un equipo para acceder a la unidad; en un PC se utiliza habitualmente sobre PCIe.</mark> |
+| <mark>Almacenamiento por USB</mark> | <mark>**BOT** y **UAS (UASP)** transportan órdenes de almacenamiento por USB; UAS admite varias órdenes pendientes.</mark> |
+| <mark>Almacenamiento en red</mark> | <mark>**iSCSI** transporta comandos SCSI sobre TCP/IP para acceder a bloques. **SMB** y **NFS** permiten acceder a archivos compartidos.</mark> |
+| <mark>Videoconferencia</mark> | <mark>**SIP** establece y finaliza sesiones; **RTP** transporta audio y vídeo en tiempo real; **RTCP** informa sobre la recepción.</mark> |
 
 ### 2.2. USB
 
-<u>USB</u> (Universal Serial Bus) es un bus serie de propósito general que permite intercambiar datos y suministrar alimentación a periféricos como teclados, impresoras, escáneres y unidades externas.
+<mark><u>USB</u> (Universal Serial Bus) es un bus serie de propósito general que permite intercambiar datos y suministrar alimentación a periféricos como teclados, impresoras, escáneres y unidades externas.</mark>
 
 #### 2.2.1. Conectores y compatibilidad
 
@@ -105,11 +105,11 @@ Las vistas frontales permiten reconocer por el contorno de cada puerto qué clav
 
 ![Siluetas frontales de conectores USB-A, USB-B, USB-C y Micro-USB B para distinguir su forma física.](../../recursos/imagenes/conectores-usb-formas.svg)
 
-USB Type-C identifica la forma del conector. USB 2.0, USB 3.2 y USB4 identifican especificaciones del enlace. La velocidad de datos, la potencia y la salida de vídeo dependen de la compatibilidad del puerto, el cable y el dispositivo. Por ejemplo, un cable USB Type-C limitado a USB 2.0 restringe la transferencia a los modos de esa especificación aunque ambos equipos admitan USB4. Para conectar un monitor mediante DisplayPort Alt Mode, el puerto de salida y el cable deben admitir ese modo. La longitud admisible del cable depende de la velocidad y de sus características eléctricas.
+<mark>USB Type-C identifica la forma del conector. USB 2.0, USB 3.2 y USB4 identifican especificaciones del enlace. La velocidad de datos, la potencia y la salida de vídeo dependen de la compatibilidad del puerto, el cable y el dispositivo.</mark> Por ejemplo, un cable USB Type-C limitado a USB 2.0 restringe la transferencia a los modos de esa especificación aunque ambos equipos admitan USB4. Para conectar un monitor mediante DisplayPort Alt Mode, el puerto de salida y el cable deben admitir ese modo. La longitud admisible del cable depende de la velocidad y de sus características eléctricas.
 
 #### 2.2.2. Topología, enumeración y clases
 
-USB se organiza en estrella jerárquica. El equipo anfitrión (host) controla la comunicación con los periféricos a través del concentrador raíz y, si los hay, de concentradores intermedios.
+<mark>USB se organiza en estrella jerárquica. El equipo anfitrión (host) controla la comunicación con los periféricos a través del concentrador raíz y, si los hay, de concentradores intermedios.</mark>
 
 En el esquema, el teclado y la unidad de almacenamiento se conectan al concentrador raíz, mientras que el ratón y el escáner se conectan a través de un concentrador externo.
 
@@ -154,7 +154,7 @@ flowchart TD
 
 Enumeración USB: el host detecta, lee descriptores, asigna dirección y selecciona configuración. VID (Vendor ID): fabricante; PID (Product ID): producto. Las clases estándar admiten controladores genéricos.
 
-La clase <u>HID</u> (Human Interface Device) de USB define cómo intercambian datos con el equipo periféricos como teclados y ratones. Un teclado USB de clase HID es un periférico de entrada y comunica las pulsaciones mediante informes normalizados.
+<mark>La clase <u>HID</u> (Human Interface Device) de USB define cómo intercambian datos con el equipo periféricos como teclados y ratones. Un teclado USB de clase HID es un periférico de entrada y comunica las pulsaciones mediante informes normalizados.</mark>
 
 | Clase USB | Función habitual |
 | --- | --- |
@@ -171,27 +171,27 @@ Los modos de transporte de órdenes de la clase Mass Storage se explican con el 
 
 | Especificación o modo | Tasa nominal máxima |
 | --- | --- |
-| USB 1.x Low-Speed | 1,5 Mbit/s. |
-| USB 1.x Full-Speed | 12 Mbit/s. |
-| USB 2.0 High-Speed | 480 Mbit/s. |
-| USB 3.2 Gen 1 | 5 Gbit/s. |
-| USB 3.2 Gen 2 | 10 Gbit/s. |
-| USB 3.2 Gen 2×2 | 20 Gbit/s. |
-| USB4 | Hasta 20 o 40 Gbit/s, según implementación. |
-| USB4 Version 2.0 | Hasta 80 Gbit/s en modo simétrico. |
+| <mark>USB 1.x Low-Speed</mark> | <mark>1,5 Mbit/s.</mark> |
+| <mark>USB 1.x Full-Speed</mark> | <mark>12 Mbit/s.</mark> |
+| <mark>USB 2.0 High-Speed</mark> | <mark>480 Mbit/s.</mark> |
+| <mark>USB 3.2 Gen 1</mark> | <mark>5 Gbit/s.</mark> |
+| <mark>USB 3.2 Gen 2</mark> | <mark>10 Gbit/s.</mark> |
+| <mark>USB 3.2 Gen 2×2</mark> | <mark>20 Gbit/s.</mark> |
+| <mark>USB4</mark> | <mark>Hasta 20 o 40 Gbit/s, según implementación.</mark> |
+| <mark>USB4 Version 2.0</mark> | <mark>Hasta 80 Gbit/s en modo simétrico.</mark> |
 
-USB4 Version 2.0: modo asimétrico opcional 120/40 Gbit/s. Tasas nominales ≠ rendimiento útil. USB-IF emplea nombres comerciales como USB 5Gbps y USB 40Gbps.
+<mark>USB4 Version 2.0: modo asimétrico opcional 120/40 Gbit/s. Tasas nominales ≠ rendimiento útil. USB-IF emplea nombres comerciales como USB 5Gbps y USB 40Gbps.</mark>
 
-USB 3.0 = USB 3.1 Gen 1 = USB 3.2 Gen 1 (5 Gbit/s). USB 3.1 Gen 2: 10 Gbit/s. Modo negociado según cable y extremos.
+<mark>USB 3.0 = USB 3.1 Gen 1 = USB 3.2 Gen 1 (5 Gbit/s). USB 3.1 Gen 2: 10 Gbit/s. Modo negociado según cable y extremos.</mark>
 
 #### 2.2.4. Tipos de transferencia
 
 | Tipo | Aplicación |
 | --- | --- |
-| Control | Configuración, enumeración y órdenes de control. |
-| Bulk | Grandes volúmenes de datos sin reserva temporal; almacenamiento e impresión. |
-| Interrupt | Transferencias periódicas de pequeña cantidad; teclado y ratón. |
-| Isochronous | Flujos sensibles al tiempo, como audio y vídeo; sin garantía de retransmisión de cada error. |
+| <mark>Control</mark> | <mark>Configuración, enumeración y órdenes de control.</mark> |
+| <mark>Bulk</mark> | <mark>Grandes volúmenes de datos sin reserva temporal; almacenamiento e impresión.</mark> |
+| <mark>Interrupt</mark> | <mark>Transferencias periódicas de pequeña cantidad; teclado y ratón.</mark> |
+| <mark>Isochronous</mark> | <mark>Flujos sensibles al tiempo, como audio y vídeo; sin garantía de retransmisión de cada error.</mark> |
 
 Interrupt USB: transacciones programadas por el host, no interrupción hardware directa a la CPU.
 
@@ -207,14 +207,14 @@ USB OTG (On-The-Go): permite a equipos como teléfonos actuar como host. USB-C p
 
 ### 2.3. Thunderbolt y FireWire
 
-Thunderbolt: enlace serie de datos y vídeo (PCIe y DisplayPort); permite bases de expansión y encadenamiento de dispositivos compatibles.
+<mark>Thunderbolt: enlace serie de datos y vídeo (PCIe y DisplayPort); permite bases de expansión y encadenamiento de dispositivos compatibles.</mark>
 
 | Generación | Conector | Tasa nominal máxima |
 | --- | --- | --- |
-| Thunderbolt 1 | Mini DisplayPort | 10 Gbit/s por canal. |
-| Thunderbolt 2 | Mini DisplayPort | 20 Gbit/s. |
-| Thunderbolt 3 | USB Type-C | 40 Gbit/s. |
-| Thunderbolt 4 | USB Type-C | 40 Gbit/s. |
+| <mark>Thunderbolt 1</mark> | <mark>Mini DisplayPort</mark> | <mark>10 Gbit/s por canal.</mark> |
+| <mark>Thunderbolt 2</mark> | <mark>Mini DisplayPort</mark> | <mark>20 Gbit/s.</mark> |
+| <mark>Thunderbolt 3</mark> | <mark>USB Type-C</mark> | <mark>40 Gbit/s.</mark> |
+| <mark>Thunderbolt 4</mark> | <mark>USB Type-C</mark> | <mark>40 Gbit/s.</mark> |
 | Thunderbolt 5 | USB Type-C | 80 Gbit/s por sentido; hasta 120 Gbit/s en un sentido con Bandwidth Boost. |
 
 Thunderbolt 4 exige prestaciones mínimas superiores a Thunderbolt 3; Thunderbolt 5 se basa en USB4 Version 2.0. Requiere puerto y cable compatibles. HDMI y Ethernet pueden ofrecerse mediante adaptadores, no como protocolos nativos Thunderbolt.
@@ -225,22 +225,22 @@ FireWire (IEEE 1394): interfaz histórica con comunicación entre dispositivos y
 
 #### 2.4.1. Bluetooth
 
-<u>Bluetooth</u> opera en la banda de 2,4 GHz. Bluetooth Classic (BR/EDR) es habitual en audio y conexiones de corto alcance. Bluetooth Low Energy (LE) está diseñado para reducir el consumo y se utiliza en sensores, periféricos de interacción y aplicaciones de audio compatibles.
+<mark><u>Bluetooth</u> opera en la banda de 2,4 GHz. Bluetooth Classic (BR/EDR) es habitual en audio y conexiones de corto alcance. Bluetooth Low Energy (LE) está diseñado para reducir el consumo y se utiliza en sensores, periféricos de interacción y aplicaciones de audio compatibles.</mark>
 
 | Versión | Característica principal |
 | --- | --- |
 | 1.x | Bluetooth clásico con tasa bruta básica (BR) de 1 Mbit/s. La versión 1.2 incorporó el salto de frecuencia adaptativo para evitar canales con interferencias. |
 | 2.0 + EDR y 2.1 + EDR | EDR (Enhanced Data Rate) elevó la tasa bruta hasta 3 Mbit/s. La versión 2.1 incorporó Secure Simple Pairing (SSP) para simplificar el emparejamiento. |
 | 3.0 + HS | El modo de alta velocidad (High Speed) permitía utilizar un enlace IEEE 802.11 para transferir datos entre equipos compatibles. |
-| 4.0 | Introdujo Bluetooth LE, con un modo de radio de 1 Mbit/s y funcionamiento optimizado para bajo consumo. |
+| <mark>4.0</mark> | <mark>Introdujo Bluetooth LE, con un modo de radio de 1 Mbit/s y funcionamiento optimizado para bajo consumo.</mark> |
 | 4.1 | Amplió las posibilidades de conexión y los roles que pueden desempeñar los dispositivos LE. |
 | 4.2 | Amplió la longitud de los paquetes de datos LE e introdujo mejoras de privacidad y emparejamiento seguro. |
 | 5.0 | Añadió a LE el modo de 2 Mbit/s, el modo codificado de mayor alcance y menor velocidad, y los anuncios extendidos para el descubrimiento y la difusión. |
 | 5.1 | Añadió la detección de dirección mediante el ángulo de llegada (AoA) o de salida (AoD) de la señal. |
-| 5.2 | Introdujo canales isócronos en LE, que permiten transportar audio sincronizado y sirven de base para LE Audio. |
+| <mark>5.2</mark> | <mark>Introdujo canales isócronos en LE, que permiten transportar audio sincronizado y sirven de base para LE Audio.</mark> |
 | 5.3 | Mejoró la clasificación de canales y la adaptación de la conexión LE a distintos niveles de actividad. |
 | 5.4 | Incorporó anuncios periódicos con respuestas (PAwR, Periodic Advertising with Responses) y datos de anuncio cifrados. |
-| 6.0 | Introdujo Channel Sounding para estimar la distancia entre dispositivos compatibles. |
+| <mark>6.0</mark> | <mark>Introdujo Channel Sounding para estimar la distancia entre dispositivos compatibles.</mark> |
 | 6.1 | Introdujo intervalos aleatorios de renovación de las direcciones privadas resolubles (RPA) para mejorar la privacidad. |
 | 6.2 | Redujo el intervalo mínimo de conexión LE, lo que permite responder antes en ratones, teclados y otros periféricos compatibles. |
 | 6.3 | Mejoró la precisión de las mediciones de distancia mediante Channel Sounding. |
@@ -250,22 +250,22 @@ El emparejamiento establece una relación entre los dispositivos. Para utilizar 
 
 #### 2.4.2. Wi-Fi
 
-<u>Wi-Fi</u> permite conectar equipos a una red de área local inalámbrica basada en la familia de estándares IEEE 802.11. La generación indica las funciones de la conexión y las bandas que pueden utilizar los equipos compatibles.
+<mark><u>Wi-Fi</u> permite conectar equipos a una red de área local inalámbrica basada en la familia de estándares IEEE 802.11. La generación indica las funciones de la conexión y las bandas que pueden utilizar los equipos compatibles.</mark>
 
 | Generación | Estándar IEEE | Bandas | Característica principal |
 | --- | --- | --- | --- |
 | Histórica | 802.11a | 5 GHz | Hasta 54 Mbit/s de tasa física. |
 | Histórica | 802.11b | 2,4 GHz | Hasta 11 Mbit/s de tasa física. |
 | Histórica | 802.11g | 2,4 GHz | Elevó la tasa física en 2,4 GHz hasta 54 Mbit/s. |
-| Wi-Fi 4 | 802.11n | 2,4 y 5 GHz | Usa varias antenas mediante MIMO (Multiple Input Multiple Output) y admite canales de hasta 40 MHz. |
-| Wi-Fi 5 | 802.11ac | 5 GHz | Admite canales de hasta 160 MHz y MIMO multiusuario (MU-MIMO) en sentido descendente con equipos compatibles. |
+| <mark>Wi-Fi 4</mark> | <mark>802.11n</mark> | <mark>2,4 y 5 GHz</mark> | <mark>Usa varias antenas mediante MIMO (Multiple Input Multiple Output) y admite canales de hasta 40 MHz.</mark> |
+| <mark>Wi-Fi 5</mark> | <mark>802.11ac</mark> | <mark>5 GHz</mark> | <mark>Admite canales de hasta 160 MHz y MIMO multiusuario (MU-MIMO) en sentido descendente con equipos compatibles.</mark> |
 | Wi-Fi 6 | 802.11ax | 2,4 y 5 GHz | Utiliza OFDMA (acceso múltiple por división ortogonal de frecuencias) para repartir el canal entre varios equipos. |
-| Wi-Fi 6E | 802.11ax | Añade 6 GHz | Extiende Wi-Fi 6 a la banda de 6 GHz, con más espectro disponible donde la regulación lo permite. |
-| Wi-Fi 7 | 802.11be | 2,4, 5 y 6 GHz | Admite MLO (Multi-Link Operation) para usar varios enlaces y canales de hasta 320 MHz en 6 GHz donde se autoricen. |
+| <mark>Wi-Fi 6E</mark> | <mark>802.11ax</mark> | <mark>Añade 6 GHz</mark> | <mark>Extiende Wi-Fi 6 a la banda de 6 GHz, con más espectro disponible donde la regulación lo permite.</mark> |
+| <mark>Wi-Fi 7</mark> | <mark>802.11be</mark> | <mark>2,4, 5 y 6 GHz</mark> | <mark>Admite MLO (Multi-Link Operation) para usar varios enlaces y canales de hasta 320 MHz en 6 GHz donde se autoricen.</mark> |
 
 La conexión utiliza una banda y unas funciones compatibles con ambos extremos. IEEE 802.11bn (Wi-Fi 8) está en fase de borrador y se orienta a mejorar la fiabilidad y reducir la latencia. Las tasas físicas máximas y los modos de red se desarrollan en el [Bloque IV, tema 6, apartado 7.1](../bloque-04-sistemas-y-comunicaciones/tema-06.md#71-wi-fi).
 
-Wi-Fi Direct permite la comunicación directa entre dispositivos compatibles sin un punto de acceso externo convencional.
+<mark>Wi-Fi Direct permite la comunicación directa entre dispositivos compatibles sin un punto de acceso externo convencional.</mark>
 
 #### 2.4.3. Otras conexiones inalámbricas
 
@@ -278,11 +278,11 @@ Wi-Fi Direct permite la comunicación directa entre dispositivos compatibles sin
 
 ### 3.1. Detección, instalación y controladores
 
-<u>Controlador de dispositivo</u> (driver): software que permite al SO comunicarse con el hardware; integrado, de fabricante o de clase normalizada.
+<mark><u>Controlador de dispositivo</u> (driver): software que permite al SO comunicarse con el hardware; integrado, de fabricante o de clase normalizada.</mark>
 
 Conexión → identificación → controlador compatible (instalar si falta) → asignación de recursos y configuración → prueba de funcionamiento. Sin controlador compatible o con fallo persistente, el dispositivo puede no quedar operativo.
 
-Plug and Play (PnP): detección, configuración y asignación automática de recursos; no garantiza controlador ni todas las funciones.
+<mark>Plug and Play (PnP): detección, configuración y asignación automática de recursos; no garantiza controlador ni todas las funciones.</mark>
 
 | Tarea | Actuación |
 | --- | --- |
@@ -301,24 +301,24 @@ Retirada segura: completar escrituras pendientes de caché y desmontar el volume
 
 | Sistema | Herramienta | Función |
 | --- | --- | --- |
-| Windows | Administrador de dispositivos (`devmgmt.msc`) | Muestra los dispositivos detectados, su estado y el controlador asociado. Permite administrar dispositivos y controladores. |
+| <mark>Windows</mark> | <mark>Administrador de dispositivos (`devmgmt.msc`)</mark> | <mark>Muestra los dispositivos detectados, su estado y el controlador asociado. Permite administrar dispositivos y controladores.</mark> |
 | Windows | Información del sistema (`msinfo32`) | Reúne datos del hardware, los componentes del sistema y el entorno de software. |
-| Windows | `pnputil /enum-devices` | Enumera los dispositivos Plug and Play. La opción `/connected` filtra los conectados. |
+| <mark>Windows</mark> | <mark>`pnputil /enum-devices`</mark> | <mark>Enumera los dispositivos Plug and Play. La opción `/connected` filtra los conectados.</mark> |
 | Windows | Visor de eventos (`eventvwr.msc`) | Consulta los registros de Windows, incluido el registro Sistema para investigar avisos y errores. |
 | macOS | Información del Sistema y `system_profiler` | Generan un informe de hardware y software, desde la aplicación gráfica o desde Terminal. El informe incluye hardware instalado y conectado. |
 | macOS | Consola | Permite consultar y filtrar los mensajes de registro, incluidos errores y eventos del sistema. |
 | macOS | Utilidad de Discos | Muestra las unidades y sus volúmenes. Primera Ayuda permite comprobar la estructura del almacenamiento y reparar ciertos errores. |
 | macOS | Diagnóstico Apple | Ejecuta pruebas para identificar problemas en componentes internos del Mac. |
-| Linux | `lsusb` | Enumera dispositivos USB detectados. |
-| Linux | `lspci` | Enumera dispositivos PCI y PCIe. |
+| <mark>Linux</mark> | <mark>`lsusb`</mark> | <mark>Enumera dispositivos USB detectados.</mark> |
+| <mark>Linux</mark> | <mark>`lspci`</mark> | <mark>Enumera dispositivos PCI y PCIe.</mark> |
 | Linux | `lsmod` | Lista los módulos del núcleo cargados en ese momento. |
-| Linux | `dmesg` | Muestra mensajes del núcleo, según los permisos del usuario. |
+| <mark>Linux</mark> | <mark>`dmesg`</mark> | <mark>Muestra mensajes del núcleo, según los permisos del usuario.</mark> |
 
 En Linux, los controladores pueden integrarse en el núcleo o cargarse como módulos. `lsmod` permite comprobar los controladores cargados como módulos.
 
 ### 3.2. Controlador físico e interacción con la CPU
 
-Controlador físico: circuitos de comunicación. Driver: software que los utiliza. Registros del controlador:
+<mark>Controlador físico: circuitos de comunicación. Driver: software que los utiliza. Registros del controlador:</mark>
 
 | Registro | Función |
 | --- | --- |
@@ -328,7 +328,7 @@ Controlador físico: circuitos de comunicación. Driver: software que los utiliz
 
 MMIO (Memory-Mapped I/O) asigna los registros del dispositivo a direcciones de memoria. La E/S por puertos utiliza un espacio de direcciones separado, con instrucciones IN y OUT en x86.
 
-IRQ (Interrupt Request): aviso al procesador. PIC (Programmable Interrupt Controller): controlador clásico; APIC (Advanced Programmable Interrupt Controller): controlador avanzado. MSI (Message Signaled Interrupts) y MSI-X (MSI Extended): señalización de interrupciones mediante mensajes en PCIe. El vector selecciona la ISR (Interrupt Service Routine), rutina del núcleo o driver, no el driver completo.
+IRQ (Interrupt Request): aviso al procesador. PIC (Programmable Interrupt Controller): controlador clásico; APIC (Advanced Programmable Interrupt Controller): controlador avanzado. MSI (Message Signaled Interrupts) y MSI-X (MSI Extended): señalización de interrupciones mediante mensajes en PCIe. <mark>El vector selecciona la ISR (Interrupt Service Routine), rutina del núcleo o driver, no el driver completo.</mark>
 
 **Atención de una interrupción de dispositivo**
 
@@ -431,25 +431,25 @@ La CPU configura DMA y coordina protección y coherencia. Una interrupción pued
 | Buffering | Utiliza memoria intermedia para compensar diferencias de velocidad o tamaño entre productores y consumidores. |
 | Spooling | Almacena trabajos pendientes para organizarlos y atenderlos mediante un recurso compartido. |
 
-Spooling: cola de trabajos, posiblemente persistente. Un buffer no es necesariamente caché ni cola.
+<mark>Spooling: cola de trabajos, posiblemente persistente. Un buffer no es necesariamente caché ni cola.</mark>
 
 ## 4. Elementos de impresión
 
 ### 4.1. Impresoras y tecnologías de impresión
 
-Una <u>impresora</u> transforma información digital en una representación física.
+<mark>Una <u>impresora</u> transforma información digital en una representación física.</mark>
 
 | Tecnología | Funcionamiento |
 | --- | --- |
-| Matricial | Agujas impactan sobre una cinta entintada y forman puntos. |
-| Margarita | Un elemento con caracteres golpea una cinta; tecnología histórica. |
-| Inyección de tinta | Expulsa gotas microscópicas de tinta sobre el soporte. |
-| Láser y LED | Forman una imagen electrostática, transfieren tóner y lo fijan al papel. |
-| Térmica directa | El calor oscurece un soporte termosensible. |
-| Transferencia térmica | El calor transfiere material desde una cinta al soporte. |
-| Sublimación térmica | Transfiere colorante mediante calor; frecuente en impresión fotográfica. |
+| <mark>Matricial</mark> | <mark>Agujas impactan sobre una cinta entintada y forman puntos.</mark> |
+| <mark>Margarita</mark> | <mark>Un elemento con caracteres golpea una cinta; tecnología histórica.</mark> |
+| <mark>Inyección de tinta</mark> | <mark>Expulsa gotas microscópicas de tinta sobre el soporte.</mark> |
+| <mark>Láser y LED</mark> | <mark>Forman una imagen electrostática, transfieren tóner y lo fijan al papel.</mark> |
+| <mark>Térmica directa</mark> | <mark>El calor oscurece un soporte termosensible.</mark> |
+| <mark>Transferencia térmica</mark> | <mark>El calor transfiere material desde una cinta al soporte.</mark> |
+| <mark>Sublimación térmica</mark> | <mark>Transfiere colorante mediante calor; frecuente en impresión fotográfica.</mark> |
 
-Impacto: formularios autocopiativos. No impacto: sin golpe directo. Inyección: cabezales térmicos o piezoeléctricos. LED: matriz de emisores, en lugar de barrido láser.
+<mark>Impacto: formularios autocopiativos. No impacto: sin golpe directo. Inyección: cabezales térmicos o piezoeléctricos. LED: matriz de emisores, en lugar de barrido láser.</mark>
 
 Plotter: planos y gráficos de gran formato (instrumento de dibujo tradicional o impresión moderna). Impresión 3D: fabricación aditiva desde un modelo digital.
 
@@ -459,11 +459,11 @@ FDM (Fused Deposition Modeling) y FFF (Fused Filament Fabrication): extrusión t
 
 ### 4.2. Funcionamiento de una impresora láser
 
-Electrofotografía: la exposición a la luz modifica la carga del fotoconductor; el tóner forma la imagen y se transfiere al papel.
+<mark>Electrofotografía: la exposición a la luz modifica la carga del fotoconductor; el tóner forma la imagen y se transfiere al papel.</mark>
 
 ![Vista esquemática del tambor fotoconductor, carga, exposición láser, tóner, transferencia al papel y fijación mediante fusor.](../../recursos/imagenes/impresora-laser-mecanismo.svg)
 
-Carga → exposición (imagen electrostática latente) → revelado con tóner → transferencia al papel → fijación mediante fusor. Limpieza del fotoconductor antes de repetir el ciclo.
+<mark>Carga → exposición (imagen electrostática latente) → revelado con tóner → transferencia al papel → fijación mediante fusor. Limpieza del fotoconductor antes de repetir el ciclo.</mark>
 
 Fusor: fija tóner al papel mediante calor y presión. Limpieza del fotoconductor: prepara otro ciclo. Cartucho, tambor y fusor son distintos; algunos diseños integran cartucho y tambor.
 
@@ -472,7 +472,7 @@ Fusor: fija tóner al papel mediante calor y presión. Limpieza del fotoconducto
 | Magnitud | Significado |
 | --- | --- |
 | DPI (dots per inch) | Puntos de impresión por pulgada; resolución del dispositivo. |
-| PPM (pages per minute) | Páginas impresas por minuto, según condiciones de medida. |
+| <mark>PPM (pages per minute)</mark> | <mark>Páginas impresas por minuto, según condiciones de medida.</mark> |
 | CPS (characters per second) | Caracteres por segundo, habitual en impresoras matriciales. |
 | CPM (characters per minute) | Caracteres por minuto, utilizado en algunos equipos de caracteres. |
 | LPM (lines per minute) | Líneas por minuto, utilizado en impresoras de línea. |
@@ -480,21 +480,21 @@ Fusor: fija tóner al papel mediante calor y presión. Limpieza del fotoconducto
 | Dúplex | Impresión por ambas caras, automática o manual. |
 | Ciclo de trabajo | Volumen de impresión de referencia especificado por el fabricante. |
 
-Coste/página: consumibles, rendimiento, cobertura, mantenimiento y soporte. PPM no determina todo el tiempo de impresión.
+<mark>Coste/página: consumibles, rendimiento, cobertura, mantenimiento y soporte. PPM no determina todo el tiempo de impresión.</mark>
 
 CMYK (cian, magenta, amarillo, negro): síntesis sustractiva de impresión. RGB: aditiva en monitores. Perfiles de color: reducen diferencias entre captura, visualización e impresión.
 
 ### 4.4. Lenguajes de impresión y gestión de trabajos
 
-PDL (Page Description Language): PostScript (Adobe) y determinadas versiones de PCL (HP). PDF: ISO 32000; OpenXPS: ECMA-388. DVI (DeVice Independent): salida de TeX, distinta de la interfaz de vídeo DVI.
+<mark>PDL (Page Description Language): PostScript (Adobe) y determinadas versiones de PCL (HP). PDF: ISO 32000; OpenXPS: ECMA-388. DVI (DeVice Independent): salida de TeX, distinta de la interfaz de vídeo DVI.</mark>
 
 | Lenguaje o formato | Función |
 | --- | --- |
-| PCL (Printer Command Language) | Familia de lenguajes de control y descripción de impresión. |
-| PostScript | Lenguaje de descripción de páginas, independiente en gran medida del dispositivo. |
-| PDF | Formato de documento que algunos dispositivos y servicios pueden procesar directamente. |
-| XPS | Formato de representación de páginas utilizado en determinados entornos Windows. |
-| Raster | Representación de la página como matriz de píxeles para el dispositivo. |
+| <mark>PCL (Printer Command Language)</mark> | <mark>Familia de lenguajes de control y descripción de impresión.</mark> |
+| <mark>PostScript</mark> | <mark>Lenguaje de descripción de páginas, independiente en gran medida del dispositivo.</mark> |
+| <mark>PDF</mark> | <mark>Formato de documento que algunos dispositivos y servicios pueden procesar directamente.</mark> |
+| <mark>XPS</mark> | <mark>Formato de representación de páginas utilizado en determinados entornos Windows.</mark> |
+| <mark>Raster</mark> | <mark>Representación de la página como matriz de píxeles para el dispositivo.</mark> |
 
 <u>Spooler</u>: gestiona la cola sin bloquear la aplicación. Rasterización: convierte la descripción de página en imagen de impresión (cliente, servidor o impresora).
 
@@ -507,13 +507,13 @@ Cola: trabajos y estados; cancelar no detiene siempre páginas ya almacenadas. S
 | Protocolo o mecanismo | Función |
 | --- | --- |
 | USB | Conexión local con el equipo que administra el trabajo. |
-| IPP (Internet Printing Protocol) | Protocolo de impresión sobre HTTP; permite enviar y consultar trabajos y capacidades. Puerto habitual 631. |
+| <mark>IPP (Internet Printing Protocol)</mark> | <mark>Protocolo de impresión sobre HTTP; permite enviar y consultar trabajos y capacidades. Puerto habitual 631.</mark> |
 | IPPS | Uso de IPP mediante transporte protegido con TLS. |
 | LPR/LPD | Modelo tradicional de envío y recepción de trabajos; puerto habitual TCP 515. |
 | RAW/JetDirect | Envío directo de datos al dispositivo, habitualmente TCP 9100. |
 | SMB | Compartición de impresoras y acceso a servicios de impresión en redes compatibles. |
 
-IPP Everywhere: impresión interoperable sin drivers específicos. Descubrimiento: DNS-SD (DNS Service Discovery), mDNS (multicast DNS). SNMP (Simple Network Management Protocol): estados, contadores y alertas, no transporte de documentos.
+<mark>IPP Everywhere: impresión interoperable sin drivers específicos. Descubrimiento: DNS-SD (DNS Service Discovery), mDNS (multicast DNS). SNMP (Simple Network Management Protocol): estados, contadores y alertas, no transporte de documentos.</mark>
 
 Windows: servicio de cola de impresión. Unix/Linux: CUPS (Common UNIX Printing System), basado en IPP. Administración: permisos, colas, atascos, errores, consumibles y protección de trabajos.
 
@@ -521,7 +521,7 @@ Windows: servicio de cola de impresión. Unix/Linux: CUPS (Common UNIX Printing 
 
 ### 5.1. Escáneres y captura de documentos
 
-<u>Escáner</u>: convierte información física en imagen digital mediante iluminación, sensor y conversión analógico-digital.
+<mark><u>Escáner</u>: convierte información física en imagen digital mediante iluminación, sensor y conversión analógico-digital.</mark>
 
 Captura: iluminación y óptica → sensor CCD/CIS → conversión analógico-digital → procesamiento (orientación y contraste) → imagen TIFF/PNG/JPEG o documento PDF. OCR opcional: texto reconocido o capa de texto.
 
@@ -534,11 +534,11 @@ Captura: iluminación y óptica → sensor CCD/CIS → conversión analógico-di
 | De película | Diseñado para negativos y transparencias. |
 | Multifunción | Integra escaneado, impresión y, según modelo, otras funciones. |
 
-ADF (Automatic Document Feeder): alimentador automático para lotes. Dúplex: ambas caras por inversión o sensores separados.
+<mark>ADF (Automatic Document Feeder): alimentador automático para lotes. Dúplex: ambas caras por inversión o sensores separados.</mark>
 
 ![Corte esquemático de un escáner plano con original, cristal, iluminación, trayectoria óptica, sensor, conversión ADC y carro móvil.](../../recursos/imagenes/escaner-plano-captura.svg)
 
-Escáner cenital o planetario: captura superior de libros y originales frágiles, sin alimentador; puede incorporar cuna y cristal con control de presión.
+<mark>Escáner cenital o planetario: captura superior de libros y originales frágiles, sin alimentador; puede incorporar cuna y cristal con control de presión.</mark>
 
 ### 5.2. Sensores y parámetros de digitalización
 
@@ -556,7 +556,7 @@ Escáner cenital o planetario: captura superior de libros y originales frágiles
 | Velocidad de captura | Páginas o imágenes por minuto, según modo y condiciones. |
 | Rango dinámico | Diferencias de luminosidad que el dispositivo puede registrar. |
 
-DPI: resolución de captura; PPI: densidad de píxeles. Resolución según tamaño, detalle y finalidad.
+<mark>DPI: resolución de captura; PPI: densidad de píxeles. Resolución según tamaño, detalle y finalidad.</mark>
 
 | Modo de captura | Profundidad habitual | Valores representables |
 | --- | --- | --- |
@@ -564,11 +564,11 @@ DPI: resolución de captura; PPI: densidad de píxeles. Resolución según tama�
 | Escala de grises | 8 bits por píxel | 256 niveles de gris. |
 | RGB (color) | 24 bits por píxel | 16 777 216 combinaciones. |
 
-Tamaño ideal (B) = ancho × alto (píxeles) × bits/píxel / 8. Ejemplo: 8 × 10 pulgadas a 300 ppp → 2 400 × 3 000 píxeles; RGB 24 bits: 21 600 000 B (21,6 MB); grises 8 bits: 7 200 000 B (7,2 MB), sin metadatos ni relleno. Duplicar ppp en ambos ejes cuadruplica píxeles y tamaño a igual profundidad.
+<mark>Tamaño ideal (B) = ancho × alto (píxeles) × bits/píxel / 8. Ejemplo: 8 × 10 pulgadas a 300 ppp → 2 400 × 3 000 píxeles; RGB 24 bits: 21 600 000 B (21,6 MB); grises 8 bits: 7 200 000 B (7,2 MB), sin metadatos ni relleno. Duplicar ppp en ambos ejes cuadruplica píxeles y tamaño a igual profundidad.</mark>
 
 ### 5.3. Formatos, tratamiento y reconocimiento
 
-TIFF (según compresión) y PNG: sin pérdidas; JPEG: fotografía; PDF: documentos paginados; PDF/A: conservación.
+<mark>TIFF (según compresión) y PNG: sin pérdidas; JPEG: fotografía; PDF: documentos paginados; PDF/A: conservación.</mark>
 
 Tratamiento: recorte, rotación, corrección de inclinación, ruido y contraste. Formato y compresión según calidad necesaria.
 
@@ -580,13 +580,13 @@ Digitalizar un documento no basta para que la imagen obtenida tenga la condició
 
 | Interfaz o arquitectura | Función |
 | --- | --- |
-| TWAIN | Estándar de comunicación entre aplicaciones y dispositivos de adquisición de imágenes. |
-| WIA (Windows Image Acquisition) | Arquitectura de adquisición de imágenes de Windows. |
+| <mark>TWAIN</mark> | <mark>Estándar de comunicación entre aplicaciones y dispositivos de adquisición de imágenes.</mark> |
+| <mark>WIA (Windows Image Acquisition)</mark> | <mark>Arquitectura de adquisición de imágenes de Windows.</mark> |
 | ISIS (Image and Scanner Interface Specification) | Interfaz para adquisición de imágenes, utilizada en digitalización documental. |
 | SANE (Scanner Access Now Easy) | Interfaz de acceso a dispositivos de digitalización en sistemas Unix y compatibles. |
 | Escaneado en red | Adquisición a través de servicios y protocolos compatibles, como eSCL. |
 
-Administración: detección, drivers, perfiles, resolución, formato, destino y calidad. En multifunción, compatibilidad de impresión ≠ escaneado.
+<mark>Administración: detección, drivers, perfiles, resolución, formato, destino y calidad. En multifunción, compatibilidad de impresión ≠ escaneado.</mark>
 
 ### 5.5. Otros dispositivos de captura
 
@@ -599,13 +599,13 @@ Administración: detección, drivers, perfiles, resolución, formato, destino y 
 | Sensor biométrico | Captura rasgos físicos o de comportamiento para su tratamiento. |
 | Digitalizador de audio | Convierte señales de audio analógicas en muestras digitales. |
 
-QR: matriz bidimensional y corrección de errores. RFID: no exige visión directa de etiqueta; NFC: campo cercano. El tratamiento de datos biométricos debe respetar las garantías de protección de datos aplicables a su finalidad.
+<mark>QR: matriz bidimensional y corrección de errores. RFID: no exige visión directa de etiqueta; NFC: campo cercano. El tratamiento de datos biométricos debe respetar las garantías de protección de datos aplicables a su finalidad.</mark>
 
 ## 6. Elementos de almacenamiento
 
 ### 6.1. Conceptos y clasificación
 
-<u>Almacenamiento secundario</u>: conservación persistente de datos; se clasifica por soporte, lectura/escritura, capacidad y acceso.
+<mark><u>Almacenamiento secundario</u>: conservación persistente de datos; se clasifica por soporte, lectura/escritura, capacidad y acceso.</mark>
 
 | Soporte | Tecnología | Acceso |
 | --- | --- | --- |
@@ -629,7 +629,7 @@ Rendimiento según operación, bloque, profundidad de cola y tecnología.
 
 ### 6.2. Discos duros magnéticos (HDD)
 
-HDD (Hard Disk Drive): platos magnéticos, motor, cabezales de lectura/escritura y actuador.
+<mark>HDD (Hard Disk Drive): platos magnéticos, motor, cabezales de lectura/escritura y actuador.</mark>
 
 ![Vista superior de un HDD: plato, pistas concéntricas, sector, eje, cabezal, brazo y actuador.](../../recursos/imagenes/disco-duro-anatomia.svg)
 
@@ -637,14 +637,14 @@ Controlador electrónico: dirige motor y actuador, gestiona lectura/escritura y 
 
 - Pista: circunferencia de grabación situada en una superficie.
 - Sector: unidad física de almacenamiento en una pista.
-- Cilindro: conjunto de pistas situadas a un mismo radio en las superficies del disco, según la geometría clásica.
+- <mark>Cilindro: conjunto de pistas situadas a un mismo radio en las superficies del disco, según la geometría clásica.</mark>
 - Bloque lógico: unidad direccionable que presenta el dispositivo al sistema.
 
 Clúster: unidad de asignación del sistema de archivos (uno o varios sectores). CHS (Cylinder-Head-Sector): cilindro, cabezal, sector. LBA (Logical Block Addressing): bloques lineales, sin exponer geometría física.
 
 512e: sector físico 4 096 B, lógico 512 B. 4Kn: ambos de 4 096 B. La mala alineación puede exigir operaciones adicionales.
 
-Acceso HDD: búsqueda + latencia rotacional + transferencia + retardos del controlador. Latencia rotacional media ideal (s) = 30 / rpm; a 7 200 rpm ≈ 4,17 ms.
+<mark>Acceso HDD: búsqueda + latencia rotacional + transferencia + retardos del controlador. Latencia rotacional media ideal (s) = 30 / rpm; a 7 200 rpm ≈ 4,17 ms.</mark>
 
 | Técnica | Características |
 | --- | --- |
@@ -655,7 +655,7 @@ S.M.A.R.T. (Self-Monitoring, Analysis and Reporting Technology): diagnóstico de
 
 ### 6.3. Unidades de estado sólido (SSD)
 
-SSD (Solid-State Drive): sin partes móviles; normalmente NAND, controlador y circuitos auxiliares. NAND: escritura por páginas, borrado por bloques de páginas.
+<mark>SSD (Solid-State Drive): sin partes móviles; normalmente NAND, controlador y circuitos auxiliares. NAND: escritura por páginas, borrado por bloques de páginas.</mark>
 
 | Tipo de celda | Bits por celda | Característica general |
 | --- | --- | --- |
@@ -670,7 +670,7 @@ El controlador traduce bloques lógicos del host, gestiona NAND y aplica correcc
 
 Cuando el sistema vuelve a escribir en una misma dirección lógica, el SSD puede colocar los datos en otra página física. La capa de traducción (FTL, Flash Translation Layer) mantiene esa correspondencia. El equilibrado de desgaste (wear leveling) reparte los ciclos de borrado; la recogida de basura (garbage collection) mueve las páginas que siguen siendo válidas y borra bloques para recuperar espacio.
 
-TRIM en ATA y la desasignación en NVMe informan al SSD de qué bloques lógicos ya no se necesitan; no implican un borrado físico inmediato. El sobreaprovisionamiento reserva capacidad para tareas internas.
+<mark>TRIM en ATA y la desasignación en NVMe informan al SSD de qué bloques lógicos ya no se necesitan; no implican un borrado físico inmediato. El sobreaprovisionamiento reserva capacidad para tareas internas.</mark>
 
 TBW (Terabytes Written): volumen de escritura. DWPD (Drive Writes Per Day): escrituras completas de la unidad por día durante un periodo. Dependen de garantía, carga y especificaciones.
 
@@ -701,7 +701,7 @@ ROM: solo lectura; R: una grabación; RW/RE: regrabables. DVD-R y DVD+R son est�
 | ISO 9660 (ECMA-119) | Organización de volúmenes y archivos de CD-ROM. |
 | Joliet | Extensión que permite nombres de archivo largos y caracteres Unicode. |
 | Rock Ridge | Extensiones para atributos y nombres propios de sistemas Unix. |
-| UDF (Universal Disk Format) | Formato de sistema de archivos utilizado en diversos soportes ópticos. |
+| <mark>UDF (Universal Disk Format)</mark> | <mark>Formato de sistema de archivos utilizado en diversos soportes ópticos.</mark> |
 | El Torito | Especificación de arranque desde CD-ROM compatible. |
 
 HVD (Holographic Versatile Disc): almacenamiento holográfico experimental, distinto de Blu-ray.
@@ -712,10 +712,10 @@ LTO (Linear Tape-Open): cintas de acceso secuencial para archivo y copias. Capac
 
 | Generación LTO | Capacidad nativa | Capacidad nominal comprimida |
 | --- | ---: | ---: |
-| LTO-3 | 400 GB | 800 GB |
-| LTO-4 | 800 GB | 1,6 TB |
-| LTO-5 | 1,5 TB | 3 TB |
-| LTO-6 | 2,5 TB | 6,25 TB |
+| <mark>LTO-3</mark> | <mark>400 GB</mark> | <mark>800 GB</mark> |
+| <mark>LTO-4</mark> | <mark>800 GB</mark> | <mark>1,6 TB</mark> |
+| <mark>LTO-5</mark> | <mark>1,5 TB</mark> | <mark>3 TB</mark> |
+| <mark>LTO-6</mark> | <mark>2,5 TB</mark> | <mark>6,25 TB</mark> |
 
 Compresión nominal: LTO-3–5, 2:1; LTO-6, 2,5:1. Valores históricos, no garantizados ni reglas de compatibilidad.
 
@@ -729,7 +729,7 @@ USB y tarjetas: flash y controlador. Capacidad SD independiente del tamaño fís
 | --- | --- |
 | SD (SDSC) | Hasta 2 GB. |
 | SDHC | Más de 2 GB hasta 32 GB. |
-| SDXC | Más de 32 GB hasta 2 TB. |
+| <mark>SDXC</mark> | <mark>Más de 32 GB hasta 2 TB.</mark> |
 | SDUC | Más de 2 TB hasta 128 TB. |
 
 Escritura secuencial mínima (MB/s): C2/4/6/10 = 2/4/6/10; U1/U3 = 10/30; V6/10/30/60/90 = 6/10/30/60/90. A1/A2: rendimiento de aplicaciones, incluidas operaciones aleatorias.
@@ -752,7 +752,7 @@ Valores según estándar; A2 requiere soporte del host. Compatibilidad: capacida
 | PCIe | Enlace utilizado habitualmente por los SSD NVMe en PC. |
 | USB | Conexión de unidades externas y lectores. |
 
-SATA de 1,5, 3 y 6 Gbit/s permite tasas nominales de datos de 150, 300 y 600 MB/s respectivamente, tras la codificación 8b/10b y antes de otras sobrecargas. AHCI (Advanced Host Controller Interface) define una interfaz de programación del controlador SATA.
+<mark>SATA de 1,5, 3 y 6 Gbit/s permite tasas nominales de datos de 150, 300 y 600 MB/s respectivamente, tras la codificación 8b/10b y antes de otras sobrecargas. AHCI (Advanced Host Controller Interface) define una interfaz de programación del controlador SATA.</mark>
 
 NVMe (Non-Volatile Memory Express): acceso eficiente a memoria no volátil, múltiples colas; normalmente PCIe en PC. NVMe over Fabrics: transportes de red. Rendimiento según generación, carriles, dispositivo y carga.
 
@@ -760,13 +760,13 @@ M.2: formato físico, no protocolo; SATA o PCIe/NVMe según módulo y ranura. 22
 
 SAS: enlaces punto a punto y expansores; generaciones de 3, 6 y 12 Gbit/s; 24G SAS (SAS-4): señalización de 22,5 Gbit/s. SCSI paralelo estrecho/ancho: 8/16 identificadores incluido controlador, no límite de SAS.
 
-USB: BOT (Bulk-Only Transport), transporte tradicional de órdenes; UAS/UASP (USB Attached SCSI/Protocol), varias órdenes pendientes y menor sobrecarga con soporte de unidad, adaptador y sistema. No define generación ni velocidad USB.
+<mark>USB: BOT (Bulk-Only Transport), transporte tradicional de órdenes; UAS/UASP (USB Attached SCSI/Protocol), varias órdenes pendientes y menor sobrecarga con soporte de unidad, adaptador y sistema. No define generación ni velocidad USB.</mark>
 
 mSATA: SATA en módulos compactos. U.2: conexión SSD PCIe/NVMe de servidor; hot plug según plataforma. M.2 NVMe suele usar hasta cuatro carriles PCIe, no exigidos por NVMe.
 
 ### 6.6. Administración de unidades, particiones y volúmenes
 
-Organización lógica: particiones, volúmenes y sistemas de archivos.
+<mark>Organización lógica: particiones, volúmenes y sistemas de archivos.</mark>
 
 Dispositivo → tabla MBR/GPT → particiones → sistemas de archivos → directorios y archivos.
 
@@ -774,10 +774,10 @@ Volúmenes lógicos, RAID y gestores pueden combinar espacios de varios disposit
 
 | Esquema | Características |
 | --- | --- |
-| MBR | Cuatro entradas de partición primaria; una puede corresponder a una partición extendida con particiones lógicas. |
-| GPT | Identificadores GUID, tablas primaria y de respaldo y comprobaciones de integridad. |
+| <mark>MBR</mark> | <mark>Cuatro entradas de partición primaria; una puede corresponder a una partición extendida con particiones lógicas.</mark> |
+| <mark>GPT</mark> | <mark>Identificadores GUID, tablas primaria y de respaldo y comprobaciones de integridad.</mark> |
 
-MBR: 32 bits × sectores lógicos de 512 B → 2 TiB direccionables. GPT: mayor espacio y número de particiones según implementación.
+<mark>MBR: 32 bits × sectores lógicos de 512 B → 2 TiB direccionables. GPT: mayor espacio y número de particiones según implementación.</mark>
 
 Sistemas de archivos: FAT32/exFAT en extraíbles, NTFS en Windows, ext4 en Linux, APFS en Apple. Selección según compatibilidad, tamaño, permisos e integridad.
 
@@ -840,11 +840,11 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-SMB/NFS: archivos compartidos. iSCSI: comandos SCSI sobre TCP/IP. Fibre Channel: interconexión SAN.
+<mark>SMB/NFS: archivos compartidos. iSCSI: comandos SCSI sobre TCP/IP. Fibre Channel: interconexión SAN.</mark>
 
 ### 6.8. Conservación, disponibilidad y diagnóstico
 
-Administración: capacidad, temperatura, errores, estado y rendimiento; S.M.A.R.T. y registros. Ausencia de alertas ≠ integridad garantizada.
+<mark>Administración: capacidad, temperatura, errores, estado y rendimiento; S.M.A.R.T. y registros. Ausencia de alertas ≠ integridad garantizada.</mark>
 
 Snapshot: estado puntual, posiblemente dependiente del origen. Backup: datos recuperables con política de retención y restauración, distinto de RAID.
 
@@ -852,7 +852,7 @@ Protección: cifrado, permisos, retirada y eliminación seguras frente a pérdid
 
 ## 7. Sistemas RAID
 
-Una matriz <u>RAID</u> (Redundant Array of Independent Disks) agrupa varios discos físicos en una unidad lógica. Puede gestionarla el sistema operativo por software o una controladora dedicada. Cada nivel determina cómo se reparten los datos y qué averías admite el conjunto. La <u>redundancia</u> permite recuperar bloques perdidos gracias a copias de los datos o a información de paridad.
+<mark>Una matriz <u>RAID</u> (Redundant Array of Independent Disks) agrupa varios discos físicos en una unidad lógica.</mark> Puede gestionarla el sistema operativo por software o una controladora dedicada. Cada nivel determina cómo se reparten los datos y qué averías admite el conjunto. La <u>redundancia</u> permite recuperar bloques perdidos gracias a copias de los datos o a información de paridad.
 
 Un <u>bloque</u> es un fragmento de datos. Una <u>banda</u> reúne los bloques que ocupan la misma posición relativa en distintos discos. Cada fila de bloques de los esquemas de reparto representa una banda.
 
@@ -860,10 +860,10 @@ En las fórmulas, **n** es el número de discos activos y **C** es la capacidad 
 
 ### 7.1. RAID 0 y RAID 1
 
-- **RAID 0 (reparto por bandas).** Divide los datos en bloques y los reparte entre los discos (*striping*), que pueden leer o escribir en paralelo. Cada bloque se guarda una sola vez. Requiere **2 discos** como mínimo y **cualquier fallo de disco** deja inaccesible el conjunto. La capacidad útil es **n × C**.
+- <mark>**RAID 0 (reparto por bandas).** Divide los datos en bloques y los reparte entre los discos (*striping*), que pueden leer o escribir en paralelo.</mark> Cada bloque se guarda una sola vez. Requiere **2 discos** como mínimo y **cualquier fallo de disco** deja inaccesible el conjunto. La capacidad útil es **n × C**.
 - **RAID 1 (espejo).** Escribe los mismos bloques en todos los discos del espejo (*mirroring*). Requiere **2 discos** como mínimo y admite **hasta n − 1 fallos** si cada disco contiene una copia completa. La capacidad útil es **C**.
 
-Con dos discos de 2 TB, RAID 0 ofrece **4 TB** porque ambos guardan bloques distintos. RAID 1 ofrece **2 TB** porque ambos guardan los mismos bloques.
+<mark>Con dos discos de 2 TB, RAID 0 ofrece **4 TB** porque ambos guardan bloques distintos. RAID 1 ofrece **2 TB** porque ambos guardan los mismos bloques.</mark>
 
 **RAID 0. Reparto de cuatro bloques entre dos discos**
 
@@ -969,8 +969,8 @@ flowchart TD
 
 Estos niveles históricos reparten la información en unidades pequeñas. Los discos de datos trabajan de forma coordinada para atender cada operación de lectura o escritura.
 
-- **RAID 2 (reparto por bits).** Distribuye los bits entre los discos de datos y usa discos de control con códigos de Hamming para detectar y corregir errores. El número de discos de control depende del código empleado. La capacidad útil se obtiene sumando el espacio aprovechable de los discos de datos.
-- **RAID 3 (reparto por bytes).** Distribuye los bytes entre los discos de datos y guarda en un **disco dedicado** la <u>paridad</u>, información calculada a partir de los datos que permite reconstruir lo que se pierde. Requiere **3 discos** como mínimo y tolera **1 fallo de disco**. La capacidad útil es **(n − 1) × C**.
+- <mark>**RAID 2 (reparto por bits).** Distribuye los bits entre los discos de datos y usa discos de control con códigos de Hamming para detectar y corregir errores.</mark> El número de discos de control depende del código empleado. La capacidad útil se obtiene sumando el espacio aprovechable de los discos de datos.
+- <mark>**RAID 3 (reparto por bytes).** Distribuye los bytes entre los discos de datos y guarda en un **disco dedicado** la <u>paridad</u>, información calculada a partir de los datos que permite reconstruir lo que se pierde. Requiere **3 discos** como mínimo y tolera **1 fallo de disco**. La capacidad útil es **(n − 1) × C**.</mark>
 
 En el ejemplo de RAID 2, cuatro bits de datos (d1 a d4) y tres bits de control Hamming (h1 a h3) forman una banda. Cada disco guarda un bit de esa banda.
 
@@ -1073,13 +1073,13 @@ flowchart TD
 
 ### 7.3. RAID 4, RAID 5 y RAID 6
 
-Estos niveles reparten los datos por bloques. En un conjunto sano, se pueden leer bloques situados en discos distintos de forma independiente.
+<mark>Estos niveles reparten los datos por bloques. En un conjunto sano, se pueden leer bloques situados en discos distintos de forma independiente.</mark>
 
-- **RAID 4 (paridad dedicada).** Todos los bloques de paridad se guardan en **un mismo disco**. Actualizar siempre esa unidad puede limitar el rendimiento de escritura. Requiere **3 discos** como mínimo y tolera **1 fallo de disco**. La capacidad útil es **(n − 1) × C**.
+- <mark>**RAID 4 (paridad dedicada).** Todos los bloques de paridad se guardan en **un mismo disco**. Actualizar siempre esa unidad puede limitar el rendimiento de escritura. Requiere **3 discos** como mínimo y tolera **1 fallo de disco**. La capacidad útil es **(n − 1) × C**.</mark>
 - **RAID 5 (paridad distribuida).** Cada banda contiene **un bloque de paridad** y su posición cambia de disco entre bandas. En total, la paridad ocupa el equivalente a un disco. Requiere **3 discos** como mínimo y tolera **1 fallo de disco**. La capacidad útil es **(n − 1) × C**.
-- **RAID 6 (doble paridad distribuida).** Cada banda contiene **dos bloques de paridad**, representados como P y Q. Se calculan de forma distinta y se reparten entre los discos. Requiere **4 discos** como mínimo y tolera **2 fallos de disco cualesquiera**. La capacidad útil es **(n − 2) × C**.
+- <mark>**RAID 6 (doble paridad distribuida).** Cada banda contiene **dos bloques de paridad**, representados como P y Q.</mark> Se calculan de forma distinta y se reparten entre los discos. Requiere **4 discos** como mínimo y tolera **2 fallos de disco cualesquiera**. La capacidad útil es **(n − 2) × C**.
 
-Con cuatro discos de 2 TB, RAID 4 y RAID 5 ofrecen **6 TB**, ya que reservan el equivalente a un disco para la paridad. RAID 6 ofrece **4 TB**, porque reserva el equivalente a dos.
+<mark>Con cuatro discos de 2 TB, RAID 4 y RAID 5 ofrecen **6 TB**, ya que reservan el equivalente a un disco para la paridad. RAID 6 ofrece **4 TB**, porque reserva el equivalente a dos.</mark>
 
 **RAID 4. Paridad guardada siempre en el mismo disco**
 
@@ -1271,10 +1271,10 @@ flowchart TD
 
 ### 7.4. RAID anidados (RAID 0+1 y RAID 1+0)
 
-Estos niveles combinan el reparto de RAID 0 con el espejo de RAID 1. En las configuraciones convencionales de dos grupos equivalentes o de parejas, requieren **un mínimo de 4 discos**, usan un número par de discos y tienen una capacidad útil de **n × C / 2**.
+<mark>Estos niveles combinan el reparto de RAID 0 con el espejo de RAID 1. En las configuraciones convencionales de dos grupos equivalentes o de parejas, requieren **un mínimo de 4 discos**, usan un número par de discos y tienen una capacidad útil de **n × C / 2**.</mark>
 
 - **RAID 0+1 (espejo de conjuntos con reparto).** Primero se forman dos grupos RAID 0. Después, un grupo guarda una copia completa del otro. El fallo de un disco deja inservible su grupo. El conjunto sigue funcionando mientras el otro grupo permanezca íntegro.
-- **RAID 1+0 (RAID 10, reparto entre espejos).** Primero se forman parejas RAID 1. Después, los bloques se reparten entre las parejas. El conjunto puede perder **un disco por pareja**. Si pierde ambos discos de una misma pareja, se queda sin los bloques de ese espejo.
+- <mark>**RAID 1+0 (RAID 10, reparto entre espejos).** Primero se forman parejas RAID 1. Después, los bloques se reparten entre las parejas. El conjunto puede perder **un disco por pareja**. Si pierde ambos discos de una misma pareja, se queda sin los bloques de ese espejo.</mark>
 
 Con los discos 1 y 2 en el primer grupo y los discos 3 y 4 en el segundo, el fallo de los discos **1 y 3** deja inutilizables los dos grupos de RAID 0+1. En RAID 1+0, ese mismo fallo deja operativo un disco de cada pareja y el conjunto sigue funcionando. Si fallan los discos **1 y 2**, RAID 1+0 pierde una pareja completa.
 
@@ -1408,13 +1408,13 @@ flowchart TD
 
 ### 7.5. Discos independientes y concatenados (JBOD)
 
-<u>JBOD</u> (Just a Bunch of Disks) puede designar discos que el sistema ve por separado o un volumen que concatena sus capacidades, colocando el espacio de un disco a continuación del de otro. En ambos casos se utiliza la capacidad completa, sin duplicación ni paridad.
+<mark><u>JBOD</u> (Just a Bunch of Disks) puede designar discos que el sistema ve por separado o un volumen que concatena sus capacidades, colocando el espacio de un disco a continuación del de otro. En ambos casos se utiliza la capacidad completa, sin duplicación ni paridad.</mark>
 
 Al concatenar discos de 120 y 320 GB, se obtiene un volumen de **440 GB**. Con esos mismos discos, RAID 0 convencional ofrece **240 GB** y RAID 1 ofrece **120 GB**. La avería de un disco puede dejar inaccesible todo el volumen concatenado. Si los discos se presentan por separado, la avería afecta a la unidad que falla.
 
 ### 7.6. Reconstrucción tras el fallo de un disco
 
-Un RAID funciona en <u>estado degradado</u> si sigue prestando servicio después de perder uno o más discos dentro de la tolerancia del nivel. Si dispone de un <u>disco de reserva</u> (hot spare), puede incorporarlo automáticamente en lugar del disco averiado. El disco de reserva aporta espacio para reconstruir los bloques perdidos a partir del espejo o de la paridad cuando se produce el fallo. Mientras está en reserva, queda fuera de la capacidad útil.
+<mark>Un RAID funciona en <u>estado degradado</u> si sigue prestando servicio después de perder uno o más discos dentro de la tolerancia del nivel. Si dispone de un <u>disco de reserva</u> (hot spare), puede incorporarlo automáticamente en lugar del disco averiado.</mark> El disco de reserva aporta espacio para reconstruir los bloques perdidos a partir del espejo o de la paridad cuando se produce el fallo. Mientras está en reserva, queda fuera de la capacidad útil.
 
 La reconstrucción consume recursos y el conjunto tiene menos margen frente a nuevos fallos hasta completarla. La redundancia mantiene el servicio ante determinadas averías. Una copia de seguridad permite recuperar archivos borrados, corrompidos o cifrados por ransomware, o recuperar los datos si se pierde todo el conjunto.
 
@@ -1422,12 +1422,12 @@ La reconstrucción consume recursos y el conjunto tiene menos margen frente a nu
 
 ### 8.1. Características de las pantallas
 
-Pantalla: representación visual de señales de imagen. Píxel: unidad espacial, habitualmente con subpíxeles de color.
+<mark>Pantalla: representación visual de señales de imagen. Píxel: unidad espacial, habitualmente con subpíxeles de color.</mark>
 
 | Magnitud | Significado |
 | --- | --- |
 | Resolución | Cantidad de píxeles horizontales y verticales. |
-| Tamaño | Longitud de la diagonal, habitualmente en pulgadas. |
+| <mark>Tamaño</mark> | <mark>Longitud de la diagonal, habitualmente en pulgadas.</mark> |
 | Relación de aspecto | Proporción entre anchura y altura. |
 | Densidad (PPI) | Píxeles por pulgada. |
 | Frecuencia de refresco | Veces por segundo que se actualiza la imagen de pantalla, en Hz. |
@@ -1435,7 +1435,7 @@ Pantalla: representación visual de señales de imagen. Píxel: unidad espacial,
 | Luminancia | Intensidad luminosa por superficie, en cd/m². |
 | Contraste | Relación entre niveles de luminancia claros y oscuros en condiciones definidas. |
 
-PPI = √(anchura² + altura²) / diagonal en pulgadas (dimensiones en píxeles). Ejemplo: 1 920 × 1 080, 24 pulgadas ≈ 91,8 PPI. Igual resolución no implica igual densidad.
+<mark>PPI = √(anchura² + altura²) / diagonal en pulgadas (dimensiones en píxeles). Ejemplo: 1 920 × 1 080, 24 pulgadas ≈ 91,8 PPI. Igual resolución no implica igual densidad.</mark>
 
 Refresco (Hz) ≠ FPS de la aplicación. Tiempo de respuesta del píxel ≠ latencia total de entrada.
 
@@ -1447,13 +1447,13 @@ Refresco (Hz) ≠ FPS de la aplicación. Tiempo de respuesta del píxel ≠ late
 | SVGA | 800 × 600. |
 | XGA | 1 024 × 768. |
 | HD (720p) | 1 280 × 720. |
-| Full HD (1080p) | 1 920 × 1 080. |
+| <mark>Full HD (1080p)</mark> | <mark>1 920 × 1 080.</mark> |
 | DCI 2K | 2 048 × 1 080. |
 | QHD | 2 560 × 1 440. |
 | UHD 4K | 3 840 × 2 160. |
 | UHD 8K | 7 680 × 4 320. |
 
-UHD 4K ≠ DCI 4K (4 096 × 2 160). Las denominaciones comerciales pueden variar en relación de aspecto.
+<mark>UHD 4K ≠ DCI 4K (4 096 × 2 160). Las denominaciones comerciales pueden variar en relación de aspecto.</mark>
 
 Profundidad: bits por canal o píxel. True Color: RGB 24 bits (8/canal), 2²⁴ = 16 777 216 colores. Deep Color: 30 bits (10/canal, 2³⁰) o 36 bits (12/canal). Mayor profundidad ≠ mayor brillo.
 
@@ -1474,7 +1474,7 @@ Progresivo (p): todas las líneas; entrelazado (i): campos alternos pares/impare
 | MicroLED | Diodos emisores microscópicos, autoemisivos. |
 | Tinta electrónica | Partículas pigmentadas u otros mecanismos de visualización reflectiva; útil para imágenes estáticas. |
 
-LCD: retroiluminación LED o Mini LED (zonas menores, no autoemisivo). QLED comercial: normalmente LCD retroiluminado con puntos cuánticos.
+<mark>LCD: retroiluminación LED o Mini LED (zonas menores, no autoemisivo). QLED comercial: normalmente LCD retroiluminado con puntos cuánticos.</mark>
 
 | Panel LCD | Característica general |
 | --- | --- |
@@ -1497,16 +1497,16 @@ Propiedades según diseño. OLED: negros profundos, posible retención/desgaste 
 | DisplayPort Alternate Mode | Permite transmitir DisplayPort por un conector USB Type-C compatible con ese modo. |
 | Thunderbolt | Puede transportar vídeo y datos a través de interfaces compatibles. |
 
-EDID (Extended Display Identification Data): comunica características y modos admitidos. Caudal necesario según resolución, frecuencia, color y compresión.
+<mark>EDID (Extended Display Identification Data): comunica características y modos admitidos. Caudal necesario según resolución, frecuencia, color y compresión.</mark>
 
 DSC (Display Stream Compression): compresión visualmente sin pérdida según especificación. Refresco variable: adapta Hz a fotogramas con soporte de ambos extremos.
 
 | Interfaz o generación | Tasa nominal máxima del enlace |
 | --- | --- |
 | HDMI 1.4 | 10,2 Gbit/s. |
-| HDMI 2.0 | 18 Gbit/s. |
+| <mark>HDMI 2.0</mark> | <mark>18 Gbit/s.</mark> |
 | HDMI 2.1 | 48 Gbit/s. |
-| HDMI 2.2 | 96 Gbit/s. |
+| <mark>HDMI 2.2</mark> | <mark>96 Gbit/s.</mark> |
 | DisplayPort 1.2 (HBR2) | 21,6 Gbit/s en cuatro carriles. |
 | DisplayPort 1.4 (HBR3) | 32,4 Gbit/s en cuatro carriles. |
 | DisplayPort 2.0/2.1 (UHBR20) | 80 Gbit/s en cuatro carriles. |
@@ -1517,7 +1517,7 @@ Tasas nominales, no caudal útil. HDMI 2.2: hasta 12K a 120 Hz y 16K a 60 Hz seg
 
 ### 8.5. Configuración y pantallas táctiles
 
-Configuración: resolución nativa, refresco, orientación, escala, perfiles de color y multimonitor. Duplicación: mismo contenido; extensión: amplía escritorio.
+<mark>Configuración: resolución nativa, refresco, orientación, escala, perfiles de color y multimonitor. Duplicación: mismo contenido; extensión: amplía escritorio.</mark>
 
 Las pantallas táctiles integran un dispositivo de salida con un sistema de captura de posición.
 
@@ -1534,11 +1534,11 @@ Calibración, accesibilidad y brillo según usuario y entorno. Captura táctil i
 
 ### 9.1. Componentes y funcionamiento
 
-<u>Videoconferencia</u>: comunicación audiovisual interactiva en tiempo real mediante captura, procesamiento, red y reproducción.
+<mark><u>Videoconferencia</u>: comunicación audiovisual interactiva en tiempo real mediante captura, procesamiento, red y reproducción.</mark>
 
 | Elemento | Función |
 | --- | --- |
-| Webcam o cámara PTZ (Pan, Tilt, Zoom) | Captura vídeo; PTZ permite orientar y ampliar la imagen. |
+| <mark>Webcam o cámara PTZ (Pan, Tilt, Zoom)</mark> | <mark>Captura vídeo; PTZ permite orientar y ampliar la imagen.</mark> |
 | Micrófono individual o array de micrófonos | Captura voz; un array permite técnicas de direccionamiento acústico. |
 | Altavoces o auriculares | Reproducen el sonido recibido. |
 | Pantalla o proyector | Presenta el vídeo y el contenido compartido. |
@@ -1585,7 +1585,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-USB: UVC (USB Video Class) y UAC (USB Audio Class). Salas: HDMI, IP y dispositivos integrados. AEC (cancelación de eco acústico): reduce retorno del sonido al micrófono, no ruido ambiental.
+<mark>USB: UVC (USB Video Class) y UAC (USB Audio Class). Salas: HDMI, IP y dispositivos integrados. AEC (cancelación de eco acústico): reduce retorno del sonido al micrófono, no ruido ambiental.</mark>
 
 ### 9.2. Arquitectura y protocolos
 
@@ -1598,15 +1598,15 @@ USB: UVC (USB Video Class) y UAC (USB Audio Class). Salas: HDMI, IP y dispositiv
 
 | Tecnología | Función |
 | --- | --- |
-| SIP | Señalización de sesiones multimedia. |
-| SDP | Describe características de los flujos negociados, incluidas direcciones y puertos de medios. |
-| RTP / RTCP | Transporte multimedia en tiempo real y control asociado. |
-| SRTP | Protección criptográfica de flujos RTP. |
-| WebRTC | Conjunto de tecnologías para comunicación multimedia en tiempo real en navegadores y aplicaciones. |
-| ICE / STUN / TURN | Facilitan conectividad y atravesar NAT; TURN puede retransmitir tráfico. |
-| H.323 | Familia de recomendaciones ITU-T para comunicaciones multimedia sobre redes de paquetes. |
+| <mark>SIP</mark> | <mark>Señalización de sesiones multimedia.</mark> |
+| <mark>SDP</mark> | <mark>Describe características de los flujos negociados, incluidas direcciones y puertos de medios.</mark> |
+| <mark>RTP / RTCP</mark> | <mark>Transporte multimedia en tiempo real y control asociado.</mark> |
+| <mark>SRTP</mark> | <mark>Protección criptográfica de flujos RTP.</mark> |
+| <mark>WebRTC</mark> | <mark>Conjunto de tecnologías para comunicación multimedia en tiempo real en navegadores y aplicaciones.</mark> |
+| <mark>ICE / STUN / TURN</mark> | <mark>Facilitan conectividad y atravesar NAT; TURN puede retransmitir tráfico.</mark> |
+| <mark>H.323</mark> | <mark>Familia de recomendaciones ITU-T para comunicaciones multimedia sobre redes de paquetes.</mark> |
 
-Códecs de audio: Opus, G.711; vídeo: H.264/AVC, VP8, VP9, AV1 según soporte. Códec ≠ señalización.
+<mark>Códecs de audio: Opus, G.711; vídeo: H.264/AVC, VP8, VP9, AV1 según soporte. Códec ≠ señalización.</mark>
 
 ### 9.3. Calidad, conectividad y administración
 
@@ -1619,7 +1619,7 @@ Códecs de audio: Opus, G.711; vídeo: H.264/AVC, VP8, VP9, AV1 según soporte. 
 | Pérdida de paquetes | Puede degradar audio y vídeo. |
 | Ancho de banda | Limita la capacidad de transmisión de flujos simultáneos. |
 
-Calidad y bitrate adaptables a la red. Búfer de jitter: compensa variaciones de llegada, añade retardo. Resolución de cámara ≠ resolución garantizada de sesión.
+<mark>Calidad y bitrate adaptables a la red. Búfer de jitter: compensa variaciones de llegada, añade retardo. Resolución de cámara ≠ resolución garantizada de sesión.</mark>
 
 Configuración: cámara, micrófono, altavoces, permisos, actualizaciones y conectividad. Seguridad: autenticación, acceso a reuniones, enlaces, cifrado en tránsito y permisos de grabación/pantalla. Cifrado extremo a extremo ≠ cliente-servidor; mezcla/grabación según arquitectura.
 

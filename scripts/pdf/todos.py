@@ -29,6 +29,8 @@ def main(argv=None):
                         help="Directorio de fuentes para los resúmenes y flashcards.")
     parser.add_argument("--sin-cuadricula", action="store_true",
                         help="No dibujar la cuadricula.")
+    parser.add_argument("--sin-resaltado", action="store_true",
+                        help="Omitir el fondo fluorescente del PDF de Apuntes.")
     args = parser.parse_args(argv)
     salida = args.directorio_salida.resolve()
     if salida.suffix.lower() == ".pdf":
@@ -48,6 +50,8 @@ def main(argv=None):
                 comando.append("--sin-nota-portada")
             if args.sin_cuadricula:
                 comando.append("--sin-cuadricula")
+            if grupo == "apuntes" and args.sin_resaltado:
+                comando.append("--sin-resaltado")
             if grupo in ("resumenes", "flashcards"):
                 if args.directorio_fuentes:
                     comando.extend(("--directorio-fuentes", str(args.directorio_fuentes.resolve())))

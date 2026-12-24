@@ -4,21 +4,21 @@
 
 ## 1. El Gobierno
 
-El <u>Gobierno</u> es el órgano constitucional que encabeza el poder ejecutivo, distinto de la Jefatura del Estado, que corresponde al Rey.
+<mark>El <u>Gobierno</u> es el órgano constitucional que encabeza el poder ejecutivo, distinto de la Jefatura del Estado, que corresponde al Rey.</mark>
 
 El título IV de la Constitución Española (CE) regula la organización y las funciones del Gobierno; el título V, sus relaciones con las Cortes. La Ley 50/1997, de 27 de noviembre, del Gobierno (LG), desarrolla ambas materias.
 
 ### 1.1. Marco normativo
 
-El título IV de la Constitución Española (CE) regula el Gobierno y la Administración. El título V regula sus relaciones con las Cortes. La Ley **50/1997**, del Gobierno (LG), desarrolla el estatuto, la organización y el funcionamiento del Gobierno.
+<mark>El título IV de la Constitución Española (CE) regula el Gobierno y la Administración. El título V regula sus relaciones con las Cortes. La Ley **50/1997**, del Gobierno (LG), desarrolla el estatuto, la organización y el funcionamiento del Gobierno.</mark>
 
 ### 1.2. Principios de organización
 
-El presidente dirige y coordina la acción del Gobierno, con competencia y responsabilidad directa de cada ministro (art. 98.2 CE). El Gobierno responde solidariamente de su gestión política ante el Congreso (art. 108 CE).
+<mark>El presidente dirige y coordina la acción del Gobierno, con competencia y responsabilidad directa de cada ministro (art. 98.2 CE). El Gobierno responde solidariamente de su gestión política ante el Congreso (art. 108 CE).</mark>
 
 ### 1.3. Gobierno y Administración Pública
 
-El Gobierno dirige la Administración (art. 97 CE). La Administración sirve con objetividad los intereses generales y actúa con eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho (art. 103 CE). Los tribunales controlan su actuación y la potestad reglamentaria (art. 106 CE).
+<mark>El Gobierno dirige la Administración (art. 97 CE). La Administración sirve con objetividad los intereses generales y actúa con eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho (art. 103 CE).</mark> Los tribunales controlan su actuación y la potestad reglamentaria (art. 106 CE).
 
 ## 2. Composición y organización del Gobierno
 
@@ -30,7 +30,7 @@ El Gobierno dirige la Administración (art. 97 CE). La Administración sirve con
 | Vicepresidente o vicepresidentes | Facultativo; uno o varios, si se crean. |
 | Ministros | Necesarios; número no fijado por la CE ni por la LG. |
 
-El artículo 98.1 CE permite que la ley establezca otros miembros, pero la Ley del Gobierno no añade ninguno a los indicados. Los secretarios de Estado, subsecretarios y directores de gabinetes **no son miembros del Gobierno** por razón de esos cargos.
+<mark>El artículo 98.1 CE permite que la ley establezca otros miembros, pero la Ley del Gobierno no añade ninguno a los indicados. Los secretarios de Estado, subsecretarios y directores de gabinetes **no son miembros del Gobierno** por razón de esos cargos.</mark>
 
 ### 2.2. Vicepresidentes y ministros
 
@@ -38,11 +38,11 @@ El artículo 98.1 CE permite que la ley establezca otros miembros, pero la Ley d
 | --- | --- |
 | Vicepresidencia (art. 3 LG) | Ejerce las funciones encomendadas por el presidente. Si su titular asume simultáneamente un departamento, también tiene la condición de ministro. |
 | Ministro con cartera (art. 4.1 LG) | Titular de un departamento ministerial. |
-| Ministro sin cartera (art. 4.2 LG) | Responsable de funciones concretas sin titularidad de departamento. Un real decreto fija su competencia, estructura y recursos adscritos. |
+| <mark>Ministro sin cartera (art. 4.2 LG)</mark> | <mark>Responsable de funciones concretas sin titularidad de departamento. Un real decreto fija su competencia, estructura y recursos adscritos.</mark> |
 
 ### 2.3. Órganos colegiados del Gobierno
 
-Los miembros del Gobierno se reúnen en Consejo de Ministros y en Comisiones Delegadas (art. 1.3 LG). La Comisión General prepara asuntos para el Consejo de Ministros y no puede adoptar decisiones por delegación del Gobierno.
+<mark>Los miembros del Gobierno se reúnen en Consejo de Ministros y en Comisiones Delegadas (art. 1.3 LG). La Comisión General prepara asuntos para el Consejo de Ministros y no puede adoptar decisiones por delegación del Gobierno.</mark>
 
 #### 2.3.1. Consejo de Ministros (arts. 5 y 18 LG)
 
@@ -50,10 +50,10 @@ El <u>Consejo de Ministros</u> es el órgano colegiado general en el que se reú
 
 | Elemento | Régimen |
 | --- | --- |
-| Presidencia | Presidente del Gobierno. El Rey puede presidir sus sesiones para informarse de los asuntos de Estado, a petición del presidente del Gobierno (art. 62.g CE). |
-| Secretaría | Ministro de la Presidencia. |
-| Asistentes no miembros | Secretarios de Estado y, excepcionalmente, otros altos cargos convocados, sin perjuicio de lo previsto en los tratados internacionales. |
-| Reuniones | Decisorias o deliberantes. |
+| <mark>Presidencia</mark> | <mark>Presidente del Gobierno. El Rey puede presidir sus sesiones para informarse de los asuntos de Estado, a petición del presidente del Gobierno (art. 62.g CE).</mark> |
+| <mark>Secretaría</mark> | <mark>Ministro de la Presidencia.</mark> |
+| <mark>Asistentes no miembros</mark> | <mark>Secretarios de Estado y, excepcionalmente, otros altos cargos convocados, sin perjuicio de lo previsto en los tratados internacionales.</mark> |
+| <mark>Reuniones</mark> | <mark>Decisorias o deliberantes.</mark> |
 | Deliberaciones | **Secretas**. |
 
 #### 2.3.2. Comisiones Delegadas del Gobierno (art. 6 LG)
@@ -81,11 +81,11 @@ Son órganos colegiados especializados en asuntos que afectan a varios departame
 
 #### 2.4.1. Secretarios de Estado (arts. 7 y 15 LG y 62 de la Ley 40/2015)
 
-Los secretarios de Estado son **órganos superiores de la AGE**. Ejecutan la acción del Gobierno en un sector bajo la dirección del ministro o del presidente. El Consejo de Ministros los nombra y separa por real decreto, a propuesta del presidente o del miembro del Gobierno del departamento (art. 15 LG). Su suplencia sigue la precedencia del ministerio o la designación del presidente si dependen de la Presidencia.
+<mark>Los secretarios de Estado son **órganos superiores de la AGE**. Ejecutan la acción del Gobierno en un sector bajo la dirección del ministro o del presidente.</mark> El Consejo de Ministros los nombra y separa por real decreto, a propuesta del presidente o del miembro del Gobierno del departamento (art. 15 LG). Su suplencia sigue la precedencia del ministerio o la designación del presidente si dependen de la Presidencia.
 
 #### 2.4.2. Subsecretarios (arts. 55 y 63 de la Ley 40/2015)
 
-Los subsecretarios son **órganos directivos de la AGE**. Bajo la dependencia del ministro, ostentan la representación ordinaria del ministerio y dirigen sus servicios comunes. Ejercen la jefatura superior del personal del departamento y forman parte de la Comisión General de Secretarios de Estado y Subsecretarios (arts. 63 LRJSP y 8 LG).
+<mark>Los subsecretarios son **órganos directivos de la AGE**. Bajo la dependencia del ministro, ostentan la representación ordinaria del ministerio y dirigen sus servicios comunes.</mark> Ejercen la jefatura superior del personal del departamento y forman parte de la Comisión General de Secretarios de Estado y Subsecretarios (arts. 63 LRJSP y 8 LG).
 
 #### 2.4.3. Comisión General de Secretarios de Estado y Subsecretarios (art. 8 LG)
 
@@ -103,15 +103,15 @@ Los subsecretarios son **órganos directivos de la AGE**. Bajo la dependencia de
 
 #### 2.4.4. Secretariado del Gobierno (art. 9 LG)
 
-El <u>Secretariado del Gobierno</u> apoya al Consejo de Ministros, a las Comisiones Delegadas y a la Comisión General de Secretarios de Estado y Subsecretarios. Envía convocatorias, custodia convocatorias, órdenes del día y actas, y vela por la publicación de normas del Gobierno. Su dirección ejerce la secretaría adjunta de la Comisión General (art. 9 LG).
+<mark>El <u>Secretariado del Gobierno</u> apoya al Consejo de Ministros, a las Comisiones Delegadas y a la Comisión General de Secretarios de Estado y Subsecretarios.</mark> Envía convocatorias, custodia convocatorias, órdenes del día y actas, y vela por la publicación de normas del Gobierno. Su dirección ejerce la secretaría adjunta de la Comisión General (art. 9 LG).
 
 #### 2.4.5. Gabinetes (arts. 10 y 16 LG)
 
-Los <u>gabinetes</u> prestan apoyo político y técnico, confianza y asesoramiento al presidente, vicepresidentes, ministros y secretarios de Estado. Las resoluciones atribuidas por ley a órganos de la AGE corresponden a dichos órganos. Los directores de los gabinetes del presidente, vicepresidentes y ministros se nombran y separan por real decreto aprobado en Consejo de Ministros. Los de secretarios de Estado se nombran por orden ministerial, previo conocimiento del Consejo (arts. 10 y 16 LG).
+<mark>Los <u>gabinetes</u> prestan apoyo político y técnico, confianza y asesoramiento al presidente, vicepresidentes, ministros y secretarios de Estado.</mark> Las resoluciones atribuidas por ley a órganos de la AGE corresponden a dichos órganos. Los directores de los gabinetes del presidente, vicepresidentes y ministros se nombran y separan por real decreto aprobado en Consejo de Ministros. Los de secretarios de Estado se nombran por orden ministerial, previo conocimiento del Consejo (arts. 10 y 16 LG).
 
 ### 2.5. Estructura administrativa de los ministerios
 
-La estructura de cada ministerio distingue órganos superiores y directivos. Todo ministerio cuenta con una <u>Subsecretaría</u> y, bajo su dependencia directa, una <u>Secretaría General Técnica</u>. Esta ejerce funciones de producción normativa, asistencia jurídica y publicaciones (arts. 55, 58 y 65 LRJSP).
+<mark>La estructura de cada ministerio distingue órganos superiores y directivos. Todo ministerio cuenta con una <u>Subsecretaría</u> y, bajo su dependencia directa, una <u>Secretaría General Técnica</u>. Esta ejerce funciones de producción normativa, asistencia jurídica y publicaciones (arts. 55, 58 y 65 LRJSP).</mark>
 
 #### 2.5.1. Clasificación y nombramiento de los órganos centrales de la AGE (arts. 55 y 61–67 de la Ley 40/2015)
 
@@ -129,7 +129,7 @@ Los órganos superiores fijan los planes de actuación y los directivos los desa
 
 ### 2.6. Funcionamiento de los órganos colegiados
 
-La organización y actuación del Gobierno se rigen por la LG, los reales decretos presidenciales sobre su composición y órganos de apoyo, y las disposiciones internas dictadas por el presidente o el Consejo de Ministros (art. 17 LG).
+<mark>La organización y actuación del Gobierno se rigen por la LG, los reales decretos presidenciales sobre su composición y órganos de apoyo, y las disposiciones internas dictadas por el presidente o el Consejo de Ministros (art. 17 LG).</mark>
 
 Las actas de los tres órganos colegiados recogen exclusivamente el tiempo y lugar, asistentes, acuerdos e informes presentados (arts. 18.4 y 19 LG).
 
@@ -144,7 +144,7 @@ En ambos casos se exige que los participantes estén en territorio español, que
 
 ### 2.7. Consejo de Estado (art. 107 CE y Ley Orgánica 3/1980)
 
-El <u>Consejo de Estado</u> es el **supremo órgano consultivo del Gobierno** (art. 107 CE). Actúa en Pleno, Comisión Permanente o Comisión de Estudios, en los términos de la LO 3/1980. Los expresidentes del Gobierno son consejeros natos de carácter vitalicio. Los dictámenes carecen de efecto vinculante salvo disposición legal en contrario. La consulta puede ser preceptiva o facultativa.
+<mark>El <u>Consejo de Estado</u> es el **supremo órgano consultivo del Gobierno** (art. 107 CE). Actúa en Pleno, Comisión Permanente o Comisión de Estudios, en los términos de la LO 3/1980.</mark> Los expresidentes del Gobierno son consejeros natos de carácter vitalicio. Los dictámenes carecen de efecto vinculante salvo disposición legal en contrario. La consulta puede ser preceptiva o facultativa.
 
 ## 3. Nombramiento, estatuto y cese
 
@@ -157,24 +157,24 @@ El <u>Consejo de Estado</u> es el **supremo órgano consultivo del Gobierno** (a
 | Capacidad jurídica | No estar inhabilitado para empleo o cargo público mediante sentencia firme. |
 | Idoneidad | Cumplimiento de los requisitos de la Ley 3/2015. |
 
-No se exige ser diputado o senador. El mandato parlamentario es la única función representativa compatible con la pertenencia al Gobierno. Son incompatibles las demás funciones representativas, las funciones públicas que no deriven del cargo y cualquier actividad profesional o mercantil (art. 98.3 CE), además de las incompatibilidades de la Ley 3/2015.
+<mark>No se exige ser diputado o senador. El mandato parlamentario es la única función representativa compatible con la pertenencia al Gobierno.</mark> Son incompatibles las demás funciones representativas, las funciones públicas que no deriven del cargo y cualquier actividad profesional o mercantil (art. 98.3 CE), además de las incompatibilidades de la Ley 3/2015.
 
 ### 3.2. Nombramiento del presidente del Gobierno (art. 99 CE)
 
-En la <u>investidura</u>, el Congreso decide si da su confianza al candidato. El Rey propone al candidato y, si obtiene la confianza, lo nombra presidente del Gobierno. El presidente del Congreso canaliza la propuesta y refrenda los actos que le atribuye el artículo 64.1 CE.
+<mark>En la <u>investidura</u>, el Congreso decide si da su confianza al candidato. El Rey propone al candidato y, si obtiene la confianza, lo nombra presidente del Gobierno. El presidente del Congreso canaliza la propuesta y refrenda los actos que le atribuye el artículo 64.1 CE.</mark>
 
 El procedimiento se aplica tras la renovación del Congreso o en otros supuestos previstos, como la dimisión, el fallecimiento o la pérdida de una cuestión de confianza. Si prospera una moción de censura, su candidato se entiende investido y no se celebra otra votación de investidura (art. 114.2 CE).
 
 | Fase | Actuación |
 | --- | --- |
-| Consultas | El Rey consulta a los representantes designados por los grupos políticos con representación parlamentaria. |
-| Propuesta | El Rey propone un candidato a través del presidente del Congreso. |
-| Programa | El candidato expone su programa político ante el Congreso y solicita su confianza. |
-| Primera votación | **Mayoría absoluta** de los diputados: 176 en una Cámara de 350. |
-| Segunda votación | Si no se alcanza la anterior mayoría, se vota la misma candidatura **48 horas después**; basta mayoría simple. |
-| Propuestas sucesivas | Si fracasan ambas votaciones, pueden tramitarse nuevas candidaturas por el mismo procedimiento. |
-| Nombramiento | Si se obtiene la confianza, el Rey nombra presidente al candidato. La propuesta y el nombramiento son refrendados por el presidente del Congreso (art. 64.1 CE). |
-| Investidura fallida | Si pasan **2 meses desde la primera votación de investidura** sin que ningún candidato obtenga la confianza, el Rey disuelve ambas Cámaras y convoca elecciones, con refrendo del presidente del Congreso. |
+| <mark>Consultas</mark> | <mark>El Rey consulta a los representantes designados por los grupos políticos con representación parlamentaria.</mark> |
+| <mark>Propuesta</mark> | <mark>El Rey propone un candidato a través del presidente del Congreso.</mark> |
+| <mark>Programa</mark> | <mark>El candidato expone su programa político ante el Congreso y solicita su confianza.</mark> |
+| <mark>Primera votación</mark> | <mark>**Mayoría absoluta** de los diputados: 176 en una Cámara de 350.</mark> |
+| <mark>Segunda votación</mark> | <mark>Si no se alcanza la anterior mayoría, se vota la misma candidatura **48 horas después**; basta mayoría simple.</mark> |
+| <mark>Propuestas sucesivas</mark> | <mark>Si fracasan ambas votaciones, pueden tramitarse nuevas candidaturas por el mismo procedimiento.</mark> |
+| <mark>Nombramiento</mark> | <mark>Si se obtiene la confianza, el Rey nombra presidente al candidato. La propuesta y el nombramiento son refrendados por el presidente del Congreso (art. 64.1 CE).</mark> |
+| <mark>Investidura fallida</mark> | <mark>Si pasan **2 meses desde la primera votación de investidura** sin que ningún candidato obtenga la confianza, el Rey disuelve ambas Cámaras y convoca elecciones, con refrendo del presidente del Congreso.</mark> |
 
 ### 3.3. Nombramiento y separación de los demás miembros (art. 100 CE y art. 12 LG)
 
@@ -182,7 +182,7 @@ El procedimiento se aplica tras la renovación del Congreso o en otros supuestos
 | --- | --- |
 | Nombramiento y separación | El Rey nombra y separa por real decreto, a propuesta del presidente del Gobierno y con su refrendo. No hay votación parlamentaria individual. |
 | Cargo previo | El nombramiento implica el cese en el puesto anterior, salvo ministro que conserve su departamento al ser designado vicepresidente. Si el cese anterior corresponde al Consejo de Ministros, se hace constar en el nombramiento. |
-| Presencia equilibrada | En el conjunto de titulares de vicepresidencias y ministerios, cada sexo debe representar como mínimo el **40 %** (art. 12.2 bis LG). |
+| <mark>Presencia equilibrada</mark> | <mark>En el conjunto de titulares de vicepresidencias y ministerios, cada sexo debe representar como mínimo el **40 %** (art. 12.2 bis LG).</mark> |
 | Separación de vicepresidente | Extingue la vicepresidencia salvo designación simultánea de sustituto. |
 | Separación de ministro sin cartera | Extingue el órgano correspondiente. |
 
@@ -191,7 +191,7 @@ El procedimiento se aplica tras la renovación del Congreso o en otros supuestos
 | Supuesto | Sustitución |
 | --- | --- |
 | Vacante, ausencia o enfermedad del presidente | Vicepresidentes según su orden de prelación; en su defecto, ministros según el orden de precedencia de los departamentos. |
-| Suplencia de un ministro | Real decreto del presidente que identifica causa y carácter de la suplencia; recae en otro miembro del Gobierno para el despacho ordinario. |
+| <mark>Suplencia de un ministro</mark> | <mark>Real decreto del presidente que identifica causa y carácter de la suplencia; recae en otro miembro del Gobierno para el despacho ordinario.</mark> |
 | Interrupción transitoria en reunión colegiada | No constituye ausencia; ejerce las funciones la siguiente autoridad en rango presente. |
 
 ### 3.5. Cese del Gobierno (art. 101 CE y art. 21.1 LG)
@@ -199,7 +199,7 @@ El procedimiento se aplica tras la renovación del Congreso o en otros supuestos
 El Gobierno cesa por cuatro causas:
 
 - Celebración de elecciones generales.
-- Pérdida de la confianza parlamentaria en los supuestos del artículo 114 CE.
+- <mark>Pérdida de la confianza parlamentaria en los supuestos del artículo 114 CE.</mark>
 - Dimisión del presidente.
 - Fallecimiento del presidente.
 
@@ -207,12 +207,12 @@ La separación o dimisión de un ministro no determina por sí sola el cese cole
 
 ### 3.6. Gobierno en funciones (art. 21 LG)
 
-El <u>Gobierno en funciones</u> es el Gobierno cesante que continúa hasta la toma de posesión del nuevo. Facilita su formación y el traspaso de poderes. Atiende el despacho ordinario de los asuntos públicos; solo puede ir más allá por urgencia acreditada o por razones de interés general expresamente justificadas (art. 21.3 LG). Estas excepciones no eliminan las prohibiciones expresas que se enumeran a continuación.
+<mark>El <u>Gobierno en funciones</u> es el Gobierno cesante que continúa hasta la toma de posesión del nuevo. Facilita su formación y el traspaso de poderes. Atiende el despacho ordinario de los asuntos públicos; solo puede ir más allá por urgencia acreditada o por razones de interés general expresamente justificadas (art. 21.3 LG). Estas excepciones no eliminan las prohibiciones expresas que se enumeran a continuación.</mark>
 
 | Titular | Facultades prohibidas |
 | --- | --- |
-| Presidente en funciones | Proponer la disolución de alguna Cámara o de las Cortes; plantear cuestión de confianza; proponer al Rey la convocatoria de referéndum consultivo. |
-| Gobierno en funciones | Aprobar el proyecto de Presupuestos Generales del Estado (PGE); presentar proyectos de ley al Congreso o, en su caso, al Senado. |
+| <mark>Presidente en funciones</mark> | <mark>Proponer la disolución de alguna Cámara o de las Cortes; plantear cuestión de confianza; proponer al Rey la convocatoria de referéndum consultivo.</mark> |
+| <mark>Gobierno en funciones</mark> | <mark>Aprobar el proyecto de Presupuestos Generales del Estado (PGE); presentar proyectos de ley al Congreso o, en su caso, al Senado.</mark> |
 
 Las delegaciones legislativas quedan suspendidas durante todo el período en funciones **cuando el cese se deba a la celebración de elecciones generales**. La ley no establece una prohibición absoluta de aprobar decretos-leyes en funciones, aunque su utilización está sujeta a los límites del artículo 21.3 LG y a la extraordinaria y urgente necesidad exigida por la CE.
 
@@ -220,7 +220,7 @@ Las delegaciones legislativas quedan suspendidas durante todo el período en fun
 
 ### 4.1. Dirección política, ejecución y reglamentos (art. 97 CE)
 
-El Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado. Ejerce la <u>función ejecutiva</u> al aplicar las leyes y dirigir las políticas públicas. Mediante la <u>potestad reglamentaria</u> aprueba disposiciones generales subordinadas a la Constitución y a la ley.
+<mark>El Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado. Ejerce la <u>función ejecutiva</u> al aplicar las leyes y dirigir las políticas públicas. Mediante la <u>potestad reglamentaria</u> aprueba disposiciones generales subordinadas a la Constitución y a la ley.</mark>
 
 Las Cortes Generales ejercen la potestad legislativa del Estado. El Gobierno participa mediante la iniciativa legislativa y puede aprobar normas con rango de ley en los supuestos de los arts. 82–86 CE.
 
@@ -232,7 +232,7 @@ Las Cortes Generales ejercen la potestad legislativa del Estado. El Gobierno par
 | Presidente del Gobierno | **Organización.** Crea, modifica o suprime ministerios y secretarías de Estado por real decreto, aprueba la estructura de la Presidencia y resuelve conflictos de atribuciones entre ministerios. Propone al Rey el nombramiento y la separación de vicepresidentes y ministros. |
 | Presidente del Gobierno | **Relaciones constitucionales.** Plantea la cuestión de confianza. Propone al Rey la disolución y la convocatoria de referéndum consultivo. Ejerce el refrendo que le corresponde, somete al Rey las leyes y demás normas con rango de ley a efectos de sanción cuando proceda e interpone el recurso de inconstitucionalidad. |
 | Ministros | Desarrollan la acción del Gobierno en su departamento conforme a las directrices presidenciales y los acuerdos del Consejo de Ministros. Ejercen la potestad reglamentaria en sus materias y refrendan los actos del Rey que les correspondan. |
-| Consejo de Ministros | **Legislación y reglamentos.** Aprueba los proyectos de ley, incluido el de Presupuestos Generales del Estado, los reales decretos legislativos y los reales decretos-leyes. Aprueba los reglamentos de ejecución de las leyes previo dictamen del Consejo de Estado y los demás reglamentos de su competencia. |
+| <mark>Consejo de Ministros</mark> | <mark>**Legislación y reglamentos.** Aprueba los proyectos de ley, incluido el de Presupuestos Generales del Estado, los reales decretos legislativos y los reales decretos-leyes. Aprueba los reglamentos de ejecución de las leyes previo dictamen del Consejo de Estado y los demás reglamentos de su competencia.</mark> |
 | Consejo de Ministros | **Decisiones de gobierno.** Acuerda la negociación, firma y aplicación provisional de tratados y su remisión a las Cortes cuando proceda. Declara la alarma y la excepción y propone la declaración de sitio. Emite deuda o contrae crédito con autorización legal. |
 | Consejo de Ministros | **Administración.** Crea, modifica y suprime los órganos directivos de los ministerios. Aprueba planes, programas y directrices vinculantes para la Administración General del Estado. |
 | Comisiones Delegadas | Examinan cuestiones comunes a varios ministerios y preparan propuestas conjuntas para el Consejo de Ministros. Resuelven los asuntos que no deban elevarse al Consejo y ejercen las atribuciones legales o delegadas. |
@@ -245,56 +245,56 @@ Las Cortes Generales ejercen la potestad legislativa del Estado. El Gobierno par
 | Ministros | Secretarios de Estado y subsecretarios dependientes, delegados del Gobierno en las comunidades autónomas y demás órganos directivos del ministerio. |
 | Consejo de Ministros | Comisiones Delegadas, a propuesta del presidente, para funciones administrativas. |
 
-Son **indelegables** las competencias atribuidas directamente por la Constitución, los nombramientos y separaciones de altos cargos que corresponden al Consejo de Ministros, las competencias de los órganos colegiados salvo la delegación administrativa indicada, y las que una ley prohíba delegar.
+<mark>Son **indelegables** las competencias atribuidas directamente por la Constitución, los nombramientos y separaciones de altos cargos que corresponden al Consejo de Ministros, las competencias de los órganos colegiados salvo la delegación administrativa indicada, y las que una ley prohíba delegar.</mark>
 
-La <u>avocación</u> permite al Consejo de Ministros asumir un asunto de una Comisión Delegada a propuesta del presidente. El acuerdo debe estar motivado y constar en la decisión final. Puede impugnarse al recurrir esa decisión.
+<mark>La <u>avocación</u> permite al Consejo de Ministros asumir un asunto de una Comisión Delegada a propuesta del presidente. El acuerdo debe estar motivado y constar en la decisión final. Puede impugnarse al recurrir esa decisión.</mark>
 
 ### 4.4. Iniciativa legislativa, normas y forma de las decisiones (arts. 82–88 CE y 24 LG)
 
 | Instrumento | Función y régimen |
 | --- | --- |
 | Proyecto de ley | El Consejo de Ministros lo aprueba y lo remite, por regla general, al Congreso con la exposición de motivos y los antecedentes. Las Cortes tramitan la iniciativa. |
-| Real decreto legislativo | Norma con rango de ley dictada por delegación expresa de las Cortes. Una **ley de bases** habilita para elaborar un texto articulado y una **ley ordinaria** para refundir textos legales. |
+| <mark>Real decreto legislativo</mark> | <mark>Norma con rango de ley dictada por delegación expresa de las Cortes. Una **ley de bases** habilita para elaborar un texto articulado y una **ley ordinaria** para refundir textos legales.</mark> |
 | Real decreto-ley | Norma provisional con rango de ley para casos de **extraordinaria y urgente necesidad**, sujeta a los límites materiales del art. 86.1 CE y al control del Congreso (apartado 5.5). |
 | Real decreto del presidente | Disposiciones y actos cuya adopción corresponde al presidente del Gobierno. |
 | Real decreto acordado en Consejo de Ministros | Reglamentos del Consejo y resoluciones que deban adoptar esa forma. Las demás decisiones del Consejo se formalizan como acuerdos. |
 | Orden ministerial | Disposiciones y resoluciones de los ministros. Si afectan a varios departamentos, adopta la orden el ministro de la Presidencia a propuesta de los ministros interesados. |
 | Acuerdo de una Comisión Delegada | Se formaliza como orden del ministro competente. Si la competencia corresponde a varios ministros, se formaliza como orden del ministro de la Presidencia. |
 
-Dentro de la jerarquía reglamentaria, los **reales decretos reglamentarios** del presidente o acordados en Consejo de Ministros se sitúan por encima de las **órdenes ministeriales reglamentarias**. Un real decreto también puede formalizar un acto singular, como un nombramiento.
+<mark>Dentro de la jerarquía reglamentaria, los **reales decretos reglamentarios** del presidente o acordados en Consejo de Ministros se sitúan por encima de las **órdenes ministeriales reglamentarias**. Un real decreto también puede formalizar un acto singular, como un nombramiento.</mark>
 
 ### 4.5. Elaboración y vigencia de las normas (arts. 22–28 LG)
 
 | Trámite | Regla de la LG |
 | --- | --- |
-| Plan Anual Normativo (art. 25) | Iniciativas legislativas y reglamentarias previstas para el año siguiente. |
-| Consulta pública previa (art. 26.2) | Antes de redactar la propuesta, plazo mínimo de **15 días naturales**, con las excepciones legales. |
-| Memoria del Análisis de Impacto Normativo (art. 26.3) | Oportunidad, alternativas, contenido, impactos y cargas, entre otros elementos. |
-| Audiencia e información pública (art. 26.6) | Mínimo **15 días hábiles**, reducible a **7** en los supuestos legales. |
-| Tramitación urgente (art. 27) | Consejo de Ministros a propuesta del titular del departamento. Tiene efectos sobre plazos y trámites en los términos del artículo. |
-| Entrada en vigor (art. 23) | Nuevas obligaciones económicas o profesionales: **2 de enero o 1 de julio** siguientes a la aprobación, salvo las excepciones del precepto. |
+| <mark>Plan Anual Normativo (art. 25)</mark> | <mark>Iniciativas legislativas y reglamentarias previstas para el año siguiente.</mark> |
+| <mark>Consulta pública previa (art. 26.2)</mark> | <mark>Antes de redactar la propuesta, plazo mínimo de **15 días naturales**, con las excepciones legales.</mark> |
+| <mark>Memoria del Análisis de Impacto Normativo (art. 26.3)</mark> | <mark>Oportunidad, alternativas, contenido, impactos y cargas, entre otros elementos.</mark> |
+| <mark>Audiencia e información pública (art. 26.6)</mark> | <mark>Mínimo **15 días hábiles**, reducible a **7** en los supuestos legales.</mark> |
+| <mark>Tramitación urgente (art. 27)</mark> | <mark>Consejo de Ministros a propuesta del titular del departamento. Tiene efectos sobre plazos y trámites en los términos del artículo.</mark> |
+| <mark>Entrada en vigor (art. 23)</mark> | <mark>Nuevas obligaciones económicas o profesionales: **2 de enero o 1 de julio** siguientes a la aprobación, salvo las excepciones del precepto.</mark> |
 
 ## 5. Relaciones entre el Gobierno y las Cortes Generales
 
 ### 5.1. Responsabilidad política y control ordinario (arts. 108–111 CE)
 
-El Gobierno responde solidariamente ante el **Congreso** (art. 108 CE). Las dos Cámaras y sus comisiones pueden pedir información por medio de sus presidencias y reclamar la presencia de miembros del Gobierno. Estos pueden asistir, ser oídos y pedir que informen funcionarios de sus departamentos (arts. 109–110). El art. 111 prevé preguntas e interpelaciones y permite que una interpelación dé lugar a una moción. Los actos, la inactividad y las vías de hecho del Gobierno pueden impugnarse ante la jurisdicción contencioso-administrativa en los términos de su ley reguladora (art. 29.3 LG).
+<mark>El Gobierno responde solidariamente ante el **Congreso** (art. 108 CE). Las dos Cámaras y sus comisiones pueden pedir información por medio de sus presidencias y reclamar la presencia de miembros del Gobierno. Estos pueden asistir, ser oídos y pedir que informen funcionarios de sus departamentos (arts. 109–110).</mark> El art. 111 prevé preguntas e interpelaciones y permite que una interpelación dé lugar a una moción. Los actos, la inactividad y las vías de hecho del Gobierno pueden impugnarse ante la jurisdicción contencioso-administrativa en los términos de su ley reguladora (art. 29.3 LG).
 
 ### 5.2. Cuestión de confianza y moción de censura (arts. 112–114 CE)
 
-El **Congreso** decide ambos procedimientos. La moción de censura es <u>constructiva</u> porque incluye un candidato a la Presidencia que queda investido si prospera.
+<mark>El **Congreso** decide ambos procedimientos. La moción de censura es <u>constructiva</u> porque incluye un candidato a la Presidencia que queda investido si prospera.</mark>
 
 | Elemento | Cuestión de confianza | Moción de censura |
 | --- | --- | --- |
-| Iniciativa y objeto | Presidente del Gobierno, previa deliberación del Consejo de Ministros, sobre su programa o una declaración de política general. | Al menos **1/10 de los diputados** (35), con candidato alternativo. |
-| Mayoría | **Simple**, más votos a favor que en contra. | **Absoluta**, 176 votos en un Congreso de 350 diputados. |
-| Votación | La Presidencia del Congreso anuncia la hora. Deben haber transcurrido al menos **24 horas** desde la presentación (art. 174.4 del Reglamento del Congreso). | Deben haber transcurrido al menos **5 días** desde la presentación. Pueden presentarse alternativas en los **2 primeros días**. |
-| Si se aprueba | El Gobierno conserva la confianza. | El Gobierno dimite ante el Rey. El candidato queda investido y el Rey lo nombra presidente. |
-| Si se rechaza | El Gobierno dimite ante el Rey y se abre una investidura según el art. 99 CE. | El Gobierno permanece. Los firmantes quedan impedidos de presentar otra en el mismo período de sesiones. |
+| <mark>Iniciativa y objeto</mark> | <mark>Presidente del Gobierno, previa deliberación del Consejo de Ministros, sobre su programa o una declaración de política general.</mark> | <mark>Al menos **1/10 de los diputados** (35), con candidato alternativo.</mark> |
+| <mark>Mayoría</mark> | <mark>**Simple**, más votos a favor que en contra.</mark> | <mark>**Absoluta**, 176 votos en un Congreso de 350 diputados.</mark> |
+| <mark>Votación</mark> | <mark>La Presidencia del Congreso anuncia la hora. Deben haber transcurrido al menos **24 horas** desde la presentación (art. 174.4 del Reglamento del Congreso).</mark> | <mark>Deben haber transcurrido al menos **5 días** desde la presentación. Pueden presentarse alternativas en los **2 primeros días**.</mark> |
+| <mark>Si se aprueba</mark> | <mark>El Gobierno conserva la confianza.</mark> | <mark>El Gobierno dimite ante el Rey. El candidato queda investido y el Rey lo nombra presidente.</mark> |
+| <mark>Si se rechaza</mark> | <mark>El Gobierno dimite ante el Rey y se abre una investidura según el art. 99 CE.</mark> | <mark>El Gobierno permanece. Los firmantes quedan impedidos de presentar otra en el mismo período de sesiones.</mark> |
 
 ### 5.3. Disolución parlamentaria (art. 115 CE)
 
-El presidente del Gobierno puede proponer la disolución del Congreso, del Senado o de ambas Cámaras bajo su exclusiva responsabilidad y previa deliberación del Consejo de Ministros. El Rey la decreta, con refrendo del presidente del Gobierno, y el decreto fija la fecha de las elecciones.
+<mark>El presidente del Gobierno puede proponer la disolución del Congreso, del Senado o de ambas Cámaras bajo su exclusiva responsabilidad y previa deliberación del Consejo de Ministros. El Rey la decreta, con refrendo del presidente del Gobierno, y el decreto fija la fecha de las elecciones.</mark>
 
 La propuesta queda vedada mientras se tramita una moción de censura y al presidente del Gobierno en funciones. La nueva disolución exige que transcurra **un año** desde la anterior, salvo el supuesto del art. 99.5 CE. Durante los estados del art. 116 CE queda prohibida la disolución del Congreso.
 
@@ -304,26 +304,26 @@ La **disolución por falta de investidura** del art. 99.5 CE es obligatoria, afe
 
 | Régimen | Alarma | Excepción | Sitio |
 | --- | --- | --- | --- |
-| Declara | Gobierno por decreto acordado en Consejo de Ministros. | Gobierno por decreto acordado en Consejo de Ministros. | Congreso por **mayoría absoluta**, a propuesta exclusiva del Gobierno. |
-| Congreso | Recibe información inmediata del Gobierno y autoriza la prórroga. | Autoriza previamente la declaración y la prórroga. | Fija el territorio, la duración y las condiciones. |
-| Duración | Hasta **15 días** inicialmente. | Hasta **30 días**, prorrogables por otros **30**. | La que fije el Congreso. |
+| <mark>Declara</mark> | <mark>Gobierno por decreto acordado en Consejo de Ministros.</mark> | <mark>Gobierno por decreto acordado en Consejo de Ministros.</mark> | <mark>Congreso por **mayoría absoluta**, a propuesta exclusiva del Gobierno.</mark> |
+| <mark>Congreso</mark> | <mark>Recibe información inmediata del Gobierno y autoriza la prórroga.</mark> | <mark>Autoriza previamente la declaración y la prórroga.</mark> | <mark>Fija el territorio, la duración y las condiciones.</mark> |
+| <mark>Duración</mark> | <mark>Hasta **15 días** inicialmente.</mark> | <mark>Hasta **30 días**, prorrogables por otros **30**.</mark> | <mark>La que fije el Congreso.</mark> |
 
-Las Cámaras quedan convocadas automáticamente si están fuera del período de sesiones. Si el Congreso está disuelto o ha expirado su mandato, sus competencias corresponden a su Diputación Permanente. Continúan el funcionamiento de los poderes constitucionales y la responsabilidad del Gobierno y de sus agentes.
+<mark>Las Cámaras quedan convocadas automáticamente si están fuera del período de sesiones. Si el Congreso está disuelto o ha expirado su mandato, sus competencias corresponden a su Diputación Permanente. Continúan el funcionamiento de los poderes constitucionales y la responsabilidad del Gobierno y de sus agentes.</mark>
 
 ### 5.5. Otras decisiones con intervención de las Cámaras
 
 | Materia | Iniciativa o actuación del Gobierno | Intervención parlamentaria |
 | --- | --- | --- |
-| Presupuestos Generales del Estado (art. 134 CE) | Presenta el proyecto al Congreso al menos **3 meses** antes de expirar los anteriores. | Las Cortes examinan, enmiendan y aprueban. Las iniciativas que aumenten créditos o reduzcan ingresos exigen conformidad del Gobierno. |
+| <mark>Presupuestos Generales del Estado (art. 134 CE)</mark> | <mark>Presenta el proyecto al Congreso al menos **3 meses** antes de expirar los anteriores.</mark> | <mark>Las Cortes examinan, enmiendan y aprueban. Las iniciativas que aumenten créditos o reduzcan ingresos exigen conformidad del Gobierno.</mark> |
 | Legislación delegada (arts. 82–85 CE) | Aprueba el real decreto legislativo dentro de la delegación recibida. | Las Cortes otorgan la delegación y pueden prever controles adicionales. |
 | Decretos-leyes (art. 86 CE) | El Consejo de Ministros aprueba el real decreto-ley. | El Congreso convalida o deroga en **30 días desde su promulgación**. Dentro de ese plazo, las Cortes pueden tramitarlo como proyecto de ley por urgencia. |
-| Referéndum consultivo (art. 92 CE y art. 6 LO 2/1980) | El presidente propone al Rey la convocatoria. | El Congreso autoriza previamente por **mayoría absoluta**. |
+| <mark>Referéndum consultivo (art. 92 CE y art. 6 LO 2/1980)</mark> | <mark>El presidente propone al Rey la convocatoria.</mark> | <mark>El Congreso autoriza previamente por **mayoría absoluta**.</mark> |
 | Tratados internacionales (arts. 93–96 CE) | El Consejo de Ministros acuerda la negociación, firma y, en su caso, aplicación provisional. | **Ley orgánica** si atribuyen a una organización internacional el ejercicio de competencias constitucionales. Autorización previa de las Cortes en los supuestos del art. 94.1 e información inmediata en los demás. |
 | Medidas ante una comunidad autónoma (art. 155 CE) | El Gobierno formula el requerimiento previo y, si se desatiende, solicita autorización para las medidas necesarias. | La [autorización corresponde al Senado](tema-02.md#3-el-senado). |
 
 ### 5.6. Responsabilidad penal (art. 102 CE)
 
-Las causas penales contra el presidente y los demás miembros del Gobierno corresponden a la **Sala de lo Penal del Tribunal Supremo**. Si la acusación es por traición o delito contra la seguridad del Estado cometido en el ejercicio de sus funciones, se exige iniciativa de **1/4 de los diputados** (88) y aprobación por **mayoría absoluta** (176). La prerrogativa real de gracia queda excluida en los supuestos del art. 102 CE.
+<mark>Las causas penales contra el presidente y los demás miembros del Gobierno corresponden a la **Sala de lo Penal del Tribunal Supremo**. Si la acusación es por traición o delito contra la seguridad del Estado cometido en el ejercicio de sus funciones, se exige iniciativa de **1/4 de los diputados** (88) y aprobación por **mayoría absoluta** (176). La prerrogativa real de gracia queda excluida en los supuestos del art. 102 CE.</mark>
 
 ## Fuentes normativas y oficiales
 

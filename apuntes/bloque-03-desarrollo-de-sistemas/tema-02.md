@@ -6,7 +6,7 @@
 
 ### 1.1. Algoritmo, programa y lenguaje
 
-Un <u>algoritmo</u> es una secuencia finita de instrucciones precisas que permite resolver un problema para unas entradas admisibles. Un programa es la expresión de uno o varios algoritmos en un lenguaje de programación, junto con los datos y los mecanismos necesarios para ejecutarlos. El lenguaje establece las reglas de escritura (sintaxis) y el significado de las construcciones (semántica).
+<mark>Un <u>algoritmo</u> es una secuencia finita de instrucciones precisas que permite resolver un problema para unas entradas admisibles.</mark> Un programa es la expresión de uno o varios algoritmos en un lenguaje de programación, junto con los datos y los mecanismos necesarios para ejecutarlos. El lenguaje establece las reglas de escritura (sintaxis) y el significado de las construcciones (semántica).
 
 La <u>forma de Backus-Naur</u> (BNF, Backus-Naur Form) expresa la sintaxis mediante reglas de una gramática. EBNF (Extended Backus-Naur Form) amplía esa notación con recursos para expresar, entre otros, elementos opcionales y repetidos.
 
@@ -24,7 +24,7 @@ La corrección exige que el algoritmo produzca el resultado previsto para todas 
 
 ### 1.2. Clasificación de los lenguajes
 
-Los lenguajes se distinguen por el nivel de abstracción, el paradigma y el mecanismo de ejecución.
+<mark>Los lenguajes se distinguen por el nivel de abstracción, el paradigma y el mecanismo de ejecución.</mark>
 
 | Clasificación | Características |
 | --- | --- |
@@ -36,13 +36,13 @@ Los lenguajes también pueden clasificarse por su paradigma de programación. Un
 
 | Paradigma | Idea principal |
 | --- | --- |
-| Imperativo | Describe instrucciones que modifican el estado del programa. |
-| Procedimental o estructurado | Organiza las instrucciones en bloques, procedimientos y estructuras de control. |
-| Orientado a objetos | Organiza comportamiento y estado mediante objetos y clases. |
-| Funcional | Expresa cálculos mediante funciones y composición; favorece funciones puras e inmutabilidad. |
-| Orientado a aspectos (AOP, Aspect-Oriented Programming) | Modulariza responsabilidades transversales, como la auditoría o las transacciones, sin repetirlas en cada operación. |
-| Lógico | Expresa hechos y reglas para deducir respuestas. |
-| Declarativo | Especifica qué resultado se desea, sin prescribir necesariamente el procedimiento de ejecución. |
+| <mark>Imperativo</mark> | <mark>Describe instrucciones que modifican el estado del programa.</mark> |
+| <mark>Procedimental o estructurado</mark> | <mark>Organiza las instrucciones en bloques, procedimientos y estructuras de control.</mark> |
+| <mark>Orientado a objetos</mark> | <mark>Organiza comportamiento y estado mediante objetos y clases.</mark> |
+| <mark>Funcional</mark> | <mark>Expresa cálculos mediante funciones y composición; favorece funciones puras e inmutabilidad.</mark> |
+| <mark>Orientado a aspectos (AOP, Aspect-Oriented Programming)</mark> | <mark>Modulariza responsabilidades transversales, como la auditoría o las transacciones, sin repetirlas en cada operación.</mark> |
+| <mark>Lógico</mark> | <mark>Expresa hechos y reglas para deducir respuestas.</mark> |
+| <mark>Declarativo</mark> | <mark>Especifica qué resultado se desea, sin prescribir necesariamente el procedimiento de ejecución.</mark> |
 
 Por ejemplo, Spring AOP permite aplicar una misma política de auditoría a operaciones de varias clases sin que cada método implemente el registro por separado.
 
@@ -51,16 +51,16 @@ Las clasificaciones se solapan. Un mismo lenguaje puede admitir varios paradigma
 | Lenguaje | Característica principal |
 | --- | --- |
 | Fortran | Cálculo científico y numérico. |
-| COBOL | Procesamiento de datos empresariales. |
+| <mark>COBOL</mark> | <mark>Procesamiento de datos empresariales.</mark> |
 | C | Programación procedimental y acceso a bajo nivel. |
 | C++ | Multiparadigma; POO y programación genérica mediante `template`. |
-| Simula | Pionero de las clases y objetos en simulación. |
+| <mark>Simula</mark> | <mark>Pionero de las clases y objetos en simulación.</mark> |
 | Smalltalk, Eiffel, Ada 95 | Orientación a objetos. |
 | Java, C# | Multiparadigma; tipado estático y ejecución en entornos gestionados. |
 | Python | Multiparadigma, tipado dinámico y bloques mediante sangría. |
-| Haskell | Funcional puro; evaluación perezosa. |
-| Prolog | Lógico: hechos, reglas y consultas. |
-| Vala | Sistema de objetos basado en GObject. |
+| <mark>Haskell</mark> | <mark>Funcional puro; evaluación perezosa.</mark> |
+| <mark>Prolog</mark> | <mark>Lógico: hechos, reglas y consultas.</mark> |
+| <mark>Vala</mark> | <mark>Sistema de objetos basado en GObject.</mark> |
 | Scratch | Programación visual mediante bloques. |
 | Visual Basic 6.0 | Clases y encapsulación, sin herencia de implementación como VB.NET. |
 
@@ -68,18 +68,18 @@ Las clasificaciones se solapan. Un mismo lenguaje puede admitir varios paradigma
 
 | Mecanismo | Función |
 | --- | --- |
-| Compilador | Traduce código fuente a otra representación, como código máquina o código intermedio. |
-| Intérprete | Ejecuta instrucciones del programa mediante un entorno que las analiza o evalúa. |
-| Ensamblador | Traduce instrucciones simbólicas de bajo nivel. |
-| Enlazador | Combina módulos y resuelve referencias, cuando el modelo de ejecución lo requiere. |
-| Cargador | Prepara un programa para su ejecución en memoria. |
-| Compilación justo a tiempo (JIT) | Traduce código durante la ejecución para aprovechar información disponible en ese momento. |
+| <mark>Compilador</mark> | <mark>Traduce código fuente a otra representación, como código máquina o código intermedio.</mark> |
+| <mark>Intérprete</mark> | <mark>Ejecuta instrucciones del programa mediante un entorno que las analiza o evalúa.</mark> |
+| <mark>Ensamblador</mark> | <mark>Traduce instrucciones simbólicas de bajo nivel.</mark> |
+| <mark>Enlazador</mark> | <mark>Combina módulos y resuelve referencias, cuando el modelo de ejecución lo requiere.</mark> |
+| <mark>Cargador</mark> | <mark>Prepara un programa para su ejecución en memoria.</mark> |
+| <mark>Compilación justo a tiempo (JIT)</mark> | <mark>Traduce código durante la ejecución para aprovechar información disponible en ese momento.</mark> |
 
-No existe una división absoluta entre lenguajes compilados e interpretados: estas características dependen de la implementación. Una máquina virtual puede ejecutar código intermedio mediante interpretación y compilación JIT.
+<mark>No existe una división absoluta entre lenguajes compilados e interpretados: estas características dependen de la implementación. Una máquina virtual puede ejecutar código intermedio mediante interpretación y compilación JIT.</mark>
 
 ### 1.4. Representación de algoritmos
 
-El <u>pseudocódigo</u> describe algoritmos con construcciones estructuradas independientes de un lenguaje ejecutable. Un diagrama de flujo expresa gráficamente el orden de ejecución y las decisiones. A diferencia de un diagrama de flujo de datos (DFD), el diagrama de flujo de un algoritmo indica qué instrucción se realiza a continuación.
+<mark>El <u>pseudocódigo</u> describe algoritmos con construcciones estructuradas independientes de un lenguaje ejecutable. Un diagrama de flujo expresa gráficamente el orden de ejecución y las decisiones. A diferencia de un diagrama de flujo de datos (DFD), el diagrama de flujo de un algoritmo indica qué instrucción se realiza a continuación.</mark>
 
 | Símbolo del diagrama | Significado |
 | --- | --- |
@@ -142,20 +142,20 @@ Notación de pseudocódigo:
 | Elemento | Convención |
 | --- | --- |
 | Asignación | `x ← expresión`. |
-| Igualdad y desigualdad | `=`, `≠`. |
+| <mark>Igualdad y desigualdad</mark> | <mark>`=`, `≠`.</mark> |
 | Comparaciones | `<`, `≤`, `>`, `≥`. |
 | Operadores lógicos | `NO`, `Y`, `O`. |
 | División real, entera y resto | `/`, `DIV`, `MOD`. |
 | Límites de PARA | Ambos extremos incluidos; paso predeterminado +1. |
-| Vectores | Índices desde 0 hasta longitud menos 1. |
+| <mark>Vectores</mark> | <mark>Índices desde 0 hasta longitud menos 1.</mark> |
 | Bloques | Cuatro espacios de sangría y marcador explícito de fin. |
-| Resultado de función | `DEVOLVER` finaliza la función y entrega un valor. |
+| <mark>Resultado de función</mark> | <mark>`DEVOLVER` finaliza la función y entrega un valor.</mark> |
 
 Las variables se inicializan antes de leerlas. DIV y MOD se aplican a enteros no negativos salvo indicación contraria. longitud y capacidad distinguen elementos utilizados y posiciones reservadas. NULO indica ausencia de referencia; REF vincula el parámetro con la variable del llamador (apartado 6.3); ERROR interrumpe el subprograma sin retorno ordinario.
 
 ### 1.5. Complejidad temporal y espacial
 
-La <u>complejidad temporal</u> describe cómo crece el trabajo cuando aumenta el número de entradas, representado por n. La <u>complejidad espacial</u> describe cómo crece la memoria; la auxiliar cuenta solo la memoria adicional, incluida la pila de llamadas de una función recursiva. No expresan segundos ni bytes concretos.
+La <u>complejidad temporal</u> describe cómo crece el trabajo cuando aumenta el número de entradas, representado por n. <mark>La <u>complejidad espacial</u> describe cómo crece la memoria; la auxiliar cuenta solo la memoria adicional, incluida la pila de llamadas de una función recursiva. No expresan segundos ni bytes concretos.</mark>
 
 | Crecimiento | Ejemplo |
 | --- | --- |
@@ -165,22 +165,22 @@ La <u>complejidad temporal</u> describe cómo crece el trabajo cuando aumenta el
 | O(n log n) | Dividir los datos en mitades y recorrerlos en cada nivel al mezclarlos. |
 | Cuadrático, O(n²) | Comparar todos los elementos de un vector con todos los de otro del mismo tamaño. |
 
-Si recorres n elementos dos veces seguidas, haces dos recorridos de n pasos: el crecimiento sigue siendo lineal. Si dentro de cada uno de los n pasos haces otro recorrido de n pasos, el crecimiento es cuadrático. Se supone que cada paso básico cuesta lo mismo.
+<mark>Si recorres n elementos dos veces seguidas, haces dos recorridos de n pasos: el crecimiento sigue siendo lineal. Si dentro de cada uno de los n pasos haces otro recorrido de n pasos, el crecimiento es cuadrático. Se supone que cada paso básico cuesta lo mismo.</mark>
 
-**O** indica hasta qué orden puede crecer el coste, **Ω** indica el límite inferior y **Θ** indica que ambos coinciden. Por ejemplo, dos recorridos consecutivos de n pasos tienen coste Θ(n); dos recorridos de n pasos anidados, Θ(n²). El peor caso es la entrada que exige más trabajo para un mismo tamaño; no es sinónimo de O. El coste amortizado se obtiene repartiendo el trabajo total entre una secuencia de operaciones; por ejemplo, muchas inserciones en un vector dinámico son rápidas aunque alguna obligue a copiar todos sus datos.
+**O** indica hasta qué orden puede crecer el coste, **Ω** indica el límite inferior y **Θ** indica que ambos coinciden. <mark>Por ejemplo, dos recorridos consecutivos de n pasos tienen coste Θ(n); dos recorridos de n pasos anidados, Θ(n²).</mark> El peor caso es la entrada que exige más trabajo para un mismo tamaño; no es sinónimo de O. El coste amortizado se obtiene repartiendo el trabajo total entre una secuencia de operaciones; por ejemplo, muchas inserciones en un vector dinámico son rápidas aunque alguna obligue a copiar todos sus datos.
 
 ## 2. Representación de los datos
 
 ### 2.1. Variables, constantes y expresiones
 
-Una <u>variable</u> es una ubicación lógica identificada por un nombre que mantiene un valor durante la ejecución. Su tipo determina el conjunto de valores y las operaciones admitidas. Una constante es un valor o identificador cuyo valor no cambia según las reglas de su declaración.
+<mark>Una <u>variable</u> es una ubicación lógica identificada por un nombre que mantiene un valor durante la ejecución. Su tipo determina el conjunto de valores y las operaciones admitidas. Una constante es un valor o identificador cuyo valor no cambia según las reglas de su declaración.</mark>
 
 | Concepto | Ejemplo | Significado |
 | --- | --- | --- |
 | Identificador | `total` | Nombre de un elemento del programa. |
 | Literal | `25`, `"Madrid"` | Valor escrito directamente. |
 | Declaración | `ENTERO cantidad` | Establece un identificador y su tipo. |
-| Inicialización | `cantidad ← 0` | Proporciona su primer valor. |
+| <mark>Inicialización</mark> | <mark>`cantidad ← 0`</mark> | <mark>Proporciona su primer valor.</mark> |
 | Asignación | `cantidad ← cantidad + 1` | Evalúa la expresión y sustituye el valor anterior. |
 | Constante | `CONSTANTE MAXIMO ← 100` | Valor que no se reasigna. |
 
@@ -192,7 +192,7 @@ La expresión cantidad + 1 utiliza el valor actual de cantidad y produce otro va
 | --- | --- | --- |
 | Entero | Números sin parte fraccionaria. | 12, −3. |
 | Real o coma flotante | Aproximaciones de números reales. | 3,5. |
-| Decimal de precisión fija | Representación decimal con precisión y escala definidas. | Importes monetarios. |
+| <mark>Decimal de precisión fija</mark> | <mark>Representación decimal con precisión y escala definidas.</mark> | <mark>Importes monetarios.</mark> |
 | Booleano o lógico | Verdadero y falso. | Resultado de una comparación. |
 | Carácter | Unidad textual según el lenguaje y la codificación. | A. |
 | Cadena | Secuencia de elementos textuales. | Madrid. |
@@ -200,39 +200,39 @@ La expresión cantidad + 1 utiliza el valor actual de cantidad y produce otro va
 | Vector | Colección indexada de elementos del mismo tipo. | Diez calificaciones. |
 | Registro | Agrupación de campos con nombre, posiblemente de tipos diferentes. | Expediente con código, fecha y estado. |
 
-Los tamaños de tipos como entero o carácter dependen del lenguaje y la arquitectura. Un booleano representa dos valores lógicos, pero su ocupación física no tiene por qué ser un único bit.
+<mark>Los tamaños de tipos como entero o carácter dependen del lenguaje y la arquitectura. Un booleano representa dos valores lógicos, pero su ocupación física no tiene por qué ser un único bit.</mark>
 
 | Lenguaje | Tipos y declaraciones |
 | --- | --- |
-| Java SE 17 | byte (8), short (16), int (32), long (64 bits), todos con signo; char (16 bits sin signo, unidad UTF-16); boolean; float (32), double (64). |
-| Java | Integer es la clase envoltorio de int; String es un tipo de referencia; final impide reasignar una variable inicializada, no hace inmutable el objeto referenciado. |
+| <mark>Java SE 17</mark> | <mark>byte (8), short (16), int (32), long (64 bits), todos con signo; char (16 bits sin signo, unidad UTF-16); boolean; float (32), double (64).</mark> |
+| <mark>Java</mark> | <mark>Integer es la clase envoltorio de int; String es un tipo de referencia; final impide reasignar una variable inicializada, no hace inmutable el objeto referenciado.</mark> |
 | C11 | `_Bool` es el tipo lógico; `enum` declara enumeraciones; `typedef` crea un alias de tipo. `<stdint.h>` proporciona tipos de ancho exacto cuando están disponibles, como `int32_t` con signo y `uint32_t` sin signo. |
-| C# | long = System.Int64; decimal = System.Decimal (aritmética decimal de precisión finita). |
-| Python | int de precisión arbitraria limitada por memoria; float, bool, str, bytes (inmutable), bytearray (mutable), tuple (inmutable), list, dict, set, frozenset (conjunto inmutable). |
+| <mark>C#</mark> | <mark>long = System.Int64; decimal = System.Decimal (aritmética decimal de precisión finita).</mark> |
+| <mark>Python</mark> | <mark>int de precisión arbitraria limitada por memoria; float, bool, str, bytes (inmutable), bytearray (mutable), tuple (inmutable), list, dict, set, frozenset (conjunto inmutable).</mark> |
 
 En Python, `{fila["id"] for fila in filas}` recoge valores distintos. Con corchetes, la misma comprensión produce una lista. La forma `(fila["id"] for fila in filas)` devuelve un generador.
 
 ### 2.3. Representación binaria de enteros
 
-El ancho y la interpretación determinan el rango de un entero. En ocho bits, `11111111` vale 255 sin signo y −1 en complemento a dos.
+<mark>El ancho y la interpretación determinan el rango de un entero. En ocho bits, `11111111` vale 255 sin signo y −1 en complemento a dos.</mark>
 
 El <u>desbordamiento</u> se produce cuando el resultado matemático queda fuera del rango del tipo: 127 + 1 no cabe en un entero de ocho bits con signo. El efecto depende del lenguaje y la operación: puede haber un resultado modular, una excepción o comportamiento indefinido. No se puede deducir únicamente del ancho.
 
 ### 2.4. Representación de reales y texto
 
-En [coma flotante](../bloque-02-tecnologia-basica/tema-01.md#25-representación-de-números-reales), la precisión es finita. Como 0,1 no tiene representación binaria exacta, comparar resultados de operaciones aproximadas puede requerir una tolerancia adecuada al problema. Cuando se necesita exactitud decimal, se utiliza un tipo decimal (por ejemplo, `BigDecimal` en Java o `decimal.Decimal` en Python) o se trabaja en unidades enteras mínimas, como céntimos.
+<mark>En [coma flotante](../bloque-02-tecnologia-basica/tema-01.md#25-representación-de-números-reales), la precisión es finita. Como 0,1 no tiene representación binaria exacta, comparar resultados de operaciones aproximadas puede requerir una tolerancia adecuada al problema.</mark> Cuando se necesita exactitud decimal, se utiliza un tipo decimal (por ejemplo, `BigDecimal` en Java o `decimal.Decimal` en Python) o se trabaja en unidades enteras mínimas, como céntimos.
 
-En Java, `new BigDecimal("0.1")` representa exactamente una décima. `new BigDecimal(0.1)` recibe un `double` ya aproximado y convierte a decimal ese valor binario. En cálculos con importes recibidos como texto, conviene construir el decimal directamente a partir del texto.
+<mark>En Java, `new BigDecimal("0.1")` representa exactamente una décima. `new BigDecimal(0.1)` recibe un `double` ya aproximado y convierte a decimal ese valor binario. En cálculos con importes recibidos como texto, conviene construir el decimal directamente a partir del texto.</mark>
 
 La longitud de una cadena depende de si se cuentan bytes, unidades de código, puntos de código o caracteres visibles. [Codificación de caracteres](../bloque-02-tecnologia-basica/tema-01.md#27-codificación-de-caracteres) explica esas diferencias. En Java, los índices de `String.substring(inicio, fin)` cuentan unidades de código UTF-16 y el final es excluyente; en C, una cadena termina con el carácter nulo `\0`.
 
 ### 2.5. Tipado, conversiones y referencias
 
-El tipado estático comprueba tipos antes de ejecutar el programa, mientras que el dinámico los comprueba durante la ejecución. La inferencia de tipos deduce el tipo a partir del contexto; no equivale a tipado dinámico.
+<mark>El tipado estático comprueba tipos antes de ejecutar el programa, mientras que el dinámico los comprueba durante la ejecución. La inferencia de tipos deduce el tipo a partir del contexto; no equivale a tipado dinámico.</mark>
 
 Una conversión implícita se realiza según las reglas del lenguaje sin indicación explícita del programador. Una conversión explícita se solicita mediante una operación de conversión. Convertir de real a entero puede descartar parte fraccionaria; convertir un entero grande a coma flotante puede perder precisión. Los límites y las reglas de redondeo dependen del tipo y la conversión.
 
-Los valores pueden almacenarse directamente o accederse mediante referencias. Una referencia identifica un objeto o una ubicación lógica. Un puntero representa una dirección o referencia manipulable según las reglas del lenguaje. Dos variables pueden referirse al mismo objeto; en ese caso, modificar el objeto mediante una referencia puede observarse mediante la otra.
+Los valores pueden almacenarse directamente o accederse mediante referencias. Una referencia identifica un objeto o una ubicación lógica. <mark>Un puntero representa una dirección o referencia manipulable según las reglas del lenguaje. Dos variables pueden referirse al mismo objeto; en ese caso, modificar el objeto mediante una referencia puede observarse mediante la otra.</mark>
 
 Conversión de texto a número: Java `Integer.parseInt("42")` devuelve int y lanza NumberFormatException ante texto no válido o fuera de rango; Python `int("42")` devuelve un entero y lanza ValueError ante texto no numérico. C11 `strtol(texto, &fin, base)`, en `<stdlib.h>`, convierte a long y permite comprobar dónde termina la conversión y los errores de rango.
 
@@ -242,7 +242,7 @@ Conversión de texto a número: Java `Integer.parseInt("42")` devuelve int y lan
 
 | Operación | Pseudocódigo | Ejemplo |
 | --- | --- | --- |
-| Suma | `+` | 7 + 3 = 10 |
+| <mark>Suma</mark> | <mark>`+`</mark> | <mark>7 + 3 = 10</mark> |
 | Resta | `-` | 7 − 3 = 4 |
 | Multiplicación | `*` | 7 * 3 = 21 |
 | División real | `/` | 7 / 2 = 3,5 |
@@ -251,7 +251,7 @@ Conversión de texto a número: Java `Integer.parseInt("42")` devuelve int y lan
 | Negación aritmética | `-x` | −(−3) = 3 |
 | Asignación | `←` | x ← x + 1 |
 
-Con enteros no negativos, `7 DIV 2` da 3: caben tres grupos de dos. `7 MOD 2` da 1: es lo que sobra y siempre es menor que el divisor. No se puede dividir entre cero. Con negativos, el cociente y el resto dependen del lenguaje.
+<mark>Con enteros no negativos, `7 DIV 2` da 3: caben tres grupos de dos. `7 MOD 2` da 1: es lo que sobra y siempre es menor que el divisor. No se puede dividir entre cero. Con negativos, el cociente y el resto dependen del lenguaje.</mark>
 
 En C11, el cociente entero trunca hacia cero y el resto de un dividendo negativo puede ser negativo. La condición `n % 2 != 0` identifica un impar de cualquier signo.
 
@@ -281,7 +281,7 @@ Entrada: 3.725 segundos no negativos. El resultado es 1 hora, 2 minutos y 5 segu
 | `<`, `>` | Menor y mayor estrictos. |
 | `≤`, `≥` | Menor o igual y mayor o igual. |
 
-Los operadores relacionales producen resultados booleanos. Los operadores lógicos combinan o modifican valores booleanos.
+<mark>Los operadores relacionales producen resultados booleanos. Los operadores lógicos combinan o modifican valores booleanos.</mark>
 
 | P | Q | P Y Q | P O Q | P XOR Q |
 | --- | --- | --- | --- | --- |
@@ -301,7 +301,7 @@ Si se desea comprobar que un número está fuera del intervalo cerrado de 1 a 10
 
 ### 3.3. Precedencia, asociatividad y cortocircuito
 
-La precedencia determina qué operadores se agrupan antes que otros. La asociatividad resuelve agrupaciones de operadores de igual precedencia. En la convención de estos ejemplos se aplica el siguiente orden, de mayor a menor prioridad.
+<mark>La precedencia determina qué operadores se agrupan antes que otros. La asociatividad resuelve agrupaciones de operadores de igual precedencia. En la convención de estos ejemplos se aplica el siguiente orden, de mayor a menor prioridad.</mark>
 
 | Prioridad | Operaciones |
 | --- | --- |
@@ -325,13 +325,13 @@ La asignación se expresa como instrucción independiente. Las operaciones aritm
 | 10 − 3 − 2 | (10 − 3) − 2 | 5 |
 | NO (5 < 3 O 2 = 2) | NO verdadero | Falso |
 
-En `b != 0 && a / b > 2`, si `b` vale cero, la primera condición es falsa y no se ejecuta la división. Es la <u>evaluación en cortocircuito</u>: Y se detiene ante un primer operando falso; O, ante uno verdadero.
+<mark>En `b != 0 && a / b > 2`, si `b` vale cero, la primera condición es falsa y no se ejecuta la división. Es la <u>evaluación en cortocircuito</u>: Y se detiene ante un primer operando falso; O, ante uno verdadero.</mark>
 
 En Java y C#, `&&` y `||` cortocircuitan; `&` y `|` con operandos booleanos evalúan ambos. En Python, `and` y `or` cortocircuitan y devuelven uno de los operandos, no necesariamente un booleano.
 
 ### 3.4. Operadores sobre bits y otros operadores
 
-En C y C++, `++i` incrementa la variable y produce el valor nuevo; `i++` produce el valor anterior e incrementa la variable. Si `a = 10`, `b = ++a` deja ambos valores en 11; si `a = 10`, `b = a++` deja a en 11 y b en 10. No se deben combinar modificaciones no secuenciadas de una misma variable. El operador condicional `condicion ? expresion1 : expresion2` evalúa y devuelve la expresión correspondiente a la condición. C y C++ utilizan secuencias de escape como `\n` (salto de línea), `\t` (tabulación horizontal), `\v` (tabulación vertical), `\r` (retorno de carro) y `\\` (barra inversa).
+<mark>En C y C++, `++i` incrementa la variable y produce el valor nuevo; `i++` produce el valor anterior e incrementa la variable. Si `a = 10`, `b = ++a` deja ambos valores en 11; si `a = 10`, `b = a++` deja a en 11 y b en 10.</mark> No se deben combinar modificaciones no secuenciadas de una misma variable. El operador condicional `condicion ? expresion1 : expresion2` evalúa y devuelve la expresión correspondiente a la condición. C y C++ utilizan secuencias de escape como `\n` (salto de línea), `\t` (tabulación horizontal), `\v` (tabulación vertical), `\r` (retorno de carro) y `\\` (barra inversa).
 
 Los operadores a nivel de bit actúan sobre la representación binaria de enteros. No son equivalentes a operadores lógicos sobre condiciones.
 
@@ -352,23 +352,23 @@ Otros operadores: asignación compuesta, concatenación y acceso a miembros. Su 
 
 | Operador | Significado |
 | --- | --- |
-| Java `>>>` | Desplazamiento a la derecha con relleno de ceros; >> conserva el signo. |
-| C# `??` | Devuelve el operando izquierdo si no es null; si es null, evalúa el derecho. |
-| Python `//` | División redondeada hacia menos infinito: -7 // 3 = -3. Con un operando de tipo float, 7.0 // 3 = 2.0. |
-| Python `is` | Identidad de objetos; == comprueba igualdad. |
-| C11 `sizeof` | Tamaño del tipo u objeto en bytes de C (no necesariamente octetos). |
+| <mark>Java `>>>`</mark> | <mark>Desplazamiento a la derecha con relleno de ceros; >> conserva el signo.</mark> |
+| <mark>C# `??`</mark> | <mark>Devuelve el operando izquierdo si no es null; si es null, evalúa el derecho.</mark> |
+| <mark>Python `//`</mark> | <mark>División redondeada hacia menos infinito: -7 // 3 = -3. Con un operando de tipo float, 7.0 // 3 = 2.0.</mark> |
+| <mark>Python `is`</mark> | <mark>Identidad de objetos; == comprueba igualdad.</mark> |
+| <mark>C11 `sizeof`</mark> | <mark>Tamaño del tipo u objeto en bytes de C (no necesariamente octetos).</mark> |
 
 ## 4. Estructuras de control e instrucciones condicionales
 
 ### 4.1. Programación estructurada
 
-La programación estructurada organiza el flujo mediante tres construcciones fundamentales: secuencia, selección e iteración. Las estructuras pueden componerse y anidarse. El orden de las instrucciones, los datos y las condiciones determinan el estado del algoritmo.
+<mark>La programación estructurada organiza el flujo mediante tres construcciones fundamentales: secuencia, selección e iteración. Las estructuras pueden componerse y anidarse. El orden de las instrucciones, los datos y las condiciones determinan el estado del algoritmo.</mark>
 
 El teorema de Böhm y Jacopini permite expresar el flujo de un programa secuencial combinando esas construcciones y utilizando variables auxiliares cuando son necesarias.
 
 ### 4.2. Estructura secuencial
 
-Una secuencia ejecuta instrucciones en el orden indicado, salvo que una operación altere el flujo. El estado de cada variable después de una instrucción sirve de entrada a las siguientes.
+<mark>Una secuencia ejecuta instrucciones en el orden indicado, salvo que una operación altere el flujo. El estado de cada variable después de una instrucción sirve de entrada a las siguientes.</mark>
 
 ```text
 a ← 4
@@ -390,7 +390,7 @@ La variable auxiliar conserva el primer valor mientras se sobrescribe a. Si se e
 
 ### 4.3. Selección simple y doble
 
-Una selección simple ejecuta un bloque solamente cuando se cumple una condición. Una selección doble elige exactamente una de dos ramas.
+<mark>Una selección simple ejecuta un bloque solamente cuando se cumple una condición. Una selección doble elige exactamente una de dos ramas.</mark>
 
 ```text
 SI nota ≥ 5
@@ -449,7 +449,7 @@ Los ejemplos suponen una nota válida entre 0 y 10. Para una nota de 5 se ejecut
 
 ### 4.4. Selección múltiple y condiciones anidadas
 
-Una cadena de condiciones permite elegir entre varios casos. Las condiciones se evalúan en orden y solo se ejecuta la primera rama verdadera; la rama final SINO cubre los casos restantes.
+<mark>Una cadena de condiciones permite elegir entre varios casos. Las condiciones se evalúan en orden y solo se ejecuta la primera rama verdadera; la rama final SINO cubre los casos restantes.</mark>
 
 ```text
 SI nota < 0 O nota > 10
@@ -536,13 +536,13 @@ flowchart TD
 
 Dos instrucciones SI independientes pueden ejecutar ambas ramas si las dos condiciones son verdaderas. Una cadena SI–SINO SI ejecuta como máximo una. Esta diferencia importa cuando las condiciones se solapan.
 
-En Python, pass es una instrucción vacía; permite un bloque sin operaciones. continue pasa a la siguiente iteración y break termina el bucle actual.
+<mark>En Python, pass es una instrucción vacía; permite un bloque sin operaciones. continue pasa a la siguiente iteración y break termina el bucle actual.</mark>
 
 ## 5. Bucles e iteración
 
 ### 5.1. Fundamentos de los bucles
 
-Un <u>bucle</u> ejecuta repetidamente un bloque de instrucciones. Una ejecución de su cuerpo se denomina iteración. Para analizar un bucle se identifican el estado inicial, la condición de continuación, el cuerpo, la actualización y la condición de terminación.
+<mark>Un <u>bucle</u> ejecuta repetidamente un bloque de instrucciones. Una ejecución de su cuerpo se denomina iteración. Para analizar un bucle se identifican el estado inicial, la condición de continuación, el cuerpo, la actualización y la condición de terminación.</mark>
 
 | Componente | Función |
 | --- | --- |
@@ -550,13 +550,13 @@ Un <u>bucle</u> ejecuta repetidamente un bloque de instrucciones. Una ejecución
 | Condición | Decide si debe continuarse o finalizarse. |
 | Cuerpo | Operaciones que se repiten. |
 | Actualización | Modifica el estado para avanzar hacia la terminación. |
-| Invariante | Propiedad que se mantiene al inicio de cada iteración. |
+| <mark>Invariante</mark> | <mark>Propiedad que se mantiene al inicio de cada iteración.</mark> |
 
 Un contador suele aumentar o disminuir en una cantidad conocida. Un acumulador agrega resultados sucesivos, como una suma o un producto. Una variable de control puede ser un contador, un indicador booleano o un dato leído.
 
 ### 5.2. Bucle MIENTRAS: comprobación previa
 
-MIENTRAS evalúa la condición antes del cuerpo. Puede ejecutarse cero veces si la condición inicial es falsa.
+<mark>MIENTRAS evalúa la condición antes del cuerpo. Puede ejecutarse cero veces si la condición inicial es falsa.</mark>
 
 **Estructura del bucle MIENTRAS**
 
@@ -620,7 +620,7 @@ El resultado es 10. Hay cuatro iteraciones y cinco evaluaciones de la condición
 
 ### 5.3. Bucle REPETIR: comprobación posterior
 
-REPETIR ejecuta el cuerpo y después evalúa la condición de salida. Se ejecuta al menos una vez. En la convención REPETIR HASTA, una condición verdadera finaliza el bucle; no es una condición de continuación.
+<mark>REPETIR ejecuta el cuerpo y después evalúa la condición de salida. Se ejecuta al menos una vez. En la convención REPETIR HASTA, una condición verdadera finaliza el bucle; no es una condición de continuación.</mark>
 
 **Validación de una entrada**
 
@@ -679,7 +679,7 @@ En C y C++, el bucle do-while `do { ... } while (condicion);` evalúa la condici
 
 ### 5.4. Bucle PARA: recorrido controlado
 
-PARA permite recorrer un conjunto de valores definido por un inicio, un límite y un paso. Resulta apropiado cuando se conoce el rango de iteraciones.
+<mark>PARA permite recorrer un conjunto de valores definido por un inicio, un límite y un paso. Resulta apropiado cuando se conoce el rango de iteraciones.</mark>
 
 ```text
 producto ← 1
@@ -715,11 +715,11 @@ Para un paso positivo p y a ≤ b, el número de iteraciones es ⌊(b − a) / p
 | Estructura | Evaluación | Mínimo de iteraciones | Uso típico |
 | --- | --- | --- | --- |
 | MIENTRAS | Antes del cuerpo. | 0 | Repetición con duración dependiente de una condición. |
-| REPETIR HASTA | Después del cuerpo. | 1 | Lectura o validación que debe efectuarse al menos una vez. |
+| <mark>REPETIR HASTA</mark> | <mark>Después del cuerpo.</mark> | <mark>1</mark> | <mark>Lectura o validación que debe efectuarse al menos una vez.</mark> |
 | PARA | Control del rango. | 0 | Recorrer índices o un intervalo conocido. |
 | PARA CADA | Recorrido de elementos de una colección. | 0 | Procesar elementos sin manejar explícitamente los índices. |
 
-Un bucle PARA de paso positivo puede expresarse como un MIENTRAS con inicialización previa, condición y actualización. En la siguiente equivalencia n es un entero no negativo cuyo valor permanece constante.
+<mark>Un bucle PARA de paso positivo puede expresarse como un MIENTRAS con inicialización previa, condición y actualización. En la siguiente equivalencia n es un entero no negativo cuyo valor permanece constante.</mark>
 
 ```text
 PARA i DESDE 0 HASTA n - 1
@@ -739,7 +739,7 @@ Ambos muestran los valores de 0 a n − 1. Si n vale cero, no ejecutan el cuerpo
 
 ### 5.6. Contadores, acumuladores, centinelas y banderas
 
-Un <u>centinela</u> es un valor especial que señala el final de una entrada. Una bandera es una variable lógica que indica que se ha alcanzado una condición. El centinela no debe pertenecer al conjunto de datos válidos que se quiere procesar.
+<mark>Un <u>centinela</u> es un valor especial que señala el final de una entrada. Una bandera es una variable lógica que indica que se ha alcanzado una condición. El centinela no debe pertenecer al conjunto de datos válidos que se quiere procesar.</mark>
 
 **Media de notas hasta introducir −1**
 
@@ -764,15 +764,15 @@ FIN SI
 | Dato leído | ¿Se procesa? | suma | cantidad |
 | --- | --- | --- | --- |
 | 8 | Sí | 8 | 1 |
-| 12 | No, fuera de rango | 8 | 1 |
+| <mark>12</mark> | <mark>No, fuera de rango</mark> | <mark>8</mark> | <mark>1</mark> |
 | 6 | Sí | 14 | 2 |
-| −1 | No, centinela | 14 | 2 |
+| <mark>−1</mark> | <mark>No, centinela</mark> | <mark>14</mark> | <mark>2</mark> |
 
 Resultado: 7. La lectura se efectúa antes de la primera comprobación y al final de cada iteración. Si el primer dato es el centinela, el contador permanece a cero y no se realiza una división inválida.
 
 ### 5.7. Bucles anidados
 
-Un bucle interior completa sus iteraciones para cada iteración del exterior, salvo que exista una salida anticipada.
+<mark>Un bucle interior completa sus iteraciones para cada iteración del exterior, salvo que exista una salida anticipada.</mark>
 
 ```text
 PARA fila DESDE 0 HASTA 1
@@ -840,11 +840,11 @@ PARA i DESDE 1 HASTA 4
 FIN PARA
 ```
 
-El cuerpo interior se ejecuta 1 + 2 + 3 + 4 = 10 veces, no 16. Para n ≥ 0, la suma es n(n + 1)/2.
+<mark>El cuerpo interior se ejecuta 1 + 2 + 3 + 4 = 10 veces, no 16. Para n ≥ 0, la suma es n(n + 1)/2.</mark>
 
 ### 5.8. Salidas anticipadas y errores frecuentes
 
-Algunos lenguajes permiten terminar el bucle más cercano mediante una instrucción equivalente a ROMPER (break), o saltar a la siguiente iteración mediante CONTINUAR (continue). Una instrucción DEVOLVER termina toda la función, no solo el bucle donde aparece.
+<mark>Algunos lenguajes permiten terminar el bucle más cercano mediante una instrucción equivalente a ROMPER (break), o saltar a la siguiente iteración mediante CONTINUAR (continue). Una instrucción DEVOLVER termina toda la función, no solo el bucle donde aparece.</mark>
 
 | Error | Consecuencia | Corrección |
 | --- | --- | --- |
@@ -870,7 +870,7 @@ El valor de i permanece en cero, por lo que la condición no cambia. La correcci
 
 ### 6.1. Modularidad y subprogramas
 
-Un <u>subprograma</u> es un bloque con nombre que realiza una tarea y puede invocarse desde otras partes del programa. La modularidad separa responsabilidades, facilita reutilizar operaciones y permite probarlas de forma independiente.
+<mark>Un <u>subprograma</u> es un bloque con nombre que realiza una tarea y puede invocarse desde otras partes del programa. La modularidad separa responsabilidades, facilita reutilizar operaciones y permite probarlas de forma independiente.</mark>
 
 En el modelo de pseudocódigo utilizado, un procedimiento realiza una acción y no entrega un valor mediante DEVOLVER; una función entrega un resultado. En lenguajes reales, la diferencia puede expresarse mediante el tipo de retorno o mediante convenciones propias.
 
@@ -900,7 +900,7 @@ ALGORITMO principal
 FIN ALGORITMO
 ```
 
-La llamada al procedimiento muestra Hola Ana. La función devuelve 25 y la asignación guarda ese valor en resultado. Una función puede utilizarse en una expresión, por ejemplo cuadrado(3) + cuadrado(4), cuyo resultado es 25.
+<mark>La llamada al procedimiento muestra Hola Ana. La función devuelve 25 y la asignación guarda ese valor en resultado. Una función puede utilizarse en una expresión, por ejemplo cuadrado(3) + cuadrado(4), cuyo resultado es 25.</mark>
 
 Una función pura produce el mismo resultado para iguales argumentos y no modifica el estado externo observable. Las funciones pueden también tener efectos secundarios; estos deben formar parte de su contrato.
 
@@ -910,7 +910,7 @@ En Python 3.12, `asyncio.wait_for(operacion, timeout)` solicita cancelar la oper
 
 ### 6.3. Parámetros por valor y por referencia
 
-El <u>argumento</u> es lo que aparece en la llamada; el <u>parámetro</u> es el nombre que recibe dentro del subprograma. En `incrementar_valor(a)`, `a` es el argumento y `x`, el parámetro. Se pueden usar nombres distintos porque lo que importa es si `x` recibe una copia o queda vinculado a la variable `a`.
+<mark>El <u>argumento</u> es lo que aparece en la llamada; el <u>parámetro</u> es el nombre que recibe dentro del subprograma.</mark> En `incrementar_valor(a)`, `a` es el argumento y `x`, el parámetro. Se pueden usar nombres distintos porque lo que importa es si `x` recibe una copia o queda vinculado a la variable `a`.
 
 | Mecanismo | Efecto |
 | --- | --- |
@@ -945,29 +945,29 @@ ESCRIBIR a
 | Dentro de incrementar_ref | 6 | Referencia a a |
 | Después de retornar | 6 | No existe |
 
-La salida es 5 y 6. Pasar una referencia a un objeto por valor copia la referencia, no el objeto. Reasignar esa copia no cambia la variable original, pero modificar el objeto compartido sí puede afectar a lo observado por el llamador.
+<mark>La salida es 5 y 6. Pasar una referencia a un objeto por valor copia la referencia, no el objeto. Reasignar esa copia no cambia la variable original, pero modificar el objeto compartido sí puede afectar a lo observado por el llamador.</mark>
 
 ![Comparación del paso por valor y por referencia real: reasignar el parámetro cambia la variable original únicamente en el segundo caso.](../../recursos/imagenes/parametros-valor-referencia.svg)
 
 | Lenguaje | Paso y declaración |
 | --- | --- |
-| Java | Siempre por valor, también al copiar una referencia a un objeto. |
-| C | Por valor; un puntero permite modificar el objeto apuntado. |
-| C++ | Por valor o referencia mediante T&. |
-| C# | ref: lectura/escritura por referencia con argumento inicializado; out: salida obligatoriamente asignada por el método, sin inicialización previa; in: referencia de solo lectura; params: número variable de argumentos (array en C# 12). |
-| Python | Los parámetros reciben referencias a objetos; reasignar el parámetro no reasigna el nombre del llamador. |
+| <mark>Java</mark> | <mark>Siempre por valor, también al copiar una referencia a un objeto.</mark> |
+| <mark>C</mark> | <mark>Por valor; un puntero permite modificar el objeto apuntado.</mark> |
+| <mark>C++</mark> | <mark>Por valor o referencia mediante T&.</mark> |
+| <mark>C#</mark> | <mark>ref: lectura/escritura por referencia con argumento inicializado; out: salida obligatoriamente asignada por el método, sin inicialización previa; in: referencia de solo lectura; params: número variable de argumentos (array en C# 12).</mark> |
+| <mark>Python</mark> | <mark>Los parámetros reciben referencias a objetos; reasignar el parámetro no reasigna el nombre del llamador.</mark> |
 
 ### 6.4. Alcance, tiempo de vida y pila de llamadas
 
-El alcance determina dónde puede utilizarse un identificador. El tiempo de vida determina durante cuánto tiempo existe el valor o almacenamiento asociado.
+<mark>El alcance determina dónde puede utilizarse un identificador. El tiempo de vida determina durante cuánto tiempo existe el valor o almacenamiento asociado.</mark>
 
 | Concepto | Significado |
 | --- | --- |
-| Variable local | Declarada en un bloque o subprograma y accesible según las reglas de ese ámbito. |
-| Variable global | Declarada fuera de los subprogramas, con visibilidad definida por el lenguaje. |
-| Sombreado | Un identificador local oculta otro homónimo de un ámbito exterior. |
-| Marco de llamada | Información de una invocación: parámetros, variables locales y retorno, según la implementación. |
-| Pila de llamadas | Organiza los marcos activos mediante una disciplina último en entrar, primero en salir (LIFO). |
+| <mark>Variable local</mark> | <mark>Declarada en un bloque o subprograma y accesible según las reglas de ese ámbito.</mark> |
+| <mark>Variable global</mark> | <mark>Declarada fuera de los subprogramas, con visibilidad definida por el lenguaje.</mark> |
+| <mark>Sombreado</mark> | <mark>Un identificador local oculta otro homónimo de un ámbito exterior.</mark> |
+| <mark>Marco de llamada</mark> | <mark>Información de una invocación: parámetros, variables locales y retorno, según la implementación.</mark> |
+| <mark>Pila de llamadas</mark> | <mark>Organiza los marcos activos mediante una disciplina último en entrar, primero en salir (LIFO).</mark> |
 
 Una variable local puede existir de nuevo con otro valor en cada llamada. Las referencias a objetos de vida más larga pueden sobrevivir al marco que las creó; la duración de la memoria depende del mecanismo de gestión utilizado.
 
@@ -990,7 +990,7 @@ En C, static en una variable local conserva su almacenamiento durante toda la ej
 
 ### 6.5. Diseño de contratos y descomposición de problemas
 
-Un contrato establece entradas, precondiciones, salidas y efectos. Por ejemplo, una función que divide dos valores exige divisor distinto de cero; una función que obtiene el máximo de un vector exige que no esté vacío. La validación puede hacerse en el llamador o en el subprograma según la responsabilidad definida.
+<mark>Un contrato establece entradas, precondiciones, salidas y efectos. Por ejemplo, una función que divide dos valores exige divisor distinto de cero; una función que obtiene el máximo de un vector exige que no esté vacío.</mark> La validación puede hacerse en el llamador o en el subprograma según la responsabilidad definida.
 
 ```text
 FUNCIÓN es_par(numero)
@@ -1014,11 +1014,11 @@ Sintaxis de subprogramas: `return` finaliza una función en C, C++, Java, C# o P
 
 ### 7.1. Concepto y condiciones de terminación
 
-La <u>recursividad</u> permite que un subprograma se invoque a sí mismo directa o indirectamente para resolver un problema mediante casos de menor tamaño. Una definición recursiva contiene un caso base que se resuelve sin nuevas llamadas y un caso recursivo que avanza hacia el caso base.
+<mark>La <u>recursividad</u> permite que un subprograma se invoque a sí mismo directa o indirectamente para resolver un problema mediante casos de menor tamaño. Una definición recursiva contiene un caso base que se resuelve sin nuevas llamadas y un caso recursivo que avanza hacia el caso base.</mark>
 
 | Elemento | Función |
 | --- | --- |
-| Caso base | Finaliza una rama de llamadas. |
+| <mark>Caso base</mark> | <mark>Finaliza una rama de llamadas.</mark> |
 | Reducción | Transforma el problema en otro más pequeño según una medida. |
 | Llamada recursiva | Resuelve el subproblema. |
 | Combinación | Obtiene el resultado del problema original a partir del resultado parcial. |
@@ -1027,7 +1027,7 @@ La recursividad directa aparece cuando una función se llama a sí misma. En la 
 
 ### 7.2. Factorial: descenso y retorno
 
-Para un entero n no negativo, el factorial n! es el producto de los enteros de 1 a n; 0! = 1. La definición recursiva es n! = n × (n − 1)! cuando n > 0.
+<mark>Para un entero n no negativo, el factorial n! es el producto de los enteros de 1 a n; 0! = 1. La definición recursiva es n! = n × (n − 1)! cuando n > 0.</mark>
 
 ```text
 FUNCIÓN factorial(n)
@@ -1084,17 +1084,17 @@ factorial(4) llama sucesivamente a factorial(3), factorial(2), factorial(1) y fa
 
 | Marco que retorna | Operación | Resultado |
 | --- | --- | --- |
-| factorial(0) | Caso base | 1 |
-| factorial(1) | 1 × 1 | 1 |
-| factorial(2) | 2 × 1 | 2 |
-| factorial(3) | 3 × 2 | 6 |
-| factorial(4) | 4 × 6 | 24 |
+| <mark>factorial(0)</mark> | <mark>Caso base</mark> | <mark>1</mark> |
+| <mark>factorial(1)</mark> | <mark>1 × 1</mark> | <mark>1</mark> |
+| <mark>factorial(2)</mark> | <mark>2 × 1</mark> | <mark>2</mark> |
+| <mark>factorial(3)</mark> | <mark>3 × 2</mark> | <mark>6</mark> |
+| <mark>factorial(4)</mark> | <mark>4 × 6</mark> | <mark>24</mark> |
 
 Las llamadas anteriores permanecen pendientes hasta recibir el resultado de la siguiente. En la llamada más profunda existen cinco marcos activos de factorial, sin contar el llamador externo. El resultado se calcula al volver de cada llamada.
 
 ![Descenso y retorno de factorial de 3, con cuatro llamadas y caso base factorial de cero igual a uno.](../../recursos/imagenes/factorial-pila-llamadas.svg)
 
-Cada llamada recursiva mantiene sus parámetros, variables locales y punto de retorno en un marco de llamada de la pila. Si se acumulan demasiadas llamadas sin terminar, Java puede producir StackOverflowError y Python puede lanzar RecursionError al superar su límite de profundidad. Una condición de terminación correcta no garantiza por sí sola que la profundidad de recursión sea admisible.
+<mark>Cada llamada recursiva mantiene sus parámetros, variables locales y punto de retorno en un marco de llamada de la pila. Si se acumulan demasiadas llamadas sin terminar, Java puede producir StackOverflowError y Python puede lanzar RecursionError al superar su límite de profundidad.</mark> Una condición de terminación correcta no garantiza por sí sola que la profundidad de recursión sea admisible.
 
 ### 7.3. Comparación con la versión iterativa
 
@@ -1116,11 +1116,11 @@ FIN FUNCIÓN
 | Tiempo, con operaciones de coste constante | O(n). | O(n). |
 | Espacio auxiliar | O(n) por los marcos. | O(1). |
 
-La recursividad puede ser más natural para árboles o problemas de división y conquista. No garantiza mayor eficiencia. Una recursión muy profunda puede agotar la pila. La recursión de cola sitúa la llamada como última operación; algunas implementaciones pueden optimizarla, pero esa optimización no es universal.
+<mark>La recursividad puede ser más natural para árboles o problemas de división y conquista. No garantiza mayor eficiencia. Una recursión muy profunda puede agotar la pila. La recursión de cola sitúa la llamada como última operación; algunas implementaciones pueden optimizarla, pero esa optimización no es universal.</mark>
 
 ### 7.4. Fibonacci y recursividad múltiple
 
-La sucesión de Fibonacci se define mediante F(0) = 0, F(1) = 1 y F(n) = F(n − 1) + F(n − 2) para n ≥ 2.
+<mark>La sucesión de Fibonacci se define mediante F(0) = 0, F(1) = 1 y F(n) = F(n − 1) + F(n − 2) para n ≥ 2.</mark>
 
 ```text
 FUNCIÓN fibonacci(n)
@@ -1192,7 +1192,7 @@ FIN FUNCIÓN
 
 | i | anterior | actual |
 | --- | --- | --- |
-| Inicial | 0 | 1 |
+| <mark>Inicial</mark> | <mark>0</mark> | <mark>1</mark> |
 | 2 | 1 | 1 |
 | 3 | 1 | 2 |
 | 4 | 2 | 3 |
@@ -1201,7 +1201,7 @@ Resultado: F(4) = 3. Con aritmética de coste constante, el algoritmo iterativo 
 
 ### 7.5. Ejemplo de reducción: máximo común divisor
 
-El algoritmo de Euclides calcula el máximo común divisor (MCD) mediante MCD(a,b) = MCD(b,a MOD b) si b es distinto de cero; MCD(a,0) = a. Se supone a y b enteros no negativos, no ambos cero.
+<mark>El algoritmo de Euclides calcula el máximo común divisor (MCD) mediante MCD(a,b) = MCD(b,a MOD b) si b es distinto de cero; MCD(a,0) = a. Se supone a y b enteros no negativos, no ambos cero.</mark>
 
 ```text
 FUNCIÓN mcd(a, b)
@@ -1225,7 +1225,7 @@ La segunda componente disminuye estrictamente mientras es positiva. La función 
 
 ### 8.1. Concepto, índices y almacenamiento
 
-Un <u>vector</u> o array unidimensional es una colección indexada de elementos del mismo tipo. Un array tradicional tiene una longitud determinada y acceso directo a sus posiciones. Las colecciones dinámicas pueden cambiar de longitud mediante mecanismos adicionales.
+<mark>Un <u>vector</u> o array unidimensional es una colección indexada de elementos del mismo tipo. Un array tradicional tiene una longitud determinada y acceso directo a sus posiciones. Las colecciones dinámicas pueden cambiar de longitud mediante mecanismos adicionales.</mark>
 
 **Vector de cinco enteros**
 
@@ -1239,11 +1239,11 @@ En un array contiguo de elementos de tamaño fijo s, con base de dirección B e 
 
 | Lenguaje | Vectores y acceso |
 | --- | --- |
-| C | Array de longitud determinada; desreferenciar fuera de sus límites produce comportamiento indefinido. |
+| <mark>C</mark> | <mark>Array de longitud determinada; desreferenciar fuera de sus límites produce comportamiento indefinido.</mark> |
 | C++17 | `std::array` (`<array>`): tamaño fijo conocido en compilación; `std::vector` (`<vector>`): tamaño dinámico; `at()` comprueba límites y lanza `std::out_of_range`. |
-| Java | Arrays de longitud fija; length indica longitud. Índice negativo o ≥ length: ArrayIndexOutOfBoundsException. |
-| C# | Array.Length; índice fuera de límites: IndexOutOfRangeException. |
-| Python | `list`: secuencia mutable. `append` añade un elemento y `extend` añade los elementos del iterable. `enumerate` produce pares de índice y elemento. `zip` combina posiciones y, por defecto, se detiene al agotar el iterable más corto. |
+| <mark>Java</mark> | <mark>Arrays de longitud fija; length indica longitud. Índice negativo o ≥ length: ArrayIndexOutOfBoundsException.</mark> |
+| <mark>C#</mark> | <mark>Array.Length; índice fuera de límites: IndexOutOfRangeException.</mark> |
+| <mark>Python</mark> | <mark>`list`: secuencia mutable. `append` añade un elemento y `extend` añade los elementos del iterable. `enumerate` produce pares de índice y elemento. `zip` combina posiciones y, por defecto, se detiene al agotar el iterable más corto.</mark> |
 
 En Python, `b = a[:]` crea una copia superficial de la lista `a`. Reemplazar un elemento en una lista conserva la posición correspondiente de la otra.
 
@@ -1259,7 +1259,7 @@ FUNCIÓN suma_vector(v)
 FIN FUNCIÓN
 ```
 
-Para v = [8, 3, 11, 3, 6], el recorrido produce las sumas acumuladas 8, 11, 22, 25 y 31. La media es 31 / 5 = 6,2. El vector vacío tiene suma cero, pero no tiene media definida sin una convención adicional.
+<mark>Para v = [8, 3, 11, 3, 6], el recorrido produce las sumas acumuladas 8, 11, 22, 25 y 31. La media es 31 / 5 = 6,2. El vector vacío tiene suma cero, pero no tiene media definida sin una convención adicional.</mark>
 
 ```text
 FUNCIÓN maximo_vector(v)
@@ -1277,7 +1277,7 @@ Precondición: longitud(v) > 0. Inicializar mayor a v[0] funciona también cuand
 
 | i | Valor examinado | mayor después |
 | --- | --- | --- |
-| Inicial, 0 | 8 | 8 |
+| <mark>Inicial, 0</mark> | <mark>8</mark> | <mark>8</mark> |
 | 1 | 3 | 8 |
 | 2 | 11 | 11 |
 | 3 | 3 | 11 |
@@ -1287,11 +1287,11 @@ El resultado es 11. Para un vector de longitud n ≥ 1 se realizan n − 1 compa
 
 ### 8.3. Inserción y eliminación en arrays
 
-En un array de capacidad fija puede mantenerse una longitud lógica menor o igual que la capacidad. Insertar en una posición intermedia exige desplazar hacia la derecha los elementos posteriores, si existe espacio. Eliminar exige desplazar hacia la izquierda y reducir la longitud lógica.
+<mark>En un array de capacidad fija puede mantenerse una longitud lógica menor o igual que la capacidad. Insertar en una posición intermedia exige desplazar hacia la derecha los elementos posteriores, si existe espacio. Eliminar exige desplazar hacia la izquierda y reducir la longitud lógica.</mark>
 
 | Estado | Posición 0 | 1 | 2 | 3 | 4 | Longitud lógica |
 | --- | --- | --- | --- | --- | --- | --- |
-| Inicial | 4 | 7 | 9 | — | — | 3 |
+| <mark>Inicial</mark> | <mark>4</mark> | <mark>7</mark> | <mark>9</mark> | <mark>—</mark> | <mark>—</mark> | <mark>3</mark> |
 | Insertar 6 en 1 | 4 | 6 | 7 | 9 | — | 4 |
 | Eliminar posición 2 | 4 | 6 | 9 | — | — | 3 |
 
@@ -1311,7 +1311,7 @@ Precondiciones: 0 ≤ posicion ≤ n, n < capacidad(v), y las primeras n posicio
 
 ### 8.4. Matrices y arrays multidimensionales
 
-Una matriz de f filas y c columnas contiene f × c elementos. Se accede mediante dos índices, fila y columna. Para la siguiente matriz de dos filas y tres columnas, m[1,2] vale 9.
+<mark>Una matriz de f filas y c columnas contiene f × c elementos. Se accede mediante dos índices, fila y columna. Para la siguiente matriz de dos filas y tres columnas, m[1,2] vale 9.</mark>
 
 | Fila / columna | 0 | 1 | 2 |
 | --- | --- | --- | --- |
@@ -1334,9 +1334,9 @@ Para la matriz anterior, con base simbólica 1.000 y elementos de 4 bytes, m[1,2
 
 ### 8.5. Búsqueda secuencial
 
-La ordenación reorganiza los elementos según un criterio, sin perder ni añadir valores.
+<mark>La ordenación reorganiza los elementos según un criterio, sin perder ni añadir valores.</mark>
 
-La búsqueda secuencial examina posiciones hasta encontrar el objetivo o agotar el vector. No exige orden previo.
+<mark>La búsqueda secuencial examina posiciones hasta encontrar el objetivo o agotar el vector. No exige orden previo.</mark>
 
 ```text
 FUNCIÓN buscar(v, objetivo)
@@ -1353,7 +1353,7 @@ Para v = [8, 3, 11, 3, 6], buscar(v,3) devuelve 1, no 3: devuelve la primera pos
 
 ### 8.6. Búsqueda binaria
 
-En este ejemplo, la búsqueda binaria exige un vector ordenado de forma ascendente. En general, el método de búsqueda debe utilizar el mismo criterio con el que se ordenó el vector. Mantiene un intervalo de índices en el que todavía puede encontrarse el objetivo y elimina aproximadamente la mitad en cada iteración.
+<mark>En este ejemplo, la búsqueda binaria exige un vector ordenado de forma ascendente. En general, el método de búsqueda debe utilizar el mismo criterio con el que se ordenó el vector.</mark> Mantiene un intervalo de índices en el que todavía puede encontrarse el objetivo y elimina aproximadamente la mitad en cada iteración.
 
 ```text
 FUNCIÓN buscar_binaria(v, objetivo)
@@ -1427,9 +1427,9 @@ Vector ordenado: [2, 5, 8, 11, 14, 17, 20]. Objetivo: 14.
 | 4 | 6 | 5 | 17 | Continuar a izquierda. |
 | 4 | 4 | 4 | 14 | Retornar 4. |
 
-El cálculo del índice medio evita sumar directamente dos índices grandes. Si existen duplicados, el algoritmo devuelve una posición que contiene el objetivo, no necesariamente la primera. La búsqueda binaria tiene coste temporal O(log n) en el peor caso para n ≥ 2, frente a O(n) de la búsqueda secuencial.
+El cálculo del índice medio evita sumar directamente dos índices grandes. Si existen duplicados, el algoritmo devuelve una posición que contiene el objetivo, no necesariamente la primera. <mark>La búsqueda binaria tiene coste temporal O(log n) en el peor caso para n ≥ 2, frente a O(n) de la búsqueda secuencial.</mark>
 
-En Java, `Arrays.binarySearch` devuelve un índice de la clave si la encuentra. Si hay varias coincidencias, puede devolver cualquiera de ellas. Si la clave falta, devuelve `-(puntoDeInsercion) - 1`. En un vector ascendente, el punto de inserción es el índice del primer elemento mayor que la clave o la longitud del vector si todos son menores. Por ejemplo, buscar 3 en `[2, 4, 6]` da `-2` porque su punto de inserción sería 1. El código de búsqueda del ejemplo usa `-1` para cualquier ausencia.
+<mark>En Java, `Arrays.binarySearch` devuelve un índice de la clave si la encuentra. Si hay varias coincidencias, puede devolver cualquiera de ellas. Si la clave falta, devuelve `-(puntoDeInsercion) - 1`.</mark> En un vector ascendente, el punto de inserción es el índice del primer elemento mayor que la clave o la longitud del vector si todos son menores. Por ejemplo, buscar 3 en `[2, 4, 6]` da `-2` porque su punto de inserción sería 1. El código de búsqueda del ejemplo usa `-1` para cualquier ausencia.
 
 ### 8.7. Elección de un algoritmo de búsqueda
 
@@ -1439,11 +1439,11 @@ En Java, `Arrays.binarySearch` devuelve un índice de la clave si la encuentra. 
 | Binaria iterativa | Los datos están ordenados y se accede por índice. | O(log n). |
 | Interpolación iterativa | Las claves son numéricas y están ordenadas. Estima la posición a partir del valor buscado y de los extremos del intervalo, en vez de elegir siempre el centro. | O(n). |
 
-Con una única búsqueda en datos desordenados puede ser mejor recorrerlos que ordenarlos primero. Si las búsquedas se repiten, preparar una estructura que facilite el acceso puede compensar su coste inicial.
+<mark>Con una única búsqueda en datos desordenados puede ser mejor recorrerlos que ordenarlos primero. Si las búsquedas se repiten, preparar una estructura que facilite el acceso puede compensar su coste inicial.</mark>
 
 ### 8.8. Algoritmos de ordenación
 
-Ordenar permite organizar elementos conforme a una relación de orden. En los algoritmos siguientes, los valores se ordenan de menor a mayor. Un algoritmo estable conserva el orden relativo de los elementos con la misma clave. Una ordenación in situ reorganiza el vector original sin una copia completa de los datos; debe contabilizarse por separado la memoria de la pila cuando se utiliza recursividad.
+<mark>Ordenar permite organizar elementos conforme a una relación de orden. En los algoritmos siguientes, los valores se ordenan de menor a mayor. Un algoritmo estable conserva el orden relativo de los elementos con la misma clave. Una ordenación in situ reorganiza el vector original sin una copia completa de los datos; debe contabilizarse por separado la memoria de la pila cuando se utiliza recursividad.</mark>
 
 #### 8.8.1. Ordenación por burbuja
 
@@ -1466,7 +1466,7 @@ Vector inicial: [5, 2, 4, 1].
 
 | Momento | Vector |
 | --- | --- |
-| Inicial | [5, 2, 4, 1] |
+| <mark>Inicial</mark> | <mark>[5, 2, 4, 1]</mark> |
 | Pasada 0, comparación 0 | [2, 5, 4, 1] |
 | Pasada 0, comparación 1 | [2, 4, 5, 1] |
 | Pasada 0, comparación 2 | [2, 4, 1, 5] |
@@ -1511,7 +1511,7 @@ FIN PROCEDIMIENTO
 
 | Estado | Selección | Inserción |
 | --- | --- | --- |
-| Inicial | [5, 2, 4, 1] | [5, 2, 4, 1] |
+| <mark>Inicial</mark> | <mark>[5, 2, 4, 1]</mark> | <mark>[5, 2, 4, 1]</mark> |
 | Primera pasada | [1, 2, 4, 5] | [2, 5, 4, 1] |
 | Segunda pasada | [1, 2, 4, 5] | [2, 4, 5, 1] |
 | Tercera pasada | [1, 2, 4, 5] | [1, 2, 4, 5] |
@@ -1520,7 +1520,7 @@ Selección realiza n(n − 1)/2 comparaciones incluso sobre un vector ordenado. 
 
 #### 8.8.3. Ordenación por mezcla y rápida
 
-Merge sort (ordenación por mezcla) utiliza división y conquista: divide un vector en mitades, ordena recursivamente cada mitad y mezcla las dos secuencias ordenadas.
+<mark>Merge sort (ordenación por mezcla) utiliza división y conquista: divide un vector en mitades, ordena recursivamente cada mitad y mezcla las dos secuencias ordenadas.</mark>
 
 Ejemplo: [5, 2, 4, 1] → [5, 2] y [4, 1] → [2, 5] y [1, 4] → [1, 2, 4, 5].
 
@@ -1532,24 +1532,24 @@ Cada nivel de mezcla procesa n elementos y la altura de división es O(log n). E
 
 | Algoritmo habitual | Peor tiempo | ¿Estable? |
 | --- | --- | --- |
-| Burbuja, selección e inserción | O(n²) | Burbuja e inserción sí; selección no. |
-| Ordenación por mezcla (merge sort) | O(n log n) | Sí. |
-| Ordenación rápida (quicksort clásico) | O(n²) | No. |
-| Heapsort | O(n log n) | No. |
+| <mark>Burbuja, selección e inserción</mark> | <mark>O(n²)</mark> | <mark>Burbuja e inserción sí; selección no.</mark> |
+| <mark>Ordenación por mezcla (merge sort)</mark> | <mark>O(n log n)</mark> | <mark>Sí.</mark> |
+| <mark>Ordenación rápida (quicksort clásico)</mark> | <mark>O(n²)</mark> | <mark>No.</mark> |
+| <mark>Heapsort</mark> | <mark>O(n log n)</mark> | <mark>No.</mark> |
 
-Una ordenación es <u>estable</u> si conserva el orden original de elementos con la misma clave. Por ejemplo, si el registro A estaba antes que B y ambos tienen la misma nota, A debe seguir antes que B. Burbuja e inserción mantienen ese orden si no mueven claves iguales entre sí; mezcla debe tomar primero el elemento de la izquierda cuando hay empate. En quicksort, una partición equilibrada reduce el coste a O(n log n); un pivote que separa repetidamente un solo elemento produce el peor caso.
+<mark>Una ordenación es <u>estable</u> si conserva el orden original de elementos con la misma clave.</mark> Por ejemplo, si el registro A estaba antes que B y ambos tienen la misma nota, A debe seguir antes que B. Burbuja e inserción mantienen ese orden si no mueven claves iguales entre sí; mezcla debe tomar primero el elemento de la izquierda cuando hay empate. En quicksort, una partición equilibrada reduce el coste a O(n log n); un pivote que separa repetidamente un solo elemento produce el peor caso.
 
 | Lenguaje | Operaciones de búsqueda y ordenación |
 | --- | --- |
-| Java | `Arrays.sort(array)` ordena el vector. `Arrays.binarySearch(array, clave)` exige que esté ordenado según el mismo criterio. |
+| <mark>Java</mark> | <mark>`Arrays.sort(array)` ordena el vector. `Arrays.binarySearch(array, clave)` exige que esté ordenado según el mismo criterio.</mark> |
 | C++17 | `<algorithm>`: `std::sort` ordena sin garantizar estabilidad; `std::stable_sort` conserva el orden relativo de equivalentes. |
-| Python | sorted(iterable) devuelve una lista nueva ordenada; list.sort() modifica la lista; ambas son estables. |
+| <mark>Python</mark> | <mark>sorted(iterable) devuelve una lista nueva ordenada; list.sort() modifica la lista; ambas son estables.</mark> |
 
 ## 9. Registros y estructuras de datos
 
 ### 9.1. Registro: campos, tipos y acceso
 
-Un <u>registro</u> agrupa varios campos con nombre que describen una misma entidad o dato compuesto. Cada campo tiene su propio tipo. A diferencia del vector, cuyos elementos se identifican por índices y comparten tipo, el registro permite campos heterogéneos identificados por nombre.
+<mark>Un <u>registro</u> agrupa varios campos con nombre que describen una misma entidad o dato compuesto. Cada campo tiene su propio tipo. A diferencia del vector, cuyos elementos se identifican por índices y comparten tipo, el registro permite campos heterogéneos identificados por nombre.</mark>
 
 ```text
 TIPO Expediente = REGISTRO
@@ -1572,11 +1572,11 @@ e.resuelto ← FALSO
 
 La expresión e.prioridad accede al campo prioridad del registro e. Una asignación a ese campo no altera los demás. La disposición física de un registro puede incluir relleno por alineación y referencias; el tamaño total no siempre es la suma exacta de los tamaños de sus campos.
 
-En C11, `struct` agrupa campos que pueden coexistir; `union` permite que distintos miembros compartan la misma zona de memoria, y `enum` declara constantes enumeradas. El operador `.` accede a campos de un `struct` y `->` a campos a través de un puntero. Ejemplo: `struct Alumno { int id; float nota; };`. C# también permite tipos struct.
+<mark>En C11, `struct` agrupa campos que pueden coexistir; `union` permite que distintos miembros compartan la misma zona de memoria, y `enum` declara constantes enumeradas.</mark> El operador `.` accede a campos de un `struct` y `->` a campos a través de un puntero. Ejemplo: `struct Alumno { int id; float nota; };`. C# también permite tipos struct.
 
 ### 9.2. Vectores de registros
 
-Un vector de registros permite almacenar varios elementos con la misma estructura, por ejemplo los expedientes de un órgano.
+<mark>Un vector de registros permite almacenar varios elementos con la misma estructura, por ejemplo los expedientes de un órgano.</mark>
 
 | Índice | codigo | prioridad | resuelto |
 | --- | --- | --- | --- |
@@ -1603,18 +1603,18 @@ El resultado es 3. PARA CADA recorre cada elemento una vez, sin necesidad de man
 
 ### 9.3. Registros anidados y tipos abstractos de datos
 
-Un registro puede incluir otros registros o vectores. Por ejemplo, un expediente puede contener un campo fecha con día, mes y año; la expresión `e.fecha.mes` identifica el mes del registro anidado.
+<mark>Un registro puede incluir otros registros o vectores. Por ejemplo, un expediente puede contener un campo fecha con día, mes y año; la expresión `e.fecha.mes` identifica el mes del registro anidado.</mark>
 
 Un <u>tipo abstracto de datos</u> (TAD) especifica valores, operaciones y comportamiento sin imponer su representación. Por ejemplo, una pila puede implementarse con un vector o con nodos enlazados.
 
 Un diccionario puede implementarse mediante una tabla hash o un árbol de búsqueda. Un conjunto almacena elementos sin duplicados según el criterio de igualdad establecido; un multiconjunto admite repeticiones. Un mapa o diccionario asocia claves únicas con valores, en lugar de identificar posiciones mediante índices.
 
-En un diccionario de Python, la indexación mediante una clave ausente lanza `KeyError`. El método `get` devuelve `None` si la clave falta y no se indica otro valor por defecto.
+<mark>En un diccionario de Python, la indexación mediante una clave ausente lanza `KeyError`. El método `get` devuelve `None` si la clave falta y no se indica otro valor por defecto.</mark>
 
 | Biblioteca | Colecciones |
 | --- | --- |
 | C++17 | `std::list` (`<list>`): lista doblemente enlazada; `std::vector`: array dinámico. |
-| Java | java.util: Arrays, Collections, Scanner, ArrayList, LinkedList, HashMap. |
+| <mark>Java</mark> | <mark>java.util: Arrays, Collections, Scanner, ArrayList, LinkedList, HashMap.</mark> |
 | .NET | `System.Collections.Generic`: `List<T>`, `Dictionary<TKey,TValue>`, `Queue<T>`, `Stack<T>`. |
 | Python | dict: clave-valor; collections.deque: cola de doble extremo; collections.Counter: recuento de elementos. |
 
@@ -1624,12 +1624,12 @@ En un diccionario de Python, la indexación mediante una clave ausente lanza `Ke
 
 Una <u>lista</u> es una colección ordenada de elementos, cuya posición puede cambiar al insertar o eliminar datos. El orden de las posiciones no implica que los valores estén ordenados por magnitud. Una lista puede admitir elementos repetidos.
 
-Una lista secuencial basada en un array dinámico conserva sus elementos en posiciones contiguas. Se distinguen la longitud lógica (elementos utilizados) y la capacidad (posiciones reservadas). Cuando la capacidad se agota, puede reservarse un array mayor y copiar los elementos.
+<mark>Una lista secuencial basada en un array dinámico conserva sus elementos en posiciones contiguas. Se distinguen la longitud lógica (elementos utilizados) y la capacidad (posiciones reservadas). Cuando la capacidad se agota, puede reservarse un array mayor y copiar los elementos.</mark>
 
 | Operación sobre array dinámico | Coste temporal |
 | --- | --- |
 | Acceso por índice | O(1). |
-| Buscar un valor sin orden previo | O(n), peor caso. |
+| <mark>Buscar un valor sin orden previo</mark> | <mark>O(n), peor caso.</mark> |
 | Añadir al final | O(1) amortizado con crecimiento geométrico; O(n) si requiere copia. |
 | Insertar o eliminar en posición intermedia | O(n), peor caso por desplazamientos. |
 
@@ -1708,11 +1708,11 @@ Para insertar un nodo después de otro ya localizado, primero se asigna al nuevo
 | Operación | Coste en una lista simple |
 | --- | --- |
 | Leer el primer nodo | O(1). |
-| Acceder por índice o buscar valor | O(n), peor caso. |
+| <mark>Acceder por índice o buscar valor</mark> | <mark>O(n), peor caso.</mark> |
 | Insertar o extraer en cabeza | O(1). |
 | Insertar después de un nodo conocido | O(1). |
 | Eliminar un nodo con su predecesor conocido | O(1). |
-| Localizar el predecesor | O(n), peor caso. |
+| <mark>Localizar el predecesor</mark> | <mark>O(n), peor caso.</mark> |
 
 #### 9.4.3. Listas dobles y circulares
 
@@ -1766,7 +1766,7 @@ El anterior de la cabeza y el siguiente de la cola son NULO. Una lista circular,
 
 ### 9.5. Pilas: LIFO
 
-Una <u>pila</u> (stack) sigue la disciplina LIFO (Last In, First Out): último en entrar, primero en salir. Las inserciones y extracciones se realizan por el mismo extremo, la cima o tope.
+<mark>Una <u>pila</u> (stack) sigue la disciplina LIFO (Last In, First Out): último en entrar, primero en salir. Las inserciones y extracciones se realizan por el mismo extremo, la cima o tope.</mark>
 
 **Organización de una pila tras insertar A, B y C**
 
@@ -1848,7 +1848,7 @@ PUSH y POP cuestan O(1) en una pila de capacidad fija o enlazada, bajo el modelo
 
 #### 9.6.1. Cola ordinaria
 
-Una <u>cola</u> (queue) sigue la disciplina FIFO (First In, First Out): primero en entrar, primero en salir. La inserción se realiza al final y la extracción en el frente.
+<mark>Una <u>cola</u> (queue) sigue la disciplina FIFO (First In, First Out): primero en entrar, primero en salir. La inserción se realiza al final y la extracción en el frente.</mark>
 
 **Organización de una cola**
 
@@ -1949,10 +1949,10 @@ La capacidad debe ser mayor que cero. Ambas operaciones cuestan O(1) y el almace
 
 | Estructura | Criterio de extracción |
 | --- | --- |
-| Pila | LIFO, por orden inverso de inserción. |
-| Cola | FIFO, por orden de inserción. |
-| Deque (double-ended queue) | Permite insertar y extraer por ambos extremos. |
-| Cola de prioridad | Extrae el elemento de mayor prioridad según un criterio definido. |
+| <mark>Pila</mark> | <mark>LIFO, por orden inverso de inserción.</mark> |
+| <mark>Cola</mark> | <mark>FIFO, por orden de inserción.</mark> |
+| <mark>Deque (double-ended queue)</mark> | <mark>Permite insertar y extraer por ambos extremos.</mark> |
+| <mark>Cola de prioridad</mark> | <mark>Extrae el elemento de mayor prioridad según un criterio definido.</mark> |
 
 Una cola de prioridad no es necesariamente FIFO. El desempate entre prioridades iguales depende de su implementación. Puede construirse mediante un montículo binario (heap), con consulta del elemento prioritario O(1) e inserción y extracción O(log n) en el peor caso, sin contar posibles ampliaciones del array.
 
@@ -1960,7 +1960,7 @@ Una cola de prioridad no es necesariamente FIFO. El desempate entre prioridades 
 
 #### 9.7.1. Conceptos
 
-Un <u>árbol</u> es una estructura jerárquica de nodos conectados mediante relaciones padre-hijo. Un árbol enraizado tiene un nodo raíz; cada nodo salvo la raíz tiene un único padre. Una hoja carece de hijos. Un árbol binario admite como máximo dos hijos por nodo, distinguidos como izquierdo y derecho. La profundidad de un nodo es el número de aristas desde la raíz; la altura de un árbol no vacío es la profundidad máxima.
+<mark>Un <u>árbol</u> es una estructura jerárquica de nodos conectados mediante relaciones padre-hijo. Un árbol enraizado tiene un nodo raíz; cada nodo salvo la raíz tiene un único padre.</mark> Una hoja carece de hijos. Un árbol binario admite como máximo dos hijos por nodo, distinguidos como izquierdo y derecho. La profundidad de un nodo es el número de aristas desde la raíz; la altura de un árbol no vacío es la profundidad máxima.
 
 Un árbol binario de búsqueda (ABB, Binary Search Tree o BST) organiza claves de forma que, para claves distintas, las del subárbol izquierdo son menores que la del nodo y las del derecho son mayores.
 
@@ -2021,7 +2021,7 @@ FUNCIÓN buscar_arbol(raiz, objetivo)
 FIN FUNCIÓN
 ```
 
-En un árbol de altura h, la búsqueda cuesta O(h + 1) en el peor caso. En un árbol equilibrado con n nodos es O(log n) para n ≥ 2; un árbol degenerado en cadena puede alcanzar O(n). Los árboles AVL y rojinegros mantienen altura logarítmica mediante reglas de equilibrado. Los árboles B y B+ utilizan nodos con varias claves e hijos, especialmente útiles para almacenamiento por bloques e índices de bases de datos.
+<mark>En un árbol de altura h, la búsqueda cuesta O(h + 1) en el peor caso.</mark> En un árbol equilibrado con n nodos es O(log n) para n ≥ 2; un árbol degenerado en cadena puede alcanzar O(n). Los árboles AVL y rojinegros mantienen altura logarítmica mediante reglas de equilibrado. Los árboles B y B+ utilizan nodos con varias claves e hijos, especialmente útiles para almacenamiento por bloques e índices de bases de datos.
 
 #### 9.7.2. Recorridos en profundidad y anchura
 
@@ -2032,7 +2032,7 @@ En un árbol de altura h, la búsqueda cuesta O(h + 1) en el peor caso. En un á
 | Postorden | Izquierda, derecha, raíz. | 1, 5, 3, 10, 14, 12, 8 |
 | Por niveles | Raíz y niveles de izquierda a derecha. | 8, 3, 12, 1, 5, 10, 14 |
 
-El inorden de un ABB con claves distintas produce las claves en orden estrictamente ascendente. Los tres primeros son recorridos en profundidad (DFS, Depth-First Search), que pueden implementarse mediante recursividad o una pila. El recorrido por niveles es un recorrido en anchura (BFS, Breadth-First Search) y utiliza una cola FIFO.
+El inorden de un ABB con claves distintas produce las claves en orden estrictamente ascendente. Los tres primeros son recorridos en profundidad (DFS, Depth-First Search), que pueden implementarse mediante recursividad o una pila. <mark>El recorrido por niveles es un recorrido en anchura (BFS, Breadth-First Search) y utiliza una cola FIFO.</mark>
 
 ```text
 PROCEDIMIENTO inorden(nodo)
@@ -2065,7 +2065,7 @@ Cada recorrido visita los n nodos una vez, por lo que tarda O(n). El espacio aux
 
 ### 9.8. Grafos y algoritmos de recorrido
 
-Un <u>grafo</u> consta de vértices y aristas que representan relaciones. Puede ser dirigido o no dirigido, ponderado o no ponderado. A diferencia de un árbol, puede contener ciclos y componentes desconectados.
+<mark>Un <u>grafo</u> consta de vértices y aristas que representan relaciones. Puede ser dirigido o no dirigido, ponderado o no ponderado. A diferencia de un árbol, puede contener ciclos y componentes desconectados.</mark>
 
 **Grafo no dirigido de cinco vértices**
 
@@ -2161,7 +2161,7 @@ Desde un origen solo se visitan los vértices a los que se puede llegar. Si se q
 
 ### 9.9. Tablas hash y búsqueda por clave
 
-Una <u>tabla hash</u> asocia una clave con una posición mediante una función hash. Si claves diferentes producen la misma posición, ocurre una colisión. La función no garantiza que todas las claves tengan índices distintos.
+<mark>Una <u>tabla hash</u> asocia una clave con una posición mediante una función hash. Si claves diferentes producen la misma posición, ocurre una colisión. La función no garantiza que todas las claves tengan índices distintos.</mark>
 
 Ejemplo con cinco cubetas e índice h(k) = k MOD 5. Las claves 12 y 17 tienen índice 2; la clave 8 tiene índice 3.
 
@@ -2214,7 +2214,7 @@ Las tablas hash son apropiadas para búsquedas exactas por clave; no proporciona
 
 ### 9.10. Comparación de estructuras y costes
 
-Los costes siguientes son temporales, para n elementos, con operaciones elementales de coste constante. Salvo indicación expresa, se indica el peor caso. En las estructuras enlazadas, conocer un nodo no implica que se conozca su posición ni su predecesor.
+<mark>Los costes siguientes son temporales, para n elementos, con operaciones elementales de coste constante. Salvo indicación expresa, se indica el peor caso. En las estructuras enlazadas, conocer un nodo no implica que se conozca su posición ni su predecesor.</mark>
 
 | Estructura | Acceso o búsqueda | Inserción | Eliminación |
 | --- | --- | --- | --- |
@@ -2234,7 +2234,7 @@ La búsqueda de un valor arbitrario en una pila, cola o montículo no tiene nece
 
 ### 10.1. Organización general de un programa
 
-Un programa estructurado distingue la definición de constantes y tipos, la declaración de datos, los subprogramas y el punto de entrada. El orden exacto depende del lenguaje y su sistema de módulos.
+<mark>Un programa estructurado distingue la definición de constantes y tipos, la declaración de datos, los subprogramas y el punto de entrada. El orden exacto depende del lenguaje y su sistema de módulos.</mark>
 
 El programa principal coordina las operaciones. Las funciones encapsulan cálculos y los procedimientos pueden realizar operaciones como leer o mostrar datos. Las declaraciones y módulos determinan las dependencias entre partes.
 
@@ -2250,13 +2250,13 @@ El programa principal coordina las operaciones. Las funciones encapsulan cálcul
 | Java | java.lang.Math: sqrt, pow; java.util.Scanner: lectura. |
 | C# | System.Math.Sqrt y Pow. |
 
-C: comprobar el resultado de malloc y realloc; ante fallo de realloc con tamaño positivo, el bloque original permanece válido. Liberar cada reserva una sola vez. C++: RAII (Resource Acquisition Is Initialization) liga la vida de recursos a objetos; los punteros inteligentes ayudan a gestionar propiedad. Java, C# y Python gestionan memoria automáticamente; los recursos externos requieren cierre o mecanismos de gestión de recursos.
+<mark>C: comprobar el resultado de malloc y realloc; ante fallo de realloc con tamaño positivo, el bloque original permanece válido. Liberar cada reserva una sola vez. C++: RAII (Resource Acquisition Is Initialization) liga la vida de recursos a objetos; los punteros inteligentes ayudan a gestionar propiedad.</mark> Java, C# y Python gestionan memoria automáticamente; los recursos externos requieren cierre o mecanismos de gestión de recursos.
 
 En C y C++, el preprocesador actúa antes de la compilación: `#include` incorpora el contenido de otro fichero, `#define` define macros y `#if` o `#ifdef` seleccionan código según constantes o macros. En C, `getchar()` lee un carácter y devuelve un `int` para poder representar `EOF`; `putchar()` escribe un carácter. `fgets()` lee como máximo un carácter menos que el tamaño indicado y conserva el salto de línea si lo lee; `puts()` añade un salto de línea a la salida. `gets()` se eliminó en C11.
 
 ### 10.2. Caso integrado: procesamiento de calificaciones
 
-El programa recibe un vector de registros de alumnos con identificador y nota, comprueba sus notas y calcula el número de aprobados, la media de las notas válidas y la nota máxima. Una nota es válida si pertenece al intervalo cerrado de 0 a 10. El vector puede estar vacío.
+<mark>El programa recibe un vector de registros de alumnos con identificador y nota, comprueba sus notas y calcula el número de aprobados, la media de las notas válidas y la nota máxima.</mark> Una nota es válida si pertenece al intervalo cerrado de 0 a 10. El vector puede estar vacío.
 
 ```text
 TIPO Alumno = REGISTRO
@@ -2376,7 +2376,7 @@ La salida es 2 aprobados, media 4,5 y máxima 8. Aunque mayor se inicializa a ce
 
 ### 10.3. Corrección, pruebas y complejidad
 
-Los errores pueden ser sintácticos (el programa no respeta la gramática), semánticos o de tipos (una construcción no tiene un significado admitido), de ejecución (por ejemplo, un índice fuera de rango) o lógicos (se ejecuta, pero el resultado es incorrecto). Las categorías pueden solaparse y su detección depende del lenguaje y su implementación.
+<mark>Los errores pueden ser sintácticos (el programa no respeta la gramática), semánticos o de tipos (una construcción no tiene un significado admitido), de ejecución (por ejemplo, un índice fuera de rango) o lógicos (se ejecuta, pero el resultado es incorrecto).</mark> Las categorías pueden solaparse y su detección depende del lenguaje y su implementación.
 
 Una traza manual sigue el valor de las variables y la rama ejecutada. Los casos de prueba deben cubrir entradas normales, límites, ausencia de datos y entradas no válidas según el contrato.
 
@@ -2398,9 +2398,9 @@ La evaluación del coste del programa utiliza los criterios del apartado 1.5. El
 
 | Lenguaje | Elemento |
 | --- | --- |
-| Java | throw lanza una excepción; throws declara excepciones de un método; IOException es comprobada; NullPointerException señala usos inválidos de referencias nulas. |
-| C# | NullReferenceException: acceso de instancia que requiere un objeto no nulo; IndexOutOfRangeException: índice inválido de array. |
-| Python | NameError: nombre no definido; KeyError: clave inexistente; ValueError: valor no válido para una operación; RecursionError: límite de recursión. |
+| <mark>Java</mark> | <mark>throw lanza una excepción; throws declara excepciones de un método; IOException es comprobada; NullPointerException señala usos inválidos de referencias nulas.</mark> |
+| <mark>C#</mark> | <mark>NullReferenceException: acceso de instancia que requiere un objeto no nulo; IndexOutOfRangeException: índice inválido de array.</mark> |
+| <mark>Python</mark> | <mark>NameError: nombre no definido; KeyError: clave inexistente; ValueError: valor no válido para una operación; RecursionError: límite de recursión.</mark> |
 
 Análisis de valores límite: probar los extremos del intervalo válido y valores inmediatamente interiores y exteriores cuando existan. Un analizador sintáctico comprueba la gramática; los errores lógicos producen resultados incorrectos pese a una ejecución normal.
 

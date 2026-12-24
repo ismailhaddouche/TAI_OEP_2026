@@ -55,6 +55,7 @@ También puedes invocar directamente los módulos `scripts.pdf.apuntes`, `script
 Para generar solo Resúmenes o Flashcards, instala las dependencias de Python de `requirements.txt` y las fuentes. No necesitas instalar Pandoc, Node.js ni el navegador Chromium.
 - `python -m scripts.pdf --help` muestra las opciones para cambiar la carpeta de salida, omitir el subtítulo de la portada o indicar un navegador o directorio de fuentes.
 - `python -m scripts.pdf --sin-cuadricula` exporta los cinco volúmenes sin cuadrícula (Flashcards siempre usa fondo liso). También puedes añadir `--sin-cuadricula` a cualquiera de los comandos de la tabla. La cuadrícula está activada por defecto salvo en Flashcards.
+- El PDF de Apuntes incluye por defecto el resaltado fluorescente de estudio. `python -m scripts.pdf apuntes --sin-resaltado` lo genera sin ese fondo; `python -m scripts.pdf todos --sin-resaltado` hace lo mismo al exportar los cinco PDF. El texto y los demás énfasis se conservan; no afecta a los otros volúmenes.
 - La entrada `python scripts/exportar_pdf.py` sigue generando los tres volúmenes de Markdown.
 
 ## Validar las fuentes sin generar un PDF

@@ -6,7 +6,7 @@
 
 ### 1.1. Concepto y funciones
 
-Un <u>sistema operativo</u> (SO) administra recursos y ofrece servicios a aplicaciones y usuarios. Intermedia entre programas y hardware mediante abstracciones: procesos, memoria virtual, archivos y dispositivos.
+<mark>Un <u>sistema operativo</u> (SO) administra recursos y ofrece servicios a aplicaciones y usuarios. Intermedia entre programas y hardware mediante abstracciones: procesos, memoria virtual, archivos y dispositivos.</mark>
 
 | Función | Responsabilidad |
 | --- | --- |
@@ -31,9 +31,9 @@ Capas: aplicaciones → bibliotecas/API → servicios y núcleo → controladore
 | Restricciones temporales | Tiempo real duro o blando. |
 | Finalidad | Escritorio, servidor, móvil, empotrado y distribuido. |
 
-Multiprogramación: varios programas disponibles para aprovechar CPU. Multitarea: ejecución alternada (concurrencia incluso con un núcleo). Multiprocesamiento: ejecución paralela en varios núcleos o procesadores.
+<mark>Multiprogramación: varios programas disponibles para aprovechar CPU. Multitarea: ejecución alternada (concurrencia incluso con un núcleo). Multiprocesamiento: ejecución paralela en varios núcleos o procesadores.</mark>
 
-Multitarea cooperativa: cesión voluntaria de CPU; preventiva o apropiativa: el SO puede interrumpir tareas. Tiempo compartido: intervalos de CPU entre usuarios/tareas. Tiempo real duro: incumplir un plazo constituye un fallo del sistema; blando: incumplirlo degrada el servicio.
+<mark>Multitarea cooperativa: cesión voluntaria de CPU; preventiva o apropiativa: el SO puede interrumpir tareas. Tiempo compartido: intervalos de CPU entre usuarios/tareas. Tiempo real duro: incumplir un plazo constituye un fallo del sistema; blando: incumplirlo degrada el servicio.</mark>
 
 Multiprocesamiento simétrico (SMP): procesadores comparten recursos y tareas distribuibles. Asimétrico (AMP): funciones diferenciadas. SMP puede coexistir con NUMA (Non-Uniform Memory Access): distinta latencia de memoria local y remota.
 
@@ -41,7 +41,7 @@ Multiprocesamiento simétrico (SMP): procesadores comparten recursos y tareas di
 
 | Elemento | Función |
 | --- | --- |
-| Núcleo (kernel) | Planificación, memoria, interrupciones y mecanismos de protección. |
+| <mark>Núcleo (kernel)</mark> | <mark>Planificación, memoria, interrupciones y mecanismos de protección.</mark> |
 | Controladores (drivers) | Comunicación con dispositivos y abstracción del hardware. |
 | Llamadas al sistema | Interfaz controlada para solicitar servicios al núcleo. |
 | Bibliotecas | Funciones reutilizables que pueden invocar llamadas al sistema. |
@@ -50,7 +50,7 @@ Multiprocesamiento simétrico (SMP): procesadores comparten recursos y tareas di
 | Shell | Intérprete de comandos y ejecución de programas. |
 | Entorno gráfico | Ventanas, escritorio y mecanismos de interacción. |
 
-Modo usuario: acceso restringido; modo núcleo: operaciones privilegiadas. Llamada al sistema: transición controlada al núcleo. Interrupción hardware: evento externo; excepción: surge al ejecutar instrucciones. No toda función de biblioteca requiere una llamada al sistema.
+<mark>Modo usuario: acceso restringido; modo núcleo: operaciones privilegiadas. Llamada al sistema: transición controlada al núcleo. Interrupción hardware: evento externo; excepción: surge al ejecutar instrucciones. No toda función de biblioteca requiere una llamada al sistema.</mark>
 
 **Petición de un servicio al núcleo**
 
@@ -93,28 +93,28 @@ flowchart TD
 
 | Arquitectura | Característica | Ejemplos |
 | --- | --- | --- |
-| Monolítica | Numerosos servicios ejecutados en espacio de núcleo. | Linux, con módulos cargables. |
-| Micronúcleo | Mantiene mecanismos básicos en el núcleo; desplaza servicios a procesos separados. | MINIX 3, QNX. |
-| Híbrida | Combina ideas de micronúcleo y componentes ejecutados en espacio privilegiado. | Windows NT, XNU. |
-| Por capas | Organiza responsabilidades en niveles de abstracción. | Modelo de diseño aplicable a distintos sistemas. |
+| <mark>Monolítica</mark> | <mark>Numerosos servicios ejecutados en espacio de núcleo.</mark> | <mark>Linux, con módulos cargables.</mark> |
+| <mark>Micronúcleo</mark> | <mark>Mantiene mecanismos básicos en el núcleo; desplaza servicios a procesos separados.</mark> | <mark>MINIX 3, QNX.</mark> |
+| <mark>Híbrida</mark> | <mark>Combina ideas de micronúcleo y componentes ejecutados en espacio privilegiado.</mark> | <mark>Windows NT, XNU.</mark> |
+| <mark>Por capas</mark> | <mark>Organiza responsabilidades en niveles de abstracción.</mark> | <mark>Modelo de diseño aplicable a distintos sistemas.</mark> |
 
-Un núcleo monolítico modular admite módulos cargables en espacio privilegiado. La arquitectura no determina por sí sola seguridad ni rendimiento.
+<mark>Un núcleo monolítico modular admite módulos cargables en espacio privilegiado. La arquitectura no determina por sí sola seguridad ni rendimiento.</mark>
 
 Cliente-servidor: servicios separados que reciben peticiones, habitual en micronúcleos. Virtualización: hipervisor para máquinas virtuales con SO invitados; tipo 1 sobre la plataforma, tipo 2 sobre un SO anfitrión.
 
 ### 1.5. Arranque
 
-Arranque: firmware inicializa hardware y selecciona cargador; este carga núcleo y componentes de arranque; el núcleo inicializa recursos, accede a la raíz e inicia procesos y servicios.
+<mark>Arranque: firmware inicializa hardware y selecciona cargador; este carga núcleo y componentes de arranque; el núcleo inicializa recursos, accede a la raíz e inicia procesos y servicios.</mark>
 
 ## 2. Gestión de recursos
 
-La gestión de recursos determina cuándo puede ejecutarse una tarea, qué memoria puede utilizar y cómo accede a los dispositivos. Al terminar la tarea, el sistema recupera los recursos que dejan de estar en uso.
+<mark>La gestión de recursos determina cuándo puede ejecutarse una tarea, qué memoria puede utilizar y cómo accede a los dispositivos. Al terminar la tarea, el sistema recupera los recursos que dejan de estar en uso.</mark>
 
 ### 2.1. Procesos e hilos
 
-Un <u>programa</u> contiene instrucciones y datos. Un <u>proceso</u> es una instancia de un programa que el sistema ha puesto en marcha, con un espacio de direcciones y recursos asociados. Un <u>hilo</u> es una secuencia de ejecución dentro de un proceso. Los hilos de un mismo proceso comparten su espacio de direcciones y sus recursos abiertos, y cada uno conserva su pila y su contexto de CPU.
+<mark>Un <u>programa</u> contiene instrucciones y datos. Un <u>proceso</u> es una instancia de un programa que el sistema ha puesto en marcha, con un espacio de direcciones y recursos asociados. Un <u>hilo</u> es una secuencia de ejecución dentro de un proceso. Los hilos de un mismo proceso comparten su espacio de direcciones y sus recursos abiertos, y cada uno conserva su pila y su contexto de CPU.</mark>
 
-En el modelo general, el bloque de control de proceso (PCB, Process Control Block) reúne datos como el identificador de proceso (PID), el estado, la prioridad, la información de contexto de CPU y las referencias a memoria y recursos abiertos. El sistema utiliza estos datos para gestionar el proceso y reanudar su ejecución.
+En el modelo general, el bloque de control de proceso (PCB, Process Control Block) reúne datos como el identificador de proceso (PID), el estado, la prioridad, la información de contexto de CPU y las referencias a memoria y recursos abiertos. <mark>El sistema utiliza estos datos para gestionar el proceso y reanudar su ejecución.</mark>
 
 **Modelo teórico de cinco estados de un proceso**
 
@@ -155,7 +155,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-Cambio de contexto: guarda y restaura estados de ejecución; tiene coste y puede producirse entre hilos del mismo proceso. Preparado: espera CPU; bloqueado: espera un evento.
+<mark>Cambio de contexto: guarda y restaura estados de ejecución; tiene coste y puede producirse entre hilos del mismo proceso. Preparado: espera CPU; bloqueado: espera un evento.</mark>
 
 | Región del espacio de direcciones | Contenido |
 | --- | --- |
@@ -174,32 +174,32 @@ Los estados concretos de ejecución se desarrollan en [4.2.1. Estados y planific
 
 | Algoritmo | Funcionamiento |
 | --- | --- |
-| FCFS / FIFO | Atiende por orden de llegada; no preventivo en su forma clásica. |
-| SJF | Elige el trabajo de menor duración estimada. |
-| SRTF | Variante preventiva que selecciona el menor tiempo restante. |
-| Round Robin | Asigna intervalos de CPU (quantum) de forma rotatoria. |
-| Selfish Round Robin | Variante histórica que distingue procesos nuevos y aceptados; los nuevos acumulan prioridad hasta alcanzar el umbral de admisión y los aceptados se planifican por turno. |
-| Prioridades | Selecciona según prioridad; puede ser preventivo o no. |
-| Colas multinivel | Separa clases de tareas. Las colas fijas mantienen la asignación y las de realimentación permiten cambiar de cola. |
+| <mark>FCFS / FIFO</mark> | <mark>Atiende por orden de llegada; no preventivo en su forma clásica.</mark> |
+| <mark>SJF</mark> | <mark>Elige el trabajo de menor duración estimada.</mark> |
+| <mark>SRTF</mark> | <mark>Variante preventiva que selecciona el menor tiempo restante.</mark> |
+| <mark>Round Robin</mark> | <mark>Asigna intervalos de CPU (quantum) de forma rotatoria.</mark> |
+| <mark>Selfish Round Robin</mark> | <mark>Variante histórica que distingue procesos nuevos y aceptados; los nuevos acumulan prioridad hasta alcanzar el umbral de admisión y los aceptados se planifican por turno.</mark> |
+| <mark>Prioridades</mark> | <mark>Selecciona según prioridad; puede ser preventivo o no.</mark> |
+| <mark>Colas multinivel</mark> | <mark>Separa clases de tareas. Las colas fijas mantienen la asignación y las de realimentación permiten cambiar de cola.</mark> |
 
 | Nivel de planificación | Función |
 | --- | --- |
-| Largo plazo | Decide admisión de trabajos y grado de multiprogramación en modelos clásicos. |
-| Medio plazo | Regula suspensión y reanudación, tradicionalmente vinculadas al intercambio. |
-| Corto plazo | Selecciona una tarea preparada para ejecutarse. |
+| <mark>Largo plazo</mark> | <mark>Decide admisión de trabajos y grado de multiprogramación en modelos clásicos.</mark> |
+| <mark>Medio plazo</mark> | <mark>Regula suspensión y reanudación, tradicionalmente vinculadas al intercambio.</mark> |
+| <mark>Corto plazo</mark> | <mark>Selecciona una tarea preparada para ejecutarse.</mark> |
 
-Dispatcher: materializa la planificación mediante cambio de contexto y transferencia de control. FCFS: posible efecto convoy; SJF: puede perjudicar tareas largas. El envejecimiento (aging) aumenta gradualmente la prioridad de las tareas que llevan tiempo esperando.
+<mark>Dispatcher: materializa la planificación mediante cambio de contexto y transferencia de control. FCFS: posible efecto convoy; SJF: puede perjudicar tareas largas. El envejecimiento (aging) aumenta gradualmente la prioridad de las tareas que llevan tiempo esperando.</mark>
 
-Retorno = finalización − llegada; respuesta = primera ejecución − llegada; espera = retorno − tiempo de CPU (tareas sin E/S). Quantum pequeño: mejor respuesta, más cambios de contexto.
+<mark>Retorno = finalización − llegada; respuesta = primera ejecución − llegada; espera = retorno − tiempo de CPU (tareas sin E/S). Quantum pequeño: mejor respuesta, más cambios de contexto.</mark>
 
 Ejemplo: A, B y C llegan en el instante 0, con ráfagas de 5, 3 y 1 unidades de tiempo. Sin coste de cambio de contexto:
 
 | Política | Orden de ejecución | Espera media |
 | --- | --- | --- |
-| FCFS | A (0–5), B (5–8), C (8–9) | 13/3 ≈ 4,33 |
-| SJF | C (0–1), B (1–4), A (4–9) | 5/3 ≈ 1,67 |
+| <mark>FCFS</mark> | <mark>A (0–5), B (5–8), C (8–9)</mark> | <mark>13/3 ≈ 4,33</mark> |
+| <mark>SJF</mark> | <mark>C (0–1), B (1–4), A (4–9)</mark> | <mark>5/3 ≈ 1,67</mark> |
 
-Para el mismo ejemplo, Round Robin con quantum 2 y cola inicial A, B, C produce:
+<mark>Para el mismo ejemplo, Round Robin con quantum 2 y cola inicial A, B, C produce:</mark>
 
 | Intervalo | Proceso | CPU pendiente al terminar |
 | --- | --- | ---: |
@@ -216,9 +216,9 @@ Finalización: A = 9, B = 8, C = 5. Esperas: 4, 5 y 4; media 13/3 ≈ 4,33. Resp
 
 #### 2.3.1. Concurrencia y comunicación entre procesos
 
-La <u>concurrencia</u> permite que varias tareas progresen en intervalos solapados. En un único núcleo, el sistema operativo puede alternarlas mediante cambios de contexto. El <u>paralelismo</u> requiere que se ejecuten simultáneamente, por ejemplo, en núcleos distintos.
+<mark>La <u>concurrencia</u> permite que varias tareas progresen en intervalos solapados. En un único núcleo, el sistema operativo puede alternarlas mediante cambios de contexto. El <u>paralelismo</u> requiere que se ejecuten simultáneamente, por ejemplo, en núcleos distintos.</mark>
 
-En la ejecución multihilo, los hilos del mismo proceso comparten el espacio de direcciones. En la ejecución multiproceso, cada proceso dispone de su propio espacio y puede intercambiar datos mediante <u>comunicación entre procesos</u> (IPC, Inter-Process Communication). Son mecanismos de IPC las tuberías, las colas de mensajes, los sockets y la memoria compartida. En esta última, el sistema permite que varios procesos accedan a la misma región desde sus respectivos espacios de direcciones.
+<mark>En la ejecución multihilo, los hilos del mismo proceso comparten el espacio de direcciones. En la ejecución multiproceso, cada proceso dispone de su propio espacio y puede intercambiar datos mediante <u>comunicación entre procesos</u> (IPC, Inter-Process Communication). Son mecanismos de IPC las tuberías, las colas de mensajes, los sockets y la memoria compartida.</mark> En esta última, el sistema permite que varios procesos accedan a la misma región desde sus respectivos espacios de direcciones.
 
 #### 2.3.2. Sincronización y espera por recursos
 
@@ -226,13 +226,13 @@ Una <u>sección crítica</u> es una parte del código que accede a un recurso co
 
 | Problema | Efecto |
 | --- | --- |
-| Condición de carrera (race condition) | El resultado depende del orden de accesos concurrentes sin coordinar. |
+| <mark>Condición de carrera (race condition)</mark> | <mark>El resultado depende del orden de accesos concurrentes sin coordinar.</mark> |
 | Interbloqueo (deadlock) | Las tareas quedan esperando recursos retenidos por otras tareas que también esperan. |
-| Inanición (starvation) | Una tarea espera indefinidamente mientras otras siguen progresando. |
+| <mark>Inanición (starvation)</mark> | <mark>Una tarea espera indefinidamente mientras otras siguen progresando.</mark> |
 | Bloqueo activo (livelock) | Las tareas siguen actuando, pero su actividad no produce progreso útil. |
 | Inversión de prioridad | Una tarea prioritaria espera un recurso retenido por otra de menor prioridad. La herencia de prioridad puede elevar temporalmente la prioridad de quien retiene el recurso. |
 
-Las **condiciones de Coffman** para el interbloqueo por recursos son exclusión mutua, retención y espera, ausencia de expropiación y espera circular. Adquirir siempre los recursos en un orden común elimina la espera circular. El algoritmo del banquero es un modelo de evitación que comprueba si conceder una petición mantiene un estado seguro.
+<mark>Las **condiciones de Coffman** para el interbloqueo por recursos son exclusión mutua, retención y espera, ausencia de expropiación y espera circular.</mark> Adquirir siempre los recursos en un orden común elimina la espera circular. El algoritmo del banquero es un modelo de evitación que comprueba si conceder una petición mantiene un estado seguro.
 
 La coordinación en aplicaciones se desarrolla en los apartados de [concurrencia en Java](../bloque-03-desarrollo-de-sistemas/tema-05.md#16-concurrencia-y-tareas) y [concurrencia en .NET](../bloque-03-desarrollo-de-sistemas/tema-05.md#67-delegados-eventos-y-concurrencia).
 
@@ -240,21 +240,21 @@ La coordinación en aplicaciones se desarrolla en los apartados de [concurrencia
 
 | Técnica | Característica |
 | --- | --- |
-| Particiones fijas | Regiones de tamaño prefijado; posible fragmentación interna. |
-| Particiones variables | Regiones ajustadas a necesidades; posible fragmentación externa. |
-| Paginación | Divide espacio virtual y memoria física en páginas y marcos de tamaño fijo. |
-| Segmentación | Divide el espacio lógico en regiones de longitud variable. |
-| Memoria virtual | Abstrae el espacio de direcciones y permite cargar páginas según demanda. |
+| <mark>Particiones fijas</mark> | <mark>Regiones de tamaño prefijado; posible fragmentación interna.</mark> |
+| <mark>Particiones variables</mark> | <mark>Regiones ajustadas a necesidades; posible fragmentación externa.</mark> |
+| <mark>Paginación</mark> | <mark>Divide espacio virtual y memoria física en páginas y marcos de tamaño fijo.</mark> |
+| <mark>Segmentación</mark> | <mark>Divide el espacio lógico en regiones de longitud variable.</mark> |
+| <mark>Memoria virtual</mark> | <mark>Abstrae el espacio de direcciones y permite cargar páginas según demanda.</mark> |
 
 ![Comparación de fragmentación interna, espacio libre dentro de unidades asignadas, y externa, huecos dispersos entre procesos.](../../recursos/imagenes/fragmentacion-memoria.svg)
 
-La <u>fragmentación interna</u> aparece dentro de una unidad ya asignada: si la última página de 4 KiB solo necesita 3 KiB, se desaprovecha 1 KiB. La <u>fragmentación externa</u> aparece entre unidades asignadas: puede haber memoria libre suficiente en total, pero repartida en huecos demasiado pequeños para una región contigua. En la asignación ordinaria de marcos, la paginación evita la fragmentación externa, pero no la interna.
+<mark>La <u>fragmentación interna</u> aparece dentro de una unidad ya asignada: si la última página de 4 KiB solo necesita 3 KiB, se desaprovecha 1 KiB.</mark> La <u>fragmentación externa</u> aparece entre unidades asignadas: puede haber memoria libre suficiente en total, pero repartida en huecos demasiado pequeños para una región contigua. En la asignación ordinaria de marcos, la paginación evita la fragmentación externa, pero no la interna.
 
 El SO administra las tablas de páginas de la MMU y trata las excepciones por páginas ausentes o accesos no válidos.
 
-Con páginas de 4096 B, la dirección virtual 12300 corresponde a la página 3 y desplazamiento 12. Si la página está asignada al marco 7, la dirección física es 7 × 4096 + 12 = 28684 B.
+<mark>Con páginas de 4096 B, la dirección virtual 12300 corresponde a la página 3 y desplazamiento 12. Si la página está asignada al marco 7, la dirección física es 7 × 4096 + 12 = 28684 B.</mark>
 
-Un fallo de página provoca una excepción que atiende el sistema operativo. Si el acceso es válido y la página aún no está en memoria, el sistema la carga en un marco y actualiza la tabla de páginas. La [traducción de direcciones y la TLB](tema-01.md#63-direccionamiento-y-memoria-virtual) describen el papel de la MMU en ese acceso.
+<mark>Un fallo de página provoca una excepción que atiende el sistema operativo. Si el acceso es válido y la página aún no está en memoria, el sistema la carga en un marco y actualiza la tabla de páginas.</mark> La [traducción de direcciones y la TLB](tema-01.md#63-direccionamiento-y-memoria-virtual) describen el papel de la MMU en ese acceso.
 
 | Reemplazo de páginas | Criterio |
 | --- | --- |
@@ -271,7 +271,7 @@ Segmentación: número de segmento y desplazamiento. Tabla de segmentos: base y 
 
 ![Segmentos de código, datos y pila ubicados en regiones físicas no contiguas, con tabla de base y longitud y traducción de ejemplo.](../../recursos/imagenes/segmentacion-memoria-base-limite.svg)
 
-NRU (Not Recently Used) agrupa las páginas mediante bits R (referencia) y M (modificación). Prefiere la clase disponible de menor número:
+<mark>NRU (Not Recently Used) agrupa las páginas mediante bits R (referencia) y M (modificación). Prefiere la clase disponible de menor número:</mark>
 
 | Clase | R | M |
 | --- | ---: | ---: |
@@ -280,15 +280,15 @@ NRU (Not Recently Used) agrupa las páginas mediante bits R (referencia) y M (mo
 | 2 | 1 | 0 |
 | 3 | 1 | 1 |
 
-R se reinicia periódicamente según implementación. Página modificada: posible escritura. Anomalía de Belady: más marcos pueden causar más fallos con FIFO; no con LRU ni óptimo clásicos.
+<mark>R se reinicia periódicamente según implementación. Página modificada: posible escritura. Anomalía de Belady: más marcos pueden causar más fallos con FIFO; no con LRU ni óptimo clásicos.</mark>
 
-El sistema puede utilizar almacenamiento auxiliar como respaldo de algunas páginas y recuperarlas cuando se necesiten. La <u>hiperpaginación</u> (thrashing) ocurre cuando el exceso de fallos y transferencias de páginas reduce el tiempo dedicado a trabajo útil. La memoria virtual organiza y protege espacios de direcciones. Una caché conserva datos reutilizables para acelerar accesos posteriores.
+El sistema puede utilizar almacenamiento auxiliar como respaldo de algunas páginas y recuperarlas cuando se necesiten. <mark>La <u>hiperpaginación</u> (thrashing) ocurre cuando el exceso de fallos y transferencias de páginas reduce el tiempo dedicado a trabajo útil.</mark> La memoria virtual organiza y protege espacios de direcciones. Una caché conserva datos reutilizables para acelerar accesos posteriores.
 
 ![Correspondencia de cuatro páginas virtuales con marcos físicos no contiguos mediante una tabla de páginas implícita.](../../recursos/imagenes/paginacion-marcos.svg)
 
 ### 2.5. Entrada/salida y dispositivos
 
-El SO ofrece interfaces uniformes y utiliza controladores específicos. Puede emplear sondeo, interrupciones y DMA.
+<mark>El SO ofrece interfaces uniformes y utiliza controladores específicos. Puede emplear sondeo, interrupciones y DMA.</mark>
 
 El buffering, la caché y el spooling cumplen funciones distintas: acomodar ritmos, acelerar accesos y poner trabajos en cola.
 
@@ -296,9 +296,9 @@ El buffering, la caché y el spooling cumplen funciones distintas: acomodar ritm
 
 ### 3.1. Organización lógica y física
 
-Un <u>sistema de archivos</u> define estructuras y reglas de nombres, localización, almacenamiento y protección de archivos y directorios. No equivale a disco, partición ni formato documental.
+<mark>Un <u>sistema de archivos</u> define estructuras y reglas de nombres, localización, almacenamiento y protección de archivos y directorios. No equivale a disco, partición ni formato documental.</mark>
 
-Dispositivo → partición o volumen → sistema de archivos → directorios y archivos.
+<mark>Dispositivo → partición o volumen → sistema de archivos → directorios y archivos.</mark>
 
 | Elemento | Concepto |
 | --- | --- |
@@ -324,13 +324,13 @@ Archivo de 5000 B, clústeres de 4096 B: 2 clústeres (8192 B), 3192 B sin utili
 
 ![Bloques físicos de un archivo con asignación contigua, enlazada e indexada; se distinguen posiciones y referencias.](../../recursos/imagenes/asignacion-bloques-ficheros.svg)
 
-Espacio libre: mapas de bits, listas u otras estructuras. Journaling: diario de cambios para recuperar consistencia, no garantiza conservar datos pendientes. Copy-on-write (CoW): escribe nuevas versiones en otras ubicaciones antes de actualizar referencias; facilita instantáneas en ciertos diseños.
+<mark>Espacio libre: mapas de bits, listas u otras estructuras. Journaling: diario de cambios para recuperar consistencia, no garantiza conservar datos pendientes. Copy-on-write (CoW): escribe nuevas versiones en otras ubicaciones antes de actualizar referencias; facilita instantáneas en ciertos diseños.</mark>
 
 Las instantáneas capturan un estado, la redundancia permite seguir funcionando ante ciertos fallos y las copias facilitan recuperar datos.
 
 ### 3.3. Rutas, enlaces y acceso
 
-Ruta absoluta: desde raíz; relativa: desde directorio actual u otra base. Enlace duro: otro nombre del mismo archivo. Simbólico: referencia a ruta, puede quedar roto. Restricciones de directorios, volúmenes y permisos según SO.
+<mark>Ruta absoluta: desde raíz; relativa: desde directorio actual u otra base. Enlace duro: otro nombre del mismo archivo. Simbólico: referencia a ruta, puede quedar roto. Restricciones de directorios, volúmenes y permisos según SO.</mark>
 
 | Característica | Windows | Unix/Linux |
 | --- | --- | --- |
@@ -346,14 +346,14 @@ Ruta absoluta: desde raíz; relativa: desde directorio actual u otra base. Enlac
 
 ### 4.1. Evolución y arquitectura
 
-Windows NT es la base de clientes y servidores modernos de Windows. Su núcleo es híbrido y utiliza multitarea preventiva, memoria virtual y protección de espacios de direcciones.
+<mark>Windows NT es la base de clientes y servidores modernos de Windows. Su núcleo es híbrido y utiliza multitarea preventiva, memoria virtual y protección de espacios de direcciones.</mark>
 
 | Familia | Características |
 | --- | --- |
-| Windows 95, 98 y Me | Familia histórica vinculada a MS-DOS. |
-| Windows NT, 2000 y XP | Evolución de la arquitectura NT; XP la extendió al mercado doméstico. |
-| Windows Vista, 7, 8, 10 y 11 | Ediciones cliente de la familia NT. |
-| Windows Server | Ediciones orientadas a servicios y administración de infraestructura. |
+| <mark>Windows 95, 98 y Me</mark> | <mark>Familia histórica vinculada a MS-DOS.</mark> |
+| <mark>Windows NT, 2000 y XP</mark> | <mark>Evolución de la arquitectura NT; XP la extendió al mercado doméstico.</mark> |
+| <mark>Windows Vista, 7, 8, 10 y 11</mark> | <mark>Ediciones cliente de la familia NT.</mark> |
+| <mark>Windows Server</mark> | <mark>Ediciones orientadas a servicios y administración de infraestructura.</mark> |
 
 **Arquitectura funcional de Windows NT**
 
@@ -394,7 +394,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-La <u>capa ejecutiva</u> (Windows Executive) agrupa los gestores de objetos, memoria, procesos e hilos, E/S y seguridad. El núcleo de bajo nivel se encarga de la planificación de hilos y las interrupciones. Ambos forman parte de `ntoskrnl.exe`. Los controladores en modo núcleo y la HAL (Hardware Abstraction Layer) no pertenecen a la capa ejecutiva. La HAL abstrae el hardware; Win32 es una API, no el núcleo.
+<mark>La <u>capa ejecutiva</u> (Windows Executive) agrupa los gestores de objetos, memoria, procesos e hilos, E/S y seguridad.</mark> El núcleo de bajo nivel se encarga de la planificación de hilos y las interrupciones. Ambos forman parte de `ntoskrnl.exe`. Los controladores en modo núcleo y la HAL (Hardware Abstraction Layer) no pertenecen a la capa ejecutiva. La HAL abstrae el hardware; Win32 es una API, no el núcleo.
 
 | Interfaz o tecnología | Contexto |
 | --- | --- |
@@ -404,11 +404,11 @@ La <u>capa ejecutiva</u> (Windows Executive) agrupa los gestores de objetos, mem
 | Fluent Design / WinUI | Lenguaje de diseño y tecnología de interfaz de Windows moderno; no son el núcleo ni todo el escritorio. |
 | WSL | Subsistema de Windows para ejecutar entornos Linux. |
 
-WSL (Windows Subsystem for Linux) 1 traduce llamadas al sistema de Linux. WSL 2 ejecuta un núcleo Linux en una máquina virtual ligera. `wsl -l -v` muestra las distribuciones instaladas y sus versiones de WSL.
+<mark>WSL (Windows Subsystem for Linux) 1 traduce llamadas al sistema de Linux. WSL 2 ejecuta un núcleo Linux en una máquina virtual ligera. `wsl -l -v` muestra las distribuciones instaladas y sus versiones de WSL.</mark>
 
 ### 4.2. Arranque, procesos y servicios
 
-En el arranque moderno, Windows Boot Manager lee la configuración de BCD (Boot Configuration Data) y ejecuta `winload.efi` en UEFI o `winload.exe` en BIOS. Este programa carga el núcleo y los controladores de arranque. Después arrancan los procesos y servicios del sistema.
+<mark>En el arranque moderno, Windows Boot Manager lee la configuración de BCD (Boot Configuration Data) y ejecuta `winload.efi` en UEFI o `winload.exe` en BIOS. Este programa carga el núcleo y los controladores de arranque. Después arrancan los procesos y servicios del sistema.</mark>
 
 | Componente | Función |
 | --- | --- |
@@ -416,7 +416,7 @@ En el arranque moderno, Windows Boot Manager lee la configuración de BCD (Boot 
 | `smss.exe` | Administrador de sesiones. |
 | `csrss.exe` | Subsistema de ejecución cliente/servidor de Windows. |
 | `wininit.exe` | Inicialización de la sesión del sistema. |
-| `services.exe` | Administrador de control de servicios (SCM). |
+| <mark>`services.exe`</mark> | <mark>Administrador de control de servicios (SCM).</mark> |
 | `lsass.exe` | Servicios de seguridad local y autenticación. |
 | `winlogon.exe` | Gestión del inicio de sesión interactivo. |
 | `explorer.exe` | Shell gráfico habitual del usuario. |
@@ -438,14 +438,14 @@ Server Core es una opción de instalación sin el escritorio completo. Nano Serv
 
 #### 4.2.1. Estados y planificación de hilos en Windows NT
 
-Windows planifica hilos; los del mismo proceso pueden estar en estados distintos.
+<mark>Windows planifica hilos; los del mismo proceso pueden estar en estados distintos.</mark>
 
 | Estado (`ThreadState` / ETW) | Código habitual | Significado |
 | --- | ---: | --- |
 | Initialized | 0 | Inicializado; aún no ha comenzado a ejecutarse. |
-| Ready | 1 | Disponible para ejecución; espera CPU. |
+| <mark>Ready</mark> | <mark>1</mark> | <mark>Disponible para ejecución; espera CPU.</mark> |
 | Running | 2 | Ejecutándose en un procesador lógico. |
-| Standby | 3 | Seleccionado como próximo hilo para un procesador. |
+| <mark>Standby</mark> | <mark>3</mark> | <mark>Seleccionado como próximo hilo para un procesador.</mark> |
 | Terminated | 4 | Ha finalizado. |
 | Waiting | 5 | Espera un evento o recurso. |
 | Transition | 6 | Pendiente de un recurso necesario distinto de la CPU. |
@@ -497,13 +497,13 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-Flechas continuas: ciclo principal; discontinuas: transiciones posibles. Planificación preventiva por prioridad de hilo; reparto de intervalos entre listos de igual prioridad. Suspensión mediante contador ≠ Standby/Transition. «No responde» no es un estado del planificador.
+<mark>Flechas continuas: ciclo principal; discontinuas: transiciones posibles. Planificación preventiva por prioridad de hilo; reparto de intervalos entre listos de igual prioridad. Suspensión mediante contador ≠ Standby/Transition. «No responde» no es un estado del planificador.</mark>
 
 #### 4.2.2. Creación de procesos y memoria en Windows
 
-La API Win32 `CreateProcess` crea un proceso nuevo para el ejecutable indicado, junto con su hilo principal. Devuelve identificadores y manejadores del proceso y del hilo. Objetos de sincronización de Win32 como los eventos, los mutex y los semáforos permiten coordinar hilos y procesos.
+<mark>La API Win32 `CreateProcess` crea un proceso nuevo para el ejecutable indicado, junto con su hilo principal. Devuelve identificadores y manejadores del proceso y del hilo. Objetos de sincronización de Win32 como los eventos, los mutex y los semáforos permiten coordinar hilos y procesos.</mark>
 
-El archivo de paginación `pagefile.sys` sirve de respaldo para determinadas páginas modificadas, amplía el límite de memoria comprometida del sistema y puede utilizarse para volcados de diagnóstico, según la configuración.
+<mark>El archivo de paginación `pagefile.sys` sirve de respaldo para determinadas páginas modificadas, amplía el límite de memoria comprometida del sistema y puede utilizarse para volcados de diagnóstico, según la configuración.</mark>
 
 ### 4.3. Directorios y rutas de Windows
 
@@ -528,13 +528,13 @@ C:\
             └── Roaming\
 ```
 
-Esquema habitual de una instalación de Windows de 64 bits; las ubicaciones, nombres mostrados y carpetas presentes pueden variar.
+<mark>Esquema habitual de una instalación de Windows de 64 bits; las ubicaciones, nombres mostrados y carpetas presentes pueden variar.</mark>
 
 | Directorio | Finalidad |
 | --- | --- |
-| Windows | Archivos del sistema operativo. |
-| `System32` | Binarios y bibliotecas nativos del sistema; en Windows x64 incluye componentes de 64 bits. |
-| `SysWOW64` | Componentes de 32 bits de la capa de compatibilidad WoW64 en Windows x64. |
+| <mark>Windows</mark> | <mark>Archivos del sistema operativo.</mark> |
+| <mark>`System32`</mark> | <mark>Binarios y bibliotecas nativos del sistema; en Windows x64 incluye componentes de 64 bits.</mark> |
+| <mark>`SysWOW64`</mark> | <mark>Componentes de 32 bits de la capa de compatibilidad WoW64 en Windows x64.</mark> |
 | `WinSxS` | Almacén de componentes del sistema. |
 | `Program Files` | Aplicaciones; habitualmente nativas en Windows x64. |
 | `Program Files (x86)` | Aplicaciones de 32 bits en Windows x64. |
@@ -601,20 +601,20 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-FAT32 admite archivos de hasta **4 GiB − 1 B**. El límite de volumen depende del tamaño de clúster, sector, implementación y herramienta de formateo; no debe confundirse con el límite de archivo ni con una restricción de una utilidad concreta. FAT no proporciona las ACL ni el journaling de NTFS.
+<mark>FAT32 admite archivos de hasta **4 GiB − 1 B**. El límite de volumen depende del tamaño de clúster, sector, implementación y herramienta de formateo; no debe confundirse con el límite de archivo ni con una restricción de una utilidad concreta.</mark> FAT no proporciona las ACL ni el journaling de NTFS.
 
 exFAT se usa en almacenamiento extraíble e intercambio de archivos. Utiliza un mapa de asignación y admite archivos que superan el límite de FAT32.
 
 | Sistema de archivos | Windows | macOS | Linux |
 | --- | --- | --- | --- |
-| FAT32 | Lectura y escritura. | Lectura y escritura. | Lectura y escritura. |
-| exFAT | Lectura y escritura. | Lectura y escritura nativas. | Lectura y escritura con controlador compatible. |
-| NTFS | Lectura y escritura nativas. | Lectura nativa; escritura no habilitada de forma general por defecto. | Lectura y escritura con controlador compatible. |
-| APFS | Sin soporte nativo ordinario. | Lectura y escritura nativas. | Soporte dependiente de herramientas externas. |
+| <mark>FAT32</mark> | <mark>Lectura y escritura.</mark> | <mark>Lectura y escritura.</mark> | <mark>Lectura y escritura.</mark> |
+| <mark>exFAT</mark> | <mark>Lectura y escritura.</mark> | <mark>Lectura y escritura nativas.</mark> | <mark>Lectura y escritura con controlador compatible.</mark> |
+| <mark>NTFS</mark> | <mark>Lectura y escritura nativas.</mark> | <mark>Lectura nativa; escritura no habilitada de forma general por defecto.</mark> | <mark>Lectura y escritura con controlador compatible.</mark> |
+| <mark>APFS</mark> | <mark>Sin soporte nativo ordinario.</mark> | <mark>Lectura y escritura nativas.</mark> | <mark>Soporte dependiente de herramientas externas.</mark> |
 
 #### 4.4.2. NTFS
 
-NTFS (New Technology File System): habitual en Windows moderno. MFT (Master File Table): registros con atributos de archivos y directorios.
+<mark>NTFS (New Technology File System): habitual en Windows moderno. MFT (Master File Table): registros con atributos de archivos y directorios.</mark>
 
 **Estructuras principales de NTFS**
 
@@ -657,13 +657,13 @@ flowchart TD
 
 | Estructura o función | Finalidad |
 | --- | --- |
-| `$MFT` | Registros de archivos y directorios. |
-| `$MFTMirr` | Copia de registros iniciales esenciales de la MFT. |
-| `$Bitmap` | Mapa de ocupación de clústeres. |
-| `$LogFile` | Diario de operaciones de metadatos para recuperación. |
-| `$Secure` | Almacena descriptores de seguridad compartidos. |
-| Diario USN | Registra cambios de archivos para aplicaciones y servicios; no es el mismo diario que `$LogFile`. |
-| ADS | Flujos de datos alternativos asociados a un archivo. |
+| <mark>`$MFT`</mark> | <mark>Registros de archivos y directorios.</mark> |
+| <mark>`$MFTMirr`</mark> | <mark>Copia de registros iniciales esenciales de la MFT.</mark> |
+| <mark>`$Bitmap`</mark> | <mark>Mapa de ocupación de clústeres.</mark> |
+| <mark>`$LogFile`</mark> | <mark>Diario de operaciones de metadatos para recuperación.</mark> |
+| <mark>`$Secure`</mark> | <mark>Almacena descriptores de seguridad compartidos.</mark> |
+| <mark>Diario USN</mark> | <mark>Registra cambios de archivos para aplicaciones y servicios; no es el mismo diario que `$LogFile`.</mark> |
+| <mark>ADS</mark> | <mark>Flujos de datos alternativos asociados a un archivo.</mark> |
 
 NTFS admite listas de control de acceso, enlaces duros, puntos de reanálisis, archivos dispersos, compresión y EFS (Encrypting File System) según las características del entorno. EFS cifra archivos mediante claves vinculadas a usuarios; BitLocker cifra volúmenes y no sustituye los permisos de acceso.
 
@@ -676,7 +676,7 @@ ReFS (Resilient File System): integridad, escalabilidad y resiliencia. Sumas de 
 | Sistema | Uso habitual | Características |
 | --- | --- | --- |
 | FAT12 / FAT16 | Soportes antiguos o pequeños. | Tabla FAT; sin ACL de NTFS. |
-| FAT32 | Intercambio y dispositivos compatibles. | Archivo máximo 4 GiB − 1 B. |
+| <mark>FAT32</mark> | <mark>Intercambio y dispositivos compatibles.</mark> | <mark>Archivo máximo 4 GiB − 1 B.</mark> |
 | exFAT | Memorias flash extraíbles. | Archivos grandes; sin ACL NTFS. |
 | NTFS | Volúmenes Windows. | MFT, diario y seguridad detallada. |
 | ReFS | Escenarios de datos compatibles. | Integridad y resiliencia. |
@@ -685,7 +685,7 @@ ReFS (Resilient File System): integridad, escalabilidad y resiliencia. Sumas de 
 
 ### 4.5. Registro, usuarios y seguridad
 
-<u>Registro de Windows</u>: base de datos jerárquica de configuración (claves, subclaves, valores). Hive: conjunto lógico de datos respaldado por archivos u otras fuentes.
+<mark><u>Registro de Windows</u>: base de datos jerárquica de configuración (claves, subclaves, valores). Hive: conjunto lógico de datos respaldado por archivos u otras fuentes.</mark>
 
 | Raíz | Contenido |
 | --- | --- |
@@ -701,27 +701,27 @@ Un SID (Security Identifier) identifica usuarios, grupos y otras entidades de se
 
 | Concepto | Función |
 | --- | --- |
-| DACL | Define permisos concedidos y denegados mediante entradas ACE. |
-| SACL | Define auditoría y otros controles de seguridad según la ACE. |
-| Herencia | Propaga entradas configuradas desde contenedores superiores. |
-| UAC | Controla la elevación de privilegios administrativos. |
-| EFS | Cifrado a nivel de archivo en NTFS. |
-| BitLocker | Cifrado de volumen en ediciones y configuraciones compatibles. |
+| <mark>DACL</mark> | <mark>Define permisos concedidos y denegados mediante entradas ACE.</mark> |
+| <mark>SACL</mark> | <mark>Define auditoría y otros controles de seguridad según la ACE.</mark> |
+| <mark>Herencia</mark> | <mark>Propaga entradas configuradas desde contenedores superiores.</mark> |
+| <mark>UAC</mark> | <mark>Controla la elevación de privilegios administrativos.</mark> |
+| <mark>EFS</mark> | <mark>Cifrado a nivel de archivo en NTFS.</mark> |
+| <mark>BitLocker</mark> | <mark>Cifrado de volumen en ediciones y configuraciones compatibles.</mark> |
 
 | Permiso NTFS básico | Alcance general |
 | --- | --- |
-| Control total | Incluye modificación de permisos y demás operaciones admitidas. |
-| Modificar | Lectura, escritura y eliminación. |
-| Lectura y ejecución | Lectura y ejecución de archivos, según objeto. |
-| Mostrar contenido | Enumeración de carpetas. |
-| Lectura | Consultar datos y atributos según permisos. |
-| Escritura | Crear o modificar datos según permisos. |
+| <mark>Control total</mark> | <mark>Incluye modificación de permisos y demás operaciones admitidas.</mark> |
+| <mark>Modificar</mark> | <mark>Lectura, escritura y eliminación.</mark> |
+| <mark>Lectura y ejecución</mark> | <mark>Lectura y ejecución de archivos, según objeto.</mark> |
+| <mark>Mostrar contenido</mark> | <mark>Enumeración de carpetas.</mark> |
+| <mark>Lectura</mark> | <mark>Consultar datos y atributos según permisos.</mark> |
+| <mark>Escritura</mark> | <mark>Crear o modificar datos según permisos.</mark> |
 
 Permisos efectivos: token, orden de ACE, herencia y privilegios. SMB: deben autorizar tanto el recurso compartido como el sistema de archivos. Una denegación explícita puede prevalecer según orden de evaluación de ACL.
 
 #### 4.5.1. Active Directory y directivas de grupo
 
-En un grupo de trabajo, cada equipo gestiona sus cuentas locales. El hive `SAM` almacena la información de esas cuentas, incluidos los hashes de contraseña. En un dominio, las identidades se administran de forma centralizada mediante [Active Directory Domain Services](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services).
+<mark>En un grupo de trabajo, cada equipo gestiona sus cuentas locales. El hive `SAM` almacena la información de esas cuentas, incluidos los hashes de contraseña. En un dominio, las identidades se administran de forma centralizada mediante [Active Directory Domain Services](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services).</mark>
 
 #### 4.5.2. Protección y administración
 
@@ -738,19 +738,19 @@ Hives bajo HKLM: SAM, SYSTEM, SOFTWARE y SECURITY; `NTUSER.DAT` respalda gran pa
 | Administración de discos (`diskmgmt.msc`) | Discos, particiones y volúmenes. |
 | Administrador de dispositivos (`devmgmt.msc`) | Dispositivos y controladores. |
 | Visor de eventos (`eventvwr.msc`) | Registros de aplicaciones, sistema y seguridad. |
-| Servicios (`services.msc`) | Estado y configuración de servicios. |
+| <mark>Servicios (`services.msc`)</mark> | <mark>Estado y configuración de servicios.</mark> |
 | Programador de tareas (`taskschd.msc`) | Ejecución programada de tareas. |
 | Editor del registro (`regedit.exe`) | Consulta y modificación de claves. |
 | Directiva de grupo local (`gpedit.msc`) | Políticas locales, según edición. |
 | Monitor de rendimiento (`perfmon.exe`) | Contadores y seguimiento de rendimiento. |
-| Monitor de recursos (`resmon.exe`) | CPU, memoria, disco y red. |
+| <mark>Monitor de recursos (`resmon.exe`)</mark> | <mark>CPU, memoria, disco y red.</mark> |
 | Información del sistema (`msinfo32.exe`) | Configuración de hardware y software. |
 
-MMC (Microsoft Management Console) aloja complementos administrativos. No todas las consolas están disponibles en todas las ediciones.
+<mark>MMC (Microsoft Management Console) aloja complementos administrativos. No todas las consolas están disponibles en todas las ediciones.</mark>
 
 ### 4.7. Consola CMD
 
-CMD (`cmd.exe`): intérprete de Windows, comandos internos y programas externos. Scripts .bat/.cmd. FOR: variables con %% en scripts, % en consola.
+<mark>CMD (`cmd.exe`): intérprete de Windows, comandos internos y programas externos. Scripts .bat/.cmd. FOR: variables con %% en scripts, % en consola.</mark>
 
 Cambios, reparaciones y borrados: verificar destino y disponer de autorización administrativa cuando proceda.
 
@@ -758,9 +758,9 @@ Cambios, reparaciones y borrados: verificar destino y disponer de autorización 
 
 | Comando | Función y opciones relevantes |
 | --- | --- |
-| `dir` | Lista archivos; `/a` incluye los ocultos y de sistema, admite filtros por atributos; `/s` recorre subdirectorios. |
+| <mark>`dir`</mark> | <mark>Lista archivos; `/a` incluye los ocultos y de sistema, admite filtros por atributos; `/s` recorre subdirectorios.</mark> |
 | `cd` / `chdir` | Cambia directorio; `/d` cambia también unidad. |
-| `tree` | Árbol de directorios; `/f` incluye archivos. |
+| <mark>`tree`</mark> | <mark>Árbol de directorios; `/f` incluye archivos.</mark> |
 | `md` / `mkdir` | Crea directorios. |
 | `rd` / `rmdir` | Elimina directorios; `/s` elimina el árbol y exige precaución. |
 | `copy` | Copia archivos. |
@@ -775,7 +775,7 @@ Cambios, reparaciones y borrados: verificar destino y disponer de autorización 
 | `fc` | Compara archivos. |
 | `attrib` | Consulta o modifica atributos; +h activa oculto, `-h` lo retira. |
 | `where` | Localiza archivos o ejecutables según opciones y rutas. |
-| `mklink` | Crea enlaces simbólicos; `/h` crea enlace duro, `/j` unión de directorio. |
+| <mark>`mklink`</mark> | <mark>Crea enlaces simbólicos; `/h` crea enlace duro, `/j` unión de directorio.</mark> |
 
 ```bat
 dir /a "%USERPROFILE%"
@@ -816,7 +816,7 @@ CHKDSK sin modificadores de reparación realiza una comprobación; la reparació
 
 | Procesos, servicios y sistema | Función |
 | --- | --- |
-| `tasklist` | Lista procesos; `/svc` muestra servicios asociados. |
+| <mark>`tasklist`</mark> | <mark>Lista procesos; `/svc` muestra servicios asociados.</mark> |
 | `taskkill` | Finaliza procesos por PID o nombre; `/f` fuerza. |
 | `start` | Inicia un programa o una nueva ventana según sintaxis. |
 | `sc query` | Consulta servicios y su estado. |
@@ -854,7 +854,7 @@ SFC con `/verifyonly` verifica sin reparar y requiere una consola elevada. DISM 
 | `net localgroup` | Consulta o administra grupos locales. |
 | `net accounts` | Consulta políticas de cuentas; admite cambios con opciones autorizadas. |
 | `icacls` | Consulta y modifica DACL de archivos y directorios. |
-| `takeown` | Permite asumir propiedad con autorización; no concede automáticamente todos los permisos. |
+| <mark>`takeown`</mark> | <mark>Permite asumir propiedad con autorización; no concede automáticamente todos los permisos.</mark> |
 | `runas` | Ejecuta un programa con otras credenciales; no equivale a elevación UAC. |
 | `certutil` | Consulta certificados y realiza operaciones criptográficas, como `-hashfile`. |
 
@@ -904,9 +904,9 @@ CMD expone el código de retorno mediante `ERRORLEVEL`; su interpretación depen
 
 ### 4.8. PowerShell
 
-PowerShell: shell y lenguaje de automatización orientado a objetos. Windows PowerShell 5.1: .NET Framework; PowerShell 7: .NET moderno, multiplataforma. Funciones y módulos según plataforma/versión.
+<mark>PowerShell: shell y lenguaje de automatización orientado a objetos. Windows PowerShell 5.1: .NET Framework; PowerShell 7: .NET moderno, multiplataforma. Funciones y módulos según plataforma/versión.</mark>
 
-Cmdlets: patrón Verb-Noun. Canalización de objetos entre cmdlets; comandos nativos intercambian texto o bytes según versión/contexto.
+<mark>Cmdlets: patrón Verb-Noun. Canalización de objetos entre cmdlets; comandos nativos intercambian texto o bytes según versión/contexto.</mark>
 
 #### 4.8.1. Archivos, directorios y texto
 
@@ -933,15 +933,15 @@ Get-ChildItem -Path . -File |
     Select-Object Name, Length
 ```
 
-Archivos de más de 1 MiB del directorio actual; `1MB` = 1024² bytes en PowerShell.
+<mark>Archivos de más de 1 MiB del directorio actual; `1MB` = 1024² bytes en PowerShell.</mark>
 
 #### 4.8.2. Administración del sistema
 
 | Procesos, servicios y diagnóstico | Función |
 | --- | --- |
-| `Get-Process` | Consulta procesos. |
+| <mark>`Get-Process`</mark> | <mark>Consulta procesos.</mark> |
 | `Start-Process` / `Stop-Process` | Inicia o termina procesos. |
-| `Get-Service` | Consulta servicios. |
+| <mark>`Get-Service`</mark> | <mark>Consulta servicios.</mark> |
 | `Start-Service` / `Stop-Service` | Inicia o detiene servicios. |
 | `Get-CimInstance` | Consulta información mediante CIM. |
 | `Get-WinEvent` | Consulta eventos de Windows. |
@@ -955,7 +955,7 @@ Archivos de más de 1 MiB del directorio actual; `1MB` = 1024² bytes en PowerSh
 | Almacenamiento y recuperación | Función |
 | --- | --- |
 | `Get-Disk` / `Get-Partition` / `Get-Volume` | Consulta dispositivos, particiones y volúmenes. |
-| `Get-PSDrive` | Unidades de proveedores y unidades de archivos. |
+| <mark>`Get-PSDrive`</mark> | <mark>Unidades de proveedores y unidades de archivos.</mark> |
 | `New-VHD` / `Mount-VHD` | Crea o monta disco virtual; requiere herramientas Hyper-V compatibles. |
 | `Initialize-Disk` / `New-Partition` / `Format-Volume` | Inicializa, particiona y formatea; verificar destino y practicar en discos virtuales aislados. |
 | `Checkpoint-Computer` | Crea un punto de restauración en sistemas cliente compatibles. |
@@ -1019,13 +1019,13 @@ Variables `$`; `$_`: objeto actual; `$env:`: entorno. Comparación: `-eq`, `-ne`
 
 ### 5.1. Origen, familias y arquitectura
 
-Unix: multiusuario y multitarea. POSIX: interfaces y comportamientos portables; marca UNIX: certificaciones de The Open Group. Linux: núcleo tipo Unix, no derivado directamente de su código. Distribución: núcleo, utilidades, bibliotecas, gestor de paquetes y otros componentes.
+<mark>Unix: multiusuario y multitarea. POSIX: interfaces y comportamientos portables; marca UNIX: certificaciones de The Open Group. Linux: núcleo tipo Unix, no derivado directamente de su código. Distribución: núcleo, utilidades, bibliotecas, gestor de paquetes y otros componentes.</mark>
 
 | Familia | Características |
 | --- | --- |
 | Unix comerciales | AIX, HP-UX y Solaris, entre otros sistemas históricos o vigentes. |
 | BSD | FreeBSD, OpenBSD y NetBSD; familia de sistemas de tipo Unix. |
-| GNU/Linux | Núcleo Linux y espacio de usuario que frecuentemente incorpora herramientas GNU. |
+| <mark>GNU/Linux</mark> | <mark>Núcleo Linux y espacio de usuario que frecuentemente incorpora herramientas GNU.</mark> |
 | Debian / Ubuntu | Distribuciones de la familia DEB/APT. |
 | RHEL / Fedora | Distribuciones de la familia RPM/DNF. |
 | SUSE / openSUSE | Familia RPM con Zypper. |
@@ -1076,13 +1076,13 @@ Linux: núcleo monolítico modular; VFS (Virtual File System): interfaz común d
 
 macOS: Darwin/XNU; Finder, Aqua, Cocoa, llavero, FileVault (cifrado de volumen), Time Machine (copias). APFS sucedió a HFS+. Homebrew: gestor de terceros. Boot Camp: Mac Intel, no todos los Mac.
 
-En macOS, el Monitor de Actividad muestra la presión de memoria, la memoria comprimida y el espacio de intercambio utilizado. El sistema puede comprimir datos en RAM para dejar espacio libre a otras aplicaciones.
+<mark>En macOS, el Monitor de Actividad muestra la presión de memoria, la memoria comprimida y el espacio de intercambio utilizado. El sistema puede comprimir datos en RAM para dejar espacio libre a otras aplicaciones.</mark>
 
 #### 5.1.1. Creación de procesos y memoria en Unix y Linux
 
-En sistemas Unix y compatibles con POSIX, `fork()` crea un proceso hijo. Si la llamada tiene éxito, el padre recibe el PID del hijo y el hijo recibe 0. Si falla, devuelve −1 al padre y la creación se cancela. En Linux, la copia en escritura (copy-on-write) permite compartir inicialmente páginas privadas y copiarlas cuando se modifican.
+<mark>En sistemas Unix y compatibles con POSIX, `fork()` crea un proceso hijo. Si la llamada tiene éxito, el padre recibe el PID del hijo y el hijo recibe 0. Si falla, devuelve −1 al padre y la creación se cancela.</mark> En Linux, la copia en escritura (copy-on-write) permite compartir inicialmente páginas privadas y copiarlas cuando se modifican.
 
-Una llamada exitosa a `execve()` sustituye la imagen del proceso por la de otro programa y conserva el PID. Cuando un hijo termina, el padre puede recoger su estado de salida con `wait()` o `waitpid()`. El hijo terminado permanece como proceso zombi mientras el sistema conserva ese estado pendiente de recogida. Las señales notifican eventos a los procesos, como una petición de terminación.
+<mark>Una llamada exitosa a `execve()` sustituye la imagen del proceso por la de otro programa y conserva el PID. Cuando un hijo termina, el padre puede recoger su estado de salida con `wait()` o `waitpid()`.</mark> El hijo terminado permanece como proceso zombi mientras el sistema conserva ese estado pendiente de recogida. Las señales notifican eventos a los procesos, como una petición de terminación.
 
 En Linux, un archivo o una partición de intercambio (swap) permite respaldar páginas de memoria que el sistema retira de la RAM. La prioridad relativa y los estados de las tareas se explican en [5.8.6. Procesos, memoria y rendimiento](#586-procesos-memoria-y-rendimiento).
 
@@ -1126,20 +1126,20 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-GRUB: cargador habitual, no obligatorio. Initramfs: sistema de archivos temporal para localizar raíz real mediante herramientas y controladores. PID 1: systemd en muchas distribuciones; alternativas SysVinit y OpenRC.
+<mark>GRUB: cargador habitual, no obligatorio. Initramfs: sistema de archivos temporal para localizar raíz real mediante herramientas y controladores. PID 1: systemd en muchas distribuciones; alternativas SysVinit y OpenRC.</mark>
 
 | Objetivo systemd | Función |
 | --- | --- |
 | `rescue.target` | Entorno de rescate. |
 | `multi-user.target` | Sistema multiusuario sin exigir escritorio gráfico. |
-| `graphical.target` | Entorno multiusuario con inicio gráfico. |
+| <mark>`graphical.target`</mark> | <mark>Entorno multiusuario con inicio gráfico.</mark> |
 | `poweroff.target` / `reboot.target` | Apagado y reinicio. |
 
 SysV: niveles 0 apagado, 1 monousuario, 6 reinicio; 2–5 según distribución. systemd: unidades .service, .socket, .timer, .mount, .target. Iniciar ≠ habilitar inicio futuro.
 
 ### 5.3. Jerarquía de directorios
 
-FHS (Filesystem Hierarchy Standard): convenciones de ubicación. Árbol único con raíz `/`; sistemas adicionales mediante puntos de montaje.
+<mark>FHS (Filesystem Hierarchy Standard): convenciones de ubicación. Árbol único con raíz `/`; sistemas adicionales mediante puntos de montaje.</mark>
 
 ```text
 /
@@ -1179,9 +1179,9 @@ FHS (Filesystem Hierarchy Standard): convenciones de ubicación. Árbol único c
 | `/bin` | Órdenes esenciales para usuarios. |
 | `/sbin` | Órdenes esenciales de administración. |
 | `/lib, /lib64` | Bibliotecas esenciales y, según organización, módulos del núcleo. |
-| `/boot` | Núcleo, initramfs y archivos de arranque. |
+| <mark>`/boot`</mark> | <mark>Núcleo, initramfs y archivos de arranque.</mark> |
 | `/dev` | Nodos de dispositivos. |
-| `/etc` | Configuración específica del equipo. |
+| <mark>`/etc`</mark> | <mark>Configuración específica del equipo.</mark> |
 | `/home` | Directorios personales ordinarios. |
 | `/root` | Directorio personal del administrador root. |
 | `/usr` | Programas, bibliotecas y datos compartibles instalados. |
@@ -1194,7 +1194,7 @@ FHS (Filesystem Hierarchy Standard): convenciones de ubicación. Árbol único c
 | `/run` | Estado temporal desde el arranque. |
 | `/mnt` | Punto de montaje temporal. |
 | `/media` | Puntos de montaje de medios extraíbles. |
-| `/proc` | Sistema virtual de procesos e información del núcleo. |
+| <mark>`/proc`</mark> | <mark>Sistema virtual de procesos e información del núcleo.</mark> |
 | `/sys` | Sistema virtual que expone objetos y dispositivos del núcleo. |
 
 En distribuciones con usr-merge, `/bin`, `/sbin` y `/lib` pueden ser enlaces a ubicaciones bajo `/usr`. `/proc` y `/sys` no son directorios de archivos persistentes ordinarios.
@@ -1203,8 +1203,8 @@ En distribuciones con usr-merge, `/bin`, `/sbin` y `/lib` pueden ser enlaces a u
 
 | Archivo | Función |
 | --- | --- |
-| `/etc/passwd` | Cuentas, UID, GID, directorio personal y shell. |
-| `/etc/shadow` | Hashes de contraseña y parámetros de caducidad; acceso restringido. |
+| <mark>`/etc/passwd`</mark> | <mark>Cuentas, UID, GID, directorio personal y shell.</mark> |
+| <mark>`/etc/shadow`</mark> | <mark>Hashes de contraseña y parámetros de caducidad; acceso restringido.</mark> |
 | `/etc/group` | Grupos y miembros adicionales. |
 | `/etc/gshadow` | Información protegida de grupos, cuando existe. |
 | `/etc/fstab` | Sistemas de archivos y opciones de montaje declaradas. |
@@ -1218,14 +1218,14 @@ En distribuciones con usr-merge, `/bin`, `/sbin` y `/lib` pueden ser enlaces a u
 | `/etc/redhat-release` | Identificación específica de Red Hat Enterprise Linux y distribuciones compatibles; `cat /etc/redhat-release` muestra su contenido. |
 | `/etc/crontab` | Configuración de tareas periódicas del sistema con cron, si se utiliza. |
 
-La información de cuentas también puede proceder de servicios de red. `/var/log` contiene registros persistentes cuando la configuración los almacena allí; systemd-journald puede usar almacenamiento persistente o volátil.
+<mark>La información de cuentas también puede proceder de servicios de red. `/var/log` contiene registros persistentes cuando la configuración los almacena allí; systemd-journald puede usar almacenamiento persistente o volátil.</mark>
 
 | Ámbito | Archivos y directorios relevantes |
 | --- | --- |
 | Inicio de sesión y shell | `/etc/profile`, `~/.profile`, `~/.bash_profile`, `~/.bashrc`, `~/.bash_history`; el archivo global bashrc depende de distribución. |
-| Creación de usuarios | `/etc/skel`, `/etc/login.defs`, `/etc/default/useradd`; PASS_MAX_DAYS configura la duración máxima predeterminada de contraseñas de cuentas nuevas en herramientas compatibles. |
+| <mark>Creación de usuarios</mark> | <mark>`/etc/skel`, `/etc/login.defs`, `/etc/default/useradd`; PASS_MAX_DAYS configura la duración máxima predeterminada de contraseñas de cuentas nuevas en herramientas compatibles.</mark> |
 | Límites | `/etc/security/limits.conf`, `/etc/security/limits.d/`. |
-| Repositorios APT | `/etc/apt/sources.list`, `/etc/apt/sources.list.d/`. |
+| <mark>Repositorios APT</mark> | <mark>`/etc/apt/sources.list`, `/etc/apt/sources.list.d/`.</mark> |
 | Paquetes RPM | `/etc/yum.repos.d/`. |
 | Arranque clásico | `/etc/inittab`, `/etc/init.d/`, directorios rcN.d según distribución. |
 | systemd | `/etc/systemd/system/`, `/usr/lib/systemd/system/` o `/lib/systemd/system/`. |
@@ -1238,31 +1238,31 @@ La información de cuentas también puede proceder de servicios de red. `/var/lo
 
 | Archivo virtual | Información o comportamiento |
 | --- | --- |
-| `/proc/cpuinfo` | Procesadores y características. |
-| `/proc/meminfo` | Estadísticas de memoria. |
-| `/proc/interrupts` | Interrupciones. |
-| `/proc/filesystems` | Tipos de sistemas de archivos reconocidos. |
-| `/proc/PID/fd/` | Descriptores abiertos del proceso correspondiente. |
-| `/dev/null` | Descarta escrituras; las lecturas devuelven fin de archivo. |
-| `/dev/zero` | Las lecturas generan bytes cero. |
-| `/dev/random` y `/dev/urandom` | Fuentes de bytes aleatorios del núcleo. |
+| <mark>`/proc/cpuinfo`</mark> | <mark>Procesadores y características.</mark> |
+| <mark>`/proc/meminfo`</mark> | <mark>Estadísticas de memoria.</mark> |
+| <mark>`/proc/interrupts`</mark> | <mark>Interrupciones.</mark> |
+| <mark>`/proc/filesystems`</mark> | <mark>Tipos de sistemas de archivos reconocidos.</mark> |
+| <mark>`/proc/PID/fd/`</mark> | <mark>Descriptores abiertos del proceso correspondiente.</mark> |
+| <mark>`/dev/null`</mark> | <mark>Descarta escrituras; las lecturas devuelven fin de archivo.</mark> |
+| <mark>`/dev/zero`</mark> | <mark>Las lecturas generan bytes cero.</mark> |
+| <mark>`/dev/random` y `/dev/urandom`</mark> | <mark>Fuentes de bytes aleatorios del núcleo.</mark> |
 
 ### 5.5. Sistemas de archivos Unix y Linux
 
 #### 5.5.1. VFS, inodos y tipos de archivos
 
-<u>Inodo</u> (Unix tradicional y muchos sistemas Linux): metadatos y referencias a bloques/extents. Directorio: nombres → números de inodo; nombre no necesariamente en inodo. Superbloque: características globales.
+<mark><u>Inodo</u> (Unix tradicional y muchos sistemas Linux): metadatos y referencias a bloques/extents. Directorio: nombres → números de inodo; nombre no necesariamente en inodo. Superbloque: características globales.</mark>
 
-Enlaces duros: mismo inodo; `unlink` elimina un nombre, no los datos mientras existan otros enlaces o descriptores abiertos. Simbólico: identidad propia, apunta a ruta.
+<mark>Enlaces duros: mismo inodo; `unlink` elimina un nombre, no los datos mientras existan otros enlaces o descriptores abiertos. Simbólico: identidad propia, apunta a ruta.</mark>
 
 | Indicador en ls `-l` | Tipo |
 | --- | --- |
 | - | Archivo regular. |
 | d | Directorio. |
-| l | Enlace simbólico. |
+| <mark>l</mark> | <mark>Enlace simbólico.</mark> |
 | b | Dispositivo de bloques. |
 | c | Dispositivo de caracteres. |
-| p | Tubería con nombre (FIFO). |
+| <mark>p</mark> | <mark>Tubería con nombre (FIFO).</mark> |
 | s | Socket. |
 
 Descriptor: identificador de un recurso abierto por un proceso. 0 entrada estándar (stdin), 1 salida (stdout), 2 error (stderr).
@@ -1271,7 +1271,7 @@ Descriptor: identificador de un recurso abierto por un proceso. 0 entrada están
 | --- | --- |
 | `atime` | Último acceso, sujeto a opciones de montaje. |
 | `mtime` | Última modificación de datos. |
-| `ctime` | Último cambio de estado o metadatos del inodo; no es fecha de creación. |
+| <mark>`ctime`</mark> | <mark>Último cambio de estado o metadatos del inodo; no es fecha de creación.</mark> |
 | `btime` / `birth` | Fecha de creación, si el sistema la conserva y expone. |
 
 Los enlaces duros ordinarios no cruzan sistemas de archivos y normalmente no se permiten sobre directorios. Los simbólicos sí pueden referenciar otras rutas o sistemas montados. `ls -li` muestra números de inodo y `stat` permite consultar metadatos y enlaces.
@@ -1332,13 +1332,13 @@ Límites de archivo/volumen según bloque, características, arquitectura e impl
 | Sistema | Características |
 | --- | --- |
 | XFS | Sistema con journaling de metadatos, extensiones y escalabilidad; habitual en servidores. |
-| Btrfs | Copy-on-write, subvolúmenes, instantáneas, sumas de comprobación y perfiles de redundancia. |
+| <mark>Btrfs</mark> | <mark>Copy-on-write, subvolúmenes, instantáneas, sumas de comprobación y perfiles de redundancia.</mark> |
 | ZFS | Integra sistema de archivos y gestión de almacenamiento, CoW, sumas de comprobación, snapshots y pools; OpenZFS se instala por separado en Linux. |
 | F2FS | Diseñado para almacenamiento flash. |
 | JFS | Sistema con journaling de origen IBM. |
 | ReiserFS | Sistema histórico con journaling; retirado de versiones recientes del kernel Linux. |
 | UFS | Familia tradicional de sistemas de archivos Unix/BSD. |
-| SquashFS | Sistema comprimido de solo lectura, habitual en imágenes de distribución. |
+| <mark>SquashFS</mark> | <mark>Sistema comprimido de solo lectura, habitual en imágenes de distribución.</mark> |
 | ISO 9660 / UDF | Medios ópticos e imágenes compatibles. |
 | vfat / exFAT | Intercambio con soportes FAT y exFAT. |
 | NTFS | Acceso mediante controladores compatibles; las funciones varían según implementación. |
@@ -1349,8 +1349,8 @@ Las instantáneas de Btrfs y ZFS pueden depender del dispositivo o pool de orige
 
 | Sistema | Uso |
 | --- | --- |
-| procfs | Información de procesos y parámetros del núcleo en `/proc`. |
-| sysfs | Información de dispositivos y objetos del núcleo en `/sys`. |
+| <mark>procfs</mark> | <mark>Información de procesos y parámetros del núcleo en `/proc`.</mark> |
+| <mark>sysfs</mark> | <mark>Información de dispositivos y objetos del núcleo en `/sys`.</mark> |
 | devtmpfs | Nodos de dispositivos, habitualmente combinado con udev. |
 | tmpfs | Sistema temporal respaldado por memoria y, cuando procede, swap. |
 | NFS | Acceso remoto a archivos mediante Network File System. |
@@ -1358,7 +1358,7 @@ Las instantáneas de Btrfs y ZFS pueden depender del dispositivo o pool de orige
 | OverlayFS | Superposición de capas, frecuente en contenedores. |
 | FUSE | Marco para implementar sistemas de archivos en espacio de usuario. |
 
-Swap: intercambio de memoria, no sistema de archivos de documentos.
+<mark>Swap: intercambio de memoria, no sistema de archivos de documentos.</mark>
 
 ### 5.6. Dispositivos, particiones y montaje
 
@@ -1368,10 +1368,10 @@ Swap: intercambio de memoria, no sistema de archivos de documentos.
 | `/dev/sda1` | Primera partición de ese dispositivo. |
 | `/dev/nvme0n1` | Espacio de nombres de un dispositivo NVMe. |
 | `/dev/nvme0n1p1` | Primera partición de ese espacio de nombres. |
-| `/dev/loop0` | Dispositivo de bucle asociado normalmente a un archivo. |
+| <mark>`/dev/loop0`</mark> | <mark>Dispositivo de bucle asociado normalmente a un archivo.</mark> |
 | `/dev/mapper/...` | Dispositivos gestionados por device mapper, entre otros LVM o cifrado. |
 
-UUID/LABEL: identifican sistemas de archivos independientemente de cambios de nombre del dispositivo. PARTUUID: identifica partición, no sistema de archivos.
+<mark>UUID/LABEL: identifican sistemas de archivos independientemente de cambios de nombre del dispositivo. PARTUUID: identifica partición, no sistema de archivos.</mark>
 
 Un volumen lógico de LVM puede alojar un sistema de archivos que se incorpora al árbol de directorios mediante un punto de montaje. La [administración de volúmenes LVM](../bloque-04-sistemas-y-comunicaciones/tema-01.md#34-discos-y-sistemas-de-archivos) incluye la gestión de sus capas y la ampliación de un volumen.
 
@@ -1415,7 +1415,7 @@ Campos: nombre, marcador de contraseña, UID, GID, comentario, home, shell. `x`:
 
 #### 5.7.2. Permisos ordinarios
 
-Linux aplica permisos tradicionales al propietario (u), grupo (g) y otros (o).
+<mark>Linux aplica permisos tradicionales al propietario (u), grupo (g) y otros (o).</mark>
 
 | Permiso | Valor | Archivo | Directorio |
 | --- | ---: | --- | --- |
@@ -1447,26 +1447,26 @@ Borrar un nombre: normalmente permisos del directorio contenedor, no escritura d
 
 | Bit especial | Valor octal adicional | Efecto |
 | --- | ---: | --- |
-| SUID | 4000 | En ejecutables admitidos, ejecución con UID efectivo del propietario. |
-| SGID | 2000 | En ejecutables, GID efectivo del grupo; en directorios, herencia habitual de grupo. |
-| Sticky bit | 1000 | En directorios compartidos, restringe quién puede eliminar o renombrar entradas. |
+| <mark>SUID</mark> | <mark>4000</mark> | <mark>En ejecutables admitidos, ejecución con UID efectivo del propietario.</mark> |
+| <mark>SGID</mark> | <mark>2000</mark> | <mark>En ejecutables, GID efectivo del grupo; en directorios, herencia habitual de grupo.</mark> |
+| <mark>Sticky bit</mark> | <mark>1000</mark> | <mark>En directorios compartidos, restringe quién puede eliminar o renombrar entradas.</mark> |
 
-Un directorio de temporales puede tener modo 1777; la escritura compartida no implica permiso para eliminar archivos ajenos. SUID y SGID se muestran como s o S; sticky como t o T, según exista el permiso de ejecución correspondiente.
+<mark>Un directorio de temporales puede tener modo 1777; la escritura compartida no implica permiso para eliminar archivos ajenos. SUID y SGID se muestran como s o S; sticky como t o T, según exista el permiso de ejecución correspondiente.</mark>
 
-Sin ACL predeterminada en el directorio padre, la umask elimina bits del modo solicitado al crear un archivo o directorio. Se calcula con una operación AND con la máscara complementada. Con umask 0027, un archivo solicitado con 0666 queda en 0640 y un directorio solicitado con 0777 queda en 0750.
+<mark>Sin ACL predeterminada en el directorio padre, la umask elimina bits del modo solicitado al crear un archivo o directorio.</mark> Se calcula con una operación AND con la máscara complementada. Con umask 0027, un archivo solicitado con 0666 queda en 0640 y un directorio solicitado con 0777 queda en 0750.
 
-Si el directorio padre tiene una ACL predeterminada, Linux hereda esa ACL y elimina los permisos que el modo solicitado excluye. En ese caso, la umask no interviene. El modo solicitado sigue marcando el máximo de permisos en la creación.
+<mark>Si el directorio padre tiene una ACL predeterminada, Linux hereda esa ACL y elimina los permisos que el modo solicitado excluye. En ese caso, la umask no interviene. El modo solicitado sigue marcando el máximo de permisos en la creación.</mark>
 
 | Control de acceso obligatorio (MAC) | Características |
 | --- | --- |
 | SELinux | Políticas basadas en etiquetas. |
 | AppArmor | Políticas basadas en perfiles. |
 
-La máscara de una ACL limita los permisos efectivos de usuarios nombrados y grupos de la clase de grupo. Los permisos tradicionales (DAC) y las políticas obligatorias (MAC) son mecanismos complementarios.
+<mark>La máscara de una ACL limita los permisos efectivos de usuarios nombrados y grupos de la clase de grupo. Los permisos tradicionales (DAC) y las políticas obligatorias (MAC) son mecanismos complementarios.</mark>
 
 ### 5.8. Shell y comandos Unix/Linux
 
-En Bash, `$PWD` contiene la ruta del directorio de trabajo actual y `pwd` la muestra. `wc -l fichero` cuenta directamente los caracteres de fin de línea, al igual que `cat fichero | wc -l`.
+<mark>En Bash, `$PWD` contiene la ruta del directorio de trabajo actual y `pwd` la muestra. `wc -l fichero` cuenta directamente los caracteres de fin de línea, al igual que `cat fichero | wc -l`.</mark>
 
 Shell: intérprete de órdenes. sh: interfaz histórica/POSIX según implementación; Bash, Dash, Zsh, Ksh y Fish difieren. Ejemplos con Bash/GNU/Linux; opciones GNU no universales en Unix/POSIX.
 
@@ -1488,7 +1488,7 @@ Vi/Vim: editores modales. `i` inserción, Esc normal; `:w` guardar, `:q` salir s
 | `cp` | Copia; `-r` recursiva, `-a` conserva atributos según implementación, `-i` solicita confirmación antes de sobrescribir. |
 | `mv` | Mueve o renombra; `-i` solicita confirmación antes de sobrescribir. |
 | `rm` | Elimina nombres; `-r` recursivo, `-f` omite determinados avisos y errores, `-i` solicita confirmación. |
-| `ln` | Crea enlace duro; `-s` crea simbólico. |
+| <mark>`ln`</mark> | <mark>Crea enlace duro; `-s` crea simbólico.</mark> |
 | `stat` | Consulta metadatos. |
 | `file` | Intenta identificar el tipo de archivo. |
 | `find` | Busca por `-name`, `-type`, `-user`, `-perm`, `-size`, `-mtime` y otros criterios. |
@@ -1511,9 +1511,9 @@ find ./practica -type f -name '*.txt'
 
 El ejemplo crea dos archivos de práctica si no existen; cp puede sobrescribir la copia existente. No se emplea sudo. Evitar rm recursivo sobre rutas desconocidas; un borrado desde la terminal no suele pasar por la papelera.
 
-En `find`, `-name` usa patrones glob y `-regex` utiliza expresiones regulares según la implementación. `find ./practica -type f -name '*.txt' -exec stat {} \;` muestra los metadatos de cada archivo de texto encontrado.
+<mark>En `find`, `-name` usa patrones glob y `-regex` utiliza expresiones regulares según la implementación. `find ./practica -type f -name '*.txt' -exec stat {} \;` muestra los metadatos de cada archivo de texto encontrado.</mark>
 
-En GNU `find`, `find . -type f -mtime -3` selecciona archivos modificados hace menos de tres periodos completos de 24 horas. `find . -type d -perm -0002` selecciona directorios con el bit de escritura para otros activado, independientemente de los demás bits.
+<mark>En GNU `find`, `find . -type f -mtime -3` selecciona archivos modificados hace menos de tres periodos completos de 24 horas. `find . -type d -perm -0002` selecciona directorios con el bit de escritura para otros activado, independientemente de los demás bits.</mark>
 
 #### 5.8.2. Texto, búsqueda y filtrado
 
@@ -1532,7 +1532,7 @@ En GNU `find`, `find . -type f -mtime -3` selecciona archivos modificados hace m
 | `sed` | Editor de flujos; `sed 's/antiguo/nuevo/g'` sustituye coincidencias sin modificar el archivo original (salvo `-i`). |
 | `awk` | Procesamiento de registros, campos y patrones. |
 | `diff` / `cmp` | Compara archivos por líneas o bytes. |
-| `tee` | Duplica entrada hacia salida y archivo; `-a` añade. |
+| <mark>`tee`</mark> | <mark>Duplica entrada hacia salida y archivo; `-a` añade.</mark> |
 | `xargs` | Construye argumentos a partir de entrada; -0 admite delimitador nulo. |
 | `nl` | Numera líneas; `-ba` incluye líneas vacías. |
 | `paste` / `join` | Combina columnas o registros por un campo común (join requiere orden adecuado). |
@@ -1567,8 +1567,8 @@ El orden depende de la configuración regional; en una configuración habitual e
 | `groupadd` / `groupmod` / `groupdel` | Administra grupos locales. |
 | `chage` | Consulta y modifica caducidad de contraseñas en sistemas compatibles; `chage -l usuario` lista los datos de expiración. |
 | `gpasswd -d usuario grupo` / `deluser usuario grupo` | Retira la pertenencia suplementaria a un grupo; la segunda forma corresponde a Debian y derivados. |
-| `chmod` | Cambia permisos mediante modo simbólico u octal. |
-| `chown` / `chgrp` | Cambia propietario o grupo autorizado. |
+| <mark>`chmod`</mark> | <mark>Cambia permisos mediante modo simbólico u octal.</mark> |
+| <mark>`chown` / `chgrp`</mark> | <mark>Cambia propietario o grupo autorizado.</mark> |
 | `umask` | Consulta o cambia máscara de creación de la shell. |
 | `getfacl` / `setfacl` | Consulta o configura ACL, si están disponibles. |
 | `su` | Cambia identidad mediante autenticación según políticas. |
@@ -1584,7 +1584,7 @@ id
 getent passwd
 ```
 
-El primer `chmod` establece rw-r-----; el segundo añade ejecución al propietario y resulta rwxr----- (740). Añadir el bit de ejecución no transforma un archivo de texto ordinario en un programa válido. Los cambios de propietario suelen requerir privilegios; usermod `-aG` añade grupos suplementarios sin sustituir los anteriores, a diferencia de `-G` sin `-a`.
+<mark>El primer `chmod` establece rw-r-----; el segundo añade ejecución al propietario y resulta rwxr----- (740).</mark> Añadir el bit de ejecución no transforma un archivo de texto ordinario en un programa válido. <mark>Los cambios de propietario suelen requerir privilegios; usermod `-aG` añade grupos suplementarios sin sustituir los anteriores, a diferencia de `-G` sin `-a`.</mark>
 
 `setfacl -m u:ana:r-- ./practica/informe.txt` concede una entrada ACL de lectura a la usuaria ana, si existe y el ejecutor tiene autorización. `getfacl` muestra el resultado efectivo; `setfacl -x u:ana ./practica/informe.txt` retira esa entrada y `-b` elimina las entradas extendidas. La opción `chmod` `--reference` copia el modo de otro archivo en GNU `chmod`, no todas sus ACL. Los cambios recursivos con `chmod` o `chown` deben delimitarse cuidadosamente.
 
@@ -1592,7 +1592,7 @@ El primer `chmod` establece rw-r-----; el segundo añade ejecución al propietar
 
 | Comando | Función |
 | --- | --- |
-| `lsblk` | Enumera dispositivos de bloques; `-f` muestra información de sistemas de archivos. |
+| <mark>`lsblk`</mark> | <mark>Enumera dispositivos de bloques; `-f` muestra información de sistemas de archivos.</mark> |
 | `blkid` | Identifica tipos y UUID; información completa puede requerir privilegios. |
 | `df` | Espacio disponible en sistemas montados; `-h` tamaños legibles, `-i` inodos. |
 | `du` | Estima ocupación de archivos y directorios; `-sh` resume. |
@@ -1604,7 +1604,7 @@ El primer `chmod` establece rw-r-----; el segundo añade ejecución al propietar
 | `e2fsck` | Comprueba ext2, ext3 y ext4; normalmente fuera de montaje. |
 | `tune2fs` | Consulta y ajusta parámetros de ext. |
 | `xfs_repair` | Repara XFS, normalmente desmontado. |
-| `btrfs filesystem` / `btrfs subvolume` | Consulta y administra sistemas Btrfs y subvolúmenes. |
+| <mark>`btrfs filesystem` / `btrfs subvolume`</mark> | <mark>Consulta y administra sistemas Btrfs y subvolúmenes.</mark> |
 | `swapon --show` | Muestra áreas de intercambio activas. |
 | `sync` | Solicita escritura de datos pendientes en almacenamiento. |
 | `dd` | Copia datos a bajo nivel; puede sobrescribir un dispositivo completo. |
@@ -1624,7 +1624,7 @@ swapon --show
 
 | Comando | Función |
 | --- | --- |
-| `tar` | Agrupa archivos; `-c` crea, `-t` lista, `-x` extrae, `-f` indica archivo. |
+| <mark>`tar`</mark> | <mark>Agrupa archivos; `-c` crea, `-t` lista, `-x` extrae, `-f` indica archivo.</mark> |
 | `gzip` / `gunzip` | Comprime o descomprime flujos GZIP. |
 | `bzip2` / `bunzip2` | Compresión BZIP2. |
 | `xz` / `unxz` | Compresión XZ. |
@@ -1639,24 +1639,24 @@ sha256sum practica.tar.gz
 rsync -avn ./practica/ ./destino/
 ```
 
-Las opciones tar `-z`, `-j` y `-J` seleccionan habitualmente GZIP, BZIP2 y XZ en GNU tar. El ejemplo `rsync` simula la copia; la barra final del origen indica copiar su contenido. `--delete` puede eliminar elementos del destino y requiere revisar el alcance.
+<mark>Las opciones tar `-z`, `-j` y `-J` seleccionan habitualmente GZIP, BZIP2 y XZ en GNU tar. El ejemplo `rsync` simula la copia; la barra final del origen indica copiar su contenido. `--delete` puede eliminar elementos del destino y requiere revisar el alcance.</mark>
 
 #### 5.8.6. Procesos, memoria y rendimiento
 
-`ps -ef` muestra procesos con formato completo; una tubería a `grep "$USER"` filtra las líneas que contienen el nombre del usuario, incluso coincidencias en otros campos. Para seleccionar procesos por identidad se utilizan `ps -u usuario` (usuario efectivo) o `ps -U usuario` (usuario real).
+<mark>`ps -ef` muestra procesos con formato completo; una tubería a `grep "$USER"` filtra las líneas que contienen el nombre del usuario, incluso coincidencias en otros campos. Para seleccionar procesos por identidad se utilizan `ps -u usuario` (usuario efectivo) o `ps -U usuario` (usuario real).</mark>
 
 | Comando | Función |
 | --- | --- |
-| `ps` | Lista procesos; `ps` aux muestra una vista amplia estilo BSD. |
+| <mark>`ps`</mark> | <mark>Lista procesos; `ps` aux muestra una vista amplia estilo BSD.</mark> |
 | `top` / `htop` | Monitor interactivo de recursos; htop puede requerir instalación. |
 | `pstree` | Árbol de procesos, si está disponible. |
 | `pgrep` / `pkill` | Busca o señaliza procesos por criterios. |
-| `kill` | Envía señales por PID; por defecto SIGTERM. |
+| <mark>`kill`</mark> | <mark>Envía señales por PID; por defecto SIGTERM.</mark> |
 | `killall` | Señaliza por nombre en Linux; su semántica difiere en algunos Unix. |
 | `jobs` | Trabajos de la shell actual. |
 | `bg` / `fg` | Continúa en segundo plano o trae al primer plano. |
 | `nohup` | Ejecuta con tratamiento de SIGHUP; no envía automáticamente al fondo. |
-| `nice` / `renice` | Ajusta prioridad nice en tareas compatibles. |
+| <mark>`nice` / `renice`</mark> | <mark>Ajusta prioridad nice en tareas compatibles.</mark> |
 | `free` | Información de memoria y swap. |
 | `vmstat` | Estadísticas de procesos, memoria, E/S y CPU. |
 | `uptime` | Tiempo activo y carga media. |
@@ -1667,12 +1667,12 @@ Las opciones tar `-z`, `-j` y `-J` seleccionan habitualmente GZIP, BZIP2 y XZ en
 | --- | --- |
 | SIGHUP (1 en Linux) | Desconexión de terminal o recarga según programa. |
 | SIGINT (2) | Interrupción; habitualmente Ctrl+C. |
-| SIGTERM (15) | Solicita terminación controlada. |
+| <mark>SIGTERM (15)</mark> | <mark>Solicita terminación controlada.</mark> |
 | SIGKILL (9) | Terminación forzada; no puede capturarse ni ignorarse. |
 | SIGSTOP | Detiene el proceso; no puede capturarse ni ignorarse. |
 | SIGCONT | Continúa un proceso detenido. |
 
-Los nombres de señales son preferibles a números cuando se busca portabilidad. En Linux, el valor nice habitual va de −20 a +19; valores menores favorecen la prioridad relativa de planificación normal. Reducir nice suele requerir privilegios.
+<mark>Los nombres de señales son preferibles a números cuando se busca portabilidad. En Linux, el valor nice habitual va de −20 a +19; valores menores favorecen la prioridad relativa de planificación normal. Reducir nice suele requerir privilegios.</mark>
 
 **Estados de tareas en Linux**
 
@@ -1681,7 +1681,7 @@ Linux: `task_struct` por tarea, planifica entidades de ejecución incluidos hilo
 | Código | Estado | Significado |
 | --- | --- | --- |
 | R | Running / Runnable | En ejecución o listo en la cola de ejecución. |
-| S | Interruptible sleep | Espera que puede finalizar por un evento o una señal pertinente. |
+| <mark>S</mark> | <mark>Interruptible sleep</mark> | <mark>Espera que puede finalizar por un evento o una señal pertinente.</mark> |
 | D | Uninterruptible sleep | Espera no interrumpible, frecuentemente de E/S. |
 | T | Stopped | Detenido por control de trabajos o señal de parada. |
 | t | Tracing stop | Detenido durante depuración o trazado. |
@@ -1739,7 +1739,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-T y t: paradas distintas; I y X no son etapas ordinarias de tareas de usuario. Flecha discontinua: recogida automática. Zombi: terminado, conserva información de salida hasta `wait`/`waitpid` o recogida automática. Huérfano: pierde padre, adoptado por PID 1 o subreaper; puede seguir ejecutándose.
+<mark>T y t: paradas distintas; I y X no son etapas ordinarias de tareas de usuario. Flecha discontinua: recogida automática. Zombi: terminado, conserva información de salida hasta `wait`/`waitpid` o recogida automática. Huérfano: pierde padre, adoptado por PID 1 o subreaper; puede seguir ejecutándose.</mark>
 
 SIGKILL pendiente no garantiza terminación inmediata en espera no interrumpible.
 
@@ -1769,9 +1769,9 @@ En `ps`, la columna STAT puede añadir indicadores al código principal. `ps -eo
 | `systemctl status` | Estado de una unidad systemd. |
 | `systemctl list-units` | Unidades cargadas; `--type=service` filtra servicios. |
 | `systemctl start` / `systemctl stop` | Inicia o detiene unidad. |
-| `systemctl enable` / `systemctl disable` | Configura inicio según dependencias de instalación; no inicia o detiene por sí solo. |
+| <mark>`systemctl enable` / `systemctl disable`</mark> | <mark>Configura inicio según dependencias de instalación; no inicia o detiene por sí solo.</mark> |
 | `systemctl restart` / `systemctl reload` | Reinicia o solicita recarga compatible. |
-| `journalctl` | Consulta diario; `-u` filtra unidad, `-b` arranque actual. |
+| <mark>`journalctl`</mark> | <mark>Consulta diario; `-u` filtra unidad, `-b` arranque actual.</mark> |
 | `dmesg` | Mensajes del núcleo, sujeto a restricciones de acceso. |
 | `crontab -l` | Lista tareas cron del usuario. |
 | `crontab -e` | Edita tareas del usuario. |
@@ -1789,7 +1789,7 @@ cat /etc/os-release
 
 | Familia | Gestión de paquetes |
 | --- | --- |
-| Debian / Ubuntu | apt update refresca índices, apt install instala, apt upgrade actualiza paquetes; `dpkg` `-l` lista y `dpkg` `-i` instala un paquete local. |
+| <mark>Debian / Ubuntu</mark> | <mark>apt update refresca índices, apt install instala, apt upgrade actualiza paquetes; `dpkg` `-l` lista y `dpkg` `-i` instala un paquete local.</mark> |
 | Fedora / RHEL | `dnf` search, install, upgrade y remove; `rpm` `-qa` consulta paquetes instalados. |
 | SUSE | `zypper` refresh, install, update y remove. |
 | Arch | `pacman` `-S` instala, `-Q` consulta, `-Syu` sincroniza y actualiza el sistema. |
@@ -1797,7 +1797,7 @@ cat /etc/os-release
 
 Las órdenes de instalación o actualización requieren autorización y repositorios configurados. Los gestores de alto nivel resuelven dependencias; `dpkg` y `rpm` operan sobre paquetes con un alcance diferente. No se mezclan comandos de distintas distribuciones como si fueran equivalentes ejecutables en todas.
 
-Un `crontab` de usuario contiene cinco campos de tiempo y la orden: minuto, hora, día del mes, mes y día de la semana. El `crontab` del sistema añade un campo de usuario. Ejemplo de usuario:
+<mark>Un `crontab` de usuario contiene cinco campos de tiempo y la orden: minuto, hora, día del mes, mes y día de la semana. El `crontab` del sistema añade un campo de usuario. Ejemplo de usuario:</mark>
 
 ```text
 30 8 * * 1-5 /usr/bin/date
@@ -1852,7 +1852,7 @@ Netfilter es la infraestructura de filtrado de paquetes del núcleo Linux. `ipta
 | `>` / `>>` | Redirige salida sobrescribiendo o añadiendo. |
 | `<` | Redirige entrada desde un archivo. |
 | 2> / 2>&1 | Redirige error o lo dirige al destino actual de salida estándar. |
-| Pipe | Conecta salida estándar con entrada de otra orden. |
+| <mark>Pipe</mark> | <mark>Conecta salida estándar con entrada de otra orden.</mark> |
 | `&&` / `\|\|` | Ejecuta la siguiente orden si la anterior tiene éxito o falla, respectivamente. |
 | `&` | Ejecuta una lista de órdenes de forma asíncrona. |
 | `$?` | Código de salida de la última orden o pipeline. |
@@ -1884,7 +1884,7 @@ El script presupone Bash y no modifica datos. Los comandos pueden guardarse en u
 | Mover | `move` | `mv` |
 | Eliminar archivo | `del` | `rm` |
 | Mostrar contenido | `type` | `cat` |
-| Buscar texto | `findstr` | `grep` |
+| <mark>Buscar texto</mark> | <mark>`findstr`</mark> | <mark>`grep`</mark> |
 | Buscar ejecutable | `where` | `command -v` |
 | Listar procesos | `tasklist` | `ps` |
 | Terminar proceso | `taskkill` | `kill` |
@@ -1896,14 +1896,14 @@ El script presupone Bash y no modifica datos. Los comandos pueden guardarse en u
 | Comprobar volumen | `chkdsk` | `fsck` específico |
 | Información del equipo | `systeminfo` | `uname` y `/etc/os-release` |
 
-La tabla establece equivalencias funcionales, no sintácticas ni exactas. PowerShell dispone de cmdlets propios y algunos alias coincidentes con comandos Unix, pero no reproduce necesariamente sus opciones.
+<mark>La tabla establece equivalencias funcionales, no sintácticas ni exactas. PowerShell dispone de cmdlets propios y algunos alias coincidentes con comandos Unix, pero no reproduce necesariamente sus opciones.</mark>
 
 | Aspecto | Windows | Unix/Linux |
 | --- | --- | --- |
-| Núcleo | Windows NT, híbrido. | Linux monolítico modular; otros Unix tienen diseños propios. |
+| <mark>Núcleo</mark> | <mark>Windows NT, híbrido.</mark> | <mark>Linux monolítico modular; otros Unix tienen diseños propios.</mark> |
 | Estados de ejecución | Ready y Running separados; estados de hilo adicionales. | R agrupa ejecutable y en ejecución; S y D distinguen esperas; Z identifica zombis. |
-| Sistemas habituales | NTFS, FAT32, exFAT, ReFS. | ext4, XFS, Btrfs, entre otros. |
-| Configuración | Registro y archivos de configuración. | Archivos, bases de datos y servicios de configuración. |
+| <mark>Sistemas habituales</mark> | <mark>NTFS, FAT32, exFAT, ReFS.</mark> | <mark>ext4, XFS, Btrfs, entre otros.</mark> |
+| <mark>Configuración</mark> | <mark>Registro y archivos de configuración.</mark> | <mark>Archivos, bases de datos y servicios de configuración.</mark> |
 | Seguridad | SID, token, DACL, privilegios, UAC. | UID/GID, modos, ACL, capacidades y MAC. |
 | Automatización | CMD, PowerShell y API. | Shells, scripts y herramientas de sistema. |
 | Gestión de servicios | SCM. | systemd u otros sistemas de inicio. |
@@ -1912,7 +1912,7 @@ La tabla establece equivalencias funcionales, no sintácticas ni exactas. PowerS
 
 ### 7.1. Características
 
-SO móviles: pantallas táctiles, sensores, radio, autonomía, flash, ciclos de vida adaptados. Permisos, aislamiento, firma de código, servicios en segundo plano y distribución de aplicaciones.
+<mark>SO móviles: pantallas táctiles, sensores, radio, autonomía, flash, ciclos de vida adaptados. Permisos, aislamiento, firma de código, servicios en segundo plano y distribución de aplicaciones.</mark>
 
 | Aspecto | Particularidad |
 | --- | --- |
@@ -1924,7 +1924,7 @@ SO móviles: pantallas táctiles, sensores, radio, autonomía, flash, ciclos de 
 
 ### 7.2. Android
 
-Android: núcleo Linux adaptado. AOSP (Android Open Source Project): base abierta; servicios comerciales de Google y otros componentes pueden ser propietarios. Personalizaciones: MIUI/HyperOS (Xiaomi), One UI (Samsung), OriginOS (vivo). PenPoint OS: SO independiente para dispositivos con lápiz; MeeGo: plataforma Linux móvil histórica. Android 4.1–4.3: Jelly Bean. Kotlin: lenguaje.
+<mark>Android: núcleo Linux adaptado. AOSP (Android Open Source Project): base abierta; servicios comerciales de Google y otros componentes pueden ser propietarios.</mark> Personalizaciones: MIUI/HyperOS (Xiaomi), One UI (Samsung), OriginOS (vivo). PenPoint OS: SO independiente para dispositivos con lápiz; MeeGo: plataforma Linux móvil histórica. Android 4.1–4.3: Jelly Bean. Kotlin: lenguaje.
 
 **Arquitectura simplificada de Android**
 
@@ -1966,15 +1966,15 @@ flowchart TD
 
 | Componente | Función |
 | --- | --- |
-| ART | Android Runtime; ejecuta código DEX mediante técnicas de compilación e interpretación. |
-| Framework | API y servicios de aplicaciones. |
-| Binder | Mecanismo de comunicación entre procesos de Android. |
-| HAL | Abstracción de componentes de hardware. |
-| Núcleo Linux | Procesos, memoria, red, dispositivos y protección. |
+| <mark>ART</mark> | <mark>Android Runtime; ejecuta código DEX mediante técnicas de compilación e interpretación.</mark> |
+| <mark>Framework</mark> | <mark>API y servicios de aplicaciones.</mark> |
+| <mark>Binder</mark> | <mark>Mecanismo de comunicación entre procesos de Android.</mark> |
+| <mark>HAL</mark> | <mark>Abstracción de componentes de hardware.</mark> |
+| <mark>Núcleo Linux</mark> | <mark>Procesos, memoria, red, dispositivos y protección.</mark> |
 
-Dalvik: entorno histórico anterior a ART. Android asigna por defecto un identificador de usuario Linux (UID) a cada aplicación para aislar sus recursos. SELinux añade controles obligatorios. Los permisos peligrosos pueden requerir autorización del usuario según la versión y la API. APK es un paquete instalable. AAB es un formato de publicación para generar APK.
+<mark>Dalvik: entorno histórico anterior a ART. Android asigna por defecto un identificador de usuario Linux (UID) a cada aplicación para aislar sus recursos.</mark> SELinux añade controles obligatorios. Los permisos peligrosos pueden requerir autorización del usuario según la versión y la API. APK es un paquete instalable. AAB es un formato de publicación para generar APK.
 
-Android clasifica los procesos según su importancia para el usuario. Protege los procesos de primer plano y puede finalizar los procesos que mantiene en caché para liberar memoria cuando la necesitan aplicaciones activas.
+<mark>Android clasifica los procesos según su importancia para el usuario. Protege los procesos de primer plano y puede finalizar los procesos que mantiene en caché para liberar memoria cuando la necesitan aplicaciones activas.</mark>
 
 | Ubicación conceptual | Función |
 | --- | --- |
@@ -1985,11 +1985,11 @@ Android clasifica los procesos según su importancia para el usuario. Protege lo
 
 Android puede usar ext4 y F2FS según el dispositivo. El cifrado basado en archivos (FBE) permite proteger datos con claves distintas, algunas disponibles solo tras el desbloqueo.
 
-ADB (Android Debug Bridge) permite desarrollar y diagnosticar aplicaciones en dispositivos autorizados. `adb devices` lista dispositivos, `adb shell` abre una shell remota y `adb install` instala un APK. `adb push` copia del ordenador al dispositivo y `adb pull` del dispositivo al ordenador.
+<mark>ADB (Android Debug Bridge) permite desarrollar y diagnosticar aplicaciones en dispositivos autorizados. `adb devices` lista dispositivos, `adb shell` abre una shell remota y `adb install` instala un APK. `adb push` copia del ordenador al dispositivo y `adb pull` del dispositivo al ordenador.</mark>
 
 | Componente de un APK | Finalidad |
 | --- | --- |
-| AndroidManifest.xml | Declara componentes, permisos y requisitos. |
+| <mark>AndroidManifest.xml</mark> | <mark>Declara componentes, permisos y requisitos.</mark> |
 | classes.dex | Código DEX de la aplicación. |
 | res/ y resources.arsc | Recursos y tabla compilada de recursos. |
 | assets/ | Archivos incluidos para acceso por la aplicación. |
@@ -2001,7 +2001,7 @@ NDK (Native Development Kit) complementa al SDK con herramientas para desarrolla
 
 ### 7.3. iOS y iPadOS
 
-iOS/iPadOS: Darwin y núcleo híbrido XNU (Mach, BSD, I/O Kit), frameworks propios, aislamiento, firma de código y permisos.
+<mark>iOS/iPadOS: Darwin y núcleo híbrido XNU (Mach, BSD, I/O Kit), frameworks propios, aislamiento, firma de código y permisos.</mark>
 
 **Arquitectura conceptual de iOS e iPadOS**
 
@@ -2042,7 +2042,7 @@ flowchart TD
 
 APFS: CoW de metadatos e instantáneas. Los volúmenes de un contenedor APFS comparten el espacio disponible, sujeto a las reservas y cuotas que se configuren. La protección de datos utiliza claves, clases de protección y mecanismos hardware. Las aplicaciones tienen acceso restringido a la jerarquía de archivos.
 
-iOS y iPadOS pueden avisar a las aplicaciones de que hay poca memoria para que liberen recursos. Si la presión de memoria persiste, el sistema puede terminar una aplicación para recuperar memoria e identificarlo en un informe jetsam.
+<mark>iOS y iPadOS pueden avisar a las aplicaciones de que hay poca memoria para que liberen recursos. Si la presión de memoria persiste, el sistema puede terminar una aplicación para recuperar memoria e identificarlo en un informe jetsam.</mark>
 
 UIKit/SwiftUI (declarativo): interfaces; Foundation: tipos y servicios básicos; Xcode: IDE y simulación; Swift/Objective-C: lenguajes. Multiplataforma: React Native, Flutter (Dart), .NET MAUI, híbridas WebView. Históricas: Xamarin, PhoneGap. PWA: web con posible instalación y uso sin conexión según navegador/aplicación.
 
@@ -2053,7 +2053,7 @@ UIKit/SwiftUI (declarativo): interfaces; Foundation: tipos y servicios básicos;
 | HarmonyOS | Familia de sistemas de Huawei cuya arquitectura y compatibilidad dependen de la generación y edición. |
 | Windows Phone / Windows 10 Mobile | Plataformas históricas de Microsoft, ya fuera del desarrollo ordinario. |
 
-MDM (Mobile Device Management): dispositivos/políticas; MAM (Mobile Application Management): aplicaciones/datos; MIM: información móvil; EMM: gestión empresarial integrada; UEM: distintas clases de terminales.
+<mark>MDM (Mobile Device Management): dispositivos/políticas; MAM (Mobile Application Management): aplicaciones/datos; MIM: información móvil; EMM: gestión empresarial integrada; UEM: distintas clases de terminales.</mark>
 
 | Modelo | Propiedad y uso |
 | --- | --- |

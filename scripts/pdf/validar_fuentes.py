@@ -34,6 +34,39 @@ def leer(ruta):
     return ruta.read_text(encoding="utf-8")
 
 
+def validar_resaltado(lineas, visibles):
+    """El rotulador solo puede envolver texto dentro de un párrafo o celda."""
+    en_fuentes = False
+    for numero, (linea, visible) in enumerate(zip(lineas, visibles), 1):
+        if not visible:
+            continue
+        if linea.startswith("## Fuentes normativas y oficiales"):
+            en_fuentes = True
+        # Los backticks pueden mostrar etiquetas HTML como código literal.
+        texto = re.sub(r"(\x60+).*?\1", "CÓDIGO", linea)
+        if not re.search(r"</?mark\b", texto, re.I):
+            continue
+        prefijo = f"línea {numero}: resaltado"
+        exigir(not re.search(r"</?mark\b", re.sub(r"</?mark\b[^>]*>", "", texto, flags=re.I), re.I),
+               prefijo + " etiqueta incompleta")
+        exigir(not en_fuentes and not re.match(r"^\s*#", texto)
+               and not IMAGEN.search(texto), prefijo + " fuera del contenido")
+        celdas_markdown = re.split(r"(?<!\\)\|", texto) if texto.startswith("|") else [texto]
+        for celda in celdas_markdown:
+            estado = None
+            for marca in re.finditer(r"</?mark\b[^>]*>", celda, re.I):
+                if marca[0] == "<mark>":
+                    exigir(estado is None, prefijo + " anidado")
+                    estado = marca.end()
+                elif marca[0] == "</mark>":
+                    exigir(estado is not None and celda[estado:marca.start()].strip(),
+                           prefijo + " vacío o cierre sin apertura")
+                    estado = None
+                else:
+                    exigir(False, prefijo + " debe usar etiquetas simples sin atributos")
+            exigir(estado is None, prefijo + " sin cierre en el párrafo o celda")
+
+
 def validar_apunte(fuente, titulo, bloque):
     lineas = fuente.splitlines()
     exigir(bool(lineas) and lineas[0] == titulo, "Título distinto del programa")
@@ -43,6 +76,7 @@ def validar_apunte(fuente, titulo, bloque):
     h1 = [s for s, visible in zip(lineas, visibles)
           if visible and re.match(r"^ {0,3}# ", s)]
     exigir(h1 == [titulo], "Debe existir un único H1")
+    validar_resaltado(lineas, visibles)
 
 
 def texto_no_vacio(valor):

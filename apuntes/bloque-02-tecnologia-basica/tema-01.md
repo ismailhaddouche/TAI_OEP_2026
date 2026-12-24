@@ -4,19 +4,19 @@
 
 ## 1. Informática básica
 
-La <u>informática</u> estudia el tratamiento automático de la información. Un ordenador es una máquina programable que recibe, almacena y procesa datos.
+<mark>La <u>informática</u> estudia el tratamiento automático de la información. Un ordenador es una máquina programable que recibe, almacena y procesa datos.</mark>
 
 ### 1.1. Datos, información y tratamiento
 
 | Concepto | Definición |
 | --- | --- |
 | Dato | Representación de un hecho, valor o símbolo susceptible de tratamiento. |
-| Información | Datos interpretados en un contexto que les atribuye significado. |
+| <mark>Información</mark> | <mark>Datos interpretados en un contexto que les atribuye significado.</mark> |
 | Instrucción | Operación codificada que puede ejecutar un procesador. |
 | Programa | Conjunto organizado de instrucciones destinado a realizar una tarea. |
 | Algoritmo | Secuencia finita y definida de operaciones para resolver un problema. |
 
-Tratamiento automático: captura, validación, transformación, almacenamiento, recuperación y comunicación de datos. La salida puede ser una nueva entrada.
+<mark>Tratamiento automático: captura, validación, transformación, almacenamiento, recuperación y comunicación de datos. La salida puede ser una nueva entrada.</mark>
 
 ### 1.2. Hardware, software y firmware
 
@@ -28,7 +28,7 @@ Tratamiento automático: captura, validación, transformación, almacenamiento, 
 | Software de desarrollo | Compiladores, intérpretes, depuradores y herramientas de programación. |
 | Firmware | Software de bajo nivel, almacenado habitualmente en memoria no volátil, que inicializa o controla un dispositivo. |
 
-El firmware no volátil puede actualizarse. Los controladores permiten al SO utilizar los dispositivos; no son firmware.
+<mark>El firmware no volátil puede actualizarse. Los controladores permiten al SO utilizar los dispositivos; no son firmware.</mark>
 
 ### 1.3. Clasificación de los sistemas de computación
 
@@ -42,7 +42,7 @@ El firmware no volátil puede actualizarse. Los controladores permiten al SO uti
 | Sistema embebido | Computación integrada en un producto con una función concreta. |
 | Dispositivo móvil | Equipo de uso móvil, como un teléfono inteligente o una tableta, con restricciones de energía y tamaño. |
 
-Las categorías se solapan. Históricamente, miniordenador: equipo intermedio multiusuario; microordenador: equipo con microprocesador como CPU (p. ej., PC).
+<mark>Las categorías se solapan. Históricamente, miniordenador: equipo intermedio multiusuario; microordenador: equipo con microprocesador como CPU (p. ej., PC).</mark>
 
 Evolución histórica de la tecnología: válvulas de vacío → transistores → circuitos integrados (CI) → microprocesadores.
 
@@ -50,14 +50,14 @@ Evolución histórica de la tecnología: válvulas de vacío → transistores �
 
 ### 2.1. Información analógica y digital
 
-Analógica: magnitud continua. Digital: símbolos discretos (0 y 1 en informática binaria).
+<mark>Analógica: magnitud continua. Digital: símbolos discretos (0 y 1 en informática binaria).</mark>
 
 ![Señal continua, muestras en instantes discretos y cuantificación a cuatro niveles codificados con dos bits.](../../recursos/imagenes/digitalizacion-senal.svg)
 
 La digitalización de una señal analógica comprende tres operaciones:
 
 - Muestreo: medición del valor de la señal en instantes determinados.
-- Cuantificación: asignación de cada muestra a un nivel discreto.
+- <mark>Cuantificación: asignación de cada muestra a un nivel discreto.</mark>
 - Codificación: representación de los niveles mediante símbolos, normalmente bits.
 
 ### 2.2. Unidades de información
@@ -72,7 +72,7 @@ La digitalización de una señal analógica comprende tres operaciones:
 
 | Unidad decimal (SI) | Equivalencia | Unidad binaria (IEC) | Equivalencia |
 | --- | --- | --- | --- |
-| Kilobyte (kB) | 10³ B | Kibibyte (KiB) | 2¹⁰ B |
+| <mark>Kilobyte (kB)</mark> | <mark>10³ B</mark> | <mark>Kibibyte (KiB)</mark> | <mark>2¹⁰ B</mark> |
 | Megabyte (MB) | 10⁶ B | Mebibyte (MiB) | 2²⁰ B |
 | Gigabyte (GB) | 10⁹ B | Gibibyte (GiB) | 2³⁰ B |
 | Terabyte (TB) | 10¹² B | Tebibyte (TiB) | 2⁴⁰ B |
@@ -83,17 +83,17 @@ La digitalización de una señal analógica comprende tres operaciones:
 | Ronnabyte (RB) | 10²⁷ B | Robibyte (RiB) | 2⁹⁰ B |
 | Quettabyte (QB) | 10³⁰ B | Quebibyte (QiB) | 2¹⁰⁰ B |
 
-- SI (Sistema Internacional): cada salto multiplica por 1 000. IEC (International Electrotechnical Commission): cada salto binario multiplica por 1 024.
-- 1 kB = 1 000 B; 1 KiB = 1 024 B; 1 MiB = 1 048 576 B.
+- <mark>SI (Sistema Internacional): cada salto multiplica por 1 000. IEC (International Electrotechnical Commission): cada salto binario multiplica por 1 024.</mark>
+- <mark>1 kB = 1 000 B; 1 KiB = 1 024 B; 1 MiB = 1 048 576 B.</mark>
 - Para pasar a una unidad inferior, multiplicar; a una superior, dividir.
-- Ejemplo: 3 MiB = 3 × 1 024² = 3 145 728 B.
+- <mark>Ejemplo: 3 MiB = 3 × 1 024² = 3 145 728 B.</mark>
 - 100 Mbit/s ÷ 8 = 12,5 MB/s. b = bit; B = byte.
 
 Los prefijos ronna y quetta se añadieron al SI en 2022; robi y quebi se incorporaron en IEC 80000-13:2025.
 
 ### 2.3. Sistemas de numeración
 
-En base b, cada cifra se multiplica por b elevada a su posición (0 para la unidad, aumentando hacia la izquierda).
+<mark>En base b, cada cifra se multiplica por b elevada a su posición (0 para la unidad, aumentando hacia la izquierda).</mark>
 
 | Sistema | Base | Dígitos |
 | --- | --- | --- |
@@ -152,7 +152,7 @@ Método alternativo: descomposición en potencias de 2.
 | Potencia | 2⁵ | 2⁴ | 2³ | 2² | 2¹ | 2⁰ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Valor | 32 | 16 | 8 | 4 | 2 | 1 |
-| Bit | 1 | 0 | 1 | 1 | 0 | 1 |
+| <mark>Bit</mark> | <mark>1</mark> | <mark>0</mark> | <mark>1</mark> | <mark>1</mark> | <mark>0</mark> | <mark>1</mark> |
 
 De mayor a menor: 45 − 32 = 13; 16 no cabe; 13 − 8 = 5; 5 − 4 = 1; 2 no cabe; 1 − 1 = 0. Así, 45 = 32 + 8 + 4 + 1.
 
@@ -177,7 +177,7 @@ Restos de abajo arriba (13 = D): **45₁₀ = 2D₁₆**.
 **De binario, octal o hexadecimal a decimal**
 
 1. Numerar las posiciones desde la derecha (0, 1, 2…).
-2. Multiplicar cada cifra por base^posición (A–F = 10–15).
+2. <mark>Multiplicar cada cifra por base^posición (A–F = 10–15).</mark>
 3. Sumar los productos.
 
 | Conversión | Desarrollo |
@@ -190,10 +190,10 @@ Restos de abajo arriba (13 = D): **45₁₀ = 2D₁₆**.
 
 8 = 2³ y 16 = 2⁴: agrupar desde la derecha, añadiendo ceros a la izquierda si hace falta.
 
-- Binario a octal: grupos de tres bits: `101 101` → `5 5` → 55₈.
-- Binario a hexadecimal: grupos de cuatro bits: `0010 1101` → `2 D` → 2D₁₆.
+- <mark>Binario a octal: grupos de tres bits: `101 101` → `5 5` → 55₈.</mark>
+- <mark>Binario a hexadecimal: grupos de cuatro bits: `0010 1101` → `2 D` → 2D₁₆.</mark>
 - Octal a binario: tres bits por cifra, incluidos ceros intermedios: 55₈ → `101 101` → 101101₂.
-- Hexadecimal a binario: cuatro bits por cifra: 2D₁₆ → `0010 1101` → 101101₂.
+- <mark>Hexadecimal a binario: cuatro bits por cifra: 2D₁₆ → `0010 1101` → 101101₂.</mark>
 - Octal ↔ hexadecimal: usar binario intermedio. 55₈ → `101 101` → `0010 1101` → 2D₁₆.
 
 **Conversión de números con parte fraccionaria**
@@ -218,22 +218,22 @@ Entre binario, octal y hexadecimal, agrupar desde la coma hacia los extremos; co
 
 #### 2.3.2. Aritmética binaria
 
-La suma binaria se hace de derecha a izquierda. En cada columna, incluido el acarreo que llega, se escribe **0 y se lleva 1** si el total es 2, o se escribe **1 y se lleva 1** si es 3. Con 0 o 1, se escribe ese bit y no se lleva nada.
+<mark>La suma binaria se hace de derecha a izquierda. En cada columna, incluido el acarreo que llega, se escribe **0 y se lleva 1** si el total es 2, o se escribe **1 y se lleva 1** si es 3.</mark> Con 0 o 1, se escribe ese bit y no se lleva nada.
 
-**Ejemplo:** 0011₂ + 0011₂ = 0110₂ (3 + 3 = 6). El <u>acarreo de salida</u> es el que rebasa el bit de más a la izquierda cuando el número de bits está fijado.
+<mark>**Ejemplo:** 0011₂ + 0011₂ = 0110₂ (3 + 3 = 6). El <u>acarreo de salida</u> es el que rebasa el bit de más a la izquierda cuando el número de bits está fijado.</mark>
 
 ### 2.4. Representación de números enteros
 
-Con n bits hay 2ⁿ patrones. El mismo patrón puede tener valores distintos: por ejemplo, `11111111` vale 255 sin signo y −1 en complemento a dos. La longitud y la representación se deben conocer antes de interpretar el patrón.
+<mark>Con n bits hay 2ⁿ patrones. El mismo patrón puede tener valores distintos: por ejemplo, `11111111` vale 255 sin signo y −1 en complemento a dos. La longitud y la representación se deben conocer antes de interpretar el patrón.</mark>
 
 | Representación | Cómo se lee o se obtiene un negativo | Intervalo con n bits |
 | --- | --- | --- |
-| Sin signo | Todos los bits contribuyen al valor; no hay negativos. | De 0 a 2ⁿ − 1. |
-| Signo y magnitud | El primer bit indica el signo (1 negativo); el resto da la magnitud. | De −(2ⁿ⁻¹ − 1) a 2ⁿ⁻¹ − 1. |
-| Complemento a uno (C1) | Para cambiar el signo se invierte cada bit en su posición. | De −(2ⁿ⁻¹ − 1) a 2ⁿ⁻¹ − 1. |
-| Complemento a dos (C2) | Para cambiar el signo se invierten los bits y se suma 1, con el ancho fijado. | De −2ⁿ⁻¹ a 2ⁿ⁻¹ − 1. |
+| <mark>Sin signo</mark> | <mark>Todos los bits contribuyen al valor; no hay negativos.</mark> | <mark>De 0 a 2ⁿ − 1.</mark> |
+| <mark>Signo y magnitud</mark> | <mark>El primer bit indica el signo (1 negativo); el resto da la magnitud.</mark> | <mark>De −(2ⁿ⁻¹ − 1) a 2ⁿ⁻¹ − 1.</mark> |
+| <mark>Complemento a uno (C1)</mark> | <mark>Para cambiar el signo se invierte cada bit en su posición.</mark> | <mark>De −(2ⁿ⁻¹ − 1) a 2ⁿ⁻¹ − 1.</mark> |
+| <mark>Complemento a dos (C2)</mark> | <mark>Para cambiar el signo se invierten los bits y se suma 1, con el ancho fijado.</mark> | <mark>De −2ⁿ⁻¹ a 2ⁿ⁻¹ − 1.</mark> |
 
-Con ocho bits, +5 es `00000101` en los tres formatos con signo. Para −5 se obtiene `10000101` en signo y magnitud, `11111010` en C1 y `11111011` en C2. Invertir no significa cambiar el orden de los bits. En C1 y C2, si el primer bit es 0, el patrón se lee directamente: no se invierte ni se suma 1.
+<mark>Con ocho bits, +5 es `00000101` en los tres formatos con signo. Para −5 se obtiene `10000101` en signo y magnitud, `11111010` en C1 y `11111011` en C2.</mark> Invertir no significa cambiar el orden de los bits. En C1 y C2, si el primer bit es 0, el patrón se lee directamente: no se invierte ni se suma 1.
 
 Signo y magnitud y C1 tienen dos representaciones de cero. C2 solo tiene una. Con ocho bits, el patrón `10000000` representa −128 porque el primer bit pesa −128 y los demás tienen pesos positivos. El mayor positivo es `01111111` (127). Si se calcula la magnitud de −128 invirtiendo y sumando 1, el resultado se lee **sin signo**: 128.
 
@@ -244,11 +244,11 @@ En complemento a dos, para ampliar el ancho sin cambiar el valor se repite el bi
 | `01111111` + `00000001` | `10000000` | 127 + 1 desborda en C2; no hay acarreo de salida. |
 | `11111111` + `00000001` | `00000000` | Hay acarreo de salida: 255 + 1 desborda sin signo; −1 + 1 no desborda en C2. |
 
-En una suma sin signo, el acarreo de salida indica desbordamiento. En C2, hay desbordamiento cuando dos operandos del mismo signo producen un resultado de signo contrario.
+<mark>En una suma sin signo, el acarreo de salida indica desbordamiento. En C2, hay desbordamiento cuando dos operandos del mismo signo producen un resultado de signo contrario.</mark>
 
 ### 2.5. Representación de números reales
 
-En coma fija, la posición de la coma está predeterminada. En <u>coma flotante</u>, el exponente permite desplazar la coma, como en la notación científica. Los campos binarios de IEEE 754 son:
+<mark>En coma fija, la posición de la coma está predeterminada. En <u>coma flotante</u>, el exponente permite desplazar la coma, como en la notación científica. Los campos binarios de IEEE 754 son:</mark>
 
 | Formato | Signo | Exponente | Fracción | Sesgo |
 | --- | --- | --- | --- | --- |
@@ -258,7 +258,7 @@ En coma fija, la posición de la coma está predeterminada. En <u>coma flotante<
 
 En un valor normal, el **signo** determina si es positivo o negativo; la **fracción** se escribe detrás de un 1 implícito para formar el significando; el **exponente efectivo** es el valor del campo leído sin signo menos el sesgo. Si el exponente efectivo es positivo, la coma binaria se desplaza a la derecha; si es negativo, a la izquierda.
 
-Por ejemplo, en binary16, `1 | 10000 | 1000000000` tiene signo negativo, exponente efectivo 16 − 15 = 1 y significando 1,1₂. Al desplazar la coma un lugar a la derecha se obtiene 11₂. El valor es −3. El signo del número y el signo del exponente son independientes.
+<mark>Por ejemplo, en binary16, `1 | 10000 | 1000000000` tiene signo negativo, exponente efectivo 16 − 15 = 1 y significando 1,1₂. Al desplazar la coma un lugar a la derecha se obtiene 11₂. El valor es −3. El signo del número y el signo del exponente son independientes.</mark>
 
 El exponente de todo ceros se reserva para ceros y subnormales; el de todo unos, para infinitos (fracción cero) y NaN (Not a Number). La regla del 1 implícito no se aplica a estos patrones. La precisión es finita: valores como 0,1 se almacenan redondeados.
 
@@ -266,12 +266,12 @@ El exponente de todo ceros se reserva para ceros y subnormales; el de todo unos,
 
 | Código o concepto | Características |
 | --- | --- |
-| BCD (Binary-Coded Decimal) | Codifica cada cifra decimal por separado mediante cuatro bits en su forma 8421. |
-| Código Gray | Dos valores consecutivos de la secuencia difieren en un solo bit; reduce la ambigüedad de las transiciones, pero no corrige errores. |
-| Big-endian | Almacena el byte más significativo en la dirección de memoria más baja. |
+| <mark>BCD (Binary-Coded Decimal)</mark> | <mark>Codifica cada cifra decimal por separado mediante cuatro bits en su forma 8421.</mark> |
+| <mark>Código Gray</mark> | <mark>Dos valores consecutivos de la secuencia difieren en un solo bit; reduce la ambigüedad de las transiciones, pero no corrige errores.</mark> |
+| <mark>Big-endian</mark> | <mark>Almacena el byte más significativo en la dirección de memoria más baja.</mark> |
 | Little-endian | Almacena el byte menos significativo en la dirección más baja. |
 
-El número decimal 45 se representa en BCD como `0100 0101`, mientras su representación binaria ordinaria es `0010 1101` con ocho bits.
+<mark>El número decimal 45 se representa en BCD como `0100 0101`, mientras su representación binaria ordinaria es `0010 1101` con ocho bits.</mark>
 
 El orden de bytes no implica invertir los bits dentro de cada byte.
 
@@ -281,18 +281,18 @@ Aiken (2421) y exceso a 3 también codifican cada cifra por separado. El primero
 
 | Código | Características |
 | --- | --- |
-| ASCII (American Standard Code for Information Interchange) | Código de 7 bits con 128 posiciones, incluidos caracteres de control. |
-| ISO/IEC 8859 | Familia de codificaciones de un byte para distintos repertorios de caracteres. |
-| EBCDIC (Extended Binary Coded Decimal Interchange Code) | Familia de códigos de 8 bits empleada en sistemas IBM. |
-| Unicode | Repertorio de caracteres y puntos de código, representable mediante diversas formas de codificación. |
+| <mark>ASCII (American Standard Code for Information Interchange)</mark> | <mark>Código de 7 bits con 128 posiciones, incluidos caracteres de control.</mark> |
+| <mark>ISO/IEC 8859</mark> | <mark>Familia de codificaciones de un byte para distintos repertorios de caracteres.</mark> |
+| <mark>EBCDIC (Extended Binary Coded Decimal Interchange Code)</mark> | <mark>Familia de códigos de 8 bits empleada en sistemas IBM.</mark> |
+| <mark>Unicode</mark> | <mark>Repertorio de caracteres y puntos de código, representable mediante diversas formas de codificación.</mark> |
 
-Unicode asigna puntos de código; UTF (Unicode Transformation Format) los representa en unidades de código.
+<mark>Unicode asigna puntos de código; UTF (Unicode Transformation Format) los representa en unidades de código.</mark>
 
 | Forma | Unidad de código | Longitud de un valor escalar Unicode |
 | --- | --- | --- |
-| UTF-8 | 8 bits | 1–4 bytes. |
-| UTF-16 | 16 bits | 2 o 4 bytes. |
-| UTF-32 | 32 bits | 4 bytes. |
+| <mark>UTF-8</mark> | <mark>8 bits</mark> | <mark>1–4 bytes.</mark> |
+| <mark>UTF-16</mark> | <mark>16 bits</mark> | <mark>2 o 4 bytes.</mark> |
+| <mark>UTF-32</mark> | <mark>32 bits</mark> | <mark>4 bytes.</mark> |
 
 UTF-8 conserva ASCII. UTF-16 usa pares de sustitutos fuera del plano multilingüe básico (BMP). Un carácter visible puede combinar varios puntos de código.
 
@@ -323,11 +323,11 @@ ISO 8601: fechas y horas: `2030-04-15T09:30:00Z` (T separa fecha y hora; Z indic
 
 ![La misma figura representada por una cuadrícula de píxeles y por un círculo definido geométricamente.](../../recursos/imagenes/mapa-bits-vector.svg)
 
-RGB de 24 bits: 8 bits por canal (rojo, verde, azul).
+<mark>RGB de 24 bits: 8 bits por canal (rojo, verde, azul).</mark>
 
 Tamaño sin compresión (B) = anchura × altura × bits por píxel / 8 (sin cabeceras ni relleno). Ejemplo: 1 024 × 768 × 24 / 8 = 2 359 296 B = 2,25 MiB.
 
-PCM (Pulse-Code Modulation): tasa binaria = frecuencia de muestreo × bits por muestra × canales. Ejemplo: 44,1 kHz × 16 × 2 = 1 411 200 bit/s (sin cabeceras).
+<mark>PCM (Pulse-Code Modulation): tasa binaria = frecuencia de muestreo × bits por muestra × canales. Ejemplo: 44,1 kHz × 16 × 2 = 1 411 200 bit/s (sin cabeceras).</mark>
 
 Teorema de muestreo: para reconstrucción ideal de una señal limitada en banda, frecuencia de muestreo superior al doble de la máxima frecuencia.
 
@@ -340,17 +340,17 @@ Huffman asigna códigos de longitud variable más cortos a los símbolos frecuen
 
 ### 2.9. Álgebra de Boole y puertas lógicas
 
-El álgebra de Boole opera con valores binarios. Las puertas lógicas implementan estas operaciones mediante circuitos.
+<mark>El álgebra de Boole opera con valores binarios. Las puertas lógicas implementan estas operaciones mediante circuitos.</mark>
 
 | Operación | Resultado |
 | --- | --- |
-| NOT | Invierte el valor de entrada. |
-| AND | Vale 1 si todas sus entradas valen 1. |
-| OR | Vale 1 si al menos una entrada vale 1. |
-| XOR | Para dos entradas, vale 1 si son diferentes. |
-| NAND | Negación de AND. |
-| NOR | Negación de OR. |
-| XNOR | Para dos entradas, vale 1 si son iguales. |
+| <mark>NOT</mark> | <mark>Invierte el valor de entrada.</mark> |
+| <mark>AND</mark> | <mark>Vale 1 si todas sus entradas valen 1.</mark> |
+| <mark>OR</mark> | <mark>Vale 1 si al menos una entrada vale 1.</mark> |
+| <mark>XOR</mark> | <mark>Para dos entradas, vale 1 si son diferentes.</mark> |
+| <mark>NAND</mark> | <mark>Negación de AND.</mark> |
+| <mark>NOR</mark> | <mark>Negación de OR.</mark> |
+| <mark>XNOR</mark> | <mark>Para dos entradas, vale 1 si son iguales.</mark> |
 
 | A | B | AND | OR | XOR | NAND | NOR | XNOR |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -359,7 +359,7 @@ El álgebra de Boole opera con valores binarios. Las puertas lógicas implementa
 | 1 | 0 | 0 | 1 | 1 | 1 | 0 | 0 |
 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 1 |
 
-La negación de 0 es 1 y la negación de 1 es 0. Las leyes de De Morgan establecen que NOT(A AND B) equivale a (NOT A) OR (NOT B), y NOT(A OR B) equivale a (NOT A) AND (NOT B).
+<mark>La negación de 0 es 1 y la negación de 1 es 0. Las leyes de De Morgan establecen que NOT(A AND B) equivale a (NOT A) OR (NOT B), y NOT(A OR B) equivale a (NOT A) AND (NOT B).</mark>
 
 NAND y NOR son puertas universales: cada una permite construir las demás funciones lógicas básicas.
 
@@ -416,7 +416,7 @@ flowchart TD
 | Código | Conjunto de símbolos y reglas de representación. |
 | Canal | Medio físico o lógico por el que circula la señal. |
 | Receptor | Recibe e interpreta la señal. |
-| Protocolo | Reglas que coordinan el intercambio de información. |
+| <mark>Protocolo</mark> | <mark>Reglas que coordinan el intercambio de información.</mark> |
 | Ruido | Perturbación que puede alterar la señal. |
 
 ### 3.2. Modalidades de transmisión
@@ -431,19 +431,19 @@ flowchart TD
 | Síncrona | Emisor y receptor mantienen una referencia de temporización para interpretar los datos. |
 | Asíncrona | La sincronización puede establecerse para cada unidad de transmisión, como mediante bits de inicio y parada. |
 
-Criterios independientes: sentido, organización de bits y temporización (p. ej., serie full-duplex).
+<mark>Criterios independientes: sentido, organización de bits y temporización (p. ej., serie full-duplex).</mark>
 
 ### 3.3. Velocidad, latencia y capacidad
 
 | Magnitud | Significado |
 | --- | --- |
-| Tasa binaria | Bits transmitidos por unidad de tiempo (bit/s). |
-| Tasa de símbolos | Símbolos por segundo: Bd (baudio). |
+| <mark>Tasa binaria</mark> | <mark>Bits transmitidos por unidad de tiempo (bit/s).</mark> |
+| <mark>Tasa de símbolos</mark> | <mark>Símbolos por segundo: Bd (baudio).</mark> |
 | Ancho de banda de señal | Intervalo de frecuencias utilizado, expresado en Hz. |
 | Latencia | Retardo de una operación; s, ms, µs o ns. |
 | Rendimiento efectivo (throughput) | Datos útiles por unidad de tiempo: bit/s o B/s. |
 
-Un símbolo puede representar varios bits. El rendimiento efectivo solo cuenta los datos útiles, no las cabeceras ni otras sobrecargas.
+<mark>Un símbolo puede representar varios bits. El rendimiento efectivo solo cuenta los datos útiles, no las cabeceras ni otras sobrecargas.</mark>
 
 Tiempo ideal (s) = tamaño (bits) / tasa (bit/s). En la práctica se añaden propagación, procesamiento y espera.
 
@@ -457,10 +457,10 @@ Tiempo ideal (s) = tamaño (bits) / tasa (bit/s). En la práctica se añaden pro
 | Código de Hamming | Añade redundancia estructurada para localizar y corregir determinados errores. |
 | Retransmisión | Solicita o repite datos cuando se detectan pérdidas o errores. |
 
-La detección de errores accidentales no garantiza autenticidad ni sustituye una firma digital.
+<mark>La detección de errores accidentales no garantiza autenticidad ni sustituye una firma digital.</mark>
 
-- **Hamming:** dos palabras válidas difieren en al menos **3 bits** (distancia mínima 3). Si se altera un solo bit, puede localizarlo y corregirlo.
-- **Hamming extendido:** añade un bit de paridad global. Si falla **1 bit**, lo corrige; si fallan **2 bits**, los detecta, pero no los corrige. Esto es SECDED (Single Error Correction, Double Error Detection).
+- <mark>**Hamming:** dos palabras válidas difieren en al menos **3 bits** (distancia mínima 3). Si se altera un solo bit, puede localizarlo y corregirlo.</mark>
+- <mark>**Hamming extendido:** añade un bit de paridad global. Si falla **1 bit**, lo corrige; si fallan **2 bits**, los detecta, pero no los corrige. Esto es SECDED (Single Error Correction, Double Error Detection).</mark>
 
 Reed-Solomon corrige errores de símbolos, incluidos errores en ráfaga.
 
@@ -470,7 +470,7 @@ Hash criptográfico: resumen de longitud definida; comprueba integridad frente a
 
 ### 4.1. Concepto y elementos constitutivos
 
-Un <u>sistema de información</u> organiza recursos tecnológicos, humanos y organizativos para obtener, tratar, almacenar y distribuir información.
+<mark>Un <u>sistema de información</u> organiza recursos tecnológicos, humanos y organizativos para obtener, tratar, almacenar y distribuir información.</mark>
 
 | Elemento | Función |
 | --- | --- |
@@ -527,7 +527,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-Entrada: datos internos o externos. Tratamiento: validación, ordenación y transformación. Almacenamiento: conservación. Salida: comunicación. Retroalimentación: ajuste según resultados. Control y seguridad transversales.
+<mark>Entrada: datos internos o externos. Tratamiento: validación, ordenación y transformación. Almacenamiento: conservación. Salida: comunicación. Retroalimentación: ajuste según resultados. Control y seguridad transversales.</mark>
 
 ### 4.3. Características y calidad de la información
 
@@ -541,13 +541,13 @@ Entrada: datos internos o externos. Tratamiento: validación, ordenación y tran
 | Consistencia | Coherencia entre valores, registros y reglas de tratamiento. |
 | Confidencialidad | Acceso limitado a sujetos autorizados. |
 
-Propiedades: fiabilidad, disponibilidad (componentes y recuperación), capacidad, escalabilidad, mantenibilidad, interoperabilidad y seguridad.
+<mark>Propiedades: fiabilidad, disponibilidad (componentes y recuperación), capacidad, escalabilidad, mantenibilidad, interoperabilidad y seguridad.</mark>
 
 ### 4.4. Tipos de sistemas de información
 
 | Tipo | Función principal |
 | --- | --- |
-| TPS (Transaction Processing System) | Procesamiento de operaciones y transacciones habituales. |
+| <mark>TPS (Transaction Processing System)</mark> | <mark>Procesamiento de operaciones y transacciones habituales.</mark> |
 | MIS (Management Information System) | Información periódica para gestión y seguimiento. |
 | DSS (Decision Support System) | Apoyo al análisis de alternativas y decisiones. |
 | EIS/ESS (Executive Information/Support System) | Información agregada para la dirección estratégica. |
@@ -555,13 +555,13 @@ Propiedades: fiabilidad, disponibilidad (componentes y recuperación), capacidad
 | CRM (Customer Relationship Management) | Gestión de las relaciones con clientes o usuarios. |
 | BI (Business Intelligence) | Integración, análisis y presentación de datos para obtener información. |
 
-Las categorías pueden coexistir. OLTP (Online Transaction Processing): procesamiento de transacciones operativas. OLAP (Online Analytical Processing): consultas analíticas y agregaciones, habitualmente multidimensionales.
+<mark>Las categorías pueden coexistir. OLTP (Online Transaction Processing): procesamiento de transacciones operativas. OLAP (Online Analytical Processing): consultas analíticas y agregaciones, habitualmente multidimensionales.</mark>
 
 ## 5. Arquitectura de ordenadores
 
 ### 5.1. Arquitectura y organización
 
-<u>Arquitectura de ordenador</u>: organización y características funcionales. ISA (Instruction Set Architecture): interfaz software-procesador (instrucciones, registros, formatos y direccionamiento).
+<mark><u>Arquitectura de ordenador</u>: organización y características funcionales. ISA (Instruction Set Architecture): interfaz software-procesador (instrucciones, registros, formatos y direccionamiento).</mark>
 
 Microarquitectura: implementación interna de una ISA (cachés, unidades de ejecución y segmentación).
 
@@ -569,7 +569,7 @@ Microarquitectura: implementación interna de una ISA (cachés, unidades de ejec
 
 ### 5.2. Arquitectura de von Neumann
 
-Programa almacenado: instrucciones y datos en una misma memoria.
+<mark>Programa almacenado: instrucciones y datos en una misma memoria.</mark>
 
 **Arquitectura de von Neumann: CPU, memoria y entrada/salida**
 
@@ -648,7 +648,7 @@ Cuello de botella de von Neumann: comunicación CPU-memoria limitada; se mitiga 
 | Acceso a instrucciones y datos | Camino de acceso común en el modelo básico. | Caminos independientes. |
 | Organización | Facilita un espacio común de almacenamiento. | Facilita accesos simultáneos independientes. |
 
-Harvard modificada: memoria principal común y cachés de instrucciones y datos separadas.
+<mark>Harvard modificada: memoria principal común y cachés de instrucciones y datos separadas.</mark>
 
 **Comparación de las arquitecturas von Neumann y Harvard**
 
@@ -702,28 +702,28 @@ flowchart TD
 | Unidades vectoriales | Ejecutan operaciones sobre múltiples elementos de datos. |
 | Cachés | Almacenan temporalmente instrucciones y datos próximos a las unidades de ejecución. |
 
-La unidad de control coordina las unidades de ejecución (ALU, FPU y SIMD); el banco de registros intercambia operandos y resultados con ellas y con las unidades de carga y almacenamiento.
+<mark>La unidad de control coordina las unidades de ejecución (ALU, FPU y SIMD); el banco de registros intercambia operandos y resultados con ellas y con las unidades de carga y almacenamiento.</mark>
 
 ### 5.5. Registros del procesador
 
 | Registro conceptual | Función |
 | --- | --- |
-| PC (Program Counter) | Indica la dirección de la siguiente instrucción según el modelo. |
-| IR (Instruction Register) | Contiene la instrucción que se está interpretando en el modelo clásico. |
-| MAR (Memory Address Register) | Contiene una dirección para una operación de memoria. |
-| MDR/MBR (Memory Data/Buffer Register) | Contiene datos transferidos hacia o desde memoria. |
-| Acumulador | Almacena operandos o resultados en arquitecturas que lo utilizan. |
-| Registros de propósito general | Conservan operandos, resultados y direcciones. |
-| Registro de estado | Contiene indicadores de condiciones o control. |
-| SP (Stack Pointer) | Señala la posición de la pila según la convención de la arquitectura. |
+| <mark>PC (Program Counter)</mark> | <mark>Indica la dirección de la siguiente instrucción según el modelo.</mark> |
+| <mark>IR (Instruction Register)</mark> | <mark>Contiene la instrucción que se está interpretando en el modelo clásico.</mark> |
+| <mark>MAR (Memory Address Register)</mark> | <mark>Contiene una dirección para una operación de memoria.</mark> |
+| <mark>MDR/MBR (Memory Data/Buffer Register)</mark> | <mark>Contiene datos transferidos hacia o desde memoria.</mark> |
+| <mark>Acumulador</mark> | <mark>Almacena operandos o resultados en arquitecturas que lo utilizan.</mark> |
+| <mark>Registros de propósito general</mark> | <mark>Conservan operandos, resultados y direcciones.</mark> |
+| <mark>Registro de estado</mark> | <mark>Contiene indicadores de condiciones o control.</mark> |
+| <mark>SP (Stack Pointer)</mark> | <mark>Señala la posición de la pila según la convención de la arquitectura.</mark> |
 
-MAR, MDR e IR son registros del modelo clásico, no necesariamente accesibles al software.
+<mark>MAR, MDR e IR son registros del modelo clásico, no necesariamente accesibles al software.</mark>
 
-Flags: cero (Z), signo (S/N), acarreo (C), desbordamiento con signo (V/OF), paridad (P). PC en x86: IP, EIP o RIP según modo.
+<mark>Flags: cero (Z), signo (S/N), acarreo (C), desbordamiento con signo (V/OF), paridad (P). PC en x86: IP, EIP o RIP según modo.</mark>
 
 ### 5.6. Ciclo de instrucción
 
-Ciclo: búsqueda, decodificación, ejecución y, cuando procede, acceso a memoria y escritura del resultado.
+<mark>Ciclo: búsqueda, decodificación, ejecución y, cuando procede, acceso a memoria y escritura del resultado.</mark>
 
 **Ciclo de instrucción simplificado**
 
@@ -776,7 +776,7 @@ Opcode: operación; otros campos: operandos, registros, direcciones o desplazami
 | RISC (Reduced Instruction Set Computer) | ISA orientada a instrucciones relativamente simples; suele favorecer el modelo carga/almacenamiento. |
 | CISC (Complex Instruction Set Computer) | ISA con instrucciones de complejidad y formatos variados; puede permitir operaciones directamente sobre memoria. |
 
-**RISC: Arm y RISC-V. CISC: x86 y x86-64.** Control cableado: circuitos; microprogramado: microinstrucciones. Son asociaciones históricas, no requisitos ni garantías de rendimiento.
+<mark>**RISC: Arm y RISC-V. CISC: x86 y x86-64.** Control cableado: circuitos; microprogramado: microinstrucciones. Son asociaciones históricas, no requisitos ni garantías de rendimiento.</mark>
 
 | Modo | Operando o dirección |
 | --- | --- |
@@ -785,7 +785,7 @@ Opcode: operación; otros campos: operandos, registros, direcciones o desplazami
 | Registro | El operando se encuentra en un registro. |
 | Directo | La instrucción identifica una dirección de memoria. |
 | Indirecto | La dirección se obtiene a partir de un registro o posición de memoria, según la ISA. |
-| Base con desplazamiento | Dirección calculada a partir de una base y un desplazamiento. |
+| <mark>Base con desplazamiento</mark> | <mark>Dirección calculada a partir de una base y un desplazamiento.</mark> |
 | Relativo | Dirección calculada respecto a una referencia, como el PC. |
 
 ### 5.8. Rendimiento y paralelismo
@@ -796,19 +796,19 @@ Opcode: operación; otros campos: operandos, registros, direcciones o desplazami
 | kHz, MHz, GHz | 10³, 10⁶, 10⁹ Hz |
 | CPI (Cycles Per Instruction) | Ciclos medios por instrucción |
 | IPC (Instructions Per Cycle) | Instrucciones medias por ciclo |
-| Tiempo de CPU (s) | Instrucciones × CPI / frecuencia (Hz) |
+| <mark>Tiempo de CPU (s)</mark> | <mark>Instrucciones × CPI / frecuencia (Hz)</mark> |
 
 | Técnica | Función |
 | --- | --- |
-| Segmentación (pipeline) | Solapa etapas de distintas instrucciones. |
-| Superescalar | Permite utilizar varias unidades de ejecución en un mismo ciclo. |
+| <mark>Segmentación (pipeline)</mark> | <mark>Solapa etapas de distintas instrucciones.</mark> |
+| <mark>Superescalar</mark> | <mark>Permite utilizar varias unidades de ejecución en un mismo ciclo.</mark> |
 | Ejecución fuera de orden | Reordena operaciones internas cuando las dependencias lo permiten. |
 | Predicción de saltos | Anticipa el camino de ejecución para reducir esperas. |
 | Multinúcleo | Incorpora varios núcleos físicos de procesamiento. |
 | SMT (Simultaneous Multithreading) | Permite que un núcleo gestione simultáneamente más de un hilo de ejecución arquitectónico. |
-| SIMD (Single Instruction, Multiple Data) | Aplica una instrucción a varios elementos de datos. |
+| <mark>SIMD (Single Instruction, Multiple Data)</mark> | <mark>Aplica una instrucción a varios elementos de datos.</mark> |
 
-Procesadores lógicos ≠ necesariamente núcleos físicos. Frecuencia y núcleos no bastan para medir rendimiento.
+<mark>Procesadores lógicos ≠ necesariamente núcleos físicos. Frecuencia y núcleos no bastan para medir rendimiento.</mark>
 
 MIPS (Million Instructions Per Second) = frecuencia en MHz × IPC. Ejemplo: 2 GHz × 2 instrucciones/ciclo = 4 000 MIPS. FLOPS (Floating-Point Operations Per Second): operaciones de coma flotante/s; MFLOPS, GFLOPS, TFLOPS = 10⁶, 10⁹, 10¹² FLOPS. No bastan para comparar CPU.
 
@@ -817,7 +817,7 @@ MIPS (Million Instructions Per Second) = frecuencia en MHz × IPC. Ejemplo: 2 GH
 | Ciclo | Instrucción 1 | Instrucción 2 | Instrucción 3 |
 | --- | --- | --- | --- |
 | 1 | Buscar | — | — |
-| 2 | Decodificar | Buscar | — |
+| <mark>2</mark> | <mark>Decodificar</mark> | <mark>Buscar</mark> | <mark>—</mark> |
 | 3 | Ejecutar | Decodificar | Buscar |
 | 4 | Guardar | Ejecutar | Decodificar |
 | 5 | — | Guardar | Ejecutar |
@@ -834,37 +834,37 @@ Pipeline ideal: n instrucciones en k etapas requieren k + n − 1 ciclos. Ejempl
 | MISD (Multiple Instruction, Single Data) | Varios | Uno |
 | MIMD (Multiple Instruction, Multiple Data) | Varios | Varios |
 
-SISD: secuencial; SIMD: vectorial; MIMD: multinúcleo con flujos independientes; MISD: poco habitual. Un sistema puede combinar categorías.
+<mark>SISD: secuencial; SIMD: vectorial; MIMD: multinúcleo con flujos independientes; MISD: poco habitual. Un sistema puede combinar categorías.</mark>
 
 ## 6. Organización y direccionamiento de la memoria
 
 ### 6.1. Jerarquía de memoria
 
-La <u>jerarquía de memoria</u> ordena niveles por proximidad a la CPU, capacidad, latencia y coste.
+<mark>La <u>jerarquía de memoria</u> ordena niveles por proximidad a la CPU, capacidad, latencia y coste.</mark>
 
 Registros → caché L1 → L2 → L3 (si existe) → RAM → SSD/HDD.
 
 Al descender: más capacidad y latencia, menor coste por bit. Las cachés de instrucciones y datos pueden estar separadas.
 
-Localidad temporal: reutilizar datos recientes. Localidad espacial: acceder a direcciones próximas.
+<mark>Localidad temporal: reutilizar datos recientes. Localidad espacial: acceder a direcciones próximas.</mark>
 
 ### 6.2. Memoria caché
 
-La <u>caché</u> guarda copias de bloques de datos para que el procesador no tenga que acudir a un nivel más lento en cada acceso. Una línea es la unidad de la caché que aloja un bloque. Cuando se carga una línea, también quedan disponibles los bytes próximos que pertenecen a ese mismo bloque.
+<mark>La <u>caché</u> guarda copias de bloques de datos para que el procesador no tenga que acudir a un nivel más lento en cada acceso.</mark> Una línea es la unidad de la caché que aloja un bloque. Cuando se carga una línea, también quedan disponibles los bytes próximos que pertenecen a ese mismo bloque.
 
 | Concepto | Significado |
 | --- | --- |
-| Acierto (hit) | El dato solicitado está presente en la caché. |
-| Fallo (miss) | Es necesario obtener el bloque desde otro nivel. |
-| Correspondencia directa | Cada bloque de memoria solo puede ocupar una posición determinada. |
-| Totalmente asociativa | Un bloque puede colocarse en cualquier línea. |
-| Asociativa por conjuntos | Un bloque puede ocupar una de varias líneas dentro de un conjunto determinado. |
+| <mark>Acierto (hit)</mark> | <mark>El dato solicitado está presente en la caché.</mark> |
+| <mark>Fallo (miss)</mark> | <mark>Es necesario obtener el bloque desde otro nivel.</mark> |
+| <mark>Correspondencia directa</mark> | <mark>Cada bloque de memoria solo puede ocupar una posición determinada.</mark> |
+| <mark>Totalmente asociativa</mark> | <mark>Un bloque puede colocarse en cualquier línea.</mark> |
+| <mark>Asociativa por conjuntos</mark> | <mark>Un bloque puede ocupar una de varias líneas dentro de un conjunto determinado.</mark> |
 
-**Cálculos de caché:** número de líneas = capacidad de datos / tamaño de línea. Número de conjuntos = líneas / vías. En correspondencia directa, línea = número de bloque módulo número de líneas; en una caché por conjuntos, conjunto = bloque módulo número de conjuntos.
+<mark>**Cálculos de caché:** número de líneas = capacidad de datos / tamaño de línea. Número de conjuntos = líneas / vías. En correspondencia directa, línea = número de bloque módulo número de líneas; en una caché por conjuntos, conjunto = bloque módulo número de conjuntos.</mark>
 
 Ejemplo: 32 KiB de caché, líneas de 64 B y 4 vías → 32 768 / 64 = 512 líneas; 512 / 4 = 128 conjuntos. El bloque 39 en una caché directa de 16 líneas ocupa la línea 7 (resto de 39 ÷ 16).
 
-Write-through: escritura inmediata en el nivel inferior; write-back: diferida.
+<mark>Write-through: escritura inmediata en el nivel inferior; write-back: diferida.</mark>
 
 Coherencia de caché: mantiene consistentes las copias de datos compartidos entre núcleos.
 
@@ -878,9 +878,9 @@ Lectura: consultar caché; acierto → entregar dato; fallo → obtener bloque d
 
 ### 6.3. Direccionamiento y memoria virtual
 
-n bits de dirección → 2ⁿ posiciones. Si cada posición es un byte: 32 bits = 4 GiB; 64 bits = 16 EiB. La capacidad real depende de la arquitectura.
+<mark>n bits de dirección → 2ⁿ posiciones. Si cada posición es un byte: 32 bits = 4 GiB; 64 bits = 16 EiB. La capacidad real depende de la arquitectura.</mark>
 
-MMU (Memory Management Unit): traduce direcciones virtuales a físicas y aplica protección. TLB (Translation Lookaside Buffer): caché de traducciones de direcciones.
+<mark>MMU (Memory Management Unit): traduce direcciones virtuales a físicas y aplica protección. TLB (Translation Lookaside Buffer): caché de traducciones de direcciones.</mark>
 
 Memoria virtual: espacios independientes gestionados por SO y MMU. Una página es un bloque de memoria virtual; un marco es un bloque de memoria física del mismo tamaño.
 
@@ -894,13 +894,13 @@ Ejemplo: dirección virtual de 32 bits y páginas de 16 KiB (2¹⁴ B) → 18 bi
 
 Si la traducción no está en la TLB, se consulta la tabla de páginas. Si la traducción está disponible, se puede actualizar la TLB y continuar el acceso tras comprobar los permisos. Una página no presente o un acceso no permitido se trata mediante una excepción. La [gestión de memoria del sistema operativo](tema-04.md#24-gestión-de-memoria) desarrolla el tratamiento de los fallos de página.
 
-**Capacidad (bytes) = número de palabras × bits por palabra / 8.** Ejemplo: 8 192 palabras de 32 bits = 8 192 × 4 B = 32 KiB.
+<mark>**Capacidad (bytes) = número de palabras × bits por palabra / 8.** Ejemplo: 8 192 palabras de 32 bits = 8 192 × 4 B = 32 KiB.</mark>
 
 ## 7. Buses y gestión de entrada/salida
 
 ### 7.1. Buses y enlaces
 
-Bus: comunicación entre componentes; tres grupos clásicos de señales.
+<mark>Bus: comunicación entre componentes; tres grupos clásicos de señales.</mark>
 
 | Bus | Función |
 | --- | --- |
@@ -914,18 +914,18 @@ Capacidad teórica: anchura × frecuencia × transferencias/ciclo. También exis
 
 | Mecanismo | Funcionamiento |
 | --- | --- |
-| E/S programada | La CPU realiza las operaciones de E/S mediante instrucciones. |
-| Sondeo (polling) | La CPU consulta periódicamente el estado del dispositivo. |
-| Interrupciones | El dispositivo o controlador solicita atención al procesador al producirse un evento. |
-| DMA (Direct Memory Access) | Un controlador transfiere datos entre dispositivo y memoria sin que la CPU copie individualmente cada unidad. |
+| <mark>E/S programada</mark> | <mark>La CPU realiza las operaciones de E/S mediante instrucciones.</mark> |
+| <mark>Sondeo (polling)</mark> | <mark>La CPU consulta periódicamente el estado del dispositivo.</mark> |
+| <mark>Interrupciones</mark> | <mark>El dispositivo o controlador solicita atención al procesador al producirse un evento.</mark> |
+| <mark>DMA (Direct Memory Access)</mark> | <mark>Un controlador transfiere datos entre dispositivo y memoria sin que la CPU copie individualmente cada unidad.</mark> |
 
-DMA: CPU configura → controlador transfiere → posible interrupción final.
+<mark>DMA: CPU configura → controlador transfiere → posible interrupción final.</mark>
 
 ## 8. Componentes internos de los equipos microinformáticos
 
 ### 8.1. Placa base
 
-La <u>placa base</u> interconecta y alimenta CPU, memoria, expansión y almacenamiento.
+<mark>La <u>placa base</u> interconecta y alimenta CPU, memoria, expansión y almacenamiento.</mark>
 
 ![Vista superior esquemática de una placa base con CPU, ranuras de RAM, PCIe, M.2, SATA, chipset, puertos de entrada/salida y alimentación.](../../recursos/imagenes/placa-base-componentes.svg)
 
@@ -981,7 +981,7 @@ flowchart TD
 
 ### 8.2. Evolución del chipset
 
-Northbridge (puente norte): CPU, memoria y gráficos. Southbridge (puente sur): E/S y buses lentos.
+<mark>Northbridge (puente norte): CPU, memoria y gráficos. Southbridge (puente sur): E/S y buses lentos.</mark>
 
 En plataformas modernas, CPU integra controlador de memoria y parte de PCIe; chipset aporta E/S adicional. Intel denomina PCH (Platform Controller Hub) a determinados chipsets.
 
@@ -989,7 +989,7 @@ En plataformas modernas, CPU integra controlador de memoria y parte de PCIe; chi
 | --- | --- |
 | FSB (Front-Side Bus) | Bus clásico entre procesador y puente norte. |
 | QPI (QuickPath Interconnect) | Interconexión punto a punto de determinadas plataformas Intel. |
-| DMI (Direct Media Interface) | Enlace entre CPU y chipset en muchas plataformas Intel modernas; en ciertos diseños históricos conectaba componentes del chipset. |
+| <mark>DMI (Direct Media Interface)</mark> | <mark>Enlace entre CPU y chipset en muchas plataformas Intel modernas; en ciertos diseños históricos conectaba componentes del chipset.</mark> |
 | HyperTransport | Interconexión punto a punto utilizada en determinadas plataformas AMD y otras arquitecturas. |
 
 **Chipsets de Intel y AMD**
@@ -1006,7 +1006,7 @@ Gamas habituales: Intel H/B/Z y AMD A/B/X (básica o generalista/intermedia/avan
 
 ### 8.3. Factores de forma y compatibilidad
 
-Factor de forma: dimensiones y montaje de la placa.
+<mark>Factor de forma: dimensiones y montaje de la placa.</mark>
 
 | Factor de forma | Dimensiones habituales |
 | --- | --- |
@@ -1015,7 +1015,7 @@ Factor de forma: dimensiones y montaje de la placa.
 | Mini-ITX | 170 × 170 mm. |
 | BTX (Balanced Technology Extended) | Familia histórica de Intel que reorganizó la placa y sus componentes para favorecer la refrigeración. |
 
-Compatibilidad: factor de forma, socket, chipset, firmware, generación de RAM, potencia y refrigeración. Un mismo socket no garantiza compatibilidad.
+<mark>Compatibilidad: factor de forma, socket, chipset, firmware, generación de RAM, potencia y refrigeración. Un mismo socket no garantiza compatibilidad.</mark>
 
 **Encapsulados y tipos de zócalos**
 
@@ -1046,7 +1046,7 @@ AM4: DDR4; AM5: DDR5; LGA 1700: DDR4 o DDR5 según placa; LGA 1851: DDR5. Compat
 
 ### 8.4. Procesador y sistemas en chip
 
-CPU moderna: núcleos, cachés, controlador de memoria e interconexión; puede integrar gráficos y aceleradores.
+<mark>CPU moderna: núcleos, cachés, controlador de memoria e interconexión; puede integrar gráficos y aceleradores.</mark>
 
 | Elemento | Función |
 | --- | --- |
@@ -1105,14 +1105,14 @@ Correspondencias Ryzen de sobremesa; no generalizables a portátiles ni APU.
 
 ### 8.5. Memorias RAM
 
-<u>RAM</u> (Random Access Memory): acceso por dirección; memoria principal habitualmente volátil.
+<mark><u>RAM</u> (Random Access Memory): acceso por dirección; memoria principal habitualmente volátil.</mark>
 
 | Tipo | Características | Uso habitual |
 | --- | --- | --- |
-| SRAM (Static RAM) | Conserva el estado con alimentación, sin refresco periódico de las celdas. | Caché. |
-| DRAM (Dynamic RAM) | Almacena carga eléctrica y requiere refresco periódico. | Memoria principal. |
-| SDRAM (Synchronous DRAM) | DRAM sincronizada con el reloj. SDR SDRAM realiza una transferencia por ciclo de datos. | Memoria síncrona. |
-| DDR SDRAM (Double Data Rate SDRAM) | Realiza dos transferencias por ciclo, en ambos flancos de la señal de reloj de datos. | Memoria principal. |
+| <mark>SRAM (Static RAM)</mark> | <mark>Conserva el estado con alimentación, sin refresco periódico de las celdas.</mark> | <mark>Caché.</mark> |
+| <mark>DRAM (Dynamic RAM)</mark> | <mark>Almacena carga eléctrica y requiere refresco periódico.</mark> | <mark>Memoria principal.</mark> |
+| <mark>SDRAM (Synchronous DRAM)</mark> | <mark>DRAM sincronizada con el reloj. SDR SDRAM realiza una transferencia por ciclo de datos.</mark> | <mark>Memoria síncrona.</mark> |
+| <mark>DDR SDRAM (Double Data Rate SDRAM)</mark> | <mark>Realiza dos transferencias por ciclo, en ambos flancos de la señal de reloj de datos.</mark> | <mark>Memoria principal.</mark> |
 
 **Evolución de DDR SDRAM**
 
@@ -1143,15 +1143,15 @@ Tasas de referencia (DDR5 hasta 8800 MT/s en JESD79-5C). DDR5 habitual: 4800–6
 | RDIMM (Registered DIMM) | Módulo registrado, habitual en servidores compatibles. |
 | ECC (Error-Correcting Code) | Detección y corrección de errores de memoria con soporte del sistema. |
 
-El controlador gestiona los canales CPU-RAM. Varios canales aumentan el ancho de banda, no necesariamente la capacidad.
+<mark>El controlador gestiona los canales CPU-RAM. Varios canales aumentan el ancho de banda, no necesariamente la capacidad.</mark>
 
-**Ancho de banda (GB/s) = MT/s × bits del canal × número de canales / 8 000**, suponiendo canales iguales e independientes. MT/s mide millones de transferencias por segundo, no ciclos. Ejemplo: 3 200 MT/s × 64 bits / 8 000 = 25,6 GB/s por canal; dos canales suman 51,2 GB/s.
+<mark>**Ancho de banda (GB/s) = MT/s × bits del canal × número de canales / 8 000**, suponiendo canales iguales e independientes. MT/s mide millones de transferencias por segundo, no ciclos. Ejemplo: 3 200 MT/s × 64 bits / 8 000 = 25,6 GB/s por canal; dos canales suman 51,2 GB/s.</mark>
 
 ECC interno de DDR5 ≠ ECC de extremo a extremo.
 
 #### 8.6.1. Latencias de acceso
 
-La latencia es el tiempo transcurrido entre una solicitud y la respuesta de la memoria. CL (CAS Latency) indica los ciclos entre una orden de lectura de columna y la entrega inicial de datos. tRCD mide el retardo entre la activación de fila y el acceso a columna; tRP, el tiempo de preparación antes de activar otra fila; tRAS, el tiempo mínimo que una fila permanece activa.
+La latencia es el tiempo transcurrido entre una solicitud y la respuesta de la memoria. <mark>CL (CAS Latency) indica los ciclos entre una orden de lectura de columna y la entrega inicial de datos. tRCD mide el retardo entre la activación de fila y el acceso a columna; tRP, el tiempo de preparación antes de activar otra fila; tRAS, el tiempo mínimo que una fila permanece activa.</mark>
 
 A igual tasa de transferencia, un CL menor implica una latencia CAS menor. En DDR, la latencia CAS ideal en nanosegundos es CL × 2 000 / MT/s. Por ejemplo, DDR-3200 CL16 tiene una latencia CAS ideal de 10 ns; la latencia total depende también del controlador y de la operación realizada.
 
@@ -1167,13 +1167,13 @@ A igual tasa de transferencia, un CL menor implica una latencia CAS menor. En DD
 | EEPROM (Electrically Erasable PROM) | Borrado y reprogramación eléctricos. |
 | Flash | Memoria no volátil que realiza el borrado por bloques; utilizada en firmware y almacenamiento. |
 
-Flash NOR: acceso aleatorio y firmware. Flash NAND: almacenamiento de alta densidad, como SSD.
+<mark>Flash NOR: acceso aleatorio y firmware. Flash NAND: almacenamiento de alta densidad, como SSD.</mark>
 
 NVRAM (Non-Volatile Random Access Memory): acceso aleatorio no volátil, no necesariamente con batería.
 
 ### 8.8. Almacenamiento secundario interno
 
-Almacenamiento secundario no volátil: HDD (Hard Disk Drive), disco magnético con partes móviles; SSD (Solid-State Drive), unidad de estado sólido, habitualmente Flash NAND.
+<mark>Almacenamiento secundario no volátil: HDD (Hard Disk Drive), disco magnético con partes móviles; SSD (Solid-State Drive), unidad de estado sólido, habitualmente Flash NAND.</mark>
 
 ### 8.9. Interfaces y expansión interna
 
@@ -1185,7 +1185,7 @@ Almacenamiento secundario no volátil: HDD (Hard Disk Drive), disco magnético c
 | SATA (Serial ATA) | Interfaz serie utilizada principalmente por dispositivos de almacenamiento. |
 | M.2 | Formato físico y conector que puede transportar distintas interfaces según el dispositivo y la ranura. |
 
-PCIe: carriles (lanes) x1, x4, x8, x16; cada uno admite ambos sentidos con pares de señales separados. Una ranura x16 puede tener menos carriles eléctricos.
+<mark>PCIe: carriles (lanes) x1, x4, x8, x16; cada uno admite ambos sentidos con pares de señales separados. Una ranura x16 puede tener menos carriles eléctricos.</mark>
 
 GT/s: transferencias por segundo (miles de millones). Rendimiento útil: generación, carriles, codificación y sobrecarga.
 
@@ -1203,11 +1203,11 @@ PCIe 1.x–2.x: codificación 8b/10b (8 bits en 10); 3.0–5.0: 128b/130b (128 b
 
 ### 8.10. Conexión del almacenamiento interno
 
-NVMe (Non-Volatile Memory Express): protocolo para memoria no volátil, normalmente sobre PCIe en PC. M.2 es formato físico, no protocolo; puede admitir SATA o PCIe.
+<mark>NVMe (Non-Volatile Memory Express): protocolo para memoria no volátil, normalmente sobre PCIe en PC. M.2 es formato físico, no protocolo; puede admitir SATA o PCIe.</mark>
 
 ### 8.11. Fuente de alimentación
 
-PSU (Power Supply Unit): convierte corriente alterna (CA) en corriente continua (CC) para los componentes.
+<mark>PSU (Power Supply Unit): convierte corriente alterna (CA) en corriente continua (CC) para los componentes.</mark>
 
 | Conector habitual | Destino |
 | --- | --- |
@@ -1228,13 +1228,13 @@ Potencia: W (vatio). Eficiencia = potencia suministrada / potencia absorbida. 80
 | Tubos de calor | Transportan calor mediante cambios de fase de un fluido interno. |
 | Refrigeración líquida | Transfiere calor mediante un circuito de líquido, bloque y radiador. |
 
-Thermal throttling: reducción automática de frecuencia o potencia para limitar la temperatura.
+<mark>Thermal throttling: reducción automática de frecuencia o potencia para limitar la temperatura.</mark>
 
 TDP (Thermal Design Power): referencia térmica del fabricante, no necesariamente consumo máximo.
 
 ## 9. BIOS, UEFI y secuencia de arranque
 
-Firmware: inicialización y arranque. BIOS (Basic Input/Output System): modelo tradicional; UEFI (Unified Extensible Firmware Interface): interfaces modernas de arranque.
+<mark>Firmware: inicialización y arranque. BIOS (Basic Input/Output System): modelo tradicional; UEFI (Unified Extensible Firmware Interface): interfaces modernas de arranque.</mark>
 
 **Secuencia simplificada de arranque del equipo**
 
@@ -1284,8 +1284,8 @@ POST (Power-On Self-Test): comprobaciones iniciales. El firmware selecciona y ej
 | --- | --- |
 | BIOS tradicional | Inicialización y servicios de arranque propios del modelo histórico de PC. |
 | UEFI | Entorno de firmware con interfaces y servicios estandarizados de arranque. |
-| ESP (EFI System Partition) | Partición de sistema que almacena programas de arranque UEFI en configuraciones habituales. |
-| Secure Boot | Verifica la autorización de ejecutables del proceso de arranque conforme a claves y políticas del firmware. |
+| <mark>ESP (EFI System Partition)</mark> | <mark>Partición de sistema que almacena programas de arranque UEFI en configuraciones habituales.</mark> |
+| <mark>Secure Boot</mark> | <mark>Verifica la autorización de ejecutables del proceso de arranque conforme a claves y políticas del firmware.</mark> |
 | TPM (Trusted Platform Module) | Componente o función de seguridad para proteger claves y realizar operaciones y mediciones criptográficas. |
 | RTC (Real-Time Clock) | Reloj de tiempo real del equipo. |
 
@@ -1293,7 +1293,7 @@ UEFI suele asociarse a GPT (GUID Partition Table); BIOS a MBR (Master Boot Recor
 
 CMOS (Complementary Metal-Oxide-Semiconductor): tecnología de circuitos de bajo consumo, utilizada históricamente en la RAM de configuración del BIOS. Pila: mantiene RTC y, en BIOS clásico, dicha RAM. Firmware moderno: configuración no volátil; la pila no alimenta el firmware.
 
-Secure Boot: autoriza código de arranque; arranque medido: registra mediciones, habitualmente en TPM.
+<mark>Secure Boot: autoriza código de arranque; arranque medido: registra mediciones, habitualmente en TPM.</mark>
 
 ## Fuentes normativas y oficiales
 

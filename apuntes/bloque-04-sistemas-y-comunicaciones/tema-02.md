@@ -32,7 +32,7 @@ El <u>administrador de bases de datos</u> (DBA, Database Administrator) gestiona
 | Latencia / throughput | Tiempo por operación / operaciones por unidad de tiempo. |
 | IOPS | Operaciones de entrada/salida por segundo. |
 
-La <u>replicación</u> mantiene copias de los datos en otros nodos. La replicación física reproduce estructuras o cambios del almacenamiento; la lógica transmite modificaciones de datos u objetos según el motor. La replicación síncrona espera las confirmaciones configuradas antes de confirmar una escritura; la asíncrona permite que las réplicas se actualicen con retraso. En una arquitectura primario-réplica, el nodo principal recibe las escrituras; en una multiprimaria pueden escribir varios nodos. La replicación no sustituye a una copia de seguridad: también puede propagar borrados o modificaciones incorrectas.
+<mark>La <u>replicación</u> mantiene copias de los datos en otros nodos. La replicación física reproduce estructuras o cambios del almacenamiento; la lógica transmite modificaciones de datos u objetos según el motor.</mark> La replicación síncrona espera las confirmaciones configuradas antes de confirmar una escritura; la asíncrona permite que las réplicas se actualicen con retraso. En una arquitectura primario-réplica, el nodo principal recibe las escrituras; en una multiprimaria pueden escribir varios nodos. La replicación no sustituye a una copia de seguridad: también puede propagar borrados o modificaciones incorrectas.
 
 | Alta disponibilidad | Función |
 | --- | --- |
@@ -45,21 +45,21 @@ La <u>replicación</u> mantiene copias de los datos en otros nodos. La replicaci
 
 ### 1.2. Oracle Database
 
-Instancia: memoria y procesos. Base física: archivos de datos, archivos de control y redo logs en línea. CDB (Container Database) contiene raíz, plantilla y PDB (Pluggable Database). Esquema: objetos de un usuario.
+<mark>Instancia: memoria y procesos. Base física: archivos de datos, archivos de control y redo logs en línea. CDB (Container Database) contiene raíz, plantilla y PDB (Pluggable Database). Esquema: objetos de un usuario.</mark>
 
 | Memoria o proceso | Función |
 | --- | --- |
 | SGA (System Global Area) | Memoria compartida: caché de bloques, shared pool, redo log buffer. |
 | PGA (Program Global Area) | Memoria privada asociada a un proceso. |
 | Listener | Recibe solicitudes de conexión. |
-| DBWn | Escribe bloques modificados en archivos de datos. |
-| LGWR | Escribe redo log buffer en registros redo en línea. |
+| <mark>DBWn</mark> | <mark>Escribe bloques modificados en archivos de datos.</mark> |
+| <mark>LGWR</mark> | <mark>Escribe redo log buffer en registros redo en línea.</mark> |
 | CKPT | Coordina checkpoints y actualiza información de control. |
 | ARCn | Archiva registros redo. |
 | SMON | Recuperación de instancia. |
 | PMON | Supervisión y limpieza de procesos. |
 
-En Oracle, la jerarquía lógica de almacenamiento es **tablespace, segmento, extensión y bloque**, de mayor a menor. Un tablespace agrupa estructuras lógicas y se apoya en archivos de datos o archivos temporales. Un segmento almacena los datos de una estructura, como una tabla o índice, y ocupa una o varias extensiones. Cada extensión es un conjunto de bloques de datos. SYSTEM y SYSAUX alojan estructuras del sistema; TEMP se utiliza en operaciones temporales y UNDO conserva información necesaria para la reversión y la consistencia de lectura.
+<mark>En Oracle, la jerarquía lógica de almacenamiento es **tablespace, segmento, extensión y bloque**, de mayor a menor.</mark> Un tablespace agrupa estructuras lógicas y se apoya en archivos de datos o archivos temporales. Un segmento almacena los datos de una estructura, como una tabla o índice, y ocupa una o varias extensiones. Cada extensión es un conjunto de bloques de datos. SYSTEM y SYSAUX alojan estructuras del sistema; TEMP se utiliza en operaciones temporales y UNDO conserva información necesaria para la reversión y la consistencia de lectura.
 
 | Elemento | Función |
 | --- | --- |
@@ -75,7 +75,7 @@ En Oracle, la jerarquía lógica de almacenamiento es **tablespace, segmento, ex
 | `SHUTDOWN TRANSACTIONAL` | Espera transacciones activas. |
 | `SHUTDOWN IMMEDIATE` | Finaliza sesiones y revierte transacciones pendientes. |
 | `SHUTDOWN ABORT` | Detención abrupta; requiere recuperación de instancia. |
-| RAC (Real Application Clusters) | Varias instancias acceden a una base compartida. |
+| <mark>RAC (Real Application Clusters)</mark> | <mark>Varias instancias acceden a una base compartida.</mark> |
 | Data Guard | Mantiene bases standby. |
 | Exadata | Plataforma optimizada para Oracle. |
 | Enterprise Manager | Administración y monitorización. |
@@ -85,14 +85,14 @@ En Oracle, la jerarquía lógica de almacenamiento es **tablespace, segmento, ex
 | Motor | Características |
 | --- | --- |
 | InnoDB | Predeterminado en MySQL 8.4; transacciones, claves foráneas, bloqueo de filas. |
-| MyISAM | No transaccional; bloqueo de tabla; archivos MYD (datos) y MYI (índices). |
+| <mark>MyISAM</mark> | <mark>No transaccional; bloqueo de tabla; archivos MYD (datos) y MYI (índices).</mark> |
 | Aria | MariaDB, recuperación ante fallos; alternativa a MyISAM. |
 | MEMORY | Datos en memoria; volátiles al reiniciar. |
-| NDB | Motor distribuido de MySQL NDB Cluster. |
+| <mark>NDB</mark> | <mark>Motor distribuido de MySQL NDB Cluster.</mark> |
 | CSV | Datos en archivos CSV. |
 | Spider / ColumnStore | Distribución / análisis en MariaDB. |
 
-La cuenta MySQL se identifica por usuario y host; `mysql.user` contiene información de cuentas. `SHOW PROCESSLIST` consulta sesiones o hilos en ejecución. `SELECT VERSION()` consulta la versión del servidor; `mysql --version`, la del cliente. `ENGINE` selecciona motor. El binary log registra eventos y el relay log de la réplica recibe eventos del origen.
+<mark>La cuenta MySQL se identifica por usuario y host; `mysql.user` contiene información de cuentas. `SHOW PROCESSLIST` consulta sesiones o hilos en ejecución. `SELECT VERSION()` consulta la versión del servidor; `mysql --version`, la del cliente. `ENGINE` selecciona motor.</mark> El binary log registra eventos y el relay log de la réplica recibe eventos del origen.
 
 | Utilidad | Función |
 | --- | --- |
@@ -103,7 +103,7 @@ La cuenta MySQL se identifica por usuario y host; `mysql.user` contiene informac
 | `myisamchk` | Comprobación y reparación de MyISAM. |
 | `mysqlimport` | Importa archivos de datos. |
 | `mysqlshow` | Información de bases, tablas y columnas. |
-| `mysqldumpslow` | Resume registro de consultas lentas. |
+| <mark>`mysqldumpslow`</mark> | <mark>Resume registro de consultas lentas.</mark> |
 | `mysql_secure_installation` | Endurecimiento inicial de MySQL. |
 | `mariadb-secure-installation` | Equivalente en MariaDB. |
 | MySQL Workbench / Performance Schema | Administración gráfica / instrumentación. |
@@ -112,7 +112,7 @@ La cuenta MySQL se identifica por usuario y host; `mysql.user` contiene informac
 
 ### 1.4. PostgreSQL
 
-Clúster → bases de datos → esquemas → objetos. Los roles con `LOGIN` pueden conectarse; `CREATEDB`, `CREATEROLE` y `SUPERUSER` son atributos administrativos. RLS (Row-Level Security) controla acceso por filas. Utiliza WAL y MVCC.
+<mark>Clúster → bases de datos → esquemas → objetos. Los roles con `LOGIN` pueden conectarse; `CREATEDB`, `CREATEROLE` y `SUPERUSER` son atributos administrativos. RLS (Row-Level Security) controla acceso por filas. Utiliza WAL y MVCC.</mark>
 
 | Archivo | Función |
 | --- | --- |
@@ -130,14 +130,14 @@ Clúster → bases de datos → esquemas → objetos. Los roles con `LOGIN` pued
 | `VACUUM FULL` | Reescribe tabla para reducir tamaño físico; bloqueo más restrictivo. |
 | `ANALYZE` | Actualiza estadísticas del planificador. |
 | `EXPLAIN` | Muestra plan estimado. |
-| `EXPLAIN ANALYZE` | Ejecuta y mide plan real. |
+| <mark>`EXPLAIN ANALYZE`</mark> | <mark>Ejecuta y mide plan real.</mark> |
 | `vacuumdb` / `reindexdb` | Mantenimiento / reconstrucción de índices. |
 | `pg_isready` | Comprueba aceptación de conexiones. |
 | `pg_stat_activity` | Vista de actividad de sesiones. |
 
 ### 1.5. SQL Server y comparación de motores
 
-Logins: identidad de instancia; usuarios: identidad de base. SSMS (SQL Server Management Studio) es el entorno administrativo. SQL Server Agent automatiza trabajos. Query Store conserva información de consultas; DMV (Dynamic Management Views) permite monitorización. Always On Availability Groups proporciona alta disponibilidad mediante réplicas de grupos de bases.
+<mark>Logins: identidad de instancia; usuarios: identidad de base. SSMS (SQL Server Management Studio) es el entorno administrativo.</mark> SQL Server Agent automatiza trabajos. Query Store conserva información de consultas; DMV (Dynamic Management Views) permite monitorización. Always On Availability Groups proporciona alta disponibilidad mediante réplicas de grupos de bases.
 
 | Elemento | Función |
 | --- | --- |
@@ -146,7 +146,7 @@ Logins: identidad de instancia; usuarios: identidad de base. SSMS (SQL Server Ma
 | Filegroup | Agrupación lógica de archivos de datos. |
 | master | Información de instancia. |
 | model | Plantilla para nuevas bases. |
-| msdb | Tareas, historial de SQL Server Agent y administración. |
+| <mark>msdb</mark> | <mark>Tareas, historial de SQL Server Agent y administración.</mark> |
 | tempdb | Objetos temporales y estructuras internas. |
 
 | SGBD | Puerto TCP habitual | Lenguaje |
@@ -171,7 +171,7 @@ Los puertos son configurables. MongoDB: mongosh y Compass para administración.
 
 ![Conexión directa DAS, NAS por red de archivos y SAN por red de almacenamiento de bloques.](../../recursos/imagenes/almacenamiento-das-nas-san.svg)
 
-El almacenamiento de objetos guarda datos con un identificador y metadatos. Amazon S3 ofrece este tipo de almacenamiento.
+<mark>El almacenamiento de objetos guarda datos con un identificador y metadatos. Amazon S3 ofrece este tipo de almacenamiento.</mark>
 
 ### 2.2. Protocolos y componentes
 
@@ -180,60 +180,60 @@ El almacenamiento de objetos guarda datos con un identificador y metadatos. Amaz
 | SATA / SAS | Interfaces de almacenamiento local. |
 | NVMe | Protocolo para almacenamiento no volátil, normalmente PCIe en local. |
 | FC (Fibre Channel) | Transporte de almacenamiento, habitualmente FCP para SCSI. |
-| iSCSI | Transporta comandos SCSI sobre TCP/IP; puerto TCP 3260. |
-| FCoE | Encapsula tramas Fibre Channel sobre Ethernet. |
-| FCIP | Encapsula tramas Fibre Channel en TCP/IP para enlazar redes Fibre Channel. |
+| <mark>iSCSI</mark> | <mark>Transporta comandos SCSI sobre TCP/IP; puerto TCP 3260.</mark> |
+| <mark>FCoE</mark> | <mark>Encapsula tramas Fibre Channel sobre Ethernet.</mark> |
+| <mark>FCIP</mark> | <mark>Encapsula tramas Fibre Channel en TCP/IP para enlazar redes Fibre Channel.</mark> |
 | iFCP | Interconecta dispositivos Fibre Channel mediante pasarelas que transportan sus sesiones por TCP/IP. |
 | NVMe-oF (NVMe over Fabrics) | Acceso remoto a NVMe mediante red. |
 | NFS / SMB | Acceso a archivos por red. |
 | HBA (Host Bus Adapter) | Adaptador del host a la infraestructura. |
 | LUN (Logical Unit Number) | Identifica unidad lógica SCSI. |
-| WWPN (World Wide Port Name) | Identifica puerto Fibre Channel. |
+| <mark>WWPN (World Wide Port Name)</mark> | <mark>Identifica puerto Fibre Channel.</mark> |
 | IQN (iSCSI Qualified Name) | Nombre cualificado de entidades iSCSI. |
 | Zoning | Limita comunicación entre miembros de una red FC. |
 | LUN masking | Controla unidades lógicas visibles para iniciadores. |
 | Multipathing | Varios caminos host-almacenamiento; redundancia y posible balanceo. |
 
-`multipath -ll` muestra topología y estado de caminos de Device Mapper Multipath en Linux. Una SAN no requiere necesariamente Fibre Channel.
+<mark>`multipath -ll` muestra topología y estado de caminos de Device Mapper Multipath en Linux. Una SAN no requiere necesariamente Fibre Channel.</mark>
 
 ### 2.3. Virtualización y optimización del almacenamiento
 
-La <u>virtualización del almacenamiento</u> abstrae los dispositivos físicos y presenta recursos lógicos. El <u>almacenamiento definido por software</u> (SDS, Software-Defined Storage) gestiona esa capacidad y sus políticas mediante una capa de software separada del hardware. VMware vSAN es un producto SDS; HCI es la arquitectura que integra cómputo y almacenamiento en los mismos nodos.
+<mark>La <u>virtualización del almacenamiento</u> abstrae los dispositivos físicos y presenta recursos lógicos. El <u>almacenamiento definido por software</u> (SDS, Software-Defined Storage) gestiona esa capacidad y sus políticas mediante una capa de software separada del hardware. VMware vSAN es un producto SDS; HCI es la arquitectura que integra cómputo y almacenamiento en los mismos nodos.</mark>
 
 | Técnica | Función |
 | --- | --- |
-| Thin provisioning | Asigna capacidad física conforme se usa; puede sobreasignar. |
-| Thick provisioning | Reserva capacidad según política. |
-| Tiering | Sitúa o mueve datos entre niveles por coste o rendimiento. |
-| Deduplicación | Evita almacenar fragmentos idénticos. |
-| Compresión | Reduce espacio mediante codificación. |
-| Snapshot | Estado en un instante, puede depender del origen. |
-| Clon | Copia utilizable, completa o vinculada según implementación. |
-| TRIM / UNMAP | Comunica bloques liberados; UNMAP corresponde a SCSI. |
+| <mark>Thin provisioning</mark> | <mark>Asigna capacidad física conforme se usa; puede sobreasignar.</mark> |
+| <mark>Thick provisioning</mark> | <mark>Reserva capacidad según política.</mark> |
+| <mark>Tiering</mark> | <mark>Sitúa o mueve datos entre niveles por coste o rendimiento.</mark> |
+| <mark>Deduplicación</mark> | <mark>Evita almacenar fragmentos idénticos.</mark> |
+| <mark>Compresión</mark> | <mark>Reduce espacio mediante codificación.</mark> |
+| <mark>Snapshot</mark> | <mark>Estado en un instante, puede depender del origen.</mark> |
+| <mark>Clon</mark> | <mark>Copia utilizable, completa o vinculada según implementación.</mark> |
+| <mark>TRIM / UNMAP</mark> | <mark>Comunica bloques liberados; UNMAP corresponde a SCSI.</mark> |
 
 | Tecnología | Función |
 | --- | --- |
-| LVM (Logical Volume Manager) | PV → VG → LV en Linux. |
-| Storage Spaces | Agrupa unidades y crea discos virtuales en Windows. |
-| Ceph | Almacenamiento distribuido sobre RADOS (Reliable Autonomic Distributed Object Store). |
-| RBD (RADOS Block Device) | Interfaz de bloques Ceph. |
-| CephFS | Sistema de archivos distribuido Ceph. |
-| RGW (RADOS Gateway) | Objetos mediante API compatible con S3. |
-| CI (Converged Infrastructure) | Integra cómputo, red y almacenamiento prevalidado. |
-| HCI (Hyper-Converged Infrastructure) | Cómputo y almacenamiento definido por software en nodos de clúster. |
+| <mark>LVM (Logical Volume Manager)</mark> | <mark>PV → VG → LV en Linux.</mark> |
+| <mark>Storage Spaces</mark> | <mark>Agrupa unidades y crea discos virtuales en Windows.</mark> |
+| <mark>Ceph</mark> | <mark>Almacenamiento distribuido sobre RADOS (Reliable Autonomic Distributed Object Store).</mark> |
+| <mark>RBD (RADOS Block Device)</mark> | <mark>Interfaz de bloques Ceph.</mark> |
+| <mark>CephFS</mark> | <mark>Sistema de archivos distribuido Ceph.</mark> |
+| <mark>RGW (RADOS Gateway)</mark> | <mark>Objetos mediante API compatible con S3.</mark> |
+| <mark>CI (Converged Infrastructure)</mark> | <mark>Integra cómputo, red y almacenamiento prevalidado.</mark> |
+| <mark>HCI (Hyper-Converged Infrastructure)</mark> | <mark>Cómputo y almacenamiento definido por software en nodos de clúster.</mark> |
 
 ## 3. Políticas, sistemas y procedimientos de backup y su recuperación
 
 ### 3.1. Objetivos y tipos de copia
 
-Una <u>copia de seguridad</u> (backup) conserva información recuperable frente a pérdida, corrupción o indisponibilidad. Restaurar recupera datos; recuperar servicio incluye dependencias y comprobación.
+<mark>Una <u>copia de seguridad</u> (backup) conserva información recuperable frente a pérdida, corrupción o indisponibilidad. Restaurar recupera datos; recuperar servicio incluye dependencias y comprobación.</mark>
 
 | Concepto | Significado |
 | --- | --- |
-| RPO (Recovery Point Objective) | Pérdida máxima admisible de datos, expresada en tiempo. |
-| RTO (Recovery Time Objective) | Tiempo objetivo para restablecer servicio. |
-| Retención | Tiempo de conservación de versiones. |
-| Ventana de backup | Intervalo disponible para realizar copias. |
+| <mark>RPO (Recovery Point Objective)</mark> | <mark>Pérdida máxima admisible de datos, expresada en tiempo.</mark> |
+| <mark>RTO (Recovery Time Objective)</mark> | <mark>Tiempo objetivo para restablecer servicio.</mark> |
+| <mark>Retención</mark> | <mark>Tiempo de conservación de versiones.</mark> |
+| <mark>Ventana de backup</mark> | <mark>Intervalo disponible para realizar copias.</mark> |
 
 | Indicador | Qué mide |
 | --- | --- |
@@ -244,16 +244,16 @@ Una <u>copia de seguridad</u> (backup) conserva información recuperable frente 
 
 | Tipo | Datos copiados | Restauración |
 | --- | --- | --- |
-| Completa | Todo el conjunto. | Última completa. |
-| Incremental | Cambios desde la copia de referencia inmediatamente anterior. | Completa y cadena de incrementales necesaria. |
-| Diferencial | Cambios desde última completa. | Completa y última diferencial. |
-| Completa sintética | Construida en repositorio con copias existentes. | Sintética y cambios posteriores necesarios. |
+| <mark>Completa</mark> | <mark>Todo el conjunto.</mark> | <mark>Última completa.</mark> |
+| <mark>Incremental</mark> | <mark>Cambios desde la copia de referencia inmediatamente anterior.</mark> | <mark>Completa y cadena de incrementales necesaria.</mark> |
+| <mark>Diferencial</mark> | <mark>Cambios desde última completa.</mark> | <mark>Completa y última diferencial.</mark> |
+| <mark>Completa sintética</mark> | <mark>Construida en repositorio con copias existentes.</mark> | <mark>Sintética y cambios posteriores necesarios.</mark> |
 
 ![Cuatro días de copias completas, incrementales y diferenciales y dependencias de restauración.](../../recursos/imagenes/copias-completa-incremental-diferencial.svg)
 
 ### 3.2. Consistencia, protección y retención
 
-Una copia física o lógica indica **qué se copia**. Una copia en frío o en caliente indica **si la aplicación sigue en ejecución** durante la captura. La consistencia describe **qué estado se puede recuperar**. Para capturar una instantánea coherente con una aplicación en ejecución, se coordina la captura con ella.
+<mark>Una copia física o lógica indica **qué se copia**. Una copia en frío o en caliente indica **si la aplicación sigue en ejecución** durante la captura. La consistencia describe **qué estado se puede recuperar**. Para capturar una instantánea coherente con una aplicación en ejecución, se coordina la captura con ella.</mark>
 
 | Modalidad | Característica |
 | --- | --- |
@@ -263,7 +263,7 @@ Una copia física o lógica indica **qué se copia**. Una copia en frío o en ca
 | En caliente | Aplicación operativa; requiere mecanismos de consistencia. |
 | Crash-consistent | Estado equivalente al de una interrupción brusca. |
 | Application-consistent | Coordinada con la aplicación. |
-| VSS (Volume Shadow Copy Service) | Windows; coordina solicitantes, escritores y proveedores para instantáneas de volúmenes. |
+| <mark>VSS (Volume Shadow Copy Service)</mark> | <mark>Windows; coordina solicitantes, escritores y proveedores para instantáneas de volúmenes.</mark> |
 
 La política fija alcance, frecuencia, retención, ubicación, cifrado, responsables, alertas, verificación y eliminación segura.
 
@@ -290,7 +290,7 @@ RAID aporta redundancia frente a determinados fallos de disco según el nivel. U
 | Biblioteca de cintas | Automatiza carga y catalogación. |
 | Almacenamiento de objetos | Escalable; retención e inmutabilidad según servicio. |
 
-Veeam Backup & Replication, Bacula, Bareos, Commvault, Backup Exec y Data Protector son soluciones de backup. `rsync` sincroniza archivos; no equivale por sí mismo a una copia con historial. Procedimiento: inventario → selección → captura consistente → transferencia → verificación → registro y retención.
+<mark>Veeam Backup & Replication, Bacula, Bareos, Commvault, Backup Exec y Data Protector son soluciones de backup. `rsync` sincroniza archivos; no equivale por sí mismo a una copia con historial. Procedimiento: inventario → selección → captura consistente → transferencia → verificación → registro y retención.</mark>
 
 BCP (Business Continuity Plan): continuidad de actividades. DRP (Disaster Recovery Plan): recuperación tecnológica tras desastre.
 
@@ -302,15 +302,15 @@ BCP (Business Continuity Plan): continuidad de actividades. DRP (Disaster Recove
 
 ### 3.4. Backup y recuperación de bases de datos
 
-PITR (Point-in-Time Recovery) recupera hasta un instante objetivo mediante copia base y registros necesarios: WAL en PostgreSQL, binary log en MySQL/MariaDB, redo archivado en Oracle y registro de transacciones en SQL Server.
+<mark>PITR (Point-in-Time Recovery) recupera hasta un instante objetivo mediante copia base y registros necesarios: WAL en PostgreSQL, binary log en MySQL/MariaDB, redo archivado en Oracle y registro de transacciones en SQL Server.</mark>
 
 | SGBD | Herramientas |
 | --- | --- |
-| PostgreSQL | `pg_dump`, `pg_dumpall`, `pg_restore`, `pg_basebackup`. |
-| MySQL / MariaDB | `mysqldump`, `mariadb-dump`, MariaDB Backup. |
-| Oracle | Data Pump y RMAN. |
-| SQL Server | `BACKUP DATABASE`, `BACKUP LOG`, `RESTORE`. |
-| MongoDB | `mongodump`, `mongorestore`. |
+| <mark>PostgreSQL</mark> | <mark>`pg_dump`, `pg_dumpall`, `pg_restore`, `pg_basebackup`.</mark> |
+| <mark>MySQL / MariaDB</mark> | <mark>`mysqldump`, `mariadb-dump`, MariaDB Backup.</mark> |
+| <mark>Oracle</mark> | <mark>Data Pump y RMAN.</mark> |
+| <mark>SQL Server</mark> | <mark>`BACKUP DATABASE`, `BACKUP LOG`, `RESTORE`.</mark> |
+| <mark>MongoDB</mark> | <mark>`mongodump`, `mongorestore`.</mark> |
 
 #### 3.4.1. PostgreSQL
 
@@ -320,7 +320,7 @@ PITR (Point-in-Time Recovery) recupera hasta un instante objetivo mediante copia
 | `pg_dumpall` | Todas las bases y objetos globales en script SQL. |
 | `psql` | Restaura volcados SQL de texto. |
 | `pg_restore` | Restaura formatos personalizado, tar o directorio. |
-| `pg_basebackup` | Copia física de clúster en ejecución. |
+| <mark>`pg_basebackup`</mark> | <mark>Copia física de clúster en ejecución.</mark> |
 | `pg_dump -Fc` | Exporta en formato personalizado. |
 | `pg_dump -f` | Especifica archivo de salida. |
 | `pg_restore --list` | Lista el catálogo del archivo de copia. |
@@ -338,7 +338,7 @@ Una copia lógica por sí sola no permite PITR mediante WAL.
 | `FULL`, `SCHEMAS`, `TABLES` | Alcance de exportación. |
 | `FLASHBACK_SCN` / `FLASHBACK_TIME` | Exportación mediante Flashback Query referida a SCN o instante, respectivamente. |
 | `COMPRESSION` | `NONE`, `METADATA_ONLY` (solo metadatos), `DATA_ONLY`, `ALL`; según licencia. |
-| RMAN (Recovery Manager) | Copias físicas, restauración y recuperación. |
+| <mark>RMAN (Recovery Manager)</mark> | <mark>Copias físicas, restauración y recuperación.</mark> |
 | `BACKUP DATABASE` / `BACKUP TABLESPACE` | Copia de base completa / de espacios de tablas mediante RMAN. |
 | `RESTORE` / `RECOVER` | Recupera archivos / aplica registros. |
 | ARCHIVELOG | Conserva redo archivado; facilita recuperación más allá de redo en línea. |
@@ -350,12 +350,12 @@ Una copia lógica por sí sola no permite PITR mediante WAL.
 
 | SQL Server | Función |
 | --- | --- |
-| Modelo simple | Admite copias completas o diferenciales. Carece de copias del registro y de recuperación a un instante intermedio. |
-| Modelo completo | Permite recuperar hasta un instante cubierto por una cadena de copias del registro disponible. |
-| Bulk-logged | Si una copia del registro incluye cambios de registro mínimo, solo se puede aplicar esa copia entera. Un objetivo dentro del intervalo de esa copia queda fuera del alcance de la recuperación puntual. |
-| COPY_ONLY | En una copia completa, conserva la base diferencial anterior. En una copia del registro, conserva la secuencia de copias ordinarias del registro. |
-| NORECOVERY | Deja base sin abrir para aplicar más copias. |
-| RECOVERY | Finaliza recuperación y abre base. |
+| <mark>Modelo simple</mark> | <mark>Admite copias completas o diferenciales. Carece de copias del registro y de recuperación a un instante intermedio.</mark> |
+| <mark>Modelo completo</mark> | <mark>Permite recuperar hasta un instante cubierto por una cadena de copias del registro disponible.</mark> |
+| <mark>Bulk-logged</mark> | <mark>Si una copia del registro incluye cambios de registro mínimo, solo se puede aplicar esa copia entera. Un objetivo dentro del intervalo de esa copia queda fuera del alcance de la recuperación puntual.</mark> |
+| <mark>COPY_ONLY</mark> | <mark>En una copia completa, conserva la base diferencial anterior. En una copia del registro, conserva la secuencia de copias ordinarias del registro.</mark> |
+| <mark>NORECOVERY</mark> | <mark>Deja base sin abrir para aplicar más copias.</mark> |
+| <mark>RECOVERY</mark> | <mark>Finaliza recuperación y abre base.</mark> |
 
 ## 4. Backup de sistemas físicos y virtuales
 
@@ -365,7 +365,7 @@ Una copia lógica por sí sola no permite PITR mediante WAL.
 | --- | --- |
 | Copia de archivos | Recuperación selectiva. |
 | Copia de imagen | Copia de bloques o volúmenes; recuperación integral. |
-| Bare-metal recovery | Restauración completa sobre hardware sin instalación previa funcional. |
+| <mark>Bare-metal recovery</mark> | <mark>Restauración completa sobre hardware sin instalación previa funcional.</mark> |
 
 ### 4.2. Copias de máquinas virtuales
 
@@ -376,18 +376,18 @@ Una copia lógica por sí sola no permite PITR mediante WAL.
 | CBT (Changed Block Tracking) | Identifica bloques modificados de discos virtuales. |
 | Instant recovery | Arranque desde repositorio o mecanismo equivalente. |
 
-Según la herramienta, una copia de la VM permite recuperar la máquina completa, un disco, archivos o aplicaciones concretas. Para restaurar la máquina completa se necesitan sus discos y su configuración. Una instantánea puede servir como punto de captura para generar después una copia independiente. Los discos excluidos o el almacenamiento externo pueden requerir copias separadas.
+<mark>Según la herramienta, una copia de la VM permite recuperar la máquina completa, un disco, archivos o aplicaciones concretas.</mark> Para restaurar la máquina completa se necesitan sus discos y su configuración. Una instantánea puede servir como punto de captura para generar después una copia independiente. Los discos excluidos o el almacenamiento externo pueden requerir copias separadas.
 
 ## 5. Virtualización de sistemas y virtualización de puestos de usuario
 
 ### 5.1. Hipervisores y técnicas
 
-La <u>virtualización</u> permite presentar recursos físicos como recursos lógicos. Una **máquina virtual** (VM, Virtual Machine) recibe procesadores, memoria y dispositivos virtuales, y arranca su propio sistema operativo **invitado**. El **hipervisor** o VMM (Virtual Machine Monitor) gestiona su ejecución y el acceso al equipo **anfitrión**.
+<mark>La <u>virtualización</u> permite presentar recursos físicos como recursos lógicos. Una **máquina virtual** (VM, Virtual Machine) recibe procesadores, memoria y dispositivos virtuales, y arranca su propio sistema operativo **invitado**. El **hipervisor** o VMM (Virtual Machine Monitor) gestiona su ejecución y el acceso al equipo **anfitrión**.</mark>
 
 | Tipo | Característica | Ejemplos |
 | --- | --- | --- |
-| Tipo 1 (bare metal) | Sobre hardware; puede tener entorno de gestión. | ESXi, Hyper-V, Xen, KVM. |
-| Tipo 2 (hosted) | Sobre SO anfitrión. | Oracle VirtualBox, VMware Workstation. |
+| <mark>Tipo 1 (bare metal)</mark> | <mark>Sobre hardware; puede tener entorno de gestión.</mark> | <mark>ESXi, Hyper-V, Xen, KVM.</mark> |
+| <mark>Tipo 2 (hosted)</mark> | <mark>Sobre SO anfitrión.</mark> | <mark>Oracle VirtualBox, VMware Workstation.</mark> |
 
 ![Hipervisor tipo 1 directamente sobre hardware y tipo 2 sobre un sistema operativo anfitrión.](../../recursos/imagenes/hipervisores-tipo-1-2.svg)
 
@@ -428,7 +428,7 @@ KVM (Kernel-based Virtual Machine) integra virtualización en núcleo Linux; QEM
 
 | Red virtual | Función |
 | --- | --- |
-| Bridge | Puente a red externa. |
+| <mark>Bridge</mark> | <mark>Puente a red externa.</mark> |
 | NAT | Traducción de direcciones. |
 | Host-only | Comunicación con anfitrión e invitados del segmento. |
 | Interna | Comunicación entre invitados aislados. |
@@ -438,11 +438,11 @@ KVM (Kernel-based Virtual Machine) integra virtualización en núcleo Linux; QEM
 
 | Plataforma | Herramientas |
 | --- | --- |
-| VMware vSphere | ESXi: hipervisor; vCenter Server: gestión centralizada. |
-| Microsoft Hyper-V | Hyper-V Manager, Failover Clustering y PowerShell. |
-| KVM/QEMU | libvirt y `virsh`. |
-| Proxmox VE | KVM, contenedores LXC, clúster y gestión web. |
-| VirtualBox | Gestor gráfico y `VBoxManage`. |
+| <mark>VMware vSphere</mark> | <mark>ESXi: hipervisor; vCenter Server: gestión centralizada.</mark> |
+| <mark>Microsoft Hyper-V</mark> | <mark>Hyper-V Manager, Failover Clustering y PowerShell.</mark> |
+| <mark>KVM/QEMU</mark> | <mark>libvirt y `virsh`.</mark> |
+| <mark>Proxmox VE</mark> | <mark>KVM, contenedores LXC, clúster y gestión web.</mark> |
+| <mark>VirtualBox</mark> | <mark>Gestor gráfico y `VBoxManage`.</mark> |
 
 | Comando | Función |
 | --- | --- |
@@ -453,26 +453,26 @@ KVM (Kernel-based Virtual Machine) integra virtualización en núcleo Linux; QEM
 
 | Operación | Función |
 | --- | --- |
-| Migración en frío | Traslado de VM detenida. |
-| Migración en vivo | Traslado de VM en ejecución; vMotion (VMware), Live Migration (Hyper-V). |
-| Migración de almacenamiento | Traslado de discos virtuales. |
-| HA (High Availability) | Recupera o reinicia cargas tras fallo. |
-| Balanceo | Distribuye cargas. |
-| Fault tolerance | Ejecución redundante según plataforma. |
+| <mark>Migración en frío</mark> | <mark>Traslado de VM detenida.</mark> |
+| <mark>Migración en vivo</mark> | <mark>Traslado de VM en ejecución; vMotion (VMware), Live Migration (Hyper-V).</mark> |
+| <mark>Migración de almacenamiento</mark> | <mark>Traslado de discos virtuales.</mark> |
+| <mark>HA (High Availability)</mark> | <mark>Recupera o reinicia cargas tras fallo.</mark> |
+| <mark>Balanceo</mark> | <mark>Distribuye cargas.</mark> |
+| <mark>Fault tolerance</mark> | <mark>Ejecución redundante según plataforma.</mark> |
 
 ### 5.4. Máquinas virtuales, contenedores y orquestación
 
-En la **virtualización a nivel de sistema operativo**, un **contenedor** ejecuta una aplicación y sus dependencias en un entorno aislado que comparte el núcleo del sistema que lo ejecuta. Una **imagen de contenedor** es el paquete a partir del cual se crean contenedores. Por ejemplo, una imagen de Nginx incluye el servidor web y los archivos que necesita para arrancar.
+<mark>En la **virtualización a nivel de sistema operativo**, un **contenedor** ejecuta una aplicación y sus dependencias en un entorno aislado que comparte el núcleo del sistema que lo ejecuta.</mark> Una **imagen de contenedor** es el paquete a partir del cual se crean contenedores. Por ejemplo, una imagen de Nginx incluye el servidor web y los archivos que necesita para arrancar.
 
 | Tecnología o concepto | Qué hace |
 | --- | --- |
-| **VirtualBox** | Crea y ejecuta máquinas virtuales con su propio sistema operativo invitado. |
-| **Docker Engine** | Construye imágenes y ejecuta contenedores a partir de ellas. |
-| **Docker Compose** | Define y ejecuta juntos varios servicios de una aplicación, como un servidor web y una base de datos. |
-| **Podman** | Permite gestionar imágenes, contenedores y grupos de contenedores llamados pods. |
-| **Kubernetes** (K8s) | Orquesta aplicaciones en un clúster: asigna Pods a nodos y mantiene el estado declarado, como el número de réplicas. |
-| **Pod de Kubernetes** | Unidad mínima de despliegue. Agrupa uno o más contenedores que se ejecutan juntos en el mismo nodo, comparten la red del Pod y pueden compartir volúmenes. |
-| **containerd** y **CRI-O** | Entornos de ejecución que arrancan los contenedores de los Pods en cada nodo. |
+| <mark>**VirtualBox**</mark> | <mark>Crea y ejecuta máquinas virtuales con su propio sistema operativo invitado.</mark> |
+| <mark>**Docker Engine**</mark> | <mark>Construye imágenes y ejecuta contenedores a partir de ellas.</mark> |
+| <mark>**Docker Compose**</mark> | <mark>Define y ejecuta juntos varios servicios de una aplicación, como un servidor web y una base de datos.</mark> |
+| <mark>**Podman**</mark> | <mark>Permite gestionar imágenes, contenedores y grupos de contenedores llamados pods.</mark> |
+| <mark>**Kubernetes** (K8s)</mark> | <mark>Orquesta aplicaciones en un clúster: asigna Pods a nodos y mantiene el estado declarado, como el número de réplicas.</mark> |
+| <mark>**Pod de Kubernetes**</mark> | <mark>Unidad mínima de despliegue. Agrupa uno o más contenedores que se ejecutan juntos en el mismo nodo, comparten la red del Pod y pueden compartir volúmenes.</mark> |
+| <mark>**containerd** y **CRI-O**</mark> | <mark>Entornos de ejecución que arrancan los contenedores de los Pods en cada nodo.</mark> |
 
 Una web se puede probar con **Docker** ejecutando un contenedor desde su imagen. Para desplegar tres copias en **Kubernetes**, un **Deployment** puede mantener tres Pods, cada uno con un contenedor de la web. Si desaparece un Pod, el controlador crea otro para recuperar el número deseado.
 
@@ -482,14 +482,14 @@ Los nodos pueden ser equipos físicos o máquinas virtuales. Un mismo nodo puede
 
 | Modelo | Característica |
 | --- | --- |
-| VDI (Virtual Desktop Infrastructure) | Escritorios centralizados en VM. |
-| VDI persistente | Conserva estado según política. |
-| VDI no persistente | Recrea escritorio desde imagen base. |
-| RDS (Remote Desktop Services) | Sesiones compartidas de SO servidor; también escritorios según arquitectura. |
-| Aplicación publicada | Acceso remoto a aplicación sin escritorio completo. |
-| DaaS (Desktop as a Service) | Escritorio gestionado como servicio. |
+| <mark>VDI (Virtual Desktop Infrastructure)</mark> | <mark>Escritorios centralizados en VM.</mark> |
+| <mark>VDI persistente</mark> | <mark>Conserva estado según política.</mark> |
+| <mark>VDI no persistente</mark> | <mark>Recrea escritorio desde imagen base.</mark> |
+| <mark>RDS (Remote Desktop Services)</mark> | <mark>Sesiones compartidas de SO servidor; también escritorios según arquitectura.</mark> |
+| <mark>Aplicación publicada</mark> | <mark>Acceso remoto a aplicación sin escritorio completo.</mark> |
+| <mark>DaaS (Desktop as a Service)</mark> | <mark>Escritorio gestionado como servicio.</mark> |
 
-El connection broker selecciona y asigna escritorios o sesiones; el gateway facilita acceso externo controlado. FSLogix conserva perfiles en contenedores; los clientes ligeros delegan procesamiento al servidor. Boot storm y login storm son picos por arranques e inicios de sesión simultáneos.
+<mark>El connection broker selecciona y asigna escritorios o sesiones; el gateway facilita acceso externo controlado. FSLogix conserva perfiles en contenedores; los clientes ligeros delegan procesamiento al servidor. Boot storm y login storm son picos por arranques e inicios de sesión simultáneos.</mark>
 
 | Protocolo | Plataforma |
 | --- | --- |

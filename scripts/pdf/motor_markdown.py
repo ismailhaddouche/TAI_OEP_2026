@@ -606,7 +606,7 @@ def export_volume(page, title, path, items, origin, css, author, expected_entrie
         print(f"PDF verificado: {path.name} | {len(doc)} páginas | {index_pages} de índice | "
               f"{len(items)} entradas | {sum(i['diagrams'] for i in items)} diagramas", flush=True)
 
-def opciones(descripcion):
+def opciones(descripcion, *, admite_resaltado=False):
     parser = argparse.ArgumentParser(description=descripcion)
     parser.add_argument("--directorio-salida", "--salida", dest="salida", type=Path,
                         default=ROOT / "dist", help="Directorio del PDF (por defecto, dist).")
@@ -616,6 +616,9 @@ def opciones(descripcion):
     parser.add_argument("--chromium", help="Ruta opcional al ejecutable de Chromium")
     parser.add_argument("--sin-cuadricula", action="store_true",
                         help="No dibujar la cuadricula.")
+    if admite_resaltado:
+        parser.add_argument("--sin-resaltado", action="store_true",
+                            help="Omitir el fondo fluorescente de los apuntes conservando su texto.")
     args = parser.parse_args()
     if args.salida.suffix.lower() == ".pdf":
         parser.error("--directorio-salida requiere un directorio")

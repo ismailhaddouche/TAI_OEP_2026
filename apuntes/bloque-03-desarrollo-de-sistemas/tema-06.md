@@ -6,7 +6,7 @@
 
 ### 1.1. Componentes y funcionamiento
 
-La <u>arquitectura cliente/servidor</u> distribuye responsabilidades entre clientes que solicitan servicios y servidores que los proporcionan mediante una interfaz y un protocolo. Son roles lógicos: pueden ejecutarse en equipos diferentes o en procesos de un mismo equipo. Un servidor puede actuar como cliente de otro.
+<mark>La <u>arquitectura cliente/servidor</u> distribuye responsabilidades entre clientes que solicitan servicios y servidores que los proporcionan mediante una interfaz y un protocolo. Son roles lógicos: pueden ejecutarse en equipos diferentes o en procesos de un mismo equipo. Un servidor puede actuar como cliente de otro.</mark>
 
 | Componente | Función |
 | --- | --- |
@@ -28,7 +28,7 @@ El servidor atiende peticiones concurrentes con procesos, hilos, pools o bucles 
 | Cliente | Características |
 | --- | --- |
 | Terminal | Entrada y salida; procesamiento remoto. |
-| Thin client | Cliente ligero; poca lógica local. |
+| <mark>Thin client</mark> | <mark>Cliente ligero; poca lógica local.</mark> |
 | Thick o fat client | Cliente pesado; lógica y posibles datos locales. |
 | Cliente web | Navegador; puede ejecutar abundante lógica en una SPA (Single Page Application). |
 | Cliente móvil | Aplicación instalada o interfaz web móvil. |
@@ -47,13 +47,13 @@ El servidor atiende peticiones concurrentes con procesos, hilos, pools o bucles 
 
 | Modalidad clásica | Distribución |
 | --- | --- |
-| Presentación distribuida | Interfaz repartida entre cliente y servidor. |
-| Presentación remota | Cliente presenta; servidor ejecuta lógica y datos. |
+| <mark>Presentación distribuida</mark> | <mark>Interfaz repartida entre cliente y servidor.</mark> |
+| <mark>Presentación remota</mark> | <mark>Cliente presenta; servidor ejecuta lógica y datos.</mark> |
 | Función distribuida | Lógica repartida entre ambos. |
-| Gestión de datos remota | Presentación y lógica en cliente; datos en servidor. |
+| <mark>Gestión de datos remota</mark> | <mark>Presentación y lógica en cliente; datos en servidor.</mark> |
 | Bases de datos distribuidas | Gestión de datos repartida entre nodos. |
 
-- Stateless: cada solicitud aporta contexto suficiente; no depende del estado conversacional de solicitudes anteriores conservado en el servidor. Facilita repartir peticiones entre instancias; no excluye datos persistentes.
+- <mark>Stateless: cada solicitud aporta contexto suficiente; no depende del estado conversacional de solicitudes anteriores conservado en el servidor. Facilita repartir peticiones entre instancias; no excluye datos persistentes.</mark>
 - Stateful: el servidor conserva contexto de interacción, como una sesión, entre solicitudes.
 
 La arquitectura facilita compartir recursos, centralizar datos, separar responsabilidades y escalar componentes. Introduce dependencia de red, latencia, fallos parciales y complejidad operativa. Un servidor sin alternativa puede constituir un SPOF (Single Point of Failure), punto único de fallo.
@@ -62,7 +62,7 @@ La arquitectura facilita compartir recursos, centralizar datos, separar responsa
 
 ### 2.1. Capas y niveles
 
-Una <u>capa lógica</u> (layer) agrupa responsabilidades; un nivel de despliegue (tier) separa entornos de ejecución. Varias capas pueden instalarse en un mismo equipo.
+<mark>Una <u>capa lógica</u> (layer) agrupa responsabilidades; un nivel de despliegue (tier) separa entornos de ejecución. Varias capas pueden instalarse en un mismo equipo.</mark>
 
 | Capa | Función |
 | --- | --- |
@@ -72,7 +72,7 @@ Una <u>capa lógica</u> (layer) agrupa responsabilidades; un nivel de despliegue
 | Acceso a datos | Consultas y cambios persistentes. |
 | Infraestructura | Recursos técnicos y sistemas externos. |
 
-En el modelo clásico, presentación, negocio y datos constituyen las tres capas principales. Seguridad, configuración y registro son servicios transversales. Las capas estrictas utilizan solo la capa inferior inmediata; las relajadas permiten saltos.
+<mark>En el modelo clásico, presentación, negocio y datos constituyen las tres capas principales. Seguridad, configuración y registro son servicios transversales. Las capas estrictas utilizan solo la capa inferior inmediata; las relajadas permiten saltos.</mark>
 
 ![Mismas tres capas lógicas desplegadas en un único equipo o en tres equipos físicamente separados.](../../recursos/imagenes/capas-logicas-niveles-fisicos.svg)
 
@@ -80,12 +80,12 @@ En el modelo clásico, presentación, negocio y datos constituyen las tres capas
 
 | Arquitectura | Distribución |
 | --- | --- |
-| One-tier | Presentación, lógica y datos locales. |
-| Two-tier | Cliente con presentación y habitualmente negocio; acceso directo al SGBD. |
-| Three-tier | Cliente, servidor de aplicaciones y servidor de datos. |
-| N-tier | Niveles adicionales: frontal web, proxy inverso, caché y servicios especializados. |
+| <mark>One-tier</mark> | <mark>Presentación, lógica y datos locales.</mark> |
+| <mark>Two-tier</mark> | <mark>Cliente con presentación y habitualmente negocio; acceso directo al SGBD.</mark> |
+| <mark>Three-tier</mark> | <mark>Cliente, servidor de aplicaciones y servidor de datos.</mark> |
+| <mark>N-tier</mark> | <mark>Niveles adicionales: frontal web, proxy inverso, caché y servicios especializados.</mark> |
 
-En dos niveles el cliente llega directamente al SGBD, por ejemplo mediante JDBC o ADO.NET. En tres niveles solo el servidor de aplicaciones accede al SGBD: centraliza reglas y permisos.
+<mark>En dos niveles el cliente llega directamente al SGBD, por ejemplo mediante JDBC o ADO.NET. En tres niveles solo el servidor de aplicaciones accede al SGBD: centraliza reglas y permisos.</mark>
 
 **Arquitectura de tres niveles**
 
@@ -134,7 +134,7 @@ Los niveles adicionales permiten distribuir carga y responsabilidades, pero aume
 | DTO (Data Transfer Object) | Transfiere datos entre componentes. |
 | Arquitectura hexagonal (Ports and Adapters) | Aísla el núcleo de negocio mediante puertos (contratos) y adaptadores (implementaciones). |
 
-El núcleo de una arquitectura hexagonal no depende de la tecnología concreta de los adaptadores.
+<mark>El núcleo de una arquitectura hexagonal no depende de la tecnología concreta de los adaptadores.</mark>
 
 ## 3. Comunicación y middleware
 
@@ -150,7 +150,7 @@ El núcleo de una arquitectura hexagonal no depende de la tecnología concreta d
 | HTTP | Semántica de solicitudes y respuestas. |
 | JSON, XML, Protocol Buffers | Representación y serialización de datos. |
 
-Serializar es convertir datos a una representación transmisible; deserializar es reconstruirlos. Un socket representa un extremo de comunicación. En TCP el servidor asocia un socket a una dirección y puerto, escucha y acepta conexiones; el cliente conecta. TCP no conserva límites de mensajes; UDP sí conserva límites de datagramas. La aplicación define el formato y la delimitación de sus mensajes.
+<mark>Serializar es convertir datos a una representación transmisible; deserializar es reconstruirlos. Un socket representa un extremo de comunicación.</mark> En TCP el servidor asocia un socket a una dirección y puerto, escucha y acepta conexiones; el cliente conecta. TCP no conserva límites de mensajes; UDP sí conserva límites de datagramas. La aplicación define el formato y la delimitación de sus mensajes.
 
 ### 3.2. Llamadas remotas
 
@@ -163,7 +163,7 @@ Serializar es convertir datos a una representación transmisible; deserializar e
 | MOM (Message-Oriented Middleware) | Comunicación mediante mensajes. |
 | ODBC / JDBC | Interfaces de acceso a datos. |
 
-Marshalling prepara argumentos para su transmisión; unmarshalling los reconstruye. El proxy cliente y la infraestructura receptora ocultan detalles de comunicación. Un timeout no garantiza que la operación no se haya ejecutado.
+<mark>Marshalling prepara argumentos para su transmisión; unmarshalling los reconstruye. El proxy cliente y la infraestructura receptora ocultan detalles de comunicación. Un timeout no garantiza que la operación no se haya ejecutado.</mark>
 
 **Invocación remota RPC**
 
@@ -180,7 +180,7 @@ CORBA (Common Object Request Broker Architecture) es un estándar de OMG (Object
 | Unidireccional | Sin respuesta de negocio obligatoria. |
 | Bidireccional | Ambos extremos intercambian mensajes. |
 
-Una operación HTTP puede esperarse de forma asíncrona en el código sin convertirse en mensajería. Un broker intermedia mensajes. Una cola distribuye trabajo entre consumidores; publicación/suscripción distribuye eventos a suscripciones.
+<mark>Una operación HTTP puede esperarse de forma asíncrona en el código sin convertirse en mensajería. Un broker intermedia mensajes. Una cola distribuye trabajo entre consumidores; publicación/suscripción distribuye eventos a suscripciones.</mark>
 
 **Cola y publicación/suscripción**
 
@@ -223,11 +223,11 @@ flowchart TD
 
 | Tecnología | Característica |
 | --- | --- |
-| AMQP (Advanced Message Queuing Protocol) | Estándar OASIS de mensajería. |
-| MQTT (Message Queuing Telemetry Transport) | Protocolo ligero de publicación/suscripción, frecuente en IoT. |
-| JMS (Java Message Service) | API Java de mensajería, no protocolo de red. |
-| RabbitMQ | Broker de mensajes. |
-| Apache Kafka | Plataforma de eventos con registros distribuidos y particiones. |
+| <mark>AMQP (Advanced Message Queuing Protocol)</mark> | <mark>Estándar OASIS de mensajería.</mark> |
+| <mark>MQTT (Message Queuing Telemetry Transport)</mark> | <mark>Protocolo ligero de publicación/suscripción, frecuente en IoT.</mark> |
+| <mark>JMS (Java Message Service)</mark> | <mark>API Java de mensajería, no protocolo de red.</mark> |
+| <mark>RabbitMQ</mark> | <mark>Broker de mensajes.</mark> |
+| <mark>Apache Kafka</mark> | <mark>Plataforma de eventos con registros distribuidos y particiones.</mark> |
 
 | Garantía | Significado |
 | --- | --- |
@@ -241,7 +241,7 @@ Una confirmación del broker no garantiza el commit de negocio. Los identificado
 
 ### 4.1. SOA e integración
 
-<u>SOA</u> (Service-Oriented Architecture) organiza capacidades de negocio en servicios con contratos explícitos, bajo acoplamiento, autonomía, abstracción, reutilización y composición. No exige SOAP ni WSDL. En el modelo clásico el proveedor publica un contrato en un registro, el consumidor lo descubre y después invoca el servicio.
+<mark><u>SOA</u> (Service-Oriented Architecture) organiza capacidades de negocio en servicios con contratos explícitos, bajo acoplamiento, autonomía, abstracción, reutilización y composición. No exige SOAP ni WSDL. En el modelo clásico el proveedor publica un contrato en un registro, el consumidor lo descubre y después invoca el servicio.</mark>
 
 | Elemento | Función |
 | --- | --- |
@@ -254,7 +254,7 @@ El ESB se centra en integración entre sistemas; el API Gateway, en la exposici�
 
 ### 4.2. Orquestación y coreografía
 
-La orquestación utiliza un coordinador; la coreografía distribuye la coordinación entre participantes que reaccionan a mensajes o eventos sin un coordinador central de todo el proceso.
+<mark>La orquestación utiliza un coordinador; la coreografía distribuye la coordinación entre participantes que reaccionan a mensajes o eventos sin un coordinador central de todo el proceso.</mark>
 
 **Orquestación**
 
@@ -342,7 +342,7 @@ WS-BPEL 2.0 (Web Services Business Process Execution Language) es un estándar O
 | Datos | Transacciones locales. | Coordinación entre límites. |
 | Operación | Menos componentes de red. | Mayor complejidad distribuida. |
 
-Los microservicios delimitan capacidades y contratos; su propiedad de datos puede ser lógica sin exigir un SGBD físico por servicio. Compartir esquemas internos y obligar a desplegar todo conjuntamente reduce su independencia. Un monolito también puede tener capas y módulos.
+<mark>Los microservicios delimitan capacidades y contratos; su propiedad de datos puede ser lógica sin exigir un SGBD físico por servicio. Compartir esquemas internos y obligar a desplegar todo conjuntamente reduce su independencia. Un monolito también puede tener capas y módulos.</mark>
 
 ### 4.4. Resiliencia y consistencia
 
@@ -352,10 +352,10 @@ Los microservicios delimitan capacidades y contratos; su propiedad de datos pued
 | Retry con backoff | Reintentar fallos transitorios con esperas crecientes. |
 | Circuit breaker | Suspender llamadas a una dependencia que falla repetidamente. |
 | Bulkhead | Aislar recursos para contener fallos. |
-| Saga | Coordinar transacciones locales mediante compensaciones. |
+| <mark>Saga</mark> | <mark>Coordinar transacciones locales mediante compensaciones.</mark> |
 | Transactional outbox | Guardar el cambio de negocio y un evento pendiente en la misma transacción local. |
 
-Circuit breaker distingue estados cerrado (permite llamadas), abierto (las bloquea) y semiabierto (prueba recuperación). Saga no equivale a una única transacción ACID distribuida. El publicador outbox puede repetir eventos; el consumidor controla duplicados. Los reintentos se limitan y se aplican solo cuando la semántica lo permite.
+<mark>Circuit breaker distingue estados cerrado (permite llamadas), abierto (las bloquea) y semiabierto (prueba recuperación). Saga no equivale a una única transacción ACID distribuida. El publicador outbox puede repetir eventos; el consumidor controla duplicados. Los reintentos se limitan y se aplican solo cuando la semántica lo permite.</mark>
 
 En el patrón Cache-Aside, la aplicación lee primero la caché. Si la entrada falta, consulta el almacén, guarda el resultado en caché y lo devuelve. Tras actualizar el almacén se puede invalidar la entrada para que la próxima lectura la vuelva a cargar. Una lectura concurrente puede obtener el valor anterior del almacén antes de la actualización y escribirlo en la caché después de la invalidación. Si se necesita garantizar la frescura, hay que coordinar las escrituras y las recargas.
 
@@ -363,7 +363,7 @@ En el patrón Cache-Aside, la aplicación lee primero la caché. Si la entrada f
 
 ### 5.1. Tecnologías y contratos
 
-Un <u>servicio web</u> permite la interacción entre aplicaciones mediante una interfaz de red con estándares web. Una aplicación web ofrece habitualmente una interfaz a personas; una API web, a software.
+<mark>Un <u>servicio web</u> permite la interacción entre aplicaciones mediante una interfaz de red con estándares web. Una aplicación web ofrece habitualmente una interfaz a personas; una API web, a software.</mark>
 
 | Tecnología | Naturaleza |
 | --- | --- |
@@ -379,7 +379,7 @@ El contrato define operaciones, tipos, errores y condiciones. Contract-first par
 
 ### 5.2. Interoperabilidad y herramientas
 
-WS-I (Web Services Interoperability) establece perfiles de interoperabilidad SOAP/WSDL. Basic Profile 1.2 incluye WS-Addressing y MTOM; Basic Security Profile trata seguridad. WS-I no es un registro de servicios.
+<mark>WS-I (Web Services Interoperability) establece perfiles de interoperabilidad SOAP/WSDL. Basic Profile 1.2 incluye WS-Addressing y MTOM; Basic Security Profile trata seguridad. WS-I no es un registro de servicios.</mark>
 
 | Herramienta | Función |
 | --- | --- |
@@ -394,7 +394,7 @@ WS-I (Web Services Interoperability) establece perfiles de interoperabilidad SOA
 
 ### 6.1. Identificadores y mensajes
 
-URI (Uniform Resource Identifier) identifica un recurso. URL (Uniform Resource Locator) identifica mediante localización; URN (Uniform Resource Name) mediante un esquema de nombre.
+<mark>URI (Uniform Resource Identifier) identifica un recurso. URL (Uniform Resource Locator) identifica mediante localización; URN (Uniform Resource Name) mediante un esquema de nombre.</mark>
 
 En `https://formacion.example/api/alumnos?centro=F1#lista`, `https` es el esquema; `formacion.example`, autoridad; `/api/alumnos`, ruta; `centro=F1`, consulta; y `lista`, fragmento. El fragmento no se transmite en una solicitud HTTP ordinaria.
 
@@ -416,18 +416,18 @@ Content-Length: 26
 
 ### 6.2. Métodos HTTP
 
-Un método seguro (safe) tiene semántica de lectura; uno idempotente conserva el efecto pretendido al repetir una solicitud idéntica.
+<mark>Un método seguro (safe) tiene semántica de lectura; uno idempotente conserva el efecto pretendido al repetir una solicitud idéntica.</mark>
 
 | Método | Función | Seguro / idempotente |
 | --- | --- | --- |
-| GET | Recuperar representación. | Sí / Sí |
-| HEAD | Metadatos sin contenido. | Sí / Sí |
-| OPTIONS / TRACE | Opciones / eco diagnóstico. | Sí / Sí |
-| PUT | Crear o reemplazar estado del recurso identificado. | No / Sí |
-| DELETE | Eliminar asociación entre recurso y URI. | No / Sí |
-| POST | Solicitar procesamiento. | No / No |
-| PATCH | Modificación parcial. | No / No |
-| CONNECT | Establecer túnel. | No / No |
+| <mark>GET</mark> | <mark>Recuperar representación.</mark> | <mark>Sí / Sí</mark> |
+| <mark>HEAD</mark> | <mark>Metadatos sin contenido.</mark> | <mark>Sí / Sí</mark> |
+| <mark>OPTIONS / TRACE</mark> | <mark>Opciones / eco diagnóstico.</mark> | <mark>Sí / Sí</mark> |
+| <mark>PUT</mark> | <mark>Crear o reemplazar estado del recurso identificado.</mark> | <mark>No / Sí</mark> |
+| <mark>DELETE</mark> | <mark>Eliminar asociación entre recurso y URI.</mark> | <mark>No / Sí</mark> |
+| <mark>POST</mark> | <mark>Solicitar procesamiento.</mark> | <mark>No / No</mark> |
+| <mark>PATCH</mark> | <mark>Modificación parcial.</mark> | <mark>No / No</mark> |
+| <mark>CONNECT</mark> | <mark>Establecer túnel.</mark> | <mark>No / No</mark> |
 
 POST y PATCH pueden ser idempotentes bajo un contrato concreto. DELETE puede responder 204 inicialmente y 404 al repetirse sin perder idempotencia. Seguro no significa cifrado.
 
@@ -443,26 +443,26 @@ POST y PATCH pueden ser idempotentes bajo un contrato concreto. DELETE puede res
 | 3xx | Redirección u otra acción sobre la representación. |
 | 304 Not Modified | GET o HEAD condicional; representación no modificada. |
 | 400 Bad Request | Solicitud incorrecta. |
-| 401 Unauthorized | Faltan credenciales válidas; exige desafío en `WWW-Authenticate`. |
+| <mark>401 Unauthorized</mark> | <mark>Faltan credenciales válidas; exige desafío en `WWW-Authenticate`.</mark> |
 | 403 Forbidden | Acceso rechazado. |
 | 404 Not Found | Recurso no encontrado o existencia no revelada. |
 | 405 Method Not Allowed | Método no permitido para el recurso. |
 | 406 Not Acceptable | Representación no aceptable. |
 | 409 Conflict | Conflicto con el estado del recurso. |
 | 412 Precondition Failed | Precondición incumplida. |
-| 415 Unsupported Media Type | Formato de contenido no admitido. |
+| <mark>415 Unsupported Media Type</mark> | <mark>Formato de contenido no admitido.</mark> |
 | 422 Unprocessable Content | Contenido entendido, instrucciones no procesables. |
 | 429 Too Many Requests | Límite de solicitudes excedido. |
 | 500 Internal Server Error | Fallo interno. |
 | 502 / 503 / 504 | Respuesta ascendente inválida / indisponibilidad / espera agotada en gateway. |
 
-Las familias 2xx, 4xx y 5xx identifican éxito, errores de solicitud y errores del servidor.
+<mark>Las familias 2xx, 4xx y 5xx identifican éxito, errores de solicitud y errores del servidor.</mark>
 
 ### 6.4. Cabeceras, caché y negociación
 
 | Cabecera | Función |
 | --- | --- |
-| `Accept` | Tipos de medios aceptables para el cliente. |
+| <mark>`Accept`</mark> | <mark>Tipos de medios aceptables para el cliente.</mark> |
 | `Content-Type` | Formato del contenido enviado. |
 | `Content-Length` | Longitud del contenido en octetos cuando corresponde. |
 | `Authorization` | Credenciales. |
@@ -474,19 +474,19 @@ Las familias 2xx, 4xx y 5xx identifican éxito, errores de solicitud y errores d
 | `Cache-Control` | Política de caché. |
 | `Retry-After` | Momento o plazo para reintentar. |
 
-`If-None-Match: "v1"` compara las etiquetas de forma débil. Si coinciden al evaluar la precondición, el servidor devuelve `304 Not Modified` ante GET o HEAD y `412 Precondition Failed` ante otros métodos. Por ejemplo, `If-None-Match: *` en un PUT permite crear el recurso solo si aún no existe. `If-Match: "v1"` usa comparación fuerte y permite condicionar una modificación a la versión que vio el cliente. Si falla esa precondición, el servidor no aplica la modificación y devuelve `412 Precondition Failed`. Puede responder con un código 2xx si determina que el cambio solicitado ya está aplicado (RFC 9110, apartados 13.1.1 y 13.2.2).
+<mark>`If-None-Match: "v1"` compara las etiquetas de forma débil. Si coinciden al evaluar la precondición, el servidor devuelve `304 Not Modified` ante GET o HEAD y `412 Precondition Failed` ante otros métodos. Por ejemplo, `If-None-Match: *` en un PUT permite crear el recurso solo si aún no existe. `If-Match: "v1"` usa comparación fuerte y permite condicionar una modificación a la versión que vio el cliente. Si falla esa precondición, el servidor no aplica la modificación y devuelve `412 Precondition Failed`.</mark> Puede responder con un código 2xx si determina que el cambio solicitado ya está aplicado (RFC 9110, apartados 13.1.1 y 13.2.2).
 
 La caché puede estar en el navegador, un proxy o una CDN (Content Delivery Network). Las [directivas y reglas de reutilización de respuestas](../bloque-04-sistemas-y-comunicaciones/tema-08.md#56-caché-http) se aplican según el tipo de caché y el estado de la respuesta almacenada.
 
 ### 6.5. Versiones y estándares
 
-Los métodos y códigos de estado conservan su semántica entre versiones de HTTP. Un servicio puede mantener el mismo contrato al cambiar el transporte utilizado por sus clientes. HTTP/3, por ejemplo, utiliza QUIC para transportar las peticiones y respuestas. La [evolución de HTTP, incluida la compresión de cabeceras](../bloque-04-sistemas-y-comunicaciones/tema-08.md#51-fundamentos-y-versiones), y las [extensiones TLS, incluida ALPN](../bloque-04-sistemas-y-comunicaciones/tema-08.md#65-extensiones-relevantes), se tratan en el tema de Internet.
+<mark>Los métodos y códigos de estado conservan su semántica entre versiones de HTTP. Un servicio puede mantener el mismo contrato al cambiar el transporte utilizado por sus clientes.</mark> HTTP/3, por ejemplo, utiliza QUIC para transportar las peticiones y respuestas. La [evolución de HTTP, incluida la compresión de cabeceras](../bloque-04-sistemas-y-comunicaciones/tema-08.md#51-fundamentos-y-versiones), y las [extensiones TLS, incluida ALPN](../bloque-04-sistemas-y-comunicaciones/tema-08.md#65-extensiones-relevantes), se tratan en el tema de Internet.
 
 ## 7. SOAP
 
 ### 7.1. Estructura y versiones
 
-<u>SOAP</u>, históricamente Simple Object Access Protocol, es un marco de intercambio de mensajes XML; SOAP 1.2 es recomendación W3C y conserva SOAP como nombre. Puede usar HTTP u otros bindings, sin exigir WSDL ni UDDI.
+<mark><u>SOAP</u>, históricamente Simple Object Access Protocol, es un marco de intercambio de mensajes XML; SOAP 1.2 es recomendación W3C y conserva SOAP como nombre. Puede usar HTTP u otros bindings, sin exigir WSDL ni UDDI.</mark>
 
 ```mermaid
 ---
@@ -553,13 +553,13 @@ Ejemplo SOAP 1.2:
 | Códigos de fallo | Client, Server | Sender, Receiver |
 | Destinatario de Header | `actor` | `role` |
 
-Namespace SOAP 1.1: `http://schemas.xmlsoap.org/soap/envelope/`. SOAP 1.2: `http://www.w3.org/2003/05/soap-envelope`. En SOAP 1.2, `Node`, `Role` y `Detail` son opcionales en Fault; este debe ser el único hijo de Body cuando representa un error. `mustUnderstand` exige comprender y procesar un bloque obligatorio dirigido al nodo o generar un fallo.
+<mark>Namespace SOAP 1.1: `http://schemas.xmlsoap.org/soap/envelope/`. SOAP 1.2: `http://www.w3.org/2003/05/soap-envelope`.</mark> En SOAP 1.2, `Node`, `Role` y `Detail` son opcionales en Fault; este debe ser el único hijo de Body cuando representa un error. `mustUnderstand` exige comprender y procesar un bloque obligatorio dirigido al nodo o generar un fallo.
 
-En el binding HTTP, SOAP 1.1 usa 500 para fallos de procesamiento SOAP; SOAP 1.2 distingue Sender (400) y Receiver (500) según el caso.
+<mark>En el binding HTTP, SOAP 1.1 usa 500 para fallos de procesamiento SOAP; SOAP 1.2 distingue Sender (400) y Receiver (500) según el caso.</mark>
 
 ### 7.2. Binding y datos binarios
 
-WSDL 1.1 distingue estilo RPC (procedimientos) y document (documentos XML), y uso literal (conforme al esquema) o encoded (reglas de codificación). Document/literal es habitual para interoperabilidad; wrapped agrupa parámetros en un elemento envolvente. RPC/literal también existe.
+<mark>WSDL 1.1 distingue estilo RPC (procedimientos) y document (documentos XML), y uso literal (conforme al esquema) o encoded (reglas de codificación). Document/literal es habitual para interoperabilidad; wrapped agrupa parámetros en un elemento envolvente. RPC/literal también existe.</mark>
 
 MTOM (Message Transmission Optimization Mechanism) optimiza contenido binario lógico de SOAP mediante XOP (XML-binary Optimized Packaging). `xop:Include` referencia partes binarias de un paquete MIME `multipart/related`, cuya parte raíz utiliza `application/xop+xml`. Evita la expansión de Base64 y permite reconstruir el mensaje.
 
@@ -567,7 +567,7 @@ MTOM (Message Transmission Optimization Mechanism) optimiza contenido binario l�
 
 ### 8.1. WSDL
 
-<u>WSDL</u> (Web Services Description Language) describe contratos, operaciones y acceso; no ejecuta servicios. WSDL 1.1 es una nota W3C ampliamente utilizada; WSDL 2.0 es una recomendación.
+<mark><u>WSDL</u> (Web Services Description Language) describe contratos, operaciones y acceso; no ejecuta servicios. WSDL 1.1 es una nota W3C ampliamente utilizada; WSDL 2.0 es una recomendación.</mark>
 
 | WSDL 1.1 | Función |
 | --- | --- |
@@ -618,7 +618,7 @@ WSDL 2.0 utiliza `description`, `interface` y `endpoint` en lugar de `definition
 
 ### 8.2. Implementación y generación
 
-JAX-WS (Java API for XML Web Services), actualmente Jakarta XML Web Services, implementa SOAP. Utilizaba `javax.jws` y `javax.xml.ws`; Jakarta XML Web Services 4.0 usa `jakarta.jws` y `jakarta.xml.ws`. El JDK 11 retiró estas API y herramientas integradas.
+<mark>JAX-WS (Java API for XML Web Services), actualmente Jakarta XML Web Services, implementa SOAP. Utilizaba `javax.jws` y `javax.xml.ws`; Jakarta XML Web Services 4.0 usa `jakarta.jws` y `jakarta.xml.ws`. El JDK 11 retiró estas API y herramientas integradas.</mark>
 
 | Herramienta o anotación | Función |
 | --- | --- |
@@ -635,7 +635,7 @@ JAX-WS (Java API for XML Web Services), actualmente Jakarta XML Web Services, im
 
 ### 8.3. UDDI y descubrimiento
 
-UDDI (Universal Description, Discovery and Integration) especifica registros de servicios, públicos o privados.
+<mark>UDDI (Universal Description, Discovery and Integration) especifica registros de servicios, públicos o privados.</mark>
 
 | Clasificación | Información |
 | --- | --- |
@@ -658,16 +658,16 @@ JAXR (Java API for XML Registries) era la API histórica Java EE para registros 
 | Especificación | Finalidad |
 | --- | --- |
 | WS-Addressing | Direccionamiento de mensajes independiente del transporte. |
-| WS-Security | Tokens, firma y cifrado de mensajes SOAP. |
+| <mark>WS-Security</mark> | <mark>Tokens, firma y cifrado de mensajes SOAP.</mark> |
 | WS-Policy | Capacidades y requisitos mediante políticas. |
 | WS-ReliableMessaging | Secuencias y confirmaciones para entrega fiable. |
 | WS-Coordination | Coordinación de actividades distribuidas. |
 | WS-AtomicTransaction | Transacciones atómicas compatibles. |
-| WS-Federation | Federación de identidades entre dominios de confianza. |
+| <mark>WS-Federation</mark> | <mark>Federación de identidades entre dominios de confianza.</mark> |
 | WS-Trust | Emisión e intercambio de tokens. |
 | WS-SecureConversation | Contextos de seguridad de mensajes. |
 
-WS-Security puede proteger elementos de mensajes a través de intermediarios, frente a TLS que protege cada canal. Su bloque `Security` dentro de Header admite:
+<mark>WS-Security puede proteger elementos de mensajes a través de intermediarios, frente a TLS que protege cada canal. Su bloque `Security` dentro de Header admite:</mark>
 
 | Elemento o perfil | Función |
 | --- | --- |
@@ -682,7 +682,7 @@ WS-Security puede proteger elementos de mensajes a través de intermediarios, fr
 
 ### 9.1. Restricciones
 
-<u>REST</u> (Representational State Transfer) es un estilo arquitectónico formulado por Roy Fielding en su tesis doctoral de 2000. No es un protocolo ni exige JSON.
+<mark><u>REST</u> (Representational State Transfer) es un estilo arquitectónico formulado por Roy Fielding en su tesis doctoral de 2000. No es un protocolo ni exige JSON.</mark>
 
 | Restricción | Función |
 | --- | --- |
@@ -707,7 +707,7 @@ El <u>modelo de madurez de Richardson</u> distingue cuatro niveles de una API HT
 | Update parcial | `PATCH /api/alumnos/A1` |
 | Delete | `DELETE /api/alumnos/A1` |
 
-La creación puede responder 201 y `Location: /api/alumnos/A5`. Los filtros y paginación forman parte del contrato, no de HTTP. Una tarea larga puede devolver 202 y proporcionar un recurso de seguimiento.
+<mark>La creación puede responder 201 y `Location: /api/alumnos/A5`. Los filtros y paginación forman parte del contrato, no de HTTP. Una tarea larga puede devolver 202 y proporcionar un recurso de seguimiento.</mark>
 
 | Formato de parche | Características |
 | --- | --- |
@@ -726,7 +726,7 @@ Problem Details (RFC 9457, sustituye RFC 7807) define errores estructurados con 
 
 ### 9.3. Descripción e implementación
 
-OpenAPI Specification (OAS) describe interfaces HTTP. Swagger 2.0 es la denominación histórica anterior; Swagger UI representa el contrato y otras herramientas generan documentación o clientes.
+<mark>OpenAPI Specification (OAS) describe interfaces HTTP. Swagger 2.0 es la denominación histórica anterior; Swagger UI representa el contrato y otras herramientas generan documentación o clientes.</mark>
 
 | Elemento OpenAPI 3.1 | Función |
 | --- | --- |
@@ -743,7 +743,7 @@ Otras descripciones: RAML (RESTful API Modeling Language, habitualmente YAML), W
 | Anotación Jakarta REST (JAX-RS) | Función |
 | --- | --- |
 | `@Path` | Ruta del recurso. |
-| `@GET`, `@POST`, `@PUT`, `@DELETE`, `@PATCH` | Método HTTP. |
+| <mark>`@GET`, `@POST`, `@PUT`, `@DELETE`, `@PATCH`</mark> | <mark>Método HTTP.</mark> |
 | `@Consumes` / `@Produces` | Medios admitidos de petición / respuesta. |
 | `@PathParam` / `@QueryParam` | Variable de ruta / consulta. |
 | `@HeaderParam` / `@CookieParam` | Parámetro de cabecera / de cookie. |
@@ -764,13 +764,13 @@ JAX-RS es una API de programación, no REST. Define componentes para exponer ser
 | Seguridad | TLS y extensiones de mensaje. | TLS y esquemas de autenticación. |
 | Estado | Según contrato. | Stateless. |
 
-SOAP no garantiza seguridad, transacciones ni fiabilidad sin los mecanismos correspondientes. REST no es necesariamente más rápido.
+<mark>SOAP no garantiza seguridad, transacciones ni fiabilidad sin los mecanismos correspondientes. REST no es necesariamente más rápido.</mark>
 
 ## 10. Otros modelos de servicios
 
 ### 10.1. gRPC y Protocol Buffers
 
-gRPC es un framework RPC originado en Google que normalmente utiliza HTTP/2 y Protocol Buffers. Los archivos `.proto` describen mensajes y servicios. Las herramientas generan código cliente y servidor. El cliente puede fijar un plazo límite de espera por llamada (deadline). Si vence antes de recibir respuesta, el estado para el cliente es `DEADLINE_EXCEEDED`.
+<mark>gRPC es un framework RPC originado en Google que normalmente utiliza HTTP/2 y Protocol Buffers.</mark> Los archivos `.proto` describen mensajes y servicios. Las herramientas generan código cliente y servidor. El cliente puede fijar un plazo límite de espera por llamada (deadline). Si vence antes de recibir respuesta, el estado para el cliente es `DEADLINE_EXCEEDED`.
 
 | Modalidad | Intercambio |
 | --- | --- |
@@ -783,7 +783,7 @@ En Kubernetes, CRI (Container Runtime Interface) define la interfaz gRPC entre k
 
 ### 10.2. GraphQL
 
-GraphQL es un lenguaje de consulta y modelo de ejecución de APIs sobre esquema tipado, originado en Facebook. El consumidor selecciona campos y los resolvers obtienen sus valores.
+<mark>GraphQL es un lenguaje de consulta y modelo de ejecución de APIs sobre esquema tipado, originado en Facebook. El consumidor selecciona campos y los resolvers obtienen sus valores.</mark>
 
 | Operación | Función |
 | --- | --- |
@@ -797,13 +797,13 @@ Apollo Client es una biblioteca cliente JavaScript; Lighthouse integra GraphQL e
 
 | Mecanismo | Operación |
 | --- | --- |
-| Polling | Consultas periódicas del cliente. |
-| Long polling | Mantiene petición abierta hasta datos o timeout y vuelve a solicitar. |
-| SSE (Server-Sent Events) | Flujo unidireccional del servidor al cliente; `text/event-stream`, EventSource. |
-| WebSocket | Comunicación bidireccional persistente (RFC 6455). |
-| Webhook | Petición HTTP iniciada por servidor ante un evento. |
+| <mark>Polling</mark> | <mark>Consultas periódicas del cliente.</mark> |
+| <mark>Long polling</mark> | <mark>Mantiene petición abierta hasta datos o timeout y vuelve a solicitar.</mark> |
+| <mark>SSE (Server-Sent Events)</mark> | <mark>Flujo unidireccional del servidor al cliente; `text/event-stream`, EventSource.</mark> |
+| <mark>WebSocket</mark> | <mark>Comunicación bidireccional persistente (RFC 6455).</mark> |
+| <mark>Webhook</mark> | <mark>Petición HTTP iniciada por servidor ante un evento.</mark> |
 
-WebSocket sobre HTTP/1.1 negocia Upgrade y recibe 101 Switching Protocols; después intercambia tramas. `ws` y `wss` identifican conexiones sin y con TLS. Webhooks requieren autenticar el origen y controlar reintentos.
+<mark>WebSocket sobre HTTP/1.1 negocia Upgrade y recibe 101 Switching Protocols; después intercambia tramas. `ws` y `wss` identifican conexiones sin y con TLS. Webhooks requieren autenticar el origen y controlar reintentos.</mark>
 
 | Tecnología | Función |
 | --- | --- |
@@ -816,16 +816,16 @@ WebSocket sobre HTTP/1.1 negocia Upgrade y recibe 101 Switching Protocols; despu
 
 ### 11.1. Identidad, autorización y transporte
 
-HTTPS protege HTTP mediante TLS. Aporta confidencialidad, integridad y autenticación del servidor en su configuración habitual. mTLS autentica también al cliente mediante certificado.
+<mark>HTTPS protege HTTP mediante TLS. Aporta confidencialidad, integridad y autenticación del servidor en su configuración habitual. mTLS autentica también al cliente mediante certificado.</mark>
 
 | Mecanismo | Función |
 | --- | --- |
-| HTTP Basic | Credenciales codificadas en Base64; necesita canal protegido. |
-| API key | Identifica consumidor según contrato. |
-| Bearer token | Credencial utilizable por su poseedor. |
-| OAuth 2.0 (RFC 6749) | Autorización delegada. |
-| OpenID Connect (OIDC) | Identidad y autenticación sobre OAuth 2.0. |
-| SAML | Afirmaciones XML de identidad y atributos. |
+| <mark>HTTP Basic</mark> | <mark>Credenciales codificadas en Base64; necesita canal protegido.</mark> |
+| <mark>API key</mark> | <mark>Identifica consumidor según contrato.</mark> |
+| <mark>Bearer token</mark> | <mark>Credencial utilizable por su poseedor.</mark> |
+| <mark>OAuth 2.0 (RFC 6749)</mark> | <mark>Autorización delegada.</mark> |
+| <mark>OpenID Connect (OIDC)</mark> | <mark>Identidad y autenticación sobre OAuth 2.0.</mark> |
+| <mark>SAML</mark> | <mark>Afirmaciones XML de identidad y atributos.</mark> |
 
 OAuth 2.0 distingue propietario del recurso, cliente, servidor de autorización y servidor de recursos. Access token accede a recursos; refresh token permite solicitar nuevos tokens cuando se concede. OIDC añade ID token para el cliente, distinto del access token.
 
@@ -835,7 +835,7 @@ PKCE (Proof Key for Code Exchange, RFC 7636) vincula el canje del código de aut
 
 ### 11.2. JWT
 
-JWT (JSON Web Token) representa afirmaciones (claims), no un protocolo de autenticación. Un JWT firmado con JWS (JSON Web Signature) compacto contiene tres segmentos Base64url separados por puntos: Header, Payload y Signature. JWE (JSON Web Encryption) proporciona cifrado y su representación compacta contiene cinco segmentos.
+<mark>JWT (JSON Web Token) representa afirmaciones (claims), no un protocolo de autenticación. Un JWT firmado con JWS (JSON Web Signature) compacto contiene tres segmentos Base64url separados por puntos: Header, Payload y Signature. JWE (JSON Web Encryption) proporciona cifrado y su representación compacta contiene cinco segmentos.</mark>
 
 | Claim | Significado |
 | --- | --- |
@@ -860,11 +860,11 @@ Los valores temporales usan NumericDate (segundos desde la época Unix). HS256 u
 | Robo de credenciales | TLS, secretos protegidos y no registrar tokens. |
 | Webhook falso o repetido | Autenticación, integridad y control de repetición. |
 
-CORS (Cross-Origin Resource Sharing) regula el acceso del navegador a respuestas de otros orígenes (esquema, host y puerto). No sustituye la autorización.
+<mark>CORS (Cross-Origin Resource Sharing) regula el acceso del navegador a respuestas de otros orígenes (esquema, host y puerto). No sustituye la autorización.</mark>
 
 ### 11.4. Escalado y observabilidad
 
-Escalado vertical (scale up) aumenta recursos de una instancia; horizontal (scale out) añade instancias. Un balanceador de carga reparte solicitudes mediante round robin, menor número de conexiones u otros criterios; health checks identifican instancias aptas.
+<mark>Escalado vertical (scale up) aumenta recursos de una instancia; horizontal (scale out) añade instancias. Un balanceador de carga reparte solicitudes mediante round robin, menor número de conexiones u otros criterios; health checks identifican instancias aptas.</mark>
 
 ```mermaid
 ---
@@ -902,7 +902,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-Un proxy directo representa a los clientes ante los servidores; un proxy inverso recibe solicitudes en nombre de los servidores internos. El balanceo de nivel 4 utiliza información de transporte, como direcciones y puertos; el de nivel 7 interpreta protocolos de aplicación, como HTTP. La afinidad de sesión (sticky sessions) dirige las solicitudes de un cliente a la misma instancia, pero no protege frente a su caída. Guardar la sesión en un almacenamiento compartido o diseñar solicitudes autosuficientes facilita distribuir la carga entre instancias. Un balanceador sin redundancia puede convertirse en un punto único de fallo (SPOF).
+<mark>Un proxy directo representa a los clientes ante los servidores; un proxy inverso recibe solicitudes en nombre de los servidores internos.</mark> El balanceo de nivel 4 utiliza información de transporte, como direcciones y puertos; el de nivel 7 interpreta protocolos de aplicación, como HTTP. La afinidad de sesión (sticky sessions) dirige las solicitudes de un cliente a la misma instancia, pero no protege frente a su caída. Guardar la sesión en un almacenamiento compartido o diseñar solicitudes autosuficientes facilita distribuir la carga entre instancias. Un balanceador sin redundancia puede convertirse en un punto único de fallo (SPOF).
 
 | Elemento | Función |
 | --- | --- |

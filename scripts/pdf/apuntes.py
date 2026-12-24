@@ -23,13 +23,16 @@ def comprobar_tabla(doc):
 
 
 def main():
-    args = opciones(__doc__)
+    args = opciones(__doc__, admite_resaltado=True)
     grupos = sorted((ROOT / "apuntes").glob("bloque-*"))
     bloques = [sorted(g.glob("tema-*.md")) for g in grupos]
     if tuple(map(len, bloques)) != TEMAS_POR_BLOQUE:
         raise RuntimeError("La estructura no contiene los 34 temas esperados.")
     paths = [path for bloque in bloques for path in bloque]
     with navegador(args.chromium, paths) as (page, origin, css):
+        if args.sin_resaltado:
+            # La misma fuente y métricas: solo se desactiva el fondo del rotulador.
+            css += "\nbody.tai-tema mark { background-color: transparent; }\n"
         items = []
         for path in paths:
             source = path.read_text(encoding="utf-8")

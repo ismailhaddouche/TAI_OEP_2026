@@ -6,15 +6,15 @@
 
 ### 1.1. Marco normativo
 
-La Ley 40/2015 (LRJSP) regula sede y portal en los arts. 38–39. El **RD 203/2021** desarrolla los instrumentos de acceso y asistencia. El **RD 1125/2024** regula la organización e instrumentos de la Administración digital del Estado.
+<mark>La Ley 40/2015 (LRJSP) regula sede y portal en los arts. 38–39. El **RD 203/2021** desarrolla los instrumentos de acceso y asistencia. El **RD 1125/2024** regula la organización e instrumentos de la Administración digital del Estado.</mark>
 
 ### 1.2. Canales de asistencia (art. 4 RD 203/2021)
 
-El art. 4 del RD 203/2021 prevé asistencia presencial, portales y sedes, redes sociales, teléfono, correo electrónico y otros canales. El teléfono general de información de la Administración General del Estado (AGE) es el **060**. La asistencia del art. 12 de la Ley 39/2015 (LPAC) facilita el uso de los medios electrónicos.
+<mark>El art. 4 del RD 203/2021 prevé asistencia presencial, portales y sedes, redes sociales, teléfono, correo electrónico y otros canales.</mark> El teléfono general de información de la Administración General del Estado (AGE) es el **060**. La asistencia del art. 12 de la Ley 39/2015 (LPAC) facilita el uso de los medios electrónicos.
 
 ### 1.3. Portales de internet (art. 39 LRJSP y arts. 5–6 RD 203/2021)
 
-Un <u>portal de internet</u> es un punto de acceso electrónico de titularidad pública que permite consultar información y, cuando exista, acceder a la sede electrónica correspondiente.
+<mark>Un <u>portal de internet</u> es un punto de acceso electrónico de titularidad pública que permite consultar información y, cuando exista, acceder a la sede electrónica correspondiente.</mark>
 
 En la AGE, el portal se crea o suprime por orden de la persona titular del ministerio o por resolución de la persona titular del órgano superior. En los organismos y entidades de derecho público estatales corresponde a su Presidencia o Dirección. El acto de creación identifica la dirección con dominio `.gob.es`, el ámbito y la finalidad. El portal debe estar referenciado en el PAGe de la AGE (art. 6 RD 203/2021).
 
@@ -22,13 +22,13 @@ En la AGE, el portal se crea o suprime por orden de la persona titular del minis
 
 ### 2.1. Sede electrónica (art. 38 LRJSP y art. 9 RD 203/2021)
 
-La <u>sede electrónica</u> es la dirección electrónica de titularidad pública desde la que se realizan actuaciones y trámites para el ejercicio de sus competencias. Su titular responde de la integridad, veracidad y actualización de la información y los servicios de su competencia (art. 38 LRJSP y art. 12 RD 203/2021).
+<mark>La <u>sede electrónica</u> es la dirección electrónica de titularidad pública desde la que se realizan actuaciones y trámites para el ejercicio de sus competencias.</mark> Su titular responde de la integridad, veracidad y actualización de la información y los servicios de su competencia (art. 38 LRJSP y art. 12 RD 203/2021).
 
 Su establecimiento se rige por los principios de transparencia, publicidad, responsabilidad, calidad, seguridad, disponibilidad, accesibilidad, neutralidad e interoperabilidad. La sede debe utilizar certificados cualificados de autenticación de sitios web o medios equivalentes para identificarse y garantizar una comunicación segura.
 
 ### 2.2. Creación, supresión y sedes asociadas (arts. 10 y 12 RD 203/2021)
 
-Una sede electrónica asociada se vincula a otra sede por razones técnicas u organizativas y tiene la condición de sede a todos los efectos.
+<mark>Una sede electrónica asociada se vincula a otra sede por razones técnicas u organizativas y tiene la condición de sede a todos los efectos.</mark>
 
 El acto de creación o supresión se publica en el boletín oficial correspondiente y en el directorio del Punto de Acceso General electrónico (PAGe). Para las entidades locales se publica en el boletín provincial.
 
@@ -40,8 +40,8 @@ La creación o supresión de una sede asociada a la sede del PAGe de la AGE se f
 
 - Identificación de la sede, titular, órganos competentes y acto de creación, con acceso a este.
 - Mapa de navegación e información sobre propiedad intelectual, protección de datos y accesibilidad.
-- Sistemas de identificación y firma admitidos.
-- Normativa del registro, fecha y hora oficial y calendario de días inhábiles.
+- <mark>Sistemas de identificación y firma admitidos.</mark>
+- <mark>Normativa del registro, fecha y hora oficial y calendario de días inhábiles.</mark>
 - Incidencias técnicas y ampliaciones de plazo acordadas.
 - Relación actualizada de trámites, procedimientos y servicios.
 - Relación de actuaciones automatizadas, con su diseño y funcionamiento, mecanismos de transparencia y rendición de cuentas y datos utilizados en la configuración y el aprendizaje.
@@ -58,27 +58,27 @@ La sede mantiene actualizados los códigos identificativos de sus órganos, cent
 
 ### 2.4. Punto de Acceso General electrónico (art. 7 RD 203/2021)
 
-Cada Administración dispone de un <u>Punto de Acceso General electrónico</u> (PAGe) con sede electrónica para facilitar el acceso a sus servicios, trámites e información. La sede del PAGe de la AGE da acceso al Registro Electrónico General, a los servicios de representación y a la Carpeta Ciudadana.
+<mark>Cada Administración dispone de un <u>Punto de Acceso General electrónico</u> (PAGe) con sede electrónica para facilitar el acceso a sus servicios, trámites e información.</mark> La sede del PAGe de la AGE da acceso al Registro Electrónico General, a los servicios de representación y a la Carpeta Ciudadana.
 
 | Elemento estatal | Dirección |
 | --- | --- |
 | Portal del PAGe | [administracion.gob.es](https://administracion.gob.es/) |
 | Sede del PAGe | [sede.administracion.gob.es](https://sede.administracion.gob.es/) |
-| Área personalizada | [carpetaciudadana.gob.es](https://carpetaciudadana.gob.es/) |
+| <mark>Área personalizada</mark> | <mark>[carpetaciudadana.gob.es](https://carpetaciudadana.gob.es/)</mark> |
 
 ### 2.5. Carpeta Ciudadana (art. 8 RD 203/2021)
 
-La <u>Carpeta Ciudadana</u> es el área personalizada de la persona interesada en su relación con el sector público estatal. Mi Carpeta Ciudadana agrega además datos de Administraciones integradas. Permite consultar expedientes, datos personales, citas, intercambios de datos y avisos, y obtener certificaciones y justificantes según el servicio. Para comparecer a una notificación pendiente, enlaza con la Dirección Electrónica Habilitada única (DEHú).
+<mark>La <u>Carpeta Ciudadana</u> es el área personalizada de la persona interesada en su relación con el sector público estatal.</mark> Mi Carpeta Ciudadana agrega además datos de Administraciones integradas. Permite consultar expedientes, datos personales, citas, intercambios de datos y avisos, y obtener certificaciones y justificantes según el servicio. <mark>Para comparecer a una notificación pendiente, enlaza con la Dirección Electrónica Habilitada única (DEHú).</mark>
 
 Se accede mediante identificación electrónica sin alta adicional en la Carpeta. El art. 8.1 permite el acceso al interesado, a su representante legal y a quien tenga inscrito un poder general para actuar ante cualquier Administración, conforme al art. 6.4.a LPAC.
 
 ### 2.6. Accesibilidad de los servicios electrónicos (RD 1112/2018)
 
-El RD 1112/2018 regula la accesibilidad de sitios web y aplicaciones móviles públicos. La declaración de accesibilidad informa del cumplimiento y de las vías de comunicación. El art. 10 distingue la comunicación de problemas y sugerencias de la solicitud de información accesible o queja. El art. 13 permite reclamar por denegación, respuesta insatisfactoria o falta de respuesta. La Unidad Responsable de Accesibilidad coordina el cumplimiento y el Observatorio de Accesibilidad Web lo supervisa mediante análisis y seguimiento.
+<mark>El RD 1112/2018 regula la accesibilidad de sitios web y aplicaciones móviles públicos. La declaración de accesibilidad informa del cumplimiento y de las vías de comunicación.</mark> El art. 10 distingue la comunicación de problemas y sugerencias de la solicitud de información accesible o queja. El art. 13 permite reclamar por denegación, respuesta insatisfactoria o falta de respuesta. La Unidad Responsable de Accesibilidad coordina el cumplimiento y el Observatorio de Accesibilidad Web lo supervisa mediante análisis y seguimiento.
 
 ### 2.7. Pasarela Digital Única europea
 
-El Reglamento (UE) 2018/1724 establece una pasarela digital única para facilitar el acceso a información, procedimientos y servicios de asistencia en el mercado interior de la Unión Europea. Su portal de entrada es [Your Europe](https://europa.eu/youreurope/).
+<mark>El Reglamento (UE) 2018/1724 establece una pasarela digital única para facilitar el acceso a información, procedimientos y servicios de asistencia en el mercado interior de la Unión Europea. Su portal de entrada es [Your Europe](https://europa.eu/youreurope/).</mark>
 
 El <u>sistema técnico de solo una vez</u> (STSUV u OOTS, <i>Once-Only Technical System</i>) facilita el intercambio transfronterizo de pruebas entre autoridades competentes. Como regla general, el usuario puede aportar la prueba por otra vía o pedir expresamente el intercambio y decidir si sigue adelante tras previsualizarla (art. 14.3–5 del Reglamento). La normativa aplicable puede establecer excepciones. En España, el art. 61.6 del RD 203/2021 permite al órgano tramitador usar los datos transmitidos por este sistema sin exigir su previsualización por el solicitante.
 
@@ -94,7 +94,7 @@ El <u>sistema técnico de solo una vez</u> (STSUV u OOTS, <i>Once-Only Technical
 | Firma electrónica | Acreditar la voluntad del firmante y vincularlo a los datos firmados. |
 | Sello electrónico | Acreditar el origen y la integridad de datos de una persona jurídica o entidad. |
 
-El art. 9.2 LPAC admite sistemas basados en certificados cualificados de firma o sello. También permite otros sistemas, como los de clave concertada, con registro previo de usuario y comunicación a la Administración estatal en los términos del precepto. El art. 11 LPAC regula cuándo basta con identificarse y cuándo se requiere firmar. El régimen de la firma se desarrolla en el [tema 6](tema-06.md).
+<mark>El art. 9.2 LPAC admite sistemas basados en certificados cualificados de firma o sello.</mark> También permite otros sistemas, como los de clave concertada, con registro previo de usuario y comunicación a la Administración estatal en los términos del precepto. El art. 11 LPAC regula cuándo basta con identificarse y cuándo se requiere firmar. El régimen de la firma se desarrolla en el [tema 6](tema-06.md).
 
 ### 3.2. Factores y niveles de autenticación
 
@@ -104,13 +104,13 @@ El art. 9.2 LPAC admite sistemas basados en certificados cualificados de firma o
 | Posesión: algo que se tiene | Tarjeta criptográfica, dispositivo móvil o token. |
 | Inherencia: algo que se es | Huella dactilar u otro rasgo biométrico. |
 
-La <u>autenticación multifactor</u> combina factores de naturaleza distinta. Una contraseña y una tarjeta criptográfica cuya posesión se acredita combinan conocimiento y posesión. Una contraseña y un PIN memorizado son dos credenciales del mismo tipo.
+<mark>La <u>autenticación multifactor</u> combina factores de naturaleza distinta. Una contraseña y una tarjeta criptográfica cuya posesión se acredita combinan conocimiento y posesión. Una contraseña y un PIN memorizado son dos credenciales del mismo tipo.</mark>
 
 En Cl@ve, el nivel de registro depende de cómo se acreditó inicialmente la identidad y condiciona el acceso a determinados servicios. Los [niveles de garantía eIDAS](tema-06.md#32-reglamento-eidas) expresan la confianza que ofrece un medio de identificación notificado.
 
 ### 3.3. Plataforma Cl@ve
 
-<u>Cl@ve</u> ofrece una pasarela común de identificación y autenticación para servicios de las Administraciones Públicas. Devuelve al servicio el resultado de la autenticación. La aplicación que gestiona el trámite comprueba si el usuario está autorizado a realizarlo.
+<mark><u>Cl@ve</u> ofrece una pasarela común de identificación y autenticación para servicios de las Administraciones Públicas. Devuelve al servicio el resultado de la autenticación. La aplicación que gestiona el trámite comprueba si el usuario está autorizado a realizarlo.</mark>
 
 | Modalidad | Funcionamiento |
 | --- | --- |
@@ -125,16 +125,16 @@ Las Administraciones españolas pueden integrar el nodo eIDAS a través de Cl@ve
 
 ### 3.4. Registro y Cl@ve Firma
 
-El alta en Cl@ve vincula la identidad de la persona con sus datos de contacto. Según el método de registro, se obtiene un nivel básico o avanzado.
+<mark>El alta en Cl@ve vincula la identidad de la persona con sus datos de contacto. Según el método de registro, se obtiene un nivel básico o avanzado.</mark>
 
 | Nivel de registro | Procedimientos de alta |
 | --- | --- |
 | Básico | Carta de invitación o videoidentificación automática, sin revisión posterior favorable. |
 | Avanzado | Alta presencial en oficina, alta por Internet con certificado electrónico o DNIe, o revisión manual favorable de la videoidentificación automática. |
 
-El registro básico no permite acceder a **Cl@ve Firma** ni a los servicios que exigen registro avanzado.
+<mark>El registro básico no permite acceder a **Cl@ve Firma** ni a los servicios que exigen registro avanzado.</mark>
 
-Cl@ve Firma utiliza un certificado centralizado del ciudadano con custodia remota de sus claves. Exige registro avanzado y autenticación reforzada. En el procedimiento con Cl@ve Permanente se usa la credencial activada y un código de un solo uso. La firma se genera en el servicio remoto en trámites que lo integran.
+<mark>Cl@ve Firma utiliza un certificado centralizado del ciudadano con custodia remota de sus claves.</mark> Exige registro avanzado y autenticación reforzada. En el procedimiento con Cl@ve Permanente se usa la credencial activada y un código de un solo uso. La firma se genera en el servicio remoto en trámites que lo integran.
 
 ### 3.5. Identificación y autenticación de las Administraciones (arts. 40–45 LRJSP y arts. 15–28 RD 203/2021)
 
@@ -146,20 +146,20 @@ Cl@ve Firma utiliza un certificado centralizado del ciudadano con custodia remot
 | Certificado de empleado público | Identificación y firma del empleado en el ejercicio de sus funciones. |
 | Entornos cerrados de comunicación | Intercambio entre participantes previamente identificados conforme a reglas establecidas. |
 
-El CSV debe ser único por documento y permitir comprobar su origen e integridad en sede. En el ámbito estatal, el plazo de verificación del CSV en actuaciones automatizadas es de al menos **5 años**, salvo que la normativa especial fije uno superior. Después se solicita la verificación al órgano emisor (art. 21 RD 203/2021). Un sello electrónico añadido puede facilitar la verificación fuera de la sede. Cuando la ley lo justifica, el certificado de empleado público puede incorporar un número de identificación profesional y los órganos legitimados conservan la capacidad de identificar al firmante.
+<mark>El CSV debe ser único por documento y permitir comprobar su origen e integridad en sede.</mark> En el ámbito estatal, el plazo de verificación del CSV en actuaciones automatizadas es de al menos **5 años**, salvo que la normativa especial fije uno superior. Después se solicita la verificación al órgano emisor (art. 21 RD 203/2021). Un sello electrónico añadido puede facilitar la verificación fuera de la sede. Cuando la ley lo justifica, el certificado de empleado público puede incorporar un número de identificación profesional y los órganos legitimados conservan la capacidad de identificar al firmante.
 
 ### 3.6. Servicios de firma y validación
 
 | Servicio | Función |
 | --- | --- |
-| @firma | Plataforma de validación de certificados y firmas electrónicas para aplicaciones administrativas. |
-| AutoFirma | Aplicación cliente que permite firmar documentos desde el equipo del usuario con certificados disponibles. |
-| VALIDe | Servicio web de comprobación de certificados, firmas y certificados de sede, entre otras funciones. |
-| Portafirmas | Gestión de circuitos de firma, solicitudes, revisión y firma de documentos por los destinatarios autorizados. |
-| FIRe | Componente de integración en aplicaciones de firma local y en la nube, incluida Cl@ve Firma. |
-| TS@ | Plataforma de sellado de tiempo que permite acreditar la existencia de datos en un instante determinado. |
-| Integr@ | Componentes y bibliotecas para integrar servicios de validación y firma en aplicaciones. |
-| eVisor | Generación de representaciones PDF, copias auténticas e informes de firma según su configuración. |
+| <mark>@firma</mark> | <mark>Plataforma de validación de certificados y firmas electrónicas para aplicaciones administrativas.</mark> |
+| <mark>AutoFirma</mark> | <mark>Aplicación cliente que permite firmar documentos desde el equipo del usuario con certificados disponibles.</mark> |
+| <mark>VALIDe</mark> | <mark>Servicio web de comprobación de certificados, firmas y certificados de sede, entre otras funciones.</mark> |
+| <mark>Portafirmas</mark> | <mark>Gestión de circuitos de firma, solicitudes, revisión y firma de documentos por los destinatarios autorizados.</mark> |
+| <mark>FIRe</mark> | <mark>Componente de integración en aplicaciones de firma local y en la nube, incluida Cl@ve Firma.</mark> |
+| <mark>TS@</mark> | <mark>Plataforma de sellado de tiempo que permite acreditar la existencia de datos en un instante determinado.</mark> |
+| <mark>Integr@</mark> | <mark>Componentes y bibliotecas para integrar servicios de validación y firma en aplicaciones.</mark> |
+| <mark>eVisor</mark> | <mark>Generación de representaciones PDF, copias auténticas e informes de firma según su configuración.</mark> |
 
 ## 4. Infraestructuras y servicios comunes de administración electrónica
 
@@ -169,17 +169,17 @@ El CSV debe ser único por documento y permitir comprobar su origen e integridad
 | --- | --- |
 | Gobierno | Aprueba la Estrategia TIC. |
 | Comisión de Estrategia TIC (CETIC) | Coordinación estratégica de las TIC en la Administración del Estado y declaración de servicios transversales. |
-| Agencia Estatal de Administración Digital (AEAD) | Servicios comunes y apoyo a la transformación digital. Estatuto aprobado por el **RD 1118/2024**. |
+| <mark>Agencia Estatal de Administración Digital (AEAD)</mark> | <mark>Servicios comunes y apoyo a la transformación digital. Estatuto aprobado por el **RD 1118/2024**.</mark> |
 | Comisiones Ministeriales de Administración Digital | Coordinación digital dentro de cada departamento. |
 | Comisión Sectorial de Administración Electrónica | Cooperación de la AGE, comunidades autónomas y entidades locales (DA 9.ª LRJSP). |
 
 ### 4.2. Medios y servicios comunes y transversales (art. 9 RD 1125/2024)
 
-La AEAD elabora el <u>Catálogo de Medios y Servicios Comunes</u>. Su Consejo Rector propone a la CETIC qué medios y servicios comunes deben declararse **transversales**. Su uso es obligatorio y sustitutivo de los medios particulares dentro del ámbito de la declaración. Los servicios antes declarados compartidos pasan a denominarse transversales (art. 9 y DA 1.ª RD 1125/2024).
+<mark>La AEAD elabora el <u>Catálogo de Medios y Servicios Comunes</u>. Su Consejo Rector propone a la CETIC qué medios y servicios comunes deben declararse **transversales**. Su uso es obligatorio y sustitutivo de los medios particulares dentro del ámbito de la declaración.</mark> Los servicios antes declarados compartidos pasan a denominarse transversales (art. 9 y DA 1.ª RD 1125/2024).
 
 ### 4.3. Red SARA y conectividad europea
 
-La <u>Red SARA</u> (Sistemas de Aplicaciones y Redes para las Administraciones) es la infraestructura de comunicaciones que interconecta las redes de las Administraciones españolas y facilita el acceso a servicios comunes.
+<mark>La <u>Red SARA</u> (Sistemas de Aplicaciones y Redes para las Administraciones) es la infraestructura de comunicaciones que interconecta las redes de las Administraciones españolas y facilita el acceso a servicios comunes.</mark>
 
 La interconexión se articula mediante proveedores de acceso a Red SARA (PAS), puntos de presencia (PdP) y áreas de conexión (AC). Estas últimas actúan como zonas controladas de interconexión, con mecanismos de encaminamiento, filtrado y protección de las comunicaciones. La red permite el intercambio entre niveles administrativos y el acceso a infraestructuras europeas de comunicación, como TESTA (Trans-European Services for Telematics between Administrations).
 
@@ -187,54 +187,54 @@ Sobre SARA operan, entre otros, el Sistema de Interconexión de Registros (SIR) 
 
 ### 4.4. Hora oficial y sincronización (art. 15 ENI)
 
-Los sistemas que prestan servicios públicos electrónicos deben sincronizar su fecha y hora con la hora oficial, tomando como referencia el Real Instituto y Observatorio de la Armada (ROA) y, cuando sea posible, la hora oficial europea. Red SARA distribuye la referencia temporal a los sistemas conectados mediante NTP (Network Time Protocol). NTP sincroniza relojes; TS@ emite sellos electrónicos de tiempo que aportan evidencia verificable sobre unos datos.
+<mark>Los sistemas que prestan servicios públicos electrónicos deben sincronizar su fecha y hora con la hora oficial, tomando como referencia el Real Instituto y Observatorio de la Armada (ROA) y, cuando sea posible, la hora oficial europea.</mark> Red SARA distribuye la referencia temporal a los sistemas conectados mediante NTP (Network Time Protocol). NTP sincroniza relojes; TS@ emite sellos electrónicos de tiempo que aportan evidencia verificable sobre unos datos.
 
 ### 4.5. Directorios e inventarios administrativos
 
 | Servicio | Información |
 | --- | --- |
-| DIR3 (Directorio Común de Unidades Orgánicas y Oficinas) | Identificación y codificación unívoca de unidades orgánicas, organismos y oficinas. |
+| <mark>DIR3 (Directorio Común de Unidades Orgánicas y Oficinas)</mark> | <mark>Identificación y codificación unívoca de unidades orgánicas, organismos y oficinas.</mark> |
 | SIA (Sistema de Información Administrativa) | Inventario y descripción de procedimientos y servicios, sus destinatarios y organismos responsables. |
 | CISE (Centro de Interoperabilidad Semántica) | Modelos de datos y definiciones comunes para el intercambio de información. |
 
-Los códigos DIR3 y SIA se utilizan en los intercambios y las estructuras documentales del ENI.
+<mark>Los códigos DIR3 y SIA se utilizan en los intercambios y las estructuras documentales del ENI.</mark>
 
 ## 5. Registro, asistencia y representación
 
 ### 5.1. Registro Electrónico General de la AGE (REG-AGE)
 
-El Registro Electrónico General de la AGE (REG-AGE), regulado por la Orden PCM/1382/2021, reúne los asientos que generan las aplicaciones registrales, las de procedimientos específicos y el servicio general de presentación. Desde la sede del PAGe se accede al servicio general para presentar escritos cuando no hay un cauce específico obligatorio y obtener justificante.
+<mark>El Registro Electrónico General de la AGE (REG-AGE), regulado por la Orden PCM/1382/2021, reúne los asientos que generan las aplicaciones registrales, las de procedimientos específicos y el servicio general de presentación.</mark> Desde la sede del PAGe se accede al servicio general para presentar escritos cuando no hay un cauce específico obligatorio y obtener justificante.
 
 ### 5.2. Interconexión de registros y aplicaciones de registro
 
 | Sistema | Función |
 | --- | --- |
-| SIR (Sistema de Interconexión de Registros) | Intercambio electrónico de asientos registrales y documentación entre oficinas y registros integrados. |
-| [SICRES 4.0](tema-08.md#64-sicres-y-el-intercambio-registral) | Modelo de datos y mensajes de control utilizados en el intercambio por SIR. |
-| GEISER (Gestión Integrada de Servicios de Registro) | Aplicación que gestiona los asientos de entrada y salida de las oficinas y su recepción, remisión o reenvío en las unidades tramitadoras. |
-| ORVE (Oficina de Registro Virtual) | Aplicación en la nube para gestionar el libro de registro de las oficinas, digitalizar documentación e intercambiar asientos por SIR conforme a SICRES 4.0. |
+| <mark>SIR (Sistema de Interconexión de Registros)</mark> | <mark>Intercambio electrónico de asientos registrales y documentación entre oficinas y registros integrados.</mark> |
+| <mark>[SICRES 4.0](tema-08.md#64-sicres-y-el-intercambio-registral)</mark> | <mark>Modelo de datos y mensajes de control utilizados en el intercambio por SIR.</mark> |
+| <mark>GEISER (Gestión Integrada de Servicios de Registro)</mark> | <mark>Aplicación que gestiona los asientos de entrada y salida de las oficinas y su recepción, remisión o reenvío en las unidades tramitadoras.</mark> |
+| <mark>ORVE (Oficina de Registro Virtual)</mark> | <mark>Aplicación en la nube para gestionar el libro de registro de las oficinas, digitalizar documentación e intercambiar asientos por SIR conforme a SICRES 4.0.</mark> |
 
 ### 5.3. Asistencia presencial y habilitación
 
-Las oficinas de asistencia en materia de registros (OAMR) reciben y digitalizan documentos, practican asientos, expiden recibos y, cuando proceda, copias auténticas; también asisten en la identificación y firma y permiten otorgar poderes apud acta.
+<mark>Las oficinas de asistencia en materia de registros (OAMR) reciben y digitalizan documentos, practican asientos, expiden recibos y, cuando proceda, copias auténticas; también asisten en la identificación y firma y permiten otorgar poderes apud acta.</mark>
 
-El Registro de Funcionarios Habilitados (RFH) permite comprobar qué empleados están autorizados para expedir copias auténticas o asistir mediante identificación y firma a los interesados no obligados.
+<mark>El Registro de Funcionarios Habilitados (RFH) permite comprobar qué empleados están autorizados para expedir copias auténticas o asistir mediante identificación y firma a los interesados no obligados.</mark>
 
 ### 5.4. Representación y servicios de acreditación
 
-El Registro Electrónico de Apoderamientos de la AGE (REA-AGE), regulado por la Orden PCM/1384/2021, registra la identidad del poderdante y apoderado, el alcance, la vigencia y el estado del poder. Este puede otorgarse apud acta en sede electrónica o mediante comparecencia presencial en una OAMR.
+<mark>El Registro Electrónico de Apoderamientos de la AGE (REA-AGE), regulado por la Orden PCM/1384/2021, registra la identidad del poderdante y apoderado, el alcance, la vigencia y el estado del poder. Este puede otorgarse apud acta en sede electrónica o mediante comparecencia presencial en una OAMR.</mark>
 
 | Servicio | Función |
 | --- | --- |
 | Apodera | Gestión y consulta de poderes inscritos en el REA. |
 | Habilit@ | Gestión y consulta de habilitaciones del RFH. |
-| Representa | Verificación de la habilitación de profesionales integrados en colectivos que pueden tramitar en nombre de personas físicas o jurídicas. |
+| <mark>Representa</mark> | <mark>Verificación de la habilitación de profesionales integrados en colectivos que pueden tramitar en nombre de personas físicas o jurídicas.</mark> |
 
 ## 6. Intermediación de datos y servicios de información
 
 ### 6.1. Plataforma de Intermediación de Datos (PID)
 
-La <u>Plataforma de Intermediación de Datos</u> (PID) permite consultar o verificar información disponible en otras Administraciones conforme al art. 28 LPAC y al art. 155 LRJSP. La consulta requiere finalidad y habilitación jurídica y queda sometida a control de acceso y trazabilidad.
+<mark>La <u>Plataforma de Intermediación de Datos</u> (PID) permite consultar o verificar información disponible en otras Administraciones conforme al art. 28 LPAC y al art. 155 LRJSP. La consulta requiere finalidad y habilitación jurídica y queda sometida a control de acceso y trazabilidad.</mark>
 
 | Participante | Función |
 | --- | --- |
@@ -246,7 +246,7 @@ La Dirección General de la Policía proporciona datos de identidad asociados al
 
 ### 6.2. SCSP y servicios de verificación y consulta
 
-<u>SCSP</u> (Sustitución de Certificados en Soporte Papel) normaliza el intercambio de datos entre aplicaciones administrativas. Sus mensajes XML incluyen datos comunes de la transmisión y datos específicos del servicio. Los componentes SCSPv3 permiten integrar consultas por servicios web. También hay herramientas de consulta para empleados autorizados.
+<mark><u>SCSP</u> (Sustitución de Certificados en Soporte Papel) normaliza el intercambio de datos entre aplicaciones administrativas. Sus mensajes XML incluyen datos comunes de la transmisión y datos específicos del servicio. Los componentes SCSPv3 permiten integrar consultas por servicios web. También hay herramientas de consulta para empleados autorizados.</mark>
 
 | Modalidad | Función |
 | --- | --- |
@@ -259,10 +259,10 @@ La Dirección General de la Policía proporciona datos de identidad asociados al
 | --- | --- |
 | Organismo emisor | Dicta el acto y mantiene la responsabilidad de notificarlo. |
 | Notific@ | Gestiona y distribuye notificaciones y devuelve estados y evidencias al emisor. |
-| DEHú | Acceso común de destinatarios y representantes a notificaciones y comunicaciones. |
+| <mark>DEHú</mark> | <mark>Acceso común de destinatarios y representantes a notificaciones y comunicaciones.</mark> |
 | SIM | Integración de avisos por SMS y correo electrónico. |
 
-La comparecencia se produce al acceder al contenido en la sede o en DEHú. El [tema 8](tema-08.md#3-notificaciones-electrónicas) recoge los plazos, efectos y condiciones.
+<mark>La comparecencia se produce al acceder al contenido en la sede o en DEHú. El [tema 8](tema-08.md#3-notificaciones-electrónicas) recoge los plazos, efectos y condiciones.</mark>
 
 ## 8. Gestión documental y apoyo a la tramitación
 
@@ -270,17 +270,17 @@ La comparecencia se produce al acceder al contenido en la sede o en DEHú. El [t
 
 | Servicio | Función |
 | --- | --- |
-| InSide (Infraestructura y Sistemas de Documentación Electrónica) | Generación, gestión y remisión de documentos y expedientes electrónicos conformes al ENI; facilita su intercambio. |
-| G-InSide (Generador de InSide) | Servicios web de generación y validación de documentos y expedientes ENI, sin asumir su custodia como gestor documental. |
-| Archive | Gestión y conservación de documentos y expedientes electrónicos de procedimientos finalizados, conforme a las políticas de archivo. |
+| <mark>InSide (Infraestructura y Sistemas de Documentación Electrónica)</mark> | <mark>Generación, gestión y remisión de documentos y expedientes electrónicos conformes al ENI; facilita su intercambio.</mark> |
+| <mark>G-InSide (Generador de InSide)</mark> | <mark>Servicios web de generación y validación de documentos y expedientes ENI, sin asumir su custodia como gestor documental.</mark> |
+| <mark>Archive</mark> | <mark>Gestión y conservación de documentos y expedientes electrónicos de procedimientos finalizados, conforme a las políticas de archivo.</mark> |
 
-El gestor de expedientes de cada organismo mantiene la lógica del procedimiento.
+<mark>El gestor de expedientes de cada organismo mantiene la lógica del procedimiento.</mark>
 
 ### 8.2. Apoyo a la tramitación y atención ciudadana
 
 | Servicio | Función |
 | --- | --- |
-| FACe (Punto General de Entrada de Facturas Electrónicas) | Recepción y distribución de facturas electrónicas de proveedores a Administraciones adheridas. |
+| <mark>FACe (Punto General de Entrada de Facturas Electrónicas)</mark> | <mark>Recepción y distribución de facturas electrónicas de proveedores a Administraciones adheridas.</mark> |
 | Cita previa | Reserva de atención en oficinas o servicios públicos que ofrecen esta funcionalidad. |
 | ACCEDA / Acceda2 | Solución común de sede electrónica, formularios y tramitación de expedientes, integrable con registro, firma y notificaciones. |
 | Pasarela de pagos (PAGOS) | Integración del pago telemático de tasas en los procedimientos. |
@@ -288,13 +288,13 @@ El gestor de expedientes de cada organismo mantiene la lógica del procedimiento
 | SCCD (Servicio de Comunicación de Cambio de Domicilio) | Comunicación de cambios de domicilio a los organismos participantes. |
 | PLACSP (Plataforma de Contratación del Sector Público) | Publicidad y gestión de información y trámites de contratación pública, según las funcionalidades disponibles. |
 
-FACe utiliza, entre otros datos, los códigos DIR3 de oficina contable, órgano gestor y unidad tramitadora para el encaminamiento de facturas. Se distingue del registro electrónico general, que recibe escritos y solicitudes administrativas.
+<mark>FACe utiliza, entre otros datos, los códigos DIR3 de oficina contable, órgano gestor y unidad tramitadora para el encaminamiento de facturas. Se distingue del registro electrónico general, que recibe escritos y solicitudes administrativas.</mark>
 
 ## 9. Servicios de reutilización, difusión y gestión interna
 
 ### 9.1. Reutilización y transferencia tecnológica
 
-El Centro de Transferencia de Tecnología (CTT) facilita la localización y reutilización de aplicaciones, componentes, documentación y proyectos tecnológicos de las Administraciones Públicas. Se relaciona con el directorio general de aplicaciones reutilizables regulado por el art. 158 LRJSP.
+<mark>El Centro de Transferencia de Tecnología (CTT) facilita la localización y reutilización de aplicaciones, componentes, documentación y proyectos tecnológicos de las Administraciones Públicas. Se relaciona con el directorio general de aplicaciones reutilizables regulado por el art. 158 LRJSP.</mark>
 
 El portal [datos.gob.es](https://datos.gob.es/) facilita localizar datos abiertos y consultar sus condiciones de reutilización conforme a la Ley 37/2007.
 
@@ -302,7 +302,7 @@ El portal [datos.gob.es](https://datos.gob.es/) facilita localizar datos abierto
 
 | Servicio | Función |
 | --- | --- |
-| PAe (Portal de Administración Electrónica) | Información técnica y normativa sobre administración digital y acceso al catálogo de soluciones. |
+| <mark>PAe (Portal de Administración Electrónica)</mark> | <mark>Información técnica y normativa sobre administración digital y acceso al catálogo de soluciones.</mark> |
 | OBSAE (Observatorio de Administración Electrónica) | Indicadores y análisis sobre administración electrónica. |
 | PLATA | Traducción automática de contenidos de portales. |
 | EGEO | Representación de información geográfica y mapas en portales. |
@@ -316,7 +316,7 @@ El portal [datos.gob.es](https://datos.gob.es/) facilita localizar datos abierto
 | Correo.gob.es | Correo y agenda electrónica corporativos. |
 | Corinto | Intercambio seguro de correspondencia entre organismos. |
 | Reúnete | Reuniones virtuales y colaboración. |
-| CIRCABC | Plataforma de código abierto de la Comisión Europea para compartir documentos, información y recursos en espacios de trabajo colaborativos. |
+| <mark>CIRCABC</mark> | <mark>Plataforma de código abierto de la Comisión Europea para compartir documentos, información y recursos en espacios de trabajo colaborativos.</mark> |
 | Almacén | Intercambio de ficheros de gran tamaño. |
 
 ### 9.4. Recursos humanos y nóminas
@@ -326,7 +326,7 @@ El portal [datos.gob.es](https://datos.gob.es/) facilita localizar datos abierto
 | NEDAES (Nómina Estándar Descentralizada de la Administración del Estado) | Cálculo y gestión de nóminas. |
 | SIGP (Sistema Integrado de Gestión de Personal) | Tramitación de procedimientos de recursos humanos. |
 | Funciona | Portal del empleado público: acceso a información y servicios internos. |
-| Servinómina | Consulta electrónica de nóminas generadas por NEDAES a través de Funciona. |
+| <mark>Servinómina</mark> | <mark>Consulta electrónica de nóminas generadas por NEDAES a través de Funciona.</mark> |
 | RCP (Registro Central de Personal) | Inscripción y anotación de actos relativos a la vida administrativa del personal. |
 | TRAMA | Gestión de presencia, permisos e incidencias horarias. |
 

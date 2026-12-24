@@ -52,6 +52,14 @@
 :is(.tai-tema, .markdown-body) h1 + p { break-after: avoid-page; page-break-after: avoid; }
 :is(.tai-tema, .markdown-body) strong { font-weight: 600; }
 :is(.tai-tema, .markdown-body) u { color: var(--tai-azul); }
+/* Rotulador fluorescente: solo fondo, sin cambiar tipografía, color ni métricas. */
+:is(.tai-tema, .markdown-body) mark {
+  color: inherit;
+  background-color: rgba(255, 238, 0, .48);
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
 :is(.tai-tema, .markdown-body) a { color: var(--tai-azul); text-decoration: underline; overflow-wrap: anywhere; }
 
 :is(.tai-tema, .markdown-body) :is(ul, ol) { margin: 6pt 0; padding-inline-start: 4mm; }

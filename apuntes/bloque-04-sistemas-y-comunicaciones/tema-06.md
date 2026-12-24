@@ -6,7 +6,7 @@
 
 ### 1.1. Sistema de comunicación
 
-La <u>comunicación de datos</u> transfiere información entre entidades mediante señales y protocolos.
+<mark>La <u>comunicación de datos</u> transfiere información entre entidades mediante señales y protocolos.</mark>
 
 Emisor → transmisor → canal → receptor → destinatario. El transmisor adapta la señal; el receptor recupera información. Protocolo: reglas de intercambio.
 
@@ -23,16 +23,16 @@ Emisor → transmisor → canal → receptor → destinatario. El transmisor ada
 | Longitud de onda | Distancia recorrida durante un periodo: λ = v/f. |
 | Ancho de banda | Intervalo de frecuencias disponible, en Hz; en redes también se usa informalmente para capacidad en bit/s. |
 
-La tasa binaria cuenta bits por segundo; la tasa de símbolos cuenta símbolos por segundo y se mide en baudios (Bd). Si hay cuatro estados posibles, cada símbolo puede representar dos bits: 1 000 Bd equivalen entonces a 2 000 bit/s brutos. En general, si hay M estados y M es potencia de dos, los bits por símbolo son log₂ M.
+<mark>La tasa binaria cuenta bits por segundo; la tasa de símbolos cuenta símbolos por segundo y se mide en baudios (Bd). Si hay cuatro estados posibles, cada símbolo puede representar dos bits: 1 000 Bd equivalen entonces a 2 000 bit/s brutos.</mark> En general, si hay M estados y M es potencia de dos, los bits por símbolo son log₂ M.
 
 ### 1.3. Capacidad y calidad del canal
 
-La atenuación reduce la potencia de la señal; la distorsión modifica su forma; el ruido añade perturbaciones. La diafonía es interferencia entre canales. La relación señal/ruido (SNR) compara las potencias de señal y ruido y puede expresarse en decibelios (dB).
+<mark>La atenuación reduce la potencia de la señal; la distorsión modifica su forma; el ruido añade perturbaciones. La diafonía es interferencia entre canales. La relación señal/ruido (SNR) compara las potencias de señal y ruido y puede expresarse en decibelios (dB).</mark>
 
 | Límite teórico | Cuándo se aplica | De qué depende |
 | --- | --- | --- |
 | Nyquist | Canal ideal sin ruido. | Ancho de banda y número de estados de señal. |
-| Shannon-Hartley | Canal con ruido blanco gaussiano. | Ancho de banda y relación señal/ruido. |
+| <mark>Shannon-Hartley</mark> | <mark>Canal con ruido blanco gaussiano.</mark> | <mark>Ancho de banda y relación señal/ruido.</mark> |
 
 La tasa física no equivale al rendimiento útil: también se transmiten cabeceras y datos de control. El retardo total reúne procesamiento, espera en cola, tiempo de transmisión y tiempo de propagación. La tasa de error de bit (BER) es la proporción de bits recibidos erróneamente.
 
@@ -40,19 +40,19 @@ La tasa física no equivale al rendimiento útil: también se transmiten cabecer
 
 ### 2.1. Clasificación
 
-Guiados: par trenzado, coaxial y fibra. No guiados: propagación electromagnética por el espacio.
+<mark>Guiados: par trenzado, coaxial y fibra. No guiados: propagación electromagnética por el espacio.</mark>
 
 ### 2.2. Par trenzado
 
-Trenzado: reduce interferencias. NEXT: diafonía en extremo próximo; FEXT: extremo lejano; PSNEXT: suma de contribuciones de otros pares; alien crosstalk: diafonía de cables adyacentes.
+<mark>Trenzado: reduce interferencias. NEXT: diafonía en extremo próximo; FEXT: extremo lejano; PSNEXT: suma de contribuciones de otros pares; alien crosstalk: diafonía de cables adyacentes.</mark>
 
 | Categoría | Frecuencia especificada | Aplicación habitual |
 | --- | --- | --- |
-| Cat 5e | 100 MHz | 1000BASE-T hasta 100 m de canal. |
-| Cat 6 | 250 MHz | 1000BASE-T; 10GBASE-T a distancias reducidas según instalación. |
-| Cat 6A | 500 MHz | Clase EA; 10GBASE-T hasta 100 m. |
-| Cat 7 / 7A (ISO/IEC) | 600 / 1 000 MHz | Canales de clase F / FA, respectivamente. |
-| Cat 8 / 8.1 / 8.2 | 2000 MHz | 25/40GBASE-T hasta 30 m. |
+| <mark>Cat 5e</mark> | <mark>100 MHz</mark> | <mark>1000BASE-T hasta 100 m de canal.</mark> |
+| <mark>Cat 6</mark> | <mark>250 MHz</mark> | <mark>1000BASE-T; 10GBASE-T a distancias reducidas según instalación.</mark> |
+| <mark>Cat 6A</mark> | <mark>500 MHz</mark> | <mark>Clase EA; 10GBASE-T hasta 100 m.</mark> |
+| <mark>Cat 7 / 7A (ISO/IEC)</mark> | <mark>600 / 1 000 MHz</mark> | <mark>Canales de clase F / FA, respectivamente.</mark> |
+| <mark>Cat 8 / 8.1 / 8.2</mark> | <mark>2000 MHz</mark> | <mark>25/40GBASE-T hasta 30 m.</mark> |
 
 8P8C: conector denominado habitualmente RJ45. Canal convencional de 100 m: enlace permanente de hasta 90 m más latiguillos.
 
@@ -69,7 +69,7 @@ ISO/IEC 11801: clases D, E, EA, F, FA, I y II, asociadas a Cat 5e, 6, 6A, 7, 7A,
 
 ### 2.3. Cable coaxial
 
-Coaxial: conductor central, dieléctrico, pantalla y cubierta. Impedancia típica: 50 Ω en radio, 75 Ω en televisión. DOCSIS: datos sobre redes híbridas de fibra y coaxial (HFC).
+<mark>Coaxial: conductor central, dieléctrico, pantalla y cubierta. Impedancia típica: 50 Ω en radio, 75 Ω en televisión. DOCSIS: datos sobre redes híbridas de fibra y coaxial (HFC).</mark>
 
 Ethernet coaxial histórico: 10BASE5 (Thick Ethernet, 500 m) y 10BASE2 (Thin Ethernet, 185 m), ambos a 10 Mbit/s.
 
@@ -77,7 +77,7 @@ Ethernet coaxial histórico: 10BASE5 (Thick Ethernet, 500 m) y 10BASE2 (Thin Eth
 
 ### 2.4. Fibra óptica
 
-Fibra: núcleo y revestimiento de menor índice de refracción; baja atenuación, alta capacidad e inmunidad electromagnética.
+<mark>Fibra: núcleo y revestimiento de menor índice de refracción; baja atenuación, alta capacidad e inmunidad electromagnética.</mark>
 
 | Característica | Monomodo | Multimodo |
 | --- | --- | --- |
@@ -113,7 +113,7 @@ POF (Plastic Optical Fiber): fibra de polímeros ópticos, núcleo generalmente 
 | Infrarrojos | Alcance habitualmente corto y sensibilidad a obstáculos. |
 | Comunicación óptica en espacio libre | Haz luminoso direccional, sensible a alineación y condiciones atmosféricas. |
 
-Propagación: reflexión, refracción, difracción, dispersión y multitrayecto. Zona de Fresnel: región elipsoidal relevante en enlaces direccionales.
+<mark>Propagación: reflexión, refracción, difracción, dispersión y multitrayecto. Zona de Fresnel: región elipsoidal relevante en enlaces direccionales.</mark>
 
 ## 3. Modos y técnicas de comunicación
 
@@ -121,11 +121,11 @@ Propagación: reflexión, refracción, difracción, dispersión y multitrayecto.
 
 | Modo | Sentido | Ejemplo |
 | --- | --- | --- |
-| Simplex | Unidireccional. | Radiodifusión. |
-| Half duplex (semidúplex) | Ambos sentidos, no simultáneos. | Walkie-talkie. |
-| Full duplex (dúplex completo) | Ambos sentidos simultáneos. | Ethernet conmutada moderna. |
+| <mark>Simplex</mark> | <mark>Unidireccional.</mark> | <mark>Radiodifusión.</mark> |
+| <mark>Half duplex (semidúplex)</mark> | <mark>Ambos sentidos, no simultáneos.</mark> | <mark>Walkie-talkie.</mark> |
+| <mark>Full duplex (dúplex completo)</mark> | <mark>Ambos sentidos simultáneos.</mark> | <mark>Ethernet conmutada moderna.</mark> |
 
-FDD separa sentidos por frecuencia; TDD, por intervalos temporales.
+<mark>FDD separa sentidos por frecuencia; TDD, por intervalos temporales.</mark>
 
 ### 3.2. Transmisión serie, paralela y sincronización
 
@@ -137,23 +137,23 @@ FDD separa sentidos por frecuencia; TDD, por intervalos temporales.
 | Síncrona | Temporización compartida o recuperada de la señal. |
 | Isócrona | Transferencia con requisitos temporales regulares. |
 
-La transmisión serie puede utilizar varios carriles; la sincronización no exige reloj independiente.
+<mark>La transmisión serie puede utilizar varios carriles; la sincronización no exige reloj independiente.</mark>
 
 ### 3.3. Codificación y modulación
 
-Codificación de línea: bits a símbolos físicos. Codificación de bloques: grupos de bits a palabras de código. Modulación: modifica la portadora.
+<mark>Codificación de línea: bits a símbolos físicos. Codificación de bloques: grupos de bits a palabras de código. Modulación: modifica la portadora.</mark>
 
 | Técnica | Parámetro modificado |
 | --- | --- |
-| AM / ASK | Amplitud; ASK utiliza estados discretos. |
-| FM / FSK | Frecuencia; FSK utiliza estados discretos. |
-| PM / PSK | Fase; PSK utiliza estados discretos. |
-| QAM (Quadrature Amplitude Modulation) | Componentes en cuadratura, equivalentes a combinaciones de amplitud y fase. |
-| OFDM (Orthogonal Frequency Division Multiplexing) | Múltiples subportadoras ortogonales moduladas. |
+| <mark>AM / ASK</mark> | <mark>Amplitud; ASK utiliza estados discretos.</mark> |
+| <mark>FM / FSK</mark> | <mark>Frecuencia; FSK utiliza estados discretos.</mark> |
+| <mark>PM / PSK</mark> | <mark>Fase; PSK utiliza estados discretos.</mark> |
+| <mark>QAM (Quadrature Amplitude Modulation)</mark> | <mark>Componentes en cuadratura, equivalentes a combinaciones de amplitud y fase.</mark> |
+| <mark>OFDM (Orthogonal Frequency Division Multiplexing)</mark> | <mark>Múltiples subportadoras ortogonales moduladas.</mark> |
 
 BPSK: 2 estados (1 bit/símbolo); QPSK: 4 (2 bits); 64-QAM: 64 (6 bits).
 
-PCM (Pulse Code Modulation): muestreo, cuantificación y codificación. Muestreo ideal: frecuencia superior a 2f máxima. G.711: 8 000 muestras/s × 8 bits = 64 kbit/s.
+<mark>PCM (Pulse Code Modulation): muestreo, cuantificación y codificación. Muestreo ideal: frecuencia superior a 2f máxima. G.711: 8 000 muestras/s × 8 bits = 64 kbit/s.</mark>
 
 Aliasing: confusión de frecuencias por muestreo insuficiente; filtro antialias.
 
@@ -172,7 +172,7 @@ Aliasing: confusión de frecuencias por muestreo insuficiente; filtro antialias.
 
 ### 3.4. Multiplexación y acceso múltiple
 
-La <u>multiplexación</u> comparte medio entre señales; acceso múltiple, entre usuarios.
+<mark>La <u>multiplexación</u> comparte medio entre señales; acceso múltiple, entre usuarios.</mark>
 
 | Técnica | Recurso separado |
 | --- | --- |
@@ -189,19 +189,19 @@ La <u>multiplexación</u> comparte medio entre señales; acceso múltiple, entre
 
 | Técnica | Función |
 | --- | --- |
-| Paridad | Detecta determinados errores, incluidos números impares de bits alterados. |
+| <mark>Paridad</mark> | <mark>Detecta determinados errores, incluidos números impares de bits alterados.</mark> |
 | CRC (Cyclic Redundancy Check) | Detecta errores mediante operaciones polinómicas. |
 | Código Hamming | Permite corrección de errores según distancia del código. |
-| FEC (Forward Error Correction) | Añade redundancia para corregir errores sin retransmisión. |
+| <mark>FEC (Forward Error Correction)</mark> | <mark>Añade redundancia para corregir errores sin retransmisión.</mark> |
 | ARQ (Automatic Repeat reQuest) | Solicita o provoca retransmisión cuando procede. |
 
-CRC no autentica criptográficamente. HARQ combina FEC y retransmisiones ARQ.
+<mark>CRC no autentica criptográficamente. HARQ combina FEC y retransmisiones ARQ.</mark>
 
 ## 4. Equipos terminales e interconexión
 
 ### 4.1. Equipos terminales
 
-ETD o DTE (Data Terminal Equipment): origina o consume datos. ETCD o DCE (Data Circuit-terminating Equipment): adapta al circuito.
+<mark>ETD o DTE (Data Terminal Equipment): origina o consume datos. ETCD o DCE (Data Circuit-terminating Equipment): adapta al circuito.</mark>
 
 | Equipo | Función |
 | --- | --- |
@@ -223,7 +223,7 @@ ETD o DTE (Data Terminal Equipment): origina o consume datos. ETCD o DCE (Data C
 | Punto de acceso | Conexión de estaciones inalámbricas con una red de distribución. | Principalmente 2 |
 | Gateway | Interconexión o traducción entre sistemas; significado dependiente del contexto. | Variable |
 
-Un amplificador incrementa la potencia de la señal y del ruido. Un repetidor regenera los símbolos. Los [equipos de interconexión de redes locales](tema-10.md#61-dispositivos) distinguen el medio compartido del concentrador, la conmutación por direcciones MAC y el encaminamiento entre redes.
+<mark>Un amplificador incrementa la potencia de la señal y del ruido. Un repetidor regenera los símbolos. Los [equipos de interconexión de redes locales](tema-10.md#61-dispositivos) distinguen el medio compartido del concentrador, la conmutación por direcciones MAC y el encaminamiento entre redes.</mark>
 
 ## 5. Redes de comunicaciones
 
@@ -237,11 +237,11 @@ Un amplificador incrementa la potencia de la señal y del ruido. Un repetidor re
 | MAN (Metropolitan Area Network) | Área metropolitana. |
 | WAN (Wide Area Network) | Áreas geográficas extensas. |
 
-WLAN: LAN inalámbrica; WPAN: red personal inalámbrica; WWAN: red extensa inalámbrica. Sin distancias universales.
+<mark>WLAN: LAN inalámbrica; WPAN: red personal inalámbrica; WWAN: red extensa inalámbrica. Sin distancias universales.</mark>
 
 ### 5.2. Topologías y destinatarios
 
-La topología física describe cómo se conectan los equipos. La topología lógica describe cómo circulan los datos por esas conexiones.
+<mark>La topología física describe cómo se conectan los equipos. La topología lógica describe cómo circulan los datos por esas conexiones.</mark>
 
 | Comunicación | Destinatarios |
 | --- | --- |
@@ -263,7 +263,7 @@ IPv6 no utiliza broadcast IP; emplea multicast para funciones equivalentes.
 | Circuitos virtuales | Camino lógico establecido con identificadores de conexión; ejemplo histórico: X.25 o Frame Relay. |
 | Difusión | Transmisión sobre un medio o dominio compartido accesible a múltiples receptores. |
 
-Paquetes: almacenamiento y reenvío o reenvío anticipado. Multiplexación estadística: comparte capacidad según demanda; puede generar colas. Una red conmutada también puede transportar difusión.
+<mark>Paquetes: almacenamiento y reenvío o reenvío anticipado. Multiplexación estadística: comparte capacidad según demanda; puede generar colas. Una red conmutada también puede transportar difusión.</mark>
 
 #### 5.3.1. X.25, Frame Relay y ATM
 
@@ -277,7 +277,7 @@ PVC: circuito virtual permanente; SVC: establecido bajo demanda. ATM: UNI (usuar
 
 #### 5.3.2. MPLS
 
-MPLS (Multiprotocol Label Switching, RFC 3031): reenvío por etiquetas. LER: clasifica y añade/retira etiquetas; LSR: conmuta etiquetas; LSP: camino lógico; FEC (Forwarding Equivalence Class): paquetes con tratamiento equivalente.
+<mark>MPLS (Multiprotocol Label Switching, RFC 3031): reenvío por etiquetas. LER: clasifica y añade/retira etiquetas; LSR: conmuta etiquetas; LSP: camino lógico; FEC (Forwarding Equivalence Class): paquetes con tratamiento equivalente.</mark>
 
 | Campo de entrada de pila MPLS | Bits |
 | --- | --- |
@@ -294,8 +294,8 @@ LDP (Label Distribution Protocol): UDP 646 descubrimiento, TCP 646 sesiones. VPN
 | --- | --- |
 | RTB / PSTN | Red telefónica básica de conmutación de circuitos, histórica. |
 | RDSI / ISDN | Red digital de servicios integrados; acceso básico 2B+D, con canales B de 64 kbit/s y D de 16 kbit/s. |
-| xDSL | Acceso por par de cobre; ADSL es asimétrico y VDSL ofrece mayor capacidad a distancias reducidas. |
-| HFC / DOCSIS | Acceso mediante fibra y coaxial. |
+| <mark>xDSL</mark> | <mark>Acceso por par de cobre; ADSL es asimétrico y VDSL ofrece mayor capacidad a distancias reducidas.</mark> |
+| <mark>HFC / DOCSIS</mark> | <mark>Acceso mediante fibra y coaxial.</mark> |
 | FTTx | Fibra hasta distintos puntos; FTTH llega al hogar. |
 | PON | Red óptica pasiva con divisores sin alimentación eléctrica en la distribución. |
 | SDH / SONET | Transporte óptico síncrono, tecnologías consolidadas de generaciones anteriores. |
@@ -340,7 +340,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-OLT (Optical Line Terminal): cabecera PON; ONT: abonado; splitter: divisor pasivo. GPON (G.984): 2,488/1,244 Gbit/s descendente/ascendente. XGS-PON (G.9807.1): 10 Gbit/s simétricos nominales. Capacidad compartida.
+<mark>OLT (Optical Line Terminal): cabecera PON; ONT: abonado; splitter: divisor pasivo. GPON (G.984): 2,488/1,244 Gbit/s descendente/ascendente. XGS-PON (G.9807.1): 10 Gbit/s simétricos nominales. Capacidad compartida.</mark>
 
 RDSI: básico 2B+D (144 kbit/s útiles); primario europeo 30B+D sobre E1 (2,048 Mbit/s), D de 64 kbit/s. LAPD: señalización canal D. HDLC y PPP: protocolos de enlace.
 
@@ -348,7 +348,7 @@ RDSI: básico 2B+D (144 kbit/s útiles); primario europeo 30B+D sobre E1 (2,048 
 
 ### 6.1. Arquitectura celular
 
-Red celular: celdas con estaciones base y reutilización de recursos radio.
+<mark>Red celular: celdas con estaciones base y reutilización de recursos radio.</mark>
 
 **Arquitectura de una red celular**
 
@@ -411,7 +411,7 @@ Trunking: radiotelefonía de grupos; paging: radiomensajería unidireccional. Ma
 | 4G | LTE, LTE-Advanced | Acceso de banda ancha y núcleo de paquetes. |
 | 5G | NR (New Radio) y 5G Core | Banda ancha, comunicaciones masivas y servicios con requisitos exigentes de latencia y fiabilidad. |
 
-LTE: OFDMA descendente y SC-FDMA ascendente clásico. VoLTE: voz mediante IMS (IP Multimedia Subsystem). NR: OFDM flexible.
+<mark>LTE: OFDMA descendente y SC-FDMA ascendente clásico. VoLTE: voz mediante IMS (IP Multimedia Subsystem). NR: OFDM flexible.</mark>
 
 GSM: FDMA y TDMA; BSS = BTS (estación base) + BSC (controlador); núcleo MSC (conmutación), HLR (registro abonados), VLR (visitantes), AuC (autenticación), EIR (equipos). GPRS: SGSN y GGSN (paquetes y conexión externa). UMTS: UTRAN, Node B, RNC y W-CDMA.
 
@@ -427,12 +427,12 @@ IMT-2020: objetivos de pico descendente 20 Gbit/s y densidad de hasta un millón
 | Gestión de sesión | Funciones del EPC | SMF |
 | Plano de usuario | S-GW y P-GW | UPF |
 
-NSA (Non-Standalone): NR con infraestructura LTE/EPC en el despliegue inicial típico. Standalone (SA): NR y núcleo 5GC. Network slicing: redes lógicas diferenciadas sobre infraestructura compartida.
+<mark>NSA (Non-Standalone): NR con infraestructura LTE/EPC en el despliegue inicial típico. Standalone (SA): NR y núcleo 5GC. Network slicing: redes lógicas diferenciadas sobre infraestructura compartida.</mark>
 
 | Escenario IMT-2020 | Finalidad |
 | --- | --- |
 | eMBB (enhanced Mobile Broadband) | Banda ancha móvil mejorada. |
-| URLLC (Ultra-Reliable Low-Latency Communications) | Comunicaciones de alta fiabilidad y baja latencia. |
+| <mark>URLLC (Ultra-Reliable Low-Latency Communications)</mark> | <mark>Comunicaciones de alta fiabilidad y baja latencia.</mark> |
 | mMTC (massive Machine-Type Communications) | Comunicaciones masivas entre máquinas. |
 
 MIMO (Multiple Input Multiple Output) utiliza varias antenas para mejorar capacidad o fiabilidad. Massive MIMO emplea un número elevado de antenas. Beamforming concentra la señal radioeléctrica en determinadas direcciones. 5G-Advanced: 3GPP Release 18. IMT-2030: marco de desarrollo de 6G.
@@ -441,15 +441,15 @@ MIMO (Multiple Input Multiple Output) utiliza varias antenas para mejorar capaci
 
 ### 7.1. Wi-Fi
 
-Wi-Fi: WLAN IEEE 802.11. SSID: identificador de red; BSSID: identificador del conjunto básico de servicio, normalmente MAC.
+<mark>Wi-Fi: WLAN IEEE 802.11. SSID: identificador de red; BSSID: identificador del conjunto básico de servicio, normalmente MAC.</mark>
 
 | Generación comercial | IEEE | Bandas habituales |
 | --- | --- | --- |
-| Wi-Fi 4 | 802.11n | 2,4 y 5 GHz. |
-| Wi-Fi 5 | 802.11ac | 5 GHz. |
-| Wi-Fi 6 | 802.11ax | 2,4 y 5 GHz. |
-| Wi-Fi 6E | 802.11ax | Extensión a 6 GHz. |
-| Wi-Fi 7 | 802.11be | 2,4, 5 y 6 GHz según regulación. |
+| <mark>Wi-Fi 4</mark> | <mark>802.11n</mark> | <mark>2,4 y 5 GHz.</mark> |
+| <mark>Wi-Fi 5</mark> | <mark>802.11ac</mark> | <mark>5 GHz.</mark> |
+| <mark>Wi-Fi 6</mark> | <mark>802.11ax</mark> | <mark>2,4 y 5 GHz.</mark> |
+| <mark>Wi-Fi 6E</mark> | <mark>802.11ax</mark> | <mark>Extensión a 6 GHz.</mark> |
+| <mark>Wi-Fi 7</mark> | <mark>802.11be</mark> | <mark>2,4, 5 y 6 GHz según regulación.</mark> |
 
 FHSS (Frequency Hopping Spread Spectrum) expande el espectro cambiando de canal según una secuencia común al emisor y al receptor. DSSS (Direct Sequence Spread Spectrum) distribuye cada símbolo mediante una secuencia de chips más rápida. Ambas técnicas aparecieron en variantes históricas de IEEE 802.11; no identifican a todas las generaciones de Wi-Fi.
 
@@ -474,14 +474,14 @@ Infraestructura: mediante AP; ad hoc (IBSS): sin AP; Wi-Fi Direct: conexión ent
 | --- | --- |
 | Bluetooth Classic | Banda de 2,4 GHz; audio y conexiones personales, hasta 3 Mbit/s brutos con EDR. |
 | Bluetooth LE | Bajo consumo, sensores y servicios personales; modos de radio de 1 o 2 Mbit/s y modos codificados de menor tasa. Bluetooth 7.0 añade modos HDT de mayor tasa. Bluetooth Mesh se basa en LE. |
-| NFC (Near Field Communication) | 13,56 MHz; comunicación a muy corta distancia. |
+| <mark>NFC (Near Field Communication)</mark> | <mark>13,56 MHz; comunicación a muy corta distancia.</mark> |
 | RFID (Radio Frequency Identification) | Identificación por radio mediante etiquetas y lectores; distintas bandas y modalidades. |
 | Zigbee | Redes de bajo consumo sobre IEEE 802.15.4, con soporte de malla. |
-| Thread | Redes IPv6 de bajo consumo sobre IEEE 802.15.4. |
+| <mark>Thread</mark> | <mark>Redes IPv6 de bajo consumo sobre IEEE 802.15.4.</mark> |
 | Z-Wave | Automatización de bajo consumo en bandas sub-GHz regionales. |
 | UWB (Ultra-Wideband) | Banda muy ancha y medición precisa de distancias en aplicaciones compatibles. |
 
-Classic: piconet (dispositivos sincronizados con central); scatternet (piconets interconectadas), distinta de Bluetooth Mesh.
+<mark>Classic: piconet (dispositivos sincronizados con central); scatternet (piconets interconectadas), distinta de Bluetooth Mesh.</mark>
 
 Bluetooth LE: 40 canales en 2,4 GHz; publicidad tradicional en 37, 38 y 39. Desde Bluetooth 5.0, publicidad extendida puede usar 37 canales secundarios.
 
@@ -499,7 +499,7 @@ Matter: interoperabilidad de aplicaciones IoT sobre Thread, Wi-Fi o Ethernet, no
 | IEEE 802.15.7 | Comunicaciones ópticas inalámbricas de corto alcance; incluye enlaces mediante luz visible. |
 | oneM2M | Iniciativa de estandarización de la capa de servicios común para comunicaciones M2M e IoT. |
 
-LPWAN: largo alcance y bajo consumo, baja capacidad. Satélite: LEO (baja), MEO (media), GEO (geoestacionaria, 35 786 km); LEO reduce retardo frente a GEO. NTN (Non-Terrestrial Networks): acceso mediante plataformas no terrestres.
+<mark>LPWAN: largo alcance y bajo consumo, baja capacidad. Satélite: LEO (baja), MEO (media), GEO (geoestacionaria, 35 786 km); LEO reduce retardo frente a GEO. NTN (Non-Terrestrial Networks): acceso mediante plataformas no terrestres.</mark>
 
 ### 7.4. Comparación y selección
 
@@ -508,7 +508,7 @@ LPWAN: largo alcance y bajo consumo, baja capacidad. Satélite: LEO (baja), MEO 
 | Audio y periféricos personales | Bluetooth. |
 | Identificación o pago de proximidad | NFC. |
 | Red local de alta capacidad | Wi-Fi. |
-| Sensores domésticos de bajo consumo | Thread o Zigbee. |
+| <mark>Sensores domésticos de bajo consumo</mark> | <mark>Thread o Zigbee.</mark> |
 | Sensores dispersos con mensajes pequeños | LPWAN. |
 | Movilidad de área extensa | Redes celulares. |
 | Cobertura remota sin infraestructura terrestre | Satélite, según servicio. |

@@ -4,7 +4,7 @@
 
 ## 1. La sociedad de la información
 
-La <u>sociedad de la información</u> se caracteriza por la producción, tratamiento e intercambio de información mediante las tecnologías de la información y las comunicaciones (TIC). Su desarrollo facilita la comunicación, el comercio, la prestación de servicios públicos y el acceso al conocimiento.
+<mark>La <u>sociedad de la información</u> se caracteriza por la producción, tratamiento e intercambio de información mediante las tecnologías de la información y las comunicaciones (TIC). Su desarrollo facilita la comunicación, el comercio, la prestación de servicios públicos y el acceso al conocimiento.</mark>
 
 | Concepto | Definición |
 | --- | --- |
@@ -22,42 +22,42 @@ La inclusión digital requiere conectividad, formación, accesibilidad, asequibi
 | Ley 34/2002 | Servicios de la sociedad de la información y comercio electrónico (LSSI-CE). |
 | Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas (LPAC) | Procedimiento administrativo y relaciones electrónicas con las personas interesadas. |
 | Ley 40/2015, de Régimen Jurídico del Sector Público (LRJSP) | Organización y funcionamiento electrónico del sector público. |
-| Reglamento (UE) 910/2014 (eIDAS) y Reglamento (UE) 2024/1183 | Identificación electrónica y servicios de confianza. |
+| <mark>Reglamento (UE) 910/2014 (eIDAS) y Reglamento (UE) 2024/1183</mark> | <mark>Identificación electrónica y servicios de confianza.</mark> |
 | Ley 6/2020 | Servicios electrónicos de confianza en España. |
 | Real Decreto 203/2021 | Desarrollo de las Leyes 39/2015 y 40/2015 en materia de actuación electrónica. |
-| Real Decreto 255/2025 | Documento Nacional de Identidad (DNI) físico y digital. |
+| <mark>Real Decreto 255/2025</mark> | <mark>Documento Nacional de Identidad (DNI) físico y digital.</mark> |
 
 ## 2. Servicios de la sociedad de la información y comercio electrónico
 
 ### 2.1. Ley 34/2002 (LSSI-CE): objeto y ámbito
 
-Un <u>servicio de la sociedad de la información</u> se presta normalmente a título oneroso, a distancia, por vía electrónica y a petición individual del destinatario. Incluye servicios gratuitos para el usuario cuando constituyen actividad económica para el prestador, como una web financiada por publicidad.
+<mark>Un <u>servicio de la sociedad de la información</u> se presta normalmente a título oneroso, a distancia, por vía electrónica y a petición individual del destinatario. Incluye servicios gratuitos para el usuario cuando constituyen actividad económica para el prestador, como una web financiada por publicidad.</mark>
 
 La ley se aplica a los prestadores establecidos en España y, en los supuestos de los arts. 2–5, a los de otros Estados. Quedan excluidas las funciones públicas de notarios y registradores y las funciones de representación y defensa judicial de abogados y procuradores. El uso del medio electrónico, por sí solo, no está sujeto a autorización previa específica (art. 6).
 
 ### 2.2. Obligaciones y responsabilidad
 
-El art. 10 de la LSSI-CE exige acceso **permanente, fácil, directo y gratuito** a la identidad, domicilio, contacto, NIF, datos registrales y precios del prestador, cuando proceda. El art. 11 regula la colaboración con la autoridad competente.
+<mark>El art. 10 de la LSSI-CE exige acceso **permanente, fácil, directo y gratuito** a la identidad, domicilio, contacto, NIF, datos registrales y precios del prestador, cuando proceda. El art. 11 regula la colaboración con la autoridad competente.</mark>
 
 El Reglamento (UE) **2022/2065** de Servicios Digitales (DSA) establece exenciones condicionadas para la mera transmisión, el almacenamiento temporal y el alojamiento de datos (arts. 4–6). Su art. 8 excluye el deber general de supervisión de la información. El Reglamento (UE) 2022/1925 de Mercados Digitales (DMA) establece obligaciones para los guardianes de acceso.
 
 ### 2.3. Comunicaciones comerciales (arts. 19–22)
 
-- Debe identificarse la comunicación comercial y la persona en cuyo nombre se realiza.
-- Se prohíbe la publicidad por correo electrónico o medio equivalente no solicitada ni autorizada, salvo relación contractual previa, obtención lícita del contacto y promoción de productos o servicios propios similares.
+- <mark>Debe identificarse la comunicación comercial y la persona en cuyo nombre se realiza.</mark>
+- <mark>Se prohíbe la publicidad por correo electrónico o medio equivalente no solicitada ni autorizada, salvo relación contractual previa, obtención lícita del contacto y promoción de productos o servicios propios similares.</mark>
 - El destinatario debe disponer de un procedimiento sencillo y gratuito de oposición o revocación del consentimiento. En la excepción por relación contractual previa, el prestador ofrece la oposición al recoger los datos y en cada comunicación.
-- Las cookies requieren información y consentimiento, salvo las estrictamente necesarias para transmitir una comunicación o prestar un servicio expresamente solicitado.
+- <mark>Las cookies requieren información y consentimiento, salvo las estrictamente necesarias para transmitir una comunicación o prestar un servicio expresamente solicitado.</mark>
 
 ### 2.4. Contratación electrónica (arts. 23–29)
 
 | Materia | Regla |
 | --- | --- |
-| Validez y prueba | El contrato electrónico sigue los requisitos generales y puede celebrarse sin acuerdo previo sobre el medio. El soporte electrónico sirve como forma escrita y prueba documental. |
+| <mark>Validez y prueba</mark> | <mark>El contrato electrónico sigue los requisitos generales y puede celebrarse sin acuerdo previo sobre el medio. El soporte electrónico sirve como forma escrita y prueba documental.</mark> |
 | Información previa | Trámites, archivo, medios para corregir datos, lenguas y condiciones generales. |
 | Confirmación | Acuse por correo en **24 horas** desde la recepción de la aceptación. También por un medio equivalente al de contratación, al finalizar el proceso, si el aceptante puede archivar la confirmación. |
 | Lugar | Con consumidor, su residencia habitual. Entre profesionales o empresas, el establecimiento del prestador salvo pacto. |
 
-El título IV excluye los contratos de familia y sucesiones. Los arts. 27–28 prevén excepciones a la información o confirmación, por ejemplo, por acuerdo cuando ninguna parte es consumidora.
+<mark>El título IV excluye los contratos de familia y sucesiones. Los arts. 27–28 prevén excepciones a la información o confirmación, por ejemplo, por acuerdo cuando ninguna parte es consumidora.</mark>
 
 ### 2.5. Infracciones y sanciones (arts. 37–45)
 
@@ -67,7 +67,7 @@ El título IV excluye los contratos de familia y sucesiones. Los arts. 27–28 p
 | Grave | 30.001–150.000 € | 2 años | 2 años |
 | Muy grave | 150.001–600.000 € | 3 años | 3 años |
 
-La reiteración de dos o más infracciones muy graves sancionadas firmemente en tres años puede dar lugar a prohibición de actuación en España hasta dos años. La Agencia Española de Protección de Datos (AEPD) tiene competencia sancionadora en determinados incumplimientos relativos a comunicaciones comerciales y cookies.
+<mark>La reiteración de dos o más infracciones muy graves sancionadas firmemente en tres años puede dar lugar a prohibición de actuación en España hasta dos años. La Agencia Española de Protección de Datos (AEPD) tiene competencia sancionadora en determinados incumplimientos relativos a comunicaciones comerciales y cookies.</mark>
 
 ## 3. Identidad electrónica
 
@@ -80,15 +80,15 @@ La reiteración de dos o más infracciones muy graves sancionadas firmemente en 
 | Autorización | Determinar las operaciones permitidas al sujeto autenticado. |
 | Firma electrónica | Vincular a una persona física firmante con los datos que firma. |
 
-Al acceder a un expediente, el nombre de usuario declara una identidad, la credencial la acredita y los permisos determinan si puede consultarlo.
+<mark>Al acceder a un expediente, el nombre de usuario declara una identidad, la credencial la acredita y los permisos determinan si puede consultarlo.</mark>
 
 La [autenticación mediante factores de categorías distintas](tema-09.md#32-factores-y-niveles-de-autenticación) se aplica a los instrumentos de acceso electrónico.
 
 ### 3.2. Reglamento eIDAS
 
-El Reglamento (UE) 910/2014 (eIDAS) regula la identificación electrónica y los servicios de confianza. El Reglamento (UE) 2024/1183 lo modifica para establecer el marco europeo de identidad digital.
+<mark>El Reglamento (UE) 910/2014 (eIDAS) regula la identificación electrónica y los servicios de confianza. El Reglamento (UE) 2024/1183 lo modifica para establecer el marco europeo de identidad digital.</mark>
 
-El art. 6 establece el reconocimiento transfronterizo de un medio de identificación si el sistema está notificado y publicado por la Comisión, el servicio exige un nivel sustancial o alto y el medio ofrece un nivel igual o superior. El [nodo eIDAS español](tema-09.md#33-plataforma-clve) traslada ese reconocimiento a los servicios que lo integran. El plazo máximo para reconocerlo es de **12 meses** desde la publicación del sistema. Los medios de nivel bajo pueden admitirse voluntariamente.
+El art. 6 establece el reconocimiento transfronterizo de un medio de identificación si el sistema está notificado y publicado por la Comisión, el servicio exige un nivel sustancial o alto y el medio ofrece un nivel igual o superior. <mark>El [nodo eIDAS español](tema-09.md#33-plataforma-clve) traslada ese reconocimiento a los servicios que lo integran. El plazo máximo para reconocerlo es de **12 meses** desde la publicación del sistema. Los medios de nivel bajo pueden admitirse voluntariamente.</mark>
 
 | Nivel de seguridad de la identificación (art. 8) | Garantía |
 | --- | --- |
@@ -100,29 +100,29 @@ El nivel depende de la comprobación inicial de la identidad, la expedición del
 
 ### 3.3. Cartera europea de identidad digital (art. 5 bis)
 
-Cada Estado miembro debe proporcionar al menos una <u>cartera europea de identidad digital</u> en los **24 meses** siguientes a la entrada en vigor de los actos de ejecución a los que remiten los arts. 5 bis.23 y 5 quater.6. La cartera permite identificarse, presentar atributos verificables como una titulación y crear firmas electrónicas cualificadas conforme al Reglamento. El art. 5 septies regula su aceptación por los organismos públicos y por determinadas entidades privadas.
+<mark>Cada Estado miembro debe proporcionar al menos una <u>cartera europea de identidad digital</u> en los **24 meses** siguientes a la entrada en vigor de los actos de ejecución a los que remiten los arts. 5 bis.23 y 5 quater.6.</mark> La cartera permite identificarse, presentar atributos verificables como una titulación y crear firmas electrónicas cualificadas conforme al Reglamento. El art. 5 septies regula su aceptación por los organismos públicos y por determinadas entidades privadas.
 
 Su uso es **voluntario**. Para las personas físicas, la expedición, el uso y la revocación son gratuitos, al igual que las firmas cualificadas para uso no profesional en las condiciones del Reglamento. La cartera es interoperable entre Estados miembros y permite a la persona controlar qué datos comparte.
 
-La cartera se ofrece en un sistema de identificación electrónica con nivel de garantía **alto** (art. 5 bis). La certificación tiene una validez máxima de **5 años**, condicionada a una evaluación de vulnerabilidades cada **2 años** (art. 5 quater.3).
+<mark>La cartera se ofrece en un sistema de identificación electrónica con nivel de garantía **alto** (art. 5 bis). La certificación tiene una validez máxima de **5 años**, condicionada a una evaluación de vulnerabilidades cada **2 años** (art. 5 quater.3).</mark>
 
 ## 4. Firma electrónica: régimen jurídico y funcionamiento
 
 ### 4.1. Funcionamiento básico
 
-La firma digital permite comprobar la integridad del documento y acreditar su origen. Se genera con la clave privada y se verifica con la clave pública correspondiente. Cuando se utiliza un certificado, la verificación criptográfica y la comprobación de la identidad asociada a la clave forman parte de la validación. Los [mecanismos técnicos de generación y verificación](../bloque-04-sistemas-y-comunicaciones/tema-05.md#71-firma-y-verificación) se complementan con los requisitos jurídicos de los apartados siguientes.
+<mark>La firma digital permite comprobar la integridad del documento y acreditar su origen. Se genera con la clave privada y se verifica con la clave pública correspondiente.</mark> Cuando se utiliza un certificado, la verificación criptográfica y la comprobación de la identidad asociada a la clave forman parte de la validación. Los [mecanismos técnicos de generación y verificación](../bloque-04-sistemas-y-comunicaciones/tema-05.md#71-firma-y-verificación) se complementan con los requisitos jurídicos de los apartados siguientes.
 
 ### 4.2. Tipos de firma (arts. 3, 25 y 26 eIDAS)
 
 | Clase | Características y requisitos |
 | --- | --- |
-| Firma electrónica | Datos electrónicos unidos o asociados lógicamente a otros datos que el firmante usa para firmar. «Simple» es una denominación habitual para la que carece de los requisitos de la avanzada. |
-| Avanzada | Vincula de forma única a la persona firmante, permite identificarla, utiliza datos de creación bajo su control exclusivo con un alto nivel de confianza y permite detectar modificaciones posteriores de los datos firmados. |
-| Cualificada | Firma avanzada que reúne **certificado cualificado** y **dispositivo cualificado de creación de firma**. Un certificado cualificado por sí solo resulta insuficiente. |
+| <mark>Firma electrónica</mark> | <mark>Datos electrónicos unidos o asociados lógicamente a otros datos que el firmante usa para firmar. «Simple» es una denominación habitual para la que carece de los requisitos de la avanzada.</mark> |
+| <mark>Avanzada</mark> | <mark>Vincula de forma única a la persona firmante, permite identificarla, utiliza datos de creación bajo su control exclusivo con un alto nivel de confianza y permite detectar modificaciones posteriores de los datos firmados.</mark> |
+| <mark>Cualificada</mark> | <mark>Firma avanzada que reúne **certificado cualificado** y **dispositivo cualificado de creación de firma**. Un certificado cualificado por sí solo resulta insuficiente.</mark> |
 
 ### 4.3. Efectos jurídicos (art. 25 eIDAS)
 
-El art. 25.1 impide denegar efectos jurídicos o admisibilidad como prueba por el solo hecho de que la firma sea electrónica o carezca de cualificación. La **firma cualificada equivale jurídicamente a la manuscrita** (art. 25.2) y se reconoce como cualificada en los demás Estados miembros (art. 24 bis.1). Siguen aplicándose los requisitos legales de capacidad, consentimiento, representación y forma del negocio jurídico.
+<mark>El art. 25.1 impide denegar efectos jurídicos o admisibilidad como prueba por el solo hecho de que la firma sea electrónica o carezca de cualificación.</mark> La **firma cualificada equivale jurídicamente a la manuscrita** (art. 25.2) y se reconoce como cualificada en los demás Estados miembros (art. 24 bis.1). Siguen aplicándose los requisitos legales de capacidad, consentimiento, representación y forma del negocio jurídico.
 
 En documentos electrónicos privados, el art. 3 de la Ley 6/2020 remite al art. 326.3 de la Ley de Enjuiciamiento Civil para los servicios de confianza no cualificados y al art. 326.4 para los cualificados. Si el servicio cualificado figuraba en la lista de confianza en el momento relevante, se presume acreditada la característica discutida y la correcta prestación del servicio. Quien impugne el documento debe realizar la comprobación.
 
@@ -130,22 +130,22 @@ En documentos electrónicos privados, el art. 3 de la Ley 6/2020 remite al art. 
 
 | Elemento | Firma | Sello |
 | --- | --- | --- |
-| Titular | Persona física. | Persona jurídica. |
+| <mark>Titular</mark> | <mark>Persona física.</mark> | <mark>Persona jurídica.</mark> |
 | Función | Vincular los datos al firmante. | Acreditar origen e integridad de los datos. |
 | Efecto cualificado | Equivalencia a firma manuscrita. | Presunción de integridad y corrección del origen (art. 35 eIDAS). |
 
-El art. 3.25–27 de eIDAS distingue sello electrónico, sello avanzado (art. 36) y sello cualificado. Este último es avanzado, se basa en un certificado cualificado y se crea con un dispositivo cualificado. Las personas jurídicas pueden actuar mediante la firma electrónica de sus representantes.
+<mark>El art. 3.25–27 de eIDAS distingue sello electrónico, sello avanzado (art. 36) y sello cualificado. Este último es avanzado, se basa en un certificado cualificado y se crea con un dispositivo cualificado. Las personas jurídicas pueden actuar mediante la firma electrónica de sus representantes.</mark>
 
 ### 4.5. Formatos técnicos y reconocimiento
 
 | Perfil | Base técnica |
 | --- | --- |
-| CAdES | Extiende la sintaxis criptográfica de mensajes (CMS). |
-| XAdES | Utiliza XML. |
-| PAdES | Se utiliza en PDF y puede incorporar dentro del documento una firma CMS. |
-| JAdES | Se basa en JSON Web Signature (JWS). |
+| <mark>CAdES</mark> | <mark>Extiende la sintaxis criptográfica de mensajes (CMS).</mark> |
+| <mark>XAdES</mark> | <mark>Utiliza XML.</mark> |
+| <mark>PAdES</mark> | <mark>Se utiliza en PDF y puede incorporar dentro del documento una firma CMS.</mark> |
+| <mark>JAdES</mark> | <mark>Se basa en JSON Web Signature (JWS).</mark> |
 
-La categoría jurídica de la firma depende de los requisitos de los apartados 4.2 y 4.3. El perfil determina cómo se representa la firma. En un documento PDF, la existencia de una firma PAdES se comprueba verificando si el fichero contiene la firma incorporada.
+<mark>La categoría jurídica de la firma depende de los requisitos de los apartados 4.2 y 4.3. El perfil determina cómo se representa la firma. En un documento PDF, la existencia de una firma PAdES se comprueba verificando si el fichero contiene la firma incorporada.</mark>
 
 El Reglamento de Ejecución (UE) **2026/248** establece los formatos avanzados de firma y sello que debe reconocer el sector público en los supuestos de los arts. 27 y 37 de eIDAS. Los nuevos perfiles de referencia del anexo I se aplican desde el **23 de febrero de 2027**. El anexo II conserva el reconocimiento transitorio de los formatos que enumera para firmas y sellos creados **antes del 23 de febrero de 2028**.
 
@@ -153,7 +153,7 @@ El Reglamento de Ejecución (UE) **2026/248** establece los formatos avanzados d
 
 ### 5.1. Certificados y autoridades de certificación
 
-La <u>infraestructura de clave pública</u> (PKI) organiza la expedición y validación de certificados electrónicos. Sus funciones pueden distribuirse entre distintas entidades o concentrarse en un prestador.
+<mark>La <u>infraestructura de clave pública</u> (PKI) organiza la expedición y validación de certificados electrónicos. Sus funciones pueden distribuirse entre distintas entidades o concentrarse en un prestador.</mark>
 
 | Componente | Función |
 | --- | --- |
@@ -168,25 +168,25 @@ La [validación de cadenas X.509](../bloque-04-sistemas-y-comunicaciones/tema-05
 
 ### 5.2. Vigencia, estado y validación
 
-Para validar un certificado se comprueban su cadena de confianza, vigencia y estado. Un certificado puede estar vigente, suspendido, revocado o caducado. La <u>lista de revocación</u> (CRL) publica los números de serie revocados. El protocolo **OCSP** consulta el estado de un certificado concreto. El estado good indica como mínimo que no consta su revocación en las condiciones del protocolo (RFC 6960). Para validar una firma ya realizada se comprueba el estado del certificado al firmar con las evidencias disponibles.
+<mark>Para validar un certificado se comprueban su cadena de confianza, vigencia y estado. Un certificado puede estar vigente, suspendido, revocado o caducado. La <u>lista de revocación</u> (CRL) publica los números de serie revocados. El protocolo **OCSP** consulta el estado de un certificado concreto. El estado good indica como mínimo que no consta su revocación en las condiciones del protocolo (RFC 6960).</mark> Para validar una firma ya realizada se comprueba el estado del certificado al firmar con las evidencias disponibles.
 
 ### 5.3. Servicios de confianza (Reglamento eIDAS)
 
 | Servicio | Función |
 | --- | --- |
 | Firma y sello | Expedición de certificados y servicios de creación, validación y conservación de firmas y sellos, incluida la gestión a distancia de dispositivos de creación cuando proceda. |
-| Sello de tiempo | Vincula datos a una fecha y una hora. En el cualificado se presumen la exactitud temporal y la integridad de los datos vinculados. |
+| <mark>Sello de tiempo</mark> | <mark>Vincula datos a una fecha y una hora. En el cualificado se presumen la exactitud temporal y la integridad de los datos vinculados.</mark> |
 | Entrega electrónica certificada | Ofrece prueba del envío y la recepción. En la cualificada se presumen la integridad, el envío por el remitente identificado, la recepción por el destinatario identificado y la exactitud de la fecha y hora indicadas. |
 | Autenticación de sitio web | Vincula el sitio web con su titular. Su versión cualificada se conoce como QWAC (Qualified Website Authentication Certificate). |
 | Declaración electrónica de atributos | Acredita atributos, como titulaciones. |
 | Archivo electrónico | Conservación y recuperación de datos o documentos. |
 | Libro mayor electrónico | Registro electrónico con integridad y ordenación cronológica. |
 
-La reforma eIDAS de 2024 incorporó los tres últimos servicios.
+<mark>La reforma eIDAS de 2024 incorporó los tres últimos servicios.</mark>
 
 ### 5.4. Ley 6/2020, reguladora de determinados aspectos de los servicios electrónicos de confianza
 
-La **Ley 6/2020** complementa eIDAS en las materias de competencia nacional y deroga la Ley 59/2003, de firma electrónica.
+<mark>La **Ley 6/2020** complementa eIDAS en las materias de competencia nacional y deroga la Ley 59/2003, de firma electrónica.</mark>
 
 | Título | Contenido | Artículos |
 | --- | --- | --- |
@@ -198,7 +198,7 @@ La **Ley 6/2020** complementa eIDAS en las materias de competencia nacional y de
 
 #### 5.4.1. Vigencia, revocación y comprobación de identidad (arts. 4–7)
 
-Los certificados cualificados tienen vigencia máxima de **5 años**. La <u>revocación</u> extingue anticipadamente su eficacia, por ejemplo si se compromete la clave privada. La <u>suspensión</u> la interrumpe temporalmente y se refleja en la consulta del estado (arts. 4–5).
+<mark>Los certificados cualificados tienen vigencia máxima de **5 años**. La <u>revocación</u> extingue anticipadamente su eficacia, por ejemplo si se compromete la clave privada. La <u>suspensión</u> la interrumpe temporalmente y se refleja en la consulta del estado (arts. 4–5).</mark>
 
 El certificado cualificado de **firma** puede identificar mediante nombre y apellidos o un **seudónimo inequívoco**. El de **sello** identifica a la persona jurídica con su denominación y NIF cuando exista. El prestador comprueba identidad y, en su caso, representación (arts. 6–7). La comprobación puede ser presencial o emplear los métodos admitidos por eIDAS. En una relación preexistente puede reutilizarse la identificación del art. 7.1 si han transcurrido menos de **5 años** (art. 7.6).
 
@@ -217,7 +217,7 @@ La Fábrica Nacional de Moneda y Timbre-Real Casa de la Moneda (FNMT-RCM) ofrece
 
 #### 5.4.3. Supervisión y listas de confianza
 
-El órgano nacional de supervisión controla el cumplimiento de la normativa. Los prestadores cualificados se someten a una auditoría de conformidad al menos cada **24 meses**. Avisan al supervisor al menos **1 mes** antes de cada auditoría prevista y le remiten el informe en **3 días hábiles** desde su recepción (art. 20 eIDAS). Los no cualificados están sujetos a supervisión posterior.
+<mark>El órgano nacional de supervisión controla el cumplimiento de la normativa. Los prestadores cualificados se someten a una auditoría de conformidad al menos cada **24 meses**.</mark> Avisan al supervisor al menos **1 mes** antes de cada auditoría prevista y le remiten el informe en **3 días hábiles** desde su recepción (art. 20 eIDAS). Los no cualificados están sujetos a supervisión posterior.
 
 La <u>lista de confianza</u> (TSL) identifica qué prestadores y qué servicios han obtenido la cualificación. En España, el plazo máximo de verificación previa es de **6 meses**, con silencio desestimatorio (art. 16 de la Ley 6/2020). La retirada de la cualificación es independiente de una eventual sanción. El informe anual de actividad de los prestadores cualificados se remite a más tardar el **1 de febrero** (art. 17 de la misma ley).
 
@@ -237,9 +237,9 @@ El procedimiento ordinario tiene un máximo de **9 meses** desde la incoación y
 
 | Identificación (art. 9) | Firma (art. 10) |
 | --- | --- |
-| Certificado cualificado de firma. | Firma cualificada o avanzada basada en certificado cualificado. |
-| Certificado cualificado de sello. | Sello cualificado o avanzado basado en certificado cualificado. |
-| Otros sistemas admitidos con registro previo y garantías legales. | Otros sistemas de firma admitidos con registro previo y garantías legales. |
+| <mark>Certificado cualificado de firma.</mark> | <mark>Firma cualificada o avanzada basada en certificado cualificado.</mark> |
+| <mark>Certificado cualificado de sello.</mark> | <mark>Sello cualificado o avanzado basado en certificado cualificado.</mark> |
+| <mark>Otros sistemas admitidos con registro previo y garantías legales.</mark> | <mark>Otros sistemas de firma admitidos con registro previo y garantías legales.</mark> |
 
 Los certificados de la tabla deben proceder de prestadores incluidos en la lista de confianza. Debe estar disponible un sistema basado en esos certificados en todo procedimiento, incluso cuando se admita un sistema adicional.
 
@@ -247,18 +247,18 @@ Los sistemas adicionales exigen registro previo de la persona usuaria y comunica
 
 Como regla general, deben transcurrir **2 meses** desde la comunicación para que el sistema tenga eficacia jurídica. Durante ese plazo, el órgano estatal competente puede acudir a los tribunales por motivos de seguridad pública, previo informe vinculante de la Secretaría de Estado de Seguridad. Esta debe emitirlo en **10 días** desde que se solicita. Los recursos técnicos de estos sistemas deben estar en la UE y, si tratan categorías especiales de datos, en España (arts. 9–10).
 
-La disposición adicional octava de la Ley 39/2015 exceptúa del plazo de dos meses los sistemas de firma no basados en certificados establecidos por resolución de la Secretaría General de Administración Digital al amparo del art. 10.2.c, en las relaciones de los interesados con los órganos administrativos de la AGE, sus organismos públicos y las entidades de Derecho Público vinculadas o dependientes. El sistema adquiere eficacia **al día siguiente de publicarse** la resolución, salvo que esta disponga otra cosa.
+La disposición adicional octava de la Ley 39/2015 exceptúa del plazo de dos meses los sistemas de firma no basados en certificados establecidos por resolución de la Secretaría General de Administración Digital al amparo del art. 10.2.c, en las relaciones de los interesados con los órganos administrativos de la AGE, sus organismos públicos y las entidades de Derecho Público vinculadas o dependientes. <mark>El sistema adquiere eficacia **al día siguiente de publicarse** la resolución, salvo que esta disponga otra cosa.</mark>
 
-La Resolución de 14 de julio de 2017 permite la <u>firma electrónica no criptográfica</u> en sistemas asociados al procedimiento de categoría **básica** del ENS y en los de categoría **media** que no requieran firma electrónica avanzada, cuando lo permita la normativa aplicable.
+<mark>La Resolución de 14 de julio de 2017 permite la <u>firma electrónica no criptográfica</u> en sistemas asociados al procedimiento de categoría **básica** del ENS y en los de categoría **media** que no requieran firma electrónica avanzada, cuando lo permita la normativa aplicable.</mark>
 
 La firma acredita la autenticidad de la voluntad y el consentimiento y debe preservar la integridad del documento (art. 10.1). Un sistema de firma admitido acredita también la identidad. El inicio de sesión mediante un sistema de identificación admitido acredita la identidad. Ese sistema puede utilizarse para firmar si la normativa aplicable lo admite y acredita la autenticidad de la voluntad y el consentimiento.
 
 ### 6.2. Actuaciones que requieren firma (art. 11)
 
-Como regla general basta la identificación, por ejemplo, al consultar el estado de un expediente propio. La firma es obligatoria para:
+<mark>Como regla general basta la identificación, por ejemplo, al consultar el estado de un expediente propio. La firma es obligatoria para:</mark>
 
 - Formular solicitudes.
-- Presentar declaraciones responsables o comunicaciones.
+- <mark>Presentar declaraciones responsables o comunicaciones.</mark>
 - Interponer recursos.
 - Desistir de acciones.
 - Renunciar a derechos.
@@ -268,16 +268,16 @@ Como regla general basta la identificación, por ejemplo, al consultar el estado
 | Actuación | Sistema |
 | --- | --- |
 | Identificación de la Administración (art. 40) | Sello electrónico basado en certificado reconocido o cualificado. |
-| Actuación automatizada (arts. 41–42) | Sello electrónico basado en certificado reconocido o cualificado, o código seguro de verificación (CSV) vinculado a la entidad u órgano que permita verificar la integridad del documento en la sede electrónica. |
+| <mark>Actuación automatizada (arts. 41–42)</mark> | <mark>Sello electrónico basado en certificado reconocido o cualificado, o código seguro de verificación (CSV) vinculado a la entidad u órgano que permita verificar la integridad del documento en la sede electrónica.</mark> |
 | Firma del personal público (art. 43) | Sistemas de firma que determina cada Administración para su personal. |
 
-La <u>actuación administrativa automatizada</u> se realiza íntegramente por medios electrónicos sin intervención directa de un empleado público. Se designan de antemano los órganos responsables del diseño y mantenimiento del sistema, su supervisión, el control de calidad y, en su caso, la auditoría. También se identifica el órgano responsable a efectos de impugnación.
+<mark>La <u>actuación administrativa automatizada</u> se realiza íntegramente por medios electrónicos sin intervención directa de un empleado público. Se designan de antemano los órganos responsables del diseño y mantenimiento del sistema, su supervisión, el control de calidad y, en su caso, la auditoría.</mark> También se identifica el órgano responsable a efectos de impugnación.
 
 ## 7. El Documento Nacional de Identidad electrónico
 
 ### 7.1. Marco normativo y naturaleza
 
-El Documento Nacional de Identidad (DNI) acredita oficialmente la identidad y nacionalidad española de su titular. El Real Decreto 255/2025, de 1 de abril, regula sus formatos físico y digital y deroga el Real Decreto 1553/2005. Los documentos expedidos antes de la reforma conservan su validez según su régimen de expedición (DT 1.ª).
+<mark>El Documento Nacional de Identidad (DNI) acredita oficialmente la identidad y nacionalidad española de su titular.</mark> El Real Decreto 255/2025, de 1 de abril, regula sus formatos físico y digital y deroga el Real Decreto 1553/2005. Los documentos expedidos antes de la reforma conservan su validez según su régimen de expedición (DT 1.ª).
 
 El DNI electrónico (DNIe) incorpora en la tarjeta física certificados y claves que permiten autenticación y firma electrónica, además de sus funciones de identificación presencial. El Reglamento (UE) 2025/1208 establece requisitos europeos de seguridad de documentos de identidad y residencia.
 
@@ -285,29 +285,29 @@ El DNI electrónico (DNIe) incorpora en la tarjeta física certificados y claves
 
 | Materia | Régimen |
 | --- | --- |
-| Titularidad | Toda persona de nacionalidad española tiene derecho a su expedición. |
-| Obligatoriedad | Desde la edad legal de 14 años para residentes en España y personas de dicha edad residentes en el extranjero que se trasladen a España por al menos 6 meses, conforme al art. 4.2 y art. 9 de la LO 4/2015. |
-| Naturaleza | Es personal e intransferible. El titular debe mantenerlo vigente, conservarlo y custodiarlo. |
-| Exhibición | A requerimiento de autoridad, agentes y funcionarios públicos en ejercicio de sus funciones, en formato físico o digital según proceda. |
-| Sustracción o extravío | Se comunica a las Fuerzas y Cuerpos de Seguridad. Para obtener un duplicado se presenta denuncia policial o administrativa. |
-| Competencia | Ministerio del Interior, a través de la Dirección General de la Policía (DGP). |
+| <mark>Titularidad</mark> | <mark>Toda persona de nacionalidad española tiene derecho a su expedición.</mark> |
+| <mark>Obligatoriedad</mark> | <mark>Desde la edad legal de 14 años para residentes en España y personas de dicha edad residentes en el extranjero que se trasladen a España por al menos 6 meses, conforme al art. 4.2 y art. 9 de la LO 4/2015.</mark> |
+| <mark>Naturaleza</mark> | <mark>Es personal e intransferible. El titular debe mantenerlo vigente, conservarlo y custodiarlo.</mark> |
+| <mark>Exhibición</mark> | <mark>A requerimiento de autoridad, agentes y funcionarios públicos en ejercicio de sus funciones, en formato físico o digital según proceda.</mark> |
+| <mark>Sustracción o extravío</mark> | <mark>Se comunica a las Fuerzas y Cuerpos de Seguridad. Para obtener un duplicado se presenta denuncia policial o administrativa.</mark> |
+| <mark>Competencia</mark> | <mark>Ministerio del Interior, a través de la Dirección General de la Policía (DGP).</mark> |
 
 ### 7.3. Expedición, renovación y vigencia (arts. 6–10)
 
-La primera expedición requiere presencia física, tasa salvo exención y acreditación de identidad y domicilio. La fotografía es de **32 × 26 mm** y se recogen huellas salvo para menores de **6 años** o imposibilidad física (art. 6 RD 255/2025).
+<mark>La primera expedición requiere presencia física, tasa salvo exención y acreditación de identidad y domicilio. La fotografía es de **32 × 26 mm** y se recogen huellas salvo para menores de **6 años** o imposibilidad física (art. 6 RD 255/2025).</mark>
 
 | Edad | Validez ordinaria de la tarjeta |
 | --- | --- |
-| Menos de 5 años | **2 años**. |
-| De 5 a menos de 30 | **5 años**. |
-| De 30 a menos de 70 | **10 años**. |
-| Desde 70 | **Más de 10 años**, con fecha de caducidad. |
+| <mark>Menos de 5 años</mark> | <mark>**2 años**.</mark> |
+| <mark>De 5 a menos de 30</mark> | <mark>**5 años**.</mark> |
+| <mark>De 30 a menos de 70</mark> | <mark>**10 años**.</mark> |
+| <mark>Desde 70</mark> | <mark>**Más de 10 años**, con fecha de caducidad.</mark> |
 
-El DNI puede expedirse por **1 año** en los supuestos excepcionales del art. 7.2. La renovación se puede pedir en los **180 días** anteriores al vencimiento. El duplicado conserva el vencimiento anterior, salvo expedición en los últimos **90 días**, cuando se aplica la vigencia de la renovación.
+El DNI puede expedirse por **1 año** en los supuestos excepcionales del art. 7.2. <mark>La renovación se puede pedir en los **180 días** anteriores al vencimiento. El duplicado conserva el vencimiento anterior, salvo expedición en los últimos **90 días**, cuando se aplica la vigencia de la renovación.</mark>
 
 ### 7.4. Características y certificados del DNIe (arts. 11–12)
 
-El chip del DNIe contiene los certificados y sus claves para **autenticación** y **firma**. El titular autoriza su uso según el mecanismo previsto. El certificado de componente permite autenticar la tarjeta.
+<mark>El chip del DNIe contiene los certificados y sus claves para **autenticación** y **firma**. El titular autoriza su uso según el mecanismo previsto. El certificado de componente permite autenticar la tarjeta.</mark>
 
 | Zona del DNIe 3.0 | Contenido y acceso según la Policía Nacional |
 | --- | --- |
@@ -329,27 +329,27 @@ La vigencia de los certificados electrónicos del DNI es de **2 años** (art. 11
 | Autorización | PIN y demás mecanismos de control de acceso exigidos. |
 | Servicio receptor | Validación de identidad, firma, certificado y cadena de confianza según corresponda. |
 
-Los puntos de actualización de documentación de la Policía permiten renovar certificados y cambiar el PIN, incluso mediante comprobación biométrica si se ha olvidado o bloqueado. El olvido del PIN no revoca por sí mismo los certificados.
+<mark>Los puntos de actualización de documentación de la Policía permiten renovar certificados y cambiar el PIN, incluso mediante comprobación biométrica si se ha olvidado o bloqueado. El olvido del PIN no revoca por sí mismo los certificados.</mark>
 
 ### 7.6. DNI digital y aplicación MiDNI (art. 13)
 
-La DGP gestiona la versión digital del DNI. Para activar MiDNI se requiere un **DNI físico vigente** y vincular el número de teléfono mediante registro previo y verificación de identidad. El alta se puede tramitar mediante el portal oficial cuando se reúnen sus requisitos, en un punto de actualización o en una unidad de documentación.
+<mark>La DGP gestiona la versión digital del DNI. Para activar MiDNI se requiere un **DNI físico vigente** y vincular el número de teléfono mediante registro previo y verificación de identidad.</mark> El alta se puede tramitar mediante el portal oficial cuando se reúnen sus requisitos, en un punto de actualización o en una unidad de documentación.
 
 | Aspecto | Régimen |
 | --- | --- |
-| Validez | La versión digital tiene los mismos plazos de validez que el DNI físico. |
-| Acreditación presencial | MiDNI muestra un código QR con los datos del perfil que elige la persona. Su verificación permite comprobar la autenticidad de los datos y la vigencia del documento. |
-| Eficacia jurídica | Misma eficacia que el DNI físico a efectos de identificación. Desde el **2 de abril de 2026**, las entidades públicas y privadas deben aceptarlo en los usos previstos, tras el plazo de adaptación de **12 meses** (art. 13 y disposición transitoria tercera). |
-| Uso telemático y firma | La funcionalidad de MiDNI descrita por la Policía es de acreditación presencial. La autenticación remota y la firma electrónica se realizan mediante el DNIe y otros sistemas habilitados. |
+| <mark>Validez</mark> | <mark>La versión digital tiene los mismos plazos de validez que el DNI físico.</mark> |
+| <mark>Acreditación presencial</mark> | <mark>MiDNI muestra un código QR con los datos del perfil que elige la persona. Su verificación permite comprobar la autenticidad de los datos y la vigencia del documento.</mark> |
+| <mark>Eficacia jurídica</mark> | <mark>Misma eficacia que el DNI físico a efectos de identificación. Desde el **2 de abril de 2026**, las entidades públicas y privadas deben aceptarlo en los usos previstos, tras el plazo de adaptación de **12 meses** (art. 13 y disposición transitoria tercera).</mark> |
+| <mark>Uso telemático y firma</mark> | <mark>La funcionalidad de MiDNI descrita por la Policía es de acreditación presencial. La autenticación remota y la firma electrónica se realizan mediante el DNIe y otros sistemas habilitados.</mark> |
 
 ## 8. La Agenda Digital para España
 
-La Decisión (UE) **2022/2481** establece la Década Digital para 2030. Las metas se agrupan en cuatro ámbitos:
+<mark>La Decisión (UE) **2022/2481** establece la Década Digital para 2030. Las metas se agrupan en cuatro ámbitos:</mark>
 
 | Ámbito | Metas de referencia |
 | --- | --- |
-| Competencias | Al menos **80 %** de la población de 16–74 años con competencias digitales básicas y al menos **20 millones** de especialistas TIC. |
-| Infraestructuras | Conectividad gigabit en ubicaciones fijas y cobertura al menos equivalente a 5G en zonas pobladas. |
+| <mark>Competencias</mark> | <mark>Al menos **80 %** de la población de 16–74 años con competencias digitales básicas y al menos **20 millones** de especialistas TIC.</mark> |
+| <mark>Infraestructuras</mark> | <mark>Conectividad gigabit en ubicaciones fijas y cobertura al menos equivalente a 5G en zonas pobladas.</mark> |
 | Empresas | Al menos **75 %** con nube, macrodatos o IA. Más del **90 %** de las pymes con intensidad digital básica. |
 | Servicios públicos | Acceso en línea a servicios esenciales, historiales médicos electrónicos e identificación electrónica segura reconocida en la UE. |
 

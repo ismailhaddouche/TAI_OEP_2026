@@ -4,7 +4,7 @@
 
 ## 1. Administración y software de base
 
-La <u>administración del sistema operativo</u> comprende instalación, configuración, gestión de usuarios, recursos y servicios, seguridad, actualización y recuperación. El mínimo privilegio limita las autorizaciones a las necesarias.
+<mark>La <u>administración del sistema operativo</u> comprende instalación, configuración, gestión de usuarios, recursos y servicios, seguridad, actualización y recuperación. El mínimo privilegio limita las autorizaciones a las necesarias.</mark>
 
 | Componente | Función |
 | --- | --- |
@@ -20,16 +20,16 @@ La <u>administración del sistema operativo</u> comprende instalación, configur
 
 ### 2.1. Arranque, instalación y despliegue
 
-Arranque habitual: UEFI → Windows Boot Manager → cargador de Windows → núcleo y controladores → servicios e inicio de sesión. Para arrancar Windows en modo UEFI (Unified Extensible Firmware Interface), el disco del sistema debe usar GPT (GUID Partition Table). BIOS y MBR (Master Boot Record) son tecnologías anteriores.
+<mark>Arranque habitual: UEFI → Windows Boot Manager → cargador de Windows → núcleo y controladores → servicios e inicio de sesión. Para arrancar Windows en modo UEFI (Unified Extensible Firmware Interface), el disco del sistema debe usar GPT (GUID Partition Table). BIOS y MBR (Master Boot Record) son tecnologías anteriores.</mark>
 
 | Tecnología | Función |
 | --- | --- |
-| BCD (Boot Configuration Data) | Configuración del arranque. |
+| <mark>BCD (Boot Configuration Data)</mark> | <mark>Configuración del arranque.</mark> |
 | Secure Boot | Verifica firmas y confianza de los componentes del arranque. |
 | TPM (Trusted Platform Module) | Protección de claves y mediciones de arranque. |
 | Windows PE (Preinstallation Environment) | Preparación e instalación de equipos. |
 | Windows RE (Recovery Environment) | Recuperación y reparación. |
-| WIM (Windows Imaging Format) | Imagen de Windows basada en archivos. |
+| <mark>WIM (Windows Imaging Format)</mark> | <mark>Imagen de Windows basada en archivos.</mark> |
 | Windows ADK (Assessment and Deployment Kit) | Herramientas de evaluación y despliegue. |
 | Sysprep | Generaliza una instalación antes de capturarla. |
 | DISM (Deployment Image Servicing and Management) | Mantenimiento de imágenes y almacén de componentes. |
@@ -42,17 +42,17 @@ MMC (Microsoft Management Console) aloja complementos administrativos.
 | --- | --- |
 | `compmgmt.msc` | Administración de equipos. |
 | `devmgmt.msc` | Administrador de dispositivos. |
-| `diskmgmt.msc` | Discos y particiones. |
+| <mark>`diskmgmt.msc`</mark> | <mark>Discos y particiones.</mark> |
 | `services.msc` | Servicios. |
-| `eventvwr.msc` | Visor de eventos. |
+| <mark>`eventvwr.msc`</mark> | <mark>Visor de eventos.</mark> |
 | `taskschd.msc` | Programador de tareas. |
-| `perfmon.msc` | Monitor de rendimiento y contadores. |
+| <mark>`perfmon.msc`</mark> | <mark>Monitor de rendimiento y contadores.</mark> |
 | `resmon.exe` | Monitor de recursos. |
 | `msconfig.exe` | Configuración de arranque. |
 | `regedit.exe` | Editor del Registro. |
 | `gpedit.msc` | Directivas locales, según edición. |
 | `msinfo32.exe` | Información de hardware y software. |
-| Administrador de tareas | Procesos, rendimiento e inicio. |
+| <mark>Administrador de tareas</mark> | <mark>Procesos, rendimiento e inicio.</mark> |
 | Windows Admin Center | Administración web. |
 | Server Manager | Roles y características de Windows Server. |
 
@@ -60,28 +60,28 @@ MMC (Microsoft Management Console) aloja complementos administrativos.
 
 | Concepto | Función |
 | --- | --- |
-| AD DS (Active Directory Domain Services) | Identidad y recursos de dominio. |
-| Microsoft Entra ID | Identidades en la nube. |
-| SID (Security Identifier) | Identificador de cuentas y grupos. |
-| UAC (User Account Control) | Control de elevación de privilegios. |
-| GPO (Group Policy Object) | Directivas de usuario y equipo. |
-| Windows LAPS (Local Administrator Password Solution) | Gestión y rotación de contraseñas de administrador local. |
-| DACL (Discretionary Access Control List) | Permite o deniega acceso. |
-| SACL (System Access Control List) | Entre otros usos, auditoría de acceso. |
+| <mark>AD DS (Active Directory Domain Services)</mark> | <mark>Identidad y recursos de dominio.</mark> |
+| <mark>Microsoft Entra ID</mark> | <mark>Identidades en la nube.</mark> |
+| <mark>SID (Security Identifier)</mark> | <mark>Identificador de cuentas y grupos.</mark> |
+| <mark>UAC (User Account Control)</mark> | <mark>Control de elevación de privilegios.</mark> |
+| <mark>GPO (Group Policy Object)</mark> | <mark>Directivas de usuario y equipo.</mark> |
+| <mark>Windows LAPS (Local Administrator Password Solution)</mark> | <mark>Gestión y rotación de contraseñas de administrador local.</mark> |
+| <mark>DACL (Discretionary Access Control List)</mark> | <mark>Permite o deniega acceso.</mark> |
+| <mark>SACL (System Access Control List)</mark> | <mark>Entre otros usos, auditoría de acceso.</mark> |
 
-Para diagnosticar una diferencia entre la configuración prevista y la efectiva, se consultan las directivas aplicadas al equipo con las herramientas del apartado 2.4. El [procesamiento de directivas del dominio](tema-04.md#322-grupos-y-políticas) determina cómo se resuelven los conflictos.
+<mark>Para diagnosticar una diferencia entre la configuración prevista y la efectiva, se consultan las directivas aplicadas al equipo con las herramientas del apartado 2.4. El [procesamiento de directivas del dominio](tema-04.md#322-grupos-y-políticas) determina cómo se resuelven los conflictos.</mark>
 
-NTFS admite listas de control de acceso (ACL), cuotas, compresión y EFS (Encrypting File System), cifrado de archivos. FAT32 y exFAT no tienen ACL de NTFS. BitLocker cifra volúmenes. Microsoft Defender Antivirus protege frente a malware y Firewall de Windows filtra tráfico. Por SMB se aplican los permisos del recurso compartido y de NTFS.
+NTFS admite listas de control de acceso (ACL), cuotas, compresión y EFS (Encrypting File System), cifrado de archivos. FAT32 y exFAT no tienen ACL de NTFS. BitLocker cifra volúmenes. Microsoft Defender Antivirus protege frente a malware y Firewall de Windows filtra tráfico. <mark>Por SMB se aplican los permisos del recurso compartido y de NTFS.</mark>
 
 El <u>Registro</u> almacena la configuración en claves y valores.
 
 | Rama | Contenido |
 | --- | --- |
-| `HKEY_LOCAL_MACHINE` (HKLM) | Configuración del equipo. |
-| `HKEY_CURRENT_USER` (HKCU) | Usuario actual. |
-| `HKEY_USERS` (HKU) | Perfiles cargados. |
-| `HKEY_CLASSES_ROOT` (HKCR) | Asociaciones de archivos y clases COM. |
-| `HKEY_CURRENT_CONFIG` (HKCC) | Perfil de hardware actual. |
+| <mark>`HKEY_LOCAL_MACHINE` (HKLM)</mark> | <mark>Configuración del equipo.</mark> |
+| <mark>`HKEY_CURRENT_USER` (HKCU)</mark> | <mark>Usuario actual.</mark> |
+| <mark>`HKEY_USERS` (HKU)</mark> | <mark>Perfiles cargados.</mark> |
+| <mark>`HKEY_CLASSES_ROOT` (HKCR)</mark> | <mark>Asociaciones de archivos y clases COM.</mark> |
+| <mark>`HKEY_CURRENT_CONFIG` (HKCC)</mark> | <mark>Perfil de hardware actual.</mark> |
 
 | Ruta | Contenido |
 | --- | --- |
@@ -93,21 +93,21 @@ El <u>Registro</u> almacena la configuración en claves y valores.
 
 ### 2.4. CMD y PowerShell
 
-CMD interpreta órdenes y scripts `.bat`. PowerShell trabaja con objetos, cmdlets verbo-sustantivo y canalizaciones; utiliza scripts `.ps1` y variables con `$`.
+<mark>CMD interpreta órdenes y scripts `.bat`. PowerShell trabaja con objetos, cmdlets verbo-sustantivo y canalizaciones; utiliza scripts `.ps1` y variables con `$`.</mark>
 
-- Windows PowerShell 5.1: .NET Framework, Windows, `powershell.exe`, PowerShell ISE.
-- PowerShell 7: .NET, multiplataforma, `pwsh`.
+- <mark>Windows PowerShell 5.1: .NET Framework, Windows, `powershell.exe`, PowerShell ISE.</mark>
+- <mark>PowerShell 7: .NET, multiplataforma, `pwsh`.</mark>
 
 | CMD | Función |
 | --- | --- |
-| `dir`, `cd`, `copy`, `type` | Listar, cambiar de directorio, copiar y mostrar texto. |
-| `whoami /all` | Identidad, grupos y privilegios. |
-| `net user`, `net localgroup` | Usuarios y grupos locales. |
-| `gpresult /r` | Resumen de directivas aplicadas. |
-| `gpupdate /force` | Reaplica todas las directivas. |
-| `icacls` | Consulta y modificación de DACL NTFS. |
-| `ipconfig /all` | Configuración de red. |
-| `tasklist`, `taskkill` | Listar y finalizar procesos. |
+| <mark>`dir`, `cd`, `copy`, `type`</mark> | <mark>Listar, cambiar de directorio, copiar y mostrar texto.</mark> |
+| <mark>`whoami /all`</mark> | <mark>Identidad, grupos y privilegios.</mark> |
+| <mark>`net user`, `net localgroup`</mark> | <mark>Usuarios y grupos locales.</mark> |
+| <mark>`gpresult /r`</mark> | <mark>Resumen de directivas aplicadas.</mark> |
+| <mark>`gpupdate /force`</mark> | <mark>Reaplica todas las directivas.</mark> |
+| <mark>`icacls`</mark> | <mark>Consulta y modificación de DACL NTFS.</mark> |
+| <mark>`ipconfig /all`</mark> | <mark>Configuración de red.</mark> |
+| <mark>`tasklist`, `taskkill`</mark> | <mark>Listar y finalizar procesos.</mark> |
 
 | PowerShell | Función |
 | --- | --- |
@@ -137,17 +137,17 @@ PowerShell Remoting utiliza WinRM (WS-Management) o SSH según configuración. S
 
 | Elemento | Función |
 | --- | --- |
-| MSI | Paquete Windows Installer (`msiexec`). |
+| <mark>MSI</mark> | <mark>Paquete Windows Installer (`msiexec`).</mark> |
 | MSIX | Empaquetado de aplicaciones. |
-| EXE | Ejecutable, puede ser instalador. |
-| `winget` | Cliente de Windows Package Manager. |
-| `pnputil` | Gestiona paquetes de controladores Plug and Play. |
+| <mark>EXE</mark> | <mark>Ejecutable, puede ser instalador.</mark> |
+| <mark>`winget`</mark> | <mark>Cliente de Windows Package Manager.</mark> |
+| <mark>`pnputil`</mark> | <mark>Gestiona paquetes de controladores Plug and Play.</mark> |
 
 ## 3. Administración de Linux
 
 ### 3.1. Arranque y directorios
 
-Arranque típico: firmware → GRUB u otro cargador → núcleo e initramfs → sistema raíz → systemd (PID 1) → servicios y sesión. Initramfs permite localizar y montar el sistema raíz; systemd, SysV init y OpenRC son sistemas de inicio.
+<mark>Arranque típico: firmware → GRUB u otro cargador → núcleo e initramfs → sistema raíz → systemd (PID 1) → servicios y sesión. Initramfs permite localizar y montar el sistema raíz; systemd, SysV init y OpenRC son sistemas de inicio.</mark>
 
 El Filesystem Hierarchy Standard (FHS) describe la organización de directorios.
 
@@ -169,7 +169,7 @@ El Filesystem Hierarchy Standard (FHS) describe la organización de directorios.
 
 ### 3.2. Usuarios y permisos
 
-UID (User Identifier) y GID (Group Identifier) identifican usuarios y grupos. Root tiene UID 0. `sudo` ejecuta operaciones autorizadas con otra identidad.
+<mark>UID (User Identifier) y GID (Group Identifier) identifican usuarios y grupos. Root tiene UID 0. `sudo` ejecuta operaciones autorizadas con otra identidad.</mark>
 
 | Archivo | Contenido |
 | --- | --- |
@@ -182,22 +182,22 @@ Permisos del propietario, grupo y otros: lectura (r = 4), escritura (w = 2), eje
 
 | Concepto | Función |
 | --- | --- |
-| Setuid / setgid | Modifican identidad efectiva en ejecutables; setgid en directorios favorece herencia de grupo. |
-| Sticky bit | Restringe borrado o renombrado de entradas en directorios compartidos. |
-| Umask | Elimina bits de los permisos solicitados. |
-| ACL | Permisos adicionales. |
-| SELinux | Control obligatorio mediante etiquetas y políticas; habitual en RHEL. |
-| AppArmor | Control obligatorio mediante perfiles. |
-| PAM (Pluggable Authentication Modules) | Módulos de autenticación y otros controles de sesión. |
+| <mark>Setuid / setgid</mark> | <mark>Modifican identidad efectiva en ejecutables; setgid en directorios favorece herencia de grupo.</mark> |
+| <mark>Sticky bit</mark> | <mark>Restringe borrado o renombrado de entradas en directorios compartidos.</mark> |
+| <mark>Umask</mark> | <mark>Elimina bits de los permisos solicitados.</mark> |
+| <mark>ACL</mark> | <mark>Permisos adicionales.</mark> |
+| <mark>SELinux</mark> | <mark>Control obligatorio mediante etiquetas y políticas; habitual en RHEL.</mark> |
+| <mark>AppArmor</mark> | <mark>Control obligatorio mediante perfiles.</mark> |
+| <mark>PAM (Pluggable Authentication Modules)</mark> | <mark>Módulos de autenticación y otros controles de sesión.</mark> |
 
 | Comando | Función |
 | --- | --- |
-| `id`, `groups` | Identidad y grupos. |
-| `getent passwd` | Consulta de cuentas según fuentes NSS. |
-| `useradd`, `usermod`, `userdel` | Crear, modificar, eliminar usuarios. |
-| `passwd`, `chage` | Contraseña y caducidad. |
-| `ls -l`, `chmod`, `chown`, `chgrp` | Consultar permisos; modificar permisos, propietario y grupo. |
-| `getfacl`, `setfacl` | Consultar y modificar ACL. |
+| <mark>`id`, `groups`</mark> | <mark>Identidad y grupos.</mark> |
+| <mark>`getent passwd`</mark> | <mark>Consulta de cuentas según fuentes NSS.</mark> |
+| <mark>`useradd`, `usermod`, `userdel`</mark> | <mark>Crear, modificar, eliminar usuarios.</mark> |
+| <mark>`passwd`, `chage`</mark> | <mark>Contraseña y caducidad.</mark> |
+| <mark>`ls -l`, `chmod`, `chown`, `chgrp`</mark> | <mark>Consultar permisos; modificar permisos, propietario y grupo.</mark> |
+| <mark>`getfacl`, `setfacl`</mark> | <mark>Consultar y modificar ACL.</mark> |
 
 ### 3.3. Procesos, servicios y registros
 
@@ -207,7 +207,7 @@ Permisos del propietario, grupo y otros: lectura (r = 4), escritura (w = 2), eje
 | `free -h`, `uptime` | Memoria; tiempo de actividad y carga. |
 | `iotop` | E/S por procesos o hilos. |
 | `kill`, `nice`, `renice` | Señales y prioridad de planificación. |
-| `dmesg` | Mensajes del núcleo. |
+| <mark>`dmesg`</mark> | <mark>Mensajes del núcleo.</mark> |
 | `lsmod`, `modprobe` | Listar módulos; cargar considerando dependencias. |
 | `uname -r` | Versión del núcleo en ejecución. |
 | `lsof`, `ldd` | Archivos abiertos; dependencias dinámicas de ejecutables confiables. |
@@ -217,19 +217,19 @@ Permisos del propietario, grupo y otros: lectura (r = 4), escritura (w = 2), eje
 | `who -r`, `runlevel` | Nivel de ejecución en sistemas compatibles con SysV. |
 | `ulimit` | Límites del shell. |
 
-SIGTERM solicita terminación ordenada; SIGKILL fuerza terminación. Un zombi ha terminado y su padre no ha recogido su estado. Cgroups contabiliza y limita recursos de grupos de procesos.
+<mark>SIGTERM solicita terminación ordenada; SIGKILL fuerza terminación. Un zombi ha terminado y su padre no ha recogido su estado. Cgroups contabiliza y limita recursos de grupos de procesos.</mark>
 
 | Systemd | Función |
 | --- | --- |
 | `systemctl status` | Consultar estado. |
 | `systemctl start`, `stop`, `restart` | Iniciar, detener y reiniciar. |
 | `systemctl enable`, `disable` | Habilitar y deshabilitar inicio futuro. |
-| `systemctl enable --now` | Habilita e inicia la unidad |
+| <mark>`systemctl enable --now`</mark> | <mark>Habilita e inicia la unidad</mark> |
 | `systemctl is-active` | Consultar actividad. |
 | `systemctl is-enabled` | Consultar habilitación. |
-| `systemctl --failed` | Unidades fallidas. |
+| <mark>`systemctl --failed`</mark> | <mark>Unidades fallidas.</mark> |
 | `systemctl daemon-reload` | Releer definiciones de unidades, no reiniciar servicios. |
-| `journalctl -b` | Registros del arranque actual. |
+| <mark>`journalctl -b`</mark> | <mark>Registros del arranque actual.</mark> |
 | `journalctl -u` | Registros de una unidad. |
 
 Cron y systemd timers programan tareas; `logrotate` rota, comprime y conserva registros. Linux Audit registra eventos según reglas: `auditd` los almacena habitualmente en `/var/log/audit/audit.log`; `/etc/audit/rules.d/` contiene reglas persistentes; `augenrules --load` las carga y `ausearch -k` busca por clave. `/var/log/auth.log` puede registrar autenticaciones en Debian.
@@ -238,17 +238,17 @@ Cron y systemd timers programan tareas; `logrotate` rota, comprime y conserva re
 
 | Elemento | Función |
 | --- | --- |
-| `lsblk -f` | Dispositivos de bloques y sistemas de archivos. |
-| `df -h`, `df -i` | Espacio e inodos de sistemas montados. |
+| <mark>`lsblk -f`</mark> | <mark>Dispositivos de bloques y sistemas de archivos.</mark> |
+| <mark>`df -h`, `df -i`</mark> | <mark>Espacio e inodos de sistemas montados.</mark> |
 | `du -sh` | Espacio ocupado por un directorio. |
 | `fdisk -l` | Tablas de particiones. |
 | `findmnt`, `mount`, `umount` | Consultar, montar y desmontar. |
 | `blkid` | Tipo e identificadores de sistemas de archivos. |
-| `/etc/fstab` | Montajes persistentes. |
+| <mark>`/etc/fstab`</mark> | <mark>Montajes persistentes.</mark> |
 | `/etc/mtab` | Información de montajes activos. |
 | `dd` | Copia por bloques; `bs`: tamaño; `count`: número de bloques. |
 
-LVM (Logical Volume Manager) separa el almacenamiento físico de los volúmenes utilizados por el sistema operativo. Los volúmenes físicos (PV, Physical Volume) aportan espacio a un grupo de volúmenes (VG, Volume Group). De este espacio se crean volúmenes lógicos (LV, Logical Volume), sobre los que se pueden crear sistemas de archivos. Esta organización facilita ampliar o reorganizar el almacenamiento.
+<mark>LVM (Logical Volume Manager) separa el almacenamiento físico de los volúmenes utilizados por el sistema operativo.</mark> Los volúmenes físicos (PV, Physical Volume) aportan espacio a un grupo de volúmenes (VG, Volume Group). De este espacio se crean volúmenes lógicos (LV, Logical Volume), sobre los que se pueden crear sistemas de archivos. Esta organización facilita ampliar o reorganizar el almacenamiento.
 
 | Comando | Función |
 | --- | --- |
@@ -261,7 +261,7 @@ LVM (Logical Volume Manager) separa el almacenamiento físico de los volúmenes 
 | `vgextend`, `vgreduce` | Añadir o retirar PV de un VG. |
 | `lvextend` | Ampliar LV; `-r` también ajusta el sistema de archivos compatible. |
 | `resize2fs` | Cambiar el tamaño de ext2/ext3/ext4. Para reducirlo hay que desmontar el sistema de archivos. |
-| `xfs_growfs` | Ampliar XFS montado. |
+| <mark>`xfs_growfs`</mark> | <mark>Ampliar XFS montado.</mark> |
 
 Ampliar LV y sistema de archivos son operaciones distintas. `mkfs` crea un sistema de archivos; no lo amplía. RAID, LVM y sistemas de archivos son capas diferentes.
 
@@ -269,22 +269,22 @@ Ampliar LV y sistema de archivos son operaciones distintas. `mkfs` crea un siste
 
 | Familia | Formato | Gestor |
 | --- | --- | --- |
-| Debian, Ubuntu | DEB | APT / dpkg |
-| Fedora, RHEL 9 | RPM | DNF / rpm |
-| openSUSE | RPM | Zypper |
-| Arch Linux | Tar comprimido | Pacman |
+| <mark>Debian, Ubuntu</mark> | <mark>DEB</mark> | <mark>APT / dpkg</mark> |
+| <mark>Fedora, RHEL 9</mark> | <mark>RPM</mark> | <mark>DNF / rpm</mark> |
+| <mark>openSUSE</mark> | <mark>RPM</mark> | <mark>Zypper</mark> |
+| <mark>Arch Linux</mark> | <mark>Tar comprimido</mark> | <mark>Pacman</mark> |
 
-APT y DNF resuelven dependencias; dpkg y rpm gestionan paquetes individuales. YUM es el gestor histórico de Red Hat. Aptitude y Synaptic son interfaces de APT.
+<mark>APT y DNF resuelven dependencias; dpkg y rpm gestionan paquetes individuales. YUM es el gestor histórico de Red Hat. Aptitude y Synaptic son interfaces de APT.</mark>
 
 | Comando | Función |
 | --- | --- |
-| `apt update` | Actualiza índices, no instala actualizaciones. |
+| <mark>`apt update`</mark> | <mark>Actualiza índices, no instala actualizaciones.</mark> |
 | `apt upgrade`, `dnf upgrade` | Actualiza paquetes. |
 | `apt full-upgrade` | Actualiza pudiendo eliminar paquetes. |
 | `apt list --upgradable` | Lista actualizaciones disponibles. |
 | `apt install`, `dnf install` | Instala. |
 | `apt remove` | Elimina paquete; normalmente conserva configuración. |
-| `apt purge` | Elimina paquete y su configuración gestionada. |
+| <mark>`apt purge`</mark> | <mark>Elimina paquete y su configuración gestionada.</mark> |
 | `apt search`, `apt show` | Busca y muestra información. |
 | `dnf search`, `dnf info` | Busca y muestra información en DNF. |
 | `dnf remove` | Elimina paquetes. |
@@ -296,11 +296,11 @@ APT y DNF resuelven dependencias; dpkg y rpm gestionan paquetes individuales. YU
 | `rpm -q` | Consulta paquete instalado. |
 | `alien` | Convierte formatos; no garantiza compatibilidad. |
 
-Repositorios APT: `/etc/apt/sources.list` y `/etc/apt/sources.list.d/`; índices en `/var/lib/apt/lists/` y caché en `/var/cache/apt/archives/`; repositorios RPM: `/etc/yum.repos.d/`. Popularity-contest (paquete `popularity-contest`) recoge estadísticas de uso de paquetes Debian; el envío es voluntario. Snap, Flatpak y AppImage son formatos o mecanismos de distribución de aplicaciones.
+Repositorios APT: `/etc/apt/sources.list` y `/etc/apt/sources.list.d/`; índices en `/var/lib/apt/lists/` y caché en `/var/cache/apt/archives/`; repositorios RPM: `/etc/yum.repos.d/`. <mark>Popularity-contest (paquete `popularity-contest`) recoge estadísticas de uso de paquetes Debian; el envío es voluntario.</mark> Snap, Flatpak y AppImage son formatos o mecanismos de distribución de aplicaciones.
 
 ### 3.6. Red y servicios
 
-SSH (Secure Shell), normalmente TCP 22, permite administración cifrada. La clave de host identifica al servidor; la cuenta se autentica por separado.
+<mark>SSH (Secure Shell), normalmente TCP 22, permite administración cifrada. La clave de host identifica al servidor; la cuenta se autentica por separado.</mark>
 
 | Archivo | Función |
 | --- | --- |
@@ -317,7 +317,7 @@ SSH (Secure Shell), normalmente TCP 22, permite administración cifrada. La clav
 | `ssh-agent`, `ssh-add` | Gestionar claves mediante agente. |
 | `ssh-keyscan` | Recoge claves públicas de host; no verifica autenticidad. |
 | `sshd -t` | Valida configuración del servidor. |
-| `ip addr`, `ip route`, `ss -tuln` | Direcciones, rutas y sockets en escucha. |
+| <mark>`ip addr`, `ip route`, `ss -tuln`</mark> | <mark>Direcciones, rutas y sockets en escucha.</mark> |
 | `nmcli` | Administración de NetworkManager. |
 | `a2ensite`, `a2dissite` | Habilitar y deshabilitar sitios Apache (Debian). |
 | `a2enmod`, `a2dismod` | Habilitar y deshabilitar módulos Apache. |
@@ -339,13 +339,13 @@ Apache: `/etc/apache2/apache2.conf` (Debian) o `/etc/httpd/conf/httpd.conf` (RHE
 | App Store / TestFlight | Distribución ordinaria / pruebas beta. |
 | MDM (Mobile Device Management) | Gestión de dispositivos, perfiles y aplicaciones. |
 | Apple Business Manager | Asignación de dispositivos y aplicaciones. |
-| APNs (Apple Push Notification service) | Avisa al dispositivo para contactar con MDM. |
+| <mark>APNs (Apple Push Notification service)</mark> | <mark>Avisa al dispositivo para contactar con MDM.</mark> |
 | User Enrollment | Inscripción orientada a dispositivos personales. |
 | Device Enrollment | Inscripción del dispositivo. |
 | Automated Device Enrollment | Inscripción automática de dispositivos corporativos. |
-| DFU (Device Firmware Update) | Modo de restauración de bajo nivel. |
+| <mark>DFU (Device Firmware Update)</mark> | <mark>Modo de restauración de bajo nivel.</mark> |
 
-Finder (macOS), Apple Devices (Windows) e iTunes en entornos antiguos permiten actualizar, respaldar y restaurar. El modo de recuperación permite intentar actualizar conservando datos o restaurar, con posible borrado. El acceso a root no es ordinario.
+<mark>Finder (macOS), Apple Devices (Windows) e iTunes en entornos antiguos permiten actualizar, respaldar y restaurar. El modo de recuperación permite intentar actualizar conservando datos o restaurar, con posible borrado. El acceso a root no es ordinario.</mark>
 
 ### 4.2. Android
 
@@ -363,7 +363,7 @@ Finder (macOS), Apple Devices (Windows) e iTunes en entornos antiguos permiten a
 | Project Mainline | Actualiza módulos sin actualizar todo el sistema. |
 | FRP (Factory Reset Protection) | Puede exigir cuenta anterior tras restablecer. |
 
-ADB (Android Debug Bridge): cliente, servidor y daemon `adbd` en el dispositivo. Fastboot comunica con modos de arranque compatibles.
+<mark>ADB (Android Debug Bridge): cliente, servidor y daemon `adbd` en el dispositivo. Fastboot comunica con modos de arranque compatibles.</mark>
 
 | Comando | Función |
 | --- | --- |
@@ -375,7 +375,7 @@ ADB (Android Debug Bridge): cliente, servidor y daemon `adbd` en el dispositivo.
 | `adb shell pm list packages` | Lista paquetes accesibles. |
 | `adb install` | Instala APK autorizado. |
 
-Android Enterprise utiliza EMM (Enterprise Mobility Management): perfil de trabajo, dispositivo totalmente gestionado o dedicado. Managed Google Play distribuye aplicaciones gestionadas; Zero-touch enrollment automatiza inscripción. Google Play Protect analiza aplicaciones cuando está disponible.
+<mark>Android Enterprise utiliza EMM (Enterprise Mobility Management): perfil de trabajo, dispositivo totalmente gestionado o dedicado. Managed Google Play distribuye aplicaciones gestionadas; Zero-touch enrollment automatiza inscripción. Google Play Protect analiza aplicaciones cuando está disponible.</mark>
 
 ## 5. Actualización, mantenimiento y automatización
 
@@ -392,13 +392,13 @@ Android Enterprise utiliza EMM (Enterprise Mobility Management): perfil de traba
 | EOL (End of Life) | Fin de vida. |
 | OTA (Over-the-Air) | Actualización inalámbrica. |
 
-El inventario indica qué equipos y versiones están afectados. Antes de desplegar una actualización se comprueba su compatibilidad y se prepara la copia o reversión que corresponda. Se prueba en un grupo piloto, se extiende el despliegue y se verifica que tanto la actualización como los servicios funcionan. Que el instalador termine no demuestra que las aplicaciones sigan operativas.
+<mark>El inventario indica qué equipos y versiones están afectados. Antes de desplegar una actualización se comprueba su compatibilidad y se prepara la copia o reversión que corresponda. Se prueba en un grupo piloto, se extiende el despliegue y se verifica que tanto la actualización como los servicios funcionan.</mark> Que el instalador termine no demuestra que las aplicaciones sigan operativas.
 
 | Tecnología | Función |
 | --- | --- |
 | Windows Update | Actualizaciones acumulativas y de características. |
 | WSUS (Windows Server Update Services) | Aprobación y distribución centralizada; tecnología tradicional en desuso para nuevo desarrollo. |
-| Microsoft Intune | Gestión de dispositivos y actualizaciones en la nube. |
+| <mark>Microsoft Intune</mark> | <mark>Gestión de dispositivos y actualizaciones en la nube.</mark> |
 | Windows Update for Business | Políticas de actualización. |
 | Configuration Manager | Gestión centralizada de aplicaciones y actualizaciones. |
 | APT / DNF | Actualizaciones Linux. |
@@ -413,11 +413,11 @@ El inventario indica qué equipos y versiones están afectados. Antes de despleg
 | Adaptativo | Ajustar ante cambios del entorno. |
 | Perfectivo | Mejorar rendimiento y operatividad. |
 
-SMART aporta indicadores para el mantenimiento predictivo de las unidades. En Linux, `fstrim` comunica los bloques libres de un sistema de archivos montado a un dispositivo que admite descarte. La [gestión interna de las unidades SSD](../bloque-02-tecnologia-basica/tema-02.md#63-unidades-de-estado-sólido-ssd) explica esta operación.
+<mark>SMART aporta indicadores para el mantenimiento predictivo de las unidades. En Linux, `fstrim` comunica los bloques libres de un sistema de archivos montado a un dispositivo que admite descarte. La [gestión interna de las unidades SSD](../bloque-02-tecnologia-basica/tema-02.md#63-unidades-de-estado-sólido-ssd) explica esta operación.</mark>
 
 ### 5.2. Automatización de sistemas
 
-IaC (Infrastructure as Code) describe infraestructura mediante archivos versionables. CCA (Continuous Configuration Automation) automatiza configuraciones. DevOps integra desarrollo y operaciones.
+<mark>IaC (Infrastructure as Code) describe infraestructura mediante archivos versionables. CCA (Continuous Configuration Automation) automatiza configuraciones. DevOps integra desarrollo y operaciones.</mark>
 
 | Concepto | Significado |
 | --- | --- |
@@ -434,7 +434,7 @@ IaC (Infrastructure as Code) describe infraestructura mediante archivos versiona
 | Terraform | Aprovisionamiento declarativo de infraestructura. |
 | StackStorm | Automatización orientada a eventos. |
 
-Vagrant crea entornos reproducibles descritos en un `Vagrantfile`. `vagrant up` prepara e inicia el entorno a través de un proveedor como VirtualBox, que aporta la virtualización. Terraform aprovisiona infraestructura; Ansible puede configurar el sistema invitado. Vagrant no es un hipervisor.
+<mark>Vagrant crea entornos reproducibles descritos en un `Vagrantfile`. `vagrant up` prepara e inicia el entorno a través de un proveedor como VirtualBox, que aporta la virtualización. Terraform aprovisiona infraestructura; Ansible puede configurar el sistema invitado. Vagrant no es un hipervisor.</mark>
 
 Ansible: SSH para Linux y WinRM o PSRP para Windows. `ansible.builtin.ping` comprueba conectividad y disponibilidad de Python en nodos Linux; no usa ICMP. `ansible-playbook --check` simula cambios compatibles; `--syntax-check` valida sintaxis. Inventario habitual: `/etc/ansible/hosts`. `ansible.cfg` configura opciones y `group_vars/` contiene variables de grupo. Estados habituales: `present`, `absent` y `latest`.
 
@@ -502,21 +502,21 @@ flowchart TD
 
 | Herramienta | Función |
 | --- | --- |
-| SFC (`sfc /scannow`) | Comprueba y repara archivos protegidos del sistema. |
+| <mark>SFC (`sfc /scannow`)</mark> | <mark>Comprueba y repara archivos protegidos del sistema.</mark> |
 | `DISM /Online /Cleanup-Image /CheckHealth` | Consulta si hay corrupción registrada. |
-| `DISM /Online /Cleanup-Image /ScanHealth` | Examina almacén de componentes. |
-| `DISM /Online /Cleanup-Image /RestoreHealth` | Repara almacén de componentes. |
+| <mark>`DISM /Online /Cleanup-Image /ScanHealth`</mark> | <mark>Examina almacén de componentes.</mark> |
+| <mark>`DISM /Online /Cleanup-Image /RestoreHealth`</mark> | <mark>Repara almacén de componentes.</mark> |
 | `chkdsk /scan` | Comprobación en línea de NTFS compatible. |
-| `chkdsk /f` | Corrige errores lógicos del volumen. |
+| <mark>`chkdsk /f`</mark> | <mark>Corrige errores lógicos del volumen.</mark> |
 | `chkdsk /r` | Localiza sectores defectuosos y recupera información legible. |
 | `bcdedit` | Consulta y modifica BCD. |
-| `bcdboot` (BCDBoot) | Crea o reconstruye archivos de arranque. |
+| <mark>`bcdboot` (BCDBoot)</mark> | <mark>Crea o reconstruye archivos de arranque.</mark> |
 | Modo seguro | Controladores y servicios mínimos. |
 | Arranque limpio | Aísla conflictos de software. |
-| Restaurar sistema | Revierte archivos y configuración del sistema mediante puntos de restauración, no documentos personales. |
+| <mark>Restaurar sistema</mark> | <mark>Revierte archivos y configuración del sistema mediante puntos de restauración, no documentos personales.</mark> |
 | Restablecer el PC | Reinstala Windows; opción de conservar archivos personales o eliminarlos. |
 
-Si el almacén de componentes está dañado: DISM antes de SFC. CHKDSK no repara físicamente el disco. Windows RE proporciona herramientas de recuperación.
+<mark>Si el almacén de componentes está dañado: DISM antes de SFC. CHKDSK no repara físicamente el disco. Windows RE proporciona herramientas de recuperación.</mark>
 
 ### 6.2. Linux y móviles
 
@@ -529,11 +529,11 @@ Si el almacén de componentes está dañado: DISM antes de SFC. CHKDSK no repara
 | GRUB / rescue / emergency | Opciones de recuperación de arranque. |
 | `systemctl status` y `journalctl -u` | Diagnóstico de servicios. |
 
-Las herramientas de reparación pueden exigir desmontar el volumen. En iOS, recuperación o DFU; en Android, modo seguro (desactiva aplicaciones de terceros en muchos equipos), recovery o restablecimiento de fábrica. Este último elimina datos del usuario.
+<mark>Las herramientas de reparación pueden exigir desmontar el volumen. En iOS, recuperación o DFU; en Android, modo seguro (desactiva aplicaciones de terceros en muchos equipos), recovery o restablecimiento de fábrica. Este último elimina datos del usuario.</mark>
 
 ### 6.3. Copias y continuidad
 
-Copia de seguridad: versión independiente recuperable. Instantánea: estado en un instante, puede depender del almacenamiento original. Sincronización: propaga cambios, incluidos borrados.
+<mark>Copia de seguridad: versión independiente recuperable. Instantánea: estado en un instante, puede depender del almacenamiento original. Sincronización: propaga cambios, incluidos borrados.</mark>
 
 RPO (Recovery Point Objective): pérdida máxima admisible de datos expresada en tiempo. RTO (Recovery Time Objective): tiempo objetivo de recuperación.
 

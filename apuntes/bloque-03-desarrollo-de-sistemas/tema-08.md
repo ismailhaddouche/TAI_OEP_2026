@@ -6,11 +6,11 @@
 
 ### 1.1. Conceptos fundamentales
 
-La <u>accesibilidad universal</u> es la condición que permite comprender y utilizar entornos, procesos, bienes, productos, servicios y dispositivos de forma segura, cómoda y autónoma. Comprende la accesibilidad cognitiva (art. 2.k del Real Decreto Legislativo 1/2013).
+<mark>La <u>accesibilidad universal</u> es la condición que permite comprender y utilizar entornos, procesos, bienes, productos, servicios y dispositivos de forma segura, cómoda y autónoma. Comprende la accesibilidad cognitiva (art. 2.k del Real Decreto Legislativo 1/2013).</mark>
 
-El <u>diseño universal o diseño para todas las personas</u> concibe productos, entornos, programas y servicios utilizables por todas las personas en la mayor medida posible desde su origen, sin adaptaciones especializadas. No excluye productos de apoyo cuando sean necesarios (art. 2.l).
+<mark>El <u>diseño universal o diseño para todas las personas</u> concibe productos, entornos, programas y servicios utilizables por todas las personas en la mayor medida posible desde su origen, sin adaptaciones especializadas. No excluye productos de apoyo cuando sean necesarios (art. 2.l).</mark>
 
-La <u>usabilidad</u> mide la eficacia, eficiencia y satisfacción de usuarios concretos al alcanzar objetivos en un contexto de uso determinado (ISO 9241-11:2018).
+<mark>La <u>usabilidad</u> mide la eficacia, eficiencia y satisfacción de usuarios concretos al alcanzar objetivos en un contexto de uso determinado (ISO 9241-11:2018).</mark>
 
 ISO/IEC 25010:2023 describe la calidad del producto software. Dentro de ese modelo, la <u>capacidad de interacción</u> abarca propiedades como la facilidad de aprendizaje y la protección frente a errores de usuario.
 
@@ -35,9 +35,9 @@ Un formulario operable por teclado puede seguir siendo poco usable si no explica
 | Cognitiva | Navegación impredecible. | Lenguaje claro, ayuda y estructura coherente. |
 | Tecnológica | Conexión lenta o dispositivo antiguo. | Diseño adaptable, rendimiento y mejora progresiva. |
 
-Las limitaciones pueden ser permanentes, temporales o situacionales. La accesibilidad cognitiva comprende lectura fácil, pictogramas y sistemas alternativos y aumentativos de comunicación. Lectura fácil no equivale simplemente a resumir.
+<mark>Las limitaciones pueden ser permanentes, temporales o situacionales. La accesibilidad cognitiva comprende lectura fácil, pictogramas y sistemas alternativos y aumentativos de comunicación. Lectura fácil no equivale simplemente a resumir.</mark>
 
-El Center for Universal Design de la Universidad Estatal de Carolina del Norte formuló siete principios. En una interfaz pueden aplicarse a las barreras de la tabla anterior. El [régimen general de los derechos y la accesibilidad de las personas con discapacidad](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#61-derechos-y-accesibilidad) establece sus garantías jurídicas.
+<mark>El Center for Universal Design de la Universidad Estatal de Carolina del Norte formuló siete principios. En una interfaz pueden aplicarse a las barreras de la tabla anterior. El [régimen general de los derechos y la accesibilidad de las personas con discapacidad](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#61-derechos-y-accesibilidad) establece sus garantías jurídicas.</mark>
 
 | Principio | Aplicación a las TIC |
 | --- | --- |
@@ -53,7 +53,7 @@ El Center for Universal Design de la Universidad Estatal de Carolina del Norte f
 
 | Tecnología | Función |
 | --- | --- |
-| Lectores de pantalla (NVDA, JAWS, VoiceOver, TalkBack, Orca) | Presentación mediante voz o salida braille. NVDA (NonVisual Desktop Access) es software libre y de código abierto para Windows; JAWS es una solución comercial. |
+| <mark>Lectores de pantalla (NVDA, JAWS, VoiceOver, TalkBack, Orca)</mark> | <mark>Presentación mediante voz o salida braille. NVDA (NonVisual Desktop Access) es software libre y de código abierto para Windows; JAWS es una solución comercial.</mark> |
 | Línea braille | Representación táctil de caracteres. |
 | Magnificador (ZoomText) | Ampliación de contenido y ajuste visual. |
 | Reconocimiento de voz | Dictado y control hablado. |
@@ -61,7 +61,7 @@ El Center for Universal Design de la Universidad Estatal de Carolina del Norte f
 | Seguimiento ocular | Control mediante la mirada. |
 | Subtitulado | Acceso textual al contenido sonoro. |
 
-VoiceOver se integra en macOS e iOS; TalkBack se asocia a Android y Orca a entornos GNU/Linux. El licornio es un puntero o varilla sujeto a la cabeza para señalar o accionar elementos.
+<mark>VoiceOver se integra en macOS e iOS; TalkBack se asocia a Android y Orca a entornos GNU/Linux. El licornio es un puntero o varilla sujeto a la cabeza para señalar o accionar elementos.</mark>
 
 El árbol de accesibilidad del navegador o sistema operativo expone nombres, roles, estados y relaciones a los productos de apoyo mediante APIs; no es una copia literal del DOM.
 
@@ -72,21 +72,21 @@ El árbol de accesibilidad del navegador o sistema operativo expone nombres, rol
 | Norma | Objeto |
 | --- | --- |
 | Convención de la ONU sobre los derechos de las personas con discapacidad, artículo 9 | Accesibilidad a entornos, información y servicios. |
-| Directiva (UE) 2016/2102 | Sitios web y aplicaciones móviles del sector público. |
-| Directiva (UE) 2019/882 | Requisitos de accesibilidad de determinados productos y servicios. |
+| <mark>Directiva (UE) 2016/2102</mark> | <mark>Sitios web y aplicaciones móviles del sector público.</mark> |
+| <mark>Directiva (UE) 2019/882</mark> | <mark>Requisitos de accesibilidad de determinados productos y servicios.</mark> |
 | Real Decreto Legislativo 1/2013 | Derechos, igualdad de oportunidades y accesibilidad universal. |
 | Real Decreto 1494/2007 | Acceso a tecnologías y servicios de la sociedad de la información. |
-| Real Decreto 1112/2018 | Accesibilidad web y móvil del sector público. |
+| <mark>Real Decreto 1112/2018</mark> | <mark>Accesibilidad web y móvil del sector público.</mark> |
 | Real Decreto 193/2023 | Accesibilidad y no discriminación en bienes y servicios disponibles al público. |
 | Ley 11/2023, título I | Transposición de la Directiva (UE) 2019/882. |
 
-El artículo 24 del Real Decreto Legislativo 1/2013 regula específicamente la accesibilidad y no discriminación en tecnologías, productos y servicios de la sociedad de la información y medios de comunicación social. El Real Decreto 1112/2018 transpone la Directiva (UE) 2016/2102, derogó los arts. 5, 6 y 7 del Reglamento del Real Decreto 1494/2007 y modificó su art. 9.
+<mark>El artículo 24 del Real Decreto Legislativo 1/2013 regula específicamente la accesibilidad y no discriminación en tecnologías, productos y servicios de la sociedad de la información y medios de comunicación social.</mark> El Real Decreto 1112/2018 transpone la Directiva (UE) 2016/2102, derogó los arts. 5, 6 y 7 del Reglamento del Real Decreto 1494/2007 y modificó su art. 9.
 
-UNE 170001-1 establece los criterios DALCO (deambulación, aprehensión, localización y comunicación); UNE 170001-2, los requisitos del sistema de gestión de la accesibilidad universal. Son normas técnicas, no sustituyen obligaciones legales.
+<mark>UNE 170001-1 establece los criterios DALCO (deambulación, aprehensión, localización y comunicación); UNE 170001-2, los requisitos del sistema de gestión de la accesibilidad universal. Son normas técnicas, no sustituyen obligaciones legales.</mark>
 
 ### 2.2. Real Decreto 1112/2018
 
-El art. 2 incluye las Administraciones públicas, el sector público institucional, las asociaciones constituidas por entidades públicas y la Administración de Justicia. La disposición adicional segunda establece criterios para determinados órganos constitucionales y de control, en sus actividades sujetas al Derecho Administrativo y con sujeción a su normativa específica; el inciso que incluía las asambleas legislativas autonómicas fue anulado por la STC 100/2019. La disposición adicional primera contempla sitios y aplicaciones de servicios públicos, con financiación pública y de centros privados educativos sostenidos con fondos públicos.
+<mark>El art. 2 incluye las Administraciones públicas, el sector público institucional, las asociaciones constituidas por entidades públicas y la Administración de Justicia.</mark> La disposición adicional segunda establece criterios para determinados órganos constitucionales y de control, en sus actividades sujetas al Derecho Administrativo y con sujeción a su normativa específica; el inciso que incluía las asambleas legislativas autonómicas fue anulado por la STC 100/2019. La disposición adicional primera contempla sitios y aplicaciones de servicios públicos, con financiación pública y de centros privados educativos sostenidos con fondos públicos.
 
 Los sitios web y aplicaciones móviles deben ser perceptibles, operables, comprensibles y robustos. Incluye textos, imágenes, documentos, multimedia pregrabada, formularios, firma y pago electrónicos. La accesibilidad se integra en diseño, gestión y mantenimiento.
 
@@ -94,7 +94,7 @@ El art. 3 excluye, bajo condiciones, documentos ofimáticos antiguos, multimedia
 
 ### 2.3. Declaración, comunicaciones y revisión
 
-El art. 15 exige una declaración de accesibilidad clara, detallada, exhaustiva y accesible, actualizada **al menos una vez al año** o cada vez que se realice una revisión del art. 17. El modelo se establece en la Decisión de Ejecución (UE) 2018/1523. Se enlaza desde todas las páginas mediante «Accesibilidad» o equivalente. Identifica conformidad plena, parcial o nula, contenidos no accesibles, vías de comunicación y reclamación.
+<mark>El art. 15 exige una declaración de accesibilidad clara, detallada, exhaustiva y accesible, actualizada **al menos una vez al año** o cada vez que se realice una revisión del art. 17. El modelo se establece en la Decisión de Ejecución (UE) 2018/1523. Se enlaza desde todas las páginas mediante «Accesibilidad» o equivalente.</mark> Identifica conformidad plena, parcial o nula, contenidos no accesibles, vías de comunicación y reclamación.
 
 | Mecanismo | Finalidad |
 | --- | --- |
@@ -103,7 +103,7 @@ El art. 15 exige una declaración de accesibilidad clara, detallada, exhaustiva 
 | Queja (art. 12) | Manifestar disconformidad con los requisitos de accesibilidad. |
 | Reclamación (art. 13) | Oponerse a la respuesta, su insuficiencia o la ausencia de respuesta. |
 
-En la AGE, el plazo ordinario de respuesta a solicitudes de información accesible y quejas (art. 12) es de **20 días hábiles**; reclamaciones (art. 13), **dos meses**. Puede suspenderse el plazo para requerir aclaraciones durante diez días hábiles. La falta de respuesta en plazo a la solicitud o queja permite reclamar; el silencio en la reclamación es desestimatorio. Cabe recurso administrativo conforme al art. 14. La STC 100/2019 delimitó el carácter básico de ciertos preceptos; los detalles procedimentales no se aplican necesariamente de forma uniforme a todas las comunidades autónomas.
+<mark>En la AGE, el plazo ordinario de respuesta a solicitudes de información accesible y quejas (art. 12) es de **20 días hábiles**; reclamaciones (art. 13), **dos meses**.</mark> Puede suspenderse el plazo para requerir aclaraciones durante diez días hábiles. La falta de respuesta en plazo a la solicitud o queja permite reclamar; el silencio en la reclamación es desestimatorio. Cabe recurso administrativo conforme al art. 14. La STC 100/2019 delimitó el carácter básico de ciertos preceptos; los detalles procedimentales no se aplican necesariamente de forma uniforme a todas las comunidades autónomas.
 
 **Tramitación de solicitudes y quejas**
 
@@ -156,7 +156,7 @@ La Decisión de Ejecución (UE) 2018/1524 regula seguimiento simplificado y en p
 
 ### 2.4. Accesibilidad de productos y servicios
 
-La Directiva (UE) 2019/882, Acta Europea de Accesibilidad, se transpone mediante el título I de la Ley 11/2023, aplicable con carácter general desde el **28 de junio de 2025**, sin perjuicio de excepciones y transitorios.
+<mark>La Directiva (UE) 2019/882, Acta Europea de Accesibilidad, se transpone mediante el título I de la Ley 11/2023, aplicable con carácter general desde el **28 de junio de 2025**, sin perjuicio de excepciones y transitorios.</mark>
 
 | Productos comprendidos | Servicios comprendidos |
 | --- | --- |
@@ -169,13 +169,13 @@ Fabricantes, importadores y distribuidores tienen obligaciones diferenciadas; pa
 
 ### 2.5. Estándar armonizado
 
-EN 301 549 establece requisitos de accesibilidad TIC para sitios, software, documentos y hardware. El Portal de Administración Electrónica identifica **EN 301 549 V3.2.1 (2021-03)**, adoptada como UNE-EN 301549:2022, como referencia armonizada para la Directiva (UE) 2016/2102, tras la Decisión de Ejecución (UE) 2021/1339. Incorpora WCAG 2.1 A y AA para contenidos web y requisitos adicionales. WCAG 2.2 no sustituye automáticamente la norma armonizada a efectos jurídicos. ETSI publicó EN 301 549 V4.1.1 (2026-09), revisión destinada a apoyar el Acta Europea de Accesibilidad; su publicación técnica no implica por sí sola la sustitución de la referencia armonizada publicada en el DOUE.
+<mark>EN 301 549 establece requisitos de accesibilidad TIC para sitios, software, documentos y hardware. El Portal de Administración Electrónica identifica **EN 301 549 V3.2.1 (2021-03)**, adoptada como UNE-EN 301549:2022, como referencia armonizada para la Directiva (UE) 2016/2102, tras la Decisión de Ejecución (UE) 2021/1339.</mark> Incorpora WCAG 2.1 A y AA para contenidos web y requisitos adicionales. WCAG 2.2 no sustituye automáticamente la norma armonizada a efectos jurídicos. ETSI publicó EN 301 549 V4.1.1 (2026-09), revisión destinada a apoyar el Acta Europea de Accesibilidad; su publicación técnica no implica por sí sola la sustitución de la referencia armonizada publicada en el DOUE.
 
 ## 3. Accesibilidad web y de interfaces
 
 ### 3.1. WAI y WCAG
 
-La Web Accessibility Initiative (WAI) del W3C desarrolla directrices y recursos de accesibilidad. WCAG distingue principios, pautas, criterios verificables y técnicas informativas (suficientes o recomendables).
+<mark>La Web Accessibility Initiative (WAI) del W3C desarrolla directrices y recursos de accesibilidad. WCAG distingue principios, pautas, criterios verificables y técnicas informativas (suficientes o recomendables).</mark>
 
 | Referencia | Finalidad |
 | --- | --- |
@@ -188,12 +188,12 @@ La Web Accessibility Initiative (WAI) del W3C desarrolla directrices y recursos 
 
 | Versión | Principios | Pautas | Criterios | Evolución |
 | --- | ---: | ---: | ---: | --- |
-| WCAG 1.0 (1999) | — | 14 | — | Puntos de verificación por prioridad. |
-| WCAG 2.0 (2008) | 4 | 12 | 61 | Criterios verificables; adoptada como ISO/IEC 40500:2012. |
-| WCAG 2.1 (2018) | 4 | 13 | 78 | Móviles, baja visión y necesidades cognitivas. |
-| WCAG 2.2 (2023) | 4 | 13 | 86 | Foco, interacción y autenticación accesible; ISO/IEC 40500:2025. |
+| <mark>WCAG 1.0 (1999)</mark> | <mark>—</mark> | <mark>14</mark> | <mark>—</mark> | <mark>Puntos de verificación por prioridad.</mark> |
+| <mark>WCAG 2.0 (2008)</mark> | <mark>4</mark> | <mark>12</mark> | <mark>61</mark> | <mark>Criterios verificables; adoptada como ISO/IEC 40500:2012.</mark> |
+| <mark>WCAG 2.1 (2018)</mark> | <mark>4</mark> | <mark>13</mark> | <mark>78</mark> | <mark>Móviles, baja visión y necesidades cognitivas.</mark> |
+| <mark>WCAG 2.2 (2023)</mark> | <mark>4</mark> | <mark>13</mark> | <mark>86</mark> | <mark>Foco, interacción y autenticación accesible; ISO/IEC 40500:2025.</mark> |
 
-POUR: perceptible, operable, comprensible y robusto (Perceivable, Operable, Understandable, Robust). WCAG 2.2 tiene cuatro principios, 13 pautas y 86 criterios (78 + 9 − 1).
+<mark>POUR: perceptible, operable, comprensible y robusto (Perceivable, Operable, Understandable, Robust). WCAG 2.2 tiene cuatro principios, 13 pautas y 86 criterios (78 + 9 − 1).</mark>
 
 | Principio | Pautas |
 | --- | --- |
@@ -219,13 +219,13 @@ La conformidad exige páginas y procesos completos, tecnologías compatibles con
 | 1.2.4 Subtítulos en directo | AA | Subtítulos del audio en directo sincronizado. |
 | 1.2.5 Audiodescripción pregrabada | AA | Descripción sonora de información visual relevante. |
 | 1.3.1 Información y relaciones | A | Semántica identificable mediante software o texto. |
-| 1.4.1 Uso del color | A | Información no transmitida solo por color. |
-| 1.4.3 Contraste mínimo | AA | 4,5:1 para texto normal; 3:1 para texto grande, salvo excepciones. |
+| <mark>1.4.1 Uso del color</mark> | <mark>A</mark> | <mark>Información no transmitida solo por color.</mark> |
+| <mark>1.4.3 Contraste mínimo</mark> | <mark>AA</mark> | <mark>4,5:1 para texto normal; 3:1 para texto grande, salvo excepciones.</mark> |
 | 1.4.4 Cambio de tamaño del texto | AA | Ampliación al 200 % sin pérdida, con excepciones. |
 | 1.4.10 Reajuste del contenido | AA | Reflujo sin desplazamiento bidimensional en las condiciones del criterio. |
 | 1.4.11 Contraste no textual | AA | 3:1 en información visual necesaria de controles y gráficos, con excepciones. |
 
-Texto grande: 18 pt o 14 pt en negrita, o equivalente. El criterio AAA 1.4.6 exige contraste mejorado de 7:1 (normal) y 4,5:1 (grande), salvo excepciones. El criterio 1.4.10 Reflow se comprueba a ancho equivalente de 320 píxeles CSS o altura de 256 píxeles CSS, según dirección de desplazamiento.
+<mark>Texto grande: 18 pt o 14 pt en negrita, o equivalente. El criterio AAA 1.4.6 exige contraste mejorado de 7:1 (normal) y 4,5:1 (grande), salvo excepciones.</mark> El criterio 1.4.10 Reflow se comprueba a ancho equivalente de 320 píxeles CSS o altura de 256 píxeles CSS, según dirección de desplazamiento.
 
 | Criterio | Nivel | Requisito |
 | --- | --- | --- |
@@ -234,7 +234,7 @@ Texto grande: 18 pt o 14 pt en negrita, o equivalente. El criterio AAA 1.4.6 exi
 | 2.2.1 Tiempo ajustable | A | Ajuste, ampliación o desactivación de límites, salvo excepciones. |
 | 2.3.1 Tres destellos o por debajo del umbral | A | Reducir riesgo de convulsiones. |
 | 2.4.1 Evitar bloques | A | Saltar bloques repetidos. |
-| 2.4.3 Orden del foco | A | Secuencia de navegación coherente. |
+| <mark>2.4.3 Orden del foco</mark> | <mark>A</mark> | <mark>Secuencia de navegación coherente.</mark> |
 | 2.4.7 Foco visible | AA | Indicador visible de foco. |
 | 2.5.1 Gestos del puntero | A | Alternativa a gestos complejos, salvo cuando sean esenciales. |
 
@@ -247,7 +247,7 @@ Texto grande: 18 pt o 14 pt en negrita, o equivalente. El criterio AAA 1.4.6 exi
 | 3.3.2 Etiquetas o instrucciones | A | Información necesaria para introducir datos. |
 | 3.3.3 Sugerencias ante errores | AA | Ayuda para corregirlos si no compromete seguridad o finalidad. |
 | 3.3.4 Prevención de errores | AA | Revisión, confirmación o reversibilidad en determinados envíos legales, financieros o de datos. |
-| 4.1.2 Nombre, función, valor | A | Información accesible sobre componentes. |
+| <mark>4.1.2 Nombre, función, valor</mark> | <mark>A</mark> | <mark>Información accesible sobre componentes.</mark> |
 | 4.1.3 Mensajes de estado | AA | Anuncio programático sin traslado obligatorio del foco. |
 
 ### 3.3. Novedades de WCAG 2.2
@@ -257,18 +257,18 @@ Texto grande: 18 pt o 14 pt en negrita, o equivalente. El criterio AAA 1.4.6 exi
 | 2.4.11 Foco no oculto (mínimo) | AA | Evitar la ocultación completa del elemento enfocado. |
 | 2.4.12 Foco no oculto (mejorado) | AAA | Evitar la ocultación de cualquier parte del elemento. |
 | 2.4.13 Apariencia del foco | AAA | Indicador suficientemente visible. |
-| 2.5.7 Movimientos de arrastre | AA | Alternativa al arrastre, salvo excepciones. |
-| 2.5.8 Tamaño del objetivo (mínimo) | AA | 24 × 24 píxeles CSS o excepción aplicable. |
-| 3.2.6 Ayuda coherente | A | Orden relativo coherente de mecanismos repetidos de ayuda. |
+| <mark>2.5.7 Movimientos de arrastre</mark> | <mark>AA</mark> | <mark>Alternativa al arrastre, salvo excepciones.</mark> |
+| <mark>2.5.8 Tamaño del objetivo (mínimo)</mark> | <mark>AA</mark> | <mark>24 × 24 píxeles CSS o excepción aplicable.</mark> |
+| <mark>3.2.6 Ayuda coherente</mark> | <mark>A</mark> | <mark>Orden relativo coherente de mecanismos repetidos de ayuda.</mark> |
 | 3.3.7 Entrada redundante | A | No pedir de nuevo datos aportados en el mismo proceso, salvo excepciones. |
 | 3.3.8 Autenticación accesible (mínimo) | AA | No exigir prueba cognitiva sin alternativa o asistencia admitida. |
 | 3.3.9 Autenticación accesible (mejorada) | AAA | Condiciones más estrictas sobre pruebas cognitivas. |
 
-WCAG 2.2 añade nueve criterios y elimina el 4.1.1 Procesamiento (Parsing). Continúa siendo necesario utilizar marcado semánticamente correcto.
+<mark>WCAG 2.2 añade nueve criterios y elimina el 4.1.1 Procesamiento (Parsing). Continúa siendo necesario utilizar marcado semánticamente correcto.</mark>
 
 ### 3.4. HTML semántico y WAI-ARIA
 
-WAI-ARIA aporta nombres, roles, estados y propiedades accesibles cuando HTML nativo no basta. Se prefieren elementos nativos: asignar un rol de botón a un elemento genérico no incorpora automáticamente comportamiento por teclado.
+<mark>WAI-ARIA aporta nombres, roles, estados y propiedades accesibles cuando HTML nativo no basta. Se prefieren elementos nativos: asignar un rol de botón a un elemento genérico no incorpora automáticamente comportamiento por teclado.</mark>
 
 ![Dos formularios comparados: campos sin etiquetas persistentes y error solo por color frente a etiquetas, error textual y foco visible.](../../recursos/imagenes/formulario-accesible.svg)
 
@@ -291,14 +291,14 @@ WAI-ARIA aporta nombres, roles, estados y propiedades accesibles cuando HTML nat
 
 | Medio | Medidas |
 | --- | --- |
-| Documentos y PDF | Encabezados, idioma, orden de lectura, alternativas, tablas y campos etiquetados. PDF/UA (ISO 14289) especifica requisitos de accesibilidad; OCR no aporta necesariamente estructura. |
+| <mark>Documentos y PDF</mark> | <mark>Encabezados, idioma, orden de lectura, alternativas, tablas y campos etiquetados. PDF/UA (ISO 14289) especifica requisitos de accesibilidad; OCR no aporta necesariamente estructura.</mark> |
 | Multimedia | Subtítulos sincronizados (incluidos sonidos relevantes), transcripción y audiodescripción cuando corresponda. |
 | Móviles | Lectores de pantalla, etiquetas, tamaño de texto adaptable y alternativas a gestos; no restringir injustificadamente orientación. |
 | Hardware y terminales | Controles alcanzables e identificables, información por distintos canales y compatibilidad con ayudas. |
 
 ### 3.6. Evaluación de accesibilidad
 
-WCAG-EM (Website Accessibility Conformance Evaluation Methodology) estructura la evaluación en cinco etapas: definir alcance, explorar el sitio, seleccionar muestra representativa, evaluar la muestra y documentar resultados. Incluye procesos completos cuando proceda.
+<mark>WCAG-EM (Website Accessibility Conformance Evaluation Methodology) estructura la evaluación en cinco etapas: definir alcance, explorar el sitio, seleccionar muestra representativa, evaluar la muestra y documentar resultados. Incluye procesos completos cuando proceda.</mark>
 
 | Método | Alcance |
 | --- | --- |
@@ -306,7 +306,7 @@ WCAG-EM (Website Accessibility Conformance Evaluation Methodology) estructura la
 | Inspección manual | Semántica, alternativas, contraste, foco y orden de lectura. |
 | Navegación por teclado | Acceso, secuencia y ausencia de trampas. |
 | Productos de apoyo | Nombres, roles, estados, anuncios e interacción real. |
-| Pruebas con usuarios | Barreras en tareas y procesos completos. |
+| <mark>Pruebas con usuarios</mark> | <mark>Barreras en tareas y procesos completos.</mark> |
 
 Lighthouse, integrado en Chrome DevTools, audita rendimiento, accesibilidad, buenas prácticas y optimización para motores de búsqueda (SEO).
 
@@ -325,7 +325,7 @@ Las herramientas automáticas no certifican toda la accesibilidad. El OAW ofrece
 | Memorización | Facilidad de retomar el uso tras un intervalo. |
 | Errores | Frecuencia, gravedad y recuperación. |
 
-Eficacia: exactitud y completitud al alcanzar objetivos. Eficiencia: relación entre recursos empleados y resultados. Satisfacción: respuesta del usuario al uso. ISO 9241-210:2019 establece el diseño centrado en las personas para sistemas interactivos.
+<mark>Eficacia: exactitud y completitud al alcanzar objetivos. Eficiencia: relación entre recursos empleados y resultados. Satisfacción: respuesta del usuario al uso. ISO 9241-210:2019 establece el diseño centrado en las personas para sistemas interactivos.</mark>
 
 **Ciclo de diseño centrado en las personas**
 
@@ -377,18 +377,18 @@ Jakob Nielsen formuló diez heurísticas para evaluar interfaces:
 
 | Heurística | Ejemplo |
 | --- | --- |
-| Visibilidad del estado del sistema | Confirmar el envío de una solicitud. |
+| <mark>Visibilidad del estado del sistema</mark> | <mark>Confirmar el envío de una solicitud.</mark> |
 | Correspondencia con el mundo real | Vocabulario conocido por el usuario. |
 | Control y libertad | Cancelar o volver atrás. |
 | Consistencia y estándares | Controles y denominaciones uniformes. |
 | Prevención de errores | Revisar una operación irreversible. |
-| Reconocimiento antes que recuerdo | Mostrar opciones y datos necesarios. |
+| <mark>Reconocimiento antes que recuerdo</mark> | <mark>Mostrar opciones y datos necesarios.</mark> |
 | Flexibilidad y eficiencia | Atajos sin excluir a usuarios principiantes. |
 | Diseño estético y minimalista | Eliminar información irrelevante. |
 | Reconocimiento, diagnóstico y recuperación de errores | Explicar el problema y su solución. |
 | Ayuda y documentación | Asistencia localizable y contextual. |
 
-Son reglas generales de usabilidad, no criterios legales ni WCAG.
+<mark>Son reglas generales de usabilidad, no criterios legales ni WCAG.</mark>
 
 ### 4.3. Evaluación y acceso
 
@@ -397,12 +397,12 @@ Son reglas generales de usabilidad, no criterios legales ni WCAG.
 | Evaluación heurística | Inspección por especialistas. |
 | Recorrido cognitivo (cognitive walkthrough) | Facilidad de descubrir y ejecutar pasos de una tarea. |
 | Pruebas de usabilidad | Usuarios representativos realizan tareas realistas. |
-| System Usability Scale (SUS) | Diez ítems; puntuación de 0 a 100, no porcentaje de accesibilidad. |
+| <mark>System Usability Scale (SUS)</mark> | <mark>Diez ítems; puntuación de 0 a 100, no porcentaje de accesibilidad.</mark> |
 | Pruebas A/B | Comparación de variantes mediante métricas. |
 | Sirius | Metodología heurística de evaluación web. |
-| WUEP (Web Usability Evaluation Process) | Integra evaluación en el desarrollo. |
+| <mark>WUEP (Web Usability Evaluation Process)</mark> | <mark>Integra evaluación en el desarrollo.</mark> |
 
-Entrevistas, observación, prototipos, cuestionarios y analítica complementan la evaluación. Las guías HHS constituyen una referencia histórica. Una tasa de abandono no identifica por sí sola su causa.
+<mark>Entrevistas, observación, prototipos, cuestionarios y analítica complementan la evaluación. Las guías HHS constituyen una referencia histórica. Una tasa de abandono no identifica por sí sola su causa.</mark>
 
 La brecha digital comprende desigualdades de conexión, dispositivos, competencias y recursos. Se reduce mediante navegación coherente, lenguaje claro, diseño adaptable, formularios comprensibles, autenticación accesible y canales de ayuda. El art. 12 de la Ley 39/2015 regula asistencia en el uso de medios electrónicos, especialmente a quienes no estén obligados a relacionarse electrónicamente y la soliciten.
 
@@ -410,15 +410,15 @@ La brecha digital comprende desigualdades de conexión, dispositivos, competenci
 
 ### 5.1. Dimensiones, riesgos y amenazas
 
-El puesto de usuario final comprende dispositivos, sistema operativo, aplicaciones, credenciales y canales de acceso, incluidos portátiles, móviles y escritorios virtuales.
+<mark>El puesto de usuario final comprende dispositivos, sistema operativo, aplicaciones, credenciales y canales de acceso, incluidos portátiles, móviles y escritorios virtuales.</mark>
 
 | Dimensión | Propiedad |
 | --- | --- |
-| Confidencialidad | Información accesible solo a sujetos autorizados. |
-| Integridad | Ausencia de alteraciones no autorizadas. |
-| Disponibilidad | Información y servicios accesibles cuando se necesitan. |
-| Autenticidad | Identidad u origen verificables. |
-| Trazabilidad | Actuaciones atribuibles y reconstruibles. |
+| <mark>Confidencialidad</mark> | <mark>Información accesible solo a sujetos autorizados.</mark> |
+| <mark>Integridad</mark> | <mark>Ausencia de alteraciones no autorizadas.</mark> |
+| <mark>Disponibilidad</mark> | <mark>Información y servicios accesibles cuando se necesitan.</mark> |
+| <mark>Autenticidad</mark> | <mark>Identidad u origen verificables.</mark> |
+| <mark>Trazabilidad</mark> | <mark>Actuaciones atribuibles y reconstruibles.</mark> |
 
 La tríada CIA es confidencialidad, integridad y disponibilidad; el ENS añade autenticidad y trazabilidad. Amenaza: causa potencial de daño; vulnerabilidad: debilidad aprovechable; riesgo: posibilidad y consecuencias de un incidente. Los controles pueden ser preventivos, detectivos o correctivos; físicos, técnicos u organizativos.
 
@@ -426,7 +426,7 @@ La tríada CIA es confidencialidad, integridad y disponibilidad; el ENS añade a
 | --- | --- |
 | Robo o pérdida | Cifrado de almacenamiento, bloqueo y gestión remota autorizada. |
 | Phishing | Formación, autenticación multifactor y verificación de comunicaciones. |
-| Malware y ransomware | Parches, protección del endpoint, privilegios limitados y copias aisladas. |
+| <mark>Malware y ransomware</mark> | <mark>Parches, protección del endpoint, privilegios limitados y copias aisladas.</mark> |
 | Acceso físico | Bloqueo de pantalla, custodia y puesto despejado. |
 | Fuga de datos | Clasificación, permisos, cifrado y prevención de pérdida. |
 | Fallo de hardware o energía | Redundancia, copias y alimentación protegida. |
@@ -434,7 +434,7 @@ La tríada CIA es confidencialidad, integridad y disponibilidad; el ENS añade a
 
 ### 5.2. Identidad y acceso
 
-La identificación consiste en declarar una identidad, por ejemplo mediante un nombre de usuario. La autenticación comprueba que quien la declara puede acreditarla. La autorización determina a qué recursos puede acceder esa identidad y qué operaciones puede realizar. La auditoría registra las actuaciones para permitir su revisión y trazabilidad.
+<mark>La identificación consiste en declarar una identidad, por ejemplo mediante un nombre de usuario. La autenticación comprueba que quien la declara puede acreditarla.</mark> La autorización determina a qué recursos puede acceder esa identidad y qué operaciones puede realizar. La auditoría registra las actuaciones para permitir su revisión y trazabilidad.
 
 | Factor | Ejemplo |
 | --- | --- |
@@ -449,7 +449,7 @@ La identificación consiste en declarar una identidad, por ejemplo mediante un n
 | RBAC (Role-Based Access Control) | Permisos asociados a roles. |
 | ABAC (Attribute-Based Access Control) | Decisiones basadas en atributos y contexto. |
 
-MFA combina factores de distinta naturaleza; dos contraseñas no son dos factores. Passkeys basadas en FIDO2/WebAuthn emplean criptografía de clave pública y pueden resistir phishing. Se aplican mínimo privilegio, necesidad de conocer, separación de funciones y revisión de permisos.
+<mark>MFA combina factores de distinta naturaleza; dos contraseñas no son dos factores. Passkeys basadas en FIDO2/WebAuthn emplean criptografía de clave pública y pueden resistir phishing. Se aplican mínimo privilegio, necesidad de conocer, separación de funciones y revisión de permisos.</mark>
 
 ### 5.3. Confidencialidad y disponibilidad
 
@@ -458,7 +458,7 @@ MFA combina factores de distinta naturaleza; dos contraseñas no son dos factore
 | Confidencialidad | Cifrado en reposo (BitLocker en Windows, FileVault en macOS y LUKS en GNU/Linux) y en tránsito (TLS); clasificación, permisos, DLP (Data Loss Prevention), bloqueo, puesto despejado, custodia y destrucción segura. |
 | Disponibilidad | Copias, versionado, redundancia, SAI, mantenimiento, continuidad y recuperación ante desastres. |
 
-El cifrado de disco protege principalmente el volumen bloqueado, no contra malware que actúa con permisos de sesión. DLP identifica y previene transferencias no autorizadas de datos sensibles.
+<mark>El cifrado de disco protege principalmente el volumen bloqueado, no contra malware que actúa con permisos de sesión. DLP identifica y previene transferencias no autorizadas de datos sensibles.</mark>
 
 RPO (Recovery Point Objective): pérdida de datos tolerable expresada en tiempo. RTO (Recovery Time Objective): tiempo objetivo para restablecer el servicio. Estrategia 3-2-1: tres copias, dos tipos de soporte y una copia fuera de la ubicación principal. Se complementa con copias aisladas o inmutables, credenciales separadas y pruebas de restauración. RAID y sincronización no sustituyen backup.
 
@@ -471,10 +471,10 @@ RPO (Recovery Point Objective): pérdida de datos tolerable expresada en tiempo.
 | EDR (Endpoint Detection and Response) | Telemetría, detección, investigación y respuesta. |
 | XDR (Extended Detection and Response) | Correlación de señales de distintos ámbitos. |
 | MDM (Mobile Device Management) | Gestión de dispositivos móviles. |
-| UEM (Unified Endpoint Management) | Gestión unificada de distintos endpoints. |
+| <mark>UEM (Unified Endpoint Management)</mark> | <mark>Gestión unificada de distintos endpoints.</mark> |
 | SIEM (Security Information and Event Management) | Recogida y correlación de eventos. |
 
-Hardening reduce superficie de ataque mediante configuraciones seguras, parches, limitación de servicios y privilegios. BYOD (Bring Your Own Device) utiliza dispositivos personales para actividades de la organización conforme a sus políticas. El teletrabajo requiere equipos, servicios y acceso remoto autorizados.
+<mark>Hardening reduce superficie de ataque mediante configuraciones seguras, parches, limitación de servicios y privilegios. BYOD (Bring Your Own Device) utiliza dispositivos personales para actividades de la organización conforme a sus políticas. El teletrabajo requiere equipos, servicios y acceso remoto autorizados.</mark>
 
 La respuesta a incidentes comprende identificación, notificación, análisis, contención, erradicación, recuperación y aprendizaje; se preservan evidencias.
 
@@ -491,13 +491,13 @@ La respuesta a incidentes comprende identificación, notificación, análisis, c
 | op.acc | Control de acceso. |
 | op.exp | Explotación segura del sistema. |
 
-Las medidas y refuerzos dependen de la categoría y dimensiones. El deber de confidencialidad subsiste tras finalizar la relación con la organización. El art. 32 del RGPD exige medidas adecuadas al riesgo, incluidas cuando proceda cifrado, resiliencia, restauración de disponibilidad y evaluación periódica.
+<mark>Las medidas y refuerzos dependen de la categoría y dimensiones. El deber de confidencialidad subsiste tras finalizar la relación con la organización. El art. 32 del RGPD exige medidas adecuadas al riesgo, incluidas cuando proceda cifrado, resiliencia, restauración de disponibilidad y evaluación periódica.</mark>
 
 ## 6. Seguridad en el desarrollo de sistemas
 
 ### 6.1. Diseño y ciclo de vida seguros
 
-Security by design incorpora seguridad desde la concepción; secure by default aplica configuraciones iniciales seguras. El artículo 25 del RGPD regula protección de datos desde el diseño y por defecto.
+<mark>Security by design incorpora seguridad desde la concepción; secure by default aplica configuraciones iniciales seguras. El artículo 25 del RGPD regula protección de datos desde el diseño y por defecto.</mark>
 
 | Principio | Aplicación |
 | --- | --- |
@@ -506,7 +506,7 @@ Security by design incorpora seguridad desde la concepción; secure by default a
 | Defensa en profundidad | Capas de control complementarias. |
 | Separación de funciones | Evitar concentración de capacidades críticas. |
 | Mínima superficie de ataque | Reducir interfaces y funciones expuestas. |
-| Mediación completa | Verificar autorización en cada acceso relevante. |
+| <mark>Mediación completa</mark> | <mark>Verificar autorización en cada acceso relevante.</mark> |
 | Fallo seguro | Evitar que un fallo habilite operaciones no autorizadas. |
 | Diseño abierto | No basar la seguridad únicamente en el secreto del diseño. |
 
@@ -553,7 +553,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-NIST SP 800-218 define SSDF (Secure Software Development Framework) versión 1.1:
+<mark>NIST SP 800-218 define SSDF (Secure Software Development Framework) versión 1.1:</mark>
 
 | Grupo | Finalidad |
 | --- | --- |
@@ -566,7 +566,7 @@ NIST publicó la revisión SP 800-218 Rev. 1 (SSDF 1.2) como borrador inicial el
 
 ### 6.2. Modelado de amenazas
 
-Identifica activos, flujos, puntos de entrada, límites de confianza, amenazas y mitigaciones. STRIDE clasifica amenazas:
+<mark>Identifica activos, flujos, puntos de entrada, límites de confianza, amenazas y mitigaciones. STRIDE clasifica amenazas:</mark>
 
 | Categoría | Amenaza | Control orientativo |
 | --- | --- | --- |
@@ -581,12 +581,12 @@ La prioridad depende de probabilidad, impacto, exposición y controles.
 
 ### 6.3. Vulnerabilidades y OWASP
 
-OWASP (Open Worldwide Application Security Project) publica Top 10, documento de concienciación sobre riesgos, y ASVS (Application Security Verification Standard), requisitos verificables de seguridad de aplicaciones.
+<mark>OWASP (Open Worldwide Application Security Project) publica Top 10, documento de concienciación sobre riesgos, y ASVS (Application Security Verification Standard), requisitos verificables de seguridad de aplicaciones.</mark>
 
 | Vulnerabilidad | Protección |
 | --- | --- |
 | Inyección SQL | Consultas parametrizadas y privilegios limitados. |
-| XSS (Cross-Site Scripting) | Codificación de salida según contexto, sanitización de HTML admitido y CSP como defensa adicional. |
+| <mark>XSS (Cross-Site Scripting)</mark> | <mark>Codificación de salida según contexto, sanitización de HTML admitido y CSP como defensa adicional.</mark> |
 | CSRF (Cross-Site Request Forgery) | Tokens antifalsificación y cookies SameSite cuando proceda. |
 | IDOR (Insecure Direct Object Reference) | Autorización sobre cada objeto y operación en servidor. |
 | SSRF (Server-Side Request Forgery) | Restringir destinos, protocolos, redirecciones y conectividad saliente. |
@@ -611,13 +611,13 @@ XSS interpreta contenido no confiable como script en otro navegador; CSRF induce
 | A07:2025 | Fallos de autenticación. |
 | A08:2025 | Fallos de integridad del software o los datos. |
 | A09:2025 | Fallos de registro y alertas de seguridad. |
-| A10:2025 | Gestión incorrecta de condiciones excepcionales. |
+| <mark>A10:2025</mark> | <mark>Gestión incorrecta de condiciones excepcionales.</mark> |
 
 En OWASP Top 10:2021, SSRF era A10 e inyección A03; no deben mezclarse numeraciones de ediciones diferentes.
 
 ### 6.4. Autenticación, sesiones y datos
 
-Las contraseñas requieren funciones específicas con salt individual y parámetros adecuados (Argon2id, scrypt, bcrypt o PBKDF2), no texto claro ni hash rápido general como único mecanismo. Las sesiones requieren identificadores impredecibles, TLS, caducidad, renovación tras autenticación o cambio de privilegios e invalidación al finalizar.
+<mark>Las contraseñas requieren funciones específicas con salt individual y parámetros adecuados (Argon2id, scrypt, bcrypt o PBKDF2), no texto claro ni hash rápido general como único mecanismo. Las sesiones requieren identificadores impredecibles, TLS, caducidad, renovación tras autenticación o cambio de privilegios e invalidación al finalizar.</mark>
 
 | Atributo de cookie | Función |
 | --- | --- |
@@ -631,23 +631,23 @@ Ocultar botones no sustituye autorización en servidor por recurso y operación.
 
 | Técnica | Objeto |
 | --- | --- |
-| SAST (Static Application Security Testing) | Analiza código sin ejecutar la aplicación. |
-| DAST (Dynamic Application Security Testing) | Examina una aplicación en ejecución desde el exterior. |
-| IAST (Interactive Application Security Testing) | Combina ejecución e instrumentación interna. |
-| SCA (Software Composition Analysis) | Identifica componentes y vulnerabilidades de dependencias. |
-| Fuzzing | Introduce entradas variadas o inesperadas en un entorno controlado. |
-| Revisión manual | Examina diseño, lógica y código. |
-| Prueba de penetración autorizada | Evalúa exposición mediante pruebas de alcance definido. |
+| <mark>SAST (Static Application Security Testing)</mark> | <mark>Analiza código sin ejecutar la aplicación.</mark> |
+| <mark>DAST (Dynamic Application Security Testing)</mark> | <mark>Examina una aplicación en ejecución desde el exterior.</mark> |
+| <mark>IAST (Interactive Application Security Testing)</mark> | <mark>Combina ejecución e instrumentación interna.</mark> |
+| <mark>SCA (Software Composition Analysis)</mark> | <mark>Identifica componentes y vulnerabilidades de dependencias.</mark> |
+| <mark>Fuzzing</mark> | <mark>Introduce entradas variadas o inesperadas en un entorno controlado.</mark> |
+| <mark>Revisión manual</mark> | <mark>Examina diseño, lógica y código.</mark> |
+| <mark>Prueba de penetración autorizada</mark> | <mark>Evalúa exposición mediante pruebas de alcance definido.</mark> |
 
 | Referencia | Función |
 | --- | --- |
-| CVE (Common Vulnerabilities and Exposures) | Identifica vulnerabilidades concretas divulgadas. |
-| CWE (Common Weakness Enumeration) | Clasifica tipos de debilidades de software y hardware. |
-| CVSS (Common Vulnerability Scoring System) | Mide severidad técnica; mantenido por FIRST; no equivale a riesgo organizativo. |
-| NVD (National Vulnerability Database) | Base de datos del NIST que enriquece registros de vulnerabilidades. |
-| SBOM (Software Bill of Materials) | Inventario de componentes y dependencias; formatos SPDX y CycloneDX. |
+| <mark>CVE (Common Vulnerabilities and Exposures)</mark> | <mark>Identifica vulnerabilidades concretas divulgadas.</mark> |
+| <mark>CWE (Common Weakness Enumeration)</mark> | <mark>Clasifica tipos de debilidades de software y hardware.</mark> |
+| <mark>CVSS (Common Vulnerability Scoring System)</mark> | <mark>Mide severidad técnica; mantenido por FIRST; no equivale a riesgo organizativo.</mark> |
+| <mark>NVD (National Vulnerability Database)</mark> | <mark>Base de datos del NIST que enriquece registros de vulnerabilidades.</mark> |
+| <mark>SBOM (Software Bill of Materials)</mark> | <mark>Inventario de componentes y dependencias; formatos SPDX y CycloneDX.</mark> |
 
-OWASP Dependency-Check aplica análisis de composición de software. Identifica dependencias y las coteja con información pública sobre vulnerabilidades conocidas.
+<mark>OWASP Dependency-Check aplica análisis de composición de software. Identifica dependencias y las coteja con información pública sobre vulnerabilidades conocidas.</mark>
 
 Las pruebas incluyen casos negativos de autorización y se realizan con alcance autorizado. La cadena de suministro comprende dependencias, herramientas, repositorios, compilación y publicación. Se verifican componentes y artefactos, cambios, permisos de CI/CD, secretos y avisos. Se separan entornos y se bloquea el despliegue si no se cumplen criterios de aceptación.
 
@@ -658,7 +658,7 @@ Las pruebas incluyen casos negativos de autorización y se realizan con alcance 
 | mp.sw.1 Desarrollo de aplicaciones | No aplica en básica; en media y alta se aplica con refuerzos R1–R4. |
 | mp.sw.2 Aceptación y puesta en servicio | Aplica en básica; en media y alta se añade R1. |
 
-`mp.sw.1` exige separación de desarrollo y producción; R1–R4 abarcan mínimo privilegio, metodología reconocida, seguridad desde el diseño y tratamiento de datos de pruebas. R5 contempla relación formal de componentes de terceros, sin ser refuerzo automático de la tabla.
+<mark>`mp.sw.1` exige separación de desarrollo y producción; R1–R4 abarcan mínimo privilegio, metodología reconocida, seguridad desde el diseño y tratamiento de datos de pruebas. R5 contempla relación formal de componentes de terceros, sin ser refuerzo automático de la tabla.</mark>
 
 `mp.sw.2` exige comprobar criterios de aceptación y no deteriorar seguridad de otros componentes; R1 exige pruebas en preproducción aislada. R2 contempla auditoría de código fuente, sin figurar como refuerzo automático.
 
@@ -673,7 +673,7 @@ Las pruebas incluyen casos negativos de autorización y se realizan con alcance 
 | Productos de apoyo | Facilitar su uso autorizado con mínimo privilegio. |
 | Operaciones críticas | Resumen comprensible, revisión y autenticación adicional si procede. |
 
-La accesibilidad facilita el acceso legítimo y la adopción de controles sin suprimir la seguridad.
+<mark>La accesibilidad facilita el acceso legítimo y la adopción de controles sin suprimir la seguridad.</mark>
 
 ## Fuentes normativas y oficiales
 

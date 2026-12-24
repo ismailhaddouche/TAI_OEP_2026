@@ -6,15 +6,15 @@
 
 ### 1.1. Arquitectura y agentes
 
-El <u>correo electrónico</u> intercambia mensajes asíncronos mediante agentes de usuario, transferencia, entrega y acceso.
+<mark>El <u>correo electrónico</u> intercambia mensajes asíncronos mediante agentes de usuario, transferencia, entrega y acceso.</mark>
 
 | Agente | Función |
 | --- | --- |
-| MUA (Mail User Agent) | Redacción, envío y lectura de mensajes. |
-| MSA (Mail Submission Agent) | Aceptación de mensajes enviados por usuarios y aplicación de políticas de envío. |
-| MTA (Mail Transfer Agent) | Transferencia y encaminamiento entre servidores. |
-| MDA (Mail Delivery Agent) | Entrega al buzón de destino. |
-| MAA (Mail Access Agent) | Acceso a mensajes almacenados. |
+| <mark>MUA (Mail User Agent)</mark> | <mark>Redacción, envío y lectura de mensajes.</mark> |
+| <mark>MSA (Mail Submission Agent)</mark> | <mark>Aceptación de mensajes enviados por usuarios y aplicación de políticas de envío.</mark> |
+| <mark>MTA (Mail Transfer Agent)</mark> | <mark>Transferencia y encaminamiento entre servidores.</mark> |
+| <mark>MDA (Mail Delivery Agent)</mark> | <mark>Entrega al buzón de destino.</mark> |
+| <mark>MAA (Mail Access Agent)</mark> | <mark>Acceso a mensajes almacenados.</mark> |
 
 **Flujo de envío y recepción**
 
@@ -60,13 +60,13 @@ Webmail: HTTPS entre navegador y aplicación web. Spool: almacenamiento de colas
 
 ### 1.2. Formato del mensaje
 
-RFC 5322 sucede a RFC 2822 y RFC 822: cabeceras y cuerpo separados por una línea vacía. El sobre SMTP es independiente de las cabeceras.
+<mark>RFC 5322 sucede a RFC 2822 y RFC 822: cabeceras y cuerpo separados por una línea vacía. El sobre SMTP es independiente de las cabeceras.</mark>
 
 | Cabecera | Función |
 | --- | --- |
 | From, To, Cc | Remitente y destinatarios visibles. |
 | Date, Subject | Fecha de origen y asunto. |
-| Message-ID | Identificador del mensaje. |
+| <mark>Message-ID</mark> | <mark>Identificador del mensaje.</mark> |
 | In-Reply-To, References | Relaciones entre mensajes de una conversación. |
 | Reply-To | Dirección sugerida para responder. |
 | Received | Trazabilidad de saltos de transporte. |
@@ -84,20 +84,20 @@ MIME (Multipurpose Internet Mail Extensions, RFC 2045 y siguientes) permite repr
 | Content-Transfer-Encoding | Codificación de transferencia: 7bit, 8bit, binary, quoted-printable o base64. |
 | Content-Disposition | Presentación como adjunto o contenido en línea. |
 
-Base64 representa datos binarios mediante caracteres ASCII; no proporciona cifrado.
+<mark>Base64 representa datos binarios mediante caracteres ASCII; no proporciona cifrado.</mark>
 
 ### 1.3. SMTP y ESMTP
 
-Exchange ActiveSync sincroniza correo, contactos y calendarios de Microsoft Exchange normalmente mediante HTTPS. QMTP (Quick Mail Transfer Protocol): puerto 209 registrado; protocolo alternativo minoritario.
+<mark>Exchange ActiveSync sincroniza correo, contactos y calendarios de Microsoft Exchange normalmente mediante HTTPS. QMTP (Quick Mail Transfer Protocol): puerto 209 registrado; protocolo alternativo minoritario.</mark>
 
 SMTP (Simple Mail Transfer Protocol, RFC 5321) transfiere mensajes. ODMR (On-Demand Mail Relay, RFC 2645) permite entrega a sistemas con conectividad intermitente. RFC 2142: buzones POSTMASTER (SMTP), HOSTMASTER (DNS), WEBMASTER o WWW (HTTP). ESMTP negocia extensiones mediante `EHLO` en lugar de `HELO`.
 
 | Puerto TCP | Uso habitual |
 | --- | --- |
-| 25 | Transferencia entre MTA; puede negociar STARTTLS. |
-| 587 | Envío autenticado de clientes, habitualmente con STARTTLS. |
-| 465 | Envío de mensajes mediante TLS implícito. |
-| 2525 | Alternativa de algunos proveedores, no puerto estándar de submission. |
+| <mark>25</mark> | <mark>Transferencia entre MTA; puede negociar STARTTLS.</mark> |
+| <mark>587</mark> | <mark>Envío autenticado de clientes, habitualmente con STARTTLS.</mark> |
+| <mark>465</mark> | <mark>Envío de mensajes mediante TLS implícito.</mark> |
+| <mark>2525</mark> | <mark>Alternativa de algunos proveedores, no puerto estándar de submission.</mark> |
 
 `STARTTLS` inicia TLS (Transport Layer Security) sobre una conexión existente sin cambiar de puerto. La extensión SMTP AUTH permite autenticar al cliente; los mecanismos PLAIN y LOGIN no cifran por sí mismos las credenciales.
 
@@ -116,7 +116,7 @@ Respuestas SMTP: 2xx éxito, 3xx información adicional, 4xx fallo temporal, 5xx
 
 ### 1.4. POP3
 
-POP3 (Post Office Protocol version 3) permite recuperar mensajes de un buzón. Utiliza TCP 110 (con posibilidad de negociar TLS mediante `STLS`) o TCP 995 (TLS implícito).
+<mark>POP3 (Post Office Protocol version 3) permite recuperar mensajes de un buzón. Utiliza TCP 110 (con posibilidad de negociar TLS mediante `STLS`) o TCP 995 (TLS implícito).</mark>
 
 | Comando | Función |
 | --- | --- |
@@ -132,7 +132,7 @@ POP3 no obliga a borrar mensajes descargados; las marcas de eliminación se apli
 
 ### 1.5. IMAP
 
-IMAP (Internet Message Access Protocol) permite gestionar buzones y carpetas en el servidor. IMAP4rev2 se especifica en RFC 9051; IMAP4rev1 sigue presente en instalaciones. Utiliza TCP 143 (con posibilidad de negociar TLS mediante `STARTTLS`) o TCP 993 (TLS implícito).
+<mark>IMAP (Internet Message Access Protocol) permite gestionar buzones y carpetas en el servidor. IMAP4rev2 se especifica en RFC 9051; IMAP4rev1 sigue presente en instalaciones. Utiliza TCP 143 (con posibilidad de negociar TLS mediante `STARTTLS`) o TCP 993 (TLS implícito).</mark>
 
 | Comando | Función |
 | --- | --- |
@@ -159,9 +159,9 @@ IMAP conserva carpetas e indicadores en servidor y facilita sincronización mult
 | Zimbra, HCL Domino | Correo y colaboración. |
 | Outlook, Thunderbird | Clientes de usuario. |
 
-Mbox almacena varios mensajes en un archivo; Maildir utiliza archivos individuales y directorios. En Postfix, `/etc/postfix/main.cf` contiene parámetros generales y `master.cf` define servicios. Dovecot utiliza habitualmente `/etc/dovecot/`. Las rutas dependen de distribución.
+<mark>Mbox almacena varios mensajes en un archivo; Maildir utiliza archivos individuales y directorios. En Postfix, `/etc/postfix/main.cf` contiene parámetros generales y `master.cf` define servicios. Dovecot utiliza habitualmente `/etc/dovecot/`. Las rutas dependen de distribución.</mark>
 
-Postfix: `smtp_helo_name` define nombre HELO/EHLO del cliente saliente; `smtpd_banner`, saludo 220 del servidor receptor; `myhostname`, nombre del sistema y valor predeterminado de `smtp_helo_name`.
+<mark>Postfix: `smtp_helo_name` define nombre HELO/EHLO del cliente saliente; `smtpd_banner`, saludo 220 del servidor receptor; `myhostname`, nombre del sistema y valor predeterminado de `smtp_helo_name`.</mark>
 
 | Operación | Ejemplo |
 | --- | --- |
@@ -176,7 +176,7 @@ Administración: alias, cuotas, certificados, colas, filtros y copias. Un open r
 
 ### 2.2. DNS aplicado al correo
 
-Para entregar un mensaje, el servidor emisor consulta los registros MX del dominio destinatario. Prueba antes los de menor valor numérico. Si no existen registros MX, SMTP puede intentar la entrega usando las direcciones del propio dominio. Un MX nulo es distinto: el dominio declara expresamente que no acepta correo.
+<mark>Para entregar un mensaje, el servidor emisor consulta los registros MX del dominio destinatario. Prueba antes los de menor valor numérico. Si no existen registros MX, SMTP puede intentar la entrega usando las direcciones del propio dominio.</mark> Un MX nulo es distinto: el dominio declara expresamente que no acepta correo.
 
 | Registro | Función |
 | --- | --- |
@@ -194,15 +194,15 @@ Para entregar un mensaje, el servidor emisor consulta los registros MX del domin
 
 | Mecanismo | Función |
 | --- | --- |
-| SPF (Sender Policy Framework) | Comprueba si la IP emisora está autorizada para la identidad SMTP evaluada. |
-| DKIM (DomainKeys Identified Mail) | Firma cabeceras seleccionadas y cuerpo; publica clave mediante DNS. |
-| DMARC (Domain-based Message Authentication, Reporting and Conformance) | Exige alineación del dominio From con SPF o DKIM válidos y publica política. |
-| ARC (Authenticated Received Chain) | Conserva resultados de autenticación a través de intermediarios mediante una cadena firmada. |
-| DANE (DNS-based Authentication of Named Entities) | Usa TLSA protegido por DNSSEC para autenticar TLS. |
-| MTA-STS | Publica una política de transporte SMTP con TLS y validación de certificados. |
-| TLS-RPT | Informa de fallos de transporte TLS. |
+| <mark>SPF (Sender Policy Framework)</mark> | <mark>Comprueba si la IP emisora está autorizada para la identidad SMTP evaluada.</mark> |
+| <mark>DKIM (DomainKeys Identified Mail)</mark> | <mark>Firma cabeceras seleccionadas y cuerpo; publica clave mediante DNS.</mark> |
+| <mark>DMARC (Domain-based Message Authentication, Reporting and Conformance)</mark> | <mark>Exige alineación del dominio From con SPF o DKIM válidos y publica política.</mark> |
+| <mark>ARC (Authenticated Received Chain)</mark> | <mark>Conserva resultados de autenticación a través de intermediarios mediante una cadena firmada.</mark> |
+| <mark>DANE (DNS-based Authentication of Named Entities)</mark> | <mark>Usa TLSA protegido por DNSSEC para autenticar TLS.</mark> |
+| <mark>MTA-STS</mark> | <mark>Publica una política de transporte SMTP con TLS y validación de certificados.</mark> |
+| <mark>TLS-RPT</mark> | <mark>Informa de fallos de transporte TLS.</mark> |
 
-DMARC exige SPF o DKIM válido y alineado, no ambos. Políticas: none, quarantine, reject. SPF puede fallar en reenvíos; DKIM si se modifica contenido firmado. ARC no garantiza confianza por sí solo.
+<mark>DMARC exige SPF o DKIM válido y alineado, no ambos. Políticas: none, quarantine, reject. SPF puede fallar en reenvíos; DKIM si se modifica contenido firmado. ARC no garantiza confianza por sí solo.</mark>
 
 TLS protege saltos de transporte; S/MIME y OpenPGP permiten firma y cifrado extremo a extremo. Antispam, antivirus y MFA complementan la protección.
 
@@ -210,15 +210,15 @@ TLS protege saltos de transporte; S/MIME y OpenPGP permiten firma y cifrado extr
 
 ### 3.1. Fundamentos
 
-Un <u>contenedor</u> es un entorno aislado que comparte el núcleo anfitrión compatible. Una VM utiliza un núcleo invitado independiente.
+<mark>Un <u>contenedor</u> es un entorno aislado que comparte el núcleo anfitrión compatible. Una VM utiliza un núcleo invitado independiente.</mark>
 
-Linux: namespaces aíslan recursos; cgroups limitan y contabilizan recursos; capabilities dividen privilegios; seccomp restringe llamadas al sistema; SELinux y AppArmor aplican control obligatorio.
+<mark>Linux: namespaces aíslan recursos; cgroups limitan y contabilizan recursos; capabilities dividen privilegios; seccomp restringe llamadas al sistema; SELinux y AppArmor aplican control obligatorio.</mark>
 
 ![Comparación de máquinas virtuales con sistemas invitados independientes y contenedores que comparten el núcleo anfitrión.](../../recursos/imagenes/vm-contenedores-capas.svg)
 
 ### 3.2. Imágenes, registros y estándares
 
-Imagen: capas de solo lectura y metadatos. Contenedor: instancia de imagen, normalmente con capa escribible.
+<mark>Imagen: capas de solo lectura y metadatos. Contenedor: instancia de imagen, normalmente con capa escribible.</mark>
 
 | Elemento | Función |
 | --- | --- |
@@ -237,7 +237,7 @@ Docker Engine utiliza una arquitectura cliente-servidor; Podman permite ejecuci�
 
 | Instrucción | Función |
 | --- | --- |
-| `FROM` | Imagen base o scratch. |
+| <mark>`FROM`</mark> | <mark>Imagen base o scratch.</mark> |
 | `RUN` | Ejecutar durante construcción. |
 | `COPY` | Copiar desde contexto o etapa de construcción. |
 | `ADD` | Copia con capacidades adicionales, como extracción de archivos locales tar. |
@@ -248,9 +248,9 @@ Docker Engine utiliza una arquitectura cliente-servidor; Podman permite ejecuci�
 | `EXPOSE` | Documentar puerto; no lo publica. |
 | `VOLUME` | Declarar punto de montaje. |
 | `ENTRYPOINT` | Ejecutable de entrada, sustituible con opción explícita. |
-| `CMD` | Comando o argumentos predeterminados. |
+| <mark>`CMD`</mark> | <mark>Comando o argumentos predeterminados.</mark> |
 
-`docker build -t` construye una imagen y le asigna nombre/etiqueta. No todas las instrucciones generan capas de sistema de archivos. Las construcciones multietapa permiten separar construcción y ejecución.
+<mark>`docker build -t` construye una imagen y le asigna nombre/etiqueta. No todas las instrucciones generan capas de sistema de archivos. Las construcciones multietapa permiten separar construcción y ejecución.</mark>
 
 ### 3.4. Ciclo de vida y comandos
 
@@ -276,20 +276,20 @@ Docker Engine utiliza una arquitectura cliente-servidor; Podman permite ejecuci�
 | `docker import` | Crea imagen desde sistema de archivos exportado. |
 | `docker volume ls`, `docker network ls` | Lista volúmenes y redes. |
 
-Opciones: `-i` mantiene entrada abierta; `-t` asigna pseudoterminal; `-d` ejecuta en segundo plano; `--name` asigna nombre; `-p` publica puerto anfitrión:contenedor; `-v` y `--mount` montan almacenamiento.
+<mark>Opciones: `-i` mantiene entrada abierta; `-t` asigna pseudoterminal; `-d` ejecuta en segundo plano; `--name` asigna nombre; `-p` publica puerto anfitrión:contenedor; `-v` y `--mount` montan almacenamiento.</mark>
 
 ### 3.5. Persistencia, redes y Compose
 
 | Almacenamiento | Característica |
 | --- | --- |
-| Capa escribible | Asociada al ciclo de vida del contenedor. |
-| Volumen | Almacenamiento gestionado por el motor. |
-| Bind mount | Montaje de ruta del anfitrión. |
-| tmpfs | Almacenamiento temporal en memoria, según plataforma. |
+| <mark>Capa escribible</mark> | <mark>Asociada al ciclo de vida del contenedor.</mark> |
+| <mark>Volumen</mark> | <mark>Almacenamiento gestionado por el motor.</mark> |
+| <mark>Bind mount</mark> | <mark>Montaje de ruta del anfitrión.</mark> |
+| <mark>tmpfs</mark> | <mark>Almacenamiento temporal en memoria, según plataforma.</mark> |
 
-Redes: bridge (puente virtual), host (red anfitriona), none (sin conectividad ordinaria), overlay (conecta nodos compatibles).
+<mark>Redes: bridge (puente virtual), host (red anfitriona), none (sin conectividad ordinaria), overlay (conecta nodos compatibles).</mark>
 
-Docker Compose define servicios, redes y volúmenes en YAML (`compose.yaml`); no equivale por sí solo a orquestación distribuida.
+<mark>Docker Compose define servicios, redes y volúmenes en YAML (`compose.yaml`); no equivale por sí solo a orquestación distribuida.</mark>
 
 | Comando | Función |
 | --- | --- |
@@ -304,7 +304,7 @@ Las copias deben proteger volúmenes y configuración con consistencia de aplica
 
 ### 4.1. Arquitectura Kubernetes
 
-Kubernetes mantiene el estado deseado de cargas distribuidas. Un clúster contiene plano de control y nodos de ejecución.
+<mark>Kubernetes mantiene el estado deseado de cargas distribuidas. Un clúster contiene plano de control y nodos de ejecución.</mark>
 
 **Componentes de un clúster Kubernetes**
 
@@ -352,7 +352,7 @@ flowchart TD
 | etcd | Almacenamiento del estado del clúster. |
 | kube-scheduler | Selección de nodos para Pods pendientes. |
 | kube-controller-manager | Bucles de reconciliación. |
-| kubelet | Gestión de Pods asignados al nodo. |
+| <mark>kubelet</mark> | <mark>Gestión de Pods asignados al nodo.</mark> |
 | Runtime | Ejecución de contenedores mediante CRI. |
 | kube-proxy | Implementación de conectividad de Services cuando se utiliza. |
 | CNI (Container Network Interface) | Integración de red de contenedores. |
@@ -362,31 +362,31 @@ flowchart TD
 
 | Objeto | Función |
 | --- | --- |
-| Pod | Unidad mínima desplegable; comparte red y volúmenes definidos. |
+| <mark>Pod</mark> | <mark>Unidad mínima desplegable; comparte red y volúmenes definidos.</mark> |
 | ReplicaSet | Mantiene número de réplicas. |
 | Deployment | Gestiona ReplicaSets y actualizaciones declarativas. |
 | StatefulSet | Identidades y almacenamiento estable para cargas con estado. |
 | DaemonSet | Ejecuta Pods en nodos seleccionados. |
-| Job / CronJob | Trabajos finitos o programados. |
+| <mark>Job / CronJob</mark> | <mark>Trabajos finitos o programados.</mark> |
 | Namespace | Ámbito lógico de recursos, no aislamiento completo de seguridad. |
-| ConfigMap / Secret | Configuración y datos sensibles; Secret no implica cifrado en reposo. |
+| <mark>ConfigMap / Secret</mark> | <mark>Configuración y datos sensibles; Secret no implica cifrado en reposo.</mark> |
 | PV (PersistentVolume) / PVC (PersistentVolumeClaim) | Recursos de almacenamiento persistente y solicitudes. |
 | StorageClass | Clase y aprovisionamiento de almacenamiento. |
 
-ReplicationController es histórico; Deployment y ReplicaSet se utilizan para cargas sin estado. Los Pods se recrean, no se migran en vivo.
+<mark>ReplicationController es histórico; Deployment y ReplicaSet se utilizan para cargas sin estado. Los Pods se recrean, no se migran en vivo.</mark>
 
-Service admite TCP (predeterminado), UDP y SCTP cuando existe soporte; campo `spec.ports[].protocol`. HTTP y HTTPS son protocolos de aplicación.
+<mark>Service admite TCP (predeterminado), UDP y SCTP cuando existe soporte; campo `spec.ports[].protocol`. HTTP y HTTPS son protocolos de aplicación.</mark>
 
 ### 4.3. Acceso y escalado
 
 | Recurso | Función |
 | --- | --- |
 | Service | Punto de acceso estable a un conjunto de destinos, normalmente Pods. |
-| ClusterIP | Service predeterminado, acceso interno estable. |
+| <mark>ClusterIP</mark> | <mark>Service predeterminado, acceso interno estable.</mark> |
 | NodePort | Publicación en puertos de nodos. |
 | LoadBalancer | Integración con balanceador externo cuando existe soporte. |
 | ExternalName | Alias DNS hacia nombre externo. |
-| Ingress | Reglas de acceso HTTP/HTTPS mediante controlador. |
+| <mark>Ingress</mark> | <mark>Reglas de acceso HTTP/HTTPS mediante controlador.</mark> |
 | Gateway API | Modelo extensible de encaminamiento mediante recursos y controladores. |
 | HorizontalPodAutoscaler (HPA) | Escalado horizontal según métricas. |
 | NetworkPolicy | Restricciones de tráfico con plugin compatible. |
@@ -397,11 +397,11 @@ Service admite TCP (predeterminado), UDP y SCTP cuando existe soporte; campo `sp
 | `readinessProbe` | Determina si recibe tráfico; un fallo no implica reinicio. |
 | `livenessProbe` | Comprueba vitalidad; fallos repetidos pueden causar reinicio. |
 
-Requests: intervienen en planificación; limits: restringen recursos. En un Deployment con actualización gradual, `maxSurge` limita los Pods adicionales y `maxUnavailable` limita los que pueden faltar respecto a las réplicas deseadas. Helm empaqueta aplicaciones en charts; Docker Swarm es otra alternativa.
+<mark>Requests: intervienen en planificación; limits: restringen recursos. En un Deployment con actualización gradual, `maxSurge` limita los Pods adicionales y `maxUnavailable` limita los que pueden faltar respecto a las réplicas deseadas. Helm empaqueta aplicaciones en charts; Docker Swarm es otra alternativa.</mark>
 
 ### 4.4. Comandos de administración
 
-Los manifiestos YAML declaran recursos mediante `apiVersion`, `kind`, `metadata` y normalmente `spec`.
+<mark>Los manifiestos YAML declaran recursos mediante `apiVersion`, `kind`, `metadata` y normalmente `spec`.</mark>
 
 | Comando | Función |
 | --- | --- |
@@ -426,7 +426,7 @@ Seguridad: RBAC, cuentas de servicio, políticas de admisión, protección de se
 
 ### 5.1. Arquitectura y diseño
 
-Los <u>microservicios</u> se despliegan independientemente y se organizan por capacidades de negocio. DDD (Domain-Driven Design) utiliza bounded context para delimitar el significado coherente de un modelo.
+<mark>Los <u>microservicios</u> se despliegan independientemente y se organizan por capacidades de negocio. DDD (Domain-Driven Design) utiliza bounded context para delimitar el significado coherente de un modelo.</mark>
 
 | Monolito modular | Microservicios |
 | --- | --- |
@@ -448,7 +448,7 @@ Cada servicio controla datos y contratos; no exige una base física exclusiva.
 | Mensajería | Colas y publicación/suscripción. |
 | Eventos | Notificación de hechos ocurridos. |
 
-Comunicación síncrona: respuesta inmediata y dependencia temporal. Asíncrona: desacoplamiento de productores y consumidores. Kafka, RabbitMQ, ActiveMQ y Pub/Sub son tecnologías de mensajería.
+<mark>Comunicación síncrona: respuesta inmediata y dependencia temporal. Asíncrona: desacoplamiento de productores y consumidores. Kafka, RabbitMQ, ActiveMQ y Pub/Sub son tecnologías de mensajería.</mark>
 
 Descubrimiento: DNS, Eureka u orquestador. API Gateway centraliza acceso externo y encaminamiento. Service mesh gestiona comunicación entre servicios, con plano de control y de datos.
 
@@ -459,12 +459,12 @@ Istio y Linkerd: service mesh. Envoy: proxy. Netflix OSS histórico: Eureka (des
 | Patrón | Función |
 | --- | --- |
 | CQRS (Command Query Responsibility Segregation) | Separa modelos de escritura y consulta. |
-| Event Sourcing | Conserva eventos como fuente del estado. |
+| <mark>Event Sourcing</mark> | <mark>Conserva eventos como fuente del estado.</mark> |
 | 2PC (Two-Phase Commit) | Protocolo de confirmación distribuida en fases de preparación y confirmación. |
 | [Saga](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia) | Permite compensar efectos de operaciones locales que ya se confirmaron. |
 | Transactional outbox | Registra cambios y eventos pendientes en una transacción local. |
 
-CQRS puede utilizarse sin Event Sourcing. 2PC coordina la confirmación conjunta de una transacción distribuida. Al operar una saga conviene registrar los pasos confirmados y el resultado de cada compensación para poder investigar los fallos sin confundir los estados intermedios con el estado final.
+<mark>CQRS puede utilizarse sin Event Sourcing. 2PC coordina la confirmación conjunta de una transacción distribuida. Al operar una saga conviene registrar los pasos confirmados y el resultado de cada compensación para poder investigar los fallos sin confundir los estados intermedios con el estado final.</mark>
 
 Orquestación: coordinador central; coreografía: coordinación por eventos.
 
@@ -474,20 +474,20 @@ Orquestación: coordinador central; coreografía: coordinación por eventos.
 | --- | --- |
 | Timeout | Limitar espera de una operación. |
 | Retry | Reintentar fallos temporales con un límite de intentos y esperas entre ellos (backoff). El jitter introduce una variación aleatoria para evitar reintentos simultáneos. |
-| Circuit breaker | Interrumpir llamadas ante fallos repetidos. |
+| <mark>Circuit breaker</mark> | <mark>Interrumpir llamadas ante fallos repetidos.</mark> |
 | [Bulkhead](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia) | Separar recursos para que la saturación de un servicio no agote los de otro. |
 | Rate limiting | Limitar frecuencia de peticiones. |
-| Idempotencia | Repetir una operación sin alterar su efecto previsto. |
+| <mark>Idempotencia</mark> | <mark>Repetir una operación sin alterar su efecto previsto.</mark> |
 
-Escalado vertical: más recursos por instancia; horizontal: más instancias. Circuit breaker: closed (permite), open (interrumpe), half-open (prueba recuperación).
+<mark>Escalado vertical: más recursos por instancia; horizontal: más instancias. Circuit breaker: closed (permite), open (interrumpe), half-open (prueba recuperación).</mark>
 
 ### 5.5. Despliegue, observabilidad y seguridad
 
-CI/CD e IaC automatizan despliegues. Un rolling update sustituye instancias gradualmente y un canary expone la versión nueva a una parte del tráfico. En blue-green se conmuta entre dos entornos completos. Si el entorno anterior sigue operativo y los datos son compatibles, se puede revertir el despliegue redirigiendo el tráfico hacia ese entorno.
+<mark>CI/CD e IaC automatizan despliegues. Un rolling update sustituye instancias gradualmente y un canary expone la versión nueva a una parte del tráfico.</mark> En blue-green se conmuta entre dos entornos completos. Si el entorno anterior sigue operativo y los datos son compatibles, se puede revertir el despliegue redirigiendo el tráfico hacia ese entorno.
 
 | Señal | Herramientas y función |
 | --- | --- |
-| Métricas | Prometheus: series temporales y PromQL. |
+| <mark>Métricas</mark> | <mark>Prometheus: series temporales y PromQL.</mark> |
 | Logs | Elasticsearch u otros sistemas de agregación. |
 | Trazas | Jaeger: seguimiento distribuido. |
 | Telemetría | OpenTelemetry: instrumentación, recopilación y exportación de métricas, logs y trazas. |
@@ -501,7 +501,7 @@ Seguridad: identidad, mínimo privilegio, TLS mutuo y secretos. OAuth 2.0: autor
 
 ### 6.1. Características esenciales
 
-La <u>computación en la nube</u> permite acceso bajo demanda a recursos compartidos configurables. NIST SP 800-145 define cinco características esenciales: autoservicio bajo demanda, acceso amplio por red, agrupación de recursos, elasticidad rápida y servicio medido. Elasticidad adapta capacidad a demanda; escalabilidad permite aumentarla.
+<mark>La <u>computación en la nube</u> permite acceso bajo demanda a recursos compartidos configurables. NIST SP 800-145 define cinco características esenciales: autoservicio bajo demanda, acceso amplio por red, agrupación de recursos, elasticidad rápida y servicio medido. Elasticidad adapta capacidad a demanda; escalabilidad permite aumentarla.</mark>
 
 ### 6.2. Modelos de servicio
 
@@ -513,20 +513,20 @@ La <u>computación en la nube</u> permite acceso bajo demanda a recursos compart
 | CaaS (Containers as a Service) | Imágenes, cargas y configuración de contenedores. |
 | FaaS (Function as a Service) | Código de funciones, eventos y permisos. |
 
-Los tres modelos principales de NIST son IaaS, PaaS y SaaS. Serverless abstrae administración de servidores; no elimina su existencia. KaaS: Kubernetes gestionado.
+<mark>Los tres modelos principales de NIST son IaaS, PaaS y SaaS. Serverless abstrae administración de servidores; no elimina su existencia. KaaS: Kubernetes gestionado.</mark>
 
 ![Capas de gestión de una instalación local, IaaS, PaaS y SaaS, indicando cliente o proveedor en cada capa.](../../recursos/imagenes/cloud-responsabilidades.svg)
 
 ### 6.3. Nubes privadas, públicas e híbridas
 
-Según los modelos de despliegue definidos en NIST SP 800-145, la infraestructura en la nube se clasifica en cuatro tipos según quién accede a ella, dónde se aloja y cómo se gestiona.
+<mark>Según los modelos de despliegue definidos en NIST SP 800-145, la infraestructura en la nube se clasifica en cuatro tipos según quién accede a ella, dónde se aloja y cómo se gestiona.</mark>
 
 | Modelo de despliegue | Titularidad y acceso | Ubicación y gestión habitual |
 | --- | --- | --- |
-| Nube pública | Uso abierto al público general o a múltiples organizaciones (multitenant). | Alojada y operada fuera de la organización por un proveedor externo. |
-| Nube privada | Uso exclusivo de una única organización. | Local (on-premises) o alojada y gestionada por un tercero en infraestructura dedicada. |
-| Nube comunitaria | Uso compartido por organizaciones con requisitos, misión o cumplimiento comunes. | Gestionada por una o varias organizaciones de la comunidad o por un tercero. |
-| Nube híbrida | Dos o más nubes diferenciadas (privada, comunitaria o pública) integradas. | Conectadas mediante tecnología que permite portabilidad de datos y aplicaciones. |
+| <mark>Nube pública</mark> | <mark>Uso abierto al público general o a múltiples organizaciones (multitenant).</mark> | <mark>Alojada y operada fuera de la organización por un proveedor externo.</mark> |
+| <mark>Nube privada</mark> | <mark>Uso exclusivo de una única organización.</mark> | <mark>Local (on-premises) o alojada y gestionada por un tercero en infraestructura dedicada.</mark> |
+| <mark>Nube comunitaria</mark> | <mark>Uso compartido por organizaciones con requisitos, misión o cumplimiento comunes.</mark> | <mark>Gestionada por una o varias organizaciones de la comunidad o por un tercero.</mark> |
+| <mark>Nube híbrida</mark> | <mark>Dos o más nubes diferenciadas (privada, comunitaria o pública) integradas.</mark> | <mark>Conectadas mediante tecnología que permite portabilidad de datos y aplicaciones.</mark> |
 
 La **nube pública** reduce la inversión inicial y aporta elasticidad rápida bajo pago por uso al delegar el mantenimiento físico en el proveedor, a cambio de menor control sobre la infraestructura subyacente y mayor exposición a dependencia de proveedor. La **nube privada** prioriza el control, el aislamiento, la personalización y el cumplimiento normativo estricto, pero exige mayor inversión y capacidad operativa propia (por ejemplo, plataformas como OpenStack).
 
@@ -534,7 +534,7 @@ La **nube híbrida** combina ambos enfoques conservando la identidad propia de c
 
 ### 6.4. Plataformas y servicios
 
-Amazon Web Services (AWS), Microsoft Azure y Google Cloud Platform (GCP) ofrecen infraestructura y plataformas gestionadas.
+<mark>Amazon Web Services (AWS), Microsoft Azure y Google Cloud Platform (GCP) ofrecen infraestructura y plataformas gestionadas.</mark>
 
 **Cómputo y almacenamiento**
 
@@ -545,7 +545,7 @@ Amazon Web Services (AWS), Microsoft Azure y Google Cloud Platform (GCP) ofrecen
 | Bloques | Amazon EBS | Azure Managed Disks | Persistent Disk |
 | Archivos | Amazon EFS | Azure Files | Filestore |
 | Aplicaciones PaaS | AWS Elastic Beanstalk | Azure App Service | App Engine |
-| Kubernetes gestionado | Amazon EKS | Azure AKS | Google GKE |
+| <mark>Kubernetes gestionado</mark> | <mark>Amazon EKS</mark> | <mark>Azure AKS</mark> | <mark>Google GKE</mark> |
 | Funciones serverless | AWS Lambda | Azure Functions | Cloud Run functions |
 
 EC2 significa Elastic Compute Cloud; S3, Simple Storage Service; EBS, Elastic Block Store; EKS, Elastic Kubernetes Service; AKS, Azure Kubernetes Service; y GKE, Google Kubernetes Engine. Cloud Run functions es la denominación de las funciones anteriormente conocidas como Cloud Functions.
@@ -590,7 +590,7 @@ OpenShift: plataforma basada en Kubernetes. Cloud Foundry y Heroku: plataformas 
 | Operación | Inventario, métricas, registros, alertas e infraestructura como código (IaC). |
 | Costes | Etiquetas, presupuestos, cuotas y dimensionamiento. |
 
-Región: ámbito geográfico; zona de disponibilidad: separación de fallos según proveedor. FinOps: gestión económica y técnica del consumo. Considerar dependencia de proveedor, portabilidad, residencia de datos y ENS. La redundancia no sustituye backup.
+<mark>Región: ámbito geográfico; zona de disponibilidad: separación de fallos según proveedor. FinOps: gestión económica y técnica del consumo. Considerar dependencia de proveedor, portabilidad, residencia de datos y ENS. La redundancia no sustituye backup.</mark>
 
 ## Fuentes normativas y oficiales
 
