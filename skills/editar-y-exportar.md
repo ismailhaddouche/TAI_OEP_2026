@@ -141,6 +141,6 @@ El volumen Flashcards usa A4 vertical, portada común, ribetes de bloque, firma 
 
 Si falla la validación, corrige el archivo y vuelve a ejecutar los controles de fuentes. Si falla la exportación, revisa el mensaje del generador y las dependencias. Si falla la publicación, comprueba los registros del trabajo `publicar` y el estado de la release. No publiques una versión parcial ni edites los PDF generados como sustituto de corregir las fuentes. La versión anterior permanece disponible hasta que una nueva release completa se publica.
 
-## Apps de apuntes, tests, supuestos prácticos y flashcards
+## Apps de apuntes, tests, supuestos prácticos, flashcards y exámenes oficiales
 
-La [guía de las apps](app-web.md) describe la prueba en local y su publicación conjunta en GitHub Pages.
+La [guía de las apps](app-web.md) describe la prueba en local y su publicación conjunta en GitHub Pages. Los exámenes oficiales se distribuyen como archivo histórico JSON y app; no forman un sexto PDF.

@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Simula exámenes oficiales de ingreso libre al cuerpo TAI, con las preguntas de reserva y las plantillas definitivas.">
+  <title>Exámenes oficiales TAI AGE</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/tortuga.svg">
+  <link rel="stylesheet" href="../assets/base.css">
+  <link rel="stylesheet" href="../assets/quiz.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../"><img src="../assets/tortuga.svg" width="58" height="40" alt=""><span>Grupo TAI AGE</span></a>
+      <nav aria-label="Apps de estudio">
+        <a href="../apuntes/">Apuntes</a>
+        <a href="../tests/">Tests</a>
+        <a href="../practico/">Supuestos</a>
+        <a href="../flashcards/">Flashcards</a>
+        <a href="./" aria-current="page">Exámenes</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="page-intro">
+      <h1>Exámenes oficiales TAI AGE</h1>
+      <p class="intro">Resuelve los cuadernillos oficiales en su orden original y corrige con las plantillas definitivas.</p>
+    </div>
+    <p id="load-status" class="status" role="status">Cargando los exámenes…</p>
+    <noscript>Activa JavaScript para resolver los exámenes.</noscript>
+
+    <form id="setup" class="panel stack setup" hidden autocomplete="off">
+      <div class="setup-fields">
+        <div class="stack selector">
+          <label for="exam-select">Examen</label>
+          <select id="exam-select" required><option value="">Elige un examen</option></select>
+          <p id="exam-info" class="hint" aria-live="polite"></p>
+        </div>
+        <div class="stack selector">
+          <label for="case-select">Supuesto de la segunda parte</label>
+          <select id="case-select" required disabled><option value="">Elige un supuesto</option></select>
+        </div>
+      </div>
+      <fieldset>
+        <legend>Modo de corrección</legend>
+        <div class="modes">
+          <label class="choice">
+            <input type="radio" name="mode" value="immediate" checked>
+            <span>Pregunta a pregunta <small>Corrige al elegir una respuesta o dejarla en blanco.</small></span>
+          </label>
+          <label class="choice">
+            <input type="radio" name="mode" value="exam">
+            <span>Al finalizar el examen <small>Avanza, retrocede y cambia las respuestas sin ver la corrección.</small></span>
+          </label>
+        </div>
+      </fieldset>
+      <p class="hint">Las preguntas de reserva solo cuentan si sustituyen preguntas ordinarias anuladas. Cada tres errores descuentan un acierto. Las respuestas en blanco no penalizan.</p>
+      <div><button id="start" type="submit" class="primary" disabled>Empezar examen</button></div>
+    </form>
+
+    <section id="quiz" class="quiz-layout session" hidden aria-labelledby="position">
+      <div id="question-panel" class="panel study-content stack">
+        <div class="progress-group">
+          <div class="row"><p id="exam-title" class="status"></p><p id="answered" class="status push" role="status"></p></div>
+          <progress id="progress" aria-label="Preguntas decididas"></progress>
+          <p id="part-label" class="topic"></p>
+          <h2 id="position" tabindex="-1"></h2>
+          <div class="mobile-map"><button id="jump-map" type="button">Ir a las preguntas</button></div>
+        </div>
+        <div id="case-panel" class="row case-panel" hidden>
+          <p id="case-label" class="topic"></p>
+          <button id="open-case" type="button">Ver enunciado</button>
+        </div>
+        <section id="question-context" class="question-context" hidden aria-label="Contexto del supuesto"></section>
+        <div id="prompt" class="prompt literal"></div>
+        <fieldset id="choices" aria-describedby="prompt">
+          <legend class="visually-hidden">Elige una respuesta</legend>
+          <div id="options" class="stack options"></div>
+        </fieldset>
+        <div class="row">
+          <button id="blank" type="button">Dejar en blanco</button>
+          <span id="blank-status" class="status" role="status" hidden>En blanco</span>
+        </div>
+        <section id="feedback" class="feedback" hidden aria-live="polite">
+          <h3 id="verdict" tabindex="-1"></h3>
+          <p id="explanation" class="explanation"></p>
+        </section>
+        <div class="row controls">
+          <button id="previous" type="button">Anterior</button>
+          <button id="next" type="button">Siguiente</button>
+          <button id="finish" type="button" class="primary push">Finalizar examen</button>
+          <button id="back-summary" type="button" class="push" hidden>Ver resultado</button>
+        </div>
+      </div>
+
+      <aside class="panel stack question-map" aria-labelledby="map-heading">
+        <h3 id="map-heading" tabindex="-1">Preguntas</h3>
+        <p id="map-hint" class="hint"></p>
+        <div id="question-grid" class="question-grid" role="group" aria-labelledby="map-heading"></div>
+        <div id="map-pages" class="map-pages" hidden>
+          <button id="map-previous" type="button" aria-label="Mostrar preguntas anteriores">‹</button>
+          <p id="map-range" class="status" aria-live="polite"></p>
+          <button id="map-next" type="button" aria-label="Mostrar preguntas siguientes">›</button>
+        </div>
+        <button id="mark" type="button" aria-pressed="false">Marcar duda</button>
+        <button id="leave" type="button">Salir del examen</button>
+      </aside>
+    </section>
+
+    <dialog id="case-dialog" class="case-dialog" aria-labelledby="case-title">
+      <header class="row">
+        <h2 id="case-title"></h2>
+        <form method="dialog"><button type="submit" autofocus>Cerrar enunciado</button></form>
+      </header>
+      <div id="case-description" class="case-description"></div>
+    </dialog>
+    <dialog id="transition-dialog" class="case-dialog" aria-labelledby="transition-title">
+      <header class="row"><h2 id="transition-title">Comienza la segunda parte</h2></header>
+      <div class="case-description stack">
+        <p id="transition-case" class="topic"></p>
+        <p>Esta parte corresponde al supuesto que has elegido. Puedes consultar su enunciado completo y sus figuras en cualquier pregunta.</p>
+        <div class="row">
+          <button id="continue-practical" type="button" class="primary" autofocus>Continuar a la segunda parte</button>
+          <button id="cancel-practical" type="button">Volver a la primera parte</button>
+        </div>
+      </div>
+    </dialog>
+
+    <section id="summary" class="panel stack session" hidden aria-labelledby="summary-heading">
+      <h2 id="summary-heading" tabindex="-1">Resultado del examen</h2>
+      <p id="summary-exam" class="hint"></p>
+      <div class="result-grid">
+        <section class="panel stack result-part" aria-labelledby="theory-title">
+          <h3 id="theory-title">Primera parte · Teoría</h3>
+          <div>
+            <p id="theory-score" class="score"></p>
+            <p id="theory-linear" class="status"></p>
+          </div>
+          <ul id="theory-metrics" class="metrics" aria-label="Resultados de teoría"></ul>
+          <p id="theory-reserves" class="hint"></p>
+        </section>
+        <section id="practical-result" class="panel stack study-content result-part" aria-labelledby="practical-title">
+          <h3 id="practical-title">Segunda parte · Supuesto</h3>
+          <div>
+            <p id="practical-score" class="score"></p>
+            <p id="practical-linear" class="status"></p>
+          </div>
+          <ul id="practical-metrics" class="metrics" aria-label="Resultados del supuesto"></ul>
+          <p id="practical-reserves" class="hint"></p>
+        </section>
+      </div>
+      <p class="hint">Puntuación directa = aciertos − errores / 3. La escala sobre 10 es una equivalencia lineal orientativa; no es la calificación transformada oficial ni determina el aprobado.</p>
+      <div class="row">
+        <button id="review" type="button">Revisar todas las preguntas</button>
+        <button id="review-missed" type="button">Revisar errores y omisiones</button>
+      </div>
+      <div class="row summary-actions">
+        <button id="retry" class="primary" type="button">Repetir examen</button>
+        <button id="restart" type="button">Cambiar configuración</button>
+      </div>
+      <details class="official-sources">
+        <summary>Documentos oficiales</summary>
+        <ul id="source-links"></ul>
+      </details>
+    </section>
+  </main>
+</body>
+</html>

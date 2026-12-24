@@ -8,9 +8,9 @@ Material independiente y gratuito para preparar el ingreso libre en el Cuerpo de
 
 ## Practicar en línea
 
-<!-- FORK: sustituye la base https://ismailhaddouche.github.io/TAI_OEP_2026/ en los cuatro enlaces de esta tabla por la URL de Pages de tu copia. -->
+<!-- FORK: sustituye la base https://ismailhaddouche.github.io/TAI_OEP_2026/ en los cinco enlaces de esta tabla por la URL de Pages de tu copia. -->
 
-Las apps son un formato interactivo para estudiar los apuntes y practicar con los mismos tests, flashcards y supuestos prácticos del repositorio. El contenido también está disponible en los [PDF descargables](#descargar-los-cinco-pdf).
+Las apps permiten estudiar los apuntes y practicar con los mismos tests, flashcards y supuestos prácticos del repositorio, además de examinarte con los cuadernillos oficiales de convocatorias anteriores. El material original del grupo también está disponible en los [PDF descargables](#descargar-los-cinco-pdf).
 
 | App | Cómo se usa |
 | --- | --- |
@@ -18,8 +18,9 @@ Las apps son un formato interactivo para estudiar los apuntes y practicar con lo
 | [Tests TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/tests/) | Sortea preguntas por bloques o por tema. Corrige al momento o al finalizar y revisa los errores y las omisiones. |
 | [Supuestos prácticos TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/practico/) | Elige uno de los 15 casos de Desarrollo. Consulta el enunciado y el diagrama durante sus 20 preguntas y corrige al momento o al finalizar. |
 | [Flashcards TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/flashcards/) | Sortea tarjetas por bloques o por tema. Gira cada tarjeta y deslízala a la izquierda para repetirla o a la derecha si ya la sabes. Puedes deshacer la última decisión. |
+| [Exámenes oficiales TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/examenes/) | Elige el año, el modelo y uno de los dos supuestos. Responde en orden, con corrección inmediata o al finalizar, y obtén las puntuaciones de teoría y práctica con la plantilla definitiva. |
 
-Las cuatro apps comparten el estilo de cuaderno cuadriculado de los PDF, con contornos rectos, la tortuga con gorra del grupo y acentos del color correspondiente al bloque activo. Cada sesión dura hasta que reinicias, recargas o cierras la página. Las cuatro apps se reconstruyen automáticamente desde las fuentes con cada publicación.
+Las cinco apps comparten el estilo de cuaderno cuadriculado de los PDF, con contornos rectos, la tortuga con gorra del grupo y acentos del color correspondiente al bloque activo. Cada sesión dura hasta que reinicias, recargas o cierras la página. Las cinco apps se reconstruyen automáticamente desde las fuentes con cada publicación.
 
 ## Descargar los cinco PDF
 
@@ -53,6 +54,9 @@ El [programa oficial](skills/contenido.md) establece los 34 temas, distribuidos 
 | Test | Comprobar conocimientos con cuatro alternativas y una respuesta válida. | [Markdown](apuntes/tests/) |
 | Supuestos prácticos | Aplicar conocimientos de Desarrollo, con dos preguntas de Tecnología básica por caso y clave de respuestas. | [Markdown y diagramas](apuntes/practico/) |
 | Flashcards | Recuperar de memoria términos, tecnologías, fechas y datos. | [JSON](apuntes/flashcards/) |
+| Exámenes oficiales | Cuestionarios históricos de ingreso libre de 2023, 2024 (A) y 2026 (A), con reservas, ambos supuestos y plantillas definitivas. | [JSON](apuntes/examenes/) · [Capturas originales](recursos/examenes/) |
+
+Los exámenes oficiales son un archivo histórico del INAP, separado del material original del grupo y de los cinco PDF. Su app respeta el orden original y muestra las reservas; solo cuenta las que sustituyen a preguntas anuladas. La puntuación directa de cada parte resta un tercio por error, sin penalizar las preguntas en blanco. Se conservan los enunciados, alternativas y claves de su convocatoria, incluidas las preguntas anuladas; no se actualizan para adaptarlos al temario vigente.
 
 ## Autoría
 
@@ -87,8 +91,8 @@ No necesitas cambiar ningún identificador en el JavaScript, las rutas de imáge
 1. Crea tu copia con **Fork**. Puedes elegir otro nombre de repositorio.
 2. En **Actions**, habilita los workflows de tu copia. Si están restringidos por una organización, consulta sus permisos.
 3. En **Settings → Pages → Build and deployment → Source**, selecciona **GitHub Actions**. Si configuras el entorno `github-pages`, permite desplegar desde `main`.
-4. Haz un push a `main` o lanza **Actions → Publicar apps de estudio → Run workflow → main**. El workflow construye las cuatro apps y las publica juntas desde `dist/apps/`. No necesitas crear una rama `gh-pages`, subir los archivos generados ni configurar un token o secreto personal.
-5. Copia la URL que aparece en **Settings → Pages**. Normalmente es `https://TU_USUARIO.github.io/TU_REPOSITORIO/`; las cuatro apps están en `apuntes/`, `tests/`, `practico/` y `flashcards/`. Si el repositorio es el sitio de usuario o usas un dominio personalizado, usa directamente la URL que indica Pages.
+4. Haz un push a `main` o lanza **Actions → Publicar apps de estudio → Run workflow → main**. El workflow construye las cinco apps y las publica juntas desde `dist/apps/`. No necesitas crear una rama `gh-pages`, subir los archivos generados ni configurar un token o secreto personal.
+5. Copia la URL que aparece en **Settings → Pages**. Normalmente es `https://TU_USUARIO.github.io/TU_REPOSITORIO/`; las cinco apps están en `apuntes/`, `tests/`, `practico/`, `flashcards/` y `examenes/`. Si el repositorio es el sitio de usuario o usas un dominio personalizado, usa directamente la URL que indica Pages.
 
 Consulta la [guía oficial de publicación](https://docs.github.com/es/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) y la [guía de las apps](skills/app-web.md#publicar). Pages es público por defecto; la disponibilidad depende del plan y la configuración del repositorio.
 
@@ -97,7 +101,7 @@ Consulta la [guía oficial de publicación](https://docs.github.com/es/pages/get
 | Parámetro | Dónde | Qué cambiar en el fork |
 | --- | --- | --- |
 | Propietario y nombre del repositorio | [publicar-apps.yml](.github/workflows/publicar-apps.yml) | Nada: `github.server_url` y `github.repository` identifican automáticamente tu copia. `github.sha` fija los enlaces de cada exportación al commit correspondiente. |
-| Enlaces de las cuatro apps | [README.md](README.md#practicar-en-línea) | Cambia la base `https://ismailhaddouche.github.io/TAI_OEP_2026/` por la URL de Pages de tu copia, conservando las cuatro rutas. |
+| Enlaces de las cinco apps | [README.md](README.md#practicar-en-línea) | Cambia la base `https://ismailhaddouche.github.io/TAI_OEP_2026/` por la URL de Pages de tu copia, conservando las cinco rutas. |
 | Publicación opcional de PDF en Releases | [exportar-pdf.yml](.github/workflows/exportar-pdf.yml) | Por defecto, los forks reciben los PDF en Artifacts. Para publicar también tus Releases, crea una **variable de repositorio** llamada `PUBLICAR_PDF_EN_RELEASES` con valor `true` en **Settings → Secrets and variables → Actions → Variables**. No cambies la condición del original. |
 | Enlaces de descarga de los PDF | [README.md](README.md#descargar-los-cinco-pdf) | Si habilitas tus propias Releases, reemplaza la base de las seis URL de Releases por la de tu copia. Si no, deja claro que los enlaces corresponden al original y descarga tus PDF desde Artifacts. |
 | Enlaces al temario al generar en local | [configuracion.py](scripts/configuracion.py) | El valor por defecto es el repositorio original; puedes sustituirlo mediante las variables de entorno indicadas abajo, sin editar código. |

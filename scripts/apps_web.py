@@ -9,6 +9,7 @@ from urllib.parse import quote, unquote, urlsplit
 from .configuracion import origen_github
 from .pdf.programa import PRACTICE_COUNT
 from .pdf.estilo import COLORES_BLOQUES
+from .validar_examenes import leer_examenes
 from .pdf.validar_flashcards import leer_mazos
 from .pdf.validar_fuentes import validar_supuesto
 from .pdf.validar_tests import ENLACE, ROOT, inventario, leer_cuestionario, validar_anexo
@@ -104,11 +105,23 @@ def generar_colores_bloques(ruta):
     ruta.write_text("\n".join(reglas) + "\n", encoding="utf-8")
 
 
+def construir_examenes(examenes):
+    """Publicar el archivo oficial sin alterar sus preguntas, claves ni recursos."""
+    salida = SALIDA / "examenes"
+    # Reconstruir completamente para que no queden capturas o exámenes eliminados.
+    if salida.exists():
+        shutil.rmtree(salida)
+    shutil.copytree(ROOT / "apuntes" / "examenes" / "app", salida)
+    guardar_json(salida / "data.json", examenes)
+    shutil.copytree(ROOT / "recursos" / "examenes", salida / "recursos" / "examenes")
+
+
 def construir(repositorio, referencia, chromium=None):
     from .apps_apuntes import construir_apuntes
     tests = leer_tests(repositorio, referencia)
     mazos = leer_mazos()
     supuestos = leer_supuestos(repositorio, referencia)
+    examenes = leer_examenes(ROOT)
     SALIDA.mkdir(parents=True, exist_ok=True)
     recursos = ROOT / "recursos" / "apps"
     examen = (recursos / "examen.html").read_text(encoding="utf-8")
@@ -127,11 +140,13 @@ def construir(repositorio, referencia, chromium=None):
         guardar_json(salida / "data.json", datos)
     shutil.copytree(PRACTICO / "diagramas", SALIDA / "practico" / "diagramas", dirs_exist_ok=True)
     construir_apuntes(SALIDA / "apuntes", repositorio, referencia, chromium)
+    construir_examenes(examenes)
     (SALIDA / ".nojekyll").touch()
     print(f"Apps listas en {SALIDA}")
     print(f"{sum(len(tema['questions']) for tema in tests)} preguntas y "
           f"{sum(len(mazo['flashcards']) for mazo in mazos)} tarjetas.")
     print(f"{len(supuestos)} supuestos y {sum(len(caso['questions']) for caso in supuestos)} preguntas prácticas.")
+    print(f"{len(examenes)} exámenes oficiales completos.")
 
 
 if __name__ == "__main__":

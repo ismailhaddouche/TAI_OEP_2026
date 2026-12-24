@@ -1,0 +1,32 @@
+/* La estructura y la identidad visual proceden de base.css y quiz.css. */
+.literal { white-space: pre-wrap; overflow-wrap: anywhere; min-width: 0; }
+.option .answer-text { min-width: 0; flex: 1; }
+.literal-code { font-family: ui-monospace, monospace; font-size: .93em; }
+#question-panel figure, #case-description figure { margin: 12px 0; }
+#question-panel img, #case-description img { display: block; width: auto; height: auto; max-width: 100%; max-height: none; margin-inline: auto; }
+#question-panel figcaption, #case-description figcaption { color: var(--muted); font-size: .85rem; margin-top: 6px; }
+.figure-link { display: block; margin-top: 4px; font-size: .85rem; }
+#prompt figure { font-weight: 450; white-space: normal; }
+#question-context { border: 1px solid var(--block-color); padding: 10px 12px; background: var(--block-tint); }
+#question-context p + p { margin-top: .5em; }
+#question-context h3 { margin-bottom: .4em; }
+.map-group { grid-column: 1 / -1; color: var(--block-color); font-size: .8rem; font-weight: 700; }
+.question-grid button.annulled { color: var(--muted); background: var(--soft); text-decoration: line-through; }
+.question-grid button.blank { background: var(--soft); color: var(--muted); }
+.feedback.annulled { background: var(--soft); border-color: var(--line); }
+.result-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.result-part { padding: clamp(14px, 2.5vw, 23px); }
+.result-part .score { font-size: clamp(1.75rem, 5vw, 2.6rem); letter-spacing: -.05em; }
+.result-part[data-block] .score, .result-part[data-block] h3 { color: var(--block-color); }
+.metrics strong { overflow-wrap: anywhere; }
+#case-description { display: grid; gap: .75rem; }
+#case-description p, #case-description h4, #case-description figure { margin: 0; }
+#case-description h4 { color: var(--block-color); }
+.case-dialog .case-description { overflow: visible; }
+.case-dialog header { z-index: 1; }
+.official-sources summary { cursor: pointer; color: var(--accent); font-weight: 700; }
+.official-sources ul { margin-bottom: 0; }
+@media (max-width: 740px) {
+  .result-grid { grid-template-columns: 1fr; }
+  .case-dialog header h2 { flex: 1 1 170px; }
+}

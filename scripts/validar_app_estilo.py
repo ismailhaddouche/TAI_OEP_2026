@@ -28,11 +28,11 @@ def verificar(chromium=None):
             errores = []
             page.on("pageerror", lambda e: errores.append(str(e)))
 
-            # Portal y cuatro apps: mismo logotipo y cuadrícula, sin cajas
+            # Portal y cinco apps: mismo logotipo y cuadrícula, sin cajas
             # redondeadas ni bordes desiguales. Comprobar tamaños reales.
             for width in (320, 390, 1280):
                 page.set_viewport_size({"width":width,"height":920})
-                for ruta in ("", "apuntes/", "tests/", "practico/", "flashcards/"):
+                for ruta in ("", "apuntes/", "tests/", "practico/", "flashcards/", "examenes/"):
                     page.goto(base + ruta)
                     if ruta:
                         page.locator("#setup").wait_for(state="visible")
@@ -125,7 +125,7 @@ def verificar(chromium=None):
     finally:
         servidor.shutdown()
         servidor.server_close()
-    print("Identidad de cuaderno, logo y colores de bloque verificados en portal y cuatro apps.")
+    print("Identidad de cuaderno, logo y colores de bloque verificados en portal y cinco apps.")
 
 
 if __name__=="__main__":

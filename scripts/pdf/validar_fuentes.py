@@ -5,6 +5,7 @@ import sys
 from urllib.parse import unquote, urlsplit
 
 from .marcado_resumenes import texto_visible
+from ..validar_examenes import leer_examenes
 from .validar_flashcards import leer_mazos
 from .programa import (
     CARPETAS_BLOQUES, ROMANOS, TEMAS_POR_BLOQUE,
@@ -241,6 +242,7 @@ def validar(raiz=ROOT):
     comprobar("Supuestos", lambda: rutas_iguales(
         esperados_supuestos, set(practico.glob("supuesto-*.md"))))
     comprobar("Flashcards", lambda: leer_mazos(raiz))
+    comprobar("Exámenes oficiales", lambda: leer_examenes(raiz))
     errores.extend(validar_imagenes(raiz))
     return errores
 
@@ -252,7 +254,8 @@ def main():
         return 1
     total = sum(TEMAS_POR_BLOQUE)
     print(f"Fuentes validadas: {total} apuntes, {total} tests y sus {total} anexos completos, "
-          f"{total} fichas, {total} mazos de flashcards y {PRACTICE_COUNT} supuestos con sus claves.")
+          f"{total} fichas, {total} mazos de flashcards, {PRACTICE_COUNT} supuestos con sus claves y "
+          f"{len(leer_examenes())} exámenes oficiales.")
     return 0
 
 
