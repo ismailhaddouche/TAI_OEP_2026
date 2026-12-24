@@ -49,7 +49,7 @@
           "lines": [
             "Kanban visualiza el flujo, limita trabajo en curso y gestiona el avance.",
             "**XP** favorece prácticas técnicas como TDD, integración continua y programación en pareja.",
-            "No confundas método de gestión con herramienta.",
+            "**Refactorización**: mejora estructura sin cambiar comportamiento observable.",
             "**WIP**: trabajo en curso; **lead time**: solicitud a entrega; **cycle time**: inicio a finalización. XP: refactorización, diseño simple y propiedad colectiva."
           ]
         }
@@ -90,7 +90,7 @@
           "lines": [
             "Directorio de trabajo → git add → índice → git commit → repositorio local.",
             "**git diff**: trabajo respecto al índice. git diff --staged: índice respecto al commit actual.",
-            "push publica referencias; fetch trae datos sin integrar."
+            "push publica referencias; fetch trae datos sin integrar. **restore --staged** retira del índice sin descartar el trabajo."
           ]
         },
         {

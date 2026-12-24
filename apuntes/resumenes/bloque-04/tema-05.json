@@ -55,7 +55,7 @@
             "**CVE** identifica vulnerabilidades; CWE clasifica debilidades; CVSS puntúa gravedad.",
             "El orden de corrección también depende de exposición, explotación y valor del activo.",
             "Respaldo probado, parches y segmentación reducen impacto potencial.",
-            "**Ransomware**: cifra/extorsiona; **troyano**: aparenta legitimidad; **gusano**: se propaga; phishing: engaño. CVE identifica, CVSS no mide riesgo contextual completo."
+            "Ransomware: cifra/extorsiona; troyano: aparenta legitimidad; gusano: se propaga; phishing: engaño. **DLP**: controla transferencias sensibles."
           ]
         }
       ]
@@ -68,8 +68,8 @@
           "lines": [
             "**SAI** sostiene temporalmente el suministro; grupo electrógeno aporta autonomía más larga.",
             "A/B separa rutas de alimentación; N+1 añade un componente de reserva.",
-            "**Tier III**: mantenible concurrentemente; **Tier IV**: tolerante a fallos según su alcance.",
-            "**Tier I**: capacidad básica; **II**: componentes redundantes; **III**: mantenimiento concurrente; IV: tolerancia a fallos. 2N: dos sistemas completos."
+            "Tier I: capacidad básica; II: capacidad redundante; III: mantenimiento concurrente; IV: tolerancia a fallos según su alcance.",
+            "**2N**: dos sistemas completos."
           ]
         },
         {

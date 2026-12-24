@@ -17,7 +17,7 @@
           "title": "Tipos de copia",
           "lines": [
             "**Completa**: todos los datos seleccionados.",
-            "**Incremental**: cambios desde la última copia de referencia; se restaura con la cadena necesaria.",
+            "**Incremental**: cambios desde la última copia (completa o incremental previa en la cadena clásica); restauración con la cadena necesaria.",
             "**Diferencial**: cambios desde la última completa; se recupera con esta y la diferencial elegida."
           ]
         },

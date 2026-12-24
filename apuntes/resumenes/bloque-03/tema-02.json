@@ -27,7 +27,7 @@
           "lines": [
             "Precedencia agrupa operadores; asociatividad desambigua operadores del mismo nivel; no equivalen al orden de evaluación.",
             "En cortocircuito AND no evalúa el segundo operando si el primero es falso; OR no lo evalúa si el primero es verdadero.",
-            "Paréntesis cuando la agrupación no sea evidente.",
+            "C: & obtiene dirección y * desreferencia un puntero (según contexto).",
             "**Bits**: & AND, | OR, ^ XOR, ~ NOT, << desplazamiento izquierdo. En Java/C#, ++x incrementa antes de obtener valor; x++ devuelve el previo."
           ]
         },
@@ -66,7 +66,7 @@
           "lines": [
             "Un array agrupa elementos indexados; un registro combina campos, que pueden ser de tipos distintos.",
             "Con índice inicial 0, un array con n posiciones abarca 0..n−1.",
-            "Inserción o borrado intermedio en un array compacto suele desplazar elementos."
+            "Array compacto: inserción/borrado intermedio desplaza elementos. C: **struct** agrupa campos; union comparte memoria."
           ]
         },
         {
@@ -102,11 +102,11 @@
           ]
         },
         {
-          "title": "De enunciado a programa",
+          "title": "Tipos y memoria por lenguaje",
           "lines": [
-            "Define entradas, salidas, precondiciones y postcondiciones; separa validación, cálculo y presentación.",
-            "Prueba el vacío, el mínimo, el máximo y los índices de frontera.",
-            "Dibuja una tabla de variables si la pregunta pide la traza."
+            "**C**: malloc reserva sin inicializar; calloc pone bytes a cero; realloc redimensiona; free libera.",
+            "**Python**: list mutable, tuple inmutable, dict clave–valor, set sin duplicados.",
+            "**C++**: RAII liga recursos a la vida de objetos; destructor ~Clase() se ejecuta al terminarla."
           ]
         }
       ]

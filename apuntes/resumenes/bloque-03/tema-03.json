@@ -28,7 +28,7 @@
             "**NULL** no se prueba con = NULL: usa IS NULL. WHERE solo acepta TRUE, no UNKNOWN.",
             "COUNT(*) cuenta filas; COUNT(columna) solo cuenta valores no nulos.",
             "En un LEFT JOIN, cuenta una columna derecha no nula en origen para obtener cero sin coincidencias.",
-            "**COALESCE**: primer no nulo; Oracle NVL(a,b): b si a es NULL. AVG y SUM ignoran NULL."
+            "**COALESCE**: primer no nulo; Oracle NVL(a,b): b si a es NULL. AVG/SUM ignoran NULL; si no hay valores no nulos, devuelven NULL."
           ]
         },
         {
@@ -70,11 +70,11 @@
           ]
         },
         {
-          "title": "Vistas, índices y permisos",
+          "title": "Vistas, índices y secuencias",
           "lines": [
             "**Vista ordinaria**: consulta guardada; **materializada**: resultado almacenado que requiere refresco.",
             "Un índice acelera ciertos accesos a cambio de espacio y mantenimiento.",
-            "Aplica privilegio mínimo y enlaza parámetros en vez de concatenar datos."
+            "Privilegio mínimo y parámetros. Oracle: NEXTVAL avanza, CURRVAL da último valor obtenido en sesión; ROLLBACK no revierte secuencia."
           ]
         },
         {

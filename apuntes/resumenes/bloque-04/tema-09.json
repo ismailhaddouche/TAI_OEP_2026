@@ -11,7 +11,7 @@
             "Separa usuarios, servidores, administración y servicios expuestos según riesgo.",
             "Una DMZ aloja servicios accesibles sin ubicarlos directamente en la red interna.",
             "Aplica mínimo privilegio y registra el tráfico autorizado relevante.",
-            "**VLAN** separa capa 2; ACL filtra por criterios configurados; microsegmentación restringe tráfico entre cargas. Bastión: acceso administrativo controlado."
+            "VLAN separa capa 2; **VRF** separa tablas de rutas. ACL filtra; microsegmentación restringe tráfico entre cargas. Bastión: acceso administrativo controlado."
           ]
         },
         {
@@ -75,7 +75,7 @@
           "lines": [
             "**AH** protege integridad y autenticidad, pero no cifra; cubre campos IP seleccionados.",
             "**ESP** puede cifrar y aportar integridad/autenticación; habitualmente usa cifrado autenticado.",
-            "**IPsec** protege a nivel IP y mantiene asociaciones de seguridad unidireccionales.",
+            "IPsec: nivel IP; SA unidireccional, identificada mediante **SPI** y parámetros pertinentes.",
             "**AH**: protocolo IP 51; **ESP**: 50. SPD: políticas de seguridad; **SAD**: asociaciones de seguridad. Anti-replay usa números de secuencia."
           ]
         },

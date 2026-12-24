@@ -51,7 +51,7 @@
           "lines": [
             "**Prompt**: contexto; **ajuste fino**: parámetros; **RAG**: recuperación de información para el contexto.",
             "**Agente**: herramientas, pasos, permisos y verificación; recuperar fuentes <u>no elimina errores</u>.",
-            "**MCP**: protocolo cliente-servidor (herramientas, recursos, prompts). PyTorch/TensorFlow: redes; **scikit-learn**: ML; **Ollama**: ejecución local."
+            "**MCP**: protocolo cliente-servidor (herramientas, recursos, prompts). TensorFlow/PyTorch: redes; scikit-learn: ML; SciPy: cálculo; Matplotlib: gráficos; Ollama: local."
           ]
         }
       ]

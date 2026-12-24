@@ -46,7 +46,7 @@
           "lines": [
             "**Láser** sigue carga, exposición, revelado, transferencia y fijación mediante fusor.",
             "La **matricial** usa impacto y admite formularios autocopiativos. La inyección deposita gotas de tinta.",
-            "**DPI** mide resolución y PPM, velocidad. PCL y PostScript describen páginas. **IPP** usa TCP 631."
+            "DPI: resolución; PPM: páginas/min; CPS: caracteres/s. PCL/PostScript: descripción de página. **IPP**: TCP [[631]]."
           ]
         },
         {
@@ -98,8 +98,8 @@
           "lines": [
             "Con n discos iguales de capacidad C, **RAID 0** ofrece nC sin tolerancia y RAID 1 ofrece C.",
             "En **RAID 3** se reparten bytes y en **RAID 4**, bloques. Ambos usan un disco de paridad dedicado.",
-            "**RAID 5** reparte la paridad, tiene (n − 1)C útiles y tolera un fallo. **RAID 6** tiene (n − 2)C y tolera dos.",
-            "**RAID 1+0** reparte datos entre espejos y tolera un fallo por pareja. RAID 0+1 duplica grupos. Ambos ofrecen nC/2.",
+            "**RAID 5**: ≥3 discos, paridad distribuida, (n−1)C, 1 fallo. RAID 6: ≥4, (n−2)C, 2 fallos.",
+            "**RAID 1+0**: reparto entre espejos (1 fallo/pareja); 0+1: espejos de grupos (falla si caen ambos). Ambos: nC/2.",
             "**JBOD** permite discos separados o concatenados, sin redundancia."
           ]
         },

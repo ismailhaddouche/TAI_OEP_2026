@@ -77,7 +77,7 @@
           "title": "Diagramas de comportamiento",
           "lines": [
             "**Caso de uso**: actor y objetivo. Actividad: flujo y decisiones. Estado: estados, eventos y transiciones.",
-            "**Secuencia**: mensajes en orden temporal y líneas de vida; alt para alternativas y loop para repetición.",
+            "**Secuencia**: mensajes temporales, líneas de vida; alt alternativas, loop repetición. Otros de interacción: comunicación, tiempos, visión general de interacción.",
             "**Casos de uso**: «include» reutiliza comportamiento requerido; «extend» añade comportamiento condicionado. Actividad: fork/join paralelismo; decisión/merge alternativas."
           ]
         },
@@ -101,7 +101,7 @@
           "lines": [
             "Strategy intercambia algoritmos. State cambia la conducta según el estado. Observer notifica suscriptores.",
             "Command encapsula una petición. Memento conserva un estado recuperable.",
-            "Template Method fija el esqueleto de un algoritmo; Iterator recorre sin exponer estructura; Chain of Responsibility encadena manejadores; Mediator centraliza interacción."
+            "Template Method: esqueleto; Iterator: recorrido; Chain of Responsibility: cadena; Mediator: coordinación; **Interpreter**: gramática y evaluación; **Visitor**: nuevas operaciones."
           ]
         },
         {

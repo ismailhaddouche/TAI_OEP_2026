@@ -51,7 +51,7 @@
           "title": "Construcción y persistencia",
           "lines": [
             "**Dockerfile**: FROM indica imagen base; RUN ejecuta durante la construcción.",
-            "**ENTRYPOINT** fija el ejecutable por defecto; CMD aporta comando o argumentos por defecto.",
+            "ENTRYPOINT: ejecutable por defecto; CMD: comando o argumentos por defecto. **EXPOSE** documenta puerto, no lo publica.",
             "Usa volúmenes para persistir datos más allá del ciclo de vida del contenedor.",
             "Docker Compose define servicios multicontenedor; Podman alternativa de motor; **containerd/CRI-O**: runtimes. COPY copia al construir."
           ]
@@ -65,7 +65,7 @@
           "title": "Objetos de Kubernetes",
           "lines": [
             "**Pod**: unidad mínima desplegable; Deployment gestiona réplicas y actualizaciones.",
-            "**StatefulSet**: identidad estable; **DaemonSet**: pods en nodos seleccionados.",
+            "StatefulSet: identidad estable; **DaemonSet**: busca un pod por nodo elegible.",
             "Job ejecuta hasta completar; CronJob programa Jobs.",
             "**Plano de control**: API server, etcd, scheduler, controller manager. Nodo: kubelet y runtime. kubectl opera mediante API."
           ]
@@ -74,7 +74,7 @@
           "title": "Acceso y salud",
           "lines": [
             "Service proporciona acceso estable a un conjunto de pods; Ingress dirige tráfico HTTP(S) con controlador.",
-            "Si falla readiness, el pod deja de recibir tráfico del servicio. Si falla liveness repetidamente, el kubelet detiene el contenedor y aplica su política de reinicio.",
+            "Readiness: tráfico del Service; liveness fallida reiteradamente: detención del contenedor y reinicio según política. **Startup** suspende ambas hasta superar arranque.",
             "**ConfigMap**: configuración; **Secret**: datos sensibles que también necesitan controles de protección.",
             "**ClusterIP**: acceso interno; **NodePort**: puerto en nodos; **LoadBalancer**: balanceador externo según entorno. PV/PVC: almacenamiento persistente."
           ]

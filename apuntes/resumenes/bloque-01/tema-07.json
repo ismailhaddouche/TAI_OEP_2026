@@ -16,15 +16,15 @@
         {
           "title": "Actores",
           "lines": [
-            "**Responsable**: decide fines y medios. Encargado: trata por cuenta del responsable y conforme a sus instrucciones.",
-            "**Delegado**: asesora y supervisa; **no sustituye al responsable. AEPD**: autoridad de control.",
-            "DPD obligatorio en autoridades y organismos públicos <u>salvo tribunales en función judicial</u>; también en ciertos tratamientos a gran escala."
+            "**Responsable**: fines y medios. Encargado: trata por cuenta del responsable, según sus instrucciones.",
+            "**DPD**: asesora y supervisa sin sustituir al responsable. AEPD: autoridad de control.",
+            "DPD obligatorio: autoridades/organismos públicos (<u>salvo tribunales en función judicial</u>) y ciertos tratamientos a gran escala."
           ]
         },
         {
           "title": "Derechos y plazos",
           "lines": [
-            "Acceso, rectificación, supresión, limitación, portabilidad, oposición y garantías ante decisiones automatizadas.",
+            "Acceso, rectificación, supresión, limitación, portabilidad, oposición. Art. 22: decisión solo automatizada con efectos jurídicos o significativos similares.",
             "[[1 mes]] desde recepción; ampliación de [[2 meses]] con aviso motivado en el primero.",
             "**Portabilidad**: datos facilitados + automatización + consentimiento/contrato. Oposición al marketing directo: debe cesar."
           ]
@@ -53,8 +53,8 @@
         {
           "title": "Transferencias y sanciones",
           "lines": [
-            "Transferencias a terceros países u organizaciones internacionales: decisión de adecuación, garantías apropiadas o excepciones específicas; no basta con que el tratamiento sea lícito.",
-            "**Multas RGPD**: hasta 10 M€/[[2 %]] o 20 M€/[[4 %]] del volumen mundial anual, el mayor. **Art. 77.2 LOPDGDD**: declaración de infracción y, en su caso, medidas correctoras, sin multa."
+            "Terceros países/org. internacionales: adecuación, garantías apropiadas o excepciones específicas. Licitud del tratamiento no basta.",
+            "**Multas**: hasta 10 M€/2 % o 20 M€/4 % (empresas: mayor entre importe y % del volumen mundial anual anterior). Art. 77 LOPDGDD: entidades enumeradas, declaración de infracción y corrección si procede, sin multa."
           ]
         }
       ]
@@ -86,7 +86,7 @@
         {
           "title": "Calendario esencial",
           "lines": [
-            "**Aplicación general**: 2 de agosto de 2026, <u>salvo reglas especiales</u>.",
+            "Prohibiciones y disposiciones generales: [[2-2-2025]]; modelos de uso general (regla general): 2-8-2025. Aplicación general: [[2-8-2026]], salvo reglas especiales.",
             "Alto riesgo, capítulo III, secciones 1–3: anexo III desde el 2 de diciembre de 2027; anexo I desde el 2 de agosto de 2028, <u>salvo art</u>. 6.5."
           ]
         },

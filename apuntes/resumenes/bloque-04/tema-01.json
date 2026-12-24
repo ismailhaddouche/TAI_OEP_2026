@@ -10,7 +10,7 @@
           "lines": [
             "**UEFI/BIOS** inicia el equipo; gestor de arranque → cargador → núcleo.",
             "**Event Viewer**: sucesos. Administrador de dispositivos: hardware y controladores.",
-            "**Administrador de tareas**: procesos y rendimiento; **Monitor de recursos**: CPU, disco, red y memoria; **perfmon**: contadores; Visor de eventos: registros."
+            "Administrador de tareas: procesos y rendimiento; Monitor de recursos: CPU, disco, red y memoria; perfmon: contadores."
           ]
         },
         {
@@ -24,7 +24,7 @@
         {
           "title": "Permisos y discos",
           "lines": [
-            "**NTFS** aplica permisos mediante ACL; comprueba el acceso efectivo.",
+            "NTFS: **DACL** permite/deniega acceso; SACL especifica reglas de auditoría de acceso.",
             "**CHKDSK** /f corrige errores lógicos del volumen.",
             "**DiskPart**: discos/particiones; **icacls**: ACL; **BitLocker**: cifrado de volumen. Permisos efectivos combinan grupos y reglas aplicables."
           ]
@@ -68,7 +68,7 @@
         {
           "title": "Linux: permisos y espacio",
           "lines": [
-            "r=4, w=2, x=1; 750 equivale a rwxr-x---.",
+            "r=4, w=2, x=1; 750 = rwxr-x---. **umask** quita bits; sticky bit restringe borrado en directorios compartidos.",
             "df informa del espacio del sistema de archivos; du calcula el uso de archivos o directorios.",
             "lsblk enumera dispositivos de bloques; fsck comprueba sistemas compatibles.",
             "chmod cambia modo; chown cambia propietario; **chgrp cambia grupo. /etc/fstab**: montajes; /etc/passwd: usuarios; /etc/shadow: hashes."

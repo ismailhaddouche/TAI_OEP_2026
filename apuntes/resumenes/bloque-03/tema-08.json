@@ -23,7 +23,7 @@
         {
           "title": "Obligaciones y evaluación",
           "lines": [
-            "Declara el grado de conformidad, los contenidos no accesibles y el mecanismo de comunicación según el régimen aplicable.",
+            "Declaración: conformidad, contenidos no accesibles, comunicación. AGE: solicitudes de información accesible y quejas [[20 días hábiles]]; reclamación 2 meses.",
             "Combina herramientas automáticas con comprobación manual de teclado, foco, ampliación y tecnologías de apoyo.",
             "**Herramientas**: axe, Lighthouse, WAVE; lectores NVDA, JAWS y VoiceOver. Una auditoría automática no cubre toda la conformidad."
           ]
@@ -33,7 +33,7 @@
           "lines": [
             "Perceptible, Operable, Comprensible, Robusto. Los niveles A, AA y AAA son acumulativos.",
             "A/AA cubren medidas como texto alternativo, navegación por teclado e identificación de errores, según el criterio.",
-            "**Contraste AA ordinario**: 4,5:1 texto normal y 3:1 texto grande; **componentes gráficos requeridos**: 3:1. WCAG 2.2 añade criterios de foco y tamaño de objetivos, entre otros."
+            "Contraste AA: [[4,5:1]] texto normal; 3:1 texto grande y componentes/gráficos requeridos. WCAG 2.2: objetivos de puntero 24 × 24 CSS px (AA, salvo excepciones)."
           ]
         },
         {

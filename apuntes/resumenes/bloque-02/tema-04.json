@@ -42,7 +42,7 @@
           "title": "Memoria virtual",
           "lines": [
             "Páginas y marcos de tamaño fijo. Tabla traduce; TLB guarda traducciones.",
-            "Fallo de página <u>no equivale a fallo de TLB</u>. FIFO: antigüedad de carga; LRU: último uso; LFU: frecuencia; NFU: frecuencia estimada por muestreo.",
+            "Fallo de página ≠ fallo TLB. FIFO: carga; LRU: último uso; LFU: frecuencia; NFU: frecuencia estimada por muestreo. **Belady**: FIFO puede fallar más con más marcos.",
             "**Paginación**: posible fragmentación interna; **segmentación variable**: externa.",
             "La **paginación bajo demanda** carga páginas cuando se necesitan. El exceso de fallos y transferencias provoca **thrashing**."
           ]
@@ -73,7 +73,7 @@
         {
           "title": "Archivos y administración de Windows",
           "lines": [
-            "**NTFS** admite ACL, journaling y compresión. **FAT32** limita cada archivo a [[4 GiB]]−1 byte. exFAT facilita el intercambio.",
+            "NTFS: ACL, journaling, compresión. FAT32: archivo hasta [[4 GiB−1 byte]]. exFAT: intercambio, archivos mayores.",
             "En Windows x64, System32 aloja binarios nativos y SysWOW64 aloja componentes de [[32 bits]].",
             "**HKLM** guarda ajustes del equipo y **HKCU** los del usuario. UAC permite solicitar elevación.",
             "**CMD** canaliza texto y PowerShell canaliza objetos. Get-Process consulta procesos y Get-Service, servicios."

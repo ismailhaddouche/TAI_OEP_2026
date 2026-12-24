@@ -18,7 +18,7 @@
           "lines": [
             "**Entidad**: tipo de objeto del que se quiere guardar información; **instancia**: un objeto concreto.",
             "**Dominio**: valores válidos de un atributo. Un atributo multivaluado suele pasar a otra tabla.",
-            "**Chen**: rectángulo = entidad; rombo = relación; óvalo = atributo. Débil: doble rectángulo; **multivaluado**: doble óvalo."
+            "**Chen**: rectángulo = entidad; rombo = relación; óvalo = atributo. Débil: doble rectángulo; multivaluado: doble óvalo; clave subrayada."
           ]
         },
         {
@@ -51,7 +51,7 @@
             "Selección σ filtra filas; proyección π elige columnas. Unión y diferencia exigen compatibilidad.",
             "**Producto**: todas las parejas. Reunión (JOIN): combina según la condición.",
             "**División**: «para todos», p. ej., alumnos matriculados en todos los cursos.",
-            "**Álgebra**: procedimental; **cálculo relacional**: declarativo (tuplas o dominios). Proyección clásica elimina duplicados."
+            "Álgebra: procedimental; **cálculo**: declarativo (tuplas/dominios). Proyección clásica elimina duplicados; JOIN natural reúne por atributos del mismo nombre."
           ]
         }
       ]
@@ -94,7 +94,7 @@
         {
           "title": "Descomposición",
           "lines": [
-            "**Sin pérdida**: la reunión reconstruye las filas originales sin filas espurias.",
+            "**Sin pérdida**: reunión natural reconstruye la relación original sin tuplas espurias.",
             "**Preservar dependencias**: pueden comprobarse sin recomponer tablas. Son propiedades distintas.",
             "Normalizar reduce anomalías de inserción, actualización y borrado."
           ]

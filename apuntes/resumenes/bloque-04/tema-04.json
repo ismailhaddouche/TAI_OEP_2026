@@ -11,7 +11,7 @@
             "**DHCPv4**: Discover → Offer → Request → ACK; servidor UDP 67 y cliente UDP 68.",
             "Relay permite alcanzar al servidor desde otra red.",
             "**DNS** resuelve nombres; el gateway permite salir de la subred.",
-            "**DHCP**: concesión, renovación y reserva. APIPA: 169.[[254/16]] si no hay configuración IPv4 válida automática."
+            "DHCPv4: T1≈50 %, T2≈87,5 %. APIPA: 169.254/16 si falla configuración automática IPv4. DHCPv6: UDP [[546/547]] cliente/servidor."
           ]
         },
         {
@@ -28,7 +28,7 @@
           "lines": [
             "**AD** DS organiza dominios en árboles y bosques; el bosque es frontera de seguridad.",
             "Kerberos autentica con tickets; LDAP accede al directorio; DNS localiza servicios.",
-            "**SSSD** integra en Linux identidades de fuentes remotas; DN identifica una entrada LDAP.",
+            "**FSMO**: bosque: Schema Master y Domain Naming Master; dominio: RID Master, PDC Emulator (hora/contraseñas), Infrastructure Master. DN: entrada LDAP; SSSD: identidad remota Linux.",
             "**OU**: unidad organizativa; **GPO**: directivas de grupo. LDAP 389, LDAPS 636; **Kerberos 88. FreeIPA/OpenLDAP**: directorios e identidad."
           ]
         },
@@ -60,7 +60,7 @@
             "Gestor consulta al agente en UDP 161; recibe notificaciones habitualmente en UDP 162.",
             "**MIB** describe objetos gestionados; OID identifica cada objeto.",
             "**SNMPv3** puede aportar autenticación y privacidad.",
-            "**Zabbix/Nagios**: monitorización; **Prometheus**: métricas; **Grafana**: paneles. MIB jerárquica; OID como secuencia numérica."
+            "**Zabbix/Nagios**: monitorización; Prometheus: métricas; Grafana: paneles."
           ]
         },
         {
@@ -73,7 +73,7 @@
         {
           "title": "Operaciones SNMP",
           "lines": [
-            "**GET** consulta; GETNEXT recorre sucesores; GETBULK recupera datos en lotes.",
+            "GET consulta; GETNEXT recorre sucesores; GETBULK recupera en lotes; **TRAP** sin confirmación, INFORM con confirmación.",
             "**SNMPv1** y v2c usan comunidades; v3 admite autenticación y privacidad."
           ]
         },

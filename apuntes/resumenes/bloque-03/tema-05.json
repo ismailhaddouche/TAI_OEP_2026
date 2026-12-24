@@ -25,7 +25,7 @@
           "title": "Web, interfaces y colecciones",
           "lines": [
             "Servlet atiende peticiones; filtro intercepta; JSP y Faces generan interfaz. Parámetro repetido: getParameter devuelve el primer valor.",
-            "Jakarta REST publica recursos HTTP; JavaFX y Swing se usan para escritorio.",
+            "Jakarta REST publica recursos HTTP; JavaFX/Swing: escritorio. Java: == compara referencias en objetos; equals puede comparar contenido.",
             "**Jakarta XML Binding (JAXB)**: XML↔objetos; **JSON-B**: JSON↔objetos. Jakarta REST: @Path, @GET, @POST; **Servlet**: doGet/doPost.",
             "**Java**: List (orden, duplicados), Set (sin duplicados), Map (claves únicas). ArrayList, HashSet, HashMap. Stream: filter/map/reduce."
           ]
@@ -79,7 +79,7 @@
           "lines": [
             "**Transient**: nueva instancia por resolución; **scoped**: por ámbito, normalmente petición; **singleton**: compartida.",
             "No captures un scoped directamente en un singleton.",
-            "No ejecutes operaciones simultáneas sobre el mismo DbContext."
+            "**DbContext** no admite operaciones paralelas sobre la misma instancia, tampoco asíncronas."
           ]
         },
         {

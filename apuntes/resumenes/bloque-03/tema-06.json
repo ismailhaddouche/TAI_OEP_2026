@@ -34,7 +34,7 @@
         {
           "title": "Métodos HTTP",
           "lines": [
-            "**GET** y HEAD son seguros e idempotentes. PUT y DELETE son idempotentes pero no seguros.",
+            "GET, HEAD, OPTIONS y TRACE son <u>seguros e idempotentes</u>. PUT y DELETE son idempotentes pero no seguros.",
             "**POST** y PATCH no son idempotentes por definición general; el contrato puede ofrecer garantías.",
             "**Idempotencia**: mismo efecto pretendido, no necesariamente mismo código ni cuerpo."
           ]
@@ -44,7 +44,7 @@
           "lines": [
             "200 éxito; 201 recurso creado; 202 aceptado, aún no completado; 204 sin contenido.",
             "401 faltan credenciales válidas; 403 acceso denegado; 404 recurso no encontrado.",
-            "409 conflicto; 412 precondición fallida; 415 tipo de contenido no admitido."
+            "409 conflicto; 412 precondición fallida; **405** método no permitido; 415 tipo de contenido no admitido."
           ]
         },
         {

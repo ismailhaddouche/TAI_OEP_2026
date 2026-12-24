@@ -45,7 +45,7 @@
           "title": "Anomalías y aislamiento",
           "lines": [
             "**Sucia**: leer sin confirmar; **no repetible**: releer fila modificada; **fantasma**: cambia el conjunto que satisface la condición.",
-            "Serializable equivale a algún orden serial de las transacciones confirmadas; puede exigir reintentos.",
+            "**Read Committed** impide sucias; Repeatable Read, además no repetibles. Serializable: equivale a algún orden serial, puede exigir reintentos.",
             "**PostgreSQL 17**: Read Uncommitted equivale a Read Committed. Repeatable Read evita fantasmas, aunque admite otras anomalías de serialización."
           ]
         },

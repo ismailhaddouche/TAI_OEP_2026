@@ -26,7 +26,7 @@
         {
           "title": "Respuestas frecuentes",
           "lines": [
-            "201 creado; 202 aceptado y pendiente; 204 sin contenido.",
+            "200 éxito; 201 creado; 202 aceptado y pendiente; 204 sin contenido.",
             "304 representación no modificada en consulta condicional; 303 dirige a recuperar otro recurso.",
             "401 requiere autenticación válida; 403 deniega; 404 no encontrado; 412 precondición fallida.",
             "1xx información; 2xx éxito; 3xx redirección; 4xx cliente; 5xx servidor. [[301/308]] permanentes; [[307/308]] conservan método; 429 exceso de solicitudes."
@@ -51,10 +51,10 @@
         {
           "title": "Navegador y sesiones",
           "lines": [
-            "**Cookies pueden sostener sesiones**: Secure, HttpOnly y SameSite cumplen funciones distintas.",
+            "Cookies: Secure restringe envío a canal seguro; HttpOnly restringe lectura por scripts; SameSite limita envío entre sitios.",
             "CORS regula acceso a respuestas entre orígenes; <u>no sustituye autorización ni control CSRF</u>.",
             "**WebSocket**: canal bidireccional; **SSE**: eventos del servidor al cliente.",
-            "Origen = esquema + host + puerto. CORS: preflight OPTIONS cuando corresponde. SameSite controla envío entre sitios; HttpOnly restringe lectura por scripts."
+            "Origen = esquema + host + puerto. CORS: preflight OPTIONS cuando corresponde. Cookies de sesión mantienen estado entre peticiones."
           ]
         }
       ]

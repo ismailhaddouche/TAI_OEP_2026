@@ -26,7 +26,7 @@
           "title": "Trama Ethernet",
           "lines": [
             "**MAC** destino/origen, tipo o longitud, datos y FCS; esta última detecta errores.",
-            "**Ethernet sin etiqueta**: 64 a [[1518 octetos]] contando FCS, sin preámbulo ni separación entre tramas.",
+            "Trama sin etiqueta: [[64–1518 B]], con FCS, sin preámbulo ni intervalo. Etiqueta 802.1Q: máximo habitual 1522 B.",
             "Un switch aprende de la MAC de origen y busca la MAC de destino.",
             "**MAC**: [[48 bits]]; difusión FF:FF:FF:FF:FF:FF. 802.1Q añade 4 B: TPID + TCI (PCP [[3 bits]], DEI 1, VID 12)."
           ]
@@ -67,7 +67,7 @@
           "lines": [
             "Una VLAN delimita un dominio de difusión lógico; enrutar entre VLAN requiere capa 3.",
             "**Acceso**: típicamente una VLAN sin etiqueta hacia el equipo; **troncal**: varias VLAN, normalmente etiquetadas.",
-            "**VID de 12 bits**: 1–4094 identifican VLAN; 4095 reservado. Sin etiqueta o con VID 0, el puerto aplica su **PVID** si admite la trama."
+            "VID (12 bits): [[1–4094]] VLAN; 4095 reservado. Sin etiqueta/VID 0: PVID si se admite. **VTP** (Cisco): distribuye información de VLAN."
           ]
         },
         {

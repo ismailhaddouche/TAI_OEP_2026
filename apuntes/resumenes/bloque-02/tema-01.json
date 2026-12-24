@@ -17,13 +17,13 @@
           "title": "Enteros con signo",
           "lines": [
             "Complemento a dos de n bits: −2^(n−1) a 2^(n−1) − 1. Para negar, invierte y suma 1; el mínimo no tiene opuesto representable.",
-            "La ampliación replica el signo. Acarreo de salida <u>no equivale a desbordamiento con signo</u>."
+            "Signo-magnitud: primer bit da signo; C1: invierte bits, ambos con dos ceros; C2: un cero, ampliación replica signo. Acarreo ≠ desbordamiento con signo."
           ]
         },
         {
           "title": "Reales y códigos numéricos",
           "lines": [
-            "**IEEE 754**: binary32 → [[1/8]]/[[23 bits]]; binary64 → 1/11/52 (signo, exponente y fracción).",
+            "**IEEE 754** (signo/exponente/fracción): binary16 1/5/10; binary32 [[1/8/23]]; binary64 1/11/52.",
             "**Gray**: dos valores consecutivos difieren en un solo bit.",
             "**BCD** codifica cada dígito decimal, no el número entero completo."
           ]
@@ -31,7 +31,7 @@
         {
           "title": "Texto, imagen y audio",
           "lines": [
-            "Unicode asigna puntos de código; UTF-8 codifica cada valor escalar en 1 a [[4 bytes]].",
+            "**ASCII**: [[7 bits]], 128 posiciones. Unicode: puntos de código; UTF-8: 1–4 bytes por valor escalar, compatible con ASCII.",
             "**Imagen sin relleno**: ancho × alto × bits por píxel ÷ 8.",
             "**PCM**: muestras/s × bits/muestra × canales da bit/s."
           ]
@@ -41,7 +41,7 @@
           "lines": [
             "**Simplex**: un sentido; **semidúplex**: ambos por turnos; **dúplex completo**: ambos a la vez.",
             "Baudio = símbolos/s, no necesariamente bit/s.",
-            "Paridad y CRC detectan; Hamming puede corregir un error simple."
+            "Paridad y CRC detectan; Hamming corrige un bit. Hamming extendido (**SECDED**): corrige uno, detecta dos."
           ]
         },
         {
@@ -61,7 +61,7 @@
         {
           "title": "CPU y ciclo de instrucción",
           "lines": [
-            "Von Neumann comparte memoria para datos e instrucciones; Harvard las separa.",
+            "Von Neumann: memoria compartida; Harvard: separada. **Harvard modificada**: cachés de datos/instrucciones separadas, memoria principal común.",
             "**CPU**: control, ejecución y registros. PC localiza la siguiente instrucción; IR contiene la actual.",
             "**Ciclo**: buscar, decodificar y ejecutar.",
             "ISA define instrucciones visibles al software; RISC (ARM, RISC-V), CISC (x86). SP: puntero de pila; **ALU**: operaciones aritméticas y lógicas."

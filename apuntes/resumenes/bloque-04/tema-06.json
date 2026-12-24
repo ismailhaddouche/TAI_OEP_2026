@@ -8,7 +8,7 @@
         {
           "title": "Capacidad frente a rendimiento",
           "lines": [
-            "Hz mide banda; baudios, símbolos/s; bit/s, bits por segundo.",
+            "Hz mide frecuencia/ancho de banda; baudios, símbolos/s; bit/s, bits por segundo.",
             "Con M = 2^k símbolos y k bits fijos por símbolo: bits/s = baudios × k.",
             "Latencia es retardo; jitter es variación del retardo; no son caudal.",
             "dB = 10 log₁₀(P₂/P₁); S/N lineal = 10^(dB/10). Nyquist (canal ideal sin ruido): 2B log₂ M bit/s."
@@ -27,7 +27,7 @@
           "title": "Sentido y sincronía",
           "lines": [
             "**Símplex**: un sentido; **semidúplex**: ambos por turnos; **dúplex completo**: ambos simultáneamente.",
-            "**PCM**: muestreo → cuantificación → codificación.",
+            "Serie: bits sucesivos; paralelo: simultáneos. Síncrona: reloj; asíncrona: p. ej., inicio/parada. PCM: muestreo → cuantificación → codificación.",
             "**Multiplexar reúne señales**: TDM por tiempo, FDM por frecuencia y WDM por longitud de onda.",
             "**Muestreo ideal**: frecuencia superior al doble de la frecuencia máxima de la señal limitada en banda. CDM separa códigos; OFDM usa subportadoras ortogonales."
           ]

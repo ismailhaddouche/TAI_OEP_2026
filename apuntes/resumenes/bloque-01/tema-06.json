@@ -67,7 +67,7 @@
         {
           "title": "DNI electrónico",
           "lines": [
-            "El chip contiene certificados de autenticación y firma. El PIN protege el uso de las claves.",
+            "Chip con certificados de autenticación y firma, válidos [[2 años]]; el PIN protege las claves.",
             "**MiDNI** y su QR acreditan presencialmente la identidad en los usos previstos; no sustituyen por sí solos a una firma cualificada.",
             "DNI obligatorio desde los [[14 años]] para españoles residentes en España; expedición por la Dirección General de la Policía."
           ]
@@ -75,15 +75,15 @@
         {
           "title": "DNI: renovación y duplicado",
           "lines": [
-            "**Solicitud ordinaria de renovación**: últimos [[180 días]] de vigencia.",
+            "**Validez DNI**: edad <5, [[2 años]]; 5–29, 5; 30–69, 10; ≥70, más de 10 con caducidad. Renovación: últimos 180 días.",
             "Duplicado conserva la vigencia; si se expide en los últimos [[90 días]], toma la vigencia de una renovación."
           ]
         },
         {
           "title": "Cartera europea",
           "lines": [
-            "Cartera eIDAS: identidad y atributos. Certificación: [[5 años]]; evaluación de vulnerabilidades cada [[2 años]].",
-            "Uso voluntario, nivel de garantía alto. DA 8.ª LPAC: firma sin certificado por resolución en la AGE, eficaz al día siguiente de publicarse salvo previsión distinta."
+            "Cartera eIDAS: identidad y atributos. Certificación: máximo [[5 años]], con evaluación de vulnerabilidades cada [[2 años]].",
+            "Voluntaria, garantía alta. DA 8.ª LPAC: firma sin certificado por resolución AGE (art. 10.2.c), eficaz <u>al día siguiente</u> de publicación salvo previsión distinta."
           ]
         },
         {

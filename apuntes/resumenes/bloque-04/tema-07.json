@@ -10,7 +10,7 @@
           "lines": [
             "**OSI**: física → enlace → red → transporte → sesión → presentación → aplicación.",
             "**TCP/IP**: acceso a red, Internet, transporte y aplicación.",
-            "Los datos de aplicación se encapsulan en segmentos o datagramas, paquetes y tramas según capa.",
+            "**PDU**: datos de protocolo entre pares; SDU: datos recibidos de capa superior; PCI: información de control añadida.",
             "**PDU**: bits (física), tramas (enlace), paquetes (red), segmentos TCP/datagramas UDP (transporte). MAC: enlace; **IP**: red; **puerto**: transporte."
           ]
         },
@@ -69,7 +69,7 @@
             "**TCP**: flujo fiable y ordenado de bytes, sin conservar límites de mensajes.",
             "**UDP**: datagramas sin garantías propias; cabecera de [[8 octetos]].",
             "**QUIC** usa UDP, integra TLS y ofrece flujos multiplexados.",
-            "**TCP**: cabecera mínima 20 B; UDP 8 B. Números de puerto de [[16 bits]] (0–65535). TCP controla flujo y congestión."
+            "TCP: cabecera mínima [[20 B]]. Puertos de 16 bits (0–65535). TCP controla flujo y congestión."
           ]
         },
         {

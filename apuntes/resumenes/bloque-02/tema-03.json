@@ -73,7 +73,7 @@
             "**Inserción usual**: estable, útil con entrada casi ordenada. Selección usual: pocos intercambios, no estable.",
             "**Mezcla**: Θ(n log n), estable con desempate adecuado. Quicksort: media Θ(n log n), peor Θ(n²) y pila O(n) con recursión directa.",
             "**Heapsort**: O(n log n) en peor caso.",
-            "**Burbuja**: intercambia adyacentes; suele ser estable. Counting/radix no se basan exclusivamente en comparar claves."
+            "**Burbuja**: intercambia adyacentes, estable si no intercambia iguales. Counting/radix: distribución por claves/dígitos, no comparación."
           ]
         },
         {
@@ -87,7 +87,7 @@
         {
           "title": "Organización de ficheros",
           "lines": [
-            "**Secuencial**: recorrer; **directa**: buscar por dirección/clave; **indexada**: usar el índice.",
+            "Secuencial: recorrer; directa: dirección/clave; indexada: índice. **ISAM**: secuencial indexada, con áreas de desbordamiento.",
             "Sin metadatos ni registros partidos: ⌊bloque/registro⌋ registros por bloque.",
             "4096 B/120 B → 34 por bloque. Para 1000 se necesitan 30 bloques."
           ]

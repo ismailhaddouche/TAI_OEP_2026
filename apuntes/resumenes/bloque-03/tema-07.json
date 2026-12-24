@@ -19,7 +19,7 @@
             "**Usa elementos según su función**: button para acciones, a para enlaces, label para identificar campos.",
             "Los controles admitidos se envían según name; id no lo sustituye.",
             "**GET** envía los datos en la consulta de la URL; POST, en el cuerpo. method=dialog cierra el diálogo sin petición.",
-            "**Tabla**: tr, th, td; **colspan/rowspan. input**: type, name, value, required; label for apunta al id; disabled no se envía."
+            "Tabla: tr/th/td, colspan/rowspan. input: type/name/value/required; label for → id. <u>disabled no se envía; readonly sí</u>, si procede."
           ]
         },
         {
@@ -75,7 +75,7 @@
           "title": "XPath, XSLT y XQuery",
           "lines": [
             "**XPath** localiza nodos o calcula valores; XSLT transforma mediante plantillas; XQuery consulta y genera resultados XML.",
-            "/ inicia una ruta absoluta; // busca descendencia según el contexto. En XPath 1.0, las posiciones se cuentan desde 1.",
+            "/ inicia ruta absoluta; // abrevia /descendant-or-self::node()/ en una ruta. Posiciones XPath: desde [[1]].",
             "**@id**: atributo; [1]: primera posición; **text()**: nodos texto. XSLT: template match, apply-templates, value-of, for-each."
           ]
         },
