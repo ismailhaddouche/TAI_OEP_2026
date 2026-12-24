@@ -3,6 +3,7 @@ import argparse
 import json
 import re
 import shutil
+from html import escape
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
@@ -116,6 +117,21 @@ def construir_examenes(examenes):
     shutil.copytree(ROOT / "recursos" / "examenes", salida / "recursos" / "examenes")
 
 
+def publicar_enlace_repositorio(salida, repositorio):
+    """Resolver en las seis cabeceras la URL del repositorio que se publica."""
+    url = repositorio.rstrip("/")
+    destino = urlsplit(url)
+    if destino.scheme not in ("http", "https") or not destino.netloc:
+        raise ValueError("URL del repositorio incorrecta")
+    marca = 'href="__TAI_REPOSITORIO__"'
+    for app in ("", "apuntes", "tests", "practico", "flashcards", "examenes"):
+        pagina = salida / app / "index.html"
+        html = pagina.read_text(encoding="utf-8")
+        if html.count(marca) != 1:
+            raise ValueError(f"{pagina}: falta el enlace al repositorio o está repetido")
+        pagina.write_text(html.replace(marca, f'href="{escape(url, quote=True)}"'), encoding="utf-8")
+
+
 def construir(repositorio, referencia, chromium=None):
     from .apps_apuntes import construir_apuntes
     tests = leer_tests(repositorio, referencia)
@@ -141,6 +157,7 @@ def construir(repositorio, referencia, chromium=None):
     shutil.copytree(PRACTICO / "diagramas", SALIDA / "practico" / "diagramas", dirs_exist_ok=True)
     construir_apuntes(SALIDA / "apuntes", repositorio, referencia, chromium)
     construir_examenes(examenes)
+    publicar_enlace_repositorio(SALIDA, repositorio)
     (SALIDA / ".nojekyll").touch()
     print(f"Apps listas en {SALIDA}")
     print(f"{sum(len(tema['questions']) for tema in tests)} preguntas y "

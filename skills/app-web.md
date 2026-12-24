@@ -25,7 +25,7 @@ El `app.js` de tests, supuestos y flashcards configura su sesión a través de [
 
 Tests y supuestos comparten la [plantilla del examen](../recursos/apps/examen.html) y su [controlador](../recursos/apps/assets/quiz.js). Las flashcards gestionan su cola, gestos y la opción de deshacer en [`study.js`](../apuntes/flashcards/app/study.js). Los nombres del JavaScript usan `camelCase` y las constantes usan `UPPER_CASE`. El constructor Python usa `snake_case` para funciones y variables. Los textos de la interfaz están en español.
 
-Conserva las rutas relativas de los recursos para que funcionen bajo el prefijo del repositorio o en un fork. El contenido didáctico se inserta como texto y se da formato a los fragmentos de código y a los enlaces. Las citas de los anexos apuntan a los archivos del repositorio y al apartado correspondiente.
+Conserva las rutas relativas de los recursos para que funcionen bajo el prefijo del repositorio o en un fork. Todas las cabeceras (portal y cinco apps) incluyen un enlace «GitHub»; el generador sustituye `__TAI_REPOSITORIO__` por la URL de `--repositorio` o el contexto de Actions, sin hardcodear el repositorio original. El contenido didáctico se inserta como texto y se da formato a los fragmentos de código y a los enlaces. Las citas de los anexos apuntan a los archivos del repositorio y al apartado correspondiente.
 
 ## Estilo compartido
 

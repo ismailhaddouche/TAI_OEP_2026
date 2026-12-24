@@ -7,7 +7,7 @@ import threading
 
 from playwright.sync_api import sync_playwright
 
-from .apps_web import SALIDA
+from .apps_web import REPOSITORIO, SALIDA
 from .pdf.estilo import COLORES_BLOQUES
 
 
@@ -15,7 +15,7 @@ def rgb(hexadecimal):
     return "rgb(" + ", ".join(str(int(hexadecimal[i:i+2],16)) for i in (1,3,5)) + ")"
 
 
-def verificar(chromium=None):
+def verificar(chromium=None, repositorio=REPOSITORIO):
     servidor = http.server.ThreadingHTTPServer(
         ("127.0.0.1", 0), functools.partial(http.server.SimpleHTTPRequestHandler,
                                             directory=str(SALIDA)))
@@ -36,6 +36,9 @@ def verificar(chromium=None):
                     page.goto(base + ruta)
                     if ruta:
                         page.locator("#setup").wait_for(state="visible")
+                    enlace = page.locator(".topbar a[data-repository-link]")
+                    assert enlace.count() == 1 and enlace.is_visible()
+                    assert enlace.get_attribute("href") == repositorio.rstrip("/"), (ruta, enlace.get_attribute("href"))
                     logo = page.locator(".brand img")
                     assert logo.get_attribute("src").endswith("/tortuga.svg")
                     page.wait_for_function("() => document.querySelector('.brand img').naturalWidth > 0")
@@ -131,4 +134,6 @@ def verificar(chromium=None):
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--chromium")
-    verificar(parser.parse_args().chromium)
+    parser.add_argument("--repositorio", default=REPOSITORIO)
+    args = parser.parse_args()
+    verificar(args.chromium, args.repositorio)

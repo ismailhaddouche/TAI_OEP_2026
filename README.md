@@ -1,7 +1,7 @@
 # TAI OEP 2026 · Material de preparación
 
 <p align="center">
-  <img src="recursos/imagenes/readme-cabecera.svg" alt="Un repositorio para tortugas sin gorra que van a por la suya. Tortuga con gorra del Grupo TAI AGE." width="900">
+  <img src="recursos/apps/assets/readme-cabecera.svg" alt="Un repositorio para tortugas sin gorra que van a por la suya. Tortuga con gorra del Grupo TAI AGE." width="900">
 </p>
 
 Material independiente y gratuito para preparar el ingreso libre en el Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado (TAI). Producto colaborativo del Grupo TAI AGE. Los supuestos prácticos se centran en la opción de Desarrollo. No es material oficial.
@@ -90,7 +90,7 @@ Las [apps de estudio](skills/app-web.md) tienen su propia guía de edición, pru
 
 ### Publicar las apps desde un fork
 
-No necesitas cambiar ningún identificador en el JavaScript, las rutas de imágenes ni el workflow de Pages si mantienes la rama `main`.
+No necesitas cambiar ningún identificador en el JavaScript, las rutas de imágenes ni el workflow de Pages si mantienes la rama `main`. El enlace «GitHub» del menú de todas las apps y del portal apunta automáticamente al repositorio de tu copia.
 
 1. Crea tu copia con **Fork**. Puedes elegir otro nombre de repositorio.
 2. En **Actions**, habilita los workflows de tu copia. Si están restringidos por una organización, consulta sus permisos.

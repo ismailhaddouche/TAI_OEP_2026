@@ -74,6 +74,7 @@ nav a {
 }
 nav a[aria-current="page"] { color: var(--accent); background: var(--tint); font-weight: 750; text-decoration: underline; text-underline-offset: .3em; }
 nav a:hover { color: var(--accent); }
+.repo-link { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 12px; color: var(--accent); font-weight: 650; }
 
 main { width: min(992px, calc(100% - 32px)); margin: clamp(24px, 5vw, 56px) auto 48px; }
 h1, h2, h3, p { margin: 0; }
@@ -211,7 +212,7 @@ pre code { overflow-wrap: normal; }
 @media (max-width: 640px) {
   .setup-fields, .block-list { grid-template-columns: 1fr; }
   .topbar-inner { gap: 3px; padding-block: 6px; }
-  .topbar nav { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); width: 100%; gap: 0; }
+  .topbar nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; gap: 0; }
   .topbar nav a { text-align: center; padding-inline: 3px; font-size: .81rem; }
   .landing .panel { grid-template-columns: 1.7rem minmax(0, 1fr); gap: 8px 12px; }
   .landing .button { grid-column: 2; justify-self: start; }
@@ -219,7 +220,6 @@ pre code { overflow-wrap: normal; }
 
 @media (max-width: 380px) {
   .topbar-inner { padding-inline: 12px; }
-  .topbar nav { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .topbar nav a { padding-inline: 3px; font-size: .8rem; }
   .brand img { width: 50px; height: 36px; }
   main { width: calc(100% - 24px); }
