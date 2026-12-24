@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Un repositorio para tortugas sin gorra que van a por la suya</title>
+  <desc id="descripcion">La tortuga con gorra del Grupo TAI AGE sobre papel cuadriculado, con letras en azul boli, rojo y negro.</desc>
+  <defs>
+    <pattern id="cuadricula" width="19" height="19" patternUnits="userSpaceOnUse">
+      <path d="M19 0H0V19" fill="none" stroke="#eeeeee" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="200" fill="#ffffff"/>
+  <rect width="900" height="200" fill="url(#cuadricula)"/>
+  <rect x=".5" y=".5" width="899" height="199" fill="none" stroke="#b7c1ce"/>
+  <g transform="translate(30 34) scale(2.04)">
+    <!-- Mismo dibujo de recursos/apps/assets/tortuga.svg. -->
+  <g stroke="#174A9C" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Cola, patas y cuerpo de la tortuga. -->
+    <path d="M16 43 5 38 9 47 20 48" fill="#fff"/>
+    <path d="M28 46 23 55 35 55 40 48M61 46 58 55 70 55 74 47" fill="#fff"/>
+    <path d="M61 34Q66 27 72 26Q74 16 84 19Q92 20 92 30Q92 41 80 42L71 43 66 49 23 49Q13 49 16 41Z" fill="#fff"/>
+    <!-- Caparazón: silueta y placas, como un dibujo a bolígrafo. -->
+    <path d="M13 44Q14 15 39 13Q66 10 73 44Z" fill="#edf2fa"/>
+    <path d="M13 44H73M29 43 26 29 40 18 55 29 52 43M26 29 15 31M55 29 68 31M40 18 39 13" fill="none"/>
+    <circle cx="85" cy="27" r="1.8" fill="#174A9C" stroke="none"/>
+    <path d="M82 34Q86 37 90 33" fill="none"/>
+    <!-- Gorra con visera, en rojo de corrección. -->
+    <path d="M72 22Q70 8 81 7Q91 7 92 19L92 22Z" fill="#C00000"/>
+    <path d="M82 9Q85 13 85 21" fill="none" stroke="#fff" stroke-width="1.4"/>
+    <path d="M80 22 94 22Q96 22 94 25L83 25Z" fill="#C00000"/>
+  </g>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="260" y="58" fill="#000000" font-size="26" font-weight="400">Un repositorio para</text>
+    <text x="257" y="113" fill="#C00000" font-size="46" font-weight="700">tortugas sin gorra</text>
+    <text x="260" y="158" fill="#174A9C" font-size="32" font-weight="700">que van a por la suya.</text>
+  </g>
+</svg>

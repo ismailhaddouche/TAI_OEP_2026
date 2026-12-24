@@ -1,5 +1,9 @@
 # TAI OEP 2026 · Material de preparación
 
+<p align="center">
+  <img src="recursos/imagenes/readme-cabecera.svg" alt="Un repositorio para tortugas sin gorra que van a por la suya. Tortuga con gorra del Grupo TAI AGE." width="900">
+</p>
+
 Material independiente y gratuito para preparar el ingreso libre en el Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado (TAI). Producto colaborativo del Grupo TAI AGE. Los supuestos prácticos se centran en la opción de Desarrollo. No es material oficial.
 
 [Apps de estudio](#practicar-en-línea) · [Descargas PDF](#descargar-los-cinco-pdf) · [Organización del material](#material) · [Autoría](#autoría) · [Licencia](#licencia-de-uso-del-material)
