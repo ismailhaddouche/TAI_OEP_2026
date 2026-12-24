@@ -20,19 +20,19 @@
 
 ### 2.1. Arranque, instalación y despliegue
 
-<mark>Arranque habitual: UEFI → Windows Boot Manager → cargador de Windows → núcleo y controladores → servicios e inicio de sesión. Para arrancar Windows en modo UEFI (Unified Extensible Firmware Interface), el disco del sistema debe usar GPT (GUID Partition Table). BIOS y MBR (Master Boot Record) son tecnologías anteriores.</mark>
+Arranque habitual: <mark>UEFI → Windows Boot Manager → cargador de Windows → núcleo y controladores → servicios e inicio de sesión</mark>. Para arrancar Windows en modo UEFI (Unified Extensible Firmware Interface), el <mark>disco del sistema debe usar GPT</mark> (GUID Partition Table). <mark>BIOS y MBR</mark> (Master Boot Record) son tecnologías anteriores.
 
 | Tecnología | Función |
 | --- | --- |
 | <mark>BCD (Boot Configuration Data)</mark> | <mark>Configuración del arranque.</mark> |
-| Secure Boot | Verifica firmas y confianza de los componentes del arranque. |
-| TPM (Trusted Platform Module) | Protección de claves y mediciones de arranque. |
-| Windows PE (Preinstallation Environment) | Preparación e instalación de equipos. |
-| Windows RE (Recovery Environment) | Recuperación y reparación. |
+| <mark>Secure Boot</mark> | <mark>Verifica firmas y confianza de los componentes del arranque.</mark> |
+| <mark>TPM (Trusted Platform Module)</mark> | <mark>Protección de claves y mediciones de arranque.</mark> |
+| <mark>Windows PE (Preinstallation Environment)</mark> | <mark>Preparación e instalación de equipos.</mark> |
+| <mark>Windows RE (Recovery Environment)</mark> | <mark>Recuperación y reparación.</mark> |
 | <mark>WIM (Windows Imaging Format)</mark> | <mark>Imagen de Windows basada en archivos.</mark> |
-| Windows ADK (Assessment and Deployment Kit) | Herramientas de evaluación y despliegue. |
-| Sysprep | Generaliza una instalación antes de capturarla. |
-| DISM (Deployment Image Servicing and Management) | Mantenimiento de imágenes y almacén de componentes. |
+| <mark>Windows ADK (Assessment and Deployment Kit)</mark> | <mark>Herramientas de evaluación y despliegue.</mark> |
+| <mark>Sysprep</mark> | <mark>Generaliza una instalación antes de capturarla.</mark> |
+| <mark>DISM (Deployment Image Servicing and Management)</mark> | <mark>Mantenimiento de imágenes y almacén de componentes.</mark> |
 
 ### 2.2. Herramientas administrativas
 
@@ -40,19 +40,19 @@ MMC (Microsoft Management Console) aloja complementos administrativos.
 
 | Herramienta | Función |
 | --- | --- |
-| `compmgmt.msc` | Administración de equipos. |
-| `devmgmt.msc` | Administrador de dispositivos. |
+| <mark>`compmgmt.msc`</mark> | <mark>Administración de equipos.</mark> |
+| <mark>`devmgmt.msc`</mark> | <mark>Administrador de dispositivos.</mark> |
 | <mark>`diskmgmt.msc`</mark> | <mark>Discos y particiones.</mark> |
-| `services.msc` | Servicios. |
+| <mark>`services.msc`</mark> | <mark>Servicios.</mark> |
 | <mark>`eventvwr.msc`</mark> | <mark>Visor de eventos.</mark> |
 | `taskschd.msc` | Programador de tareas. |
-| <mark>`perfmon.msc`</mark> | <mark>Monitor de rendimiento y contadores.</mark> |
+| `perfmon.msc` | Monitor de rendimiento y contadores. |
 | `resmon.exe` | Monitor de recursos. |
 | `msconfig.exe` | Configuración de arranque. |
-| `regedit.exe` | Editor del Registro. |
-| `gpedit.msc` | Directivas locales, según edición. |
-| `msinfo32.exe` | Información de hardware y software. |
-| <mark>Administrador de tareas</mark> | <mark>Procesos, rendimiento e inicio.</mark> |
+| <mark>`regedit.exe`</mark> | <mark>Editor del Registro.</mark> |
+| <mark>`gpedit.msc`</mark> | <mark>Directivas locales, según edición.</mark> |
+| <mark>`msinfo32.exe`</mark> | <mark>Información de hardware y software.</mark> |
+| Administrador de tareas | Procesos, rendimiento e inicio. |
 | Windows Admin Center | Administración web. |
 | Server Manager | Roles y características de Windows Server. |
 
@@ -69,7 +69,7 @@ MMC (Microsoft Management Console) aloja complementos administrativos.
 | <mark>DACL (Discretionary Access Control List)</mark> | <mark>Permite o deniega acceso.</mark> |
 | <mark>SACL (System Access Control List)</mark> | <mark>Entre otros usos, auditoría de acceso.</mark> |
 
-<mark>Para diagnosticar una diferencia entre la configuración prevista y la efectiva, se consultan las directivas aplicadas al equipo con las herramientas del apartado 2.4. El [procesamiento de directivas del dominio](tema-04.md#322-grupos-y-políticas) determina cómo se resuelven los conflictos.</mark>
+Para diagnosticar una diferencia entre la configuración prevista y la efectiva, se consultan las directivas aplicadas al equipo con las herramientas del apartado 2.4. El [procesamiento de directivas del dominio](tema-04.md#322-grupos-y-políticas) determina cómo se resuelven los conflictos.
 
 NTFS admite listas de control de acceso (ACL), cuotas, compresión y EFS (Encrypting File System), cifrado de archivos. FAT32 y exFAT no tienen ACL de NTFS. BitLocker cifra volúmenes. Microsoft Defender Antivirus protege frente a malware y Firewall de Windows filtra tráfico. <mark>Por SMB se aplican los permisos del recurso compartido y de NTFS.</mark>
 
@@ -111,16 +111,16 @@ El <u>Registro</u> almacena la configuración en claves y valores.
 
 | PowerShell | Función |
 | --- | --- |
-| `Get-Command`, `Get-Help` | Descubrir comandos y consultar ayuda. |
-| `Get-Member` | Propiedades y métodos de objetos. |
-| `Where-Object` | Filtrar objetos. |
-| `Select-Object`, `Sort-Object` | Seleccionar y ordenar. |
-| `ForEach-Object` | Procesar cada objeto. |
+| <mark>`Get-Command`, `Get-Help`</mark> | <mark>Descubrir comandos y consultar ayuda.</mark> |
+| <mark>`Get-Member`</mark> | <mark>Propiedades y métodos de objetos.</mark> |
+| <mark>`Where-Object`</mark> | <mark>Filtrar objetos.</mark> |
+| <mark>`Select-Object`, `Sort-Object`</mark> | <mark>Seleccionar y ordenar.</mark> |
+| <mark>`ForEach-Object`</mark> | <mark>Procesar cada objeto.</mark> |
 | `Format-Table`, `Format-List`, `Export-Csv` | Presentación tabular, en lista y exportación. |
 | `Get-Module`, `Import-Module`, `Get-Alias` | Consultar módulos, importarlos y consultar alias. |
-| `Get-ChildItem`, `Set-Location` | Listar y cambiar de directorio. |
-| `Copy-Item`, `Get-Content` | Copiar y leer contenido. |
-| `Get-Acl` | Consultar ACL. |
+| <mark>`Get-ChildItem`, `Set-Location`</mark> | <mark>Listar y cambiar de directorio.</mark> |
+| <mark>`Copy-Item`, `Get-Content`</mark> | <mark>Copiar y leer contenido.</mark> |
+| <mark>`Get-Acl`</mark> | <mark>Consultar ACL.</mark> |
 | `Get-Process`, `Get-Service` | Consultar procesos y servicios. |
 | `Start-Service`, `Stop-Service`, `Restart-Service` | Cambiar estado del servicio. |
 | `Get-CimInstance Win32_OperatingSystem` | Consultar información del sistema operativo. |
@@ -138,7 +138,7 @@ PowerShell Remoting utiliza WinRM (WS-Management) o SSH según configuración. S
 | Elemento | Función |
 | --- | --- |
 | <mark>MSI</mark> | <mark>Paquete Windows Installer (`msiexec`).</mark> |
-| MSIX | Empaquetado de aplicaciones. |
+| <mark>MSIX</mark> | <mark>Empaquetado de aplicaciones.</mark> |
 | <mark>EXE</mark> | <mark>Ejecutable, puede ser instalador.</mark> |
 | <mark>`winget`</mark> | <mark>Cliente de Windows Package Manager.</mark> |
 | <mark>`pnputil`</mark> | <mark>Gestiona paquetes de controladores Plug and Play.</mark> |
@@ -147,24 +147,24 @@ PowerShell Remoting utiliza WinRM (WS-Management) o SSH según configuración. S
 
 ### 3.1. Arranque y directorios
 
-<mark>Arranque típico: firmware → GRUB u otro cargador → núcleo e initramfs → sistema raíz → systemd (PID 1) → servicios y sesión. Initramfs permite localizar y montar el sistema raíz; systemd, SysV init y OpenRC son sistemas de inicio.</mark>
+Arranque típico: <mark>firmware → GRUB u otro cargador → núcleo e initramfs → sistema raíz → systemd (PID 1) → servicios y sesión</mark>. <mark>Initramfs permite localizar y montar el sistema raíz</mark>; <mark>systemd, SysV init y OpenRC son sistemas de inicio</mark>.
 
 El Filesystem Hierarchy Standard (FHS) describe la organización de directorios.
 
 | Ruta | Función |
 | --- | --- |
-| `/` | Raíz. |
-| `/etc` | Configuración. |
-| `/home`, `/root` | Directorios personales de usuarios y root. |
-| `/usr`, `/bin`, `/sbin` | Programas, bibliotecas y utilidades. |
-| `/var` | Datos variables, registros y colas. |
-| `/tmp`, `/run` | Temporales y datos volátiles de ejecución. |
-| `/boot` | Arranque. |
-| `/dev` | Dispositivos. |
-| `/proc` | Consulta del estado de procesos y parámetros del núcleo mediante [procfs](../bloque-02-tecnologia-basica/tema-04.md#554-sistemas-virtuales-remotos-y-especiales). |
-| `/sys` | Dispositivos y subsistemas del núcleo. |
+| <mark>`/`</mark> | <mark>Raíz.</mark> |
+| <mark>`/etc`</mark> | <mark>Configuración.</mark> |
+| <mark>`/home`, `/root`</mark> | <mark>Directorios personales de usuarios y root.</mark> |
+| <mark>`/usr`, `/bin`, `/sbin`</mark> | <mark>Programas, bibliotecas y utilidades.</mark> |
+| <mark>`/var`</mark> | <mark>Datos variables, registros y colas.</mark> |
+| <mark>`/tmp`, `/run`</mark> | <mark>Temporales y datos volátiles de ejecución.</mark> |
+| <mark>`/boot`</mark> | <mark>Arranque.</mark> |
+| <mark>`/dev`</mark> | <mark>Dispositivos.</mark> |
+| <mark>`/proc`</mark> | <mark>Consulta del estado de procesos y parámetros del núcleo mediante [procfs](../bloque-02-tecnologia-basica/tema-04.md#554-sistemas-virtuales-remotos-y-especiales).</mark> |
+| <mark>`/sys`</mark> | <mark>Dispositivos y subsistemas del núcleo.</mark> |
 | `/opt` | Software adicional. |
-| `/mnt`, `/media` | Puntos de montaje. |
+| <mark>`/mnt`, `/media`</mark> | <mark>Puntos de montaje.</mark> |
 | `/etc/os-release`, `/etc/redhat-release` | Identificación de distribución; segundo específico de la familia Red Hat. |
 
 ### 3.2. Usuarios y permisos
@@ -173,10 +173,10 @@ El Filesystem Hierarchy Standard (FHS) describe la organización de directorios.
 
 | Archivo | Contenido |
 | --- | --- |
-| `/etc/passwd` | Cuentas locales. |
-| `/etc/shadow` | Contraseñas protegidas y caducidad. |
-| `/etc/group` | Grupos locales. |
-| `/etc/sudoers` | Política de sudo; `visudo` edita y valida su sintaxis. |
+| <mark>`/etc/passwd`</mark> | <mark>Cuentas locales.</mark> |
+| <mark>`/etc/shadow`</mark> | <mark>Contraseñas protegidas y caducidad.</mark> |
+| <mark>`/etc/group`</mark> | <mark>Grupos locales.</mark> |
+| <mark>`/etc/sudoers`</mark> | <mark>Política de sudo; `visudo` edita y valida su sintaxis.</mark> |
 
 Permisos del propietario, grupo y otros: lectura (r = 4), escritura (w = 2), ejecución (x = 1). Ejemplos: `755` = rwx/r-x/r-x; `644` = rw-/r--/r--; `600` = rw-/---/---. En directorios, x permite atravesar la ruta.
 
@@ -203,14 +203,14 @@ Permisos del propietario, grupo y otros: lectura (r = 4), escritura (w = 2), eje
 
 | Comando | Función |
 | --- | --- |
-| `ps aux`, `top` | Procesos y supervisión. |
-| `free -h`, `uptime` | Memoria; tiempo de actividad y carga. |
-| `iotop` | E/S por procesos o hilos. |
-| `kill`, `nice`, `renice` | Señales y prioridad de planificación. |
+| <mark>`ps aux`, `top`</mark> | <mark>Procesos y supervisión.</mark> |
+| <mark>`free -h`, `uptime`</mark> | <mark>Memoria; tiempo de actividad y carga.</mark> |
+| <mark>`iotop`</mark> | <mark>E/S por procesos o hilos.</mark> |
+| <mark>`kill`, `nice`, `renice`</mark> | <mark>Señales y prioridad de planificación.</mark> |
 | <mark>`dmesg`</mark> | <mark>Mensajes del núcleo.</mark> |
-| `lsmod`, `modprobe` | Listar módulos; cargar considerando dependencias. |
-| `uname -r` | Versión del núcleo en ejecución. |
-| `lsof`, `ldd` | Archivos abiertos; dependencias dinámicas de ejecutables confiables. |
+| <mark>`lsmod`, `modprobe`</mark> | <mark>Listar módulos; cargar considerando dependencias.</mark> |
+| <mark>`uname -r`</mark> | <mark>Versión del núcleo en ejecución.</mark> |
+| <mark>`lsof`, `ldd`</mark> | <mark>Archivos abiertos; dependencias dinámicas de ejecutables confiables.</mark> |
 | `stat` | Metadatos de archivos. |
 | `watch -d` | Ejecutar periódicamente y destacar cambios. |
 | `which`, `command -v` | Localizar comandos; el segundo también identifica funciones y órdenes internas. |
@@ -221,15 +221,15 @@ Permisos del propietario, grupo y otros: lectura (r = 4), escritura (w = 2), eje
 
 | Systemd | Función |
 | --- | --- |
-| `systemctl status` | Consultar estado. |
-| `systemctl start`, `stop`, `restart` | Iniciar, detener y reiniciar. |
-| `systemctl enable`, `disable` | Habilitar y deshabilitar inicio futuro. |
+| <mark>`systemctl status`</mark> | <mark>Consultar estado.</mark> |
+| <mark>`systemctl start`, `stop`, `restart`</mark> | <mark>Iniciar, detener y reiniciar.</mark> |
+| <mark>`systemctl enable`, `disable`</mark> | <mark>Habilitar y deshabilitar inicio futuro.</mark> |
 | <mark>`systemctl enable --now`</mark> | <mark>Habilita e inicia la unidad</mark> |
-| `systemctl is-active` | Consultar actividad. |
-| `systemctl is-enabled` | Consultar habilitación. |
+| <mark>`systemctl is-active`</mark> | <mark>Consultar actividad.</mark> |
+| <mark>`systemctl is-enabled`</mark> | <mark>Consultar habilitación.</mark> |
 | <mark>`systemctl --failed`</mark> | <mark>Unidades fallidas.</mark> |
 | `systemctl daemon-reload` | Releer definiciones de unidades, no reiniciar servicios. |
-| <mark>`journalctl -b`</mark> | <mark>Registros del arranque actual.</mark> |
+| `journalctl -b` | Registros del arranque actual. |
 | `journalctl -u` | Registros de una unidad. |
 
 Cron y systemd timers programan tareas; `logrotate` rota, comprime y conserva registros. Linux Audit registra eventos según reglas: `auditd` los almacena habitualmente en `/var/log/audit/audit.log`; `/etc/audit/rules.d/` contiene reglas persistentes; `augenrules --load` las carga y `ausearch -k` busca por clave. `/var/log/auth.log` puede registrar autenticaciones en Debian.
@@ -240,10 +240,10 @@ Cron y systemd timers programan tareas; `logrotate` rota, comprime y conserva re
 | --- | --- |
 | <mark>`lsblk -f`</mark> | <mark>Dispositivos de bloques y sistemas de archivos.</mark> |
 | <mark>`df -h`, `df -i`</mark> | <mark>Espacio e inodos de sistemas montados.</mark> |
-| `du -sh` | Espacio ocupado por un directorio. |
-| `fdisk -l` | Tablas de particiones. |
-| `findmnt`, `mount`, `umount` | Consultar, montar y desmontar. |
-| `blkid` | Tipo e identificadores de sistemas de archivos. |
+| <mark>`du -sh`</mark> | <mark>Espacio ocupado por un directorio.</mark> |
+| <mark>`fdisk -l`</mark> | <mark>Tablas de particiones.</mark> |
+| <mark>`findmnt`, `mount`, `umount`</mark> | <mark>Consultar, montar y desmontar.</mark> |
+| <mark>`blkid`</mark> | <mark>Tipo e identificadores de sistemas de archivos.</mark> |
 | <mark>`/etc/fstab`</mark> | <mark>Montajes persistentes.</mark> |
 | `/etc/mtab` | Información de montajes activos. |
 | `dd` | Copia por bloques; `bs`: tamaño; `count`: número de bloques. |
@@ -252,15 +252,15 @@ Cron y systemd timers programan tareas; `logrotate` rota, comprime y conserva re
 
 | Comando | Función |
 | --- | --- |
-| `pvcreate`, `pvdisplay` | Crear y consultar PV. |
-| `vgcreate`, `vgdisplay` | Crear y consultar VG. |
-| `pvs`, `vgs`, `lvs` | Listados de PV, VG y LV. |
-| `lvdisplay -m` | Mapeo de extensiones de un LV. |
-| `lvcreate`, `lvdisplay` | Crear y consultar LV. |
+| <mark>`pvcreate`, `pvdisplay`</mark> | <mark>Crear y consultar PV.</mark> |
+| <mark>`vgcreate`, `vgdisplay`</mark> | <mark>Crear y consultar VG.</mark> |
+| <mark>`pvs`, `vgs`, `lvs`</mark> | <mark>Listados de PV, VG y LV.</mark> |
+| <mark>`lvdisplay -m`</mark> | <mark>Mapeo de extensiones de un LV.</mark> |
+| <mark>`lvcreate`, `lvdisplay`</mark> | <mark>Crear y consultar LV.</mark> |
 | `pvmove` | Mover extensiones físicas (PE) entre PV del mismo VG. |
 | `vgextend`, `vgreduce` | Añadir o retirar PV de un VG. |
-| `lvextend` | Ampliar LV; `-r` también ajusta el sistema de archivos compatible. |
-| `resize2fs` | Cambiar el tamaño de ext2/ext3/ext4. Para reducirlo hay que desmontar el sistema de archivos. |
+| <mark>`lvextend`</mark> | <mark>Ampliar LV; `-r` también ajusta el sistema de archivos compatible.</mark> |
+| <mark>`resize2fs`</mark> | <mark>Cambiar el tamaño de ext2/ext3/ext4. Para reducirlo hay que desmontar el sistema de archivos.</mark> |
 | <mark>`xfs_growfs`</mark> | <mark>Ampliar XFS montado.</mark> |
 
 Ampliar LV y sistema de archivos son operaciones distintas. `mkfs` crea un sistema de archivos; no lo amplía. RAID, LVM y sistemas de archivos son capas diferentes.
@@ -279,13 +279,13 @@ Ampliar LV y sistema de archivos son operaciones distintas. `mkfs` crea un siste
 | Comando | Función |
 | --- | --- |
 | <mark>`apt update`</mark> | <mark>Actualiza índices, no instala actualizaciones.</mark> |
-| `apt upgrade`, `dnf upgrade` | Actualiza paquetes. |
-| `apt full-upgrade` | Actualiza pudiendo eliminar paquetes. |
-| `apt list --upgradable` | Lista actualizaciones disponibles. |
-| `apt install`, `dnf install` | Instala. |
-| `apt remove` | Elimina paquete; normalmente conserva configuración. |
+| <mark>`apt upgrade`, `dnf upgrade`</mark> | <mark>Actualiza paquetes.</mark> |
+| <mark>`apt full-upgrade`</mark> | <mark>Actualiza pudiendo eliminar paquetes.</mark> |
+| <mark>`apt list --upgradable`</mark> | <mark>Lista actualizaciones disponibles.</mark> |
+| <mark>`apt install`, `dnf install`</mark> | <mark>Instala.</mark> |
+| <mark>`apt remove`</mark> | <mark>Elimina paquete; normalmente conserva configuración.</mark> |
 | <mark>`apt purge`</mark> | <mark>Elimina paquete y su configuración gestionada.</mark> |
-| `apt search`, `apt show` | Busca y muestra información. |
+| <mark>`apt search`, `apt show`</mark> | <mark>Busca y muestra información.</mark> |
 | `dnf search`, `dnf info` | Busca y muestra información en DNF. |
 | `dnf remove` | Elimina paquetes. |
 | `apt-cache search`, `apt-cache show` | Búsqueda y metadatos de paquetes APT. |
@@ -304,21 +304,21 @@ Repositorios APT: `/etc/apt/sources.list` y `/etc/apt/sources.list.d/`; índices
 
 | Archivo | Función |
 | --- | --- |
-| `/etc/ssh/sshd_config` | Configuración del servidor SSH. |
-| `/etc/ssh/ssh_config` | Configuración global del cliente. |
-| `~/.ssh/config` | Configuración del cliente por usuario. |
-| `~/.ssh/authorized_keys` | Claves públicas autorizadas para la cuenta. |
-| `~/.ssh/known_hosts` | Identidades de servidores conocidos. |
+| <mark>`/etc/ssh/sshd_config`</mark> | <mark>Configuración del servidor SSH.</mark> |
+| <mark>`/etc/ssh/ssh_config`</mark> | <mark>Configuración global del cliente.</mark> |
+| <mark>`~/.ssh/config`</mark> | <mark>Configuración del cliente por usuario.</mark> |
+| <mark>`~/.ssh/authorized_keys`</mark> | <mark>Claves públicas autorizadas para la cuenta.</mark> |
+| <mark>`~/.ssh/known_hosts`</mark> | <mark>Identidades de servidores conocidos.</mark> |
 
 | Comando | Función |
 | --- | --- |
-| `ssh`, `scp`, `sftp` | Acceso remoto y transferencia segura. |
-| `ssh-keygen`, `ssh-copy-id` | Generar claves e instalar clave pública autorizada. |
-| `ssh-agent`, `ssh-add` | Gestionar claves mediante agente. |
-| `ssh-keyscan` | Recoge claves públicas de host; no verifica autenticidad. |
-| `sshd -t` | Valida configuración del servidor. |
+| <mark>`ssh`, `scp`, `sftp`</mark> | <mark>Acceso remoto y transferencia segura.</mark> |
+| <mark>`ssh-keygen`, `ssh-copy-id`</mark> | <mark>Generar claves e instalar clave pública autorizada.</mark> |
+| <mark>`ssh-agent`, `ssh-add`</mark> | <mark>Gestionar claves mediante agente.</mark> |
+| <mark>`ssh-keyscan`</mark> | <mark>Recoge claves públicas de host; no verifica autenticidad.</mark> |
+| <mark>`sshd -t`</mark> | <mark>Valida configuración del servidor.</mark> |
 | <mark>`ip addr`, `ip route`, `ss -tuln`</mark> | <mark>Direcciones, rutas y sockets en escucha.</mark> |
-| `nmcli` | Administración de NetworkManager. |
+| <mark>`nmcli`</mark> | <mark>Administración de NetworkManager.</mark> |
 | `a2ensite`, `a2dissite` | Habilitar y deshabilitar sitios Apache (Debian). |
 | `a2enmod`, `a2dismod` | Habilitar y deshabilitar módulos Apache. |
 | `apache2ctl -t`, `apache2ctl -M` | Validar configuración y listar módulos. |
@@ -333,17 +333,17 @@ Apache: `/etc/apache2/apache2.conf` (Debian) o `/etc/httpd/conf/httpd.conf` (RHE
 
 | Concepto | Función |
 | --- | --- |
-| XNU | Núcleo de iOS. |
-| [APFS (Apple File System)](../bloque-02-tecnologia-basica/tema-04.md#73-ios-y-ipados) | Sistema de archivos de iOS. |
-| Secure Enclave | Protección de material criptográfico. |
-| App Store / TestFlight | Distribución ordinaria / pruebas beta. |
-| MDM (Mobile Device Management) | Gestión de dispositivos, perfiles y aplicaciones. |
-| Apple Business Manager | Asignación de dispositivos y aplicaciones. |
-| <mark>APNs (Apple Push Notification service)</mark> | <mark>Avisa al dispositivo para contactar con MDM.</mark> |
+| <mark>XNU</mark> | <mark>Núcleo de iOS.</mark> |
+| <mark>[APFS (Apple File System)](../bloque-02-tecnologia-basica/tema-04.md#73-ios-y-ipados)</mark> | <mark>Sistema de archivos de iOS.</mark> |
+| <mark>Secure Enclave</mark> | <mark>Protección de material criptográfico.</mark> |
+| <mark>App Store / TestFlight</mark> | <mark>Distribución ordinaria / pruebas beta.</mark> |
+| <mark>MDM (Mobile Device Management)</mark> | <mark>Gestión de dispositivos, perfiles y aplicaciones.</mark> |
+| <mark>Apple Business Manager</mark> | <mark>Asignación de dispositivos y aplicaciones.</mark> |
+| APNs (Apple Push Notification service) | Avisa al dispositivo para contactar con MDM. |
 | User Enrollment | Inscripción orientada a dispositivos personales. |
 | Device Enrollment | Inscripción del dispositivo. |
 | Automated Device Enrollment | Inscripción automática de dispositivos corporativos. |
-| <mark>DFU (Device Firmware Update)</mark> | <mark>Modo de restauración de bajo nivel.</mark> |
+| DFU (Device Firmware Update) | Modo de restauración de bajo nivel. |
 
 <mark>Finder (macOS), Apple Devices (Windows) e iTunes en entornos antiguos permiten actualizar, respaldar y restaurar. El modo de recuperación permite intentar actualizar conservando datos o restaurar, con posible borrado. El acceso a root no es ordinario.</mark>
 
@@ -351,14 +351,14 @@ Apache: `/etc/apache2/apache2.conf` (Debian) o `/etc/httpd/conf/httpd.conf` (RHE
 
 | Concepto | Función |
 | --- | --- |
-| AOSP (Android Open Source Project) | Base abierta sobre núcleo Linux. |
-| GMS (Google Mobile Services) | Servicios de Google en dispositivos compatibles. |
-| HAL (Hardware Abstraction Layer) | Abstracción del hardware. |
-| APK (Android Package) | Paquete instalable. |
-| AAB (Android App Bundle) | Formato de publicación que genera APK adaptados. |
-| SELinux / sandbox | Control obligatorio y aislamiento. |
-| Scoped storage | Restringe el almacenamiento compartido. |
-| Android Verified Boot | Verifica integridad del arranque. |
+| <mark>AOSP (Android Open Source Project)</mark> | <mark>Base abierta sobre núcleo Linux.</mark> |
+| <mark>GMS (Google Mobile Services)</mark> | <mark>Servicios de Google en dispositivos compatibles.</mark> |
+| <mark>HAL (Hardware Abstraction Layer)</mark> | <mark>Abstracción del hardware.</mark> |
+| <mark>APK (Android Package)</mark> | <mark>Paquete instalable.</mark> |
+| <mark>AAB (Android App Bundle)</mark> | <mark>Formato de publicación que genera APK adaptados.</mark> |
+| <mark>SELinux / sandbox</mark> | <mark>Control obligatorio y aislamiento.</mark> |
+| <mark>Scoped storage</mark> | <mark>Restringe el almacenamiento compartido.</mark> |
+| <mark>Android Verified Boot</mark> | <mark>Verifica integridad del arranque.</mark> |
 | Project Treble | Separa framework y componentes del fabricante. |
 | Project Mainline | Actualiza módulos sin actualizar todo el sistema. |
 | FRP (Factory Reset Protection) | Puede exigir cuenta anterior tras restablecer. |
@@ -367,13 +367,13 @@ Apache: `/etc/apache2/apache2.conf` (Debian) o `/etc/httpd/conf/httpd.conf` (RHE
 
 | Comando | Función |
 | --- | --- |
-| `adb devices` | Lista dispositivos y autorización. |
-| `adb shell` | Shell remota. |
+| <mark>`adb devices`</mark> | <mark>Lista dispositivos y autorización.</mark> |
+| <mark>`adb shell`</mark> | <mark>Shell remota.</mark> |
 | `adb shell getprop ro.build.version.release` | Consulta versión declarada de Android. |
-| `adb logcat` | Registros. |
+| <mark>`adb logcat`</mark> | <mark>Registros.</mark> |
 | `adb bugreport` | Informe de diagnóstico. |
 | `adb shell pm list packages` | Lista paquetes accesibles. |
-| `adb install` | Instala APK autorizado. |
+| <mark>`adb install`</mark> | <mark>Instala APK autorizado.</mark> |
 
 <mark>Android Enterprise utiliza EMM (Enterprise Mobility Management): perfil de trabajo, dispositivo totalmente gestionado o dedicado. Managed Google Play distribuye aplicaciones gestionadas; Zero-touch enrollment automatiza inscripción. Google Play Protect analiza aplicaciones cuando está disponible.</mark>
 
@@ -383,14 +383,14 @@ Apache: `/etc/apache2/apache2.conf` (Debian) o `/etc/httpd/conf/httpd.conf` (RHE
 
 | Concepto | Función |
 | --- | --- |
-| Parche | Corrige un defecto o vulnerabilidad. |
-| Actualización de calidad | Seguridad, estabilidad y fiabilidad. |
-| Actualización de características | Nuevas funciones. |
-| Upgrade | Migración a versión superior. |
-| Rollback | Reversión a estado anterior. |
-| LTS (Long-Term Support) | Soporte prolongado. |
-| EOL (End of Life) | Fin de vida. |
-| OTA (Over-the-Air) | Actualización inalámbrica. |
+| <mark>Parche</mark> | <mark>Corrige un defecto o vulnerabilidad.</mark> |
+| <mark>Actualización de calidad</mark> | <mark>Seguridad, estabilidad y fiabilidad.</mark> |
+| <mark>Actualización de características</mark> | <mark>Nuevas funciones.</mark> |
+| <mark>Upgrade</mark> | <mark>Migración a versión superior.</mark> |
+| <mark>Rollback</mark> | <mark>Reversión a estado anterior.</mark> |
+| <mark>LTS (Long-Term Support)</mark> | <mark>Soporte prolongado.</mark> |
+| <mark>EOL (End of Life)</mark> | <mark>Fin de vida.</mark> |
+| <mark>OTA (Over-the-Air)</mark> | <mark>Actualización inalámbrica.</mark> |
 
 <mark>El inventario indica qué equipos y versiones están afectados. Antes de desplegar una actualización se comprueba su compatibilidad y se prepara la copia o reversión que corresponda. Se prueba en un grupo piloto, se extiende el despliegue y se verifica que tanto la actualización como los servicios funcionan.</mark> Que el instalador termine no demuestra que las aplicaciones sigan operativas.
 
@@ -398,7 +398,7 @@ Apache: `/etc/apache2/apache2.conf` (Debian) o `/etc/httpd/conf/httpd.conf` (RHE
 | --- | --- |
 | Windows Update | Actualizaciones acumulativas y de características. |
 | WSUS (Windows Server Update Services) | Aprobación y distribución centralizada; tecnología tradicional en desuso para nuevo desarrollo. |
-| <mark>Microsoft Intune</mark> | <mark>Gestión de dispositivos y actualizaciones en la nube.</mark> |
+| Microsoft Intune | Gestión de dispositivos y actualizaciones en la nube. |
 | Windows Update for Business | Políticas de actualización. |
 | Configuration Manager | Gestión centralizada de aplicaciones y actualizaciones. |
 | APT / DNF | Actualizaciones Linux. |
@@ -407,11 +407,11 @@ Apache: `/etc/apache2/apache2.conf` (Debian) o `/etc/httpd/conf/httpd.conf` (RHE
 
 | Mantenimiento | Función |
 | --- | --- |
-| Preventivo | Evitar fallos: parches, limpieza, copias. |
-| Predictivo | Anticipar fallos mediante tendencias e indicadores. |
-| Correctivo | Reparar fallos. |
-| Adaptativo | Ajustar ante cambios del entorno. |
-| Perfectivo | Mejorar rendimiento y operatividad. |
+| <mark>Preventivo</mark> | <mark>Evitar fallos: parches, limpieza, copias.</mark> |
+| <mark>Predictivo</mark> | <mark>Anticipar fallos mediante tendencias e indicadores.</mark> |
+| <mark>Correctivo</mark> | <mark>Reparar fallos.</mark> |
+| <mark>Adaptativo</mark> | <mark>Ajustar ante cambios del entorno.</mark> |
+| <mark>Perfectivo</mark> | <mark>Mejorar rendimiento y operatividad.</mark> |
 
 <mark>SMART aporta indicadores para el mantenimiento predictivo de las unidades. En Linux, `fstrim` comunica los bloques libres de un sistema de archivos montado a un dispositivo que admite descarte. La [gestión interna de las unidades SSD](../bloque-02-tecnologia-basica/tema-02.md#63-unidades-de-estado-sólido-ssd) explica esta operación.</mark>
 
@@ -421,18 +421,18 @@ Apache: `/etc/apache2/apache2.conf` (Debian) o `/etc/httpd/conf/httpd.conf` (RHE
 
 | Concepto | Significado |
 | --- | --- |
-| Declarativo / imperativo | Estado deseado / secuencia de operaciones. |
-| Push / pull | Controlador inicia / nodo solicita configuración. |
-| Idempotencia | Repetir mantiene el estado deseado sin cambios innecesarios. |
-| Drift | Desviación de la configuración prevista. |
+| <mark>Declarativo / imperativo</mark> | <mark>Estado deseado / secuencia de operaciones.</mark> |
+| <mark>Push / pull</mark> | <mark>Controlador inicia / nodo solicita configuración.</mark> |
+| <mark>Idempotencia</mark> | <mark>Repetir mantiene el estado deseado sin cambios innecesarios.</mark> |
+| <mark>Drift</mark> | <mark>Desviación de la configuración prevista.</mark> |
 
 | Herramienta | Modelo |
 | --- | --- |
-| Ansible | Push sin agente permanente; inventario, módulos y playbooks YAML. |
-| Puppet / Chef / CFEngine | Agentes y convergencia hacia políticas. |
-| Salt (SaltStack) | Master/minions; también Salt SSH sin agente. |
-| Terraform | Aprovisionamiento declarativo de infraestructura. |
-| StackStorm | Automatización orientada a eventos. |
+| <mark>Ansible</mark> | <mark>Push sin agente permanente; inventario, módulos y playbooks YAML.</mark> |
+| <mark>Puppet / Chef / CFEngine</mark> | <mark>Agentes y convergencia hacia políticas.</mark> |
+| <mark>Salt (SaltStack)</mark> | <mark>Master/minions; también Salt SSH sin agente.</mark> |
+| <mark>Terraform</mark> | <mark>Aprovisionamiento declarativo de infraestructura.</mark> |
+| <mark>StackStorm</mark> | <mark>Automatización orientada a eventos.</mark> |
 
 <mark>Vagrant crea entornos reproducibles descritos en un `Vagrantfile`. `vagrant up` prepara e inicia el entorno a través de un proveedor como VirtualBox, que aporta la virtualización. Terraform aprovisiona infraestructura; Ansible puede configurar el sistema invitado. Vagrant no es un hipervisor.</mark>
 
@@ -440,9 +440,9 @@ Ansible: SSH para Linux y WinRM o PSRP para Windows. `ansible.builtin.ping` comp
 
 | Ansible | Función |
 | --- | --- |
-| `ansible -m ping` | Ejecuta el módulo de comprobación en los hosts indicados. |
-| `ansible -a` | Ejecuta una orden puntual mediante el módulo de comandos predeterminado. |
-| `ansible-playbook` | Ejecuta un playbook. |
+| <mark>`ansible -m ping`</mark> | <mark>Ejecuta el módulo de comprobación en los hosts indicados.</mark> |
+| <mark>`ansible -a`</mark> | <mark>Ejecuta una orden puntual mediante el módulo de comandos predeterminado.</mark> |
+| <mark>`ansible-playbook`</mark> | <mark>Ejecuta un playbook.</mark> |
 
 Salt: grains describe características del nodo; Pillar distribuye datos de configuración específicos; states describe estado deseado. Puertos tradicionales TCP 4505 y 4506; configuración en `/etc/salt/master` y `/etc/salt/minion`; estados normalmente en `/srv/salt`.
 
@@ -503,17 +503,17 @@ flowchart TD
 | Herramienta | Función |
 | --- | --- |
 | <mark>SFC (`sfc /scannow`)</mark> | <mark>Comprueba y repara archivos protegidos del sistema.</mark> |
-| `DISM /Online /Cleanup-Image /CheckHealth` | Consulta si hay corrupción registrada. |
+| <mark>`DISM /Online /Cleanup-Image /CheckHealth`</mark> | <mark>Consulta si hay corrupción registrada.</mark> |
 | <mark>`DISM /Online /Cleanup-Image /ScanHealth`</mark> | <mark>Examina almacén de componentes.</mark> |
 | <mark>`DISM /Online /Cleanup-Image /RestoreHealth`</mark> | <mark>Repara almacén de componentes.</mark> |
-| `chkdsk /scan` | Comprobación en línea de NTFS compatible. |
+| <mark>`chkdsk /scan`</mark> | <mark>Comprobación en línea de NTFS compatible.</mark> |
 | <mark>`chkdsk /f`</mark> | <mark>Corrige errores lógicos del volumen.</mark> |
-| `chkdsk /r` | Localiza sectores defectuosos y recupera información legible. |
-| `bcdedit` | Consulta y modifica BCD. |
-| <mark>`bcdboot` (BCDBoot)</mark> | <mark>Crea o reconstruye archivos de arranque.</mark> |
+| <mark>`chkdsk /r`</mark> | <mark>Localiza sectores defectuosos y recupera información legible.</mark> |
+| <mark>`bcdedit`</mark> | <mark>Consulta y modifica BCD.</mark> |
+| `bcdboot` (BCDBoot) | Crea o reconstruye archivos de arranque. |
 | Modo seguro | Controladores y servicios mínimos. |
 | Arranque limpio | Aísla conflictos de software. |
-| <mark>Restaurar sistema</mark> | <mark>Revierte archivos y configuración del sistema mediante puntos de restauración, no documentos personales.</mark> |
+| Restaurar sistema | Revierte archivos y configuración del sistema mediante puntos de restauración, no documentos personales. |
 | Restablecer el PC | Reinstala Windows; opción de conservar archivos personales o eliminarlos. |
 
 <mark>Si el almacén de componentes está dañado: DISM antes de SFC. CHKDSK no repara físicamente el disco. Windows RE proporciona herramientas de recuperación.</mark>
@@ -522,12 +522,12 @@ flowchart TD
 
 | Herramienta | Función |
 | --- | --- |
-| `fsck` | Coordina comprobadores de sistemas de archivos. |
-| `e2fsck` | Comprueba ext2, ext3 y ext4. |
-| `xfs_repair` | Repara XFS. |
-| Live / `chroot` | Arranque independiente / cambio de raíz visible del proceso. |
-| GRUB / rescue / emergency | Opciones de recuperación de arranque. |
-| `systemctl status` y `journalctl -u` | Diagnóstico de servicios. |
+| <mark>`fsck`</mark> | <mark>Coordina comprobadores de sistemas de archivos.</mark> |
+| <mark>`e2fsck`</mark> | <mark>Comprueba ext2, ext3 y ext4.</mark> |
+| <mark>`xfs_repair`</mark> | <mark>Repara XFS.</mark> |
+| <mark>Live / `chroot`</mark> | <mark>Arranque independiente / cambio de raíz visible del proceso.</mark> |
+| <mark>GRUB / rescue / emergency</mark> | <mark>Opciones de recuperación de arranque.</mark> |
+| <mark>`systemctl status` y `journalctl -u`</mark> | <mark>Diagnóstico de servicios.</mark> |
 
 <mark>Las herramientas de reparación pueden exigir desmontar el volumen. En iOS, recuperación o DFU; en Android, modo seguro (desactiva aplicaciones de terceros en muchos equipos), recovery o restablecimiento de fábrica. Este último elimina datos del usuario.</mark>
 

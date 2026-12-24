@@ -10,7 +10,7 @@
 
 ### 1.2. Estructura del EBEP
 
-<mark>El EBEP regula las clases de personal (arts. 8–13), los derechos y deberes (14–54), el ingreso y la pérdida de la condición de funcionario (55–68), la ordenación profesional (69–84), las situaciones (85–92) y la disciplina (93–98).</mark>
+El EBEP regula las <mark>clases de personal (arts. 8–13)</mark>, los <mark>derechos y deberes (14–54)</mark>, el <mark>ingreso y la pérdida de la condición de funcionario (55–68)</mark>, la <mark>ordenación profesional (69–84)</mark>, las <mark>situaciones (85–92)</mark> y la <mark>disciplina (93–98)</mark>.
 
 ### 1.3. Objeto, fundamentos y ámbito (arts. 1–7)
 
@@ -40,7 +40,7 @@
 
 #### 1.4.2. Personal eventual y directivo profesional
 
-<mark>El <u>personal eventual</u> realiza funciones de confianza o asesoramiento especial. Su nombramiento y cese son libres. Cesa al cesar la autoridad a la que asiste y su condición carece de valor como mérito de acceso o promoción.</mark>
+El <mark><u>personal eventual</u></mark> realiza funciones de <mark>confianza o asesoramiento especial</mark>. Su <mark>nombramiento y cese son libres</mark>. <mark>Cesa al cesar la autoridad a la que asiste</mark> y su condición <mark>carece de valor como mérito de acceso o promoción</mark>.
 
 El <u>personal directivo profesional</u> se designa por mérito, capacidad e idoneidad, con publicidad y concurrencia. Sus condiciones de empleo quedan fuera de la negociación colectiva. Si es personal laboral, queda sujeto a la relación especial de alta dirección.
 
@@ -60,15 +60,15 @@ El <u>personal directivo profesional</u> se designa por mérito, capacidad e ido
 
 | Materia | Régimen EBEP |
 | --- | --- |
-| Selección (55) | Igualdad, mérito, capacidad, publicidad, transparencia, imparcialidad, profesionalidad, independencia técnica, adecuación de pruebas y agilidad. |
-| Requisitos (56) | Nacionalidad cuando proceda, capacidad funcional, **16 años** cumplidos sin superar la edad máxima de jubilación forzosa, ausencia de separación disciplinaria o inhabilitación y titulación. |
-| Nacionales extranjeros (57) | Acceso funcionarial de nacionales de la UE, familiares y personas amparadas por tratados de libre circulación en los términos del art. 57. Hay puestos reservados. Acceso laboral con residencia legal. |
-| Discapacidad (59) | Reserva de plazas y ajustes de pruebas y puestos. |
-| Órganos de selección (60) | Colegiados, profesionales e imparciales. Participación individual. Excluidos los cargos de elección o designación política, interinos y eventuales. |
-| Sistemas selectivos (61) | Carrera: oposición o concurso-oposición. Concurso de méritos, solo excepcionalmente por ley. Laboral fijo: oposición, concurso-oposición o concurso. |
+| <mark>Selección (55)</mark> | <mark>Igualdad, mérito, capacidad, publicidad, transparencia, imparcialidad, profesionalidad, independencia técnica, adecuación de pruebas y agilidad.</mark> |
+| <mark>Requisitos (56)</mark> | <mark>Nacionalidad cuando proceda, capacidad funcional, **16 años** cumplidos sin superar la edad máxima de jubilación forzosa, ausencia de separación disciplinaria o inhabilitación y titulación.</mark> |
+| <mark>Nacionales extranjeros (57)</mark> | <mark>Acceso funcionarial de nacionales de la UE, familiares y personas amparadas por tratados de libre circulación en los términos del art. 57. Hay puestos reservados. Acceso laboral con residencia legal.</mark> |
+| <mark>Discapacidad (59)</mark> | <mark>Reserva de plazas y ajustes de pruebas y puestos.</mark> |
+| <mark>Órganos de selección (60)</mark> | <mark>Colegiados, profesionales e imparciales. Participación individual. Excluidos los cargos de elección o designación política, interinos y eventuales.</mark> |
+| <mark>Sistemas selectivos (61)</mark> | <mark>Carrera: oposición o concurso-oposición. Concurso de méritos, solo excepcionalmente por ley. Laboral fijo: oposición, concurso-oposición o concurso.</mark> |
 | <mark>Adquisición (62)</mark> | <mark>**Superación del proceso → nombramiento publicado → acatamiento de la CE y del ordenamiento → toma de posesión en plazo**.</mark> |
-| Pérdida (63–67) | Renuncia aceptada, pérdida de nacionalidad exigida, jubilación total, separación firme e inhabilitación firme absoluta o especial para empleo o cargo público. |
-| Rehabilitación (68) | Derecho si desaparece la causa de pérdida por nacionalidad o jubilación por incapacidad. Tras inhabilitación, excepcional y previa solicitud. |
+| <mark>Pérdida (63–67)</mark> | <mark>Renuncia aceptada, pérdida de nacionalidad exigida, jubilación total, separación firme e inhabilitación firme absoluta o especial para empleo o cargo público.</mark> |
+| <mark>Rehabilitación (68)</mark> | <mark>Derecho si desaparece la causa de pérdida por nacionalidad o jubilación por incapacidad. Tras inhabilitación, excepcional y previa solicitud.</mark> |
 
 <mark>**Renuncia (art. 64).** Escrita y de aceptación expresa. Permite nuevo ingreso. Se rechaza si hay expediente disciplinario o auto de procesamiento o apertura de juicio oral por delito.</mark>
 
@@ -91,8 +91,8 @@ La jubilación puede ser voluntaria, forzosa o por incapacidad permanente. El ar
 | Concepto | Regla |
 | --- | --- |
 | <mark>Básicas (art. 23)</mark> | <mark>Sueldo según grupo o subgrupo y trienios.</mark> |
-| Complementarias (art. 24) | Carrera alcanzada, características del puesto, rendimiento y servicios extraordinarios. |
-| Pagas extraordinarias (art. 22.4) | **2 al año**. Incluyen una mensualidad de básicas y las complementarias, salvo rendimiento y servicios extraordinarios (art. 24.c–d). |
+| <mark>Complementarias (art. 24)</mark> | <mark>Carrera alcanzada, características del puesto, rendimiento y servicios extraordinarios.</mark> |
+| <mark>Pagas extraordinarias (art. 22.4)</mark> | <mark>**2 al año**. Incluyen una mensualidad de básicas y las complementarias, salvo rendimiento y servicios extraordinarios (art. 24.c–d).</mark> |
 
 <mark>Los interinos perciben básicas, pagas extraordinarias y complementarias en los términos del art. 25. La deducción por jornada no realizada o huelga carece de carácter sancionador (art. 30).</mark>
 
@@ -113,13 +113,13 @@ El mandato es de **4 años**, con reelección (art. 42).
 
 | Materia | Régimen básico |
 | --- | --- |
-| <mark>Jornada</mark> | <mark>General o especial, completa o parcial, según cada Administración.</mark> |
+| Jornada | General o especial, completa o parcial, según cada Administración. |
 | <mark>Teletrabajo</mark> | <mark>Prestación con tecnologías de la información fuera de las dependencias, si el servicio lo permite.</mark> |
 | <mark>Autorización</mark> | <mark>Expresa. Compatible con presencialidad. Voluntaria y reversible, salvo excepción justificada.</mark> |
-| <mark>Derechos y medios</mark> | <mark>Mismos derechos y deberes, salvo los inherentes a la presencialidad. La Administración aporta y mantiene los medios.</mark> |
+| Derechos y medios | Mismos derechos y deberes, salvo los inherentes a la presencialidad. La Administración aporta y mantiene los medios. |
 | <mark>Vacaciones</mark> | <mark>**22 días hábiles** por año natural o parte proporcional. Sábados inhábiles, salvo horarios especiales.</mark> |
-| <mark>Disfrute diferido</mark> | <mark>Hasta **18 meses** desde el fin del año si lo impiden el permiso de maternidad o paternidad, la incapacidad temporal o el riesgo durante embarazo o lactancia.</mark> |
-| <mark>Compensación</mark> | <mark>Solo al concluir la relación por causas ajenas a la voluntad del funcionario, según art. 50.3.</mark> |
+| Disfrute diferido | Hasta **18 meses** desde el fin del año si lo impiden el permiso de maternidad o paternidad, la incapacidad temporal o el riesgo durante embarazo o lactancia. |
+| Compensación | Solo al concluir la relación por causas ajenas a la voluntad del funcionario, según art. 50.3. |
 
 #### 2.5.1. Jornada y horarios en la AGE
 
@@ -134,14 +134,14 @@ La AGE concede **23, 24, 25 y 26 días hábiles** de vacaciones al cumplir **15,
 | Permiso | Regla |
 | --- | --- |
 | <mark>Enfermedad o accidente graves, hospitalización o intervención sin ingreso con reposo</mark> | <mark>**5 días hábiles** para cónyuge, pareja de hecho, primer grado o conviviente que requiera cuidado efectivo. **4 días hábiles** para segundo grado.</mark> |
-| <mark>Fallecimiento</mark> | <mark>**10 días hábiles** para cónyuge, pareja de hecho o primer grado por consanguinidad. Primer grado por afinidad o segundo grado: **3** en la misma localidad y **5** en distinta. Inicio dentro de las **4 semanas** posteriores. Puede ser discontinuo si lo permite el servicio.</mark> |
-| Lactancia | Menor de **12 meses**. **1 hora** divisible o reducción equivalente. Derecho individual e intransferible. Acumulable en jornadas completas tras los dos primeros tramos del art. 49.1.a–b y sus ampliaciones. |
-| Prematuridad u hospitalización tras el parto | Hasta **2 horas** de ausencia retribuida y hasta otras **2** de reducción proporcional. |
-| Guarda legal o cuidado | Reducción de jornada con merma retributiva en los casos del art. 48.h, incluido el cuidado directo de un menor de **12 años**. |
-| Enfermedad muy grave de familiar de primer grado | Reducción retribuida de hasta **50 %** durante **1 mes** como máximo. |
-| Traslado sin cambio de residencia | **1 día**. |
+| <mark>Fallecimiento</mark> | <mark>**10 días hábiles** para cónyuge, pareja de hecho o primer grado por consanguinidad</mark>. <mark>Primer grado por afinidad o segundo grado: **3** en la misma localidad y **5** en distinta</mark>. <mark>Inicio dentro de las **4 semanas** posteriores</mark>. <mark>Puede ser discontinuo si lo permite el servicio</mark>. |
+| <mark>Lactancia</mark> | <mark>Menor de **12 meses**. **1 hora** divisible o reducción equivalente. Derecho individual e intransferible. Acumulable en jornadas completas tras los dos primeros tramos del art. 49.1.a–b y sus ampliaciones.</mark> |
+| <mark>Prematuridad u hospitalización tras el parto</mark> | <mark>Hasta **2 horas** de ausencia retribuida y hasta otras **2** de reducción proporcional.</mark> |
+| <mark>Guarda legal o cuidado</mark> | <mark>Reducción de jornada con merma retributiva en los casos del art. 48.h, incluido el cuidado directo de un menor de **12 años**.</mark> |
+| <mark>Enfermedad muy grave de familiar de primer grado</mark> | <mark>Reducción retribuida de hasta **50 %** durante **1 mes** como máximo.</mark> |
+| <mark>Traslado sin cambio de residencia</mark> | <mark>**1 día**.</mark> |
 | <mark>Asuntos particulares</mark> | <mark>**6 días** al año.</mark> |
-| Matrimonio o pareja de hecho registrada o formalizada en documento público | **15 días**. |
+| <mark>Matrimonio o pareja de hecho registrada o formalizada en documento público</mark> | <mark>**15 días**.</mark> |
 
 <mark>El art. 48 prevé también permisos para exámenes, funciones sindicales, deber inexcusable, conciliación, trámites prenatales o de adopción, donación de órganos o tejidos y el día de la prestación de ayuda para morir en el supuesto del art. 48.n.</mark>
 
@@ -169,20 +169,20 @@ Nacimiento, adopción, guarda con fines de adopción o acogimiento. Los tramos f
 | Instrumento | Contenido |
 | --- | --- |
 | Planes de recursos humanos (69) | Necesidades, organización, movilidad, promoción, formación y oferta. |
-| Oferta de empleo público (OEP, art. 70) | Necesidades presupuestadas de nuevo ingreso. Aprobación anual y publicación oficial. Hasta **10 %** de plazas adicionales. |
-| Registro de personal (71) | Inscripción de datos del personal y coordinación administrativa. |
-| Relación de puestos de trabajo (RPT, art. 74) | Instrumento público. Identifica puestos, grupos, cuerpos o escalas, provisión y complementos. |
-| Cuerpos y escalas (75) | Agrupan funcionarios por competencias, capacidades y conocimientos comunes. Creación, modificación y supresión por **ley**. |
+| <mark>Oferta de empleo público (OEP, art. 70)</mark> | <mark>Necesidades presupuestadas de nuevo ingreso. Aprobación anual y publicación oficial. Hasta **10 %** de plazas adicionales.</mark> |
+| <mark>Registro de personal (71)</mark> | <mark>Inscripción de datos del personal y coordinación administrativa.</mark> |
+| <mark>Relación de puestos de trabajo (RPT, art. 74)</mark> | <mark>Instrumento público. Identifica puestos, grupos, cuerpos o escalas, provisión y complementos.</mark> |
+| <mark>Cuerpos y escalas (75)</mark> | <mark>Agrupan funcionarios por competencias, capacidades y conocimientos comunes. Creación, modificación y supresión por **ley**.</mark> |
 
 #### 3.1.1. Oferta de empleo público: régimen básico y especialidades estatales
 
 | Elemento | EBEP (arts. 59 y 70) | Administración del Estado (art. 108 RDL 6/2023) |
 | --- | --- | --- |
 | <mark>Reserva por discapacidad</mark> | <mark>Al menos **7 %** de vacantes.</mark> | <mark>Al menos **10 %** de plazas convocadas.</mark> |
-| Discapacidad intelectual | Al menos **2 %** de plazas ofertadas. | Al menos **2 %** de plazas ofertadas. |
-| Objetivo de efectivos con discapacidad | **2 %** del total. | **2 %** del total. |
+| <mark>Discapacidad intelectual</mark> | <mark>Al menos **2 %** de plazas ofertadas.</mark> | <mark>Al menos **2 %** de plazas ofertadas.</mark> |
+| <mark>Objetivo de efectivos con discapacidad</mark> | <mark>**2 %** del total.</mark> | <mark>**2 %** del total.</mark> |
 | <mark>Promoción interna</mark> | <mark>Según normativa de desarrollo.</mark> | <mark>Al menos **30 %** de las plazas de acceso libre.</mark> |
-| Convocatorias | Dentro del plazo de ejecución de la OEP. | En el mismo año natural que la OEP. |
+| <mark>Convocatorias</mark> | <mark>Dentro del plazo de ejecución de la OEP.</mark> | <mark>En el mismo año natural que la OEP.</mark> |
 | <mark>Ejecución</mark> | <mark>OEP: máximo improrrogable de **3 años**.</mark> | <mark>Convocatoria: **2 años** desde que se publica. Fase de oposición: **1 año**, salvo causa justificada.</mark> |
 
 **Plazas estatales sin cubrir.** Pueden volver a convocarse hasta **3 años** desde la publicación de la OEP, previo informe de función pública e identificación de su procedencia.
@@ -193,9 +193,9 @@ Nacimiento, adopción, guarda con fines de adopción o acogimiento. Los tramos f
 
 | Elemento | Concurso | Libre designación |
 | --- | --- | --- |
-| Uso | Procedimiento ordinario. | Puestos de especial responsabilidad y confianza. |
-| Selección | Méritos y capacidades valorados por órgano colegiado técnico. | Apreciación discrecional y motivada de idoneidad por el órgano competente. |
-| Cese | Remoción por causas tasadas y con garantías. | Cese discrecional con asignación de puesto según el sistema de carrera. |
+| <mark>Uso</mark> | <mark>Procedimiento ordinario.</mark> | <mark>Puestos de especial responsabilidad y confianza.</mark> |
+| <mark>Selección</mark> | <mark>Méritos y capacidades valorados por órgano colegiado técnico.</mark> | <mark>Apreciación discrecional y motivada de idoneidad por el órgano competente.</mark> |
+| <mark>Cese</mark> | <mark>Remoción por causas tasadas y con garantías.</mark> | <mark>Cese discrecional con asignación de puesto según el sistema de carrera.</mark> |
 
 #### 3.2.1. Concurso en la AGE (RD 364/1995, arts. 39–50)
 
@@ -205,7 +205,7 @@ En los concursos de la AGE, el plazo de solicitud es de **15 días hábiles** de
 
 El cese es discrecional. En la AGE, el art. 58.2 RD 364/1995 prevé adscripción provisional en el mismo municipio a un puesto del cuerpo o escala, como máximo **2 niveles** inferior al grado personal.
 
-Si el puesto se obtuvo en otra Administración, esta dispone de **1 mes** desde el día siguiente al cese para readscribir o comunicar que no lo hará. <mark>Ante esa comunicación o el vencimiento sin adscripción, la persona funcionaria tiene **1 mes** para pedir el reingreso en origen. Si deja pasar el plazo, procede la excedencia voluntaria por interés particular de oficio (art. 84.3 EBEP).</mark>
+Si el puesto se obtuvo en otra Administración, esta dispone de <mark>**1 mes** desde el día siguiente al cese para readscribir o comunicar que no lo hará</mark>. Ante esa comunicación o el vencimiento sin adscripción, la persona funcionaria tiene <mark>**1 mes** para pedir el reingreso en origen</mark>. Si deja pasar el plazo, procede la <mark>excedencia voluntaria por interés particular de oficio</mark> (art. 84.3 EBEP).
 
 ### 3.3. Otras formas de provisión y movilidad
 
@@ -250,11 +250,11 @@ La <u>reasignación de efectivos</u> permite destinar a otro puesto a quien ha v
 
 | Requisito | Contenido |
 | --- | --- |
-| Condición | Funcionario de carrera en los términos de la convocatoria. |
-| Titulación y acceso | Requisitos del cuerpo o escala de destino. |
+| <mark>Condición</mark> | <mark>Funcionario de carrera en los términos de la convocatoria.</mark> |
+| <mark>Titulación y acceso</mark> | <mark>Requisitos del cuerpo o escala de destino.</mark> |
 | <mark>Antigüedad (18.2)</mark> | <mark>Al menos **2 años de servicio activo** en el subgrupo inferior o grupo si carece de subgrupo.</mark> |
-| Selección | Pruebas por igualdad, mérito y capacidad. |
-| AGE | Posible exención de pruebas sobre conocimientos acreditados y valoración de méritos en concurso-oposición (RD 364/1995). |
+| <mark>Selección</mark> | <mark>Pruebas por igualdad, mérito y capacidad.</mark> |
+| <mark>AGE</mark> | <mark>Posible exención de pruebas sobre conocimientos acreditados y valoración de méritos en concurso-oposición (RD 364/1995).</mark> |
 
 <mark>**C1 → A.** Promoción directa con la titulación exigida, sin pasar por B (DT 3.ª.3 EBEP).</mark>
 
@@ -264,10 +264,10 @@ La <u>reasignación de efectivos</u> permite destinar a otro puesto a quien ha v
 
 | Regla | Régimen |
 | --- | --- |
-| Niveles | **30** niveles de puestos. |
-| Consolidación ordinaria | **2 años continuados** o **3 con interrupción** en uno o más puestos de ese nivel. |
-| Puesto más de 2 niveles superior al grado | **2 niveles cada 2 años** continuados, sin rebasar el nivel del puesto ni el máximo del cuerpo o escala. |
-| Garantía | Como mínimo, complemento de destino del grado consolidado. |
+| <mark>Niveles</mark> | <mark>**30** niveles de puestos.</mark> |
+| <mark>Consolidación ordinaria</mark> | <mark>**2 años continuados** o **3 con interrupción** en uno o más puestos de ese nivel.</mark> |
+| <mark>Puesto más de 2 niveles superior al grado</mark> | <mark>**2 niveles cada 2 años** continuados, sin rebasar el nivel del puesto ni el máximo del cuerpo o escala.</mark> |
+| <mark>Garantía</mark> | <mark>Como mínimo, complemento de destino del grado consolidado.</mark> |
 
 #### 4.3.1. Intervalos de niveles de la Administración del Estado
 
@@ -275,11 +275,11 @@ Intervalos de puestos hasta el desarrollo reglamentario (DT 6.ª RDL 6/2023).
 
 | Grupo o subgrupo | Nivel mínimo | Nivel máximo |
 | --- | ---: | ---: |
-| A1 | 24 | 30 |
-| A2 | 20 | 26 |
-| B | 18 | 24 |
-| C1 | 16 | 22 |
-| C2 | 14 | 18 |
+| <mark>A1</mark> | <mark>24</mark> | <mark>30</mark> |
+| <mark>A2</mark> | <mark>20</mark> | <mark>26</mark> |
+| <mark>B</mark> | <mark>18</mark> | <mark>24</mark> |
+| <mark>C1</mark> | <mark>16</mark> | <mark>22</mark> |
+| <mark>C2</mark> | <mark>14</mark> | <mark>18</mark> |
 
 ### 4.4. Evaluación del desempeño (art. 20 EBEP)
 
@@ -298,11 +298,11 @@ Intervalos de puestos hasta el desarrollo reglamentario (DT 6.ª RDL 6/2023).
 
 | Situación | Característica |
 | --- | --- |
-| Servicio activo (86) | Prestación de servicios sin causa de otra situación. |
-| Servicios especiales (87) | Cargos, funciones o misiones legalmente previstos. |
-| Servicio en otras Administraciones Públicas (88) | Destino en otra Administración por transferencia o provisión. |
+| <mark>Servicio activo (86)</mark> | <mark>Prestación de servicios sin causa de otra situación.</mark> |
+| <mark>Servicios especiales (87)</mark> | <mark>Cargos, funciones o misiones legalmente previstos.</mark> |
+| <mark>Servicio en otras Administraciones Públicas (88)</mark> | <mark>Destino en otra Administración por transferencia o provisión.</mark> |
 | <mark>Excedencia (89)</mark> | <mark>Interrupción del servicio activo por causa legal.</mark> |
-| Suspensión de funciones (90) | Privación temporal de funciones y derechos inherentes. |
+| <mark>Suspensión de funciones (90)</mark> | <mark>Privación temporal de funciones y derechos inherentes.</mark> |
 
 <mark>Las leyes de función pública pueden añadir situaciones (art. 85.2). **Personal laboral:** legislación laboral y convenios (art. 92).</mark>
 
@@ -328,11 +328,11 @@ Intervalos de puestos hasta el desarrollo reglamentario (DT 6.ª RDL 6/2023).
 
 | Modalidad | Requisitos y duración | Efectos |
 | --- | --- | --- |
-| Interés particular | **5 años** efectivos inmediatamente anteriores, reducibles por ley. Sujeta a necesidades motivadas del servicio. Se excluye con expediente disciplinario. | Sin retribuciones, reserva ni cómputo para ascensos, trienios o Seguridad Social. |
-| Agrupación familiar | Sin mínimo previo. Cónyuge con destino definitivo como funcionario de carrera o laboral fijo en otra localidad, en los ámbitos legales. | Sin retribuciones ni cómputo para ascensos, trienios o Seguridad Social. |
-| Cuidado de familiares | Hasta **3 años** por hijo, menor en los supuestos legales o familiar hasta **2.º grado** sin autonomía ni actividad retribuida. | Trienios, carrera y Seguridad Social. Reserva del puesto al menos **2 años**. Después, puesto en misma localidad e igual retribución. |
+| <mark>Interés particular</mark> | <mark>**5 años** efectivos inmediatamente anteriores, reducibles por ley. Sujeta a necesidades motivadas del servicio. Se excluye con expediente disciplinario.</mark> | <mark>Sin retribuciones, reserva ni cómputo para ascensos, trienios o Seguridad Social.</mark> |
+| <mark>Agrupación familiar</mark> | <mark>Sin mínimo previo. Cónyuge con destino definitivo como funcionario de carrera o laboral fijo en otra localidad, en los ámbitos legales.</mark> | <mark>Sin retribuciones ni cómputo para ascensos, trienios o Seguridad Social.</mark> |
+| <mark>Cuidado de familiares</mark> | <mark>Hasta **3 años** por hijo, menor en los supuestos legales o familiar hasta **2.º grado** sin autonomía ni actividad retribuida.</mark> | <mark>Trienios, carrera y Seguridad Social. Reserva del puesto al menos **2 años**. Después, puesto en misma localidad e igual retribución.</mark> |
 | <mark>Violencia de género o sexual</mark> | <mark>Sin mínimo previo ni permanencia mínima. Reserva de **6 meses**, con prórrogas judicialmente necesarias de **3 meses** hasta **18**.</mark> | <mark>Cómputo para antigüedad, carrera y Seguridad Social durante la reserva. Retribuciones íntegras y prestaciones familiares, en su caso, los **2 primeros meses**.</mark> |
-| Violencia terrorista | Daños o amenazas reconocidos por Interior o sentencia firme. Mientras se precise protección o asistencia. | Misma protección que en la excedencia por violencia de género o sexual. |
+| <mark>Violencia terrorista</mark> | <mark>Daños o amenazas reconocidos por Interior o sentencia firme. Mientras se precise protección o asistencia.</mark> | <mark>Misma protección que en la excedencia por violencia de género o sexual.</mark> |
 
 <mark>**Cuidado.** Un período por causante. Un nuevo causante pone fin al período anterior. Puede limitarse el disfrute simultáneo por dos funcionarios por razones justificadas del servicio.</mark>
 
@@ -344,9 +344,9 @@ El RD 365/1995 regula para la AGE la excedencia por prestación de servicios en 
 
 | Elemento | Régimen |
 | --- | --- |
-| Firme | Sentencia penal o sanción disciplinaria. La sanción tiene el máximo del apartado 7.3. |
+| <mark>Firme</mark> | <mark>Sentencia penal o sanción disciplinaria. La sanción tiene el máximo del apartado 7.3.</mark> |
 | <mark>Pérdida del puesto</mark> | <mark>Suspensión firme de **más de 6 meses**.</mark> |
-| Durante la firme | Impide prestar servicios en cualquier Administración u organismo o entidad pública. |
+| <mark>Durante la firme</mark> | <mark>Impide prestar servicios en cualquier Administración u organismo o entidad pública.</mark> |
 | <mark>Provisional</mark> | <mark>Cautelar judicial o disciplinaria. En expediente disciplinario, hasta **6 meses**, salvo paralización imputable al interesado.</mark> |
 | Retribuciones en la provisional | Básicas y prestaciones familiares por hijo a cargo, en su caso. |
 | Si deviene firme | Devolución de lo percibido y descuento del tiempo provisional. |
@@ -415,7 +415,7 @@ El RD 33/1986 incluye como faltas graves el abuso de autoridad, la perturbación
 | <mark>Suspensión firme</mark> | <mark>Funciones o empleo y sueldo. Máximo **6 años**.</mark> |
 | <mark>Traslado forzoso</mark> | <mark>Con o sin cambio de localidad, por período fijado.</mark> |
 | <mark>Demérito</mark> | <mark>Efectos en carrera, promoción o movilidad voluntaria.</mark> |
-| Apercibimiento | Advertencia. |
+| <mark>Apercibimiento</mark> | <mark>Advertencia.</mark> |
 | <mark>Otras</mark> | <mark>Previstas por ley.</mark> |
 
 - <mark>**Readmisión.** Personal laboral fijo con despido disciplinario improcedente, acordado por expediente por falta muy grave.</mark>
@@ -425,9 +425,9 @@ El RD 33/1986 incluye como faltas graves el abuso de autoridad, la perturbación
 
 | Gravedad | Faltas | Sanciones |
 | --- | --- | --- |
-| Muy grave | **3 años** | **3 años** |
-| Grave | **2 años** | **2 años** |
-| Leve | **6 meses** | **1 año** |
+| <mark>Muy grave</mark> | <mark>**3 años**</mark> | <mark>**3 años**</mark> |
+| <mark>Grave</mark> | <mark>**2 años**</mark> | <mark>**2 años**</mark> |
+| <mark>Leve</mark> | <mark>**6 meses**</mark> | <mark>**1 año**</mark> |
 
 <mark>**Inicio del cómputo.** La falta, desde la comisión o el cese de la conducta continuada. La sanción, desde la firmeza de la resolución.</mark>
 
@@ -450,18 +450,18 @@ En la AGE, el RD 33/1986 prevé incoación de oficio y nombramiento de instructo
 
 | Sujetos | Obligación |
 | --- | --- |
-| Administraciones territoriales y sector público institucional comprendido en art. 2 | Publicidad activa y derecho de acceso. |
-| Corporaciones de derecho público | En actividades sujetas a derecho administrativo. |
-| Casa del Rey, Cortes Generales, TC, CGPJ, Banco de España, Consejo de Estado, Defensor del Pueblo, Tribunal de Cuentas, Consejo Económico y Social y órganos autonómicos análogos | En actividades sujetas a derecho administrativo. |
+| <mark>Administraciones territoriales y sector público institucional comprendido en art. 2</mark> | <mark>Publicidad activa y derecho de acceso.</mark> |
+| <mark>Corporaciones de derecho público</mark> | <mark>En actividades sujetas a derecho administrativo.</mark> |
+| <mark>Casa del Rey, Cortes Generales, TC, CGPJ, Banco de España, Consejo de Estado, Defensor del Pueblo, Tribunal de Cuentas, Consejo Económico y Social y órganos autonómicos análogos</mark> | <mark>En actividades sujetas a derecho administrativo.</mark> |
 | <mark>Sociedades mercantiles</mark> | <mark>Publicidad activa y acceso si la participación pública directa o indirecta supera el 50 %.</mark> |
-| Fundaciones del sector público y asociaciones constituidas por sujetos del art. 2 | Publicidad activa y acceso en los términos legales. |
+| <mark>Fundaciones del sector público y asociaciones constituidas por sujetos del art. 2</mark> | <mark>Publicidad activa y acceso en los términos legales.</mark> |
 | <mark>Partidos políticos, sindicatos y organizaciones empresariales</mark> | <mark>Obligaciones de publicidad activa del capítulo II (art. 3).</mark> |
-| <mark>Entidades privadas subvencionadas</mark> | <mark>Publicidad activa si las ayudas o subvenciones públicas superan 100.000 euros al año o si representan al menos el 40 % de los ingresos anuales y alcanzan 5.000 euros.</mark> |
+| Entidades privadas subvencionadas | Publicidad activa si las ayudas o subvenciones públicas superan 100.000 euros al año o si representan al menos el 40 % de los ingresos anuales y alcanzan 5.000 euros. |
 | Prestadores de servicios públicos, quienes ejercen potestades administrativas y contratistas | Suministro de información a la Administración vinculada, previo requerimiento y en los términos legales y contractuales (art. 4). |
 
 ### 8.3. Publicidad activa (arts. 5–11)
 
-<mark>La <u>publicidad activa</u> obliga a difundir información de oficio, periódicamente y en formato accesible. Las categorías principales son información institucional, organizativa y de planificación (art. 6), de relevancia jurídica (art. 7) y económica, presupuestaria y estadística (art. 8).</mark> El inventario de tratamientos se publica en los términos del art. 6 bis. Los contratos menores pueden publicarse **trimestralmente**. El Portal de la Transparencia se rige por **accesibilidad, interoperabilidad y reutilización** (art. 11).
+La <mark><u>publicidad activa</u> obliga a difundir información de oficio, periódicamente y en formato accesible</mark>. Las categorías principales son <mark>información institucional, organizativa y de planificación (art. 6)</mark>, <mark>de relevancia jurídica (art. 7)</mark> y <mark>económica, presupuestaria y estadística (art. 8)</mark>. El inventario de tratamientos se publica en los términos del art. 6 bis. Los contratos menores pueden publicarse <mark>**trimestralmente**</mark>. El Portal de la Transparencia se rige por <mark>**accesibilidad, interoperabilidad y reutilización**</mark> (art. 11).
 
 ### 8.4. Derecho de acceso a la información pública (arts. 12–16)
 
@@ -471,10 +471,10 @@ En la AGE, el RD 33/1986 prevé incoación de oficio y nombramiento de instructo
 
 | Ámbito protegido | Límites |
 | --- | --- |
-| Seguridad | Seguridad nacional, defensa, relaciones exteriores y seguridad pública. |
-| Justicia y control | Prevención, investigación y sanción de ilícitos; igualdad procesal y tutela judicial; vigilancia, inspección y control administrativo. |
-| Economía | Intereses económicos y comerciales; política económica y monetaria. |
-| Otros | Secreto profesional y propiedad intelectual e industrial; confidencialidad o secreto en procesos de decisión; protección del medio ambiente. |
+| <mark>Seguridad</mark> | <mark>Seguridad nacional, defensa, relaciones exteriores y seguridad pública.</mark> |
+| <mark>Justicia y control</mark> | <mark>Prevención, investigación y sanción de ilícitos; igualdad procesal y tutela judicial; vigilancia, inspección y control administrativo.</mark> |
+| <mark>Economía</mark> | <mark>Intereses económicos y comerciales; política económica y monetaria.</mark> |
+| <mark>Otros</mark> | <mark>Secreto profesional y propiedad intelectual e industrial; confidencialidad o secreto en procesos de decisión; protección del medio ambiente.</mark> |
 
 La aplicación debe ser justificada y proporcionada, atendiendo al caso concreto y a la existencia de un interés público o privado superior que justifique el acceso. Si el límite afecta solo a parte de la información, se concede acceso parcial, salvo que resulte distorsionada o carente de sentido; se informa de la omisión (art. 16).
 
@@ -482,26 +482,26 @@ La aplicación debe ser justificada y proporcionada, atendiendo al caso concreto
 
 | Información | Regla |
 | --- | --- |
-| Ideología, afiliación sindical, religión o creencias | Consentimiento expreso y escrito, salvo datos manifiestamente hechos públicos por el afectado antes de la solicitud. |
-| Origen racial, salud, vida sexual, datos genéticos o biométricos y determinadas infracciones sin amonestación pública | Consentimiento expreso o amparo en norma con rango de ley, según art. 15.1. |
-| Datos meramente identificativos vinculados a organización, funcionamiento o actividad pública | Acceso con carácter general, salvo prevalencia de protección de datos u otros derechos constitucionales. |
-| Otros datos personales | Ponderación razonada del interés público y derechos de afectados. |
-| Datos disociados | No se aplican las restricciones anteriores cuando se impide identificar a las personas. |
+| <mark>Ideología, afiliación sindical, religión o creencias</mark> | <mark>Consentimiento expreso y escrito, salvo datos manifiestamente hechos públicos por el afectado antes de la solicitud.</mark> |
+| <mark>Origen racial, salud, vida sexual, datos genéticos o biométricos y determinadas infracciones sin amonestación pública</mark> | <mark>Consentimiento expreso o amparo en norma con rango de ley, según art. 15.1.</mark> |
+| <mark>Datos meramente identificativos vinculados a organización, funcionamiento o actividad pública</mark> | <mark>Acceso con carácter general, salvo prevalencia de protección de datos u otros derechos constitucionales.</mark> |
+| <mark>Otros datos personales</mark> | <mark>Ponderación razonada del interés público y derechos de afectados.</mark> |
+| <mark>Datos disociados</mark> | <mark>No se aplican las restricciones anteriores cuando se impide identificar a las personas.</mark> |
 
 ### 8.5. Ejercicio del derecho de acceso (arts. 17–22)
 
 | Fase | Actuación y plazo |
 | --- | --- |
-| Solicitud (17) | Dirigida al titular del órgano que posee la información. Identidad, información solicitada, dirección de contacto preferentemente electrónica y modalidad de acceso preferida. No es obligatorio motivar. |
-| Inadmisión (18) | Resolución motivada por alguna de las causas legales enumeradas en 8.5.1. |
-| Remisión (19.1 y 4) | Al órgano competente si se conoce, informando al solicitante; si la información fue elaborada principalmente por otro sujeto, se remite a este para decidir. |
-| Concreción (19.2) | Si no se identifica suficientemente la información, 10 días para concretar; suspensión del plazo y advertencia de desistimiento. |
+| <mark>Solicitud (17)</mark> | <mark>Dirigida al titular del órgano que posee la información. Identidad, información solicitada, dirección de contacto preferentemente electrónica y modalidad de acceso preferida. No es obligatorio motivar.</mark> |
+| <mark>Inadmisión (18)</mark> | <mark>Resolución motivada por alguna de las causas legales enumeradas en 8.5.1.</mark> |
+| <mark>Remisión (19.1 y 4)</mark> | <mark>Al órgano competente si se conoce, informando al solicitante; si la información fue elaborada principalmente por otro sujeto, se remite a este para decidir.</mark> |
+| <mark>Concreción (19.2)</mark> | <mark>Si no se identifica suficientemente la información, 10 días para concretar; suspensión del plazo y advertencia de desistimiento.</mark> |
 | <mark>Terceros afectados (19.3)</mark> | <mark>15 días para alegaciones; suspensión del plazo e información al solicitante.</mark> |
 | <mark>Resolución (20)</mark> | <mark>Notificación en máximo **1 mes** desde recepción por órgano competente; ampliable otro mes por volumen o complejidad, previa notificación.</mark> |
 | <mark>Silencio (20.4)</mark> | <mark>Desestimatorio.</mark> |
-| Formalización (22.1) | Preferentemente electrónica, salvo imposibilidad o elección expresa de otro medio. Si la información no puede entregarse al notificar la resolución, máximo 10 días, con la excepción siguiente. |
+| <mark>Formalización (22.1)</mark> | <mark>Preferentemente electrónica, salvo imposibilidad o elección expresa de otro medio. Si la información no puede entregarse al notificar la resolución, máximo 10 días, con la excepción siguiente.</mark> |
 | <mark>Oposición de tercero (22.2)</mark> | <mark>Concedido el acceso, la entrega se aplaza hasta que venza el plazo del recurso contencioso sin que se haya formalizado o hasta que se resuelva el recurso confirmando el derecho de acceso.</mark> |
-| Coste (22.4) | Acceso gratuito; copias o transposición a otro formato pueden generar exacciones legales. |
+| <mark>Coste (22.4)</mark> | <mark>Acceso gratuito; copias o transposición a otro formato pueden generar exacciones legales.</mark> |
 
 #### 8.5.1. Causas de inadmisión (art. 18)
 
@@ -520,7 +520,7 @@ La inadmisión impide examinar el fondo. La denegación aplica un límite materi
 | Supuesto | Plazo para reclamar |
 | --- | --- |
 | <mark>Resolución expresa</mark> | <mark>**1 mes** desde el día siguiente al de la notificación (art. 24.2).</mark> |
-| <mark>Desestimación por silencio</mark> | <mark>El art. 24.2 también menciona el plazo de **1 mes** desde el día siguiente a aquel en que se produzcan los efectos del silencio. El **CTBG estatal** admite la reclamación **en cualquier momento** una vez vencido el plazo máximo de la solicitud, mientras siga sin notificarse resolución expresa.</mark> |
+| <mark>Desestimación por silencio</mark> | El <mark>art. 24.2</mark> también menciona el plazo de <mark>**1 mes** desde el día siguiente a aquel en que se produzcan los efectos del silencio</mark>. El <mark>**CTBG estatal** admite la reclamación **en cualquier momento** una vez vencido el plazo máximo de la solicitud</mark>, <mark>mientras siga sin notificarse resolución expresa</mark>. |
 
 <mark>El plazo máximo para **resolver y notificar la reclamación** es de **3 meses**. Si vence sin notificación, la reclamación se entiende desestimada (art. 24.4).</mark> Frente a resoluciones de los órganos del art. 2.1.f solo cabe recurso contencioso-administrativo. Los regímenes específicos de acceso se aplican con carácter preferente y la Ley 19/2013, supletoriamente (DA 1.ª).
 
@@ -536,9 +536,9 @@ La inadmisión impide examinar el fondo. La denegación aplica un límite materi
 
 | Gravedad | Sanciones principales (art. 30) | Prescripción de la infracción y la sanción (art. 32) |
 | --- | --- | --- |
-| Leve | Amonestación. | **1 año** |
-| Grave | Declaración y publicación del incumplimiento o pérdida de indemnización por cese. | **3 años** |
-| Muy grave | Las de las graves, además de destitución si procede y prohibición de nuevo nombramiento de alto cargo entre **5 y 10 años**. | **5 años** |
+| <mark>Leve</mark> | <mark>Amonestación.</mark> | <mark>**1 año**</mark> |
+| <mark>Grave</mark> | <mark>Declaración y publicación del incumplimiento o pérdida de indemnización por cese.</mark> | <mark>**3 años**</mark> |
+| <mark>Muy grave</mark> | <mark>Las de las graves, además de destitución si procede y prohibición de nuevo nombramiento de alto cargo entre **5 y 10 años**.</mark> | <mark>**5 años**</mark> |
 
 ### 9.3. Consejo de Transparencia y Buen Gobierno (arts. 33–40)
 
@@ -556,7 +556,7 @@ España participa desde **2011** en la Alianza para el Gobierno Abierto (OGP). S
 
 ### 10.1. Naturaleza y características
 
-<mark>La Asamblea General de las Naciones Unidas aprobó la <u>Agenda 2030</u> el **25 de septiembre de 2015** mediante la Resolución A/RES/70/1. Incluye **17 objetivos y 169 metas**. Tiene alcance universal y reúne las dimensiones económica, social y ambiental.</mark> Su compromiso transversal es no dejar a nadie atrás.
+La Asamblea General de las Naciones Unidas aprobó la <mark><u>Agenda 2030</u> el **25 de septiembre de 2015**</mark> mediante la Resolución A/RES/70/1. Incluye <mark>**17 objetivos y 169 metas**</mark>. Tiene <mark>alcance universal</mark> y reúne las dimensiones económica, social y ambiental. Su compromiso transversal es no dejar a nadie atrás.
 
 ### 10.2. Los cinco ámbitos de actuación
 
@@ -566,14 +566,14 @@ España participa desde **2011** en la Alianza para el Gobierno Abierto (OGP). S
 
 | ODS | Denominación | ODS | Denominación |
 | --- | --- | --- | --- |
-| 1 | Fin de la pobreza | 10 | Reducción de las desigualdades |
-| 2 | Hambre cero | 11 | Ciudades y comunidades sostenibles |
-| 3 | Salud y bienestar | 12 | Producción y consumo responsables |
-| 4 | Educación de calidad | 13 | Acción por el clima |
-| 5 | Igualdad de género | 14 | Vida submarina |
-| 6 | Agua limpia y saneamiento | 15 | Vida de ecosistemas terrestres |
+| <mark>1</mark> | <mark>Fin de la pobreza</mark> | <mark>10</mark> | <mark>Reducción de las desigualdades</mark> |
+| <mark>2</mark> | <mark>Hambre cero</mark> | <mark>11</mark> | <mark>Ciudades y comunidades sostenibles</mark> |
+| <mark>3</mark> | <mark>Salud y bienestar</mark> | <mark>12</mark> | <mark>Producción y consumo responsables</mark> |
+| <mark>4</mark> | <mark>Educación de calidad</mark> | <mark>13</mark> | <mark>Acción por el clima</mark> |
+| <mark>5</mark> | <mark>Igualdad de género</mark> | <mark>14</mark> | <mark>Vida submarina</mark> |
+| <mark>6</mark> | <mark>Agua limpia y saneamiento</mark> | <mark>15</mark> | <mark>Vida de ecosistemas terrestres</mark> |
 | <mark>7</mark> | <mark>Energía asequible y no contaminante</mark> | <mark>16</mark> | <mark>Paz, justicia e instituciones sólidas</mark> |
-| 8 | Trabajo decente y crecimiento económico | 17 | Alianzas para lograr los objetivos |
+| <mark>8</mark> | <mark>Trabajo decente y crecimiento económico</mark> | <mark>17</mark> | <mark>Alianzas para lograr los objetivos</mark> |
 | <mark>9</mark> | <mark>Industria, innovación e infraestructura</mark> | | |
 
 <mark>El ODS 17 incluye el fortalecimiento de los medios de implementación y la alianza mundial para el desarrollo sostenible.</mark>

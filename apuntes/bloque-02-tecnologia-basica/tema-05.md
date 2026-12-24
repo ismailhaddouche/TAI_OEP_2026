@@ -6,14 +6,14 @@
 
 ### 1.1. Base de datos y funciones del SGBD
 
-<mark>Una <u>base de datos</u> reúne datos relacionados para un fin, como gestionar expedientes. El <u>sistema de gestión de bases de datos</u> (SGBD, Database Management System o DBMS) es el software que permite definir su estructura, almacenar los datos, consultarlos y modificarlos.</mark>
+Una <mark><u>base de datos</u> reúne datos relacionados para un fin</mark>, como gestionar expedientes. El <mark><u>sistema de gestión de bases de datos</u></mark> (SGBD, Database Management System o DBMS) es el <mark>software que permite definir su estructura, almacenar los datos, consultarlos y modificarlos</mark>.
 
 | Concepto | Qué representa |
 | --- | --- |
-| Esquema | Describe las estructuras, tipos, relaciones y restricciones. |
-| Instancia de datos | Contenido de la base en un momento determinado. |
-| Metadatos | Información que describe los datos, como el tipo de una columna. |
-| Motor | Procesa las peticiones, gestiona el almacenamiento y hace cumplir las garantías del SGBD. |
+| <mark>Esquema</mark> | <mark>Describe las estructuras, tipos, relaciones y restricciones.</mark> |
+| <mark>Instancia de datos</mark> | <mark>Contenido de la base en un momento determinado.</mark> |
+| <mark>Metadatos</mark> | <mark>Información que describe los datos, como el tipo de una columna.</mark> |
+| <mark>Motor</mark> | <mark>Procesa las peticiones, gestiona el almacenamiento y hace cumplir las garantías del SGBD.</mark> |
 
 Varias aplicaciones pueden compartir una base de datos a través del mismo SGBD. El gestor conserva los datos entre ejecuciones, comprueba la integridad, coordina el acceso simultáneo y proporciona mecanismos de seguridad y recuperación. Por ejemplo, cada aplicación de expedientes puede tener una cuenta con permisos distintos y escribir con las mismas reglas de integridad.
 
@@ -23,31 +23,31 @@ Varias aplicaciones pueden compartir una base de datos a través del mismo SGBD.
 
 | Criterio de despliegue | Modalidades |
 | --- | --- |
-| Cómo accede la aplicación | En un gestor embebido como SQLite, el motor se integra en la aplicación. En cliente-servidor, la aplicación envía peticiones a un proceso servidor. |
-| Dónde se gestionan los datos | Un sistema centralizado concentra la gestión en una instalación principal. Un sistema distribuido utiliza varios nodos coordinados. |
+| <mark>Cómo accede la aplicación</mark> | <mark>En un gestor embebido como SQLite, el motor se integra en la aplicación. En cliente-servidor, la aplicación envía peticiones a un proceso servidor.</mark> |
+| <mark>Dónde se gestionan los datos</mark> | <mark>Un sistema centralizado concentra la gestión en una instalación principal. Un sistema distribuido utiliza varios nodos coordinados.</mark> |
 
 ### 1.3. Tecnologías por modelo
 
 | SGBD y versión de referencia | Modelo | Rasgo distintivo |
 | --- | --- | --- |
-| **MySQL 8.4 LTS** | Relacional | Usa InnoDB por defecto y admite otros motores de almacenamiento como MyISAM. |
-| <mark>**MariaDB 11.4**</mark> | <mark>Relacional</mark> | <mark>Gestor derivado de MySQL que también incluye el motor Aria.</mark> |
-| <mark>**Microsoft SQL Server 2022 (16.x)**</mark> | <mark>Relacional</mark> | <mark>Usa Transact-SQL. Query Store conserva el historial de planes y estadísticas de ejecución.</mark> |
-| **SQLite 3.50** | Relacional embebido | La aplicación usa el gestor en su propio proceso, sin servidor independiente. |
-| **H2 2.5** | Relacional en Java | Admite bases en memoria, almacenamiento persistente con MVStore y acceso mediante JDBC. |
-| **HSQLDB (HyperSQL)** | Relacional en Java | Motor embebible en una aplicación o ejecutable como servidor. |
-| <mark>**Amazon Aurora**</mark> | <mark>Relacional gestionado</mark> | <mark>Motor de Amazon RDS con ediciones compatibles con MySQL o PostgreSQL.</mark> |
-| **IBM Db2 11.5** y **Firebird 5.0** | Relacional | Gestionan tablas consultables mediante SQL. Firebird también tiene un modo embebido. |
-| **PostgreSQL 17** | Objeto-relacional | Amplía SQL con tipos definidos por el usuario. Incorpora el lenguaje procedimental PL/pgSQL. |
-| **Oracle Database 19c** | Relacional con extensiones objeto-relacionales | Admite tipos de objeto. Incorpora el lenguaje procedimental PL/SQL. |
-| <mark>**ObjectDB 2.9**</mark> | <mark>Orientado a objetos</mark> | <mark>Persiste objetos Java y ofrece acceso mediante JPA (Java Persistence API).</mark> |
-| **GemStone/S 64 Bit 3.7** | Orientado a objetos | Persiste objetos en un entorno Smalltalk. |
-| **Redis Open Source 8.0** | NoSQL clave-valor | Gestiona estructuras en memoria con caducidad. La rama 8.0 integra JSON y búsqueda. |
-| <mark>**MongoDB 8.0**</mark> | <mark>NoSQL documental</mark> | <mark>Agrupa documentos BSON (Binary JSON) en colecciones. Su motor por defecto es WiredTiger.</mark> |
-| **Apache CouchDB 3.4** | NoSQL documental | Guarda documentos JSON y ofrece acceso mediante una API HTTP. |
-| <mark>**Apache Cassandra 5.0**</mark> | <mark>NoSQL de columnas anchas</mark> | <mark>Organiza filas por clave de partición y usa CQL (Cassandra Query Language).</mark> |
-| <mark>**Apache HBase 2.5**</mark> | <mark>NoSQL de columnas anchas</mark> | <mark>Agrupa columnas en familias y distingue versiones de celda por marca temporal.</mark> |
-| <mark>**Neo4j 5.26 LTS**</mark> | <mark>NoSQL de grafos</mark> | <mark>Usa Cypher para consultar patrones de nodos y relaciones con propiedades.</mark> |
+| <mark>**MySQL 8.4 LTS**</mark> | <mark>Relacional</mark> | Usa InnoDB por defecto y admite otros motores de almacenamiento como MyISAM. |
+| <mark>**MariaDB 11.4**</mark> | <mark>Relacional</mark> | Gestor derivado de MySQL que también incluye el motor Aria. |
+| <mark>**Microsoft SQL Server 2022 (16.x)**</mark> | <mark>Relacional</mark> | Usa Transact-SQL. Query Store conserva el historial de planes y estadísticas de ejecución. |
+| <mark>**SQLite 3.50**</mark> | <mark>Relacional embebido</mark> | La aplicación usa el gestor en su propio proceso, sin servidor independiente. |
+| <mark>**H2 2.5**</mark> | <mark>Relacional en Java</mark> | Admite bases en memoria, almacenamiento persistente con MVStore y acceso mediante JDBC. |
+| <mark>**HSQLDB (HyperSQL)**</mark> | <mark>Relacional en Java</mark> | Motor embebible en una aplicación o ejecutable como servidor. |
+| <mark>**Amazon Aurora**</mark> | <mark>Relacional gestionado</mark> | Motor de Amazon RDS con ediciones compatibles con MySQL o PostgreSQL. |
+| <mark>**IBM Db2 11.5** y **Firebird 5.0**</mark> | <mark>Relacional</mark> | Gestionan tablas consultables mediante SQL. Firebird también tiene un modo embebido. |
+| <mark>**PostgreSQL 17**</mark> | <mark>Objeto-relacional</mark> | Amplía SQL con tipos definidos por el usuario. Incorpora el lenguaje procedimental PL/pgSQL. |
+| <mark>**Oracle Database 19c**</mark> | <mark>Relacional con extensiones objeto-relacionales</mark> | Admite tipos de objeto. Incorpora el lenguaje procedimental PL/SQL. |
+| <mark>**ObjectDB 2.9**</mark> | <mark>Orientado a objetos</mark> | Persiste objetos Java y ofrece acceso mediante JPA (Java Persistence API). |
+| <mark>**GemStone/S 64 Bit 3.7**</mark> | <mark>Orientado a objetos</mark> | Persiste objetos en un entorno Smalltalk. |
+| <mark>**Redis Open Source 8.0**</mark> | <mark>NoSQL clave-valor</mark> | Gestiona estructuras en memoria con caducidad. La rama 8.0 integra JSON y búsqueda. |
+| <mark>**MongoDB 8.0**</mark> | <mark>NoSQL documental</mark> | Agrupa documentos BSON (Binary JSON) en colecciones. Su motor por defecto es WiredTiger. |
+| <mark>**Apache CouchDB 3.4**</mark> | <mark>NoSQL documental</mark> | Guarda documentos JSON y ofrece acceso mediante una API HTTP. |
+| <mark>**Apache Cassandra 5.0**</mark> | <mark>NoSQL de columnas anchas</mark> | Organiza filas por clave de partición y usa CQL (Cassandra Query Language). |
+| <mark>**Apache HBase 2.5**</mark> | <mark>NoSQL de columnas anchas</mark> | Agrupa columnas en familias y distingue versiones de celda por marca temporal. |
+| <mark>**Neo4j 5.26 LTS**</mark> | <mark>NoSQL de grafos</mark> | Usa Cypher para consultar patrones de nodos y relaciones con propiedades. |
 
 <mark>**Amazon DynamoDB** y **Google Cloud Bigtable** son servicios gestionados. DynamoDB combina acceso clave-valor con datos anidados. Bigtable usa familias de columnas.</mark>
 
@@ -59,9 +59,9 @@ Varias aplicaciones pueden compartir una base de datos a través del mismo SGBD.
 
 | Nivel | Qué describe |
 | --- | --- |
-| Externo | La parte de los datos que ve cada usuario o aplicación. |
+| <mark>Externo</mark> | <mark>La parte de los datos que ve cada usuario o aplicación.</mark> |
 | <mark>Conceptual</mark> | <mark>El esquema lógico global con sus relaciones y restricciones.</mark> |
-| Interno o físico | La organización del almacenamiento y las estructuras de acceso. |
+| <mark>Interno o físico</mark> | <mark>La organización del almacenamiento y las estructuras de acceso.</mark> |
 
 **Niveles de abstracción de una base de datos**
 
@@ -109,24 +109,24 @@ flowchart TD
 
 | Componente | Función |
 | --- | --- |
-| Analizador de consultas | Comprueba sintaxis, tablas y columnas. |
-| Optimizador | Elige un plan mediante estadísticas y estimaciones de coste. |
-| Motor de ejecución | Ejecuta el plan y devuelve el resultado. |
-| Gestor de almacenamiento | Organiza registros, páginas, ficheros e índices. |
-| Gestor de búferes | Mantiene en memoria las páginas que necesita el motor. |
-| Gestor de transacciones | Coordina confirmación, reversión y acceso concurrente. |
-| Gestor de recuperación | Usa el registro de transacciones para recuperar un estado coherente. |
-| Catálogo o diccionario de datos | Conserva los metadatos de tablas, restricciones, permisos y estadísticas. |
-| Control de acceso | Comprueba los privilegios de la sesión. |
+| <mark>Analizador de consultas</mark> | <mark>Comprueba sintaxis, tablas y columnas.</mark> |
+| <mark>Optimizador</mark> | <mark>Elige un plan mediante estadísticas y estimaciones de coste.</mark> |
+| <mark>Motor de ejecución</mark> | <mark>Ejecuta el plan y devuelve el resultado.</mark> |
+| <mark>Gestor de almacenamiento</mark> | <mark>Organiza registros, páginas, ficheros e índices.</mark> |
+| <mark>Gestor de búferes</mark> | <mark>Mantiene en memoria las páginas que necesita el motor.</mark> |
+| <mark>Gestor de transacciones</mark> | <mark>Coordina confirmación, reversión y acceso concurrente.</mark> |
+| <mark>Gestor de recuperación</mark> | <mark>Usa el registro de transacciones para recuperar un estado coherente.</mark> |
+| <mark>Catálogo o diccionario de datos</mark> | <mark>Conserva los metadatos de tablas, restricciones, permisos y estadísticas.</mark> |
+| <mark>Control de acceso</mark> | <mark>Comprueba los privilegios de la sesión.</mark> |
 
 <mark>El optimizador compara planes que pueden diferir en la vía de acceso a los datos o en el orden de combinación de las tablas. El ejecutor aplica las operaciones elegidas en el plan.</mark>
 
 | SGBD | Componente concreto | Función |
 | --- | --- | --- |
-| PostgreSQL 17 | Planificador u optimizador (planner) | Compara vías de acceso a los datos y selecciona un plan de ejecución. |
-| PostgreSQL 17 | `pg_class` | Catálogo de tablas, índices, secuencias y otros objetos. |
+| <mark>PostgreSQL 17</mark> | <mark>Planificador u optimizador (planner)</mark> | <mark>Compara vías de acceso a los datos y selecciona un plan de ejecución.</mark> |
+| <mark>PostgreSQL 17</mark> | <mark>`pg_class`</mark> | <mark>Catálogo de tablas, índices, secuencias y otros objetos.</mark> |
 | <mark>SQLite 3.50</mark> | <mark>VDBE (Virtual Database Engine)</mark> | <mark>Máquina virtual que ejecuta las instrucciones en que SQLite compila una consulta SQL.</mark> |
-| MySQL 8.4 | Buffer pool de InnoDB | Mantiene páginas de datos e índices en memoria para reducir accesos al disco. |
+| <mark>MySQL 8.4</mark> | <mark>Buffer pool de InnoDB</mark> | <mark>Mantiene páginas de datos e índices en memoria para reducir accesos al disco.</mark> |
 
 ### 2.3. Lenguajes e interfaces
 
@@ -136,7 +136,7 @@ flowchart TD
 
 ### 2.4. Instancia, conexiones y sesiones
 
-<mark>En un despliegue cliente-servidor, la **conexión** es el canal entre el cliente y el SGBD. La **sesión** es el contexto de trabajo que el gestor mantiene para el usuario autenticado, con sus permisos y parámetros. El servidor puede atender varias sesiones a la vez.</mark>
+En un despliegue cliente-servidor, la <mark>**conexión** es el canal entre el cliente y el SGBD</mark>. La <mark>**sesión** es el contexto de trabajo</mark> que el gestor mantiene para el <mark>usuario autenticado, con sus permisos y parámetros</mark>. El servidor puede atender varias sesiones a la vez.
 
 <mark>El término **instancia de servidor** se refiere al gestor en ejecución. En **Oracle Database 19c**, la instancia reúne la **SGA** (System Global Area), memoria compartida que incluye la caché de bloques, y los procesos de fondo. **DBW** (Database Writer) escribe los bloques modificados en los archivos de datos. **LGWR** (Log Writer) escribe las entradas de recuperación en los archivos del registro redo.</mark> Una **instancia de datos** describe el contenido en un momento dado.
 
@@ -154,15 +154,15 @@ El gestor combina datos de varias tablas al ejecutar las consultas y aplica las 
 
 | Regla de integridad | Qué comprueba el SGBD | Restricciones habituales |
 | --- | --- | --- |
-| De entidad | Cada fila se identifica de forma única mediante una clave primaria sin nulos. | `PRIMARY KEY` |
-| Referencial | Una referencia con valor apunta a una clave existente. | `FOREIGN KEY` |
-| De dominio | Los valores respetan el tipo y el conjunto permitido. | Tipo, `NOT NULL`, `CHECK` |
+| <mark>De entidad</mark> | <mark>Cada fila se identifica de forma única mediante una clave primaria sin nulos.</mark> | <mark>`PRIMARY KEY`</mark> |
+| <mark>Referencial</mark> | <mark>Una referencia con valor apunta a una clave existente.</mark> | <mark>`FOREIGN KEY`</mark> |
+| <mark>De dominio</mark> | <mark>Los valores respetan el tipo y el conjunto permitido.</mark> | <mark>Tipo, `NOT NULL`, `CHECK`</mark> |
 
 El SGBD aplica las restricciones a las escrituras de todas las aplicaciones. Por ejemplo, un `CHECK` puede impedir que se guarden importes negativos. `UNIQUE` impone unicidad, con un tratamiento de los nulos que depende del gestor.
 
 ### 3.3. Tablas y vistas
 
-<mark>Una **tabla base** contiene datos gestionados por el motor. Una <u>vista ordinaria</u> guarda una consulta y ofrece su resultado como una tabla virtual. Una **vista materializada** almacena el resultado y necesita un refresco para incorporar cambios, con el mecanismo que ofrezca el gestor.</mark>
+Una <mark>**tabla base** contiene datos</mark> gestionados por el motor. Una <mark><u>vista ordinaria</u> guarda una consulta</mark> y ofrece su resultado como una <mark>tabla virtual</mark>. Una <mark>**vista materializada** almacena el resultado y necesita un refresco</mark> para incorporar cambios, con el mecanismo que ofrezca el gestor.
 
 ### 3.4. Motores de almacenamiento relacionales
 
@@ -172,7 +172,7 @@ El SGBD aplica las restricciones a las escrituras de todas las aplicaciones. Por
 | --- | --- | --- |
 | <mark>**InnoDB**</mark> | <mark>MySQL 8.4</mark> | <mark>Motor predeterminado. Admite transacciones, claves foráneas y bloqueos por filas.</mark> |
 | <mark>**MyISAM**</mark> | <mark>MySQL 8.4</mark> | <mark>Bloquea por tablas y carece de transacciones y de claves foráneas.</mark> |
-| <mark>**Aria**</mark> | <mark>MariaDB 11.4</mark> | <mark>Puede recuperar una tabla tras un fallo del servidor cuando está activado su modo de protección. Ese modo actúa por sentencia y carece de reversión de una transacción de varias sentencias.</mark> |
+| <mark>**Aria**</mark> | <mark>MariaDB 11.4</mark> | Puede <mark>recuperar una tabla tras un fallo del servidor</mark> cuando está activado su <mark>modo de protección</mark>. Ese modo <mark>actúa por sentencia y carece de reversión de una transacción de varias sentencias</mark>. |
 | <mark>**MVStore**</mark> | <mark>H2 2.5</mark> | <mark>Almacén persistente de H2. Puede conservar los datos en un archivo.</mark> |
 
 PostgreSQL 17 llama **método de acceso a tablas** a la implementación que gestiona su almacenamiento y usa **heap** de forma predeterminada. SQLite 3.50 usa estructuras **B-tree** y su **pager** lee, almacena en caché y escribe las páginas del archivo de la base de datos.
@@ -185,12 +185,12 @@ PostgreSQL 17 llama **método de acceso a tablas** a la implementación que gest
 
 | Concepto | Qué representa |
 | --- | --- |
-| Identificador de objeto (OID, Object Identifier) | El gestor lo genera para identificar de forma única al objeto. Permanece estable durante su vida y es independiente de los valores de sus atributos. |
-| Estado y comportamiento | Valores de los atributos y operaciones asociadas al tipo o clase. |
-| Encapsulación | Agrupa estado y comportamiento tras una interfaz. |
-| Herencia y polimorfismo | Permiten especializar tipos y usar una interfaz común con comportamientos distintos. |
-| Persistencia | Los objetos se conservan entre ejecuciones del programa. |
-| Referencia | Vínculo a otro objeto que permite recorrer sus relaciones. |
+| <mark>Identificador de objeto (OID, Object Identifier)</mark> | <mark>El gestor lo genera para identificar de forma única al objeto. Permanece estable durante su vida y es independiente de los valores de sus atributos.</mark> |
+| <mark>Estado y comportamiento</mark> | <mark>Valores de los atributos y operaciones asociadas al tipo o clase.</mark> |
+| <mark>Encapsulación</mark> | <mark>Agrupa estado y comportamiento tras una interfaz.</mark> |
+| <mark>Herencia y polimorfismo</mark> | <mark>Permiten especializar tipos y usar una interfaz común con comportamientos distintos.</mark> |
+| <mark>Persistencia</mark> | <mark>Los objetos se conservan entre ejecuciones del programa.</mark> |
+| <mark>Referencia</mark> | <mark>Vínculo a otro objeto que permite recorrer sus relaciones.</mark> |
 
 Dos objetos con los mismos valores pueden tener OID distintos. Un empleado puede apuntar al objeto Departamento. Si cambia el nombre del departamento, su identidad permanece y la referencia sigue siendo válida.
 
@@ -204,18 +204,18 @@ La especificación histórica **ODMG** (Object Data Management Group) distingue 
 
 | Colección ODMG | Característica |
 | --- | --- |
-| Array | Orden y acceso por posición. |
-| Lista (list) | Orden y posibilidad de repetir elementos. |
-| Conjunto (set) | Elementos únicos, sin orden posicional obligatorio. |
-| Bolsa (bag) | Admite repetidos, sin orden posicional obligatorio. |
+| <mark>Array</mark> | <mark>Orden y acceso por posición.</mark> |
+| <mark>Lista (list)</mark> | <mark>Orden y posibilidad de repetir elementos.</mark> |
+| <mark>Conjunto (set)</mark> | <mark>Elementos únicos, sin orden posicional obligatorio.</mark> |
+| <mark>Bolsa (bag)</mark> | <mark>Admite repetidos, sin orden posicional obligatorio.</mark> |
 
 ### 4.3. Modelo objeto-relacional y ORM
 
 | Enfoque | Característica | Ejemplo |
 | --- | --- | --- |
-| Gestor orientado a objetos | Persiste objetos directamente mediante identidades y referencias. | **ObjectDB** |
-| Gestor objeto-relacional | Conserva las tablas y amplía el modelo relacional con tipos definidos por el usuario, colecciones o referencias. | **PostgreSQL** y **Oracle Database** |
-| ORM (Object-Relational Mapping) | Capa de la aplicación que traduce entre objetos y tablas de un gestor relacional. | **Hibernate** |
+| <mark>Gestor orientado a objetos</mark> | <mark>Persiste objetos directamente mediante identidades y referencias.</mark> | <mark>**ObjectDB**</mark> |
+| <mark>Gestor objeto-relacional</mark> | <mark>Conserva las tablas y amplía el modelo relacional con tipos definidos por el usuario, colecciones o referencias.</mark> | <mark>**PostgreSQL** y **Oracle Database**</mark> |
+| <mark>ORM (Object-Relational Mapping)</mark> | <mark>Capa de la aplicación que traduce entre objetos y tablas de un gestor relacional.</mark> | <mark>**Hibernate**</mark> |
 
 <mark>El gestor de objetos conserva la identidad y las referencias como parte de su modelo de almacenamiento. Un ORM realiza la traducción en la aplicación. La [persistencia con ORM y Jakarta Persistence](../bloque-03-desarrollo-de-sistemas/tema-05.md#32-orm-y-jakarta-persistence-jpa) desarrolla el mapeo de objetos al modelo relacional.</mark>
 
@@ -227,10 +227,10 @@ La especificación histórica **ODMG** (Object Data Management Group) distingue 
 
 | Modelo | Unidad de acceso | Uso representativo |
 | --- | --- | --- |
-| Clave-valor | Valor identificado por una clave. | Caché y sesiones. |
-| Documental | Documento con campos, listas y datos anidados. | Catálogos y expedientes. |
-| Columnas anchas | Filas organizadas por clave, particiones o familias de columnas según el producto. | Telemetría. |
-| Grafos | Nodos y relaciones conectadas. | Dependencias, redes y recomendaciones. |
+| <mark>Clave-valor</mark> | <mark>Valor identificado por una clave.</mark> | <mark>Caché y sesiones.</mark> |
+| <mark>Documental</mark> | <mark>Documento con campos, listas y datos anidados.</mark> | <mark>Catálogos y expedientes.</mark> |
+| <mark>Columnas anchas</mark> | <mark>Filas organizadas por clave, particiones o familias de columnas según el producto.</mark> | <mark>Telemetría.</mark> |
+| <mark>Grafos</mark> | <mark>Nodos y relaciones conectadas.</mark> | <mark>Dependencias, redes y recomendaciones.</mark> |
 
 ![Ejemplos visuales de almacenamiento clave-valor, documentos, columnas anchas y grafos usando datos ficticios.](../../recursos/imagenes/nosql-cuatro-modelos.svg)
 
@@ -241,7 +241,7 @@ La especificación histórica **ODMG** (Object Data Management Group) distingue 
 | Mecanismo de persistencia | Qué conserva |
 | --- | --- |
 | <mark>RDB</mark> | <mark>Instantáneas del estado de los datos.</mark> |
-| AOF (Append Only File) | Registra operaciones de escritura que el gestor puede reproducir al recuperar los datos. |
+| <mark>AOF (Append Only File)</mark> | <mark>Registra operaciones de escritura que el gestor puede reproducir al recuperar los datos.</mark> |
 
 Redis Open Source 8.0 puede usar ambos mecanismos. Los [comandos de acceso y caducidad de Redis](../bloque-03-desarrollo-de-sistemas/tema-03.md#111-consultas-y-operaciones-en-gestores-nosql) permiten operar sobre esas estructuras desde un cliente.
 
@@ -251,11 +251,11 @@ Redis Open Source 8.0 puede usar ambos mecanismos. Los [comandos de acceso y cad
 
 | Capacidad del gestor | Para qué sirve |
 | --- | --- |
-| Documentos anidados | Conservan juntos los campos que se suelen recuperar en una sola operación, como los datos de contacto de un usuario. |
-| Referencias | Vinculan un documento con otro que puede compartirse y actualizarse por separado. |
-| Validación de esquema | Permite exigir campos o tipos a las escrituras de una colección con documentos de estructura flexible. |
-| Índices | Aceleran búsquedas por campos, incluidos los anidados. |
-| Atomicidad y transacciones | Una escritura sobre un solo documento es atómica. Las configuraciones compatibles admiten transacciones multidocumento. |
+| <mark>Documentos anidados</mark> | <mark>Conservan juntos los campos que se suelen recuperar en una sola operación, como los datos de contacto de un usuario.</mark> |
+| <mark>Referencias</mark> | <mark>Vinculan un documento con otro que puede compartirse y actualizarse por separado.</mark> |
+| <mark>Validación de esquema</mark> | <mark>Permite exigir campos o tipos a las escrituras de una colección con documentos de estructura flexible.</mark> |
+| <mark>Índices</mark> | <mark>Aceleran búsquedas por campos, incluidos los anidados.</mark> |
+| <mark>Atomicidad y transacciones</mark> | <mark>Una escritura sobre un solo documento es atómica. Las configuraciones compatibles admiten transacciones multidocumento.</mark> |
 
 El [lenguaje de consulta y actualización de MongoDB](../bloque-03-desarrollo-de-sistemas/tema-03.md#111-consultas-y-operaciones-en-gestores-nosql) permite filtrar documentos y seleccionar los campos que se devuelven.
 
@@ -315,10 +315,10 @@ flowchart TD
 
 | Tipo | Tecnología | Ejemplo de uso |
 | --- | --- | --- |
-| Base de datos de series temporales | **InfluxDB** | Guardar mediciones de un sensor junto con el instante en que se tomaron. |
+| <mark>Base de datos de series temporales</mark> | <mark>**InfluxDB**</mark> | <mark>Guardar mediciones de un sensor junto con el instante en que se tomaron.</mark> |
 | <mark>Motor de búsqueda y análisis</mark> | <mark>**Elasticsearch**</mark> | <mark>Buscar términos en muchos documentos mediante un índice invertido.</mark> |
-| Base de datos vectorial | **Qdrant** | Encontrar documentos similares comparando sus representaciones numéricas o embeddings. |
-| Gestor multimodelo | **ArangoDB** | Combinar documentos de expedientes con un grafo de relaciones entre personas y organismos. |
+| <mark>Base de datos vectorial</mark> | <mark>**Qdrant**</mark> | <mark>Encontrar documentos similares comparando sus representaciones numéricas o embeddings.</mark> |
+| <mark>Gestor multimodelo</mark> | <mark>**ArangoDB**</mark> | <mark>Combinar documentos de expedientes con un grafo de relaciones entre personas y organismos.</mark> |
 
 ## 6. Transacciones, concurrencia y recuperación
 
@@ -328,10 +328,10 @@ flowchart TD
 
 | Propiedad ACID | Qué garantiza | Ejemplo de la transferencia |
 | --- | --- | --- |
-| Atomicidad (Atomicity) | Se aplican todas las operaciones o se revierten. | El cargo y el abono se confirman juntos. |
-| Consistencia (Consistency) | Una transacción correcta lleva la base de un estado válido a otro que respeta sus restricciones. | Se respeta la regla de saldo mínimo, si está definida. |
-| Aislamiento (Isolation) | Limita lo que unas transacciones observan de otras durante su ejecución. | Las lecturas de otras sesiones se rigen por el nivel de aislamiento. |
-| Durabilidad (Durability) | Los cambios confirmados sobreviven a los fallos cubiertos por el mecanismo de persistencia. | Si falla el proceso tras confirmar, se conserva la transferencia. |
+| <mark>Atomicidad (Atomicity)</mark> | <mark>Se aplican todas las operaciones o se revierten.</mark> | El cargo y el abono se confirman juntos. |
+| <mark>Consistencia (Consistency)</mark> | <mark>Una transacción correcta lleva la base de un estado válido a otro que respeta sus restricciones.</mark> | Se respeta la regla de saldo mínimo, si está definida. |
+| <mark>Aislamiento (Isolation)</mark> | <mark>Limita lo que unas transacciones observan de otras durante su ejecución.</mark> | Las lecturas de otras sesiones se rigen por el nivel de aislamiento. |
+| <mark>Durabilidad (Durability)</mark> | <mark>Los cambios confirmados sobreviven a los fallos cubiertos por el mecanismo de persistencia.</mark> | Si falla el proceso tras confirmar, se conserva la transferencia. |
 
 Confirmar una transacción hace definitivos sus cambios. Revertirla deshace su trabajo pendiente. Volver a un punto de retorno deshace los cambios posteriores y deja los anteriores pendientes de confirmación. La [sintaxis de control de transacciones](../bloque-03-desarrollo-de-sistemas/tema-03.md#74-transacciones-y-propiedades-acid) se aplica según el gestor.
 
@@ -339,18 +339,18 @@ Confirmar una transacción hace definitivos sus cambios. Revertirla deshace su t
 
 | Anomalía | Cómo se reconoce |
 | --- | --- |
-| Lectura sucia | Se lee un cambio que otra transacción todavía puede revertir. |
+| <mark>Lectura sucia</mark> | <mark>Se lee un cambio que otra transacción todavía puede revertir.</mark> |
 | <mark>Lectura no repetible</mark> | <mark>Se vuelve a leer la misma fila y su valor ha cambiado tras una confirmación concurrente.</mark> |
-| Lectura fantasma | Al repetir un filtro, aparecen o desaparecen filas que lo satisfacen por cambios concurrentes confirmados. |
-| Actualización perdida | Dos transacciones calculan desde el mismo valor y la última escritura sobrescribe la primera. |
-| Anomalía de serialización | Las transacciones confirmadas producen un resultado imposible si se ejecutaran una tras otra en cualquier orden. |
+| <mark>Lectura fantasma</mark> | <mark>Al repetir un filtro, aparecen o desaparecen filas que lo satisfacen por cambios concurrentes confirmados.</mark> |
+| <mark>Actualización perdida</mark> | <mark>Dos transacciones calculan desde el mismo valor y la última escritura sobrescribe la primera.</mark> |
+| <mark>Anomalía de serialización</mark> | <mark>Las transacciones confirmadas producen un resultado imposible si se ejecutaran una tras otra en cualquier orden.</mark> |
 
 | Nivel según el estándar SQL | Lectura sucia | Lectura no repetible | Fantasmas |
 | --- | --- | --- | --- |
-| Read Uncommitted | Puede ocurrir | Puede ocurrir | Puede ocurrir |
-| Read Committed | Impedida | Puede ocurrir | Puede ocurrir |
-| Repeatable Read | Impedida | Impedida | Puede ocurrir |
-| Serializable | Impedida | Impedida | Impedida |
+| <mark>Read Uncommitted</mark> | <mark>Puede ocurrir</mark> | <mark>Puede ocurrir</mark> | <mark>Puede ocurrir</mark> |
+| <mark>Read Committed</mark> | <mark>Impedida</mark> | <mark>Puede ocurrir</mark> | <mark>Puede ocurrir</mark> |
+| <mark>Repeatable Read</mark> | <mark>Impedida</mark> | <mark>Impedida</mark> | <mark>Puede ocurrir</mark> |
+| <mark>Serializable</mark> | <mark>Impedida</mark> | <mark>Impedida</mark> | <mark>Impedida</mark> |
 
 <mark>**Serializable** garantiza un resultado equivalente al de algún orden serial de las transacciones confirmadas. Puede provocar abortos que requieren reintentar la transacción. En **PostgreSQL 17**, Read Uncommitted equivale a Read Committed. Repeatable Read impide también las lecturas fantasma, aunque pueden darse otras anomalías de serialización.</mark>
 
@@ -361,9 +361,9 @@ Confirmar una transacción hace definitivos sus cambios. Revertirla deshace su t
 | Mecanismo | Qué hace |
 | --- | --- |
 | <mark>Control pesimista</mark> | <mark>Reserva acceso mediante bloqueos antes de operar.</mark> |
-| Control optimista | Comprueba si hubo cambios concurrentes, por ejemplo verificando la versión del registro antes de guardarlo. |
-| MVCC (Multiversion Concurrency Control) | Mantiene varias versiones para ofrecer a cada lectura una instantánea acorde con su nivel de aislamiento. Reduce la contención entre lectores y escritores. |
-| Bloqueo en dos fases (2PL) | Primero adquiere bloqueos. Después de liberar el primero, deja de adquirir nuevos bloqueos. |
+| <mark>Control optimista</mark> | <mark>Comprueba si hubo cambios concurrentes, por ejemplo verificando la versión del registro antes de guardarlo.</mark> |
+| <mark>MVCC (Multiversion Concurrency Control)</mark> | <mark>Mantiene varias versiones para ofrecer a cada lectura una instantánea acorde con su nivel de aislamiento. Reduce la contención entre lectores y escritores.</mark> |
+| <mark>Bloqueo en dos fases (2PL)</mark> | <mark>Primero adquiere bloqueos. Después de liberar el primero, deja de adquirir nuevos bloqueos.</mark> |
 
 ### 6.4. Registro y recuperación
 
@@ -371,10 +371,10 @@ Confirmar una transacción hace definitivos sus cambios. Revertirla deshace su t
 
 | Concepto | Función |
 | --- | --- |
-| Diario o log | Registra información para la recuperación. |
-| Redo | Reaplica cambios necesarios para reconstruir el estado confirmado. |
-| Undo | Deshace efectos que deben revertirse, según el mecanismo del gestor. |
-| Checkpoint | Establece un punto de referencia que limita el trabajo necesario al recuperar la base. |
+| <mark>Diario o log</mark> | <mark>Registra información para la recuperación.</mark> |
+| <mark>Redo</mark> | <mark>Reaplica cambios necesarios para reconstruir el estado confirmado.</mark> |
+| <mark>Undo</mark> | <mark>Deshace efectos que deben revertirse, según el mecanismo del gestor.</mark> |
+| <mark>Checkpoint</mark> | <mark>Establece un punto de referencia que limita el trabajo necesario al recuperar la base.</mark> |
 
 ## 7. Almacenamiento e índices
 
@@ -384,8 +384,8 @@ Confirmar una transacción hace definitivos sus cambios. Revertirla deshace su t
 
 | Disposición | Uso habitual |
 | --- | --- |
-| Por filas | Guarda juntos los atributos de un registro. Favorece las operaciones que consultan o actualizan registros completos. |
-| Por columnas | Guarda juntos los valores de un atributo. Favorece consultas analíticas que recorren pocas columnas de muchas filas. |
+| <mark>Por filas</mark> | <mark>Guarda juntos los atributos de un registro. Favorece las operaciones que consultan o actualizan registros completos.</mark> |
+| <mark>Por columnas</mark> | <mark>Guarda juntos los valores de un atributo. Favorece consultas analíticas que recorren pocas columnas de muchas filas.</mark> |
 
 ### 7.2. Tipos de índices
 
@@ -393,12 +393,12 @@ Confirmar una transacción hace definitivos sus cambios. Revertirla deshace su t
 
 | Tipo | Búsqueda característica |
 | --- | --- |
-| Árbol B o B+ | Igualdad, intervalos y recorridos ordenados. |
-| Hash | Igualdad de clave. |
-| Bitmap | Usa mapas de bits para representar la pertenencia a valores o categorías. |
-| Invertido | Asocia un término con los documentos o registros en los que aparece. |
-| Espacial | Operaciones geométricas o de proximidad. |
-| Vectorial | Similitud entre representaciones numéricas. |
+| <mark>Árbol B o B+</mark> | <mark>Igualdad, intervalos y recorridos ordenados.</mark> |
+| <mark>Hash</mark> | <mark>Igualdad de clave.</mark> |
+| <mark>Bitmap</mark> | <mark>Usa mapas de bits para representar la pertenencia a valores o categorías.</mark> |
+| <mark>Invertido</mark> | <mark>Asocia un término con los documentos o registros en los que aparece.</mark> |
+| <mark>Espacial</mark> | <mark>Operaciones geométricas o de proximidad.</mark> |
+| <mark>Vectorial</mark> | <mark>Similitud entre representaciones numéricas.</mark> |
 
 Un **índice compuesto** abarca varias columnas y un **índice único** impone unicidad. Un índice **primario** se asocia a la clave u orden principal y uno **secundario** ofrece una vía alternativa. Un índice **agrupado** (clustered) determina cómo se organizan los datos en el almacenamiento. Uno **no agrupado** mantiene una estructura separada con referencias a las filas.
 
@@ -420,10 +420,10 @@ La proporción de filas que cumple un filtro afecta al coste de la consulta. Si 
 
 | Técnica | Qué hace |
 | --- | --- |
-| Partición horizontal | Reparte filas o documentos según un criterio, como la provincia. Cada fragmento conserva los mismos atributos. |
-| Partición vertical | Separa grupos de atributos y conserva una clave común para reunirlos. |
-| Sharding | Distribuye fragmentos horizontales entre distintos nodos. |
-| Replicación | Mantiene varias copias para mejorar disponibilidad o repartir consultas de lectura. |
+| <mark>Partición horizontal</mark> | <mark>Reparte filas o documentos según un criterio, como la provincia. Cada fragmento conserva los mismos atributos.</mark> |
+| <mark>Partición vertical</mark> | <mark>Separa grupos de atributos y conserva una clave común para reunirlos.</mark> |
+| <mark>Sharding</mark> | <mark>Distribuye fragmentos horizontales entre distintos nodos.</mark> |
+| <mark>Replicación</mark> | <mark>Mantiene varias copias para mejorar disponibilidad o repartir consultas de lectura.</mark> |
 
 ![Comparación con datos de ejemplo: partición horizontal por filas, vertical por columnas conservando clave y replicación de la tabla completa.](../../recursos/imagenes/particion-horizontal-vertical-replicacion.svg)
 
@@ -435,9 +435,9 @@ El **escalado vertical** aumenta los recursos de un nodo. El **escalado horizont
 
 | Topología | Cómo organiza las escrituras |
 | --- | --- |
-| Líder y seguidores | El líder recibe las escrituras y los seguidores incorporan los cambios. |
-| Múltiples líderes | Varios nodos reciben escrituras. El sistema gestiona los conflictos. |
-| Sin líder fijo | Las operaciones se coordinan entre réplicas según el mecanismo del gestor. |
+| <mark>Líder y seguidores</mark> | <mark>El líder recibe las escrituras y los seguidores incorporan los cambios.</mark> |
+| <mark>Múltiples líderes</mark> | <mark>Varios nodos reciben escrituras. El sistema gestiona los conflictos.</mark> |
+| <mark>Sin líder fijo</mark> | <mark>Las operaciones se coordinan entre réplicas según el mecanismo del gestor.</mark> |
 
 <mark>En la **replicación síncrona**, se espera la confirmación de las réplicas exigidas antes de confirmar la operación al cliente.</mark> En la **asíncrona**, se puede confirmar al cliente mientras las réplicas aún tienen cambios pendientes. Si el primario falla, una réplica que se promociona puede carecer de escrituras que el cliente ya dio por confirmadas.
 
@@ -445,9 +445,9 @@ El **escalado vertical** aumenta los recursos de un nodo. El **escalado horizont
 
 | Propiedad | Significado |
 | --- | --- |
-| C (Consistency) | Las operaciones se comportan como si existiera una sola copia y respetan el orden temporal de las operaciones completadas. Esta garantía se denomina linealizabilidad. |
-| A (Availability) | Cada solicitud de lectura o escritura que recibe un nodo activo obtiene respuesta, aunque haya una partición. |
-| P (Partition tolerance) | El sistema funciona aunque varios grupos de nodos pierdan la comunicación entre sí. |
+| <mark>C (Consistency)</mark> | <mark>Las operaciones se comportan como si existiera una sola copia y respetan el orden temporal de las operaciones completadas. Esta garantía se denomina linealizabilidad.</mark> |
+| <mark>A (Availability)</mark> | <mark>Cada solicitud de lectura o escritura que recibe un nodo activo obtiene respuesta, aunque haya una partición.</mark> |
+| <mark>P (Partition tolerance)</mark> | <mark>El sistema funciona aunque varios grupos de nodos pierdan la comunicación entre sí.</mark> |
 
 <mark>Según el <u>teorema CAP</u>, durante una partición de red resulta imposible garantizar a la vez la consistencia y la disponibilidad definidas en la tabla.</mark> Por ejemplo, si se cambia el saldo en una réplica y la otra queda incomunicada, esta puede seguir respondiendo con el saldo anterior o dejar de servir esa lectura para preservar la consistencia. En ACID, **consistencia** se refiere a las restricciones de la base de datos. En CAP describe lo que observan los clientes al acceder a los datos distribuidos.
 
@@ -472,12 +472,12 @@ Un fallo del coordinador puede dejar a los participantes esperando la decisión.
 
 | Mecanismo | Qué protege o controla |
 | --- | --- |
-| Autenticación | Comprueba la identidad de la cuenta que se conecta. |
-| Autorización | Determina qué datos y operaciones permite esa cuenta. |
-| Roles | Agrupan privilegios para asignarlos a varias cuentas. |
-| Vistas | Pueden limitar las filas y columnas visibles. |
-| TLS (Transport Layer Security) | Cifra la conexión entre el cliente y el gestor. |
-| Cifrado en reposo | Protege datos almacenados. |
+| <mark>Autenticación</mark> | <mark>Comprueba la identidad de la cuenta que se conecta.</mark> |
+| <mark>Autorización</mark> | <mark>Determina qué datos y operaciones permite esa cuenta.</mark> |
+| <mark>Roles</mark> | <mark>Agrupan privilegios para asignarlos a varias cuentas.</mark> |
+| <mark>Vistas</mark> | <mark>Pueden limitar las filas y columnas visibles.</mark> |
+| <mark>TLS (Transport Layer Security)</mark> | <mark>Cifra la conexión entre el cliente y el gestor.</mark> |
+| <mark>Cifrado en reposo</mark> | <mark>Protege datos almacenados.</mark> |
 | <mark>Auditoría</mark> | <mark>Registra operaciones para su revisión.</mark> |
 
 <mark>El **principio de mínimo privilegio** asigna a cada cuenta solo los permisos necesarios.</mark>
@@ -486,9 +486,9 @@ Un fallo del coordinador puede dejar a los participantes esperando la decisión.
 
 | Tarea de administración | Qué se comprueba |
 | --- | --- |
-| Actividad y contención | Sesiones activas, consultas en curso y esperas por bloqueos. En PostgreSQL 17, la vista `pg_stat_activity` muestra la actividad actual de sus procesos. |
-| Rendimiento y capacidad | Latencia de las consultas, uso de memoria, conexiones y espacio libre. En SQL Server 2022, Query Store permite revisar si una consulta se ralentizó después de un cambio de plan. |
-| Disponibilidad | Estado de las réplicas y retraso respecto al primario. Redis Sentinel puede detectar la caída del primario y coordinar la promoción de una réplica en un despliegue sin Redis Cluster. |
+| <mark>Actividad y contención</mark> | <mark>Sesiones activas, consultas en curso y esperas por bloqueos. En PostgreSQL 17, la vista `pg_stat_activity` muestra la actividad actual de sus procesos.</mark> |
+| <mark>Rendimiento y capacidad</mark> | <mark>Latencia de las consultas, uso de memoria, conexiones y espacio libre. En SQL Server 2022, Query Store permite revisar si una consulta se ralentizó después de un cambio de plan.</mark> |
+| <mark>Disponibilidad</mark> | <mark>Estado de las réplicas y retraso respecto al primario. Redis Sentinel puede detectar la caída del primario y coordinar la promoción de una réplica en un despliegue sin Redis Cluster.</mark> |
 | <mark>Copia y restauración</mark> | <mark>La copia conserva un estado recuperable de los datos. Una prueba de restauración permite comprobar que puede utilizarse y que los datos recuperados son coherentes.</mark> |
 
 <mark>La **conmutación por fallo** (failover) transfiere el servicio a una réplica preparada para asumirlo. El registro de transacciones ayuda a recuperar el estado tras un fallo del motor.</mark> Las copias permiten restaurar un estado anterior, por ejemplo si se pierde el almacenamiento o se propaga un borrado a las réplicas. Las [tareas de administración](../bloque-04-sistemas-y-comunicaciones/tema-02.md#11-funciones-rendimiento-y-disponibilidad) y los [procedimientos de copia y recuperación](../bloque-04-sistemas-y-comunicaciones/tema-02.md#34-backup-y-recuperación-de-bases-de-datos) se desarrollan en el tema 2 del bloque IV.

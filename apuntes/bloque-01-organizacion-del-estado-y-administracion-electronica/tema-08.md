@@ -8,18 +8,18 @@
 
 ### 1.1. Marco normativo
 
-<mark>La Ley **39/2015** (LPAC) regula la relación con las personas y el procedimiento. La Ley **40/2015** (LRJSP) regula la organización y el funcionamiento del sector público. El **RD 203/2021** desarrolla la actuación electrónica. El art. 156 LRJSP fundamenta el **ENS** (RD 311/2022) y el **ENI** (RD 4/2010).</mark>
+La <mark>Ley **39/2015** (LPAC)</mark> regula la <mark>relación con las personas y el procedimiento</mark>. La <mark>Ley **40/2015** (LRJSP)</mark> regula la <mark>organización y el funcionamiento del sector público</mark>. El <mark>**RD 203/2021** desarrolla la actuación electrónica</mark>. El art. 156 LRJSP fundamenta el **ENS** (RD 311/2022) y el **ENI** (RD 4/2010).
 
 ### 1.2. Principios de actuación electrónica (art. 2 RD 203/2021)
 
 | Principio | Significado |
 | --- | --- |
-| Neutralidad tecnológica y adaptabilidad al progreso | Libertad de elección tecnológica y adaptación a nuevos avances. |
-| Accesibilidad | Acceso a los servicios electrónicos, especialmente para personas mayores y personas con discapacidad. |
-| Facilidad de uso | Servicios centrados en las necesidades de las personas usuarias. |
-| Interoperabilidad | Capacidad de los sistemas de compartir datos e intercambiar información. |
+| <mark>Neutralidad tecnológica y adaptabilidad al progreso</mark> | <mark>Libertad de elección tecnológica y adaptación a nuevos avances.</mark> |
+| <mark>Accesibilidad</mark> | <mark>Acceso a los servicios electrónicos, especialmente para personas mayores y personas con discapacidad.</mark> |
+| <mark>Facilidad de uso</mark> | <mark>Servicios centrados en las necesidades de las personas usuarias.</mark> |
+| <mark>Interoperabilidad</mark> | <mark>Capacidad de los sistemas de compartir datos e intercambiar información.</mark> |
 | <mark>Proporcionalidad</mark> | <mark>Garantías y medidas de seguridad adecuadas a la naturaleza del trámite.</mark> |
-| Personalización y proactividad | Servicios preconfigurados y anticipación de necesidades a partir del conocimiento obtenido lícitamente del usuario. |
+| <mark>Personalización y proactividad</mark> | <mark>Servicios preconfigurados y anticipación de necesidades a partir del conocimiento obtenido lícitamente del usuario.</mark> |
 
 ### 1.3. Derechos de las personas e interesados (arts. 13 y 53 LPAC)
 
@@ -69,9 +69,9 @@ Para realizar en nombre de otra persona las actuaciones enumeradas en el apartad
 
 | Tipo de poder inscribible | Alcance |
 | --- | --- |
-| General | Cualquier actuación ante cualquier Administración Pública. |
-| General para una Administración u organismo | Cualquier actuación ante la Administración u organismo indicado. |
-| Específico | Trámites determinados. |
+| <mark>General</mark> | <mark>Cualquier actuación ante cualquier Administración Pública.</mark> |
+| <mark>General para una Administración u organismo</mark> | <mark>Cualquier actuación ante la Administración u organismo indicado.</mark> |
+| <mark>Específico</mark> | <mark>Trámites determinados.</mark> |
 
 <mark>Los poderes inscritos tienen una validez máxima de **5 años** desde su inscripción. Pueden revocarse o prorrogarse antes de su vencimiento; cada prórroga tiene una validez máxima de cinco años desde su inscripción.</mark>
 
@@ -101,7 +101,7 @@ El asiento identifica presentación, interesado y destino. El recibo automático
 | <mark>Último día inhábil</mark> | <mark>Vencimiento en el primer día hábil siguiente.</mark> |
 | <mark>Calendarios</mark> | <mark>Fuera del registro electrónico, el día es inhábil si lo es en la residencia del interesado o en la sede del órgano. El registro electrónico se rige exclusivamente por su calendario publicado.</mark> |
 
-<mark>El registro admite escritos **24 horas todos los días del año**. En plazos del interesado en días hábiles, lo presentado en inhábil se imputa a la primera hora del siguiente día hábil, salvo regla expresa.</mark> Se mantiene el orden de entrada. Para los plazos de la Administración cuenta la presentación en su registro. <mark>Un plazo de tres días hábiles tras notificación en viernes, sin festivos, vence el miércoles.</mark>
+El registro admite escritos <mark>**24 horas todos los días del año**</mark>. En <mark>plazos del interesado en días hábiles</mark>, lo <mark>presentado en inhábil se imputa a la primera hora del siguiente día hábil</mark>, <mark>salvo regla expresa</mark>. Se mantiene el orden de entrada. Para los plazos de la Administración cuenta la presentación en su registro. Un plazo de tres días hábiles tras notificación en viernes, sin festivos, vence el miércoles.
 
 La ampliación ordinaria es de hasta **la mitad** del plazo si se cumplen las condiciones del art. 32. Puede acordarse de oficio o a petición del interesado, sin perjuicio de terceros. La petición y el acuerdo deben ser anteriores al vencimiento. El acuerdo se notifica. Se aplica por el máximo en los supuestos del art. 32.2, como los procedimientos consulares. Una incidencia técnica permite ampliar plazos **no vencidos** y obliga a publicar en sede la incidencia y la ampliación acordada. El art. 32.5 permite acordar ampliaciones generales por ciberincidentes graves en los supuestos previstos. En la tramitación de urgencia, los plazos del procedimiento ordinario se reducen a la mitad, salvo los de presentación de solicitudes y recursos (art. 33).
 
@@ -112,7 +112,7 @@ La ampliación ordinaria es de hasta **la mitad** del plazo si se cumplen las co
 | <mark>Documento electrónico (art. 26)</mark> | <mark>Información en formato identificable, referencia temporal, metadatos mínimos y firma cuando proceda. Los documentos informativos o ajenos a un expediente pueden ir sin firma, con su origen identificado.</mark> |
 | <mark>Copia auténtica (art. 27)</mark> | <mark>Identidad del órgano y del contenido. Tiene la eficacia del original. La copia de un documento privado produce efectos administrativos.</mark> |
 | <mark>Expedición de copia</mark> | <mark>A solicitud del interesado, **15 días hábiles** desde la recepción en el registro del órgano competente, salvo las excepciones legales.</mark> |
-| <mark>Derecho a no aportar (art. 28)</mark> | <mark>Documentos ya en poder de las Administraciones o elaborados por ellas. La Administración puede consultarlos salvo oposición en los términos del artículo. El ejercicio de potestades sancionadoras o de inspección excluye la oposición.</mark> |
+| <mark>Derecho a no aportar (art. 28)</mark> | <mark>Documentos ya en poder de las Administraciones o elaborados por ellas</mark>. La Administración puede <mark>consultarlos salvo oposición</mark> en los términos del artículo. El ejercicio de <mark>potestades sancionadoras o de inspección excluye la oposición</mark>. |
 
 <mark>La digitalización de documentos aportados en oficina se realiza conforme al art. 16.5 LPAC. Se devuelve el papel salvo custodia exigida o documento no digitalizable.</mark>
 
@@ -128,11 +128,11 @@ Cada Administración debe mantener un <u>archivo electrónico único</u> de los 
 
 | Concepto | Régimen |
 | --- | --- |
-| Identificación de Administraciones | Sello electrónico basado en certificado reconocido o cualificado. |
-| Actuación administrativa automatizada (AAA) | Acto o actuación íntegramente electrónicos, dentro de un procedimiento, sin intervención directa de un empleado público. |
-| Firma de AAA | Sello electrónico o CSV vinculado a la Administración, órgano u organismo. |
-| Firma del empleado público | Firma electrónica del titular del órgano o empleado público; puede identificar conjuntamente puesto y Administración. |
-| Entornos cerrados de comunicación | Documentos transmitidos entre participantes según condiciones y garantías previamente establecidas. |
+| <mark>Identificación de Administraciones</mark> | <mark>Sello electrónico basado en certificado reconocido o cualificado.</mark> |
+| <mark>Actuación administrativa automatizada (AAA)</mark> | <mark>Acto o actuación íntegramente electrónicos, dentro de un procedimiento, sin intervención directa de un empleado público.</mark> |
+| <mark>Firma de AAA</mark> | <mark>Sello electrónico o CSV vinculado a la Administración, órgano u organismo.</mark> |
+| <mark>Firma del empleado público</mark> | <mark>Firma electrónica del titular del órgano o empleado público; puede identificar conjuntamente puesto y Administración.</mark> |
+| <mark>Entornos cerrados de comunicación</mark> | <mark>Documentos transmitidos entre participantes según condiciones y garantías previamente establecidas.</mark> |
 
 <mark>En la AAA deben determinarse previamente los órganos responsables de las especificaciones, programación, mantenimiento, supervisión, control de calidad y, cuando proceda, auditoría del sistema y su código fuente, así como el órgano responsable a efectos de impugnación.</mark> Las sedes deben publicar la relación de actuaciones automatizadas vinculadas a sus servicios y trámites junto con la información sobre su funcionamiento que exige el art. 11.1.i RD 203/2021.
 
@@ -144,7 +144,7 @@ Al intercambiar documentos firmados con sistemas que no se basan en certificados
 
 ### 3.1. Requisitos generales (arts. 40–41 LPAC)
 
-<mark>La notificación se cursa en **10 días hábiles** desde que se dicta el acto. Incluye texto íntegro, indicación de si pone fin a la vía administrativa y recursos, órgano y plazo. Si se ha comunicado el texto íntegro y faltan otros requisitos, surte efecto cuando el interesado actúa demostrando conocer contenido y alcance o interpone el recurso procedente.</mark>
+La notificación se cursa en <mark>**10 días hábiles** desde que se dicta el acto</mark>. Incluye <mark>texto íntegro</mark>, indicación de <mark>si pone fin a la vía administrativa</mark> y <mark>recursos, órgano y plazo</mark>. Si se ha comunicado el texto íntegro y faltan otros requisitos, surte efecto cuando el interesado actúa demostrando conocer contenido y alcance o interpone el recurso procedente.
 
 La vía electrónica es preferente y obligatoria si corresponde. Puede usarse medio no electrónico por comparecencia espontánea en una oficina de asistencia con solicitud de entrega personal o para asegurar eficacia mediante entrega directa. Se excluye la notificación electrónica cuando contiene elementos no convertibles o medios de pago a favor del obligado. <mark>El aviso por correo o teléfono informa de la puesta a disposición. Su ausencia deja subsistente la notificación. Si se practica por varios cauces, cuenta la primera efectuada (arts. 40–41 LPAC).</mark>
 
@@ -152,10 +152,10 @@ La vía electrónica es preferente y obligatoria si corresponde. Puede usarse me
 
 | Hecho | Efecto |
 | --- | --- |
-| Puesta a disposición en sede, sede asociada o Dirección Electrónica Habilitada única (DEHú) | Cumple el plazo máximo del procedimiento si se pone a disposición el texto íntegro en los términos de los arts. 40.4 y 43.3 LPAC. |
-| Acceso identificado del interesado o representante | Practica la notificación por comparecencia. |
-| Falta de acceso durante **10 días naturales** | Rechazo si el medio electrónico era obligatorio o se eligió expresamente. |
-| Disponible en sede y DEHú | Cuenta el primer acceso o rechazo que se produzca. |
+| <mark>Puesta a disposición en sede, sede asociada o Dirección Electrónica Habilitada única (DEHú)</mark> | <mark>Cumple el plazo máximo del procedimiento si se pone a disposición el texto íntegro en los términos de los arts. 40.4 y 43.3 LPAC.</mark> |
+| <mark>Acceso identificado del interesado o representante</mark> | <mark>Practica la notificación por comparecencia.</mark> |
+| <mark>Falta de acceso durante **10 días naturales**</mark> | <mark>Rechazo si el medio electrónico era obligatorio o se eligió expresamente.</mark> |
+| <mark>Disponible en sede y DEHú</mark> | <mark>Cuenta el primer acceso o rechazo que se produzca.</mark> |
 
 <mark>Se deja constancia de la fecha y hora del acceso, rechazo expreso o vencimiento. En procedimientos iniciados de oficio, si faltan datos de contacto para el aviso a una persona obligada a relacionarse electrónicamente, la primera notificación se hace en papel e indica que las siguientes serán electrónicas (art. 43.2 RD 203/2021). El plazo para recurrir se computa desde el día siguiente a la notificación.</mark>
 
@@ -163,11 +163,11 @@ La vía electrónica es preferente y obligatoria si corresponde. Puede usarse me
 
 <mark>Las notificaciones en papel también se ponen a disposición en la sede electrónica para acceso voluntario. Si el interesado accede, se le ofrece recibir las siguientes por vía electrónica (art. 42 LPAC).</mark>
 
-<mark>En el domicilio, si no está el interesado, puede recibirla una persona **mayor de 14 años** que se encuentre allí y se identifique. Si nadie se hace cargo, se deja constancia del intento y se repite una sola vez dentro de los **3 días hábiles siguientes**. Si el primer intento fue antes de las **15 horas**, el segundo se realiza después, y viceversa. Deben mediar al menos **3 horas** de diferencia.</mark>
+En el domicilio, si no está el interesado, puede recibirla una <mark>persona **mayor de 14 años** que se encuentre allí y se identifique</mark>. Si nadie se hace cargo, se deja constancia del intento y <mark>se repite una sola vez dentro de los **3 días hábiles siguientes**</mark>. Si el primer intento fue <mark>antes de las **15 horas**, el segundo se realiza después, y viceversa</mark>. Deben mediar <mark>al menos **3 horas** de diferencia</mark>.
 
 ### 3.4. Notificación infructuosa y publicación (arts. 44–45 LPAC)
 
-<mark>Cuando se desconoce al interesado o su lugar de notificación, o la notificación intentada ha resultado infructuosa, se efectúa mediante anuncio en el BOE (art. 44, Tablón Edictal Único). Pueden emplearse otros medios complementarios, pero no sustituyen el anuncio obligatorio.</mark>
+Cuando <mark>se desconoce al interesado o su lugar de notificación</mark>, o la <mark>notificación intentada ha resultado infructuosa</mark>, se efectúa mediante <mark>anuncio en el BOE</mark> (art. 44, Tablón Edictal Único). Pueden emplearse otros medios complementarios, pero no sustituyen el anuncio obligatorio.
 
 La publicación surte efectos de notificación en los supuestos del art. 45 LPAC, como cuando el acto se dirige a un conjunto indeterminado de personas. En los procedimientos selectivos o de concurrencia competitiva, los actos se publican válidamente en el **medio indicado en la convocatoria**.
 
@@ -183,40 +183,40 @@ Se aplica al sector público definido en el art. 2 LRJSP y a los sistemas que tr
 
 | Anexo | Contenido |
 | --- | --- |
-| I | Categorías de seguridad de los sistemas. |
-| II | Medidas de seguridad. |
-| III | Auditoría de la seguridad. |
-| IV | Glosario de términos y definiciones. |
+| <mark>I</mark> | <mark>Categorías de seguridad de los sistemas.</mark> |
+| <mark>II</mark> | <mark>Medidas de seguridad.</mark> |
+| <mark>III</mark> | <mark>Auditoría de la seguridad.</mark> |
+| <mark>IV</mark> | <mark>Glosario de términos y definiciones.</mark> |
 
 ### 4.2. Principios básicos (art. 5)
 
 | Principio | Aplicación |
 | --- | --- |
-| Seguridad como proceso integral | Incluye elementos humanos, materiales, técnicos, jurídicos y organizativos. |
-| Gestión basada en riesgos | Identificación, evaluación y tratamiento de riesgos para ajustar la protección. |
+| <mark>Seguridad como proceso integral</mark> | <mark>Incluye elementos humanos, materiales, técnicos, jurídicos y organizativos.</mark> |
+| <mark>Gestión basada en riesgos</mark> | <mark>Identificación, evaluación y tratamiento de riesgos para ajustar la protección.</mark> |
 | <mark>Prevención, detección, respuesta y conservación</mark> | <mark>Evitar incidentes, descubrirlos, recuperar servicios y preservar información.</mark> |
-| Líneas de defensa | Varias capas de protección para limitar las consecuencias de un fallo. |
-| Vigilancia continua | Detectar anomalías y revisar de forma continua la situación de seguridad. |
-| Reevaluación periódica | Ajustar las medidas a la evolución de los riesgos y a los sistemas de protección. |
+| <mark>Líneas de defensa</mark> | <mark>Varias capas de protección para limitar las consecuencias de un fallo.</mark> |
+| <mark>Vigilancia continua</mark> | <mark>Detectar anomalías y revisar de forma continua la situación de seguridad.</mark> |
+| <mark>Reevaluación periódica</mark> | <mark>Ajustar las medidas a la evolución de los riesgos y a los sistemas de protección.</mark> |
 | <mark>Diferenciación de responsabilidades</mark> | <mark>Separar decisiones de seguridad y operación de los sistemas.</mark> |
 
 ### 4.3. Dimensiones, niveles y categorías (anexo I)
 
 | Dimensión | Código | Finalidad |
 | --- | --- | --- |
-| Disponibilidad | D | Acceder a información y servicios cuando se necesitan. |
-| Autenticidad | A | Acreditar identidad y origen. |
-| Integridad | I | Evitar alteraciones no autorizadas. |
-| Confidencialidad | C | Impedir accesos o revelaciones no autorizados. |
-| Trazabilidad | T | Asociar las actuaciones a una entidad y poder reconstruirlas. |
+| <mark>Disponibilidad</mark> | <mark>D</mark> | <mark>Acceder a información y servicios cuando se necesitan.</mark> |
+| <mark>Autenticidad</mark> | <mark>A</mark> | <mark>Acreditar identidad y origen.</mark> |
+| <mark>Integridad</mark> | <mark>I</mark> | <mark>Evitar alteraciones no autorizadas.</mark> |
+| <mark>Confidencialidad</mark> | <mark>C</mark> | <mark>Impedir accesos o revelaciones no autorizados.</mark> |
+| <mark>Trazabilidad</mark> | <mark>T</mark> | <mark>Asociar las actuaciones a una entidad y poder reconstruirlas.</mark> |
 
 <mark>Los responsables de la información y del servicio valoran el impacto de un incidente para cada información y servicio en cada dimensión afectada.</mark> Las dimensiones irrelevantes quedan sin nivel. Para obtener el nivel de una dimensión del sistema se toma el mayor de los valores asociados a las informaciones y servicios. El responsable de la seguridad determina la categoría global a partir de la dimensión con el nivel más alto (art. 41 y anexo I).
 
 | Nivel | Impacto del incidente | Categoría si es el nivel máximo |
 | --- | --- | --- |
-| BAJO | Perjuicio limitado. | BÁSICA |
-| MEDIO | Perjuicio grave. | MEDIA |
-| ALTO | Perjuicio muy grave. | ALTA |
+| <mark>BAJO</mark> | <mark>Perjuicio limitado.</mark> | <mark>BÁSICA</mark> |
+| <mark>MEDIO</mark> | <mark>Perjuicio grave.</mark> | <mark>MEDIA</mark> |
+| <mark>ALTO</mark> | <mark>Perjuicio muy grave.</mark> | <mark>ALTA</mark> |
 
 <mark>Por ejemplo, si dos servicios requieren disponibilidad BAJA y ALTA, el nivel de disponibilidad del sistema es ALTO y su categoría es ALTA. Si la confidencialidad se valoró como MEDIA, conserva ese nivel. La categoría se reevalúa **anualmente** y cuando cambian de manera significativa los criterios utilizados para determinarla.</mark>
 
@@ -244,8 +244,8 @@ Las medidas y sus refuerzos se seleccionan según los activos, las dimensiones y
 | Grupo | Código | Ejemplos |
 | --- | --- | --- |
 | <mark>Marco organizativo</mark> | <mark>org</mark> | <mark>Política, normativa, procedimientos y autorización.</mark> |
-| Marco operacional | op | Planificación, control de acceso, explotación, recursos externos, servicios en nube, continuidad y monitorización. |
-| Medidas de protección | mp | Instalaciones, personal, equipos, comunicaciones, soportes, aplicaciones, información y servicios. |
+| <mark>Marco operacional</mark> | <mark>op</mark> | <mark>Planificación, control de acceso, explotación, recursos externos, servicios en nube, continuidad y monitorización.</mark> |
+| <mark>Medidas de protección</mark> | <mark>mp</mark> | <mark>Instalaciones, personal, equipos, comunicaciones, soportes, aplicaciones, información y servicios.</mark> |
 
 El anexo II vincula la firma electrónica (`mp.info.3`) con integridad y autenticidad, los sellos de tiempo (`mp.info.4`) con trazabilidad, la limpieza de documentos (`mp.info.5`) con confidencialidad y las copias de seguridad (`mp.info.6`) con disponibilidad.
 
@@ -270,9 +270,9 @@ La Comisión Sectorial de Administración Electrónica recaba los datos para el 
 
 | Centro de respuesta | Ámbito |
 | --- | --- |
-| CCN-CERT | Sistemas del sector público; coordinación, soporte técnico, alertas y formación. |
-| INCIBE-CERT | Ciudadanos y entidades privadas; recibe las notificaciones de proveedores privados del sector público y las comunica al CCN-CERT. |
-| ESPDEF-CERT | Sistemas de información del ámbito de la Defensa Nacional, conforme a su régimen específico. |
+| <mark>CCN-CERT</mark> | <mark>Sistemas del sector público; coordinación, soporte técnico, alertas y formación.</mark> |
+| <mark>INCIBE-CERT</mark> | <mark>Ciudadanos y entidades privadas; recibe las notificaciones de proveedores privados del sector público y las comunica al CCN-CERT.</mark> |
+| <mark>ESPDEF-CERT</mark> | <mark>Sistemas de información del ámbito de la Defensa Nacional, conforme a su régimen específico.</mark> |
 
 Las entidades públicas notifican al CCN los incidentes de impacto significativo conforme a la Instrucción Técnica de Seguridad (ITS) correspondiente.
 
@@ -290,12 +290,12 @@ Las entidades públicas notifican al CCN los incidentes de impacto significativo
 
 | Guía | Materia | Guía | Materia |
 | --- | --- | --- | --- |
-| **800** | Glosario | **806** | Plan de adecuación |
-| **801** | Responsabilidades y funciones | **808** | Verificación del cumplimiento |
-| **802** | Auditorías | **809** | Declaración y certificación de conformidad |
-| **803** | Valoración y categoría | **819** | Medidas compensatorias |
-| **804** | Implantación de medidas | **824** | Informe del Estado de la Seguridad |
-| **805** | Política de seguridad | **825** | Correspondencias ISO/IEC 27001–ENS |
+| <mark>**800**</mark> | <mark>Glosario</mark> | <mark>**806**</mark> | <mark>Plan de adecuación</mark> |
+| <mark>**801**</mark> | <mark>Responsabilidades y funciones</mark> | <mark>**808**</mark> | <mark>Verificación del cumplimiento</mark> |
+| <mark>**802**</mark> | <mark>Auditorías</mark> | <mark>**809**</mark> | <mark>Declaración y certificación de conformidad</mark> |
+| <mark>**803**</mark> | <mark>Valoración y categoría</mark> | <mark>**819**</mark> | <mark>Medidas compensatorias</mark> |
+| <mark>**804**</mark> | <mark>Implantación de medidas</mark> | <mark>**824**</mark> | <mark>Informe del Estado de la Seguridad</mark> |
+| <mark>**805**</mark> | <mark>Política de seguridad</mark> | <mark>**825**</mark> | <mark>Correspondencias ISO/IEC 27001–ENS</mark> |
 
 #### 4.10.2. Guías especializadas
 
@@ -313,9 +313,9 @@ Los <u>perfiles de cumplimiento específicos</u> (PCE) reúnen medidas y refuerz
 
 | Guía | Ámbito |
 | --- | --- |
-| <mark>CCN-STIC 881</mark> | <mark>Adecuación al ENS en universidades.</mark> |
-| <mark>CCN-STIC 883</mark> | <mark>Implantación del ENS en entidades locales.</mark> |
-| <mark>CCN-STIC 890</mark> | <mark>Adecuación mediante el Perfil de Cumplimiento Específico de Requisitos Fundamentales de Seguridad (PCE-RFS).</mark> |
+| CCN-STIC 881 | Adecuación al ENS en universidades. |
+| CCN-STIC 883 | Implantación del ENS en entidades locales. |
+| CCN-STIC 890 | Adecuación mediante el Perfil de Cumplimiento Específico de Requisitos Fundamentales de Seguridad (PCE-RFS). |
 
 El PCE-RFS de la guía 890 facilita la adecuación inicial de organizaciones que tienen dificultades para implantar el ENS estándar. Su aplicación es transitoria y exige asumir el riesgo y avanzar en la mejora. La guía 802 aporta criterios de auditoría para este perfil.
 
@@ -333,10 +333,10 @@ El PCE-RFS de la guía 890 facilita la adecuación inicial de organizaciones que
 
 | Dimensión | Qué permite | Ejemplo |
 | --- | --- | --- |
-| Organizativa | Coordinar competencias, procesos y condiciones de prestación de servicios. | Acuerdo para intercambiar datos entre dos organismos. |
-| Semántica | Interpretar con el mismo significado la información intercambiada. | Modelo común de datos de una dirección postal. |
-| Técnica | Conectar sistemas mediante estándares, formatos y protocolos compatibles. | Intercambio de mensajes con un formato normalizado. |
-| Temporal | Mantener acceso e interpretación a lo largo del tiempo. | Conservación y migración de documentos a formatos perdurables. |
+| <mark>Organizativa</mark> | <mark>Coordinar competencias, procesos y condiciones de prestación de servicios.</mark> | <mark>Acuerdo para intercambiar datos entre dos organismos.</mark> |
+| <mark>Semántica</mark> | <mark>Interpretar con el mismo significado la información intercambiada.</mark> | <mark>Modelo común de datos de una dirección postal.</mark> |
+| <mark>Técnica</mark> | <mark>Conectar sistemas mediante estándares, formatos y protocolos compatibles.</mark> | <mark>Intercambio de mensajes con un formato normalizado.</mark> |
+| <mark>Temporal</mark> | <mark>Mantener acceso e interpretación a lo largo del tiempo.</mark> | <mark>Conservación y migración de documentos a formatos perdurables.</mark> |
 
 ### 5.2. Estándares, infraestructuras y servicios comunes
 
@@ -358,11 +358,11 @@ El PCE-RFS de la guía 890 facilita la adecuación inicial de organizaciones que
 
 | Materia | Qué regulan las NTI |
 | --- | --- |
-| Estándares y datos | Formatos y protocolos comunes, modelos de datos e intermediación entre organismos. |
-| Documentos y expedientes | Estructura, metadatos, índice, digitalización, copias auténticas y conversión. |
-| Gestión documental | Ciclo de vida, transferencia, conservación y eliminación autorizada. |
-| Firma y certificados | Creación, validación y conservación de firmas y sellos. |
-| Registros y servicios comunes | Intercambio de asientos (SICRES), conexión a la red, inventarios y reutilización. |
+| <mark>Estándares y datos</mark> | <mark>Formatos y protocolos comunes, modelos de datos e intermediación entre organismos.</mark> |
+| <mark>Documentos y expedientes</mark> | <mark>Estructura, metadatos, índice, digitalización, copias auténticas y conversión.</mark> |
+| <mark>Gestión documental</mark> | <mark>Ciclo de vida, transferencia, conservación y eliminación autorizada.</mark> |
+| <mark>Firma y certificados</mark> | <mark>Creación, validación y conservación de firmas y sellos.</mark> |
+| <mark>Registros y servicios comunes</mark> | <mark>Intercambio de asientos (SICRES), conexión a la red, inventarios y reutilización.</mark> |
 
 La disposición adicional primera prevé además NTI sobre bases de datos, direccionamiento y registros de apoderamientos o de funcionarios habilitados. La aprobación de cada NTI se identifica por su resolución de publicación.
 
@@ -371,7 +371,7 @@ La disposición adicional primera prevé además NTI sobre bases de datos, direc
 | NTI | Regla |
 | --- | --- |
 | <mark>Documento electrónico</mark> | <mark>Intercambia contenido, firma cuando proceda y metadatos.</mark> |
-| <mark>Expediente electrónico</mark> | <mark>Documentos, índice, firma del índice y metadatos. El índice contiene su fecha de generación y, por documento, identificador, huella y función de resumen. La fecha de incorporación y el orden del documento son opcionales.</mark> |
+| <mark>Expediente electrónico</mark> | <mark>Documentos, índice, firma del índice y metadatos</mark>. El índice contiene su <mark>fecha de generación</mark> y, por documento, <mark>identificador, huella y función de resumen</mark>. La <mark>fecha de incorporación y el orden del documento son opcionales</mark>. |
 | <mark>Digitalización</mark> | <mark>Imagen del original de al menos **200 píxeles por pulgada**, con metadatos y firma cuando proceda.</mark> |
 
 <mark>El <u>índice electrónico autenticado</u> vincula los documentos al expediente y garantiza su integridad al firmarse. Si se forma automáticamente, puede autenticarse mediante sello electrónico (art. 51 RD 203/2021).</mark>

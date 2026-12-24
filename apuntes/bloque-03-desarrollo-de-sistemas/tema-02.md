@@ -14,11 +14,11 @@ Por ejemplo, para calcular el importe final de una compra se necesita conocer el
 
 | Concepto | Función |
 | --- | --- |
-| Entrada | Datos necesarios para resolver el problema. |
-| Proceso | Operaciones y decisiones que transforman los datos. |
-| Salida | Resultados obtenidos. |
-| Precondición | Condición que debe cumplirse antes de ejecutar el algoritmo. |
-| Postcondición | Condición que debe cumplir el resultado al finalizar correctamente. |
+| <mark>Entrada</mark> | <mark>Datos necesarios para resolver el problema.</mark> |
+| <mark>Proceso</mark> | <mark>Operaciones y decisiones que transforman los datos.</mark> |
+| <mark>Salida</mark> | <mark>Resultados obtenidos.</mark> |
+| <mark>Precondición</mark> | <mark>Condición que debe cumplirse antes de ejecutar el algoritmo.</mark> |
+| <mark>Postcondición</mark> | <mark>Condición que debe cumplir el resultado al finalizar correctamente.</mark> |
 
 La corrección exige que el algoritmo produzca el resultado previsto para todas las entradas que satisfacen sus precondiciones y que termine cuando corresponde. Una aplicación interactiva o un servicio puede permanecer activo indefinidamente mientras ejecuta operaciones individuales que sí terminan.
 
@@ -28,9 +28,9 @@ La corrección exige que el algoritmo produzca el resultado previsto para todas 
 
 | Clasificación | Características |
 | --- | --- |
-| Lenguaje máquina | Instrucciones binarias de una arquitectura de procesador. |
-| Ensamblador | Representación simbólica de instrucciones máquina; requiere ensamblado. |
-| Alto nivel | Abstrae detalles de la máquina y facilita expresar operaciones y estructuras de datos. |
+| <mark>Lenguaje máquina</mark> | <mark>Instrucciones binarias de una arquitectura de procesador.</mark> |
+| <mark>Ensamblador</mark> | <mark>Representación simbólica de instrucciones máquina; requiere ensamblado.</mark> |
+| <mark>Alto nivel</mark> | <mark>Abstrae detalles de la máquina y facilita expresar operaciones y estructuras de datos.</mark> |
 
 Los lenguajes también pueden clasificarse por su paradigma de programación. Un paradigma es una forma de organizar y expresar la solución de un problema.
 
@@ -50,19 +50,19 @@ Las clasificaciones se solapan. Un mismo lenguaje puede admitir varios paradigma
 
 | Lenguaje | Característica principal |
 | --- | --- |
-| Fortran | Cálculo científico y numérico. |
+| <mark>Fortran</mark> | <mark>Cálculo científico y numérico.</mark> |
 | <mark>COBOL</mark> | <mark>Procesamiento de datos empresariales.</mark> |
-| C | Programación procedimental y acceso a bajo nivel. |
-| C++ | Multiparadigma; POO y programación genérica mediante `template`. |
+| <mark>C</mark> | <mark>Programación procedimental y acceso a bajo nivel.</mark> |
+| <mark>C++</mark> | <mark>Multiparadigma; POO y programación genérica mediante `template`.</mark> |
 | <mark>Simula</mark> | <mark>Pionero de las clases y objetos en simulación.</mark> |
-| Smalltalk, Eiffel, Ada 95 | Orientación a objetos. |
-| Java, C# | Multiparadigma; tipado estático y ejecución en entornos gestionados. |
-| Python | Multiparadigma, tipado dinámico y bloques mediante sangría. |
+| <mark>Smalltalk, Eiffel, Ada 95</mark> | <mark>Orientación a objetos.</mark> |
+| <mark>Java, C#</mark> | <mark>Multiparadigma; tipado estático y ejecución en entornos gestionados.</mark> |
+| <mark>Python</mark> | <mark>Multiparadigma, tipado dinámico y bloques mediante sangría.</mark> |
 | <mark>Haskell</mark> | <mark>Funcional puro; evaluación perezosa.</mark> |
 | <mark>Prolog</mark> | <mark>Lógico: hechos, reglas y consultas.</mark> |
 | <mark>Vala</mark> | <mark>Sistema de objetos basado en GObject.</mark> |
-| Scratch | Programación visual mediante bloques. |
-| Visual Basic 6.0 | Clases y encapsulación, sin herencia de implementación como VB.NET. |
+| <mark>Scratch</mark> | <mark>Programación visual mediante bloques.</mark> |
+| <mark>Visual Basic 6.0</mark> | <mark>Clases y encapsulación, sin herencia de implementación como VB.NET.</mark> |
 
 ### 1.3. Traducción y ejecución
 
@@ -79,16 +79,16 @@ Las clasificaciones se solapan. Un mismo lenguaje puede admitir varios paradigma
 
 ### 1.4. Representación de algoritmos
 
-<mark>El <u>pseudocódigo</u> describe algoritmos con construcciones estructuradas independientes de un lenguaje ejecutable. Un diagrama de flujo expresa gráficamente el orden de ejecución y las decisiones. A diferencia de un diagrama de flujo de datos (DFD), el diagrama de flujo de un algoritmo indica qué instrucción se realiza a continuación.</mark>
+El <mark><u>pseudocódigo</u> describe algoritmos</mark> con construcciones estructuradas <mark>independientes de un lenguaje ejecutable</mark>. Un <mark>diagrama de flujo expresa gráficamente el orden de ejecución y las decisiones</mark>. A diferencia de un diagrama de flujo de datos (DFD), el <mark>diagrama de flujo de un algoritmo indica qué instrucción se realiza a continuación</mark>.
 
 | Símbolo del diagrama | Significado |
 | --- | --- |
-| Óvalo o terminal redondeado | Inicio o fin. |
-| Rectángulo | Proceso, asignación o cálculo. |
-| Rombo | Decisión con salidas rotuladas. |
-| Paralelogramo | Entrada o salida. |
-| Rectángulo de doble borde lateral | Subproceso o llamada a una operación definida. |
-| Flecha | Dirección del flujo de ejecución. |
+| <mark>Óvalo o terminal redondeado</mark> | <mark>Inicio o fin.</mark> |
+| <mark>Rectángulo</mark> | <mark>Proceso, asignación o cálculo.</mark> |
+| <mark>Rombo</mark> | <mark>Decisión con salidas rotuladas.</mark> |
+| <mark>Paralelogramo</mark> | <mark>Entrada o salida.</mark> |
+| <mark>Rectángulo de doble borde lateral</mark> | <mark>Subproceso o llamada a una operación definida.</mark> |
+| <mark>Flecha</mark> | <mark>Dirección del flujo de ejecución.</mark> |
 
 **Algoritmo de cálculo de un importe**
 
@@ -141,14 +141,14 @@ Notación de pseudocódigo:
 
 | Elemento | Convención |
 | --- | --- |
-| Asignación | `x ← expresión`. |
+| <mark>Asignación</mark> | <mark>`x ← expresión`.</mark> |
 | <mark>Igualdad y desigualdad</mark> | <mark>`=`, `≠`.</mark> |
-| Comparaciones | `<`, `≤`, `>`, `≥`. |
-| Operadores lógicos | `NO`, `Y`, `O`. |
-| División real, entera y resto | `/`, `DIV`, `MOD`. |
-| Límites de PARA | Ambos extremos incluidos; paso predeterminado +1. |
+| <mark>Comparaciones</mark> | <mark>`<`, `≤`, `>`, `≥`.</mark> |
+| <mark>Operadores lógicos</mark> | <mark>`NO`, `Y`, `O`.</mark> |
+| <mark>División real, entera y resto</mark> | <mark>`/`, `DIV`, `MOD`.</mark> |
+| <mark>Límites de PARA</mark> | <mark>Ambos extremos incluidos; paso predeterminado +1.</mark> |
 | <mark>Vectores</mark> | <mark>Índices desde 0 hasta longitud menos 1.</mark> |
-| Bloques | Cuatro espacios de sangría y marcador explícito de fin. |
+| <mark>Bloques</mark> | <mark>Cuatro espacios de sangría y marcador explícito de fin.</mark> |
 | <mark>Resultado de función</mark> | <mark>`DEVOLVER` finaliza la función y entrega un valor.</mark> |
 
 Las variables se inicializan antes de leerlas. DIV y MOD se aplican a enteros no negativos salvo indicación contraria. longitud y capacidad distinguen elementos utilizados y posiciones reservadas. NULO indica ausencia de referencia; REF vincula el parámetro con la variable del llamador (apartado 6.3); ERROR interrumpe el subprograma sin retorno ordinario.
@@ -159,13 +159,13 @@ La <u>complejidad temporal</u> describe cómo crece el trabajo cuando aumenta el
 
 | Crecimiento | Ejemplo |
 | --- | --- |
-| Constante, O(1) | Leer un elemento del vector por su índice. |
-| Logarítmico, O(log n) | Buscar en un vector ordenado descartando la mitad en cada paso. |
-| Lineal, O(n) | Recorrer un vector de principio a fin. |
-| O(n log n) | Dividir los datos en mitades y recorrerlos en cada nivel al mezclarlos. |
-| Cuadrático, O(n²) | Comparar todos los elementos de un vector con todos los de otro del mismo tamaño. |
+| <mark>Constante, O(1)</mark> | <mark>Leer un elemento del vector por su índice.</mark> |
+| <mark>Logarítmico, O(log n)</mark> | <mark>Buscar en un vector ordenado descartando la mitad en cada paso.</mark> |
+| <mark>Lineal, O(n)</mark> | <mark>Recorrer un vector de principio a fin.</mark> |
+| <mark>O(n log n)</mark> | <mark>Dividir los datos en mitades y recorrerlos en cada nivel al mezclarlos.</mark> |
+| <mark>Cuadrático, O(n²)</mark> | <mark>Comparar todos los elementos de un vector con todos los de otro del mismo tamaño.</mark> |
 
-<mark>Si recorres n elementos dos veces seguidas, haces dos recorridos de n pasos: el crecimiento sigue siendo lineal. Si dentro de cada uno de los n pasos haces otro recorrido de n pasos, el crecimiento es cuadrático. Se supone que cada paso básico cuesta lo mismo.</mark>
+Si recorres n elementos dos veces seguidas, haces <mark>dos recorridos de n pasos</mark>: el <mark>crecimiento sigue siendo lineal</mark>. Si <mark>dentro de cada uno de los n pasos haces otro recorrido de n pasos</mark>, el <mark>crecimiento es cuadrático</mark>. Se supone que cada paso básico cuesta lo mismo.
 
 **O** indica hasta qué orden puede crecer el coste, **Ω** indica el límite inferior y **Θ** indica que ambos coinciden. <mark>Por ejemplo, dos recorridos consecutivos de n pasos tienen coste Θ(n); dos recorridos de n pasos anidados, Θ(n²).</mark> El peor caso es la entrada que exige más trabajo para un mismo tamaño; no es sinónimo de O. El coste amortizado se obtiene repartiendo el trabajo total entre una secuencia de operaciones; por ejemplo, muchas inserciones en un vector dinámico son rápidas aunque alguna obligue a copiar todos sus datos.
 
@@ -173,16 +173,16 @@ La <u>complejidad temporal</u> describe cómo crece el trabajo cuando aumenta el
 
 ### 2.1. Variables, constantes y expresiones
 
-<mark>Una <u>variable</u> es una ubicación lógica identificada por un nombre que mantiene un valor durante la ejecución. Su tipo determina el conjunto de valores y las operaciones admitidas. Una constante es un valor o identificador cuyo valor no cambia según las reglas de su declaración.</mark>
+Una <mark><u>variable</u></mark> es una <mark>ubicación lógica identificada por un nombre</mark> que mantiene un valor durante la ejecución. Su <mark>tipo determina el conjunto de valores y las operaciones admitidas</mark>. Una <mark>constante es un valor o identificador cuyo valor no cambia</mark> según las reglas de su declaración.
 
 | Concepto | Ejemplo | Significado |
 | --- | --- | --- |
-| Identificador | `total` | Nombre de un elemento del programa. |
-| Literal | `25`, `"Madrid"` | Valor escrito directamente. |
-| Declaración | `ENTERO cantidad` | Establece un identificador y su tipo. |
+| <mark>Identificador</mark> | <mark>`total`</mark> | <mark>Nombre de un elemento del programa.</mark> |
+| <mark>Literal</mark> | <mark>`25`, `"Madrid"`</mark> | <mark>Valor escrito directamente.</mark> |
+| <mark>Declaración</mark> | <mark>`ENTERO cantidad`</mark> | <mark>Establece un identificador y su tipo.</mark> |
 | <mark>Inicialización</mark> | <mark>`cantidad ← 0`</mark> | <mark>Proporciona su primer valor.</mark> |
-| Asignación | `cantidad ← cantidad + 1` | Evalúa la expresión y sustituye el valor anterior. |
-| Constante | `CONSTANTE MAXIMO ← 100` | Valor que no se reasigna. |
+| <mark>Asignación</mark> | <mark>`cantidad ← cantidad + 1`</mark> | <mark>Evalúa la expresión y sustituye el valor anterior.</mark> |
+| <mark>Constante</mark> | <mark>`CONSTANTE MAXIMO ← 100`</mark> | <mark>Valor que no se reasigna.</mark> |
 
 La expresión cantidad + 1 utiliza el valor actual de cantidad y produce otro valor; la asignación almacena ese resultado. No se trata de una ecuación matemática: si cantidad era 4, después de la instrucción vale 5.
 
@@ -190,15 +190,15 @@ La expresión cantidad + 1 utiliza el valor actual de cantidad y produce otro va
 
 | Tipo | Valores y operaciones | Ejemplo |
 | --- | --- | --- |
-| Entero | Números sin parte fraccionaria. | 12, −3. |
-| Real o coma flotante | Aproximaciones de números reales. | 3,5. |
+| <mark>Entero</mark> | <mark>Números sin parte fraccionaria.</mark> | <mark>12, −3.</mark> |
+| <mark>Real o coma flotante</mark> | <mark>Aproximaciones de números reales.</mark> | <mark>3,5.</mark> |
 | <mark>Decimal de precisión fija</mark> | <mark>Representación decimal con precisión y escala definidas.</mark> | <mark>Importes monetarios.</mark> |
-| Booleano o lógico | Verdadero y falso. | Resultado de una comparación. |
-| Carácter | Unidad textual según el lenguaje y la codificación. | A. |
-| Cadena | Secuencia de elementos textuales. | Madrid. |
-| Enumerado | Conjunto finito de valores identificados por nombres. | Pendiente, resuelto, archivado. |
-| Vector | Colección indexada de elementos del mismo tipo. | Diez calificaciones. |
-| Registro | Agrupación de campos con nombre, posiblemente de tipos diferentes. | Expediente con código, fecha y estado. |
+| <mark>Booleano o lógico</mark> | <mark>Verdadero y falso.</mark> | <mark>Resultado de una comparación.</mark> |
+| <mark>Carácter</mark> | <mark>Unidad textual según el lenguaje y la codificación.</mark> | <mark>A.</mark> |
+| <mark>Cadena</mark> | <mark>Secuencia de elementos textuales.</mark> | <mark>Madrid.</mark> |
+| <mark>Enumerado</mark> | <mark>Conjunto finito de valores identificados por nombres.</mark> | <mark>Pendiente, resuelto, archivado.</mark> |
+| <mark>Vector</mark> | <mark>Colección indexada de elementos del mismo tipo.</mark> | <mark>Diez calificaciones.</mark> |
+| <mark>Registro</mark> | <mark>Agrupación de campos con nombre, posiblemente de tipos diferentes.</mark> | <mark>Expediente con código, fecha y estado.</mark> |
 
 <mark>Los tamaños de tipos como entero o carácter dependen del lenguaje y la arquitectura. Un booleano representa dos valores lógicos, pero su ocupación física no tiene por qué ser un único bit.</mark>
 
@@ -206,7 +206,7 @@ La expresión cantidad + 1 utiliza el valor actual de cantidad y produce otro va
 | --- | --- |
 | <mark>Java SE 17</mark> | <mark>byte (8), short (16), int (32), long (64 bits), todos con signo; char (16 bits sin signo, unidad UTF-16); boolean; float (32), double (64).</mark> |
 | <mark>Java</mark> | <mark>Integer es la clase envoltorio de int; String es un tipo de referencia; final impide reasignar una variable inicializada, no hace inmutable el objeto referenciado.</mark> |
-| C11 | `_Bool` es el tipo lógico; `enum` declara enumeraciones; `typedef` crea un alias de tipo. `<stdint.h>` proporciona tipos de ancho exacto cuando están disponibles, como `int32_t` con signo y `uint32_t` sin signo. |
+| <mark>C11</mark> | <mark>`_Bool` es el tipo lógico; `enum` declara enumeraciones; `typedef` crea un alias de tipo. `<stdint.h>` proporciona tipos de ancho exacto cuando están disponibles, como `int32_t` con signo y `uint32_t` sin signo.</mark> |
 | <mark>C#</mark> | <mark>long = System.Int64; decimal = System.Decimal (aritmética decimal de precisión finita).</mark> |
 | <mark>Python</mark> | <mark>int de precisión arbitraria limitada por memoria; float, bool, str, bytes (inmutable), bytearray (mutable), tuple (inmutable), list, dict, set, frozenset (conjunto inmutable).</mark> |
 
@@ -243,13 +243,13 @@ Conversión de texto a número: Java `Integer.parseInt("42")` devuelve int y lan
 | Operación | Pseudocódigo | Ejemplo |
 | --- | --- | --- |
 | <mark>Suma</mark> | <mark>`+`</mark> | <mark>7 + 3 = 10</mark> |
-| Resta | `-` | 7 − 3 = 4 |
-| Multiplicación | `*` | 7 * 3 = 21 |
-| División real | `/` | 7 / 2 = 3,5 |
-| División entera | `DIV` | 7 DIV 2 = 3 |
-| Resto | `MOD` | 7 MOD 2 = 1 |
-| Negación aritmética | `-x` | −(−3) = 3 |
-| Asignación | `←` | x ← x + 1 |
+| <mark>Resta</mark> | <mark>`-`</mark> | <mark>7 − 3 = 4</mark> |
+| <mark>Multiplicación</mark> | <mark>`*`</mark> | <mark>7 * 3 = 21</mark> |
+| <mark>División real</mark> | <mark>`/`</mark> | <mark>7 / 2 = 3,5</mark> |
+| <mark>División entera</mark> | <mark>`DIV`</mark> | <mark>7 DIV 2 = 3</mark> |
+| <mark>Resto</mark> | <mark>`MOD`</mark> | <mark>7 MOD 2 = 1</mark> |
+| <mark>Negación aritmética</mark> | <mark>`-x`</mark> | <mark>−(−3) = 3</mark> |
+| <mark>Asignación</mark> | <mark>`←`</mark> | <mark>x ← x + 1</mark> |
 
 <mark>Con enteros no negativos, `7 DIV 2` da 3: caben tres grupos de dos. `7 MOD 2` da 1: es lo que sobra y siempre es menor que el divisor. No se puede dividir entre cero. Con negativos, el cociente y el resto dependen del lenguaje.</mark>
 
@@ -276,19 +276,19 @@ Entrada: 3.725 segundos no negativos. El resultado es 1 hora, 2 minutos y 5 segu
 
 | Relacional | Significado |
 | --- | --- |
-| `=` | Igualdad. |
-| `≠` | Desigualdad. |
-| `<`, `>` | Menor y mayor estrictos. |
-| `≤`, `≥` | Menor o igual y mayor o igual. |
+| <mark>`=`</mark> | <mark>Igualdad.</mark> |
+| <mark>`≠`</mark> | <mark>Desigualdad.</mark> |
+| <mark>`<`, `>`</mark> | <mark>Menor y mayor estrictos.</mark> |
+| <mark>`≤`, `≥`</mark> | <mark>Menor o igual y mayor o igual.</mark> |
 
 <mark>Los operadores relacionales producen resultados booleanos. Los operadores lógicos combinan o modifican valores booleanos.</mark>
 
 | P | Q | P Y Q | P O Q | P XOR Q |
 | --- | --- | --- | --- | --- |
-| F | F | F | F | F |
-| F | V | F | V | V |
-| V | F | F | V | V |
-| V | V | V | V | F |
+| <mark>F</mark> | <mark>F</mark> | <mark>F</mark> | <mark>F</mark> | <mark>F</mark> |
+| <mark>F</mark> | <mark>V</mark> | <mark>F</mark> | <mark>V</mark> | <mark>V</mark> |
+| <mark>V</mark> | <mark>F</mark> | <mark>F</mark> | <mark>V</mark> | <mark>V</mark> |
+| <mark>V</mark> | <mark>V</mark> | <mark>V</mark> | <mark>V</mark> | <mark>F</mark> |
 
 F significa falso y V, verdadero. NO invierte el valor lógico. La disyunción O es inclusiva; XOR es verdadera cuando los operandos tienen valores distintos. Un ejemplo de condición compuesta es edad ≥ 18 Y tiene_permiso.
 
@@ -305,15 +305,15 @@ Si se desea comprobar que un número está fuera del intervalo cerrado de 1 a 10
 
 | Prioridad | Operaciones |
 | --- | --- |
-| 1 | Paréntesis, acceso a elementos y llamadas. |
-| 2 | Negación aritmética. |
-| 3 | Multiplicación, división, DIV y MOD. |
-| 4 | Suma y resta. |
-| 5 | Comparaciones. |
-| 6 | NO lógico. |
-| 7 | Y. |
-| 8 | XOR. |
-| 9 | O. |
+| <mark>1</mark> | <mark>Paréntesis, acceso a elementos y llamadas.</mark> |
+| <mark>2</mark> | <mark>Negación aritmética.</mark> |
+| <mark>3</mark> | <mark>Multiplicación, división, DIV y MOD.</mark> |
+| <mark>4</mark> | <mark>Suma y resta.</mark> |
+| <mark>5</mark> | <mark>Comparaciones.</mark> |
+| <mark>6</mark> | <mark>NO lógico.</mark> |
+| <mark>7</mark> | <mark>Y.</mark> |
+| <mark>8</mark> | <mark>XOR.</mark> |
+| <mark>9</mark> | <mark>O.</mark> |
 
 La asignación se expresa como instrucción independiente. Las operaciones aritméticas binarias de igual prioridad se agrupan de izquierda a derecha en este pseudocódigo. Las comparaciones se escriben explícitamente y no se encadenan.
 
@@ -337,12 +337,12 @@ Los operadores a nivel de bit actúan sobre la representación binaria de entero
 
 | Operación (4 bits) | Operandos | Resultado |
 | --- | --- | --- |
-| AND bit a bit | `1010`, `1100` | `1000` |
-| OR bit a bit | `1010`, `1100` | `1110` |
-| XOR bit a bit | `1010`, `1100` | `0110` |
-| NOT bit a bit | `1010` | `0101` |
-| Desplazamiento lógico a izquierda 1 | `0011` | `0110` |
-| Desplazamiento lógico a derecha 1 | `1010` | `0101` |
+| <mark>AND bit a bit</mark> | <mark>`1010`, `1100`</mark> | <mark>`1000`</mark> |
+| <mark>OR bit a bit</mark> | <mark>`1010`, `1100`</mark> | <mark>`1110`</mark> |
+| <mark>XOR bit a bit</mark> | <mark>`1010`, `1100`</mark> | <mark>`0110`</mark> |
+| <mark>NOT bit a bit</mark> | <mark>`1010`</mark> | <mark>`0101`</mark> |
+| <mark>Desplazamiento lógico a izquierda 1</mark> | <mark>`0011`</mark> | <mark>`0110`</mark> |
+| <mark>Desplazamiento lógico a derecha 1</mark> | <mark>`1010`</mark> | <mark>`0101`</mark> |
 
 En Java, `6 ^ 3` devuelve 5: `110` XOR `011` = `101`. El operador `^` no representa una potencia; `Math.pow(6, 3)` calcula 216,0 como valor de tipo double.
 
@@ -546,10 +546,10 @@ Dos instrucciones SI independientes pueden ejecutar ambas ramas si las dos condi
 
 | Componente | Función |
 | --- | --- |
-| Inicialización | Establece valores antes de la primera comprobación. |
-| Condición | Decide si debe continuarse o finalizarse. |
-| Cuerpo | Operaciones que se repiten. |
-| Actualización | Modifica el estado para avanzar hacia la terminación. |
+| <mark>Inicialización</mark> | <mark>Establece valores antes de la primera comprobación.</mark> |
+| <mark>Condición</mark> | <mark>Decide si debe continuarse o finalizarse.</mark> |
+| <mark>Cuerpo</mark> | <mark>Operaciones que se repiten.</mark> |
+| <mark>Actualización</mark> | <mark>Modifica el estado para avanzar hacia la terminación.</mark> |
 | <mark>Invariante</mark> | <mark>Propiedad que se mantiene al inicio de cada iteración.</mark> |
 
 Un contador suele aumentar o disminuir en una cantidad conocida. Un acumulador agrega resultados sucesivos, como una suma o un producto. Una variable de control puede ser un contador, un indicador booleano o un dato leído.
@@ -714,10 +714,10 @@ Para un paso positivo p y a ≤ b, el número de iteraciones es ⌊(b − a) / p
 
 | Estructura | Evaluación | Mínimo de iteraciones | Uso típico |
 | --- | --- | --- | --- |
-| MIENTRAS | Antes del cuerpo. | 0 | Repetición con duración dependiente de una condición. |
+| <mark>MIENTRAS</mark> | <mark>Antes del cuerpo.</mark> | <mark>0</mark> | <mark>Repetición con duración dependiente de una condición.</mark> |
 | <mark>REPETIR HASTA</mark> | <mark>Después del cuerpo.</mark> | <mark>1</mark> | <mark>Lectura o validación que debe efectuarse al menos una vez.</mark> |
-| PARA | Control del rango. | 0 | Recorrer índices o un intervalo conocido. |
-| PARA CADA | Recorrido de elementos de una colección. | 0 | Procesar elementos sin manejar explícitamente los índices. |
+| <mark>PARA</mark> | <mark>Control del rango.</mark> | <mark>0</mark> | <mark>Recorrer índices o un intervalo conocido.</mark> |
+| <mark>PARA CADA</mark> | <mark>Recorrido de elementos de una colección.</mark> | <mark>0</mark> | <mark>Procesar elementos sin manejar explícitamente los índices.</mark> |
 
 <mark>Un bucle PARA de paso positivo puede expresarse como un MIENTRAS con inicialización previa, condición y actualización. En la siguiente equivalencia n es un entero no negativo cuyo valor permanece constante.</mark>
 
@@ -764,9 +764,9 @@ FIN SI
 | Dato leído | ¿Se procesa? | suma | cantidad |
 | --- | --- | --- | --- |
 | 8 | Sí | 8 | 1 |
-| <mark>12</mark> | <mark>No, fuera de rango</mark> | <mark>8</mark> | <mark>1</mark> |
+| 12 | No, fuera de rango | 8 | 1 |
 | 6 | Sí | 14 | 2 |
-| <mark>−1</mark> | <mark>No, centinela</mark> | <mark>14</mark> | <mark>2</mark> |
+| −1 | No, centinela | 14 | 2 |
 
 Resultado: 7. La lectura se efectúa antes de la primera comprobación y al final de cada iteración. Si el primer dato es el centinela, el contador permanece a cero y no se realiza una división inválida.
 
@@ -848,12 +848,12 @@ FIN PARA
 
 | Error | Consecuencia | Corrección |
 | --- | --- | --- |
-| Omitir la actualización | La condición puede mantenerse verdadera indefinidamente. | Actualizar el estado en todas las ramas necesarias. |
-| Usar ≤ en lugar de < al recorrer índices | Acceso al índice longitud, que está fuera del vector. | Recorrer de 0 a longitud − 1. |
-| Inicializar mal un acumulador | Resultado incorrecto. | Usar el valor neutro adecuado. |
-| Reiniciar el acumulador dentro del bucle | Se pierde el resultado de iteraciones anteriores. | Inicializar antes del bucle. |
-| No volver a leer el centinela | Se repite el mismo dato. | Actualizar la entrada. |
-| Actualizar el contador equivocado en bucles anidados | Recorrido incorrecto o no terminación. | Mantener variables de control independientes. |
+| <mark>Omitir la actualización</mark> | <mark>La condición puede mantenerse verdadera indefinidamente.</mark> | <mark>Actualizar el estado en todas las ramas necesarias.</mark> |
+| <mark>Usar ≤ en lugar de < al recorrer índices</mark> | <mark>Acceso al índice longitud, que está fuera del vector.</mark> | <mark>Recorrer de 0 a longitud − 1.</mark> |
+| <mark>Inicializar mal un acumulador</mark> | <mark>Resultado incorrecto.</mark> | <mark>Usar el valor neutro adecuado.</mark> |
+| <mark>Reiniciar el acumulador dentro del bucle</mark> | <mark>Se pierde el resultado de iteraciones anteriores.</mark> | <mark>Inicializar antes del bucle.</mark> |
+| <mark>No volver a leer el centinela</mark> | <mark>Se repite el mismo dato.</mark> | <mark>Actualizar la entrada.</mark> |
+| <mark>Actualizar el contador equivocado en bucles anidados</mark> | <mark>Recorrido incorrecto o no terminación.</mark> | <mark>Mantener variables de control independientes.</mark> |
 
 **Ejemplo incorrecto**
 
@@ -876,11 +876,11 @@ En el modelo de pseudocódigo utilizado, un procedimiento realiza una acción y 
 
 | Elemento | Descripción |
 | --- | --- |
-| Declaración o definición | Especifica nombre, parámetros y comportamiento. |
-| Llamada | Transfiere el control al subprograma. |
-| Parámetro formal | Nombre utilizado en la definición. |
-| Argumento o parámetro real | Valor, variable o expresión suministrada en la llamada. |
-| Retorno | Resultado o vuelta del control al punto de llamada. |
+| <mark>Declaración o definición</mark> | <mark>Especifica nombre, parámetros y comportamiento.</mark> |
+| <mark>Llamada</mark> | <mark>Transfiere el control al subprograma.</mark> |
+| <mark>Parámetro formal</mark> | <mark>Nombre utilizado en la definición.</mark> |
+| <mark>Argumento o parámetro real</mark> | <mark>Valor, variable o expresión suministrada en la llamada.</mark> |
+| <mark>Retorno</mark> | <mark>Resultado o vuelta del control al punto de llamada.</mark> |
 
 ### 6.2. Procedimientos y funciones
 
@@ -914,10 +914,10 @@ En Python 3.12, `asyncio.wait_for(operacion, timeout)` solicita cancelar la oper
 
 | Mecanismo | Efecto |
 | --- | --- |
-| Por valor | El parámetro recibe una copia del valor del argumento. Reasignarlo no reasigna la variable del llamador. |
-| Por referencia | El parámetro permite acceder a la ubicación del argumento; modificarlo puede modificar la variable original. |
-| Por resultado | El valor final se transmite al argumento de salida. |
-| Por valor-resultado | Se copia la entrada al comenzar y el resultado al finalizar. |
+| <mark>Por valor</mark> | <mark>El parámetro recibe una copia del valor del argumento. Reasignarlo no reasigna la variable del llamador.</mark> |
+| <mark>Por referencia</mark> | <mark>El parámetro permite acceder a la ubicación del argumento; modificarlo puede modificar la variable original.</mark> |
+| <mark>Por resultado</mark> | <mark>El valor final se transmite al argumento de salida.</mark> |
+| <mark>Por valor-resultado</mark> | <mark>Se copia la entrada al comenzar y el resultado al finalizar.</mark> |
 
 VALOR es el mecanismo predeterminado del pseudocódigo; REF vincula el parámetro con la variable original.
 
@@ -1019,9 +1019,9 @@ Sintaxis de subprogramas: `return` finaliza una función en C, C++, Java, C# o P
 | Elemento | Función |
 | --- | --- |
 | <mark>Caso base</mark> | <mark>Finaliza una rama de llamadas.</mark> |
-| Reducción | Transforma el problema en otro más pequeño según una medida. |
-| Llamada recursiva | Resuelve el subproblema. |
-| Combinación | Obtiene el resultado del problema original a partir del resultado parcial. |
+| <mark>Reducción</mark> | <mark>Transforma el problema en otro más pequeño según una medida.</mark> |
+| <mark>Llamada recursiva</mark> | <mark>Resuelve el subproblema.</mark> |
+| <mark>Combinación</mark> | <mark>Obtiene el resultado del problema original a partir del resultado parcial.</mark> |
 
 La recursividad directa aparece cuando una función se llama a sí misma. En la indirecta, una función llama a otra que puede volver a llamar a la primera. La terminación requiere una medida de progreso válida en todos los caminos.
 
@@ -1084,11 +1084,11 @@ factorial(4) llama sucesivamente a factorial(3), factorial(2), factorial(1) y fa
 
 | Marco que retorna | Operación | Resultado |
 | --- | --- | --- |
-| <mark>factorial(0)</mark> | <mark>Caso base</mark> | <mark>1</mark> |
-| <mark>factorial(1)</mark> | <mark>1 × 1</mark> | <mark>1</mark> |
-| <mark>factorial(2)</mark> | <mark>2 × 1</mark> | <mark>2</mark> |
-| <mark>factorial(3)</mark> | <mark>3 × 2</mark> | <mark>6</mark> |
-| <mark>factorial(4)</mark> | <mark>4 × 6</mark> | <mark>24</mark> |
+| factorial(0) | Caso base | 1 |
+| factorial(1) | 1 × 1 | 1 |
+| factorial(2) | 2 × 1 | 2 |
+| factorial(3) | 3 × 2 | 6 |
+| factorial(4) | 4 × 6 | 24 |
 
 Las llamadas anteriores permanecen pendientes hasta recibir el resultado de la siguiente. En la llamada más profunda existen cinco marcos activos de factorial, sin contar el llamador externo. El resultado se calcula al volver de cada llamada.
 
@@ -1110,11 +1110,11 @@ FIN FUNCIÓN
 
 | Propiedad | Recursivo | Iterativo |
 | --- | --- | --- |
-| Control | Llamadas sucesivas. | Bucle. |
-| Caso n = 0 | Retorna 1 directamente. | Cero iteraciones, producto = 1. |
-| Multiplicaciones | n. | n. |
-| Tiempo, con operaciones de coste constante | O(n). | O(n). |
-| Espacio auxiliar | O(n) por los marcos. | O(1). |
+| <mark>Control</mark> | <mark>Llamadas sucesivas.</mark> | <mark>Bucle.</mark> |
+| <mark>Caso n = 0</mark> | <mark>Retorna 1 directamente.</mark> | <mark>Cero iteraciones, producto = 1.</mark> |
+| <mark>Multiplicaciones</mark> | <mark>n.</mark> | <mark>n.</mark> |
+| <mark>Tiempo, con operaciones de coste constante</mark> | <mark>O(n).</mark> | <mark>O(n).</mark> |
+| <mark>Espacio auxiliar</mark> | <mark>O(n) por los marcos.</mark> | <mark>O(1).</mark> |
 
 <mark>La recursividad puede ser más natural para árboles o problemas de división y conquista. No garantiza mayor eficiencia. Una recursión muy profunda puede agotar la pila. La recursión de cola sitúa la llamada como última operación; algunas implementaciones pueden optimizarla, pero esa optimización no es universal.</mark>
 
@@ -1192,7 +1192,7 @@ FIN FUNCIÓN
 
 | i | anterior | actual |
 | --- | --- | --- |
-| <mark>Inicial</mark> | <mark>0</mark> | <mark>1</mark> |
+| Inicial | 0 | 1 |
 | 2 | 1 | 1 |
 | 3 | 1 | 2 |
 | 4 | 2 | 3 |
@@ -1240,10 +1240,10 @@ En un array contiguo de elementos de tamaño fijo s, con base de dirección B e 
 | Lenguaje | Vectores y acceso |
 | --- | --- |
 | <mark>C</mark> | <mark>Array de longitud determinada; desreferenciar fuera de sus límites produce comportamiento indefinido.</mark> |
-| C++17 | `std::array` (`<array>`): tamaño fijo conocido en compilación; `std::vector` (`<vector>`): tamaño dinámico; `at()` comprueba límites y lanza `std::out_of_range`. |
+| <mark>C++17</mark> | <mark>`std::array` (`<array>`): tamaño fijo conocido en compilación; `std::vector` (`<vector>`): tamaño dinámico; `at()` comprueba límites y lanza `std::out_of_range`.</mark> |
 | <mark>Java</mark> | <mark>Arrays de longitud fija; length indica longitud. Índice negativo o ≥ length: ArrayIndexOutOfBoundsException.</mark> |
 | <mark>C#</mark> | <mark>Array.Length; índice fuera de límites: IndexOutOfRangeException.</mark> |
-| <mark>Python</mark> | <mark>`list`: secuencia mutable. `append` añade un elemento y `extend` añade los elementos del iterable. `enumerate` produce pares de índice y elemento. `zip` combina posiciones y, por defecto, se detiene al agotar el iterable más corto.</mark> |
+| <mark>Python</mark> | <mark>`list`: secuencia mutable</mark>. <mark>`append` añade un elemento</mark> y <mark>`extend` añade los elementos del iterable</mark>. <mark>`enumerate` produce pares de índice y elemento</mark>. <mark>`zip` combina posiciones y, por defecto, se detiene al agotar el iterable más corto</mark>. |
 
 En Python, `b = a[:]` crea una copia superficial de la lista `a`. Reemplazar un elemento en una lista conserva la posición correspondiente de la otra.
 
@@ -1277,7 +1277,7 @@ Precondición: longitud(v) > 0. Inicializar mayor a v[0] funciona también cuand
 
 | i | Valor examinado | mayor después |
 | --- | --- | --- |
-| <mark>Inicial, 0</mark> | <mark>8</mark> | <mark>8</mark> |
+| Inicial, 0 | 8 | 8 |
 | 1 | 3 | 8 |
 | 2 | 11 | 11 |
 | 3 | 3 | 11 |
@@ -1291,7 +1291,7 @@ El resultado es 11. Para un vector de longitud n ≥ 1 se realizan n − 1 compa
 
 | Estado | Posición 0 | 1 | 2 | 3 | 4 | Longitud lógica |
 | --- | --- | --- | --- | --- | --- | --- |
-| <mark>Inicial</mark> | <mark>4</mark> | <mark>7</mark> | <mark>9</mark> | <mark>—</mark> | <mark>—</mark> | <mark>3</mark> |
+| Inicial | 4 | 7 | 9 | — | — | 3 |
 | Insertar 6 en 1 | 4 | 6 | 7 | 9 | — | 4 |
 | Eliminar posición 2 | 4 | 6 | 9 | — | — | 3 |
 
@@ -1435,9 +1435,9 @@ El cálculo del índice medio evita sumar directamente dos índices grandes. Si 
 
 | Búsqueda | Cuándo se aplica | Tiempo en el peor caso |
 | --- | --- | --- |
-| Secuencial | Se recorren elementos sin exigir orden. | O(n). |
-| Binaria iterativa | Los datos están ordenados y se accede por índice. | O(log n). |
-| Interpolación iterativa | Las claves son numéricas y están ordenadas. Estima la posición a partir del valor buscado y de los extremos del intervalo, en vez de elegir siempre el centro. | O(n). |
+| <mark>Secuencial</mark> | <mark>Se recorren elementos sin exigir orden.</mark> | <mark>O(n).</mark> |
+| <mark>Binaria iterativa</mark> | <mark>Los datos están ordenados y se accede por índice.</mark> | <mark>O(log n).</mark> |
+| <mark>Interpolación iterativa</mark> | <mark>Las claves son numéricas y están ordenadas. Estima la posición a partir del valor buscado y de los extremos del intervalo, en vez de elegir siempre el centro.</mark> | <mark>O(n).</mark> |
 
 <mark>Con una única búsqueda en datos desordenados puede ser mejor recorrerlos que ordenarlos primero. Si las búsquedas se repiten, preparar una estructura que facilite el acceso puede compensar su coste inicial.</mark>
 
@@ -1466,7 +1466,7 @@ Vector inicial: [5, 2, 4, 1].
 
 | Momento | Vector |
 | --- | --- |
-| <mark>Inicial</mark> | <mark>[5, 2, 4, 1]</mark> |
+| Inicial | [5, 2, 4, 1] |
 | Pasada 0, comparación 0 | [2, 5, 4, 1] |
 | Pasada 0, comparación 1 | [2, 4, 5, 1] |
 | Pasada 0, comparación 2 | [2, 4, 1, 5] |
@@ -1511,7 +1511,7 @@ FIN PROCEDIMIENTO
 
 | Estado | Selección | Inserción |
 | --- | --- | --- |
-| <mark>Inicial</mark> | <mark>[5, 2, 4, 1]</mark> | <mark>[5, 2, 4, 1]</mark> |
+| Inicial | [5, 2, 4, 1] | [5, 2, 4, 1] |
 | Primera pasada | [1, 2, 4, 5] | [2, 5, 4, 1] |
 | Segunda pasada | [1, 2, 4, 5] | [2, 4, 5, 1] |
 | Tercera pasada | [1, 2, 4, 5] | [1, 2, 4, 5] |
@@ -1542,7 +1542,7 @@ Cada nivel de mezcla procesa n elementos y la altura de división es O(log n). E
 | Lenguaje | Operaciones de búsqueda y ordenación |
 | --- | --- |
 | <mark>Java</mark> | <mark>`Arrays.sort(array)` ordena el vector. `Arrays.binarySearch(array, clave)` exige que esté ordenado según el mismo criterio.</mark> |
-| C++17 | `<algorithm>`: `std::sort` ordena sin garantizar estabilidad; `std::stable_sort` conserva el orden relativo de equivalentes. |
+| <mark>C++17</mark> | <mark>`<algorithm>`: `std::sort` ordena sin garantizar estabilidad; `std::stable_sort` conserva el orden relativo de equivalentes.</mark> |
 | <mark>Python</mark> | <mark>sorted(iterable) devuelve una lista nueva ordenada; list.sort() modifica la lista; ambas son estables.</mark> |
 
 ## 9. Registros y estructuras de datos
@@ -1613,10 +1613,10 @@ Un diccionario puede implementarse mediante una tabla hash o un árbol de búsqu
 
 | Biblioteca | Colecciones |
 | --- | --- |
-| C++17 | `std::list` (`<list>`): lista doblemente enlazada; `std::vector`: array dinámico. |
+| <mark>C++17</mark> | <mark>`std::list` (`<list>`): lista doblemente enlazada; `std::vector`: array dinámico.</mark> |
 | <mark>Java</mark> | <mark>java.util: Arrays, Collections, Scanner, ArrayList, LinkedList, HashMap.</mark> |
-| .NET | `System.Collections.Generic`: `List<T>`, `Dictionary<TKey,TValue>`, `Queue<T>`, `Stack<T>`. |
-| Python | dict: clave-valor; collections.deque: cola de doble extremo; collections.Counter: recuento de elementos. |
+| <mark>.NET</mark> | <mark>`System.Collections.Generic`: `List<T>`, `Dictionary<TKey,TValue>`, `Queue<T>`, `Stack<T>`.</mark> |
+| <mark>Python</mark> | <mark>dict: clave-valor; collections.deque: cola de doble extremo; collections.Counter: recuento de elementos.</mark> |
 
 ### 9.4. Listas secuenciales y enlazadas
 
@@ -1628,10 +1628,10 @@ Una <u>lista</u> es una colección ordenada de elementos, cuya posición puede c
 
 | Operación sobre array dinámico | Coste temporal |
 | --- | --- |
-| Acceso por índice | O(1). |
+| <mark>Acceso por índice</mark> | <mark>O(1).</mark> |
 | <mark>Buscar un valor sin orden previo</mark> | <mark>O(n), peor caso.</mark> |
-| Añadir al final | O(1) amortizado con crecimiento geométrico; O(n) si requiere copia. |
-| Insertar o eliminar en posición intermedia | O(n), peor caso por desplazamientos. |
+| <mark>Añadir al final</mark> | <mark>O(1) amortizado con crecimiento geométrico; O(n) si requiere copia.</mark> |
+| <mark>Insertar o eliminar en posición intermedia</mark> | <mark>O(n), peor caso por desplazamientos.</mark> |
 
 El crecimiento geométrico permite añadir al final en O(1) amortizado, aunque una ampliación aislada exige copiar los elementos.
 
@@ -1707,11 +1707,11 @@ Para insertar un nodo después de otro ya localizado, primero se asigna al nuevo
 
 | Operación | Coste en una lista simple |
 | --- | --- |
-| Leer el primer nodo | O(1). |
+| <mark>Leer el primer nodo</mark> | <mark>O(1).</mark> |
 | <mark>Acceder por índice o buscar valor</mark> | <mark>O(n), peor caso.</mark> |
-| Insertar o extraer en cabeza | O(1). |
-| Insertar después de un nodo conocido | O(1). |
-| Eliminar un nodo con su predecesor conocido | O(1). |
+| <mark>Insertar o extraer en cabeza</mark> | <mark>O(1).</mark> |
+| <mark>Insertar después de un nodo conocido</mark> | <mark>O(1).</mark> |
+| <mark>Eliminar un nodo con su predecesor conocido</mark> | <mark>O(1).</mark> |
 | <mark>Localizar el predecesor</mark> | <mark>O(n), peor caso.</mark> |
 
 #### 9.4.3. Listas dobles y circulares
@@ -1760,9 +1760,9 @@ El anterior de la cabeza y el siguiente de la cola son NULO. Una lista circular,
 
 | Tipo | Ventaja | Limitación |
 | --- | --- | --- |
-| Simple | Menor coste de almacenamiento por nodo. | No permite retroceder directamente. |
-| Doble | Recorrido bidireccional y eliminación con nodo conocido. | Requiere dos enlaces por nodo. |
-| Circular | Permite recorridos cíclicos. | Necesita una condición de terminación específica. |
+| <mark>Simple</mark> | <mark>Menor coste de almacenamiento por nodo.</mark> | <mark>No permite retroceder directamente.</mark> |
+| <mark>Doble</mark> | <mark>Recorrido bidireccional y eliminación con nodo conocido.</mark> | <mark>Requiere dos enlaces por nodo.</mark> |
+| <mark>Circular</mark> | <mark>Permite recorridos cíclicos.</mark> | <mark>Necesita una condición de terminación específica.</mark> |
 
 ### 9.5. Pilas: LIFO
 
@@ -1807,10 +1807,10 @@ flowchart TD
 
 | Operación | Función |
 | --- | --- |
-| PUSH | Inserta en la cima. |
-| POP | Extrae y devuelve el elemento de la cima. |
-| PEEK o TOP | Consulta la cima sin extraerla. |
-| IS_EMPTY | Comprueba si está vacía. |
+| <mark>PUSH</mark> | <mark>Inserta en la cima.</mark> |
+| <mark>POP</mark> | <mark>Extrae y devuelve el elemento de la cima.</mark> |
+| <mark>PEEK o TOP</mark> | <mark>Consulta la cima sin extraerla.</mark> |
+| <mark>IS_EMPTY</mark> | <mark>Comprueba si está vacía.</mark> |
 
 | Operación | Pila de fondo a cima | Resultado |
 | --- | --- | --- |
@@ -1889,10 +1889,10 @@ flowchart LR
 
 | Operación | Función |
 | --- | --- |
-| ENQUEUE | Añade al final. |
-| DEQUEUE | Extrae y devuelve el elemento del frente. |
-| FRONT o PEEK | Consulta el frente sin extraer. |
-| IS_EMPTY | Comprueba si está vacía. |
+| <mark>ENQUEUE</mark> | <mark>Añade al final.</mark> |
+| <mark>DEQUEUE</mark> | <mark>Extrae y devuelve el elemento del frente.</mark> |
+| <mark>FRONT o PEEK</mark> | <mark>Consulta el frente sin extraer.</mark> |
+| <mark>IS_EMPTY</mark> | <mark>Comprueba si está vacía.</mark> |
 
 | Operación | Cola del frente al final | Resultado |
 | --- | --- | --- |
@@ -2027,10 +2027,10 @@ FIN FUNCIÓN
 
 | Recorrido | Orden de visita | Resultado en el árbol anterior |
 | --- | --- | --- |
-| Preorden | Raíz, izquierda, derecha. | 8, 3, 1, 5, 12, 10, 14 |
-| Inorden | Izquierda, raíz, derecha. | 1, 3, 5, 8, 10, 12, 14 |
-| Postorden | Izquierda, derecha, raíz. | 1, 5, 3, 10, 14, 12, 8 |
-| Por niveles | Raíz y niveles de izquierda a derecha. | 8, 3, 12, 1, 5, 10, 14 |
+| <mark>Preorden</mark> | <mark>Raíz, izquierda, derecha.</mark> | <mark>8, 3, 1, 5, 12, 10, 14</mark> |
+| <mark>Inorden</mark> | <mark>Izquierda, raíz, derecha.</mark> | <mark>1, 3, 5, 8, 10, 12, 14</mark> |
+| <mark>Postorden</mark> | <mark>Izquierda, derecha, raíz.</mark> | <mark>1, 5, 3, 10, 14, 12, 8</mark> |
+| <mark>Por niveles</mark> | <mark>Raíz y niveles de izquierda a derecha.</mark> | <mark>8, 3, 12, 1, 5, 10, 14</mark> |
 
 El inorden de un ABB con claves distintas produce las claves en orden estrictamente ascendente. Los tres primeros son recorridos en profundidad (DFS, Depth-First Search), que pueden implementarse mediante recursividad o una pila. <mark>El recorrido por niveles es un recorrido en anchura (BFS, Breadth-First Search) y utiliza una cola FIFO.</mark>
 
@@ -2218,15 +2218,15 @@ Las tablas hash son apropiadas para búsquedas exactas por clave; no proporciona
 
 | Estructura | Acceso o búsqueda | Inserción | Eliminación |
 | --- | --- | --- | --- |
-| Array no ordenado | Índice O(1); valor O(n). | Intermedia O(n). | Intermedia O(n). |
-| Array dinámico | Índice O(1); valor O(n). | Final O(1) amortizado. | Final O(1), sin reducción de capacidad. |
-| Lista simple | Valor o índice O(n). | Cabeza O(1). | Cabeza O(1). |
-| Lista doble | Valor o índice O(n). | Con nodo conocido O(1). | Con nodo conocido O(1). |
-| Pila | Cima O(1). | PUSH O(1). | POP O(1). |
-| Cola circular fija | Frente O(1). | ENQUEUE O(1). | DEQUEUE O(1). |
-| ABB equilibrado | Clave O(log n). | O(log n). | O(log n). |
-| Montículo binario | Prioritario O(1). | O(log n). | Prioritario O(log n). |
-| Tabla hash | Clave O(1) esperado; O(n) peor. | O(1) esperado; O(n) peor. | O(1) esperado; O(n) peor. |
+| <mark>Array no ordenado</mark> | <mark>Índice O(1); valor O(n).</mark> | <mark>Intermedia O(n).</mark> | <mark>Intermedia O(n).</mark> |
+| <mark>Array dinámico</mark> | <mark>Índice O(1); valor O(n).</mark> | <mark>Final O(1) amortizado.</mark> | <mark>Final O(1), sin reducción de capacidad.</mark> |
+| <mark>Lista simple</mark> | <mark>Valor o índice O(n).</mark> | <mark>Cabeza O(1).</mark> | <mark>Cabeza O(1).</mark> |
+| <mark>Lista doble</mark> | <mark>Valor o índice O(n).</mark> | <mark>Con nodo conocido O(1).</mark> | <mark>Con nodo conocido O(1).</mark> |
+| <mark>Pila</mark> | <mark>Cima O(1).</mark> | <mark>PUSH O(1).</mark> | <mark>POP O(1).</mark> |
+| <mark>Cola circular fija</mark> | <mark>Frente O(1).</mark> | <mark>ENQUEUE O(1).</mark> | <mark>DEQUEUE O(1).</mark> |
+| <mark>ABB equilibrado</mark> | <mark>Clave O(log n).</mark> | <mark>O(log n).</mark> | <mark>O(log n).</mark> |
+| <mark>Montículo binario</mark> | <mark>Prioritario O(1).</mark> | <mark>O(log n).</mark> | <mark>Prioritario O(log n).</mark> |
+| <mark>Tabla hash</mark> | <mark>Clave O(1) esperado; O(n) peor.</mark> | <mark>O(1) esperado; O(n) peor.</mark> | <mark>O(1) esperado; O(n) peor.</mark> |
 
 La búsqueda de un valor arbitrario en una pila, cola o montículo no tiene necesariamente el coste de consultar su extremo o elemento prioritario. En pilas y montículos basados en arrays dinámicos deben considerarse además los costes de redimensionamiento.
 
@@ -2242,13 +2242,13 @@ El programa principal coordina las operaciones. Las funciones encapsulan cálcul
 
 | Lenguaje / cabecera | Elementos y finalidad |
 | --- | --- |
-| C11 `<stdio.h>` | printf y scanf: salida y entrada formateadas. |
-| C11 `<stdlib.h>` | malloc: reserva sin inicializar; calloc: reserva con bytes a cero; realloc: cambia el tamaño de un bloque; free: libera; strtol: conversión. |
-| C11 `<string.h>` | strlen: longitud sin terminador nulo; strcmp: comparación lexicográfica según valores de caracteres sin signo; memcpy: copia sin solapamiento; memmove: admite solapamiento. |
-| C11 `<math.h>`, `<limits.h>` | sqrt: raíz cuadrada; INT_MAX: máximo de int. |
-| C++17 `<iostream>`, `<memory>` | std::cout: salida; std::unique_ptr: propiedad exclusiva con liberación automática. |
-| Java | java.lang.Math: sqrt, pow; java.util.Scanner: lectura. |
-| C# | System.Math.Sqrt y Pow. |
+| <mark>C11 `<stdio.h>`</mark> | <mark>printf y scanf: salida y entrada formateadas.</mark> |
+| <mark>C11 `<stdlib.h>`</mark> | <mark>malloc: reserva sin inicializar; calloc: reserva con bytes a cero; realloc: cambia el tamaño de un bloque; free: libera; strtol: conversión.</mark> |
+| <mark>C11 `<string.h>`</mark> | <mark>strlen: longitud sin terminador nulo; strcmp: comparación lexicográfica según valores de caracteres sin signo; memcpy: copia sin solapamiento; memmove: admite solapamiento.</mark> |
+| <mark>C11 `<math.h>`, `<limits.h>`</mark> | <mark>sqrt: raíz cuadrada; INT_MAX: máximo de int.</mark> |
+| <mark>C++17 `<iostream>`, `<memory>`</mark> | <mark>std::cout: salida; std::unique_ptr: propiedad exclusiva con liberación automática.</mark> |
+| <mark>Java</mark> | <mark>java.lang.Math: sqrt, pow; java.util.Scanner: lectura.</mark> |
+| <mark>C#</mark> | <mark>System.Math.Sqrt y Pow.</mark> |
 
 <mark>C: comprobar el resultado de malloc y realloc; ante fallo de realloc con tamaño positivo, el bloque original permanece válido. Liberar cada reserva una sola vez. C++: RAII (Resource Acquisition Is Initialization) liga la vida de recursos a objetos; los punteros inteligentes ayudan a gestionar propiedad.</mark> Java, C# y Python gestionan memoria automáticamente; los recursos externos requieren cierre o mecanismos de gestión de recursos.
 
@@ -2398,9 +2398,9 @@ La evaluación del coste del programa utiliza los criterios del apartado 1.5. El
 
 | Lenguaje | Elemento |
 | --- | --- |
-| <mark>Java</mark> | <mark>throw lanza una excepción; throws declara excepciones de un método; IOException es comprobada; NullPointerException señala usos inválidos de referencias nulas.</mark> |
-| <mark>C#</mark> | <mark>NullReferenceException: acceso de instancia que requiere un objeto no nulo; IndexOutOfRangeException: índice inválido de array.</mark> |
-| <mark>Python</mark> | <mark>NameError: nombre no definido; KeyError: clave inexistente; ValueError: valor no válido para una operación; RecursionError: límite de recursión.</mark> |
+| Java | throw lanza una excepción; throws declara excepciones de un método; IOException es comprobada; NullPointerException señala usos inválidos de referencias nulas. |
+| C# | NullReferenceException: acceso de instancia que requiere un objeto no nulo; IndexOutOfRangeException: índice inválido de array. |
+| Python | NameError: nombre no definido; KeyError: clave inexistente; ValueError: valor no válido para una operación; RecursionError: límite de recursión. |
 
 Análisis de valores límite: probar los extremos del intervalo válido y valores inmediatamente interiores y exteriores cuando existan. Un analizador sintáctico comprueba la gramática; los errores lógicos producen resultados incorrectos pese a una ejecución normal.
 

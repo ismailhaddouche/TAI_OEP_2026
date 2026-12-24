@@ -33,14 +33,14 @@ Sin límites universales de distancia o velocidad. Enlace punto a punto: dos ext
 
 | Topología | Características |
 | --- | --- |
-| Punto a punto | Enlace directo dedicado entre dos nodos. |
-| Bus | Medio compartido; fallo troncal afecta al segmento. Terminador de impedancia en ambos extremos del coaxial evita reflexiones. |
-| Estrella | Enlaces individuales hacia un dispositivo central. |
-| Árbol | Estrellas o ramas conectadas jerárquicamente (estrella extendida). |
-| Anillo | Cada nodo conecta con otros dos formando un circuito cerrado. |
-| Doble anillo | Dos anillos concéntricos que aportan redundancia frente a fallos (como en FDDI). |
+| <mark>Punto a punto</mark> | <mark>Enlace directo dedicado entre dos nodos.</mark> |
+| <mark>Bus</mark> | <mark>Medio compartido; fallo troncal afecta al segmento. Terminador de impedancia en ambos extremos del coaxial evita reflexiones.</mark> |
+| <mark>Estrella</mark> | <mark>Enlaces individuales hacia un dispositivo central.</mark> |
+| <mark>Árbol</mark> | <mark>Estrellas o ramas conectadas jerárquicamente (estrella extendida).</mark> |
+| <mark>Anillo</mark> | <mark>Cada nodo conecta con otros dos formando un circuito cerrado.</mark> |
+| <mark>Doble anillo</mark> | <mark>Dos anillos concéntricos que aportan redundancia frente a fallos (como en FDDI).</mark> |
 | <mark>Malla</mark> | <mark>Caminos redundantes; malla completa conecta cada par de nodos (`n(n - 1)/2` enlaces) y malla parcial solo algunos pares.</mark> |
-| Híbrida | Combinación de distintas topologías (por ejemplo, estrella y bus). |
+| <mark>Híbrida</mark> | <mark>Combinación de distintas topologías (por ejemplo, estrella y bus).</mark> |
 
 Una red Ethernet con hub puede presentar una estrella física, pero todos sus equipos comparten el medio lógico y el dominio de colisión. Un switch establece enlaces independientes por puerto; en funcionamiento full-duplex no hay colisiones en esos enlaces. Los indicadores LED suelen informar del estado del enlace, actividad o velocidad, según el fabricante.
 
@@ -58,16 +58,16 @@ POL (Passive Optical LAN o POLAN) aplica una red óptica pasiva (PON) a la red l
 
 | Estándar | Ámbito |
 | --- | --- |
-| IEEE 802.1 | Arquitectura, puentes, VLAN, control de acceso y gestión. |
-| IEEE 802.2 | LLC, estándar histórico retirado. |
-| IEEE 802.3 | Ethernet. |
-| IEEE 802.4 | Token Bus, histórico. |
-| IEEE 802.5 | Token Ring, histórico. |
+| <mark>IEEE 802.1</mark> | <mark>Arquitectura, puentes, VLAN, control de acceso y gestión.</mark> |
+| <mark>IEEE 802.2</mark> | <mark>LLC, estándar histórico retirado.</mark> |
+| <mark>IEEE 802.3</mark> | <mark>Ethernet.</mark> |
+| <mark>IEEE 802.4</mark> | <mark>Token Bus, histórico.</mark> |
+| <mark>IEEE 802.5</mark> | <mark>Token Ring, histórico.</mark> |
 | <mark>IEEE 802.6</mark> | <mark>DQDB (Distributed Queue Dual Bus), redes metropolitanas históricas.</mark> |
-| IEEE 802.8 | Grupo asesor histórico sobre fibra óptica; no es el estándar FDDI. |
-| IEEE 802.11 | Redes locales inalámbricas. |
-| IEEE 802.15 | WPAN; 802.15.1: Bluetooth histórico; IEEE 802.15.4: PHY/MAC de bajo consumo (Zigbee, Thread). |
-| IEEE 802.16 | Acceso inalámbrico de banda ancha, asociado a WiMAX. |
+| <mark>IEEE 802.8</mark> | <mark>Grupo asesor histórico sobre fibra óptica; no es el estándar FDDI.</mark> |
+| <mark>IEEE 802.11</mark> | <mark>Redes locales inalámbricas.</mark> |
+| <mark>IEEE 802.15</mark> | <mark>WPAN; 802.15.1: Bluetooth histórico; IEEE 802.15.4: PHY/MAC de bajo consumo (Zigbee, Thread).</mark> |
+| <mark>IEEE 802.16</mark> | <mark>Acceso inalámbrico de banda ancha, asociado a WiMAX.</mark> |
 
 ### 2.2. Subcapas LLC y MAC
 
@@ -75,9 +75,9 @@ POL (Passive Optical LAN o POLAN) aplica una red óptica pasiva (PON) a la red l
 
 | Servicio LLC histórico | Características |
 | --- | --- |
-| Tipo 1 | Sin conexión y sin confirmación. |
-| Tipo 2 | Orientado a conexión, con control de flujo y errores. |
-| Tipo 3 | Sin conexión y con confirmación. |
+| <mark>Tipo 1</mark> | <mark>Sin conexión y sin confirmación.</mark> |
+| <mark>Tipo 2</mark> | <mark>Orientado a conexión, con control de flujo y errores.</mark> |
+| <mark>Tipo 3</mark> | <mark>Sin conexión y con confirmación.</mark> |
 
 LLC: DSAP (Destination Service Access Point), SSAP (Source Service Access Point), Control. SNAP (Subnetwork Access Protocol): identificador de organización y de protocolo.
 
@@ -103,10 +103,10 @@ LLC: DSAP (Destination Service Access Point), SSAP (Source Service Access Point)
 
 | Elemento | Función |
 | --- | --- |
-| Patch panel | Terminación y organización del cableado fijo. |
-| Latiguillo | Conexión flexible entre tomas, paneles y equipos. |
-| Conector 8P8C | Conector modular denominado habitualmente RJ45. |
-| Transceptor SFP/SFP+/QSFP | Interfaz modular según velocidad y medio compatibles. |
+| <mark>Patch panel</mark> | <mark>Terminación y organización del cableado fijo.</mark> |
+| <mark>Latiguillo</mark> | <mark>Conexión flexible entre tomas, paneles y equipos.</mark> |
+| <mark>Conector 8P8C</mark> | <mark>Conector modular denominado habitualmente RJ45.</mark> |
+| <mark>Transceptor SFP/SFP+/QSFP</mark> | <mark>Interfaz modular según velocidad y medio compatibles.</mark> |
 
 Auto-MDI/MDIX: adapta cruce de pares. Autonegociación: acuerda velocidad y dúplex.
 
@@ -118,10 +118,10 @@ Auto-MDI/MDIX: adapta cruce de pares. Autonegociación: acuerda velocidad y dúp
 
 | Norma de origen | Tipo | Potencia máxima PSE | Potencia disponible PD |
 | --- | --- | ---: | ---: |
-| IEEE 802.3af | 1 | 15,4 W | 12,95 W |
-| IEEE 802.3at | 2 | 30 W | 25,5 W |
-| IEEE 802.3bt | 3 | 60 W | 51 W |
-| 802.3bt | 4 | 90 W | 71,3 W |
+| <mark>IEEE 802.3af</mark> | <mark>1</mark> | <mark>15,4 W</mark> | <mark>12,95 W</mark> |
+| <mark>IEEE 802.3at</mark> | <mark>2</mark> | <mark>30 W</mark> | <mark>25,5 W</mark> |
+| <mark>IEEE 802.3bt</mark> | <mark>3</mark> | <mark>60 W</mark> | <mark>51 W</mark> |
+| <mark>802.3bt</mark> | <mark>4</mark> | <mark>90 W</mark> | <mark>71,3 W</mark> |
 
 Presupuesto PoE: potencia total disponible del switch y por puerto.
 
@@ -131,15 +131,15 @@ Presupuesto PoE: potencia total disponible del switch y por puerto.
 
 | Método | Principio |
 | --- | --- |
-| ALOHA puro | Transmisión sin escucha previa; retransmisión ante fallo. |
-| Slotted ALOHA | Transmisión en intervalos sincronizados. |
-| CSMA | Escucha del medio antes de transmitir. |
-| CSMA/CD | Detección de colisiones en medio compartido. |
-| CSMA/CA | Reducción de probabilidad de colisiones. |
-| Paso de testigo (Token Passing) | Transmisión autorizada por posesión de un testigo. |
-| Sondeo (polling) | Coordinación mediante consultas de una entidad controladora. |
-| Reserva | Asignación anticipada de oportunidades de transmisión. |
-| Canalización | División de recursos temporales, frecuenciales o de código. |
+| <mark>ALOHA puro</mark> | <mark>Transmisión sin escucha previa; retransmisión ante fallo.</mark> |
+| <mark>Slotted ALOHA</mark> | <mark>Transmisión en intervalos sincronizados.</mark> |
+| <mark>CSMA</mark> | <mark>Escucha del medio antes de transmitir.</mark> |
+| <mark>CSMA/CD</mark> | <mark>Detección de colisiones en medio compartido.</mark> |
+| <mark>CSMA/CA</mark> | <mark>Reducción de probabilidad de colisiones.</mark> |
+| <mark>Paso de testigo (Token Passing)</mark> | <mark>Transmisión autorizada por posesión de un testigo.</mark> |
+| <mark>Sondeo (polling)</mark> | <mark>Coordinación mediante consultas de una entidad controladora.</mark> |
+| <mark>Reserva</mark> | <mark>Asignación anticipada de oportunidades de transmisión.</mark> |
+| <mark>Canalización</mark> | <mark>División de recursos temporales, frecuenciales o de código.</mark> |
 
 <mark>ALOHA puro: máximo teórico 1/(2e), aproximadamente 18,4 %; Slotted ALOHA: 1/e, aproximadamente 36,8 % bajo hipótesis clásicas.</mark>
 
@@ -147,10 +147,10 @@ Acceso aleatorio: ALOHA/CSMA; controlado: reserva, sondeo, testigo; canalizació
 
 | Canalización | Recurso compartido |
 | --- | --- |
-| FDMA (Frequency Division Multiple Access) | Bandas de frecuencia. |
-| TDMA (Time Division Multiple Access) | Intervalos temporales. |
-| CDMA (Code Division Multiple Access) | Códigos de separación de señales. |
-| OFDMA (Orthogonal Frequency Division Multiple Access) | Grupos de subportadoras ortogonales y recursos temporales. |
+| <mark>FDMA (Frequency Division Multiple Access)</mark> | <mark>Bandas de frecuencia.</mark> |
+| <mark>TDMA (Time Division Multiple Access)</mark> | <mark>Intervalos temporales.</mark> |
+| <mark>CDMA (Code Division Multiple Access)</mark> | <mark>Códigos de separación de señales.</mark> |
+| <mark>OFDMA (Orthogonal Frequency Division Multiple Access)</mark> | <mark>Grupos de subportadoras ortogonales y recursos temporales.</mark> |
 
 ### 4.2. CSMA/CD
 
@@ -220,20 +220,20 @@ FDDI (Fiber Distributed Data Interface): ANSI X3T9.5 e ISO 9314, doble anillo de
 
 | Variante | Velocidad | Medio habitual | Alcance típico máximo |
 | --- | ---: | --- | --- |
-| 10BASE5 | 10 Mbit/s | Coaxial grueso | 500 m por segmento |
-| 10BASE2 | 10 Mbit/s | Coaxial fino | 185 m por segmento |
-| 10BASE-T | 10 Mbit/s | Par trenzado | 100 m |
+| <mark>10BASE5</mark> | <mark>10 Mbit/s</mark> | <mark>Coaxial grueso</mark> | <mark>500 m por segmento</mark> |
+| <mark>10BASE2</mark> | <mark>10 Mbit/s</mark> | <mark>Coaxial fino</mark> | <mark>185 m por segmento</mark> |
+| <mark>10BASE-T</mark> | <mark>10 Mbit/s</mark> | <mark>Par trenzado</mark> | <mark>100 m</mark> |
 | <mark>100BASE-TX</mark> | <mark>100 Mbit/s</mark> | <mark>Par trenzado</mark> | <mark>100 m</mark> |
-| 100BASE-FX | 100 Mbit/s | Fibra multimodo | Hasta 2 km en full-duplex |
+| <mark>100BASE-FX</mark> | <mark>100 Mbit/s</mark> | <mark>Fibra multimodo</mark> | <mark>Hasta 2 km en full-duplex</mark> |
 | <mark>1000BASE-T</mark> | <mark>1 Gbit/s</mark> | <mark>Par trenzado</mark> | <mark>100 m</mark> |
-| 2.5GBASE-T | 2,5 Gbit/s | Par trenzado | 100 m |
-| 5GBASE-T | 5 Gbit/s | Par trenzado | 100 m en cableado adecuado |
-| 10GBASE-T | 10 Gbit/s | Cat 6A | 100 m |
-| 25GBASE-T / 40GBASE-T | 25 / 40 Gbit/s | Cat 8 | 30 m |
-| 1000BASE-SX | 1 Gbit/s | Fibra multimodo | Según fibra, hasta 550 m |
-| 1000BASE-LX | 1 Gbit/s | Fibra monomodo | 5 km |
-| 10GBASE-SR | 10 Gbit/s | Fibra multimodo | 300 m OM3; 400 m OM4 |
-| 10GBASE-LR | 10 Gbit/s | Fibra monomodo | 10 km |
+| <mark>2.5GBASE-T</mark> | <mark>2,5 Gbit/s</mark> | <mark>Par trenzado</mark> | <mark>100 m</mark> |
+| <mark>5GBASE-T</mark> | <mark>5 Gbit/s</mark> | <mark>Par trenzado</mark> | <mark>100 m en cableado adecuado</mark> |
+| <mark>10GBASE-T</mark> | <mark>10 Gbit/s</mark> | <mark>Cat 6A</mark> | <mark>100 m</mark> |
+| <mark>25GBASE-T / 40GBASE-T</mark> | <mark>25 / 40 Gbit/s</mark> | <mark>Cat 8</mark> | <mark>30 m</mark> |
+| <mark>1000BASE-SX</mark> | <mark>1 Gbit/s</mark> | <mark>Fibra multimodo</mark> | <mark>Según fibra, hasta 550 m</mark> |
+| <mark>1000BASE-LX</mark> | <mark>1 Gbit/s</mark> | <mark>Fibra monomodo</mark> | <mark>5 km</mark> |
+| <mark>10GBASE-SR</mark> | <mark>10 Gbit/s</mark> | <mark>Fibra multimodo</mark> | <mark>300 m OM3; 400 m OM4</mark> |
+| <mark>10GBASE-LR</mark> | <mark>10 Gbit/s</mark> | <mark>Fibra monomodo</mark> | <mark>10 km</mark> |
 
 <mark>Ethernet: también 25, 40, 50, 100, 200, 400 y 800 Gbit/s. Alcance según medio y estándar.</mark>
 
@@ -255,15 +255,15 @@ Enmiendas integradas en revisiones de IEEE 802.3.
 
 | Campo | Longitud |
 | --- | ---: |
-| Preámbulo | 7 octetos |
-| SFD (Start Frame Delimiter) | 1 octeto |
-| MAC destino | 6 octetos |
+| <mark>Preámbulo</mark> | <mark>7 octetos</mark> |
+| <mark>SFD (Start Frame Delimiter)</mark> | <mark>1 octeto</mark> |
+| <mark>MAC destino</mark> | <mark>6 octetos</mark> |
 | <mark>MAC origen</mark> | <mark>6 octetos</mark> |
-| Longitud / EtherType | 2 octetos |
-| Datos y relleno | 46–1500 octetos en trama básica sin etiqueta |
-| FCS (Frame Check Sequence) | 4 octetos |
+| <mark>Longitud / EtherType</mark> | <mark>2 octetos</mark> |
+| <mark>Datos y relleno</mark> | <mark>46–1500 octetos en trama básica sin etiqueta</mark> |
+| <mark>FCS (Frame Check Sequence)</mark> | <mark>4 octetos</mark> |
 
-<mark>Trama básica (MAC destino a FCS): 64 octetos mínimo, 1518 octetos máximo; no incluye preámbulo, SFD ni intervalo. VLAN añade 4 octetos (1522 máximo habitual). Jumbo frames: MTU 9000 habitual según implementación. Runt: inferior al mínimo.</mark>
+<mark>Trama básica (MAC destino a FCS): 64 octetos mínimo, 1518 octetos máximo</mark>; <mark>no incluye preámbulo, SFD ni intervalo</mark>. <mark>VLAN añade 4 octetos (1522 máximo habitual)</mark>. <mark>Jumbo frames: MTU 9000 habitual según implementación</mark>. <mark>Runt: inferior al mínimo</mark>.
 
 Length/Type: hasta 1500, longitud; desde 1536 (0x0600), EtherType. FCS: CRC-32, no autenticación. Intervalo mínimo entre tramas: 96 tiempos de bit.
 
@@ -285,17 +285,17 @@ IEEE asigna bloques de identificadores universales; no toda MAC contiene un OUI 
 
 | Dispositivo | Capa habitual | Función |
 | --- | --- | --- |
-| Repetidor | Física | Regenera señales. |
-| Hub | Física | Repite señales hacia otros puertos; medio compartido. |
-| Bridge | Enlace | Filtra y reenvía tramas entre segmentos. |
-| Switch | Enlace | Puente multipuerto con aprendizaje MAC. |
-| Router | Red | Encaminamiento entre redes. |
-| Brouter (bridge-router) | Enlace y red | Dispositivo histórico que enruta protocolos compatibles y actúa como puente para otros. |
-| Switch multicapa | Enlace y red | Conmutación Ethernet y encaminamiento IP. |
-| Gateway | Variable | Intermediación o traducción según contexto; una puerta de enlace IP es un router. |
-| Cortafuegos | Variable | Aplica políticas de comunicación entre zonas. |
-| Proxy | Aplicación habitualmente | Intermedia conexiones de clientes o servidores. |
-| Punto de acceso | Enlace | Interconexión de estaciones WLAN con sistema de distribución. |
+| <mark>Repetidor</mark> | <mark>Física</mark> | <mark>Regenera señales.</mark> |
+| <mark>Hub</mark> | <mark>Física</mark> | <mark>Repite señales hacia otros puertos; medio compartido.</mark> |
+| <mark>Bridge</mark> | <mark>Enlace</mark> | <mark>Filtra y reenvía tramas entre segmentos.</mark> |
+| <mark>Switch</mark> | <mark>Enlace</mark> | <mark>Puente multipuerto con aprendizaje MAC.</mark> |
+| <mark>Router</mark> | <mark>Red</mark> | <mark>Encaminamiento entre redes.</mark> |
+| <mark>Brouter (bridge-router)</mark> | <mark>Enlace y red</mark> | <mark>Dispositivo histórico que enruta protocolos compatibles y actúa como puente para otros.</mark> |
+| <mark>Switch multicapa</mark> | <mark>Enlace y red</mark> | <mark>Conmutación Ethernet y encaminamiento IP.</mark> |
+| <mark>Gateway</mark> | <mark>Variable</mark> | <mark>Intermediación o traducción según contexto; una puerta de enlace IP es un router.</mark> |
+| <mark>Cortafuegos</mark> | <mark>Variable</mark> | <mark>Aplica políticas de comunicación entre zonas.</mark> |
+| <mark>Proxy</mark> | <mark>Aplicación habitualmente</mark> | <mark>Intermedia conexiones de clientes o servidores.</mark> |
+| <mark>Punto de acceso</mark> | <mark>Enlace</mark> | <mark>Interconexión de estaciones WLAN con sistema de distribución.</mark> |
 
 <mark>Dominio de colisión: medio compartido; hub/repetidor lo extiende, switch/bridge separa segmentos. Full-duplex sin colisiones ordinarias. Dominio de difusión: una VLAN; router delimita dominios.</mark>
 
@@ -303,17 +303,17 @@ Ejemplo: cuatro equipos en cuatro puertos, dos VLAN → cuatro segmentos separad
 
 ### 6.2. Aprendizaje y reenvío
 
-<mark>La FDB (Filtering Database en IEEE 802.1Q, Forwarding Database en Linux) asocia direcciones MAC a puertos en un contexto de filtrado. El conmutador aprende a partir de la MAC de origen y decide el reenvío según la MAC de destino.</mark>
+La <mark>FDB (Filtering Database en IEEE 802.1Q, Forwarding Database en Linux)</mark> <mark>asocia direcciones MAC a puertos</mark> en un contexto de filtrado. El conmutador <mark>aprende a partir de la MAC de origen</mark> y <mark>decide el reenvío según la MAC de destino</mark>.
 
-<mark>Destino conocido: puerto correspondiente; si coincide con entrada, filtra. Unicast desconocido/broadcast: flooding por los puertos elegibles excepto el de entrada, dentro de VLAN. IGMP snooping (IPv4) y MLD snooping (IPv6) limitan multicast. Entradas dinámicas caducan.</mark>
+<mark>Destino conocido: puerto correspondiente</mark>; <mark>si coincide con entrada, filtra</mark>. <mark>Unicast desconocido/broadcast: flooding</mark> por los puertos elegibles <mark>excepto el de entrada, dentro de VLAN</mark>. <mark>IGMP snooping (IPv4) y MLD snooping (IPv6) limitan multicast</mark>. Entradas dinámicas caducan.
 
 ### 6.3. Técnicas de conmutación
 
 | Técnica | Funcionamiento |
 | --- | --- |
 | <mark>Store-and-forward</mark> | <mark>Recibe la trama completa y puede verificar FCS antes de reenviar.</mark> |
-| Cut-through | Inicia reenvío antes de recibir la trama completa. |
-| Fragment-free | Variante histórica que espera los primeros 64 octetos antes de reenviar. |
+| <mark>Cut-through</mark> | <mark>Inicia reenvío antes de recibir la trama completa.</mark> |
+| <mark>Fragment-free</mark> | <mark>Variante histórica que espera los primeros 64 octetos antes de reenviar.</mark> |
 
 <mark>Capacidad de conmutación (bit/s) y tasa de reenvío (paquetes/s) son magnitudes distintas.</mark>
 
@@ -327,10 +327,10 @@ Ejemplo: cuatro equipos en cuatro puertos, dos VLAN → cuatro segmentos separad
 
 | Campo de etiqueta | Bits | Función |
 | --- | ---: | --- |
-| TPID | 16 | Identifica el protocolo de etiqueta; normalmente 0x8100. |
-| PCP | 3 | Prioridad de tráfico, valores 0–7. |
-| DEI | 1 | Indicador de elegibilidad de descarte. |
-| VID | 12 | Identificador de VLAN cuando vale de 1 a 4094. |
+| <mark>TPID</mark> | <mark>16</mark> | <mark>Identifica el protocolo de etiqueta; normalmente 0x8100.</mark> |
+| <mark>PCP</mark> | <mark>3</mark> | <mark>Prioridad de tráfico, valores 0–7.</mark> |
+| <mark>DEI</mark> | <mark>1</mark> | <mark>Indicador de elegibilidad de descarte.</mark> |
+| <mark>VID</mark> | <mark>12</mark> | <mark>Identificador de VLAN cuando vale de 1 a 4094.</mark> |
 
 La etiqueta IEEE 802.1Q ocupa 4 octetos. Con VID 0, la etiqueta indica la prioridad sin identificar una VLAN. El VID 4095 está reservado por IEEE. Algunos equipos Cisco reservan además los valores 1002 a 1005 para VLAN históricas de FDDI y Token Ring. QinQ apila etiquetas y emplea habitualmente 0x88A8 como TPID exterior.
 
@@ -346,19 +346,19 @@ VTP no sustituye 802.1Q ni asigna puertos. Modos servidor, cliente y transparent
 
 | Comando Cisco IOS | Función |
 | --- | --- |
-| `vlan 10` / `name USUARIOS` | Crea/selecciona VLAN y asigna nombre. |
-| `interface GigabitEthernet0/1` | Selecciona interfaz. |
-| `switchport mode access` | Configura puerto de acceso. |
+| <mark>`vlan 10` / `name USUARIOS`</mark> | <mark>Crea/selecciona VLAN y asigna nombre.</mark> |
+| <mark>`interface GigabitEthernet0/1`</mark> | <mark>Selecciona interfaz.</mark> |
+| <mark>`switchport mode access`</mark> | <mark>Configura puerto de acceso.</mark> |
 | <mark>`switchport access vlan 10`</mark> | <mark>Asigna VLAN de acceso.</mark> |
-| `switchport mode trunk` | Configura troncal. |
-| `switchport trunk allowed vlan 10,20` | Limita VLAN permitidas. |
-| `show vlan brief` | Consulta VLAN y puertos. |
-| `show interfaces trunk` | Consulta troncales. |
-| `show interfaces GigabitEthernet0/2 switchport` | Consulta modo y VLAN del puerto. |
-| `show vtp status` | Consulta estado VTP. |
-| `show mac address-table` | Consulta tabla MAC. |
-| `show spanning-tree` | Consulta STP. |
-| `show etherchannel summary` | Consulta agregación. |
+| <mark>`switchport mode trunk`</mark> | <mark>Configura troncal.</mark> |
+| <mark>`switchport trunk allowed vlan 10,20`</mark> | <mark>Limita VLAN permitidas.</mark> |
+| <mark>`show vlan brief`</mark> | <mark>Consulta VLAN y puertos.</mark> |
+| <mark>`show interfaces trunk`</mark> | <mark>Consulta troncales.</mark> |
+| <mark>`show interfaces GigabitEthernet0/2 switchport`</mark> | <mark>Consulta modo y VLAN del puerto.</mark> |
+| <mark>`show vtp status`</mark> | <mark>Consulta estado VTP.</mark> |
+| <mark>`show mac address-table`</mark> | <mark>Consulta tabla MAC.</mark> |
+| <mark>`show spanning-tree`</mark> | <mark>Consulta STP.</mark> |
+| <mark>`show etherchannel summary`</mark> | <mark>Consulta agregación.</mark> |
 
 Sintaxis según plataforma. VLAN nativa coherente en ambos extremos.
 
@@ -417,7 +417,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-BPDU (Bridge Protocol Data Unit): información entre puentes. STP clásico: configuración y TCN (Topology Change Notification); RSTP: indicadores de cambio. Raíz: menor Bridge ID (prioridad y MAC, con extensión de sistema). Coste e identificadores seleccionan puertos.
+<mark>BPDU (Bridge Protocol Data Unit): información entre puentes</mark>. <mark>STP clásico: configuración y TCN (Topology Change Notification)</mark>; RSTP: indicadores de cambio. <mark>Raíz: menor Bridge ID (prioridad y MAC, con extensión de sistema)</mark>. Coste e identificadores seleccionan puertos.
 
 | Rol clásico | Función |
 | --- | --- |
@@ -425,16 +425,16 @@ BPDU (Bridge Protocol Data Unit): información entre puentes. STP clásico: conf
 | <mark>Designated port</mark> | <mark>Puerto elegido para reenviar en un segmento.</mark> |
 | <mark>Puerto no designado</mark> | <mark>Permanece bloqueado para evitar bucles.</mark> |
 
-STP clásico: blocking, listening, learning, forwarding, disabled. Temporizadores: Hello Time 2 s, Max Age 20 s, Forward Delay 15 s.
+<mark>STP clásico: blocking, listening, learning, forwarding, disabled</mark>. Temporizadores: <mark>Hello Time 2 s, Max Age 20 s, Forward Delay 15 s</mark>.
 
 ### 8.2. RSTP y MSTP
 
 | Protocolo | Características |
 | --- | --- |
-| STP | IEEE 802.1D histórico; convergencia clásica. |
-| RSTP | IEEE 802.1w histórico; transición rápida mediante roles y acuerdos. |
+| <mark>STP</mark> | <mark>IEEE 802.1D histórico; convergencia clásica.</mark> |
+| <mark>RSTP</mark> | <mark>IEEE 802.1w histórico; transición rápida mediante roles y acuerdos.</mark> |
 | <mark>MSTP</mark> | <mark>IEEE 802.1s histórico; agrupa VLAN en instancias de árbol.</mark> |
-| PVST+ / Rapid PVST+ | Variantes de Cisco con instancia por VLAN. |
+| <mark>PVST+ / Rapid PVST+</mark> | <mark>Variantes de Cisco con instancia por VLAN.</mark> |
 
 <mark>IEEE 802.1Q integra STP/RSTP/MSTP. RSTP: discarding, learning y forwarding; roles root, designated, alternate y backup. Edge: normalmente terminal, transición rápida a forwarding.</mark>
 
@@ -450,14 +450,14 @@ BPDU Guard: protege puertos edge ante BPDU. Root Guard: impide que un puerto per
 
 | Concepto | Función |
 | --- | --- |
-| STA | Estación inalámbrica. |
-| AP | Punto de acceso. |
+| <mark>STA</mark> | <mark>Estación inalámbrica.</mark> |
+| <mark>AP</mark> | <mark>Punto de acceso.</mark> |
 | <mark>BSS</mark> | <mark>Conjunto básico de servicio.</mark> |
-| BSSID | Identificador de un BSS, normalmente dirección MAC. |
-| SSID | Nombre lógico de la red inalámbrica. |
+| <mark>BSSID</mark> | <mark>Identificador de un BSS, normalmente dirección MAC.</mark> |
+| <mark>SSID</mark> | <mark>Nombre lógico de la red inalámbrica.</mark> |
 | <mark>ESS</mark> | <mark>Conjunto extendido de servicio formado por BSS interconectados.</mark> |
-| DS | Sistema de distribución. |
-| IBSS | Red ad hoc clásica sin AP. |
+| <mark>DS</mark> | <mark>Sistema de distribución.</mark> |
+| <mark>IBSS</mark> | <mark>Red ad hoc clásica sin AP.</mark> |
 
 **Arquitectura de una red inalámbrica con sistema de distribución**
 
@@ -512,13 +512,13 @@ Planificación: interferencia, capacidad, densidad, potencia y ubicación de AP.
 
 | Síntoma | Comprobación |
 | --- | --- |
-| Sin enlace | Cableado, transceptor, alimentación, estado de interfaz. |
-| Errores FCS | Medio físico, interferencia y configuración de enlace. |
-| Velocidad inesperada | Autonegociación y capacidades de extremos. |
-| Sin acceso dentro de VLAN | Tabla MAC, VLAN, estado STP y filtrado. |
-| Sin acceso entre VLAN | SVI, rutas, puerta de enlace y ACL. |
-| Inestabilidad de MAC | Bucles, enlaces redundantes o cambios de ubicación. |
-| WLAN lenta | Ocupación de canal, interferencia, señal y capacidad. |
+| <mark>Sin enlace</mark> | <mark>Cableado, transceptor, alimentación, estado de interfaz.</mark> |
+| <mark>Errores FCS</mark> | <mark>Medio físico, interferencia y configuración de enlace.</mark> |
+| <mark>Velocidad inesperada</mark> | <mark>Autonegociación y capacidades de extremos.</mark> |
+| <mark>Sin acceso dentro de VLAN</mark> | <mark>Tabla MAC, VLAN, estado STP y filtrado.</mark> |
+| <mark>Sin acceso entre VLAN</mark> | <mark>SVI, rutas, puerta de enlace y ACL.</mark> |
+| <mark>Inestabilidad de MAC</mark> | <mark>Bucles, enlaces redundantes o cambios de ubicación.</mark> |
+| <mark>WLAN lenta</mark> | <mark>Ocupación de canal, interferencia, señal y capacidad.</mark> |
 
 <mark>DHCPv4: UDP 67 servidor/68 cliente; asignación manual, automática permanente o dinámica. DORA: Discover, Offer, Request, ACK.</mark>
 
@@ -530,7 +530,7 @@ Planificación: interferencia, capacidad, densidad, potencia y ubicación de AP.
 | `ethtool eth0` | Velocidad, dúplex y enlace. |
 | `ethtool -S eth0` | Estadísticas del adaptador. |
 | `bridge link` | Puertos del puente. |
-| <mark>`bridge fdb show`</mark> | <mark>Tabla de reenvío MAC.</mark> |
+| `bridge fdb show` | Tabla de reenvío MAC. |
 | `bridge vlan show` | VLAN de puertos del puente. |
 | `Get-NetAdapter` | Adaptadores Windows. |
 | `Get-NetAdapterStatistics` | Estadísticas de adaptadores. |

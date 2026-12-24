@@ -6,7 +6,7 @@
 
 ### 1.1. Fundamento constitucional y legislación aplicable
 
-<mark>El art. **18.4 CE** ordena limitar por ley el uso de la informática para garantizar el honor, la intimidad y los derechos. El Reglamento (UE) **2016/679** (RGPD) es directamente aplicable desde el **25 de mayo de 2018**.</mark> La Ley Orgánica **3/2018** (LOPDGDD) desarrolla su aplicación en España y regula los derechos digitales. La Ley Orgánica **7/2021** regula los tratamientos de autoridades competentes con fines penales y de prevención de amenazas a la seguridad pública.
+El art. <mark>**18.4 CE**</mark> ordena <mark>limitar por ley el uso de la informática para garantizar el honor, la intimidad y los derechos</mark>. El Reglamento (UE) <mark>**2016/679** (RGPD)</mark> es <mark>directamente aplicable desde el **25 de mayo de 2018**</mark>. La Ley Orgánica **3/2018** (LOPDGDD) desarrolla su aplicación en España y regula los derechos digitales. La Ley Orgánica **7/2021** regula los tratamientos de autoridades competentes con fines penales y de prevención de amenazas a la seguridad pública.
 
 ### 1.2. Estructura del RGPD y de la LOPDGDD
 
@@ -22,11 +22,11 @@ Quedan fuera las actividades exclusivamente personales o domésticas y los trata
 
 | Concepto | Art. 4 RGPD |
 | --- | --- |
-| Dato personal | Información sobre una persona física identificada o identificable. |
-| Tratamiento | Operación sobre datos, como recogida, consulta, comunicación o supresión. |
-| Fichero | Conjunto estructurado de datos personales accesible según determinados criterios. |
-| Elaboración de perfiles | Tratamiento automatizado que evalúa aspectos personales. |
-| Seudonimización | Los datos solo se atribuyen a una persona mediante información adicional, que se guarda por separado y se protege. |
+| <mark>Dato personal</mark> | <mark>Información sobre una persona física identificada o identificable.</mark> |
+| <mark>Tratamiento</mark> | <mark>Operación sobre datos, como recogida, consulta, comunicación o supresión.</mark> |
+| <mark>Fichero</mark> | <mark>Conjunto estructurado de datos personales accesible según determinados criterios.</mark> |
+| <mark>Elaboración de perfiles</mark> | <mark>Tratamiento automatizado que evalúa aspectos personales.</mark> |
+| <mark>Seudonimización</mark> | <mark>Los datos solo se atribuyen a una persona mediante información adicional, que se guarda por separado y se protege.</mark> |
 
 <mark>Los datos seudonimizados siguen siendo personales cuando la persona puede identificarse con información adicional. Los datos anónimos quedan fuera del RGPD si la persona ya no es identificable por medios razonablemente utilizables (considerando 26).</mark>
 
@@ -39,12 +39,12 @@ Quedan fuera las actividades exclusivamente personales o domésticas y los trata
 | Principio (art. 5 RGPD) | Regla |
 | --- | --- |
 | <mark>Licitud, lealtad y transparencia</mark> | <mark>Base jurídica, trato leal e información comprensible.</mark> |
-| Limitación de finalidad | Fines determinados, explícitos y legítimos y usos compatibles. |
-| Minimización | Solo los datos necesarios. |
-| Exactitud | Datos correctos y actualizados cuando proceda. |
-| Limitación de conservación | Solo durante el tiempo necesario. |
-| Integridad y confidencialidad | Protección frente a tratamiento ilícito y pérdida o daño. |
-| Responsabilidad proactiva | Cumplir y demostrar el cumplimiento. |
+| <mark>Limitación de finalidad</mark> | <mark>Fines determinados, explícitos y legítimos y usos compatibles.</mark> |
+| <mark>Minimización</mark> | <mark>Solo los datos necesarios.</mark> |
+| <mark>Exactitud</mark> | <mark>Datos correctos y actualizados cuando proceda.</mark> |
+| <mark>Limitación de conservación</mark> | <mark>Solo durante el tiempo necesario.</mark> |
+| <mark>Integridad y confidencialidad</mark> | <mark>Protección frente a tratamiento ilícito y pérdida o daño.</mark> |
+| <mark>Responsabilidad proactiva</mark> | <mark>Cumplir y demostrar el cumplimiento.</mark> |
 
 <mark>El archivo en interés público, la investigación y la estadística son usos ulteriores compatibles cuando se cumplen las garantías del art. 89. El deber de confidencialidad subsiste al finalizar la relación (art. 5 LOPDGDD).</mark>
 
@@ -52,12 +52,12 @@ Quedan fuera las actividades exclusivamente personales o domésticas y los trata
 
 | Base jurídica | Supuesto |
 | --- | --- |
-| Consentimiento (a) | El interesado acepta el tratamiento para uno o varios fines específicos. |
-| Contrato (b) | Necesario para ejecutar un contrato con el interesado o adoptar medidas precontractuales solicitadas por él. |
-| Obligación legal (c) | Necesario para cumplir una obligación jurídica del responsable. |
-| Intereses vitales (d) | Necesario para proteger intereses vitales del interesado u otra persona física. |
-| Interés público o poderes públicos (e) | Necesario para una misión de interés público o para ejercer potestades atribuidas al responsable. |
-| Interés legítimo (f) | Necesario para intereses legítimos del responsable o de terceros, siempre que no prevalezcan los derechos e intereses del afectado. |
+| <mark>Consentimiento (a)</mark> | <mark>El interesado acepta el tratamiento para uno o varios fines específicos.</mark> |
+| <mark>Contrato (b)</mark> | <mark>Necesario para ejecutar un contrato con el interesado o adoptar medidas precontractuales solicitadas por él.</mark> |
+| <mark>Obligación legal (c)</mark> | <mark>Necesario para cumplir una obligación jurídica del responsable.</mark> |
+| <mark>Intereses vitales (d)</mark> | <mark>Necesario para proteger intereses vitales del interesado u otra persona física.</mark> |
+| <mark>Interés público o poderes públicos (e)</mark> | <mark>Necesario para una misión de interés público o para ejercer potestades atribuidas al responsable.</mark> |
+| <mark>Interés legítimo (f)</mark> | <mark>Necesario para intereses legítimos del responsable o de terceros, siempre que no prevalezcan los derechos e intereses del afectado.</mark> |
 
 <mark>En España, la obligación legal requiere norma de la UE o con rango de ley; la misión de interés público o el ejercicio de poderes públicos requiere una competencia atribuida por norma con rango de ley (art. 8 LOPDGDD).</mark>
 
@@ -65,7 +65,7 @@ Las autoridades públicas no pueden utilizar la base del interés legítimo para
 
 ### 2.3. Consentimiento (arts. 7–8 RGPD y 6–7 LOPDGDD)
 
-<mark>El consentimiento debe ser **libre, específico, informado e inequívoco**, mediante declaración o acción afirmativa. El silencio y las casillas premarcadas quedan excluidos. El responsable debe poder acreditarlo y su retirada ha de ser tan fácil como otorgarlo. La retirada respeta la licitud del tratamiento anterior.</mark>
+El consentimiento debe ser <mark>**libre, específico, informado e inequívoco**</mark>, mediante <mark>declaración o acción afirmativa</mark>. <mark>El silencio y las casillas premarcadas quedan excluidos</mark>. El <mark>responsable debe poder acreditarlo</mark> y su retirada ha de ser tan fácil como otorgarlo. La retirada respeta la licitud del tratamiento anterior.
 
 En servicios digitales ofrecidos directamente a menores, el RGPD fija **16 años** y permite a los Estados reducir la edad hasta **13**. En España el umbral general es **14 años**, con la excepción de los actos para los que la ley exige asistencia. Por debajo de esa edad consienten quienes ejercen la patria potestad o tutela.
 
@@ -81,7 +81,7 @@ Las condenas e infracciones penales tienen un régimen propio en el **art. 10 RG
 
 ### 3.1. Sujetos del tratamiento y distribución de responsabilidades
 
-<mark>El <u>responsable</u> determina los fines y medios. El <u>encargado</u> trata los datos por cuenta del responsable y conforme a sus instrucciones. Si determina fines y medios infringiendo el RGPD, se convierte en responsable de ese tratamiento (art. 28.10).</mark>
+El <mark><u>responsable</u> determina los fines y medios</mark>. El <mark><u>encargado</u> trata los datos por cuenta del responsable y conforme a sus instrucciones</mark>. <mark>Si determina fines y medios infringiendo el RGPD, se convierte en responsable</mark> de ese tratamiento (art. 28.10).
 
 Los <u>corresponsables</u> determinan conjuntamente fines y medios y distribuyen obligaciones en un acuerdo. El interesado puede ejercer los derechos frente a cualquiera de ellos (art. 26). El destinatario es quien recibe los datos. El representante del art. 27 es la persona física o jurídica establecida en la Unión que el operador no establecido designa por escrito cuando corresponde.
 
@@ -107,9 +107,9 @@ Los <u>corresponsables</u> determinan conjuntamente fines y medios y distribuyen
 
 | Derecho | Regla |
 | --- | --- |
-| Supresión (art. 17 RGPD) | Procede, entre otros casos, si los datos dejan de ser necesarios, se retira el consentimiento sin otra base, prospera la oposición o el tratamiento es ilícito. Hay excepciones, como la libertad de expresión, una obligación legal, la salud pública y la defensa de reclamaciones. |
-| Limitación (art. 18 RGPD) | Restringe el uso, por ejemplo, mientras se verifica la exactitud impugnada o se pondera una oposición. También puede sustituir la supresión por tratamiento ilícito si el interesado lo solicita. |
-| Bloqueo (art. 32 LOPDGDD) | Al rectificar o suprimir, se reservan los datos para exigir responsabilidades hasta la prescripción. Después se destruyen. |
+| <mark>Supresión (art. 17 RGPD)</mark> | <mark>Procede, entre otros casos, si los datos dejan de ser necesarios, se retira el consentimiento sin otra base, prospera la oposición o el tratamiento es ilícito. Hay excepciones, como la libertad de expresión, una obligación legal, la salud pública y la defensa de reclamaciones.</mark> |
+| <mark>Limitación (art. 18 RGPD)</mark> | <mark>Restringe el uso, por ejemplo, mientras se verifica la exactitud impugnada o se pondera una oposición. También puede sustituir la supresión por tratamiento ilícito si el interesado lo solicita.</mark> |
+| <mark>Bloqueo (art. 32 LOPDGDD)</mark> | <mark>Al rectificar o suprimir, se reservan los datos para exigir responsabilidades hasta la prescripción. Después se destruyen.</mark> |
 
 Cuando el bloqueo técnico es imposible o su adaptación tiene un coste desproporcionado en los términos del art. 32.4, se realiza una copia segura que acredite autenticidad, fecha del bloqueo e integridad.
 
@@ -117,9 +117,9 @@ Cuando el bloqueo técnico es imposible o su adaptación tiene un coste despropo
 
 | Derecho | Régimen |
 | --- | --- |
-| Portabilidad (20 RGPD, 17 LOPDGDD) | Recibir los datos facilitados en formato estructurado, de uso común y lectura mecánica, y transmitirlos a otro responsable, directamente si es técnicamente posible. Requiere tratamiento automatizado basado en consentimiento o contrato y respeta los derechos de terceros. Quedan fuera las misiones de interés público y el ejercicio de poderes públicos. |
-| Oposición (21 RGPD, 18 LOPDGDD) | Por situación personal, frente a tratamientos de interés público o legítimo, incluido perfilado. Se cesa salvo motivos legítimos imperiosos prevalentes o reclamaciones. En mercadotecnia directa, oposición sin motivación y cese del tratamiento para esa finalidad. |
-| Decisiones automatizadas (22 RGPD) | Derecho a no quedar sometido a decisiones exclusivamente automatizadas con efectos jurídicos o significativos equivalentes. Excepciones: necesidad contractual, autorización legal con garantías o consentimiento explícito. En contrato y consentimiento, intervención humana, expresión del punto de vista e impugnación. |
+| <mark>Portabilidad (20 RGPD, 17 LOPDGDD)</mark> | Recibir los datos facilitados en <mark>formato estructurado, de uso común y lectura mecánica</mark>, y <mark>transmitirlos a otro responsable, directamente si es técnicamente posible</mark>. Requiere <mark>tratamiento automatizado basado en consentimiento o contrato</mark> y <mark>respeta los derechos de terceros</mark>. <mark>Quedan fuera las misiones de interés público y el ejercicio de poderes públicos</mark>. |
+| <mark>Oposición (21 RGPD, 18 LOPDGDD)</mark> | <mark>Por situación personal, frente a tratamientos de interés público o legítimo, incluido perfilado. Se cesa salvo motivos legítimos imperiosos prevalentes o reclamaciones. En mercadotecnia directa, oposición sin motivación y cese del tratamiento para esa finalidad.</mark> |
+| <mark>Decisiones automatizadas (22 RGPD)</mark> | <mark>Derecho a no quedar sometido a decisiones exclusivamente automatizadas con efectos jurídicos o significativos equivalentes. Excepciones: necesidad contractual, autorización legal con garantías o consentimiento explícito. En contrato y consentimiento, intervención humana, expresión del punto de vista e impugnación.</mark> |
 
 Si una decisión del art. 22.2 se basa en categorías especiales de datos, se exige consentimiento explícito o una habilitación por interés público esencial, junto con medidas de salvaguardia (arts. 9.2.a, 9.2.g y 22.4 RGPD).
 
@@ -143,8 +143,8 @@ También pueden actuar las personas expresamente designadas por el fallecido y, 
 
 | Garantía | Finalidad |
 | --- | --- |
-| Protección desde el diseño | Integrar las garantías al determinar los medios de tratamiento y durante su ejecución. |
-| Protección por defecto | Limitar cantidad de datos, alcance, conservación y accesibilidad a lo necesario para cada finalidad. |
+| <mark>Protección desde el diseño</mark> | <mark>Integrar las garantías al determinar los medios de tratamiento y durante su ejecución.</mark> |
+| <mark>Protección por defecto</mark> | <mark>Limitar cantidad de datos, alcance, conservación y accesibilidad a lo necesario para cada finalidad.</mark> |
 
 ### 5.2. Contrato de encargo (art. 28 RGPD)
 
@@ -170,7 +170,7 @@ La excepción para organizaciones con menos de **250 trabajadores** solo alcanza
 | --- | --- |
 | <mark>Encargado al responsable</mark> | <mark>Sin dilación indebida desde que tenga constancia.</mark> |
 | <mark>Responsable a la autoridad</mark> | <mark>Sin dilación indebida y, si es posible, dentro de **72 horas** desde que tenga constancia, salvo que sea improbable un riesgo para los derechos y libertades de las personas. Si se retrasa, explica los motivos.</mark> |
-| <mark>Responsable a las personas afectadas</mark> | <mark>Sin dilación indebida si es probable un **alto riesgo** para sus derechos y libertades. El art. 34.3 exime, entre otros supuestos, si los datos eran ininteligibles gracias a medidas como el cifrado o el alto riesgo ha desaparecido. Si el esfuerzo es desproporcionado, procede una comunicación pública o equivalente.</mark> |
+| <mark>Responsable a las personas afectadas</mark> | <mark>Sin dilación indebida si es probable un **alto riesgo**</mark> para sus derechos y libertades. El art. 34.3 exime, entre otros supuestos, si los <mark>datos eran ininteligibles gracias a medidas como el cifrado</mark> o el <mark>alto riesgo ha desaparecido</mark>. Si el <mark>esfuerzo es desproporcionado</mark>, procede una <mark>comunicación pública o equivalente</mark>. |
 
 El responsable documenta **todas** las brechas, con hechos, efectos y medidas de corrección, aunque no deba notificarlas (art. 33.5).
 
@@ -180,7 +180,7 @@ El responsable documenta **todas** las brechas, con hechos, efectos y medidas de
 
 ### 5.7. Códigos de conducta, certificación y acreditación (arts. 40–43 RGPD y 38–39 LOPDGDD)
 
-<mark>Los códigos de conducta concretan la aplicación del RGPD en determinados sectores. La certificación es voluntaria, dura hasta **3 años** y puede renovarse mientras se cumplan los requisitos (art. 42). La certificación no altera la responsabilidad del responsable ni del encargado.</mark>
+Los <mark>códigos de conducta</mark> concretan la aplicación del RGPD en <mark>determinados sectores</mark>. La <mark>certificación es voluntaria, dura hasta **3 años**</mark> y <mark>puede renovarse mientras se cumplan los requisitos</mark> (art. 42). La certificación no altera la responsabilidad del responsable ni del encargado.
 
 ## 6. Tratamientos específicos y transferencias internacionales
 
@@ -248,8 +248,8 @@ La Presidencia y su Adjunto se nombran por real decreto conforme al procedimient
 
 | Grupo de infracciones | Multa máxima |
 | --- | --- |
-| Obligaciones de responsables y encargados, seguridad, DPD, certificación y otros supuestos del art. 83.4 | 10 millones de euros o, para empresas, 2 % del volumen de negocio total anual global del ejercicio financiero anterior, si es superior. |
-| Principios, bases jurídicas, derechos, transferencias internacionales y supuestos de los arts. 83.5–6, incluido incumplimiento de órdenes de la autoridad | 20 millones de euros o, para empresas, 4 % del volumen de negocio total anual global del ejercicio financiero anterior, si es superior. |
+| <mark>Obligaciones de responsables y encargados, seguridad, DPD, certificación y otros supuestos del art. 83.4</mark> | <mark>10 millones de euros o, para empresas, 2 % del volumen de negocio total anual global del ejercicio financiero anterior, si es superior.</mark> |
+| <mark>Principios, bases jurídicas, derechos, transferencias internacionales y supuestos de los arts. 83.5–6, incluido incumplimiento de órdenes de la autoridad</mark> | <mark>20 millones de euros o, para empresas, 4 % del volumen de negocio total anual global del ejercicio financiero anterior, si es superior.</mark> |
 
 <mark>Si una misma operación o varias operaciones vinculadas infringen distintas disposiciones de forma dolosa o negligente, la multa total tiene como tope el de la infracción más grave (art. 83.3).</mark> La cuantía depende de naturaleza, gravedad, duración, intencionalidad o negligencia, daños, cooperación, reincidencia y demás criterios legales. El art. 76 LOPDGDD añade factores como beneficios obtenidos, afectación de menores y designación voluntaria de DPD. Si la AEPD impone a una persona jurídica una sanción superior a un millón de euros, se publica en el BOE su identificación, infracción e importe.
 
@@ -261,17 +261,17 @@ La ley española clasifica las infracciones a efectos de prescripción, sin sust
 
 | Gravedad | Ejemplos | Prescripción |
 | --- | --- | --- |
-| Muy grave (72) | Vulneración sustancial de principios, tratamiento sin base jurídica, tratamiento ilícito de categorías especiales, vulneraciones graves de derechos o transferencias contrarias al RGPD. | 3 años |
-| Grave (73) | Falta de contrato de encargo, de medidas de seguridad exigibles, de EIPD o de designación de DPD obligatorio, entre otras. | 2 años |
-| Leve (74) | Incumplimientos principalmente formales, como determinados defectos informativos, documentales o de comunicación del DPD. | 1 año |
+| <mark>Muy grave (72)</mark> | <mark>Vulneración sustancial de principios, tratamiento sin base jurídica, tratamiento ilícito de categorías especiales, vulneraciones graves de derechos o transferencias contrarias al RGPD.</mark> | <mark>3 años</mark> |
+| <mark>Grave (73)</mark> | <mark>Falta de contrato de encargo, de medidas de seguridad exigibles, de EIPD o de designación de DPD obligatorio, entre otras.</mark> | <mark>2 años</mark> |
+| <mark>Leve (74)</mark> | <mark>Incumplimientos principalmente formales, como determinados defectos informativos, documentales o de comunicación del DPD.</mark> | <mark>1 año</mark> |
 
 #### 8.2.2. Sanciones
 
 | Importe | Prescripción |
 | --- | --- |
-| Hasta 40.000 € | 1 año |
-| 40.001–300.000 € | 2 años |
-| Más de 300.000 € | 3 años |
+| <mark>Hasta 40.000 €</mark> | <mark>1 año</mark> |
+| <mark>40.001–300.000 €</mark> | <mark>2 años</mark> |
+| <mark>Más de 300.000 €</mark> | <mark>3 años</mark> |
 
 <mark>La prescripción de la infracción comienza con su comisión; la de la sanción, al día siguiente de que la resolución sea ejecutable o finalice el plazo de recurso.</mark> Interrumpe la prescripción el inicio del procedimiento sancionador o de ejecución, respectivamente, con conocimiento del interesado. Vuelve a transcurrir el plazo si queda paralizado más de seis meses por causa no imputable al infractor.
 
@@ -289,20 +289,20 @@ Las actuaciones y resoluciones se comunican al Defensor del Pueblo o institució
 
 | Art. LOPDGDD | Derecho o garantía |
 | --- | --- |
-| 79 | Los derechos constitucionales y de los tratados son plenamente aplicables en Internet. |
-| 80–82 | Neutralidad de Internet, acceso universal y seguridad digital. |
-| 83–84 | Educación digital y protección de menores en Internet. |
+| <mark>79</mark> | <mark>Los derechos constitucionales y de los tratados son plenamente aplicables en Internet.</mark> |
+| <mark>80–82</mark> | <mark>Neutralidad de Internet, acceso universal y seguridad digital.</mark> |
+| <mark>83–84</mark> | <mark>Educación digital y protección de menores en Internet.</mark> |
 | <mark>85–86</mark> | <mark>Rectificación en Internet y aviso visible de actualización si hechos posteriores dejan desfasada una noticia y causan perjuicio a la persona afectada, previa solicitud motivada.</mark> |
 
 ### 9.2. Derechos digitales en el ámbito laboral (arts. 87–91)
 
 | Art. LOPDGDD | Regla |
 | --- | --- |
-| 87 | Intimidad en dispositivos de trabajo. El empleador establece criterios de uso e informa. |
+| <mark>87</mark> | <mark>Intimidad en dispositivos de trabajo. El empleador establece criterios de uso e informa.</mark> |
 | <mark>88</mark> | <mark>Desconexión digital fuera del tiempo de trabajo. Política interna previa audiencia de la representación de los trabajadores.</mark> |
-| 89 | Videovigilancia laboral con información previa. Quedan excluidos vestuarios, aseos, comedores y lugares análogos de descanso o esparcimiento. |
-| 90 | Geolocalización: información previa, expresa, clara e inequívoca sobre su existencia y características. |
-| 91 | Garantías adicionales por negociación colectiva. |
+| <mark>89</mark> | <mark>Videovigilancia laboral con información previa. Quedan excluidos vestuarios, aseos, comedores y lugares análogos de descanso o esparcimiento.</mark> |
+| <mark>90</mark> | <mark>Geolocalización: información previa, expresa, clara e inequívoca sobre su existencia y características.</mark> |
+| <mark>91</mark> | <mark>Garantías adicionales por negociación colectiva.</mark> |
 
 ### 9.3. Menores, olvido, portabilidad y testamento digital (arts. 92–97)
 
@@ -339,9 +339,9 @@ El Reglamento se aplica a proveedores que introducen sistemas o modelos en el me
 
 | Sujeto | Función |
 | --- | --- |
-| Proveedor | Desarrolla o encarga el desarrollo y comercializa el sistema o modelo bajo su nombre o marca, o pone en servicio el sistema. |
-| Responsable del despliegue | Utiliza el sistema bajo su autoridad, fuera del uso personal no profesional. |
-| Importador y distribuidor | El importador introduce un sistema de un proveedor externo en la UE. El distribuidor lo comercializa dentro de la cadena de suministro. |
+| <mark>Proveedor</mark> | <mark>Desarrolla o encarga el desarrollo y comercializa el sistema o modelo bajo su nombre o marca, o pone en servicio el sistema.</mark> |
+| <mark>Responsable del despliegue</mark> | <mark>Utiliza el sistema bajo su autoridad, fuera del uso personal no profesional.</mark> |
+| <mark>Importador y distribuidor</mark> | <mark>El importador introduce un sistema de un proveedor externo en la UE. El distribuidor lo comercializa dentro de la cadena de suministro.</mark> |
 
 <mark>El art. 4 exige que proveedores y responsables del despliegue adopten medidas de apoyo a la <u>alfabetización en IA</u> del personal y de quienes operen los sistemas en su nombre, según el contexto de uso.</mark>
 
@@ -355,14 +355,14 @@ El Reglamento se aplica a proveedores que introducen sistemas o modelos en el me
 
 | Práctica | Alcance |
 | --- | --- |
-| Manipulación o engaño | Distorsión sustancial del comportamiento con daños significativos reales o previsibles, en las condiciones del artículo. |
-| Explotación de vulnerabilidades | Aprovechamiento de edad, discapacidad o situación social o económica con los efectos perjudiciales previstos. |
-| Puntuación social | Clasificación que produce un trato perjudicial ajeno al contexto, injustificado o desproporcionado. |
-| Predicción delictiva | Riesgo de delito basado exclusivamente en perfiles o rasgos personales, con la salvedad de apoyo a evaluaciones humanas basadas en hechos objetivos. |
-| Reconocimiento facial | Extracción indiscriminada de imágenes de Internet o videovigilancia para crear o ampliar bases de reconocimiento facial. |
-| Reconocimiento de emociones | En el trabajo o centros educativos, salvo fines médicos o de seguridad. |
-| Categorización biométrica | Inferencia de determinadas categorías sensibles, con las excepciones legales. |
-| Identificación biométrica remota en tiempo real | En espacios de acceso público con fines policiales, salvo excepciones estrictamente tasadas. |
+| <mark>Manipulación o engaño</mark> | <mark>Distorsión sustancial del comportamiento con daños significativos reales o previsibles, en las condiciones del artículo.</mark> |
+| <mark>Explotación de vulnerabilidades</mark> | <mark>Aprovechamiento de edad, discapacidad o situación social o económica con los efectos perjudiciales previstos.</mark> |
+| <mark>Puntuación social</mark> | <mark>Clasificación que produce un trato perjudicial ajeno al contexto, injustificado o desproporcionado.</mark> |
+| <mark>Predicción delictiva</mark> | <mark>Riesgo de delito basado exclusivamente en perfiles o rasgos personales, con la salvedad de apoyo a evaluaciones humanas basadas en hechos objetivos.</mark> |
+| <mark>Reconocimiento facial</mark> | <mark>Extracción indiscriminada de imágenes de Internet o videovigilancia para crear o ampliar bases de reconocimiento facial.</mark> |
+| <mark>Reconocimiento de emociones</mark> | <mark>En el trabajo o centros educativos, salvo fines médicos o de seguridad.</mark> |
+| <mark>Categorización biométrica</mark> | <mark>Inferencia de determinadas categorías sensibles, con las excepciones legales.</mark> |
+| <mark>Identificación biométrica remota en tiempo real</mark> | <mark>En espacios de acceso público con fines policiales, salvo excepciones estrictamente tasadas.</mark> |
 
 <mark>Desde el **2 de diciembre de 2026** se aplican también las prohibiciones introducidas por el Reglamento (UE) 2026/1744 relativas a la generación o manipulación de material íntimo sexualmente explícito sin consentimiento y material de abuso sexual infantil, según los supuestos y excepciones del art. 5 modificado.</mark>
 
@@ -370,8 +370,8 @@ El Reglamento se aplica a proveedores que introducen sistemas o modelos en el me
 
 | Vía | Cuándo es de alto riesgo |
 | --- | --- |
-| Art. 6.1 y anexo I | El sistema es un producto regulado o componente de su seguridad y el producto requiere evaluación de conformidad por tercero. |
-| Art. 6.2 y anexo III | El uso está enumerado en el anexo, como biometría, infraestructuras críticas, educación, empleo, servicios esenciales, policía, migración, justicia o procesos democráticos. |
+| <mark>Art. 6.1 y anexo I</mark> | <mark>El sistema es un producto regulado o componente de su seguridad y el producto requiere evaluación de conformidad por tercero.</mark> |
+| <mark>Art. 6.2 y anexo III</mark> | <mark>El uso está enumerado en el anexo, como biometría, infraestructuras críticas, educación, empleo, servicios esenciales, policía, migración, justicia o procesos democráticos.</mark> |
 
 <mark>Un uso del anexo III puede quedar fuera del alto riesgo si cumple las condiciones del art. 6.3. Si el sistema elabora perfiles de personas físicas, se considera de **alto riesgo**.</mark> Cuando el proveedor aplica la excepción, documenta la evaluación y registra el sistema conforme al art. 49.2.
 
@@ -381,8 +381,8 @@ El Reglamento se aplica a proveedores que introducen sistemas o modelos en el me
 
 | Proveedor (art. 16 y ss.) | Responsable del despliegue (art. 26) |
 | --- | --- |
-| Garantiza la evaluación de conformidad, el marcado CE y el registro cuando procedan. | Sigue las instrucciones, asigna supervisión humana y vigila el funcionamiento. |
-| Mantiene la documentación y el sistema de calidad, adopta medidas correctoras y coopera con las autoridades. | Conserva los registros automáticos bajo su control al menos **6 meses**, salvo que la normativa aplicable disponga otra cosa. Informa de riesgos e incidentes en los supuestos legales. |
+| <mark>Garantiza la evaluación de conformidad, el marcado CE y el registro cuando procedan.</mark> | <mark>Sigue las instrucciones, asigna supervisión humana y vigila el funcionamiento.</mark> |
+| <mark>Mantiene la documentación y el sistema de calidad, adopta medidas correctoras y coopera con las autoridades.</mark> | <mark>Conserva los registros automáticos bajo su control al menos **6 meses**, salvo que la normativa aplicable disponga otra cosa. Informa de riesgos e incidentes en los supuestos legales.</mark> |
 
 <mark>El art. 27 exige al responsable del despliegue una **evaluación de impacto sobre los derechos fundamentales** antes del primer uso en determinados casos del anexo III.</mark> Afecta a organismos de Derecho público y entidades privadas que prestan servicios públicos, salvo los sistemas para infraestructuras críticas, y a usos de evaluación de solvencia o calificación crediticia y de evaluación de riesgos y fijación de precios en seguros de vida y salud. Si una evaluación de impacto de protección de datos ya cubre parte de esas obligaciones, la evaluación de derechos fundamentales la complementa (art. 27.4). <mark>Para los sistemas de alto riesgo del anexo III, esta obligación se aplica desde el **2 de diciembre de 2027** en los términos del art. 113.c.i.</mark>
 
@@ -390,11 +390,11 @@ El Reglamento se aplica a proveedores que introducen sistemas o modelos en el me
 
 | Supuesto | Obligación principal |
 | --- | --- |
-| Interacción directa | El proveedor garantiza la información sobre el carácter artificial, salvo excepciones. |
-| Contenido sintético de audio, imagen, vídeo o texto | Marcado detectable y legible por máquina por el proveedor, en los casos previstos. |
-| Reconocimiento de emociones o categorización biométrica | Información a las personas expuestas por el responsable del despliegue. |
-| Ultrafalsificaciones (deepfakes) | Revelación del carácter artificial o manipulado por el responsable del despliegue, con especialidades legales. |
-| Texto de interés público | Información sobre generación o manipulación artificial, con las excepciones legales de revisión humana y responsabilidad editorial. |
+| <mark>Interacción directa</mark> | <mark>El proveedor garantiza la información sobre el carácter artificial, salvo excepciones.</mark> |
+| <mark>Contenido sintético de audio, imagen, vídeo o texto</mark> | <mark>Marcado detectable y legible por máquina por el proveedor, en los casos previstos.</mark> |
+| <mark>Reconocimiento de emociones o categorización biométrica</mark> | <mark>Información a las personas expuestas por el responsable del despliegue.</mark> |
+| <mark>Ultrafalsificaciones (deepfakes)</mark> | <mark>Revelación del carácter artificial o manipulado por el responsable del despliegue, con especialidades legales.</mark> |
+| <mark>Texto de interés público</mark> | <mark>Información sobre generación o manipulación artificial, con las excepciones legales de revisión humana y responsabilidad editorial.</mark> |
 
 <mark>La información a las personas se facilita de forma clara y accesible a más tardar en la primera interacción o exposición (art. 50.5).</mark> Los proveedores de sistemas que generan contenido sintético comercializados antes del 2 de agosto de 2026 debían adaptarse al marcado del art. 50.2 a más tardar el **2 de diciembre de 2026** (art. 111.4). Las directrices de la Comisión orientan la interpretación del art. 50.
 
@@ -424,9 +424,9 @@ Los proveedores de modelos con <u>riesgo sistémico</u> deben evaluar el modelo,
 
 | Infracción (art. 99) | Importe máximo | Porcentaje máximo para empresas |
 | --- | --- | --- |
-| Prácticas prohibidas | 35 millones de euros | 7 % |
-| Obligaciones enumeradas en el art. 99.4 | 15 millones de euros | 3 % |
-| Información inexacta, incompleta o engañosa ante solicitud de autoridades u organismos competentes | 7,5 millones de euros | 1 % |
+| <mark>Prácticas prohibidas</mark> | <mark>35 millones de euros</mark> | <mark>7 %</mark> |
+| <mark>Obligaciones enumeradas en el art. 99.4</mark> | <mark>15 millones de euros</mark> | <mark>3 %</mark> |
+| <mark>Información inexacta, incompleta o engañosa ante solicitud de autoridades u organismos competentes</mark> | <mark>7,5 millones de euros</mark> | <mark>1 %</mark> |
 
 <mark>El porcentaje se calcula sobre el volumen de negocios mundial del ejercicio financiero anterior. Para empresas se aplica, como regla general, el mayor de ambos límites.</mark> Para pymes, incluidas las empresas emergentes, se aplica el menor (art. 99.6). Para pequeñas empresas de mediana capitalización se aplica el menor solo en las multas de los apartados 4 y 5 (art. 99.6 bis).
 

@@ -18,11 +18,11 @@
 
 | Sigla | Significado y función |
 | --- | --- |
-| JDK | Java Development Kit: compilador, herramientas, bibliotecas y entorno de ejecución. |
-| JRE | Java Runtime Environment: JVM y bibliotecas de ejecución. No siempre se distribuye por separado. |
-| JVM | Java Virtual Machine: carga, verifica y ejecuta bytecode. |
-| JIT | Just-In-Time: compilación de bytecode a código nativo durante la ejecución. |
-| GC | Garbage Collector: recupera memoria de objetos que ya no son alcanzables. |
+| <mark>JDK</mark> | <mark>Java Development Kit: compilador, herramientas, bibliotecas y entorno de ejecución.</mark> |
+| <mark>JRE</mark> | <mark>Java Runtime Environment: JVM y bibliotecas de ejecución. No siempre se distribuye por separado.</mark> |
+| <mark>JVM</mark> | <mark>Java Virtual Machine: carga, verifica y ejecuta bytecode.</mark> |
+| <mark>JIT</mark> | <mark>Just-In-Time: compilación de bytecode a código nativo durante la ejecución.</mark> |
+| <mark>GC</mark> | <mark>Garbage Collector: recupera memoria de objetos que ya no son alcanzables.</mark> |
 
 ![Relación entre JDK, entorno de ejecución y JVM.](../../recursos/imagenes/jdk-jre-jvm-contenedores.svg)
 
@@ -34,28 +34,28 @@ GraalVM Native Image aplica compilación anticipada (AOT, Ahead-of-Time) al byte
 
 | Herramienta | Función |
 | --- | --- |
-| `javac` / `java` | Compilar / ejecutar. |
-| `jar` / `jarsigner` | Empaquetar / firmar y verificar archivos JAR. |
+| <mark>`javac` / `java`</mark> | <mark>Compilar / ejecutar.</mark> |
+| <mark>`jar` / `jarsigner`</mark> | <mark>Empaquetar / firmar y verificar archivos JAR.</mark> |
 | <mark>`javap`</mark> | <mark>Mostrar información y desensamblar bytecode de archivos `.class`.</mark> |
-| `javadoc` | Generar documentación de las API. |
-| `jdb` | Depurar aplicaciones. |
+| <mark>`javadoc`</mark> | <mark>Generar documentación de las API.</mark> |
+| <mark>`jdb`</mark> | <mark>Depurar aplicaciones.</mark> |
 | <mark>`jshell`</mark> | <mark>Entorno interactivo REPL (Read-Eval-Print Loop), desde Java 9.</mark> |
 | `jlink` | Construir imágenes de ejecución modulares. |
 | `jdeps` / `jdeprscan` | Analizar dependencias / detectar API obsoletas. |
-| `keytool` | Administrar claves y certificados. |
+| <mark>`keytool`</mark> | <mark>Administrar claves y certificados.</mark> |
 | `jconsole` / `jcmd` | Monitorizar y diagnosticar la JVM. |
 | `rmiregistry` | Registro para localizar objetos remotos RMI. |
 
-<mark>El classpath localiza clases y bibliotecas; el module path localiza módulos. Java 9 incorporó el Java Platform Module System (JPMS), con descriptores `module-info.java`. Un cargador de clases (class loader) incorpora clases a la JVM.</mark>
+El <mark>classpath localiza clases y bibliotecas</mark>; el <mark>module path localiza módulos</mark>. <mark>Java 9 incorporó el Java Platform Module System (JPMS)</mark>, con descriptores <mark>`module-info.java`</mark>. Un cargador de clases (<mark>class loader</mark>) incorpora clases a la JVM.
 
 | Versión | Hitos |
 | --- | --- |
-| Java 8 | Lambdas, Stream API y `java.time`. |
-| Java 9 | JPMS, JShell y jlink. |
+| <mark>Java 8</mark> | <mark>Lambdas, Stream API y `java.time`.</mark> |
+| <mark>Java 9</mark> | <mark>JPMS, JShell y jlink.</mark> |
 | <mark>Java 11</mark> | <mark>Cliente HTTP estándar; retirada de módulos Java EE y CORBA del JDK 11, incluidas las herramientas `wsimport` y `xjc`.</mark> |
-| Java 17 | Versión LTS (Long-Term Support); clases selladas. |
-| Java 21 | LTS; hilos virtuales definitivos (JEP 444). |
-| Java 25 | LTS; mantiene la evolución de la plataforma SE. |
+| <mark>Java 17</mark> | <mark>Versión LTS (Long-Term Support); clases selladas.</mark> |
+| <mark>Java 21</mark> | <mark>LTS; hilos virtuales definitivos (JEP 444).</mark> |
+| <mark>Java 25</mark> | <mark>LTS; mantiene la evolución de la plataforma SE.</mark> |
 
 LTS designa versiones con soporte prolongado según la política del distribuidor, no un requisito general de Jakarta EE.
 
@@ -63,18 +63,18 @@ LTS designa versiones con soporte prolongado según la política del distribuido
 
 | Concepto | Java |
 | --- | --- |
-| Tipos primitivos | `byte` (8 bits), `short` (16), `int` (32), `long` (64), `float` (32), `double` (64), `char` (unidad UTF-16 de 16 bits) y `boolean`. |
-| Referencias | Clases, interfaces y arrays; `null` indica ausencia de referencia. |
-| Envoltorios | `Byte`, `Short`, `Integer`, `Long`, `Float`, `Double`, `Character` y `Boolean`; boxing y unboxing. |
-| Parámetros | Siempre por valor, incluida la copia de una referencia a un objeto. |
-| Cadenas | `String` es inmutable; `StringBuilder` permite construir texto modificable. |
-| Comparación | `==` compara valores primitivos o identidad de referencias; `equals()` expresa igualdad lógica según implementación. |
-| Herencia | Una superclase directa (`extends`); varias interfaces (`implements`). |
-| Visibilidad | `public`, `protected`, `private` y acceso de paquete si no se indica modificador. |
-| Modificadores | `static` (miembro de clase), `final` (restricción de reasignación, sobrescritura o herencia según elemento), `abstract`, `native`, `transient` y `volatile`. |
-| Excepciones | Las comprobadas deben capturarse o declararse; `RuntimeException` y `Error` no están sujetas a esa obligación. |
+| <mark>Tipos primitivos</mark> | <mark>`byte` (8 bits), `short` (16), `int` (32), `long` (64), `float` (32), `double` (64), `char` (unidad UTF-16 de 16 bits) y `boolean`.</mark> |
+| <mark>Referencias</mark> | <mark>Clases, interfaces y arrays; `null` indica ausencia de referencia.</mark> |
+| <mark>Envoltorios</mark> | <mark>`Byte`, `Short`, `Integer`, `Long`, `Float`, `Double`, `Character` y `Boolean`; boxing y unboxing.</mark> |
+| <mark>Parámetros</mark> | <mark>Siempre por valor, incluida la copia de una referencia a un objeto.</mark> |
+| <mark>Cadenas</mark> | <mark>`String` es inmutable; `StringBuilder` permite construir texto modificable.</mark> |
+| <mark>Comparación</mark> | <mark>`==` compara valores primitivos o identidad de referencias; `equals()` expresa igualdad lógica según implementación.</mark> |
+| <mark>Herencia</mark> | <mark>Una superclase directa (`extends`); varias interfaces (`implements`).</mark> |
+| <mark>Visibilidad</mark> | <mark>`public`, `protected`, `private` y acceso de paquete si no se indica modificador.</mark> |
+| <mark>Modificadores</mark> | <mark>`static` (miembro de clase), `final` (restricción de reasignación, sobrescritura o herencia según elemento), `abstract`, `native`, `transient` y `volatile`.</mark> |
+| <mark>Excepciones</mark> | <mark>Las comprobadas deben capturarse o declararse; `RuntimeException` y `Error` no están sujetas a esa obligación.</mark> |
 
-<mark>En Java 17, el punto de entrada tradicional es `public static void main(String[] args)`. Los argumentos no incluyen el nombre del programa. La declaración `package` identifica el paquete y `import` permite utilizar nombres simples de otros paquetes. `java.lang` se importa implícitamente.</mark>
+En Java 17, el punto de entrada tradicional es <mark>`public static void main(String[] args)`</mark>. Los <mark>argumentos no incluyen el nombre del programa</mark>. La declaración <mark>`package` identifica el paquete</mark> y <mark>`import` permite utilizar nombres simples de otros paquetes</mark>. <mark>`java.lang` se importa implícitamente</mark>.
 
 La sentencia `try-with-resources` cierra recursos que implementan `AutoCloseable`. `finally` permite ejecutar tareas de limpieza en condiciones normales de ejecución; la recolección de basura no sustituye el cierre de conexiones o archivos.
 
@@ -84,12 +84,12 @@ La sentencia `try-with-resources` cierra recursos que implementan `AutoCloseable
 
 | Contrato | Características |
 | --- | --- |
-| `Iterable` | Permite recorrer elementos mediante `iterator()`. |
-| `Collection` | Base de `List`, `Set` y `Queue`; operaciones `add()`, `remove()`, `size()` y `contains()`. |
-| `List` | Secuencia ordenada con repetidos; `ArrayList`, `LinkedList`; acceso `get()`. |
+| <mark>`Iterable`</mark> | <mark>Permite recorrer elementos mediante `iterator()`.</mark> |
+| <mark>`Collection`</mark> | <mark>Base de `List`, `Set` y `Queue`; operaciones `add()`, `remove()`, `size()` y `contains()`.</mark> |
+| <mark>`List`</mark> | <mark>Secuencia ordenada con repetidos; `ArrayList`, `LinkedList`; acceso `get()`.</mark> |
 | <mark>`Set`</mark> | <mark>Sin duplicados; `HashSet` sin orden garantizado, `TreeSet` ordenado.</mark> |
-| `Queue` / `Deque` | Cola / cola de doble extremo; `offer()`, `poll()`, `peek()`. |
-| `Map` | Claves y valores; no extiende `Collection`. `HashMap`, `TreeMap` y `LinkedHashMap`. |
+| <mark>`Queue` / `Deque`</mark> | <mark>Cola / cola de doble extremo; `offer()`, `poll()`, `peek()`.</mark> |
+| <mark>`Map`</mark> | <mark>Claves y valores; no extiende `Collection`. `HashMap`, `TreeMap` y `LinkedHashMap`.</mark> |
 
 `Map` proporciona `put()`, `get()`, `containsKey()`, `keySet()`, `values()` y `entrySet()`. `LinkedList` también implementa `Deque`; `ArrayDeque` permite implementar pilas y colas.
 
@@ -101,26 +101,26 @@ Las expresiones lambda implementan interfaces funcionales, como `Predicate<T>`, 
 
 | Operación | Función |
 | --- | --- |
-| `filter()` | Seleccionar elementos que cumplen un predicado. |
-| `map()` | Transformar elementos. |
-| `sorted()` / `distinct()` | Ordenar / eliminar repetidos. |
-| `reduce()` / `collect()` | Combinar resultados / agruparlos. |
-| `count()` / `forEach()` | Contar / realizar una acción por elemento. |
-| `forEachOrdered()` | Realizar una acción por elemento siguiendo el orden de encuentro, si la secuencia lo tiene definido. |
+| <mark>`filter()`</mark> | <mark>Seleccionar elementos que cumplen un predicado.</mark> |
+| <mark>`map()`</mark> | <mark>Transformar elementos.</mark> |
+| <mark>`sorted()` / `distinct()`</mark> | <mark>Ordenar / eliminar repetidos.</mark> |
+| <mark>`reduce()` / `collect()`</mark> | <mark>Combinar resultados / agruparlos.</mark> |
+| <mark>`count()` / `forEach()`</mark> | <mark>Contar / realizar una acción por elemento.</mark> |
+| <mark>`forEachOrdered()`</mark> | <mark>Realizar una acción por elemento siguiendo el orden de encuentro, si la secuencia lo tiene definido.</mark> |
 
 ### 1.5. Bibliotecas estándar y herramientas externas
 
 | Paquete | Función y ejemplos |
 | --- | --- |
-| `java.lang` | `Object`, `String`, `Math`, `System`, `Thread`. |
-| `java.util` | Colecciones, `Scanner`, `Optional`. |
-| `java.io` / `java.nio.file` | Flujos, archivos, `Path` y `Files`. |
-| `java.net` | `Socket`, `ServerSocket`, `URL`, `URI`. |
-| `java.net.http` | Cliente `java.net.http.HttpClient`, `HttpRequest` y `HttpResponse` desde Java 11. |
-| `java.sql` / `javax.sql` | JDBC, `Connection` y `DataSource`. |
-| `javax.naming` | JNDI, `InitialContext`. |
-| `java.time` | `LocalDate`, `LocalTime`, `LocalDateTime`, `Instant`, `ZonedDateTime`. |
-| `java.util.concurrent` | Tareas, ejecutores, sincronización. |
+| <mark>`java.lang`</mark> | <mark>`Object`, `String`, `Math`, `System`, `Thread`.</mark> |
+| <mark>`java.util`</mark> | <mark>Colecciones, `Scanner`, `Optional`.</mark> |
+| <mark>`java.io` / `java.nio.file`</mark> | <mark>Flujos, archivos, `Path` y `Files`.</mark> |
+| <mark>`java.net`</mark> | <mark>`Socket`, `ServerSocket`, `URL`, `URI`.</mark> |
+| <mark>`java.net.http`</mark> | <mark>Cliente `java.net.http.HttpClient`, `HttpRequest` y `HttpResponse` desde Java 11.</mark> |
+| <mark>`java.sql` / `javax.sql`</mark> | <mark>JDBC, `Connection` y `DataSource`.</mark> |
+| <mark>`javax.naming`</mark> | <mark>JNDI, `InitialContext`.</mark> |
+| <mark>`java.time`</mark> | <mark>`LocalDate`, `LocalTime`, `LocalDateTime`, `Instant`, `ZonedDateTime`.</mark> |
+| <mark>`java.util.concurrent`</mark> | <mark>Tareas, ejecutores, sincronización.</mark> |
 | `java.util.regex` / `java.util.logging` | Expresiones regulares / registro. |
 | `java.security` / `javax.crypto` | Seguridad y criptografía. |
 | `javax.xml.parsers` / `javax.xml.stream` | XML: DOM, SAX y StAX. |
@@ -133,13 +133,13 @@ Las expresiones lambda implementan interfaces funcionales, como `Predicate<T>`, 
 | --- | --- |
 | <mark>Spring Framework / Spring Boot</mark> | <mark>Inversión de control, desarrollo web y autoconfiguración; no son Jakarta EE.</mark> |
 | <mark>Hibernate ORM / EclipseLink</mark> | <mark>Implementaciones de persistencia JPA.</mark> |
-| Jackson / Gson | Procesamiento JSON. |
-| JDOM | Modelo de objetos XML para Java. |
-| Apache HttpComponents / Commons IO | Cliente HTTP y utilidades de entrada/salida. |
-| SLF4J / Logback / Log4j 2 | Fachada de registro / implementaciones o sistemas de registro. |
-| JUnit / Mockito / JMeter | Pruebas unitarias, dobles de prueba y pruebas de carga. |
-| Flyway / Liquibase | Migraciones del esquema de base de datos. |
-| Apache POI / PDFBox / Tika | Documentos Office, PDF y extracción de contenido. |
+| <mark>Jackson / Gson</mark> | <mark>Procesamiento JSON.</mark> |
+| <mark>JDOM</mark> | <mark>Modelo de objetos XML para Java.</mark> |
+| <mark>Apache HttpComponents / Commons IO</mark> | <mark>Cliente HTTP y utilidades de entrada/salida.</mark> |
+| <mark>SLF4J / Logback / Log4j 2</mark> | <mark>Fachada de registro / implementaciones o sistemas de registro.</mark> |
+| <mark>JUnit / Mockito / JMeter</mark> | <mark>Pruebas unitarias, dobles de prueba y pruebas de carga.</mark> |
+| <mark>Flyway / Liquibase</mark> | <mark>Migraciones del esquema de base de datos.</mark> |
+| <mark>Apache POI / PDFBox / Tika</mark> | <mark>Documentos Office, PDF y extracción de contenido.</mark> |
 
 Spring MVC desarrolla aplicaciones web mediante MVC; Spring Data facilita el acceso a datos; Spring Security aporta autenticación y autorización. Spring Boot simplifica la configuración y ejecución de aplicaciones, habitualmente con servidor incorporado.
 
@@ -147,19 +147,19 @@ En Spring MVC, `DispatcherServlet` actúa como controlador frontal y delega en l
 
 ### 1.6. Concurrencia y tareas
 
-<mark>Un hilo es una unidad de ejecución dentro de un proceso. `Thread.start()` inicia un hilo; llamar a `run()` directamente no crea otro hilo. `join()` espera su terminación y `sleep()` suspende temporalmente el hilo actual sin liberar los monitores que posee.</mark>
+Un hilo es una unidad de ejecución dentro de un proceso. <mark>`Thread.start()` inicia un hilo</mark>; <mark>llamar a `run()` directamente no crea otro hilo</mark>. <mark>`join()` espera su terminación</mark> y <mark>`sleep()` suspende temporalmente el hilo actual sin liberar los monitores que posee</mark>.
 
 | Elemento | Función |
 | --- | --- |
-| `Runnable` | Tarea sin resultado. |
-| `Callable<V>` | Tarea con resultado y posibilidad de lanzar excepciones comprobadas. |
-| `ExecutorService` | Ejecuta tareas mediante un servicio de ejecución; puede utilizar un pool. |
-| `Future<V>` / `CompletableFuture` | Resultado futuro / composición de operaciones asíncronas. |
-| `synchronized` | Exclusión mutua mediante monitor. |
-| `wait()` / `notifyAll()` | Esperar liberando el monitor / despertar hilos en espera del mismo monitor. |
-| `volatile` | Visibilidad y orden de accesos; no convierte `i++` en operación atómica. |
-| `AtomicInteger` | Operaciones atómicas, como `incrementAndGet()`. |
-| `Semaphore` | Limita accesos simultáneos mediante permisos. |
+| <mark>`Runnable`</mark> | <mark>Tarea sin resultado.</mark> |
+| <mark>`Callable<V>`</mark> | <mark>Tarea con resultado y posibilidad de lanzar excepciones comprobadas.</mark> |
+| <mark>`ExecutorService`</mark> | <mark>Ejecuta tareas mediante un servicio de ejecución; puede utilizar un pool.</mark> |
+| <mark>`Future<V>` / `CompletableFuture`</mark> | <mark>Resultado futuro / composición de operaciones asíncronas.</mark> |
+| <mark>`synchronized`</mark> | <mark>Exclusión mutua mediante monitor.</mark> |
+| <mark>`wait()` / `notifyAll()`</mark> | <mark>Esperar liberando el monitor / despertar hilos en espera del mismo monitor.</mark> |
+| <mark>`volatile`</mark> | <mark>Visibilidad y orden de accesos; no convierte `i++` en operación atómica.</mark> |
+| <mark>`AtomicInteger`</mark> | <mark>Operaciones atómicas, como `incrementAndGet()`.</mark> |
+| <mark>`Semaphore`</mark> | <mark>Limita accesos simultáneos mediante permisos.</mark> |
 | `ReentrantLock` | Bloqueo explícito, liberado mediante `unlock()`. |
 | `ReentrantReadWriteLock` | Lectores concurrentes o escritor exclusivo. |
 | `CountDownLatch` / `CyclicBarrier` | Espera de eventos / coordinación de participantes. |
@@ -178,9 +178,9 @@ Los estados de `Thread.State` son `NEW`, `RUNNABLE`, `BLOCKED`, `WAITING`, `TIME
 
 | Archivo | Contenido |
 | --- | --- |
-| JAR (Java Archive) | Clases y recursos; biblioteca o aplicación. |
-| WAR (Web Application Archive) | Aplicación web desplegable. |
-| EAR (Enterprise Application Archive) | Aplicación empresarial con varios módulos. |
+| <mark>JAR (Java Archive)</mark> | <mark>Clases y recursos; biblioteca o aplicación.</mark> |
+| <mark>WAR (Web Application Archive)</mark> | <mark>Aplicación web desplegable.</mark> |
+| <mark>EAR (Enterprise Application Archive)</mark> | <mark>Aplicación empresarial con varios módulos.</mark> |
 
 ## 2. Arquitectura Java EE y Jakarta EE
 
@@ -190,13 +190,13 @@ Los estados de `Thread.State` son `NEW`, `RUNNABLE`, `BLOCKED`, `WAITING`, `TIME
 
 | Edición | Característica |
 | --- | --- |
-| J2EE 1.2–1.4 | Servlet, JSP, EJB y servicios empresariales clásicos. |
-| Java EE 5–8 | Anotaciones, JPA, CDI y simplificación de EJB. |
+| <mark>J2EE 1.2–1.4</mark> | <mark>Servlet, JSP, EJB y servicios empresariales clásicos.</mark> |
+| <mark>Java EE 5–8</mark> | <mark>Anotaciones, JPA, CDI y simplificación de EJB.</mark> |
 | <mark>Jakarta EE 8</mark> | <mark>Conserva las API empresariales con `javax.*`.</mark> |
 | <mark>Jakarta EE 9</mark> | <mark>Cambia las API transferidas a `jakarta.*`.</mark> |
 | Jakarta EE 9.1 | Añade compatibilidad con Java SE 11. |
 | <mark>Jakarta EE 10</mark> | <mark>Introduce Core Profile; base Java SE 11.</mark> |
-| Jakarta EE 11 | Base Java SE 17; Jakarta Persistence 3.2 y Jakarta Data 1.0; retira la especificación Managed Beans en favor de CDI. |
+| <mark>Jakarta EE 11</mark> | <mark>Base Java SE 17; Jakarta Persistence 3.2 y Jakarta Data 1.0; retira la especificación Managed Beans en favor de CDI.</mark> |
 
 El cambio de espacio de nombres no afecta a los paquetes de Java SE como `javax.sql`, `javax.naming`, `javax.swing` o `javax.crypto`. Una aplicación empresarial `javax.servlet` no es directamente compatible con un entorno que exige `jakarta.servlet` sin adaptación.
 
@@ -266,21 +266,21 @@ flowchart TD
 | --- | --- |
 | <mark>Jakarta Servlet</mark> | <mark>Peticiones y respuestas HTTP.</mark> |
 | <mark>Jakarta Pages (JSP)</mark> | <mark>Páginas dinámicas del servidor.</mark> |
-| Jakarta Faces (JSF) | Interfaces web de componentes. |
-| CDI | Contextos e inyección de dependencias. |
+| <mark>Jakarta Faces (JSF)</mark> | <mark>Interfaces web de componentes.</mark> |
+| <mark>CDI</mark> | <mark>Contextos e inyección de dependencias.</mark> |
 | <mark>Jakarta Enterprise Beans (EJB)</mark> | <mark>Componentes empresariales administrados.</mark> |
-| Jakarta Persistence (JPA) | Persistencia y mapeo objeto-relacional. |
-| Jakarta Data | Repositorios y abstracción de acceso a datos. |
-| Jakarta Transactions (JTA) | Coordinación de transacciones. |
-| Jakarta REST (JAX-RS) | Servicios REST. |
-| Jakarta Messaging (JMS) | Mensajería asíncrona. |
-| Jakarta Validation | Validación declarativa de datos. |
-| Jakarta Security | Identidad, autenticación y autorización. |
-| Jakarta WebSocket | Comunicación persistente bidireccional. |
-| JSON-P / JSON-B | Procesamiento JSON / enlace JSON con objetos. |
-| Jakarta Mail | Correo electrónico. |
-| Jakarta Batch | Procesamiento por lotes. Un paso puede leer elementos, transformarlos y escribir los resultados por bloques. |
-| Jakarta Connectors (JCA) | Integración con sistemas empresariales. |
+| <mark>Jakarta Persistence (JPA)</mark> | <mark>Persistencia y mapeo objeto-relacional.</mark> |
+| <mark>Jakarta Data</mark> | <mark>Repositorios y abstracción de acceso a datos.</mark> |
+| <mark>Jakarta Transactions (JTA)</mark> | <mark>Coordinación de transacciones.</mark> |
+| <mark>Jakarta REST (JAX-RS)</mark> | <mark>Servicios REST.</mark> |
+| <mark>Jakarta Messaging (JMS)</mark> | <mark>Mensajería asíncrona.</mark> |
+| <mark>Jakarta Validation</mark> | <mark>Validación declarativa de datos.</mark> |
+| <mark>Jakarta Security</mark> | <mark>Identidad, autenticación y autorización.</mark> |
+| <mark>Jakarta WebSocket</mark> | <mark>Comunicación persistente bidireccional.</mark> |
+| <mark>JSON-P / JSON-B</mark> | <mark>Procesamiento JSON / enlace JSON con objetos.</mark> |
+| <mark>Jakarta Mail</mark> | <mark>Correo electrónico.</mark> |
+| <mark>Jakarta Batch</mark> | <mark>Procesamiento por lotes. Un paso puede leer elementos, transformarlos y escribir los resultados por bloques.</mark> |
+| <mark>Jakarta Connectors (JCA)</mark> | <mark>Integración con sistemas empresariales.</mark> |
 
 <mark>JDBC (Java Database Connectivity) y JNDI (Java Naming and Directory Interface) pertenecen a Java SE. JNDI localiza recursos por nombre: `InitialContext.lookup()` permite obtener un `DataSource` registrado. `@Resource` inyecta recursos administrados.</mark>
 
@@ -292,14 +292,14 @@ JAX-WS (XML Web Services), JAXB (XML Binding), SAAJ (SOAP with Attachments API f
 
 | Anotación CDI | Finalidad |
 | --- | --- |
-| `@Inject` | Inyectar una dependencia. |
-| `@ApplicationScoped` | Ámbito de aplicación. |
-| `@RequestScoped` | Ámbito de petición. |
-| `@SessionScoped` | Ámbito de sesión; sujeto a requisitos de pasivación. |
-| `@Dependent` | Ciclo de vida dependiente del consumidor. |
-| `@Named` | Exponer un nombre resoluble desde Expression Language. |
-| `@Produces` | Declarar un productor de dependencias. |
-| `@Qualifier` | Definir un calificador para distinguir implementaciones. |
+| <mark>`@Inject`</mark> | <mark>Inyectar una dependencia.</mark> |
+| <mark>`@ApplicationScoped`</mark> | <mark>Ámbito de aplicación.</mark> |
+| <mark>`@RequestScoped`</mark> | <mark>Ámbito de petición.</mark> |
+| <mark>`@SessionScoped`</mark> | <mark>Ámbito de sesión; sujeto a requisitos de pasivación.</mark> |
+| <mark>`@Dependent`</mark> | <mark>Ciclo de vida dependiente del consumidor.</mark> |
+| <mark>`@Named`</mark> | <mark>Exponer un nombre resoluble desde Expression Language.</mark> |
+| <mark>`@Produces`</mark> | <mark>Declarar un productor de dependencias.</mark> |
+| <mark>`@Qualifier`</mark> | <mark>Definir un calificador para distinguir implementaciones.</mark> |
 
 `@PostConstruct` y `@PreDestroy` señalan callbacks de ciclo de vida en componentes compatibles.
 
@@ -349,12 +349,12 @@ Los EJB de sesión pueden ofrecer vistas locales o remotas. Un MDB (Message-Driv
 
 | Método | Resultado |
 | --- | --- |
-| `executeQuery()` | Devuelve un `ResultSet`. |
-| `executeUpdate()` | Devuelve número de filas afectadas o 0 para sentencias que no producen ese recuento. |
-| `execute()` | Indica si el primer resultado es un `ResultSet`. |
-| `ResultSet.next()` | Avanza a la siguiente fila. |
-| `setAutoCommit(false)` | Desactiva confirmación automática. |
-| `commit()` / `rollback()` | Confirma / revierte la transacción. |
+| <mark>`executeQuery()`</mark> | <mark>Devuelve un `ResultSet`.</mark> |
+| <mark>`executeUpdate()`</mark> | <mark>Devuelve número de filas afectadas o 0 para sentencias que no producen ese recuento.</mark> |
+| <mark>`execute()`</mark> | <mark>Indica si el primer resultado es un `ResultSet`.</mark> |
+| <mark>`ResultSet.next()`</mark> | <mark>Avanza a la siguiente fila.</mark> |
+| <mark>`setAutoCommit(false)`</mark> | <mark>Desactiva confirmación automática.</mark> |
+| <mark>`commit()` / `rollback()`</mark> | <mark>Confirma / revierte la transacción.</mark> |
 
 Los parámetros JDBC usan índices desde **1**. La parametrización separa datos e instrucciones SQL y ayuda a prevenir inyección SQL. Ejemplo de fragmento JDBC dentro de un método con conexión `con` disponible:
 
@@ -382,14 +382,14 @@ La entidad representa un objeto persistente con identidad. En JPA, el contexto d
 
 | Anotación | Función |
 | --- | --- |
-| `@Entity` / `@Table` | Entidad / tabla asociada. |
-| `@Id` / `@GeneratedValue` | Identificador / generación de clave. |
-| `@Basic` / `@Column` | Propiedad persistente / mapeo de columna. |
-| `@Embeddable` / `@Embedded` | Tipo de valor / incorporación en entidad. |
-| `@EmbeddedId` / `@IdClass` | Clave primaria compuesta. |
-| `@Transient` | Atributo no persistente. |
-| `@Version` | Control optimista de concurrencia. |
-| `@JoinColumn` / `@JoinTable` | Columna / tabla de unión. |
+| <mark>`@Entity` / `@Table`</mark> | <mark>Entidad / tabla asociada.</mark> |
+| <mark>`@Id` / `@GeneratedValue`</mark> | <mark>Identificador / generación de clave.</mark> |
+| <mark>`@Basic` / `@Column`</mark> | <mark>Propiedad persistente / mapeo de columna.</mark> |
+| <mark>`@Embeddable` / `@Embedded`</mark> | <mark>Tipo de valor / incorporación en entidad.</mark> |
+| <mark>`@EmbeddedId` / `@IdClass`</mark> | <mark>Clave primaria compuesta.</mark> |
+| <mark>`@Transient`</mark> | <mark>Atributo no persistente.</mark> |
+| <mark>`@Version`</mark> | <mark>Control optimista de concurrencia.</mark> |
+| <mark>`@JoinColumn` / `@JoinTable`</mark> | <mark>Columna / tabla de unión.</mark> |
 | <mark>`@NamedQuery` / `@NamedNativeQuery`</mark> | <mark>Consulta JPQL / SQL nativo con nombre.</mark> |
 
 Fragmento de entidad para Jakarta EE 10 o 11; las anotaciones proceden de `jakarta.persistence`.
@@ -513,11 +513,11 @@ La caché de primer nivel pertenece al contexto de persistencia. La de segundo n
 
 | Método | Función |
 | --- | --- |
-| `init()` | Inicialización de la instancia. |
-| `service()` | Atiende solicitudes; en HttpServlet despacha según el método HTTP. |
-| `doGet()` / `doPost()` | Tratan GET / POST. |
-| `doPut()` / `doDelete()` | Tratan PUT / DELETE. |
-| `destroy()` | Finalización antes de retirar la instancia. |
+| <mark>`init()`</mark> | <mark>Inicialización de la instancia.</mark> |
+| <mark>`service()`</mark> | <mark>Atiende solicitudes; en HttpServlet despacha según el método HTTP.</mark> |
+| <mark>`doGet()` / `doPost()`</mark> | <mark>Tratan GET / POST.</mark> |
+| <mark>`doPut()` / `doDelete()`</mark> | <mark>Tratan PUT / DELETE.</mark> |
+| <mark>`destroy()`</mark> | <mark>Finalización antes de retirar la instancia.</mark> |
 
 El contenedor puede atender peticiones concurrentes sobre la misma instancia; los datos de petición no deben guardarse en campos mutables compartidos sin protección. `@WebServlet` declara el mapeo de un Servlet; `@WebFilter` declara un filtro y `@WebListener` un oyente.
 
@@ -526,13 +526,13 @@ El contenedor puede atender peticiones concurrentes sobre la misma instancia; lo
 | Operación | Función |
 | --- | --- |
 | <mark>`getParameter()` / `getParameterValues()`</mark> | <mark>Devuelve el primer valor del parámetro o el conjunto de sus valores como un array, respectivamente.</mark> |
-| `getHeader()` | Lee una cabecera HTTP por su nombre. |
-| `getSession()` | Obtiene o crea sesión; `getSession(false)` no la crea. |
-| `setAttribute()` | Almacena un atributo en el ámbito correspondiente. |
+| <mark>`getHeader()`</mark> | <mark>Lee una cabecera HTTP por su nombre.</mark> |
+| <mark>`getSession()`</mark> | <mark>Obtiene o crea sesión; `getSession(false)` no la crea.</mark> |
+| <mark>`setAttribute()`</mark> | <mark>Almacena un atributo en el ámbito correspondiente.</mark> |
 | <mark>`RequestDispatcher.forward()`</mark> | <mark>Reenvío interno en servidor, sin nueva petición del navegador.</mark> |
-| `sendRedirect()` | Redirección del cliente; normalmente HTTP 302. |
-| `sendError()` | Respuesta de error. |
-| `addCookie()` | Añade una cookie de respuesta. |
+| <mark>`sendRedirect()`</mark> | <mark>Redirección del cliente; normalmente HTTP 302.</mark> |
+| <mark>`sendError()`</mark> | <mark>Respuesta de error.</mark> |
+| <mark>`addCookie()`</mark> | <mark>Añade una cookie de respuesta.</mark> |
 
 En Jakarta Servlet 6.0, los parámetros de la cadena de consulta preceden a los del cuerpo de un POST con `application/x-www-form-urlencoded`. Para un mismo nombre, `getParameter()` devuelve el primer valor de `getParameterValues()`. Los cuerpos JSON se leen como contenido de la petición.
 
@@ -546,11 +546,11 @@ En Jakarta Servlet 6.0, los parámetros de la cadena de consulta preceden a los 
 
 | Sintaxis | Función |
 | --- | --- |
-| `<%@ ... %>` | Directiva. |
-| `<%= ... %>` | Expresión Java histórica. |
-| `<% ... %>` | Scriptlet histórico. |
-| `<%! ... %>` | Declaración histórica. |
-| `${...}` | Expression Language (EL). |
+| <mark>`<%@ ... %>`</mark> | <mark>Directiva.</mark> |
+| <mark>`<%= ... %>`</mark> | <mark>Expresión Java histórica.</mark> |
+| <mark>`<% ... %>`</mark> | <mark>Scriptlet histórico.</mark> |
+| <mark>`<%! ... %>`</mark> | <mark>Declaración histórica.</mark> |
+| <mark>`${...}`</mark> | <mark>Expression Language (EL).</mark> |
 
 JSTL (JSP Standard Tag Library, actualmente Jakarta Standard Tag Library) proporciona etiquetas para condiciones, iteraciones, formato y otras tareas; por ejemplo, `c:if` y `c:forEach`. EL accede a propiedades y objetos de los ámbitos de página, petición, sesión y aplicación. La lógica de negocio se mantiene en clases y servicios, no en scriptlets.
 
@@ -605,11 +605,11 @@ Si falla conversión o validación, el ciclo puede pasar directamente al renderi
 
 | Anotación | Función |
 | --- | --- |
-| `@ApplicationPath` / `@Path` | Ruta base / ruta del recurso. |
-| `@GET`, `@POST`, `@PUT`, `@DELETE` | Método HTTP atendido. |
-| `@PathParam` | Variable de la ruta. |
-| `@QueryParam` | Parámetro de consulta. |
-| `@Consumes` / `@Produces` | Tipos de medio recibidos / generados. |
+| <mark>`@ApplicationPath` / `@Path`</mark> | <mark>Ruta base / ruta del recurso.</mark> |
+| <mark>`@GET`, `@POST`, `@PUT`, `@DELETE`</mark> | <mark>Método HTTP atendido.</mark> |
+| <mark>`@PathParam`</mark> | <mark>Variable de la ruta.</mark> |
+| <mark>`@QueryParam`</mark> | <mark>Parámetro de consulta.</mark> |
+| <mark>`@Consumes` / `@Produces`</mark> | <mark>Tipos de medio recibidos / generados.</mark> |
 
 Ejemplo de fragmento de recurso Jakarta REST, con importaciones de `jakarta.ws.rs`:
 
@@ -631,10 +631,10 @@ JSON-P permite construir y procesar JSON; JSON-B convierte objetos y JSON. Jakar
 
 | Tecnología | Características |
 | --- | --- |
-| AWT (Abstract Window Toolkit) | Controles, dibujo y eventos; utiliza recursos nativos. |
-| Swing | Componentes sobre AWT: `JFrame`, `JPanel`, `JButton`, `JTable`. |
-| JavaFX | Grafo de escena, `Stage`, `Scene`, nodos, CSS, FXML y propiedades observables. |
-| SWT (Standard Widget Toolkit) | Toolkit externo asociado a Eclipse, con controles nativos. |
+| <mark>AWT (Abstract Window Toolkit)</mark> | <mark>Controles, dibujo y eventos; utiliza recursos nativos.</mark> |
+| <mark>Swing</mark> | <mark>Componentes sobre AWT: `JFrame`, `JPanel`, `JButton`, `JTable`.</mark> |
+| <mark>JavaFX</mark> | <mark>Grafo de escena, `Stage`, `Scene`, nodos, CSS, FXML y propiedades observables.</mark> |
+| <mark>SWT (Standard Widget Toolkit)</mark> | <mark>Toolkit externo asociado a Eclipse, con controles nativos.</mark> |
 
 <mark>Swing procesa eventos en el Event Dispatch Thread (EDT); JavaFX usa el JavaFX Application Thread. Los trabajos largos no deben bloquear el hilo de interfaz. FXML permite declarar la interfaz JavaFX y asociarla con un controlador; no es JSP ni XAML.</mark>
 
@@ -646,12 +646,12 @@ JSON-P permite construir y procesar JSON; JSON-B convierte objetos y JSON. Jakar
 
 | Elemento | Función |
 | --- | --- |
-| `@RolesAllowed` | Autoriza a roles determinados. |
-| `@PermitAll` / `@DenyAll` | Permite / deniega acceso según el componente. |
-| `@DeclareRoles` | Declara roles de aplicación. |
-| `@RunAs` | Establece identidad de rol para invocaciones salientes compatibles. |
-| `@ServletSecurity` | Restricciones declarativas de Servlet. |
-| `SecurityContext` | Consulta identidad y roles según la API utilizada. |
+| <mark>`@RolesAllowed`</mark> | <mark>Autoriza a roles determinados.</mark> |
+| <mark>`@PermitAll` / `@DenyAll`</mark> | <mark>Permite / deniega acceso según el componente.</mark> |
+| <mark>`@DeclareRoles`</mark> | <mark>Declara roles de aplicación.</mark> |
+| <mark>`@RunAs`</mark> | <mark>Establece identidad de rol para invocaciones salientes compatibles.</mark> |
+| <mark>`@ServletSecurity`</mark> | <mark>Restricciones declarativas de Servlet.</mark> |
+| <mark>`SecurityContext`</mark> | <mark>Consulta identidad y roles según la API utilizada.</mark> |
 
 Las restricciones pueden establecerse mediante anotaciones o descriptores. Los mecanismos HTTP clásicos incluyen BASIC, DIGEST, FORM y CLIENT-CERT; BASIC requiere transporte seguro para proteger las credenciales. Jakarta Authentication (JASPIC) integra mecanismos de autenticación con contenedores; JAAS pertenece al ecosistema de seguridad Java SE.
 
@@ -724,12 +724,12 @@ Una Queue entrega cada mensaje a un consumidor en una entrega determinada, con p
 | <mark>.NET Framework (2002)</mark> | <mark>Plataforma histórica Windows: CLR, ASP.NET clásico, WCF, Windows Forms y WPF.</mark> |
 | <mark>.NET Core (2016)</mark> | <mark>Rama moderna, abierta y multiplataforma.</mark> |
 | <mark>.NET 5 (2020) y posteriores</mark> | <mark>Continuación de .NET Core bajo la denominación .NET.</mark> |
-| Mono | Implementación de ejecución .NET, empleada históricamente por Xamarin. |
-| .NET Standard | Especificación de superficie de APIs compartidas, no un entorno de ejecución. |
+| <mark>Mono</mark> | <mark>Implementación de ejecución .NET, empleada históricamente por Xamarin.</mark> |
+| <mark>.NET Standard</mark> | <mark>Especificación de superficie de APIs compartidas, no un entorno de ejecución.</mark> |
 
 | Versión | Lenguaje C# predeterminado |
 | --- | --- |
-| <mark>.NET 6</mark> | <mark>C# 10</mark> |
+| .NET 6 | C# 10 |
 | .NET 8 | C# 12 |
 | .NET 9 | C# 13 |
 | .NET 10 | C# 14; versión LTS publicada en 2025. |
@@ -773,12 +773,12 @@ Un ensamblado (assembly) constituye una unidad de código, metadatos y versión,
 
 | Comando | Función |
 | --- | --- |
-| `dotnet new` | Crea un proyecto. |
-| `dotnet restore` | Restaura dependencias. |
-| `dotnet build` / `dotnet run` | Compila / ejecuta, compilando cuando procede. |
-| `dotnet test` | Ejecuta pruebas. |
-| `dotnet publish` | Prepara el despliegue. |
-| `dotnet add package` | Agrega un paquete; en .NET 10 también `dotnet package add`. |
+| <mark>`dotnet new`</mark> | <mark>Crea un proyecto.</mark> |
+| <mark>`dotnet restore`</mark> | <mark>Restaura dependencias.</mark> |
+| <mark>`dotnet build` / `dotnet run`</mark> | <mark>Compila / ejecuta, compilando cuando procede.</mark> |
+| <mark>`dotnet test`</mark> | <mark>Ejecuta pruebas.</mark> |
+| <mark>`dotnet publish`</mark> | <mark>Prepara el despliegue.</mark> |
+| <mark>`dotnet add package`</mark> | <mark>Agrega un paquete; en .NET 10 también `dotnet package add`.</mark> |
 
 La publicación dependiente del framework requiere un runtime compatible; la autocontenida incorpora el entorno de ejecución. Native AOT genera código nativo anticipadamente con limitaciones en funcionalidades dinámicas.
 
@@ -786,17 +786,17 @@ La publicación dependiente del framework requiere un runtime compatible; la aut
 
 | Concepto | C# |
 | --- | --- |
-| Tipos por valor | `struct`, `enum` y tipos numéricos. |
-| Tipos por referencia | Clases, interfaces, arrays, cadenas y delegados. |
-| Enteros | `sbyte`/`byte` (8 bits), `short`/`ushort` (16), `int`/`uint` (32), `long`/`ulong` (64). |
-| Reales | `float` (32 bits), `double` (64), `decimal` (decimal de 128 bits). |
-| Otros tipos | `char` (unidad UTF-16), `bool`, `string` (inmutable), `object`. |
-| Tipos anulables | `int?` equivale a `Nullable<int>`; las referencias anulables son anotaciones analizadas por el compilador. |
-| Parámetros | Por valor por defecto; `ref`, `out` e `in` permiten distintas formas de paso por referencia. |
-| Herencia | Una clase base directa y varias interfaces; `virtual` y `override`. |
-| Modificadores | `internal` (ensamblado), `protected internal` (unión), `private protected` (intersección), `sealed` (restricción de herencia o sobrescritura). |
-| Propiedades | Accesores `get`, `set` e `init`. |
-| Excepciones | `try`, `catch`, `finally` y `throw`; sin obligación general de declarar excepciones comprobadas. |
+| <mark>Tipos por valor</mark> | <mark>`struct`, `enum` y tipos numéricos.</mark> |
+| <mark>Tipos por referencia</mark> | <mark>Clases, interfaces, arrays, cadenas y delegados.</mark> |
+| <mark>Enteros</mark> | <mark>`sbyte`/`byte` (8 bits), `short`/`ushort` (16), `int`/`uint` (32), `long`/`ulong` (64).</mark> |
+| <mark>Reales</mark> | <mark>`float` (32 bits), `double` (64), `decimal` (decimal de 128 bits).</mark> |
+| <mark>Otros tipos</mark> | <mark>`char` (unidad UTF-16), `bool`, `string` (inmutable), `object`.</mark> |
+| <mark>Tipos anulables</mark> | <mark>`int?` equivale a `Nullable<int>`; las referencias anulables son anotaciones analizadas por el compilador.</mark> |
+| <mark>Parámetros</mark> | <mark>Por valor por defecto; `ref`, `out` e `in` permiten distintas formas de paso por referencia.</mark> |
+| <mark>Herencia</mark> | <mark>Una clase base directa y varias interfaces; `virtual` y `override`.</mark> |
+| <mark>Modificadores</mark> | <mark>`internal` (ensamblado), `protected internal` (unión), `private protected` (intersección), `sealed` (restricción de herencia o sobrescritura).</mark> |
+| <mark>Propiedades</mark> | <mark>Accesores `get`, `set` e `init`.</mark> |
+| <mark>Excepciones</mark> | <mark>`try`, `catch`, `finally` y `throw`; sin obligación general de declarar excepciones comprobadas.</mark> |
 
 <mark>El punto de entrada explícito es `Main`, habitualmente estático; las instrucciones de nivel superior son posibles desde C# 9. `Console.WriteLine()` escribe una línea y `Console.ReadLine()` lee una línea o devuelve `null` al finalizar la entrada.</mark>
 
@@ -808,14 +808,14 @@ La publicación dependiente del framework requiere un runtime compatible; la aut
 
 | Java | C# |
 | --- | --- |
-| `package` / `import` | `namespace` / `using` |
-| `extends` / `implements` | `:` |
-| `final` en clase | `sealed` |
-| `final` en campo | `readonly` o `const` según finalidad, sin equivalencia exacta. |
-| `@Override` | `override` |
-| `String` / `boolean` | `string` / `bool` |
-| `System.out.println()` | `Console.WriteLine()` |
-| `try-with-resources` | Sentencia `using` |
+| <mark>`package` / `import`</mark> | <mark>`namespace` / `using`</mark> |
+| <mark>`extends` / `implements`</mark> | <mark>`:`</mark> |
+| <mark>`final` en clase</mark> | <mark>`sealed`</mark> |
+| <mark>`final` en campo</mark> | <mark>`readonly` o `const` según finalidad, sin equivalencia exacta.</mark> |
+| <mark>`@Override`</mark> | <mark>`override`</mark> |
+| <mark>`String` / `boolean`</mark> | <mark>`string` / `bool`</mark> |
+| <mark>`System.out.println()`</mark> | <mark>`Console.WriteLine()`</mark> |
+| <mark>`try-with-resources`</mark> | <mark>Sentencia `using`</mark> |
 
 El mismo contrato de notificación del [tema 4](tema-04.md#33-realización-de-interfaces) se expresa en C# con `:` en lugar de `implements`:
 
@@ -837,12 +837,12 @@ Dentro de `Main`, `INotificador canal = new NotificadorConsola();` crea el objet
 
 | Tipo | Función |
 | --- | --- |
-| `T[]` | Array de longitud fija. |
-| `List<T>` / `HashSet<T>` | Lista redimensionable / conjunto. |
-| `Dictionary<TKey,TValue>` | Mapa clave-valor. |
-| `Queue<T>` / `Stack<T>` | FIFO / LIFO. |
-| `IEnumerable<T>` | Contrato de enumeración. |
-| `IQueryable<T>` | Consulta representable mediante expresiones interpretadas por un proveedor. |
+| <mark>`T[]`</mark> | <mark>Array de longitud fija.</mark> |
+| <mark>`List<T>` / `HashSet<T>`</mark> | <mark>Lista redimensionable / conjunto.</mark> |
+| <mark>`Dictionary<TKey,TValue>`</mark> | <mark>Mapa clave-valor.</mark> |
+| <mark>`Queue<T>` / `Stack<T>`</mark> | <mark>FIFO / LIFO.</mark> |
+| <mark>`IEnumerable<T>`</mark> | <mark>Contrato de enumeración.</mark> |
+| <mark>`IQueryable<T>`</mark> | <mark>Consulta representable mediante expresiones interpretadas por un proveedor.</mark> |
 
 <mark>LINQ (Language Integrated Query) permite expresar consultas sobre secuencias y fuentes de datos. En EF Core, el proveedor intenta traducir las expresiones compatibles a SQL. La ejecución suele diferirse hasta enumerar o materializar los resultados.</mark>
 
@@ -850,12 +850,12 @@ Dentro de `Main`, `INotificador canal = new NotificadorConsola();` crea el objet
 | --- | --- |
 | <mark>`Where()`</mark> | <mark>Filtra según predicado.</mark> |
 | <mark>`Select()`</mark> | <mark>Proyecta o transforma.</mark> |
-| `OrderBy()` / `ThenBy()` | Ordena por criterios. |
-| `GroupBy()` / `Join()` | Agrupa / combina secuencias por clave. |
-| `Distinct()` | Elimina duplicados. |
-| `Any()` / `All()` | Comprueba existencia / cumplimiento universal. |
-| `FirstOrDefault()` | Primer elemento o valor por defecto. |
-| `ToList()` / `ToArray()` | Materializa resultados. |
+| <mark>`OrderBy()` / `ThenBy()`</mark> | <mark>Ordena por criterios.</mark> |
+| <mark>`GroupBy()` / `Join()`</mark> | <mark>Agrupa / combina secuencias por clave.</mark> |
+| <mark>`Distinct()`</mark> | <mark>Elimina duplicados.</mark> |
+| <mark>`Any()` / `All()`</mark> | <mark>Comprueba existencia / cumplimiento universal.</mark> |
+| <mark>`FirstOrDefault()`</mark> | <mark>Primer elemento o valor por defecto.</mark> |
+| <mark>`ToList()` / `ToArray()`</mark> | <mark>Materializa resultados.</mark> |
 
 Ejemplo de fragmento C# con `System.Linq` disponible:
 
@@ -869,14 +869,14 @@ Al enumerar `resultado` se obtienen 4 y 16.
 
 | Namespace | Función |
 | --- | --- |
-| `System` | Tipos fundamentales, `Console`, `Math`. |
-| `System.Collections.Generic` | Colecciones genéricas. |
-| `System.Collections` | Colecciones no genéricas, `ArrayList` y `Hashtable`. |
-| `System.Linq` | Consultas LINQ. |
-| `System.IO` | Archivos y flujos. |
-| `System.Net.Http` | `HttpClient`. |
-| `System.Threading` / `System.Threading.Tasks` | Hilos, sincronización y tareas. |
-| `System.Data` / `System.Data.Common` | ADO.NET. |
+| <mark>`System`</mark> | <mark>Tipos fundamentales, `Console`, `Math`.</mark> |
+| <mark>`System.Collections.Generic`</mark> | <mark>Colecciones genéricas.</mark> |
+| <mark>`System.Collections`</mark> | <mark>Colecciones no genéricas, `ArrayList` y `Hashtable`.</mark> |
+| <mark>`System.Linq`</mark> | <mark>Consultas LINQ.</mark> |
+| <mark>`System.IO`</mark> | <mark>Archivos y flujos.</mark> |
+| <mark>`System.Net.Http`</mark> | <mark>`HttpClient`.</mark> |
+| <mark>`System.Threading` / `System.Threading.Tasks`</mark> | <mark>Hilos, sincronización y tareas.</mark> |
+| <mark>`System.Data` / `System.Data.Common`</mark> | <mark>ADO.NET.</mark> |
 | `System.Text.Json` | Serialización JSON. |
 | `System.Xml` / `System.Xml.Linq` | XML, `XmlReader` y `XDocument`. |
 | `System.Security.Cryptography` | Criptografía. |
@@ -890,16 +890,16 @@ Un <u>delegado</u> es un tipo seguro que representa referencias a métodos compa
 
 | Elemento | Función |
 | --- | --- |
-| `Thread` / `ThreadStart` | Hilo y delegado de entrada; `Start()` y `Join()`. |
-| `Task` / `Task<T>` | Operación asíncrona sin resultado tipado / con resultado. |
-| `async` / `await` | Composición asíncrona sin exigir un nuevo hilo por operación. |
-| `Task.WhenAll()` / `Task.WhenAny()` | Espera de todas / primera tarea completada. |
-| `CancellationToken` | Cancelación cooperativa. |
-| `lock` / `Monitor` | Exclusión mutua en el proceso. |
-| `Monitor.Wait()` / `PulseAll()` | Esperar liberando el monitor / señalizar a los hilos en espera. |
-| `Interlocked.Increment()` | Incremento atómico. |
+| <mark>`Thread` / `ThreadStart`</mark> | <mark>Hilo y delegado de entrada; `Start()` y `Join()`.</mark> |
+| <mark>`Task` / `Task<T>`</mark> | <mark>Operación asíncrona sin resultado tipado / con resultado.</mark> |
+| <mark>`async` / `await`</mark> | <mark>Composición asíncrona sin exigir un nuevo hilo por operación.</mark> |
+| <mark>`Task.WhenAll()` / `Task.WhenAny()`</mark> | <mark>Espera de todas / primera tarea completada.</mark> |
+| <mark>`CancellationToken`</mark> | <mark>Cancelación cooperativa.</mark> |
+| <mark>`lock` / `Monitor`</mark> | <mark>Exclusión mutua en el proceso.</mark> |
+| <mark>`Monitor.Wait()` / `PulseAll()`</mark> | <mark>Esperar liberando el monitor / señalizar a los hilos en espera.</mark> |
+| <mark>`Interlocked.Increment()`</mark> | <mark>Incremento atómico.</mark> |
 | `Mutex` | Exclusión mutua; puede coordinar procesos mediante nombres. |
-| <mark>`Semaphore` / `SemaphoreSlim`</mark> | <mark>Permisos concurrentes; SemaphoreSlim es local al proceso.</mark> |
+| `Semaphore` / `SemaphoreSlim` | Permisos concurrentes; SemaphoreSlim es local al proceso. |
 | `ReaderWriterLockSlim` | Lectores concurrentes o escritor exclusivo. |
 | `BlockingCollection<T>` / `Channel<T>` | Productor-consumidor. |
 | `Parallel` / `ThreadPool` | Paralelismo y reutilización de hilos. |
@@ -913,13 +913,13 @@ Con `Channel.CreateBounded<T>(capacidad)`, el productor y el consumidor pueden i
 
 | Tecnología | Función |
 | --- | --- |
-| ASP.NET Core | Aplicaciones web, APIs y servicios modernos. |
-| ASP.NET Web Forms | Web histórico de .NET Framework con controles servidor. |
-| ASP.NET MVC / Web API clásicos | MVC y APIs HTTP de .NET Framework. |
+| <mark>ASP.NET Core</mark> | <mark>Aplicaciones web, APIs y servicios modernos.</mark> |
+| <mark>ASP.NET Web Forms</mark> | <mark>Web histórico de .NET Framework con controles servidor.</mark> |
+| <mark>ASP.NET MVC / Web API clásicos</mark> | <mark>MVC y APIs HTTP de .NET Framework.</mark> |
 | <mark>Windows Forms / WPF</mark> | <mark>Interfaces de escritorio Windows.</mark> |
 | <mark>.NET MAUI</mark> | <mark>Interfaces nativas multiplataforma.</mark> |
 | <mark>ADO.NET / Entity Framework Core</mark> | <mark>Acceso directo a datos / ORM.</mark> |
-| WCF (Windows Communication Foundation) | Modelo de comunicación orientado a servicios, histórico en .NET Framework. |
+| <mark>WCF (Windows Communication Foundation)</mark> | <mark>Modelo de comunicación orientado a servicios, histórico en .NET Framework.</mark> |
 
 <mark>ASP.NET Core no depende de `System.Web`. Las bibliotecas cliente WCF y CoreWCF cubren determinados escenarios en .NET moderno; no equivalen a toda la plataforma WCF clásica.</mark>
 
@@ -1028,13 +1028,13 @@ flowchart TD
 | Elemento | Función |
 | --- | --- |
 | <mark>Kestrel</mark> | <mark>Servidor HTTP multiplataforma de ASP.NET Core.</mark> |
-| IIS (Internet Information Services) | Servidor web de Windows. |
+| <mark>IIS (Internet Information Services)</mark> | <mark>Servidor web de Windows.</mark> |
 | <mark>ANCM (ASP.NET Core Module)</mark> | <mark>Integra el alojamiento de ASP.NET Core con IIS.</mark> |
 | `System.Web` | Infraestructura ASP.NET clásica. |
-| `web.config` | Configuración IIS y del módulo; también configuración ASP.NET clásica. |
+| <mark>`web.config`</mark> | <mark>Configuración IIS y del módulo; también configuración ASP.NET clásica.</mark> |
 | <mark>`appsettings.json`</mark> | <mark>Configuración habitual ASP.NET Core.</mark> |
-| `Program.cs` | Arranque, servicios y pipeline en plantillas modernas. |
-| `Startup.cs` | Clase de configuración habitual en plantillas anteriores. |
+| <mark>`Program.cs`</mark> | <mark>Arranque, servicios y pipeline en plantillas modernas.</mark> |
+| <mark>`Startup.cs`</mark> | <mark>Clase de configuración habitual en plantillas anteriores.</mark> |
 
 La configuración puede combinar archivos JSON, variables de entorno y argumentos. `IConfiguration` permite acceder a valores; `ILogger<T>` proporciona registro por categorías y niveles. `IHostedService` define `StartAsync()` y `StopAsync()` para servicios de fondo; `BackgroundService` facilita tareas de ejecución prolongada.
 
@@ -1127,7 +1127,7 @@ Dapper añade métodos de extensión a la conexión de ADO.NET. `Query<T>()` eje
 | Elemento | Función |
 | --- | --- |
 | <mark>`DbContext`</mark> | <mark>Sesión de trabajo, seguimiento y persistencia de cambios.</mark> |
-| `DbSet<T>` | Conjunto consultable de entidades de un tipo. |
+| <mark>`DbSet<T>`</mark> | <mark>Conjunto consultable de entidades de un tipo.</mark> |
 | <mark>`SaveChanges()` / `SaveChangesAsync()`</mark> | <mark>Persiste modificaciones detectadas.</mark> |
 | <mark>`Find()`</mark> | <mark>Busca por clave, consultando primero entidades ya seguidas.</mark> |
 | <mark>`Add()` / `Update()` / `Remove()`</mark> | <mark>Registra operaciones sobre entidades.</mark> |
@@ -1139,9 +1139,9 @@ Los estados de seguimiento son `Detached`, `Unchanged`, `Added`, `Modified` y `D
 
 | Enfoque | Punto de partida |
 | --- | --- |
-| Code First | Clases y configuración; migraciones para evolucionar el esquema. |
-| Database First | Base existente; scaffolding de clases y contexto. |
-| Model First | Modelo conceptual visual que genera esquema, propio de EF clásico. |
+| <mark>Code First</mark> | <mark>Clases y configuración; migraciones para evolucionar el esquema.</mark> |
+| <mark>Database First</mark> | <mark>Base existente; scaffolding de clases y contexto.</mark> |
+| <mark>Model First</mark> | <mark>Modelo conceptual visual que genera esquema, propio de EF clásico.</mark> |
 
 <mark>En EF clásico, EDM (Entity Data Model) representa modelos conceptual, de almacenamiento y correspondencias; el diseñador puede utilizar archivos `.edmx`. EF Core no utiliza ese diseñador Model First como mecanismo ordinario.</mark>
 
@@ -1151,17 +1151,17 @@ Los estados de seguimiento son `Detached`, `Unchanged`, `Added`, `Modified` y `D
 
 | Anotación o método | Función |
 | --- | --- |
-| `[Key]` / `HasKey()` | Clave primaria. |
-| `[Table]` / `ToTable()` | Tabla asociada. |
-| `[Required]` / `IsRequired()` | Obligatoriedad. |
-| `[MaxLength]` / `HasMaxLength()` | Tamaño máximo. |
-| `[NotMapped]` / `Ignore()` | Exclusión del modelo. |
-| `HasOne()` / `WithMany()` | Asociación muchos a uno desde la entidad dependiente. |
-| `HasMany()` / `WithMany()` | Asociación muchos a muchos. |
-| `HasForeignKey()` | Clave externa. |
-| `HasIndex()` | Índice. |
-| `OnDelete()` | Comportamiento ante eliminación. |
-| `IsConcurrencyToken()` / `[Timestamp]` | Control de concurrencia optimista. |
+| <mark>`[Key]` / `HasKey()`</mark> | <mark>Clave primaria.</mark> |
+| <mark>`[Table]` / `ToTable()`</mark> | <mark>Tabla asociada.</mark> |
+| <mark>`[Required]` / `IsRequired()`</mark> | <mark>Obligatoriedad.</mark> |
+| <mark>`[MaxLength]` / `HasMaxLength()`</mark> | <mark>Tamaño máximo.</mark> |
+| <mark>`[NotMapped]` / `Ignore()`</mark> | <mark>Exclusión del modelo.</mark> |
+| <mark>`HasOne()` / `WithMany()`</mark> | <mark>Asociación muchos a uno desde la entidad dependiente.</mark> |
+| <mark>`HasMany()` / `WithMany()`</mark> | <mark>Asociación muchos a muchos.</mark> |
+| <mark>`HasForeignKey()`</mark> | <mark>Clave externa.</mark> |
+| <mark>`HasIndex()`</mark> | <mark>Índice.</mark> |
+| <mark>`OnDelete()`</mark> | <mark>Comportamiento ante eliminación.</mark> |
+| <mark>`IsConcurrencyToken()` / `[Timestamp]`</mark> | <mark>Control de concurrencia optimista.</mark> |
 
 En SQL Server, `rowversion` es un valor binario de 8 octetos generado a partir de un contador de la base de datos. Se renueva con cada actualización de la fila, incluso si se asignan los valores que ya tenía. Al guardar cambios, EF Core incluye el token original en la condición de actualización o borrado. Si la operación esperaba afectar a una fila y el predicado no encuentra ninguna, lanza `DbUpdateConcurrencyException`.
 
@@ -1223,11 +1223,11 @@ app.Run();
 
 | Tecnología | Función |
 | --- | --- |
-| SignalR | Comunicación en tiempo real mediante hubs; puede usar WebSockets y transportes alternativos. |
-| gRPC | RPC basado habitualmente en HTTP/2 y Protocol Buffers. |
-| WCF | Servicios con endpoints, contratos y bindings. |
-| ASMX | Servicios SOAP históricos de ASP.NET. |
-| .NET Remoting | Comunicación remota histórica de .NET Framework. |
+| <mark>SignalR</mark> | <mark>Comunicación en tiempo real mediante hubs; puede usar WebSockets y transportes alternativos.</mark> |
+| <mark>gRPC</mark> | <mark>RPC basado habitualmente en HTTP/2 y Protocol Buffers.</mark> |
+| <mark>WCF</mark> | <mark>Servicios con endpoints, contratos y bindings.</mark> |
+| <mark>ASMX</mark> | <mark>Servicios SOAP históricos de ASP.NET.</mark> |
+| <mark>.NET Remoting</mark> | <mark>Comunicación remota histórica de .NET Framework.</mark> |
 
 En WCF, el endpoint se caracteriza por ABC: Address (dirección), Binding (cómo se comunica) y Contract (operaciones disponibles). `[ServiceContract]` y `[OperationContract]` declaran contratos y operaciones. WCF admite diversos transportes y formatos según binding; no se limita a SOAP sobre HTTP.
 
@@ -1288,12 +1288,12 @@ flowchart TD
 
 | Componente | Función |
 | --- | --- |
-| ASP.NET Core Identity | Gestión de usuarios, contraseñas, roles y mecanismos de identidad. |
-| Authentication | Esquemas de autenticación, como cookies o JWT bearer. |
-| Authorization | Políticas, roles, claims y comprobación de requisitos. |
+| <mark>ASP.NET Core Identity</mark> | <mark>Gestión de usuarios, contraseñas, roles y mecanismos de identidad.</mark> |
+| <mark>Authentication</mark> | <mark>Esquemas de autenticación, como cookies o JWT bearer.</mark> |
+| <mark>Authorization</mark> | <mark>Políticas, roles, claims y comprobación de requisitos.</mark> |
 | <mark>`[Authorize]`</mark> | <mark>Exige autorización sobre controlador, acción o endpoint compatible.</mark> |
-| `[AllowAnonymous]` | Permite acceso anónimo según el endpoint. |
-| Data Protection | Protege criptográficamente datos de aplicación, como cookies de autenticación. |
+| <mark>`[AllowAnonymous]`</mark> | <mark>Permite acceso anónimo según el endpoint.</mark> |
+| <mark>Data Protection</mark> | <mark>Protege criptográficamente datos de aplicación, como cookies de autenticación.</mark> |
 
 <mark>`ClaimsPrincipal` representa al usuario y puede agrupar varias instancias de `ClaimsIdentity`. Cada `ClaimsIdentity` reúne los claims (afirmaciones) de esa identidad.</mark> Los roles constituyen una forma de autorización; las políticas permiten combinar requisitos. HTTP 401 indica falta de credenciales de autenticación válidas; HTTP 403 indica que el servidor rechaza autorizar el acceso.
 
@@ -1319,14 +1319,14 @@ OAuth 2.0 es un marco de autorización delegada; OpenID Connect añade una capa 
 | Java / Jakarta EE | C# / .NET |
 | --- | --- |
 | JDK | .NET SDK |
-| <mark>JVM / bytecode</mark> | <mark>CLR / CIL</mark> |
+| JVM / bytecode | CLR / CIL |
 | Maven, Gradle | MSBuild, NuGet y CLI dotnet |
 | CDI, EJB | DI y servicios de aplicación |
 | Servlet, Filter | Endpoints y middleware |
 | JSP, Faces | Razor, Razor Pages, MVC o Blazor |
-| <mark>Jakarta REST</mark> | <mark>ASP.NET Core Web API, Minimal APIs</mark> |
-| <mark>JDBC</mark> | <mark>ADO.NET</mark> |
-| <mark>Jakarta Persistence (JPA), Hibernate ORM</mark> | <mark>Entity Framework Core</mark> |
+| Jakarta REST | ASP.NET Core Web API, Minimal APIs |
+| JDBC | ADO.NET |
+| Jakarta Persistence (JPA), Hibernate ORM | Entity Framework Core |
 | EntityManager | DbContext |
 | JPQL, Criteria | LINQ con proveedor |
 | Jakarta Transactions | Transacciones .NET y proveedores |

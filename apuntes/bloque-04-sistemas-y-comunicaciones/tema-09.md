@@ -22,16 +22,16 @@ Defensa en profundidad: controles complementarios. Mínimo privilegio: limita pe
 
 | Amenaza | Descripción | Protección |
 | --- | --- | --- |
-| Escucha pasiva | Captura no autorizada de comunicaciones. | Cifrado y control de acceso. |
-| Spoofing | Suplantación de direcciones o identidades. | Validación de origen y autenticación. |
-| MitM (Man-in-the-Middle) | Interposición entre interlocutores. | Autenticación criptográfica de extremos. |
-| ARP poisoning | Manipulación de asociaciones IPv4-MAC. | [Dynamic ARP Inspection](tema-04.md#43-administración-de-switches). |
-| DHCP spoofing | Servidor DHCP no autorizado. | [DHCP snooping](tema-04.md#43-administración-de-switches). |
-| DNS poisoning | Alteración de respuestas o caché DNS. | DNSSEC y protección del resolvedor. |
-| DoS / DDoS | Agotamiento de recursos desde uno o varios orígenes. | Limitación, filtrado y mitigación distribuida. |
-| Secuestro de sesión | Uso indebido de identificadores de sesión. | TLS, gestión segura de tokens y sesiones. |
+| <mark>Escucha pasiva</mark> | <mark>Captura no autorizada de comunicaciones.</mark> | <mark>Cifrado y control de acceso.</mark> |
+| <mark>Spoofing</mark> | <mark>Suplantación de direcciones o identidades.</mark> | <mark>Validación de origen y autenticación.</mark> |
+| <mark>MitM (Man-in-the-Middle)</mark> | <mark>Interposición entre interlocutores.</mark> | <mark>Autenticación criptográfica de extremos.</mark> |
+| <mark>ARP poisoning</mark> | <mark>Manipulación de asociaciones IPv4-MAC.</mark> | <mark>[Dynamic ARP Inspection](tema-04.md#43-administración-de-switches).</mark> |
+| <mark>DHCP spoofing</mark> | <mark>Servidor DHCP no autorizado.</mark> | <mark>[DHCP snooping](tema-04.md#43-administración-de-switches).</mark> |
+| <mark>DNS poisoning</mark> | <mark>Alteración de respuestas o caché DNS.</mark> | <mark>DNSSEC y protección del resolvedor.</mark> |
+| <mark>DoS / DDoS</mark> | <mark>Agotamiento de recursos desde uno o varios orígenes.</mark> | <mark>Limitación, filtrado y mitigación distribuida.</mark> |
+| <mark>Secuestro de sesión</mark> | <mark>Uso indebido de identificadores de sesión.</mark> | <mark>TLS, gestión segura de tokens y sesiones.</mark> |
 | <mark>Movimiento lateral</mark> | <mark>Propagación desde un equipo comprometido.</mark> | <mark>Segmentación, mínimo privilegio y EDR.</mark> |
-| Secuestro BGP | Anuncios de rutas no autorizados. | Filtrado y validación de origen RPKI. |
+| <mark>Secuestro BGP</mark> | <mark>Anuncios de rutas no autorizados.</mark> | <mark>Filtrado y validación de origen RPKI.</mark> |
 
 RPKI (Resource Public Key Infrastructure): valida origen de prefijos mediante ROA (Route Origin Authorization), que autoriza un AS a originar un prefijo. ROV (Route Origin Validation): clasifica anuncios como válidos, inválidos o no encontrados según los datos disponibles. No valida todo AS_PATH.
 
@@ -41,19 +41,19 @@ CVE: vulnerabilidad identificada; CWE: tipo de debilidad; día cero: no se defin
 
 | Capa | Mecanismos |
 | --- | --- |
-| Acceso | IEEE 802.1X, MACsec, protección de puertos. |
-| Red | ACL, IPsec, filtrado antispoofing. |
-| Transporte y aplicación | TLS, SSH, proxies y WAF. |
-| Gestión | SSH, SNMPv3, autenticación multifactor y redes de administración. |
+| <mark>Acceso</mark> | <mark>IEEE 802.1X, MACsec, protección de puertos.</mark> |
+| <mark>Red</mark> | <mark>ACL, IPsec, filtrado antispoofing.</mark> |
+| <mark>Transporte y aplicación</mark> | <mark>TLS, SSH, proxies y WAF.</mark> |
+| <mark>Gestión</mark> | <mark>SSH, SNMPv3, autenticación multifactor y redes de administración.</mark> |
 
 <mark>MACsec (IEEE 802.1AE): integridad y autenticidad de tramas Ethernet; con cifrado, confidencialidad de las tramas protegidas. IPsec: paquetes IP. TLS: comunicaciones de aplicaciones.</mark>
 
 | Escenario | Mecanismo y alcance |
 | --- | --- |
-| Proteger un enlace Ethernet entre equipos compatibles | MACsec, en la capa de enlace. |
-| Interconectar dos redes mediante una VPN de capa IP | IPsec en modo túnel, con pasarelas y políticas adecuadas. |
-| Proteger el intercambio de un navegador con un servidor web | HTTPS mediante TLS. |
-| Acceso remoto a una consola de administración | SSH con autenticación y verificación de identidad del servidor. |
+| <mark>Proteger un enlace Ethernet entre equipos compatibles</mark> | <mark>MACsec, en la capa de enlace.</mark> |
+| <mark>Interconectar dos redes mediante una VPN de capa IP</mark> | <mark>IPsec en modo túnel, con pasarelas y políticas adecuadas.</mark> |
+| <mark>Proteger el intercambio de un navegador con un servidor web</mark> | <mark>HTTPS mediante TLS.</mark> |
+| <mark>Acceso remoto a una consola de administración</mark> | <mark>SSH con autenticación y verificación de identidad del servidor.</mark> |
 
 Las protecciones pueden combinarse; cada una termina en sus respectivos extremos.
 
@@ -110,10 +110,10 @@ Portal cautivo: restringe acceso hasta interacción del usuario. CAPPORT (RFC 89
 
 | Arquitectura | Organización |
 | --- | --- |
-| Screening router | Router con filtrado entre red externa e interna. |
-| Screened host | Router de filtrado y host bastión accesible mediante reglas específicas. |
-| Dual-homed host | Bastión con dos interfaces; en su configuración clásica no reenvía paquetes directamente y actúa como intermediario. |
-| Screened subnet | Subred perimetral o DMZ separada de la red interna y externa mediante políticas de filtrado. |
+| <mark>Screening router</mark> | <mark>Router con filtrado entre red externa e interna.</mark> |
+| <mark>Screened host</mark> | <mark>Router de filtrado y host bastión accesible mediante reglas específicas.</mark> |
+| <mark>Dual-homed host</mark> | <mark>Bastión con dos interfaces; en su configuración clásica no reenvía paquetes directamente y actúa como intermediario.</mark> |
+| <mark>Screened subnet</mark> | <mark>Subred perimetral o DMZ separada de la red interna y externa mediante políticas de filtrado.</mark> |
 
 NAT/PAT: opcionales, no requisitos de DMZ.
 
@@ -144,18 +144,18 @@ Netfilter: infraestructura del núcleo Linux. Conntrack: seguimiento de conexion
 
 | Herramienta | Función |
 | --- | --- |
-| `nft list ruleset` | Consultar reglas nftables. |
-| `iptables -S` | Muestra especificaciones de reglas (tabla filter por defecto). |
-| `iptables -L -n -v` | Lista reglas, direcciones numéricas y contadores detallados. |
-| `iptables --flush` / `-F` | Vacía reglas de cadena o tabla indicada; no cambia política predeterminada. |
-| `iptables-save` / `iptables-restore` | Exporta / restaura reglas. |
-| `nft list tables` | Enumera tablas nftables. |
-| `firewall-cmd --list-all` | Consultar configuración de la zona predeterminada de firewalld. |
-| `firewall-cmd --zone=public --list-services` | Mostrar servicios habilitados en la zona public en ejecución. |
-| `firewall-cmd --zone=public --list-ports` | Mostrar puertos abiertos explícitamente en esa zona. |
-| `firewall-cmd --permanent --zone=public --list-all` | Consultar configuración persistente; puede diferir de la activa. |
-| `ufw status verbose` | Estado y reglas UFW. |
-| `ufw status numbered` | Reglas numeradas. |
+| <mark>`nft list ruleset`</mark> | <mark>Consultar reglas nftables.</mark> |
+| <mark>`iptables -S`</mark> | <mark>Muestra especificaciones de reglas (tabla filter por defecto).</mark> |
+| <mark>`iptables -L -n -v`</mark> | <mark>Lista reglas, direcciones numéricas y contadores detallados.</mark> |
+| <mark>`iptables --flush` / `-F`</mark> | <mark>Vacía reglas de cadena o tabla indicada; no cambia política predeterminada.</mark> |
+| <mark>`iptables-save` / `iptables-restore`</mark> | <mark>Exporta / restaura reglas.</mark> |
+| <mark>`nft list tables`</mark> | <mark>Enumera tablas nftables.</mark> |
+| <mark>`firewall-cmd --list-all`</mark> | <mark>Consultar configuración de la zona predeterminada de firewalld.</mark> |
+| <mark>`firewall-cmd --zone=public --list-services`</mark> | <mark>Mostrar servicios habilitados en la zona public en ejecución.</mark> |
+| <mark>`firewall-cmd --zone=public --list-ports`</mark> | <mark>Mostrar puertos abiertos explícitamente en esa zona.</mark> |
+| <mark>`firewall-cmd --permanent --zone=public --list-all`</mark> | <mark>Consultar configuración persistente; puede diferir de la activa.</mark> |
+| <mark>`ufw status verbose`</mark> | <mark>Estado y reglas UFW.</mark> |
+| <mark>`ufw status numbered`</mark> | <mark>Reglas numeradas.</mark> |
 
 Opciones firewalld: `--permanent` selecciona configuración persistente; sin ella, normalmente configuración en ejecución. `--reload` carga la persistente; `--add-rich-rule` añade regla enriquecida; `--list-rich-rules` las consulta.
 
@@ -167,15 +167,15 @@ Windows: `netsh advfirewall` administra cortafuegos. `set allprofiles state on` 
 
 El <u>proxy directo</u> actúa delante de los clientes: por ejemplo, tramita la salida a Internet de los equipos de una oficina. <mark>El <u>proxy inverso</u> actúa delante de los servidores: recibe peticiones al portal publicado y las envía al servidor que corresponda. La diferencia es a quién representa el intermediario.</mark>
 
-<mark>Squid es un ejemplo de proxy directo; Nginx y HAProxy pueden actuar como proxies inversos; Varnish se orienta a caché HTTP. ModSecurity es un motor WAF que puede utilizar reglas OWASP Core Rule Set.</mark>
+<mark>Squid es un ejemplo de proxy directo</mark>; <mark>Nginx y HAProxy pueden actuar como proxies inversos</mark>; <mark>Varnish se orienta a caché HTTP</mark>. <mark>ModSecurity es un motor WAF</mark> que puede utilizar reglas <mark>OWASP Core Rule Set</mark>.
 
 | Elemento | Función |
 | --- | --- |
-| Proxy directo | Intermedia accesos de clientes a servicios externos. |
-| Proxy inverso | Intermedia accesos a servidores publicados. |
-| SWG (Secure Web Gateway) | Aplica políticas de navegación y filtrado web. |
-| Bastión | Equipo endurecido para acceso controlado a otros sistemas. |
-| Pasarela de correo | Filtra correo y adjuntos según políticas. |
+| <mark>Proxy directo</mark> | <mark>Intermedia accesos de clientes a servicios externos.</mark> |
+| <mark>Proxy inverso</mark> | <mark>Intermedia accesos a servidores publicados.</mark> |
+| <mark>SWG (Secure Web Gateway)</mark> | <mark>Aplica políticas de navegación y filtrado web.</mark> |
+| <mark>Bastión</mark> | <mark>Equipo endurecido para acceso controlado a otros sistemas.</mark> |
+| <mark>Pasarela de correo</mark> | <mark>Filtra correo y adjuntos según políticas.</mark> |
 
 Inspección TLS intermediaria: exige confianza específica, autorización y controles de privacidad.
 
@@ -185,11 +185,11 @@ Inspección TLS intermediaria: exige confianza específica, autorización y cont
 
 | Clasificación | Características |
 | --- | --- |
-| NIDS / NIPS | Analiza comunicaciones de red. |
-| HIDS / HIPS | Analiza actividad de un equipo. |
-| Firmas | Identifica patrones conocidos. |
-| Detección de anomalías | Detecta desviaciones de comportamiento esperado. |
-| Análisis de protocolo | Identifica incumplimientos o usos sospechosos. |
+| <mark>NIDS / NIPS</mark> | <mark>Analiza comunicaciones de red.</mark> |
+| <mark>HIDS / HIPS</mark> | <mark>Analiza actividad de un equipo.</mark> |
+| <mark>Firmas</mark> | <mark>Identifica patrones conocidos.</mark> |
+| <mark>Detección de anomalías</mark> | <mark>Detecta desviaciones de comportamiento esperado.</mark> |
+| <mark>Análisis de protocolo</mark> | <mark>Identifica incumplimientos o usos sospechosos.</mark> |
 
 <mark>Snort/Suricata: detección y prevención. Zeek: monitorización y análisis de red. Falso positivo: actividad legítima marcada como maliciosa; falso negativo: amenaza no detectada.</mark>
 
@@ -238,11 +238,11 @@ La [autenticación multifactor](../bloque-01-organizacion-del-estado-y-administr
 
 | Tecnología | Función |
 | --- | --- |
-| <mark>RADIUS</mark> | <mark>AAA de red/VPN; UDP 1812 autenticación, 1813 contabilización.</mark> |
-| <mark>RadSec</mark> | <mark>RADIUS sobre TLS; TCP 2083 habitual.</mark> |
-| <mark>TACACS+</mark> | <mark>Administración de dispositivos, TCP 49, separación AAA; RFC 8907.</mark> |
-| <mark>Diameter</mark> | <mark>Marco AAA extensible, utilizado en telecomunicaciones.</mark> |
-| <mark>Kerberos</mark> | <mark>Autenticación mediante tickets; no constituye por sí solo un sistema AAA completo.</mark> |
+| RADIUS | AAA de red/VPN; UDP 1812 autenticación, 1813 contabilización. |
+| RadSec | RADIUS sobre TLS; TCP 2083 habitual. |
+| TACACS+ | Administración de dispositivos, TCP 49, separación AAA; RFC 8907. |
+| Diameter | Marco AAA extensible, utilizado en telecomunicaciones. |
+| Kerberos | Autenticación mediante tickets; no constituye por sí solo un sistema AAA completo. |
 
 PPP: PAP (Password Authentication Protocol) sin protección criptográfica propia; CHAP (Challenge Handshake Authentication Protocol), desafío/respuesta. EAP (Extensible Authentication Protocol, RFC 3748): marco de métodos; EAP-TLS usa certificados.
 
@@ -252,10 +252,10 @@ PPP: PAP (Password Authentication Protocol) sin protección criptográfica propi
 
 | Componente | Función |
 | --- | --- |
-| Policy Engine (PE) | Decide conceder, denegar o revocar acceso. |
-| Policy Administrator (PA) | Establece o cierra la ruta de comunicación según decisión. |
-| Policy Enforcement Point (PEP) | Aplica decisiones y controla conexiones al recurso. |
-| Policy Decision Point (PDP) | Función de decisión integrada por PE y PA. |
+| <mark>Policy Engine (PE)</mark> | <mark>Decide conceder, denegar o revocar acceso.</mark> |
+| <mark>Policy Administrator (PA)</mark> | <mark>Establece o cierra la ruta de comunicación según decisión.</mark> |
+| <mark>Policy Enforcement Point (PEP)</mark> | <mark>Aplica decisiones y controla conexiones al recurso.</mark> |
+| <mark>Policy Decision Point (PDP)</mark> | <mark>Función de decisión integrada por PE y PA.</mark> |
 
 NIST SP 800-207A aplica estos principios a aplicaciones cloud-native y multicloud mediante identidades de aplicaciones y servicios.
 
@@ -266,20 +266,20 @@ ZTNA: acceso contextual a aplicaciones autorizadas, sin conectividad IP general 
 | <mark>SASE (Secure Access Service Edge)</mark> | <mark>Conectividad WAN (habitualmente SD-WAN) y seguridad distribuida.</mark> |
 | <mark>SSE (Security Service Edge)</mark> | <mark>Seguridad de acceso: SWG, CASB y ZTNA, sin componente WAN propio de SASE.</mark> |
 | <mark>CASB (Cloud Access Security Broker)</mark> | <mark>Intermediario de seguridad para servicios cloud; visibilidad y políticas de acceso y datos.</mark> |
-| SD-WAN (Software-Defined WAN) | Gestión y selección centralizada de caminos WAN mediante software. |
+| <mark>SD-WAN (Software-Defined WAN)</mark> | <mark>Gestión y selección centralizada de caminos WAN mediante software.</mark> |
 | <mark>FWaaS (Firewall as a Service)</mark> | <mark>Funciones de cortafuegos prestadas como servicio.</mark> |
 
 ## 4. Redes privadas virtuales
 
 ### 4.1. Concepto y modalidades
 
-<mark>Una <u>VPN</u> (Virtual Private Network) crea conectividad lógica privada sobre infraestructura compartida. VPN criptográfica: autenticación y cifrado. VPN de operador (RFC 4026): L2VPN ofrece servicio de enlace; L3VPN, encaminamiento IP separado (por ejemplo MPLS). Aislamiento no garantiza cifrado.</mark>
+Una <mark><u>VPN</u> (Virtual Private Network) crea conectividad lógica privada</mark> sobre infraestructura compartida. <mark>VPN criptográfica: autenticación y cifrado</mark>. VPN de operador (RFC 4026): <mark>L2VPN ofrece servicio de enlace</mark>; <mark>L3VPN, encaminamiento IP separado</mark> (por ejemplo MPLS). <mark>Aislamiento no garantiza cifrado</mark>.
 
 | Modalidad | Extremos |
 | --- | --- |
-| Acceso remoto | Equipo de usuario y pasarela. |
-| Site-to-site | Pasarelas de dos redes. |
-| Host-to-host | Dos equipos finales. |
+| <mark>Acceso remoto</mark> | <mark>Equipo de usuario y pasarela.</mark> |
+| <mark>Site-to-site</mark> | <mark>Pasarelas de dos redes.</mark> |
+| <mark>Host-to-host</mark> | <mark>Dos equipos finales.</mark> |
 
 ### 4.2. Túneles y encaminamiento
 
@@ -287,10 +287,10 @@ ZTNA: acceso contextual a aplicaciones autorizadas, sin conectividad IP general 
 
 | Modalidad | Características |
 | --- | --- |
-| Full tunnel | Encaminamiento general del tráfico por la VPN según configuración. |
-| Split tunnel | Solo determinados destinos atraviesan la VPN. |
-| VPN basada en políticas | Selección de tráfico mediante políticas y selectores. |
-| VPN basada en rutas | Encaminamiento mediante interfaces lógicas o mecanismos equivalentes. |
+| <mark>Full tunnel</mark> | <mark>Encaminamiento general del tráfico por la VPN según configuración.</mark> |
+| <mark>Split tunnel</mark> | <mark>Solo determinados destinos atraviesan la VPN.</mark> |
+| <mark>VPN basada en políticas</mark> | <mark>Selección de tráfico mediante políticas y selectores.</mark> |
+| <mark>VPN basada en rutas</mark> | <mark>Encaminamiento mediante interfaces lógicas o mecanismos equivalentes.</mark> |
 
 Full tunnel: controles centralizados, mayor carga. Split tunnel: reduce carga, riesgo de fugas DNS y acceso simultáneo a redes. Encapsulación: reduce MTU efectiva (PMTUD/MSS).
 
@@ -315,13 +315,13 @@ IPv6 no cifra automáticamente por admitir IPsec.
 
 | Campo | AH | ESP |
 | --- | --- | --- |
-| Next Header | Campo de 8 bits en cabecera AH. | Campo de 8 bits en tráiler ESP. |
-| Payload Length / Reserved | En cabecera AH. | No. |
-| SPI | Sí. | Sí. |
-| Sequence Number | Sí. | Sí. |
-| Payload Data | Carga posterior a AH. | Dentro de ESP. |
-| Padding / Pad Length | No como tráiler ESP. | Sí. |
-| ICV (Integrity Check Value) | Sí. | Según algoritmo y configuración. |
+| <mark>Next Header</mark> | <mark>Campo de 8 bits en cabecera AH.</mark> | <mark>Campo de 8 bits en tráiler ESP.</mark> |
+| <mark>Payload Length / Reserved</mark> | <mark>En cabecera AH.</mark> | <mark>No.</mark> |
+| <mark>SPI</mark> | <mark>Sí.</mark> | <mark>Sí.</mark> |
+| <mark>Sequence Number</mark> | <mark>Sí.</mark> | <mark>Sí.</mark> |
+| <mark>Payload Data</mark> | <mark>Carga posterior a AH.</mark> | <mark>Dentro de ESP.</mark> |
+| <mark>Padding / Pad Length</mark> | <mark>No como tráiler ESP.</mark> | <mark>Sí.</mark> |
+| <mark>ICV (Integrity Check Value)</mark> | <mark>Sí.</mark> | <mark>Según algoritmo y configuración.</mark> |
 
 AH autentica carga y campos IP inmutables o predecibles; TTL mutable. ESP: AES-GCM para cifrado autenticado; 3DES heredado.
 
@@ -395,10 +395,10 @@ flowchart TD
 
 | Intercambio IKEv2 | Función |
 | --- | --- |
-| IKE_SA_INIT | Negocia algoritmos, intercambia contribuciones DH y nonces. |
-| IKE_AUTH | Autentica extremos y normalmente crea primera CHILD_SA. |
-| CREATE_CHILD_SA | Crea o renueva asociaciones. |
-| INFORMATIONAL | Notifica, elimina asociaciones y comprueba actividad. |
+| <mark>IKE_SA_INIT</mark> | <mark>Negocia algoritmos, intercambia contribuciones DH y nonces.</mark> |
+| <mark>IKE_AUTH</mark> | <mark>Autentica extremos y normalmente crea primera CHILD_SA.</mark> |
+| <mark>CREATE_CHILD_SA</mark> | <mark>Crea o renueva asociaciones.</mark> |
+| <mark>INFORMATIONAL</mark> | <mark>Notifica, elimina asociaciones y comprueba actividad.</mark> |
 
 <mark>IKE: UDP 500; NAT Traversal (NAT-T): UDP 4500, encapsulación ESP en UDP (RFC 3948). Autenticación: certificados, PSK o EAP según configuración.</mark>
 
@@ -441,11 +441,11 @@ OpenVPN: TUN (paquetes IP, capa 3), TAP (tramas Ethernet, capa 2). WireGuard: ca
 
 | Incidencia | Comprobación |
 | --- | --- |
-| No se establece túnel | Conectividad, puertos, identidad y propuestas criptográficas. |
-| Túnel activo sin acceso | Rutas, selectores, ACL y redes solapadas. |
-| Fallos con paquetes grandes | MTU, fragmentación y PMTUD. |
-| Resolución incorrecta | Configuración DNS y dominios de búsqueda. |
-| Desconexiones | Temporizadores, renovación de SA, movilidad y NAT. |
+| <mark>No se establece túnel</mark> | <mark>Conectividad, puertos, identidad y propuestas criptográficas.</mark> |
+| <mark>Túnel activo sin acceso</mark> | <mark>Rutas, selectores, ACL y redes solapadas.</mark> |
+| <mark>Fallos con paquetes grandes</mark> | <mark>MTU, fragmentación y PMTUD.</mark> |
+| <mark>Resolución incorrecta</mark> | <mark>Configuración DNS y dominios de búsqueda.</mark> |
+| <mark>Desconexiones</mark> | <mark>Temporizadores, renovación de SA, movilidad y NAT.</mark> |
 
 | Comando | Función |
 | --- | --- |
@@ -465,12 +465,12 @@ OpenVPN: TUN (paquetes IP, capa 3), TAP (tramas Ethernet, capa 2). WireGuard: ca
 
 | Área | Medidas |
 | --- | --- |
-| Sistema operativo | Actualizaciones, arranque seguro y servicios mínimos. |
-| Identidad | Cuentas sin privilegios administrativos ordinarios, MFA y bloqueo de sesión. |
-| Aplicaciones | Control de ejecución y actualización. |
-| Datos | Cifrado de disco, copias de seguridad y clasificación. |
-| Red | Cortafuegos local, acceso controlado y desactivación de interfaces innecesarias. |
-| Periféricos | Políticas de dispositivos extraíbles y control de puertos. |
+| <mark>Sistema operativo</mark> | <mark>Actualizaciones, arranque seguro y servicios mínimos.</mark> |
+| <mark>Identidad</mark> | <mark>Cuentas sin privilegios administrativos ordinarios, MFA y bloqueo de sesión.</mark> |
+| <mark>Aplicaciones</mark> | <mark>Control de ejecución y actualización.</mark> |
+| <mark>Datos</mark> | <mark>Cifrado de disco, copias de seguridad y clasificación.</mark> |
+| <mark>Red</mark> | <mark>Cortafuegos local, acceso controlado y desactivación de interfaces innecesarias.</mark> |
+| <mark>Periféricos</mark> | <mark>Políticas de dispositivos extraíbles y control de puertos.</mark> |
 
 Secure Boot: verifica componentes de arranque según política de firmas. TPM (Trusted Platform Module): protege claves y realiza mediciones. Cifrado de disco: datos en reposo, no sesión comprometida.
 
@@ -478,14 +478,14 @@ Secure Boot: verifica componentes de arranque según política de firmas. TPM (T
 
 | Tecnología | Función |
 | --- | --- |
-| Antivirus / antimalware | Detecta y bloquea software malicioso. |
-| EPP (Endpoint Protection Platform) | Integra controles preventivos de puesto. |
-| EDR (Endpoint Detection and Response) | Recoge telemetría, detecta actividad y facilita investigación y respuesta. |
-| XDR (Extended Detection and Response) | Correlaciona señales de varios dominios de seguridad. |
-| NDR (Network Detection and Response) | Detección y respuesta basada en telemetría de red. |
-| MDR (Managed Detection and Response) | Servicio gestionado de detección y respuesta. |
-| DLP (Data Loss Prevention) | Controla transferencias de información según políticas. |
-| MDM / UEM | Gestiona dispositivos móviles y otros endpoints. |
+| <mark>Antivirus / antimalware</mark> | <mark>Detecta y bloquea software malicioso.</mark> |
+| <mark>EPP (Endpoint Protection Platform)</mark> | <mark>Integra controles preventivos de puesto.</mark> |
+| <mark>EDR (Endpoint Detection and Response)</mark> | <mark>Recoge telemetría, detecta actividad y facilita investigación y respuesta.</mark> |
+| <mark>XDR (Extended Detection and Response)</mark> | <mark>Correlaciona señales de varios dominios de seguridad.</mark> |
+| <mark>NDR (Network Detection and Response)</mark> | <mark>Detección y respuesta basada en telemetría de red.</mark> |
+| <mark>MDR (Managed Detection and Response)</mark> | <mark>Servicio gestionado de detección y respuesta.</mark> |
+| <mark>DLP (Data Loss Prevention)</mark> | <mark>Controla transferencias de información según políticas.</mark> |
+| <mark>MDM / UEM</mark> | <mark>Gestiona dispositivos móviles y otros endpoints.</mark> |
 
 <mark>Microsoft Defender for Endpoint: EDR, investigación y aislamiento según configuración. Coordinar aislamiento con respuesta a incidentes.</mark>
 
@@ -495,23 +495,23 @@ Secure Boot: verifica componentes de arranque según política de firmas. TPM (T
 
 ### 7.4. Gestión de dispositivos y teletrabajo
 
-<mark>BYOD (Bring Your Own Device): equipo personal bajo política. COPE (Corporate-Owned, Personally Enabled): equipo corporativo con uso personal autorizado. CYOD (Choose Your Own Device): elección entre equipos aprobados. COBO (Corporate-Owned, Business Only): corporativo solo profesional.</mark>
+<mark>BYOD (Bring Your Own Device): equipo personal bajo política</mark>. <mark>COPE (Corporate-Owned, Personally Enabled): equipo corporativo con uso personal autorizado</mark>. <mark>CYOD (Choose Your Own Device): elección entre equipos aprobados</mark>. <mark>COBO (Corporate-Owned, Business Only): corporativo solo profesional</mark>.
 
 MDM/UEM: perfiles de trabajo, separación de datos, cifrado, cumplimiento y borrado selectivo según plataforma. Pérdida: revocar sesiones/credenciales, bloquear o borrar conforme a política.
 
 | Herramienta / comando | Función |
 | --- | --- |
-| `Get-MpComputerStatus` | Estado de Microsoft Defender Antivirus. |
-| `Get-MpThreatDetection` | Detecciones registradas. |
-| `Get-BitLockerVolume` / `manage-bde -status` | Estado de cifrado BitLocker. |
-| `auditctl -l` | Lista reglas de auditoría Linux. |
-| `journalctl` | Consulta registros de systemd. |
+| <mark>`Get-MpComputerStatus`</mark> | <mark>Estado de Microsoft Defender Antivirus.</mark> |
+| <mark>`Get-MpThreatDetection`</mark> | <mark>Detecciones registradas.</mark> |
+| <mark>`Get-BitLockerVolume` / `manage-bde -status`</mark> | <mark>Estado de cifrado BitLocker.</mark> |
+| <mark>`auditctl -l`</mark> | <mark>Lista reglas de auditoría Linux.</mark> |
+| <mark>`journalctl`</mark> | <mark>Consulta registros de systemd.</mark> |
 
 ## 8. Monitorización y respuesta a incidentes de red
 
 ### 8.1. Telemetría y herramientas
 
-<mark>Las fuentes de telemetría incluyen cortafuegos, VPN, DNS, sistemas de autenticación y puestos de usuario. Para investigar tráfico anómalo, se pueden relacionar las horas de autenticación de la VPN con los destinos y volúmenes observados en los [registros y datos de flujo](tema-04.md#53-registros-y-telemetría).</mark>
+Las fuentes de telemetría incluyen <mark>cortafuegos, VPN, DNS, sistemas de autenticación y puestos de usuario</mark>. Para investigar tráfico anómalo, se pueden relacionar las horas de autenticación de la VPN con los destinos y volúmenes observados en los [registros y datos de flujo](tema-04.md#53-registros-y-telemetría).
 
 | Herramienta | Uso |
 | --- | --- |

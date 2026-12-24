@@ -12,7 +12,7 @@
 | --- | --- |
 | <mark>Código fuente</mark> | <mark>Programas, pruebas, configuración y documentación versionada.</mark> |
 | <mark>Artefactos</mark> | <mark>Binarios, bibliotecas y paquetes construidos.</mark> |
-| Registro de imágenes | Imágenes de contenedores y sus metadatos. |
+| <mark>Registro de imágenes</mark> | <mark>Imágenes de contenedores y sus metadatos.</mark> |
 | <mark>Modelos y metadatos</mark> | <mark>Modelos de diseño, esquemas, diccionarios de datos y trazabilidad.</mark> |
 | <mark>Documentación</mark> | <mark>Manuales, especificaciones y referencias técnicas.</mark> |
 
@@ -31,8 +31,8 @@
 
 | Organización | Características |
 | --- | --- |
-| Monorepo | Varios componentes en un repositorio; facilita cambios coordinados. |
-| Multirepo | Repositorios independientes; favorece autonomía y permisos separados. |
+| <mark>Monorepo</mark> | <mark>Varios componentes en un repositorio; facilita cambios coordinados.</mark> |
+| <mark>Multirepo</mark> | <mark>Repositorios independientes; favorece autonomía y permisos separados.</mark> |
 
 En un proyecto, `src/`, `tests/` y `docs/` separan código, pruebas y documentación. En npm, `package.json` declara dependencias y scripts; `package-lock.json` fija sus versiones resueltas. `.gitignore` no deja de rastrear archivos ya versionados. El repositorio no debe contener secretos ni datos de producción.
 
@@ -58,7 +58,7 @@ En un proyecto, `src/`, `tests/` y `docs/` separan código, pruebas y documentac
 | --- | --- |
 | <mark>Ingeniería directa</mark> | <mark>De requisitos y modelos a implementación.</mark> |
 | <mark>Ingeniería inversa</mark> | <mark>Recuperar información de diseño a partir de una implementación existente.</mark> |
-| Reingeniería | Transformar un sistema existente para mejorarlo o adaptarlo. |
+| <mark>Reingeniería</mark> | <mark>Transformar un sistema existente para mejorarlo o adaptarlo.</mark> |
 | <mark>Refactorización</mark> | <mark>Mejorar estructura interna conservando comportamiento observable.</mark> |
 
 CASE (Computer-Aided Software Engineering) apoya actividades del ciclo de vida.
@@ -77,12 +77,12 @@ Altova UModel es una herramienta comercial UML con generación de código e inge
 
 | Herramienta | Función principal |
 | --- | --- |
-| Make | Automatización de tareas mediante reglas y dependencias. |
-| CMake | Generación de sistemas de construcción como Makefiles o Ninja a partir de una configuración común. |
-| Maven | Construcción y dependencias de proyectos Java mediante POM. |
-| Gradle | Automatización de construcción mediante scripts y tareas. |
-| MSBuild | Construcción de proyectos del ecosistema .NET. |
-| npm | Gestión de paquetes y ejecución de scripts JavaScript. |
+| <mark>Make</mark> | <mark>Automatización de tareas mediante reglas y dependencias.</mark> |
+| <mark>CMake</mark> | <mark>Generación de sistemas de construcción como Makefiles o Ninja a partir de una configuración común.</mark> |
+| <mark>Maven</mark> | <mark>Construcción y dependencias de proyectos Java mediante POM.</mark> |
+| <mark>Gradle</mark> | <mark>Automatización de construcción mediante scripts y tareas.</mark> |
+| <mark>MSBuild</mark> | <mark>Construcción de proyectos del ecosistema .NET.</mark> |
+| <mark>npm</mark> | <mark>Gestión de paquetes y ejecución de scripts JavaScript.</mark> |
 
 POM (Project Object Model) de Maven se declara en `pom.xml`; Gradle emplea scripts de construcción; MSBuild utiliza archivos de proyecto y tareas. Un lockfile fija las dependencias resueltas para favorecer reproducibilidad.
 
@@ -90,31 +90,31 @@ POM (Project Object Model) de Maven se declara en `pom.xml`; Gradle emplea scrip
 
 | Documento | Finalidad |
 | --- | --- |
-| Requisitos | Necesidades, restricciones y criterios de aceptación. |
-| Diseño y manual técnico | Arquitectura, componentes, decisiones, mantenimiento y diagnóstico. |
-| Referencia API | Contratos, operaciones, parámetros y resultados. |
-| Manual de usuario | Uso de la aplicación. |
-| Instalación y configuración | Requisitos previos, instalación y parámetros. |
-| Administración y operación | Permisos, monitorización, copias, recuperación y runbooks. |
-| Guía del desarrollador / contribución | Entorno, construcción, pruebas y procedimiento de cambios. |
-| Quick Start / FAQ | Primer resultado útil / preguntas frecuentes. |
-| Pruebas | Planes, casos, resultados y defectos. |
-| Changelog y notas de versión | Cambios relevantes y novedades. |
-| Guía de migración | Actualización, compatibilidad y recuperación. |
+| <mark>Requisitos</mark> | <mark>Necesidades, restricciones y criterios de aceptación.</mark> |
+| <mark>Diseño y manual técnico</mark> | <mark>Arquitectura, componentes, decisiones, mantenimiento y diagnóstico.</mark> |
+| <mark>Referencia API</mark> | <mark>Contratos, operaciones, parámetros y resultados.</mark> |
+| <mark>Manual de usuario</mark> | <mark>Uso de la aplicación.</mark> |
+| <mark>Instalación y configuración</mark> | <mark>Requisitos previos, instalación y parámetros.</mark> |
+| <mark>Administración y operación</mark> | <mark>Permisos, monitorización, copias, recuperación y runbooks.</mark> |
+| <mark>Guía del desarrollador / contribución</mark> | <mark>Entorno, construcción, pruebas y procedimiento de cambios.</mark> |
+| <mark>Quick Start / FAQ</mark> | <mark>Primer resultado útil / preguntas frecuentes.</mark> |
+| <mark>Pruebas</mark> | <mark>Planes, casos, resultados y defectos.</mark> |
+| <mark>Changelog y notas de versión</mark> | <mark>Cambios relevantes y novedades.</mark> |
+| <mark>Guía de migración</mark> | <mark>Actualización, compatibilidad y recuperación.</mark> |
 
 <mark>Diátaxis distingue cuatro categorías: tutorial, guía práctica, referencia y explicación. Sus objetivos son, respectivamente, aprender, resolver tareas, consultar y comprender. Docs as code (documentación como código) utiliza texto versionado, revisiones y construcción automatizada.</mark>
 
 | Herramienta | Aplicación |
 | --- | --- |
 | <mark>Javadoc</mark> | <mark>Documentación de declaraciones Java.</mark> |
-| Doxygen | Documentación de código en diversos lenguajes. |
-| Sphinx | Generación de documentación técnica, frecuente en Python. |
-| MkDocs | Sitios de documentación a partir de Markdown. |
-| OpenAPI y Swagger UI | Descripción de API HTTP y presentación interactiva del contrato. |
-| TypeDoc | Referencia de código TypeScript. |
-| DocFX | Documentación técnica y referencia de API, especialmente .NET. |
-| Asciidoctor | Transformación de AsciiDoc en documentación publicable. |
-| GitHub Pages | Publicación de sitios estáticos de documentación. |
+| <mark>Doxygen</mark> | <mark>Documentación de código en diversos lenguajes.</mark> |
+| <mark>Sphinx</mark> | <mark>Generación de documentación técnica, frecuente en Python.</mark> |
+| <mark>MkDocs</mark> | <mark>Sitios de documentación a partir de Markdown.</mark> |
+| <mark>OpenAPI y Swagger UI</mark> | <mark>Descripción de API HTTP y presentación interactiva del contrato.</mark> |
+| <mark>TypeDoc</mark> | <mark>Referencia de código TypeScript.</mark> |
+| <mark>DocFX</mark> | <mark>Documentación técnica y referencia de API, especialmente .NET.</mark> |
+| <mark>Asciidoctor</mark> | <mark>Transformación de AsciiDoc en documentación publicable.</mark> |
+| <mark>GitHub Pages</mark> | <mark>Publicación de sitios estáticos de documentación.</mark> |
 
 Javadoc genera documentación desde declaraciones y comentarios Java. Sphinx puede extraer los docstrings de módulos Python mediante la extensión `autodoc`. OpenAPI describe API HTTP. Swagger UI presenta el contrato y OpenAPI Generator lo usa para generar clientes y otros artefactos en distintos lenguajes.
 
@@ -189,8 +189,8 @@ Las líneas discontinuas relacionan especificaciones y pruebas, no indican orden
 
 | Enfoque | Características y ejemplos |
 | --- | --- |
-| Estructurado | Descomposición funcional, flujos de datos y modelos de información. SSADM (Structured Systems Analysis and Design Method) y Merise. |
-| Orientado a objetos | Objetos, clases, responsabilidades y relaciones. Método Booch, OMT (Object Modeling Technique) y OOSE (Object-Oriented Software Engineering). |
+| <mark>Estructurado</mark> | <mark>Descomposición funcional, flujos de datos y modelos de información. SSADM (Structured Systems Analysis and Design Method) y Merise.</mark> |
+| <mark>Orientado a objetos</mark> | <mark>Objetos, clases, responsabilidades y relaciones. Método Booch, OMT (Object Modeling Technique) y OOSE (Object-Oriented Software Engineering).</mark> |
 
 Booch enfatiza diseño, OMT (James Rumbaugh) análisis y modelado, y OOSE (Ivar Jacobson) casos de uso. Confluyeron en UML.
 
@@ -200,10 +200,10 @@ Booch enfatiza diseño, OMT (James Rumbaugh) análisis y modelado, y OOSE (Ivar 
 
 | Fase | Finalidad |
 | --- | --- |
-| Inicio (Inception) | Delimitar alcance, viabilidad y objetivos. |
-| Elaboración (Elaboration) | Estabilizar la arquitectura de referencia y abordar riesgos principales. |
-| Construcción (Construction) | Completar funcionalidades mediante incrementos. |
-| Transición (Transition) | Entregar el sistema a usuarios y ajustar su implantación. |
+| <mark>Inicio (Inception)</mark> | <mark>Delimitar alcance, viabilidad y objetivos.</mark> |
+| <mark>Elaboración (Elaboration)</mark> | <mark>Estabilizar la arquitectura de referencia y abordar riesgos principales.</mark> |
+| <mark>Construcción (Construction)</mark> | <mark>Completar funcionalidades mediante incrementos.</mark> |
+| <mark>Transición (Transition)</mark> | <mark>Entregar el sistema a usuarios y ajustar su implantación.</mark> |
 
 Las fases siguen el orden inicio, elaboración, construcción y transición. Cada fase admite varias iteraciones. OpenUP, vinculado a Eclipse Process Framework (EPF), y AUP (Agile Unified Process) son variantes ligeras.
 
@@ -213,9 +213,9 @@ Las fases siguen el orden inicio, elaboración, construcción y transición. Cad
 
 | Proceso | Finalidad |
 | --- | --- |
-| PSI: Planificación de Sistemas de Información | Marco estratégico y necesidades de información. |
-| Desarrollo de Sistemas de Información | Obtención e implantación del sistema. |
-| MSI: Mantenimiento de Sistemas de Información | Gestión de cambios y evolución. |
+| <mark>PSI: Planificación de Sistemas de Información</mark> | <mark>Marco estratégico y necesidades de información.</mark> |
+| <mark>Desarrollo de Sistemas de Información</mark> | <mark>Obtención e implantación del sistema.</mark> |
+| <mark>MSI: Mantenimiento de Sistemas de Información</mark> | <mark>Gestión de cambios y evolución.</mark> |
 
 | Proceso de desarrollo | Finalidad |
 | --- | --- |
@@ -229,11 +229,11 @@ Procesos → actividades → tareas, con productos de entrada/salida, participan
 
 | Perfil | Responsabilidad general |
 | --- | --- |
-| Directivo | Dirección, decisiones estratégicas y participación de usuarios expertos. |
-| Jefe de proyecto | Planificación, coordinación y seguimiento. |
-| Consultor | Asesoramiento especializado y apoyo técnico. |
-| Analista | Análisis, diseño y otras actividades técnicas según su especialidad. |
-| Programador | Construcción y comprobación de componentes. |
+| <mark>Directivo</mark> | <mark>Dirección, decisiones estratégicas y participación de usuarios expertos.</mark> |
+| <mark>Jefe de proyecto</mark> | <mark>Planificación, coordinación y seguimiento.</mark> |
+| <mark>Consultor</mark> | <mark>Asesoramiento especializado y apoyo técnico.</mark> |
+| <mark>Analista</mark> | <mark>Análisis, diseño y otras actividades técnicas según su especialidad.</mark> |
+| <mark>Programador</mark> | <mark>Construcción y comprobación de componentes.</mark> |
 
 | Sesión | Finalidad |
 | --- | --- |
@@ -242,22 +242,22 @@ Procesos → actividades → tareas, con productos de entrada/salida, participan
 | JAD (Joint Application Design) | Facilitar la definición conjunta del sistema con usuarios y técnicos. |
 | JRP (Joint Requirements Planning) | Identificar necesidades y prioridades con participación de responsables de negocio y dirección. |
 
-<mark>Las cuatro interfaces transversales son gestión de proyectos, seguridad, aseguramiento de la calidad y gestión de configuración (identificación y control de cambios de elementos de configuración). Pruebas: unitarias, integración, sistema, implantación, aceptación y regresión.</mark>
+Las cuatro interfaces transversales son <mark>gestión de proyectos, seguridad, aseguramiento de la calidad y gestión de configuración</mark> (identificación y control de cambios de elementos de configuración). <mark>Pruebas: unitarias, integración, sistema, implantación, aceptación y regresión</mark>.
 
 ### 3.4. Desarrollo ágil
 
-<mark>El Manifiesto Ágil (2001) recoge cuatro valores y doce principios. Valores: individuos e interacciones sobre procesos y herramientas; software funcionando sobre documentación extensiva; colaboración con el cliente sobre negociación contractual; respuesta ante el cambio sobre seguimiento de un plan. Los elementos de la derecha también tienen valor.</mark>
+El <mark>Manifiesto Ágil (2001)</mark> recoge <mark>cuatro valores y doce principios</mark>. Valores: <mark>individuos e interacciones sobre procesos y herramientas</mark>; <mark>software funcionando sobre documentación extensiva</mark>; <mark>colaboración con el cliente sobre negociación contractual</mark>; <mark>respuesta ante el cambio sobre seguimiento de un plan</mark>. <mark>Los elementos de la derecha también tienen valor</mark>.
 
 | Principios | Contenido |
 | --- | --- |
-| 1–3 | Entrega temprana y continua de valor; aceptar cambios; entregar software frecuentemente. |
-| 4–6 | Colaboración diaria negocio-desarrollo; equipos motivados y apoyados; comunicación directa. |
-| 7–9 | Software funcionando como medida de progreso; ritmo sostenible; excelencia técnica y buen diseño. |
-| 10–12 | Simplicidad; equipos autoorganizados; reflexión periódica y adaptación. |
+| <mark>1–3</mark> | <mark>Entrega temprana y continua de valor; aceptar cambios; entregar software frecuentemente.</mark> |
+| <mark>4–6</mark> | <mark>Colaboración diaria negocio-desarrollo; equipos motivados y apoyados; comunicación directa.</mark> |
+| <mark>7–9</mark> | <mark>Software funcionando como medida de progreso; ritmo sostenible; excelencia técnica y buen diseño.</mark> |
+| <mark>10–12</mark> | <mark>Simplicidad; equipos autoorganizados; reflexión periódica y adaptación.</mark> |
 
 ### 3.5. Scrum
 
-<mark>Scrum es un marco de trabajo ligero basado en empirismo y pensamiento Lean. Guía Scrum 2020: tres pilares (transparencia, inspección y adaptación) y cinco valores (compromiso, foco, apertura, respeto y coraje). Scrum Team multifuncional, autogestionado y normalmente de diez personas o menos: Product Owner, Scrum Master y Developers.</mark>
+Scrum es un marco de trabajo ligero basado en <mark>empirismo y pensamiento Lean</mark>. Guía Scrum 2020: <mark>tres pilares (transparencia, inspección y adaptación)</mark> y <mark>cinco valores (compromiso, foco, apertura, respeto y coraje)</mark>. <mark>Scrum Team multifuncional, autogestionado y normalmente de diez personas o menos</mark>: <mark>Product Owner, Scrum Master y Developers</mark>.
 
 | Responsabilidad | Función |
 | --- | --- |
@@ -275,9 +275,9 @@ Procesos → actividades → tareas, con productos de entrada/salida, participan
 
 | Artefacto | Compromiso |
 | --- | --- |
-| Product Backlog: lista ordenada y emergente de trabajo. | Product Goal. |
-| Sprint Backlog: objetivo, elementos seleccionados y plan. | Sprint Goal. |
-| Increment: resultado utilizable integrado con los anteriores. | Definition of Done. |
+| <mark>Product Backlog: lista ordenada y emergente de trabajo.</mark> | <mark>Product Goal.</mark> |
+| <mark>Sprint Backlog: objetivo, elementos seleccionados y plan.</mark> | <mark>Sprint Goal.</mark> |
+| <mark>Increment: resultado utilizable integrado con los anteriores.</mark> | <mark>Definition of Done.</mark> |
 
 El Sprint contiene los demás eventos. Planning determina por qué, qué y cómo; Daily Scrum permite a Developers inspeccionar progreso hacia Sprint Goal; Review inspecciona el resultado con interesados; Retrospective mejora calidad y eficacia. Solo Product Owner puede cancelar un Sprint si su objetivo queda obsoleto. Refinamiento del Product Backlog es actividad continua, no evento formal. Definition of Done define calidad del incremento; Review no es una puerta obligatoria para liberar valor.
 
@@ -339,14 +339,14 @@ Extreme Programming (XP) prioriza programación por parejas, pruebas primero, pr
 
 | Enfoque | Características |
 | --- | --- |
-| FDD (Feature-Driven Development) | Modelo global, lista de funcionalidades, planificación, diseño y construcción por funcionalidad. |
-| Lean Software Development | Eliminar desperdicio, aprender, entregar pronto, incorporar calidad y optimizar el conjunto. |
-| DSDM (Dynamic Systems Development Method) | Desarrollo iterativo, entregas frecuentes y participación del negocio. |
-| Crystal | Familia de métodos adaptados al tamaño y criticidad del proyecto. |
+| <mark>FDD (Feature-Driven Development)</mark> | <mark>Modelo global, lista de funcionalidades, planificación, diseño y construcción por funcionalidad.</mark> |
+| <mark>Lean Software Development</mark> | <mark>Eliminar desperdicio, aprender, entregar pronto, incorporar calidad y optimizar el conjunto.</mark> |
+| <mark>DSDM (Dynamic Systems Development Method)</mark> | <mark>Desarrollo iterativo, entregas frecuentes y participación del negocio.</mark> |
+| <mark>Crystal</mark> | <mark>Familia de métodos adaptados al tamaño y criticidad del proyecto.</mark> |
 
 ### 3.7. Planificación ágil
 
-<mark>Historia de usuario: «Como [rol], quiero [capacidad], para [beneficio]». Los criterios de aceptación son condiciones verificables. Planning Poker estima colectivamente; puntos de historia expresan esfuerzo relativo; velocidad, puntos completados por iteración (no productividad universal). Burndown muestra trabajo restante; burnup, trabajo completado y alcance total.</mark>
+Historia de usuario: <mark>«Como [rol], quiero [capacidad], para [beneficio]»</mark>. Los <mark>criterios de aceptación son condiciones verificables</mark>. <mark>Planning Poker estima colectivamente</mark>; <mark>puntos de historia expresan esfuerzo relativo</mark>; <mark>velocidad, puntos completados por iteración</mark> (no productividad universal). <mark>Burndown muestra trabajo restante</mark>; <mark>burnup, trabajo completado y alcance total</mark>.
 
 ## 4. Integración continua
 
@@ -362,13 +362,13 @@ Extreme Programming (XP) prioriza programación por parejas, pruebas primero, pr
 
 | Concepto | Función |
 | --- | --- |
-| Trigger | Evento que inicia una ejecución. |
-| Job | Unidad de trabajo ejecutable. |
-| Step | Operación dentro de un trabajo. |
-| Caché | Reutilización de datos para acelerar ejecuciones. |
-| Artefacto | Resultado conservado de una ejecución. |
-| Quality gate | Condición que determina si se permite continuar. |
-| Webhook | Notificación HTTP de un evento a otro sistema. |
+| <mark>Trigger</mark> | <mark>Evento que inicia una ejecución.</mark> |
+| <mark>Job</mark> | <mark>Unidad de trabajo ejecutable.</mark> |
+| <mark>Step</mark> | <mark>Operación dentro de un trabajo.</mark> |
+| <mark>Caché</mark> | <mark>Reutilización de datos para acelerar ejecuciones.</mark> |
+| <mark>Artefacto</mark> | <mark>Resultado conservado de una ejecución.</mark> |
+| <mark>Quality gate</mark> | <mark>Condición que determina si se permite continuar.</mark> |
+| <mark>Webhook</mark> | <mark>Notificación HTTP de un evento a otro sistema.</mark> |
 
 <mark>CD puede significar entrega o despliegue continuos. La entrega continua mantiene el software desplegable bajo demanda; el despliegue continuo publica automáticamente los cambios que superan los controles.</mark> DevOps integra desarrollo y operaciones. Un pipeline encadena tareas con dependencias y condiciones; runner o agente ejecuta jobs y un orquestador coordina resultados. Se promociona el mismo artefacto validado entre entornos.
 
@@ -457,11 +457,11 @@ Proceso: planificación, monitorización y control, análisis, diseño, implemen
 
 | Nivel | Objeto |
 | --- | --- |
-| Componentes o unitarias | Unidades aisladas. |
-| Integración de componentes | Interfaces entre componentes. |
-| Sistema | Comportamiento del sistema completo. |
-| Integración de sistemas | Interfaces con otros sistemas. |
-| Aceptación | Adecuación a necesidades y criterios de aceptación. |
+| <mark>Componentes o unitarias</mark> | <mark>Unidades aisladas.</mark> |
+| <mark>Integración de componentes</mark> | <mark>Interfaces entre componentes.</mark> |
+| <mark>Sistema</mark> | <mark>Comportamiento del sistema completo.</mark> |
+| <mark>Integración de sistemas</mark> | <mark>Interfaces con otros sistemas.</mark> |
+| <mark>Aceptación</mark> | <mark>Adecuación a necesidades y criterios de aceptación.</mark> |
 
 | Tipo | Objetivo |
 | --- | --- |
@@ -482,10 +482,10 @@ Integración top-down (arriba abajo), bottom-up (abajo arriba), combinada o big 
 
 | Caja negra | Finalidad |
 | --- | --- |
-| Partición de equivalencia | Agrupar entradas con tratamiento equivalente. |
-| Valores límite | Probar bordes de particiones. |
-| Tablas de decisión | Combinar condiciones y acciones. |
-| Transiciones de estado | Evaluar estados, eventos y transiciones. |
+| <mark>Partición de equivalencia</mark> | <mark>Agrupar entradas con tratamiento equivalente.</mark> |
+| <mark>Valores límite</mark> | <mark>Probar bordes de particiones.</mark> |
+| <mark>Tablas de decisión</mark> | <mark>Combinar condiciones y acciones.</mark> |
+| <mark>Transiciones de estado</mark> | <mark>Evaluar estados, eventos y transiciones.</mark> |
 
 ![Pruebas de caja negra basadas en requisitos, caja blanca basada en estructura y ejemplo de valores límite 17, 18 y 19.](../../recursos/imagenes/pruebas-caja-negra-blanca-limites.svg)
 
@@ -503,16 +503,16 @@ Si un flujo conectado tiene una entrada, una salida y todas las decisiones son b
 
 | Prueba | Finalidad |
 | --- | --- |
-| Carga | Comportamiento bajo demanda prevista. |
-| Estrés | Comportamiento al superar límites normales. |
+| <mark>Carga</mark> | <mark>Comportamiento bajo demanda prevista.</mark> |
+| <mark>Estrés</mark> | <mark>Comportamiento al superar límites normales.</mark> |
 | <mark>Resistencia (soak testing)</mark> | <mark>Comportamiento bajo carga durante periodos prolongados.</mark> |
-| Picos (spike) | Respuesta ante aumentos o descensos bruscos de demanda. |
-| Volumen | Comportamiento con grandes cantidades de datos. |
-| Escalabilidad | Capacidad de adaptación al aumento de recursos o demanda. |
-| Usabilidad y accesibilidad | Facilidad de uso y eliminación de barreras. |
-| Recuperación | Restablecimiento tras fallos. |
-| Compatibilidad | Funcionamiento en distintos entornos o junto con otros productos. |
-| Seguridad | Evaluación de las propiedades de seguridad del sistema. |
+| <mark>Picos (spike)</mark> | <mark>Respuesta ante aumentos o descensos bruscos de demanda.</mark> |
+| <mark>Volumen</mark> | <mark>Comportamiento con grandes cantidades de datos.</mark> |
+| <mark>Escalabilidad</mark> | <mark>Capacidad de adaptación al aumento de recursos o demanda.</mark> |
+| <mark>Usabilidad y accesibilidad</mark> | <mark>Facilidad de uso y eliminación de barreras.</mark> |
+| <mark>Recuperación</mark> | <mark>Restablecimiento tras fallos.</mark> |
+| <mark>Compatibilidad</mark> | <mark>Funcionamiento en distintos entornos o junto con otros productos.</mark> |
+| <mark>Seguridad</mark> | <mark>Evaluación de las propiedades de seguridad del sistema.</mark> |
 
 ### 5.5. Automatización y desarrollo guiado por pruebas
 
@@ -541,32 +541,32 @@ assertThrows(NumberFormatException.class,
 
 | Doble | Función |
 | --- | --- |
-| Dummy | Completa parámetro requerido sin usarse. |
-| Fake | Implementación simplificada. |
-| Stub | Respuestas predefinidas. |
-| Mock | Verifica interacciones esperadas. |
-| Spy | Registra llamadas; puede ejecutar comportamiento real. |
+| <mark>Dummy</mark> | <mark>Completa parámetro requerido sin usarse.</mark> |
+| <mark>Fake</mark> | <mark>Implementación simplificada.</mark> |
+| <mark>Stub</mark> | <mark>Respuestas predefinidas.</mark> |
+| <mark>Mock</mark> | <mark>Verifica interacciones esperadas.</mark> |
+| <mark>Spy</mark> | <mark>Registra llamadas; puede ejecutar comportamiento real.</mark> |
 
 ### 5.6. Herramientas
 
 | Herramienta | Aplicación |
 | --- | --- |
-| JUnit y TestNG | Pruebas Java. |
-| NUnit y xUnit.net | Pruebas .NET. |
-| pytest y unittest | Pruebas Python. |
-| Jest | Pruebas JavaScript. |
-| Selenium y Playwright | Automatización de navegadores. |
+| <mark>JUnit y TestNG</mark> | <mark>Pruebas Java.</mark> |
+| <mark>NUnit y xUnit.net</mark> | <mark>Pruebas .NET.</mark> |
+| <mark>pytest y unittest</mark> | <mark>Pruebas Python.</mark> |
+| <mark>Jest</mark> | <mark>Pruebas JavaScript.</mark> |
+| <mark>Selenium y Playwright</mark> | <mark>Automatización de navegadores.</mark> |
 | <mark>Apache JMeter y LoadRunner</mark> | <mark>Pruebas de carga y rendimiento.</mark> |
-| SoapUI | Pruebas de servicios y API. |
-| Postman | Ejecución manual de peticiones HTTP, agrupadas en colecciones con variables de entorno. |
-| PMD | Análisis estático y detección de problemas de código. |
-| Checkstyle | Comprobación de convenciones de código Java. |
-| SpotBugs | Detección estática de patrones de defectos en Java; sucesor de FindBugs. |
-| Cucumber | Escenarios de comportamiento mediante Gherkin. |
+| <mark>SoapUI</mark> | <mark>Pruebas de servicios y API.</mark> |
+| <mark>Postman</mark> | <mark>Ejecución manual de peticiones HTTP, agrupadas en colecciones con variables de entorno.</mark> |
+| <mark>PMD</mark> | <mark>Análisis estático y detección de problemas de código.</mark> |
+| <mark>Checkstyle</mark> | <mark>Comprobación de convenciones de código Java.</mark> |
+| <mark>SpotBugs</mark> | <mark>Detección estática de patrones de defectos en Java; sucesor de FindBugs.</mark> |
+| <mark>Cucumber</mark> | <mark>Escenarios de comportamiento mediante Gherkin.</mark> |
 | Avocado | Marco de automatización y ejecución de pruebas, especialmente utilizado en entornos de sistemas. |
 | TestLink | Gestión de casos, planes, ejecuciones y resultados de pruebas. |
 | OneTrust | Plataforma de privacidad, gestión de riesgos y cumplimiento; no es un marco general de ejecución de pruebas de software. |
-| <mark>Mockito</mark> | <mark>Dobles de prueba en Java.</mark> |
+| Mockito | Dobles de prueba en Java. |
 | Pact | Pruebas de contratos entre servicios. |
 | PIT | Pruebas de mutación en Java. |
 | k6 | Pruebas de carga y rendimiento. |
@@ -586,18 +586,18 @@ En pytest, `@pytest.fixture` declara una fixture. Una función de prueba puede s
 
 | Modelo | Ejemplos | Característica |
 | --- | --- | --- |
-| Local | RCS | Historial en el equipo local. |
-| Centralizado | CVS, Apache Subversion (SVN), TFVC | Repositorio central como referencia. |
-| Distribuido | Git, Mercurial, Bazaar, Darcs, BitKeeper | Repositorios locales con historial y operaciones autónomas. |
+| <mark>Local</mark> | <mark>RCS</mark> | <mark>Historial en el equipo local.</mark> |
+| <mark>Centralizado</mark> | <mark>CVS, Apache Subversion (SVN), TFVC</mark> | <mark>Repositorio central como referencia.</mark> |
+| <mark>Distribuido</mark> | <mark>Git, Mercurial, Bazaar, Darcs, BitKeeper</mark> | <mark>Repositorios locales con historial y operaciones autónomas.</mark> |
 
 SVN representa ramas mediante copias económicas de rutas; Git mediante referencias a commits. Git, creado por Linus Torvalds en 2005, es distribuido y representa instantáneas mediante objetos identificados por contenido (SHA-1 tradicional; también SHA-256). Una clonación superficial puede contener parte del historial.
 
 | Objeto Git | Contenido |
 | --- | --- |
-| Blob | Contenido de archivo, sin nombre ni ruta. |
-| Tree | Nombres, modos y referencias a objetos. |
-| Commit | Árbol raíz, padres y metadatos. |
-| Tag anotado | Referencia a un objeto con metadatos. |
+| <mark>Blob</mark> | <mark>Contenido de archivo, sin nombre ni ruta.</mark> |
+| <mark>Tree</mark> | <mark>Nombres, modos y referencias a objetos.</mark> |
+| <mark>Commit</mark> | <mark>Árbol raíz, padres y metadatos.</mark> |
+| <mark>Tag anotado</mark> | <mark>Referencia a un objeto con metadatos.</mark> |
 
 Una rama es una referencia móvil a un commit; HEAD normalmente identifica la rama actual (detached HEAD: apunta directamente a commit). Una etiqueta ligera es una referencia. `.git` almacena `objects/`, `refs/`, `HEAD`, `config` e `index` cuando existe. Reflogs registran localmente cambios de referencias. Bare: repositorio sin árbol de trabajo, habitual como remoto.
 
@@ -615,10 +615,10 @@ Una rama es una referencia móvil a un commit; HEAD normalmente identifica la ra
 
 | Estado | Significado |
 | --- | --- |
-| Untracked | Archivo no rastreado. |
-| Unmodified | Archivo rastreado sin cambios respecto al estado registrado. |
-| Modified | Cambios en el árbol de trabajo. |
-| Staged | Contenido preparado para el próximo commit. |
+| <mark>Untracked</mark> | <mark>Archivo no rastreado.</mark> |
+| <mark>Unmodified</mark> | <mark>Archivo rastreado sin cambios respecto al estado registrado.</mark> |
+| <mark>Modified</mark> | <mark>Cambios en el árbol de trabajo.</mark> |
+| <mark>Staged</mark> | <mark>Contenido preparado para el próximo commit.</mark> |
 
 **Áreas de trabajo y sincronización**
 
@@ -671,32 +671,32 @@ flowchart TD
 
 | Comando | Función |
 | --- | --- |
-| `git init` | Inicializar un repositorio con árbol de trabajo por defecto. |
-| <mark>`git init --bare`</mark> | <mark>Inicializar un repositorio sin árbol de trabajo.</mark> |
-| `git clone` | Clonar un repositorio. |
-| `git status` | Mostrar estado del árbol de trabajo y del índice. |
-| `git add archivo.txt` | Preparar el contenido actual de un archivo. |
-| `git add .` | Preparar cambios bajo el directorio actual, incluidas eliminaciones. |
-| `git add -p` | Seleccionar fragmentos de cambios interactivamente. |
+| <mark>`git init`</mark> | <mark>Inicializar un repositorio con árbol de trabajo por defecto.</mark> |
+| `git init --bare` | Inicializar un repositorio sin árbol de trabajo. |
+| <mark>`git clone`</mark> | <mark>Clonar un repositorio.</mark> |
+| <mark>`git status`</mark> | <mark>Mostrar estado del árbol de trabajo y del índice.</mark> |
+| <mark>`git add archivo.txt`</mark> | <mark>Preparar el contenido actual de un archivo.</mark> |
+| <mark>`git add .`</mark> | <mark>Preparar cambios bajo el directorio actual, incluidas eliminaciones.</mark> |
+| <mark>`git add -p`</mark> | <mark>Seleccionar fragmentos de cambios interactivamente.</mark> |
 | <mark>`git restore --staged archivo.txt`</mark> | <mark>Retirar del índice los cambios respecto a HEAD, conservando el árbol de trabajo.</mark> |
-| `git commit -m "Mensaje"` | Registrar una instantánea del índice con un mensaje. |
-| `git commit -am "Mensaje"` | Preparar modificaciones y eliminaciones de archivos rastreados y registrar el commit; no añade archivos nuevos sin rastrear. |
+| <mark>`git commit -m "Mensaje"`</mark> | <mark>Registrar una instantánea del índice con un mensaje.</mark> |
+| <mark>`git commit -am "Mensaje"`</mark> | <mark>Preparar modificaciones y eliminaciones de archivos rastreados y registrar el commit; no añade archivos nuevos sin rastrear.</mark> |
 | `git log` | Consultar historial. |
-| `git diff` | Comparar cambios no preparados. |
-| `git diff --cached` | Comparar contenido preparado con HEAD. |
-| `git fetch` | Recuperar objetos y referencias. |
-| `git pull` | Recuperar e integrar. |
-| `git push` | Publicar referencias y objetos según la configuración. |
-| `git push -u origin mejora` | Publicar la rama mejora y configurar su seguimiento remoto si se realiza correctamente. |
-| `git pull --ff-only` | Integrar únicamente si es posible avanzar sin divergencia. |
+| <mark>`git diff`</mark> | <mark>Comparar cambios no preparados.</mark> |
+| <mark>`git diff --cached`</mark> | <mark>Comparar contenido preparado con HEAD.</mark> |
+| <mark>`git fetch`</mark> | <mark>Recuperar objetos y referencias.</mark> |
+| <mark>`git pull`</mark> | <mark>Recuperar e integrar.</mark> |
+| <mark>`git push`</mark> | <mark>Publicar referencias y objetos según la configuración.</mark> |
+| <mark>`git push -u origin mejora`</mark> | <mark>Publicar la rama mejora y configurar su seguimiento remoto si se realiza correctamente.</mark> |
+| <mark>`git pull --ff-only`</mark> | <mark>Integrar únicamente si es posible avanzar sin divergencia.</mark> |
 | `git show HEAD` | Mostrar información y cambios del último commit de la referencia actual. |
-| `git remote -v` | Consultar remotos y sus URL. |
-| `git config user.name "Autor"` | Configurar nombre de autor en el repositorio. |
-| `git config user.email "autor@example.org"` | Configurar correo de autor, no credenciales. |
-| `git blame archivo.txt` | Mostrar atribución de líneas a commits. |
-| `git log --graph --oneline --all` | Mostrar historial resumido de referencias. |
-| `git fetch --all` | Recuperar cambios de los remotos configurados según sus refspecs y opciones. |
-| `git commit --amend` | Sustituir el último commit por otro. |
+| <mark>`git remote -v`</mark> | <mark>Consultar remotos y sus URL.</mark> |
+| <mark>`git config user.name "Autor"`</mark> | <mark>Configurar nombre de autor en el repositorio.</mark> |
+| <mark>`git config user.email "autor@example.org"`</mark> | <mark>Configurar correo de autor, no credenciales.</mark> |
+| <mark>`git blame archivo.txt`</mark> | <mark>Mostrar atribución de líneas a commits.</mark> |
+| <mark>`git log --graph --oneline --all`</mark> | <mark>Mostrar historial resumido de referencias.</mark> |
+| <mark>`git fetch --all`</mark> | <mark>Recuperar cambios de los remotos configurados según sus refspecs y opciones.</mark> |
+| <mark>`git commit --amend`</mark> | <mark>Sustituir el último commit por otro.</mark> |
 
 <mark>`git config --global` aplica configuración de usuario, no credenciales de autenticación remota.</mark>
 
@@ -704,17 +704,17 @@ flowchart TD
 
 | Comando | Función |
 | --- | --- |
-| `git branch` | Listar ramas locales. |
-| `git branch mejora` | Crear una rama sin cambiar a ella. |
-| `git branch -a` | Listar ramas locales y referencias de seguimiento remoto. |
-| `git branch -d mejora` | Eliminar una rama local cuando Git considera que está integrada. |
-| `git checkout -b mejora` | Alternativa clásica a switch -c. |
-| `git switch -c mejora` | Crear una rama y cambiar a ella. |
-| `git switch main` | Cambiar a la rama main. |
-| `git merge mejora` | Integrar la rama mejora en la actual. |
-| `git rebase main` | Reaplicar commits de la rama actual sobre main. |
-| `git cherry-pick` | Aplicar cambios de commits seleccionados. |
-| `git tag` | Gestionar etiquetas. |
+| <mark>`git branch`</mark> | <mark>Listar ramas locales.</mark> |
+| <mark>`git branch mejora`</mark> | <mark>Crear una rama sin cambiar a ella.</mark> |
+| <mark>`git branch -a`</mark> | <mark>Listar ramas locales y referencias de seguimiento remoto.</mark> |
+| <mark>`git branch -d mejora`</mark> | <mark>Eliminar una rama local cuando Git considera que está integrada.</mark> |
+| <mark>`git checkout -b mejora`</mark> | <mark>Alternativa clásica a switch -c.</mark> |
+| <mark>`git switch -c mejora`</mark> | <mark>Crear una rama y cambiar a ella.</mark> |
+| <mark>`git switch main`</mark> | <mark>Cambiar a la rama main.</mark> |
+| <mark>`git merge mejora`</mark> | <mark>Integrar la rama mejora en la actual.</mark> |
+| <mark>`git rebase main`</mark> | <mark>Reaplicar commits de la rama actual sobre main.</mark> |
+| <mark>`git cherry-pick`</mark> | <mark>Aplicar cambios de commits seleccionados.</mark> |
+| <mark>`git tag`</mark> | <mark>Gestionar etiquetas.</mark> |
 
 <mark>Fast-forward mueve una referencia si su commit es antecesor del destino. Merge no fast-forward puede crear un commit con varios padres; `--no-ff` fuerza commit de integración aunque sea posible avanzar directamente.</mark> Rebase reaplica commits, normalmente creando nuevos identificadores; no reescribir historial compartido sin coordinación. `git rebase -i HEAD~3` permite editar, reordenar o combinar los últimos tres commits en un historial lineal adecuado.
 
@@ -733,9 +733,9 @@ flowchart TD
 
 | Modo de reset | Referencia / índice / árbol de trabajo |
 | --- | --- |
-| soft | Actualiza referencia; conserva índice y árbol. |
-| mixed (predeterminado) | Actualiza referencia e índice; conserva árbol. |
-| hard | Actualiza los tres; puede destruir cambios locales. |
+| <mark>soft</mark> | <mark>Actualiza referencia; conserva índice y árbol.</mark> |
+| <mark>mixed (predeterminado)</mark> | <mark>Actualiza referencia e índice; conserva árbol.</mark> |
+| <mark>hard</mark> | <mark>Actualiza los tres; puede destruir cambios locales.</mark> |
 
 <mark>`git reset --soft HEAD~1` retrocede un commit (si existe padre) conservando índice y árbol. `git revert HEAD` crea un nuevo commit que invierte los cambios de un commit ordinario y conserva el historial previo.</mark> Para revertir un commit de fusión se indica con `-m` el número de su padre principal, empezando en 1. Git invierte la diferencia entre el commit de fusión y ese padre. Por ejemplo, `git revert -m 1 M` deshace el efecto de integrar otra rama en la rama que aporta el primer padre de M. En conflictos se resuelven las diferencias, se preparan los archivos y se completa o cancela la operación.
 
@@ -743,9 +743,9 @@ flowchart TD
 
 | Estrategia | Organización |
 | --- | --- |
-| Trunk-based development | Integración frecuente en una línea principal, con ramas breves cuando proceda. |
-| GitHub Flow | Ramas de trabajo, revisión mediante pull request e integración en la principal. |
-| Gitflow | Ramas main y develop, junto con ramas feature, release y hotfix. |
+| <mark>Trunk-based development</mark> | <mark>Integración frecuente en una línea principal, con ramas breves cuando proceda.</mark> |
+| <mark>GitHub Flow</mark> | <mark>Ramas de trabajo, revisión mediante pull request e integración en la principal.</mark> |
+| <mark>Gitflow</mark> | <mark>Ramas main y develop, junto con ramas feature, release y hotfix.</mark> |
 
 <mark>SemVer 2.0.0 (API pública declarada): MAJOR.MINOR.PATCH. MAJOR: incompatibilidad; MINOR: funcionalidad compatible; PATCH: corrección compatible. Admite prelanzamiento y metadatos de construcción; versión mayor cero indica desarrollo inicial, API no estable.</mark>
 
@@ -766,10 +766,10 @@ flowchart TD
 
 | Concepto | Diferencia |
 | --- | --- |
-| Rama (branch) | Referencia a una línea de desarrollo dentro de un repositorio. |
-| Fork | Repositorio independiente creado en una plataforma a partir de otro, con relación de procedencia. |
-| Clon (clone) | Copia local de un repositorio mediante Git, normalmente con historial y remoto configurado. |
-| Pull request (PR) | Propuesta de integración entre ramas, incluso de repositorios relacionados mediante fork. |
+| <mark>Rama (branch)</mark> | <mark>Referencia a una línea de desarrollo dentro de un repositorio.</mark> |
+| <mark>Fork</mark> | <mark>Repositorio independiente creado en una plataforma a partir de otro, con relación de procedencia.</mark> |
+| <mark>Clon (clone)</mark> | <mark>Copia local de un repositorio mediante Git, normalmente con historial y remoto configurado.</mark> |
+| <mark>Pull request (PR)</mark> | <mark>Propuesta de integración entre ramas, incluso de repositorios relacionados mediante fork.</mark> |
 
 Issue registra necesidad, defecto o tarea; pull request (PR) o merge request (MR) propone integración y permite revisión y controles CI. Fork no es comando Git.
 

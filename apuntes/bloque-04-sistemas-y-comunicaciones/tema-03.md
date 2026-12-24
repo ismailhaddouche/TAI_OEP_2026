@@ -66,7 +66,7 @@ Webmail: HTTPS entre navegador y aplicación web. Spool: almacenamiento de colas
 | --- | --- |
 | From, To, Cc | Remitente y destinatarios visibles. |
 | Date, Subject | Fecha de origen y asunto. |
-| <mark>Message-ID</mark> | <mark>Identificador del mensaje.</mark> |
+| Message-ID | Identificador del mensaje. |
 | In-Reply-To, References | Relaciones entre mensajes de una conversación. |
 | Reply-To | Dirección sugerida para responder. |
 | Received | Trazabilidad de saltos de transporte. |
@@ -76,13 +76,13 @@ MIME (Multipurpose Internet Mail Extensions, RFC 2045 y siguientes) permite repr
 
 | Campo o valor | Función |
 | --- | --- |
-| MIME-Version | Versión de MIME. |
-| Content-Type | Tipo de contenido y parámetros. |
-| multipart/mixed | Agrupación de partes, incluidos adjuntos. |
-| multipart/alternative | Representaciones alternativas del mismo contenido. |
+| <mark>MIME-Version</mark> | <mark>Versión de MIME.</mark> |
+| <mark>Content-Type</mark> | <mark>Tipo de contenido y parámetros.</mark> |
+| <mark>multipart/mixed</mark> | <mark>Agrupación de partes, incluidos adjuntos.</mark> |
+| <mark>multipart/alternative</mark> | <mark>Representaciones alternativas del mismo contenido.</mark> |
 | boundary | Delimitador entre partes MIME. |
-| Content-Transfer-Encoding | Codificación de transferencia: 7bit, 8bit, binary, quoted-printable o base64. |
-| Content-Disposition | Presentación como adjunto o contenido en línea. |
+| <mark>Content-Transfer-Encoding</mark> | <mark>Codificación de transferencia: 7bit, 8bit, binary, quoted-printable o base64.</mark> |
+| <mark>Content-Disposition</mark> | <mark>Presentación como adjunto o contenido en línea.</mark> |
 
 <mark>Base64 representa datos binarios mediante caracteres ASCII; no proporciona cifrado.</mark>
 
@@ -97,20 +97,20 @@ SMTP (Simple Mail Transfer Protocol, RFC 5321) transfiere mensajes. ODMR (On-Dem
 | <mark>25</mark> | <mark>Transferencia entre MTA; puede negociar STARTTLS.</mark> |
 | <mark>587</mark> | <mark>Envío autenticado de clientes, habitualmente con STARTTLS.</mark> |
 | <mark>465</mark> | <mark>Envío de mensajes mediante TLS implícito.</mark> |
-| <mark>2525</mark> | <mark>Alternativa de algunos proveedores, no puerto estándar de submission.</mark> |
+| 2525 | Alternativa de algunos proveedores, no puerto estándar de submission. |
 
 `STARTTLS` inicia TLS (Transport Layer Security) sobre una conexión existente sin cambiar de puerto. La extensión SMTP AUTH permite autenticar al cliente; los mecanismos PLAIN y LOGIN no cifran por sí mismos las credenciales.
 
 | Comando SMTP | Función |
 | --- | --- |
-| `HELO` / `EHLO` | Saludo básico / ESMTP y extensiones. |
-| `MAIL FROM` | Remitente del sobre. |
-| `RCPT TO` | Destinatario del sobre. |
-| `DATA` | Contenido; termina con una línea que contiene solo un punto. |
-| `RSET` | Cancela transacción actual. |
-| `NOOP` | Sin operación; solicita respuesta. |
-| `VRFY` | Verifica destinatario si se permite. |
-| `QUIT` | Finaliza sesión. |
+| <mark>`HELO` / `EHLO`</mark> | <mark>Saludo básico / ESMTP y extensiones.</mark> |
+| <mark>`MAIL FROM`</mark> | <mark>Remitente del sobre.</mark> |
+| <mark>`RCPT TO`</mark> | <mark>Destinatario del sobre.</mark> |
+| <mark>`DATA`</mark> | <mark>Contenido; termina con una línea que contiene solo un punto.</mark> |
+| <mark>`RSET`</mark> | <mark>Cancela transacción actual.</mark> |
+| <mark>`NOOP`</mark> | <mark>Sin operación; solicita respuesta.</mark> |
+| <mark>`VRFY`</mark> | <mark>Verifica destinatario si se permite.</mark> |
+| <mark>`QUIT`</mark> | <mark>Finaliza sesión.</mark> |
 
 Respuestas SMTP: 2xx éxito, 3xx información adicional, 4xx fallo temporal, 5xx fallo permanente. 220 saludo, 250 éxito, 354 inicio de datos y 221 despedida. DSN notifica resultados; la cola permite reintentos ante fallos temporales.
 
@@ -120,30 +120,30 @@ Respuestas SMTP: 2xx éxito, 3xx información adicional, 4xx fallo temporal, 5xx
 
 | Comando | Función |
 | --- | --- |
-| `USER`, `PASS` | Autenticación tradicional; requiere protección del canal. |
-| `STAT` | Número de mensajes y tamaño total. |
-| `LIST` | Listado de mensajes y tamaños. |
-| `RETR` | Recuperación de un mensaje. |
-| `DELE` | Marcado para eliminación. |
-| `RSET` | Anulación de marcas de eliminación. |
-| `QUIT` | Finalización; en estado de transacción inicia la actualización del buzón. |
+| <mark>`USER`, `PASS`</mark> | <mark>Autenticación tradicional; requiere protección del canal.</mark> |
+| <mark>`STAT`</mark> | <mark>Número de mensajes y tamaño total.</mark> |
+| <mark>`LIST`</mark> | <mark>Listado de mensajes y tamaños.</mark> |
+| <mark>`RETR`</mark> | <mark>Recuperación de un mensaje.</mark> |
+| <mark>`DELE`</mark> | <mark>Marcado para eliminación.</mark> |
+| <mark>`RSET`</mark> | <mark>Anulación de marcas de eliminación.</mark> |
+| <mark>`QUIT`</mark> | <mark>Finalización; en estado de transacción inicia la actualización del buzón.</mark> |
 
 POP3 no obliga a borrar mensajes descargados; las marcas de eliminación se aplican al actualizar el buzón.
 
 ### 1.5. IMAP
 
-<mark>IMAP (Internet Message Access Protocol) permite gestionar buzones y carpetas en el servidor. IMAP4rev2 se especifica en RFC 9051; IMAP4rev1 sigue presente en instalaciones. Utiliza TCP 143 (con posibilidad de negociar TLS mediante `STARTTLS`) o TCP 993 (TLS implícito).</mark>
+<mark>IMAP (Internet Message Access Protocol)</mark> permite <mark>gestionar buzones y carpetas en el servidor</mark>. IMAP4rev2 se especifica en RFC 9051; IMAP4rev1 sigue presente en instalaciones. Utiliza <mark>TCP 143</mark> (con posibilidad de negociar TLS mediante <mark>`STARTTLS`</mark>) o <mark>TCP 993 (TLS implícito)</mark>.
 
 | Comando | Función |
 | --- | --- |
-| `LOGIN`, `AUTHENTICATE` | Autenticación. |
-| `LIST`, `STATUS` | Carpetas e información de buzones. |
-| `SELECT`, `EXAMINE` | Selección de buzón; EXAMINE en solo lectura. |
-| `FETCH`, `UID FETCH` | Recuperación de atributos o contenido. |
-| `SEARCH` | Búsqueda de mensajes. |
-| `STORE` | Modificación de indicadores. |
-| `EXPUNGE` | Eliminación de mensajes marcados con el indicador `\Deleted`. |
-| `IDLE` | Notificación de cambios cuando está disponible. |
+| <mark>`LOGIN`, `AUTHENTICATE`</mark> | <mark>Autenticación.</mark> |
+| <mark>`LIST`, `STATUS`</mark> | <mark>Carpetas e información de buzones.</mark> |
+| <mark>`SELECT`, `EXAMINE`</mark> | <mark>Selección de buzón; EXAMINE en solo lectura.</mark> |
+| <mark>`FETCH`, `UID FETCH`</mark> | <mark>Recuperación de atributos o contenido.</mark> |
+| <mark>`SEARCH`</mark> | <mark>Búsqueda de mensajes.</mark> |
+| <mark>`STORE`</mark> | <mark>Modificación de indicadores.</mark> |
+| <mark>`EXPUNGE`</mark> | <mark>Eliminación de mensajes marcados con el indicador `\Deleted`.</mark> |
+| <mark>`IDLE`</mark> | <mark>Notificación de cambios cuando está disponible.</mark> |
 
 IMAP conserva carpetas e indicadores en servidor y facilita sincronización multidispositivo. POP3 recupera mensajes. SMTP envía correo.
 
@@ -153,11 +153,11 @@ IMAP conserva carpetas e indicadores en servidor y facilita sincronización mult
 
 | Producto | Función habitual |
 | --- | --- |
-| Postfix, Exim, Sendmail | Transferencia SMTP. |
-| Dovecot | Acceso IMAP/POP3 y entrega local según configuración. |
-| Microsoft Exchange | Plataforma integrada de correo y colaboración. |
-| Zimbra, HCL Domino | Correo y colaboración. |
-| Outlook, Thunderbird | Clientes de usuario. |
+| <mark>Postfix, Exim, Sendmail</mark> | <mark>Transferencia SMTP.</mark> |
+| <mark>Dovecot</mark> | <mark>Acceso IMAP/POP3 y entrega local según configuración.</mark> |
+| <mark>Microsoft Exchange</mark> | <mark>Plataforma integrada de correo y colaboración.</mark> |
+| <mark>Zimbra, HCL Domino</mark> | <mark>Correo y colaboración.</mark> |
+| <mark>Outlook, Thunderbird</mark> | <mark>Clientes de usuario.</mark> |
 
 <mark>Mbox almacena varios mensajes en un archivo; Maildir utiliza archivos individuales y directorios. En Postfix, `/etc/postfix/main.cf` contiene parámetros generales y `master.cf` define servicios. Dovecot utiliza habitualmente `/etc/dovecot/`. Las rutas dependen de distribución.</mark>
 
@@ -176,19 +176,19 @@ Administración: alias, cuotas, certificados, colas, filtros y copias. Un open r
 
 ### 2.2. DNS aplicado al correo
 
-<mark>Para entregar un mensaje, el servidor emisor consulta los registros MX del dominio destinatario. Prueba antes los de menor valor numérico. Si no existen registros MX, SMTP puede intentar la entrega usando las direcciones del propio dominio.</mark> Un MX nulo es distinto: el dominio declara expresamente que no acepta correo.
+Para entregar un mensaje, el <mark>servidor emisor consulta los registros MX del dominio destinatario</mark>. Prueba antes los de <mark>menor valor numérico</mark>. <mark>Si no existen registros MX, SMTP puede intentar la entrega usando las direcciones del propio dominio</mark>. Un MX nulo es distinto: el dominio declara expresamente que no acepta correo.
 
 | Registro | Función |
 | --- | --- |
-| MX | Servidores receptores y preferencias. |
-| A / AAAA | Direcciones IPv4 / IPv6. |
-| PTR | Resolución inversa. |
-| CNAME | Alias de nombre; el destino de MX no debe ser un alias. |
-| TXT | Políticas SPF, claves DKIM y DMARC. |
-| SRV | Descubrimiento de servicios compatibles. |
+| <mark>MX</mark> | <mark>Servidores receptores y preferencias.</mark> |
+| <mark>A / AAAA</mark> | <mark>Direcciones IPv4 / IPv6.</mark> |
+| <mark>PTR</mark> | <mark>Resolución inversa.</mark> |
+| <mark>CNAME</mark> | <mark>Alias de nombre; el destino de MX no debe ser un alias.</mark> |
+| <mark>TXT</mark> | <mark>Políticas SPF, claves DKIM y DMARC.</mark> |
+| <mark>SRV</mark> | <mark>Descubrimiento de servicios compatibles.</mark> |
 | TLSA | Asociación de certificados o claves para DANE. |
 | CAA | Restricciones de emisión de certificados. |
-| SOA | Información administrativa de la zona. |
+| <mark>SOA</mark> | <mark>Información administrativa de la zona.</mark> |
 
 ### 2.3. Autenticación de dominios y protección
 
@@ -222,12 +222,12 @@ TLS protege saltos de transporte; S/MIME y OpenPGP permiten firma y cifrado extr
 
 | Elemento | Función |
 | --- | --- |
-| Dockerfile | Receta de construcción. |
-| Imagen | Artefacto distribuible. |
-| Tag | Referencia modificable a una imagen. |
-| Digest | Identificador criptográfico del contenido referenciado. |
-| Registry | Servicio de almacenamiento y distribución de imágenes. |
-| Repositorio | Colección de imágenes relacionadas dentro de un registro. |
+| <mark>Dockerfile</mark> | <mark>Receta de construcción.</mark> |
+| <mark>Imagen</mark> | <mark>Artefacto distribuible.</mark> |
+| <mark>Tag</mark> | <mark>Referencia modificable a una imagen.</mark> |
+| <mark>Digest</mark> | <mark>Identificador criptográfico del contenido referenciado.</mark> |
+| <mark>Registry</mark> | <mark>Servicio de almacenamiento y distribución de imágenes.</mark> |
+| <mark>Repositorio</mark> | <mark>Colección de imágenes relacionadas dentro de un registro.</mark> |
 
 OCI (Open Container Initiative): especificaciones de imagen, ejecución y distribución. CRI (Container Runtime Interface): interfaz Kubernetes. containerd y CRI-O implementan CRI; runc y crun son runtimes de bajo nivel OCI.
 
@@ -238,16 +238,16 @@ Docker Engine utiliza una arquitectura cliente-servidor; Podman permite ejecuci�
 | Instrucción | Función |
 | --- | --- |
 | <mark>`FROM`</mark> | <mark>Imagen base o scratch.</mark> |
-| `RUN` | Ejecutar durante construcción. |
-| `COPY` | Copiar desde contexto o etapa de construcción. |
-| `ADD` | Copia con capacidades adicionales, como extracción de archivos locales tar. |
-| `ARG` | Parámetro de construcción. |
-| `ENV` | Variable de entorno persistente en la configuración de imagen. |
-| `WORKDIR` | Directorio de trabajo. |
-| `USER` | Usuario de ejecución. |
-| `EXPOSE` | Documentar puerto; no lo publica. |
-| `VOLUME` | Declarar punto de montaje. |
-| `ENTRYPOINT` | Ejecutable de entrada, sustituible con opción explícita. |
+| <mark>`RUN`</mark> | <mark>Ejecutar durante construcción.</mark> |
+| <mark>`COPY`</mark> | <mark>Copiar desde contexto o etapa de construcción.</mark> |
+| <mark>`ADD`</mark> | <mark>Copia con capacidades adicionales, como extracción de archivos locales tar.</mark> |
+| <mark>`ARG`</mark> | <mark>Parámetro de construcción.</mark> |
+| <mark>`ENV`</mark> | <mark>Variable de entorno persistente en la configuración de imagen.</mark> |
+| <mark>`WORKDIR`</mark> | <mark>Directorio de trabajo.</mark> |
+| <mark>`USER`</mark> | <mark>Usuario de ejecución.</mark> |
+| <mark>`EXPOSE`</mark> | <mark>Documentar puerto; no lo publica.</mark> |
+| <mark>`VOLUME`</mark> | <mark>Declarar punto de montaje.</mark> |
+| <mark>`ENTRYPOINT`</mark> | <mark>Ejecutable de entrada, sustituible con opción explícita.</mark> |
 | <mark>`CMD`</mark> | <mark>Comando o argumentos predeterminados.</mark> |
 
 <mark>`docker build -t` construye una imagen y le asigna nombre/etiqueta. No todas las instrucciones generan capas de sistema de archivos. Las construcciones multietapa permiten separar construcción y ejecución.</mark>
@@ -256,14 +256,14 @@ Docker Engine utiliza una arquitectura cliente-servidor; Podman permite ejecuci�
 
 | Comando | Función |
 | --- | --- |
-| `docker build -t` | Construye y etiqueta imagen. |
-| `docker info`, `docker version` | Información del entorno. |
-| `docker pull`, `docker push` | Descargar y publicar imágenes. |
-| `docker image ls` | Listar imágenes. |
-| `docker create` | Crear sin iniciar. |
-| `docker run` | Crear e iniciar. |
-| `docker ps -a` | Listar contenedores, incluidos detenidos. |
-| `docker start`, `docker stop` | Iniciar y detener. |
+| <mark>`docker build -t`</mark> | <mark>Construye y etiqueta imagen.</mark> |
+| <mark>`docker info`, `docker version`</mark> | <mark>Información del entorno.</mark> |
+| <mark>`docker pull`, `docker push`</mark> | <mark>Descargar y publicar imágenes.</mark> |
+| <mark>`docker image ls`</mark> | <mark>Listar imágenes.</mark> |
+| <mark>`docker create`</mark> | <mark>Crear sin iniciar.</mark> |
+| <mark>`docker run`</mark> | <mark>Crear e iniciar.</mark> |
+| <mark>`docker ps -a`</mark> | <mark>Listar contenedores, incluidos detenidos.</mark> |
+| <mark>`docker start`, `docker stop`</mark> | <mark>Iniciar y detener.</mark> |
 | `docker kill` | Enviar señal, SIGKILL por defecto. |
 | `docker exec` | Ejecutar proceso adicional. |
 | `docker attach` | Conectar flujos al proceso principal. |
@@ -293,10 +293,10 @@ Docker Engine utiliza una arquitectura cliente-servidor; Podman permite ejecuci�
 
 | Comando | Función |
 | --- | --- |
-| `docker compose up -d` | Crea e inicia servicios en segundo plano. |
-| `docker compose ps` | Lista contenedores de la aplicación. |
-| `docker compose logs` | Consulta registros. |
-| `docker compose down` | Detiene y elimina contenedores y redes gestionadas según configuración. |
+| <mark>`docker compose up -d`</mark> | <mark>Crea e inicia servicios en segundo plano.</mark> |
+| <mark>`docker compose ps`</mark> | <mark>Lista contenedores de la aplicación.</mark> |
+| <mark>`docker compose logs`</mark> | <mark>Consulta registros.</mark> |
+| <mark>`docker compose down`</mark> | <mark>Detiene y elimina contenedores y redes gestionadas según configuración.</mark> |
 
 Las copias deben proteger volúmenes y configuración con consistencia de aplicación.
 
@@ -348,30 +348,30 @@ flowchart TD
 
 | Componente | Función |
 | --- | --- |
-| kube-apiserver | Interfaz central de la API. |
-| etcd | Almacenamiento del estado del clúster. |
-| kube-scheduler | Selección de nodos para Pods pendientes. |
-| kube-controller-manager | Bucles de reconciliación. |
+| <mark>kube-apiserver</mark> | <mark>Interfaz central de la API.</mark> |
+| <mark>etcd</mark> | <mark>Almacenamiento del estado del clúster.</mark> |
+| <mark>kube-scheduler</mark> | <mark>Selección de nodos para Pods pendientes.</mark> |
+| <mark>kube-controller-manager</mark> | <mark>Bucles de reconciliación.</mark> |
 | <mark>kubelet</mark> | <mark>Gestión de Pods asignados al nodo.</mark> |
-| Runtime | Ejecución de contenedores mediante CRI. |
-| kube-proxy | Implementación de conectividad de Services cuando se utiliza. |
-| CNI (Container Network Interface) | Integración de red de contenedores. |
-| CSI (Container Storage Interface) | Integración de almacenamiento. |
+| <mark>Runtime</mark> | <mark>Ejecución de contenedores mediante CRI.</mark> |
+| <mark>kube-proxy</mark> | <mark>Implementación de conectividad de Services cuando se utiliza.</mark> |
+| <mark>CNI (Container Network Interface)</mark> | <mark>Integración de red de contenedores.</mark> |
+| <mark>CSI (Container Storage Interface)</mark> | <mark>Integración de almacenamiento.</mark> |
 
 ### 4.2. Objetos y controladores
 
 | Objeto | Función |
 | --- | --- |
 | <mark>Pod</mark> | <mark>Unidad mínima desplegable; comparte red y volúmenes definidos.</mark> |
-| ReplicaSet | Mantiene número de réplicas. |
-| Deployment | Gestiona ReplicaSets y actualizaciones declarativas. |
-| StatefulSet | Identidades y almacenamiento estable para cargas con estado. |
-| DaemonSet | Ejecuta Pods en nodos seleccionados. |
+| <mark>ReplicaSet</mark> | <mark>Mantiene número de réplicas.</mark> |
+| <mark>Deployment</mark> | <mark>Gestiona ReplicaSets y actualizaciones declarativas.</mark> |
+| <mark>StatefulSet</mark> | <mark>Identidades y almacenamiento estable para cargas con estado.</mark> |
+| <mark>DaemonSet</mark> | <mark>Ejecuta Pods en nodos seleccionados.</mark> |
 | <mark>Job / CronJob</mark> | <mark>Trabajos finitos o programados.</mark> |
-| Namespace | Ámbito lógico de recursos, no aislamiento completo de seguridad. |
+| <mark>Namespace</mark> | <mark>Ámbito lógico de recursos, no aislamiento completo de seguridad.</mark> |
 | <mark>ConfigMap / Secret</mark> | <mark>Configuración y datos sensibles; Secret no implica cifrado en reposo.</mark> |
-| PV (PersistentVolume) / PVC (PersistentVolumeClaim) | Recursos de almacenamiento persistente y solicitudes. |
-| StorageClass | Clase y aprovisionamiento de almacenamiento. |
+| <mark>PV (PersistentVolume) / PVC (PersistentVolumeClaim)</mark> | <mark>Recursos de almacenamiento persistente y solicitudes.</mark> |
+| <mark>StorageClass</mark> | <mark>Clase y aprovisionamiento de almacenamiento.</mark> |
 
 <mark>ReplicationController es histórico; Deployment y ReplicaSet se utilizan para cargas sin estado. Los Pods se recrean, no se migran en vivo.</mark>
 
@@ -381,23 +381,23 @@ flowchart TD
 
 | Recurso | Función |
 | --- | --- |
-| Service | Punto de acceso estable a un conjunto de destinos, normalmente Pods. |
+| <mark>Service</mark> | <mark>Punto de acceso estable a un conjunto de destinos, normalmente Pods.</mark> |
 | <mark>ClusterIP</mark> | <mark>Service predeterminado, acceso interno estable.</mark> |
-| NodePort | Publicación en puertos de nodos. |
-| LoadBalancer | Integración con balanceador externo cuando existe soporte. |
-| ExternalName | Alias DNS hacia nombre externo. |
+| <mark>NodePort</mark> | <mark>Publicación en puertos de nodos.</mark> |
+| <mark>LoadBalancer</mark> | <mark>Integración con balanceador externo cuando existe soporte.</mark> |
+| <mark>ExternalName</mark> | <mark>Alias DNS hacia nombre externo.</mark> |
 | <mark>Ingress</mark> | <mark>Reglas de acceso HTTP/HTTPS mediante controlador.</mark> |
-| Gateway API | Modelo extensible de encaminamiento mediante recursos y controladores. |
-| HorizontalPodAutoscaler (HPA) | Escalado horizontal según métricas. |
-| NetworkPolicy | Restricciones de tráfico con plugin compatible. |
+| <mark>Gateway API</mark> | <mark>Modelo extensible de encaminamiento mediante recursos y controladores.</mark> |
+| <mark>HorizontalPodAutoscaler (HPA)</mark> | <mark>Escalado horizontal según métricas.</mark> |
+| <mark>NetworkPolicy</mark> | <mark>Restricciones de tráfico con plugin compatible.</mark> |
 
 | Sonda | Función |
 | --- | --- |
-| `startupProbe` | Comprueba arranque; suspende las otras sondas hasta éxito. |
-| `readinessProbe` | Determina si recibe tráfico; un fallo no implica reinicio. |
-| `livenessProbe` | Comprueba vitalidad; fallos repetidos pueden causar reinicio. |
+| <mark>`startupProbe`</mark> | <mark>Comprueba arranque; suspende las otras sondas hasta éxito.</mark> |
+| <mark>`readinessProbe`</mark> | <mark>Determina si recibe tráfico; un fallo no implica reinicio.</mark> |
+| <mark>`livenessProbe`</mark> | <mark>Comprueba vitalidad; fallos repetidos pueden causar reinicio.</mark> |
 
-<mark>Requests: intervienen en planificación; limits: restringen recursos. En un Deployment con actualización gradual, `maxSurge` limita los Pods adicionales y `maxUnavailable` limita los que pueden faltar respecto a las réplicas deseadas. Helm empaqueta aplicaciones en charts; Docker Swarm es otra alternativa.</mark>
+<mark>Requests: intervienen en planificación</mark>; <mark>limits: restringen recursos</mark>. En un Deployment con actualización gradual, <mark>`maxSurge` limita los Pods adicionales</mark> y <mark>`maxUnavailable` limita los que pueden faltar</mark> respecto a las réplicas deseadas. <mark>Helm empaqueta aplicaciones en charts</mark>; Docker Swarm es otra alternativa.
 
 ### 4.4. Comandos de administración
 
@@ -405,14 +405,14 @@ flowchart TD
 
 | Comando | Función |
 | --- | --- |
-| `kubectl apply -f` | Aplica manifiesto declarativo. |
-| `kubectl create` | Crea recurso. |
-| `kubectl run` | Crea Pod. |
-| `kubectl get nodes` / `kubectl get pods` | Lista nodos / Pods. |
-| `kubectl get services` | Lista Services. |
-| `kubectl describe` | Información detallada y eventos. |
-| `kubectl logs` | Registros de contenedores. |
-| `kubectl exec` | Ejecuta comandos en contenedor. |
+| <mark>`kubectl apply -f`</mark> | <mark>Aplica manifiesto declarativo.</mark> |
+| <mark>`kubectl create`</mark> | <mark>Crea recurso.</mark> |
+| <mark>`kubectl run`</mark> | <mark>Crea Pod.</mark> |
+| <mark>`kubectl get nodes` / `kubectl get pods`</mark> | <mark>Lista nodos / Pods.</mark> |
+| <mark>`kubectl get services`</mark> | <mark>Lista Services.</mark> |
+| <mark>`kubectl describe`</mark> | <mark>Información detallada y eventos.</mark> |
+| <mark>`kubectl logs`</mark> | <mark>Registros de contenedores.</mark> |
+| <mark>`kubectl exec`</mark> | <mark>Ejecuta comandos en contenedor.</mark> |
 | `kubectl rollout status` | Estado de actualización. |
 | `kubectl rollout undo` | Revierte actualización compatible. |
 | `kubectl scale` | Modifica número de réplicas. |
@@ -430,10 +430,10 @@ Seguridad: RBAC, cuentas de servicio, políticas de admisión, protección de se
 
 | Monolito modular | Microservicios |
 | --- | --- |
-| Despliegue conjunto. | Despliegues independientes. |
-| Comunicación interna directa. | Comunicación distribuida. |
-| Transacciones locales más sencillas. | Coordinación y consistencia distribuidas. |
-| Menor complejidad operativa inicial. | Escalado selectivo y mayor complejidad operativa. |
+| <mark>Despliegue conjunto.</mark> | <mark>Despliegues independientes.</mark> |
+| <mark>Comunicación interna directa.</mark> | <mark>Comunicación distribuida.</mark> |
+| <mark>Transacciones locales más sencillas.</mark> | <mark>Coordinación y consistencia distribuidas.</mark> |
+| <mark>Menor complejidad operativa inicial.</mark> | <mark>Escalado selectivo y mayor complejidad operativa.</mark> |
 
 Cada servicio controla datos y contratos; no exige una base física exclusiva.
 
@@ -441,12 +441,12 @@ Cada servicio controla datos y contratos; no exige una base física exclusiva.
 
 | Tecnología | Característica |
 | --- | --- |
-| REST | Interfaz basada en recursos y semántica HTTP. |
-| gRPC | RPC habitualmente sobre HTTP/2 y Protocol Buffers. |
-| SOAP | Mensajes XML y contratos de servicios. |
-| GraphQL | Consultas y mutaciones según esquema. |
-| Mensajería | Colas y publicación/suscripción. |
-| Eventos | Notificación de hechos ocurridos. |
+| <mark>REST</mark> | <mark>Interfaz basada en recursos y semántica HTTP.</mark> |
+| <mark>gRPC</mark> | <mark>RPC habitualmente sobre HTTP/2 y Protocol Buffers.</mark> |
+| <mark>SOAP</mark> | <mark>Mensajes XML y contratos de servicios.</mark> |
+| <mark>GraphQL</mark> | <mark>Consultas y mutaciones según esquema.</mark> |
+| <mark>Mensajería</mark> | <mark>Colas y publicación/suscripción.</mark> |
+| <mark>Eventos</mark> | <mark>Notificación de hechos ocurridos.</mark> |
 
 <mark>Comunicación síncrona: respuesta inmediata y dependencia temporal. Asíncrona: desacoplamiento de productores y consumidores. Kafka, RabbitMQ, ActiveMQ y Pub/Sub son tecnologías de mensajería.</mark>
 
@@ -458,11 +458,11 @@ Istio y Linkerd: service mesh. Envoy: proxy. Netflix OSS histórico: Eureka (des
 
 | Patrón | Función |
 | --- | --- |
-| CQRS (Command Query Responsibility Segregation) | Separa modelos de escritura y consulta. |
+| <mark>CQRS (Command Query Responsibility Segregation)</mark> | <mark>Separa modelos de escritura y consulta.</mark> |
 | <mark>Event Sourcing</mark> | <mark>Conserva eventos como fuente del estado.</mark> |
-| 2PC (Two-Phase Commit) | Protocolo de confirmación distribuida en fases de preparación y confirmación. |
-| [Saga](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia) | Permite compensar efectos de operaciones locales que ya se confirmaron. |
-| Transactional outbox | Registra cambios y eventos pendientes en una transacción local. |
+| <mark>2PC (Two-Phase Commit)</mark> | <mark>Protocolo de confirmación distribuida en fases de preparación y confirmación.</mark> |
+| <mark>[Saga](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia)</mark> | <mark>Permite compensar efectos de operaciones locales que ya se confirmaron.</mark> |
+| <mark>Transactional outbox</mark> | <mark>Registra cambios y eventos pendientes en una transacción local.</mark> |
 
 <mark>CQRS puede utilizarse sin Event Sourcing. 2PC coordina la confirmación conjunta de una transacción distribuida. Al operar una saga conviene registrar los pasos confirmados y el resultado de cada compensación para poder investigar los fallos sin confundir los estados intermedios con el estado final.</mark>
 
@@ -472,11 +472,11 @@ Orquestación: coordinador central; coreografía: coordinación por eventos.
 
 | Patrón | Función |
 | --- | --- |
-| Timeout | Limitar espera de una operación. |
-| Retry | Reintentar fallos temporales con un límite de intentos y esperas entre ellos (backoff). El jitter introduce una variación aleatoria para evitar reintentos simultáneos. |
+| <mark>Timeout</mark> | <mark>Limitar espera de una operación.</mark> |
+| <mark>Retry</mark> | <mark>Reintentar fallos temporales con un límite de intentos y esperas entre ellos (backoff). El jitter introduce una variación aleatoria para evitar reintentos simultáneos.</mark> |
 | <mark>Circuit breaker</mark> | <mark>Interrumpir llamadas ante fallos repetidos.</mark> |
-| [Bulkhead](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia) | Separar recursos para que la saturación de un servicio no agote los de otro. |
-| Rate limiting | Limitar frecuencia de peticiones. |
+| <mark>[Bulkhead](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia)</mark> | <mark>Separar recursos para que la saturación de un servicio no agote los de otro.</mark> |
+| <mark>Rate limiting</mark> | <mark>Limitar frecuencia de peticiones.</mark> |
 | <mark>Idempotencia</mark> | <mark>Repetir una operación sin alterar su efecto previsto.</mark> |
 
 <mark>Escalado vertical: más recursos por instancia; horizontal: más instancias. Circuit breaker: closed (permite), open (interrumpe), half-open (prueba recuperación).</mark>
@@ -488,10 +488,10 @@ Orquestación: coordinador central; coreografía: coordinación por eventos.
 | Señal | Herramientas y función |
 | --- | --- |
 | <mark>Métricas</mark> | <mark>Prometheus: series temporales y PromQL.</mark> |
-| Logs | Elasticsearch u otros sistemas de agregación. |
-| Trazas | Jaeger: seguimiento distribuido. |
-| Telemetría | OpenTelemetry: instrumentación, recopilación y exportación de métricas, logs y trazas. |
-| Visualización | Grafana, Kiali según plataforma. |
+| <mark>Logs</mark> | <mark>Elasticsearch u otros sistemas de agregación.</mark> |
+| <mark>Trazas</mark> | <mark>Jaeger: seguimiento distribuido.</mark> |
+| <mark>Telemetría</mark> | <mark>OpenTelemetry: instrumentación, recopilación y exportación de métricas, logs y trazas.</mark> |
+| <mark>Visualización</mark> | <mark>Grafana, Kiali según plataforma.</mark> |
 
 SLI (Service Level Indicator): indicador; SLO (Service Level Objective): objetivo; SLA (Service Level Agreement): acuerdo.
 
@@ -507,11 +507,11 @@ Seguridad: identidad, mínimo privilegio, TLS mutuo y secretos. OAuth 2.0: autor
 
 | Modelo | Responsabilidad principal del consumidor |
 | --- | --- |
-| IaaS (Infrastructure as a Service) | SO invitado, aplicaciones, datos y configuración de recursos. |
-| PaaS (Platform as a Service) | Aplicaciones, datos y configuración de plataforma permitida. |
-| SaaS (Software as a Service) | Uso, datos, identidades y configuración disponible de la aplicación. |
-| CaaS (Containers as a Service) | Imágenes, cargas y configuración de contenedores. |
-| FaaS (Function as a Service) | Código de funciones, eventos y permisos. |
+| <mark>IaaS (Infrastructure as a Service)</mark> | <mark>SO invitado, aplicaciones, datos y configuración de recursos.</mark> |
+| <mark>PaaS (Platform as a Service)</mark> | <mark>Aplicaciones, datos y configuración de plataforma permitida.</mark> |
+| <mark>SaaS (Software as a Service)</mark> | <mark>Uso, datos, identidades y configuración disponible de la aplicación.</mark> |
+| <mark>CaaS (Containers as a Service)</mark> | <mark>Imágenes, cargas y configuración de contenedores.</mark> |
+| <mark>FaaS (Function as a Service)</mark> | <mark>Código de funciones, eventos y permisos.</mark> |
 
 <mark>Los tres modelos principales de NIST son IaaS, PaaS y SaaS. Serverless abstrae administración de servidores; no elimina su existencia. KaaS: Kubernetes gestionado.</mark>
 
@@ -540,13 +540,13 @@ La **nube híbrida** combina ambos enfoques conservando la identidad propia de c
 
 | Función | AWS | Azure | Google Cloud |
 | --- | --- | --- | --- |
-| Máquinas virtuales | Amazon EC2 | Azure Virtual Machines | Compute Engine |
-| Objetos | Amazon S3 | Azure Blob Storage | Cloud Storage |
-| Bloques | Amazon EBS | Azure Managed Disks | Persistent Disk |
-| Archivos | Amazon EFS | Azure Files | Filestore |
-| Aplicaciones PaaS | AWS Elastic Beanstalk | Azure App Service | App Engine |
+| <mark>Máquinas virtuales</mark> | <mark>Amazon EC2</mark> | <mark>Azure Virtual Machines</mark> | <mark>Compute Engine</mark> |
+| <mark>Objetos</mark> | <mark>Amazon S3</mark> | <mark>Azure Blob Storage</mark> | <mark>Cloud Storage</mark> |
+| <mark>Bloques</mark> | <mark>Amazon EBS</mark> | <mark>Azure Managed Disks</mark> | <mark>Persistent Disk</mark> |
+| <mark>Archivos</mark> | <mark>Amazon EFS</mark> | <mark>Azure Files</mark> | <mark>Filestore</mark> |
+| <mark>Aplicaciones PaaS</mark> | <mark>AWS Elastic Beanstalk</mark> | <mark>Azure App Service</mark> | <mark>App Engine</mark> |
 | <mark>Kubernetes gestionado</mark> | <mark>Amazon EKS</mark> | <mark>Azure AKS</mark> | <mark>Google GKE</mark> |
-| Funciones serverless | AWS Lambda | Azure Functions | Cloud Run functions |
+| <mark>Funciones serverless</mark> | <mark>AWS Lambda</mark> | <mark>Azure Functions</mark> | <mark>Cloud Run functions</mark> |
 
 EC2 significa Elastic Compute Cloud; S3, Simple Storage Service; EBS, Elastic Block Store; EKS, Elastic Kubernetes Service; AKS, Azure Kubernetes Service; y GKE, Google Kubernetes Engine. Cloud Run functions es la denominación de las funciones anteriormente conocidas como Cloud Functions.
 
@@ -569,13 +569,13 @@ VM: IaaS; aplicaciones y bases gestionadas: PaaS habitual. Entra ID (antes Azure
 
 | Componente OpenStack | Función |
 | --- | --- |
-| Nova | Cómputo. |
-| Neutron | Redes. |
-| Cinder | Bloques. |
-| Swift | Objetos. |
-| Glance | Imágenes. |
-| Keystone | Identidad. |
-| Horizon | Interfaz web. |
+| <mark>Nova</mark> | <mark>Cómputo.</mark> |
+| <mark>Neutron</mark> | <mark>Redes.</mark> |
+| <mark>Cinder</mark> | <mark>Bloques.</mark> |
+| <mark>Swift</mark> | <mark>Objetos.</mark> |
+| <mark>Glance</mark> | <mark>Imágenes.</mark> |
+| <mark>Keystone</mark> | <mark>Identidad.</mark> |
+| <mark>Horizon</mark> | <mark>Interfaz web.</mark> |
 
 OpenShift: plataforma basada en Kubernetes. Cloud Foundry y Heroku: plataformas de aplicaciones. Nube SARA: infraestructura compartida en la AGE según catálogo institucional.
 
@@ -583,12 +583,12 @@ OpenShift: plataforma basada en Kubernetes. Cloud Foundry y Heroku: plataformas 
 
 | Área | Controles |
 | --- | --- |
-| IAM (Identity and Access Management) | Identidades, roles, permisos y autenticación multifactor. |
-| Red | Redes virtuales, subredes, reglas y puntos de acceso privados. |
-| Datos | Cifrado, gestión de claves, copias y clasificación. |
-| Disponibilidad | Zonas, regiones, balanceo y recuperación. |
-| Operación | Inventario, métricas, registros, alertas e infraestructura como código (IaC). |
-| Costes | Etiquetas, presupuestos, cuotas y dimensionamiento. |
+| <mark>IAM (Identity and Access Management)</mark> | <mark>Identidades, roles, permisos y autenticación multifactor.</mark> |
+| <mark>Red</mark> | <mark>Redes virtuales, subredes, reglas y puntos de acceso privados.</mark> |
+| <mark>Datos</mark> | <mark>Cifrado, gestión de claves, copias y clasificación.</mark> |
+| <mark>Disponibilidad</mark> | <mark>Zonas, regiones, balanceo y recuperación.</mark> |
+| <mark>Operación</mark> | <mark>Inventario, métricas, registros, alertas e infraestructura como código (IaC).</mark> |
+| <mark>Costes</mark> | <mark>Etiquetas, presupuestos, cuotas y dimensionamiento.</mark> |
 
 <mark>Región: ámbito geográfico; zona de disponibilidad: separación de fallos según proveedor. FinOps: gestión económica y técnica del consumo. Considerar dependencia de proveedor, portabilidad, residencia de datos y ENS. La redundancia no sustituye backup.</mark>
 

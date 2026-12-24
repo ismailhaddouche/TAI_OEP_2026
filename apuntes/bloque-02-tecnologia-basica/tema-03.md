@@ -12,12 +12,12 @@
 
 | TAD | Implementaciones habituales |
 | --- | --- |
-| Lista o secuencia | Vector dinámico, lista enlazada. |
-| Pila, cola y bicola | Vector, lista enlazada. |
+| <mark>Lista o secuencia</mark> | <mark>Vector dinámico, lista enlazada.</mark> |
+| <mark>Pila, cola y bicola</mark> | <mark>Vector, lista enlazada.</mark> |
 | <mark>Cola de prioridad</mark> | <mark>Montículo, árbol equilibrado.</mark> |
-| Conjunto y multiconjunto | Tabla hash, árbol equilibrado. |
-| Diccionario o mapa | Tabla hash, árbol de búsqueda. |
-| Grafo | Matriz o listas de adyacencia. |
+| <mark>Conjunto y multiconjunto</mark> | <mark>Tabla hash, árbol equilibrado.</mark> |
+| <mark>Diccionario o mapa</mark> | <mark>Tabla hash, árbol de búsqueda.</mark> |
+| <mark>Grafo</mark> | <mark>Matriz o listas de adyacencia.</mark> |
 
 ### 1.2. Clasificación de los tipos y estructuras
 
@@ -25,7 +25,7 @@
 | --- | --- |
 | Organización lógica | Lineales, como vectores, listas, pilas y colas. No lineales, como árboles y grafos. |
 | Capacidad | Fija o ampliable durante la ejecución. |
-| <mark>Representación</mark> | <mark>Contigua, enlazada o combinada.</mark> |
+| Representación | Contigua, enlazada o combinada. |
 | Persistencia | En memoria o persistentes en almacenamiento. |
 
 ### 1.3. Vectores, matrices y registros
@@ -60,10 +60,10 @@ Si un **vector dinámico** crece por un factor fijo, como el doble, añadir al f
 
 | Variante | Organización |
 | --- | --- |
-| Simple | Cada nodo contiene una referencia al siguiente. |
-| Doble | Referencias al anterior y al siguiente. |
-| Circular simple | El último nodo apunta al primero. |
-| Circular doble | Enlaces en ambos sentidos y cierre circular. |
+| <mark>Simple</mark> | <mark>Cada nodo contiene una referencia al siguiente.</mark> |
+| <mark>Doble</mark> | <mark>Referencias al anterior y al siguiente.</mark> |
+| <mark>Circular simple</mark> | <mark>El último nodo apunta al primero.</mark> |
+| <mark>Circular doble</mark> | <mark>Enlaces en ambos sentidos y cierre circular.</mark> |
 
 **Lista doblemente enlazada**
 
@@ -143,7 +143,7 @@ flowchart LR
 | <mark>Búsqueda sin ordenar</mark> | <mark>O(n).</mark> | <mark>O(n).</mark> |
 | <mark>Insertar al principio</mark> | <mark>O(n).</mark> | <mark>O(1).</mark> |
 | <mark>Insertar al final</mark> | <mark>O(1) amortizado.</mark> | <mark>O(1) con referencia al último.</mark> |
-| Eliminar tras nodo conocido | O(n) por desplazamiento. | O(1). |
+| <mark>Eliminar tras nodo conocido</mark> | <mark>O(n) por desplazamiento.</mark> | <mark>O(1).</mark> |
 
 La tabla presupone que ya se conoce la posición o el nodo cuando hace falta. En una lista doblemente enlazada se puede eliminar un nodo conocido en Θ(1), actualizando sus dos vecinos y los extremos que corresponda. En una lista simple suele ser necesario localizar al predecesor del último nodo para eliminarlo.
 
@@ -155,10 +155,10 @@ Para insertar X después de A en una lista simple, primero se enlaza X con el an
 
 | Operación | Función |
 | --- | --- |
-| `push` | Insertar en la cima. |
-| `pop` | Extraer y devolver la cima. |
-| `peek` / `top` | Consultar la cima sin extraer. |
-| `isEmpty` | Comprobar si la pila está vacía. |
+| <mark>`push`</mark> | <mark>Insertar en la cima.</mark> |
+| <mark>`pop`</mark> | <mark>Extraer y devolver la cima.</mark> |
+| <mark>`peek` / `top`</mark> | <mark>Consultar la cima sin extraer.</mark> |
+| <mark>`isEmpty`</mark> | <mark>Comprobar si la pila está vacía.</mark> |
 
 El **underflow** se produce al intentar extraer de una pila vacía. El **overflow** se produce al intentar añadir a una pila de capacidad fija que está llena.
 
@@ -172,10 +172,10 @@ Usos: llamadas a funciones (retornos y variables locales), evaluación de expres
 
 | Operación | Función |
 | --- | --- |
-| `enqueue` | Insertar por el final. |
-| `dequeue` | Extraer por el frente. |
-| `front` / `peek` | Consultar el frente. |
-| `isEmpty` | Comprobar si está vacía. |
+| <mark>`enqueue`</mark> | <mark>Insertar por el final.</mark> |
+| <mark>`dequeue`</mark> | <mark>Extraer por el frente.</mark> |
+| <mark>`front` / `peek`</mark> | <mark>Consultar el frente.</mark> |
+| <mark>`isEmpty`</mark> | <mark>Comprobar si está vacía.</mark> |
 
 Una cola implementada con una lista que conserva sus extremos o con un vector circular permite insertar y extraer en O(1) si hay capacidad.
 
@@ -198,22 +198,22 @@ Una **cola circular** reutiliza el principio del vector al llegar al final. El �
 | Término | Significado |
 | --- | --- |
 | <mark>Raíz</mark> | <mark>Nodo sin padre.</mark> |
-| Hoja | Nodo sin hijos. |
-| Nodo interno | Nodo con al menos un hijo. |
-| Grado de un nodo | Número de hijos en un árbol enraizado. |
-| Profundidad | Número de aristas desde la raíz al nodo. La raíz tiene profundidad 0. |
-| Altura | Número de aristas del camino más largo del nodo a una hoja. Una hoja tiene altura 0. |
-| Subárbol | Nodo y sus descendientes. |
+| <mark>Hoja</mark> | <mark>Nodo sin hijos.</mark> |
+| <mark>Nodo interno</mark> | <mark>Nodo con al menos un hijo.</mark> |
+| <mark>Grado de un nodo</mark> | <mark>Número de hijos en un árbol enraizado.</mark> |
+| <mark>Profundidad</mark> | <mark>Número de aristas desde la raíz al nodo. La raíz tiene profundidad 0.</mark> |
+| <mark>Altura</mark> | <mark>Número de aristas del camino más largo del nodo a una hoja. Una hoja tiene altura 0.</mark> |
+| <mark>Subárbol</mark> | <mark>Nodo y sus descendientes.</mark> |
 | Orden o aridad máxima | Máximo número de hijos permitido por la clase de árbol. |
 | Grado del árbol | Máximo grado real de sus nodos. |
-| Tamaño o peso | Número total de nodos, en esta acepción. |
-| Nivel | Profundidad del nodo si se numera desde cero. |
+| <mark>Tamaño o peso</mark> | <mark>Número total de nodos, en esta acepción.</mark> |
+| <mark>Nivel</mark> | <mark>Profundidad del nodo si se numera desde cero.</mark> |
 
 Un árbol no vacío de `n` nodos tiene `n − 1` aristas. Entre dos nodos hay un único camino simple.
 
 #### 1.7.1. Árboles binarios y recorridos
 
-<mark>Un **árbol binario** admite hasta dos hijos por nodo. En un **árbol binario de búsqueda** (ABB, Binary Search Tree o BST), las claves menores que la del nodo quedan en su subárbol izquierdo y las mayores en el derecho. El tratamiento de duplicados depende de la implementación.</mark>
+Un <mark>**árbol binario** admite hasta dos hijos por nodo</mark>. En un <mark>**árbol binario de búsqueda**</mark> (ABB, Binary Search Tree o BST), las <mark>claves menores que la del nodo quedan en su subárbol izquierdo y las mayores en el derecho</mark>. El tratamiento de <mark>duplicados depende de la implementación</mark>.
 
 **Árbol binario de búsqueda**
 
@@ -256,10 +256,10 @@ flowchart TD
 
 | Clase | Propiedad |
 | --- | --- |
-| Estricto o lleno (full) | Cada nodo tiene cero o dos hijos. |
-| Completo (complete) | Todos los niveles salvo el último están llenos; el último se ocupa de izquierda a derecha. |
-| Perfecto | Todos los nodos internos tienen dos hijos y todas las hojas están a igual profundidad. |
-| Degenerado | Los nodos internos tienen un único hijo, formando una cadena. |
+| <mark>Estricto o lleno (full)</mark> | <mark>Cada nodo tiene cero o dos hijos.</mark> |
+| <mark>Completo (complete)</mark> | <mark>Todos los niveles salvo el último están llenos; el último se ocupa de izquierda a derecha.</mark> |
+| <mark>Perfecto</mark> | <mark>Todos los nodos internos tienen dos hijos y todas las hojas están a igual profundidad.</mark> |
+| <mark>Degenerado</mark> | <mark>Los nodos internos tienen un único hijo, formando una cadena.</mark> |
 
 En un árbol binario perfecto de altura `h` hay **2^(h+1) − 1 nodos** y **2^h hojas**. La altura se mide en aristas.
 
@@ -345,7 +345,7 @@ Otras variantes son el **árbol AA**, relacionado con el rojo-negro, y el **spla
 | <mark>B*</mark> | <mark>Redistribuye entradas entre nodos vecinos para aumentar su ocupación.</mark> |
 | <mark>Trie</mark> | <mark>Organiza claves por prefijos. Permite buscar todas las cadenas que empiezan igual.</mark> |
 
-<mark>Cuando el **orden** de un árbol B significa el máximo número de hijos (`m`), un nodo admite hasta **`m − 1` claves**. Los árboles 2-3 y 2-3-4 admiten hasta 3 y 4 hijos por nodo, respectivamente.</mark>
+Cuando el <mark>**orden** de un árbol B significa el máximo número de hijos</mark> (`m`), un nodo admite <mark>hasta **`m − 1` claves**</mark>. Los <mark>árboles 2-3 y 2-3-4 admiten hasta 3 y 4 hijos por nodo</mark>, respectivamente.
 
 **Índice B+: claves internas y hojas enlazadas**
 
@@ -486,13 +486,13 @@ flowchart LR
 
 | Término | Significado |
 | --- | --- |
-| Camino | Secuencia de vértices unidos por aristas. |
-| Ciclo | Camino cerrado sin repetición de otros vértices, en su sentido habitual. |
-| Grado | Número de incidencias de aristas en un vértice; un lazo no dirigido cuenta dos. |
-| Grado de entrada/salida | Aristas entrantes/salientes en grafos dirigidos. |
-| Conexo | Existe camino entre cualquier par de vértices de un grafo no dirigido. |
-| Fuertemente conexo | En un grafo dirigido, hay caminos dirigidos en ambos sentidos entre cualquier par. |
-| DAG | Grafo dirigido acíclico (Directed Acyclic Graph). |
+| <mark>Camino</mark> | <mark>Secuencia de vértices unidos por aristas.</mark> |
+| <mark>Ciclo</mark> | <mark>Camino cerrado sin repetición de otros vértices, en su sentido habitual.</mark> |
+| <mark>Grado</mark> | <mark>Número de incidencias de aristas en un vértice; un lazo no dirigido cuenta dos.</mark> |
+| <mark>Grado de entrada/salida</mark> | <mark>Aristas entrantes/salientes en grafos dirigidos.</mark> |
+| <mark>Conexo</mark> | <mark>Existe camino entre cualquier par de vértices de un grafo no dirigido.</mark> |
+| <mark>Fuertemente conexo</mark> | <mark>En un grafo dirigido, hay caminos dirigidos en ambos sentidos entre cualquier par.</mark> |
+| <mark>DAG</mark> | <mark>Grafo dirigido acíclico (Directed Acyclic Graph).</mark> |
 
 El orden de un grafo es su número de vértices y el tamaño es su número de aristas. Un **multigrafo** admite aristas paralelas. Un **grafo simple** carece de aristas paralelas y lazos.
 
@@ -558,7 +558,7 @@ Buscar, insertar o eliminar cuesta O(1) de media con buena dispersión y carga c
 
 ![Ejemplo de función hash módulo cinco y resolución de colisiones mediante encadenamiento.](../../recursos/imagenes/tabla-hash-colisiones.svg)
 
-<mark>El diagrama muestra la colisión entre 12 y 17. Con encadenamiento, ambas claves quedan en la cubeta 2. Con sondeo lineal, 12 se queda en 2 y 17 pasa a 3. El factor de carga es 3/5 = 0,6.</mark>
+El diagrama muestra la colisión entre 12 y 17. <mark>Con encadenamiento, ambas claves quedan en la cubeta 2</mark>. <mark>Con sondeo lineal, 12 se queda en 2 y 17 pasa a 3</mark>. El factor de carga es 3/5 = 0,6.
 
 ## 2. Organizaciones de ficheros
 
@@ -568,10 +568,10 @@ Buscar, insertar o eliminar cuesta O(1) de media con buena dispersión y carga c
 
 | Elemento | Función |
 | --- | --- |
-| Campo | Unidad de información dentro de un registro. |
-| Registro lógico | Conjunto de campos que representa una unidad de información. |
-| Clave | Campo o combinación de campos que identifica o permite localizar registros. |
-| Bloque | Unidad de transferencia o agrupación física/lógica de datos. |
+| <mark>Campo</mark> | <mark>Unidad de información dentro de un registro.</mark> |
+| <mark>Registro lógico</mark> | <mark>Conjunto de campos que representa una unidad de información.</mark> |
+| <mark>Clave</mark> | <mark>Campo o combinación de campos que identifica o permite localizar registros.</mark> |
+| <mark>Bloque</mark> | <mark>Unidad de transferencia o agrupación física/lógica de datos.</mark> |
 
 La organización de los registros dentro de un fichero no equivale al sistema de archivos (por ejemplo, FAT32, NTFS o ext4) que lo almacena.
 
@@ -579,11 +579,11 @@ La organización de los registros dentro de un fichero no equivale al sistema de
 
 | Tipo de registro | Características |
 | --- | --- |
-| Longitud fija | Todos los registros ocupan el mismo número de bytes. |
-| Longitud variable | El tamaño varía. Puede indicarse con un campo de longitud o un separador. |
-| Delimitado | Usa caracteres separadores para marcar campos o registros. |
+| <mark>Longitud fija</mark> | <mark>Todos los registros ocupan el mismo número de bytes.</mark> |
+| <mark>Longitud variable</mark> | <mark>El tamaño varía. Puede indicarse con un campo de longitud o un separador.</mark> |
+| <mark>Delimitado</mark> | <mark>Usa caracteres separadores para marcar campos o registros.</mark> |
 
-<mark>Si los registros son de longitud fija y se numeran desde cero, su posición es **tamaño de la cabecera + índice × longitud del registro**. Con cabecera de 80 B y registros de 100 B, el registro 12 empieza en `80 + 12 × 100 = 1280 B`.</mark>
+Si los <mark>registros son de longitud fija y se numeran desde cero</mark>, su posición es <mark>**tamaño de la cabecera + índice × longitud del registro**</mark>. Con cabecera de 80 B y registros de 100 B, el registro 12 empieza en `80 + 12 × 100 = 1280 B`.
 
 Para acceder por número de orden a registros de longitud variable, una tabla de desplazamientos puede almacenar la posición de inicio de cada registro.
 
@@ -597,9 +597,9 @@ La organización **spanned** permite repartir un registro entre varios bloques, 
 
 | Modo de acceso | Descripción |
 | --- | --- |
-| Secuencial | Procesamiento de registros en orden, uno tras otro. |
-| Directo o aleatorio | Posicionamiento en un registro o ubicación sin recorrer necesariamente los anteriores. |
-| Dinámico | Combina acceso secuencial y directo cuando la implementación lo admite. |
+| <mark>Secuencial</mark> | <mark>Procesamiento de registros en orden, uno tras otro.</mark> |
+| <mark>Directo o aleatorio</mark> | <mark>Posicionamiento en un registro o ubicación sin recorrer necesariamente los anteriores.</mark> |
+| <mark>Dinámico</mark> | <mark>Combina acceso secuencial y directo cuando la implementación lo admite.</mark> |
 
 #### 2.3.1. Organización secuencial
 
@@ -617,11 +617,11 @@ La organización **relativa** localiza cada registro por su número de posición
 
 | Tipo de índice | Característica |
 | --- | --- |
-| Denso | Contiene una entrada por valor de clave o registro, según el diseño. |
-| Disperso | Contiene entradas para una parte de las claves; exige una organización que permita localizar las restantes. |
-| Primario | Asociado habitualmente al orden principal del fichero. |
-| Secundario | Proporciona acceso por una clave distinta del orden principal. |
-| Multinivel | Indexa niveles de índices para reducir accesos. |
+| <mark>Denso</mark> | <mark>Contiene una entrada por valor de clave o registro, según el diseño.</mark> |
+| <mark>Disperso</mark> | <mark>Contiene entradas para una parte de las claves; exige una organización que permita localizar las restantes.</mark> |
+| <mark>Primario</mark> | <mark>Asociado habitualmente al orden principal del fichero.</mark> |
+| <mark>Secundario</mark> | <mark>Proporciona acceso por una clave distinta del orden principal.</mark> |
+| <mark>Multinivel</mark> | <mark>Indexa niveles de índices para reducir accesos.</mark> |
 
 Si un índice disperso guarda las primeras claves de tres bloques (10, 30 y 50), se busca el registro 37 en el bloque que empieza en 30.
 
@@ -633,10 +633,10 @@ Si un índice disperso guarda las primeras claves de tres bloques (10, 30 y 50),
 
 | Organización VSAM | Característica |
 | --- | --- |
-| KSDS (Key-Sequenced Data Set) | Registros ordenados por clave, con índice. |
-| ESDS (Entry-Sequenced Data Set) | Orden de incorporación de registros. |
-| RRDS (Relative Record Data Set) | Acceso por número relativo de registro. |
-| LDS (Linear Data Set) | Organización lineal de bytes sin estructura de registros VSAM ordinaria. |
+| <mark>KSDS (Key-Sequenced Data Set)</mark> | <mark>Registros ordenados por clave, con índice.</mark> |
+| <mark>ESDS (Entry-Sequenced Data Set)</mark> | <mark>Orden de incorporación de registros.</mark> |
+| <mark>RRDS (Relative Record Data Set)</mark> | <mark>Acceso por número relativo de registro.</mark> |
+| <mark>LDS (Linear Data Set)</mark> | <mark>Organización lineal de bytes sin estructura de registros VSAM ordinaria.</mark> |
 
 **MyISAM** es un motor de MySQL que guarda los datos en `.MYD` y los índices en `.MYI`.
 
@@ -724,14 +724,14 @@ O, Ω y Θ pueden aplicarse al mejor, al medio y al peor caso. El **coste amorti
 
 | Crecimiento | Denominación | Ejemplo |
 | --- | --- | --- |
-| O(1) | Constante | Acceso por índice. |
-| O(log n) | Logarítmico | Búsqueda binaria. |
-| O(n) | Lineal | Recorrido de elementos. |
-| O(n log n) | Lineal-logarítmico (linealítmico) | Merge sort. |
-| O(n²) | Cuadrático | Comparar pares. |
-| O(n³) | Cúbico | Tres bucles anidados de n vueltas. |
-| O(2^n) | Exponencial | Recorrer combinaciones binarias. |
-| O(n!) | Factorial | Recorrer permutaciones. |
+| <mark>O(1)</mark> | <mark>Constante</mark> | <mark>Acceso por índice.</mark> |
+| <mark>O(log n)</mark> | <mark>Logarítmico</mark> | <mark>Búsqueda binaria.</mark> |
+| <mark>O(n)</mark> | <mark>Lineal</mark> | <mark>Recorrido de elementos.</mark> |
+| <mark>O(n log n)</mark> | <mark>Lineal-logarítmico (linealítmico)</mark> | <mark>Merge sort.</mark> |
+| <mark>O(n²)</mark> | <mark>Cuadrático</mark> | <mark>Comparar pares.</mark> |
+| <mark>O(n³)</mark> | <mark>Cúbico</mark> | <mark>Tres bucles anidados de n vueltas.</mark> |
+| <mark>O(2^n)</mark> | <mark>Exponencial</mark> | <mark>Recorrer combinaciones binarias.</mark> |
+| <mark>O(n!)</mark> | <mark>Factorial</mark> | <mark>Recorrer permutaciones.</mark> |
 
 Cuando cada vuelta tiene coste constante, se puede identificar el crecimiento a partir del número de vueltas.
 
@@ -746,8 +746,8 @@ Cuando cada vuelta tiene coste constante, se puede identificar el crecimiento a 
 
 | Algoritmo | Cómo busca | Requisito | Peor caso |
 | --- | --- | --- | --- |
-| Lineal o secuencial | Comprueba los elementos uno a uno hasta encontrar el valor o agotar la colección. | Admite datos sin ordenar. | O(n). |
-| Binaria o dicotómica | Compara con el centro y descarta la mitad donde el valor ya no puede estar. | Datos ordenados y acceso eficiente por índice, como en un vector. | O(log n). |
+| <mark>Lineal o secuencial</mark> | <mark>Comprueba los elementos uno a uno hasta encontrar el valor o agotar la colección.</mark> | <mark>Admite datos sin ordenar.</mark> | <mark>O(n).</mark> |
+| <mark>Binaria o dicotómica</mark> | <mark>Compara con el centro y descarta la mitad donde el valor ya no puede estar.</mark> | <mark>Datos ordenados y acceso eficiente por índice, como en un vector.</mark> | <mark>O(log n).</mark> |
 
 <mark>Con datos en orden ascendente, se continúa a la derecha si el objetivo es mayor que el centro y a la izquierda si es menor. Con valores repetidos, la búsqueda habitual puede devolver cualquiera de las coincidencias.</mark>
 
@@ -767,9 +767,9 @@ Por operación: intercambio (Exchange Sorts: burbuja, Quicksort, Cocktail sort),
 
 | Algoritmo | Operación característica |
 | --- | --- |
-| Burbuja (bubble sort) | Intercambia vecinos desordenados. En orden ascendente, cada pasada lleva el mayor al final del tramo. La versión optimizada acaba cuando una pasada no realiza intercambios. |
-| Selección directa (selection sort) | Busca el menor de los elementos pendientes y lo intercambia con el primero de ese tramo. |
-| Inserción directa (insertion sort) | Coloca el siguiente elemento en el tramo ya ordenado, desplazando los mayores. Conserva el orden relativo de las claves iguales. |
+| <mark>Burbuja (bubble sort)</mark> | <mark>Intercambia vecinos desordenados. En orden ascendente, cada pasada lleva el mayor al final del tramo. La versión optimizada acaba cuando una pasada no realiza intercambios.</mark> |
+| <mark>Selección directa (selection sort)</mark> | <mark>Busca el menor de los elementos pendientes y lo intercambia con el primero de ese tramo.</mark> |
+| <mark>Inserción directa (insertion sort)</mark> | <mark>Coloca el siguiente elemento en el tramo ya ordenado, desplazando los mayores. Conserva el orden relativo de las claves iguales.</mark> |
 
 | Paso | Burbuja | Selección | Inserción |
 | --- | --- | --- | --- |
@@ -839,9 +839,9 @@ flowchart TD
 
 | Algoritmo | Principio |
 | --- | --- |
-| Counting sort | Cuenta las apariciones de claves enteras de un rango limitado. Para n elementos y k valores posibles, tarda Θ(n + k). |
-| Radix sort | Ordena por las posiciones de la clave. LSD (Least Significant Digit) empieza por la menos significativa y necesita pasadas estables. MSD (Most Significant Digit) empieza por la más significativa. |
-| Bucket sort (Bin sort) | Distribuye elementos en cubetas y ordena dentro de cada una. |
+| <mark>Counting sort</mark> | <mark>Cuenta las apariciones de claves enteras de un rango limitado. Para n elementos y k valores posibles, tarda Θ(n + k).</mark> |
+| <mark>Radix sort</mark> | <mark>Ordena por las posiciones de la clave</mark>. <mark>LSD (Least Significant Digit) empieza por la menos significativa y necesita pasadas estables</mark>. <mark>MSD (Most Significant Digit) empieza por la más significativa</mark>. |
+| <mark>Bucket sort (Bin sort)</mark> | <mark>Distribuye elementos en cubetas y ordena dentro de cada una.</mark> |
 
 Ejemplo de Radix LSD. Para [21, 12, 11], la pasada por unidades deja [21, 11, 12] porque 21 y 11 conservan su orden. La pasada por decenas deja [11, 12, 21].
 
@@ -887,10 +887,10 @@ La tabla describe implementaciones habituales sobre vectores con comparaciones d
 
 | Algoritmo | Aplicación | Condición |
 | --- | --- | --- |
-| Dijkstra | Distancias desde un origen. | Pesos no negativos. |
-| Bellman-Ford | Distancias desde un origen. | Admite pesos negativos y detecta ciclos negativos alcanzables. |
-| Floyd-Warshall | Distancias entre todos los pares. | Admite pesos negativos; las distancias finitas requieren ausencia de ciclos negativos en los caminos pertinentes. |
-| A* | Camino hacia un objetivo. | Combina coste acumulado y heurística. |
+| <mark>Dijkstra</mark> | <mark>Distancias desde un origen.</mark> | <mark>Pesos no negativos.</mark> |
+| <mark>Bellman-Ford</mark> | <mark>Distancias desde un origen.</mark> | <mark>Admite pesos negativos y detecta ciclos negativos alcanzables.</mark> |
+| <mark>Floyd-Warshall</mark> | <mark>Distancias entre todos los pares.</mark> | <mark>Admite pesos negativos; las distancias finitas requieren ausencia de ciclos negativos en los caminos pertinentes.</mark> |
+| <mark>A*</mark> | <mark>Camino hacia un objetivo.</mark> | <mark>Combina coste acumulado y heurística.</mark> |
 
 **Dijkstra** parte del origen y elige en cada paso el vértice pendiente con menor distancia provisional. A partir de él revisa si encuentra un camino más corto a sus vecinos. En el grafo del apartado 1.9, el camino A–B–C–D cuesta 2 + 1 + 3 = 6. El camino A–C–D cuesta 5 + 3 = 8.
 
@@ -902,8 +902,8 @@ El algoritmo A* ordena los nodos pendientes por **f(v) = g(v) + h(v)**. `g(v)` e
 
 | Algoritmo | Selección de aristas |
 | --- | --- |
-| Prim | Amplía un árbol desde un vértice, eligiendo la arista de menor peso que conecta con un vértice aún no incluido. |
-| Kruskal | Considera las aristas en orden creciente de peso y acepta las que no forman ciclos. |
+| <mark>Prim</mark> | <mark>Amplía un árbol desde un vértice, eligiendo la arista de menor peso que conecta con un vértice aún no incluido.</mark> |
+| <mark>Kruskal</mark> | <mark>Considera las aristas en orden creciente de peso y acepta las que no forman ciclos.</mark> |
 
 <mark>En el grafo anterior, Prim puede seleccionar A–B (2), B–C (1) y C–D (3). Kruskal selecciona las mismas aristas en orden creciente de peso. El coste total es 6. Si el grafo no es conexo, se obtiene un bosque de expansión mínima.</mark>
 
@@ -921,19 +921,19 @@ Las pruebas deben incluir casos normales y casos límite, como un vector vacío,
 
 | Concepto | Función |
 | --- | --- |
-| Extensión | Sufijo convencional del nombre, como .pdf o .png. |
-| Firma de fichero o número mágico (magic number) | Secuencia característica de bytes que ayuda a identificar ciertos formatos aunque cambie la extensión del fichero. |
-| Tipo de medio (MIME, Multipurpose Internet Mail Extensions) | Identifica el tipo de contenido. IANA mantiene el registro de nombres como `application/json`. |
-| Codificación | Representa valores o símbolos mediante bits. UTF-8, por ejemplo, codifica caracteres. |
-| Contenedor | Estructura capaz de incluir distintos componentes o flujos. |
-| Códec | Método de codificación y decodificación, a menudo con compresión. |
+| <mark>Extensión</mark> | <mark>Sufijo convencional del nombre, como .pdf o .png.</mark> |
+| <mark>Firma de fichero o número mágico (magic number)</mark> | <mark>Secuencia característica de bytes que ayuda a identificar ciertos formatos aunque cambie la extensión del fichero.</mark> |
+| <mark>Tipo de medio (MIME, Multipurpose Internet Mail Extensions)</mark> | <mark>Identifica el tipo de contenido. IANA mantiene el registro de nombres como `application/json`.</mark> |
+| <mark>Codificación</mark> | <mark>Representa valores o símbolos mediante bits. UTF-8, por ejemplo, codifica caracteres.</mark> |
+| <mark>Contenedor</mark> | <mark>Estructura capaz de incluir distintos componentes o flujos.</mark> |
+| <mark>Códec</mark> | <mark>Método de codificación y decodificación, a menudo con compresión.</mark> |
 
 Un formato de **texto** representa el contenido mediante caracteres. Un formato **binario** asigna un significado a los bytes según su posición o estructura. En texto, el fin de línea puede marcarse con **LF** o **CRLF**. El **BOM** (Byte Order Mark) es una marca inicial que indica el orden de los bytes en determinadas codificaciones Unicode.
 
 | Formato | Tipo de medio habitual | Firma inicial representativa |
 | --- | --- | --- |
 | PDF | `application/pdf` | `%PDF-` |
-| <mark>PNG</mark> | <mark>`image/png`</mark> | <mark>`89 50 4E 47 0D 0A 1A 0A` en hexadecimal.</mark> |
+| PNG | `image/png` | `89 50 4E 47 0D 0A 1A 0A` en hexadecimal. |
 | GIF | `image/gif` | `GIF87a` o `GIF89a` |
 | JPEG | `image/jpeg` | `FF D8` en hexadecimal. |
 | ZIP | `application/zip` | `50 4B 03 04` en hexadecimal (cabecera local habitual). |
@@ -1012,18 +1012,18 @@ El estándar excluye los comentarios, las comas finales, `NaN` e `Infinity`, y e
 
 | Formato | Característica |
 | --- | --- |
-| RTF | Texto enriquecido mediante palabras y símbolos de control. |
-| HTML | Marcado para documentos web, con estructura semántica. |
-| Markdown | Marcado ligero para texto estructurado. |
-| PDF (ISO 32000) | Conserva el diseño de página del documento. |
-| EPUB | Publicaciones electrónicas empaquetadas, con contenido web y metadatos. |
+| <mark>RTF</mark> | <mark>Texto enriquecido mediante palabras y símbolos de control.</mark> |
+| <mark>HTML</mark> | <mark>Marcado para documentos web, con estructura semántica.</mark> |
+| <mark>Markdown</mark> | <mark>Marcado ligero para texto estructurado.</mark> |
+| <mark>PDF (ISO 32000)</mark> | <mark>Conserva el diseño de página del documento.</mark> |
+| <mark>EPUB</mark> | <mark>Publicaciones electrónicas empaquetadas, con contenido web y metadatos.</mark> |
 
 | Variante de PDF | Finalidad |
 | --- | --- |
 | <mark>PDF/A (ISO 19005)</mark> | <mark>Archivo y conservación a largo plazo.</mark> |
-| PDF/E (ISO 24517) | Intercambio de documentación de ingeniería. |
-| PDF/UA (ISO 14289) | Accesibilidad. |
-| PDF/X (ISO 15930) | Intercambio gráfico para la impresión profesional. |
+| <mark>PDF/E (ISO 24517)</mark> | <mark>Intercambio de documentación de ingeniería.</mark> |
+| <mark>PDF/UA (ISO 14289)</mark> | <mark>Accesibilidad.</mark> |
+| <mark>PDF/X (ISO 15930)</mark> | <mark>Intercambio gráfico para la impresión profesional.</mark> |
 
 #### 4.3.2. Formatos ofimáticos
 
@@ -1031,14 +1031,14 @@ El estándar excluye los comentarios, las comas finales, `NaN` e `Infinity`, y e
 | --- | --- | --- | --- |
 | <mark>OpenDocument (ODF)</mark> | <mark>ODT</mark> | <mark>ODS</mark> | <mark>ODP</mark> |
 | <mark>Office Open XML (OOXML)</mark> | <mark>DOCX</mark> | <mark>XLSX</mark> | <mark>PPTX</mark> |
-| Formatos binarios históricos de Office | DOC | XLS | PPT |
+| <mark>Formatos binarios históricos de Office</mark> | <mark>DOC</mark> | <mark>XLS</mark> | <mark>PPT</mark> |
 
 ODF (ISO/IEC 26300) y OOXML (ISO/IEC 29500 y ECMA-376) suelen empaquetar documentos XML y otros recursos en ZIP. **DOCM**, **XLSM** y **PPTM** admiten macros.
 
 | Familia | Otras extensiones |
 | --- | --- |
 | Word | DOTX (plantilla), DOTM (plantilla con macros). |
-| <mark>Excel</mark> | <mark>XLTX (plantilla), XLTM (plantilla con macros), XLSB (libro binario).</mark> |
+| Excel | XLTX (plantilla), XLTM (plantilla con macros), XLSB (libro binario). |
 | PowerPoint | POTX/POTM (plantillas), PPSX/PPSM (presentaciones de ejecución directa, la segunda habilitada para macros). |
 | OpenDocument | OTT (plantilla de texto), OTS (plantilla de hoja de cálculo), OTP (plantilla de presentación), ODG (dibujo), ODF (fórmula), ODB (base de datos), ODI (imagen), ODC (gráfico), OTH (plantilla HTML). |
 
@@ -1103,23 +1103,23 @@ Entre los códecs de vídeo están **H.264/AVC** (Advanced Video Coding), **H.26
 
 | Técnica | Principio |
 | --- | --- |
-| RLE (Run-Length Encoding) | Representa repeticiones consecutivas mediante valor y longitud. |
-| Huffman | Asigna códigos de longitud variable según frecuencias. |
-| LZ77 / LZ78 | Explotan secuencias repetidas mediante referencias o diccionarios. |
-| LZW | Construye un diccionario de secuencias; derivado de LZ78. |
-| DEFLATE | Combina referencias LZ77 y codificación Huffman. |
+| <mark>RLE (Run-Length Encoding)</mark> | <mark>Representa repeticiones consecutivas mediante valor y longitud.</mark> |
+| <mark>Huffman</mark> | <mark>Asigna códigos de longitud variable según frecuencias.</mark> |
+| <mark>LZ77 / LZ78</mark> | <mark>Explotan secuencias repetidas mediante referencias o diccionarios.</mark> |
+| <mark>LZW</mark> | <mark>Construye un diccionario de secuencias; derivado de LZ78.</mark> |
+| <mark>DEFLATE</mark> | <mark>Combina referencias LZ77 y codificación Huffman.</mark> |
 
 Por ejemplo, RLE representa `AAAABBBCC` como `(A, 4), (B, 3), (C, 2)`.
 
 | Formato | Función |
 | --- | --- |
-| ZIP | Empaquetado de varios ficheros y compresión individual opcional. |
-| TAR | Agrupación de archivos y metadatos; no comprime por sí mismo. |
-| GZIP | Compresión de flujos, normalmente mediante DEFLATE. |
+| <mark>ZIP</mark> | <mark>Empaquetado de varios ficheros y compresión individual opcional.</mark> |
+| <mark>TAR</mark> | <mark>Agrupación de archivos y metadatos; no comprime por sí mismo.</mark> |
+| <mark>GZIP</mark> | <mark>Compresión de flujos, normalmente mediante DEFLATE.</mark> |
 | <mark>TAR.GZ</mark> | <mark>Empaquetado TAR seguido de compresión GZIP.</mark> |
-| 7z | Contenedor de archivo con métodos de compresión como LZMA/LZMA2. |
-| RAR | Formato de archivo comprimido con diferentes métodos. |
-| XZ | Contenedor de compresión que habitualmente utiliza LZMA2. |
+| <mark>7z</mark> | <mark>Contenedor de archivo con métodos de compresión como LZMA/LZMA2.</mark> |
+| <mark>RAR</mark> | <mark>Formato de archivo comprimido con diferentes métodos.</mark> |
+| <mark>XZ</mark> | <mark>Contenedor de compresión que habitualmente utiliza LZMA2.</mark> |
 
 Si un fichero pasa de 100 MB a 25 MB, la razón de compresión es 4 a 1. El resultado ocupa el 25 % del tamaño original, una reducción del 75 %.
 
@@ -1130,10 +1130,10 @@ Si un fichero pasa de 100 MB a 25 MB, la razón de compresión es 4 a 1. El resu
 | Formato | Uso |
 | --- | --- |
 | <mark>PE (Portable Executable)</mark> | <mark>Ejecutables y bibliotecas de Windows; .exe, .dll.</mark> |
-| ELF (Executable and Linkable Format) | Ejecutables, objetos y bibliotecas en Linux y otros sistemas. |
-| Mach-O | Ejecutables y bibliotecas en plataformas Apple. |
-| JAR | Paquete ZIP de clases y recursos Java, con manifiesto cuando procede. |
-| SWF | Formato histórico de contenido Flash; admite gráficos vectoriales, animaciones, imágenes rasterizadas, sonido y código ActionScript. |
+| <mark>ELF (Executable and Linkable Format)</mark> | <mark>Ejecutables, objetos y bibliotecas en Linux y otros sistemas.</mark> |
+| <mark>Mach-O</mark> | <mark>Ejecutables y bibliotecas en plataformas Apple.</mark> |
+| <mark>JAR</mark> | <mark>Paquete ZIP de clases y recursos Java, con manifiesto cuando procede.</mark> |
+| <mark>SWF</mark> | <mark>Formato histórico de contenido Flash; admite gráficos vectoriales, animaciones, imágenes rasterizadas, sonido y código ActionScript.</mark> |
 
 Ejecutable: código, datos, enlace y metadatos. Script: intérprete; bytecode: posible máquina virtual.
 
@@ -1141,14 +1141,14 @@ Ejecutable: código, datos, enlace y metadatos. Script: intérprete; bytecode: p
 
 | Formato | Entorno y función |
 | --- | --- |
-| MSI | Paquete de Windows Installer. |
-| PKG | Paquete de instalación de macOS. |
-| DMG | Imagen de disco de macOS; puede contener instaladores o aplicaciones. |
-| DEB | Paquete de Debian y derivados. |
-| RPM | Paquete de software de la familia RPM. |
-| APK | Paquete instalable de Android. |
-| AAB | Android App Bundle; permite generar APK adecuados al dispositivo, pero no es directamente instalable. |
-| IPA | Paquete de aplicaciones para iOS y plataformas compatibles. |
+| <mark>MSI</mark> | <mark>Paquete de Windows Installer.</mark> |
+| <mark>PKG</mark> | <mark>Paquete de instalación de macOS.</mark> |
+| <mark>DMG</mark> | <mark>Imagen de disco de macOS; puede contener instaladores o aplicaciones.</mark> |
+| <mark>DEB</mark> | <mark>Paquete de Debian y derivados.</mark> |
+| <mark>RPM</mark> | <mark>Paquete de software de la familia RPM.</mark> |
+| <mark>APK</mark> | <mark>Paquete instalable de Android.</mark> |
+| <mark>AAB</mark> | <mark>Android App Bundle; permite generar APK adecuados al dispositivo, pero no es directamente instalable.</mark> |
+| <mark>IPA</mark> | <mark>Paquete de aplicaciones para iOS y plataformas compatibles.</mark> |
 
 #### 4.7.3. Formatos de datos estructurados binarios
 
@@ -1182,7 +1182,7 @@ Ejecutable: código, datos, enlace y metadatos. Script: intérprete; bytecode: p
 | CER / CRT | Extensiones habituales para almacenar un certificado X.509. |
 | P12 / PFX | Contenedor PKCS #12. Puede reunir certificados y claves privadas, y admite protección por contraseña. |
 | DER (Distinguished Encoding Rules) | Codificación binaria de estructuras ASN.1, utilizada, por ejemplo, en certificados. |
-| <mark>PEM (Privacy-Enhanced Mail)</mark> | <mark>Representación de texto con delimitadores y datos Base64, habitual para certificados y claves.</mark> |
+| PEM (Privacy-Enhanced Mail) | Representación de texto con delimitadores y datos Base64, habitual para certificados y claves. |
 
 ### 4.9. Formatos de información geográfica
 

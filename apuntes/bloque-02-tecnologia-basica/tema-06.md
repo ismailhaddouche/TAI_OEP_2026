@@ -10,14 +10,14 @@
 
 | Concepto | Característica |
 | --- | --- |
-| IA simbólica | Conocimiento explícito, reglas e inferencia. |
-| Aprendizaje automático (ML, Machine Learning) | Ajuste de modelos a partir de datos o experiencia. |
-| Aprendizaje profundo (DL, Deep Learning) | Redes neuronales con múltiples capas. |
-| IA generativa | Genera contenido a partir de patrones aprendidos. |
-| IA discriminativa | Clasifica o predice resultados a partir de entradas. |
-| IA estrecha o débil (ANI, Artificial Narrow Intelligence) | Especializada en tareas o ámbitos concretos. |
-| IA general (AGI, Artificial General Intelligence) | Capacidad general para resolver tareas diversas; concepto distinto de un modelo de propósito general. |
-| Superinteligencia (ASI, Artificial Superintelligence) | Capacidad hipotética superior a la humana en amplios ámbitos. |
+| <mark>IA simbólica</mark> | <mark>Conocimiento explícito, reglas e inferencia.</mark> |
+| <mark>Aprendizaje automático (ML, Machine Learning)</mark> | <mark>Ajuste de modelos a partir de datos o experiencia.</mark> |
+| <mark>Aprendizaje profundo (DL, Deep Learning)</mark> | <mark>Redes neuronales con múltiples capas.</mark> |
+| <mark>IA generativa</mark> | <mark>Genera contenido a partir de patrones aprendidos.</mark> |
+| <mark>IA discriminativa</mark> | <mark>Clasifica o predice resultados a partir de entradas.</mark> |
+| <mark>IA estrecha o débil (ANI, Artificial Narrow Intelligence)</mark> | <mark>Especializada en tareas o ámbitos concretos.</mark> |
+| <mark>IA general (AGI, Artificial General Intelligence)</mark> | <mark>Capacidad general para resolver tareas diversas; concepto distinto de un modelo de propósito general.</mark> |
+| <mark>Superinteligencia (ASI, Artificial Superintelligence)</mark> | <mark>Capacidad hipotética superior a la humana en amplios ámbitos.</mark> |
 
 IA fuerte: concepto histórico asociado a la posibilidad de auténtica comprensión o capacidades mentales; no es una propiedad demostrada por la generación de respuestas. ML es una familia de técnicas de IA; DL es una familia de ML. La IA generativa no se limita a redes neuronales.
 
@@ -25,15 +25,15 @@ Alan Turing propuso en 1950 el juego de imitación (prueba de Turing), basado en
 
 ### 1.2. Sistemas expertos, razonamiento y búsqueda
 
-<mark>Un <u>sistema experto</u> clásico comprende base de conocimiento (reglas), base de hechos y motor de inferencia. Encadenamiento hacia delante: parte de hechos y aplica reglas; hacia atrás: parte de una hipótesis y busca hechos que la justifiquen.</mark>
+Un <mark><u>sistema experto</u></mark> clásico comprende <mark>base de conocimiento (reglas), base de hechos y motor de inferencia</mark>. <mark>Encadenamiento hacia delante: parte de hechos y aplica reglas</mark>; <mark>hacia atrás: parte de una hipótesis y busca hechos que la justifiquen</mark>.
 
 | Técnica | Función |
 | --- | --- |
-| Búsqueda en espacio de estados | Explora estados y acciones para hallar soluciones. |
-| Heurística | Orienta la búsqueda mediante estimaciones. |
-| Lógica difusa (fuzzy logic) | Grados de pertenencia entre 0 y 1, distintos de probabilidades. |
-| Algoritmo genético | Optimiza soluciones mediante selección, cruzamiento y mutación. |
-| Redes bayesianas | Grafos dirigidos acíclicos que representan dependencias probabilísticas. |
+| <mark>Búsqueda en espacio de estados</mark> | <mark>Explora estados y acciones para hallar soluciones.</mark> |
+| <mark>Heurística</mark> | <mark>Orienta la búsqueda mediante estimaciones.</mark> |
+| <mark>Lógica difusa (fuzzy logic)</mark> | <mark>Grados de pertenencia entre 0 y 1, distintos de probabilidades.</mark> |
+| <mark>Algoritmo genético</mark> | <mark>Optimiza soluciones mediante selección, cruzamiento y mutación.</mark> |
+| <mark>Redes bayesianas</mark> | <mark>Grafos dirigidos acíclicos que representan dependencias probabilísticas.</mark> |
 
 ## 2. Aprendizaje automático
 
@@ -55,16 +55,16 @@ Alan Turing propuso en 1950 el juego de imitación (prueba de Turing), basado en
 
 | Algoritmo | Finalidad |
 | --- | --- |
-| Regresión lineal | Predicción numérica mediante una relación lineal. |
-| Regresión logística | Clasificación mediante probabilidades; sigmoide en el caso binario. |
-| Naive Bayes | Clasificación probabilística con hipótesis de independencia condicional de atributos. |
-| Árbol de decisión | Decisiones sucesivas mediante condiciones sobre atributos. |
-| Random Forest | Conjunto de árboles de decisión con aleatoriedad; combina predicciones. |
-| SVM (Support Vector Machine) | Clasificación mediante separación de margen máximo; admite extensiones. |
-| k-NN (k-Nearest Neighbors) | Clasifica o estima según los k vecinos más próximos. |
-| k-means | Agrupa alrededor de k centroides. |
-| DBSCAN (Density-Based Spatial Clustering of Applications with Noise) | Agrupa por densidad y detecta ruido sin fijar k. |
-| PCA (Principal Component Analysis) | Reducción dimensional mediante componentes de máxima varianza. |
+| <mark>Regresión lineal</mark> | <mark>Predicción numérica mediante una relación lineal.</mark> |
+| <mark>Regresión logística</mark> | <mark>Clasificación mediante probabilidades; sigmoide en el caso binario.</mark> |
+| <mark>Naive Bayes</mark> | <mark>Clasificación probabilística con hipótesis de independencia condicional de atributos.</mark> |
+| <mark>Árbol de decisión</mark> | <mark>Decisiones sucesivas mediante condiciones sobre atributos.</mark> |
+| <mark>Random Forest</mark> | <mark>Conjunto de árboles de decisión con aleatoriedad; combina predicciones.</mark> |
+| <mark>SVM (Support Vector Machine)</mark> | <mark>Clasificación mediante separación de margen máximo; admite extensiones.</mark> |
+| <mark>k-NN (k-Nearest Neighbors)</mark> | <mark>Clasifica o estima según los k vecinos más próximos.</mark> |
+| <mark>k-means</mark> | <mark>Agrupa alrededor de k centroides.</mark> |
+| <mark>DBSCAN (Density-Based Spatial Clustering of Applications with Noise)</mark> | <mark>Agrupa por densidad y detecta ruido sin fijar k.</mark> |
+| <mark>PCA (Principal Component Analysis)</mark> | <mark>Reducción dimensional mediante componentes de máxima varianza.</mark> |
 
 <mark>Bagging combina modelos entrenados sobre distintas muestras de los datos para reducir la variabilidad de las predicciones.</mark> Boosting construye modelos sucesivos que intentan corregir los errores de los anteriores. Random Forest combina árboles de decisión mediante muestreo y selección aleatoria de características; AdaBoost y gradient boosting son técnicas de boosting. Aunque sus nombres se parecen, k-NN utiliza vecinos etiquetados para predecir una clase o un valor, mientras que k-means agrupa datos sin etiquetas.
 
@@ -74,20 +74,20 @@ Alan Turing propuso en 1950 el juego de imitación (prueba de Turing), basado en
 
 | Concepto | Función |
 | --- | --- |
-| Característica (feature) | Variable de entrada del modelo. |
+| <mark>Característica (feature)</mark> | <mark>Variable de entrada del modelo.</mark> |
 | <mark>Etiqueta (label)</mark> | <mark>Resultado objetivo conocido.</mark> |
-| Parámetro | Valor aprendido, como un peso. |
-| Hiperparámetro | Configuración del entrenamiento o modelo, como tasa de aprendizaje o k. |
+| <mark>Parámetro</mark> | <mark>Valor aprendido, como un peso.</mark> |
+| <mark>Hiperparámetro</mark> | <mark>Configuración del entrenamiento o modelo, como tasa de aprendizaje o k.</mark> |
 | <mark>Entrenamiento</mark> | <mark>Ajusta parámetros a partir de datos.</mark> |
-| Validación | Selecciona configuraciones e hiperparámetros. |
-| Prueba (test) | Evalúa el modelo final con datos independientes de su selección. |
-| Inferencia | Aplica el modelo entrenado a nuevas entradas. |
+| <mark>Validación</mark> | <mark>Selecciona configuraciones e hiperparámetros.</mark> |
+| <mark>Prueba (test)</mark> | <mark>Evalúa el modelo final con datos independientes de su selección.</mark> |
+| <mark>Inferencia</mark> | <mark>Aplica el modelo entrenado a nuevas entradas.</mark> |
 
 Preparación de datos: limpieza, tratamiento de ausencias, codificación de categorías y escalado. Normalización min-max: lleva valores a un intervalo; estandarización: resta media y divide por desviación típica. Ajustar transformaciones con datos de entrenamiento.
 
 Sobreajuste (overfitting): buen resultado en entrenamiento y mala generalización. La regularización limita la complejidad mediante restricciones o penalizaciones; la validación cruzada ayuda a detectar el sobreajuste. Infraajuste (underfitting): modelo insuficiente incluso en entrenamiento.
 
-<mark>La <u>deriva de datos</u> (data drift) ocurre cuando cambia la distribución de las variables de entrada. En la <u>deriva de concepto</u> (concept drift) cambia la relación entre las entradas y el resultado que se quiere predecir.</mark> Por ejemplo, con expedientes de características similares, una reorganización puede cambiar la duración habitual de su tramitación.
+La <mark><u>deriva de datos</u> (data drift)</mark> ocurre cuando <mark>cambia la distribución de las variables de entrada</mark>. En la <mark><u>deriva de concepto</u> (concept drift)</mark> <mark>cambia la relación entre las entradas y el resultado</mark> que se quiere predecir. Por ejemplo, con expedientes de características similares, una reorganización puede cambiar la duración habitual de su tramitación.
 
 La <u>fuga de datos</u> (data leakage) aparece cuando el ajuste aprovecha información que debería quedar fuera. Puede ocurrir si se emplea como entrada un dato posterior al resultado que se quiere predecir o si se calculan parámetros de preprocesamiento con el conjunto de prueba. Por ejemplo, al estandarizar variables se calculan la media y la desviación típica solo en entrenamiento y se aplican esos mismos valores a validación y prueba.
 
@@ -111,15 +111,15 @@ La curva ROC compara sensibilidad y tasa de falsos positivos al variar el umbral
 
 ### 3.1. Neurona y arquitectura
 
-<mark>Una <u>neurona artificial</u> calcula una suma de entradas ponderadas más un sesgo y aplica una función de activación. Perceptrón: unidad clásica de clasificación lineal con activación umbral. Una red combina capas de entrada, ocultas y salida; el aprendizaje profundo utiliza múltiples capas.</mark>
+Una <mark><u>neurona artificial</u></mark> calcula una <mark>suma de entradas ponderadas más un sesgo</mark> y aplica una <mark>función de activación</mark>. <mark>Perceptrón: unidad clásica de clasificación lineal</mark> con activación umbral. Una red combina <mark>capas de entrada, ocultas y salida</mark>; el <mark>aprendizaje profundo utiliza múltiples capas</mark>.
 
 | Activación | Función |
 | --- | --- |
-| Umbral | Salida discreta según un límite. |
-| Sigmoide (sigmoid) | Salida entre 0 y 1. |
-| Tangente hiperbólica (tanh) | Salida entre −1 y 1. |
-| ReLU (Rectified Linear Unit) | Máximo entre 0 y la entrada. |
-| Softmax | Transforma un vector de puntuaciones en probabilidades normalizadas. |
+| <mark>Umbral</mark> | <mark>Salida discreta según un límite.</mark> |
+| <mark>Sigmoide (sigmoid)</mark> | <mark>Salida entre 0 y 1.</mark> |
+| <mark>Tangente hiperbólica (tanh)</mark> | <mark>Salida entre −1 y 1.</mark> |
+| <mark>ReLU (Rectified Linear Unit)</mark> | <mark>Máximo entre 0 y la entrada.</mark> |
+| <mark>Softmax</mark> | <mark>Transforma un vector de puntuaciones en probabilidades normalizadas.</mark> |
 
 Ejemplo: si la suma ponderada más el sesgo vale −2, ReLU devuelve 0; si vale 2, devuelve 2.
 
@@ -157,12 +157,12 @@ Un <u>modelo de lenguaje de gran tamaño</u> (LLM, Large Language Model) aprende
 
 | Familia o técnica | Característica |
 | --- | --- |
-| BERT (Bidirectional Encoder Representations from Transformers) | Codificador bidireccional; comprensión y representación de texto. |
-| GPT (Generative Pre-trained Transformer) | Generación autorregresiva mediante decodificador causal. |
-| Encoder-decoder | Codifica entrada y genera salida; ejemplo: T5. |
-| MoE (Mixture of Experts) | Selecciona subconjuntos de expertos para procesar entradas. |
-| Multimodal | Procesa o genera diferentes modalidades, como texto, imagen y audio. |
-| Modelo de razonamiento | Optimizado para tareas de varios pasos mediante entrenamiento o inferencia específicos. |
+| <mark>BERT (Bidirectional Encoder Representations from Transformers)</mark> | <mark>Codificador bidireccional; comprensión y representación de texto.</mark> |
+| <mark>GPT (Generative Pre-trained Transformer)</mark> | <mark>Generación autorregresiva mediante decodificador causal.</mark> |
+| <mark>Encoder-decoder</mark> | <mark>Codifica entrada y genera salida; ejemplo: T5.</mark> |
+| <mark>MoE (Mixture of Experts)</mark> | <mark>Selecciona subconjuntos de expertos para procesar entradas.</mark> |
+| <mark>Multimodal</mark> | <mark>Procesa o genera diferentes modalidades, como texto, imagen y audio.</mark> |
+| <mark>Modelo de razonamiento</mark> | <mark>Optimizado para tareas de varios pasos mediante entrenamiento o inferencia específicos.</mark> |
 
 <mark>El tokenizador divide el texto en unidades llamadas tokens y les asigna identificadores numéricos. Un token puede ser una palabra, una parte de ella o un símbolo.</mark> Un embedding es un vector numérico que representa información; permite comparar, por ejemplo, textos con significados semejantes. <mark>El Transformer utiliza mecanismos de atención para relacionar tokens y representa su posición en la secuencia.</mark> En la generación autorregresiva con atención causal, cada posición puede utilizar su propio contenido y el de las posiciones anteriores, pero no el de las posteriores.
 
@@ -176,13 +176,13 @@ En la generación, el modelo asigna puntuaciones (logits) al vocabulario; softma
 
 | Técnica | Finalidad |
 | --- | --- |
-| Prompt | Instrucción y datos de entrada. |
-| Zero-shot / few-shot | Resolver una tarea sin ejemplos o con pocos ejemplos en el contexto. |
-| Fine-tuning | Ajuste adicional de parámetros de un modelo preentrenado. |
-| Transfer learning | Reutiliza conocimiento de un modelo previamente entrenado. |
-| LoRA (Low-Rank Adaptation) | Ajuste eficiente mediante matrices de bajo rango; conserva los pesos base. |
-| RLHF (Reinforcement Learning from Human Feedback) | Aprendizaje por refuerzo a partir de preferencias humanas. |
-| RAG (Retrieval-Augmented Generation) | Recupera información externa y la incorpora al contexto. |
+| <mark>Prompt</mark> | <mark>Instrucción y datos de entrada.</mark> |
+| <mark>Zero-shot / few-shot</mark> | <mark>Resolver una tarea sin ejemplos o con pocos ejemplos en el contexto.</mark> |
+| <mark>Fine-tuning</mark> | <mark>Ajuste adicional de parámetros de un modelo preentrenado.</mark> |
+| <mark>Transfer learning</mark> | <mark>Reutiliza conocimiento de un modelo previamente entrenado.</mark> |
+| <mark>LoRA (Low-Rank Adaptation)</mark> | <mark>Ajuste eficiente mediante matrices de bajo rango; conserva los pesos base.</mark> |
+| <mark>RLHF (Reinforcement Learning from Human Feedback)</mark> | <mark>Aprendizaje por refuerzo a partir de preferencias humanas.</mark> |
+| <mark>RAG (Retrieval-Augmented Generation)</mark> | <mark>Recupera información externa y la incorpora al contexto.</mark> |
 
 <mark>RAG: consulta → recuperación de documentos o fragmentos (p. ej., mediante embeddings e índice vectorial) → contexto → generación. No exige reentrenar ni modificar pesos; tampoco garantiza exactitud.</mark>
 
@@ -200,10 +200,10 @@ Ejemplo: ventana conjunta de 8 192 tokens; instrucciones 500, historial 2 000, d
 | --- | --- |
 | <mark>Decodificación voraz (greedy)</mark> | <mark>Selecciona el token de mayor probabilidad.</mark> |
 | <mark>Temperatura</mark> | <mark>En el muestreo, divide los logits por un factor positivo antes de aplicar softmax. Al reducirlo, aumenta la probabilidad del token mejor puntuado si hay un máximo único.</mark> |
-| Top-k | Restringe a los k tokens más probables. |
-| Top-p | Conserva los tokens en orden de probabilidad decreciente hasta alcanzar el umbral acumulado. |
-| Límite de salida | Restringe tokens generados. |
-| Secuencia de parada | Finaliza al aparecer una secuencia definida, si se admite. |
+| <mark>Top-k</mark> | <mark>Restringe a los k tokens más probables.</mark> |
+| <mark>Top-p</mark> | <mark>Conserva los tokens en orden de probabilidad decreciente hasta alcanzar el umbral acumulado.</mark> |
+| <mark>Límite de salida</mark> | <mark>Restringe tokens generados.</mark> |
+| <mark>Secuencia de parada</mark> | <mark>Finaliza al aparecer una secuencia definida, si se admite.</mark> |
 
 Temperatura baja no garantiza verdad ni reproducibilidad absoluta. Ingeniería de prompts: formulación de entradas e instrucciones. Ingeniería de contexto: selección y organización de instrucciones, historial, datos recuperados, resultados y estado.
 
@@ -256,13 +256,13 @@ flowchart TD
 
 | Componente | Función |
 | --- | --- |
-| Objetivo e instrucciones | Finalidad y restricciones. |
-| Modelo o mecanismo de decisión | Interpreta observaciones y propone acciones. |
-| Planificación | Organiza pasos y dependencias. |
+| <mark>Objetivo e instrucciones</mark> | <mark>Finalidad y restricciones.</mark> |
+| <mark>Modelo o mecanismo de decisión</mark> | <mark>Interpreta observaciones y propone acciones.</mark> |
+| <mark>Planificación</mark> | <mark>Organiza pasos y dependencias.</mark> |
 | <mark>Memoria de trabajo</mark> | <mark>Estado de la tarea, resultados y pasos pendientes.</mark> |
-| Memoria persistente | Datos autorizados conservados entre sesiones. |
-| Herramientas | Consultas y operaciones externas. |
-| Agent harness | Entorno de ejecución: bucle, contexto, herramientas, permisos y verificación. |
+| <mark>Memoria persistente</mark> | <mark>Datos autorizados conservados entre sesiones.</mark> |
+| <mark>Herramientas</mark> | <mark>Consultas y operaciones externas.</mark> |
+| <mark>Agent harness</mark> | <mark>Entorno de ejecución: bucle, contexto, herramientas, permisos y verificación.</mark> |
 
 Workflow: secuencia de etapas predeterminada. Agente: planificación parcialmente dinámica. Sistema multiagente: varios agentes coordinados mediante orquestación (gestión de tareas, dependencias, resultados y errores) y delegación. La autonomía admite distintos niveles de aprobación y límites de tiempo, pasos y recursos.
 
@@ -272,12 +272,12 @@ Workflow: secuencia de etapas predeterminada. Agente: planificación parcialment
 
 | Tecnología | Función |
 | --- | --- |
-| API (Application Programming Interface) | Interfaz de comunicación entre programas. |
-| Skill | Procedimiento reutilizable con instrucciones y recursos especializados. |
+| <mark>API (Application Programming Interface)</mark> | <mark>Interfaz de comunicación entre programas.</mark> |
+| <mark>Skill</mark> | <mark>Procedimiento reutilizable con instrucciones y recursos especializados.</mark> |
 | <mark>`SKILL.md`</mark> | <mark>Archivo obligatorio de Agent Skills; cabecera YAML con `name` y `description`.</mark> |
-| `AGENTS.md` | Instrucciones de trabajo para agentes en un proyecto: estructura, pruebas y restricciones. |
+| <mark>`AGENTS.md`</mark> | <mark>Instrucciones de trabajo para agentes en un proyecto: estructura, pruebas y restricciones.</mark> |
 | <mark>MCP (Model Context Protocol)</mark> | <mark>Conecta aplicaciones de IA con herramientas y fuentes de contexto.</mark> |
-| A2A (Agent2Agent) | Comunicación y delegación entre sistemas agénticos independientes. |
+| <mark>A2A (Agent2Agent)</mark> | <mark>Comunicación y delegación entre sistemas agénticos independientes.</mark> |
 
 Una skill puede incluir `references/`, `scripts/` y `assets/`. Carga progresiva: consultar metadatos primero e instrucciones y recursos cuando resulten necesarios. `AGENTS.md` puede concretar instrucciones por directorio según implementación. Estos archivos no conceden permisos.
 
@@ -287,9 +287,9 @@ Una skill puede incluir `references/`, `scripts/` y `assets/`. Carga progresiva:
 
 | Capacidad del servidor | Función | Ejemplo |
 | --- | --- | --- |
-| Herramientas (tools) | Ejecutar una operación externa, con los permisos concedidos. | Registrar una solicitud. |
-| Recursos (resources) | Proporcionar datos identificables para el contexto. | Leer el texto de un documento. |
-| Plantillas de interacción (prompts) | Reutilizar instrucciones preparadas para una tarea. | Redactar un acta a partir de campos. |
+| <mark>Herramientas (tools)</mark> | <mark>Ejecutar una operación externa, con los permisos concedidos.</mark> | <mark>Registrar una solicitud.</mark> |
+| <mark>Recursos (resources)</mark> | <mark>Proporcionar datos identificables para el contexto.</mark> | <mark>Leer el texto de un documento.</mark> |
+| <mark>Plantillas de interacción (prompts)</mark> | <mark>Reutilizar instrucciones preparadas para una tarea.</mark> | <mark>Redactar un acta a partir de campos.</mark> |
 
 Mensajes: JSON-RPC 2.0. En una sesión inicializada, `tools/list` solicita las herramientas anunciadas por el servidor. La respuesta a una petición conserva su `id` para que el cliente pueda correlacionarlas. Transportes principales: stdio (entrada y salida estándar) y Streamable HTTP. A2A complementa MCP en la comunicación entre agentes.
 
@@ -301,18 +301,18 @@ Mensajes: JSON-RPC 2.0. En una sesión inicializada, `tools/list` solicita las h
 
 | Tecnología | Función |
 | --- | --- |
-| NumPy | Cálculo numérico y matrices. |
-| pandas | Manipulación de datos tabulares. |
-| scikit-learn | Algoritmos ML, preprocesamiento y evaluación. |
-| SciPy | Algoritmos de cálculo científico, por ejemplo estadística y optimización. |
-| Matplotlib | Visualización de datos mediante gráficos. |
-| Pillow | Lectura, transformación y guardado de imágenes. |
+| <mark>NumPy</mark> | <mark>Cálculo numérico y matrices.</mark> |
+| <mark>pandas</mark> | <mark>Manipulación de datos tabulares.</mark> |
+| <mark>scikit-learn</mark> | <mark>Algoritmos ML, preprocesamiento y evaluación.</mark> |
+| <mark>SciPy</mark> | <mark>Algoritmos de cálculo científico, por ejemplo estadística y optimización.</mark> |
+| <mark>Matplotlib</mark> | <mark>Visualización de datos mediante gráficos.</mark> |
+| <mark>Pillow</mark> | <mark>Lectura, transformación y guardado de imágenes.</mark> |
 | <mark>TensorFlow</mark> | <mark>Cálculo y entrenamiento de modelos.</mark> |
-| Keras | API de alto nivel para redes neuronales. |
-| PyTorch | Tensores, diferenciación automática y redes neuronales. |
-| Hugging Face | Repositorio y bibliotecas de modelos y datasets. |
-| ONNX (Open Neural Network Exchange) | Formato de intercambio de modelos. |
-| Ollama / llama.cpp | Ejecución de modelos compatibles, también local. |
+| <mark>Keras</mark> | <mark>API de alto nivel para redes neuronales.</mark> |
+| <mark>PyTorch</mark> | <mark>Tensores, diferenciación automática y redes neuronales.</mark> |
+| <mark>Hugging Face</mark> | <mark>Repositorio y bibliotecas de modelos y datasets.</mark> |
+| <mark>ONNX (Open Neural Network Exchange)</mark> | <mark>Formato de intercambio de modelos.</mark> |
+| <mark>Ollama / llama.cpp</mark> | <mark>Ejecución de modelos compatibles, también local.</mark> |
 
 <mark>TensorFlow: instalación mediante `python -m pip install tensorflow` en entorno Python compatible.</mark>
 
@@ -336,10 +336,10 @@ Agentes de programación: analizan repositorios, generan código y utilizan herr
 
 | Modalidad | Característica |
 | --- | --- |
-| Local / on-premises | Inferencia en infraestructura propia; control directo, recursos y mantenimiento propios. |
-| Nube | Inferencia remota; capacidad contratada, conectividad y condiciones del servicio. |
-| Híbrida | Combina ejecución local y remota. |
-| Edge AI | Inferencia cerca del origen de datos, con menor dependencia de red. |
+| <mark>Local / on-premises</mark> | <mark>Inferencia en infraestructura propia; control directo, recursos y mantenimiento propios.</mark> |
+| <mark>Nube</mark> | <mark>Inferencia remota; capacidad contratada, conectividad y condiciones del servicio.</mark> |
+| <mark>Híbrida</mark> | <mark>Combina ejecución local y remota.</mark> |
+| <mark>Edge AI</mark> | <mark>Inferencia cerca del origen de datos, con menor dependencia de red.</mark> |
 
 <mark>Lugar de entrenamiento, inferencia y licencia son criterios independientes. Un agente local puede llamar a modelos remotos. IA local no garantiza confidencialidad si utiliza conexiones externas.</mark>
 
@@ -353,20 +353,20 @@ MLOps (Machine Learning Operations): automatización, versionado, despliegue, mo
 
 | Categoría | Característica |
 | --- | --- |
-| IA de código abierto (open source AI) | Libertades de uso, estudio, modificación y redistribución, con componentes necesarios. |
-| Pesos disponibles (open weights) | Parámetros descargables; código, datos y derechos según licencia. |
-| Propietaria | Componentes o derechos restringidos; acceso mediante API, aplicación o licencia. |
+| <mark>IA de código abierto (open source AI)</mark> | <mark>Libertades de uso, estudio, modificación y redistribución, con componentes necesarios.</mark> |
+| <mark>Pesos disponibles (open weights)</mark> | <mark>Parámetros descargables; código, datos y derechos según licencia.</mark> |
+| <mark>Propietaria</mark> | <mark>Componentes o derechos restringidos; acceso mediante API, aplicación o licencia.</mark> |
 
 <mark>Open Source Initiative (OSI), definición Open Source AI 1.0: exige parámetros, código e información sobre datos suficiente para estudiar y modificar el sistema; no necesariamente todos los datos originales.</mark> Pesos descargables, licencia permisiva, gratuidad y código abierto no son equivalentes. Modelo frontera: situado entre los sistemas de capacidades más avanzadas de su momento; no es una clasificación permanente.
 
 | Familia propietaria representativa | Desarrollador | País |
 | --- | --- | --- |
-| GPT | OpenAI | EE. UU. |
-| Claude | Anthropic | EE. UU. |
-| Gemini | Google DeepMind | Reino Unido / EE. UU. |
+| <mark>GPT</mark> | <mark>OpenAI</mark> | <mark>EE. UU.</mark> |
+| <mark>Claude</mark> | <mark>Anthropic</mark> | <mark>EE. UU.</mark> |
+| <mark>Gemini</mark> | <mark>Google DeepMind</mark> | <mark>Reino Unido / EE. UU.</mark> |
 | <mark>Grok</mark> | <mark>xAI</mark> | <mark>EE. UU.</mark> |
-| ERNIE | Baidu | China |
-| Nova | Amazon (AWS) | EE. UU. |
+| <mark>ERNIE</mark> | <mark>Baidu</mark> | <mark>China</mark> |
+| <mark>Nova</mark> | <mark>Amazon (AWS)</mark> | <mark>EE. UU.</mark> |
 
 | Familia con ejemplos de pesos disponibles | Desarrollador | País |
 | --- | --- | --- |
@@ -383,7 +383,7 @@ MLOps (Machine Learning Operations): automatización, versionado, despliegue, mo
 | Command | Cohere | Canadá |
 | Olmo | Allen Institute for AI (Ai2) | EE. UU. |
 | Falcon | Technology Innovation Institute | Emiratos Árabes Unidos |
-| <mark>Salamandra</mark> | <mark>Barcelona Supercomputing Center (BSC-CNS)</mark> | <mark>España</mark> |
+| Salamandra | Barcelona Supercomputing Center (BSC-CNS) | España |
 
 Las licencias dependen de la versión: gpt-oss y Salamandra tienen ejemplos Apache 2.0; DeepSeek-R1, MIT; Llama y Gemma, condiciones propias. Olmo publica pesos, código, datos y recetas de entrenamiento. Salamandra se relaciona con ALIA, iniciativa pública española de IA. ChatGPT es una aplicación; GPT, una familia de modelos. Google DeepMind combina equipos de origen británico y estadounidense.
 
@@ -391,12 +391,12 @@ Las licencias dependen de la versión: gpt-oss y Salamandra tienen ejemplos Apac
 
 | Área | Técnicas y usos |
 | --- | --- |
-| PLN/NLP (Natural Language Processing) | Clasificación de texto, traducción, resumen, análisis de sentimientos. |
-| NER (Named Entity Recognition) | Identificación de entidades como personas, lugares u organizaciones. |
-| Visión artificial | Clasificación, detección de objetos, segmentación de imágenes. |
-| OCR (Optical Character Recognition) | Reconocimiento óptico de caracteres en documentos. |
-| ASR (Automatic Speech Recognition) | Conversión de voz a texto. |
-| TTS (Text To Speech) | Síntesis de voz a partir de texto. |
+| <mark>PLN/NLP (Natural Language Processing)</mark> | <mark>Clasificación de texto, traducción, resumen, análisis de sentimientos.</mark> |
+| <mark>NER (Named Entity Recognition)</mark> | <mark>Identificación de entidades como personas, lugares u organizaciones.</mark> |
+| <mark>Visión artificial</mark> | <mark>Clasificación, detección de objetos, segmentación de imágenes.</mark> |
+| <mark>OCR (Optical Character Recognition)</mark> | <mark>Reconocimiento óptico de caracteres en documentos.</mark> |
+| <mark>ASR (Automatic Speech Recognition)</mark> | <mark>Conversión de voz a texto.</mark> |
+| <mark>TTS (Text To Speech)</mark> | <mark>Síntesis de voz a partir de texto.</mark> |
 | Analítica predictiva | Previsión de demanda, duración o recursos. |
 | Recomendación | Selección de elementos según contenido o patrones de usuarios. |
 | Ciberseguridad | Detección de anomalías y análisis de alertas. |
@@ -411,13 +411,13 @@ Las licencias dependen de la versión: gpt-oss y Salamandra tienen ejemplos Apac
 
 | Riesgo | Control |
 | --- | --- |
-| Sesgo y discriminación | Datos representativos y evaluación por grupos. |
-| Alucinaciones (confabulación): generación de información falsa o inventada con apariencia plausible. | Verificar hechos, cálculos, citas y referencias. |
-| Opacidad | Explicabilidad, documentación y trazabilidad. |
-| Información desactualizada | Consultar fuentes vigentes y autorizadas. |
-| Contexto limitado | Seleccionar información relevante; comprobar omisiones. |
-| Privacidad y confidencialidad | Minimización, autorización, cifrado y acceso restringido. |
-| Propiedad intelectual | Verificar licencias y derechos de uso. |
+| <mark>Sesgo y discriminación</mark> | <mark>Datos representativos y evaluación por grupos.</mark> |
+| <mark>Alucinaciones (confabulación): generación de información falsa o inventada con apariencia plausible.</mark> | <mark>Verificar hechos, cálculos, citas y referencias.</mark> |
+| <mark>Opacidad</mark> | <mark>Explicabilidad, documentación y trazabilidad.</mark> |
+| <mark>Información desactualizada</mark> | <mark>Consultar fuentes vigentes y autorizadas.</mark> |
+| <mark>Contexto limitado</mark> | <mark>Seleccionar información relevante; comprobar omisiones.</mark> |
+| <mark>Privacidad y confidencialidad</mark> | <mark>Minimización, autorización, cifrado y acceso restringido.</mark> |
+| <mark>Propiedad intelectual</mark> | <mark>Verificar licencias y derechos de uso.</mark> |
 | Deepfakes | Verificar autenticidad, procedencia y contenido manipulado. |
 | Envenenamiento de datos (data poisoning): manipulación maliciosa de los datos de entrenamiento. | Controlar integridad y procedencia de datos de aprendizaje. |
 | Ataque adversario | Manipulación de entradas para provocar errores; validar y evaluar robustez. |
@@ -432,13 +432,13 @@ Las licencias dependen de la versión: gpt-oss y Salamandra tienen ejemplos Apac
 
 | Riesgo | Control |
 | --- | --- |
-| Inyección indirecta desde documentos o web | Tratar datos recuperados como no confiables. |
-| Acciones irreversibles o no autorizadas | Validar argumentos, permisos y aprobación previa. |
-| Privilegios excesivos | Mínimo privilegio y separación lectura/escritura. |
-| Herramientas o skills no confiables | Revisar procedencia y limitar capacidades. |
-| Exfiltración | Restringir destinos y datos, proteger credenciales. |
-| Bucles y errores encadenados | Límites de pasos, tiempo y recursos; condiciones de parada. |
-| Falta de trazabilidad | Registro de operaciones y resultados, sin secretos innecesarios. |
+| <mark>Inyección indirecta desde documentos o web</mark> | <mark>Tratar datos recuperados como no confiables.</mark> |
+| <mark>Acciones irreversibles o no autorizadas</mark> | <mark>Validar argumentos, permisos y aprobación previa.</mark> |
+| <mark>Privilegios excesivos</mark> | <mark>Mínimo privilegio y separación lectura/escritura.</mark> |
+| <mark>Herramientas o skills no confiables</mark> | <mark>Revisar procedencia y limitar capacidades.</mark> |
+| <mark>Exfiltración</mark> | <mark>Restringir destinos y datos, proteger credenciales.</mark> |
+| <mark>Bucles y errores encadenados</mark> | <mark>Límites de pasos, tiempo y recursos; condiciones de parada.</mark> |
+| <mark>Falta de trazabilidad</mark> | <mark>Registro de operaciones y resultados, sin secretos innecesarios.</mark> |
 
 <mark>HITL (Human-in-the-loop): intervención humana en decisiones, autorización o revisión. Guardrails: controles de entradas, salidas y acciones; sandbox: aislamiento de ejecución. Evaluación: exactitud factual, fidelidad a fuentes, argumentos y herramientas correctos, cumplimiento de permisos, tasa de éxito de tareas, latencia y recursos.</mark>
 
@@ -505,12 +505,12 @@ flowchart TD
 
 | Elemento | Función |
 | --- | --- |
-| Data warehouse (DWH) | Almacén integrado e histórico para análisis. |
-| Data mart | Datos para un área o finalidad específica. |
-| Data lake | Repositorio de datos de diversas estructuras y formatos. |
-| Data lakehouse | Combina almacenamiento flexible de un lake con funciones de gestión y análisis propias de un warehouse. |
-| ODS (Operational Data Store) | Datos operativos integrados y actuales. |
-| Capa semántica | Medidas, dimensiones y reglas de negocio coherentes. |
+| <mark>Data warehouse (DWH)</mark> | <mark>Almacén integrado e histórico para análisis.</mark> |
+| <mark>Data mart</mark> | <mark>Datos para un área o finalidad específica.</mark> |
+| <mark>Data lake</mark> | <mark>Repositorio de datos de diversas estructuras y formatos.</mark> |
+| <mark>Data lakehouse</mark> | <mark>Combina almacenamiento flexible de un lake con funciones de gestión y análisis propias de un warehouse.</mark> |
+| <mark>ODS (Operational Data Store)</mark> | <mark>Datos operativos integrados y actuales.</mark> |
+| <mark>Capa semántica</mark> | <mark>Medidas, dimensiones y reglas de negocio coherentes.</mark> |
 
 Características clásicas del DWH según Bill Inmon: orientado a temas, integrado, variante en el tiempo y no volátil. Inmon: enfoque corporativo descendente (top-down); Ralph Kimball: integración de data marts dimensionales mediante dimensiones conformadas (bottom-up).
 
@@ -522,14 +522,14 @@ Minería de datos (data mining): descubre patrones mediante estadística y ML (�
 
 | Herramienta | Función |
 | --- | --- |
-| Pentaho Data Integration (PDI / Kettle) | Herramienta ETL desarrollada en Java. |
+| <mark>Pentaho Data Integration (PDI / Kettle)</mark> | <mark>Herramienta ETL desarrollada en Java.</mark> |
 | <mark>SSIS (SQL Server Integration Services)</mark> | <mark>Integración y transformación de datos.</mark> |
-| SSAS (SQL Server Analysis Services) | Modelos analíticos tabulares y multidimensionales. |
-| SSRS (SQL Server Reporting Services) | Informes. |
-| Power BI | Conexión a DWH y modelos dimensionales para crear modelos semánticos, informes y cuadros de mando. |
-| Power Query / lenguaje M | Conexión y transformación de datos. |
-| DAX (Data Analysis Expressions) | Expresiones para medidas y cálculos analíticos. |
-| Tableau / Qlik | Visualización y análisis de datos. |
+| <mark>SSAS (SQL Server Analysis Services)</mark> | <mark>Modelos analíticos tabulares y multidimensionales.</mark> |
+| <mark>SSRS (SQL Server Reporting Services)</mark> | <mark>Informes.</mark> |
+| <mark>Power BI</mark> | <mark>Conexión a DWH y modelos dimensionales para crear modelos semánticos, informes y cuadros de mando.</mark> |
+| <mark>Power Query / lenguaje M</mark> | <mark>Conexión y transformación de datos.</mark> |
+| <mark>DAX (Data Analysis Expressions)</mark> | <mark>Expresiones para medidas y cálculos analíticos.</mark> |
+| <mark>Tableau / Qlik</mark> | <mark>Visualización y análisis de datos.</mark> |
 
 ### 9.3. Modelado dimensional
 
@@ -597,17 +597,17 @@ BSC (Balanced Scorecard), cuadro de mando integral de Kaplan y Norton: relaciona
 | Tecnología | Función |
 | --- | --- |
 | <mark>Hadoop</mark> | <mark>Almacenamiento y procesamiento distribuido.</mark> |
-| HDFS (Hadoop Distributed File System) | Ficheros en bloques distribuidos y replicados. |
-| NameNode | Metadatos y espacio de nombres de HDFS. |
-| DataNode | Almacena bloques de HDFS. |
-| YARN (Yet Another Resource Negotiator) | Gestión de recursos y aplicaciones. |
+| <mark>HDFS (Hadoop Distributed File System)</mark> | <mark>Ficheros en bloques distribuidos y replicados.</mark> |
+| <mark>NameNode</mark> | <mark>Metadatos y espacio de nombres de HDFS.</mark> |
+| <mark>DataNode</mark> | <mark>Almacena bloques de HDFS.</mark> |
+| <mark>YARN (Yet Another Resource Negotiator)</mark> | <mark>Gestión de recursos y aplicaciones.</mark> |
 | <mark>ResourceManager / NodeManager</mark> | <mark>Gestión global y por nodo en YARN.</mark> |
 | <mark>MapReduce</mark> | <mark>Procesamiento distribuido por lotes.</mark> |
 | <mark>Spark</mark> | <mark>Motor distribuido para lotes y flujos.</mark> |
 | <mark>Spark SQL</mark> | <mark>Datos estructurados y consultas SQL.</mark> |
-| Hive / HiveQL | Consulta sobre datos distribuidos mediante SQL. |
-| <mark>Kafka</mark> | <mark>Transporte y almacenamiento distribuido de eventos.</mark> |
-| <mark>Flink</mark> | <mark>Procesamiento distribuido de flujos y lotes.</mark> |
+| <mark>Hive / HiveQL</mark> | <mark>Consulta sobre datos distribuidos mediante SQL.</mark> |
+| Kafka | Transporte y almacenamiento distribuido de eventos. |
+| Flink | Procesamiento distribuido de flujos y lotes. |
 | Pig / Pig Latin | Procesamiento de datos; referencia histórica. |
 | Mahout | Aprendizaje y cálculo distribuido. |
 | Mesos | Gestión de recursos de clúster. |
@@ -650,10 +650,10 @@ El análisis OLAP se apoya en el <u>cubo OLAP</u> (o hipercubo cuando supera tre
 | <mark>MOLAP (Multidimensional OLAP)</mark> | <mark>Copia el detalle y almacena las agregaciones en estructuras multidimensionales propias.</mark> |
 | <mark>ROLAP (Relational OLAP)</mark> | <mark>Mantiene el detalle en un SGBD relacional y, si materializa agregaciones, las guarda en tablas o vistas relacionales.</mark> |
 | <mark>HOLAP (Hybrid OLAP)</mark> | <mark>Combina ambos almacenamientos; en Analysis Services conserva el detalle en el origen relacional y las agregaciones en estructuras multidimensionales.</mark> |
-| <mark>WOLAP (Web OLAP)</mark> | <mark>Acceso a funciones OLAP mediante navegador y tecnologías web.</mark> |
-| <mark>RTOLAP (Real-Time OLAP)</mark> | <mark>Análisis multidimensional con datos actualizados en tiempo real o casi real.</mark> |
-| <mark>SOLAP (Spatial OLAP)</mark> | <mark>Análisis multidimensional combinado con datos geográficos y sistemas de información geográfica (SIG).</mark> |
-| <mark>DOLAP (Desktop OLAP)</mark> | <mark>Análisis en el puesto de escritorio, habitualmente descargando un subconjunto de datos en local.</mark> |
+| WOLAP (Web OLAP) | Acceso a funciones OLAP mediante navegador y tecnologías web. |
+| RTOLAP (Real-Time OLAP) | Análisis multidimensional con datos actualizados en tiempo real o casi real. |
+| SOLAP (Spatial OLAP) | Análisis multidimensional combinado con datos geográficos y sistemas de información geográfica (SIG). |
+| DOLAP (Desktop OLAP) | Análisis en el puesto de escritorio, habitualmente descargando un subconjunto de datos en local. |
 
 MOLAP ofrece tiempos de respuesta muy rápidos en consultas complejas al precalcular y comprimir las agregaciones, aunque exige un procesamiento previo, escala peor con volúmenes masivos de detalle y puede sufrir un crecimiento desproporcionado en cubos muy dispersos. ROLAP aprovecha la escalabilidad del SGBD relacional (esquemas en estrella o copo de nieve, índices y particionado) sin duplicar toda la base, a costa de mayor latencia cuando resuelve uniones y agregaciones en tiempo de ejecución. HOLAP equilibra ambos enfoques al evitar la duplicación completa del detalle sin renunciar a agregaciones multidimensionales rápidas, aunque añade complejidad de administración y sincronización.
 

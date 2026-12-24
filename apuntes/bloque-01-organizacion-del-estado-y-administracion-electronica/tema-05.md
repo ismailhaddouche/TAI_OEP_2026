@@ -32,7 +32,7 @@ También son discriminatorios la orden de discriminar y el condicionamiento de u
 | <mark>Plan Estratégico de Igualdad de Oportunidades</mark> | <mark>El Gobierno lo aprueba periódicamente para materias de competencia estatal (art. 17).</mark> |
 | <mark>Informe periódico</mark> | <mark>El Gobierno informa a las **Cortes Generales** de sus actuaciones (art. 18).</mark> |
 | <mark>Impacto de género</mark> | <mark>Informe para los proyectos de disposiciones generales y planes de especial relevancia sometidos al Consejo de Ministros (art. 19).</mark> |
-| <mark>Estudios y estadísticas</mark> | <mark>Incorporan sistemáticamente la **variable sexo** e indicadores de desigualdad (art. 20).</mark> |
+| Estudios y estadísticas | Incorporan sistemáticamente la **variable sexo** e indicadores de desigualdad (art. 20). |
 
 La **Comisión Interministerial de Igualdad entre Mujeres y Hombres** coordina las políticas de los ministerios. Las **Unidades de Igualdad** apoyan y asesoran a cada departamento. El **Consejo de Participación de la Mujer** canaliza la consulta y la participación social (arts. 76–78). El Instituto de las Mujeres promueve la igualdad de oportunidades.
 
@@ -42,10 +42,10 @@ La <u>presencia equilibrada</u> sitúa a cada sexo entre el **40 % y el 60 %**. 
 
 | Empresa | Regla |
 | --- | --- |
-| Plan de igualdad | Obligatorio para empresas de **50 o más** personas trabajadoras, cuando lo exija el convenio aplicable o cuando la autoridad laboral acuerde sustituir las sanciones accesorias por el plan (art. 45). |
-| Registro | Incluye los planes voluntarios. Vigencia pactada de hasta **4 años** (RD 901/2020). |
-| Igualdad retributiva | Registro para todas las empresas y auditoría en las que elaboran un plan (RD 902/2020). |
-| Acoso | Todas las empresas deben prevenirlo, incluido el digital, y contar con procedimientos de prevención y denuncia (art. 48 LO 3/2007 y art. 12 LO 10/2022). |
+| <mark>Plan de igualdad</mark> | Obligatorio para empresas de <mark>**50 o más** personas trabajadoras</mark>, <mark>cuando lo exija el convenio aplicable</mark> o cuando la <mark>autoridad laboral acuerde sustituir las sanciones accesorias por el plan</mark> (art. 45). |
+| <mark>Registro</mark> | <mark>Incluye los planes voluntarios. Vigencia pactada de hasta **4 años** (RD 901/2020).</mark> |
+| <mark>Igualdad retributiva</mark> | <mark>Registro para todas las empresas y auditoría en las que elaboran un plan (RD 902/2020).</mark> |
+| <mark>Acoso</mark> | <mark>Todas las empresas deben prevenirlo, incluido el digital, y contar con procedimientos de prevención y denuncia (art. 48 LO 3/2007 y art. 12 LO 10/2022).</mark> |
 
 <mark>El **título V** regula el empleo público. Exige composición equilibrada de los órganos de selección y evaluación del impacto de género en convocatorias, con las excepciones legales. El art. 60 establece preferencia durante **1 año** al volver de los permisos o excedencias de cuidado previstos y reserva al menos el **40 %** de plazas para empleadas públicas que reúnan los requisitos en los cursos de promoción profesional y acceso a puestos directivos.</mark>
 
@@ -67,13 +67,13 @@ La prevención incluye campañas, educación y detección sanitaria. La **Comisi
 
 ### 3.3. Ayuda económica, instituciones y tutela judicial
 
-<mark>La **ayuda de pago único** exige rentas mensuales de hasta el **75 % del salario mínimo interprofesional (SMI)**, excluida la parte proporcional de dos pagas extraordinarias, y especiales dificultades de empleo acreditadas por el servicio público de empleo (art. 27).</mark>
+La <mark>**ayuda de pago único**</mark> exige rentas mensuales de hasta el <mark>**75 % del salario mínimo interprofesional (SMI)**</mark>, <mark>excluida la parte proporcional de dos pagas extraordinarias</mark>, y <mark>especiales dificultades de empleo</mark> acreditadas por el servicio público de empleo (art. 27).
 
 | Circunstancia | Sin cargas | Una carga | Dos o más |
 | --- | ---: | ---: | ---: |
-| General | 6 | 12 | 18 |
-| Víctima con discapacidad de al menos el 33 % | 12 | 18 | 24 |
-| Familiar o menor acogido a cargo con discapacidad de al menos el 33 % | — | 18 | 24 |
+| <mark>General</mark> | <mark>6</mark> | <mark>12</mark> | <mark>18</mark> |
+| <mark>Víctima con discapacidad de al menos el 33 %</mark> | <mark>12</mark> | <mark>18</mark> | <mark>24</mark> |
+| <mark>Familiar o menor acogido a cargo con discapacidad de al menos el 33 %</mark> | <mark>—</mark> | <mark>18</mark> | <mark>24</mark> |
 
 Las cuantías equivalen a **meses de subsidio por desempleo**. Con responsabilidades familiares, son **24 meses** si la víctima o el familiar o menor acogido conviviente tiene al menos el **65 %** de discapacidad, o si ambos alcanzan el **33 %** (art. 6 del Real Decreto 1452/2005).
 
@@ -125,13 +125,13 @@ La **Autoridad Independiente para la Igualdad de Trato y la No Discriminación**
 
 | Concepto | Significado |
 | --- | --- |
-| Orientación sexual | Atracción afectiva, sexual o emocional hacia otras personas. |
-| Identidad sexual | Vivencia interna del sexo con el que se identifica la persona. |
-| Expresión de género | Manifestación externa de la identidad sexual. |
-| Persona trans | Su identidad sexual difiere del sexo asignado al nacer. |
-| Intersexualidad | Características sexuales biológicas distintas de los patrones típicos masculinos o femeninos. |
-| LGTBIfobia | Rechazo, prejuicio o discriminación por ser o parecer LGTBI. |
-| Sexilio | Abandono del lugar de residencia por rechazo, discriminación o violencia LGTBIfóbica. |
+| <mark>Orientación sexual</mark> | <mark>Atracción afectiva, sexual o emocional hacia otras personas.</mark> |
+| <mark>Identidad sexual</mark> | <mark>Vivencia interna del sexo con el que se identifica la persona.</mark> |
+| <mark>Expresión de género</mark> | <mark>Manifestación externa de la identidad sexual.</mark> |
+| <mark>Persona trans</mark> | <mark>Su identidad sexual difiere del sexo asignado al nacer.</mark> |
+| <mark>Intersexualidad</mark> | <mark>Características sexuales biológicas distintas de los patrones típicos masculinos o femeninos.</mark> |
+| <mark>LGTBIfobia</mark> | <mark>Rechazo, prejuicio o discriminación por ser o parecer LGTBI.</mark> |
+| <mark>Sexilio</mark> | <mark>Abandono del lugar de residencia por rechazo, discriminación o violencia LGTBIfóbica.</mark> |
 
 <mark>El **Consejo de Ministros** aprueba la **Estrategia Estatal para la Igualdad de Trato y No Discriminación de las Personas LGTBI**, previo informe favorable de la Conferencia Sectorial de Igualdad.</mark> Dura **4 años**. El Consejo de Participación de las Personas LGTBI es consultivo (arts. 9–10). La ley prevé además medidas en educación y sanidad y una estrategia estatal para la inclusión social de las personas trans (art. 52).
 
@@ -141,9 +141,9 @@ La **Autoridad Independiente para la Igualdad de Trato y la No Discriminación**
 
 | Solicitante con nacionalidad española | Requisito (art. 43) |
 | --- | --- |
-| Desde **16 años** | Solicitud por sí mismo. |
+| <mark>Desde **16 años**</mark> | <mark>Solicitud por sí mismo.</mark> |
 | <mark>**14–15 años**</mark> | <mark>Solicitud con asistencia de sus representantes legales. En caso de desacuerdo, defensor judicial.</mark> |
-| **12–13 años** | Autorización judicial por expediente de jurisdicción voluntaria. |
+| <mark>**12–13 años**</mark> | <mark>Autorización judicial por expediente de jurisdicción voluntaria.</mark> |
 
 <mark>La solicitud puede presentarse ante cualquier oficina del Registro Civil. Quedan excluidos los informes médicos o psicológicos y la exigencia de modificar previamente la apariencia o las funciones corporales. El Registro requiere una primera comparecencia y cita a la persona para ratificar en un máximo de **3 meses**. Resuelve en máximo **1 mes** desde la segunda comparecencia (art. 44).</mark>
 
@@ -168,8 +168,8 @@ La inscripción produce efectos constitutivos (art. 46). Transcurridos **6 meses
 | Concepto | Regla |
 | --- | --- |
 | <mark>Accesibilidad universal</mark> | <mark>Entornos, productos y servicios comprensibles y utilizables con seguridad y autonomía. Incluye la **accesibilidad cognitiva**.</mark> |
-| Diseño universal | Concebir desde el origen para que pueda utilizarlo el mayor número de personas. |
-| Ajustes razonables | Adaptaciones para un caso concreto, sin carga desproporcionada o indebida. |
+| <mark>Diseño universal</mark> | <mark>Concebir desde el origen para que pueda utilizarlo el mayor número de personas.</mark> |
+| <mark>Ajustes razonables</mark> | <mark>Adaptaciones para un caso concreto, sin carga desproporcionada o indebida.</mark> |
 | <mark>Diálogo civil</mark> | <mark>Participación de organizaciones representativas en las políticas públicas.</mark> |
 
 El RD 1112/2018 regula la accesibilidad de sitios web y aplicaciones móviles públicos. El art. 32 TRLGDPD exige al menos un **4 %** de viviendas accesibles en los proyectos de vivienda protegida.
@@ -183,7 +183,7 @@ El RD 1112/2018 regula la accesibilidad de sitios web y aplicaciones móviles p�
 | <mark>Dependencia reconocida de **grado II o III**</mark> | <mark>Asimilación legal al **65 %** de discapacidad.</mark> |
 | <mark>Pensión de incapacidad permanente total, absoluta o gran incapacidad, o de clases pasivas por incapacidad permanente para el servicio</mark> | <mark>Asimilación a un mínimo del **33 %** en los ámbitos de empleo ordinario, participación pública e igualdad de oportunidades que delimita el art. 4.2.</mark> |
 
-<mark>La asimilación por dependencia se aplica en los ámbitos previstos por ley o por otra norma que la contemple expresamente. Queda excluido el ámbito **tributario** y se puede solicitar una valoración individual de la discapacidad (art. 4.2).</mark>
+La asimilación por dependencia se aplica en los <mark>ámbitos previstos por ley o por otra norma que la contemple expresamente</mark>. Queda <mark>excluido el ámbito **tributario**</mark> y se puede <mark>solicitar una valoración individual de la discapacidad</mark> (art. 4.2).
 
 La comunidad autónoma o, en su ámbito, el Instituto de Mayores y Servicios Sociales (IMSERSO) resuelve y notifica el **grado de discapacidad** en un máximo ordinario de **6 meses**. El reconocimiento tiene efectos desde la solicitud y validez en toda España (Real Decreto 888/2022).
 
@@ -211,9 +211,9 @@ El **art. 5** exige, con carácter general, nacionalidad española, situación d
 
 | Nivel de protección | Responsable |
 | --- | --- |
-| Mínimo | Lo garantiza y financia la **AGE**. |
-| Acordado | Cooperación entre la AGE y cada comunidad autónoma. |
-| Adicional | Lo establece y financia cada comunidad autónoma. |
+| <mark>Mínimo</mark> | <mark>Lo garantiza y financia la **AGE**.</mark> |
+| <mark>Acordado</mark> | <mark>Cooperación entre la AGE y cada comunidad autónoma.</mark> |
+| <mark>Adicional</mark> | <mark>Lo establece y financia cada comunidad autónoma.</mark> |
 
 El **Consejo Territorial de Servicios Sociales y del SAAD** acuerda criterios comunes sobre baremos y prestaciones. Las comunidades autónomas gestionan el sistema y reconocen el derecho (arts. 8–12).
 
@@ -221,7 +221,7 @@ El **Consejo Territorial de Servicios Sociales y del SAAD** acuerda criterios co
 
 | Grado | Frecuencia o intensidad del apoyo | Puntos |
 | --- | --- | ---: |
-| **I. Moderada** | Ayuda al menos **una vez al día** o apoyo intermitente o limitado. | 25–49 |
+| <mark>**I. Moderada**</mark> | <mark>Ayuda al menos **una vez al día** o apoyo intermitente o limitado.</mark> | <mark>25–49</mark> |
 | <mark>**II. Severa**</mark> | <mark>Ayuda **dos o tres veces al día**, sin cuidador permanente, o apoyo extenso.</mark> | <mark>50–74</mark> |
 | <mark>**III. Gran dependencia**</mark> | <mark>Ayuda **varias veces al día** y apoyo indispensable y continuo o generalizado por pérdida total de autonomía.</mark> | <mark>75–100</mark> |
 
@@ -233,16 +233,16 @@ El **Consejo Territorial de Servicios Sociales y del SAAD** acuerda criterios co
 
 | Prestación económica | Finalidad |
 | --- | --- |
-| Vinculada al servicio | Financiar un servicio al que no se puede acceder en la oferta pública o concertada (art. 17). |
-| Cuidados en el entorno familiar | Apoyar la atención elegida en el entorno familiar o relacional cuando existan condiciones adecuadas (art. 18). |
-| Asistencia personal | Contribuir a contratar apoyo para la autonomía, la vida independiente y la participación (art. 19). |
-| Cuidados y apoyos en viviendas | Contribuir a contratar apoyos en viviendas, de forma individual o conjunta (art. 19 bis). |
+| <mark>Vinculada al servicio</mark> | <mark>Financiar un servicio al que no se puede acceder en la oferta pública o concertada (art. 17).</mark> |
+| <mark>Cuidados en el entorno familiar</mark> | <mark>Apoyar la atención elegida en el entorno familiar o relacional cuando existan condiciones adecuadas (art. 18).</mark> |
+| <mark>Asistencia personal</mark> | <mark>Contribuir a contratar apoyo para la autonomía, la vida independiente y la participación (art. 19).</mark> |
+| <mark>Cuidados y apoyos en viviendas</mark> | <mark>Contribuir a contratar apoyos en viviendas, de forma individual o conjunta (art. 19 bis).</mark> |
 
 La **teleasistencia** es complementaria en todos los grados. Las comunidades autónomas deben adaptar la compatibilidad de las prestaciones de base domiciliaria antes del **1 de enero de 2030**.
 
 ### 7.4. Reconocimiento y Programa Individual de Atención
 
-<mark>La Administración reconoce la situación de dependencia con validez en toda España. La valoración, la prescripción y la gestión de prestaciones económicas corresponden directamente a las Administraciones, sin delegación, contratación ni concierto con entidades privadas (art. 28.6). El **Programa Individual de Atención** determina las modalidades y prestaciones tras consultar a la persona.</mark> Se revisa a solicitud, de oficio y por traslado en los términos del art. 29.
+La Administración reconoce la situación de dependencia con <mark>validez en toda España</mark>. La <mark>valoración, la prescripción y la gestión de prestaciones económicas corresponden directamente a las Administraciones</mark>, <mark>sin delegación, contratación ni concierto con entidades privadas</mark> (art. 28.6). El <mark>**Programa Individual de Atención** determina las modalidades y prestaciones</mark> tras consultar a la persona. Se revisa a solicitud, de oficio y por traslado en los términos del art. 29.
 
 El plazo máximo para resolver el **reconocimiento de la prestación de dependencia** es de **3 meses** desde la entrada de la solicitud, también si se tramitan por separado el reconocimiento del grado y el de la prestación. El derecho a la prestación se genera desde la resolución que la reconoce o, en su caso, al vencer ese plazo sin que se haya dictado y notificado resolución expresa de reconocimiento (DF 1.ª, apartados 2 y 3).
 

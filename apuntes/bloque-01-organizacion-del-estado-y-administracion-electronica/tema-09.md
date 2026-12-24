@@ -6,7 +6,7 @@
 
 ### 1.1. Marco normativo
 
-<mark>La Ley 40/2015 (LRJSP) regula sede y portal en los arts. 38–39. El **RD 203/2021** desarrolla los instrumentos de acceso y asistencia. El **RD 1125/2024** regula la organización e instrumentos de la Administración digital del Estado.</mark>
+La <mark>Ley 40/2015 (LRJSP) regula sede y portal</mark> en los <mark>arts. 38–39</mark>. El <mark>**RD 203/2021**</mark> desarrolla los <mark>instrumentos de acceso y asistencia</mark>. El <mark>**RD 1125/2024**</mark> regula la <mark>organización e instrumentos de la Administración digital del Estado</mark>.
 
 ### 1.2. Canales de asistencia (art. 4 RD 203/2021)
 
@@ -62,8 +62,8 @@ La sede mantiene actualizados los códigos identificativos de sus órganos, cent
 
 | Elemento estatal | Dirección |
 | --- | --- |
-| Portal del PAGe | [administracion.gob.es](https://administracion.gob.es/) |
-| Sede del PAGe | [sede.administracion.gob.es](https://sede.administracion.gob.es/) |
+| <mark>Portal del PAGe</mark> | <mark>[administracion.gob.es](https://administracion.gob.es/)</mark> |
+| <mark>Sede del PAGe</mark> | <mark>[sede.administracion.gob.es](https://sede.administracion.gob.es/)</mark> |
 | <mark>Área personalizada</mark> | <mark>[carpetaciudadana.gob.es](https://carpetaciudadana.gob.es/)</mark> |
 
 ### 2.5. Carpeta Ciudadana (art. 8 RD 203/2021)
@@ -88,11 +88,11 @@ El <u>sistema técnico de solo una vez</u> (STSUV u OOTS, <i>Once-Only Technical
 
 | Concepto | Función |
 | --- | --- |
-| Identificación | Determinar la identidad de una persona o entidad. |
-| Autenticación | Comprobar la identidad declarada o el origen de unos datos. |
-| Autorización | Determinar las operaciones y recursos permitidos al usuario autenticado. |
-| Firma electrónica | Acreditar la voluntad del firmante y vincularlo a los datos firmados. |
-| Sello electrónico | Acreditar el origen y la integridad de datos de una persona jurídica o entidad. |
+| <mark>Identificación</mark> | <mark>Determinar la identidad de una persona o entidad.</mark> |
+| <mark>Autenticación</mark> | <mark>Comprobar la identidad declarada o el origen de unos datos.</mark> |
+| <mark>Autorización</mark> | <mark>Determinar las operaciones y recursos permitidos al usuario autenticado.</mark> |
+| <mark>Firma electrónica</mark> | <mark>Acreditar la voluntad del firmante y vincularlo a los datos firmados.</mark> |
+| <mark>Sello electrónico</mark> | <mark>Acreditar el origen y la integridad de datos de una persona jurídica o entidad.</mark> |
 
 <mark>El art. 9.2 LPAC admite sistemas basados en certificados cualificados de firma o sello.</mark> También permite otros sistemas, como los de clave concertada, con registro previo de usuario y comunicación a la Administración estatal en los términos del precepto. El art. 11 LPAC regula cuándo basta con identificarse y cuándo se requiere firmar. El régimen de la firma se desarrolla en el [tema 6](tema-06.md).
 
@@ -100,9 +100,9 @@ El <u>sistema técnico de solo una vez</u> (STSUV u OOTS, <i>Once-Only Technical
 
 | Factor | Ejemplo |
 | --- | --- |
-| Conocimiento: algo que se sabe | Contraseña o PIN. |
-| Posesión: algo que se tiene | Tarjeta criptográfica, dispositivo móvil o token. |
-| Inherencia: algo que se es | Huella dactilar u otro rasgo biométrico. |
+| <mark>Conocimiento: algo que se sabe</mark> | <mark>Contraseña o PIN.</mark> |
+| <mark>Posesión: algo que se tiene</mark> | <mark>Tarjeta criptográfica, dispositivo móvil o token.</mark> |
+| <mark>Inherencia: algo que se es</mark> | <mark>Huella dactilar u otro rasgo biométrico.</mark> |
 
 <mark>La <u>autenticación multifactor</u> combina factores de naturaleza distinta. Una contraseña y una tarjeta criptográfica cuya posesión se acredita combinan conocimiento y posesión. Una contraseña y un PIN memorizado son dos credenciales del mismo tipo.</mark>
 
@@ -114,10 +114,10 @@ En Cl@ve, el nivel de registro depende de cómo se acreditó inicialmente la ide
 
 | Modalidad | Funcionamiento |
 | --- | --- |
-| Cl@ve Móvil | Confirmación de una solicitud de autenticación en la aplicación Cl@ve mediante QR o petición al teléfono; puede ofrecer PIN por SMS como alternativa. |
-| Cl@ve Permanente | Usuario y contraseña de duración limitada, destinada a accesos habituales. En modalidad reforzada añade un código de un solo uso (OTP). |
-| Certificado electrónico y DNIe | Identificación mediante los certificados y claves del titular. |
-| Nodo eIDAS | Reconocimiento de sistemas de identificación electrónica notificados por otros Estados miembros. |
+| <mark>Cl@ve Móvil</mark> | <mark>Confirmación de una solicitud de autenticación en la aplicación Cl@ve mediante QR o petición al teléfono; puede ofrecer PIN por SMS como alternativa.</mark> |
+| <mark>Cl@ve Permanente</mark> | <mark>Usuario y contraseña de duración limitada, destinada a accesos habituales. En modalidad reforzada añade un código de un solo uso (OTP).</mark> |
+| <mark>Certificado electrónico y DNIe</mark> | <mark>Identificación mediante los certificados y claves del titular.</mark> |
+| <mark>Nodo eIDAS</mark> | <mark>Reconocimiento de sistemas de identificación electrónica notificados por otros Estados miembros.</mark> |
 
 Autentica es el servicio de autenticación e inicio de sesión único (SSO) para aplicaciones internas de las Administraciones; Cl@ve se dirige principalmente a la ciudadanía.
 
@@ -129,8 +129,8 @@ Las Administraciones españolas pueden integrar el nodo eIDAS a través de Cl@ve
 
 | Nivel de registro | Procedimientos de alta |
 | --- | --- |
-| Básico | Carta de invitación o videoidentificación automática, sin revisión posterior favorable. |
-| Avanzado | Alta presencial en oficina, alta por Internet con certificado electrónico o DNIe, o revisión manual favorable de la videoidentificación automática. |
+| <mark>Básico</mark> | <mark>Carta de invitación o videoidentificación automática, sin revisión posterior favorable.</mark> |
+| <mark>Avanzado</mark> | <mark>Alta presencial en oficina, alta por Internet con certificado electrónico o DNIe, o revisión manual favorable de la videoidentificación automática.</mark> |
 
 <mark>El registro básico no permite acceder a **Cl@ve Firma** ni a los servicios que exigen registro avanzado.</mark>
 
@@ -140,11 +140,11 @@ Las Administraciones españolas pueden integrar el nodo eIDAS a través de Cl@ve
 
 | Instrumento | Aplicación |
 | --- | --- |
-| Certificado de autenticación de sitio web | Identificación de la sede electrónica y conexión segura. |
-| Sello electrónico | Identificación de Administraciones y autenticación del origen e integridad de documentos. |
-| CSV | Verificación de documentos en la sede; puede utilizarse como sistema de firma en actuaciones automatizadas. |
-| Certificado de empleado público | Identificación y firma del empleado en el ejercicio de sus funciones. |
-| Entornos cerrados de comunicación | Intercambio entre participantes previamente identificados conforme a reglas establecidas. |
+| <mark>Certificado de autenticación de sitio web</mark> | <mark>Identificación de la sede electrónica y conexión segura.</mark> |
+| <mark>Sello electrónico</mark> | <mark>Identificación de Administraciones y autenticación del origen e integridad de documentos.</mark> |
+| <mark>CSV</mark> | <mark>Verificación de documentos en la sede; puede utilizarse como sistema de firma en actuaciones automatizadas.</mark> |
+| <mark>Certificado de empleado público</mark> | <mark>Identificación y firma del empleado en el ejercicio de sus funciones.</mark> |
+| <mark>Entornos cerrados de comunicación</mark> | <mark>Intercambio entre participantes previamente identificados conforme a reglas establecidas.</mark> |
 
 <mark>El CSV debe ser único por documento y permitir comprobar su origen e integridad en sede.</mark> En el ámbito estatal, el plazo de verificación del CSV en actuaciones automatizadas es de al menos **5 años**, salvo que la normativa especial fije uno superior. Después se solicita la verificación al órgano emisor (art. 21 RD 203/2021). Un sello electrónico añadido puede facilitar la verificación fuera de la sede. Cuando la ley lo justifica, el certificado de empleado público puede incorporar un número de identificación profesional y los órganos legitimados conservan la capacidad de identificar al firmante.
 
@@ -158,8 +158,8 @@ Las Administraciones españolas pueden integrar el nodo eIDAS a través de Cl@ve
 | <mark>Portafirmas</mark> | <mark>Gestión de circuitos de firma, solicitudes, revisión y firma de documentos por los destinatarios autorizados.</mark> |
 | <mark>FIRe</mark> | <mark>Componente de integración en aplicaciones de firma local y en la nube, incluida Cl@ve Firma.</mark> |
 | <mark>TS@</mark> | <mark>Plataforma de sellado de tiempo que permite acreditar la existencia de datos en un instante determinado.</mark> |
-| <mark>Integr@</mark> | <mark>Componentes y bibliotecas para integrar servicios de validación y firma en aplicaciones.</mark> |
-| <mark>eVisor</mark> | <mark>Generación de representaciones PDF, copias auténticas e informes de firma según su configuración.</mark> |
+| Integr@ | Componentes y bibliotecas para integrar servicios de validación y firma en aplicaciones. |
+| eVisor | Generación de representaciones PDF, copias auténticas e informes de firma según su configuración. |
 
 ## 4. Infraestructuras y servicios comunes de administración electrónica
 
@@ -167,15 +167,15 @@ Las Administraciones españolas pueden integrar el nodo eIDAS a través de Cl@ve
 
 | Órgano | Función |
 | --- | --- |
-| Gobierno | Aprueba la Estrategia TIC. |
-| Comisión de Estrategia TIC (CETIC) | Coordinación estratégica de las TIC en la Administración del Estado y declaración de servicios transversales. |
+| <mark>Gobierno</mark> | <mark>Aprueba la Estrategia TIC.</mark> |
+| <mark>Comisión de Estrategia TIC (CETIC)</mark> | <mark>Coordinación estratégica de las TIC en la Administración del Estado y declaración de servicios transversales.</mark> |
 | <mark>Agencia Estatal de Administración Digital (AEAD)</mark> | <mark>Servicios comunes y apoyo a la transformación digital. Estatuto aprobado por el **RD 1118/2024**.</mark> |
-| Comisiones Ministeriales de Administración Digital | Coordinación digital dentro de cada departamento. |
-| Comisión Sectorial de Administración Electrónica | Cooperación de la AGE, comunidades autónomas y entidades locales (DA 9.ª LRJSP). |
+| <mark>Comisiones Ministeriales de Administración Digital</mark> | <mark>Coordinación digital dentro de cada departamento.</mark> |
+| <mark>Comisión Sectorial de Administración Electrónica</mark> | <mark>Cooperación de la AGE, comunidades autónomas y entidades locales (DA 9.ª LRJSP).</mark> |
 
 ### 4.2. Medios y servicios comunes y transversales (art. 9 RD 1125/2024)
 
-<mark>La AEAD elabora el <u>Catálogo de Medios y Servicios Comunes</u>. Su Consejo Rector propone a la CETIC qué medios y servicios comunes deben declararse **transversales**. Su uso es obligatorio y sustitutivo de los medios particulares dentro del ámbito de la declaración.</mark> Los servicios antes declarados compartidos pasan a denominarse transversales (art. 9 y DA 1.ª RD 1125/2024).
+La <mark>AEAD elabora el <u>Catálogo de Medios y Servicios Comunes</u></mark>. Su <mark>Consejo Rector propone a la CETIC</mark> qué medios y servicios comunes deben <mark>declararse **transversales**</mark>. Su <mark>uso es obligatorio y sustitutivo de los medios particulares</mark> dentro del ámbito de la declaración. Los servicios antes declarados compartidos pasan a denominarse transversales (art. 9 y DA 1.ª RD 1125/2024).
 
 ### 4.3. Red SARA y conectividad europea
 
@@ -194,8 +194,8 @@ Sobre SARA operan, entre otros, el Sistema de Interconexión de Registros (SIR) 
 | Servicio | Información |
 | --- | --- |
 | <mark>DIR3 (Directorio Común de Unidades Orgánicas y Oficinas)</mark> | <mark>Identificación y codificación unívoca de unidades orgánicas, organismos y oficinas.</mark> |
-| SIA (Sistema de Información Administrativa) | Inventario y descripción de procedimientos y servicios, sus destinatarios y organismos responsables. |
-| CISE (Centro de Interoperabilidad Semántica) | Modelos de datos y definiciones comunes para el intercambio de información. |
+| <mark>SIA (Sistema de Información Administrativa)</mark> | <mark>Inventario y descripción de procedimientos y servicios, sus destinatarios y organismos responsables.</mark> |
+| <mark>CISE (Centro de Interoperabilidad Semántica)</mark> | <mark>Modelos de datos y definiciones comunes para el intercambio de información.</mark> |
 
 <mark>Los códigos DIR3 y SIA se utilizan en los intercambios y las estructuras documentales del ENI.</mark>
 
@@ -226,21 +226,21 @@ Sobre SARA operan, entre otros, el Sistema de Interconexión de Registros (SIR) 
 
 | Servicio | Función |
 | --- | --- |
-| Apodera | Gestión y consulta de poderes inscritos en el REA. |
-| Habilit@ | Gestión y consulta de habilitaciones del RFH. |
+| <mark>Apodera</mark> | <mark>Gestión y consulta de poderes inscritos en el REA.</mark> |
+| <mark>Habilit@</mark> | <mark>Gestión y consulta de habilitaciones del RFH.</mark> |
 | <mark>Representa</mark> | <mark>Verificación de la habilitación de profesionales integrados en colectivos que pueden tramitar en nombre de personas físicas o jurídicas.</mark> |
 
 ## 6. Intermediación de datos y servicios de información
 
 ### 6.1. Plataforma de Intermediación de Datos (PID)
 
-<mark>La <u>Plataforma de Intermediación de Datos</u> (PID) permite consultar o verificar información disponible en otras Administraciones conforme al art. 28 LPAC y al art. 155 LRJSP. La consulta requiere finalidad y habilitación jurídica y queda sometida a control de acceso y trazabilidad.</mark>
+La <mark><u>Plataforma de Intermediación de Datos</u> (PID)</mark> permite <mark>consultar o verificar información disponible en otras Administraciones</mark> conforme al <mark>art. 28 LPAC y al art. 155 LRJSP</mark>. La consulta requiere <mark>finalidad y habilitación jurídica</mark> y queda sometida a control de acceso y trazabilidad.
 
 | Participante | Función |
 | --- | --- |
-| Cedente | Es titular de los datos y autoriza su consulta. |
-| Cesionario | Necesita y utiliza los datos en el ejercicio de su competencia. |
-| Emisor y requirente | Ejecutan técnicamente la puesta a disposición y la consulta, respectivamente. |
+| <mark>Cedente</mark> | <mark>Es titular de los datos y autoriza su consulta.</mark> |
+| <mark>Cesionario</mark> | <mark>Necesita y utiliza los datos en el ejercicio de su competencia.</mark> |
+| <mark>Emisor y requirente</mark> | <mark>Ejecutan técnicamente la puesta a disposición y la consulta, respectivamente.</mark> |
 
 La Dirección General de la Policía proporciona datos de identidad asociados al DNI. El SEPE proporciona información sobre desempleo. La relación entre dato solicitado y fuente se rige por el servicio habilitado.
 
@@ -250,17 +250,17 @@ La Dirección General de la Policía proporciona datos de identidad asociados al
 
 | Modalidad | Función |
 | --- | --- |
-| Verificación | Comprueba si un dato declarado coincide con el de la fuente. |
-| Consulta | Recupera datos o información disponible en la fuente autorizada. |
+| <mark>Verificación</mark> | <mark>Comprueba si un dato declarado coincide con el de la fuente.</mark> |
+| <mark>Consulta</mark> | <mark>Recupera datos o información disponible en la fuente autorizada.</mark> |
 
 ## 7. Notificaciones y comunicaciones electrónicas
 
 | Componente | Función |
 | --- | --- |
-| Organismo emisor | Dicta el acto y mantiene la responsabilidad de notificarlo. |
-| Notific@ | Gestiona y distribuye notificaciones y devuelve estados y evidencias al emisor. |
+| <mark>Organismo emisor</mark> | <mark>Dicta el acto y mantiene la responsabilidad de notificarlo.</mark> |
+| <mark>Notific@</mark> | <mark>Gestiona y distribuye notificaciones y devuelve estados y evidencias al emisor.</mark> |
 | <mark>DEHú</mark> | <mark>Acceso común de destinatarios y representantes a notificaciones y comunicaciones.</mark> |
-| SIM | Integración de avisos por SMS y correo electrónico. |
+| <mark>SIM</mark> | <mark>Integración de avisos por SMS y correo electrónico.</mark> |
 
 <mark>La comparecencia se produce al acceder al contenido en la sede o en DEHú. El [tema 8](tema-08.md#3-notificaciones-electrónicas) recoge los plazos, efectos y condiciones.</mark>
 
@@ -282,11 +282,11 @@ La Dirección General de la Policía proporciona datos de identidad asociados al
 | --- | --- |
 | <mark>FACe (Punto General de Entrada de Facturas Electrónicas)</mark> | <mark>Recepción y distribución de facturas electrónicas de proveedores a Administraciones adheridas.</mark> |
 | Cita previa | Reserva de atención en oficinas o servicios públicos que ofrecen esta funcionalidad. |
-| ACCEDA / Acceda2 | Solución común de sede electrónica, formularios y tramitación de expedientes, integrable con registro, firma y notificaciones. |
-| Pasarela de pagos (PAGOS) | Integración del pago telemático de tasas en los procedimientos. |
-| IPS (Inscripción en Pruebas Selectivas) | Presentación de solicitudes de participación en procesos selectivos y pago de tasas cuando corresponda. |
+| <mark>ACCEDA / Acceda2</mark> | <mark>Solución común de sede electrónica, formularios y tramitación de expedientes, integrable con registro, firma y notificaciones.</mark> |
+| <mark>Pasarela de pagos (PAGOS)</mark> | <mark>Integración del pago telemático de tasas en los procedimientos.</mark> |
+| <mark>IPS (Inscripción en Pruebas Selectivas)</mark> | <mark>Presentación de solicitudes de participación en procesos selectivos y pago de tasas cuando corresponda.</mark> |
 | SCCD (Servicio de Comunicación de Cambio de Domicilio) | Comunicación de cambios de domicilio a los organismos participantes. |
-| PLACSP (Plataforma de Contratación del Sector Público) | Publicidad y gestión de información y trámites de contratación pública, según las funcionalidades disponibles. |
+| <mark>PLACSP (Plataforma de Contratación del Sector Público)</mark> | <mark>Publicidad y gestión de información y trámites de contratación pública, según las funcionalidades disponibles.</mark> |
 
 <mark>FACe utiliza, entre otros datos, los códigos DIR3 de oficina contable, órgano gestor y unidad tramitadora para el encaminamiento de facturas. Se distingue del registro electrónico general, que recibe escritos y solicitudes administrativas.</mark>
 
@@ -303,10 +303,10 @@ El portal [datos.gob.es](https://datos.gob.es/) facilita localizar datos abierto
 | Servicio | Función |
 | --- | --- |
 | <mark>PAe (Portal de Administración Electrónica)</mark> | <mark>Información técnica y normativa sobre administración digital y acceso al catálogo de soluciones.</mark> |
-| OBSAE (Observatorio de Administración Electrónica) | Indicadores y análisis sobre administración electrónica. |
+| <mark>OBSAE (Observatorio de Administración Electrónica)</mark> | <mark>Indicadores y análisis sobre administración electrónica.</mark> |
 | PLATA | Traducción automática de contenidos de portales. |
 | EGEO | Representación de información geográfica y mapas en portales. |
-| FORMA | Creación de formularios y encuestas para publicación web. |
+| <mark>FORMA</mark> | <mark>Creación de formularios y encuestas para publicación web.</mark> |
 | RUN | Generación de direcciones URL abreviadas. |
 
 ### 9.3. Comunicación y colaboración interna
@@ -316,18 +316,18 @@ El portal [datos.gob.es](https://datos.gob.es/) facilita localizar datos abierto
 | Correo.gob.es | Correo y agenda electrónica corporativos. |
 | Corinto | Intercambio seguro de correspondencia entre organismos. |
 | Reúnete | Reuniones virtuales y colaboración. |
-| <mark>CIRCABC</mark> | <mark>Plataforma de código abierto de la Comisión Europea para compartir documentos, información y recursos en espacios de trabajo colaborativos.</mark> |
+| CIRCABC | Plataforma de código abierto de la Comisión Europea para compartir documentos, información y recursos en espacios de trabajo colaborativos. |
 | Almacén | Intercambio de ficheros de gran tamaño. |
 
 ### 9.4. Recursos humanos y nóminas
 
 | Servicio | Función |
 | --- | --- |
-| NEDAES (Nómina Estándar Descentralizada de la Administración del Estado) | Cálculo y gestión de nóminas. |
-| SIGP (Sistema Integrado de Gestión de Personal) | Tramitación de procedimientos de recursos humanos. |
-| Funciona | Portal del empleado público: acceso a información y servicios internos. |
-| <mark>Servinómina</mark> | <mark>Consulta electrónica de nóminas generadas por NEDAES a través de Funciona.</mark> |
-| RCP (Registro Central de Personal) | Inscripción y anotación de actos relativos a la vida administrativa del personal. |
+| <mark>NEDAES (Nómina Estándar Descentralizada de la Administración del Estado)</mark> | <mark>Cálculo y gestión de nóminas.</mark> |
+| <mark>SIGP (Sistema Integrado de Gestión de Personal)</mark> | <mark>Tramitación de procedimientos de recursos humanos.</mark> |
+| <mark>Funciona</mark> | <mark>Portal del empleado público: acceso a información y servicios internos.</mark> |
+| Servinómina | Consulta electrónica de nóminas generadas por NEDAES a través de Funciona. |
+| <mark>RCP (Registro Central de Personal)</mark> | <mark>Inscripción y anotación de actos relativos a la vida administrativa del personal.</mark> |
 | TRAMA | Gestión de presencia, permisos e incidencias horarias. |
 
 ## Fuentes normativas y oficiales

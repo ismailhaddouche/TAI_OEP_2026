@@ -58,7 +58,7 @@ flowchart TD
 | Tránsito IP | Servicio que proporciona acceso a otras redes. |
 | Peering | Intercambio de tráfico entre redes según acuerdos. |
 | IXP (Internet Exchange Point) | Infraestructura compartida para interconectar redes. |
-| <mark>Última milla</mark> | <mark>Tramo de acceso al usuario.</mark> |
+| Última milla | Tramo de acceso al usuario. |
 | CDN (Content Delivery Network) | Distribución de contenidos mediante nodos próximos a los usuarios. |
 
 Tier 1, 2 y 3: clasificación comercial, no jerarquía normativa.
@@ -75,15 +75,15 @@ Peering: privado o mediante IXP, remunerado o sin compensación directa. IXP: ES
 
 | Entidad | Función |
 | --- | --- |
-| <mark>IETF (Internet Engineering Task Force)</mark> | <mark>Desarrollo de estándares de Internet mediante RFC.</mark> |
-| <mark>IAB (Internet Architecture Board)</mark> | <mark>Supervisión arquitectónica y coordinación técnica.</mark> |
-| <mark>IRTF (Internet Research Task Force)</mark> | <mark>Investigación a largo plazo.</mark> |
+| IETF (Internet Engineering Task Force) | Desarrollo de estándares de Internet mediante RFC. |
+| IAB (Internet Architecture Board) | Supervisión arquitectónica y coordinación técnica. |
+| IRTF (Internet Research Task Force) | Investigación a largo plazo. |
 | ISOC (Internet Society) | Promoción de una Internet abierta y accesible. |
 | ICANN | Coordinación de identificadores únicos y sistema de nombres de dominio. |
 | UIT (ITU, International Telecommunication Union) | Organismo especializado de Naciones Unidas en telecomunicaciones; desarrolla recomendaciones técnicas y coordina aspectos internacionales del espectro y las radiocomunicaciones. |
 | IANA | Funciones de coordinación de parámetros de protocolos, recursos numéricos y zona raíz DNS. |
 | RIR | Distribución regional de direcciones IP y números de sistemas autónomos. |
-| <mark>W3C (World Wide Web Consortium)</mark> | <mark>Estándares y recomendaciones de tecnologías web.</mark> |
+| W3C (World Wide Web Consortium) | Estándares y recomendaciones de tecnologías web. |
 | WHATWG | Desarrollo de estándares vivos como HTML y Fetch. |
 
 <mark>RFC: estándares, documentos informativos, experimentales o históricos. Las funciones IANA las opera Public Technical Identifiers (PTI), afiliada a ICANN.</mark>
@@ -97,10 +97,10 @@ Peering: privado o mediante IXP, remunerado o sin compensación directa. IXP: ES
 | 1969 | Primeros nodos de ARPANET. |
 | 1971 | Desarrollo del correo electrónico en ARPANET. |
 | 1974 | Cerf y Kahn publican su propuesta de interconexión de redes. |
-| <mark>1983</mark> | <mark>Transición de ARPANET a TCP/IP.</mark> |
+| 1983 | Transición de ARPANET a TCP/IP. |
 | 1983–1984 | Primeras especificaciones y despliegue de DNS. |
 | 1986 | Desarrollo de NSFNET como infraestructura académica. |
-| <mark>1989</mark> | <mark>Tim Berners-Lee propone la Web en el CERN.</mark> |
+| 1989 | Tim Berners-Lee propone la Web en el CERN. |
 | 1990 | Primer servidor y navegador web; retirada de ARPANET. |
 | 1991 | Difusión pública inicial de la Web. |
 | 1993 | CERN libera el software de la Web; aparece Mosaic. |
@@ -109,9 +109,9 @@ Peering: privado o mediante IXP, remunerado o sin compensación directa. IXP: ES
 | 1998 | Constitución de ICANN. |
 | 2012 | World IPv6 Launch. |
 | 2015 | Normalización inicial de HTTP/2. |
-| <mark>2018</mark> | <mark>Publicación de TLS 1.3 (RFC 8446).</mark> |
+| 2018 | Publicación de TLS 1.3 (RFC 8446). |
 | 2022 | Publicación de HTTP/3 como RFC 9114. |
-| <mark>2026</mark> | <mark>Publicación de RFC 9846 en julio: revisión de TLS 1.3 que sustituye a RFC 8446.</mark> |
+| 2026 | Publicación de RFC 9846 en julio: revisión de TLS 1.3 que sustituye a RFC 8446. |
 
 ### 2.2. Características de Internet contemporánea
 
@@ -131,12 +131,12 @@ Ejemplo: `https://www.example.org:8443/catalogo?id=25#detalle`.
 
 | Componente | Valor |
 | --- | --- |
-| Esquema | https |
-| Host | www.example.org |
-| Puerto explícito | 8443 |
-| Ruta | /catalogo |
-| Consulta | id=25 |
-| Fragmento | detalle |
+| <mark>Esquema</mark> | <mark>https</mark> |
+| <mark>Host</mark> | <mark>www.example.org</mark> |
+| <mark>Puerto explícito</mark> | <mark>8443</mark> |
+| <mark>Ruta</mark> | <mark>/catalogo</mark> |
+| <mark>Consulta</mark> | <mark>id=25</mark> |
+| <mark>Fragmento</mark> | <mark>detalle</mark> |
 
 Fragmento (#): cliente, no se envía en el destino HTTP. Puerto predeterminado según esquema; codificación porcentual: % y dos hexadecimales. IDNA: nombres de dominio internacionalizados.
 
@@ -150,16 +150,16 @@ Cuando no existe una respuesta en caché, el cliente consulta a su resolvedor re
 
 | Registro | Función |
 | --- | --- |
-| A / AAAA | Dirección IPv4 / IPv6. |
-| CNAME | Alias de nombre. |
-| MX | Servidor de correo. |
-| NS | Servidor de nombres. |
-| SOA | Información de autoridad de zona. |
-| PTR | Resolución inversa: dirección IP a nombre. |
-| TXT | Datos textuales. |
-| HTTPS / SVCB | Parámetros de acceso a servicios compatibles. |
+| <mark>A / AAAA</mark> | <mark>Dirección IPv4 / IPv6.</mark> |
+| <mark>CNAME</mark> | <mark>Alias de nombre.</mark> |
+| <mark>MX</mark> | <mark>Servidor de correo.</mark> |
+| <mark>NS</mark> | <mark>Servidor de nombres.</mark> |
+| <mark>SOA</mark> | <mark>Información de autoridad de zona.</mark> |
+| <mark>PTR</mark> | <mark>Resolución inversa: dirección IP a nombre.</mark> |
+| <mark>TXT</mark> | <mark>Datos textuales.</mark> |
+| <mark>HTTPS / SVCB</mark> | <mark>Parámetros de acceso a servicios compatibles.</mark> |
 
-<mark>La resolución inversa consulta un PTR bajo `in-addr.arpa` en IPv4 (octetos en orden inverso) o bajo `ip6.arpa` en IPv6 (dígitos hexadecimales en orden inverso). Por ejemplo, para 192.0.2.18 se consulta `18.2.0.192.in-addr.arpa.`.</mark>
+La <mark>resolución inversa consulta un PTR</mark> bajo <mark>`in-addr.arpa` en IPv4 (octetos en orden inverso)</mark> o bajo <mark>`ip6.arpa` en IPv6 (dígitos hexadecimales en orden inverso)</mark>. Por ejemplo, para 192.0.2.18 se consulta `18.2.0.192.in-addr.arpa.`.
 
 TLD genéricos (.org) y territoriales (.es); registrador tramita registros, registro gestiona TLD. DNSSEC autentica datos; DoT/DoH cifran transporte.
 
@@ -169,16 +169,16 @@ TLD genéricos (.org) y territoriales (.es); registrador tramita registros, regi
 
 | Servicio | Protocolos o tecnologías |
 | --- | --- |
-| Web | HTTP, HTTPS, HTML, CSS, JavaScript. |
-| Correo electrónico | SMTP, IMAP, POP3, MIME. |
-| Transferencia de archivos | FTP, FTPS, SFTP, HTTPS. |
-| Acceso remoto | SSH, RDP, VPN. |
-| Resolución de nombres | DNS. |
-| Mensajería y presencia | XMPP, servicios sobre HTTPS y WebSocket. |
-| Telefonía y videoconferencia | SIP, RTP, SRTP, WebRTC. |
-| Sincronización temporal | NTP. |
+| <mark>Web</mark> | <mark>HTTP, HTTPS, HTML, CSS, JavaScript.</mark> |
+| <mark>Correo electrónico</mark> | <mark>SMTP, IMAP, POP3, MIME.</mark> |
+| <mark>Transferencia de archivos</mark> | <mark>FTP, FTPS, SFTP, HTTPS.</mark> |
+| <mark>Acceso remoto</mark> | <mark>SSH, RDP, VPN.</mark> |
+| <mark>Resolución de nombres</mark> | <mark>DNS.</mark> |
+| <mark>Mensajería y presencia</mark> | <mark>XMPP, servicios sobre HTTPS y WebSocket.</mark> |
+| <mark>Telefonía y videoconferencia</mark> | <mark>SIP, RTP, SRTP, WebRTC.</mark> |
+| <mark>Sincronización temporal</mark> | <mark>NTP.</mark> |
 | <mark>Distribución multimedia</mark> | <mark>HTTP, HLS, MPEG-DASH.</mark> |
-| Intercambio entre pares | P2P, por ejemplo BitTorrent. |
+| <mark>Intercambio entre pares</mark> | <mark>P2P, por ejemplo BitTorrent.</mark> |
 
 ### 4.2. Arquitectura de la Web
 
@@ -226,15 +226,15 @@ HTTP/2 y HTTP/3: tramas y campos estructurados. Pseudocampos: `:method`, `:schem
 
 | Método | Función | Seguro | Idempotente |
 | --- | --- | --- | --- |
-| GET | Obtener representación. | Sí | Sí |
+| <mark>GET</mark> | <mark>Obtener representación.</mark> | <mark>Sí</mark> | <mark>Sí</mark> |
 | <mark>HEAD</mark> | <mark>Obtener metadatos sin contenido de respuesta.</mark> | <mark>Sí</mark> | <mark>Sí</mark> |
-| POST | Procesar contenido según semántica del recurso. | No | No por definición |
-| PUT | Crear o reemplazar estado del recurso identificado. | No | Sí |
+| <mark>POST</mark> | <mark>Procesar contenido según semántica del recurso.</mark> | <mark>No</mark> | <mark>No por definición</mark> |
+| <mark>PUT</mark> | <mark>Crear o reemplazar estado del recurso identificado.</mark> | <mark>No</mark> | <mark>Sí</mark> |
 | <mark>PATCH</mark> | <mark>Aplicar modificaciones parciales.</mark> | <mark>No</mark> | <mark>No por definición</mark> |
-| DELETE | Solicitar eliminación de la asociación del recurso. | No | Sí |
+| <mark>DELETE</mark> | <mark>Solicitar eliminación de la asociación del recurso.</mark> | <mark>No</mark> | <mark>Sí</mark> |
 | <mark>OPTIONS</mark> | <mark>Consultar opciones de comunicación.</mark> | <mark>Sí</mark> | <mark>Sí</mark> |
-| TRACE | Diagnóstico mediante retorno del mensaje recibido. | Sí | Sí |
-| CONNECT | Establecer un túnel. | No | No |
+| <mark>TRACE</mark> | <mark>Diagnóstico mediante retorno del mensaje recibido.</mark> | <mark>Sí</mark> | <mark>Sí</mark> |
+| <mark>CONNECT</mark> | <mark>Establecer un túnel.</mark> | <mark>No</mark> | <mark>No</mark> |
 
 <mark>Seguro: no solicita modificación del estado. Idempotente: repetir petición tiene el mismo efecto pretendido, no necesariamente idéntica respuesta.</mark>
 
@@ -244,10 +244,10 @@ WebDAV (RFC 4918) amplía HTTP para gestionar recursos remotos, propiedades y co
 
 | Método | Función |
 | --- | --- |
-| PROPFIND / PROPPATCH | Consultar o modificar propiedades. |
-| MKCOL | Crear una colección. |
-| COPY / MOVE | Copiar o mover recursos. |
-| LOCK / UNLOCK | Gestionar bloqueos. |
+| <mark>PROPFIND / PROPPATCH</mark> | <mark>Consultar o modificar propiedades.</mark> |
+| <mark>MKCOL</mark> | <mark>Crear una colección.</mark> |
+| <mark>COPY / MOVE</mark> | <mark>Copiar o mover recursos.</mark> |
+| <mark>LOCK / UNLOCK</mark> | <mark>Gestionar bloqueos.</mark> |
 
 207 Multi-Status: resultados de varios recursos u operaciones.
 
@@ -255,45 +255,45 @@ WebDAV (RFC 4918) amplía HTTP para gestionar recursos remotos, propiedades y co
 
 | Familia | Significado |
 | --- | --- |
-| 1xx | Información provisional. |
-| 2xx | Éxito. |
-| 3xx | Redirección u otras acciones relacionadas. |
-| 4xx | Error atribuible a la petición o condiciones del cliente. |
-| 5xx | Error del servidor o intermediario. |
+| <mark>1xx</mark> | <mark>Información provisional.</mark> |
+| <mark>2xx</mark> | <mark>Éxito.</mark> |
+| <mark>3xx</mark> | <mark>Redirección u otras acciones relacionadas.</mark> |
+| <mark>4xx</mark> | <mark>Error atribuible a la petición o condiciones del cliente.</mark> |
+| <mark>5xx</mark> | <mark>Error del servidor o intermediario.</mark> |
 
 | Código | Significado |
 | --- | --- |
-| 100 Continue | Continuar con el envío del contenido. |
+| <mark>100 Continue</mark> | <mark>Continuar con el envío del contenido.</mark> |
 | <mark>101 Switching Protocols</mark> | <mark>Cambio de protocolo en HTTP/1.1.</mark> |
-| 200 OK | Petición satisfactoria. |
-| 201 Created | Recurso creado. |
-| 202 Accepted | Petición aceptada para su procesamiento, aún pendiente de completar. |
+| <mark>200 OK</mark> | <mark>Petición satisfactoria.</mark> |
+| <mark>201 Created</mark> | <mark>Recurso creado.</mark> |
+| <mark>202 Accepted</mark> | <mark>Petición aceptada para su procesamiento, aún pendiente de completar.</mark> |
 | <mark>204 No Content</mark> | <mark>Éxito sin contenido.</mark> |
-| 206 Partial Content | Representación parcial. |
-| 207 Multi-Status | Resultados de varios recursos (WebDAV). |
-| 301 / 308 | Permanente; 308 conserva método. |
-| 302 / 307 | Temporal; 307 conserva método. |
-| 303 See Other | Consultar otro recurso, normalmente mediante GET. |
-| 304 Not Modified | Reutilizar representación validada en caché. |
-| 400 Bad Request | Petición incorrecta. |
-| 401 Unauthorized | Faltan credenciales válidas; requiere desafío de autenticación. |
-| 403 Forbidden | Servidor rechaza la petición. |
-| 404 Not Found | Recurso no encontrado o no revelado. |
+| <mark>206 Partial Content</mark> | <mark>Representación parcial.</mark> |
+| <mark>207 Multi-Status</mark> | <mark>Resultados de varios recursos (WebDAV).</mark> |
+| <mark>301 / 308</mark> | <mark>Permanente; 308 conserva método.</mark> |
+| <mark>302 / 307</mark> | <mark>Temporal; 307 conserva método.</mark> |
+| <mark>303 See Other</mark> | <mark>Consultar otro recurso, normalmente mediante GET.</mark> |
+| <mark>304 Not Modified</mark> | <mark>Reutilizar representación validada en caché.</mark> |
+| <mark>400 Bad Request</mark> | <mark>Petición incorrecta.</mark> |
+| <mark>401 Unauthorized</mark> | <mark>Faltan credenciales válidas; requiere desafío de autenticación.</mark> |
+| <mark>403 Forbidden</mark> | <mark>Servidor rechaza la petición.</mark> |
+| <mark>404 Not Found</mark> | <mark>Recurso no encontrado o no revelado.</mark> |
 | <mark>405 Method Not Allowed</mark> | <mark>Método no permitido para el recurso; requiere el campo Allow.</mark> |
-| 406 Not Acceptable | No existe una representación aceptable según negociación. |
-| 408 Request Timeout | Solicitud incompleta dentro del tiempo de espera del servidor. |
-| 409 Conflict | Conflicto con el estado actual. |
-| 412 Precondition Failed | Precondición incumplida. |
-| 413 Content Too Large | Contenido superior al límite admitido. |
-| 415 Unsupported Media Type | Formato no admitido. |
-| 416 Range Not Satisfiable | Rango solicitado no satisfacible. |
-| 422 Unprocessable Content | Contenido comprendido pero no procesable. |
+| <mark>406 Not Acceptable</mark> | <mark>No existe una representación aceptable según negociación.</mark> |
+| <mark>408 Request Timeout</mark> | <mark>Solicitud incompleta dentro del tiempo de espera del servidor.</mark> |
+| <mark>409 Conflict</mark> | <mark>Conflicto con el estado actual.</mark> |
+| <mark>412 Precondition Failed</mark> | <mark>Precondición incumplida.</mark> |
+| <mark>413 Content Too Large</mark> | <mark>Contenido superior al límite admitido.</mark> |
+| <mark>415 Unsupported Media Type</mark> | <mark>Formato no admitido.</mark> |
+| <mark>416 Range Not Satisfiable</mark> | <mark>Rango solicitado no satisfacible.</mark> |
+| <mark>422 Unprocessable Content</mark> | <mark>Contenido comprendido pero no procesable.</mark> |
 | <mark>429 Too Many Requests</mark> | <mark>Exceso de peticiones.</mark> |
-| 500 Internal Server Error | Error interno. |
-| 501 Not Implemented | Funcionalidad no implementada. |
+| <mark>500 Internal Server Error</mark> | <mark>Error interno.</mark> |
+| <mark>501 Not Implemented</mark> | <mark>Funcionalidad no implementada.</mark> |
 | <mark>502 Bad Gateway</mark> | <mark>Respuesta inválida de servidor ascendente.</mark> |
-| 503 Service Unavailable | Servicio temporalmente indisponible. |
-| 504 Gateway Timeout | Espera agotada del servidor ascendente. |
+| <mark>503 Service Unavailable</mark> | <mark>Servicio temporalmente indisponible.</mark> |
+| <mark>504 Gateway Timeout</mark> | <mark>Espera agotada del servidor ascendente.</mark> |
 
 <mark>307/308 conservan método y contenido; 301/302 pueden convertir POST en GET; 303 normalmente GET (o HEAD).</mark>
 
@@ -304,29 +304,29 @@ WebDAV (RFC 4918) amplía HTTP para gestionar recursos remotos, propiedades y co
 | Campo | Función |
 | --- | --- |
 | <mark>Host</mark> | <mark>Autoridad de destino en HTTP/1.1.</mark> |
-| Accept | Tipos de representación aceptados. |
-| Accept-Language | Preferencias lingüísticas. |
-| Accept-Encoding | Codificaciones de contenido aceptadas. |
-| Content-Type | Tipo de medio del contenido. |
-| Content-Encoding | Codificación aplicada al contenido. |
-| Content-Length | Longitud del contenido en octetos cuando procede. |
-| Transfer-Encoding | Codificación de transferencia en HTTP/1.1. |
-| Authorization | Credenciales de acceso. |
-| WWW-Authenticate | Desafío de autenticación. |
-| Location | Referencia de recurso, por ejemplo en redirecciones. |
-| Range / Content-Range | Solicitud y descripción de rangos. |
-| Vary | Campos de petición que influyen en selección de respuesta. |
+| <mark>Accept</mark> | <mark>Tipos de representación aceptados.</mark> |
+| <mark>Accept-Language</mark> | <mark>Preferencias lingüísticas.</mark> |
+| <mark>Accept-Encoding</mark> | <mark>Codificaciones de contenido aceptadas.</mark> |
+| <mark>Content-Type</mark> | <mark>Tipo de medio del contenido.</mark> |
+| <mark>Content-Encoding</mark> | <mark>Codificación aplicada al contenido.</mark> |
+| <mark>Content-Length</mark> | <mark>Longitud del contenido en octetos cuando procede.</mark> |
+| <mark>Transfer-Encoding</mark> | <mark>Codificación de transferencia en HTTP/1.1.</mark> |
+| <mark>Authorization</mark> | <mark>Credenciales de acceso.</mark> |
+| <mark>WWW-Authenticate</mark> | <mark>Desafío de autenticación.</mark> |
+| <mark>Location</mark> | <mark>Referencia de recurso, por ejemplo en redirecciones.</mark> |
+| <mark>Range / Content-Range</mark> | <mark>Solicitud y descripción de rangos.</mark> |
+| <mark>Vary</mark> | <mark>Campos de petición que influyen en selección de respuesta.</mark> |
 
 <mark>Tipos de medio: text/html, application/json, application/xml, multipart/form-data. Chunked: delimitación de contenido HTTP/1.1 de longitud inicialmente desconocida; no se usa en HTTP/2 ni HTTP/3.</mark>
 
 | Campo adicional | Función |
 | --- | --- |
-| User-Agent | Información declarada sobre el agente cliente. |
-| Server | Información declarada sobre el servidor. |
-| Date | Fecha de generación del mensaje, no fecha de modificación del archivo. |
-| Content-Disposition | Presentación en línea o descarga y nombre sugerido. |
-| Connection | Opciones de conexión en HTTP/1.x; no se admite como campo específico de conexión en HTTP/2 o HTTP/3. |
-| Accept-Charset | Preferencia histórica de juegos de caracteres; actualmente deprecada. |
+| <mark>User-Agent</mark> | <mark>Información declarada sobre el agente cliente.</mark> |
+| <mark>Server</mark> | <mark>Información declarada sobre el servidor.</mark> |
+| <mark>Date</mark> | <mark>Fecha de generación del mensaje, no fecha de modificación del archivo.</mark> |
+| <mark>Content-Disposition</mark> | <mark>Presentación en línea o descarga y nombre sugerido.</mark> |
+| <mark>Connection</mark> | <mark>Opciones de conexión en HTTP/1.x; no se admite como campo específico de conexión en HTTP/2 o HTTP/3.</mark> |
+| <mark>Accept-Charset</mark> | <mark>Preferencia histórica de juegos de caracteres; actualmente deprecada.</mark> |
 
 Content-Encoding: codificación de representación (gzip). Transfer-Encoding: codificación de transferencia HTTP/1.1.
 
@@ -338,15 +338,15 @@ Una respuesta fresca suele poder reutilizarse sin consultar al servidor. Si nece
 
 | Directiva o campo | Función |
 | --- | --- |
-| Cache-Control: max-age | Tiempo de frescura en segundos. |
+| <mark>Cache-Control: max-age</mark> | <mark>Tiempo de frescura en segundos.</mark> |
 | <mark>Cache-Control: no-cache</mark> | <mark>Exige validación antes de reutilizar, no prohíbe almacenar.</mark> |
 | <mark>Cache-Control: no-store</mark> | <mark>Ordena no almacenar la respuesta según las reglas aplicables.</mark> |
-| Cache-Control: private | Restringe almacenamiento en cachés compartidas. |
-| Cache-Control: public | Permite almacenamiento por una caché compartida cuando se cumplen las demás condiciones. |
+| <mark>Cache-Control: private</mark> | <mark>Restringe almacenamiento en cachés compartidas.</mark> |
+| <mark>Cache-Control: public</mark> | <mark>Permite almacenamiento por una caché compartida cuando se cumplen las demás condiciones.</mark> |
 | <mark>ETag / If-None-Match</mark> | <mark>Validación mediante etiqueta de entidad.</mark> |
-| Last-Modified / If-Modified-Since | Validación mediante fecha. |
-| Expires | Fecha de expiración. |
-| Age | Edad estimada de respuesta almacenada. |
+| <mark>Last-Modified / If-Modified-Since</mark> | <mark>Validación mediante fecha.</mark> |
+| <mark>Expires</mark> | <mark>Fecha de expiración.</mark> |
+| <mark>Age</mark> | <mark>Edad estimada de respuesta almacenada.</mark> |
 
 **Reutilización y validación de una respuesta HTTP en caché**
 
@@ -403,7 +403,7 @@ Basic: Base64, sin cifrado; requiere TLS. Bearer: token por posesión. OAuth 2.0
 
 ### 5.8. Comunicación web y políticas del navegador
 
-<mark>Origen = esquema + host + puerto. Same-origin policy restringe accesos entre orígenes; CORS permite al servidor autorizarlos con `Access-Control-Allow-Origin`.</mark> Preflight: `OPTIONS` con `Origin` y `Access-Control-Request-Method`. `Access-Control-Request-Headers` se añade solo si hay cabeceras de petición no seguras para CORS. La respuesta incluye `Access-Control-Allow-Methods` y `Access-Control-Allow-Headers` cuando corresponda. CORS no sustituye autenticación/autorización.
+<mark>Origen = esquema + host + puerto</mark>. <mark>Same-origin policy restringe accesos entre orígenes</mark>; <mark>CORS permite al servidor autorizarlos con `Access-Control-Allow-Origin`</mark>. <mark>Preflight: `OPTIONS`</mark> con `Origin` y `Access-Control-Request-Method`. `Access-Control-Request-Headers` se añade solo si hay cabeceras de petición no seguras para CORS. La respuesta incluye `Access-Control-Allow-Methods` y `Access-Control-Allow-Headers` cuando corresponda. <mark>CORS no sustituye autenticación/autorización</mark>.
 
 <mark>WebSocket: comunicación bidireccional persistente. SSE (Server-Sent Events): eventos servidor → cliente por HTTP. REST: estilo arquitectónico, no transporte.</mark>
 
@@ -417,10 +417,10 @@ Preflight fallido no implica necesariamente HTTP 405. El comodín de origen no p
 
 | Versión | Situación técnica |
 | --- | --- |
-| SSL 2.0 / 3.0 | Obsoletas e inseguras. |
+| <mark>SSL 2.0 / 3.0</mark> | <mark>Obsoletas e inseguras.</mark> |
 | <mark>TLS 1.0 / 1.1</mark> | <mark>Deprecadas por RFC 8996.</mark> |
-| TLS 1.2 | Utilizable con configuración adecuada; RFC 5246 histórico sustituido por RFC 9846, que establece nuevos requisitos para implementaciones TLS 1.2. |
-| TLS 1.3 | Versión publicada originalmente en RFC 8446 (2018), sustituida por RFC 9846 (julio de 2026). |
+| <mark>TLS 1.2</mark> | <mark>Utilizable con configuración adecuada; RFC 5246 histórico sustituido por RFC 9846, que establece nuevos requisitos para implementaciones TLS 1.2.</mark> |
+| <mark>TLS 1.3</mark> | <mark>Versión publicada originalmente en RFC 8446 (2018), sustituida por RFC 9846 (julio de 2026).</mark> |
 
 TLS no garantiza veracidad del contenido ni seguridad de aplicación.
 
@@ -428,10 +428,10 @@ TLS no garantiza veracidad del contenido ni seguridad de aplicación.
 
 | Elemento | Función |
 | --- | --- |
-| Handshake | Negociación, autenticación y establecimiento de secretos. |
-| Record | Protección de datos mediante claves de tráfico. |
-| Alert | Notificación de errores y cierre. |
-| ChangeCipherSpec | Cambio de estado criptográfico en versiones anteriores; en TLS 1.3 puede aparecer por compatibilidad. |
+| <mark>Handshake</mark> | <mark>Negociación, autenticación y establecimiento de secretos.</mark> |
+| <mark>Record</mark> | <mark>Protección de datos mediante claves de tráfico.</mark> |
+| <mark>Alert</mark> | <mark>Notificación de errores y cierre.</mark> |
+| <mark>ChangeCipherSpec</mark> | <mark>Cambio de estado criptográfico en versiones anteriores; en TLS 1.3 puede aparecer por compatibilidad.</mark> |
 
 <mark>TLS 1.3: AEAD (AES-GCM, ChaCha20-Poly1305, entre otros) y HKDF. Suite selecciona AEAD y hash de HKDF; acuerdo de claves y firma se negocian aparte.</mark>
 
@@ -439,14 +439,14 @@ ECDHE: acuerdo efímero, secreto hacia adelante (forward secrecy). PSK: claves p
 
 | Tipo de contenido Record | Identificador |
 | --- | --- |
-| ChangeCipherSpec | 20 |
-| Alert | 21 |
-| Handshake | 22 |
-| Application Data | 23 |
+| <mark>ChangeCipherSpec</mark> | <mark>20</mark> |
+| <mark>Alert</mark> | <mark>21</mark> |
+| <mark>Handshake</mark> | <mark>22</mark> |
+| <mark>Application Data</mark> | <mark>23</mark> |
 
 TLS 1.3: registros cifrados ordinarios con tipo externo Application Data (23); tipo real dentro del cifrado. Sin compresión TLS.
 
-<mark>TLS 1.2: `TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` → ECDHE acuerdo, RSA firma, AES-128-GCM cifrado autenticado, SHA-256 función pseudoaleatoria. TLS 1.3: `TLS_AES_128_GCM_SHA256` → AES-128-GCM y SHA-256 para HKDF; no fija intercambio ni firma.</mark>
+<mark>TLS 1.2: `TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256`</mark> → <mark>ECDHE acuerdo, RSA firma, AES-128-GCM cifrado autenticado, SHA-256 función pseudoaleatoria</mark>. <mark>TLS 1.3: `TLS_AES_128_GCM_SHA256`</mark> → <mark>AES-128-GCM y SHA-256 para HKDF</mark>; <mark>no fija intercambio ni firma</mark>.
 
 ### 6.3. Establecimiento TLS 1.3
 
@@ -499,9 +499,9 @@ CertificateVerify: demuestra posesión de clave privada firmando contexto del ha
 
 | Establecimiento TLS | Latencia habitual del handshake |
 | --- | --- |
-| TLS 1.2 completo | Dos viajes de ida y vuelta (2 RTT) antes de enviar datos de aplicación en el intercambio convencional. |
-| TLS 1.3 completo | Un viaje de ida y vuelta (1 RTT) para que el cliente complete su vuelo final y pueda enviar datos. |
-| TLS 1.3 reanudado | Puede admitir datos tempranos 0-RTT con PSK y condiciones específicas; no implica que la autenticación del nuevo intercambio haya concluido. |
+| <mark>TLS 1.2 completo</mark> | <mark>Dos viajes de ida y vuelta (2 RTT) antes de enviar datos de aplicación en el intercambio convencional.</mark> |
+| <mark>TLS 1.3 completo</mark> | <mark>Un viaje de ida y vuelta (1 RTT) para que el cliente complete su vuelo final y pueda enviar datos.</mark> |
+| <mark>TLS 1.3 reanudado</mark> | <mark>Puede admitir datos tempranos 0-RTT con PSK y condiciones específicas; no implica que la autenticación del nuevo intercambio haya concluido.</mark> |
 
 HelloRetryRequest: solicita repetir ClientHello con parámetros apropiados; añade un RTT. Latencias excluyen DNS/transporte.
 
@@ -521,11 +521,11 @@ X.509 v3: versión, serie, emisor, sujeto, vigencia, clave pública, algoritmo y
 
 | Formato | Uso |
 | --- | --- |
-| DER | Codificación binaria ASN.1. |
-| PEM | Representación textual Base64 con delimitadores; puede contener certificados o claves. |
-| .cer / .crt | Extensiones habituales de certificados, en DER o PEM. |
-| PKCS#12 (.p12 / .pfx) | Contenedor de certificados y, opcionalmente, claves privadas. |
-| JKS | Formato histórico de almacén Java. |
+| <mark>DER</mark> | <mark>Codificación binaria ASN.1.</mark> |
+| <mark>PEM</mark> | <mark>Representación textual Base64 con delimitadores; puede contener certificados o claves.</mark> |
+| <mark>.cer / .crt</mark> | <mark>Extensiones habituales de certificados, en DER o PEM.</mark> |
+| <mark>PKCS#12 (.p12 / .pfx)</mark> | <mark>Contenedor de certificados y, opcionalmente, claves privadas.</mark> |
+| <mark>JKS</mark> | <mark>Formato histórico de almacén Java.</mark> |
 
 PKCS#1: RSA; #5: criptografía basada en contraseña; #7: antecedente de CMS; #8: información de clave privada; #10: CSR; PKCS#11: interfaz de tokens/HSM; #12: contenedor de claves y certificados.
 
@@ -534,7 +534,7 @@ PKCS#1: RSA; #5: criptografía basada en contraseña; #7: antecedente de CMS; #8
 | Extensión | Función |
 | --- | --- |
 | SNI (Server Name Indication) | Indica nombre del servidor solicitado para selección de configuración y certificado. |
-| <mark>ALPN (Application-Layer Protocol Negotiation)</mark> | <mark>Negocia protocolo de aplicación, por ejemplo h2 o http/1.1.</mark> |
+| ALPN (Application-Layer Protocol Negotiation) | Negocia protocolo de aplicación, por ejemplo h2 o http/1.1. |
 | supported_versions | Anuncia o selecciona versiones TLS. |
 | key_share | Transporta contribuciones al intercambio de claves. |
 | signature_algorithms | Indica algoritmos de firma compatibles. |
@@ -546,14 +546,14 @@ PKCS#1: RSA; #5: criptografía basada en contraseña; #7: antecedente de CMS; #8
 
 | Vulnerabilidad | Contexto y medida |
 | --- | --- |
-| BEAST | Debilidades asociadas a CBC en TLS 1.0; retirar versiones antiguas. |
+| <mark>BEAST</mark> | <mark>Debilidades asociadas a CBC en TLS 1.0; retirar versiones antiguas.</mark> |
 | <mark>CRIME</mark> | <mark>Filtración por compresión TLS; desactivar compresión TLS.</mark> |
 | <mark>BREACH</mark> | <mark>Filtración por compresión HTTP de respuestas con secretos; requiere mitigaciones de aplicación.</mark> |
 | <mark>POODLE</mark> | <mark>Debilidades de SSL 3.0 CBC; eliminar SSL 3.0.</mark> |
-| Logjam | Grupos Diffie-Hellman débiles; usar grupos y configuraciones adecuados. |
-| Downgrade | Negociación forzada hacia opciones débiles; desactivar versiones obsoletas y utilizar protecciones de negociación. |
-| Renegociación insegura | Problemas históricos de vinculación de intercambios; usar implementaciones actualizadas. |
-| Truncamiento | Cierre prematuro no autenticado; comprobar cierre y delimitación según protocolo. |
+| <mark>Logjam</mark> | <mark>Grupos Diffie-Hellman débiles; usar grupos y configuraciones adecuados.</mark> |
+| <mark>Downgrade</mark> | <mark>Negociación forzada hacia opciones débiles; desactivar versiones obsoletas y utilizar protecciones de negociación.</mark> |
+| <mark>Renegociación insegura</mark> | <mark>Problemas históricos de vinculación de intercambios; usar implementaciones actualizadas.</mark> |
+| <mark>Truncamiento</mark> | <mark>Cierre prematuro no autenticado; comprobar cierre y delimitación según protocolo.</mark> |
 
 ## 7. HTTPS
 
@@ -569,9 +569,9 @@ PKCS#1: RSA; #5: criptografía basada en contraseña; #7: antecedente de CMS; #8
 | --- | --- |
 | <mark>HSTS (HTTP Strict Transport Security)</mark> | <mark>Indica al navegador que utilice HTTPS durante un periodo.</mark> |
 | <mark>CSP (Content Security Policy)</mark> | <mark>Restringe fuentes y comportamientos de contenido según política; directivas como script-src, img-src y style-src.</mark> |
-| Secure y HttpOnly | Reducen determinados riesgos asociados a cookies. |
-| Redirección HTTP a HTTPS | Facilita migración, pero no protege la petición HTTP inicial. |
-| mTLS | Autenticación mutua mediante certificados cuando se configura. |
+| <mark>Secure y HttpOnly</mark> | <mark>Reducen determinados riesgos asociados a cookies.</mark> |
+| <mark>Redirección HTTP a HTTPS</mark> | <mark>Facilita migración, pero no protege la petición HTTP inicial.</mark> |
+| <mark>mTLS</mark> | <mark>Autenticación mutua mediante certificados cuando se configura.</mark> |
 
 <mark>HSTS: `Strict-Transport-Security`, recibido por HTTPS; precarga protege primer acceso en navegadores compatibles. No requiere 301. CSP: `Content-Security-Policy` (por ejemplo `script-src` y `'self'`); distinta de CORS. Contenido mixto: página HTTPS solicita recursos inseguros.</mark>
 
@@ -583,19 +583,19 @@ HTTPS protege transporte, no elimina SQLi, XSS, CSRF ni fallos de autorización.
 
 | Comando u opción | Función |
 | --- | --- |
-| `curl -I` | Petición HEAD. |
-| `curl -v` | Detalles de conexión y protocolo. |
-| `curl -i` | Incluye cabeceras de respuesta. |
-| `curl -L` | Sigue redirecciones. |
-| `curl --http2` / `--http3` | Solicita HTTP/2 o HTTP/3 si existe soporte. |
+| <mark>`curl -I`</mark> | <mark>Petición HEAD.</mark> |
+| <mark>`curl -v`</mark> | <mark>Detalles de conexión y protocolo.</mark> |
+| <mark>`curl -i`</mark> | <mark>Incluye cabeceras de respuesta.</mark> |
+| <mark>`curl -L`</mark> | <mark>Sigue redirecciones.</mark> |
+| <mark>`curl --http2` / `--http3`</mark> | <mark>Solicita HTTP/2 o HTTP/3 si existe soporte.</mark> |
 | <mark>`openssl s_client -connect`</mark> | <mark>Cliente de prueba TLS (host:puerto).</mark> |
-| `-servername` | Envía nombre SNI. |
-| `-verify_hostname` | Comprueba nombre esperado. |
-| `-verify_return_error` | Interrumpe ante error de validación. |
-| `apachectl configtest` | Comprueba sintaxis Apache. |
-| `apachectl -S` | Muestra configuración de sitios virtuales. |
-| `nginx -t` | Valida configuración Nginx. |
-| `iisreset /restart` | Reinicia IIS; puede afectar a todos los sitios. |
+| <mark>`-servername`</mark> | <mark>Envía nombre SNI.</mark> |
+| <mark>`-verify_hostname`</mark> | <mark>Comprueba nombre esperado.</mark> |
+| <mark>`-verify_return_error`</mark> | <mark>Interrumpe ante error de validación.</mark> |
+| <mark>`apachectl configtest`</mark> | <mark>Comprueba sintaxis Apache.</mark> |
+| <mark>`apachectl -S`</mark> | <mark>Muestra configuración de sitios virtuales.</mark> |
+| <mark>`nginx -t`</mark> | <mark>Valida configuración Nginx.</mark> |
+| <mark>`iisreset /restart`</mark> | <mark>Reinicia IIS; puede afectar a todos los sitios.</mark> |
 
 | Directiva Apache | Función |
 | --- | --- |
@@ -603,7 +603,7 @@ HTTPS protege transporte, no elimina SQLi, XSS, CSRF ni fallos de autorización.
 | <mark>`ServerName`</mark> | <mark>Nombre principal del servidor virtual.</mark> |
 | <mark>`ServerAlias`</mark> | <mark>Nombres alternativos.</mark> |
 | <mark>`DocumentRoot`</mark> | <mark>Directorio raíz de documentos.</mark> |
-| `Listen` | Direcciones y puertos de escucha. |
+| <mark>`Listen`</mark> | <mark>Direcciones y puertos de escucha.</mark> |
 
 <mark>DevTools del navegador: peticiones, respuestas, tiempos, caché, cookies y errores. No desactivar validación de certificados como solución permanente.</mark>
 
@@ -635,7 +635,7 @@ No exponer contraseñas en comandos, registros o repositorios. Almacenes de conf
 | Nombre no resuelto | DNS, registros y resolvedor. |
 | Conexión rechazada | Servicio escuchando, puerto y configuración de red. |
 | Tiempo de espera agotado | Conectividad, filtrado, carga y disponibilidad. |
-| <mark>Error de certificado</mark> | <mark>Nombre, vigencia, cadena y confianza.</mark> |
+| Error de certificado | Nombre, vigencia, cadena y confianza. |
 | Error de negociación TLS | Versiones, algoritmos y configuración de extremos. |
 | 401 / 403 | Autenticación, autorización y políticas. |
 | 502 / 504 | Comunicación del intermediario con el servidor ascendente. |

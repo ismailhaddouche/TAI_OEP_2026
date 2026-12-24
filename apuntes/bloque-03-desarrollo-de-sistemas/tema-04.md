@@ -61,9 +61,9 @@ El producto principal de las tareas 4.1 a 4.6 es el modelo de clases de diseño;
 
 ### 2.1. Clase, objeto, instancia y referencia
 
-<mark>Un <u>objeto</u> posee identidad, estado y comportamiento. La identidad distingue objetos incluso si sus atributos tienen los mismos valores. El estado es el conjunto de valores relevantes en un instante; el comportamiento son las operaciones que puede realizar o recibir.</mark>
+Un <mark><u>objeto</u> posee identidad, estado y comportamiento</mark>. La <mark>identidad distingue objetos incluso si sus atributos tienen los mismos valores</mark>. El <mark>estado es el conjunto de valores relevantes</mark> en un instante; el <mark>comportamiento son las operaciones que puede realizar o recibir</mark>.
 
-<mark>Una <u>clase</u> define propiedades, operaciones y reglas comunes de sus instancias. Instanciar significa crear un objeto de esa clase. Una variable de tipo referencia puede identificar un objeto sin contener una copia independiente de todos sus campos.</mark>
+Una <mark><u>clase</u> define propiedades, operaciones y reglas comunes de sus instancias</mark>. <mark>Instanciar significa crear un objeto de esa clase</mark>. Una <mark>variable de tipo referencia puede identificar un objeto</mark> sin contener una copia independiente de todos sus campos.
 
 #### 2.1.1. Definición de una clase
 
@@ -188,7 +188,7 @@ System.out.println(a == d);
 System.out.println(a.getId().equals(d.getId()));
 ```
 
-La primera instrucción de salida muestra false y la segunda true. a y d identifican objetos distintos, pero sus identificadores de negocio tienen el mismo valor. <mark>En Java, == entre referencias comprueba si identifican el mismo objeto (o ambas son null). equals puede expresar igualdad lógica cuando se redefine de forma coherente; hashCode debe respetar su contrato: si dos objetos son iguales según equals, deben producir el mismo hashCode, aunque el inverso no es obligatorio.</mark> En C#, == puede estar sobrecargado y Equals depende de su implementación.
+La primera instrucción de salida muestra false y la segunda true. a y d identifican objetos distintos, pero sus identificadores de negocio tienen el mismo valor. En Java, <mark>== entre referencias comprueba si identifican el mismo objeto</mark> (o ambas son null). <mark>equals puede expresar igualdad lógica</mark> cuando se redefine de forma coherente; hashCode debe respetar su contrato: <mark>si dos objetos son iguales según equals, deben producir el mismo hashCode, aunque el inverso no es obligatorio</mark>. En C#, == puede estar sobrecargado y Equals depende de su implementación.
 
 Una copia superficial crea una estructura nueva, pero puede compartir objetos internos referenciados. Una copia profunda duplica también los objetos internos que deben ser independientes, según las reglas de propiedad del modelo. La asignación de una referencia no constituye ninguna de las dos copias. Java pasa todos los argumentos por valor; cuando el argumento es una referencia, se copia esa referencia. Por eso un método puede modificar un objeto mutable recibido, pero reasignar su parámetro no reasigna la variable del llamador.
 
@@ -198,11 +198,11 @@ Una copia superficial crea una estructura nueva, pero puede compartir objetos in
 
 | Elemento | Ejemplo | Interpretación |
 | --- | --- | --- |
-| Atributo | `private int nota` | Estado del objeto. |
-| Método de consulta | `getNota()` | Obtiene un dato sin necesidad de cambiarlo. |
-| Método modificador | `calificar(int nota)` | Cambia el estado respetando reglas. |
-| Parámetro | `int nota` | Entrada formal de la operación. |
-| Retorno | `boolean` | Tipo del resultado de la operación. |
+| <mark>Atributo</mark> | <mark>`private int nota`</mark> | <mark>Estado del objeto.</mark> |
+| <mark>Método de consulta</mark> | <mark>`getNota()`</mark> | <mark>Obtiene un dato sin necesidad de cambiarlo.</mark> |
+| <mark>Método modificador</mark> | <mark>`calificar(int nota)`</mark> | <mark>Cambia el estado respetando reglas.</mark> |
+| <mark>Parámetro</mark> | <mark>`int nota`</mark> | <mark>Entrada formal de la operación.</mark> |
+| <mark>Retorno</mark> | <mark>`boolean`</mark> | <mark>Tipo del resultado de la operación.</mark> |
 
 Un método concreto posee declaración y cuerpo. En `public boolean estaAprobada()`: public indica visibilidad; boolean, retorno; estaAprobada, nombre; () indica ausencia de parámetros explícitos. En un método de instancia, this identifica al objeto receptor. Un mensaje es una invocación a un objeto; `m.calificar(8)` solicita calificar a m con argumento 8.
 
@@ -359,10 +359,10 @@ Para continuar tras calificar(12), el llamador debe capturar la excepción. La r
 
 | UML | Java | Alcance |
 | --- | --- | --- |
-| + | public | Acceso desde otros elementos, sujeto a la accesibilidad del tipo. |
-| - | private | Restringido a la clase y reglas de acceso del lenguaje. |
-| # | protected | Acceso en subclases y, en Java, también dentro del paquete. |
-| ~ | Sin modificador | Acceso de paquete en Java. |
+| <mark>+</mark> | <mark>public</mark> | <mark>Acceso desde otros elementos, sujeto a la accesibilidad del tipo.</mark> |
+| <mark>-</mark> | <mark>private</mark> | <mark>Restringido a la clase y reglas de acceso del lenguaje.</mark> |
+| <mark>#</mark> | <mark>protected</mark> | <mark>Acceso en subclases y, en Java, también dentro del paquete.</mark> |
+| <mark>~</mark> | <mark>Sin modificador</mark> | <mark>Acceso de paquete en Java.</mark> |
 
 C# dispone además de internal (ensamblado), protected internal y private protected. No se identifica internal automáticamente con la visibilidad de paquete UML. Los modificadores se interpretan según el lenguaje. Una clase inmutable evita modificar su estado observable tras construirse; final en una referencia Java impide reasignarla, pero no vuelve inmutable el objeto referido.
 
@@ -433,10 +433,10 @@ El triángulo hueco señala la clase general, no la especializada. Un objeto Doc
 
 | Forma | Característica |
 | --- | --- |
-| Simple | Una superclase directa por clase. |
-| Multinivel | Una cadena de especializaciones. |
-| Jerárquica | Varias subclases de una misma superclase. |
-| Múltiple | Una clase tiene más de una superclase directa, si el lenguaje lo admite. |
+| <mark>Simple</mark> | <mark>Una superclase directa por clase.</mark> |
+| <mark>Multinivel</mark> | <mark>Una cadena de especializaciones.</mark> |
+| <mark>Jerárquica</mark> | <mark>Varias subclases de una misma superclase.</mark> |
+| <mark>Múltiple</mark> | <mark>Una clase tiene más de una superclase directa, si el lenguaje lo admite.</mark> |
 
 La generalización múltiple depende del lenguaje de implementación.
 
@@ -743,11 +743,11 @@ En Java 17, una interfaz admite métodos abstractos, `default`, `static` y priva
 
 | Característica | Clase abstracta | Interfaz |
 | --- | --- | --- |
-| Instanciación directa | No. | No. |
-| Estado de instancia | Puede tenerlo. | No declara campos de instancia ordinarios en Java. |
-| Constructores | Puede tenerlos. | No tiene constructores de instancia. |
-| Implementación de operaciones | Puede ser parcial o completa. | Define contratos y, según lenguaje, algunas implementaciones. |
-| Especialización Java | extends una clase. | implements una o más interfaces. |
+| <mark>Instanciación directa</mark> | <mark>No.</mark> | <mark>No.</mark> |
+| <mark>Estado de instancia</mark> | <mark>Puede tenerlo.</mark> | <mark>No declara campos de instancia ordinarios en Java.</mark> |
+| <mark>Constructores</mark> | <mark>Puede tenerlos.</mark> | <mark>No tiene constructores de instancia.</mark> |
+| <mark>Implementación de operaciones</mark> | <mark>Puede ser parcial o completa.</mark> | <mark>Define contratos y, según lenguaje, algunas implementaciones.</mark> |
+| <mark>Especialización Java</mark> | <mark>extends una clase.</mark> | <mark>implements una o más interfaces.</mark> |
 
 ### 3.4. Sobrecarga (overloading)
 
@@ -833,11 +833,11 @@ El polimorfismo no permite llamar a cualquier método de la clase real a través
 
 | Criterio | Overloading | Overriding | Hiding |
 | --- | --- | --- | --- |
-| Nombre | Igual. | Igual. | Igual. |
-| Parámetros | Diferentes. | Firma compatible. | Puede coincidir. |
-| Herencia necesaria | No. | Sí o realización de contrato. | Normalmente existe un miembro heredado. |
-| Selección (Java) | Compilación. | Tipo real del receptor. | Tipo declarado y reglas del miembro. |
-| Retorno distinto por sí solo | No basta. | Debe ser compatible. | Depende de las reglas del lenguaje. |
+| <mark>Nombre</mark> | <mark>Igual.</mark> | <mark>Igual.</mark> | <mark>Igual.</mark> |
+| <mark>Parámetros</mark> | <mark>Diferentes.</mark> | <mark>Firma compatible.</mark> | <mark>Puede coincidir.</mark> |
+| <mark>Herencia necesaria</mark> | <mark>No.</mark> | <mark>Sí o realización de contrato.</mark> | <mark>Normalmente existe un miembro heredado.</mark> |
+| <mark>Selección (Java)</mark> | <mark>Compilación.</mark> | <mark>Tipo real del receptor.</mark> | <mark>Tipo declarado y reglas del miembro.</mark> |
+| <mark>Retorno distinto por sí solo</mark> | <mark>No basta.</mark> | <mark>Debe ser compatible.</mark> | <mark>Depende de las reglas del lenguaje.</mark> |
 
 **Ejemplo integrado de resolución estática y dinámica**
 
@@ -883,9 +883,9 @@ System.out.println(servicio.procesar("texto"));
 
 | Comprobación | Java | C# |
 | --- | --- | --- |
-| Compatibilidad del objeto | `obj instanceof Clase` | `obj is Clase` |
-| Obtener un tipo | `Clase.class` | `typeof(Clase)` |
-| Comprobación mediante tipo obtenido dinámicamente | `tipo.isInstance(obj)` | `tipo.IsInstanceOfType(obj)` |
+| <mark>Compatibilidad del objeto</mark> | <mark>`obj instanceof Clase`</mark> | <mark>`obj is Clase`</mark> |
+| <mark>Obtener un tipo</mark> | <mark>`Clase.class`</mark> | <mark>`typeof(Clase)`</mark> |
+| <mark>Comprobación mediante tipo obtenido dinámicamente</mark> | <mark>`tipo.isInstance(obj)`</mark> | <mark>`tipo.IsInstanceOfType(obj)`</mark> |
 
 En Java tipo es un objeto Class; en C#, System.Type. typeof no comprueba por sí mismo la compatibilidad de un objeto.
 
@@ -915,12 +915,12 @@ El polimorfismo paramétrico utiliza tipos genéricos: `List<Alumno>` y `List<Cu
 
 | Acoplamiento en diseño estructurado | Relación entre módulos |
 | --- | --- |
-| Datos | Intercambian únicamente datos necesarios mediante parámetros. |
-| Marca (stamp) | Comparten una estructura de datos de la que puede utilizarse solo una parte. |
-| Control | Un módulo pasa indicadores que condicionan el comportamiento de otro. |
-| Externo | Dependen de un formato, protocolo o interfaz externa común. |
-| Común | Comparten datos globales. |
-| Contenido | Un módulo depende de la implementación interna de otro o accede a ella indebidamente. |
+| <mark>Datos</mark> | <mark>Intercambian únicamente datos necesarios mediante parámetros.</mark> |
+| <mark>Marca (stamp)</mark> | <mark>Comparten una estructura de datos de la que puede utilizarse solo una parte.</mark> |
+| <mark>Control</mark> | <mark>Un módulo pasa indicadores que condicionan el comportamiento de otro.</mark> |
+| <mark>Externo</mark> | <mark>Dependen de un formato, protocolo o interfaz externa común.</mark> |
+| <mark>Común</mark> | <mark>Comparten datos globales.</mark> |
+| <mark>Contenido</mark> | <mark>Un módulo depende de la implementación interna de otro o accede a ella indebidamente.</mark> |
 
 Esta clasificación clásica de diseño estructurado no equivale a los tipos de relación UML.
 
@@ -1119,7 +1119,7 @@ Al ejecutar push(A), push(B) y pop() sobre una pila de cadenas, se obtiene B y q
 | Modularidad y separación de responsabilidades. | Puede generar demasiadas abstracciones y clases. |
 | Reutilización mediante composición, contratos y especialización. | Jerarquías profundas pueden ser frágiles y difíciles de entender. |
 | Extensibilidad mediante polimorfismo. | El despacho y las asignaciones pueden añadir costes según implementación. |
-| <mark>Encapsulación de reglas e invariantes.</mark> | <mark>El estado mutable compartido complica concurrencia y razonamiento.</mark> |
+| Encapsulación de reglas e invariantes. | El estado mutable compartido complica concurrencia y razonamiento. |
 | Facilita sustitución y pruebas aisladas mediante interfaces. | El diseño deficiente aumenta acoplamiento y dificultad de pruebas. |
 | Modelos cercanos al dominio cuando resultan apropiados. | No todo problema se expresa mejor mediante objetos. |
 
@@ -1133,24 +1133,24 @@ La encapsulación no garantiza por sí misma que un objeto sea seguro para vario
 
 | Patrón GRASP | Criterio y ejemplo |
 | --- | --- |
-| Information Expert | Asignar la tarea al objeto que posee la información necesaria. Matricula determina si está aprobada. |
-| Creator | Asignar la creación a quien contiene, registra, utiliza estrechamente o conoce los datos de inicialización del objeto. |
-| Controller | Encargar a un objeto no perteneciente a la interfaz gráfica la recepción de eventos del sistema y la coordinación de un caso de uso. |
+| <mark>Information Expert</mark> | <mark>Asignar la tarea al objeto que posee la información necesaria. Matricula determina si está aprobada.</mark> |
+| <mark>Creator</mark> | <mark>Asignar la creación a quien contiene, registra, utiliza estrechamente o conoce los datos de inicialización del objeto.</mark> |
+| <mark>Controller</mark> | <mark>Encargar a un objeto no perteneciente a la interfaz gráfica la recepción de eventos del sistema y la coordinación de un caso de uso.</mark> |
 | <mark>Low Coupling</mark> | <mark>Reducir dependencias innecesarias.</mark> |
 | <mark>High Cohesion</mark> | <mark>Concentrar responsabilidades relacionadas.</mark> |
-| Polymorphism | Delegar comportamiento variable a los tipos que lo implementan. |
-| Pure Fabrication | Introducir una clase técnica sin equivalente directo en el dominio para mejorar el diseño, como un repositorio. |
-| Indirection | Interponer un objeto que reduzca la dependencia directa entre otros. |
-| Protected Variations | Proteger a los clientes frente a puntos previsibles de cambio mediante contratos estables. |
+| <mark>Polymorphism</mark> | <mark>Delegar comportamiento variable a los tipos que lo implementan.</mark> |
+| <mark>Pure Fabrication</mark> | <mark>Introducir una clase técnica sin equivalente directo en el dominio para mejorar el diseño, como un repositorio.</mark> |
+| <mark>Indirection</mark> | <mark>Interponer un objeto que reduzca la dependencia directa entre otros.</mark> |
+| <mark>Protected Variations</mark> | <mark>Proteger a los clientes frente a puntos previsibles de cambio mediante contratos estables.</mark> |
 
 ### 4.6. Antipatrones
 
 | Antipatrón | Problema | Alternativa |
 | --- | --- | --- |
 | <mark>Blob o God Object</mark> | <mark>Una clase concentra responsabilidades de numerosos subsistemas.</mark> | <mark>Separar responsabilidades cohesionadas.</mark> |
-| Anemic Domain Model | Un modelo de dominio con comportamiento relevante mantiene solo datos y desplaza indiscriminadamente las reglas a servicios. | Encapsular invariantes en el dominio cuando sea adecuado. |
-| Spaghetti Code | Flujo y dependencias difíciles de seguir. | Estructurar operaciones, contratos y colaboraciones. |
-| Overengineering | Abstracciones y patrones sin una necesidad justificada. | Introducir complejidad cuando resuelva un problema real. |
+| <mark>Anemic Domain Model</mark> | <mark>Un modelo de dominio con comportamiento relevante mantiene solo datos y desplaza indiscriminadamente las reglas a servicios.</mark> | <mark>Encapsular invariantes en el dominio cuando sea adecuado.</mark> |
+| <mark>Spaghetti Code</mark> | <mark>Flujo y dependencias difíciles de seguir.</mark> | <mark>Estructurar operaciones, contratos y colaboraciones.</mark> |
+| <mark>Overengineering</mark> | <mark>Abstracciones y patrones sin una necesidad justificada.</mark> | <mark>Introducir complejidad cuando resuelva un problema real.</mark> |
 
 <mark>Un objeto de transporte sin lógica de negocio no constituye por ese hecho un modelo anémico; su responsabilidad es diferente.</mark>
 
@@ -1168,20 +1168,20 @@ Un modelo contiene elementos con significado; un diagrama es una vista parcial d
 
 | Familia | Diagrama | Qué representa |
 | --- | --- | --- |
-| Estructural | Clases | Clasificadores y relaciones estáticas. |
+| <mark>Estructural</mark> | <mark>Clases</mark> | <mark>Clasificadores y relaciones estáticas.</mark> |
 | <mark>Estructural</mark> | <mark>Objetos</mark> | <mark>Instancias y vínculos en un instante.</mark> |
 | <mark>Estructural</mark> | <mark>Componentes</mark> | <mark>Unidades de software e interfaces.</mark> |
-| Estructural | Estructura compuesta | Partes, puertos y conectores internos de un clasificador. |
-| Estructural | Paquetes | Organización lógica y dependencias. |
-| Estructural | Despliegue | Nodos de ejecución y artefactos. |
-| Estructural | Perfiles | Adaptaciones mediante estereotipos y restricciones. |
-| Comportamiento | Casos de uso | Funciones observables desde actores externos. |
-| Comportamiento | Actividades | Flujos de acciones, control y objetos. |
+| <mark>Estructural</mark> | <mark>Estructura compuesta</mark> | <mark>Partes, puertos y conectores internos de un clasificador.</mark> |
+| <mark>Estructural</mark> | <mark>Paquetes</mark> | <mark>Organización lógica y dependencias.</mark> |
+| <mark>Estructural</mark> | <mark>Despliegue</mark> | <mark>Nodos de ejecución y artefactos.</mark> |
+| <mark>Estructural</mark> | <mark>Perfiles</mark> | <mark>Adaptaciones mediante estereotipos y restricciones.</mark> |
+| <mark>Comportamiento</mark> | <mark>Casos de uso</mark> | <mark>Funciones observables desde actores externos.</mark> |
+| <mark>Comportamiento</mark> | <mark>Actividades</mark> | <mark>Flujos de acciones, control y objetos.</mark> |
 | <mark>Comportamiento</mark> | <mark>Máquina de estados</mark> | <mark>Estados y transiciones de una entidad.</mark> |
-| Interacción | Secuencia | Orden temporal de mensajes. |
+| <mark>Interacción</mark> | <mark>Secuencia</mark> | <mark>Orden temporal de mensajes.</mark> |
 | <mark>Interacción</mark> | <mark>Comunicación</mark> | <mark>Vínculos y mensajes numerados.</mark> |
 | <mark>Interacción</mark> | <mark>Visión general de interacción</mark> | <mark>Flujo de control entre interacciones.</mark> |
-| Interacción | Temporización | Cambios de estado o valor a lo largo del tiempo. |
+| <mark>Interacción</mark> | <mark>Temporización</mark> | <mark>Cambios de estado o valor a lo largo del tiempo.</mark> |
 
 <mark>UML 2.5.1: 14 tipos de diagramas, 7 estructurales y 7 de comportamiento (3 generales y 4 de interacción).</mark>
 
@@ -1204,10 +1204,10 @@ ISO/IEC 19501:2005 corresponde a UML 1.4.2. ISO/IEC 19505-1:2012 (Infrastructure
 
 | Mecanismo | Finalidad | Ejemplo |
 | --- | --- | --- |
-| Estereotipo | Especializar el uso de una metaclase mediante un perfil. | «entity» para una clase del dominio. |
-| Valor etiquetado | Valor de una propiedad de un estereotipo aplicado. | {procesadores=3}, si el perfil define esa propiedad. |
-| Restricción | Expresar una condición del modelo. | {ordered} en un extremo de asociación. |
-| Perfil | Agrupar extensiones de UML para un dominio o plataforma. | Perfil para componentes de una tecnología. |
+| <mark>Estereotipo</mark> | <mark>Especializar el uso de una metaclase mediante un perfil.</mark> | <mark>«entity» para una clase del dominio.</mark> |
+| <mark>Valor etiquetado</mark> | <mark>Valor de una propiedad de un estereotipo aplicado.</mark> | <mark>{procesadores=3}, si el perfil define esa propiedad.</mark> |
+| <mark>Restricción</mark> | <mark>Expresar una condición del modelo.</mark> | <mark>{ordered} en un extremo de asociación.</mark> |
+| <mark>Perfil</mark> | <mark>Agrupar extensiones de UML para un dominio o plataforma.</mark> | <mark>Perfil para componentes de una tecnología.</mark> |
 
 <mark>OCL (Object Constraint Language) es un lenguaje declarativo de OMG para expresar restricciones y consultas sobre modelos UML.</mark> No modifica el modelo. Una invariante debe cumplirse en los estados válidos de un objeto; una precondición debe cumplirse antes de ejecutar una operación y una postcondición describe el resultado esperado tras su ejecución normal.
 
@@ -1219,7 +1219,7 @@ Por ejemplo, una matrícula puede tener como invariante que su nota, cuando est�
 
 | Modelo | Finalidad |
 | --- | --- |
-| CIM (Computation Independent Model) | Requisitos y contexto del negocio sin especificar la computación. |
+| <mark>CIM (Computation Independent Model)</mark> | <mark>Requisitos y contexto del negocio sin especificar la computación.</mark> |
 | <mark>PIM (Platform Independent Model)</mark> | <mark>Estructura y comportamiento independientes de una plataforma determinada.</mark> |
 | <mark>PSM (Platform Specific Model)</mark> | <mark>Modelo que incorpora decisiones de una plataforma concreta.</mark> |
 
@@ -1272,13 +1272,13 @@ En notación UML textual un atributo se escribe visibilidad nombre: Tipo y una o
 
 | Notación UML | Significado |
 | --- | --- |
-| `- nota: Integer [0..1]` | Atributo privado y opcional. |
-| `+ calificar(nuevaNota: Integer): void` | Operación pública, con entrada y sin retorno ordinario. |
-| `+ estaAprobada(): Boolean` | Operación pública que devuelve un lógico. |
-| `# calcular(): Real` | Operación protegida. |
-| `~ validar(): Boolean` | Visibilidad de paquete. |
-| `/ total: Real` | Propiedad derivada. |
-| `{readOnly}` | Propiedad de solo lectura según el modelo. |
+| <mark>`- nota: Integer [0..1]`</mark> | <mark>Atributo privado y opcional.</mark> |
+| <mark>`+ calificar(nuevaNota: Integer): void`</mark> | <mark>Operación pública, con entrada y sin retorno ordinario.</mark> |
+| <mark>`+ estaAprobada(): Boolean`</mark> | <mark>Operación pública que devuelve un lógico.</mark> |
+| <mark>`# calcular(): Real`</mark> | <mark>Operación protegida.</mark> |
+| <mark>`~ validar(): Boolean`</mark> | <mark>Visibilidad de paquete.</mark> |
+| <mark>`/ total: Real`</mark> | <mark>Propiedad derivada.</mark> |
+| <mark>`{readOnly}`</mark> | <mark>Propiedad de solo lectura según el modelo.</mark> |
 
 <mark>En UML un miembro estático se subraya; una clase u operación abstracta se escribe en cursiva o se indica su abstracción.</mark> Mermaid utiliza el sufijo `$` para miembro estático y `*` para operación abstracta. Una interfaz se reconoce por «interface» o mediante el símbolo circular de interfaz provista en determinadas vistas.
 
@@ -1306,12 +1306,12 @@ En notación UML textual un atributo se escribe visibilidad nombre: Tipo y una o
 
 | Multiplicidad | Límites (mín.–máx.) | Interpretación |
 | --- | --- | --- |
-| 1 | 1–1 | Exactamente una. |
-| 0..1 | 0–1 | Opcional, como máximo una. |
-| 0..* o * | 0–ilimitado | Cero o muchas. |
-| 1..* | 1–ilimitado | Una o muchas. |
-| 2..5 | 2–5 | Entre dos y cinco. |
-| 3 | 3–3 | Exactamente tres. |
+| <mark>1</mark> | <mark>1–1</mark> | <mark>Exactamente una.</mark> |
+| <mark>0..1</mark> | <mark>0–1</mark> | <mark>Opcional, como máximo una.</mark> |
+| <mark>0..* o *</mark> | <mark>0–ilimitado</mark> | <mark>Cero o muchas.</mark> |
+| <mark>1..*</mark> | <mark>1–ilimitado</mark> | <mark>Una o muchas.</mark> |
+| <mark>2..5</mark> | <mark>2–5</mark> | <mark>Entre dos y cinco.</mark> |
+| <mark>3</mark> | <mark>3–3</mark> | <mark>Exactamente tres.</mark> |
 
 El asterisco indica límite superior ilimitado en el modelo (sin máximo finito). Una multiplicidad no se deduce del número de objetos presentes en una captura concreta. Si se omite una multiplicidad en un diagrama de asociación, puede haberse omitido gráficamente; no debe inferirse una regla de negocio sin información suficiente.
 
@@ -1433,11 +1433,11 @@ El rombo negro se coloca junto a Expediente. Una Anotacion pertenece en este mod
 
 | Criterio | Asociación | Agregación | Composición |
 | --- | --- | --- | --- |
-| Vínculo estructural | Sí. | Sí. | Sí. |
-| Todo-parte declarado | No necesariamente. | Sí. | Sí. |
-| Rombo | Ninguno. | Hueco. | Negro. |
-| Exclusividad del compuesto | No impuesta. | No impuesta por UML. | Como máximo un propietario compuesto simultáneo. |
-| Ciclo de vida | Según dominio. | Según dominio. | Se destruyen las partes aún contenidas. |
+| <mark>Vínculo estructural</mark> | <mark>Sí.</mark> | <mark>Sí.</mark> | <mark>Sí.</mark> |
+| <mark>Todo-parte declarado</mark> | <mark>No necesariamente.</mark> | <mark>Sí.</mark> | <mark>Sí.</mark> |
+| <mark>Rombo</mark> | <mark>Ninguno.</mark> | <mark>Hueco.</mark> | <mark>Negro.</mark> |
+| <mark>Exclusividad del compuesto</mark> | <mark>No impuesta.</mark> | <mark>No impuesta por UML.</mark> | <mark>Como máximo un propietario compuesto simultáneo.</mark> |
+| <mark>Ciclo de vida</mark> | <mark>Según dominio.</mark> | <mark>Según dominio.</mark> | <mark>Se destruyen las partes aún contenidas.</mark> |
 
 La composición de objetos en POO (4.3) es más amplia que la composición UML. Una referencia a un repositorio inyectado no implica propiedad compuesta.
 
@@ -1587,15 +1587,15 @@ Una asociación n-aria relaciona tres o más clasificadores simultáneamente, po
 
 | Notación | Implementación Java habitual |
 | --- | --- |
-| Clase concreta | class. |
-| Clase abstracta | abstract class. |
-| Interfaz | interface. |
-| Generalización | extends. |
-| Realización | implements. |
-| Asociación a uno | Campo referencia de tipo correspondiente. |
-| Asociación a muchos | Colección de referencias. |
-| Dependencia | Tipo de parámetro, variable local, llamada u otro uso. |
-| Composición | Control explícito de creación, propiedad y eliminación lógica. |
+| <mark>Clase concreta</mark> | <mark>class.</mark> |
+| <mark>Clase abstracta</mark> | <mark>abstract class.</mark> |
+| <mark>Interfaz</mark> | <mark>interface.</mark> |
+| <mark>Generalización</mark> | <mark>extends.</mark> |
+| <mark>Realización</mark> | <mark>implements.</mark> |
+| <mark>Asociación a uno</mark> | <mark>Campo referencia de tipo correspondiente.</mark> |
+| <mark>Asociación a muchos</mark> | <mark>Colección de referencias.</mark> |
+| <mark>Dependencia</mark> | <mark>Tipo de parámetro, variable local, llamada u otro uso.</mark> |
+| <mark>Composición</mark> | <mark>Control explícito de creación, propiedad y eliminación lógica.</mark> |
 
 <mark>Los campos y colecciones no garantizan por sí solos las multiplicidades. Para 1 se exige una referencia válida; para 1..* debe impedirse que la colección quede vacía; para 0..1 se admite ausencia; para 2..5 se verifican ambos límites.</mark> El lenguaje Java no impide compartir una referencia a una parte por el mero hecho de guardarla en un campo private.
 
@@ -1853,9 +1853,9 @@ En el ejemplo se valida disponibilidad. Si no hay plazas se informa del rechazo;
 
 | Diagrama | Elementos y aplicación |
 | --- | --- |
-| Comunicación | Participantes y vínculos con mensajes numerados, por ejemplo 1: calificar, 1.1: buscar, 1.2: guardar. Destaca la colaboración estructural. |
-| Visión general de interacción | Nodos de control que referencian interacciones completas; combina el flujo de actividad con interacciones. |
-| Temporización | Líneas temporales con estados o valores y restricciones temporales; útil para protocolos y sistemas de tiempo real. |
+| <mark>Comunicación</mark> | <mark>Participantes y vínculos con mensajes numerados, por ejemplo 1: calificar, 1.1: buscar, 1.2: guardar. Destaca la colaboración estructural.</mark> |
+| <mark>Visión general de interacción</mark> | <mark>Nodos de control que referencian interacciones completas; combina el flujo de actividad con interacciones.</mark> |
+| <mark>Temporización</mark> | <mark>Líneas temporales con estados o valores y restricciones temporales; útil para protocolos y sistemas de tiempo real.</mark> |
 
 <mark>Secuencia destaca el orden de mensajes; comunicación (colaboración en UML 1.x), los vínculos. Ambos pueden describir una interacción. Temporización representa cambios y restricciones temporales; la distancia vertical de secuencia no mide tiempo real.</mark>
 
@@ -1901,9 +1901,9 @@ El catálogo clásico de Gamma, Helm, Johnson y Vlissides (Gang of Four, GoF) re
 
 | Familia | Finalidad |
 | --- | --- |
-| Creacionales (5) | Controlar cómo se crean objetos. |
-| Estructurales (7) | Organizar clases y objetos en estructuras mayores. |
-| Comportamiento (11) | Distribuir responsabilidades y coordinar colaboraciones. |
+| <mark>Creacionales (5)</mark> | <mark>Controlar cómo se crean objetos.</mark> |
+| <mark>Estructurales (7)</mark> | <mark>Organizar clases y objetos en estructuras mayores.</mark> |
+| <mark>Comportamiento (11)</mark> | <mark>Distribuir responsabilidades y coordinar colaboraciones.</mark> |
 
 Además del nivel de diseño, existen patrones de análisis (estructuras conceptuales recurrentes, como cantidad con valor y unidad) y patrones arquitectónicos (organización de subsistemas).
 
@@ -2630,9 +2630,9 @@ classDiagram
 
 | Estado actual | Abono total | Estado posterior |
 | --- | --- | --- |
-| <mark>Emitida</mark> | <mark>Aceptar abono.</mark> | <mark>Pagada</mark> |
-| <mark>Pagada</mark> | <mark>Rechazar abono duplicado.</mark> | <mark>Pagada</mark> |
-| <mark>Anulada</mark> | <mark>Rechazar abono.</mark> | <mark>Anulada</mark> |
+| Emitida | Aceptar abono. | Pagada |
+| Pagada | Rechazar abono duplicado. | Pagada |
+| Anulada | Rechazar abono. | Anulada |
 
 El contexto delega abonar al estado actual. Emitida realiza la transición a Pagada, mientras las demás rechazan la operación. <mark>El modelo omite abonos parciales. Una máquina de estados expresa transiciones; State es una posible implementación de ese comportamiento. A diferencia de Strategy, el cambio de estado forma parte del ciclo de vida del contexto.</mark>
 
@@ -2749,17 +2749,17 @@ Repository abstrae colecciones del dominio; DAO encapsula acceso a datos; DTO (D
 
 | Patrón | Organización y finalidad |
 | --- | --- |
-| Layered | Capas con dependencias reguladas; las variantes estrictas limitan el acceso a capas adyacentes. |
-| Client-Server | Clientes solicitan servicios a servidores. |
-| Master-Worker (Master-Slave, denominación histórica) | Un coordinador distribuye tareas y reúne resultados de trabajadores. |
-| Pipe and Filter | Filtros sucesivos transforman datos que circulan por conductos. |
-| Broker | Un intermediario facilita la comunicación distribuida. |
-| Peer-to-Peer | Nodos que pueden actuar como proveedores y consumidores. |
-| Event Bus | Productores emiten eventos y consumidores se suscriben. |
+| <mark>Layered</mark> | <mark>Capas con dependencias reguladas; las variantes estrictas limitan el acceso a capas adyacentes.</mark> |
+| <mark>Client-Server</mark> | <mark>Clientes solicitan servicios a servidores.</mark> |
+| <mark>Master-Worker (Master-Slave, denominación histórica)</mark> | <mark>Un coordinador distribuye tareas y reúne resultados de trabajadores.</mark> |
+| <mark>Pipe and Filter</mark> | <mark>Filtros sucesivos transforman datos que circulan por conductos.</mark> |
+| <mark>Broker</mark> | <mark>Un intermediario facilita la comunicación distribuida.</mark> |
+| <mark>Peer-to-Peer</mark> | <mark>Nodos que pueden actuar como proveedores y consumidores.</mark> |
+| <mark>Event Bus</mark> | <mark>Productores emiten eventos y consumidores se suscriben.</mark> |
 | <mark>MVC, MVP y MVVM</mark> | <mark>Separan la lógica de presentación de la lógica de negocio.</mark> |
-| Arquitectura hexagonal (Ports and Adapters) | Aísla la lógica de negocio de tecnologías externas mediante puertos y adaptadores (tema 6). |
-| Blackboard | Componentes especializados colaboran sobre un espacio común de conocimiento. |
-| Interpreter (nivel arquitectónico) | Organiza la ejecución alrededor de la interpretación de un lenguaje. |
+| <mark>Arquitectura hexagonal (Ports and Adapters)</mark> | <mark>Aísla la lógica de negocio de tecnologías externas mediante puertos y adaptadores (tema 6).</mark> |
+| <mark>Blackboard</mark> | <mark>Componentes especializados colaboran sobre un espacio común de conocimiento.</mark> |
+| <mark>Interpreter (nivel arquitectónico)</mark> | <mark>Organiza la ejecución alrededor de la interpretación de un lenguaje.</mark> |
 
 Interpreter también es un patrón GoF. Event Bus desacopla productores y consumidores; ESB (Enterprise Service Bus) integra, enruta y transforma mensajes entre sistemas.
 
@@ -2769,9 +2769,9 @@ Interpreter también es un patrón GoF. Event Bus desacopla productores y consum
 | --- | --- | --- |
 | <mark>MVC (Model-View-Controller, modelo-vista-controlador)</mark> | <mark>Controller: recibe acciones, consulta o modifica el modelo y coordina la presentación.</mark> | <mark>En ASP.NET Core MVC o Spring MVC, al solicitar un expediente, el controlador obtiene sus datos y selecciona la vista que los muestra.</mark> |
 | <mark>MVP (Model-View-Presenter, modelo-vista-presentador)</mark> | <mark>Presenter: contiene la lógica de presentación y coordina la vista mediante una interfaz. El modelo no depende de la vista.</mark> | <mark>Al pulsar Buscar, la vista delega en el presentador, que consulta el modelo y pide a la vista mostrar el resultado.</mark> |
-| MVVM (Model-View-ViewModel, modelo-vista-modelo de vista) | ViewModel: expone propiedades con el estado de presentación y acciones o comandos; no necesita conocer los controles concretos de la vista. | Al pulsar Buscar, un comando del ViewModel obtiene los datos y modifica una propiedad enlazada a la interfaz, que refleja el cambio. |
+| <mark>MVVM (Model-View-ViewModel, modelo-vista-modelo de vista)</mark> | <mark>ViewModel: expone propiedades con el estado de presentación y acciones o comandos; no necesita conocer los controles concretos de la vista.</mark> | <mark>Al pulsar Buscar, un comando del ViewModel obtiene los datos y modifica una propiedad enlazada a la interfaz, que refleja el cambio.</mark> |
 
-<mark>En MVP, la variante vista pasiva (Passive View) delega también la actualización de la interfaz en el presentador; otras variantes permiten que la vista realice parte de esa tarea.</mark> En MVVM, el enlace de datos (data binding) conecta propiedades de la vista y del ViewModel, y puede ser unidireccional o bidireccional. WPF y .NET MAUI son ejemplos de tecnologías que permiten aplicar MVVM mediante XAML (tema 5, apartado 9.4). La separación facilita probar la lógica de presentación sin ejecutar los controles gráficos.
+En <mark>MVP</mark>, la variante <mark>vista pasiva (Passive View) delega también la actualización de la interfaz en el presentador</mark>; otras variantes permiten que la vista realice parte de esa tarea. <mark>En MVVM, el enlace de datos (data binding) conecta propiedades de la vista y del ViewModel</mark>, y puede ser <mark>unidireccional o bidireccional</mark>. <mark>WPF y .NET MAUI</mark> son ejemplos de tecnologías que permiten aplicar MVVM mediante XAML (tema 5, apartado 9.4). La separación facilita probar la lógica de presentación sin ejecutar los controles gráficos.
 
 #### 9.6.2. Patrones de aplicaciones empresariales
 
@@ -2779,12 +2779,12 @@ El catálogo histórico Core J2EE Patterns incluye patrones aplicados a sistemas
 
 | Patrón | Aplicación |
 | --- | --- |
-| Intercepting Filter | Preprocesar o posprocesar solicitudes mediante filtros reutilizables, por ejemplo autenticación. |
-| Composite View | Construir una vista compleja mediante vistas parciales reutilizables. |
-| Front Controller | Centralizar la recepción y distribución de solicitudes de presentación. |
-| DAO | Separar persistencia de lógica de negocio. |
-| Data Mapper | Transferir datos entre objetos y almacenamiento sin exigir que el objeto conozca el mapeo. |
-| Active Record | Representar datos y operaciones de persistencia en el propio objeto. |
+| <mark>Intercepting Filter</mark> | <mark>Preprocesar o posprocesar solicitudes mediante filtros reutilizables, por ejemplo autenticación.</mark> |
+| <mark>Composite View</mark> | <mark>Construir una vista compleja mediante vistas parciales reutilizables.</mark> |
+| <mark>Front Controller</mark> | <mark>Centralizar la recepción y distribución de solicitudes de presentación.</mark> |
+| <mark>DAO</mark> | <mark>Separar persistencia de lógica de negocio.</mark> |
+| <mark>Data Mapper</mark> | <mark>Transferir datos entre objetos y almacenamiento sin exigir que el objeto conozca el mapeo.</mark> |
+| <mark>Active Record</mark> | <mark>Representar datos y operaciones de persistencia en el propio objeto.</mark> |
 
 Data Mapper y Active Record son patrones de persistencia adicionales, no entradas del catálogo GoF ni del catálogo Core J2EE.
 

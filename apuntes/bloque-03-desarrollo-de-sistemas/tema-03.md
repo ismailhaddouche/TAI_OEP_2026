@@ -12,11 +12,11 @@ Un lenguaje de interrogación permite solicitar información almacenada en una b
 
 | Lenguaje o mecanismo | Características |
 | --- | --- |
-| Álgebra relacional | Operaciones formales sobre relaciones; expresa transformaciones como selección, proyección y reunión. |
-| Cálculo relacional | Expresa las propiedades que deben satisfacer los resultados. |
-| SQL | Lenguaje declarativo de uso general en SGBD relacionales. |
-| QBE (Query by Example) | Interrogación mediante plantillas o ejemplos visuales. |
-| Extensiones procedimentales de SQL | Incorporan control de flujo y programación de rutinas en el servidor. |
+| <mark>Álgebra relacional</mark> | <mark>Operaciones formales sobre relaciones; expresa transformaciones como selección, proyección y reunión.</mark> |
+| <mark>Cálculo relacional</mark> | <mark>Expresa las propiedades que deben satisfacer los resultados.</mark> |
+| <mark>SQL</mark> | <mark>Lenguaje declarativo de uso general en SGBD relacionales.</mark> |
+| <mark>QBE (Query by Example)</mark> | <mark>Interrogación mediante plantillas o ejemplos visuales.</mark> |
+| <mark>Extensiones procedimentales de SQL</mark> | <mark>Incorporan control de flujo y programación de rutinas en el servidor.</mark> |
 
 SQL trabaja habitualmente con multiconjuntos de filas: los duplicados pueden mantenerse, a diferencia de las relaciones matemáticas clásicas. No se garantiza el orden de las filas sin una ordenación explícita.
 
@@ -41,38 +41,38 @@ En **Redis**, `SET sesion:42 activa NX EX 60` asigna el valor y la caducidad sol
 
 | Tipo de valor de Redis | Comandos de acceso |
 | --- | --- |
-| Cadena | `SET` y `GET` escriben y recuperan el valor. |
-| Lista | `LPUSH` inserta al principio y `LRANGE` lee posiciones desde cero, con ambos extremos incluidos. |
-| Conjunto | `SADD` añade miembros y `SMEMBERS` devuelve todos sus miembros. |
-| Hash | `HSET` escribe un campo y `HGET` lo lee. |
-| Conjunto ordenado | `ZADD` añade un miembro o actualiza su puntuación y `ZRANGE` recupera miembros según el intervalo pedido. |
+| <mark>Cadena</mark> | <mark>`SET` y `GET` escriben y recuperan el valor.</mark> |
+| <mark>Lista</mark> | <mark>`LPUSH` inserta al principio y `LRANGE` lee posiciones desde cero, con ambos extremos incluidos.</mark> |
+| <mark>Conjunto</mark> | <mark>`SADD` añade miembros y `SMEMBERS` devuelve todos sus miembros.</mark> |
+| <mark>Hash</mark> | <mark>`HSET` escribe un campo y `HGET` lo lee.</mark> |
+| <mark>Conjunto ordenado</mark> | <mark>`ZADD` añade un miembro o actualiza su puntuación y `ZRANGE` recupera miembros según el intervalo pedido.</mark> |
 
 En **Cassandra**, `PRIMARY KEY ((centro, equipo), instante)` declara en CQL una clave de partición compuesta por `centro` y `equipo`. La columna de agrupación `instante` ordena las filas dentro de cada partición. En **Neo4j**, Cypher consulta patrones de nodos y relaciones. SPARQL consulta grafos RDF.
 
 ### 1.2. ANSI SQL e ISO/IEC 9075
 
-<mark>ANSI (American National Standards Institute) adoptó el estándar SQL en 1986; posteriormente se publicó como norma internacional ISO. La familia ISO/IEC 9075 define el lenguaje SQL y sus distintas partes. La edición SQL:2023 incluye la parte 2, SQL/Foundation (ISO/IEC 9075-2:2023).</mark>
+<mark>ANSI (American National Standards Institute) adoptó el estándar SQL en 1986</mark>; posteriormente se publicó como norma internacional ISO. La familia <mark>ISO/IEC 9075</mark> define el lenguaje SQL y sus distintas partes. La edición <mark>SQL:2023</mark> incluye la parte 2, SQL/Foundation (ISO/IEC 9075-2:2023).
 
 | Edición | Evolución destacada |
 | --- | --- |
-| SQL-86 y SQL-89 | Primeras especificaciones y evolución de las restricciones de integridad. |
-| SQL-92 | Ampliación de tipos, consultas, reuniones e integridad. Sus niveles de conformidad, de menor a mayor cobertura, son Entry, Intermediate y Full. |
-| SQL:1999 | Consultas recursivas, tipos y capacidades objeto-relacionales, ampliación de rutinas y disparadores. |
-| SQL:2003 | Funciones de ventana, secuencias y SQL/XML. |
-| SQL:2006 | Ampliaciones de la integración XML. |
-| SQL:2008 | Incorpora, entre otras instrucciones, `TRUNCATE TABLE`. |
-| SQL:2011 | Capacidades temporales y otras ampliaciones. |
-| SQL:2016 | Entre otras novedades, soporte de consultas y operaciones sobre JSON. |
+| <mark>SQL-86 y SQL-89</mark> | <mark>Primeras especificaciones y evolución de las restricciones de integridad.</mark> |
+| <mark>SQL-92</mark> | <mark>Ampliación de tipos, consultas, reuniones e integridad. Sus niveles de conformidad, de menor a mayor cobertura, son Entry, Intermediate y Full.</mark> |
+| <mark>SQL:1999</mark> | <mark>Consultas recursivas, tipos y capacidades objeto-relacionales, ampliación de rutinas y disparadores.</mark> |
+| <mark>SQL:2003</mark> | <mark>Funciones de ventana, secuencias y SQL/XML.</mark> |
+| <mark>SQL:2006</mark> | <mark>Ampliaciones de la integración XML.</mark> |
+| <mark>SQL:2008</mark> | <mark>Incorpora, entre otras instrucciones, `TRUNCATE TABLE`.</mark> |
+| <mark>SQL:2011</mark> | <mark>Capacidades temporales y otras ampliaciones.</mark> |
+| <mark>SQL:2016</mark> | <mark>Entre otras novedades, soporte de consultas y operaciones sobre JSON.</mark> |
 | <mark>SQL:2023</mark> | <mark>Evolución de SQL/JSON y consultas sobre grafos de propiedades mediante SQL/PGQ.</mark> |
 
 | Parte de la familia | Finalidad |
 | --- | --- |
-| SQL/Framework | Marco general y organización del estándar. |
-| SQL/Foundation | Estructuras de datos, expresiones y operaciones fundamentales. |
-| SQL/CLI | Interfaz de llamada al lenguaje. |
-| SQL/PSM | Módulos almacenados persistentes y programación procedimental. |
-| SQL/MED | Gestión de datos externos. |
-| SQL/XML | Integración de SQL y XML. |
+| <mark>SQL/Framework</mark> | <mark>Marco general y organización del estándar.</mark> |
+| <mark>SQL/Foundation</mark> | <mark>Estructuras de datos, expresiones y operaciones fundamentales.</mark> |
+| <mark>SQL/CLI</mark> | <mark>Interfaz de llamada al lenguaje.</mark> |
+| <mark>SQL/PSM</mark> | <mark>Módulos almacenados persistentes y programación procedimental.</mark> |
+| <mark>SQL/MED</mark> | <mark>Gestión de datos externos.</mark> |
+| <mark>SQL/XML</mark> | <mark>Integración de SQL y XML.</mark> |
 | <mark>SQL/PGQ</mark> | <mark>Consultas sobre grafos de propiedades.</mark> |
 
 Una edición del estándar no implica que todos los SGBD implementen todas sus características. PostgreSQL, MySQL, Oracle Database y Microsoft SQL Server tienen dialectos propios. Por ejemplo, el concepto de limitar filas existe en todos ellos, pero las formas FETCH FIRST, LIMIT y TOP no son intercambiables universalmente.
@@ -93,18 +93,18 @@ Oracle Database 19c utiliza PL/SQL (Procedural Language/SQL) como extensión pro
 
 ### 1.4. Sintaxis, identificadores y literales
 
-<mark>Las palabras reservadas generalmente no distinguen mayúsculas y minúsculas; se escriben habitualmente en mayúsculas por convención. Los identificadores no delimitados siguen las reglas del motor; el estándar utiliza comillas dobles para identificadores delimitados y comillas simples para literales de texto.</mark>
+Las <mark>palabras reservadas generalmente no distinguen mayúsculas y minúsculas</mark>; se escriben habitualmente en mayúsculas por convención. Los identificadores no delimitados siguen las reglas del motor; el estándar utiliza <mark>comillas dobles para identificadores delimitados</mark> y <mark>comillas simples para literales de texto</mark>.
 
 | Elemento | Ejemplo |
 | --- | --- |
-| Identificador | `nombre_alumno` |
-| Identificador delimitado | `"Nombre completo"` |
-| Cadena | `'Madrid'` |
-| Comilla dentro de cadena | `'O''Brien'` |
-| Número decimal | `7.50` |
-| Fecha estándar | `DATE '2026-03-01'` |
-| Comentario de línea | `-- comentario` |
-| Comentario de bloque | `/* comentario */` |
+| <mark>Identificador</mark> | <mark>`nombre_alumno`</mark> |
+| <mark>Identificador delimitado</mark> | <mark>`"Nombre completo"`</mark> |
+| <mark>Cadena</mark> | <mark>`'Madrid'`</mark> |
+| <mark>Comilla dentro de cadena</mark> | <mark>`'O''Brien'`</mark> |
+| <mark>Número decimal</mark> | <mark>`7.50`</mark> |
+| <mark>Fecha estándar</mark> | <mark>`DATE '2026-03-01'`</mark> |
+| <mark>Comentario de línea</mark> | <mark>`-- comentario`</mark> |
+| <mark>Comentario de bloque</mark> | <mark>`/* comentario */`</mark> |
 
 El punto separa componentes de nombres cualificados, como esquema.tabla o alias.columna. El punto y coma termina instrucciones en los clientes que utilizan esa convención. No debe confundirse una cadena con un identificador.
 
@@ -112,11 +112,11 @@ El punto separa componentes de nombres cualificados, como esquema.tabla o alias.
 
 | Producto | Características |
 | --- | --- |
-| Oracle Database | SGBD cliente-servidor; extensión PL/SQL. |
-| Microsoft SQL Server | SGBD cliente-servidor; extensión Transact-SQL. |
-| PostgreSQL | SGBD objeto-relacional de código abierto; PL/pgSQL. |
-| MySQL y MariaDB | SGBD relacionados históricamente, con evolución y dialectos propios. |
-| IBM Db2, Informix y SAP MaxDB | Otros gestores relacionales cliente-servidor. |
+| <mark>Oracle Database</mark> | <mark>SGBD cliente-servidor; extensión PL/SQL.</mark> |
+| <mark>Microsoft SQL Server</mark> | <mark>SGBD cliente-servidor; extensión Transact-SQL.</mark> |
+| <mark>PostgreSQL</mark> | <mark>SGBD objeto-relacional de código abierto; PL/pgSQL.</mark> |
+| <mark>MySQL y MariaDB</mark> | <mark>SGBD relacionados históricamente, con evolución y dialectos propios.</mark> |
+| <mark>IBM Db2, Informix y SAP MaxDB</mark> | <mark>Otros gestores relacionales cliente-servidor.</mark> |
 | <mark>SQLite</mark> | <mark>Motor SQL embebido como biblioteca en el proceso de la aplicación, sin servidor independiente.</mark> |
 
 <mark>SQLite proporciona transacciones ACID, bases en fichero o memoria y ejecución embebida, habitual en aplicaciones móviles (por ejemplo, Android). No incorpora un servidor de base de datos independiente.</mark>
@@ -196,15 +196,15 @@ En Oracle 19c una restricción UNIQUE de una sola columna admite varios NULL. En
 
 | Tipo | Significado |
 | --- | --- |
-| NUMBER(p,s) | Número decimal; precisión máxima de 38 dígitos cuando se especifica p. |
+| <mark>NUMBER(p,s)</mark> | <mark>Número decimal; precisión máxima de 38 dígitos cuando se especifica p.</mark> |
 | <mark>VARCHAR2(n BYTE o CHAR)</mark> | <mark>Texto variable; longitud medida en bytes o caracteres.</mark> |
-| CHAR(n) | Texto de longitud fija, con relleno. |
-| DATE | Fecha y hora hasta segundos, sin zona horaria. |
-| TIMESTAMP | Fecha y hora con fracciones de segundo. |
-| TIMESTAMP WITH TIME ZONE | Incluye información de zona horaria. |
-| BINARY_FLOAT, BINARY_DOUBLE | Coma flotante binaria. |
-| RAW, BLOB | Datos binarios. |
-| CLOB, NCLOB | Objetos grandes de texto. |
+| <mark>CHAR(n)</mark> | <mark>Texto de longitud fija, con relleno.</mark> |
+| <mark>DATE</mark> | <mark>Fecha y hora hasta segundos, sin zona horaria.</mark> |
+| <mark>TIMESTAMP</mark> | <mark>Fecha y hora con fracciones de segundo.</mark> |
+| <mark>TIMESTAMP WITH TIME ZONE</mark> | <mark>Incluye información de zona horaria.</mark> |
+| <mark>BINARY_FLOAT, BINARY_DOUBLE</mark> | <mark>Coma flotante binaria.</mark> |
+| <mark>RAW, BLOB</mark> | <mark>Datos binarios.</mark> |
+| <mark>CLOB, NCLOB</mark> | <mark>Objetos grandes de texto.</mark> |
 
 <mark>Oracle 19c admite BOOLEAN en PL/SQL, pero no como tipo de columna SQL; se puede representar un indicador mediante NUMBER(1) con CHECK o CHAR.</mark> No debe confundirse DATE de Oracle con un tipo que almacena exclusivamente la fecha. VARCHAR2 es el tipo de texto variable recomendado en Oracle. El tamaño máximo depende de MAX_STRING_SIZE y del contexto SQL o PL/SQL.
 
@@ -327,18 +327,18 @@ ALTER TABLE añade, cambia o elimina columnas y restricciones. La sintaxis depen
 
 ### 2.5. Objetos de esquema, secuencias e identidades
 
-<mark>En Oracle, cada usuario posee un esquema del mismo nombre, que agrupa sus objetos. CREATE SCHEMA en Oracle no crea un usuario ni un espacio de nombres independiente como en PostgreSQL; permite agrupar determinadas creaciones y concesiones en un esquema existente.</mark>
+En Oracle, <mark>cada usuario posee un esquema del mismo nombre</mark>, que agrupa sus objetos. <mark>CREATE SCHEMA en Oracle no crea un usuario ni un espacio de nombres independiente</mark> como en PostgreSQL; permite <mark>agrupar determinadas creaciones y concesiones en un esquema existente</mark>.
 
 | Objeto | Finalidad |
 | --- | --- |
-| TABLE, VIEW | Datos tabulares y consultas almacenadas. |
-| INDEX | Estructura de acceso. |
-| SEQUENCE | Generador numérico independiente. |
-| TYPE | Tipo definido por el usuario. |
-| SYNONYM | Nombre alternativo de un objeto; no concede permisos. |
-| PROCEDURE, FUNCTION, PACKAGE | Unidades de programación almacenadas. |
-| TRIGGER | Acción automática asociada a un evento. |
-| ROLE | Conjunto de privilegios; objeto de seguridad. |
+| <mark>TABLE, VIEW</mark> | <mark>Datos tabulares y consultas almacenadas.</mark> |
+| <mark>INDEX</mark> | <mark>Estructura de acceso.</mark> |
+| <mark>SEQUENCE</mark> | <mark>Generador numérico independiente.</mark> |
+| <mark>TYPE</mark> | <mark>Tipo definido por el usuario.</mark> |
+| <mark>SYNONYM</mark> | <mark>Nombre alternativo de un objeto; no concede permisos.</mark> |
+| <mark>PROCEDURE, FUNCTION, PACKAGE</mark> | <mark>Unidades de programación almacenadas.</mark> |
+| <mark>TRIGGER</mark> | <mark>Acción automática asociada a un evento.</mark> |
+| <mark>ROLE</mark> | <mark>Conjunto de privilegios; objeto de seguridad.</mark> |
 
 DOMAIN es un objeto de restricción reutilizable del estándar, soportado por PostgreSQL, pero no por Oracle 19c mediante CREATE DOMAIN. En Oracle 19c se utilizan tipos y restricciones de columna o tabla según la necesidad.
 
@@ -391,12 +391,12 @@ Oracle utiliza MODIFY para cambiar tipo, valor predeterminado y obligatoriedad. 
 
 | Acción referencial | Efecto |
 | --- | --- |
-| NO ACTION / RESTRICT | Impiden infringir una referencia; difieren en el momento de comprobación según el motor. |
-| CASCADE | Propaga el borrado o la modificación de una clave en motores que lo admiten. |
-| SET NULL | Asigna NULL a columnas dependientes que lo permitan. |
-| SET DEFAULT | Asigna el valor predeterminado, que debe satisfacer la referencia. |
+| <mark>NO ACTION / RESTRICT</mark> | <mark>Impiden infringir una referencia; difieren en el momento de comprobación según el motor.</mark> |
+| <mark>CASCADE</mark> | <mark>Propaga el borrado o la modificación de una clave en motores que lo admiten.</mark> |
+| <mark>SET NULL</mark> | <mark>Asigna NULL a columnas dependientes que lo permitan.</mark> |
+| <mark>SET DEFAULT</mark> | <mark>Asigna el valor predeterminado, que debe satisfacer la referencia.</mark> |
 
-<mark>Oracle 19c permite ON DELETE CASCADE y ON DELETE SET NULL; si no se especifica una acción, impide borrar la fila padre referenciada. No admite ON UPDATE CASCADE ni ON DELETE SET DEFAULT. En el esquema de formación las referencias no incluyen borrado en cascada.</mark>
+<mark>Oracle 19c permite ON DELETE CASCADE y ON DELETE SET NULL</mark>; <mark>si no se especifica una acción, impide borrar la fila padre referenciada</mark>. <mark>No admite ON UPDATE CASCADE ni ON DELETE SET DEFAULT</mark>. En el esquema de formación las referencias no incluyen borrado en cascada.
 
 ## 3. Consultas SELECT, expresiones y filtros
 
@@ -489,13 +489,13 @@ ASC indica ascendente y DESC descendente. Para obtener resultados reproducibles 
 
 | Predicado | Significado |
 | --- | --- |
-| `=`, `<>`, `<`, `<=`, `>`, `>=` | Comparaciones; `<>` es desigualdad estándar. |
-| BETWEEN a AND b | Intervalo inclusivo. |
-| IN (valores) | Coincidencia con alguno de los valores. |
-| LIKE patrón | Comparación mediante patrón de caracteres. |
-| IS NULL / IS NOT NULL | Comprobación de ausencia o presencia de valor. |
-| AND, OR, NOT | Combinación lógica de predicados. |
-| EXISTS | Existencia de filas en una subconsulta. |
+| <mark>`=`, `<>`, `<`, `<=`, `>`, `>=`</mark> | <mark>Comparaciones; `<>` es desigualdad estándar.</mark> |
+| <mark>BETWEEN a AND b</mark> | <mark>Intervalo inclusivo.</mark> |
+| <mark>IN (valores)</mark> | <mark>Coincidencia con alguno de los valores.</mark> |
+| <mark>LIKE patrón</mark> | <mark>Comparación mediante patrón de caracteres.</mark> |
+| <mark>IS NULL / IS NOT NULL</mark> | <mark>Comprobación de ausencia o presencia de valor.</mark> |
+| <mark>AND, OR, NOT</mark> | <mark>Combinación lógica de predicados.</mark> |
+| <mark>EXISTS</mark> | <mark>Existencia de filas en una subconsulta.</mark> |
 
 ```sql
 SELECT id_alumno, id_curso, nota
@@ -515,21 +515,21 @@ ORDER BY id_alumno, id_curso;
 
 | P | NOT P |
 | --- | --- |
-| TRUE | FALSE |
-| FALSE | TRUE |
-| UNKNOWN | UNKNOWN |
+| <mark>TRUE</mark> | <mark>FALSE</mark> |
+| <mark>FALSE</mark> | <mark>TRUE</mark> |
+| <mark>UNKNOWN</mark> | <mark>UNKNOWN</mark> |
 
 | P | Q | P AND Q | P OR Q |
 | --- | --- | --- | --- |
-| TRUE | TRUE | TRUE | TRUE |
-| TRUE | FALSE | FALSE | TRUE |
-| TRUE | UNKNOWN | UNKNOWN | TRUE |
-| FALSE | TRUE | FALSE | TRUE |
-| FALSE | FALSE | FALSE | FALSE |
-| FALSE | UNKNOWN | FALSE | UNKNOWN |
-| UNKNOWN | TRUE | UNKNOWN | TRUE |
-| UNKNOWN | FALSE | FALSE | UNKNOWN |
-| UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN |
+| <mark>TRUE</mark> | <mark>TRUE</mark> | <mark>TRUE</mark> | <mark>TRUE</mark> |
+| <mark>TRUE</mark> | <mark>FALSE</mark> | <mark>FALSE</mark> | <mark>TRUE</mark> |
+| <mark>TRUE</mark> | <mark>UNKNOWN</mark> | <mark>UNKNOWN</mark> | <mark>TRUE</mark> |
+| <mark>FALSE</mark> | <mark>TRUE</mark> | <mark>FALSE</mark> | <mark>TRUE</mark> |
+| <mark>FALSE</mark> | <mark>FALSE</mark> | <mark>FALSE</mark> | <mark>FALSE</mark> |
+| <mark>FALSE</mark> | <mark>UNKNOWN</mark> | <mark>FALSE</mark> | <mark>UNKNOWN</mark> |
+| <mark>UNKNOWN</mark> | <mark>TRUE</mark> | <mark>UNKNOWN</mark> | <mark>TRUE</mark> |
+| <mark>UNKNOWN</mark> | <mark>FALSE</mark> | <mark>FALSE</mark> | <mark>UNKNOWN</mark> |
+| <mark>UNKNOWN</mark> | <mark>UNKNOWN</mark> | <mark>UNKNOWN</mark> | <mark>UNKNOWN</mark> |
 
 ```sql
 SELECT id_alumno
@@ -559,12 +559,12 @@ Una función escalar produce un valor por evaluación. No debe confundirse con u
 
 | Familia | Ejemplos |
 | --- | --- |
-| Numéricas | ABS, ROUND, MOD. |
-| Texto | UPPER, LOWER, CHAR_LENGTH, SUBSTRING, TRIM (formas estándar; Oracle usa LENGTH y SUBSTR). |
-| Conversión | CAST. |
-| Temporales | CURRENT_DATE, CURRENT_TIMESTAMP, EXTRACT. |
-| Nulos | COALESCE, NULLIF. |
-| Condicional | CASE. |
+| <mark>Numéricas</mark> | <mark>ABS, ROUND, MOD.</mark> |
+| <mark>Texto</mark> | <mark>UPPER, LOWER, CHAR_LENGTH, SUBSTRING, TRIM (formas estándar; Oracle usa LENGTH y SUBSTR).</mark> |
+| <mark>Conversión</mark> | <mark>CAST.</mark> |
+| <mark>Temporales</mark> | <mark>CURRENT_DATE, CURRENT_TIMESTAMP, EXTRACT.</mark> |
+| <mark>Nulos</mark> | <mark>COALESCE, NULLIF.</mark> |
+| <mark>Condicional</mark> | <mark>CASE.</mark> |
 
 Los nombres y firmas no son uniformes en todos los motores. CAST(expresión AS tipo) es la forma estándar de conversión explícita.
 
@@ -698,7 +698,7 @@ ORDER BY a.id_alumno, m.id_curso;
 | A3 | C2 | 6 |
 | A4 | NULL | NULL |
 
-A1 aparece dos veces porque tiene dos matrículas. A4 aparece una vez sin curso ni nota: esos nulos los genera el `JOIN`, no proceden de una matrícula guardada. Un `INNER JOIN` omitiría A4.
+<mark>A1 aparece dos veces porque tiene dos matrículas</mark>. <mark>A4 aparece una vez sin curso ni nota</mark>: <mark>esos nulos los genera el `JOIN`</mark>, no proceden de una matrícula guardada. Un <mark>`INNER JOIN` omitiría A4</mark>.
 
 **Representación gráfica de los tipos de JOIN**
 
@@ -713,7 +713,7 @@ Si A contiene los identificadores 1 y 2, y B contiene 2 y 3 (todos únicos y no 
 | <mark>`RIGHT JOIN`</mark> | <mark>(2, 2), (NULL, 3)</mark> |
 | <mark>`FULL OUTER JOIN`</mark> | <mark>(1, NULL), (2, 2), (NULL, 3)</mark> |
 
-`RIGHT JOIN` equivale a intercambiar las fuentes y usar `LEFT JOIN`. MySQL 8.4 no ofrece `FULL OUTER JOIN` nativo. Una reunión combina columnas de filas emparejadas; `UNION` reúne filas de resultados compatibles. Sin `ORDER BY`, no se garantiza el orden.
+<mark>`RIGHT JOIN` equivale a intercambiar las fuentes y usar `LEFT JOIN`</mark>. <mark>MySQL 8.4 no ofrece `FULL OUTER JOIN` nativo</mark>. Una reunión combina columnas de filas emparejadas; <mark>`UNION` reúne filas de resultados compatibles</mark>. <mark>Sin `ORDER BY`, no se garantiza el orden</mark>.
 
 ### 4.4. Diferencia entre ON y WHERE en OUTER JOIN
 
@@ -803,12 +803,12 @@ Resultado: A1-A2 y A3-A4.
 
 | Función | Resultado |
 | --- | --- |
-| COUNT(*) | Número de filas. |
-| COUNT(expresión) | Número de valores no nulos. |
-| COUNT(DISTINCT expresión) | Número de valores distintos no nulos. |
-| SUM | Suma de valores no nulos. |
-| AVG | Media de valores no nulos. |
-| MIN, MAX | Extremos de valores no nulos. |
+| <mark>COUNT(*)</mark> | <mark>Número de filas.</mark> |
+| <mark>COUNT(expresión)</mark> | <mark>Número de valores no nulos.</mark> |
+| <mark>COUNT(DISTINCT expresión)</mark> | <mark>Número de valores distintos no nulos.</mark> |
+| <mark>SUM</mark> | <mark>Suma de valores no nulos.</mark> |
+| <mark>AVG</mark> | <mark>Media de valores no nulos.</mark> |
+| <mark>MIN, MAX</mark> | <mark>Extremos de valores no nulos.</mark> |
 
 ```sql
 SELECT COUNT(*) AS filas, COUNT(email) AS con_correo,
@@ -1126,9 +1126,9 @@ Se actualizaría A1-C1 a 9 y se insertaría A4-C3 con 5. Debe evitarse que varia
 
 | Motor | TRUNCATE y transacciones | Particularidad |
 | --- | --- | --- |
-| PostgreSQL | Puede revertirse dentro de una transacción. | Admite disparadores ON TRUNCATE y opciones RESTART IDENTITY o CONTINUE IDENTITY. |
-| MySQL 8.4 | Produce confirmación implícita; no se deshace con ROLLBACK. | Exige privilegio DROP, reinicia AUTO_INCREMENT y no activa disparadores DELETE. |
-| Oracle Database | No admite ROLLBACK de TRUNCATE de una tabla ordinaria. | Conserva la definición de la tabla e índices, eliminando sus datos. |
+| <mark>PostgreSQL</mark> | <mark>Puede revertirse dentro de una transacción.</mark> | <mark>Admite disparadores ON TRUNCATE y opciones RESTART IDENTITY o CONTINUE IDENTITY.</mark> |
+| <mark>MySQL 8.4</mark> | <mark>Produce confirmación implícita; no se deshace con ROLLBACK.</mark> | <mark>Exige privilegio DROP, reinicia AUTO_INCREMENT y no activa disparadores DELETE.</mark> |
+| <mark>Oracle Database</mark> | <mark>No admite ROLLBACK de TRUNCATE de una tabla ordinaria.</mark> | <mark>Conserva la definición de la tabla e índices, eliminando sus datos.</mark> |
 
 No debe confundirse la atomicidad de determinadas operaciones DDL frente a fallos con la capacidad de revertirlas desde una transacción de usuario.
 
@@ -1351,10 +1351,10 @@ VARIABLE y EXEC son órdenes del cliente; :p_id es una variable de enlace. Devue
 
 | Elemento | Procedimiento | Función |
 | --- | --- | --- |
-| Finalidad habitual | Ejecutar una operación o flujo de trabajo. | Obtener un valor o conjunto de valores. |
-| Invocación | CALL en SQL estándar, PostgreSQL y MySQL; EXEC en SQL Server. | En expresiones o fuentes de consulta cuando el motor lo permite. |
-| Retorno | Parámetros de salida, conjuntos de resultados u otros mecanismos del motor. | Tipo de retorno declarado. |
-| Efectos y transacciones | Dependen del contexto y del motor. | Pueden estar más restringidos por el lenguaje y el contexto. |
+| <mark>Finalidad habitual</mark> | <mark>Ejecutar una operación o flujo de trabajo.</mark> | <mark>Obtener un valor o conjunto de valores.</mark> |
+| <mark>Invocación</mark> | <mark>CALL en SQL estándar, PostgreSQL y MySQL; EXEC en SQL Server.</mark> | <mark>En expresiones o fuentes de consulta cuando el motor lo permite.</mark> |
+| <mark>Retorno</mark> | <mark>Parámetros de salida, conjuntos de resultados u otros mecanismos del motor.</mark> | <mark>Tipo de retorno declarado.</mark> |
+| <mark>Efectos y transacciones</mark> | <mark>Dependen del contexto y del motor.</mark> | <mark>Pueden estar más restringidos por el lenguaje y el contexto.</mark> |
 
 No es correcto afirmar que una función nunca puede modificar datos en ningún SGBD o que todos los procedimientos pueden ejecutar COMMIT en cualquier contexto. Las reglas concretas dependen del motor.
 
@@ -1392,13 +1392,13 @@ END;
 
 | Construcción PL/SQL | Comportamiento |
 | --- | --- |
-| IF ... THEN ... ELSIF ... ELSE ... END IF | Selección de ramas. |
-| CASE ... WHEN ... THEN ... END CASE | Instrucción de selección. |
-| LOOP ... EXIT WHEN ... END LOOP | Repetición con salida explícita. |
-| WHILE ... LOOP ... END LOOP | Comprueba antes de repetir. |
-| FOR i IN a..b LOOP ... END LOOP | Recorre límites enteros inclusivos. |
-| FOR i IN REVERSE a..b LOOP ... END LOOP | Recorre el intervalo de b a a. |
-| CONTINUE | Pasa a la siguiente iteración. |
+| <mark>IF ... THEN ... ELSIF ... ELSE ... END IF</mark> | <mark>Selección de ramas.</mark> |
+| <mark>CASE ... WHEN ... THEN ... END CASE</mark> | <mark>Instrucción de selección.</mark> |
+| <mark>LOOP ... EXIT WHEN ... END LOOP</mark> | <mark>Repetición con salida explícita.</mark> |
+| <mark>WHILE ... LOOP ... END LOOP</mark> | <mark>Comprueba antes de repetir.</mark> |
+| <mark>FOR i IN a..b LOOP ... END LOOP</mark> | <mark>Recorre límites enteros inclusivos.</mark> |
+| <mark>FOR i IN REVERSE a..b LOOP ... END LOOP</mark> | <mark>Recorre el intervalo de b a a.</mark> |
+| <mark>CONTINUE</mark> | <mark>Pasa a la siguiente iteración.</mark> |
 
 ```sql
 DECLARE
@@ -1555,10 +1555,10 @@ ORDER BY id_alumno;
 
 | Atributo | Significado |
 | --- | --- |
-| SQL%FOUND | La última instrucción relevante afectó o recuperó filas. |
-| SQL%NOTFOUND | No afectó o recuperó filas. |
-| SQL%ROWCOUNT | Número de filas afectadas o recuperadas. |
-| SQL%ISOPEN | Siempre FALSE para el cursor SQL implícito. |
+| <mark>SQL%FOUND</mark> | <mark>La última instrucción relevante afectó o recuperó filas.</mark> |
+| <mark>SQL%NOTFOUND</mark> | <mark>No afectó o recuperó filas.</mark> |
+| <mark>SQL%ROWCOUNT</mark> | <mark>Número de filas afectadas o recuperadas.</mark> |
+| <mark>SQL%ISOPEN</mark> | <mark>Siempre FALSE para el cursor SQL implícito.</mark> |
 
 <mark>Deben consultarse los atributos antes de que otra instrucción SQL cambie su valor. SELECT INTO con cero o varias filas se trata mediante excepciones, no comprobando posteriormente SQL%NOTFOUND.</mark>
 
@@ -1803,8 +1803,8 @@ CALL cambiar_nota_pg('A1', 'C1', 9);
 | --- | --- | --- |
 | <mark>Oracle</mark> | <mark>IN OUT</mark> | <mark>SQL%ROWCOUNT; RAISE_APPLICATION_ERROR.</mark> |
 | <mark>PostgreSQL</mark> | <mark>INOUT</mark> | <mark>FOUND indica si se afectaron filas; RAISE EXCEPTION.</mark> |
-| MySQL | INOUT | ROW_COUNT(); SIGNAL y manejadores. |
-| SQL Server | @parámetro OUTPUT | @@ROWCOUNT; THROW y TRY...CATCH. |
+| <mark>MySQL</mark> | <mark>INOUT</mark> | <mark>ROW_COUNT(); SIGNAL y manejadores.</mark> |
+| <mark>SQL Server</mark> | <mark>@parámetro OUTPUT</mark> | <mark>@@ROWCOUNT; THROW y TRY...CATCH.</mark> |
 
 Cada rutina requiere el esquema de su motor. Las variantes no comprueban la ausencia de matrícula.
 
@@ -1859,11 +1859,11 @@ flowchart TD
 
 | Dimensión | Posibilidades |
 | --- | --- |
-| Evento | Inserción, modificación, borrado; otros eventos según el motor. |
-| Momento | BEFORE, AFTER, INSTEAD OF. |
-| Granularidad | Por fila o por instrucción, cuando esté disponible. |
-| Condición | Predicado WHEN o validación dentro del cuerpo. |
-| Acción | Rutina que consulta, valida o modifica datos conforme a las restricciones del producto. |
+| <mark>Evento</mark> | <mark>Inserción, modificación, borrado; otros eventos según el motor.</mark> |
+| <mark>Momento</mark> | <mark>BEFORE, AFTER, INSTEAD OF.</mark> |
+| <mark>Granularidad</mark> | <mark>Por fila o por instrucción, cuando esté disponible.</mark> |
+| <mark>Condición</mark> | <mark>Predicado WHEN o validación dentro del cuerpo.</mark> |
+| <mark>Acción</mark> | <mark>Rutina que consulta, valida o modifica datos conforme a las restricciones del producto.</mark> |
 
 ### 10.2. BEFORE, AFTER e INSTEAD OF
 
@@ -1914,9 +1914,9 @@ El esquema simplifica un DML ordinario con disparadores BEFORE y AFTER. El orden
 
 | Evento por fila | OLD (anterior) | NEW (nuevo) |
 | --- | --- | --- |
-| INSERT | No disponible como fila anterior. | Disponible. |
-| UPDATE | Disponible. | Disponible. |
-| DELETE | Disponible. | No disponible como fila nueva. |
+| <mark>INSERT</mark> | <mark>No disponible como fila anterior.</mark> | <mark>Disponible.</mark> |
+| <mark>UPDATE</mark> | <mark>Disponible.</mark> | <mark>Disponible.</mark> |
+| <mark>DELETE</mark> | <mark>Disponible.</mark> | <mark>No disponible como fila nueva.</mark> |
 
 PostgreSQL y MySQL utilizan OLD y NEW en disparadores por fila. Oracle utiliza :OLD y :NEW en PL/SQL. SQL Server utiliza las tablas lógicas deleted e inserted, que contienen todas las filas afectadas, no una única fila.
 
@@ -2019,10 +2019,10 @@ La consulta devuelve REDES. El disparador inserta en la tabla base en lugar de e
 
 | Característica | PostgreSQL | MySQL 8.4 | Oracle | SQL Server |
 | --- | --- | --- | --- | --- |
-| <mark>BEFORE / AFTER DML</mark> | <mark>Sí</mark> | <mark>Sí</mark> | <mark>Sí</mark> | <mark>AFTER, no BEFORE DML</mark> |
+| BEFORE / AFTER DML | Sí | Sí | Sí | AFTER, no BEFORE DML |
 | INSTEAD OF | Vistas, por fila | No | Vistas según tipo | Tablas y vistas según restricciones |
 | Granularidad DML | Fila e instrucción | Fila | Fila e instrucción | Instrucción |
-| <mark>Valores de cambio</mark> | <mark>OLD, NEW</mark> | <mark>OLD, NEW</mark> | <mark>:OLD, :NEW</mark> | <mark>deleted, inserted</mark> |
+| Valores de cambio | OLD, NEW | OLD, NEW | :OLD, :NEW | deleted, inserted |
 | DDL | Event triggers específicos | No como trigger DML | Disparadores de sistema/DDL | DDL triggers |
 
 <mark>En SQL Server, una actualización masiva debe tratar las tablas inserted y deleted como conjuntos. Supuesto: identificadores de matrícula inmutables y tabla histórica en SQL Server con las columnas indicadas y un valor predeterminado para la fecha.</mark>
@@ -2067,10 +2067,10 @@ Las restricciones declarativas PRIMARY KEY, FOREIGN KEY, UNIQUE y CHECK son pref
 
 | Objeto | Activación | Ejemplo |
 | --- | --- | --- |
-| Procedimiento | Invocación explícita. | Cambiar una nota. |
-| Disparador DML | Operación sobre datos. | Registrar cambios de nota. |
-| Disparador DDL o de sistema | Evento del gestor soportado. | Registrar creación de objetos. |
-| Evento programado | Calendario o intervalo temporal. | Generar un resumen cada día. |
+| <mark>Procedimiento</mark> | <mark>Invocación explícita.</mark> | <mark>Cambiar una nota.</mark> |
+| <mark>Disparador DML</mark> | <mark>Operación sobre datos.</mark> | <mark>Registrar cambios de nota.</mark> |
+| <mark>Disparador DDL o de sistema</mark> | <mark>Evento del gestor soportado.</mark> | <mark>Registrar creación de objetos.</mark> |
+| <mark>Evento programado</mark> | <mark>Calendario o intervalo temporal.</mark> | <mark>Generar un resumen cada día.</mark> |
 
 ### 11.2. Oracle DBMS_SCHEDULER
 
@@ -2185,8 +2185,8 @@ Son operaciones de consulta y mantenimiento de ese evento de práctica. Activar 
 | --- | --- | --- |
 | <mark>MySQL</mark> | <mark>Event Scheduler y CREATE EVENT.</mark> | <mark>Disparadores DML.</mark> |
 | <mark>PostgreSQL</mark> | <mark>Planificador externo o extensión instalada como pg_cron.</mark> | <mark>CREATE EVENT TRIGGER para eventos específicos del servidor.</mark> |
-| Oracle Database | DBMS_SCHEDULER y trabajos (jobs). | Disparadores DDL y del sistema. |
-| SQL Server | SQL Server Agent, según edición y entorno. | Disparadores DDL y de inicio de sesión. |
+| <mark>Oracle Database</mark> | <mark>DBMS_SCHEDULER y trabajos (jobs).</mark> | <mark>Disparadores DDL y del sistema.</mark> |
+| <mark>SQL Server</mark> | <mark>SQL Server Agent, según edición y entorno.</mark> | <mark>Disparadores DDL y de inicio de sesión.</mark> |
 
 <mark>PostgreSQL CREATE EVENT TRIGGER no programa una fecha ni una periodicidad. Se vincula a eventos específicos, por ejemplo ddl_command_start o ddl_command_end. Requiere privilegios adecuados; en PostgreSQL la creación de event triggers está reservada a superusuarios.</mark>
 
@@ -2249,14 +2249,14 @@ ORDER BY id_curso, id_alumno;
 
 | Requisito | Construcción adecuada |
 | --- | --- |
-| Conservar centros o alumnos sin coincidencia | LEFT JOIN desde la entidad que debe conservarse. |
-| Contar entidades sin duplicarlas por sus dependientes | COUNT(DISTINCT clave). |
-| Encontrar alumnos sin matrícula | NOT EXISTS correlacionado. |
-| Filtrar grupos por número de filas | HAVING. |
-| Seleccionar las mejores notas incluyendo empates | RANK o DENSE_RANK en una CTE y filtro exterior. |
-| Actualizar una nota con validación explícita | Procedimiento y restricciones. |
-| Registrar cambios automáticamente | Disparador AFTER UPDATE. |
-| Ejecutar un control periódico | Planificador de tareas. |
+| <mark>Conservar centros o alumnos sin coincidencia</mark> | <mark>LEFT JOIN desde la entidad que debe conservarse.</mark> |
+| <mark>Contar entidades sin duplicarlas por sus dependientes</mark> | <mark>COUNT(DISTINCT clave).</mark> |
+| <mark>Encontrar alumnos sin matrícula</mark> | <mark>NOT EXISTS correlacionado.</mark> |
+| <mark>Filtrar grupos por número de filas</mark> | <mark>HAVING.</mark> |
+| <mark>Seleccionar las mejores notas incluyendo empates</mark> | <mark>RANK o DENSE_RANK en una CTE y filtro exterior.</mark> |
+| <mark>Actualizar una nota con validación explícita</mark> | <mark>Procedimiento y restricciones.</mark> |
+| <mark>Registrar cambios automáticamente</mark> | <mark>Disparador AFTER UPDATE.</mark> |
+| <mark>Ejecutar un control periódico</mark> | <mark>Planificador de tareas.</mark> |
 
 <mark>El diseño de consultas debe partir de la unidad que representa cada fila del resultado. Una reunión puede multiplicar filas; una agregación puede reducirlas; una función de ventana puede conservarlas. La combinación correcta depende del significado solicitado, no solo de que la instrucción sea sintácticamente válida.</mark>
 

@@ -10,13 +10,13 @@
 
 | Función | Responsabilidad |
 | --- | --- |
-| Gestión del procesador | Planificar la ejecución de procesos e hilos. |
-| Gestión de memoria | Asignar, proteger y recuperar memoria; traducir direcciones. |
-| Gestión de entrada/salida | Coordinar dispositivos, controladores y transferencias. |
-| Gestión de archivos | Organizar datos persistentes, directorios, accesos y permisos. |
-| Seguridad | Identificar usuarios, controlar accesos y aislar procesos. |
-| Comunicaciones | Proporcionar servicios de red y comunicación entre procesos. |
-| Interfaz de usuario | Facilitar el uso mediante consola, interfaz gráfica o API. |
+| <mark>Gestión del procesador</mark> | <mark>Planificar la ejecución de procesos e hilos.</mark> |
+| <mark>Gestión de memoria</mark> | <mark>Asignar, proteger y recuperar memoria; traducir direcciones.</mark> |
+| <mark>Gestión de entrada/salida</mark> | <mark>Coordinar dispositivos, controladores y transferencias.</mark> |
+| <mark>Gestión de archivos</mark> | <mark>Organizar datos persistentes, directorios, accesos y permisos.</mark> |
+| <mark>Seguridad</mark> | <mark>Identificar usuarios, controlar accesos y aislar procesos.</mark> |
+| <mark>Comunicaciones</mark> | <mark>Proporcionar servicios de red y comunicación entre procesos.</mark> |
+| <mark>Interfaz de usuario</mark> | <mark>Facilitar el uso mediante consola, interfaz gráfica o API.</mark> |
 
 Capas: aplicaciones → bibliotecas/API → servicios y núcleo → controladores → hardware.
 
@@ -24,16 +24,16 @@ Capas: aplicaciones → bibliotecas/API → servicios y núcleo → controladore
 
 | Criterio | Tipos |
 | --- | --- |
-| Usuarios | Monousuario y multiusuario. |
-| Tareas | Monotarea y multitarea. |
-| Procesadores | Monoprocesador y multiprocesador. |
-| Interacción | Por lotes, interactivos y de tiempo compartido. |
-| Restricciones temporales | Tiempo real duro o blando. |
-| Finalidad | Escritorio, servidor, móvil, empotrado y distribuido. |
+| <mark>Usuarios</mark> | <mark>Monousuario y multiusuario.</mark> |
+| <mark>Tareas</mark> | <mark>Monotarea y multitarea.</mark> |
+| <mark>Procesadores</mark> | <mark>Monoprocesador y multiprocesador.</mark> |
+| <mark>Interacción</mark> | <mark>Por lotes, interactivos y de tiempo compartido.</mark> |
+| <mark>Restricciones temporales</mark> | <mark>Tiempo real duro o blando.</mark> |
+| <mark>Finalidad</mark> | <mark>Escritorio, servidor, móvil, empotrado y distribuido.</mark> |
 
 <mark>Multiprogramación: varios programas disponibles para aprovechar CPU. Multitarea: ejecución alternada (concurrencia incluso con un núcleo). Multiprocesamiento: ejecución paralela en varios núcleos o procesadores.</mark>
 
-<mark>Multitarea cooperativa: cesión voluntaria de CPU; preventiva o apropiativa: el SO puede interrumpir tareas. Tiempo compartido: intervalos de CPU entre usuarios/tareas. Tiempo real duro: incumplir un plazo constituye un fallo del sistema; blando: incumplirlo degrada el servicio.</mark>
+<mark>Multitarea cooperativa: cesión voluntaria de CPU</mark>; <mark>preventiva o apropiativa: el SO puede interrumpir tareas</mark>. <mark>Tiempo compartido: intervalos de CPU entre usuarios/tareas</mark>. <mark>Tiempo real duro: incumplir un plazo constituye un fallo del sistema</mark>; <mark>blando: incumplirlo degrada el servicio</mark>.
 
 Multiprocesamiento simétrico (SMP): procesadores comparten recursos y tareas distribuibles. Asimétrico (AMP): funciones diferenciadas. SMP puede coexistir con NUMA (Non-Uniform Memory Access): distinta latencia de memoria local y remota.
 
@@ -42,15 +42,15 @@ Multiprocesamiento simétrico (SMP): procesadores comparten recursos y tareas di
 | Elemento | Función |
 | --- | --- |
 | <mark>Núcleo (kernel)</mark> | <mark>Planificación, memoria, interrupciones y mecanismos de protección.</mark> |
-| Controladores (drivers) | Comunicación con dispositivos y abstracción del hardware. |
-| Llamadas al sistema | Interfaz controlada para solicitar servicios al núcleo. |
-| Bibliotecas | Funciones reutilizables que pueden invocar llamadas al sistema. |
-| Servicios o demonios | Procesos que prestan funciones en segundo plano. |
-| Sistema de archivos | Organización y acceso a archivos y directorios. |
-| Shell | Intérprete de comandos y ejecución de programas. |
-| Entorno gráfico | Ventanas, escritorio y mecanismos de interacción. |
+| <mark>Controladores (drivers)</mark> | <mark>Comunicación con dispositivos y abstracción del hardware.</mark> |
+| <mark>Llamadas al sistema</mark> | <mark>Interfaz controlada para solicitar servicios al núcleo.</mark> |
+| <mark>Bibliotecas</mark> | <mark>Funciones reutilizables que pueden invocar llamadas al sistema.</mark> |
+| <mark>Servicios o demonios</mark> | <mark>Procesos que prestan funciones en segundo plano.</mark> |
+| <mark>Sistema de archivos</mark> | <mark>Organización y acceso a archivos y directorios.</mark> |
+| <mark>Shell</mark> | <mark>Intérprete de comandos y ejecución de programas.</mark> |
+| <mark>Entorno gráfico</mark> | <mark>Ventanas, escritorio y mecanismos de interacción.</mark> |
 
-<mark>Modo usuario: acceso restringido; modo núcleo: operaciones privilegiadas. Llamada al sistema: transición controlada al núcleo. Interrupción hardware: evento externo; excepción: surge al ejecutar instrucciones. No toda función de biblioteca requiere una llamada al sistema.</mark>
+<mark>Modo usuario: acceso restringido</mark>; <mark>modo núcleo: operaciones privilegiadas</mark>. <mark>Llamada al sistema: transición controlada al núcleo</mark>. <mark>Interrupción hardware: evento externo</mark>; <mark>excepción: surge al ejecutar instrucciones</mark>. <mark>No toda función de biblioteca requiere una llamada al sistema</mark>.
 
 **Petición de un servicio al núcleo**
 
@@ -112,7 +112,7 @@ Cliente-servidor: servicios separados que reciben peticiones, habitual en micron
 
 ### 2.1. Procesos e hilos
 
-<mark>Un <u>programa</u> contiene instrucciones y datos. Un <u>proceso</u> es una instancia de un programa que el sistema ha puesto en marcha, con un espacio de direcciones y recursos asociados. Un <u>hilo</u> es una secuencia de ejecución dentro de un proceso. Los hilos de un mismo proceso comparten su espacio de direcciones y sus recursos abiertos, y cada uno conserva su pila y su contexto de CPU.</mark>
+Un <mark><u>programa</u> contiene instrucciones y datos</mark>. Un <mark><u>proceso</u> es una instancia de un programa</mark> que el sistema ha puesto en marcha, con un <mark>espacio de direcciones y recursos asociados</mark>. Un <mark><u>hilo</u> es una secuencia de ejecución dentro de un proceso</mark>. Los hilos de un mismo proceso <mark>comparten su espacio de direcciones y sus recursos abiertos</mark>, y <mark>cada uno conserva su pila y su contexto de CPU</mark>.
 
 En el modelo general, el bloque de control de proceso (PCB, Process Control Block) reúne datos como el identificador de proceso (PID), el estado, la prioridad, la información de contexto de CPU y las referencias a memoria y recursos abiertos. <mark>El sistema utiliza estos datos para gestionar el proceso y reanudar su ejecución.</mark>
 
@@ -159,10 +159,10 @@ flowchart TD
 
 | Región del espacio de direcciones | Contenido |
 | --- | --- |
-| Código (text) | Instrucciones del programa. |
-| Datos estáticos (data y BSS) | Datos con valores iniciales y datos que se inicializan a cero. |
-| Memoria dinámica (heap) | Espacio para asignaciones de memoria durante la ejecución. |
-| Pilas (stack) | Información de llamadas, retornos y datos locales de cada hilo. |
+| <mark>Código (text)</mark> | <mark>Instrucciones del programa.</mark> |
+| <mark>Datos estáticos (data y BSS)</mark> | <mark>Datos con valores iniciales y datos que se inicializan a cero.</mark> |
+| <mark>Memoria dinámica (heap)</mark> | <mark>Espacio para asignaciones de memoria durante la ejecución.</mark> |
+| <mark>Pilas (stack)</mark> | <mark>Información de llamadas, retornos y datos locales de cada hilo.</mark> |
 
 TCB (Thread Control Block): TID, registros y estado de planificación. Modelos usuario/núcleo: muchos a uno (varios hilos de usuario por hilo del núcleo, sin paralelismo entre ellos), uno a uno (una entidad del núcleo por hilo) y muchos a muchos.
 
@@ -196,8 +196,8 @@ Ejemplo: A, B y C llegan en el instante 0, con ráfagas de 5, 3 y 1 unidades de 
 
 | Política | Orden de ejecución | Espera media |
 | --- | --- | --- |
-| <mark>FCFS</mark> | <mark>A (0–5), B (5–8), C (8–9)</mark> | <mark>13/3 ≈ 4,33</mark> |
-| <mark>SJF</mark> | <mark>C (0–1), B (1–4), A (4–9)</mark> | <mark>5/3 ≈ 1,67</mark> |
+| FCFS | A (0–5), B (5–8), C (8–9) | 13/3 ≈ 4,33 |
+| SJF | C (0–1), B (1–4), A (4–9) | 5/3 ≈ 1,67 |
 
 <mark>Para el mismo ejemplo, Round Robin con quantum 2 y cola inicial A, B, C produce:</mark>
 
@@ -227,10 +227,10 @@ Una <u>sección crítica</u> es una parte del código que accede a un recurso co
 | Problema | Efecto |
 | --- | --- |
 | <mark>Condición de carrera (race condition)</mark> | <mark>El resultado depende del orden de accesos concurrentes sin coordinar.</mark> |
-| Interbloqueo (deadlock) | Las tareas quedan esperando recursos retenidos por otras tareas que también esperan. |
+| <mark>Interbloqueo (deadlock)</mark> | <mark>Las tareas quedan esperando recursos retenidos por otras tareas que también esperan.</mark> |
 | <mark>Inanición (starvation)</mark> | <mark>Una tarea espera indefinidamente mientras otras siguen progresando.</mark> |
-| Bloqueo activo (livelock) | Las tareas siguen actuando, pero su actividad no produce progreso útil. |
-| Inversión de prioridad | Una tarea prioritaria espera un recurso retenido por otra de menor prioridad. La herencia de prioridad puede elevar temporalmente la prioridad de quien retiene el recurso. |
+| <mark>Bloqueo activo (livelock)</mark> | <mark>Las tareas siguen actuando, pero su actividad no produce progreso útil.</mark> |
+| <mark>Inversión de prioridad</mark> | <mark>Una tarea prioritaria espera un recurso retenido por otra de menor prioridad. La herencia de prioridad puede elevar temporalmente la prioridad de quien retiene el recurso.</mark> |
 
 <mark>Las **condiciones de Coffman** para el interbloqueo por recursos son exclusión mutua, retención y espera, ausencia de expropiación y espera circular.</mark> Adquirir siempre los recursos en un orden común elimina la espera circular. El algoritmo del banquero es un modelo de evitación que comprueba si conceder una petición mantiene un estado seguro.
 
@@ -258,12 +258,12 @@ El SO administra las tablas de páginas de la MMU y trata las excepciones por p�
 
 | Reemplazo de páginas | Criterio |
 | --- | --- |
-| FIFO | Sustituye la página que lleva más tiempo cargada. |
-| Óptimo | Sustituye la que se utilizará más tarde; referencia teórica. |
-| LRU | Sustituye la menos recientemente utilizada. |
-| LFU (Least Frequently Used) | Sustituye la página con menos referencias acumuladas. |
-| NFU (Not Frequently Used) | Aproxima la frecuencia muestreando periódicamente el bit de referencia; sustituye la página con menor contador. |
-| Reloj (Clock) | Aproxima LRU mediante bits de referencia. |
+| <mark>FIFO</mark> | <mark>Sustituye la página que lleva más tiempo cargada.</mark> |
+| <mark>Óptimo</mark> | <mark>Sustituye la que se utilizará más tarde; referencia teórica.</mark> |
+| <mark>LRU</mark> | <mark>Sustituye la menos recientemente utilizada.</mark> |
+| <mark>LFU (Least Frequently Used)</mark> | <mark>Sustituye la página con menos referencias acumuladas.</mark> |
+| <mark>NFU (Not Frequently Used)</mark> | <mark>Aproxima la frecuencia muestreando periódicamente el bit de referencia; sustituye la página con menor contador.</mark> |
+| <mark>Reloj (Clock)</mark> | <mark>Aproxima LRU mediante bits de referencia.</mark> |
 
 NFU contabiliza intervalos con algún acceso, no cada acceso individual. Una variante con envejecimiento reduce el peso de los intervalos antiguos.
 
@@ -302,14 +302,14 @@ El buffering, la caché y el spooling cumplen funciones distintas: acomodar ritm
 
 | Elemento | Concepto |
 | --- | --- |
-| Sector lógico | Unidad de direccionamiento que presenta el dispositivo. |
-| Bloque o clúster | Unidad de asignación del sistema de archivos. |
-| Partición | Región delimitada de un dispositivo. |
-| Volumen | Unidad lógica de almacenamiento; puede abarcar varias regiones. |
-| Metadatos | Nombre, tamaño, permisos, fechas, referencias a datos y otros atributos. |
-| Directorio | Estructura que relaciona nombres con archivos o subdirectorios. |
-| Formateo | Creación de las estructuras de un sistema de archivos. |
-| Montaje | Incorporación de un sistema de archivos al espacio de nombres. |
+| <mark>Sector lógico</mark> | <mark>Unidad de direccionamiento que presenta el dispositivo.</mark> |
+| <mark>Bloque o clúster</mark> | <mark>Unidad de asignación del sistema de archivos.</mark> |
+| <mark>Partición</mark> | <mark>Región delimitada de un dispositivo.</mark> |
+| <mark>Volumen</mark> | <mark>Unidad lógica de almacenamiento; puede abarcar varias regiones.</mark> |
+| <mark>Metadatos</mark> | <mark>Nombre, tamaño, permisos, fechas, referencias a datos y otros atributos.</mark> |
+| <mark>Directorio</mark> | <mark>Estructura que relaciona nombres con archivos o subdirectorios.</mark> |
+| <mark>Formateo</mark> | <mark>Creación de las estructuras de un sistema de archivos.</mark> |
+| <mark>Montaje</mark> | <mark>Incorporación de un sistema de archivos al espacio de nombres.</mark> |
 
 Archivo de 5000 B, clústeres de 4096 B: 2 clústeres (8192 B), 3192 B sin utilizar, sin compresión, almacenamiento residente, dispersión u otras optimizaciones.
 
@@ -317,10 +317,10 @@ Archivo de 5000 B, clústeres de 4096 B: 2 clústeres (8192 B), 3192 B sin utili
 
 | Método | Características |
 | --- | --- |
-| Contigua | Bloques consecutivos; buen acceso directo, crecimiento complicado. |
-| Enlazada | Cada bloque referencia al siguiente; favorece acceso secuencial. |
-| Indexada | Una estructura de índices identifica bloques de datos. |
-| Extensiones (extents) | Describen rangos consecutivos mediante inicio y longitud. |
+| <mark>Contigua</mark> | <mark>Bloques consecutivos; buen acceso directo, crecimiento complicado.</mark> |
+| <mark>Enlazada</mark> | <mark>Cada bloque referencia al siguiente; favorece acceso secuencial.</mark> |
+| <mark>Indexada</mark> | <mark>Una estructura de índices identifica bloques de datos.</mark> |
+| <mark>Extensiones (extents)</mark> | <mark>Describen rangos consecutivos mediante inicio y longitud.</mark> |
 
 ![Bloques físicos de un archivo con asignación contigua, enlazada e indexada; se distinguen posiciones y referencias.](../../recursos/imagenes/asignacion-bloques-ficheros.svg)
 
@@ -334,11 +334,11 @@ Las instantáneas capturan un estado, la redundancia permite seguir funcionando 
 
 | Característica | Windows | Unix/Linux |
 | --- | --- | --- |
-| Raíz habitual | Letra de unidad, punto de montaje o ruta UNC. | Raíz única /. |
-| Separador habitual | Barra inversa. | Barra /. |
-| Nombres | Habitualmente conserva mayúsculas y no distingue su uso; existen excepciones. | Habitualmente distingue mayúsculas; depende del sistema de archivos. |
-| Ocultos | Atributo de archivo. | Convención de nombre iniciado por punto. |
-| Extensiones | Asociaciones y convenciones de aplicaciones. | Convenciones; no determinan por sí solas ejecución. |
+| <mark>Raíz habitual</mark> | <mark>Letra de unidad, punto de montaje o ruta UNC.</mark> | <mark>Raíz única /.</mark> |
+| <mark>Separador habitual</mark> | <mark>Barra inversa.</mark> | <mark>Barra /.</mark> |
+| <mark>Nombres</mark> | <mark>Habitualmente conserva mayúsculas y no distingue su uso; existen excepciones.</mark> | <mark>Habitualmente distingue mayúsculas; depende del sistema de archivos.</mark> |
+| <mark>Ocultos</mark> | <mark>Atributo de archivo.</mark> | <mark>Convención de nombre iniciado por punto.</mark> |
+| <mark>Extensiones</mark> | <mark>Asociaciones y convenciones de aplicaciones.</mark> | <mark>Convenciones; no determinan por sí solas ejecución.</mark> |
 
 ![Dos nombres para un mismo inodo en un enlace duro frente a enlace simbólico que apunta a una ruta; efecto de eliminar el destino.](../../recursos/imagenes/enlaces-duros-simbolicos-inodos.svg)
 
@@ -412,14 +412,14 @@ flowchart TD
 
 | Componente | Función |
 | --- | --- |
-| `ntoskrnl.exe` | Núcleo de bajo nivel y capa ejecutiva. |
-| `smss.exe` | Administrador de sesiones. |
-| `csrss.exe` | Subsistema de ejecución cliente/servidor de Windows. |
-| `wininit.exe` | Inicialización de la sesión del sistema. |
+| <mark>`ntoskrnl.exe`</mark> | <mark>Núcleo de bajo nivel y capa ejecutiva.</mark> |
+| <mark>`smss.exe`</mark> | <mark>Administrador de sesiones.</mark> |
+| <mark>`csrss.exe`</mark> | <mark>Subsistema de ejecución cliente/servidor de Windows.</mark> |
+| <mark>`wininit.exe`</mark> | <mark>Inicialización de la sesión del sistema.</mark> |
 | <mark>`services.exe`</mark> | <mark>Administrador de control de servicios (SCM).</mark> |
-| `lsass.exe` | Servicios de seguridad local y autenticación. |
-| `winlogon.exe` | Gestión del inicio de sesión interactivo. |
-| `explorer.exe` | Shell gráfico habitual del usuario. |
+| <mark>`lsass.exe`</mark> | <mark>Servicios de seguridad local y autenticación.</mark> |
+| <mark>`winlogon.exe`</mark> | <mark>Gestión del inicio de sesión interactivo.</mark> |
+| <mark>`explorer.exe`</mark> | <mark>Shell gráfico habitual del usuario.</mark> |
 
 SCM (Service Control Manager): servicios automáticos, manuales o condicionados. Administrador de tareas: procesos y consumo. `hiberfil.sys`: hibernación e inicio rápido cuando procede.
 
@@ -442,14 +442,14 @@ Server Core es una opción de instalación sin el escritorio completo. Nano Serv
 
 | Estado (`ThreadState` / ETW) | Código habitual | Significado |
 | --- | ---: | --- |
-| Initialized | 0 | Inicializado; aún no ha comenzado a ejecutarse. |
+| <mark>Initialized</mark> | <mark>0</mark> | <mark>Inicializado; aún no ha comenzado a ejecutarse.</mark> |
 | <mark>Ready</mark> | <mark>1</mark> | <mark>Disponible para ejecución; espera CPU.</mark> |
-| Running | 2 | Ejecutándose en un procesador lógico. |
+| <mark>Running</mark> | <mark>2</mark> | <mark>Ejecutándose en un procesador lógico.</mark> |
 | <mark>Standby</mark> | <mark>3</mark> | <mark>Seleccionado como próximo hilo para un procesador.</mark> |
-| Terminated | 4 | Ha finalizado. |
-| Waiting | 5 | Espera un evento o recurso. |
-| Transition | 6 | Pendiente de un recurso necesario distinto de la CPU. |
-| DeferredReady | 7 | Preparación diferida antes de completar la incorporación a la planificación. |
+| <mark>Terminated</mark> | <mark>4</mark> | <mark>Ha finalizado.</mark> |
+| <mark>Waiting</mark> | <mark>5</mark> | <mark>Espera un evento o recurso.</mark> |
+| <mark>Transition</mark> | <mark>6</mark> | <mark>Pendiente de un recurso necesario distinto de la CPU.</mark> |
+| <mark>DeferredReady</mark> | <mark>7</mark> | <mark>Preparación diferida antes de completar la incorporación a la planificación.</mark> |
 
 Códigos de diagnóstico Win32_Thread y ETW CSwitch, no enumeración exhaustiva de estados internos. Algunas API usan subconjuntos o nombres como Wait; DeferredReady está documentado en ETW.
 
@@ -536,11 +536,11 @@ C:\
 | <mark>`System32`</mark> | <mark>Binarios y bibliotecas nativos del sistema; en Windows x64 incluye componentes de 64 bits.</mark> |
 | <mark>`SysWOW64`</mark> | <mark>Componentes de 32 bits de la capa de compatibilidad WoW64 en Windows x64.</mark> |
 | `WinSxS` | Almacén de componentes del sistema. |
-| `Program Files` | Aplicaciones; habitualmente nativas en Windows x64. |
-| `Program Files (x86)` | Aplicaciones de 32 bits en Windows x64. |
-| `ProgramData` | Datos compartidos por aplicaciones. |
-| `Users` | Perfiles de usuarios. |
-| `AppData\Local` | Datos locales del perfil, cachés y aplicaciones. |
+| <mark>`Program Files`</mark> | <mark>Aplicaciones; habitualmente nativas en Windows x64.</mark> |
+| <mark>`Program Files (x86)`</mark> | <mark>Aplicaciones de 32 bits en Windows x64.</mark> |
+| <mark>`ProgramData`</mark> | <mark>Datos compartidos por aplicaciones.</mark> |
+| <mark>`Users`</mark> | <mark>Perfiles de usuarios.</mark> |
+| <mark>`AppData\Local`</mark> | <mark>Datos locales del perfil, cachés y aplicaciones.</mark> |
 | `AppData\Roaming` | Datos de perfil susceptibles de itinerancia según configuración. |
 | `AppData\LocalLow` | Datos de aplicaciones que utilizan niveles de integridad bajos. |
 
@@ -657,13 +657,13 @@ flowchart TD
 
 | Estructura o función | Finalidad |
 | --- | --- |
-| <mark>`$MFT`</mark> | <mark>Registros de archivos y directorios.</mark> |
-| <mark>`$MFTMirr`</mark> | <mark>Copia de registros iniciales esenciales de la MFT.</mark> |
-| <mark>`$Bitmap`</mark> | <mark>Mapa de ocupación de clústeres.</mark> |
-| <mark>`$LogFile`</mark> | <mark>Diario de operaciones de metadatos para recuperación.</mark> |
-| <mark>`$Secure`</mark> | <mark>Almacena descriptores de seguridad compartidos.</mark> |
-| <mark>Diario USN</mark> | <mark>Registra cambios de archivos para aplicaciones y servicios; no es el mismo diario que `$LogFile`.</mark> |
-| <mark>ADS</mark> | <mark>Flujos de datos alternativos asociados a un archivo.</mark> |
+| `$MFT` | Registros de archivos y directorios. |
+| `$MFTMirr` | Copia de registros iniciales esenciales de la MFT. |
+| `$Bitmap` | Mapa de ocupación de clústeres. |
+| `$LogFile` | Diario de operaciones de metadatos para recuperación. |
+| `$Secure` | Almacena descriptores de seguridad compartidos. |
+| Diario USN | Registra cambios de archivos para aplicaciones y servicios; no es el mismo diario que `$LogFile`. |
+| ADS | Flujos de datos alternativos asociados a un archivo. |
 
 NTFS admite listas de control de acceso, enlaces duros, puntos de reanálisis, archivos dispersos, compresión y EFS (Encrypting File System) según las características del entorno. EFS cifra archivos mediante claves vinculadas a usuarios; BitLocker cifra volúmenes y no sustituye los permisos de acceso.
 
@@ -675,11 +675,11 @@ ReFS (Resilient File System): integridad, escalabilidad y resiliencia. Sumas de 
 
 | Sistema | Uso habitual | Características |
 | --- | --- | --- |
-| FAT12 / FAT16 | Soportes antiguos o pequeños. | Tabla FAT; sin ACL de NTFS. |
+| <mark>FAT12 / FAT16</mark> | <mark>Soportes antiguos o pequeños.</mark> | <mark>Tabla FAT; sin ACL de NTFS.</mark> |
 | <mark>FAT32</mark> | <mark>Intercambio y dispositivos compatibles.</mark> | <mark>Archivo máximo 4 GiB − 1 B.</mark> |
-| exFAT | Memorias flash extraíbles. | Archivos grandes; sin ACL NTFS. |
-| NTFS | Volúmenes Windows. | MFT, diario y seguridad detallada. |
-| ReFS | Escenarios de datos compatibles. | Integridad y resiliencia. |
+| <mark>exFAT</mark> | <mark>Memorias flash extraíbles.</mark> | <mark>Archivos grandes; sin ACL NTFS.</mark> |
+| <mark>NTFS</mark> | <mark>Volúmenes Windows.</mark> | <mark>MFT, diario y seguridad detallada.</mark> |
+| <mark>ReFS</mark> | <mark>Escenarios de datos compatibles.</mark> | <mark>Integridad y resiliencia.</mark> |
 | ISO 9660 / CDFS | CD-ROM. | Organización de medios ópticos. |
 | UDF | Medios ópticos y otros usos compatibles. | Formato de disco universal. |
 
@@ -689,11 +689,11 @@ ReFS (Resilient File System): integridad, escalabilidad y resiliencia. Sumas de 
 
 | Raíz | Contenido |
 | --- | --- |
-| `HKEY_LOCAL_MACHINE` (HKLM) | Configuración del equipo. |
-| `HKEY_CURRENT_USER` (HKCU) | Configuración del usuario actual. |
-| `HKEY_USERS` (HKU) | Perfiles de usuarios cargados. |
-| `HKEY_CLASSES_ROOT` (HKCR) | Vista combinada de asociaciones y registro de clases. |
-| `HKEY_CURRENT_CONFIG` (HKCC) | Vista de configuración de hardware actual. |
+| <mark>`HKEY_LOCAL_MACHINE` (HKLM)</mark> | <mark>Configuración del equipo.</mark> |
+| <mark>`HKEY_CURRENT_USER` (HKCU)</mark> | <mark>Configuración del usuario actual.</mark> |
+| <mark>`HKEY_USERS` (HKU)</mark> | <mark>Perfiles de usuarios cargados.</mark> |
+| <mark>`HKEY_CLASSES_ROOT` (HKCR)</mark> | <mark>Vista combinada de asociaciones y registro de clases.</mark> |
+| <mark>`HKEY_CURRENT_CONFIG` (HKCC)</mark> | <mark>Vista de configuración de hardware actual.</mark> |
 
 Los tipos de valores incluyen `REG_SZ` (cadena), `REG_EXPAND_SZ` (cadena expandible), `REG_MULTI_SZ` (varias cadenas), `REG_DWORD`, `REG_QWORD` y `REG_BINARY`. La modificación del registro puede afectar al funcionamiento del sistema.
 
@@ -710,12 +710,12 @@ Un SID (Security Identifier) identifica usuarios, grupos y otras entidades de se
 
 | Permiso NTFS básico | Alcance general |
 | --- | --- |
-| <mark>Control total</mark> | <mark>Incluye modificación de permisos y demás operaciones admitidas.</mark> |
-| <mark>Modificar</mark> | <mark>Lectura, escritura y eliminación.</mark> |
-| <mark>Lectura y ejecución</mark> | <mark>Lectura y ejecución de archivos, según objeto.</mark> |
-| <mark>Mostrar contenido</mark> | <mark>Enumeración de carpetas.</mark> |
-| <mark>Lectura</mark> | <mark>Consultar datos y atributos según permisos.</mark> |
-| <mark>Escritura</mark> | <mark>Crear o modificar datos según permisos.</mark> |
+| Control total | Incluye modificación de permisos y demás operaciones admitidas. |
+| Modificar | Lectura, escritura y eliminación. |
+| Lectura y ejecución | Lectura y ejecución de archivos, según objeto. |
+| Mostrar contenido | Enumeración de carpetas. |
+| Lectura | Consultar datos y atributos según permisos. |
+| Escritura | Crear o modificar datos según permisos. |
 
 Permisos efectivos: token, orden de ACE, herencia y privilegios. SMB: deben autorizar tanto el recurso compartido como el sistema de archivos. Una denegación explícita puede prevalecer según orden de evaluación de ACL.
 
@@ -733,17 +733,17 @@ Hives bajo HKLM: SAM, SYSTEM, SOFTWARE y SECURITY; `NTUSER.DAT` respalda gran pa
 
 | Herramienta | Función |
 | --- | --- |
-| Administrador de tareas | Procesos, rendimiento, inicio y consumo. |
-| Administración de equipos (`compmgmt.msc`) | Consola que reúne herramientas administrativas. |
-| Administración de discos (`diskmgmt.msc`) | Discos, particiones y volúmenes. |
-| Administrador de dispositivos (`devmgmt.msc`) | Dispositivos y controladores. |
-| Visor de eventos (`eventvwr.msc`) | Registros de aplicaciones, sistema y seguridad. |
+| <mark>Administrador de tareas</mark> | <mark>Procesos, rendimiento, inicio y consumo.</mark> |
+| <mark>Administración de equipos (`compmgmt.msc`)</mark> | <mark>Consola que reúne herramientas administrativas.</mark> |
+| <mark>Administración de discos (`diskmgmt.msc`)</mark> | <mark>Discos, particiones y volúmenes.</mark> |
+| <mark>Administrador de dispositivos (`devmgmt.msc`)</mark> | <mark>Dispositivos y controladores.</mark> |
+| <mark>Visor de eventos (`eventvwr.msc`)</mark> | <mark>Registros de aplicaciones, sistema y seguridad.</mark> |
 | <mark>Servicios (`services.msc`)</mark> | <mark>Estado y configuración de servicios.</mark> |
 | Programador de tareas (`taskschd.msc`) | Ejecución programada de tareas. |
 | Editor del registro (`regedit.exe`) | Consulta y modificación de claves. |
 | Directiva de grupo local (`gpedit.msc`) | Políticas locales, según edición. |
 | Monitor de rendimiento (`perfmon.exe`) | Contadores y seguimiento de rendimiento. |
-| <mark>Monitor de recursos (`resmon.exe`)</mark> | <mark>CPU, memoria, disco y red.</mark> |
+| Monitor de recursos (`resmon.exe`) | CPU, memoria, disco y red. |
 | Información del sistema (`msinfo32.exe`) | Configuración de hardware y software. |
 
 <mark>MMC (Microsoft Management Console) aloja complementos administrativos. No todas las consolas están disponibles en todas las ediciones.</mark>
@@ -759,23 +759,23 @@ Cambios, reparaciones y borrados: verificar destino y disponer de autorización 
 | Comando | Función y opciones relevantes |
 | --- | --- |
 | <mark>`dir`</mark> | <mark>Lista archivos; `/a` incluye los ocultos y de sistema, admite filtros por atributos; `/s` recorre subdirectorios.</mark> |
-| `cd` / `chdir` | Cambia directorio; `/d` cambia también unidad. |
+| <mark>`cd` / `chdir`</mark> | <mark>Cambia directorio; `/d` cambia también unidad.</mark> |
 | <mark>`tree`</mark> | <mark>Árbol de directorios; `/f` incluye archivos.</mark> |
-| `md` / `mkdir` | Crea directorios. |
-| `rd` / `rmdir` | Elimina directorios; `/s` elimina el árbol y exige precaución. |
-| `copy` | Copia archivos. |
-| `xcopy` | Copia archivos y árboles; `/e` incluye subdirectorios vacíos. |
-| `robocopy` | Copia robusta de directorios; `/e` incluye subdirectorios vacíos, `/l` solo enumera acciones. |
-| `move` | Mueve archivos o directorios según contexto. |
-| `ren` / `rename` | Cambia nombres. |
-| `del` / `erase` | Elimina archivos sin pasar normalmente por la Papelera. |
-| `type` | Muestra contenido textual. |
+| <mark>`md` / `mkdir`</mark> | <mark>Crea directorios.</mark> |
+| <mark>`rd` / `rmdir`</mark> | <mark>Elimina directorios; `/s` elimina el árbol y exige precaución.</mark> |
+| <mark>`copy`</mark> | <mark>Copia archivos.</mark> |
+| <mark>`xcopy`</mark> | <mark>Copia archivos y árboles; `/e` incluye subdirectorios vacíos.</mark> |
+| <mark>`robocopy`</mark> | <mark>Copia robusta de directorios; `/e` incluye subdirectorios vacíos, `/l` solo enumera acciones.</mark> |
+| <mark>`move`</mark> | <mark>Mueve archivos o directorios según contexto.</mark> |
+| <mark>`ren` / `rename`</mark> | <mark>Cambia nombres.</mark> |
+| <mark>`del` / `erase`</mark> | <mark>Elimina archivos sin pasar normalmente por la Papelera.</mark> |
+| <mark>`type`</mark> | <mark>Muestra contenido textual.</mark> |
 | `more` | Pagina texto. |
 | `find` / `findstr` | Busca cadenas o patrones en texto. |
 | `fc` | Compara archivos. |
 | `attrib` | Consulta o modifica atributos; +h activa oculto, `-h` lo retira. |
 | `where` | Localiza archivos o ejecutables según opciones y rutas. |
-| <mark>`mklink`</mark> | <mark>Crea enlaces simbólicos; `/h` crea enlace duro, `/j` unión de directorio.</mark> |
+| `mklink` | Crea enlaces simbólicos; `/h` crea enlace duro, `/j` unión de directorio. |
 
 ```bat
 dir /a "%USERPROFILE%"
@@ -793,15 +793,15 @@ La simulación de `robocopy` no copia ni elimina. `/mir` puede borrar elementos 
 | `vol` | Muestra etiqueta y número de serie del volumen. |
 | `label` | Consulta o cambia etiqueta de volumen. |
 | `fsutil fsinfo` | Consulta información de sistemas de archivos; puede requerir elevación. |
-| `chkdsk` | Comprueba volumen; `/f` corrige errores y `/r` busca sectores defectuosos e intenta recuperar datos legibles. |
-| `diskpart` | Administración interactiva de discos, particiones y volúmenes. |
-| `format` | Crea un sistema de archivos; destruye o invalida datos existentes según operación. |
-| `convert` | Convierte volúmenes FAT/FAT32 a NTFS en escenarios admitidos. |
-| `defrag` | Analiza u optimiza volúmenes según soporte y opciones. |
+| <mark>`chkdsk`</mark> | <mark>Comprueba volumen; `/f` corrige errores y `/r` busca sectores defectuosos e intenta recuperar datos legibles.</mark> |
+| <mark>`diskpart`</mark> | <mark>Administración interactiva de discos, particiones y volúmenes.</mark> |
+| <mark>`format`</mark> | <mark>Crea un sistema de archivos; destruye o invalida datos existentes según operación.</mark> |
+| <mark>`convert`</mark> | <mark>Convierte volúmenes FAT/FAT32 a NTFS en escenarios admitidos.</mark> |
+| <mark>`defrag`</mark> | <mark>Analiza u optimiza volúmenes según soporte y opciones.</mark> |
 | `mountvol` | Lista o administra puntos de montaje de volúmenes. |
 | `compact` | Consulta o administra compresión NTFS. |
-| `cipher` | Consulta o administra EFS. |
-| `manage-bde` | Administra y consulta BitLocker, según edición. |
+| <mark>`cipher`</mark> | <mark>Consulta o administra EFS.</mark> |
+| <mark>`manage-bde`</mark> | <mark>Administra y consulta BitLocker, según edición.</mark> |
 
 ```bat
 vol C:
@@ -817,17 +817,17 @@ CHKDSK sin modificadores de reparación realiza una comprobación; la reparació
 | Procesos, servicios y sistema | Función |
 | --- | --- |
 | <mark>`tasklist`</mark> | <mark>Lista procesos; `/svc` muestra servicios asociados.</mark> |
-| `taskkill` | Finaliza procesos por PID o nombre; `/f` fuerza. |
-| `start` | Inicia un programa o una nueva ventana según sintaxis. |
-| `sc query` | Consulta servicios y su estado. |
-| `sc start` / `sc stop` | Inicia o detiene un servicio autorizado. |
-| `net start` / `net stop` | Lista, inicia o detiene servicios. |
-| `systeminfo` | Información del sistema y configuración. |
+| <mark>`taskkill`</mark> | <mark>Finaliza procesos por PID o nombre; `/f` fuerza.</mark> |
+| <mark>`start`</mark> | <mark>Inicia un programa o una nueva ventana según sintaxis.</mark> |
+| <mark>`sc query`</mark> | <mark>Consulta servicios y su estado.</mark> |
+| <mark>`sc start` / `sc stop`</mark> | <mark>Inicia o detiene un servicio autorizado.</mark> |
+| <mark>`net start` / `net stop`</mark> | <mark>Lista, inicia o detiene servicios.</mark> |
+| <mark>`systeminfo`</mark> | <mark>Información del sistema y configuración.</mark> |
 | `hostname` | Nombre del equipo. |
 | `ver` | Versión informada por CMD. |
 | `driverquery` | Lista controladores instalados. |
-| `schtasks` | Consulta y administra tareas programadas. |
-| `shutdown` | Apaga, reinicia o programa acciones de cierre. |
+| <mark>`schtasks`</mark> | <mark>Consulta y administra tareas programadas.</mark> |
+| <mark>`shutdown`</mark> | <mark>Apaga, reinicia o programa acciones de cierre.</mark> |
 | `sfc` | Comprueba archivos protegidos del sistema; `/scannow` intenta repararlos. |
 | `DISM` | Mantiene imágenes Windows y almacén de componentes. |
 | `wevtutil` | Consulta y administra registros de eventos. |
@@ -849,29 +849,29 @@ SFC con `/verifyonly` verifica sin reparar y requiere una consola elevada. DISM 
 
 | Usuarios y permisos | Función |
 | --- | --- |
-| `whoami` | Identidad; `/all` muestra información del token. |
-| `net user` | Consulta o administra cuentas locales o del dominio según opciones. |
-| `net localgroup` | Consulta o administra grupos locales. |
-| `net accounts` | Consulta políticas de cuentas; admite cambios con opciones autorizadas. |
-| `icacls` | Consulta y modifica DACL de archivos y directorios. |
+| <mark>`whoami`</mark> | <mark>Identidad; `/all` muestra información del token.</mark> |
+| <mark>`net user`</mark> | <mark>Consulta o administra cuentas locales o del dominio según opciones.</mark> |
+| <mark>`net localgroup`</mark> | <mark>Consulta o administra grupos locales.</mark> |
+| <mark>`net accounts`</mark> | <mark>Consulta políticas de cuentas; admite cambios con opciones autorizadas.</mark> |
+| <mark>`icacls`</mark> | <mark>Consulta y modifica DACL de archivos y directorios.</mark> |
 | <mark>`takeown`</mark> | <mark>Permite asumir propiedad con autorización; no concede automáticamente todos los permisos.</mark> |
-| `runas` | Ejecuta un programa con otras credenciales; no equivale a elevación UAC. |
-| `certutil` | Consulta certificados y realiza operaciones criptográficas, como `-hashfile`. |
+| <mark>`runas`</mark> | <mark>Ejecuta un programa con otras credenciales; no equivale a elevación UAC.</mark> |
+| <mark>`certutil`</mark> | <mark>Consulta certificados y realiza operaciones criptográficas, como `-hashfile`.</mark> |
 
 | Red y acceso remoto | Función |
 | --- | --- |
-| `ipconfig` | Configuración IP; `/all` detalle, `/displaydns` caché DNS, `/flushdns` la vacía; `/release` y `/renew` liberan y renuevan DHCP, pudiendo interrumpir la conexión. |
-| `getmac` | Consulta direcciones MAC. |
-| `ping` | Comprueba alcance mediante ICMP cuando se permite. |
-| `tracert` | Traza saltos hasta un destino. |
-| `pathping` | Combina análisis de ruta y estadísticas de pérdida. |
-| `nslookup` | Consulta DNS. |
-| `netstat` | Conexiones y puertos; `-ano` incluye PID y direcciones numéricas. |
-| `route print` | Tabla de rutas. |
-| `arp -a` | Caché ARP. |
+| <mark>`ipconfig`</mark> | <mark>Configuración IP; `/all` detalle, `/displaydns` caché DNS, `/flushdns` la vacía; `/release` y `/renew` liberan y renuevan DHCP, pudiendo interrumpir la conexión.</mark> |
+| <mark>`getmac`</mark> | <mark>Consulta direcciones MAC.</mark> |
+| <mark>`ping`</mark> | <mark>Comprueba alcance mediante ICMP cuando se permite.</mark> |
+| <mark>`tracert`</mark> | <mark>Traza saltos hasta un destino.</mark> |
+| <mark>`pathping`</mark> | <mark>Combina análisis de ruta y estadísticas de pérdida.</mark> |
+| <mark>`nslookup`</mark> | <mark>Consulta DNS.</mark> |
+| <mark>`netstat`</mark> | <mark>Conexiones y puertos; `-ano` incluye PID y direcciones numéricas.</mark> |
+| <mark>`route print`</mark> | <mark>Tabla de rutas.</mark> |
+| <mark>`arp -a`</mark> | <mark>Caché ARP.</mark> |
 | `arp -d 192.0.2.10` | Elimina la entrada ARP indicada en Windows, con permisos adecuados; puede aprenderse de nuevo al comunicarse. |
-| `net use` | Conexiones a recursos compartidos. |
-| `net share` | Recursos compartidos del equipo. |
+| <mark>`net use`</mark> | <mark>Conexiones a recursos compartidos.</mark> |
+| <mark>`net share`</mark> | <mark>Recursos compartidos del equipo.</mark> |
 | `net session` | Consulta sesiones SMB del servidor, según permisos. |
 | `netsh` | Consulta y configura componentes de red. |
 | `mstsc` | Cliente de escritorio remoto. |
@@ -889,16 +889,16 @@ route print
 
 | Expresión | Función |
 | --- | --- |
-| `set` | Consulta o establece variables del entorno de la consola. |
+| <mark>`set`</mark> | <mark>Consulta o establece variables del entorno de la consola.</mark> |
 | `echo` | Escribe texto; echo off desactiva el eco de órdenes. |
 | `cls` | Limpia pantalla. |
 | `help` | Ayuda de comandos internos. |
-| Comando seguido de `/?` | Ayuda de numerosas herramientas. |
-| `>` y `>>` | Sobrescribe o añade salida estándar a un archivo. |
-| `2>` | Redirige salida de error. |
-| Pipe | Encadena salida textual con entrada de otro comando. |
-| `&&` | Ejecuta la orden siguiente si la anterior tiene éxito. |
-| `IF` / `FOR` | Condiciones y repeticiones en CMD. |
+| <mark>Comando seguido de `/?`</mark> | <mark>Ayuda de numerosas herramientas.</mark> |
+| <mark>`>` y `>>`</mark> | <mark>Sobrescribe o añade salida estándar a un archivo.</mark> |
+| <mark>`2>`</mark> | <mark>Redirige salida de error.</mark> |
+| <mark>Pipe</mark> | <mark>Encadena salida textual con entrada de otro comando.</mark> |
+| <mark>`&&`</mark> | <mark>Ejecuta la orden siguiente si la anterior tiene éxito.</mark> |
+| <mark>`IF` / `FOR`</mark> | <mark>Condiciones y repeticiones en CMD.</mark> |
 
 CMD expone el código de retorno mediante `ERRORLEVEL`; su interpretación depende del programa. Por ejemplo, `robocopy` utiliza códigos propios que no equivalen directamente a éxito o error.
 
@@ -912,14 +912,14 @@ CMD expone el código de retorno mediante `ERRORLEVEL`; su interpretación depen
 
 | Cmdlet | Función |
 | --- | --- |
-| `Get-Location` / `Set-Location` | Consulta o cambia directorio. |
-| `Get-ChildItem` | Lista elementos; `-Force` incluye ocultos, `-Recurse` recorre subdirectorios. |
-| `Get-Item` | Obtiene un elemento concreto. |
-| `New-Item` | Crea archivo, directorio u otro elemento del proveedor. |
-| `Copy-Item` / `Move-Item` | Copia o mueve elementos. `Copy-Item -Path C:\Practica\Origen -Destination C:\Practica\Copia -Recurse` copia el árbol; el resultado depende de si el destino existe. Un comodín `Origen\*` selecciona su contenido; `-Force` permite incluir elementos ocultos cuando el proveedor lo admite, sin eludir permisos. |
-| `Rename-Item` | Renombra elementos. |
-| `Remove-Item` | Elimina elementos; `-Recurse` amplía el alcance. |
-| `Get-Content` | Lee contenido; `-Tail` limita a últimas líneas. |
+| <mark>`Get-Location` / `Set-Location`</mark> | <mark>Consulta o cambia directorio.</mark> |
+| <mark>`Get-ChildItem`</mark> | <mark>Lista elementos; `-Force` incluye ocultos, `-Recurse` recorre subdirectorios.</mark> |
+| <mark>`Get-Item`</mark> | <mark>Obtiene un elemento concreto.</mark> |
+| <mark>`New-Item`</mark> | <mark>Crea archivo, directorio u otro elemento del proveedor.</mark> |
+| <mark>`Copy-Item` / `Move-Item`</mark> | <mark>Copia o mueve elementos</mark>. <mark>`Copy-Item -Path C:\Practica\Origen -Destination C:\Practica\Copia -Recurse`</mark> copia el árbol; el resultado depende de si el destino existe. Un comodín `Origen\*` selecciona su contenido; <mark>`-Force` permite incluir elementos ocultos</mark> cuando el proveedor lo admite, <mark>sin eludir permisos</mark>. |
+| <mark>`Rename-Item`</mark> | <mark>Renombra elementos.</mark> |
+| <mark>`Remove-Item`</mark> | <mark>Elimina elementos; `-Recurse` amplía el alcance.</mark> |
+| <mark>`Get-Content`</mark> | <mark>Lee contenido; `-Tail` limita a últimas líneas.</mark> |
 | `Set-Content` / `Add-Content` | Sustituye o añade contenido. |
 | `Select-String` | Busca patrones en texto. |
 | `Test-Path` | Comprueba existencia de una ruta. |
@@ -940,13 +940,13 @@ Get-ChildItem -Path . -File |
 | Procesos, servicios y diagnóstico | Función |
 | --- | --- |
 | <mark>`Get-Process`</mark> | <mark>Consulta procesos.</mark> |
-| `Start-Process` / `Stop-Process` | Inicia o termina procesos. |
+| <mark>`Start-Process` / `Stop-Process`</mark> | <mark>Inicia o termina procesos.</mark> |
 | <mark>`Get-Service`</mark> | <mark>Consulta servicios.</mark> |
-| `Start-Service` / `Stop-Service` | Inicia o detiene servicios. |
-| `Get-CimInstance` | Consulta información mediante CIM. |
-| `Get-WinEvent` | Consulta eventos de Windows. |
-| `Get-ScheduledTask` | Consulta tareas programadas. |
-| `Get-ComputerInfo` | Información del equipo Windows. |
+| <mark>`Start-Service` / `Stop-Service`</mark> | <mark>Inicia o detiene servicios.</mark> |
+| <mark>`Get-CimInstance`</mark> | <mark>Consulta información mediante CIM.</mark> |
+| <mark>`Get-WinEvent`</mark> | <mark>Consulta eventos de Windows.</mark> |
+| <mark>`Get-ScheduledTask`</mark> | <mark>Consulta tareas programadas.</mark> |
+| <mark>`Get-ComputerInfo`</mark> | <mark>Información del equipo Windows.</mark> |
 | `Get-Date` / `Get-TimeZone` | Consulta fecha, hora y zona horaria. |
 | `Get-AppxPackage` | Consulta paquetes de aplicaciones instalados. |
 | `Get-WindowsFeature` | Consulta roles y características en Windows Server. |
@@ -954,29 +954,29 @@ Get-ChildItem -Path . -File |
 
 | Almacenamiento y recuperación | Función |
 | --- | --- |
-| `Get-Disk` / `Get-Partition` / `Get-Volume` | Consulta dispositivos, particiones y volúmenes. |
+| <mark>`Get-Disk` / `Get-Partition` / `Get-Volume`</mark> | <mark>Consulta dispositivos, particiones y volúmenes.</mark> |
 | <mark>`Get-PSDrive`</mark> | <mark>Unidades de proveedores y unidades de archivos.</mark> |
-| `New-VHD` / `Mount-VHD` | Crea o monta disco virtual; requiere herramientas Hyper-V compatibles. |
-| `Initialize-Disk` / `New-Partition` / `Format-Volume` | Inicializa, particiona y formatea; verificar destino y practicar en discos virtuales aislados. |
-| `Checkpoint-Computer` | Crea un punto de restauración en sistemas cliente compatibles. |
-| `Get-ComputerRestorePoint` | Consulta puntos de restauración en entornos compatibles. |
+| <mark>`New-VHD` / `Mount-VHD`</mark> | <mark>Crea o monta disco virtual; requiere herramientas Hyper-V compatibles.</mark> |
+| <mark>`Initialize-Disk` / `New-Partition` / `Format-Volume`</mark> | <mark>Inicializa, particiona y formatea; verificar destino y practicar en discos virtuales aislados.</mark> |
+| <mark>`Checkpoint-Computer`</mark> | <mark>Crea un punto de restauración en sistemas cliente compatibles.</mark> |
+| <mark>`Get-ComputerRestorePoint`</mark> | <mark>Consulta puntos de restauración en entornos compatibles.</mark> |
 
 | Identidades y configuración | Función |
 | --- | --- |
-| `Get-Acl` / `Set-Acl` | Consulta o aplica descriptores de seguridad. |
-| `Get-LocalUser` / `Get-LocalGroup` | Consulta cuentas y grupos locales en entornos compatibles. |
-| `New-LocalUser` / `Add-LocalGroupMember` | Crea usuarios locales y añade miembros a grupos. |
-| `Get-ItemProperty` | Consulta propiedades de archivos o claves de registro. |
+| <mark>`Get-Acl` / `Set-Acl`</mark> | <mark>Consulta o aplica descriptores de seguridad.</mark> |
+| <mark>`Get-LocalUser` / `Get-LocalGroup`</mark> | <mark>Consulta cuentas y grupos locales en entornos compatibles.</mark> |
+| <mark>`New-LocalUser` / `Add-LocalGroupMember`</mark> | <mark>Crea usuarios locales y añade miembros a grupos.</mark> |
+| <mark>`Get-ItemProperty`</mark> | <mark>Consulta propiedades de archivos o claves de registro.</mark> |
 
 | Red y ejecución remota | Función |
 | --- | --- |
-| `Get-NetIPConfiguration` | Configuración de red. |
-| `Get-NetAdapter` / `Get-DnsClientServerAddress` | Consulta adaptadores y servidores DNS configurados. |
-| `New-NetIPAddress` / `Set-DnsClientServerAddress` | Cambia configuración IP o DNS; puede interrumpir conexiones. |
-| `Get-NetTCPConnection` | Conexiones TCP. |
-| `Resolve-DnsName` | Consulta DNS en Windows. |
-| `Test-Connection` | Prueba conectividad, habitualmente mediante ICMP. |
-| `Test-NetConnection` | Pruebas de conectividad; admite puertos TCP. |
+| <mark>`Get-NetIPConfiguration`</mark> | <mark>Configuración de red.</mark> |
+| <mark>`Get-NetAdapter` / `Get-DnsClientServerAddress`</mark> | <mark>Consulta adaptadores y servidores DNS configurados.</mark> |
+| <mark>`New-NetIPAddress` / `Set-DnsClientServerAddress`</mark> | <mark>Cambia configuración IP o DNS; puede interrumpir conexiones.</mark> |
+| <mark>`Get-NetTCPConnection`</mark> | <mark>Conexiones TCP.</mark> |
+| <mark>`Resolve-DnsName`</mark> | <mark>Consulta DNS en Windows.</mark> |
+| <mark>`Test-Connection`</mark> | <mark>Prueba conectividad, habitualmente mediante ICMP.</mark> |
+| <mark>`Test-NetConnection`</mark> | <mark>Pruebas de conectividad; admite puertos TCP.</mark> |
 | `Invoke-Command` | Ejecuta órdenes en una sesión local o remota autorizada. |
 | `Invoke-RestMethod` | Consume servicios web y procesa respuestas según contenido. |
 
@@ -1001,14 +1001,14 @@ Los gestores de paquetes de Windows incluyen WinGet, Chocolatey y Scoop. `winget
 
 | Elemento | Uso |
 | --- | --- |
-| `Get-Command` | Descubre comandos disponibles. |
-| `Get-Help` | Consulta documentación. |
-| `Get-Member` | Examina propiedades y métodos de objetos. |
-| `Where-Object` | Filtra objetos. |
-| `Sort-Object` | Ordena objetos. |
-| `Select-Object` | Selecciona propiedades u objetos. |
-| `ForEach-Object` | Procesa objetos de una canalización. |
-| `Measure-Object` | Cuenta y calcula agregaciones. |
+| <mark>`Get-Command`</mark> | <mark>Descubre comandos disponibles.</mark> |
+| <mark>`Get-Help`</mark> | <mark>Consulta documentación.</mark> |
+| <mark>`Get-Member`</mark> | <mark>Examina propiedades y métodos de objetos.</mark> |
+| <mark>`Where-Object`</mark> | <mark>Filtra objetos.</mark> |
+| <mark>`Sort-Object`</mark> | <mark>Ordena objetos.</mark> |
+| <mark>`Select-Object`</mark> | <mark>Selecciona propiedades u objetos.</mark> |
+| <mark>`ForEach-Object`</mark> | <mark>Procesa objetos de una canalización.</mark> |
+| <mark>`Measure-Object`</mark> | <mark>Cuenta y calcula agregaciones.</mark> |
 | `Export-Csv` / `Import-Csv` | Intercambia objetos tabulares mediante CSV. |
 | `ConvertTo-Json` / `ConvertFrom-Json` | Serialización JSON. |
 | `-WhatIf` / `-Confirm` | Simula o solicita confirmación en comandos que admiten esos parámetros. |
@@ -1023,13 +1023,13 @@ Variables `$`; `$_`: objeto actual; `$env:`: entorno. Comparación: `-eq`, `-ne`
 
 | Familia | Características |
 | --- | --- |
-| Unix comerciales | AIX, HP-UX y Solaris, entre otros sistemas históricos o vigentes. |
-| BSD | FreeBSD, OpenBSD y NetBSD; familia de sistemas de tipo Unix. |
+| <mark>Unix comerciales</mark> | <mark>AIX, HP-UX y Solaris, entre otros sistemas históricos o vigentes.</mark> |
+| <mark>BSD</mark> | <mark>FreeBSD, OpenBSD y NetBSD; familia de sistemas de tipo Unix.</mark> |
 | <mark>GNU/Linux</mark> | <mark>Núcleo Linux y espacio de usuario que frecuentemente incorpora herramientas GNU.</mark> |
-| Debian / Ubuntu | Distribuciones de la familia DEB/APT. |
-| RHEL / Fedora | Distribuciones de la familia RPM/DNF. |
-| SUSE / openSUSE | Familia RPM con Zypper. |
-| Arch Linux | Gestor `pacman`. |
+| <mark>Debian / Ubuntu</mark> | <mark>Distribuciones de la familia DEB/APT.</mark> |
+| <mark>RHEL / Fedora</mark> | <mark>Distribuciones de la familia RPM/DNF.</mark> |
+| <mark>SUSE / openSUSE</mark> | <mark>Familia RPM con Zypper.</mark> |
+| <mark>Arch Linux</mark> | <mark>Gestor `pacman`.</mark> |
 | Linux Mint | Distribución de escritorio basada normalmente en Ubuntu; existe también LMDE, basada en Debian. |
 | Trisquel | Distribución GNU/Linux basada en Ubuntu y orientada al software libre. |
 | Manjaro | Distribución derivada de Arch Linux. |
@@ -1130,10 +1130,10 @@ flowchart TD
 
 | Objetivo systemd | Función |
 | --- | --- |
-| `rescue.target` | Entorno de rescate. |
-| `multi-user.target` | Sistema multiusuario sin exigir escritorio gráfico. |
+| <mark>`rescue.target`</mark> | <mark>Entorno de rescate.</mark> |
+| <mark>`multi-user.target`</mark> | <mark>Sistema multiusuario sin exigir escritorio gráfico.</mark> |
 | <mark>`graphical.target`</mark> | <mark>Entorno multiusuario con inicio gráfico.</mark> |
-| `poweroff.target` / `reboot.target` | Apagado y reinicio. |
+| <mark>`poweroff.target` / `reboot.target`</mark> | <mark>Apagado y reinicio.</mark> |
 
 SysV: niveles 0 apagado, 1 monousuario, 6 reinicio; 2–5 según distribución. systemd: unidades .service, .socket, .timer, .mount, .target. Iniciar ≠ habilitar inicio futuro.
 
@@ -1175,26 +1175,26 @@ SysV: niveles 0 apagado, 1 monousuario, 6 reinicio; 2–5 según distribución. 
 
 | Directorio | Finalidad |
 | --- | --- |
-| `/` | Raíz de la jerarquía. |
-| `/bin` | Órdenes esenciales para usuarios. |
-| `/sbin` | Órdenes esenciales de administración. |
-| `/lib, /lib64` | Bibliotecas esenciales y, según organización, módulos del núcleo. |
+| <mark>`/`</mark> | <mark>Raíz de la jerarquía.</mark> |
+| <mark>`/bin`</mark> | <mark>Órdenes esenciales para usuarios.</mark> |
+| <mark>`/sbin`</mark> | <mark>Órdenes esenciales de administración.</mark> |
+| <mark>`/lib, /lib64`</mark> | <mark>Bibliotecas esenciales y, según organización, módulos del núcleo.</mark> |
 | <mark>`/boot`</mark> | <mark>Núcleo, initramfs y archivos de arranque.</mark> |
-| `/dev` | Nodos de dispositivos. |
+| <mark>`/dev`</mark> | <mark>Nodos de dispositivos.</mark> |
 | <mark>`/etc`</mark> | <mark>Configuración específica del equipo.</mark> |
-| `/home` | Directorios personales ordinarios. |
-| `/root` | Directorio personal del administrador root. |
-| `/usr` | Programas, bibliotecas y datos compartibles instalados. |
+| <mark>`/home`</mark> | <mark>Directorios personales ordinarios.</mark> |
+| <mark>`/root`</mark> | <mark>Directorio personal del administrador root.</mark> |
+| <mark>`/usr`</mark> | <mark>Programas, bibliotecas y datos compartibles instalados.</mark> |
 | `/usr/local` | Software instalado localmente por el administrador. |
 | `/opt` | Paquetes de aplicaciones adicionales. |
 | `/srv` | Datos de servicios ofrecidos por el equipo. |
-| `/var` | Datos variables: registros, colas, cachés y estado. |
-| `/tmp` | Archivos temporales; no se garantiza persistencia. |
-| `/var/tmp` | Temporales con expectativa de conservación más prolongada. |
-| `/run` | Estado temporal desde el arranque. |
+| <mark>`/var`</mark> | <mark>Datos variables: registros, colas, cachés y estado.</mark> |
+| <mark>`/tmp`</mark> | <mark>Archivos temporales; no se garantiza persistencia.</mark> |
+| <mark>`/var/tmp`</mark> | <mark>Temporales con expectativa de conservación más prolongada.</mark> |
+| <mark>`/run`</mark> | <mark>Estado temporal desde el arranque.</mark> |
 | `/mnt` | Punto de montaje temporal. |
 | `/media` | Puntos de montaje de medios extraíbles. |
-| <mark>`/proc`</mark> | <mark>Sistema virtual de procesos e información del núcleo.</mark> |
+| `/proc` | Sistema virtual de procesos e información del núcleo. |
 | `/sys` | Sistema virtual que expone objetos y dispositivos del núcleo. |
 
 En distribuciones con usr-merge, `/bin`, `/sbin` y `/lib` pueden ser enlaces a ubicaciones bajo `/usr`. `/proc` y `/sys` no son directorios de archivos persistentes ordinarios.
@@ -1205,14 +1205,14 @@ En distribuciones con usr-merge, `/bin`, `/sbin` y `/lib` pueden ser enlaces a u
 | --- | --- |
 | <mark>`/etc/passwd`</mark> | <mark>Cuentas, UID, GID, directorio personal y shell.</mark> |
 | <mark>`/etc/shadow`</mark> | <mark>Hashes de contraseña y parámetros de caducidad; acceso restringido.</mark> |
-| `/etc/group` | Grupos y miembros adicionales. |
-| `/etc/gshadow` | Información protegida de grupos, cuando existe. |
-| `/etc/fstab` | Sistemas de archivos y opciones de montaje declaradas. |
-| `/etc/hosts` | Correspondencias estáticas de nombres y direcciones. |
-| `/etc/hostname` | Nombre del equipo en muchas distribuciones. |
-| `/etc/resolv.conf` | Configuración del resolvedor DNS; puede ser generada automáticamente. |
-| `/etc/nsswitch.conf` | Orden de fuentes de información de nombres y cuentas. |
-| `/etc/sudoers` | Reglas de delegación de privilegios; se edita con `visudo`. |
+| <mark>`/etc/group`</mark> | <mark>Grupos y miembros adicionales.</mark> |
+| <mark>`/etc/gshadow`</mark> | <mark>Información protegida de grupos, cuando existe.</mark> |
+| <mark>`/etc/fstab`</mark> | <mark>Sistemas de archivos y opciones de montaje declaradas.</mark> |
+| <mark>`/etc/hosts`</mark> | <mark>Correspondencias estáticas de nombres y direcciones.</mark> |
+| <mark>`/etc/hostname`</mark> | <mark>Nombre del equipo en muchas distribuciones.</mark> |
+| <mark>`/etc/resolv.conf`</mark> | <mark>Configuración del resolvedor DNS; puede ser generada automáticamente.</mark> |
+| <mark>`/etc/nsswitch.conf`</mark> | <mark>Orden de fuentes de información de nombres y cuentas.</mark> |
+| <mark>`/etc/sudoers`</mark> | <mark>Reglas de delegación de privilegios; se edita con `visudo`.</mark> |
 | `/etc/ssh/sshd_config` | Configuración del servidor OpenSSH cuando está instalado. |
 | `/etc/os-release` | Identificación de la distribución mediante campos normalizados. |
 | `/etc/redhat-release` | Identificación específica de Red Hat Enterprise Linux y distribuciones compatibles; `cat /etc/redhat-release` muestra su contenido. |
@@ -1223,9 +1223,9 @@ En distribuciones con usr-merge, `/bin`, `/sbin` y `/lib` pueden ser enlaces a u
 | Ámbito | Archivos y directorios relevantes |
 | --- | --- |
 | Inicio de sesión y shell | `/etc/profile`, `~/.profile`, `~/.bash_profile`, `~/.bashrc`, `~/.bash_history`; el archivo global bashrc depende de distribución. |
-| <mark>Creación de usuarios</mark> | <mark>`/etc/skel`, `/etc/login.defs`, `/etc/default/useradd`; PASS_MAX_DAYS configura la duración máxima predeterminada de contraseñas de cuentas nuevas en herramientas compatibles.</mark> |
+| Creación de usuarios | `/etc/skel`, `/etc/login.defs`, `/etc/default/useradd`; PASS_MAX_DAYS configura la duración máxima predeterminada de contraseñas de cuentas nuevas en herramientas compatibles. |
 | Límites | `/etc/security/limits.conf`, `/etc/security/limits.d/`. |
-| <mark>Repositorios APT</mark> | <mark>`/etc/apt/sources.list`, `/etc/apt/sources.list.d/`.</mark> |
+| Repositorios APT | `/etc/apt/sources.list`, `/etc/apt/sources.list.d/`. |
 | Paquetes RPM | `/etc/yum.repos.d/`. |
 | Arranque clásico | `/etc/inittab`, `/etc/init.d/`, directorios rcN.d según distribución. |
 | systemd | `/etc/systemd/system/`, `/usr/lib/systemd/system/` o `/lib/systemd/system/`. |
@@ -1238,14 +1238,14 @@ En distribuciones con usr-merge, `/bin`, `/sbin` y `/lib` pueden ser enlaces a u
 
 | Archivo virtual | Información o comportamiento |
 | --- | --- |
-| <mark>`/proc/cpuinfo`</mark> | <mark>Procesadores y características.</mark> |
-| <mark>`/proc/meminfo`</mark> | <mark>Estadísticas de memoria.</mark> |
-| <mark>`/proc/interrupts`</mark> | <mark>Interrupciones.</mark> |
-| <mark>`/proc/filesystems`</mark> | <mark>Tipos de sistemas de archivos reconocidos.</mark> |
-| <mark>`/proc/PID/fd/`</mark> | <mark>Descriptores abiertos del proceso correspondiente.</mark> |
-| <mark>`/dev/null`</mark> | <mark>Descarta escrituras; las lecturas devuelven fin de archivo.</mark> |
-| <mark>`/dev/zero`</mark> | <mark>Las lecturas generan bytes cero.</mark> |
-| <mark>`/dev/random` y `/dev/urandom`</mark> | <mark>Fuentes de bytes aleatorios del núcleo.</mark> |
+| `/proc/cpuinfo` | Procesadores y características. |
+| `/proc/meminfo` | Estadísticas de memoria. |
+| `/proc/interrupts` | Interrupciones. |
+| `/proc/filesystems` | Tipos de sistemas de archivos reconocidos. |
+| `/proc/PID/fd/` | Descriptores abiertos del proceso correspondiente. |
+| `/dev/null` | Descarta escrituras; las lecturas devuelven fin de archivo. |
+| `/dev/zero` | Las lecturas generan bytes cero. |
+| `/dev/random` y `/dev/urandom` | Fuentes de bytes aleatorios del núcleo. |
 
 ### 5.5. Sistemas de archivos Unix y Linux
 
@@ -1257,22 +1257,22 @@ En distribuciones con usr-merge, `/bin`, `/sbin` y `/lib` pueden ser enlaces a u
 
 | Indicador en ls `-l` | Tipo |
 | --- | --- |
-| - | Archivo regular. |
-| d | Directorio. |
+| <mark>-</mark> | <mark>Archivo regular.</mark> |
+| <mark>d</mark> | <mark>Directorio.</mark> |
 | <mark>l</mark> | <mark>Enlace simbólico.</mark> |
-| b | Dispositivo de bloques. |
-| c | Dispositivo de caracteres. |
+| <mark>b</mark> | <mark>Dispositivo de bloques.</mark> |
+| <mark>c</mark> | <mark>Dispositivo de caracteres.</mark> |
 | <mark>p</mark> | <mark>Tubería con nombre (FIFO).</mark> |
-| s | Socket. |
+| <mark>s</mark> | <mark>Socket.</mark> |
 
 Descriptor: identificador de un recurso abierto por un proceso. 0 entrada estándar (stdin), 1 salida (stdout), 2 error (stderr).
 
 | Marca temporal | Significado |
 | --- | --- |
-| `atime` | Último acceso, sujeto a opciones de montaje. |
-| `mtime` | Última modificación de datos. |
+| <mark>`atime`</mark> | <mark>Último acceso, sujeto a opciones de montaje.</mark> |
+| <mark>`mtime`</mark> | <mark>Última modificación de datos.</mark> |
 | <mark>`ctime`</mark> | <mark>Último cambio de estado o metadatos del inodo; no es fecha de creación.</mark> |
-| `btime` / `birth` | Fecha de creación, si el sistema la conserva y expone. |
+| <mark>`btime` / `birth`</mark> | <mark>Fecha de creación, si el sistema la conserva y expone.</mark> |
 
 Los enlaces duros ordinarios no cruzan sistemas de archivos y normalmente no se permiten sobre directorios. Los simbólicos sí pueden referenciar otras rutas o sistemas montados. `ls -li` muestra números de inodo y `stat` permite consultar metadatos y enlaces.
 
@@ -1280,9 +1280,9 @@ Los enlaces duros ordinarios no cruzan sistemas de archivos y normalmente no se 
 
 | Sistema | Características |
 | --- | --- |
-| ext2 | Sin diario; diseño tradicional de grupos de bloques e inodos. |
-| ext3 | Añade journaling a la familia ext. |
-| ext4 | Extensiones, asignación retardada, mejoras de escalabilidad y diario. |
+| <mark>ext2</mark> | <mark>Sin diario; diseño tradicional de grupos de bloques e inodos.</mark> |
+| <mark>ext3</mark> | <mark>Añade journaling a la familia ext.</mark> |
+| <mark>ext4</mark> | <mark>Extensiones, asignación retardada, mejoras de escalabilidad y diario.</mark> |
 
 ext4 organiza el espacio en grupos de bloques con mapas de bits y tablas de inodos.
 
@@ -1331,17 +1331,17 @@ Límites de archivo/volumen según bloque, características, arquitectura e impl
 
 | Sistema | Características |
 | --- | --- |
-| XFS | Sistema con journaling de metadatos, extensiones y escalabilidad; habitual en servidores. |
+| <mark>XFS</mark> | <mark>Sistema con journaling de metadatos, extensiones y escalabilidad; habitual en servidores.</mark> |
 | <mark>Btrfs</mark> | <mark>Copy-on-write, subvolúmenes, instantáneas, sumas de comprobación y perfiles de redundancia.</mark> |
-| ZFS | Integra sistema de archivos y gestión de almacenamiento, CoW, sumas de comprobación, snapshots y pools; OpenZFS se instala por separado en Linux. |
-| F2FS | Diseñado para almacenamiento flash. |
-| JFS | Sistema con journaling de origen IBM. |
+| <mark>ZFS</mark> | <mark>Integra sistema de archivos y gestión de almacenamiento, CoW, sumas de comprobación, snapshots y pools; OpenZFS se instala por separado en Linux.</mark> |
+| <mark>F2FS</mark> | <mark>Diseñado para almacenamiento flash.</mark> |
+| <mark>JFS</mark> | <mark>Sistema con journaling de origen IBM.</mark> |
 | ReiserFS | Sistema histórico con journaling; retirado de versiones recientes del kernel Linux. |
 | UFS | Familia tradicional de sistemas de archivos Unix/BSD. |
-| <mark>SquashFS</mark> | <mark>Sistema comprimido de solo lectura, habitual en imágenes de distribución.</mark> |
+| SquashFS | Sistema comprimido de solo lectura, habitual en imágenes de distribución. |
 | ISO 9660 / UDF | Medios ópticos e imágenes compatibles. |
-| vfat / exFAT | Intercambio con soportes FAT y exFAT. |
-| NTFS | Acceso mediante controladores compatibles; las funciones varían según implementación. |
+| <mark>vfat / exFAT</mark> | <mark>Intercambio con soportes FAT y exFAT.</mark> |
+| <mark>NTFS</mark> | <mark>Acceso mediante controladores compatibles; las funciones varían según implementación.</mark> |
 
 Las instantáneas de Btrfs y ZFS pueden depender del dispositivo o pool de origen; por ello no sustituyen una copia independiente.
 
@@ -1351,10 +1351,10 @@ Las instantáneas de Btrfs y ZFS pueden depender del dispositivo o pool de orige
 | --- | --- |
 | <mark>procfs</mark> | <mark>Información de procesos y parámetros del núcleo en `/proc`.</mark> |
 | <mark>sysfs</mark> | <mark>Información de dispositivos y objetos del núcleo en `/sys`.</mark> |
-| devtmpfs | Nodos de dispositivos, habitualmente combinado con udev. |
-| tmpfs | Sistema temporal respaldado por memoria y, cuando procede, swap. |
-| NFS | Acceso remoto a archivos mediante Network File System. |
-| SMB/CIFS | Acceso a recursos compartidos; Samba proporciona implementaciones en Unix/Linux. |
+| <mark>devtmpfs</mark> | <mark>Nodos de dispositivos, habitualmente combinado con udev.</mark> |
+| <mark>tmpfs</mark> | <mark>Sistema temporal respaldado por memoria y, cuando procede, swap.</mark> |
+| <mark>NFS</mark> | <mark>Acceso remoto a archivos mediante Network File System.</mark> |
+| <mark>SMB/CIFS</mark> | <mark>Acceso a recursos compartidos; Samba proporciona implementaciones en Unix/Linux.</mark> |
 | OverlayFS | Superposición de capas, frecuente en contenedores. |
 | FUSE | Marco para implementar sistemas de archivos en espacio de usuario. |
 
@@ -1364,12 +1364,12 @@ Las instantáneas de Btrfs y ZFS pueden depender del dispositivo o pool de orige
 
 | Nombre habitual | Interpretación |
 | --- | --- |
-| `/dev/sda` | Dispositivo de bloques presentado mediante la familia sd. |
-| `/dev/sda1` | Primera partición de ese dispositivo. |
-| `/dev/nvme0n1` | Espacio de nombres de un dispositivo NVMe. |
-| `/dev/nvme0n1p1` | Primera partición de ese espacio de nombres. |
+| <mark>`/dev/sda`</mark> | <mark>Dispositivo de bloques presentado mediante la familia sd.</mark> |
+| <mark>`/dev/sda1`</mark> | <mark>Primera partición de ese dispositivo.</mark> |
+| <mark>`/dev/nvme0n1`</mark> | <mark>Espacio de nombres de un dispositivo NVMe.</mark> |
+| <mark>`/dev/nvme0n1p1`</mark> | <mark>Primera partición de ese espacio de nombres.</mark> |
 | <mark>`/dev/loop0`</mark> | <mark>Dispositivo de bucle asociado normalmente a un archivo.</mark> |
-| `/dev/mapper/...` | Dispositivos gestionados por device mapper, entre otros LVM o cifrado. |
+| <mark>`/dev/mapper/...`</mark> | <mark>Dispositivos gestionados por device mapper, entre otros LVM o cifrado.</mark> |
 
 <mark>UUID/LABEL: identifican sistemas de archivos independientemente de cambios de nombre del dispositivo. PARTUUID: identifica partición, no sistema de archivos.</mark>
 
@@ -1387,11 +1387,11 @@ En Linux, las particiones lógicas MBR suelen numerarse desde 5. GPT admite habi
 
 | Herramienta | Función |
 | --- | --- |
-| `fdisk -l` / `parted -l` | Consulta tablas de particiones con permisos adecuados. |
-| `gdisk` | Administración GPT. |
-| `mdadm` | Consulta y administración de RAID software Linux. |
-| `mount -t tipo origen destino` | Montaje explícito según tipo. |
-| `mount -a` | Monta entradas elegibles de fstab; no se recomienda probar sobre configuraciones desconocidas. |
+| <mark>`fdisk -l` / `parted -l`</mark> | <mark>Consulta tablas de particiones con permisos adecuados.</mark> |
+| <mark>`gdisk`</mark> | <mark>Administración GPT.</mark> |
+| <mark>`mdadm`</mark> | <mark>Consulta y administración de RAID software Linux.</mark> |
+| <mark>`mount -t tipo origen destino`</mark> | <mark>Montaje explícito según tipo.</mark> |
+| <mark>`mount -a`</mark> | <mark>Monta entradas elegibles de fstab; no se recomienda probar sobre configuraciones desconocidas.</mark> |
 
 La secuencia habitual de preparación de un disco nuevo es particionar si procede, crear el sistema de archivos y montarlo. Formatear, inicializar LVM o modificar una tabla de particiones puede destruir datos; las prácticas deben hacerse con dispositivos virtuales aislados.
 
@@ -1419,9 +1419,9 @@ Campos: nombre, marcador de contraseña, UID, GID, comentario, home, shell. `x`:
 
 | Permiso | Valor | Archivo | Directorio |
 | --- | ---: | --- | --- |
-| r | 4 | Leer contenido. | Enumerar nombres. |
-| w | 2 | Modificar contenido. | Crear, renombrar o eliminar entradas si se cumplen los demás requisitos. |
-| x | 1 | Ejecutar. | Atravesar y acceder a nombres conocidos. |
+| <mark>r</mark> | <mark>4</mark> | <mark>Leer contenido.</mark> | <mark>Enumerar nombres.</mark> |
+| <mark>w</mark> | <mark>2</mark> | <mark>Modificar contenido.</mark> | <mark>Crear, renombrar o eliminar entradas si se cumplen los demás requisitos.</mark> |
+| <mark>x</mark> | <mark>1</mark> | <mark>Ejecutar.</mark> | <mark>Atravesar y acceder a nombres conocidos.</mark> |
 
 ```text
 -rw-r--r--
@@ -1432,12 +1432,12 @@ Campos: nombre, marcador de contraseña, UID, GID, comentario, home, shell. `x`:
 
 | Modo octal | Simbólico | Significado |
 | --- | --- | --- |
-| 600 | rw------- | Propietario lee y escribe. |
-| 644 | rw-r--r-- | Propietario escribe; todos leen. |
-| 640 | rw-r----- | Propietario lee y escribe; grupo lee. |
-| 755 | rwxr-xr-x | Propietario tiene acceso completo; resto lee y ejecuta. |
-| 750 | rwxr-x--- | Propietario completo; grupo lee y ejecuta. |
-| 700 | rwx------ | Solo propietario tiene acceso completo. |
+| <mark>600</mark> | <mark>rw-------</mark> | <mark>Propietario lee y escribe.</mark> |
+| <mark>644</mark> | <mark>rw-r--r--</mark> | <mark>Propietario escribe; todos leen.</mark> |
+| <mark>640</mark> | <mark>rw-r-----</mark> | <mark>Propietario lee y escribe; grupo lee.</mark> |
+| <mark>755</mark> | <mark>rwxr-xr-x</mark> | <mark>Propietario tiene acceso completo; resto lee y ejecuta.</mark> |
+| <mark>750</mark> | <mark>rwxr-x---</mark> | <mark>Propietario completo; grupo lee y ejecuta.</mark> |
+| <mark>700</mark> | <mark>rwx------</mark> | <mark>Solo propietario tiene acceso completo.</mark> |
 
 Ejemplo: `rw-r-x---` = (4 + 2), (4 + 1), 0 → modo 650.
 
@@ -1459,8 +1459,8 @@ Borrar un nombre: normalmente permisos del directorio contenedor, no escritura d
 
 | Control de acceso obligatorio (MAC) | Características |
 | --- | --- |
-| SELinux | Políticas basadas en etiquetas. |
-| AppArmor | Políticas basadas en perfiles. |
+| <mark>SELinux</mark> | <mark>Políticas basadas en etiquetas.</mark> |
+| <mark>AppArmor</mark> | <mark>Políticas basadas en perfiles.</mark> |
 
 <mark>La máscara de una ACL limita los permisos efectivos de usuarios nombrados y grupos de la clase de grupo. Los permisos tradicionales (DAC) y las políticas obligatorias (MAC) son mecanismos complementarios.</mark>
 
@@ -1478,22 +1478,22 @@ Vi/Vim: editores modales. `i` inserción, Esc normal; `:w` guardar, `:q` salir s
 
 | Comando | Función y opciones frecuentes |
 | --- | --- |
-| `pwd` | Muestra directorio actual. |
-| `ls` | Lista archivos; `-l` detalle, `-a` ocultos, `-h` tamaños legibles, `-i` inodos, `-R` recursión, `-F` tipo, `-tr` orden temporal inverso. |
-| `cd` | Cambia directorio; cd .. sube un nivel, cd sin argumentos va a `HOME`. |
-| `tree` | Muestra árbol, si está instalado. |
-| `mkdir` | Crea directorios; `-p` crea padres necesarios. |
-| `rmdir` | Elimina directorios vacíos. |
-| `touch` | Actualiza fechas o crea un archivo vacío; `-a` modifica atime, `-m` mtime y `-c` evita crear archivos. |
-| `cp` | Copia; `-r` recursiva, `-a` conserva atributos según implementación, `-i` solicita confirmación antes de sobrescribir. |
-| `mv` | Mueve o renombra; `-i` solicita confirmación antes de sobrescribir. |
-| `rm` | Elimina nombres; `-r` recursivo, `-f` omite determinados avisos y errores, `-i` solicita confirmación. |
+| <mark>`pwd`</mark> | <mark>Muestra directorio actual.</mark> |
+| <mark>`ls`</mark> | <mark>Lista archivos; `-l` detalle, `-a` ocultos, `-h` tamaños legibles, `-i` inodos, `-R` recursión, `-F` tipo, `-tr` orden temporal inverso.</mark> |
+| <mark>`cd`</mark> | <mark>Cambia directorio; cd .. sube un nivel, cd sin argumentos va a `HOME`.</mark> |
+| <mark>`tree`</mark> | <mark>Muestra árbol, si está instalado.</mark> |
+| <mark>`mkdir`</mark> | <mark>Crea directorios; `-p` crea padres necesarios.</mark> |
+| <mark>`rmdir`</mark> | <mark>Elimina directorios vacíos.</mark> |
+| <mark>`touch`</mark> | <mark>Actualiza fechas o crea un archivo vacío; `-a` modifica atime, `-m` mtime y `-c` evita crear archivos.</mark> |
+| <mark>`cp`</mark> | <mark>Copia; `-r` recursiva, `-a` conserva atributos según implementación, `-i` solicita confirmación antes de sobrescribir.</mark> |
+| <mark>`mv`</mark> | <mark>Mueve o renombra; `-i` solicita confirmación antes de sobrescribir.</mark> |
+| <mark>`rm`</mark> | <mark>Elimina nombres; `-r` recursivo, `-f` omite determinados avisos y errores, `-i` solicita confirmación.</mark> |
 | <mark>`ln`</mark> | <mark>Crea enlace duro; `-s` crea simbólico.</mark> |
-| `stat` | Consulta metadatos. |
-| `file` | Intenta identificar el tipo de archivo. |
-| `find` | Busca por `-name`, `-type`, `-user`, `-perm`, `-size`, `-mtime` y otros criterios. |
+| <mark>`stat`</mark> | <mark>Consulta metadatos.</mark> |
+| <mark>`file`</mark> | <mark>Intenta identificar el tipo de archivo.</mark> |
+| <mark>`find`</mark> | <mark>Busca por `-name`, `-type`, `-user`, `-perm`, `-size`, `-mtime` y otros criterios.</mark> |
 | `locate` | Busca en una base de datos de nombres si está disponible. |
-| `which` / `command -v` | Localiza ejecutables o identifica órdenes; command `-v` incluye internos. |
+| <mark>`which` / `command -v`</mark> | <mark>Localiza ejecutables o identifica órdenes; command `-v` incluye internos.</mark> |
 | `basename` / `dirname` | Extrae nombre final o componente de directorio. |
 | `realpath` | Resuelve una ruta absoluta según opciones. |
 | `find -exec` | Ejecuta un comando por coincidencia o grupo de coincidencias; termina la expresión con `\;` o `+` según la forma utilizada. |
@@ -1519,21 +1519,21 @@ El ejemplo crea dos archivos de práctica si no existen; cp puede sobrescribir l
 
 | Comando | Función |
 | --- | --- |
-| `cat` | Concatena o muestra contenido. |
-| `tac` | Muestra las líneas de cada archivo en orden inverso; no invierte los caracteres de cada línea. |
-| `less` / `more` | Lectura paginada. |
-| `head` / `tail` | Primeras o últimas líneas; `-n` indica número. tail `-f` sigue cambios. |
-| `grep` | Busca patrones; `-i` ignora mayúsculas, `-n` numera, `-c` cuenta líneas coincidentes, `-r` recorre, `-E` expresiones regulares extendidas, `-F` cadenas fijas. |
-| `wc` | Cuenta líneas (`-l`), palabras (`-w`) o bytes (`-c`). |
-| `sort` | Ordena líneas; `-n` orden numérico, `-r` inverso. |
-| `uniq` | Detecta o elimina líneas repetidas consecutivas; `-c` cuenta. |
-| `cut` | Extrae campos o posiciones. |
-| `tr` | Traduce o elimina caracteres. |
-| `sed` | Editor de flujos; `sed 's/antiguo/nuevo/g'` sustituye coincidencias sin modificar el archivo original (salvo `-i`). |
-| `awk` | Procesamiento de registros, campos y patrones. |
-| `diff` / `cmp` | Compara archivos por líneas o bytes. |
+| <mark>`cat`</mark> | <mark>Concatena o muestra contenido.</mark> |
+| <mark>`tac`</mark> | <mark>Muestra las líneas de cada archivo en orden inverso; no invierte los caracteres de cada línea.</mark> |
+| <mark>`less` / `more`</mark> | <mark>Lectura paginada.</mark> |
+| <mark>`head` / `tail`</mark> | <mark>Primeras o últimas líneas; `-n` indica número. tail `-f` sigue cambios.</mark> |
+| <mark>`grep`</mark> | <mark>Busca patrones; `-i` ignora mayúsculas, `-n` numera, `-c` cuenta líneas coincidentes, `-r` recorre, `-E` expresiones regulares extendidas, `-F` cadenas fijas.</mark> |
+| <mark>`wc`</mark> | <mark>Cuenta líneas (`-l`), palabras (`-w`) o bytes (`-c`).</mark> |
+| <mark>`sort`</mark> | <mark>Ordena líneas; `-n` orden numérico, `-r` inverso.</mark> |
+| <mark>`uniq`</mark> | <mark>Detecta o elimina líneas repetidas consecutivas; `-c` cuenta.</mark> |
+| <mark>`cut`</mark> | <mark>Extrae campos o posiciones.</mark> |
+| <mark>`tr`</mark> | <mark>Traduce o elimina caracteres.</mark> |
+| <mark>`sed`</mark> | <mark>Editor de flujos; `sed 's/antiguo/nuevo/g'` sustituye coincidencias sin modificar el archivo original (salvo `-i`).</mark> |
+| <mark>`awk`</mark> | <mark>Procesamiento de registros, campos y patrones.</mark> |
+| <mark>`diff` / `cmp`</mark> | <mark>Compara archivos por líneas o bytes.</mark> |
 | <mark>`tee`</mark> | <mark>Duplica entrada hacia salida y archivo; `-a` añade.</mark> |
-| `xargs` | Construye argumentos a partir de entrada; -0 admite delimitador nulo. |
+| <mark>`xargs`</mark> | <mark>Construye argumentos a partir de entrada; -0 admite delimitador nulo.</mark> |
 | `nl` | Numera líneas; `-ba` incluye líneas vacías. |
 | `paste` / `join` | Combina columnas o registros por un campo común (join requiere orden adecuado). |
 | `split` | Divide archivos por líneas o tamaño. |
@@ -1558,20 +1558,20 @@ El orden depende de la configuración regional; en una configuración habitual e
 
 | Comando | Función |
 | --- | --- |
-| `id` | Identificadores y grupos de un usuario. |
-| `whoami` | Nombre de la identidad efectiva. |
-| `who` / `w` | Sesiones y actividad de usuarios. |
-| `groups` | Grupos de pertenencia. |
-| `passwd` | Cambia contraseña según autorización. |
-| `useradd` / `usermod` / `userdel` | Crea, modifica o elimina cuentas locales. |
-| `groupadd` / `groupmod` / `groupdel` | Administra grupos locales. |
-| `chage` | Consulta y modifica caducidad de contraseñas en sistemas compatibles; `chage -l usuario` lista los datos de expiración. |
+| <mark>`id`</mark> | <mark>Identificadores y grupos de un usuario.</mark> |
+| <mark>`whoami`</mark> | <mark>Nombre de la identidad efectiva.</mark> |
+| <mark>`who` / `w`</mark> | <mark>Sesiones y actividad de usuarios.</mark> |
+| <mark>`groups`</mark> | <mark>Grupos de pertenencia.</mark> |
+| <mark>`passwd`</mark> | <mark>Cambia contraseña según autorización.</mark> |
+| <mark>`useradd` / `usermod` / `userdel`</mark> | <mark>Crea, modifica o elimina cuentas locales.</mark> |
+| <mark>`groupadd` / `groupmod` / `groupdel`</mark> | <mark>Administra grupos locales.</mark> |
+| <mark>`chage`</mark> | <mark>Consulta y modifica caducidad de contraseñas en sistemas compatibles; `chage -l usuario` lista los datos de expiración.</mark> |
 | `gpasswd -d usuario grupo` / `deluser usuario grupo` | Retira la pertenencia suplementaria a un grupo; la segunda forma corresponde a Debian y derivados. |
 | <mark>`chmod`</mark> | <mark>Cambia permisos mediante modo simbólico u octal.</mark> |
 | <mark>`chown` / `chgrp`</mark> | <mark>Cambia propietario o grupo autorizado.</mark> |
-| `umask` | Consulta o cambia máscara de creación de la shell. |
-| `getfacl` / `setfacl` | Consulta o configura ACL, si están disponibles. |
-| `su` | Cambia identidad mediante autenticación según políticas. |
+| <mark>`umask`</mark> | <mark>Consulta o cambia máscara de creación de la shell.</mark> |
+| <mark>`getfacl` / `setfacl`</mark> | <mark>Consulta o configura ACL, si están disponibles.</mark> |
+| <mark>`su`</mark> | <mark>Cambia identidad mediante autenticación según políticas.</mark> |
 | `sudo` | Ejecuta órdenes autorizadas con otra identidad. |
 | `visudo` | Edita y verifica sintaxis de sudoers. |
 | `getent` | Consulta bases de datos según NSS. |
@@ -1593,18 +1593,18 @@ getent passwd
 | Comando | Función |
 | --- | --- |
 | <mark>`lsblk`</mark> | <mark>Enumera dispositivos de bloques; `-f` muestra información de sistemas de archivos.</mark> |
-| `blkid` | Identifica tipos y UUID; información completa puede requerir privilegios. |
-| `df` | Espacio disponible en sistemas montados; `-h` tamaños legibles, `-i` inodos. |
-| `du` | Estima ocupación de archivos y directorios; `-sh` resume. |
-| `findmnt` | Muestra sistemas de archivos montados. |
-| `mount` / `umount` | Monta o desmonta; requiere autorización según configuración. |
-| `fdisk` / `parted` | Consulta y administra tablas de particiones. |
-| `mkfs.ext4` / `mkfs.xfs` | Crea sistemas de archivos; operación destructiva sobre el destino. |
-| `fsck` | Invoca comprobadores específicos según el tipo. |
-| `e2fsck` | Comprueba ext2, ext3 y ext4; normalmente fuera de montaje. |
+| <mark>`blkid`</mark> | <mark>Identifica tipos y UUID; información completa puede requerir privilegios.</mark> |
+| <mark>`df`</mark> | <mark>Espacio disponible en sistemas montados; `-h` tamaños legibles, `-i` inodos.</mark> |
+| <mark>`du`</mark> | <mark>Estima ocupación de archivos y directorios; `-sh` resume.</mark> |
+| <mark>`findmnt`</mark> | <mark>Muestra sistemas de archivos montados.</mark> |
+| <mark>`mount` / `umount`</mark> | <mark>Monta o desmonta; requiere autorización según configuración.</mark> |
+| <mark>`fdisk` / `parted`</mark> | <mark>Consulta y administra tablas de particiones.</mark> |
+| <mark>`mkfs.ext4` / `mkfs.xfs`</mark> | <mark>Crea sistemas de archivos; operación destructiva sobre el destino.</mark> |
+| <mark>`fsck`</mark> | <mark>Invoca comprobadores específicos según el tipo.</mark> |
+| <mark>`e2fsck`</mark> | <mark>Comprueba ext2, ext3 y ext4; normalmente fuera de montaje.</mark> |
 | `tune2fs` | Consulta y ajusta parámetros de ext. |
 | `xfs_repair` | Repara XFS, normalmente desmontado. |
-| <mark>`btrfs filesystem` / `btrfs subvolume`</mark> | <mark>Consulta y administra sistemas Btrfs y subvolúmenes.</mark> |
+| `btrfs filesystem` / `btrfs subvolume` | Consulta y administra sistemas Btrfs y subvolúmenes. |
 | `swapon --show` | Muestra áreas de intercambio activas. |
 | `sync` | Solicita escritura de datos pendientes en almacenamiento. |
 | `dd` | Copia datos a bajo nivel; puede sobrescribir un dispositivo completo. |
@@ -1625,12 +1625,12 @@ swapon --show
 | Comando | Función |
 | --- | --- |
 | <mark>`tar`</mark> | <mark>Agrupa archivos; `-c` crea, `-t` lista, `-x` extrae, `-f` indica archivo.</mark> |
-| `gzip` / `gunzip` | Comprime o descomprime flujos GZIP. |
-| `bzip2` / `bunzip2` | Compresión BZIP2. |
-| `xz` / `unxz` | Compresión XZ. |
-| `zip` / `unzip` | Empaqueta o extrae ZIP. |
-| `rsync` | Sincroniza archivos; `-a` modo archivo, `-n` simula, `-v` detalle. |
-| `sha256sum` | Calcula o comprueba resúmenes SHA-256. |
+| <mark>`gzip` / `gunzip`</mark> | <mark>Comprime o descomprime flujos GZIP.</mark> |
+| <mark>`bzip2` / `bunzip2`</mark> | <mark>Compresión BZIP2.</mark> |
+| <mark>`xz` / `unxz`</mark> | <mark>Compresión XZ.</mark> |
+| <mark>`zip` / `unzip`</mark> | <mark>Empaqueta o extrae ZIP.</mark> |
+| <mark>`rsync`</mark> | <mark>Sincroniza archivos; `-a` modo archivo, `-n` simula, `-v` detalle.</mark> |
+| <mark>`sha256sum`</mark> | <mark>Calcula o comprueba resúmenes SHA-256.</mark> |
 
 ```bash
 tar -czf practica.tar.gz ./practica
@@ -1648,29 +1648,29 @@ rsync -avn ./practica/ ./destino/
 | Comando | Función |
 | --- | --- |
 | <mark>`ps`</mark> | <mark>Lista procesos; `ps` aux muestra una vista amplia estilo BSD.</mark> |
-| `top` / `htop` | Monitor interactivo de recursos; htop puede requerir instalación. |
-| `pstree` | Árbol de procesos, si está disponible. |
-| `pgrep` / `pkill` | Busca o señaliza procesos por criterios. |
+| <mark>`top` / `htop`</mark> | <mark>Monitor interactivo de recursos; htop puede requerir instalación.</mark> |
+| <mark>`pstree`</mark> | <mark>Árbol de procesos, si está disponible.</mark> |
+| <mark>`pgrep` / `pkill`</mark> | <mark>Busca o señaliza procesos por criterios.</mark> |
 | <mark>`kill`</mark> | <mark>Envía señales por PID; por defecto SIGTERM.</mark> |
-| `killall` | Señaliza por nombre en Linux; su semántica difiere en algunos Unix. |
-| `jobs` | Trabajos de la shell actual. |
-| `bg` / `fg` | Continúa en segundo plano o trae al primer plano. |
-| `nohup` | Ejecuta con tratamiento de SIGHUP; no envía automáticamente al fondo. |
+| <mark>`killall`</mark> | <mark>Señaliza por nombre en Linux; su semántica difiere en algunos Unix.</mark> |
+| <mark>`jobs`</mark> | <mark>Trabajos de la shell actual.</mark> |
+| <mark>`bg` / `fg`</mark> | <mark>Continúa en segundo plano o trae al primer plano.</mark> |
+| <mark>`nohup`</mark> | <mark>Ejecuta con tratamiento de SIGHUP; no envía automáticamente al fondo.</mark> |
 | <mark>`nice` / `renice`</mark> | <mark>Ajusta prioridad nice en tareas compatibles.</mark> |
-| `free` | Información de memoria y swap. |
-| `vmstat` | Estadísticas de procesos, memoria, E/S y CPU. |
+| <mark>`free`</mark> | <mark>Información de memoria y swap.</mark> |
+| <mark>`vmstat`</mark> | <mark>Estadísticas de procesos, memoria, E/S y CPU.</mark> |
 | `uptime` | Tiempo activo y carga media. |
 | `lscpu` / `lsusb` / `lspci` | Información de CPU y dispositivos; según utilidades instaladas. |
 | `lsof` | Lista archivos y recursos abiertos, si está disponible. |
 
 | Señal habitual | Función |
 | --- | --- |
-| SIGHUP (1 en Linux) | Desconexión de terminal o recarga según programa. |
-| SIGINT (2) | Interrupción; habitualmente Ctrl+C. |
+| <mark>SIGHUP (1 en Linux)</mark> | <mark>Desconexión de terminal o recarga según programa.</mark> |
+| <mark>SIGINT (2)</mark> | <mark>Interrupción; habitualmente Ctrl+C.</mark> |
 | <mark>SIGTERM (15)</mark> | <mark>Solicita terminación controlada.</mark> |
-| SIGKILL (9) | Terminación forzada; no puede capturarse ni ignorarse. |
-| SIGSTOP | Detiene el proceso; no puede capturarse ni ignorarse. |
-| SIGCONT | Continúa un proceso detenido. |
+| <mark>SIGKILL (9)</mark> | <mark>Terminación forzada; no puede capturarse ni ignorarse.</mark> |
+| <mark>SIGSTOP</mark> | <mark>Detiene el proceso; no puede capturarse ni ignorarse.</mark> |
+| <mark>SIGCONT</mark> | <mark>Continúa un proceso detenido.</mark> |
 
 <mark>Los nombres de señales son preferibles a números cuando se busca portabilidad. En Linux, el valor nice habitual va de −20 a +19; valores menores favorecen la prioridad relativa de planificación normal. Reducir nice suele requerir privilegios.</mark>
 
@@ -1680,14 +1680,14 @@ Linux: `task_struct` por tarea, planifica entidades de ejecución incluidos hilo
 
 | Código | Estado | Significado |
 | --- | --- | --- |
-| R | Running / Runnable | En ejecución o listo en la cola de ejecución. |
+| <mark>R</mark> | <mark>Running / Runnable</mark> | <mark>En ejecución o listo en la cola de ejecución.</mark> |
 | <mark>S</mark> | <mark>Interruptible sleep</mark> | <mark>Espera que puede finalizar por un evento o una señal pertinente.</mark> |
-| D | Uninterruptible sleep | Espera no interrumpible, frecuentemente de E/S. |
-| T | Stopped | Detenido por control de trabajos o señal de parada. |
-| t | Tracing stop | Detenido durante depuración o trazado. |
-| Z | Zombie | Ha finalizado, pero su estado de salida aún no se ha recogido. |
-| I | Idle | Hilo inactivo del núcleo. |
-| X | Dead | Estado de terminación raramente observable. |
+| <mark>D</mark> | <mark>Uninterruptible sleep</mark> | <mark>Espera no interrumpible, frecuentemente de E/S.</mark> |
+| <mark>T</mark> | <mark>Stopped</mark> | <mark>Detenido por control de trabajos o señal de parada.</mark> |
+| <mark>t</mark> | <mark>Tracing stop</mark> | <mark>Detenido durante depuración o trazado.</mark> |
+| <mark>Z</mark> | <mark>Zombie</mark> | <mark>Ha finalizado, pero su estado de salida aún no se ha recogido.</mark> |
+| <mark>I</mark> | <mark>Idle</mark> | <mark>Hilo inactivo del núcleo.</mark> |
+| <mark>X</mark> | <mark>Dead</mark> | <mark>Estado de terminación raramente observable.</mark> |
 
 **Linux: estados y transiciones de una tarea (vista de `ps`)**
 
@@ -1752,12 +1752,12 @@ vmstat 1 3
 
 | Campo habitual | Interpretación |
 | --- | --- |
-| PID / PPID | Identificador de proceso y padre. |
+| <mark>PID / PPID</mark> | <mark>Identificador de proceso y padre.</mark> |
 | TID / LWP / NLWP | Identificador de hilo y número de hilos, según herramienta. |
-| STAT | Estado y atributos del proceso. |
-| VIRT / VSZ | Tamaño virtual. |
-| RES / RSS | Memoria residente; puede incluir páginas compartidas. |
-| SHR | Estimación de memoria compartida en top. |
+| <mark>STAT</mark> | <mark>Estado y atributos del proceso.</mark> |
+| <mark>VIRT / VSZ</mark> | <mark>Tamaño virtual.</mark> |
+| <mark>RES / RSS</mark> | <mark>Memoria residente; puede incluir páginas compartidas.</mark> |
+| <mark>SHR</mark> | <mark>Estimación de memoria compartida en top.</mark> |
 | TIME / TIME+ | Tiempo acumulado de CPU. |
 
 En `ps`, la columna STAT puede añadir indicadores al código principal. `ps -eo pid,ppid,stat,comm` muestra los estados de los procesos y `ps -eLo pid,tid,stat,comm` los de sus hilos. `watch` repite consultas, `time` mide su duración e `iostat` muestra estadísticas de CPU y E/S. `lsmod` lista módulos del núcleo, `modinfo` muestra sus datos, `modprobe` permite cargarlos o retirarlos y `sysctl` consulta o configura parámetros del núcleo.
@@ -1766,14 +1766,14 @@ En `ps`, la columna STAT puede añadir indicadores al código principal. `ps -eo
 
 | Comando | Función |
 | --- | --- |
-| `systemctl status` | Estado de una unidad systemd. |
-| `systemctl list-units` | Unidades cargadas; `--type=service` filtra servicios. |
-| `systemctl start` / `systemctl stop` | Inicia o detiene unidad. |
+| <mark>`systemctl status`</mark> | <mark>Estado de una unidad systemd.</mark> |
+| <mark>`systemctl list-units`</mark> | <mark>Unidades cargadas; `--type=service` filtra servicios.</mark> |
+| <mark>`systemctl start` / `systemctl stop`</mark> | <mark>Inicia o detiene unidad.</mark> |
 | <mark>`systemctl enable` / `systemctl disable`</mark> | <mark>Configura inicio según dependencias de instalación; no inicia o detiene por sí solo.</mark> |
-| `systemctl restart` / `systemctl reload` | Reinicia o solicita recarga compatible. |
+| <mark>`systemctl restart` / `systemctl reload`</mark> | <mark>Reinicia o solicita recarga compatible.</mark> |
 | <mark>`journalctl`</mark> | <mark>Consulta diario; `-u` filtra unidad, `-b` arranque actual.</mark> |
-| `dmesg` | Mensajes del núcleo, sujeto a restricciones de acceso. |
-| `crontab -l` | Lista tareas cron del usuario. |
+| <mark>`dmesg`</mark> | <mark>Mensajes del núcleo, sujeto a restricciones de acceso.</mark> |
+| <mark>`crontab -l`</mark> | <mark>Lista tareas cron del usuario.</mark> |
 | `crontab -e` | Edita tareas del usuario. |
 | `at` / `atq` | Programa o lista tareas de una ejecución, si se admite. |
 | `uname -a` | Información del núcleo y arquitectura. |
@@ -1790,10 +1790,10 @@ cat /etc/os-release
 | Familia | Gestión de paquetes |
 | --- | --- |
 | <mark>Debian / Ubuntu</mark> | <mark>apt update refresca índices, apt install instala, apt upgrade actualiza paquetes; `dpkg` `-l` lista y `dpkg` `-i` instala un paquete local.</mark> |
-| Fedora / RHEL | `dnf` search, install, upgrade y remove; `rpm` `-qa` consulta paquetes instalados. |
-| SUSE | `zypper` refresh, install, update y remove. |
-| Arch | `pacman` `-S` instala, `-Q` consulta, `-Syu` sincroniza y actualiza el sistema. |
-| Alpine Linux | `apk update`, `apk add`, `apk upgrade` y `apk del`. |
+| <mark>Fedora / RHEL</mark> | <mark>`dnf` search, install, upgrade y remove; `rpm` `-qa` consulta paquetes instalados.</mark> |
+| <mark>SUSE</mark> | <mark>`zypper` refresh, install, update y remove.</mark> |
+| <mark>Arch</mark> | <mark>`pacman` `-S` instala, `-Q` consulta, `-Syu` sincroniza y actualiza el sistema.</mark> |
+| <mark>Alpine Linux</mark> | <mark>`apk update`, `apk add`, `apk upgrade` y `apk del`.</mark> |
 
 Las órdenes de instalación o actualización requieren autorización y repositorios configurados. Los gestores de alto nivel resuelven dependencias; `dpkg` y `rpm` operan sobre paquetes con un alcance diferente. No se mezclan comandos de distintas distribuciones como si fueran equivalentes ejecutables en todas.
 
@@ -1807,10 +1807,10 @@ Ejecuta date a las 08:30 de lunes a viernes según la zona horaria del cron. Se 
 
 | Gestor complementario | Función |
 | --- | --- |
-| `apt-cache policy` / `apt search` | Consulta paquetes y versiones disponibles. |
-| `apt-get` | Interfaz tradicional adecuada para muchos scripts de gestión de paquetes. |
-| `yum` | Gestor histórico RPM; en sistemas recientes puede remitir a DNF. |
-| `snap` / `flatpak` | Distribución de aplicaciones mediante paquetes y entornos de aislamiento propios. |
+| <mark>`apt-cache policy` / `apt search`</mark> | <mark>Consulta paquetes y versiones disponibles.</mark> |
+| <mark>`apt-get`</mark> | <mark>Interfaz tradicional adecuada para muchos scripts de gestión de paquetes.</mark> |
+| <mark>`yum`</mark> | <mark>Gestor histórico RPM; en sistemas recientes puede remitir a DNF.</mark> |
+| <mark>`snap` / `flatpak`</mark> | <mark>Distribución de aplicaciones mediante paquetes y entornos de aislamiento propios.</mark> |
 
 Los comandos de impresión CUPS incluyen lp o lpr (envío), lpstat o lpq (estado) y cancel o lprm (cancelación de trabajos autorizados).
 
@@ -1818,15 +1818,15 @@ Los comandos de impresión CUPS incluyen lp o lpr (envío), lpstat o lpq (estado
 
 | Comando | Función |
 | --- | --- |
-| `ip addr` | Direcciones e interfaces. |
-| `ip link` | Estado y características de enlaces. |
-| `ip route` | Tabla de encaminamiento. |
-| `ip route get 192.0.2.10` | Consulta la decisión de encaminamiento del núcleo hacia el destino: interfaz (`dev`), siguiente salto (`via`) si procede y dirección origen (`src`). No envía una sonda. |
-| `ip neigh` | Tabla de vecinos ARP/NDP. |
-| `ss -tuln` | Sockets TCP/UDP en escucha, numéricos. |
-| `ping` | Comprueba alcance cuando ICMP está permitido. |
-| `traceroute` / `tracepath` | Traza ruta, si están disponibles. |
-| `dig` / `host` / `nslookup` | Consultas DNS según herramienta instalada. |
+| <mark>`ip addr`</mark> | <mark>Direcciones e interfaces.</mark> |
+| <mark>`ip link`</mark> | <mark>Estado y características de enlaces.</mark> |
+| <mark>`ip route`</mark> | <mark>Tabla de encaminamiento.</mark> |
+| <mark>`ip route get 192.0.2.10`</mark> | <mark>Consulta la decisión de encaminamiento del núcleo hacia el destino: interfaz (`dev`), siguiente salto (`via`) si procede y dirección origen (`src`). No envía una sonda.</mark> |
+| <mark>`ip neigh`</mark> | <mark>Tabla de vecinos ARP/NDP.</mark> |
+| <mark>`ss -tuln`</mark> | <mark>Sockets TCP/UDP en escucha, numéricos.</mark> |
+| <mark>`ping`</mark> | <mark>Comprueba alcance cuando ICMP está permitido.</mark> |
+| <mark>`traceroute` / `tracepath`</mark> | <mark>Traza ruta, si están disponibles.</mark> |
+| <mark>`dig` / `host` / `nslookup`</mark> | <mark>Consultas DNS según herramienta instalada.</mark> |
 | `getent hosts` | Resolución mediante fuentes NSS. |
 | `curl` / `wget` | Clientes para transferencias, según protocolo. |
 | `ssh` | Sesión remota segura. |
@@ -1843,20 +1843,20 @@ Netfilter es la infraestructura de filtrado de paquetes del núcleo Linux. `ipta
 
 | Elemento | Uso |
 | --- | --- |
-| `HOME, PATH, USER, SHELL, PWD` | Variables habituales del entorno o shell. |
-| `export` | Exporta una variable al entorno de procesos hijos. |
-| `echo` / `printf` | Escribe texto; printf permite formato explícito. |
-| `alias` | Define una abreviatura de comando en la shell. |
-| `history` | Historial de órdenes en shells compatibles. |
-| `source` / `.` | Ejecuta un archivo en la shell actual; source es propio de shells como Bash. |
-| `>` / `>>` | Redirige salida sobrescribiendo o añadiendo. |
-| `<` | Redirige entrada desde un archivo. |
-| 2> / 2>&1 | Redirige error o lo dirige al destino actual de salida estándar. |
+| <mark>`HOME, PATH, USER, SHELL, PWD`</mark> | <mark>Variables habituales del entorno o shell.</mark> |
+| <mark>`export`</mark> | <mark>Exporta una variable al entorno de procesos hijos.</mark> |
+| <mark>`echo` / `printf`</mark> | <mark>Escribe texto; printf permite formato explícito.</mark> |
+| <mark>`alias`</mark> | <mark>Define una abreviatura de comando en la shell.</mark> |
+| <mark>`history`</mark> | <mark>Historial de órdenes en shells compatibles.</mark> |
+| <mark>`source` / `.`</mark> | <mark>Ejecuta un archivo en la shell actual; source es propio de shells como Bash.</mark> |
+| <mark>`>` / `>>`</mark> | <mark>Redirige salida sobrescribiendo o añadiendo.</mark> |
+| <mark>`<`</mark> | <mark>Redirige entrada desde un archivo.</mark> |
+| <mark>2> / 2>&1</mark> | <mark>Redirige error o lo dirige al destino actual de salida estándar.</mark> |
 | <mark>Pipe</mark> | <mark>Conecta salida estándar con entrada de otra orden.</mark> |
-| `&&` / `\|\|` | Ejecuta la siguiente orden si la anterior tiene éxito o falla, respectivamente. |
-| `&` | Ejecuta una lista de órdenes de forma asíncrona. |
-| `$?` | Código de salida de la última orden o pipeline. |
-| `$0, $1, $#, $@` | Nombre, primer argumento, número de argumentos y argumentos del script. |
+| <mark>`&&` / `\|\|`</mark> | <mark>Ejecuta la siguiente orden si la anterior tiene éxito o falla, respectivamente.</mark> |
+| <mark>`&`</mark> | <mark>Ejecuta una lista de órdenes de forma asíncrona.</mark> |
+| <mark>`$?`</mark> | <mark>Código de salida de la última orden o pipeline.</mark> |
+| <mark>`$0, $1, $#, $@`</mark> | <mark>Nombre, primer argumento, número de argumentos y argumentos del script.</mark> |
 
 Las comillas simples impiden expansiones ordinarias; las dobles permiten determinadas expansiones de variables y sustituciones de comandos. Los patrones glob (*, ?, corchetes) son expandidos por la shell y no son expresiones regulares.
 
@@ -1876,18 +1876,18 @@ El script presupone Bash y no modifica datos. Los comandos pueden guardarse en u
 
 | Tarea | Windows CMD | Linux Bash |
 | --- | --- | --- |
-| Listar | `dir` | `ls` |
-| Directorio actual | `cd` | `pwd` |
-| Cambiar directorio | `cd` | `cd` |
-| Crear carpeta | `mkdir` | `mkdir` |
-| Copiar | `copy` / `robocopy` | `cp` / `rsync` |
-| Mover | `move` | `mv` |
-| Eliminar archivo | `del` | `rm` |
-| Mostrar contenido | `type` | `cat` |
+| <mark>Listar</mark> | <mark>`dir`</mark> | <mark>`ls`</mark> |
+| <mark>Directorio actual</mark> | <mark>`cd`</mark> | <mark>`pwd`</mark> |
+| <mark>Cambiar directorio</mark> | <mark>`cd`</mark> | <mark>`cd`</mark> |
+| <mark>Crear carpeta</mark> | <mark>`mkdir`</mark> | <mark>`mkdir`</mark> |
+| <mark>Copiar</mark> | <mark>`copy` / `robocopy`</mark> | <mark>`cp` / `rsync`</mark> |
+| <mark>Mover</mark> | <mark>`move`</mark> | <mark>`mv`</mark> |
+| <mark>Eliminar archivo</mark> | <mark>`del`</mark> | <mark>`rm`</mark> |
+| <mark>Mostrar contenido</mark> | <mark>`type`</mark> | <mark>`cat`</mark> |
 | <mark>Buscar texto</mark> | <mark>`findstr`</mark> | <mark>`grep`</mark> |
-| Buscar ejecutable | `where` | `command -v` |
-| Listar procesos | `tasklist` | `ps` |
-| Terminar proceso | `taskkill` | `kill` |
+| <mark>Buscar ejecutable</mark> | <mark>`where`</mark> | <mark>`command -v`</mark> |
+| <mark>Listar procesos</mark> | <mark>`tasklist`</mark> | <mark>`ps`</mark> |
+| <mark>Terminar proceso</mark> | <mark>`taskkill`</mark> | <mark>`kill`</mark> |
 | Servicios | `sc` | `systemctl` (systemd) |
 | Permisos | `icacls` | `chmod` / `getfacl` |
 | Información IP | `ipconfig` | `ip addr` |
@@ -1901,12 +1901,12 @@ El script presupone Bash y no modifica datos. Los comandos pueden guardarse en u
 | Aspecto | Windows | Unix/Linux |
 | --- | --- | --- |
 | <mark>Núcleo</mark> | <mark>Windows NT, híbrido.</mark> | <mark>Linux monolítico modular; otros Unix tienen diseños propios.</mark> |
-| Estados de ejecución | Ready y Running separados; estados de hilo adicionales. | R agrupa ejecutable y en ejecución; S y D distinguen esperas; Z identifica zombis. |
+| <mark>Estados de ejecución</mark> | <mark>Ready y Running separados; estados de hilo adicionales.</mark> | <mark>R agrupa ejecutable y en ejecución; S y D distinguen esperas; Z identifica zombis.</mark> |
 | <mark>Sistemas habituales</mark> | <mark>NTFS, FAT32, exFAT, ReFS.</mark> | <mark>ext4, XFS, Btrfs, entre otros.</mark> |
 | <mark>Configuración</mark> | <mark>Registro y archivos de configuración.</mark> | <mark>Archivos, bases de datos y servicios de configuración.</mark> |
-| Seguridad | SID, token, DACL, privilegios, UAC. | UID/GID, modos, ACL, capacidades y MAC. |
-| Automatización | CMD, PowerShell y API. | Shells, scripts y herramientas de sistema. |
-| Gestión de servicios | SCM. | systemd u otros sistemas de inicio. |
+| <mark>Seguridad</mark> | <mark>SID, token, DACL, privilegios, UAC.</mark> | <mark>UID/GID, modos, ACL, capacidades y MAC.</mark> |
+| <mark>Automatización</mark> | <mark>CMD, PowerShell y API.</mark> | <mark>Shells, scripts y herramientas de sistema.</mark> |
+| <mark>Gestión de servicios</mark> | <mark>SCM.</mark> | <mark>systemd u otros sistemas de inicio.</mark> |
 
 ## 7. Sistemas operativos para dispositivos móviles
 
@@ -1990,10 +1990,10 @@ Android puede usar ext4 y F2FS según el dispositivo. El cifrado basado en archi
 | Componente de un APK | Finalidad |
 | --- | --- |
 | <mark>AndroidManifest.xml</mark> | <mark>Declara componentes, permisos y requisitos.</mark> |
-| classes.dex | Código DEX de la aplicación. |
-| res/ y resources.arsc | Recursos y tabla compilada de recursos. |
-| assets/ | Archivos incluidos para acceso por la aplicación. |
-| lib/ | Bibliotecas nativas, si la aplicación las incluye. |
+| <mark>classes.dex</mark> | <mark>Código DEX de la aplicación.</mark> |
+| <mark>res/ y resources.arsc</mark> | <mark>Recursos y tabla compilada de recursos.</mark> |
+| <mark>assets/</mark> | <mark>Archivos incluidos para acceso por la aplicación.</mark> |
+| <mark>lib/</mark> | <mark>Bibliotecas nativas, si la aplicación las incluye.</mark> |
 
 Android SDK reúne las herramientas de desarrollo. Android Studio es el IDE habitual y Kotlin y Java son lenguajes de desarrollo. Jetpack Compose se utiliza para interfaces declarativas y SQLite para bases de datos embebidas.
 
@@ -2057,10 +2057,10 @@ UIKit/SwiftUI (declarativo): interfaces; Foundation: tipos y servicios básicos;
 
 | Modelo | Propiedad y uso |
 | --- | --- |
-| BYOD | Dispositivo personal admitido por la organización. |
-| CYOD | Elección entre dispositivos aprobados. |
-| COPE | Dispositivo corporativo con uso personal permitido. |
-| COBO | Dispositivo corporativo destinado solo al trabajo. |
+| <mark>BYOD</mark> | <mark>Dispositivo personal admitido por la organización.</mark> |
+| <mark>CYOD</mark> | <mark>Elección entre dispositivos aprobados.</mark> |
+| <mark>COPE</mark> | <mark>Dispositivo corporativo con uso personal permitido.</mark> |
+| <mark>COBO</mark> | <mark>Dispositivo corporativo destinado solo al trabajo.</mark> |
 
 La administración debe distinguir datos personales y corporativos y respetar los controles aplicables. Microsoft Intune y Samsung Knox son ejemplos de plataformas o familias de soluciones de gestión móvil. Symbian, BlackBerry OS y Firefox OS son referencias históricas; Sailfish OS y KaiOS son otras plataformas móviles.
 

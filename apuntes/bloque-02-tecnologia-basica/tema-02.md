@@ -10,11 +10,11 @@
 
 | Tipo | Función | Ejemplos |
 | --- | --- | --- |
-| Entrada | Introducir datos e instrucciones. | Teclado, ratón, micrófono, escáner. |
-| Salida | Presentar información procesada. | Monitor, impresora, altavoz. |
-| Entrada/salida | Recibir y proporcionar información. | Pantalla táctil, dispositivo multifunción. |
-| Almacenamiento | Leer o conservar información. | HDD, SSD, memoria USB, unidad óptica. |
-| Comunicación | Intercambiar datos con otros equipos. | Adaptador de red, módem. |
+| <mark>Entrada</mark> | <mark>Introducir datos e instrucciones.</mark> | <mark>Teclado, ratón, micrófono, escáner.</mark> |
+| <mark>Salida</mark> | <mark>Presentar información procesada.</mark> | <mark>Monitor, impresora, altavoz.</mark> |
+| <mark>Entrada/salida</mark> | <mark>Recibir y proporcionar información.</mark> | <mark>Pantalla táctil, dispositivo multifunción.</mark> |
+| <mark>Almacenamiento</mark> | <mark>Leer o conservar información.</mark> | <mark>HDD, SSD, memoria USB, unidad óptica.</mark> |
+| <mark>Comunicación</mark> | <mark>Intercambiar datos con otros equipos.</mark> | <mark>Adaptador de red, módem.</mark> |
 
 Un dispositivo puede pertenecer a varias categorías.
 
@@ -26,7 +26,7 @@ Un dispositivo puede pertenecer a varias categorías.
 | Ratón | Detecta desplazamientos relativos y acciones sobre botones. |
 | Trackball | Desplaza el puntero mediante una bola manejada por el usuario. |
 | Touchpad | Detecta movimientos y gestos sobre una superficie sensible. |
-| <mark>Tableta digitalizadora</mark> | <mark>Registra posición del lápiz y, según el modelo, presión e inclinación.</mark> |
+| Tableta digitalizadora | Registra posición del lápiz y, según el modelo, presión e inclinación. |
 | Micrófono | Convierte ondas sonoras en señales eléctricas susceptibles de digitalización. |
 | Cámara | Captura imágenes mediante un sensor fotosensible. |
 | Altavoz | Convierte señales eléctricas en sonido. |
@@ -37,7 +37,7 @@ Un dispositivo puede pertenecer a varias categorías.
 
 ### 2.1. Interfaces, conectores y protocolos
 
-<mark>Una impresora de red puede usar Ethernet como interfaz de red, un conector RJ‑45 para enchufar el cable e IPP como protocolo para recibir y gestionar trabajos de impresión. Cada denominación describe un aspecto distinto de la conexión.</mark>
+Una impresora de red puede usar <mark>Ethernet como interfaz de red</mark>, un <mark>conector RJ‑45</mark> para enchufar el cable e <mark>IPP como protocolo</mark> para recibir y gestionar trabajos de impresión. Cada denominación describe un aspecto distinto de la conexión.
 
 #### 2.1.1. Interfaces de conexión
 
@@ -45,12 +45,12 @@ Una <u>interfaz de conexión</u> define cómo se enlazan dos equipos o component
 
 | Uso | Interfaces y ejemplos |
 | --- | --- |
-| Periféricos de propósito general | [USB (apartado 2.2)](#22-usb). |
-| Bases de expansión y equipos audiovisuales | Thunderbolt transporta datos y vídeo a alta velocidad. FireWire (IEEE 1394) se empleó en cámaras, interfaces de audio y discos externos. |
+| <mark>Periféricos de propósito general</mark> | <mark>[USB (apartado 2.2)](#22-usb).</mark> |
+| <mark>Bases de expansión y equipos audiovisuales</mark> | <mark>Thunderbolt transporta datos y vídeo a alta velocidad. FireWire (IEEE 1394) se empleó en cámaras, interfaces de audio y discos externos.</mark> |
 | <mark>Monitores y proyectores</mark> | <mark>HDMI y DisplayPort transportan vídeo y audio digitales. VGA transmite vídeo analógico. DVI admite señal digital, analógica o ambas, según la variante.</mark> |
-| Almacenamiento | SATA conecta HDD y SSD. SAS es habitual en servidores. PCI Express (PCIe) se utiliza, entre otros usos, para conectar SSD NVMe. |
-| Red cableada | Ethernet conecta a la red impresoras y equipos de almacenamiento compartido. 100BASE-TX y 1000BASE-T funcionan sobre par trenzado y ofrecen 100 Mbit/s y 1 Gbit/s respectivamente. |
-| Conexión inalámbrica | Bluetooth conecta periféricos cercanos, como ratones o auriculares. Wi-Fi conecta equipos como impresoras a una red local inalámbrica. |
+| <mark>Almacenamiento</mark> | <mark>SATA conecta HDD y SSD. SAS es habitual en servidores. PCI Express (PCIe) se utiliza, entre otros usos, para conectar SSD NVMe.</mark> |
+| <mark>Red cableada</mark> | <mark>Ethernet conecta a la red impresoras y equipos de almacenamiento compartido. 100BASE-TX y 1000BASE-T funcionan sobre par trenzado y ofrecen 100 Mbit/s y 1 Gbit/s respectivamente.</mark> |
+| <mark>Conexión inalámbrica</mark> | <mark>Bluetooth conecta periféricos cercanos, como ratones o auriculares. Wi-Fi conecta equipos como impresoras a una red local inalámbrica.</mark> |
 | Puertos históricos | RS-232 es una interfaz serie utilizada en terminales y equipos industriales. El puerto paralelo LPT se usaba sobre todo para impresoras y PS/2 para teclados y ratones. |
 
 La generación de una interfaz influye en la velocidad y las funciones disponibles. HDMI 1.4, 2.0 y 2.1, y DisplayPort 1.2, 1.4 y 2.1 identifican versiones de interfaces audiovisuales. Las velocidades se desarrollan en [2.3](#23-thunderbolt-y-firewire) y [8.4](#84-interfaces-de-vídeo).
@@ -63,12 +63,12 @@ La <u>conexión en caliente</u> (hot plug) permite conectar o desconectar un dis
 
 | Familia | Tipos y usos habituales |
 | --- | --- |
-| HDMI | Tipo A de tamaño estándar para monitores y televisores, tipo C (Mini HDMI) y tipo D (Micro HDMI) para dispositivos compactos. |
-| DisplayPort | DisplayPort estándar y Mini DisplayPort. Se usan para conectar monitores y otros equipos de vídeo. |
-| DVI y VGA | DVI-D lleva señal digital, DVI-A analógica y DVI-I incluye ambas. DVI-D y DVI-I pueden tener enlace digital simple o doble. VGA usa habitualmente DE-15 de 15 contactos. |
-| Thunderbolt y FireWire | Thunderbolt 1 y 2 usan el conector Mini DisplayPort, y desde Thunderbolt 3 se usa USB Type-C. FireWire 400 emplea conectores de 4 o 6 contactos y FireWire 800, de 9. |
-| Ethernet sobre par trenzado | Conector modular de ocho posiciones y ocho contactos (8P8C), denominado habitualmente RJ‑45. |
-| Almacenamiento interno | SATA estándar dispone de 7 contactos para datos y 15 para alimentación. M.2 es un formato de módulo y conector que admite SATA o PCIe según el módulo y la ranura. |
+| <mark>HDMI</mark> | <mark>Tipo A de tamaño estándar para monitores y televisores, tipo C (Mini HDMI) y tipo D (Micro HDMI) para dispositivos compactos.</mark> |
+| <mark>DisplayPort</mark> | <mark>DisplayPort estándar y Mini DisplayPort. Se usan para conectar monitores y otros equipos de vídeo.</mark> |
+| <mark>DVI y VGA</mark> | <mark>DVI-D lleva señal digital, DVI-A analógica y DVI-I incluye ambas. DVI-D y DVI-I pueden tener enlace digital simple o doble. VGA usa habitualmente DE-15 de 15 contactos.</mark> |
+| <mark>Thunderbolt y FireWire</mark> | <mark>Thunderbolt 1 y 2 usan el conector Mini DisplayPort, y desde Thunderbolt 3 se usa USB Type-C. FireWire 400 emplea conectores de 4 o 6 contactos y FireWire 800, de 9.</mark> |
+| <mark>Ethernet sobre par trenzado</mark> | <mark>Conector modular de ocho posiciones y ocho contactos (8P8C), denominado habitualmente RJ‑45.</mark> |
+| <mark>Almacenamiento interno</mark> | <mark>SATA estándar dispone de 7 contactos para datos y 15 para alimentación</mark>. <mark>M.2 es un formato de módulo y conector</mark> que <mark>admite SATA o PCIe según el módulo y la ranura</mark>. |
 | Puertos históricos | PS/2 utiliza mini-DIN de 6 contactos. Son habituales el DE-9 para RS-232 en PC, el DB-25 en el puerto paralelo del PC y el Centronics de 36 contactos en la impresora. |
 | Lightning | Conector reversible propietario de Apple para datos y carga, con una forma distinta de USB Type-C. Apple adoptó USB Type-C en el iPhone 15. |
 
@@ -76,13 +76,13 @@ Las formas de los conectores de vídeo se ilustran en [8.4](#84-interfaces-de-v�
 
 #### 2.1.3. Protocolos de comunicación
 
-<mark>Un <u>protocolo</u> define cómo se comunican dos equipos: qué mensajes intercambian, en qué orden y qué significan. No identifica la forma del conector. Por ejemplo, IPP puede funcionar sobre una red Ethernet o Wi-Fi.</mark>
+Un <mark><u>protocolo</u> define cómo se comunican dos equipos</mark>: <mark>qué mensajes intercambian, en qué orden y qué significan</mark>. <mark>No identifica la forma del conector</mark>. Por ejemplo, IPP puede funcionar sobre una red Ethernet o Wi-Fi.
 
 | Función | Protocolos y uso |
 | --- | --- |
-| Impresión en red | **IPP** envía, consulta y cancela trabajos; IPP 1.1 sirve de base a las versiones 2.x. **LPR/LPD** envía trabajos a una cola remota; **RAW/JetDirect** los envía directamente a la impresora, normalmente por TCP 9100. |
+| <mark>Impresión en red</mark> | <mark>**IPP** envía, consulta y cancela trabajos</mark>; IPP 1.1 sirve de base a las versiones 2.x. <mark>**LPR/LPD** envía trabajos a una cola remota</mark>; <mark>**RAW/JetDirect** los envía directamente a la impresora, normalmente por TCP 9100</mark>. |
 | <mark>Supervisión en red</mark> | <mark>**SNMP** consulta el estado y los contadores de dispositivos, como impresoras, y permite recibir avisos.</mark> |
-| Escaneado en red | **eSCL** permite a un cliente solicitar un escaneo y recibir la imagen. |
+| <mark>Escaneado en red</mark> | <mark>**eSCL** permite a un cliente solicitar un escaneo y recibir la imagen.</mark> |
 | <mark>Acceso a SSD</mark> | <mark>**NVMe** define las órdenes que usa un equipo para acceder a la unidad; en un PC se utiliza habitualmente sobre PCIe.</mark> |
 | <mark>Almacenamiento por USB</mark> | <mark>**BOT** y **UAS (UASP)** transportan órdenes de almacenamiento por USB; UAS admite varias órdenes pendientes.</mark> |
 | <mark>Almacenamiento en red</mark> | <mark>**iSCSI** transporta comandos SCSI sobre TCP/IP para acceder a bloques. **SMB** y **NFS** permiten acceder a archivos compartidos.</mark> |
@@ -96,16 +96,16 @@ Las formas de los conectores de vídeo se ilustran en [8.4](#84-interfaces-de-v�
 
 | Tipo | Forma y uso habitual |
 | --- | --- |
-| USB Type-A | Rectangular. Habitual en ordenadores y concentradores. |
-| USB Type-B | Casi cuadrado. Habitual en impresoras y escáneres. |
-| USB Mini-B y Micro-B | Formatos reducidos de generaciones anteriores. Se usaban en dispositivos portátiles. |
-| USB Type-C | Compacto y reversible. Se usa en ordenadores y periféricos. |
+| <mark>USB Type-A</mark> | <mark>Rectangular. Habitual en ordenadores y concentradores.</mark> |
+| <mark>USB Type-B</mark> | <mark>Casi cuadrado. Habitual en impresoras y escáneres.</mark> |
+| <mark>USB Mini-B y Micro-B</mark> | <mark>Formatos reducidos de generaciones anteriores. Se usaban en dispositivos portátiles.</mark> |
+| <mark>USB Type-C</mark> | <mark>Compacto y reversible. Se usa en ordenadores y periféricos.</mark> |
 
 Las vistas frontales permiten reconocer por el contorno de cada puerto qué clavija encaja y cómo orientarla.
 
 ![Siluetas frontales de conectores USB-A, USB-B, USB-C y Micro-USB B para distinguir su forma física.](../../recursos/imagenes/conectores-usb-formas.svg)
 
-<mark>USB Type-C identifica la forma del conector. USB 2.0, USB 3.2 y USB4 identifican especificaciones del enlace. La velocidad de datos, la potencia y la salida de vídeo dependen de la compatibilidad del puerto, el cable y el dispositivo.</mark> Por ejemplo, un cable USB Type-C limitado a USB 2.0 restringe la transferencia a los modos de esa especificación aunque ambos equipos admitan USB4. Para conectar un monitor mediante DisplayPort Alt Mode, el puerto de salida y el cable deben admitir ese modo. La longitud admisible del cable depende de la velocidad y de sus características eléctricas.
+<mark>USB Type-C identifica la forma del conector</mark>. <mark>USB 2.0, USB 3.2 y USB4 identifican especificaciones del enlace</mark>. La velocidad de datos, la potencia y la salida de vídeo <mark>dependen de la compatibilidad del puerto, el cable y el dispositivo</mark>. Por ejemplo, un cable USB Type-C limitado a USB 2.0 restringe la transferencia a los modos de esa especificación aunque ambos equipos admitan USB4. Para conectar un monitor mediante DisplayPort Alt Mode, el puerto de salida y el cable deben admitir ese modo. La longitud admisible del cable depende de la velocidad y de sus características eléctricas.
 
 #### 2.2.2. Topología, enumeración y clases
 
@@ -158,10 +158,10 @@ Enumeración USB: el host detecta, lee descriptores, asigna dirección y selecci
 
 | Clase USB | Función habitual |
 | --- | --- |
-| HID | Teclados, ratones y otros dispositivos de interacción. |
-| Mass Storage | Unidades de almacenamiento con acceso a bloques. |
-| Printer | Dispositivos de impresión. |
-| Audio / Video | Dispositivos de sonido y captura de vídeo, respectivamente. |
+| <mark>HID</mark> | <mark>Teclados, ratones y otros dispositivos de interacción.</mark> |
+| <mark>Mass Storage</mark> | <mark>Unidades de almacenamiento con acceso a bloques.</mark> |
+| <mark>Printer</mark> | <mark>Dispositivos de impresión.</mark> |
+| <mark>Audio / Video</mark> | <mark>Dispositivos de sonido y captura de vídeo, respectivamente.</mark> |
 
 Un dispositivo compuesto puede presentar varias interfaces de clases distintas.
 
@@ -215,7 +215,7 @@ USB OTG (On-The-Go): permite a equipos como teléfonos actuar como host. USB-C p
 | <mark>Thunderbolt 2</mark> | <mark>Mini DisplayPort</mark> | <mark>20 Gbit/s.</mark> |
 | <mark>Thunderbolt 3</mark> | <mark>USB Type-C</mark> | <mark>40 Gbit/s.</mark> |
 | <mark>Thunderbolt 4</mark> | <mark>USB Type-C</mark> | <mark>40 Gbit/s.</mark> |
-| Thunderbolt 5 | USB Type-C | 80 Gbit/s por sentido; hasta 120 Gbit/s en un sentido con Bandwidth Boost. |
+| <mark>Thunderbolt 5</mark> | <mark>USB Type-C</mark> | <mark>80 Gbit/s por sentido; hasta 120 Gbit/s en un sentido con Bandwidth Boost.</mark> |
 
 Thunderbolt 4 exige prestaciones mínimas superiores a Thunderbolt 3; Thunderbolt 5 se basa en USB4 Version 2.0. Requiere puerto y cable compatibles. HDMI y Ethernet pueden ofrecerse mediante adaptadores, no como protocolos nativos Thunderbolt.
 
@@ -235,7 +235,7 @@ FireWire (IEEE 1394): interfaz histórica con comunicación entre dispositivos y
 | <mark>4.0</mark> | <mark>Introdujo Bluetooth LE, con un modo de radio de 1 Mbit/s y funcionamiento optimizado para bajo consumo.</mark> |
 | 4.1 | Amplió las posibilidades de conexión y los roles que pueden desempeñar los dispositivos LE. |
 | 4.2 | Amplió la longitud de los paquetes de datos LE e introdujo mejoras de privacidad y emparejamiento seguro. |
-| 5.0 | Añadió a LE el modo de 2 Mbit/s, el modo codificado de mayor alcance y menor velocidad, y los anuncios extendidos para el descubrimiento y la difusión. |
+| <mark>5.0</mark> | <mark>Añadió a LE el modo de 2 Mbit/s, el modo codificado de mayor alcance y menor velocidad, y los anuncios extendidos para el descubrimiento y la difusión.</mark> |
 | 5.1 | Añadió la detección de dirección mediante el ángulo de llegada (AoA) o de salida (AoD) de la señal. |
 | <mark>5.2</mark> | <mark>Introdujo canales isócronos en LE, que permiten transportar audio sincronizado y sirven de base para LE Audio.</mark> |
 | 5.3 | Mejoró la clasificación de canales y la adaptación de la conexión LE a distintos niveles de actividad. |
@@ -244,7 +244,7 @@ FireWire (IEEE 1394): interfaz histórica con comunicación entre dispositivos y
 | 6.1 | Introdujo intervalos aleatorios de renovación de las direcciones privadas resolubles (RPA) para mejorar la privacidad. |
 | 6.2 | Redujo el intervalo mínimo de conexión LE, lo que permite responder antes en ratones, teclados y otros periféricos compatibles. |
 | 6.3 | Mejoró la precisión de las mediciones de distancia mediante Channel Sounding. |
-| 7.0 | Introdujo HDT (High Data Throughput) en LE, con una tasa de hasta 7,5 Mbit/s en la capa física de dispositivos compatibles. |
+| <mark>7.0</mark> | <mark>Introdujo HDT (High Data Throughput) en LE, con una tasa de hasta 7,5 Mbit/s en la capa física de dispositivos compatibles.</mark> |
 
 El emparejamiento establece una relación entre los dispositivos. Para utilizar una función, ambos deben admitir el modo y el perfil correspondientes. Por ejemplo, los teclados y ratones compatibles se comunican mediante el perfil HID en Bluetooth Classic o el perfil HID over GATT (HOGP) en Bluetooth LE.
 
@@ -254,12 +254,12 @@ El emparejamiento establece una relación entre los dispositivos. Para utilizar 
 
 | Generación | Estándar IEEE | Bandas | Característica principal |
 | --- | --- | --- | --- |
-| Histórica | 802.11a | 5 GHz | Hasta 54 Mbit/s de tasa física. |
-| Histórica | 802.11b | 2,4 GHz | Hasta 11 Mbit/s de tasa física. |
-| Histórica | 802.11g | 2,4 GHz | Elevó la tasa física en 2,4 GHz hasta 54 Mbit/s. |
+| <mark>Histórica</mark> | <mark>802.11a</mark> | <mark>5 GHz</mark> | <mark>Hasta 54 Mbit/s de tasa física.</mark> |
+| <mark>Histórica</mark> | <mark>802.11b</mark> | <mark>2,4 GHz</mark> | <mark>Hasta 11 Mbit/s de tasa física.</mark> |
+| <mark>Histórica</mark> | <mark>802.11g</mark> | <mark>2,4 GHz</mark> | <mark>Elevó la tasa física en 2,4 GHz hasta 54 Mbit/s.</mark> |
 | <mark>Wi-Fi 4</mark> | <mark>802.11n</mark> | <mark>2,4 y 5 GHz</mark> | <mark>Usa varias antenas mediante MIMO (Multiple Input Multiple Output) y admite canales de hasta 40 MHz.</mark> |
 | <mark>Wi-Fi 5</mark> | <mark>802.11ac</mark> | <mark>5 GHz</mark> | <mark>Admite canales de hasta 160 MHz y MIMO multiusuario (MU-MIMO) en sentido descendente con equipos compatibles.</mark> |
-| Wi-Fi 6 | 802.11ax | 2,4 y 5 GHz | Utiliza OFDMA (acceso múltiple por división ortogonal de frecuencias) para repartir el canal entre varios equipos. |
+| <mark>Wi-Fi 6</mark> | <mark>802.11ax</mark> | <mark>2,4 y 5 GHz</mark> | <mark>Utiliza OFDMA (acceso múltiple por división ortogonal de frecuencias) para repartir el canal entre varios equipos.</mark> |
 | <mark>Wi-Fi 6E</mark> | <mark>802.11ax</mark> | <mark>Añade 6 GHz</mark> | <mark>Extiende Wi-Fi 6 a la banda de 6 GHz, con más espectro disponible donde la regulación lo permite.</mark> |
 | <mark>Wi-Fi 7</mark> | <mark>802.11be</mark> | <mark>2,4, 5 y 6 GHz</mark> | <mark>Admite MLO (Multi-Link Operation) para usar varios enlaces y canales de hasta 320 MHz en 6 GHz donde se autoricen.</mark> |
 
@@ -271,8 +271,8 @@ La conexión utiliza una banda y unas funciones compatibles con ambos extremos. 
 
 | Tecnología | Características |
 | --- | --- |
-| NFC (Near Field Communication) | Comunicación a muy corta distancia, identificación y establecimiento de intercambios. |
-| Infrarrojos | Comunicación óptica de corto alcance, generalmente condicionada por la alineación. |
+| <mark>NFC (Near Field Communication)</mark> | <mark>Comunicación a muy corta distancia, identificación y establecimiento de intercambios.</mark> |
+| <mark>Infrarrojos</mark> | <mark>Comunicación óptica de corto alcance, generalmente condicionada por la alineación.</mark> |
 
 ## 3. Administración de periféricos
 
@@ -302,16 +302,16 @@ Retirada segura: completar escrituras pendientes de caché y desmontar el volume
 | Sistema | Herramienta | Función |
 | --- | --- | --- |
 | <mark>Windows</mark> | <mark>Administrador de dispositivos (`devmgmt.msc`)</mark> | <mark>Muestra los dispositivos detectados, su estado y el controlador asociado. Permite administrar dispositivos y controladores.</mark> |
-| Windows | Información del sistema (`msinfo32`) | Reúne datos del hardware, los componentes del sistema y el entorno de software. |
+| <mark>Windows</mark> | <mark>Información del sistema (`msinfo32`)</mark> | <mark>Reúne datos del hardware, los componentes del sistema y el entorno de software.</mark> |
 | <mark>Windows</mark> | <mark>`pnputil /enum-devices`</mark> | <mark>Enumera los dispositivos Plug and Play. La opción `/connected` filtra los conectados.</mark> |
-| Windows | Visor de eventos (`eventvwr.msc`) | Consulta los registros de Windows, incluido el registro Sistema para investigar avisos y errores. |
+| <mark>Windows</mark> | <mark>Visor de eventos (`eventvwr.msc`)</mark> | <mark>Consulta los registros de Windows, incluido el registro Sistema para investigar avisos y errores.</mark> |
 | macOS | Información del Sistema y `system_profiler` | Generan un informe de hardware y software, desde la aplicación gráfica o desde Terminal. El informe incluye hardware instalado y conectado. |
 | macOS | Consola | Permite consultar y filtrar los mensajes de registro, incluidos errores y eventos del sistema. |
 | macOS | Utilidad de Discos | Muestra las unidades y sus volúmenes. Primera Ayuda permite comprobar la estructura del almacenamiento y reparar ciertos errores. |
 | macOS | Diagnóstico Apple | Ejecuta pruebas para identificar problemas en componentes internos del Mac. |
 | <mark>Linux</mark> | <mark>`lsusb`</mark> | <mark>Enumera dispositivos USB detectados.</mark> |
 | <mark>Linux</mark> | <mark>`lspci`</mark> | <mark>Enumera dispositivos PCI y PCIe.</mark> |
-| Linux | `lsmod` | Lista los módulos del núcleo cargados en ese momento. |
+| <mark>Linux</mark> | <mark>`lsmod`</mark> | <mark>Lista los módulos del núcleo cargados en ese momento.</mark> |
 | <mark>Linux</mark> | <mark>`dmesg`</mark> | <mark>Muestra mensajes del núcleo, según los permisos del usuario.</mark> |
 
 En Linux, los controladores pueden integrarse en el núcleo o cargarse como módulos. `lsmod` permite comprobar los controladores cargados como módulos.
@@ -322,9 +322,9 @@ En Linux, los controladores pueden integrarse en el núcleo o cargarse como mód
 
 | Registro | Función |
 | --- | --- |
-| Datos | Transfiere información entre el dispositivo y el sistema. |
-| Estado | Indica disponibilidad, errores y otras condiciones. |
-| Control | Recibe órdenes de configuración y operación. |
+| <mark>Datos</mark> | <mark>Transfiere información entre el dispositivo y el sistema.</mark> |
+| <mark>Estado</mark> | <mark>Indica disponibilidad, errores y otras condiciones.</mark> |
+| <mark>Control</mark> | <mark>Recibe órdenes de configuración y operación.</mark> |
 
 MMIO (Memory-Mapped I/O) asigna los registros del dispositivo a direcciones de memoria. La E/S por puertos utiliza un espacio de direcciones separado, con instrucciones IN y OUT en x86.
 
@@ -427,9 +427,9 @@ La CPU configura DMA y coordina protección y coherencia. Una interrupción pued
 
 | Técnica | Finalidad |
 | --- | --- |
-| Caching | Conserva copias de información para acelerar accesos posteriores. |
-| Buffering | Utiliza memoria intermedia para compensar diferencias de velocidad o tamaño entre productores y consumidores. |
-| Spooling | Almacena trabajos pendientes para organizarlos y atenderlos mediante un recurso compartido. |
+| <mark>Caching</mark> | <mark>Conserva copias de información para acelerar accesos posteriores.</mark> |
+| <mark>Buffering</mark> | <mark>Utiliza memoria intermedia para compensar diferencias de velocidad o tamaño entre productores y consumidores.</mark> |
+| <mark>Spooling</mark> | <mark>Almacena trabajos pendientes para organizarlos y atenderlos mediante un recurso compartido.</mark> |
 
 <mark>Spooling: cola de trabajos, posiblemente persistente. Un buffer no es necesariamente caché ni cola.</mark>
 
@@ -471,13 +471,13 @@ Fusor: fija tóner al papel mediante calor y presión. Limpieza del fotoconducto
 
 | Magnitud | Significado |
 | --- | --- |
-| DPI (dots per inch) | Puntos de impresión por pulgada; resolución del dispositivo. |
+| <mark>DPI (dots per inch)</mark> | <mark>Puntos de impresión por pulgada; resolución del dispositivo.</mark> |
 | <mark>PPM (pages per minute)</mark> | <mark>Páginas impresas por minuto, según condiciones de medida.</mark> |
-| CPS (characters per second) | Caracteres por segundo, habitual en impresoras matriciales. |
-| CPM (characters per minute) | Caracteres por minuto, utilizado en algunos equipos de caracteres. |
-| LPM (lines per minute) | Líneas por minuto, utilizado en impresoras de línea. |
+| <mark>CPS (characters per second)</mark> | <mark>Caracteres por segundo, habitual en impresoras matriciales.</mark> |
+| <mark>CPM (characters per minute)</mark> | <mark>Caracteres por minuto, utilizado en algunos equipos de caracteres.</mark> |
+| <mark>LPM (lines per minute)</mark> | <mark>Líneas por minuto, utilizado en impresoras de línea.</mark> |
 | Tiempo de primera página | Tiempo transcurrido hasta obtener la primera hoja. |
-| Dúplex | Impresión por ambas caras, automática o manual. |
+| <mark>Dúplex</mark> | <mark>Impresión por ambas caras, automática o manual.</mark> |
 | Ciclo de trabajo | Volumen de impresión de referencia especificado por el fabricante. |
 
 <mark>Coste/página: consumibles, rendimiento, cobertura, mantenimiento y soporte. PPM no determina todo el tiempo de impresión.</mark>
@@ -506,12 +506,12 @@ Cola: trabajos y estados; cancelar no detiene siempre páginas ya almacenadas. S
 
 | Protocolo o mecanismo | Función |
 | --- | --- |
-| USB | Conexión local con el equipo que administra el trabajo. |
+| <mark>USB</mark> | <mark>Conexión local con el equipo que administra el trabajo.</mark> |
 | <mark>IPP (Internet Printing Protocol)</mark> | <mark>Protocolo de impresión sobre HTTP; permite enviar y consultar trabajos y capacidades. Puerto habitual 631.</mark> |
-| IPPS | Uso de IPP mediante transporte protegido con TLS. |
-| LPR/LPD | Modelo tradicional de envío y recepción de trabajos; puerto habitual TCP 515. |
-| RAW/JetDirect | Envío directo de datos al dispositivo, habitualmente TCP 9100. |
-| SMB | Compartición de impresoras y acceso a servicios de impresión en redes compatibles. |
+| <mark>IPPS</mark> | <mark>Uso de IPP mediante transporte protegido con TLS.</mark> |
+| <mark>LPR/LPD</mark> | <mark>Modelo tradicional de envío y recepción de trabajos; puerto habitual TCP 515.</mark> |
+| <mark>RAW/JetDirect</mark> | <mark>Envío directo de datos al dispositivo, habitualmente TCP 9100.</mark> |
+| <mark>SMB</mark> | <mark>Compartición de impresoras y acceso a servicios de impresión en redes compatibles.</mark> |
 
 <mark>IPP Everywhere: impresión interoperable sin drivers específicos. Descubrimiento: DNS-SD (DNS Service Discovery), mDNS (multicast DNS). SNMP (Simple Network Management Protocol): estados, contadores y alertas, no transporte de documentos.</mark>
 
@@ -527,12 +527,12 @@ Captura: iluminación y óptica → sensor CCD/CIS → conversión analógico-di
 
 | Tipo | Características |
 | --- | --- |
-| Plano | Original situado sobre una superficie de cristal. |
-| De alimentación de hojas | Transporta automáticamente documentos a través del mecanismo de captura. |
-| De mano o portátil | Captura mediante desplazamiento del dispositivo o del documento. |
+| <mark>Plano</mark> | <mark>Original situado sobre una superficie de cristal.</mark> |
+| <mark>De alimentación de hojas</mark> | <mark>Transporta automáticamente documentos a través del mecanismo de captura.</mark> |
+| <mark>De mano o portátil</mark> | <mark>Captura mediante desplazamiento del dispositivo o del documento.</mark> |
 | De tambor | Tecnología especializada de alta calidad basada en un tambor giratorio. |
 | De película | Diseñado para negativos y transparencias. |
-| Multifunción | Integra escaneado, impresión y, según modelo, otras funciones. |
+| <mark>Multifunción</mark> | <mark>Integra escaneado, impresión y, según modelo, otras funciones.</mark> |
 
 <mark>ADF (Automatic Document Feeder): alimentador automático para lotes. Dúplex: ambas caras por inversión o sensores separados.</mark>
 
@@ -544,25 +544,25 @@ Captura: iluminación y óptica → sensor CCD/CIS → conversión analógico-di
 
 | Sensor | Características |
 | --- | --- |
-| CCD (Charge-Coupled Device) | Convierte la luz en carga eléctrica y utiliza una cadena de lectura; en escáneres suele asociarse a un sistema óptico. |
-| CIS (Contact Image Sensor) | Sensor próximo al original, con óptica e iluminación compactas. |
-| CMOS | Sensor semiconductor de captura utilizado ampliamente en cámaras y otros dispositivos de imagen. |
+| <mark>CCD (Charge-Coupled Device)</mark> | <mark>Convierte la luz en carga eléctrica y utiliza una cadena de lectura; en escáneres suele asociarse a un sistema óptico.</mark> |
+| <mark>CIS (Contact Image Sensor)</mark> | <mark>Sensor próximo al original, con óptica e iluminación compactas.</mark> |
+| <mark>CMOS</mark> | <mark>Sensor semiconductor de captura utilizado ampliamente en cámaras y otros dispositivos de imagen.</mark> |
 
 | Parámetro | Significado |
 | --- | --- |
-| Resolución óptica | Muestras físicas capturadas por pulgada; determina el detalle real de captura. |
-| Resolución interpolada | Aumento mediante cálculo de muestras; no recupera detalle óptico no capturado. |
-| Profundidad de bits | Número de bits utilizados para representar cada muestra o canal. |
-| Velocidad de captura | Páginas o imágenes por minuto, según modo y condiciones. |
-| Rango dinámico | Diferencias de luminosidad que el dispositivo puede registrar. |
+| <mark>Resolución óptica</mark> | <mark>Muestras físicas capturadas por pulgada; determina el detalle real de captura.</mark> |
+| <mark>Resolución interpolada</mark> | <mark>Aumento mediante cálculo de muestras; no recupera detalle óptico no capturado.</mark> |
+| <mark>Profundidad de bits</mark> | <mark>Número de bits utilizados para representar cada muestra o canal.</mark> |
+| <mark>Velocidad de captura</mark> | <mark>Páginas o imágenes por minuto, según modo y condiciones.</mark> |
+| <mark>Rango dinámico</mark> | <mark>Diferencias de luminosidad que el dispositivo puede registrar.</mark> |
 
 <mark>DPI: resolución de captura; PPI: densidad de píxeles. Resolución según tamaño, detalle y finalidad.</mark>
 
 | Modo de captura | Profundidad habitual | Valores representables |
 | --- | --- | --- |
-| Bitonal | 1 bit por píxel | Dos niveles (blanco y negro). |
-| Escala de grises | 8 bits por píxel | 256 niveles de gris. |
-| RGB (color) | 24 bits por píxel | 16 777 216 combinaciones. |
+| <mark>Bitonal</mark> | <mark>1 bit por píxel</mark> | <mark>Dos niveles (blanco y negro).</mark> |
+| <mark>Escala de grises</mark> | <mark>8 bits por píxel</mark> | <mark>256 niveles de gris.</mark> |
+| <mark>RGB (color)</mark> | <mark>24 bits por píxel</mark> | <mark>16 777 216 combinaciones.</mark> |
 
 <mark>Tamaño ideal (B) = ancho × alto (píxeles) × bits/píxel / 8. Ejemplo: 8 × 10 pulgadas a 300 ppp → 2 400 × 3 000 píxeles; RGB 24 bits: 21 600 000 B (21,6 MB); grises 8 bits: 7 200 000 B (7,2 MB), sin metadatos ni relleno. Duplicar ppp en ambos ejes cuadruplica píxeles y tamaño a igual profundidad.</mark>
 
@@ -582,9 +582,9 @@ Digitalizar un documento no basta para que la imagen obtenida tenga la condició
 | --- | --- |
 | <mark>TWAIN</mark> | <mark>Estándar de comunicación entre aplicaciones y dispositivos de adquisición de imágenes.</mark> |
 | <mark>WIA (Windows Image Acquisition)</mark> | <mark>Arquitectura de adquisición de imágenes de Windows.</mark> |
-| ISIS (Image and Scanner Interface Specification) | Interfaz para adquisición de imágenes, utilizada en digitalización documental. |
-| SANE (Scanner Access Now Easy) | Interfaz de acceso a dispositivos de digitalización en sistemas Unix y compatibles. |
-| Escaneado en red | Adquisición a través de servicios y protocolos compatibles, como eSCL. |
+| <mark>ISIS (Image and Scanner Interface Specification)</mark> | <mark>Interfaz para adquisición de imágenes, utilizada en digitalización documental.</mark> |
+| <mark>SANE (Scanner Access Now Easy)</mark> | <mark>Interfaz de acceso a dispositivos de digitalización en sistemas Unix y compatibles.</mark> |
+| <mark>Escaneado en red</mark> | <mark>Adquisición a través de servicios y protocolos compatibles, como eSCL.</mark> |
 
 <mark>Administración: detección, drivers, perfiles, resolución, formato, destino y calidad. En multifunción, compatibilidad de impresión ≠ escaneado.</mark>
 
@@ -609,21 +609,21 @@ Digitalizar un documento no basta para que la imagen obtenida tenga la condició
 
 | Soporte | Tecnología | Acceso |
 | --- | --- | --- |
-| HDD | Magnética, platos giratorios. | Directo por bloques. |
-| SSD | Electrónica, normalmente flash NAND. | Directo por bloques. |
-| Unidad USB y tarjeta SD | Memoria flash. | Directo por bloques. |
-| Disco óptico | Lectura y escritura mediante láser. | Directo, según formato. |
-| Cinta magnética | Grabación sobre cinta. | Principalmente secuencial. |
+| <mark>HDD</mark> | <mark>Magnética, platos giratorios.</mark> | <mark>Directo por bloques.</mark> |
+| <mark>SSD</mark> | <mark>Electrónica, normalmente flash NAND.</mark> | <mark>Directo por bloques.</mark> |
+| <mark>Unidad USB y tarjeta SD</mark> | <mark>Memoria flash.</mark> | <mark>Directo por bloques.</mark> |
+| <mark>Disco óptico</mark> | <mark>Lectura y escritura mediante láser.</mark> | <mark>Directo, según formato.</mark> |
+| <mark>Cinta magnética</mark> | <mark>Grabación sobre cinta.</mark> | <mark>Principalmente secuencial.</mark> |
 
 Acceso directo: localizar bloques sin recorrer los anteriores; no implica latencia uniforme.
 
 | Magnitud | Significado |
 | --- | --- |
-| Capacidad | Cantidad de información almacenable. |
-| Latencia | Tiempo de respuesta de una operación. |
-| Rendimiento secuencial | Datos transferidos por segundo en posiciones consecutivas. |
-| IOPS | Operaciones de entrada/salida por segundo. |
-| Resistencia de escritura | Cantidad de escrituras soportada según las condiciones especificadas. |
+| <mark>Capacidad</mark> | <mark>Cantidad de información almacenable.</mark> |
+| <mark>Latencia</mark> | <mark>Tiempo de respuesta de una operación.</mark> |
+| <mark>Rendimiento secuencial</mark> | <mark>Datos transferidos por segundo en posiciones consecutivas.</mark> |
+| <mark>IOPS</mark> | <mark>Operaciones de entrada/salida por segundo.</mark> |
+| <mark>Resistencia de escritura</mark> | <mark>Cantidad de escrituras soportada según las condiciones especificadas.</mark> |
 
 Rendimiento según operación, bloque, profundidad de cola y tecnología.
 
@@ -648,8 +648,8 @@ Clúster: unidad de asignación del sistema de archivos (uno o varios sectores).
 
 | Técnica | Características |
 | --- | --- |
-| CMR | Grabación magnética convencional con pistas no solapadas. |
-| SMR | Pistas parcialmente solapadas para aumentar densidad; determinadas reescrituras pueden exigir reorganización. |
+| <mark>CMR</mark> | <mark>Grabación magnética convencional con pistas no solapadas.</mark> |
+| <mark>SMR</mark> | <mark>Pistas parcialmente solapadas para aumentar densidad; determinadas reescrituras pueden exigir reorganización.</mark> |
 
 S.M.A.R.T. (Self-Monitoring, Analysis and Reporting Technology): diagnóstico de la unidad; atributos y umbrales específicos, sin predecir todos los fallos.
 
@@ -659,10 +659,10 @@ S.M.A.R.T. (Self-Monitoring, Analysis and Reporting Technology): diagnóstico de
 
 | Tipo de celda | Bits por celda | Característica general |
 | --- | --- | --- |
-| SLC | 1 | Mayor margen de niveles de tensión. |
-| MLC | 2, en el uso comercial habitual. | Mayor densidad que SLC. |
-| TLC | 3 | Aumenta la capacidad por celda. |
-| QLC | 4 | Mayor densidad por celda. |
+| <mark>SLC</mark> | <mark>1</mark> | <mark>Mayor margen de niveles de tensión.</mark> |
+| <mark>MLC</mark> | <mark>2, en el uso comercial habitual.</mark> | <mark>Mayor densidad que SLC.</mark> |
+| <mark>TLC</mark> | <mark>3</mark> | <mark>Aumenta la capacidad por celda.</mark> |
+| <mark>QLC</mark> | <mark>4</mark> | <mark>Mayor densidad por celda.</mark> |
 
 n bits/celda requieren 2ⁿ estados; resistencia, velocidad y fiabilidad dependen también del diseño, controlador y uso.
 
@@ -676,10 +676,10 @@ TBW (Terabytes Written): volumen de escritura. DWPD (Drive Writes Per Day): escr
 
 | Característica | HDD | SSD |
 | --- | --- | --- |
-| Latencia de acceso | Condicionada por la mecánica. | Generalmente menor. |
-| Rendimiento aleatorio | Limitado por búsqueda y giro. | Generalmente superior. |
-| Resistencia a golpes en funcionamiento | Sensible a impactos mecánicos. | Sin cabezales ni platos móviles. |
-| Desgaste | Componentes mecánicos y electrónicos. | Ciclos de escritura y borrado, entre otros factores. |
+| <mark>Latencia de acceso</mark> | <mark>Condicionada por la mecánica.</mark> | <mark>Generalmente menor.</mark> |
+| <mark>Rendimiento aleatorio</mark> | <mark>Limitado por búsqueda y giro.</mark> | <mark>Generalmente superior.</mark> |
+| <mark>Resistencia a golpes en funcionamiento</mark> | <mark>Sensible a impactos mecánicos.</mark> | <mark>Sin cabezales ni platos móviles.</mark> |
+| <mark>Desgaste</mark> | <mark>Componentes mecánicos y electrónicos.</mark> | <mark>Ciclos de escritura y borrado, entre otros factores.</mark> |
 
 ![SSD con controlador y chips NAND; ampliación de un bloque de borrado dividido en páginas de escritura.](../../recursos/imagenes/ssd-nand-paginas.svg)
 
@@ -689,20 +689,20 @@ TBW (Terabytes Written): volumen de escritura. DWPD (Drive Writes Per Day): escr
 
 | Formato | Capacidad nominal habitual | Características |
 | --- | --- | --- |
-| CD | 650 o 700 MB. | Disco óptico de primera generación de uso general. |
-| DVD | 4,7 GB en una capa; 8,5 GB en doble capa, una cara. | Mayor densidad que CD. |
-| Blu-ray | 25 GB en una capa; 50 GB en doble capa. | Láser de menor longitud de onda. |
-| BDXL | 100 o 128 GB según número de capas y tipo. | Variante de mayor capacidad. |
+| <mark>CD</mark> | <mark>650 o 700 MB.</mark> | <mark>Disco óptico de primera generación de uso general.</mark> |
+| <mark>DVD</mark> | <mark>4,7 GB en una capa; 8,5 GB en doble capa, una cara.</mark> | <mark>Mayor densidad que CD.</mark> |
+| <mark>Blu-ray</mark> | <mark>25 GB en una capa; 50 GB en doble capa.</mark> | <mark>Láser de menor longitud de onda.</mark> |
+| <mark>BDXL</mark> | <mark>100 o 128 GB según número de capas y tipo.</mark> | <mark>Variante de mayor capacidad.</mark> |
 
 ROM: solo lectura; R: una grabación; RW/RE: regrabables. DVD-R y DVD+R son estándares distintos; compatibilidad según soporte y lector.
 
 | Formato lógico | Aplicación |
 | --- | --- |
-| ISO 9660 (ECMA-119) | Organización de volúmenes y archivos de CD-ROM. |
+| <mark>ISO 9660 (ECMA-119)</mark> | <mark>Organización de volúmenes y archivos de CD-ROM.</mark> |
 | Joliet | Extensión que permite nombres de archivo largos y caracteres Unicode. |
 | Rock Ridge | Extensiones para atributos y nombres propios de sistemas Unix. |
 | <mark>UDF (Universal Disk Format)</mark> | <mark>Formato de sistema de archivos utilizado en diversos soportes ópticos.</mark> |
-| El Torito | Especificación de arranque desde CD-ROM compatible. |
+| <mark>El Torito</mark> | <mark>Especificación de arranque desde CD-ROM compatible.</mark> |
 
 HVD (Holographic Versatile Disc): almacenamiento holográfico experimental, distinto de Blu-ray.
 
@@ -712,10 +712,10 @@ LTO (Linear Tape-Open): cintas de acceso secuencial para archivo y copias. Capac
 
 | Generación LTO | Capacidad nativa | Capacidad nominal comprimida |
 | --- | ---: | ---: |
-| <mark>LTO-3</mark> | <mark>400 GB</mark> | <mark>800 GB</mark> |
-| <mark>LTO-4</mark> | <mark>800 GB</mark> | <mark>1,6 TB</mark> |
-| <mark>LTO-5</mark> | <mark>1,5 TB</mark> | <mark>3 TB</mark> |
-| <mark>LTO-6</mark> | <mark>2,5 TB</mark> | <mark>6,25 TB</mark> |
+| LTO-3 | 400 GB | 800 GB |
+| LTO-4 | 800 GB | 1,6 TB |
+| LTO-5 | 1,5 TB | 3 TB |
+| LTO-6 | 2,5 TB | 6,25 TB |
 
 Compresión nominal: LTO-3–5, 2:1; LTO-6, 2,5:1. Valores históricos, no garantizados ni reglas de compatibilidad.
 
@@ -727,10 +727,10 @@ USB y tarjetas: flash y controlador. Capacidad SD independiente del tamaño fís
 
 | Tipo | Intervalo de capacidad |
 | --- | --- |
-| SD (SDSC) | Hasta 2 GB. |
-| SDHC | Más de 2 GB hasta 32 GB. |
+| <mark>SD (SDSC)</mark> | <mark>Hasta 2 GB.</mark> |
+| <mark>SDHC</mark> | <mark>Más de 2 GB hasta 32 GB.</mark> |
 | <mark>SDXC</mark> | <mark>Más de 32 GB hasta 2 TB.</mark> |
-| SDUC | Más de 2 TB hasta 128 TB. |
+| <mark>SDUC</mark> | <mark>Más de 2 TB hasta 128 TB.</mark> |
 
 Escritura secuencial mínima (MB/s): C2/4/6/10 = 2/4/6/10; U1/U3 = 10/30; V6/10/30/60/90 = 6/10/30/60/90. A1/A2: rendimiento de aplicaciones, incluidas operaciones aleatorias.
 
@@ -745,12 +745,12 @@ Valores según estándar; A2 requiere soporte del host. Compatibilidad: capacida
 
 | Interfaz | Características |
 | --- | --- |
-| PATA/IDE | Interfaz paralela ATA histórica. |
-| SCSI | Familia de comandos e interfaces, con implementaciones paralelas históricas. |
-| SATA | Interfaz serie ATA para unidades HDD y SSD. |
-| SAS (Serial Attached SCSI) | Interconexión serie basada en comandos SCSI; frecuente en servidores. |
-| PCIe | Enlace utilizado habitualmente por los SSD NVMe en PC. |
-| USB | Conexión de unidades externas y lectores. |
+| <mark>PATA/IDE</mark> | <mark>Interfaz paralela ATA histórica.</mark> |
+| <mark>SCSI</mark> | <mark>Familia de comandos e interfaces, con implementaciones paralelas históricas.</mark> |
+| <mark>SATA</mark> | <mark>Interfaz serie ATA para unidades HDD y SSD.</mark> |
+| <mark>SAS (Serial Attached SCSI)</mark> | <mark>Interconexión serie basada en comandos SCSI; frecuente en servidores.</mark> |
+| <mark>PCIe</mark> | <mark>Enlace utilizado habitualmente por los SSD NVMe en PC.</mark> |
+| <mark>USB</mark> | <mark>Conexión de unidades externas y lectores.</mark> |
 
 <mark>SATA de 1,5, 3 y 6 Gbit/s permite tasas nominales de datos de 150, 300 y 600 MB/s respectivamente, tras la codificación 8b/10b y antes de otras sobrecargas. AHCI (Advanced Host Controller Interface) define una interfaz de programación del controlador SATA.</mark>
 
@@ -785,10 +785,10 @@ Formateo: crea estructuras de archivos, no garantiza borrado seguro. Montaje: ha
 
 | Herramienta | Función |
 | --- | --- |
-| `diskmgmt.msc` (Windows) | Administración gráfica de discos, particiones y volúmenes. |
-| `diskpart` (Windows) | Administración de almacenamiento mediante comandos. |
-| `df` (Linux) | Espacio utilizado y disponible en sistemas de archivos montados. |
-| `mount` y `umount` (Linux) | Montaje y desmontaje de sistemas de archivos. |
+| <mark>`diskmgmt.msc` (Windows)</mark> | <mark>Administración gráfica de discos, particiones y volúmenes.</mark> |
+| <mark>`diskpart` (Windows)</mark> | <mark>Administración de almacenamiento mediante comandos.</mark> |
+| <mark>`df` (Linux)</mark> | <mark>Espacio utilizado y disponible en sistemas de archivos montados.</mark> |
+| <mark>`mount` y `umount` (Linux)</mark> | <mark>Montaje y desmontaje de sistemas de archivos.</mark> |
 
 En Linux, la [consulta y administración de discos](../bloque-04-sistemas-y-comunicaciones/tema-01.md#34-discos-y-sistemas-de-archivos) permite identificar el dispositivo y comprobar su sistema de archivos. Inicialización, eliminación de particiones y formateo pueden destruir datos; requieren identificar dispositivo, permisos y copias.
 
@@ -796,9 +796,9 @@ En Linux, la [consulta y administración de discos](../bloque-04-sistemas-y-comu
 
 | Arquitectura | Características |
 | --- | --- |
-| DAS (Direct Attached Storage) | Almacenamiento conectado directamente a un equipo. |
-| NAS (Network Attached Storage) | Servicio de almacenamiento accesible mediante archivos a través de la red. |
-| SAN (Storage Area Network) | Infraestructura de almacenamiento que habitualmente proporciona acceso por bloques a los servidores. |
+| <mark>DAS (Direct Attached Storage)</mark> | <mark>Almacenamiento conectado directamente a un equipo.</mark> |
+| <mark>NAS (Network Attached Storage)</mark> | <mark>Servicio de almacenamiento accesible mediante archivos a través de la red.</mark> |
+| <mark>SAN (Storage Area Network)</mark> | <mark>Infraestructura de almacenamiento que habitualmente proporciona acceso por bloques a los servidores.</mark> |
 
 **Acceso directo, por archivos y por bloques**
 
@@ -860,8 +860,8 @@ En las fórmulas, **n** es el número de discos activos y **C** es la capacidad 
 
 ### 7.1. RAID 0 y RAID 1
 
-- <mark>**RAID 0 (reparto por bandas).** Divide los datos en bloques y los reparte entre los discos (*striping*), que pueden leer o escribir en paralelo.</mark> Cada bloque se guarda una sola vez. Requiere **2 discos** como mínimo y **cualquier fallo de disco** deja inaccesible el conjunto. La capacidad útil es **n × C**.
-- **RAID 1 (espejo).** Escribe los mismos bloques en todos los discos del espejo (*mirroring*). Requiere **2 discos** como mínimo y admite **hasta n − 1 fallos** si cada disco contiene una copia completa. La capacidad útil es **C**.
+- <mark>**RAID 0 (reparto por bandas).**</mark> Divide los datos en bloques y los <mark>reparte entre los discos (*striping*)</mark>, que pueden leer o escribir en paralelo. <mark>Cada bloque se guarda una sola vez</mark>. Requiere <mark>**2 discos** como mínimo</mark> y <mark>**cualquier fallo de disco** deja inaccesible el conjunto</mark>. La capacidad útil es <mark>**n × C**</mark>.
+- <mark>**RAID 1 (espejo).**</mark> Escribe los <mark>mismos bloques en todos los discos del espejo (*mirroring*)</mark>. Requiere <mark>**2 discos** como mínimo</mark> y admite <mark>**hasta n − 1 fallos** si cada disco contiene una copia completa</mark>. La <mark>capacidad útil es **C**</mark>.
 
 <mark>Con dos discos de 2 TB, RAID 0 ofrece **4 TB** porque ambos guardan bloques distintos. RAID 1 ofrece **2 TB** porque ambos guardan los mismos bloques.</mark>
 
@@ -1076,8 +1076,8 @@ flowchart TD
 <mark>Estos niveles reparten los datos por bloques. En un conjunto sano, se pueden leer bloques situados en discos distintos de forma independiente.</mark>
 
 - <mark>**RAID 4 (paridad dedicada).** Todos los bloques de paridad se guardan en **un mismo disco**. Actualizar siempre esa unidad puede limitar el rendimiento de escritura. Requiere **3 discos** como mínimo y tolera **1 fallo de disco**. La capacidad útil es **(n − 1) × C**.</mark>
-- **RAID 5 (paridad distribuida).** Cada banda contiene **un bloque de paridad** y su posición cambia de disco entre bandas. En total, la paridad ocupa el equivalente a un disco. Requiere **3 discos** como mínimo y tolera **1 fallo de disco**. La capacidad útil es **(n − 1) × C**.
-- <mark>**RAID 6 (doble paridad distribuida).** Cada banda contiene **dos bloques de paridad**, representados como P y Q.</mark> Se calculan de forma distinta y se reparten entre los discos. Requiere **4 discos** como mínimo y tolera **2 fallos de disco cualesquiera**. La capacidad útil es **(n − 2) × C**.
+- <mark>**RAID 5 (paridad distribuida).**</mark> Cada banda contiene <mark>**un bloque de paridad** y su posición cambia de disco entre bandas</mark>. En total, la paridad ocupa el equivalente a un disco. Requiere <mark>**3 discos** como mínimo</mark> y tolera <mark>**1 fallo de disco**</mark>. La capacidad útil es <mark>**(n − 1) × C**</mark>.
+- <mark>**RAID 6 (doble paridad distribuida).**</mark> Cada banda contiene <mark>**dos bloques de paridad**</mark>, representados como P y Q. Se calculan de forma distinta y se reparten entre los discos. Requiere <mark>**4 discos** como mínimo</mark> y tolera <mark>**2 fallos de disco cualesquiera**</mark>. La capacidad útil es <mark>**(n − 2) × C**</mark>.
 
 <mark>Con cuatro discos de 2 TB, RAID 4 y RAID 5 ofrecen **6 TB**, ya que reservan el equivalente a un disco para la paridad. RAID 6 ofrece **4 TB**, porque reserva el equivalente a dos.</mark>
 
@@ -1273,8 +1273,8 @@ flowchart TD
 
 <mark>Estos niveles combinan el reparto de RAID 0 con el espejo de RAID 1. En las configuraciones convencionales de dos grupos equivalentes o de parejas, requieren **un mínimo de 4 discos**, usan un número par de discos y tienen una capacidad útil de **n × C / 2**.</mark>
 
-- **RAID 0+1 (espejo de conjuntos con reparto).** Primero se forman dos grupos RAID 0. Después, un grupo guarda una copia completa del otro. El fallo de un disco deja inservible su grupo. El conjunto sigue funcionando mientras el otro grupo permanezca íntegro.
-- <mark>**RAID 1+0 (RAID 10, reparto entre espejos).** Primero se forman parejas RAID 1. Después, los bloques se reparten entre las parejas. El conjunto puede perder **un disco por pareja**. Si pierde ambos discos de una misma pareja, se queda sin los bloques de ese espejo.</mark>
+- <mark>**RAID 0+1 (espejo de conjuntos con reparto).**</mark> Primero se forman <mark>dos grupos RAID 0</mark>. Después, <mark>un grupo guarda una copia completa del otro</mark>. El <mark>fallo de un disco deja inservible su grupo</mark>. El conjunto sigue funcionando <mark>mientras el otro grupo permanezca íntegro</mark>.
+- <mark>**RAID 1+0 (RAID 10, reparto entre espejos).**</mark> Primero se forman <mark>parejas RAID 1</mark>. Después, <mark>los bloques se reparten entre las parejas</mark>. El conjunto puede perder <mark>**un disco por pareja**</mark>. <mark>Si pierde ambos discos de una misma pareja, se queda sin los bloques de ese espejo</mark>.
 
 Con los discos 1 y 2 en el primer grupo y los discos 3 y 4 en el segundo, el fallo de los discos **1 y 3** deja inutilizables los dos grupos de RAID 0+1. En RAID 1+0, ese mismo fallo deja operativo un disco de cada pareja y el conjunto sigue funcionando. Si fallan los discos **1 y 2**, RAID 1+0 pierde una pareja completa.
 
@@ -1426,12 +1426,12 @@ La reconstrucción consume recursos y el conjunto tiene menos margen frente a nu
 
 | Magnitud | Significado |
 | --- | --- |
-| Resolución | Cantidad de píxeles horizontales y verticales. |
+| <mark>Resolución</mark> | <mark>Cantidad de píxeles horizontales y verticales.</mark> |
 | <mark>Tamaño</mark> | <mark>Longitud de la diagonal, habitualmente en pulgadas.</mark> |
-| Relación de aspecto | Proporción entre anchura y altura. |
-| Densidad (PPI) | Píxeles por pulgada. |
-| Frecuencia de refresco | Veces por segundo que se actualiza la imagen de pantalla, en Hz. |
-| Tiempo de respuesta | Tiempo de transición de los píxeles, normalmente en ms. |
+| <mark>Relación de aspecto</mark> | <mark>Proporción entre anchura y altura.</mark> |
+| <mark>Densidad (PPI)</mark> | <mark>Píxeles por pulgada.</mark> |
+| <mark>Frecuencia de refresco</mark> | <mark>Veces por segundo que se actualiza la imagen de pantalla, en Hz.</mark> |
+| <mark>Tiempo de respuesta</mark> | <mark>Tiempo de transición de los píxeles, normalmente en ms.</mark> |
 | Luminancia | Intensidad luminosa por superficie, en cd/m². |
 | Contraste | Relación entre niveles de luminancia claros y oscuros en condiciones definidas. |
 
@@ -1446,12 +1446,12 @@ Refresco (Hz) ≠ FPS de la aplicación. Tiempo de respuesta del píxel ≠ late
 | VGA | 640 × 480. |
 | SVGA | 800 × 600. |
 | XGA | 1 024 × 768. |
-| HD (720p) | 1 280 × 720. |
+| <mark>HD (720p)</mark> | <mark>1 280 × 720.</mark> |
 | <mark>Full HD (1080p)</mark> | <mark>1 920 × 1 080.</mark> |
-| DCI 2K | 2 048 × 1 080. |
-| QHD | 2 560 × 1 440. |
-| UHD 4K | 3 840 × 2 160. |
-| UHD 8K | 7 680 × 4 320. |
+| <mark>DCI 2K</mark> | <mark>2 048 × 1 080.</mark> |
+| <mark>QHD</mark> | <mark>2 560 × 1 440.</mark> |
+| <mark>UHD 4K</mark> | <mark>3 840 × 2 160.</mark> |
+| <mark>UHD 8K</mark> | <mark>7 680 × 4 320.</mark> |
 
 <mark>UHD 4K ≠ DCI 4K (4 096 × 2 160). Las denominaciones comerciales pueden variar en relación de aspecto.</mark>
 
@@ -1467,20 +1467,20 @@ Progresivo (p): todas las líneas; entrelazado (i): campos alternos pares/impare
 
 | Tecnología | Principio |
 | --- | --- |
-| CRT (Cathode Ray Tube) | Haz de electrones que excita una superficie de fósforo. |
-| LCD (Liquid Crystal Display) | Cristales líquidos modulan la luz de una fuente de iluminación. |
-| OLED (Organic Light-Emitting Diode) | Los elementos emisores orgánicos generan su propia luz. |
-| Plasma | Celdas de gas excitado generan radiación que activa fósforos. |
-| MicroLED | Diodos emisores microscópicos, autoemisivos. |
-| Tinta electrónica | Partículas pigmentadas u otros mecanismos de visualización reflectiva; útil para imágenes estáticas. |
+| <mark>CRT (Cathode Ray Tube)</mark> | <mark>Haz de electrones que excita una superficie de fósforo.</mark> |
+| <mark>LCD (Liquid Crystal Display)</mark> | <mark>Cristales líquidos modulan la luz de una fuente de iluminación.</mark> |
+| <mark>OLED (Organic Light-Emitting Diode)</mark> | <mark>Los elementos emisores orgánicos generan su propia luz.</mark> |
+| <mark>Plasma</mark> | <mark>Celdas de gas excitado generan radiación que activa fósforos.</mark> |
+| <mark>MicroLED</mark> | <mark>Diodos emisores microscópicos, autoemisivos.</mark> |
+| <mark>Tinta electrónica</mark> | <mark>Partículas pigmentadas u otros mecanismos de visualización reflectiva; útil para imágenes estáticas.</mark> |
 
 <mark>LCD: retroiluminación LED o Mini LED (zonas menores, no autoemisivo). QLED comercial: normalmente LCD retroiluminado con puntos cuánticos.</mark>
 
 | Panel LCD | Característica general |
 | --- | --- |
-| TN (Twisted Nematic) | Transiciones rápidas en numerosos modelos; ángulos de visión más limitados. |
-| IPS (In-Plane Switching) | Buenos ángulos de visión y consistencia de color. |
-| VA (Vertical Alignment) | Contraste nativo frecuentemente superior al de TN e IPS. |
+| <mark>TN (Twisted Nematic)</mark> | <mark>Transiciones rápidas en numerosos modelos; ángulos de visión más limitados.</mark> |
+| <mark>IPS (In-Plane Switching)</mark> | <mark>Buenos ángulos de visión y consistencia de color.</mark> |
+| <mark>VA (Vertical Alignment)</mark> | <mark>Contraste nativo frecuentemente superior al de TN e IPS.</mark> |
 
 Propiedades según diseño. OLED: negros profundos, posible retención/desgaste diferencial. Proyectores: LCD, DLP (Digital Light Processing) y otros; luminancia según luz, tamaño y entorno.
 
@@ -1490,12 +1490,12 @@ Propiedades según diseño. OLED: negros profundos, posible retención/desgaste 
 
 | Interfaz o modo | Características |
 | --- | --- |
-| VGA | Señal de vídeo analógica. |
-| DVI | Interfaz digital (DVI-D), analógica (DVI-A) o combinada (DVI-I). |
-| HDMI | Transporte digital de vídeo y audio; prestaciones según versión y modo. |
-| DisplayPort | Interfaz digital de vídeo y audio. MST (Multi-Stream Transport) permite usar una salida para varias pantallas mediante un concentrador o una conexión en cadena, con equipos compatibles. |
-| DisplayPort Alternate Mode | Permite transmitir DisplayPort por un conector USB Type-C compatible con ese modo. |
-| Thunderbolt | Puede transportar vídeo y datos a través de interfaces compatibles. |
+| <mark>VGA</mark> | <mark>Señal de vídeo analógica.</mark> |
+| <mark>DVI</mark> | <mark>Interfaz digital (DVI-D), analógica (DVI-A) o combinada (DVI-I).</mark> |
+| <mark>HDMI</mark> | <mark>Transporte digital de vídeo y audio; prestaciones según versión y modo.</mark> |
+| <mark>DisplayPort</mark> | <mark>Interfaz digital de vídeo y audio. MST (Multi-Stream Transport) permite usar una salida para varias pantallas mediante un concentrador o una conexión en cadena, con equipos compatibles.</mark> |
+| <mark>DisplayPort Alternate Mode</mark> | <mark>Permite transmitir DisplayPort por un conector USB Type-C compatible con ese modo.</mark> |
+| <mark>Thunderbolt</mark> | <mark>Puede transportar vídeo y datos a través de interfaces compatibles.</mark> |
 
 <mark>EDID (Extended Display Identification Data): comunica características y modos admitidos. Caudal necesario según resolución, frecuencia, color y compresión.</mark>
 
@@ -1504,9 +1504,9 @@ DSC (Display Stream Compression): compresión visualmente sin pérdida según es
 | Interfaz o generación | Tasa nominal máxima del enlace |
 | --- | --- |
 | HDMI 1.4 | 10,2 Gbit/s. |
-| <mark>HDMI 2.0</mark> | <mark>18 Gbit/s.</mark> |
+| HDMI 2.0 | 18 Gbit/s. |
 | HDMI 2.1 | 48 Gbit/s. |
-| <mark>HDMI 2.2</mark> | <mark>96 Gbit/s.</mark> |
+| HDMI 2.2 | 96 Gbit/s. |
 | DisplayPort 1.2 (HBR2) | 21,6 Gbit/s en cuatro carriles. |
 | DisplayPort 1.4 (HBR3) | 32,4 Gbit/s en cuatro carriles. |
 | DisplayPort 2.0/2.1 (UHBR20) | 80 Gbit/s en cuatro carriles. |
@@ -1523,10 +1523,10 @@ Las pantallas táctiles integran un dispositivo de salida con un sistema de capt
 
 | Tecnología | Funcionamiento |
 | --- | --- |
-| Resistiva | Detecta el contacto entre capas conductoras al aplicar presión. |
-| Capacitiva | Detecta alteraciones del campo eléctrico; puede admitir multitáctil. |
-| Infrarroja | Detecta la interrupción de haces luminosos. |
-| Lápiz digital activo | Interactúa con un digitalizador compatible y puede detectar presión e inclinación. |
+| <mark>Resistiva</mark> | <mark>Detecta el contacto entre capas conductoras al aplicar presión.</mark> |
+| <mark>Capacitiva</mark> | <mark>Detecta alteraciones del campo eléctrico; puede admitir multitáctil.</mark> |
+| <mark>Infrarroja</mark> | <mark>Detecta la interrupción de haces luminosos.</mark> |
+| <mark>Lápiz digital activo</mark> | <mark>Interactúa con un digitalizador compatible y puede detectar presión e inclinación.</mark> |
 
 Calibración, accesibilidad y brillo según usuario y entorno. Captura táctil independiente de la tecnología de imagen.
 
@@ -1538,7 +1538,7 @@ Calibración, accesibilidad y brillo según usuario y entorno. Captura táctil i
 
 | Elemento | Función |
 | --- | --- |
-| <mark>Webcam o cámara PTZ (Pan, Tilt, Zoom)</mark> | <mark>Captura vídeo; PTZ permite orientar y ampliar la imagen.</mark> |
+| Webcam o cámara PTZ (Pan, Tilt, Zoom) | Captura vídeo; PTZ permite orientar y ampliar la imagen. |
 | Micrófono individual o array de micrófonos | Captura voz; un array permite técnicas de direccionamiento acústico. |
 | Altavoces o auriculares | Reproducen el sonido recibido. |
 | Pantalla o proyector | Presenta el vídeo y el contenido compartido. |
@@ -1591,10 +1591,10 @@ flowchart TD
 
 | Arquitectura | Funcionamiento |
 | --- | --- |
-| Punto a punto | Intercambio directo entre dos terminales. |
-| Malla | Cada participante intercambia flujos con los demás; escala peor al aumentar participantes. |
-| MCU (Multipoint Control Unit) | Mezcla o compone flujos multimedia en una unidad central. |
-| SFU (Selective Forwarding Unit) | Reenvía selectivamente flujos, normalmente sin componerlos. |
+| <mark>Punto a punto</mark> | <mark>Intercambio directo entre dos terminales.</mark> |
+| <mark>Malla</mark> | <mark>Cada participante intercambia flujos con los demás; escala peor al aumentar participantes.</mark> |
+| <mark>MCU (Multipoint Control Unit)</mark> | <mark>Mezcla o compone flujos multimedia en una unidad central.</mark> |
+| <mark>SFU (Selective Forwarding Unit)</mark> | <mark>Reenvía selectivamente flujos, normalmente sin componerlos.</mark> |
 
 | Tecnología | Función |
 | --- | --- |
@@ -1612,12 +1612,12 @@ flowchart TD
 
 | Parámetro | Efecto |
 | --- | --- |
-| Resolución y fotogramas por segundo | Determinan detalle y fluidez del vídeo. |
-| Bitrate | Tasa de datos; depende del códec, contenido y calidad elegida. |
-| Latencia | Retardo que afecta a la interacción. |
-| Jitter | Variación del retardo de paquetes. |
-| Pérdida de paquetes | Puede degradar audio y vídeo. |
-| Ancho de banda | Limita la capacidad de transmisión de flujos simultáneos. |
+| <mark>Resolución y fotogramas por segundo</mark> | <mark>Determinan detalle y fluidez del vídeo.</mark> |
+| <mark>Bitrate</mark> | <mark>Tasa de datos; depende del códec, contenido y calidad elegida.</mark> |
+| <mark>Latencia</mark> | <mark>Retardo que afecta a la interacción.</mark> |
+| <mark>Jitter</mark> | <mark>Variación del retardo de paquetes.</mark> |
+| <mark>Pérdida de paquetes</mark> | <mark>Puede degradar audio y vídeo.</mark> |
+| <mark>Ancho de banda</mark> | <mark>Limita la capacidad de transmisión de flujos simultáneos.</mark> |
 
 <mark>Calidad y bitrate adaptables a la red. Búfer de jitter: compensa variaciones de llegada, añade retardo. Resolución de cámara ≠ resolución garantizada de sesión.</mark>
 

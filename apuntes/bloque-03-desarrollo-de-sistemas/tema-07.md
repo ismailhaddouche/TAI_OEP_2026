@@ -6,7 +6,7 @@
 
 ### 1.1. Arquitectura y tecnologías
 
-<mark>Una <u>aplicación web</u> ofrece funciones mediante una interfaz web. Una página es un documento y un sitio agrupa recursos. El servidor puede entregar archivos estáticos o generar respuestas dinámicas sin entregar su código fuente.</mark>
+Una <mark><u>aplicación web</u> ofrece funciones mediante una interfaz web</mark>. Una <mark>página es un documento</mark> y un <mark>sitio agrupa recursos</mark>. El <mark>servidor puede entregar archivos estáticos o generar respuestas dinámicas</mark> sin entregar su código fuente.
 
 <mark>En un formulario de matrícula, HTML (HyperText Markup Language) define los campos y sus etiquetas; CSS (Cascading Style Sheets) organiza su presentación; JavaScript puede reaccionar al envío y mostrar el resultado.</mark> Forman el front-end. El back-end aplica permisos y reglas, ofrece APIs y guarda la matrícula. Full stack abarca ambos lados.
 
@@ -20,7 +20,7 @@ Flux organiza la actualización de la interfaz con flujo unidireccional: una acc
 | --- | --- |
 | Estático | Se entrega un documento previamente creado. |
 | SSR (Server-Side Rendering) | El servidor genera HTML para la petición. |
-| <mark>CSR (Client-Side Rendering)</mark> | <mark>El cliente genera o actualiza la interfaz mediante scripts.</mark> |
+| CSR (Client-Side Rendering) | El cliente genera o actualiza la interfaz mediante scripts. |
 | SSG (Static Site Generation) | Se genera HTML durante la construcción del sitio. |
 | Híbrido | Combina generación en servidor y actualización en cliente. |
 
@@ -30,7 +30,7 @@ Flux organiza la actualización de la interfaz con flujo unidireccional: una acc
 
 ### 2.1. Documento HTML
 
-<mark><u>HTML</u> (HyperText Markup Language) deriva históricamente de SGML (Standard Generalized Markup Language). HTML 4.01 y XHTML son referencias históricas. HTML5 introdujo elementos semánticos, multimedia y controles nuevos; `caption` ya existía en HTML 4. La referencia mantenida de forma continua es HTML Living Standard de WHATWG.</mark>
+<mark><u>HTML</u> (HyperText Markup Language)</mark> deriva históricamente de <mark>SGML (Standard Generalized Markup Language)</mark>. HTML 4.01 y XHTML son referencias históricas. <mark>HTML5 introdujo elementos semánticos, multimedia y controles nuevos</mark>; `caption` ya existía en HTML 4. La referencia mantenida de forma continua es <mark>HTML Living Standard de WHATWG</mark>.
 
 Un elemento puede incluir etiquetas de apertura y cierre, atributos y contenido. Los elementos vacíos (`img`, `input`, `br`, `hr`, `meta`, `link`) no admiten contenido ni cierre en sintaxis HTML. Las etiquetas se escriben convencionalmente en minúsculas; un atributo booleano es verdadero por presencia, incluso `disabled="false"`.
 
@@ -55,13 +55,13 @@ Un elemento puede incluir etiquetas de apertura y cierre, atributos y contenido.
 | --- | --- |
 | <mark>DOCTYPE html</mark> | <mark>Activa el modo estándar en navegadores HTML; no referencia una DTD de HTML5.</mark> |
 | <mark>html</mark> | <mark>Elemento raíz del documento.</mark> |
-| lang | Idioma del contenido. |
-| head | Metadatos, título y recursos asociados. |
-| meta charset | Codificación del documento. |
-| meta viewport | Configura el viewport en dispositivos móviles. |
-| title | Título del documento, visible habitualmente en la pestaña. |
-| body | Contenido principal representado. |
-| link / script | Asociación de hoja de estilo y script. |
+| <mark>lang</mark> | <mark>Idioma del contenido.</mark> |
+| <mark>head</mark> | <mark>Metadatos, título y recursos asociados.</mark> |
+| <mark>meta charset</mark> | <mark>Codificación del documento.</mark> |
+| <mark>meta viewport</mark> | <mark>Configura el viewport en dispositivos móviles.</mark> |
+| <mark>title</mark> | <mark>Título del documento, visible habitualmente en la pestaña.</mark> |
+| <mark>body</mark> | <mark>Contenido principal representado.</mark> |
+| <mark>link / script</mark> | <mark>Asociación de hoja de estilo y script.</mark> |
 
 | Construcción | Función |
 | --- | --- |
@@ -69,7 +69,7 @@ Un elemento puede incluir etiquetas de apertura y cierre, atributos y contenido.
 | `meta name="author"` | Autor indicado por el documento. |
 | `meta name="robots"` | Directivas para robots compatibles. |
 | `base href` | URL base para resolver referencias relativas. |
-| <mark>`link rel="canonical"`</mark> | <mark>Indica la URL preferida entre páginas equivalentes.</mark> |
+| `link rel="canonical"` | Indica la URL preferida entre páginas equivalentes. |
 | `link rel="alternate"` | Versión alternativa, por ejemplo con hreflang. |
 | `link rel="icon"` | Icono del sitio. |
 | `link rel="preload"` | Indicio de carga anticipada de un recurso necesario. |
@@ -82,30 +82,30 @@ Un elemento puede incluir etiquetas de apertura y cierre, atributos y contenido.
 
 | Atributo | Significado |
 | --- | --- |
-| id / class | Identificador único en el documento / conjunto de clases. |
+| <mark>id / class</mark> | <mark>Identificador único en el documento / conjunto de clases.</mark> |
 | title | Información consultiva, no etiqueta accesible garantizada. |
-| lang / dir | Idioma / dirección del texto (ltr, rtl, auto). |
+| <mark>lang / dir</mark> | <mark>Idioma / dirección del texto (ltr, rtl, auto).</mark> |
 | translate | Indica si debe traducirse el contenido. |
-| hidden | Oculta contenido no pertinente; admite también until-found. |
-| tabindex | Participación y orden de navegación secuencial por foco. |
-| contenteditable | Permite edición del contenido según su valor. |
-| draggable / spellcheck | Arrastre y revisión ortográfica. |
-| data-* | Datos personalizados accesibles desde scripts. |
-| role / aria-* | Semántica y estados de accesibilidad cuando son necesarios. |
+| <mark>hidden</mark> | <mark>Oculta contenido no pertinente; admite también until-found.</mark> |
+| <mark>tabindex</mark> | <mark>Participación y orden de navegación secuencial por foco.</mark> |
+| <mark>contenteditable</mark> | <mark>Permite edición del contenido según su valor.</mark> |
+| <mark>draggable / spellcheck</mark> | <mark>Arrastre y revisión ortográfica.</mark> |
+| <mark>data-*</mark> | <mark>Datos personalizados accesibles desde scripts.</mark> |
+| <mark>role / aria-*</mark> | <mark>Semántica y estados de accesibilidad cuando son necesarios.</mark> |
 
 <mark>`tabindex="0"` incorpora al orden secuencial; `-1` permite normalmente foco programático. `contenteditable` y `draggable` son enumerados. `data-nota-final="8"` se lee como cadena con `elemento.dataset.notaFinal`. Los microdatos `itemscope`, `itemtype` e `itemprop` describen entidades y propiedades de vocabularios como Schema.org.</mark>
 
 | Elemento | Significado |
 | --- | --- |
-| header | Cabecera del documento o sección. |
-| nav | Bloque de navegación relevante. |
+| <mark>header</mark> | <mark>Cabecera del documento o sección.</mark> |
+| <mark>nav</mark> | <mark>Bloque de navegación relevante.</mark> |
 | <mark>main</mark> | <mark>Contenido dominante de la página.</mark> |
 | <mark>section</mark> | <mark>Sección temática, normalmente con encabezado.</mark> |
 | <mark>article</mark> | <mark>Contenido autónomo reutilizable.</mark> |
-| aside | Contenido relacionado de forma secundaria. |
-| footer | Pie del documento o sección. |
-| h1–h6 | Niveles de encabezado. |
-| div / span | Contenedores genéricos sin semántica específica. |
+| <mark>aside</mark> | <mark>Contenido relacionado de forma secundaria.</mark> |
+| <mark>footer</mark> | <mark>Pie del documento o sección.</mark> |
+| <mark>h1–h6</mark> | <mark>Niveles de encabezado.</mark> |
+| <mark>div / span</mark> | <mark>Contenedores genéricos sin semántica específica.</mark> |
 
 | Elemento | Función |
 | --- | --- |
@@ -115,7 +115,7 @@ Un elemento puede incluir etiquetas de apertura y cierre, atributos y contenido.
 | mark / small | Resaltado contextual y anotación secundaria. |
 | pre / code | Texto preformateado y fragmento de código. |
 | blockquote / q | Cita en bloque y cita breve. |
-| <mark>ul / ol / li</mark> | <mark>Lista no ordenada, ordenada y elemento de lista.</mark> |
+| ul / ol / li | Lista no ordenada, ordenada y elemento de lista. |
 | dl / dt / dd | Lista de descripciones, término y descripción. |
 
 | Otros elementos de texto | Función |
@@ -147,18 +147,18 @@ El DOM (Document Object Model) es el árbol de nodos construido por el analizado
 | --- | --- |
 | a href | Destino de navegación. |
 | target="_blank" | Nuevo contexto de navegación; habitualmente pestaña. |
-| <mark>rel="noopener"</mark> | <mark>Evita acceso mediante window.opener.</mark> |
+| rel="noopener" | Evita acceso mediante window.opener. |
 | download | Sugiere descarga, con restricciones de origen y navegador. |
 | img src / alt | Recurso gráfico y alternativa textual. |
 | width / height | Dimensiones intrínsecas indicadas para reservar espacio. |
-| <mark>figure / figcaption</mark> | <mark>Figura y leyenda.</mark> |
+| figure / figcaption | Figura y leyenda. |
 | picture / source | Selección de recursos de imagen. |
 | audio / video | Reproducción multimedia. |
 | track | Pistas temporizadas, por ejemplo subtítulos. |
 
 | Valor de target | Destino |
 | --- | --- |
-| <mark>_self</mark> | <mark>Contexto actual (por defecto).</mark> |
+| _self | Contexto actual (por defecto). |
 | _blank | Nuevo contexto. |
 | _parent | Contexto padre, si existe. |
 | _top | Contexto superior. |
@@ -172,7 +172,7 @@ El DOM (Document Object Model) es el árbol de nodos construido por el analizado
 | canvas | Superficie de dibujo programable mediante APIs. |
 | svg | Gráfico vectorial con elementos que pueden formar parte del DOM. |
 
-<mark>Las rutas relativas se resuelven respecto a la URL base; una ruta que comienza por `/` parte de la raíz del origen. `srcset` ofrece candidatos por anchura (`640w`) o densidad (`2x`); `sizes` indica el tamaño previsto para candidatos de anchura.</mark> No se mezclan descriptores de ambos tipos en la misma lista. `picture` selecciona fuentes por condiciones o formatos. Las imágenes decorativas usan `alt=""`; el texto alternativo no es un tooltip.
+Las <mark>rutas relativas se resuelven respecto a la URL base</mark>; una <mark>ruta que comienza por `/` parte de la raíz del origen</mark>. <mark>`srcset` ofrece candidatos por anchura</mark> (`640w`) <mark>o densidad</mark> (`2x`); <mark>`sizes` indica el tamaño previsto</mark> para candidatos de anchura. No se mezclan descriptores de ambos tipos en la misma lista. `picture` selecciona fuentes por condiciones o formatos. Las imágenes decorativas usan `alt=""`; el texto alternativo no es un tooltip.
 
 `iframe` incorpora otro contexto de navegación; `sandbox` limita capacidades. `object` y `embed` incorporan recursos; `map` y `area` definen zonas enlazables con `shape`, `coords` y `href`. `usemap` asocia la imagen. `controls`, `autoplay`, `muted`, `loop`, `preload` y `poster` configuran multimedia. `track` añade pistas temporizadas. Canvas dibuja sobre píxeles; SVG representa objetos vectoriales.
 
@@ -217,17 +217,17 @@ El DOM (Document Object Model) es el árbol de nodos construido por el analizado
 
 | Atributo | Efecto |
 | --- | --- |
-| value | Valor inicial o asociado al control, según tipo. |
+| <mark>value</mark> | <mark>Valor inicial o asociado al control, según tipo.</mark> |
 | <mark>required</mark> | <mark>Exige un valor conforme al tipo de control.</mark> |
-| minlength / maxlength | Límites de longitud para tipos compatibles. |
-| min / max / step | Restricciones de valores numéricos o temporales compatibles. |
+| <mark>minlength / maxlength</mark> | <mark>Límites de longitud para tipos compatibles.</mark> |
+| <mark>min / max / step</mark> | <mark>Restricciones de valores numéricos o temporales compatibles.</mark> |
 | <mark>pattern</mark> | <mark>Expresión regular para tipos de texto compatibles; se exige coincidencia completa.</mark> |
-| placeholder | Pista temporal, no sustituye a label. |
-| checked / selected | Selección inicial de radio, checkbox u option. |
-| disabled | Deshabilita el control y lo excluye de los datos del envío nativo. |
+| <mark>placeholder</mark> | <mark>Pista temporal, no sustituye a label.</mark> |
+| <mark>checked / selected</mark> | <mark>Selección inicial de radio, checkbox u option.</mark> |
+| <mark>disabled</mark> | <mark>Deshabilita el control y lo excluye de los datos del envío nativo.</mark> |
 | <mark>readonly</mark> | <mark>Impide modificación en controles compatibles, pero puede enviarse su valor.</mark> |
-| multiple | Admite varios valores o archivos en tipos compatibles. |
-| autocomplete | Sugiere finalidad de autocompletado. |
+| <mark>multiple</mark> | <mark>Admite varios valores o archivos en tipos compatibles.</mark> |
+| <mark>autocomplete</mark> | <mark>Sugiere finalidad de autocompletado.</mark> |
 
 ```html
 <form action="/buscar" method="get">
@@ -287,7 +287,7 @@ p.aviso {
 | --- | --- |
 | Externa | `<link rel="stylesheet" href="estilos.css">` |
 | Interna | Elemento style en head. |
-| <mark>En línea</mark> | <mark>Atributo style del elemento.</mark> |
+| En línea | Atributo style del elemento. |
 
 | Regla | Función |
 | --- | --- |
@@ -297,8 +297,8 @@ p.aviso {
 | @supports | Condiciones de soporte de características. |
 | @font-face | Define una fuente utilizable mediante font-family. |
 | @page | Estilos de páginas impresas. |
-| <mark>@keyframes</mark> | <mark>Etapas de una animación.</mark> |
-| <mark>@layer</mark> | <mark>Organización de la cascada por capas.</mark> |
+| @keyframes | Etapas de una animación. |
+| @layer | Organización de la cascada por capas. |
 | @container | Condiciones del contenedor. |
 
 Sass (SCSS), Less y Stylus se transforman a CSS; PostCSS procesa hojas mediante complementos. Bootstrap y Foundation proporcionan estilos y componentes; Tailwind CSS utiliza clases de utilidad. No son versiones del estándar.
@@ -311,19 +311,19 @@ La rejilla de Bootstrap tiene doce columnas y permite declarar anchos por punto 
 
 | Selector | Elementos seleccionados |
 | --- | --- |
-| `*` | Todos los elementos. |
-| `p` | Elementos p. |
-| `.aviso` | Elementos cuya lista de clases contiene aviso. |
-| `#principal` | Elemento con id principal. |
-| `p.aviso` | Elementos p de clase aviso. |
-| `[required]` | Elementos con atributo required. |
-| `[type="email"]` | Valor de type exactamente email. |
-| `[class~="aviso"]` | Palabra aviso en la lista separada por espacios. |
-| `[lang\|="es"]` | es o valor que comienza por es seguido de guion. |
-| `[href^="https:"]` | Valor que empieza por https:. |
-| `[href$=".pdf"]` | Valor que termina en .pdf. |
-| `[href*="manual"]` | Valor que contiene manual. |
-| `h1, h2` | Unión de las dos selecciones. |
+| <mark>`*`</mark> | <mark>Todos los elementos.</mark> |
+| <mark>`p`</mark> | <mark>Elementos p.</mark> |
+| <mark>`.aviso`</mark> | <mark>Elementos cuya lista de clases contiene aviso.</mark> |
+| <mark>`#principal`</mark> | <mark>Elemento con id principal.</mark> |
+| <mark>`p.aviso`</mark> | <mark>Elementos p de clase aviso.</mark> |
+| <mark>`[required]`</mark> | <mark>Elementos con atributo required.</mark> |
+| <mark>`[type="email"]`</mark> | <mark>Valor de type exactamente email.</mark> |
+| <mark>`[class~="aviso"]`</mark> | <mark>Palabra aviso en la lista separada por espacios.</mark> |
+| <mark>`[lang\|="es"]`</mark> | <mark>es o valor que comienza por es seguido de guion.</mark> |
+| <mark>`[href^="https:"]`</mark> | <mark>Valor que empieza por https:.</mark> |
+| <mark>`[href$=".pdf"]`</mark> | <mark>Valor que termina en .pdf.</mark> |
+| <mark>`[href*="manual"]`</mark> | <mark>Valor que contiene manual.</mark> |
+| <mark>`h1, h2`</mark> | <mark>Unión de las dos selecciones.</mark> |
 
 ```html
 <section id="principal">
@@ -338,12 +338,12 @@ La rejilla de Bootstrap tiene doce columnas y permite declarar anchos por punto 
 
 | Selector | Resultado |
 | --- | --- |
-| <mark>`#principal p`</mark> | <mark>A, B, C y D (descendientes).</mark> |
-| <mark>`#principal > p`</mark> | <mark>A, C y D (hijos directos).</mark> |
-| <mark>`div + p`</mark> | <mark>C (hermano inmediatamente posterior).</mark> |
-| <mark>`div ~ p`</mark> | <mark>C y D (hermanos posteriores).</mark> |
-| <mark>`p.aviso`</mark> | <mark>A, B y D.</mark> |
-| <mark>`p .aviso`</mark> | <mark>Ninguno (descendiente de p, no el propio p).</mark> |
+| `#principal p` | A, B, C y D (descendientes). |
+| `#principal > p` | A, C y D (hijos directos). |
+| `div + p` | C (hermano inmediatamente posterior). |
+| `div ~ p` | C y D (hermanos posteriores). |
+| `p.aviso` | A, B y D. |
+| `p .aviso` | Ninguno (descendiente de p, no el propio p). |
 
 ### 3.3. Pseudoclases y pseudoelementos
 
@@ -351,16 +351,16 @@ La rejilla de Bootstrap tiene doce columnas y permite declarar anchos por punto 
 
 | Pseudoclase | Significado |
 | --- | --- |
-| :hover / :active | Puntero encima / activación. |
-| :focus / :focus-visible | Foco / indicación de foco según heurística. |
-| :link / :visited | Estado de enlace. |
+| <mark>:hover / :active</mark> | <mark>Puntero encima / activación.</mark> |
+| <mark>:focus / :focus-visible</mark> | <mark>Foco / indicación de foco según heurística.</mark> |
+| <mark>:link / :visited</mark> | <mark>Estado de enlace.</mark> |
 | <mark>:checked / :disabled</mark> | <mark>Control marcado o deshabilitado.</mark> |
-| :valid / :invalid | Estado de validación. |
-| :first-child / :last-child | Primer / último elemento hijo. |
-| :nth-child(2n) | Posiciones pares entre hermanos elementos. |
-| :nth-of-type(2) | Segundo hermano de ese tipo. |
-| :not(.aviso) | Excluye los elementos que coinciden. |
-| :is(h1, h2) / :where(h1, h2) | Alternativas de selección con distinta especificidad. |
+| <mark>:valid / :invalid</mark> | <mark>Estado de validación.</mark> |
+| <mark>:first-child / :last-child</mark> | <mark>Primer / último elemento hijo.</mark> |
+| <mark>:nth-child(2n)</mark> | <mark>Posiciones pares entre hermanos elementos.</mark> |
+| <mark>:nth-of-type(2)</mark> | <mark>Segundo hermano de ese tipo.</mark> |
+| <mark>:not(.aviso)</mark> | <mark>Excluye los elementos que coinciden.</mark> |
+| <mark>:is(h1, h2) / :where(h1, h2)</mark> | <mark>Alternativas de selección con distinta especificidad.</mark> |
 | <mark>:has(> img)</mark> | <mark>Elementos con un hijo img, en motores compatibles.</mark> |
 
 | Pseudoelemento | Finalidad |
@@ -372,7 +372,7 @@ La rejilla de Bootstrap tiene doce columnas y permite declarar anchos por punto 
 
 | Otras pseudoclases | Selección |
 | --- | --- |
-| <mark>:root</mark> | <mark>Elemento raíz; especificidad de pseudoclase.</mark> |
+| :root | Elemento raíz; especificidad de pseudoclase. |
 | :empty | Sin hijos de elemento ni texto que impida la coincidencia según la implementación. |
 | :only-child / :only-of-type | Único hijo elemento / único de ese tipo. |
 | :nth-last-child(n) | Posición contada desde el final. |
@@ -391,29 +391,29 @@ La rejilla de Bootstrap tiene doce columnas y permite declarar anchos por punto 
 
 | Origen habitual, de menor a mayor precedencia | Caso |
 | --- | --- |
-| Agente de usuario normal | Estilo predeterminado del navegador. |
-| Usuario normal | Preferencias de estilo de usuario. |
-| Autor normal | Hojas y estilos de la aplicación. |
-| Animaciones CSS | Valores producidos por animaciones. |
-| Autor importante | Declaraciones del autor con !important. |
-| Usuario importante | Preferencias importantes del usuario. |
-| Agente de usuario importante | Declaraciones importantes del navegador. |
-| Transiciones CSS | Valores durante una transición activa. |
+| <mark>Agente de usuario normal</mark> | <mark>Estilo predeterminado del navegador.</mark> |
+| <mark>Usuario normal</mark> | <mark>Preferencias de estilo de usuario.</mark> |
+| <mark>Autor normal</mark> | <mark>Hojas y estilos de la aplicación.</mark> |
+| <mark>Animaciones CSS</mark> | <mark>Valores producidos por animaciones.</mark> |
+| <mark>Autor importante</mark> | <mark>Declaraciones del autor con !important.</mark> |
+| <mark>Usuario importante</mark> | <mark>Preferencias importantes del usuario.</mark> |
+| <mark>Agente de usuario importante</mark> | <mark>Declaraciones importantes del navegador.</mark> |
+| <mark>Transiciones CSS</mark> | <mark>Valores durante una transición activa.</mark> |
 
 <mark>En declaraciones normales, las capas `@layer` posteriores prevalecen y las reglas sin capa superan a las de capas; para importantes se invierte el orden. La especificidad usa la tupla (A, B, C): identificadores, clases/atributos/pseudoclases, tipos/pseudoelementos. Universal y combinadores no cuentan. `:is()`, `:not()` y `:has()` adoptan la especificidad máxima de sus argumentos; `:where()` aporta cero. `:nth-child()` suma su pseudoclase y, con `of`, el máximo de los argumentos. Los estilos en línea tienen tratamiento propio.</mark>
 
 | Selector | Especificidad (A, B, C) |
 | --- | --- |
-| `*` | (0, 0, 0) |
-| `p` | (0, 0, 1) |
-| `.aviso` | (0, 1, 0) |
-| `p.aviso` | (0, 1, 1) |
-| `[type="email"]:focus` | (0, 2, 0) |
-| `#principal p` | (1, 0, 1) |
-| `#principal .aviso:hover` | (1, 2, 0) |
-| `p::first-letter` | (0, 0, 2) |
-| `:where(#principal) p` | (0, 0, 1) |
-| `:is(#principal, .aviso) p` | (1, 0, 1) |
+| <mark>`*`</mark> | <mark>(0, 0, 0)</mark> |
+| <mark>`p`</mark> | <mark>(0, 0, 1)</mark> |
+| <mark>`.aviso`</mark> | <mark>(0, 1, 0)</mark> |
+| <mark>`p.aviso`</mark> | <mark>(0, 1, 1)</mark> |
+| <mark>`[type="email"]:focus`</mark> | <mark>(0, 2, 0)</mark> |
+| <mark>`#principal p`</mark> | <mark>(1, 0, 1)</mark> |
+| <mark>`#principal .aviso:hover`</mark> | <mark>(1, 2, 0)</mark> |
+| <mark>`p::first-letter`</mark> | <mark>(0, 0, 2)</mark> |
+| <mark>`:where(#principal) p`</mark> | <mark>(0, 0, 1)</mark> |
+| <mark>`:is(#principal, .aviso) p`</mark> | <mark>(1, 0, 1)</mark> |
 
 | Valor global | Efecto |
 | --- | --- |
@@ -437,14 +437,14 @@ La rejilla de Bootstrap tiene doce columnas y permite declarar anchos por punto 
 
 | Unidad | Referencia |
 | --- | --- |
-| px | Píxel CSS, no necesariamente píxel físico. |
-| em | Tamaño de fuente del elemento; en font-size, del padre. |
+| <mark>px</mark> | <mark>Píxel CSS, no necesariamente píxel físico.</mark> |
+| <mark>em</mark> | <mark>Tamaño de fuente del elemento; en font-size, del padre.</mark> |
 | <mark>rem</mark> | <mark>Tamaño de fuente de la raíz.</mark> |
-| % | Referencia dependiente de la propiedad. |
-| vw / vh | Porcentaje de anchura / altura del viewport correspondiente. |
-| ch | Medida aproximada basada en el glifo cero. |
-| fr | Fracción del espacio distribuible en pistas Grid. |
-| pt / cm / mm / Q | Unidades absolutas CSS; 1 Q equivale a 0,25 mm. |
+| <mark>%</mark> | <mark>Referencia dependiente de la propiedad.</mark> |
+| <mark>vw / vh</mark> | <mark>Porcentaje de anchura / altura del viewport correspondiente.</mark> |
+| <mark>ch</mark> | <mark>Medida aproximada basada en el glifo cero.</mark> |
+| <mark>fr</mark> | <mark>Fracción del espacio distribuible en pistas Grid.</mark> |
+| <mark>pt / cm / mm / Q</mark> | <mark>Unidades absolutas CSS; 1 Q equivale a 0,25 mm.</mark> |
 | ex | Unidad relativa a la altura de x de la fuente. |
 
 | Propiedad | Función |
@@ -453,7 +453,7 @@ La rejilla de Bootstrap tiene doce columnas y permite declarar anchos por punto 
 | font-family / font-size / font-weight | Tipografía, tamaño y peso. |
 | line-height / text-align | Altura de línea y alineación del texto. |
 | width / height / min-width / max-width | Dimensiones y restricciones. |
-| <mark>margin / padding / border</mark> | <mark>Espacio externo, interno y borde.</mark> |
+| margin / padding / border | Espacio externo, interno y borde. |
 | overflow | Tratamiento del contenido desbordado. |
 | border-radius | Esquinas redondeadas. |
 | opacity | Opacidad de la caja y sus descendientes como grupo. |
@@ -492,11 +492,11 @@ La rejilla de Bootstrap tiene doce columnas y permite declarar anchos por punto 
 
 | position | Comportamiento |
 | --- | --- |
-| static | Flujo normal, posición predeterminada. |
-| relative | Conserva su espacio y puede desplazarse visualmente. |
-| absolute | Fuera de flujo normal, relativo a su bloque contenedor. |
-| fixed | Fuera de flujo, habitualmente relativo al viewport. |
-| sticky | Permanece en flujo y se adhiere dentro de los límites correspondientes. |
+| <mark>static</mark> | <mark>Flujo normal, posición predeterminada.</mark> |
+| <mark>relative</mark> | <mark>Conserva su espacio y puede desplazarse visualmente.</mark> |
+| <mark>absolute</mark> | <mark>Fuera de flujo normal, relativo a su bloque contenedor.</mark> |
+| <mark>fixed</mark> | <mark>Fuera de flujo, habitualmente relativo al viewport.</mark> |
+| <mark>sticky</mark> | <mark>Permanece en flujo y se adhiere dentro de los límites correspondientes.</mark> |
 
 ![Ejemplos esquemáticos de los cinco valores position: static, relative, absolute, fixed y sticky, con elementos A, B y C.](../../recursos/imagenes/css-position-ejemplos.svg)
 
@@ -509,33 +509,33 @@ La rejilla de Bootstrap tiene doce columnas y permite declarar anchos por punto 
 | Propiedad | Aplicación |
 | --- | --- |
 | <mark>flex-direction</mark> | <mark>Dirección del eje principal.</mark> |
-| flex-wrap | Permite o evita nuevas líneas. |
+| <mark>flex-wrap</mark> | <mark>Permite o evita nuevas líneas.</mark> |
 | <mark>justify-content</mark> | <mark>Distribución de espacio en eje principal.</mark> |
-| align-items | Alineación de elementos en eje transversal. |
+| <mark>align-items</mark> | <mark>Alineación de elementos en eje transversal.</mark> |
 | align-content | Distribución de líneas cuando hay espacio transversal. |
 | gap | Separación entre elementos o líneas. |
-| flex-grow | Factor de reparto de espacio positivo. |
-| flex-shrink | Factor de reducción, ponderado por base flexible. |
-| flex-basis | Tamaño base en eje principal. |
+| <mark>flex-grow</mark> | <mark>Factor de reparto de espacio positivo.</mark> |
+| <mark>flex-shrink</mark> | <mark>Factor de reducción, ponderado por base flexible.</mark> |
+| <mark>flex-basis</mark> | <mark>Tamaño base en eje principal.</mark> |
 | align-self / order | Ajuste individual de alineación y orden visual. |
 
 | Propiedad | Función |
 | --- | --- |
 | <mark>grid-template-columns / rows</mark> | <mark>Define pistas.</mark> |
 | <mark>repeat()</mark> | <mark>Repite una definición de pistas.</mark> |
-| minmax() | Define límites de tamaño. |
-| grid-column / grid-row | Colocación mediante líneas o span. |
-| grid-template-areas | Áreas con nombre. |
-| grid-area | Asigna área o coordenadas. |
-| gap | Separaciones entre pistas. |
+| <mark>minmax()</mark> | <mark>Define límites de tamaño.</mark> |
+| <mark>grid-column / grid-row</mark> | <mark>Colocación mediante líneas o span.</mark> |
+| <mark>grid-template-areas</mark> | <mark>Áreas con nombre.</mark> |
+| <mark>grid-area</mark> | <mark>Asigna área o coordenadas.</mark> |
+| <mark>gap</mark> | <mark>Separaciones entre pistas.</mark> |
 | justify-items / align-items | Alineación dentro de áreas. |
 | justify-content / align-content | Distribución de la cuadrícula dentro del contenedor. |
 
 | Criterio | Flexbox | Grid |
 | --- | --- | --- |
-| Modelo | Principalmente un eje. | Dos dimensiones. |
-| Adecuado para | Filas de botones y componentes. | Regiones y cuadrículas. |
-| Colocación | Distribución de elementos en líneas. | Pistas, celdas y áreas. |
+| <mark>Modelo</mark> | <mark>Principalmente un eje.</mark> | <mark>Dos dimensiones.</mark> |
+| <mark>Adecuado para</mark> | <mark>Filas de botones y componentes.</mark> | <mark>Regiones y cuadrículas.</mark> |
+| <mark>Colocación</mark> | <mark>Distribución de elementos en líneas.</mark> | <mark>Pistas, celdas y áreas.</mark> |
 
 ![Comparación de Flexbox en fila y CSS Grid con tres columnas, dos filas y un elemento que ocupa dos columnas.](../../recursos/imagenes/css-flexbox-grid.svg)
 
@@ -592,11 +592,11 @@ En un contenedor de ancho definido, `repeat(3, 1fr)` da tres columnas iguales mi
 
 | HTML | XML |
 | --- | --- |
-| Vocabulario de elementos definido por HTML. | Vocabulario extensible definido por la aplicación. |
-| Estructura de documentos web y semántica. | Estructura e intercambio de información. |
-| Analizador con recuperación de errores. | Reglas estrictas de buena formación. |
-| Algunos cierres se omiten; elementos vacíos propios. | Cierre explícito o sintaxis autocerrada. |
-| Nombres HTML no sensibles a mayúsculas en sintaxis HTML. | Nombres sensibles a mayúsculas. |
+| <mark>Vocabulario de elementos definido por HTML.</mark> | <mark>Vocabulario extensible definido por la aplicación.</mark> |
+| <mark>Estructura de documentos web y semántica.</mark> | <mark>Estructura e intercambio de información.</mark> |
+| <mark>Analizador con recuperación de errores.</mark> | <mark>Reglas estrictas de buena formación.</mark> |
+| <mark>Algunos cierres se omiten; elementos vacíos propios.</mark> | <mark>Cierre explícito o sintaxis autocerrada.</mark> |
+| <mark>Nombres HTML no sensibles a mayúsculas en sintaxis HTML.</mark> | <mark>Nombres sensibles a mayúsculas.</mark> |
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -620,12 +620,12 @@ En un contenedor de ancho definido, `repeat(3, 1fr)` da tres columnas iguales mi
 
 | Regla | Ejemplo incorrecto |
 | --- | --- |
-| Una raíz única | `<a/><b/>` |
-| Correspondencia de mayúsculas | `<Alumno></alumno>` |
-| Anidación correcta | `<a><b></a></b>` |
-| Atributos entre comillas | `<a id=A1/>` |
-| Atributo no repetido | `<a id="1" id="2"/>` |
-| Escapar caracteres reservados | `<a>5 < 8</a>` |
+| <mark>Una raíz única</mark> | <mark>`<a/><b/>`</mark> |
+| <mark>Correspondencia de mayúsculas</mark> | <mark>`<Alumno></alumno>`</mark> |
+| <mark>Anidación correcta</mark> | <mark>`<a><b></a></b>`</mark> |
+| <mark>Atributos entre comillas</mark> | <mark>`<a id=A1/>`</mark> |
+| <mark>Atributo no repetido</mark> | <mark>`<a id="1" id="2"/>`</mark> |
+| <mark>Escapar caracteres reservados</mark> | <mark>`<a>5 < 8</a>`</mark> |
 
 Un nombre no puede comenzar por un dígito. Los nombres distinguen mayúsculas; los dos puntos separan prefijo y nombre local cuando hay namespaces. `<diario/>` equivale a `<diario></diario>`. El nombre de atributo `id` no implica tipo ID automáticamente.
 
@@ -667,27 +667,27 @@ XML predefine `&amp;`, `&lt;`, `&gt;`, `&quot;` y `&apos;`; `&nbsp;` no está pr
 
 | Modelo | Significado |
 | --- | --- |
-| `(a,b)` | a seguido de b, ambos obligatorios. |
-| `(a\|b)` | Alternativa a o b. |
+| <mark>`(a,b)`</mark> | <mark>a seguido de b, ambos obligatorios.</mark> |
+| <mark>`(a\|b)`</mark> | <mark>Alternativa a o b.</mark> |
 | <mark>`a?`</mark> | <mark>Cero o una ocurrencia.</mark> |
 | <mark>`a*`</mark> | <mark>Cero o más.</mark> |
-| `a+` | Una o más. |
-| `(#PCDATA)` | Texto analizado. |
-| `(#PCDATA\|b\|i)*` | Contenido mixto de texto y elementos indicados. |
-| EMPTY | Sin contenido. |
-| ANY | Contenido permitido según reglas de validez. |
+| <mark>`a+`</mark> | <mark>Una o más.</mark> |
+| <mark>`(#PCDATA)`</mark> | <mark>Texto analizado.</mark> |
+| <mark>`(#PCDATA\|b\|i)*`</mark> | <mark>Contenido mixto de texto y elementos indicados.</mark> |
+| <mark>EMPTY</mark> | <mark>Sin contenido.</mark> |
+| <mark>ANY</mark> | <mark>Contenido permitido según reglas de validez.</mark> |
 
 | Tipo o declaración | Significado |
 | --- | --- |
-| CDATA | Valor de atributo textual. |
+| <mark>CDATA</mark> | <mark>Valor de atributo textual.</mark> |
 | <mark>ID</mark> | <mark>Identificador único de tipo ID en el documento.</mark> |
-| IDREF / IDREFS | Referencia o lista de referencias a ID. |
-| NMTOKEN / NMTOKENS | Token o lista de tokens de nombre. |
-| (F1\|F2) | Enumeración de valores permitidos. |
+| <mark>IDREF / IDREFS</mark> | <mark>Referencia o lista de referencias a ID.</mark> |
+| <mark>NMTOKEN / NMTOKENS</mark> | <mark>Token o lista de tokens de nombre.</mark> |
+| <mark>(F1\|F2)</mark> | <mark>Enumeración de valores permitidos.</mark> |
 | <mark>#REQUIRED</mark> | <mark>Atributo obligatorio.</mark> |
-| #IMPLIED | Atributo opcional, sin valor predeterminado. |
-| "valor" | Valor por defecto. |
-| #FIXED "valor" | Valor fijo, también predeterminado si se omite. |
+| <mark>#IMPLIED</mark> | <mark>Atributo opcional, sin valor predeterminado.</mark> |
+| <mark>"valor"</mark> | <mark>Valor por defecto.</mark> |
+| <mark>#FIXED "valor"</mark> | <mark>Valor fijo, también predeterminado si se omite.</mark> |
 
 ID debe ser único; IDREF referencia un ID existente, sin restringir por sí solo el tipo de elemento. DTD no permite imponer directamente un rango numérico a `#PCDATA`.
 
@@ -762,7 +762,7 @@ ID debe ser único; IDREF referencia un ID existente, sin restringir por sí sol
 | Faceta | Función |
 | --- | --- |
 | <mark>enumeration</mark> | <mark>Conjunto de valores permitidos.</mark> |
-| <mark>pattern</mark> | <mark>Restricción léxica mediante expresión regular XSD; `[A-Z]{2}` expresa dos letras mayúsculas y `[0-9]{3}` tres dígitos. Las expresiones XSD tienen reglas propias, distintas de las de JavaScript.</mark> |
+| <mark>pattern</mark> | <mark>Restricción léxica mediante expresión regular XSD</mark>; <mark>`[A-Z]{2}` expresa dos letras mayúsculas</mark> y <mark>`[0-9]{3}` tres dígitos</mark>. Las expresiones XSD tienen <mark>reglas propias, distintas de las de JavaScript</mark>. |
 | <mark>length / minLength / maxLength</mark> | <mark>Longitud exacta o límites.</mark> |
 | <mark>minInclusive / maxInclusive</mark> | <mark>Límites incluidos.</mark> |
 | <mark>`xs:minExclusive` / `xs:maxExclusive`</mark> | <mark>Límites inferior / superior excluidos.</mark> |
@@ -777,23 +777,23 @@ ID debe ser único; IDREF referencia un ID existente, sin restringir por sí sol
 
 | Construcción | Función |
 | --- | --- |
-| `xs:include` | Incorpora esquemas de namespace compatible. |
-| `xs:import` | Importa componentes de otro namespace. |
-| `xs:extension` | Amplía un tipo base. |
-| `xs:restriction` | Restringe valores o estructuras. |
-| `xs:unique` | Unicidad de valores presentes. |
-| `xs:key` | Presencia y unicidad de campos. |
-| `xs:keyref` | Referencia a una clave declarada. |
+| <mark>`xs:include`</mark> | <mark>Incorpora esquemas de namespace compatible.</mark> |
+| <mark>`xs:import`</mark> | <mark>Importa componentes de otro namespace.</mark> |
+| <mark>`xs:extension`</mark> | <mark>Amplía un tipo base.</mark> |
+| <mark>`xs:restriction`</mark> | <mark>Restringe valores o estructuras.</mark> |
+| <mark>`xs:unique`</mark> | <mark>Unicidad de valores presentes.</mark> |
+| <mark>`xs:key`</mark> | <mark>Presencia y unicidad de campos.</mark> |
+| <mark>`xs:keyref`</mark> | <mark>Referencia a una clave declarada.</mark> |
 | <mark>`mixed="true"`</mark> | <mark>Texto intercalado con elementos en tipo complejo.</mark> |
-| `simpleContent` | Añade atributos a contenido simple conforme a sus reglas. |
+| <mark>`simpleContent`</mark> | <mark>Añade atributos a contenido simple conforme a sus reglas.</mark> |
 
 | Criterio | DTD | XSD |
 | --- | --- | --- |
-| Sintaxis | Propia de DTD. | XML. |
-| Tipos de datos | Limitados. | Amplios tipos y facetas. |
-| Namespaces | Sin modelo de nombres expandidos. | Soporte integrado. |
-| Cardinalidad | ?, * y +. | Límites numéricos. |
-| Identidad | ID e IDREF. | También key, unique y keyref. |
+| <mark>Sintaxis</mark> | <mark>Propia de DTD.</mark> | <mark>XML.</mark> |
+| <mark>Tipos de datos</mark> | <mark>Limitados.</mark> | <mark>Amplios tipos y facetas.</mark> |
+| <mark>Namespaces</mark> | <mark>Sin modelo de nombres expandidos.</mark> | <mark>Soporte integrado.</mark> |
+| <mark>Cardinalidad</mark> | <mark>?, * y +.</mark> | <mark>Límites numéricos.</mark> |
+| <mark>Identidad</mark> | <mark>ID e IDREF.</mark> | <mark>También key, unique y keyref.</mark> |
 
 RELAX NG es otro lenguaje de esquemas; Schematron expresa reglas mediante aserciones, habitualmente XPath.
 
@@ -805,16 +805,16 @@ RELAX NG es otro lenguaje de esquemas; Schematron expresa reglas mediante aserci
 
 | Expresión | Significado |
 | --- | --- |
-| `/` | Nodo raíz del documento, no necesariamente el elemento raíz. |
-| `/alumnos/alumno` | Ruta absoluta de elementos. |
-| alumno | Hijos alumno del contexto actual. |
-| `//alumno` | Elementos alumno descendientes del documento, en esta expresión absoluta. |
-| `. / ..` | Nodo actual / padre. |
+| <mark>`/`</mark> | <mark>Nodo raíz del documento, no necesariamente el elemento raíz.</mark> |
+| <mark>`/alumnos/alumno`</mark> | <mark>Ruta absoluta de elementos.</mark> |
+| <mark>alumno</mark> | <mark>Hijos alumno del contexto actual.</mark> |
+| <mark>`//alumno`</mark> | <mark>Elementos alumno descendientes del documento, en esta expresión absoluta.</mark> |
+| <mark>`. / ..`</mark> | <mark>Nodo actual / padre.</mark> |
 | <mark>`@id`</mark> | <mark>Atributo id del contexto.</mark> |
 | <mark>`* / @*`</mark> | <mark>Elementos / atributos cualesquiera del eje correspondiente.</mark> |
 | <mark>`text()`</mark> | <mark>Nodos de texto del eje correspondiente.</mark> |
-| `node()` | Nodos de cualquier tipo admitido por el eje. |
-| `[expresión]` | Predicado que filtra la selección. |
+| <mark>`node()`</mark> | <mark>Nodos de cualquier tipo admitido por el eje.</mark> |
+| <mark>`[expresión]`</mark> | <mark>Predicado que filtra la selección.</mark> |
 | <mark>`a \| b`</mark> | <mark>Unión de conjuntos de nodos en XPath 1.0.</mark> |
 
 | XPath 1.0 | Resultado |
@@ -840,17 +840,17 @@ RELAX NG es otro lenguaje de esquemas; Schematron expresa reglas mediante aserci
 
 | Eje | Dirección |
 | --- | --- |
-| child | Hijos. |
-| parent | Padre. |
+| <mark>child</mark> | <mark>Hijos.</mark> |
+| <mark>parent</mark> | <mark>Padre.</mark> |
 | <mark>descendant</mark> | <mark>Descendientes, sin incluir el propio nodo.</mark> |
-| ancestor | Ancestros. |
+| <mark>ancestor</mark> | <mark>Ancestros.</mark> |
 | <mark>descendant-or-self</mark> | <mark>Descendientes y propio nodo.</mark> |
 | <mark>ancestor-or-self</mark> | <mark>Ancestros y propio nodo.</mark> |
 | <mark>following-sibling</mark> | <mark>Hermanos posteriores.</mark> |
 | <mark>preceding-sibling</mark> | <mark>Hermanos anteriores.</mark> |
 | <mark>`following / preceding`</mark> | <mark>Nodos posteriores / anteriores según definición del eje.</mark> |
 | <mark>self</mark> | <mark>Nodo actual.</mark> |
-| attribute | Atributos. |
+| <mark>attribute</mark> | <mark>Atributos.</mark> |
 | <mark>namespace</mark> | <mark>Nodos de namespace en XPath 1.0.</mark> |
 
 | Expresión | Resultado |
@@ -912,12 +912,12 @@ flowchart TD
 
 | Construcción XSLT 1.0 | Función |
 | --- | --- |
-| xsl:stylesheet / xsl:transform | Raíz de la hoja. |
+| <mark>xsl:stylesheet / xsl:transform</mark> | <mark>Raíz de la hoja.</mark> |
 | <mark>xsl:template match</mark> | <mark>Plantilla aplicable a nodos que coinciden con patrón.</mark> |
 | <mark>xsl:apply-templates select</mark> | <mark>Procesa nodos seleccionados mediante plantillas.</mark> |
-| xsl:value-of select | Genera el valor textual de una expresión; en 1.0, primer nodo de un conjunto convertido a cadena. |
+| <mark>xsl:value-of select</mark> | <mark>Genera el valor textual de una expresión; en 1.0, primer nodo de un conjunto convertido a cadena.</mark> |
 | <mark>xsl:for-each select</mark> | <mark>Itera sobre nodos seleccionados.</mark> |
-| xsl:sort | Ordena nodos; precede al contenido de iteración o aplicación. |
+| <mark>xsl:sort</mark> | <mark>Ordena nodos; precede al contenido de iteración o aplicación.</mark> |
 | <mark>xsl:if test</mark> | <mark>Genera contenido si la condición es verdadera.</mark> |
 | <mark>xsl:choose / when / otherwise</mark> | <mark>Selección condicional.</mark> |
 | xsl:variable / xsl:param | Vinculación de valor y parámetro. |
@@ -979,18 +979,18 @@ return <aprobado>{data($a/nombre)}</aprobado>
 | DOM | Construye árbol navegable y modificable en memoria. |
 | SAX | Procesamiento por eventos push, adecuado para lectura secuencial. |
 | StAX | Procesamiento pull; la aplicación solicita eventos. |
-| <mark>XPath</mark> | <mark>Selección y evaluación de expresiones sobre modelo de datos.</mark> |
+| XPath | Selección y evaluación de expresiones sobre modelo de datos. |
 | XSLT | Transformación mediante plantillas y expresiones. |
 | XQuery | Consultas y construcción de resultados. |
 
 | API Java | Función |
 | --- | --- |
-| JAXP | Infraestructura de análisis, validación, XPath y transformación. |
-| DocumentBuilder | Analiza documentos para obtener un DOM. |
-| SAXParser | Analiza mediante eventos y manejadores. |
-| XMLStreamReader | Lee eventos StAX bajo demanda. |
-| Transformer | Transforma una fuente en un resultado; API TrAX de JAXP. |
-| JAXB / Jakarta XML Binding | Vincula XML con clases del dominio. |
+| <mark>JAXP</mark> | <mark>Infraestructura de análisis, validación, XPath y transformación.</mark> |
+| <mark>DocumentBuilder</mark> | <mark>Analiza documentos para obtener un DOM.</mark> |
+| <mark>SAXParser</mark> | <mark>Analiza mediante eventos y manejadores.</mark> |
+| <mark>XMLStreamReader</mark> | <mark>Lee eventos StAX bajo demanda.</mark> |
+| <mark>Transformer</mark> | <mark>Transforma una fuente en un resultado; API TrAX de JAXP.</mark> |
+| <mark>JAXB / Jakarta XML Binding</mark> | <mark>Vincula XML con clases del dominio.</mark> |
 
 <mark>DOM construye un árbol; SAX emite eventos (push); StAX permite lectura secuencial controlada por la aplicación (pull).</mark> JAXB vincula objetos y XML; `xjc` genera clases desde esquemas. Desde JDK 11 requiere dependencias externas. En Java SE, `java.xml` contiene DOM, SAX, StAX, XPath y JAXP. Xerces procesa XML; Xalan transforma XSLT; Apache FOP procesa XSL-FO. En .NET, XmlReader lee secuencialmente; XmlDocument y XDocument ofrecen árbol; XmlSerializer vincula objetos.
 
@@ -1004,9 +1004,9 @@ return <aprobado>{data($a/nombre)}</aprobado>
 | MathML | Representación de expresiones matemáticas. |
 | RSS 2.0 / Atom | Sindicación y publicación de novedades. |
 | SOAP / WSDL | Mensajes y descripción de servicios. |
-| <mark>XSL-FO</mark> | <mark>Documentos de presentación paginada.</mark> |
+| XSL-FO | Documentos de presentación paginada. |
 | XLink / XPointer | Enlaces y referencias a fragmentos XML. |
-| <mark>RDF/XML</mark> | <mark>Serialización XML de datos RDF.</mark> |
+| RDF/XML | Serialización XML de datos RDF. |
 | XML Signature / XML Encryption | Firma y cifrado de datos XML. |
 | ODF / OOXML | Formatos de documentos ofimáticos empaquetados con XML y otros recursos. |
 
@@ -1038,27 +1038,27 @@ SKOS (Simple Knowledge Organization System) es un vocabulario RDF para represent
 
 | Tipo primitivo | Ejemplos |
 | --- | --- |
-| string | "Ana" |
-| number | 8, 8.5, NaN |
-| bigint | 123n |
-| boolean | true, false |
-| undefined | Variable sin valor asignado. |
+| <mark>string</mark> | <mark>"Ana"</mark> |
+| <mark>number</mark> | <mark>8, 8.5, NaN</mark> |
+| <mark>bigint</mark> | <mark>123n</mark> |
+| <mark>boolean</mark> | <mark>true, false</mark> |
+| <mark>undefined</mark> | <mark>Variable sin valor asignado.</mark> |
 | <mark>null</mark> | <mark>Ausencia explícita de valor.</mark> |
-| symbol | Identificador simbólico único. |
+| <mark>symbol</mark> | <mark>Identificador simbólico único.</mark> |
 
 | Expresión JavaScript | Resultado |
 | --- | --- |
 | `2 ** 3` | 8 |
 | `7 % 3` | 1 |
 | `5 / 2` | 2.5 |
-| `1 + "2"` | "12" |
-| `"5" - 2` | 3 |
-| `Boolean("false")` | true |
-| `0 == false` | true |
+| <mark>`1 + "2"`</mark> | <mark>"12"</mark> |
+| <mark>`"5" - 2`</mark> | <mark>3</mark> |
+| <mark>`Boolean("false")`</mark> | <mark>true</mark> |
+| <mark>`0 == false`</mark> | <mark>true</mark> |
 | <mark>`0 === false`</mark> | <mark>false</mark> |
-| `0 \|\| 7` | 7 |
+| <mark>`0 \|\| 7`</mark> | <mark>7</mark> |
 | `0 ?? 7` | 0 |
-| <mark>`null ?? 7`</mark> | <mark>7</mark> |
+| `null ?? 7` | 7 |
 | `typeof NaN` | "number" |
 | `Number.isNaN(NaN)` | true |
 | `3 << 1` | 6 |
@@ -1071,16 +1071,16 @@ SKOS (Simple Knowledge Organization System) es un vocabulario RDF para represent
 
 | Método | Operación |
 | --- | --- |
-| push / pop | Añadir o extraer al final; modifican el array. |
-| unshift / shift | Añadir o extraer al principio; modifican el array. |
-| slice(inicio, fin) | Copia superficial de intervalo; fin excluido. |
-| splice(inicio, cantidad, ...) | Elimina, inserta o reemplaza; modifica el array. |
-| sort / reverse | Ordena o invierte el array original. |
-| includes / indexOf | Comprueba presencia o localiza posición. |
-| `find` / `findIndex` | Primer valor que cumple (o `undefined`) / su índice (o −1). |
-| every / some | Todos o algún elemento cumplen una condición. |
-| forEach | Ejecuta una función por elemento; no devuelve un array transformado. |
-| join | Une representaciones en una cadena. |
+| <mark>push / pop</mark> | <mark>Añadir o extraer al final; modifican el array.</mark> |
+| <mark>unshift / shift</mark> | <mark>Añadir o extraer al principio; modifican el array.</mark> |
+| <mark>slice(inicio, fin)</mark> | <mark>Copia superficial de intervalo; fin excluido.</mark> |
+| <mark>splice(inicio, cantidad, ...)</mark> | <mark>Elimina, inserta o reemplaza; modifica el array.</mark> |
+| <mark>sort / reverse</mark> | <mark>Ordena o invierte el array original.</mark> |
+| <mark>includes / indexOf</mark> | <mark>Comprueba presencia o localiza posición.</mark> |
+| <mark>`find` / `findIndex`</mark> | <mark>Primer valor que cumple (o `undefined`) / su índice (o −1).</mark> |
+| <mark>every / some</mark> | <mark>Todos o algún elemento cumplen una condición.</mark> |
+| <mark>forEach</mark> | <mark>Ejecuta una función por elemento; no devuelve un array transformado.</mark> |
+| <mark>join</mark> | <mark>Une representaciones en una cadena.</mark> |
 
 | Método | Operación |
 | --- | --- |
@@ -1093,13 +1093,13 @@ SKOS (Simple Knowledge Organization System) es un vocabulario RDF para represent
 
 | Expresión regular ECMAScript | Significado |
 | --- | --- |
-| <mark>^ / $</mark> | <mark>Inicio / final según los modos aplicados.</mark> |
-| <mark>[ABC] / [^ABC]</mark> | <mark>Clase de caracteres / clase negada.</mark> |
-| <mark>x? / x* / x+</mark> | <mark>Cero o uno / cero o más / uno o más.</mark> |
-| <mark>x{2,4}</mark> | <mark>Entre dos y cuatro repeticiones.</mark> |
-| <mark>(x) / (?:x)</mark> | <mark>Grupo de captura / grupo sin captura.</mark> |
-| <mark>`a\|b`</mark> | <mark>Alternativa.</mark> |
-| <mark>g / i / m / u</mark> | <mark>Indicadores global, insensible a mayúsculas, multilínea y Unicode.</mark> |
+| ^ / $ | Inicio / final según los modos aplicados. |
+| [ABC] / [^ABC] | Clase de caracteres / clase negada. |
+| x? / x* / x+ | Cero o uno / cero o más / uno o más. |
+| x{2,4} | Entre dos y cuatro repeticiones. |
+| (x) / (?:x) | Grupo de captura / grupo sin captura. |
+| `a\|b` | Alternativa. |
+| g / i / m / u | Indicadores global, insensible a mayúsculas, multilínea y Unicode. |
 
 `RegExp.test()` devuelve booleano; `exec()` coincidencia o null. Los indicadores `g` y `y` pueden modificar `lastIndex`.
 
@@ -1107,11 +1107,11 @@ SKOS (Simple Knowledge Organization System) es un vocabulario RDF para represent
 
 | API | Función |
 | --- | --- |
-| document.getElementById | Busca por identificador; devuelve elemento o null. |
+| <mark>document.getElementById</mark> | <mark>Busca por identificador; devuelve elemento o null.</mark> |
 | <mark>document.querySelector</mark> | <mark>Primer elemento que coincide con selector CSS.</mark> |
-| document.querySelectorAll | NodeList estática de coincidencias. |
-| document.createElement | Crea elemento. |
-| nodeValue | Valor de un nodo de texto, comentario o atributo; en nodos de elemento devuelve null. |
+| <mark>document.querySelectorAll</mark> | <mark>NodeList estática de coincidencias.</mark> |
+| <mark>document.createElement</mark> | <mark>Crea elemento.</mark> |
+| <mark>nodeValue</mark> | <mark>Valor de un nodo de texto, comentario o atributo; en nodos de elemento devuelve null.</mark> |
 | textContent | Consulta o establece el contenido textual de un nodo, incluido el de sus descendientes cuando corresponde. |
 | innerHTML | Interpreta marcado; no debe recibir entradas no confiables sin tratamiento apropiado. |
 | append / remove | Añade o elimina nodos. |
@@ -1120,11 +1120,11 @@ SKOS (Simple Knowledge Organization System) es un vocabulario RDF para represent
 
 | Propiedad o método | Resultado |
 | --- | --- |
-| document.documentElement | Elemento raíz. |
-| parentNode / parentElement | Nodo padre / padre si es elemento. |
-| childNodes / children | Nodos hijos / hijos elemento. |
-| firstChild / firstElementChild | Primer nodo / primer elemento hijo. |
-| getElementsByTagName / getElementsByClassName | HTMLCollection viva en el DOM HTML. |
+| <mark>document.documentElement</mark> | <mark>Elemento raíz.</mark> |
+| <mark>parentNode / parentElement</mark> | <mark>Nodo padre / padre si es elemento.</mark> |
+| <mark>childNodes / children</mark> | <mark>Nodos hijos / hijos elemento.</mark> |
+| <mark>firstChild / firstElementChild</mark> | <mark>Primer nodo / primer elemento hijo.</mark> |
+| <mark>getElementsByTagName / getElementsByClassName</mark> | <mark>HTMLCollection viva en el DOM HTML.</mark> |
 | document.getElementsByName | NodeList viva de elementos con nombre correspondiente. |
 | querySelectorAll | NodeList estática. |
 | getAttribute / setAttribute | Lectura y escritura de atributos. |
@@ -1132,11 +1132,11 @@ SKOS (Simple Knowledge Organization System) es un vocabulario RDF para represent
 
 | Evento | Momento habitual |
 | --- | --- |
-| input | Cambio del valor por interacción. |
-| change | Confirmación del cambio según el control. |
-| focus / blur | Obtención / pérdida de foco; no burbujean. |
-| focusin / focusout | Alternativas que burbujean. |
-| keydown / keyup | Pulsación / liberación de tecla. |
+| <mark>input</mark> | <mark>Cambio del valor por interacción.</mark> |
+| <mark>change</mark> | <mark>Confirmación del cambio según el control.</mark> |
+| <mark>focus / blur</mark> | <mark>Obtención / pérdida de foco; no burbujean.</mark> |
+| <mark>focusin / focusout</mark> | <mark>Alternativas que burbujean.</mark> |
+| <mark>keydown / keyup</mark> | <mark>Pulsación / liberación de tecla.</mark> |
 | submit | Intento de envío de formulario conforme a las reglas de validación. |
 | DOMContentLoaded | Análisis de documento y ejecución de scripts diferidos pertinentes completados. |
 | load | Carga completada del recurso correspondiente. |
@@ -1157,19 +1157,19 @@ boton.addEventListener("click", () => {
 
 | Forma de carga | Comportamiento habitual |
 | --- | --- |
-| script clásico externo sin atributos | Puede bloquear análisis hasta descarga y ejecución. |
-| defer | Descarga en paralelo y ejecución tras análisis, antes de DOMContentLoaded, en orden documental. |
-| async | Descarga en paralelo y ejecución cuando esté listo, sin garantizar orden entre scripts. |
-| type="module" | Módulo ECMAScript; ejecución diferida por defecto y ámbito de módulo. |
+| <mark>script clásico externo sin atributos</mark> | <mark>Puede bloquear análisis hasta descarga y ejecución.</mark> |
+| <mark>defer</mark> | <mark>Descarga en paralelo y ejecución tras análisis, antes de DOMContentLoaded, en orden documental.</mark> |
+| <mark>async</mark> | <mark>Descarga en paralelo y ejecución cuando esté listo, sin garantizar orden entre scripts.</mark> |
+| <mark>type="module"</mark> | <mark>Módulo ECMAScript; ejecución diferida por defecto y ámbito de módulo.</mark> |
 
 <mark>`import` y `export` comparten miembros entre módulos. El event loop ejecuta tareas y microtareas; las reacciones de promesas se ejecutan después del código síncrono actual. Una Promise puede estar pending, fulfilled o rejected.</mark>
 
 | Método | Comportamiento |
 | --- | --- |
-| `then` / `catch` / `finally` | Cumplimiento / rechazo / finalización. |
-| `Promise.all` | Devuelve todos los valores en orden de entrada o rechaza cuando alguna promesa rechaza. |
-| `Promise.allSettled` | Espera todos los resultados y devuelve en orden de entrada los estados con su valor o causa de rechazo. |
-| `Promise.race` | Adopta el primer cumplimiento o rechazo. Con un iterable vacío queda pendiente. |
+| <mark>`then` / `catch` / `finally`</mark> | <mark>Cumplimiento / rechazo / finalización.</mark> |
+| <mark>`Promise.all`</mark> | <mark>Devuelve todos los valores en orden de entrada o rechaza cuando alguna promesa rechaza.</mark> |
+| <mark>`Promise.allSettled`</mark> | <mark>Espera todos los resultados y devuelve en orden de entrada los estados con su valor o causa de rechazo.</mark> |
+| <mark>`Promise.race`</mark> | <mark>Adopta el primer cumplimiento o rechazo. Con un iterable vacío queda pendiente.</mark> |
 | <mark>`Promise.any`</mark> | <mark>Se cumple con el primer resultado satisfactorio. Rechaza con `AggregateError` si todas las promesas rechazan o el iterable está vacío.</mark> |
 
 <mark>`async` devuelve promesa; `await` suspende la continuación de la función. El rechazo de una promesa combinada no cancela otras operaciones.</mark>
@@ -1238,19 +1238,19 @@ Cookies HttpOnly no son accesibles mediante scripts ordinarios; Secure limita en
 
 | Tecnología | Contexto |
 | --- | --- |
-| <mark>CGI</mark> | <mark>Interfaz histórica entre servidor y programa externo.</mark> |
+| CGI | Interfaz histórica entre servidor y programa externo. |
 | FastCGI | Mantiene procesos para atender múltiples solicitudes. |
 | PHP | Lenguaje frecuente en servidor; ejecución mediante intérprete y entorno web. |
 | Servlet / JSP / Jakarta Faces | Componentes y vistas Java. |
 | ASP.NET Core / Razor | Aplicaciones web .NET. |
 | Python | WSGI / ASGI; Django, Flask o FastAPI. |
-| <mark>JavaScript / TypeScript</mark> | <mark>Node.js y otros runtimes; frameworks como Express.</mark> |
+| JavaScript / TypeScript | Node.js y otros runtimes; frameworks como Express. |
 | Ruby | Frameworks como Ruby on Rails, que aplica la arquitectura MVC. |
 | Go (Golang) | Lenguaje compilado de propósito general, utilizado en servidores HTTP, servicios concurrentes y herramientas de infraestructura. |
 
 | Lenguaje | Rasgos y uso web |
 | --- | --- |
-| <mark>JavaScript</mark> | <mark>Cliente y servidor; objetos, eventos y asincronía.</mark> |
+| JavaScript | Cliente y servidor; objetos, eventos y asincronía. |
 | TypeScript | Extiende JavaScript con tipos estáticos; se transforma en JavaScript. |
 | PHP | Servidor, integración con plantillas y datos. |
 | Python | Servidor, automatización y APIs. |
@@ -1266,7 +1266,7 @@ Python usa sangría para bloques, listas indexadas desde cero, diccionarios por 
 
 | Lenguaje | Gestor o sistema de paquetes | Frameworks |
 | --- | --- | --- |
-| <mark>PHP</mark> | <mark>Composer, composer.json</mark> | <mark>Laravel, Symfony</mark> |
+| PHP | Composer, composer.json | Laravel, Symfony |
 | Ruby | RubyGems, Bundler, Gemfile | Rails |
 | Python | pip, PyPI, pyproject.toml y requirements | Django, Flask, FastAPI |
 | Perl | CPAN y clientes asociados | Catalyst |
@@ -1286,10 +1286,10 @@ Python usa sangría para bloques, listas indexadas desde cero, diccionarios por 
 
 | Pila | Componentes característicos |
 | --- | --- |
-| LAMP | Linux, Apache, MySQL/MariaDB, PHP habitualmente. |
-| LEMP | Linux, Nginx, MySQL/MariaDB, PHP habitualmente. |
-| WAMP / MAMP | Entorno equivalente en Windows / macOS. |
-| XAMPP | Distribución multiplataforma con Apache, MariaDB, PHP y Perl. |
+| <mark>LAMP</mark> | <mark>Linux, Apache, MySQL/MariaDB, PHP habitualmente.</mark> |
+| <mark>LEMP</mark> | <mark>Linux, Nginx, MySQL/MariaDB, PHP habitualmente.</mark> |
+| <mark>WAMP / MAMP</mark> | <mark>Entorno equivalente en Windows / macOS.</mark> |
+| <mark>XAMPP</mark> | <mark>Distribución multiplataforma con Apache, MariaDB, PHP y Perl.</mark> |
 | <mark>MEAN</mark> | <mark>MongoDB, Express, Angular y Node.js.</mark> |
 | <mark>MERN</mark> | <mark>MongoDB, Express, React, Node.js.</mark> |
 | <mark>MEVN</mark> | <mark>MongoDB, Express, Vue, Node.js.</mark> |
@@ -1302,20 +1302,20 @@ Python usa sangría para bloques, listas indexadas desde cero, diccionarios por 
 
 | Función | Operación |
 | --- | --- |
-| sort / rsort | Ordenación por valor, reasignando índices. |
-| asort / arsort | Ordenación por valor, conservando claves. |
-| ksort / krsort | Ordenación por clave. |
+| <mark>sort / rsort</mark> | <mark>Ordenación por valor, reasignando índices.</mark> |
+| <mark>asort / arsort</mark> | <mark>Ordenación por valor, conservando claves.</mark> |
+| <mark>ksort / krsort</mark> | <mark>Ordenación por clave.</mark> |
 | <mark>isset</mark> | <mark>Comprueba si existe y no es null.</mark> |
-| count | Número de elementos. |
+| <mark>count</mark> | <mark>Número de elementos.</mark> |
 
 | Superglobal | Información |
 | --- | --- |
-| $_GET / $_POST | Parámetros de consulta / datos de formulario POST según codificación. |
-| $_FILES | Información de archivos enviados. |
-| $_COOKIE | Cookies recibidas. |
-| $_SESSION | Datos de sesión tras su inicialización correspondiente. |
-| $_SERVER | Información de servidor y petición. |
-| $_REQUEST | Combinación dependiente de configuración; no sustituye elegir origen explícito. |
+| <mark>$_GET / $_POST</mark> | <mark>Parámetros de consulta / datos de formulario POST según codificación.</mark> |
+| <mark>$_FILES</mark> | <mark>Información de archivos enviados.</mark> |
+| <mark>$_COOKIE</mark> | <mark>Cookies recibidas.</mark> |
+| <mark>$_SESSION</mark> | <mark>Datos de sesión tras su inicialización correspondiente.</mark> |
+| <mark>$_SERVER</mark> | <mark>Información de servidor y petición.</mark> |
+| <mark>$_REQUEST</mark> | <mark>Combinación dependiente de configuración; no sustituye elegir origen explícito.</mark> |
 
 ```php
 <?php
@@ -1351,10 +1351,10 @@ En PHP, `include` incorpora y ejecuta un archivo; si no puede cargarlo, emite un
 | MySQLi | Acceso procedural u orientado a objetos a MySQL. |
 | `mysqli_connect()` | Conectar. |
 | `mysqli_query()` | Ejecutar sentencia; SELECT devuelve resultado si tiene éxito. |
-| <mark>`mysqli_fetch_assoc()`</mark> | <mark>Siguiente fila como array asociativo.</mark> |
-| <mark>PDO</mark> | <mark>Interfaz de acceso a distintos motores mediante drivers.</mark> |
+| `mysqli_fetch_assoc()` | Siguiente fila como array asociativo. |
+| PDO | Interfaz de acceso a distintos motores mediante drivers. |
 | mod_php | PHP en procesos Apache. |
-| <mark>PHP-FPM</mark> | <mark>FastCGI Process Manager: pools de procesos PHP; recibe FastCGI.</mark> |
+| PHP-FPM | FastCGI Process Manager: pools de procesos PHP; recibe FastCGI. |
 
 Se emplean sentencias preparadas para entradas externas. Laravel usa Eloquent como ORM y Symfony puede integrar Doctrine. Migraciones versionan esquema, seeders insertan datos iniciales y factories crean datos de prueba. Artisan es la CLI de Laravel; `php artisan migrate` ejecuta migraciones pendientes. `ShouldBroadcast` identifica eventos para difusión a clientes.
 
@@ -1364,11 +1364,11 @@ Se emplean sentencias preparadas para entradas externas. Laravel usa Eloquent co
 
 | Modelo | Características |
 | --- | --- |
-| Web tradicional | Acceso desde navegador y URL; instalación no necesaria. |
-| PWA | Aplicación web con capacidades progresivas según navegador y plataforma. |
-| Nativa | Utiliza SDK y APIs específicos de plataforma. |
-| Híbrida | Interfaz web dentro de un contenedor nativo. |
-| Multiplataforma | Comparte parte de código o lógica entre plataformas, con adaptaciones. |
+| <mark>Web tradicional</mark> | <mark>Acceso desde navegador y URL; instalación no necesaria.</mark> |
+| <mark>PWA</mark> | <mark>Aplicación web con capacidades progresivas según navegador y plataforma.</mark> |
+| <mark>Nativa</mark> | <mark>Utiliza SDK y APIs específicos de plataforma.</mark> |
+| <mark>Híbrida</mark> | <mark>Interfaz web dentro de un contenedor nativo.</mark> |
+| <mark>Multiplataforma</mark> | <mark>Comparte parte de código o lógica entre plataformas, con adaptaciones.</mark> |
 
 <mark>PWA (Progressive Web Application) puede utilizar manifiesto, Service Worker y caché para instalación y funciones offline según plataforma. Service Worker requiere contexto seguro salvo excepciones de desarrollo local. Angular (desde versión 2) usa TypeScript; AngularJS 1.x usa JavaScript. React es una biblioteca de UI; Vue, un framework progresivo.</mark>
 
@@ -1376,13 +1376,13 @@ Angular incorpora componentes, inyección de dependencias y bloques de control e
 
 | Tecnología | Característica |
 | --- | --- |
-| Ionic | Componentes web para interfaces con diseño móvil. |
-| Capacitor / Apache Cordova | Ejecutan la interfaz web en una vista integrada (WebView). Los complementos exponen funciones nativas, como la cámara, a JavaScript. |
-| Flutter | Framework multiplataforma de Google con Dart. |
-| NativeScript | Interfaces nativas para móviles mediante JavaScript o TypeScript. |
+| <mark>Ionic</mark> | <mark>Componentes web para interfaces con diseño móvil.</mark> |
+| <mark>Capacitor / Apache Cordova</mark> | <mark>Ejecutan la interfaz web en una vista integrada (WebView). Los complementos exponen funciones nativas, como la cámara, a JavaScript.</mark> |
+| <mark>Flutter</mark> | <mark>Framework multiplataforma de Google con Dart.</mark> |
+| <mark>NativeScript</mark> | <mark>Interfaces nativas para móviles mediante JavaScript o TypeScript.</mark> |
 | <mark>React Native</mark> | <mark>Interfaces nativas mediante JavaScript/TypeScript.</mark> |
-| .NET MAUI | Desarrollo multiplataforma .NET. |
-| Material Design | Sistema de diseño de Google, no lenguaje. |
+| <mark>.NET MAUI</mark> | <mark>Desarrollo multiplataforma .NET.</mark> |
+| <mark>Material Design</mark> | <mark>Sistema de diseño de Google, no lenguaje.</mark> |
 
 Web Push, APNs y FCM entregan notificaciones sujetas a permisos y restricciones; no requieren polling periódico del servidor de aplicación.
 

@@ -67,7 +67,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-<mark>El nivel conceptual es independiente del SGBD. El diseño lógico depende del modelo de datos seleccionado, pero puede mantenerse independiente de un producto concreto. El físico incorpora decisiones del producto y del entorno de explotación.</mark>
+El <mark>nivel conceptual es independiente del SGBD</mark>. El <mark>diseño lógico depende del modelo de datos seleccionado</mark>, pero puede mantenerse <mark>independiente de un producto concreto</mark>. El <mark>físico incorpora decisiones del producto y del entorno de explotación</mark>.
 
 <mark>El diseño conceptual, lógico y físico describe decisiones de modelado. Los tres esquemas de [ANSI/SPARC](../bloque-02-tecnologia-basica/tema-05.md#21-arquitectura-de-tres-niveles) distinguen el nivel externo de las vistas de usuario, el esquema conceptual global y la organización interna del almacenamiento.</mark>
 
@@ -87,9 +87,9 @@ Una metodología establece actividades, técnicas y productos del diseño. Entre
 | Integración de vistas | Construye modelos de áreas de usuario y resuelve sus discrepancias en un esquema común. |
 | Mixto | Combina estrategias y refina el diseño de manera iterativa. |
 
-<mark>El modelo entidad-relación (ER), propuesto por Peter Chen en 1976, es una técnica de modelado conceptual. El modelo relacional, formulado por Edgar F. Codd en 1970, proporciona una base lógica para representar y operar sobre relaciones. Son conceptos complementarios, no metodologías incompatibles.</mark>
+El <mark>modelo entidad-relación (ER)</mark>, propuesto por <mark>Peter Chen en 1976</mark>, es una técnica de <mark>modelado conceptual</mark>. El <mark>modelo relacional</mark>, formulado por <mark>Edgar F. Codd en 1970</mark>, proporciona una <mark>base lógica</mark> para representar y operar sobre relaciones. Son <mark>conceptos complementarios, no metodologías incompatibles</mark>.
 
-<mark>Una <u>regla de negocio</u> expresa una condición del dominio que debe respetarse. Por ejemplo: «Cada expediente tiene exactamente un órgano responsable; un órgano puede tramitar cero o muchos expedientes». La regla define tanto el máximo como el mínimo de participación.</mark>
+Una <mark><u>regla de negocio</u> expresa una condición del dominio que debe respetarse</mark>. Por ejemplo: «Cada expediente tiene exactamente un órgano responsable; un órgano puede tramitar cero o muchos expedientes». La regla <mark>define tanto el máximo como el mínimo de participación</mark>.
 
 El proceso de modelado comprende:
 
@@ -119,11 +119,11 @@ No todas las reglas pueden implementarse con una clave o una restricción sencil
 
 | Técnica | Objeto de análisis |
 | --- | --- |
-| Modelo entidad-relación (ER) | Estructura y restricciones de los datos. |
-| Modelo entidad-relación extendido (EER) | Entidades, asociaciones, jerarquías y abstracciones semánticas. |
+| <mark>Modelo entidad-relación (ER)</mark> | <mark>Estructura y restricciones de los datos.</mark> |
+| <mark>Modelo entidad-relación extendido (EER)</mark> | <mark>Entidades, asociaciones, jerarquías y abstracciones semánticas.</mark> |
 | <mark>Diagrama de flujo de datos (DFD)</mark> | <mark>Procesos, entradas, salidas y almacenes de información.</mark> |
-| Diagrama de clases UML | Estructura estática de un sistema orientado a objetos. |
-| Diagrama de actividades UML | Comportamiento, actividades y flujos de control u objetos. |
+| <mark>Diagrama de clases UML</mark> | <mark>Estructura estática de un sistema orientado a objetos.</mark> |
+| <mark>Diagrama de actividades UML</mark> | <mark>Comportamiento, actividades y flujos de control u objetos.</mark> |
 
 RM/T (modelo relacional extendido de Codd): modelo semántico, distinto de Chen. UML permite representar estructuras y comportamientos, pero sus diagramas de clases y actividades no equivalen exactamente a ER y DFD.
 
@@ -135,10 +135,10 @@ RM/T (modelo relacional extendido de Codd): modelo semántico, distinto de Chen.
 
 | Elemento | Representación habitual | Ejemplo |
 | --- | --- | --- |
-| Entidad externa | Rectángulo | Ciudadano que entrega una solicitud. |
-| Proceso | Burbuja o rectángulo redondeado, según la notación | Registrar solicitud. |
-| Almacén | Líneas paralelas o rectángulo abierto, según la notación | Expedientes almacenados. |
-| Flujo de datos | Flecha rotulada con la información transportada | Número de expediente. |
+| <mark>Entidad externa</mark> | <mark>Rectángulo</mark> | <mark>Ciudadano que entrega una solicitud.</mark> |
+| <mark>Proceso</mark> | <mark>Burbuja o rectángulo redondeado, según la notación</mark> | <mark>Registrar solicitud.</mark> |
+| <mark>Almacén</mark> | <mark>Líneas paralelas o rectángulo abierto, según la notación</mark> | <mark>Expedientes almacenados.</mark> |
+| <mark>Flujo de datos</mark> | <mark>Flecha rotulada con la información transportada</mark> | <mark>Número de expediente.</mark> |
 
 Las notaciones de Yourdon/DeMarco y Gane-Sarson difieren en las formas de los procesos y almacenes. <mark>En Mermaid, los procesos pueden representarse mediante formas redondeadas, las entidades externas mediante rectángulos y los almacenes mediante cilindros identificados con códigos como D1. Las flechas representan flujos de datos.</mark>
 
@@ -240,12 +240,12 @@ En una descomposición del proceso 1, podrían distinguirse la validación de la
 
 | Conexión | Validez |
 | --- | --- |
-| Entidad externa y proceso | Sí. |
-| Proceso y proceso | Sí. |
-| Proceso y almacén | Sí. |
-| Entidad externa y almacén | No; necesita un proceso intermediario. |
-| Almacén y almacén | No; necesita un proceso intermediario. |
-| Entidad externa y entidad externa | Fuera del modelo de procesos del sistema. |
+| <mark>Entidad externa y proceso</mark> | <mark>Sí.</mark> |
+| <mark>Proceso y proceso</mark> | <mark>Sí.</mark> |
+| <mark>Proceso y almacén</mark> | <mark>Sí.</mark> |
+| <mark>Entidad externa y almacén</mark> | <mark>No; necesita un proceso intermediario.</mark> |
+| <mark>Almacén y almacén</mark> | <mark>No; necesita un proceso intermediario.</mark> |
+| <mark>Entidad externa y entidad externa</mark> | <mark>Fuera del modelo de procesos del sistema.</mark> |
 
 Todo proceso debe recibir información suficiente para generar sus salidas. Errores habituales: proceso con entradas sin salidas, con salidas sin entradas o con salidas que no pueden justificarse a partir de sus entradas. Los flujos de control y las entradas de otros mecanismos deben documentarse cuando procedan.
 
@@ -266,7 +266,7 @@ En sistemas que requieren control se añaden procesos y flujos de control. El pr
 | Representación | Pregunta que responde |
 | --- | --- |
 | ER | ¿Qué datos existen y cómo se asocian? |
-| <mark>DFD</mark> | <mark>¿Qué datos circulan, se almacenan o se transforman?</mark> |
+| DFD | ¿Qué datos circulan, se almacenan o se transforman? |
 | Flujograma | ¿En qué orden se ejecutan las instrucciones y decisiones? |
 
 ## 2. Modelo entidad-relación
@@ -291,7 +291,7 @@ Se distinguen dos clases de dependencia entre entidades:
 | Dependencia | Condición | Ejemplo |
 | --- | --- | --- |
 | <mark>En existencia</mark> | <mark>La entidad dependiente no puede existir sin la propietaria, aunque tenga identificador propio.</mark> | <mark>Factura con número único que, según la regla del sistema, exige un pedido.</mark> |
-| En identificación | La entidad dependiente necesita la clave de la propietaria para completar su identificación. | Ejemplar identificado por código de libro y número de ejemplar dentro del libro. |
+| <mark>En identificación</mark> | <mark>La entidad dependiente necesita la clave de la propietaria para completar su identificación.</mark> | <mark>Ejemplar identificado por código de libro y número de ejemplar dentro del libro.</mark> |
 
 La segunda presupone la primera en el modelo ER clásico, pero la primera no presupone la segunda. La relación identificadora transmite la clave de la propietaria al identificador de la entidad débil.
 
@@ -301,15 +301,15 @@ La segunda presupone la primera en el modelo ER clásico, pero la primera no pre
 
 | Tipo de atributo | Significado y ejemplo |
 | --- | --- |
-| Simple | Se trata como una unidad: código de expediente. |
-| Compuesto | Puede descomponerse: dirección en calle y localidad. |
-| Monovalorado | Admite como máximo un valor por ocurrencia: fecha de nacimiento. |
-| Multivalorado | Puede tener varios valores: teléfonos de un órgano. |
-| Almacenado | Se conserva directamente: fecha de nacimiento. |
+| <mark>Simple</mark> | <mark>Se trata como una unidad: código de expediente.</mark> |
+| <mark>Compuesto</mark> | <mark>Puede descomponerse: dirección en calle y localidad.</mark> |
+| <mark>Monovalorado</mark> | <mark>Admite como máximo un valor por ocurrencia: fecha de nacimiento.</mark> |
+| <mark>Multivalorado</mark> | <mark>Puede tener varios valores: teléfonos de un órgano.</mark> |
+| <mark>Almacenado</mark> | <mark>Se conserva directamente: fecha de nacimiento.</mark> |
 | <mark>Derivado</mark> | <mark>Puede calcularse: edad a partir de la fecha de nacimiento y la fecha de referencia.</mark> |
-| Identificador | Permite distinguir ocurrencias: código de expediente. |
-| Obligatorio | Debe tener al menos un valor: código de expediente. |
-| Opcional | Puede carecer de valor: fecha de resolución de un expediente abierto. |
+| <mark>Identificador</mark> | <mark>Permite distinguir ocurrencias: código de expediente.</mark> |
+| <mark>Obligatorio</mark> | <mark>Debe tener al menos un valor: código de expediente.</mark> |
+| <mark>Opcional</mark> | <mark>Puede carecer de valor: fecha de resolución de un expediente abierto.</mark> |
 
 Las clasificaciones son independientes. Un atributo puede ser simple, monovalorado y obligatorio al mismo tiempo. La atomicidad depende del uso previsto: una dirección puede ser un único texto si nunca se necesita acceder a sus partes, pero puede descomponerse si se buscan expedientes por municipio.
 
@@ -323,11 +323,11 @@ Una relación puede tener atributos propios. Si una persona participa en un expe
 
 | Grado | Ejemplo |
 | --- | --- |
-| Unario o recursivo | Un empleado supervisa a otros empleados. |
-| Binario | Un órgano tramita expedientes. |
-| Ternario | Un proveedor suministra un producto a un almacén. |
-| Cuaternario | Asociación entre cuatro tipos de entidad. |
-| N-ario | Asociación de grado N; se emplea también para generalizar asociaciones de grado superior a dos. |
+| <mark>Unario o recursivo</mark> | <mark>Un empleado supervisa a otros empleados.</mark> |
+| <mark>Binario</mark> | <mark>Un órgano tramita expedientes.</mark> |
+| <mark>Ternario</mark> | <mark>Un proveedor suministra un producto a un almacén.</mark> |
+| <mark>Cuaternario</mark> | <mark>Asociación entre cuatro tipos de entidad.</mark> |
+| <mark>N-ario</mark> | <mark>Asociación de grado N; se emplea también para generalizar asociaciones de grado superior a dos.</mark> |
 
 En una relación recursiva se indican los roles de cada participante: supervisor y subordinado, por ejemplo. <mark>En una relación ternaria, tres relaciones binarias independientes no siempre conservan el significado de la asociación original.</mark> Saber que un proveedor suministra un producto y trabaja con un almacén no demuestra que suministre ese producto a dicho almacén.
 
@@ -343,10 +343,10 @@ En una relación binaria entre A y B se formulan dos preguntas independientes: d
 
 | Correspondencia | Significado | Ejemplo |
 | --- | --- | --- |
-| 1∶1 (uno a uno) | Cada A se relaciona como máximo con un B y cada B como máximo con un A. | Persona y tarjeta de acceso, si no se admite más de una tarjeta por persona. |
-| 1∶N (uno a muchos) | Un A puede relacionarse con varios B, pero cada B con un solo A como máximo. | Departamento y empleado, si un empleado pertenece a un solo departamento. |
-| N∶1 (muchos a uno) | Un A se relaciona como máximo con un B, pero un B puede relacionarse con varios A. | Empleado y departamento, observados en el orden inverso. |
-| N∶M (muchos a muchos) | Cada A puede relacionarse con varios B y cada B con varios A. | Alumno y curso, si ambos admiten varias asociaciones. |
+| <mark>1∶1 (uno a uno)</mark> | <mark>Cada A se relaciona como máximo con un B y cada B como máximo con un A.</mark> | <mark>Persona y tarjeta de acceso, si no se admite más de una tarjeta por persona.</mark> |
+| <mark>1∶N (uno a muchos)</mark> | <mark>Un A puede relacionarse con varios B, pero cada B con un solo A como máximo.</mark> | <mark>Departamento y empleado, si un empleado pertenece a un solo departamento.</mark> |
+| <mark>N∶1 (muchos a uno)</mark> | <mark>Un A se relaciona como máximo con un B, pero un B puede relacionarse con varios A.</mark> | <mark>Empleado y departamento, observados en el orden inverso.</mark> |
+| <mark>N∶M (muchos a muchos)</mark> | <mark>Cada A puede relacionarse con varios B y cada B con varios A.</mark> | <mark>Alumno y curso, si ambos admiten varias asociaciones.</mark> |
 
 N y M representan máximos múltiples, no necesariamente iguales. N∶1 y 1∶N describen la misma asociación en sentidos opuestos. <mark>Un máximo de uno no implica obligatoriedad: el mínimo puede ser cero. Los pares de participación de Chen se leen junto a la propia entidad; en pata de gallo se lee el extremo opuesto.</mark> La transformación se basa en las dos reglas expresadas verbalmente.
 
@@ -376,10 +376,10 @@ Por ejemplo, un departamento puede existir antes de contratar a ningún empleado
 
 | Par | Significado | Ejemplo de regla |
 | --- | --- | --- |
-| (0,1) | Cero o uno: opcional y única. | Una persona puede carecer de tarjeta o tener una. |
-| (1,1) | Exactamente uno: obligatoria y única. | Una tarjeta debe pertenecer a una única persona. |
-| (0,N) | Cero, uno o muchos: opcional y múltiple. | Un departamento puede no tener empleados o tener varios. |
-| (1,N) | Uno o muchos: obligatoria y múltiple. | Un pedido debe contener al menos una línea y puede contener varias. |
+| <mark>(0,1)</mark> | <mark>Cero o uno: opcional y única.</mark> | <mark>Una persona puede carecer de tarjeta o tener una.</mark> |
+| <mark>(1,1)</mark> | <mark>Exactamente uno: obligatoria y única.</mark> | <mark>Una tarjeta debe pertenecer a una única persona.</mark> |
+| <mark>(0,N)</mark> | <mark>Cero, uno o muchos: opcional y múltiple.</mark> | <mark>Un departamento puede no tener empleados o tener varios.</mark> |
+| <mark>(1,N)</mark> | <mark>Uno o muchos: obligatoria y múltiple.</mark> | <mark>Un pedido debe contener al menos una línea y puede contener varias.</mark> |
 
 La notación mínimo-máximo permite también límites concretos. Por ejemplo, (2,5) exige entre dos y cinco participaciones; (3,3) exige exactamente tres; (0,3) admite hasta tres, incluida ninguna. N representa un máximo múltiple sin límite concreto especificado por el modelo, no una cantidad necesariamente infinita.
 
@@ -410,8 +410,8 @@ En pata de gallo, el extremo de VEHICULO expresa la cantidad de vehículos por t
 
 | Notación | Junto a TITULAR | Junto a VEHICULO |
 | --- | --- | --- |
-| <mark>Chen, mínimo-máximo de participación</mark> | <mark>(0,N)</mark> | <mark>(1,1)</mark> |
-| <mark>Pata de gallo</mark> | <mark>Exactamente uno (1..1).</mark> | <mark>Cero o muchos (0..N).</mark> |
+| Chen, mínimo-máximo de participación | (0,N) | (1,1) |
+| Pata de gallo | Exactamente uno (1..1). | Cero o muchos (0..N). |
 
 Ambas notaciones representan la misma regla con convenciones de lectura distintas (apartado 2.7).
 
@@ -421,19 +421,19 @@ Ambas notaciones representan la misma regla con convenciones de lectura distinta
 
 | Símbolo | Significado | Ejemplo |
 | --- | --- | --- |
-| Rectángulo simple | Entidad fuerte, con identificador propio. | DEPARTAMENTO. |
+| <mark>Rectángulo simple</mark> | <mark>Entidad fuerte, con identificador propio.</mark> | <mark>DEPARTAMENTO.</mark> |
 | <mark>Rectángulo doble</mark> | <mark>Entidad débil, cuya identificación necesita la entidad propietaria.</mark> | <mark>EJEMPLAR de un LIBRO.</mark> |
-| Rombo simple | Relación entre entidades. | Agrupa. |
+| <mark>Rombo simple</mark> | <mark>Relación entre entidades.</mark> | <mark>Agrupa.</mark> |
 | <mark>Rombo doble</mark> | <mark>Relación identificadora de una entidad débil.</mark> | <mark>LIBRO identifica a EJEMPLAR.</mark> |
-| Óvalo simple | Atributo sin marcas especiales; puede representar un atributo simple. | Nombre. |
+| <mark>Óvalo simple</mark> | <mark>Atributo sin marcas especiales; puede representar un atributo simple.</mark> | <mark>Nombre.</mark> |
 | <mark>Óvalo doble</mark> | <mark>Atributo multivalorado: admite varios valores por ocurrencia.</mark> | <mark>Teléfonos del departamento.</mark> |
 | <mark>Óvalo de contorno discontinuo</mark> | <mark>Atributo derivado: se obtiene a partir de otros datos.</mark> | <mark>Edad a partir de la fecha de nacimiento.</mark> |
-| Óvalo unido a otros óvalos | Atributo compuesto, formado por componentes. | Dirección: calle y ciudad. |
-| Nombre subrayado dentro del óvalo | Atributo identificador o componente de la clave. | id_depto. |
-| Nombre con subrayado discontinuo | Clave parcial de una entidad débil. | Número de ejemplar dentro de un libro. |
-| Línea simple | Conexión entre entidad y relación, o entre atributo y elemento al que pertenece. | DEPARTAMENTO — agrupa. |
-| Par (mínimo, máximo) junto a la entidad | Participación de cada ocurrencia de esa entidad. | (0,N): cero o muchas; (1,1): exactamente una. |
-| 1∶1, 1∶N o N∶M encima del rombo | Cardinalidad máxima o tipo de correspondencia. | 1∶N entre DEPARTAMENTO y EMPLEADO. |
+| <mark>Óvalo unido a otros óvalos</mark> | <mark>Atributo compuesto, formado por componentes.</mark> | <mark>Dirección: calle y ciudad.</mark> |
+| <mark>Nombre subrayado dentro del óvalo</mark> | <mark>Atributo identificador o componente de la clave.</mark> | <mark>id_depto.</mark> |
+| <mark>Nombre con subrayado discontinuo</mark> | <mark>Clave parcial de una entidad débil.</mark> | <mark>Número de ejemplar dentro de un libro.</mark> |
+| <mark>Línea simple</mark> | <mark>Conexión entre entidad y relación, o entre atributo y elemento al que pertenece.</mark> | <mark>DEPARTAMENTO — agrupa.</mark> |
+| <mark>Par (mínimo, máximo) junto a la entidad</mark> | <mark>Participación de cada ocurrencia de esa entidad.</mark> | <mark>(0,N): cero o muchas; (1,1): exactamente una.</mark> |
+| <mark>1∶1, 1∶N o N∶M encima del rombo</mark> | <mark>Cardinalidad máxima o tipo de correspondencia.</mark> | <mark>1∶N entre DEPARTAMENTO y EMPLEADO.</mark> |
 
 **Entidades, atributos y relación binaria en notación Chen**
 
@@ -463,10 +463,10 @@ La jerarquía se representa mediante un triángulo invertido (ES-UN), con el sup
 
 | Especialización | Participación en subtipos | Símbolos |
 | --- | --- | --- |
-| Total y exclusiva | (1,1): exactamente uno. | Círculo y arco. |
-| Parcial y exclusiva | (0,1): cero o uno. | Solo arco. |
-| Total y solapada | (1,N): uno o varios. | Solo círculo. |
-| Parcial y solapada | (0,N): cero, uno o varios. | Ni círculo ni arco. |
+| <mark>Total y exclusiva</mark> | <mark>(1,1): exactamente uno.</mark> | <mark>Círculo y arco.</mark> |
+| <mark>Parcial y exclusiva</mark> | <mark>(0,1): cero o uno.</mark> | <mark>Solo arco.</mark> |
+| <mark>Total y solapada</mark> | <mark>(1,N): uno o varios.</mark> | <mark>Solo círculo.</mark> |
+| <mark>Parcial y solapada</mark> | <mark>(0,N): cero, uno o varios.</mark> | <mark>Ni círculo ni arco.</mark> |
 
 El círculo determina la pertenencia mínima y el arco limita la máxima. N representa el número máximo de subtipos permitidos; en una jerarquía con dos subtipos, la máxima efectiva es dos si pueden coexistir.
 
@@ -501,7 +501,7 @@ Cada extremo combina dos marcas: la que está más alejada de la entidad expresa
 | Multiplicidad | Símbolos | Interpretación |
 | --- | --- | --- |
 | <mark>0..1</mark> | <mark>Círculo y barra</mark> | <mark>Cero o uno.</mark> |
-| 1..1 | Dos barras perpendiculares | Exactamente uno. |
+| <mark>1..1</mark> | <mark>Dos barras perpendiculares</mark> | <mark>Exactamente uno.</mark> |
 | <mark>0..N</mark> | <mark>Círculo y pata de gallo</mark> | <mark>Cero o muchos.</mark> |
 | <mark>1..N</mark> | <mark>Barra y pata de gallo</mark> | <mark>Uno o muchos.</mark> |
 
@@ -525,8 +525,8 @@ Para leer la multiplicidad se parte de una ocurrencia de una entidad y se observ
 
 | Notación | Junto a DEPARTAMENTO | Junto a EMPLEADO |
 | --- | --- | --- |
-| <mark>Chen, participación de la propia entidad</mark> | <mark>(0,N)</mark> | <mark>(1,1)</mark> |
-| <mark>Pata de gallo, cantidad de la entidad del extremo</mark> | <mark>1..1 (dos barras)</mark> | <mark>0..N (círculo y pata de gallo)</mark> |
+| Chen, participación de la propia entidad | (0,N) | (1,1) |
+| Pata de gallo, cantidad de la entidad del extremo | 1..1 (dos barras) | 0..N (círculo y pata de gallo) |
 
 Las etiquetas se sitúan en extremos distintos porque expresan convenciones de lectura diferentes. No se mezclan los rombos y pares de Chen con los terminadores de pata de gallo en una misma representación.
 
@@ -571,13 +571,13 @@ Los símbolos junto a ORGANO indican cuántos órganos corresponden a cada exped
 
 | Término formal | Representación habitual |
 | --- | --- |
-| Relación | Tabla. |
-| Tupla | Fila o registro. |
-| Atributo | Columna o campo. |
-| Dominio | Conjunto de valores admitidos. |
-| Grado o aridad | Número de atributos. |
+| <mark>Relación</mark> | <mark>Tabla.</mark> |
+| <mark>Tupla</mark> | <mark>Fila o registro.</mark> |
+| <mark>Atributo</mark> | <mark>Columna o campo.</mark> |
+| <mark>Dominio</mark> | <mark>Conjunto de valores admitidos.</mark> |
+| <mark>Grado o aridad</mark> | <mark>Número de atributos.</mark> |
 | <mark>Cardinalidad</mark> | <mark>Número de tuplas.</mark> |
-| Esquema de relación (intensión) | Nombre, atributos, dominios y restricciones. |
+| <mark>Esquema de relación (intensión)</mark> | <mark>Nombre, atributos, dominios y restricciones.</mark> |
 | <mark>Instancia de relación (extensión)</mark> | <mark>Conjunto de tuplas en un momento determinado.</mark> |
 
 **Instancia de la relación organo**
@@ -939,19 +939,19 @@ La disponibilidad y los detalles dependen del producto. En particular, borrar un
 
 | Regla | Principio |
 | --- | --- |
-| 0. Regla fundamental | El sistema gestiona la base de datos mediante sus capacidades relacionales. |
-| 1. Información | La información se representa lógicamente mediante valores en tablas. |
+| <mark>0. Regla fundamental</mark> | <mark>El sistema gestiona la base de datos mediante sus capacidades relacionales.</mark> |
+| <mark>1. Información</mark> | <mark>La información se representa lógicamente mediante valores en tablas.</mark> |
 | <mark>2. Acceso garantizado</mark> | <mark>Todo valor es accesible por tabla, clave primaria y atributo.</mark> |
 | <mark>3. Valores nulos</mark> | <mark>Tratamiento sistemático de valores nulos.</mark> |
-| 4. Catálogo dinámico | Catálogo relacional en línea accesible mediante el mismo lenguaje. |
+| <mark>4. Catálogo dinámico</mark> | <mark>Catálogo relacional en línea accesible mediante el mismo lenguaje.</mark> |
 | <mark>5. Sublenguaje completo</mark> | <mark>Definición, consulta, manipulación, integridad, autorización y transacciones.</mark> |
 | <mark>6. Actualización de vistas</mark> | <mark>Actualización de todas las vistas teóricamente actualizables.</mark> |
 | <mark>7. Operaciones de alto nivel</mark> | <mark>Inserción, actualización y borrado de conjuntos de filas.</mark> |
 | <mark>8. Independencia física</mark> | <mark>Cambios de almacenamiento sin modificar el esquema lógico ni las aplicaciones.</mark> |
-| 9. Independencia lógica | Cambios compatibles del esquema lógico sin modificar las aplicaciones. |
-| 10. Independencia de integridad | Las restricciones se definen en el SGBD, no exclusivamente en las aplicaciones. |
-| 11. Independencia de distribución | La ubicación y distribución física se abstraen del acceso lógico. |
-| 12. No subversión | Un acceso de bajo nivel no puede eludir las restricciones relacionales. |
+| <mark>9. Independencia lógica</mark> | <mark>Cambios compatibles del esquema lógico sin modificar las aplicaciones.</mark> |
+| <mark>10. Independencia de integridad</mark> | <mark>Las restricciones se definen en el SGBD, no exclusivamente en las aplicaciones.</mark> |
+| <mark>11. Independencia de distribución</mark> | <mark>La ubicación y distribución física se abstraen del acceso lógico.</mark> |
+| <mark>12. No subversión</mark> | <mark>Un acceso de bajo nivel no puede eludir las restricciones relacionales.</mark> |
 
 Las reglas describen un ideal relacional y no implican que todos los productos SQL satisfagan plenamente todos sus requisitos.
 
@@ -1171,7 +1171,7 @@ La clave primaria de participacion es (id_persona, id_expediente). Cada componen
 | <mark>Entidad débil</mark> | <mark>Su clave incorpora el identificador del propietario y la clave parcial.</mark> |
 | <mark>Recursiva 1∶N</mark> | <mark>Clave foránea en la misma relación; puede admitir `NULL` para la raíz.</mark> |
 | <mark>Recursiva N∶M</mark> | <mark>Relación intermedia con dos claves foráneas hacia la misma relación, diferenciadas por sus roles.</mark> |
-| Ternaria o N-aria | Relación que contiene las claves de las entidades participantes y los atributos de la asociación; la clave se deduce de las cardinalidades y dependencias. |
+| <mark>Ternaria o N-aria</mark> | <mark>Relación que contiene las claves de las entidades participantes y los atributos de la asociación; la clave se deduce de las cardinalidades y dependencias.</mark> |
 
 **Identificación de una línea por su expediente**
 
@@ -1246,13 +1246,13 @@ Para los ejemplos se emplean las relaciones organo(id_organo, nombre, localidad)
 | --- | --- | --- |
 | <mark>Selección</mark> | <mark>σ</mark> | <mark>Tuplas que cumplen una condición; filtra filas.</mark> |
 | <mark>Proyección</mark> | <mark>π</mark> | <mark>Atributos seleccionados; elimina duplicados en el modelo formal.</mark> |
-| Unión | ∪ | Tuplas presentes en cualquiera de las relaciones. |
-| Diferencia | − | Tuplas de la primera que no están en la segunda. |
-| Intersección | ∩ | Tuplas comunes a ambas. |
-| Producto cartesiano | × | Todas las combinaciones de una tupla de cada relación. |
+| <mark>Unión</mark> | <mark>∪</mark> | <mark>Tuplas presentes en cualquiera de las relaciones.</mark> |
+| <mark>Diferencia</mark> | <mark>−</mark> | <mark>Tuplas de la primera que no están en la segunda.</mark> |
+| <mark>Intersección</mark> | <mark>∩</mark> | <mark>Tuplas comunes a ambas.</mark> |
+| <mark>Producto cartesiano</mark> | <mark>×</mark> | <mark>Todas las combinaciones de una tupla de cada relación.</mark> |
 | <mark>Reunión o join</mark> | <mark>⋈</mark> | <mark>Combina tuplas conforme a una condición.</mark> |
 | <mark>División</mark> | <mark>÷</mark> | <mark>Obtiene los valores relacionados con todos los valores del divisor.</mark> |
-| Renombramiento | ρ | Cambia nombres para identificar atributos o relaciones. |
+| <mark>Renombramiento</mark> | <mark>ρ</mark> | <mark>Cambia nombres para identificar atributos o relaciones.</mark> |
 
 <mark>La unión, intersección y diferencia requieren relaciones compatibles en número de atributos y dominios correspondientes. En el producto cartesiano se renombran atributos coincidentes cuando sea necesario.</mark>
 
@@ -1324,8 +1324,8 @@ Solo A1 aparece en el resultado. C3 es irrelevante para la condición. En genera
 
 | Variante | Qué representa la variable | Ejemplo de condición |
 | --- | --- | --- |
-| Cálculo de tuplas | Una fila completa. | Seleccionar filas de órgano cuya localidad sea Madrid. |
-| Cálculo de dominios | Un valor de un atributo. | Seleccionar pares de identificador y nombre para los que existe una fila de órgano con esos valores y localidad Madrid. |
+| <mark>Cálculo de tuplas</mark> | <mark>Una fila completa.</mark> | <mark>Seleccionar filas de órgano cuya localidad sea Madrid.</mark> |
+| <mark>Cálculo de dominios</mark> | <mark>Un valor de un atributo.</mark> | <mark>Seleccionar pares de identificador y nombre para los que existe una fila de órgano con esos valores y localidad Madrid.</mark> |
 
 SQL comparte el enfoque declarativo: la consulta expresa qué resultado se quiere obtener y el gestor decide cómo acceder a los datos.
 
@@ -1396,8 +1396,8 @@ XZ indica la unión de los conjuntos de atributos X y Z. De estos axiomas se ded
 
 | Regla derivada | Expresión |
 | --- | --- |
-| Unión | Si X → Y y X → Z, entonces X → YZ. |
-| Descomposición | Si X → YZ, entonces X → Y y X → Z. |
+| <mark>Unión</mark> | <mark>Si X → Y y X → Z, entonces X → YZ.</mark> |
+| <mark>Descomposición</mark> | <mark>Si X → YZ, entonces X → Y y X → Z.</mark> |
 
 <mark>Estas reglas permiten deducir todas las dependencias válidas a partir de las conocidas. **F⁺** reúne las dependencias que se deducen de F; **X⁺** reúne los atributos que X determina.</mark>
 
@@ -1434,9 +1434,9 @@ Considérese una relación en la que se guardan conjuntamente los empleados y lo
 
 | Anomalía | Consecuencia |
 | --- | --- |
-| Inserción | No se puede registrar un departamento sin empleados si cada fila exige un empleado. |
-| Modificación | Renombrar D1 obliga a cambiar varias filas; si solo se cambia una, aparecen nombres contradictorios. |
-| Borrado | Eliminar al último empleado de D2 hace desaparecer la información sobre ese departamento. |
+| <mark>Inserción</mark> | <mark>No se puede registrar un departamento sin empleados si cada fila exige un empleado.</mark> |
+| <mark>Modificación</mark> | <mark>Renombrar D1 obliga a cambiar varias filas; si solo se cambia una, aparecen nombres contradictorios.</mark> |
+| <mark>Borrado</mark> | <mark>Eliminar al último empleado de D2 hace desaparecer la información sobre ese departamento.</mark> |
 
 Separar departamento(id_depto, nombre_depto) de empleado(id_empleado, id_depto) permite almacenar el nombre de cada departamento una sola vez y vincular a todos sus empleados mediante el identificador.
 
@@ -2322,10 +2322,10 @@ Las bases de datos transaccionales suelen favorecer diseños normalizados; los m
 
 | Decisión | Finalidad |
 | --- | --- |
-| Tipos de datos concretos | Representar valores con tamaño, rango y precisión adecuados. |
-| Restricciones | Hacer cumplir las reglas identificadas en el diseño lógico. |
-| Índices | Facilitar determinados accesos, búsquedas y ordenaciones. |
-| Particiones | Dividir lógicamente una tabla o índice en unidades gestionables. |
+| <mark>Tipos de datos concretos</mark> | <mark>Representar valores con tamaño, rango y precisión adecuados.</mark> |
+| <mark>Restricciones</mark> | <mark>Hacer cumplir las reglas identificadas en el diseño lógico.</mark> |
+| <mark>Índices</mark> | <mark>Facilitar determinados accesos, búsquedas y ordenaciones.</mark> |
+| <mark>Particiones</mark> | <mark>Dividir lógicamente una tabla o índice en unidades gestionables.</mark> |
 | Organización física | Determinar estructuras, espacios de almacenamiento y distribución de datos. |
 | Vistas y materialización | Ofrecer representaciones derivadas; almacenar resultados cuando proceda. |
 
@@ -2347,12 +2347,12 @@ El diseño físico no altera por sí mismo la cardinalidad conceptual ni las dep
 
 | Restricción SQL | Propósito |
 | --- | --- |
-| `PRIMARY KEY` | Unicidad y no nulidad de la clave primaria. |
-| `FOREIGN KEY` | Integridad referencial. |
-| `UNIQUE` | Unicidad según las reglas del SGBD, incluida la gestión de nulos. |
-| `NOT NULL` | Impide la ausencia de valor. |
-| `CHECK` | Exige una condición conforme a la semántica del motor. |
-| `DEFAULT` | Proporciona un valor predeterminado si se omite; no es una restricción de integridad por sí mismo. |
+| <mark>`PRIMARY KEY`</mark> | <mark>Unicidad y no nulidad de la clave primaria.</mark> |
+| <mark>`FOREIGN KEY`</mark> | <mark>Integridad referencial.</mark> |
+| <mark>`UNIQUE`</mark> | <mark>Unicidad según las reglas del SGBD, incluida la gestión de nulos.</mark> |
+| <mark>`NOT NULL`</mark> | <mark>Impide la ausencia de valor.</mark> |
+| <mark>`CHECK`</mark> | <mark>Exige una condición conforme a la semántica del motor.</mark> |
+| <mark>`DEFAULT`</mark> | <mark>Proporciona un valor predeterminado si se omite; no es una restricción de integridad por sí mismo.</mark> |
 
 Un `CHECK` sobre una nota entre 0 y 10 no sustituye necesariamente a `NOT NULL`: en SQL una condición de comprobación desconocida por la presencia de un nulo puede ser aceptada.
 

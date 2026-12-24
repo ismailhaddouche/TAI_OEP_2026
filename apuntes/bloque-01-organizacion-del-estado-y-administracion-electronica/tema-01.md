@@ -28,38 +28,38 @@
 
 | División | Materia | Artículos |
 | --- | --- | --- |
-| **Preámbulo** | Fines de la Constitución. | Sin artículos. |
-| **Título preliminar** | Principios constitucionales. | 1–9 |
-| **Título I** | Derechos y deberes fundamentales. | 10–55 |
-| Inicio del título I | Dignidad e interpretación de los derechos. Precede al capítulo I. | 10 |
-| Capítulo I | Españoles y extranjeros. | 11–13 |
-| Capítulo II | Derechos y libertades. | 14–38 |
-| Inicio del capítulo II | Igualdad ante la ley. Precede a la sección 1.ª. | 14 |
+| <mark>**Preámbulo**</mark> | <mark>Fines de la Constitución.</mark> | <mark>Sin artículos.</mark> |
+| <mark>**Título preliminar**</mark> | <mark>Principios constitucionales.</mark> | <mark>1–9</mark> |
+| <mark>**Título I**</mark> | <mark>Derechos y deberes fundamentales.</mark> | <mark>10–55</mark> |
+| <mark>Inicio del título I</mark> | <mark>Dignidad e interpretación de los derechos. Precede al capítulo I.</mark> | <mark>10</mark> |
+| <mark>Capítulo I</mark> | <mark>Españoles y extranjeros.</mark> | <mark>11–13</mark> |
+| <mark>Capítulo II</mark> | <mark>Derechos y libertades.</mark> | <mark>14–38</mark> |
+| <mark>Inicio del capítulo II</mark> | <mark>Igualdad ante la ley. Precede a la sección 1.ª.</mark> | <mark>14</mark> |
 | <mark>Sección 1.ª del capítulo II</mark> | <mark>Derechos fundamentales y libertades públicas.</mark> | <mark>15–29</mark> |
 | <mark>Sección 2.ª del capítulo II</mark> | <mark>Derechos y deberes de los ciudadanos.</mark> | <mark>30–38</mark> |
 | <mark>Capítulo III</mark> | <mark>Principios rectores de la política social y económica.</mark> | <mark>39–52</mark> |
-| Capítulo IV | Garantías de derechos y libertades. | 53–54 |
-| Capítulo V | Suspensión de derechos y libertades. | 55 |
+| <mark>Capítulo IV</mark> | <mark>Garantías de derechos y libertades.</mark> | <mark>53–54</mark> |
+| <mark>Capítulo V</mark> | <mark>Suspensión de derechos y libertades.</mark> | <mark>55</mark> |
 
 <mark>La <u>parte orgánica</u> comprende los títulos II–X (arts. 56–169). Regula las instituciones y poderes del Estado, su organización territorial y la reforma constitucional.</mark>
 
 | División | Materia | Artículos |
 | --- | --- | --- |
-| **Título II** | Corona. | 56–65 |
-| **Título III** | Cortes Generales. | 66–96 |
+| <mark>**Título II**</mark> | <mark>Corona.</mark> | <mark>56–65</mark> |
+| <mark>**Título III**</mark> | <mark>Cortes Generales.</mark> | <mark>66–96</mark> |
 | Capítulo I del título III | Cámaras. | 66–80 |
 | Capítulo II del título III | Elaboración de las leyes. | 81–92 |
 | Capítulo III del título III | Tratados internacionales. | 93–96 |
-| **Título IV** | Gobierno y Administración. | 97–107 |
-| **Título V** | Relaciones entre el Gobierno y las Cortes Generales. | 108–116 |
-| **Título VI** | Poder Judicial. | 117–127 |
-| **Título VII** | Economía y Hacienda. | 128–136 |
-| **Título VIII** | Organización territorial del Estado. | 137–158 |
+| <mark>**Título IV**</mark> | <mark>Gobierno y Administración.</mark> | <mark>97–107</mark> |
+| <mark>**Título V**</mark> | <mark>Relaciones entre el Gobierno y las Cortes Generales.</mark> | <mark>108–116</mark> |
+| <mark>**Título VI**</mark> | <mark>Poder Judicial.</mark> | <mark>117–127</mark> |
+| <mark>**Título VII**</mark> | <mark>Economía y Hacienda.</mark> | <mark>128–136</mark> |
+| <mark>**Título VIII**</mark> | <mark>Organización territorial del Estado.</mark> | <mark>137–158</mark> |
 | Capítulo I del título VIII | Principios generales. | 137–139 |
 | Capítulo II del título VIII | Administración local. | 140–142 |
 | Capítulo III del título VIII | Comunidades autónomas. | 143–158 |
-| **Título IX** | Tribunal Constitucional. | 159–165 |
-| **Título X** | Reforma constitucional. | 166–169 |
+| <mark>**Título IX**</mark> | <mark>Tribunal Constitucional.</mark> | <mark>159–165</mark> |
+| <mark>**Título X**</mark> | <mark>Reforma constitucional.</mark> | <mark>166–169</mark> |
 
 ### 1.4. Reformas constitucionales
 
@@ -76,7 +76,7 @@
 | <mark>Mayorías</mark> | <mark>**3/5 de cada Cámara**. En desacuerdo, comisión paritaria. Si su texto no prospera y el Senado aprobó por mayoría absoluta, el Congreso puede aprobar por **2/3**.</mark> | <mark>**2/3 de cada Cámara** para aprobar el principio y disolución inmediata. Las nuevas Cámaras ratifican la decisión y aprueban el texto por **2/3 de cada Cámara**.</mark> |
 | <mark>Referéndum</mark> | <mark>Si lo pide **1/10** de cualquier Cámara en **15 días**.</mark> | <mark>Obligatorio.</mark> |
 
-<mark>La ratificación del art. 168 exige mayoría simple del Congreso y absoluta del Senado conforme a sus reglamentos.</mark> La iniciativa corresponde al Gobierno, Congreso, Senado y asambleas autonómicas (arts. 166 y 87.1–2 CE). El art. 169 impide iniciar la reforma en tiempo de guerra o durante los estados del art. 116.
+La <mark>ratificación del art. 168 exige mayoría simple del Congreso y absoluta del Senado</mark> conforme a sus reglamentos. <mark>La iniciativa corresponde al Gobierno, Congreso, Senado y asambleas autonómicas</mark> (arts. 166 y 87.1–2 CE). El <mark>art. 169 impide iniciar la reforma en tiempo de guerra o durante los estados del art. 116</mark>.
 
 ### 1.5. Principios constitucionales del título preliminar (artículos 1–9)
 
@@ -91,9 +91,9 @@ Los artículos 1–9 establecen los principios básicos del Estado.
 | <mark>**3**</mark> | <mark>Lenguas</mark> | <mark>Castellano: oficial del Estado, deber de conocerlo y derecho a usarlo. Otras lenguas: oficiales según estatutos. Protección de modalidades lingüísticas.</mark> |
 | **4** | Banderas | Roja, amarilla (doble anchura), roja; enseñas autonómicas junto a la española en edificios públicos y actos oficiales. |
 | **5** | Capital | Madrid. |
-| **6** | Partidos | Pluralismo, voluntad popular y participación política; creación y actividad libres dentro del respeto a la Constitución y a la ley; estructura y funcionamiento democráticos. |
-| **7** | Sindicatos y asociaciones empresariales | Defensa y promoción de intereses económicos y sociales; creación y actividad libres conforme a Constitución y ley; estructura y funcionamiento democráticos. |
-| **8** | Fuerzas Armadas | Garantizan soberanía e independencia, defienden integridad territorial y ordenamiento constitucional. Organización militar: ley orgánica. |
+| <mark>**6**</mark> | <mark>Partidos</mark> | <mark>Pluralismo, voluntad popular y participación política</mark>; creación y actividad libres dentro del respeto a la Constitución y a la ley; <mark>estructura y funcionamiento democráticos</mark>. |
+| <mark>**7**</mark> | <mark>Sindicatos y asociaciones empresariales</mark> | <mark>Defensa y promoción de intereses económicos y sociales</mark>; creación y actividad libres conforme a Constitución y ley; estructura y <mark>funcionamiento democráticos</mark>. |
+| <mark>**8**</mark> | <mark>Fuerzas Armadas</mark> | <mark>Garantizan soberanía e independencia, defienden integridad territorial y ordenamiento constitucional</mark>. Organización militar: <mark>ley orgánica</mark>. |
 | <mark>**9.1**</mark> | <mark>Sujeción al Derecho</mark> | <mark>Ciudadanos y poderes públicos sujetos a la Constitución y al resto del ordenamiento.</mark> |
 | <mark>**9.2**</mark> | <mark>Igualdad material y participación</mark> | <mark>Promoción de la libertad e igualdad reales y efectivas, eliminación de obstáculos y facilitación de la participación política, económica, cultural y social.</mark> |
 | <mark>**9.3**</mark> | <mark>Seguridad jurídica</mark> | <mark>Legalidad, jerarquía normativa, publicidad de las normas, irretroactividad de las disposiciones sancionadoras desfavorables o restrictivas de derechos individuales, seguridad jurídica, responsabilidad y prohibición de arbitrariedad de los poderes públicos.</mark> |
@@ -106,45 +106,45 @@ Título I (10–55): los regímenes de protección se diferencian en el artícul
 
 | Artículo | Materia | Contenido |
 | --- | --- | --- |
-| **10** | Dignidad | Dignidad, derechos inviolables, libre desarrollo de la personalidad, respeto a la ley y a derechos ajenos: fundamento del orden político y de la paz social. Interpretación conforme a DUDH y tratados ratificados. |
-| **11** | Nacionalidad | Adquisición, conservación y pérdida según ley. Ningún español de origen podrá ser privado de su nacionalidad. Convenios de doble nacionalidad. |
+| <mark>**10**</mark> | <mark>Dignidad</mark> | <mark>Dignidad, derechos inviolables, libre desarrollo de la personalidad, respeto a la ley y a derechos ajenos: fundamento del orden político y de la paz social. Interpretación conforme a DUDH y tratados ratificados.</mark> |
+| <mark>**11**</mark> | <mark>Nacionalidad</mark> | <mark>Adquisición, conservación y pérdida según ley. Ningún español de origen podrá ser privado de su nacionalidad. Convenios de doble nacionalidad.</mark> |
 | <mark>**12**</mark> | <mark>Mayoría de edad</mark> | <mark>Mayoría de edad a los **18 años**. Distinta de la edad mínima general de acceso al empleo público: 16 años (art. 56.1.c TREBEP).</mark> |
-| <mark>**13**</mark> | <mark>Extranjería</mark> | <mark>13.1: libertades públicas según tratados y ley. 13.2: art. 23 reservado a españoles, salvo sufragio activo y pasivo en elecciones municipales por tratado o ley, atendiendo a criterios de reciprocidad. 13.3: extradición según tratado o ley y atendiendo a la reciprocidad. Se excluyen los delitos políticos. El terrorismo queda fuera de la categoría de delito político. 13.4: asilo de extranjeros y apátridas según ley.</mark> |
+| <mark>**13**</mark> | <mark>Extranjería</mark> | <mark>13.1: libertades públicas según tratados y ley</mark>. <mark>13.2: art. 23 reservado a españoles</mark>, salvo <mark>sufragio activo y pasivo en elecciones municipales</mark> por <mark>tratado o ley, atendiendo a criterios de reciprocidad</mark>. <mark>13.3: extradición según tratado o ley y atendiendo a la reciprocidad</mark>. <mark>Se excluyen los delitos políticos</mark>. El <mark>terrorismo queda fuera de la categoría de delito político</mark>. <mark>13.4: asilo de extranjeros y apátridas</mark> según ley. |
 | <mark>**14**</mark> | <mark>Igualdad</mark> | <mark>Igualdad de los españoles ante la ley y prohibición de discriminación por nacimiento, raza, sexo, religión, opinión u otras condiciones o circunstancias personales o sociales.</mark> |
 
 ### 2.2. Derechos fundamentales y libertades públicas (artículos 15–29)
 
 | Artículo | Tipo | Derechos y garantías |
 | --- | --- | --- |
-| **15** | Vida e integridad | Vida, integridad física y moral; no tortura ni tratos inhumanos o degradantes. Pena de muerte abolida, incluida la excepción militar en tiempo de guerra (Ley Orgánica 11/1995, de 27 de noviembre). |
-| **16** | Ideología, religión y culto | Límite: orden público protegido por ley. Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias. Ninguna confesión tendrá carácter estatal; cooperación con las confesiones. |
-| **17** | **Libertad y seguridad personal** | Libertad y seguridad personales; garantías de la detención y control judicial. |
-| <mark>**18**</mark> | <mark>Intimidad</mark> | <mark>18.1: honor, intimidad personal y familiar, propia imagen. 18.2: domicilio inviolable salvo consentimiento del titular o resolución judicial, salvo flagrante delito. 18.3: secreto de comunicaciones salvo resolución judicial. 18.4: ley limita informática para garantizar honor, intimidad y derechos (fundamento de la protección de datos; LO 3/2018, de 5 de diciembre).</mark> |
-| <mark>**19**</mark> | <mark>**Circulación y residencia**</mark> | <mark>Derecho de los españoles a elegir residencia y circular libremente por el territorio nacional; derecho a entrar y salir de España en los términos legales, sin limitación por motivos políticos o ideológicos.</mark> |
-| **20** | Expresión e información | 20.1: a) expresión; b) creación literaria, artística, científica y técnica; c) cátedra; d) información veraz; la ley regula la cláusula de conciencia y el secreto profesional. 20.2: no censura previa. 20.3: organización y control parlamentario de medios públicos y acceso de grupos sociales y políticos significativos, respetando pluralismo y lenguas. 20.4: límites por otros derechos, honor, intimidad, imagen, juventud e infancia. 20.5: secuestro de publicaciones, grabaciones y otros medios solo por resolución judicial. |
+| <mark>**15**</mark> | <mark>Vida e integridad</mark> | <mark>Vida, integridad física y moral; no tortura ni tratos inhumanos o degradantes. Pena de muerte abolida, incluida la excepción militar en tiempo de guerra (Ley Orgánica 11/1995, de 27 de noviembre).</mark> |
+| <mark>**16**</mark> | <mark>Ideología, religión y culto</mark> | <mark>Límite: orden público protegido por ley. Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias. Ninguna confesión tendrá carácter estatal; cooperación con las confesiones.</mark> |
+| <mark>**17**</mark> | <mark>**Libertad y seguridad personal**</mark> | <mark>Libertad y seguridad personales</mark>; <mark>garantías de la detención y control judicial</mark>. |
+| <mark>**18**</mark> | <mark>Intimidad</mark> | <mark>18.1: honor, intimidad personal y familiar, propia imagen</mark>. <mark>18.2: domicilio inviolable</mark> salvo <mark>consentimiento del titular o resolución judicial, salvo flagrante delito</mark>. <mark>18.3: secreto de comunicaciones salvo resolución judicial</mark>. <mark>18.4: ley limita informática para garantizar honor, intimidad y derechos</mark> (fundamento de la protección de datos; LO 3/2018, de 5 de diciembre). |
+| <mark>**19**</mark> | <mark>**Circulación y residencia**</mark> | Derecho de los <mark>españoles a elegir residencia y circular libremente</mark> por el territorio nacional; derecho a <mark>entrar y salir de España</mark> en los términos legales, <mark>sin limitación por motivos políticos o ideológicos</mark>. |
+| <mark>**20**</mark> | <mark>Expresión e información</mark> | <mark>20.1: a) expresión; b) creación literaria, artística, científica y técnica; c) cátedra; d) información veraz</mark>; la ley regula la <mark>cláusula de conciencia y el secreto profesional</mark>. <mark>20.2: no censura previa</mark>. <mark>20.3: organización y control parlamentario de medios públicos</mark> y acceso de grupos sociales y políticos significativos, respetando pluralismo y lenguas. <mark>20.4: límites por otros derechos, honor, intimidad, imagen, juventud e infancia</mark>. <mark>20.5: secuestro de publicaciones, grabaciones y otros medios solo por resolución judicial</mark>. |
 | <mark>**21**</mark> | <mark>Reunión</mark> | <mark>Pacífica y sin armas, sin autorización previa. Manifestaciones y reuniones en lugares de tránsito público: comunicación previa; prohibición solo por razones fundadas de alteración del orden público, con peligro para personas o bienes.</mark> |
-| **22** | Asociación | Inscripción a efectos de publicidad; ilegales fines o medios delictivos; disolución o suspensión por resolución judicial motivada; prohibidas secretas y paramilitares. |
-| **23** | Participación | 23.1: directamente o por representantes elegidos periódicamente por sufragio universal. 23.2: acceso a funciones y cargos públicos en condiciones de igualdad y con los requisitos legales. |
-| **24** | Tutela judicial | 24.1: tutela judicial efectiva sin indefensión. 24.2: juez ordinario predeterminado por ley, defensa y abogado, información de acusación, proceso público sin dilaciones indebidas y con garantías, prueba pertinente, no declarar contra sí mismo ni confesarse culpable, presunción de inocencia. |
-| **25** | Legalidad sancionadora | 25.1: no condena ni sanción por actos u omisiones que no fueran delito, falta o infracción administrativa según la ley vigente al producirse. 25.2: las penas privativas de libertad y las medidas de seguridad se orientan a la reeducación y la reinserción social. Se prohíben los trabajos forzados. Quien cumple pena de prisión conserva sus derechos fundamentales con los límites del fallo, el sentido de la pena y la ley penitenciaria. 25.3: Administración civil no puede imponer sanciones que directa o subsidiariamente impliquen privación de libertad. |
-| <mark>**26**</mark> | <mark>**Garantía institucional**</mark> | <mark>Prohibición de tribunales de honor en la Administración civil y las organizaciones profesionales.</mark> |
-| **27** | Educación | Educación y libertad de enseñanza; formación religiosa y moral conforme a convicciones de padres; enseñanza básica obligatoria y gratuita; libertad de creación de centros docentes, participación en control y gestión según ley; autonomía de las universidades (27.10). |
-| **28** | Sindicación y huelga | 28.1: fundar sindicatos, afiliarse libremente o no hacerlo; los sindicatos pueden formar confederaciones y organizaciones internacionales o afiliarse a ellas; posibles limitaciones/excepciones a fuerzas armadas y cuerpos de disciplina militar, peculiaridades de funcionarios. 28.2: huelga de los trabajadores para defender sus intereses; garantía de servicios esenciales. |
-| **29** | Petición | Todos los españoles: individual y colectiva por escrito, según ley; fuerzas e institutos armados y cuerpos sometidos a disciplina militar: solo individualmente y con arreglo a su legislación específica. |
+| <mark>**22**</mark> | <mark>Asociación</mark> | <mark>Inscripción a efectos de publicidad</mark>; <mark>ilegales fines o medios delictivos</mark>; <mark>disolución o suspensión por resolución judicial motivada</mark>; <mark>prohibidas secretas y paramilitares</mark>. |
+| <mark>**23**</mark> | <mark>Participación</mark> | <mark>23.1: directamente o por representantes elegidos periódicamente por sufragio universal. 23.2: acceso a funciones y cargos públicos en condiciones de igualdad y con los requisitos legales.</mark> |
+| <mark>**24**</mark> | <mark>Tutela judicial</mark> | <mark>24.1: tutela judicial efectiva sin indefensión. 24.2: juez ordinario predeterminado por ley, defensa y abogado, información de acusación, proceso público sin dilaciones indebidas y con garantías, prueba pertinente, no declarar contra sí mismo ni confesarse culpable, presunción de inocencia.</mark> |
+| <mark>**25**</mark> | <mark>Legalidad sancionadora</mark> | 25.1: <mark>no condena ni sanción por actos u omisiones que no fueran delito, falta o infracción administrativa según la ley vigente al producirse</mark>. 25.2: las penas privativas de libertad y las medidas de seguridad se orientan a la <mark>reeducación y la reinserción social</mark>. <mark>Se prohíben los trabajos forzados</mark>. Quien cumple pena de prisión conserva sus derechos fundamentales con los límites del fallo, el sentido de la pena y la ley penitenciaria. 25.3: <mark>Administración civil no puede imponer sanciones que directa o subsidiariamente impliquen privación de libertad</mark>. |
+| <mark>**26**</mark> | <mark>**Garantía institucional**</mark> | <mark>Prohibición de tribunales de honor en la Administración civil y las organizaciones profesionales</mark>. |
+| <mark>**27**</mark> | <mark>Educación</mark> | <mark>Educación y libertad de enseñanza</mark>; <mark>formación religiosa y moral conforme a convicciones de padres</mark>; <mark>enseñanza básica obligatoria y gratuita</mark>; <mark>libertad de creación de centros docentes</mark>, participación en control y gestión según ley; <mark>autonomía de las universidades (27.10)</mark>. |
+| <mark>**28**</mark> | <mark>Sindicación y huelga</mark> | <mark>28.1: fundar sindicatos, afiliarse libremente o no hacerlo; los sindicatos pueden formar confederaciones y organizaciones internacionales o afiliarse a ellas; posibles limitaciones/excepciones a fuerzas armadas y cuerpos de disciplina militar, peculiaridades de funcionarios. 28.2: huelga de los trabajadores para defender sus intereses; garantía de servicios esenciales.</mark> |
+| <mark>**29**</mark> | <mark>Petición</mark> | <mark>Todos los españoles: individual y colectiva por escrito</mark>, según ley; <mark>fuerzas e institutos armados y cuerpos sometidos a disciplina militar: solo individualmente</mark> y con arreglo a su legislación específica. |
 
 ### 2.3. Derechos y deberes de los ciudadanos (artículos 30–38)
 
 | Artículo | Tipo | Contenido |
 | --- | --- | --- |
-| **30** | **Deber de defensa y objeción de conciencia** | Derecho y deber de defender a España (**30.1**); regulación legal de obligaciones militares y objeción de conciencia (**30.2**); posible servicio civil y deberes en situaciones de grave riesgo, catástrofe o calamidad pública, que podrán regularse mediante ley (**30.3–4**). |
-| **31** | Tributos | 31.1: capacidad económica, igualdad y progresividad, sin alcance confiscatorio. 31.2: gasto equitativo, eficiencia y economía. 31.3: prestaciones públicas personales o patrimoniales solo según ley. |
-| **32** | **Derecho civil** | Derecho a contraer matrimonio con plena igualdad jurídica. |
-| **33** | Propiedad y herencia | Función social delimita contenido. Expropiación: causa justificada de utilidad pública o interés social, indemnización y sujeción a lo dispuesto por las leyes. |
-| **34** | **Derecho de fundación** | Fundación para fines de interés general conforme a la ley. |
-| **35** | **Derechos y deberes laborales** | Deber y derecho al trabajo, elección de profesión u oficio, promoción profesional y remuneración suficiente sin discriminación por sexo. |
-| **36** | **Ejercicio profesional** | Regulación de colegios profesionales y profesiones tituladas; funcionamiento democrático. |
-| **37** | **Derechos colectivos laborales** | Negociación colectiva laboral y fuerza vinculante de los convenios (**37.1**); medidas de conflicto colectivo de trabajadores y empresarios, con garantías de los servicios esenciales (**37.2**). |
-| <mark>**38**</mark> | <mark>**Libertad económica**</mark> | <mark>Libertad de empresa en una economía de mercado.</mark> |
+| <mark>**30**</mark> | <mark>**Deber de defensa y objeción de conciencia**</mark> | <mark>Derecho y deber de defender a España (**30.1**); regulación legal de obligaciones militares y objeción de conciencia (**30.2**); posible servicio civil y deberes en situaciones de grave riesgo, catástrofe o calamidad pública, que podrán regularse mediante ley (**30.3–4**).</mark> |
+| <mark>**31**</mark> | <mark>Tributos</mark> | 31.1: <mark>capacidad económica, igualdad y progresividad, sin alcance confiscatorio</mark>. 31.2: <mark>gasto equitativo, eficiencia y economía</mark>. 31.3: <mark>prestaciones públicas personales o patrimoniales solo según ley</mark>. |
+| <mark>**32**</mark> | <mark>**Derecho civil**</mark> | Derecho a contraer matrimonio con plena igualdad jurídica. |
+| <mark>**33**</mark> | <mark>Propiedad y herencia</mark> | <mark>Función social delimita contenido</mark>. <mark>Expropiación: causa justificada de utilidad pública o interés social, indemnización y sujeción a lo dispuesto por las leyes</mark>. |
+| <mark>**34**</mark> | <mark>**Derecho de fundación**</mark> | Fundación para fines de interés general conforme a la ley. |
+| <mark>**35**</mark> | <mark>**Derechos y deberes laborales**</mark> | Deber y derecho al trabajo, elección de profesión u oficio, promoción profesional y remuneración suficiente sin discriminación por sexo. |
+| <mark>**36**</mark> | <mark>**Ejercicio profesional**</mark> | Regulación de colegios profesionales y profesiones tituladas; funcionamiento democrático. |
+| <mark>**37**</mark> | <mark>**Derechos colectivos laborales**</mark> | <mark>Negociación colectiva laboral y fuerza vinculante de los convenios (**37.1**); medidas de conflicto colectivo de trabajadores y empresarios, con garantías de los servicios esenciales (**37.2**).</mark> |
+| <mark>**38**</mark> | <mark>**Libertad económica**</mark> | Libertad de empresa en una economía de mercado. |
 
 ### 2.4. Principios rectores de la política social y económica (artículos 39–52)
 
@@ -156,7 +156,7 @@ Título I (10–55): los regímenes de protección se diferencian en el artícul
 | 47–49 | Vivienda digna, participación juvenil y derechos de las personas con discapacidad. |
 | 50–52 | Personas mayores, defensa de consumidores y usuarios y organizaciones profesionales. |
 
-<mark>El art. 49 dispone que las personas con discapacidad ejerzan sus derechos en condiciones de libertad e igualdad reales y efectivas. Los poderes públicos impulsan su autonomía e inclusión en entornos accesibles y atienden especialmente a las mujeres y a los menores con discapacidad.</mark>
+El art. 49 dispone que las <mark>personas con discapacidad</mark> ejerzan sus derechos en condiciones de <mark>libertad e igualdad reales y efectivas</mark>. Los poderes públicos impulsan su <mark>autonomía e inclusión en entornos accesibles</mark> y atienden <mark>especialmente a las mujeres y a los menores con discapacidad</mark>.
 
 ## 3. Garantías de los derechos y libertades
 
@@ -176,13 +176,13 @@ Título I (10–55): los regímenes de protección se diferencian en el artícul
 
 | Garantía | Artículo | Régimen constitucional ordinario |
 | --- | --- | --- |
-| Libertad y seguridad | **17.1** | Solo cabe privación de libertad en los casos y formas previstos por la ley y la Constitución. |
+| <mark>Libertad y seguridad</mark> | <mark>**17.1**</mark> | <mark>Solo cabe privación de libertad en los casos y formas previstos por la ley y la Constitución.</mark> |
 | <mark>Duración de la detención preventiva</mark> | <mark>**17.2**</mark> | <mark>Tiempo indispensable para las averiguaciones, sin exceder **72 horas** en el régimen ordinario. La persona debe ser liberada o entregada a la autoridad judicial en cuanto proceda, sin agotar necesariamente ese límite.</mark> |
 | <mark>Información de derechos</mark> | <mark>**17.3**</mark> | <mark>Información inmediata y comprensible de los motivos de la detención y de los derechos del detenido.</mark> |
 | <mark>Derecho a no declarar</mark> | <mark>**17.3**</mark> | <mark>El detenido no puede ser obligado a declarar.</mark> |
 | <mark>Asistencia letrada</mark> | <mark>**17.3**</mark> | <mark>Asistencia de abogado en las diligencias policiales y judiciales conforme a la ley.</mark> |
-| <mark>*Habeas corpus*</mark> | <mark>**17.4**</mark> | <mark>Procedimiento judicial para la puesta inmediata a disposición judicial de toda persona detenida ilegalmente. La Ley Orgánica 6/1984, de 24 de mayo de 1984, fija un máximo de **24 horas desde el auto de incoación** para practicar las actuaciones y resolver (artículo 7); no es un plazo adicional de detención.</mark> |
-| Prisión provisional | **17.4** | La ley determina su plazo máximo de duración; se distingue de la detención preventiva. |
+| <mark>*Habeas corpus*</mark> | <mark>**17.4**</mark> | Procedimiento judicial para la <mark>puesta inmediata a disposición judicial de toda persona detenida ilegalmente</mark>. La <mark>Ley Orgánica 6/1984</mark>, de 24 de mayo de 1984, fija un máximo de <mark>**24 horas desde el auto de incoación**</mark> para practicar las actuaciones y resolver (artículo 7); <mark>no es un plazo adicional de detención</mark>. |
+| <mark>Prisión provisional</mark> | <mark>**17.4**</mark> | <mark>La ley determina su plazo máximo de duración; se distingue de la detención preventiva.</mark> |
 
 ## 4. Limitación y suspensión de derechos (artículos 55 y 116)
 
@@ -192,32 +192,32 @@ Título I (10–55): los regímenes de protección se diferencian en el artícul
 
 | Estado | Presupuesto habilitante (LO 4/1981) | Declaración y duración | Efectos sobre los derechos |
 | --- | --- | --- | --- |
-| <mark>**Alarma** — artículo **116.2**</mark> | <mark>Catástrofes o calamidades, crisis sanitarias, desabastecimiento de productos de primera necesidad</mark> o paralización de servicios públicos esenciales cuando concurran los requisitos específicos del artículo 4 de la LO 4/1981. | <mark>El **Gobierno**, por decreto del Consejo de Ministros, por un máximo inicial de **15 días**. Debe informar inmediatamente al Congreso; la prórroga requiere su autorización.</mark> | <mark>**No permite suspender derechos fundamentales**. Puede establecer **limitaciones o restricciones proporcionadas** en los términos constitucionales y de la Ley Orgánica 4/1981.</mark> |
-| <mark>**Excepción** — artículo **116.3**</mark> | <mark>Alteración grave del orden público, derechos y libertades, instituciones o servicios esenciales</mark> que no puede afrontarse con las potestades ordinarias (artículo 13). | <mark>El **Gobierno**, mediante decreto del Consejo de Ministros, con **autorización previa del Congreso**. Duración máxima inicial de **30 días**, prorrogables por **otros 30 días**, con los mismos requisitos.</mark> | <mark>Permite suspender determinados derechos del artículo 55.1 en los términos autorizados.</mark> |
-| <mark>**Sitio** — artículo **116.4**</mark> | <mark>Insurrección o acto de fuerza, real o amenazado, contra la soberanía, independencia, integridad territorial u orden constitucional</mark>, sin solución por otros medios (artículo 32). | <mark>Lo declara el **Congreso por mayoría absoluta**, a propuesta exclusiva del Gobierno. El Congreso determina el ámbito territorial, la duración y las condiciones.</mark> | <mark>Permite suspender determinados derechos del artículo 55.1, incluidas, en su caso, las garantías del artículo 17.3.</mark> |
+| <mark>**Alarma** — artículo **116.2**</mark> | <mark>Catástrofes o calamidades, crisis sanitarias, desabastecimiento de productos de primera necesidad o paralización de servicios públicos esenciales cuando concurran los requisitos específicos del artículo 4 de la LO 4/1981.</mark> | El <mark>**Gobierno**, por decreto del Consejo de Ministros</mark>, por un máximo inicial de <mark>**15 días**</mark>. Debe <mark>informar inmediatamente al Congreso</mark>; la <mark>prórroga requiere su autorización</mark>. | <mark>**No permite suspender derechos fundamentales**. Puede establecer **limitaciones o restricciones proporcionadas** en los términos constitucionales y de la Ley Orgánica 4/1981.</mark> |
+| <mark>**Excepción** — artículo **116.3**</mark> | <mark>Alteración grave del orden público, derechos y libertades, instituciones o servicios esenciales que no puede afrontarse con las potestades ordinarias (artículo 13).</mark> | El <mark>**Gobierno**, mediante decreto del Consejo de Ministros</mark>, con <mark>**autorización previa del Congreso**</mark>. Duración máxima inicial de <mark>**30 días**, prorrogables por **otros 30 días**</mark>, con los mismos requisitos. | <mark>Permite suspender determinados derechos del artículo 55.1 en los términos autorizados.</mark> |
+| <mark>**Sitio** — artículo **116.4**</mark> | <mark>Insurrección o acto de fuerza, real o amenazado, contra la soberanía, independencia, integridad territorial u orden constitucional, sin solución por otros medios (artículo 32).</mark> | Lo declara el <mark>**Congreso por mayoría absoluta**, a propuesta exclusiva del Gobierno</mark>. El <mark>Congreso determina el ámbito territorial, la duración y las condiciones</mark>. | <mark>Permite suspender determinados derechos del artículo 55.1, incluidas, en su caso, las garantías del artículo 17.3.</mark> |
 
-<mark>Art. 116.5–6: no se disuelve el Congreso; Cámaras automáticamente convocadas si no están reunidas. Si Congreso disuelto o mandato expirado, actúa Diputación Permanente. No se interrumpe el funcionamiento de los poderes constitucionales ni cambia la responsabilidad del Gobierno y sus agentes.</mark>
+<mark>Art. 116.5–6: no se disuelve el Congreso</mark>; <mark>Cámaras automáticamente convocadas</mark> si no están reunidas. Si <mark>Congreso disuelto o mandato expirado, actúa Diputación Permanente</mark>. <mark>No se interrumpe el funcionamiento de los poderes constitucionales</mark> <mark>ni cambia la responsabilidad del Gobierno y sus agentes</mark>.
 
 ### 4.2. Derechos susceptibles de suspensión general (artículo 55.1)
 
-<mark>El estado de alarma **no permite suspender derechos**. Puede limitar la circulación o permanencia de personas o vehículos en horas y lugares determinados, o condicionarlas al cumplimiento de requisitos (art. 11.a de la Ley Orgánica 4/1981). En excepción y sitio, la suspensión de los derechos del art. 55.1 CE no es automática.</mark>
+El <mark>estado de alarma **no permite suspender derechos**</mark>. Puede <mark>limitar la circulación o permanencia de personas o vehículos</mark> en horas y lugares determinados, o condicionarlas al cumplimiento de requisitos (art. 11.a de la Ley Orgánica 4/1981). <mark>En excepción y sitio, la suspensión de los derechos del art. 55.1 CE no es automática</mark>.
 
 | Artículo | Derecho o garantía | Alarma | Excepción | Sitio |
 | --- | --- | --- | --- | --- |
-| <mark>17.1, 17.2, 17.4</mark> | <mark>Libertad y seguridad personal</mark> | No | Sí | Sí |
+| <mark>17.1, 17.2, 17.4</mark> | <mark>Libertad y seguridad personal</mark> | <mark>No</mark> | <mark>Sí</mark> | <mark>Sí</mark> |
 | <mark>17.3</mark> | <mark>Información de derechos, no declarar, abogado</mark> | <mark>No</mark> | <mark>**No**</mark> | <mark>Sí</mark> |
-| <mark>18.2</mark> | <mark>Inviolabilidad del domicilio</mark> | No | Sí | Sí |
-| <mark>18.3</mark> | <mark>Secreto de comunicaciones</mark> | No | Sí | Sí |
-| <mark>19</mark> | <mark>Residencia y circulación</mark> | No | Sí | Sí |
-| <mark>20.1.a y d</mark> | <mark>Expresión e información veraz</mark> | No | Sí | Sí |
-| <mark>20.5</mark> | <mark>Secuestro de publicaciones solo por resolución judicial</mark> | No | Sí | Sí |
-| <mark>21</mark> | <mark>Reunión y manifestación</mark> | No | Sí | Sí |
-| <mark>28.2</mark> | <mark>Huelga</mark> | No | Sí | Sí |
-| <mark>37.2</mark> | <mark>Medidas de conflicto colectivo</mark> | No | Sí | Sí |
+| <mark>18.2</mark> | <mark>Inviolabilidad del domicilio</mark> | <mark>No</mark> | <mark>Sí</mark> | <mark>Sí</mark> |
+| <mark>18.3</mark> | <mark>Secreto de comunicaciones</mark> | <mark>No</mark> | <mark>Sí</mark> | <mark>Sí</mark> |
+| <mark>19</mark> | <mark>Residencia y circulación</mark> | <mark>No</mark> | <mark>Sí</mark> | <mark>Sí</mark> |
+| <mark>20.1.a y d</mark> | <mark>Expresión e información veraz</mark> | <mark>No</mark> | <mark>Sí</mark> | <mark>Sí</mark> |
+| <mark>20.5</mark> | <mark>Secuestro de publicaciones solo por resolución judicial</mark> | <mark>No</mark> | <mark>Sí</mark> | <mark>Sí</mark> |
+| <mark>21</mark> | <mark>Reunión y manifestación</mark> | <mark>No</mark> | <mark>Sí</mark> | <mark>Sí</mark> |
+| <mark>28.2</mark> | <mark>Huelga</mark> | <mark>No</mark> | <mark>Sí</mark> | <mark>Sí</mark> |
+| <mark>37.2</mark> | <mark>Medidas de conflicto colectivo</mark> | <mark>No</mark> | <mark>Sí</mark> | <mark>Sí</mark> |
 
-Solo pueden suspenderse los derechos marcados con «Sí» en la tabla (art. 55.1 CE). Quedan fuera, por ejemplo, los arts. 15, 16, 24 y 27 completos y los apartados 18.1, 18.4, 20.1.b y 20.1.c.
+<mark>Solo pueden suspenderse los derechos marcados con «Sí»</mark> en la tabla (art. 55.1 CE). Quedan fuera, por ejemplo, los <mark>arts. 15, 16, 24 y 27 completos</mark> y los apartados <mark>18.1, 18.4, 20.1.b y 20.1.c</mark>.
 
-En excepción (LO 4/1981, art. 16), si se suspende el art. 17: detención necesaria para conservar el orden ante sospechas fundadas, máximo **10 días**, comunicación al juez en **24 horas**; se conserva el 17.3.
+En excepción (LO 4/1981, art. 16), <mark>si se suspende el art. 17</mark>: detención necesaria para conservar el orden ante sospechas fundadas, <mark>máximo **10 días**</mark>, <mark>comunicación al juez en **24 horas**</mark>; <mark>se conserva el 17.3</mark>.
 
 ### 4.3. Suspensión individual vinculada a investigaciones terroristas (artículo 55.2)
 
@@ -229,7 +229,7 @@ En excepción (LO 4/1981, art. 16), si se suspende el art. 17: detención necesa
 | <mark>Inviolabilidad del domicilio</mark> | <mark>**18.2**</mark> |
 | <mark>Secreto de las comunicaciones</mark> | <mark>**18.3**</mark> |
 
-LECrim, art. 520 bis (en relación con 384 bis): hasta **48 horas adicionales** (máximo **120 horas**); solicitud motivada en primeras 48 horas de detención y autorización judicial en las 24 horas siguientes a la solicitud.
+LECrim, art. 520 bis (en relación con 384 bis): hasta <mark>**48 horas adicionales** (máximo **120 horas**)</mark>; <mark>solicitud motivada en primeras 48 horas</mark> de detención y <mark>autorización judicial en las 24 horas siguientes</mark> a la solicitud.
 
 El uso injustificado o abusivo de estas facultades genera **responsabilidad penal** por vulneración de los derechos reconocidos constitucionalmente.
 
@@ -241,9 +241,9 @@ El uso injustificado o abusivo de estas facultades genera **responsabilidad pena
 
 | Precepto | Elemento | Contenido |
 | --- | --- | --- |
-| <mark>**56.1**</mark> | <mark>Jefatura del Estado</mark> | <mark>El Rey es el jefe del Estado y símbolo de su unidad y permanencia, arbitra y modera el funcionamiento regular de las instituciones y ostenta su máxima representación internacional, especialmente ante las naciones vinculadas a España por su historia.</mark> |
+| <mark>**56.1**</mark> | <mark>Jefatura del Estado</mark> | El Rey es el <mark>jefe del Estado y símbolo de su unidad y permanencia</mark>, <mark>arbitra y modera el funcionamiento regular de las instituciones</mark> y ostenta su <mark>máxima representación internacional</mark>, especialmente ante las naciones vinculadas a España por su historia. |
 | **56.2** | Titulación | Rey de España y demás títulos correspondientes a la Corona. |
-| <mark>**56.3**</mark> | <mark>Estatuto constitucional</mark> | <mark>Inviolabilidad de la persona del Rey y ausencia de responsabilidad. Sus actos requieren refrendo para ser válidos, con la excepción prevista en el artículo 65.2.</mark> |
+| <mark>**56.3**</mark> | <mark>Estatuto constitucional</mark> | <mark>Inviolabilidad de la persona del Rey y ausencia de responsabilidad</mark>. Sus <mark>actos requieren refrendo para ser válidos</mark>, con la <mark>excepción prevista en el artículo 65.2</mark>. |
 | <mark>**58**</mark> | <mark>Consorte</mark> | <mark>La Reina consorte o el consorte de la Reina carecen de funciones constitucionales propias, salvo las correspondientes a una eventual regencia.</mark> |
 
 <mark>El Gobierno, no el Rey, dirige la política interior/exterior, Administración civil/militar y defensa (97).</mark>
@@ -252,19 +252,19 @@ El uso injustificado o abusivo de estas facultades genera **responsabilidad pena
 
 | Artículo | Ámbito | Función |
 | --- | --- | --- |
-| **62.a** | Legislativo | Sancionar y promulgar las leyes. |
-| **62.b** | Parlamentario y electoral | Convocar y disolver las Cortes Generales y convocar elecciones conforme a la Constitución. |
+| <mark>**62.a**</mark> | <mark>Legislativo</mark> | <mark>Sancionar y promulgar las leyes.</mark> |
+| <mark>**62.b**</mark> | <mark>Parlamentario y electoral</mark> | <mark>Convocar y disolver las Cortes Generales y convocar elecciones conforme a la Constitución.</mark> |
 | <mark>**62.c**</mark> | <mark>Participación ciudadana</mark> | <mark>Convocar referendos en los supuestos constitucionalmente previstos.</mark> |
 | <mark>**62.d**</mark> | <mark>Presidencia del Gobierno</mark> | <mark>Proponer candidato a la Presidencia, efectuar su nombramiento cuando corresponda y poner término a sus funciones en los casos constitucionales.</mark> |
 | <mark>**62.e**</mark> | <mark>Gobierno</mark> | <mark>Nombrar y separar a los restantes miembros del Gobierno a propuesta de su presidente.</mark> |
-| **62.f** | Administración | Expedir los decretos aprobados por el Consejo de Ministros, conferir empleos civiles y militares y otorgar honores y distinciones conforme a la ley. |
-| **62.g** | Relaciones con el Gobierno | Recibir información sobre los asuntos de Estado y presidir, con esa finalidad, sesiones del Consejo de Ministros cuando lo considere oportuno y a petición del presidente del Gobierno. |
+| <mark>**62.f**</mark> | <mark>Administración</mark> | <mark>Expedir los decretos aprobados por el Consejo de Ministros, conferir empleos civiles y militares y otorgar honores y distinciones conforme a la ley.</mark> |
+| <mark>**62.g**</mark> | <mark>Relaciones con el Gobierno</mark> | <mark>Recibir información sobre los asuntos de Estado</mark> y <mark>presidir</mark>, con esa finalidad, <mark>sesiones del Consejo de Ministros</mark> cuando lo considere oportuno y <mark>a petición del presidente del Gobierno</mark>. |
 | <mark>**62.h**</mark> | <mark>Defensa</mark> | <mark>Ejercer el mando supremo de las Fuerzas Armadas.</mark> |
 | <mark>**62.i**</mark> | <mark>Derecho de gracia</mark> | <mark>Ejercer el derecho de gracia según la ley, que no puede autorizar indultos generales.</mark> |
 | **62.j** | Cultura | Ostentar el Alto Patronazgo de las Reales Academias. |
 | **63.1** | Diplomacia | Acreditar a embajadores y otros representantes diplomáticos; los representantes extranjeros quedan acreditados ante el Rey. |
 | **63.2** | Tratados internacionales | Manifestar el consentimiento del Estado para obligarse por tratados, de acuerdo con la Constitución y las leyes. |
-| <mark>**63.3**</mark> | <mark>Guerra y paz</mark> | <mark>Declarar la guerra y hacer la paz, previa autorización de las Cortes Generales.</mark> |
+| <mark>**63.3**</mark> | <mark>Guerra y paz</mark> | <mark>Declarar la guerra y hacer la paz, previa autorización de las Cortes Generales</mark>. |
 
 ### 5.3. Sucesión a la Corona (artículo 57)
 
@@ -281,18 +281,18 @@ Los criterios de preferencia se aplican sucesivamente, en el siguiente orden:
 | <mark>**3**</mark> | <mark>Sexo, dentro del mismo grado</mark> | <mark>El varón sobre la mujer.</mark> |
 | <mark>**4**</mark> | <mark>Edad, dentro del mismo sexo</mark> | <mark>La persona de mayor edad sobre la de menor edad.</mark> |
 
-La preferencia por sexo solo opera dentro del mismo grado.
+La <mark>preferencia por sexo solo opera dentro del mismo grado</mark>.
 
 #### 5.3.2. Disposiciones complementarias de la sucesión
 
 | Artículo | Supuesto | Régimen |
 | --- | --- | --- |
-| **57.2** | Heredero de la Corona | Dignidad de Príncipe o Princesa de Asturias desde el nacimiento o desde el hecho que origine su llamamiento, junto con los demás títulos tradicionales del sucesor. |
+| <mark>**57.2**</mark> | <mark>Heredero de la Corona</mark> | <mark>Dignidad de Príncipe o Princesa de Asturias desde el nacimiento o desde el hecho que origine su llamamiento, junto con los demás títulos tradicionales del sucesor.</mark> |
 | <mark>**57.3**</mark> | <mark>Extinción de las líneas sucesorias</mark> | <mark>Las Cortes Generales proveen a la sucesión en la forma que más convenga a los intereses de España, una vez extinguidas todas las líneas llamadas en Derecho.</mark> |
 | <mark>**57.4**</mark> | <mark>Matrimonio expresamente prohibido</mark> | <mark>Quedan excluidas de la sucesión las personas con derecho a suceder que contraigan matrimonio pese a la prohibición expresa del Rey **y** de las Cortes Generales, así como sus descendientes.</mark> |
 | <mark>**57.5**</mark> | <mark>Abdicación, renuncia y dudas sucesorias</mark> | <mark>Resolución mediante **ley orgánica**.</mark> |
 
-La abdicación supone dejar la Corona que ya se ostenta. La renuncia supone desistir del derecho a suceder. La reforma del título II sigue el procedimiento agravado del art. 168.
+La <mark>abdicación supone dejar la Corona que ya se ostenta</mark>. La <mark>renuncia supone desistir del derecho a suceder</mark>. La <mark>reforma del título II sigue el procedimiento agravado del art. 168</mark>.
 
 ### 5.4. Regencia (artículo 59)
 
@@ -316,7 +316,7 @@ La abdicación supone dejar la Corona que ya se ostenta. La renuncia supone desi
 | <mark>**Legítima**</mark> | <mark>Padre o madre del Rey mientras permanezcan viudos, si no existe tutor testamentario.</mark> |
 | <mark>**Parlamentaria**</mark> | <mark>Persona nombrada por las Cortes Generales en defecto de las anteriores.</mark> |
 
-<mark>La acumulación de los cargos de tutor y regente solo se permite en el padre, la madre o los ascendientes directos del Rey (**60.1**). La tutela es incompatible con cualquier cargo o representación política (**60.2**).</mark>
+La <mark>acumulación de los cargos de tutor y regente solo se permite</mark> en el <mark>padre, la madre o los ascendientes directos del Rey</mark> (**60.1**). La <mark>tutela es incompatible con cualquier cargo o representación política</mark> (**60.2**).
 
 ### 5.6. Proclamación y juramento (artículo 61)
 
@@ -335,13 +335,13 @@ La abdicación supone dejar la Corona que ya se ostenta. La renuncia supone desi
 | <mark>**64.1**</mark> | <mark>Regla general</mark> | <mark>Refrendo del presidente del Gobierno o, cuando corresponda, del ministro competente.</mark> |
 | <mark>**64.1**</mark> | <mark>Propuesta y nombramiento del presidente del Gobierno</mark> | <mark>Refrendo del presidente del Congreso de los Diputados.</mark> |
 | <mark>**64.1 y 99.5**</mark> | <mark>Disolución de ambas Cámaras por falta de investidura</mark> | <mark>Refrendo del presidente del Congreso de los Diputados.</mark> |
-| **64.2** | Responsabilidad del acto | Corresponde a quien lo refrenda. |
+| <mark>**64.2**</mark> | <mark>Responsabilidad del acto</mark> | <mark>Corresponde a quien lo refrenda.</mark> |
 | **65.1** | Dotación presupuestaria | Cantidad global con cargo a los Presupuestos del Estado para el sostenimiento de la Familia y Casa del Rey, de libre distribución por este. |
 | <mark>**65.2**</mark> | <mark>Personal de la Casa del Rey</mark> | <mark>Libre nombramiento y relevo de sus miembros civiles y militares; excepción expresa al refrendo.</mark> |
 
 ### 5.8. Relaciones de la Corona con las instituciones del Estado
 
-<mark>El Rey sanciona las leyes en **15 días**, las promulga y ordena su publicación inmediata (art. 91 CE). Para el nombramiento y la disolución, se aplican los arts. 99 y 115, con los refrendos del art. 64.</mark>
+<mark>El Rey sanciona las leyes en **15 días**, las promulga y ordena su publicación inmediata</mark> (art. 91 CE). Para el nombramiento y la disolución, se aplican los arts. 99 y 115, con los refrendos del art. 64.
 
 #### 5.8.1. Procedimiento de nombramiento del presidente del Gobierno (artículo 99)
 
