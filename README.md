@@ -57,10 +57,10 @@ El [programa oficial](skills/contenido.md) establece los 34 temas, distribuidos 
 | Flashcards | Recuperar de memoria términos, tecnologías, fechas y datos. | [JSON](apuntes/flashcards/) |
 | Tests | Comprobar conocimientos con cuatro alternativas y una respuesta válida. | [Markdown](apuntes/tests/) |
 | Supuestos | Aplicar conocimientos de Desarrollo, con dos preguntas de Tecnología básica por caso y clave de respuestas. | [Markdown y diagramas](apuntes/practico/) |
-| Exámenes | Cuestionarios históricos de ingreso libre de 2023, 2024 (A) y 2026 (A), con reservas, ambos supuestos y plantillas definitivas. | [JSON](apuntes/examenes/) · [Capturas originales](recursos/examenes/) |
+| Exámenes | Cuestionarios históricos de ingreso libre de 2021, 2023, 2024 (A) y 2026 (A y extraordinario), con reservas, ambos supuestos y plantillas definitivas. | [JSON](apuntes/examenes/) · [Capturas originales](recursos/examenes/) |
 | Resúmenes | Sintetizar los conceptos en dos páginas visuales por tema. | [JSON](apuntes/resumenes/) |
 
-Los exámenes oficiales son un archivo histórico del INAP, separado del material original del grupo y de los cinco PDF. Su app respeta el orden original y muestra las reservas; solo cuenta las que sustituyen a preguntas anuladas. La puntuación directa de cada parte resta un tercio por error, sin penalizar las preguntas en blanco. Se conservan los enunciados, alternativas y claves de su convocatoria, incluidas las preguntas anuladas; no se actualizan para adaptarlos al temario vigente.
+Los exámenes oficiales son un archivo histórico del INAP, separado del material original del grupo y de los cinco PDF. Se incorporan únicamente cuadernillos oficiales con texto extraíble directamente del PDF, sin OCR ni capturas de páginas completas; las figuras originales se conservan como imágenes cuando son necesarias. No se duplican modelos que solo reordenan preguntas. Su app respeta el orden original y muestra las reservas; solo cuenta las que sustituyen a preguntas anuladas. La puntuación directa de cada parte resta un tercio por error, sin penalizar las preguntas en blanco. Se conservan los enunciados, alternativas y claves de su convocatoria, incluidas las preguntas anuladas; no se actualizan para adaptarlos al temario vigente.
 
 ## Autoría
 

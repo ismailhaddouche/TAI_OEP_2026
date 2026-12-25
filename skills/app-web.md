@@ -53,6 +53,8 @@ El constructor descubre los temas de las carpetas de bloques por su numeración,
 
 ## Exámenes
 
+Solo se incorporan cuadernillos del INAP cuyo texto se pueda extraer directamente del PDF, sin OCR ni captura de páginas; se conservan imágenes de figuras originales cuando son necesarias. Las claves definitivas prevalecen y pueden cotejarse visualmente si la plantilla es una imagen. No se duplican modelos que únicamente reordenan preguntas.
+
 El constructor descubre los JSON de `apuntes/examenes/` y conserva íntegra su estructura dentro de `dist/apps/examenes/data.json`, como una lista de exámenes ordenados por fecha. Copia las capturas a `dist/apps/examenes/recursos/examenes/`, manteniendo las rutas relativas de cada JSON. No se editan los datos generados ni se incluye un listado fijo de años. `python -m scripts.validar_examenes` comprueba el inventario, las preguntas, las claves, las anulaciones y las rutas de imágenes antes de publicar.
 
 - Elige un examen por fecha y modelo, y solo uno de sus dos supuestos. Se conservan las 85 preguntas de teoría (80 ordinarias y 5 reservas) y las 25 del supuesto elegido (20 ordinarias y 5 reservas) en su orden original, sin sorteo ni reordenación de las alternativas.
