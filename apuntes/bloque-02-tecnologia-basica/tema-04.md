@@ -218,7 +218,7 @@ Finalización: A = 9, B = 8, C = 5. Esperas: 4, 5 y 4; media 13/3 ≈ 4,33. Resp
 
 <mark>La <u>concurrencia</u> permite que varias tareas progresen en intervalos solapados. En un único núcleo, el sistema operativo puede alternarlas mediante cambios de contexto. El <u>paralelismo</u> requiere que se ejecuten simultáneamente, por ejemplo, en núcleos distintos.</mark>
 
-<mark>En la ejecución multihilo, los hilos del mismo proceso comparten el espacio de direcciones. En la ejecución multiproceso, cada proceso dispone de su propio espacio y puede intercambiar datos mediante <u>comunicación entre procesos</u> (IPC, Inter-Process Communication). Son mecanismos de IPC las tuberías, las colas de mensajes, los sockets y la memoria compartida.</mark> En esta última, el sistema permite que varios procesos accedan a la misma región desde sus respectivos espacios de direcciones.
+En la <mark>ejecución multihilo, los hilos del mismo proceso comparten el espacio de direcciones</mark>. En la <mark>ejecución multiproceso, cada proceso dispone de su propio espacio</mark> y puede intercambiar datos mediante <mark><u>comunicación entre procesos</u> (IPC, Inter-Process Communication)</mark>. Son mecanismos de IPC las <mark>tuberías, las colas de mensajes, los sockets y la memoria compartida</mark>. En esta última, el sistema permite que varios procesos accedan a la misma región desde sus respectivos espacios de direcciones.
 
 #### 2.3.2. Sincronización y espera por recursos
 
@@ -501,7 +501,7 @@ flowchart TD
 
 #### 4.2.2. Creación de procesos y memoria en Windows
 
-<mark>La API Win32 `CreateProcess` crea un proceso nuevo para el ejecutable indicado, junto con su hilo principal. Devuelve identificadores y manejadores del proceso y del hilo. Objetos de sincronización de Win32 como los eventos, los mutex y los semáforos permiten coordinar hilos y procesos.</mark>
+La API Win32 <mark>`CreateProcess` crea un proceso nuevo para el ejecutable indicado, junto con su hilo principal</mark>. <mark>Devuelve identificadores y manejadores del proceso y del hilo</mark>. Objetos de sincronización de Win32 como los <mark>eventos, los mutex y los semáforos</mark> permiten coordinar hilos y procesos.
 
 <mark>El archivo de paginación `pagefile.sys` sirve de respaldo para determinadas páginas modificadas, amplía el límite de memoria comprometida del sistema y puede utilizarse para volcados de diagnóstico, según la configuración.</mark>
 
@@ -1643,7 +1643,7 @@ rsync -avn ./practica/ ./destino/
 
 #### 5.8.6. Procesos, memoria y rendimiento
 
-<mark>`ps -ef` muestra procesos con formato completo; una tubería a `grep "$USER"` filtra las líneas que contienen el nombre del usuario, incluso coincidencias en otros campos. Para seleccionar procesos por identidad se utilizan `ps -u usuario` (usuario efectivo) o `ps -U usuario` (usuario real).</mark>
+<mark>`ps -ef` muestra procesos con formato completo</mark>; una tubería a <mark>`grep "$USER"` filtra las líneas que contienen el nombre del usuario, incluso coincidencias en otros campos</mark>. Para seleccionar procesos por identidad se utilizan <mark>`ps -u usuario` (usuario efectivo) o `ps -U usuario` (usuario real)</mark>.
 
 | Comando | Función |
 | --- | --- |
@@ -1739,7 +1739,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-<mark>T y t: paradas distintas; I y X no son etapas ordinarias de tareas de usuario. Flecha discontinua: recogida automática. Zombi: terminado, conserva información de salida hasta `wait`/`waitpid` o recogida automática. Huérfano: pierde padre, adoptado por PID 1 o subreaper; puede seguir ejecutándose.</mark>
+<mark>T y t: paradas distintas</mark>; <mark>I y X no son etapas ordinarias de tareas de usuario</mark>. Flecha discontinua: recogida automática. <mark>Zombi: terminado, conserva información de salida hasta `wait`/`waitpid` o recogida automática</mark>. <mark>Huérfano: pierde padre, adoptado por PID 1 o subreaper; puede seguir ejecutándose</mark>.
 
 SIGKILL pendiente no garantiza terminación inmediata en espera no interrumpible.
 
@@ -1985,7 +1985,7 @@ flowchart TD
 
 Android puede usar ext4 y F2FS según el dispositivo. El cifrado basado en archivos (FBE) permite proteger datos con claves distintas, algunas disponibles solo tras el desbloqueo.
 
-<mark>ADB (Android Debug Bridge) permite desarrollar y diagnosticar aplicaciones en dispositivos autorizados. `adb devices` lista dispositivos, `adb shell` abre una shell remota y `adb install` instala un APK. `adb push` copia del ordenador al dispositivo y `adb pull` del dispositivo al ordenador.</mark>
+<mark>ADB (Android Debug Bridge) permite desarrollar y diagnosticar aplicaciones en dispositivos autorizados</mark>. <mark>`adb devices` lista dispositivos, `adb shell` abre una shell remota y `adb install` instala un APK</mark>. <mark>`adb push` copia del ordenador al dispositivo y `adb pull` del dispositivo al ordenador</mark>.
 
 | Componente de un APK | Finalidad |
 | --- | --- |

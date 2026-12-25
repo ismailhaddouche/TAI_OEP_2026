@@ -342,7 +342,7 @@ WS-BPEL 2.0 (Web Services Business Process Execution Language) es un estándar O
 | <mark>Datos</mark> | <mark>Transacciones locales.</mark> | <mark>Coordinación entre límites.</mark> |
 | <mark>Operación</mark> | <mark>Menos componentes de red.</mark> | <mark>Mayor complejidad distribuida.</mark> |
 
-<mark>Los microservicios delimitan capacidades y contratos; su propiedad de datos puede ser lógica sin exigir un SGBD físico por servicio. Compartir esquemas internos y obligar a desplegar todo conjuntamente reduce su independencia. Un monolito también puede tener capas y módulos.</mark>
+Los <mark>microservicios delimitan capacidades y contratos; su propiedad de datos puede ser lógica sin exigir un SGBD físico por servicio</mark>. <mark>Compartir esquemas internos y obligar a desplegar todo conjuntamente reduce su independencia</mark>. Un monolito también puede tener capas y módulos.
 
 ### 4.4. Resiliencia y consistencia
 
@@ -474,7 +474,7 @@ POST y PATCH pueden ser idempotentes bajo un contrato concreto. DELETE puede res
 | <mark>`Cache-Control`</mark> | <mark>Política de caché.</mark> |
 | <mark>`Retry-After`</mark> | <mark>Momento o plazo para reintentar.</mark> |
 
-<mark>`If-None-Match: "v1"` compara las etiquetas de forma débil. Si coinciden al evaluar la precondición, el servidor devuelve `304 Not Modified` ante GET o HEAD y `412 Precondition Failed` ante otros métodos. Por ejemplo, `If-None-Match: *` en un PUT permite crear el recurso solo si aún no existe. `If-Match: "v1"` usa comparación fuerte y permite condicionar una modificación a la versión que vio el cliente. Si falla esa precondición, el servidor no aplica la modificación y devuelve `412 Precondition Failed`.</mark> Puede responder con un código 2xx si determina que el cambio solicitado ya está aplicado (RFC 9110, apartados 13.1.1 y 13.2.2).
+<mark>`If-None-Match: "v1"` compara las etiquetas de forma débil</mark>. <mark>Si coinciden al evaluar la precondición, el servidor devuelve `304 Not Modified` ante GET o HEAD y `412 Precondition Failed` ante otros métodos</mark>. Por ejemplo, <mark>`If-None-Match: *` en un PUT permite crear el recurso solo si aún no existe</mark>. <mark>`If-Match: "v1"` usa comparación fuerte y permite condicionar una modificación a la versión que vio el cliente</mark>. <mark>Si falla esa precondición, el servidor no aplica la modificación y devuelve `412 Precondition Failed`</mark>. Puede responder con un código 2xx si determina que el cambio solicitado ya está aplicado (RFC 9110, apartados 13.1.1 y 13.2.2).
 
 La caché puede estar en el navegador, un proxy o una CDN (Content Delivery Network). Las [directivas y reglas de reutilización de respuestas](../bloque-04-sistemas-y-comunicaciones/tema-08.md#56-caché-http) se aplican según el tipo de caché y el estado de la respuesta almacenada.
 
@@ -559,7 +559,7 @@ Ejemplo SOAP 1.2:
 
 ### 7.2. Binding y datos binarios
 
-<mark>WSDL 1.1 distingue estilo RPC (procedimientos) y document (documentos XML), y uso literal (conforme al esquema) o encoded (reglas de codificación). Document/literal es habitual para interoperabilidad; wrapped agrupa parámetros en un elemento envolvente. RPC/literal también existe.</mark>
+<mark>WSDL 1.1 distingue estilo RPC (procedimientos) y document (documentos XML), y uso literal (conforme al esquema) o encoded (reglas de codificación)</mark>. <mark>Document/literal es habitual para interoperabilidad</mark>; <mark>wrapped agrupa parámetros en un elemento envolvente</mark>. RPC/literal también existe.
 
 MTOM (Message Transmission Optimization Mechanism) optimiza contenido binario lógico de SOAP mediante XOP (XML-binary Optimized Packaging). `xop:Include` referencia partes binarias de un paquete MIME `multipart/related`, cuya parte raíz utiliza `application/xop+xml`. Evita la expansión de Base64 y permite reconstruir el mensaje.
 
@@ -618,7 +618,7 @@ WSDL 2.0 utiliza `description`, `interface` y `endpoint` en lugar de `definition
 
 ### 8.2. Implementación y generación
 
-<mark>JAX-WS (Java API for XML Web Services), actualmente Jakarta XML Web Services, implementa SOAP. Utilizaba `javax.jws` y `javax.xml.ws`; Jakarta XML Web Services 4.0 usa `jakarta.jws` y `jakarta.xml.ws`. El JDK 11 retiró estas API y herramientas integradas.</mark>
+<mark>JAX-WS (Java API for XML Web Services), actualmente Jakarta XML Web Services, implementa SOAP</mark>. Utilizaba <mark>`javax.jws` y `javax.xml.ws`; Jakarta XML Web Services 4.0 usa `jakarta.jws` y `jakarta.xml.ws`</mark>. El <mark>JDK 11 retiró estas API y herramientas integradas</mark>.
 
 | Herramienta o anotación | Función |
 | --- | --- |
@@ -835,7 +835,7 @@ PKCE (Proof Key for Code Exchange, RFC 7636) vincula el canje del código de aut
 
 ### 11.2. JWT
 
-<mark>JWT (JSON Web Token) representa afirmaciones (claims), no un protocolo de autenticación. Un JWT firmado con JWS (JSON Web Signature) compacto contiene tres segmentos Base64url separados por puntos: Header, Payload y Signature. JWE (JSON Web Encryption) proporciona cifrado y su representación compacta contiene cinco segmentos.</mark>
+<mark>JWT (JSON Web Token) representa afirmaciones (claims), no un protocolo de autenticación</mark>. Un <mark>JWT firmado con JWS (JSON Web Signature) compacto contiene tres segmentos Base64url separados por puntos: Header, Payload y Signature</mark>. <mark>JWE (JSON Web Encryption) proporciona cifrado y su representación compacta contiene cinco segmentos</mark>.
 
 | Claim | Significado |
 | --- | --- |

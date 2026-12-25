@@ -926,7 +926,7 @@ Esta clasificación clásica de diseño estructurado no equivale a los tipos de 
 
 Una clase Matricula debe aplicar sus reglas de calificación; una clase MatriculaRepository gestiona persistencia y un servicio coordina el caso de uso. Delegar consiste en solicitar a otro objeto que realice una tarea en lugar de implementarla en el objeto llamador.
 
-<mark>La ley de Demeter o principio de conocimiento mínimo limita el conocimiento que un objeto tiene de la estructura interna de otros. Si un servicio necesita la localidad de entrega, puede pedírsela al pedido mediante `pedido.localidadEntrega()` en vez de navegar por `pedido.getCliente().getDireccion().getLocalidad()`. Reduce acoplamiento; no prohíbe mecánicamente encadenar métodos.</mark>
+La <mark>ley de Demeter o principio de conocimiento mínimo limita el conocimiento que un objeto tiene de la estructura interna de otros</mark>. Si un servicio necesita la localidad de entrega, puede pedírsela al pedido mediante `pedido.localidadEntrega()` en vez de navegar por `pedido.getCliente().getDireccion().getLocalidad()`. <mark>Reduce acoplamiento; no prohíbe mecánicamente encadenar métodos</mark>.
 
 ### 4.2. Principios SOLID
 
@@ -938,7 +938,7 @@ Una clase Matricula debe aplicar sus reglas de calificación; una clase Matricul
 | <mark>ISP (Interface Segregation Principle)</mark> | <mark>No obligar a clientes a depender de operaciones que no utilizan.</mark> | <mark>Separar consulta de modificación si sus clientes difieren.</mark> |
 | <mark>DIP (Dependency Inversion Principle)</mark> | <mark>Las políticas de alto nivel y los detalles dependen de abstracciones.</mark> | <mark>ServicioMatriculas depende de MatriculaRepository, no de una implementación SQL concreta.</mark> |
 
-<mark>LSP es más exigente que coincidir en firmas: un subtipo no debe reforzar precondiciones ni debilitar las garantías del contrato. Si una clase Rectangulo permite cambiar anchura y altura independientemente, un Cuadrado mutable que fuerce ambas a ser iguales puede incumplir ese contrato. No basta con una relación geométrica «es un».</mark>
+LSP es más exigente que coincidir en firmas: un <mark>subtipo no debe reforzar precondiciones ni debilitar las garantías del contrato</mark>. Si una clase Rectangulo permite cambiar anchura y altura independientemente, un Cuadrado mutable que fuerce ambas a ser iguales puede incumplir ese contrato. <mark>No basta con una relación geométrica «es un»</mark>.
 
 #### 4.2.1. Segregación de interfaces e inversión de dependencias
 
@@ -1302,7 +1302,7 @@ En notación UML textual un atributo se escribe visibilidad nombre: Tipo y una o
 
 ### 6.3. Asociación y multiplicidades
 
-<mark>Una <u>asociación</u> describe vínculos entre instancias de clasificadores. Un vínculo (link) es una instancia de la asociación. Cada extremo puede tener nombre de rol, multiplicidad, navegabilidad y otras propiedades. La multiplicidad situada junto a una clase indica cuántas instancias de esa clase se relacionan con una instancia situada en el extremo opuesto.</mark>
+Una <mark><u>asociación</u> describe vínculos entre instancias de clasificadores</mark>. Un <mark>vínculo (link) es una instancia de la asociación</mark>. Cada extremo puede tener nombre de rol, multiplicidad, navegabilidad y otras propiedades. La <mark>multiplicidad situada junto a una clase indica cuántas instancias de esa clase se relacionan con una instancia situada en el extremo opuesto</mark>.
 
 | Multiplicidad | Límites (mín.–máx.) | Interpretación |
 | --- | --- | --- |
@@ -1714,7 +1714,7 @@ El resultado es `true`. El modelo de objetos admite una nota pendiente. Si la co
 
 ### 6.10. Interpretación y construcción del diagrama
 
-<mark>Para construir un diagrama de clases se identifican primero conceptos y responsabilidades. Se añaden atributos necesarios, operaciones que expresan el comportamiento y relaciones justificadas. Después se establecen multiplicidades en ambos extremos, dirección de navegación cuando proceda y restricciones que no pueden expresarse solo con multiplicidades.</mark>
+Para construir un diagrama de clases se <mark>identifican primero conceptos y responsabilidades</mark>. Se añaden <mark>atributos necesarios, operaciones que expresan el comportamiento y relaciones justificadas</mark>. Después se establecen <mark>multiplicidades en ambos extremos, dirección de navegación cuando proceda y restricciones</mark> que no pueden expresarse solo con multiplicidades.
 
 | Regla del problema | Elemento UML |
 | --- | --- |
@@ -2763,7 +2763,7 @@ Repository abstrae colecciones del dominio; DAO encapsula acceso a datos; DTO (D
 
 Interpreter también es un patrón GoF. Event Bus desacopla productores y consumidores; ESB (Enterprise Service Bus) integra, enruta y transforma mensajes entre sistemas.
 
-<mark>En los tres patrones de presentación, el modelo representa el estado y las reglas de la aplicación; no equivale únicamente a la base de datos. La vista muestra información y recoge acciones del usuario. La diferencia se encuentra en el componente que coordina esa interacción.</mark>
+En los tres patrones de presentación, el <mark>modelo representa el estado y las reglas de la aplicación; no equivale únicamente a la base de datos</mark>. La <mark>vista muestra información y recoge acciones del usuario</mark>. La <mark>diferencia se encuentra en el componente que coordina esa interacción</mark>.
 
 | Patrón | Componente de coordinación | Ejemplo de funcionamiento |
 | --- | --- | --- |

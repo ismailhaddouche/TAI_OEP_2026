@@ -613,7 +613,7 @@
 - c) Puede retirarse en cualquier momento.
 - d) El responsable debe poder demostrar que se otorgó.
 
-**88.** ¿Qué principio del artículo 5 RGPD exige limitar los datos a los necesarios para la finalidad del tratamiento?
+**88.** Un organismo necesita recoger datos para tramitar una solicitud. Decide suprimir todos los campos que no sean necesarios para esa finalidad. Conforme al artículo 5 RGPD, actúa en aplicación del principio de:
 
 - a) Limitación del plazo de conservación.
 - b) Exactitud.

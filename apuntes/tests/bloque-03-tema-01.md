@@ -95,7 +95,7 @@
 - c) 9 y 12.
 - d) 11 y 10.
 
-**14.** ¿Qué operación conserva las tuplas sin correspondencia de ambas relaciones?
+**14.** Se desea mostrar en una sola relación los centros y sus impresoras asignadas, incluyendo centros sin impresora e impresoras todavía sin centro. Seleccione la operación de álgebra relacional que conserva ambos tipos de fila sin correspondencia.
 
 - a) Reunión externa completa.
 - b) Reunión interna.
@@ -144,7 +144,7 @@
 - c) Compuesto.
 - d) Multivalorado.
 
-**21.** ¿Qué forma normal exige que todo determinante de una dependencia funcional no trivial sea superclave, sin excepción por atributos primos?
+**21.** Sea R(A,B,C), cuyas únicas claves candidatas son AB y AC. Entre sus dependencias funcionales figura C → B. La relación satisface la tercera forma normal, pero esa dependencia infringe la condición sobre los determinantes propia de:
 
 - a) 3FN.
 - b) 1FN.
@@ -291,7 +291,7 @@
 - c) Secundarias de búsqueda.
 - d) Foráneas.
 
-**42.** ¿Qué tipo de clave se crea para el sistema sin significado de negocio necesario?
+**42.** Una aplicación asigna a cada expediente un entero generado que no representa la fecha, la provincia ni ningún otro dato del negocio. Se elige ese entero como clave. La clave así creada se clasifica como:
 
 - a) Artificial o subrogada.
 - b) Natural.
@@ -501,7 +501,7 @@
 - c) Ocurrencia.
 - d) Dominio.
 
-**72.** ¿Qué caracteriza una dependencia funcional completa de Y respecto de X?
+**72.** En una relación, el conjunto X = {A, B} determina Y = {C}, pero ni A ni B por separado determinan C. Suponiendo que C no sea constante, seleccione la definición de dependencia funcional completa que cumple este caso.
 
 - a) Cualquier subconjunto de X determina Y.
 - b) Y ha de ser una clave candidata de la relación.
@@ -634,7 +634,7 @@
 - c) UNIQUE.
 - d) DEFAULT.
 
-**91.** ¿Qué acción referencial sustituye la referencia afectada por un valor predeterminado que debe satisfacer las restricciones?
+**91.** En un SGBD que admite las cuatro acciones referenciales propuestas, al borrar una categoría se quiere conservar sus expedientes, asignándoles el identificador de otra categoría definida por defecto y que debe existir. Seleccione la acción referencial adecuada.
 
 - a) SET DEFAULT.
 - b) CASCADE.
@@ -655,7 +655,7 @@
 - c) Vista sin claves.
 - d) Una única columna multivalorada.
 
-**94.** ¿Qué operador devuelve las tuplas relacionadas con todos los valores de la relación divisora?
+**94.** Una relación matricula alumnos en asignaturas y otra enumera todas las asignaturas obligatorias. Para identificar a los alumnos matriculados en cada una de las obligatorias se aplica el operador:
 
 - a) División.
 - b) Producto cartesiano.

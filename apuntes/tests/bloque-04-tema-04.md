@@ -207,7 +207,7 @@
 - c) SHA-256.
 - d) AES-256 en modo GCM.
 
-**30.** ¿Qué modalidad de controlador de dominio aloja una copia de solo lectura del directorio?
+**30.** Una oficina remota de una organización necesita disponer de un controlador de dominio local, pero no se quiere mantener en ella una copia del directorio que admita las operaciones normales de escritura. Seleccione la modalidad adecuada.
 
 - a) PDC Emulator
 - b) RWDC
@@ -340,7 +340,7 @@
 - c) `show spanning-tree`.
 - d) `show mac address-table`.
 
-**49.** ¿Qué modelo controla el acceso a objetos SNMP mediante vistas de la MIB?
+**49.** El administrador de SNMPv3 debe restringir qué objetos MIB pueden consultar los distintos grupos de usuarios. Seleccione el modelo que define ese control de acceso por vistas.
 
 - a) AgentX
 - b) SMIv2
@@ -361,7 +361,7 @@
 - c) `objectClass`
 - d) `ou`
 
-**52.** ¿Qué mecanismo filtra mensajes DHCP según la confianza asignada a los puertos del switch?
+**52.** En una red conmutada solo se confía en los puertos que conectan con los servidores DHCP legítimos y se quiere filtrar los mensajes según esa condición. Seleccione el mecanismo de protección.
 
 - a) DHCP snooping.
 - b) SPAN.
@@ -396,7 +396,7 @@
 - c) UDP 161.
 - d) TCP 123.
 
-**57.** ¿Qué modalidad de administración utiliza una infraestructura separada de la red de producción?
+**57.** Cuando cae la red de producción se necesita conservar la capacidad de acceder a los equipos de comunicaciones mediante otra infraestructura. Seleccione la modalidad administrativa que proporciona esa separación.
 
 - a) In-band.
 - b) Out-of-band.
@@ -494,7 +494,7 @@
 - c) Fault.
 - d) Configuration.
 
-**71.** ¿Qué tipo SMIv2 representa un valor no negativo que puede aumentar o disminuir dentro de sus límites?
+**71.** Una métrica SMIv2 mide el número de conexiones activas y debe representar tanto incrementos como decrementos de ese número, sin signo y dentro de un límite. Seleccione el tipo adecuado.
 
 - a) IpAddress
 - b) Counter32
@@ -536,7 +536,7 @@
 - c) VTP
 - d) DTP
 
-**77.** ¿Qué estructura de Active Directory representa la conectividad física mediante subredes?
+**77.** Una organización agrupa en Active Directory varias subredes de una sede conectadas por enlaces de alta velocidad para reflejar su topología física. La estructura que representa esa agrupación es:
 
 - a) Catálogo global.
 - b) Unidad organizativa.
@@ -662,7 +662,7 @@
 - c) SID
 - d) GPO
 
-**95.** ¿Qué tipo de transferencia DNS permite recuperar cambios incrementales de una zona?
+**95.** Un servidor DNS secundario tiene una versión anterior de una zona y se quiere que recupere solo los cambios disponibles, en lugar de transferir toda la zona. Seleccione el tipo de transferencia.
 
 - a) QUERY
 - b) UPDATE

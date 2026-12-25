@@ -84,7 +84,7 @@ Un atributo compuesto se puede desglosar en componentes con significado propio. 
 
 ## Pregunta 21 · C
 
-FNBC exige que el determinante de toda dependencia funcional no trivial sea superclave. La excepción de la tercera forma normal para un atributo determinado primo queda excluida. [Bloque III, tema 1, § 7.4](../../bloque-03-desarrollo-de-sistemas/tema-01.md#74-tercera-forma-normal-3fn) · [Bloque III, tema 1, § 7.5](../../bloque-03-desarrollo-de-sistemas/tema-01.md#75-forma-normal-de-boyce-codd-fnbc).
+C no es superclave, aunque B es primo por pertenecer a la clave candidata AB. La dependencia C → B se admite en 3FN, pero FNBC exige que todo determinante de una dependencia no trivial sea superclave. [Bloque III, tema 1, § 7.4](../../bloque-03-desarrollo-de-sistemas/tema-01.md#74-tercera-forma-normal-3fn) · [Bloque III, tema 1, § 7.5](../../bloque-03-desarrollo-de-sistemas/tema-01.md#75-forma-normal-de-boyce-codd-fnbc).
 
 ## Pregunta 22 · D
 

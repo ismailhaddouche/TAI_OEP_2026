@@ -642,7 +642,7 @@ Si un índice disperso guarda las primeras claves de tres bloques (10, 30 y 50),
 
 ### 2.4. Operaciones y tipos de ficheros
 
-<mark>Las operaciones habituales son abrir, leer, escribir, localizar, actualizar, eliminar registros y cerrar el fichero. El **borrado lógico** marca un registro como inactivo para excluirlo de las consultas. El **borrado físico** retira el registro y puede liberar su espacio o exigir una reorganización.</mark>
+Las operaciones habituales son abrir, leer, escribir, localizar, actualizar, eliminar registros y cerrar el fichero. El <mark>**borrado lógico** marca un registro como inactivo</mark> para excluirlo de las consultas. El <mark>**borrado físico** retira el registro y puede liberar su espacio o exigir una reorganización</mark>.
 
 Clasificación funcional: maestros (datos estables), movimientos/transacciones (modificaciones), temporales (procesos intermedios), históricos (estados o eventos pasados).
 
@@ -757,7 +757,7 @@ Para un vector de `n` elementos con `n ≥ 1`, el máximo es **⌊log₂ n⌋ + 
 
 ### 3.5. Algoritmos de ordenación
 
-<mark>Una ordenación **estable** mantiene el orden relativo de los elementos con la misma clave. Una ordenación **in situ** deja los elementos ordenados en el vector original sin crear otro vector proporcional al tamaño de la entrada para almacenar los elementos.</mark> Para calcular el espacio auxiliar total se incluye la pila de llamadas. Por ejemplo, la partición de Quicksort puede usar espacio constante y su versión recursiva directa llegar a necesitar O(n) de pila en el peor caso.
+Una <mark>ordenación **estable** mantiene el orden relativo de los elementos con la misma clave</mark>. Una <mark>ordenación **in situ** deja los elementos ordenados en el vector original sin crear otro vector proporcional al tamaño de la entrada</mark> para almacenar los elementos. Para calcular el espacio auxiliar total se incluye la pila de llamadas. Por ejemplo, la partición de Quicksort puede usar espacio constante y su versión recursiva directa llegar a necesitar O(n) de pila en el peor caso.
 
 Por ejemplo, al ordenar `(2, A), (1, B), (2, C)` por su clave numérica, una ordenación estable mantiene `(2, A)` delante de `(2, C)`.
 
@@ -905,7 +905,7 @@ El algoritmo A* ordena los nodos pendientes por **f(v) = g(v) + h(v)**. `g(v)` e
 | <mark>Prim</mark> | <mark>Amplía un árbol desde un vértice, eligiendo la arista de menor peso que conecta con un vértice aún no incluido.</mark> |
 | <mark>Kruskal</mark> | <mark>Considera las aristas en orden creciente de peso y acepta las que no forman ciclos.</mark> |
 
-<mark>En el grafo anterior, Prim puede seleccionar A–B (2), B–C (1) y C–D (3). Kruskal selecciona las mismas aristas en orden creciente de peso. El coste total es 6. Si el grafo no es conexo, se obtiene un bosque de expansión mínima.</mark>
+En el grafo anterior, Prim puede seleccionar A–B (2), B–C (1) y C–D (3). Kruskal selecciona las mismas aristas en orden creciente de peso. El coste total es 6. <mark>Si el grafo no es conexo, se obtiene un bosque de expansión mínima</mark>.
 
 ### 3.8. Comprobación de algoritmos
 
@@ -951,7 +951,7 @@ DOCX, ODT, EPUB, JAR y APK suelen usar ZIP como paquete. Para distinguirlos, se 
 
 #### 4.2.1. CSV
 
-<mark>**CSV** (Comma-Separated Values) representa tablas en texto. El RFC 4180 describe la coma como separador, CRLF como salto de línea entre registros y la cabecera como opcional. Si un campo contiene comas, comillas dobles o un salto de línea, se encierra entre comillas dobles.</mark> Cada comilla doble del contenido se escribe dos veces. En **TSV**, el separador es el tabulador.
+<mark>**CSV** (Comma-Separated Values) representa tablas en texto</mark>. El <mark>RFC 4180 describe la coma como separador, CRLF como salto de línea entre registros y la cabecera como opcional</mark>. <mark>Si un campo contiene comas, comillas dobles o un salto de línea, se encierra entre comillas dobles</mark>. Cada comilla doble del contenido se escribe dos veces. En **TSV**, el separador es el tabulador.
 
 ```csv
 id,nombre,activo
@@ -976,7 +976,7 @@ El estándar excluye los comentarios, las comas finales, `NaN` e `Infinity`, y e
 
 #### 4.2.3. XML
 
-<mark>**XML** (Extensible Markup Language) es un lenguaje de marcado sensible a mayúsculas. Un documento **bien formado** respeta la sintaxis de XML. Un documento **válido** satisface además la DTD o el esquema aplicable. La [sintaxis de XML y sus espacios de nombres](../bloque-03-desarrollo-de-sistemas/tema-07.md#5-xml-sintaxis-y-namespaces) se aplican al desarrollo web.</mark>
+<mark>**XML** (Extensible Markup Language) es un lenguaje de marcado sensible a mayúsculas</mark>. Un documento <mark>**bien formado** respeta la sintaxis de XML</mark>. Un documento <mark>**válido** satisface además la DTD o el esquema aplicable</mark>. La [sintaxis de XML y sus espacios de nombres](../bloque-03-desarrollo-de-sistemas/tema-07.md#5-xml-sintaxis-y-namespaces) se aplican al desarrollo web.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>

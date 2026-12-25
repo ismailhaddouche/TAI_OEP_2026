@@ -40,7 +40,7 @@
 - c) `CREATE EVENT`.
 - d) `CREATE EVENT TRIGGER`.
 
-**6.** ¿Qué operador de comparación con subconsulta exige que la comparación sea verdadera para todos sus valores?
+**6.** Se quiere comparar el precio de un artículo con los de una subconsulta no vacía, sin valores nulos. La comparación `precio > ____ (SELECT precio FROM ofertas)` debe ser cierta únicamente si supera cada precio de la subconsulta. Seleccione el operador.
 
 - a) `SOME`.
 - b) `EXISTS`.
@@ -223,7 +223,7 @@
 - c) `THROW`.
 - d) `SIGNAL`.
 
-**32.** ¿Qué restricción rechaza una condición falsa, pero no necesariamente una condición desconocida por NULL?
+**32.** Una columna que admite NULL debe rechazar los importes negativos, pero puede conservar NULL. ¿Cuál de las siguientes restricciones aplica la condición `importe >= 0` con esa semántica SQL?
 
 - a) `NOT NULL`.
 - b) `FOREIGN KEY`.
@@ -300,7 +300,7 @@
 - c) `ALTER`.
 - d) `MERGE`.
 
-**43.** ¿Qué función Oracle obtiene la ruta de valores desde la raíz en una consulta jerárquica?
+**43.** Una consulta jerárquica de Oracle recorre una organización y debe mostrar para cada empleado el itinerario de nombres desde el nodo raíz hasta ese empleado. Indique la función apropiada.
 
 - a) `DBMS_OUTPUT.PUT_LINE`.
 - b) `SYS_CONNECT_BY_PATH`.
@@ -468,7 +468,7 @@
 - c) 1992.
 - d) 1976.
 
-**67.** ¿Qué función devuelve NULL cuando sus dos argumentos son iguales y, en caso contrario, el primero?
+**67.** En una expresión SQL se desea reemplazar por NULL un valor `cantidad` cuando coincida exactamente con otro valor `sentinela`. Si no coinciden, debe conservarse `cantidad`. Seleccione la función que admite directamente los dos operandos.
 
 - a) `IFNULL`.
 - b) `NULLIF`.
@@ -510,7 +510,7 @@
 - c) `ISO/IEC 25010`.
 - d) `ISO/IEC 10646`.
 
-**73.** ¿Qué función de Oracle selecciona uno de dos resultados según si el primer argumento es nulo o no?
+**73.** Una consulta de Oracle debe devolver la etiqueta `'informado'` si `correo` no es NULL y `'pendiente'` si es NULL. Se quiere utilizar la función de tres argumentos que acepta `correo` y ambas etiquetas. Selecciónela.
 
 - a) `NULLIF`.
 - b) `LENGTH`.
@@ -566,7 +566,7 @@
 - c) `DUP_VAL_ON_INDEX`.
 - d) `INVALID_CURSOR`.
 
-**81.** ¿Qué técnica protege principalmente frente a inyección SQL al incorporar valores externos a una consulta?
+**81.** Un formulario de búsqueda recibe un apellido que puede contener comillas. Se necesita pasar su valor al SGBD sin incorporar ese texto como parte de la sintaxis de la consulta. Señale la técnica apropiada.
 
 - a) Concatenación de cadenas sin validación.
 - b) Creación de índices únicos.
@@ -587,7 +587,7 @@
 - c) `WHERE`.
 - d) `HAVING`.
 
-**84.** ¿Qué cláusula de reunión permite especificar columnas de igual nombre sin repetir su nombre cualificado en una condición ON?
+**84.** Las tablas A y B tienen una columna `id`. Se quiere expresar una reunión por igualdad de esa columna indicando solo su nombre y sin escribir `A.id = B.id`. Seleccione la cláusula que permite nombrar explícitamente la columna de reunión.
 
 - a) `DISTINCT`.
 - b) `HAVING`.

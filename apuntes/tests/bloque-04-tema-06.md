@@ -25,7 +25,7 @@
 - c) Atenuación.
 - d) Cuantificación.
 
-**4.** ¿Qué técnica de conmutación requiere establecer previamente un circuito con recursos asignados?
+**4.** Antes de que dos interlocutores intercambien información, la red les reserva un camino con recursos dedicados que se mantienen durante toda la comunicación. Identifique la técnica de conmutación.
 
 - a) Conmutación de datagramas.
 - b) Conmutación de circuitos.
@@ -172,7 +172,7 @@
 - c) U/FTP.
 - d) S/FTP.
 
-**25.** ¿Qué término identifica la región elipsoidal alrededor de la trayectoria directa que debe considerarse en enlaces radioeléctricos direccionales?
+**25.** En el replanteo de un enlace radioeléctrico direccional hay visión directa entre las antenas, pero un obstáculo invade la zona elipsoidal circundante que también debe mantenerse despejada en la medida requerida. Identifique esa zona.
 
 - a) Zona de Nyquist.
 - b) Zona de Shannon.
@@ -186,7 +186,7 @@
 - c) MTBF.
 - d) RTT.
 
-**27.** ¿Qué equipo constituye la terminación de cabecera de una red óptica pasiva PON?
+**27.** En una red óptica pasiva se debe instalar en la central el equipo que comunica la red de distribución óptica con la red del operador. Seleccione esa terminación de cabecera.
 
 - a) CMTS.
 - b) ONT de abonado.
@@ -242,7 +242,7 @@
 - c) OFDM.
 - d) PCM.
 
-**35.** ¿Qué magnitud representa la pérdida de potencia de una señal al propagarse por un medio?
+**35.** Durante una medida de un enlace se observa que la potencia de salida de la señal es menor que la de entrada, sin necesidad de que haya cambiado su forma. La magnitud que cuantifica esa pérdida es:
 
 - a) Atenuación.
 - b) Jitter.
@@ -508,7 +508,7 @@
 - c) 10BASE-T.
 - d) 10BASE2.
 
-**73.** ¿Qué longitud máxima corresponde habitualmente al enlace permanente de cableado horizontal dentro de un canal de 100 metros?
+**73.** Se reserva parte del canal de cableado horizontal de 100 metros para los latiguillos. Indique la longitud máxima habitual del enlace permanente, sin incluir dichos latiguillos.
 
 - a) 90 m.
 - b) 100 m.

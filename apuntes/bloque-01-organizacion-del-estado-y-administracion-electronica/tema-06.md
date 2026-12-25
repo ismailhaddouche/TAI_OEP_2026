@@ -67,7 +67,7 @@ El Reglamento (UE) **2022/2065** de Servicios Digitales (DSA) establece exencion
 | <mark>Grave</mark> | <mark>30.001–150.000 €</mark> | <mark>2 años</mark> | <mark>2 años</mark> |
 | <mark>Muy grave</mark> | <mark>150.001–600.000 €</mark> | <mark>3 años</mark> | <mark>3 años</mark> |
 
-<mark>La reiteración de dos o más infracciones muy graves sancionadas firmemente en tres años puede dar lugar a prohibición de actuación en España hasta dos años. La Agencia Española de Protección de Datos (AEPD) tiene competencia sancionadora en determinados incumplimientos relativos a comunicaciones comerciales y cookies.</mark>
+La reiteración de <mark>dos o más infracciones muy graves sancionadas firmemente en tres años</mark> puede dar lugar a <mark>prohibición de actuación en España hasta dos años</mark>. La <mark>Agencia Española de Protección de Datos (AEPD) tiene competencia sancionadora en determinados incumplimientos relativos a comunicaciones comerciales y cookies</mark>.
 
 ## 3. Identidad electrónica
 
@@ -168,7 +168,7 @@ La [validación de cadenas X.509](../bloque-04-sistemas-y-comunicaciones/tema-05
 
 ### 5.2. Vigencia, estado y validación
 
-<mark>Para validar un certificado se comprueban su cadena de confianza, vigencia y estado. Un certificado puede estar vigente, suspendido, revocado o caducado. La <u>lista de revocación</u> (CRL) publica los números de serie revocados. El protocolo **OCSP** consulta el estado de un certificado concreto. El estado good indica como mínimo que no consta su revocación en las condiciones del protocolo (RFC 6960).</mark> Para validar una firma ya realizada se comprueba el estado del certificado al firmar con las evidencias disponibles.
+Para validar un certificado se comprueban su <mark>cadena de confianza, vigencia y estado</mark>. Un certificado puede estar <mark>vigente, suspendido, revocado o caducado</mark>. La <mark><u>lista de revocación</u> (CRL) publica los números de serie revocados</mark>. El protocolo <mark>**OCSP** consulta el estado de un certificado concreto</mark>. El <mark>estado good indica como mínimo que no consta su revocación en las condiciones del protocolo</mark> (RFC 6960). Para validar una firma ya realizada se comprueba el estado del certificado al firmar con las evidencias disponibles.
 
 ### 5.3. Servicios de confianza (Reglamento eIDAS)
 

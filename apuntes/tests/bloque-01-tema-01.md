@@ -375,7 +375,7 @@
 - c) 18.3.
 - d) 18.1.
 
-**54.** ¿Qué institución reconoce expresamente el artículo 27.10?
+**54.** Una ley regula la organización y el funcionamiento de los centros universitarios. Al hacerlo ha de respetar la garantía institucional reconocida en el artículo 27.10 CE, consistente en:
 
 - a) El Consejo de Estado.
 - b) La autonomía de las universidades.

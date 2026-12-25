@@ -32,7 +32,7 @@
 - c) ASP.NET Core Minimal APIs.
 - d) Blazor WebAssembly.
 
-**5.** ¿Qué mecanismo de C# permite agrupar y encadenar funciones con una firma compatible en un tipo seguro?
+**5.** En C# se necesita almacenar referencias tipadas a métodos con la misma firma, pasarlas como argumento y encadenar sus invocaciones. Indique el mecanismo que permite hacerlo.
 
 - a) Atributo.
 - b) Espacio de nombres.
@@ -102,7 +102,7 @@
 - c) `@HeaderParam`
 - d) `@PathParam`
 
-**15.** ¿Qué producto es una implementación ORM de Jakarta Persistence?
+**15.** Una aplicación declara sus entidades mediante las anotaciones de Jakarta Persistence y necesita un proveedor que implemente esa especificación y realice el mapeo objeto-relacional. Seleccione el producto adecuado.
 
 - a) Jakarta REST.
 - b) Apache Maven.
@@ -116,7 +116,7 @@
 - c) `java.net.ServerSocket`
 - d) `java.io.BufferedReader`
 
-**17.** ¿Qué patrón de presentación se asocia especialmente al enlace de datos en WPF?
+**17.** En una aplicación WPF, se enlazan propiedades y comandos de la interfaz a un objeto intermedio que representa el estado de presentación. Indique el patrón de presentación asociado a esta separación.
 
 - a) `JTA.`
 - b) `MVVM.`
@@ -144,7 +144,7 @@
 - c) `jshell`
 - d) `jcmd`
 
-**21.** ¿Qué utilidad permite desensamblar instrucciones CIL y metadatos de un ensamblado .NET?
+**21.** Al inspeccionar un ensamblado .NET compilado se necesita examinar su código CIL y metadatos, sin recompilar el proyecto ni ejecutarlo. Seleccione la utilidad adecuada.
 
 - a) `MSBuild`
 - b) `NuGet`
@@ -193,14 +193,14 @@
 - c) .NET MAUI.
 - d) .NET Standard.
 
-**28.** ¿Qué es .NET Standard?
+**28.** Una biblioteca de clases debe exponer API compatibles con varias implementaciones de .NET. Señale la afirmación que describe .NET Standard.
 
 - a) Una especificación de API comunes a varias implementaciones de .NET.
 - b) Un entorno que ejecuta exclusivamente aplicaciones antiguas de .NET.
 - c) Un conjunto de herramientas de acceso relacional compartido por los runtimes.
 - d) Un compilador intermedio que traduce los lenguajes compatibles con .NET.
 
-**29.** ¿Qué mecanismo de .NET moderno permite controlar contextos de carga y aislamiento de ensamblados?
+**29.** Una aplicación .NET moderna carga extensiones con dependencias propias y necesita delimitar su contexto de carga de ensamblados. Identifique el mecanismo adecuado.
 
 - a) Global Assembly Cache
 - b) `DbContext`
@@ -291,7 +291,7 @@
 - c) `dotnet publish`.
 - d) `dotnet restore`.
 
-**42.** ¿Qué interfaz Java representa una asociación de claves con valores y no deriva de Collection?
+**42.** En Java se quiere consultar un valor a partir de una clave única y sustituir el valor cuando esa clave ya existe. Indique la interfaz que representa esa estructura, que no deriva de Collection.
 
 - a) `Map`
 - b) `Queue`
@@ -340,7 +340,7 @@
 - c) `sealed`
 - d) `override`
 
-**49.** ¿Qué herramienta del JDK permite visualizar las instrucciones de bytecode de una clase compilada?
+**49.** Un desarrollador dispone de un archivo .class y necesita ver las instrucciones de bytecode que contiene, sin volver a compilar el fuente. Indique la utilidad del JDK.
 
 - a) `javap`
 - b) `jarsigner`
@@ -354,12 +354,12 @@
 - c) Java 21
 - d) Java 11
 
-**51.** ¿Qué palabra reservada de F# permite establecer una vinculación de valor o función?
+**51.** Se diseña una clase Pedido para persistir datos con Entity Framework Core sin acoplar su modelo al ORM. Señale la afirmación que describe una entidad POCO.
 
-- a) `dim`
-- b) `def`
-- c) `let`
-- d) `var`
+- a) Necesita implementar las interfaces de seguimiento que impone Entity Framework.
+- b) Necesita heredar de DbContext para representar las filas en memoria.
+- c) Puede ser una clase ordinaria de .NET independiente de las clases e interfaces del ORM.
+- d) Necesita un proxy generado dinámicamente por Entity Framework para ser una entidad.
 
 **52.** ¿Qué herramienta del JDK permite construir imágenes de ejecución modulares personalizadas?
 
@@ -375,7 +375,7 @@
 - c) Java 17
 - d) Java 8
 
-**54.** ¿Qué anotación de seguridad declara los roles autorizados para acceder a una clase o método compatible?
+**54.** Un método de una aplicación Jakarta EE debe admitir únicamente a usuarios con determinados roles declarados. Indique la anotación que expresa directamente esa autorización.
 
 - a) `@PermitAll`
 - b) `@RolesAllowed`
@@ -452,7 +452,7 @@
 - c) `LINQ.`
 - d) `WCF.`
 
-**65.** ¿Qué atributo de ASP.NET Core permite exigir autorización sobre un controlador o acción?
+**65.** En ASP.NET Core se quiere exigir autorización para acceder a las acciones de un controlador. Seleccione el atributo que permite declararlo.
 
 - a) `[HttpGet]`
 - b) `[Authorize]`
@@ -466,7 +466,7 @@
 - c) `javax.sql`
 - d) `jakarta.persistence`
 
-**67.** ¿Qué clase no genérica de .NET representa una operación asíncrona que no proporciona un resultado tipado?
+**67.** Un método C# ejecutado de forma asíncrona debe permitir esperar a que finalice, pero no devuelve un resultado tipado. Indique la clase .NET no genérica que representa esa operación.
 
 - a) `ThreadStart`
 - b) `Mutex`
@@ -487,14 +487,14 @@
 - c) `cascade`
 - d) `orphanRemoval`
 
-**70.** ¿Qué anotación de JPA permite modelar una clave primaria compuesta mediante un objeto incrustado?
+**70.** En una entidad JPA, los componentes de una clave primaria compuesta se agrupan en un objeto de tipo incrustable. Seleccione la anotación de la propiedad que lo contiene.
 
 - a) `@Transient`
 - b) `@GeneratedValue`
 - c) `@JoinColumn`
 - d) `@EmbeddedId`
 
-**71.** ¿Qué objeto ADO.NET mantiene tablas y relaciones en memoria en el modelo desconectado?
+**71.** Una aplicación ADO.NET trabaja con varias tablas y sus relaciones en memoria después de cerrar la conexión. Indique el objeto que admite esa representación.
 
 - a) `DataReader`
 - b) `DataSet`
@@ -515,7 +515,7 @@
 - c) `@Pattern`
 - d) `@Positive`
 
-**74.** ¿Qué método de DataAdapter rellena un DataSet o DataTable con los resultados de una consulta?
+**74.** En el modelo desconectado de ADO.NET, un DataAdapter dispone de una consulta de selección y debe cargar sus resultados en un DataTable. Indique el método adecuado.
 
 - a) `AcceptChanges`
 - b) `Fill`
@@ -543,7 +543,7 @@
 - c) `DbDataReader`
 - d) `DbContext`
 
-**78.** ¿Qué interfaz .NET permite implementar servicios administrados de fondo con métodos StartAsync y StopAsync?
+**78.** Una aplicación .NET aloja un servicio de fondo y necesita un contrato que permita al host iniciarlo y detenerlo mediante StartAsync y StopAsync. Identifique la interfaz.
 
 - a) `IHostedService`
 - b) `IServiceProvider`
@@ -578,7 +578,7 @@
 - c) JDK 17
 - d) JDK 8
 
-**83.** ¿Qué biblioteca gráfica Java utiliza nodos de escena y documentos FXML?
+**83.** Una aplicación de escritorio Java utiliza un grafo de escena y define sus interfaces en archivos FXML. Indique la biblioteca correspondiente.
 
 - a) `JSP.`
 - b) `JavaFX.`
@@ -592,7 +592,7 @@
 - c) `EAGER`
 - d) `LAZY`
 
-**85.** ¿Qué objeto de ASP.NET Core encapsula el contexto de una petición y su respuesta?
+**85.** Un middleware de ASP.NET Core necesita consultar las cabeceras de la solicitud actual y establecer las cabeceras de su respuesta. Seleccione el objeto que encapsula ambos elementos.
 
 - a) `AssemblyLoadContext`
 - b) `HttpContext`

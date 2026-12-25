@@ -191,7 +191,7 @@ Las <mark>rutas relativas se resuelven respecto a la URL base</mark>; una <mark>
 
 ### 2.5. Formularios
 
-<mark>Un <u>formulario</u> reúne controles para enviar datos. `action` indica el destino y `enctype` determina la codificación. Para un envío HTTP nativo, `method` selecciona GET o POST. Dentro de `dialog`, `method="dialog"` cierra el diálogo al completar el envío sin hacer una petición HTTP. `name` determina la clave transmitida, no `id`. `label for` se vincula al identificador del control. `fieldset` y `legend` agrupan controles relacionados.</mark>
+Un <mark><u>formulario</u> reúne controles para enviar datos</mark>. <mark>`action` indica el destino y `enctype` determina la codificación</mark>. Para un envío HTTP nativo, <mark>`method` selecciona GET o POST</mark>. Dentro de `dialog`, <mark>`method="dialog"` cierra el diálogo al completar el envío sin hacer una petición HTTP</mark>. <mark>`name` determina la clave transmitida, no `id`</mark>. <mark>`label for` se vincula al identificador del control</mark>. <mark>`fieldset` y `legend` agrupan controles relacionados</mark>.
 
 | Método o codificación | Comportamiento |
 | --- | --- |
@@ -400,7 +400,7 @@ La rejilla de Bootstrap tiene doce columnas y permite declarar anchos por punto 
 | <mark>Agente de usuario importante</mark> | <mark>Declaraciones importantes del navegador.</mark> |
 | <mark>Transiciones CSS</mark> | <mark>Valores durante una transición activa.</mark> |
 
-<mark>En declaraciones normales, las capas `@layer` posteriores prevalecen y las reglas sin capa superan a las de capas; para importantes se invierte el orden. La especificidad usa la tupla (A, B, C): identificadores, clases/atributos/pseudoclases, tipos/pseudoelementos. Universal y combinadores no cuentan. `:is()`, `:not()` y `:has()` adoptan la especificidad máxima de sus argumentos; `:where()` aporta cero. `:nth-child()` suma su pseudoclase y, con `of`, el máximo de los argumentos. Los estilos en línea tienen tratamiento propio.</mark>
+<mark>En declaraciones normales, las capas `@layer` posteriores prevalecen y las reglas sin capa superan a las de capas; para importantes se invierte el orden</mark>. La <mark>especificidad usa la tupla (A, B, C): identificadores, clases/atributos/pseudoclases, tipos/pseudoelementos</mark>. <mark>Universal y combinadores no cuentan</mark>. <mark>`:is()`, `:not()` y `:has()` adoptan la especificidad máxima de sus argumentos; `:where()` aporta cero</mark>. <mark>`:nth-child()` suma su pseudoclase y, con `of`, el máximo de los argumentos</mark>. Los estilos en línea tienen tratamiento propio.
 
 | Selector | Especificidad (A, B, C) |
 | --- | --- |
@@ -769,11 +769,11 @@ ID debe ser único; IDREF referencia un ID existente, sin restringir por sí sol
 | <mark>totalDigits / fractionDigits</mark> | <mark>Límites de dígitos totales y fraccionarios para tipos compatibles.</mark> |
 | <mark>whiteSpace</mark> | <mark>Tratamiento de espacios según tipo y restricción.</mark> |
 
-<mark>`minOccurs` y `maxOccurs` se aplican a partículas; `use` a atributos. En XSD 1.0, `xs:all` permite cualquier orden con cada elemento como máximo una vez y restricciones de ocurrencia del grupo. `xs:choice` admite una alternativa por ocurrencia. El esquema XSD admite notas de 0 a 10; la DTD no impone ese intervalo; la validez no implica necesariamente reglas de negocio completas.</mark>
+<mark>`minOccurs` y `maxOccurs` se aplican a partículas; `use` a atributos</mark>. <mark>En XSD 1.0, `xs:all` permite cualquier orden con cada elemento como máximo una vez y restricciones de ocurrencia del grupo</mark>. <mark>`xs:choice` admite una alternativa por ocurrencia</mark>. El esquema <mark>XSD admite notas de 0 a 10; la DTD no impone ese intervalo</mark>; la <mark>validez no implica necesariamente reglas de negocio completas</mark>.
 
 ### 6.3. Namespaces, reutilización e identidad
 
-<mark>`targetNamespace` identifica el espacio de nombres al que pertenecen las declaraciones del esquema. `elementFormDefault="qualified"` exige que los elementos declarados localmente pertenezcan, por defecto, al espacio de nombres objetivo; `attributeFormDefault` establece esa regla de forma independiente para los atributos. En un documento XML, `xsi:schemaLocation` indica pares de espacio de nombres y ubicación sugerida del esquema, mientras que `xsi:noNamespaceSchemaLocation` indica una ubicación para un esquema sin espacio de nombres.</mark>
+<mark>`targetNamespace` identifica el espacio de nombres al que pertenecen las declaraciones del esquema</mark>. <mark>`elementFormDefault="qualified"` exige que los elementos declarados localmente pertenezcan, por defecto, al espacio de nombres objetivo</mark>; <mark>`attributeFormDefault` establece esa regla de forma independiente para los atributos</mark>. En un documento XML, <mark>`xsi:schemaLocation` indica pares de espacio de nombres y ubicación sugerida del esquema</mark>, mientras que <mark>`xsi:noNamespaceSchemaLocation` indica una ubicación para un esquema sin espacio de nombres</mark>.
 
 | Construcción | Función |
 | --- | --- |
@@ -1063,7 +1063,7 @@ SKOS (Simple Knowledge Organization System) es un vocabulario RDF para represent
 | `Number.isNaN(NaN)` | true |
 | `3 << 1` | 6 |
 
-<mark>`typeof null` devuelve `"object"` históricamente; `Array.isArray()` distingue arrays. `var` tiene ámbito de función/global y se inicializa a undefined antes de ejecutar su declaración; `let` y `const` tienen ámbito de bloque y zona muerta temporal: acceso previo a inicialización produce ReferenceError. `const` impide reasignar, no modificar propiedades del objeto. `==` permite coerción; `===` no. `??` usa alternativa solo con null o undefined; `?.` evita acceso a propiedades de valores nulos. `eval()` ejecuta código de cadena y no debe usarse con datos no confiables.</mark>
+<mark>`typeof null` devuelve `"object"` históricamente</mark>; <mark>`Array.isArray()` distingue arrays</mark>. <mark>`var` tiene ámbito de función/global y se inicializa a undefined antes de ejecutar su declaración</mark>; <mark>`let` y `const` tienen ámbito de bloque y zona muerta temporal: acceso previo a inicialización produce ReferenceError</mark>. <mark>`const` impide reasignar, no modificar propiedades del objeto</mark>. <mark>`==` permite coerción; `===` no</mark>. <mark>`??` usa alternativa solo con null o undefined</mark>; <mark>`?.` evita acceso a propiedades de valores nulos</mark>. <mark>`eval()` ejecuta código de cadena y no debe usarse con datos no confiables</mark>.
 
 ### 9.3. Funciones, objetos y arrays
 

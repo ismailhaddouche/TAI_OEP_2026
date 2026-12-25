@@ -319,7 +319,7 @@
 - c) Pleno del Senado.
 - d) Comisión General de Secretarios de Estado y Subsecretarios.
 
-**46.** ¿Qué competencia NO es delegable conforme al artículo 20 LG?
+**46.** El Gobierno pretende delegar varias competencias en otro órgano. Según el artículo 20 LG, señale cuál NO puede ser objeto de delegación.
 
 - a) Una competencia atribuida directamente por la Constitución.
 - b) Una competencia delegable del presidente en un ministro.

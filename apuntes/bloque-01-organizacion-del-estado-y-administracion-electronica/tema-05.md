@@ -47,7 +47,7 @@ La <u>presencia equilibrada</u> sitúa a cada sexo entre el **40 % y el 60 %**. 
 | <mark>Igualdad retributiva</mark> | <mark>Registro para todas las empresas y auditoría en las que elaboran un plan (RD 902/2020).</mark> |
 | <mark>Acoso</mark> | <mark>Todas las empresas deben prevenirlo, incluido el digital, y contar con procedimientos de prevención y denuncia (art. 48 LO 3/2007 y art. 12 LO 10/2022).</mark> |
 
-<mark>El **título V** regula el empleo público. Exige composición equilibrada de los órganos de selección y evaluación del impacto de género en convocatorias, con las excepciones legales. El art. 60 establece preferencia durante **1 año** al volver de los permisos o excedencias de cuidado previstos y reserva al menos el **40 %** de plazas para empleadas públicas que reúnan los requisitos en los cursos de promoción profesional y acceso a puestos directivos.</mark>
+El <mark>**título V** regula el empleo público</mark>. Exige <mark>composición equilibrada de los órganos de selección y evaluación del impacto de género en convocatorias, con las excepciones legales</mark>. El art. 60 establece <mark>preferencia durante **1 año** al volver de los permisos o excedencias de cuidado previstos</mark> y <mark>reserva al menos el **40 %** de plazas para empleadas públicas que reúnan los requisitos en los cursos de promoción profesional y acceso a puestos directivos</mark>.
 
 El Gobierno aprueba, previa negociación, el plan de igualdad de la AGE al **inicio de cada legislatura**. El **Consejo de Ministros** lo evalúa anualmente (art. 64).
 
@@ -85,7 +85,7 @@ Las **Secciones de Violencia sobre la Mujer de los Tribunales de Instancia** con
 
 ### 4.1. Causas y modalidades
 
-<mark>La **Ley 15/2022** protege en ámbitos públicos y privados con independencia de la nacionalidad, la edad o la situación de residencia legal. Entre las causas protegidas figuran el nacimiento, origen racial o étnico, sexo, religión o convicción, opinión, edad, discapacidad, orientación o identidad sexual, expresión de género, enfermedad o condición de salud, estado serológico o predisposición genética, lengua, situación socioeconómica y otras condiciones personales o sociales (art. 2).</mark>
+La <mark>**Ley 15/2022** protege en ámbitos públicos y privados con independencia de la nacionalidad, la edad o la situación de residencia legal</mark>. Entre las causas protegidas figuran el nacimiento, <mark>origen racial o étnico, sexo, religión o convicción, opinión, edad, discapacidad, orientación o identidad sexual, expresión de género</mark>, <mark>enfermedad o condición de salud, estado serológico o predisposición genética, lengua, situación socioeconómica</mark> y otras condiciones personales o sociales (art. 2).
 
 Una diferencia de trato requiere un fin legítimo y medios adecuados, necesarios y proporcionados. Por enfermedad se admite en los supuestos de tratamiento, limitaciones objetivas o salud pública previstos por la ley.
 
@@ -145,7 +145,7 @@ La **Autoridad Independiente para la Igualdad de Trato y la No Discriminación**
 | <mark>**14–15 años**</mark> | <mark>Solicitud con asistencia de sus representantes legales. En caso de desacuerdo, defensor judicial.</mark> |
 | <mark>**12–13 años**</mark> | <mark>Autorización judicial por expediente de jurisdicción voluntaria.</mark> |
 
-<mark>La solicitud puede presentarse ante cualquier oficina del Registro Civil. Quedan excluidos los informes médicos o psicológicos y la exigencia de modificar previamente la apariencia o las funciones corporales. El Registro requiere una primera comparecencia y cita a la persona para ratificar en un máximo de **3 meses**. Resuelve en máximo **1 mes** desde la segunda comparecencia (art. 44).</mark>
+La <mark>solicitud puede presentarse ante cualquier oficina del Registro Civil</mark>. Quedan <mark>excluidos los informes médicos o psicológicos y la exigencia de modificar previamente la apariencia o las funciones corporales</mark>. El Registro requiere una primera comparecencia y cita a la persona para <mark>ratificar en un máximo de **3 meses**</mark>. <mark>Resuelve en máximo **1 mes** desde la segunda comparecencia</mark> (art. 44).
 
 La inscripción produce efectos constitutivos (art. 46). Transcurridos **6 meses**, cabe recuperar la mención anterior por el mismo procedimiento (art. 47).
 
@@ -225,11 +225,11 @@ El **Consejo Territorial de Servicios Sociales y del SAAD** acuerda criterios co
 | <mark>**II. Severa**</mark> | <mark>Ayuda **dos o tres veces al día**, sin cuidador permanente, o apoyo extenso.</mark> | <mark>50–74</mark> |
 | <mark>**III. Gran dependencia**</mark> | <mark>Ayuda **varias veces al día** y apoyo indispensable y continuo o generalizado por pérdida total de autonomía.</mark> | <mark>75–100</mark> |
 
-<mark>El **grado III+** es una protección específica para determinados casos de esclerosis lateral amiotrófica (ELA) avanzada y otras enfermedades de alta complejidad y curso irreversible, con grado III reconocido y requisitos adicionales. En menores de **3 años** se aplica una escala específica (Real Decreto 174/2011).</mark>
+El <mark>**grado III+** es una protección específica para determinados casos de esclerosis lateral amiotrófica (ELA) avanzada y otras enfermedades de alta complejidad y curso irreversible, con grado III reconocido y requisitos adicionales</mark>. En <mark>menores de **3 años** se aplica una escala específica</mark> (Real Decreto 174/2011).
 
 ### 7.3. Servicios y prestaciones
 
-<mark>Tienen prioridad los **servicios**. Se accede primero por grado, después por tiempo de espera desde la solicitud y, en caso de empate, por capacidad económica. El catálogo incluye prevención y promoción de la autonomía, teleasistencia, ayuda a domicilio, asistencia personal, centros de día o noche, cuidados y apoyos en viviendas, atención residencial y productos de apoyo (arts. 14–15).</mark>
+Tienen <mark>prioridad los **servicios**</mark>. Se accede <mark>primero por grado, después por tiempo de espera desde la solicitud y, en caso de empate, por capacidad económica</mark>. El catálogo incluye prevención y promoción de la autonomía, <mark>teleasistencia, ayuda a domicilio, asistencia personal, centros de día o noche, cuidados y apoyos en viviendas, atención residencial</mark> y productos de apoyo (arts. 14–15).
 
 | Prestación económica | Finalidad |
 | --- | --- |

@@ -319,7 +319,7 @@
 - c) 31.
 - d) 4.
 
-**46.** ¿Qué característica de los árboles B+ facilita las búsquedas por intervalos?
+**46.** Un índice debe permitir localizar el primer expediente con una fecha dada y continuar recorriendo las entradas hasta otra fecha. Seleccione la característica de los árboles B+ que favorece esa consulta.
 
 - a) Los datos están en la raíz y las hojas contienen las claves separadoras.
 - b) Las hojas suelen estar enlazadas y contienen las entradas de datos o sus referencias.
@@ -354,7 +354,7 @@
 - c) Por niveles.
 - d) Preorden.
 
-**51.** ¿Qué inconveniente caracteriza a una organización por dispersión frente a un índice ordenado B+?
+**51.** Se dispone de un fichero que resuelve búsquedas por igualdad mediante dispersión, pero ahora se necesita consultar rangos de claves ordenadas. Frente a un índice B+, indique la limitación relevante de esa organización.
 
 - a) Las búsquedas por igualdad requieren leer todo el fichero en orden.
 - b) Impide almacenar registros de longitud fija.
@@ -487,7 +487,7 @@
 - c) Los hijos de un nodo rojo son de color negro.
 - d) La altura de sus subárboles difiere a lo sumo en uno en cada nodo.
 
-**70.** ¿Qué condición mantiene un AVL en cada nodo, tomando el factor de equilibrio como altura izquierda menos altura derecha?
+**70.** En una inserción en un árbol AVL se recalculan los factores de equilibrio de los antecesores del nodo insertado. Tomando altura izquierda menos altura derecha, la condición que debe restablecerse en cada nodo es:
 
 - a) Las dos alturas deben coincidir en cada nodo.
 - b) El factor puede alcanzar ±2 sin reequilibrar.
@@ -627,7 +627,7 @@
 - c) Parquet.
 - d) Mach-O.
 
-**90.** ¿Qué coste de almacenamiento requiere una matriz de adyacencia de un grafo con V vértices?
+**90.** Una aplicación representa un grafo de V vértices con una celda por cada par ordenado de vértices, exista o no una arista. ¿Cuál es el coste de almacenamiento de esa matriz de adyacencia?
 
 - a) Θ(V²).
 - b) Θ(E).

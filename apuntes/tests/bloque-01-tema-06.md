@@ -522,7 +522,7 @@
 - c) Más del 60 %.
 - d) Más del 70 %.
 
-**75.** ¿Qué requisito de la firma electrónica avanzada permite saber si se ha alterado el contenido tras la firma?
+**75.** Tras recibir un documento con firma electrónica avanzada, su destinatario necesita comprobar si se ha modificado desde que fue firmado. Identifique el requisito de dicha firma que permite detectarlo.
 
 - a) Que la identidad del firmante se compruebe por un segundo canal antes de cada firma.
 - b) Que la firma quede vinculada a los datos de modo que cualquier modificación posterior sea detectable.
@@ -571,7 +571,7 @@
 - c) Cuando el prestador publique una política de privacidad, cualquiera que sea su finalidad.
 - d) Cuando se utilice para elaborar perfiles publicitarios de terceros.
 
-**82.** ¿Qué elemento permite autenticar la propia tarjeta del DNIe en lugar de identificar directamente a la persona titular?
+**82.** En una comprobación del DNIe se quiere autenticar el dispositivo físico, no identificar directamente a la persona titular. Seleccione el certificado cuyo cometido corresponde a esa comprobación.
 
 - a) Certificado de firma del titular.
 - b) Lista de certificados revocados.

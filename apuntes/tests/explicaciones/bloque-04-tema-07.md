@@ -136,7 +136,7 @@ La capa de presentación trata la sintaxis de los datos intercambiados por las a
 
 ## Pregunta 34 · D
 
-La utilidad `ss` muestra el estado de los sockets en Linux. En `ss -tan`, `-t` selecciona TCP, `-a` incluye todos los estados y `-n` conserva valores numéricos. [Manual de ss, iproute2](https://man7.org/linux/man-pages/man8/ss.8.html) · [Bloque IV, tema 7, § 9.2](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#92-comandos-de-diagnóstico).
+La utilidad `ss` muestra el estado de los sockets en Linux. En `ss -tan`, `-t` selecciona TCP, `-a` incluye sockets en escucha y sin escucha, y `-n` evita la resolución de nombres de servicio. [Manual de ss, iproute2](https://man7.org/linux/man-pages/man8/ss.8.html) · [Bloque IV, tema 7, § 9.2](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#92-comandos-de-diagnóstico).
 
 ## Pregunta 35 · B
 

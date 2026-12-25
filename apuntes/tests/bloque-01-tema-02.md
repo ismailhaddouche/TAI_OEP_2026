@@ -606,7 +606,7 @@
 - c) Ambas Cámaras en sesión conjunta.
 - d) Congreso de los Diputados.
 
-**87.** ¿Qué prerrogativa protege las opiniones manifestadas por diputados y senadores en el ejercicio de sus funciones?
+**87.** Un diputado es requerido para responder jurídicamente por las opiniones que manifestó durante una intervención en el ejercicio de su función parlamentaria. Identifique la prerrogativa aplicable a dichas opiniones.
 
 - a) Inviolabilidad.
 - b) Aforamiento.

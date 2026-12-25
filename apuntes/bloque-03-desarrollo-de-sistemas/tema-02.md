@@ -331,7 +331,7 @@ En Java y C#, `&&` y `||` cortocircuitan; `&` y `|` con operandos booleanos eval
 
 ### 3.4. Operadores sobre bits y otros operadores
 
-<mark>En C y C++, `++i` incrementa la variable y produce el valor nuevo; `i++` produce el valor anterior e incrementa la variable. Si `a = 10`, `b = ++a` deja ambos valores en 11; si `a = 10`, `b = a++` deja a en 11 y b en 10.</mark> No se deben combinar modificaciones no secuenciadas de una misma variable. El operador condicional `condicion ? expresion1 : expresion2` evalúa y devuelve la expresión correspondiente a la condición. C y C++ utilizan secuencias de escape como `\n` (salto de línea), `\t` (tabulación horizontal), `\v` (tabulación vertical), `\r` (retorno de carro) y `\\` (barra inversa).
+En C y C++, <mark>`++i` incrementa la variable y produce el valor nuevo; `i++` produce el valor anterior e incrementa la variable</mark>. <mark>Si `a = 10`, `b = ++a` deja ambos valores en 11</mark>; <mark>si `a = 10`, `b = a++` deja a en 11 y b en 10</mark>. No se deben combinar modificaciones no secuenciadas de una misma variable. El operador condicional `condicion ? expresion1 : expresion2` evalúa y devuelve la expresión correspondiente a la condición. C y C++ utilizan secuencias de escape como `\n` (salto de línea), `\t` (tabulación horizontal), `\v` (tabulación vertical), `\r` (retorno de carro) y `\\` (barra inversa).
 
 Los operadores a nivel de bit actúan sobre la representación binaria de enteros. No son equivalentes a operadores lógicos sobre condiciones.
 
@@ -1014,7 +1014,7 @@ Sintaxis de subprogramas: `return` finaliza una función en C, C++, Java, C# o P
 
 ### 7.1. Concepto y condiciones de terminación
 
-<mark>La <u>recursividad</u> permite que un subprograma se invoque a sí mismo directa o indirectamente para resolver un problema mediante casos de menor tamaño. Una definición recursiva contiene un caso base que se resuelve sin nuevas llamadas y un caso recursivo que avanza hacia el caso base.</mark>
+La <mark><u>recursividad</u> permite que un subprograma se invoque a sí mismo directa o indirectamente</mark> para resolver un problema mediante casos de menor tamaño. Una definición recursiva contiene un <mark>caso base que se resuelve sin nuevas llamadas y un caso recursivo que avanza hacia el caso base</mark>.
 
 | Elemento | Función |
 | --- | --- |
@@ -1116,7 +1116,7 @@ FIN FUNCIÓN
 | <mark>Tiempo, con operaciones de coste constante</mark> | <mark>O(n).</mark> | <mark>O(n).</mark> |
 | <mark>Espacio auxiliar</mark> | <mark>O(n) por los marcos.</mark> | <mark>O(1).</mark> |
 
-<mark>La recursividad puede ser más natural para árboles o problemas de división y conquista. No garantiza mayor eficiencia. Una recursión muy profunda puede agotar la pila. La recursión de cola sitúa la llamada como última operación; algunas implementaciones pueden optimizarla, pero esa optimización no es universal.</mark>
+La recursividad puede ser más natural para árboles o problemas de división y conquista. <mark>No garantiza mayor eficiencia</mark>. Una <mark>recursión muy profunda puede agotar la pila</mark>. La <mark>recursión de cola sitúa la llamada como última operación</mark>; <mark>algunas implementaciones pueden optimizarla, pero esa optimización no es universal</mark>.
 
 ### 7.4. Fibonacci y recursividad múltiple
 
@@ -1443,7 +1443,7 @@ El cálculo del índice medio evita sumar directamente dos índices grandes. Si 
 
 ### 8.8. Algoritmos de ordenación
 
-<mark>Ordenar permite organizar elementos conforme a una relación de orden. En los algoritmos siguientes, los valores se ordenan de menor a mayor. Un algoritmo estable conserva el orden relativo de los elementos con la misma clave. Una ordenación in situ reorganiza el vector original sin una copia completa de los datos; debe contabilizarse por separado la memoria de la pila cuando se utiliza recursividad.</mark>
+Ordenar permite organizar elementos conforme a una relación de orden. En los algoritmos siguientes, los valores se ordenan de menor a mayor. Un <mark>algoritmo estable conserva el orden relativo de los elementos con la misma clave</mark>. Una <mark>ordenación in situ reorganiza el vector original sin una copia completa de los datos</mark>; debe <mark>contabilizarse por separado la memoria de la pila cuando se utiliza recursividad</mark>.
 
 #### 8.8.1. Ordenación por burbuja
 
@@ -2250,7 +2250,7 @@ El programa principal coordina las operaciones. Las funciones encapsulan cálcul
 | <mark>Java</mark> | <mark>java.lang.Math: sqrt, pow; java.util.Scanner: lectura.</mark> |
 | <mark>C#</mark> | <mark>System.Math.Sqrt y Pow.</mark> |
 
-<mark>C: comprobar el resultado de malloc y realloc; ante fallo de realloc con tamaño positivo, el bloque original permanece válido. Liberar cada reserva una sola vez. C++: RAII (Resource Acquisition Is Initialization) liga la vida de recursos a objetos; los punteros inteligentes ayudan a gestionar propiedad.</mark> Java, C# y Python gestionan memoria automáticamente; los recursos externos requieren cierre o mecanismos de gestión de recursos.
+C: <mark>comprobar el resultado de malloc y realloc; ante fallo de realloc con tamaño positivo, el bloque original permanece válido</mark>. <mark>Liberar cada reserva una sola vez</mark>. C++: <mark>RAII (Resource Acquisition Is Initialization) liga la vida de recursos a objetos</mark>; los <mark>punteros inteligentes ayudan a gestionar propiedad</mark>. Java, C# y Python gestionan memoria automáticamente; los recursos externos requieren cierre o mecanismos de gestión de recursos.
 
 En C y C++, el preprocesador actúa antes de la compilación: `#include` incorpora el contenido de otro fichero, `#define` define macros y `#if` o `#ifdef` seleccionan código según constantes o macros. En C, `getchar()` lee un carácter y devuelve un `int` para poder representar `EOF`; `putchar()` escribe un carácter. `fgets()` lee como máximo un carácter menos que el tamaño indicado y conserva el salto de línea si lo lee; `puts()` añade un salto de línea a la salida. `gets()` se eliminó en C11.
 

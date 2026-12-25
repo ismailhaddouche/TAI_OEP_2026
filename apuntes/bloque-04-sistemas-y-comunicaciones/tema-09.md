@@ -18,7 +18,7 @@ Defensa en profundidad: controles complementarios. Mínimo privilegio: limita pe
 
 ### 1.2. Amenazas específicas de red
 
-<mark>Eavesdropping: escucha no autorizada. MAC spoofing: suplantación de dirección MAC. DNS sinkholing: resolución de dominios maliciosos a destinos controlados para bloquear o detectar tráfico.</mark>
+<mark>Eavesdropping: escucha no autorizada</mark>. <mark>MAC spoofing: suplantación de dirección MAC</mark>. <mark>DNS sinkholing: resolución de dominios maliciosos a destinos controlados para bloquear o detectar tráfico</mark>.
 
 | Amenaza | Descripción | Protección |
 | --- | --- | --- |
@@ -165,7 +165,7 @@ Windows: `netsh advfirewall` administra cortafuegos. `set allprofiles state on` 
 
 ### 2.3. Proxies y protección de aplicaciones
 
-El <u>proxy directo</u> actúa delante de los clientes: por ejemplo, tramita la salida a Internet de los equipos de una oficina. <mark>El <u>proxy inverso</u> actúa delante de los servidores: recibe peticiones al portal publicado y las envía al servidor que corresponda. La diferencia es a quién representa el intermediario.</mark>
+El <u>proxy directo</u> actúa delante de los clientes: por ejemplo, tramita la salida a Internet de los equipos de una oficina. El <mark><u>proxy inverso</u> actúa delante de los servidores</mark>: <mark>recibe peticiones al portal publicado y las envía al servidor que corresponda</mark>. La diferencia es a quién representa el intermediario.
 
 <mark>Squid es un ejemplo de proxy directo</mark>; <mark>Nginx y HAProxy pueden actuar como proxies inversos</mark>; <mark>Varnish se orienta a caché HTTP</mark>. <mark>ModSecurity es un motor WAF</mark> que puede utilizar reglas <mark>OWASP Core Rule Set</mark>.
 
@@ -248,7 +248,7 @@ PPP: PAP (Password Authentication Protocol) sin protección criptográfica propi
 
 ### 3.3. Confianza cero
 
-<mark>Zero Trust (NIST SP 800-207): sin confianza implícita por ubicación o propiedad del equipo. Acceso por identidad, dispositivo, recurso, contexto y política; mínimo privilegio y reevaluación.</mark>
+<mark>Zero Trust (NIST SP 800-207): sin confianza implícita por ubicación o propiedad del equipo</mark>. <mark>Acceso por identidad, dispositivo, recurso, contexto y política; mínimo privilegio y reevaluación</mark>.
 
 | Componente | Función |
 | --- | --- |
@@ -423,7 +423,7 @@ IKEv2 admite extensiones para combinar intercambios de claves clásicos y poscu�
 | <mark>WireGuard</mark> | <mark>Túnel IP sobre UDP, basado en claves públicas y conjunto criptográfico definido.</mark> |
 | <mark>IKEv2/IPsec</mark> | <mark>Negociación IKEv2 y protección de paquetes IPsec.</mark> |
 
-<mark>SoftEther VPN es software multiprotocolo. Su servidor admite el protocolo propio y, entre otros, OpenVPN, SSTP y L2TP/IPsec; no todos esos protocolos ofrecen las mismas propiedades.</mark>
+<mark>SoftEther VPN es software multiprotocolo</mark>. <mark>Su servidor admite el protocolo propio y, entre otros, OpenVPN, SSTP y L2TP/IPsec</mark>; <mark>no todos esos protocolos ofrecen las mismas propiedades</mark>.
 
 OpenVPN: puerto 1194 habitual, configurable. WireGuard: UDP 51820 habitual, no obligatorio.
 
@@ -523,7 +523,7 @@ Un SIEM puede generar una alerta al relacionar eventos de acceso y comunicacione
 
 ### 8.2. Respuesta a incidentes
 
-<mark>Durante la contención de un incidente de red, se pueden aislar equipos afectados, bloquear determinados flujos y revocar credenciales comprometidas. Se preservan las evidencias disponibles y se registran las medidas adoptadas. Estas actuaciones forman parte del [ciclo de respuesta a incidentes](tema-05.md#93-incidentes-de-ciberseguridad).</mark>
+Durante la <mark>contención de un incidente de red</mark>, se pueden <mark>aislar equipos afectados, bloquear determinados flujos y revocar credenciales comprometidas</mark>. <mark>Se preservan las evidencias disponibles y se registran las medidas adoptadas</mark>. Estas actuaciones forman parte del [ciclo de respuesta a incidentes](tema-05.md#93-incidentes-de-ciberseguridad).
 
 AGE: ENS (Real Decreto 311/2022) y procedimientos CCN-CERT según régimen aplicable.
 

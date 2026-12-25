@@ -109,7 +109,7 @@
 - c) Palabras de 32 bits.
 - d) Palabras de 16 bits.
 
-**16.** ¿Qué protocolo de transporte proporciona mensajes, múltiples flujos y multihoming de forma nativa?
+**16.** Una aplicación necesita un transporte orientado a mensajes que admita múltiples flujos dentro de una asociación y también conectividad multihomed de forma nativa. Seleccione el protocolo.
 
 - a) SCTP.
 - b) TCP clásico.
@@ -193,7 +193,7 @@
 - c) `172.16.0.0/12`
 - d) `169.254.0.0/16`
 
-**28.** ¿Qué campo de la cabecera IPv4 identifica el protocolo encapsulado de nivel superior?
+**28.** En el análisis de un paquete IPv4 hay que distinguir si sus datos transportan un segmento TCP o un datagrama UDP. Seleccione el campo de cabecera que identifica el protocolo encapsulado.
 
 - a) Protocol.
 - b) TTL.
@@ -235,7 +235,7 @@
 - c) Sesión.
 - d) Enlace.
 
-**34.** ¿Qué utilidad de Linux muestra sockets TCP, incluidos los que están a la escucha, con direcciones y puertos numéricos al usar `-tan`?
+**34.** Para diagnosticar las conexiones TCP de un servidor Linux se necesitan tanto los sockets en escucha como los que no están en escucha, con direcciones y puertos numéricos. Seleccione la utilidad que admite las opciones `-tan`.
 
 - a) `traceroute`
 - b) `dig`
@@ -410,7 +410,7 @@
 - c) IP.
 - d) TCP.
 
-**59.** ¿Qué prefijo IPv4 identifica una ruta específica de host en una tabla de encaminamiento?
+**59.** El administrador de un router necesita instalar una ruta IPv4 que solo coincida con el destino 192.0.2.35 y no con un grupo de direcciones. Seleccione la longitud del prefijo de esa ruta.
 
 - a) `/0`
 - b) `/32`
@@ -452,7 +452,7 @@
 - c) Timestamp.
 - d) MSS.
 
-**65.** ¿Qué técnica permite utilizar máscaras de distinta longitud dentro de un bloque de direcciones?
+**65.** Se dispone de un bloque de direcciones IPv4 que debe repartirse en subredes de tamaños muy diferentes para no desperdiciar el espacio. Seleccione la técnica de subnetting que permite que tengan distintas longitudes de prefijo.
 
 - a) NAT estático.
 - b) FLSM.
@@ -480,7 +480,7 @@
 - c) Fragment Offset.
 - d) Identification.
 
-**69.** ¿Qué variable limita los datos pendientes de confirmación en función de las condiciones de congestión de la red?
+**69.** Tras detectar congestión, un emisor TCP debe reducir el volumen de información que mantiene en tránsito pendiente de confirmación, aunque la capacidad anunciada por el receptor no haya disminuido. Seleccione la variable de control de congestión pertinente.
 
 - a) `RTO`
 - b) `cwnd`
@@ -550,7 +550,7 @@
 - c) `0x0800`
 - d) `0x0806`
 
-**79.** ¿Qué mensaje NDP permite que un host solicite anuncios de routers?
+**79.** Un host IPv6 recién conectado al enlace quiere obtener anuncios de los routers sin esperar a que estos envíen el siguiente anuncio periódico. Seleccione el mensaje NDP que puede originar el host.
 
 - a) Redirect.
 - b) Neighbor Solicitation.
@@ -683,7 +683,7 @@
 - c) 547.
 - d) 68.
 
-**98.** ¿Qué indicador IPv4 señala la existencia de fragmentos posteriores al actual?
+**98.** Al analizar un fragmento IPv4 se quiere saber si, después del fragmento actual, hay otros fragmentos del mismo datagrama. Seleccione el indicador que proporciona esa información.
 
 - a) ECN.
 - b) MF.

@@ -107,12 +107,12 @@ NIST CSF 2.0 (Cybersecurity Framework, 2024) organiza la gestión de ciberseguri
 
 | Amenaza | Medidas |
 | --- | --- |
-| <mark>Intrusión o robo</mark> | <mark>Cerraduras, tarjetas, vigilancia y registro de visitantes.</mark> |
-| <mark>Incendio</mark> | <mark>Detección temprana, compartimentación y extinción adecuada.</mark> |
-| <mark>Inundación</mark> | <mark>Ubicación apropiada, sensores y protección de canalizaciones.</mark> |
+| Intrusión o robo | Cerraduras, tarjetas, vigilancia y registro de visitantes. |
+| Incendio | Detección temprana, compartimentación y extinción adecuada. |
+| Inundación | Ubicación apropiada, sensores y protección de canalizaciones. |
 | <mark>Fallo eléctrico</mark> | <mark>SAI, generadores y alimentación redundante.</mark> |
 | <mark>Temperatura o humedad inadecuadas</mark> | <mark>Climatización y sensores ambientales.</mark> |
-| <mark>Manipulación</mark> | <mark>Armarios cerrados, control de acceso y custodia.</mark> |
+| Manipulación | Armarios cerrados, control de acceso y custodia. |
 
 Acceso por zonas y necesidad operativa; no impedir evacuación.
 
@@ -138,7 +138,7 @@ Seguridad lógica: controles sobre identidades, permisos, aplicaciones y datos.
 | <mark>Posesión</mark> | <mark>Tarjeta criptográfica o llave de seguridad.</mark> |
 | <mark>Inherencia</mark> | <mark>Característica biométrica.</mark> |
 
-<mark>MFA (Multi-Factor Authentication) combina factores de categorías diferentes. Dos contraseñas no constituyen dos factores.FIDO2 combina WebAuthn y CTAP para autenticación basada en criptografía de clave pública, resistente al phishing cuando se aplica correctamente.</mark>
+<mark>MFA (Multi-Factor Authentication) combina factores de categorías diferentes</mark>. <mark>Dos contraseñas no constituyen dos factores</mark>.<mark>FIDO2 combina WebAuthn y CTAP para autenticación basada en criptografía de clave pública, resistente al phishing cuando se aplica correctamente</mark>.
 
 | Modelo | Característica |
 | --- | --- |
@@ -261,7 +261,7 @@ OWASP Top 10:2025 clasifica riesgos de aplicaciones web. A03 incorpora fallos de
 | <mark>EPSS (Exploit Prediction Scoring System)</mark> | <mark>Estimación de probabilidad de observar actividad de explotación de una vulnerabilidad en los próximos 30 días.</mark> |
 | <mark>KEV (Known Exploited Vulnerabilities)</mark> | <mark>Catálogo de CISA de vulnerabilidades con explotación conocida.</mark> |
 
-<mark>CVSS no mide por sí solo el riesgo particular de una organización. En CVSS 4.0 se distinguen métricas base, de amenaza, ambientales y suplementarias. La puntuación va de 0 a 10.</mark>
+<mark>CVSS no mide por sí solo el riesgo particular de una organización</mark>. En <mark>CVSS 4.0 se distinguen métricas base, de amenaza, ambientales y suplementarias</mark>. La <mark>puntuación va de 0 a 10</mark>.
 
 | Puntuación | Severidad cualitativa |
 | --- | --- |
@@ -441,7 +441,7 @@ Validación: firmas, anclaje de confianza, vigencia, restricciones, usos de clav
 | <mark>XAdES</mark> | <mark>Firmas avanzadas basadas en XML.</mark> |
 | <mark>PAdES</mark> | <mark>Firmas avanzadas en PDF.</mark> |
 
-<mark>Un sello de tiempo RFC 3161 acredita la existencia de unos datos en un instante según la autoridad emisora. Los perfiles de firma de larga duración incorporan evidencias de validación y sellos según formato.</mark>
+Un <mark>sello de tiempo RFC 3161 acredita la existencia de unos datos en un instante según la autoridad emisora</mark>. Los <mark>perfiles de firma de larga duración incorporan evidencias de validación y sellos según formato</mark>.
 
 ### 7.4. Herramientas de administración criptográfica
 
@@ -549,7 +549,7 @@ DCiE = 100 / PUE; para PUE 1,5, DCiE 66,7 %. TIA-942 utiliza niveles Rated, dist
 | <mark>Solicitud de servicio</mark> | <mark>Petición normalizada de un usuario.</mark> |
 | <mark>Cambio</mark> | <mark>Adición, modificación o retirada que puede afectar a servicios.</mark> |
 
-<mark>ITIL proporciona prácticas de gestión de servicios; ISO/IEC 20000-1 establece requisitos para sistemas de gestión de servicios. La gestión de incidencias busca restaurar el servicio; la de problemas busca gestionar causas y reducir recurrencia.</mark>
+<mark>ITIL proporciona prácticas de gestión de servicios; ISO/IEC 20000-1 establece requisitos para sistemas de gestión de servicios</mark>. La <mark>gestión de incidencias busca restaurar el servicio; la de problemas busca gestionar causas y reducir recurrencia</mark>.
 
 ### 9.2. Ciclo de vida
 
@@ -569,7 +569,7 @@ Las funcionalidades dependen del producto y edición.
 
 ### 9.3. Incidentes de ciberseguridad
 
-<mark>Un incidente de seguridad compromete o amenaza información o servicios. Ciclo operativo: preparación → detección y análisis → contención → erradicación → recuperación → aprendizaje. NIST SP 800-61 Rev. 3 (abril de 2025) integra respuesta a incidentes en CSF 2.0 y sustituye la revisión 2.</mark> Govern, Identify y Protect apoyan la preparación; Detect, Respond y Recover, la respuesta y recuperación.
+Un <mark>incidente de seguridad compromete o amenaza información o servicios</mark>. Ciclo operativo: <mark>preparación → detección y análisis → contención → erradicación → recuperación → aprendizaje</mark>. <mark>NIST SP 800-61 Rev. 3 (abril de 2025) integra respuesta a incidentes en CSF 2.0</mark> y sustituye la revisión 2. Govern, Identify y Protect apoyan la preparación; Detect, Respond y Recover, la respuesta y recuperación.
 
 | Elemento | Función |
 | --- | --- |

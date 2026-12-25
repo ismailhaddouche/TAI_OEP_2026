@@ -69,7 +69,7 @@ ISO/IEC 11801: clases D, E, EA, F, FA, I y II, asociadas a Cat 5e, 6, 6A, 7, 7A,
 
 ### 2.3. Cable coaxial
 
-<mark>Coaxial: conductor central, dieléctrico, pantalla y cubierta. Impedancia típica: 50 Ω en radio, 75 Ω en televisión. DOCSIS: datos sobre redes híbridas de fibra y coaxial (HFC).</mark>
+<mark>Coaxial: conductor central, dieléctrico, pantalla y cubierta</mark>. Impedancia típica: <mark>50 Ω en radio, 75 Ω en televisión</mark>. <mark>DOCSIS: datos sobre redes híbridas de fibra y coaxial (HFC)</mark>.
 
 Ethernet coaxial histórico: 10BASE5 (Thick Ethernet, 500 m) y 10BASE2 (Thin Ethernet, 185 m), ambos a 10 Mbit/s.
 
@@ -277,7 +277,7 @@ PVC: circuito virtual permanente; SVC: establecido bajo demanda. ATM: UNI (usuar
 
 #### 5.3.2. MPLS
 
-<mark>MPLS (Multiprotocol Label Switching, RFC 3031): reenvío por etiquetas. LER: clasifica y añade/retira etiquetas; LSR: conmuta etiquetas; LSP: camino lógico; FEC (Forwarding Equivalence Class): paquetes con tratamiento equivalente.</mark>
+<mark>MPLS (Multiprotocol Label Switching, RFC 3031): reenvío por etiquetas</mark>. <mark>LER: clasifica y añade/retira etiquetas; LSR: conmuta etiquetas; LSP: camino lógico</mark>; <mark>FEC (Forwarding Equivalence Class): paquetes con tratamiento equivalente</mark>.
 
 | Campo de entrada de pila MPLS | Bits |
 | --- | --- |
@@ -427,7 +427,7 @@ IMT-2020: objetivos de pico descendente 20 Gbit/s y densidad de hasta un millón
 | <mark>Gestión de sesión</mark> | <mark>Funciones del EPC</mark> | <mark>SMF</mark> |
 | <mark>Plano de usuario</mark> | <mark>S-GW y P-GW</mark> | <mark>UPF</mark> |
 
-<mark>NSA (Non-Standalone): NR con infraestructura LTE/EPC en el despliegue inicial típico. Standalone (SA): NR y núcleo 5GC. Network slicing: redes lógicas diferenciadas sobre infraestructura compartida.</mark>
+<mark>NSA (Non-Standalone): NR con infraestructura LTE/EPC en el despliegue inicial típico</mark>. <mark>Standalone (SA): NR y núcleo 5GC</mark>. <mark>Network slicing: redes lógicas diferenciadas sobre infraestructura compartida</mark>.
 
 | Escenario IMT-2020 | Finalidad |
 | --- | --- |
@@ -473,7 +473,7 @@ Infraestructura: mediante AP; ad hoc (IBSS): sin AP; Wi-Fi Direct: conexión ent
 | Tecnología | Características |
 | --- | --- |
 | <mark>Bluetooth Classic</mark> | <mark>Banda de 2,4 GHz; audio y conexiones personales, hasta 3 Mbit/s brutos con EDR.</mark> |
-| <mark>Bluetooth LE</mark> | <mark>Bajo consumo, sensores y servicios personales; modos de radio de 1 o 2 Mbit/s y modos codificados de menor tasa. Bluetooth 7.0 añade modos HDT de mayor tasa. Bluetooth Mesh se basa en LE.</mark> |
+| <mark>Bluetooth LE</mark> | <mark>Bajo consumo, sensores y servicios personales</mark>; <mark>modos de radio de 1 o 2 Mbit/s y modos codificados de menor tasa</mark>. Bluetooth 7.0 añade modos HDT de mayor tasa. <mark>Bluetooth Mesh se basa en LE</mark>. |
 | <mark>NFC (Near Field Communication)</mark> | <mark>13,56 MHz; comunicación a muy corta distancia.</mark> |
 | <mark>RFID (Radio Frequency Identification)</mark> | <mark>Identificación por radio mediante etiquetas y lectores; distintas bandas y modalidades.</mark> |
 | <mark>Zigbee</mark> | <mark>Redes de bajo consumo sobre IEEE 802.15.4, con soporte de malla.</mark> |
@@ -499,7 +499,7 @@ Matter: interoperabilidad de aplicaciones IoT sobre Thread, Wi-Fi o Ethernet, no
 | IEEE 802.15.7 | Comunicaciones ópticas inalámbricas de corto alcance; incluye enlaces mediante luz visible. |
 | oneM2M | Iniciativa de estandarización de la capa de servicios común para comunicaciones M2M e IoT. |
 
-<mark>LPWAN: largo alcance y bajo consumo, baja capacidad. Satélite: LEO (baja), MEO (media), GEO (geoestacionaria, 35 786 km); LEO reduce retardo frente a GEO. NTN (Non-Terrestrial Networks): acceso mediante plataformas no terrestres.</mark>
+<mark>LPWAN: largo alcance y bajo consumo, baja capacidad</mark>. Satélite: <mark>LEO (baja), MEO (media), GEO (geoestacionaria, 35 786 km); LEO reduce retardo frente a GEO</mark>. <mark>NTN (Non-Terrestrial Networks): acceso mediante plataformas no terrestres</mark>.
 
 ### 7.4. Comparación y selección
 

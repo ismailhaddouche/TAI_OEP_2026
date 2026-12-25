@@ -298,7 +298,7 @@
 - c) Discriminación indirecta.
 - d) Discriminación directa.
 
-**43.** ¿Qué órgano colegiado canaliza el diálogo civil y la participación en las políticas estatales de discapacidad?
+**43.** Para incorporar la participación del movimiento asociativo de la discapacidad a las políticas estatales se recurre al siguiente órgano colegiado:
 
 - a) Comisión Interministerial de Igualdad.
 - b) Consejo Nacional de la Discapacidad.

@@ -158,7 +158,7 @@
 - c) Árbol B+.
 - d) Índice bitmap.
 
-**23.** ¿Qué constructor clásico del modelo ODMG admite duplicados sin exigir orden?
+**23.** Un atributo de un objeto conserva varias etiquetas: una misma etiqueta puede aparecer repetida y no existe posición significativa. Seleccione el constructor de colección clásico del modelo ODMG que admite ambas condiciones.
 
 - a) Set.
 - b) Array.

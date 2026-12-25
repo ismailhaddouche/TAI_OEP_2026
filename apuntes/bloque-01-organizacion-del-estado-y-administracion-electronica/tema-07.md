@@ -28,7 +28,7 @@ Quedan fuera las actividades exclusivamente personales o domésticas y los trata
 | <mark>Elaboración de perfiles</mark> | <mark>Tratamiento automatizado que evalúa aspectos personales.</mark> |
 | <mark>Seudonimización</mark> | <mark>Los datos solo se atribuyen a una persona mediante información adicional, que se guarda por separado y se protege.</mark> |
 
-<mark>Los datos seudonimizados siguen siendo personales cuando la persona puede identificarse con información adicional. Los datos anónimos quedan fuera del RGPD si la persona ya no es identificable por medios razonablemente utilizables (considerando 26).</mark>
+Los <mark>datos seudonimizados siguen siendo personales cuando la persona puede identificarse con información adicional</mark>. Los <mark>datos anónimos quedan fuera del RGPD si la persona ya no es identificable por medios razonablemente utilizables</mark> (considerando 26).
 
 ![Comparación de datos seudonimizados mediante códigos y datos anonimizados.](../../recursos/imagenes/seudonimizacion-anonimizacion.svg)
 
@@ -87,7 +87,7 @@ Los <u>corresponsables</u> determinan conjuntamente fines y medios y distribuyen
 
 ### 3.2. Delegado de protección de datos (arts. 37–39 RGPD y 34–37 LOPDGDD)
 
-<mark>El <u>delegado de protección de datos</u> (DPD) es obligatorio si trata datos una autoridad u organismo público, salvo los tribunales en su función judicial, o si las actividades principales implican observación habitual y sistemática a gran escala o tratamiento a gran escala de datos especiales o penales (art. 37 RGPD).</mark> El art. 34.1 LOPDGDD enumera otros sujetos obligados, como colegios profesionales y centros docentes.
+El <mark><u>delegado de protección de datos</u> (DPD) es obligatorio si trata datos una autoridad u organismo público, salvo los tribunales en su función judicial</mark>, o si las <mark>actividades principales implican observación habitual y sistemática a gran escala o tratamiento a gran escala de datos especiales o penales</mark> (art. 37 RGPD). El art. 34.1 LOPDGDD enumera otros sujetos obligados, como colegios profesionales y centros docentes.
 
 <mark>El DPD informa, asesora, supervisa, coopera con la autoridad y asesora sobre la evaluación de impacto.</mark> Actúa sin instrucciones y rinde cuentas al nivel directivo más alto. Sus datos de contacto se publican. En España, las designaciones, nombramientos y ceses se comunican en **10 días hábiles** (art. 34.3 y DA 3.ª LOPDGDD).
 
@@ -95,7 +95,7 @@ Los <u>corresponsables</u> determinan conjuntamente fines y medios y distribuyen
 
 ### 4.1. Transparencia y derecho de información (arts. 12–14 RGPD y 11 LOPDGDD)
 
-<mark>Se informa sobre responsable, finalidad, base jurídica, destinatarios, conservación, derechos y demás extremos de los arts. 13–14 RGPD. Si los datos se obtienen del interesado, se informa **en la recogida**. Si proceden de otras fuentes, se informa en un plazo razonable de hasta **1 mes**, antes o en el primer contacto con el interesado o en la primera comunicación de datos a otro destinatario, si ocurren antes.</mark> En la información por capas, la primera indica responsable, finalidad y posibilidad de ejercer derechos. Para datos de otras fuentes se añaden categorías y procedencia (art. 11 LOPDGDD).
+Se informa sobre <mark>responsable, finalidad, base jurídica, destinatarios, conservación, derechos</mark> y demás extremos de los arts. 13–14 RGPD. Si los <mark>datos se obtienen del interesado, se informa **en la recogida**</mark>. Si <mark>proceden de otras fuentes, se informa en un plazo razonable de hasta **1 mes**</mark>, <mark>antes o en el primer contacto con el interesado o en la primera comunicación de datos a otro destinatario, si ocurren antes</mark>. En la información por capas, la primera indica responsable, finalidad y posibilidad de ejercer derechos. Para datos de otras fuentes se añaden categorías y procedencia (art. 11 LOPDGDD).
 
 ### 4.2. Derechos del interesado (arts. 15–22 RGPD y 12–18 LOPDGDD)
 
@@ -154,7 +154,7 @@ El subencargo exige autorización previa escrita, específica o general. Si es g
 
 ### 5.3. Registro de actividades de tratamiento (art. 30 RGPD y 31 LOPDGDD)
 
-<mark>El <u>registro de actividades de tratamiento</u> consta por escrito, también en formato electrónico, y queda a disposición de la autoridad. El responsable registra, entre otros datos, fines, categorías de interesados y datos, y destinatarios. El encargado registra las categorías de tratamientos por cuenta de cada responsable.</mark>
+El <mark><u>registro de actividades de tratamiento</u> consta por escrito, también en formato electrónico, y queda a disposición de la autoridad</mark>. El <mark>responsable registra, entre otros datos, fines, categorías de interesados y datos, y destinatarios</mark>. El <mark>encargado registra las categorías de tratamientos por cuenta de cada responsable</mark>.
 
 La excepción para organizaciones con menos de **250 trabajadores** solo alcanza a tratamientos ocasionales sin riesgo para las personas y sin datos especiales ni penales. Los sujetos del art. 77.1 LOPDGDD publican un inventario electrónico con la **base jurídica** de cada actividad (art. 31).
 
@@ -200,7 +200,7 @@ La inclusión de deudas en sistemas de información crediticia exige, entre otra
 
 La videovigilancia tiene por finalidad preservar la seguridad de personas, bienes e instalaciones. Las imágenes solo pueden abarcar la vía pública en la medida imprescindible para la finalidad de seguridad, salvo supuestos específicos de instalaciones estratégicas. Se informa mediante distintivo visible con existencia del tratamiento, identidad del responsable y posibilidad de ejercer derechos.
 
-<mark>El plazo máximo ordinario de conservación es de **1 mes** desde captación. Cuando se conservan imágenes para acreditar actos contra personas, bienes o instalaciones, deben ponerse a disposición de la autoridad competente en un máximo de **72 horas** desde el conocimiento de la existencia de la grabación.</mark> No se aplica a estos tratamientos el bloqueo del art. 32.
+El <mark>plazo máximo ordinario de conservación es de **1 mes** desde captación</mark>. Cuando se conservan <mark>imágenes para acreditar actos contra personas, bienes o instalaciones</mark>, deben ponerse a <mark>disposición de la autoridad competente en un máximo de **72 horas** desde el conocimiento de la existencia de la grabación</mark>. No se aplica a estos tratamientos el bloqueo del art. 32.
 
 La videovigilancia laboral se rige adicionalmente por el art. 89 LOPDGDD.
 
@@ -212,7 +212,7 @@ Quien pretenda realizar mercadotecnia directa debe consultar previamente los sis
 
 ### 6.2. Transferencias internacionales (arts. 44–50 RGPD)
 
-<mark>El capítulo V del RGPD distingue las <u>decisiones de adecuación</u> adoptadas por la **Comisión Europea** (art. 45), las garantías adecuadas, como cláusulas tipo y normas corporativas vinculantes aprobadas para un grupo (arts. 46–47), y las excepciones para situaciones específicas (art. 49).</mark>
+El capítulo V del RGPD distingue las <mark><u>decisiones de adecuación</u> adoptadas por la **Comisión Europea** (art. 45)</mark>, las <mark>garantías adecuadas, como cláusulas tipo y normas corporativas vinculantes aprobadas para un grupo (arts. 46–47)</mark>, y las <mark>excepciones para situaciones específicas (art. 49)</mark>.
 
 ## 7. Autoridades de protección de datos y tutela
 
@@ -222,7 +222,7 @@ Quien pretenda realizar mercadotecnia directa debe consultar previamente los sis
 
 ### 7.2. Agencia Española de Protección de Datos (AEPD)
 
-<mark>La AEPD es una autoridad administrativa independiente de ámbito estatal, con personalidad jurídica propia, plena capacidad pública y privada y autonomía en el ejercicio de sus competencias. Se relaciona con el Gobierno a través del Ministerio de Justicia (arts. 44–50 LOPDGDD y RD 389/2021).</mark>
+La <mark>AEPD es una autoridad administrativa independiente de ámbito estatal, con personalidad jurídica propia</mark>, plena capacidad pública y privada y <mark>autonomía en el ejercicio de sus competencias</mark>. <mark>Se relaciona con el Gobierno a través del Ministerio de Justicia</mark> (arts. 44–50 LOPDGDD y RD 389/2021).
 
 Ejerce las funciones y potestades de los arts. 57–58 RGPD, además de las atribuidas por otras normas (art. 47 LOPDGDD). Las autoridades autonómicas actúan dentro de las competencias del art. 57 LOPDGDD.
 
@@ -277,7 +277,7 @@ La ley española clasifica las infracciones a efectos de prescripción, sin sust
 
 ### 8.3. Régimen de determinadas entidades públicas (art. 77 LOPDGDD)
 
-<mark>Se aplica, entre otras entidades, a órganos constitucionales y análogos autonómicos, órganos jurisdiccionales, Administraciones estatal, autonómica y local, organismos públicos y entidades de Derecho público vinculadas, autoridades administrativas independientes, Banco de España, corporaciones de Derecho público en ejercicio de potestades públicas, fundaciones del sector público, universidades públicas, consorcios y grupos parlamentarios o políticos de corporaciones locales.</mark>
+Se aplica, entre otras entidades, a <mark>órganos constitucionales y análogos autonómicos, órganos jurisdiccionales, Administraciones estatal, autonómica y local, organismos públicos y entidades de Derecho público vinculadas</mark>, <mark>autoridades administrativas independientes</mark>, Banco de España, <mark>corporaciones de Derecho público en ejercicio de potestades públicas</mark>, <mark>fundaciones del sector público, universidades públicas, consorcios y grupos parlamentarios o políticos de corporaciones locales</mark>.
 
 Ante una infracción, la autoridad declara su existencia y establece, cuando proceda, medidas para cesar la conducta o corregir sus efectos, **sin multa administrativa** del art. 58.2.i RGPD. Si existen indicios suficientes, propone actuaciones disciplinarias. Cuando la infracción sea imputable a autoridades o directivos y se acredite que desatendieron informes técnicos o recomendaciones, se incluye amonestación con identificación del cargo y publicación oficial. Puede proceder la indemnización por los daños sufridos en los términos del art. 82 RGPD.
 
@@ -364,7 +364,7 @@ El Reglamento se aplica a proveedores que introducen sistemas o modelos en el me
 | <mark>Categorización biométrica</mark> | <mark>Inferencia de determinadas categorías sensibles, con las excepciones legales.</mark> |
 | <mark>Identificación biométrica remota en tiempo real</mark> | <mark>En espacios de acceso público con fines policiales, salvo excepciones estrictamente tasadas.</mark> |
 
-<mark>Desde el **2 de diciembre de 2026** se aplican también las prohibiciones introducidas por el Reglamento (UE) 2026/1744 relativas a la generación o manipulación de material íntimo sexualmente explícito sin consentimiento y material de abuso sexual infantil, según los supuestos y excepciones del art. 5 modificado.</mark>
+Desde el <mark>**2 de diciembre de 2026**</mark> se aplican también las prohibiciones introducidas por el <mark>Reglamento (UE) 2026/1744</mark> relativas a la <mark>generación o manipulación de material íntimo sexualmente explícito sin consentimiento y material de abuso sexual infantil</mark>, <mark>según los supuestos y excepciones del art. 5 modificado</mark>.
 
 ### 11.3. Sistemas de alto riesgo (art. 6 y anexos I y III)
 
@@ -377,7 +377,7 @@ El Reglamento se aplica a proveedores que introducen sistemas o modelos en el me
 
 ### 11.4. Requisitos y obligaciones de los sistemas de alto riesgo
 
-<mark>Los arts. 9–15 exigen gestión de riesgos, gobernanza de datos, documentación técnica, registros automáticos, transparencia e instrucciones de uso, **supervisión humana** (art. 14) y niveles adecuados de precisión, solidez y ciberseguridad.</mark>
+Los arts. 9–15 exigen <mark>gestión de riesgos, gobernanza de datos, documentación técnica, registros automáticos, transparencia e instrucciones de uso</mark>, <mark>**supervisión humana** (art. 14)</mark> y niveles adecuados de <mark>precisión, solidez y ciberseguridad</mark>.
 
 | Proveedor (art. 16 y ss.) | Responsable del despliegue (art. 26) |
 | --- | --- |
@@ -430,7 +430,7 @@ Los proveedores de modelos con <u>riesgo sistémico</u> deben evaluar el modelo,
 
 <mark>El porcentaje se calcula sobre el volumen de negocios mundial del ejercicio financiero anterior. Para empresas se aplica, como regla general, el mayor de ambos límites.</mark> Para pymes, incluidas las empresas emergentes, se aplica el menor (art. 99.6). Para pequeñas empresas de mediana capitalización se aplica el menor solo en las multas de los apartados 4 y 5 (art. 99.6 bis).
 
-El art. 100 fija multas específicas para instituciones, órganos y organismos de la Unión de hasta 1,5 millones de euros por prácticas prohibidas y 750.000 euros por otros incumplimientos. <mark>El art. 101 permite a la Comisión multar a proveedores de modelos de uso general con hasta 15 millones de euros o el 3 % de su volumen de negocios mundial anual anterior, si el porcentaje da un importe superior, en los supuestos previstos.</mark>
+El art. 100 fija multas específicas para instituciones, órganos y organismos de la Unión de hasta 1,5 millones de euros por prácticas prohibidas y 750.000 euros por otros incumplimientos. El art. 101 permite a la <mark>Comisión multar a proveedores de modelos de uso general con hasta 15 millones de euros o el 3 % de su volumen de negocios mundial anual anterior, si el porcentaje da un importe superior</mark>, <mark>en los supuestos previstos</mark>.
 
 Cada Estado miembro establece su régimen sancionador en los márgenes del RIA y decide si pueden multarse sus propias autoridades y organismos públicos y en qué medida.
 
@@ -448,7 +448,7 @@ El art. 4 bis RIA permite tratar categorías especiales de datos de forma excepc
 
 ### 13.3. Inteligencia artificial en la Administración pública
 
-<mark>La <u>actuación administrativa automatizada</u> se realiza íntegramente por medios electrónicos en un procedimiento, sin intervención directa de un empleado público. Deben designarse previamente los responsables del sistema y el órgano responsable a efectos de impugnación (art. 41 de la Ley 40/2015).</mark>
+La <mark><u>actuación administrativa automatizada</u> se realiza íntegramente por medios electrónicos en un procedimiento, sin intervención directa de un empleado público</mark>. Deben <mark>designarse previamente los responsables del sistema y el órgano responsable a efectos de impugnación</mark> (art. 41 de la Ley 40/2015).
 
 ## Fuentes normativas y oficiales
 

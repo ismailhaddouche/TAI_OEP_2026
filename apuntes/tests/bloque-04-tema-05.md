@@ -95,7 +95,7 @@
 - c) KEV.
 - d) CAPEC.
 
-**14.** ¿Qué componente proporciona funciones criptográficas vinculadas a la plataforma y protección de claves?
+**14.** Un equipo necesita un componente integrado que pueda custodiar claves y vincular sus operaciones criptográficas al estado de la propia plataforma. Seleccione el componente correspondiente.
 
 - a) PDU.
 - b) TPM.
@@ -242,7 +242,7 @@
 - c) CRAMM.
 - d) EBIOS.
 
-**35.** ¿Qué diseño de redundancia duplica la capacidad necesaria mediante dos sistemas completos?
+**35.** Para soportar el fallo de una instalación eléctrica completa en un CPD se prevén dos sistemas independientes, cada uno capaz de asumir por sí mismo toda la carga necesaria. Identifique el modelo de redundancia.
 
 - a) N-1.
 - b) N.
@@ -277,7 +277,7 @@
 - c) Smishing.
 - d) Phreaking.
 
-**40.** ¿Qué dispositivo especializado protege claves y realiza operaciones criptográficas en un entorno dedicado?
+**40.** Un servicio de firma requiere operar con claves privadas dentro de un dispositivo dedicado, sin exponer esas claves a la aplicación. De los propuestos, seleccione el dispositivo diseñado para esa función.
 
 - a) SAN.
 - b) HSM.
@@ -424,7 +424,7 @@
 - c) DCiE.
 - d) CUE.
 
-**61.** ¿Qué modo de cifrado por bloques revela patrones al producir bloques cifrados iguales para bloques claros iguales bajo la misma clave?
+**61.** Al cifrar una imagen con un cifrador por bloques, el resultado permite distinguir formas repetidas porque bloques iguales de texto claro producen el mismo bloque cifrado bajo una misma clave. Identifique el modo responsable de ese patrón.
 
 - a) CBC.
 - b) GCM.
@@ -438,7 +438,7 @@
 - c) SLH-DSA.
 - d) ML-DSA.
 
-**63.** ¿Qué propiedad no proporciona por sí sola una firma digital?
+**63.** Un receptor verifica correctamente la firma de un documento transmitido sin cifrar. A pesar de la firma, un tercero que obtuvo una copia puede leer su contenido. Señale la propiedad que la firma digital no aporta por sí sola.
 
 - a) Verificación pública.
 - b) Confidencialidad.
@@ -487,14 +487,14 @@
 - c) FIPS 203.
 - d) SP 800-61 Rev. 3.
 
-**70.** ¿Qué término ITIL designa la causa real o potencial de una o varias incidencias?
+**70.** En gestión de servicios ITIL, varias incidencias se han resuelto individualmente, pero comparten una causa subyacente que todavía no se ha eliminado. Seleccione el término utilizado para esa causa real o potencial.
 
 - a) Cambio.
 - b) Solicitud de servicio.
 - c) Evento.
 - d) Problema.
 
-**71.** ¿Qué mecanismo RDP autentica al usuario antes de establecer la sesión gráfica completa?
+**71.** Un equipo RDP debe comprobar las credenciales del usuario antes de reservar recursos para establecer toda la sesión gráfica. Seleccione el mecanismo diseñado para esa autenticación previa.
 
 - a) NAT.
 - b) NLA.

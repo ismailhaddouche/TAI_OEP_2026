@@ -67,7 +67,7 @@
 - c) Completa sintética.
 - d) Incremental.
 
-**10.** ¿Qué término designa la restauración de un sistema completo sobre hardware sin una instalación previa funcional?
+**10.** Tras perder el disco de un servidor se instala otro vacío y se debe recuperar el sistema completo, sin instalar previamente un sistema operativo funcional. Identifique el tipo de restauración.
 
 - a) File-level recovery.
 - b) Live migration.
@@ -158,7 +158,7 @@
 - c) `pg_dump`
 - d) `pg_dumpall`
 
-**23.** ¿Qué mecanismo permite recuperar memoria del invitado mediante un controlador que solicita o libera páginas según instrucciones del hipervisor?
+**23.** Un hipervisor necesita redistribuir parte de la memoria asignada a sus invitados. Un controlador dentro del invitado reserva o libera páginas según instrucciones del hipervisor. Identifique la técnica utilizada.
 
 - a) Ballooning.
 - b) Zoning.
@@ -263,7 +263,7 @@
 - c) CKPT
 - d) LGWR
 
-**38.** ¿Qué base de datos de sistema de SQL Server sirve como plantilla para crear nuevas bases?
+**38.** En SQL Server se crea una nueva base de datos de usuario y se quiere que herede determinados objetos y opciones predeterminados de la base de sistema utilizada como plantilla. Seleccione esa base de sistema.
 
 - a) msdb
 - b) model
@@ -319,7 +319,7 @@
 - c) `mysqlshow`
 - d) `mysqlimport`
 
-**46.** ¿Qué archivo PostgreSQL define reglas de autenticación de conexiones de clientes?
+**46.** Un servidor PostgreSQL rechaza conexiones de un determinado origen antes de validar la contraseña. El administrador quiere revisar las reglas que determinan los clientes admitidos y el método de autenticación. Seleccione el fichero pertinente.
 
 - a) `pg_hba.conf`
 - b) `pg_service.conf`
@@ -564,7 +564,7 @@
 - c) MEMORY
 - d) MyISAM
 
-**81.** ¿Qué herramienta PostgreSQL comprueba el estado de aceptación de conexiones del servidor?
+**81.** Una tarea automática debe comprobar si un servidor PostgreSQL acepta conexiones antes de iniciar una aplicación, sin ejecutar una consulta de negocio. Seleccione la herramienta apropiada.
 
 - a) `reindexdb`
 - b) `pg_isready`
@@ -599,7 +599,7 @@
 - c) Aria
 - d) NDB
 
-**86.** ¿Qué técnica asigna capacidad física a un volumen conforme aumenta su utilización?
+**86.** Se ofrece a cada máquina virtual un volumen lógico de gran capacidad, aunque solo se reserva capacidad física conforme se va utilizando. Identifique la técnica de aprovisionamiento.
 
 - a) Thick provisioning
 - b) Thin provisioning
@@ -613,7 +613,7 @@
 - c) SPICE
 - d) Blast Extreme
 
-**88.** ¿Qué opción de mysqldump facilita una exportación consistente de tablas InnoDB mediante una transacción, sin garantizar la misma consistencia para motores no transaccionales?
+**88.** Un administrador debe exportar con mysqldump un conjunto de tablas InnoDB que pueden seguir recibiendo escrituras. Seleccione la opción que proporciona una lectura consistente de esas tablas mediante una transacción, sin extender la garantía a motores no transaccionales.
 
 - a) `--no-data`
 - b) `--single-transaction`

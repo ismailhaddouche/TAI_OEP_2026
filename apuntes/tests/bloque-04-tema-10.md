@@ -102,7 +102,7 @@
 - c) FDB.
 - d) RIB.
 
-**15.** ¿Qué arquitectura de centro de datos conecta cada switch leaf a cada switch spine?
+**15.** En un CPD se pretende que todos los switches de acceso de la estructura tengan conexión con cada uno de los conmutadores centrales, sin exigir enlaces directos entre conmutadores del mismo nivel. Identifique la arquitectura de interconexión.
 
 - a) Router-on-a-stick.
 - b) Bus coaxial.
@@ -144,7 +144,7 @@
 - c) 8P8C.
 - d) SC.
 
-**21.** ¿Qué topología física conecta los terminales mediante enlaces individuales a un dispositivo central?
+**21.** En una oficina todos los equipos tienen un enlace físico independiente a un único switch; no se conectan directamente entre sí. Identifique la topología física.
 
 - a) Malla completa.
 - b) Bus.
@@ -207,7 +207,7 @@
 - c) `0x0800`
 - d) `0x88A8`
 
-**30.** ¿Qué siglas identifican el equipo que suministra energía en una instalación PoE?
+**30.** En una instalación PoE se quiere identificar al dispositivo situado en el lado de la red que aporta la energía eléctrica al cable, no al terminal alimentado. Seleccione las siglas que designan ese equipo.
 
 - a) PDU.
 - b) PHY.
@@ -438,7 +438,7 @@
 - c) 2 octetos.
 - d) 8 octetos.
 
-**63.** ¿Qué componente interconecta segmentos Ethernet mediante aprendizaje de direcciones MAC?
+**63.** Una red Ethernet dispone de un dispositivo que decide por qué segmento reenviar cada trama tras aprender las direcciones MAC de origen, sin tomar decisiones de encaminamiento IP. Seleccione ese componente.
 
 - a) Servidor DNS.
 - b) Bridge.
@@ -494,7 +494,7 @@
 - c) Port mirroring.
 - d) Root Guard.
 
-**71.** ¿Qué elemento se utiliza en ambos extremos de un bus Ethernet coaxial para evitar reflexiones de señal?
+**71.** Una instalación Ethernet de bus coaxial presenta reflexiones en los extremos del cable. Para evitar ese efecto se coloca en cada extremo:
 
 - a) Terminador de impedancia.
 - b) Repetidor obligatorio.
@@ -599,7 +599,7 @@
 - c) MAC de destino.
 - d) MAC de origen.
 
-**86.** ¿Qué rol STP identifica el puerto con el mejor camino hacia la raíz en un puente no raíz?
+**86.** Un switch que no es el puente raíz participa en STP y debe identificar el puerto que le proporciona su mejor camino hacia la raíz. Seleccione el rol que se asigna a ese puerto.
 
 - a) Alternate port.
 - b) Backup port.

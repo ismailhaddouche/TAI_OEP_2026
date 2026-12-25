@@ -6,7 +6,7 @@
 
 ### 1.1. Comunicación por capas
 
-<mark>Una <u>arquitectura de protocolos</u> organiza la comunicación en capas. Cada capa ofrece servicios a la superior y usa los de la inferior. Protocolo: reglas entre entidades pares. Interfaz: acceso a servicios.</mark>
+Una <mark><u>arquitectura de protocolos</u> organiza la comunicación en capas</mark>. <mark>Cada capa ofrece servicios a la superior y usa los de la inferior</mark>. <mark>Protocolo: reglas entre entidades pares. Interfaz: acceso a servicios</mark>.
 
 <mark>SDU (Service Data Unit): unidad entregada por el usuario a una capa. PDU (Protocol Data Unit): unidad intercambiada entre entidades pares.</mark>
 
@@ -337,7 +337,7 @@ NAT no equivale a firewall ni cifra.
 
 ### 5.1. Direccionamiento
 
-<mark>El RFC 8200 especifica IPv6 y sustituye al RFC 2460. Una dirección IPv6 tiene 128 bits y se escribe como ocho grupos de 16 bits en hexadecimal.</mark> El RFC 4291 permite omitir ceros iniciales de cada grupo y usar `::` una sola vez. La representación canónica del RFC 5952 escribe las letras en minúscula y omite los ceros iniciales. Usa `::` para la secuencia más larga de al menos dos grupos nulos consecutivos. Si hay empate, comprime la primera secuencia.
+El <mark>RFC 8200 especifica IPv6 y sustituye al RFC 2460</mark>. Una <mark>dirección IPv6 tiene 128 bits y se escribe como ocho grupos de 16 bits en hexadecimal</mark>. El RFC 4291 permite omitir ceros iniciales de cada grupo y usar `::` una sola vez. La representación canónica del RFC 5952 escribe las letras en minúscula y omite los ceros iniciales. Usa `::` para la secuencia más larga de al menos dos grupos nulos consecutivos. Si hay empate, comprime la primera secuencia.
 
 Ejemplo: `2001:0db8:0000:0000:0000:0000:0000:0025` se representa como `2001:db8::25`.
 
@@ -427,7 +427,7 @@ IPv4-mapped (`::ffff:192.0.2.10`): representación en determinadas API IPv6, no 
 | <mark>Parameter Problem</mark> | <mark>12</mark> | <mark>4</mark> |
 | <mark>Packet Too Big</mark> | <mark>Tipo 3, código 4 para fragmentación necesaria</mark> | <mark>2</mark> |
 
-<mark>Ping: Echo Request/Reply; traceroute: expiración TTL/Hop Limit, sondas UDP/ICMP/TCP según herramienta. El descubrimiento por sondeos de la capa de paquetización puede funcionar sin recibir esos mensajes ICMP (RFC 8899).</mark>
+<mark>Ping: Echo Request/Reply; traceroute: expiración TTL/Hop Limit, sondas UDP/ICMP/TCP según herramienta</mark>. El <mark>descubrimiento por sondeos de la capa de paquetización puede funcionar sin recibir esos mensajes ICMP</mark> (RFC 8899).
 
 ### 6.2. Multicast
 
@@ -551,7 +551,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-<mark>SYN y FIN consumen un número de secuencia. Cierre ordenado por sentido con FIN/ACK (habitualmente cuatro segmentos); RST aborta; TIME_WAIT trata segmentos retrasados y retransmisiones de cierre.</mark>
+<mark>SYN y FIN consumen un número de secuencia</mark>. <mark>Cierre ordenado por sentido con FIN/ACK (habitualmente cuatro segmentos); RST aborta</mark>; <mark>TIME_WAIT trata segmentos retrasados y retransmisiones de cierre</mark>.
 
 ### 7.5. Fiabilidad, flujo y congestión
 
@@ -660,7 +660,7 @@ FTP (RFC 959): `TYPE A` ASCII (conversión de texto), `TYPE I` imagen/binario (p
 | <mark>Conectividad</mark> | <mark>`ping` / `traceroute`</mark> | <mark>`ping` / `tracert`</mark> |
 | <mark>Puerto TCP</mark> | <mark>`nc -vz`</mark> | <mark>`Test-NetConnection -Port`</mark> |
 
-<mark>`ss -tan`: TCP, todos los estados, sin resolución de nombres ni servicios. Una conexión TCP correcta no garantiza TLS ni aplicación. Wireshark: filtros `arp`, `icmpv6`, `tcp.flags.syn == 1` y `dns` (capturas autorizadas).</mark>
+`ss -tan`: <mark>TCP, sockets en escucha y no escucha, con direcciones y puertos numéricos.</mark> <mark>Una conexión TCP correcta no garantiza TLS ni aplicación</mark>. <mark>Wireshark: filtros `arp`, `icmpv6`, `tcp.flags.syn == 1` y `dns`</mark> (capturas autorizadas).
 
 ## Fuentes normativas y oficiales
 

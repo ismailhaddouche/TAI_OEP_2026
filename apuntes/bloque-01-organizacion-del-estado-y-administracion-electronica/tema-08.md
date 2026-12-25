@@ -83,7 +83,7 @@ Para realizar en nombre de otra persona las actuaciones enumeradas en el apartad
 
 ### 2.1. Tramitación electrónica (art. 36 LPAC)
 
-<mark>Los actos administrativos se producen por escrito a través de medios electrónicos, salvo que su naturaleza exija otra forma de expresión. El expediente electrónico sirve de soporte a las fases de iniciación (de oficio o a solicitud del interesado), ordenación, instrucción y terminación del procedimiento.</mark>
+Los <mark>actos administrativos se producen por escrito a través de medios electrónicos, salvo que su naturaleza exija otra forma de expresión</mark>. El expediente electrónico sirve de soporte a las fases de <mark>iniciación (de oficio o a solicitud del interesado), ordenación, instrucción y terminación</mark> del procedimiento.
 
 ### 2.2. Registro electrónico (art. 16 LPAC)
 
@@ -157,7 +157,7 @@ La vía electrónica es preferente y obligatoria si corresponde. Puede usarse me
 | <mark>Falta de acceso durante **10 días naturales**</mark> | <mark>Rechazo si el medio electrónico era obligatorio o se eligió expresamente.</mark> |
 | <mark>Disponible en sede y DEHú</mark> | <mark>Cuenta el primer acceso o rechazo que se produzca.</mark> |
 
-<mark>Se deja constancia de la fecha y hora del acceso, rechazo expreso o vencimiento. En procedimientos iniciados de oficio, si faltan datos de contacto para el aviso a una persona obligada a relacionarse electrónicamente, la primera notificación se hace en papel e indica que las siguientes serán electrónicas (art. 43.2 RD 203/2021). El plazo para recurrir se computa desde el día siguiente a la notificación.</mark>
+Se deja constancia de la <mark>fecha y hora del acceso, rechazo expreso o vencimiento</mark>. En <mark>procedimientos iniciados de oficio, si faltan datos de contacto para el aviso a una persona obligada a relacionarse electrónicamente</mark>, la <mark>primera notificación se hace en papel e indica que las siguientes serán electrónicas</mark> (art. 43.2 RD 203/2021). El <mark>plazo para recurrir se computa desde el día siguiente a la notificación</mark>.
 
 ### 3.3. Notificación en papel (art. 42 LPAC)
 
@@ -218,11 +218,11 @@ Se aplica al sector público definido en el art. 2 LRJSP y a los sistemas que tr
 | <mark>MEDIO</mark> | <mark>Perjuicio grave.</mark> | <mark>MEDIA</mark> |
 | <mark>ALTO</mark> | <mark>Perjuicio muy grave.</mark> | <mark>ALTA</mark> |
 
-<mark>Por ejemplo, si dos servicios requieren disponibilidad BAJA y ALTA, el nivel de disponibilidad del sistema es ALTO y su categoría es ALTA. Si la confidencialidad se valoró como MEDIA, conserva ese nivel. La categoría se reevalúa **anualmente** y cuando cambian de manera significativa los criterios utilizados para determinarla.</mark>
+Por ejemplo, si dos servicios requieren disponibilidad BAJA y ALTA, el <mark>nivel de disponibilidad del sistema es ALTO y su categoría es ALTA</mark>. Si la confidencialidad se valoró como MEDIA, conserva ese nivel. La <mark>categoría se reevalúa **anualmente** y cuando cambian de manera significativa los criterios utilizados para determinarla</mark>.
 
 ### 4.4. Política de seguridad y responsabilidades (arts. 11–13)
 
-<mark>La <u>política de seguridad</u> establece las directrices de protección de información y servicios. Su contenido mínimo comprende los objetivos y marco normativo de la organización; las funciones, responsabilidades y designación de los roles; la composición y funciones del comité de seguridad; las directrices sobre documentación de seguridad y su acceso; y los riesgos derivados del tratamiento de datos personales (art. 12).</mark>
+La <mark><u>política de seguridad</u> establece las directrices de protección de información y servicios</mark>. Su contenido mínimo comprende los <mark>objetivos y marco normativo de la organización</mark>; las <mark>funciones, responsabilidades y designación de los roles</mark>; la <mark>composición y funciones del comité de seguridad</mark>; las <mark>directrices sobre documentación de seguridad y su acceso</mark>; y los <mark>riesgos derivados del tratamiento de datos personales</mark> (art. 12).
 
 | Responsable | Función |
 | --- | --- |
@@ -235,7 +235,7 @@ La responsabilidad de seguridad y la del sistema corresponden a personas distint
 
 ### 4.5. Requisitos mínimos (art. 12.6)
 
-<mark>El art. 12.6 reúne los requisitos mínimos del ENS: organización, análisis de riesgos, gestión del personal, profesionalidad, control de accesos, protección de instalaciones, adquisición y contratación seguras, **mínimo privilegio**, integridad y actualización, protección de la información almacenada y en tránsito, interconexiones, registro y detección de código dañino, incidentes, continuidad y mejora continua.</mark>
+El art. 12.6 reúne los <mark>requisitos mínimos del ENS: organización, análisis de riesgos, gestión del personal, profesionalidad, control de accesos, protección de instalaciones</mark>, <mark>adquisición y contratación seguras, **mínimo privilegio**, integridad y actualización</mark>, <mark>protección de la información almacenada y en tránsito, interconexiones, registro y detección de código dañino, incidentes, continuidad y mejora continua</mark>.
 
 ### 4.6. Medidas de seguridad (art. 28 y anexo II)
 
@@ -280,11 +280,11 @@ Las entidades públicas notifican al CCN los incidentes de impacto significativo
 
 ### 4.9. Desarrollo normativo y técnico del ENS
 
-<mark>Las <u>instrucciones técnicas de seguridad</u> (ITS) son de obligado cumplimiento. Desarrollan, entre otras materias, la conformidad, la auditoría, el informe del estado de seguridad y la notificación de incidentes.</mark> Las guías CCN-STIC son elaboradas y difundidas por el **Centro Criptológico Nacional (CCN)** y sirven para aplicar y verificar las exigencias técnicas del ENS.
+Las <mark><u>instrucciones técnicas de seguridad</u> (ITS) son de obligado cumplimiento</mark>. Desarrollan, entre otras materias, la <mark>conformidad, la auditoría, el informe del estado de seguridad y la notificación de incidentes</mark>. Las guías CCN-STIC son elaboradas y difundidas por el **Centro Criptológico Nacional (CCN)** y sirven para aplicar y verificar las exigencias técnicas del ENS.
 
 ### 4.10. Guías CCN-STIC de la serie 800
 
-<mark>La <u>serie CCN-STIC 800</u> cubre la adecuación, implantación y verificación del ENS. La selección de guías depende de la categoría, los riesgos, las tecnologías y el perfil aplicable al sistema. La guía 800 es el glosario de la serie.</mark>
+La <mark><u>serie CCN-STIC 800</u> cubre la adecuación, implantación y verificación del ENS</mark>. La selección de guías depende de la categoría, los riesgos, las tecnologías y el perfil aplicable al sistema. La <mark>guía 800 es el glosario de la serie</mark>.
 
 #### 4.10.1. Guías generales de adecuación y conformidad
 
@@ -321,7 +321,7 @@ El PCE-RFS de la guía 890 facilita la adecuación inicial de organizaciones que
 
 ## 5. Esquema Nacional de Interoperabilidad (ENI)
 
-<mark>El <u>Esquema Nacional de Interoperabilidad</u> (ENI), regulado por el RD 4/2010, fija criterios y recomendaciones de seguridad, normalización y conservación para que las Administraciones puedan compartir datos, documentos y servicios entre sistemas. La conservación permite mantener su acceso e interpretación a lo largo del tiempo.</mark>
+El <mark><u>Esquema Nacional de Interoperabilidad</u> (ENI), regulado por el RD 4/2010</mark>, fija <mark>criterios y recomendaciones de seguridad, normalización y conservación</mark> para que las Administraciones puedan <mark>compartir datos, documentos y servicios entre sistemas</mark>. La conservación permite mantener su acceso e interpretación a lo largo del tiempo.
 
 ### 5.1. Objeto y principios
 

@@ -95,7 +95,7 @@
 - c) Mutante.
 - d) Driver.
 
-**14.** ¿Qué archivo declara habitualmente dependencias y scripts de un proyecto npm?
+**14.** Un equipo incorpora una biblioteca npm y un comando de ejecución de pruebas al proyecto JavaScript. Seleccione el archivo en el que debe declarar ambos elementos para compartir la configuración con el equipo.
 
 - a) `composer.json`
 - b) `Gemfile`
@@ -193,7 +193,7 @@
 - c) Modelo en V.
 - d) Big bang de integración.
 
-**28.** ¿Qué herramienta mide cobertura de ejecución de código Java?
+**28.** Después de ejecutar la batería de pruebas de un proyecto Java se necesita identificar qué partes del código se han ejecutado. Entre las herramientas siguientes, seleccione la adecuada para medir esa cobertura.
 
 - a) Checkstyle.
 - b) JaCoCo.
@@ -221,7 +221,7 @@
 - c) Upper CASE.
 - d) Herramientas de observabilidad.
 
-**32.** ¿Qué herramienta facilita las pruebas de contratos entre consumidores y proveedores de servicios?
+**32.** Dos equipos desarrollan de forma independiente el cliente y el servidor de una API y desean detectar incompatibilidades en el contrato antes de desplegar sus componentes. Seleccione la herramienta orientada a ese tipo de prueba.
 
 - a) Pact.
 - b) Checkstyle.
@@ -277,7 +277,7 @@
 - c) EGit.
 - d) DocFX.
 
-**40.** ¿Qué herramienta realiza pruebas de mutación en Java?
+**40.** Un proyecto Java dispone de muchas pruebas que pasan, pero se desea comprobar si detectan alteraciones deliberadas del comportamiento introducidas temporalmente en el código. Seleccione la herramienta destinada a esa evaluación.
 
 - a) Checkstyle.
 - b) PIT.
@@ -375,7 +375,7 @@
 - c) Product Manager, Project Manager y Tester.
 - d) Scrum Master, arquitecto y gestor de configuración.
 
-**54.** ¿Qué compromiso está asociado al Increment?
+**54.** En Scrum, un incremento contiene una funcionalidad terminada, pero incumple una condición de calidad acordada para el producto. Identifique el compromiso del incremento con el que hay que comprobar su conformidad.
 
 - a) Sprint Goal.
 - b) Product Goal.
@@ -536,7 +536,7 @@
 - c) Ingeniería inversa.
 - d) Refactorización.
 
-**77.** ¿Qué técnica de caja negra agrupa entradas en conjuntos que se espera que reciban un tratamiento equivalente?
+**77.** Un formulario acepta categorías de valores que, dentro de cada categoría, deben recibir el mismo tratamiento. Se decide usar representantes de cada conjunto válido o inválido para reducir pruebas redundantes. Identifique la técnica de caja negra aplicada.
 
 - a) Análisis de flujo de datos interno.
 - b) Partición de equivalencia.
@@ -599,7 +599,7 @@
 - c) JGit como complemento de interfaz Eclipse.
 - d) EGit.
 
-**86.** ¿Qué opción de git init crea un repositorio sin árbol de trabajo?
+**86.** Un equipo prepara en su servidor Git un repositorio central que recibirá los cambios sin necesitar una copia de trabajo donde editar archivos. Seleccione la opción de `git init` que crea ese tipo de repositorio.
 
 - a) `--bare`
 - b) `--shared`

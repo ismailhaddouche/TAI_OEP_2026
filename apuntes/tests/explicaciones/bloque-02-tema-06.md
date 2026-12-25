@@ -256,7 +256,7 @@ La granularidad determina el acontecimiento o nivel de agregación que represent
 
 ## Pregunta 64 · A
 
-Tras importar TensorFlow como `tf`, el atributo `tf.__version__` contiene la versión del paquete. `print` muestra ese valor. [Bloque II, tema 6, § 6.1](../../bloque-02-tecnologia-basica/tema-06.md#61-bibliotecas-y-herramientas).
+Machine Learning Services proporciona la ejecución de scripts R y Python desde SQL Server para tareas de preparación de datos y aprendizaje automático. SSRS, SSAS y SSIS se orientan a informes, análisis e integración, respectivamente. [Microsoft Learn](https://learn.microsoft.com/en-us/sql/machine-learning/sql-server-machine-learning-services) · [Bloque II, tema 6, § 9.2](../../bloque-02-tecnologia-basica/tema-06.md#92-integración-y-herramientas).
 
 ## Pregunta 65 · A
 
@@ -288,7 +288,7 @@ Agent2Agent (A2A) permite que agentes independientes se descubran e intercambien
 
 ## Pregunta 72 · D
 
-Grok es la familia de modelos desarrollada por xAI. [Bloque II, tema 6, § 6.3](../../bloque-02-tecnologia-basica/tema-06.md#63-licencias-y-familias-representativas).
+RevoScaleR ofrece funciones de importación, transformación, resumen y análisis con procesamiento distribuido y por bloques. revoscalepy corresponde a Python; MicrosoftML añade algoritmos de aprendizaje y sqlrutils facilita el uso de scripts R en procedimientos SQL. [Microsoft Learn, RevoScaleR](https://learn.microsoft.com/en-us/sql/machine-learning/r/ref-r-revoscaler) · [Bloque II, tema 6, § 9.2](../../bloque-02-tecnologia-basica/tema-06.md#92-integración-y-herramientas).
 
 ## Pregunta 73 · B
 

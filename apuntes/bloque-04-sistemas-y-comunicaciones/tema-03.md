@@ -88,9 +88,9 @@ MIME (Multipurpose Internet Mail Extensions, RFC 2045 y siguientes) permite repr
 
 ### 1.3. SMTP y ESMTP
 
-<mark>Exchange ActiveSync sincroniza correo, contactos y calendarios de Microsoft Exchange normalmente mediante HTTPS. QMTP (Quick Mail Transfer Protocol): puerto 209 registrado; protocolo alternativo minoritario.</mark>
+<mark>Exchange ActiveSync sincroniza correo, contactos y calendarios de Microsoft Exchange normalmente mediante HTTPS</mark>. QMTP (Quick Mail Transfer Protocol): puerto 209 registrado; protocolo alternativo minoritario.
 
-SMTP (Simple Mail Transfer Protocol, RFC 5321) transfiere mensajes. ODMR (On-Demand Mail Relay, RFC 2645) permite entrega a sistemas con conectividad intermitente. RFC 2142: buzones POSTMASTER (SMTP), HOSTMASTER (DNS), WEBMASTER o WWW (HTTP). ESMTP negocia extensiones mediante `EHLO` en lugar de `HELO`.
+SMTP (Simple Mail Transfer Protocol, RFC 5321) transfiere mensajes. ODMR (On-Demand Mail Relay, RFC 2645) permite entrega a sistemas con conectividad intermitente. RFC 2142: buzones POSTMASTER (SMTP), HOSTMASTER (DNS), WEBMASTER o WWW (HTTP). <mark>ESMTP negocia extensiones mediante `EHLO` en lugar de `HELO`</mark>.
 
 | Puerto TCP | Uso habitual |
 | --- | --- |
@@ -202,7 +202,7 @@ Para entregar un mensaje, el <mark>servidor emisor consulta los registros MX del
 | <mark>MTA-STS</mark> | <mark>Publica una política de transporte SMTP con TLS y validación de certificados.</mark> |
 | <mark>TLS-RPT</mark> | <mark>Informa de fallos de transporte TLS.</mark> |
 
-<mark>DMARC exige SPF o DKIM válido y alineado, no ambos. Políticas: none, quarantine, reject. SPF puede fallar en reenvíos; DKIM si se modifica contenido firmado. ARC no garantiza confianza por sí solo.</mark>
+<mark>DMARC exige SPF o DKIM válido y alineado, no ambos</mark>. <mark>Políticas: none, quarantine, reject</mark>. <mark>SPF puede fallar en reenvíos; DKIM si se modifica contenido firmado</mark>. <mark>ARC no garantiza confianza por sí solo</mark>.
 
 TLS protege saltos de transporte; S/MIME y OpenPGP permiten firma y cifrado extremo a extremo. Antispam, antivirus y MFA complementan la protección.
 
@@ -464,7 +464,7 @@ Istio y Linkerd: service mesh. Envoy: proxy. Netflix OSS histórico: Eureka (des
 | <mark>[Saga](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia)</mark> | <mark>Permite compensar efectos de operaciones locales que ya se confirmaron.</mark> |
 | <mark>Transactional outbox</mark> | <mark>Registra cambios y eventos pendientes en una transacción local.</mark> |
 
-<mark>CQRS puede utilizarse sin Event Sourcing. 2PC coordina la confirmación conjunta de una transacción distribuida. Al operar una saga conviene registrar los pasos confirmados y el resultado de cada compensación para poder investigar los fallos sin confundir los estados intermedios con el estado final.</mark>
+<mark>CQRS puede utilizarse sin Event Sourcing</mark>. <mark>2PC coordina la confirmación conjunta de una transacción distribuida</mark>. Al operar una <mark>saga conviene registrar los pasos confirmados y el resultado de cada compensación</mark> para poder investigar los fallos sin confundir los estados intermedios con el estado final.
 
 Orquestación: coordinador central; coreografía: coordinación por eventos.
 
@@ -501,7 +501,7 @@ Seguridad: identidad, mínimo privilegio, TLS mutuo y secretos. OAuth 2.0: autor
 
 ### 6.1. Características esenciales
 
-<mark>La <u>computación en la nube</u> permite acceso bajo demanda a recursos compartidos configurables. NIST SP 800-145 define cinco características esenciales: autoservicio bajo demanda, acceso amplio por red, agrupación de recursos, elasticidad rápida y servicio medido. Elasticidad adapta capacidad a demanda; escalabilidad permite aumentarla.</mark>
+La <mark><u>computación en la nube</u> permite acceso bajo demanda a recursos compartidos configurables</mark>. <mark>NIST SP 800-145 define cinco características esenciales: autoservicio bajo demanda, acceso amplio por red, agrupación de recursos, elasticidad rápida y servicio medido</mark>. <mark>Elasticidad adapta capacidad a demanda; escalabilidad permite aumentarla</mark>.
 
 ### 6.2. Modelos de servicio
 
@@ -519,7 +519,7 @@ Seguridad: identidad, mínimo privilegio, TLS mutuo y secretos. OAuth 2.0: autor
 
 ### 6.3. Nubes privadas, públicas e híbridas
 
-<mark>Según los modelos de despliegue definidos en NIST SP 800-145, la infraestructura en la nube se clasifica en cuatro tipos según quién accede a ella, dónde se aloja y cómo se gestiona.</mark>
+Según los modelos de despliegue definidos en <mark>NIST SP 800-145</mark>, la infraestructura en la nube se clasifica en <mark>cuatro tipos según quién accede a ella, dónde se aloja y cómo se gestiona</mark>.
 
 | Modelo de despliegue | Titularidad y acceso | Ubicación y gestión habitual |
 | --- | --- | --- |
@@ -590,7 +590,7 @@ OpenShift: plataforma basada en Kubernetes. Cloud Foundry y Heroku: plataformas 
 | <mark>Operación</mark> | <mark>Inventario, métricas, registros, alertas e infraestructura como código (IaC).</mark> |
 | <mark>Costes</mark> | <mark>Etiquetas, presupuestos, cuotas y dimensionamiento.</mark> |
 
-<mark>Región: ámbito geográfico; zona de disponibilidad: separación de fallos según proveedor. FinOps: gestión económica y técnica del consumo. Considerar dependencia de proveedor, portabilidad, residencia de datos y ENS. La redundancia no sustituye backup.</mark>
+<mark>Región: ámbito geográfico; zona de disponibilidad: separación de fallos según proveedor</mark>. <mark>FinOps: gestión económica y técnica del consumo</mark>. Considerar dependencia de proveedor, portabilidad, residencia de datos y ENS. <mark>La redundancia no sustituye backup</mark>.
 
 ## Fuentes normativas y oficiales
 

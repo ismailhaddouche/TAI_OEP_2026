@@ -368,7 +368,7 @@
 - c) Reglamento (UE) 2018/1724.
 - d) Reglamento (UE) 910/2014.
 
-**53.** ¿Qué solución permite generar, gestionar e intercambiar documentos y expedientes electrónicos conformes al ENI?
+**53.** Un organismo quiere formar expedientes electrónicos conformes al ENI y remitirlos a otro organismo. Seleccione la solución común que cubre esa gestión.
 
 - a) InSide.
 - b) SIR.
@@ -543,7 +543,7 @@
 - c) AutoFirma centraliza la validación multi-PKI y @firma genera la firma en el equipo del usuario.
 - d) El cliente AutoFirma puede utilizar certificados accesibles desde el equipo en el que trabaja el firmante.
 
-**78.** ¿Qué solución se utiliza para generar representaciones de documentos en PDF e informes de firma según la configuración aplicable?
+**78.** Un empleado público debe obtener una representación en PDF de un documento electrónico y su correspondiente informe de firma. La solución prevista para esta finalidad es:
 
 - a) NEDAES.
 - b) Apodera.

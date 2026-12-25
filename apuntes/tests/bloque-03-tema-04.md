@@ -25,7 +25,7 @@
 - c) Perfil UML.
 - d) Paquete Java.
 
-**4.** ¿Qué característica distingue una copia superficial de una copia profunda?
+**4.** Al copiar un objeto que contiene una referencia a una lista mutable se crea un nuevo objeto exterior, pero modificar la lista desde la copia también cambia la lista observada desde el original. Señale la característica que explica este comportamiento de la copia.
 
 - a) No crea ninguna estructura nueva.
 - b) Impide modificar el original mediante cualquier referencia.
@@ -172,7 +172,7 @@
 - c) Bridge.
 - d) Facade.
 
-**25.** ¿Qué patrón GRASP asigna las variantes de comportamiento a los tipos que las implementan?
+**25.** Un método tiene una variante distinta para cada subtipo. Para eliminar una cadena de condicionales que comprueban el tipo concreto, se asigna a cada subtipo su propia realización de la operación. Identifique el patrón GRASP aplicado.
 
 - a) Pure Fabrication.
 - b) Polymorphism.
@@ -207,7 +207,7 @@
 - c) «extend».
 - d) «include».
 
-**30.** ¿Qué patrón GRASP protege frente a puntos previsibles de cambio mediante interfaces estables?
+**30.** Un módulo necesita utilizar servicios cuyo proveedor concreto puede variar. Se define una interfaz estable que evita que sus clientes dependan de cambios de implementación. Identifique el patrón GRASP que se aplica.
 
 - a) High Cohesion.
 - b) Controller.
@@ -284,7 +284,7 @@
 - c) Memento.
 - d) State.
 
-**41.** ¿Qué patrón crea objetos nuevos a partir de un ejemplar que se copia?
+**41.** Una aplicación crea nuevos documentos tomando como punto de partida una instancia ya configurada y copiándola, en lugar de volver a inicializar todos sus datos. Es una aplicación del patrón:
 
 - a) Adapter.
 - b) Prototype.
@@ -319,7 +319,7 @@
 - c) OCP.
 - d) ISP.
 
-**46.** ¿Qué método de Java debe mantener un resultado coherente con el contrato de equals?
+**46.** Dos objetos Java distintos resultan iguales según `equals`. Para que puedan utilizarse coherentemente como claves de una colección basada en dispersión, indique el método cuyo resultado también debe respetar ese contrato de igualdad.
 
 - a) `compareTo`.
 - b) `toString`.
@@ -354,7 +354,7 @@
 - c) IDEF0, DFD y Chen.
 - d) Scrum, Kanban y XP.
 
-**51.** ¿Qué patrón comparte estado intrínseco entre numerosos objetos finos para reducir consumo de memoria?
+**51.** Una aplicación dibuja miles de símbolos. Conserva una única representación compartida de los atributos comunes de cada símbolo y mantiene las coordenadas particulares fuera de ella. Seleccione el patrón de diseño aplicado.
 
 - a) Flyweight.
 - b) Singleton.
@@ -417,7 +417,7 @@
 - c) Flyweight.
 - d) Iterator.
 
-**60.** ¿Qué patrón GRASP busca minimizar las dependencias innecesarias entre elementos?
+**60.** Al reorganizar las responsabilidades de varios módulos se reduce el número de colaboradores que cada objeto necesita conocer, de modo que un cambio en uno de ellos afecta a menos objetos. Identifique el criterio GRASP que se busca principalmente.
 
 - a) Creator.
 - b) Information Expert.
@@ -473,7 +473,7 @@
 - c) OCL.
 - d) XMI.
 
-**68.** ¿Qué patrón de persistencia transfiere información entre objetos y almacenamiento sin exigir que el objeto conozca el mapeo?
+**68.** Se quiere persistir objetos de dominio ordinarios sin añadirles conocimiento del esquema de base de datos. Un componente separado traduce sus atributos a las estructuras de almacenamiento. Identifique el patrón de persistencia.
 
 - a) Front Controller.
 - b) Active Record.

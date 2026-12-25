@@ -116,7 +116,7 @@
 - c) 214.
 - d) 206.
 
-**17.** ¿Qué conjunto de señales permite seleccionar una posición de memoria en el modelo clásico de buses?
+**17.** Para efectuar una lectura de memoria, la CPU coloca en las líneas correspondientes la posición que desea consultar. Identifique el conjunto de líneas que transporta esa información, antes de recibir los datos.
 
 - a) Bus de direcciones.
 - b) Bus de control.
@@ -389,7 +389,7 @@
 - c) 0,1.
 - d) 0,375.
 
-**56.** ¿Qué finalidad tiene la coherencia de caché en un sistema multinúcleo?
+**56.** Dos núcleos almacenan en sus cachés privadas una copia de un dato compartido y uno de ellos lo modifica. Indique la finalidad de la coherencia de caché en este escenario.
 
 - a) Aumentar la capacidad de RAM instalada.
 - b) Eliminar todas las interrupciones de E/S.
@@ -487,7 +487,7 @@
 - c) −10.
 - d) 10.
 
-**70.** ¿Qué técnica de E/S consiste en consultar repetidamente el estado de un dispositivo?
+**70.** Una rutina de E/S recorre un bucle y comprueba el registro de estado del dispositivo hasta que queda listo, sin esperar una interrupción. Se está utilizando:
 
 - a) Interrupción por evento.
 - b) SMT.
@@ -669,7 +669,7 @@
 - c) 3.
 - d) 9.
 
-**96.** ¿Qué implica necesariamente un fallo de TLB?
+**96.** Al traducir una dirección virtual, el procesador no encuentra una entrada coincidente en la TLB. De esa ausencia, ¿cuál de las siguientes conclusiones se deduce necesariamente?
 
 - a) La traducción apunta a una página que reside en el almacenamiento secundario.
 - b) La traducción apunta a un marco físico que está reservado al núcleo.

@@ -6,7 +6,7 @@
 
 ### 1.1. Funciones de administración
 
-<mark>Una <u>red de área local (LAN, Local Area Network)</u> interconecta dispositivos en un ámbito limitado. Su administración abarca configuración, inventario, disponibilidad, rendimiento y seguridad.</mark>
+Una <mark><u>red de área local (LAN, Local Area Network)</u> interconecta dispositivos en un ámbito limitado</mark>. Su administración abarca configuración, inventario, disponibilidad, rendimiento y seguridad.
 
 El modelo FCAPS, procedente de la gestión de redes OSI, distingue cinco áreas:
 
@@ -22,7 +22,7 @@ La gestión en banda (in-band) utiliza la red de producción. La gestión fuera 
 
 ### 1.2. Organización de la red
 
-<mark>Una VLAN delimita un dominio de difusión de capa 2. En la gestión de un switch se asignan las VLAN a los puertos de acceso y se comprueba cuáles admite cada enlace troncal.</mark> El [etiquetado IEEE 802.1Q y la VLAN nativa](tema-10.md#71-vlan-ieee-8021q) explican cómo se identifican las tramas en el troncal.
+Una <mark>VLAN delimita un dominio de difusión de capa 2</mark>. En la gestión de un switch se <mark>asignan las VLAN a los puertos de acceso y se comprueba cuáles admite cada enlace troncal</mark>. El [etiquetado IEEE 802.1Q y la VLAN nativa](tema-10.md#71-vlan-ieee-8021q) explican cómo se identifican las tramas en el troncal.
 
 IPAM (IP Address Management): gestión centralizada de direcciones.
 
@@ -89,7 +89,7 @@ flowchart TD
 | <mark>Concesión</mark> | <mark>Asignación válida durante un tiempo determinado.</mark> |
 | <mark>Relay</mark> | <mark>Reenvío de mensajes entre subredes y servidor. En Cisco IOS, `ip helper-address` reenvía determinadas difusiones UDP, incluido DHCP, a un servidor.</mark> |
 
-<mark>El intercambio DORA de DHCPv4 comienza cuando el cliente busca servidores (DISCOVER), recibe una oferta (OFFER), solicita la configuración elegida (REQUEST) y recibe su confirmación (ACK).</mark> T1 marca el inicio de la renovación con el servidor original, normalmente al 50 % de la concesión. T2 marca el inicio de la revinculación con cualquier servidor disponible, normalmente al 87,5 %. DHCPNAK rechaza una solicitud; DHCPDECLINE informa de que la dirección ofrecida parece estar ocupada.
+El intercambio <mark>DORA de DHCPv4</mark> comienza cuando el cliente <mark>busca servidores (DISCOVER), recibe una oferta (OFFER), solicita la configuración elegida (REQUEST) y recibe su confirmación (ACK)</mark>. T1 marca el inicio de la renovación con el servidor original, normalmente al 50 % de la concesión. T2 marca el inicio de la revinculación con cualquier servidor disponible, normalmente al 87,5 %. DHCPNAK rechaza una solicitud; DHCPDECLINE informa de que la dirección ofrecida parece estar ocupada.
 
 | Opción DHCPv4 | Información |
 | --- | --- |
@@ -342,7 +342,7 @@ OpenLDAP, Apache Directory Server y Red Hat Directory Server: servidores LDAP. J
 
 ### 3.5. Control de acceso a la red
 
-<mark>IEEE 802.1X: control de acceso basado en puerto; suplicante, autenticador y servidor de autenticación. EAP (Extensible Authentication Protocol) transporta métodos; RADIUS comunica autenticador y servidor.</mark>
+<mark>IEEE 802.1X: control de acceso basado en puerto; suplicante, autenticador y servidor de autenticación</mark>. <mark>EAP (Extensible Authentication Protocol) transporta métodos; RADIUS comunica autenticador y servidor</mark>.
 
 RADIUS: UDP 1812 autenticación, 1813 contabilización. TACACS+: TCP 49, administración de equipos. NAC (Network Access Control) combina identidad, estado y política. EAP-TLS utiliza certificados.
 
@@ -655,7 +655,7 @@ Control de tormentas, limitación de tasa y segmentación estabilizan la red.
 | Prueba TCP | `Test-NetConnection` | `nc -vz HOST PUERTO` |
 | Rendimiento | Contadores de rendimiento | `iperf3`, `ethtool` |
 
-<mark>iproute2 sustituye a utilidades históricas `ifconfig` y `route`. Ausencia de ICMP no prueba caída de equipo. Netcat: `-v` información detallada, `-z` prueba de conexión sin datos de aplicación.</mark>
+<mark>iproute2 sustituye a utilidades históricas `ifconfig` y `route`</mark>. <mark>Ausencia de ICMP no prueba caída de equipo</mark>. <mark>Netcat: `-v` información detallada, `-z` prueba de conexión sin datos de aplicación</mark>.
 
 ### 7.2. Procedimiento de diagnóstico
 

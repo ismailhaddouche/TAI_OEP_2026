@@ -14,7 +14,7 @@ La <mark>Ley 40/2015 (LRJSP) regula sede y portal</mark> en los <mark>arts. 38�
 
 ### 1.3. Portales de internet (art. 39 LRJSP y arts. 5–6 RD 203/2021)
 
-<mark>Un <u>portal de internet</u> es un punto de acceso electrónico de titularidad pública que permite consultar información y, cuando exista, acceder a la sede electrónica correspondiente.</mark>
+Un <mark><u>portal de internet</u> es un punto de acceso electrónico de titularidad pública</mark> que permite <mark>consultar información y, cuando exista, acceder a la sede electrónica correspondiente</mark>.
 
 En la AGE, el portal se crea o suprime por orden de la persona titular del ministerio o por resolución de la persona titular del órgano superior. En los organismos y entidades de derecho público estatales corresponde a su Presidencia o Dirección. El acto de creación identifica la dirección con dominio `.gob.es`, el ámbito y la finalidad. El portal debe estar referenciado en el PAGe de la AGE (art. 6 RD 203/2021).
 
@@ -104,13 +104,13 @@ El <u>sistema técnico de solo una vez</u> (STSUV u OOTS, <i>Once-Only Technical
 | <mark>Posesión: algo que se tiene</mark> | <mark>Tarjeta criptográfica, dispositivo móvil o token.</mark> |
 | <mark>Inherencia: algo que se es</mark> | <mark>Huella dactilar u otro rasgo biométrico.</mark> |
 
-<mark>La <u>autenticación multifactor</u> combina factores de naturaleza distinta. Una contraseña y una tarjeta criptográfica cuya posesión se acredita combinan conocimiento y posesión. Una contraseña y un PIN memorizado son dos credenciales del mismo tipo.</mark>
+La <mark><u>autenticación multifactor</u> combina factores de naturaleza distinta</mark>. Una <mark>contraseña y una tarjeta criptográfica cuya posesión se acredita combinan conocimiento y posesión</mark>. Una <mark>contraseña y un PIN memorizado son dos credenciales del mismo tipo</mark>.
 
 En Cl@ve, el nivel de registro depende de cómo se acreditó inicialmente la identidad y condiciona el acceso a determinados servicios. Los [niveles de garantía eIDAS](tema-06.md#32-reglamento-eidas) expresan la confianza que ofrece un medio de identificación notificado.
 
 ### 3.3. Plataforma Cl@ve
 
-<mark><u>Cl@ve</u> ofrece una pasarela común de identificación y autenticación para servicios de las Administraciones Públicas. Devuelve al servicio el resultado de la autenticación. La aplicación que gestiona el trámite comprueba si el usuario está autorizado a realizarlo.</mark>
+<mark><u>Cl@ve</u> ofrece una pasarela común de identificación y autenticación para servicios de las Administraciones Públicas</mark>. <mark>Devuelve al servicio el resultado de la autenticación</mark>. La <mark>aplicación que gestiona el trámite comprueba si el usuario está autorizado a realizarlo</mark>.
 
 | Modalidad | Funcionamiento |
 | --- | --- |
@@ -222,7 +222,7 @@ Sobre SARA operan, entre otros, el Sistema de Interconexión de Registros (SIR) 
 
 ### 5.4. Representación y servicios de acreditación
 
-<mark>El Registro Electrónico de Apoderamientos de la AGE (REA-AGE), regulado por la Orden PCM/1384/2021, registra la identidad del poderdante y apoderado, el alcance, la vigencia y el estado del poder. Este puede otorgarse apud acta en sede electrónica o mediante comparecencia presencial en una OAMR.</mark>
+El <mark>Registro Electrónico de Apoderamientos de la AGE (REA-AGE)</mark>, regulado por la Orden PCM/1384/2021, registra la <mark>identidad del poderdante y apoderado, el alcance, la vigencia y el estado del poder</mark>. Este puede otorgarse <mark>apud acta en sede electrónica o mediante comparecencia presencial en una OAMR</mark>.
 
 | Servicio | Función |
 | --- | --- |
@@ -246,7 +246,7 @@ La Dirección General de la Policía proporciona datos de identidad asociados al
 
 ### 6.2. SCSP y servicios de verificación y consulta
 
-<mark><u>SCSP</u> (Sustitución de Certificados en Soporte Papel) normaliza el intercambio de datos entre aplicaciones administrativas. Sus mensajes XML incluyen datos comunes de la transmisión y datos específicos del servicio. Los componentes SCSPv3 permiten integrar consultas por servicios web. También hay herramientas de consulta para empleados autorizados.</mark>
+<mark><u>SCSP</u> (Sustitución de Certificados en Soporte Papel) normaliza el intercambio de datos entre aplicaciones administrativas</mark>. Sus <mark>mensajes XML incluyen datos comunes de la transmisión y datos específicos del servicio</mark>. Los componentes <mark>SCSPv3 permiten integrar consultas por servicios web</mark>. También hay herramientas de consulta para empleados autorizados.
 
 | Modalidad | Función |
 | --- | --- |
@@ -288,13 +288,13 @@ La Dirección General de la Policía proporciona datos de identidad asociados al
 | SCCD (Servicio de Comunicación de Cambio de Domicilio) | Comunicación de cambios de domicilio a los organismos participantes. |
 | <mark>PLACSP (Plataforma de Contratación del Sector Público)</mark> | <mark>Publicidad y gestión de información y trámites de contratación pública, según las funcionalidades disponibles.</mark> |
 
-<mark>FACe utiliza, entre otros datos, los códigos DIR3 de oficina contable, órgano gestor y unidad tramitadora para el encaminamiento de facturas. Se distingue del registro electrónico general, que recibe escritos y solicitudes administrativas.</mark>
+<mark>FACe</mark> utiliza, entre otros datos, los <mark>códigos DIR3 de oficina contable, órgano gestor y unidad tramitadora</mark> para el encaminamiento de facturas. <mark>Se distingue del registro electrónico general</mark>, que recibe escritos y solicitudes administrativas.
 
 ## 9. Servicios de reutilización, difusión y gestión interna
 
 ### 9.1. Reutilización y transferencia tecnológica
 
-<mark>El Centro de Transferencia de Tecnología (CTT) facilita la localización y reutilización de aplicaciones, componentes, documentación y proyectos tecnológicos de las Administraciones Públicas. Se relaciona con el directorio general de aplicaciones reutilizables regulado por el art. 158 LRJSP.</mark>
+El <mark>Centro de Transferencia de Tecnología (CTT) facilita la localización y reutilización de aplicaciones, componentes, documentación y proyectos tecnológicos de las Administraciones Públicas</mark>. Se relaciona con el <mark>directorio general de aplicaciones reutilizables regulado por el art. 158 LRJSP</mark>.
 
 El portal [datos.gob.es](https://datos.gob.es/) facilita localizar datos abiertos y consultar sus condiciones de reutilización conforme a la Ley 37/2007.
 

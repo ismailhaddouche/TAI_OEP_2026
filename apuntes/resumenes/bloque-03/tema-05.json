@@ -86,8 +86,8 @@
           "title": "Acceso a datos",
           "lines": [
             "**ADO.NET** permite acceso directo con conexión, comando, lector o adaptador.",
-            "**EF** Core añade ORM, mapeo, seguimiento y migraciones; LINQ se traduce cuando lo admite el proveedor.",
-            "**Dapper**: micro-ORM; **ADO.NET**: ExecuteReader, ExecuteScalar, ExecuteNonQuery. C# LINQ: Where filtra, Select proyecta, OrderBy ordena."
+            "**EF Core**: ORM, mapeo, seguimiento y migraciones. **POCO puro**: campos/propiedades públicos, sin métodos/eventos/delegados propios.",
+            "**Dapper**: micro-ORM; **ADO.NET**: ExecuteReader, ExecuteScalar, ExecuteNonQuery. LINQ: Where filtra, Select proyecta, OrderBy ordena; traducción según proveedor."
           ]
         },
         {

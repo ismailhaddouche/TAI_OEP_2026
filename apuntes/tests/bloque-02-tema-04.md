@@ -130,7 +130,7 @@
 - c) `adb install`.
 - d) `adb push`.
 
-**19.** ¿Qué comando añade al usuario ana al grupo suplementario soporte sin eliminar las pertenencias suplementarias existentes, si ambos existen?
+**19.** En Linux la cuenta `ana` ya pertenece a otros grupos suplementarios; se desea añadirla al grupo existente `soporte` conservando esas pertenencias. Seleccione la orden adecuada.
 
 - a) `usermod -G soporte ana`.
 - b) `usermod -aG soporte ana`.
@@ -410,7 +410,7 @@
 - c) La llamada elimina el contenido y ambos nombres.
 - d) El otro enlace pasa a ser simbólico.
 
-**59.** ¿Qué caracteriza la multitarea preventiva?
+**59.** Una tarea de baja prioridad está ejecutándose cuando otra de mayor prioridad pasa al estado listo. Señale la característica de una política de multitarea preventiva que permite atender a esta última sin esperar a una cesión voluntaria.
 
 - a) Cada tarea debe ceder voluntariamente la CPU.
 - b) Cada proceso requiere un procesador físico exclusivo.
@@ -452,7 +452,7 @@
 - c) Acceso directo a cualquier registro privilegiado.
 - d) Llamada al sistema.
 
-**65.** ¿Qué orden systemd configura el inicio automático de una unidad con las dependencias de instalación pertinentes, sin iniciarla por sí sola?
+**65.** La unidad ejemplo.service no debe arrancarse ahora, pero sí quedar habilitada para futuros arranques conforme a sus dependencias de instalación de systemd. Seleccione la orden apropiada.
 
 - a) `systemctl status ejemplo.service`.
 - b) `systemctl start ejemplo.service`.

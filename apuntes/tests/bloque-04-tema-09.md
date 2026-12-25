@@ -11,7 +11,7 @@
 - c) CSP.
 - d) CASB.
 
-**2.** ¿Qué opción de firewall-cmd selecciona la configuración persistente en lugar de la configuración de ejecución?
+**2.** El administrador usa firewall-cmd para registrar una configuración que debe mantenerse después de que se recargue el cortafuegos. Seleccione la opción que opera sobre la configuración persistente.
 
 - a) `--runtime-to-permanent`
 - b) `--permanent`
@@ -67,7 +67,7 @@
 - c) Integridad sin conexión.
 - d) Protección antirrepetición cuando se habilita.
 
-**10.** ¿Qué amenaza pretende agotar recursos de un servicio mediante tráfico procedente de numerosos orígenes?
+**10.** Un servicio se queda sin recursos frente a peticiones simultáneas anómalas que provienen de numerosos orígenes distintos. Identifique la clase de amenaza que describe el incidente.
 
 - a) Replay.
 - b) DNSSEC.
@@ -249,7 +249,7 @@
 - c) 4500.
 - d) 88.
 
-**36.** ¿Qué componente Zero Trust aplica las decisiones de acceso controlando las conexiones al recurso?
+**36.** En una arquitectura Zero Trust un componente decide el acceso conforme a las políticas y otro controla la conexión para hacer cumplir esa decisión. Seleccione el componente lógico encargado de aplicar la decisión.
 
 - a) RIR.
 - b) Policy Enforcement Point.
@@ -284,7 +284,7 @@
 - c) ip_forward.
 - d) TCP keepalive.
 
-**41.** ¿Qué término describe la propagación de un compromiso desde un sistema inicial hacia otros recursos internos?
+**41.** Un equipo de respuesta investiga un incidente que comenzó en una estación de trabajo y se extendió desde ella a otros sistemas internos. Seleccione el término que designa esa propagación.
 
 - a) Reconocimiento pasivo.
 - b) Failover.
@@ -487,7 +487,7 @@
 - c) L2TP.
 - d) SSTP.
 
-**70.** ¿Qué componente lógico de Zero Trust decide si se concede acceso a un recurso según las políticas aplicables?
+**70.** En Zero Trust, un componente evalúa la identidad, el estado del dispositivo y las políticas antes de permitir o denegar el acceso solicitado a un recurso. Seleccione el componente lógico que toma esa decisión, en lugar de limitarse a hacerla cumplir.
 
 - a) Policy Administrator.
 - b) Servidor de nombres.
@@ -515,7 +515,7 @@
 - c) EAP-TLS.
 - d) EAP-MD5.
 
-**74.** ¿Qué característica tienen las asociaciones de seguridad AH y ESP?
+**74.** Se requiere tráfico protegido mediante ESP en sentido A→B y también B→A. La propiedad de las asociaciones de seguridad AH y ESP que obliga a tratarlas por separado en ambos sentidos es:
 
 - a) Son unidireccionales.
 - b) No requieren parámetros criptográficos.
@@ -585,7 +585,7 @@
 - c) SoftEther VPN.
 - d) strongSwan.
 
-**84.** ¿Qué arquitectura clásica utiliza una subred perimetral entre redes de distinta confianza?
+**84.** Una organización quiere publicar servidores en una red distinta de la red interna, con políticas de filtrado diferenciadas entre la red externa, esa red de servidores y la red interna. Seleccione la arquitectura clásica correspondiente.
 
 - a) Screened subnet.
 - b) Host-only.

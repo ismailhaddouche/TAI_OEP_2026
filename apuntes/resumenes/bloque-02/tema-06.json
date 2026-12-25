@@ -73,7 +73,7 @@
           "lines": [
             "**TPS** (operativo) → ETL/ELT → DWH → **MIS, DSS, EIS** (gestión, táctico, estratégico).",
             "**ETL** transforma antes de cargar; ELT, después. PDI (Kettle) y SSIS: integración.",
-            "Data warehouse integra históricos; data mart focaliza un área.",
+            "DWH integra históricos; data mart: área. **SQL Server Machine Learning Services**: Python/R; **RevoScaleR**: análisis R.",
             "**Data lake**: formatos diversos; **lakehouse**: lago y gestión analítica. Power BI, Tableau y Qlik: BI."
           ]
         },

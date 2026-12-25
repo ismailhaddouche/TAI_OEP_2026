@@ -47,7 +47,7 @@ Un <mark><u>sistema experto</u></mark> clásico comprende <mark>base de conocimi
 | <mark>Autosupervisado</mark> | <mark>Objetivos derivados de los propios datos.</mark> | <mark>Preentrenamiento de modelos de lenguaje.</mark> |
 | <mark>Por refuerzo (RL, Reinforcement Learning)</mark> | <mark>Recompensas por acciones en un entorno.</mark> | <mark>Aprendizaje de políticas de decisión.</mark> |
 
-<mark>La clasificación predice una categoría (por ejemplo, correo deseado o no deseado); la regresión estima un valor numérico (por ejemplo, el tiempo de tramitación de una solicitud).</mark> El agrupamiento (clustering) reúne datos semejantes sin categorías predefinidas, mientras que la detección de anomalías identifica observaciones que se apartan del comportamiento habitual. En el aprendizaje por refuerzo, un agente observa el estado del entorno, elige una acción y recibe una recompensa. La política determina cómo selecciona las acciones.
+<mark>La clasificación predice una categoría</mark> (por ejemplo, correo deseado o no deseado); <mark>la regresión estima un valor numérico</mark> (por ejemplo, el tiempo de tramitación de una solicitud). El agrupamiento (clustering) reúne datos semejantes sin categorías predefinidas, mientras que la detección de anomalías identifica observaciones que se apartan del comportamiento habitual. En el aprendizaje por refuerzo, un agente observa el estado del entorno, elige una acción y recibe una recompensa. La política determina cómo selecciona las acciones.
 
 ![Nube de puntos: aprendizaje supervisado con clases conocidas representadas por círculos y cuadrados; clustering no supervisado con grupos inferidos.](../../recursos/imagenes/aprendizaje-clasificacion-clustering.svg)
 
@@ -172,7 +172,7 @@ La atención calcula tres representaciones: <mark>consulta (Q, query), clave (K,
 
 En una mezcla dispersa de expertos (MoE), un enrutador aprendido selecciona uno o varios expertos para cada token. <mark>Los parámetros activos por token son menos que los totales</mark>, lo que puede reducir el cómputo respecto a un modelo denso de tamaño similar. El ahorro de memoria no es equivalente: deben almacenarse o mantenerse accesibles también los expertos no seleccionados.
 
-<mark>En el <u>preentrenamiento autorregresivo</u>, el modelo ve un fragmento, predice el token que le sigue y compara la predicción con el token real. La diferencia orienta el ajuste de los parámetros. Es autosupervisado porque el objetivo sale del propio texto, sin etiquetarlo a mano.</mark>
+En el <mark><u>preentrenamiento autorregresivo</u></mark>, el modelo ve un fragmento, <mark>predice el token que le sigue y compara la predicción con el token real.</mark> La diferencia orienta el ajuste de los parámetros. <mark>Es autosupervisado porque el objetivo sale del propio texto</mark>, sin etiquetarlo a mano.
 
 En la generación, el modelo asigna puntuaciones (logits) al vocabulario; softmax las transforma en probabilidades. El método de decodificación elige un token, lo añade al contexto y repite el paso hasta que se alcanza el fin o un límite. Producir una continuación probable no equivale a comprobar los hechos que contiene.
 
@@ -200,7 +200,7 @@ En la destilación, el estudiante suele ser más ligero que el maestro. Puede ap
 
 ### 4.3. Contexto, memoria y generación
 
-<mark>Ventana de contexto: máximo de tokens procesables conjuntamente. Puede existir un presupuesto compartido de entrada y salida y un límite independiente de generación. Instrucciones, historial, documentos y resultados de herramientas consumen contexto. Un token no equivale a una cantidad fija de palabras.</mark>
+<mark>Ventana de contexto: máximo de tokens procesables conjuntamente.</mark> Puede existir un presupuesto compartido de entrada y salida y un límite independiente de generación. <mark>Instrucciones, historial, documentos y resultados de herramientas consumen contexto.</mark> Un token no equivale a una cantidad fija de palabras.
 
 ![En una ventana conjunta, los tokens de instrucciones, historial, datos recuperados y entrada actual ocupan parte del presupuesto. El resto queda disponible para la salida.](../../recursos/imagenes/ventana-contexto-tokens.svg)
 
@@ -278,7 +278,7 @@ Workflow: secuencia de etapas predeterminada. Agente: planificación parcialment
 
 ### 5.2. Herramientas, skills e instrucciones de proyecto
 
-<mark>Tool calling o function calling: la aplicación presenta herramientas y esquemas de argumentos; el modelo propone una llamada; la aplicación valida argumentos y permisos, ejecuta la operación y devuelve el resultado. Una llamada estructurada no constituye ejecución ni autorización.</mark>
+<mark>Tool calling o function calling:</mark> la aplicación presenta herramientas y esquemas de argumentos; <mark>el modelo propone una llamada; la aplicación valida argumentos y permisos, ejecuta la operación y devuelve el resultado.</mark> Una llamada estructurada no constituye ejecución ni autorización.
 
 | Tecnología | Función |
 | --- | --- |
@@ -293,7 +293,7 @@ Una skill puede incluir `references/`, `scripts/` y `assets/`. Carga progresiva:
 
 ### 5.3. Model Context Protocol (MCP)
 
-<mark>Protocolo abierto cliente-servidor. Host: aplicación que administra clientes y controla acceso; cliente: mantiene conexión con un servidor; servidor: ofrece capacidades locales o remotas. Un servidor puede encapsular API, archivos o bases de datos.</mark>
+<mark>Protocolo abierto cliente-servidor. Host: aplicación que administra clientes y controla acceso; cliente: mantiene conexión con un servidor; servidor: ofrece capacidades locales o remotas.</mark> Un servidor puede encapsular API, archivos o bases de datos.
 
 | Capacidad del servidor | Función | Ejemplo |
 | --- | --- | --- |
@@ -413,7 +413,7 @@ Las licencias dependen de la versión: gpt-oss y Salamandra tienen ejemplos Apac
 | Robótica | Percepción, planificación y control. |
 | RPA (Robotic Process Automation) | Automatiza operaciones predefinidas; no requiere ML. |
 
-<mark>En la Administración: clasificación de solicitudes, OCR de documentos, accesibilidad, búsqueda de información, apoyo al personal, análisis de servicios y detección de incidencias. Apoyo a decisiones no equivale a sustitución automática de la competencia administrativa.</mark>
+En la Administración: clasificación de solicitudes, OCR de documentos, accesibilidad, búsqueda de información, apoyo al personal, análisis de servicios y detección de incidencias. <mark>Apoyo a decisiones no equivale a sustitución automática de la competencia administrativa.</mark>
 
 ## 8. Uso responsable y riesgos
 
@@ -453,7 +453,7 @@ Las licencias dependen de la versión: gpt-oss y Salamandra tienen ejemplos Apac
 
 Las evaluaciones de IA generativa (evals) aplican casos de prueba representativos y criterios definidos de antemano. Se repiten tras cambios en instrucciones, modelos, herramientas o datos para detectar regresiones de calidad y seguridad.
 
-<mark>HITL (Human-in-the-loop): intervención humana en decisiones, autorización o revisión. Guardrails: controles de entradas, salidas y acciones; sandbox: aislamiento de ejecución. Evaluación: exactitud factual, fidelidad a fuentes, argumentos y herramientas correctos, cumplimiento de permisos, tasa de éxito de tareas, latencia y recursos.</mark>
+<mark>HITL (Human-in-the-loop): intervención humana</mark> en decisiones, autorización o revisión. <mark>Guardrails: controles de entradas, salidas y acciones; sandbox: aislamiento de ejecución.</mark> Evaluación: exactitud factual, fidelidad a fuentes, argumentos y herramientas correctos, cumplimiento de permisos, tasa de éxito de tareas, latencia y recursos.
 
 ### 8.3. Gestión organizativa
 
@@ -474,7 +474,7 @@ Uso responsable: seguridad, equidad, transparencia, responsabilidad, privacidad 
 | <mark>DSS (Decision Support System)</mark> | <mark>Nivel táctico (corto y medio plazo): apoyo a decisiones mediante modelos, análisis y OLAP.</mark> |
 | <mark>EIS (Executive Information System)</mark> | <mark>Nivel estratégico (medio y largo plazo): información agregada, cuadros de mando, estadística y ML.</mark> |
 
-<mark>TPS corresponde al plano transaccional, mientras que MIS, DSS y EIS conforman la vertiente analítica apoyada en el almacén de datos (data warehouse, DWH), el procesamiento OLAP, la minería de datos y las herramientas de informes y cuadros de mando.</mark>
+<mark>TPS corresponde al plano transaccional, mientras que MIS, DSS y EIS conforman la vertiente analítica</mark> apoyada en el almacén de datos (data warehouse, DWH), el procesamiento OLAP, la minería de datos y las herramientas de informes y cuadros de mando.
 
 **Flujo de información operativa y analítica**
 
@@ -529,7 +529,7 @@ Características clásicas del DWH según Bill Inmon: orientado a temas, integra
 
 ### 9.2. Integración y herramientas
 
-<mark>ETL (Extract, Transform and Load): extraer, transformar, cargar. ELT (Extract, Load and Transform): extraer, cargar, transformar. Transformación: limpieza, deduplicación, unificación y calidad. Staging area: almacenamiento intermedio para preparar datos. CDC (Change Data Capture): captura cambios para sincronización incremental.</mark>
+<mark>ETL (Extract, Transform and Load): extraer, transformar, cargar.</mark> <mark>ELT (Extract, Load and Transform): extraer, cargar, transformar.</mark> Transformación: limpieza, deduplicación, unificación y calidad. <mark>Staging area: almacenamiento intermedio</mark> para preparar datos. <mark>CDC (Change Data Capture): captura cambios</mark> para sincronización incremental.
 
 Minería de datos (data mining): descubre patrones mediante estadística y ML (árboles de decisión, redes neuronales, entre otras técnicas); OLAP explora y agrega datos por dimensiones. KDD (Knowledge Discovery in Databases): proceso de descubrimiento de conocimiento, incluida preparación, minería e interpretación.
 
@@ -539,10 +539,13 @@ Minería de datos (data mining): descubre patrones mediante estadística y ML (�
 | <mark>SSIS (SQL Server Integration Services)</mark> | <mark>Integración y transformación de datos.</mark> |
 | <mark>SSAS (SQL Server Analysis Services)</mark> | <mark>Modelos analíticos tabulares y multidimensionales.</mark> |
 | <mark>SSRS (SQL Server Reporting Services)</mark> | <mark>Informes.</mark> |
+| <mark>SQL Server Machine Learning Services</mark> | Ejecuta <mark>scripts de Python y R sobre datos relacionales</mark>, para preparar datos y entrenar o aplicar modelos. |
 | <mark>Power BI</mark> | <mark>Conexión a DWH y modelos dimensionales para crear modelos semánticos, informes y cuadros de mando.</mark> |
 | <mark>Power Query / lenguaje M</mark> | <mark>Conexión y transformación de datos.</mark> |
 | <mark>DAX (Data Analysis Expressions)</mark> | <mark>Expresiones para medidas y cálculos analíticos.</mark> |
 | <mark>Tableau / Qlik</mark> | <mark>Visualización y análisis de datos.</mark> |
+
+En Machine Learning Services, el paquete <mark>RevoScaleR</mark> de R aporta <mark>transformaciones, resúmenes estadísticos, visualización y modelado</mark> con procesamiento paralelo y por bloques de datos. El paquete revoscalepy es su equivalente para Python; MicrosoftML añade algoritmos de aprendizaje y sqlrutils permite usar scripts R en procedimientos SQL. Machine Learning Services cumple una función distinta de SSIS (integración), SSAS (análisis de modelos) y SSRS (informes).
 
 ### 9.3. Modelado dimensional
 
@@ -605,7 +608,7 @@ BSC (Balanced Scorecard), cuadro de mando integral de Kaplan y Norton: relaciona
 
 ### 10.1. Características y tecnologías
 
-<mark>Big Data: tratamiento de datos que requieren arquitecturas adecuadas por volumen, velocidad o diversidad. Cinco V: volumen (cantidad), velocidad (ritmo), variedad (formatos), veracidad (fiabilidad) y valor (utilidad). No exige IA ni un tamaño fijo.</mark>
+Big Data: tratamiento de datos que requieren arquitecturas adecuadas por volumen, velocidad o diversidad. <mark>Cinco V: volumen (cantidad), velocidad (ritmo), variedad (formatos), veracidad (fiabilidad) y valor (utilidad).</mark> No exige IA ni un tamaño fijo.
 
 | Tecnología | Función |
 | --- | --- |
@@ -629,7 +632,7 @@ HDFS: SecondaryNameNode realiza checkpoints de metadatos, no es sustituto autom�
 
 ### 10.2. MapReduce y tipos de procesamiento
 
-<mark>Map: genera pares clave-valor; Shuffle: distribuye y agrupa por clave; Reduce: agrega o transforma grupos. Ejemplo: Informática, Personal, Informática → (Informática, 1), (Personal, 1), (Informática, 1) → Informática = 2, Personal = 1.</mark>
+<mark>Map: genera pares clave-valor; Shuffle: distribuye y agrupa por clave; Reduce: agrega o transforma grupos.</mark> Ejemplo: Informática, Personal, Informática → (Informática, 1), (Personal, 1), (Informática, 1) → Informática = 2, Personal = 1.
 
 Batch: conjuntos delimitados (estadísticas diarias). Streaming: procesamiento de eventos conforme llegan. Kafka conecta productores y consumidores; Spark o Flink procesan datos. NoSQL, almacenamiento distribuido y motores de procesamiento cumplen funciones diferentes.
 
@@ -707,6 +710,8 @@ MDX (Multidimensional Expressions) es el lenguaje de consulta orientado a navega
 - [Reglamento (UE) 2024/1689, texto consolidado](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02024R1689-20260727).
 - [Reglamento (UE) 2026/1744, ómnibus digital sobre IA](https://boe.es/buscar/doc.php?id=DOUE-L-2026-81147).
 - [Microsoft Learn — Modelos multidimensionales y OLAP](https://learn.microsoft.com/es-es/analysis-services/multidimensional-models/multidimensional-models-ssas).
+- [Microsoft Learn — SQL Server Machine Learning Services](https://learn.microsoft.com/en-us/sql/machine-learning/sql-server-machine-learning-services).
+- [Microsoft Learn — Paquete RevoScaleR](https://learn.microsoft.com/en-us/sql/machine-learning/r/ref-r-revoscaler).
 - [Microsoft Learn — Modos de almacenamiento OLAP](https://learn.microsoft.com/es-es/analysis-services/multidimensional-models-olap-logical-cube-objects/partitions-partition-storage-modes-and-processing).
 - [Microsoft Learn — Esquema en estrella y Power BI](https://learn.microsoft.com/es-es/power-bi/guidance/star-schema).
 - [Agent Skills — Especificación del formato](https://agentskills.io/specification).

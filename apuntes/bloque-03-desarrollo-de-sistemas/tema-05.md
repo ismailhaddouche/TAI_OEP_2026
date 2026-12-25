@@ -80,7 +80,7 @@ La sentencia `try-with-resources` cierra recursos que implementan `AutoCloseable
 
 ### 1.4. Colecciones, genéricos y Stream
 
-<mark>Java Collections Framework define interfaces y clases para organizar objetos. Los genéricos permiten especificar el tipo de elemento y comprobarlo en compilación; los tipos primitivos se representan mediante sus envoltorios.</mark>
+<mark>Java Collections Framework define interfaces y clases para organizar objetos.</mark> Los genéricos permiten especificar el tipo de elemento y <mark>comprobarlo en compilación</mark>; los tipos primitivos se representan mediante sus envoltorios.
 
 | Contrato | Características |
 | --- | --- |
@@ -186,7 +186,7 @@ Los estados de `Thread.State` son `NEW`, `RUNNABLE`, `BLOCKED`, `WAITING`, `TIME
 
 ### 2.1. Evolución, perfiles e implementaciones
 
-<mark>Jakarta EE es un conjunto de especificaciones empresariales sobre Java SE. Eclipse Foundation mantiene la plataforma tras la transferencia de Java EE por Oracle. El código utiliza las API; los servidores y proveedores aportan su implementación.</mark>
+<mark>Jakarta EE es un conjunto de especificaciones empresariales sobre Java SE.</mark> <mark>Eclipse Foundation mantiene la plataforma</mark> tras la transferencia de Java EE por Oracle. El código utiliza las API; los servidores y proveedores aportan su implementación.
 
 | Edición | Característica |
 | --- | --- |
@@ -329,13 +329,13 @@ Los EJB de sesión pueden ofrecer vistas locales o remotas. Un MDB (Message-Driv
 | `META-INF/persistence.xml` | Unidades de persistencia JPA. |
 | `beans.xml` | Descriptor CDI, bajo META-INF o WEB-INF según empaquetado. |
 
-<mark>Las anotaciones permiten sustituir numerosas declaraciones XML. Los descriptores pueden complementar o modificar la configuración conforme a las reglas de cada especificación. Los recursos de `WEB-INF` no son accesibles directamente como archivos públicos del navegador.</mark>
+Las anotaciones permiten sustituir numerosas declaraciones XML. Los descriptores pueden complementar o modificar la configuración conforme a las reglas de cada especificación. <mark>Los recursos de `WEB-INF` no son accesibles directamente como archivos públicos del navegador.</mark>
 
 ## 3. Persistencia y transacciones en Java
 
 ### 3.1. JDBC: acceso directo a datos
 
-<mark>JDBC proporciona una API estándar para ejecutar SQL mediante controladores específicos del SGBD. Los controladores tipo 1 utilizan un puente; tipo 2, bibliotecas nativas; tipo 3, middleware; tipo 4, protocolo del SGBD mediante Java. Los controladores tipo 4 son habituales en aplicaciones modernas.</mark>
+<mark>JDBC proporciona una API estándar para ejecutar SQL</mark> mediante controladores específicos del SGBD. <mark>Los controladores tipo 1 utilizan un puente; tipo 2, bibliotecas nativas; tipo 3, middleware; tipo 4, protocolo del SGBD mediante Java.</mark> Los controladores tipo 4 son habituales en aplicaciones modernas.
 
 | Tipo | Función |
 | --- | --- |
@@ -482,7 +482,7 @@ flowchart TD
 
 <mark>Si `alumno` está separado, `em.merge(alumno)` copia su estado a la instancia gestionada que devuelve. Cualquier cambio posterior destinado a la base debe realizarse sobre esa instancia. `alumno` sigue separado.</mark>
 
-<mark>JPQL (Jakarta Persistence Query Language, históricamente Java Persistence Query Language) opera sobre entidades y atributos. SQL nativo opera sobre tablas y columnas. Criteria API construye consultas programáticamente. Ejemplo de consulta JPQL parametrizada, con `em` como `EntityManager`:</mark>
+<mark>JPQL</mark> (Jakarta Persistence Query Language, históricamente Java Persistence Query Language) <mark>opera sobre entidades y atributos. SQL nativo opera sobre tablas y columnas.</mark> <mark>Criteria API construye consultas programáticamente.</mark> Ejemplo de consulta JPQL parametrizada, con `em` como `EntityManager`:
 
 ```java
 em.createQuery(
@@ -844,7 +844,7 @@ Dentro de `Main`, `INotificador canal = new NotificadorConsola();` crea el objet
 | <mark>`IEnumerable<T>`</mark> | <mark>Contrato de enumeración.</mark> |
 | <mark>`IQueryable<T>`</mark> | <mark>Consulta representable mediante expresiones interpretadas por un proveedor.</mark> |
 
-<mark>LINQ (Language Integrated Query) permite expresar consultas sobre secuencias y fuentes de datos. En EF Core, el proveedor intenta traducir las expresiones compatibles a SQL. La ejecución suele diferirse hasta enumerar o materializar los resultados.</mark>
+<mark>LINQ (Language Integrated Query) permite expresar consultas sobre secuencias y fuentes de datos.</mark> En EF Core, el proveedor intenta traducir las expresiones compatibles a SQL. <mark>La ejecución suele diferirse hasta enumerar o materializar los resultados.</mark>
 
 | Método LINQ | Función |
 | --- | --- |
@@ -980,7 +980,7 @@ El contenedor DI (Dependency Injection) de .NET resuelve servicios a partir de s
 
 ### 7.3. Middleware, alojamiento y configuración
 
-<mark>Un middleware recibe `HttpContext`, que encapsula petición, respuesta y contexto asociado. Puede ejecutar acciones antes y después del componente siguiente o terminar el procesamiento. El orden de registro determina el comportamiento.</mark>
+Un middleware recibe <mark>`HttpContext`, que encapsula petición, respuesta y contexto asociado.</mark> Puede ejecutar acciones antes y después del componente siguiente o terminar el procesamiento. <mark>El orden de registro determina el comportamiento.</mark>
 
 **Pipeline HTTP simplificado**
 
@@ -1042,7 +1042,7 @@ La configuración puede combinar archivos JSON, variables de entorno y argumento
 
 ### 8.1. ADO.NET
 
-<mark>ADO.NET facilita el acceso a datos mediante proveedores específicos. Las clases de `System.Data.Common` definen contratos comunes; Microsoft.Data.SqlClient aporta el proveedor moderno para SQL Server, con clases `SqlConnection`, `SqlCommand`, `SqlParameter`, `SqlDataReader`, `SqlDataAdapter` y `SqlTransaction`. `SqlDataReader` permite recorrer las filas de un resultado hacia delante.</mark>
+<mark>ADO.NET facilita el acceso a datos mediante proveedores específicos.</mark> Las clases de `System.Data.Common` definen contratos comunes; <mark>Microsoft.Data.SqlClient aporta el proveedor moderno para SQL Server</mark>, con clases `SqlConnection`, `SqlCommand`, `SqlParameter`, `SqlDataReader`, `SqlDataAdapter` y `SqlTransaction`. <mark>`SqlDataReader` permite recorrer las filas de un resultado hacia delante.</mark>
 
 | Tipo | Función |
 | --- | --- |
@@ -1122,7 +1122,9 @@ Dapper añade métodos de extensión a la conexión de ADO.NET. `Query<T>()` eje
 
 ### 8.2. Entity Framework y EF Core
 
-<mark>Entity Framework (EF) y Entity Framework Core son ORM de .NET. EF 6 corresponde a la rama anterior; EF Core constituye la evolución moderna con arquitectura y APIs propias. El ORM no sustituye al motor de datos.</mark>
+<mark>Entity Framework (EF) y Entity Framework Core son ORM de .NET.</mark> EF 6 corresponde a la rama anterior; <mark>EF Core constituye la evolución moderna</mark> con arquitectura y APIs propias. El ORM no sustituye al motor de datos.
+
+Un <mark>POCO (Plain Old CLR Object)</mark> es una clase ordinaria de .NET; en persistencia, una entidad POCO no necesita heredar de clases de Entity Framework ni implementar sus interfaces. El glosario de .NET distingue el <mark>POCO puro</mark>, estructura con <mark>campos o propiedades públicos</mark>, sin métodos, eventos, delegados, clases base propias ni interfaces. Este concepto permite representar datos sin acoplar la clase al ORM.
 
 | Elemento | Función |
 | --- | --- |
@@ -1143,7 +1145,7 @@ Los estados de seguimiento son `Detached`, `Unchanged`, `Added`, `Modified` y `D
 | <mark>Database First</mark> | <mark>Base existente; scaffolding de clases y contexto.</mark> |
 | <mark>Model First</mark> | <mark>Modelo conceptual visual que genera esquema, propio de EF clásico.</mark> |
 
-<mark>En EF clásico, EDM (Entity Data Model) representa modelos conceptual, de almacenamiento y correspondencias; el diseñador puede utilizar archivos `.edmx`. EF Core no utiliza ese diseñador Model First como mecanismo ordinario.</mark>
+En EF clásico, <mark>EDM (Entity Data Model) representa modelos conceptual, de almacenamiento y correspondencias</mark>; el diseñador puede utilizar archivos <mark>`.edmx`</mark>. <mark>EF Core no utiliza ese diseñador Model First</mark> como mecanismo ordinario.
 
 ### 8.3. Entidades, configuración y relaciones
 
@@ -1333,7 +1335,7 @@ OAuth 2.0 es un marco de autorización delegada; OpenID Connect añade una capa 
 | Jakarta Security | Authentication, Authorization e Identity |
 | Swing, JavaFX | Windows Forms, WPF, .NET MAUI |
 
-<mark>Las tecnologías ORM correspondientes son Jakarta Persistence y Entity Framework Core. Las correspondencias son funcionales, no equivalencias exactas de API: JPA es una especificación con varias implementaciones, mientras que EF Core es un ORM concreto; Jakarta EE define una plataforma empresarial de especificaciones, mientras que .NET integra un runtime, bibliotecas y frameworks de aplicación.</mark>
+Las tecnologías ORM correspondientes son Jakarta Persistence y Entity Framework Core. Las correspondencias son funcionales, no equivalencias exactas de API: <mark>JPA es una especificación con varias implementaciones, mientras que EF Core es un ORM concreto;</mark> Jakarta EE define una plataforma empresarial de especificaciones, mientras que .NET integra un runtime, bibliotecas y frameworks de aplicación.
 
 ## Fuentes normativas y oficiales
 
@@ -1365,6 +1367,7 @@ OAuth 2.0 es un marco de autorización delegada; OpenID Connect añade una capa 
 - [ECMA-334: C#](https://ecma-international.org/publications-and-standards/standards/ecma-334/).
 - [ECMA-335: CLI](https://ecma-international.org/publications-and-standards/standards/ecma-335/).
 - [Microsoft Learn: introducción a .NET](https://learn.microsoft.com/en-us/dotnet/core/introduction).
+- [Microsoft Learn: glosario de .NET, POCO](https://learn.microsoft.com/en-us/dotnet/standard/glossary#poco).
 - [Microsoft Learn: implementaciones de .NET](https://learn.microsoft.com/en-us/dotnet/fundamentals/implementations).
 - [Microsoft Learn: .NET 10](https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-10/overview).
 - [Microsoft Learn: lenguaje C#](https://learn.microsoft.com/en-us/dotnet/csharp/).

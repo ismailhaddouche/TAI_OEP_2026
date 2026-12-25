@@ -485,7 +485,7 @@ La agregación EER permite tratar una asociación como un objeto de nivel superi
 
 ### 2.7. Notación de pata de gallo
 
-<mark>La notación Crow's Foot (pata de gallo) representa las multiplicidades de las asociaciones mediante símbolos en los extremos de las líneas. A diferencia de Chen, no utiliza rombos intermedios para las relaciones. Sus rectángulos pueden representar entidades conceptuales o tablas del esquema lógico; la inclusión de claves foráneas corresponde al nivel lógico o físico.</mark> Los símbolos de los extremos no son atributos: indican cantidades de ocurrencias relacionadas.
+La notación <mark>Crow's Foot (pata de gallo) representa las multiplicidades de las asociaciones mediante símbolos en los extremos de las líneas</mark>. <mark>A diferencia de Chen, no utiliza rombos intermedios para las relaciones</mark>. Sus rectángulos pueden representar entidades conceptuales o tablas del esquema lógico; la <mark>inclusión de claves foráneas corresponde al nivel lógico o físico</mark>. Los símbolos de los extremos no son atributos: indican cantidades de ocurrencias relacionadas.
 
 #### 2.7.1. Significado de los símbolos
 
@@ -567,7 +567,7 @@ Los símbolos junto a ORGANO indican cuántos órganos corresponden a cada exped
 
 ### 3.1. Relación, tupla, atributo, esquema e instancia
 
-<mark>El <u>modelo relacional</u> representa la información mediante relaciones matemáticas. Una relación es un conjunto de tuplas definidas sobre dominios. Una tabla SQL es su representación habitual, aunque SQL incorpora elementos que no coinciden exactamente con el modelo matemático, como duplicados en determinadas consultas y valores `NULL`.</mark>
+El <mark><u>modelo relacional</u> representa la información mediante relaciones matemáticas</mark>. <mark>Una relación es un conjunto de tuplas definidas sobre dominios</mark>. Una tabla SQL es su representación habitual, aunque <mark>SQL incorpora elementos que no coinciden exactamente con el modelo matemático, como duplicados en determinadas consultas y valores `NULL`</mark>.
 
 | Término formal | Representación habitual |
 | --- | --- |
@@ -822,13 +822,13 @@ En una entidad débil EJEMPLAR, el número de ejemplar solo es único dentro del
 
 La clave parcial num_ejemplar se repite en libros distintos. La PK de ejemplar es la pareja (id_libro, num_ejemplar); id_libro es simultáneamente FK y componente de la PK. <mark>En Chen, la entidad débil se dibuja con rectángulo doble, la relación identificadora con rombo doble y la clave parcial con subrayado discontinuo.</mark>
 
-<mark>Un identificador calculado debe garantizar unicidad y obligatoriedad para identificar una fila; una clave candidata, además, es mínima. La concatenación de códigos debe ser inequívoca: 1 + 23 y 12 + 3 pueden producir el mismo texto «123». Un atributo derivado, como edad, no es necesariamente una clave.</mark>
+Un <mark>identificador calculado debe garantizar unicidad y obligatoriedad</mark> para identificar una fila; una <mark>clave candidata, además, es mínima</mark>. La <mark>concatenación de códigos debe ser inequívoca</mark>: 1 + 23 y 12 + 3 pueden producir el mismo texto «123». Un <mark>atributo derivado, como edad, no es necesariamente una clave</mark>.
 
 #### 3.2.9. Clave secundaria y atributos primos
 
 La expresión clave secundaria puede referirse a un atributo o conjunto de atributos utilizado como criterio de búsqueda o acceso alternativo, sin garantizar necesariamente la identificación única. Por ejemplo, id_depto permite buscar todos los empleados de un departamento. En algunos textos se utiliza como sinónimo de clave alternativa; por ello, es importante atender al contexto. <mark>Una clave alternativa, en sentido relacional estricto, siempre es una clave candidata.</mark>
 
-<mark>Un atributo primo pertenece a al menos una clave candidata, sea o no la elegida como primaria. Un atributo no primo no pertenece a ninguna clave candidata. Esta distinción es necesaria para aplicar las definiciones formales de segunda y tercera forma normal. Si empleado tiene como candidatas id_empleado y codigo_funcionario, ambos atributos son primos; nombre e id_depto son no primos, bajo las reglas del ejemplo.</mark>
+Un <mark>atributo primo pertenece a al menos una clave candidata, sea o no la elegida como primaria</mark>. Un <mark>atributo no primo no pertenece a ninguna clave candidata</mark>. Esta distinción es necesaria para aplicar las definiciones formales de segunda y tercera forma normal. Si empleado tiene como candidatas id_empleado y codigo_funcionario, ambos atributos son primos; nombre e id_depto son no primos, bajo las reglas del ejemplo.
 
 #### 3.2.10. Procedimiento de identificación y clasificación de claves
 
@@ -2300,7 +2300,7 @@ Las cuatro descomposiciones permiten reconstruir los datos. Eso no garantiza que
 
 ### 7.11. Caso adicional con varias claves candidatas
 
-<mark>En R(A, B, C, D), las únicas dependencias de partida son A → B, B → A y C → D. Hace falta C y basta añadir A o B para obtener todos los atributos. Por eso AC y BC son claves candidatas: A, B y C son primos; D no lo es.</mark>
+<mark>En R(A, B, C, D), las únicas dependencias de partida son A → B, B → A y C → D</mark>. Hace falta C y basta añadir A o B para obtener todos los atributos. Por eso <mark>AC y BC son claves candidatas: A, B y C son primos; D no lo es</mark>.
 
 1. D depende solo de C, una parte de ambas claves. No hay 2FN, se escoja la clave que se escoja. Se separa (C, D).
 2. En (A, B, C), A y B son primos: se cumple 3FN, pero no FNBC, porque ni A ni B determinan C. Se separa en (A, B) y (A, C).

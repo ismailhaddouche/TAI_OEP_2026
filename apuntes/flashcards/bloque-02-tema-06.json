@@ -124,8 +124,8 @@
     },
     {
       "id": 25,
-      "front": "Variable de entrada que representa una propiedad de una observación utilizada por un modelo de aprendizaje automático.",
-      "back": "Feature"
+      "front": "Característica de SQL Server que ejecuta scripts de R y Python sobre datos relacionales para preparar datos, entrenar y aplicar modelos.",
+      "back": "SQL Server Machine Learning Services"
     },
     {
       "id": 26,
@@ -454,8 +454,8 @@
     },
     {
       "id": 91,
-      "front": "Representación visual de indicadores y métricas relevantes de una organización que permite supervisar resultados y apoyar la toma de decisiones.",
-      "back": "Cuadro de mando (dashboard)"
+      "front": "Paquete de R utilizado en SQL Server Machine Learning Services que aporta transformaciones, resúmenes, visualización y modelado con procesamiento paralelo y por bloques.",
+      "back": "RevoScaleR"
     },
     {
       "id": 92,

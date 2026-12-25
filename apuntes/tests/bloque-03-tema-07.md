@@ -95,7 +95,7 @@
 - c) `concat()`
 - d) `slice()`
 
-**14.** ¿Qué declaración DTD define los atributos de un tipo de elemento?
+**14.** En una DTD se ha declarado el elemento `expediente` y falta especificar que admite un atributo `id`. Para incorporar esa declaración de atributos se utiliza:
 
 - a) `ENTITY`
 - b) `ATTLIST`
@@ -186,7 +186,7 @@
 - c) `?.`
 - d) `===`
 
-**27.** ¿Qué faceta XSD fija un límite superior excluido?
+**27.** En un esquema XSD se permite que el atributo `porcentaje` tenga valores inferiores a 100, sin admitir el propio 100. Seleccione la faceta que fija el límite superior con exclusión del extremo.
 
 - a) `xs:maxLength`
 - b) `xs:maxInclusive`
@@ -284,7 +284,7 @@
 - c) `revert-layer`
 - d) `revert`
 
-**41.** ¿Qué atributo global permite almacenar datos personalizados accesibles mediante dataset en el DOM?
+**41.** Un botón HTML debe guardar el identificador de un expediente, accesible después mediante `elemento.dataset` desde JavaScript. Seleccione la familia de atributos globales adecuada para declarar ese dato personalizado.
 
 - a) `itemprop`
 - b) `data-*`
@@ -424,7 +424,7 @@
 - c) XSD.
 - d) XQuery.
 
-**61.** ¿Qué combinador CSS selecciona el hermano siguiente inmediato?
+**61.** Se desea aplicar CSS solo a los párrafos que aparecen como hermanos inmediatamente después de un encabezado `h2`, sin seleccionar los demás hermanos. Complete el selector `h2 ____ p` con el combinador apropiado.
 
 - a) `~`
 - b) Espacio en blanco
@@ -494,7 +494,7 @@
 - c) ECMAScript 2015 (ES6).
 - d) ECMAScript 2016.
 
-**71.** ¿Qué función PHP ordena un array por valores ascendentes conservando la asociación con sus claves?
+**71.** Un array asociativo de PHP contiene precios indexados por código de artículo. Se quiere ordenar por precio ascendente sin perder las claves originales. Seleccione la función adecuada.
 
 - a) `sort()`
 - b) `asort()`
@@ -550,7 +550,7 @@
 - c) `filter()`
 - d) `find()`
 
-**79.** ¿Qué atributo de img permite ofrecer candidatos de imagen con diferentes resoluciones o anchuras?
+**79.** Para ofrecer versiones de una misma imagen con varias anchuras o densidades, el navegador debe disponer de varios candidatos en el elemento `img`. Seleccione el atributo que permite declararlos.
 
 - a) `alt`
 - b) `decoding`
@@ -564,7 +564,7 @@
 - c) `minlength`
 - d) `pattern`
 
-**81.** ¿Qué almacenamiento del navegador conserva pares clave-valor separados por origen y contexto de navegación de nivel superior?
+**81.** Una aplicación quiere conservar un borrador como pares clave-valor mientras el usuario navega por la misma pestaña, con un espacio de almacenamiento propio de cada contexto de navegación de nivel superior, además de separado por origen. Seleccione la API correspondiente.
 
 - a) Cache API
 - b) `sessionStorage`
@@ -648,7 +648,7 @@
 - c) `xsl:copy-of`
 - d) `xsl:output`
 
-**93.** ¿Qué valor de rel impide que un nuevo contexto de navegación conserve acceso a la ventana de origen mediante window.opener?
+**93.** Un enlace abre una web externa en un contexto de navegación nuevo. Se quiere especificar expresamente que la nueva página no debe conservar acceso al contexto de origen mediante `window.opener`. Seleccione el valor de `rel` que lo indica.
 
 - a) `noopener`
 - b) `canonical`

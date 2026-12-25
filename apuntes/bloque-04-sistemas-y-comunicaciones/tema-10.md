@@ -114,7 +114,7 @@ Auto-MDI/MDIX: adapta cruce de pares. Autonegociación: acuerda velocidad y dúp
 
 ### 3.3. Alimentación por Ethernet
 
-<mark>PoE (Power over Ethernet): alimentación eléctrica por cable Ethernet. PSE (Power Sourcing Equipment): suministra; PD (Powered Device): recibe. PoE activo normalizado detecta y clasifica el PD; pasivo suministra tensión sin esa negociación.</mark>
+<mark>PoE (Power over Ethernet): alimentación eléctrica por cable Ethernet</mark>. <mark>PSE (Power Sourcing Equipment): suministra; PD (Powered Device): recibe</mark>. <mark>PoE activo normalizado detecta y clasifica el PD; pasivo suministra tensión sin esa negociación</mark>.
 
 | Norma de origen | Tipo | Potencia máxima PSE | Potencia disponible PD |
 | --- | --- | ---: | ---: |
@@ -204,13 +204,13 @@ Retroceso exponencial binario truncado tras colisión. Slot time a 10/100 Mbit/s
 
 <mark>CSMA/CA (Carrier Sense Multiple Access with Collision Avoidance): IEEE 802.11; escucha, intervalos entre tramas, espera aleatoria y ACK cuando procede.</mark>
 
-<mark>RTS/CTS (Request to Send/Clear to Send): reducen problema del terminal oculto (estaciones que no se oyen entre sí). NAV (Network Allocation Vector): reserva virtual del medio.</mark>
+<mark>RTS/CTS (Request to Send/Clear to Send): reducen problema del terminal oculto</mark> (estaciones que no se oyen entre sí). <mark>NAV (Network Allocation Vector): reserva virtual del medio</mark>.
 
 DCF (Distributed Coordination Function): acceso distribuido clásico mediante contienda. PCF (Point Coordination Function): mecanismo histórico opcional, con un coordinador en el punto de acceso que sondea a las estaciones durante un periodo sin contienda. EDCA diferencia categorías de tráfico. OFDMA asigna recursos a varias estaciones.
 
 ### 4.4. Paso de testigo y tecnologías históricas
 
-<mark>Token Ring (IEEE 802.5): testigo, anillo lógico, estrella física con MAU (Multistation Access Unit); 4/16 Mbit/s habituales. Token Bus (IEEE 802.4): anillo lógico sobre bus físico.</mark>
+<mark>Token Ring (IEEE 802.5): testigo, anillo lógico, estrella física con MAU (Multistation Access Unit)</mark>; 4/16 Mbit/s habituales. <mark>Token Bus (IEEE 802.4): anillo lógico sobre bus físico</mark>.
 
 FDDI (Fiber Distributed Data Interface): ANSI X3T9.5 e ISO 9314, doble anillo de fibra, Token Passing, 100 Mbit/s; recuperación ante fallos. Tecnologías históricas desplazadas por Ethernet.
 
@@ -334,7 +334,7 @@ La <mark>FDB (Filtering Database en IEEE 802.1Q, Forwarding Database en Linux)</
 
 La etiqueta IEEE 802.1Q ocupa 4 octetos. Con VID 0, la etiqueta indica la prioridad sin identificar una VLAN. El VID 4095 está reservado por IEEE. Algunos equipos Cisco reservan además los valores 1002 a 1005 para VLAN históricas de FDDI y Token Ring. QinQ apila etiquetas y emplea habitualmente 0x88A8 como TPID exterior.
 
-<mark>Una VLAN puede asignarse de forma estática o dinámica. Un terminal compatible puede etiquetar tramas. El PVID (Port VLAN Identifier) es la VLAN que el puerto asigna al admitir tramas sin etiqueta o con etiqueta de prioridad y VID 0.</mark>
+Una <mark>VLAN puede asignarse de forma estática o dinámica</mark>. Un terminal compatible puede etiquetar tramas. El <mark>PVID (Port VLAN Identifier) es la VLAN que el puerto asigna al admitir tramas sin etiqueta o con etiqueta de prioridad y VID 0</mark>.
 
 | Protocolo | Función |
 | --- | --- |
@@ -498,7 +498,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-<mark>Roaming: cambio de BSS. 802.11k: vecinos y mediciones; 802.11v: gestión de transición; 802.11r: Fast BSS Transition. eduroam: itinerancia académica federada con credenciales de origen (802.1X/EAP/RADIUS). 802.11p: comunicaciones vehiculares históricas.</mark>
+<mark>Roaming: cambio de BSS</mark>. <mark>802.11k: vecinos y mediciones; 802.11v: gestión de transición; 802.11r: Fast BSS Transition</mark>. <mark>eduroam: itinerancia académica federada con credenciales de origen (802.1X/EAP/RADIUS)</mark>. 802.11p: comunicaciones vehiculares históricas.
 
 ### 9.2. Planificación y administración
 

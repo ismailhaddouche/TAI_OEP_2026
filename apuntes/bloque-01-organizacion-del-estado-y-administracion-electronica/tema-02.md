@@ -4,7 +4,7 @@
 
 ## 1. Las Cortes Generales
 
-<mark>Las <u>Cortes Generales</u> representan al pueblo español y se componen del Congreso de los Diputados y del Senado. Las regula el **título III** de la Constitución Española (CE).</mark>
+Las <mark><u>Cortes Generales</u> representan al pueblo español y se componen del Congreso de los Diputados y del Senado</mark>. Las regula el <mark>**título III**</mark> de la Constitución Española (CE).
 
 ### 1.1. Funciones constitucionales (artículo 66 CE)
 
@@ -21,7 +21,7 @@ Las Cortes ejercen la <mark>potestad legislativa</mark> del Estado, <mark>aprueb
 | <mark>Sistema electoral</mark> | <mark>Proporcional: listas cerradas (se vota una candidatura) y bloqueadas (no se altera el orden de sus candidatos).</mark> | <mark>Mayoritario: se vota a candidatos individuales, con un número máximo de votos por elector.</mark> |
 | <mark>Mandato</mark> | <mark>4 años desde elección o hasta disolución.</mark> | <mark>4 años desde elección o hasta disolución; los designados se rigen además por su régimen específico.</mark> |
 
-<mark>El sufragio para la elección directa de ambas Cámaras es universal, libre, igual, directo y secreto. La Ley Orgánica 5/1985, del Régimen Electoral General (LOREG), desarrolla los requisitos electorales.</mark>
+El <mark>sufragio para la elección directa de ambas Cámaras es universal, libre, igual, directo y secreto</mark>. La Ley Orgánica 5/1985, del Régimen Electoral General (LOREG), desarrolla los requisitos electorales.
 
 ### 1.3. Estatuto de diputados y senadores (artículos 67, 70 y 71 CE)
 
@@ -57,7 +57,7 @@ Los <mark>**266 senadores**</mark> corresponden a la composición del Pleno <mar
 | Reglamentos (72.1) | Aprobación y reforma mediante votación final de totalidad por mayoría absoluta. |
 | <mark>Sesiones ordinarias (73.1)</mark> | <mark>Septiembre–diciembre y febrero–junio.</mark> |
 | <mark>Sesiones extraordinarias (73.2)</mark> | <mark>A petición del Gobierno, Diputación Permanente o mayoría absoluta de miembros de cualquiera de las Cámaras; orden del día determinado y cierre al agotarlo.</mark> |
-| <mark>Cuórum (79.1)</mark> | <mark>Para adoptar acuerdos, la Cámara debe estar reunida reglamentariamente y contar con más de la mitad de sus miembros presentes: **176 de 350** en el Congreso y **134 de 266** en el Senado (véase apartado 1.4).</mark> |
+| <mark>Cuórum (79.1)</mark> | Para adoptar acuerdos, la Cámara debe estar <mark>reunida reglamentariamente y contar con más de la mitad de sus miembros presentes</mark>: <mark>**176 de 350** en el Congreso y **134 de 266** en el Senado</mark> (véase apartado 1.4). |
 | <mark>Acuerdos (79.2)</mark> | <mark>Regla general: mayoría de los miembros presentes. Excepciones: mayorías especiales de la Constitución o de leyes orgánicas, y las previstas reglamentariamente para elegir personas.</mark> |
 | <mark>Voto (79.3)</mark> | <mark>Personal e indelegable; el voto telemático autorizado no supone delegación.</mark> |
 | Publicidad (80) | Plenos públicos salvo acuerdo contrario por mayoría absoluta o conforme al reglamento. |
@@ -82,7 +82,7 @@ Los <mark>**266 senadores**</mark> corresponden a la composición del Pleno <mar
 | Elemento | Congreso (arts. 23–27 RCD) | Senado (arts. 28–33 RS) |
 | --- | --- | --- |
 | <mark>Mínimo ordinario</mark> | <mark>**15 diputados**.</mark> | <mark>**10 senadores**.</mark> |
-| <mark>Vía alternativa</mark> | <mark>Desde la XVI legislatura: al menos 5 escaños y, además, una media del 10 % de votos válidos en las circunscripciones donde se obtuvo representación o un 3 % nacional.</mark> | <mark>No existe esa alternativa.</mark> |
+| <mark>Vía alternativa</mark> | Desde la XVI legislatura: <mark>al menos 5 escaños</mark> y, además, una media del <mark>10 % de votos válidos en las circunscripciones donde se obtuvo representación o un 3 % nacional</mark>. | <mark>No existe esa alternativa.</mark> |
 | <mark>Constitución</mark> | <mark>**5 días** tras sesión constitutiva; escrito a la Mesa.</mark> | <mark>**5 días hábiles** tras constitución.</mark> |
 | Disolución | Menos de la mitad del mínimo exigido. | Menos de 6 miembros, al finalizar el período de sesiones. |
 | Grupo Mixto | Diputados no incorporados a otro grupo conforme al RCD. | Senadores no incorporados a otro grupo conforme al RS. |
@@ -94,9 +94,9 @@ La reforma del art. 23 RCD de 23 de julio de 2026 (BOE de 28 de julio) entra en 
 
 | Aspecto | Congreso | Senado |
 | --- | --- | --- |
-| <mark>Comisiones</mark> | <mark>Permanentes legislativas y no legislativas; también no permanentes, como las de investigación (arts. 46 y 51–53 RCD).</mark> | <mark>Permanentes legislativas y no legislativas; también de investigación o especiales (arts. 49–50 RS). Entre las legislativas están las Comisiones Generales de Comunidades Autónomas y de Entidades Locales.</mark> |
+| <mark>Comisiones</mark> | <mark>Permanentes legislativas y no legislativas; también no permanentes, como las de investigación (arts. 46 y 51–53 RCD).</mark> | <mark>Permanentes legislativas y no legislativas; también de investigación o especiales</mark> (arts. 49–50 RS). Entre las legislativas están las <mark>Comisiones Generales de Comunidades Autónomas y de Entidades Locales</mark>. |
 | <mark>Composición</mark> | <mark>Miembros designados por los grupos en proporción a su peso en la Cámara (art. 40 RCD).</mark> | <mark>Miembros designados proporcionalmente por los grupos, con al menos un representante de cada grupo (art. 51 RS).</mark> |
-| <mark>Ponencia legislativa</mark> | <mark>En el trámite ordinario, la comisión la nombra entre sus miembros tras el plazo de enmiendas. La ponencia redacta un informe en **15 días**, prorrogables por la Mesa de la comisión si el asunto lo exige (art. 113 RCD).</mark> | <mark>Los grupos pueden designarla entre los miembros de la comisión en **5 días** desde que esta recibe el texto. La comisión la ratifica como primer punto de la sesión en que dictamina (arts. 110 y 113 RS). Si no hay ponencia, la comisión elabora directamente el dictamen.</mark> |
+| <mark>Ponencia legislativa</mark> | En el trámite ordinario, <mark>la comisión la nombra entre sus miembros tras el plazo de enmiendas</mark>. La ponencia redacta un informe en <mark>**15 días**, prorrogables por la Mesa de la comisión</mark> si el asunto lo exige (art. 113 RCD). | <mark>Los grupos pueden designarla entre los miembros de la comisión en **5 días**</mark> desde que esta recibe el texto. La <mark>comisión la ratifica como primer punto de la sesión en que dictamina</mark> (arts. 110 y 113 RS). <mark>Si no hay ponencia, la comisión elabora directamente el dictamen</mark>. |
 
 En ambas Cámaras, el <mark>Pleno puede delegar la aprobación de leyes en las comisiones legislativas permanentes</mark> y <mark>recuperar la competencia en cualquier momento</mark>. <mark>Quedan excluidas la reforma constitucional, las cuestiones internacionales, las leyes orgánicas y de bases y los PGE</mark> (art. 75 CE).
 
@@ -108,7 +108,7 @@ Cada Cámara tiene una <mark>**Diputación Permanente** de al menos **21 miembro
 
 | Aspecto | Congreso (arts. 56–59 RCD) | Senado (arts. 45–48 RS) |
 | --- | --- | --- |
-| <mark>Reunión de la Diputación Permanente</mark> | <mark>La Presidencia la convoca por iniciativa propia o a petición de **2 grupos parlamentarios** o **1/5 de sus miembros**.</mark> | <mark>Se reúne cuando lo decide la Presidencia. Es obligatorio reunirla la víspera de la Junta Preparatoria o si lo pide el Gobierno o al menos **1/4 de sus miembros**.</mark> |
+| <mark>Reunión de la Diputación Permanente</mark> | <mark>La Presidencia la convoca por iniciativa propia o a petición de **2 grupos parlamentarios** o **1/5 de sus miembros**.</mark> | <mark>Se reúne cuando lo decide la Presidencia</mark>. Es <mark>obligatorio reunirla la víspera de la Junta Preparatoria o si lo pide el Gobierno o al menos **1/4 de sus miembros**</mark>. |
 | <mark>Sesiones extraordinarias de la Cámara</mark> | <mark>Puede solicitar su celebración entre períodos de sesiones (art. 73.2 CE).</mark> | <mark>Puede acordar su celebración para el Pleno o las comisiones fuera del período ordinario.</mark> |
 | <mark>Tras la disolución o el fin del mandato</mark> | <mark>Asume las competencias del Congreso sobre decretos-leyes y estados de alarma, excepción y sitio (**arts. 86 y 116 CE**).</mark> | <mark>Tramita como proyectos de ley los decretos-leyes que el Congreso haya convalidado y acordado tramitar como proyectos (**art. 86.3 CE**). No los convalida.</mark> |
 
@@ -148,13 +148,13 @@ El art. 68.6 CE establece elecciones entre 30 y 60 días desde la terminación d
 
 ### 2.3. Confianza parlamentaria
 
-<mark>Solo el Congreso otorga o retira la confianza parlamentaria al Gobierno. La investidura elige al presidente; la cuestión de confianza la solicita el propio presidente; la moción de censura permite sustituirlo por otro candidato.</mark>
+<mark>Solo el Congreso otorga o retira la confianza parlamentaria al Gobierno</mark>. La investidura elige al presidente; <mark>la cuestión de confianza la solicita el propio presidente</mark>; <mark>la moción de censura permite sustituirlo por otro candidato</mark>.
 
 | Procedimiento | Iniciativa | Mayoría y efectos |
 | --- | --- | --- |
 | <mark>Investidura (99 CE)</mark> | <mark>Candidato propuesto por el Rey.</mark> | <mark>Absoluta en primera votación o simple 48 horas después. Si nadie obtiene confianza en 2 meses desde primera votación, disolución de ambas Cámaras y elecciones.</mark> |
 | <mark>Cuestión de confianza (112–114 CE)</mark> | <mark>Presidente del Gobierno, previa deliberación del Consejo de Ministros.</mark> | <mark>Mayoría simple; si se deniega, dimisión del Gobierno y nuevo procedimiento de investidura.</mark> |
-| <mark>Moción de censura (113–114 CE)</mark> | <mark>Al menos 1/10 de diputados (35); debe incluir candidato alternativo.</mark> | <mark>Mayoría absoluta; si prospera, dimisión del Gobierno y candidato considerado investido. No puede votarse hasta 5 días después de su presentación; durante los 2 primeros días pueden presentarse mociones alternativas.</mark> |
+| <mark>Moción de censura (113–114 CE)</mark> | <mark>Al menos 1/10 de diputados (35); debe incluir candidato alternativo.</mark> | <mark>Mayoría absoluta; si prospera, dimisión del Gobierno y candidato considerado investido</mark>. <mark>No puede votarse hasta 5 días después de su presentación; durante los 2 primeros días pueden presentarse mociones alternativas</mark>. |
 
 ## 3. El Senado
 
@@ -185,7 +185,7 @@ Resultan elegidos los candidatos más votados en cada circunscripción.
 | Atribución | Requisito | Artículo CE |
 | --- | --- | --- |
 | Revisión legislativa | Puede vetar o enmendar textos aprobados por el Congreso conforme al art. 90. | 90 |
-| <mark>Artículo 155: incumplimiento autonómico</mark> | <mark>Si una comunidad incumple sus obligaciones constitucionales o legales o atenta gravemente contra el interés general de España, el Gobierno requiere a su presidente. Si no atiende el requerimiento, el Senado puede autorizar las medidas necesarias por mayoría absoluta.</mark> | <mark>155.1</mark> |
+| <mark>Artículo 155: incumplimiento autonómico</mark> | Si una comunidad <mark>incumple sus obligaciones constitucionales o legales o atenta gravemente contra el interés general de España</mark>, <mark>el Gobierno requiere a su presidente</mark>. <mark>Si no atiende el requerimiento, el Senado puede autorizar las medidas necesarias por mayoría absoluta</mark>. | <mark>155.1</mark> |
 
 <mark>El Senado inicia, además, las decisiones sobre acuerdos de cooperación autonómica y distribución del Fondo de Compensación (art. 74.2 CE).</mark>
 
@@ -234,7 +234,7 @@ Resultan elegidos los candidatos más votados en cada circunscripción.
 
 Los tratados que <mark>atribuyen a una organización internacional el ejercicio de competencias constitucionales</mark> requieren <mark>autorización por **ley orgánica**</mark> (art. 93). Los supuestos del <mark>art. 94.1 requieren autorización previa de las Cortes</mark>. <mark>De los restantes se informa inmediatamente</mark>. Una <mark>estipulación contraria a la Constitución exige revisión previa</mark> (art. 95).
 
-<mark>En la reforma ordinaria, **1/10** de cualquier Cámara puede pedir referéndum en los **15 días** siguientes a la aprobación. La reforma agravada exige referéndum obligatorio. Las mayorías se recogen en el [tema 1](tema-01.md#14-reformas-constitucionales).</mark>
+En la <mark>reforma ordinaria, **1/10** de cualquier Cámara puede pedir referéndum en los **15 días** siguientes a la aprobación</mark>. La <mark>reforma agravada exige referéndum obligatorio</mark>. Las mayorías se recogen en el [tema 1](tema-01.md#14-reformas-constitucionales).
 
 ### 4.6. Fuentes del Derecho y eficacia de las normas
 
@@ -244,8 +244,8 @@ El art. 150 CE distingue tres instrumentos:
 
 | Instrumento | Regla |
 | --- | --- |
-| <mark>Ley marco</mark> | <mark>Las Cortes permiten a una o varias comunidades autónomas legislar para sí en materias estatales, dentro de los principios, bases y directrices de una ley estatal. La ley marco establece el control de las Cortes.</mark> |
-| <mark>Ley orgánica de transferencia o delegación</mark> | <mark>El Estado puede transferir o delegar facultades de titularidad estatal que lo permitan por su naturaleza. La ley prevé medios financieros y controles reservados al Estado.</mark> |
+| <mark>Ley marco</mark> | Las <mark>Cortes permiten a una o varias comunidades autónomas legislar para sí en materias estatales</mark>, dentro de los <mark>principios, bases y directrices de una ley estatal</mark>. La <mark>ley marco establece el control de las Cortes</mark>. |
+| <mark>Ley orgánica de transferencia o delegación</mark> | El Estado puede <mark>transferir o delegar facultades de titularidad estatal que lo permitan por su naturaleza</mark>. La ley prevé <mark>medios financieros y controles reservados al Estado</mark>. |
 | <mark>Ley de armonización</mark> | <mark>Si lo exige el interés general, el Estado fija principios de armonización, incluso en materias de competencia autonómica. La necesidad requiere mayoría absoluta de cada Cámara.</mark> |
 
 ## 5. El Tribunal Constitucional
@@ -279,7 +279,7 @@ Cada órgano proponente garantiza una presencia mínima del 40 % de cada sexo (1
 
 ### 5.2. Estatuto jurídico y cese (artículos 19–26 LOTC)
 
-<mark>La Constitución y los arts. 19–26 de la Ley Orgánica del Tribunal Constitucional (LOTC) regulan la independencia, la inamovilidad y las incompatibilidades con mandatos, cargos políticos o administrativos, actividad judicial o fiscal y actividades profesionales o mercantiles.</mark> Los funcionarios nombrados magistrados pasan a **servicios especiales**. El plazo ordinario para cesar en la actividad incompatible es de **10 días** desde la propuesta, antes de tomar posesión.
+La Constitución y los arts. 19–26 de la Ley Orgánica del Tribunal Constitucional (LOTC) regulan la <mark>independencia, la inamovilidad y las incompatibilidades con mandatos, cargos políticos o administrativos, actividad judicial o fiscal y actividades profesionales o mercantiles</mark>. Los funcionarios nombrados magistrados pasan a **servicios especiales**. El plazo ordinario para cesar en la actividad incompatible es de **10 días** desde la propuesta, antes de tomar posesión.
 
 ### 5.3. Organización y funcionamiento (artículos 6–15 LOTC)
 
@@ -317,7 +317,7 @@ La Presidencia es <mark>propuesta por el Pleno y nombrada por el Rey por **3 añ
 | <mark>Requisito</mark> | <mark>Identificar norma y preceptos constitucionales infringidos.</mark> | <mark>La norma debe aplicarse al caso y de su validez debe depender la resolución judicial.</mark> |
 | <mark>Suspensión</mark> | <mark>La admisión no suspende por regla general la vigencia de la ley, sin perjuicio del art. 161.2 CE.</mark> | <mark>Se suspende el proceso de origen en los términos del art. 35.3 LOTC, no la vigencia general de la ley.</mark> |
 
-<mark>Antes de plantear la cuestión, el juez o tribunal oye a las partes y al Ministerio Fiscal durante un plazo común de **10 días** y resuelve mediante auto en **3 días** (35.2 LOTC).</mark>
+Antes de plantear la cuestión, el <mark>juez o tribunal oye a las partes y al Ministerio Fiscal durante un plazo común de **10 días** y resuelve mediante auto en **3 días**</mark> (35.2 LOTC).
 
 ### 5.6. Control previo de constitucionalidad
 
@@ -339,7 +339,7 @@ La Presidencia es <mark>propuesta por el Pleno y nombrada por el Rey por **3 añ
 | <mark>Derechos protegidos</mark> | <mark>Igualdad (14 CE), derechos de los arts. 15–29 y objeción de conciencia (30.2 CE).</mark> |
 | <mark>Legitimación</mark> | <mark>Personas naturales o jurídicas con interés legítimo, Defensor del Pueblo y Ministerio Fiscal (162.1.b CE), con las precisiones del art. 46 LOTC.</mark> |
 | <mark>Subsidiariedad</mark> | <mark>Antes de acudir al TC deben agotarse las vías judiciales exigibles contra actuaciones administrativas o judiciales.</mark> |
-| <mark>Admisión</mark> | <mark>Requisitos legales y justificación de la **especial trascendencia constitucional**: el asunto debe tener relevancia para interpretar, aplicar o garantizar la Constitución, más allá del interés particular (49–50 LOTC).</mark> |
+| <mark>Admisión</mark> | Requisitos legales y justificación de la <mark>**especial trascendencia constitucional**</mark>: el asunto debe tener <mark>relevancia para interpretar, aplicar o garantizar la Constitución, más allá del interés particular</mark> (49–50 LOTC). |
 | <mark>Resolución estimatoria</mark> | <mark>Nulidad del acto o resolución lesiva, reconocimiento del derecho y restablecimiento del recurrente, según proceda (55 LOTC).</mark> |
 | <mark>Suspensión</mark> | <mark>La interposición no suspende automáticamente el acto impugnado (56 LOTC).</mark> |
 
@@ -382,7 +382,7 @@ Cada corporación debe aprobar el acuerdo por mayoría absoluta de sus miembros 
 | Efectos generales | Las sentencias que declaran una ley inconstitucional y las que no se limitan a proteger un derecho individual producen efectos frente a todos. |
 | Conservación normativa | Subsiste parte de la ley no afectada, salvo decisión distinta del fallo. |
 
-<mark>Las sentencias de inconstitucionalidad no permiten reabrir procesos firmes, salvo los penales o contencioso-administrativos sancionadores cuando la nulidad reduzca pena o sanción, o excluya, exima o limite responsabilidad (40.1 LOTC).</mark>
+Las <mark>sentencias de inconstitucionalidad no permiten reabrir procesos firmes, salvo los penales o contencioso-administrativos sancionadores</mark> <mark>cuando la nulidad reduzca pena o sanción, o excluya, exima o limite responsabilidad</mark> (40.1 LOTC).
 
 ## 6. El Defensor del Pueblo
 
@@ -412,7 +412,7 @@ Cada corporación debe aprobar el acuerdo por mayoría absoluta de sus miembros 
 | <mark>Inmunidad y aforamiento (6)</mark> | <mark>Fuera de la inviolabilidad, solo puede ser detenido por delito flagrante. Las decisiones penales previstas por ley corresponden a la Sala de lo Penal del Tribunal Supremo.</mark> |
 | Incompatibilidades (7) | Mandato representativo, cargo político o propaganda política, servicio activo en Administración, afiliación a partido o funciones directivas en organizaciones políticas, sindicales, asociativas o fundaciones y empleos a su servicio, carreras judicial y fiscal y cualquier actividad profesional, liberal, mercantil o laboral. |
 
-<mark>Debe cesar en la situación de incompatibilidad dentro de los 10 días siguientes al nombramiento y antes de tomar posesión; en otro caso se entiende que no acepta. Si sobreviene tras la toma de posesión, se entiende que renuncia desde la fecha de la incompatibilidad (7.3 LODP).</mark>
+Debe cesar en la situación de <mark>incompatibilidad dentro de los 10 días siguientes al nombramiento y antes de tomar posesión</mark>; <mark>en otro caso se entiende que no acepta</mark>. <mark>Si sobreviene tras la toma de posesión, se entiende que renuncia desde la fecha de la incompatibilidad</mark> (7.3 LODP).
 
 | Causa de cese (5 LODP) | Órgano y mayoría |
 | --- | --- |
@@ -430,7 +430,7 @@ Declarada la vacante, el procedimiento para elegir nuevo Defensor se inicia en m
 | Comisión Mixta Congreso-Senado | Relación parlamentaria, propuesta de candidatos y conformidad previa al nombramiento de adjuntos. Acuerdos por mayoría simple (2.3 LODP). |
 | Asesores | Libre designación dentro de límites presupuestarios (34 LODP). |
 
-<mark>Los adjuntos tienen los mismos requisitos, prerrogativas e incompatibilidades que el titular. Adjuntos y asesores cesan al tomar posesión el nuevo Defensor. Su presupuesto se integra en el de las Cortes Generales.</mark>
+Los <mark>adjuntos tienen los mismos requisitos, prerrogativas e incompatibilidades que el titular</mark>. <mark>Adjuntos y asesores cesan al tomar posesión el nuevo Defensor</mark>. Su presupuesto se integra en el de las Cortes Generales.
 
 ### 6.4. Atribuciones y ámbito de actuación
 
@@ -451,7 +451,7 @@ Declarada la vacante, el procedimiento para elegir nuevo Defensor se inicia en m
 
 Si el asunto está pendiente de resolución judicial, el Defensor se abstiene del examen individual. Si se interpone demanda o recurso después de iniciada su actuación, lo suspende. Puede investigar los problemas generales y vela por que la Administración resuelva en tiempo y forma (art. 17.2).
 
-<mark>Puede formular advertencias, recomendaciones, recordatorios y sugerencias, sin anular ni modificar actos administrativos. La autoridad debe responder por escrito en **1 mes** (art. 30.1). Presentar una queja deja correr los plazos de recurso.</mark>
+Puede formular <mark>advertencias, recomendaciones, recordatorios y sugerencias, sin anular ni modificar actos administrativos</mark>. La <mark>autoridad debe responder por escrito en **1 mes**</mark> (art. 30.1). <mark>Presentar una queja deja correr los plazos de recurso</mark>.
 
 ## Fuentes normativas y oficiales
 

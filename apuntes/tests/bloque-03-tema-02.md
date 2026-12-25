@@ -144,7 +144,7 @@
 - c) `fractions`
 - d) `decimal`
 
-**21.** ¿Qué método de java.lang.Integer convierte una cadena decimal válida en un int primitivo?
+**21.** En Java se necesita que el tipo de la expresión `Integer.____("42")` sea `int` primitivo y no `Integer`, sin recurrir al desempaquetado automático. ¿Cuál de los métodos propuestos completa la invocación?
 
 - a) `parseInt`
 - b) `decodeInt`
@@ -284,7 +284,7 @@
 - c) `s.add(3)`
 - d) `s.union({3})`
 
-**41.** ¿Qué palabra reservada permite asignar a una variable del ámbito envolvente de una función, excluyendo el global?
+**41.** En Python, una función interna necesita incrementar con `contador += 1` una variable `contador` que pertenece a la función que la contiene, sin convertirla en variable global. Indique la declaración que admite esa asignación.
 
 - a) `extern`
 - b) `nonlocal`
@@ -354,7 +354,7 @@
 - c) `<numeric>`
 - d) `<algorithm>`
 
-**51.** ¿Qué palabra reservada de C11 permite definir miembros que comparten almacenamiento?
+**51.** En C11 se necesita representar con un mismo bloque de memoria alternativamente un entero o una secuencia de bytes. Seleccione la palabra reservada que permite declarar miembros con almacenamiento superpuesto.
 
 - a) `struct`
 - b) `enum`
@@ -452,7 +452,7 @@
 - c) `<sstream>`
 - d) `<fstream>`
 
-**65.** ¿Qué método de java.lang.String obtiene una subcadena?
+**65.** Para que `"ABCDE".____(1, 4)` devuelva `"BCD"` en Java se debe completar la expresión con el método:
 
 - a) `slice`
 - b) `subSequenceOf`
@@ -473,7 +473,7 @@
 - c) `template`
 - d) `typedef`
 
-**68.** ¿Qué excepción lanza std::vector::at de C++17 al recibir un índice fuera de sus límites?
+**68.** Se declara en C++17 `std::vector<int> v{2, 4, 6};`. Al evaluar `v.at(3)` se produce la siguiente excepción:
 
 - a) `std::bad_alloc`
 - b) `std::bad_cast`
@@ -606,7 +606,7 @@
 - c) `enum`
 - d) `sizeof`
 
-**87.** ¿Qué excepción de Python señala el uso de un identificador no definido?
+**87.** En un intérprete Python 3 limpio, se ejecuta `print(total)` sin haber definido previamente `total`. Indique la excepción que señala este error.
 
 - a) `SyntaxError`
 - b) `AttributeError`
@@ -683,7 +683,7 @@
 - c) `memmove`
 - d) `resize`
 
-**98.** ¿Qué excepción de Python produce una conversión int de una cadena no numérica?
+**98.** En Python 3 se ejecuta `int("expediente")`. Identifique la excepción que produce la conversión.
 
 - a) `TypeError`
 - b) `KeyError`

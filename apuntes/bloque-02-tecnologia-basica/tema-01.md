@@ -218,7 +218,7 @@ Entre binario, octal y hexadecimal, agrupar desde la coma hacia los extremos; co
 
 #### 2.3.2. Aritmética binaria
 
-<mark>La suma binaria se hace de derecha a izquierda. En cada columna, incluido el acarreo que llega, se escribe **0 y se lleva 1** si el total es 2, o se escribe **1 y se lleva 1** si es 3.</mark> Con 0 o 1, se escribe ese bit y no se lleva nada.
+La <mark>suma binaria se hace de derecha a izquierda</mark>. En cada columna, incluido el acarreo que llega, se escribe <mark>**0 y se lleva 1** si el total es 2</mark>, o se escribe <mark>**1 y se lleva 1** si es 3</mark>. Con 0 o 1, se escribe ese bit y no se lleva nada.
 
 <mark>**Ejemplo:** 0011₂ + 0011₂ = 0110₂ (3 + 3 = 6). El <u>acarreo de salida</u> es el que rebasa el bit de más a la izquierda cuando el número de bits está fijado.</mark>
 
@@ -359,7 +359,7 @@ Huffman asigna códigos de longitud variable más cortos a los símbolos frecuen
 | <mark>1</mark> | <mark>0</mark> | <mark>0</mark> | <mark>1</mark> | <mark>1</mark> | <mark>1</mark> | <mark>0</mark> | <mark>0</mark> |
 | <mark>1</mark> | <mark>1</mark> | <mark>1</mark> | <mark>1</mark> | <mark>0</mark> | <mark>0</mark> | <mark>0</mark> | <mark>1</mark> |
 
-<mark>La negación de 0 es 1 y la negación de 1 es 0. Las leyes de De Morgan establecen que NOT(A AND B) equivale a (NOT A) OR (NOT B), y NOT(A OR B) equivale a (NOT A) AND (NOT B).</mark>
+La negación de 0 es 1 y la negación de 1 es 0. Las leyes de De Morgan establecen que <mark>NOT(A AND B) equivale a (NOT A) OR (NOT B)</mark>, y <mark>NOT(A OR B) equivale a (NOT A) AND (NOT B)</mark>.
 
 NAND y NOR son puertas universales: cada una permite construir las demás funciones lógicas básicas.
 
@@ -860,7 +860,7 @@ Al descender: más capacidad y latencia, menor coste por bit. Las cachés de ins
 | <mark>Totalmente asociativa</mark> | <mark>Un bloque puede colocarse en cualquier línea.</mark> |
 | <mark>Asociativa por conjuntos</mark> | <mark>Un bloque puede ocupar una de varias líneas dentro de un conjunto determinado.</mark> |
 
-<mark>**Cálculos de caché:** número de líneas = capacidad de datos / tamaño de línea. Número de conjuntos = líneas / vías. En correspondencia directa, línea = número de bloque módulo número de líneas; en una caché por conjuntos, conjunto = bloque módulo número de conjuntos.</mark>
+**Cálculos de caché:** <mark>número de líneas = capacidad de datos / tamaño de línea</mark>. <mark>Número de conjuntos = líneas / vías</mark>. <mark>En correspondencia directa, línea = número de bloque módulo número de líneas</mark>; <mark>en una caché por conjuntos, conjunto = bloque módulo número de conjuntos</mark>.
 
 Ejemplo: 32 KiB de caché, líneas de 64 B y 4 vías → 32 768 / 64 = 512 líneas; 512 / 4 = 128 conjuntos. El bloque 39 en una caché directa de 16 líneas ocupa la línea 7 (resto de 39 ÷ 16).
 
@@ -1145,13 +1145,13 @@ Tasas de referencia (DDR5 hasta 8800 MT/s en JESD79-5C). DDR5 habitual: 4800–6
 
 <mark>El controlador gestiona los canales CPU-RAM. Varios canales aumentan el ancho de banda, no necesariamente la capacidad.</mark>
 
-<mark>**Ancho de banda (GB/s) = MT/s × bits del canal × número de canales / 8 000**, suponiendo canales iguales e independientes. MT/s mide millones de transferencias por segundo, no ciclos. Ejemplo: 3 200 MT/s × 64 bits / 8 000 = 25,6 GB/s por canal; dos canales suman 51,2 GB/s.</mark>
+<mark>**Ancho de banda (GB/s) = MT/s × bits del canal × número de canales / 8 000**, suponiendo canales iguales e independientes</mark>. <mark>MT/s mide millones de transferencias por segundo, no ciclos</mark>. Ejemplo: 3 200 MT/s × 64 bits / 8 000 = 25,6 GB/s por canal; dos canales suman 51,2 GB/s.
 
 ECC interno de DDR5 ≠ ECC de extremo a extremo.
 
 #### 8.6.1. Latencias de acceso
 
-La latencia es el tiempo transcurrido entre una solicitud y la respuesta de la memoria. <mark>CL (CAS Latency) indica los ciclos entre una orden de lectura de columna y la entrega inicial de datos. tRCD mide el retardo entre la activación de fila y el acceso a columna; tRP, el tiempo de preparación antes de activar otra fila; tRAS, el tiempo mínimo que una fila permanece activa.</mark>
+La latencia es el tiempo transcurrido entre una solicitud y la respuesta de la memoria. <mark>CL (CAS Latency) indica los ciclos entre una orden de lectura de columna y la entrega inicial de datos</mark>. <mark>tRCD mide el retardo entre la activación de fila y el acceso a columna</mark>; <mark>tRP, el tiempo de preparación antes de activar otra fila</mark>; <mark>tRAS, el tiempo mínimo que una fila permanece activa</mark>.
 
 A igual tasa de transferencia, un CL menor implica una latencia CAS menor. En DDR, la latencia CAS ideal en nanosegundos es CL × 2 000 / MT/s. Por ejemplo, DDR-3200 CL16 tiene una latencia CAS ideal de 10 ns; la latencia total depende también del controlador y de la operación realizada.
 

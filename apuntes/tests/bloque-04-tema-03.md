@@ -193,7 +193,7 @@
 - c) Aggregate root.
 - d) Data transfer object.
 
-**28.** ¿Qué registro DNS permite realizar resolución inversa de una dirección IP?
+**28.** En un diagnóstico de DNS se conoce la dirección IP del servidor, pero se quiere averiguar el nombre asociado mediante la consulta inversa. Seleccione el tipo de registro que contiene esa asociación.
 
 - a) MX
 - b) PTR
@@ -277,7 +277,7 @@
 - c) `mydestination`
 - d) `smtpd_banner`
 
-**40.** ¿Qué formato de almacenamiento de correo utiliza archivos individuales para los mensajes y directorios como cur, new y tmp?
+**40.** Un servidor de correo debe almacenar los mensajes como archivos individuales, clasificados en los directorios cur, new y tmp, en vez de acumularlos en un único fichero de buzón. Seleccione el formato.
 
 - a) Maildir.
 - b) PST.
@@ -291,7 +291,7 @@
 - c) `filename`
 - d) `charset`
 
-**42.** ¿Qué comando POP3 anula las marcas de eliminación de mensajes durante la transacción?
+**42.** Durante una transacción POP3 un usuario marca un mensaje para borrarlo. Antes de finalizar la sesión decide conservarlo y quiere cancelar todas las marcas de borrado de la transacción. Seleccione el comando apropiado.
 
 - a) QUIT
 - b) RSET
@@ -361,7 +361,7 @@
 - c) `Subject`
 - d) `Message-ID`
 
-**52.** ¿Qué componente selecciona los nodos en los que se ejecutarán Pods pendientes de planificación?
+**52.** En Kubernetes se crea un Pod y todavía no tiene nodo asignado. Seleccione el componente que debe elegir el nodo de ejecución según los requisitos de la carga.
 
 - a) kube-scheduler
 - b) kubelet
@@ -466,7 +466,7 @@
 - c) Seccomp.
 - d) Systemd timers.
 
-**67.** ¿Qué familia de respuestas SMTP identifica fallos temporales?
+**67.** El servidor SMTP de destino rechaza temporalmente un mensaje y el agente emisor debe conservarlo para reintentar la entrega más adelante. ¿A qué familia de respuestas pertenece un rechazo temporal de SMTP?
 
 - a) 5xx
 - b) 4xx
@@ -550,7 +550,7 @@
 - c) HorizontalPodAutoscaler
 - d) StorageClass
 
-**79.** ¿Qué preferencia MX se selecciona prioritariamente cuando existen varios destinos disponibles con distintas preferencias?
+**79.** Un dominio publica dos registros MX con preferencias 10 y 20. Si los dos destinos están disponibles, señale el criterio que determina cuál se intenta primero.
 
 - a) La del nombre más largo.
 - b) La de valor numérico mayor.
@@ -578,7 +578,7 @@
 - c) Aumentar las réplicas de la nueva versión mientras se sustituye el entorno anterior.
 - d) Reducir las réplicas del entorno anterior y volver a reiniciar el nuevo.
 
-**83.** ¿Qué comando IMAP selecciona un buzón en modo de solo lectura?
+**83.** Un cliente IMAP quiere abrir un buzón para consultarlo en modo de solo lectura, no en el modo ordinario de SELECT. Seleccione el comando apropiado.
 
 - a) STORE
 - b) EXAMINE

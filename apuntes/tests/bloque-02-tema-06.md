@@ -54,7 +54,7 @@
 - c) Asegurar que todas las afirmaciones generadas sean verdaderas.
 - d) Estimar el siguiente token de una secuencia.
 
-**8.** ¿Qué lenguaje está específicamente asociado a consultas sobre modelos multidimensionales de Analysis Services?
+**8.** Se prepara una consulta que debe seleccionar miembros de dimensiones y operar sobre los ejes de un cubo multidimensional de Analysis Services. Indique el lenguaje específico para este tipo de consulta.
 
 - a) MDX.
 - b) SAML.
@@ -75,14 +75,14 @@
 - c) El de tercera mayor puntuación.
 - d) El de cuarta mayor puntuación.
 
-**11.** ¿Qué describe Model Context Protocol (MCP)?
+**11.** Una aplicación de IA necesita descubrir herramientas y recursos de contexto ofrecidos por distintos servidores mediante una interfaz común. Señale la descripción que corresponde al protocolo MCP.
 
 - a) Un formato binario para intercambiar pesos de modelos neuronales entre servidores de inferencia.
 - b) Un protocolo abierto para conectar aplicaciones de IA con herramientas y fuentes de contexto.
 - c) Una técnica para comprimir las imágenes que se incorporan al contexto del modelo.
 - d) Un algoritmo para entrenar redes convolucionales con fuentes de datos de distinta procedencia.
 
-**12.** ¿De qué familia de redes es una variante LSTM?
+**12.** Para procesar series temporales se plantea una red neuronal que mantiene un estado entre pasos e introduce puertas para regular el flujo de información, mediante unidades LSTM. Indique la familia a la que pertenece.
 
 - a) Recurrentes.
 - b) Transformers.
@@ -215,7 +215,7 @@
 - c) Reutilizar el conjunto final de prueba para elegir parámetros.
 - d) Regularización.
 
-**31.** ¿Qué V de Big Data se refiere a la calidad y fiabilidad de los datos?
+**31.** Antes de integrar fuentes de Big Data se comprueba su fiabilidad, la calidad de los registros y la presencia de errores. Seleccione la V que se está evaluando.
 
 - a) Variedad.
 - b) Veracidad.
@@ -300,12 +300,12 @@
 - c) Reducir aproximadamente a la mitad la memoria ideal de los pesos, con posibles cambios de calidad.
 - d) Duplicar la memoria ideal que necesitan los pesos con el mismo número de parámetros.
 
-**43.** ¿Qué producto se utiliza para construir procesos de integración de datos dentro del ecosistema SQL Server?
+**43.** Una organización usa SQL Server y debe extraer datos de varios orígenes, transformarlos y cargarlos en un almacén mediante flujos ETL. Seleccione el producto adecuado.
 
-- a) Active Directory.
+- a) SSRS.
 - b) SSIS.
 - c) SSAS.
-- d) PowerPoint.
+- d) SQL Server Machine Learning Services.
 
 **44.** Dos oficinas quieren publicar un indicador conjunto de tiempo de resolución. Una mide días naturales y otra días hábiles. ¿Qué deben hacer antes de combinar sus datos?
 
@@ -385,7 +385,7 @@
 - c) Es un modelo distribuido con sus pesos en una licencia abierta.
 - d) Integra el acceso a Internet como modalidad adicional del modelo.
 
-**55.** ¿Qué diferencia un data mart de un almacén corporativo general?
+**55.** Una organización quiere disponer de un repositorio analítico centrado en el departamento de gestión de personal, en lugar de abarcar toda la actividad corporativa. Señale la característica de un data mart que responde a ese objetivo.
 
 - a) Es un catálogo de documentos sin estructura.
 - b) Optimiza el registro de transacciones operativas en todos los departamentos.
@@ -448,21 +448,21 @@
 - c) Elegir el tipo de compresión de los archivos que guardan la tabla.
 - d) Representar por fila el total mensual de una unidad.
 
-**64.** ¿Qué operación muestra la versión instalada de TensorFlow después de importar el módulo como `tf` en Python?
+**64.** Una unidad de análisis usa SQL Server y necesita entrenar modelos con scripts de Python o R a partir de los datos relacionales de una tabla. Seleccione la característica del producto que permite hacerlo.
 
-- a) `print(tf.__version__)`.
-- b) `tensorflow --version como expresión Python`.
-- c) `print(tf.version())`.
-- d) `tf.train.version()`.
+- a) SQL Server Machine Learning Services.
+- b) SQL Server Reporting Services (SSRS).
+- c) SQL Server Analysis Services (SSAS).
+- d) SQL Server Integration Services (SSIS).
 
-**65.** ¿Qué arquitectura neuronal se asocia especialmente a la detección de patrones locales mediante filtros aprendidos?
+**65.** Para reconocer formas en imágenes con filtros cuyos pesos se aprenden durante el entrenamiento se busca una arquitectura especializada en patrones locales. Indique cuál.
 
 - a) CNN.
 - b) Árbol de decisión.
 - c) Trie.
 - d) RNN clásica.
 
-**66.** ¿Qué componente de Hadoop gestiona recursos del clúster y ejecución de aplicaciones?
+**66.** Un clúster Hadoop ejecuta varias aplicaciones simultáneamente y necesita asignar recursos de cálculo para cada una y gestionar su ejecución. Seleccione el componente responsable.
 
 - a) HDFS.
 - b) Hive.
@@ -477,7 +477,7 @@
 - d) Comparar la exactitud global entre las versiones sin desglosar los resultados por grupos.
 
 
-**68.** ¿Qué módulo de Apache Spark se orienta al procesamiento de datos estructurados y consultas SQL?
+**68.** Un equipo utiliza Spark y necesita consultar datos tabulares mediante SQL, en lugar de programar directamente operaciones de bajo nivel sobre los conjuntos distribuidos. Indique el módulo adecuado.
 
 - a) YARN.
 - b) HDFS.
@@ -505,14 +505,14 @@
 - c) MCP como protocolo exclusivo de comunicación interagente.
 - d) ODBC.
 
-**72.** ¿Qué familia de modelos se asocia a xAI?
+**72.** El departamento de análisis trabaja con R y necesita realizar transformaciones y resúmenes estadísticos sobre conjuntos de datos de gran volumen mediante procesamiento paralelo y por bloques. En SQL Server Machine Learning Services, seleccione el paquete de Microsoft específicamente orientado a ese fin.
 
-- a) Claude.
-- b) Gemini.
-- c) Phi.
-- d) Grok.
+- a) MicrosoftML.
+- b) revoscalepy.
+- c) sqlrutils.
+- d) RevoScaleR.
 
-**73.** ¿Qué elemento caracteriza el aprendizaje por refuerzo?
+**73.** Un agente aprende a elegir acciones en un entorno donde no recibe ejemplos etiquetados con la decisión correcta. En aprendizaje por refuerzo, señale el elemento que permite orientar ese aprendizaje.
 
 - a) La ausencia de un criterio de evaluación.
 - b) Una señal de recompensa asociada a las acciones en un entorno.

@@ -50,7 +50,7 @@ flowchart TD
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
-<mark>ISP (Internet Service Provider): conectividad. AS (Autonomous System): red o conjunto de redes con política de encaminamiento propia, identificado por ASN. BGP interconecta AS.</mark>
+<mark>ISP (Internet Service Provider): conectividad</mark>. <mark>AS (Autonomous System): red o conjunto de redes con política de encaminamiento propia, identificado por ASN</mark>. <mark>BGP interconecta AS</mark>.
 
 | Concepto | Función |
 | --- | --- |
@@ -125,7 +125,7 @@ Web 1.0: predominantemente estática; Web 2.0: participativa; Web3: denominació
 
 ### 3.1. URI, URL y URN
 
-<mark>URI (Uniform Resource Identifier, RFC 3986): identifica recurso. URL (Uniform Resource Locator): localización/acceso. URN (Uniform Resource Name): identificador del esquema urn, concebido para persistencia.</mark>
+<mark>URI (Uniform Resource Identifier, RFC 3986): identifica recurso</mark>. <mark>URL (Uniform Resource Locator): localización/acceso</mark>. <mark>URN (Uniform Resource Name): identificador del esquema urn, concebido para persistencia</mark>.
 
 Ejemplo: `https://www.example.org:8443/catalogo?id=25#detalle`.
 
@@ -433,7 +433,7 @@ TLS no garantiza veracidad del contenido ni seguridad de aplicación.
 | <mark>Alert</mark> | <mark>Notificación de errores y cierre.</mark> |
 | <mark>ChangeCipherSpec</mark> | <mark>Cambio de estado criptográfico en versiones anteriores; en TLS 1.3 puede aparecer por compatibilidad.</mark> |
 
-<mark>TLS 1.3: AEAD (AES-GCM, ChaCha20-Poly1305, entre otros) y HKDF. Suite selecciona AEAD y hash de HKDF; acuerdo de claves y firma se negocian aparte.</mark>
+<mark>TLS 1.3: AEAD (AES-GCM, ChaCha20-Poly1305, entre otros) y HKDF</mark>. <mark>Suite selecciona AEAD y hash de HKDF</mark>; <mark>acuerdo de claves y firma se negocian aparte</mark>.
 
 ECDHE: acuerdo efímero, secreto hacia adelante (forward secrecy). PSK: claves precompartidas; no todos los modos tienen secreto hacia adelante.
 
@@ -540,7 +540,7 @@ PKCS#1: RSA; #5: criptografía basada en contraseña; #7: antecedente de CMS; #8
 | signature_algorithms | Indica algoritmos de firma compatibles. |
 | ECH (Encrypted Client Hello, RFC 9849) | Protege información del ClientHello interno en despliegues compatibles. |
 
-<mark>TLS convencional no oculta necesariamente SNI, IP, tamaños ni tiempos. ECH (RFC 9849, marzo de 2026) cifra el ClientHello interno, incluido el nombre de servicio, con soporte compatible.</mark>
+<mark>TLS convencional no oculta necesariamente SNI, IP, tamaños ni tiempos</mark>. <mark>ECH (RFC 9849, marzo de 2026) cifra el ClientHello interno, incluido el nombre de servicio, con soporte compatible</mark>.
 
 ### 6.6. Vulnerabilidades históricas y mitigación
 
@@ -573,7 +573,7 @@ PKCS#1: RSA; #5: criptografía basada en contraseña; #7: antecedente de CMS; #8
 | <mark>Redirección HTTP a HTTPS</mark> | <mark>Facilita migración, pero no protege la petición HTTP inicial.</mark> |
 | <mark>mTLS</mark> | <mark>Autenticación mutua mediante certificados cuando se configura.</mark> |
 
-<mark>HSTS: `Strict-Transport-Security`, recibido por HTTPS; precarga protege primer acceso en navegadores compatibles. No requiere 301. CSP: `Content-Security-Policy` (por ejemplo `script-src` y `'self'`); distinta de CORS. Contenido mixto: página HTTPS solicita recursos inseguros.</mark>
+<mark>HSTS: `Strict-Transport-Security`, recibido por HTTPS; precarga protege primer acceso en navegadores compatibles</mark>. <mark>No requiere 301</mark>. <mark>CSP: `Content-Security-Policy`</mark> (por ejemplo `script-src` y `'self'`); <mark>distinta de CORS</mark>. <mark>Contenido mixto: página HTTPS solicita recursos inseguros</mark>.
 
 HTTPS protege transporte, no elimina SQLi, XSS, CSRF ni fallos de autorización.
 

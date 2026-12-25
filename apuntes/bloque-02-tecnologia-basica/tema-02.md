@@ -564,7 +564,7 @@ Captura: iluminación y óptica → sensor CCD/CIS → conversión analógico-di
 | <mark>Escala de grises</mark> | <mark>8 bits por píxel</mark> | <mark>256 niveles de gris.</mark> |
 | <mark>RGB (color)</mark> | <mark>24 bits por píxel</mark> | <mark>16 777 216 combinaciones.</mark> |
 
-<mark>Tamaño ideal (B) = ancho × alto (píxeles) × bits/píxel / 8. Ejemplo: 8 × 10 pulgadas a 300 ppp → 2 400 × 3 000 píxeles; RGB 24 bits: 21 600 000 B (21,6 MB); grises 8 bits: 7 200 000 B (7,2 MB), sin metadatos ni relleno. Duplicar ppp en ambos ejes cuadruplica píxeles y tamaño a igual profundidad.</mark>
+<mark>Tamaño ideal (B) = ancho × alto (píxeles) × bits/píxel / 8</mark>. Ejemplo: 8 × 10 pulgadas a 300 ppp → 2 400 × 3 000 píxeles; RGB 24 bits: 21 600 000 B (21,6 MB); grises 8 bits: 7 200 000 B (7,2 MB), sin metadatos ni relleno. <mark>Duplicar ppp en ambos ejes cuadruplica píxeles y tamaño a igual profundidad</mark>.
 
 ### 5.3. Formatos, tratamiento y reconocimiento
 
@@ -970,7 +970,7 @@ flowchart TD
 Estos niveles históricos reparten la información en unidades pequeñas. Los discos de datos trabajan de forma coordinada para atender cada operación de lectura o escritura.
 
 - <mark>**RAID 2 (reparto por bits).** Distribuye los bits entre los discos de datos y usa discos de control con códigos de Hamming para detectar y corregir errores.</mark> El número de discos de control depende del código empleado. La capacidad útil se obtiene sumando el espacio aprovechable de los discos de datos.
-- <mark>**RAID 3 (reparto por bytes).** Distribuye los bytes entre los discos de datos y guarda en un **disco dedicado** la <u>paridad</u>, información calculada a partir de los datos que permite reconstruir lo que se pierde. Requiere **3 discos** como mínimo y tolera **1 fallo de disco**. La capacidad útil es **(n − 1) × C**.</mark>
+- <mark>**RAID 3 (reparto por bytes).**</mark> Distribuye los bytes entre los discos de datos y guarda en un <mark>**disco dedicado** la <u>paridad</u></mark>, información calculada a partir de los datos que permite reconstruir lo que se pierde. <mark>Requiere **3 discos** como mínimo y tolera **1 fallo de disco**</mark>. La <mark>capacidad útil es **(n − 1) × C**</mark>.
 
 En el ejemplo de RAID 2, cuatro bits de datos (d1 a d4) y tres bits de control Hamming (h1 a h3) forman una banda. Cada disco guarda un bit de esa banda.
 
@@ -1075,7 +1075,7 @@ flowchart TD
 
 <mark>Estos niveles reparten los datos por bloques. En un conjunto sano, se pueden leer bloques situados en discos distintos de forma independiente.</mark>
 
-- <mark>**RAID 4 (paridad dedicada).** Todos los bloques de paridad se guardan en **un mismo disco**. Actualizar siempre esa unidad puede limitar el rendimiento de escritura. Requiere **3 discos** como mínimo y tolera **1 fallo de disco**. La capacidad útil es **(n − 1) × C**.</mark>
+- <mark>**RAID 4 (paridad dedicada).** Todos los bloques de paridad se guardan en **un mismo disco**</mark>. Actualizar siempre esa unidad <mark>puede limitar el rendimiento de escritura</mark>. <mark>Requiere **3 discos** como mínimo y tolera **1 fallo de disco**</mark>. La <mark>capacidad útil es **(n − 1) × C**</mark>.
 - <mark>**RAID 5 (paridad distribuida).**</mark> Cada banda contiene <mark>**un bloque de paridad** y su posición cambia de disco entre bandas</mark>. En total, la paridad ocupa el equivalente a un disco. Requiere <mark>**3 discos** como mínimo</mark> y tolera <mark>**1 fallo de disco**</mark>. La capacidad útil es <mark>**(n − 1) × C**</mark>.
 - <mark>**RAID 6 (doble paridad distribuida).**</mark> Cada banda contiene <mark>**dos bloques de paridad**</mark>, representados como P y Q. Se calculan de forma distinta y se reparten entre los discos. Requiere <mark>**4 discos** como mínimo</mark> y tolera <mark>**2 fallos de disco cualesquiera**</mark>. La capacidad útil es <mark>**(n − 2) × C**</mark>.
 
@@ -1271,7 +1271,7 @@ flowchart TD
 
 ### 7.4. RAID anidados (RAID 0+1 y RAID 1+0)
 
-<mark>Estos niveles combinan el reparto de RAID 0 con el espejo de RAID 1. En las configuraciones convencionales de dos grupos equivalentes o de parejas, requieren **un mínimo de 4 discos**, usan un número par de discos y tienen una capacidad útil de **n × C / 2**.</mark>
+Estos niveles <mark>combinan el reparto de RAID 0 con el espejo de RAID 1</mark>. En las configuraciones convencionales de dos grupos equivalentes o de parejas, requieren <mark>**un mínimo de 4 discos**, usan un número par de discos</mark> y tienen una <mark>capacidad útil de **n × C / 2**</mark>.
 
 - <mark>**RAID 0+1 (espejo de conjuntos con reparto).**</mark> Primero se forman <mark>dos grupos RAID 0</mark>. Después, <mark>un grupo guarda una copia completa del otro</mark>. El <mark>fallo de un disco deja inservible su grupo</mark>. El conjunto sigue funcionando <mark>mientras el otro grupo permanezca íntegro</mark>.
 - <mark>**RAID 1+0 (RAID 10, reparto entre espejos).**</mark> Primero se forman <mark>parejas RAID 1</mark>. Después, <mark>los bloques se reparten entre las parejas</mark>. El conjunto puede perder <mark>**un disco por pareja**</mark>. <mark>Si pierde ambos discos de una misma pareja, se queda sin los bloques de ese espejo</mark>.
@@ -1408,7 +1408,7 @@ flowchart TD
 
 ### 7.5. Discos independientes y concatenados (JBOD)
 
-<mark><u>JBOD</u> (Just a Bunch of Disks) puede designar discos que el sistema ve por separado o un volumen que concatena sus capacidades, colocando el espacio de un disco a continuación del de otro. En ambos casos se utiliza la capacidad completa, sin duplicación ni paridad.</mark>
+<mark><u>JBOD</u> (Just a Bunch of Disks) puede designar discos que el sistema ve por separado o un volumen que concatena sus capacidades</mark>, colocando el espacio de un disco a continuación del de otro. En ambos casos se utiliza la <mark>capacidad completa, sin duplicación ni paridad</mark>.
 
 Al concatenar discos de 120 y 320 GB, se obtiene un volumen de **440 GB**. Con esos mismos discos, RAID 0 convencional ofrece **240 GB** y RAID 1 ofrece **120 GB**. La avería de un disco puede dejar inaccesible todo el volumen concatenado. Si los discos se presentan por separado, la avería afecta a la unidad que falla.
 

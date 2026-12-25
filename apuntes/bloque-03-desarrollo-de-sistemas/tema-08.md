@@ -37,7 +37,7 @@ Un formulario operable por teclado puede seguir siendo poco usable si no explica
 
 <mark>Las limitaciones pueden ser permanentes, temporales o situacionales. La accesibilidad cognitiva comprende lectura fácil, pictogramas y sistemas alternativos y aumentativos de comunicación. Lectura fácil no equivale simplemente a resumir.</mark>
 
-<mark>El Center for Universal Design de la Universidad Estatal de Carolina del Norte formuló siete principios. En una interfaz pueden aplicarse a las barreras de la tabla anterior. El [régimen general de los derechos y la accesibilidad de las personas con discapacidad](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#61-derechos-y-accesibilidad) establece sus garantías jurídicas.</mark>
+El <mark>Center for Universal Design de la Universidad Estatal de Carolina del Norte formuló siete principios</mark>. En una interfaz pueden aplicarse a las barreras de la tabla anterior. El [régimen general de los derechos y la accesibilidad de las personas con discapacidad](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#61-derechos-y-accesibilidad) establece sus garantías jurídicas.
 
 | Principio | Aplicación a las TIC |
 | --- | --- |
@@ -169,7 +169,7 @@ Fabricantes, importadores y distribuidores tienen obligaciones diferenciadas; pa
 
 ### 2.5. Estándar armonizado
 
-<mark>EN 301 549 establece requisitos de accesibilidad TIC para sitios, software, documentos y hardware. El Portal de Administración Electrónica identifica **EN 301 549 V3.2.1 (2021-03)**, adoptada como UNE-EN 301549:2022, como referencia armonizada para la Directiva (UE) 2016/2102, tras la Decisión de Ejecución (UE) 2021/1339.</mark> Incorpora WCAG 2.1 A y AA para contenidos web y requisitos adicionales. WCAG 2.2 no sustituye automáticamente la norma armonizada a efectos jurídicos. ETSI publicó EN 301 549 V4.1.1 (2026-09), revisión destinada a apoyar el Acta Europea de Accesibilidad; su publicación técnica no implica por sí sola la sustitución de la referencia armonizada publicada en el DOUE.
+<mark>EN 301 549 establece requisitos de accesibilidad TIC para sitios, software, documentos y hardware</mark>. El Portal de Administración Electrónica identifica <mark>**EN 301 549 V3.2.1 (2021-03)**, adoptada como UNE-EN 301549:2022</mark>, como <mark>referencia armonizada para la Directiva (UE) 2016/2102</mark>, tras la Decisión de Ejecución (UE) 2021/1339. Incorpora WCAG 2.1 A y AA para contenidos web y requisitos adicionales. WCAG 2.2 no sustituye automáticamente la norma armonizada a efectos jurídicos. ETSI publicó EN 301 549 V4.1.1 (2026-09), revisión destinada a apoyar el Acta Europea de Accesibilidad; su publicación técnica no implica por sí sola la sustitución de la referencia armonizada publicada en el DOUE.
 
 ## 3. Accesibilidad web y de interfaces
 
@@ -474,7 +474,7 @@ RPO (Recovery Point Objective): pérdida de datos tolerable expresada en tiempo.
 | <mark>UEM (Unified Endpoint Management)</mark> | <mark>Gestión unificada de distintos endpoints.</mark> |
 | <mark>SIEM (Security Information and Event Management)</mark> | <mark>Recogida y correlación de eventos.</mark> |
 
-<mark>Hardening reduce superficie de ataque mediante configuraciones seguras, parches, limitación de servicios y privilegios. BYOD (Bring Your Own Device) utiliza dispositivos personales para actividades de la organización conforme a sus políticas. El teletrabajo requiere equipos, servicios y acceso remoto autorizados.</mark>
+<mark>Hardening reduce superficie de ataque mediante configuraciones seguras, parches, limitación de servicios y privilegios</mark>. <mark>BYOD (Bring Your Own Device) utiliza dispositivos personales para actividades de la organización conforme a sus políticas</mark>. El teletrabajo requiere equipos, servicios y acceso remoto autorizados.
 
 La respuesta a incidentes comprende identificación, notificación, análisis, contención, erradicación, recuperación y aprendizaje; se preservan evidencias.
 
@@ -491,7 +491,7 @@ La respuesta a incidentes comprende identificación, notificación, análisis, c
 | op.acc | Control de acceso. |
 | op.exp | Explotación segura del sistema. |
 
-<mark>Las medidas y refuerzos dependen de la categoría y dimensiones. El deber de confidencialidad subsiste tras finalizar la relación con la organización. El art. 32 del RGPD exige medidas adecuadas al riesgo, incluidas cuando proceda cifrado, resiliencia, restauración de disponibilidad y evaluación periódica.</mark>
+Las <mark>medidas y refuerzos dependen de la categoría y dimensiones</mark>. El <mark>deber de confidencialidad subsiste tras finalizar la relación con la organización</mark>. El <mark>art. 32 del RGPD exige medidas adecuadas al riesgo</mark>, incluidas cuando proceda <mark>cifrado, resiliencia, restauración de disponibilidad y evaluación periódica</mark>.
 
 ## 6. Seguridad en el desarrollo de sistemas
 
@@ -617,7 +617,7 @@ En OWASP Top 10:2021, SSRF era A10 e inyección A03; no deben mezclarse numeraci
 
 ### 6.4. Autenticación, sesiones y datos
 
-<mark>Las contraseñas requieren funciones específicas con salt individual y parámetros adecuados (Argon2id, scrypt, bcrypt o PBKDF2), no texto claro ni hash rápido general como único mecanismo. Las sesiones requieren identificadores impredecibles, TLS, caducidad, renovación tras autenticación o cambio de privilegios e invalidación al finalizar.</mark>
+Las <mark>contraseñas requieren funciones específicas con salt individual y parámetros adecuados (Argon2id, scrypt, bcrypt o PBKDF2), no texto claro ni hash rápido general como único mecanismo</mark>. Las <mark>sesiones requieren identificadores impredecibles, TLS, caducidad, renovación tras autenticación o cambio de privilegios e invalidación al finalizar</mark>.
 
 | Atributo de cookie | Función |
 | --- | --- |

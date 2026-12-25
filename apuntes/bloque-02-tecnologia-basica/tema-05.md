@@ -30,10 +30,10 @@ Varias aplicaciones pueden compartir una base de datos a través del mismo SGBD.
 
 | SGBD y versión de referencia | Modelo | Rasgo distintivo |
 | --- | --- | --- |
-| <mark>**MySQL 8.4 LTS**</mark> | <mark>Relacional</mark> | Usa InnoDB por defecto y admite otros motores de almacenamiento como MyISAM. |
+| <mark>**MySQL 8.4 LTS**</mark> | <mark>Relacional</mark> | <mark>Usa InnoDB por defecto</mark> y admite otros motores de almacenamiento como MyISAM. |
 | <mark>**MariaDB 11.4**</mark> | <mark>Relacional</mark> | Gestor derivado de MySQL que también incluye el motor Aria. |
-| <mark>**Microsoft SQL Server 2022 (16.x)**</mark> | <mark>Relacional</mark> | Usa Transact-SQL. Query Store conserva el historial de planes y estadísticas de ejecución. |
-| <mark>**SQLite 3.50**</mark> | <mark>Relacional embebido</mark> | La aplicación usa el gestor en su propio proceso, sin servidor independiente. |
+| <mark>**Microsoft SQL Server 2022 (16.x)**</mark> | <mark>Relacional</mark> | <mark>Usa Transact-SQL</mark>. Query Store conserva el historial de planes y estadísticas de ejecución. |
+| <mark>**SQLite 3.50**</mark> | <mark>Relacional embebido</mark> | <mark>La aplicación usa el gestor en su propio proceso, sin servidor independiente</mark>. |
 | <mark>**H2 2.5**</mark> | <mark>Relacional en Java</mark> | Admite bases en memoria, almacenamiento persistente con MVStore y acceso mediante JDBC. |
 | <mark>**HSQLDB (HyperSQL)**</mark> | <mark>Relacional en Java</mark> | Motor embebible en una aplicación o ejecutable como servidor. |
 | <mark>**Amazon Aurora**</mark> | <mark>Relacional gestionado</mark> | Motor de Amazon RDS con ediciones compatibles con MySQL o PostgreSQL. |
@@ -45,9 +45,9 @@ Varias aplicaciones pueden compartir una base de datos a través del mismo SGBD.
 | <mark>**Redis Open Source 8.0**</mark> | <mark>NoSQL clave-valor</mark> | Gestiona estructuras en memoria con caducidad. La rama 8.0 integra JSON y búsqueda. |
 | <mark>**MongoDB 8.0**</mark> | <mark>NoSQL documental</mark> | Agrupa documentos BSON (Binary JSON) en colecciones. Su motor por defecto es WiredTiger. |
 | <mark>**Apache CouchDB 3.4**</mark> | <mark>NoSQL documental</mark> | Guarda documentos JSON y ofrece acceso mediante una API HTTP. |
-| <mark>**Apache Cassandra 5.0**</mark> | <mark>NoSQL de columnas anchas</mark> | Organiza filas por clave de partición y usa CQL (Cassandra Query Language). |
+| <mark>**Apache Cassandra 5.0**</mark> | <mark>NoSQL de columnas anchas</mark> | Organiza filas por clave de partición y usa <mark>CQL (Cassandra Query Language)</mark>. |
 | <mark>**Apache HBase 2.5**</mark> | <mark>NoSQL de columnas anchas</mark> | Agrupa columnas en familias y distingue versiones de celda por marca temporal. |
-| <mark>**Neo4j 5.26 LTS**</mark> | <mark>NoSQL de grafos</mark> | Usa Cypher para consultar patrones de nodos y relaciones con propiedades. |
+| <mark>**Neo4j 5.26 LTS**</mark> | <mark>NoSQL de grafos</mark> | <mark>Usa Cypher para consultar patrones de nodos y relaciones con propiedades</mark>. |
 
 <mark>**Amazon DynamoDB** y **Google Cloud Bigtable** son servicios gestionados. DynamoDB combina acceso clave-valor con datos anidados. Bigtable usa familias de columnas.</mark>
 
@@ -138,7 +138,7 @@ flowchart TD
 
 En un despliegue cliente-servidor, la <mark>**conexión** es el canal entre el cliente y el SGBD</mark>. La <mark>**sesión** es el contexto de trabajo</mark> que el gestor mantiene para el <mark>usuario autenticado, con sus permisos y parámetros</mark>. El servidor puede atender varias sesiones a la vez.
 
-<mark>El término **instancia de servidor** se refiere al gestor en ejecución. En **Oracle Database 19c**, la instancia reúne la **SGA** (System Global Area), memoria compartida que incluye la caché de bloques, y los procesos de fondo. **DBW** (Database Writer) escribe los bloques modificados en los archivos de datos. **LGWR** (Log Writer) escribe las entradas de recuperación en los archivos del registro redo.</mark> Una **instancia de datos** describe el contenido en un momento dado.
+El término <mark>**instancia de servidor** se refiere al gestor en ejecución</mark>. En <mark>**Oracle Database 19c**, la instancia reúne la **SGA** (System Global Area), memoria compartida que incluye la caché de bloques, y los procesos de fondo</mark>. <mark>**DBW** (Database Writer) escribe los bloques modificados en los archivos de datos</mark>. <mark>**LGWR** (Log Writer) escribe las entradas de recuperación en los archivos del registro redo</mark>. Una **instancia de datos** describe el contenido en un momento dado.
 
 ## 3. Sistemas de gestión de bases de datos relacionales
 
@@ -236,7 +236,7 @@ La especificación histórica **ODMG** (Object Data Management Group) distingue 
 
 ### 5.2. Clave-valor y Redis
 
-<mark>Cada clave identifica un valor, como una sesión o un contador. **Redis** atiende las operaciones sobre datos en memoria. Además de cadenas, puede almacenar listas ordenadas por posición, conjuntos de miembros únicos, hashes que agrupan campos por clave y conjuntos ordenados por puntuación.</mark> El gestor puede asignar una caducidad a una clave. El **TTL** (Time To Live) indica el tiempo que le queda antes de caducar.
+<mark>Cada clave identifica un valor</mark>, como una sesión o un contador. <mark>**Redis** atiende las operaciones sobre datos en memoria</mark>. Además de cadenas, puede almacenar <mark>listas ordenadas por posición, conjuntos de miembros únicos, hashes que agrupan campos por clave y conjuntos ordenados por puntuación</mark>. El gestor puede asignar una caducidad a una clave. El **TTL** (Time To Live) indica el tiempo que le queda antes de caducar.
 
 | Mecanismo de persistencia | Qué conserva |
 | --- | --- |
@@ -352,7 +352,7 @@ Confirmar una transacción hace definitivos sus cambios. Revertirla deshace su t
 | <mark>Repeatable Read</mark> | <mark>Impedida</mark> | <mark>Impedida</mark> | <mark>Puede ocurrir</mark> |
 | <mark>Serializable</mark> | <mark>Impedida</mark> | <mark>Impedida</mark> | <mark>Impedida</mark> |
 
-<mark>**Serializable** garantiza un resultado equivalente al de algún orden serial de las transacciones confirmadas. Puede provocar abortos que requieren reintentar la transacción. En **PostgreSQL 17**, Read Uncommitted equivale a Read Committed. Repeatable Read impide también las lecturas fantasma, aunque pueden darse otras anomalías de serialización.</mark>
+<mark>**Serializable** garantiza un resultado equivalente al de algún orden serial de las transacciones confirmadas</mark>. <mark>Puede provocar abortos que requieren reintentar la transacción</mark>. En <mark>**PostgreSQL 17**, Read Uncommitted equivale a Read Committed</mark>. <mark>Repeatable Read impide también las lecturas fantasma, aunque pueden darse otras anomalías de serialización</mark>.
 
 ### 6.3. Bloqueos, versiones y control de conflictos
 
@@ -367,7 +367,7 @@ Confirmar una transacción hace definitivos sus cambios. Revertirla deshace su t
 
 ### 6.4. Registro y recuperación
 
-<mark>Con **WAL** (Write-Ahead Logging), el gestor persiste primero el registro del cambio y después puede escribir la página de datos modificada. Así puede recuperar la base tras un fallo. Por ejemplo, PostgreSQL 17 mantiene los segmentos del WAL en el directorio `pg_wal` de la instancia.</mark>
+Con <mark>**WAL** (Write-Ahead Logging), el gestor persiste primero el registro del cambio y después puede escribir la página de datos modificada</mark>. Así puede recuperar la base tras un fallo. Por ejemplo, <mark>PostgreSQL 17 mantiene los segmentos del WAL en el directorio `pg_wal` de la instancia</mark>.
 
 | Concepto | Función |
 | --- | --- |
@@ -455,7 +455,7 @@ El **escalado vertical** aumenta los recursos de un nodo. El **escalado horizont
 
 <mark>Con **consistencia eventual**, las réplicas convergen si dejan de llegar escrituras y se pueden propagar las actualizaciones pendientes. **BASE** reúne tres ideas.</mark> Basically Available da prioridad a la disponibilidad. Soft State implica que el estado puede cambiar al propagarse una actualización. <mark>Eventually Consistent describe la convergencia eventual. Un sistema puede combinar transacciones ACID con replicación de consistencia eventual.</mark>
 
-<mark>Un **cuórum** fija cuántas réplicas deben responder. Si hay **N** réplicas fijas, se piden **R** respuestas para leer y **W** para escribir. **R + W > N** garantiza que una lectura y una escritura compartan al menos una réplica. **2 × W > N** garantiza el solapamiento entre dos escrituras. La linealizabilidad requiere garantías adicionales del protocolo.</mark>
+Un <mark>**cuórum** fija cuántas réplicas deben responder</mark>. Si hay <mark>**N** réplicas fijas, se piden **R** respuestas para leer y **W** para escribir</mark>. <mark>**R + W > N** garantiza que una lectura y una escritura compartan al menos una réplica</mark>. <mark>**2 × W > N** garantiza el solapamiento entre dos escrituras</mark>. La <mark>linealizabilidad requiere garantías adicionales del protocolo</mark>.
 
 ### 8.5. Confirmación distribuida en dos fases
 

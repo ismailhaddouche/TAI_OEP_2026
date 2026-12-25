@@ -204,7 +204,7 @@ JEP 444 incorporó definitivamente los hilos virtuales en Java 21. Permiten usar
 
 ## Pregunta 51 · C
 
-`let` vincula un nombre a un valor o a una función en F#. Una vinculación ordinaria es inmutable salvo que se indique lo contrario con `mutable`. [Microsoft Learn, let en F#](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/functions/let-bindings) · [Bloque III, tema 5, § 6.5](../../bloque-03-desarrollo-de-sistemas/tema-05.md#65-otros-lenguajes-y-comparación-de-sintaxis).
+Una entidad POCO (Plain Old CLR Object) permite representar datos de dominio mediante clases ordinarias, sin herencia ni interfaces impuestas por el ORM. EF puede generar proxies en determinados casos, pero no son un requisito para que una clase sea POCO. [Microsoft Learn, terminología de EF](https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/ef/terminology) · [Bloque III, tema 5, § 8.2](../../bloque-03-desarrollo-de-sistemas/tema-05.md#82-entity-framework-y-ef-core).
 
 ## Pregunta 52 · A
 

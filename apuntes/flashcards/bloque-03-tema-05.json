@@ -384,8 +384,8 @@
     },
     {
       "id": 77,
-      "front": "Lenguaje de consultas propio de Hibernate que permite operar sobre entidades y sus propiedades en lugar de limitarse a nombres físicos de tablas.",
-      "back": "HQL"
+      "front": "Objeto CLR que no depende de las clases ni interfaces del ORM y que, en su forma pura, solo contiene campos o propiedades públicos, sin métodos, eventos ni delegados propios.",
+      "back": "POCO (Plain Old CLR Object)"
     },
     {
       "id": 78,

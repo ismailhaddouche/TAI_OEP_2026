@@ -102,7 +102,7 @@
 - c) CCN-STIC 803.
 - d) CCN-STIC 808.
 
-**15.** ¿Qué guía aborda específicamente la planificación de las actuaciones necesarias para la adecuación al ENS?
+**15.** Una entidad que ya conoce las medidas del ENS necesita elaborar un plan de actuaciones para alcanzar su adecuación. Identifique la guía CCN-STIC más específicamente orientada a esa planificación.
 
 - a) CCN-STIC 817.
 - b) CCN-STIC 806.

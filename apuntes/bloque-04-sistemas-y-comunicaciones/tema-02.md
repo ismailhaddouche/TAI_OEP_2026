@@ -32,7 +32,7 @@ El <u>administrador de bases de datos</u> (DBA, Database Administrator) gestiona
 | Latencia / throughput | Tiempo por operación / operaciones por unidad de tiempo. |
 | IOPS | Operaciones de entrada/salida por segundo. |
 
-<mark>La <u>replicación</u> mantiene copias de los datos en otros nodos. La replicación física reproduce estructuras o cambios del almacenamiento; la lógica transmite modificaciones de datos u objetos según el motor.</mark> La replicación síncrona espera las confirmaciones configuradas antes de confirmar una escritura; la asíncrona permite que las réplicas se actualicen con retraso. En una arquitectura primario-réplica, el nodo principal recibe las escrituras; en una multiprimaria pueden escribir varios nodos. La replicación no sustituye a una copia de seguridad: también puede propagar borrados o modificaciones incorrectas.
+<mark>La <u>replicación</u> mantiene copias de los datos en otros nodos. La replicación física reproduce estructuras o cambios del almacenamiento; la lógica transmite modificaciones de datos u objetos según el motor.</mark> <mark>La replicación síncrona espera las confirmaciones configuradas antes de confirmar una escritura; la asíncrona permite que las réplicas se actualicen con retraso</mark>. En una arquitectura primario-réplica, el nodo principal recibe las escrituras; en una multiprimaria pueden escribir varios nodos. <mark>La replicación no sustituye a una copia de seguridad: también puede propagar borrados o modificaciones incorrectas</mark>.
 
 | Alta disponibilidad | Función |
 | --- | --- |
@@ -112,7 +112,7 @@ La <mark>cuenta MySQL se identifica por usuario y host</mark>; <mark>`mysql.user
 
 ### 1.4. PostgreSQL
 
-<mark>Clúster → bases de datos → esquemas → objetos. Los roles con `LOGIN` pueden conectarse; `CREATEDB`, `CREATEROLE` y `SUPERUSER` son atributos administrativos. RLS (Row-Level Security) controla acceso por filas. Utiliza WAL y MVCC.</mark>
+<mark>Clúster → bases de datos → esquemas → objetos</mark>. Los <mark>roles con `LOGIN` pueden conectarse; `CREATEDB`, `CREATEROLE` y `SUPERUSER` son atributos administrativos</mark>. <mark>RLS (Row-Level Security) controla acceso por filas</mark>. <mark>Utiliza WAL y MVCC</mark>.
 
 | Archivo | Función |
 | --- | --- |
@@ -290,7 +290,7 @@ RAID aporta redundancia frente a determinados fallos de disco según el nivel. U
 | Biblioteca de cintas | Automatiza carga y catalogación. |
 | Almacenamiento de objetos | Escalable; retención e inmutabilidad según servicio. |
 
-<mark>Veeam Backup & Replication, Bacula, Bareos, Commvault, Backup Exec y Data Protector son soluciones de backup. `rsync` sincroniza archivos; no equivale por sí mismo a una copia con historial. Procedimiento: inventario → selección → captura consistente → transferencia → verificación → registro y retención.</mark>
+<mark>Veeam Backup & Replication, Bacula, Bareos, Commvault, Backup Exec y Data Protector son soluciones de backup</mark>. <mark>`rsync` sincroniza archivos; no equivale por sí mismo a una copia con historial</mark>. Procedimiento: <mark>inventario → selección → captura consistente → transferencia → verificación → registro y retención</mark>.
 
 BCP (Business Continuity Plan): continuidad de actividades. DRP (Disaster Recovery Plan): recuperación tecnológica tras desastre.
 
@@ -352,7 +352,7 @@ Una copia lógica por sí sola no permite PITR mediante WAL.
 | --- | --- |
 | <mark>Modelo simple</mark> | <mark>Admite copias completas o diferenciales. Carece de copias del registro y de recuperación a un instante intermedio.</mark> |
 | <mark>Modelo completo</mark> | <mark>Permite recuperar hasta un instante cubierto por una cadena de copias del registro disponible.</mark> |
-| <mark>Bulk-logged</mark> | <mark>Si una copia del registro incluye cambios de registro mínimo, solo se puede aplicar esa copia entera. Un objetivo dentro del intervalo de esa copia queda fuera del alcance de la recuperación puntual.</mark> |
+| <mark>Bulk-logged</mark> | Si una <mark>copia del registro incluye cambios de registro mínimo, solo se puede aplicar esa copia entera</mark>. Un <mark>objetivo dentro del intervalo de esa copia queda fuera del alcance de la recuperación puntual</mark>. |
 | <mark>COPY_ONLY</mark> | <mark>En una copia completa, conserva la base diferencial anterior. En una copia del registro, conserva la secuencia de copias ordinarias del registro.</mark> |
 | <mark>NORECOVERY</mark> | <mark>Deja base sin abrir para aplicar más copias.</mark> |
 | <mark>RECOVERY</mark> | <mark>Finaliza recuperación y abre base.</mark> |
@@ -382,7 +382,7 @@ Una copia lógica por sí sola no permite PITR mediante WAL.
 
 ### 5.1. Hipervisores y técnicas
 
-<mark>La <u>virtualización</u> permite presentar recursos físicos como recursos lógicos. Una **máquina virtual** (VM, Virtual Machine) recibe procesadores, memoria y dispositivos virtuales, y arranca su propio sistema operativo **invitado**. El **hipervisor** o VMM (Virtual Machine Monitor) gestiona su ejecución y el acceso al equipo **anfitrión**.</mark>
+La <mark><u>virtualización</u> permite presentar recursos físicos como recursos lógicos</mark>. Una <mark>**máquina virtual** (VM, Virtual Machine) recibe procesadores, memoria y dispositivos virtuales</mark>, y <mark>arranca su propio sistema operativo **invitado**</mark>. El <mark>**hipervisor** o VMM (Virtual Machine Monitor) gestiona su ejecución y el acceso al equipo **anfitrión**</mark>.
 
 | Tipo | Característica | Ejemplos |
 | --- | --- | --- |
@@ -489,7 +489,7 @@ Los nodos pueden ser equipos físicos o máquinas virtuales. Un mismo nodo puede
 | <mark>Aplicación publicada</mark> | <mark>Acceso remoto a aplicación sin escritorio completo.</mark> |
 | <mark>DaaS (Desktop as a Service)</mark> | <mark>Escritorio gestionado como servicio.</mark> |
 
-<mark>El connection broker selecciona y asigna escritorios o sesiones; el gateway facilita acceso externo controlado. FSLogix conserva perfiles en contenedores; los clientes ligeros delegan procesamiento al servidor. Boot storm y login storm son picos por arranques e inicios de sesión simultáneos.</mark>
+El <mark>connection broker selecciona y asigna escritorios o sesiones; el gateway facilita acceso externo controlado</mark>. <mark>FSLogix conserva perfiles en contenedores</mark>; los <mark>clientes ligeros delegan procesamiento al servidor</mark>. <mark>Boot storm y login storm son picos por arranques e inicios de sesión simultáneos</mark>.
 
 | Protocolo | Plataforma |
 | --- | --- |

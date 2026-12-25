@@ -214,7 +214,7 @@
 - c) Responder a vulnerabilidades.
 - d) Proteger el software.
 
-**31.** ¿Qué vulnerabilidad permite que contenido no confiable se interprete como script en el navegador de otro usuario?
+**31.** Una aplicación incorpora un comentario recibido del usuario a una página sin tratarlo como texto. El navegador de otro usuario llega a interpretar parte del comentario como JavaScript. Clasifique la vulnerabilidad.
 
 - a) CSRF.
 - b) XSS.
@@ -438,7 +438,7 @@
 - c) 12.
 - d) 17.
 
-**63.** ¿Qué vulnerabilidad aprovecha credenciales o sesiones activas del navegador para inducir una petición no deseada?
+**63.** Una persona mantiene iniciada la sesión en una aplicación. Una solicitud que no pretendía realizar llega desde otro sitio y la aplicación la trata como autenticada por sus credenciales o sesión activas. Identifique la vulnerabilidad.
 
 - a) SSRF.
 - b) CSRF.
@@ -473,7 +473,7 @@
 - c) `off`
 - d) `passive`
 
-**68.** ¿Qué principio exige verificar la autorización en cada acceso relevante a un recurso?
+**68.** Una aplicación comprueba el permiso de un usuario al abrir la pantalla de expedientes, pero un acceso posterior a cada expediente puede estar sometido a restricciones diferentes. Seleccione el principio de seguridad que exige verificar también esos accesos.
 
 - a) Separación de funciones.
 - b) Economía de mecanismos.
@@ -571,7 +571,7 @@
 - c) −1.
 - d) 0.
 
-**82.** ¿Qué atributo ARIA establece una región en la que los cambios pueden anunciarse a tecnologías de asistencia?
+**82.** Una página actualiza el texto de un aviso de forma dinámica, sin desplazar el foco. Se quiere que las tecnologías de asistencia puedan anunciar esos cambios. Seleccione el atributo ARIA que declara la región correspondiente.
 
 - a) `aria-current`
 - b) `aria-live`

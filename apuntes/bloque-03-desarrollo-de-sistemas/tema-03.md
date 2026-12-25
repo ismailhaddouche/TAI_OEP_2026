@@ -820,7 +820,7 @@ FROM alumno;
 | --- | --- | --- |
 | 4 | 2 | 2 |
 
-<mark>Sin `GROUP BY`, una entrada vacía produce una fila con los recuentos a cero y `SUM`, `AVG`, `MIN` y `MAX` a `NULL`. Si la entrada contiene tres filas y todas tienen `email` a `NULL`, `COUNT(*)` devuelve 3 y `COUNT(email)` devuelve 0. `AVG` divide por el número de valores no nulos y devuelve `NULL` cuando todos son nulos.</mark> Con `GROUP BY` ordinario, una entrada vacía produce cero grupos. Las extensiones de agrupación pueden generar un total general.
+<mark>Sin `GROUP BY`, una entrada vacía produce una fila con los recuentos a cero y `SUM`, `AVG`, `MIN` y `MAX` a `NULL`</mark>. <mark>Si la entrada contiene tres filas y todas tienen `email` a `NULL`, `COUNT(*)` devuelve 3 y `COUNT(email)` devuelve 0</mark>. <mark>`AVG` divide por el número de valores no nulos y devuelve `NULL` cuando todos son nulos</mark>. Con `GROUP BY` ordinario, una entrada vacía produce cero grupos. Las extensiones de agrupación pueden generar un total general.
 
 ### 5.2. GROUP BY y HAVING
 
@@ -1091,7 +1091,7 @@ La consulta intermedia devuelve 6. INSERT también puede recibir el resultado de
 
 ### 7.2. MERGE y operaciones de inserción o actualización
 
-<mark>`MERGE` compara una fuente con una tabla destino y permite aplicar acciones diferentes según la correspondencia entre filas. Las acciones admitidas dependen del SGBD. En Oracle 19c, `DELETE WHERE` dentro de la rama de actualización solo puede borrar filas que el propio `MERGE` ha actualizado y evalúa sus valores nuevos.</mark> En PostgreSQL 17, `DELETE` puede ser una acción independiente de una rama.
+<mark>`MERGE` compara una fuente con una tabla destino y permite aplicar acciones diferentes según la correspondencia entre filas</mark>. <mark>Las acciones admitidas dependen del SGBD</mark>. <mark>En Oracle 19c, `DELETE WHERE` dentro de la rama de actualización solo puede borrar filas que el propio `MERGE` ha actualizado y evalúa sus valores nuevos</mark>. En PostgreSQL 17, `DELETE` puede ser una acción independiente de una rama.
 
 El ejemplo Oracle utiliza una fuente definida mediante dos consultas a `DUAL`.
 
@@ -1302,7 +1302,7 @@ En PostgreSQL, `EXPLAIN` muestra el plan estimado. `EXPLAIN (FORMAT JSON)` devue
 
 ### 8.3. Privilegios y roles en Oracle
 
-<mark>Se distinguen privilegios de sistema (por ejemplo CREATE SESSION, CREATE TABLE, CREATE PROCEDURE) y privilegios sobre objetos (SELECT, INSERT, UPDATE, DELETE, REFERENCES, EXECUTE). Los roles agrupan privilegios. GRANT concede y REVOKE retira; debe aplicarse mínimo privilegio. En Transact-SQL, `DENY` deniega explícitamente un permiso y, como regla general, prevalece sobre una concesión obtenida por pertenencia a roles; existen excepciones documentadas, como determinados permisos de columna y propietarios de objetos.</mark>
+Se distinguen <mark>privilegios de sistema (por ejemplo CREATE SESSION, CREATE TABLE, CREATE PROCEDURE) y privilegios sobre objetos (SELECT, INSERT, UPDATE, DELETE, REFERENCES, EXECUTE)</mark>. Los <mark>roles agrupan privilegios</mark>. <mark>GRANT concede y REVOKE retira</mark>; debe aplicarse <mark>mínimo privilegio</mark>. <mark>En Transact-SQL, `DENY` deniega explícitamente un permiso y, como regla general, prevalece sobre una concesión obtenida por pertenencia a roles</mark>; existen <mark>excepciones documentadas, como determinados permisos de columna y propietarios de objetos</mark>.
 
 En Oracle Database, `CREATE USER nombre IDENTIFIED BY contraseña` crea una cuenta autenticada mediante contraseña. En una base de datos conectable (PDB), un administrador autorizado puede crear un usuario local y concederle separadamente el privilegio de conexión `CREATE SESSION`. El identificador `contraseña` representa una credencial individual segura que debe sustituirse antes de ejecutar la sentencia; la creación de la cuenta no otorga automáticamente el permiso de iniciar sesión.
 
@@ -1564,7 +1564,7 @@ ORDER BY id_alumno;
 
 #### 9.5.2. Cursores explícitos
 
-<mark>Un cursor explícito permite recorrer el resultado de una consulta fila a fila. CURSOR declara la consulta; OPEN abre el cursor y prepara el conjunto de resultados; FETCH recupera la fila siguiente en variables y CLOSE libera los recursos. En PL/SQL, un bucle FOR sobre un cursor puede gestionar automáticamente la apertura, la recuperación de filas y el cierre.</mark>
+Un <mark>cursor explícito permite recorrer el resultado de una consulta fila a fila</mark>. <mark>CURSOR declara la consulta; OPEN abre el cursor y prepara el conjunto de resultados; FETCH recupera la fila siguiente en variables y CLOSE libera los recursos</mark>. En PL/SQL, un <mark>bucle FOR sobre un cursor puede gestionar automáticamente la apertura, la recuperación de filas y el cierre</mark>.
 
 **Ciclo de vida de un cursor**
 
@@ -2258,7 +2258,7 @@ ORDER BY id_curso, id_alumno;
 | <mark>Registrar cambios automáticamente</mark> | <mark>Disparador AFTER UPDATE.</mark> |
 | <mark>Ejecutar un control periódico</mark> | <mark>Planificador de tareas.</mark> |
 
-<mark>El diseño de consultas debe partir de la unidad que representa cada fila del resultado. Una reunión puede multiplicar filas; una agregación puede reducirlas; una función de ventana puede conservarlas. La combinación correcta depende del significado solicitado, no solo de que la instrucción sea sintácticamente válida.</mark>
+El diseño de consultas debe partir de la <mark>unidad que representa cada fila del resultado</mark>. Una <mark>reunión puede multiplicar filas; una agregación puede reducirlas; una función de ventana puede conservarlas</mark>. La combinación correcta depende del significado solicitado, no solo de que la instrucción sea sintácticamente válida.
 
 ## Fuentes normativas y oficiales
 

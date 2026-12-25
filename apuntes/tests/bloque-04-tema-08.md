@@ -102,7 +102,7 @@
 - c) Brotli.
 - d) QPACK.
 
-**15.** ¿Qué directiva de Content-Security-Policy controla las fuentes de scripts permitidas?
+**15.** Una política CSP debe restringir los orígenes desde los que la página puede cargar y ejecutar scripts. Seleccione la directiva destinada específicamente a ese tipo de recurso.
 
 - a) `style-src`
 - b) `frame-src`
@@ -228,7 +228,7 @@
 - c) 429.
 - d) 503.
 
-**33.** ¿Qué tecnología distribuye contenido mediante nodos geográficamente dispersos?
+**33.** Un portal ofrece archivos grandes a usuarios de varias regiones y quiere servir copias desde nodos cercanos a cada usuario, reduciendo el recorrido hasta el servidor de origen. Seleccione la tecnología apropiada.
 
 - a) PKI.
 - b) CDN.
@@ -284,7 +284,7 @@
 - c) 415.
 - d) 406.
 
-**41.** ¿Qué extensión TLS indica el nombre del servidor solicitado?
+**41.** Un mismo servidor TLS dispone de varios sitios con certificados diferentes, asociados a distintos nombres de dominio. El cliente debe comunicar el nombre que solicita al inicio del intercambio. Seleccione la extensión que lo permite.
 
 - a) key_share.
 - b) supported_versions.
@@ -305,7 +305,7 @@
 - c) KeyUpdate.
 - d) ServerHello.
 
-**44.** ¿Qué componente de una URL se delimita mediante el signo # y se procesa normalmente en el cliente?
+**44.** Una URL contiene la referencia `https://ejemplo.test/indice#seccion2`. Indique cómo se denomina la parte `seccion2`, situada tras el signo # y procesada normalmente por el cliente.
 
 - a) Consulta.
 - b) Fragmento.
@@ -557,7 +557,7 @@
 - c) 202 Accepted.
 - d) 206 Partial Content.
 
-**80.** ¿Qué riesgo particular presentan los datos tempranos 0-RTT de TLS 1.3?
+**80.** Una aplicación contempla aceptar datos tempranos 0-RTT de TLS 1.3 para operaciones que modifican el estado. ¿Cuál es el riesgo específico que debe considerar aunque los datos viajen cifrados?
 
 - a) Repetición de solicitudes.
 - b) Ausencia obligatoria de cifrado.
@@ -613,14 +613,14 @@
 - c) MKCOL.
 - d) PROPFIND.
 
-**88.** ¿Qué directiva Cache-Control de respuesta exige validación antes de reutilizar la respuesta sin prohibir por sí misma su almacenamiento?
+**88.** Un servidor HTTP permite guardar una copia de la respuesta en caché, pero exige comprobar que siga vigente antes de utilizarla de nuevo. Seleccione la directiva Cache-Control de respuesta que expresa esa condición sin prohibir por sí misma el almacenamiento.
 
 - a) `private`
 - b) `no-store`
 - c) `public`
 - d) `no-cache`
 
-**89.** ¿Qué código HTTP indica que el cliente ha enviado demasiadas peticiones en un periodo dado?
+**89.** Una API rechaza peticiones de un cliente porque supera la frecuencia de solicitudes permitida durante un intervalo. Seleccione el código de estado HTTP correspondiente a ese motivo.
 
 - a) 413.
 - b) 409.

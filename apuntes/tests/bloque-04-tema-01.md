@@ -214,7 +214,7 @@
 - c) LTS
 - d) RTM
 
-**31.** ¿Qué orden APT elimina un paquete y sus archivos de configuración gestionados por el paquete?
+**31.** En Debian se quiere desinstalar un paquete y eliminar también los archivos de configuración que gestiona ese paquete, sin limitarse a retirar sus ejecutables. Seleccione la orden de APT adecuada.
 
 - a) `apt remove`
 - b) `apt clean`
@@ -298,7 +298,7 @@
 - c) `/etc/fstab`
 - d) `/etc/mtab`
 
-**43.** ¿Qué tecnología de Windows controla la elevación de privilegios administrativos de aplicaciones?
+**43.** En Windows, un usuario de una cuenta administradora ejecuta una aplicación con el token filtrado habitual. Al solicitar privilegios de administración, recibe una petición de consentimiento para elevarlos. Seleccione la tecnología que regula esa elevación.
 
 - a) DFS
 - b) WSUS
@@ -326,14 +326,14 @@
 - c) `HKEY_CURRENT_CONFIG`
 - d) `HKEY_CLASSES_ROOT`
 
-**47.** ¿Qué entorno de Windows se destina específicamente a la recuperación y proporciona herramientas de reparación del inicio?
+**47.** Un equipo Windows no inicia correctamente y se necesita utilizar las herramientas de reparación sin entrar en el escritorio normal. Seleccione el entorno diseñado para esa recuperación.
 
 - a) Windows PE
 - b) Windows Admin Center
 - c) Windows RE
 - d) Windows Terminal
 
-**48.** ¿Qué fichero SSH contiene habitualmente las claves públicas autorizadas para autenticarse como un usuario en el servidor?
+**48.** En un servidor SSH se quiere permitir que un usuario se autentique con una clave pública determinada. Seleccione el fichero habitual de la cuenta del servidor donde se incorpora esa clave pública autorizada.
 
 - a) `~/.ssh/authorized_keys`
 - b) `~/.ssh/known_hosts`
@@ -382,7 +382,7 @@
 - c) Vagrant.
 - d) Ansible.
 
-**55.** ¿Qué comando enumera dispositivos de bloques e información sobre sus sistemas de archivos?
+**55.** En Linux se necesitan identificar los dispositivos de bloques, los tipos de sistemas de archivos y sus UUID antes de montar un volumen. Seleccione la orden adecuada.
 
 - a) `lspci`
 - b) `ps aux`
@@ -445,7 +445,7 @@
 - c) `lsmod`.
 - d) `depmod`.
 
-**64.** ¿Qué comando consulta las dependencias de bibliotecas dinámicas de un ejecutable confiable?
+**64.** Antes de desplegar un ejecutable de confianza en Linux se quiere comprobar de qué bibliotecas compartidas depende. Seleccione la utilidad que permite consultarlas.
 
 - a) `ldd`
 - b) `lsmod`
@@ -550,7 +550,7 @@
 - c) Windows Hello
 - d) Windows RE
 
-**79.** ¿Qué propiedad describe una operación de configuración que puede repetirse sin producir cambios adicionales innecesarios una vez alcanzado el estado deseado?
+**79.** Un administrador ejecuta dos veces la misma automatización de configuración y, en la segunda ejecución, no cambia nada porque el sistema ya coincide con el estado deseado. Esa propiedad se denomina:
 
 - a) Mutabilidad.
 - b) Concurrencia.

@@ -403,7 +403,7 @@
 - c) Long polling.
 - d) WebSocket como intercambio de tramas.
 
-**58.** ¿Qué diferencia existe entre una capa lógica y un nivel de despliegue (tier)?
+**58.** Un sistema separa presentación, negocio y datos en el código, pero despliega todos esos componentes en una única máquina virtual. Señale la diferencia entre capa lógica y nivel de despliegue que permite describirlo correctamente.
 
 - a) La capa agrupa responsabilidades; el nivel separa entornos de ejecución.
 - b) La capa lógica y el nivel de despliegue coinciden con la misma separación entre equipos.
@@ -487,7 +487,7 @@
 - c) XAML.
 - d) ADO.NET.
 
-**70.** ¿Qué mecanismo optimiza la transmisión de contenido binario lógico de mensajes SOAP mediante XOP y paquetes MIME?
+**70.** Un servicio SOAP intercambia documentos binarios voluminosos y se quiere evitar que toda su representación en base64 viaje escrita dentro del XML manteniendo el modelo lógico del mensaje. Indique el mecanismo de optimización basado en XOP que permite realizarlo.
 
 - a) WS-Policy.
 - b) WADL.
@@ -529,7 +529,7 @@
 - c) Content-Type.
 - d) Content-Length.
 
-**76.** ¿Qué elemento de WSDL 1.1 asocia un binding con una dirección de acceso?
+**76.** Una descripción WSDL 1.1 ya contiene la definición abstracta de las operaciones y un `binding`. Para indicar una dirección concreta en la que se encuentra disponible ese binding, se añade al servicio el elemento:
 
 - a) `types`
 - b) `definitions`
@@ -669,7 +669,7 @@
 - c) Message Store.
 - d) DNS resolver.
 
-**96.** ¿Qué claim registrado de JWT identifica a los destinatarios previstos del token?
+**96.** Una API recibe un JWT bien formado y firmado, pero emitido para otra API. Para rechazarlo por no ser uno de sus destinatarios previstos, comprueba el valor del claim:
 
 - a) `iss`
 - b) `iat`

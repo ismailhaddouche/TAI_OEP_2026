@@ -14,7 +14,7 @@ El EBEP regula las <mark>clases de personal (arts. 8–13)</mark>, los <mark>der
 
 ### 1.3. Objeto, fundamentos y ámbito (arts. 1–7)
 
-<mark>El EBEP se aplica a la Administración General del Estado (AGE), comunidades autónomas, Ceuta y Melilla, entidades locales, organismos y entidades de derecho público vinculados o dependientes y universidades públicas.</mark> El personal del art. 4, como el de Justicia o las Fuerzas Armadas, se rige directamente por el EBEP cuando así lo disponga su legislación específica. El personal laboral se rige por la legislación laboral, los convenios y los preceptos del EBEP que le resulten aplicables.
+El <mark>EBEP se aplica a la Administración General del Estado (AGE), comunidades autónomas, Ceuta y Melilla, entidades locales, organismos y entidades de derecho público vinculados o dependientes y universidades públicas</mark>. El personal del art. 4, como el de Justicia o las Fuerzas Armadas, se rige directamente por el EBEP cuando así lo disponga su legislación específica. El personal laboral se rige por la legislación laboral, los convenios y los preceptos del EBEP que le resulten aplicables.
 
 ### 1.4. Clases de empleados públicos (arts. 8–12) y personal directivo (art. 13)
 
@@ -36,7 +36,7 @@ El EBEP regula las <mark>clases de personal (arts. 8–13)</mark>, los <mark>der
 | <mark>Programa temporal</mark> | <mark>**3 años**, ampliables **12 meses** por ley de función pública.</mark> |
 | <mark>Exceso o acumulación de tareas</mark> | <mark>**9 meses dentro de 18 meses**.</mark> |
 
-<mark>Si se publica la convocatoria de la vacante antes de los tres años y se resuelve en plazo, el interino puede seguir hasta su resolución. Si se declara desierta, puede haber nuevo nombramiento interino.</mark> El incumplimiento del máximo genera, con las salvedades de la DA 17.ª, **20 días de retribuciones fijas por año**, hasta **12 mensualidades**.
+Si se publica la <mark>convocatoria de la vacante antes de los tres años y se resuelve en plazo</mark>, el <mark>interino puede seguir hasta su resolución</mark>. <mark>Si se declara desierta, puede haber nuevo nombramiento interino</mark>. El incumplimiento del máximo genera, con las salvedades de la DA 17.ª, **20 días de retribuciones fijas por año**, hasta **12 mensualidades**.
 
 #### 1.4.2. Personal eventual y directivo profesional
 
@@ -80,7 +80,7 @@ La jubilación puede ser voluntaria, forzosa o por incapacidad permanente. El ar
 
 ### 2.1. Derechos individuales (art. 14)
 
-<mark>El art. 14 reconoce, entre otros, la **inamovilidad en la condición de funcionario de carrera**, el desempeño efectivo de funciones, la carrera y promoción, la retribución, la formación, las vacaciones y permisos, la conciliación y la protección de la salud, la intimidad y la desconexión digital.</mark>
+El art. 14 reconoce, entre otros, la <mark>**inamovilidad en la condición de funcionario de carrera**</mark>, el desempeño efectivo de funciones, la <mark>carrera y promoción</mark>, la retribución, <mark>la formación, las vacaciones y permisos, la conciliación</mark> y la protección de la salud, la <mark>intimidad y la desconexión digital</mark>.
 
 ### 2.2. Derechos individuales ejercidos colectivamente (art. 15)
 
@@ -94,7 +94,7 @@ La jubilación puede ser voluntaria, forzosa o por incapacidad permanente. El ar
 | <mark>Complementarias (art. 24)</mark> | <mark>Carrera alcanzada, características del puesto, rendimiento y servicios extraordinarios.</mark> |
 | <mark>Pagas extraordinarias (art. 22.4)</mark> | <mark>**2 al año**. Incluyen una mensualidad de básicas y las complementarias, salvo rendimiento y servicios extraordinarios (art. 24.c–d).</mark> |
 
-<mark>Los interinos perciben básicas, pagas extraordinarias y complementarias en los términos del art. 25. La deducción por jornada no realizada o huelga carece de carácter sancionador (art. 30).</mark>
+Los <mark>interinos perciben básicas, pagas extraordinarias y complementarias</mark> en los términos del art. 25. La <mark>deducción por jornada no realizada o huelga carece de carácter sancionador</mark> (art. 30).
 
 ### 2.4. Negociación colectiva, representación y participación (arts. 31–46)
 
@@ -143,7 +143,7 @@ La AGE concede **23, 24, 25 y 26 días hábiles** de vacaciones al cumplir **15,
 | <mark>Asuntos particulares</mark> | <mark>**6 días** al año.</mark> |
 | <mark>Matrimonio o pareja de hecho registrada o formalizada en documento público</mark> | <mark>**15 días**.</mark> |
 
-<mark>El art. 48 prevé también permisos para exámenes, funciones sindicales, deber inexcusable, conciliación, trámites prenatales o de adopción, donación de órganos o tejidos y el día de la prestación de ayuda para morir en el supuesto del art. 48.n.</mark>
+El art. 48 prevé también permisos para <mark>exámenes, funciones sindicales, deber inexcusable, conciliación</mark>, trámites prenatales o de adopción, <mark>donación de órganos o tejidos y el día de la prestación de ayuda para morir en el supuesto del art. 48.n</mark>.
 
 ### 2.7. Permisos de conciliación y protección (art. 49)
 
@@ -156,7 +156,7 @@ La AGE concede **23, 24, 25 y 26 días hábiles** de vacaciones al cumplir **15,
 
 Nacimiento, adopción, guarda con fines de adopción o acogimiento. Los tramos flexibles se disfrutan por semanas completas y, si son interrumpidos, requieren **15 días** de preaviso. La semana adicional del RDL 42/2026, dos en monoparentalidad, corresponde a hechos desde el **26 de noviembre de 2026** y se puede solicitar desde el **1 de marzo de 2027**. Las dos semanas hasta los ocho años del RDL 9/2025, cuatro en monoparentalidad, se pueden solicitar desde el **1 de enero de 2026** para hechos desde el **2 de agosto de 2024**.
 
-<mark>El <u>permiso parental</u> es individual, intransferible y no retribuido. Dura hasta **8 semanas** y se puede disfrutar hasta que el menor cumpla **8 años**, con preaviso de **15 días**.</mark> El art. 49 también regula los permisos por violencia de género o sexual, cuidado por cáncer u otra enfermedad grave y víctimas del terrorismo. Por violencia de género o sexual se mantiene la retribución íntegra si la reducción es de **un tercio o menos**. El cuidado por cáncer u otra enfermedad grave permite reducir al menos **la mitad** de la jornada con retribución íntegra, hasta los **23 años** o **26** con discapacidad de al menos el **65 %**, si se cumplen los requisitos legales.
+El <mark><u>permiso parental</u> es individual, intransferible y no retribuido</mark>. Dura <mark>hasta **8 semanas**</mark> y se puede disfrutar <mark>hasta que el menor cumpla **8 años**, con preaviso de **15 días**</mark>. El art. 49 también regula los permisos por violencia de género o sexual, cuidado por cáncer u otra enfermedad grave y víctimas del terrorismo. Por violencia de género o sexual se mantiene la retribución íntegra si la reducción es de **un tercio o menos**. El cuidado por cáncer u otra enfermedad grave permite reducir al menos **la mitad** de la jornada con retribución íntegra, hasta los **23 años** o **26** con discapacidad de al menos el **65 %**, si se cumplen los requisitos legales.
 
 ### 2.8. Deberes y código de conducta (arts. 52–54)
 
@@ -189,7 +189,7 @@ Nacimiento, adopción, guarda con fines de adopción o acogimiento. Los tramos f
 
 ### 3.2. Procedimientos ordinarios de provisión (arts. 78–80)
 
-<mark>El <u>ingreso</u> da acceso a un cuerpo o escala. La <u>provisión</u> asigna un puesto a quien reúne sus requisitos. Concurso y libre designación exigen **convocatoria pública** e igualdad, mérito y capacidad.</mark>
+El <mark><u>ingreso</u> da acceso a un cuerpo o escala</mark>. La <mark><u>provisión</u> asigna un puesto a quien reúne sus requisitos</mark>. <mark>Concurso y libre designación exigen **convocatoria pública** e igualdad, mérito y capacidad</mark>.
 
 | Elemento | Concurso | Libre designación |
 | --- | --- | --- |
@@ -199,7 +199,7 @@ Nacimiento, adopción, guarda con fines de adopción o acogimiento. Los tramos f
 
 #### 3.2.1. Concurso en la AGE (RD 364/1995, arts. 39–50)
 
-En los concursos de la AGE, el plazo de solicitud es de **15 días hábiles** desde el día siguiente a la publicación. <mark>Salvo excepción, hay que permanecer **2 años** en el destino definitivo antes de concursar. El plazo ordinario de resolución es de **2 meses** desde que termina el de solicitudes.</mark> La toma de posesión se realiza en **3 días hábiles** si no hay cambio de residencia ni reingreso, y en **1 mes** en caso contrario. La remoción exige expediente contradictorio (art. 50 RD 364/1995).
+En los concursos de la AGE, el plazo de solicitud es de **15 días hábiles** desde el día siguiente a la publicación. <mark>Salvo excepción, hay que permanecer **2 años** en el destino definitivo antes de concursar</mark>. El <mark>plazo ordinario de resolución es de **2 meses** desde que termina el de solicitudes</mark>. La toma de posesión se realiza en **3 días hábiles** si no hay cambio de residencia ni reingreso, y en **1 mes** en caso contrario. La remoción exige expediente contradictorio (art. 50 RD 364/1995).
 
 #### 3.2.2. Libre designación en la AGE (RD 364/1995, arts. 51–58)
 
@@ -334,7 +334,7 @@ Intervalos de puestos hasta el desarrollo reglamentario (DT 6.ª RDL 6/2023).
 | <mark>Violencia de género o sexual</mark> | <mark>Sin mínimo previo ni permanencia mínima. Reserva de **6 meses**, con prórrogas judicialmente necesarias de **3 meses** hasta **18**.</mark> | <mark>Cómputo para antigüedad, carrera y Seguridad Social durante la reserva. Retribuciones íntegras y prestaciones familiares, en su caso, los **2 primeros meses**.</mark> |
 | <mark>Violencia terrorista</mark> | <mark>Daños o amenazas reconocidos por Interior o sentencia firme. Mientras se precise protección o asistencia.</mark> | <mark>Misma protección que en la excedencia por violencia de género o sexual.</mark> |
 
-<mark>**Cuidado.** Un período por causante. Un nuevo causante pone fin al período anterior. Puede limitarse el disfrute simultáneo por dos funcionarios por razones justificadas del servicio.</mark>
+**Cuidado.** <mark>Un período por causante. Un nuevo causante pone fin al período anterior</mark>. <mark>Puede limitarse el disfrute simultáneo por dos funcionarios por razones justificadas del servicio</mark>.
 
 #### 5.4.1. Situaciones adicionales y especialidades de la AGE (RD 365/1995)
 
@@ -376,7 +376,7 @@ El RD 365/1995 regula para la AGE la excedencia por prestación de servicios en 
 
 ### 6.4. Actividades exceptuadas (art. 19)
 
-<mark>El art. 19 exceptúa la administración del patrimonio personal o familiar, con los límites del art. 12, la participación en tribunales selectivos, determinadas funciones docentes y la producción artística, científica o técnica ajena a una relación de empleo o servicios.</mark> Los cursos o conferencias en centros oficiales de formación están exceptuados cuando carecen de habitualidad y no exceden de **75 horas al año**. También se prevén colaboraciones ocasionales y cargos no remunerados en mutualidades o patronatos de funcionarios.
+El art. 19 exceptúa la <mark>administración del patrimonio personal o familiar, con los límites del art. 12</mark>, la <mark>participación en tribunales selectivos, determinadas funciones docentes</mark> y la <mark>producción artística, científica o técnica ajena a una relación de empleo o servicios</mark>. Los cursos o conferencias en centros oficiales de formación están exceptuados cuando carecen de habitualidad y no exceden de **75 horas al año**. También se prevén colaboraciones ocasionales y cargos no remunerados en mutualidades o patronatos de funcionarios.
 
 ### 6.5. Incumplimiento
 
@@ -438,13 +438,13 @@ El RD 33/1986 incluye como faltas graves el abuso de autoridad, la perturbación
 
 #### 7.5.1. Fases y plazos en la AGE (RD 33/1986)
 
-En la AGE, el RD 33/1986 prevé incoación de oficio y nombramiento de instructor. El pliego de cargos se formula en **1 mes**, ampliable por causa justificada. La contestación dispone de **10 días** y la prueba de **1 mes**. <mark>Sigue la propuesta, la audiencia y la resolución por el órgano competente. El plazo total ordinario de resolución y notificación es de **12 meses** (DA 29.ª de la Ley 14/2000).</mark>
+En la AGE, el RD 33/1986 prevé incoación de oficio y nombramiento de instructor. El pliego de cargos se formula en **1 mes**, ampliable por causa justificada. La contestación dispone de **10 días** y la prueba de **1 mes**. Sigue la <mark>propuesta, la audiencia y la resolución por el órgano competente</mark>. El <mark>plazo total ordinario de resolución y notificación es de **12 meses**</mark> (DA 29.ª de la Ley 14/2000).
 
 ## 8. Transparencia, acceso a la información pública y buen gobierno
 
 ### 8.1. Estructura de la Ley 19/2013
 
-<mark>El título I de la Ley 19/2013 regula los sujetos obligados, la publicidad activa (arts. 5–11) y el acceso previa solicitud (arts. 12–24). El título II regula el buen gobierno y el III, el Consejo de Transparencia y Buen Gobierno (CTBG).</mark>
+El <mark>título I de la Ley 19/2013 regula los sujetos obligados, la publicidad activa (arts. 5–11) y el acceso previa solicitud (arts. 12–24)</mark>. El <mark>título II regula el buen gobierno y el III, el Consejo de Transparencia y Buen Gobierno (CTBG)</mark>.
 
 ### 8.2. Ámbito subjetivo (arts. 2–4)
 
@@ -465,7 +465,7 @@ La <mark><u>publicidad activa</u> obliga a difundir información de oficio, peri
 
 ### 8.4. Derecho de acceso a la información pública (arts. 12–16)
 
-<mark>Todas las personas tienen derecho de acceso, conforme al art. 105.b CE. Es información pública el contenido o documento, en cualquier formato o soporte, que obre en poder de un sujeto obligado y haya sido elaborado o adquirido en ejercicio de sus funciones.</mark>
+<mark>Todas las personas tienen derecho de acceso</mark>, conforme al art. 105.b CE. Es información pública el <mark>contenido o documento, en cualquier formato o soporte, que obre en poder de un sujeto obligado y haya sido elaborado o adquirido en ejercicio de sus funciones</mark>.
 
 #### 8.4.1. Límites (art. 14)
 
@@ -492,7 +492,7 @@ La aplicación debe ser justificada y proporcionada, atendiendo al caso concreto
 
 | Fase | Actuación y plazo |
 | --- | --- |
-| <mark>Solicitud (17)</mark> | <mark>Dirigida al titular del órgano que posee la información. Identidad, información solicitada, dirección de contacto preferentemente electrónica y modalidad de acceso preferida. No es obligatorio motivar.</mark> |
+| <mark>Solicitud (17)</mark> | Dirigida al <mark>titular del órgano que posee la información</mark>. <mark>Identidad, información solicitada, dirección de contacto preferentemente electrónica y modalidad de acceso preferida</mark>. <mark>No es obligatorio motivar.</mark> |
 | <mark>Inadmisión (18)</mark> | <mark>Resolución motivada por alguna de las causas legales enumeradas en 8.5.1.</mark> |
 | <mark>Remisión (19.1 y 4)</mark> | <mark>Al órgano competente si se conoce, informando al solicitante; si la información fue elaborada principalmente por otro sujeto, se remite a este para decidir.</mark> |
 | <mark>Concreción (19.2)</mark> | <mark>Si no se identifica suficientemente la información, 10 días para concretar; suspensión del plazo y advertencia de desistimiento.</mark> |

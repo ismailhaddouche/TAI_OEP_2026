@@ -345,7 +345,7 @@ Apache: `/etc/apache2/apache2.conf` (Debian) o `/etc/httpd/conf/httpd.conf` (RHE
 | Automated Device Enrollment | Inscripción automática de dispositivos corporativos. |
 | DFU (Device Firmware Update) | Modo de restauración de bajo nivel. |
 
-<mark>Finder (macOS), Apple Devices (Windows) e iTunes en entornos antiguos permiten actualizar, respaldar y restaurar. El modo de recuperación permite intentar actualizar conservando datos o restaurar, con posible borrado. El acceso a root no es ordinario.</mark>
+<mark>Finder (macOS), Apple Devices (Windows) e iTunes en entornos antiguos permiten actualizar, respaldar y restaurar</mark>. El <mark>modo de recuperación permite intentar actualizar conservando datos o restaurar, con posible borrado</mark>. El acceso a root no es ordinario.
 
 ### 4.2. Android
 
@@ -392,7 +392,7 @@ Apache: `/etc/apache2/apache2.conf` (Debian) o `/etc/httpd/conf/httpd.conf` (RHE
 | <mark>EOL (End of Life)</mark> | <mark>Fin de vida.</mark> |
 | <mark>OTA (Over-the-Air)</mark> | <mark>Actualización inalámbrica.</mark> |
 
-<mark>El inventario indica qué equipos y versiones están afectados. Antes de desplegar una actualización se comprueba su compatibilidad y se prepara la copia o reversión que corresponda. Se prueba en un grupo piloto, se extiende el despliegue y se verifica que tanto la actualización como los servicios funcionan.</mark> Que el instalador termine no demuestra que las aplicaciones sigan operativas.
+El <mark>inventario indica qué equipos y versiones están afectados</mark>. Antes de desplegar una actualización se <mark>comprueba su compatibilidad y se prepara la copia o reversión</mark> que corresponda. Se <mark>prueba en un grupo piloto</mark>, se extiende el despliegue y se <mark>verifica que tanto la actualización como los servicios funcionan</mark>. Que el instalador termine no demuestra que las aplicaciones sigan operativas.
 
 | Tecnología | Función |
 | --- | --- |
@@ -413,7 +413,7 @@ Apache: `/etc/apache2/apache2.conf` (Debian) o `/etc/httpd/conf/httpd.conf` (RHE
 | <mark>Adaptativo</mark> | <mark>Ajustar ante cambios del entorno.</mark> |
 | <mark>Perfectivo</mark> | <mark>Mejorar rendimiento y operatividad.</mark> |
 
-<mark>SMART aporta indicadores para el mantenimiento predictivo de las unidades. En Linux, `fstrim` comunica los bloques libres de un sistema de archivos montado a un dispositivo que admite descarte. La [gestión interna de las unidades SSD](../bloque-02-tecnologia-basica/tema-02.md#63-unidades-de-estado-sólido-ssd) explica esta operación.</mark>
+<mark>SMART aporta indicadores para el mantenimiento predictivo de las unidades</mark>. En Linux, <mark>`fstrim` comunica los bloques libres de un sistema de archivos montado a un dispositivo que admite descarte</mark>. La [gestión interna de las unidades SSD](../bloque-02-tecnologia-basica/tema-02.md#63-unidades-de-estado-sólido-ssd) explica esta operación.
 
 ### 5.2. Automatización de sistemas
 
@@ -434,7 +434,7 @@ Apache: `/etc/apache2/apache2.conf` (Debian) o `/etc/httpd/conf/httpd.conf` (RHE
 | <mark>Terraform</mark> | <mark>Aprovisionamiento declarativo de infraestructura.</mark> |
 | <mark>StackStorm</mark> | <mark>Automatización orientada a eventos.</mark> |
 
-<mark>Vagrant crea entornos reproducibles descritos en un `Vagrantfile`. `vagrant up` prepara e inicia el entorno a través de un proveedor como VirtualBox, que aporta la virtualización. Terraform aprovisiona infraestructura; Ansible puede configurar el sistema invitado. Vagrant no es un hipervisor.</mark>
+<mark>Vagrant crea entornos reproducibles descritos en un `Vagrantfile`</mark>. <mark>`vagrant up` prepara e inicia el entorno a través de un proveedor como VirtualBox</mark>, que aporta la virtualización. <mark>Terraform aprovisiona infraestructura; Ansible puede configurar el sistema invitado</mark>. <mark>Vagrant no es un hipervisor</mark>.
 
 Ansible: SSH para Linux y WinRM o PSRP para Windows. `ansible.builtin.ping` comprueba conectividad y disponibilidad de Python en nodos Linux; no usa ICMP. `ansible-playbook --check` simula cambios compatibles; `--syntax-check` valida sintaxis. Inventario habitual: `/etc/ansible/hosts`. `ansible.cfg` configura opciones y `group_vars/` contiene variables de grupo. Estados habituales: `present`, `absent` y `latest`.
 
@@ -529,7 +529,7 @@ flowchart TD
 | <mark>GRUB / rescue / emergency</mark> | <mark>Opciones de recuperación de arranque.</mark> |
 | <mark>`systemctl status` y `journalctl -u`</mark> | <mark>Diagnóstico de servicios.</mark> |
 
-<mark>Las herramientas de reparación pueden exigir desmontar el volumen. En iOS, recuperación o DFU; en Android, modo seguro (desactiva aplicaciones de terceros en muchos equipos), recovery o restablecimiento de fábrica. Este último elimina datos del usuario.</mark>
+Las <mark>herramientas de reparación pueden exigir desmontar el volumen</mark>. En <mark>iOS, recuperación o DFU; en Android, modo seguro (desactiva aplicaciones de terceros en muchos equipos), recovery o restablecimiento de fábrica</mark>. <mark>Este último elimina datos del usuario</mark>.
 
 ### 6.3. Copias y continuidad
 

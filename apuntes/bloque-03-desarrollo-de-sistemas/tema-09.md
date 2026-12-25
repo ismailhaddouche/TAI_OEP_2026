@@ -429,7 +429,7 @@ flowchart TD
 | <mark>SonarQube</mark> | <mark>Análisis de calidad y seguridad del código y evaluación mediante umbrales de aceptación (quality gates).</mark> |
 | <mark>Argo CD</mark> | <mark>Entrega continua declarativa para Kubernetes mediante GitOps.</mark> |
 
-<mark>Los workflows de GitHub Actions se definen en `.github/workflows/`. TeamCity, Bamboo y Travis CI son otras herramientas CI/CD. GitOps declara y versiona el estado deseado y lo reconcilia automáticamente; Argo CD lo aplica a Kubernetes.</mark>
+Los <mark>workflows de GitHub Actions se definen en `.github/workflows/`</mark>. <mark>TeamCity, Bamboo y Travis CI son otras herramientas CI/CD</mark>. <mark>GitOps declara y versiona el estado deseado y lo reconcilia automáticamente; Argo CD lo aplica a Kubernetes</mark>.
 
 | Estrategia | Funcionamiento |
 | --- | --- |
@@ -472,13 +472,13 @@ Proceso: planificación, monitorización y control, análisis, diseño, implemen
 | <mark>Smoke</mark> | <mark>Comprobar de forma amplia y superficial las funciones esenciales antes de pruebas más profundas.</mark> |
 | <mark>Sanity</mark> | <mark>Comprobación rápida y focalizada de un área modificada antes de ampliar las pruebas.</mark> |
 
-<mark>E2E (End-to-End) comprueba flujos completos; pruebas de contrato verifican acuerdos consumidor-proveedor. UAT (User Acceptance Testing) verifica necesidades de negocio; aceptación también puede ser operativa, contractual o reglamentaria. Alfa: entorno controlado del desarrollador; beta: usuarios externos en contextos representativos.</mark>
+<mark>E2E (End-to-End) comprueba flujos completos; pruebas de contrato verifican acuerdos consumidor-proveedor</mark>. <mark>UAT (User Acceptance Testing) verifica necesidades de negocio</mark>; aceptación también puede ser operativa, contractual o reglamentaria. <mark>Alfa: entorno controlado del desarrollador; beta: usuarios externos en contextos representativos</mark>.
 
 Integración top-down (arriba abajo), bottom-up (abajo arriba), combinada o big bang (simultánea). Stub sustituye componente llamado; driver simula llamante.
 
 ### 5.3. Técnicas de prueba
 
-<mark>Revisar el código sin ejecutarlo es una prueba estática; ejecutarlo es una prueba dinámica. Para comprobar un requisito que admite usuarios desde los 18 años, caja negra elige edades a partir del requisito (17, 18 y 19); caja blanca examina el código y busca ejecutar ambos resultados de su condición.</mark> Caja gris parte de la perspectiva externa con conocimiento parcial del interior. Las técnicas basadas en la experiencia incluyen exploración, predicción de errores y listas de comprobación.
+<mark>Revisar el código sin ejecutarlo es una prueba estática; ejecutarlo es una prueba dinámica</mark>. Para comprobar un requisito que admite usuarios desde los 18 años, <mark>caja negra elige edades a partir del requisito (17, 18 y 19); caja blanca examina el código y busca ejecutar ambos resultados de su condición</mark>. Caja gris parte de la perspectiva externa con conocimiento parcial del interior. Las técnicas basadas en la experiencia incluyen exploración, predicción de errores y listas de comprobación.
 
 | Caja negra | Finalidad |
 | --- | --- |
@@ -753,7 +753,7 @@ flowchart TD
 
 ### 7.1. Forjas, herramientas y colaboración
 
-<mark>Una forja aloja repositorios y ofrece incidencias, revisión, automatización y permisos. Git es VCS; GitHub es plataforma. Jira, Redmine y MantisBT gestionan incidencias (no VCS); Sourcetree y TortoiseSVN son clientes gráficos; EGit integra Git en Eclipse.</mark>
+<mark>Una forja aloja repositorios y ofrece incidencias, revisión, automatización y permisos</mark>. <mark>Git es VCS; GitHub es plataforma</mark>. <mark>Jira, Redmine y MantisBT gestionan incidencias (no VCS)</mark>; <mark>Sourcetree y TortoiseSVN son clientes gráficos; EGit integra Git en Eclipse</mark>.
 
 | Plataforma | Características |
 | --- | --- |
@@ -849,7 +849,7 @@ jobs:
       - run: python -m unittest discover -s tests
 ```
 
-<mark>El workflow ejecuta pruebas Python en push y pull request; requiere los casos de prueba en el directorio tests/. Las etiquetas de versiones mayores de acciones pueden cambiar; reproducibilidad estricta requiere fijar identificadores inmutables verificados. Los fallos devuelven estado de ejecución incorrecto.</mark>
+El <mark>workflow ejecuta pruebas Python en push y pull request</mark>; requiere los casos de prueba en el directorio tests/. Las etiquetas de versiones mayores de acciones pueden cambiar; <mark>reproducibilidad estricta requiere fijar identificadores inmutables verificados</mark>. Los <mark>fallos devuelven estado de ejecución incorrecto</mark>.
 
 <mark>Release identifica entrega y puede asociar etiquetas, notas y artefactos. CHANGELOG registra cambios; CONTRIBUTING.md documenta contribuciones y CODEOWNERS responsables de rutas y revisión.</mark> Revisar dependencias, proteger secretos y aplicar permisos mínimos. Heroku, Google App Engine y AWS Elastic Beanstalk son plataformas de despliegue; OpenShift se basa en Kubernetes. No equivalen a forjas.
 

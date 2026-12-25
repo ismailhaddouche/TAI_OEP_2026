@@ -207,7 +207,7 @@
 - c) diskmgmt.msc.
 - d) eventvwr.msc.
 
-**30.** ¿Qué técnica permite acceder a registros de dispositivos mediante direcciones del espacio de memoria?
+**30.** Un controlador debe leer un registro de un periférico mediante una instrucción ordinaria de carga, porque los registros se han asignado al espacio de direcciones de memoria. Identifique la técnica utilizada.
 
 - a) Spooling.
 - b) MMIO.
@@ -242,7 +242,7 @@
 - c) Caching.
 - d) Wear leveling.
 
-**35.** ¿Qué tecnología de impresión permite reproducir simultáneamente información en formularios autocopiativos mediante impacto?
+**35.** Hay que imprimir al mismo tiempo el original de un albarán y las copias de un formulario autocopiativo multicapa. Entre las tecnologías siguientes, seleccione la apropiada por su mecanismo de impresión.
 
 - a) Térmica directa.
 - b) Inyección de tinta.
@@ -368,7 +368,7 @@
 - c) Permanece constante.
 - d) Se multiplica por ocho.
 
-**53.** ¿Qué técnica reconoce marcas realizadas en posiciones predefinidas de formularios?
+**53.** Para corregir un cuestionario en papel se quiere detectar únicamente si se han sombreado casillas cuyas posiciones se conocen de antemano. Seleccione la técnica de captura necesaria.
 
 - a) ADC.
 - b) ICR.
@@ -438,7 +438,7 @@
 - c) 730 TB.
 - d) 3650 TB.
 
-**63.** ¿Qué operación permite recuperar espacio en NAND reorganizando páginas válidas y borrando bloques?
+**63.** Un SSD conserva páginas válidas dispersas en bloques con páginas invalidadas. Para volver a disponer de bloques completos borrados, el controlador agrupa las páginas todavía válidas y recupera espacio mediante:
 
 - a) TRIM como operación de borrado físico inmediato.
 - b) Mirroring.
