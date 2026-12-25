@@ -10,6 +10,8 @@ El programa oficial de referencia es [contenido.md](contenido.md), archivo prote
 
 ### 1.1. Archivos y denominaciones
 
+Las denominaciones únicas de las secciones y volúmenes son **Apuntes, Flashcards, Tests, Supuestos, Exámenes y Resúmenes**. Usar estos nombres en el portal, los menús, las portadas, el README, las guías, los scripts, los mensajes, los artefactos y los enlaces. En texto corriente, usar sus formas en minúscula y el singular cuando se trate de un elemento (flashcard, test, supuesto, examen, resumen). No traducir flashcards ni usar denominaciones alternativas para los materiales. Los recuadros de los resúmenes y las píldoras de lectura de los apuntes no son flashcards. Conservar los términos técnicos y las citas de los exámenes oficiales sin alterarlos.
+
 En el temario completo, cada tema corresponde a un único archivo Markdown UTF-8 y cada bloque a una carpeta bajo `apuntes/`. Los materiales complementarios se guardan en `apuntes/resumenes/`, `apuntes/tests/`, `apuntes/practico/` y `apuntes/flashcards/` (apartado 21). Los números de archivo llevan dos dígitos; la numeración que se muestra al lector no lleva ceros iniciales.
 
 ```text
@@ -80,7 +82,7 @@ El ejemplo utiliza el bloque I; debe sustituirse por el bloque correspondiente c
 - El cuarto nivel se reserva para divisiones con contenido propio; no se crea para un único párrafo breve que pueda integrarse en el superior.
 - Los títulos de apartados son nominales, descriptivos y concisos. Las referencias a artículos se colocan entre paréntesis cuando ayudan a identificar la materia.
 - `## Fuentes normativas y oficiales` es siempre el último encabezado y no se numera.
-- No añadir portada independiente, índice manual, objetivos de aprendizaje, preguntas de examen, recapitulaciones repetitivas, consejos de estudio, epílogos editoriales ni fechas de creación, elaboración, actualización, revisión o consulta. Una síntesis objetiva o un esquema se admite dentro de su apartado si aclara relaciones que no resultan evidentes en el texto. No añadir fichas visuales ni imágenes de repaso al final de los temas: las fichas se mantienen exclusivamente en `apuntes/resumenes/`.
+- No añadir portada independiente, índice manual, objetivos de aprendizaje, preguntas de examen, recapitulaciones repetitivas, consejos de estudio, epílogos editoriales ni fechas de creación, elaboración, actualización, revisión o consulta. Una síntesis objetiva o un esquema se admite dentro de su apartado si aclara relaciones que no resultan evidentes en el texto. No añadir resúmenes visuales ni imágenes de repaso al final de los temas: los resúmenes se mantienen exclusivamente en `apuntes/resumenes/`.
 
 ## 2. Redacción, extensión y coherencia
 
@@ -108,7 +110,7 @@ Redactar en español, con un tono impersonal, expositivo, neutral y preciso, pro
 - No repetir en párrafos lo que ya queda plenamente explicado en una tabla o lista. El texto que acompaña a un diagrama debe aportar contexto, condiciones, interpretación o matices.
 - Tratar cada concepto en su apartado principal y remitir a él si aparece en otro lugar. Entre temas, conservar una definición mínima necesaria para la comprensión autónoma y enlazar el desarrollo correspondiente.
 - En los bloques técnicos, priorizar la definición, la distinción con conceptos cercanos y un ejemplo representativo. Conservar cálculos, tablas o sintaxis cuando sean necesarios para aplicar el programa o interpretar un ejercicio. Evitar demostraciones, catálogos y variantes de nivel universitario que no aclaren el concepto; si basta con reconocer una técnica, explicar para qué sirve y cuándo se aplica.
-- Antes de reducir o trasladar contenido, revisar las fichas, los tests y los supuestos relacionados. Si una pregunta exige memorizar un detalle prescindible, reformularla para evaluar el fundamento, sin recortar el programa oficial.
+- Antes de reducir o trasladar contenido, revisar los resúmenes, los tests y los supuestos relacionados. Si una pregunta exige memorizar un detalle prescindible, reformularla para evaluar el fundamento, sin recortar el programa oficial.
 - Mantener diferencias de extensión justificadas por el alcance de cada tema. La uniformidad no exige igual número de páginas, apartados, tablas ni diagramas.
 - Una revisión editorial no debe suprimir hechos, excepciones o referencias relevantes para conseguir una reducción arbitraria de longitud.
 - Integrar aportaciones externas de forma orgánica: incorporar el término, la definición o la distinción dentro del apartado donde se estudia el concepto. No reproducir la estructura de otro temario, ni crear epígrafes de relleno para justificar una fuente.
@@ -169,7 +171,7 @@ El código de varias líneas se incluye en bloques cercados con su lenguaje (por
 
 ### 4.1. Paleta
 
-En Apuntes, Test y Supuestos prácticos se mantiene la siguiente paleta. Las fichas de Resúmenes pueden utilizar una paleta semántica ampliada (apartado 21.3); Apuntes admite el fondo fluorescente de estudio indicado en 3.3:
+En Apuntes, Tests y Supuestos se mantiene la siguiente paleta. Los resúmenes pueden utilizar una paleta semántica ampliada (apartado 21.3); Apuntes admite el fondo fluorescente de estudio indicado en 3.3:
 
 | Función | Color |
 | --- | --- |
@@ -177,11 +179,11 @@ En Apuntes, Test y Supuestos prácticos se mantiene la siguiente paleta. Las fic
 | Encabezados secundarios, términos destacados y categorías de esquemas | Azul tinta `#174A9C` |
 | Cuerpo, bordes, flechas y texto explicativo | Negro `#000000` |
 
-El soporte habitual es blanco (`#FFFFFF`) con cuadrícula escolar tenue. Flashcards usa fondo liso blanco en los anversos y verde claro (`#DDF2E3`) en los reversos, según el apartado 21.4. El blanco y el gris neutro de la cuadrícula se reservan al fondo, no constituyen colores de contenido adicionales. Los enlaces, encabezados de tablas y términos destacados respetan la paleta. No usar degradados, sombras, rellenos de colores, fondos de aviso, ilustraciones ornamentales ni iconos decorativos. La única excepción para sombras es la distinción funcional de planos en imágenes independientes, conforme al apartado 6.2. Los ribetes y recuadros funcionales son elementos de diseño. La excepción cromática y tipográfica para las fichas de Resúmenes se regula en el apartado 21.3. En Apuntes se admite exclusivamente el fondo fluorescente amarillo semitransparente del marcado de estudio (apartado 3.3), sin alterar los colores de texto ni las medidas. No se aplica a los demás volúmenes.
+El soporte habitual es blanco (`#FFFFFF`) con cuadrícula escolar tenue. Flashcards usa fondo liso blanco en los anversos y verde claro (`#DDF2E3`) en los reversos, según el apartado 21.4. El blanco y el gris neutro de la cuadrícula se reservan al fondo, no constituyen colores de contenido adicionales. Los enlaces, encabezados de tablas y términos destacados respetan la paleta. No usar degradados, sombras, rellenos de colores, fondos de aviso, ilustraciones ornamentales ni iconos decorativos. La única excepción para sombras es la distinción funcional de planos en imágenes independientes, conforme al apartado 6.2. Los ribetes y recuadros funcionales son elementos de diseño. La excepción cromática y tipográfica para los resúmenes se regula en el apartado 21.3. En Apuntes se admite exclusivamente el fondo fluorescente amarillo semitransparente del marcado de estudio (apartado 3.3), sin alterar los colores de texto ni las medidas. No se aplica a los demás volúmenes.
 
 ### 4.2. Geometría y tipografía de impresión
 
-En Apuntes, Test y Supuestos prácticos, el Markdown es la fuente editable; las fichas de Resúmenes y los mazos de Flashcards se editan en JSON. Los valores de esta tabla son **especificaciones de presentación A4**, no propiedades de Markdown o JSON. Los cuerpos de los supuestos, las fichas y las flashcards tienen ajustes propios, descritos en el apartado 21. La maquetación solo se considera verificada tras renderizar.
+En Apuntes, Tests y Supuestos, el Markdown es la fuente editable; los resúmenes y los mazos de Flashcards se editan en JSON. Los valores de esta tabla son **especificaciones de presentación A4**, no propiedades de Markdown o JSON. Los cuerpos de los supuestos, los resúmenes y las flashcards tienen ajustes propios, descritos en el apartado 21. La maquetación solo se considera verificada tras renderizar.
 
 | Propiedad | Valor de referencia de la publicación |
 | --- | --- |
@@ -223,9 +225,9 @@ Alinear el cuerpo a la izquierda, sin justificar ni sangrar el inicio de párraf
 
 La numeración es independiente por PDF, no por tema. La portada cuenta como página 1, sin número visible. El pie lleva «TAI AGE TELEGRAM» enlazado al grupo a la izquierda en todas las páginas, incluidas portadas y solucionarios, y el número a la derecha desde la segunda página. Los encabezados de contenido identifican el bloque y el tema, cuestionario o caso cuando corresponda. Cabecera y pie ocupan sus zonas reservadas.
 
-- **Portadas** de Apuntes, Test, Supuestos prácticos, Resúmenes y Flashcards. Debajo del título y el subtítulo figuran «Producto colaborativo del grupo TAI AGE» y los enlaces a la web y Telegram. La licencia CC BY-NC-SA 4.0 incluye el enlace oficial, la atribución al grupo, el uso no comercial, la indicación de cambios y la obligación de aplicar la misma licencia o una compatible al compartir adaptaciones. El autor en los metadatos es «Grupo TAI AGE». `--sin-nota-portada` omite el subtítulo «Diseñado para el supuesto de Desarrollo».
-- **Índices:** uno propio en Apuntes, Test y Supuestos prácticos; ninguno en Resúmenes; marcadores PDF por bloque y tema en Flashcards, sin páginas adicionales de índice.
-- **Ribete:** franja horizontal superior en las páginas de estudio de Apuntes, Test (incluidos sus solucionarios), Resúmenes y Flashcards. I morado `#4F3A87`, II verde `#126458`, III azul `#214F8B`, IV granate `#8B4354`. No se añade a portadas, índices ni a Supuestos prácticos.
+- **Portadas** de Apuntes, Tests, Supuestos, Resúmenes y Flashcards. Debajo del título y el subtítulo figuran «Producto colaborativo del grupo TAI AGE» y los enlaces a la web y Telegram. La licencia CC BY-NC-SA 4.0 incluye el enlace oficial, la atribución al grupo, el uso no comercial, la indicación de cambios y la obligación de aplicar la misma licencia o una compatible al compartir adaptaciones. El autor en los metadatos es «Grupo TAI AGE». `--sin-nota-portada` omite el subtítulo «Diseñado para el supuesto de Desarrollo».
+- **Índices:** uno propio en Apuntes, Tests y Supuestos; ninguno en Resúmenes; marcadores PDF por bloque y tema en Flashcards, sin páginas adicionales de índice.
+- **Ribete:** franja horizontal superior en las páginas de estudio de Apuntes, Tests (incluidos sus solucionarios), Resúmenes y Flashcards. I morado `#4F3A87`, II verde `#126458`, III azul `#214F8B`, IV granate `#8B4354`. No se añade a portadas, índices ni a Supuestos.
 
 - Mantener los encabezados junto al primer párrafo o elemento que introducen.
 - Evitar líneas viudas y huérfanas (al menos dos líneas juntas cuando el motor lo permita).
@@ -296,7 +298,7 @@ Las imágenes independientes son recursos explicativos integrados en los apuntes
 
 - **Contexto y títulos:** aprovechar el encabezado y la explicación del apartado donde se inserta la imagen. Omitir el título dentro de la imagen cuando el contexto ya lo identifica. Si resulta imprescindible, usar una sola línea de texto sencilla, proporcionada y sin ribetes, barras laterales, subrayados decorativos, bandas, cápsulas ni iconos junto al título. Preferir un rótulo Markdown externo cuando sea necesario.
 - **Paleta:** utilizar exclusivamente negro #000000, azul tinta #174A9C, rojo #C00000 y blanco #FFFFFF. El negro predomina en dibujos, textos, contornos y conexiones; el azul tinta identifica categorías o rótulos relevantes y el rojo se reserva para el concepto principal o un énfasis informativo puntual. No utilizar colores adicionales ni grandes superficies de color.
-- **Composición:** fondo blanco, recuadros rectangulares sencillos de borde negro fino, sin rellenos de color, con separación uniforme, alineación clara y espacio en blanco proporcionado. No envolver toda la figura en un marco ornamental ni crear tarjetas de presentación. Usar resaltados discretos únicamente cuando aporten significado; evitar sombras por defecto y admitir una sombra mínima solo si distingue planos o componentes que de otro modo se confundirían.
+- **Composición:** fondo blanco, recuadros rectangulares sencillos de borde negro fino, sin rellenos de color, con separación uniforme, alineación clara y espacio en blanco proporcionado. No envolver toda la figura en un marco ornamental ni crear recuadros de presentación. Usar resaltados discretos únicamente cuando aporten significado; evitar sombras por defecto y admitir una sombra mínima solo si distingue planos o componentes que de otro modo se confundirían.
 - **Ilustraciones:** dibujos lineales minimalistas, predominantemente negros, de trazo uniforme y formas reconocibles. Cada icono debe representar un elemento real o aclarar una relación o función. Suprimir dibujos de ambientación, dispositivos genéricos junto a títulos, pictogramas redundantes, destellos, adornos, degradados, texturas, brillos y efectos tridimensionales ornamentales.
 - **Texto y relaciones:** mantener la tipografía común (Inter o Arial), con tamaños proporcionados y etiquetas breves en español. No repetir definiciones completas ya presentes en el apartado. Conservar denominaciones técnicas y símbolos normalizados. Usar flechas solo para relaciones dirigidas, no para yuxtaponer conceptos independientes. No transmitir significado exclusivamente mediante el color.
 - **Integración:** almacenar los originales en `recursos/imagenes/`, preferentemente SVG editable para dibujos técnicos o PNG cuando resulte necesario. Usar nombres descriptivos en minúsculas, sin tildes ni espacios; enlazar mediante rutas relativas Markdown y texto alternativo descriptivo. Insertar cada recurso junto a la explicación correspondiente, sin títulos duplicados, pies ornamentales ni variantes repetidas.
@@ -483,7 +485,7 @@ Representar cada disco como un dispositivo reconocible (icono vectorial o cilind
 
 En RAID 0 y RAID 1, identificar los bloques de origen y su distribución o duplicación. En RAID 4, 5 y 6, mostrar una banda por fila conceptual y un disco por columna, identificando expresamente la posición de las paridades. En RAID 10 y 0+1, delimitar los grupos y rotular RAID 0 o RAID 1 según su organización. Las conexiones deben mostrar el reparto lógico y no sugerir que los discos se copian entre sí en un orden temporal ficticio.
 
-La capacidad, discos mínimos y tolerancia a fallos se mantienen en tablas o texto del tema, evitando duplicar una ficha completa en cada figura. Cuando se explique la reconstrucción, identificar el bloque perdido y los bloques disponibles, sin representar el icono como único indicador del fallo.
+La capacidad, discos mínimos y tolerancia a fallos se mantienen en tablas o texto del tema, evitando duplicar un resumen completo en cada figura. Cuando se explique la reconstrucción, identificar el bloque perdido y los bloques disponibles, sin representar el icono como único indicador del fallo.
 
 El archivo `recursos/ejemplos/raid-1.mmd` es un ejemplo técnico editable de integración de iconos. No es una infografía ni un sustituto de los apuntes.
 
@@ -1451,20 +1453,20 @@ Las especificaciones de esta guía son obligatorias para los agentes. Las medida
 - Revisar los distractores de forma independiente: mismo ámbito conceptual, alternativas mutuamente excluyentes, longitud y precisión comparables y ausencia de absolutos gratuitos. No exigir que una respuesta dependa de haber acertado otra; los fragmentos compartidos se pueden referenciar por su número. Comprobar la clave después de cada sustitución o cambio de posición. Al cambiar una opción o reordenarla, actualizar y cotejar la clave.
 - Solucionario de una página, únicamente números y letras A/B/C/D; sin explicaciones, cálculos, bibliografía ni secciones de fuentes. Evitar que diferentes casos repitan secuencias completas de respuestas.
 
-### 21.3. Resúmenes visuales
+### 21.3. Resúmenes
 
-- Fichas en `apuntes/resumenes/bloque-NN/tema-NN.json`: una por tema y exactamente dos páginas A4 por ficha, más una portada común. No llevan índice.
+- Resumenes en `apuntes/resumenes/bloque-NN/tema-NN.json`: uno por tema y exactamente dos páginas A4 por resumen, más una portada común. No llevan índice.
 - Usar recuadros de distintos tamaños según la jerarquía de la información. Los fondos deben seguir siendo claros y permitir apreciar la cuadrícula. No saturar la página con detalles secundarios.
 - Priorizar conceptos básicos, diferencias decisivas, plazos, mayorías, condiciones y excepciones que cambien una respuesta. Contrastar con los apuntes completos, sin repetirlos ni seleccionar contenido únicamente porque apareció en un test. No recortar una regla esencial para resolver un desbordamiento: repartirla mejor o quitar redundancia.
 - **Énfasis visual exclusivo de Resúmenes.** En el texto de cada recuadro, usar `**concepto**` (negrita azul tinta `#174A9C`) para términos, tecnologías y categorías; `[[dato]]` (negrita granate `#9B2525`) para cifras, plazos, mayorías, puertos y valores decisivos; `<u>distinción</u>` (subrayado verde petróleo `#126458`) para contrastes, condiciones y excepciones relevantes. El resto del texto permanece negro. No utilizar estos colores como única señal: los datos van en negrita y las distinciones subrayadas. El marcado es local, no anidado, y no admite HTML arbitrario. No destacar frases enteras ni marcar todos los números indiscriminadamente. Se mantienen los énfasis convencionales de los otros volúmenes sin aplicarles esta paleta ampliada.
 - Distribuir los énfasis de manera selectiva, normalmente uno o dos fragmentos breves por línea. Conservar el estilo Bento, los márgenes A4, el cuerpo de 10–11 pt y la cuadrícula; ajustar primero el espaciado interior y el reparto de contenidos, no reducir el cuerpo por debajo de 10 pt. Mantener el sentido y la sintaxis literal de los términos técnicos.
-- Cada ficha contiene `id` (por ejemplo, `II.6`), `title` abreviado y dos entradas en `pages`. Cada página contiene `subtitle` y entre cinco y ocho `cards`; cada recuadro lleva `title` y `lines` (lista de textos no vacíos). El título de la ficha puede ser abreviado; el título de los apuntes y el test debe ser el oficial completo. Mantener la plantilla y verificar que no se corte texto.
+- Cada resumen contiene `id` (por ejemplo, `II.6`), `title` abreviado y dos entradas en `pages`. Cada página contiene `subtitle` y entre cinco y ocho `cards`; cada recuadro lleva `title` y `lines` (lista de textos no vacíos). El título del resumen puede ser abreviado; el título de los apuntes y el test debe ser el oficial completo. Mantener la plantilla y verificar que no se corte texto.
 
 ### 21.4. Flashcards
 
-**Inventario y esquema.** Un mazo por tema en `apuntes/flashcards/bloque-NN-tema-NN.json`: 34 archivos UTF-8 y 100 tarjetas por tema, 3.400 en total. El identificador del tema y el título oficial literal se conservan. Cada tarjeta tiene un identificador entero consecutivo del 1 al 100, un anverso (`front`) y un reverso (`back`).
+**Inventario y esquema.** Un mazo por tema en `apuntes/flashcards/bloque-NN-tema-NN.json`: 34 archivos UTF-8 y 100 flashcards por tema, 3.400 en total. El identificador del tema y el título oficial literal se conservan. Cada flashcard tiene un identificador entero consecutivo del 1 al 100, un anverso (`front`) y un reverso (`back`).
 
-Ejemplo parcial del esquema (el mazo completo siempre contiene 100 tarjetas):
+Ejemplo parcial del esquema (el mazo completo siempre contiene 100 flashcards):
 
 ```json
 {
@@ -1488,10 +1490,10 @@ Ejemplo parcial del esquema (el mazo completo siempre contiene 100 tarjetas):
 
 **Selección y auditoría.**
 
-- Distribuir las tarjetas entre los apartados del tema según su relevancia para TAI. Conservar los fundamentos y detalles preguntables antes de introducir tecnologías secundarias.
+- Distribuir las flashcards entre los apartados del tema según su relevancia para TAI. Conservar los fundamentos y detalles preguntables antes de introducir tecnologías secundarias.
 - En legislación, incluir artículos, plazos, mayorías, fechas, condiciones y excepciones pertinentes. En los bloques técnicos, priorizar también tecnologías, bibliotecas, frameworks, protocolos, comandos y estándares concretos.
 - Contrastar exactitud y vigencia con los apuntes y fuentes primarias. Utilizar recursos de terceros y mazos Anki antiguos como referencia para detectar carencias, sin copiar sus textos ni asumir su exactitud.
-- Revisar las tarjetas afectadas cuando cambien los apuntes o la normativa. Sustituir conceptos secundarios sin alterar el número de tarjetas ni sus identificadores.
+- Revisar las flashcards afectadas cuando cambien los apuntes o la normativa. Sustituir conceptos secundarios sin alterar el número de flashcards ni sus identificadores.
 
 **Validación de fuentes.** Exigir textos no vacíos, anversos únicos por tema y reversos únicos en los bloques II, III y IV. En el bloque I se permiten coincidencias justificadas por hechos distintos, como plazos o mayorías. Ejecutar `python -m scripts.pdf.validar_flashcards` y `python -m scripts.pdf.validar_fuentes`. La revisión semántica es independiente de los controles estructurales.
 
@@ -1503,17 +1505,17 @@ Ejemplo parcial del esquema (el mazo completo siempre contiene 100 tarjetas):
 | Anverso | Fondo blanco liso `#FFFFFF`, rótulo PREGUNTA, definición centrada. |
 | Reverso | Fondo verde claro liso `#DDF2E3`, rótulo RESPUESTA, término centrado. |
 | Tipografía | Texto oscuro de alto contraste, tamaño amplio adaptado al contenido. |
-| Identificación | Ribete de bloque, identificador y título del tema, mismo número de tarjeta en ambas caras, firma y número de página. |
+| Identificación | Ribete de bloque, identificador y título del tema, mismo número de flashcard en ambas caras, firma y número de página. |
 | Secuencia | Pregunta seguida inmediatamente de respuesta; sin cuadrícula ni páginas separadoras. |
 | Navegación | Marcadores PDF jerárquicos por bloque y tema, sin páginas adicionales de índice. |
-| Extensión | 6.800 páginas de tarjetas más una portada: 6.801 páginas. |
+| Extensión | 6.800 páginas de flashcards más una portada: 6.801 páginas. |
 
 Flashcards no utiliza la paleta semántica de Resúmenes. El generador comprueba el recuento, el orden de las caras, sus fondos, los marcadores y la recuperación íntegra del texto, además de los elementos comunes de estilo.
 
 ### 21.5. Verificación de la exportación
 
 - En las revisiones ordinarias de contenido, ejecutar `python -m scripts.pdf.validar_fuentes` y revisar las fuentes modificadas. No generar ni inspeccionar PDF localmente salvo solicitud expresa. Si se solicita exportar, usar el generador correspondiente; para cambios del motor, dependencias o estilo compartido, usar los cinco generadores. La [guía de edición y exportación](editar-y-exportar.md) documenta la generación local y la publicación en GitHub.
-- Cuando se revise el resultado visual de una exportación, comprobar portadas, cuadrícula, firma, ribetes, numeración e índices según el apartado 4.4. Revisar la lectura de los diagramas, el primer folio de cada enunciado afectado, la sincronización de respuestas, las dos páginas por ficha y la secuencia pregunta-respuesta de Flashcards. Las validaciones automáticas no sustituyen la revisión de exactitud ni una comprobación visual cuando cambie el diseño.
+- Cuando se revise el resultado visual de una exportación, comprobar portadas, cuadrícula, firma, ribetes, numeración e índices según el apartado 4.4. Revisar la lectura de los diagramas, el primer folio de cada enunciado afectado, la sincronización de respuestas, las dos páginas por resumen y la secuencia pregunta-respuesta de Flashcards. Las validaciones automáticas no sustituyen la revisión de exactitud ni una comprobación visual cuando cambie el diseño.
 - Para compartir los PDF publicados, usar los [enlaces directos del README](../README.md#descargar-los-cinco-pdf).
 
 ### 21.6. Anexos explicativos

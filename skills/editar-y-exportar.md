@@ -45,12 +45,12 @@ El lanzador `scripts/pdf/todos.py` llama a los cinco generadores independientes 
 | Volumen | Comando principal | Archivo de salida en `dist/` |
 | --- | --- | --- |
 | Apuntes | `python -m scripts.pdf apuntes` | `Apuntes-TAI-2026.pdf` |
-| Resúmenes | `python -m scripts.pdf resumenes` | `Resumenes-TAI-2026.pdf` |
-| Test | `python -m scripts.pdf tests` | `Test-TAI-2026.pdf` |
-| Supuestos prácticos | `python -m scripts.pdf supuestos` | `Supuestos-practicos-TAI-2026.pdf` |
 | Flashcards | `python -m scripts.pdf flashcards` | `Flashcards-TAI-2026.pdf` |
+| Tests | `python -m scripts.pdf tests` | `Tests-TAI-2026.pdf` |
+| Supuestos | `python -m scripts.pdf supuestos` | `Supuestos-TAI-2026.pdf` |
+| Resúmenes | `python -m scripts.pdf resumenes` | `Resumenes-TAI-2026.pdf` |
 
-También puedes invocar directamente los módulos `scripts.pdf.apuntes`, `scripts.pdf.resumenes`, `scripts.pdf.tests`, `scripts.pdf.supuestos` y `scripts.pdf.flashcards` mediante `python -m`.
+También puedes invocar directamente los módulos `scripts.pdf.apuntes`, `scripts.pdf.flashcards`, `scripts.pdf.tests`, `scripts.pdf.supuestos` y `scripts.pdf.resumenes` mediante `python -m`.
 
 Para generar solo Resúmenes o Flashcards, instala las dependencias de Python de `requirements.txt` y las fuentes. No necesitas instalar Pandoc, Node.js ni el navegador Chromium.
 - `python -m scripts.pdf --help` muestra las opciones para cambiar la carpeta de salida, omitir el subtítulo de la portada o indicar un navegador o directorio de fuentes.
@@ -69,10 +69,10 @@ python -m scripts.pdf.validar_fuentes
 | Fuente | Inventario y comprobaciones |
 | --- | --- |
 | Apuntes | 34 temas, títulos, cabeceras, inventario, etiquetas de código y rutas de imágenes Markdown. |
-| Test | 34 cuestionarios de 100 preguntas, alternativas y claves, duplicados literales entre tests y entre 15 y 35 claves de cada letra por test. |
-| Resúmenes | 34 fichas JSON; dos páginas con cinco a ocho recuadros por página. |
+| Flashcards | 34 mazos de 100 flashcards, título literal, ID consecutivo, anversos únicos en todo el banco y reversos únicos en los bloques técnicos. |
+| Tests | 34 cuestionarios de 100 preguntas, alternativas y claves, duplicados literales entre tests y entre 15 y 35 claves de cada letra por test. |
 | Supuestos | 15 casos de 20 preguntas, alternativas y solucionarios con entre tres y siete claves de cada letra por caso. |
-| Flashcards | 34 mazos de 100 tarjetas, título literal, ID consecutivo, anversos únicos en todo el banco y reversos únicos en los bloques técnicos. |
+| Resúmenes | 34 resúmenes JSON; dos páginas con cinco a ocho recuadros por página. |
 | Anexos explicativos | Inventario obligatorio de 34 anexos de test con 100 explicaciones por tema y 20 explicaciones por supuesto. Orden, concordancia con las claves y enlaces válidos al apartado citado en cada explicación. |
 
 El validador general rechaza archivos inesperados de los formatos previstos e imágenes sin referencia en `recursos/imagenes/`. GitHub Actions lo ejecuta antes de instalar las dependencias de exportación.
@@ -83,12 +83,12 @@ El validador general rechaza archivos inesperados de los formatos previstos e im
 
 | Material | Ruta del anexo | Cobertura |
 | --- | --- | --- |
-| Test por tema | `apuntes/tests/explicaciones/bloque-NN-tema-NN.md` | 34 anexos obligatorios con 100 respuestas explicadas cada uno. |
+| Tests por tema | `apuntes/tests/explicaciones/bloque-NN-tema-NN.md` | 34 anexos obligatorios con 100 respuestas explicadas cada uno. |
 | Supuesto práctico | `apuntes/practico/explicaciones/supuesto-NN.md` | Veinte explicaciones por cada uno de los quince casos. |
 
 Conserva el número de la pregunta y la letra del solucionario. Si cambia la clave, actualiza también la letra del encabezado del anexo. Revisa la justificación y sigue el enlace al apartado de los apuntes para comprobar que respalda la respuesta. [Convenciones de los anexos](estilo.md#216-anexos-explicativos).
 
-Ejecuta `python -m scripts.pdf.validar_fuentes` desde la raíz para comprobar el inventario, la cobertura, las claves y los enlaces. Los generadores añaden los anexos al final de `Test-TAI-2026.pdf` y `Supuestos-practicos-TAI-2026.pdf`, con una entrada en el índice por tema o supuesto. GitHub Actions fija los enlaces al commit de la exportación. En local apuntan por defecto a `main` del repositorio original; para un fork define `GITHUB_REPOSITORY` y `GITHUB_SHA` como se indica en el [README](../README.md#parámetros-que-se-deben-adaptar). La configuración está centralizada en [scripts/configuracion.py](../scripts/configuracion.py).
+Ejecuta `python -m scripts.pdf.validar_fuentes` desde la raíz para comprobar el inventario, la cobertura, las claves y los enlaces. Los generadores añaden los anexos al final de `Tests-TAI-2026.pdf` y `Supuestos-TAI-2026.pdf`, con una entrada en el índice por tema o supuesto. GitHub Actions fija los enlaces al commit de la exportación. En local apuntan por defecto a `main` del repositorio original; para un fork define `GITHUB_REPOSITORY` y `GITHUB_SHA` como se indica en el [README](../README.md#parámetros-que-se-deben-adaptar). La configuración está centralizada en [scripts/configuracion.py](../scripts/configuracion.py).
 
 ## Dónde cambiar cada cosa
 
@@ -99,13 +99,13 @@ Ejecuta `python -m scripts.pdf.validar_fuentes` desde la raíz para comprobar el
 | Enunciados, diagramas y claves de los supuestos | `apuntes/practico/` |
 | Anexos explicativos de tests | `apuntes/tests/explicaciones/` |
 | Anexos explicativos de supuestos | `apuntes/practico/explicaciones/` |
-| Fichas visuales | `apuntes/resumenes/bloque-*/tema-*.json` |
+| Resúmenes | `apuntes/resumenes/bloque-*/tema-*.json` |
 | Flashcards | `apuntes/flashcards/bloque-NN-tema-NN.json` |
 | Diseño y comprobaciones de las flashcards | `scripts/pdf/flashcards.py` |
 | Estilo general | `recursos/estilo.css` |
 | Texto y enlaces de portada, firma, ribetes y cuadrícula | `scripts/pdf/estilo/` |
 | Motor común de Markdown, Mermaid e índices | `scripts/pdf/motor_markdown.py` |
-| Diseño y comprobaciones de las fichas | `scripts/pdf/resumenes.py` |
+| Diseño y comprobaciones de los resúmenes | `scripts/pdf/resumenes.py` |
 | Inventario de temas, bloques y supuestos | `scripts/pdf/programa.py` |
 | Validación de fuentes | `scripts/pdf/validar_fuentes.py`, `scripts/pdf/validar_tests.py`, `scripts/pdf/validar_flashcards.py` |
 | Publicación en Releases | `.github/workflows/exportar-pdf.yml` |
@@ -130,7 +130,7 @@ Cada mazo sigue el esquema de [estilo.md, apartado 21.4](estilo.md#214-flashcard
 
 ### Maquetación de flashcards
 
-El volumen Flashcards usa A4 vertical, portada común, ribetes de bloque, firma y numeración propia. Cada tarjeta ocupa dos páginas consecutivas: anverso blanco con la definición y reverso verde claro con el término, centrados y con tipografía grande. No hay cuadrícula ni páginas separadoras entre tarjetas. El índice de marcadores del visor permite saltar a cualquiera de los 34 temas sin añadir páginas. En total: 3.400 tarjetas, 6.800 páginas de contenido y una portada. El generador comprueba el número de páginas, el orden, la lectura íntegra del texto, los marcadores y los elementos comunes antes de sustituir el PDF anterior.
+El volumen Flashcards usa A4 vertical, portada común, ribetes de bloque, firma y numeración propia. Cada flashcard ocupa dos páginas consecutivas: anverso blanco con la definición y reverso verde claro con el término, centrados y con tipografía grande. No hay cuadrícula ni páginas separadoras entre flashcards. El índice de marcadores del visor permite saltar a cualquiera de los 34 temas sin añadir páginas. En total: 3.400 flashcards, 6.800 páginas de contenido y una portada. El generador comprueba el número de páginas, el orden, la lectura íntegra del texto, los marcadores y los elementos comunes antes de sustituir el PDF anterior.
 
 ## Comprobar una publicación
 
@@ -141,6 +141,6 @@ El volumen Flashcards usa A4 vertical, portada común, ribetes de bloque, firma 
 
 Si falla la validación, corrige el archivo y vuelve a ejecutar los controles de fuentes. Si falla la exportación, revisa el mensaje del generador y las dependencias. Si falla la publicación, comprueba los registros del trabajo `publicar` y el estado de la release. No publiques una versión parcial ni edites los PDF generados como sustituto de corregir las fuentes. La versión anterior permanece disponible hasta que una nueva release completa se publica.
 
-## Apps de apuntes, tests, supuestos prácticos, flashcards y exámenes oficiales
+## Apps de apuntes, flashcards, tests, supuestos prácticos y exámenes oficiales
 
 La [guía de las apps](app-web.md) describe la prueba en local y su publicación conjunta en GitHub Pages. Los exámenes oficiales se distribuyen como archivo histórico JSON y app; no forman un sexto PDF.

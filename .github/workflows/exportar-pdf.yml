@@ -55,18 +55,25 @@ jobs:
           path: dist/Apuntes-TAI-2026.pdf
           if-no-files-found: error
           retention-days: 30
-      - name: Subir PDF de Test
+      - name: Subir PDF de Flashcards
         uses: actions/upload-artifact@v4
         with:
-          name: Test-TAI-2026
-          path: dist/Test-TAI-2026.pdf
+          name: Flashcards-TAI-2026
+          path: dist/Flashcards-TAI-2026.pdf
           if-no-files-found: error
           retention-days: 30
-      - name: Subir PDF de Supuestos prácticos
+      - name: Subir PDF de Tests
         uses: actions/upload-artifact@v4
         with:
-          name: Supuestos-practicos-TAI-2026
-          path: dist/Supuestos-practicos-TAI-2026.pdf
+          name: Tests-TAI-2026
+          path: dist/Tests-TAI-2026.pdf
+          if-no-files-found: error
+          retention-days: 30
+      - name: Subir PDF de Supuestos
+        uses: actions/upload-artifact@v4
+        with:
+          name: Supuestos-TAI-2026
+          path: dist/Supuestos-TAI-2026.pdf
           if-no-files-found: error
           retention-days: 30
       - name: Subir PDF de Resúmenes
@@ -74,14 +81,6 @@ jobs:
         with:
           name: Resumenes-TAI-2026
           path: dist/Resumenes-TAI-2026.pdf
-          if-no-files-found: error
-          retention-days: 30
-
-      - name: Subir PDF de Flashcards
-        uses: actions/upload-artifact@v4
-        with:
-          name: Flashcards-TAI-2026
-          path: dist/Flashcards-TAI-2026.pdf
           if-no-files-found: error
           retention-days: 30
 
@@ -119,10 +118,10 @@ jobs:
 
           archivos=(
             dist/Apuntes-TAI-2026.pdf
-            dist/Resumenes-TAI-2026.pdf
-            dist/Test-TAI-2026.pdf
-            dist/Supuestos-practicos-TAI-2026.pdf
             dist/Flashcards-TAI-2026.pdf
+            dist/Tests-TAI-2026.pdf
+            dist/Supuestos-TAI-2026.pdf
+            dist/Resumenes-TAI-2026.pdf
           )
           for archivo in "${archivos[@]}"; do
             if [[ ! -s "$archivo" ]]; then
@@ -140,7 +139,7 @@ jobs:
           else
             gh release create "$etiqueta" --draft --target "$GITHUB_SHA" \
               --title "Material TAI 2026 · ${GITHUB_SHA:0:7}" \
-              --notes "Apuntes, Resúmenes, Test, Supuestos prácticos y Flashcards del Grupo TAI AGE."
+              --notes "Apuntes, Flashcards, Tests, Supuestos y Resúmenes del Grupo TAI AGE."
           fi
 
           gh release upload "$etiqueta" --clobber "${archivos[@]}"

@@ -85,26 +85,26 @@ def texto_no_vacio(valor):
 
 
 def validar_resumen(fuente, identificador):
-    ficha = json.loads(fuente)
-    exigir(isinstance(ficha, dict) and ficha.get("id") == identificador,
-           "Identificador de ficha incorrecto")
-    exigir(texto_no_vacio(ficha.get("title")), "Título vacío")
-    paginas = ficha.get("pages")
+    resumen = json.loads(fuente)
+    exigir(isinstance(resumen, dict) and resumen.get("id") == identificador,
+           "Identificador de resumen incorrecto")
+    exigir(texto_no_vacio(resumen.get("title")), "Título vacío")
+    paginas = resumen.get("pages")
     exigir(isinstance(paginas, list) and len(paginas) == 2,
            "Se esperan dos páginas")
     for pagina in paginas:
         exigir(isinstance(pagina, dict) and texto_no_vacio(pagina.get("subtitle")),
                "Subtítulo vacío o página no válida")
-        tarjetas = pagina.get("cards")
-        exigir(isinstance(tarjetas, list) and 5 <= len(tarjetas) <= 8,
-               "Se esperan entre cinco y ocho tarjetas por página")
-        for tarjeta in tarjetas:
-            exigir(isinstance(tarjeta, dict) and texto_no_vacio(tarjeta.get("title")),
-                   "Tarjeta sin título")
-            lineas = tarjeta.get("lines")
+        recuadros = pagina.get("cards")
+        exigir(isinstance(recuadros, list) and 5 <= len(recuadros) <= 8,
+               "Se esperan entre cinco y ocho recuadros por página")
+        for recuadro in recuadros:
+            exigir(isinstance(recuadro, dict) and texto_no_vacio(recuadro.get("title")),
+                   "Recuadro sin título")
+            lineas = recuadro.get("lines")
             exigir(isinstance(lineas, list) and bool(lineas)
                    and all(texto_no_vacio(s) for s in lineas),
-                   "Tarjeta sin líneas de contenido válidas")
+                   "Recuadro sin líneas de contenido válidas")
             for linea in lineas:
                 exigir(texto_no_vacio(texto_visible(linea)), "Marcado sin texto visible")
 
@@ -211,10 +211,10 @@ def validar(raiz=ROOT):
 
     apuntes = raiz / "apuntes"
     try:
-        fichas = inventario(raiz)
+        tests = inventario(raiz)
     except (OSError, ValueError) as exc:
         return [str(exc)]
-    identidades = {ruta.name: identidad for ruta, identidad in fichas}
+    identidades = {ruta.name: identidad for ruta, identidad in tests}
     esperados_apuntes, esperados_resumenes = set(), set()
     for b, (carpeta, total) in enumerate(zip(CARPETAS_BLOQUES, TEMAS_POR_BLOQUE), 1):
         for t in range(1, total + 1):
@@ -230,7 +230,7 @@ def validar(raiz=ROOT):
         esperados_apuntes, set(apuntes.glob("bloque-*/tema-*.md"))))
     comprobar("Resúmenes", lambda: rutas_iguales(
         esperados_resumenes, set((apuntes / "resumenes").glob("bloque-*/*.json"))))
-    errores.extend(validar_banco(fichas))
+    errores.extend(validar_banco(tests))
     practico = apuntes / "practico"
     esperados_supuestos = set()
     for n in range(1, PRACTICE_COUNT + 1):
@@ -254,7 +254,7 @@ def main():
         return 1
     total = sum(TEMAS_POR_BLOQUE)
     print(f"Fuentes validadas: {total} apuntes, {total} tests y sus {total} anexos completos, "
-          f"{total} fichas, {total} mazos de flashcards, {PRACTICE_COUNT} supuestos con sus claves y "
+          f"{total} resúmenes, {total} mazos de flashcards, {PRACTICE_COUNT} supuestos con sus claves y "
           f"{len(leer_examenes())} exámenes oficiales.")
     return 0
 

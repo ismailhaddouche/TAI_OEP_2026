@@ -6,7 +6,7 @@ from pathlib import Path
 from .programa import ROMANOS, TEMAS_POR_BLOQUE
 from .validar_tests import ROOT, leer_programa
 
-TARJETAS_POR_TEMA = 100
+FLASHCARDS_POR_TEMA = 100
 
 
 def huella(texto):
@@ -35,22 +35,22 @@ def leer_mazos(raiz=ROOT):
             titulo = titulo_test.split(". ", 1)[1]
             if not isinstance(mazo, dict) or mazo.get("id") != tid or mazo.get("title") != titulo:
                 raise ValueError("Identificador o título oficial incorrecto")
-            tarjetas = mazo.get("flashcards")
-            if not isinstance(tarjetas, list) or len(tarjetas) != TARJETAS_POR_TEMA:
-                raise ValueError("Se esperan exactamente 100 tarjetas")
+            flashcards = mazo.get("flashcards")
+            if not isinstance(flashcards, list) or len(flashcards) != FLASHCARDS_POR_TEMA:
+                raise ValueError("Se esperan exactamente 100 flashcards")
             reversos = set()
-            for i, tarjeta in enumerate(tarjetas, 1):
-                if not isinstance(tarjeta, dict) or type(tarjeta.get("id")) is not int or tarjeta["id"] != i:
-                    raise ValueError(f"Tarjeta {i}: identificador incorrecto")
-                a, r = tarjeta.get("front"), tarjeta.get("back")
+            for i, flashcard in enumerate(flashcards, 1):
+                if not isinstance(flashcard, dict) or type(flashcard.get("id")) is not int or flashcard["id"] != i:
+                    raise ValueError(f"Flashcard {i}: identificador incorrecto")
+                a, r = flashcard.get("front"), flashcard.get("back")
                 if not all(isinstance(s, str) and s.strip() and s == s.strip() for s in (a, r)) or len(r) >= len(a):
-                    raise ValueError(f"Tarjeta {i}: texto vacío, espacios exteriores o reverso no más breve")
+                    raise ValueError(f"Flashcard {i}: texto vacío, espacios exteriores o reverso no más breve")
                 anverso = huella(a)
                 if anverso in anversos:
-                    anterior, tarjeta_anterior = anversos[anverso]
-                    raise ValueError(f"Tarjeta {i}: anverso repetido en {anterior}, tarjeta {tarjeta_anterior}")
+                    anterior, flashcard_anterior = anversos[anverso]
+                    raise ValueError(f"Flashcard {i}: anverso repetido en {anterior}, flashcard {flashcard_anterior}")
                 if b != 1 and huella(r) in reversos:
-                    raise ValueError(f"Tarjeta {i}: reverso repetido")
+                    raise ValueError(f"Flashcard {i}: reverso repetido")
                 anversos[anverso] = nombre, i
                 reversos.add(huella(r))
             mazos.append(mazo)
@@ -61,7 +61,7 @@ def leer_mazos(raiz=ROOT):
 
 def main():
     mazos = leer_mazos()
-    print(f"Flashcards validadas: {len(mazos)} mazos, {sum(len(m['flashcards']) for m in mazos)} tarjetas.")
+    print(f"Flashcards validadas: {len(mazos)} mazos, {sum(len(m['flashcards']) for m in mazos)} flashcards.")
 
 
 if __name__ == "__main__":

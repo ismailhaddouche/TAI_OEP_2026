@@ -32,10 +32,34 @@ def verificar(chromium=None, repositorio=REPOSITORIO):
             # redondeadas ni bordes desiguales. Comprobar tamaños reales.
             for width in (320, 390, 1280):
                 page.set_viewport_size({"width":width,"height":920})
-                for ruta in ("", "apuntes/", "tests/", "practico/", "flashcards/", "examenes/"):
+                for ruta in ("", "apuntes/", "flashcards/", "tests/", "practico/", "examenes/"):
                     page.goto(base + ruta)
                     if ruta:
                         page.locator("#setup").wait_for(state="visible")
+                    secciones = ["apuntes/", "flashcards/", "tests/", "practico/", "examenes/"]
+                    if ruta:
+                        menu = page.locator("nav[aria-label='Apps de estudio'] a")
+                        assert menu.all_text_contents() == [
+                            "Apuntes", "Flashcards", "Tests", "Supuestos", "Exámenes", "GitHub"
+                        ], ruta
+                        assert menu.evaluate_all("els => els.slice(0, -1).map(a => a.href)") == [
+                            base + seccion for seccion in secciones
+                        ], ruta
+                        nombre = ["Apuntes", "Flashcards", "Tests", "Supuestos", "Exámenes"][secciones.index(ruta)]
+                        assert page.title() == f"{nombre} TAI AGE", ruta
+                        assert page.locator(".page-intro h1").inner_text() == f"{nombre} TAI AGE", ruta
+                        activa = page.locator("nav a[aria-current=page]")
+                        assert activa.count() == 1 and activa.evaluate("a => a.href") == base + ruta
+                    else:
+                        assert page.locator(".landing .panel h2").all_text_contents() == [
+                            "Apuntes", "Flashcards", "Tests", "Supuestos", "Exámenes"
+                        ]
+                        assert page.locator(".landing .panel a").evaluate_all("els => els.map(a => a.href)") == [
+                            base + seccion for seccion in secciones
+                        ]
+                        assert page.locator(".landing-number").all_text_contents() == [
+                            f"{numero:02d}." for numero in range(1, 6)
+                        ]
                     enlace = page.locator(".topbar a[data-repository-link]")
                     assert enlace.count() == 1 and enlace.is_visible()
                     assert enlace.get_attribute("href") == repositorio.rstrip("/"), (ruta, enlace.get_attribute("href"))
@@ -95,6 +119,8 @@ def verificar(chromium=None, repositorio=REPOSITORIO):
             # Flashcards: cuatro bloques en una misma sesión, avance y giro.
             page.goto(base + "flashcards/")
             page.locator("#setup").wait_for(state="visible")
+            assert page.locator('label[for="quantity"]').inner_text() == "Número de flashcards"
+            assert "flashcards" in page.locator("#range").inner_text()
             page.locator("#quantity").fill("4")
             page.locator("#start").click()
             page.locator("#study").wait_for(state="visible")

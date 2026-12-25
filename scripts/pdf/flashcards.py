@@ -60,7 +60,7 @@ def colocar(c, texto, y, size, font, color, ancho=WIDTH, alto_max=115 * MM):
         base -= interlineado
     return True
 
-def lado(c, mazo, tarjeta, reverso, numero):
+def lado(c, mazo, flashcard, reverso, numero):
     c.setFillColor(HexColor(GREEN if reverso else WHITE))
     c.rect(0, 0, W, H, fill=1, stroke=0)
     bloque = mazo["id"].split(".")[0]
@@ -69,7 +69,7 @@ def lado(c, mazo, tarjeta, reverso, numero):
     c.drawString(LEFT, H - 15 * MM, f"TEMA {mazo['id']}")
     c.setFillColor(HexColor(MUTED))
     c.setFont(REGULAR, 10)
-    c.drawRightString(W - RIGHT, H - 15 * MM, f"TARJETA {tarjeta['id']:02d}/100")
+    c.drawRightString(W - RIGHT, H - 15 * MM, f"FLASHCARD {flashcard['id']:02d}/100")
     titulo = mazo["title"]
     if not any(colocar(c, titulo, H - 31 * MM, size, REGULAR, MUTED, alto_max=26 * MM)
                for size in (11, 10, 9)):
@@ -80,11 +80,11 @@ def lado(c, mazo, tarjeta, reverso, numero):
     c.setFillColor(HexColor("#126458" if reverso else MUTED))
     c.setFont(BOLD, 13)
     c.drawCentredString(CENTER, H - 77 * MM, "RESPUESTA" if reverso else "PREGUNTA")
-    texto = tarjeta["back" if reverso else "front"]
+    texto = flashcard["back" if reverso else "front"]
     tamanos = range(40 if reverso else 27, 15, -1)
     if not any(colocar(c, texto, H / 2, size, BOLD if reverso else REGULAR, INK)
                for size in tamanos):
-        raise ValueError(f"{mazo['id']}/{tarjeta['id']}: texto no cabe en una página")
+        raise ValueError(f"{mazo['id']}/{flashcard['id']}: texto no cabe en una página")
     c.setFillColor(HexColor(MUTED))
     c.setFont(REGULAR, 9)
     c.drawRightString(W - RIGHT, 9.5 * MM, str(numero))
@@ -107,7 +107,7 @@ def verificar(path, mazos, destinos, con_subtitulo):
         numero = 2
         for mazo in mazos:
             bloque = mazo["id"].split(".")[0]
-            for tarjeta in mazo["flashcards"]:
+            for flashcard in mazo["flashcards"]:
                 for reverso in (False, True):
                     p = doc[numero - 1]
                     if abs(p.rect.width - W) > .1 or abs(p.rect.height - H) > .1:
@@ -122,12 +122,12 @@ def verificar(path, mazos, destinos, con_subtitulo):
                         raise ValueError(f"Fondo incorrecto en página {numero}")
                     zona = fitz.Rect(LEFT - 2, 83 * MM, W - RIGHT + 2, 216 * MM)
                     texto = normalizar(p.get_text(clip=zona))
-                    if texto != normalizar(tarjeta["back" if reverso else "front"]):
-                        raise ValueError(f"Contenido incorrecto: {mazo['id']}/{tarjeta['id']} página {numero}: {texto!r}")
+                    if texto != normalizar(flashcard["back" if reverso else "front"]):
+                        raise ValueError(f"Contenido incorrecto: {mazo['id']}/{flashcard['id']} página {numero}: {texto!r}")
                     cabecera = p.get_text(clip=fitz.Rect(0, 0, W, 82 * MM))
                     if (("RESPUESTA" if reverso else "PREGUNTA") not in cabecera
                             or f"TEMA {mazo['id']}" not in cabecera
-                            or f"TARJETA {tarjeta['id']:02d}/100" not in cabecera):
+                            or f"FLASHCARD {flashcard['id']:02d}/100" not in cabecera):
                         raise ValueError(f"Lado incorrecto en página {numero}")
                     numero += 1
         return esperado
@@ -162,7 +162,7 @@ def main():
         c = Canvas(str(pending), pagesize=A4, pageCompression=True, invariant=True)
         c.setTitle("Flashcards")
         c.setAuthor(AUTOR)
-        c.setSubject("3.400 tarjetas de repaso TAI AGE: preguntas y respuestas")
+        c.setSubject("3.400 flashcards de repaso TAI AGE: preguntas y respuestas")
         c.setFillColor(HexColor("#9B2525"))
         c.setFont(BOLD, 32)
         c.drawCentredString(CENTER, H - 85 * MM - 31, "Flashcards")
@@ -177,9 +177,9 @@ def main():
                 c.addOutlineEntry(f"Bloque {bloque}", tid, level=0, closed=True)
                 anterior = bloque
             c.addOutlineEntry(f"{tid}. {mazo['title']}", tid, level=1)
-            for tarjeta in mazo["flashcards"]:
+            for flashcard in mazo["flashcards"]:
                 for reverso in (False, True):
-                    lado(c, mazo, tarjeta, reverso, numero)
+                    lado(c, mazo, flashcard, reverso, numero)
                     numero += 1
         c.save()
         with fitz.open(pending) as doc:

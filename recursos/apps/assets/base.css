@@ -184,7 +184,7 @@ progress::-moz-progress-bar { background: var(--block-color); }
 pre { margin: 8px 0; padding: 12px; overflow-x: auto; border-radius: 0; background: var(--soft); font-size: .88rem; }
 code { font-family: ui-monospace, monospace; overflow-wrap: anywhere; }
 pre code { overflow-wrap: normal; }
-/* Índice del cuaderno: filas, no una colección de tarjetas promocionales. */
+/* Índice del cuaderno: filas, no una colección de recuadros promocionales. */
 .landing { border-top: 1px solid var(--line); }
 .landing .panel {
   display: grid;

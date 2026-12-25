@@ -162,7 +162,7 @@ def validar_anexo(ruta, claves):
 def leer_cuestionario(
     nombre, fuente, cantidad=100, *, identidad=None, enunciados_banco=None, anexo=None,
 ):
-    """Comprobar el inventario de una ficha; las claves no se juzgan semánticamente."""
+    """Comprobar el inventario de un test; las claves no se juzgan semánticamente."""
     archivo = NOMBRE.fullmatch(nombre)
     if not archivo or not 1 <= int(archivo[1]) <= len(ROMANOS):
         raise ValueError("nombre de archivo no reconocido")
@@ -255,7 +255,7 @@ def leer_cuestionario(
 def validar_cuestionario(
     nombre, fuente, cantidad=100, *, identidad=None, enunciados_banco=None, anexo=None,
 ):
-    """Validar la ficha y devolver la posición de su solucionario para la exportación."""
+    """Validar el test y devolver la posición de su solucionario para la exportación."""
     final, _, _ = leer_cuestionario(
         nombre, fuente, cantidad, identidad=identidad,
         enunciados_banco=enunciados_banco, anexo=anexo,
@@ -289,10 +289,10 @@ def inventario(raiz=ROOT):
     return [(carpeta / nombre, identidades[nombre]) for nombre in sorted(esperado)]
 
 
-def validar_banco(fichas):
+def validar_banco(tests):
     enunciados = {}
     problemas = []
-    for ruta, identidad in fichas:
+    for ruta, identidad in tests:
         try:
             fuente = ruta.read_text(encoding="utf-8")
             anexo = ruta.parent / "explicaciones" / ruta.name
@@ -306,16 +306,16 @@ def validar_banco(fichas):
 
 def main():
     try:
-        fichas = inventario()
+        tests = inventario()
     except (OSError, ValueError) as exc:
         print(exc, file=sys.stderr)
         return 1
-    problemas = validar_banco(fichas)
+    problemas = validar_banco(tests)
     if problemas:
         print("\n".join(problemas), file=sys.stderr)
         return 1
-    print(f"Tests validados: {len(fichas)} cuestionarios, {len(fichas)} anexos completos "
-          f"y {len(fichas) * 100} preguntas con sus claves.")
+    print(f"Tests validados: {len(tests)} cuestionarios, {len(tests)} anexos completos "
+          f"y {len(tests) * 100} preguntas con sus claves.")
     return 0
 
 

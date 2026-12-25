@@ -34,7 +34,7 @@
           "lines": [
             "**Neurona**: combina entradas y pesos, añade sesgo y aplica activación. La retropropagación calcula gradientes; el optimizador ajusta pesos.",
             "**CNN**: patrones locales; **RNN**: recurrencia; **Transformer**: atención.",
-            "Atención pondera relaciones; <u>no equivale a memoria persistente</u>."
+            "Atención: Q compara K y pondera V; no es memoria persistente. **MoE** activa expertos por token."
           ]
         },
         {
@@ -49,7 +49,8 @@
         {
           "title": "Adaptación y herramientas",
           "lines": [
-            "**Prompt**: contexto; **ajuste fino**: parámetros; **RAG**: recuperación de información para el contexto.",
+            "**Prompt**: instrucciones y datos; sistema fija reglas; ajuste fino: parámetros; RAG: añade fuentes.",
+            "**Destilación**: estudiante imita al maestro. **CoT**: pasos intermedios, sin garantía de acierto.",
             "**Agente**: herramientas, pasos, permisos y verificación; recuperar fuentes <u>no elimina errores</u>.",
             "**MCP**: protocolo cliente-servidor (herramientas, recursos, prompts). TensorFlow/PyTorch: redes; scikit-learn: ML; SciPy: cálculo; Matplotlib: gráficos; Ollama: local."
           ]
@@ -64,7 +65,7 @@
           "lines": [
             "Sesgo, alucinaciones y fuga de datos. **Deriva de datos**: cambian las entradas. **De concepto**: cambia su relación con el objetivo.",
             "Validar con datos representativos, vigilar deriva y revisar decisiones sensibles.",
-            "Minimizar datos y permisos; un texto recuperado no autoriza acciones."
+            "Mínimo privilegio; **prompt injection**: instrucciones maliciosas directas o en datos externos."
           ]
         },
         {

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Repasa el temario de TAI con tarjetas aleatorias por bloque o tema.">
+  <meta name="description" content="Repasa el temario de TAI con flashcards aleatorias por bloque o tema.">
   <title>Flashcards TAI AGE</title>
   <link rel="icon" type="image/svg+xml" href="../assets/tortuga.svg">
   <link rel="stylesheet" href="../assets/base.css">
@@ -16,7 +16,9 @@
       <a class="brand" href="../"><img src="../assets/tortuga.svg" width="58" height="40" alt=""><span>Grupo TAI AGE</span></a>
       <nav aria-label="Apps de estudio">
         <a href="../apuntes/">Apuntes</a>
-        <a href="../tests/">Tests</a><a href="../practico/">Supuestos</a><a href="./" aria-current="page">Flashcards</a>
+        <a href="./" aria-current="page">Flashcards</a>
+        <a href="../tests/">Tests</a>
+        <a href="../practico/">Supuestos</a>
         <a href="../examenes/">Exámenes</a>
         <a href="__TAI_REPOSITORIO__" data-repository-link aria-label="Volver al repositorio en GitHub">GitHub</a>
       </nav>
@@ -25,10 +27,10 @@
   <main>
     <div class="page-intro">
       <h1>Flashcards TAI AGE</h1>
-      <p class="intro">Intenta recordar la respuesta antes de girar cada tarjeta.</p>
+      <p class="intro">Intenta recordar la respuesta antes de girar cada flashcard.</p>
     </div>
-    <p id="load-status" class="status" role="status">Cargando las tarjetas…</p>
-    <noscript>Activa JavaScript para usar las tarjetas.</noscript>
+    <p id="load-status" class="status" role="status">Cargando las flashcards…</p>
+    <noscript>Activa JavaScript para usar las flashcards.</noscript>
 
     <form id="setup" class="panel stack setup" hidden autocomplete="off">
       <fieldset>
@@ -41,13 +43,13 @@
           <select id="topic-select"><option value="">Todos los temas de los bloques elegidos</option></select>
         </div>
         <div class="stack count">
-          <label for="quantity">Número de tarjetas</label>
+          <label for="quantity">Número de flashcards</label>
           <div class="row presets">
             <input id="quantity" type="number" value="20" required aria-describedby="range">
-            <button type="button" data-quantity="10" aria-label="10 tarjetas">10</button>
-            <button type="button" data-quantity="20" aria-label="20 tarjetas">20</button>
-            <button type="button" data-quantity="50" aria-label="50 tarjetas">50</button>
-            <button type="button" data-quantity="100" aria-label="100 tarjetas">100</button>
+            <button type="button" data-quantity="10" aria-label="10 flashcards">10</button>
+            <button type="button" data-quantity="20" aria-label="20 flashcards">20</button>
+            <button type="button" data-quantity="50" aria-label="50 flashcards">50</button>
+            <button type="button" data-quantity="100" aria-label="100 flashcards">100</button>
           </div>
           <p id="range" class="hint" aria-live="polite"></p>
         </div>
@@ -55,13 +57,13 @@
       <div><button id="start" class="primary" type="submit">Empezar repaso</button></div>
     </form>
 
-    <section id="study" class="panel stack session" hidden aria-label="Repasar tarjetas">
+    <section id="study" class="panel stack session" hidden aria-label="Repasar flashcards">
       <div class="progress-group">
         <div class="row">
           <h2 id="counts" class="counts" aria-live="polite"></h2>
           <p id="pending" class="status push"></p>
         </div>
-        <progress id="progress" aria-label="Tarjetas que ya sabes"></progress>
+        <progress id="progress" aria-label="Flashcards que ya sabes"></progress>
       </div>
       <div id="surface" class="surface" hidden>
         <p id="topic" class="topic"></p>
@@ -75,11 +77,11 @@
           <button id="again" type="button">← Repasar</button>
           <button id="known" type="button" class="primary">La sé →</button>
         </div>
-        <p class="hint swipe-hint">Desliza la tarjeta o usa las flechas del teclado.</p>
+        <p class="hint swipe-hint">Desliza la flashcard o usa las flechas del teclado.</p>
       </div>
       <section id="done" class="done stack" hidden aria-labelledby="done-heading">
         <h2 id="done-heading" tabindex="-1">Repaso completo</h2>
-        <p>Has marcado todas las tarjetas como aprendidas.</p>
+        <p>Has marcado todas las flashcards como aprendidas.</p>
       </section>
       <div class="row session-actions">
         <button id="undo" type="button" disabled>Deshacer</button>

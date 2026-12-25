@@ -234,7 +234,7 @@
     },
     {
       "id": 47,
-      "front": "Mecanismo neuronal que pondera la relevancia de distintas posiciones de una secuencia para construir representaciones dependientes del contexto.",
+      "front": "Mecanismo neuronal que compara consultas con claves y pondera sus valores para construir representaciones dependientes del contexto.",
       "back": "Atención"
     },
     {
@@ -274,13 +274,13 @@
     },
     {
       "id": 55,
-      "front": "Arquitectura que selecciona un subconjunto de componentes especializados para procesar cada entrada sin activar necesariamente todos los parámetros disponibles.",
+      "front": "Arquitectura en la que un enrutador selecciona un subconjunto de expertos para cada token, de modo que no se activan todos sus parámetros.",
       "back": "Mixture of Experts (MoE)"
     },
     {
       "id": 56,
-      "front": "Conjunto de instrucciones y datos de entrada proporcionados a un modelo generativo para orientar el contenido de su respuesta.",
-      "back": "Prompt"
+      "front": "Conjunto de instrucciones generales que establece el rol, las reglas y el formato de respuesta de una aplicación de IA, con prioridad sobre la petición del usuario dentro de una jerarquía de instrucciones.",
+      "back": "Prompt de sistema"
     },
     {
       "id": 57,
@@ -354,8 +354,8 @@
     },
     {
       "id": 71,
-      "front": "API de alto nivel para definir, entrenar y evaluar redes neuronales mediante una interfaz modular y compatible con distintos backends.",
-      "back": "Keras"
+      "front": "Técnica de resolución con pasos intermedios que puede mejorar tareas de varios pasos de modelos de lenguaje, sin garantizar la corrección del resultado.",
+      "back": "Chain of Thought (CoT)"
     },
     {
       "id": 72,
@@ -364,8 +364,8 @@
     },
     {
       "id": 73,
-      "front": "Formato abierto de intercambio de modelos de aprendizaje automático que representa sus grafos de operaciones para utilizarlos en diferentes herramientas.",
-      "back": "ONNX"
+      "front": "Técnica que entrena un modelo estudiante, normalmente más ligero, para aproximar las predicciones o representaciones de un modelo maestro.",
+      "back": "Destilación de conocimiento"
     },
     {
       "id": 74,
@@ -384,7 +384,7 @@
     },
     {
       "id": 77,
-      "front": "Ataque contra aplicaciones de IA que introduce instrucciones maliciosas en entradas o datos recuperados para alterar su comportamiento previsto.",
+      "front": "Ataque que intenta desviar el comportamiento previsto de un sistema de IA mediante instrucciones maliciosas directas o incorporadas a contenido recuperado, como documentos y páginas web.",
       "back": "Prompt injection"
     },
     {

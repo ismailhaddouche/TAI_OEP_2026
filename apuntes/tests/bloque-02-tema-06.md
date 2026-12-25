@@ -159,12 +159,12 @@
 - c) Ordenar candidatos según una medida de similitud con la consulta.
 - d) Recuperar exactamente todos los caracteres del texto a partir del vector.
 
-**23.** ¿Qué mecanismo caracteriza la arquitectura Transformer?
+**23.** En un mecanismo de atención de tipo consulta, clave y valor, ¿qué se pondera y combina para construir la representación de una posición?
 
-- a) Recursividad obligatoria mediante LSTM.
-- b) MapReduce.
-- c) Reglas de encadenamiento de un sistema experto.
-- d) Atención.
+- a) Las consultas de todas las posiciones admitidas.
+- b) Las claves de todas las posiciones admitidas.
+- c) Las puntuaciones de similitud entre consultas y claves.
+- d) Los valores de las posiciones admitidas.
 
 **24.** De las siguientes aplicaciones, seleccione la que corresponde al reconocimiento automático del habla (ASR).
 
@@ -519,12 +519,12 @@
 - c) Etiquetas obligatorias para todos los ejemplos.
 - d) Una matriz de distancias como único objetivo.
 
-**74.** Un asistente debe responder con información de documentos recuperados sin ajustar los pesos del modelo. Seleccione la técnica que incorpora esos documentos a su contexto.
+**74.** Un equipo entrena un modelo ligero para aproximar la distribución de respuestas de otro modelo de mayor tamaño. ¿Qué técnica utiliza?
 
-- a) Fine-tuning.
-- b) Cuantización.
-- c) Retropropagación en cada consulta.
-- d) RAG.
+- a) Cuantización de parámetros.
+- b) Generación aumentada por recuperación.
+- c) Decodificación mediante muestreo.
+- d) Destilación de conocimiento.
 
 **75.** ¿Qué técnica permite agrupar expedientes por similitud sin disponer de etiquetas de grupo previamente asignadas?
 
@@ -659,12 +659,12 @@
 - c) Ejecutar nuevamente todas las acciones sin comprobar resultados.
 - d) Límites de pasos, tiempo y presupuesto, con condiciones de parada.
 
-**94.** Un agente tiene autorización para registrar una solicitud en una aplicación externa mediante MCP. ¿Qué capacidad permite pedir esa operación?
+**94.** Un modelo MoE disperso declara 40 000 millones de parámetros totales y 8 000 millones de parámetros activos por token. ¿Cómo se interpreta esta información?
 
-- a) Una plantilla de interacción.
-- b) Un recurso de solo lectura.
-- c) Una herramienta.
-- d) El ajuste fino del modelo.
+- a) Los parámetros activos identifican el número máximo de tokens de su contexto.
+- b) Los parámetros no activos se eliminan del modelo al iniciar la inferencia.
+- c) Cada token utiliza una parte de los parámetros, pero el modelo completo conserva el total.
+- d) Los parámetros activos indican los pesos que se actualizan durante cada paso de inferencia.
 
 **95.** Un modelo obtiene resultados excelentes en entrenamiento, pero claramente peores en datos independientes de la misma población. ¿Qué problema sugiere?
 
@@ -687,12 +687,12 @@
 - c) Conserva los datos como nodos y relaciones de un único modelo de grafos.
 - d) Permite conservar datos de diferentes formatos y estructuras.
 
-**98.** ¿Qué caracteriza a un modelo frontera (frontier model) de inteligencia artificial?
+**98.** En una aplicación de IA con jerarquía de instrucciones, se quiere fijar el rol y formato de respuesta con prioridad sobre las solicitudes particulares del usuario. ¿Dónde se establecen estas instrucciones?
 
-- a) Se sitúa entre los modelos de capacidades más avanzadas de su momento.
-- b) Se clasifica por el despliegue en plataformas de nube pública.
-- c) Debe pertenecer a una arquitectura distinta de Transformer.
-- d) Publica sus pesos bajo licencia MIT como requisito de esa categoría.
+- a) En el prompt de sistema.
+- b) En la caché KV.
+- c) En el índice vectorial.
+- d) En el resultado de una herramienta.
 
 **99.** ¿Qué riesgo describe la incorporación maliciosa de ejemplos manipulados a los datos de entrenamiento?
 

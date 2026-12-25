@@ -8,10 +8,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 PDFS = {
     "apuntes": "Apuntes-TAI-2026.pdf",
-    "resumenes": "Resumenes-TAI-2026.pdf",
-    "supuestos": "Supuestos-practicos-TAI-2026.pdf",
-    "tests": "Test-TAI-2026.pdf",
     "flashcards": "Flashcards-TAI-2026.pdf",
+    "tests": "Tests-TAI-2026.pdf",
+    "supuestos": "Supuestos-TAI-2026.pdf",
+    "resumenes": "Resumenes-TAI-2026.pdf",
 }
 
 
@@ -37,7 +37,7 @@ def main(argv=None):
         parser.error("--directorio-salida requiere un directorio")
     grupos = {
         "todos": tuple(PDFS),
-        "volumenes": ("apuntes", "supuestos", "tests"),  # Compatibilidad.
+        "volumenes": ("apuntes", "tests", "supuestos"),  # Compatibilidad.
     }.get(args.grupo, (args.grupo,))
     salida.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=salida) as temporal:

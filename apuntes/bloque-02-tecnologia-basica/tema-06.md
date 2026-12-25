@@ -160,13 +160,17 @@ Un <u>modelo de lenguaje de gran tamaño</u> (LLM, Large Language Model) aprende
 | <mark>BERT (Bidirectional Encoder Representations from Transformers)</mark> | <mark>Codificador bidireccional; comprensión y representación de texto.</mark> |
 | <mark>GPT (Generative Pre-trained Transformer)</mark> | <mark>Generación autorregresiva mediante decodificador causal.</mark> |
 | <mark>Encoder-decoder</mark> | <mark>Codifica entrada y genera salida; ejemplo: T5.</mark> |
-| <mark>MoE (Mixture of Experts)</mark> | <mark>Selecciona subconjuntos de expertos para procesar entradas.</mark> |
+| <mark>MoE (Mixture of Experts)</mark> | <mark>Activa un subconjunto de expertos por entrada mediante un enrutador.</mark> |
 | <mark>Multimodal</mark> | <mark>Procesa o genera diferentes modalidades, como texto, imagen y audio.</mark> |
 | <mark>Modelo de razonamiento</mark> | <mark>Optimizado para tareas de varios pasos mediante entrenamiento o inferencia específicos.</mark> |
 
 <mark>El tokenizador divide el texto en unidades llamadas tokens y les asigna identificadores numéricos. Un token puede ser una palabra, una parte de ella o un símbolo.</mark> Un embedding es un vector numérico que representa información; permite comparar, por ejemplo, textos con significados semejantes. <mark>El Transformer utiliza mecanismos de atención para relacionar tokens y representa su posición en la secuencia.</mark> En la generación autorregresiva con atención causal, cada posición puede utilizar su propio contenido y el de las posiciones anteriores, pero no el de las posteriores.
 
 ![Ejemplo de división de texto en tokens, identificadores simbólicos y vectores de embeddings, sin asumir un vocabulario real.](../../recursos/imagenes/tokenizacion-embeddings.svg)
+
+La atención calcula tres representaciones: <mark>consulta (Q, query), clave (K, key) y valor (V, value)</mark>. La consulta de una posición se compara con las claves de las posiciones permitidas para asignar pesos; <mark>los valores se combinan según esos pesos</mark>. Así se incorpora información relevante del contexto a cada posición.
+
+En una mezcla dispersa de expertos (MoE), un enrutador aprendido selecciona uno o varios expertos para cada token. <mark>Los parámetros activos por token son menos que los totales</mark>, lo que puede reducir el cómputo respecto a un modelo denso de tamaño similar. El ahorro de memoria no es equivalente: deben almacenarse o mantenerse accesibles también los expertos no seleccionados.
 
 <mark>En el <u>preentrenamiento autorregresivo</u>, el modelo ve un fragmento, predice el token que le sigue y compara la predicción con el token real. La diferencia orienta el ajuste de los parámetros. Es autosupervisado porque el objetivo sale del propio texto, sin etiquetarlo a mano.</mark>
 
@@ -177,12 +181,18 @@ En la generación, el modelo asigna puntuaciones (logits) al vocabulario; softma
 | Técnica | Finalidad |
 | --- | --- |
 | <mark>Prompt</mark> | <mark>Instrucción y datos de entrada.</mark> |
+| <mark>Prompt de sistema (system prompt)</mark> | <mark>Instrucciones generales de la aplicación: rol, reglas y formato de respuesta.</mark> |
 | <mark>Zero-shot / few-shot</mark> | <mark>Resolver una tarea sin ejemplos o con pocos ejemplos en el contexto.</mark> |
 | <mark>Fine-tuning</mark> | <mark>Ajuste adicional de parámetros de un modelo preentrenado.</mark> |
 | <mark>Transfer learning</mark> | <mark>Reutiliza conocimiento de un modelo previamente entrenado.</mark> |
 | <mark>LoRA (Low-Rank Adaptation)</mark> | <mark>Ajuste eficiente mediante matrices de bajo rango; conserva los pesos base.</mark> |
 | <mark>RLHF (Reinforcement Learning from Human Feedback)</mark> | <mark>Aprendizaje por refuerzo a partir de preferencias humanas.</mark> |
+| <mark>Destilación de conocimiento (knowledge distillation)</mark> | <mark>Entrena un modelo estudiante para imitar las respuestas o representaciones de un modelo maestro.</mark> |
 | <mark>RAG (Retrieval-Augmented Generation)</mark> | <mark>Recupera información externa y la incorpora al contexto.</mark> |
+
+El prompt de sistema establece el comportamiento general, mientras que el mensaje del usuario plantea la tarea concreta. En aplicaciones con jerarquía de instrucciones, <mark>las instrucciones de sistema tienen prioridad sobre las del usuario</mark>; esa prioridad no constituye por sí sola un control de seguridad. La <mark>cadena de pensamiento (CoT, Chain of Thought)</mark> es una técnica que favorece la <mark>resolución mediante pasos intermedios</mark> antes del resultado. Puede ayudar en problemas de varios pasos, pero no garantiza aciertos ni que la explicación refleje el proceso interno real.
+
+En la destilación, el estudiante suele ser más ligero que el maestro. Puede aprender de su distribución de probabilidades y no solo de la clase más probable, con el objetivo de conservar parte de su capacidad y reducir el coste de inferencia. <mark>La destilación implica entrenamiento; la cuantización reduce la precisión numérica</mark> y el RAG incorpora información al contexto sin necesidad de reentrenar.
 
 <mark>RAG: consulta → recuperación de documentos o fragmentos (p. ej., mediante embeddings e índice vectorial) → contexto → generación. No exige reentrenar ni modificar pesos; tampoco garantiza exactitud.</mark>
 
@@ -345,7 +355,7 @@ Agentes de programación: analizan repositorios, generan código y utilizan herr
 
 CPU: cálculo general; GPU: paralelismo; NPU (Neural Processing Unit) y TPU (Tensor Processing Unit): aceleración especializada. RAM/VRAM, precisión y contexto condicionan la inferencia. Cuantización: reduce bits por parámetro, con posible pérdida de calidad. Memoria ideal de pesos = parámetros × bits / 8. Para 7 000 millones de parámetros: 16 bits → 14 GB; 8 bits → 7 GB; 4 bits → 3,5 GB. Sin memoria auxiliar ni metadatos.
 
-<mark>La caché KV (Key-Value) conserva resultados intermedios de la atención correspondientes a los tokens ya procesados. Reduce los cálculos repetidos al generar nuevos tokens, a cambio de ocupar memoria. TTFT (Time To First Token) mide el tiempo hasta recibir el primer token; los tokens por segundo indican la velocidad de generación y la latencia total mide el tiempo hasta completar la respuesta.</mark>
+<mark>La caché KV (Key-Value) conserva las claves y los valores de atención de los tokens ya procesados. Reduce los cálculos repetidos al generar nuevos tokens, a cambio de ocupar memoria. TTFT (Time To First Token) mide el tiempo hasta recibir el primer token; los tokens por segundo indican la velocidad de generación y la latencia total mide el tiempo hasta completar la respuesta.</mark> La memoria de una caché KV convencional aumenta con la longitud de la secuencia y el número de secuencias simultáneas.
 
 MLOps (Machine Learning Operations): automatización, versionado, despliegue, monitorización y mantenimiento de modelos.
 
@@ -422,7 +432,7 @@ Las licencias dependen de la versión: gpt-oss y Salamandra tienen ejemplos Apac
 | Envenenamiento de datos (data poisoning): manipulación maliciosa de los datos de entrenamiento. | Controlar integridad y procedencia de datos de aprendizaje. |
 | Ataque adversario | Manipulación de entradas para provocar errores; validar y evaluar robustez. |
 | Extracción de modelos | Limitar accesos y consultas abusivas. |
-| Prompt injection | Separar instrucciones autorizadas de datos no confiables. |
+| <mark>Inyección de instrucciones (prompt injection): entradas manipuladas para desviar el comportamiento previsto del sistema.</mark> | <mark>Separar instrucciones autorizadas de datos no confiables.</mark> |
 | Dependencia excesiva | Supervisión y verificación humana efectiva. |
 | Deriva de rendimiento | Monitorizar y reevaluar. |
 
@@ -432,13 +442,16 @@ Las licencias dependen de la versión: gpt-oss y Salamandra tienen ejemplos Apac
 
 | Riesgo | Control |
 | --- | --- |
-| <mark>Inyección indirecta desde documentos o web</mark> | <mark>Tratar datos recuperados como no confiables.</mark> |
+| <mark>Inyección directa a través de la petición del usuario</mark> | <mark>Validar entradas y aplicar restricciones fuera del modelo.</mark> |
+| <mark>Inyección indirecta desde documentos, web o resultados de herramientas</mark> | <mark>Tratar datos recuperados como no confiables.</mark> |
 | <mark>Acciones irreversibles o no autorizadas</mark> | <mark>Validar argumentos, permisos y aprobación previa.</mark> |
 | <mark>Privilegios excesivos</mark> | <mark>Mínimo privilegio y separación lectura/escritura.</mark> |
 | <mark>Herramientas o skills no confiables</mark> | <mark>Revisar procedencia y limitar capacidades.</mark> |
 | <mark>Exfiltración</mark> | <mark>Restringir destinos y datos, proteger credenciales.</mark> |
 | <mark>Bucles y errores encadenados</mark> | <mark>Límites de pasos, tiempo y recursos; condiciones de parada.</mark> |
 | <mark>Falta de trazabilidad</mark> | <mark>Registro de operaciones y resultados, sin secretos innecesarios.</mark> |
+
+Las evaluaciones de IA generativa (evals) aplican casos de prueba representativos y criterios definidos de antemano. Se repiten tras cambios en instrucciones, modelos, herramientas o datos para detectar regresiones de calidad y seguridad.
 
 <mark>HITL (Human-in-the-loop): intervención humana en decisiones, autorización o revisión. Guardrails: controles de entradas, salidas y acciones; sandbox: aislamiento de ejecución. Evaluación: exactitud factual, fidelidad a fuentes, argumentos y herramientas correctos, cumplimiento de permisos, tasa de éxito de tareas, latencia y recursos.</mark>
 
@@ -707,6 +720,12 @@ MDX (Multidimensional Expressions) es el lenguaje de consulta orientado a navega
 - [Hugging Face — Parámetros de generación](https://huggingface.co/docs/transformers/main_classes/text_generation).
 - [Hugging Face — Optimización de la inferencia](https://huggingface.co/docs/transformers/main/llm_optims).
 - [Hugging Face — Estrategias de caché KV](https://huggingface.co/docs/transformers/main/kv_cache).
+- [Vaswani et al. — Attention Is All You Need](https://arxiv.org/abs/1706.03762).
+- [Hugging Face — Mixture of Experts](https://huggingface.co/docs/transformers/experts_interface).
+- [Wei et al. — Chain-of-Thought Prompting](https://arxiv.org/abs/2201.11903).
+- [Wallace et al. — The Instruction Hierarchy](https://arxiv.org/abs/2404.13208).
+- [PyTorch — Destilación de conocimiento](https://docs.pytorch.org/tutorials/beginner/knowledge_distillation_tutorial.html).
+- [OWASP — Prompt injection](https://genai.owasp.org/glossary/prompt-injection/).
 - [NIST — Generative Artificial Intelligence Profile (NIST AI 600-1)](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence).
 - [Apache Hadoop — Documentación](https://hadoop.apache.org/docs/current/).
 - [Apache Spark — Spark SQL](https://spark.apache.org/docs/latest/sql-programming-guide.html).

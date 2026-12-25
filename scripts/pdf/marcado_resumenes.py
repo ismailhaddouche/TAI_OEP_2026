@@ -1,4 +1,4 @@
-"""Marcado semántico local y seguro para las fichas de Resúmenes."""
+"""Marcado semántico local y seguro para los resúmenes."""
 import re
 
 PATRON = re.compile(r"(\*\*(.+?)\*\*|\[\[(.+?)\]\]|<u>(.+?)</u>)")
@@ -11,20 +11,20 @@ def segmentos(texto):
     for coincidencia in PATRON.finditer(texto):
         previo = texto[inicio:coincidencia.start()]
         if DELIMITADORES.search(previo):
-            raise ValueError("Marcado de ficha incompleto o anidado")
+            raise ValueError("Marcado de resumen incompleto o anidado")
         if previo:
             yield previo, "normal"
         for grupo, tipo in ((2, "concepto"), (3, "dato"), (4, "distincion")):
             valor = coincidencia.group(grupo)
             if valor is not None:
                 if not valor.strip() or DELIMITADORES.search(valor):
-                    raise ValueError("Énfasis vacío o anidado en ficha")
+                    raise ValueError("Énfasis vacío o anidado en resumen")
                 yield valor, tipo
                 break
         inicio = coincidencia.end()
     resto = texto[inicio:]
     if DELIMITADORES.search(resto):
-        raise ValueError("Marcado de ficha incompleto o anidado")
+        raise ValueError("Marcado de resumen incompleto o anidado")
     if resto:
         yield resto, "normal"
 

@@ -127,7 +127,7 @@ def paragraph(s, width, size, color=INK, bold=False, leading=None):
         html_parts.append(part)
     html = "".join(html_parts)
     style = ParagraphStyle(
-        "ficha", fontName=BOLD if bold else FONT, fontSize=size,
+        "resumen", fontName=BOLD if bold else FONT, fontSize=size,
         leading=leading or size * 1.38, textColor=HexColor(color),
         splitLongWords=False,
     )
@@ -213,7 +213,7 @@ def draw_card(c, card, x, top, width, height, size, i):
 
 
 def sheet(c, topic, p, local, global_num):
-    label(c, "FICHA " + topic["id"], LEFT, H - 11 * MM, 8, "Helvetica")
+    label(c, "RESUMEN " + topic["id"], LEFT, H - 11 * MM, 8, "Helvetica")
     title = paragraph(topic["title"], AW, 16, RED, bold=True, leading=24)
     place(c, title, LEFT, H - TOP)
     hy = H - TOP - title[1] - 6
@@ -264,8 +264,8 @@ def verify(path, topics, destinations, nota_portada, dibujar_cuadricula):
                 comprobar_ribete(pg, t["id"].split(".")[0])
                 lines = [line.strip() for line in pg.get_text().splitlines() if line.strip()]
                 pie_numero = fitz.Rect(W - RIGHT - 40 * MM, H - 14 * MM, W - RIGHT + MM, H - 5 * MM)
-                if f'FICHA {t["id"]}' not in lines or pg.get_text(clip=pie_numero).strip() != str(num):
-                    raise ValueError(f'Ficha incompleta o numeración incorrecta: {t["id"]}')
+                if f'RESUMEN {t["id"]}' not in lines or pg.get_text(clip=pie_numero).strip() != str(num):
+                    raise ValueError(f'Resumen incompleto o numeración incorrecta: {t["id"]}')
                 for b in pg.get_text("blocks"):
                     if b[0] < LEFT - 2 or b[2] > W - RIGHT + 3 or b[1] < 15 or b[3] > H - 12:
                         raise ValueError(f'Texto fuera del margen: {t["id"]}')
@@ -319,7 +319,7 @@ def main():
         pending.replace(output)
     finally:
         pending.unlink(missing_ok=True)
-    print(f"PDF verificado: {output} | {total} páginas A4 | {len(topics)} fichas | 2 páginas por tema, sin índice")
+    print(f"PDF verificado: {output} | {total} páginas A4 | {len(topics)} resúmenes | 2 páginas por tema, sin índice")
 
 
 if __name__ == "__main__":

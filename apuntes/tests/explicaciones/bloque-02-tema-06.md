@@ -92,7 +92,7 @@ Un embedding permite cálculos de similitud. El vector no constituye una codific
 
 ## Pregunta 23 · D
 
-La atención permite calcular la representación de una posición ponderando información de otras posiciones admitidas por la arquitectura. [Bloque II, tema 6, § 4.1](../../bloque-02-tecnologia-basica/tema-06.md#41-modelos-y-arquitectura).
+La consulta se compara con las claves para obtener pesos de atención. Esos pesos se aplican a los valores, que se combinan en la representación resultante. [Bloque II, tema 6, § 4.1](../../bloque-02-tecnologia-basica/tema-06.md#41-modelos-y-arquitectura).
 
 ## Pregunta 24 · B
 
@@ -296,7 +296,7 @@ En el aprendizaje por refuerzo, las acciones sobre un entorno producen una seña
 
 ## Pregunta 74 · D
 
-RAG recupera fragmentos pertinentes y los añade al contexto de generación. La incorporación del contenido se hace durante la inferencia. [Bloque II, tema 6, § 4.2](../../bloque-02-tecnologia-basica/tema-06.md#42-adaptación-prompts-y-recuperación).
+La destilación utiliza las predicciones o representaciones de un modelo maestro para entrenar al estudiante. No consiste en reducir los bits de los pesos ni en recuperar documentos durante la inferencia. [Bloque II, tema 6, § 4.2](../../bloque-02-tecnologia-basica/tema-06.md#42-adaptación-prompts-y-recuperación).
 
 ## Pregunta 75 · B
 
@@ -360,7 +360,7 @@ Barcelona Supercomputing Center – Centro Nacional de Supercomputación (BSC-CN
 
 ## Pregunta 90 · B
 
-La caché KV conserva las claves y los valores de atención calculados para los tokens previos. Así pueden reutilizarse al generar el token siguiente. [Bloque II, tema 6, § 4.3](../../bloque-02-tecnologia-basica/tema-06.md#43-contexto-memoria-y-generación).
+La caché KV conserva las claves y los valores de atención calculados para los tokens previos. Así pueden reutilizarse al generar el token siguiente. [Bloque II, tema 6, § 6.2](../../bloque-02-tecnologia-basica/tema-06.md#62-despliegue-y-recursos).
 
 ## Pregunta 91 · D
 
@@ -376,7 +376,7 @@ Un límite de pasos, tiempo o presupuesto acota la ejecución aunque el agente r
 
 ## Pregunta 94 · C
 
-Una herramienta MCP expone una operación invocable. Un registro autorizado en otra aplicación se solicita mediante esa capacidad. [Bloque II, tema 6, § 5.3](../../bloque-02-tecnologia-basica/tema-06.md#53-model-context-protocol-mcp).
+El enrutador selecciona expertos en función de la entrada, por lo que se utiliza solo un subconjunto de ellos en cada token. Los restantes siguen formando parte del modelo. [Bloque II, tema 6, § 4.1](../../bloque-02-tecnologia-basica/tema-06.md#41-modelos-y-arquitectura).
 
 ## Pregunta 95 · B
 
@@ -392,7 +392,7 @@ Un data lake puede conservar datos estructurados, semiestructurados y no estruct
 
 ## Pregunta 98 · A
 
-Un modelo frontera se sitúa entre los modelos de capacidades más avanzadas disponibles en su momento. La referencia puede cambiar a medida que mejora el estado de la técnica. [Bloque II, tema 6, § 6.3](../../bloque-02-tecnologia-basica/tema-06.md#63-licencias-y-familias-representativas).
+El prompt de sistema establece las instrucciones generales de la aplicación con prioridad sobre la petición del usuario. La caché y el índice sirven para reutilizar cálculos y recuperar información, no para establecer esa jerarquía. [Bloque II, tema 6, § 4.2](../../bloque-02-tecnologia-basica/tema-06.md#42-adaptación-prompts-y-recuperación).
 
 ## Pregunta 99 · A
 

@@ -1,9 +1,9 @@
-"""Generar y verificar únicamente el PDF de Test y sus solucionarios."""
+"""Generar y verificar únicamente el PDF de Tests y sus solucionarios."""
 from .motor_markdown import ROOT, entrada_anexo, guardar, navegador, open_pdf, opciones, pandoc, pdf_bytes
 from .validar_tests import inventario, validar_cuestionario
 
-TEST_BLOCK = "Test"
-NOMBRE = "Test-TAI-2026.pdf"
+TEST_BLOCK = "Tests"
+NOMBRE = "Tests-TAI-2026.pdf"
 TEST_QUESTIONS = 100
 
 

@@ -161,7 +161,7 @@ def construir(repositorio, referencia, chromium=None):
     (SALIDA / ".nojekyll").touch()
     print(f"Apps listas en {SALIDA}")
     print(f"{sum(len(tema['questions']) for tema in tests)} preguntas y "
-          f"{sum(len(mazo['flashcards']) for mazo in mazos)} tarjetas.")
+          f"{sum(len(mazo['flashcards']) for mazo in mazos)} flashcards.")
     print(f"{len(supuestos)} supuestos y {sum(len(caso['questions']) for caso in supuestos)} preguntas prácticas.")
     print(f"{len(examenes)} exámenes oficiales completos.")
 

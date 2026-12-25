@@ -1,12 +1,12 @@
-"""Generar y verificar únicamente el PDF de Supuestos prácticos."""
+"""Generar y verificar únicamente el PDF de Supuestos."""
 import re
 
 from .motor_markdown import ROOT, entrada_anexo, entrada_markdown, guardar, navegador, opciones
 from .programa import PRACTICE_COUNT, PREGUNTAS_SUPUESTO
 from .validar_fuentes import validar_supuesto
 
-TITULO = "Supuestos prácticos"
-NOMBRE = "Supuestos-practicos-TAI-2026.pdf"
+TITULO = "Supuestos"
+NOMBRE = "Supuestos-TAI-2026.pdf"
 
 
 def practical_paths():
