@@ -704,32 +704,148 @@
 - c) Elimina todos los paquetes perdidos sin redundancia.
 - d) Reduce la latencia al reproducir cada paquete según llega, sin esperar a los restantes.
 
+**101.** Indique la velocidad máxima de transferencia del USB 4.0:
+
+- a) Hasta 20 Gbps.
+- b) Hasta 30 Gbps.
+- c) Hasta 40 Gbps.
+- d) Hasta 50 Gbps.
+
+**102.** Indique cuál de las siguientes es una tecnología de interfaz hardware:
+
+- a) Thunderbird
+- b) HIT
+- c) Thunderbolt
+- d) RISC
+
+**103.** En relación a los sistemas RAID, indique qué configuración permite acceso independiente con paridad distribuida:
+
+- a) RAID 1
+- b) RAID 3
+- c) RAID 4
+- d) RAID 5
+
+**104.** ¿Cuál de los siguientes es el nombre de un conector usado para carga y datos creado por el fabricante Apple?
+
+- a) USB-Tipo C
+- b) iUSB
+- c) iFirewire
+- d) Lightning
+
+**105.** En relación con los sistemas RAID señale la respuesta INCORRECTA:
+
+- a) El RAID 1+0 exige un mínimo de 4 discos.
+- b) RAID 6 amplía el RAID 5 agregando un bloque de paridad.
+- c) RAID 5 necesitará un mínimo de 3 discos para ser implementado.
+- d) Un RAID 4 distribuye la información a nivel de bloques con dos discos de paridad dedicados.
+
+**106.** ¿Cuál de las siguientes es una tecnología de almacenamiento en disco mediante bus serie?
+
+- a) SATA
+- b) ATA
+- c) SCSI
+- d) DLT
+
+**107.** Respecto a la norma USB indique la respuesta INCORRECTA:
+
+- a) USB Type-C es lo mismo que USB 3.1
+- b) La diferencia entre USB 3.1 Gen 1 y USB 3.1 Gen 2 se reduce solamente a la velocidad.
+- c) USB 3.2 permite velocidades de hasta 20 Gbps.
+- d) Los dispositivos USB 2.0 pueden lograr una velocidad de transferencia máxima hasta de 480 Mbps.
+
+**108.** Señale cuál de las siguientes es un formato de interfaz SSD:
+
+- a) HHP
+- b) MMVe
+- c) MMD
+- d) M.2
+
+**109.** Señale cuál es una resolución válida para una pantalla:
+
+- a) 8K UHD - 7680 x 3840 píxeles.
+- b) Ultra HD - 4320 x 1280 píxeles.
+- c) WQHD - 2560 x 1440 píxeles.
+- d) HD - 1920 × 1080 píxeles.
+
+**110.** ¿Cuál es un tipo de panel de una pantalla LCD?
+
+- a) IPS (In-Plane Switching).
+- b) VN (Vertical Nematic).
+- c) TA (Twisted Alignment).
+- d) PSI (Plane Switching Input).
+
+**111.** ¿Cuál de las siguientes características describe correctamente una unidad de estado sólido (SSD)?
+
+- a) Almacena datos en discos magnéticos giratorios de alta densidad.
+- b) Utiliza memoria RAM volátil para el almacenamiento persistente de datos.
+- c) Es un dispositivo para almacenar datos en memoria no volátil sin partes móviles.
+- d) Requiere cabezales de lectura mecánicos para acceder a los datos almacenados.
+
+**112.** ¿Cuál es el ancho de banda máximo de la especificación HDMI 2.1?
+
+- a) 10 Gbps.
+- b) 18 Gbps.
+- c) 32 Gbps.
+- d) 48 Gbps.
+
+**113.** ¿Cuántos fallos de dispositivo puede tolerar un conjunto RAID 5 sin pérdida de datos?
+
+- a) Ningún fallo de dispositivo.
+- b) Un fallo de dispositivo.
+- c) Dos fallos de dispositivo.
+- d) Tres fallos de dispositivo.
+
+**114.** ¿Qué es el Internet Printing Protocol (IPP)?
+
+- a) Una colección de estándares abiertos que define un protocolo de impresión en red de alto nivel.
+- b) Un protocolo de compresión de datos orientado a la transmisión de documentos a impresoras.
+- c) Un formato de archivo para documentos imprimibles de tipo vectorial.
+- d) Un estándar de conexión física para impresoras mediante cable USB.
+
+**115.** Respecto a los sistemas RAID, señale la respuesta INCORRECTA:
+
+- a) RAID 1 está configurado como espejo, los datos son duplicados en otra unidad (mínimo dos) de forma sincronizada.
+- b) RAID 5 es una implementación del striping de discos en la que se incluye información de paridad con cada escritura en disco.
+- c) RAID 10 conocido como RAID 1+0, mantiene configuración de espejo con striping.
+- d) RAID 6 es una variante de RAID 5 que implementa un doble sistema de paridad distribuida, lo que le permite funcionar con un mínimo de tres discos y tolerar el fallo simultáneo de hasta un solo disco.
+
+**116.** El estándar H.245 propuesto por ITU es descrito como:
+
+- a) Sistemas de comunicación multimedia basados en paquetes.
+- b) Protocolos de señalización de llamada y paquetización de trenes de medios para sistemas de comunicación multimedia por paquetes.
+- c) Gestión de funciones y canales de medios adicionales para terminales de la serie H.300.
+- d) Protocolo de control para comunicación multimedia.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | A | 26 | C | 51 | B | 76 | D |
-| 2 | C | 27 | C | 52 | A | 77 | B |
-| 3 | A | 28 | A | 53 | C | 78 | A |
-| 4 | B | 29 | B | 54 | B | 79 | C |
-| 5 | D | 30 | B | 55 | C | 80 | A |
-| 6 | A | 31 | B | 56 | D | 81 | A |
-| 7 | D | 32 | B | 57 | D | 82 | A |
-| 8 | A | 33 | A | 58 | D | 83 | A |
-| 9 | C | 34 | B | 59 | D | 84 | D |
-| 10 | D | 35 | D | 60 | D | 85 | C |
-| 11 | D | 36 | B | 61 | B | 86 | D |
-| 12 | C | 37 | C | 62 | D | 87 | C |
-| 13 | D | 38 | B | 63 | D | 88 | B |
-| 14 | A | 39 | B | 64 | D | 89 | B |
-| 15 | D | 40 | B | 65 | B | 90 | B |
-| 16 | B | 41 | A | 66 | A | 91 | A |
-| 17 | D | 42 | A | 67 | C | 92 | A |
-| 18 | B | 43 | A | 68 | C | 93 | C |
-| 19 | D | 44 | D | 69 | B | 94 | A |
-| 20 | C | 45 | D | 70 | B | 95 | A |
-| 21 | D | 46 | B | 71 | A | 96 | A |
-| 22 | A | 47 | C | 72 | A | 97 | D |
-| 23 | D | 48 | B | 73 | D | 98 | D |
-| 24 | A | 49 | A | 74 | C | 99 | C |
-| 25 | A | 50 | B | 75 | C | 100 | A |
+| 1 | A | 30 | B | 59 | D | 88 | B |
+| 2 | C | 31 | B | 60 | D | 89 | B |
+| 3 | A | 32 | B | 61 | B | 90 | B |
+| 4 | B | 33 | A | 62 | D | 91 | A |
+| 5 | D | 34 | B | 63 | D | 92 | A |
+| 6 | A | 35 | D | 64 | D | 93 | C |
+| 7 | D | 36 | B | 65 | B | 94 | A |
+| 8 | A | 37 | C | 66 | A | 95 | A |
+| 9 | C | 38 | B | 67 | C | 96 | A |
+| 10 | D | 39 | B | 68 | C | 97 | D |
+| 11 | D | 40 | B | 69 | B | 98 | D |
+| 12 | C | 41 | A | 70 | B | 99 | C |
+| 13 | D | 42 | A | 71 | A | 100 | A |
+| 14 | A | 43 | A | 72 | A | 101 | C |
+| 15 | D | 44 | D | 73 | D | 102 | C |
+| 16 | B | 45 | D | 74 | C | 103 | D |
+| 17 | D | 46 | B | 75 | C | 104 | D |
+| 18 | B | 47 | C | 76 | D | 105 | D |
+| 19 | D | 48 | B | 77 | B | 106 | A |
+| 20 | C | 49 | A | 78 | A | 107 | A |
+| 21 | D | 50 | B | 79 | C | 108 | D |
+| 22 | A | 51 | B | 80 | A | 109 | C |
+| 23 | D | 52 | A | 81 | A | 110 | A |
+| 24 | A | 53 | C | 82 | A | 111 | C |
+| 25 | A | 54 | B | 83 | A | 112 | D |
+| 26 | C | 55 | C | 84 | D | 113 | B |
+| 27 | C | 56 | D | 85 | C | 114 | A |
+| 28 | A | 57 | D | 86 | D | 115 | D |
+| 29 | B | 58 | D | 87 | C | 116 | D |

@@ -401,3 +401,39 @@ OWASP ASVS es un estándar de requisitos comprobables de seguridad de aplicacion
 ## Pregunta 100 · D
 
 CVSS, mantenido por FIRST, proporciona un sistema común de métricas para expresar la severidad de vulnerabilidades. La puntuación resume características técnicas; la prioridad de tratamiento también depende del contexto. [FIRST, Common Vulnerability Scoring System](https://www.first.org/cvss/) · [Bloque III, tema 8, § 6.5](../../bloque-03-desarrollo-de-sistemas/tema-08.md#65-pruebas-debilidades-y-dependencias).
+
+## Pregunta 101 · B
+
+Distinguible pertenece al principio perceptible de WCAG: facilita percibir los contenidos, incluidos contraste y separación del fondo. [Bloque III, tema 8, § 3](../../bloque-03-desarrollo-de-sistemas/tema-08.md#3-accesibilidad-web-y-de-interfaces) · [INAP · 2021-11-06 · pregunta 54](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · A
+
+WCAG son las pautas del W3C para hacer accesible el contenido web, organizadas en los principios perceptible, operable, comprensible y robusto. [Bloque III, tema 8, § 3](../../bloque-03-desarrollo-de-sistemas/tema-08.md#3-accesibilidad-web-y-de-interfaces) · [INAP · 2023-09-17 · pregunta 20](../../examenes/tai-l-2023.json).
+
+## Pregunta 103 · B
+
+S-SDLC significa Secure Software Development Life Cycle; la expansión Liability Control no corresponde al término. [Bloque III, tema 8, § 6](../../bloque-03-desarrollo-de-sistemas/tema-08.md#6-seguridad-en-el-desarrollo-de-sistemas) · [INAP · 2023-09-17 · pregunta 56](../../examenes/tai-l-2023.json).
+
+## Pregunta 104 · D
+
+Operable implica poder utilizar la interfaz y la navegación, por ejemplo mediante teclado. [Bloque III, tema 8, § 3](../../bloque-03-desarrollo-de-sistemas/tema-08.md#3-accesibilidad-web-y-de-interfaces) · [INAP · 2023-09-17 · pregunta 57](../../examenes/tai-l-2023.json).
+
+## Pregunta 105 · B
+
+El RD 1112/2018 contempla solicitudes de información accesible y quejas y establece veinte días hábiles para responder. [Bloque III, tema 8, § 2](../../bloque-03-desarrollo-de-sistemas/tema-08.md#2-marco-normativo-de-accesibilidad) · [INAP · 2024-12-14 · pregunta 50](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 106 · D
+
+ATAG son pautas W3C para que las herramientas de autor sean accesibles y produzcan contenido accesible. [Bloque III, tema 8, § 3](../../bloque-03-desarrollo-de-sistemas/tema-08.md#3-accesibilidad-web-y-de-interfaces) · [INAP · 2024-12-14 · pregunta 52](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 107 · B
+
+El ámbito de accesibilidad del RD 1112/2018 incluye contenidos textuales y no textuales, documentos, formularios y multimedia en las condiciones de la norma. [Bloque III, tema 8, § 2](../../bloque-03-desarrollo-de-sistemas/tema-08.md#2-marco-normativo-de-accesibilidad) · [INAP · 2026-05-23 · pregunta 54](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 108 · A
+
+El diseño universal busca utilización por todas las personas sin adaptación especializada, pero admite ayudas técnicas cuando sean necesarias. [Bloque III, tema 8, § 1](../../bloque-03-desarrollo-de-sistemas/tema-08.md#1-accesibilidad-diseño-universal-y-usabilidad) · [INAP · 2026-07-24 · pregunta 54](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 109 · B
+
+HttpOnly bloquea el acceso a la cookie desde scripts como JavaScript y mitiga el robo por XSS; Secure limita su envío a conexiones seguras. [Bloque III, tema 8, § 6](../../bloque-03-desarrollo-de-sistemas/tema-08.md#6-seguridad-en-el-desarrollo-de-sistemas) · [INAP · 2026-07-24 · pregunta 76](../../examenes/tai-l-2026-extraordinario.json).

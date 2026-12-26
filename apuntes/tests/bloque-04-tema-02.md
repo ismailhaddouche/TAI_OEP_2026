@@ -704,32 +704,119 @@
 - c) Exadata
 - d) Data Guard
 
+**101.** En el contexto de la administración del almacenamiento, ¿qué es el “Thin Provisioning”?
+
+- a) Es un mecanismo de despliegue de discos en red para clientes ligeros.
+- b) Es método de virtualización de almacenamiento que permite que el espacio se asigne de forma justa y puntual.
+- c) Es una tecnología que permite agregar discos físicos en caliente a las cabinas de la SAN de forma ligera.
+- d) Es un método por el que se asigna todo el espacio virtualizado disponible y se va a reduciendo (shrinking) a medida que el cliente lo descarta.
+
+**102.** Respecto a la virtualización de máquinas, indique la opción FALSA:
+
+- a) Facilita el despliegue de entornos.
+- b) Requiere aumentar la inversión en hardware específico para la virtualización.
+- c) Posibilita la ejecución de varios sistemas operativos en una única máquina física.
+- d) Permite un aprovechamiento mayor de la capacidad del hardware.
+
+**103.** Una copia de seguridad (backup) diferencial:
+
+- a) Realiza una copia fiel de los datos, lo que implica que un archivo eliminado en el origen, también se eliminará en la copia de seguridad.
+- b) Partiendo de una copia de backup completa, realiza una copia de todos los datos modificados desde que se hizo ese backup completo.
+- c) Realiza una copia sólo de los datos modificados desde el último backup (sea completo o incremental).
+- d) Realiza una copia integral de los datos, copiando todos los contenidos de los sistemas a mantener.
+
+**104.** La regla 3-2-1 de las copias de seguridad consiste en:
+
+- a) Conservar 3 copias de los datos, en 2 medios diferentes con 1 copia almacenada en un lugar externo a la organización.
+- b) Conservar 3 copias de los datos, en 2 medios iguales con 1 copia almacenada en un lugar externo a la organización.
+- c) Conservar 3 copias de los datos, en 2 medios iguales con 1 copia almacenada en un lugar interno a la organización.
+- d) Conservar 3 copias de los datos, en 2 medios diferentes con 1 copia almacenada en un lugar interno a la organización.
+
+**105.** Señale la respuesta correcta referente a los sistemas de almacenamiento SAN y NAS:
+
+- a) SAN es más económico y fácil de configurar.
+- b) SAN es el acrónimo de Storage Attached Network.
+- c) NAS es un dispositivo de almacenamiento compartido basado en archivos.
+- d) NAS es el acrónimo de Network Area Storage.
+
+**106.** Sobre las copias de seguridad, señale la respuesta correcta:
+
+- a) Los backups utilizan poca capacidad de almacenamiento.
+- b) Los backups son manuales, los snapshots son programables.
+- c) Los backups pueden almacenarse en localizaciones y medios distintos.
+- d) Los backups son una representación instantánea del estado de un sistema en un momento específico.
+
+**107.** En sistemas de almacenamiento virtualizado, ¿cuál de las siguientes es una diferencia entre un snapshot y una copia de seguridad?
+
+- a) El snapshot garantiza la conservación permanente de los datos de un sistema, mientras que la copia de seguridad es temporal.
+- b) El snapshot sustituye completamente a la copia de seguridad cuando existe redundancia en el almacenamiento.
+- c) El snapshot replica los datos en un sistema independiente, mientras que la copia de seguridad se mantiene en el mismo sistema.
+- d) Un snapshot es una captura del estado completo de un sistema o conjunto de datos en un momento específico, mientras que un backup consiste en crear una réplica exacta de los datos originales con el propósito de restaurarlos en caso de pérdida, daño o error.
+
+**108.** En virtualización de sistemas, ¿qué caracteriza a un hipervisor de tipo 1?
+
+- a) Se ejecuta directamente sobre el hardware físico y permite ejecutar sistemas operativos invitados.
+- b) Se ejecuta como una aplicación dentro de un sistema operativo anfitrión.
+- c) Se utiliza exclusivamente para virtualizar periféricos de impresión.
+- d) Es una herramienta destinada exclusivamente a realizar copias de seguridad.
+
+**109.** ¿En qué arquitectura de almacenamiento se permite que varios usuarios y dispositivos en la red de área local accedan a los datos desde un área de almacenamiento centralizada en la red?
+
+- a) Arquitectura NAS.
+- b) Arquitectura SAN.
+- c) Arquitectura DAS.
+- d) Arquitectura de Disco Interno.
+
+**110.** ¿Cuál de las siguientes opciones es un ejemplo de hipervisor de tipo 1?
+
+- a) VirtualBox.
+- b) VMware Workstation.
+- c) VMware ESXi.
+- d) Parallels Desktop.
+
+**111.** Señale la respuesta correcta en el ámbito de la infraestructura de escritorio virtual (VDI):
+
+- a) VDI es el alojamiento de entornos de escritorio en un servidor central.
+- b) En VDI persistente el cliente final puede estar conectado al mismo escritorio cada vez o a uno aleatorio del grupo.
+- c) En VDI no persistente cada vez que un usuario accede al entorno VDI, se conecta al mismo escritorio con todos sus cambios retenidos en la imagen del sistema operativo virtual, incluso después de reiniciar la conexión.
+- d) No es necesario que los clientes finales estén constantemente conectados al servidor para que puedan mantener el acceso a los escritorios virtualizados.
+
+**112.** En Oracle 11g, ¿cuál es el comando de RMAN para listar los scripts globales y locales disponibles para ejecutar?
+
+- a) RMAN> list script;
+- b) RMAN> list script names;
+- c) RMAN> list;
+- d) RMAN> list global script names;
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | A | 26 | C | 51 | B | 76 | D |
-| 2 | B | 27 | D | 52 | B | 77 | C |
-| 3 | C | 28 | C | 53 | D | 78 | A |
-| 4 | B | 29 | B | 54 | B | 79 | A |
-| 5 | C | 30 | D | 55 | A | 80 | D |
-| 6 | D | 31 | A | 56 | D | 81 | B |
-| 7 | C | 32 | A | 57 | D | 82 | D |
-| 8 | D | 33 | D | 58 | D | 83 | B |
-| 9 | C | 34 | A | 59 | B | 84 | B |
-| 10 | D | 35 | D | 60 | C | 85 | D |
-| 11 | B | 36 | D | 61 | C | 86 | B |
-| 12 | C | 37 | A | 62 | B | 87 | B |
-| 13 | D | 38 | B | 63 | A | 88 | B |
-| 14 | A | 39 | C | 64 | A | 89 | B |
-| 15 | B | 40 | C | 65 | A | 90 | D |
-| 16 | B | 41 | A | 66 | D | 91 | D |
-| 17 | D | 42 | D | 67 | A | 92 | D |
-| 18 | B | 43 | C | 68 | C | 93 | A |
-| 19 | A | 44 | C | 69 | D | 94 | A |
-| 20 | C | 45 | B | 70 | A | 95 | C |
-| 21 | A | 46 | A | 71 | D | 96 | D |
-| 22 | B | 47 | B | 72 | C | 97 | B |
-| 23 | A | 48 | C | 73 | A | 98 | A |
-| 24 | D | 49 | B | 74 | A | 99 | B |
-| 25 | D | 50 | B | 75 | A | 100 | D |
+| 1 | A | 29 | B | 57 | D | 85 | D |
+| 2 | B | 30 | D | 58 | D | 86 | B |
+| 3 | C | 31 | A | 59 | B | 87 | B |
+| 4 | B | 32 | A | 60 | C | 88 | B |
+| 5 | C | 33 | D | 61 | C | 89 | B |
+| 6 | D | 34 | A | 62 | B | 90 | D |
+| 7 | C | 35 | D | 63 | A | 91 | D |
+| 8 | D | 36 | D | 64 | A | 92 | D |
+| 9 | C | 37 | A | 65 | A | 93 | A |
+| 10 | D | 38 | B | 66 | D | 94 | A |
+| 11 | B | 39 | C | 67 | A | 95 | C |
+| 12 | C | 40 | C | 68 | C | 96 | D |
+| 13 | D | 41 | A | 69 | D | 97 | B |
+| 14 | A | 42 | D | 70 | A | 98 | A |
+| 15 | B | 43 | C | 71 | D | 99 | B |
+| 16 | B | 44 | C | 72 | C | 100 | D |
+| 17 | D | 45 | B | 73 | A | 101 | B |
+| 18 | B | 46 | A | 74 | A | 102 | B |
+| 19 | A | 47 | B | 75 | A | 103 | B |
+| 20 | C | 48 | C | 76 | D | 104 | A |
+| 21 | A | 49 | B | 77 | C | 105 | C |
+| 22 | B | 50 | B | 78 | A | 106 | C |
+| 23 | A | 51 | B | 79 | A | 107 | D |
+| 24 | D | 52 | B | 80 | D | 108 | A |
+| 25 | D | 53 | D | 81 | B | 109 | A |
+| 26 | C | 54 | B | 82 | D | 110 | C |
+| 27 | D | 55 | A | 83 | B | 111 | A |
+| 28 | C | 56 | D | 84 | B | 112 | B |

@@ -401,3 +401,63 @@ RIP considera inalcanzable una red cuya métrica llega a 16 saltos. El mayor val
 ## Pregunta 100 · C
 
 Header Checksum cubre exclusivamente la cabecera IPv4, incluidas las opciones presentes. Cuando cambia un campo de la cabecera, como TTL, los equipos de reenvío actualizan la suma. [RFC 791](https://www.rfc-editor.org/rfc/rfc791.html) · [Bloque IV, tema 7, § 3.1](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#31-características-y-cabecera).
+
+## Pregunta 101 · B
+
+IGRP es un protocolo histórico de vector de distancia de Cisco, frente a los de estado de enlace. [Bloque IV, tema 7, § 6](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#6-protocolos-de-control-de-internet) · [INAP · 2021-11-06 · pregunta 73](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · B
+
+UDP no garantiza entrega ni orden ni exige confirmación; TCP sí proporciona entrega fiable y ordenada. [Bloque IV, tema 7, § 7](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#7-capa-de-transporte) · [INAP · 2021-11-06 · pregunta 80](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · C
+
+Las direcciones IPv6 multicast empiezan por FF, es decir, FF00::/8. [Bloque IV, tema 7, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#5-ipv6) · [INAP · 2023-09-17 · pregunta 73](../../examenes/tai-l-2023.json).
+
+## Pregunta 104 · C
+
+El servicio confirmado incluye solicitud, indicación, respuesta y confirmación; el no confirmado prescinde de las dos últimas. [Bloque IV, tema 7, § 1](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#1-arquitecturas-de-comunicación) · [INAP · 2023-09-17 · pregunta 74](../../examenes/tai-l-2023.json).
+
+## Pregunta 105 · C
+
+ARP resuelve la dirección MAC correspondiente a una IPv4 dentro del enlace local. [Bloque IV, tema 7, § 2](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#2-capa-de-acceso-a-red) · [INAP · 2024-12-14 · pregunta 58](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 106 · B
+
+ISO/IEC 7498-1:1994 sigue vigente y formaliza el modelo OSI de siete capas; MAC y LLC pertenecen a enlace. [ISO](https://www.iso.org/standard/20269.html) · [Bloque IV, tema 7, § 1](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#1-arquitecturas-de-comunicación) · [INAP · 2024-12-14 · pregunta 72](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 107 · D
+
+ICMP es un protocolo de control de la capa Internet, no un protocolo de transporte. [Bloque IV, tema 7, § 1](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#1-arquitecturas-de-comunicación) · [INAP · 2024-12-14 · pregunta 73](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 108 · B
+
+Con /26 los rangos son bloques de 64 direcciones: .71 está en .64–.127 y .133 en .128–.191, dos subredes distintas. [Bloque IV, tema 7, § 4](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#4-subredes-y-encaminamiento-ipv4) · [INAP · 2024-12-14 · pregunta 74](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 109 · B
+
+La capa de presentación OSI transforma representaciones y sintaxis de datos, incluido cifrado o compresión conceptual. [Bloque IV, tema 7, § 1](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#1-arquitecturas-de-comunicación) · [INAP · 2026-05-23 · pregunta 71](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 110 · B
+
+Para 600 subredes se necesitan 10 bits (2^10=1024, 2^9=512), por lo que /8+10=/18. [Bloque IV, tema 7, § 4](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#4-subredes-y-encaminamiento-ipv4) · [INAP · 2026-05-23 · pregunta 73](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 111 · B
+
+Hop Limit se decrementa en cada nodo de reenvío; al agotarse el paquete se descarta. [Bloque IV, tema 7, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#5-ipv6) · [INAP · 2026-05-23 · pregunta 74](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 112 · C
+
+SIP emplea por defecto el puerto 5060 TCP o UDP; para SIP protegido con TLS se utiliza habitualmente 5061. [Bloque IV, tema 7, § 8](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#8-protocolos-de-aplicación) · [INAP · 2026-07-24 · pregunta 72](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 113 · A
+
+CG-NAT comparte una IPv4 pública entre múltiples abonados del proveedor, mediante traducción de direcciones y puertos. [Bloque IV, tema 7, § 3](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#3-protocolo-ipv4) · [INAP · 2026-07-24 · pregunta 73](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 114 · A
+
+En la clasificación histórica IPv4, clase A tiene primer octeto 1–126; 2.17.39.162 pertenece a ese rango. [Bloque IV, tema 7, § 3](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#3-protocolo-ipv4) · [INAP · 2026-07-24 · pregunta 74](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 115 · D
+
+Telnet usa por defecto TCP 23; SSH usa TCP 22 y protege la sesión mediante criptografía. [Bloque IV, tema 7, § 8](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#8-protocolos-de-aplicación) · [INAP · 2026-07-24 · pregunta 75](../../examenes/tai-l-2026-extraordinario.json).

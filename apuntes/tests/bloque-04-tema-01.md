@@ -704,32 +704,98 @@
 - c) `services.msc`
 - d) `perfmon.msc`
 
+**101.** En los sistemas Linux, si se ejecuta el comando chmod 640 para modificar los permisos de un archivo, ¿qué permisos estoy asignando?
+
+- a) Acceso de lectura, escritura y ejecución al propietario, acceso de lectura al grupo y ningún acceso al resto de usuarios.
+- b) Acceso de lectura, escritura y ejecución al propietario, acceso de lectura y escritura al grupo, y acceso de ejecución al resto de usuarios.
+- c) Acceso de lectura y escritura al propietario, acceso de lectura al grupo, y ningún acceso al resto de usuarios.
+- d) Acceso de lectura y escritura al propietario, acceso de ejecución al grupo, y ningún acceso al resto de usuarios.
+
+**102.** En sistemas Debian, ¿cuál de los siguientes comandos permitiría descargar la información de los paquetes desde todas las fuentes configuradas?
+
+- a) apt update
+- b) apt upgrade
+- c) apt full-upgrade
+- d) apt list
+
+**103.** ¿Qué comando se debe ejecutar para mostrar un listado de los servicios en ejecución en un ordenador con sistema operativo Windows 10?
+
+- a) Net view services
+- b) Net start process
+- c) Net start
+- d) Net start all
+
+**104.** En un sistema UNIX, cuál es la respuesta INCORRECTA:
+
+- a) El GID es el número de identificación de grupo.
+- b) El UID es el número de identificación de usuario.
+- c) El administrador del sistema se denomina root.
+- d) El proceso init se refiere al proceso de arranque de un usuario.
+
+**105.** El comando sfc /scannow:
+
+- a) Examina todos los archivos de sistema protegidos y reemplaza los archivos dañados con una copia en caché.
+- b) Rrepara el entorno de arranque ubicado en la partición del sistema.
+- c) Muestra o establece la directiva de red de área de almacenamiento (sanSAN) para el sistema operativo.
+- d) Analizar uno o varios servidores con una directiva generada por SCW.
+
+**106.** ¿Qué formato de disco se puede usar de manera nativa tanto en sistemas operativos Windows, en volúmenes de más de 32 GB, como en macOS Tahoe?
+
+- a) ExFAT
+- b) APFS
+- c) HFS+
+- d) ReFS
+
+**107.** En Linux, para ver en tiempo real el contenido de un fichero de registro a medida que crece, se puede usar el comando:
+
+- a) tail -r
+- b) tail -f
+- c) tail -w
+- d) tail -u
+
+**108.** Una tarea en el Crontab de Linux con la especificación de tiempo 0 5 8 11 * se ejecutará:
+
+- a) A las 00:05 del día 11 de agosto.
+- b) A las 05:00 del día 8 de noviembre.
+- c) A las 05:00 del día 11 de agosto.
+- d) A las 00:05 del día 8 de noviembre.
+
+**109.** En Linux si queremos renombrar el archivo denominado “PAGOS” con el nuevo nombre “RECIBOS”, ejecutaremos el comando:
+
+- a) rm PAGOS RECIBOS
+- b) mv PAGOS RECIBOS
+- c) mv RECIBOS PAGOS
+- d) rm RECIBOS PAGOS
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | B | 26 | A | 51 | A | 76 | B |
-| 2 | C | 27 | D | 52 | B | 77 | B |
-| 3 | B | 28 | B | 53 | B | 78 | B |
-| 4 | D | 29 | D | 54 | C | 79 | D |
-| 5 | B | 30 | C | 55 | C | 80 | C |
-| 6 | A | 31 | D | 56 | B | 81 | C |
-| 7 | A | 32 | A | 57 | D | 82 | C |
-| 8 | D | 33 | D | 58 | A | 83 | A |
-| 9 | C | 34 | C | 59 | D | 84 | A |
-| 10 | A | 35 | B | 60 | B | 85 | D |
-| 11 | C | 36 | B | 61 | A | 86 | C |
-| 12 | C | 37 | A | 62 | B | 87 | D |
-| 13 | D | 38 | D | 63 | C | 88 | B |
-| 14 | D | 39 | A | 64 | A | 89 | C |
-| 15 | A | 40 | B | 65 | A | 90 | A |
-| 16 | B | 41 | A | 66 | C | 91 | D |
-| 17 | B | 42 | C | 67 | C | 92 | D |
-| 18 | D | 43 | C | 68 | D | 93 | D |
-| 19 | A | 44 | B | 69 | D | 94 | D |
-| 20 | B | 45 | D | 70 | D | 95 | A |
-| 21 | C | 46 | A | 71 | D | 96 | C |
-| 22 | A | 47 | C | 72 | D | 97 | B |
-| 23 | B | 48 | A | 73 | D | 98 | C |
-| 24 | A | 49 | A | 74 | C | 99 | C |
-| 25 | D | 50 | B | 75 | C | 100 | A |
+| 1 | B | 29 | D | 57 | D | 85 | D |
+| 2 | C | 30 | C | 58 | A | 86 | C |
+| 3 | B | 31 | D | 59 | D | 87 | D |
+| 4 | D | 32 | A | 60 | B | 88 | B |
+| 5 | B | 33 | D | 61 | A | 89 | C |
+| 6 | A | 34 | C | 62 | B | 90 | A |
+| 7 | A | 35 | B | 63 | C | 91 | D |
+| 8 | D | 36 | B | 64 | A | 92 | D |
+| 9 | C | 37 | A | 65 | A | 93 | D |
+| 10 | A | 38 | D | 66 | C | 94 | D |
+| 11 | C | 39 | A | 67 | C | 95 | A |
+| 12 | C | 40 | B | 68 | D | 96 | C |
+| 13 | D | 41 | A | 69 | D | 97 | B |
+| 14 | D | 42 | C | 70 | D | 98 | C |
+| 15 | A | 43 | C | 71 | D | 99 | C |
+| 16 | B | 44 | B | 72 | D | 100 | A |
+| 17 | B | 45 | D | 73 | D | 101 | C |
+| 18 | D | 46 | A | 74 | C | 102 | A |
+| 19 | A | 47 | C | 75 | C | 103 | C |
+| 20 | B | 48 | A | 76 | B | 104 | D |
+| 21 | C | 49 | A | 77 | B | 105 | A |
+| 22 | A | 50 | B | 78 | B | 106 | A |
+| 23 | B | 51 | A | 79 | D | 107 | B |
+| 24 | A | 52 | B | 80 | C | 108 | B |
+| 25 | D | 53 | B | 81 | C | 109 | B |
+| 26 | A | 54 | C | 82 | C |  |  |
+| 27 | D | 55 | C | 83 | A |  |  |
+| 28 | B | 56 | B | 84 | A |  |  |

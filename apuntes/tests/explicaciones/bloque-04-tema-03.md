@@ -401,3 +401,43 @@ Helm empaqueta recursos de una aplicación Kubernetes en charts. Estos reúnen p
 ## Pregunta 100 · B
 
 La transferencia SMTP entre agentes de correo usa habitualmente el puerto TCP 25. Los puertos de submission se emplean para el envío desde clientes. [RFC 5321](https://www.rfc-editor.org/rfc/rfc5321.html) · [Bloque IV, tema 3, § 1.3](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#13-smtp-y-esmtp).
+
+## Pregunta 101 · C
+
+SMTP transfiere el correo al servidor y entre servidores; POP3 e IMAP permiten al destinatario acceder a su buzón. [Bloque IV, tema 3, § 1](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#1-correo-electrónico) · [INAP · 2021-11-06 · pregunta 62](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · A
+
+La orquestación coordina mediante un componente central; la coreografía distribuye la coordinación mediante eventos. [Bloque IV, tema 3, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#5-administración-de-microservicios) · [INAP · 2021-11-06 · pregunta 63](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · B
+
+Pod, Service, Volume y Namespace son objetos o conceptos básicos de Kubernetes; no son motores de virtualización. [Bloque IV, tema 3, § 4](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#4-orquestación-de-contenedores) · [INAP · 2023-09-17 · pregunta 23](../../examenes/tai-l-2023.json).
+
+## Pregunta 104 · D
+
+metadata alberga nombre, espacio de nombres, etiquetas y datos de identidad del objeto. [Bloque IV, tema 3, § 4](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#4-orquestación-de-contenedores) · [INAP · 2023-09-17 · pregunta 65](../../examenes/tai-l-2023.json).
+
+## Pregunta 105 · C
+
+Outlook es un cliente de correo; SMTP, POP3 e IMAP son protocolos. [Bloque IV, tema 3, § 1](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#1-correo-electrónico) · [INAP · 2023-09-17 · pregunta 66](../../examenes/tai-l-2023.json).
+
+## Pregunta 106 · A
+
+IMAP permite gestionar y sincronizar el correo almacenado en el servidor sin descargarlo permanentemente al equipo. [Bloque IV, tema 3, § 1](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#1-correo-electrónico) · [INAP · 2024-12-14 · pregunta 63](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 107 · A
+
+Docker, containerd y Podman son tecnologías de contenedores; no dependen de virtualizar un sistema operativo invitado por contenedor. [Bloque IV, tema 3, § 3](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#3-administración-de-contenedores) · [INAP · 2024-12-14 · pregunta 64](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 108 · A
+
+docker run crea y ejecuta un contenedor a partir de una imagen; docker start arranca uno ya creado. [Bloque IV, tema 3, § 3](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#3-administración-de-contenedores) · [INAP · 2026-05-23 · pregunta 64](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 109 · C
+
+kube-scheduler asigna Pods pendientes a nodos que satisfacen sus requisitos y restricciones. [Bloque IV, tema 3, § 4](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#4-orquestación-de-contenedores) · [INAP · 2026-05-23 · pregunta 65](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 110 · B
+
+Kubernetes automatiza despliegue, escalado y operación de aplicaciones en contenedores. [Bloque IV, tema 3, § 4](../../bloque-04-sistemas-y-comunicaciones/tema-03.md#4-orquestación-de-contenedores) · [INAP · 2026-07-24 · pregunta 64](../../examenes/tai-l-2026-extraordinario.json).

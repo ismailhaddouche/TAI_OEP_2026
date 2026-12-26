@@ -401,3 +401,39 @@ La opción `/f` de CHKDSK solicita que se corrijan errores lógicos del volumen.
 ## Pregunta 100 · A
 
 `diskmgmt.msc` abre Administración de discos. El complemento muestra los discos, las particiones y los volúmenes y permite gestionar su configuración. [Microsoft Learn, Administración de discos](https://learn.microsoft.com/en-us/windows-server/storage/disk-management/overview-of-disk-management) · [Bloque IV, tema 1, § 2.2](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#22-herramientas-administrativas) · [Bloque IV, tema 1, § 3.4](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#34-discos-y-sistemas-de-archivos).
+
+## Pregunta 101 · C
+
+En octal 6=lectura y escritura, 4=lectura y 0=ningún permiso; se aplican sucesivamente a propietario, grupo y otros. [Bloque IV, tema 1, § 3](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#3-administración-de-linux) · [INAP · 2021-11-06 · pregunta 32](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · A
+
+apt update refresca los índices de paquetes disponibles; apt upgrade instala actualizaciones. [Bloque IV, tema 1, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#5-actualización-mantenimiento-y-automatización) · [INAP · 2021-11-06 · pregunta 59](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · C
+
+net start sin parámetros enumera los servicios arrancados en Windows. [Bloque IV, tema 1, § 2](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#2-administración-de-windows) · [INAP · 2021-11-06 · pregunta 64](../../examenes/tai-l-2021.json).
+
+## Pregunta 104 · D
+
+init se relaciona con la inicialización del sistema y servicios, no con el arranque de un usuario. [Bloque IV, tema 1, § 3](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#3-administración-de-linux) · [INAP · 2023-09-17 · pregunta 62](../../examenes/tai-l-2023.json).
+
+## Pregunta 105 · A
+
+sfc /scannow verifica y repara archivos protegidos de Windows mediante System File Checker. [Bloque IV, tema 1, § 6](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#6-diagnóstico-y-reparación) · [INAP · 2024-12-14 · pregunta 56](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 106 · A
+
+exFAT admite volúmenes grandes y se usa de forma nativa en Windows y macOS; APFS es propio de Apple. [Bloque IV, tema 1, § 2](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#2-administración-de-windows) · [INAP · 2026-05-23 · pregunta 59](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 107 · B
+
+tail -f muestra el final de un archivo y sigue las líneas nuevas conforme se añaden. [Bloque IV, tema 1, § 3](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#3-administración-de-linux) · [INAP · 2026-05-23 · pregunta 60](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 108 · B
+
+Los campos cron son minuto, hora, día del mes, mes y día de semana. 0 5 8 11 * especifica 5:00 el 8 de noviembre. [Bloque IV, tema 1, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#5-actualización-mantenimiento-y-automatización) · [INAP · 2026-05-23 · pregunta 61](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 109 · B
+
+El comando mv origen destino mueve o renombra un archivo; no hay que copiar y borrar por separado. [Bloque IV, tema 1, § 3](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#3-administración-de-linux) · [INAP · 2026-07-24 · pregunta 30](../../examenes/tai-l-2026-extraordinario.json).

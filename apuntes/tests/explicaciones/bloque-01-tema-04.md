@@ -401,3 +401,39 @@ La Presidencia del Consejo de Transparencia y Buen Gobierno se nombra por cinco 
 ## Pregunta 100 · B
 
 La inamovilidad protege la condición de funcionario de carrera. El puesto concreto puede variar mediante los mecanismos de provisión y movilidad previstos. [Art. 14.a EBEP](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a14) · [Bloque I, tema 4, § 2.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#21-derechos-individuales-art-14).
+
+## Pregunta 101 · C
+
+El ODS 6 se denomina Agua limpia y saneamiento, no Aguas residuales y saneamiento. [Bloque I, tema 4, § 10.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#103-los-17-objetivos-de-desarrollo-sostenible) · [INAP · 2021-11-06 · pregunta 6](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · B
+
+El artículo 36 distingue la Secretaría de Estado de Administraciones Públicas de una inexistente subsecretaría con ese nombre. [Bloque I, tema 4, § 9.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#93-consejo-de-transparencia-y-buen-gobierno-arts-3340) · [INAP · 2021-11-06 · pregunta 7](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · D
+
+El artículo 24.4 de la Ley 19/2013 fija tres meses para resolver y notificar; el silencio es desestimatorio. [Bloque I, tema 4, § 8.6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#86-reclamación-y-recurso-arts-2324) · [INAP · 2023-09-17 · pregunta 6](../../examenes/tai-l-2023.json).
+
+## Pregunta 104 · C
+
+El art. 17.1 Ley 19/2013 dirige la solicitud al titular de la entidad u órgano poseedor de la información. [Bloque I, tema 4, § 8.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#85-ejercicio-del-derecho-de-acceso-arts-1722) · [INAP · 2024-12-14 · pregunta 12](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 105 · D
+
+El primero de los 17 ODS busca acabar con la pobreza en todas sus formas. [Bloque I, tema 4, § 10.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#103-los-17-objetivos-de-desarrollo-sostenible) · [INAP · 2026-05-23 · pregunta 7](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 106 · B
+
+El art. 78 TREBEP establece procedimientos de provisión según igualdad, mérito, capacidad y publicidad; conocimiento no es uno de esos principios. [Bloque I, tema 4, § 3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#3-ordenación-provisión-de-puestos-y-movilidad) · [INAP · 2026-05-23 · pregunta 8](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 107 · A
+
+El artículo 36 de la Ley 19/2013 incluye expresamente a un representante del Defensor del Pueblo. [Bloque I, tema 4, § 9.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#93-consejo-de-transparencia-y-buen-gobierno-arts-3340) · [INAP · 2026-05-23 · pregunta 9](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 108 · A
+
+El art. 17.2 exige identidad, información solicitada, dirección de contacto y, en su caso, modalidad de acceso. [Bloque I, tema 4, § 8.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#85-ejercicio-del-derecho-de-acceso-arts-1722) · [INAP · 2026-07-24 · pregunta 8](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 109 · D
+
+El art. 18 Ley 53/1984 exige inscripción de las resoluciones de compatibilidad en los registros de personal. [Bloque I, tema 4, § 6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#6-incompatibilidades) · [INAP · 2026-07-24 · pregunta 9](../../examenes/tai-l-2026-extraordinario.json).

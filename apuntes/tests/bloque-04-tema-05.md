@@ -704,32 +704,156 @@
 - c) Keylogger.
 - d) Rootkit.
 
+**101.** ¿Indique la afirmación FALSA con respecto al proceso de firma digital?
+
+- a) La aplicación o dispositivo digital utilizados para la firma digital crea un resumen del documento a firmar utilizando una función hash.
+- b) La aplicación cifra el documento a firmar asegurando la confidencialidad.
+- c) La aplicación cifra el resumen del documento a firmar obteniendo a su vez otro documento electrónico que corresponde con la firma electrónica.
+- d) Para cifrar el resumen, la aplicación utiliza la clave privada.
+
+**102.** Indique cuál de las siguientes opciones se corresponde con el concepto de ITIL:
+
+- a) Su origen proviene de la metodología Kaizen y ofrece a las organizaciones un instrumento útil para la sistematización de las actividades que dan soporte al ciclo de vida del software.
+- b) Es una librería java, referida a la seguridad, que forma parte de la plataforma de Jakarta EE.
+- c) Es una colección de mejores prácticas de gestión de servicios de tecnologías de la información.
+- d) Es una metodología de análisis y gestión de riesgos de los sistemas de información.
+
+**103.** La herramienta del CCN-CERT que permite realizar análisis estático de código dañino a través de múltiples motores antivirus y antimalware para plataformas Windows y Linux es:
+
+- a) MARIA
+- b) PILAR
+- c) CLARA
+- d) REYES
+
+**104.** Para valorar el nivel de disponibilidad y seguridad de un CPD, el estándar ANSI EIA/TIA 942 estableció:
+
+- a) Cuatro niveles, siendo TIER I el de mayor disponibilidad y TIER IV el de menor.
+- b) Tres niveles, siendo TIER I el de mayor disponibilidad y TIER III el de menor.
+- c) Tres niveles, siendo TIER I el de menor disponibilidad y TIER III el de mayor.
+- d) Cuatro niveles, siendo TIER I el de menor disponibilidad y TIER IV el de mayor.
+
+**105.** Señale qué afirmación es correcta con respecto a las soluciones de Ciberseguridad proporcionadas por el Centro Criptológico Nacional (CCN):
+
+- a) CLARA, protección y trazabilidad del dato.
+- b) ELENA, Simulador de Técnicas de Cibervigilancia.
+- c) GLORIA, Gestión de eventos e información de seguridad.
+- d) MONICA, Gestor de logs para responder ante incidentes y amenazas.
+
+**106.** ¿Qué es ECDSA?
+
+- a) Un algoritmo de firma.
+- b) Un estándar estadounidense de cableado.
+- c) Un organismo regulador internacional.
+- d) Un protocolo de nivel de enlace.
+
+**107.** ¿Cuál de las siguientes es una herramienta de ticketing para la gestión de incidentes de seguridad en las entidades del ámbito de aplicación del Esquema Nacional de Seguridad?
+
+- a) ATENEA.
+- b) MONICA.
+- c) LUCIA.
+- d) INES.
+
+**108.** Indique la respuesta correcta sobre tipos de ataque a un sistema de información:
+
+- a) El sniffing es la generación de tráfico utilizando un origen falseado.
+- b) El spoofing es la captura del tráfico que circula por una red.
+- c) Denegacion de servicio distribuida (DDoS) es un ataque a varios objetivos desde un solo punto, con la finalidad de degradar total o parcialmente los servicios prestados por esos recursos a sus usuarios legítimos.
+- d) El barrido (“escaneo”) de puertos es un ataque que trata de obtener información básica acerca de qué servicios se ofrecen en un determinado sistema, así como otros detalles técnicos del mismo.
+
+**109.** La herramienta del CCN que proporciona visibilidad y control sobre la red es:
+
+- a) CARMEN.
+- b) EMMA.
+- c) MONICA.
+- d) OLVIDO.
+
+**110.** De acuerdo con el CCN-CERT, ¿cuál de los siguientes NO se considera un mecanismo de Autenticación Multi-Factor (MFA)?
+
+- a) Contraseña + Token OTP (One Time Password).
+- b) Escáner de Iris + Huella dactilar.
+- c) Contraseña + Escáner de Iris.
+- d) Tarjeta de identificación + Reconocimiento facial.
+
+**111.** ¿Cuál de las siguientes es una base de datos de vulnerabilidades?
+
+- a) NVD.
+- b) UTM.
+- c) CVDB.
+- d) SCAP.
+
+**112.** Según el estándar ANSI/TIA 942-B, la zona de un Centro de Procesamiento de Datos donde se ubican elementos finales, como un servidor o un mainframe, se denomina:
+
+- a) MDA (Main Distribution Area).
+- b) EDA (Equipment Distribution Area).
+- c) HDA (Horizontal Distribution Area).
+- d) IDA (Intermediate Distribution Area).
+
+**113.** De acuerdo con el CCN-CERT, solo se autorizan los métodos de Key Exchange que proporcionen una fortaleza de seguridad de, al menos:
+
+- a) 192 bits.
+- b) 128 bits.
+- c) 112 bits.
+- d) 256 bits.
+
+**114.** ¿Cuál de los siguientes es un sistema de gestión de servicios (ITSM)?
+
+- a) RabbitMQ.
+- b) Remedy/Helix.
+- c) Hibernate.
+- d) Snort.
+
+**115.** ¿Cuál de las siguientes metodologías NO se corresponde a una metodología de riesgos?
+
+- a) OCTAVE.
+- b) MAGERIT.
+- c) NIST SP 800-30.
+- d) PRICE3.
+
+**116.** ¿Qué es el plenum, de acuerdo con el estándar ANSI/TIA 942-B?
+
+- a) Un compartimento donde uno o más conductos de aire están conectados y que forma parte del sistema de distribución del aire.
+- b) Un conductor metálico sólido o trenzado aislado individualmente.
+- c) Una unión de conductores destinada a ser permanente.
+- d) Un cable utilizado para establecer conexiones en un panel de conexión.
+
+**117.** ¿Qué tipo de cifrado es el algoritmo RSA?
+
+- a) Un criptosistema de clave privada.
+- b) Un criptosistema de clave pública.
+- c) Un criptosistema lineal.
+- d) Un criptosistema elipsoidal.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | C | 26 | A | 51 | D | 76 | A |
-| 2 | C | 27 | C | 52 | D | 77 | D |
-| 3 | A | 28 | A | 53 | D | 78 | D |
-| 4 | A | 29 | C | 54 | C | 79 | B |
-| 5 | C | 30 | A | 55 | B | 80 | D |
-| 6 | D | 31 | A | 56 | B | 81 | B |
-| 7 | A | 32 | D | 57 | C | 82 | B |
-| 8 | C | 33 | C | 58 | C | 83 | D |
-| 9 | C | 34 | B | 59 | B | 84 | D |
-| 10 | D | 35 | D | 60 | C | 85 | A |
-| 11 | C | 36 | B | 61 | D | 86 | A |
-| 12 | C | 37 | C | 62 | A | 87 | C |
-| 13 | A | 38 | B | 63 | B | 88 | D |
-| 14 | B | 39 | D | 64 | B | 89 | B |
-| 15 | C | 40 | B | 65 | A | 90 | A |
-| 16 | A | 41 | B | 66 | A | 91 | C |
-| 17 | B | 42 | A | 67 | D | 92 | A |
-| 18 | A | 43 | A | 68 | B | 93 | C |
-| 19 | D | 44 | D | 69 | D | 94 | B |
-| 20 | C | 45 | A | 70 | D | 95 | C |
-| 21 | C | 46 | D | 71 | B | 96 | C |
-| 22 | B | 47 | C | 72 | A | 97 | A |
-| 23 | C | 48 | B | 73 | C | 98 | A |
-| 24 | A | 49 | D | 74 | A | 99 | D |
-| 25 | C | 50 | C | 75 | D | 100 | D |
+| 1 | C | 31 | A | 61 | D | 91 | C |
+| 2 | C | 32 | D | 62 | A | 92 | A |
+| 3 | A | 33 | C | 63 | B | 93 | C |
+| 4 | A | 34 | B | 64 | B | 94 | B |
+| 5 | C | 35 | D | 65 | A | 95 | C |
+| 6 | D | 36 | B | 66 | A | 96 | C |
+| 7 | A | 37 | C | 67 | D | 97 | A |
+| 8 | C | 38 | B | 68 | B | 98 | A |
+| 9 | C | 39 | D | 69 | D | 99 | D |
+| 10 | D | 40 | B | 70 | D | 100 | D |
+| 11 | C | 41 | B | 71 | B | 101 | B |
+| 12 | C | 42 | A | 72 | A | 102 | C |
+| 13 | A | 43 | A | 73 | C | 103 | A |
+| 14 | B | 44 | D | 74 | A | 104 | D |
+| 15 | C | 45 | A | 75 | D | 105 | B |
+| 16 | A | 46 | D | 76 | A | 106 | A |
+| 17 | B | 47 | C | 77 | D | 107 | C |
+| 18 | A | 48 | B | 78 | D | 108 | D |
+| 19 | D | 49 | D | 79 | B | 109 | B |
+| 20 | C | 50 | C | 80 | D | 110 | B |
+| 21 | C | 51 | D | 81 | B | 111 | A |
+| 22 | B | 52 | D | 82 | B | 112 | B |
+| 23 | C | 53 | D | 83 | D | 113 | C |
+| 24 | A | 54 | C | 84 | D | 114 | B |
+| 25 | C | 55 | B | 85 | A | 115 | D |
+| 26 | A | 56 | B | 86 | A | 116 | A |
+| 27 | C | 57 | C | 87 | C | 117 | B |
+| 28 | A | 58 | C | 88 | D |  |  |
+| 29 | C | 59 | B | 89 | B |  |  |
+| 30 | A | 60 | C | 90 | A |  |  |

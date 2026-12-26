@@ -704,32 +704,112 @@
 - c) Un negativo para un elemento que se había insertado.
 - d) Un positivo para un elemento que no se había insertado.
 
+**101.** ¿Cuál de las siguientes opciones NO se corresponde con una de las 12 Reglas de Codd?
+
+- a) Regla de la no subversión. Si el sistema ofrece una interfaz de acceso a bajo nivel, dicho acceso no se podrá usar para subvertir el sistema (por ejemplo para sortear restricciones de integridad o seguridad).
+- b) Tratamiento sistemático de valores nulos. El sistema debe permitir que haya campos nulos. Se debe disponer de una representación de valores desconocidos y no aplicables diferente de los valores normales.
+- c) Dependencia de la distribución. Que la base de datos se almacene o gestione de forma distribuida en varios servidores afecta al uso de la misma y a la programación de las aplicaciones de usuario.
+- d) Catálogo dinámico en línea basado en el modelo relacional. El sistema debe soportar un catálogo en línea, el catálogo relacional, que da acceso a la estructura de la base de datos y que debe ser accesible a los usuarios autorizados.
+
+**102.** Las bases de datos relacionales ofrecen propiedades ACID. Dicho acrónimo se refiere a:
+
+- a) Atomicidad, Consistencia, Aislamiento y Durabilidad.
+- b) Atomicidad, Coherencia, Integridad y Distribución.
+- c) Disponibilidad, Coherencia, Intensidad y Durabilidad.
+- d) Atomicidad, Consistencia, Aislamiento y Disponibilidad.
+
+**103.** Entre las características obligatorias de un sistema gestor de bases de datos orientadas a objetos, NO se encuentra:
+
+- a) Debe permitir construir objetos complejos.
+- b) El conjunto de tipos de datos debe ser fijo, consiguiendo así mayor eficiencia en las búsquedas.
+- c) Todos los objetos deben tener un identificador que sea independiente de los valores de sus atributos.
+- d) El esquema de una BDOO incluye únicamente un conjunto de clases (o de tipos).
+
+**104.** ¿Cuál de los siguientes es un Sistema de Gestión de Bases de Datos Orientadas a Objetos (SGDBOO)?
+
+- a) Cézanne.
+- b) Picasso.
+- c) Matisse.
+- d) Rembrandt.
+
+**105.** ¿Qué es el lenguaje OQL en el contexto de las bases de datos orientadas a objetos?
+
+- a) OQL no es un lenguaje en el contexto de las bases de datos orientadas a objetos.
+- b) Un lenguaje de definición de datos.
+- c) Un lenguaje de consulta de datos.
+- d) Un lenguaje de manipulación de datos.
+
+**106.** ¿Cuál de las siguientes bases de datos utiliza Cypher como lenguaje de consulta de información?
+
+- a) MongoDB.
+- b) CouchDB.
+- c) Cassandra.
+- d) Neo4j.
+
+**107.** En el contexto de las bases de datos orientadas a objetos, ¿cuál de los siguientes NO es considerado un constructor de tipo de colección?
+
+- a) Columna.
+- b) Array.
+- c) Bolsa.
+- d) Lista.
+
+**108.** En el contexto de las bases de datos orientadas a objetos, y en relación con el identificador de objeto único (OID), ¿cuál de las siguientes opciones es correcta?
+
+- a) Es visible para el usuario externo.
+- b) Puede depender de atributos del objeto.
+- c) Está generado por el sistema.
+- d) Está almacenado en el programa de aplicación que declara el objeto.
+
+**109.** Indique cuál de las siguientes opciones se corresponde con tipos de bases de datos NoSQL:
+
+- a) Sistemáticos y documentales.
+- b) Clave-valor y sistemáticos.
+- c) Documentales y clave-valor.
+- d) Grafos y metodológicas.
+
+**110.** De las siguientes afirmaciones sobre bases de datos relacionales, indique cuál de ellas es INCORRECTA:
+
+- a) Se llama clave primaria o clave principal a un campo o a una combinación de campos que identifica de forma única a cada fila de una tabla.
+- b) Un dominio es el conjunto válido de valores que puede tomar un atributo.
+- c) Una superclave es cualquier conjunto de atributos que identifica unívocamente a cada tupla de una relación.
+- d) Las bases de datos relacionales utilizan un método simple de clave-valor para almacenar datos.
+
+**111.** Señale cuál de las siguientes es una base datos orientada a grafos:
+
+- a) DynamoDB.
+- b) CouchDB.
+- c) JanusGraph.
+- d) HBase.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | C | 26 | B | 51 | D | 76 | A |
-| 2 | D | 27 | A | 52 | D | 77 | D |
-| 3 | A | 28 | A | 53 | A | 78 | B |
-| 4 | B | 29 | B | 54 | A | 79 | A |
-| 5 | D | 30 | C | 55 | B | 80 | A |
-| 6 | A | 31 | A | 56 | C | 81 | D |
-| 7 | A | 32 | D | 57 | B | 82 | B |
-| 8 | A | 33 | B | 58 | C | 83 | B |
-| 9 | B | 34 | D | 59 | C | 84 | B |
-| 10 | B | 35 | C | 60 | C | 85 | A |
-| 11 | B | 36 | D | 61 | D | 86 | A |
-| 12 | C | 37 | D | 62 | B | 87 | D |
-| 13 | C | 38 | C | 63 | A | 88 | A |
-| 14 | D | 39 | B | 64 | B | 89 | D |
-| 15 | D | 40 | C | 65 | D | 90 | B |
-| 16 | B | 41 | A | 66 | A | 91 | B |
-| 17 | C | 42 | D | 67 | D | 92 | C |
-| 18 | D | 43 | A | 68 | C | 93 | C |
-| 19 | A | 44 | B | 69 | C | 94 | A |
-| 20 | B | 45 | D | 70 | B | 95 | B |
-| 21 | C | 46 | C | 71 | B | 96 | A |
-| 22 | B | 47 | B | 72 | D | 97 | D |
-| 23 | C | 48 | B | 73 | C | 98 | D |
-| 24 | D | 49 | A | 74 | A | 99 | A |
-| 25 | A | 50 | D | 75 | A | 100 | C |
+| 1 | C | 29 | B | 57 | B | 85 | A |
+| 2 | D | 30 | C | 58 | C | 86 | A |
+| 3 | A | 31 | A | 59 | C | 87 | D |
+| 4 | B | 32 | D | 60 | C | 88 | A |
+| 5 | D | 33 | B | 61 | D | 89 | D |
+| 6 | A | 34 | D | 62 | B | 90 | B |
+| 7 | A | 35 | C | 63 | A | 91 | B |
+| 8 | A | 36 | D | 64 | B | 92 | C |
+| 9 | B | 37 | D | 65 | D | 93 | C |
+| 10 | B | 38 | C | 66 | A | 94 | A |
+| 11 | B | 39 | B | 67 | D | 95 | B |
+| 12 | C | 40 | C | 68 | C | 96 | A |
+| 13 | C | 41 | A | 69 | C | 97 | D |
+| 14 | D | 42 | D | 70 | B | 98 | D |
+| 15 | D | 43 | A | 71 | B | 99 | A |
+| 16 | B | 44 | B | 72 | D | 100 | C |
+| 17 | C | 45 | D | 73 | C | 101 | C |
+| 18 | D | 46 | C | 74 | A | 102 | A |
+| 19 | A | 47 | B | 75 | A | 103 | B |
+| 20 | B | 48 | B | 76 | A | 104 | C |
+| 21 | C | 49 | A | 77 | D | 105 | C |
+| 22 | B | 50 | D | 78 | B | 106 | D |
+| 23 | C | 51 | D | 79 | A | 107 | A |
+| 24 | D | 52 | D | 80 | A | 108 | C |
+| 25 | A | 53 | A | 81 | D | 109 | C |
+| 26 | B | 54 | A | 82 | B | 110 | D |
+| 27 | A | 55 | B | 83 | B | 111 | C |
+| 28 | A | 56 | C | 84 | B |  |  |

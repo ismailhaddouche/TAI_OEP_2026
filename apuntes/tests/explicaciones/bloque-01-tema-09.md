@@ -401,3 +401,39 @@ Cl@ve Permanente está orientada al acceso habitual y utiliza usuario y contrase
 ## Pregunta 100 · D
 
 TRAMA gestiona la presencia, los permisos y las incidencias horarias. NEDAES y Servinómina se ocupan de la nómina, y el RCP practica inscripciones y anotaciones administrativas. [Bloque I, tema 9, § 9.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#94-recursos-humanos-y-nóminas).
+
+## Pregunta 101 · B
+
+eVisor permite generar representaciones de documentos firmados y justificantes de firma, a diferencia de los servicios de validación. [Bloque I, tema 9, § 3.6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#36-servicios-de-firma-y-validación) · [INAP · 2021-11-06 · pregunta 23](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · C
+
+NEDAES significa Nómina Estándar Descentralizada de la Administración del Estado y sirve para gestionar nóminas. [Bloque I, tema 9, § 9.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#94-recursos-humanos-y-nóminas) · [INAP · 2021-11-06 · pregunta 24](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · B
+
+CIRCABC facilita la colaboración en grupos, el intercambio de documentación y la comunicación entre participantes. [Bloque I, tema 9, § 9.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#93-comunicación-y-colaboración-interna) · [INAP · 2023-09-17 · pregunta 18](../../examenes/tai-l-2023.json).
+
+## Pregunta 104 · D
+
+Cl@ve se diseñó también como acceso a firma electrónica, incluidos servicios centralizados, no solo como identificación. [Bloque I, tema 9, § 3.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#33-plataforma-clve) · [INAP · 2024-12-14 · pregunta 11](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 105 · D
+
+El nodo eIDAS español intercambia aserciones de identidad entre países mediante SAML 2.0. [Bloque I, tema 9, § 3.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#33-plataforma-clve) · [INAP · 2024-12-14 · pregunta 18](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 106 · C
+
+La intermediación ofrece servicios de consulta de identidad, titulaciones y prestaciones, entre otros; la consulta de patrimonio no consta como servicio con esa denominación. [Catálogo de servicios](https://administracionelectronica.gob.es/ctt/svd/descargas) · [Bloque I, tema 9, § 6.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#61-plataforma-de-intermediación-de-datos-pid) · [INAP · 2026-05-23 · pregunta 21](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 107 · C
+
+El art. 4 RD 203/2021 enumera asistencia presencial, portales y sedes, redes sociales, teléfono y correo electrónico; cita previa no es un canal autónomo. [Bloque I, tema 9, § 1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#1-instrumentos-de-acceso-electrónico) · [INAP · 2026-07-24 · pregunta 15](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 108 · B
+
+La Carpeta Ciudadana es accesible mediante la sede electrónica del Punto de Acceso General de la AGE. [Bloque I, tema 9, § 2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#2-sedes-electrónicas-y-puntos-de-acceso) · [INAP · 2026-07-24 · pregunta 17](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 109 · C
+
+El catálogo SCSPv3 incluye bibliotecas, cliente ligero y SCSP-WS; SCSP-SOAP no es un producto independiente con ese nombre. [Bloque I, tema 9, § 6.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-09.md#62-scsp-y-servicios-de-verificación-y-consulta) · [INAP · 2026-07-24 · pregunta 19](../../examenes/tai-l-2026-extraordinario.json).

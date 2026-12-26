@@ -704,32 +704,90 @@
 - c) 1 Gbit/s.
 - d) 100 Mbit/s.
 
+**101.** ¿Qué significa CSMA/CD?
+
+- a) Acceso múltiple por servicio de portadora y múltiples colisiones.
+- b) Acceso múltiple con detección de portadora y detección de colisiones.
+- c) Acceso único con múltiples colisiones y detección de portadora.
+- d) Acceso único de múltiples portadoras y detección de colisiones.
+
+**102.** ¿A qué se corresponden las siglas de Red SOHO?
+
+- a) Small Own, Home Own.
+- b) Small Office, Home Own.
+- c) Small Office, Home Office.
+- d) Small Office, House Office.
+
+**103.** ¿Qué topología de red consiste en conectar todos los nodos directamente a un nodo central?
+
+- a) Estrella.
+- b) Anillo.
+- c) Bus.
+- d) Árbol.
+
+**104.** Indique la respuesta INCORRECTA respecto a PoE (Power over Ethernet):
+
+- a) Power over Ethernet (PoE) es una tecnología que permite que los conmutadores de red transmitan energía y datos a través de un cable Ethernet simultáneamente.
+- b) Existen dos tipos: PoE activo y PoE pasivo.
+- c) PoE pasivo no se adhiere a ningún estándar IEEE.
+- d) El último estándar de PoE activo es el IEEE 802.3at.
+
+**105.** El protocolo de IEEE para Rapid Spanning Tree Protocol es:
+
+- a) 802.1w.
+- b) 802.1Q.
+- c) 802.1D.
+- d) 802.1aq.
+
+**106.** ¿Cuál es una función de los terminadores en una topología física de bus?
+
+- a) Amplificar la señal para que llegue a los nodos más lejanos.
+- b) Absorber la energía de la señal al final de la transmisión y evitar interferencias causadas por la reflexión de la señal.
+- c) Asignar automáticamente direcciones IP a los nodos.
+- d) Cifrar el tráfico para que no sea interceptado.
+
+**107.** El estándar IEEE 802.1Q es un estándar internacional para el etiquetado de VLANs (Virtual LANs) en redes Ethernet. ¿Qué campo de la cabecera 802.1Q (VLAN) permite definir 8 niveles de prioridad de tráfico (Class of Service)?
+
+- a) VID (VLAN ID).
+- b) CFI (Canonical Format Indicator).
+- c) PCP (Priority Code Point).
+- d) TPID (Tag Protocol Identifier).
+
+**108.** ¿Qué especifica el estándar IEEE 802.3 dentro de la familia de normas IEEE 802?
+
+- a) El funcionamiento de redes inalámbricas Wi‑Fi.
+- b) Los métodos de acceso y transmisión para redes Ethernet.
+- c) Los protocolos de seguridad para redes móviles.
+- d) Las características de redes Bluetooth de largo alcance.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | D | 26 | A | 51 | D | 76 | C |
-| 2 | C | 27 | C | 52 | B | 77 | D |
-| 3 | D | 28 | B | 53 | B | 78 | B |
-| 4 | D | 29 | D | 54 | A | 79 | D |
-| 5 | D | 30 | C | 55 | B | 80 | A |
-| 6 | A | 31 | B | 56 | A | 81 | B |
-| 7 | C | 32 | C | 57 | C | 82 | A |
-| 8 | C | 33 | A | 58 | C | 83 | D |
-| 9 | D | 34 | D | 59 | C | 84 | B |
-| 10 | A | 35 | D | 60 | D | 85 | D |
-| 11 | B | 36 | C | 61 | B | 86 | D |
-| 12 | C | 37 | C | 62 | A | 87 | A |
-| 13 | A | 38 | B | 63 | B | 88 | C |
-| 14 | C | 39 | A | 64 | C | 89 | B |
-| 15 | D | 40 | A | 65 | B | 90 | B |
-| 16 | B | 41 | B | 66 | B | 91 | C |
-| 17 | B | 42 | B | 67 | A | 92 | A |
-| 18 | B | 43 | A | 68 | B | 93 | A |
-| 19 | C | 44 | D | 69 | C | 94 | B |
-| 20 | C | 45 | A | 70 | B | 95 | B |
-| 21 | D | 46 | D | 71 | A | 96 | A |
-| 22 | B | 47 | C | 72 | B | 97 | C |
-| 23 | A | 48 | C | 73 | B | 98 | B |
-| 24 | A | 49 | C | 74 | C | 99 | C |
-| 25 | B | 50 | B | 75 | C | 100 | D |
+| 1 | D | 28 | B | 55 | B | 82 | A |
+| 2 | C | 29 | D | 56 | A | 83 | D |
+| 3 | D | 30 | C | 57 | C | 84 | B |
+| 4 | D | 31 | B | 58 | C | 85 | D |
+| 5 | D | 32 | C | 59 | C | 86 | D |
+| 6 | A | 33 | A | 60 | D | 87 | A |
+| 7 | C | 34 | D | 61 | B | 88 | C |
+| 8 | C | 35 | D | 62 | A | 89 | B |
+| 9 | D | 36 | C | 63 | B | 90 | B |
+| 10 | A | 37 | C | 64 | C | 91 | C |
+| 11 | B | 38 | B | 65 | B | 92 | A |
+| 12 | C | 39 | A | 66 | B | 93 | A |
+| 13 | A | 40 | A | 67 | A | 94 | B |
+| 14 | C | 41 | B | 68 | B | 95 | B |
+| 15 | D | 42 | B | 69 | C | 96 | A |
+| 16 | B | 43 | A | 70 | B | 97 | C |
+| 17 | B | 44 | D | 71 | A | 98 | B |
+| 18 | B | 45 | A | 72 | B | 99 | C |
+| 19 | C | 46 | D | 73 | B | 100 | D |
+| 20 | C | 47 | C | 74 | C | 101 | B |
+| 21 | D | 48 | C | 75 | C | 102 | C |
+| 22 | B | 49 | C | 76 | C | 103 | A |
+| 23 | A | 50 | B | 77 | D | 104 | D |
+| 24 | A | 51 | D | 78 | B | 105 | A |
+| 25 | B | 52 | B | 79 | D | 106 | B |
+| 26 | A | 53 | B | 80 | A | 107 | C |
+| 27 | C | 54 | A | 81 | B | 108 | B |

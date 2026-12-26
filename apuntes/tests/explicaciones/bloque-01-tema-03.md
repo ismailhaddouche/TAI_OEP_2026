@@ -401,3 +401,39 @@ La moción de censura solo puede votarse después de que transcurran cinco días
 ## Pregunta 100 · C
 
 El subsecretario de la Presidencia ejerce ordinariamente la secretaría de la Comisión General. Suple sus ausencias el director del Secretariado del Gobierno en los supuestos establecidos. [Art. 8.3 LG](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a8) · [Bloque I, tema 3, § 2.4.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#243-comisión-general-de-secretarios-de-estado-y-subsecretarios-art-8-lg).
+
+## Pregunta 101 · A
+
+La moción debe ser constructiva e incluir candidato a la Presidencia; su iniciativa requiere una décima parte de los diputados. [Bloque I, tema 3, § 5.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#52-cuestión-de-confianza-y-moción-de-censura-arts-112114-ce) · [INAP · 2021-11-06 · pregunta 5](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · B
+
+El art. 103.1 CE exige servicio objetivo a los intereses generales y sometimiento pleno a la ley y al Derecho; enumera esos cinco principios. [Bloque I, tema 3, § 1.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#13-gobierno-y-administración-pública) · [INAP · 2021-11-06 · pregunta 9](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · C
+
+El art. 82.2 CE reserva la ley de bases para textos articulados y la ley ordinaria para refundir textos legales. [Bloque I, tema 3, § 4.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#44-iniciativa-legislativa-normas-y-forma-de-las-decisiones-arts-8288-ce-y-24-lg) · [INAP · 2021-11-06 · pregunta 10](../../examenes/tai-l-2021.json).
+
+## Pregunta 104 · A
+
+La Ley 50/1997 desarrolla la regulación del Gobierno junto con la Constitución. [Bloque I, tema 3, § 1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#1-el-gobierno) · [INAP · 2024-12-14 · pregunta 8](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 105 · D
+
+El Congreso puede exigir responsabilidad política mediante una moción de censura constructiva aprobada por mayoría absoluta. [Bloque I, tema 3, § 5.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#52-cuestión-de-confianza-y-moción-de-censura-arts-112114-ce) · [INAP · 2024-12-14 · pregunta 9](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 106 · D
+
+El Gobierno en funciones se limita al despacho ordinario, salvo urgencia acreditada o interés general justificado. [Bloque I, tema 3, § 3.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#35-cese-del-gobierno-art-101-ce-y-art-211-lg) · [INAP · 2026-05-23 · pregunta 5](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 107 · B
+
+En primera votación de investidura se necesita mayoría absoluta; en segunda, 48 horas después, mayoría simple. [Bloque I, tema 3, § 3.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#32-nombramiento-del-presidente-del-gobierno-art-99-ce) · [INAP · 2026-05-23 · pregunta 6](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 108 · B
+
+El Gobierno cesa, entre otras causas, por dimisión o fallecimiento de su presidente, elecciones generales o pérdida de confianza parlamentaria. [Bloque I, tema 3, § 3.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#35-cese-del-gobierno-art-101-ce-y-art-211-lg) · [INAP · 2026-07-24 · pregunta 6](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 109 · C
+
+El ministro de la Presidencia es el secretario del Consejo de Ministros según el art. 18 Ley 50/1997. [Bloque I, tema 3, § 2.3.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#231-consejo-de-ministros-arts-5-y-18-lg) · [INAP · 2026-07-24 · pregunta 7](../../examenes/tai-l-2026-extraordinario.json).

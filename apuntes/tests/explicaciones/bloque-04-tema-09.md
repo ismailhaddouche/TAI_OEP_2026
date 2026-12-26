@@ -401,3 +401,43 @@ Full tunnel dirige de forma general el tráfico del cliente remoto por la VPN co
 ## Pregunta 100 · C
 
 Una honeynet reúne varios recursos señuelo en una red aislada y monitorizada. El aislamiento permite estudiar la actividad observada sin conectar los señuelos a los recursos de producción. [Bloque IV, tema 9, § 2.4](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#24-ids-e-ips).
+
+## Pregunta 101 · D
+
+P2TP no es el protocolo normalizado de túnel; PPTP y L2TP sí son nombres de tecnologías de túnel. [Bloque IV, tema 9, § 6](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#6-otras-tecnologías-vpn) · [INAP · 2021-11-06 · pregunta 78](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · D
+
+Un portal cautivo intercepta inicialmente el acceso a la red y solicita identificación o aceptación de condiciones. [Bloque IV, tema 9, § 7](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#7-seguridad-en-el-puesto-del-usuario) · [INAP · 2023-09-17 · pregunta 77](../../examenes/tai-l-2023.json).
+
+## Pregunta 103 · D
+
+KSEC 1.1 no es un protocolo VPN estandarizado; IPsec y otros protocolos sí ofrecen protección de túneles. [Bloque IV, tema 9, § 4](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#4-redes-privadas-virtuales) · [INAP · 2023-09-17 · pregunta 78](../../examenes/tai-l-2023.json).
+
+## Pregunta 104 · D
+
+WPS incluye métodos de configuración como PIN, pulsación de botón, NFC y USB, aunque no todos son igualmente seguros ni habituales. [Bloque IV, tema 9, § 7](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#7-seguridad-en-el-puesto-del-usuario) · [INAP · 2023-09-17 · reserva 5](../../examenes/tai-l-2023.json).
+
+## Pregunta 105 · C
+
+Vishing es phishing mediante llamadas o comunicaciones de voz. [Bloque IV, tema 9, § 7](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#7-seguridad-en-el-puesto-del-usuario) · [INAP · 2024-12-14 · pregunta 78](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 106 · D
+
+Un honeypot expone un señuelo controlado para atraer y analizar intrusiones. [Bloque IV, tema 9, § 2](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#2-seguridad-perimetral) · [INAP · 2024-12-14 · pregunta 79](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 107 · A
+
+Pharming altera la resolución de nombres, redirigiendo al usuario aun cuando escriba la dirección correcta. [Bloque IV, tema 9, § 7](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#7-seguridad-en-el-puesto-del-usuario) · [INAP · 2026-05-23 · pregunta 77](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 108 · B
+
+Una DMZ sitúa servicios expuestos en una zona separada y filtra los flujos hacia la LAN interna. [Bloque IV, tema 9, § 2](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#2-seguridad-perimetral) · [INAP · 2026-05-23 · pregunta 78](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 109 · D
+
+WireGuard implementa una interfaz de red virtual y túneles cifrados de capa 3, con transporte UDP. [Bloque IV, tema 9, § 4](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#4-redes-privadas-virtuales) · [INAP · 2026-07-24 · pregunta 77](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 110 · A
+
+IEEE 802.1AE define MACsec, protección de tramas Ethernet en capa de enlace. [Bloque IV, tema 9, § 2](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#2-seguridad-perimetral) · [INAP · 2026-07-24 · reserva 3](../../examenes/tai-l-2026-extraordinario.json).

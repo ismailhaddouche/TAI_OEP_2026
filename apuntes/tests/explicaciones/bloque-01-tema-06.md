@@ -401,3 +401,55 @@ Los intermediarios carecen de un deber general de supervisar la información que
 ## Pregunta 100 · B
 
 La certificación tiene una validez máxima de cinco años si se evalúan las vulnerabilidades cada dos años. [Art. 5 quater.3 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80608) · [Bloque I, tema 6, § 3.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#33-cartera-europea-de-identidad-digital-art-5-bis).
+
+## Pregunta 101 · C
+
+El art. 11.3 del RD 255/2025 establece dos años de validez para los certificados electrónicos del DNI, independientemente de la tarjeta. [Bloque I, tema 6, § 7.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#74-características-y-certificados-del-dnie-arts-1112) · [Fuente oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a11) · [INAP · 2021-11-06 · pregunta 14](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · D
+
+La ficha técnica del DNIe 3.0 especifica RSA, SHA-256, Triple DES y AES; que los soporte el chip no implica recomendar todos para sistemas nuevos. [Bloque I, tema 6, § 7.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#74-características-y-certificados-del-dnie-arts-1112) · [Fuente oficial](https://www.dnielectronico.es/PDFs/CARACTERISTICAS_TECNICAS_DNIe_3.0.pdf) · [INAP · 2021-11-06 · pregunta 16](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · A
+
+El art. 7 del RD 255/2025 mantiene la vigencia de dos años para menores de cinco años. [Bloque I, tema 6, § 7.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#73-expedición-renovación-y-vigencia-arts-610) · [Fuente oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a7) · [INAP · 2023-09-17 · pregunta 11](../../examenes/tai-l-2023.json).
+
+## Pregunta 104 · A
+
+La vigencia de certificados cualificados en general tiene máximo de cinco años; no debe confundirse con los certificados del DNI, de dos años. [Bloque I, tema 6, § 5.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#54-ley-62020-reguladora-de-determinados-aspectos-de-los-servicios-electrónicos-de-confianza) · [INAP · 2023-09-17 · pregunta 12](../../examenes/tai-l-2023.json).
+
+## Pregunta 105 · D
+
+PAdES significa PDF Advanced Electronic Signatures y se aplica a PDF; no es el formato propietario de Microsoft Office. [Bloque I, tema 6, § 4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#4-firma-electrónica-régimen-jurídico-y-funcionamiento) · [INAP · 2023-09-17 · pregunta 70](../../examenes/tai-l-2023.json).
+
+## Pregunta 106 · B
+
+El art. 1 de la Ley 56/2007 garantiza la visualización y emisión de facturas estructuradas en las lenguas oficiales existentes. [Bloque I, tema 6, § 1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#1-la-sociedad-de-la-información) · [INAP · 2024-12-14 · pregunta 14](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 107 · A
+
+CAdES se basa en CMS, un formato binario adecuado para contenidos generales y firmas de ficheros grandes; PAdES es específico de PDF. [Bloque I, tema 6, § 4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#4-firma-electrónica-régimen-jurídico-y-funcionamiento) · [INAP · 2024-12-14 · pregunta 68](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 108 · D
+
+La zona de seguridad del DNIe contiene los datos de filiación y las imágenes de fotografía y firma; los certificados de autenticación y firma están en la privada. [Bloque I, tema 6, § 7.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#74-características-y-certificados-del-dnie-arts-1112) · [INAP · 2026-05-23 · pregunta 12](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 109 · B
+
+El anexo III eIDAS exige identificar al creador del sello cualificado (persona jurídica), incluido su número registral cuando proceda. [Bloque I, tema 6, § 5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#5-certificados-y-servicios-electrónicos-de-confianza) · [INAP · 2026-05-23 · pregunta 13](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 110 · C
+
+La Ley 6/2020 permite certificados con seudónimo, pero obliga a revelar la identidad real ante autoridades legitimadas en los casos legales. [Bloque I, tema 6, § 5.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#54-ley-62020-reguladora-de-determinados-aspectos-de-los-servicios-electrónicos-de-confianza) · [INAP · 2026-05-23 · pregunta 14](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 111 · B
+
+La estrategia cuántica española incluye demostrar el impacto de la sensórica y la metrología cuánticas. [Bloque I, tema 6, § 8](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#8-la-agenda-digital-para-españa) · [INAP · 2026-05-23 · reserva 1](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 112 · C
+
+eIDAS reconoce tres niveles de garantía para sistemas de identificación electrónica notificados: bajo, sustancial y alto. [Bloque I, tema 6, § 3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#3-identidad-electrónica) · [INAP · 2026-07-24 · pregunta 12](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 113 · B
+
+España Digital 2026 incluía competencias digitales, derechos digitales y ciberseguridad entre sus ejes; eLearning y Universidad Digital no era un eje propio. [Bloque I, tema 6, § 8](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#8-la-agenda-digital-para-españa) · [Fuente oficial](https://espanadigital.gob.es/sites/espanadigital/files/2025-05/Folleto%20Espa%C3%B1a%20Digital%202026.pdf) · [INAP · 2026-07-24 · pregunta 13](../../examenes/tai-l-2026-extraordinario.json).

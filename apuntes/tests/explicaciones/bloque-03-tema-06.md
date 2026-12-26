@@ -401,3 +401,35 @@ En WSDL 2.0, `endpoint` representa un punto de acceso del servicio con un bindin
 ## Pregunta 100 · A
 
 WS-Security aplica mecanismos como firma y cifrado a partes del mensaje SOAP. La protección se asocia al mensaje y puede conservarse al pasar por diferentes tramos de transporte. [OASIS, WS-Security 1.1.1](https://docs.oasis-open.org/wss-m/wss/v1.1.1/os/wss-SOAPMessageSecurity-v1.1.1-os.html) · [Bloque III, tema 6, § 8.4](../../bloque-03-desarrollo-de-sistemas/tema-06.md#84-extensiones-ws-) · [Bloque III, tema 6, § 11.1](../../bloque-03-desarrollo-de-sistemas/tema-06.md#111-identidad-autorización-y-transporte).
+
+## Pregunta 101 · D
+
+REST se basa en restricciones arquitectónicas; UDDI es un mecanismo de descubrimiento asociado al ecosistema de servicios SOAP. [Bloque III, tema 6, § 9](../../bloque-03-desarrollo-de-sistemas/tema-06.md#9-rest-y-apis-http) · [INAP · 2021-11-06 · pregunta 49](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · C
+
+WS-SecureConversation permite acordar y compartir contextos de seguridad en servicios web, evitando negociar desde cero cada mensaje. [Bloque III, tema 6, § 8](../../bloque-03-desarrollo-de-sistemas/tema-06.md#8-wsdl-uddi-y-ws-) · [INAP · 2023-09-17 · pregunta 51](../../examenes/tai-l-2023.json).
+
+## Pregunta 103 · A
+
+WSIL ofrece descubrimiento de servicios mediante documentos de inspección, como alternativa al registro UDDI. [Bloque III, tema 6, § 8](../../bloque-03-desarrollo-de-sistemas/tema-06.md#8-wsdl-uddi-y-ws-) · [INAP · 2023-09-17 · pregunta 52](../../examenes/tai-l-2023.json).
+
+## Pregunta 104 · C
+
+Un sistema distribuido puede escalar vertical u horizontalmente; la escalabilidad es una propiedad deseable de estas arquitecturas. [Bloque III, tema 6, § 1](../../bloque-03-desarrollo-de-sistemas/tema-06.md#1-arquitectura-clienteservidor) · [INAP · 2024-12-14 · pregunta 46](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 105 · A
+
+La restricción stateless de REST exige que cada petición aporte el contexto requerido; el servidor no guarda sesión de cliente entre peticiones. [Bloque III, tema 6, § 9](../../bloque-03-desarrollo-de-sistemas/tema-06.md#9-rest-y-apis-http) · [INAP · 2024-12-14 · pregunta 47](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 106 · A
+
+WSDL describe interfaces, operaciones, enlaces y puntos de servicio web mediante XML. [Bloque III, tema 6, § 8](../../bloque-03-desarrollo-de-sistemas/tema-06.md#8-wsdl-uddi-y-ws-) · [INAP · 2026-05-23 · pregunta 50](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 107 · B
+
+SOAP 1.2 es la recomendación más reciente de W3C para SOAP; 1.1 es la versión anterior. [W3C SOAP](https://www.w3.org/TR/soap/) · [Bloque III, tema 6, § 7](../../bloque-03-desarrollo-de-sistemas/tema-06.md#7-soap) · [INAP · 2026-07-24 · pregunta 47](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 108 · B
+
+REST es un estilo de arquitectura con interfaz uniforme, ausencia de estado de sesión y otras restricciones adecuadas para servicios ligeros. [Bloque III, tema 6, § 9](../../bloque-03-desarrollo-de-sistemas/tema-06.md#9-rest-y-apis-http) · [INAP · 2026-07-24 · pregunta 49](../../examenes/tai-l-2026-extraordinario.json).

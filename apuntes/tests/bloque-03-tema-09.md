@@ -704,32 +704,134 @@
 - c) Changelog.
 - d) LICENSE.
 
+**101.** Según Métrica v3, ¿qué tipo de pruebas consiste en determinar que los tiempos de respuesta están dentro de los intervalos establecidos en las especificaciones del sistema?
+
+- a) Pruebas de respuesta.
+- b) Pruebas de sobrecarga.
+- c) Pruebas de rendimiento.
+- d) Pruebas de tiempo.
+
+**102.** En el software para control de versiones GIT, hacer un 'commit' es:
+
+- a) La acción de introducir comentarios iterativos entre versiones.
+- b) La acción de establecer un compromiso de uso (commitment) entre ambas partes.
+- c) La acción de descargar la rama de trabajo del repositorio central.
+- d) La acción de almacenar una nueva instantánea (snapshot) del estado del proyecto en el historial de GIT.
+
+**103.** Señale cuál de las siguientes herramientas de software libre se utiliza para realizar pruebas de carga y de estrés, permitiendo simular escenarios de concurrencia de usuarios:
+
+- a) Cactus
+- b) Mockito
+- c) JMeter
+- d) Foglight
+
+**104.** Según establece METRICA v3, ¿qué participantes están presentes en la tarea de “Elaboración de los Manuales de Usuario”?
+
+- a) Usuarios Expertos.
+- b) Consultor de Sistemas de Información.
+- c) Equipo de Formación.
+- d) Equipo de Proyecto.
+
+**105.** ¿Cuál de las siguientes herramientas NO es un software para el control de versiones?
+
+- a) JMeter
+- b) Subversion
+- c) Mercurial
+- d) GIT
+
+**106.** ¿Cuál de las siguientes opciones se utilizan para el control de versiones?
+
+- a) Mercurial, CVS y Selenium.
+- b) GitLab, GitHub y Apache Subversion.
+- c) SVN, Git y Cucumber.
+- d) Selenium, Cucumber y GitLab.
+
+**107.** Según establece Métrica V3, en la construcción de un sistema de información, las pruebas que permiten verificar que los componentes o subsistemas interactúan correctamente a través de sus interfaces, tanto internas como externas, cubren la funcionalidad establecida y se ajustan a los requisitos especificados en las verificaciones correspondientes son:
+
+- a) Pruebas unitarias.
+- b) Pruebas de integración.
+- c) Pruebas del sistema.
+- d) Pruebas de migración.
+
+**108.** ¿Cuál de los siguientes NO es un producto orientado a las pruebas de software?
+
+- a) Avocado.
+- b) Cucumber.
+- c) TestLink.
+- d) OneTrust.
+
+**109.** En el contexto de una plataforma de desarrollo colaborativo, ¿qué describe mejor una “pull request”?
+
+- a) Un comando de Git que obtiene cambios remotos y los integra en la rama local actual.
+- b) Una propuesta para fusionar un conjunto de cambios de una rama en otra.
+- c) Un mecanismo de Git para crear una etiqueta que marque un punto concreto del historial.
+- d) Un mecanismo para que un desarrollador solicite retirar (“pull”) la versión de código actualmente en producción y volver a la versión anterior estable.
+
+**110.** Señala la respuesta correcta acerca de las pruebas de software:
+
+- a) Las pruebas de regresión comprueban que los cambios sobre un componente de un sistema de información no introducen un comportamiento no deseado o errores adicionales en otros componentes no modificados.
+- b) Las pruebas de tipo “caja blanca” consideran exclusivamente las entradas y salidas del sistema sin preocuparse por la estructura interna del mismo.
+- c) Las pruebas unitarias sirven para que el usuario del sistema determine su aceptación final, desde el punto de vista de su funcionalidad y rendimiento.
+- d) Las pruebas circunstanciales examinan las interfaces entre grupos de componentes o subsistemas para asegurar que son llamados en las circunstancias adecuadas y que los datos o mensajes que se transmiten son los requeridos.
+
+**111.** ¿Qué significan las siglas que dan nombre a una matriz RACI?
+
+- a) Reliable Algorithm for Confidential Information.
+- b) Reasonably Allocated and Centrally Implemented.
+- c) Responsible, Accountable, Consulted, Informed.
+- d) Random, Asignated, Controlled, Isolated.
+
+**112.** En Git, ¿qué significa el estado 'Staged'?
+
+- a) Que el archivo tiene conflictos de fusión y no se puede compilar.
+- b) Que los cambios han sido marcados para ser incluidos en el próximo 'commit'.
+- c) Que los cambios han sido subidos al servidor remoto con éxito.
+- d) Que se ha modificado el archivo pero todavía no se ha hecho 'commit' en la base de datos.
+
+**113.** En Git, ¿qué comando se utiliza para guardar en el repositorio local una instantánea de los cambios previamente preparados?
+
+- a) git push
+- b) git clone
+- c) git commit
+- d) git status
+
+**114.** De acuerdo con la Guía de Scrum, ¿cuál de los siguientes es uno de los roles que compone el Equipo de Scrum?
+
+- a) Sprint Owner.
+- b) Scrum Planner.
+- c) Scrum Master.
+- d) Stakeholder.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | C | 26 | C | 51 | A | 76 | D |
-| 2 | C | 27 | C | 52 | A | 77 | B |
-| 3 | A | 28 | B | 53 | B | 78 | A |
-| 4 | A | 29 | B | 54 | C | 79 | C |
-| 5 | C | 30 | D | 55 | C | 80 | B |
-| 6 | B | 31 | C | 56 | D | 81 | A |
-| 7 | A | 32 | A | 57 | C | 82 | B |
-| 8 | A | 33 | A | 58 | A | 83 | D |
-| 9 | D | 34 | A | 59 | B | 84 | B |
-| 10 | A | 35 | B | 60 | A | 85 | D |
-| 11 | C | 36 | A | 61 | C | 86 | A |
-| 12 | C | 37 | A | 62 | C | 87 | A |
-| 13 | B | 38 | B | 63 | B | 88 | D |
-| 14 | D | 39 | D | 64 | A | 89 | C |
-| 15 | A | 40 | B | 65 | C | 90 | D |
-| 16 | D | 41 | A | 66 | B | 91 | B |
-| 17 | D | 42 | B | 67 | C | 92 | D |
-| 18 | D | 43 | C | 68 | C | 93 | B |
-| 19 | D | 44 | A | 69 | A | 94 | C |
-| 20 | B | 45 | B | 70 | B | 95 | B |
-| 21 | A | 46 | D | 71 | B | 96 | C |
-| 22 | B | 47 | B | 72 | A | 97 | A |
-| 23 | A | 48 | C | 73 | C | 98 | B |
-| 24 | D | 49 | B | 74 | B | 99 | B |
-| 25 | B | 50 | B | 75 | C | 100 | B |
+| 1 | C | 30 | D | 59 | B | 88 | D |
+| 2 | C | 31 | C | 60 | A | 89 | C |
+| 3 | A | 32 | A | 61 | C | 90 | D |
+| 4 | A | 33 | A | 62 | C | 91 | B |
+| 5 | C | 34 | A | 63 | B | 92 | D |
+| 6 | B | 35 | B | 64 | A | 93 | B |
+| 7 | A | 36 | A | 65 | C | 94 | C |
+| 8 | A | 37 | A | 66 | B | 95 | B |
+| 9 | D | 38 | B | 67 | C | 96 | C |
+| 10 | A | 39 | D | 68 | C | 97 | A |
+| 11 | C | 40 | B | 69 | A | 98 | B |
+| 12 | C | 41 | A | 70 | B | 99 | B |
+| 13 | B | 42 | B | 71 | B | 100 | B |
+| 14 | D | 43 | C | 72 | A | 101 | C |
+| 15 | A | 44 | A | 73 | C | 102 | D |
+| 16 | D | 45 | B | 74 | B | 103 | C |
+| 17 | D | 46 | D | 75 | C | 104 | D |
+| 18 | D | 47 | B | 76 | D | 105 | A |
+| 19 | D | 48 | C | 77 | B | 106 | B |
+| 20 | B | 49 | B | 78 | A | 107 | B |
+| 21 | A | 50 | B | 79 | C | 108 | D |
+| 22 | B | 51 | A | 80 | B | 109 | B |
+| 23 | A | 52 | A | 81 | A | 110 | A |
+| 24 | D | 53 | B | 82 | B | 111 | C |
+| 25 | B | 54 | C | 83 | D | 112 | B |
+| 26 | C | 55 | C | 84 | B | 113 | C |
+| 27 | C | 56 | D | 85 | D | 114 | C |
+| 28 | B | 57 | C | 86 | A |  |  |
+| 29 | B | 58 | A | 87 | A |  |  |

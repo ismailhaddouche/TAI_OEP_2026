@@ -401,3 +401,59 @@ Las tareas progresan en intervalos solapados porque el planificador alterna sus 
 ## Pregunta 100 · D
 
 El procesamiento por lotes agrupa trabajos para ejecutarlos sin diálogo continuo con el usuario. La interacción se concentra en el envío del trabajo y la consulta de resultados. [Bloque II, tema 4, § 1.2](../../bloque-02-tecnologia-basica/tema-04.md#12-clasificación).
+
+## Pregunta 101 · B
+
+BYOD permite que el usuario utilice dispositivos de su propiedad con políticas de gestión y seguridad de la organización. [Bloque II, tema 4, § 7](../../bloque-02-tecnologia-basica/tema-04.md#7-sistemas-operativos-para-dispositivos-móviles) · [INAP · 2021-11-06 · pregunta 76](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · C
+
+Windows no puede cargar directamente una DLL de distinta arquitectura, pero RPC permite comunicación entre procesos de 32 y 64 bits, locales o remotos. [Bloque II, tema 4, § 4](../../bloque-02-tecnologia-basica/tema-04.md#4-sistemas-windows) · [INAP · 2023-09-17 · pregunta 32](../../examenes/tai-l-2023.json).
+
+## Pregunta 103 · C
+
+El kernel es el núcleo del sistema operativo, responsable de recursos y procesos; no el núcleo físico de la CPU. [Bloque II, tema 4, § 1](../../bloque-02-tecnologia-basica/tema-04.md#1-sistemas-operativos) · [INAP · 2023-09-17 · pregunta 61](../../examenes/tai-l-2023.json).
+
+## Pregunta 104 · B
+
+PenPoint OS es un sistema operativo histórico independiente, no una capa de personalización de Android. [Bloque II, tema 4, § 7](../../bloque-02-tecnologia-basica/tema-04.md#7-sistemas-operativos-para-dispositivos-móviles) · [INAP · 2023-09-17 · reserva 2](../../examenes/tai-l-2023.json).
+
+## Pregunta 105 · B
+
+El kernel gestiona los recursos del sistema: CPU, memoria, procesos y dispositivos. [Bloque II, tema 4, § 1](../../bloque-02-tecnologia-basica/tema-04.md#1-sistemas-operativos) · [INAP · 2024-12-14 · pregunta 26](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 106 · D
+
+Android NDK permite usar código nativo C/C++ y reutilizar bibliotecas nativas existentes. [Bloque II, tema 4, § 7](../../bloque-02-tecnologia-basica/tema-04.md#7-sistemas-operativos-para-dispositivos-móviles) · [INAP · 2024-12-14 · pregunta 27](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 107 · D
+
+Los hilos comparten espacio de direcciones de un proceso y permiten ejecutar tareas concurrentes. [Bloque II, tema 4, § 2](../../bloque-02-tecnologia-basica/tema-04.md#2-gestión-de-recursos) · [INAP · 2024-12-14 · pregunta 55](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 108 · C
+
+Android se construye sobre el kernel Linux, aunque incorpora su propia arquitectura de servicios y ejecución. [Bloque II, tema 4, § 7](../../bloque-02-tecnologia-basica/tema-04.md#7-sistemas-operativos-para-dispositivos-móviles) · [INAP · 2026-05-23 · pregunta 31](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 109 · A
+
+El sandbox aísla los recursos de cada app en iOS; el acceso entre aplicaciones necesita mecanismos autorizados. [Bloque II, tema 4, § 7](../../bloque-02-tecnologia-basica/tema-04.md#7-sistemas-operativos-para-dispositivos-móviles) · [INAP · 2026-05-23 · pregunta 32](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 110 · D
+
+Round Robin asigna un quantum a cada proceso listo y rota los procesos cuando se agota. [Bloque II, tema 4, § 2](../../bloque-02-tecnologia-basica/tema-04.md#2-gestión-de-recursos) · [INAP · 2026-07-24 · pregunta 25](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 111 · B
+
+/etc contiene archivos de configuración de sistema y aplicaciones en Unix/Linux. [Bloque II, tema 4, § 5](../../bloque-02-tecnologia-basica/tema-04.md#5-sistemas-unix-y-linux) · [INAP · 2026-07-24 · pregunta 29](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 112 · C
+
+Android distingue interfaces HAL Wi-Fi de proveedor, supplicant y hostapd; la de hostapd gestiona el punto de acceso. [Android Open Source Project](https://source.android.com/docs/core/connect/wifi-hal) · [Bloque II, tema 4, § 7](../../bloque-02-tecnologia-basica/tema-04.md#7-sistemas-operativos-para-dispositivos-móviles) · [INAP · 2026-07-24 · pregunta 31](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 113 · D
+
+El PCB guarda información del proceso: estado, identificador, contador de programa, registros y planificación. [Bloque II, tema 4, § 2](../../bloque-02-tecnologia-basica/tema-04.md#2-gestión-de-recursos) · [INAP · 2026-07-24 · pregunta 32](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 114 · A
+
+Los archivos .dex contienen bytecode Dalvik/Android, empaquetado habitualmente dentro de APK o AAB. [Bloque II, tema 4, § 7](../../bloque-02-tecnologia-basica/tema-04.md#7-sistemas-operativos-para-dispositivos-móviles) · [INAP · 2026-07-24 · reserva 1](../../examenes/tai-l-2026-extraordinario.json).

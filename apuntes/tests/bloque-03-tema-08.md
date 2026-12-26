@@ -704,32 +704,98 @@
 - c) CWE.
 - d) CVSS.
 
+**101.** Según las Pautas de Accesibilidad para el Contenido Web (WCAG) 2.1, ¿cuál es el objetivo de que un contenido sea Distinguible?
+
+- a) Crear contenido que pueda presentarse de diferentes formas (por ejemplo, con una disposición más simple) sin perder información o estructura.
+- b) Facilitar a los usuarios ver y oír el contenido, incluyendo la separación entre el primer plano y el fondo.
+- c) Proporcionar alternativas textuales para todo contenido no textual de modo que se pueda convertir a otros formatos que las personas necesiten, tales como textos ampliados, braille, voz, símbolos o en un lenguaje más simple.
+- d) Proporcionar alternativas para los medios tempodependientes.
+
+**102.** ¿Qué es WCAG?
+
+- a) Unas pautas de accesibilidad de contenidos web promovidas por el W3C.
+- b) Una librería de Java EE para la creación de aplicaciones web creada por Oracle.
+- c) Un componente del ecosistema Hadoop para el manejo de Big Data.
+- d) Un framework javascript especialmente indicado para trabajar con bases de datos no relacionales.
+
+**103.** Para detectar, eliminar y/o mitigar las debilidades de una aplicación se pueden realizar diferentes análisis de seguridad durante el ciclo de vida del desarrollo de software, entre los que NO se encuentra:
+
+- a) SAST (Static Application Security Testing).
+- b) S-SDLC (Secure Software Development Liability Control).
+- c) DAST (Dynamic Application Security Testing).
+- d) SCA (Software Composition Analysis).
+
+**104.** El principio de la accesibilidad web que exige que los componentes y la navegación de la interfaz de usuario se puedan utilizar por cualquier persona usuaria es:
+
+- a) La perceptibilidad.
+- b) La comprensibilidad.
+- c) La robustez.
+- d) La operabilidad.
+
+**105.** Con respecto a las solicitudes de información accesible y quejas, el Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público establece que:
+
+- a) Recibidas las solicitudes de información accesible y quejas, la entidad obligada deberá responder a la persona interesada en el plazo de veinte días naturales.
+- b) Recibidas las solicitudes de información accesible y quejas, la entidad obligada deberá responder a la persona interesada en el plazo de veinte días hábiles.
+- c) Recibidas las solicitudes de información accesible y quejas, la entidad obligada deberá responder a la persona interesada en el plazo de diez días naturales.
+- d) Recibidas las solicitudes de información accesible y quejas, la entidad obligada deberá responder a la persona interesada en el plazo de diez días hábiles.
+
+**106.** Señale la respuesta correcta referente al término ATAG:
+
+- a) Son Pautas de Accesibilidad que explican cómo hacer que el contenido web sea más accesible para las personas con discapacidades.
+- b) Es una Suite que define una forma de hacer que el contenido web y las aplicaciones web sean más accesibles para las personas con discapacidades.
+- c) Son Pautas de Accesibilidad que explican cómo hacer que los agentes de usuario sean accesibles para las personas con discapacidades.
+- d) Son un conjunto de normas que deben cumplir las herramientas de autor para ser accesibles y generar contenidos también accesibles.
+
+**107.** De acuerdo con el artículo 3 del Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público, indique la opción correcta acerca del contenido accesible de sitios web y apps móviles:
+
+- a) Incluye la información textual y no textual, documentos y formularios descargables y contenidos multimedia pregrabados, así como el diseño de los dispositivos de interacción como pantallas, teclados y ratones.
+- b) Incluye la información textual y no textual, documentos y formularios descargables, contenidos multimedia pregrabados, interacción bidireccional y la cumplimentación de procesos de identificación, autenticación, firma y pago.
+- c) Los documentos y formularios descargables no están incluidos, por la posibilidad de tratarse de contenidos de terceros que no están bajo el control del sujeto obligado.
+- d) La cumplimentación de procesos de identificación, autenticación, firma y pago no están incluidos, por gestionarse generalmente a través de sistemas de terceros.
+
+**108.** Señale la respuesta correcta según la Directiva (UE) 2016/2102 del Parlamento Europeo y del Consejo, de 26 de octubre de 2016, sobre la accesibilidad de los sitios web y aplicaciones para dispositivos móviles de los organismos del sector público:
+
+- a) El diseño universal debe permitir que todas las personas puedan usar productos o servicios, en la mayor medida posible, sin adaptación o diseño especializado, pero no excluye dispositivos de apoyo para ciertos grupos cuando sean necesarios.
+- b) El diseño universal implica que no deben existir ayudas técnicas (dispositivos de apoyo), porque todo debe funcionar igual para todos sin excepciones.
+- c) La Directiva incluye en su ámbito de aplicación los sitios web y aplicaciones para dispositivos móviles de prestadores del servicio público de radiodifusión y sus filiales.
+- d) La Directiva incluye en su ámbito de aplicación el contenido multimedia en directo de base temporal publicado después del 23 de septiembre de 2020.
+
+**109.** En el desarrollo de una aplicación web segura con HTTPS, ¿cuál es el propósito técnico del atributo "HttpOnly" en una cabecera "Set-Cookie"?
+
+- a) Obliga a que la cookie sólo se envíe si la conexión está cifrada mediante TLS.
+- b) Impide que los scripts del lado del cliente accedan a la cookie, mitigando ataques XSS.
+- c) Define que la cookie es válida para el dominio de segundo nivel y todos sus subdominios.
+- d) Establece que la cookie debe eliminarse automáticamente al cerrar el navegador.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | C | 26 | C | 51 | D | 76 | A |
-| 2 | A | 27 | D | 52 | A | 77 | D |
-| 3 | C | 28 | A | 53 | A | 78 | B |
-| 4 | C | 29 | A | 54 | C | 79 | A |
-| 5 | D | 30 | C | 55 | A | 80 | C |
-| 6 | B | 31 | B | 56 | C | 81 | D |
-| 7 | A | 32 | B | 57 | B | 82 | B |
-| 8 | A | 33 | D | 58 | D | 83 | C |
-| 9 | B | 34 | C | 59 | A | 84 | D |
-| 10 | A | 35 | B | 60 | B | 85 | A |
-| 11 | A | 36 | B | 61 | C | 86 | D |
-| 12 | D | 37 | A | 62 | A | 87 | A |
-| 13 | C | 38 | D | 63 | B | 88 | B |
-| 14 | A | 39 | C | 64 | B | 89 | A |
-| 15 | B | 40 | D | 65 | C | 90 | D |
-| 16 | B | 41 | B | 66 | D | 91 | C |
-| 17 | B | 42 | B | 67 | B | 92 | A |
-| 18 | A | 43 | D | 68 | C | 93 | D |
-| 19 | D | 44 | C | 69 | A | 94 | D |
-| 20 | A | 45 | B | 70 | C | 95 | B |
-| 21 | C | 46 | A | 71 | D | 96 | D |
-| 22 | A | 47 | D | 72 | C | 97 | D |
-| 23 | B | 48 | D | 73 | D | 98 | A |
-| 24 | B | 49 | D | 74 | D | 99 | B |
-| 25 | A | 50 | C | 75 | A | 100 | D |
+| 1 | C | 29 | A | 57 | B | 85 | A |
+| 2 | A | 30 | C | 58 | D | 86 | D |
+| 3 | C | 31 | B | 59 | A | 87 | A |
+| 4 | C | 32 | B | 60 | B | 88 | B |
+| 5 | D | 33 | D | 61 | C | 89 | A |
+| 6 | B | 34 | C | 62 | A | 90 | D |
+| 7 | A | 35 | B | 63 | B | 91 | C |
+| 8 | A | 36 | B | 64 | B | 92 | A |
+| 9 | B | 37 | A | 65 | C | 93 | D |
+| 10 | A | 38 | D | 66 | D | 94 | D |
+| 11 | A | 39 | C | 67 | B | 95 | B |
+| 12 | D | 40 | D | 68 | C | 96 | D |
+| 13 | C | 41 | B | 69 | A | 97 | D |
+| 14 | A | 42 | B | 70 | C | 98 | A |
+| 15 | B | 43 | D | 71 | D | 99 | B |
+| 16 | B | 44 | C | 72 | C | 100 | D |
+| 17 | B | 45 | B | 73 | D | 101 | B |
+| 18 | A | 46 | A | 74 | D | 102 | A |
+| 19 | D | 47 | D | 75 | A | 103 | B |
+| 20 | A | 48 | D | 76 | A | 104 | D |
+| 21 | C | 49 | D | 77 | D | 105 | B |
+| 22 | A | 50 | C | 78 | B | 106 | D |
+| 23 | B | 51 | D | 79 | A | 107 | B |
+| 24 | B | 52 | A | 80 | C | 108 | A |
+| 25 | A | 53 | A | 81 | D | 109 | B |
+| 26 | C | 54 | C | 82 | B |  |  |
+| 27 | D | 55 | A | 83 | C |  |  |
+| 28 | A | 56 | C | 84 | D |  |  |

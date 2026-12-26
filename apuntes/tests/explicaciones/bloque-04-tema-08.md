@@ -401,3 +401,39 @@ CONNECT solicita al receptor que establezca un túnel hasta el destino indicado.
 ## Pregunta 100 · A
 
 HTTP/2 tomó SPDY como punto de partida experimental. Su desarrollo conservó la idea de multiplexar intercambios en una conexión y la normalizó en el marco de HTTP. [IETF, inicio del desarrollo de HTTP/2](https://www.ietf.org/blog/http2-approved/) · [Bloque IV, tema 8, § 5.1](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#51-fundamentos-y-versiones).
+
+## Pregunta 101 · B
+
+TLS 1.3 sigue siendo la versión estandarizada más reciente, revisada en RFC 9846; SSL está obsoleto. [RFC 9846](https://www.rfc-editor.org/rfc/rfc9846) · [Bloque IV, tema 8, § 6](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#6-ssl-y-tls) · [INAP · 2021-11-06 · pregunta 68](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · D
+
+503 Service Unavailable indica indisponibilidad temporal del servicio, no error de cliente. [Bloque IV, tema 8, § 5.4](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado) · [INAP · 2021-11-06 · pregunta 74](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · D
+
+SOA (Start of Authority) identifica la autoridad y parámetros de la zona DNS, como número de serie y temporizadores. [Bloque IV, tema 8, § 4](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#4-principales-servicios-de-internet) · [INAP · 2021-11-06 · pregunta 75](../../examenes/tai-l-2021.json).
+
+## Pregunta 104 · B
+
+403 Forbidden expresa que el servidor rechaza autorizar la petición; 401 indica falta de credenciales de autenticación válidas. [Bloque IV, tema 8, § 5.4](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado) · [INAP · 2024-12-14 · pregunta 75](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 105 · A
+
+IETF desarrolla estándares de Internet a través de documentos RFC. [Bloque IV, tema 8, § 1](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#1-internet-y-su-arquitectura) · [INAP · 2024-12-14 · pregunta 76](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 106 · A
+
+El modo ASCII de FTP adapta la representación de texto; para archivos binarios se utiliza el modo binario. [Bloque IV, tema 8, § 4](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#4-principales-servicios-de-internet) · [INAP · 2024-12-14 · pregunta 77](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 107 · C
+
+PUT es idempotente porque repetir la misma petición mantiene el efecto pretendido, pero no seguro porque puede modificar recursos. [Bloque IV, tema 8, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#5-http) · [INAP · 2026-05-23 · pregunta 51](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 108 · D
+
+TLS 1.3 permite un handshake completo de un RTT en el caso habitual, reduciendo latencia respecto a TLS 1.2. [Bloque IV, tema 8, § 6](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#6-ssl-y-tls) · [INAP · 2026-05-23 · pregunta 75](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 109 · C
+
+Las respuestas HTTP 4xx indican errores del cliente; 5xx indican errores del servidor. [Bloque IV, tema 8, § 5.4](../../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado) · [INAP · 2026-05-23 · pregunta 76](../../examenes/tai-l-2026-a.json).

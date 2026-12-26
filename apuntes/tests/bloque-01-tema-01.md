@@ -704,32 +704,119 @@
 - c) Príncipe o Princesa de Asturias.
 - d) Regente.
 
+**101.** En relación a los derechos y deberes de los ciudadanos, el artículo 30 de la Constitución Española indica que:
+
+- a) Mediante ley podrán ser de obligado cumplimiento los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.
+- b) Mediante Real Decreto podrán ser de obligado cumplimiento los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.
+- c) Mediante ley podrán eliminarse los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.
+- d) Mediante ley podrán regularse los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.
+
+**102.** Según el artículo 62 de la Constitución Española, ¿a quién corresponde expedir los decretos acordados en el Consejo de Ministros?
+
+- a) Al Rey.
+- b) Al Presidente del Gobierno.
+- c) Al titular del Ministerio de la Presidencia.
+- d) Al Presidente de la Mesa del Congreso.
+
+**103.** Indique cuál es el Título de la Constitución Española relativo a la Organización Territorial del Estado:
+
+- a) Título IV.
+- b) Título VI.
+- c) Título VIII.
+- d) Título X.
+
+**104.** De acuerdo con el artículo 64 de la Constitución Española de 1978 (en adelante CE), los actos del Rey, excepto la propuesta y el nombramiento del Presidente del Gobierno, y la disolución de las Cámaras prevista en el artículo 99, serán refrendados por:
+
+- a) Los Presidentes del Congreso y el Senado.
+- b) Los Ministros o los Secretarios de Estado en función de la materia.
+- c) El Presidente del Gobierno y, en su caso, por los Presidentes del Congreso y el Senado.
+- d) El Presidente del Gobierno y, en su caso, por los Ministros competentes.
+
+**105.** La suspensión de los derechos y libertades se encuentra regulada en la CE en:
+
+- a) En el Capítulo III del Título I.
+- b) En sus artículos 52 y 53.
+- c) En el artículo 58.
+- d) En el Capítulo V del Título I.
+
+**106.** ¿Cuál de los siguientes derechos recogidos en el Capítulo Segundo del Título I de la Constitución Española NO forma parte de los Derechos Fundamentales y Libertades Públicas (Artículos 15 a 29)?
+
+- a) Derecho a sindicarse libremente.
+- b) Derecho a la propiedad privada.
+- c) Derecho a la producción y creación literaria, artística, científica y técnica.
+- d) Derecho a elegir libremente su residencia.
+
+**107.** Según el Título I, Capítulo Cuarto, “De las garantías de las libertades y derechos fundamentales” de la Constitución Española de 1978, señale la opción correcta:
+
+- a) Los derechos y libertades reconocidos no vinculan a todas las Administraciones Públicas.
+- b) Sólo por ley orgánica podrá regularse el ejercicio de tales derechos y libertades.
+- c) Una ley orgánica regulará la institución del Defensor del Pueblo.
+- d) El reconocimiento, el respeto y la protección de los principios reconocidos en el Capítulo tercero, informará la judicialización positiva, la práctica legislativa y la actuación de los poderes públicos.
+
+**108.** Señale la respuesta INCORRECTA de acuerdo con el Título II, artículo 62 de la Constitución Española de 1978. Corresponde al Rey:
+
+- a) Convocar a referéndum en los casos previstos en la Constitución, previa autorización de las Cortes Generales.
+- b) Convocar y disolver las Cortes Generales y convocar elecciones en los términos previstos en la Constitución.
+- c) Proponer el candidato a Presidente de Gobierno y, en su caso, nombrarlo, así como poner fin a sus funciones en los términos previstos en la Constitución.
+- d) Nombrar y separar a los miembros del Gobierno, a propuesta de su Presidente.
+
+**109.** En la Constitución Española de 1978, en relación con la sucesión al trono se prefiere siempre:
+
+- a) En la misma línea, el grado más lejano al más próximo.
+- b) En el mismo grado, la línea anterior a las posteriores.
+- c) En la misma línea, el grado más próximo al más remoto.
+- d) En el mismo grado, la línea posterior a las anteriores.
+
+**110.** Indique cuál de los siguientes principios se garantiza en el artículo 9 de la Constitución Española de 1978:
+
+- a) La retroactividad de disposiciones sancionadoras no favorables o restrictivas de derechos individuales.
+- b) La retroactividad de disposiciones sancionadoras favorables.
+- c) La interdicción de la arbitrariedad de los poderes públicos.
+- d) La irretroactividad de disposiciones sancionadoras favorables o restrictivas de derechos colectivos.
+
+**111.** ¿Cuántas veces se ha reformado la Constitución Española de 1978 desde su aprobación?
+
+- a) Una vez.
+- b) Dos veces.
+- c) Tres veces.
+- d) Cuatro veces.
+
+**112.** Según el artículo 55 de la Constitución Española de 1978, cuando se acuerde declarado el estado de excepción, ¿qué derecho reconocido podrá ser suspendido?
+
+- a) A comunicar o recibir libremente información veraz por cualquier medio de difusión.
+- b) A la libertad de cátedra.
+- c) A sindicarse libremente.
+- d) A participar en los asuntos públicos.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | C | 26 | B | 51 | A | 76 | C |
-| 2 | C | 27 | C | 52 | D | 77 | B |
-| 3 | A | 28 | D | 53 | C | 78 | C |
-| 4 | A | 29 | A | 54 | B | 79 | A |
-| 5 | C | 30 | D | 55 | B | 80 | C |
-| 6 | C | 31 | C | 56 | B | 81 | C |
-| 7 | A | 32 | C | 57 | D | 82 | B |
-| 8 | B | 33 | A | 58 | A | 83 | B |
-| 9 | A | 34 | A | 59 | B | 84 | C |
-| 10 | C | 35 | A | 60 | C | 85 | C |
-| 11 | B | 36 | C | 61 | A | 86 | D |
-| 12 | C | 37 | A | 62 | A | 87 | C |
-| 13 | D | 38 | D | 63 | B | 88 | D |
-| 14 | B | 39 | D | 64 | C | 89 | D |
-| 15 | D | 40 | D | 65 | A | 90 | A |
-| 16 | D | 41 | C | 66 | C | 91 | C |
-| 17 | B | 42 | D | 67 | B | 92 | B |
-| 18 | A | 43 | C | 68 | C | 93 | D |
-| 19 | D | 44 | D | 69 | D | 94 | A |
-| 20 | D | 45 | A | 70 | D | 95 | A |
-| 21 | A | 46 | C | 71 | A | 96 | A |
-| 22 | C | 47 | B | 72 | C | 97 | A |
-| 23 | B | 48 | B | 73 | A | 98 | A |
-| 24 | B | 49 | A | 74 | C | 99 | C |
-| 25 | C | 50 | B | 75 | D | 100 | C |
+| 1 | C | 29 | A | 57 | D | 85 | C |
+| 2 | C | 30 | D | 58 | A | 86 | D |
+| 3 | A | 31 | C | 59 | B | 87 | C |
+| 4 | A | 32 | C | 60 | C | 88 | D |
+| 5 | C | 33 | A | 61 | A | 89 | D |
+| 6 | C | 34 | A | 62 | A | 90 | A |
+| 7 | A | 35 | A | 63 | B | 91 | C |
+| 8 | B | 36 | C | 64 | C | 92 | B |
+| 9 | A | 37 | A | 65 | A | 93 | D |
+| 10 | C | 38 | D | 66 | C | 94 | A |
+| 11 | B | 39 | D | 67 | B | 95 | A |
+| 12 | C | 40 | D | 68 | C | 96 | A |
+| 13 | D | 41 | C | 69 | D | 97 | A |
+| 14 | B | 42 | D | 70 | D | 98 | A |
+| 15 | D | 43 | C | 71 | A | 99 | C |
+| 16 | D | 44 | D | 72 | C | 100 | C |
+| 17 | B | 45 | A | 73 | A | 101 | D |
+| 18 | A | 46 | C | 74 | C | 102 | A |
+| 19 | D | 47 | B | 75 | D | 103 | C |
+| 20 | D | 48 | B | 76 | C | 104 | D |
+| 21 | A | 49 | A | 77 | B | 105 | D |
+| 22 | C | 50 | B | 78 | C | 106 | B |
+| 23 | B | 51 | A | 79 | A | 107 | C |
+| 24 | B | 52 | D | 80 | C | 108 | A |
+| 25 | C | 53 | C | 81 | C | 109 | C |
+| 26 | B | 54 | B | 82 | B | 110 | C |
+| 27 | C | 55 | B | 83 | B | 111 | D |
+| 28 | D | 56 | B | 84 | C | 112 | A |

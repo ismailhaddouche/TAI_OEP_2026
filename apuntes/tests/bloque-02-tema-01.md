@@ -704,32 +704,90 @@
 - c) TPS.
 - d) CRM como función exclusiva.
 
+**101.** ¿Qué es la arquitectura ARM?
+
+- a) Una arquitectura avanzada para microprocesadores RISC.
+- b) Una arquitectura para computación en la nube, basada en el intercambio asíncrono de información entre nodos usando agentes autónomos.
+- c) Una arquitectura de almacenamiento de información basada en redes de comunicaciones de fibra óptica.
+- d) Una arquitectura de computación cuántica.
+
+**102.** La arquitectura de ordenadores Harvard:
+
+- a) Tiene un único espacio de memoria para datos e instrucciones.
+- b) Tiene dos espacios de memoria separados, uno para datos y otro para instrucciones.
+- c) Es un tipo de arquitectura Von Neumann.
+- d) Tiene tres espacios de memoria separados, uno para datos, otro para instrucciones y otro para la memoria no volátil.
+
+**103.** La ALU es una parte de:
+
+- a) La memoria.
+- b) La CPU.
+- c) El bus de operaciones.
+- d) El multiplexor de entrada.
+
+**104.** ¿Qué es la taxonomía de Flynn?
+
+- a) Una clasificación de patrones de diseño para objetos de software, centrados en su creación, relación e interacción.
+- b) Una clasificación para las computadoras con arquitectura paralela atendiendo al flujo de datos e instrucciones en un sistema.
+- c) Una clasificación que pretende clarificar los diferentes tipos de tecnologías, técnicas y mecanismos que abarca el concepto abstracto de “Inteligencia Artificial”.
+- d) Una clasificación de los tipos de controladores (drivers) JDBC.
+
+**105.** Indique, de las siguientes palabras, cuál indica además un número hexadecimal válido:
+
+- a) EBOCA
+- b) BECADAS
+- c) ACCEDA
+- d) CEGADA
+
+**106.** ¿Qué nivel de caché está integrado físicamente dentro del núcleo del procesador, es el más rápido y tiene la menor capacidad de almacenamiento?
+
+- a) Caché L1.
+- b) Caché L2.
+- c) Caché L3.
+- d) Caché L4.
+
+**107.** En relación con los componentes de un ordenador, ¿cuál es la función principal del bus del sistema?
+
+- a) Ejecutar las instrucciones del sistema almacenadas en memoria.
+- b) Suministrar energía eléctrica del sistema a todos los componentes del ordenador.
+- c) Almacenar de forma permanente el sistema operativo y los datos del usuario.
+- d) Transferir datos, direcciones y señales de control entre la CPU, la memoria y los periféricos.
+
+**108.** ¿Cuál es la función del registro de instrucción dentro de la unidad de control?
+
+- a) Almacenar la dirección de memoria de la siguiente instrucción a ejecutar.
+- b) Obtener la dirección de memoria de la instrucción actual.
+- c) Almacenar la instrucción que está siendo ejecutada.
+- d) Obtener la dirección de memoria de la instrucción previamente leída.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | B | 26 | A | 51 | A | 76 | D |
-| 2 | B | 27 | A | 52 | C | 77 | A |
-| 3 | A | 28 | D | 53 | B | 78 | A |
-| 4 | A | 29 | B | 54 | D | 79 | A |
-| 5 | B | 30 | D | 55 | D | 80 | C |
-| 6 | C | 31 | D | 56 | C | 81 | A |
-| 7 | A | 32 | C | 57 | B | 82 | C |
-| 8 | D | 33 | A | 58 | A | 83 | B |
-| 9 | B | 34 | C | 59 | B | 84 | A |
-| 10 | A | 35 | C | 60 | A | 85 | B |
-| 11 | B | 36 | B | 61 | D | 86 | B |
-| 12 | C | 37 | A | 62 | B | 87 | D |
-| 13 | C | 38 | C | 63 | D | 88 | D |
-| 14 | B | 39 | B | 64 | B | 89 | D |
-| 15 | C | 40 | B | 65 | B | 90 | B |
-| 16 | C | 41 | C | 66 | A | 91 | C |
-| 17 | A | 42 | C | 67 | C | 92 | B |
-| 18 | D | 43 | C | 68 | C | 93 | B |
-| 19 | C | 44 | B | 69 | C | 94 | D |
-| 20 | D | 45 | C | 70 | C | 95 | B |
-| 21 | D | 46 | D | 71 | D | 96 | D |
-| 22 | D | 47 | A | 72 | C | 97 | D |
-| 23 | B | 48 | A | 73 | B | 98 | C |
-| 24 | B | 49 | D | 74 | B | 99 | C |
-| 25 | A | 50 | D | 75 | C | 100 | C |
+| 1 | B | 28 | D | 55 | D | 82 | C |
+| 2 | B | 29 | B | 56 | C | 83 | B |
+| 3 | A | 30 | D | 57 | B | 84 | A |
+| 4 | A | 31 | D | 58 | A | 85 | B |
+| 5 | B | 32 | C | 59 | B | 86 | B |
+| 6 | C | 33 | A | 60 | A | 87 | D |
+| 7 | A | 34 | C | 61 | D | 88 | D |
+| 8 | D | 35 | C | 62 | B | 89 | D |
+| 9 | B | 36 | B | 63 | D | 90 | B |
+| 10 | A | 37 | A | 64 | B | 91 | C |
+| 11 | B | 38 | C | 65 | B | 92 | B |
+| 12 | C | 39 | B | 66 | A | 93 | B |
+| 13 | C | 40 | B | 67 | C | 94 | D |
+| 14 | B | 41 | C | 68 | C | 95 | B |
+| 15 | C | 42 | C | 69 | C | 96 | D |
+| 16 | C | 43 | C | 70 | C | 97 | D |
+| 17 | A | 44 | B | 71 | D | 98 | C |
+| 18 | D | 45 | C | 72 | C | 99 | C |
+| 19 | C | 46 | D | 73 | B | 100 | C |
+| 20 | D | 47 | A | 74 | B | 101 | A |
+| 21 | D | 48 | A | 75 | C | 102 | B |
+| 22 | D | 49 | D | 76 | D | 103 | B |
+| 23 | B | 50 | D | 77 | A | 104 | B |
+| 24 | B | 51 | A | 78 | A | 105 | C |
+| 25 | A | 52 | C | 79 | A | 106 | A |
+| 26 | A | 53 | B | 80 | C | 107 | D |
+| 27 | A | 54 | D | 81 | A | 108 | C |

@@ -401,3 +401,39 @@ El umbral español general se sitúa en catorce años. Subsisten los supuestos e
 ## Pregunta 100 · C
 
 Si el interesado impugna la exactitud de los datos, puede solicitar que se limite su tratamiento durante el tiempo necesario para que el responsable la verifique. [Art. 18.1.a RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 4.2.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#422-supresión-limitación-y-bloqueo).
+
+## Pregunta 101 · B
+
+El art. 78 LOPDGDD establece un año hasta 40.000 €, dos años hasta 300.000 € y tres años por encima. [Bloque I, tema 7, § 8.2.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#822-sanciones) · [INAP · 2021-11-06 · pregunta 17](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · B
+
+El art. 2 RGPD incluye tratamientos automatizados y los manuales si los datos forman parte o se destinan a formar parte de un fichero. [Bloque I, tema 7, § 1.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#13-ámbito-de-aplicación-del-rgpd-arts-23) · [INAP · 2021-11-06 · pregunta 18](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · A
+
+Facilita RGPD de la AEPD orienta a entidades que realizan tratamientos de bajo riesgo. [Bloque I, tema 7, § 7.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#72-agencia-española-de-protección-de-datos-aepd) · [Fuente oficial](https://www.aepd.es/guias-y-herramientas/herramientas/facilita-rgpd) · [INAP · 2021-11-06 · reserva 2](../../examenes/tai-l-2021.json).
+
+## Pregunta 104 · D
+
+El título X incluye testamento digital, olvido en redes sociales y desconexión laboral, pero no un derecho autónomo con esa denominación. [Bloque I, tema 7, § 9](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#9-derechos-digitales) · [INAP · 2023-09-17 · pregunta 13](../../examenes/tai-l-2023.json).
+
+## Pregunta 105 · A
+
+El art. 34.3 LOPDGDD fija diez días para comunicar a la autoridad las designaciones, nombramientos y ceses del DPD. [Bloque I, tema 7, § 3.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#32-delegado-de-protección-de-datos-arts-3739-rgpd-y-3437-lopdgdd) · [INAP · 2023-09-17 · pregunta 14](../../examenes/tai-l-2023.json).
+
+## Pregunta 106 · C
+
+La minimización exige que los datos sean adecuados, pertinentes y limitados a lo necesario para la finalidad. [Bloque I, tema 7, § 2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#2-principios-y-licitud-del-tratamiento) · [INAP · 2024-12-14 · pregunta 15](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 107 · B
+
+El art. 96 LOPDGDD regula el acceso a contenidos digitales de personas fallecidas y las instrucciones sobre su destino. [Bloque I, tema 7, § 9.3.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#931-testamento-digital-y-datos-de-fallecidos) · [INAP · 2026-05-23 · pregunta 15](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 108 · C
+
+El art. 79 LOPDGDD reconoce la plena aplicabilidad de derechos y libertades constitucionales e internacionales en Internet. [Bloque I, tema 7, § 9.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#91-derechos-de-acceso-seguridad-y-protección-en-internet-arts-7986) · [INAP · 2026-05-23 · pregunta 16](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 109 · C
+
+El art. 88 LOPDGDD garantiza desconexión digital fuera de la jornada para respetar descanso, permisos, vacaciones e intimidad. [Bloque I, tema 7, § 9.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#92-derechos-digitales-en-el-ámbito-laboral-arts-8791) · [INAP · 2026-07-24 · pregunta 14](../../examenes/tai-l-2026-extraordinario.json).

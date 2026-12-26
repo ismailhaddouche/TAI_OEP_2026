@@ -704,32 +704,98 @@
 - c) SPF.
 - d) SCTP.
 
+**101.** ¿Cuál es la última versión estable del protocolo TLS?
+
+- a) TLS 1.2
+- b) TLS 1.3
+- c) TLS 1.4
+- d) SSL 3.0
+
+**102.** En el protocolo HTTP, el código de error que indica que el servicio no está disponible es el:
+
+- a) 500
+- b) 501
+- c) 502
+- d) 503
+
+**103.** ¿Cuál de los siguientes registros DNS proporciona información sobre las características básicas del dominio y de la zona en la que se encuentra?
+
+- a) AAAA
+- b) PTR
+- c) MX
+- d) SOA
+
+**104.** ¿Qué código de respuesta HTTP se devuelve si el usuario que hace la petición NO tiene autorización para obtener la información?
+
+- a) 401
+- b) 403
+- c) 405
+- d) 407
+
+**105.** Indique la respuesta correcta sobre el IETF (Internet Engineering Task Force):
+
+- a) Es un organismo creador de estándares en Internet.
+- b) Es responsable de las funciones administrativas relacionadas con la raíz del sistema de nombres de dominio (DNS), el direccionamiento del protocolo de Internet y otros recursos del protocolo de Internet.
+- c) Es responsable de administrar y supervisar la coordinación del sistema de nombres de dominio (DNS) de Internet y sus identificadores únicos, como las direcciones de protocolo de Internet (IP).
+- d) Es el Foro de Gobernanza de Internet.
+
+**106.** Sobre tipos de transferencia de archivos en el servicio FTP (File Transfer Protocol), es CORRECTO decir que:
+
+- a) El tipo ASCII es adecuado para transferir archivos de texto plano.
+- b) El tipo Multimedia es adecuado para transferir imágenes y archivos de audio.
+- c) El tipo Binario solo es adecuado para transferir ficheros ejecutables para PC.
+- d) El tipo ASCII es adecuado para transferir páginas HTML y las imágenes que puedan contener.
+
+**107.** Según la categorización habitual de métodos HTTP, ¿cuál de los siguientes métodos es idempotente pero NO seguro?
+
+- a) GET
+- b) POST
+- c) PUT
+- d) CONNECT
+
+**108.** ¿Cuál es una de las principales ventajas técnicas de TLS 1.3 respecto a TLS 1.2?
+
+- a) Aumenta el número de pasos de verificación en el handshake para asegurar que la clave sea más larga.
+- b) Elimina el uso de certificados digitales, basándose únicamente en contraseñas de un solo uso (OTP).
+- c) Obliga a que el cliente y el servidor se encuentren en la misma subred física.
+- d) Permite completar el handshake en un solo viaje de ida y vuelta (1-RTT), reduciendo la latencia.
+
+**109.** En una interacción cliente-servidor mediante HTTP, ¿qué clase de códigos de estado indican que se ha producido un error por parte del cliente?
+
+- a) Códigos 2xx
+- b) Códigos 3xx
+- c) Códigos 4xx
+- d) Códigos 5xx
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | D | 26 | A | 51 | B | 76 | B |
-| 2 | B | 27 | B | 52 | A | 77 | B |
-| 3 | D | 28 | C | 53 | A | 78 | D |
-| 4 | C | 29 | A | 54 | C | 79 | A |
-| 5 | A | 30 | D | 55 | A | 80 | A |
-| 6 | D | 31 | A | 56 | C | 81 | A |
-| 7 | D | 32 | A | 57 | A | 82 | A |
-| 8 | C | 33 | B | 58 | D | 83 | B |
-| 9 | D | 34 | B | 59 | C | 84 | A |
-| 10 | C | 35 | A | 60 | B | 85 | B |
-| 11 | C | 36 | A | 61 | C | 86 | C |
-| 12 | D | 37 | B | 62 | D | 87 | D |
-| 13 | A | 38 | A | 63 | B | 88 | D |
-| 14 | D | 39 | D | 64 | D | 89 | C |
-| 15 | C | 40 | D | 65 | D | 90 | D |
-| 16 | B | 41 | D | 66 | D | 91 | C |
-| 17 | B | 42 | C | 67 | B | 92 | C |
-| 18 | B | 43 | B | 68 | D | 93 | D |
-| 19 | D | 44 | B | 69 | C | 94 | A |
-| 20 | D | 45 | D | 70 | B | 95 | A |
-| 21 | D | 46 | C | 71 | C | 96 | C |
-| 22 | D | 47 | B | 72 | A | 97 | B |
-| 23 | D | 48 | C | 73 | D | 98 | C |
-| 24 | B | 49 | C | 74 | C | 99 | D |
-| 25 | C | 50 | C | 75 | C | 100 | A |
+| 1 | D | 29 | A | 57 | A | 85 | B |
+| 2 | B | 30 | D | 58 | D | 86 | C |
+| 3 | D | 31 | A | 59 | C | 87 | D |
+| 4 | C | 32 | A | 60 | B | 88 | D |
+| 5 | A | 33 | B | 61 | C | 89 | C |
+| 6 | D | 34 | B | 62 | D | 90 | D |
+| 7 | D | 35 | A | 63 | B | 91 | C |
+| 8 | C | 36 | A | 64 | D | 92 | C |
+| 9 | D | 37 | B | 65 | D | 93 | D |
+| 10 | C | 38 | A | 66 | D | 94 | A |
+| 11 | C | 39 | D | 67 | B | 95 | A |
+| 12 | D | 40 | D | 68 | D | 96 | C |
+| 13 | A | 41 | D | 69 | C | 97 | B |
+| 14 | D | 42 | C | 70 | B | 98 | C |
+| 15 | C | 43 | B | 71 | C | 99 | D |
+| 16 | B | 44 | B | 72 | A | 100 | A |
+| 17 | B | 45 | D | 73 | D | 101 | B |
+| 18 | B | 46 | C | 74 | C | 102 | D |
+| 19 | D | 47 | B | 75 | C | 103 | D |
+| 20 | D | 48 | C | 76 | B | 104 | B |
+| 21 | D | 49 | C | 77 | B | 105 | A |
+| 22 | D | 50 | C | 78 | D | 106 | A |
+| 23 | D | 51 | B | 79 | A | 107 | C |
+| 24 | B | 52 | A | 80 | A | 108 | D |
+| 25 | C | 53 | A | 81 | A | 109 | C |
+| 26 | A | 54 | C | 82 | A |  |  |
+| 27 | B | 55 | A | 83 | B |  |  |
+| 28 | C | 56 | C | 84 | A |  |  |

@@ -704,32 +704,156 @@
 - c) La del último acceso realizado.
 - d) La del canal de notificación elegido como preferente por el destinatario.
 
+**101.** Según el Esquema Nacional de Seguridad, ¿cuál de las siguientes medidas de seguridad afecta a la dimensión de Trazabilidad?
+
+- a) Copias de seguridad.
+- b) Sellos de tiempo.
+- c) Cifrado.
+- d) Firma electrónica.
+
+**102.** Conforme al artículo 30 de la Ley 39/2015, de Procedimiento Administrativo Común de las Administraciones Públicas, el cómputo de plazos señalados en días, siempre que por Ley o en el Derecho de la Unión Europea no se exprese otro cómputo, se entienden como:
+
+- a) Días hábiles, contados a partir del día siguiente a aquel que tenga la notificación o publicación del acto de que se trate.
+- b) Días hábiles, contados a partir del mismo día a aquel que tenga la notificación o publicación del acto de que se trate.
+- c) Días naturales, contados a partir del día siguiente a aquel que tenga la notificación o publicación del acto de que se trate.
+- d) Días naturales, contados a partir del mismo día a aquel que tenga la notificación o publicación del acto de que se trate.
+
+**103.** La guía de auditoría, que identifica los requisitos a cumplir en conformidad con el Esquema Nacional de Interoperabilidad (ENI), contiene un conjunto de controles apropiados para evaluar el cumplimiento de lo previsto en el ENI, agrupados en tres categorías:
+
+- a) Marco organizativo, Marco operacional y Medidas de protección.
+- b) Marco organizativo, Marco semántico y Marco de seguridad.
+- c) Evaluación organizativa, Evaluación semántica y Evaluación temporal.
+- d) Marco organizativo, Marco operacional y Medidas técnicas.
+
+**104.** ¿Cuál de las siguientes NO es una Norma Técnica de Interoperabilidad?
+
+- a) Catálogo de estándares.
+- b) Modelo de Datos para el intercambio de asientos entre las Entidades Registrales.
+- c) Protocolo de gestión de recursos de la Administración.
+- d) Expediente Electrónico.
+
+**105.** Según el Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, ¿cuál de las siguientes medidas de seguridad afecta a la dimensión de Confidencialidad?
+
+- a) Bloqueo de puesto de trabajo.
+- b) Firma electrónica.
+- c) Registro de la actividad.
+- d) Criptografía.
+
+**106.** Señale la respuesta correcta sobre lo que establece la Norma Técnica de Interoperabilidad de Protocolos de Intermediación de Datos:
+
+- a) Las tecnologías utilizadas para los intercambios se implementarán en base a estándares según lo establecido en la Norma Técnica de Interoperabilidad de Catálogo de estándares.
+- b) De forma general en servicios de intercambio se utilizará la versión 2.0 del protocolo SCSP (Sustitución de Certificados en Soporte Papel).
+- c) Emisores y Requirentes no mantendrán trazabilidad de los intercambios de datos producidos.
+- d) Los intercambios de información se podrán implementar a través de servicios web.
+
+**107.** Señale la respuesta INCORRECTA sobre el uso obligatorio de firma requerida a los interesados por parte de las Administraciones Públicas que recoge el artículo 11 de Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:
+
+- a) Conocer el estado de la tramitación.
+- b) Desistir de acciones.
+- c) Presentar declaraciones responsables o comunicaciones.
+- d) Formular solicitudes.
+
+**108.** Señale la respuesta correcta respecto a las notificaciones según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:
+
+- a) Toda notificación deberá ser cursada dentro del plazo de quince días a partir de la fecha en que el acto haya sido dictado.
+- b) Cuando los interesados en un procedimiento sean desconocidos, se ignore el lugar de la notificación o bien, intentada ésta, no se hubiese podido practicar, la notificación se hará por medio de un anuncio publicado en el BOE.
+- c) Las notificaciones se practicarán preferentemente en papel y, en todo caso, cuando el interesado resulte obligado a recibirlas por esta vía.
+- d) Cuando la notificación se practique en el domicilio del interesado, de no hallarse presente éste en el momento de entregarse la notificación, podrá hacerse cargo de ella cualquier persona mayor de dieciséis años que se encuentre en el domicilio y haga constar su identidad.
+
+**109.** De acuerdo con el Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos, ¿cuál de las siguientes opciones forma parte del contenido mínimo que debe contener una sede electrónica?
+
+- a) Relación de los canales de acceso electrónico a dicha sede como instrumento de comunicación para los ciudadanos.
+- b) Relación de los Puntos de Acceso General electrónicos que la referencian directa o indirectamente.
+- c) Normativa reguladora del Registro al que se acceda a través de la sede electrónica.
+- d) Enlace directo al Boletín Oficial correspondiente.
+
+**110.** ¿Cuál de las siguientes opciones NO está considerada una norma técnica de interoperabilidad a desarrollar, de obligado cumplimiento por parte de las Administraciones Públicas, según el Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica?
+
+- a) Norma Técnica de Interoperabilidad de Reutilización de Activos en modo producto y en modo servicio.
+- b) Norma Técnica de Interoperabilidad de Plan de Seguridad para gestión de ciberataques.
+- c) Norma Técnica de Interoperabilidad de Plan de Direccionamiento.
+- d) Norma Técnica de Interoperabilidad de Sistema de Referencia de documentos y repositorios de confianza.
+
+**111.** Con base en el Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, indique qué se define como un incidente de seguridad en el que, debido a una violación de las medidas técnicas u organizativas de seguridad, una información o un servicio quedan expuestos, o potencialmente expuestos, a un acceso no autorizado.
+
+- a) Ciberincidente.
+- b) Ciberataque.
+- c) Compromiso de la seguridad.
+- d) Categoría de seguridad de un sistema.
+
+**112.** De conformidad con el artículo 13 del Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, ¿a quién le corresponde, por sí mismo o a través de recursos propios o contratados, encargarse de desarrollar la forma concreta de implementar la seguridad en el sistema y la supervisión de la operación diaria del mismo?
+
+- a) Al responsable del sistema.
+- b) Al responsable del servicio del sistema.
+- c) Al responsable de la Inspección Técnica de Seguridad.
+- d) Al responsable de la seguridad.
+
+**113.** Según el artículo 2 del Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos, el principio de personalización y proactividad se entiende como la capacidad de las Administraciones Públicas para:
+
+- a) Proporcionar servicios precumplimentados y anticiparse a las posibles necesidades del usuario final, partiendo del conocimiento adquirido de este último.
+- b) Personalizar la imagen y el diseño de la sede electrónica según las preferencias de cada interesado.
+- c) Compartir datos y posibilitar el intercambio personalizado de información.
+- d) Verificar la identidad del usuario mediante múltiples factores de autenticación personalizados en función del riesgo del trámite.
+
+**114.** Con base en el Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, indique cuál de las siguientes medidas de seguridad pertenece al marco operacional:
+
+- a) Protección del correo electrónico.
+- b) Protección de la integridad y de la autenticidad.
+- c) Protección frente a código dañino.
+- d) Protección de dispositivos portátiles.
+
+**115.** Según establece el Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos, indique qué afirmación es correcta sobre el funcionamiento del Registro de Funcionarios Habilitados:
+
+- a) Deberá ser plenamente interoperable con los registros u otros sistemas equivalentes que se creen por las comunidades autónomas y las entidades locales a los efectos de comprobar la validez de las habilitaciones de los funcionarios habilitados.
+- b) Deberá ser plenamente interoperable con los registros u otros sistemas equivalentes de las Administraciones Públicas de los países que integran la Unión Europea a los efectos de comprobar la validez de las habilitaciones de los funcionarios habilitados.
+- c) Deberá ser plenamente interoperable con el Sistema de Interconexión de Registros (SIR) a los efectos de comprobar la validez de las habilitaciones de los funcionarios habilitados.
+- d) Deberá ser plenamente interoperable con la Plataforma de Intermediación de Datos (PID) a los efectos de comprobar la validez de las habilitaciones de los funcionarios habilitados.
+
+**116.** Según la Norma Técnica de Interoperabilidad de Digitalización de Documentos, el nivel de resolución mínimo en píxeles por pulgada (ppp) para imágenes electrónicas será de:
+
+- a) 200 ppp para imágenes en blanco y negro, y 200 ppp para imágenes en color o escala de grises.
+- b) 200 ppp para imágenes en blanco y negro, y 150 ppp para imágenes en color o escala de grises.
+- c) 150 ppp para imágenes en blanco y negro, y 200 ppp para imágenes en color o escala de grises.
+- d) 150 ppp para imágenes en color, y 200 ppp para imágenes en blanco y negro o escala de grises.
+
+**117.** ¿Cuál de los siguientes estándares NO está incluido en la Norma Técnica de Interoperabilidad de "Catálogo de Estándares" en la categoría de "Formatos ficheros - Imagen y/o texto"?
+
+- a) CSS.
+- b) JPEG.
+- c) TIFF.
+- d) BMP.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | B | 26 | B | 51 | B | 76 | A |
-| 2 | C | 27 | D | 52 | A | 77 | D |
-| 3 | A | 28 | B | 53 | A | 78 | A |
-| 4 | D | 29 | C | 54 | B | 79 | C |
-| 5 | A | 30 | A | 55 | B | 80 | B |
-| 6 | C | 31 | C | 56 | C | 81 | B |
-| 7 | D | 32 | B | 57 | D | 82 | D |
-| 8 | B | 33 | D | 58 | D | 83 | C |
-| 9 | C | 34 | D | 59 | B | 84 | A |
-| 10 | A | 35 | D | 60 | B | 85 | D |
-| 11 | D | 36 | B | 61 | C | 86 | B |
-| 12 | B | 37 | A | 62 | C | 87 | B |
-| 13 | C | 38 | C | 63 | A | 88 | A |
-| 14 | D | 39 | B | 64 | B | 89 | D |
-| 15 | B | 40 | A | 65 | B | 90 | D |
-| 16 | B | 41 | A | 66 | B | 91 | C |
-| 17 | C | 42 | B | 67 | A | 92 | D |
-| 18 | C | 43 | D | 68 | C | 93 | C |
-| 19 | A | 44 | D | 69 | B | 94 | D |
-| 20 | A | 45 | D | 70 | A | 95 | C |
-| 21 | A | 46 | D | 71 | C | 96 | A |
-| 22 | A | 47 | C | 72 | A | 97 | A |
-| 23 | A | 48 | A | 73 | A | 98 | D |
-| 24 | A | 49 | D | 74 | D | 99 | A |
-| 25 | A | 50 | A | 75 | D | 100 | A |
+| 1 | B | 31 | C | 61 | C | 91 | C |
+| 2 | C | 32 | B | 62 | C | 92 | D |
+| 3 | A | 33 | D | 63 | A | 93 | C |
+| 4 | D | 34 | D | 64 | B | 94 | D |
+| 5 | A | 35 | D | 65 | B | 95 | C |
+| 6 | C | 36 | B | 66 | B | 96 | A |
+| 7 | D | 37 | A | 67 | A | 97 | A |
+| 8 | B | 38 | C | 68 | C | 98 | D |
+| 9 | C | 39 | B | 69 | B | 99 | A |
+| 10 | A | 40 | A | 70 | A | 100 | A |
+| 11 | D | 41 | A | 71 | C | 101 | B |
+| 12 | B | 42 | B | 72 | A | 102 | A |
+| 13 | C | 43 | D | 73 | A | 103 | D |
+| 14 | D | 44 | D | 74 | D | 104 | C |
+| 15 | B | 45 | D | 75 | D | 105 | D |
+| 16 | B | 46 | D | 76 | A | 106 | D |
+| 17 | C | 47 | C | 77 | D | 107 | A |
+| 18 | C | 48 | A | 78 | A | 108 | B |
+| 19 | A | 49 | D | 79 | C | 109 | C |
+| 20 | A | 50 | A | 80 | B | 110 | B |
+| 21 | A | 51 | B | 81 | B | 111 | C |
+| 22 | A | 52 | A | 82 | D | 112 | A |
+| 23 | A | 53 | A | 83 | C | 113 | A |
+| 24 | A | 54 | B | 84 | A | 114 | C |
+| 25 | A | 55 | B | 85 | D | 115 | A |
+| 26 | B | 56 | C | 86 | B | 116 | A |
+| 27 | D | 57 | D | 87 | B | 117 | D |
+| 28 | B | 58 | D | 88 | A |  |  |
+| 29 | C | 59 | B | 89 | D |  |  |
+| 30 | A | 60 | B | 90 | D |  |  |

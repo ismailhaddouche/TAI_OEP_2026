@@ -401,3 +401,67 @@ SIP señaliza el establecimiento, la modificación y la finalización de sesione
 ## Pregunta 100 · A
 
 El búfer de jitter retiene paquetes brevemente para reproducirlos a intervalos más regulares. Cuanto más margen se utiliza para absorber retrasos, mayor puede ser la latencia añadida. [Bloque II, tema 2, § 9.3](../../bloque-02-tecnologia-basica/tema-02.md#93-calidad-conectividad-y-administración).
+
+## Pregunta 101 · C
+
+USB4 de primera generación llega a 40 Gbit/s; USB4 Version 2.0 es una revisión posterior distinta. [Bloque II, tema 2, § 2](../../bloque-02-tecnologia-basica/tema-02.md#2-conectividad-de-los-periféricos) · [INAP · 2021-11-06 · pregunta 26](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · C
+
+Thunderbolt es una interfaz de alta velocidad para transportar datos, vídeo y alimentación con dispositivos compatibles. [Bloque II, tema 2, § 2](../../bloque-02-tecnologia-basica/tema-02.md#2-conectividad-de-los-periféricos) · [INAP · 2021-11-06 · pregunta 27](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · D
+
+RAID 5 distribuye bloques y paridad entre discos; tolera el fallo de una unidad. [Bloque II, tema 2, § 7](../../bloque-02-tecnologia-basica/tema-02.md#7-sistemas-raid) · [INAP · 2021-11-06 · pregunta 61](../../examenes/tai-l-2021.json).
+
+## Pregunta 104 · D
+
+Lightning fue un conector propietario de Apple para datos y carga, aunque sus dispositivos recientes usan USB-C. [Bloque II, tema 2, § 2](../../bloque-02-tecnologia-basica/tema-02.md#2-conectividad-de-los-periféricos) · [INAP · 2023-09-17 · pregunta 21](../../examenes/tai-l-2023.json).
+
+## Pregunta 105 · D
+
+RAID 4 usa un único disco dedicado a paridad; la doble paridad distribuida caracteriza RAID 6. [Bloque II, tema 2, § 7](../../bloque-02-tecnologia-basica/tema-02.md#7-sistemas-raid) · [INAP · 2023-09-17 · pregunta 26](../../examenes/tai-l-2023.json).
+
+## Pregunta 106 · A
+
+SATA (Serial ATA) es una interfaz serie de almacenamiento; PATA transmite en paralelo. [Bloque II, tema 2, § 6](../../bloque-02-tecnologia-basica/tema-02.md#6-elementos-de-almacenamiento) · [INAP · 2023-09-17 · pregunta 27](../../examenes/tai-l-2023.json).
+
+## Pregunta 107 · A
+
+USB-C describe la forma del conector, mientras USB 3.1 describe una especificación de transferencia. [Bloque II, tema 2, § 2](../../bloque-02-tecnologia-basica/tema-02.md#2-conectividad-de-los-periféricos) · [INAP · 2023-09-17 · pregunta 28](../../examenes/tai-l-2023.json).
+
+## Pregunta 108 · D
+
+M.2 es un formato físico de conexión usado por unidades SSD, que pueden utilizar SATA o PCIe/NVMe. [Bloque II, tema 2, § 6](../../bloque-02-tecnologia-basica/tema-02.md#6-elementos-de-almacenamiento) · [INAP · 2024-12-14 · pregunta 21](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 109 · C
+
+WQHD corresponde habitualmente a 2560×1440 píxeles, distinto de Full HD (1920×1080). [Bloque II, tema 2, § 8](../../bloque-02-tecnologia-basica/tema-02.md#8-elementos-de-visualización) · [INAP · 2024-12-14 · reserva 1](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 110 · A
+
+IPS es In-Plane Switching, una tecnología de panel LCD. [Bloque II, tema 2, § 8](../../bloque-02-tecnologia-basica/tema-02.md#8-elementos-de-visualización) · [INAP · 2024-12-14 · reserva 2](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 111 · C
+
+Un SSD conserva datos en memoria no volátil sin mecanismos mecánicos de giro o cabezales. [Bloque II, tema 2, § 6](../../bloque-02-tecnologia-basica/tema-02.md#6-elementos-de-almacenamiento) · [INAP · 2026-05-23 · pregunta 25](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 112 · D
+
+HDMI 2.1 admite un ancho de banda bruto máximo de 48 Gbit/s con el enlace y cable correspondientes. [Bloque II, tema 2, § 2](../../bloque-02-tecnologia-basica/tema-02.md#2-conectividad-de-los-periféricos) · [INAP · 2026-05-23 · pregunta 26](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 113 · B
+
+RAID 5 usa una paridad distribuida y tolera la pérdida de un disco, no dos. [Bloque II, tema 2, § 7](../../bloque-02-tecnologia-basica/tema-02.md#7-sistemas-raid) · [INAP · 2026-05-23 · pregunta 27](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 114 · A
+
+IPP define operaciones de impresión y gestión de trabajos mediante estándares de red, normalmente sobre HTTP. [Bloque II, tema 2, § 4](../../bloque-02-tecnologia-basica/tema-02.md#4-elementos-de-impresión) · [INAP · 2026-05-23 · pregunta 28](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 115 · D
+
+RAID 6 exige normalmente cuatro discos como mínimo y tolera dos fallos simultáneos gracias a la doble paridad. [Bloque II, tema 2, § 7](../../bloque-02-tecnologia-basica/tema-02.md#7-sistemas-raid) · [INAP · 2026-07-24 · pregunta 24](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 116 · D
+
+ITU-T H.245 define señalización y control para comunicaciones multimedia, incluyendo negociación de capacidades y canales. [Bloque II, tema 2, § 9](../../bloque-02-tecnologia-basica/tema-02.md#9-elementos-de-videoconferencia) · [Fuente oficial](https://www.itu.int/itu-t/recommendations/rec.aspx?lang=es&rec=14947) · [INAP · 2026-07-24 · pregunta 70](../../examenes/tai-l-2026-extraordinario.json).

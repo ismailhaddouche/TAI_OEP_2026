@@ -401,3 +401,71 @@ Los documentos electrónicos publicados con mero fin informativo y los que no fo
 ## Pregunta 100 · A
 
 Si la notificación se produce válidamente por más de un cauce, la fecha relevante es la de la primera que se haya practicado. [Art. 41.7 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a41) · [Bloque I, tema 8, § 3.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#31-requisitos-generales-arts-4041-lpac).
+
+## Pregunta 101 · B
+
+En el ENS vigente los sellos de tiempo son mp.info.4 y se vinculan a trazabilidad; firma electrónica se vincula a integridad y autenticidad. [Bloque I, tema 8, § 4.6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#46-medidas-de-seguridad-art-28-y-anexo-ii) · [Fuente oficial](https://www.boe.es/eli/es/rd/2022/05/03/311/con) · [INAP · 2021-11-06 · pregunta 19](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · A
+
+Los días son hábiles por defecto, excluyendo sábados, domingos y festivos; el cómputo empieza el día siguiente de la notificación o publicación. [Bloque I, tema 8, § 2.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#23-cómputo-de-plazos-arts-3032-lpac) · [INAP · 2021-11-06 · pregunta 20](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · D
+
+La guía oficial de auditoría ENI distingue controles organizativos, de operación y requisitos técnicos de interoperabilidad. [Bloque I, tema 8, § 5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#5-esquema-nacional-de-interoperabilidad-eni) · [Fuente oficial](https://administracionelectronica.gob.es/estrategias/interoperabilidad/esquema-nacional-eni) · [INAP · 2021-11-06 · pregunta 21](../../examenes/tai-l-2021.json).
+
+## Pregunta 104 · C
+
+La lista oficial de NTI no contiene un protocolo de gestión de recursos de la Administración. [Bloque I, tema 8, § 5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#5-esquema-nacional-de-interoperabilidad-eni) · [INAP · 2021-11-06 · pregunta 22](../../examenes/tai-l-2021.json).
+
+## Pregunta 105 · D
+
+Las medidas criptográficas de protección de comunicaciones e información preservan la confidencialidad, evitando acceso al contenido. [Bloque I, tema 8, § 4.6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#46-medidas-de-seguridad-art-28-y-anexo-ii) · [INAP · 2023-09-17 · pregunta 15](../../examenes/tai-l-2023.json).
+
+## Pregunta 106 · D
+
+La NTI de intermediación permite implementar intercambios mediante servicios web que normalizan las peticiones y respuestas. [Bloque I, tema 8, § 6.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#63-intermediación-de-datos-y-política-de-firma) · [INAP · 2023-09-17 · pregunta 16](../../examenes/tai-l-2023.json).
+
+## Pregunta 107 · A
+
+El art. 11 LPAC solo exige firma en actuaciones tasadas, como solicitudes, declaraciones, recursos, desistimientos o renuncias; consultar el estado no figura. [Bloque I, tema 8, § 1.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#15-asistencia-identificación-y-firma-arts-912-lpac) · [INAP · 2024-12-14 · pregunta 10](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 108 · B
+
+Cuando no es posible notificar en los supuestos del art. 44 LPAC, se publica anuncio en el BOE obligatoriamente. [Bloque I, tema 8, § 3.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#34-notificación-infructuosa-y-publicación-arts-4445-lpac) · [INAP · 2024-12-14 · pregunta 16](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 109 · C
+
+El contenido mínimo de la sede incluye la normativa reguladora del registro accesible, según el RD 203/2021. [Bloque I, tema 8, § 2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#2-gestión-electrónica-de-los-procedimientos-administrativos) · [INAP · 2024-12-14 · pregunta 17](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 110 · B
+
+No existe una NTI de Plan de Seguridad para gestión de ciberataques; la seguridad de sistemas se regula mediante el ENS. [Bloque I, tema 8, § 6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#6-normas-técnicas-de-interoperabilidad-nti) · [INAP · 2026-05-23 · pregunta 17](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 111 · C
+
+El ENS define compromiso de seguridad como incidente que afecta a una o varias dimensiones de seguridad. [Bloque I, tema 8, § 4.8](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#48-estado-de-la-seguridad-y-respuesta-a-incidentes-arts-3234) · [INAP · 2026-05-23 · pregunta 18](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 112 · A
+
+El responsable del sistema desarrolla, opera y mantiene el sistema conforme a las medidas de seguridad aplicables (art. 13 ENS). [Bloque I, tema 8, § 4.4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#44-política-de-seguridad-y-responsabilidades-arts-1113) · [INAP · 2026-05-23 · pregunta 19](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 113 · A
+
+El principio de personalización y proactividad aspira a prestar servicios anticipados y precumplimentados según el art. 2 del RD 203/2021. [Bloque I, tema 8, § 1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#1-acceso-electrónico-a-los-servicios-públicos) · [INAP · 2026-05-23 · pregunta 22](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 114 · C
+
+La protección ante código dañino es op.exp.6, una medida del marco operacional de explotación. [Bloque I, tema 8, § 4.6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#46-medidas-de-seguridad-art-28-y-anexo-ii) · [INAP · 2026-07-24 · pregunta 16](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 115 · A
+
+El Registro de Funcionarios Habilitados debe ser interoperable con los sistemas equivalentes autonómicos y locales. [Bloque I, tema 8, § 1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#1-acceso-electrónico-a-los-servicios-públicos) · [INAP · 2026-07-24 · pregunta 18](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 116 · A
+
+La NTI de digitalización establece al menos 200 ppp para imágenes en blanco y negro, escala de grises o color. [Bloque I, tema 8, § 6.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#62-documento-expediente-y-digitalización) · [INAP · 2026-07-24 · pregunta 20](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 117 · D
+
+La NTI de catálogo de estándares incluye CSS, JPEG y TIFF en la categoría de ficheros de imagen o texto; BMP no figura en ella. [Bloque I, tema 8, § 6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#6-normas-técnicas-de-interoperabilidad-nti) · [Fuente oficial](https://administracionelectronica.gob.es/estrategias/interoperabilidad/normas-tecnicas) · [INAP · 2026-07-24 · reserva 2](../../examenes/tai-l-2026-extraordinario.json).

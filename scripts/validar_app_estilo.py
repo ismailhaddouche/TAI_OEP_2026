@@ -116,6 +116,20 @@ def verificar(chromium=None, repositorio=REPOSITORIO):
                 if i < 3: page.locator("#next").click()
             assert seen == set(COLORES_BLOQUES)
 
+            # Tests: el límite de un tema se obtiene del banco, también por encima de 100.
+            tests=json.loads((SALIDA/"tests/data.json").read_text(encoding="utf-8"))
+            tema=max(tests,key=lambda t:len(t["questions"]))
+            total=len(tema["questions"])
+            page.goto(base + "tests/")
+            page.locator("#setup").wait_for(state="visible")
+            page.select_option("#topic-select", tema["id"])
+            assert int(page.locator("#quantity").get_attribute("max")) == total
+            page.locator("#quantity").fill(str(total))
+            page.locator("input[name=mode][value=exam]").check()
+            page.locator("#start").click()
+            page.locator("#quiz").wait_for(state="visible")
+            assert page.locator("#position").inner_text() == f"Pregunta 1 de {total}"
+
             # Flashcards: cuatro bloques en una misma sesión, avance y giro.
             page.goto(base + "flashcards/")
             page.locator("#setup").wait_for(state="visible")

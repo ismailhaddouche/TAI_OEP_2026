@@ -704,32 +704,127 @@
 - c) `htmlspecialchars()`
 - d) `urlencode()`
 
+**101.** Señale la respuesta correcta en relación a las tecnologías y herramientas de desarrollo front-end:
+
+- a) Sass, Less y Stylus, son preprocesadores de CSS.
+- b) Postman es una herramienta que sirve para probar la parte de front-end, no permitiendo validar los servicios REST.
+- c) Node js fue construido con el motor de java jre 1.9
+- d) Bootstrap es una herramienta de desarrollo que permite realizar test de los servicios REST, aislando al programador del front-end.
+
+**102.** Indique, de entre las siguientes afirmaciones, cuál es relativa a Ruby on Rails (RoR):
+
+- a) Es un lenguaje de programación creado por G. Ruby.
+- b) Es un framework de control de versiones escrito en el lenguaje Ruby.
+- c) Es un framework de desarrollo de aplicaciones web basado en el patrón MVC.
+- d) Es un servicio de .NET.
+
+**103.** En el lenguaje XML, ¿cuál de las siguientes sentencias sería correcta para añadir comentarios?
+
+- a) `<-- Aquí va el comentario /-->`
+- b) `< Aquí va el comentario !>`
+- c) `<!-- Aquí va el comentario -->`
+- d) `<--! Aquí va el comentario -->`
+
+**104.** Indique cuál de las siguientes característica de JavaScript es INCORRECTA:
+
+- a) Es imperativo y dinámico.
+- b) Proporciona funciones de segunda clase.
+- c) Es débilmente tipado.
+- d) Está basado en prototipos.
+
+**105.** ¿Cuál es el motor web desarrollado por The Mozilla Foundation?
+
+- a) WebKit
+- b) Firefox
+- c) Gecko
+- d) Edge
+
+**106.** ¿Cuál de los siguientes NO es un framework para javascript?
+
+- a) Angular
+- b) Bootstrap
+- c) React
+- d) JDBC
+
+**107.** ¿Cuál de los siguientes lenguajes está relacionado con el desarrollo en backend?
+
+- a) GO
+- b) SASS
+- c) XML
+- d) ANGULAR
+
+**108.** ¿Qué evento de HTML utilizaría para producir un efecto al situar el puntero del ratón sobre un elemento?
+
+- a) onclick.
+- b) onmouseover.
+- c) onmousedown.
+- d) onmouseout.
+
+**109.** En CSS3, ¿cuál de las siguientes unidades de medida NO es relativa?
+
+- a) Q
+- b) vw
+- c) ex
+- d) ch
+
+**110.** Según la especificación XML del W3C, ¿cuántos elementos raíz puede contener un documento XML bien formado?
+
+- a) Ninguno, si el documento declara un DTD externo que lo define.
+- b) Varios, siempre que estén separados por instrucciones de procesamiento.
+- c) Solo dos: uno para el prólogo y otro para el contenido del documento.
+- d) Solo uno: el elemento raíz, cuyas etiquetas de apertura y cierre no se encuentran dentro del contenido de ningún otro elemento.
+
+**111.** Sobre las tecnologías de desarrollo web, indique cuál de las siguientes afirmaciones es INCORRECTA:
+
+- a) XSD se refiere al lenguaje de definición de esquemas XML.
+- b) DTD proporciona medios para validar archivos XML en relación con un conjunto de normas.
+- c) En XHTML todos los elementos tienen que llevar cierre.
+- d) jQuery es un lenguaje de programación que permite la mejora de JavaScript.
+
+**112.** En JavaScript, cuál de las siguientes afirmaciones es INCORRECTA:
+
+- a) Entre los tipos de datos JavaScript están String, Boolean, Undefined y Number.
+- b) Una variable declarada sin valor asignado tiene el valor undefined.
+- c) 123 == '123' devolverá falso.
+- d) El alcance de una variable declarada con let es de bloque.
+
+**113.** Sobre los lenguajes de programación web, ¿Cuál de las siguientes afirmaciones es FALSA?
+
+- a) En JavaScript, la ejecución de isNaN("hola") dará como resultado true.
+- b) El lenguaje de programación JavaScript forma parte de la plataforma Java.
+- c) XML es la base de un gran número de normas tales como el Lenguaje Universal de Negocios, entre otros.
+- d) React es una biblioteca de código abierto de JavaScript para crear interfaces de usuario de front-end.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | C | 26 | B | 51 | B | 76 | B |
-| 2 | D | 27 | D | 52 | D | 77 | B |
-| 3 | C | 28 | D | 53 | D | 78 | C |
-| 4 | C | 29 | D | 54 | D | 79 | C |
-| 5 | D | 30 | D | 55 | A | 80 | D |
-| 6 | D | 31 | B | 56 | D | 81 | B |
-| 7 | B | 32 | C | 57 | C | 82 | C |
-| 8 | B | 33 | C | 58 | A | 83 | C |
-| 9 | C | 34 | D | 59 | A | 84 | A |
-| 10 | C | 35 | A | 60 | B | 85 | D |
-| 11 | A | 36 | A | 61 | D | 86 | B |
-| 12 | D | 37 | C | 62 | B | 87 | C |
-| 13 | A | 38 | B | 63 | A | 88 | B |
-| 14 | B | 39 | D | 64 | A | 89 | A |
-| 15 | C | 40 | B | 65 | C | 90 | C |
-| 16 | A | 41 | B | 66 | A | 91 | B |
-| 17 | B | 42 | C | 67 | B | 92 | A |
-| 18 | D | 43 | D | 68 | C | 93 | A |
-| 19 | A | 44 | A | 69 | C | 94 | B |
-| 20 | D | 45 | D | 70 | C | 95 | A |
-| 21 | D | 46 | C | 71 | B | 96 | A |
-| 22 | A | 47 | C | 72 | D | 97 | C |
-| 23 | C | 48 | C | 73 | C | 98 | B |
-| 24 | D | 49 | C | 74 | A | 99 | D |
-| 25 | C | 50 | A | 75 | C | 100 | C |
+| 1 | C | 30 | D | 59 | A | 88 | B |
+| 2 | D | 31 | B | 60 | B | 89 | A |
+| 3 | C | 32 | C | 61 | D | 90 | C |
+| 4 | C | 33 | C | 62 | B | 91 | B |
+| 5 | D | 34 | D | 63 | A | 92 | A |
+| 6 | D | 35 | A | 64 | A | 93 | A |
+| 7 | B | 36 | A | 65 | C | 94 | B |
+| 8 | B | 37 | C | 66 | A | 95 | A |
+| 9 | C | 38 | B | 67 | B | 96 | A |
+| 10 | C | 39 | D | 68 | C | 97 | C |
+| 11 | A | 40 | B | 69 | C | 98 | B |
+| 12 | D | 41 | B | 70 | C | 99 | D |
+| 13 | A | 42 | C | 71 | B | 100 | C |
+| 14 | B | 43 | D | 72 | D | 101 | A |
+| 15 | C | 44 | A | 73 | C | 102 | C |
+| 16 | A | 45 | D | 74 | A | 103 | C |
+| 17 | B | 46 | C | 75 | C | 104 | B |
+| 18 | D | 47 | C | 76 | B | 105 | C |
+| 19 | A | 48 | C | 77 | B | 106 | D |
+| 20 | D | 49 | C | 78 | C | 107 | A |
+| 21 | D | 50 | A | 79 | C | 108 | B |
+| 22 | A | 51 | B | 80 | D | 109 | A |
+| 23 | C | 52 | D | 81 | B | 110 | D |
+| 24 | D | 53 | D | 82 | C | 111 | D |
+| 25 | C | 54 | D | 83 | C | 112 | C |
+| 26 | B | 55 | A | 84 | A | 113 | B |
+| 27 | D | 56 | D | 85 | D |  |  |
+| 28 | D | 57 | C | 86 | B |  |  |
+| 29 | D | 58 | A | 87 | C |  |  |

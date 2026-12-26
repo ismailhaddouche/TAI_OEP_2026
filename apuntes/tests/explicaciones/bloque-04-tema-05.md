@@ -401,3 +401,71 @@ Tailgating designa el paso a una zona restringida siguiendo a alguien que sí es
 ## Pregunta 100 · D
 
 Un rootkit agrupa herramientas utilizadas para ocultar la presencia o la actividad maliciosa en un sistema. La ocultación es su rasgo definitorio frente a categorías centradas en la propagación. [Bloque IV, tema 5, § 4.1](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#41-clasificación-de-amenazas).
+
+## Pregunta 101 · B
+
+La firma digital acredita autenticidad e integridad, no cifra por sí misma el contenido para aportar confidencialidad. [Bloque IV, tema 5, § 7](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#7-firma-digital-y-certificados) · [INAP · 2021-11-06 · pregunta 66](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · C
+
+ITIL reúne prácticas de gestión de servicios de TI; no es un lenguaje ni un protocolo. [Bloque IV, tema 5, § 9](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#9-sistemas-de-gestión-de-incidencias) · [INAP · 2021-11-06 · pregunta 67](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · A
+
+MARIA analiza código malicioso mediante múltiples motores de análisis; PILAR es de riesgos, no un antivirus multimotor. [Bloque IV, tema 5, § 9.4](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#94-soluciones-de-ciberseguridad-del-ccn) · [INAP · 2021-11-06 · pregunta 77](../../examenes/tai-l-2021.json).
+
+## Pregunta 104 · D
+
+La clasificación de CPD distingue cuatro niveles crecientes de redundancia y resiliencia. TIA-942 los denomina Rated 1 a Rated 4; Uptime Institute emplea Tier I a Tier IV. [Bloque IV, tema 5, § 8](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#8-infraestructura-física-de-un-cpd) · [INAP · 2021-11-06 · reserva 4](../../examenes/tai-l-2021.json).
+
+## Pregunta 105 · B
+
+ELENA es un simulador de técnicas de cibervigilancia del CCN; las otras denominaciones no se corresponden con la función descrita. [Bloque IV, tema 5, § 9](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#9-sistemas-de-gestión-de-incidencias) · [INAP · 2023-09-17 · pregunta 17](../../examenes/tai-l-2023.json).
+
+## Pregunta 106 · A
+
+ECDSA es el algoritmo de firma digital de curva elíptica, no un cifrador simétrico. [Bloque IV, tema 5, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#5-técnicas-criptográficas) · [INAP · 2023-09-17 · pregunta 69](../../examenes/tai-l-2023.json).
+
+## Pregunta 107 · C
+
+LUCIA es una herramienta del CCN para gestionar y notificar ciberincidentes mediante tickets. [Bloque IV, tema 5, § 9.4](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#94-soluciones-de-ciberseguridad-del-ccn) · [INAP · 2024-12-14 · pregunta 67](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 108 · D
+
+El escaneo de puertos identifica servicios de red expuestos y es una técnica de reconocimiento; puede usarse legítimamente en auditorías autorizadas. [Bloque IV, tema 5, § 4](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#4-amenazas-y-vulnerabilidades) · [INAP · 2024-12-14 · pregunta 69](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 109 · B
+
+EMMA facilita visibilidad y control sobre dispositivos y accesos de una red. [Bloque IV, tema 5, § 9.4](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#94-soluciones-de-ciberseguridad-del-ccn) · [INAP · 2024-12-14 · pregunta 80](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 110 · B
+
+Iris y huella son dos credenciales biométricas del mismo factor de inherencia; MFA combina factores de categorías distintas. [Bloque IV, tema 5, § 3](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#3-seguridad-lógica) · [INAP · 2026-05-23 · pregunta 55](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 111 · A
+
+NVD es la National Vulnerability Database de NIST, con información sobre vulnerabilidades y puntuaciones. [Bloque IV, tema 5, § 4](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#4-amenazas-y-vulnerabilidades) · [INAP · 2026-05-23 · pregunta 68](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 112 · B
+
+EDA es Equipment Distribution Area, donde se sitúan equipos finales de TI como servidores. [Bloque IV, tema 5, § 8](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#8-infraestructura-física-de-un-cpd) · [INAP · 2026-05-23 · pregunta 70](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 113 · C
+
+La guía CCN-STIC 807 exige para el acuerdo de clave SSH mecanismos autorizados con fortaleza mínima de 112 bits; no significa una longitud de clave universal. [Bloque IV, tema 5, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#5-técnicas-criptográficas) · [Fuente oficial](https://www.ccn-cert.cni.es/es/pdf/guias/series-ccn-stic/800-guia-esquema-nacional-de-seguridad/513-ccn-stic-807-criptologia-de-empleo-en-el-ens/file.html) · [INAP · 2026-05-23 · reserva 2](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 114 · B
+
+Remedy y su sucesor BMC Helix ITSM gestionan servicios de TI, incluidos incidentes y solicitudes. [Bloque IV, tema 5, § 9](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#9-sistemas-de-gestión-de-incidencias) · [INAP · 2026-07-24 · pregunta 66](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 115 · D
+
+MAGERIT y otras metodologías se orientan al análisis de riesgos; PRICE3 no corresponde a una metodología de riesgos. [Bloque IV, tema 5, § 1](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#1-seguridad-de-los-sistemas-de-información) · [INAP · 2026-07-24 · pregunta 67](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 116 · A
+
+El plenum forma parte de la distribución de aire, por ejemplo el espacio bajo un falso suelo usado para climatización. [Bloque IV, tema 5, § 8](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#8-infraestructura-física-de-un-cpd) · [INAP · 2026-07-24 · pregunta 68](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 117 · B
+
+RSA usa un par de claves pública y privada; es criptografía asimétrica, no cifrado simétrico. [Bloque IV, tema 5, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#5-técnicas-criptográficas) · [INAP · 2026-07-24 · pregunta 79](../../examenes/tai-l-2026-extraordinario.json).

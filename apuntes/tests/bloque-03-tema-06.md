@@ -704,32 +704,90 @@
 - c) WS-Addressing.
 - d) WS-Policy.
 
+**101.** ¿Cuál NO es una característica de los servicios REST?
+
+- a) Utiliza métodos del protocolo HTTP de forma explícita.
+- b) La solicitud no requiere que el servidor recupere información de estado de la aplicación.
+- c) Son admitidos los formatos XML y JSON para la transmisión o recepción de datos.
+- d) Usa la especificación UDDI para publicar y encontrar información sobre los servicios web expuestos.
+
+**102.** Señale cuál es un estándar OASIS que define los mecanismos para establecer y compartir contextos de seguridad, y para obtener claves de contextos de seguridad:
+
+- a) WS-Addressing
+- b) WS-Federation
+- c) WS-SecureConversation
+- d) WS-Policy
+
+**103.** Señale la afirmación correcta con respecto a WSIL:
+
+- a) Es un método alternativo al descubrimiento de servicios Web.
+- b) Define el modelo de programación y la arquitectura de ejecución para desplegar y buscar servicios Web en el entorno Java EE.
+- c) Define un modo de publicar y encontrar información sobre servicios Web.
+- d) Es una organización diseñada para promover la interoperatividad de servicios Web entre plataformas, sistemas operativos y lenguajes de programación.
+
+**104.** ¿Cuál es una característica de los sistemas distribuidos?
+
+- a) Falta de transparencia: un nodo no puede acceder a otros nodos del sistema y comunicarse con ellos.
+- b) Procesamiento independiente: varias máquinas no pueden procesar la misma función a la vez.
+- c) Escalabilidad: la capacidad computacional y de procesamiento puede escalarse hacia arriba según sea necesario cuando se añaden máquinas adicionales.
+- d) Comunicación diferencial: usan nodos distintos para comunicarse y sincronizarse a través de redes independientes entre sí.
+
+**105.** Señale la opción correcta sobre la arquitectura de servicios web REST:
+
+- a) En la arquitectura REST, el servicio no almacena información sobre el estado del cliente entre peticiones.
+- b) El uso de identificadores está basado en SOA.
+- c) En la arquitectura REST, la interfaz para acceder a los recursos expuestos puede ser HTTP o FTP.
+- d) Es una arquitectura no orientada a recursos.
+
+**106.** ¿Cuál es la finalidad de WSDL 2.0, según la especificación del W3C?
+
+- a) Ser un lenguaje XML para describir servicios web, permitiendo describir el servicio a partir de un modelo abstracto de lo que ofrece.
+- b) Ser un protocolo de mensajería que define un “envelope” y reglas de codificación para invocaciones remotas.
+- c) Ser un protocolo de aplicación que define métodos (GET, POST, PUT, DELETE) y códigos de estado para operar sobre recursos.
+- d) Ser un protocolo de comunicación bidireccional con “handshake” y “framing” sobre TCP para tiempo real.
+
+**107.** ¿Cuál es la última versión de SOAP (Simple Object Access Protocol)?
+
+- a) SOAP 1.1
+- b) SOAP 1.2
+- c) SOAP 2.0
+- d) SOAP 2.1
+
+**108.** Señale la afirmación correcta con respecto a REST:
+
+- a) Es un protocolo estándar de la capa de aplicación diseñado para garantizar el intercambio de mensajes NTP entre plataformas heterogéneas.
+- b) Es un conjunto de principios arquitectónicos que se ajusta a las necesidades de las aplicaciones móviles y los servicios web ligeros.
+- c) Es un protocolo propietario desarrollado por el consorcio W3C para sustituir las especificaciones basadas en RPC en entornos de escritorio.
+- d) Es un patrón de diseño exclusivo para aplicaciones web tradicionales que prohíbe explícitamente la transferencia de datos en formatos JSON.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | B | 26 | C | 51 | C | 76 | D |
-| 2 | A | 27 | B | 52 | A | 77 | B |
-| 3 | C | 28 | C | 53 | D | 78 | C |
-| 4 | A | 29 | B | 54 | B | 79 | C |
-| 5 | C | 30 | D | 55 | C | 80 | D |
-| 6 | D | 31 | B | 56 | A | 81 | C |
-| 7 | D | 32 | C | 57 | C | 82 | C |
-| 8 | B | 33 | C | 58 | A | 83 | A |
-| 9 | D | 34 | C | 59 | D | 84 | D |
-| 10 | A | 35 | C | 60 | A | 85 | A |
-| 11 | D | 36 | D | 61 | C | 86 | A |
-| 12 | D | 37 | A | 62 | C | 87 | A |
-| 13 | C | 38 | B | 63 | B | 88 | D |
-| 14 | C | 39 | A | 64 | B | 89 | C |
-| 15 | D | 40 | D | 65 | A | 90 | B |
-| 16 | B | 41 | D | 66 | C | 91 | C |
-| 17 | C | 42 | A | 67 | B | 92 | A |
-| 18 | A | 43 | D | 68 | C | 93 | B |
-| 19 | A | 44 | D | 69 | A | 94 | C |
-| 20 | C | 45 | A | 70 | D | 95 | A |
-| 21 | A | 46 | D | 71 | D | 96 | D |
-| 22 | C | 47 | D | 72 | A | 97 | A |
-| 23 | D | 48 | C | 73 | B | 98 | B |
-| 24 | D | 49 | B | 74 | A | 99 | D |
-| 25 | B | 50 | B | 75 | D | 100 | A |
+| 1 | B | 28 | C | 55 | C | 82 | C |
+| 2 | A | 29 | B | 56 | A | 83 | A |
+| 3 | C | 30 | D | 57 | C | 84 | D |
+| 4 | A | 31 | B | 58 | A | 85 | A |
+| 5 | C | 32 | C | 59 | D | 86 | A |
+| 6 | D | 33 | C | 60 | A | 87 | A |
+| 7 | D | 34 | C | 61 | C | 88 | D |
+| 8 | B | 35 | C | 62 | C | 89 | C |
+| 9 | D | 36 | D | 63 | B | 90 | B |
+| 10 | A | 37 | A | 64 | B | 91 | C |
+| 11 | D | 38 | B | 65 | A | 92 | A |
+| 12 | D | 39 | A | 66 | C | 93 | B |
+| 13 | C | 40 | D | 67 | B | 94 | C |
+| 14 | C | 41 | D | 68 | C | 95 | A |
+| 15 | D | 42 | A | 69 | A | 96 | D |
+| 16 | B | 43 | D | 70 | D | 97 | A |
+| 17 | C | 44 | D | 71 | D | 98 | B |
+| 18 | A | 45 | A | 72 | A | 99 | D |
+| 19 | A | 46 | D | 73 | B | 100 | A |
+| 20 | C | 47 | D | 74 | A | 101 | D |
+| 21 | A | 48 | C | 75 | D | 102 | C |
+| 22 | C | 49 | B | 76 | D | 103 | A |
+| 23 | D | 50 | B | 77 | B | 104 | C |
+| 24 | D | 51 | C | 78 | C | 105 | A |
+| 25 | B | 52 | A | 79 | C | 106 | A |
+| 26 | C | 53 | D | 80 | D | 107 | B |
+| 27 | B | 54 | B | 81 | C | 108 | B |

@@ -401,3 +401,51 @@ El artículo 19 protege tanto la elección libre de residencia como la circulaci
 ## Pregunta 100 · C
 
 La dignidad de Príncipe o Princesa de Asturias corresponde a la persona heredera desde su nacimiento o desde el hecho que origine su llamamiento. Se le atribuyen también los demás títulos tradicionales del sucesor de la Corona. [Art. 57.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) · [Bloque I, tema 1, § 5.3.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#532-disposiciones-complementarias-de-la-sucesión).
+
+## Pregunta 101 · D
+
+El art. 30.4 CE reserva a la ley la regulación de deberes ciudadanos ante situaciones de grave riesgo, catástrofe o calamidad. [Bloque I, tema 1, § 2.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#23-derechos-y-deberes-de-los-ciudadanos-artículos-3038) · [INAP · 2021-11-06 · pregunta 1](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · A
+
+El Rey expide los decretos acordados en Consejo de Ministros (art. 62.f CE); no los aprueba él. [Bloque I, tema 1, § 5.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#52-funciones-constitucionales-del-rey-artículos-62-y-63) · [INAP · 2021-11-06 · pregunta 2](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · C
+
+El título VIII comprende la organización territorial del Estado (arts. 137–158). [Bloque I, tema 1, § 1.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#13-estructura-formal-y-material) · [INAP · 2021-11-06 · pregunta 8](../../examenes/tai-l-2021.json).
+
+## Pregunta 104 · D
+
+El artículo 64 CE establece el refrendo por el presidente del Gobierno o ministros competentes, salvo los casos atribuidos al presidente del Congreso. [Bloque I, tema 1, § 5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#5-la-corona-funciones-constitucionales-del-rey) · [INAP · 2023-09-17 · pregunta 1](../../examenes/tai-l-2023.json).
+
+## Pregunta 105 · D
+
+El capítulo V del título I consta del artículo 55, que regula la suspensión general e individual de determinados derechos. [Bloque I, tema 1, § 4](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#4-limitación-y-suspensión-de-derechos-artículos-55-y-116) · [INAP · 2023-09-17 · pregunta 2](../../examenes/tai-l-2023.json).
+
+## Pregunta 106 · B
+
+La propiedad privada está en el art. 33, sección segunda; la sección primera recoge derechos fundamentales y libertades públicas. [Bloque I, tema 1, § 2.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529) · [INAP · 2024-12-14 · pregunta 1](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 107 · C
+
+El artículo 54 CE establece la regulación del Defensor del Pueblo mediante ley orgánica. [Bloque I, tema 1, § 3.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#31-protección-constitucional-artículos-5354-y-811) · [INAP · 2024-12-14 · pregunta 2](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 108 · A
+
+El referéndum consultivo exige autorización previa del Congreso (art. 92 CE), no de las Cortes Generales en conjunto. [Bloque I, tema 1, § 5.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#52-funciones-constitucionales-del-rey-artículos-62-y-63) · [INAP · 2024-12-14 · pregunta 3](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 109 · C
+
+El art. 57.1 CE establece orden de primogenitura y representación; dentro de una línea se prefiere el grado próximo. [Bloque I, tema 1, § 5.3.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#531-orden-de-sucesión-artículo-571) · [INAP · 2026-05-23 · pregunta 1](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 110 · C
+
+El art. 9.3 garantiza la interdicción de la arbitrariedad de poderes públicos junto con legalidad, jerarquía, publicidad y seguridad jurídica. [Bloque I, tema 1, § 1.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#15-principios-constitucionales-del-título-preliminar-artículos-19) · [INAP · 2026-05-23 · pregunta 2](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 111 · D
+
+La Constitución se ha reformado en 1992 (13.2), 2011 (135), 2024 (49) y 2026 (69.3). [Bloque I, tema 1, § 1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#1-la-constitución-española-de-1978) · [INAP · 2026-07-24 · pregunta 1](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 112 · A
+
+El art. 55.1 incluye el art. 20.1.d entre los preceptos que pueden suspenderse en excepción o sitio. [Bloque I, tema 1, § 4.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#42-derechos-susceptibles-de-suspensión-general-artículo-551) · [INAP · 2026-07-24 · pregunta 2](../../examenes/tai-l-2026-extraordinario.json).

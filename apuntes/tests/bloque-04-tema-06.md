@@ -704,32 +704,112 @@
 - c) Iones de sodio.
 - d) Grupos OH.
 
+**101.** Sobre redes inalámbricas, indique cuál de las siguientes afirmaciones es INCORRECTA:
+
+- a) La frecuencia de 2,4 GHz presenta interferencias con algunas versiones de Bluetooth.
+- b) La seguridad del protocolo WEP es superior a la del protocolo WPA2.
+- c) El protocolo WPA3 surge, entre otros, a raiz del ataque KRACK, mejorando la modalidad de cifrado WPA2-PSK (AES).
+- d) La frecuencia de 5 GHz tiene menor alcance que la de 2,4 GHz.
+
+**102.** El estándar comercializado con el nombre de Wi-Fi 6 se corresponde con el estándar de IEEE:
+
+- a) 802.11ax
+- b) 802.11ac
+- c) 802.11ac wave 2
+- d) 802.11az
+
+**103.** ¿Qué es una red Scatternet?
+
+- a) Es un tipo de red MAN (Metropolitan area network).
+- b) Es una red de dispositivos WIFI en LAN (Local area network).
+- c) Es un grupo de Piconets.
+- d) Es la red utilizada para interconectar CubeSATs.
+
+**104.** ¿Cuál de estos equipos de interconexión trabaja a nivel de red (nivel 3 del modelo OSI)?
+
+- a) Enrutadores (Routers).
+- b) Puentes (Bridges).
+- c) Conmutadores (Switches).
+- d) Concentradores (Hubs).
+
+**105.** ¿Cuál de los siguientes organismos está especializado en telecomunicaciones de la Organización de las Naciones Unidas (ONU), encargado de regular las telecomunicaciones a nivel internacional entre las distintas administraciones y empresas operadoras?
+
+- a) ICANN
+- b) ITU
+- c) IEEE
+- d) TIA
+
+**106.** La norma IEEE 802.11 se refiere a:
+
+- a) Redes inalámbricas.
+- b) Redes de área metropolitana.
+- c) Redes integradas para voz y datos.
+- d) Seguridad de red.
+
+**107.** Señale cuál de las siguientes tecnologías NO es una tecnología LPWAN:
+
+- a) LoRaWAN.
+- b) Bluetooth LE.
+- c) SigFox.
+- d) NB-IoT.
+
+**108.** En el contexto de las redes de comunicaciones, ¿cuál es una característica definitoria de la conmutación de circuitos frente a la conmutación de paquetes?
+
+- a) El aprovechamiento del ancho de banda es más eficiente al ser compartido por múltiples usuarios.
+- b) Cada unidad de información o paquete puede seguir una ruta distinta hacia el destino.
+- c) Se establece un camino físico o lógico dedicado y exclusivo entre los nodos durante la comunicación.
+- d) Los datos se almacenan en los nodos intermedios antes de ser reenviados.
+
+**109.** ¿Cuántos canales Bluetooth Low Energy (LE) utiliza el mecanismo Extended Advertising introducido en Bluetooth Core 5.0?
+
+- a) 3 canales.
+- b) 22 canales.
+- c) 37 canales.
+- d) 40 canales.
+
+**110.** ¿Qué es la tecnología VPLS?
+
+- a) Es una tecnología que permite unir redes Ethernet geográficamente dispersas haciendo que compartan un mismo dominio de difusión.
+- b) Es una tecnología de reenvío de paquetes que utiliza etiquetas para tomar decisiones relativas al reenvío de datos.
+- c) Es un conjunto de protocolos que proporcionan seguridad a las comunicaciones Internet en la capa IP.
+- d) Es un protocolo de enrutado entre sistemas autónomos.
+
+**111.** En redes Ethernet, ¿qué velocidad agregada se asocia habitualmente al formato QSFP+?
+
+- a) Admite velocidades de datos de hasta 5 Gbps.
+- b) Admite velocidades de datos de hasta 100 Gbps.
+- c) Admite velocidades de datos de hasta 16 Gbps.
+- d) Admite velocidades de datos de hasta 40 Gbps.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | B | 26 | B | 51 | B | 76 | A |
-| 2 | B | 27 | C | 52 | A | 77 | D |
-| 3 | A | 28 | C | 53 | D | 78 | B |
-| 4 | B | 29 | A | 54 | C | 79 | D |
-| 5 | B | 30 | A | 55 | C | 80 | C |
-| 6 | D | 31 | A | 56 | C | 81 | B |
-| 7 | D | 32 | B | 57 | A | 82 | C |
-| 8 | A | 33 | D | 58 | A | 83 | D |
-| 9 | A | 34 | D | 59 | A | 84 | D |
-| 10 | D | 35 | A | 60 | D | 85 | D |
-| 11 | A | 36 | D | 61 | D | 86 | A |
-| 12 | A | 37 | C | 62 | D | 87 | B |
-| 13 | C | 38 | A | 63 | A | 88 | D |
-| 14 | C | 39 | A | 64 | B | 89 | C |
-| 15 | D | 40 | C | 65 | D | 90 | C |
-| 16 | D | 41 | B | 66 | D | 91 | A |
-| 17 | A | 42 | B | 67 | D | 92 | B |
-| 18 | B | 43 | B | 68 | A | 93 | D |
-| 19 | D | 44 | D | 69 | C | 94 | D |
-| 20 | D | 45 | B | 70 | C | 95 | D |
-| 21 | D | 46 | A | 71 | A | 96 | D |
-| 22 | D | 47 | D | 72 | D | 97 | B |
-| 23 | B | 48 | B | 73 | A | 98 | C |
-| 24 | A | 49 | A | 74 | A | 99 | B |
-| 25 | D | 50 | C | 75 | D | 100 | D |
+| 1 | B | 29 | A | 57 | A | 85 | D |
+| 2 | B | 30 | A | 58 | A | 86 | A |
+| 3 | A | 31 | A | 59 | A | 87 | B |
+| 4 | B | 32 | B | 60 | D | 88 | D |
+| 5 | B | 33 | D | 61 | D | 89 | C |
+| 6 | D | 34 | D | 62 | D | 90 | C |
+| 7 | D | 35 | A | 63 | A | 91 | A |
+| 8 | A | 36 | D | 64 | B | 92 | B |
+| 9 | A | 37 | C | 65 | D | 93 | D |
+| 10 | D | 38 | A | 66 | D | 94 | D |
+| 11 | A | 39 | A | 67 | D | 95 | D |
+| 12 | A | 40 | C | 68 | A | 96 | D |
+| 13 | C | 41 | B | 69 | C | 97 | B |
+| 14 | C | 42 | B | 70 | C | 98 | C |
+| 15 | D | 43 | B | 71 | A | 99 | B |
+| 16 | D | 44 | D | 72 | D | 100 | D |
+| 17 | A | 45 | B | 73 | A | 101 | B |
+| 18 | B | 46 | A | 74 | A | 102 | A |
+| 19 | D | 47 | D | 75 | D | 103 | C |
+| 20 | D | 48 | B | 76 | A | 104 | A |
+| 21 | D | 49 | A | 77 | D | 105 | B |
+| 22 | D | 50 | C | 78 | B | 106 | A |
+| 23 | B | 51 | B | 79 | D | 107 | B |
+| 24 | A | 52 | A | 80 | C | 108 | C |
+| 25 | D | 53 | D | 81 | B | 109 | D |
+| 26 | B | 54 | C | 82 | C | 110 | A |
+| 27 | C | 55 | C | 83 | D | 111 | D |
+| 28 | C | 56 | C | 84 | D |  |  |

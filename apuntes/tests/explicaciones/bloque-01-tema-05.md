@@ -401,3 +401,39 @@ El artículo 9.2 encomienda a los poderes públicos promover la libertad y la ig
 ## Pregunta 100 · D
 
 Las Unidades de Igualdad se establecen en los departamentos ministeriales para impulsar y apoyar la aplicación del principio de igualdad mediante asesoramiento y seguimiento. [Art. 77 LO 3/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a77) · [Bloque I, tema 5, § 2.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#23-empresas-y-empleo-público).
+
+## Pregunta 101 · D
+
+La igualdad retributiva y la eliminación de discriminación directa e indirecta son criterios expresos de actuación de las Administraciones en el art. 51 de la LO 3/2007. [Bloque I, tema 5, § 2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#2-igualdad-efectiva-de-mujeres-y-hombres) · [INAP · 2021-11-06 · pregunta 11](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · B
+
+El art. 8 de la LO 3/2007 califica expresamente como discriminación directa el trato desfavorable vinculado al embarazo o maternidad. [Bloque I, tema 5, § 2.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#21-conceptos-y-tutela) · [INAP · 2021-11-06 · pregunta 12](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · A
+
+El grado I implica ayuda para actividades básicas al menos una vez al día o apoyo intermitente o limitado. [Bloque I, tema 5, § 7.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#72-grados-y-baremo) · [INAP · 2021-11-06 · pregunta 13](../../examenes/tai-l-2021.json).
+
+## Pregunta 104 · D
+
+El art. 30 de la Ley 39/2006 permite revisar el grado de oficio, a instancia del interesado o de su representación. [Bloque I, tema 5, § 7](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#7-dependencia) · [INAP · 2023-09-17 · pregunta 9](../../examenes/tai-l-2023.json).
+
+## Pregunta 105 · D
+
+La LO 1/2004 exige que las universidades fomenten formación, docencia e investigación en igualdad y no discriminación. [Bloque I, tema 5, § 3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#3-protección-integral-contra-la-violencia-de-género) · [INAP · 2026-05-23 · pregunta 10](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 106 · B
+
+El reconocimiento general por grado de discapacidad parte del 33 %, sin confundirlo con las asimilaciones específicas por dependencia. [Bloque I, tema 5, § 6.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#62-reconocimiento-y-asimilaciones) · [INAP · 2026-05-23 · pregunta 11](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 107 · A
+
+El art. 79.3.c Ley 4/2023 clasifica como grave la obstrucción o negativa absoluta a la inspección; los otros supuestos se califican como muy graves. [Bloque I, tema 5, § 5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#5-igualdad-y-derechos-de-las-personas-lgtbi) · [Fuente oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2023-5366#a79) · [INAP · 2026-05-23 · reserva 3](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 108 · C
+
+El art. 9 LO 3/2007 considera discriminación por razón de sexo represalias ante reclamaciones por discriminación. [Bloque I, tema 5, § 2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#2-igualdad-efectiva-de-mujeres-y-hombres) · [INAP · 2026-07-24 · pregunta 10](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 109 · C
+
+La adopción voluntaria de planes de igualdad se impulsa mediante medidas de fomento para pymes, incluido apoyo técnico. [Bloque I, tema 5, § 2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-05.md#2-igualdad-efectiva-de-mujeres-y-hombres) · [INAP · 2026-07-24 · pregunta 11](../../examenes/tai-l-2026-extraordinario.json).

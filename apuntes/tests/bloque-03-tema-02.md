@@ -704,32 +704,102 @@
 - c) `enumerate`
 - d) `zip`
 
+**101.** En el lenguaje C++, si hablamos de un bucle con estructura do…while:
+
+- a) Sólo se ejecuta si la condición del bucle es verdadera.
+- b) Evalúa la condición del bucle y después se ejecuta al menos una vez.
+- c) Se ejecuta una vez antes de evaluar la condición del bucle.
+- d) Se ejecuta una sola vez siempre y cuando sea verdadera la condición del bucle.
+
+**102.** En JAVA, siendo x=6 e y=3 (ambas variables de tipo int), la operación x^y da como resultado:
+
+- a) 216
+- b) 63
+- c) 3
+- d) 5
+
+**103.** En una sentencia "if" en el lenguaje de programación Python, ¿cómo se identifica el bloque de código a ejecutar si la condición se cumple?
+
+- a) El bloque debe estar delimitado por llaves {}
+- b) El bloque debe estar delimitado por corchetes []
+- c) El bloque debe estar delimitado por corchetes ()
+- d) Cada línea del bloque debe estar precedida por el mismo número de espacios en blanco, con la misma sangría.
+
+**104.** Sobre los traductores de lenguajes y herramientas de programación, cuál de las siguientes afirmaciones es FALSA:
+
+- a) Un intérprete es un programa que ejecuta directamente las instrucciones escritas en un lenguaje de programación dado.
+- b) Un compilador es un programa que transforma el código fuente de un programa a su equivalente en otro lenguaje de programación de más bajo nivel.
+- c) Un transpilador es un programa que hace de intérprete y de compilador al mismo tiempo.
+- d) Un compilador cruzado o cross compiler es un compilador capaz de crear código ejecutable para otra plataforma distinta a aquélla en la que se ejecuta.
+
+**105.** C++ permite especificar más de una función con el mismo nombre en el mismo ámbito. ¿Cómo se denominan estas funciones?
+
+- a) Funciones dobles.
+- b) Funciones repetidas.
+- c) Funciones sobrecargadas.
+- d) En C++ no se puede nombrar más de una función con el mismo nombre.
+
+**106.** Para las variables a=1, b=2, c=3, d=1 ¿cuál es la operación lógica que da un resultado true?
+
+- a) ((a>b) or (a`<c)) and ((a==c) or (a>`=b))
+- b) ((a>=b) or (a`<d)) and ((a>`=d) or (c>d))
+- c) Not (a==c) and (c>b)
+- d) Not (a>=d) and not (c>=b)
+
+**107.** Señale la respuesta correcta en relación con las funciones y los procedimientos:
+
+- a) Una llamada a un procedimiento puede aparecer como operando de una expresión.
+- b) El paso de parámetros por referencia envía una copia del valor que tenga el parámetro real, por lo que no se podrá alterar el contenido de la variable.
+- c) Los parámetros por referencia se pueden emplear como parámetros de entrada/salida.
+- d) Todo procedimiento debe ejecutar una sentencia de return.
+
+**108.** Suponga el siguiente programa escrito en un lenguaje de programación estándar:
+
+```text
+integer x=0; while x<100 do (x=x+1; print x; x=x-1;)
+```
+
+- a) Este programa imprime los números enteros del 1 al 100.
+- b) Este programa imprime los números impares del 1 al 100.
+- c) Este programa imprime los números pares del 1 al 100.
+- d) Este programa es un bucle infinito.
+
+**109.** En JavaScript, siendo a = 10, b = 4 y c = 4, la expresión condicional (a + b) % 2 == 0 ? c + 4 : c - 2 da como resultado:
+
+- a) 8
+- b) 4
+- c) 7
+- d) 9
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | B | 26 | B | 51 | C | 76 | B |
-| 2 | D | 27 | C | 52 | D | 77 | B |
-| 3 | A | 28 | D | 53 | B | 78 | A |
-| 4 | D | 29 | B | 54 | D | 79 | A |
-| 5 | A | 30 | D | 55 | D | 80 | A |
-| 6 | D | 31 | D | 56 | A | 81 | D |
-| 7 | B | 32 | D | 57 | A | 82 | A |
-| 8 | C | 33 | A | 58 | A | 83 | B |
-| 9 | D | 34 | C | 59 | C | 84 | D |
-| 10 | C | 35 | A | 60 | C | 85 | A |
-| 11 | D | 36 | C | 61 | D | 86 | C |
-| 12 | C | 37 | C | 62 | C | 87 | D |
-| 13 | D | 38 | A | 63 | C | 88 | D |
-| 14 | A | 39 | D | 64 | B | 89 | D |
-| 15 | B | 40 | C | 65 | C | 90 | B |
-| 16 | D | 41 | B | 66 | D | 91 | A |
-| 17 | D | 42 | A | 67 | C | 92 | D |
-| 18 | C | 43 | B | 68 | C | 93 | D |
-| 19 | C | 44 | B | 69 | A | 94 | C |
-| 20 | D | 45 | B | 70 | D | 95 | D |
-| 21 | A | 46 | C | 71 | A | 96 | D |
-| 22 | A | 47 | D | 72 | B | 97 | A |
-| 23 | A | 48 | C | 73 | A | 98 | C |
-| 24 | A | 49 | B | 74 | C | 99 | B |
-| 25 | A | 50 | D | 75 | A | 100 | C |
+| 1 | B | 29 | B | 57 | A | 85 | A |
+| 2 | D | 30 | D | 58 | A | 86 | C |
+| 3 | A | 31 | D | 59 | C | 87 | D |
+| 4 | D | 32 | D | 60 | C | 88 | D |
+| 5 | A | 33 | A | 61 | D | 89 | D |
+| 6 | D | 34 | C | 62 | C | 90 | B |
+| 7 | B | 35 | A | 63 | C | 91 | A |
+| 8 | C | 36 | C | 64 | B | 92 | D |
+| 9 | D | 37 | C | 65 | C | 93 | D |
+| 10 | C | 38 | A | 66 | D | 94 | C |
+| 11 | D | 39 | D | 67 | C | 95 | D |
+| 12 | C | 40 | C | 68 | C | 96 | D |
+| 13 | D | 41 | B | 69 | A | 97 | A |
+| 14 | A | 42 | A | 70 | D | 98 | C |
+| 15 | B | 43 | B | 71 | A | 99 | B |
+| 16 | D | 44 | B | 72 | B | 100 | C |
+| 17 | D | 45 | B | 73 | A | 101 | C |
+| 18 | C | 46 | C | 74 | C | 102 | D |
+| 19 | C | 47 | D | 75 | A | 103 | D |
+| 20 | D | 48 | C | 76 | B | 104 | C |
+| 21 | A | 49 | B | 77 | B | 105 | C |
+| 22 | A | 50 | D | 78 | A | 106 | C |
+| 23 | A | 51 | C | 79 | A | 107 | C |
+| 24 | A | 52 | D | 80 | A | 108 | D |
+| 25 | A | 53 | B | 81 | D | 109 | A |
+| 26 | B | 54 | D | 82 | A |  |  |
+| 27 | C | 55 | D | 83 | B |  |  |
+| 28 | D | 56 | A | 84 | D |  |  |

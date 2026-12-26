@@ -13,7 +13,7 @@ from .pdf.estilo import COLORES_BLOQUES
 from .validar_examenes import leer_examenes
 from .pdf.validar_flashcards import leer_mazos
 from .pdf.validar_fuentes import validar_supuesto
-from .pdf.validar_tests import ENLACE, ROOT, inventario, leer_cuestionario, validar_anexo
+from .pdf.validar_tests import ENLACE, ROOT, inventario, leer_cuestionario, validar_anexo, validar_origenes_inap
 
 REPOSITORIO, REFERENCIA = origen_github()  # Valores por defecto; los argumentos CLI prevalecen.
 SALIDA = ROOT / "dist" / "apps"
@@ -52,6 +52,8 @@ def serializar_preguntas(preguntas, claves, explicaciones, anexo, repositorio, r
 def leer_tests(repositorio, referencia):
     temas = []
     enunciados = {}
+    origenes = {}
+    archivos = {}
     for ruta, identidad in inventario():
         _, preguntas, claves = leer_cuestionario(
             ruta.name, ruta.read_text(encoding="utf-8"), identidad=identidad,
@@ -59,6 +61,7 @@ def leer_tests(repositorio, referencia):
         )
         anexo = ruta.parent / "explicaciones" / ruta.name
         explicaciones = validar_anexo(anexo, claves)
+        validar_origenes_inap(anexo, preguntas, claves, explicaciones, origenes, archivos)
         tema, titulo = identidad[0].removeprefix("# Test ").split(". ", 1)
         temas.append({
             "id": tema,

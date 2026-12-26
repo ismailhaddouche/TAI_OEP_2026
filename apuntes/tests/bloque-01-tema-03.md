@@ -704,32 +704,98 @@
 - c) El subsecretario de la Presidencia.
 - d) El secretario de Estado de Relaciones con las Cortes.
 
+**101.** Según se expone en el artículo 113 de la Constitución Española, la moción de censura deberá ser propuesta por:
+
+- a) Al menos la décima parte de los Diputados.
+- b) Al menos un veinte por ciento de los Diputados.
+- c) Al menos la décima parte de cada una de las Cámaras.
+- d) Al menos 20 Diputados y 20 Senadores.
+
+**102.** De acuerdo con el artículo 103.1 de la Constitución Española, la Administración Pública sirve con objetividad los intereses generales y actúa de acuerdo con los principios de:
+
+- a) Eficacia, eficiencia, descentralización, desconcentración y cooperación, con sometimiento pleno a la Ley y al Derecho.
+- b) Eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho.
+- c) Eficacia, jerarquía, descentralización, concentración y coordinación, con sometimiento pleno al ordenamiento jurídico.
+- d) Eficacia, jerarquía, descentralización, desconcentración y cooperación, con sometimiento pleno a la Ley y al Derecho.
+
+**103.** Según lo establecido en el artículo 82 de la Constitución Española, cuando se trate de refundir varios textos legales en uno solo, la delegación legislativa de las Cortes Generales en el Gobierno deberá otorgarse mediante:
+
+- a) Una Ley de Bases.
+- b) Una Ley Orgánica.
+- c) Una Ley Ordinaria.
+- d) Un Decreto Legislativo.
+
+**104.** El Gobierno se rige, en su organización y funcionamiento, entre otras, por la Ley:
+
+- a) Ley 50/1997, de 27 de noviembre.
+- b) Ley 50/1999, de 26 de noviembre.
+- c) Ley 50/1996, de 28 de noviembre.
+- d) Ley 50/1998, de 29 de noviembre.
+
+**105.** La Constitución Española de 1978 en su artículo 113 establece que:
+
+- a) El Congreso de los Diputados puede exigir la responsabilidad jurídica del Gobierno mediante la adopción por mayoría absoluta de la moción de censura.
+- b) El Congreso de los Diputados puede exigir la responsabilidad política del Gobierno mediante la adopción por mayoría simple de la moción de censura.
+- c) El Congreso de los Diputados puede exigir la responsabilidad civil del Gobierno mediante la adopción por mayoría absoluta de la moción de censura.
+- d) El Congreso de los Diputados puede exigir la responsabilidad política del Gobierno mediante la adopción por mayoría absoluta de la moción de censura.
+
+**106.** Conforme al artículo 21 de la Ley 50/1997, de 27 de noviembre, del Gobierno, ¿cuál de las siguientes opciones es una función del Gobierno en funciones?
+
+- a) Aprobar el Proyecto de Ley de Presupuestos Generales del Estado.
+- b) Presentar Proyectos de Ley al Congreso de los Diputados.
+- c) Proponer al Rey la disolución del Congreso de los Diputados.
+- d) Limitar su gestión al despacho ordinario de los asuntos públicos.
+
+**107.** Según establece el artículo 99 de la Constitución Española de 1978 que regula el proceso de investidura del Presidente del Gobierno, ¿qué mayoría se exige en la primera votación?
+
+- a) Mayoría simple del Congreso de los Diputados.
+- b) Mayoría absoluta del Congreso de los Diputados.
+- c) Mayoría absoluta del Senado.
+- d) Mayoría de dos tercios del Congreso de los Diputados.
+
+**108.** Según el artículo 101 de la Constitución Española de 1978, ¿cuál es causa de cese del Gobierno?
+
+- a) Por dimisión de cualquier Ministro.
+- b) Por dimisión de su Presidente.
+- c) Por dimisión de un Vicepresidente.
+- d) Por dimisión de un tercio de sus miembros.
+
+**109.** Según establece el artículo 18 de la ley 50/1997, de 27 de noviembre, del Gobierno, que regula el funcionamiento del Consejo de Ministros, ¿quién actúa como Secretario de este órgano colegiado?
+
+- a) El Vicepresidente Primero.
+- b) El Ministro portavoz del Gobierno.
+- c) El Ministro de la Presidencia.
+- d) El Ministro de Justicia.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | C | 26 | D | 51 | D | 76 | B |
-| 2 | A | 27 | D | 52 | A | 77 | B |
-| 3 | D | 28 | D | 53 | D | 78 | B |
-| 4 | D | 29 | C | 54 | A | 79 | B |
-| 5 | D | 30 | A | 55 | A | 80 | B |
-| 6 | D | 31 | D | 56 | D | 81 | B |
-| 7 | C | 32 | C | 57 | A | 82 | B |
-| 8 | B | 33 | D | 58 | D | 83 | C |
-| 9 | C | 34 | B | 59 | A | 84 | D |
-| 10 | A | 35 | B | 60 | C | 85 | B |
-| 11 | C | 36 | A | 61 | C | 86 | B |
-| 12 | C | 37 | C | 62 | B | 87 | A |
-| 13 | B | 38 | C | 63 | B | 88 | B |
-| 14 | C | 39 | D | 64 | B | 89 | C |
-| 15 | A | 40 | A | 65 | B | 90 | B |
-| 16 | A | 41 | D | 66 | C | 91 | B |
-| 17 | C | 42 | D | 67 | A | 92 | C |
-| 18 | B | 43 | A | 68 | A | 93 | B |
-| 19 | B | 44 | D | 69 | C | 94 | D |
-| 20 | C | 45 | B | 70 | B | 95 | A |
-| 21 | A | 46 | A | 71 | C | 96 | C |
-| 22 | A | 47 | B | 72 | C | 97 | A |
-| 23 | D | 48 | D | 73 | B | 98 | B |
-| 24 | C | 49 | C | 74 | A | 99 | D |
-| 25 | D | 50 | B | 75 | C | 100 | C |
+| 1 | C | 29 | C | 57 | A | 85 | B |
+| 2 | A | 30 | A | 58 | D | 86 | B |
+| 3 | D | 31 | D | 59 | A | 87 | A |
+| 4 | D | 32 | C | 60 | C | 88 | B |
+| 5 | D | 33 | D | 61 | C | 89 | C |
+| 6 | D | 34 | B | 62 | B | 90 | B |
+| 7 | C | 35 | B | 63 | B | 91 | B |
+| 8 | B | 36 | A | 64 | B | 92 | C |
+| 9 | C | 37 | C | 65 | B | 93 | B |
+| 10 | A | 38 | C | 66 | C | 94 | D |
+| 11 | C | 39 | D | 67 | A | 95 | A |
+| 12 | C | 40 | A | 68 | A | 96 | C |
+| 13 | B | 41 | D | 69 | C | 97 | A |
+| 14 | C | 42 | D | 70 | B | 98 | B |
+| 15 | A | 43 | A | 71 | C | 99 | D |
+| 16 | A | 44 | D | 72 | C | 100 | C |
+| 17 | C | 45 | B | 73 | B | 101 | A |
+| 18 | B | 46 | A | 74 | A | 102 | B |
+| 19 | B | 47 | B | 75 | C | 103 | C |
+| 20 | C | 48 | D | 76 | B | 104 | A |
+| 21 | A | 49 | C | 77 | B | 105 | D |
+| 22 | A | 50 | B | 78 | B | 106 | D |
+| 23 | D | 51 | D | 79 | B | 107 | B |
+| 24 | C | 52 | A | 80 | B | 108 | B |
+| 25 | D | 53 | D | 81 | B | 109 | C |
+| 26 | D | 54 | A | 82 | B |  |  |
+| 27 | D | 55 | A | 83 | C |  |  |
+| 28 | D | 56 | D | 84 | D |  |  |

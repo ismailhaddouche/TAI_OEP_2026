@@ -401,3 +401,47 @@ Set representa una colección sin duplicados y sin orden posicional en el modelo
 ## Pregunta 100 · C
 
 La inserción activa las posiciones que se consultarán al comprobar ese elemento. En el filtro estándar sin borrados, esas posiciones permanecen activas. Un elemento ausente sí puede compartirlas con elementos insertados y producir un falso positivo. [Bloque II, tema 5, § 7.3](../../bloque-02-tecnologia-basica/tema-05.md#73-árboles-lsm-y-filtro-de-bloom).
+
+## Pregunta 101 · C
+
+La independencia de la distribución exige que la ubicación de los datos no condicione el acceso lógico de las aplicaciones. [Bloque II, tema 5, § 3](../../bloque-02-tecnologia-basica/tema-05.md#3-sistemas-de-gestión-de-bases-de-datos-relacionales) · [INAP · 2021-11-06 · pregunta 34](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · A
+
+ACID describe atomicidad, consistencia, aislamiento y durabilidad de las transacciones. [Bloque II, tema 5, § 6](../../bloque-02-tecnologia-basica/tema-05.md#6-transacciones-concurrencia-y-recuperación) · [INAP · 2023-09-17 · pregunta 33](../../examenes/tai-l-2023.json).
+
+## Pregunta 103 · B
+
+Los SGBDOO admiten nuevos tipos y clases definidos por el usuario; un conjunto fijo de tipos no es requisito. [Bloque II, tema 5, § 4](../../bloque-02-tecnologia-basica/tema-05.md#4-sistemas-orientados-a-objetos-y-objeto-relacionales) · [INAP · 2023-09-17 · pregunta 34](../../examenes/tai-l-2023.json).
+
+## Pregunta 104 · C
+
+Matisse es un gestor con persistencia nativa de objetos, herencia e identificadores de objeto, que también admite SQL. Los otros nombres de pintores no corresponden a ese gestor. [Bloque II, tema 5, § 4](../../bloque-02-tecnologia-basica/tema-05.md#4-sistemas-orientados-a-objetos-y-objeto-relacionales) · [Fuente oficial](https://www.matisse.com/product_information/) · [INAP · 2024-12-14 · pregunta 29](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 105 · C
+
+OQL es Object Query Language, lenguaje de consulta del modelo ODMG orientado a objetos. [Bloque II, tema 5, § 4](../../bloque-02-tecnologia-basica/tema-05.md#4-sistemas-orientados-a-objetos-y-objeto-relacionales) · [INAP · 2024-12-14 · pregunta 30](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 106 · D
+
+Neo4j es un SGBD de grafos cuyo lenguaje de consulta es Cypher. [Bloque II, tema 5, § 5](../../bloque-02-tecnologia-basica/tema-05.md#5-sistemas-de-gestión-nosql) · [INAP · 2026-05-23 · pregunta 33](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 107 · A
+
+Los constructores de tipos de objetos permiten estructuras y colecciones como conjuntos, listas o arrays; columna pertenece al modelo tabular. [Bloque II, tema 5, § 4](../../bloque-02-tecnologia-basica/tema-05.md#4-sistemas-orientados-a-objetos-y-objeto-relacionales) · [INAP · 2026-05-23 · pregunta 34](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 108 · C
+
+El identificador OID lo genera el sistema para distinguir objetos independientemente de sus valores. [Bloque II, tema 5, § 4](../../bloque-02-tecnologia-basica/tema-05.md#4-sistemas-orientados-a-objetos-y-objeto-relacionales) · [INAP · 2026-05-23 · pregunta 35](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 109 · C
+
+Entre las familias NoSQL están documentales, clave-valor, grafos y columnas anchas. [Bloque II, tema 5, § 5](../../bloque-02-tecnologia-basica/tema-05.md#5-sistemas-de-gestión-nosql) · [INAP · 2026-05-23 · pregunta 36](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 110 · D
+
+El modelo relacional organiza datos en relaciones o tablas; clave-valor es una familia NoSQL. [Bloque II, tema 5, § 3](../../bloque-02-tecnologia-basica/tema-05.md#3-sistemas-de-gestión-de-bases-de-datos-relacionales) · [INAP · 2026-07-24 · pregunta 33](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 111 · C
+
+JanusGraph es un gestor de bases de datos de grafos distribuido. [Bloque II, tema 5, § 5](../../bloque-02-tecnologia-basica/tema-05.md#5-sistemas-de-gestión-nosql) · [Fuente oficial](https://janusgraph.org/) · [INAP · 2026-07-24 · pregunta 34](../../examenes/tai-l-2026-extraordinario.json).

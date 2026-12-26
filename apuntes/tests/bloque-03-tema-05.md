@@ -704,32 +704,141 @@
 - c) `HasMaxLength`
 - d) `HasKey`
 
+**101.** ¿Cuál de los siguientes NO es un ORM (Mapeador Objeto-Relacional)?
+
+- a) ADO.NET Entity Framework
+- b) Ruby Hibernation
+- c) NHibernate
+- d) Hibernate
+
+**102.** En el entorno de programación .Net, indique que es un NuGet:
+
+- a) Una biblioteca de clases base.
+- b) Un administrador de paquetes.
+- c) Una implementación de .Net.
+- d) Un entorno de ejecución.
+
+**103.** Indique cuál de las siguientes opciones corresponde a una API de Java para el procesamiento de documentos en formato XML.
+
+- a) JNA
+- b) StAX
+- c) JNI
+- d) JPaX
+
+**104.** En JAVA podemos utilizar el interface PreparedStatement para:
+
+- a) Inicializar las variables locales del programa con valores preestablecidos.
+- b) Preparar los valores que introduciremos en un archivo de texto externo al programa.
+- c) Permitir ejecutar muchas veces una sentencia SQL.
+- d) Administrar el consumo de memoria que utilizan los objetos creados.
+
+**105.** Señale la respuesta correcta sobre los tipos de controladores (drivers) JDBC:
+
+- a) Los drivers tipo 1 utilizan Java puro para implementar un protocolo de red de proveedores del Sistema Gestor de Base de Datos.
+- b) Los drivers tipo 3 utilizan un protocolo de red y middleware para comunicarse con un servidor.
+- c) Según la tecnología utilizada para conectarse a la base de datos, los drivers JDBC se categorizan en 3 tipos diferentes.
+- d) Los drivers tipo 2 son controladores "puente", que utilizan otra tecnología (por ejemplo ODBC) para comunicarse con la base de datos.
+
+**106.** Indique cuál de las siguientes NO es una librería de Java proporcionada por la Apache Foundation:
+
+- a) Log4J
+- b) httpclient
+- c) commons-io
+- d) Mockete
+
+**107.** Seleccione la respuesta correcta sobre .NET:
+
+- a) .NET es un marco multiplataforma gratuito de Google para compilar aplicaciones y servicios en la nube.
+- b) .NET es un proyecto de código abierto.
+- c) .NET sirve exclusivamente para desarrollar aplicaciones móviles.
+- d) .NET admite un amplio rango de lenguajes de programación, a excepción de C#
+
+**108.** ¿Qué es .NET MAUI?
+
+- a) .NET MAUI es un marco multiplataforma para crear aplicaciones móviles y de escritorio nativas con C# y XAML.
+- b) Es una plataforma para desarrollar aplicaciones en Java.
+- c) Es una herramienta de pruebas automatizadas.
+- d) Es una plataforma para desarrollar aplicaciones móviles que se puede ejecutar en sistema Android solamente.
+
+**109.** En el ámbito de ASP.NET Core, señale la respuesta correcta respecto a Razor:
+
+- a) Razor es la sintaxis de plantillas utilizada en ASP.NET Core para crear vistas dinámicas en aplicaciones web.
+- b) Es uno de los lenguajes de programación que se utilizan con ASP.NET Core.
+- c) Razor se ejecuta directamente en el navegador del cliente.
+- d) Razor utiliza el @símbolo para realizar la transición de C# a HTML.
+
+**110.** La persistencia en Jakarta EE se gestiona principalmente a través de la especificación Jakarta Persistence API (JPA). Indique la respuesta correcta:
+
+- a) Una de sus ventajas es que no necesita utilizar un proveedor de JPA.
+- b) El lenguaje de consulta similar a SQL pero orientado a objetos de JPA es JPSQL.
+- c) Normalmente, una entidad representa una tabla en una base de datos relacional y cada instancia de la entidad corresponde a una fila de esa tabla.
+- d) JPA no permite definir relaciones entre entidades del tipo uno a muchos.
+
+**111.** Sobre herramientas de desarrollo para las plataformas Apple, señale la respuesta correcta:
+
+- a) Xcode es un IDE que contiene herramientas destinadas exclusivamente al desarrollo software para iOS.
+- b) Xcode Cloud no existe.
+- c) SwiftUI es un framework que facilita la creación de aplicaciones para cualquier dispositivo Apple.
+- d) iOS SDK permite el desarrollo de aplicaciones para macOS, iOS, watchOS y tvOS.
+
+**112.** ¿Cuál es el componente encargado de compilar el código intermedio a código máquina en tiempo de ejecución en la arquitectura Java EE/Jakarta EE?
+
+- a) El Garbage Collector.
+- b) El bytecode.
+- c) El JIT (Just-In-Time Compiler).
+- d) El SDK (Software Development Kit).
+
+**113.** Dentro de la plataforma .NET, ¿cómo se denomina el componente encargado de ejecutar el manejo de excepciones y la recolección de basura?
+
+- a) MSBuild.
+- b) Kestrel.
+- c) CLR (Common Language Runtime).
+- d) NuGet.
+
+**114.** Las aplicaciones de .NET 10 se pueden escribir en los siguientes lenguajes de programación:
+
+- a) C#, F# y Visual Basic.
+- b) C#, Java y Visual Basic.
+- c) C#, F#, Java, R y Visual Basic.
+- d) Java, PHP y Visual Basic.
+
+**115.** ¿Qué especificación de la Arquitectura Jakarta EE es la homóloga funcional a 'Entity Framework Core' en la plataforma .NET para la gestión de la persistencia?
+
+- a) Jakarta JDBC.
+- b) Jakarta Transactions.
+- c) Jakarta Persistence.
+- d) Jakarta Validation.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | C | 26 | D | 51 | C | 76 | A |
-| 2 | A | 27 | B | 52 | A | 77 | D |
-| 3 | C | 28 | A | 53 | A | 78 | A |
-| 4 | B | 29 | C | 54 | B | 79 | D |
-| 5 | D | 30 | C | 55 | A | 80 | A |
-| 6 | C | 31 | B | 56 | A | 81 | A |
-| 7 | D | 32 | B | 57 | A | 82 | A |
-| 8 | C | 33 | A | 58 | C | 83 | B |
-| 9 | C | 34 | D | 59 | A | 84 | C |
-| 10 | A | 35 | D | 60 | B | 85 | B |
-| 11 | B | 36 | B | 61 | C | 86 | A |
-| 12 | C | 37 | B | 62 | C | 87 | A |
-| 13 | D | 38 | A | 63 | A | 88 | B |
-| 14 | D | 39 | B | 64 | D | 89 | B |
-| 15 | C | 40 | B | 65 | B | 90 | D |
-| 16 | B | 41 | D | 66 | C | 91 | B |
-| 17 | B | 42 | A | 67 | C | 92 | D |
-| 18 | C | 43 | D | 68 | D | 93 | A |
-| 19 | D | 44 | D | 69 | A | 94 | C |
-| 20 | B | 45 | D | 70 | D | 95 | C |
-| 21 | C | 46 | D | 71 | B | 96 | C |
-| 22 | C | 47 | D | 72 | D | 97 | B |
-| 23 | C | 48 | B | 73 | A | 98 | D |
-| 24 | C | 49 | A | 74 | B | 99 | B |
-| 25 | A | 50 | C | 75 | D | 100 | D |
+| 1 | C | 30 | C | 59 | A | 88 | B |
+| 2 | A | 31 | B | 60 | B | 89 | B |
+| 3 | C | 32 | B | 61 | C | 90 | D |
+| 4 | B | 33 | A | 62 | C | 91 | B |
+| 5 | D | 34 | D | 63 | A | 92 | D |
+| 6 | C | 35 | D | 64 | D | 93 | A |
+| 7 | D | 36 | B | 65 | B | 94 | C |
+| 8 | C | 37 | B | 66 | C | 95 | C |
+| 9 | C | 38 | A | 67 | C | 96 | C |
+| 10 | A | 39 | B | 68 | D | 97 | B |
+| 11 | B | 40 | B | 69 | A | 98 | D |
+| 12 | C | 41 | D | 70 | D | 99 | B |
+| 13 | D | 42 | A | 71 | B | 100 | D |
+| 14 | D | 43 | D | 72 | D | 101 | B |
+| 15 | C | 44 | D | 73 | A | 102 | B |
+| 16 | B | 45 | D | 74 | B | 103 | B |
+| 17 | B | 46 | D | 75 | D | 104 | C |
+| 18 | C | 47 | D | 76 | A | 105 | B |
+| 19 | D | 48 | B | 77 | D | 106 | D |
+| 20 | B | 49 | A | 78 | A | 107 | B |
+| 21 | C | 50 | C | 79 | D | 108 | A |
+| 22 | C | 51 | C | 80 | A | 109 | A |
+| 23 | C | 52 | A | 81 | A | 110 | C |
+| 24 | C | 53 | A | 82 | A | 111 | C |
+| 25 | A | 54 | B | 83 | B | 112 | C |
+| 26 | D | 55 | A | 84 | C | 113 | C |
+| 27 | B | 56 | A | 85 | B | 114 | A |
+| 28 | A | 57 | A | 86 | A | 115 | C |
+| 29 | C | 58 | C | 87 | A |  |  |

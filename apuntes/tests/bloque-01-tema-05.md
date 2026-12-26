@@ -704,32 +704,98 @@
 - c) Comisiones de valoración de méritos.
 - d) Unidades de Igualdad.
 
+**101.** En el artículo 51 de la Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres, se definen criterios de actuación de las Administraciones públicas. ¿Cuál de los siguientes es uno de ellos?
+
+- a) Facilitar la conciliación de la vida familiar y laboral, sin menoscabo de la formación profesional y acción social.
+- b) Fomentar la participación en igualdad, tanto en el acceso al empleo público como a lo largo de la carrera profesional.
+- c) Establecer medidas cautelares de protección frente al acoso sexual.
+- d) Establecer medidas efectivas para eliminar cualquier discriminación retributiva, directa o indirecta, por razón de sexo.
+
+**102.** Según el artículo 8 de la Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres, todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad constituye:
+
+- a) Discriminación indirecta por razón de sexo.
+- b) Discriminación directa por razón de sexo.
+- c) Discriminación por asociación en razón de sexo.
+- d) Discriminación maternal por razón de sexo.
+
+**103.** Según el artículo 26 de la Ley 39/2006, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia, señale la opción correcta en relación a la clasificación de los grados de dependencia:
+
+- a) Grado I. Dependencia moderada: cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria, al menos una vez al día o tiene necesidades de apoyo intermitente o limitado para su autonomía personal.
+- b) Grado II. Gran dependencia: cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria una o dos veces al día, pero no quiere el apoyo permanente de un cuidador o tiene necesidades de apoyo extenso para su autonomía personal.
+- c) Grado III. Dependencia total: cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria varias veces al día y, por su pérdida total de autonomía necesita el apoyo indispensable y continuo de otra persona o tiene necesidades de apoyo generalizado para su autonomía personal.
+- d) Grado IV. Dependencia máxima: cuando la persona necesita constantemente ayuda para realizar cualquier actividad básica de la vida diaria.
+
+**104.** De acuerdo con el artículo 30 de la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia, el grado de dependencia será revisable:
+
+- a) A instancia del interesado.
+- b) A instancia de los representantes del interesado.
+- c) De oficio por las Administraciones Públicas competentes.
+- d) Todas las respuestas anteriores son correctas.
+
+**105.** De conformidad con el artículo 4 de la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, indique cuál de las siguientes opciones es correcta en relación con los principios y valores del sistema educativo:
+
+- a) La Educación Infantil contribuirá a desarrollar en el alumnado su capacidad para adquirir habilidades en la resolución pacífica de conflictos y para comprender y respetar la igualdad entre sexos.
+- b) La Educación Primaria contribuirá a desarrollar en el alumnado la capacidad para relacionarse con los demás de forma pacífica y para conocer, valorar y respetar la igualdad de oportunidades de hombres y mujeres.
+- c) La Educación Secundaria Obligatoria contribuirá a desarrollar en el alumnado la capacidad para consolidar su madurez personal, social y moral, que les permita actuar de forma responsable y autónoma y para analizar y valorar críticamente las desigualdades de sexo y fomentar la igualdad real y efectiva entre hombres y mujeres.
+- d) Las Universidades incluirán y fomentarán en todos los ámbitos académicos la formación, docencia e investigación en igualdad de género y no discriminación de forma transversal.
+
+**106.** De conformidad con el artículo 4.2 del Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, a los efectos de esta ley, ¿cuál es el grado minimo reconocido a partir del cual se tiene la consideración de persona con discapacidad?
+
+- a) 30 por ciento.
+- b) 33 por ciento.
+- c) 35 por ciento.
+- d) 38 por ciento.
+
+**107.** De conformidad con el artículo 79 de la Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI, ¿cuál de las siguientes infracciones se califica como grave?
+
+- a) La obstrucción o negativa absoluta a la actuación de los servicios de inspección correspondientes en el cumplimiento de los mandatos establecidos en esta ley.
+- b) El acoso discriminatorio, cuando no constituya infracción penal, por razón de orientación e identidad sexual, expresión de género o características sexuales.
+- c) La elaboración, utilización o difusión en centros educativos de libros de texto y materiales didácticos que presenten a las personas como superiores o inferiores en dignidad humana en función de su orientación e identidad sexual, expresión de género o características sexuales.
+- d) La victimización secundaria, entendida como el incumplimiento por parte de las Administraciones públicas de las obligaciones de atención previstas en esta ley que den lugar a un nuevo daño psicológico para la víctima.
+
+**108.** Según establece el artículo 9 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, cualquier trato adverso o efecto negativo que se produzca en una persona como consecuencia de la presentación por su parte de queja, reclamación, denuncia, demanda o recurso, de cualquier tipo, destinados a impedir su discriminación y a exigir el cumplimiento efectivo del principio de igualdad de trato entre mujeres y hombres, se considerará:
+
+- a) Discriminación directa.
+- b) Discriminación indirecta.
+- c) Discriminación por razón de sexo.
+- d) Discriminación por actuación administrativa.
+
+**109.** Según establece el artículo 49 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, para impulsar la adopción voluntaria de planes de igualdad el Gobierno establecerá:
+
+- a) Medidas de fomento, especialmente dirigidas a las medianas y las grandes empresas, que incluirán el apoyo técnico necesario.
+- b) Medidas de fomento, especialmente dirigidas a las empresas de 50 o más trabajadores, que incluirán el apoyo técnico necesario.
+- c) Medidas de fomento, especialmente dirigidas a las pequeñas y las medianas empresas, que incluirán el apoyo técnico necesario.
+- d) Medidas de acción positiva, dirigidas a cualquier empresa, sea de capital público o privado, que incluirán el apoyo técnico necesario.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | A | 26 | A | 51 | A | 76 | C |
-| 2 | A | 27 | D | 52 | C | 77 | B |
-| 3 | B | 28 | C | 53 | C | 78 | A |
-| 4 | B | 29 | D | 54 | D | 79 | B |
-| 5 | A | 30 | B | 55 | D | 80 | B |
-| 6 | C | 31 | C | 56 | B | 81 | B |
-| 7 | A | 32 | C | 57 | B | 82 | B |
-| 8 | A | 33 | D | 58 | A | 83 | A |
-| 9 | A | 34 | A | 59 | B | 84 | D |
-| 10 | A | 35 | D | 60 | B | 85 | D |
-| 11 | A | 36 | C | 61 | B | 86 | B |
-| 12 | C | 37 | C | 62 | B | 87 | A |
-| 13 | D | 38 | B | 63 | D | 88 | B |
-| 14 | D | 39 | A | 64 | C | 89 | A |
-| 15 | D | 40 | A | 65 | D | 90 | A |
-| 16 | C | 41 | A | 66 | B | 91 | B |
-| 17 | D | 42 | D | 67 | A | 92 | B |
-| 18 | A | 43 | B | 68 | D | 93 | B |
-| 19 | B | 44 | C | 69 | D | 94 | A |
-| 20 | D | 45 | C | 70 | D | 95 | A |
-| 21 | A | 46 | A | 71 | C | 96 | A |
-| 22 | A | 47 | D | 72 | D | 97 | D |
-| 23 | B | 48 | A | 73 | B | 98 | A |
-| 24 | D | 49 | C | 74 | C | 99 | C |
-| 25 | C | 50 | C | 75 | D | 100 | D |
+| 1 | A | 29 | D | 57 | B | 85 | D |
+| 2 | A | 30 | B | 58 | A | 86 | B |
+| 3 | B | 31 | C | 59 | B | 87 | A |
+| 4 | B | 32 | C | 60 | B | 88 | B |
+| 5 | A | 33 | D | 61 | B | 89 | A |
+| 6 | C | 34 | A | 62 | B | 90 | A |
+| 7 | A | 35 | D | 63 | D | 91 | B |
+| 8 | A | 36 | C | 64 | C | 92 | B |
+| 9 | A | 37 | C | 65 | D | 93 | B |
+| 10 | A | 38 | B | 66 | B | 94 | A |
+| 11 | A | 39 | A | 67 | A | 95 | A |
+| 12 | C | 40 | A | 68 | D | 96 | A |
+| 13 | D | 41 | A | 69 | D | 97 | D |
+| 14 | D | 42 | D | 70 | D | 98 | A |
+| 15 | D | 43 | B | 71 | C | 99 | C |
+| 16 | C | 44 | C | 72 | D | 100 | D |
+| 17 | D | 45 | C | 73 | B | 101 | D |
+| 18 | A | 46 | A | 74 | C | 102 | B |
+| 19 | B | 47 | D | 75 | D | 103 | A |
+| 20 | D | 48 | A | 76 | C | 104 | D |
+| 21 | A | 49 | C | 77 | B | 105 | D |
+| 22 | A | 50 | C | 78 | A | 106 | B |
+| 23 | B | 51 | A | 79 | B | 107 | A |
+| 24 | D | 52 | C | 80 | B | 108 | C |
+| 25 | C | 53 | C | 81 | B | 109 | C |
+| 26 | A | 54 | D | 82 | B |  |  |
+| 27 | D | 55 | D | 83 | A |  |  |
+| 28 | C | 56 | B | 84 | D |  |  |

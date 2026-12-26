@@ -401,3 +401,59 @@ La expiración del mandato es uno de los supuestos en los que la Presidencia del
 ## Pregunta 100 · A
 
 El reparto de propuestas es de cuatro magistrados por el Congreso, cuatro por el Senado, dos por el Gobierno y dos por el Consejo General del Poder Judicial. El nombramiento corresponde al Rey en todos los casos. [Art. 159.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159) · [Bloque I, tema 2, § 5.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#51-composición-designación-y-mandato-artículo-159-ce).
+
+## Pregunta 101 · B
+
+El TC tiene doce miembros: cuatro propuestos por Congreso, cuatro por Senado, dos por Gobierno y dos por CGPJ; las Cámaras requieren tres quintos. [Bloque I, tema 2, § 5.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#51-composición-designación-y-mandato-artículo-159-ce) · [INAP · 2021-11-06 · pregunta 3](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · B
+
+El art. 68.1 CE fija el intervalo constitucional; la legislación electoral concreta 350 diputados. [Bloque I, tema 2, § 2.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#21-distribución-de-escaños-y-elección-arts-162164-loreg) · [INAP · 2021-11-06 · pregunta 4](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · A
+
+La provincia es la circunscripción electoral del Congreso; Ceuta y Melilla eligen un diputado cada una. [Bloque I, tema 2, § 2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#2-el-congreso-de-los-diputados) · [INAP · 2023-09-17 · pregunta 3](../../examenes/tai-l-2023.json).
+
+## Pregunta 104 · D
+
+Las Diputaciones Permanentes garantizan continuidad hasta que se constituyen las nuevas Cámaras. [Bloque I, tema 2, § 1.9](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#19-diputaciones-permanentes-artículo-78-ce) · [INAP · 2023-09-17 · pregunta 5](../../examenes/tai-l-2023.json).
+
+## Pregunta 105 · B
+
+El artículo 54 CE atribuye al Defensor del Pueblo la condición de alto comisionado de las Cortes, para defender los derechos del título I. [Bloque I, tema 2, § 6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#6-el-defensor-del-pueblo) · [INAP · 2023-09-17 · pregunta 19](../../examenes/tai-l-2023.json).
+
+## Pregunta 106 · D
+
+El art. 3 LO 3/1981 exige ser español, mayor de edad y disfrutar plenamente de derechos civiles y políticos. [Bloque I, tema 2, § 6.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#61-elección-nombramiento-y-mandato-artículos-24-lodp) · [INAP · 2024-12-14 · pregunta 4](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 107 · C
+
+El aforamiento de diputados y senadores atribuye competencia penal a la Sala de lo Penal del Tribunal Supremo (art. 71.3 CE). [Bloque I, tema 2, § 1.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#13-estatuto-de-diputados-y-senadores-artículos-67-70-y-71-ce) · [INAP · 2024-12-14 · pregunta 5](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 108 · A
+
+Las Cámaras reciben peticiones escritas individuales o colectivas, pero se prohíbe presentarlas directamente mediante manifestaciones. [Bloque I, tema 2, § 1.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#15-sesiones-acuerdos-y-control-común-artículos-7280-y-109111-ce) · [INAP · 2024-12-14 · pregunta 6](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 109 · A
+
+El mandato constitucional es de nueve años con renovación por tercios cada tres. [Bloque I, tema 2, § 5.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#51-composición-designación-y-mandato-artículo-159-ce) · [INAP · 2024-12-14 · pregunta 7](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 110 · C
+
+El artículo 78 CE fija un mínimo de 21 integrantes de cada Diputación Permanente, proporcionalmente a los grupos. [Bloque I, tema 2, § 1.9](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#19-diputaciones-permanentes-artículo-78-ce) · [INAP · 2026-05-23 · pregunta 3](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 111 · A
+
+Las Cortes legislan, aprueban los Presupuestos Generales y controlan la acción del Gobierno (art. 66.2). [Bloque I, tema 2, § 1.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#11-funciones-constitucionales-artículo-66-ce) · [INAP · 2026-05-23 · pregunta 4](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 112 · A
+
+Las Cortes Generales son bicamerales: Congreso de los Diputados y Senado. [Bloque I, tema 2, § 1.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#11-funciones-constitucionales-artículo-66-ce) · [INAP · 2026-07-24 · pregunta 3](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 113 · D
+
+El art. 67.2 CE prohíbe el mandato imperativo, por lo que los parlamentarios no están jurídicamente obligados a votar según instrucciones. [Bloque I, tema 2, § 1.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#13-estatuto-de-diputados-y-senadores-artículos-67-70-y-71-ce) · [INAP · 2026-07-24 · pregunta 4](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 114 · C
+
+La impugnación por el Gobierno provoca suspensión; el TC debe levantarla o ratificarla en un máximo de cinco meses. [Bloque I, tema 2, § 5.8](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#58-conflictos-constitucionales-e-impugnaciones-autonómicas) · [INAP · 2026-07-24 · pregunta 5](../../examenes/tai-l-2026-extraordinario.json).

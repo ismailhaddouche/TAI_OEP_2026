@@ -19,7 +19,7 @@ Las apps son la versión interactiva de los apuntes, flashcards, tests y supuest
 
 ## Editar
 
-Cambia las preguntas, claves y explicaciones en los cuestionarios, solucionarios y anexos. Cambia las flashcards en los JSON por tema. Los tests y las flashcards conservan los 34 títulos del programa oficial. El constructor incorpora también los 15 supuestos, con los enunciados y las preguntas en el orden de cada fuente, y vuelca los datos en `dist/apps/`. Tests y supuestos comparten el formato de pregunta en la exportación web.
+Cambia las preguntas, claves y explicaciones en los cuestionarios, solucionarios y anexos. Cambia las flashcards en los JSON por tema. Los tests y las flashcards conservan los 34 títulos del programa oficial. El constructor incorpora también los 15 supuestos, con los enunciados y las preguntas en el orden de cada fuente, y vuelca los datos en `dist/apps/`. Tests y supuestos comparten el formato de pregunta en la exportación web. Los Tests admiten un número variable de preguntas por tema (mínimo 100); el constructor obtiene el total de los archivos Markdown. Las preguntas procedentes del INAP conservan enlace a su examen original en la explicación.
 
 El `app.js` de tests, supuestos y flashcards configura su sesión a través de [`common.js`](../recursos/apps/assets/common.js), que carga el banco y gestiona los errores. El [selector y el sorteo por bloque o tema](../recursos/apps/assets/bank.js) se comparten entre tests y flashcards. El [renderizado Markdown](../recursos/apps/assets/markdown.js) se comparte entre tests, supuestos y flashcards; el lector usa Pandoc.
 

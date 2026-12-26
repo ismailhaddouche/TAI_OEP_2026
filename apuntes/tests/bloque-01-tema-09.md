@@ -704,32 +704,98 @@
 - c) Registro Central de Personal.
 - d) TRAMA.
 
+**101.** Dentro de los servicios horizontales de Administración Electrónica, indique la afirmación correcta respecto a la funcionalidad principal del producto eVisor:
+
+- a) Es un servicio que permite la creación de mapas interactivos para su presentación en portales web, cuadros de mando y otras aplicaciones sin necesidad de conocimientos de georreferenciación ni desarrollos adicionales.
+- b) Es una aplicación web de generación de copia auténtica en papel de documentos con firma electrónica y de justificantes de firma electrónica.
+- c) Es una herramienta basada en un Sistema de Información Territorial (GIS), que ofrece las funcionalidades necesarias para facilitar la gestión de la información de las Administraciones Públicas mediante la georreferenciación.
+- d) Es una herramienta que ofrece el Observatorio de Accesibilidad Web para realizar el servicio de diagnóstico en línea para las Administraciones Públicas.
+
+**102.** ¿Qué solución común permite la gestión de la nómina de empleados públicos?
+
+- a) SOROLLA2
+- b) BADARAL
+- c) NEDAES
+- d) NOMINAe
+
+**103.** Señale la respuesta correcta referente a los servicios comunes en materia de administración electrónica:
+
+- a) SERVINOMINA realiza la gestión completa de las fases de nómina: cálculo, contabilidad y pago.
+- b) CIRCAB poderosa herramienta de trabajo en grupo para intercambio de información y trabajo colaborativo.
+- c) eVISOR permite a un empleado público la consulta de sus nóminas correspondientes a los cinco últimos años.
+- d) ENVIA es una aplicación que hace posible el envío de ficheros de gran volumen entre usuarios.
+
+**104.** Tal y como se recoge en la Resolución de 14 de diciembre de 2015, de la Dirección de Tecnologías de la Información y las Comunicaciones, por la que se establecen las prescripciones técnicas necesarias para el desarrollo y aplicación del sistema Cl@ve, señale la respuesta correcta:
+
+- a) Es un sistema que está dirigido a los ciudadanos que cumplan con los requisitos indicados en las Prescripciones Técnicas.
+- b) Ofrece tres niveles de garantía de registro asociados a la forma y a las garantías que ofrezca la comunicación de la información de registro por parte del ciudadano.
+- c) Proporcionará a los usuarios tres modalidades de identificación electrónica basadas en el uso de claves concertadas.
+- d) Permitirá también el acceso a servicios de firma electrónica, en particular, a servicios de firma de documentos electrónicos mediante certificados electrónicos centralizados.
+
+**105.** Marque la respuesta correcta relacionada con el nodo eIDAS español:
+
+- a) Para las Administraciones Públicas, la integración con el nodo eIDAS español se realiza a través de @Firma.
+- b) Permite el reconocimiento de identidades en soportes físicos emitidas por otros países.
+- c) Facilita la aceptación del DNI electrónico en servicios de Administración Electrónica de otras administraciones integrantes de la OCDE.
+- d) Utiliza un sistema de intercambio de mensajes conforme al estándar SAML 2.0.
+
+**106.** ¿Cuál de los siguientes NO es uno de los servicios de la Plataforma de Intermediación de Datos?
+
+- a) Consulta de datos de identidad.
+- b) Consulta de situación actual de prestaciones por desempleo.
+- c) Consulta de datos de patrimonio.
+- d) Consulta de títulos no universitarios por documentación.
+
+**107.** De acuerdo con lo que establece el artículo 4 del Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos, entre los canales de asistencia para el acceso a los servicios electrónicos NO se encuentra:
+
+- a) Portales de internet y sedes electrónicas.
+- b) Redes sociales.
+- c) Cita previa.
+- d) Correo electrónico.
+
+**108.** Señale la respuesta correcta sobre la Carpeta Ciudadana del sector público estatal:
+
+- a) Permite el seguimiento de la solicitud de cualquier procedimiento de los familiares del interesado.
+- b) Es accesible a través de la sede electrónica del PAGe de la Administración General del Estado.
+- c) Da a conocer los datos del interesado que obran en poder del sector público estatal, sin ninguna limitación.
+- d) Únicamente permite el acceso a las comunicaciones con el interesado.
+
+**109.** Señale cuál de los siguientes NO es un producto incluido dentro del Portfolio SCSPv3 (Sustitución de Certificados en Soporte Papel):
+
+- a) Librerías SCSPv3.
+- b) Cliente Ligero SCSPv3.
+- c) SCSP – SOAP.
+- d) SCSP – WS.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | B | 26 | B | 51 | C | 76 | C |
-| 2 | C | 27 | A | 52 | C | 77 | C |
-| 3 | B | 28 | D | 53 | A | 78 | D |
-| 4 | C | 29 | A | 54 | B | 79 | D |
-| 5 | C | 30 | B | 55 | B | 80 | D |
-| 6 | C | 31 | B | 56 | D | 81 | C |
-| 7 | B | 32 | B | 57 | C | 82 | D |
-| 8 | B | 33 | A | 58 | A | 83 | C |
-| 9 | B | 34 | C | 59 | C | 84 | D |
-| 10 | C | 35 | A | 60 | A | 85 | C |
-| 11 | D | 36 | D | 61 | A | 86 | C |
-| 12 | A | 37 | A | 62 | C | 87 | C |
-| 13 | C | 38 | A | 63 | A | 88 | D |
-| 14 | D | 39 | D | 64 | A | 89 | D |
-| 15 | A | 40 | C | 65 | A | 90 | B |
-| 16 | D | 41 | B | 66 | C | 91 | C |
-| 17 | C | 42 | C | 67 | A | 92 | C |
-| 18 | B | 43 | D | 68 | B | 93 | C |
-| 19 | B | 44 | C | 69 | D | 94 | D |
-| 20 | C | 45 | B | 70 | C | 95 | B |
-| 21 | D | 46 | A | 71 | A | 96 | C |
-| 22 | B | 47 | C | 72 | B | 97 | D |
-| 23 | D | 48 | B | 73 | B | 98 | B |
-| 24 | B | 49 | D | 74 | B | 99 | A |
-| 25 | C | 50 | A | 75 | C | 100 | D |
+| 1 | B | 29 | A | 57 | C | 85 | C |
+| 2 | C | 30 | B | 58 | A | 86 | C |
+| 3 | B | 31 | B | 59 | C | 87 | C |
+| 4 | C | 32 | B | 60 | A | 88 | D |
+| 5 | C | 33 | A | 61 | A | 89 | D |
+| 6 | C | 34 | C | 62 | C | 90 | B |
+| 7 | B | 35 | A | 63 | A | 91 | C |
+| 8 | B | 36 | D | 64 | A | 92 | C |
+| 9 | B | 37 | A | 65 | A | 93 | C |
+| 10 | C | 38 | A | 66 | C | 94 | D |
+| 11 | D | 39 | D | 67 | A | 95 | B |
+| 12 | A | 40 | C | 68 | B | 96 | C |
+| 13 | C | 41 | B | 69 | D | 97 | D |
+| 14 | D | 42 | C | 70 | C | 98 | B |
+| 15 | A | 43 | D | 71 | A | 99 | A |
+| 16 | D | 44 | C | 72 | B | 100 | D |
+| 17 | C | 45 | B | 73 | B | 101 | B |
+| 18 | B | 46 | A | 74 | B | 102 | C |
+| 19 | B | 47 | C | 75 | C | 103 | B |
+| 20 | C | 48 | B | 76 | C | 104 | D |
+| 21 | D | 49 | D | 77 | C | 105 | D |
+| 22 | B | 50 | A | 78 | D | 106 | C |
+| 23 | D | 51 | C | 79 | D | 107 | C |
+| 24 | B | 52 | C | 80 | D | 108 | B |
+| 25 | C | 53 | A | 81 | C | 109 | C |
+| 26 | B | 54 | B | 82 | D |  |  |
+| 27 | A | 55 | B | 83 | C |  |  |
+| 28 | D | 56 | D | 84 | D |  |  |

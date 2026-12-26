@@ -401,3 +401,51 @@ Recovery Manager (RMAN) es la herramienta de Oracle para administrar copias fís
 ## Pregunta 100 · D
 
 Data Guard mantiene bases standby a partir de los cambios redo de la base principal. Permite una conmutación planificada o por fallo según la configuración y el estado de las réplicas. [Oracle 19c, conceptos de Data Guard](https://docs.oracle.com/en/database/oracle/oracle-database/19/sbydb/introduction-to-oracle-data-guard-concepts.html) · [Bloque IV, tema 2, § 1.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#12-oracle-database) · [Bloque IV, tema 2, § 3.4.2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#342-oracle).
+
+## Pregunta 101 · B
+
+Thin provisioning asigna capacidad física bajo demanda en lugar de reservarla por adelantado. [Bloque IV, tema 2, § 2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#2-sistemas-de-almacenamiento-y-su-virtualización) · [INAP · 2021-11-06 · pregunta 60](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · B
+
+La virtualización puede consolidar máquinas virtuales y reducir la necesidad de hardware dedicado; no exige por definición incrementar la inversión. [Bloque IV, tema 2, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#5-virtualización-de-sistemas-y-virtualización-de-puestos-de-usuario) · [INAP · 2023-09-17 · pregunta 63](../../examenes/tai-l-2023.json).
+
+## Pregunta 103 · B
+
+La copia diferencial contiene los cambios acumulados desde la última completa; la incremental, desde la última copia aplicable. [Bloque IV, tema 2, § 3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#3-políticas-sistemas-y-procedimientos-de-backup-y-su-recuperación) · [INAP · 2023-09-17 · pregunta 64](../../examenes/tai-l-2023.json).
+
+## Pregunta 104 · A
+
+La regla 3-2-1 requiere tres copias (incluida la original), dos medios y una copia fuera de la ubicación principal. [Bloque IV, tema 2, § 3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#3-políticas-sistemas-y-procedimientos-de-backup-y-su-recuperación) · [INAP · 2024-12-14 · pregunta 60](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 105 · C
+
+NAS comparte archivos mediante protocolos como NFS o SMB; SAN proporciona almacenamiento a nivel de bloques. [Bloque IV, tema 2, § 2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#2-sistemas-de-almacenamiento-y-su-virtualización) · [INAP · 2024-12-14 · pregunta 61](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 106 · C
+
+Una estrategia de copias admite distintos soportes y ubicaciones para reducir fallos correlacionados. [Bloque IV, tema 2, § 3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#3-políticas-sistemas-y-procedimientos-de-backup-y-su-recuperación) · [INAP · 2024-12-14 · pregunta 62](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 107 · D
+
+Un snapshot captura el estado en un instante, a menudo dependiente del almacenamiento base; una copia independiente tiene finalidad de recuperación. [Bloque IV, tema 2, § 3](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#3-políticas-sistemas-y-procedimientos-de-backup-y-su-recuperación) · [INAP · 2026-05-23 · pregunta 63](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 108 · A
+
+El hipervisor nativo ejecuta máquinas virtuales sobre el hardware sin sistema operativo anfitrión convencional. [Bloque IV, tema 2, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#5-virtualización-de-sistemas-y-virtualización-de-puestos-de-usuario) · [INAP · 2026-07-24 · pregunta 59](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 109 · A
+
+NAS presta almacenamiento compartido a nivel de ficheros a través de la red, frente a SAN a nivel de bloques. [Bloque IV, tema 2, § 2](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#2-sistemas-de-almacenamiento-y-su-virtualización) · [INAP · 2026-07-24 · pregunta 60](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 110 · C
+
+VMware ESXi es un hipervisor de tipo 1 o bare-metal. [Bloque IV, tema 2, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#5-virtualización-de-sistemas-y-virtualización-de-puestos-de-usuario) · [INAP · 2026-07-24 · pregunta 61](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 111 · A
+
+VDI centraliza escritorios virtuales en infraestructura remota y los presenta al usuario mediante acceso remoto. [Bloque IV, tema 2, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#5-virtualización-de-sistemas-y-virtualización-de-puestos-de-usuario) · [INAP · 2026-07-24 · pregunta 62](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 112 · B
+
+En el catálogo de recuperación Oracle 11g, LIST SCRIPT NAMES lista scripts almacenados locales y globales disponibles. [Bloque IV, tema 2, § 1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#1-administración-de-bases-de-datos) · [Fuente oficial](https://docs.oracle.com/cd/E25178_01/backup.1111/e10642/rcmcatdb.htm) · [INAP · 2026-07-24 · pregunta 63](../../examenes/tai-l-2026-extraordinario.json).

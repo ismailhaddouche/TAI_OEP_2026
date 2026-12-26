@@ -401,3 +401,35 @@ Un ESS (Extended Service Set) agrupa BSS de infraestructura conectados mediante 
 ## Pregunta 100 · D
 
 FDDI clásico ofrece una velocidad nominal de 100 Mbit/s. Utiliza paso de testigo y un doble anillo, cuyo segundo recorrido facilita la recuperación ante fallos. [Bloque IV, tema 10, § 4.4](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#44-paso-de-testigo-y-tecnologías-históricas).
+
+## Pregunta 101 · B
+
+CSMA/CD es acceso múltiple con escucha de portadora y detección de colisiones, usado en Ethernet compartida semidúplex. [Bloque IV, tema 10, § 4](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#4-métodos-de-acceso-al-medio) · [INAP · 2023-09-17 · pregunta 79](../../examenes/tai-l-2023.json).
+
+## Pregunta 102 · C
+
+SOHO identifica entornos de pequeña oficina u oficina en casa. [Bloque IV, tema 10, § 1](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#1-redes-de-área-local) · [INAP · 2023-09-17 · reserva 1](../../examenes/tai-l-2023.json).
+
+## Pregunta 103 · A
+
+En una estrella todos los nodos se conectan individualmente a un equipo central. [Bloque IV, tema 10, § 1](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#1-redes-de-área-local) · [INAP · 2024-12-14 · pregunta 59](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 104 · D
+
+IEEE 802.3bt es posterior a 802.3at; por eso afirmar que 802.3at es el último PoE activo es erróneo. [Bloque IV, tema 10, § 2](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#2-normalización-ieee-802) · [INAP · 2024-12-14 · pregunta 65](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 105 · A
+
+RSTP se desarrolló como IEEE 802.1w y quedó integrado en estándares de puentes posteriores. [Bloque IV, tema 10, § 8](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#8-prevención-de-bucles-y-redundancia) · [INAP · 2024-12-14 · reserva 3](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 106 · B
+
+La terminación adapta la impedancia en los extremos del bus y evita reflexiones eléctricas. [Bloque IV, tema 10, § 1](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#1-redes-de-área-local) · [INAP · 2026-05-23 · pregunta 79](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 107 · C
+
+PCP es un campo de tres bits del etiquetado 802.1Q y permite ocho valores de prioridad. [Bloque IV, tema 10, § 7](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#7-vlan-y-agregación-de-enlaces) · [INAP · 2026-05-23 · pregunta 80](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 108 · B
+
+IEEE 802.3 define Ethernet, incluidos sus mecanismos de acceso al medio y variantes físicas. [Bloque IV, tema 10, § 2](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#2-normalización-ieee-802) · [INAP · 2026-07-24 · pregunta 78](../../examenes/tai-l-2026-extraordinario.json).

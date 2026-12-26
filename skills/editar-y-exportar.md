@@ -70,10 +70,10 @@ python -m scripts.pdf.validar_fuentes
 | --- | --- |
 | Apuntes | 34 temas, títulos, cabeceras, inventario, etiquetas de código y rutas de imágenes Markdown. |
 | Flashcards | 34 mazos de 100 flashcards, título literal, ID consecutivo, anversos únicos en todo el banco y reversos únicos en los bloques técnicos. |
-| Tests | 34 cuestionarios de 100 preguntas, alternativas y claves, duplicados literales entre tests y entre 15 y 35 claves de cada letra por test. |
+| Tests | 34 cuestionarios de al menos 100 preguntas por tema, de extensión variable, con alternativas y claves; sin duplicados literales entre tests y entre el 15 % y el 35 % de claves de cada letra por test. Las preguntas con referencia INAP se cotejan con el JSON histórico: enunciado, alternativas, clave definitiva, ausencia de anulación y unicidad de origen. |
 | Supuestos | 15 casos de 20 preguntas, alternativas y solucionarios con entre tres y siete claves de cada letra por caso. |
 | Resúmenes | 34 resúmenes JSON; dos páginas con cinco a ocho recuadros por página. |
-| Anexos explicativos | Inventario obligatorio de 34 anexos de test con 100 explicaciones por tema y 20 explicaciones por supuesto. Orden, concordancia con las claves y enlaces válidos al apartado citado en cada explicación. |
+| Anexos explicativos | Inventario obligatorio de 34 anexos de Tests con una explicación por cada pregunta del tema y 20 explicaciones por supuesto. Orden, concordancia con las claves y enlaces válidos al apartado citado en cada explicación. |
 
 El validador general rechaza archivos inesperados de los formatos previstos e imágenes sin referencia en `recursos/imagenes/`. GitHub Actions lo ejecuta antes de instalar las dependencias de exportación.
 
@@ -83,7 +83,7 @@ El validador general rechaza archivos inesperados de los formatos previstos e im
 
 | Material | Ruta del anexo | Cobertura |
 | --- | --- | --- |
-| Tests por tema | `apuntes/tests/explicaciones/bloque-NN-tema-NN.md` | 34 anexos obligatorios con 100 respuestas explicadas cada uno. |
+| Tests por tema | `apuntes/tests/explicaciones/bloque-NN-tema-NN.md` | 34 anexos obligatorios; una explicación por pregunta, con origen oficial cuando proceda. |
 | Supuesto práctico | `apuntes/practico/explicaciones/supuesto-NN.md` | Veinte explicaciones por cada uno de los quince casos. |
 
 Conserva el número de la pregunta y la letra del solucionario. Si cambia la clave, actualiza también la letra del encabezado del anexo. Revisa la justificación y sigue el enlace al apartado de los apuntes para comprobar que respalda la respuesta. [Convenciones de los anexos](estilo.md#216-anexos-explicativos).

@@ -401,3 +401,43 @@ RMON2 amplía la monitorización para distinguir protocolos de capas superiores,
 ## Pregunta 100 · A
 
 SMB directo sobre TCP/IP utiliza habitualmente el puerto TCP 445. Es el puerto de referencia para el uso de SMB sin el transporte de sesión NetBIOS. [Microsoft Learn, SMB directo sobre TCP/IP](https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/direct-hosting-of-smb-over-tcpip) · [Bloque IV, tema 4, § 2.3](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#23-otros-servicios-de-infraestructura) · [Bloque IV, tema 4, § 7.1](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#71-herramientas-de-administración).
+
+## Pregunta 101 · C
+
+nmap identifica puertos y servicios accesibles en un objetivo autorizado, a diferencia de herramientas que solo muestran procesos. [Bloque IV, tema 4, § 7](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#7-diagnóstico-y-mantenimiento) · [INAP · 2021-11-06 · pregunta 58](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · B
+
+SNMPv3 incorpora autenticación y privacidad mediante modelos de seguridad; v1 y v2c se basan en comunidades. [RFC 3411](https://www.rfc-editor.org/rfc/rfc3411) · [Bloque IV, tema 4, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#5-monitorización-de-redes) · [INAP · 2021-11-06 · pregunta 65](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · D
+
+CMIP es un protocolo de gestión de redes del modelo OSI, distinto de protocolos de transferencia o correo. [Bloque IV, tema 4, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#5-monitorización-de-redes) · [INAP · 2023-09-17 · pregunta 67](../../examenes/tai-l-2023.json).
+
+## Pregunta 104 · B
+
+GETBULK de SNMP permite recuperar múltiples variables o sucesores de MIB en una operación. [Bloque IV, tema 4, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#5-monitorización-de-redes) · [INAP · 2023-09-17 · pregunta 68](../../examenes/tai-l-2023.json).
+
+## Pregunta 105 · A
+
+Un Password Settings Object permite políticas de contraseña y bloqueo de cuenta diferenciadas en AD DS. [Bloque IV, tema 4, § 3](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#3-gestión-de-usuarios) · [INAP · 2026-05-23 · pregunta 66](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 106 · A
+
+Una MAC sticky es aprendida dinámicamente por port security y añadida a la configuración en ejecución. [Bloque IV, tema 4, § 4](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#4-gestión-de-dispositivos) · [INAP · 2026-05-23 · pregunta 67](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 107 · B
+
+AD DS administra de forma jerárquica objetos como usuarios, grupos y equipos, permitiendo su localización y autenticación. [Bloque IV, tema 4, § 3](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#3-gestión-de-usuarios) · [INAP · 2026-07-24 · pregunta 27](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 108 · A
+
+Datadog integra observabilidad y seguridad, incluidos servicios APM de monitorización del rendimiento de aplicaciones. [Bloque IV, tema 4, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#5-monitorización-de-redes) · [Fuente oficial](https://docs.datadoghq.com/tracing/) · [INAP · 2026-07-24 · pregunta 58](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 109 · C
+
+Jamf Now está enfocado a gestión de dispositivos del ecosistema Apple (MDM). [Bloque IV, tema 4, § 4](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#4-gestión-de-dispositivos) · [Fuente oficial](https://learn.jamf.com/r/en-US/jamf-now-documentation/About_Jamf_Now) · [INAP · 2026-07-24 · pregunta 65](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 110 · B
+
+FCAPS agrupa gestión de fallos, configuración, contabilidad, rendimiento y seguridad; almacenamiento no es área propia. [Bloque IV, tema 4, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#5-monitorización-de-redes) · [INAP · 2026-07-24 · pregunta 71](../../examenes/tai-l-2026-extraordinario.json).

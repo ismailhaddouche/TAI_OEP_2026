@@ -401,3 +401,51 @@ La eliminación lógica registra una marca de inactividad en el registro. La eli
 ## Pregunta 100 · B
 
 Los bucles son consecutivos, así que sus costes se suman. Las 2n iteraciones de coste fijo siguen teniendo una cota ajustada Θ(n). [Bloque II, tema 3, § 3.3](../../bloque-02-tecnologia-basica/tema-03.md#33-complejidad-y-eficiencia).
+
+## Pregunta 101 · C
+
+AV1 es un códec de compresión de vídeo; no es un sistema operativo ni una tecnología de realidad aumentada. [Bloque II, tema 3, § 4](../../bloque-02-tecnologia-basica/tema-03.md#4-formatos-de-información-y-ficheros) · [INAP · 2021-11-06 · pregunta 29](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · C
+
+Dijkstra obtiene caminos de coste mínimo desde un origen cuando los pesos no son negativos. [Bloque II, tema 3, § 3](../../bloque-02-tecnologia-basica/tema-03.md#3-algoritmos) · [INAP · 2023-09-17 · pregunta 29](../../examenes/tai-l-2023.json).
+
+## Pregunta 103 · D
+
+PDF/X es la familia orientada al intercambio de artes gráficas para impresión; PDF/I no es esa variante. [Bloque II, tema 3, § 4](../../bloque-02-tecnologia-basica/tema-03.md#4-formatos-de-información-y-ficheros) · [INAP · 2023-09-17 · pregunta 30](../../examenes/tai-l-2023.json).
+
+## Pregunta 104 · C
+
+Los árboles 2-3-4 son árboles equilibrados multiway, cuyos nodos internos pueden tener 2, 3 o 4 hijos. [Bloque II, tema 3, § 1](../../bloque-02-tecnologia-basica/tema-03.md#1-tipos-abstractos-y-estructuras-de-datos) · [INAP · 2024-12-14 · pregunta 23](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 105 · D
+
+Una cola FIFO puede implementarse con una lista enlazada dinámica o con un array circular. [Bloque II, tema 3, § 1](../../bloque-02-tecnologia-basica/tema-03.md#1-tipos-abstractos-y-estructuras-de-datos) · [INAP · 2024-12-14 · pregunta 24](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 106 · D
+
+El TAD define operaciones abstractas y la implementación las concreta; en Java una clase implementa una interfaz, no a la inversa. [Bloque II, tema 3, § 1](../../bloque-02-tecnologia-basica/tema-03.md#1-tipos-abstractos-y-estructuras-de-datos) · [INAP · 2024-12-14 · pregunta 25](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 107 · B
+
+RFC 4180 define registros separados por CRLF y comillas para campos con comas, comillas o saltos de línea. [Bloque II, tema 3, § 4](../../bloque-02-tecnologia-basica/tema-03.md#4-formatos-de-información-y-ficheros) · [INAP · 2026-05-23 · pregunta 29](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 108 · C
+
+JSON admite objetos, arrays, números, cadenas y literales true, false y null; no existe un tipo fecha propio. [Bloque II, tema 3, § 4](../../bloque-02-tecnologia-basica/tema-03.md#4-formatos-de-información-y-ficheros) · [INAP · 2026-05-23 · pregunta 30](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 109 · D
+
+En la formulación habitual de árbol rojo-negro, la raíz es negra y todos los caminos hacia hojas NIL tienen igual altura negra. [Bloque II, tema 3, § 1](../../bloque-02-tecnologia-basica/tema-03.md#1-tipos-abstractos-y-estructuras-de-datos) · [INAP · 2026-05-23 · pregunta 41](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 110 · D
+
+El recorrido preorden procesa primero la raíz, después izquierda y finalmente derecha. [Bloque II, tema 3, § 1](../../bloque-02-tecnologia-basica/tema-03.md#1-tipos-abstractos-y-estructuras-de-datos) · [INAP · 2026-07-24 · pregunta 22](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 111 · A
+
+Con raíz en nivel 1, cuatro niveles completos permiten 1+2+4+8=15 nodos. [Bloque II, tema 3, § 1](../../bloque-02-tecnologia-basica/tema-03.md#1-tipos-abstractos-y-estructuras-de-datos) · [INAP · 2026-07-24 · pregunta 26](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 112 · C
+
+RFC 8259 distingue objetos (colecciones no ordenadas de pares) de arrays (secuencias ordenadas). [Bloque II, tema 3, § 4](../../bloque-02-tecnologia-basica/tema-03.md#4-formatos-de-información-y-ficheros) · [INAP · 2026-07-24 · pregunta 28](../../examenes/tai-l-2026-extraordinario.json).

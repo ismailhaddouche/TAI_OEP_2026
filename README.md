@@ -34,7 +34,7 @@ Las cinco apps comparten el estilo de cuaderno cuadriculado de los PDF, con cont
 | --- | --- | --- |
 | Apuntes | Temario completo, 34 temas, con resaltado fluorescente de lo esencial. | [Apuntes-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Apuntes-TAI-2026.pdf) |
 | Flashcards | 3.400 flashcards, 6.801 páginas incluida la portada. | [Flashcards-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Flashcards-TAI-2026.pdf) |
-| Tests | 34 tests de 100 preguntas, con claves y 3.400 respuestas explicadas. | [Tests-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Tests-TAI-2026.pdf) |
+| Tests | 34 tests por tema con 3.784 preguntas (incluyen 384 de exámenes oficiales vigentes), claves y explicaciones. | [Tests-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Tests-TAI-2026.pdf) |
 | Supuestos | 15 casos de 20 preguntas, con claves y 300 respuestas explicadas. | [Supuestos-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Supuestos-TAI-2026.pdf) |
 | Resúmenes | 34 resúmenes de dos páginas, uno por tema. | [Resumenes-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Resumenes-TAI-2026.pdf) |
 
@@ -180,11 +180,11 @@ python -m scripts.pdf.validar_tests
 python -m scripts.pdf.validar_flashcards
 ```
 
-El primer comando valida las fuentes de los cinco volúmenes y exige un anexo con 100 explicaciones para cada uno de los 34 tests. También comprueba la concordancia con las claves y los enlaces a los apartados citados. Los otros dos comandos comprueban por separado los tests con sus anexos y las flashcards. GitHub Actions valida las fuentes en las solicitudes de cambio a `main` y antes de cada exportación. La exactitud del contenido y la maquetación de los PDF se revisan aparte.
+El primer comando valida las fuentes de los cinco volúmenes y exige un anexo completo por cada uno de los 34 tests, con una explicación por pregunta. También comprueba la concordancia con las claves y los enlaces a los apartados citados. Los otros dos comandos comprueban por separado los tests con sus anexos y las flashcards. GitHub Actions valida las fuentes en las solicitudes de cambio a `main` y antes de cada exportación. La exactitud del contenido y la maquetación de los PDF se revisan aparte.
 
 ## Material por tema
 
-Cada fila reúne las fuentes de un tema, incluido el solucionario del test y su mazo de 100 flashcards. Como puntuación de entrenamiento, resta un tercio por cada error; las respuestas en blanco no penalizan.
+Cada fila reúne las fuentes de un tema, incluido el solucionario del test y su mazo de 100 flashcards. Los Tests incluyen un mínimo de 100 preguntas por tema y preguntas oficiales vigentes adicionales, clasificadas por materia. Se conserva la clave definitiva y el origen en la explicación; las preguntas anuladas, desactualizadas o ambiguas no se incorporan. Los Exámenes mantienen intactos los cuadernillos históricos. Como puntuación de entrenamiento, resta un tercio por cada error; las respuestas en blanco no penalizan.
 
 ### Bloque I. Organización del Estado y Administración electrónica
 

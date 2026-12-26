@@ -401,3 +401,15 @@ El envenenamiento de datos consiste en comprometer ejemplos u otras entradas de 
 ## Pregunta 100 · D
 
 La ingeniería de contexto selecciona y organiza la información que recibe el modelo, como historial, fragmentos recuperados, estado y herramientas disponibles. [Bloque II, tema 6, § 4.3](../../bloque-02-tecnologia-basica/tema-06.md#43-contexto-memoria-y-generación).
+
+## Pregunta 101 · B
+
+SQL Server Machine Learning Services ejecuta código Python o R próximo a los datos del servidor. [Bloque II, tema 6, § 9](../../bloque-02-tecnologia-basica/tema-06.md#9-inteligencia-de-negocio-y-cuadros-de-mando) · [INAP · 2023-09-17 · pregunta 35](../../examenes/tai-l-2023.json).
+
+## Pregunta 102 · C
+
+RevoScaleR incluye funciones de transformación, manipulación y análisis escalable en R para SQL Server Machine Learning Services. [Bloque II, tema 6, § 9](../../bloque-02-tecnologia-basica/tema-06.md#9-inteligencia-de-negocio-y-cuadros-de-mando) · [INAP · 2023-09-17 · reserva 3](../../examenes/tai-l-2023.json).
+
+## Pregunta 103 · B
+
+Una dimensión outrigger se conecta a otra dimensión para representar atributos relacionados, en vez de conectarse directamente a la tabla de hechos. [Bloque II, tema 6, § 9](../../bloque-02-tecnologia-basica/tema-06.md#9-inteligencia-de-negocio-y-cuadros-de-mando) · [INAP · 2026-05-23 · pregunta 37](../../examenes/tai-l-2026-a.json).

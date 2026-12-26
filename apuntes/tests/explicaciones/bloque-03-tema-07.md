@@ -401,3 +401,55 @@ Gecko es el motor de renderizado que utiliza habitualmente Firefox de escritorio
 ## Pregunta 100 · C
 
 `htmlspecialchars()` convierte caracteres con significado especial en HTML, como `&` y `<`, en referencias. Las opciones y la codificación elegidas determinan, entre otras cosas, el tratamiento de las comillas. [Manual de PHP, htmlspecialchars](https://www.php.net/manual/es/function.htmlspecialchars.php) · [Bloque III, tema 7, § 10.3](../../bloque-03-desarrollo-de-sistemas/tema-07.md#103-php-sintaxis-y-datos).
+
+## Pregunta 101 · A
+
+Sass, Less y Stylus generan CSS a partir de sintaxis con variables, funciones y otras extensiones. [Bloque III, tema 7, § 3](../../bloque-03-desarrollo-de-sistemas/tema-07.md#3-css-reglas-selectores-y-cascada) · [INAP · 2021-11-06 · pregunta 39](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · C
+
+Ruby on Rails es un framework web escrito en Ruby que organiza el desarrollo según MVC. [Bloque III, tema 7, § 10](../../bloque-03-desarrollo-de-sistemas/tema-07.md#10-desarrollo-en-servidor-y-lenguajes-de-script) · [INAP · 2021-11-06 · pregunta 50](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · C
+
+Los comentarios XML se delimitan con `<!-- y -->`; no se permite una secuencia interna de dos guiones. [Bloque III, tema 7, § 5](../../bloque-03-desarrollo-de-sistemas/tema-07.md#5-xml-sintaxis-y-namespaces) · [INAP · 2021-11-06 · pregunta 52](../../examenes/tai-l-2021.json).
+
+## Pregunta 104 · B
+
+JavaScript trata las funciones como valores de primera clase: se pueden almacenar, pasar y devolver. [Bloque III, tema 7, § 9](../../bloque-03-desarrollo-de-sistemas/tema-07.md#9-navegadores-y-javascript) · [INAP · 2021-11-06 · reserva 5](../../examenes/tai-l-2021.json).
+
+## Pregunta 105 · C
+
+Gecko es el motor de renderizado de Firefox desarrollado por Mozilla, distinto de Blink o WebKit. [Bloque III, tema 7, § 9](../../bloque-03-desarrollo-de-sistemas/tema-07.md#9-navegadores-y-javascript) · [INAP · 2023-09-17 · pregunta 53](../../examenes/tai-l-2023.json).
+
+## Pregunta 106 · D
+
+JDBC es una API de Java para acceso a bases de datos, no un framework JavaScript. [Bloque III, tema 7, § 9](../../bloque-03-desarrollo-de-sistemas/tema-07.md#9-navegadores-y-javascript) · [INAP · 2023-09-17 · pregunta 55](../../examenes/tai-l-2023.json).
+
+## Pregunta 107 · A
+
+Go se utiliza para servicios y aplicaciones backend; no está limitado a presentación web. [Bloque III, tema 7, § 10](../../bloque-03-desarrollo-de-sistemas/tema-07.md#10-desarrollo-en-servidor-y-lenguajes-de-script) · [INAP · 2023-09-17 · reserva 4](../../examenes/tai-l-2023.json).
+
+## Pregunta 108 · B
+
+onmouseover es el manejador asociado a la entrada del puntero sobre un elemento; no requiere clic. [Bloque III, tema 7, § 9](../../bloque-03-desarrollo-de-sistemas/tema-07.md#9-navegadores-y-javascript) · [INAP · 2024-12-14 · pregunta 49](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 109 · A
+
+Q equivale a un cuarto de milímetro y es una unidad absoluta de CSS; em, rem y vw son relativas. [Bloque III, tema 7, § 3](../../bloque-03-desarrollo-de-sistemas/tema-07.md#3-css-reglas-selectores-y-cascada) · [INAP · 2024-12-14 · reserva 4](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 110 · D
+
+Un documento XML bien formado tiene exactamente un elemento raíz que contiene el resto de elementos. [Bloque III, tema 7, § 5](../../bloque-03-desarrollo-de-sistemas/tema-07.md#5-xml-sintaxis-y-namespaces) · [INAP · 2026-05-23 · pregunta 53](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 111 · D
+
+jQuery es una biblioteca de JavaScript para manipulación del DOM, eventos y otras tareas, no un lenguaje. [Bloque III, tema 7, § 9](../../bloque-03-desarrollo-de-sistemas/tema-07.md#9-navegadores-y-javascript) · [INAP · 2026-07-24 · pregunta 48](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 112 · C
+
+La igualdad débil == en JavaScript convierte tipos: 123 == '123' es verdadero; === sería falso. [Bloque III, tema 7, § 9](../../bloque-03-desarrollo-de-sistemas/tema-07.md#9-navegadores-y-javascript) · [INAP · 2026-07-24 · pregunta 50](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 113 · B
+
+JavaScript y Java son lenguajes diferentes; JavaScript está normalizado por ECMAScript y no forma parte de la plataforma Java. [Bloque III, tema 7, § 9](../../bloque-03-desarrollo-de-sistemas/tema-07.md#9-navegadores-y-javascript) · [INAP · 2026-07-24 · pregunta 52](../../examenes/tai-l-2026-extraordinario.json).

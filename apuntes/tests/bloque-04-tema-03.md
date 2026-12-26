@@ -704,32 +704,105 @@
 - c) 465
 - d) 587
 
+**101.** Considerando que tanto en el punto de origen como en el punto de destino disponemos de un ordenador de usuario con un cliente de correo electrónico instalado y un servidor de correo electrónico, ¿qué papel juegan los protocolos SMTP, POP3 e IMAP durante el envío de uno de estos correos electrónicos?
+
+- a) SMTP se usa desde el ordenador del usuario de origen al servidor de correo electrónico en el origen. POP3 o IMAP se usan entre el servidor de correo en el origen y el servidor de correo en el destino. SMTP se usa de nuevo entre el servidor de correo de destino y el destinatario, para enviarle el mensaje cuando se conecte.
+- b) POP3 se usa desde el ordenador del usuario de origen al servidor de correo electrónico en el origen. IMAP se usa entre el servidor de correo en el origen y el servidor de correo en el destino. SMTP se usa entre el servidor de correo de destino y el destinatario, para enviarle el mensaje cuando se conecte.
+- c) SMTP se usa desde el ordenador del usuario de origen al servidor de correo electrónico en el origen, así como desde el servidor de origen al servidor de destino. POP3 o IMAP se usan desde el servidor de correo en el destino hasta el ordenador del destinatario, para enviarle el mensaje cuando se conecte.
+- d) POP3 o IMAP se usan desde el ordenador del usuario de origen al servidor de correo electrónico en el origen, así como desde el servidor de origen al servidor de destino. SMTP se usa desde el servidor de correo en el destino hasta el ordenador del destinatario, para enviarle el mensaje cuando se conecte.
+
+**102.** En las arquitecturas de microservicios las funcionalidades se implementan mediante la composición de distintos microservicios. Existen dos estrategias para gestionar esta composición, que son:
+
+- a) Coreografía y orquestación.
+- b) Coreografía y coordinación.
+- c) Coordinación y orquestación.
+- d) Gestión y orquestación.
+
+**103.** Cuál de los siguientes son los objetos básicos de Kubernetes:
+
+- a) Pod, State, Volume, Namespace.
+- b) Pod, Service, Volume, Namespace.
+- c) Job, Service, Volume, Namespace.
+- d) Job, Pod, Volume, Deployment.
+
+**104.** ¿En qué campo del objeto de Kubernetes hay que incluir los valores que permiten identificar unívocamente al objeto?
+
+- a) kind
+- b) spec
+- c) apiVersion
+- d) metadata
+
+**105.** ¿Cuál de los siguientes NO es un protocolo de correo electrónico?
+
+- a) IMAP
+- b) SMTP
+- c) Outlook
+- d) POP3
+
+**106.** ¿Cuál es una ventaja del uso del protocolo IMAP en lugar de POP3?
+
+- a) Permite visualizar los correos directamente en el servidor sin descargarlos.
+- b) Es más sencillo que POP3.
+- c) No requiere autenticación.
+- d) Descarga los correos automáticamente del servidor.
+
+**107.** Señale cuáles de las siguientes son tecnologías relacionadas con la contenerización y la gestión de contenedores:
+
+- a) Docker, Containerd y Podman.
+- b) Docker, CRI-O y nginx.
+- c) Podman, Kubernetes y Ubuntu.
+- d) Docker, Kubernetes y Debian.
+
+**108.** ¿Qué comando de Docker permite crear e iniciar un nuevo contenedor, descargando la imagen si es necesario, y ejecutar en el contenedor un comando especificado?
+
+- a) docker run
+- b) docker start
+- c) docker exec
+- d) docker play
+
+**109.** De los componentes de Kubernetes que forman el plano de control y que toman decisiones globales sobre el clúster, ¿cuál es responsable de decidir en qué nodo debe ejecutarse un Pod basándose en los recursos disponibles?
+
+- a) kube-apiserver
+- b) etcd
+- c) kube-scheduler
+- d) kube-controller-manager
+
+**110.** ¿Qué es Kubernetes?
+
+- a) Un emulador para ejecutar aplicaciones sobre arquitecturas de procesador diferentes.
+- b) Una plataforma de orquestación de contenedores de código abierto.
+- c) Un simulador de carga de bases de datos no relacionales.
+- d) Un sistema de virtualización de contenedores a nivel de sistema operativo.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | C | 26 | B | 51 | D | 76 | B |
-| 2 | D | 27 | A | 52 | A | 77 | D |
-| 3 | D | 28 | B | 53 | D | 78 | C |
-| 4 | B | 29 | D | 54 | A | 79 | C |
-| 5 | B | 30 | D | 55 | B | 80 | C |
-| 6 | D | 31 | C | 56 | C | 81 | A |
-| 7 | D | 32 | B | 57 | C | 82 | B |
-| 8 | C | 33 | D | 58 | C | 83 | B |
-| 9 | A | 34 | D | 59 | A | 84 | C |
-| 10 | A | 35 | B | 60 | D | 85 | C |
-| 11 | B | 36 | B | 61 | C | 86 | B |
-| 12 | C | 37 | B | 62 | D | 87 | C |
-| 13 | D | 38 | C | 63 | C | 88 | B |
-| 14 | A | 39 | B | 64 | A | 89 | C |
-| 15 | D | 40 | A | 65 | C | 90 | B |
-| 16 | C | 41 | B | 66 | C | 91 | A |
-| 17 | B | 42 | B | 67 | B | 92 | A |
-| 18 | A | 43 | C | 68 | D | 93 | D |
-| 19 | D | 44 | B | 69 | C | 94 | B |
-| 20 | D | 45 | B | 70 | C | 95 | D |
-| 21 | A | 46 | D | 71 | B | 96 | A |
-| 22 | A | 47 | B | 72 | B | 97 | D |
-| 23 | D | 48 | B | 73 | B | 98 | D |
-| 24 | D | 49 | C | 74 | D | 99 | A |
-| 25 | B | 50 | A | 75 | B | 100 | B |
+| 1 | C | 29 | D | 57 | C | 85 | C |
+| 2 | D | 30 | D | 58 | C | 86 | B |
+| 3 | D | 31 | C | 59 | A | 87 | C |
+| 4 | B | 32 | B | 60 | D | 88 | B |
+| 5 | B | 33 | D | 61 | C | 89 | C |
+| 6 | D | 34 | D | 62 | D | 90 | B |
+| 7 | D | 35 | B | 63 | C | 91 | A |
+| 8 | C | 36 | B | 64 | A | 92 | A |
+| 9 | A | 37 | B | 65 | C | 93 | D |
+| 10 | A | 38 | C | 66 | C | 94 | B |
+| 11 | B | 39 | B | 67 | B | 95 | D |
+| 12 | C | 40 | A | 68 | D | 96 | A |
+| 13 | D | 41 | B | 69 | C | 97 | D |
+| 14 | A | 42 | B | 70 | C | 98 | D |
+| 15 | D | 43 | C | 71 | B | 99 | A |
+| 16 | C | 44 | B | 72 | B | 100 | B |
+| 17 | B | 45 | B | 73 | B | 101 | C |
+| 18 | A | 46 | D | 74 | D | 102 | A |
+| 19 | D | 47 | B | 75 | B | 103 | B |
+| 20 | D | 48 | B | 76 | B | 104 | D |
+| 21 | A | 49 | C | 77 | D | 105 | C |
+| 22 | A | 50 | A | 78 | C | 106 | A |
+| 23 | D | 51 | D | 79 | C | 107 | A |
+| 24 | D | 52 | A | 80 | C | 108 | A |
+| 25 | B | 53 | D | 81 | A | 109 | C |
+| 26 | B | 54 | A | 82 | B | 110 | B |
+| 27 | A | 55 | B | 83 | B |  |  |
+| 28 | B | 56 | C | 84 | C |  |  |

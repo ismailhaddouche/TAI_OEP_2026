@@ -401,3 +401,35 @@ En half-duplex los dos extremos pueden transmitir y recibir, tomando turnos. Sol
 ## Pregunta 100 · C
 
 Un TPS (Transaction Processing System) registra y procesa transacciones de la actividad diaria. Los pedidos, cobros y movimientos de inventario son ejemplos de operaciones que puede atender. [Bloque II, tema 1, § 4.4](../../bloque-02-tecnologia-basica/tema-01.md#44-tipos-de-sistemas-de-información).
+
+## Pregunta 101 · A
+
+ARM pertenece a la familia de arquitecturas RISC, con instrucciones y modelo de ejecución propios. [Bloque II, tema 1, § 5](../../bloque-02-tecnologia-basica/tema-01.md#5-arquitectura-de-ordenadores) · [INAP · 2021-11-06 · pregunta 25](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · B
+
+Harvard separa memoria e interfaces de datos e instrucciones; von Neumann comparte memoria principal. [Bloque II, tema 1, § 5](../../bloque-02-tecnologia-basica/tema-01.md#5-arquitectura-de-ordenadores) · [INAP · 2021-11-06 · reserva 1](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · B
+
+La ALU es la unidad aritmético-lógica integrada en la CPU. [Bloque II, tema 1, § 5](../../bloque-02-tecnologia-basica/tema-01.md#5-arquitectura-de-ordenadores) · [INAP · 2023-09-17 · pregunta 24](../../examenes/tai-l-2023.json).
+
+## Pregunta 104 · B
+
+Flynn clasifica arquitecturas por número de flujos de instrucciones y datos: SISD, SIMD, MISD y MIMD. [Bloque II, tema 1, § 5](../../bloque-02-tecnologia-basica/tema-01.md#5-arquitectura-de-ordenadores) · [INAP · 2024-12-14 · pregunta 19](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 105 · C
+
+El sistema hexadecimal usa 0–9 y A–F; ACCEDA contiene exclusivamente esos símbolos. [Bloque II, tema 1, § 2](../../bloque-02-tecnologia-basica/tema-01.md#2-representación-de-la-información) · [INAP · 2024-12-14 · pregunta 20](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 106 · A
+
+La caché L1 se encuentra dentro del núcleo, tiene baja latencia y suele ser menor que L2 y L3. [Bloque II, tema 1, § 6](../../bloque-02-tecnologia-basica/tema-01.md#6-organización-y-direccionamiento-de-la-memoria) · [INAP · 2026-05-23 · pregunta 23](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 107 · D
+
+Los buses trasladan datos, direcciones y señales de control entre los componentes. [Bloque II, tema 1, § 7](../../bloque-02-tecnologia-basica/tema-01.md#7-buses-y-gestión-de-entradasalida) · [INAP · 2026-05-23 · pregunta 24](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 108 · C
+
+El IR (Instruction Register) conserva la instrucción que la unidad de control decodifica o ejecuta. [Bloque II, tema 1, § 5](../../bloque-02-tecnologia-basica/tema-01.md#5-arquitectura-de-ordenadores) · [INAP · 2026-07-24 · pregunta 21](../../examenes/tai-l-2026-extraordinario.json).

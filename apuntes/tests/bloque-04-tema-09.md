@@ -704,32 +704,105 @@
 - c) Honeynet.
 - d) Backbone.
 
+**101.** En relación con las VPN de nivel de enlace, ¿cuál de los siguientes protocolos NO se utiliza para la implementación de dicha VPN?
+
+- a) PPTP (Point-to-Point Tunneling Protocol).
+- b) L2F (Layer Two Forwarding).
+- c) L2TP (Layer Two Tunneling Protocol).
+- d) P2TP (Point two Tunneling Protocol).
+
+**102.** ¿Qué es un portal cautivo?
+
+- a) Un sitio web bloqueado por un ransomware, cuyo acceso no se recupera hasta que se paga un rescate.
+- b) Una página o aplicación web con acceso limitado, generalmente en fase de pruebas como paso previo a ponerse en producción.
+- c) Un sitio web que no cumple los criterios del nivel AA de WCAG.
+- d) Una página web que gestiona el acceso de los usuarios a una red, generalmente inalámbrica.
+
+**103.** Entre los protocolos que puede usar una VPN para proporcionar cifrado NO se encuentra:
+
+- a) PPTP/MPPE
+- b) IPSec
+- c) L2TP/IPSec
+- d) KSEC 1.1
+
+**104.** Indique cuáles son los diferentes tipos de configuración contemplados para WPS:
+
+- a) PIN, PBC, USB
+- b) PIN, NFC, USB
+- c) PIN, USB
+- d) PIN, PBC, NFC, USB
+
+**105.** ¿Cuál de los siguientes ataques consiste en suplantar a una entidad legítima por medio de llamadas telefónicas?
+
+- a) Pharming.
+- b) Smishing.
+- c) Vishing.
+- d) Whaling.
+
+**106.** La creación de un señuelo atractivo para potenciales atacantes con el objetivo de aprender sus ataques y poder prevenirlos o defenderlos en el futuro se hace mediante un:
+
+- a) IPS.
+- b) SIEM.
+- c) IDS.
+- d) Honeypot.
+
+**107.** Dentro de las amenazas dirigidas al puesto del usuario, ¿en qué consiste la técnica de "Pharming" para la obtención ilícita de credenciales?
+
+- a) En la alteración del proceso de resolución de nombres (fichero hosts o caché DNS) para redirigir al usuario a una página web falsa, incluso si este escribe la dirección correcta en el navegador.
+- b) En el envío masivo de correos electrónicos suplantando la identidad de una entidad financiera para que el usuario pinche en un enlace malicioso.
+- c) En la instalación de un programa malicioso que registra todas las pulsaciones de teclas realizadas en un dispositivo infectado.
+- d) En el uso de técnicas de ingeniería social telefónica con las que se suplanta la identidad de una empresa, organización o persona de confianza, con el fin de obtener información personal y sensible.
+
+**108.** En el diseño de una arquitectura de red segura, ¿qué configuración perimetral permite aislar los servidores que ofrecen servicios al exterior, impidiendo que una intrusión en estos comprometa directamente la red interna?
+
+- a) La implementación de una red privada virtual (VPN) de acceso remoto para todos los usuarios externos.
+- b) La creación de una zona desmilitarizada (DMZ) mediante el uso de cortafuegos que segmenten el tráfico.
+- c) El uso de un único sistema de detección de intrusiones (IDS) configurado en modo promiscuo en el núcleo de la red.
+- d) La asignación de direcciones IP públicas directamente a los terminales de los usuarios internos.
+
+**109.** Según las recomendaciones del CCN-CERT sobre seguridad en redes privadas virtuales, ¿qué nombre recibe el túnel de red seguro que opera en la capa de red y que se implementa como un kernel de interfaz virtual de red para Linux?
+
+- a) MACsec.
+- b) IKEV2.
+- c) EAPoL.
+- d) WireGuard.
+
+**110.** Señale cuál es un estándar que especifica un conjunto de protocolos que proporcionan medidas de seguridad para la protección de los datos en la capa de enlace de redes de área local tipo Ethernet, conocido como MAC Security:
+
+- a) IEEE 802.1AE
+- b) IEEE 802.1AP
+- c) IEEE 802.1AF
+- d) IEEE 802.1AZ
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | D | 26 | B | 51 | D | 76 | C |
-| 2 | B | 27 | D | 52 | C | 77 | B |
-| 3 | B | 28 | B | 53 | B | 78 | B |
-| 4 | C | 29 | D | 54 | C | 79 | B |
-| 5 | B | 30 | B | 55 | D | 80 | D |
-| 6 | B | 31 | D | 56 | C | 81 | B |
-| 7 | B | 32 | D | 57 | B | 82 | B |
-| 8 | C | 33 | C | 58 | B | 83 | C |
-| 9 | B | 34 | A | 59 | A | 84 | A |
-| 10 | C | 35 | B | 60 | C | 85 | B |
-| 11 | B | 36 | B | 61 | B | 86 | C |
-| 12 | D | 37 | C | 62 | D | 87 | C |
-| 13 | C | 38 | B | 63 | D | 88 | B |
-| 14 | D | 39 | C | 64 | A | 89 | A |
-| 15 | B | 40 | A | 65 | D | 90 | B |
-| 16 | C | 41 | D | 66 | A | 91 | B |
-| 17 | A | 42 | A | 67 | D | 92 | D |
-| 18 | D | 43 | A | 68 | A | 93 | A |
-| 19 | B | 44 | C | 69 | A | 94 | D |
-| 20 | B | 45 | B | 70 | D | 95 | B |
-| 21 | C | 46 | D | 71 | D | 96 | B |
-| 22 | C | 47 | C | 72 | B | 97 | A |
-| 23 | D | 48 | D | 73 | C | 98 | C |
-| 24 | D | 49 | B | 74 | A | 99 | C |
-| 25 | D | 50 | C | 75 | B | 100 | C |
+| 1 | D | 29 | D | 57 | B | 85 | B |
+| 2 | B | 30 | B | 58 | B | 86 | C |
+| 3 | B | 31 | D | 59 | A | 87 | C |
+| 4 | C | 32 | D | 60 | C | 88 | B |
+| 5 | B | 33 | C | 61 | B | 89 | A |
+| 6 | B | 34 | A | 62 | D | 90 | B |
+| 7 | B | 35 | B | 63 | D | 91 | B |
+| 8 | C | 36 | B | 64 | A | 92 | D |
+| 9 | B | 37 | C | 65 | D | 93 | A |
+| 10 | C | 38 | B | 66 | A | 94 | D |
+| 11 | B | 39 | C | 67 | D | 95 | B |
+| 12 | D | 40 | A | 68 | A | 96 | B |
+| 13 | C | 41 | D | 69 | A | 97 | A |
+| 14 | D | 42 | A | 70 | D | 98 | C |
+| 15 | B | 43 | A | 71 | D | 99 | C |
+| 16 | C | 44 | C | 72 | B | 100 | C |
+| 17 | A | 45 | B | 73 | C | 101 | D |
+| 18 | D | 46 | D | 74 | A | 102 | D |
+| 19 | B | 47 | C | 75 | B | 103 | D |
+| 20 | B | 48 | D | 76 | C | 104 | D |
+| 21 | C | 49 | B | 77 | B | 105 | C |
+| 22 | C | 50 | C | 78 | B | 106 | D |
+| 23 | D | 51 | D | 79 | B | 107 | A |
+| 24 | D | 52 | C | 80 | D | 108 | B |
+| 25 | D | 53 | B | 81 | B | 109 | D |
+| 26 | B | 54 | C | 82 | B | 110 | A |
+| 27 | D | 55 | D | 83 | C |  |  |
+| 28 | B | 56 | C | 84 | A |  |  |

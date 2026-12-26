@@ -704,32 +704,105 @@
 - c) 2049.
 - d) 139.
 
+**101.** En Linux, ¿cuál de las siguientes opciones utilizaría para conocer qué puertos tiene abiertos un servidor?
+
+- a) ntpq
+- b) ntport
+- c) nmap
+- d) traceroute
+
+**102.** ¿Cuál es la última versión del protocolo de administración de red SNMP?
+
+- a) SNMP v2
+- b) SNMP v3
+- c) SNMP v4
+- d) SNMP v5
+
+**103.** De los siguientes protocolos, ¿cuál se utiliza para administrar dispositivos de una red?
+
+- a) SMTP
+- b) DNS
+- c) FTP
+- d) CMIP
+
+**104.** ¿Cuál es el comando usado por el administrador SNMP que se utiliza para recuperar datos voluminosos de una tabla MIB grande?
+
+- a) GET
+- b) GET BULK
+- c) GET NEXT
+- d) GET RESPONSE
+
+**105.** Al administrar la seguridad de usuarios en Windows Server, ¿qué objeto de Directorio Activo (AD) permite aplicar políticas de contraseña diferentes a usuarios o grupos específicos dentro de un mismo dominio?
+
+- a) Password Settings Object (PSO).
+- b) Group Policy Container (GPC).
+- c) Fine-Grained Schema Object (FGSO).
+- d) Account Lockout Controller (ALC).
+
+**106.** Dentro de la administración de seguridad en switches, ¿en qué consiste una dirección MAC de tipo "sticky"?
+
+- a) Es una dirección aprendida dinámicamente que se convierte en parte de la configuración en ejecución y puede guardarse de forma permanente.
+- b) Es una dirección que se borra automáticamente de la tabla de direcciones tras un reinicio del dispositivo.
+- c) Es una dirección a través de la cual, si se recibe una BPDU cualquiera, el puerto se apaga automáticamente.
+- d) Es una dirección que permite al puerto del switch entrar en modo "forwarding" ignorando el protocolo Spanning Tree.
+
+**107.** ¿Qué es Active Directory Domain Services (AD DS) en el ecosistema Windows Server?
+
+- a) Un mecanismo para implementar la protección y verificación de integridad del sistema de archivos.
+- b) Un servicio que almacena información sobre los objetos de la red y facilita a los administradores y usuarios la búsqueda y uso.
+- c) Un dispositivo físico de seguridad diseñado para el control de acceso de los usuarios a las distintas aplicaciones, sistemas, recursos y dispositivos.
+- d) Una herramienta integrada en el sistema operativo para la monitorización de las acciones del usuario y administradores.
+
+**108.** Señale cuál de las siguientes es una plataforma integrada para monitorización y seguridad entre cuyos servicios está la monitorización del rendimiento de aplicaciones:
+
+- a) Datadog.
+- b) Voldemort.
+- c) Atohalan.
+- d) Cockroach.
+
+**109.** ¿Cuál de las siguientes soluciones de gestión de dispositivos móviles es exclusiva para dispositivos Apple?
+
+- a) Citrix Endpoint Management.
+- b) Miradore.
+- c) Jamf Now.
+- d) Scalefusion.
+
+**110.** La gestión de una red de comunicaciones, según el modelo OSI, puede descomponerse en cinco áreas funcionales conocidas por el acrónimo FCAPS. Señale cuál NO es una de ellas:
+
+- a) Gestión de Fallos (Fault).
+- b) Gestión del Almacenamiento (Storage).
+- c) Gestión de la Configuración (Configuration).
+- d) Gestión del Rendimiento (Performance).
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | C | 26 | C | 51 | C | 76 | A |
-| 2 | C | 27 | A | 52 | A | 77 | D |
-| 3 | D | 28 | C | 53 | A | 78 | C |
-| 4 | C | 29 | A | 54 | C | 79 | A |
-| 5 | D | 30 | C | 55 | C | 80 | D |
-| 6 | A | 31 | B | 56 | B | 81 | D |
-| 7 | A | 32 | C | 57 | B | 82 | A |
-| 8 | C | 33 | C | 58 | C | 83 | A |
-| 9 | D | 34 | B | 59 | D | 84 | C |
-| 10 | C | 35 | D | 60 | D | 85 | B |
-| 11 | B | 36 | A | 61 | B | 86 | B |
-| 12 | C | 37 | A | 62 | C | 87 | C |
-| 13 | B | 38 | B | 63 | A | 88 | A |
-| 14 | D | 39 | C | 64 | C | 89 | C |
-| 15 | D | 40 | B | 65 | B | 90 | A |
-| 16 | B | 41 | D | 66 | B | 91 | C |
-| 17 | C | 42 | D | 67 | B | 92 | A |
-| 18 | D | 43 | B | 68 | B | 93 | B |
-| 19 | D | 44 | A | 69 | C | 94 | A |
-| 20 | D | 45 | B | 70 | A | 95 | D |
-| 21 | D | 46 | A | 71 | C | 96 | C |
-| 22 | A | 47 | C | 72 | B | 97 | A |
-| 23 | D | 48 | A | 73 | C | 98 | D |
-| 24 | C | 49 | D | 74 | B | 99 | D |
-| 25 | C | 50 | A | 75 | B | 100 | A |
+| 1 | C | 29 | A | 57 | B | 85 | B |
+| 2 | C | 30 | C | 58 | C | 86 | B |
+| 3 | D | 31 | B | 59 | D | 87 | C |
+| 4 | C | 32 | C | 60 | D | 88 | A |
+| 5 | D | 33 | C | 61 | B | 89 | C |
+| 6 | A | 34 | B | 62 | C | 90 | A |
+| 7 | A | 35 | D | 63 | A | 91 | C |
+| 8 | C | 36 | A | 64 | C | 92 | A |
+| 9 | D | 37 | A | 65 | B | 93 | B |
+| 10 | C | 38 | B | 66 | B | 94 | A |
+| 11 | B | 39 | C | 67 | B | 95 | D |
+| 12 | C | 40 | B | 68 | B | 96 | C |
+| 13 | B | 41 | D | 69 | C | 97 | A |
+| 14 | D | 42 | D | 70 | A | 98 | D |
+| 15 | D | 43 | B | 71 | C | 99 | D |
+| 16 | B | 44 | A | 72 | B | 100 | A |
+| 17 | C | 45 | B | 73 | C | 101 | C |
+| 18 | D | 46 | A | 74 | B | 102 | B |
+| 19 | D | 47 | C | 75 | B | 103 | D |
+| 20 | D | 48 | A | 76 | A | 104 | B |
+| 21 | D | 49 | D | 77 | D | 105 | A |
+| 22 | A | 50 | A | 78 | C | 106 | A |
+| 23 | D | 51 | C | 79 | A | 107 | B |
+| 24 | C | 52 | A | 80 | D | 108 | A |
+| 25 | C | 53 | A | 81 | D | 109 | C |
+| 26 | C | 54 | C | 82 | A | 110 | B |
+| 27 | A | 55 | C | 83 | A |  |  |
+| 28 | C | 56 | B | 84 | C |  |  |

@@ -401,3 +401,47 @@ FHSS extiende el espectro mediante saltos de frecuencia; DSSS usa una secuencia 
 ## Pregunta 100 · D
 
 Los grupos hidroxilo (OH) absorben luz en determinadas longitudes de onda de la fibra de sílice. El aumento de atenuación alrededor de 1 383 nm se conoce como pico de agua. [Bloque IV, tema 6, § 2.4](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#24-fibra-óptica).
+
+## Pregunta 101 · B
+
+WEP tiene fallos criptográficos conocidos y no ofrece seguridad superior a WPA2. [Bloque IV, tema 6, § 7](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#7-comunicaciones-inalámbricas) · [INAP · 2021-11-06 · pregunta 70](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · A
+
+Wi-Fi 6 corresponde a IEEE 802.11ax; Wi-Fi 6E extiende su uso a 6 GHz. [Bloque IV, tema 6, § 7](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#7-comunicaciones-inalámbricas) · [INAP · 2021-11-06 · pregunta 71](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · C
+
+Una scatternet integra varias piconets Bluetooth mediante dispositivos que participan en más de una. [Bloque IV, tema 6, § 7](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#7-comunicaciones-inalámbricas) · [INAP · 2021-11-06 · pregunta 79](../../examenes/tai-l-2021.json).
+
+## Pregunta 104 · A
+
+Un router opera en la capa de red y reenvía paquetes entre redes IP. [Bloque IV, tema 6, § 4](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#4-equipos-terminales-e-interconexión) · [INAP · 2023-09-17 · pregunta 71](../../examenes/tai-l-2023.json).
+
+## Pregunta 105 · B
+
+ITU (UIT) es el organismo especializado de Naciones Unidas en telecomunicaciones. [Bloque IV, tema 6, § 1](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#1-fundamentos-de-las-comunicaciones) · [INAP · 2023-09-17 · pregunta 75](../../examenes/tai-l-2023.json).
+
+## Pregunta 106 · A
+
+IEEE 802.11 comprende la familia de estándares de redes locales inalámbricas. [Bloque IV, tema 6, § 7](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#7-comunicaciones-inalámbricas) · [INAP · 2024-12-14 · pregunta 66](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 107 · B
+
+Bluetooth LE es una tecnología de corto alcance y bajo consumo; no una LPWAN como LoRaWAN o Sigfox. [Bloque IV, tema 6, § 7](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#7-comunicaciones-inalámbricas) · [INAP · 2024-12-14 · pregunta 71](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 108 · C
+
+La conmutación de circuitos reserva un camino o recursos dedicados durante la comunicación; en paquetes se comparte capacidad. [Bloque IV, tema 6, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#5-redes-de-comunicaciones) · [INAP · 2026-05-23 · pregunta 72](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 109 · D
+
+Bluetooth LE Extended Advertising puede utilizar los tres canales primarios y los 37 secundarios, hasta 40 canales. [Bloque IV, tema 6, § 7](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#7-comunicaciones-inalámbricas) · [INAP · 2026-05-23 · reserva 5](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 110 · A
+
+VPLS ofrece una LAN Ethernet virtual multipunto sobre una red de proveedor, compartiendo dominio de difusión. [Bloque IV, tema 6, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#5-redes-de-comunicaciones) · [INAP · 2026-07-24 · pregunta 69](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 111 · D
+
+QSFP+ agrupa cuatro canales de 10 Gbit/s para enlaces Ethernet de 40 Gbit/s. [Bloque IV, tema 6, § 2](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#2-medios-de-transmisión) · [INAP · 2026-07-24 · pregunta 80](../../examenes/tai-l-2026-extraordinario.json).

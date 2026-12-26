@@ -704,32 +704,141 @@
 - c) La cabecera IPv4.
 - d) La cabecera y toda la carga útil.
 
+**101.** De los siguientes protocolos de enrutamiento, ¿cuál utiliza un algoritmo de vector de distancia?
+
+- a) OSPF
+- b) IGRP
+- c) IS-IS
+- d) OLSR
+
+**102.** En relación a TCP y UDP indique cuál de las siguientes características NO es correcta:
+
+- a) TCP es fiable.
+- b) UDP obliga al nivel de red a verificar que el envío es correcto.
+- c) TCP trabaja con un flujo de bytes.
+- d) UDP es un protocolo sin conexión.
+
+**103.** ¿Cuál es el prefijo de dirección de Multicast en IPv6?
+
+- a) ::1/128
+- b) 224.0.0.0/4
+- c) FF00::/8
+- d) FC00::/7
+
+**104.** Seleccione la respuesta correcta sobre los niveles y servicios del modelo OSI:
+
+- a) El modelo OSI se compone de 7 niveles, pero se pude asimilar a un modelo de referencia simplificado de solamente 2 niveles: TCP (Niveles 1 a 4) e IP (Niveles 5, 6 y 7).
+- b) Las entidades en un nivel N+1 ofrecen servicios que son utilizados por las entidades del nivel N.
+- c) Un servicio confirmado utiliza las 4 primitivas de comunicación entre capas: Request, Indication, Response, Confirm.
+- d) Un servicio no confirmado utiliza 3 de las 4 primitivas: Request, Indication, Response.
+
+**105.** ¿Qué protocolo hay que utilizar para obtener una dirección física a partir de una dirección lógica?
+
+- a) RARP.
+- b) NAT.
+- c) ARP.
+- d) PAT.
+
+**106.** ¿Cuál de las siguientes respuestas es correcta respecto al modelo OSI de ISO?
+
+- a) Las capas o niveles del modelo OSI son: Física, de red, de transporte, de sesión, de presentación y de aplicación.
+- b) La versión actual del estándar OSI es la ISO/IEC 7498-1:1994.
+- c) La capa de transporte se ocupa, entre otros, de aspectos como el enrutamiento, el reenvío y el direccionamiento a través de una red.
+- d) La capa de sesión a menudo se divide en dos subcapas: la capa de control de acceso a los medios (MAC) y la capa de control de enlace lógico (LLC).
+
+**107.** ¿Cuál es la respuesta correcta con respecto modelo TCP/IP?
+
+- a) La arquitectura TCP/IP tiene cinco capas o niveles: Acceso a red, Internet, Transporte, Sesión y Aplicación.
+- b) TCP y UDP son protocolos de la capa de Internet.
+- c) Telnet es un protocolo de la capa de sesión.
+- d) ICMP es un protocolo de la capa de Internet.
+
+**108.** Relativa al direccionamiento IPv4, indique la respuesta INCORRECTA:
+
+- a) La dirección 172.16.52.63 es una dirección de clase B.
+- b) Las direcciones 192.168.123.71 y 192.168.123.133 con máscara de subred 255.255.255.192 se encuentran en la misma red.
+- c) Las redes de clase A usan una máscara de subred predeterminada de 255.0.0.0.
+- d) En las redes clase C se permite direccionar 254 equipos como máximo.
+
+**109.** Dentro del modelo de referencia OSI, ¿qué capa tiene como función principal la negociación de la sintaxis de transferencia y la aplicación de transformaciones de datos tales como el cifrado y la compresión?
+
+- a) Capa de sesión.
+- b) Capa de presentación.
+- c) Capa de aplicación.
+- d) Capa de transporte.
+
+**110.** Dada la red 10.0.0.0/8, se necesitan crear 600 subredes. ¿Cuál es la máscara de subred mínima que satisface este requisito?
+
+- a) /17
+- b) /18
+- c) /16
+- d) /19
+
+**111.** Según establece la RFC 8200, ¿cuál es el propósito del campo "Hop Limit" en la cabecera fija de IPv6?
+
+- a) Determinar la prioridad de la calidad de servicio (QoS) del paquete.
+- b) Indicar el número máximo de saltos que un paquete puede dar antes de ser descartado.
+- c) Especificar el tamaño total de la carga útil del paquete.
+- d) Identificar el tipo de cabecera de extensión que sigue a la cabecera fija.
+
+**112.** El protocolo SIP (Session Initiation Protocol) utiliza por defecto el puerto:
+
+- a) Solo 5060 UDP.
+- b) Solo 6050 UDP.
+- c) 5060 tanto en TCP como en UDP.
+- d) 6050 tanto en TCP como en UDP.
+
+**113.** Señale la respuesta correcta con respecto a CG-NAT:
+
+- a) Es una solución de los operadores que hace que muchos clientes se conecten a Internet utilizando la misma dirección IPv4.
+- b) Es una solución que hace que muchos clientes que se conectan a Internet utilicen varias direcciones IP.
+- c) Es una solución que permite la asignación de varias direcciones IP privadas a una dirección IP pública entre direcciones locales y globales.
+- d) Es una solución que permite la creación de una red de área extensa definida por software.
+
+**114.** De entre las siguientes direcciones IPv4, ¿cuál es la que pertenece a la Clase A?
+
+- a) 2.17.39.162
+- b) 142.250.200.131
+- c) 239.255.255.255
+- d) 192.168.0.59
+
+**115.** ¿Qué protocolo usa por defecto el puerto TCP/23?
+
+- a) FTP.
+- b) SMTP.
+- c) SSH.
+- d) TELNET.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | A | 26 | C | 51 | A | 76 | A |
-| 2 | C | 27 | B | 52 | D | 77 | C |
-| 3 | B | 28 | A | 53 | C | 78 | D |
-| 4 | C | 29 | A | 54 | B | 79 | C |
-| 5 | B | 30 | D | 55 | B | 80 | D |
-| 6 | D | 31 | A | 56 | A | 81 | D |
-| 7 | C | 32 | D | 57 | C | 82 | B |
-| 8 | D | 33 | B | 58 | A | 83 | C |
-| 9 | C | 34 | D | 59 | B | 84 | B |
-| 10 | C | 35 | B | 60 | A | 85 | A |
-| 11 | C | 36 | A | 61 | B | 86 | C |
-| 12 | D | 37 | A | 62 | C | 87 | A |
-| 13 | A | 38 | D | 63 | A | 88 | D |
-| 14 | A | 39 | C | 64 | A | 89 | D |
-| 15 | C | 40 | B | 65 | C | 90 | D |
-| 16 | A | 41 | C | 66 | C | 91 | C |
-| 17 | A | 42 | A | 67 | C | 92 | A |
-| 18 | A | 43 | D | 68 | B | 93 | B |
-| 19 | B | 44 | D | 69 | B | 94 | D |
-| 20 | B | 45 | A | 70 | A | 95 | D |
-| 21 | C | 46 | C | 71 | C | 96 | C |
-| 22 | D | 47 | C | 72 | D | 97 | A |
-| 23 | A | 48 | B | 73 | A | 98 | B |
-| 24 | B | 49 | B | 74 | B | 99 | C |
-| 25 | B | 50 | D | 75 | C | 100 | C |
+| 1 | A | 30 | D | 59 | B | 88 | D |
+| 2 | C | 31 | A | 60 | A | 89 | D |
+| 3 | B | 32 | D | 61 | B | 90 | D |
+| 4 | C | 33 | B | 62 | C | 91 | C |
+| 5 | B | 34 | D | 63 | A | 92 | A |
+| 6 | D | 35 | B | 64 | A | 93 | B |
+| 7 | C | 36 | A | 65 | C | 94 | D |
+| 8 | D | 37 | A | 66 | C | 95 | D |
+| 9 | C | 38 | D | 67 | C | 96 | C |
+| 10 | C | 39 | C | 68 | B | 97 | A |
+| 11 | C | 40 | B | 69 | B | 98 | B |
+| 12 | D | 41 | C | 70 | A | 99 | C |
+| 13 | A | 42 | A | 71 | C | 100 | C |
+| 14 | A | 43 | D | 72 | D | 101 | B |
+| 15 | C | 44 | D | 73 | A | 102 | B |
+| 16 | A | 45 | A | 74 | B | 103 | C |
+| 17 | A | 46 | C | 75 | C | 104 | C |
+| 18 | A | 47 | C | 76 | A | 105 | C |
+| 19 | B | 48 | B | 77 | C | 106 | B |
+| 20 | B | 49 | B | 78 | D | 107 | D |
+| 21 | C | 50 | D | 79 | C | 108 | B |
+| 22 | D | 51 | A | 80 | D | 109 | B |
+| 23 | A | 52 | D | 81 | D | 110 | B |
+| 24 | B | 53 | C | 82 | B | 111 | B |
+| 25 | B | 54 | B | 83 | C | 112 | C |
+| 26 | C | 55 | B | 84 | B | 113 | A |
+| 27 | B | 56 | A | 85 | A | 114 | A |
+| 28 | A | 57 | C | 86 | C | 115 | D |
+| 29 | A | 58 | A | 87 | A |  |  |

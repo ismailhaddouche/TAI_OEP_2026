@@ -401,3 +401,55 @@ En Oracle Database 19c, `BOOLEAN` se puede declarar en PL/SQL. Esa disponibilida
 ## Pregunta 100 · A
 
 `PRAGMA EXCEPTION_INIT` vincula el nombre de una excepción declarada en PL/SQL con un código de error de Oracle. Después se puede usar ese nombre en un manejador `WHEN`. [Oracle 19c, EXCEPTION_INIT](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/EXCEPTION_INIT-pragma.html) · [Bloque III, tema 3, § 9.5](../../bloque-03-desarrollo-de-sistemas/tema-03.md#95-cursores-y-excepciones-en-plsql).
+
+## Pregunta 101 · D
+
+BEFORE UPDATE OF Salario ON Empleados es el inicio del disparador que vigila actualizaciones de ese campo. [Bloque III, tema 3, § 10](../../bloque-03-desarrollo-de-sistemas/tema-03.md#10-disparadores) · [INAP · 2021-11-06 · pregunta 42](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · A
+
+SAVEPOINT crea un punto dentro de una transacción al que se puede regresar con ROLLBACK TO sin revertir todo. [Bloque III, tema 3, § 7](../../bloque-03-desarrollo-de-sistemas/tema-03.md#7-manipulación-de-datos-y-transacciones) · [INAP · 2021-11-06 · pregunta 43](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · A
+
+DELETE elimina filas; DROP elimina objetos o estructuras como una tabla o una base de datos. [Bloque III, tema 3, § 7](../../bloque-03-desarrollo-de-sistemas/tema-03.md#7-manipulación-de-datos-y-transacciones) · [INAP · 2023-09-17 · pregunta 22](../../examenes/tai-l-2023.json).
+
+## Pregunta 104 · B
+
+Las anomalías normalizadas incluyen lecturas sucias, no repetibles y fantasma; lecturas hundidas no es una de ellas. [Bloque III, tema 3, § 7](../../bloque-03-desarrollo-de-sistemas/tema-03.md#7-manipulación-de-datos-y-transacciones) · [INAP · 2023-09-17 · pregunta 42](../../examenes/tai-l-2023.json).
+
+## Pregunta 105 · B
+
+DELETE elimina datos conservando la definición de tabla, a diferencia de DROP TABLE. [Bloque III, tema 3, § 7](../../bloque-03-desarrollo-de-sistemas/tema-03.md#7-manipulación-de-datos-y-transacciones) · [INAP · 2023-09-17 · pregunta 43](../../examenes/tai-l-2023.json).
+
+## Pregunta 106 · C
+
+DROP TABLE elimina definición y filas; DELETE elimina filas y mantiene la estructura. [Bloque III, tema 3, § 2](../../bloque-03-desarrollo-de-sistemas/tema-03.md#2-esquema-de-trabajo-y-definición-de-datos) · [INAP · 2024-12-14 · pregunta 38](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 107 · A
+
+DENY en Transact-SQL expresa una denegación explícita de permisos y forma parte del control de acceso DCL. [Bloque III, tema 3, § 8](../../bloque-03-desarrollo-de-sistemas/tema-03.md#8-vistas-índices-permisos-y-acceso-desde-aplicaciones) · [INAP · 2026-05-23 · pregunta 42](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 108 · C
+
+ROLLBACK revierte una transacción desde su inicio o, con la cláusula correspondiente, hasta un SAVEPOINT. [Bloque III, tema 3, § 7](../../bloque-03-desarrollo-de-sistemas/tema-03.md#7-manipulación-de-datos-y-transacciones) · [INAP · 2026-05-23 · pregunta 43](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 109 · D
+
+La sintaxis BEFORE UPDATE ON Departamento identifica el momento y evento del disparador y la tabla. [Bloque III, tema 3, § 10](../../bloque-03-desarrollo-de-sistemas/tema-03.md#10-disparadores) · [INAP · 2026-05-23 · pregunta 44](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 110 · B
+
+SQL Server distingue disparadores DML, DDL y LOGON, vinculados a cambios de datos, estructura e inicio de sesión. [Bloque III, tema 3, § 10](../../bloque-03-desarrollo-de-sistemas/tema-03.md#10-disparadores) · [INAP · 2026-07-24 · pregunta 38](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 111 · A
+
+En ANSI SQL Repeatable Read elimina lecturas sucias y no repetibles, pero puede permitir fantasmas; Serializable también los evita. [Bloque III, tema 3, § 7](../../bloque-03-desarrollo-de-sistemas/tema-03.md#7-manipulación-de-datos-y-transacciones) · [INAP · 2026-07-24 · pregunta 39](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 112 · D
+
+INSTR busca desde posición 3 la segunda aparición de or: la primera desde allí comienza en 5 y la segunda en 14. [Bloque III, tema 3, § 3](../../bloque-03-desarrollo-de-sistemas/tema-03.md#3-consultas-select-expresiones-y-filtros) · [INAP · 2026-07-24 · pregunta 40](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 113 · A
+
+SQL Server distingue procedimientos definidos por el usuario, temporales, de sistema y extendidos. [Bloque III, tema 3, § 9](../../bloque-03-desarrollo-de-sistemas/tema-03.md#9-procedimientos-y-funciones-almacenadas) · [INAP · 2026-07-24 · reserva 4](../../examenes/tai-l-2026-extraordinario.json).

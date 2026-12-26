@@ -1,6 +1,7 @@
 """Validar el banco Markdown de tests sin dependencias de exportación."""
 from collections import Counter
 from html import unescape
+import json
 from pathlib import Path
 import re
 import sys
@@ -18,6 +19,10 @@ OPCION = re.compile(r"- ([a-d])\)(?:[ \t]+(.*))?")
 CERCA = re.compile(r" {0,3}([~]{3,}|[`]{3,})(.*)")
 CABECERA = ["Pregunta", "Respuesta"] * 4
 SEPARADOR = ["---:", ":---:"] * 4
+ORIGEN_INAP = re.compile(
+    r"\[INAP · (\d{4}-\d{2}-\d{2}) · (pregunta|reserva) (\d+)\]"
+    r"\(\.\./\.\./examenes/(tai-l-[a-z0-9-]+)\.json\)"
+)
 PREGUNTA_ANEXO = re.compile(r"## Pregunta ([1-9]\d*) · ([A-D])")
 ENLACE = re.compile(r"(?<!!)\[([^\]\n]+)\]\(\s*(?:<([^>]+)>|([^\s)]+))\)")
 
@@ -160,7 +165,7 @@ def validar_anexo(ruta, claves):
 
 
 def leer_cuestionario(
-    nombre, fuente, cantidad=100, *, identidad=None, enunciados_banco=None, anexo=None,
+    nombre, fuente, cantidad=None, *, identidad=None, enunciados_banco=None, anexo=None,
 ):
     """Comprobar el inventario de un test; las claves no se juzgan semánticamente."""
     archivo = NOMBRE.fullmatch(nombre)
@@ -209,7 +214,11 @@ def leer_cuestionario(
                 raise ValueError("contenido fuera de un enunciado o tras las alternativas")
             grupos[-1][1].append(linea.rstrip())
 
-    if len(grupos) != cantidad:
+    if cantidad is None:
+        cantidad = len(grupos)
+        if cantidad < 100:
+            raise ValueError(f"se requieren al menos 100 preguntas; encontradas {cantidad}")
+    elif len(grupos) != cantidad:
         raise ValueError(f"se esperaban {cantidad} preguntas; encontradas {len(grupos)}")
     enunciados = {}
     for numero, texto, opciones in grupos:
@@ -228,6 +237,8 @@ def leer_cuestionario(
         if len(fila) != len(CABECERA):
             raise ValueError("fila de soluciones con un número incorrecto de columnas")
         for numero, letra in zip(fila[::2], fila[1::2]):
+            if numero == letra == "":
+                continue
             if not re.fullmatch(r"[1-9]\d*", numero) or letra not in ("A", "B", "C", "D"):
                 raise ValueError("la tabla debe contener números de pregunta y letras A–D")
             if int(numero) in claves:
@@ -236,8 +247,7 @@ def leer_cuestionario(
     if set(claves) != set(range(1, cantidad + 1)):
         raise ValueError("la tabla de soluciones no coincide con las preguntas")
 
-    if cantidad == 100:
-        validar_reparto_claves(claves, 15, 35)
+    validar_reparto_claves(claves, (15 * cantidad + 99) // 100, (35 * cantidad) // 100)
     if anexo is not None:
         validar_anexo(anexo, claves)
     if enunciados_banco is not None:
@@ -253,7 +263,7 @@ def leer_cuestionario(
 
 
 def validar_cuestionario(
-    nombre, fuente, cantidad=100, *, identidad=None, enunciados_banco=None, anexo=None,
+    nombre, fuente, cantidad=None, *, identidad=None, enunciados_banco=None, anexo=None,
 ):
     """Validar el test y devolver la posición de su solucionario para la exportación."""
     final, _, _ = leer_cuestionario(
@@ -289,16 +299,63 @@ def inventario(raiz=ROOT):
     return [(carpeta / nombre, identidades[nombre]) for nombre in sorted(esperado)]
 
 
+def validar_origenes_inap(anexo, grupos, claves, explicaciones, vistos, archivos):
+    """Cotejar las preguntas oficiales de Tests con el archivo histórico, no con una clave provisional."""
+    for numero, enunciado, opciones in grupos:
+        referencias = list(ORIGEN_INAP.finditer(explicaciones[numero]))
+        if not referencias:
+            if "](../../examenes/tai-l-" in explicaciones[numero]:
+                raise ValueError(f"pregunta {numero}: referencia INAP sin fecha, tipo o número válidos")
+            continue
+        if len(referencias) != 1:
+            raise ValueError(f"pregunta {numero}: origen INAP ambiguo")
+        fecha, clase, original, examen = referencias[0].groups()
+        original = int(original)
+        tipo = "reservas" if clase == "reserva" else "preguntas"
+        identidad = examen, tipo, original
+        if identidad in vistos:
+            anterior, pregunta = vistos[identidad]
+            raise ValueError(f"pregunta {numero}: origen INAP ya utilizado en {anterior}, pregunta {pregunta}")
+        if examen not in archivos:
+            # El anexo se encuentra en apuntes/tests/explicaciones.
+            ruta = anexo.parent.parent.parent / "examenes" / (examen + ".json")
+            archivos[examen] = json.loads(ruta.read_text(encoding="utf-8"))
+        documento = archivos[examen]
+        candidatas = [q for q in documento["primera_parte"][tipo] if q["numero"] == original]
+        if documento["fecha_examen"] != fecha or len(candidatas) != 1:
+            raise ValueError(f"pregunta {numero}: referencia INAP incorrecta")
+        q = candidatas[0]
+        if q["anulada"] or q["respuesta"] != claves[numero].lower():
+            raise ValueError(f"pregunta {numero}: clave oficial alterada o anulada")
+        # El Markdown puede delimitar sintaxis literal con acentos graves.
+        def visible(texto):
+            return " ".join(unescape(texto.replace("`", "")).split())
+        if list(map(visible, opciones)) != [visible(q["opciones"][letra]) for letra in "abcd"]:
+            raise ValueError(f"pregunta {numero}: alternativas oficiales modificadas")
+        texto = visible("\n".join(l for l in enunciado if not CERCA.fullmatch(l)))
+        original_texto = visible(q["enunciado"])
+        # Enunciados genéricos pueden llevar un contexto introductorio; la
+        # pregunta auténtica debe conservarse, salvo la inicial de frase.
+        if not (texto == original_texto or
+                texto.endswith(original_texto[0].lower() + original_texto[1:])):
+            raise ValueError(f"pregunta {numero}: enunciado oficial modificado")
+        vistos[identidad] = (anexo.name, numero)
+
+
 def validar_banco(tests):
     enunciados = {}
+    origenes = {}
+    archivos = {}
     problemas = []
     for ruta, identidad in tests:
         try:
             fuente = ruta.read_text(encoding="utf-8")
             anexo = ruta.parent / "explicaciones" / ruta.name
-            validar_cuestionario(
-                ruta.name, fuente, identidad=identidad, enunciados_banco=enunciados, anexo=anexo,
+            _, grupos, claves = leer_cuestionario(
+                ruta.name, fuente, identidad=identidad, enunciados_banco=enunciados,
             )
+            explicaciones = validar_anexo(anexo, claves)
+            validar_origenes_inap(anexo, grupos, claves, explicaciones, origenes, archivos)
         except (OSError, ValueError) as exc:
             problemas.append(f"{ruta.name}: {exc}")
     return problemas
@@ -314,8 +371,10 @@ def main():
     if problemas:
         print("\n".join(problemas), file=sys.stderr)
         return 1
+    total = sum(len(leer_cuestionario(ruta.name, ruta.read_text(encoding="utf-8"))[1])
+                for ruta, _ in tests)
     print(f"Tests validados: {len(tests)} cuestionarios, {len(tests)} anexos completos "
-          f"y {len(tests) * 100} preguntas con sus claves.")
+          f"y {total} preguntas con sus claves.")
     return 0
 
 

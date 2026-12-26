@@ -704,32 +704,127 @@
 - c) Cinco años y cinco años, respectivamente.
 - d) Diez años y dos años, respectivamente.
 
+**101.** En relación al DNIe v3.0, indique la respuesta correcta:
+
+- a) Contiene dos certificados electrónicos de componentes: uno de Autenticación y otro de Firma.
+- b) La renovación de los certificados incluidos en la tarjeta del DNI electrónico puede realizarse en los Puntos de Actualización del DNIe y a través de Internet.
+- c) Actualmente, los certificados electrónicos de Autenticación y de Firma Electrónica que contiene tienen un plazo de validez de 24 meses.
+- d) El PIN debe tener un mínimo de 8 caracteres y un máximo de 12.
+
+**102.** ¿Qué algoritmos criptográficos soporta el DNIe v3.0?
+
+- a) RSA, PGP y Blowfish.
+- b) RC5 y algoritmo de hash MD5.
+- c) ElGamal, algoritmo de hash MD5 y cifrado simétrico Triple DES.
+- d) RSA, algoritmo de hash SHA-256 y cifrado simétrico Triple DES y AES.
+
+**103.** Con carácter general el documento nacional de identidad tendrá un período de validez, a contar desde la fecha de la expedición o de cada una de sus renovaciones, de:
+
+- a) Dos años cuando el solicitante no haya cumplido los cinco años de edad.
+- b) Cuatro años, cuando el titular haya cumplido los cinco años de edad y no haya alcanzado los treinta al momento de la expedición o renovación.
+- c) Nueve años, cuando el titular haya cumplido los treinta y no haya alcanzado los setenta.
+- d) Permanente cuando el titular haya cumplido los sesenta años.
+
+**104.** De acuerdo con el artículo 4 de la Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza, el periodo de vigencia de los certificados cualificados:
+
+- a) No será superior a 5 años.
+- b) No será superior a 3 años.
+- c) Es ilimitado.
+- d) No será superior a 6 años.
+
+**105.** Seleccione la respuesta INCORRECTA sobre la firma electrónica:
+
+- a) Se llama Co-firma a la firma múltiple en la que todos los firmantes están al mismo nivel y en la que no importa el orden en el que se firma.
+- b) Cuando se firma en formato XAdES (XML Avanzado), el resultado es un fichero de texto XML.
+- c) En el formato XAdES se habla de firmas despegadas (detached), envolventes (enveloping) y envueltas (enveloped) según en qué sitio del propio fichero de firma se guarde el documento original.
+- d) El formato PAdES (Propietario Avanzado) es el formato propio utilizado por Microsoft Office, si bien existe una implementación abierta que se aplica en Open Office.
+
+**106.** La Ley 56/2007, de 28 de diciembre, de Medidas de Impulso de la Sociedad de la Información, ¿qué establece sobre la factura electrónica en el artículo 1?
+
+- a) Los formatos estructurados de las facturas electrónicas permitirán su visualización y emisión en las distintas lenguas oficiales existentes y en inglés, con la finalidad de garantizar los derechos de los usuarios nacionales y extranjeros.
+- b) Los formatos estructurados de las facturas electrónicas permitirán su visualización y emisión en las distintas lenguas oficiales existentes, con la finalidad de garantizar los derechos de los usuarios.
+- c) No trata en ningún artículo sobre la factura electrónica.
+- d) La factura electrónica solo se utilizará en contratación, estando excluida de la justificación de ayudas y subvenciones.
+
+**107.** Indique la respuesta correcta sobre el formato de firma digital CAdES:
+
+- a) Es apropiado para firmar ficheros grandes, especialmente si la firma contiene el documento original.
+- b) Es el formato de firma que utiliza Microsoft Office.
+- c) El resultado es un fichero de texto XML. No es adecuado cuando el fichero original es muy grande.
+- d) Es el formato más adecuado cuando el documento original es un PDF.
+
+**108.** ¿Qué información está almacenada en la zona de seguridad del DNI electrónico, accesible en lectura por el ciudadano en los Puntos de Actualización del DNIe?
+
+- a) El certificado de Firma (No Repudio).
+- b) El certificado de Autenticación (Digital Signature).
+- c) El certificado CA intermedia emisora.
+- d) La imagen de la fotografía.
+
+**109.** De conformidad con el Anexo III del Reglamento 910/2014 del Parlamento Europeo y del Consejo de 23 de julio de 2014 relativo a la identificación electrónica y los servicios de confianza para las transacciones electrónicas en el mercado interior y por la que se deroga la Directiva 1999/93/CE, los certificados cualificados de sello electrónico contendrán:
+
+- a) El nombre o los nombres de dominio explotados por la persona física o jurídica a la que se expida el certificado.
+- b) Al menos, el nombre del creador del sello y, cuando proceda, el número de registro, tal como se recojan en los registros oficiales.
+- c) Los elementos de la dirección, incluyendo al menos la ciudad y el Estado de la persona física o jurídica a quien se expida el certificado, y, cuando proceda, según figure en los registros oficiales.
+- d) Para personas físicas: al menos el nombre de la persona a la que se expida el certificado, o un seudónimo; si se usara un seudónimo, se indicará claramente.
+
+**110.** En relación con el uso de pseudónimos en los certificados cualificados, la Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza, establece que:
+
+- a) Está prohibido el uso de pseudónimos para garantizar la transparencia y la gestión del proceso administrativo.
+- b) El prestador debe revelar la identidad real del titular únicamente si este lo autoriza expresamente.
+- c) El prestador está obligado a revelar la identidad real a solicitud de los órganos judiciales y otras autoridades públicas en el ejercicio de sus funciones.
+- d) Solo los certificados de sello electrónico de persona jurídica admiten pseudónimo.
+
+**111.** En relación con la Agenda España Digital 2026, indique la respuesta correcta:
+
+- a) La Dirección General del Dato es la entidad ejecutora de las iniciativas propuestas en los distintos ejes de acción del Plan de Impulso de los Espacios de Datos Sectoriales.
+- b) Una de las prioridades de la Estrategia de Tecnologías Cuánticas de España es demostrar el impacto de la sensórica y metrología cuánticas.
+- c) La coordinación del Proyecto ALIA está a cargo de la Agencia Española de Supervisión de la Inteligencia Artificial.
+- d) Actúa en dos dimensiones fundamentales: infraestructuras y tecnología, y servicios públicos.
+
+**112.** De acuerdo con el artículo 8 del Reglamento (UE) 910/2014 (eIDAS), un sistema de identificación electrónica notificado, para los medios de identificación electrónica expedidos en virtud del mismo, deberá especificar los niveles de seguridad:
+
+- a) Inseguro, seguro y muy seguro.
+- b) Básico, medio y avanzado.
+- c) Bajo, sustancial y alto.
+- d) Nivel 1, nivel 2 y nivel 3.
+
+**113.** ¿Cuál de las siguientes opciones NO se incluye entre los ejes estratégicos de la Agenda Digital "España Digital 2026"?
+
+- a) Las competencias digitales.
+- b) El eLearning y la Universidad Digital.
+- c) Los derechos digitales.
+- d) La ciberseguridad.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | D | 26 | D | 51 | A | 76 | C |
-| 2 | B | 27 | A | 52 | D | 77 | A |
-| 3 | A | 28 | A | 53 | C | 78 | A |
-| 4 | C | 29 | C | 54 | B | 79 | D |
-| 5 | C | 30 | C | 55 | C | 80 | C |
-| 6 | D | 31 | C | 56 | D | 81 | B |
-| 7 | D | 32 | D | 57 | C | 82 | D |
-| 8 | D | 33 | A | 58 | D | 83 | D |
-| 9 | A | 34 | C | 59 | A | 84 | B |
-| 10 | A | 35 | A | 60 | C | 85 | A |
-| 11 | A | 36 | D | 61 | D | 86 | D |
-| 12 | D | 37 | B | 62 | A | 87 | C |
-| 13 | A | 38 | B | 63 | C | 88 | B |
-| 14 | B | 39 | C | 64 | B | 89 | B |
-| 15 | D | 40 | D | 65 | B | 90 | D |
-| 16 | A | 41 | C | 66 | A | 91 | D |
-| 17 | D | 42 | C | 67 | B | 92 | A |
-| 18 | D | 43 | B | 68 | B | 93 | B |
-| 19 | C | 44 | A | 69 | B | 94 | D |
-| 20 | C | 45 | B | 70 | B | 95 | A |
-| 21 | B | 46 | D | 71 | D | 96 | D |
-| 22 | A | 47 | B | 72 | B | 97 | B |
-| 23 | D | 48 | A | 73 | B | 98 | C |
-| 24 | B | 49 | B | 74 | B | 99 | B |
-| 25 | A | 50 | A | 75 | B | 100 | B |
+| 1 | D | 30 | C | 59 | A | 88 | B |
+| 2 | B | 31 | C | 60 | C | 89 | B |
+| 3 | A | 32 | D | 61 | D | 90 | D |
+| 4 | C | 33 | A | 62 | A | 91 | D |
+| 5 | C | 34 | C | 63 | C | 92 | A |
+| 6 | D | 35 | A | 64 | B | 93 | B |
+| 7 | D | 36 | D | 65 | B | 94 | D |
+| 8 | D | 37 | B | 66 | A | 95 | A |
+| 9 | A | 38 | B | 67 | B | 96 | D |
+| 10 | A | 39 | C | 68 | B | 97 | B |
+| 11 | A | 40 | D | 69 | B | 98 | C |
+| 12 | D | 41 | C | 70 | B | 99 | B |
+| 13 | A | 42 | C | 71 | D | 100 | B |
+| 14 | B | 43 | B | 72 | B | 101 | C |
+| 15 | D | 44 | A | 73 | B | 102 | D |
+| 16 | A | 45 | B | 74 | B | 103 | A |
+| 17 | D | 46 | D | 75 | B | 104 | A |
+| 18 | D | 47 | B | 76 | C | 105 | D |
+| 19 | C | 48 | A | 77 | A | 106 | B |
+| 20 | C | 49 | B | 78 | A | 107 | A |
+| 21 | B | 50 | A | 79 | D | 108 | D |
+| 22 | A | 51 | A | 80 | C | 109 | B |
+| 23 | D | 52 | D | 81 | B | 110 | C |
+| 24 | B | 53 | C | 82 | D | 111 | B |
+| 25 | A | 54 | B | 83 | D | 112 | C |
+| 26 | D | 55 | C | 84 | B | 113 | B |
+| 27 | A | 56 | D | 85 | A |  |  |
+| 28 | A | 57 | C | 86 | D |  |  |
+| 29 | C | 58 | D | 87 | C |  |  |

@@ -401,3 +401,63 @@ Facelets es el sistema de declaración de vistas usado en Jakarta Faces. Sus pla
 ## Pregunta 100 · D
 
 `HasKey` declara la propiedad o el conjunto de propiedades que forman la clave primaria de una entidad mediante Fluent API. Se aplica al configurar el modelo de EF Core. [Microsoft Learn, claves de EF Core](https://learn.microsoft.com/en-us/ef/core/modeling/keys) · [Bloque III, tema 5, § 8.3](../../bloque-03-desarrollo-de-sistemas/tema-05.md#83-entidades-configuración-y-relaciones).
+
+## Pregunta 101 · B
+
+Hibernate, Entity Framework y otros ORM vinculan clases con estructuras relacionales; Ruby Hibernation no es un ORM de los enumerados. [Bloque III, tema 5, § 3](../../bloque-03-desarrollo-de-sistemas/tema-05.md#3-persistencia-y-transacciones-en-java) · [INAP · 2021-11-06 · pregunta 33](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · B
+
+NuGet administra dependencias y paquetes de .NET. [Bloque III, tema 5, § 6](../../bloque-03-desarrollo-de-sistemas/tema-05.md#6-plataforma-net-y-lenguajes) · [INAP · 2021-11-06 · pregunta 47](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · B
+
+StAX es una API de procesamiento XML por flujo de eventos en Java, a diferencia de un parser DOM que construye un árbol. [Bloque III, tema 5, § 2](../../bloque-03-desarrollo-de-sistemas/tema-05.md#2-arquitectura-java-ee-y-jakarta-ee) · [INAP · 2021-11-06 · pregunta 48](../../examenes/tai-l-2021.json).
+
+## Pregunta 104 · C
+
+PreparedStatement representa una sentencia parametrizada que puede reutilizarse con distintos valores. [Bloque III, tema 5, § 3](../../bloque-03-desarrollo-de-sistemas/tema-05.md#3-persistencia-y-transacciones-en-java) · [INAP · 2021-11-06 · reserva 3](../../examenes/tai-l-2021.json).
+
+## Pregunta 105 · B
+
+JDBC tipo 3 utiliza middleware y protocolo de red para traducir las peticiones de la aplicación al gestor. [Bloque III, tema 5, § 3](../../bloque-03-desarrollo-de-sistemas/tema-05.md#3-persistencia-y-transacciones-en-java) · [INAP · 2023-09-17 · pregunta 41](../../examenes/tai-l-2023.json).
+
+## Pregunta 106 · D
+
+Log4j, HttpClient y Commons IO son proyectos de Apache. Mockete no corresponde a una de esas bibliotecas. [Bloque III, tema 5, § 2](../../bloque-03-desarrollo-de-sistemas/tema-05.md#2-arquitectura-java-ee-y-jakarta-ee) · [INAP · 2023-09-17 · pregunta 47](../../examenes/tai-l-2023.json).
+
+## Pregunta 107 · B
+
+.NET moderno es una plataforma de código abierto; no se limita al antiguo .NET Framework. [Bloque III, tema 5, § 6](../../bloque-03-desarrollo-de-sistemas/tema-05.md#6-plataforma-net-y-lenguajes) · [INAP · 2023-09-17 · pregunta 48](../../examenes/tai-l-2023.json).
+
+## Pregunta 108 · A
+
+.NET MAUI permite desarrollar aplicaciones nativas para móviles y escritorio mediante C# y XAML. [Bloque III, tema 5, § 9](../../bloque-03-desarrollo-de-sistemas/tema-05.md#9-interfaces-y-servicios-net) · [INAP · 2024-12-14 · pregunta 43](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 109 · A
+
+Razor combina HTML y sintaxis C# para generar vistas o páginas dinámicas de ASP.NET Core. [Bloque III, tema 5, § 9](../../bloque-03-desarrollo-de-sistemas/tema-05.md#9-interfaces-y-servicios-net) · [INAP · 2024-12-14 · pregunta 44](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 110 · C
+
+En el mapeo relacional habitual de JPA, una entidad se asigna a una tabla y cada instancia a una fila, con excepciones de mapeo. [Bloque III, tema 5, § 3](../../bloque-03-desarrollo-de-sistemas/tema-05.md#3-persistencia-y-transacciones-en-java) · [INAP · 2024-12-14 · pregunta 45](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 111 · C
+
+SwiftUI es el framework declarativo de interfaces de Apple, compatible con distintos sistemas de su ecosistema. [Bloque III, tema 5, § 9](../../bloque-03-desarrollo-de-sistemas/tema-05.md#9-interfaces-y-servicios-net) · [INAP · 2024-12-14 · reserva 5](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 112 · C
+
+El compilador JIT de la JVM traduce bytecode Java a código máquina durante la ejecución; el recolector de basura gestiona memoria. [Bloque III, tema 5, § 1.1](../../bloque-03-desarrollo-de-sistemas/tema-05.md#11-ediciones-y-entorno-de-ejecución) · [INAP · 2026-05-23 · pregunta 47](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 113 · C
+
+El CLR es el entorno de ejecución administrado de .NET y gestiona excepciones, memoria y recolección de basura. [Bloque III, tema 5, § 6](../../bloque-03-desarrollo-de-sistemas/tema-05.md#6-plataforma-net-y-lenguajes) · [INAP · 2026-05-23 · pregunta 48](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 114 · A
+
+Los principales lenguajes .NET son C#, F# y Visual Basic, que se ejecutan sobre la plataforma común. [Bloque III, tema 5, § 6](../../bloque-03-desarrollo-de-sistemas/tema-05.md#6-plataforma-net-y-lenguajes) · [INAP · 2026-07-24 · pregunta 45](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 115 · C
+
+Jakarta Persistence (JPA) y Entity Framework Core son tecnologías homólogas para persistencia y mapeo objeto-relacional. [Bloque III, tema 5, § 11](../../bloque-03-desarrollo-de-sistemas/tema-05.md#11-correspondencias-entre-plataformas) · [INAP · 2026-07-24 · pregunta 46](../../examenes/tai-l-2026-extraordinario.json).

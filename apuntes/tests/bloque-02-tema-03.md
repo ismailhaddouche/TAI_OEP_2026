@@ -704,32 +704,119 @@
 - c) Θ(log n).
 - d) Θ(1).
 
+**101.** AV1 es un:
+
+- a) Nuevo sistema de realidad aumentada.
+- b) Nuevo sistema operativo para la IoT.
+- c) Nuevo códec de vídeo.
+- d) Nuevo estándar de seguridad para WiFi 6.
+
+**102.** En teoría de grafos, el algoritmo para la determinación del camino más corto, dado un vértice origen, hacia el resto de los vértices en un grafo que tiene pesos en cada arista se denomina:
+
+- a) Algoritmo de Kruskal.
+- b) Algoritmo de Prim.
+- c) Algoritmo de Dijkstra.
+- d) Algoritmo de Floyd-Warshall.
+
+**103.** Con respecto a los estándares PDF, señale que afirmación NO es correcta:
+
+- a) PDF/UA Es el estándar global para la accesibilidad de PDF.
+- b) PDF/A proporciona las especificaciones para crear, ver e imprimir documentos digitales para conservarlos a largo plazo.
+- c) PDF/E proporciona especificaciones para crear, ver e imprimir documentos utilizados en flujos de trabajo de ingeniería.
+- d) PDF/I proporciona especificaciones para crear, ver e imprimir páginas finales listas para imprimir o listas para la prensa.
+
+**104.** Con respecto a los árboles 2-3-4, señale la respuesta correcta:
+
+- a) Cumple las propiedades del árbol binario de búsqueda.
+- b) Las hojas pueden estar a distinto nivel.
+- c) Los nodos pueden tener 2, 3 o 4 hijos (2-nodo, 3-nodo o 4-nodo).
+- d) Las reestructuraciones se realizan desde las hojas hacia la raíz.
+
+**105.** Señale la respuesta correcta referente al tipo abstracto de datos (TAD) Cola:
+
+- a) Basada en el principio LIFO (last-in, first-out).
+- b) Es un tipo especial de lista en la que se pueden insertar y eliminar por cualquier extremo.
+- c) Cada nodo tiene dos enlaces, uno al nodo siguiente, y otro al anterior.
+- d) Se pude implementar usando una estructura dinámica.
+
+**106.** Señale la respuesta INCORRECTA acerca de los tipos abstractos de datos (TAD):
+
+- a) Es una colección de propiedades y operaciones que se definen mediante una especificación que es independiente de cualquier representación.
+- b) Nos permiten diseñar nuestros propios tipos para encapsular lógica algorítmica y proveer abstracción a las capas de software de más alto nivel.
+- c) Se pueden escribir usando lenguaje natural, usando pseudo-código o incluso algún lenguaje de programación.
+- d) En JAVA, una estructura de datos (interface) debe implementar todas las operaciones definidas en su TAD (class).
+
+**107.** En el formato de ficheros CSV, descrito en RFC 4180, ¿qué regla es correcta?
+
+- a) Las comillas dobles están prohibidas, solo se permiten comillas simples.
+- b) Cada registro va en una línea separada por CRLF; y los campos que contengan caracteres coma, comillas o saltos de línea deben ir con comillas dobles.
+- c) Los campos nunca pueden contener comas, aunque estén delimitados por comillas dobles.
+- d) El tipo MIME registrado para CSV es “application/csv”.
+
+**108.** Según la definición estándar de JSON, RFC 8259, un valor JSON debe pertenecer a uno de estos tipos o literales. ¿Cuál es el conjunto correcto?
+
+- a) object, array, number, string, date y undefined.
+- b) object, array, number, string, boolean y function.
+- c) object, array, number, string, true, false y null.
+- d) object, array, number, string, boolean y NaN.
+
+**109.** Señale la opción correcta en relación a los árboles rojo-negro:
+
+- a) Un nodo negro puede tener más de 2 subárboles.
+- b) Si un nodo es rojo, sus hijos son nodos rojos.
+- c) Para cada nodo, el camino de ese nodo a las hojas descendientes contiene la misma cantidad de nodos rojos.
+- d) La raíz es un nodo negro.
+
+**110.** Para recorrer un árbol binario no vacío en preorden se deben realizar las siguientes operaciones recursivamente en cada nodo:
+
+- a) Visitar el nodo raíz, recorrer el subárbol derecho y recorrer el subárbol izquierdo.
+- b) Recorrer el subárbol izquierdo, visitar el nodo raíz y recorrer el subárbol derecho.
+- c) Recorrer el subárbol izquierdo, recorrer el subárbol derecho y visitar el nodo raíz.
+- d) Visitar el nodo raíz, recorrer el subárbol izquierdo y recorrer el subárbol derecho.
+
+**111.** Considerando el nodo raíz como nivel 1, ¿cuál es el número máximo de nodos en un árbol binario que tiene 4 niveles?
+
+- a) 15
+- b) 9
+- c) 16
+- d) 10
+
+**112.** Según el estándar JSON (RFC 8259), ¿cuál de las siguientes afirmaciones es correcta?
+
+- a) Un objeto JSON mantiene el orden de inserción de sus elementos por definición.
+- b) JSON permite definir tipos de datos personalizados.
+- c) Un objeto JSON es una colección no ordenada de pares nombre/valor.
+- d) JSON admite comentarios dentro de su sintaxis estándar.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | A | 26 | D | 51 | D | 76 | C |
-| 2 | C | 27 | C | 52 | B | 77 | A |
-| 3 | B | 28 | C | 53 | D | 78 | B |
-| 4 | D | 29 | B | 54 | B | 79 | C |
-| 5 | B | 30 | B | 55 | A | 80 | D |
-| 6 | A | 31 | A | 56 | D | 81 | A |
-| 7 | D | 32 | D | 57 | A | 82 | D |
-| 8 | A | 33 | D | 58 | C | 83 | A |
-| 9 | B | 34 | C | 59 | D | 84 | A |
-| 10 | A | 35 | C | 60 | B | 85 | D |
-| 11 | D | 36 | B | 61 | A | 86 | C |
-| 12 | B | 37 | A | 62 | D | 87 | D |
-| 13 | B | 38 | C | 63 | A | 88 | D |
-| 14 | C | 39 | B | 64 | A | 89 | A |
-| 15 | A | 40 | B | 65 | A | 90 | A |
-| 16 | B | 41 | A | 66 | C | 91 | D |
-| 17 | B | 42 | B | 67 | C | 92 | D |
-| 18 | B | 43 | C | 68 | D | 93 | B |
-| 19 | C | 44 | C | 69 | D | 94 | D |
-| 20 | C | 45 | A | 70 | D | 95 | B |
-| 21 | B | 46 | B | 71 | B | 96 | D |
-| 22 | C | 47 | B | 72 | B | 97 | B |
-| 23 | A | 48 | A | 73 | C | 98 | D |
-| 24 | B | 49 | D | 74 | D | 99 | A |
-| 25 | B | 50 | A | 75 | A | 100 | B |
+| 1 | A | 29 | B | 57 | A | 85 | D |
+| 2 | C | 30 | B | 58 | C | 86 | C |
+| 3 | B | 31 | A | 59 | D | 87 | D |
+| 4 | D | 32 | D | 60 | B | 88 | D |
+| 5 | B | 33 | D | 61 | A | 89 | A |
+| 6 | A | 34 | C | 62 | D | 90 | A |
+| 7 | D | 35 | C | 63 | A | 91 | D |
+| 8 | A | 36 | B | 64 | A | 92 | D |
+| 9 | B | 37 | A | 65 | A | 93 | B |
+| 10 | A | 38 | C | 66 | C | 94 | D |
+| 11 | D | 39 | B | 67 | C | 95 | B |
+| 12 | B | 40 | B | 68 | D | 96 | D |
+| 13 | B | 41 | A | 69 | D | 97 | B |
+| 14 | C | 42 | B | 70 | D | 98 | D |
+| 15 | A | 43 | C | 71 | B | 99 | A |
+| 16 | B | 44 | C | 72 | B | 100 | B |
+| 17 | B | 45 | A | 73 | C | 101 | C |
+| 18 | B | 46 | B | 74 | D | 102 | C |
+| 19 | C | 47 | B | 75 | A | 103 | D |
+| 20 | C | 48 | A | 76 | C | 104 | C |
+| 21 | B | 49 | D | 77 | A | 105 | D |
+| 22 | C | 50 | A | 78 | B | 106 | D |
+| 23 | A | 51 | D | 79 | C | 107 | B |
+| 24 | B | 52 | B | 80 | D | 108 | C |
+| 25 | B | 53 | D | 81 | A | 109 | D |
+| 26 | D | 54 | B | 82 | D | 110 | D |
+| 27 | C | 55 | A | 83 | A | 111 | A |
+| 28 | C | 56 | D | 84 | A | 112 | C |

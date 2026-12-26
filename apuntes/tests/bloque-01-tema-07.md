@@ -704,32 +704,98 @@
 - c) Limitación del tratamiento.
 - d) Oposición a la publicidad.
 
+**101.** Con respecto a la prescripción de las sanciones referidas a la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales, señale cuál de estas afirmaciones es correcta:
+
+- a) Las sanciones por importe igual o inferior a 40.000 euros, prescriben en el plazo de diez meses.
+- b) Las sanciones por importe igual o inferior a 40.000 euros, prescriben en el plazo de un año.
+- c) Las sanciones por importe igual o inferior a 40.000 euros, prescriben en el plazo de dos años
+- d) Las sanciones por importe igual o inferior a 40.000 euros, prescriben en el plazo de tres años.
+
+**102.** Señale la respuesta correcta en relación al ámbito de aplicación material del Reglamento (UE) 2016/679 en lo que respecta al tratamiento de datos personales:
+
+- a) Se aplica al tratamiento total o parcialmente automatizado de datos personales por parte de las autoridades competentes con fines de prevención, investigación, detección o enjuiciamiento de infracciones penales, o de ejecución de sanciones penales, incluida la de protección frente a amenazas a la seguridad pública y su prevención.
+- b) Se aplica al tratamiento total o parcialmente automatizado de datos personales, así como al tratamiento no automatizado de datos personales contenidos o destinados a ser incluidos en un fichero.
+- c) Se aplica al tratamiento de datos personales efectuado por una persona física en el ejercicio de actividades exclusivamente personales o domésticas.
+- d) Se aplica al tratamiento total de datos personales.
+
+**103.** ¿Cuál es la funcionalidad de la herramienta "FACILITA"?
+
+- a) Una herramienta de la Agencia Española de Protección de Datos para el tratamiento de datos personales de escaso riesgo.
+- b) Una herramienta ofrecida por la Administración Pública que facilita la adecuación del plan de actuación para ayudar a las personas con movilidad reducida.
+- c) Una aplicación de código abierto que ofrece la Administración General del Estado para que facilitar la visualización de contenidos multimedia.
+- d) Una aplicación para móviles que ofrece la Agencia Estatal de Administración Tributaria para generar y presentar la declaración de la renta.
+
+**104.** Indique según el título X de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, ¿cuál de los siguientes NO es un derecho digital?
+
+- a) Derecho al testamento digital.
+- b) Derecho al olvido en servicios de redes sociales y servicios equivalentes.
+- c) Derecho a la desconexión digital en el ámbito laboral.
+- d) Derecho a la igualdad y a la no discriminación en el entorno digital.
+
+**105.** Según establece el artículo 34 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, los responsables y encargados de tratamiento comunicarán a la Agencia Española de Protección de Datos, las designaciones, nombramientos y ceses de los delegados de protección de datos en el plazo de:
+
+- a) 10 días.
+- b) 15 días.
+- c) 1 mes.
+- d) 3 meses.
+
+**106.** ¿Qué principio relativo al tratamiento de datos personales definido en el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento general de protección de datos) se refiere a que los datos serán adecuados, pertinentes y limitados a lo necesario en relación con los fines para los que son tratados?
+
+- a) Limitación de la finalidad.
+- b) Exactitud.
+- c) Minimización de datos.
+- d) Adecuación de datos.
+
+**107.** De conformidad con el artículo 96 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, ¿a qué hace referencia el derecho al testamento digital?
+
+- a) A la transmisión automática de activos financieros digitales de personas fallecidas.
+- b) Al acceso a contenidos gestionados por prestadores de servicios de la sociedad de la información sobre personas fallecidas.
+- c) A la herencia de dispositivos digitales físicos del fallecido.
+- d) A la supresión automática y obligatoria de los datos personales del fallecido.
+
+**108.** Según el artículo 79 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, indique cuándo son aplicables los derechos y libertades consagrados en la Constitución y en los Tratados y Convenios Internacionales:
+
+- a) Solo son aplicables fuera de Internet.
+- b) Son aplicables en Internet únicamente cuando exista tratamiento de datos personales.
+- c) Son plenamente aplicables en Internet, con la colaboración de los prestadores de servicios de la sociedad de la información.
+- d) Se aplican en Internet solo si así lo establece un desarrollo reglamentario posterior.
+
+**109.** Señale la respuesta correcta respecto a la garantía de los derechos digitales reflejada en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales:
+
+- a) La garantía efectiva del derecho de acceso a Internet atenderá la realidad específica de los entornos digitales.
+- b) El empleador podrá acceder a los contenidos derivados del uso de medios digitales, tanto personales como facilitados a los trabajadores, a los solos efectos de controlar el cumplimiento de las obligaciones laborales o estatutarias y de garantizar la integridad de dichos dispositivos.
+- c) Los trabajadores y los empleados públicos tendrán derecho a la desconexión digital a fin de garantizar, fuera del tiempo de trabajo legal o convencionalmente establecido, el respeto de su tiempo de descanso, permisos y vacaciones, así como de su intimidad personal y familiar.
+- d) El ejercicio del derecho al olvido en las búsquedas de internet impedirá el acceso a la información publicada en el sitio web a través de la utilización de búsqueda del nombre de quien ejerciera el derecho, así como de cualquier otro criterio de búsqueda.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | A | 26 | D | 51 | B | 76 | A |
-| 2 | D | 27 | A | 52 | A | 77 | D |
-| 3 | A | 28 | A | 53 | D | 78 | D |
-| 4 | D | 29 | B | 54 | B | 79 | C |
-| 5 | B | 30 | C | 55 | D | 80 | D |
-| 6 | D | 31 | D | 56 | B | 81 | C |
-| 7 | D | 32 | B | 57 | D | 82 | B |
-| 8 | B | 33 | C | 58 | D | 83 | D |
-| 9 | A | 34 | D | 59 | A | 84 | A |
-| 10 | D | 35 | B | 60 | A | 85 | A |
-| 11 | A | 36 | A | 61 | A | 86 | C |
-| 12 | C | 37 | B | 62 | D | 87 | A |
-| 13 | B | 38 | B | 63 | B | 88 | C |
-| 14 | D | 39 | C | 64 | D | 89 | C |
-| 15 | B | 40 | A | 65 | D | 90 | D |
-| 16 | A | 41 | A | 66 | A | 91 | B |
-| 17 | D | 42 | C | 67 | C | 92 | A |
-| 18 | A | 43 | B | 68 | B | 93 | A |
-| 19 | D | 44 | A | 69 | B | 94 | A |
-| 20 | D | 45 | D | 70 | C | 95 | D |
-| 21 | B | 46 | C | 71 | C | 96 | C |
-| 22 | D | 47 | D | 72 | B | 97 | A |
-| 23 | D | 48 | D | 73 | B | 98 | B |
-| 24 | A | 49 | C | 74 | B | 99 | B |
-| 25 | D | 50 | C | 75 | C | 100 | C |
+| 1 | A | 29 | B | 57 | D | 85 | A |
+| 2 | D | 30 | C | 58 | D | 86 | C |
+| 3 | A | 31 | D | 59 | A | 87 | A |
+| 4 | D | 32 | B | 60 | A | 88 | C |
+| 5 | B | 33 | C | 61 | A | 89 | C |
+| 6 | D | 34 | D | 62 | D | 90 | D |
+| 7 | D | 35 | B | 63 | B | 91 | B |
+| 8 | B | 36 | A | 64 | D | 92 | A |
+| 9 | A | 37 | B | 65 | D | 93 | A |
+| 10 | D | 38 | B | 66 | A | 94 | A |
+| 11 | A | 39 | C | 67 | C | 95 | D |
+| 12 | C | 40 | A | 68 | B | 96 | C |
+| 13 | B | 41 | A | 69 | B | 97 | A |
+| 14 | D | 42 | C | 70 | C | 98 | B |
+| 15 | B | 43 | B | 71 | C | 99 | B |
+| 16 | A | 44 | A | 72 | B | 100 | C |
+| 17 | D | 45 | D | 73 | B | 101 | B |
+| 18 | A | 46 | C | 74 | B | 102 | B |
+| 19 | D | 47 | D | 75 | C | 103 | A |
+| 20 | D | 48 | D | 76 | A | 104 | D |
+| 21 | B | 49 | C | 77 | D | 105 | A |
+| 22 | D | 50 | C | 78 | D | 106 | C |
+| 23 | D | 51 | B | 79 | C | 107 | B |
+| 24 | A | 52 | A | 80 | D | 108 | C |
+| 25 | D | 53 | D | 81 | C | 109 | C |
+| 26 | D | 54 | B | 82 | B |  |  |
+| 27 | A | 55 | D | 83 | D |  |  |
+| 28 | A | 56 | B | 84 | A |  |  |

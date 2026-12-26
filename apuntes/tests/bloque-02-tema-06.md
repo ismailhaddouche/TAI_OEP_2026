@@ -708,32 +708,54 @@
 - c) La sustitución del control de acceso por instrucciones de texto.
 - d) La selección y organización de historial, datos recuperados, herramientas y estado.
 
+**101.** Señale qué es el Machine Learning Services para SQL Server:
+
+- a) Es un conjunto de tecnologías destinadas a la copia y distribución de datos y objetos de base de datos desde una base de datos a otra, para luego sincronizar ambas bases de datos y mantener su coherencia.
+- b) Es una característica de SQL Server que proporciona la capacidad de ejecutar scripts de Python y R con datos relacionales.
+- c) Es un producto de calidad de datos basado en conocimiento.
+- d) Es el servicio principal para almacenar, procesar y proteger los datos.
+
+**102.** Señale qué paquete R en SQL Server Machine Learning Services permite realizar transformaciones y manipulaciones de datos, resúmenes estadísticos, visualizaciones y muchas formas de modelado:
+
+- a) Revoscalepy
+- b) Microsoftml
+- c) Revoscaler
+- d) SqlRutils
+
+**103.** En el modelo de datos dimensional de Kimball, una dimensión outrigger es:
+
+- a) Una tabla de hechos enlazada en otra tabla de hechos.
+- b) Una tabla de dimensión enlazada en otra tabla de dimensión.
+- c) Una tabla de dimensión enlazada en una tabla de hechos.
+- d) Una tabla de hechos enlazada en una tabla de dimensión.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | B | 26 | A | 51 | C | 76 | B |
-| 2 | B | 27 | C | 52 | D | 77 | B |
-| 3 | B | 28 | C | 53 | A | 78 | D |
-| 4 | C | 29 | B | 54 | A | 79 | B |
-| 5 | B | 30 | D | 55 | D | 80 | A |
-| 6 | D | 31 | B | 56 | C | 81 | B |
-| 7 | D | 32 | D | 57 | B | 82 | C |
-| 8 | A | 33 | D | 58 | A | 83 | B |
-| 9 | C | 34 | D | 59 | A | 84 | C |
-| 10 | D | 35 | B | 60 | D | 85 | D |
-| 11 | B | 36 | B | 61 | D | 86 | C |
-| 12 | A | 37 | A | 62 | C | 87 | A |
-| 13 | D | 38 | C | 63 | C | 88 | A |
-| 14 | D | 39 | C | 64 | A | 89 | D |
-| 15 | B | 40 | B | 65 | A | 90 | B |
-| 16 | B | 41 | C | 66 | D | 91 | D |
-| 17 | A | 42 | C | 67 | B | 92 | D |
-| 18 | D | 43 | B | 68 | D | 93 | D |
-| 19 | C | 44 | C | 69 | C | 94 | C |
-| 20 | C | 45 | D | 70 | C | 95 | B |
-| 21 | B | 46 | D | 71 | B | 96 | C |
-| 22 | D | 47 | B | 72 | D | 97 | D |
-| 23 | D | 48 | D | 73 | B | 98 | A |
-| 24 | B | 49 | D | 74 | D | 99 | A |
-| 25 | B | 50 | A | 75 | B | 100 | D |
+| 1 | B | 27 | C | 53 | A | 79 | B |
+| 2 | B | 28 | C | 54 | A | 80 | A |
+| 3 | B | 29 | B | 55 | D | 81 | B |
+| 4 | C | 30 | D | 56 | C | 82 | C |
+| 5 | B | 31 | B | 57 | B | 83 | B |
+| 6 | D | 32 | D | 58 | A | 84 | C |
+| 7 | D | 33 | D | 59 | A | 85 | D |
+| 8 | A | 34 | D | 60 | D | 86 | C |
+| 9 | C | 35 | B | 61 | D | 87 | A |
+| 10 | D | 36 | B | 62 | C | 88 | A |
+| 11 | B | 37 | A | 63 | C | 89 | D |
+| 12 | A | 38 | C | 64 | A | 90 | B |
+| 13 | D | 39 | C | 65 | A | 91 | D |
+| 14 | D | 40 | B | 66 | D | 92 | D |
+| 15 | B | 41 | C | 67 | B | 93 | D |
+| 16 | B | 42 | C | 68 | D | 94 | C |
+| 17 | A | 43 | B | 69 | C | 95 | B |
+| 18 | D | 44 | C | 70 | C | 96 | C |
+| 19 | C | 45 | D | 71 | B | 97 | D |
+| 20 | C | 46 | D | 72 | D | 98 | A |
+| 21 | B | 47 | B | 73 | B | 99 | A |
+| 22 | D | 48 | D | 74 | D | 100 | D |
+| 23 | D | 49 | D | 75 | B | 101 | B |
+| 24 | B | 50 | A | 76 | B | 102 | C |
+| 25 | B | 51 | C | 77 | B | 103 | B |
+| 26 | A | 52 | D | 78 | D |  |  |

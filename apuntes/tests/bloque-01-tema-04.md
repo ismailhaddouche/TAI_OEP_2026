@@ -704,32 +704,98 @@
 - c) El puesto concreto ocupado de forma definitiva.
 - d) El nivel del puesto como criterio determinante.
 
+**101.** ¿Cuál de los siguientes NO es uno de los 17 Objetivos de Desarrollo Sostenibles de la Agenda 2030?
+
+- a) Hambre cero.
+- b) Educación de calidad.
+- c) Aguas residuales y saneamiento.
+- d) Trabajo decente y crecimiento económico.
+
+**102.** Según la Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno, ¿cuál de los siguientes NO es miembro de la Comisión de Transparencia y Buen Gobierno?
+
+- a) Un Diputado.
+- b) Un representante de la Subsecretaria de Estado de Administraciones Públicas.
+- c) Un representante del Defensor del Pueblo.
+- d) Un representante de la Autoridad Independiente de Responsabilidad Fiscal.
+
+**103.** Según establece el artículo 24 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, el plazo máximo para resolver y notificar la resolución de una reclamación ante el Consejo de Transparencia y Buen Gobierno será de:
+
+- a) Un mes, transcurrido el cual, la reclamación se entenderá estimada.
+- b) Un mes, transcurrido el cual, la reclamación se entenderá desestimada.
+- c) Tres meses, transcurrido el cual, la reclamación se entenderá estimada.
+- d) Tres meses, transcurrido el cual, la reclamación se entenderá desestimada.
+
+**104.** Señale la respuesta correcta sobre la solicitud de acceso a la información pública que recoge el artículo 17 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno:
+
+- a) Sólo se podrá presentar en castellano.
+- b) Es obligatorio indicar una dirección de contacto electrónica, a efectos de comunicaciones.
+- c) Deberá dirigirse al titular del órgano administrativo o entidad que posea la información.
+- d) Deberá motivarse.
+
+**105.** Dentro del marco de la Agenda 2030, señale cuál de los siguientes es el Objetivo de Desarrollo Sostenible número 1:
+
+- a) Lucha contra el hambre.
+- b) Consumo responsable.
+- c) Paz y justicia.
+- d) Erradicación de la pobreza.
+
+**106.** Según establece el artículo 78 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, señale cuál de los siguientes NO es uno de los principios de provisión de puestos de trabajo del personal funcionario de carrera:
+
+- a) Mérito.
+- b) Conocimiento.
+- c) Igualdad.
+- d) Publicidad.
+
+**107.** Según establece la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, señale cuál de los siguientes es miembro de la Comisión de Transparencia y Buen Gobierno:
+
+- a) Un representante del Defensor del Pueblo.
+- b) Un representante de la Subsecretaría de Estado del Ministerio de Hacienda.
+- c) Un representante del Tribunal Constitucional.
+- d) Un representante de la Agencia Estatal de Administración Tributaria.
+
+**108.** De acuerdo con el artículo 17.2 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, la solicitud de acceso a la información podrá presentarse por cualquier medio que permita tener constancia de:
+
+- a) Una dirección de contacto, preferentemente electrónica, a efectos de comunicaciones.
+- b) La identidad del requerido.
+- c) La huella normativa.
+- d) La motivación de la solicitud.
+
+**109.** Conforme establece el artículo 18 de la Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas, todas las resoluciones de compatibilidad para desempeñar un segundo puesto o actividad en el sector público o el ejercicio de actividades privadas se inscribirán:
+
+- a) En el Registro Administrativo de Compatibilidades del organismo (RAC).
+- b) En la Oficina de Conflicto de Intereses.
+- c) En el Registro Común de Actividades del Personal de las Administraciones Públicas (RCAP).
+- d) En los Registros de Personal correspondientes.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | B | 26 | A | 51 | A | 76 | A |
-| 2 | D | 27 | C | 52 | C | 77 | C |
-| 3 | B | 28 | B | 53 | B | 78 | A |
-| 4 | D | 29 | D | 54 | B | 79 | A |
-| 5 | D | 30 | D | 55 | C | 80 | D |
-| 6 | C | 31 | A | 56 | A | 81 | C |
-| 7 | B | 32 | B | 57 | A | 82 | B |
-| 8 | C | 33 | A | 58 | C | 83 | C |
-| 9 | B | 34 | D | 59 | C | 84 | D |
-| 10 | C | 35 | B | 60 | C | 85 | B |
-| 11 | C | 36 | A | 61 | A | 86 | B |
-| 12 | B | 37 | C | 62 | A | 87 | D |
-| 13 | D | 38 | D | 63 | C | 88 | A |
-| 14 | D | 39 | C | 64 | A | 89 | A |
-| 15 | B | 40 | A | 65 | C | 90 | B |
-| 16 | B | 41 | D | 66 | D | 91 | D |
-| 17 | C | 42 | C | 67 | A | 92 | A |
-| 18 | C | 43 | A | 68 | D | 93 | B |
-| 19 | A | 44 | B | 69 | C | 94 | B |
-| 20 | C | 45 | D | 70 | C | 95 | C |
-| 21 | B | 46 | A | 71 | C | 96 | D |
-| 22 | A | 47 | D | 72 | D | 97 | A |
-| 23 | C | 48 | D | 73 | B | 98 | D |
-| 24 | B | 49 | B | 74 | B | 99 | A |
-| 25 | C | 50 | D | 75 | B | 100 | B |
+| 1 | B | 29 | D | 57 | A | 85 | B |
+| 2 | D | 30 | D | 58 | C | 86 | B |
+| 3 | B | 31 | A | 59 | C | 87 | D |
+| 4 | D | 32 | B | 60 | C | 88 | A |
+| 5 | D | 33 | A | 61 | A | 89 | A |
+| 6 | C | 34 | D | 62 | A | 90 | B |
+| 7 | B | 35 | B | 63 | C | 91 | D |
+| 8 | C | 36 | A | 64 | A | 92 | A |
+| 9 | B | 37 | C | 65 | C | 93 | B |
+| 10 | C | 38 | D | 66 | D | 94 | B |
+| 11 | C | 39 | C | 67 | A | 95 | C |
+| 12 | B | 40 | A | 68 | D | 96 | D |
+| 13 | D | 41 | D | 69 | C | 97 | A |
+| 14 | D | 42 | C | 70 | C | 98 | D |
+| 15 | B | 43 | A | 71 | C | 99 | A |
+| 16 | B | 44 | B | 72 | D | 100 | B |
+| 17 | C | 45 | D | 73 | B | 101 | C |
+| 18 | C | 46 | A | 74 | B | 102 | B |
+| 19 | A | 47 | D | 75 | B | 103 | D |
+| 20 | C | 48 | D | 76 | A | 104 | C |
+| 21 | B | 49 | B | 77 | C | 105 | D |
+| 22 | A | 50 | D | 78 | A | 106 | B |
+| 23 | C | 51 | A | 79 | A | 107 | A |
+| 24 | B | 52 | C | 80 | D | 108 | A |
+| 25 | C | 53 | B | 81 | C | 109 | D |
+| 26 | A | 54 | B | 82 | B |  |  |
+| 27 | C | 55 | C | 83 | C |  |  |
+| 28 | B | 56 | A | 84 | D |  |  |

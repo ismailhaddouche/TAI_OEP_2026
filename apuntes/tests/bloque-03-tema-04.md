@@ -708,32 +708,141 @@ Cliente  1 ───────────────── 0..*  Pedido
 - c) Prototype.
 - d) Memento.
 
+**101.** En Java, una clase declarada como 'abstract':
+
+- a) Puede no estar implementada o estarlo de manera incompleta.
+- b) Puede ser instanciada.
+- c) No puede ser extendida por subclases.
+- d) No existe el modificador abstract en Java.
+
+**102.** En la declaración de una clase en java, ¿mediante qué cláusula es posible definir un listado de uno o varios interfaces para la clase en cuestión?
+
+- a) Mediante la cláusula 'interfaces'.
+- b) Mediante la cláusula 'declares'.
+- c) Mediante la cláusula 'implements'.
+- d) En Java no es posible declarar una clase con más de un interface.
+
+**103.** Respecto a los patrones de diseño GoF (Gang of Four), indique cuál de las siguientes definiciones se corresponde con el patrón Decorator:
+
+- a) Proporciona el poder agregar una nueva funcionalidad a un objeto dinámicamente.
+- b) Proporciona una interfaz unificada para un conjunto de interfaces de un subsistema.
+- c) Proporciona un sustituto o representante de otro objeto para controlar el acceso a éste.
+- d) Proporciona un modo de acceder secuencialmente a los elementos de un objeto agregado sin exponer su representación interna.
+
+**104.** Cuál de las siguientes afirmaciones NO se corresponde con el lenguaje UML:
+
+- a) Una clase se representa mediante un rectángulo con tres secciones, la superior contiene el identificador o nombre de la clase, la central contiene los atributos, y la inferior, las operaciones o métodos que tienen asociados.
+- b) Las asociaciones son los elementos que representan las relaciones que existen entre los elementos estructurales que se utilizan en los modelos.
+- c) Un tipo de asociación entre elementos estructurales es la dispersión.
+- d) La agregación es un tipo de asociación entre elementos estructurales que representa una clase que es parte de otra.
+
+**105.** ¿Cuál de los siguientes términos hace referencia a patrones generales de software para asignación de responsabilidades en el diseño orientado a objetos?
+
+- a) OOD
+- b) GRASP
+- c) Booch
+- d) Fan-In & Fan-Out
+
+**106.** Según METRICA v3, ¿cuál es diagrama que describe en detalle un determinado escenario de un caso de uso?
+
+- a) Diagrama de Interacción.
+- b) Diagrama de representación.
+- c) Diagrama de flujo de datos.
+- d) Diagrama de casos de uso.
+
+**107.** En diseño y programación orientada a objetos, una relación de generalización entre clases:
+
+- a) Implica que la subclase hereda las propiedades, el comportamiento y las relaciones de la superclase, a la vez que puede añadir sus propias propiedades, relaciones y comportamiento.
+- b) Describe un conjunto de enlaces, que definen las interconexiones semánticas entre las instancias de las clases que participan en la relación.
+- c) Asume una subordinación conceptual del tipo “todo/parte”, o bien “tiene un”.
+- d) Se representa mediante una línea discontinua que une la superclase y subclase con un rectángulo al lado de la superclase.
+
+**108.** Señale la respuesta INCORRECTA respecto al Lenguaje de Modelado Unificado (UML):
+
+- a) Es un lenguaje basado en diagramas para la especificación, visualización, construcción y documentación de cualquier sistema software.
+- b) Es independiente de las metodologías de análisis y diseño y de los lenguajes de programación que se utilicen en la construcción del software.
+- c) Se basa en el paradigma de la orientación a objetos.
+- d) Muestra únicamente el modelado estático de un sistema software, que puede utilizarse en las diferentes fases de su ciclo de desarrollo.
+
+**109.** Señale la respuesta INCORRECTA. El patrón de diseño “Composite”:
+
+- a) Es un patrón de diseño estructural que permite componer objetos en estructuras de árbol.
+- b) Sirve para construir objetos complejos a partir de otros más simples y similares entre sí.
+- c) Simplifica el tratamiento de los objetos creados que, al poseer de una interfaz común, se tratan todos de la misma manera.
+- d) Se recomienda su uso cuando se quiere añadir responsabilidades a objetos concretos de manera dinámica y transparente y sin afectar a otros objetos.
+
+**110.** ¿Qué patrón de diseño de comportamiento se utiliza para notificar automáticamente a múltiples objetos sobre los cambios de estado de un sujeto, manteniendo un acoplamiento débil?
+
+- a) Singleton.
+- b) Observer.
+- c) Adapter.
+- d) Factory Method.
+
+**111.** En una arquitectura de herencia simple, si una subclase define un método con la misma lista de parámetros que un método de su superclase para especializar su comportamiento, ¿qué concepto se está aplicando?
+
+- a) Sobrecarga (Overloading).
+- b) Ocultación de atributos (Field Hiding).
+- c) Sobrescritura (Overriding).
+- d) Agregación (Aggregating).
+
+**112.** En diseño modular de software, ¿qué tipo de acoplamiento se produce cuando varios módulos comparten una estructura global de datos?
+
+- a) Acoplamiento de datos.
+- b) Acoplamiento de control.
+- c) Acoplamiento común.
+- d) Acoplamiento de contenido.
+
+**113.** En un diagrama de clases UML, ¿qué significado tiene el símbolo de resta ( - ) colocado antes del nombre de un atributo o método?
+
+- a) Indica que el elemento tiene una visibilidad de tipo private.
+- b) Indica que el elemento tiene una visibilidad de tipo public.
+- c) Indica que el elemento tiene que ser revisado.
+- d) Indica que el elemento almacena únicamente valores numéricos negativos.
+
+**114.** ¿Qué principio de diseño establece que las clases de alto nivel no deben depender de las de bajo nivel, sino que ambas deben depender de abstracciones?
+
+- a) Dependency Inversion Principle (DIP).
+- b) Single Responsibility Principle (SRP).
+- c) Liskov Substitution Principle (LSP).
+- d) Interface Segregation Principle (ISP).
+
+**115.** En UML, ¿qué tipo de diagrama se utiliza para representar la interacción entre objetos o participantes mediante los mensajes que se intercambian entre ellos?
+
+- a) Diagrama de clases.
+- b) Diagrama de secuencia.
+- c) Diagrama de despliegue.
+- d) Diagrama de componentes.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | B | 26 | A | 51 | A | 76 | B |
-| 2 | A | 27 | A | 52 | A | 77 | A |
-| 3 | C | 28 | B | 53 | C | 78 | D |
-| 4 | D | 29 | C | 54 | B | 79 | D |
-| 5 | C | 30 | D | 55 | D | 80 | D |
-| 6 | C | 31 | A | 56 | B | 81 | C |
-| 7 | B | 32 | C | 57 | C | 82 | D |
-| 8 | A | 33 | B | 58 | C | 83 | A |
-| 9 | A | 34 | C | 59 | D | 84 | C |
-| 10 | A | 35 | D | 60 | C | 85 | D |
-| 11 | D | 36 | D | 61 | A | 86 | B |
-| 12 | D | 37 | D | 62 | D | 87 | C |
-| 13 | B | 38 | C | 63 | A | 88 | A |
-| 14 | D | 39 | A | 64 | C | 89 | B |
-| 15 | C | 40 | B | 65 | D | 90 | D |
-| 16 | C | 41 | B | 66 | A | 91 | B |
-| 17 | A | 42 | D | 67 | C | 92 | A |
-| 18 | A | 43 | B | 68 | C | 93 | B |
-| 19 | D | 44 | B | 69 | D | 94 | A |
-| 20 | A | 45 | D | 70 | C | 95 | B |
-| 21 | C | 46 | D | 71 | D | 96 | C |
-| 22 | D | 47 | C | 72 | C | 97 | B |
-| 23 | C | 48 | C | 73 | B | 98 | D |
-| 24 | D | 49 | C | 74 | A | 99 | D |
-| 25 | B | 50 | B | 75 | A | 100 | D |
+| 1 | B | 30 | D | 59 | D | 88 | A |
+| 2 | A | 31 | A | 60 | C | 89 | B |
+| 3 | C | 32 | C | 61 | A | 90 | D |
+| 4 | D | 33 | B | 62 | D | 91 | B |
+| 5 | C | 34 | C | 63 | A | 92 | A |
+| 6 | C | 35 | D | 64 | C | 93 | B |
+| 7 | B | 36 | D | 65 | D | 94 | A |
+| 8 | A | 37 | D | 66 | A | 95 | B |
+| 9 | A | 38 | C | 67 | C | 96 | C |
+| 10 | A | 39 | A | 68 | C | 97 | B |
+| 11 | D | 40 | B | 69 | D | 98 | D |
+| 12 | D | 41 | B | 70 | C | 99 | D |
+| 13 | B | 42 | D | 71 | D | 100 | D |
+| 14 | D | 43 | B | 72 | C | 101 | A |
+| 15 | C | 44 | B | 73 | B | 102 | C |
+| 16 | C | 45 | D | 74 | A | 103 | A |
+| 17 | A | 46 | D | 75 | A | 104 | C |
+| 18 | A | 47 | C | 76 | B | 105 | B |
+| 19 | D | 48 | C | 77 | A | 106 | A |
+| 20 | A | 49 | C | 78 | D | 107 | A |
+| 21 | C | 50 | B | 79 | D | 108 | D |
+| 22 | D | 51 | A | 80 | D | 109 | D |
+| 23 | C | 52 | A | 81 | C | 110 | B |
+| 24 | D | 53 | C | 82 | D | 111 | C |
+| 25 | B | 54 | B | 83 | A | 112 | C |
+| 26 | A | 55 | D | 84 | C | 113 | A |
+| 27 | A | 56 | B | 85 | D | 114 | A |
+| 28 | B | 57 | C | 86 | B | 115 | B |
+| 29 | C | 58 | C | 87 | C |  |  |

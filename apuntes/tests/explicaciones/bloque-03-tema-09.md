@@ -401,3 +401,59 @@ XMI es el estándar de OMG que serializa modelos y metadatos basados en MOF. Per
 ## Pregunta 100 · B
 
 Un lockfile registra el resultado exacto de resolver las dependencias, incluidas las transitivas cuando el gestor las recoge. Las construcciones posteriores pueden instalar la misma resolución. [npm, package-lock.json](https://docs.npmjs.com/cli/v11/configuring-npm/package-lock-json/) · [Bloque III, tema 9, § 2.2](../../bloque-03-desarrollo-de-sistemas/tema-09.md#22-construcción-y-dependencias) · [Bloque III, tema 9, § 4.1](../../bloque-03-desarrollo-de-sistemas/tema-09.md#41-cicd-y-pipelines).
+
+## Pregunta 101 · C
+
+Las pruebas de rendimiento comprueban tiempos de respuesta y comportamiento bajo condiciones de carga. [Bloque III, tema 9, § 5](../../bloque-03-desarrollo-de-sistemas/tema-09.md#5-pruebas-de-software) · [INAP · 2021-11-06 · pregunta 55](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · D
+
+Un commit registra una instantánea del estado preparado y sus metadatos en el historial Git. [Bloque III, tema 9, § 6](../../bloque-03-desarrollo-de-sistemas/tema-09.md#6-programas-para-control-de-versiones) · [INAP · 2021-11-06 · pregunta 56](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · C
+
+Apache JMeter genera carga y permite medir rendimiento y concurrencia; no es un control de versiones. [Bloque III, tema 9, § 5](../../bloque-03-desarrollo-de-sistemas/tema-09.md#5-pruebas-de-software) · [INAP · 2021-11-06 · pregunta 57](../../examenes/tai-l-2021.json).
+
+## Pregunta 104 · D
+
+El equipo de proyecto participa en la elaboración de manuales de usuario durante la construcción del sistema. [Bloque III, tema 9, § 2](../../bloque-03-desarrollo-de-sistemas/tema-09.md#2-generación-de-código-y-documentación) · [INAP · 2023-09-17 · pregunta 59](../../examenes/tai-l-2023.json).
+
+## Pregunta 105 · A
+
+JMeter sirve para pruebas de carga, no para el control de versiones; Git y Subversion sí. [Bloque III, tema 9, § 6](../../bloque-03-desarrollo-de-sistemas/tema-09.md#6-programas-para-control-de-versiones) · [INAP · 2023-09-17 · pregunta 60](../../examenes/tai-l-2023.json).
+
+## Pregunta 106 · B
+
+GitHub y GitLab alojan repositorios Git; Subversion es un sistema centralizado de control de versiones. [Bloque III, tema 9, § 6](../../bloque-03-desarrollo-de-sistemas/tema-09.md#6-programas-para-control-de-versiones) · [INAP · 2024-12-14 · pregunta 53](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 107 · B
+
+Las pruebas de integración verifican el ensamblaje e interacción entre componentes, no únicamente cada unidad. [Bloque III, tema 9, § 5](../../bloque-03-desarrollo-de-sistemas/tema-09.md#5-pruebas-de-software) · [INAP · 2024-12-14 · pregunta 54](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 108 · D
+
+OneTrust se orienta a privacidad y cumplimiento; las otras herramientas se usan para pruebas de software. [Bloque III, tema 9, § 5](../../bloque-03-desarrollo-de-sistemas/tema-09.md#5-pruebas-de-software) · [INAP · 2026-05-23 · pregunta 56](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 109 · B
+
+Una pull request propone integrar cambios de una rama en otra, facilitando revisión y comprobaciones previas. [Bloque III, tema 9, § 7](../../bloque-03-desarrollo-de-sistemas/tema-09.md#7-plataformas-de-desarrollo-colaborativo) · [INAP · 2026-05-23 · pregunta 57](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 110 · A
+
+Regresión verifica que cambios nuevos no deterioran funcionalidades previamente correctas. [Bloque III, tema 9, § 5](../../bloque-03-desarrollo-de-sistemas/tema-09.md#5-pruebas-de-software) · [INAP · 2026-05-23 · pregunta 58](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 111 · C
+
+RACI identifica a quien ejecuta (Responsible), responde por el resultado (Accountable), es consultado (Consulted) y es informado (Informed). [Bloque III, tema 9, § 3](../../bloque-03-desarrollo-de-sistemas/tema-09.md#3-metodologías-de-desarrollo) · [Fuente oficial](https://www.finance-ni.gov.uk/articles/programme-and-project-management-tools-and-techniques) · [INAP · 2026-07-24 · pregunta 51](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 112 · B
+
+Staged significa que los cambios están en el área de preparación (index) y se incluirán en el siguiente commit. [Bloque III, tema 9, § 6](../../bloque-03-desarrollo-de-sistemas/tema-09.md#6-programas-para-control-de-versiones) · [INAP · 2026-07-24 · pregunta 55](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 113 · C
+
+git commit registra una instantánea del contenido preparado en el repositorio local. [Bloque III, tema 9, § 6](../../bloque-03-desarrollo-de-sistemas/tema-09.md#6-programas-para-control-de-versiones) · [INAP · 2026-07-24 · pregunta 56](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 114 · C
+
+El Scrum Team está formado por Product Owner, Scrum Master y Developers; el Scrum Master facilita la efectividad del equipo. [Bloque III, tema 9, § 3](../../bloque-03-desarrollo-de-sistemas/tema-09.md#3-metodologías-de-desarrollo) · [INAP · 2026-07-24 · pregunta 57](../../examenes/tai-l-2026-extraordinario.json).

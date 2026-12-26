@@ -401,3 +401,39 @@ En C y C++, `do-while` ejecuta el cuerpo antes de evaluar la condición de conti
 ## Pregunta 100 · C
 
 La función `enumerate` produce pares de contador y elemento durante el recorrido. El contador empieza en cero de forma predeterminada. [Bloque III, tema 2, § 8.1](../../bloque-03-desarrollo-de-sistemas/tema-02.md#81-concepto-índices-y-almacenamiento).
+
+## Pregunta 101 · C
+
+do…while evalúa la condición después del cuerpo; por eso ejecuta al menos una iteración. [Bloque III, tema 2, § 5](../../bloque-03-desarrollo-de-sistemas/tema-02.md#5-bucles-e-iteración) · [INAP · 2021-11-06 · pregunta 38](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · D
+
+6 es 110 y 3 es 011; XOR da 101, que vale 5. [Bloque III, tema 2, § 3](../../bloque-03-desarrollo-de-sistemas/tema-02.md#3-operadores-y-expresiones) · [INAP · 2021-11-06 · pregunta 46](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · D
+
+Python delimita los bloques mediante sangría coherente, no llaves ni palabras de cierre. [Bloque III, tema 2, § 4](../../bloque-03-desarrollo-de-sistemas/tema-02.md#4-estructuras-de-control-e-instrucciones-condicionales) · [INAP · 2021-11-06 · pregunta 51](../../examenes/tai-l-2021.json).
+
+## Pregunta 104 · C
+
+Un transpilador traduce código fuente de un lenguaje o versión a otro, no combina necesariamente interpretación y compilación. [Bloque III, tema 2, § 1](../../bloque-03-desarrollo-de-sistemas/tema-02.md#1-fundamentos-de-la-programación) · [INAP · 2023-09-17 · pregunta 38](../../examenes/tai-l-2023.json).
+
+## Pregunta 105 · C
+
+La sobrecarga permite declarar funciones con el mismo nombre diferenciadas por sus parámetros. [Bloque III, tema 2, § 6](../../bloque-03-desarrollo-de-sistemas/tema-02.md#6-procedimientos-funciones-y-parámetros) · [INAP · 2023-09-17 · pregunta 39](../../examenes/tai-l-2023.json).
+
+## Pregunta 106 · C
+
+Con a=1 y c=3, a==c es falso; NOT lo convierte en verdadero y c>b (3>2) también es verdadero. [Bloque III, tema 2, § 3](../../bloque-03-desarrollo-de-sistemas/tema-02.md#3-operadores-y-expresiones) · [INAP · 2024-12-14 · pregunta 34](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 107 · C
+
+Pasar por referencia permite a la función acceder a la variable del llamador y modificarla. [Bloque III, tema 2, § 6](../../bloque-03-desarrollo-de-sistemas/tema-02.md#6-procedimientos-funciones-y-parámetros) · [INAP · 2024-12-14 · pregunta 35](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 108 · D
+
+Cada iteración incrementa x, lo imprime y lo decrementa: retorna a cero y nunca deja de cumplir x<100. [Bloque III, tema 2, § 5](../../bloque-03-desarrollo-de-sistemas/tema-02.md#5-bucles-e-iteración) · [INAP · 2024-12-14 · pregunta 36](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 109 · A
+
+10+4=14, que es par; la condición es verdadera y se evalúa c+4=8. [Bloque III, tema 2, § 3](../../bloque-03-desarrollo-de-sistemas/tema-02.md#3-operadores-y-expresiones) · [INAP · 2026-05-23 · pregunta 40](../../examenes/tai-l-2026-a.json).

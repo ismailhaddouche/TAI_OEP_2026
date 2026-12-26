@@ -401,3 +401,51 @@ El nivel externo de ANSI/SPARC recoge las vistas particulares de usuarios o apli
 ## Pregunta 100 · B
 
 El operador de renombramiento ρ cambia el nombre de una relación o de sus atributos sin modificar las tuplas. Permite distinguir, por ejemplo, dos usos de la misma relación en una reunión. [Bloque III, tema 1, § 5.1](../../bloque-03-desarrollo-de-sistemas/tema-01.md#51-álgebra-relacional).
+
+## Pregunta 101 · B
+
+En DFD de MÉTRICA v3 los procesos de control coordinan y sincronizan procesos sin representar una transformación ordinaria de datos. [Bloque III, tema 1, § 1](../../bloque-03-desarrollo-de-sistemas/tema-01.md#1-fundamentos-del-modelado-de-datos) · [INAP · 2021-11-06 · pregunta 35](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · B
+
+La formulación clásica de 3FN elimina dependencias transitivas de atributos no clave; formalmente cada dependencia no trivial requiere determinante superclave o atributo primo. [Bloque III, tema 1, § 7](../../bloque-03-desarrollo-de-sistemas/tema-01.md#7-normalización) · [INAP · 2021-11-06 · pregunta 36](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · B
+
+X determina funcionalmente Y si dos tuplas con el mismo X necesariamente tienen el mismo Y. [Bloque III, tema 1, § 6](../../bloque-03-desarrollo-de-sistemas/tema-01.md#6-dependencias-funcionales) · [INAP · 2021-11-06 · pregunta 37](../../examenes/tai-l-2021.json).
+
+## Pregunta 104 · C
+
+Una entidad representa un objeto real o abstracto del que interesa almacenar información. [Bloque III, tema 1, § 2](../../bloque-03-desarrollo-de-sistemas/tema-01.md#2-modelo-entidad-relación) · [INAP · 2023-09-17 · pregunta 36](../../examenes/tai-l-2023.json).
+
+## Pregunta 105 · B
+
+La cardinalidad o multiplicidad expresa cuántas ocurrencias pueden participar en la relación. [Bloque III, tema 1, § 2](../../bloque-03-desarrollo-de-sistemas/tema-01.md#2-modelo-entidad-relación) · [INAP · 2024-12-14 · pregunta 31](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 106 · C
+
+En 2FN los atributos no primos dependen completamente de cada clave candidata, sin dependencias parciales. [Bloque III, tema 1, § 7](../../bloque-03-desarrollo-de-sistemas/tema-01.md#7-normalización) · [INAP · 2024-12-14 · pregunta 32](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 107 · A
+
+Una asociación vincula ocurrencias de entidades que participan en una relación; no implica herencia por sí sola. [Bloque III, tema 1, § 2](../../bloque-03-desarrollo-de-sistemas/tema-01.md#2-modelo-entidad-relación) · [INAP · 2024-12-14 · pregunta 33](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 108 · A
+
+El grado es el número de atributos o columnas y la cardinalidad el número de tuplas o filas. [Bloque III, tema 1, § 3](../../bloque-03-desarrollo-de-sistemas/tema-01.md#3-fundamentos-del-modelo-lógico-relacional) · [INAP · 2026-05-23 · pregunta 38](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 109 · D
+
+En la notación E/R de Chen una elipse discontinua identifica un atributo derivado, calculable a partir de otros. [Bloque III, tema 1, § 2](../../bloque-03-desarrollo-de-sistemas/tema-01.md#2-modelo-entidad-relación) · [INAP · 2026-05-23 · pregunta 39](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 110 · C
+
+Un atributo describe una propiedad asociada a una entidad, como nombre o fecha. [Bloque III, tema 1, § 2](../../bloque-03-desarrollo-de-sistemas/tema-01.md#2-modelo-entidad-relación) · [INAP · 2026-07-24 · pregunta 35](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 111 · C
+
+La agregación en E/R extendido permite tratar una relación y sus entidades participantes como una unidad a mayor nivel de abstracción. [Bloque III, tema 1, § 2](../../bloque-03-desarrollo-de-sistemas/tema-01.md#2-modelo-entidad-relación) · [INAP · 2026-07-24 · pregunta 36](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 112 · C
+
+Una clave foránea referencia una clave candidata de otra relación, habitualmente primaria. [Bloque III, tema 1, § 3](../../bloque-03-desarrollo-de-sistemas/tema-01.md#3-fundamentos-del-modelo-lógico-relacional) · [INAP · 2026-07-24 · pregunta 37](../../examenes/tai-l-2026-extraordinario.json).

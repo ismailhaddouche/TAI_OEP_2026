@@ -401,3 +401,63 @@ Indirection introduce un intermediario entre elementos que de otro modo quedarí
 ## Pregunta 100 · D
 
 Memento captura el estado que el objeto necesita recuperar más adelante. Otro componente puede custodiar esa captura sin que se expongan los detalles internos del objeto. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.4.4](../../bloque-03-desarrollo-de-sistemas/tema-04.md#944-command-iterator-y-otros-patrones).
+
+## Pregunta 101 · A
+
+abstract impide instanciar directamente una clase y permite declarar métodos abstractos; puede contener métodos concretos. [Bloque III, tema 4, § 3](../../bloque-03-desarrollo-de-sistemas/tema-04.md#3-herencia-polimorfismo-y-sobrecarga) · [INAP · 2021-11-06 · pregunta 40](../../examenes/tai-l-2021.json).
+
+## Pregunta 102 · C
+
+Una clase Java utiliza implements para declarar las interfaces que implementa; extends expresa herencia de clase. [Bloque III, tema 4, § 3](../../bloque-03-desarrollo-de-sistemas/tema-04.md#3-herencia-polimorfismo-y-sobrecarga) · [INAP · 2021-11-06 · pregunta 41](../../examenes/tai-l-2021.json).
+
+## Pregunta 103 · A
+
+Decorator incorpora responsabilidades a objetos mediante composición, sin cambiar la clase original. [Bloque III, tema 4, § 9](../../bloque-03-desarrollo-de-sistemas/tema-04.md#9-patrones-de-diseño) · [INAP · 2021-11-06 · pregunta 44](../../examenes/tai-l-2021.json).
+
+## Pregunta 104 · C
+
+UML incluye asociaciones, agregación, composición, generalización y dependencia; dispersión no es una relación UML. [Bloque III, tema 4, § 5](../../bloque-03-desarrollo-de-sistemas/tema-04.md#5-uml-lenguaje-unificado-de-modelado) · [INAP · 2021-11-06 · pregunta 45](../../examenes/tai-l-2021.json).
+
+## Pregunta 105 · B
+
+GRASP agrupa patrones para asignar responsabilidades a objetos de forma coherente. [Bloque III, tema 4, § 4](../../bloque-03-desarrollo-de-sistemas/tema-04.md#4-diseño-orientado-a-objetos-responsabilidades-y-calidad) · [INAP · 2023-09-17 · pregunta 44](../../examenes/tai-l-2023.json).
+
+## Pregunta 106 · A
+
+Un diagrama de interacción desarrolla un escenario mostrando mensajes entre participantes, por ejemplo una secuencia. [Bloque III, tema 4, § 7](../../bloque-03-desarrollo-de-sistemas/tema-04.md#7-diagramas-uml-de-comportamiento-e-interacción) · [INAP · 2023-09-17 · pregunta 46](../../examenes/tai-l-2023.json).
+
+## Pregunta 107 · A
+
+La generalización modela una relación es-un; una subclase hereda características del tipo general. [Bloque III, tema 4, § 3](../../bloque-03-desarrollo-de-sistemas/tema-04.md#3-herencia-polimorfismo-y-sobrecarga) · [INAP · 2024-12-14 · pregunta 40](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 108 · D
+
+UML incluye diagramas estructurales y de comportamiento, por ejemplo clases, actividades y secuencias. [Bloque III, tema 4, § 5](../../bloque-03-desarrollo-de-sistemas/tema-04.md#5-uml-lenguaje-unificado-de-modelado) · [INAP · 2024-12-14 · pregunta 41](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 109 · D
+
+Composite representa jerarquías parte-todo y trata hojas y compuestos uniformemente; añadir responsabilidades dinámicas corresponde a Decorator. [Bloque III, tema 4, § 9](../../bloque-03-desarrollo-de-sistemas/tema-04.md#9-patrones-de-diseño) · [INAP · 2024-12-14 · pregunta 42](../../examenes/tai-l-2024-a.json).
+
+## Pregunta 110 · B
+
+Observer notifica a los suscriptores cuando cambia el estado del sujeto observado. [Bloque III, tema 4, § 9](../../bloque-03-desarrollo-de-sistemas/tema-04.md#9-patrones-de-diseño) · [INAP · 2026-05-23 · pregunta 45](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 111 · C
+
+Sobrescritura redefine en la subclase un método heredado con firma compatible; sobrecarga usa distintos parámetros. [Bloque III, tema 4, § 3](../../bloque-03-desarrollo-de-sistemas/tema-04.md#3-herencia-polimorfismo-y-sobrecarga) · [INAP · 2026-05-23 · pregunta 46](../../examenes/tai-l-2026-a.json).
+
+## Pregunta 112 · C
+
+El acoplamiento común se da cuando varios módulos comparten datos o estado global. [Bloque III, tema 4, § 4](../../bloque-03-desarrollo-de-sistemas/tema-04.md#4-diseño-orientado-a-objetos-responsabilidades-y-calidad) · [INAP · 2026-07-24 · pregunta 41](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 113 · A
+
+UML usa '-' para visibilidad private, '+' para public, '#' para protected y '~' para package. [Bloque III, tema 4, § 6](../../bloque-03-desarrollo-de-sistemas/tema-04.md#6-diagramas-de-clases-uml) · [INAP · 2026-07-24 · pregunta 42](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 114 · A
+
+DIP exige depender de abstracciones y no de detalles de implementación, tanto en módulos de alto como de bajo nivel. [Bloque III, tema 4, § 4](../../bloque-03-desarrollo-de-sistemas/tema-04.md#4-diseño-orientado-a-objetos-responsabilidades-y-calidad) · [INAP · 2026-07-24 · pregunta 43](../../examenes/tai-l-2026-extraordinario.json).
+
+## Pregunta 115 · B
+
+El diagrama de secuencia UML muestra mensajes entre líneas de vida en orden temporal. [Bloque III, tema 4, § 7](../../bloque-03-desarrollo-de-sistemas/tema-04.md#7-diagramas-uml-de-comportamiento-e-interacción) · [INAP · 2026-07-24 · reserva 5](../../examenes/tai-l-2026-extraordinario.json).

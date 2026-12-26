@@ -706,32 +706,127 @@
 - c) `RAISE` sin argumento.
 - d) `WHEN OTHERS`.
 
+**101.** Teniendo una base de datos relacional, con una tabla "Empleados" con campos {Id, Nombre, Puesto, Salario,....}, indique cuál sería una forma válida de comenzar la creación de un Trigger en ANSI SQL, si lo que se quiere validar es un cambio de valor del campo "Salario":
+
+- a) CREATE TRIGGER Validar_salario BEFORE UPDATE OF Salario OF TABLE Empleados
+- b) CREATE NEW TRIGGER BEFORE UPDATE OF Salario ON Empleados
+- c) CREATE TRIGGER Validar_salario IN Empleados BEFORE UPDATE OF Salario
+- d) CREATE TRIGGER Validar_salario BEFORE UPDATE OF Salario ON Empleados
+
+**102.** Si utilizamos el gestor de base de datos Oracle (v.10g), ¿qué podríamos hacer si dentro de una transacción de la base de datos se quiere establecer un punto de recuperación?
+
+- a) Utilizar la sentencia SAVEPOINT y así definir un punto de salvaguarda dentro de una transacción.
+- b) Utilizar la sentencia ROLLBACK y así definir un punto de salvaguarda dentro de una transacción
+- c) Usar los comandos GRANT para dar permisos adecuados de administrador DBA sobre las tablas.
+- d) Utilizar la sentencia RECOVERPOINT y así definir un punto de salvaguarda dentro de una transacción.
+
+**103.** Con respecto a las sentencias del lenguaje SQL, indique la respuesta INCORRECTA:
+
+- a) Sentencia DELETE sirve para borrar en forma sencilla distintos objetos como por ejemplo base de datos, tablas o índices.
+- b) La sentencia INSERT agrega uno o más registros a una tabla en una base de datos relacional.
+- c) La sentencia UPDATE modifica los valores de un conjunto de registros existentes en una tabla.
+- d) La sentencia GRANT se utiliza para dar permisos a un usuario.
+
+**104.** Señale la respuesta INCORRECTA. Los tipos más corrientes de anomalías de base de datos son:
+
+- a) Lecturas no repetibles.
+- b) Lecturas hundidas.
+- c) Lecturas sucias.
+- d) Lecturas fantasma.
+
+**105.** En SQL, ¿cómo se pueden eliminar los datos en una tabla, pero no la propia definición de la tabla?
+
+- a) DROP TABLE
+- b) DELETE
+- c) REMOVE
+- d) ERASE
+
+**106.** Referente al comando DROP de SQL, es correcto decir:
+
+- a) Es un comando DCL.
+- b) Puede ser ejecutado por disparadores (triggers).
+- c) Se utiliza para eliminar la estructura de una tabla junto con cualquier dato almacenado en ella.
+- d) Utiliza WHERE para condiciones de filtrado.
+
+**107.** ¿A qué tipo de comandos SQL pertenece la instrucción DENY en Transact-SQL?
+
+- a) DCL.
+- b) DQL.
+- c) DML.
+- d) TCL.
+
+**108.** En SQL, si se quiere restituir todas las modificaciones de datos realizadas desde el inicio de una transacción, o desde un punto de retorno, se debe usar la sentencia:
+
+- a) SAVEPOINT
+- b) DELETE
+- c) ROLLBACK
+- d) RETURNBACK
+
+**109.** En una base de datos relacional existe una tabla "Departamento". Si lo que se quiere validar es un cambio antes del evento, indique cuál sería una forma válida de comenzar la creación de un Trigger en el estándar ANSI SQL:
+
+- a) CREATE TRIGGER Validar_cambio BEFORE UPDATE OF TABLE Departamento
+- b) CREATE NEW TRIGGER Validar_cambio OF Departamento BEFORE UPDATE
+- c) CREATE TRIGGER Validar_cambio ON TABLE Departamento BEFORE UPDATE
+- d) CREATE TRIGGER Validar_cambio BEFORE UPDATE ON Departamento
+
+**110.** ¿Qué tipos de disparadores o triggers contempla SQL Server?
+
+- a) DML, DMC y AFTER.
+- b) DML, DDL y LOGON.
+- c) DML, DDL y EXTENDS.
+- d) DML, DMZ y FTL.
+
+**111.** En relación a los niveles de aislamiento de transacción que se definen mediante ANSI SQL, indique cuál de las siguientes sentencias es correcta:
+
+- a) La lectura repetible protege contra la lectura sucia y la lectura no repetible, pero no contra la lectura fantasma.
+- b) La lectura no confirmada protege contra la lectura sucia, pero no contra la lectura no repetible, ni contra la lectura fantasma.
+- c) La lectura confirmada no protege contra la lectura sucia, ni contra la lectura no repetible, ni contra la lectura fantasma.
+- d) Serializable protege contra la lectura sucia y la lectura fantasma, pero no contra la lectura no repetible.
+
+**112.** En el sistema gestor de base de datos Oracle, indique qué valor numérico devolverá la ejecución de la siguiente sentencia: SELECT INSTR('Corporate Floor','or', 3, 2) "Prueba" FROM DUAL;
+
+- a) 2
+- b) 5
+- c) 13
+- d) 14
+
+**113.** ¿Cuáles son los tipos de procedimientos almacenados que se pueden usar en SQL Server?
+
+- a) Definidos por el usuario, temporales, de sistema y extendidos.
+- b) Definidos por el usuario, locales, de sistema, almacenados y extendidos.
+- c) Definidos por el usuario, locales, de sistema y almacenados.
+- d) Definidos por el usuario, globales, de sistema y extendidos.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | D | 26 | B | 51 | D | 76 | A |
-| 2 | C | 27 | B | 52 | D | 77 | D |
-| 3 | D | 28 | B | 53 | A | 78 | A |
-| 4 | C | 29 | D | 54 | D | 79 | A |
-| 5 | C | 30 | A | 55 | D | 80 | C |
-| 6 | D | 31 | D | 56 | B | 81 | D |
-| 7 | B | 32 | C | 57 | A | 82 | B |
-| 8 | C | 33 | B | 58 | B | 83 | D |
-| 9 | B | 34 | D | 59 | A | 84 | D |
-| 10 | A | 35 | C | 60 | A | 85 | B |
-| 11 | C | 36 | D | 61 | B | 86 | A |
-| 12 | C | 37 | A | 62 | D | 87 | C |
-| 13 | D | 38 | B | 63 | B | 88 | A |
-| 14 | A | 39 | D | 64 | A | 89 | C |
-| 15 | A | 40 | A | 65 | A | 90 | A |
-| 16 | C | 41 | A | 66 | B | 91 | C |
-| 17 | C | 42 | D | 67 | B | 92 | A |
-| 18 | A | 43 | B | 68 | C | 93 | C |
-| 19 | D | 44 | B | 69 | C | 94 | C |
-| 20 | D | 45 | D | 70 | C | 95 | A |
-| 21 | C | 46 | D | 71 | B | 96 | B |
-| 22 | D | 47 | A | 72 | B | 97 | D |
-| 23 | A | 48 | B | 73 | D | 98 | D |
-| 24 | A | 49 | B | 74 | D | 99 | C |
-| 25 | C | 50 | C | 75 | A | 100 | A |
+| 1 | D | 30 | A | 59 | A | 88 | A |
+| 2 | C | 31 | D | 60 | A | 89 | C |
+| 3 | D | 32 | C | 61 | B | 90 | A |
+| 4 | C | 33 | B | 62 | D | 91 | C |
+| 5 | C | 34 | D | 63 | B | 92 | A |
+| 6 | D | 35 | C | 64 | A | 93 | C |
+| 7 | B | 36 | D | 65 | A | 94 | C |
+| 8 | C | 37 | A | 66 | B | 95 | A |
+| 9 | B | 38 | B | 67 | B | 96 | B |
+| 10 | A | 39 | D | 68 | C | 97 | D |
+| 11 | C | 40 | A | 69 | C | 98 | D |
+| 12 | C | 41 | A | 70 | C | 99 | C |
+| 13 | D | 42 | D | 71 | B | 100 | A |
+| 14 | A | 43 | B | 72 | B | 101 | D |
+| 15 | A | 44 | B | 73 | D | 102 | A |
+| 16 | C | 45 | D | 74 | D | 103 | A |
+| 17 | C | 46 | D | 75 | A | 104 | B |
+| 18 | A | 47 | A | 76 | A | 105 | B |
+| 19 | D | 48 | B | 77 | D | 106 | C |
+| 20 | D | 49 | B | 78 | A | 107 | A |
+| 21 | C | 50 | C | 79 | A | 108 | C |
+| 22 | D | 51 | D | 80 | C | 109 | D |
+| 23 | A | 52 | D | 81 | D | 110 | B |
+| 24 | A | 53 | A | 82 | B | 111 | A |
+| 25 | C | 54 | D | 83 | D | 112 | D |
+| 26 | B | 55 | D | 84 | D | 113 | A |
+| 27 | B | 56 | B | 85 | B |  |  |
+| 28 | B | 57 | A | 86 | A |  |  |
+| 29 | D | 58 | B | 87 | C |  |  |

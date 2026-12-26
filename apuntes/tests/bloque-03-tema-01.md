@@ -704,32 +704,119 @@
 - c) Reunión.
 - d) Selección.
 
+**101.** Indique la definición correcta en referencia a los diagramas de flujo de datos de Métrica v3:
+
+- a) Almacén de datos: representa la información en movimiento utilizada por el sistema.
+- b) Proceso de control: representa procesos que coordinan y sincronizan las actividades de otros procesos del diagrama de flujo de datos.
+- c) Flujo de control: representa el flujo entre dos procesos de control.
+- d) Flujo de datos: representa el movimiento de los datos, y establece la comunicación entre dos almacenes.
+
+**102.** Una tabla se encuentra en Tercera Forma Normal (3FN) si:
+
+- a) Está en 2FN y todo atributo que no forma parte de una clave candidata depende de ella al completo.
+- b) Está en 2FN y no existe ninguna dependencia transitiva de atributos no principales respecto de las claves.
+- c) Está en 2FN y no existen relaciones de dependencia de reunión no triviales que no se generen desde las claves.
+- d) Está en 2FN y los atributos que no forman parte de ninguna clave dependen de la clave principal.
+
+**103.** Según Métrica v3, en la teoría de la normalización se define el término de Dependencia Funcional como:
+
+- a) Un atributo Y depende funcionalmente respecto de otro X, si depende funcionalmente de él en su totalidad, es decir, no depende de ninguno de los posibles atributos que formen parte de X.
+- b) Un atributo Y se dice que depende funcionalmente de otro X si, y sólo si, a cada valor de X le corresponde un único valor de Y.
+- c) Un atributo depende funcionalmente de otro si, y sólo si, depende de él a través de otro atributo.
+- d) Un atributo X sólo puede tomar un único valor de dominio simple.
+
+**104.** Señale la respuesta correcta relativa al Modelo Entidad/Relación Extendido según establece METRICA v3:
+
+- a) Un atributo se define sobre diversos dominios.
+- b) El dominio no tiene existencia propia y depende de las entidades, las relaciones o los atributos.
+- c) La entidad es aquel objeto, real o abstracto, acerca del cual se desea almacenar información en la base de datos.
+- d) La clave candidata es el conjunto de atributos que garantizan la unicidad de las ocurrencias e identifican la ocurrencia unívocamente.
+
+**105.** De acuerdo con Métrica v3, en el Modelo Entidad/Relación Extendido, ¿cuál es el término que representa la participación en la relación de cada una de las entidades afectadas?
+
+- a) Atributo.
+- b) Cardinalidad.
+- c) Tipo de Correspondencia.
+- d) Dominio.
+
+**106.** Señale la respuesta correcta sobre la normalización de bases de datos en Métrica v3:
+
+- a) Un atributo tiene dependencia funcional completa de otro si, y sólo si, depende de él a través de otro atributo.
+- b) Una entidad está en 1FN si tiene grupos repetitivos, es decir, un atributo puede tomar varios valores de un dominio simple.
+- c) Una entidad está en 2FN si está en 1FN y todos los atributos que no forman parte de las claves candidatas tienen dependencia funcional completa respecto de éstas.
+- d) Una relación en 3FN estará también en 2FN, pero no en 1FN.
+
+**107.** Señale, de entre las siguientes opciones, el mecanismo en el Modelo Entidad/Relación Extendido que recoge Métrica v3 consistente en relacionar dos tipos de entidades que normalmente son de dominios independientes, pero coyunturalmente se asocian:
+
+- a) Asociación.
+- b) Generalización.
+- c) PERT.
+- d) Regresión.
+
+**108.** En una entidad de base de datos con 4 columnas y 7 filas:
+
+- a) El grado es 4 y la cardinalidad 7.
+- b) La cardinalidad es 4 y el grado 7.
+- c) El grado es 4 y el dominio 7.
+- d) El dominio es 4 y la cardinalidad 7.
+
+**109.** Un atributo representado con una elipse discontinua en un diagrama entidad-relación significa que es un atributo:
+
+- a) Clave primaria.
+- b) Compuesto.
+- c) Multivaluado.
+- d) Derivado.
+
+**110.** En el diseño conceptual de bases de datos, un atributo es:
+
+- a) Un objeto, real o abstracto, distinguible de otros objetos.
+- b) Una conexión semántica entre dos, o más, conjuntos de entidades.
+- c) Una propiedad asociada a un conjunto de entidades.
+- d) Una asociación que se establece entre tipos de entidad.
+
+**111.** Indique cuál de las siguientes definiciones es correcta respecto al modelo Entidad/Relación extendido.
+
+- a) La generalización permite abstraer un tipo de entidad de nivel inferior (subtipo) a partir de varios tipos de entidad (supertipos).
+- b) En la especialización, un subtipo se descompone en uno o varios supertipos, los cuales heredan todos los atributos y relaciones del subtipo, además de tener los suyos propios.
+- c) La agregación consiste en construir un nuevo tipo de entidad como composición de otros y su tipo de relación y así poder manejarlo en un nivel de abstracción mayor.
+- d) En una asociación se relacionan dos tipos de entidades independientes que pertenecen al mismo dominio y que coyunturalmente no se asocian.
+
+**112.** En el contexto de las bases de datos relacionales, ¿cómo se denomina a una columna o grupo de columnas de una tabla que contiene valores que coinciden con la clave primaria de otra tabla?
+
+- a) Clave primaria externa.
+- b) Clave referencia.
+- c) Clave foránea.
+- d) Clave compuesta.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | B | 26 | B | 51 | A | 76 | B |
-| 2 | A | 27 | C | 52 | D | 77 | D |
-| 3 | B | 28 | B | 53 | A | 78 | B |
-| 4 | C | 29 | A | 54 | B | 79 | D |
-| 5 | A | 30 | D | 55 | B | 80 | A |
-| 6 | A | 31 | A | 56 | D | 81 | D |
-| 7 | D | 32 | A | 57 | B | 82 | B |
-| 8 | D | 33 | D | 58 | B | 83 | B |
-| 9 | C | 34 | C | 59 | A | 84 | C |
-| 10 | A | 35 | A | 60 | B | 85 | B |
-| 11 | C | 36 | D | 61 | A | 86 | A |
-| 12 | D | 37 | D | 62 | B | 87 | A |
-| 13 | B | 38 | B | 63 | B | 88 | C |
-| 14 | A | 39 | A | 64 | C | 89 | A |
-| 15 | B | 40 | D | 65 | A | 90 | C |
-| 16 | C | 41 | A | 66 | C | 91 | A |
-| 17 | C | 42 | A | 67 | B | 92 | B |
-| 18 | A | 43 | A | 68 | D | 93 | A |
-| 19 | D | 44 | D | 69 | B | 94 | A |
-| 20 | C | 45 | C | 70 | D | 95 | D |
-| 21 | C | 46 | C | 71 | C | 96 | C |
-| 22 | D | 47 | D | 72 | C | 97 | B |
-| 23 | B | 48 | A | 73 | A | 98 | D |
-| 24 | C | 49 | A | 74 | D | 99 | B |
-| 25 | C | 50 | B | 75 | A | 100 | B |
+| 1 | B | 29 | A | 57 | B | 85 | B |
+| 2 | A | 30 | D | 58 | B | 86 | A |
+| 3 | B | 31 | A | 59 | A | 87 | A |
+| 4 | C | 32 | A | 60 | B | 88 | C |
+| 5 | A | 33 | D | 61 | A | 89 | A |
+| 6 | A | 34 | C | 62 | B | 90 | C |
+| 7 | D | 35 | A | 63 | B | 91 | A |
+| 8 | D | 36 | D | 64 | C | 92 | B |
+| 9 | C | 37 | D | 65 | A | 93 | A |
+| 10 | A | 38 | B | 66 | C | 94 | A |
+| 11 | C | 39 | A | 67 | B | 95 | D |
+| 12 | D | 40 | D | 68 | D | 96 | C |
+| 13 | B | 41 | A | 69 | B | 97 | B |
+| 14 | A | 42 | A | 70 | D | 98 | D |
+| 15 | B | 43 | A | 71 | C | 99 | B |
+| 16 | C | 44 | D | 72 | C | 100 | B |
+| 17 | C | 45 | C | 73 | A | 101 | B |
+| 18 | A | 46 | C | 74 | D | 102 | B |
+| 19 | D | 47 | D | 75 | A | 103 | B |
+| 20 | C | 48 | A | 76 | B | 104 | C |
+| 21 | C | 49 | A | 77 | D | 105 | B |
+| 22 | D | 50 | B | 78 | B | 106 | C |
+| 23 | B | 51 | A | 79 | D | 107 | A |
+| 24 | C | 52 | D | 80 | A | 108 | A |
+| 25 | C | 53 | A | 81 | D | 109 | D |
+| 26 | B | 54 | B | 82 | B | 110 | C |
+| 27 | C | 55 | B | 83 | B | 111 | C |
+| 28 | B | 56 | D | 84 | C | 112 | C |

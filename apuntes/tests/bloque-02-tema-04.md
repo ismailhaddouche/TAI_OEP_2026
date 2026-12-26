@@ -704,32 +704,134 @@
 - c) El sistema ejecuta cada instrucción tras recibirla de una terminal remota.
 - d) Se ejecutan de forma no interactiva y sus resultados se recogen después.
 
+**101.** ¿Qué modalidad de gestión de dispositivos móviles se basa en permitir al usuario usar su propio dispositivo personal para tareas profesionales o educativas?
+
+- a) COPE
+- b) BYOD
+- c) COBO
+- d) CYOD
+
+**102.** Sobre la compatibilidad de procesos y bibliotecas en Windows de 64 bits, cuál de las siguientes afirmaciones NO es correcta:
+
+- a) En Windows de 64 bits, un proceso de 64 bits no puede cargar una biblioteca de vínculos dinámicos (DLL) de 32 bits.
+- b) En Windows de 64 bits, un proceso de 32 bits no puede cargar un archivo DLL de 64 bits.
+- c) En Windows de 64 bits se admiten llamadas a procedimientos remotos (RPC) entre procesos de 64 y 32 bits solo en el mismo equipo.
+- d) En Windows de 64 bits se admiten llamadas a procedimientos remotos (RPC) entre procesos de 64 y 32 bits tanto en el mismo equipo como entre equipos distintos.
+
+**103.** Señale la respuesta INCORRECTA sobre el kernel de un Sistema Operativo:
+
+- a) Controla todas las funciones importantes del hardware.
+- b) Se encarga del procesamiento paralelo de tareas (multitasking).
+- c) Es el núcleo del procesador.
+- d) Recibe peticiones de servicio de los procesos y los comunica con el hardware.
+
+**104.** Dentro de los dispositivos Android, es posible encontrar un gran número de capas de personalización. Señale cuál NO es una de ellas:
+
+- a) MIUI
+- b) PenPoint OS
+- c) One UI
+- d) OriginOS
+
+**105.** ¿Cuál es la función del kernel en un sistema operativo Unix/Linux?
+
+- a) Gestionar la interfaz gráfica.
+- b) Controlar los procesos, la memoria y la administración de dispositivos.
+- c) Proveer servicios de red como TCP/IP.
+- d) Facilitar la comunicación entre usuarios a través de terminales.
+
+**106.** Señale la respuesta INCORRECTA. Android NDK:
+
+- a) Es un conjunto de herramientas que permiten implementar partes de las aplicaciones de Android mediante C y C++.
+- b) Genera librerías binarias para cada arquitectura de procesador que se pueden invocar desde Java por medio de JNI (Java Native Interface).
+- c) Se recomienda su uso con aplicaciones intensivas a nivel computacional, como juegos o simulaciones físicas.
+- d) No permite la reutilización de código, no pudiendo usar bibliotecas de otros desarrolladores.
+
+**107.** ¿Cuál de los siguientes conceptos permite que un proceso ejecute múltiples tareas de manera simultánea o concurrente en un sistema operativo?
+
+- a) Segmentación.
+- b) Paginación.
+- c) Prepaging.
+- d) Hilos.
+
+**108.** ¿Cuál es el kernel sobre el que se basa Android?
+
+- a) Mach Kernel.
+- b) Windows NT Kernel.
+- c) Kernel de Linux.
+- d) Microkernel L4.
+
+**109.** En el contexto de iOS, ¿cómo se denomina la técnica que garantiza que las aplicaciones solo accedan a sus propios recursos y datos, mejorando la seguridad del sistema?
+
+- a) Sandboxing.
+- b) Jailbreaking.
+- c) Sideloading.
+- d) Hypervisioning.
+
+**110.** ¿Cuál de los siguientes algoritmos de planificación de CPU asigna un quantum de tiempo de CPU a cada proceso?
+
+- a) FCFS.
+- b) SJF.
+- c) Por prioridades.
+- d) Round Robin.
+
+**111.** En un sistema Linux, el directorio /etc contiene:
+
+- a) Los ficheros y directorios del usuario.
+- b) Los ficheros de configuración del sistema.
+- c) Los directorios de los usuarios.
+- d) Los ficheros binarios ejecutables esenciales del sistema.
+
+**112.** El framework de Wi-Fi en Android 14 y superior tiene tres HAL de Wi-Fi. Señale cuál es uno de ellos:
+
+- a) HAL de Supervisor.
+- b) HAL de Comunicación.
+- c) HAL de Hostapd.
+- d) HAL de Wi-Fi.
+
+**113.** Dentro de los elementos constitutivos de un sistema operativo, ¿cómo se denomina a la estructura de datos que contiene información sobre un proceso?
+
+- a) Tabla de páginas.
+- b) Vector de interrupciones.
+- c) Descriptor de segmento.
+- d) Bloque de control de proceso.
+
+**114.** En el sistema operativo Android, ¿qué extensión tienen los archivos ejecutables Dalvik?
+
+- a) .dex
+- b) .apk
+- c) .dvk
+- d) .dxk
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | C | 26 | B | 51 | B | 76 | D |
-| 2 | A | 27 | D | 52 | D | 77 | B |
-| 3 | A | 28 | D | 53 | A | 78 | A |
-| 4 | C | 29 | C | 54 | B | 79 | A |
-| 5 | C | 30 | C | 55 | B | 80 | C |
-| 6 | A | 31 | B | 56 | C | 81 | D |
-| 7 | B | 32 | C | 57 | D | 82 | D |
-| 8 | C | 33 | D | 58 | A | 83 | B |
-| 9 | D | 34 | B | 59 | C | 84 | D |
-| 10 | A | 35 | D | 60 | A | 85 | D |
-| 11 | A | 36 | A | 61 | C | 86 | A |
-| 12 | A | 37 | C | 62 | C | 87 | A |
-| 13 | B | 38 | B | 63 | C | 88 | A |
-| 14 | B | 39 | D | 64 | D | 89 | C |
-| 15 | C | 40 | D | 65 | C | 90 | C |
-| 16 | B | 41 | C | 66 | C | 91 | C |
-| 17 | B | 42 | B | 67 | C | 92 | D |
-| 18 | A | 43 | D | 68 | A | 93 | C |
-| 19 | B | 44 | A | 69 | A | 94 | B |
-| 20 | B | 45 | D | 70 | C | 95 | D |
-| 21 | A | 46 | C | 71 | A | 96 | B |
-| 22 | D | 47 | B | 72 | A | 97 | A |
-| 23 | C | 48 | C | 73 | A | 98 | B |
-| 24 | B | 49 | C | 74 | D | 99 | A |
-| 25 | D | 50 | B | 75 | B | 100 | D |
+| 1 | C | 30 | C | 59 | C | 88 | A |
+| 2 | A | 31 | B | 60 | A | 89 | C |
+| 3 | A | 32 | C | 61 | C | 90 | C |
+| 4 | C | 33 | D | 62 | C | 91 | C |
+| 5 | C | 34 | B | 63 | C | 92 | D |
+| 6 | A | 35 | D | 64 | D | 93 | C |
+| 7 | B | 36 | A | 65 | C | 94 | B |
+| 8 | C | 37 | C | 66 | C | 95 | D |
+| 9 | D | 38 | B | 67 | C | 96 | B |
+| 10 | A | 39 | D | 68 | A | 97 | A |
+| 11 | A | 40 | D | 69 | A | 98 | B |
+| 12 | A | 41 | C | 70 | C | 99 | A |
+| 13 | B | 42 | B | 71 | A | 100 | D |
+| 14 | B | 43 | D | 72 | A | 101 | B |
+| 15 | C | 44 | A | 73 | A | 102 | C |
+| 16 | B | 45 | D | 74 | D | 103 | C |
+| 17 | B | 46 | C | 75 | B | 104 | B |
+| 18 | A | 47 | B | 76 | D | 105 | B |
+| 19 | B | 48 | C | 77 | B | 106 | D |
+| 20 | B | 49 | C | 78 | A | 107 | D |
+| 21 | A | 50 | B | 79 | A | 108 | C |
+| 22 | D | 51 | B | 80 | C | 109 | A |
+| 23 | C | 52 | D | 81 | D | 110 | D |
+| 24 | B | 53 | A | 82 | D | 111 | B |
+| 25 | D | 54 | B | 83 | B | 112 | C |
+| 26 | B | 55 | B | 84 | D | 113 | D |
+| 27 | D | 56 | C | 85 | D | 114 | A |
+| 28 | D | 57 | D | 86 | A |  |  |
+| 29 | C | 58 | A | 87 | A |  |  |

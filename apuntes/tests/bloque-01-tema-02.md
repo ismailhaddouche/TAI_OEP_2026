@@ -704,32 +704,134 @@
 - c) Cuatro Congreso, cuatro Senado, tres Gobierno y uno CGPJ.
 - d) Seis Congreso, dos Senado, dos Gobierno y dos CGPJ.
 
+**101.** Según el artículo 159 de la Constitución Española, el Tribunal Constitucional se compone de:
+
+- a) Doce miembros nombrados por el Rey; de ellos, tres serán a propuesta del Congreso por mayoría de tres quintos de sus miembros.
+- b) Doce miembros nombrados por el Rey; de ellos, cuatro serán a propuesta del Congreso por mayoría de tres quintos de sus miembros.
+- c) Dieciséis miembros nombrados por el Rey; de ellos, cuatro serán a propuesta del Congreso por mayoría de tres quintos de sus miembros.
+- d) Dieciséis miembros nombrados por el Rey; de ellos, tres serán a propuesta del Congreso por mayoría de tres quintos de sus miembros.
+
+**102.** Según el artículo 68 de la Constitución Española, indique de cuántos diputados se compone el Congreso:
+
+- a) De un mínimo de 250 y de un máximo de 350.
+- b) De un mínimo de 300 y de un máximo de 400.
+- c) De un mínimo de 300 y de un máximo de 350.
+- d) De un mínimo de 350 y de un máximo de 400.
+
+**103.** Según el artículo 68 de la CE, ¿cuál es la circunscripción electoral en nuestro sistema electoral?
+
+- a) La provincia.
+- b) El municipio.
+- c) La Comunidad Autónoma.
+- d) Distrito Municipal.
+
+**104.** De acuerdo con el artículo 78 de la CE, expirado el mandato de las Cortes Generales o en caso de disolución de las mismas, las Diputaciones Permanentes seguirán ejerciendo sus funciones hasta:
+
+- a) La celebración de las elecciones.
+- b) La proclamación de los resultados electorales definitivos.
+- c) La elección de los nuevos presidentes de cada una de las Cámaras de las Cortes Generales.
+- d) La constitución de las nuevas Cortes Generales.
+
+**105.** La CE regula la institución del Defensor del Pueblo como:
+
+- a) Alto comisionado del Congreso de los Diputados.
+- b) Alto comisionado de las Cortes Generales.
+- c) Alto comisionado del Poder judicial.
+- d) Alto comisionado del Gobierno de la nación.
+
+**106.** ¿Quién puede ser elegido Defensor del Pueblo, según la Ley Orgánica 3/1981, de 6 de abril?
+
+- a) Cualquier Magistrado elegido por las Cortes Generales.
+- b) Cualquier Senador elegido por las Cortes Generales.
+- c) Cualquier persona que se encuentre en el pleno disfrute de sus derechos civiles.
+- d) Cualquier español mayor de edad que se encuentre en el pleno disfrute de sus derechos civiles y políticos.
+
+**107.** Según el artículo 71 de la Constitución Española de 1978, ¿quién es el competente en las causas contra Diputados y Senadores?
+
+- a) Sala de lo Penal del Tribunal Constitucional.
+- b) Sala de lo Contencioso Administrativo del Tribunal Supremo.
+- c) Sala de lo Penal del Tribunal Supremo.
+- d) Sala de lo Civil del Tribunal Supremo.
+
+**108.** Según el Título III "De las Cortes Generales" de la Constitución Española de 1978, las Cámaras podrán:
+
+- a) Recibir peticiones individuales y colectivas, siempre por escrito, quedando prohibida la presentación directa por manifestaciones ciudadanas.
+- b) Delegar en las Comisiones Legislativas Permanentes la aprobación de proyectos o proposiciones de ley relativas a los Presupuestos Generales del Estado.
+- c) Reunirse en sesión extraordinaria a petición de la mayoría simple de los miembros de cualquiera de las Cámaras.
+- d) Nombrar conjuntamente Comisiones de Investigación sobre asuntos de interés público. Sus conclusiones serán vinculantes para los Tribunales.
+
+**109.** Según lo establecido en el artículo 159 de la Constitución Española de 1978, los miembros del Tribunal Constitucional serán designados por períodos de:
+
+- a) 9 años y se renovarán por terceras partes cada 3.
+- b) 9 años y se renovarán por terceras partes cada 2.
+- c) 6 años y se renovarán por terceras partes cada 3.
+- d) 6 años y se renovarán por terceras partes cada 2.
+
+**110.** ¿Cuál de las siguientes afirmaciones sobre la Diputación Permanente es correcta, según el artículo 78 de la Constitución Española de 1978?
+
+- a) Cada Cámara contará con una Diputación Permanente de al menos quince miembros, elegidos por sufragio directo de entre los parlamentarios de cada grupo.
+- b) La Diputación Permanente del Congreso será presidida por el Presidente del Senado, y la del Senado por el Presidente del Congreso.
+- c) En cada Cámara habrá una Diputación Permanente compuesta de un mínimo de veintiún miembros, que representarán a los grupos parlamentarios en proporción a su importancia numérica.
+- d) La Diputación Permanente solo puede ejercer sus funciones durante los períodos entre sesiones ordinarias, quedando suspendidas en caso de disolución de las Cámaras.
+
+**111.** ¿Cuáles son las funciones que el artículo 66 de la Constitución Española de 1978 atribuye directamente a las Cortes Generales?
+
+- a) Ejercer la potestad legislativa del Estado, aprobar los Presupuestos y controlar la acción del Gobierno.
+- b) Elegir al Presidente del Gobierno, aprobar los Presupuestos y ratificar los tratados internacionales.
+- c) Dictar decretos-leyes, aprobar los Presupuestos y controlar la acción del Gobierno.
+- d) Ejercer la potestad legislativa del Estado, nombrar al Defensor del Pueblo y elegir a los magistrados del Tribunal Supremo.
+
+**112.** Según establece el artículo 66 de la Constitución Española de 1978, las Cortes Generales están formadas por:
+
+- a) El Congreso de los Diputados y el Senado.
+- b) El Congreso de los Diputados, el Senado y el Gobierno.
+- c) El Congreso de los Senadores y Diputados.
+- d) El Congreso de los Diputados, el Senado y el Consejo de Estado.
+
+**113.** ¿Qué establece la Constitución Española de 1978 sobre el mandato imperativo de los miembros de las Cortes Generales?
+
+- a) Los miembros de las Cortes Generales están ligados por el mandato imperativo de sus grupos parlamentarios.
+- b) El mandato imperativo es obligatorio en las votaciones sobre reformas constitucionales.
+- c) El mandato imperativo solo se prohíbe para los Senadores, no para los Diputados.
+- d) Los miembros de las Cortes Generales no estarán ligados por mandato imperativo.
+
+**114.** Según el artículo 161 de la Constitución Española de 1978, cuando el Gobierno impugna ante el Tribunal Constitucional una disposición adoptada por los órganos de una Comunidad Autónoma, ¿qué efecto produce dicha impugnación y en qué plazo debe resolverla el Tribunal?
+
+- a) Produce la suspensión automática de la disposición impugnada; el Tribunal Constitucional deberá ratificarla o levantarla en un plazo no superior a seis meses.
+- b) No produce suspensión automática; el Tribunal Constitucional puede acordarla cautelarmente a petición fundada del Gobierno.
+- c) Produce la suspensión de la disposición o resolución recurrida; el Tribunal Constitucional deberá ratificarla o levantarla en un plazo no superior a cinco meses.
+- d) Produce la suspensión cautelar solo si el Tribunal Constitucional la ratifica expresamente en el plazo de tres meses.
+
 ## 2. Solucionario
 
 | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta | Pregunta | Respuesta |
 | ---: | :---: | ---: | :---: | ---: | :---: | ---: | :---: |
-| 1 | D | 26 | A | 51 | A | 76 | B |
-| 2 | C | 27 | C | 52 | A | 77 | C |
-| 3 | C | 28 | D | 53 | A | 78 | B |
-| 4 | D | 29 | D | 54 | B | 79 | D |
-| 5 | D | 30 | B | 55 | C | 80 | A |
-| 6 | A | 31 | C | 56 | C | 81 | A |
-| 7 | A | 32 | B | 57 | D | 82 | B |
-| 8 | D | 33 | D | 58 | B | 83 | B |
-| 9 | D | 34 | B | 59 | D | 84 | A |
-| 10 | B | 35 | D | 60 | B | 85 | D |
-| 11 | C | 36 | B | 61 | A | 86 | D |
-| 12 | A | 37 | B | 62 | A | 87 | A |
-| 13 | B | 38 | C | 63 | A | 88 | B |
-| 14 | C | 39 | D | 64 | C | 89 | B |
-| 15 | A | 40 | A | 65 | D | 90 | C |
-| 16 | D | 41 | B | 66 | C | 91 | D |
-| 17 | B | 42 | D | 67 | C | 92 | B |
-| 18 | C | 43 | B | 68 | D | 93 | A |
-| 19 | A | 44 | A | 69 | B | 94 | C |
-| 20 | B | 45 | B | 70 | C | 95 | B |
-| 21 | D | 46 | B | 71 | B | 96 | D |
-| 22 | B | 47 | C | 72 | D | 97 | A |
-| 23 | D | 48 | B | 73 | C | 98 | D |
-| 24 | A | 49 | D | 74 | D | 99 | C |
-| 25 | A | 50 | A | 75 | B | 100 | A |
+| 1 | D | 30 | B | 59 | D | 88 | B |
+| 2 | C | 31 | C | 60 | B | 89 | B |
+| 3 | C | 32 | B | 61 | A | 90 | C |
+| 4 | D | 33 | D | 62 | A | 91 | D |
+| 5 | D | 34 | B | 63 | A | 92 | B |
+| 6 | A | 35 | D | 64 | C | 93 | A |
+| 7 | A | 36 | B | 65 | D | 94 | C |
+| 8 | D | 37 | B | 66 | C | 95 | B |
+| 9 | D | 38 | C | 67 | C | 96 | D |
+| 10 | B | 39 | D | 68 | D | 97 | A |
+| 11 | C | 40 | A | 69 | B | 98 | D |
+| 12 | A | 41 | B | 70 | C | 99 | C |
+| 13 | B | 42 | D | 71 | B | 100 | A |
+| 14 | C | 43 | B | 72 | D | 101 | B |
+| 15 | A | 44 | A | 73 | C | 102 | B |
+| 16 | D | 45 | B | 74 | D | 103 | A |
+| 17 | B | 46 | B | 75 | B | 104 | D |
+| 18 | C | 47 | C | 76 | B | 105 | B |
+| 19 | A | 48 | B | 77 | C | 106 | D |
+| 20 | B | 49 | D | 78 | B | 107 | C |
+| 21 | D | 50 | A | 79 | D | 108 | A |
+| 22 | B | 51 | A | 80 | A | 109 | A |
+| 23 | D | 52 | A | 81 | A | 110 | C |
+| 24 | A | 53 | A | 82 | B | 111 | A |
+| 25 | A | 54 | B | 83 | B | 112 | A |
+| 26 | A | 55 | C | 84 | A | 113 | D |
+| 27 | C | 56 | C | 85 | D | 114 | C |
+| 28 | D | 57 | D | 86 | D |  |  |
+| 29 | D | 58 | B | 87 | A |  |  |
