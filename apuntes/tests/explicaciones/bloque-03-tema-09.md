@@ -392,7 +392,7 @@ MSBuild lee archivos de proyecto que declaran propiedades, tareas y objetivos. C
 
 ## Pregunta 98 · B
 
-En la Construcción del Sistema de Información, MÉTRICA v3 atribuye al Equipo de Proyecto la tarea CSI 6.1, dedicada a elaborar los manuales de usuario. [MÉTRICA v3, tarea CSI 6.1](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Construccion_del_Sistema_de_Informacion.pdf#page=15) · [Bloque III, tema 9, § 3.3](../../bloque-03-desarrollo-de-sistemas/tema-09.md#33-métrica-versión-3).
+Accountable identifica a quien responde por el resultado; Responsible identifica a quien realiza el trabajo, Consulted a quien se consulta e Informed a quien recibe información. [Bloque III, tema 9, § 3](../../bloque-03-desarrollo-de-sistemas/tema-09.md#3-metodologías-de-desarrollo).
 
 ## Pregunta 99 · B
 
@@ -416,7 +416,7 @@ Apache JMeter genera carga y permite medir rendimiento y concurrencia; no es un 
 
 ## Pregunta 104 · D
 
-El equipo de proyecto participa en la elaboración de manuales de usuario durante la construcción del sistema. [Bloque III, tema 9, § 2](../../bloque-03-desarrollo-de-sistemas/tema-09.md#2-generación-de-código-y-documentación) · [INAP · 2023-09-17 · pregunta 59](../../examenes/tai-l-2023.json).
+El equipo de proyecto participa en la elaboración de manuales de usuario durante la construcción del sistema. [Bloque III, tema 9, § 3.3](../../bloque-03-desarrollo-de-sistemas/tema-09.md#33-métrica-versión-3) · [INAP · 2023-09-17 · pregunta 59](../../examenes/tai-l-2023.json).
 
 ## Pregunta 105 · A
 

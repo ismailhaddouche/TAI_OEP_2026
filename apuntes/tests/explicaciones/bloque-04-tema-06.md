@@ -152,7 +152,7 @@ Full duplex permite que ambos extremos transmitan y reciban simultáneamente. En
 
 ## Pregunta 38 · A
 
-Bluetooth Low Energy divide la banda de 2,4 GHz en 40 canales de radio. En el esquema de canales se distinguen 3 primarios de publicidad y 37 de uso general. [Bluetooth SIG, introducción a Bluetooth LE](https://www.bluetooth.com/bluetooth-le-primer/) · [Bloque IV, tema 6, § 7.2](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#72-redes-personales-e-internet-de-las-cosas).
+Bluetooth Mesh se basa en Bluetooth Low Energy. La interconexión de piconets de Bluetooth Classic da lugar a una scatternet, que constituye un concepto diferente. [Bloque IV, tema 6, § 7.2](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#72-redes-personales-e-internet-de-las-cosas).
 
 ## Pregunta 39 · A
 
@@ -260,7 +260,7 @@ UTRA FDD, la modalidad de UMTS con sentidos separados en frecuencia, utiliza W-C
 
 ## Pregunta 65 · D
 
-IEEE 802.11ax es la base de Wi-Fi 6. La denominación Wi-Fi 6E identifica equipos Wi-Fi 6 que también pueden operar en la banda de 6 GHz. [IEEE, grupo 802.11](https://www.ieee802.org/11/) · [Bloque IV, tema 6, § 7.1](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#71-wi-fi).
+Wi-Fi 6E amplía las posibilidades de IEEE 802.11ax a la banda de 6 GHz, sujeta a la regulación regional. [Bloque IV, tema 6, § 7.1](../../bloque-04-sistemas-y-comunicaciones/tema-06.md#71-wi-fi).
 
 ## Pregunta 66 · D
 

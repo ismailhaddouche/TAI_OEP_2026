@@ -76,7 +76,7 @@ El ENS valora la autenticidad y la trazabilidad junto con la confidencialidad, l
 
 ## Pregunta 19 · D
 
-ATAG se aplica a herramientas de autor. Evalúa tanto que la herramienta sea accesible para quienes crean contenido como que les ayude a producir contenido accesible. [W3C, ATAG 2.0](https://www.w3.org/TR/ATAG20/) · [Bloque III, tema 8, § 3.1](../../bloque-03-desarrollo-de-sistemas/tema-08.md#31-wai-y-wcag).
+La parte A de ATAG se refiere a la accesibilidad de la propia herramienta de autor; la parte B, a su apoyo para crear contenido accesible. [Bloque III, tema 8, § 3.1](../../bloque-03-desarrollo-de-sistemas/tema-08.md#31-wai-y-wcag).
 
 ## Pregunta 20 · A
 
@@ -184,7 +184,7 @@ System Usability Scale (SUS) es un cuestionario de diez ítems que mide la usabi
 
 ## Pregunta 46 · A
 
-En el procedimiento de la Administración General del Estado, el artículo 12 fija un máximo ordinario de 20 días hábiles para responder a solicitudes de información accesible y quejas. [Real Decreto 1112/2018, art. 12](https://www.boe.es/buscar/act.php?id=BOE-A-2018-12699#a12) · [Bloque III, tema 8, § 2.3](../../bloque-03-desarrollo-de-sistemas/tema-08.md#23-declaración-comunicaciones-y-revisión).
+El artículo 13 establece dos meses para resolver la reclamación, distintos de los 20 días hábiles del procedimiento de respuesta a la solicitud o queja del artículo 12. [Bloque III, tema 8, § 2.3](../../bloque-03-desarrollo-de-sistemas/tema-08.md#23-declaración-comunicaciones-y-revisión).
 
 ## Pregunta 47 · D
 

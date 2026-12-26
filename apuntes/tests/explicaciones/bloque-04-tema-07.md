@@ -132,7 +132,7 @@ El tipo 128 de ICMPv6 identifica Echo Request, la solicitud de eco. Echo Reply u
 
 ## Pregunta 33 · B
 
-La capa de presentación trata la sintaxis de los datos intercambiados por las aplicaciones. Puede convertir entre una representación local y la sintaxis de transferencia acordada. [UIT-T X.200](https://www.itu.int/rec/T-REC-X.200/en) · [Bloque IV, tema 7, § 1.2](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#12-modelo-osi).
+SAP (Service Access Point) identifica el punto de acceso a los servicios de la capa. No es una unidad de datos ni información de control. [Bloque IV, tema 7, § 1.1](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#11-comunicación-por-capas).
 
 ## Pregunta 34 · D
 
@@ -308,7 +308,7 @@ Cada router reduce el TTL (Time to Live) de IPv4 al reenviar el datagrama. Al ag
 
 ## Pregunta 77 · C
 
-ISO/IEC 7498-1 especifica el modelo de referencia básico OSI. La recomendación equivalente de UIT-T es X.200. [ISO/IEC 7498-1](https://www.iso.org/standard/20269.html) · [UIT-T X.200](https://www.itu.int/rec/T-REC-X.200/en) · [Bloque IV, tema 7, § 1.2](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#12-modelo-osi).
+FTAM (File Transfer, Access and Management) cubre el acceso y gestión de archivos. X.400 se refiere a mensajería, CMIP a gestión de sistemas y CLNP a red sin conexión. [Bloque IV, tema 7, § 1.2](../../bloque-04-sistemas-y-comunicaciones/tema-07.md#12-modelo-osi).
 
 ## Pregunta 78 · D
 

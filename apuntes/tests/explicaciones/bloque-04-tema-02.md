@@ -448,4 +448,4 @@ VDI centraliza escritorios virtuales en infraestructura remota y los presenta al
 
 ## Pregunta 112 · B
 
-En el catálogo de recuperación Oracle 11g, LIST SCRIPT NAMES lista scripts almacenados locales y globales disponibles. [Bloque IV, tema 2, § 1](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#1-administración-de-bases-de-datos) · [Fuente oficial](https://docs.oracle.com/cd/E25178_01/backup.1111/e10642/rcmcatdb.htm) · [INAP · 2026-07-24 · pregunta 63](../../examenes/tai-l-2026-extraordinario.json).
+En el catálogo de recuperación Oracle 11g, LIST SCRIPT NAMES lista scripts almacenados locales y globales disponibles. [Bloque IV, tema 2, § 3.4](../../bloque-04-sistemas-y-comunicaciones/tema-02.md#34-backup-y-recuperación-de-bases-de-datos) · [Fuente oficial](https://docs.oracle.com/cd/E25178_01/backup.1111/e10642/rcmcatdb.htm) · [INAP · 2026-07-24 · pregunta 63](../../examenes/tai-l-2026-extraordinario.json).

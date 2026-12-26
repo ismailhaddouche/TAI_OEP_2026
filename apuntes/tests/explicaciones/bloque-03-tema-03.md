@@ -448,7 +448,7 @@ En ANSI SQL Repeatable Read elimina lecturas sucias y no repetibles, pero puede 
 
 ## Pregunta 112 · D
 
-INSTR busca desde posición 3 la segunda aparición de or: la primera desde allí comienza en 5 y la segunda en 14. [Bloque III, tema 3, § 3](../../bloque-03-desarrollo-de-sistemas/tema-03.md#3-consultas-select-expresiones-y-filtros) · [INAP · 2026-07-24 · pregunta 40](../../examenes/tai-l-2026-extraordinario.json).
+INSTR busca desde posición 3 la segunda aparición de or: la primera desde allí comienza en 5 y la segunda en 14. [Bloque III, tema 3, § 3.6](../../bloque-03-desarrollo-de-sistemas/tema-03.md#36-funciones-específicas-de-oracle) · [INAP · 2026-07-24 · pregunta 40](../../examenes/tai-l-2026-extraordinario.json).
 
 ## Pregunta 113 · A
 

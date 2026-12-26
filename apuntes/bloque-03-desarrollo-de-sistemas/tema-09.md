@@ -124,6 +124,8 @@ Javadoc genera documentación desde declaraciones y comentarios Java. Sphinx pue
 
 ## 3. Metodologías de desarrollo
 
+Como técnica de gestión de proyectos, la <mark><u>matriz RACI</u> asigna responsabilidades por actividad: Responsible (ejecuta), Accountable (responde por el resultado), Consulted (es consultado) e Informed (recibe información)</mark>.
+
 ### 3.1. Ciclo de vida y modelos clásicos
 
 <mark>ISO/IEC/IEEE 12207 establece procesos del ciclo de vida del software: desde concepción hasta retirada. Un modelo organiza las actividades; una metodología define procedimientos, técnicas y productos; un framework proporciona una estructura adaptable.</mark>
@@ -917,3 +919,4 @@ El <mark>workflow ejecuta pruebas Python en push y pull request</mark>; requiere
 - [Git — Modelo de datos](https://git-scm.com/docs/gitdatamodel).
 - [JUnit 5 — User Guide](https://junit.org/junit5/docs/current/user-guide/).
 - [AWS: casos de uso de CodePipeline](https://docs.aws.amazon.com/es_es/codepipeline/latest/userguide/best-practices.html).
+- [Department of Finance de Irlanda del Norte — Matriz RACI y técnicas de gestión de proyectos](https://www.finance-ni.gov.uk/articles/programme-and-project-management-tools-and-techniques).

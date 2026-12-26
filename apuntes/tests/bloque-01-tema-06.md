@@ -312,12 +312,12 @@
 - c) OCSP.
 - d) RS-232.
 
-**45.** ¿Cuáles son los niveles de seguridad de identificación electrónica previstos en el artículo 8 de eIDAS?
+**45.** Un Estado miembro recibe un medio de identificación electrónica notificado que ofrece nivel de seguridad bajo. Según el artículo 6 de eIDAS, ¿qué régimen se aplica a su reconocimiento transfronterizo?
 
-- a) Básico, medio y avanzado.
-- b) Bajo, sustancial y alto.
-- c) Simple, avanzada y cualificada.
-- d) Bajo, moderado, alto y crítico.
+- a) Debe reconocerlo obligatoriamente para todos los servicios públicos en línea.
+- b) Puede reconocerlo de forma voluntaria.
+- c) Solo puede admitirlo si incorpora una firma cualificada.
+- d) Debe rechazarlo en todos los servicios públicos.
 
 **46.** Durante la validación de un certificado X.509, el servicio OCSP devuelve el estado good. ¿Qué indica por sí sola esta respuesta?
 
@@ -459,10 +459,10 @@
 - c) 30 de junio.
 - d) 31 de marzo.
 
-**66.** Seleccione el formato de firma electrónica definido específicamente para documentos PDF.
+**66.** Un sistema necesita utilizar un perfil de firma electrónica basado en JSON Web Signature (JWS). ¿Qué formato debe seleccionar?
 
-- a) PAdES.
-- b) OCSP.
+- a) JAdES.
+- b) PAdES.
 - c) CAdES.
 - d) XAdES.
 

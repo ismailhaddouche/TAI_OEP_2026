@@ -354,12 +354,12 @@
 - c) Subsecretarios y directores generales.
 - d) Cualquier funcionario de carrera.
 
-**51.** ¿A quién corresponde la secretaría del Consejo de Ministros?
+**51.** Ante la ausencia del subsecretario de la Presidencia, ¿a quién corresponde suplirlo en la secretaría de la Comisión General de Secretarios de Estado y Subsecretarios?
 
-- a) Al subsecretario de la Presidencia.
-- b) Al director del Secretariado del Gobierno.
-- c) Al secretario de Estado de Relaciones con las Cortes.
-- d) Al ministro de la Presidencia.
+- a) Al ministro de la Presidencia.
+- b) Al vicepresidente del Gobierno que presida la Comisión.
+- c) Al abogado general del Estado.
+- d) Al director del Secretariado del Gobierno.
 
 **52.** Durante una comparecencia en una comisión parlamentaria, un ministro quiere que un funcionario de su departamento informe sobre aspectos técnicos del asunto. ¿Qué permite el artículo 110.2 de la Constitución?
 

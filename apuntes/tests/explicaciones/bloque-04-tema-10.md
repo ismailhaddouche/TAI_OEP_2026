@@ -84,7 +84,7 @@ MVRP (Multiple VLAN Registration Protocol) registra dinámicamente información 
 
 ## Pregunta 21 · D
 
-Una topología en estrella conecta cada terminal mediante un enlace propio hacia un nodo central. La descripción se refiere al trazado físico de los enlaces. [Bloque IV, tema 10, § 1.2](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#12-topologías-físicas-y-lógicas).
+El divisor óptico pasivo reparte la señal sin alimentación. La OLT y las ONU u ONT son equipos activos situados en los extremos. [Bloque IV, tema 10, § 1.2](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#12-topologías-físicas-y-lógicas).
 
 ## Pregunta 22 · B
 
@@ -216,7 +216,7 @@ IEEE 802.3af introdujo PoE de tipo 1. Para este tipo, 15,4 W es la potencia máx
 
 ## Pregunta 54 · A
 
-IEEE 802.1w introdujo RSTP (Rapid Spanning Tree Protocol). Su objetivo es reducir el tiempo de convergencia del árbol cuando cambia la topología. [IEEE 802.1w, referencia histórica](https://www.ieee802.org/1/pages/802.1w.html) · [Bloque IV, tema 10, § 8.2](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#82-rstp-y-mstp).
+El edge port se destina normalmente a un equipo terminal y puede pasar rápidamente a forwarding. Los roles root, alternate y backup corresponden a funciones del árbol de expansión. [Bloque IV, tema 10, § 8.2](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#82-rstp-y-mstp).
 
 ## Pregunta 55 · B
 
@@ -360,7 +360,7 @@ PVST+ es la variante de Cisco que mantiene una instancia de spanning tree por VL
 
 ## Pregunta 90 · B
 
-SOHO significa Small Office/Home Office. Identifica el entorno de una oficina pequeña o doméstica al que se orienta el equipo de red. [NIST, glosario de ciberseguridad](https://csrc.nist.gov/glossary/term/small_office_home_office) · [Bloque IV, tema 10, § 1](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#1-redes-de-área-local).
+SOHO identifica el entorno de una pequeña oficina u oficina doméstica, no una topología. En esas instalaciones es habitual integrar encaminamiento, cortafuegos, DHCP y acceso Wi-Fi. [Bloque IV, tema 10, § 1](../../bloque-04-sistemas-y-comunicaciones/tema-10.md#1-redes-de-área-local).
 
 ## Pregunta 91 · C
 

@@ -380,7 +380,7 @@ UML define conceptos y notaciones para construir modelos. La elección de activi
 
 ## Pregunta 95 · B
 
-El principio de inversión de dependencias (DIP) pide que la política de alto nivel y los detalles de implementación dependan de contratos abstractos. Así puede cambiar un detalle sin imponer una dependencia directa a la política. [Bloque III, tema 4, § 4.2](../../bloque-03-desarrollo-de-sistemas/tema-04.md#42-principios-solid) · [Bloque III, tema 4, § 4.3](../../bloque-03-desarrollo-de-sistemas/tema-04.md#43-composición-frente-a-herencia-e-inyección-de-dependencias).
+El acoplamiento de marca aparece al compartir una estructura de datos cuyos componentes no se utilizan necesariamente en su totalidad. En el acoplamiento de datos se intercambian únicamente los datos necesarios. [Bloque III, tema 4, § 4.1](../../bloque-03-desarrollo-de-sistemas/tema-04.md#41-cohesión-acoplamiento-y-delegación).
 
 ## Pregunta 96 · C
 

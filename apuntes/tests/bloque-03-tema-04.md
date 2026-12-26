@@ -662,12 +662,12 @@
 - c) Es un estándar exclusivo de Java.
 - d) Es un lenguaje de programación ejecutable de propósito general.
 
-**95.** ¿Qué principio SOLID establece que los módulos de alto nivel y los de bajo nivel deben depender de abstracciones?
+**95.** En diseño estructurado, un módulo entrega a otro una estructura con todos los datos de un pedido, aunque el receptor solo necesita su identificador. ¿Qué modalidad de acoplamiento describe este caso?
 
-- a) ISP.
-- b) DIP.
-- c) SRP.
-- d) LSP.
+- a) Acoplamiento de control.
+- b) Acoplamiento de marca (stamp).
+- c) Acoplamiento de datos.
+- d) Acoplamiento común.
 
 **96.** Un servicio sustituye `pedido.getCliente().getDireccion().getLocalidad()` por `pedido.localidadEntrega()`. ¿Qué principio motiva directamente el cambio?
 

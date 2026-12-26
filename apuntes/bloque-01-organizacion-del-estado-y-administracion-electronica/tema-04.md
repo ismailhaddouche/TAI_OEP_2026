@@ -380,7 +380,7 @@ El art. 19 exceptúa la <mark>administración del patrimonio personal o familiar
 
 ### 6.5. Incumplimiento
 
-<mark>**Registro.** Inscripción de las resoluciones de compatibilidad (art. 18). **Incumplimiento.** Sanción disciplinaria y ejecución de la incompatibilidad.</mark>
+<mark>**Registro.** Las resoluciones de compatibilidad para actividades públicas o privadas se inscriben en los registros de personal correspondientes (art. 18).</mark> Para el segundo puesto o actividad pública, la inscripción es indispensable para acreditar haberes. <mark>**Incumplimiento.** Sanción disciplinaria y ejecución de la incompatibilidad.</mark>
 
 ## 7. Régimen disciplinario
 

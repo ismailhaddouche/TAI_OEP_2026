@@ -181,7 +181,7 @@ PostgreSQL 17 llama **método de acceso a tablas** a la implementación que gest
 
 ### 4.1. Bases de datos orientadas a objetos
 
-<mark>Un <u>SGBD orientado a objetos</u> (SGBDOO, Object-Oriented Database Management System u OODBMS) almacena objetos persistentes con sus atributos, colecciones y referencias.</mark> El esquema define clases o tipos y admite objetos complejos, como un expediente con sus actuaciones. A gestores como ObjectDB y GemStone/S se suma db4o como ejemplo histórico.
+<mark>Un <u>SGBD orientado a objetos</u> (SGBDOO, Object-Oriented Database Management System u OODBMS) almacena objetos persistentes con sus atributos, colecciones y referencias.</mark> El esquema define clases o tipos y admite objetos complejos, como un expediente con sus actuaciones. Ejemplos: ObjectDB, GemStone/S y <mark>Matisse (persistencia nativa de objetos y acceso mediante SQL)</mark>. db4o constituye un ejemplo histórico.
 
 | Concepto | Qué representa |
 | --- | --- |
@@ -269,7 +269,7 @@ Las columnas anchas describen un modelo lógico de acceso a los datos. El almace
 
 ### 5.5. Grafos, Neo4j y RDF
 
-<mark>En un **grafo de propiedades**, los nodos representan entidades, las relaciones tienen un tipo y ambos pueden contener propiedades. **Neo4j 5.26 LTS** usa **Cypher** para consultar patrones, por ejemplo empleados que colaboran en un mismo proyecto.</mark>
+<mark>En un **grafo de propiedades**, los nodos representan entidades, las relaciones tienen un tipo y ambos pueden contener propiedades. **Neo4j 5.26 LTS** usa **Cypher** para consultar patrones, por ejemplo empleados que colaboran en un mismo proyecto.</mark> <mark>JanusGraph</mark> es un SGBD de grafos distribuido de código abierto.
 
 **Ejemplo de relaciones en un grafo de propiedades**
 
@@ -563,3 +563,5 @@ Un fallo del coordinador puede dejar a los participantes esperando la decisión.
 - [MIT — Gilbert y Lynch, Perspectives on the CAP Theorem](https://dspace.mit.edu/entities/publication/dfcb6512-af44-4fc9-8e8b-1a8f28f1b53a).
 - [HyperSQL: documentación oficial](https://hsqldb.org/doc/).
 - [AWS: Amazon Aurora](https://docs.aws.amazon.com/es_es/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html).
+- [Matisse — Características del gestor de objetos](https://www.matisse.com/product_information/).
+- [JanusGraph — Base de datos de grafos distribuida](https://janusgraph.org/).

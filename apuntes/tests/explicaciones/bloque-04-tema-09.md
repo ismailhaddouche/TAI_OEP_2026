@@ -420,7 +420,7 @@ WPS incluye métodos de configuración como PIN, pulsación de botón, NFC y USB
 
 ## Pregunta 105 · C
 
-Vishing es phishing mediante llamadas o comunicaciones de voz. [Bloque IV, tema 9, § 7](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#7-seguridad-en-el-puesto-del-usuario) · [INAP · 2024-12-14 · pregunta 78](../../examenes/tai-l-2024-a.json).
+Vishing es phishing mediante llamadas o comunicaciones de voz. [Bloque IV, tema 5, § 4.1](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#41-clasificación-de-amenazas) · [INAP · 2024-12-14 · pregunta 78](../../examenes/tai-l-2024-a.json).
 
 ## Pregunta 106 · D
 
@@ -428,7 +428,7 @@ Un honeypot expone un señuelo controlado para atraer y analizar intrusiones. [B
 
 ## Pregunta 107 · A
 
-Pharming altera la resolución de nombres, redirigiendo al usuario aun cuando escriba la dirección correcta. [Bloque IV, tema 9, § 7](../../bloque-04-sistemas-y-comunicaciones/tema-09.md#7-seguridad-en-el-puesto-del-usuario) · [INAP · 2026-05-23 · pregunta 77](../../examenes/tai-l-2026-a.json).
+Pharming altera la resolución de nombres, redirigiendo al usuario aun cuando escriba la dirección correcta. [Bloque IV, tema 5, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#42-ataques-y-medidas-de-protección) · [INAP · 2026-05-23 · pregunta 77](../../examenes/tai-l-2026-a.json).
 
 ## Pregunta 108 · B
 

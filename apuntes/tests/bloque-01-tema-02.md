@@ -11,12 +11,12 @@
 - c) Fijan principios y criterios para el ejercicio de la delegación.
 - d) Pueden facultar al Gobierno para dictar normas con carácter retroactivo.
 
-**2.** Según el artículo 54 CE, el Defensor del Pueblo es:
+**2.** Una autoridad administrativa pretende dar instrucciones al Defensor del Pueblo sobre cómo resolver una queja. Según el artículo 6 de la Ley Orgánica 3/1981, ¿qué régimen resulta aplicable?
 
-- a) Comisionado exclusivo del Congreso para el control del Senado.
-- b) Alto comisionado del Gobierno para la defensa de los derechos del título I.
-- c) Alto comisionado de las Cortes Generales para la defensa de los derechos del título I.
-- d) Órgano jurisdiccional dependiente del Tribunal Supremo.
+- a) Debe seguir las instrucciones si proceden de una autoridad estatal.
+- b) Solo queda vinculado por las instrucciones aprobadas por las Mesas de las Cámaras.
+- c) Actúa con autonomía, sin mandato imperativo ni instrucciones de autoridad alguna.
+- d) Debe solicitar autorización al Congreso antes de resolver.
 
 **3.** Conforme al artículo 67 CE, los miembros de las Cortes Generales:
 
@@ -74,12 +74,12 @@
 - c) Veinte días hábiles.
 - d) Treinta días naturales.
 
-**11.** Para ser elegido Defensor del Pueblo, el artículo 3 LODP exige el siguiente requisito personal:
+**11.** En caso de incapacidad del Defensor del Pueblo, ¿quién debe sustituirlo según la Ley Orgánica 3/1981?
 
-- a) Ser funcionario de carrera y tener más de cuarenta años.
-- b) Ser diputado en ejercicio y mayor de edad.
-- c) Ser español mayor de edad y estar en pleno disfrute de los derechos civiles y políticos.
-- d) Ser español de nacimiento y jurista con más de quince años de experiencia.
+- a) El presidente del Congreso de los Diputados.
+- b) El presidente de la Comisión Mixta Congreso-Senado.
+- c) El Adjunto Primero y, en su defecto, el Adjunto Segundo.
+- d) El Adjunto Segundo y, en su defecto, el Adjunto Primero.
 
 **12.** Durante su mandato, los diputados y senadores solo podrán ser detenidos:
 
@@ -95,12 +95,12 @@
 - c) Integrado en el Tribunal Supremo y sometido a la legislación ordinaria del Poder Judicial.
 - d) Integrado en la Audiencia Nacional como sala especializada en materias de relevancia constitucional.
 
-**14.** Según el artículo 68.1 CE, el Congreso se compone de:
+**14.** De los 350 escaños del Congreso, ¿cuántos distribuye la LOREG entre las provincias en proporción a su población una vez asignados los mínimos iniciales y los de Ceuta y Melilla?
 
-- a) Un mínimo de 250 y un máximo de 350 diputados.
-- b) Un número constitucional fijo de 350 diputados.
-- c) Un mínimo de 300 y un máximo de 400 diputados.
-- d) Un mínimo de 350 y un máximo de 450 diputados.
+- a) 250.
+- b) 252.
+- c) 248.
+- d) 348.
 
 **15.** Según el artículo 69.1 CE, el Senado es la Cámara de:
 
@@ -263,12 +263,12 @@
 - c) Real decreto.
 - d) Decreto legislativo.
 
-**38.** Disueltas las Cámaras, ¿hasta cuándo ejercen sus funciones las Diputaciones Permanentes?
+**38.** Disuelto el Congreso, el Gobierno aprueba un decreto-ley que debe someterse a convalidación. ¿Qué órgano del Congreso asume esa competencia?
 
-- a) Hasta la proclamación de candidatos electos.
-- b) Hasta la publicación del decreto de disolución.
-- c) Hasta la constitución de las nuevas Cortes Generales.
-- d) Hasta el día de las elecciones.
+- a) La Mesa del Congreso.
+- b) La Junta de Portavoces.
+- c) La Diputación Permanente.
+- d) La Comisión Constitucional.
 
 **39.** ¿Cuál es el mínimo de senadores exigido para constituir un grupo parlamentario en el Senado?
 
@@ -424,12 +424,12 @@
 - c) Una cuarta parte.
 - d) Una quinta parte.
 
-**61.** ¿Cuántos miembros como mínimo tendrá la Diputación Permanente de cada Cámara?
+**61.** Según el Reglamento del Congreso, ¿cuántos grupos parlamentarios pueden pedir, como mínimo, la convocatoria de su Diputación Permanente?
 
-- a) 21.
-- b) 25.
-- c) 30.
-- d) 15.
+- a) Dos.
+- b) Tres.
+- c) Cuatro.
+- d) Cinco.
 
 **62.** Declarada la vacante, el procedimiento para nombrar nuevo Defensor del Pueblo debe iniciarse en un plazo máximo de:
 

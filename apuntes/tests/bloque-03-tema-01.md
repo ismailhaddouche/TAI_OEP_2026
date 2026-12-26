@@ -102,12 +102,12 @@
 - c) Intersección.
 - d) Reunión externa izquierda.
 
-**15.** En el modelo EER, una relación ya existente se trata como una unidad para asociarla con una tercera entidad. Esta técnica se denomina:
+**15.** En una organización, algunos técnicos pueden estar asignados a investigación, a docencia, a ambas actividades o a ninguna de ellas. ¿Qué restricciones definen esta especialización EER?
 
-- a) Especialización.
-- b) Agregación.
-- c) Proyección.
-- d) Normalización.
+- a) Total y exclusiva.
+- b) Parcial y solapada.
+- c) Total y solapada.
+- d) Parcial y exclusiva.
 
 **16.** Dos consultas devuelven relaciones que deben tener atributos correspondientes de tipos compatibles para operar como conjuntos. Señale las operaciones que imponen ese requisito.
 

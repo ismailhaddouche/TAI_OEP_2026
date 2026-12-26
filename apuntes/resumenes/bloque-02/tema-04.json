@@ -111,7 +111,7 @@
           "title": "macOS y sistemas móviles",
           "lines": [
             "En **macOS**, Monitor de Actividad muestra presión de memoria, compresión e intercambio.",
-            "**Android** usa Linux y ART, aísla las apps y puede liberar memoria terminando procesos en caché.",
+            "**Android**: Linux, ART, aislamiento de apps y liberación de procesos en caché. HAL Wi-Fi: Vendor, Supplicant y Hostapd.",
             "**iOS/iPadOS** usa XNU y APFS. Un informe **jetsam** registra la terminación de una app por presión de memoria.",
             "**MDM** administra dispositivos y políticas."
           ]

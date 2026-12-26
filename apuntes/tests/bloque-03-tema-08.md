@@ -130,12 +130,12 @@
 - c) Eficiencia y eficacia.
 - d) Privacidad y usabilidad.
 
-**19.** Se evalúa una herramienta de autor tanto por su propia accesibilidad como por la ayuda que ofrece para producir contenido accesible. Indique las directrices WAI aplicables.
+**19.** ¿Cómo divide ATAG 2.0 sus directrices respecto a las herramientas de autor?
 
-- a) WAI-ARIA.
-- b) WCAG.
-- c) UAAG.
-- d) ATAG.
+- a) La parte A se refiere al contenido generado y la B a la interfaz de la herramienta.
+- b) La parte A se refiere a aplicaciones web y la B a aplicaciones de escritorio.
+- c) La parte A se refiere a documentos de texto y la B a contenidos multimedia.
+- d) La parte A se refiere a la accesibilidad de la herramienta y la B a su apoyo para crear contenido accesible.
 
 **20.** ¿Qué categoría del OWASP Top 10:2025 corresponde a la gestión incorrecta de condiciones excepcionales?
 
@@ -319,12 +319,12 @@
 - c) WCAG-EM.
 - d) DALCO.
 
-**46.** En la Administración General del Estado, ¿qué plazo ordinario establece el artículo 12 del Real Decreto 1112/2018 para responder a solicitudes de información accesible y quejas?
+**46.** En la Administración General del Estado, tras recibir una respuesta insatisfactoria a una queja de accesibilidad se presenta la reclamación prevista en el artículo 13 del Real Decreto 1112/2018. ¿Cuál es el plazo máximo ordinario para resolverla?
 
-- a) 20 días hábiles.
-- b) 20 días naturales.
-- c) Dos meses.
-- d) 10 días hábiles.
+- a) Dos meses.
+- b) 20 días hábiles.
+- c) Tres meses.
+- d) Un mes.
 
 **47.** Dos interfaces permiten completar la misma tarea, pero una requiere menos esfuerzo y tiempo. Indique la dimensión de usabilidad que compara esos recursos con el resultado.
 

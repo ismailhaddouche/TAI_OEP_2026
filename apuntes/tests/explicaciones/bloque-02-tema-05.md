@@ -416,7 +416,7 @@ Los SGBDOO admiten nuevos tipos y clases definidos por el usuario; un conjunto f
 
 ## Pregunta 104 · C
 
-Matisse es un gestor con persistencia nativa de objetos, herencia e identificadores de objeto, que también admite SQL. Los otros nombres de pintores no corresponden a ese gestor. [Bloque II, tema 5, § 4](../../bloque-02-tecnologia-basica/tema-05.md#4-sistemas-orientados-a-objetos-y-objeto-relacionales) · [Fuente oficial](https://www.matisse.com/product_information/) · [INAP · 2024-12-14 · pregunta 29](../../examenes/tai-l-2024-a.json).
+Matisse es un gestor con persistencia nativa de objetos, herencia e identificadores de objeto, que también admite SQL. Los otros nombres de pintores no corresponden a ese gestor. [Bloque II, tema 5, § 4.1](../../bloque-02-tecnologia-basica/tema-05.md#41-bases-de-datos-orientadas-a-objetos) · [Fuente oficial](https://www.matisse.com/product_information/) · [INAP · 2024-12-14 · pregunta 29](../../examenes/tai-l-2024-a.json).
 
 ## Pregunta 105 · C
 
@@ -444,4 +444,4 @@ El modelo relacional organiza datos en relaciones o tablas; clave-valor es una f
 
 ## Pregunta 111 · C
 
-JanusGraph es un gestor de bases de datos de grafos distribuido. [Bloque II, tema 5, § 5](../../bloque-02-tecnologia-basica/tema-05.md#5-sistemas-de-gestión-nosql) · [Fuente oficial](https://janusgraph.org/) · [INAP · 2026-07-24 · pregunta 34](../../examenes/tai-l-2026-extraordinario.json).
+JanusGraph es un gestor de bases de datos de grafos distribuido. [Bloque II, tema 5, § 5.5](../../bloque-02-tecnologia-basica/tema-05.md#55-grafos-neo4j-y-rdf) · [Fuente oficial](https://janusgraph.org/) · [INAP · 2026-07-24 · pregunta 34](../../examenes/tai-l-2026-extraordinario.json).

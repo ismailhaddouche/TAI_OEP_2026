@@ -52,7 +52,7 @@ CARMEN analiza tráfico de red para identificar anomalías asociadas a amenazas 
 
 ## Pregunta 13 · A
 
-La National Vulnerability Database (NVD) de NIST incorpora registros CVE y puede añadir información como métricas de severidad y productos afectados. Su contribución es el enriquecimiento de los datos técnicos disponibles. [NIST, NVD](https://nvd.nist.gov/general) · [Bloque IV, tema 5, § 4.3](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#43-identificación-y-valoración).
+CWE clasifica tipos de debilidades de software y hardware. CVE identifica vulnerabilidades concretas y CVSS valora su severidad. [Bloque IV, tema 5, § 4.3](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#43-identificación-y-valoración).
 
 ## Pregunta 14 · B
 
@@ -112,7 +112,7 @@ IDEA es un cifrador simétrico que transforma bloques de 64 bits utilizando una 
 
 ## Pregunta 28 · A
 
-EDA significa Equipment Distribution Area. Es el área de distribución que aloja los equipos finales, como servidores y unidades de almacenamiento, y sus conexiones al cableado. [TIA, glosario de cableado para CPD](https://standards.tiaonline.org/standards_/committees/documents/2017-02_TIA_Working_Dictionary.pdf) · [Bloque IV, tema 5, § 8.1](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#81-organización-y-equipamiento).
+MDA (Main Distribution Area) constituye el área de distribución principal. IDA cumple funciones intermedias, HDA distribuye horizontalmente y ZDA es un punto opcional dentro del cableado horizontal. [Bloque IV, tema 5, § 8.1](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#81-organización-y-equipamiento).
 
 ## Pregunta 29 · C
 
@@ -188,7 +188,7 @@ CISA mantiene el catálogo Known Exploited Vulnerabilities (KEV). La inclusión 
 
 ## Pregunta 47 · C
 
-El pharming consiste en desviar a los usuarios hacia un servicio falso, por ejemplo mediante alteraciones de la resolución de nombres. La clave del concepto es la redirección de la conexión prevista. [Bloque IV, tema 5, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#42-ataques-y-medidas-de-protección).
+El ataque de repetición (replay) reutiliza mensajes previamente válidos. Los nonces, marcas de tiempo y controles de sesión permiten detectar o prevenir su reutilización. [Bloque IV, tema 5, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#42-ataques-y-medidas-de-protección).
 
 ## Pregunta 48 · B
 
@@ -304,7 +304,7 @@ GCM (Galois/Counter Mode) proporciona cifrado autenticado. También autentica da
 
 ## Pregunta 76 · A
 
-LUCÍA es el sistema del CCN para la gestión federada de tickets de ciberincidentes. Facilita el seguimiento y la coordinación entre las entidades participantes. [CCN-CERT, soluciones de ciberseguridad](https://www.ccn-cert.cni.es/es/soluciones-seguridad?format=html) · [Bloque IV, tema 5, § 9.4](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#94-soluciones-de-ciberseguridad-del-ccn).
+REYES apoya el intercambio de información sobre ciberamenazas. ADA analiza código dañino, CLARA comprueba configuraciones y ELSA identifica superficie de ataque. [Bloque IV, tema 5, § 9.4](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#94-soluciones-de-ciberseguridad-del-ccn).
 
 ## Pregunta 77 · D
 
@@ -332,7 +332,7 @@ XAdES (XML Advanced Electronic Signatures) amplía XML Signature con propiedades
 
 ## Pregunta 83 · D
 
-El vishing es una modalidad de ingeniería social que usa llamadas o comunicaciones de voz. El canal permite distinguirlo del smishing, que se realiza por mensajes de texto. [Bloque IV, tema 5, § 4.1](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#41-clasificación-de-amenazas).
+Un hoax es un mensaje engañoso que difunde información falsa. No requiere la redirección de tráfico ni el secuestro de una sesión. [Bloque IV, tema 5, § 4.2](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#42-ataques-y-medidas-de-protección).
 
 ## Pregunta 84 · D
 
@@ -392,7 +392,7 @@ HMAC combina una función hash criptográfica y una clave secreta compartida par
 
 ## Pregunta 98 · A
 
-EMMA aporta visibilidad sobre los dispositivos conectados a la infraestructura y apoya el control de su acceso. Su función se centra en la vigilancia de la red y de los activos conectados. [CCN-CERT, EMMA](https://www.ccn-cert.cni.es/es/seguridad-al-dia/actualidad-ccn/10088-emma-medidas-complementarias-de-vigilancia-del-ccn-cert-2.html) · [Bloque IV, tema 5, § 9.4](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#94-soluciones-de-ciberseguridad-del-ccn).
+metaOLVIDO se orienta a la limpieza de metadatos. OLVIDO se dirige al borrado seguro y las otras soluciones tienen funciones distintas. [Bloque IV, tema 5, § 9.4](../../bloque-04-sistemas-y-comunicaciones/tema-05.md#94-soluciones-de-ciberseguridad-del-ccn).
 
 ## Pregunta 99 · D
 

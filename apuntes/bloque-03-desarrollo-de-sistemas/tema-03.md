@@ -597,10 +597,12 @@ CASE en una consulta es una expresión que devuelve un valor, no una instrucció
 | <mark>NVL2</mark> | <mark>NVL2(NULL, 'Sí', 'No')</mark> | <mark>No</mark> |
 | <mark>DECODE</mark> | <mark>DECODE('A', 'A', 1, 0)</mark> | <mark>1</mark> |
 | <mark>SUBSTR</mark> | <mark>SUBSTR('Oracle', 2, 3)</mark> | <mark>rac</mark> |
-| <mark>INSTR</mark> | <mark>INSTR('Oracle', 'a')</mark> | <mark>3</mark> |
+| <mark>INSTR</mark> | <mark>`INSTR('Oracle', 'a')`</mark> | <mark>3</mark> |
 | <mark>LENGTH</mark> | <mark>LENGTH('Oracle')</mark> | <mark>6</mark> |
 | <mark>TRUNC</mark> | <mark>TRUNC(7.89, 1)</mark> | <mark>7,8</mark> |
 | <mark>TO_NUMBER</mark> | <mark>TO_NUMBER('123')</mark> | <mark>123</mark> |
+
+<mark>`INSTR(cadena, subcadena, posición, aparición)` devuelve la posición de inicio de la aparición indicada, contando desde 1, o 0 si no la encuentra.</mark> Por defecto se busca desde la primera posición y se devuelve la primera aparición. Por ejemplo, `INSTR('Corporate Floor', 'or', 3, 2)` devuelve 14: la búsqueda desde la tercera posición encuentra coincidencias en las posiciones 5 y 14. Una posición negativa inicia la búsqueda desde el final y recorre la cadena hacia atrás.
 
 <mark>DUAL es una tabla auxiliar de Oracle que permite evaluar expresiones sin consultar una tabla de negocio. NVL recibe dos argumentos; NVL2 distingue valor nulo de no nulo; COALESCE admite varios argumentos y es estándar.</mark> DECODE compara valores con alternativas y trata dos nulos como equivalentes; CASE es más general y portable. NVL puede realizar conversiones implícitas: deben controlarse los tipos.
 
@@ -2310,3 +2312,4 @@ El diseño de consultas debe partir de la <mark>unidad que representa cada fila 
 - [MongoDB — Operador de consulta $elemMatch](https://www.mongodb.com/docs/manual/reference/operator/query/elemmatch/).
 - [Redis — Referencia de comandos](https://redis.io/docs/latest/commands/).
 - [Apache Cassandra — Definición de datos en CQL](https://cassandra.apache.org/doc/latest/cassandra/developing/cql/ddl.html).
+- [Oracle Database 19c — Función INSTR](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/INSTR.html).

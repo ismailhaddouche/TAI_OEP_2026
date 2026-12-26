@@ -396,12 +396,12 @@
 - c) `find`
 - d) `clear`
 
-**57.** ¿Qué tecnología moderna de .NET permite crear interfaces nativas multiplataforma y continúa el enfoque Xamarin.Forms?
+**57.** En WPF, un objeto del modelo de vista modifica el valor de una propiedad enlazada a la interfaz. ¿Qué interfaz permite notificar el cambio de esa propiedad a los enlaces de datos?
 
-- a) .NET MAUI.
-- b) ASP.NET Web Forms.
-- c) Windows Forms.
-- d) WPF.
+- a) INotifyPropertyChanged.
+- b) ICommand.
+- c) IDisposable.
+- d) IEnumerable<T>.
 
 **58.** ¿Qué interfaz JDBC representa una sentencia SQL precompilada con parámetros?
 

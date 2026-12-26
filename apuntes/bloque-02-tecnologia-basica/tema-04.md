@@ -1972,6 +1972,8 @@ flowchart TD
 | <mark>HAL</mark> | <mark>Abstracción de componentes de hardware.</mark> |
 | <mark>Núcleo Linux</mark> | <mark>Procesos, memoria, red, dispositivos y protección.</mark> |
 
+El framework Wi-Fi dispone de tres interfaces HAL: <mark>HAL de proveedor (Vendor), HAL de Supplicant (conexión como cliente) y HAL de Hostapd (modo punto de acceso)</mark>. Desde Android 14, las tres están disponibles como paquetes AIDL (Android Interface Definition Language) estables.
+
 <mark>Dalvik: entorno histórico anterior a ART. Android asigna por defecto un identificador de usuario Linux (UID) a cada aplicación para aislar sus recursos.</mark> SELinux añade controles obligatorios. Los permisos peligrosos pueden requerir autorización del usuario según la versión y la API. APK es un paquete instalable. AAB es un formato de publicación para generar APK.
 
 <mark>Android clasifica los procesos según su importancia para el usuario. Protege los procesos de primer plano y puede finalizar los procesos que mantiene en caché para liberar memoria cuando la necesitan aplicaciones activas.</mark>
@@ -2131,3 +2133,4 @@ La administración debe distinguir datos personales y corporativos y respetar lo
 - [Microsoft Learn — Copy-Item](https://learn.microsoft.com/powershell/module/microsoft.powershell.management/copy-item).
 - [Microsoft — Process interoperability](https://learn.microsoft.com/en-us/windows/win32/winprog64/process-interoperability).
 - [NYU: sustitución de páginas y NFU](https://cs.nyu.edu/~gottlieb/courses/2000s/2007-08-spring/os/lectures/lecture-08.html).
+- [Android Open Source Project — Interfaces HAL de Wi-Fi](https://source.android.com/docs/core/connect/wifi-hal).

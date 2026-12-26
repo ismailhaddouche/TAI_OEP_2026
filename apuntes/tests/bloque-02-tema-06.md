@@ -138,12 +138,12 @@
 - c) Fusionar con la dimensión principal las tablas de sus jerarquías para reducir uniones.
 - d) Introducir claves entre las tablas que componen una dimensión normalizada.
 
-**20.** ¿Qué caracteriza a una dimensión auxiliar (outrigger dimension) en el modelado dimensional?
+**20.** Un almacén de datos registra las ventas y las devoluciones en dos tablas de hechos. Ambas se relacionan con las dimensiones de producto, fecha y tienda. ¿Qué esquema dimensional representa esta estructura?
 
-- a) Contiene las medidas agregadas de la tabla de hechos.
-- b) No puede relacionarse con otras tablas.
-- c) Es referenciada desde otra dimensión.
-- d) Es la tabla de hechos a la que apuntan las dimensiones compartidas.
+- a) Esquema en estrella.
+- b) Esquema en copo de nieve.
+- c) Constelación de hechos (galaxy).
+- d) Dimensión auxiliar (outrigger).
 
 **21.** Un equipo mide el tiempo hasta el primer token (TTFT) desde que el cliente envía la petición. ¿Qué intervalo NO forma parte de esa medida?
 
@@ -448,12 +448,12 @@
 - c) Elegir el tipo de compresión de los archivos que guardan la tabla.
 - d) Representar por fila el total mensual de una unidad.
 
-**64.** Una unidad de análisis usa SQL Server y necesita entrenar modelos con scripts de Python o R a partir de los datos relacionales de una tabla. Seleccione la característica del producto que permite hacerlo.
+**64.** Un departamento dispone de un almacén de datos en SQL Server y necesita crear modelos semánticos tabulares y multidimensionales para su análisis interactivo. ¿Qué servicio debe utilizar?
 
-- a) SQL Server Machine Learning Services.
+- a) SQL Server Analysis Services (SSAS).
 - b) SQL Server Reporting Services (SSRS).
-- c) SQL Server Analysis Services (SSAS).
-- d) SQL Server Integration Services (SSIS).
+- c) SQL Server Integration Services (SSIS).
+- d) SQL Server Database Engine.
 
 **65.** Para reconocer formas en imágenes con filtros cuyos pesos se aprenden durante el entrenamiento se busca una arquitectura especializada en patrones locales. Indique cuál.
 
@@ -505,12 +505,12 @@
 - c) MCP como protocolo exclusivo de comunicación interagente.
 - d) ODBC.
 
-**72.** El departamento de análisis trabaja con R y necesita realizar transformaciones y resúmenes estadísticos sobre conjuntos de datos de gran volumen mediante procesamiento paralelo y por bloques. En SQL Server Machine Learning Services, seleccione el paquete de Microsoft específicamente orientado a ese fin.
+**72.** Un equipo de analítica necesita realizar transformaciones de datos y modelado estadístico escalable desde Python en SQL Server Machine Learning Services. ¿Qué paquete de Microsoft está orientado a ese fin?
 
 - a) MicrosoftML.
-- b) revoscalepy.
-- c) sqlrutils.
-- d) RevoScaleR.
+- b) sqlrutils.
+- c) RevoScaleR.
+- d) revoscalepy.
 
 **73.** Un agente aprende a elegir acciones en un entorno donde no recibe ejemplos etiquetados con la decisión correcta. En aprendizaje por refuerzo, señale el elemento que permite orientar ese aprendizaje.
 

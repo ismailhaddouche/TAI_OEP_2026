@@ -401,7 +401,7 @@ Sintaxis dependiente del fabricante. Transmisión y conmutación: temas 6 y 10.
 
 <mark>MDM (Mobile Device Management): gestión de móviles. UEM (Unified Endpoint Management): gestión unificada de distintos puestos; inventario, políticas, aplicaciones y cumplimiento.</mark>
 
-Microsoft Intune y Configuration Manager administran puestos; servidores de impresión centralizan colas y permisos.
+Microsoft Intune y Configuration Manager administran puestos. <mark>Jamf Now</mark> ofrece gestión MDM de dispositivos Apple. Los servidores de impresión centralizan colas y permisos.
 
 ## 5. Monitorización de redes
 
@@ -593,6 +593,7 @@ Flujos: direcciones, puertos, protocolo, contadores y tiempos; no equivalen a ca
 | Pandora FMS | Monitorización de infraestructura y servicios. |
 | PRTG | Supervisión mediante sensores. |
 | Prometheus | Recogida de métricas y reglas de alerta. |
+| <mark>Datadog</mark> | Plataforma de observabilidad y seguridad que integra métricas, registros, trazas y monitorización del rendimiento de aplicaciones (APM). |
 | Grafana | Visualización de datos de diversas fuentes. |
 
 <mark>Línea base: comportamiento habitual; umbrales y correlación reducen falsas alarmas.</mark>
@@ -715,3 +716,5 @@ Incidencias: síntomas, alcance, evidencias, causa y resolución.
 - [tcpdump — Manual](https://www.tcpdump.org/manpages/tcpdump.1.html).
 - [Real Instituto y Observatorio de la Armada — Sección de Hora](https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/cienciaobservatorio/prefLang-es/06Hora--00Hora).
 - [RFC 3826 — AES en USM](https://www.rfc-editor.org/rfc/rfc3826).
+- [Datadog — Application Performance Monitoring](https://docs.datadoghq.com/tracing/).
+- [Jamf Now — Gestión de dispositivos Apple](https://learn.jamf.com/r/en-US/jamf-now-documentation/About_Jamf_Now).

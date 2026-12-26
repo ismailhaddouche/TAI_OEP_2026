@@ -683,12 +683,12 @@
 - c) Javadoc.
 - d) Doxygen.
 
-**98.** En el proceso CSI de MÉTRICA v3, ¿qué participante se atribuye a la tarea de elaboración de manuales de usuario?
+**98.** En la matriz RACI de un proyecto, una persona ejecuta la construcción de un módulo y otra responde por su resultado final. ¿Qué rol corresponde a esta segunda persona?
 
-- a) Responsable de Operación.
-- b) Equipo de Proyecto.
-- c) Comité de Dirección.
-- d) Usuarios finales.
+- a) Consulted.
+- b) Accountable.
+- c) Responsible.
+- d) Informed.
 
 **99.** ¿Qué estándar de OMG facilita el intercambio de modelos y metadatos entre herramientas compatibles?
 

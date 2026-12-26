@@ -46,7 +46,7 @@
           "lines": [
             "**LLDP** descubre vecinos directos; las VLAN separan dominios de difusión.",
             "**NETCONF** y RESTCONF permiten administrar equipos mediante interfaces estructuradas.",
-            "**NETCONF** suele usar SSH/830; RESTCONF usa HTTP(S). YANG modela datos de configuración. SSH/SNMPv3 preferibles a Telnet/comunidades."
+            "**NETCONF**: SSH/830; RESTCONF: HTTP(S); YANG: modelo de datos. SSH/SNMPv3 preferibles. **Jamf Now**: MDM Apple."
           ]
         }
       ]
@@ -60,7 +60,7 @@
             "Gestor consulta al agente en UDP 161; recibe notificaciones habitualmente en UDP 162.",
             "**MIB** describe objetos gestionados; OID identifica cada objeto.",
             "**SNMPv3** puede aportar autenticación y privacidad.",
-            "**Zabbix/Nagios**: monitorización; Prometheus: métricas; Grafana: paneles."
+            "**Zabbix/Nagios**: monitorización; Prometheus: métricas; Grafana: paneles; **Datadog**: observabilidad/APM."
           ]
         },
         {

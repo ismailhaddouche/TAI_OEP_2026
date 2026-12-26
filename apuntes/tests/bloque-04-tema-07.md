@@ -228,12 +228,12 @@
 - c) 129.
 - d) 128.
 
-**33.** ¿Qué capa OSI se ocupa de la sintaxis y representación de datos intercambiados entre aplicaciones?
+**33.** En la comunicación por capas, ¿qué término denomina el punto a través del cual una capa ofrece sus servicios a la capa superior?
 
-- a) Transporte.
-- b) Presentación.
-- c) Sesión.
-- d) Enlace.
+- a) PCI.
+- b) SAP.
+- c) PDU.
+- d) SDU.
 
 **34.** Para diagnosticar las conexiones TCP de un servidor Linux se necesitan tanto los sockets en escucha como los que no están en escucha, con direcciones y puertos numéricos. Seleccione la utilidad que admite las opciones `-tan`.
 
@@ -536,12 +536,12 @@
 - c) DSCP.
 - d) IHL.
 
-**77.** ¿Qué norma ISO/IEC define el modelo de referencia básico OSI?
+**77.** ¿Qué protocolo histórico de la familia OSI se diseñó para la transferencia, acceso y gestión de archivos?
 
-- a) ISO/IEC 27001.
-- b) ISO/IEC 11801.
-- c) ISO/IEC 7498-1.
-- d) ISO/IEC 15408.
+- a) X.400.
+- b) CMIP.
+- c) FTAM.
+- d) CLNP.
 
 **78.** ¿Qué valor EtherType identifica ARP en Ethernet II?
 

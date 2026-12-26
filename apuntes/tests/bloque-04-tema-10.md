@@ -144,12 +144,12 @@
 - c) 8P8C.
 - d) SC.
 
-**21.** En una oficina todos los equipos tienen un enlace físico independiente a un único switch; no se conectan directamente entre sí. Identifique la topología física.
+**21.** En una red óptica pasiva instalada en un edificio (POLAN), ¿qué componente divide la señal óptica hacia varias unidades terminales sin requerir alimentación eléctrica?
 
-- a) Malla completa.
-- b) Bus.
-- c) Anillo.
-- d) Estrella.
+- a) La OLT.
+- b) La ONU.
+- c) El conmutador de distribución Ethernet.
+- d) El divisor óptico pasivo.
 
 **22.** Para no inundar puertos innecesarios con multicast IPv6, un switch observa los mensajes de pertenencia a los grupos. Indique el mecanismo de filtrado:
 
@@ -375,12 +375,12 @@
 - c) IEEE 802.3bt.
 - d) IEEE 802.3at.
 
-**54.** Entre las enmiendas históricas de spanning tree, señale la que introdujo Rapid Spanning Tree Protocol:
+**54.** En RSTP, un puerto conectado a un equipo final que no debe participar en la formación de bucles puede pasar a forwarding de forma rápida. ¿Cómo se denomina esta clase de puerto?
 
-- a) IEEE 802.1w.
-- b) IEEE 802.1s.
-- c) IEEE 802.1aq.
-- d) IEEE 802.1p.
+- a) Edge port.
+- b) Alternate port.
+- c) Root port.
+- d) Backup port.
 
 **55.** ¿Qué tecnología aplica redes ópticas pasivas a la infraestructura LAN de un edificio?
 
@@ -627,12 +627,12 @@
 - c) LLDP.
 - d) SPB.
 
-**90.** En la documentación de un equipo de red se emplean las siglas SOHO para señalar su entorno de uso. Indique su significado:
+**90.** Una oficina pequeña despliega una red SOHO. ¿Cuál de las siguientes afirmaciones caracteriza este tipo de entorno?
 
-- a) Single Operator/Home Outlet.
-- b) Small Office/Home Office.
-- c) Shared Optical Host Organization.
-- d) System Operation Hardware Organization.
+- a) Requiere una topología física de anillo.
+- b) Puede combinar Ethernet y Wi-Fi con funciones de encaminamiento y seguridad en un mismo equipo.
+- c) Exige un enlace directo entre todos los dispositivos de la red.
+- d) Impone una arquitectura de núcleo, distribución y acceso independientes.
 
 **91.** ¿Qué término identifica una red ad hoc clásica IEEE 802.11 sin punto de acceso?
 

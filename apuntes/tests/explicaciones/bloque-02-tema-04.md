@@ -448,7 +448,7 @@ Round Robin asigna un quantum a cada proceso listo y rota los procesos cuando se
 
 ## Pregunta 112 · C
 
-Android distingue interfaces HAL Wi-Fi de proveedor, supplicant y hostapd; la de hostapd gestiona el punto de acceso. [Android Open Source Project](https://source.android.com/docs/core/connect/wifi-hal) · [Bloque II, tema 4, § 7](../../bloque-02-tecnologia-basica/tema-04.md#7-sistemas-operativos-para-dispositivos-móviles) · [INAP · 2026-07-24 · pregunta 31](../../examenes/tai-l-2026-extraordinario.json).
+Android distingue interfaces HAL Wi-Fi de proveedor, supplicant y hostapd; la de hostapd gestiona el punto de acceso. [Android Open Source Project](https://source.android.com/docs/core/connect/wifi-hal) · [Bloque II, tema 4, § 7.2](../../bloque-02-tecnologia-basica/tema-04.md#72-android) · [INAP · 2026-07-24 · pregunta 31](../../examenes/tai-l-2026-extraordinario.json).
 
 ## Pregunta 113 · D
 

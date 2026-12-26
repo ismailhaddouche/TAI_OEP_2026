@@ -8,7 +8,7 @@ Una ley de bases no puede autorizar al Gobierno a dictar normas retroactivas ni 
 
 ## Pregunta 2 · C
 
-El Defensor del Pueblo recibe de las Cortes el mandato de defender los derechos del título I. Supervisa la actividad de la Administración y responde de su labor ante las Cámaras. [Art. 54 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54) · [Art. 1 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aprimero) · [Bloque I, tema 2, § 6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#6-el-defensor-del-pueblo).
+El artículo 6 de la Ley Orgánica 3/1981 garantiza la autonomía del Defensor del Pueblo y excluye el mandato imperativo y las instrucciones de cualquier autoridad. [Bloque I, tema 2, § 6.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#62-estatuto-jurídico-y-cese).
 
 ## Pregunta 3 · C
 
@@ -44,7 +44,7 @@ La declaración de urgencia del Gobierno o del Congreso reduce el plazo del Sena
 
 ## Pregunta 11 · C
 
-Son requisitos acumulativos para la elección la nacionalidad española, la mayoría de edad y el pleno disfrute de los derechos civiles y políticos. [Art. 3 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atercero) · [Bloque I, tema 2, § 6.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#61-elección-nombramiento-y-mandato-artículos-24-lodp).
+El artículo 8 de la Ley Orgánica 3/1981 prevé dos adjuntos que sustituyen al titular por ese orden en caso de muerte, cese o incapacidad. [Bloque I, tema 2, § 6.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#63-organización).
 
 ## Pregunta 12 · A
 
@@ -56,7 +56,7 @@ El Tribunal Constitucional ejerce de forma independiente la interpretación supr
 
 ## Pregunta 14 · C
 
-La Constitución fija un intervalo de entre 300 y 400 diputados. La LOREG concreta la composición en 350. [Art. 68.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68) · [Art. 162.1 LOREG](https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a162) · [Bloque I, tema 2, § 1.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#12-composición-elección-y-mandato) · [Bloque I, tema 2, § 2.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#21-distribución-de-escaños-y-elección-arts-162164-loreg).
+El artículo 162 LOREG asigna 100 escaños a los mínimos provinciales y dos a Ceuta y Melilla. Los 248 restantes se distribuyen en proporción a la población. [Bloque I, tema 2, § 2.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#21-distribución-de-escaños-y-elección-arts-162164-loreg).
 
 ## Pregunta 15 · A
 
@@ -152,7 +152,7 @@ La autorización se otorga mediante ley orgánica cuando el tratado atribuye a u
 
 ## Pregunta 38 · C
 
-Cuando una Cámara se disuelve o expira su mandato, su Diputación Permanente mantiene sus funciones hasta la constitución de las nuevas Cortes Generales. [Art. 78.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78) · [Bloque I, tema 2, § 1.9](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#19-diputaciones-permanentes-artículo-78-ce).
+El artículo 78.2 CE atribuye a la Diputación Permanente del Congreso las facultades de los artículos 86 y 116 CE tras la disolución o expiración del mandato. [Bloque I, tema 2, § 1.9](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#19-diputaciones-permanentes-artículo-78-ce).
 
 ## Pregunta 39 · D
 
@@ -244,7 +244,7 @@ Una décima parte de los miembros de cualquiera de las Cámaras puede solicitar 
 
 ## Pregunta 61 · A
 
-La Diputación Permanente de cada Cámara tiene al menos 21 miembros. La composición debe reflejar proporcionalmente a los grupos parlamentarios. [Art. 78.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78) · [Bloque I, tema 2, § 1.9](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#19-diputaciones-permanentes-artículo-78-ce).
+La Presidencia convoca la Diputación Permanente por iniciativa propia o a petición de dos grupos parlamentarios o de una quinta parte de sus miembros, conforme al artículo 56.4 del Reglamento del Congreso. [Bloque I, tema 2, § 1.9](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#19-diputaciones-permanentes-artículo-78-ce).
 
 ## Pregunta 62 · A
 

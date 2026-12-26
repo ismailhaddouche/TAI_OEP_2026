@@ -137,12 +137,12 @@
 - c) Se negocian en la Mesa General con la representación del personal.
 - d) Se fijan mediante el convenio colectivo general del personal laboral.
 
-**20.** Las resoluciones de compatibilidad para actividades públicas o privadas se inscriben en:
+**20.** Un funcionario que dispone de reconocimiento de compatibilidad para ejercer una actividad privada cambia de puesto público. ¿Qué sucede con dicho reconocimiento?
 
-- a) El Registro Mercantil.
-- b) El Registro Civil.
-- c) Los registros de personal correspondientes.
-- d) El registro de contratos del sector público.
+- a) Se mantiene automáticamente durante un año.
+- b) Se transmite al nuevo puesto si pertenece al mismo ministerio.
+- c) Queda sin efecto al cambiar de puesto público.
+- d) Queda prorrogado hasta la resolución de una nueva solicitud.
 
 **21.** Un ministerio estudia suprimir una escala de funcionarios. Seleccione el instrumento normativo exigido por el artículo 75 del EBEP.
 
@@ -445,12 +445,12 @@
 - c) La retribución de servicios extraordinarios fuera de la jornada normal.
 - d) Los trienios.
 
-**64.** ¿Cuál es el plazo máximo de resolución y notificación de la reclamación del artículo 24 de la Ley 19/2013?
+**64.** Contra la resolución de una solicitud de acceso a información pública dictada por el Tribunal Constitucional, ¿qué vía de impugnación contempla el artículo 23.2 de la Ley 19/2013?
 
-- a) Tres meses.
-- b) Dos meses.
-- c) Un mes.
-- d) Seis meses.
+- a) Recurso contencioso-administrativo directo.
+- b) Reclamación obligatoria ante el Consejo de Transparencia y Buen Gobierno.
+- c) Recurso de alzada ante el Congreso de los Diputados.
+- d) Recurso potestativo ante el Defensor del Pueblo.
 
 **65.** Si un límite afecta únicamente a parte de la información solicitada, según el artículo 16 procede:
 

@@ -432,12 +432,12 @@ AD DS administra de forma jerárquica objetos como usuarios, grupos y equipos, p
 
 ## Pregunta 108 · A
 
-Datadog integra observabilidad y seguridad, incluidos servicios APM de monitorización del rendimiento de aplicaciones. [Bloque IV, tema 4, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#5-monitorización-de-redes) · [Fuente oficial](https://docs.datadoghq.com/tracing/) · [INAP · 2026-07-24 · pregunta 58](../../examenes/tai-l-2026-extraordinario.json).
+Datadog integra observabilidad y seguridad, incluidos servicios APM de monitorización del rendimiento de aplicaciones. [Bloque IV, tema 4, § 5.4](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#54-plataformas-de-supervisión) · [Fuente oficial](https://docs.datadoghq.com/tracing/) · [INAP · 2026-07-24 · pregunta 58](../../examenes/tai-l-2026-extraordinario.json).
 
 ## Pregunta 109 · C
 
-Jamf Now está enfocado a gestión de dispositivos del ecosistema Apple (MDM). [Bloque IV, tema 4, § 4](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#4-gestión-de-dispositivos) · [Fuente oficial](https://learn.jamf.com/r/en-US/jamf-now-documentation/About_Jamf_Now) · [INAP · 2026-07-24 · pregunta 65](../../examenes/tai-l-2026-extraordinario.json).
+Jamf Now está enfocado a gestión de dispositivos del ecosistema Apple (MDM). [Bloque IV, tema 4, § 4.4](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#44-gestión-de-puestos-y-periféricos) · [Fuente oficial](https://learn.jamf.com/r/en-US/jamf-now-documentation/About_Jamf_Now) · [INAP · 2026-07-24 · pregunta 65](../../examenes/tai-l-2026-extraordinario.json).
 
 ## Pregunta 110 · B
 
-FCAPS agrupa gestión de fallos, configuración, contabilidad, rendimiento y seguridad; almacenamiento no es área propia. [Bloque IV, tema 4, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#5-monitorización-de-redes) · [INAP · 2026-07-24 · pregunta 71](../../examenes/tai-l-2026-extraordinario.json).
+FCAPS agrupa gestión de fallos, configuración, contabilidad, rendimiento y seguridad; almacenamiento no es área propia. [Bloque IV, tema 4, § 1.1](../../bloque-04-sistemas-y-comunicaciones/tema-04.md#11-funciones-de-administración) · [INAP · 2026-07-24 · pregunta 71](../../examenes/tai-l-2026-extraordinario.json).

@@ -428,12 +428,12 @@ exFAT admite volúmenes grandes y se usa de forma nativa en Windows y macOS; APF
 
 ## Pregunta 107 · B
 
-tail -f muestra el final de un archivo y sigue las líneas nuevas conforme se añaden. [Bloque IV, tema 1, § 3](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#3-administración-de-linux) · [INAP · 2026-05-23 · pregunta 60](../../examenes/tai-l-2026-a.json).
+tail -f muestra el final de un archivo y sigue las líneas nuevas conforme se añaden. [Bloque II, tema 4, § 5.8.2](../../bloque-02-tecnologia-basica/tema-04.md#582-texto-búsqueda-y-filtrado) · [INAP · 2026-05-23 · pregunta 60](../../examenes/tai-l-2026-a.json).
 
 ## Pregunta 108 · B
 
-Los campos cron son minuto, hora, día del mes, mes y día de semana. 0 5 8 11 * especifica 5:00 el 8 de noviembre. [Bloque IV, tema 1, § 5](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#5-actualización-mantenimiento-y-automatización) · [INAP · 2026-05-23 · pregunta 61](../../examenes/tai-l-2026-a.json).
+Los campos cron son minuto, hora, día del mes, mes y día de semana. 0 5 8 11 * especifica 5:00 el 8 de noviembre. [Bloque II, tema 4, § 5.8.7](../../bloque-02-tecnologia-basica/tema-04.md#587-servicios-registros-y-paquetes) · [INAP · 2026-05-23 · pregunta 61](../../examenes/tai-l-2026-a.json).
 
 ## Pregunta 109 · B
 
-El comando mv origen destino mueve o renombra un archivo; no hay que copiar y borrar por separado. [Bloque IV, tema 1, § 3](../../bloque-04-sistemas-y-comunicaciones/tema-01.md#3-administración-de-linux) · [INAP · 2026-07-24 · pregunta 30](../../examenes/tai-l-2026-extraordinario.json).
+El comando mv origen destino mueve o renombra un archivo; no hay que copiar y borrar por separado. [Bloque II, tema 4, § 5.8.1](../../bloque-02-tecnologia-basica/tema-04.md#581-navegación-archivos-y-directorios) · [INAP · 2026-07-24 · pregunta 30](../../examenes/tai-l-2026-extraordinario.json).

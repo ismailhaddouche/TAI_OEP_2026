@@ -65,7 +65,7 @@
         {
           "title": "Objetos y modelos relacionales",
           "lines": [
-            "**ObjectDB 2.9** y **GemStone/S 3.7** persisten objetos con identidad propia (OID) y referencias.",
+            "**ObjectDB 2.9**, **GemStone/S 3.7**, **Matisse**: objetos persistentes con OID y referencias.",
             "**PostgreSQL y Oracle**: extensiones objeto-relacionales. **HSQLDB**: Java embebido o servidor. **Aurora**: relacional gestionado, compatible con MySQL o PostgreSQL.",
             "**ORM**: traduce entre objetos y tablas desde la aplicación."
           ]
@@ -83,7 +83,7 @@
           "lines": [
             "**Cassandra 5.0**: la clave de partición ubica las filas. Las columnas de agrupación ordenan cada partición.",
             "**HBase 2.5**: familias de columnas y versiones de celda por marca temporal.",
-            "**Neo4j 5.26 LTS** consulta con Cypher. **RDF** representa triples consultables con SPARQL."
+            "**Neo4j 5.26 LTS**: Cypher; **JanusGraph**: grafos distribuidos. **RDF**: triples, SPARQL."
           ]
         },
         {

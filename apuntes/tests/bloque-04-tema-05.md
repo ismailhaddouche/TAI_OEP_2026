@@ -88,12 +88,12 @@
 - c) CARMEN.
 - d) LUCÍA.
 
-**13.** ¿Qué base de datos de NIST enriquece registros de vulnerabilidades CVE con datos técnicos cuando están disponibles?
+**13.** Un equipo de desarrollo necesita clasificar las debilidades de software por su tipo, con independencia de las vulnerabilidades concretas que hayan recibido un identificador CVE. ¿Qué clasificación debe consultar?
 
-- a) NVD.
+- a) CWE.
 - b) EPSS.
 - c) KEV.
-- d) CAPEC.
+- d) CVSS.
 
 **14.** Un equipo necesita un componente integrado que pueda custodiar claves y vincular sus operaciones criptográficas al estado de la propia plataforma. Seleccione el componente correspondiente.
 
@@ -193,11 +193,11 @@
 - c) 64 bits de bloque y 128 de clave.
 - d) 64 bits de bloque y 56 de clave.
 
-**28.** En un centro de datos se consulta ANSI/TIA-942 para identificar la zona donde se colocan servidores y equipos de almacenamiento finales. Seleccione el área.
+**28.** En la infraestructura de cableado de un CPD según ANSI/TIA-942, se necesita identificar el área que alberga la distribución principal y la conexión troncal. ¿Cuál es?
 
-- a) EDA.
+- a) MDA.
 - b) IDA.
-- c) MDA.
+- c) HDA.
 - d) ZDA.
 
 **29.** Un CPD debe poder someterse a mantenimiento sin interrumpir el servicio, pero no se exige el nivel superior de tolerancia a fallos. El nivel de Uptime Institute correspondiente es:
@@ -326,12 +326,12 @@
 - c) ENISA.
 - d) CISA.
 
-**47.** ¿Qué término se refiere a la redirección fraudulenta hacia un servicio falso mediante manipulación de resolución de nombres u otros mecanismos?
+**47.** Un atacante vuelve a enviar un mensaje de autenticación válido capturado previamente para que el receptor lo acepte otra vez. ¿Qué ataque describe el caso?
 
 - a) Flooding.
 - b) Tailgating.
-- c) Pharming.
-- d) Rootkit.
+- c) Replay.
+- d) Eavesdropping.
 
 **48.** Un sistema de federación debe intercambiar aserciones de identidad en formato XML. Indique el estándar apropiado:
 
@@ -529,12 +529,12 @@
 - c) ECB.
 - d) GCM.
 
-**76.** ¿Qué solución del CCN facilita la gestión federada de tickets de ciberincidentes?
+**76.** Una entidad necesita intercambiar información sobre ciberamenazas con otras organizaciones mediante una solución del CCN. ¿Qué herramienta está orientada a ese propósito?
 
-- a) LUCÍA.
-- b) REYES.
-- c) CARMEN.
-- d) CLARA.
+- a) REYES.
+- b) ADA.
+- c) CLARA.
+- d) ELSA.
 
 **77.** ¿Qué algoritmo es un cifrador simétrico de flujo utilizado habitualmente junto con Poly1305?
 
@@ -578,12 +578,12 @@
 - c) PKCS#12.
 - d) CAdES.
 
-**83.** ¿Qué modalidad de ingeniería social utiliza llamadas de voz para engañar a la víctima?
+**83.** Un mensaje difundido masivamente advierte de una supuesta amenaza inexistente y pide que se reenvíe a todos los contactos. ¿Qué término describe específicamente esa difusión engañosa?
 
 - a) Smishing.
-- b) Shoulder surfing.
+- b) Session hijacking.
 - c) Pharming.
-- d) Vishing.
+- d) Hoax.
 
 **84.** ¿Qué término identifica una campaña dirigida y sostenida asociada a un adversario con objetivos y recursos específicos?
 
@@ -683,10 +683,10 @@
 - c) Base64.
 - d) Hash sin clave.
 
-**98.** ¿Qué solución del CCN se orienta a la vigilancia y control de dispositivos conectados a la infraestructura de red?
+**98.** Una organización debe eliminar de forma segura metadatos de documentos antes de difundirlos. ¿Qué solución del CCN está orientada específicamente a esa tarea?
 
-- a) EMMA.
-- b) AMPARO.
+- a) metaOLVIDO.
+- b) CLARA.
 - c) ATENEA.
 - d) PILAR.
 

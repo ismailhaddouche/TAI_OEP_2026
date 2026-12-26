@@ -35,7 +35,7 @@
           "lines": [
             "**PostgreSQL**: pg_dump es copia lógica; pg_basebackup es física.",
             "**PITR** con copia base y WAL archivado; permite elegir un punto de recuperación.",
-            "**Oracle**: RMAN gestiona copias físicas; DBWn escribe bloques modificados y LGWR escribe redo."
+            "**Oracle**: RMAN, copias físicas; LIST SCRIPT NAMES, scripts locales y globales. DBWn: bloques; LGWR: redo."
           ]
         },
         {

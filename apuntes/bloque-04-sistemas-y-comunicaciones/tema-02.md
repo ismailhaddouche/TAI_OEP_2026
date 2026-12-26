@@ -341,6 +341,7 @@ Una copia lógica por sí sola no permite PITR mediante WAL.
 | <mark>RMAN (Recovery Manager)</mark> | <mark>Copias físicas, restauración y recuperación.</mark> |
 | `BACKUP DATABASE` / `BACKUP TABLESPACE` | Copia de base completa / de espacios de tablas mediante RMAN. |
 | `RESTORE` / `RECOVER` | Recupera archivos / aplica registros. |
+| `LIST SCRIPT NAMES` (RMAN con catálogo de recuperación) | Lista los scripts locales y globales disponibles para la base de datos objetivo. `LIST GLOBAL SCRIPT NAMES` lista los globales. |
 | ARCHIVELOG | Conserva redo archivado; facilita recuperación más allá de redo en línea. |
 | NOARCHIVELOG | No archiva redo de forma ordinaria. |
 
@@ -547,3 +548,4 @@ Ventajas: gestión centralizada, aprovisionamiento y acceso multidispositivo. Li
 - [NIST: tiempo máximo tolerable de inactividad](https://csrc.nist.gov/glossary/term/maximum_tolerable_downtime).
 - [IETF: FCIP, RFC 3821](https://www.rfc-editor.org/rfc/rfc3821.html).
 - [IETF: iFCP, RFC 4172](https://www.rfc-editor.org/rfc/rfc4172.html).
+- [Oracle Database — Scripts almacenados en el catálogo RMAN](https://docs.oracle.com/cd/E25178_01/backup.1111/e10642/rcmcatdb.htm).

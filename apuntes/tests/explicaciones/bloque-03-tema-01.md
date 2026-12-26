@@ -60,7 +60,7 @@ La reunión externa completa conserva las coincidencias y también las tuplas si
 
 ## Pregunta 15 · B
 
-La agregación convierte una asociación y las entidades que participan en ella en una unidad de abstracción. Esa unidad puede intervenir en otra asociación con la tercera entidad. [Bloque III, tema 1, § 2.6](../../bloque-03-desarrollo-de-sistemas/tema-01.md#26-modelo-entidad-relación-extendido-eer).
+La especialización es parcial porque un técnico puede no pertenecer a ningún subtipo y solapada porque puede pertenecer simultáneamente a varios. [Bloque III, tema 1, § 2.6](../../bloque-03-desarrollo-de-sistemas/tema-01.md#26-modelo-entidad-relación-extendido-eer).
 
 ## Pregunta 16 · C
 

@@ -228,7 +228,7 @@ JShell llegó en Java 9 mediante JEP 222. Es un entorno interactivo REPL para ev
 
 ## Pregunta 57 · A
 
-.NET MAUI permite desarrollar aplicaciones con interfaz nativa para varias plataformas desde un proyecto .NET. Continúa y amplía el enfoque de interfaz compartida de Xamarin.Forms. [Microsoft Learn, .NET MAUI](https://learn.microsoft.com/en-us/dotnet/maui/what-is-maui) · [Bloque III, tema 5, § 9.4](../../bloque-03-desarrollo-de-sistemas/tema-05.md#94-windows-forms-wpf-y-net-maui).
+INotifyPropertyChanged proporciona la notificación de cambios de propiedades para que el enlace de datos actualice la vista. ICommand representa comandos de interfaz. [Bloque III, tema 5, § 9.4](../../bloque-03-desarrollo-de-sistemas/tema-05.md#94-windows-forms-wpf-y-net-maui).
 
 ## Pregunta 58 · C
 
@@ -444,7 +444,7 @@ En el mapeo relacional habitual de JPA, una entidad se asigna a una tabla y cada
 
 ## Pregunta 111 · C
 
-SwiftUI es el framework declarativo de interfaces de Apple, compatible con distintos sistemas de su ecosistema. [Bloque III, tema 5, § 9](../../bloque-03-desarrollo-de-sistemas/tema-05.md#9-interfaces-y-servicios-net) · [INAP · 2024-12-14 · reserva 5](../../examenes/tai-l-2024-a.json).
+SwiftUI es el framework declarativo de interfaces de Apple, compatible con distintos sistemas de su ecosistema. [Bloque II, tema 4, § 7.3](../../bloque-02-tecnologia-basica/tema-04.md#73-ios-y-ipados) · [INAP · 2024-12-14 · reserva 5](../../examenes/tai-l-2024-a.json).
 
 ## Pregunta 112 · C
 

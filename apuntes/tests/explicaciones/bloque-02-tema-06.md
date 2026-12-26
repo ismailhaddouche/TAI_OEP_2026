@@ -80,7 +80,7 @@ El copo de nieve divide dimensiones en tablas relacionadas. Fusionar las tablas 
 
 ## Pregunta 20 · C
 
-Una dimensión auxiliar se alcanza desde otra dimensión. La relación con la dimensión principal permite reutilizar un conjunto de atributos descriptivos. [Bloque II, tema 6, § 9.3](../../bloque-02-tecnologia-basica/tema-06.md#93-modelado-dimensional).
+La constelación utiliza varias tablas de hechos que comparten dimensiones, lo que permite analizar distintos procesos de negocio con criterios comunes. [Bloque II, tema 6, § 9.3](../../bloque-02-tecnologia-basica/tema-06.md#93-modelado-dimensional).
 
 ## Pregunta 21 · B
 
@@ -256,7 +256,7 @@ La granularidad determina el acontecimiento o nivel de agregación que represent
 
 ## Pregunta 64 · A
 
-Machine Learning Services proporciona la ejecución de scripts R y Python desde SQL Server para tareas de preparación de datos y aprendizaje automático. SSRS, SSAS y SSIS se orientan a informes, análisis e integración, respectivamente. [Microsoft Learn](https://learn.microsoft.com/en-us/sql/machine-learning/sql-server-machine-learning-services) · [Bloque II, tema 6, § 9.2](../../bloque-02-tecnologia-basica/tema-06.md#92-integración-y-herramientas).
+SSAS proporciona modelos tabulares y multidimensionales para análisis. SSRS se orienta a informes y SSIS a integración de datos. [Bloque II, tema 6, § 9.2](../../bloque-02-tecnologia-basica/tema-06.md#92-integración-y-herramientas).
 
 ## Pregunta 65 · A
 
@@ -288,7 +288,7 @@ Agent2Agent (A2A) permite que agentes independientes se descubran e intercambien
 
 ## Pregunta 72 · D
 
-RevoScaleR ofrece funciones de importación, transformación, resumen y análisis con procesamiento distribuido y por bloques. revoscalepy corresponde a Python; MicrosoftML añade algoritmos de aprendizaje y sqlrutils facilita el uso de scripts R en procedimientos SQL. [Microsoft Learn, RevoScaleR](https://learn.microsoft.com/en-us/sql/machine-learning/r/ref-r-revoscaler) · [Bloque II, tema 6, § 9.2](../../bloque-02-tecnologia-basica/tema-06.md#92-integración-y-herramientas).
+revoscalepy es el equivalente de RevoScaleR para Python: permite realizar operaciones de análisis y modelado sobre datos de gran volumen. [Bloque II, tema 6, § 9.2](../../bloque-02-tecnologia-basica/tema-06.md#92-integración-y-herramientas).
 
 ## Pregunta 73 · B
 

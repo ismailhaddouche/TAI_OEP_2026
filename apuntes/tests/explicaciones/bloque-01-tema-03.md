@@ -204,7 +204,7 @@ El presidente puede delegar el ejercicio de competencias que admitan delegación
 
 ## Pregunta 51 · D
 
-El ministro de la Presidencia actúa como secretario del Consejo de Ministros. El Secretariado del Gobierno le presta asistencia. [Art. 18.1 LG](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a18) · [Bloque I, tema 3, § 2.3.1](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#231-consejo-de-ministros-arts-5-y-18-lg).
+El artículo 8 de la Ley 50/1997 atribuye la secretaría al subsecretario de la Presidencia y, en caso de ausencia, vacante o enfermedad, al director del Secretariado del Gobierno. [Bloque I, tema 3, § 2.4.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-03.md#243-comisión-general-de-secretarios-de-estado-y-subsecretarios-art-8-lg).
 
 ## Pregunta 52 · A
 

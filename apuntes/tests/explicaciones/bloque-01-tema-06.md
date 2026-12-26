@@ -180,7 +180,7 @@ El DNIe permite intercambiar datos a corta distancia mediante NFC con un lector 
 
 ## Pregunta 45 · B
 
-eIDAS distingue tres niveles de garantía para la identificación electrónica, bajo, sustancial y alto. Cada nivel expresa un grado diferente de confianza en la identidad. [Art. 8.2 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822) · [Bloque I, tema 6, § 3.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#32-reglamento-eidas).
+El artículo 6.2 de eIDAS permite reconocer voluntariamente medios correspondientes al nivel bajo, a diferencia del reconocimiento obligatorio sujeto a las condiciones del artículo 6.1. [Bloque I, tema 6, § 3.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#32-reglamento-eidas).
 
 ## Pregunta 46 · D
 
@@ -264,7 +264,7 @@ El informe recoge la actividad del año civil anterior. Los prestadores cualific
 
 ## Pregunta 66 · A
 
-PAdES es el conjunto de perfiles de firma digital aplicable a documentos PDF. El formato integra en el PDF la información que permite validar la firma. [ETSI EN 319 142-1](https://www.etsi.org/deliver/etsi_en/319100_319199/31914201/01.03.01_60/en_31914201v010301p.pdf) · [Bloque I, tema 6, § 4.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#45-formatos-técnicos-y-reconocimiento).
+JAdES se basa en JSON Web Signature; PAdES es el perfil PDF, CAdES se basa en CMS y XAdES utiliza XML. [Bloque I, tema 6, § 4.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#45-formatos-técnicos-y-reconocimiento).
 
 ## Pregunta 67 · B
 
@@ -452,4 +452,4 @@ eIDAS reconoce tres niveles de garantía para sistemas de identificación electr
 
 ## Pregunta 113 · B
 
-España Digital 2026 incluía competencias digitales, derechos digitales y ciberseguridad entre sus ejes; eLearning y Universidad Digital no era un eje propio. [Bloque I, tema 6, § 8](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#8-la-agenda-digital-para-españa) · [Fuente oficial](https://espanadigital.gob.es/sites/espanadigital/files/2025-05/Folleto%20Espa%C3%B1a%20Digital%202026.pdf) · [INAP · 2026-07-24 · pregunta 13](../../examenes/tai-l-2026-extraordinario.json).
+La pregunta se refiere a la agenda nacional España Digital 2026, publicada en 2022. Entre sus ejes figuraban las competencias digitales, los derechos digitales y la ciberseguridad. eLearning y Universidad Digital no constituía un eje propio. La Década Digital para 2030 se desarrolla en [Bloque I, tema 6, § 8](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#8-la-agenda-digital-para-españa). [Agenda España Digital 2026](https://espanadigital.gob.es/sites/espanadigital/files/2025-05/Folleto%20Espa%C3%B1a%20Digital%202026.pdf) · [INAP · 2026-07-24 · pregunta 13](../../examenes/tai-l-2026-extraordinario.json).

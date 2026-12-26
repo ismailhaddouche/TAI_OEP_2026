@@ -263,12 +263,12 @@
 - c) Full duplex.
 - d) Half duplex.
 
-**38.** ¿Cuántos canales de radio tiene Bluetooth Low Energy en la banda de 2,4 GHz?
+**38.** ¿En qué modalidad radioeléctrica de Bluetooth se basa la especificación Bluetooth Mesh?
 
-- a) 40.
-- b) 79.
-- c) 16.
-- d) 37.
+- a) Bluetooth Low Energy.
+- b) Bluetooth Classic con EDR.
+- c) IEEE 802.15.4.
+- d) Wi-Fi Direct.
 
 **39.** ¿En qué unidad se expresa la tasa de símbolos transmitidos por segundo?
 
@@ -452,12 +452,12 @@
 - c) TDMA clásico GSM.
 - d) SC-FDMA.
 
-**65.** ¿Qué estándar IEEE corresponde a Wi-Fi 6 y Wi-Fi 6E?
+**65.** ¿Qué distingue específicamente a Wi-Fi 6E de Wi-Fi 6 en cuanto al espectro radioeléctrico?
 
-- a) 802.11be.
-- b) 802.11ac.
-- c) 802.11n.
-- d) 802.11ax.
+- a) Sustituye la banda de 5 GHz por la de 60 GHz.
+- b) Introduce la banda de 900 MHz.
+- c) Limita su operación a canales de 2,4 GHz.
+- d) Extiende la operación a la banda de 6 GHz donde está autorizada.
 
 **66.** Un operador presta acceso de datos reutilizando su red de fibra y cable coaxial. Entre las especificaciones propuestas, identifique la diseñada para ese despliegue.
 

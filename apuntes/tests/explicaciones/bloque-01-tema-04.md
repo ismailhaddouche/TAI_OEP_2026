@@ -80,7 +80,7 @@ Las condiciones de empleo del personal directivo profesional quedan fuera de la 
 
 ## Pregunta 20 · C
 
-Las resoluciones de reconocimiento o autorización de compatibilidad se inscriben en el registro de personal correspondiente. La obligación alcanza actividades públicas y privadas. [Art. 18 Ley 53/1984](https://www.boe.es/buscar/act.php?id=BOE-A-1985-151#adieciocho) · [Bloque I, tema 4, § 6.2](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#62-compatibilidad-con-actividades-públicas-arts-310) · [Bloque I, tema 4, § 6.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#63-compatibilidad-con-actividades-privadas-arts-1116).
+El artículo 14 de la Ley 53/1984 dispone que los reconocimientos de compatibilidad quedan automáticamente sin efecto cuando cambia el puesto en el sector público. [Bloque I, tema 4, § 6.3](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#63-compatibilidad-con-actividades-privadas-arts-1116).
 
 ## Pregunta 21 · B
 
@@ -256,7 +256,7 @@ La remuneración por servicios extraordinarios fuera de la jornada normal es el 
 
 ## Pregunta 64 · A
 
-La reclamación tiene un plazo máximo de tres meses para resolverse y notificarse. Una vez vencido, se entiende desestimada. [Art. 24.4 Ley 19/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a24) · [Bloque I, tema 4, § 8.6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#86-reclamación-y-recurso-arts-2324).
+El artículo 23.2 exceptúa de la reclamación potestativa las resoluciones de los órganos del artículo 2.1.f; frente a ellas procede únicamente el recurso contencioso-administrativo. [Bloque I, tema 4, § 8.6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#86-reclamación-y-recurso-arts-2324).
 
 ## Pregunta 65 · C
 
@@ -436,4 +436,4 @@ El art. 17.2 exige identidad, información solicitada, dirección de contacto y,
 
 ## Pregunta 109 · D
 
-El art. 18 Ley 53/1984 exige inscripción de las resoluciones de compatibilidad en los registros de personal. [Bloque I, tema 4, § 6](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#6-incompatibilidades) · [INAP · 2026-07-24 · pregunta 9](../../examenes/tai-l-2026-extraordinario.json).
+El art. 18 Ley 53/1984 exige inscripción de las resoluciones de compatibilidad en los registros de personal. [Bloque I, tema 4, § 6.5](../../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-04.md#65-incumplimiento) · [INAP · 2026-07-24 · pregunta 9](../../examenes/tai-l-2026-extraordinario.json).
