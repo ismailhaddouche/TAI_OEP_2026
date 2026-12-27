@@ -3,27 +3,11 @@ import re
 
 from .motor_markdown import ROOT, entrada_anexo, entrada_markdown, guardar, navegador, opciones
 from .programa import PRACTICE_COUNT, PREGUNTAS_SUPUESTO
-from .validar_fuentes import validar_supuesto
+from .validar_supuestos import leer_supuestos
+from .cuestionarios import cuestionario_markdown, solucionario_markdown, anexo_markdown
 
 TITULO = "Supuestos"
 NOMBRE = "Supuestos-TAI-2026.pdf"
-
-
-def practical_paths():
-    """Orden obligatorio: enunciado y solución de cada supuesto."""
-    folder = ROOT / "apuntes" / "practico"
-    paths = [
-        folder / f"supuesto-{number:02d}-{kind}.md"
-        for number in range(1, PRACTICE_COUNT + 1)
-        for kind in ("enunciado", "solucion")
-    ]
-    expected = set(paths)
-    found = set(folder.glob("supuesto-*.md"))
-    if expected != found:
-        missing = ", ".join(sorted(p.name for p in expected - found)) or "ninguno"
-        extra = ", ".join(sorted(p.name for p in found - expected)) or "ninguno"
-        raise RuntimeError(f"Supuestos prácticos incompletos o inesperados: faltan {missing}; sobran {extra}.")
-    return paths
 
 
 def comprobar_entradas(doc, items):
@@ -41,23 +25,20 @@ def comprobar_entradas(doc, items):
 
 def main():
     args = opciones(__doc__)
-    paths = practical_paths()
-    anexos = []
-    for numero, (enunciado, solucion) in enumerate(zip(paths[::2], paths[1::2]), 1):
-        anexo = enunciado.parent / "explicaciones" / f"supuesto-{numero:02d}.md"
-        validar_supuesto(enunciado.read_text(encoding="utf-8"), solucion.read_text(encoding="utf-8"),
-                         numero, anexo=anexo)
-        anexos.append((numero, anexo))
-    with navegador(args.chromium, paths) as (page, origin, css):
+    documentos = leer_supuestos(ROOT)
+    fuentes = {ruta: cuestionario_markdown(caso) for ruta, caso in documentos}
+    with navegador(args.chromium, list(fuentes), fuentes=fuentes) as (page, origin, css):
         items = []
-        for path in paths:
-            titulo = path.read_text(encoding="utf-8").splitlines()[0].removeprefix("# ").strip()
-            respuesta = path.stem.endswith("-solucion")
-            cabecera = titulo.split(".", 1)[0] + (" | Solucionario" if respuesta else " | Caso práctico")
-            items.append(entrada_markdown(page, origin, css, path, titulo, TITULO, cabecera,
-                                          respuesta=respuesta, enunciado=not respuesta))
-        for numero, anexo in anexos:
-            items.append(entrada_anexo(page, origin, css, anexo, f"Supuesto {numero}", PREGUNTAS_SUPUESTO))
+        for ruta, caso in documentos:
+            codigo = f"Supuesto {caso['id']}"
+            for respuesta, source in ((False, fuentes[ruta]), (True, solucionario_markdown(caso, supuesto=True))):
+                titulo = source.splitlines()[0].removeprefix("# ")
+                cabecera = codigo + (" | Solucionario" if respuesta else " | Caso práctico")
+                items.append(entrada_markdown(page, origin, css, ruta, titulo, TITULO, cabecera,
+                                              respuesta=respuesta, enunciado=not respuesta, source=source))
+        for ruta, caso in documentos:
+            items.append(entrada_anexo(page, origin, css, ruta, f"Supuesto {caso['id']}",
+                                       PREGUNTAS_SUPUESTO, anexo_markdown(ruta, caso, supuesto=True)))
         guardar(page, origin, css, args, TITULO, NOMBRE, items, 3 * PRACTICE_COUNT,
                 con_ribete=False, comprobar_entradas=comprobar_entradas)
 

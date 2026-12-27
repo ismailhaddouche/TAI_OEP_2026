@@ -1,0 +1,1440 @@
+{
+  "id": "I.6",
+  "title": "La sociedad de la información. Identidad y firma electrónica: régimen jurídico. El DNI electrónico. La Agenda Digital para España.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "Una Administración recibe un certificado emitido en otro Estado miembro y consulta la lista de confianza prevista por eIDAS. ¿Qué información ofrece esa lista?",
+      "options": [
+        "Clasificar las contraseñas por nivel de complejidad.",
+        "Publicar el estado de revocación de los certificados de usuarios finales.",
+        "Almacenar las claves privadas de los firmantes.",
+        "Identificar los prestadores y servicios de confianza cualificados."
+      ],
+      "answer": "D",
+      "explanation": "La lista identifica a los prestadores cualificados del Estado miembro y los servicios concretos para los que tienen esa condición. Que un prestador figure en ella no implica que todos sus servicios sean cualificados. [Art. 22 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822) · [Bloque I, tema 6, § 5.4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#543-supervisión-y-listas-de-confianza)."
+    },
+    {
+      "id": 2,
+      "prompt": "De acuerdo con el artículo 25.1 eIDAS, una firma electrónica no cualificada:",
+      "options": [
+        "Es admisible en relaciones entre administraciones públicas, pero carece de efectos entre particulares.",
+        "No puede ser privada de efectos jurídicos por el solo hecho de no ser cualificada.",
+        "Tiene por ley el mismo efecto jurídico que una firma manuscrita.",
+        "Carece de eficacia probatoria por no estar respaldada por un certificado cualificado."
+      ],
+      "answer": "B",
+      "explanation": "La falta de cualificación no basta para negar efectos jurídicos ni para inadmitir la firma como prueba. La equivalencia con la firma manuscrita es un efecto propio de la cualificada. [Art. 25.1 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822) · [Bloque I, tema 6, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#43-efectos-jurídicos-art-25-eidas)."
+    },
+    {
+      "id": 3,
+      "prompt": "Según el artículo 10 de la LSSI-CE, el acceso a la información general del prestador deberá ser:",
+      "options": [
+        "Permanente, fácil, directo y gratuito.",
+        "Temporal, directo y sujeto a registro previo.",
+        "Permanente y sujeto al pago de una tarifa.",
+        "Condicionado a la presentación de una solicitud escrita por el destinatario."
+      ],
+      "answer": "A",
+      "explanation": "La información general del prestador debe mantenerse disponible de manera permanente, fácil, directa y gratuita. Por ejemplo, puede publicarse de forma accesible en el sitio web. [Art. 10.1 LSSI-CE](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a10) · [Bloque I, tema 6, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#22-obligaciones-y-responsabilidad)."
+    },
+    {
+      "id": 4,
+      "prompt": "Respecto de la duración del DNI en su versión digital, el artículo 13 del RD 255/2025 establece:",
+      "options": [
+        "Un año desde la instalación de MiDNI.",
+        "Dos años con independencia del DNI físico.",
+        "Los mismos plazos de validez que los de la versión física.",
+        "Cinco años desde la vinculación del teléfono."
+      ],
+      "answer": "C",
+      "explanation": "La versión digital sigue los mismos plazos de validez que el DNI físico. Generarla en el móvil no abre un nuevo período de vigencia. [Art. 13 RD 255/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a1-5) · [Bloque I, tema 6, § 7.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#76-dni-digital-y-aplicación-midni-art-13)."
+    },
+    {
+      "id": 5,
+      "prompt": "El marco europeo de identidad digital se estableció mediante la modificación de eIDAS por:",
+      "options": [
+        "Reglamento (UE) 2022/2481.",
+        "Reglamento (UE) 2018/1725.",
+        "Reglamento (UE) 2024/1183.",
+        "Reglamento (UE) 2024/1689."
+      ],
+      "answer": "C",
+      "explanation": "El Reglamento (UE) 2024/1183 reforma el Reglamento (UE) 910/2014 y establece el marco europeo de identidad digital. En él se incorpora la cartera europea. [eIDAS reformado](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80608) · [Bloque I, tema 6, § 3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#32-reglamento-eidas) · [Bloque I, tema 6, § 3.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#33-cartera-europea-de-identidad-digital-art-5-bis)."
+    },
+    {
+      "id": 6,
+      "prompt": "Conforme a eIDAS, el creador de un sello electrónico es:",
+      "options": [
+        "Un juez identificado por su firma personal.",
+        "Un empleado público como persona física habilitada.",
+        "Una persona física que actúa en nombre propio.",
+        "Una persona jurídica."
+      ],
+      "answer": "D",
+      "explanation": "El creador de un sello electrónico es una persona jurídica. El sello permite acreditar el origen y la integridad de sus datos. [Art. 3.24 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822) · [Bloque I, tema 6, § 4.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#44-firma-y-sello-electrónico)."
+    },
+    {
+      "id": 7,
+      "prompt": "Una persona quiere acreditar electrónicamente su identidad con el DNIe sin utilizar el certificado de firma. Indique el certificado que debe emplear.",
+      "options": [
+        "Certificado de componente.",
+        "Certificado de la autoridad raíz.",
+        "Certificado de sello de una persona jurídica.",
+        "Certificado de autenticación."
+      ],
+      "answer": "D",
+      "explanation": "El certificado de autenticación permite acreditar la identidad del titular en un servicio electrónico. El certificado de firma se emplea para firmar datos o documentos. [Art. 11 RD 255/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a1-3) · [Descripción del chip DNIe 3.0](https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1078) · [Bloque I, tema 6, § 7.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#74-características-y-certificados-del-dnie-arts-1112) · [Bloque I, tema 6, § 7.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#75-utilización-del-dni-electrónico)."
+    },
+    {
+      "id": 8,
+      "prompt": "Según la arquitectura del DNIe 3.0 descrita por la Policía Nacional, ¿en qué zona se encuentran los certificados de firma y autenticación del titular?",
+      "options": [
+        "Zona de seguridad.",
+        "Zona pública.",
+        "Zona de almacenamiento externo.",
+        "Zona privada."
+      ],
+      "answer": "D",
+      "explanation": "Los certificados de autenticación y firma del titular se almacenan en la zona privada del chip del DNIe 3.0. El acceso a esa zona requiere el PIN. [Descripción del chip DNIe 3.0](https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1078) · [Bloque I, tema 6, § 7.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#74-características-y-certificados-del-dnie-arts-1112)."
+    },
+    {
+      "id": 9,
+      "prompt": "En un sistema de acceso, ¿qué operación comprueba que el usuario es quien afirma ser?",
+      "options": [
+        "Autenticación.",
+        "Autorización.",
+        "Identificación sin verificación.",
+        "Auditoría."
+      ],
+      "answer": "A",
+      "explanation": "La autenticación verifica una identidad alegada mediante una credencial u otra evidencia. La autorización se aplica después para determinar las operaciones permitidas. [Bloque I, tema 6, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#31-conceptos)."
+    },
+    {
+      "id": 10,
+      "prompt": "¿Desde qué edad es obligatoria la obtención del DNI para los españoles residentes en España?",
+      "options": [
+        "14 años.",
+        "18 años.",
+        "12 años.",
+        "16 años."
+      ],
+      "answer": "A",
+      "explanation": "La obtención del DNI es obligatoria desde los catorce años para los españoles residentes en España. El derecho a obtenerlo existe también antes de esa edad. [Art. 4.2 RD 255/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a4) · [Art. 9.2 LO 4/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442#a9) · [Bloque I, tema 6, § 7.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#72-derechos-obligaciones-y-competencia-arts-45-rd-2552025)."
+    },
+    {
+      "id": 11,
+      "prompt": "En una infraestructura PKI, ¿qué elemento vincula una clave pública con la identidad del titular?",
+      "options": [
+        "Certificado electrónico.",
+        "Resumen criptográfico sin firma.",
+        "Clave privada exportada.",
+        "Lista de control de acceso."
+      ],
+      "answer": "A",
+      "explanation": "Un certificado vincula la identidad del titular a una clave pública. La firma de la autoridad emisora permite verificar esa vinculación. [RFC 5280 del IETF](https://datatracker.ietf.org/doc/html/rfc5280) · [Bloque I, tema 6, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#51-certificados-y-autoridades-de-certificación)."
+    },
+    {
+      "id": 12,
+      "prompt": "¿En qué supuesto puede operar la excepción a la prohibición de publicidad electrónica no solicitada del artículo 21 LSSI-CE?",
+      "options": [
+        "Relación contractual previa, aunque el destinatario haya ejercido su oposición.",
+        "Obtención del correo de una fuente pública y envío de cualquier publicidad.",
+        "Relación contractual previa con cualquier empresa del sector y promoción de productos de terceros.",
+        "Relación contractual previa, contacto obtenido lícitamente y promoción de productos o servicios propios similares."
+      ],
+      "answer": "D",
+      "explanation": "La excepción se aplica cuando hay relación contractual previa, los datos de contacto se han obtenido lícitamente y se anuncian productos o servicios propios similares a los contratados. El destinatario debe poder oponerse. [Art. 21.2 LSSI-CE](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a21) · [Bloque I, tema 6, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#23-comunicaciones-comerciales-arts-1922)."
+    },
+    {
+      "id": 13,
+      "prompt": "Las diferencias en el acceso, las competencias y el aprovechamiento de las TIC quedan comprendidas en el concepto de:",
+      "options": [
+        "Brecha digital.",
+        "Interoperabilidad semántica.",
+        "Economía de escala.",
+        "Neutralidad tecnológica."
+      ],
+      "answer": "A",
+      "explanation": "La brecha digital incluye desigualdades en el acceso a las tecnologías, las competencias para usarlas y la capacidad de obtener beneficios de su uso. [Bloque I, tema 6, § 1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#1-la-sociedad-de-la-información)."
+    },
+    {
+      "id": 14,
+      "prompt": "Una firma avanzada se genera mediante un dispositivo no cualificado utilizando un certificado cualificado. ¿Qué conclusión es correcta?",
+      "options": [
+        "No puede tener eficacia jurídica alguna.",
+        "El certificado cualificado por sí solo no permite clasificarla como firma cualificada.",
+        "Es un sello cualificado porque se ha utilizado un certificado cualificado.",
+        "Es firma cualificada porque el certificado determina por sí mismo la categoría de firma."
+      ],
+      "answer": "B",
+      "explanation": "La firma cualificada exige conjuntamente una firma avanzada, un certificado cualificado y un dispositivo cualificado de creación. El certificado por sí solo resulta insuficiente. [Art. 3.12 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822) · [Bloque I, tema 6, § 4.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#42-tipos-de-firma-arts-3-25-y-26-eidas)."
+    },
+    {
+      "id": 15,
+      "prompt": "Un servicio permite presumir la integridad de los datos enviados y recibidos y acreditar la identidad del remitente y del destinatario. Identifique ese servicio de confianza cualificado.",
+      "options": [
+        "Sello de tiempo cualificado.",
+        "Autenticación de sitio web cualificada.",
+        "Declaración electrónica cualificada de atributos.",
+        "Entrega electrónica certificada cualificada."
+      ],
+      "answer": "D",
+      "explanation": "La entrega electrónica certificada cualificada permite presumir la integridad de los datos, el envío por el remitente identificado y la recepción por el destinatario identificado. La presunción alcanza también las fechas y horas indicadas. [Art. 43.2 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822) · [Art. 44 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822) · [Bloque I, tema 6, § 5.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#53-servicios-de-confianza-reglamento-eidas)."
+    },
+    {
+      "id": 16,
+      "prompt": "La regulación del Documento Nacional de Identidad que derogó el Real Decreto 1553/2005 se aprobó mediante:",
+      "options": [
+        "Real Decreto 255/2025.",
+        "Real Decreto 203/2021.",
+        "Real Decreto 311/2022.",
+        "Real Decreto 4/2010."
+      ],
+      "answer": "A",
+      "explanation": "El Real Decreto 255/2025 regula el DNI en sus versiones física y digital. Su disposición derogatoria dejó sin efecto el Real Decreto 1553/2005. [Disposición derogatoria RD 255/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#dd) · [Bloque I, tema 6, § 7.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#71-marco-normativo-y-naturaleza)."
+    },
+    {
+      "id": 17,
+      "prompt": "Una plataforma gratuita financiada por publicidad ofrece servicios a distancia por vía electrónica a petición del usuario. Conforme a la LSSI-CE, ¿puede ser un servicio de la sociedad de la información?",
+      "options": [
+        "Sí, pero debe ofrecer una modalidad de suscripción anual de pago.",
+        "No, salvo que el prestador pertenezca al sector público.",
+        "No, porque el usuario no paga directamente.",
+        "Sí, si constituye una actividad económica para el prestador."
+      ],
+      "answer": "D",
+      "explanation": "La definición incluye los servicios gratuitos para quien los usa si constituyen una actividad económica para el prestador. La financiación mediante publicidad puede cumplir esa condición. [Anexo LSSI-CE](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#an) · [Bloque I, tema 6, § 2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#21-ley-342002-lssi-ce-objeto-y-ámbito)."
+    },
+    {
+      "id": 18,
+      "prompt": "¿Cuál de estos requisitos NO es exigido por el artículo 26 eIDAS para una firma electrónica avanzada?",
+      "options": [
+        "Permitir detectar modificaciones posteriores de los datos firmados.",
+        "Estar vinculada al firmante de manera única.",
+        "Permitir la identificación del firmante.",
+        "Estar basada en un certificado cualificado."
+      ],
+      "answer": "D",
+      "explanation": "El certificado cualificado es requisito de la firma cualificada. La avanzada exige vinculación e identificación del firmante, control de los datos de creación y detección de modificaciones posteriores. [Art. 26 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822) · [Bloque I, tema 6, § 4.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#42-tipos-de-firma-arts-3-25-y-26-eidas)."
+    },
+    {
+      "id": 19,
+      "prompt": "Para determinar las obligaciones europeas de los guardianes de acceso a los mercados digitales, señale la norma aplicable.",
+      "options": [
+        "Reglamento (UE) 2016/679 (RGPD).",
+        "Reglamento (UE) 2022/2065 (DSA).",
+        "Reglamento (UE) 2022/1925 (DMA).",
+        "Reglamento (UE) 910/2014 (eIDAS)."
+      ],
+      "answer": "C",
+      "explanation": "El Reglamento de Mercados Digitales regula a los guardianes de acceso y fija obligaciones para los servicios básicos de plataforma incluidos en su designación. [Reglamento (UE) 2022/1925](https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-81470) · [Bloque I, tema 6, § 1.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#11-normas-de-referencia)."
+    },
+    {
+      "id": 20,
+      "prompt": "Antes de que un consumidor acepte un contrato en una tienda en línea, ¿qué información concreta debe facilitar el prestador sobre la introducción de los datos, según la LSSI-CE?",
+      "options": [
+        "La identidad de la entidad bancaria que procesará la liquidación.",
+        "El identificador de cada fichero que se genere durante la compra.",
+        "Los medios técnicos para identificar y corregir los errores de introducción de datos.",
+        "El plazo interno de conservación del registro de incidencias técnicas."
+      ],
+      "answer": "C",
+      "explanation": "El artículo 27.1.c exige información previa sobre los medios técnicos para detectar y corregir errores al introducir datos. [Ley 34/2002, art. 27.1.c](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a27) · [Bloque I, tema 6, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#24-contratación-electrónica-arts-2329)."
+    },
+    {
+      "id": 21,
+      "prompt": "El reconocimiento transfronterizo de sistemas nacionales de identificación notificados se establece en eIDAS:",
+      "options": [
+        "Respecto de sistemas de nivel bajo, sin extender el reconocimiento a los demás niveles.",
+        "En las condiciones de su artículo 6, teniendo en cuenta el nivel de seguridad exigido.",
+        "Para cualquier sistema privado sin necesidad de cumplir condiciones.",
+        "Para las transacciones entre empresas, con exclusión de los servicios públicos electrónicos."
+      ],
+      "answer": "B",
+      "explanation": "El reconocimiento obligatorio presupone un sistema notificado y publicado y el cumplimiento de los niveles exigidos. El medio presentado debe alcanzar un nivel igual o superior al requerido por el servicio, dentro del régimen de niveles sustancial y alto. [Art. 6.1 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822) · [Bloque I, tema 6, § 3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#32-reglamento-eidas)."
+    },
+    {
+      "id": 22,
+      "prompt": "Un prestador cualificado de servicios de confianza delega en un tercero una función necesaria para prestar el servicio. ¿Quién responde frente a terceros por el ejercicio de esa función?",
+      "options": [
+        "El prestador que delegó la función.",
+        "El supervisor que autorizó la actividad del prestador.",
+        "El titular de cada certificado afectado.",
+        "El tercero delegado, con exclusión del prestador."
+      ],
+      "answer": "A",
+      "explanation": "La delegación no traslada la responsabilidad del prestador frente a terceros. La Ley 6/2020 mantiene esa responsabilidad en el prestador. [Ley 6/2020, art. 10](https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046#a10) · [Bloque I, tema 6, § 5.4.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#542-obligaciones-de-los-prestadores-arts-813)."
+    },
+    {
+      "id": 23,
+      "prompt": "De las siguientes presunciones, seleccione la que el artículo 35 eIDAS atribuye al sello electrónico cualificado.",
+      "options": [
+        "Capacidad jurídica ilimitada del titular.",
+        "Equivalencia a la firma manuscrita de toda persona física.",
+        "Confidencialidad de los datos y validez de cualquier negocio jurídico.",
+        "Integridad de los datos y corrección de su origen."
+      ],
+      "answer": "D",
+      "explanation": "El sello cualificado se beneficia de la presunción de integridad de los datos y de la corrección del origen al que están vinculados. [Art. 35.2 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822) · [Bloque I, tema 6, § 4.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#44-firma-y-sello-electrónico)."
+    },
+    {
+      "id": 24,
+      "prompt": "Se quiere ampliar CMS para firmar datos sin recurrir a un perfil definido específicamente para XML o para PDF. Indique el perfil adecuado.",
+      "options": [
+        "JSON Web Key.",
+        "CAdES.",
+        "PAdES.",
+        "XAdES."
+      ],
+      "answer": "B",
+      "explanation": "CAdES amplía la sintaxis criptográfica de mensajes CMS. XAdES y PAdES son los perfiles asociados respectivamente a XML y a documentos PDF. [Perfiles CAdES](https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-80141) · [Bloque I, tema 6, § 4.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#45-formatos-técnicos-y-reconocimiento)."
+    },
+    {
+      "id": 25,
+      "prompt": "Conforme al RD 255/2025, un español residente en el extranjero que haya alcanzado la edad legal de obligatoriedad debe obtener el DNI si se traslada a España por un tiempo no inferior a:",
+      "options": [
+        "Seis meses.",
+        "Un año.",
+        "Tres meses.",
+        "Dos meses."
+      ],
+      "answer": "A",
+      "explanation": "El español residente en el extranjero que haya alcanzado la edad legal de obligatoriedad debe obtener el DNI si se traslada a España por seis meses o más. [Art. 4.2 RD 255/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a4) · [Bloque I, tema 6, § 7.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#72-derechos-obligaciones-y-competencia-arts-45-rd-2552025)."
+    },
+    {
+      "id": 26,
+      "prompt": "¿Qué norma española derogó la Ley 59/2003, de firma electrónica?",
+      "options": [
+        "Real Decreto 203/2021.",
+        "Ley 39/2015.",
+        "Ley 34/2002.",
+        "Ley 6/2020."
+      ],
+      "answer": "D",
+      "explanation": "La disposición derogatoria de la Ley 6/2020 deroga la Ley 59/2003. La nueva ley complementa el marco europeo de los servicios electrónicos de confianza. [Disposición derogatoria Ley 6/2020](https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046#dd) · [Bloque I, tema 6, § 5.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#54-ley-62020-reguladora-de-determinados-aspectos-de-los-servicios-electrónicos-de-confianza)."
+    },
+    {
+      "id": 27,
+      "prompt": "Si resulta temporalmente imposible obtener las impresiones dactilares de cualquier dedo del solicitante, ¿qué validez excepcional podrá otorgarse al DNI?",
+      "options": [
+        "Un año.",
+        "Seis meses.",
+        "Cinco años.",
+        "Dos años."
+      ],
+      "answer": "A",
+      "explanation": "Si temporalmente no pueden obtenerse huellas de ningún dedo, el DNI puede expedirse con un año de vigencia. Se trata de una regla excepcional de validez. [Art. 7.2 RD 255/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a7) · [Bloque I, tema 6, § 7.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#73-expedición-renovación-y-vigencia-arts-610)."
+    },
+    {
+      "id": 28,
+      "prompt": "Un certificado deja de surtir efecto temporalmente, sin que se haya puesto fin definitivo a su eficacia. ¿Cómo se denomina esta situación?",
+      "options": [
+        "Suspensión.",
+        "Caducidad.",
+        "Renovación.",
+        "Revocación definitiva."
+      ],
+      "answer": "A",
+      "explanation": "La suspensión interrumpe temporalmente la eficacia del certificado. La revocación extingue esa eficacia antes de que termine el período de vigencia. [Art. 5 Ley 6/2020](https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046#a5) · [Bloque I, tema 6, § 5.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#52-vigencia-estado-y-validación) · [Bloque I, tema 6, § 5.4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#541-vigencia-revocación-y-comprobación-de-identidad-arts-47)."
+    },
+    {
+      "id": 29,
+      "prompt": "Conforme al artículo 3 eIDAS, ¿qué elementos definen una firma electrónica cualificada?",
+      "options": [
+        "Firma avanzada y un sello de tiempo cualificado.",
+        "Firma avanzada y certificado ordinario, sin requisitos del dispositivo.",
+        "Firma avanzada, certificado cualificado y dispositivo cualificado de creación de firma.",
+        "Firma simple, certificado cualificado y cualquier dispositivo."
+      ],
+      "answer": "C",
+      "explanation": "La cualificación exige que la firma ya cumpla los requisitos de una firma avanzada y se base en un certificado cualificado. También debe crearse con un dispositivo cualificado. [Art. 3.12 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822) · [Bloque I, tema 6, § 4.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#42-tipos-de-firma-arts-3-25-y-26-eidas)."
+    },
+    {
+      "id": 30,
+      "prompt": "La Década Digital 2030 fija una meta mínima de competencias digitales básicas para la población de 16 a 74 años. ¿Qué porcentaje establece?",
+      "options": [
+        "65 %.",
+        "75 %.",
+        "80 %.",
+        "90 %."
+      ],
+      "answer": "C",
+      "explanation": "La meta europea exige que al menos el 80 % de las personas de entre 16 y 74 años tenga competencias digitales básicas. Se trata de un objetivo para 2030. [Art. 4.1.1 Decisión (UE) 2022/2481](https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-81885) · [Bloque I, tema 6, § 8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#8-la-agenda-digital-para-españa)."
+    },
+    {
+      "id": 31,
+      "prompt": "Según el artículo 8 del RD 255/2025, ¿con qué antelación máxima a la caducidad puede tramitarse ordinariamente la renovación del DNI?",
+      "options": [
+        "60 días.",
+        "365 días.",
+        "180 días.",
+        "90 días."
+      ],
+      "answer": "C",
+      "explanation": "En el régimen ordinario, la renovación puede solicitarse dentro de los 180 días anteriores a la caducidad. La regla fija la antelación máxima. [Art. 8 RD 255/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a8) · [Bloque I, tema 6, § 7.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#73-expedición-renovación-y-vigencia-arts-610)."
+    },
+    {
+      "id": 32,
+      "prompt": "Al verificar una firma digital, se obtiene un resumen criptográfico del documento presentado. Señale para qué se utiliza ese resumen en el sistema de firma.",
+      "options": [
+        "Cifrar el documento completo para que no se pueda leer sin la clave adecuada.",
+        "Recuperar el documento original desde su resumen.",
+        "Expedir un certificado de identidad.",
+        "Permitir detectar modificaciones del contenido firmado."
+      ],
+      "answer": "D",
+      "explanation": "La verificación calcula un resumen del documento recibido para comprobar su correspondencia con los datos firmados. Si cambia el contenido, la verificación deja de confirmar esa correspondencia. [Bloque I, tema 6, § 4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#41-funcionamiento-básico)."
+    },
+    {
+      "id": 33,
+      "prompt": "En materia de conectividad fija, ¿qué capacidad establece como objetivo para los usuarios finales el programa de la Década Digital 2030?",
+      "options": [
+        "Conectividad gigabit.",
+        "Banda ancha de 100 Mbps.",
+        "Conectividad de 10 Gbps.",
+        "Banda ancha de 50 Mbps."
+      ],
+      "answer": "A",
+      "explanation": "En el eje de infraestructuras, la meta de conectividad fija es que todos los usuarios finales con ubicación fija dispongan de cobertura de una red de gigabit. [Art. 4.1.2 Decisión (UE) 2022/2481](https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-81885) · [Bloque I, tema 6, § 8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#8-la-agenda-digital-para-españa)."
+    },
+    {
+      "id": 34,
+      "prompt": "¿Qué instrumento utilizan los Estados miembros para concretar su contribución a las metas comunes de la Década Digital 2030?",
+      "options": [
+        "Las listas de confianza de los prestadores.",
+        "Los catálogos de normas de interoperabilidad.",
+        "Las hojas de ruta nacionales.",
+        "Los informes de seguimiento de la Comisión Europea."
+      ],
+      "answer": "C",
+      "explanation": "Las hojas de ruta estratégicas nacionales especifican la contribución de cada Estado a las metas comunes. Recogen medidas y trayectorias previstas. [Art. 7 Decisión (UE) 2022/2481](https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-81885) · [Bloque I, tema 6, § 8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#8-la-agenda-digital-para-españa)."
+    },
+    {
+      "id": 35,
+      "prompt": "¿Cuál de estas actividades queda excluida del ámbito de aplicación de la LSSI-CE conforme a su artículo 5?",
+      "options": [
+        "Las funciones públicas de notarios y registradores.",
+        "La venta de productos por Internet.",
+        "Los servicios de alojamiento de información.",
+        "La contratación electrónica de servicios turísticos."
+      ],
+      "answer": "A",
+      "explanation": "La LSSI-CE excluye los servicios prestados por notarios y registradores en ejercicio de sus respectivas funciones públicas. La exclusión se refiere a esas funciones. [Art. 5.1.a LSSI-CE](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a5) · [Bloque I, tema 6, § 2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#21-ley-342002-lssi-ce-objeto-y-ámbito)."
+    },
+    {
+      "id": 36,
+      "prompt": "Según el artículo 23 LSSI-CE, para que un contrato electrónico produzca efectos jurídicos:",
+      "options": [
+        "Es imprescindible un acuerdo previo específico sobre el medio electrónico.",
+        "Las dos partes deben utilizar una firma electrónica cualificada.",
+        "Debe ratificarse mediante comparecencia física.",
+        "No se requiere un acuerdo previo sobre la utilización de medios electrónicos."
+      ],
+      "answer": "D",
+      "explanation": "El contrato electrónico produce efectos cuando concurren el consentimiento y los demás requisitos de validez. Las partes no necesitan haber acordado previamente utilizar medios electrónicos. [Art. 23.1 LSSI-CE](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a23) · [Art. 23.2 LSSI-CE](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a23) · [Bloque I, tema 6, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#24-contratación-electrónica-arts-2329)."
+    },
+    {
+      "id": 37,
+      "prompt": "Un sello de tiempo electrónico cualificado se beneficia, según eIDAS, de una presunción relativa a:",
+      "options": [
+        "Identidad de todos los lectores del documento.",
+        "Exactitud de la fecha y hora e integridad de los datos vinculados.",
+        "Equivalencia automática a una firma manuscrita.",
+        "Confidencialidad absoluta de los datos."
+      ],
+      "answer": "B",
+      "explanation": "El sello de tiempo cualificado presume exactas la fecha y hora que indica y preservada la integridad de los datos vinculados a ellas. [Art. 41.2 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822) · [Bloque I, tema 6, § 5.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#53-servicios-de-confianza-reglamento-eidas)."
+    },
+    {
+      "id": 38,
+      "prompt": "¿Qué instrumento de la Unión Europea establece el programa estratégico de la Década Digital para 2030?",
+      "options": [
+        "Reglamento (UE) 2024/1183.",
+        "Decisión (UE) 2022/2481.",
+        "Reglamento (UE) 2022/1925.",
+        "Directiva (UE) 2022/2555."
+      ],
+      "answer": "B",
+      "explanation": "La Decisión (UE) 2022/2481 establece el programa estratégico de la Década Digital para 2030. Fija las metas y el marco para seguir su cumplimiento. [Decisión (UE) 2022/2481](https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-81885) · [Bloque I, tema 6, § 8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#8-la-agenda-digital-para-españa)."
+    },
+    {
+      "id": 39,
+      "prompt": "Según el artículo 45 LSSI-CE, los plazos de prescripción de las infracciones leves y de sus sanciones son, respectivamente:",
+      "options": [
+        "Un año y seis meses.",
+        "Seis meses y seis meses.",
+        "Seis meses y un año.",
+        "Dos años y un año."
+      ],
+      "answer": "C",
+      "explanation": "Las infracciones leves prescriben a los seis meses y las sanciones por infracciones leves, al año. Son plazos distintos porque se refieren a objetos distintos. [Art. 45 LSSI-CE](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a45) · [Bloque I, tema 6, § 2.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#25-infracciones-y-sanciones-arts-3745)."
+    },
+    {
+      "id": 40,
+      "prompt": "¿A qué tipo de firma atribuye el artículo 25.2 eIDAS un efecto jurídico equivalente al de la manuscrita?",
+      "options": [
+        "Toda firma electrónica avanzada.",
+        "Toda firma electrónica simple.",
+        "Todo sello electrónico cualificado.",
+        "Firma electrónica cualificada."
+      ],
+      "answer": "D",
+      "explanation": "El efecto equivalente al de la firma manuscrita corresponde a la firma electrónica cualificada. Las demás firmas pueden tener efectos jurídicos y valor probatorio. [Art. 25.2 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822) · [Bloque I, tema 6, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#43-efectos-jurídicos-art-25-eidas)."
+    },
+    {
+      "id": 41,
+      "prompt": "De acuerdo con el artículo 10 de la Ley 39/2015, ¿cuándo puede admitirse un sistema de identificación como sistema de firma?",
+      "options": [
+        "Al iniciar la sesión, aunque el sistema no permita acreditar la voluntad del interesado.",
+        "Cuando el sistema verifique la identidad del órgano que tramita, aunque no acredite la voluntad del interesado.",
+        "Cuando la normativa aplicable lo permita y acredite la autenticidad de la voluntad y consentimiento.",
+        "Cuando baste introducir una contraseña que no esté vinculada a un registro previo."
+      ],
+      "answer": "C",
+      "explanation": "El uso de un sistema de identificación para firmar requiere habilitación expresa de la normativa aplicable y que permita acreditar la autenticidad de la voluntad y el consentimiento. [Art. 10.4 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a10) · [Bloque I, tema 6, § 6.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#61-sistemas-admitidos-arts-910-ley-392015)."
+    },
+    {
+      "id": 42,
+      "prompt": "¿Qué porcentaje mínimo de empresas de la Unión Europea debe adoptar una o más tecnologías de nube, macrodatos o IA según los objetivos de la Década Digital para 2030?",
+      "options": [
+        "50 %.",
+        "80 %.",
+        "75 %.",
+        "90 %."
+      ],
+      "answer": "C",
+      "explanation": "La meta exige que al menos el 75 % de las empresas de la Unión adopte una o varias de estas tecnologías. Se cuentan la nube, los macrodatos y la inteligencia artificial. [Art. 4.1.3 Decisión (UE) 2022/2481](https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-81885) · [Bloque I, tema 6, § 8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#8-la-agenda-digital-para-españa)."
+    },
+    {
+      "id": 43,
+      "prompt": "Indique en cuál de los artículos de la Ley 39/2015 se regulan específicamente los sistemas de firma admitidos por las administraciones públicas.",
+      "options": [
+        "9.",
+        "10.",
+        "11.",
+        "14."
+      ],
+      "answer": "B",
+      "explanation": "El artículo 10 regula los sistemas de firma admitidos. Los sistemas de identificación electrónica se regulan en el artículo 9. [Art. 9 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a9) · [Art. 10 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a10) · [Bloque I, tema 6, § 6.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#61-sistemas-admitidos-arts-910-ley-392015)."
+    },
+    {
+      "id": 44,
+      "prompt": "Un lector compatible intercambia datos con un DNIe sin contacto físico. Identifique la tecnología correspondiente.",
+      "options": [
+        "NFC.",
+        "SMTP.",
+        "OCSP.",
+        "RS-232."
+      ],
+      "answer": "A",
+      "explanation": "El DNIe permite intercambiar datos a corta distancia mediante NFC con un lector compatible. Esa interfaz funciona sin contacto eléctrico con el chip. [Descripción del chip DNIe 3.0](https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1078) · [Bloque I, tema 6, § 7.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#74-características-y-certificados-del-dnie-arts-1112)."
+    },
+    {
+      "id": 45,
+      "prompt": "Un Estado miembro recibe un medio de identificación electrónica notificado que ofrece nivel de seguridad bajo. Según el artículo 6 de eIDAS, ¿qué régimen se aplica a su reconocimiento transfronterizo?",
+      "options": [
+        "Debe reconocerlo obligatoriamente para todos los servicios públicos en línea.",
+        "Puede reconocerlo de forma voluntaria.",
+        "Solo puede admitirlo si incorpora una firma cualificada.",
+        "Debe rechazarlo en todos los servicios públicos."
+      ],
+      "answer": "B",
+      "explanation": "El artículo 6.2 de eIDAS permite reconocer voluntariamente medios correspondientes al nivel bajo, a diferencia del reconocimiento obligatorio sujeto a las condiciones del artículo 6.1. [Bloque I, tema 6, § 3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#32-reglamento-eidas)."
+    },
+    {
+      "id": 46,
+      "prompt": "Durante la validación de un certificado X.509, el servicio OCSP devuelve el estado good. ¿Qué indica por sí sola esta respuesta?",
+      "options": [
+        "Que en la fecha de consulta el certificado estaba dentro de su período de validez.",
+        "Que la cadena de certificación se verificó hasta un anclaje de confianza.",
+        "Que la autoridad de certificación confirma haber emitido el certificado.",
+        "Que el servicio no tiene constancia de revocación en los términos del protocolo."
+      ],
+      "answer": "D",
+      "explanation": "El estado good indica como mínimo que no consta revocación en los términos del protocolo. La emisión, el período de validez y la cadena de confianza requieren comprobaciones independientes. [RFC 6960 del IETF](https://datatracker.ietf.org/doc/html/rfc6960) · [Bloque I, tema 6, § 5.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#52-vigencia-estado-y-validación)."
+    },
+    {
+      "id": 47,
+      "prompt": "¿Con qué periodicidad mínima deben someterse a auditoría de conformidad los prestadores cualificados conforme al artículo 20 eIDAS?",
+      "options": [
+        "Cada 12 meses.",
+        "Cada 24 meses.",
+        "Cada 60 meses.",
+        "Cada 36 meses."
+      ],
+      "answer": "B",
+      "explanation": "Los prestadores cualificados deben someterse a auditoría de conformidad al menos cada veinticuatro meses. La auditoría comprueba su cumplimiento y el de sus servicios cualificados. [Art. 20.1 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822) · [Bloque I, tema 6, § 5.4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#543-supervisión-y-listas-de-confianza)."
+    },
+    {
+      "id": 48,
+      "prompt": "Una persona renueva su DNI al cumplir exactamente treinta años. ¿Qué vigencia ordinaria corresponde según el artículo 7 del RD 255/2025?",
+      "options": [
+        "Diez años.",
+        "Más de diez años.",
+        "Cinco años.",
+        "Dos años."
+      ],
+      "answer": "A",
+      "explanation": "Con treinta años cumplidos empieza el tramo de validez ordinaria de diez años. El tramo anterior comprende a quienes aún no han cumplido treinta. [Art. 7.1.c RD 255/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a7) · [Bloque I, tema 6, § 7.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#73-expedición-renovación-y-vigencia-arts-610)."
+    },
+    {
+      "id": 49,
+      "prompt": "Un prestador cualificado de servicios de confianza debe conservar la información legalmente exigida tras la extinción del certificado o la finalización del servicio durante:",
+      "options": [
+        "20 años.",
+        "15 años.",
+        "5 años.",
+        "10 años."
+      ],
+      "answer": "B",
+      "explanation": "El prestador cualificado conserva la información exigida durante quince años. El cómputo parte de la extinción del certificado o de la finalización del servicio, según corresponda. [Art. 9.2.a Ley 6/2020](https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046#a9) · [Bloque I, tema 6, § 5.4.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#542-obligaciones-de-los-prestadores-arts-813)."
+    },
+    {
+      "id": 50,
+      "prompt": "Antes de la expedición de un certificado, la autoridad de registro (RA) se ocupa principalmente de:",
+      "options": [
+        "Comprobar la identidad y los requisitos de expedición.",
+        "Cifrar el contenido de los documentos firmados.",
+        "Resolver recursos administrativos sobre su contenido.",
+        "Firmar los certificados con la clave de la autoridad de certificación."
+      ],
+      "answer": "A",
+      "explanation": "La autoridad de registro comprueba la identidad del solicitante y que cumple los requisitos de expedición. La autoridad de certificación se encarga de emitir y firmar el certificado. [Bloque I, tema 6, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#51-certificados-y-autoridades-de-certificación)."
+    },
+    {
+      "id": 51,
+      "prompt": "¿Qué organismo tiene competencias sancionadoras en determinados incumplimientos de la normativa sobre cookies y comunicaciones comerciales electrónicas?",
+      "options": [
+        "Agencia Española de Protección de Datos.",
+        "Tribunal de Cuentas.",
+        "Consejo de Estado.",
+        "Consejo de Transparencia y Buen Gobierno."
+      ],
+      "answer": "A",
+      "explanation": "La Agencia Española de Protección de Datos tiene competencia sancionadora para determinadas infracciones relativas a comunicaciones comerciales y al almacenamiento de información en el terminal, como las cookies. [Art. 43 LSSI-CE](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a43) · [Bloque I, tema 6, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#23-comunicaciones-comerciales-arts-1922) · [Bloque I, tema 6, § 2.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#25-infracciones-y-sanciones-arts-3745)."
+    },
+    {
+      "id": 52,
+      "prompt": "¿Cuál de las siguientes normas regula los servicios de la sociedad de la información y de comercio electrónico en España?",
+      "options": [
+        "Ley 6/2020.",
+        "Ley 59/2003.",
+        "Ley 40/2015.",
+        "Ley 34/2002."
+      ],
+      "answer": "D",
+      "explanation": "La Ley 34/2002 regula los servicios de la sociedad de la información y la contratación electrónica en España. Incluye también obligaciones sobre comunicaciones comerciales. [Art. 1 LSSI-CE](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a1) · [Bloque I, tema 6, § 2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#21-ley-342002-lssi-ce-objeto-y-ámbito)."
+    },
+    {
+      "id": 53,
+      "prompt": "Conforme al artículo 20 de la LSSI-CE, las comunicaciones comerciales electrónicas deben permitir identificar:",
+      "options": [
+        "El dominio del servidor que transmite la comunicación.",
+        "El precio de los productos que se anuncian.",
+        "Su carácter comercial y la persona en cuyo nombre se realizan.",
+        "La plataforma técnica que entrega el mensaje."
+      ],
+      "answer": "C",
+      "explanation": "La comunicación debe distinguirse como comercial. Debe quedar clara también la identidad de la persona en cuyo nombre se realiza. [Art. 20.1 LSSI-CE](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a20) · [Bloque I, tema 6, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#23-comunicaciones-comerciales-arts-1922)."
+    },
+    {
+      "id": 54,
+      "prompt": "Según el artículo 11 de la Ley 39/2015, señale la actuación para la que, con carácter general, basta la identificación del interesado:",
+      "options": [
+        "Presentar una declaración responsable.",
+        "Consultar el estado de un expediente propio.",
+        "Interponer un recurso.",
+        "Renunciar a un derecho."
+      ],
+      "answer": "B",
+      "explanation": "Consultar el estado de un expediente propio requiere, con carácter general, acreditar la identidad. El artículo 11.2 reserva la firma obligatoria para las actuaciones que enumera. [Art. 11.1 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a11) · [Art. 11.2 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a11) · [Bloque I, tema 6, § 6.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#62-actuaciones-que-requieren-firma-art-11)."
+    },
+    {
+      "id": 55,
+      "prompt": "En la firma de una actuación administrativa automatizada, ¿cuál de los sistemas enumerados está previsto en el artículo 42 de la Ley 40/2015?",
+      "options": [
+        "Identificación por clave concertada de la persona interesada.",
+        "Número de registro asociado al asiento de entrada del documento.",
+        "Código seguro de verificación vinculado a la entidad actuante.",
+        "Certificado personal del funcionario que supervisa el sistema."
+      ],
+      "answer": "C",
+      "explanation": "El código seguro de verificación puede utilizarse para firmar la actuación automatizada. Se vincula a la Administración, órgano o entidad y permite comprobar la integridad en la sede electrónica correspondiente. [Art. 42.b Ley 40/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a42) · [Bloque I, tema 6, § 6.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#63-firma-de-las-administraciones-ley-402015)."
+    },
+    {
+      "id": 56,
+      "prompt": "La Comisión publica un sistema de identificación electrónica notificado que cumple las condiciones de reconocimiento del artículo 6 de eIDAS. ¿Cuál es el plazo máximo de reconocimiento desde esa publicación?",
+      "options": [
+        "Tres meses.",
+        "Seis meses.",
+        "Nueve meses.",
+        "Doce meses."
+      ],
+      "answer": "D",
+      "explanation": "Cuando se cumplen las condiciones de reconocimiento obligatorio, el plazo máximo es de doce meses desde la publicación de la lista por la Comisión. [Art. 6.1 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822) · [Bloque I, tema 6, § 3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#32-reglamento-eidas)."
+    },
+    {
+      "id": 57,
+      "prompt": "Salvo las excepciones legales, ¿en qué plazo puede confirmarse mediante correo electrónico la recepción de una aceptación contractual conforme al artículo 28 LSSI-CE?",
+      "options": [
+        "Dentro de las 48 horas siguientes a la recepción.",
+        "Dentro de los diez días naturales siguientes a la recepción.",
+        "Dentro de las 24 horas siguientes a la recepción.",
+        "Dentro de los cinco días hábiles siguientes a la recepción."
+      ],
+      "answer": "C",
+      "explanation": "El prestador puede confirmar la recepción de la aceptación por correo electrónico dentro de las veinticuatro horas siguientes. La ley contempla también otra forma de confirmación y excepciones al deber. [Art. 28.1.a LSSI-CE](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a28) · [Bloque I, tema 6, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#24-contratación-electrónica-arts-2329)."
+    },
+    {
+      "id": 58,
+      "prompt": "¿A qué ministerio corresponde la competencia de expedición y gestión del DNI, ejercida mediante la Dirección General de la Policía?",
+      "options": [
+        "Ministerio para la Transformación Digital y de la Función Pública.",
+        "Ministerio de Justicia.",
+        "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación.",
+        "Ministerio del Interior."
+      ],
+      "answer": "D",
+      "explanation": "La expedición y gestión del DNI corresponden al Ministerio del Interior. La Dirección General de la Policía ejerce esa competencia. [Art. 5 RD 255/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a5) · [Bloque I, tema 6, § 7.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#72-derechos-obligaciones-y-competencia-arts-45-rd-2552025)."
+    },
+    {
+      "id": 59,
+      "prompt": "Salvo pacto entre las partes, ¿dónde se presume celebrado un contrato electrónico entre empresarios o profesionales conforme al artículo 29 LSSI-CE?",
+      "options": [
+        "En el lugar donde esté establecido el prestador de servicios.",
+        "En el lugar del registro del dominio.",
+        "En el lugar donde se emita la aceptación.",
+        "En el domicilio del destinatario como punto previsto para la entrega electrónica."
+      ],
+      "answer": "A",
+      "explanation": "Salvo pacto, en un contrato electrónico entre empresarios o profesionales se presume como lugar de celebración aquel en que esté establecido el prestador. [Art. 29 LSSI-CE](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a29) · [Bloque I, tema 6, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#24-contratación-electrónica-arts-2329)."
+    },
+    {
+      "id": 60,
+      "prompt": "Varios Estados miembros quieren ejecutar un proyecto plurinacional de la Década Digital. ¿Qué instrumento prevé para ello la Decisión (UE) 2022/2481 en sus artículos 13 a 21?",
+      "options": [
+        "El Comité Europeo de Protección de Datos.",
+        "El Espacio Europeo de Datos Sanitarios.",
+        "Un Consorcio de Infraestructuras Digitales Europeas.",
+        "El Consejo Europeo de Inteligencia Artificial."
+      ],
+      "answer": "C",
+      "explanation": "El Consorcio de Infraestructuras Digitales Europeas es uno de los instrumentos previstos para ejecutar proyectos plurinacionales de la Década Digital. [Arts. 12–21 Decisión (UE) 2022/2481](https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-81885) · [Bloque I, tema 6, § 8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#8-la-agenda-digital-para-españa)."
+    },
+    {
+      "id": 61,
+      "prompt": "Un prestador celebra un contrato electrónico con un consumidor. ¿En qué condiciones puede confirmar la aceptación por un medio equivalente al empleado para contratar, en vez de enviar el acuse por correo electrónico?",
+      "options": [
+        "En los diez días siguientes, si el prestador conserva su registro de la aceptación.",
+        "Al entregar el bien o servicio, si el interesado puede consultar la factura.",
+        "En el momento de la oferta, si el consumidor tiene acceso a las condiciones generales.",
+        "Tan pronto como el aceptante complete el procedimiento, si puede archivar la confirmación."
+      ],
+      "answer": "D",
+      "explanation": "El artículo 28.1.b admite un medio equivalente si la confirmación se da al completar el procedimiento y el destinatario puede archivarla. [Ley 34/2002, art. 28.1.b](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a28) · [Bloque I, tema 6, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#24-contratación-electrónica-arts-2329)."
+    },
+    {
+      "id": 62,
+      "prompt": "¿Cuál es la multa máxima prevista con carácter general para infracciones muy graves por el artículo 19 de la Ley 6/2020?",
+      "options": [
+        "300.000 euros.",
+        "600.000 euros.",
+        "1.000.000 de euros.",
+        "150.000 euros."
+      ],
+      "answer": "A",
+      "explanation": "El máximo de 300.000 euros corresponde al tramo general de infracciones muy graves de la Ley 6/2020. La cifra se refiere expresamente al artículo 19 de esa ley. [Art. 19.1.a Ley 6/2020](https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046#a1-11) · [Bloque I, tema 6, § 5.4.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#544-régimen-sancionador-arts-1820)."
+    },
+    {
+      "id": 63,
+      "prompt": "Al consultar una CRL, ¿cuál de los siguientes tipos de información se puede encontrar en ella?",
+      "options": [
+        "El listado de certificados cuya expedición todavía está pendiente.",
+        "Todas las firmas realizadas con certificados vigentes.",
+        "Certificados revocados identificados por su emisor y número de serie.",
+        "Todas las claves privadas de los titulares."
+      ],
+      "answer": "C",
+      "explanation": "Una CRL permite identificar los certificados revocados por la identidad del emisor y sus números de serie. El número de serie se interpreta en el contexto de la autoridad emisora. [RFC 5280 del IETF](https://datatracker.ietf.org/doc/html/rfc5280) · [Bloque I, tema 6, § 5.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#52-vigencia-estado-y-validación)."
+    },
+    {
+      "id": 64,
+      "prompt": "¿Cuál es una de las funciones de la cartera europea de identidad digital?",
+      "options": [
+        "Acreditar que cualquier documento almacenado ha sido firmado.",
+        "Presentar declaraciones electrónicas de atributos.",
+        "Publicar las claves privadas de su titular.",
+        "Sustituir la instrucción de los procedimientos de autorización administrativa."
+      ],
+      "answer": "B",
+      "explanation": "La cartera permite obtener, almacenar, seleccionar y presentar declaraciones electrónicas de atributos. Sirve, por ejemplo, para acreditar una titulación cuando un servicio la requiere. [Art. 5 bis eIDAS reformado](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80608) · [Bloque I, tema 6, § 3.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#33-cartera-europea-de-identidad-digital-art-5-bis)."
+    },
+    {
+      "id": 65,
+      "prompt": "¿En qué fecha límite deben presentar los prestadores cualificados su informe anual de actividad según el artículo 17 de la Ley 6/2020?",
+      "options": [
+        "31 de diciembre.",
+        "1 de febrero.",
+        "30 de junio.",
+        "31 de marzo."
+      ],
+      "answer": "B",
+      "explanation": "El informe recoge la actividad del año civil anterior. Los prestadores cualificados deben remitirlo a más tardar el 1 de febrero. [Art. 17.3 Ley 6/2020](https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046#a1-9) · [Bloque I, tema 6, § 5.4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#543-supervisión-y-listas-de-confianza)."
+    },
+    {
+      "id": 66,
+      "prompt": "Un sistema necesita utilizar un perfil de firma electrónica basado en JSON Web Signature (JWS). ¿Qué formato debe seleccionar?",
+      "options": [
+        "JAdES.",
+        "PAdES.",
+        "CAdES.",
+        "XAdES."
+      ],
+      "answer": "A",
+      "explanation": "JAdES se basa en JSON Web Signature; PAdES es el perfil PDF, CAdES se basa en CMS y XAdES utiliza XML. [Bloque I, tema 6, § 4.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#45-formatos-técnicos-y-reconocimiento)."
+    },
+    {
+      "id": 67,
+      "prompt": "¿En cuál de las siguientes actuaciones exige firma el artículo 11.2 de la Ley 39/2015?",
+      "options": [
+        "Consultar los datos de un expediente propio.",
+        "Desistir de acciones.",
+        "Consultar el calendario de días inhábiles.",
+        "Consultar información pública de carácter general."
+      ],
+      "answer": "B",
+      "explanation": "Desistir de acciones figura entre las actuaciones para las que se exige la firma de la persona interesada. La identificación por sí sola resulta insuficiente. [Art. 11.2.d Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a11) · [Bloque I, tema 6, § 6.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#62-actuaciones-que-requieren-firma-art-11)."
+    },
+    {
+      "id": 68,
+      "prompt": "Señale la afirmación correcta sobre la presentación del DNI digital mediante MiDNI:",
+      "options": [
+        "El código QR permite exportar la clave privada de firma del titular.",
+        "Acreditar la identidad mediante su código QR no constituye por sí solo una firma electrónica cualificada.",
+        "El código QR permite formalizar la firma cualificada del documento que se muestra en el acto.",
+        "La versión digital carece de eficacia jurídica a efectos de identificación."
+      ],
+      "answer": "B",
+      "explanation": "Presentar el código QR de MiDNI sirve para acreditar la identidad en el supuesto previsto. Firmar un documento con una firma cualificada exige su propio proceso y requisitos. [Art. 13 RD 255/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a1-5) · [Portal de MiDNI de la Policía Nacional](https://midni.gob.es/) · [Bloque I, tema 6, § 7.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#76-dni-digital-y-aplicación-midni-art-13)."
+    },
+    {
+      "id": 69,
+      "prompt": "¿Cuál es la cuantía máxima de la multa prevista para una infracción grave en el artículo 39 LSSI-CE?",
+      "options": [
+        "30.000 euros.",
+        "150.000 euros.",
+        "300.000 euros.",
+        "600.000 euros."
+      ],
+      "answer": "B",
+      "explanation": "Las infracciones graves de la LSSI-CE se sancionan con multas de 30.001 a 150.000 euros. Por tanto, su máximo es 150.000 euros. [Art. 39.1.b LSSI-CE](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a3-4) · [Bloque I, tema 6, § 2.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#25-infracciones-y-sanciones-arts-3745)."
+    },
+    {
+      "id": 70,
+      "prompt": "¿Cuál es el período ordinario de validez de un DNI expedido a una persona de cuatro años?",
+      "options": [
+        "Diez años.",
+        "Dos años.",
+        "Cinco años.",
+        "Un año."
+      ],
+      "answer": "B",
+      "explanation": "Para menores de cinco años se aplica una vigencia ordinaria de dos años. Una persona de cuatro años está en ese tramo. [Art. 7.1.a RD 255/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a7) · [Bloque I, tema 6, § 7.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#73-expedición-renovación-y-vigencia-arts-610)."
+    },
+    {
+      "id": 71,
+      "prompt": "¿Qué reglamento europeo regula la identificación electrónica y los servicios de confianza para las transacciones electrónicas en el mercado interior?",
+      "options": [
+        "Reglamento (UE) 2022/1925.",
+        "Reglamento (UE) 2022/2065.",
+        "Reglamento (UE) 2016/679.",
+        "Reglamento (UE) 910/2014."
+      ],
+      "answer": "D",
+      "explanation": "El Reglamento (UE) 910/2014 establece el marco de identificación electrónica y servicios de confianza para el mercado interior. El Reglamento (UE) 2024/1183 lo modifica. [eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822) · [Bloque I, tema 6, § 3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#32-reglamento-eidas) · [Bloque I, tema 6, § 5.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#53-servicios-de-confianza-reglamento-eidas)."
+    },
+    {
+      "id": 72,
+      "prompt": "Un proyecto facilita a la ciudadanía la consulta de su historial médico electrónico. ¿En qué ámbito de la Década Digital 2030 se encuadra ese objetivo?",
+      "options": [
+        "Digitalización de las empresas.",
+        "Digitalización de los servicios públicos.",
+        "Competencias digitales.",
+        "Infraestructuras digitales."
+      ],
+      "answer": "B",
+      "explanation": "El acceso al historial médico electrónico se encuadra en la digitalización de los servicios públicos. La meta europea contempla que la ciudadanía tenga acceso a sus registros sanitarios electrónicos. [Art. 4.1.4 Decisión (UE) 2022/2481](https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-81885) · [Bloque I, tema 6, § 8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#8-la-agenda-digital-para-españa)."
+    },
+    {
+      "id": 73,
+      "prompt": "¿Cuál es el período máximo general de validez de los certificados cualificados según el artículo 4 de la Ley 6/2020?",
+      "options": [
+        "Dos años.",
+        "Cinco años.",
+        "Diez años.",
+        "Tres años."
+      ],
+      "answer": "B",
+      "explanation": "El plazo de vigencia de un certificado cualificado no puede superar cinco años en el régimen general de la Ley 6/2020. [Art. 4 Ley 6/2020](https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046#a4) · [Bloque I, tema 6, § 5.4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#541-vigencia-revocación-y-comprobación-de-identidad-arts-47)."
+    },
+    {
+      "id": 74,
+      "prompt": "¿Qué proporción de las pymes debe alcanzar al menos una intensidad digital básica según la Década Digital 2030?",
+      "options": [
+        "Más del 80 %.",
+        "Más del 90 %.",
+        "Más del 60 %.",
+        "Más del 70 %."
+      ],
+      "answer": "B",
+      "explanation": "La meta para las pymes exige que más del 90 % alcance al menos un nivel básico de intensidad digital. El umbral es estricto. [Art. 4.1.3 Decisión (UE) 2022/2481](https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-81885) · [Bloque I, tema 6, § 8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#8-la-agenda-digital-para-españa)."
+    },
+    {
+      "id": 75,
+      "prompt": "Tras recibir un documento con firma electrónica avanzada, su destinatario necesita comprobar si se ha modificado desde que fue firmado. Identifique el requisito de dicha firma que permite detectarlo.",
+      "options": [
+        "Que la identidad del firmante se compruebe por un segundo canal antes de cada firma.",
+        "Que la firma quede vinculada a los datos de modo que cualquier modificación posterior sea detectable.",
+        "Que los datos firmados se cifren con la clave pública del destinatario.",
+        "Que el documento se conserve durante toda la vigencia del certificado."
+      ],
+      "answer": "B",
+      "explanation": "El artículo 26.d de eIDAS exige que pueda detectarse cualquier modificación ulterior de los datos firmados. El cifrado del contenido y su plazo de conservación tienen finalidades distintas. [Reglamento eIDAS, art. 26](https://eur-lex.europa.eu/eli/reg/2014/910/oj?locale=es) · [Bloque I, tema 6, § 4.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#42-tipos-de-firma-arts-3-25-y-26-eidas)."
+    },
+    {
+      "id": 76,
+      "prompt": "Un prestador cualificado prevé cesar su actividad. ¿Con qué antelación mínima debe comunicarlo a sus clientes y al órgano de supervisión según la Ley 6/2020?",
+      "options": [
+        "Quince días antes del cese.",
+        "Un mes antes del cese.",
+        "Dos meses antes del cese.",
+        "Tres meses antes del cese."
+      ],
+      "answer": "C",
+      "explanation": "El prestador cualificado debe comunicar el cese al supervisor y a sus clientes con una antelación mínima de dos meses respecto de la fecha prevista. [Art. 9.2.c Ley 6/2020](https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046#a9) · [Bloque I, tema 6, § 5.4.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#542-obligaciones-de-los-prestadores-arts-813)."
+    },
+    {
+      "id": 77,
+      "prompt": "Para confiar en un certificado de firma emitido por una autoridad intermedia, ¿hasta qué elemento se comprueba la cadena de firmas?",
+      "options": [
+        "Una raíz de confianza.",
+        "El documento que se va a firmar.",
+        "La clave privada del firmante.",
+        "El servidor OCSP del titular."
+      ],
+      "answer": "A",
+      "explanation": "La validación comprueba los enlaces entre el certificado del titular y los emisores intermedios hasta llegar a un ancla previamente reconocida como de confianza. [RFC 5280 del IETF](https://datatracker.ietf.org/doc/html/rfc5280) · [Bloque I, tema 6, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#51-certificados-y-autoridades-de-certificación) · [Bloque I, tema 6, § 5.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#52-vigencia-estado-y-validación)."
+    },
+    {
+      "id": 78,
+      "prompt": "¿Qué formato de firma electrónica utiliza XML como estructura característica?",
+      "options": [
+        "XAdES.",
+        "CRL.",
+        "CAdES.",
+        "PAdES."
+      ],
+      "answer": "A",
+      "explanation": "XAdES es el perfil de firma avanzada que amplía el modelo de firma XML. La estructura XML permite representar los datos de firma y sus propiedades. [Perfiles XAdES](https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-80141) · [Bloque I, tema 6, § 4.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#45-formatos-técnicos-y-reconocimiento)."
+    },
+    {
+      "id": 79,
+      "prompt": "Conforme al artículo 6 de la LSSI-CE, la prestación de servicios de la sociedad de la información:",
+      "options": [
+        "Requiere inscripción constitutiva en un registro especial por prestarse por vía electrónica.",
+        "Requiere obtener una licencia municipal para ejercer la actividad por vía electrónica.",
+        "Requiere autorización previa del ministerio por el uso de medios electrónicos.",
+        "No está sujeta a autorización previa específica por el mero uso de medios electrónicos."
+      ],
+      "answer": "D",
+      "explanation": "La prestación por vía electrónica no requiere una autorización previa específica por ese motivo. Subsisten las autorizaciones sectoriales exigibles a la actividad con independencia de cómo se preste. [Art. 6 LSSI-CE](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a6) · [Bloque I, tema 6, § 2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#21-ley-342002-lssi-ce-objeto-y-ámbito)."
+    },
+    {
+      "id": 80,
+      "prompt": "¿Qué contratos quedan excluidos del régimen de contratación electrónica del título IV LSSI-CE?",
+      "options": [
+        "Los contratos celebrados entre empresarios.",
+        "Los contratos de compraventa de bienes muebles.",
+        "Los relativos al Derecho de familia y sucesiones.",
+        "Los contratos de prestación de servicios informáticos."
+      ],
+      "answer": "C",
+      "explanation": "Los contratos de familia y sucesiones quedan excluidos del régimen de contratación electrónica del título IV. Se rigen por la normativa específica que corresponda. [Art. 23.4 LSSI-CE](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a23) · [Bloque I, tema 6, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#24-contratación-electrónica-arts-2329)."
+    },
+    {
+      "id": 81,
+      "prompt": "¿En cuál de los siguientes supuestos puede utilizarse una cookie sin solicitar consentimiento conforme al artículo 22.2 LSSI-CE?",
+      "options": [
+        "Cuando se conserve durante menos de seis meses, cualquiera que sea su finalidad.",
+        "Cuando sea estrictamente necesaria para prestar un servicio expresamente solicitado por el usuario.",
+        "Cuando el prestador publique una política de privacidad, cualquiera que sea su finalidad.",
+        "Cuando se utilice para elaborar perfiles publicitarios de terceros."
+      ],
+      "answer": "B",
+      "explanation": "Se exceptúa del consentimiento el almacenamiento o acceso imprescindible para prestar un servicio expresamente solicitado. La excepción depende de la necesidad técnica de la operación. [Art. 22.2 LSSI-CE](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a22) · [Bloque I, tema 6, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#23-comunicaciones-comerciales-arts-1922)."
+    },
+    {
+      "id": 82,
+      "prompt": "En una comprobación del DNIe se quiere autenticar el dispositivo físico, no identificar directamente a la persona titular. Seleccione el certificado cuyo cometido corresponde a esa comprobación.",
+      "options": [
+        "Certificado de firma del titular.",
+        "Lista de certificados revocados.",
+        "Certificado de autenticación del titular.",
+        "Certificado de componente."
+      ],
+      "answer": "D",
+      "explanation": "El certificado de componente permite autenticar la propia tarjeta del DNIe. Los certificados del titular cumplen las funciones de autenticación personal y firma. [Descripción del chip DNIe 3.0](https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1078) · [Bloque I, tema 6, § 7.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#74-características-y-certificados-del-dnie-arts-1112)."
+    },
+    {
+      "id": 83,
+      "prompt": "Se expide el DNI a una persona de cinco años. ¿Cómo se aplica el requisito de incluir impresiones dactilares previsto en el Real Decreto 255/2025?",
+      "options": [
+        "Se recaban las impresiones de ambos dedos índices sin prever alternativas.",
+        "Se exige al menos una impresión a partir de los cinco años.",
+        "Se toman las impresiones si se solicita también la versión digital.",
+        "Se aplica la excepción para menores de seis años."
+      ],
+      "answer": "D",
+      "explanation": "En la expedición del DNI se exceptúa la recogida de huellas cuando la persona tiene menos de seis años. La excepción se aplica a una persona de cinco años. [Art. 6 RD 255/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a6) · [Bloque I, tema 6, § 7.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#73-expedición-renovación-y-vigencia-arts-610)."
+    },
+    {
+      "id": 84,
+      "prompt": "¿Cuál es la meta europea de especialistas TIC para 2030 prevista en el programa de la Década Digital?",
+      "options": [
+        "Al menos 50 millones.",
+        "Al menos 20 millones.",
+        "Al menos 10 millones.",
+        "Al menos 2 millones."
+      ],
+      "answer": "B",
+      "explanation": "La meta europea fija al menos veinte millones de especialistas TIC empleados en la Unión para 2030. Este indicador es distinto del de capacidades digitales básicas de la población. [Art. 4.1.1 Decisión (UE) 2022/2481](https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-81885) · [Bloque I, tema 6, § 8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#8-la-agenda-digital-para-españa)."
+    },
+    {
+      "id": 85,
+      "prompt": "Según el RD 255/2025, la validez ordinaria de un DNI expedido a una persona que ya ha cumplido setenta años es:",
+      "options": [
+        "Superior a diez años, con indicación de fecha de validez.",
+        "Exactamente diez años.",
+        "Cinco años.",
+        "Permanente sin necesidad de indicar fecha."
+      ],
+      "answer": "A",
+      "explanation": "Para quien ha cumplido setenta años, el plazo es superior a diez años y el documento indica su fecha de validez. La regla vigente prevé un documento con fecha de vencimiento. [Art. 7.1.d RD 255/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a7) · [Bloque I, tema 6, § 7.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#73-expedición-renovación-y-vigencia-arts-610)."
+    },
+    {
+      "id": 86,
+      "prompt": "Para su identificación electrónica, el artículo 40 de la Ley 40/2015 permite a las administraciones públicas utilizar:",
+      "options": [
+        "Una clave concertada personal de un funcionario.",
+        "Un certificado de autenticación de sitio web como único mecanismo.",
+        "Una firma manuscrita escaneada sin otra garantía.",
+        "Un sello electrónico basado en certificado electrónico cualificado."
+      ],
+      "answer": "D",
+      "explanation": "Las Administraciones públicas pueden identificarse mediante un sello electrónico basado en certificado reconocido o cualificado que cumpla los requisitos legales. [Art. 40.1 Ley 40/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a40) · [Bloque I, tema 6, § 6.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#63-firma-de-las-administraciones-ley-402015)."
+    },
+    {
+      "id": 87,
+      "prompt": "Una persona solicita generar la versión digital de su DNI. Indique el requisito previsto al respecto en el artículo 13 del RD 255/2025.",
+      "options": [
+        "Conservar un DNI físico caducado y solicitar el alta durante el periodo de gracia.",
+        "Acreditar la primera inscripción en el Registro Civil en lugar de aportar un DNI físico.",
+        "Disponer del documento físico vigente.",
+        "Poseer un certificado de sello de persona jurídica."
+      ],
+      "answer": "C",
+      "explanation": "Para obtener la versión digital hay que disponer de un DNI físico vigente. El documento digital se genera a partir de ese documento. [Art. 13 RD 255/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a1-5) · [Bloque I, tema 6, § 7.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#76-dni-digital-y-aplicación-midni-art-13)."
+    },
+    {
+      "id": 88,
+      "prompt": "Señale la afirmación INCORRECTA respecto de la firma digital:",
+      "options": [
+        "Puede vincular la firma a una clave del firmante.",
+        "Garantiza por sí misma la confidencialidad del contenido.",
+        "Puede utilizarse para verificar la integridad.",
+        "Su comprobación puede requerir validar una cadena de certificación."
+      ],
+      "answer": "B",
+      "explanation": "La firma permite comprobar el origen y la integridad, pero no oculta el contenido. Para preservar la confidencialidad se necesita un mecanismo adicional, como el cifrado. [Bloque I, tema 6, § 4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#41-funcionamiento-básico)."
+    },
+    {
+      "id": 89,
+      "prompt": "Se expide un duplicado de un DNI extraviado al que le restan 80 días de validez. Según el artículo 9 del RD 255/2025, ¿qué vigencia tendrá el duplicado?",
+      "options": [
+        "Exactamente los 80 días restantes.",
+        "La que corresponda a una renovación.",
+        "Un año a partir de la fecha de expedición del duplicado.",
+        "Dos años a partir de la fecha de expedición del duplicado."
+      ],
+      "answer": "B",
+      "explanation": "Se aplica la vigencia correspondiente a una renovación si el documento sustituido está dentro de sus últimos noventa días de validez. Los ochenta días restantes encajan en ese margen. [Art. 9 RD 255/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a9) · [Bloque I, tema 6, § 7.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#73-expedición-renovación-y-vigencia-arts-610)."
+    },
+    {
+      "id": 90,
+      "prompt": "El procedimiento de oposición al tratamiento con fines promocionales previsto en el artículo 21 LSSI-CE debe ser:",
+      "options": [
+        "Presencial en el domicilio del prestador.",
+        "Condicionado a la presentación de una firma cualificada.",
+        "Escrito y sujeto a una tasa.",
+        "Sencillo y gratuito."
+      ],
+      "answer": "D",
+      "explanation": "El prestador debe ofrecer un medio sencillo y gratuito para oponerse al uso promocional de los datos. Debe facilitarlo al recogerlos y en cada comunicación comercial. [Art. 21.2 LSSI-CE](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a21) · [Bloque I, tema 6, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#23-comunicaciones-comerciales-arts-1922)."
+    },
+    {
+      "id": 91,
+      "prompt": "¿Cuál de estas circunstancias justifica la revocación de un certificado conforme a la Ley 6/2020?",
+      "options": [
+        "Cambio del sistema operativo del destinatario.",
+        "Cambio del formato del documento firmado.",
+        "Cambio de navegador del titular.",
+        "Compromiso de la clave privada correspondiente."
+      ],
+      "answer": "D",
+      "explanation": "Si se compromete la clave privada, deja de estar garantizado su control por el titular. El compromiso de los datos de creación justifica la revocación. [Art. 5.1 Ley 6/2020](https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046#a5) · [Bloque I, tema 6, § 5.4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#541-vigencia-revocación-y-comprobación-de-identidad-arts-47)."
+    },
+    {
+      "id": 92,
+      "prompt": "¿Cuánto tiempo tienen de validez los certificados electrónicos contenidos en el DNI según el artículo 11.3 del RD 255/2025?",
+      "options": [
+        "Dos años.",
+        "Diez años.",
+        "Tiene la misma vigencia que la tarjeta, con independencia de la fecha de renovación.",
+        "Cinco años."
+      ],
+      "answer": "A",
+      "explanation": "Los certificados electrónicos del DNI tienen una validez de dos años. El plazo del documento de identidad se determina separadamente. [Art. 11.3 RD 255/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a1-3) · [Bloque I, tema 6, § 7.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#74-características-y-certificados-del-dnie-arts-1112)."
+    },
+    {
+      "id": 93,
+      "prompt": "Hay dudas sobre si se ha comprometido la clave privada asociada a un certificado electrónico. La declaración de prácticas del prestador permite suspender certificados. ¿Qué medida procede mientras se comprueba la situación?",
+      "options": [
+        "Renovar la vigencia del certificado.",
+        "Suspender la vigencia del certificado.",
+        "Extinguir el certificado por caducidad.",
+        "Expedir un nuevo certificado con la misma vigencia."
+      ],
+      "answer": "B",
+      "explanation": "El artículo 5.2 prevé la suspensión si se duda de que se haya comprometido la clave privada y la declaración de prácticas admite esta medida. [Ley 6/2020, art. 5](https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046#a5) · [Bloque I, tema 6, § 5.4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#541-vigencia-revocación-y-comprobación-de-identidad-arts-47)."
+    },
+    {
+      "id": 94,
+      "prompt": "Una resolución de la Secretaría General de Administración Digital establece un sistema de firma no basado en certificados para las relaciones con la AGE (DA 8.ª de la Ley 39/2015). Si la resolución no prevé otra fecha, ¿cuándo adquiere eficacia jurídica el sistema?",
+      "options": [
+        "Dos meses después de la comunicación del sistema.",
+        "En el mismo momento en que se aprueba la resolución.",
+        "Veinte días después de publicarse la resolución.",
+        "Al día siguiente de publicarse la resolución."
+      ],
+      "answer": "D",
+      "explanation": "La DA 8.ª dispensa del plazo habitual de dos meses del art. 10.2.c. El sistema es eficaz al día siguiente de publicarse la resolución, salvo previsión distinta. [DA 8.ª Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#da-3) · [Bloque I, tema 6, § 6.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#61-sistemas-admitidos-arts-910-ley-392015)."
+    },
+    {
+      "id": 95,
+      "prompt": "Según el artículo 29 LSSI-CE, ¿dónde se presume celebrado un contrato electrónico en el que interviene como parte un consumidor?",
+      "options": [
+        "En el lugar de su residencia habitual.",
+        "En el lugar donde se aloja el servidor.",
+        "En el lugar de emisión del certificado del consumidor.",
+        "En el establecimiento del prestador como lugar fijado por defecto."
+      ],
+      "answer": "A",
+      "explanation": "Si interviene un consumidor, el contrato electrónico se presume celebrado en el lugar de su residencia habitual. La regla empresarial sobre el domicilio del prestador corresponde a un supuesto distinto. [Art. 29 LSSI-CE](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a29) · [Bloque I, tema 6, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#24-contratación-electrónica-arts-2329)."
+    },
+    {
+      "id": 96,
+      "prompt": "Se expide un certificado cualificado de firma electrónica a una persona física. ¿Qué alternativa al nombre y los apellidos admite la Ley 6/2020 para consignar la identidad del titular?",
+      "options": [
+        "La denominación social del prestador que emite el certificado.",
+        "Una dirección de correo electrónico consignada como titular.",
+        "El cargo que ocupa la persona en una entidad jurídica.",
+        "Un seudónimo que conste de manera inequívoca como tal."
+      ],
+      "answer": "D",
+      "explanation": "El artículo 6 permite consignar un seudónimo si queda identificado inequívocamente como tal. La denominación de una entidad y los atributos de representación cumplen otras funciones. [Ley 6/2020, art. 6](https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046#a6) · [Bloque I, tema 6, § 5.4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#541-vigencia-revocación-y-comprobación-de-identidad-arts-47)."
+    },
+    {
+      "id": 97,
+      "prompt": "¿Qué función cumple una autoridad de certificación (CA)?",
+      "options": [
+        "Expedir el DNI físico al titular de un certificado.",
+        "Expedir y firmar certificados electrónicos.",
+        "Conservar todas las contraseñas de los usuarios.",
+        "Autorizar todos los accesos del titular a una aplicación."
+      ],
+      "answer": "B",
+      "explanation": "La autoridad de certificación expide certificados y los firma con su propia clave de emisión. Su firma respalda el vínculo certificado entre titular y clave pública. [RFC 5280 del IETF](https://datatracker.ietf.org/doc/html/rfc5280) · [Bloque I, tema 6, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#51-certificados-y-autoridades-de-certificación)."
+    },
+    {
+      "id": 98,
+      "prompt": "El certificado de firma caduca después de firmarse un documento. ¿Qué debe comprobarse para valorar la firma?",
+      "options": [
+        "La vigencia actual del certificado, con independencia de cuándo se firmó el documento.",
+        "Que el titular haya renovado el certificado antes de la comprobación.",
+        "El estado del certificado al firmar, con las evidencias disponibles.",
+        "Que la caducidad posterior haya quedado anotada como revocación."
+      ],
+      "answer": "C",
+      "explanation": "Debe valorarse si el certificado era válido al firmar y qué evidencias permiten establecerlo, como un sello de tiempo y datos de validación conservados. La caducidad posterior no invalida automáticamente una firma previa. [Bloque I, tema 6, § 5.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#52-vigencia-estado-y-validación)."
+    },
+    {
+      "id": 99,
+      "prompt": "Según el Reglamento (UE) 2022/2065, señale la afirmación correcta sobre los prestadores de servicios intermediarios:",
+      "options": [
+        "Deben verificar el contenido que aportan los usuarios antes de transmitirlo o almacenarlo.",
+        "No tienen un deber general de supervisar la información que se transmite o almacena.",
+        "Quedan exentos de responsabilidad por la información que transmitan o almacenen, con independencia de su conducta.",
+        "Deben verificar mediante certificado cualificado la identidad de cada destinatario antes de prestarle el servicio."
+      ],
+      "answer": "B",
+      "explanation": "Los intermediarios carecen de un deber general de supervisar la información que transmiten o almacenan o de buscar activamente indicios de actividades ilícitas. El Reglamento regula por separado sus deberes específicos. [Art. 8 Reglamento (UE) 2022/2065](https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-81573) · [Bloque I, tema 6, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#22-obligaciones-y-responsabilidad)."
+    },
+    {
+      "id": 100,
+      "prompt": "Conforme a eIDAS, ¿qué combinación corresponde a la vigencia máxima de la certificación de la cartera europea y a la periodicidad de la evaluación de vulnerabilidades?",
+      "options": [
+        "Dos años y un año, respectivamente.",
+        "Cinco años y dos años, respectivamente.",
+        "Cinco años y cinco años, respectivamente.",
+        "Diez años y dos años, respectivamente."
+      ],
+      "answer": "B",
+      "explanation": "La certificación tiene una validez máxima de cinco años si se evalúan las vulnerabilidades cada dos años. [Art. 5 quater.3 eIDAS](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80608) · [Bloque I, tema 6, § 3.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#33-cartera-europea-de-identidad-digital-art-5-bis)."
+    },
+    {
+      "id": 101,
+      "prompt": "En relación al DNIe v3.0, indique la respuesta correcta:",
+      "options": [
+        "Contiene dos certificados electrónicos de componentes: uno de Autenticación y otro de Firma.",
+        "La renovación de los certificados incluidos en la tarjeta del DNI electrónico puede realizarse en los Puntos de Actualización del DNIe y a través de Internet.",
+        "Actualmente, los certificados electrónicos de Autenticación y de Firma Electrónica que contiene tienen un plazo de validez de 24 meses.",
+        "El PIN debe tener un mínimo de 8 caracteres y un máximo de 12."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 14
+      },
+      "explanation": "El art. 11.3 del RD 255/2025 establece dos años de validez para los certificados electrónicos del DNI, independientemente de la tarjeta. [Bloque I, tema 6, § 7.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#74-características-y-certificados-del-dnie-arts-1112) · [Fuente oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a11)"
+    },
+    {
+      "id": 102,
+      "prompt": "¿Qué algoritmos criptográficos soporta el DNIe v3.0?",
+      "options": [
+        "RSA, PGP y Blowfish.",
+        "RC5 y algoritmo de hash MD5.",
+        "ElGamal, algoritmo de hash MD5 y cifrado simétrico Triple DES.",
+        "RSA, algoritmo de hash SHA-256 y cifrado simétrico Triple DES y AES."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 16
+      },
+      "explanation": "La ficha técnica del DNIe 3.0 especifica RSA, SHA-256, Triple DES y AES; que los soporte el chip no implica recomendar todos para sistemas nuevos. [Bloque I, tema 6, § 7.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#74-características-y-certificados-del-dnie-arts-1112) · [Fuente oficial](https://www.dnielectronico.es/PDFs/CARACTERISTICAS_TECNICAS_DNIe_3.0.pdf)"
+    },
+    {
+      "id": 103,
+      "prompt": "Con carácter general el documento nacional de identidad tendrá un período de validez, a contar desde la fecha de la expedición o de cada una de sus renovaciones, de:",
+      "options": [
+        "Dos años cuando el solicitante no haya cumplido los cinco años de edad.",
+        "Cuatro años, cuando el titular haya cumplido los cinco años de edad y no haya alcanzado los treinta al momento de la expedición o renovación.",
+        "Nueve años, cuando el titular haya cumplido los treinta y no haya alcanzado los setenta.",
+        "Permanente cuando el titular haya cumplido los sesenta años."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 11
+      },
+      "explanation": "El art. 7 del RD 255/2025 mantiene la vigencia de dos años para menores de cinco años. [Bloque I, tema 6, § 7.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#73-expedición-renovación-y-vigencia-arts-610) · [Fuente oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a7)"
+    },
+    {
+      "id": 104,
+      "prompt": "De acuerdo con el artículo 4 de la Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza, el periodo de vigencia de los certificados cualificados:",
+      "options": [
+        "No será superior a 5 años.",
+        "No será superior a 3 años.",
+        "Es ilimitado.",
+        "No será superior a 6 años."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 12
+      },
+      "explanation": "La vigencia de certificados cualificados en general tiene máximo de cinco años; no debe confundirse con los certificados del DNI, de dos años. [Bloque I, tema 6, § 5.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#54-ley-62020-reguladora-de-determinados-aspectos-de-los-servicios-electrónicos-de-confianza)"
+    },
+    {
+      "id": 105,
+      "prompt": "Seleccione la respuesta INCORRECTA sobre la firma electrónica:",
+      "options": [
+        "Se llama Co-firma a la firma múltiple en la que todos los firmantes están al mismo nivel y en la que no importa el orden en el que se firma.",
+        "Cuando se firma en formato XAdES (XML Avanzado), el resultado es un fichero de texto XML.",
+        "En el formato XAdES se habla de firmas despegadas (detached), envolventes (enveloping) y envueltas (enveloped) según en qué sitio del propio fichero de firma se guarde el documento original.",
+        "El formato PAdES (Propietario Avanzado) es el formato propio utilizado por Microsoft Office, si bien existe una implementación abierta que se aplica en Open Office."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 70
+      },
+      "explanation": "PAdES significa PDF Advanced Electronic Signatures y se aplica a PDF; no es el formato propietario de Microsoft Office. [Bloque I, tema 6, § 4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#4-firma-electrónica-régimen-jurídico-y-funcionamiento)"
+    },
+    {
+      "id": 106,
+      "prompt": "La Ley 56/2007, de 28 de diciembre, de Medidas de Impulso de la Sociedad de la Información, ¿qué establece sobre la factura electrónica en el artículo 1?",
+      "options": [
+        "Los formatos estructurados de las facturas electrónicas permitirán su visualización y emisión en las distintas lenguas oficiales existentes y en inglés, con la finalidad de garantizar los derechos de los usuarios nacionales y extranjeros.",
+        "Los formatos estructurados de las facturas electrónicas permitirán su visualización y emisión en las distintas lenguas oficiales existentes, con la finalidad de garantizar los derechos de los usuarios.",
+        "No trata en ningún artículo sobre la factura electrónica.",
+        "La factura electrónica solo se utilizará en contratación, estando excluida de la justificación de ayudas y subvenciones."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 14
+      },
+      "explanation": "El art. 1 de la Ley 56/2007 garantiza la visualización y emisión de facturas estructuradas en las lenguas oficiales existentes. [Bloque I, tema 6, § 1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#1-la-sociedad-de-la-información)"
+    },
+    {
+      "id": 107,
+      "prompt": "Indique la respuesta correcta sobre el formato de firma digital CAdES:",
+      "options": [
+        "Es apropiado para firmar ficheros grandes, especialmente si la firma contiene el documento original.",
+        "Es el formato de firma que utiliza Microsoft Office.",
+        "El resultado es un fichero de texto XML. No es adecuado cuando el fichero original es muy grande.",
+        "Es el formato más adecuado cuando el documento original es un PDF."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 68
+      },
+      "explanation": "CAdES se basa en CMS, un formato binario adecuado para contenidos generales y firmas de ficheros grandes; PAdES es específico de PDF. [Bloque I, tema 6, § 4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#4-firma-electrónica-régimen-jurídico-y-funcionamiento)"
+    },
+    {
+      "id": 108,
+      "prompt": "¿Qué información está almacenada en la zona de seguridad del DNI electrónico, accesible en lectura por el ciudadano en los Puntos de Actualización del DNIe?",
+      "options": [
+        "El certificado de Firma (No Repudio).",
+        "El certificado de Autenticación (Digital Signature).",
+        "El certificado CA intermedia emisora.",
+        "La imagen de la fotografía."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 12
+      },
+      "explanation": "La zona de seguridad del DNIe contiene los datos de filiación y las imágenes de fotografía y firma; los certificados de autenticación y firma están en la privada. [Bloque I, tema 6, § 7.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#74-características-y-certificados-del-dnie-arts-1112)"
+    },
+    {
+      "id": 109,
+      "prompt": "De conformidad con el Anexo III del Reglamento 910/2014 del Parlamento Europeo y del Consejo de 23 de julio de 2014 relativo a la identificación electrónica y los servicios de confianza para las transacciones electrónicas en el mercado interior y por la que se deroga la Directiva 1999/93/CE, los certificados cualificados de sello electrónico contendrán:",
+      "options": [
+        "El nombre o los nombres de dominio explotados por la persona física o jurídica a la que se expida el certificado.",
+        "Al menos, el nombre del creador del sello y, cuando proceda, el número de registro, tal como se recojan en los registros oficiales.",
+        "Los elementos de la dirección, incluyendo al menos la ciudad y el Estado de la persona física o jurídica a quien se expida el certificado, y, cuando proceda, según figure en los registros oficiales.",
+        "Para personas físicas: al menos el nombre de la persona a la que se expida el certificado, o un seudónimo; si se usara un seudónimo, se indicará claramente."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 13
+      },
+      "explanation": "El anexo III eIDAS exige identificar al creador del sello cualificado (persona jurídica), incluido su número registral cuando proceda. [Bloque I, tema 6, § 5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#5-certificados-y-servicios-electrónicos-de-confianza)"
+    },
+    {
+      "id": 110,
+      "prompt": "En relación con el uso de pseudónimos en los certificados cualificados, la Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza, establece que:",
+      "options": [
+        "Está prohibido el uso de pseudónimos para garantizar la transparencia y la gestión del proceso administrativo.",
+        "El prestador debe revelar la identidad real del titular únicamente si este lo autoriza expresamente.",
+        "El prestador está obligado a revelar la identidad real a solicitud de los órganos judiciales y otras autoridades públicas en el ejercicio de sus funciones.",
+        "Solo los certificados de sello electrónico de persona jurídica admiten pseudónimo."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 14
+      },
+      "explanation": "La Ley 6/2020 permite certificados con seudónimo, pero obliga a revelar la identidad real ante autoridades legitimadas en los casos legales. [Bloque I, tema 6, § 5.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#54-ley-62020-reguladora-de-determinados-aspectos-de-los-servicios-electrónicos-de-confianza)"
+    },
+    {
+      "id": 111,
+      "prompt": "En relación con la Agenda España Digital 2026, indique la respuesta correcta:",
+      "options": [
+        "La Dirección General del Dato es la entidad ejecutora de las iniciativas propuestas en los distintos ejes de acción del Plan de Impulso de los Espacios de Datos Sectoriales.",
+        "Una de las prioridades de la Estrategia de Tecnologías Cuánticas de España es demostrar el impacto de la sensórica y metrología cuánticas.",
+        "La coordinación del Proyecto ALIA está a cargo de la Agencia Española de Supervisión de la Inteligencia Artificial.",
+        "Actúa en dos dimensiones fundamentales: infraestructuras y tecnología, y servicios públicos."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "reserva",
+        "number": 1
+      },
+      "explanation": "La estrategia cuántica española incluye demostrar el impacto de la sensórica y la metrología cuánticas. [Bloque I, tema 6, § 8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#8-la-agenda-digital-para-españa)"
+    },
+    {
+      "id": 112,
+      "prompt": "De acuerdo con el artículo 8 del Reglamento (UE) 910/2014 (eIDAS), un sistema de identificación electrónica notificado, para los medios de identificación electrónica expedidos en virtud del mismo, deberá especificar los niveles de seguridad:",
+      "options": [
+        "Inseguro, seguro y muy seguro.",
+        "Básico, medio y avanzado.",
+        "Bajo, sustancial y alto.",
+        "Nivel 1, nivel 2 y nivel 3."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 12
+      },
+      "explanation": "eIDAS reconoce tres niveles de garantía para sistemas de identificación electrónica notificados: bajo, sustancial y alto. [Bloque I, tema 6, § 3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#3-identidad-electrónica)"
+    },
+    {
+      "id": 113,
+      "prompt": "¿Cuál de las siguientes opciones NO se incluye entre los ejes estratégicos de la Agenda Digital \"España Digital 2026\"?",
+      "options": [
+        "Las competencias digitales.",
+        "El eLearning y la Universidad Digital.",
+        "Los derechos digitales.",
+        "La ciberseguridad."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 13
+      },
+      "explanation": "La pregunta se refiere a la agenda nacional España Digital 2026, publicada en 2022. Entre sus ejes figuraban las competencias digitales, los derechos digitales y la ciberseguridad. eLearning y Universidad Digital no constituía un eje propio. La Década Digital para 2030 se desarrolla en [Bloque I, tema 6, § 8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-06.md#8-la-agenda-digital-para-españa). [Agenda España Digital 2026](https://espanadigital.gob.es/sites/espanadigital/files/2025-05/Folleto%20Espa%C3%B1a%20Digital%202026.pdf)"
+    }
+  ]
+}

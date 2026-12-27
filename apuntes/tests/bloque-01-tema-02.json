@@ -1,0 +1,1458 @@
+{
+  "id": "I.2",
+  "title": "Las Cortes Generales: atribuciones del Congreso de los Diputados y del Senado. El Tribunal Constitucional: composición y atribuciones. El Defensor del Pueblo.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "Señale la afirmación INCORRECTA sobre las leyes de bases del artículo 83 CE:",
+      "options": [
+        "No pueden autorizar la modificación de la propia ley de bases.",
+        "Delimitan el objeto y alcance de la delegación legislativa.",
+        "Fijan principios y criterios para el ejercicio de la delegación.",
+        "Pueden facultar al Gobierno para dictar normas con carácter retroactivo."
+      ],
+      "answer": "D",
+      "explanation": "Una ley de bases no puede autorizar al Gobierno a dictar normas retroactivas ni permitir que el texto articulado modifique la propia ley de bases. La opción atribuye a la delegación una facultad prohibida. [Art. 83 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a83) · [Bloque I, tema 2, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#43-normas-con-rango-de-ley)."
+    },
+    {
+      "id": 2,
+      "prompt": "Una autoridad administrativa pretende dar instrucciones al Defensor del Pueblo sobre cómo resolver una queja. Según el artículo 6 de la Ley Orgánica 3/1981, ¿qué régimen resulta aplicable?",
+      "options": [
+        "Debe seguir las instrucciones si proceden de una autoridad estatal.",
+        "Solo queda vinculado por las instrucciones aprobadas por las Mesas de las Cámaras.",
+        "Actúa con autonomía, sin mandato imperativo ni instrucciones de autoridad alguna.",
+        "Debe solicitar autorización al Congreso antes de resolver."
+      ],
+      "answer": "C",
+      "explanation": "El artículo 6 de la Ley Orgánica 3/1981 garantiza la autonomía del Defensor del Pueblo y excluye el mandato imperativo y las instrucciones de cualquier autoridad. [Bloque I, tema 2, § 6.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#62-estatuto-jurídico-y-cese)."
+    },
+    {
+      "id": 3,
+      "prompt": "Conforme al artículo 67 CE, los miembros de las Cortes Generales:",
+      "options": [
+        "Están vinculados por mandato imperativo de sus grupos.",
+        "Pueden ejercer privilegios parlamentarios en cualquier reunión no reglamentaria.",
+        "No están vinculados por mandato imperativo.",
+        "Pueden pertenecer simultáneamente a ambas Cámaras."
+      ],
+      "answer": "C",
+      "explanation": "Los parlamentarios ejercen un mandato representativo. Las instrucciones de los electores o del partido no pueden vincular jurídicamente el sentido de su voto. [Art. 67.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a67) · [Bloque I, tema 2, § 1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#13-estatuto-de-diputados-y-senadores-artículos-67-70-y-71-ce)."
+    },
+    {
+      "id": 4,
+      "prompt": "¿Cuál es la composición de la Mesa del Congreso?",
+      "options": [
+        "Presidencia, dos vicepresidencias y cuatro secretarías.",
+        "Presidencia, dos vicepresidencias y dos secretarías.",
+        "Presidencia, cuatro vicepresidencias y dos secretarías.",
+        "Presidencia, cuatro vicepresidencias y cuatro secretarías."
+      ],
+      "answer": "D",
+      "explanation": "La Mesa del Congreso tiene nueve integrantes. Junto a la Presidencia se eligen cuatro Vicepresidencias y cuatro Secretarías. [Art. 30.2 RCD](https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art30) · [Bloque I, tema 2, § 1.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#16-organización-interna)."
+    },
+    {
+      "id": 5,
+      "prompt": "¿Cuál de los siguientes sujetos está legitimado para interponer recurso de inconstitucionalidad según el artículo 162.1.a CE?",
+      "options": [
+        "Cualquier persona con interés legítimo.",
+        "Veinticinco diputados.",
+        "El Ministerio Fiscal en el ejercicio de su función de defensa de la legalidad.",
+        "Cincuenta senadores."
+      ],
+      "answer": "D",
+      "explanation": "Cincuenta senadores pueden interponer conjuntamente un recurso de inconstitucionalidad. Cincuenta diputados constituyen una legitimación distinta, con el mismo umbral dentro de su Cámara. [Art. 162.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162) · [Art. 32.1 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos) · [Bloque I, tema 2, § 5.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#55-control-de-constitucionalidad-de-las-leyes)."
+    },
+    {
+      "id": 6,
+      "prompt": "Si la comisión mixta del artículo 74.2 CE presenta un texto que no es aprobado por ambas Cámaras, ¿quién decide?",
+      "options": [
+        "El Congreso por mayoría absoluta.",
+        "El Senado por mayoría absoluta.",
+        "Las Cortes en sesión conjunta por tres quintos.",
+        "El Congreso por mayoría simple."
+      ],
+      "answer": "A",
+      "explanation": "El texto de la comisión mixta se somete a ambas Cámaras. Si ambas no lo aprueban, la decisión corresponde al Congreso por mayoría absoluta. [Art. 74.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a74) · [Bloque I, tema 2, § 1.10](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#110-competencias-compartidas-y-ejercicio-conjunto)."
+    },
+    {
+      "id": 7,
+      "prompt": "Antes de que España preste su consentimiento a un tratado surge una duda sobre su compatibilidad con la Constitución. ¿Quién puede requerir un pronunciamiento del Tribunal Constitucional?",
+      "options": [
+        "El Gobierno o cualquiera de las Cámaras.",
+        "El Gobierno, con exclusión de las Cámaras.",
+        "El Defensor del Pueblo y el Ministerio Fiscal.",
+        "El Congreso por mayoría absoluta, sin legitimación del Senado."
+      ],
+      "answer": "A",
+      "explanation": "El Gobierno, el Congreso o el Senado pueden solicitar al Tribunal Constitucional una declaración sobre la compatibilidad del texto definitivo antes de que España consienta en obligarse por el tratado. [Art. 95.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a95) · [Art. 78.1 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentayocho) · [Bloque I, tema 2, § 5.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#56-control-previo-de-constitucionalidad)."
+    },
+    {
+      "id": 8,
+      "prompt": "¿Quién puede plantear directamente una cuestión de inconstitucionalidad ante el Tribunal Constitucional?",
+      "options": [
+        "Cincuenta diputados en cualquier proceso.",
+        "Una de las partes del proceso sin intervención del órgano judicial.",
+        "El Defensor del Pueblo mediante queja.",
+        "Un juez o tribunal en el proceso correspondiente."
+      ],
+      "answer": "D",
+      "explanation": "La cuestión solo puede plantearla el órgano judicial de un proceso en el que deba aplicar una norma con rango de ley de cuya validez dependa el fallo. Las partes pueden instarle a plantearla. [Art. 163 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a163) · [Art. 35.1 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco) · [Bloque I, tema 2, § 5.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#55-control-de-constitucionalidad-de-las-leyes)."
+    },
+    {
+      "id": 9,
+      "prompt": "Si no se aprueba la ley de Presupuestos antes del primer día del ejercicio correspondiente:",
+      "options": [
+        "El Senado aprueba provisionalmente el proyecto hasta su ratificación por el Congreso.",
+        "Se paraliza la ejecución presupuestaria hasta que las Cortes aprueben la nueva ley.",
+        "El Gobierno debe reproducir los presupuestos anteriores por decreto legislativo.",
+        "Los presupuestos anteriores se prorrogan automáticamente hasta aprobar los nuevos."
+      ],
+      "answer": "D",
+      "explanation": "Si la nueva ley presupuestaria no está aprobada al comenzar el ejercicio, los presupuestos del ejercicio anterior se prorrogan automáticamente hasta que se aprueben los nuevos. [Art. 134.4 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134) · [Bloque I, tema 2, § 4.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#44-presupuestos-generales-del-estado-artículo-134-ce)."
+    },
+    {
+      "id": 10,
+      "prompt": "En un proyecto declarado urgente por el Gobierno o el Congreso, el plazo constitucional del Senado se reduce a:",
+      "options": [
+        "Quince días naturales.",
+        "Veinte días naturales.",
+        "Veinte días hábiles.",
+        "Treinta días naturales."
+      ],
+      "answer": "B",
+      "explanation": "La declaración de urgencia del Gobierno o del Congreso reduce el plazo del Senado para vetar o enmendar el proyecto. El plazo pasa de dos meses a veinte días naturales. [Art. 90.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90) · [Bloque I, tema 2, § 4.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#42-procedimiento-legislativo-ordinario-artículos-8891-ce)."
+    },
+    {
+      "id": 11,
+      "prompt": "En caso de incapacidad del Defensor del Pueblo, ¿quién debe sustituirlo según la Ley Orgánica 3/1981?",
+      "options": [
+        "El presidente del Congreso de los Diputados.",
+        "El presidente de la Comisión Mixta Congreso-Senado.",
+        "El Adjunto Primero y, en su defecto, el Adjunto Segundo.",
+        "El Adjunto Segundo y, en su defecto, el Adjunto Primero."
+      ],
+      "answer": "C",
+      "explanation": "El artículo 8 de la Ley Orgánica 3/1981 prevé dos adjuntos que sustituyen al titular por ese orden en caso de muerte, cese o incapacidad. [Bloque I, tema 2, § 6.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#63-organización)."
+    },
+    {
+      "id": 12,
+      "prompt": "Durante su mandato, los diputados y senadores solo podrán ser detenidos:",
+      "options": [
+        "En caso de flagrante delito.",
+        "Previa autorización de la Mesa.",
+        "Previa autorización del Gobierno.",
+        "Por orden de cualquier autoridad administrativa."
+      ],
+      "answer": "A",
+      "explanation": "La inmunidad de diputados y senadores durante su mandato limita la detención al supuesto de flagrante delito. La autorización de la Cámara se refiere a la inculpación o al procesamiento. [Art. 71.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a71) · [Bloque I, tema 2, § 1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#13-estatuto-de-diputados-y-senadores-artículos-67-70-y-71-ce)."
+    },
+    {
+      "id": 13,
+      "prompt": "El Tribunal Constitucional, conforme a su ley orgánica, es:",
+      "options": [
+        "Dependiente del Consejo General del Poder Judicial y sometido a su reglamento interno.",
+        "Independiente de los demás órganos constitucionales y sometido a la Constitución y su ley orgánica.",
+        "Integrado en el Tribunal Supremo y sometido a la legislación ordinaria del Poder Judicial.",
+        "Integrado en la Audiencia Nacional como sala especializada en materias de relevancia constitucional."
+      ],
+      "answer": "B",
+      "explanation": "El Tribunal Constitucional ejerce de forma independiente la interpretación suprema de la Constitución. Su actuación está sujeta a la Constitución y a la ley orgánica que lo regula. [Art. 1.1 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aprimero) · [Bloque I, tema 2, § 5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#5-el-tribunal-constitucional)."
+    },
+    {
+      "id": 14,
+      "prompt": "De los 350 escaños del Congreso, ¿cuántos distribuye la LOREG entre las provincias en proporción a su población una vez asignados los mínimos iniciales y los de Ceuta y Melilla?",
+      "options": [
+        "250.",
+        "252.",
+        "248.",
+        "348."
+      ],
+      "answer": "C",
+      "explanation": "El artículo 162 LOREG asigna 100 escaños a los mínimos provinciales y dos a Ceuta y Melilla. Los 248 restantes se distribuyen en proporción a la población. [Bloque I, tema 2, § 2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#21-distribución-de-escaños-y-elección-arts-162164-loreg)."
+    },
+    {
+      "id": 15,
+      "prompt": "Según el artículo 69.1 CE, el Senado es la Cámara de:",
+      "options": [
+        "Representación territorial.",
+        "Representación municipal exclusiva.",
+        "Representación de los órganos judiciales.",
+        "Representación de los grupos parlamentarios del Congreso."
+      ],
+      "answer": "A",
+      "explanation": "La Constitución atribuye al Senado la representación territorial. Su composición combina senadores elegidos directamente y senadores designados por las comunidades autónomas. [Art. 69.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69) · [Bloque I, tema 2, § 3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#3-el-senado)."
+    },
+    {
+      "id": 16,
+      "prompt": "¿Cuántos magistrados integran el Tribunal Constitucional según el artículo 159 CE?",
+      "options": [
+        "15.",
+        "20.",
+        "10.",
+        "12."
+      ],
+      "answer": "D",
+      "explanation": "El Tribunal está compuesto por doce magistrados. Todos son nombrados por el Rey a propuesta de los órganos que determina la Constitución. [Art. 159.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159) · [Bloque I, tema 2, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#51-composición-designación-y-mandato-artículo-159-ce)."
+    },
+    {
+      "id": 17,
+      "prompt": "El veto del Senado a un proyecto de ley requiere:",
+      "options": [
+        "Mayoría absoluta sin motivación.",
+        "Mayoría absoluta y mensaje motivado.",
+        "Tres quintos y mensaje motivado.",
+        "Mayoría simple y mensaje motivado."
+      ],
+      "answer": "B",
+      "explanation": "Para vetar, el Senado debe aprobar su oposición por mayoría absoluta y comunicarla por mensaje motivado. La motivación permite al Congreso conocer las razones de la oposición. [Art. 90.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90) · [Bloque I, tema 2, § 4.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#42-procedimiento-legislativo-ordinario-artículos-8891-ce)."
+    },
+    {
+      "id": 18,
+      "prompt": "Cada Cámara debe aprobar la propuesta de sus magistrados del Tribunal Constitucional. ¿Con cuál de las siguientes mayorías?",
+      "options": [
+        "Dos tercios de sus miembros.",
+        "Mayoría simple.",
+        "Tres quintos de sus miembros.",
+        "Mayoría absoluta de sus miembros."
+      ],
+      "answer": "C",
+      "explanation": "Congreso y Senado proponen cuatro magistrados cada uno. En ambos casos la propuesta requiere tres quintos de los miembros de la Cámara correspondiente. [Art. 159.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159) · [Bloque I, tema 2, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#51-composición-designación-y-mandato-artículo-159-ce)."
+    },
+    {
+      "id": 19,
+      "prompt": "¿Ante qué órgano toma posesión el Defensor del Pueblo?",
+      "options": [
+        "Las Mesas de ambas Cámaras reunidas conjuntamente.",
+        "El Pleno del Tribunal Constitucional.",
+        "La Comisión Mixta.",
+        "El Consejo de Ministros."
+      ],
+      "answer": "A",
+      "explanation": "El Defensor del Pueblo toma posesión mediante juramento o promesa ante las Mesas del Congreso y del Senado reunidas conjuntamente. [Art. 4.2 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#acuao) · [Bloque I, tema 2, § 6.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#61-elección-nombramiento-y-mandato-artículos-24-lodp)."
+    },
+    {
+      "id": 20,
+      "prompt": "El Tribunal Constitucional se regula en el siguiente título de la Constitución:",
+      "options": [
+        "VI.",
+        "IX.",
+        "VIII.",
+        "X."
+      ],
+      "answer": "B",
+      "explanation": "El título IX de la Constitución se dedica al Tribunal Constitucional y abarca los artículos 159 a 165. Se abre con el precepto de composición. [Art. 159 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159) · [Bloque I, tema 2, § 5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#5-el-tribunal-constitucional)."
+    },
+    {
+      "id": 21,
+      "prompt": "Los proyectos de ley aprobados por el Consejo de Ministros se someten, conforme al artículo 88 CE, a:",
+      "options": [
+        "Una comisión mixta, sin intervención previa del Congreso.",
+        "El Senado, con exposición de motivos y antecedentes necesarios.",
+        "El Tribunal Constitucional, para aprobación previa general.",
+        "El Congreso, con exposición de motivos y antecedentes necesarios."
+      ],
+      "answer": "D",
+      "explanation": "Los proyectos aprobados por el Consejo de Ministros llegan primero al Congreso. Deben ir acompañados de una exposición de motivos y de los antecedentes necesarios. [Art. 88 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a88) · [Bloque I, tema 2, § 4.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#42-procedimiento-legislativo-ordinario-artículos-8891-ce)."
+    },
+    {
+      "id": 22,
+      "prompt": "Una comunidad autónoma tiene 2.700.000 habitantes. Conforme al artículo 69.5 CE, ¿cuántos senadores le corresponde designar?",
+      "options": [
+        "Dos.",
+        "Tres.",
+        "Cinco.",
+        "Cuatro."
+      ],
+      "answer": "B",
+      "explanation": "La comunidad autónoma designa un senador inicial y otro por cada millón completo de habitantes. Con 2.700.000 se añade dos al inicial y se obtienen tres. [Art. 69.5 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69) · [Bloque I, tema 2, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#31-distribución-de-escaños-y-elección-art-69-ce-y-arts-165166-loreg)."
+    },
+    {
+      "id": 23,
+      "prompt": "Las sentencias del Tribunal Constitucional adquieren valor de cosa juzgada:",
+      "options": [
+        "Desde su notificación al Gobierno.",
+        "Desde los quince días siguientes al fallo.",
+        "Desde el día de la deliberación.",
+        "Desde el día siguiente a su publicación en el BOE."
+      ],
+      "answer": "D",
+      "explanation": "El valor de cosa juzgada se produce al día siguiente de la publicación de la sentencia en el BOE. El día del fallo y el de su publicación son momentos distintos de ese cómputo. [Art. 164.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a164) · [Bloque I, tema 2, § 5.9](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#59-resoluciones-y-efectos-artículo-164-ce)."
+    },
+    {
+      "id": 24,
+      "prompt": "El Gobierno debe presentar los Presupuestos Generales del Estado ante el Congreso al menos:",
+      "options": [
+        "Tres meses antes de expirar los del año anterior.",
+        "Seis meses antes de expirar los del año anterior.",
+        "Un mes antes de expirar los del año anterior.",
+        "Dos meses antes de expirar los del año anterior."
+      ],
+      "answer": "A",
+      "explanation": "El Gobierno debe presentar los Presupuestos al Congreso con una antelación mínima de tres meses respecto a la expiración de los del ejercicio anterior. [Art. 134.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134) · [Bloque I, tema 2, § 4.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#44-presupuestos-generales-del-estado-artículo-134-ce)."
+    },
+    {
+      "id": 25,
+      "prompt": "Una jurista opta a una plaza de magistrada del Tribunal Constitucional. Señale la experiencia profesional exigida por el artículo 159.2 CE.",
+      "options": [
+        "Más de quince años.",
+        "Más de veinte años.",
+        "Al menos diez años.",
+        "Exactamente quince años."
+      ],
+      "answer": "A",
+      "explanation": "La experiencia exigida a las personas candidatas es superior a quince años de ejercicio profesional. El precepto exige también reconocida competencia como jurista. [Art. 159.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159) · [Bloque I, tema 2, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#51-composición-designación-y-mandato-artículo-159-ce)."
+    },
+    {
+      "id": 26,
+      "prompt": "¿Cuántos senadores corresponden a Ceuta y a Melilla, respectivamente, según el artículo 69.4 CE?",
+      "options": [
+        "Dos y dos.",
+        "Tres y tres.",
+        "Cuatro y cuatro.",
+        "Uno y uno."
+      ],
+      "answer": "A",
+      "explanation": "Ceuta elige dos senadores y Melilla elige otros dos. La Constitución fija por separado esta representación respecto de la regla provincial general. [Art. 69.4 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69) · [Bloque I, tema 2, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#31-distribución-de-escaños-y-elección-art-69-ce-y-arts-165166-loreg)."
+    },
+    {
+      "id": 27,
+      "prompt": "Un magistrado constitucional ha ocupado su cargo durante dos años para cubrir una vacante. Según el artículo 16.4 LOTC:",
+      "options": [
+        "Puede ser reelegido si ha ejercido el cargo más de tres años.",
+        "La reelección se produce de oficio por otro mandato de nueve años.",
+        "Puede ser propuesto para el período inmediato.",
+        "No puede ser propuesto para el período inmediato en ningún caso."
+      ],
+      "answer": "C",
+      "explanation": "Puede proponerse para el mandato inmediato a quien haya ocupado la plaza durante un plazo de hasta tres años. Los dos años cubriendo la vacante entran en la excepción. [Art. 16.4 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis) · [Bloque I, tema 2, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#51-composición-designación-y-mandato-artículo-159-ce)."
+    },
+    {
+      "id": 28,
+      "prompt": "En una votación parlamentaria que requiere mayoría simple hay 160 votos favorables, 150 contrarios y 40 abstenciones. ¿Cuál es el resultado?",
+      "options": [
+        "Se rechaza porque no hay 176 votos favorables.",
+        "Se rechaza porque las abstenciones se suman a los votos contrarios.",
+        "Debe repetirse la votación para resolver el empate.",
+        "Se aprueba el acuerdo."
+      ],
+      "answer": "D",
+      "explanation": "Los 160 votos favorables superan a los 150 contrarios. Las 40 abstenciones no se computan como votos en contra, por lo que la mayoría simple se alcanza. [Bloque I, tema 2, § 1.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#14-mayorías-parlamentarias)."
+    },
+    {
+      "id": 29,
+      "prompt": "Antes de plantear cuestión de inconstitucionalidad, el órgano judicial oye a las partes y al Ministerio Fiscal por un plazo común de:",
+      "options": [
+        "Tres días.",
+        "Veinte días.",
+        "Cinco días.",
+        "Diez días."
+      ],
+      "answer": "D",
+      "explanation": "El trámite previo de audiencia concede diez días comunes e improrrogables a las partes y al Ministerio Fiscal. Transcurrido ese plazo, el órgano judicial decide por auto. [Art. 35.2 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco) · [Bloque I, tema 2, § 5.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#55-control-de-constitucionalidad-de-las-leyes)."
+    },
+    {
+      "id": 30,
+      "prompt": "La Ley Orgánica 3/1981 exige la conformidad de las Cámaras antes de nombrar o cesar a los adjuntos de la institución. ¿A qué autoridad corresponde adoptar esas decisiones?",
+      "options": [
+        "El presidente del Senado.",
+        "El Defensor del Pueblo.",
+        "El presidente del Congreso.",
+        "El Rey."
+      ],
+      "answer": "B",
+      "explanation": "La conformidad de las Cámaras es un requisito previo. El nombramiento y la separación de los adjuntos son decisiones del Defensor del Pueblo. [Art. 8.2 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aoctavo) · [Bloque I, tema 2, § 6.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#63-organización)."
+    },
+    {
+      "id": 31,
+      "prompt": "En las decisiones sobre acuerdos de cooperación entre comunidades autónomas del artículo 145.2 CE, el procedimiento del artículo 74.2 comienza en:",
+      "options": [
+        "El Congreso.",
+        "El Tribunal Constitucional.",
+        "El Senado.",
+        "Una sesión conjunta de ambas Cámaras."
+      ],
+      "answer": "C",
+      "explanation": "El artículo 74.2 sitúa en el Senado el inicio del procedimiento para las decisiones sobre los acuerdos de cooperación entre comunidades autónomas. [Art. 74.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a74) · [Art. 145.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a145) · [Bloque I, tema 2, § 1.10](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#110-competencias-compartidas-y-ejercicio-conjunto)."
+    },
+    {
+      "id": 32,
+      "prompt": "Señale la afirmación INCORRECTA sobre la actividad del Defensor del Pueblo:",
+      "options": [
+        "Puede formular recomendaciones a las autoridades.",
+        "Puede anular directamente una resolución administrativa firme.",
+        "Puede supervisar la actividad de las administraciones autonómicas.",
+        "Puede iniciar investigaciones de oficio."
+      ],
+      "answer": "B",
+      "explanation": "El Defensor puede sugerir que se modifiquen los criterios empleados para dictar una resolución. Carece de potestad para modificarla o anularla directamente. [Art. 28.1 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintiocho) · [Art. 30.1 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreinta) · [Bloque I, tema 2, § 6.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#65-quejas-presentación-tramitación-y-resolución-artículos-926-lodp)."
+    },
+    {
+      "id": 33,
+      "prompt": "Las sesiones conjuntas de las Cámaras serán presididas por:",
+      "options": [
+        "El Rey.",
+        "El presidente del Senado.",
+        "El presidente del Gobierno.",
+        "El presidente del Congreso."
+      ],
+      "answer": "D",
+      "explanation": "La Presidencia del Congreso dirige las sesiones conjuntas del Congreso y del Senado. La regla se aplica a la reunión de ambas Cámaras. [Art. 72.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a72) · [Bloque I, tema 2, § 1.10](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#110-competencias-compartidas-y-ejercicio-conjunto)."
+    },
+    {
+      "id": 34,
+      "prompt": "Si el Defensor del Pueblo decide acudir al Tribunal Constitucional, ¿para cuál o cuáles de los siguientes recursos está legitimado?",
+      "options": [
+        "El recurso de amparo y el recurso de revisión.",
+        "Tanto el de inconstitucionalidad como el de amparo.",
+        "El recurso de inconstitucionalidad y el conflicto de competencias.",
+        "Ninguno de los dos."
+      ],
+      "answer": "B",
+      "explanation": "El Defensor del Pueblo tiene legitimación para impugnar leyes por inconstitucionalidad y para interponer recursos de amparo en defensa de los derechos protegidos por esa vía. [Art. 162.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162) · [Art. 29 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintinueve) · [Bloque I, tema 2, § 6.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#64-atribuciones-y-ámbito-de-actuación)."
+    },
+    {
+      "id": 35,
+      "prompt": "Según el artículo 76 CE, las conclusiones de una comisión parlamentaria de investigación:",
+      "options": [
+        "Vinculan a los tribunales, pero no al Ministerio Fiscal.",
+        "Tienen eficacia de sentencia firme.",
+        "Deben remitirse al Tribunal Constitucional para su examen.",
+        "No vinculan a los tribunales ni afectan a las resoluciones judiciales."
+      ],
+      "answer": "D",
+      "explanation": "El resultado de una comisión de investigación tiene carácter parlamentario. Sus conclusiones carecen de efecto vinculante sobre los tribunales y no modifican las resoluciones judiciales. [Art. 76.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a76) · [Bloque I, tema 2, § 1.8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#18-comisiones-y-ponencias-artículos-7576-ce)."
+    },
+    {
+      "id": 36,
+      "prompt": "Según el artículo 86 CE, un decreto-ley NO puede afectar a:",
+      "options": [
+        "La regulación técnica de un procedimiento no reservado.",
+        "El Derecho electoral general.",
+        "La organización de un servicio administrativo no básico.",
+        "La gestión ordinaria de una subvención no reservada."
+      ],
+      "answer": "B",
+      "explanation": "El Derecho electoral general figura entre las materias excluidas del decreto-ley. La extraordinaria y urgente necesidad sigue sujeta a ese límite material. [Art. 86.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86) · [Bloque I, tema 2, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#43-normas-con-rango-de-ley)."
+    },
+    {
+      "id": 37,
+      "prompt": "¿Mediante qué norma se autoriza la celebración de tratados que atribuyan a una organización internacional el ejercicio de competencias derivadas de la Constitución?",
+      "options": [
+        "Ley ordinaria.",
+        "Ley orgánica.",
+        "Real decreto.",
+        "Decreto legislativo."
+      ],
+      "answer": "B",
+      "explanation": "La autorización se otorga mediante ley orgánica cuando el tratado atribuye a una organización o institución internacional el ejercicio de competencias derivadas de la Constitución. [Art. 93 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a93) · [Bloque I, tema 2, § 4.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#45-tratados-internacionales-y-reforma-constitucional)."
+    },
+    {
+      "id": 38,
+      "prompt": "Disuelto el Congreso, el Gobierno aprueba un decreto-ley que debe someterse a convalidación. ¿Qué órgano del Congreso asume esa competencia?",
+      "options": [
+        "La Mesa del Congreso.",
+        "La Junta de Portavoces.",
+        "La Diputación Permanente.",
+        "La Comisión Constitucional."
+      ],
+      "answer": "C",
+      "explanation": "El artículo 78.2 CE atribuye a la Diputación Permanente del Congreso las facultades de los artículos 86 y 116 CE tras la disolución o expiración del mandato. [Bloque I, tema 2, § 1.9](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#19-diputaciones-permanentes-artículo-78-ce)."
+    },
+    {
+      "id": 39,
+      "prompt": "¿Cuál es el mínimo de senadores exigido para constituir un grupo parlamentario en el Senado?",
+      "options": [
+        "6.",
+        "3.",
+        "15.",
+        "10."
+      ],
+      "answer": "D",
+      "explanation": "Para constituir un grupo del Senado hacen falta al menos diez senadores. La regla de disolución de un grupo ya constituido utiliza un umbral diferente. [Art. 27.1 RS](https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830#a27) · [Bloque I, tema 2, § 1.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#17-grupos-parlamentarios)."
+    },
+    {
+      "id": 40,
+      "prompt": "¿Quién acredita con su firma el nombramiento del Defensor del Pueblo?",
+      "options": [
+        "Los presidentes del Congreso y del Senado.",
+        "El presidente del Congreso y el presidente de la Comisión Mixta.",
+        "El Rey y el presidente del Gobierno.",
+        "El presidente del Tribunal Constitucional."
+      ],
+      "answer": "A",
+      "explanation": "Las firmas de los presidentes del Congreso y del Senado acreditan conjuntamente el nombramiento. Este se publica en el BOE. [Art. 4.1 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#acuao) · [Bloque I, tema 2, § 6.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#61-elección-nombramiento-y-mandato-artículos-24-lodp)."
+    },
+    {
+      "id": 41,
+      "prompt": "Se pretende armonizar las disposiciones normativas de las comunidades autónomas por razones de interés general conforme al artículo 150.3 CE. ¿Qué mayoría se exige para apreciar la necesidad de esta medida?",
+      "options": [
+        "Absoluta del Congreso y simple del Senado.",
+        "Absoluta de cada Cámara.",
+        "Tres quintos de cada Cámara.",
+        "Absoluta del Senado, sin votación en el Congreso."
+      ],
+      "answer": "B",
+      "explanation": "La necesidad de dictar una ley de armonización debe ser apreciada por mayoría absoluta de cada Cámara, incluso cuando afecte a materias de competencia autonómica. [Art. 150.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a150) · [Bloque I, tema 2, § 4.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#46-fuentes-del-derecho-y-eficacia-de-las-normas)."
+    },
+    {
+      "id": 42,
+      "prompt": "La aprobación y reforma de los reglamentos de las Cámaras exige, según el artículo 72 CE:",
+      "options": [
+        "Tres quintos de cada Cámara reunida conjuntamente.",
+        "Mayoría simple en una votación final sobre su totalidad.",
+        "Dos tercios de la respectiva Cámara.",
+        "Mayoría absoluta en una votación final sobre su totalidad."
+      ],
+      "answer": "D",
+      "explanation": "Cada Cámara aprueba y reforma su reglamento por mayoría absoluta en una votación final sobre la totalidad del texto. [Art. 72.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a72) · [Bloque I, tema 2, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#15-sesiones-acuerdos-y-control-común-artículos-7280-y-109111-ce)."
+    },
+    {
+      "id": 43,
+      "prompt": "De acuerdo con el artículo 79 CE, para adoptar acuerdos las Cámaras deben estar reunidas reglamentariamente y contar con la asistencia de:",
+      "options": [
+        "Un tercio de sus miembros.",
+        "La mayoría de sus miembros.",
+        "Tres quintos de sus miembros.",
+        "Una cuarta parte de sus miembros."
+      ],
+      "answer": "B",
+      "explanation": "El cuórum de presencia exige que asista la mayoría de los miembros y que la Cámara esté reunida reglamentariamente. La mayoría necesaria para aprobar el acuerdo se determina después. [Art. 79.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a79) · [Bloque I, tema 2, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#15-sesiones-acuerdos-y-control-común-artículos-7280-y-109111-ce)."
+    },
+    {
+      "id": 44,
+      "prompt": "Según el artículo 79 LOTC, el recurso previo de inconstitucionalidad contra el texto definitivo de un proyecto de estatuto de autonomía se interpone en:",
+      "options": [
+        "Tres días desde su publicación en el Boletín Oficial de las Cortes Generales.",
+        "Tres meses desde su publicación en el Boletín Oficial del Estado.",
+        "Veinte días desde la última votación del texto en las Cortes Generales.",
+        "Diez días desde su publicación en el boletín oficial de la comunidad autónoma."
+      ],
+      "answer": "A",
+      "explanation": "El plazo de tres días se cuenta desde la publicación del texto aprobado en el Boletín Oficial de las Cortes Generales. La interposición suspende automáticamente los trámites posteriores. [Art. 79.4 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaynueve) · [Bloque I, tema 2, § 5.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#56-control-previo-de-constitucionalidad)."
+    },
+    {
+      "id": 45,
+      "prompt": "¿En qué situación quedan los funcionarios públicos nombrados magistrados constitucionales respecto de su carrera de origen?",
+      "options": [
+        "Excedencia voluntaria por interés particular.",
+        "Servicios especiales.",
+        "Suspensión firme de funciones.",
+        "Servicio activo ordinario."
+      ],
+      "answer": "B",
+      "explanation": "El nombramiento como magistrado constitucional sitúa al funcionario público en servicios especiales respecto de su carrera de origen. La regla alcanza también a quienes proceden de las carreras judicial y fiscal. [Art. 20 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveinte) · [Bloque I, tema 2, § 5.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#52-estatuto-jurídico-y-cese-artículos-1926-lotc)."
+    },
+    {
+      "id": 46,
+      "prompt": "El Defensor del Pueblo que incurra en incompatibilidad previa al nombramiento debe cesar en ella, antes de tomar posesión, dentro de:",
+      "options": [
+        "Un mes desde su nombramiento.",
+        "Diez días desde su nombramiento.",
+        "Quince días desde su nombramiento.",
+        "Veinte días desde su nombramiento."
+      ],
+      "answer": "B",
+      "explanation": "La persona nombrada dispone de diez días para cesar en la actividad incompatible y debe hacerlo antes de tomar posesión. De incumplirlo, se entiende que no acepta el nombramiento. [Art. 7.2 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aseptimo) · [Bloque I, tema 2, § 6.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#62-estatuto-jurídico-y-cese)."
+    },
+    {
+      "id": 47,
+      "prompt": "Según el artículo 134.7 CE, la Ley de Presupuestos:",
+      "options": [
+        "Puede crear tributos y modificar los existentes cuando lo autorice el Senado.",
+        "Puede crear tributos, pero necesita una ley separada para modificarlos.",
+        "Puede modificar tributos si lo prevé una ley tributaria sustantiva y carece de potestad para crearlos.",
+        "Puede crear o modificar tributos si lo autoriza una ley tributaria sustantiva."
+      ],
+      "answer": "C",
+      "explanation": "La Ley de Presupuestos carece de potestad para crear tributos. La modificación de un tributo existente exige habilitación en una ley tributaria sustantiva. [Art. 134.7 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134) · [Bloque I, tema 2, § 4.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#44-presupuestos-generales-del-estado-artículo-134-ce)."
+    },
+    {
+      "id": 48,
+      "prompt": "¿Cuántas Salas tiene el Tribunal Constitucional y cuántos magistrados integran cada una?",
+      "options": [
+        "Cuatro Salas de tres magistrados.",
+        "Dos Salas de seis magistrados.",
+        "Dos Salas de cinco magistrados.",
+        "Tres Salas de cuatro magistrados."
+      ],
+      "answer": "B",
+      "explanation": "El Tribunal Constitucional cuenta con dos Salas. Cada una está compuesta por seis magistrados nombrados por el Pleno. [Art. 7.1 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo) · [Bloque I, tema 2, § 5.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#53-organización-y-funcionamiento-artículos-615-lotc)."
+    },
+    {
+      "id": 49,
+      "prompt": "Se somete a votación final el conjunto de un proyecto de ley orgánica. Indique la mayoría exigida por el artículo 81.2 CE.",
+      "options": [
+        "Tres quintos del Congreso en votación final.",
+        "Absoluta del Congreso y del Senado en votación conjunta.",
+        "Simple del Congreso en votación final sobre el conjunto.",
+        "Absoluta del Congreso en votación final sobre el conjunto."
+      ],
+      "answer": "D",
+      "explanation": "La aprobación, modificación o derogación de una ley orgánica requiere mayoría absoluta del Congreso en la votación final sobre el proyecto en su conjunto. [Art. 81.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81) · [Bloque I, tema 2, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#43-normas-con-rango-de-ley)."
+    },
+    {
+      "id": 50,
+      "prompt": "El Tribunal Constitucional comunica la impugnación del Gobierno contra una disposición autonómica sin fuerza de ley. Si todavía no ha dictado sentencia, ¿en qué plazo máximo debe decidir si mantiene o levanta la suspensión, según la LOTC?",
+      "options": [
+        "Cinco meses.",
+        "Un año.",
+        "Seis meses.",
+        "Tres meses."
+      ],
+      "answer": "A",
+      "explanation": "La comunicación de la impugnación suspende la disposición o resolución. Los cinco meses son el plazo para decidir sobre la suspensión. Una sentencia anterior hace innecesario ese pronunciamiento separado. [Art. 77 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaysiete) · [Bloque I, tema 2, § 5.8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#58-conflictos-constitucionales-e-impugnaciones-autonómicas)."
+    },
+    {
+      "id": 51,
+      "prompt": "En una circunscripción plurinominal, una candidatura solo participa en la atribución de escaños del Congreso si alcanza el siguiente porcentaje mínimo de votos válidos conforme al artículo 163 LOREG:",
+      "options": [
+        "3 %.",
+        "5 %.",
+        "10 %.",
+        "15 %."
+      ],
+      "answer": "A",
+      "explanation": "El reparto de escaños excluye a las candidaturas que no alcancen el 3 % de los votos válidos emitidos en la circunscripción. El porcentaje se calcula a nivel de circunscripción. [Art. 163.1 LOREG](https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a163) · [Bloque I, tema 2, § 2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#21-distribución-de-escaños-y-elección-arts-162164-loreg)."
+    },
+    {
+      "id": 52,
+      "prompt": "El presidente del Tribunal Constitucional será nombrado por el Rey, a propuesta del Tribunal en Pleno, por:",
+      "options": [
+        "Tres años.",
+        "Nueve años.",
+        "Seis años.",
+        "Cinco años."
+      ],
+      "answer": "A",
+      "explanation": "El Pleno propone a uno de sus miembros para la Presidencia del Tribunal. El Rey lo nombra por tres años. [Art. 160 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a160) · [Art. 9.1 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno) · [Bloque I, tema 2, § 5.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#53-organización-y-funcionamiento-artículos-615-lotc)."
+    },
+    {
+      "id": 53,
+      "prompt": "Transcurridos dos meses desde la interposición del veto del Senado a una ley ordinaria, ¿qué mayoría mínima necesita el Congreso para levantarlo?",
+      "options": [
+        "Mayoría simple.",
+        "Mayoría de dos tercios.",
+        "Mayoría de tres quintos.",
+        "Mayoría absoluta."
+      ],
+      "answer": "A",
+      "explanation": "El Congreso puede superar el veto por mayoría absoluta sin esperar dos meses. Una vez transcurridos dos meses desde el veto, basta con mayoría simple. [Art. 90.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90) · [Bloque I, tema 2, § 4.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#42-procedimiento-legislativo-ordinario-artículos-8891-ce)."
+    },
+    {
+      "id": 54,
+      "prompt": "¿Cuál de las siguientes funciones NO corresponde al Tribunal Constitucional?",
+      "options": [
+        "Resolver recursos de amparo constitucional.",
+        "Resolver recursos de casación civil contra sentencias de las audiencias provinciales.",
+        "Resolver recursos de inconstitucionalidad.",
+        "Resolver conflictos de competencia entre el Estado y las comunidades autónomas."
+      ],
+      "answer": "B",
+      "explanation": "El Tribunal Constitucional realiza el control de constitucionalidad y conoce del amparo y los conflictos constitucionales. La casación civil se encuadra en la jurisdicción ordinaria. [Art. 161.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161) · [Bloque I, tema 2, § 5.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#54-atribuciones-artículos-161165-ce-y-2-lotc)."
+    },
+    {
+      "id": 55,
+      "prompt": "¿Cuántos diputados se requieren, con carácter ordinario, para constituir un grupo parlamentario en el Congreso?",
+      "options": [
+        "20.",
+        "25.",
+        "15.",
+        "10."
+      ],
+      "answer": "C",
+      "explanation": "La regla ordinaria exige quince diputados. El reglamento admite también grupos con al menos cinco diputados si se cumplen los requisitos electorales previstos. [Art. 23.1 RCD](https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art23) · [Bloque I, tema 2, § 1.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#17-grupos-parlamentarios)."
+    },
+    {
+      "id": 56,
+      "prompt": "¿Cuál de estos derechos NO es susceptible de recurso de amparo constitucional por sí mismo?",
+      "options": [
+        "Igualdad ante la ley del artículo 14 CE.",
+        "Derecho de reunión del artículo 21 CE.",
+        "Derecho a la vivienda del artículo 47 CE.",
+        "Objeción de conciencia del artículo 30.2 CE."
+      ],
+      "answer": "C",
+      "explanation": "La vivienda se regula entre los principios rectores del capítulo III. El derecho del artículo 47 por sí mismo queda fuera del ámbito del amparo constitucional. [Art. 47 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a47) · [Art. 53.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53) · [Art. 41.1 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentayuno) · [Bloque I, tema 2, § 5.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#57-recurso-de-amparo-constitucional)."
+    },
+    {
+      "id": 57,
+      "prompt": "Se abre una causa penal contra un diputado en ejercicio. ¿A cuál de los siguientes órganos corresponde conocer de ella según el artículo 71.3 CE?",
+      "options": [
+        "Sala de lo Contencioso-Administrativo del Tribunal Supremo.",
+        "Pleno del Tribunal Constitucional.",
+        "Sala de lo Penal de la Audiencia Nacional.",
+        "Sala de lo Penal del Tribunal Supremo."
+      ],
+      "answer": "D",
+      "explanation": "El aforamiento penal de diputados y senadores atribuye sus causas a la Sala de lo Penal del Tribunal Supremo. Se trata de la regla de competencia judicial, distinta de la inmunidad. [Art. 71.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a71) · [Bloque I, tema 2, § 1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#13-estatuto-de-diputados-y-senadores-artículos-67-70-y-71-ce)."
+    },
+    {
+      "id": 58,
+      "prompt": "¿Cuál de las siguientes materias NO puede delegar el Pleno en una comisión legislativa permanente según el artículo 75.3 CE?",
+      "options": [
+        "La aprobación de una ley ordinaria sobre una materia no exceptuada.",
+        "La aprobación de una ley orgánica.",
+        "La tramitación de una ley ordinaria sobre materia delegable.",
+        "La aprobación de una ley ordinaria de organización administrativa no reservada."
+      ],
+      "answer": "B",
+      "explanation": "La aprobación de leyes orgánicas está expresamente excluida de la delegación legislativa del Pleno en una comisión permanente. [Art. 75.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a75) · [Bloque I, tema 2, § 1.8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#18-comisiones-y-ponencias-artículos-7576-ce)."
+    },
+    {
+      "id": 59,
+      "prompt": "De los siguientes órganos, señale el que puede ser parte de un conflicto de atribuciones conforme al artículo 59.3 LOTC.",
+      "options": [
+        "El Consejo de Estado.",
+        "El Ministerio Fiscal.",
+        "El Tribunal de Cuentas.",
+        "El Consejo General del Poder Judicial."
+      ],
+      "answer": "D",
+      "explanation": "El Consejo General del Poder Judicial puede intervenir en los conflictos de atribuciones entre los órganos constitucionales que la LOTC enumera. Estos incluyen también al Gobierno, el Congreso y el Senado. [Art. 59.3 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuentaynueve) · [Art. 73.1 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaytres) · [Bloque I, tema 2, § 5.8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#58-conflictos-constitucionales-e-impugnaciones-autonómicas)."
+    },
+    {
+      "id": 60,
+      "prompt": "En el procedimiento ordinario de reforma constitucional del artículo 167 CE, ¿qué fracción de los miembros de cualquiera de las Cámaras puede solicitar referéndum dentro de los quince días siguientes a la aprobación?",
+      "options": [
+        "Un tercio.",
+        "Una décima parte.",
+        "Una cuarta parte.",
+        "Una quinta parte."
+      ],
+      "answer": "B",
+      "explanation": "Una décima parte de los miembros de cualquiera de las Cámaras puede solicitar la ratificación en referéndum. Debe hacerlo dentro de los quince días siguientes a la aprobación de la reforma. [Art. 167.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167) · [Bloque I, tema 2, § 4.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#45-tratados-internacionales-y-reforma-constitucional)."
+    },
+    {
+      "id": 61,
+      "prompt": "Según el Reglamento del Congreso, ¿cuántos grupos parlamentarios pueden pedir, como mínimo, la convocatoria de su Diputación Permanente?",
+      "options": [
+        "Dos.",
+        "Tres.",
+        "Cuatro.",
+        "Cinco."
+      ],
+      "answer": "A",
+      "explanation": "La Presidencia convoca la Diputación Permanente por iniciativa propia o a petición de dos grupos parlamentarios o de una quinta parte de sus miembros, conforme al artículo 56.4 del Reglamento del Congreso. [Bloque I, tema 2, § 1.9](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#19-diputaciones-permanentes-artículo-78-ce)."
+    },
+    {
+      "id": 62,
+      "prompt": "Declarada la vacante, el procedimiento para nombrar nuevo Defensor del Pueblo debe iniciarse en un plazo máximo de:",
+      "options": [
+        "Un mes.",
+        "Dos meses.",
+        "Quince días.",
+        "Tres meses."
+      ],
+      "answer": "A",
+      "explanation": "Desde que se declara la vacante, la ley da un mes como máximo para iniciar el procedimiento de nombramiento. Ese plazo se refiere al inicio del procedimiento. [Art. 5.3 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aquinto) · [Bloque I, tema 2, § 6.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#62-estatuto-jurídico-y-cese)."
+    },
+    {
+      "id": 63,
+      "prompt": "¿Cuál es la duración del mandato de los magistrados del Tribunal Constitucional y su renovación ordinaria?",
+      "options": [
+        "Nueve años; por tercios cada tres.",
+        "Nueve años; por mitades cada cuatro.",
+        "Seis años; por mitades cada tres.",
+        "Doce años; por tercios cada cuatro."
+      ],
+      "answer": "A",
+      "explanation": "Cada mandato ordinario dura nueve años. La renovación por tercios cada tres años permite escalonar los nombramientos. [Art. 159.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159) · [Bloque I, tema 2, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#51-composición-designación-y-mandato-artículo-159-ce)."
+    },
+    {
+      "id": 64,
+      "prompt": "Según el artículo 73.2 CE, ¿quién NO puede solicitar por sí solo una sesión extraordinaria de las Cámaras?",
+      "options": [
+        "La mayoría absoluta de los miembros de cualquiera de las Cámaras.",
+        "La Diputación Permanente.",
+        "Una décima parte de los miembros de la Cámara.",
+        "El Gobierno."
+      ],
+      "answer": "C",
+      "explanation": "Una décima parte de los miembros no alcanza el umbral para solicitar por sí sola la sesión extraordinaria. Pueden solicitarla el Gobierno, la Diputación Permanente o la mayoría absoluta de los miembros de la Cámara. [Art. 73.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a73) · [Bloque I, tema 2, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#15-sesiones-acuerdos-y-control-común-artículos-7280-y-109111-ce)."
+    },
+    {
+      "id": 65,
+      "prompt": "De acuerdo con el artículo 162 LOREG, la representación mínima inicial de cada provincia en el Congreso es de:",
+      "options": [
+        "Cuatro diputados.",
+        "Un diputado.",
+        "Tres diputados.",
+        "Dos diputados."
+      ],
+      "answer": "D",
+      "explanation": "Cada provincia recibe un mínimo inicial de dos diputados. Los restantes escaños provinciales se distribuyen en proporción a la población, una vez asignados los de Ceuta y Melilla. [Art. 162.2 LOREG](https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a162) · [Bloque I, tema 2, § 2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#21-distribución-de-escaños-y-elección-arts-162164-loreg)."
+    },
+    {
+      "id": 66,
+      "prompt": "Señale la materia excluida de la iniciativa legislativa popular según el artículo 87.3 CE:",
+      "options": [
+        "La regulación ordinaria de instalaciones deportivas.",
+        "La regulación ordinaria de archivos administrativos.",
+        "La materia tributaria.",
+        "La regulación ordinaria de transportes no reservada."
+      ],
+      "answer": "C",
+      "explanation": "La Constitución excluye la materia tributaria de la iniciativa legislativa popular. El mismo precepto excluye las materias propias de ley orgánica, las internacionales y la prerrogativa de gracia. [Art. 87.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87) · [Bloque I, tema 2, § 4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#41-iniciativa-legislativa-artículo-87-ce)."
+    },
+    {
+      "id": 67,
+      "prompt": "El artículo 67.1 CE impide acumular un acta de una asamblea autonómica con la de:",
+      "options": [
+        "Diputado provincial.",
+        "Senador en cualquier supuesto.",
+        "Diputado del Congreso.",
+        "Concejal."
+      ],
+      "answer": "C",
+      "explanation": "La prohibición de acumular un acta de asamblea autonómica se refiere al escaño de diputado del Congreso. El artículo regula también, por separado, la incompatibilidad entre ambas Cámaras. [Art. 67.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a67) · [Bloque I, tema 2, § 1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#13-estatuto-de-diputados-y-senadores-artículos-67-70-y-71-ce)."
+    },
+    {
+      "id": 68,
+      "prompt": "Entre las siguientes atribuciones, identifique la que corresponde al Senado y no al Congreso.",
+      "options": [
+        "Aprobar una moción de censura.",
+        "Otorgar la confianza parlamentaria al candidato a presidente del Gobierno.",
+        "Convalidar decretos-leyes.",
+        "Autorizar por mayoría absoluta las medidas del artículo 155 CE."
+      ],
+      "answer": "D",
+      "explanation": "El Gobierno necesita la aprobación del Senado por mayoría absoluta para adoptar las medidas del artículo 155. El precepto atribuye la autorización a esa Cámara. [Art. 155.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a155) · [Bloque I, tema 2, § 3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#32-atribuciones-propias)."
+    },
+    {
+      "id": 69,
+      "prompt": "¿Cuál es la duración del mandato del Defensor del Pueblo?",
+      "options": [
+        "Seis años.",
+        "Cinco años.",
+        "Nueve años.",
+        "Cuatro años."
+      ],
+      "answer": "B",
+      "explanation": "Las Cortes eligen al Defensor del Pueblo por un mandato de cinco años. Su duración se fija en la ley orgánica de la institución. [Art. 2.1 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asegundo) · [Bloque I, tema 2, § 6.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#61-elección-nombramiento-y-mandato-artículos-24-lodp)."
+    },
+    {
+      "id": 70,
+      "prompt": "Señale la afirmación INCORRECTA respecto de las sentencias del Tribunal Constitucional:",
+      "options": [
+        "Las que declaran la inconstitucionalidad de una ley tienen efectos generales.",
+        "Se publican en el BOE con los votos particulares, si los hubiere.",
+        "Contra ellas cabe recurso de casación ante el Tribunal Supremo.",
+        "No cabe recurso contra ellas, sin perjuicio de la aclaración legalmente prevista."
+      ],
+      "answer": "C",
+      "explanation": "Las sentencias del Tribunal Constitucional no admiten recurso, por lo que no cabe casación ante el Tribunal Supremo. La LOTC permite solicitar su aclaración. [Art. 164.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a164) · [Art. 93.1 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoventaytres) · [Bloque I, tema 2, § 5.9](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#59-resoluciones-y-efectos-artículo-164-ce)."
+    },
+    {
+      "id": 71,
+      "prompt": "Conforme al artículo 69.3 CE, en Gran Canaria, Mallorca y Tenerife se eligen:",
+      "options": [
+        "Cuatro senadores por isla.",
+        "Tres senadores por isla.",
+        "Dos senadores por isla.",
+        "Un senador por isla."
+      ],
+      "answer": "B",
+      "explanation": "La Constitución asigna tres senadores a cada una de las islas de Gran Canaria, Mallorca y Tenerife. Cada isla constituye una circunscripción senatorial. [Art. 69.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69) · [Bloque I, tema 2, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#31-distribución-de-escaños-y-elección-art-69-ce-y-arts-165166-loreg)."
+    },
+    {
+      "id": 72,
+      "prompt": "El plazo de amparo contra actuaciones administrativas, una vez agotada la vía judicial procedente, según el artículo 43 LOTC, es de:",
+      "options": [
+        "Diez días.",
+        "Treinta días.",
+        "Tres meses.",
+        "Veinte días."
+      ],
+      "answer": "D",
+      "explanation": "Tras agotar la vía judicial procedente frente a la actuación administrativa, el amparo debe interponerse en veinte días desde la notificación de la resolución judicial recaída. [Art. 43.1 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaytres) · [Art. 43.2 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaytres) · [Bloque I, tema 2, § 5.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#57-recurso-de-amparo-constitucional)."
+    },
+    {
+      "id": 73,
+      "prompt": "¿Cuántos senadores se eligen por sufragio directo en cada provincia no insular?",
+      "options": [
+        "Tres.",
+        "Dos.",
+        "Cuatro.",
+        "Cinco."
+      ],
+      "answer": "C",
+      "explanation": "En las provincias no insulares se eligen cuatro senadores por sufragio directo. La designación autonómica se añade de acuerdo con su propia regla. [Art. 69.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69) · [Bloque I, tema 2, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#31-distribución-de-escaños-y-elección-art-69-ce-y-arts-165166-loreg)."
+    },
+    {
+      "id": 74,
+      "prompt": "Las peticiones dirigidas a las Cámaras, según el artículo 77 CE:",
+      "options": [
+        "Se presentan mediante comparecencia oral ante la Mesa.",
+        "Requieren autorización del juez competente.",
+        "Se admiten las peticiones individuales y se excluyen las colectivas.",
+        "Se presentan por escrito, sin presentación directa mediante manifestaciones."
+      ],
+      "answer": "D",
+      "explanation": "Las Cámaras pueden recibir peticiones individuales y colectivas por escrito. Está prohibido presentarlas directamente mediante manifestaciones ciudadanas. [Art. 77.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a77) · [Bloque I, tema 2, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#15-sesiones-acuerdos-y-control-común-artículos-7280-y-109111-ce)."
+    },
+    {
+      "id": 75,
+      "prompt": "Con carácter general, el plazo para interponer recurso de inconstitucionalidad desde la publicación de la norma es de:",
+      "options": [
+        "Dos meses.",
+        "Tres meses.",
+        "Un mes.",
+        "Seis meses."
+      ],
+      "answer": "B",
+      "explanation": "El plazo ordinario de interposición del recurso de inconstitucionalidad es de tres meses contados desde la publicación oficial de la norma impugnada. [Art. 33.1 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaytres) · [Bloque I, tema 2, § 5.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#55-control-de-constitucionalidad-de-las-leyes)."
+    },
+    {
+      "id": 76,
+      "prompt": "Una persona presenta demanda de amparo. Según los artículos 49 y 50 LOTC, señale el requisito que debe justificar en esa demanda.",
+      "options": [
+        "La autorización del Defensor del Pueblo.",
+        "La especial trascendencia constitucional del recurso.",
+        "La existencia de una condena penal como requisito previo.",
+        "La previa interposición de un recurso de inconstitucionalidad."
+      ],
+      "answer": "B",
+      "explanation": "La demanda debe justificar expresamente la especial trascendencia constitucional. El Tribunal la valora en la fase de admisión con arreglo a los criterios de la LOTC. [Art. 49.1 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaynueve) · [Art. 50.1 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuenta) · [Bloque I, tema 2, § 5.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#57-recurso-de-amparo-constitucional)."
+    },
+    {
+      "id": 77,
+      "prompt": "El planteamiento de una cuestión de inconstitucionalidad produce, con carácter general:",
+      "options": [
+        "Da por terminado el proceso de origen y transfiere el litigio al Tribunal Constitucional.",
+        "Deja sin efecto la norma cuestionada hasta que recaiga la sentencia constitucional.",
+        "Suspende el proceso de origen en los términos del artículo 35.3 LOTC.",
+        "Suspende la eficacia de la ley cuestionada para todos los órganos judiciales."
+      ],
+      "answer": "C",
+      "explanation": "El planteamiento suspende provisionalmente el proceso judicial de origen hasta la decisión sobre admisión. Si la cuestión se admite, la suspensión del proceso se mantiene hasta su resolución definitiva. [Art. 35.3 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco) · [Bloque I, tema 2, § 5.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#55-control-de-constitucionalidad-de-las-leyes)."
+    },
+    {
+      "id": 78,
+      "prompt": "Para elegir al Defensor del Pueblo en la primera propuesta de candidatura, conforme al artículo 2.4 de la Ley Orgánica 3/1981, se exige:",
+      "options": [
+        "Dos tercios de cada Cámara.",
+        "Tres quintos del Congreso y ratificación por tres quintos del Senado.",
+        "Mayoría absoluta del Congreso y tres quintos del Senado.",
+        "Tres quintos del Congreso y mayoría absoluta del Senado."
+      ],
+      "answer": "B",
+      "explanation": "En la primera propuesta, el Congreso ha de elegir al candidato por tres quintos de sus miembros. El Senado debe ratificar la elección con la misma mayoría en un máximo de veinte días. [Art. 2.4 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asegundo) · [Bloque I, tema 2, § 6.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#61-elección-nombramiento-y-mandato-artículos-24-lodp)."
+    },
+    {
+      "id": 79,
+      "prompt": "La Junta de Portavoces del Congreso adopta sus decisiones mediante:",
+      "options": [
+        "Un voto por grupo sin ponderación.",
+        "Votación directa de todos los diputados.",
+        "Voto exclusivo de los miembros de la Mesa.",
+        "Voto ponderado."
+      ],
+      "answer": "D",
+      "explanation": "La Junta de Portavoces decide mediante voto ponderado. El peso de cada portavoz refleja el número de diputados de su grupo. [Art. 39.4 RCD](https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art39) · [Bloque I, tema 2, § 1.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#16-organización-interna)."
+    },
+    {
+      "id": 80,
+      "prompt": "El plazo para presentar una queja al Defensor del Pueblo, contado desde que la persona conoció los hechos, es de:",
+      "options": [
+        "Un año.",
+        "Dos años.",
+        "Tres meses.",
+        "Seis meses."
+      ],
+      "answer": "A",
+      "explanation": "El plazo máximo para presentar una queja es de un año. Se cuenta desde que la persona tiene conocimiento de los hechos. [Art. 15.1 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aquince) · [Bloque I, tema 2, § 6.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#65-quejas-presentación-tramitación-y-resolución-artículos-926-lodp)."
+    },
+    {
+      "id": 81,
+      "prompt": "El plazo de amparo contra actos parlamentarios firmes sin valor de ley, según el artículo 42 LOTC, es de:",
+      "options": [
+        "Tres meses.",
+        "Dos meses.",
+        "Treinta días.",
+        "Veinte días."
+      ],
+      "answer": "A",
+      "explanation": "El amparo frente a decisiones o actos parlamentarios sin valor de ley puede interponerse durante los tres meses siguientes a su firmeza conforme a las normas internas de la Cámara o asamblea. [Art. 42 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaydos) · [Bloque I, tema 2, § 5.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#57-recurso-de-amparo-constitucional)."
+    },
+    {
+      "id": 82,
+      "prompt": "El plazo excepcional del artículo 33.2 LOTC, cuando concurren los requisitos de negociación bilateral y publicidad, es de:",
+      "options": [
+        "Cinco meses.",
+        "Nueve meses.",
+        "Seis meses.",
+        "Doce meses."
+      ],
+      "answer": "B",
+      "explanation": "El plazo puede ampliarse a nueve meses para el presidente del Gobierno y los ejecutivos autonómicos si se cumplen los requisitos de negociación en la comisión bilateral y de comunicación y publicidad del acuerdo. [Art. 33.2 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaytres) · [Bloque I, tema 2, § 5.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#55-control-de-constitucionalidad-de-las-leyes)."
+    },
+    {
+      "id": 83,
+      "prompt": "La LOREG fija el número de diputados del Congreso en:",
+      "options": [
+        "400.",
+        "350.",
+        "300.",
+        "375."
+      ],
+      "answer": "B",
+      "explanation": "La LOREG concreta en 350 el número de diputados. La cifra se encuentra dentro del intervalo constitucional de 300 a 400. [Art. 162.1 LOREG](https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a162) · [Art. 68.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68) · [Bloque I, tema 2, § 2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#21-distribución-de-escaños-y-elección-arts-162164-loreg)."
+    },
+    {
+      "id": 84,
+      "prompt": "Con la composición completa del Tribunal Constitucional, ¿cuántos magistrados deben estar presentes como mínimo para que el Pleno adopte acuerdos según el artículo 14 LOTC?",
+      "options": [
+        "Ocho.",
+        "Nueve.",
+        "Siete.",
+        "Seis."
+      ],
+      "answer": "A",
+      "explanation": "El Pleno necesita la presencia de dos tercios de los magistrados que lo integran en cada momento. Con doce miembros, el cuórum es de ocho. [Art. 14 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acatorce) · [Bloque I, tema 2, § 5.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#53-organización-y-funcionamiento-artículos-615-lotc)."
+    },
+    {
+      "id": 85,
+      "prompt": "El mandato de los diputados termina, conforme al artículo 68 CE:",
+      "options": [
+        "Cuatro años después de la constitución de la Cámara, incluso tras su disolución anticipada.",
+        "El día de la constitución de las nuevas Cortes en cualquier supuesto.",
+        "Cinco años después de su elección o el día de las nuevas elecciones.",
+        "Cuatro años después de su elección o el día de la disolución de la Cámara."
+      ],
+      "answer": "D",
+      "explanation": "El mandato ordinario termina cuatro años después de la elección. La disolución del Congreso lo extingue el día en que se produce. [Art. 68.4 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68) · [Bloque I, tema 2, § 1.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#12-composición-elección-y-mandato)."
+    },
+    {
+      "id": 86,
+      "prompt": "Se promulga un decreto-ley. Indique el órgano que debe pronunciarse sobre su convalidación o derogación dentro de los treinta días siguientes.",
+      "options": [
+        "Comisión Mixta Congreso-Senado.",
+        "Senado.",
+        "Ambas Cámaras en sesión conjunta.",
+        "Congreso de los Diputados."
+      ],
+      "answer": "D",
+      "explanation": "El decreto-ley se somete al Congreso para que se pronuncie expresamente sobre su convalidación o derogación. El plazo de treinta días comienza con su promulgación. [Art. 86.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86) · [Bloque I, tema 2, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#43-normas-con-rango-de-ley)."
+    },
+    {
+      "id": 87,
+      "prompt": "Un diputado es requerido para responder jurídicamente por las opiniones que manifestó durante una intervención en el ejercicio de su función parlamentaria. Identifique la prerrogativa aplicable a dichas opiniones.",
+      "options": [
+        "Inviolabilidad.",
+        "Aforamiento.",
+        "Inmunidad.",
+        "Indemnidad presupuestaria."
+      ],
+      "answer": "A",
+      "explanation": "La inviolabilidad protege las opiniones manifestadas durante el ejercicio de la función parlamentaria. La inmunidad regula supuestos distintos, como la detención y el procesamiento. [Art. 71.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a71) · [Bloque I, tema 2, § 1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#13-estatuto-de-diputados-y-senadores-artículos-67-70-y-71-ce)."
+    },
+    {
+      "id": 88,
+      "prompt": "El Defensor del Pueblo está examinando una queja cuando la persona interesada interpone un recurso judicial sobre el mismo asunto. Según la LO 3/1981, ¿cómo debe actuar?",
+      "options": [
+        "Continuar el examen individual hasta que el tribunal admita el recurso.",
+        "Suspender el examen individual y mantener, si procede, la investigación de los problemas generales.",
+        "Archivar tanto el examen individual como la investigación sobre los problemas generales.",
+        "Suspender los plazos del recurso judicial y continuar el examen individual."
+      ],
+      "answer": "B",
+      "explanation": "La interposición de la demanda o recurso impide continuar el examen individual. El Defensor puede investigar los problemas generales y vela por que la Administración resuelva las peticiones y recursos en tiempo y forma. [Art. 17.2 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecisiete) · [Bloque I, tema 2, § 6.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#65-quejas-presentación-tramitación-y-resolución-artículos-926-lodp)."
+    },
+    {
+      "id": 89,
+      "prompt": "Según el artículo 44 LOTC, el plazo de amparo frente a actos u omisiones judiciales es de:",
+      "options": [
+        "Tres meses.",
+        "Treinta días.",
+        "Veinte días.",
+        "Quince días."
+      ],
+      "answer": "B",
+      "explanation": "El plazo de treinta días del amparo por actos u omisiones judiciales se cuenta desde la notificación de la resolución recaída en el proceso judicial. [Art. 44.2 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaycuatro) · [Bloque I, tema 2, § 5.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#57-recurso-de-amparo-constitucional)."
+    },
+    {
+      "id": 90,
+      "prompt": "Según el artículo 66 CE, señale la función que NO corresponde a las Cortes Generales:",
+      "options": [
+        "Aprobar los Presupuestos Generales del Estado.",
+        "Controlar la acción del Gobierno.",
+        "Dirigir la política interior y exterior.",
+        "Ejercer la potestad legislativa del Estado."
+      ],
+      "answer": "C",
+      "explanation": "La dirección de la política interior y exterior corresponde al Gobierno. Las Cortes ejercen la potestad legislativa, aprueban los Presupuestos y controlan la acción del Gobierno. [Art. 66.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66) · [Art. 97 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97) · [Bloque I, tema 2, § 1.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#11-funciones-constitucionales-artículo-66-ce)."
+    },
+    {
+      "id": 91,
+      "prompt": "¿Cuáles son los períodos ordinarios de sesiones de las Cámaras?",
+      "options": [
+        "Septiembre a enero y marzo a junio.",
+        "Septiembre a diciembre y enero a junio.",
+        "Octubre a diciembre y enero a julio.",
+        "Septiembre a diciembre y febrero a junio."
+      ],
+      "answer": "D",
+      "explanation": "El primer período ordinario dura de septiembre a diciembre. El segundo va de febrero a junio. [Art. 73.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a73) · [Bloque I, tema 2, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#15-sesiones-acuerdos-y-control-común-artículos-7280-y-109111-ce)."
+    },
+    {
+      "id": 92,
+      "prompt": "En la elección del Defensor del Pueblo, si no se alcanzan las mayorías de la primera propuesta, ¿qué mayorías requieren las propuestas sucesivas?",
+      "options": [
+        "Tres quintos de ambas Cámaras.",
+        "Tres quintos del Congreso y mayoría absoluta del Senado.",
+        "Mayoría absoluta del Congreso y tres quintos del Senado.",
+        "Mayoría simple de ambas Cámaras."
+      ],
+      "answer": "B",
+      "explanation": "En las propuestas sucesivas se mantienen los tres quintos del Congreso. El requisito del Senado se reduce a la mayoría absoluta. [Art. 2.5 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asegundo) · [Bloque I, tema 2, § 6.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#61-elección-nombramiento-y-mandato-artículos-24-lodp)."
+    },
+    {
+      "id": 93,
+      "prompt": "¿Cuál de los siguientes sujetos está legitimado constitucionalmente para interponer recurso de amparo?",
+      "options": [
+        "El Ministerio Fiscal en el ejercicio de sus funciones.",
+        "Los gobiernos autonómicos por su condición de órganos ejecutivos.",
+        "Cincuenta diputados en atención a su condición parlamentaria.",
+        "El presidente del Gobierno en virtud de su cargo."
+      ],
+      "answer": "A",
+      "explanation": "El Ministerio Fiscal figura expresamente entre los legitimados para interponer amparo constitucional. El Defensor del Pueblo también tiene legitimación. [Art. 162.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162) · [Art. 46.1 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentayseis) · [Bloque I, tema 2, § 5.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#57-recurso-de-amparo-constitucional)."
+    },
+    {
+      "id": 94,
+      "prompt": "El plazo ordinario del Senado para oponer veto o introducir enmiendas a un proyecto de ley aprobado por el Congreso es de:",
+      "options": [
+        "Tres meses desde la recepción del texto.",
+        "Veinte días naturales.",
+        "Dos meses desde la recepción del texto.",
+        "Un mes desde la recepción del texto."
+      ],
+      "answer": "C",
+      "explanation": "El Senado dispone ordinariamente de dos meses desde que recibe el texto aprobado por el Congreso. Dentro de ese plazo puede oponer un veto o introducir enmiendas. [Art. 90.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90) · [Bloque I, tema 2, § 4.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#42-procedimiento-legislativo-ordinario-artículos-8891-ce)."
+    },
+    {
+      "id": 95,
+      "prompt": "Seleccione la composición correcta de la Mesa del Senado.",
+      "options": [
+        "Presidencia, dos vicepresidencias y dos secretarías.",
+        "Presidencia, dos vicepresidencias y cuatro secretarías.",
+        "Presidencia, cuatro vicepresidencias y cuatro secretarías.",
+        "Presidencia, cuatro vicepresidencias y dos secretarías."
+      ],
+      "answer": "B",
+      "explanation": "La Mesa del Senado tiene siete integrantes, con una Presidencia, dos Vicepresidencias y cuatro Secretarías. [Art. 5.1 RS](https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830#a5) · [Bloque I, tema 2, § 1.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#16-organización-interna)."
+    },
+    {
+      "id": 96,
+      "prompt": "La delegación legislativa para elaborar un texto articulado debe otorgarse mediante:",
+      "options": [
+        "Ley ordinaria de refundición.",
+        "Ley orgánica.",
+        "Decreto-ley.",
+        "Ley de bases."
+      ],
+      "answer": "D",
+      "explanation": "La elaboración de un texto articulado requiere una ley de bases. Cuando el encargo consiste en refundir varios textos legales en uno, la delegación se hace mediante ley ordinaria. [Art. 82.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82) · [Bloque I, tema 2, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#43-normas-con-rango-de-ley)."
+    },
+    {
+      "id": 97,
+      "prompt": "¿Cuántas firmas acreditadas exige como mínimo la iniciativa legislativa popular?",
+      "options": [
+        "500.000.",
+        "300.000.",
+        "100.000.",
+        "1.000.000."
+      ],
+      "answer": "A",
+      "explanation": "La iniciativa legislativa popular exige acreditar al menos 500.000 firmas. Además, debe referirse a una materia en la que se admita esta forma de iniciativa. [Art. 87.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87) · [Bloque I, tema 2, § 4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#41-iniciativa-legislativa-artículo-87-ce)."
+    },
+    {
+      "id": 98,
+      "prompt": "El Defensor del Pueblo recibe una queja anónima. Indique cómo debe proceder.",
+      "options": [
+        "Trasladarla al Tribunal Constitucional para que resuelva la admisión.",
+        "Admitir la queja si se refiere a una irregularidad administrativa.",
+        "Suspender la actuación administrativa hasta comprobar los hechos denunciados.",
+        "Rechazar la queja por el carácter anónimo de la presentación."
+      ],
+      "answer": "D",
+      "explanation": "La ley dispone que el Defensor del Pueblo rechace las quejas anónimas. Para las quejas carentes de fundamento, el mismo precepto prevé una facultad de rechazo. [Art. 17.1 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecisiete) · [Bloque I, tema 2, § 6.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#65-quejas-presentación-tramitación-y-resolución-artículos-926-lodp)."
+    },
+    {
+      "id": 99,
+      "prompt": "Según el artículo 5 LODP, ¿quién declara la vacante del Defensor del Pueblo por expiración de su mandato?",
+      "options": [
+        "El Rey.",
+        "El presidente del Senado.",
+        "El presidente del Congreso.",
+        "La Comisión Mixta."
+      ],
+      "answer": "C",
+      "explanation": "La expiración del mandato es uno de los supuestos en los que la Presidencia del Congreso declara la vacante. La incapacidad, por ejemplo, exige una decisión de ambas Cámaras. [Art. 5.2 LODP](https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aquinto) · [Bloque I, tema 2, § 6.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#62-estatuto-jurídico-y-cese)."
+    },
+    {
+      "id": 100,
+      "prompt": "Indique el reparto correcto, por órgano proponente, de los doce nombramientos de magistrados del Tribunal Constitucional.",
+      "options": [
+        "Cuatro Congreso, cuatro Senado, dos Gobierno y dos CGPJ.",
+        "Cuatro Congreso, dos Senado, dos Gobierno y cuatro CGPJ.",
+        "Cuatro Congreso, cuatro Senado, tres Gobierno y uno CGPJ.",
+        "Seis Congreso, dos Senado, dos Gobierno y dos CGPJ."
+      ],
+      "answer": "A",
+      "explanation": "El reparto de propuestas es de cuatro magistrados por el Congreso, cuatro por el Senado, dos por el Gobierno y dos por el Consejo General del Poder Judicial. El nombramiento corresponde al Rey en todos los casos. [Art. 159.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159) · [Bloque I, tema 2, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#51-composición-designación-y-mandato-artículo-159-ce)."
+    },
+    {
+      "id": 101,
+      "prompt": "Según el artículo 159 de la Constitución Española, el Tribunal Constitucional se compone de:",
+      "options": [
+        "Doce miembros nombrados por el Rey; de ellos, tres serán a propuesta del Congreso por mayoría de tres quintos de sus miembros.",
+        "Doce miembros nombrados por el Rey; de ellos, cuatro serán a propuesta del Congreso por mayoría de tres quintos de sus miembros.",
+        "Dieciséis miembros nombrados por el Rey; de ellos, cuatro serán a propuesta del Congreso por mayoría de tres quintos de sus miembros.",
+        "Dieciséis miembros nombrados por el Rey; de ellos, tres serán a propuesta del Congreso por mayoría de tres quintos de sus miembros."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 3
+      },
+      "explanation": "El TC tiene doce miembros: cuatro propuestos por Congreso, cuatro por Senado, dos por Gobierno y dos por CGPJ; las Cámaras requieren tres quintos. [Bloque I, tema 2, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#51-composición-designación-y-mandato-artículo-159-ce)"
+    },
+    {
+      "id": 102,
+      "prompt": "Según el artículo 68 de la Constitución Española, indique de cuántos diputados se compone el Congreso:",
+      "options": [
+        "De un mínimo de 250 y de un máximo de 350.",
+        "De un mínimo de 300 y de un máximo de 400.",
+        "De un mínimo de 300 y de un máximo de 350.",
+        "De un mínimo de 350 y de un máximo de 400."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 4
+      },
+      "explanation": "El art. 68.1 CE fija el intervalo constitucional; la legislación electoral concreta 350 diputados. [Bloque I, tema 2, § 2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#21-distribución-de-escaños-y-elección-arts-162164-loreg)"
+    },
+    {
+      "id": 103,
+      "prompt": "Según el artículo 68 de la CE, ¿cuál es la circunscripción electoral en nuestro sistema electoral?",
+      "options": [
+        "La provincia.",
+        "El municipio.",
+        "La Comunidad Autónoma.",
+        "Distrito Municipal."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 3
+      },
+      "explanation": "La provincia es la circunscripción electoral del Congreso; Ceuta y Melilla eligen un diputado cada una. [Bloque I, tema 2, § 2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#2-el-congreso-de-los-diputados)"
+    },
+    {
+      "id": 104,
+      "prompt": "De acuerdo con el artículo 78 de la CE, expirado el mandato de las Cortes Generales o en caso de disolución de las mismas, las Diputaciones Permanentes seguirán ejerciendo sus funciones hasta:",
+      "options": [
+        "La celebración de las elecciones.",
+        "La proclamación de los resultados electorales definitivos.",
+        "La elección de los nuevos presidentes de cada una de las Cámaras de las Cortes Generales.",
+        "La constitución de las nuevas Cortes Generales."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 5
+      },
+      "explanation": "Las Diputaciones Permanentes garantizan continuidad hasta que se constituyen las nuevas Cámaras. [Bloque I, tema 2, § 1.9](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#19-diputaciones-permanentes-artículo-78-ce)"
+    },
+    {
+      "id": 105,
+      "prompt": "La CE regula la institución del Defensor del Pueblo como:",
+      "options": [
+        "Alto comisionado del Congreso de los Diputados.",
+        "Alto comisionado de las Cortes Generales.",
+        "Alto comisionado del Poder judicial.",
+        "Alto comisionado del Gobierno de la nación."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 19
+      },
+      "explanation": "El artículo 54 CE atribuye al Defensor del Pueblo la condición de alto comisionado de las Cortes, para defender los derechos del título I. [Bloque I, tema 2, § 6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#6-el-defensor-del-pueblo)"
+    },
+    {
+      "id": 106,
+      "prompt": "¿Quién puede ser elegido Defensor del Pueblo, según la Ley Orgánica 3/1981, de 6 de abril?",
+      "options": [
+        "Cualquier Magistrado elegido por las Cortes Generales.",
+        "Cualquier Senador elegido por las Cortes Generales.",
+        "Cualquier persona que se encuentre en el pleno disfrute de sus derechos civiles.",
+        "Cualquier español mayor de edad que se encuentre en el pleno disfrute de sus derechos civiles y políticos."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 4
+      },
+      "explanation": "El art. 3 LO 3/1981 exige ser español, mayor de edad y disfrutar plenamente de derechos civiles y políticos. [Bloque I, tema 2, § 6.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#61-elección-nombramiento-y-mandato-artículos-24-lodp)"
+    },
+    {
+      "id": 107,
+      "prompt": "Según el artículo 71 de la Constitución Española de 1978, ¿quién es el competente en las causas contra Diputados y Senadores?",
+      "options": [
+        "Sala de lo Penal del Tribunal Constitucional.",
+        "Sala de lo Contencioso Administrativo del Tribunal Supremo.",
+        "Sala de lo Penal del Tribunal Supremo.",
+        "Sala de lo Civil del Tribunal Supremo."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 5
+      },
+      "explanation": "El aforamiento de diputados y senadores atribuye competencia penal a la Sala de lo Penal del Tribunal Supremo (art. 71.3 CE). [Bloque I, tema 2, § 1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#13-estatuto-de-diputados-y-senadores-artículos-67-70-y-71-ce)"
+    },
+    {
+      "id": 108,
+      "prompt": "Según el Título III \"De las Cortes Generales\" de la Constitución Española de 1978, las Cámaras podrán:",
+      "options": [
+        "Recibir peticiones individuales y colectivas, siempre por escrito, quedando prohibida la presentación directa por manifestaciones ciudadanas.",
+        "Delegar en las Comisiones Legislativas Permanentes la aprobación de proyectos o proposiciones de ley relativas a los Presupuestos Generales del Estado.",
+        "Reunirse en sesión extraordinaria a petición de la mayoría simple de los miembros de cualquiera de las Cámaras.",
+        "Nombrar conjuntamente Comisiones de Investigación sobre asuntos de interés público. Sus conclusiones serán vinculantes para los Tribunales."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 6
+      },
+      "explanation": "Las Cámaras reciben peticiones escritas individuales o colectivas, pero se prohíbe presentarlas directamente mediante manifestaciones. [Bloque I, tema 2, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#15-sesiones-acuerdos-y-control-común-artículos-7280-y-109111-ce)"
+    },
+    {
+      "id": 109,
+      "prompt": "Según lo establecido en el artículo 159 de la Constitución Española de 1978, los miembros del Tribunal Constitucional serán designados por períodos de:",
+      "options": [
+        "9 años y se renovarán por terceras partes cada 3.",
+        "9 años y se renovarán por terceras partes cada 2.",
+        "6 años y se renovarán por terceras partes cada 3.",
+        "6 años y se renovarán por terceras partes cada 2."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 7
+      },
+      "explanation": "El mandato constitucional es de nueve años con renovación por tercios cada tres. [Bloque I, tema 2, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#51-composición-designación-y-mandato-artículo-159-ce)"
+    },
+    {
+      "id": 110,
+      "prompt": "¿Cuál de las siguientes afirmaciones sobre la Diputación Permanente es correcta, según el artículo 78 de la Constitución Española de 1978?",
+      "options": [
+        "Cada Cámara contará con una Diputación Permanente de al menos quince miembros, elegidos por sufragio directo de entre los parlamentarios de cada grupo.",
+        "La Diputación Permanente del Congreso será presidida por el Presidente del Senado, y la del Senado por el Presidente del Congreso.",
+        "En cada Cámara habrá una Diputación Permanente compuesta de un mínimo de veintiún miembros, que representarán a los grupos parlamentarios en proporción a su importancia numérica.",
+        "La Diputación Permanente solo puede ejercer sus funciones durante los períodos entre sesiones ordinarias, quedando suspendidas en caso de disolución de las Cámaras."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 3
+      },
+      "explanation": "El artículo 78 CE fija un mínimo de 21 integrantes de cada Diputación Permanente, proporcionalmente a los grupos. [Bloque I, tema 2, § 1.9](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#19-diputaciones-permanentes-artículo-78-ce)"
+    },
+    {
+      "id": 111,
+      "prompt": "¿Cuáles son las funciones que el artículo 66 de la Constitución Española de 1978 atribuye directamente a las Cortes Generales?",
+      "options": [
+        "Ejercer la potestad legislativa del Estado, aprobar los Presupuestos y controlar la acción del Gobierno.",
+        "Elegir al Presidente del Gobierno, aprobar los Presupuestos y ratificar los tratados internacionales.",
+        "Dictar decretos-leyes, aprobar los Presupuestos y controlar la acción del Gobierno.",
+        "Ejercer la potestad legislativa del Estado, nombrar al Defensor del Pueblo y elegir a los magistrados del Tribunal Supremo."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 4
+      },
+      "explanation": "Las Cortes legislan, aprueban los Presupuestos Generales y controlan la acción del Gobierno (art. 66.2). [Bloque I, tema 2, § 1.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#11-funciones-constitucionales-artículo-66-ce)"
+    },
+    {
+      "id": 112,
+      "prompt": "Según establece el artículo 66 de la Constitución Española de 1978, las Cortes Generales están formadas por:",
+      "options": [
+        "El Congreso de los Diputados y el Senado.",
+        "El Congreso de los Diputados, el Senado y el Gobierno.",
+        "El Congreso de los Senadores y Diputados.",
+        "El Congreso de los Diputados, el Senado y el Consejo de Estado."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 3
+      },
+      "explanation": "Las Cortes Generales son bicamerales: Congreso de los Diputados y Senado. [Bloque I, tema 2, § 1.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#11-funciones-constitucionales-artículo-66-ce)"
+    },
+    {
+      "id": 113,
+      "prompt": "¿Qué establece la Constitución Española de 1978 sobre el mandato imperativo de los miembros de las Cortes Generales?",
+      "options": [
+        "Los miembros de las Cortes Generales están ligados por el mandato imperativo de sus grupos parlamentarios.",
+        "El mandato imperativo es obligatorio en las votaciones sobre reformas constitucionales.",
+        "El mandato imperativo solo se prohíbe para los Senadores, no para los Diputados.",
+        "Los miembros de las Cortes Generales no estarán ligados por mandato imperativo."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 4
+      },
+      "explanation": "El art. 67.2 CE prohíbe el mandato imperativo, por lo que los parlamentarios no están jurídicamente obligados a votar según instrucciones. [Bloque I, tema 2, § 1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#13-estatuto-de-diputados-y-senadores-artículos-67-70-y-71-ce)"
+    },
+    {
+      "id": 114,
+      "prompt": "Según el artículo 161 de la Constitución Española de 1978, cuando el Gobierno impugna ante el Tribunal Constitucional una disposición adoptada por los órganos de una Comunidad Autónoma, ¿qué efecto produce dicha impugnación y en qué plazo debe resolverla el Tribunal?",
+      "options": [
+        "Produce la suspensión automática de la disposición impugnada; el Tribunal Constitucional deberá ratificarla o levantarla en un plazo no superior a seis meses.",
+        "No produce suspensión automática; el Tribunal Constitucional puede acordarla cautelarmente a petición fundada del Gobierno.",
+        "Produce la suspensión de la disposición o resolución recurrida; el Tribunal Constitucional deberá ratificarla o levantarla en un plazo no superior a cinco meses.",
+        "Produce la suspensión cautelar solo si el Tribunal Constitucional la ratifica expresamente en el plazo de tres meses."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 5
+      },
+      "explanation": "La impugnación por el Gobierno provoca suspensión; el TC debe levantarla o ratificarla en un máximo de cinco meses. [Bloque I, tema 2, § 5.8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-02.md#58-conflictos-constitucionales-e-impugnaciones-autonómicas)"
+    }
+  ]
+}

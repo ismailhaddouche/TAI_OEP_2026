@@ -1,0 +1,247 @@
+{
+  "id": 14,
+  "title": "Desarrollo de una aplicación para clasificar y localizar solicitudes pendientes",
+  "statement": "El equipo de desarrollo de un organismo de la Administración General del Estado debe crear una aplicación de apoyo a la tramitación de solicitudes. El módulo de asignación ordena las solicitudes pendientes según su prioridad, mantiene un historial de cambios y permite localizar registros mediante índices. Se prueban componentes en C11, Java SE 17 y Python 3.12. Los ejemplos son independientes y los índices empiezan en cero.\n\nLas solicitudes S101, S102, S103 y S104 llegan en ese orden y sus prioridades respectivas son 3, 1, 2 y 1. Las cuatro entran en la cola inicialmente vacía antes de atender ninguna. El número más bajo tiene mayor prioridad; en caso de empate se respeta la llegada. En la pila del historial se insertan C1, C2 y C3 en ese orden. Para otras operaciones hay una lista simplemente enlazada con acceso directo a la cabeza.\n\n### Índices y relaciones\n\nPara localizar solicitudes por clave numérica se utiliza el árbol de búsqueda del diagrama. En el árbol se buscan las claves menores a la izquierda y las mayores a la derecha. Si no existe el hijo correspondiente, la búsqueda termina sin éxito. Los nodos sin descendientes dibujados no tienen hijos.\n\n![Árbol binario de búsqueda de solicitudes](./diagramas/supuesto-14-arbol-solicitudes.svg)\n\nPara localizar unidades relacionadas con la tramitación se usa un grafo no dirigido. A se relaciona con B y C; B también con D y E; C también con E y F. No hay otras aristas. La búsqueda en anchura marca cada nodo al descubrirlo y examina sus vecinos por orden alfabético.\n\nEl vector ordenado de B1 es `[5, 9, 14, 22, 31, 48]`. El acceso por índice tiene coste constante y DIV es división entera. R1 recibe enteros no negativos pequeños, sin desbordamientos ni agotamiento de la pila. Los programas se ejecutan por separado. El fichero de índice tiene registros consecutivos de 32 bytes, sin cabecera ni relleno.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "Se utiliza `Deque<String> cola = new ArrayDeque<>();` para atender solicitudes por orden de llegada. `id` es un `String` no nulo. ¿Qué pareja de llamadas añade al final y extrae del principio, devolviendo `null` si está vacía?",
+      "options": [
+        "`cola.addLast(id); cola.removeFirst();`",
+        "`cola.addFirst(id); cola.pollFirst();`",
+        "`cola.addLast(id); cola.pollLast();`",
+        "`cola.addLast(id); cola.pollFirst();`"
+      ],
+      "answer": "D",
+      "explanation": "`addLast(id)` inserta por el extremo final. `pollFirst()` extrae por el extremo inicial y devuelve null si el deque está vacío. [Bloque III, tema 2, § 9.6.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#963-deque-y-cola-de-prioridad) y [Bloque III, tema 5, § 1.4](../bloque-03-desarrollo-de-sistemas/tema-05.md#14-colecciones-genéricos-y-stream)."
+    },
+    {
+      "id": 2,
+      "prompt": "El historial usa un `Deque<String>` inicialmente vacío como pila; se introducen C1, C2 y C3 mediante `push`, en ese orden. Tras hacer `pop()`, `push(\"C4\")` y `pop()`, ¿qué valores devuelven las extracciones?",
+      "options": [
+        "`C3`, `C4`.",
+        "`C1`, `C2`.",
+        "`C3`, `C2`.",
+        "`C4`, `C3`."
+      ],
+      "answer": "A",
+      "explanation": "El último elemento introducido es el primero que sale, C3. Después se coloca C4 en la cima y la segunda extracción devuelve C4. [Bloque III, tema 2, § 9.5](../bloque-03-desarrollo-de-sistemas/tema-02.md#95-pilas-lifo)."
+    },
+    {
+      "id": 3,
+      "prompt": "Si se utiliza una cola de prioridad que extrae el menor valor numérico y conserva el orden de llegada en empates, ¿qué orden de atención se obtiene?",
+      "options": [
+        "S101, S103, S102, S104.",
+        "S104, S102, S103, S101.",
+        "S101, S102, S103, S104.",
+        "S102, S104, S103, S101."
+      ],
+      "answer": "D",
+      "explanation": "Las dos solicitudes de prioridad 1 son las primeras. En el empate sale antes S102, que llegó antes que S104, y después se atienden las prioridades 2 y 3. [Bloque II, tema 3, § 1.8](../bloque-02-tecnologia-basica/tema-03.md#18-colas-de-prioridad-y-montículos)."
+    },
+    {
+      "id": 4,
+      "prompt": "En C se quiere insertar al principio de la lista el nodo válido `nuevo`, no enlazado aún, conservando el resto de la lista. `cabeza` puede ser nulo. ¿Qué secuencia de asignaciones lo consigue?",
+      "options": [
+        "`cabeza = nuevo; nuevo->sig = cabeza;`",
+        "`nuevo->sig = NULL; cabeza = nuevo;`",
+        "`nuevo->sig = cabeza; cabeza = nuevo;`",
+        "`cabeza->sig = nuevo; nuevo->sig = NULL;`"
+      ],
+      "answer": "C",
+      "explanation": "La primera asignación enlaza nuevo con la antigua cabeza, incluso si es nula. La segunda cambia cabeza a nuevo y conserva la cadena anterior. [Bloque III, tema 2, § 9.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#94-listas-secuenciales-y-enlazadas)."
+    },
+    {
+      "id": 5,
+      "prompt": "Con el árbol del diagrama, ¿qué secuencia imprime esta función Java al recibir la raíz?\n\n```java\nvoid listar(Nodo n) {\n    if (n == null) return;\n    listar(n.izq);\n    System.out.print(n.clave + \" \");\n    listar(n.der);\n}\n```",
+      "options": [
+        "`50 30 20 40 70 60 80`.",
+        "`20 30 40 50 60 70 80`.",
+        "`20 40 30 60 80 70 50`.",
+        "`80 70 60 50 40 30 20`."
+      ],
+      "answer": "B",
+      "explanation": "La función visita primero el subárbol izquierdo, luego imprime la clave y finalmente visita el derecho. Ese recorrido en orden produce las claves ascendentes del árbol de búsqueda. [Bloque III, tema 2, § 9.7.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#972-recorridos-en-profundidad-y-anchura)."
+    },
+    {
+      "id": 6,
+      "prompt": "Con el árbol del diagrama, ¿qué claves escribe esta búsqueda Java si recibe la raíz y `k = 65`?\n\n```java\nboolean buscar(Nodo n, int k) {\n    if (n == null) return false;\n    System.out.print(n.clave + \" \");\n    if (n.clave == k) return true;\n    return buscar(k < n.clave ? n.izq : n.der, k);\n}\n```",
+      "options": [
+        "`50 70 60`.",
+        "`50 70 80`.",
+        "`50 30 40`.",
+        "`50 70 60 65`."
+      ],
+      "answer": "A",
+      "explanation": "La búsqueda va a la derecha de 50, a la izquierda de 70 y a la derecha de 60. Ese último hijo está ausente y la función termina tras imprimir 50, 70 y 60. [Bloque III, tema 2, § 9.7](../bloque-03-desarrollo-de-sistemas/tema-02.md#97-árboles-búsqueda-y-recorridos)."
+    },
+    {
+      "id": 7,
+      "prompt": "Con el grafo del enunciado, ¿qué orden imprime este fragmento Python?\n\n```python\nfrom collections import deque\ncola = deque(['A'])\nvistos = {'A'}\nwhile cola:\n    actual = cola.popleft()\n    print(actual, end=' ')\n    for vecino in sorted(grafo[actual]):\n        if vecino not in vistos:\n            vistos.add(vecino)\n            cola.append(vecino)\n```",
+      "options": [
+        "`A C B F E D`.",
+        "`A B D E C F`.",
+        "`A B C F E D`.",
+        "`A B C D E F`."
+      ],
+      "answer": "D",
+      "explanation": "Desde A se encolan B y C. B añade D y E, y C encuentra E ya marcado y añade F. La extracción en orden de llegada imprime A, B, C, D, E y F. [Bloque III, tema 2, § 9.8](../bloque-03-desarrollo-de-sistemas/tema-02.md#98-grafos-y-algoritmos-de-recorrido)."
+    },
+    {
+      "id": 8,
+      "prompt": "Se busca 23 en el vector indicado. ¿Qué valores devuelven, respectivamente, B1 y `Arrays.binarySearch(v, 23)` en Java SE 17 si `v` es un `int[]` con los mismos valores?\n\n```text\nfuncion buscar(v, clave)\n    izq ← 0\n    der ← longitud(v) - 1\n\n    mientras izq <= der\n        medio ← izq + (der - izq) DIV 2\n\n        si v[medio] = clave\n            devolver medio\n        fin si\n        si v[medio] < clave\n            izq ← medio + 1\n        si no\n            der ← medio - 1\n        fin si\n    fin mientras\n\n    devolver -1\nfin funcion\n```",
+      "options": [
+        "−1 y −1.",
+        "−1 y −4.",
+        "−1 y −5.",
+        "−5 y −1."
+      ],
+      "answer": "C",
+      "explanation": "B1 agota su intervalo sin encontrar 23 y devuelve `-1`. En Java, 23 se insertaría delante de 31, en el índice 4, así que `Arrays.binarySearch` devuelve `-4 - 1 = -5`. [Bloque III, tema 2, § 8.6](../bloque-03-desarrollo-de-sistemas/tema-02.md#86-búsqueda-binaria)."
+    },
+    {
+      "id": 9,
+      "prompt": "El módulo Python debe localizar una solicitud por su identificador en un diccionario `solicitudes`, devolviendo `None` si no existe sin modificarlo. ¿Qué expresión es correcta?",
+      "options": [
+        "`solicitudes[id]`",
+        "`solicitudes.get(id)`",
+        "`solicitudes.setdefault(id, None)`",
+        "`solicitudes.pop(id, None)`"
+      ],
+      "answer": "B",
+      "explanation": "`get(id)` consulta la clave sin cambiar el diccionario. Si la clave falta y no se indica otro valor de reserva, devuelve None. [Bloque III, tema 2, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#93-registros-anidados-y-tipos-abstractos-de-datos)."
+    },
+    {
+      "id": 10,
+      "prompt": "En una lista Python `v` de enteros, ¿qué instrucción intercambia dos elementos contiguos sin perder ninguno, suponiendo que `i` e `i+1` son índices válidos?",
+      "options": [
+        "`v[i], v[i+1] = v[i+1], v[i+1]`",
+        "`v[i], v[i+1] = v[i], v[i+1]`",
+        "`v[i] = v[i+1]; v[i+1] = v[i]`",
+        "`v[i], v[i+1] = v[i+1], v[i]`"
+      ],
+      "answer": "D",
+      "explanation": "Python evalúa primero ambos valores de la derecha y luego los asigna a sus destinos. Así se conservan los dos valores originales durante el intercambio. [Bloque III, tema 2, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#31-operadores-aritméticos-y-asignación)."
+    },
+    {
+      "id": 11,
+      "prompt": "Se desarrolla un método Java que recibe una lista de solicitudes con `getPrioridad()` y devuelve el número de solicitudes con prioridad 1. ¿Qué expresión devuelve un `long` con ese resultado?",
+      "options": [
+        "`solicitudes.stream().map(s -> s.getPrioridad()).count()`",
+        "`solicitudes.stream().filter(s -> s.getPrioridad() == 1).count()`",
+        "`solicitudes.stream().filter(s -> s.getPrioridad() != 1).count()`",
+        "`solicitudes.stream().mapToInt(s -> s.getPrioridad()).sum()`"
+      ],
+      "answer": "B",
+      "explanation": "El filtro conserva únicamente las solicitudes de prioridad 1. La operación terminal `count()` devuelve la cantidad de elementos como long. [Bloque III, tema 5, § 1.4](../bloque-03-desarrollo-de-sistemas/tema-05.md#14-colecciones-genéricos-y-stream)."
+    },
+    {
+      "id": 12,
+      "prompt": "El módulo C se debe compilar en distintos sistemas operativos. El equipo necesita una herramienta que genere sistemas de construcción como Makefiles o proyectos Ninja a partir de una configuración común. ¿Cuál corresponde?",
+      "options": [
+        "CMake.",
+        "GDB.",
+        "Valgrind.",
+        "Doxygen."
+      ],
+      "answer": "A",
+      "explanation": "CMake lee la configuración del proyecto y genera el sistema de construcción adecuado para la plataforma y el generador elegido. Puede generar Makefiles o archivos de Ninja. [Bloque III, tema 9, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-09.md#22-construcción-y-dependencias)."
+    },
+    {
+      "id": 13,
+      "prompt": "El módulo C11 recibe un entero `int n`, que puede ser positivo, cero o negativo. ¿Qué condición identifica los números impares?",
+      "options": [
+        "`n % 2 == 0`",
+        "`n % 2 == 1`",
+        "`n % 2 != 0`",
+        "`n / 2 != 0`"
+      ],
+      "answer": "C",
+      "explanation": "Un entero es impar si su resto al dividirlo entre dos es distinto de cero. En C11 el resto de un impar negativo puede ser −1, por lo que compararlo solo con 1 sería insuficiente. [Bloque III, tema 2, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#31-operadores-aritméticos-y-asignación)."
+    },
+    {
+      "id": 14,
+      "prompt": "¿Qué valor devuelve la función recursiva R1 para n = 4?\n\n```c\nint R1(int n)\n{\n    if (n == 0) {\n        return 0;\n    }\n    return n + R1(n - 1);\n}\n```",
+      "options": [
+        "24.",
+        "10.",
+        "16.",
+        "4."
+      ],
+      "answer": "B",
+      "explanation": "Al reducir n en una unidad por llamada se llega al caso base 0. Al regresar se suman 1, 2, 3 y 4, con resultado 10. [Bloque III, tema 2, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#71-concepto-y-condiciones-de-terminación)."
+    },
+    {
+      "id": 15,
+      "prompt": "Si se desea evitar la recursividad de R1 manteniendo su resultado para `n >= 0` y sin desbordamientos, ¿qué cuerpo de función C es equivalente?\n\nUsa la función R1 de la pregunta 14.",
+      "options": [
+        "`int s = 0; for (int i = 0; i < n; ++i) s += i; return s;`",
+        "`int s = 1; for (int i = 1; i <= n; ++i) s += i; return s;`",
+        "`int s = 0; for (int i = 1; i <= n; ++i) s += i; return s;`",
+        "`int s = 0; for (int i = 1; i <= n; ++i) s += n; return s;`"
+      ],
+      "answer": "C",
+      "explanation": "El bucle acumula una vez cada entero entre 1 y n, que son los mismos sumandos de R1. Para n igual a cero no hay iteraciones y se conserva el resultado del caso base. [Bloque III, tema 2, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#71-concepto-y-condiciones-de-terminación) y [Bloque III, tema 2, § 5.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#54-bucle-para-recorrido-controlado)."
+    },
+    {
+      "id": 16,
+      "prompt": "La lista `List<Integer> ids = new ArrayList<>(List.of(10, 20, 30, 20));` contiene dos apariciones del valor 20. ¿Qué llamada Java elimina solo la primera y deja la lista `[10, 30, 20]`?",
+      "options": [
+        "`ids.remove(Integer.valueOf(20));`",
+        "`ids.remove(20);`",
+        "`ids.removeAll(List.of(20));`",
+        "`ids.remove(ids.lastIndexOf(20));`"
+      ],
+      "answer": "A",
+      "explanation": "El argumento `Integer.valueOf(20)` selecciona `remove(Object)` y la `ArrayList` elimina la primera aparición del valor. `remove(20)` intenta borrar el índice 20, `removeAll` borra ambas apariciones y `lastIndexOf(20)` devuelve el índice de la última. [Bloque III, tema 5, § 1.4](../bloque-03-desarrollo-de-sistemas/tema-05.md#14-colecciones-genéricos-y-stream) y [Bloque III, tema 4, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#34-sobrecarga-overloading)."
+    },
+    {
+      "id": 17,
+      "prompt": "Para publicar la documentación HTML de la API de las clases Java del módulo de solicitudes, a partir de comentarios con etiquetas `@param` y `@return`, ¿qué herramienta incluida en el JDK corresponde?",
+      "options": [
+        "Javap.",
+        "Javadoc.",
+        "Jdeps.",
+        "Jlink."
+      ],
+      "answer": "B",
+      "explanation": "Javadoc genera documentación de la API a partir de las declaraciones y comentarios Java, con etiquetas como `@param` y `@return`. [Bloque III, tema 9, § 2.3](../bloque-03-desarrollo-de-sistemas/tema-09.md#23-documentación)."
+    },
+    {
+      "id": 18,
+      "prompt": "Al preparar una copia de la lista de prioridades, se ejecuta P1. ¿Qué salida se obtiene?\n\n```python\na = [1, 3, 2]\nb = a\nb[0] = 8\n\nprint(a, b)\n```",
+      "options": [
+        "`[1, 3, 2] [1, 3, 2]`.",
+        "`[1, 3, 2] [8, 3, 2]`.",
+        "`[8, 3, 2] [8, 3, 2]`.",
+        "`[8, 3, 2] [1, 3, 2]`."
+      ],
+      "answer": "C",
+      "explanation": "La asignación `b = a` deja ambos nombres referidos a la misma lista. Cambiar su primer elemento a través de b se observa también al imprimir a. [Bloque III, tema 2, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-02.md#25-tipado-conversiones-y-referencias)."
+    },
+    {
+      "id": 19,
+      "prompt": "Con `frecuencias` un diccionario Python de identificadores a contadores y `codigo` el identificador actual, ¿qué instrucción incrementa el contador en uno y lo inicializa a uno si aún no existe?",
+      "options": [
+        "`frecuencias[codigo] = frecuencias.get(codigo, 1) + 1`",
+        "`frecuencias[codigo] = frecuencias[codigo] + 1`",
+        "`frecuencias.setdefault(codigo, 1)`",
+        "`frecuencias[codigo] = frecuencias.get(codigo, 0) + 1`"
+      ],
+      "answer": "D",
+      "explanation": "Se consulta el contador anterior con valor de reserva cero. Tras sumarle uno, el resultado se guarda en la misma clave, ya exista o sea nueva. [Bloque III, tema 2, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#93-registros-anidados-y-tipos-abstractos-de-datos)."
+    },
+    {
+      "id": 20,
+      "prompt": "Si el fichero de índice tiene registros de longitud fija de 32 bytes, sin cabecera, ¿en qué desplazamiento en bytes comienza el registro de índice 5?",
+      "options": [
+        "128 bytes.",
+        "192 bytes.",
+        "160 bytes.",
+        "5 bytes."
+      ],
+      "answer": "C",
+      "explanation": "Cada registro anterior ocupa 32 bytes. Al empezar los índices por cero y carecer de cabecera, el índice 5 comienza después de 5 × 32 = 160 bytes. [Bloque II, tema 3, § 2.2](../bloque-02-tecnologia-basica/tema-03.md#22-registros-claves-y-bloqueo)."
+    }
+  ]
+}

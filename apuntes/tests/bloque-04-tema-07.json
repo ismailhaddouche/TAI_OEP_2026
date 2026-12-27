@@ -1,0 +1,1476 @@
+{
+  "id": "IV.7",
+  "title": "El modelo TCP/IP y el modelo de referencia de interconexión de sistemas abiertos (OSI) de ISO. Protocolos TCP/IP.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "Para enviar por IPv6 un paquete que necesita fragmentación en el nivel IP, señale el nodo que puede fragmentarlo.",
+      "options": [
+        "El nodo de origen.",
+        "Cualquier router intermedio.",
+        "El router más próximo al destino.",
+        "Cualquier switch Ethernet."
+      ],
+      "answer": "A",
+      "explanation": "En IPv6, solo el nodo de origen puede añadir la cabecera de fragmentación y dividir un paquete. Si un router encuentra que el paquete supera la MTU de salida, lo descarta e informa mediante ICMPv6 Packet Too Big. [RFC 8200, § 4.5](https://www.rfc-editor.org/rfc/rfc8200.html#section-4.5) · [RFC 4443, § 3.2](https://www.rfc-editor.org/rfc/rfc4443.html#section-3.2) · [Bloque IV, tema 7, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#52-cabecera-y-extensiones)."
+    },
+    {
+      "id": 2,
+      "prompt": "¿Qué protocolo de aplicación utiliza habitualmente TCP 853 para resolución cifrada de nombres?",
+      "options": [
+        "NTP autenticado.",
+        "DNS convencional.",
+        "DNS sobre TLS (DoT).",
+        "DNS sobre HTTPS."
+      ],
+      "answer": "C",
+      "explanation": "DNS sobre TLS (DoT) cifra el intercambio DNS con TLS y el servidor escucha de forma predeterminada en TCP 853. Es una modalidad de resolución distinta de DoH, que transporta DNS sobre HTTPS. [RFC 7858](https://www.rfc-editor.org/rfc/rfc7858.html) · [Bloque IV, tema 7, § 8.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#82-protocolos-y-puertos-habituales)."
+    },
+    {
+      "id": 3,
+      "prompt": "¿Qué valor establece RFC 8200 para la MTU mínima de enlace IPv6?",
+      "options": [
+        "576 octetos.",
+        "1280 octetos.",
+        "65535 octetos.",
+        "1500 octetos."
+      ],
+      "answer": "B",
+      "explanation": "Un enlace apto para IPv6 debe poder transportar paquetes IPv6 de 1 280 octetos como mínimo. Si el medio admite unidades más pequeñas, la adaptación se resuelve por debajo de IPv6. [RFC 8200, § 5](https://www.rfc-editor.org/rfc/rfc8200.html#section-5) · [Bloque IV, tema 7, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#52-cabecera-y-extensiones)."
+    },
+    {
+      "id": 4,
+      "prompt": "En un datagrama IPv4 se utiliza la longitud máxima de cabecera permitida, incluidas las opciones. Señale su tamaño en octetos:",
+      "options": [
+        "64 octetos.",
+        "65535 octetos.",
+        "60 octetos.",
+        "40 octetos."
+      ],
+      "answer": "C",
+      "explanation": "El campo IHL tiene cuatro bits, por lo que su valor máximo es 15. Como cuenta palabras de 32 bits, la cabecera con todas las opciones puede medir 15 × 4 = 60 octetos. [RFC 791](https://www.rfc-editor.org/rfc/rfc791.html) · [Bloque IV, tema 7, § 3.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#31-características-y-cabecera)."
+    },
+    {
+      "id": 5,
+      "prompt": "¿Qué puerto TCP utiliza habitualmente BGP para establecer sus sesiones de encaminamiento?",
+      "options": [
+        "520.",
+        "179.",
+        "89.",
+        "646."
+      ],
+      "answer": "B",
+      "explanation": "BGP-4 establece sus sesiones mediante TCP y escucha en el puerto 179. TCP proporciona un flujo fiable para los mensajes de intercambio de rutas. [RFC 4271](https://www.rfc-editor.org/rfc/rfc4271.html) · [Bloque IV, tema 7, § 4.5](../bloque-04-sistemas-y-comunicaciones/tema-07.md#45-protocolos-de-encaminamiento)."
+    },
+    {
+      "id": 6,
+      "prompt": "¿Qué mecanismo de redundancia de puerta de enlace está normalizado y utiliza el número de protocolo IP 112?",
+      "options": [
+        "RIP.",
+        "LACP.",
+        "HSRP.",
+        "VRRP."
+      ],
+      "answer": "D",
+      "explanation": "VRRP permite que varios routers respalden una puerta de enlace virtual compartida. Sus anuncios viajan directamente sobre IP con el identificador de protocolo 112. [RFC 9568](https://www.rfc-editor.org/rfc/rfc9568.html) · [Bloque IV, tema 7, § 4.5](../bloque-04-sistemas-y-comunicaciones/tema-07.md#45-protocolos-de-encaminamiento) · [Bloque IV, tema 7, § 6.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#63-identificadores-de-protocolo-ip)."
+    },
+    {
+      "id": 7,
+      "prompt": "¿Qué bloque IPv4 está reservado para loopback?",
+      "options": [
+        "`224.0.0.0/4`",
+        "`192.0.2.0/24`",
+        "`127.0.0.0/8`",
+        "`0.0.0.0/8`"
+      ],
+      "answer": "C",
+      "explanation": "El bloque `127.0.0.0/8` está reservado para el bucle local IPv4, con `127.0.0.1` como dirección habitual. El tráfico dirigido a ese bloque se procesa dentro del equipo. [IANA, registro IPv4 de uso especial](https://www.iana.org/assignments/iana-ipv4-special-registry/iana-ipv4-special-registry.xhtml) · [Bloque IV, tema 7, § 3.4](../bloque-04-sistemas-y-comunicaciones/tema-07.md#34-direcciones-especiales)."
+    },
+    {
+      "id": 8,
+      "prompt": "Varios equipos de una red comparten una dirección IPv4 externa y la traducción los distingue por identificadores de transporte, como los puertos. Esta modalidad se denomina:",
+      "options": [
+        "NAT estático uno a uno.",
+        "ARP proxy.",
+        "DNAT.",
+        "NAPT o PAT."
+      ],
+      "answer": "D",
+      "explanation": "NAPT (Network Address Port Translation), también denominado PAT, traduce la dirección y el identificador de transporte. La asignación de puertos distintos permite devolver cada respuesta al equipo y al flujo correspondientes. [RFC 3022](https://www.rfc-editor.org/rfc/rfc3022.html) · [Bloque IV, tema 7, § 4.6](../bloque-04-sistemas-y-comunicaciones/tema-07.md#46-nat)."
+    },
+    {
+      "id": 9,
+      "prompt": "¿Qué protocolo cumple en IPv6 la función de gestionar la pertenencia a grupos multicast equivalente a IGMP?",
+      "options": [
+        "RSVP.",
+        "RARP.",
+        "MLD.",
+        "ARP."
+      ],
+      "answer": "C",
+      "explanation": "MLD (Multicast Listener Discovery) permite a los routers IPv6 conocer los grupos multicast a los que están suscritos los nodos de un enlace. Sus mensajes se transportan sobre ICMPv6. [RFC 9777](https://www.rfc-editor.org/rfc/rfc9777.html) · [Bloque IV, tema 7, § 6.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#62-multicast)."
+    },
+    {
+      "id": 10,
+      "prompt": "El campo `Window` de TCP tiene 16 bits, pero se necesita anunciar una ventana de recepción efectiva mayor. Indique la opción que lo permite:",
+      "options": [
+        "SACK.",
+        "MSS.",
+        "Window Scale.",
+        "Urgent Pointer."
+      ],
+      "answer": "C",
+      "explanation": "Window Scale negocia un desplazamiento que permite interpretar el valor de ventana con un factor de escala. Así se anuncia una ventana de recepción mayor conservando el campo de 16 bits. [RFC 7323](https://www.rfc-editor.org/rfc/rfc7323.html) · [Bloque IV, tema 7, § 7.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#73-tcp) · [Bloque IV, tema 7, § 7.5](../bloque-04-sistemas-y-comunicaciones/tema-07.md#75-fiabilidad-flujo-y-congestión)."
+    },
+    {
+      "id": 11,
+      "prompt": "¿Qué RFC recoge la especificación consolidada de TCP que sustituye a RFC 793?",
+      "options": [
+        "RFC 768.",
+        "RFC 8200.",
+        "RFC 9293.",
+        "RFC 9000."
+      ],
+      "answer": "C",
+      "explanation": "El RFC 9293 reúne la especificación de TCP y sustituye al RFC 793. Describe la cabecera, el establecimiento, la transferencia y el cierre de conexiones. [RFC 9293](https://www.rfc-editor.org/rfc/rfc9293.html) · [Bloque IV, tema 7, § 7.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#73-tcp)."
+    },
+    {
+      "id": 12,
+      "prompt": "¿Cuántas capas distingue la arquitectura de Internet descrita en RFC 1122?",
+      "options": [
+        "Cinco.",
+        "Siete.",
+        "Seis.",
+        "Cuatro."
+      ],
+      "answer": "D",
+      "explanation": "La arquitectura de Internet del RFC 1122 distingue las capas de enlace, Internet, transporte y aplicación. El RFC 1122 detalla las tres capas inferiores y remite a un documento complementario para aplicación. [RFC 1122](https://www.rfc-editor.org/rfc/rfc1122.html) · [Bloque IV, tema 7, § 1.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#13-modelo-tcpip)."
+    },
+    {
+      "id": 13,
+      "prompt": "Al interpretar una cabecera IPv6 se necesita leer la etiqueta de flujo, que figura junto a la clase de tráfico. Indique el ancho del campo Flow Label.",
+      "options": [
+        "20 bits.",
+        "8 bits.",
+        "16 bits.",
+        "32 bits."
+      ],
+      "answer": "A",
+      "explanation": "En la cabecera base IPv6, Flow Label tiene 20 bits y Traffic Class tiene 8. La etiqueta permite identificar paquetes que pertenecen a un mismo flujo. [RFC 8200](https://www.rfc-editor.org/rfc/rfc8200.html) · [Bloque IV, tema 7, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#52-cabecera-y-extensiones)."
+    },
+    {
+      "id": 14,
+      "prompt": "Un router comunica a los hosts IPv6 los prefijos y otros parámetros de configuración de la red. El mensaje NDP empleado es:",
+      "options": [
+        "Router Advertisement.",
+        "Neighbor Solicitation.",
+        "Neighbor Advertisement.",
+        "Router Solicitation."
+      ],
+      "answer": "A",
+      "explanation": "Router Advertisement permite anunciar prefijos de enlace, información sobre el router predeterminado y otros parámetros de IPv6. Los hosts usan estos anuncios en la configuración del enlace. [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861.html) · [Bloque IV, tema 7, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#53-neighbor-discovery-y-configuración)."
+    },
+    {
+      "id": 15,
+      "prompt": "¿En qué unidades expresa IHL la longitud de la cabecera IPv4?",
+      "options": [
+        "Bits individuales.",
+        "Octetos individuales.",
+        "Palabras de 32 bits.",
+        "Palabras de 16 bits."
+      ],
+      "answer": "C",
+      "explanation": "IHL (Internet Header Length) mide la cabecera IPv4 en palabras de 32 bits, equivalentes a cuatro octetos. Un valor de 5 indica una cabecera de 20 octetos. [RFC 791](https://www.rfc-editor.org/rfc/rfc791.html) · [Bloque IV, tema 7, § 3.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#31-características-y-cabecera)."
+    },
+    {
+      "id": 16,
+      "prompt": "Una aplicación necesita un transporte orientado a mensajes que admita múltiples flujos dentro de una asociación y también conectividad multihomed de forma nativa. Seleccione el protocolo.",
+      "options": [
+        "SCTP.",
+        "TCP clásico.",
+        "UDP.",
+        "ICMP."
+      ],
+      "answer": "A",
+      "explanation": "SCTP (Stream Control Transmission Protocol) conserva los límites de los mensajes, admite varios flujos por asociación y permite que un extremo use varias direcciones IP. Esta última capacidad se denomina multihoming. [RFC 9260](https://www.rfc-editor.org/rfc/rfc9260.html) · [Bloque IV, tema 7, § 7.6](../bloque-04-sistemas-y-comunicaciones/tema-07.md#76-comparación-y-otros-transportes)."
+    },
+    {
+      "id": 17,
+      "prompt": "Al cerrar solo el sentido de envío de una conexión TCP, indique qué indicador debe llevar el segmento que lo notifica.",
+      "options": [
+        "FIN.",
+        "PSH.",
+        "URG.",
+        "RST."
+      ],
+      "answer": "A",
+      "explanation": "FIN señala que el extremo que lo envía ha terminado de transmitir en ese sentido. El sentido contrario puede seguir llevando datos hasta que también se cierre. [RFC 9293](https://www.rfc-editor.org/rfc/rfc9293.html) · [Bloque IV, tema 7, § 7.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#73-tcp) · [Bloque IV, tema 7, § 7.4](../bloque-04-sistemas-y-comunicaciones/tema-07.md#74-establecimiento-y-cierre)."
+    },
+    {
+      "id": 18,
+      "prompt": "Al revisar el direccionamiento IPv4, se necesita identificar el bloque reservado al enlace local, no el espacio privado ordinario. Señale el prefijo:",
+      "options": [
+        "`169.254.0.0/16`",
+        "`127.0.0.0/8`",
+        "`100.64.0.0/10`",
+        "`192.168.0.0/16`"
+      ],
+      "answer": "A",
+      "explanation": "El bloque `169.254.0.0/16` se reserva para autoconfiguración IPv4 de enlace local. Su alcance es el enlace inmediato, mientras que los bloques privados de RFC 1918 pueden encaminarse dentro de redes privadas. [RFC 3927](https://www.rfc-editor.org/rfc/rfc3927.html) · [Bloque IV, tema 7, § 3.4](../bloque-04-sistemas-y-comunicaciones/tema-07.md#34-direcciones-especiales)."
+    },
+    {
+      "id": 19,
+      "prompt": "¿Qué número de área identifica el backbone de OSPF en una arquitectura multiárea convencional?",
+      "options": [
+        "255.",
+        "0.",
+        "65535.",
+        "1."
+      ],
+      "answer": "B",
+      "explanation": "OSPF asigna el identificador `0.0.0.0` al área troncal, llamada área 0. En un diseño multiárea, este backbone proporciona el camino lógico para el intercambio de rutas entre áreas. [RFC 2328](https://www.rfc-editor.org/rfc/rfc2328.html) · [Bloque IV, tema 7, § 4.5](../bloque-04-sistemas-y-comunicaciones/tema-07.md#45-protocolos-de-encaminamiento)."
+    },
+    {
+      "id": 20,
+      "prompt": "¿Qué RFC contempla el uso de prefijos IPv4 /31 en enlaces punto a punto?",
+      "options": [
+        "RFC 4632.",
+        "RFC 3021.",
+        "RFC 826.",
+        "RFC 1918."
+      ],
+      "answer": "B",
+      "explanation": "El RFC 3021 permite prefijos `/31` en enlaces IPv4 punto a punto. Las dos direcciones del bloque identifican los extremos del enlace y ambas se pueden asignar. [RFC 3021](https://www.rfc-editor.org/rfc/rfc3021.html) · [Bloque IV, tema 7, § 4.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#41-máscaras-y-prefijos)."
+    },
+    {
+      "id": 21,
+      "prompt": "Un cliente va a iniciar una transferencia TFTP. El transporte y puerto habituales para su solicitud inicial son:",
+      "options": [
+        "TCP 20.",
+        "UDP 21.",
+        "UDP 69.",
+        "TCP 69."
+      ],
+      "answer": "C",
+      "explanation": "El cliente envía la solicitud inicial de TFTP al puerto UDP 69 del servidor. Después, la transferencia usa los identificadores UDP de transferencia elegidos por los participantes. [RFC 1350](https://www.rfc-editor.org/rfc/rfc1350.html) · [Bloque IV, tema 7, § 8.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#82-protocolos-y-puertos-habituales)."
+    },
+    {
+      "id": 22,
+      "prompt": "¿Qué dirección multicast emplea habitualmente RIPv2?",
+      "options": [
+        "`224.0.0.6`",
+        "`224.0.0.5`",
+        "`224.0.0.1`",
+        "`224.0.0.9`"
+      ],
+      "answer": "D",
+      "explanation": "RIPv2 envía habitualmente sus actualizaciones multicast a `224.0.0.9` en el enlace. El grupo está reservado para routers que participan en RIPv2. [RFC 2453](https://www.rfc-editor.org/rfc/rfc2453.html) · [Bloque IV, tema 7, § 4.5](../bloque-04-sistemas-y-comunicaciones/tema-07.md#45-protocolos-de-encaminamiento)."
+    },
+    {
+      "id": 23,
+      "prompt": "Una aplicación abre una conexión IPv6 al mismo sistema en el que se ejecuta. Seleccione la dirección de bucle local.",
+      "options": [
+        "`::1`",
+        "`fe80::1`",
+        "`::`",
+        "`ff02::1`"
+      ],
+      "answer": "A",
+      "explanation": "La dirección IPv6 `::1` identifica el bucle local del equipo. Permite que una aplicación contacte con un servicio del mismo host sin enviar paquetes al enlace. [RFC 4291](https://www.rfc-editor.org/rfc/rfc4291.html) · [Bloque IV, tema 7, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#51-direccionamiento)."
+    },
+    {
+      "id": 24,
+      "prompt": "En una conexión TCP establecida, el receptor ha recibido en orden hasta el octeto de secuencia 1199 y recibe después los octetos 1400 a 1599. Todavía faltan los octetos 1200 a 1399. ¿Qué valor anuncia en el campo `Acknowledgment Number`?",
+      "options": [
+        "1400.",
+        "1200.",
+        "1600.",
+        "1199."
+      ],
+      "answer": "B",
+      "explanation": "El primer octeto pendiente es el 1200, por lo que ese es el valor del ACK acumulativo. El bloque posterior puede notificarse mediante SACK si se negoció la opción, pero no adelanta el ACK mientras siga el hueco. [RFC 9293](https://www.rfc-editor.org/rfc/rfc9293.html) · [RFC 2018](https://www.rfc-editor.org/rfc/rfc2018.html) · [Bloque IV, tema 7, § 7.5](../bloque-04-sistemas-y-comunicaciones/tema-07.md#75-fiabilidad-flujo-y-congestión)."
+    },
+    {
+      "id": 25,
+      "prompt": "¿Qué puerto UDP utiliza RIPng?",
+      "options": [
+        "161.",
+        "521.",
+        "520.",
+        "179."
+      ],
+      "answer": "B",
+      "explanation": "RIPng usa UDP 521 para el intercambio de rutas IPv6. RIPv2 es la variante para IPv4 y usa UDP 520. [RFC 2080](https://www.rfc-editor.org/rfc/rfc2080.html) · [Bloque IV, tema 7, § 4.5](../bloque-04-sistemas-y-comunicaciones/tema-07.md#45-protocolos-de-encaminamiento)."
+    },
+    {
+      "id": 26,
+      "prompt": "¿Qué recomendación de UIT-T corresponde al modelo de referencia OSI?",
+      "options": [
+        "X.25.",
+        "X.500.",
+        "X.200.",
+        "G.711."
+      ],
+      "answer": "C",
+      "explanation": "La recomendación UIT-T X.200 define el modelo de referencia básico de interconexión de sistemas abiertos. Organiza las funciones de comunicación en siete capas. [UIT-T X.200](https://www.itu.int/rec/T-REC-X.200/en) · [Bloque IV, tema 7, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#12-modelo-osi)."
+    },
+    {
+      "id": 27,
+      "prompt": "Se necesita identificar el bloque IPv4 reservado como espacio de direcciones compartido para operadores que emplean CGN. Seleccione el prefijo:",
+      "options": [
+        "`192.0.2.0/24`",
+        "`100.64.0.0/10`",
+        "`172.16.0.0/12`",
+        "`169.254.0.0/16`"
+      ],
+      "answer": "B",
+      "explanation": "El bloque `100.64.0.0/10` es espacio compartido para proveedores que despliegan traducción de direcciones a escala de operador (CGN). Es una asignación distinta de los bloques privados de RFC 1918. [RFC 6598](https://www.rfc-editor.org/rfc/rfc6598.html) · [Bloque IV, tema 7, § 3.4](../bloque-04-sistemas-y-comunicaciones/tema-07.md#34-direcciones-especiales) · [Bloque IV, tema 7, § 4.6](../bloque-04-sistemas-y-comunicaciones/tema-07.md#46-nat)."
+    },
+    {
+      "id": 28,
+      "prompt": "En el análisis de un paquete IPv4 hay que distinguir si sus datos transportan un segmento TCP o un datagrama UDP. Seleccione el campo de cabecera que identifica el protocolo encapsulado.",
+      "options": [
+        "Protocol.",
+        "TTL.",
+        "Header Checksum.",
+        "Identification."
+      ],
+      "answer": "A",
+      "explanation": "Protocol identifica el protocolo que recibe la carga útil del datagrama IPv4. Por ejemplo, el valor 6 indica TCP y el 17 indica UDP. [RFC 791](https://www.rfc-editor.org/rfc/rfc791.html) · [IANA, números de protocolo IP](https://www.iana.org/assignments/protocol-numbers/protocol-numbers.xhtml) · [Bloque IV, tema 7, § 3.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#31-características-y-cabecera) · [Bloque IV, tema 7, § 6.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#63-identificadores-de-protocolo-ip)."
+    },
+    {
+      "id": 29,
+      "prompt": "¿Qué término identifica la unidad de datos entregada a una capa por su usuario?",
+      "options": [
+        "SDU.",
+        "SAP.",
+        "PCI.",
+        "ICI."
+      ],
+      "answer": "A",
+      "explanation": "La SDU (Service Data Unit) es la unidad entregada al servicio de una capa. La capa construye su PDU al aplicar la información de control que corresponde al protocolo. [Bloque IV, tema 7, § 1.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#11-comunicación-por-capas)."
+    },
+    {
+      "id": 30,
+      "prompt": "Antes de utilizar una dirección unicast IPv6 tentativa, el equipo tiene que comprobar si ya está en uso. El procedimiento requerido se denomina:",
+      "options": [
+        "DNS64.",
+        "SLAAC.",
+        "PMTUD.",
+        "DAD."
+      ],
+      "answer": "D",
+      "explanation": "DAD (Duplicate Address Detection) comprueba si otra interfaz del enlace está usando una dirección IPv6 tentativa antes de asignarla. Forma parte del proceso de configuración de direcciones IPv6. [RFC 4862](https://www.rfc-editor.org/rfc/rfc4862.html) · [Bloque IV, tema 7, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#53-neighbor-discovery-y-configuración)."
+    },
+    {
+      "id": 31,
+      "prompt": "¿Qué número de protocolo IP identifica a RSVP, utilizado para señalización de reservas de recursos?",
+      "options": [
+        "46.",
+        "51.",
+        "47.",
+        "50."
+      ],
+      "answer": "A",
+      "explanation": "RSVP (Resource ReSerVation Protocol) usa el número de protocolo IP 46. Sus mensajes señalizan las solicitudes de reserva de recursos a lo largo de un trayecto. [RFC 2205](https://www.rfc-editor.org/rfc/rfc2205.html) · [IANA, números de protocolo IP](https://www.iana.org/assignments/protocol-numbers/protocol-numbers.xhtml) · [Bloque IV, tema 7, § 6.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#63-identificadores-de-protocolo-ip)."
+    },
+    {
+      "id": 32,
+      "prompt": "Al examinar una solicitud de eco en una captura IPv6, se espera encontrar el tipo ICMPv6 `Echo Request`. Indique el valor de ese tipo:",
+      "options": [
+        "0.",
+        "8.",
+        "129.",
+        "128."
+      ],
+      "answer": "D",
+      "explanation": "El tipo 128 de ICMPv6 identifica Echo Request, la solicitud de eco. Echo Reply utiliza el tipo 129. [RFC 4443](https://www.rfc-editor.org/rfc/rfc4443.html) · [Bloque IV, tema 7, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#61-icmp-e-icmpv6)."
+    },
+    {
+      "id": 33,
+      "prompt": "En la comunicación por capas, ¿qué término denomina el punto a través del cual una capa ofrece sus servicios a la capa superior?",
+      "options": [
+        "PCI.",
+        "SAP.",
+        "PDU.",
+        "SDU."
+      ],
+      "answer": "B",
+      "explanation": "SAP (Service Access Point) identifica el punto de acceso a los servicios de la capa. No es una unidad de datos ni información de control. [Bloque IV, tema 7, § 1.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#11-comunicación-por-capas)."
+    },
+    {
+      "id": 34,
+      "prompt": "Para diagnosticar las conexiones TCP de un servidor Linux se necesitan tanto los sockets en escucha como los que no están en escucha, con direcciones y puertos numéricos. Seleccione la utilidad que admite las opciones `-tan`.",
+      "options": [
+        "`traceroute`",
+        "`dig`",
+        "`ip neigh`",
+        "`ss`"
+      ],
+      "answer": "D",
+      "explanation": "La utilidad `ss` muestra el estado de los sockets en Linux. En `ss -tan`, `-t` selecciona TCP, `-a` incluye sockets en escucha y sin escucha, y `-n` evita la resolución de nombres de servicio. [Manual de ss, iproute2](https://man7.org/linux/man-pages/man8/ss.8.html) · [Bloque IV, tema 7, § 9.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#92-comandos-de-diagnóstico)."
+    },
+    {
+      "id": 35,
+      "prompt": "Un router IPv6 no puede reenviar un paquete porque supera la MTU del siguiente enlace. Indique el valor de tipo del mensaje ICMPv6 `Packet Too Big`:",
+      "options": [
+        "4.",
+        "2.",
+        "1.",
+        "3."
+      ],
+      "answer": "B",
+      "explanation": "ICMPv6 usa el tipo 2 para Packet Too Big. El mensaje informa de la MTU del siguiente enlace, dato que el origen utiliza para ajustar el tamaño de sus paquetes. [RFC 4443](https://www.rfc-editor.org/rfc/rfc4443.html) · [Bloque IV, tema 7, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#52-cabecera-y-extensiones) · [Bloque IV, tema 7, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#61-icmp-e-icmpv6)."
+    },
+    {
+      "id": 36,
+      "prompt": "¿Qué protocolo histórico de la familia OSI proporciona un servicio de red sin conexión?",
+      "options": [
+        "CLNP.",
+        "FTAM.",
+        "X.500.",
+        "TP0."
+      ],
+      "answer": "A",
+      "explanation": "CLNP (Connectionless Network Protocol) presta el servicio de red OSI sin conexión. Envía unidades de datos de forma independiente, sin establecer previamente una conexión de capa de red. [RFC 994](https://www.rfc-editor.org/rfc/rfc994.html) · [Bloque IV, tema 7, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#12-modelo-osi)."
+    },
+    {
+      "id": 37,
+      "prompt": "¿Qué longitud fija tiene la cabecera UDP?",
+      "options": [
+        "8 octetos.",
+        "16 octetos.",
+        "20 octetos.",
+        "40 octetos."
+      ],
+      "answer": "A",
+      "explanation": "La cabecera UDP dedica 16 bits a cada puerto, a la longitud y a la suma de comprobación. Los cuatro campos suman 64 bits, equivalentes a 8 octetos. [RFC 768](https://www.rfc-editor.org/rfc/rfc768.html) · [Bloque IV, tema 7, § 7.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#72-udp)."
+    },
+    {
+      "id": 38,
+      "prompt": "¿Qué protocolo encapsula PPP sobre Ethernet?",
+      "options": [
+        "SLIP.",
+        "LAPB.",
+        "HDLC.",
+        "PPPoE."
+      ],
+      "answer": "D",
+      "explanation": "PPPoE (PPP over Ethernet) permite transportar sesiones PPP en tramas Ethernet. Su fase de descubrimiento identifica el extremo con el que se establece la sesión. [RFC 2516](https://www.rfc-editor.org/rfc/rfc2516.html) · [Bloque IV, tema 7, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#21-direcciones-y-tramas)."
+    },
+    {
+      "id": 39,
+      "prompt": "Entre los algoritmos propuestos, identifique el asociado al encaminamiento con EIGRP:",
+      "options": [
+        "Bellman-Ford clásico de RIP.",
+        "CSMA/CA.",
+        "DUAL.",
+        "SPF de Dijkstra."
+      ],
+      "answer": "C",
+      "explanation": "El algoritmo DUAL (Diffusing Update Algorithm) calcula rutas y ayuda a mantener trayectos libres de bucles en EIGRP. La especificación de EIGRP lo identifica como su algoritmo de encaminamiento. [RFC 7868](https://www.rfc-editor.org/rfc/rfc7868.html) · [Bloque IV, tema 7, § 4.5](../bloque-04-sistemas-y-comunicaciones/tema-07.md#45-protocolos-de-encaminamiento)."
+    },
+    {
+      "id": 40,
+      "prompt": "Un host IPv6 pregunta por la dirección de enlace de un vecino mediante Neighbor Solicitation. Si se examina el mensaje ICMPv6, ¿qué valor aparece en su campo de tipo?",
+      "options": [
+        "136.",
+        "135.",
+        "134.",
+        "133."
+      ],
+      "answer": "B",
+      "explanation": "Neighbor Solicitation corresponde al tipo 135 de ICMPv6. Entre sus funciones está solicitar la dirección de enlace de un vecino IPv6. [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861.html) · [Bloque IV, tema 7, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#53-neighbor-discovery-y-configuración) · [Bloque IV, tema 7, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#61-icmp-e-icmpv6)."
+    },
+    {
+      "id": 41,
+      "prompt": "¿Qué protocolo de encaminamiento utiliza el algoritmo SPF de Dijkstra?",
+      "options": [
+        "BGP.",
+        "RIP.",
+        "OSPF.",
+        "EIGRP."
+      ],
+      "answer": "C",
+      "explanation": "OSPF construye una base de datos de estado de enlace y aplica el algoritmo SPF de Dijkstra para obtener el árbol de caminos de menor coste. Ese árbol sirve de base para instalar rutas. [RFC 2328](https://www.rfc-editor.org/rfc/rfc2328.html) · [Bloque IV, tema 7, § 4.5](../bloque-04-sistemas-y-comunicaciones/tema-07.md#45-protocolos-de-encaminamiento)."
+    },
+    {
+      "id": 42,
+      "prompt": "En una arquitectura de traducción se necesita sintetizar registros AAAA para destinos que solo tienen dirección IPv4. ¿Cuál de los mecanismos propuestos realiza esa función?",
+      "options": [
+        "DNS64.",
+        "6to4.",
+        "Dual stack.",
+        "DNSSEC."
+      ],
+      "answer": "A",
+      "explanation": "DNS64 sintetiza un registro AAAA a partir de un registro A cuando procede. En una arquitectura con NAT64, la dirección IPv6 resultante conduce al traductor que permite llegar al destino IPv4. [RFC 6147](https://www.rfc-editor.org/rfc/rfc6147.html) · [Bloque IV, tema 7, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-07.md#54-coexistencia-y-transición)."
+    },
+    {
+      "id": 43,
+      "prompt": "¿Qué protocolo histórico permite obtener una dirección de red a partir de una dirección de enlace conocida, realizando la función inversa de ARP?",
+      "options": [
+        "NDP.",
+        "ICMP.",
+        "IGMP.",
+        "RARP."
+      ],
+      "answer": "D",
+      "explanation": "RARP (Reverse Address Resolution Protocol) permitía a un equipo averiguar su dirección de red a partir de su dirección de enlace. ARP resuelve en el sentido habitual de dirección IPv4 a dirección de enlace. [RFC 903](https://www.rfc-editor.org/rfc/rfc903.html) · [Bloque IV, tema 7, § 2.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#22-arp)."
+    },
+    {
+      "id": 44,
+      "prompt": "¿Qué registro regional de Internet administra recursos numéricos en Europa, Oriente Medio y partes de Asia Central?",
+      "options": [
+        "ARIN.",
+        "LACNIC.",
+        "APNIC.",
+        "RIPE NCC."
+      ],
+      "answer": "D",
+      "explanation": "RIPE NCC es el registro regional de Internet que asigna recursos numéricos, como bloques IP y números de sistema autónomo, en Europa, Oriente Medio y partes de Asia Central. [RIPE NCC, servicios y ámbito](https://www.ripe.net/about-us/what-we-do/list-of-ripe-ncc-services/) · [Bloque IV, tema 7, § 4.4](../bloque-04-sistemas-y-comunicaciones/tema-07.md#44-tabla-de-rutas)."
+    },
+    {
+      "id": 45,
+      "prompt": "Al interpretar una cabecera base IPv6, se busca el campo que indica si lo siguiente es una extensión o el protocolo de nivel superior. Ese campo se denomina:",
+      "options": [
+        "Next Header.",
+        "IHL.",
+        "Protocol Number como campo separado.",
+        "Fragment Offset."
+      ],
+      "answer": "A",
+      "explanation": "Next Header identifica el elemento que sigue a la cabecera IPv6. Puede indicar una cabecera de extensión, un protocolo de nivel superior o el valor reservado para ausencia de cabecera siguiente. [RFC 8200](https://www.rfc-editor.org/rfc/rfc8200.html) · [Bloque IV, tema 7, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#52-cabecera-y-extensiones)."
+    },
+    {
+      "id": 46,
+      "prompt": "¿Qué bloque IPv4 está reservado para ejemplos y documentación en lugar de asignación pública ordinaria?",
+      "options": [
+        "`198.18.0.0/15`",
+        "`10.0.0.0/8`",
+        "`198.51.100.0/24`",
+        "`100.64.0.0/10`"
+      ],
+      "answer": "C",
+      "explanation": "El bloque `198.51.100.0/24` es TEST-NET-2. Se reserva para ejemplos y documentación junto a TEST-NET-1 y TEST-NET-3. [RFC 5737](https://www.rfc-editor.org/rfc/rfc5737.html) · [Bloque IV, tema 7, § 3.4](../bloque-04-sistemas-y-comunicaciones/tema-07.md#34-direcciones-especiales)."
+    },
+    {
+      "id": 47,
+      "prompt": "¿Qué longitud mínima tiene una cabecera IPv4 sin opciones?",
+      "options": [
+        "8 octetos.",
+        "40 octetos.",
+        "20 octetos.",
+        "60 octetos."
+      ],
+      "answer": "C",
+      "explanation": "La cabecera IPv4 sin opciones ocupa cinco palabras de 32 bits. Por tanto, el mínimo es 5 × 4 = 20 octetos y el campo IHL vale 5. [RFC 791](https://www.rfc-editor.org/rfc/rfc791.html) · [Bloque IV, tema 7, § 3.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#31-características-y-cabecera)."
+    },
+    {
+      "id": 48,
+      "prompt": "Un datagrama IPv4 de 3000 octetos sin opciones se fragmenta para un enlace con MTU de 1499 octetos. Si el primer fragmento lleva la mayor carga útil posible, ¿cuál es esa carga y qué valor tendrá Fragment Offset en el segundo?",
+      "options": [
+        "1479 octetos y 184.",
+        "1472 octetos y 184.",
+        "1472 octetos y 1472.",
+        "1480 octetos y 185."
+      ],
+      "answer": "B",
+      "explanation": "Tras descontar los 20 octetos de cabecera quedan 1479. El mayor múltiplo de 8 que cabe es 1472, por lo que el segundo fragmento empieza en el octeto 1472 de la carga original y su Fragment Offset vale 1472 ÷ 8 = 184. [RFC 791](https://www.rfc-editor.org/rfc/rfc791.html) · [Bloque IV, tema 7, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#32-fragmentación-y-mtu)."
+    },
+    {
+      "id": 49,
+      "prompt": "Un emisor necesita que los routers descarten el datagrama IPv4 si resulta demasiado grande, en vez de dividirlo. Indique el indicador que debe activar.",
+      "options": [
+        "ECN.",
+        "DF.",
+        "MF.",
+        "SYN."
+      ],
+      "answer": "B",
+      "explanation": "DF (Don't Fragment) indica que el datagrama IPv4 debe conservarse entero. Si supera la MTU de salida y requiere fragmentación, el router lo descarta y puede comunicar la condición mediante ICMP. [RFC 791](https://www.rfc-editor.org/rfc/rfc791.html) · [RFC 792](https://www.rfc-editor.org/rfc/rfc792.html) · [Bloque IV, tema 7, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#32-fragmentación-y-mtu)."
+    },
+    {
+      "id": 50,
+      "prompt": "¿Qué RFC especifica IPv6 y sustituyó a RFC 2460?",
+      "options": [
+        "RFC 9293.",
+        "RFC 4632.",
+        "RFC 791.",
+        "RFC 8200."
+      ],
+      "answer": "D",
+      "explanation": "El RFC 8200 especifica IPv6 y sustituye al RFC 2460. Define la cabecera base, las extensiones y el comportamiento de fragmentación. [RFC 8200](https://www.rfc-editor.org/rfc/rfc8200.html) · [Bloque IV, tema 7, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#51-direccionamiento)."
+    },
+    {
+      "id": 51,
+      "prompt": "¿Qué primitiva de servicio OSI informa al solicitante del resultado de un servicio confirmado?",
+      "options": [
+        "Confirm.",
+        "Indication.",
+        "Request.",
+        "Response."
+      ],
+      "answer": "A",
+      "explanation": "Confirm se entrega al usuario que inició el servicio confirmado y le comunica su resultado. Response es la primitiva que emite el usuario remoto al responder a la indicación. [UIT-T X.210](https://www.itu.int/rec/T-REC-X.210/en) · [Bloque IV, tema 7, § 1.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#11-comunicación-por-capas)."
+    },
+    {
+      "id": 52,
+      "prompt": "En una red IPv6 se examinan los mensajes de descubrimiento de vecinos. ¿En cuál de los siguientes protocolos se transportan los mensajes de Neighbor Discovery?",
+      "options": [
+        "IGMP.",
+        "UDP.",
+        "ARP.",
+        "ICMPv6."
+      ],
+      "answer": "D",
+      "explanation": "Neighbor Discovery utiliza mensajes ICMPv6 para descubrir routers y vecinos y gestionar información de enlace. Router Advertisement y Neighbor Solicitation son dos de sus tipos. [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861.html) · [Bloque IV, tema 7, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#53-neighbor-discovery-y-configuración) · [Bloque IV, tema 7, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#61-icmp-e-icmpv6)."
+    },
+    {
+      "id": 53,
+      "prompt": "¿Qué tipo ICMPv6 identifica Neighbor Advertisement?",
+      "options": [
+        "137.",
+        "135.",
+        "136.",
+        "133."
+      ],
+      "answer": "C",
+      "explanation": "Neighbor Advertisement es el tipo 136 de ICMPv6. Puede responder a Neighbor Solicitation o anunciar de forma espontánea un cambio de dirección de enlace. [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861.html) · [Bloque IV, tema 7, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#53-neighbor-discovery-y-configuración) · [Bloque IV, tema 7, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#61-icmp-e-icmpv6)."
+    },
+    {
+      "id": 54,
+      "prompt": "¿Qué tipo ICMPv4 corresponde a Time Exceeded?",
+      "options": [
+        "12.",
+        "11.",
+        "3.",
+        "8."
+      ],
+      "answer": "B",
+      "explanation": "El tipo 11 de ICMPv4 identifica Time Exceeded. Sus códigos distinguen el agotamiento del TTL durante el reenvío y la expiración del tiempo de reensamblado. [RFC 792](https://www.rfc-editor.org/rfc/rfc792.html) · [Bloque IV, tema 7, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#61-icmp-e-icmpv6)."
+    },
+    {
+      "id": 55,
+      "prompt": "¿Qué dirección multicast IPv6 identifica a todos los routers del enlace local?",
+      "options": [
+        "`ff02::fb`",
+        "`ff02::2`",
+        "`ff02::1`",
+        "`ff05::2`"
+      ],
+      "answer": "B",
+      "explanation": "La dirección `ff02::2` identifica a todos los routers IPv6 del mismo enlace. El valor de ámbito `2` limita el destino multicast al enlace local. [RFC 4291](https://www.rfc-editor.org/rfc/rfc4291.html) · [Bloque IV, tema 7, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#51-direccionamiento)."
+    },
+    {
+      "id": 56,
+      "prompt": "Un host IPv4 envía un paquete a una red remota a través de su puerta de enlace. En ese primer enlace, ARP resuelve:",
+      "options": [
+        "La dirección IPv4 del siguiente salto a su dirección de enlace.",
+        "El nombre DNS a la dirección IPv4 remota.",
+        "La dirección IPv4 final a la MAC del destinatario remoto.",
+        "La dirección MAC local a una dirección IPv6."
+      ],
+      "answer": "A",
+      "explanation": "Al enviar a una red remota, la tabla de rutas identifica primero la puerta de enlace del siguiente salto. ARP resuelve la IPv4 de esa puerta de enlace a su dirección de enlace para construir la primera trama. [RFC 826](https://www.rfc-editor.org/rfc/rfc826.html) · [Bloque IV, tema 7, § 2.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#22-arp) · [Bloque IV, tema 7, § 4.4](../bloque-04-sistemas-y-comunicaciones/tema-07.md#44-tabla-de-rutas)."
+    },
+    {
+      "id": 57,
+      "prompt": "El equipo planifica direcciones IPv6 para uso local que no se anuncian en Internet global. Seleccione el prefijo reservado al espacio ULA.",
+      "options": [
+        "`fe80::/10`",
+        "`ff00::/8`",
+        "`fc00::/7`",
+        "`2000::/3`"
+      ],
+      "answer": "C",
+      "explanation": "El prefijo `fc00::/7` delimita las direcciones locales únicas (ULA) de IPv6. En el esquema de asignación local definido se usa `fd00::/8`. [RFC 4193](https://www.rfc-editor.org/rfc/rfc4193.html) · [Bloque IV, tema 7, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#51-direccionamiento)."
+    },
+    {
+      "id": 58,
+      "prompt": "En el modelo IEEE 802, el acceso al medio y el tratamiento de las tramas se asignan a la subcapa:",
+      "options": [
+        "MAC.",
+        "LLC.",
+        "IP.",
+        "TCP."
+      ],
+      "answer": "A",
+      "explanation": "MAC (Media Access Control) es la subcapa de enlace que regula el acceso al medio y define el tratamiento de la trama, incluidas sus direcciones MAC. LLC es la otra subcapa clásica del modelo IEEE 802. [Bloque IV, tema 7, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#21-direcciones-y-tramas)."
+    },
+    {
+      "id": 59,
+      "prompt": "El administrador de un router necesita instalar una ruta IPv4 que solo coincida con el destino 192.0.2.35 y no con un grupo de direcciones. Seleccione la longitud del prefijo de esa ruta.",
+      "options": [
+        "`/0`",
+        "`/32`",
+        "`/31`",
+        "`/30`"
+      ],
+      "answer": "B",
+      "explanation": "Una ruta IPv4 `/32` fija los 32 bits de la dirección, de modo que coincide con un único destino. Por eso se denomina ruta de host. [RFC 4632](https://www.rfc-editor.org/rfc/rfc4632.html) · [Bloque IV, tema 7, § 4.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#41-máscaras-y-prefijos) · [Bloque IV, tema 7, § 4.4](../bloque-04-sistemas-y-comunicaciones/tema-07.md#44-tabla-de-rutas)."
+    },
+    {
+      "id": 60,
+      "prompt": "Dos rutas instaladas coinciden con la dirección de destino y tienen distinta longitud de prefijo. Para decidir el reenvío IP se aplica el criterio de:",
+      "options": [
+        "Coincidencia de prefijo más largo.",
+        "Coincidencia de prefijo más corto.",
+        "Orden alfabético de interfaces.",
+        "Menor métrica con independencia del prefijo."
+      ],
+      "answer": "A",
+      "explanation": "Cuando coinciden varias rutas instaladas, el reenvío selecciona la que fija más bits del destino. Por ejemplo, si coinciden un `/16` y un `/24`, prevalece el `/24` por ser más específico. [RFC 4632](https://www.rfc-editor.org/rfc/rfc4632.html) · [Bloque IV, tema 7, § 4.4](../bloque-04-sistemas-y-comunicaciones/tema-07.md#44-tabla-de-rutas)."
+    },
+    {
+      "id": 61,
+      "prompt": "¿Qué RFC especifica ARP?",
+      "options": [
+        "RFC 1661.",
+        "RFC 826.",
+        "RFC 792.",
+        "RFC 791."
+      ],
+      "answer": "B",
+      "explanation": "El RFC 826 especifica el mecanismo de resolución entre direcciones de protocolo y direcciones Ethernet. Su aplicación habitual resuelve una dirección IPv4 del enlace a la dirección MAC correspondiente. [RFC 826](https://www.rfc-editor.org/rfc/rfc826.html) · [Bloque IV, tema 7, § 2.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#22-arp)."
+    },
+    {
+      "id": 62,
+      "prompt": "¿Qué protocolo de la familia NCP de PPP configura el funcionamiento de IPv4 sobre el enlace?",
+      "options": [
+        "CHAP.",
+        "LCP.",
+        "IPCP.",
+        "PAP."
+      ],
+      "answer": "C",
+      "explanation": "IPCP (IP Control Protocol) es el protocolo de control de red para IPv4 sobre PPP. Su negociación tiene lugar tras establecer el enlace PPP. [RFC 1332](https://www.rfc-editor.org/rfc/rfc1332.html) · [Bloque IV, tema 7, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#21-direcciones-y-tramas)."
+    },
+    {
+      "id": 63,
+      "prompt": "¿Qué protocolo gestiona la pertenencia de hosts a grupos multicast IPv4 y permite filtrado por fuentes en su versión 3?",
+      "options": [
+        "IGMP.",
+        "MLD.",
+        "ARP.",
+        "PIM."
+      ],
+      "answer": "A",
+      "explanation": "IGMP permite que los hosts comuniquen a los routers su pertenencia a grupos multicast IPv4. IGMPv3 añade la posibilidad de expresar el interés por fuentes concretas. [RFC 9776](https://www.rfc-editor.org/rfc/rfc9776.html) · [Bloque IV, tema 7, § 6.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#62-multicast)."
+    },
+    {
+      "id": 64,
+      "prompt": "El receptor TCP ha recibido bloques de datos fuera de orden y quiere informar al emisor de cuáles ha recibido. La opción apropiada es:",
+      "options": [
+        "SACK.",
+        "Window Scale.",
+        "Timestamp.",
+        "MSS."
+      ],
+      "answer": "A",
+      "explanation": "SACK (Selective Acknowledgment) informa de intervalos de secuencia recibidos fuera de orden. El emisor puede usar esa información para concentrar la retransmisión en los datos pendientes. [RFC 2018](https://www.rfc-editor.org/rfc/rfc2018.html) · [Bloque IV, tema 7, § 7.5](../bloque-04-sistemas-y-comunicaciones/tema-07.md#75-fiabilidad-flujo-y-congestión)."
+    },
+    {
+      "id": 65,
+      "prompt": "Se dispone de un bloque de direcciones IPv4 que debe repartirse en subredes de tamaños muy diferentes para no desperdiciar el espacio. Seleccione la técnica de subnetting que permite que tengan distintas longitudes de prefijo.",
+      "options": [
+        "NAT estático.",
+        "FLSM.",
+        "VLSM.",
+        "ARP."
+      ],
+      "answer": "C",
+      "explanation": "VLSM (Variable Length Subnet Mask) aplica prefijos de distintas longitudes dentro de un bloque. Así se asigna a cada subred un tamaño ajustado al número de direcciones que necesita. [Bloque IV, tema 7, § 4.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#43-vlsm-y-agregación)."
+    },
+    {
+      "id": 66,
+      "prompt": "¿Qué valor EtherType identifica IPv6 en Ethernet II?",
+      "options": [
+        "`0x0800`",
+        "`0x8100`",
+        "`0x86DD`",
+        "`0x0806`"
+      ],
+      "answer": "C",
+      "explanation": "El valor EtherType `0x86DD` indica que la carga útil de la trama Ethernet es un paquete IPv6. ARP e IPv4 tienen valores propios. [RFC 2464](https://www.rfc-editor.org/rfc/rfc2464.html) · [Bloque IV, tema 7, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#21-direcciones-y-tramas)."
+    },
+    {
+      "id": 67,
+      "prompt": "En un datagrama UDP ordinario, sin extensión de jumbograma, ¿qué campo indica la longitud total de cabecera y datos?",
+      "options": [
+        "Source Port.",
+        "Destination Port.",
+        "Length.",
+        "Checksum."
+      ],
+      "answer": "C",
+      "explanation": "El campo Length de UDP indica el tamaño total en octetos de la cabecera y la carga útil. Como la cabecera ocupa ocho octetos, 8 es el valor mínimo ordinario. [RFC 768](https://www.rfc-editor.org/rfc/rfc768.html) · [Bloque IV, tema 7, § 7.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#72-udp)."
+    },
+    {
+      "id": 68,
+      "prompt": "Al leer una cabecera IPv4 interesa conocer el tamaño de todo el datagrama, no solo el de la propia cabecera. El campo que expresa ese tamaño es:",
+      "options": [
+        "IHL.",
+        "Total Length.",
+        "Fragment Offset.",
+        "Identification."
+      ],
+      "answer": "B",
+      "explanation": "Total Length mide en octetos el datagrama IPv4 completo, incluidos la cabecera y los datos. IHL mide solo la cabecera y usa palabras de 32 bits. [RFC 791](https://www.rfc-editor.org/rfc/rfc791.html) · [Bloque IV, tema 7, § 3.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#31-características-y-cabecera)."
+    },
+    {
+      "id": 69,
+      "prompt": "Tras detectar congestión, un emisor TCP debe reducir el volumen de información que mantiene en tránsito pendiente de confirmación, aunque la capacidad anunciada por el receptor no haya disminuido. Seleccione la variable de control de congestión pertinente.",
+      "options": [
+        "`RTO`",
+        "`cwnd`",
+        "`MSS`",
+        "`rwnd`"
+      ],
+      "answer": "B",
+      "explanation": "La ventana de congestión `cwnd` limita en el emisor los datos sin confirmar que pueden quedar en tránsito según el estado de la red. La ventana anunciada `rwnd` impone el límite derivado de la capacidad del receptor. [RFC 5681](https://www.rfc-editor.org/rfc/rfc5681.html) · [Bloque IV, tema 7, § 7.5](../bloque-04-sistemas-y-comunicaciones/tema-07.md#75-fiabilidad-flujo-y-congestión)."
+    },
+    {
+      "id": 70,
+      "prompt": "¿Qué capa OSI contempla el establecimiento de puntos de sincronización del diálogo?",
+      "options": [
+        "Sesión.",
+        "Presentación.",
+        "Red.",
+        "Física."
+      ],
+      "answer": "A",
+      "explanation": "La capa de sesión organiza el diálogo entre entidades de presentación. Entre sus funciones se incluye fijar puntos de sincronización para coordinar o reanudar el intercambio. [UIT-T X.200](https://www.itu.int/rec/T-REC-X.200/en) · [Bloque IV, tema 7, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#12-modelo-osi)."
+    },
+    {
+      "id": 71,
+      "prompt": "¿Qué número de protocolo IP identifica a ICMPv6?",
+      "options": [
+        "89.",
+        "1.",
+        "58.",
+        "47."
+      ],
+      "answer": "C",
+      "explanation": "IP identifica ICMPv6 con el número 58 en Next Header. ICMPv4 emplea el número 1 en el campo Protocol de IPv4. [RFC 4443](https://www.rfc-editor.org/rfc/rfc4443.html) · [IANA, números de protocolo IP](https://www.iana.org/assignments/protocol-numbers/protocol-numbers.xhtml) · [Bloque IV, tema 7, § 6.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#63-identificadores-de-protocolo-ip)."
+    },
+    {
+      "id": 72,
+      "prompt": "¿Qué término designa la información de control añadida por un protocolo a una unidad de datos?",
+      "options": [
+        "SDU.",
+        "ICI.",
+        "SAP.",
+        "PCI."
+      ],
+      "answer": "D",
+      "explanation": "PCI (Protocol Control Information) es la información que las entidades pares intercambian para coordinar su protocolo. Puede incorporarse a la unidad de datos mediante una cabecera o un tráiler. [Bloque IV, tema 7, § 1.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#11-comunicación-por-capas)."
+    },
+    {
+      "id": 73,
+      "prompt": "Sin sumar ninguna cabecera de extensión, el tamaño fijo de la cabecera base IPv6 es de:",
+      "options": [
+        "40 octetos.",
+        "20 octetos.",
+        "60 octetos.",
+        "64 octetos."
+      ],
+      "answer": "A",
+      "explanation": "La cabecera base IPv6 tiene longitud fija de 40 octetos. Las cabeceras de extensión, cuando existen, se encadenan después de ella. [RFC 8200](https://www.rfc-editor.org/rfc/rfc8200.html) · [Bloque IV, tema 7, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#52-cabecera-y-extensiones)."
+    },
+    {
+      "id": 74,
+      "prompt": "¿Qué tipo ICMPv4 corresponde a Echo Request?",
+      "options": [
+        "0.",
+        "8.",
+        "3.",
+        "11."
+      ],
+      "answer": "B",
+      "explanation": "ICMPv4 asigna el tipo 8 a Echo Request. La respuesta se codifica como tipo 0, Echo Reply. [RFC 792](https://www.rfc-editor.org/rfc/rfc792.html) · [Bloque IV, tema 7, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#61-icmp-e-icmpv6)."
+    },
+    {
+      "id": 75,
+      "prompt": "¿Qué prefijo IPv6 identifica las direcciones link-local?",
+      "options": [
+        "`fc00::/7`",
+        "`ff00::/8`",
+        "`fe80::/10`",
+        "`2001:db8::/32`"
+      ],
+      "answer": "C",
+      "explanation": "El bloque `fe80::/10` identifica el espacio unicast de enlace local en IPv6. Estas direcciones se usan dentro del enlace y su alcance se limita a este. [RFC 4291](https://www.rfc-editor.org/rfc/rfc4291.html) · [Bloque IV, tema 7, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#51-direccionamiento)."
+    },
+    {
+      "id": 76,
+      "prompt": "En un bucle de encaminamiento, un datagrama IPv4 no debe circular indefinidamente. El campo que limita esa circulación es:",
+      "options": [
+        "TTL.",
+        "Total Length.",
+        "DSCP.",
+        "IHL."
+      ],
+      "answer": "A",
+      "explanation": "Cada router reduce el TTL (Time to Live) de IPv4 al reenviar el datagrama. Al agotarse el valor, el datagrama se descarta, lo que limita su circulación en caso de bucle. [RFC 791](https://www.rfc-editor.org/rfc/rfc791.html) · [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html) · [Bloque IV, tema 7, § 3.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#31-características-y-cabecera) · [Bloque IV, tema 7, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#61-icmp-e-icmpv6)."
+    },
+    {
+      "id": 77,
+      "prompt": "¿Qué protocolo histórico de la familia OSI se diseñó para la transferencia, acceso y gestión de archivos?",
+      "options": [
+        "X.400.",
+        "CMIP.",
+        "FTAM.",
+        "CLNP."
+      ],
+      "answer": "C",
+      "explanation": "FTAM (File Transfer, Access and Management) cubre el acceso y gestión de archivos. X.400 se refiere a mensajería, CMIP a gestión de sistemas y CLNP a red sin conexión. [Bloque IV, tema 7, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#12-modelo-osi)."
+    },
+    {
+      "id": 78,
+      "prompt": "¿Qué valor EtherType identifica ARP en Ethernet II?",
+      "options": [
+        "`0x8100`",
+        "`0x86DD`",
+        "`0x0800`",
+        "`0x0806`"
+      ],
+      "answer": "D",
+      "explanation": "Ethernet II utiliza el EtherType `0x0806` para identificar ARP. La cabecera Ethernet permite así entregar la carga al módulo de resolución de direcciones. [RFC 826](https://www.rfc-editor.org/rfc/rfc826.html) · [Bloque IV, tema 7, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#21-direcciones-y-tramas) · [Bloque IV, tema 7, § 2.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#22-arp)."
+    },
+    {
+      "id": 79,
+      "prompt": "Un host IPv6 recién conectado al enlace quiere obtener anuncios de los routers sin esperar a que estos envíen el siguiente anuncio periódico. Seleccione el mensaje NDP que puede originar el host.",
+      "options": [
+        "Redirect.",
+        "Neighbor Solicitation.",
+        "Router Solicitation.",
+        "Router Advertisement."
+      ],
+      "answer": "C",
+      "explanation": "Router Solicitation permite que el host pida un Router Advertisement sin esperar al próximo anuncio periódico. El mensaje forma parte de Neighbor Discovery. [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861.html) · [Bloque IV, tema 7, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#53-neighbor-discovery-y-configuración)."
+    },
+    {
+      "id": 80,
+      "prompt": "En FTP se quiere seleccionar la representación binaria de datos, no la representación de texto ASCII. La orden correspondiente es:",
+      "options": [
+        "`MODE S`",
+        "`STRU F`",
+        "`TYPE A`",
+        "`TYPE I`"
+      ],
+      "answer": "D",
+      "explanation": "En FTP, `TYPE I` selecciona la representación Image, que transporta los octetos de un archivo binario sin conversión de texto. `TYPE A` aplica la representación ASCII. [RFC 959](https://www.rfc-editor.org/rfc/rfc959.html) · [Bloque IV, tema 7, § 8.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#82-protocolos-y-puertos-habituales)."
+    },
+    {
+      "id": 81,
+      "prompt": "¿Qué campo TCP expresa la longitud de la cabecera en palabras de 32 bits?",
+      "options": [
+        "Sequence Number.",
+        "Urgent Pointer.",
+        "Window.",
+        "Data Offset."
+      ],
+      "answer": "D",
+      "explanation": "Data Offset expresa el tamaño de la cabecera TCP en palabras de 32 bits y señala dónde comienzan los datos. Con valor 5, la cabecera mide 20 octetos y carece de opciones. [RFC 9293](https://www.rfc-editor.org/rfc/rfc9293.html) · [Bloque IV, tema 7, § 7.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#73-tcp)."
+    },
+    {
+      "id": 82,
+      "prompt": "¿Qué variable de TCP representa el intervalo de espera del temporizador antes de retransmitir el segmento más antiguo que aún no ha sido confirmado?",
+      "options": [
+        "rwnd.",
+        "RTO.",
+        "RTT.",
+        "MSS."
+      ],
+      "answer": "B",
+      "explanation": "RTO (Retransmission Timeout) determina el tiempo de espera del temporizador de retransmisión. Cuando expira, TCP retransmite el segmento más antiguo todavía pendiente de confirmación. [RFC 6298](https://www.rfc-editor.org/rfc/rfc6298.html) · [Bloque IV, tema 7, § 7.5](../bloque-04-sistemas-y-comunicaciones/tema-07.md#75-fiabilidad-flujo-y-congestión)."
+    },
+    {
+      "id": 83,
+      "prompt": "¿Qué RFC define los bloques de direcciones IPv4 privadas de uso interno?",
+      "options": [
+        "RFC 8200.",
+        "RFC 3021.",
+        "RFC 1918.",
+        "RFC 4291."
+      ],
+      "answer": "C",
+      "explanation": "El RFC 1918 reserva `10.0.0.0/8`, `172.16.0.0/12` y `192.168.0.0/16` para uso privado. Los bloques pueden reutilizarse en redes distintas sin asignación pública global. [RFC 1918](https://www.rfc-editor.org/rfc/rfc1918.html) · [Bloque IV, tema 7, § 3.4](../bloque-04-sistemas-y-comunicaciones/tema-07.md#34-direcciones-especiales)."
+    },
+    {
+      "id": 84,
+      "prompt": "Antes de configurar protocolos de red sobre PPP, es necesario negociar y configurar el propio enlace punto a punto. Identifique el protocolo que lo hace:",
+      "options": [
+        "ICMP.",
+        "LCP.",
+        "IPCP.",
+        "ARP."
+      ],
+      "answer": "B",
+      "explanation": "LCP (Link Control Protocol) establece, configura y comprueba el enlace PPP. Los protocolos NCP intervienen después para configurar los protocolos de red transportados. [RFC 1661](https://www.rfc-editor.org/rfc/rfc1661.html) · [Bloque IV, tema 7, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#21-direcciones-y-tramas)."
+    },
+    {
+      "id": 85,
+      "prompt": "¿Qué protocolo complementa RTP proporcionando información de control y calidad de la sesión multimedia?",
+      "options": [
+        "RTCP.",
+        "SIP.",
+        "RSVP.",
+        "SDP."
+      ],
+      "answer": "A",
+      "explanation": "RTCP (RTP Control Protocol) complementa el flujo multimedia RTP con informes de recepción, estadísticas y datos de sincronización. Esto permite conocer la calidad observada por los participantes. [RFC 3550](https://www.rfc-editor.org/rfc/rfc3550.html) · [Bloque IV, tema 7, § 8.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#83-comunicación-multimedia)."
+    },
+    {
+      "id": 86,
+      "prompt": "¿Qué comando FTP permite al servidor anunciar un extremo de datos para que el cliente inicie la conexión en modo pasivo clásico?",
+      "options": [
+        "PORT.",
+        "RETR.",
+        "PASV.",
+        "TYPE."
+      ],
+      "answer": "C",
+      "explanation": "Con `PASV`, el servidor publica el extremo en el que espera la conexión de datos. El cliente inicia esa conexión al extremo anunciado durante el modo pasivo clásico. [RFC 959](https://www.rfc-editor.org/rfc/rfc959.html) · [Bloque IV, tema 7, § 8.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#82-protocolos-y-puertos-habituales)."
+    },
+    {
+      "id": 87,
+      "prompt": "¿Qué clase histórica de direcciones IPv4 identifica el espacio multicast?",
+      "options": [
+        "Clase D.",
+        "Clase E.",
+        "Clase A.",
+        "Clase B."
+      ],
+      "answer": "A",
+      "explanation": "La clase D histórica abarca `224.0.0.0/4`, el espacio de destinos multicast IPv4. Sus direcciones identifican grupos de recepción. [RFC 1112](https://www.rfc-editor.org/rfc/rfc1112.html) · [Bloque IV, tema 7, § 3.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#33-direccionamiento-histórico-por-clases) · [Bloque IV, tema 7, § 6.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#62-multicast)."
+    },
+    {
+      "id": 88,
+      "prompt": "En una conexión TCP el receptor anuncia ventana cero. ¿Qué mecanismo permite conocer su reapertura aunque se pierda el anuncio correspondiente?",
+      "options": [
+        "Sondeo keepalive.",
+        "Fast retransmit.",
+        "TIME_WAIT.",
+        "Sondeo de ventana cero."
+      ],
+      "answer": "D",
+      "explanation": "El sondeo de ventana cero (persistencia) obtiene el estado de la ventana aunque se pierda el anuncio de reapertura. No se usa para comprobar la inactividad de la conexión, como keepalive. [Bloque IV, tema 7, § 7.5](../bloque-04-sistemas-y-comunicaciones/tema-07.md#75-fiabilidad-flujo-y-congestión)."
+    },
+    {
+      "id": 89,
+      "prompt": "Para inspeccionar la secuencia de sistemas autónomos por los que ha pasado una ruta BGP-4 se consulta el atributo:",
+      "options": [
+        "`NEXT_HOP`",
+        "`MED`",
+        "`LOCAL_PREF`",
+        "`AS_PATH`"
+      ],
+      "answer": "D",
+      "explanation": "`AS_PATH` registra los sistemas autónomos asociados a la propagación de un anuncio BGP. Permite detectar bucles y aporta información para la selección de rutas según la política. [RFC 4271](https://www.rfc-editor.org/rfc/rfc4271.html) · [Bloque IV, tema 7, § 4.5](../bloque-04-sistemas-y-comunicaciones/tema-07.md#45-protocolos-de-encaminamiento)."
+    },
+    {
+      "id": 90,
+      "prompt": "¿Qué protocolo de estado de enlace se organiza en niveles 1 y 2 y no requiere encapsulación IP para sus PDU?",
+      "options": [
+        "RIPv2.",
+        "BGP.",
+        "OSPFv2.",
+        "IS-IS."
+      ],
+      "answer": "D",
+      "explanation": "IS-IS es un protocolo de estado de enlace con nivel 1 para encaminamiento interno al área y nivel 2 para la comunicación entre áreas. Sus PDU se transportan directamente sobre el enlace. [RFC 1195](https://www.rfc-editor.org/rfc/rfc1195.html) · [Bloque IV, tema 7, § 4.5](../bloque-04-sistemas-y-comunicaciones/tema-07.md#45-protocolos-de-encaminamiento)."
+    },
+    {
+      "id": 91,
+      "prompt": "¿Qué puerto utiliza habitualmente ONC RPC rpcbind?",
+      "options": [
+        "445.",
+        "2049.",
+        "111.",
+        "135."
+      ],
+      "answer": "C",
+      "explanation": "En ONC RPC, `rpcbind` asocia números de programa y versión con direcciones de transporte. La asignación habitual de su servicio es el puerto 111 en TCP y UDP. [RFC 1833](https://www.rfc-editor.org/rfc/rfc1833.html) · [IANA, puertos de servicio](https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml) · [Bloque IV, tema 7, § 8.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#82-protocolos-y-puertos-habituales)."
+    },
+    {
+      "id": 92,
+      "prompt": "Según la representación canónica del RFC 5952, ¿cómo debe abreviarse `2001:0DB8:0000:0000:00AA:0000:0000:0001`?",
+      "options": [
+        "`2001:db8::aa:0:0:1`",
+        "`2001:db8:0:0:aa::1`",
+        "`2001:0db8::00aa:0:0:1`",
+        "`2001:DB8::AA:0:0:1`"
+      ],
+      "answer": "A",
+      "explanation": "Las dos secuencias de ceros tienen la misma longitud. Se comprime la primera, se omiten los ceros iniciales y las letras se escriben en minúscula. [RFC 5952, apartado 4](https://www.rfc-editor.org/rfc/rfc5952.html#section-4) · [Bloque IV, tema 7, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#51-direccionamiento)."
+    },
+    {
+      "id": 93,
+      "prompt": "¿Qué mecanismo histórico encapsula IPv6 en UDP sobre IPv4 para atravesar determinados NAT?",
+      "options": [
+        "6to4.",
+        "Teredo.",
+        "IS-IS.",
+        "NAT64."
+      ],
+      "answer": "B",
+      "explanation": "Teredo es una técnica histórica de transición que encapsula paquetes IPv6 en UDP sobre IPv4. Ese transporte permite operar a través de determinados tipos de NAT IPv4. [RFC 4380](https://www.rfc-editor.org/rfc/rfc4380.html) · [Bloque IV, tema 7, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-07.md#54-coexistencia-y-transición)."
+    },
+    {
+      "id": 94,
+      "prompt": "Identifique el protocolo que funciona sobre UDP, ofrece flujos fiables multiplexados e integra TLS 1.3:",
+      "options": [
+        "TCP Reno.",
+        "RTP.",
+        "SCTP clásico.",
+        "QUIC."
+      ],
+      "answer": "D",
+      "explanation": "QUIC funciona sobre UDP y multiplexa flujos con entrega fiable. Integra el establecimiento de claves de TLS 1.3, que protege el intercambio y autentica los extremos según el modo usado. [RFC 9000](https://www.rfc-editor.org/rfc/rfc9000.html) · [RFC 9001](https://www.rfc-editor.org/rfc/rfc9001.html) · [Bloque IV, tema 7, § 7.6](../bloque-04-sistemas-y-comunicaciones/tema-07.md#76-comparación-y-otros-transportes)."
+    },
+    {
+      "id": 95,
+      "prompt": "Un host IPv6 recibe un Router Advertisement con un prefijo /64 apto para SLAAC, indicador A activo y tiempos de vida del prefijo positivos. El campo `Router Lifetime` vale cero. ¿Qué puede hacer el host a partir de ese anuncio?",
+      "options": [
+        "Usar el emisor como router por defecto y descartar el prefijo para SLAAC.",
+        "Usar el emisor como router por defecto y formar una dirección mediante SLAAC.",
+        "Descartar tanto el prefijo para SLAAC como al emisor como router por defecto.",
+        "Formar una dirección mediante SLAAC sin usar al emisor como router por defecto."
+      ],
+      "answer": "D",
+      "explanation": "El indicador A permite usar el prefijo anunciado para SLAAC. Un `Router Lifetime` de cero excluye al emisor como router por defecto y es independiente de la validez del prefijo. [RFC 4861, apartado 4.2](https://www.rfc-editor.org/rfc/rfc4861.html#section-4.2) · [RFC 4862, apartado 5.5.3](https://www.rfc-editor.org/rfc/rfc4862.html#section-5.5.3) · [Bloque IV, tema 7, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#53-neighbor-discovery-y-configuración)."
+    },
+    {
+      "id": 96,
+      "prompt": "¿Qué campo de Ethernet II identifica el protocolo encapsulado?",
+      "options": [
+        "FCS.",
+        "MAC de origen.",
+        "EtherType.",
+        "Preámbulo."
+      ],
+      "answer": "C",
+      "explanation": "EtherType permite identificar qué protocolo contiene una trama Ethernet II. El receptor usa ese valor para entregar la carga al módulo correspondiente, como IPv4, IPv6 o ARP. [Bloque IV, tema 7, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#21-direcciones-y-tramas)."
+    },
+    {
+      "id": 97,
+      "prompt": "Seleccione el puerto UDP en el que recibe el cliente DHCPv6:",
+      "options": [
+        "546.",
+        "67.",
+        "547.",
+        "68."
+      ],
+      "answer": "A",
+      "explanation": "El cliente DHCPv6 recibe en UDP 546. Los servidores y agentes de retransmisión emplean UDP 547 en los intercambios que les corresponden. [RFC 9915, § 7.2](https://www.rfc-editor.org/rfc/rfc9915.html#section-7.2) · [Bloque IV, tema 7, § 8.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#81-resolución-y-configuración)."
+    },
+    {
+      "id": 98,
+      "prompt": "Al analizar un fragmento IPv4 se quiere saber si, después del fragmento actual, hay otros fragmentos del mismo datagrama. Seleccione el indicador que proporciona esa información.",
+      "options": [
+        "ECN.",
+        "MF.",
+        "ACK.",
+        "DF."
+      ],
+      "answer": "B",
+      "explanation": "MF (More Fragments) indica que hay datos del mismo datagrama en fragmentos posteriores. El fragmento final pone MF a cero y mantiene su posición mediante Fragment Offset. [RFC 791](https://www.rfc-editor.org/rfc/rfc791.html) · [Bloque IV, tema 7, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#32-fragmentación-y-mtu)."
+    },
+    {
+      "id": 99,
+      "prompt": "¿Qué número de saltos representa una ruta inalcanzable en RIP?",
+      "options": [
+        "255.",
+        "32.",
+        "16.",
+        "15."
+      ],
+      "answer": "C",
+      "explanation": "RIP considera inalcanzable una red cuya métrica llega a 16 saltos. El mayor valor que todavía representa una ruta utilizable es 15. [RFC 2453](https://www.rfc-editor.org/rfc/rfc2453.html) · [Bloque IV, tema 7, § 4.5](../bloque-04-sistemas-y-comunicaciones/tema-07.md#45-protocolos-de-encaminamiento)."
+    },
+    {
+      "id": 100,
+      "prompt": "Seleccione la parte de un datagrama IPv4 que abarca el campo de comprobación `Header Checksum`:",
+      "options": [
+        "La carga útil del datagrama IPv4.",
+        "La trama Ethernet completa.",
+        "La cabecera IPv4.",
+        "La cabecera y toda la carga útil."
+      ],
+      "answer": "C",
+      "explanation": "Header Checksum cubre exclusivamente la cabecera IPv4, incluidas las opciones presentes. Cuando cambia un campo de la cabecera, como TTL, los equipos de reenvío actualizan la suma. [RFC 791](https://www.rfc-editor.org/rfc/rfc791.html) · [Bloque IV, tema 7, § 3.1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#31-características-y-cabecera)."
+    },
+    {
+      "id": 101,
+      "prompt": "De los siguientes protocolos de enrutamiento, ¿cuál utiliza un algoritmo de vector de distancia?",
+      "options": [
+        "OSPF",
+        "IGRP",
+        "IS-IS",
+        "OLSR"
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 73
+      },
+      "explanation": "IGRP es un protocolo histórico de vector de distancia de Cisco, frente a los de estado de enlace. [Bloque IV, tema 7, § 6](../bloque-04-sistemas-y-comunicaciones/tema-07.md#6-protocolos-de-control-de-internet)"
+    },
+    {
+      "id": 102,
+      "prompt": "En relación a TCP y UDP indique cuál de las siguientes características NO es correcta:",
+      "options": [
+        "TCP es fiable.",
+        "UDP obliga al nivel de red a verificar que el envío es correcto.",
+        "TCP trabaja con un flujo de bytes.",
+        "UDP es un protocolo sin conexión."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 80
+      },
+      "explanation": "UDP no garantiza entrega ni orden ni exige confirmación; TCP sí proporciona entrega fiable y ordenada. [Bloque IV, tema 7, § 7](../bloque-04-sistemas-y-comunicaciones/tema-07.md#7-capa-de-transporte)"
+    },
+    {
+      "id": 103,
+      "prompt": "¿Cuál es el prefijo de dirección de Multicast en IPv6?",
+      "options": [
+        "::1/128",
+        "224.0.0.0/4",
+        "FF00::/8",
+        "FC00::/7"
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 73
+      },
+      "explanation": "Las direcciones IPv6 multicast empiezan por FF, es decir, FF00::/8. [Bloque IV, tema 7, § 5](../bloque-04-sistemas-y-comunicaciones/tema-07.md#5-ipv6)"
+    },
+    {
+      "id": 104,
+      "prompt": "Seleccione la respuesta correcta sobre los niveles y servicios del modelo OSI:",
+      "options": [
+        "El modelo OSI se compone de 7 niveles, pero se pude asimilar a un modelo de referencia simplificado de solamente 2 niveles: TCP (Niveles 1 a 4) e IP (Niveles 5, 6 y 7).",
+        "Las entidades en un nivel N+1 ofrecen servicios que son utilizados por las entidades del nivel N.",
+        "Un servicio confirmado utiliza las 4 primitivas de comunicación entre capas: Request, Indication, Response, Confirm.",
+        "Un servicio no confirmado utiliza 3 de las 4 primitivas: Request, Indication, Response."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 74
+      },
+      "explanation": "El servicio confirmado incluye solicitud, indicación, respuesta y confirmación; el no confirmado prescinde de las dos últimas. [Bloque IV, tema 7, § 1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#1-arquitecturas-de-comunicación)"
+    },
+    {
+      "id": 105,
+      "prompt": "¿Qué protocolo hay que utilizar para obtener una dirección física a partir de una dirección lógica?",
+      "options": [
+        "RARP.",
+        "NAT.",
+        "ARP.",
+        "PAT."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 58
+      },
+      "explanation": "ARP resuelve la dirección MAC correspondiente a una IPv4 dentro del enlace local. [Bloque IV, tema 7, § 2](../bloque-04-sistemas-y-comunicaciones/tema-07.md#2-capa-de-acceso-a-red)"
+    },
+    {
+      "id": 106,
+      "prompt": "¿Cuál de las siguientes respuestas es correcta respecto al modelo OSI de ISO?",
+      "options": [
+        "Las capas o niveles del modelo OSI son: Física, de red, de transporte, de sesión, de presentación y de aplicación.",
+        "La versión actual del estándar OSI es la ISO/IEC 7498-1:1994.",
+        "La capa de transporte se ocupa, entre otros, de aspectos como el enrutamiento, el reenvío y el direccionamiento a través de una red.",
+        "La capa de sesión a menudo se divide en dos subcapas: la capa de control de acceso a los medios (MAC) y la capa de control de enlace lógico (LLC)."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 72
+      },
+      "explanation": "ISO/IEC 7498-1:1994 sigue vigente y formaliza el modelo OSI de siete capas; MAC y LLC pertenecen a enlace. [ISO](https://www.iso.org/standard/20269.html) · [Bloque IV, tema 7, § 1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#1-arquitecturas-de-comunicación)"
+    },
+    {
+      "id": 107,
+      "prompt": "¿Cuál es la respuesta correcta con respecto modelo TCP/IP?",
+      "options": [
+        "La arquitectura TCP/IP tiene cinco capas o niveles: Acceso a red, Internet, Transporte, Sesión y Aplicación.",
+        "TCP y UDP son protocolos de la capa de Internet.",
+        "Telnet es un protocolo de la capa de sesión.",
+        "ICMP es un protocolo de la capa de Internet."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 73
+      },
+      "explanation": "ICMP es un protocolo de control de la capa Internet, no un protocolo de transporte. [Bloque IV, tema 7, § 1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#1-arquitecturas-de-comunicación)"
+    },
+    {
+      "id": 108,
+      "prompt": "Relativa al direccionamiento IPv4, indique la respuesta INCORRECTA:",
+      "options": [
+        "La dirección 172.16.52.63 es una dirección de clase B.",
+        "Las direcciones 192.168.123.71 y 192.168.123.133 con máscara de subred 255.255.255.192 se encuentran en la misma red.",
+        "Las redes de clase A usan una máscara de subred predeterminada de 255.0.0.0.",
+        "En las redes clase C se permite direccionar 254 equipos como máximo."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 74
+      },
+      "explanation": "Con /26 los rangos son bloques de 64 direcciones: .71 está en .64–.127 y .133 en .128–.191, dos subredes distintas. [Bloque IV, tema 7, § 4](../bloque-04-sistemas-y-comunicaciones/tema-07.md#4-subredes-y-encaminamiento-ipv4)"
+    },
+    {
+      "id": 109,
+      "prompt": "Dentro del modelo de referencia OSI, ¿qué capa tiene como función principal la negociación de la sintaxis de transferencia y la aplicación de transformaciones de datos tales como el cifrado y la compresión?",
+      "options": [
+        "Capa de sesión.",
+        "Capa de presentación.",
+        "Capa de aplicación.",
+        "Capa de transporte."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 71
+      },
+      "explanation": "La capa de presentación OSI transforma representaciones y sintaxis de datos, incluido cifrado o compresión conceptual. [Bloque IV, tema 7, § 1](../bloque-04-sistemas-y-comunicaciones/tema-07.md#1-arquitecturas-de-comunicación)"
+    },
+    {
+      "id": 110,
+      "prompt": "Dada la red 10.0.0.0/8, se necesitan crear 600 subredes. ¿Cuál es la máscara de subred mínima que satisface este requisito?",
+      "options": [
+        "/17",
+        "/18",
+        "/16",
+        "/19"
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 73
+      },
+      "explanation": "Para 600 subredes se necesitan 10 bits (2^10=1024, 2^9=512), por lo que /8+10=/18. [Bloque IV, tema 7, § 4](../bloque-04-sistemas-y-comunicaciones/tema-07.md#4-subredes-y-encaminamiento-ipv4)"
+    },
+    {
+      "id": 111,
+      "prompt": "Según establece la RFC 8200, ¿cuál es el propósito del campo \"Hop Limit\" en la cabecera fija de IPv6?",
+      "options": [
+        "Determinar la prioridad de la calidad de servicio (QoS) del paquete.",
+        "Indicar el número máximo de saltos que un paquete puede dar antes de ser descartado.",
+        "Especificar el tamaño total de la carga útil del paquete.",
+        "Identificar el tipo de cabecera de extensión que sigue a la cabecera fija."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 74
+      },
+      "explanation": "Hop Limit se decrementa en cada nodo de reenvío; al agotarse el paquete se descarta. [Bloque IV, tema 7, § 5](../bloque-04-sistemas-y-comunicaciones/tema-07.md#5-ipv6)"
+    },
+    {
+      "id": 112,
+      "prompt": "El protocolo SIP (Session Initiation Protocol) utiliza por defecto el puerto:",
+      "options": [
+        "Solo 5060 UDP.",
+        "Solo 6050 UDP.",
+        "5060 tanto en TCP como en UDP.",
+        "6050 tanto en TCP como en UDP."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 72
+      },
+      "explanation": "SIP emplea por defecto el puerto 5060 TCP o UDP; para SIP protegido con TLS se utiliza habitualmente 5061. [Bloque IV, tema 7, § 8](../bloque-04-sistemas-y-comunicaciones/tema-07.md#8-protocolos-de-aplicación)"
+    },
+    {
+      "id": 113,
+      "prompt": "Señale la respuesta correcta con respecto a CG-NAT:",
+      "options": [
+        "Es una solución de los operadores que hace que muchos clientes se conecten a Internet utilizando la misma dirección IPv4.",
+        "Es una solución que hace que muchos clientes que se conectan a Internet utilicen varias direcciones IP.",
+        "Es una solución que permite la asignación de varias direcciones IP privadas a una dirección IP pública entre direcciones locales y globales.",
+        "Es una solución que permite la creación de una red de área extensa definida por software."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 73
+      },
+      "explanation": "CG-NAT comparte una IPv4 pública entre múltiples abonados del proveedor, mediante traducción de direcciones y puertos. [Bloque IV, tema 7, § 3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#3-protocolo-ipv4)"
+    },
+    {
+      "id": 114,
+      "prompt": "De entre las siguientes direcciones IPv4, ¿cuál es la que pertenece a la Clase A?",
+      "options": [
+        "2.17.39.162",
+        "142.250.200.131",
+        "239.255.255.255",
+        "192.168.0.59"
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 74
+      },
+      "explanation": "En la clasificación histórica IPv4, clase A tiene primer octeto 1–126; 2.17.39.162 pertenece a ese rango. [Bloque IV, tema 7, § 3](../bloque-04-sistemas-y-comunicaciones/tema-07.md#3-protocolo-ipv4)"
+    },
+    {
+      "id": 115,
+      "prompt": "¿Qué protocolo usa por defecto el puerto TCP/23?",
+      "options": [
+        "FTP.",
+        "SMTP.",
+        "SSH.",
+        "TELNET."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 75
+      },
+      "explanation": "Telnet usa por defecto TCP 23; SSH usa TCP 22 y protege la sesión mediante criptografía. [Bloque IV, tema 7, § 8](../bloque-04-sistemas-y-comunicaciones/tema-07.md#8-protocolos-de-aplicación)"
+    }
+  ]
+}

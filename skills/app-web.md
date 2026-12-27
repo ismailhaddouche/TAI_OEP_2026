@@ -13,13 +13,13 @@ Las apps son la versión interactiva de los apuntes, flashcards, tests y supuest
 | --- | --- | --- |
 | Apuntes | `apuntes/app/` | Temas Markdown de `apuntes/bloque-*/tema-*.md` |
 | Flashcards | `apuntes/flashcards/app/` | Mazos JSON de `apuntes/flashcards/` |
-| Tests | `apuntes/tests/app/` | Cuestionarios Markdown y sus anexos en `apuntes/tests/` |
-| Supuestos | `apuntes/practico/app/` | Enunciados, solucionarios, diagramas y anexos en `apuntes/practico/` |
+| Tests | `apuntes/tests/app/` | JSON por tema de `apuntes/tests/` |
+| Supuestos | `apuntes/practico/app/` | JSON por caso de `apuntes/practico/` y SVG de `apuntes/practico/diagramas/` |
 | Exámenes | `apuntes/examenes/app/` | JSON de `apuntes/examenes/` y capturas originales de `recursos/examenes/` |
 
 ## Editar
 
-Cambia las preguntas, claves y explicaciones en los cuestionarios, solucionarios y anexos. Cambia las flashcards en los JSON por tema. Los tests y las flashcards conservan los 34 títulos del programa oficial. El constructor incorpora también los 15 supuestos, con los enunciados y las preguntas en el orden de cada fuente, y vuelca los datos en `dist/apps/`. Tests y supuestos comparten el formato de pregunta en la exportación web. Los Tests admiten un número variable de preguntas por tema (mínimo 100); el constructor obtiene el total de los archivos Markdown. Las preguntas procedentes del INAP conservan enlace a su examen original en la explicación.
+Cambia las preguntas, claves y explicaciones en el mismo objeto del JSON de Tests o Supuestos; cambia `statement` para el enunciado general del Supuesto. Cambia las flashcards en los JSON por tema. Los tests y las flashcards conservan los 34 títulos del programa oficial. El constructor incorpora también los 15 supuestos, con los enunciados y las preguntas en el orden de cada fuente, y vuelca los datos en `dist/apps/`. Tests y supuestos comparten el formato de pregunta en la exportación web. Los Tests admiten un número variable de preguntas por tema (mínimo 100); el constructor obtiene el total de los arrays `questions`. Los datos de `dist/apps/` son derivados: nunca editar los `data.json` de salida. La validación de la app coteja enunciados, alternativas, claves y explicaciones con los JSON fuente de los 34 temas y 15 casos. Las preguntas procedentes del INAP conservan su metadato `origin`, del que se genera el enlace al examen original. Los campos Markdown se conservan y el constructor transforma `answer` (A–D) al índice de la opción que usa la interfaz; no se modifica la corrección ni el diseño.
 
 El `app.js` de tests, supuestos y flashcards configura su sesión a través de [`common.js`](../recursos/apps/assets/common.js), que carga el banco y gestiona los errores. El [selector y el sorteo por bloque o tema](../recursos/apps/assets/bank.js) se comparten entre tests y flashcards. El [renderizado Markdown](../recursos/apps/assets/markdown.js) se comparte entre tests, supuestos y flashcards; el lector usa Pandoc.
 
@@ -37,7 +37,7 @@ Los acentos de bloque se generan en `dist/apps/assets/bloques.css` desde `COLORE
 
 - Apuntes: el tema seleccionado determina el bloque de todas sus píldoras.
 - Tests y flashcards: el bloque se actualiza con cada pregunta o flashcard, incluso en sesiones mezcladas. El mapa de preguntas y el desglose de resultados conservan el color de cada bloque.
-- Supuestos: el enunciado es de Desarrollo (III). Cada pregunta toma el bloque de las referencias de su anexo explicativo; si cita varios bloques o ninguno, conserva la base neutra.
+- Supuestos: el enunciado es de Desarrollo (III). Cada pregunta toma el bloque de las referencias de su campo `explanation`; si cita varios bloques o ninguno, conserva la base neutra.
 - Exámenes: la primera parte conserva la base neutra; la segunda usa el bloque III o IV del supuesto elegido. No se asigna un bloque a las preguntas de teoría sin clasificación oficial.
 
 ## Lector de apuntes
@@ -78,6 +78,8 @@ python -m scripts.validar_app_estilo
 python -m scripts.validar_app_examenes
 python -m http.server 8000 --directory dist/apps
 ```
+
+Si se ha construido con `--repositorio` y `--referencia` personalizados, pasa los mismos parámetros a `scripts.validar_app_estilo` para cotejar los enlaces generados.
 
 Abre [el portal de las apps](http://localhost:8000/) para comprobar las cinco interfaces. El validador del lector contrasta todos los bloques de texto, tablas y diagramas con la fuente, verifica sus recursos y prueba la navegación en Chromium móvil. El validador de estilo comprueba el logotipo, la cuadrícula, los bordes uniformes, la navegación y los colores de bloque en las seis páginas en móvil y escritorio. El constructor comprueba los 34 cuestionarios, los 34 mazos, los 15 supuestos y sus anexos, y el archivo de exámenes oficiales. Si cambias los validadores, ejecuta también `python -m scripts.pdf.validar_fuentes`.
 

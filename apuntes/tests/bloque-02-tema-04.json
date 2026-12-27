@@ -1,0 +1,1458 @@
+{
+  "id": "II.4",
+  "title": "Sistemas operativos. Características y elementos constitutivos. Sistemas Windows. Sistemas Unix y Linux. Sistemas operativos para dispositivos móviles.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "¿Qué combinación corresponde a la arquitectura y al sistema de archivos de iOS moderno?",
+      "options": [
+        "Windows NT y NTFS.",
+        "Darwin y FAT32.",
+        "XNU y APFS.",
+        "Linux y ext4."
+      ],
+      "answer": "C",
+      "explanation": "iOS usa XNU como núcleo y APFS como sistema de archivos en las versiones modernas. XNU forma parte de Darwin, la base del sistema operativo de Apple. [Apple, código fuente y descripción de XNU](https://github.com/apple-oss-distributions/xnu) · [Bloque II, tema 4, § 7.3](../bloque-02-tecnologia-basica/tema-04.md#73-ios-y-ipados)."
+    },
+    {
+      "id": 2,
+      "prompt": "Con páginas de 4 KiB y direcciones virtuales de 32 bits, ¿cuántos bits identifican el desplazamiento?",
+      "options": [
+        "12.",
+        "10.",
+        "20.",
+        "16."
+      ],
+      "answer": "A",
+      "explanation": "Una página de 4 KiB contiene 4096 = 2¹² bytes. Se necesitan doce bits para elegir un byte dentro de ella; los restantes identifican la página virtual. [Bloque II, tema 4, § 2.4](../bloque-02-tecnologia-basica/tema-04.md#24-gestión-de-memoria)."
+    },
+    {
+      "id": 3,
+      "prompt": "Dos hilos acceden al mismo recurso mutable. ¿Qué comportamiento indica una condición de carrera?",
+      "options": [
+        "El resultado depende del orden temporal de accesos concurrentes no coordinados.",
+        "Dos hilos mantienen recursos y esperan circularmente los que retiene el otro.",
+        "Cada proceso trabaja con una copia privada y el resultado es independiente del orden.",
+        "El sistema sustituye una página de memoria por otra."
+      ],
+      "answer": "A",
+      "explanation": "En una condición de carrera, el resultado depende de cómo se intercalan accesos concurrentes que necesitan coordinación. La sincronización establece qué operaciones pueden solaparse con seguridad. [Bloque II, tema 4, § 2.3.2](../bloque-02-tecnologia-basica/tema-04.md#232-sincronización-y-espera-por-recursos)."
+    },
+    {
+      "id": 4,
+      "prompt": "Una aplicación de Windows necesita iniciar otro ejecutable como un proceso independiente. ¿Qué función de Win32 crea el nuevo proceso y su hilo principal?",
+      "options": [
+        "`OpenProcess`.",
+        "`CreateThread`.",
+        "`CreateProcess`.",
+        "`GetCurrentProcessId`."
+      ],
+      "answer": "C",
+      "explanation": "`CreateProcess` crea un proceso para el ejecutable indicado junto con su hilo principal. [Microsoft Learn, funciones de procesos e hilos](https://learn.microsoft.com/en-us/windows/win32/procthread/process-and-thread-functions) · [Bloque II, tema 4, § 4.2.2](../bloque-02-tecnologia-basica/tema-04.md#422-creación-de-procesos-y-memoria-en-windows)."
+    },
+    {
+      "id": 5,
+      "prompt": "Tres procesos A, B y C llegan simultáneamente y requieren 6, 2 y 4 unidades de CPU. Si FCFS los atiende en ese orden sin sobrecarga, ¿cuál es su espera media?",
+      "options": [
+        "4 unidades.",
+        "6 unidades.",
+        "14/3 unidades.",
+        "12 unidades."
+      ],
+      "answer": "C",
+      "explanation": "En FCFS, A comienza de inmediato, B espera 6 unidades y C espera las 6 de A más las 2 de B. La espera media es (0 + 6 + 8) ÷ 3 = 14/3 unidades. [Bloque II, tema 4, § 2.2](../bloque-02-tecnologia-basica/tema-04.md#22-planificación-del-procesador)."
+    },
+    {
+      "id": 6,
+      "prompt": "Seleccione el archivo de Windows en el que se almacena la información necesaria para reanudar el sistema tras hibernar.",
+      "options": [
+        "`hiberfil.sys`.",
+        "`swapfile.sys`.",
+        "`MEMORY.DMP`.",
+        "`pagefile.sys`."
+      ],
+      "answer": "A",
+      "explanation": "`hiberfil.sys` guarda la información que Windows utiliza para reanudar el sistema desde la hibernación. Windows lo sitúa en la raíz de la unidad donde está instalado. [Microsoft Learn, archivo de hibernación](https://learn.microsoft.com/en-us/troubleshoot/windows-client/setup-upgrade-and-drivers/disable-and-re-enable-hibernation) · [Bloque II, tema 4, § 4.2](../bloque-02-tecnologia-basica/tema-04.md#42-arranque-procesos-y-servicios)."
+    },
+    {
+      "id": 7,
+      "prompt": "En PowerShell se envía por la tubería una colección de objetos para contar sus elementos. ¿Qué cmdlet proporciona ese recuento en su propiedad `Count`?",
+      "options": [
+        "`Select-Object`.",
+        "`Measure-Object`.",
+        "`Get-Member`.",
+        "`Format-Table`."
+      ],
+      "answer": "B",
+      "explanation": "`Measure-Object` calcula medidas sobre los objetos recibidos y proporciona el recuento en `Count`. La representación de esos objetos en pantalla puede ocupar un número distinto de líneas. [Microsoft Learn, Measure-Object](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/measure-object) · [Bloque II, tema 4, § 4.8.3](../bloque-02-tecnologia-basica/tema-04.md#483-sintaxis-y-automatización)."
+    },
+    {
+      "id": 8,
+      "prompt": "Un disco externo se utilizará para intercambiar archivos de más de 4 GiB entre Windows y macOS. Seleccione el formato con soporte nativo habitual de lectura y escritura en ambos sistemas.",
+      "options": [
+        "FAT32.",
+        "ext2.",
+        "exFAT.",
+        "NTFS."
+      ],
+      "answer": "C",
+      "explanation": "exFAT tiene soporte habitual de lectura y escritura tanto en Windows como en macOS. Admite ficheros mayores de 4 GiB, que es el requisito del intercambio planteado. [Apple, formatos compatibles en Utilidad de Discos](https://support.apple.com/guide/disk-utility/file-system-formats-dsku19ed921c/mac) · [Bloque II, tema 4, § 4.4.1](../bloque-02-tecnologia-basica/tema-04.md#441-fat-y-exfat)."
+    },
+    {
+      "id": 9,
+      "prompt": "Un segmento tiene dirección base 8000 y longitud de 600 bytes. Si los desplazamientos válidos empiezan en cero, ¿qué ocurre al intentar acceder al desplazamiento 600?",
+      "options": [
+        "El acceso es válido y se obtiene la dirección 8600.",
+        "El acceso es válido y se obtiene la dirección 600.",
+        "El acceso es válido y se obtiene la dirección 8000.",
+        "El acceso rebasa el límite del segmento."
+      ],
+      "answer": "D",
+      "explanation": "Una longitud de 600 bytes admite desplazamientos de 0 a 599. El desplazamiento 600 rebasa el límite del segmento y la comprobación de límites impide el acceso. [Bloque II, tema 4, § 2.4](../bloque-02-tecnologia-basica/tema-04.md#24-gestión-de-memoria)."
+    },
+    {
+      "id": 10,
+      "prompt": "En los estados de hilo documentados de Windows NT, ¿qué significa Standby?",
+      "options": [
+        "Seleccionado como próximo hilo para un procesador.",
+        "Ejecutándose ya en un procesador.",
+        "En espera de una operación de E/S.",
+        "Finalizado y pendiente de recogida por el padre."
+      ],
+      "answer": "A",
+      "explanation": "En el modelo de planificación de Windows, Standby identifica al hilo seleccionado para ejecutarse a continuación en un procesador. El hilo está a la espera de que se realice la transferencia de control. [Microsoft Learn, estados de Win32_Thread](https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/win32-thread) · [Bloque II, tema 4, § 4.2.1](../bloque-02-tecnologia-basica/tema-04.md#421-estados-y-planificación-de-hilos-en-windows-nt)."
+    },
+    {
+      "id": 11,
+      "prompt": "¿Qué cmdlet se prefiere para consultar instancias CIM en sustitución del uso histórico de WMIC?",
+      "options": [
+        "`Get-CimInstance`.",
+        "`Get-Content`.",
+        "`Get-Acl`.",
+        "`Get-ChildItem`."
+      ],
+      "answer": "A",
+      "explanation": "`Get-CimInstance` consulta instancias del modelo CIM desde PowerShell. Es el equivalente recomendado para muchas consultas que antes se realizaban con la utilidad WMIC. [Microsoft Learn, Get-CimInstance](https://learn.microsoft.com/en-us/powershell/module/cimcmdlets/get-ciminstance) · [Bloque II, tema 4, § 4.8.2](../bloque-02-tecnologia-basica/tema-04.md#482-administración-del-sistema)."
+    },
+    {
+      "id": 12,
+      "prompt": "En un planificador por prioridades, algunas tareas de baja prioridad esperan indefinidamente. Identifique la técnica con la que se puede mitigar ese problema.",
+      "options": [
+        "Envejecimiento (aging).",
+        "Paginación por demanda.",
+        "Exclusión mutua.",
+        "Fragmentación interna."
+      ],
+      "answer": "A",
+      "explanation": "El envejecimiento aumenta progresivamente la prioridad efectiva de una tarea en función de su espera. Así se reduce el riesgo de que quede postergada indefinidamente. [Bloque II, tema 4, § 2.2](../bloque-02-tecnologia-basica/tema-04.md#22-planificación-del-procesador)."
+    },
+    {
+      "id": 13,
+      "prompt": "¿Qué estructura de NTFS contiene registros de archivos y directorios?",
+      "options": [
+        "`$Secure`.",
+        "`$MFT`.",
+        "`$LogFile`.",
+        "`$Bitmap`."
+      ],
+      "answer": "B",
+      "explanation": "La Master File Table, identificada como `$MFT`, contiene registros y atributos de archivos y directorios de un volumen NTFS. [Microsoft Learn, tabla maestra de archivos](https://learn.microsoft.com/en-us/windows/win32/fileio/master-file-table) · [Bloque II, tema 4, § 4.4.2](../bloque-02-tecnologia-basica/tema-04.md#442-ntfs)."
+    },
+    {
+      "id": 14,
+      "prompt": "En comparación con un núcleo monolítico clásico, señale la afirmación que describe un micronúcleo.",
+      "options": [
+        "No admite comunicación entre procesos.",
+        "Desplaza diversos servicios a procesos separados del núcleo.",
+        "Carece de mecanismos de planificación.",
+        "Ejecuta los controladores y los servicios principales dentro del núcleo en modo privilegiado."
+      ],
+      "answer": "B",
+      "explanation": "Un micronúcleo mantiene un conjunto básico de funciones, como planificación, memoria básica y comunicación. Otros servicios se organizan en procesos separados que se comunican con el núcleo. [Bloque II, tema 4, § 1.4](../bloque-02-tecnologia-basica/tema-04.md#14-arquitecturas-del-núcleo)."
+    },
+    {
+      "id": 15,
+      "prompt": "Al comparar el modo de ejecución de Linux en WSL 1 y WSL 2, señale la afirmación correcta.",
+      "options": [
+        "WSL 1 ejecuta un núcleo Linux en una máquina virtual ligera.",
+        "Ambos arrancan Linux en una partición separada mediante arranque dual.",
+        "WSL 2 ejecuta un núcleo Linux en una máquina virtual ligera.",
+        "WSL 2 traduce llamadas al sistema en Windows en lugar de arrancar un núcleo Linux."
+      ],
+      "answer": "C",
+      "explanation": "WSL 2 ejecuta un núcleo Linux real en una máquina virtual ligera gestionada por Windows. WSL 1 implementa la compatibilidad traduciendo llamadas del sistema. [Microsoft Learn, comparación de WSL 1 y WSL 2](https://learn.microsoft.com/en-us/windows/wsl/compare-versions) · [Bloque II, tema 4, § 4.1](../bloque-02-tecnologia-basica/tema-04.md#41-evolución-y-arquitectura) · [Bloque II, tema 4, § 6](../bloque-02-tecnologia-basica/tema-04.md#6-comparación-de-windows-y-unixlinux)."
+    },
+    {
+      "id": 16,
+      "prompt": "¿Qué proceso está asociado a los servicios de seguridad local y autenticación de Windows?",
+      "options": [
+        "`smss.exe`.",
+        "`lsass.exe`.",
+        "`explorer.exe`.",
+        "`csrss.exe`."
+      ],
+      "answer": "B",
+      "explanation": "`lsass.exe` ejecuta el servicio del subsistema de autoridad de seguridad local. Está asociado a la autenticación y a la aplicación de la política de seguridad de Windows. [Microsoft Learn, autenticación de Windows](https://learn.microsoft.com/en-us/windows-server/security/windows-authentication/credentials-processes-in-windows-authentication) · [Bloque II, tema 4, § 4.2](../bloque-02-tecnologia-basica/tema-04.md#42-arranque-procesos-y-servicios) · [Bloque II, tema 4, § 4.5](../bloque-02-tecnologia-basica/tema-04.md#45-registro-usuarios-y-seguridad)."
+    },
+    {
+      "id": 17,
+      "prompt": "¿Qué sistema virtual expone información sobre procesos en Linux?",
+      "options": [
+        "SquashFS.",
+        "procfs.",
+        "ext4.",
+        "NFS."
+      ],
+      "answer": "B",
+      "explanation": "procfs ofrece una vista virtual del estado del sistema y de sus procesos. Cuando está montado en `/proc`, Linux expone información de cada proceso a través de entradas correspondientes a su PID. [Linux Kernel, sistema de archivos procfs](https://docs.kernel.org/filesystems/proc.html) · [Bloque II, tema 4, § 5.5.4](../bloque-02-tecnologia-basica/tema-04.md#554-sistemas-virtuales-remotos-y-especiales) · [Bloque II, tema 4, § 5.3](../bloque-02-tecnologia-basica/tema-04.md#53-jerarquía-de-directorios)."
+    },
+    {
+      "id": 18,
+      "prompt": "¿Qué comando ADB copia un archivo desde un dispositivo autorizado al ordenador?",
+      "options": [
+        "`adb pull`.",
+        "`adb devices`.",
+        "`adb install`.",
+        "`adb push`."
+      ],
+      "answer": "A",
+      "explanation": "`adb pull` transfiere un fichero desde el dispositivo Android autorizado al ordenador. La dirección inversa, del ordenador al dispositivo, se realiza con `adb push`. [Android Developers, Android Debug Bridge](https://developer.android.com/tools/adb#copyfiles) · [Bloque II, tema 4, § 7.2](../bloque-02-tecnologia-basica/tema-04.md#72-android)."
+    },
+    {
+      "id": 19,
+      "prompt": "En Linux la cuenta `ana` ya pertenece a otros grupos suplementarios; se desea añadirla al grupo existente `soporte` conservando esas pertenencias. Seleccione la orden adecuada.",
+      "options": [
+        "`usermod -G soporte ana`.",
+        "`usermod -aG soporte ana`.",
+        "`useradd -g soporte ana`.",
+        "`groupadd ana soporte`."
+      ],
+      "answer": "B",
+      "explanation": "En `usermod -aG soporte ana`, `-G` indica el grupo suplementario y `-a` lo añade a las pertenencias existentes del usuario. [Manual de usermod](https://man7.org/linux/man-pages/man8/usermod.8.html) · [Bloque II, tema 4, § 5.8.3](../bloque-02-tecnologia-basica/tema-04.md#583-permisos-y-administración-de-cuentas)."
+    },
+    {
+      "id": 20,
+      "prompt": "Tras una llamada exitosa a `fork()` en Unix, ¿qué valor recibe el proceso hijo?",
+      "options": [
+        "`Su propio PID`.",
+        "`0`.",
+        "`El PID del padre`.",
+        "`−1`."
+      ],
+      "answer": "B",
+      "explanation": "Tras una llamada correcta a `fork()`, el proceso hijo recibe 0 y el padre recibe el PID del hijo. Cada proceso puede distinguir con ese valor qué rama de ejecución sigue. [POSIX, fork](https://pubs.opengroup.org/onlinepubs/9799919799/functions/fork.html) · [Bloque II, tema 4, § 5.1.1](../bloque-02-tecnologia-basica/tema-04.md#511-creación-de-procesos-y-memoria-en-unix-y-linux)."
+    },
+    {
+      "id": 21,
+      "prompt": "En Unix/Linux, en un directorio escribible por varios usuarios se quiere restringir quién puede borrar o renombrar las entradas. Indique el bit especial adecuado.",
+      "options": [
+        "Sticky bit.",
+        "Bit de lectura del propietario.",
+        "SUID.",
+        "SGID."
+      ],
+      "answer": "A",
+      "explanation": "El sticky bit de un directorio escribible restringe el borrado y renombrado de entradas. Pueden efectuarlo, con los permisos pertinentes, el propietario del archivo, el propietario del directorio o un usuario privilegiado. [GNU Coreutils, modos de directorio](https://www.gnu.org/software/coreutils/manual/html_node/Mode-Structure.html) · [Bloque II, tema 4, § 5.7.3](../bloque-02-tecnologia-basica/tema-04.md#573-permisos-especiales-umask-y-acl)."
+    },
+    {
+      "id": 22,
+      "prompt": "En Windows se comparan los archivos que respaldan distintas ramas del Registro. ¿Cuál contiene la información de las cuentas locales?",
+      "options": [
+        "`SYSTEM`.",
+        "`NTUSER.DAT`.",
+        "`SOFTWARE`.",
+        "`SAM`."
+      ],
+      "answer": "D",
+      "explanation": "El hive `SAM` almacena información de cuentas locales. `SYSTEM` se destina a configuración del sistema y `NTUSER.DAT` respalda gran parte de la configuración de un perfil de usuario. [Microsoft Learn, archivos del Registro](https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry-hives) · [Bloque II, tema 4, § 4.5](../bloque-02-tecnologia-basica/tema-04.md#45-registro-usuarios-y-seguridad)."
+    },
+    {
+      "id": 23,
+      "prompt": "¿Qué archivo contiene los hashes de contraseñas de cuentas locales en sistemas Linux con shadow?",
+      "options": [
+        "`/etc/passwd`.",
+        "`/etc/group`.",
+        "`/etc/shadow`.",
+        "`/etc/hosts`."
+      ],
+      "answer": "C",
+      "explanation": "`/etc/shadow` conserva información de contraseñas de cuentas locales, incluidos sus hashes cuando corresponde y datos de caducidad. Su acceso está restringido a usuarios autorizados. [Manual de shadow](https://man7.org/linux/man-pages/man5/shadow.5.html) · [Bloque II, tema 4, § 5.4](../bloque-02-tecnologia-basica/tema-04.md#54-archivos-de-configuración-fundamentales) · [Bloque II, tema 4, § 5.7](../bloque-02-tecnologia-basica/tema-04.md#57-usuarios-grupos-y-permisos)."
+    },
+    {
+      "id": 24,
+      "prompt": "Señale la situación que corresponde a la inanición de una tarea en un sistema multitarea.",
+      "options": [
+        "La tarea se ejecuta sin interrupciones hasta terminar.",
+        "Puede esperar indefinidamente aunque otras tareas continúen progresando.",
+        "El proceso ya ha terminado y su padre no lo ha recogido.",
+        "Las tareas relevantes forman un ciclo de espera y dejan de avanzar."
+      ],
+      "answer": "B",
+      "explanation": "La inanición ocurre cuando una tarea sigue esperando indefinidamente mientras otras continúan obteniendo procesador o recursos. Puede producirse incluso si el sistema en su conjunto sigue avanzando. [Bloque II, tema 4, § 2.3.2](../bloque-02-tecnologia-basica/tema-04.md#232-sincronización-y-espera-por-recursos)."
+    },
+    {
+      "id": 25,
+      "prompt": "Un proceso produce una imagen y otro necesita acceder directamente a los mismos bytes desde su propio espacio de direcciones. ¿Qué mecanismo de comunicación entre procesos permite ese acceso?",
+      "options": [
+        "Una cola de mensajes.",
+        "Una tubería.",
+        "Un socket local.",
+        "Una región de memoria compartida."
+      ],
+      "answer": "D",
+      "explanation": "El sistema operativo asigna a ambos procesos acceso a la misma región de memoria. Cada uno puede leer los bytes de esa región desde su propio espacio de direcciones. [Bloque II, tema 4, § 2.3.1](../bloque-02-tecnologia-basica/tema-04.md#231-concurrencia-y-comunicación-entre-procesos)."
+    },
+    {
+      "id": 26,
+      "prompt": "¿Qué cmdlet consulta los servicios de Windows?",
+      "options": [
+        "`Get-Item`.",
+        "`Get-Service`.",
+        "`Get-EventLog`.",
+        "`Get-Process`."
+      ],
+      "answer": "B",
+      "explanation": "`Get-Service` devuelve objetos de servicio de Windows. Se pueden consultar sus propiedades de nombre, estado y nombre para mostrar, entre otras. [Microsoft Learn, Get-Service](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-service) · [Bloque II, tema 4, § 4.8.2](../bloque-02-tecnologia-basica/tema-04.md#482-administración-del-sistema)."
+    },
+    {
+      "id": 27,
+      "prompt": "¿Qué arquitectura de núcleo utiliza Linux?",
+      "options": [
+        "Núcleo híbrido.",
+        "Monolítica sin soporte de módulos.",
+        "Micronúcleo.",
+        "Monolítica modular."
+      ],
+      "answer": "D",
+      "explanation": "Linux utiliza un núcleo monolítico modular. Los módulos que se cargan amplían la funcionalidad ejecutándose en el espacio del núcleo. [Bloque II, tema 4, § 1.4](../bloque-02-tecnologia-basica/tema-04.md#14-arquitecturas-del-núcleo) · [Bloque II, tema 4, § 5.1](../bloque-02-tecnologia-basica/tema-04.md#51-origen-familias-y-arquitectura)."
+    },
+    {
+      "id": 28,
+      "prompt": "En Linux, se crea un directorio solicitando `0777` con `umask 0022`. Su directorio padre no tiene bit setgid ni ACL predeterminadas. ¿Qué modo resulta?",
+      "options": [
+        "`0644`.",
+        "`0775`.",
+        "`0777`.",
+        "`0755`."
+      ],
+      "answer": "D",
+      "explanation": "La máscara 0022 elimina el permiso de escritura para el grupo y para otros. Al aplicarla al modo solicitado 0777 se obtiene 0755, dadas las condiciones del enunciado. [Manual de umask](https://man7.org/linux/man-pages/man2/umask.2.html) · [Bloque II, tema 4, § 5.7.3](../bloque-02-tecnologia-basica/tema-04.md#573-permisos-especiales-umask-y-acl)."
+    },
+    {
+      "id": 29,
+      "prompt": "¿Cuál de los siguientes sistemas pertenece a la familia histórica de Windows basada en MS-DOS?",
+      "options": [
+        "Windows 7.",
+        "Windows 2000.",
+        "Windows 98.",
+        "Windows XP."
+      ],
+      "answer": "C",
+      "explanation": "Windows 98 pertenece a la rama Windows 9x, de origen MS-DOS. La familia Windows NT siguió una línea de arquitectura separada. [Bloque II, tema 4, § 4.1](../bloque-02-tecnologia-basica/tema-04.md#41-evolución-y-arquitectura)."
+    },
+    {
+      "id": 30,
+      "prompt": "Exprese los permisos `rwxr-x---` en notación octal.",
+      "options": [
+        "`740`.",
+        "`755`.",
+        "`750`.",
+        "`760`."
+      ],
+      "answer": "C",
+      "explanation": "Los permisos de lectura, escritura y ejecución valen 4, 2 y 1. Propietario `rwx` suma 7, grupo `r-x` suma 5 y otros `---` valen 0: el modo es 750. [Bloque II, tema 4, § 5.7.2](../bloque-02-tecnologia-basica/tema-04.md#572-permisos-ordinarios)."
+    },
+    {
+      "id": 31,
+      "prompt": "¿Qué archivo de un APK declara componentes y permisos de la aplicación?",
+      "options": [
+        "`classes.dex`.",
+        "`AndroidManifest.xml`.",
+        "`resources.arsc`.",
+        "`classes2.dex`."
+      ],
+      "answer": "B",
+      "explanation": "`AndroidManifest.xml` declara los componentes de una aplicación Android y, entre otros elementos, los permisos que solicita. Android consulta ese manifiesto para instalarla y gestionar sus componentes. [Android Developers, manifiesto de aplicación](https://developer.android.com/guide/topics/manifest/manifest-intro) · [Bloque II, tema 4, § 7.2](../bloque-02-tecnologia-basica/tema-04.md#72-android)."
+    },
+    {
+      "id": 32,
+      "prompt": "En NRU, ¿qué clase de página se prefiere sustituir si están presentes todas las clases?",
+      "options": [
+        "R=1, M=0.",
+        "R=0, M=1.",
+        "R=0, M=0.",
+        "R=1, M=1."
+      ],
+      "answer": "C",
+      "explanation": "NRU agrupa páginas por sus bits de referencia y modificación. Si la clase R=0, M=0 está disponible, se prefiere una página que no se ha referenciado en el periodo y que no necesita escritura previa. [Bloque II, tema 4, § 2.4](../bloque-02-tecnologia-basica/tema-04.md#24-gestión-de-memoria)."
+    },
+    {
+      "id": 33,
+      "prompt": "Señale la diferencia habitual entre la tubería de PowerShell y la de CMD.",
+      "options": [
+        "No permite encadenar comandos.",
+        "Transporta errores y deja la salida normal fuera de la tubería.",
+        "Intercambia bloques de bytes mediante archivos binarios intermedios.",
+        "Puede transportar objetos con propiedades y métodos entre cmdlets."
+      ],
+      "answer": "D",
+      "explanation": "La tubería de PowerShell permite transferir objetos estructurados entre cmdlets y filtrar por sus propiedades. La tubería habitual de CMD encadena flujos de texto. [Microsoft Learn, tuberías de PowerShell](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_pipelines) · [Bloque II, tema 4, § 4.8.3](../bloque-02-tecnologia-basica/tema-04.md#483-sintaxis-y-automatización) · [Bloque II, tema 4, § 4.7.5](../bloque-02-tecnologia-basica/tema-04.md#475-variables-operadores-y-redirecciones)."
+    },
+    {
+      "id": 34,
+      "prompt": "Con tres marcos vacíos y la secuencia de referencias 1, 2, 3, 1, 4, 2, ¿cuántos fallos de página produce FIFO?",
+      "options": [
+        "6.",
+        "4.",
+        "5.",
+        "3."
+      ],
+      "answer": "B",
+      "explanation": "Las referencias 1, 2 y 3 llenan los tres marcos con tres fallos. El siguiente 1 es un acierto. Al llegar 4, FIFO sustituye a 1 y suma el cuarto fallo; el 2 todavía está en memoria. [Bloque II, tema 4, § 2.4](../bloque-02-tecnologia-basica/tema-04.md#24-gestión-de-memoria)."
+    },
+    {
+      "id": 35,
+      "prompt": "Un archivo de 9000 bytes ocupa clústeres de 4096 bytes, sin compresión ni otras optimizaciones. ¿Cuánto espacio asignado queda sin utilizar?",
+      "options": [
+        "3192 bytes.",
+        "3096 bytes.",
+        "8192 bytes.",
+        "3288 bytes."
+      ],
+      "answer": "D",
+      "explanation": "El archivo necesita tres clústeres y recibe 3 × 4096 = 12 288 bytes de espacio. Al restar los 9000 bytes de contenido quedan 3288 bytes asignados sin utilizar. [Bloque II, tema 4, § 3.1](../bloque-02-tecnologia-basica/tema-04.md#31-organización-lógica-y-física) · [Bloque II, tema 4, § 4.4](../bloque-02-tecnologia-basica/tema-04.md#44-sistemas-de-archivos-de-windows)."
+    },
+    {
+      "id": 36,
+      "prompt": "En Linux, un proceso ya ha terminado y su padre todavía no ha recogido su estado de salida. Seleccione el código de estado principal que mostraría `ps`.",
+      "options": [
+        "`Z`.",
+        "`D`.",
+        "`S`.",
+        "`T`."
+      ],
+      "answer": "A",
+      "explanation": "El código `Z` de `ps` identifica un proceso zombi. Ya ha terminado y queda una entrada para conservar su estado de salida hasta que el padre lo recoja. [Manual de ps, códigos de estado](https://man7.org/linux/man-pages/man1/ps.1.html) · [Bloque II, tema 4, § 5.8.6](../bloque-02-tecnologia-basica/tema-04.md#586-procesos-memoria-y-rendimiento)."
+    },
+    {
+      "id": 37,
+      "prompt": "En Windows x64, ¿qué directorio contiene normalmente componentes de sistema de 32 bits?",
+      "options": [
+        "`ProgramData`.",
+        "`WinSxS`.",
+        "`SysWOW64`.",
+        "`System32`."
+      ],
+      "answer": "C",
+      "explanation": "En Windows x64, `SysWOW64` aloja normalmente los componentes del sistema de 32 bits. WOW64 proporciona la compatibilidad necesaria para ejecutar aplicaciones de ese ancho. [Microsoft Learn, WOW64 y redirección de archivos](https://learn.microsoft.com/en-us/windows/win32/winprog64/file-system-redirector) · [Bloque II, tema 4, § 4.3](../bloque-02-tecnologia-basica/tema-04.md#43-directorios-y-rutas-de-windows) · [Bloque II, tema 4, § 6](../bloque-02-tecnologia-basica/tema-04.md#6-comparación-de-windows-y-unixlinux)."
+    },
+    {
+      "id": 38,
+      "prompt": "Un planificador Round Robin reduce en exceso el quantum. Indique el efecto habitual de ese cambio.",
+      "options": [
+        "Convierte la planificación en SJF.",
+        "Aumenta la frecuencia de cambios de contexto.",
+        "Impide la ejecución de tareas interactivas.",
+        "Elimina todos los cambios de contexto."
+      ],
+      "answer": "B",
+      "explanation": "Con Round Robin, las tareas que todavía tienen trabajo vuelven a la cola al agotar su quantum. Un quantum demasiado pequeño aumenta las transferencias de CPU y el coste de los cambios de contexto. [Bloque II, tema 4, § 2.2](../bloque-02-tecnologia-basica/tema-04.md#22-planificación-del-procesador)."
+    },
+    {
+      "id": 39,
+      "prompt": "En Linux, ¿qué valor nice corresponde habitualmente a la prioridad relativa más favorable de las siguientes para tareas normales?",
+      "options": [
+        "19.",
+        "0.",
+        "10.",
+        "−20."
+      ],
+      "answer": "D",
+      "explanation": "Para tareas normales en Linux, un valor nice menor se traduce en una prioridad relativa más favorable. −20 es el extremo que más favorece al proceso dentro de ese intervalo. [Manual de nice en Linux](https://man7.org/linux/man-pages/man2/nice.2.html) · [Bloque II, tema 4, § 5.8.6](../bloque-02-tecnologia-basica/tema-04.md#586-procesos-memoria-y-rendimiento)."
+    },
+    {
+      "id": 40,
+      "prompt": "¿Qué expresión GNU find busca únicamente archivos regulares cuyo nombre termina en .log desde el directorio actual?",
+      "options": [
+        "`find . -name '*.log' -type l`.",
+        "`find . -type f -name '.log'`.",
+        "`find . -type d -name '*.log'`.",
+        "`find . -type f -name '*.log'`."
+      ],
+      "answer": "D",
+      "explanation": "`find . -type f -name '*.log'` recorre desde el directorio actual. Selecciona solo archivos regulares cuyos nombres coinciden con el patrón; las comillas reservan la evaluación del patrón a `find`. [GNU Findutils, manual](https://www.gnu.org/software/findutils/manual/html_mono/find.html) · [Bloque II, tema 4, § 5.8.1](../bloque-02-tecnologia-basica/tema-04.md#581-navegación-archivos-y-directorios)."
+    },
+    {
+      "id": 41,
+      "prompt": "Un proceso está en la cola de listos. ¿Qué debe suceder para que pase de preparado a ejecución?",
+      "options": [
+        "Que otro proceso le envíe una señal de finalización.",
+        "Que concluya una operación de entrada o salida que lo mantiene bloqueado.",
+        "Que el planificador le asigne tiempo de CPU.",
+        "Que termine la recogida de sus recursos."
+      ],
+      "answer": "C",
+      "explanation": "Un proceso preparado dispone de lo necesario para ejecutarse y espera CPU. Pasa a ejecución cuando el planificador lo selecciona y se le transfiere el control del procesador. [Bloque II, tema 4, § 2.1](../bloque-02-tecnologia-basica/tema-04.md#21-procesos-e-hilos) · [Bloque II, tema 4, § 2.2](../bloque-02-tecnologia-basica/tema-04.md#22-planificación-del-procesador)."
+    },
+    {
+      "id": 42,
+      "prompt": "Se necesita en Linux un sistema de archivos con copy-on-write, subvolúmenes e instantáneas. Seleccione el que ofrece estas características.",
+      "options": [
+        "ext2.",
+        "Btrfs.",
+        "FAT16.",
+        "procfs."
+      ],
+      "answer": "B",
+      "explanation": "Btrfs es un sistema de archivos Linux que utiliza copy-on-write. Proporciona subvolúmenes e instantáneas basados en las capacidades de ese diseño. [Btrfs, características documentadas](https://btrfs.readthedocs.io/en/latest/Introduction.html) · [Bloque II, tema 4, § 5.5.3](../bloque-02-tecnologia-basica/tema-04.md#553-otros-sistemas-locales)."
+    },
+    {
+      "id": 43,
+      "prompt": "¿Cuál es el tamaño máximo de un archivo FAT32?",
+      "options": [
+        "2 GiB − 1 byte.",
+        "32 GiB.",
+        "4 GiB exactos.",
+        "4 GiB − 1 byte."
+      ],
+      "answer": "D",
+      "explanation": "El campo de tamaño de archivo en FAT32 admite como máximo 2³² − 1 bytes. Ese límite equivale a 4 GiB menos un byte. [Microsoft Learn, comparación de sistemas de archivos](https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison) · [Bloque II, tema 4, § 4.4.1](../bloque-02-tecnologia-basica/tema-04.md#441-fat-y-exfat)."
+    },
+    {
+      "id": 44,
+      "prompt": "Se ejecuta `kill` con un PID válido, sin especificar ninguna señal. De forma predeterminada se envía:",
+      "options": [
+        "`SIGTERM`.",
+        "`SIGSTOP`.",
+        "`SIGKILL`.",
+        "`SIGINT`."
+      ],
+      "answer": "A",
+      "explanation": "Cuando `kill` se invoca sin indicar una señal, envía `SIGTERM`. Es una solicitud de terminación que el proceso puede gestionar según su configuración. [Manual de kill](https://man7.org/linux/man-pages/man1/kill.1.html) · [Bloque II, tema 4, § 5.8.6](../bloque-02-tecnologia-basica/tema-04.md#586-procesos-memoria-y-rendimiento)."
+    },
+    {
+      "id": 45,
+      "prompt": "En un sistema Linux basado en paquetes DEB, ¿qué diferencia a APT de `dpkg` al instalar software desde un repositorio?",
+      "options": [
+        "APT registra archivos instalados, mientras que `dpkg` gestiona los repositorios remotos.",
+        "APT administra paquetes RPM y `dpkg` administra paquetes DEB.",
+        "`dpkg` descarga las dependencias y APT instala solamente los archivos ya descargados.",
+        "APT puede localizar y descargar del repositorio las dependencias necesarias."
+      ],
+      "answer": "D",
+      "explanation": "APT trabaja con repositorios y resuelve dependencias. `dpkg` realiza las operaciones de bajo nivel sobre los paquetes DEB del sistema. [Bloque II, tema 4, § 5.8.7](../bloque-02-tecnologia-basica/tema-04.md#587-servicios-registros-y-paquetes)."
+    },
+    {
+      "id": 46,
+      "prompt": "¿Qué componente ejecuta habitualmente código DEX en versiones modernas de Android?",
+      "options": [
+        "XNU.",
+        "Dalvik.",
+        "ART.",
+        "Binder."
+      ],
+      "answer": "C",
+      "explanation": "ART (Android Runtime) ejecuta código de las aplicaciones en formato DEX en Android moderno. Su implementación combina distintos mecanismos de compilación y ejecución. [Android Open Source Project, runtime ART](https://source.android.com/docs/core/runtime) · [Bloque II, tema 4, § 7.2](../bloque-02-tecnologia-basica/tema-04.md#72-android)."
+    },
+    {
+      "id": 47,
+      "prompt": "Al analizar la memoria de un sistema, indique cuál de los fenómenos descritos constituye thrashing.",
+      "options": [
+        "El almacenamiento duplicado de archivos mediante enlaces duros.",
+        "Exceso de paginación que reduce el progreso útil de los procesos.",
+        "El agotamiento de los identificadores de usuarios.",
+        "La ejecución simultánea de instrucciones vectoriales."
+      ],
+      "answer": "B",
+      "explanation": "El thrashing aparece cuando una carga de trabajo provoca tantos fallos de página que el sistema emplea gran parte del tiempo en mover páginas. Queda así menos tiempo de CPU para el trabajo útil. [Bloque II, tema 4, § 2.4](../bloque-02-tecnologia-basica/tema-04.md#24-gestión-de-memoria)."
+    },
+    {
+      "id": 48,
+      "prompt": "Si una página virtual se asigna al marco físico 12 y el desplazamiento es 200, con páginas de 4096 bytes, ¿qué dirección física resulta?",
+      "options": [
+        "49152.",
+        "12200.",
+        "49352.",
+        "49552."
+      ],
+      "answer": "C",
+      "explanation": "La base física del marco 12 es 12 × 4096 = 49 152. Al sumar el desplazamiento de 200 bytes se obtiene la dirección física 49 352. [Bloque II, tema 4, § 2.4](../bloque-02-tecnologia-basica/tema-04.md#24-gestión-de-memoria)."
+    },
+    {
+      "id": 49,
+      "prompt": "Después de volver a conectar una unidad, Linux le asigna otro nombre en `/dev`. ¿Qué identificador permite seguir refiriéndose al mismo sistema de archivos sin depender del nuevo nombre?",
+      "options": [
+        "El nombre de dispositivo de bloques original.",
+        "El número de la partición dentro de la unidad.",
+        "El UUID del sistema de archivos.",
+        "El tipo de sistema de archivos."
+      ],
+      "answer": "C",
+      "explanation": "El UUID está asociado al sistema de archivos. Los nombres de dispositivo pueden cambiar y el tipo de sistema de archivos puede coincidir en varias unidades. [Bloque II, tema 4, § 5.6](../bloque-02-tecnologia-basica/tema-04.md#56-dispositivos-particiones-y-montaje)."
+    },
+    {
+      "id": 50,
+      "prompt": "Un sistema operativo inspecciona el bit de referencia de cada página a intervalos, incrementa un contador si detecta actividad y expulsa la página con el contador más bajo. ¿Qué política aplica?",
+      "options": [
+        "LRU.",
+        "NFU.",
+        "FIFO.",
+        "LFU, con recuento individual de accesos."
+      ],
+      "answer": "B",
+      "explanation": "NFU estima la frecuencia de acceso contando los intervalos en que el bit de referencia estuvo activo. LFU contabiliza referencias, mientras que LRU se basa en el momento del último uso. [Bloque II, tema 4, § 2.4](../bloque-02-tecnologia-basica/tema-04.md#24-gestión-de-memoria)."
+    },
+    {
+      "id": 51,
+      "prompt": "¿Qué comando GNU tar lista el contenido de un archivo TAR comprimido con GZIP indicando explícitamente la opción de descompresión GZIP, sin extraerlo?",
+      "options": [
+        "`tar -czf copia.tar.gz`.",
+        "`tar -tzf copia.tar.gz`.",
+        "`tar -xzf copia.tar.gz`.",
+        "`tar -tvf copia.tar`."
+      ],
+      "answer": "B",
+      "explanation": "En `tar -tzf copia.tar.gz`, `-t` lista las entradas, `-z` indica GZIP y `-f` introduce el nombre del archivo. Es una consulta del contenido del paquete. [GNU, manual de TAR](https://www.gnu.org/software/tar/manual/) · [Bloque II, tema 4, § 5.8.5](../bloque-02-tecnologia-basica/tema-04.md#585-compresión-y-copias)."
+    },
+    {
+      "id": 52,
+      "prompt": "¿Qué estándar define interfaces de sistemas operativos orientadas a la portabilidad de aplicaciones Unix?",
+      "options": [
+        "UEFI.",
+        "SICRES.",
+        "NTFS.",
+        "POSIX."
+      ],
+      "answer": "D",
+      "explanation": "POSIX normaliza interfaces, utilidades y comportamientos de sistemas operativos de la tradición Unix con el fin de facilitar la portabilidad de aplicaciones. [The Open Group, especificación POSIX](https://pubs.opengroup.org/onlinepubs/9799919799/) · [Bloque II, tema 4, § 5.1](../bloque-02-tecnologia-basica/tema-04.md#51-origen-familias-y-arquitectura)."
+    },
+    {
+      "id": 53,
+      "prompt": "En Linux, se cambia el propietario de un archivo con `chown` sin leer ni modificar su contenido. ¿Qué marca temporal del inodo registra el cambio de estado?",
+      "options": [
+        "`ctime`.",
+        "`mtime`.",
+        "`atime`.",
+        "`btime`."
+      ],
+      "answer": "A",
+      "explanation": "`ctime` registra cambios en los metadatos del inodo, como la propiedad o los permisos. `chown` cambia la propiedad aunque los bytes del archivo se mantengan. [Manual de inode](https://man7.org/linux/man-pages/man7/inode.7.html) · [Bloque II, tema 4, § 5.5.1](../bloque-02-tecnologia-basica/tema-04.md#551-vfs-inodos-y-tipos-de-archivos)."
+    },
+    {
+      "id": 54,
+      "prompt": "En macOS se necesita consultar la presión de memoria, la cantidad de memoria comprimida y el espacio de intercambio utilizado. ¿Qué herramienta reúne esos indicadores?",
+      "options": [
+        "Utilidad de Discos.",
+        "Monitor de Actividad.",
+        "Información del Sistema.",
+        "Consola."
+      ],
+      "answer": "B",
+      "explanation": "La sección Memoria del Monitor de Actividad muestra la presión de memoria, la memoria comprimida y el espacio de intercambio que utiliza macOS. [Apple, uso de memoria en el Monitor de Actividad](https://support.apple.com/es-es/guide/activity-monitor/-actmntr1004/mac) · [Bloque II, tema 4, § 5.1](../bloque-02-tecnologia-basica/tema-04.md#51-origen-familias-y-arquitectura)."
+    },
+    {
+      "id": 55,
+      "prompt": "En el modelo clásico, el PCB mantiene información de control sobre cada proceso. Señale cuál se conserva en ese bloque.",
+      "options": [
+        "El contenido de la memoria caché ocupada por el proceso.",
+        "Estado, identificador y contexto de ejecución, entre otros datos.",
+        "La lista de permisos de acceso de los archivos del directorio de trabajo.",
+        "El código fuente del ejecutable."
+      ],
+      "answer": "B",
+      "explanation": "El bloque de control de proceso (PCB) conserva datos como el identificador, el estado y el contexto de ejecución. El núcleo usa esa información para gestionar y reanudar el proceso. [Bloque II, tema 4, § 2.1](../bloque-02-tecnologia-basica/tema-04.md#21-procesos-e-hilos)."
+    },
+    {
+      "id": 56,
+      "prompt": "¿Qué mecanismo materializa la decisión del planificador mediante el cambio de contexto y la transferencia del control?",
+      "options": [
+        "Cargador de arranque.",
+        "Sistema de archivos virtual.",
+        "Dispatcher.",
+        "Controlador de DMA."
+      ],
+      "answer": "C",
+      "explanation": "El planificador selecciona el proceso o hilo. El dispatcher aplica esa decisión guardando el contexto anterior, cargando el seleccionado y transfiriéndole el control. [Bloque II, tema 4, § 2.2](../bloque-02-tecnologia-basica/tema-04.md#22-planificación-del-procesador)."
+    },
+    {
+      "id": 57,
+      "prompt": "Se requiere cifrar un volumen completo en un equipo Windows con una configuración compatible. Identifique el mecanismo adecuado.",
+      "options": [
+        "AppLocker.",
+        "UAC.",
+        "EFS.",
+        "BitLocker."
+      ],
+      "answer": "D",
+      "explanation": "BitLocker cifra volúmenes de Windows para proteger los datos almacenados. En un volumen del sistema puede integrarse con mecanismos de validación del arranque como el TPM. [Microsoft Learn, BitLocker](https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/) · [Bloque II, tema 4, § 4.4.2](../bloque-02-tecnologia-basica/tema-04.md#442-ntfs) · [Bloque II, tema 4, § 4.5](../bloque-02-tecnologia-basica/tema-04.md#45-registro-usuarios-y-seguridad)."
+    },
+    {
+      "id": 58,
+      "prompt": "Dos enlaces duros apuntan al mismo archivo. Se elimina uno mediante unlink y no existen otras operaciones. ¿Qué sucede?",
+      "options": [
+        "El otro nombre continúa permitiendo acceder al archivo.",
+        "Se crea una copia independiente del contenido para conservar el segundo enlace.",
+        "La llamada elimina el contenido y ambos nombres.",
+        "El otro enlace pasa a ser simbólico."
+      ],
+      "answer": "A",
+      "explanation": "Cada enlace duro es un nombre que referencia el mismo inodo. `unlink` elimina uno de esos nombres y el otro sigue dando acceso al contenido. [POSIX, unlink](https://pubs.opengroup.org/onlinepubs/9799919799/functions/unlink.html) · [Bloque II, tema 4, § 3.3](../bloque-02-tecnologia-basica/tema-04.md#33-rutas-enlaces-y-acceso) · [Bloque II, tema 4, § 5.5.1](../bloque-02-tecnologia-basica/tema-04.md#551-vfs-inodos-y-tipos-de-archivos)."
+    },
+    {
+      "id": 59,
+      "prompt": "Una tarea de baja prioridad está ejecutándose cuando otra de mayor prioridad pasa al estado listo. Señale la característica de una política de multitarea preventiva que permite atender a esta última sin esperar a una cesión voluntaria.",
+      "options": [
+        "Cada tarea debe ceder voluntariamente la CPU.",
+        "Cada proceso requiere un procesador físico exclusivo.",
+        "El sistema operativo puede retirar el procesador a una tarea en ejecución.",
+        "Las tareas se ejecutan por lotes y el usuario no interactúa con ellas."
+      ],
+      "answer": "C",
+      "explanation": "La multitarea preventiva permite al sistema interrumpir una tarea en ejecución, por ejemplo, al agotarse su turno, y ceder la CPU a otra tarea preparada. [Bloque II, tema 4, § 1.2](../bloque-02-tecnologia-basica/tema-04.md#12-clasificación) · [Bloque II, tema 4, § 2.2](../bloque-02-tecnologia-basica/tema-04.md#22-planificación-del-procesador)."
+    },
+    {
+      "id": 60,
+      "prompt": "En la organización de un sistema de archivos, un extent se describe como:",
+      "options": [
+        "Un rango de bloques contiguos descrito por inicio y longitud.",
+        "Un mapa que registra individualmente todos los bloques libres.",
+        "Una entrada de directorio que asocia un nombre a su inodo.",
+        "Una cadena que enlaza cada bloque de un archivo con el siguiente."
+      ],
+      "answer": "A",
+      "explanation": "Un extent describe una región de bloques consecutivos mediante su inicio y su longitud. Una sola entrada puede representar así varios bloques del archivo. [Linux Kernel, extents en ext4](https://docs.kernel.org/filesystems/ext4/ifork.html#extent-tree) · [Bloque II, tema 4, § 3.2](../bloque-02-tecnologia-basica/tema-04.md#32-asignación-espacio-libre-y-recuperación) · [Bloque II, tema 4, § 5.5](../bloque-02-tecnologia-basica/tema-04.md#55-sistemas-de-archivos-unix-y-linux)."
+    },
+    {
+      "id": 61,
+      "prompt": "¿Qué comando permite consultar los procesos en ejecución desde CMD?",
+      "options": [
+        "`sc stop`.",
+        "`taskkill`.",
+        "`tasklist`.",
+        "`net share`."
+      ],
+      "answer": "C",
+      "explanation": "`tasklist` lista los procesos en ejecución desde la consola de Windows. Su salida habitual incluye el nombre de imagen y el PID. [Microsoft Learn, tasklist](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/tasklist) · [Bloque II, tema 4, § 4.7.3](../bloque-02-tecnologia-basica/tema-04.md#473-procesos-servicios-y-sistema)."
+    },
+    {
+      "id": 62,
+      "prompt": "¿Qué mecanismo de Android facilita la comunicación entre procesos?",
+      "options": [
+        "ART.",
+        "Dalvik.",
+        "Binder.",
+        "HAL."
+      ],
+      "answer": "C",
+      "explanation": "Binder es un mecanismo de comunicación entre procesos de Android. Permite que aplicaciones y servicios intercambien peticiones mediante interfaces definidas. [Android Open Source Project, Binder](https://source.android.com/docs/core/architecture/ipc/binder-overview) · [Bloque II, tema 4, § 7.2](../bloque-02-tecnologia-basica/tema-04.md#72-android)."
+    },
+    {
+      "id": 63,
+      "prompt": "Para tres procesos disponibles inicialmente de duración 6, 2 y 4 unidades, ¿cuál es la espera media con SJF no preventivo, sin sobrecarga?",
+      "options": [
+        "4 unidades.",
+        "2 unidades.",
+        "8/3 unidades.",
+        "14/3 unidades."
+      ],
+      "answer": "C",
+      "explanation": "SJF no preventivo ejecuta las ráfagas en el orden 2, 4 y 6. Los tiempos de espera son 0, 2 y 6, así que la media es 8/3 unidades. [Bloque II, tema 4, § 2.2](../bloque-02-tecnologia-basica/tema-04.md#22-planificación-del-procesador)."
+    },
+    {
+      "id": 64,
+      "prompt": "Un programa que se ejecuta en modo usuario necesita solicitar un servicio privilegiado al núcleo. Indique el mecanismo que permite hacerlo.",
+      "options": [
+        "Cambio de extensión del ejecutable.",
+        "Montaje de un sistema de archivos.",
+        "Acceso directo a cualquier registro privilegiado.",
+        "Llamada al sistema."
+      ],
+      "answer": "D",
+      "explanation": "Una llamada al sistema cruza la interfaz controlada entre modo usuario y núcleo. El núcleo comprueba la petición y, si procede, ejecuta el servicio protegido. [Bloque II, tema 4, § 1.3](../bloque-02-tecnologia-basica/tema-04.md#13-elementos-constitutivos) · [Bloque II, tema 4, § 1.4](../bloque-02-tecnologia-basica/tema-04.md#14-arquitecturas-del-núcleo)."
+    },
+    {
+      "id": 65,
+      "prompt": "La unidad ejemplo.service no debe arrancarse ahora, pero sí quedar habilitada para futuros arranques conforme a sus dependencias de instalación de systemd. Seleccione la orden apropiada.",
+      "options": [
+        "`systemctl status ejemplo.service`.",
+        "`systemctl start ejemplo.service`.",
+        "`systemctl enable ejemplo.service`.",
+        "`systemctl reload ejemplo.service`."
+      ],
+      "answer": "C",
+      "explanation": "`systemctl enable ejemplo.service` crea los enlaces de instalación que incorporan la unidad al arranque previsto. Para arrancarla en esa misma operación se puede añadir `--now`. [systemd, manual de systemctl](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html) · [Bloque II, tema 4, § 5.8.7](../bloque-02-tecnologia-basica/tema-04.md#587-servicios-registros-y-paquetes)."
+    },
+    {
+      "id": 66,
+      "prompt": "En un crontab de usuario, ¿cuándo se ejecuta una tarea con la expresión 30 8 * * 1-5?",
+      "options": [
+        "Cada 30 minutos entre las 08:00 y las 08:59.",
+        "A las 08:30 de sábado a miércoles.",
+        "A las 08:30 de lunes a viernes.",
+        "A las 08:30 los cinco primeros días del mes."
+      ],
+      "answer": "C",
+      "explanation": "Los campos se leen como minuto 30, hora 8, cualquier día de mes, cualquier mes y días de semana del 1 al 5. La ejecución es a las 08:30 de lunes a viernes. [Manual de crontab](https://man7.org/linux/man-pages/man5/crontab.5.html) · [Bloque II, tema 4, § 5.8.7](../bloque-02-tecnologia-basica/tema-04.md#587-servicios-registros-y-paquetes)."
+    },
+    {
+      "id": 67,
+      "prompt": "En Linux, un proceso con umask 0077 crea un archivo solicitando modo 0666. El directorio padre tiene una ACL predeterminada con permisos `rwx` para el propietario, `r-x` para el grupo y `---` para otros, sin entradas adicionales. ¿Qué modo recibe el archivo?",
+      "options": [
+        "`0600`.",
+        "`0650`.",
+        "`0640`.",
+        "`0660`."
+      ],
+      "answer": "C",
+      "explanation": "Linux hereda la ACL predeterminada del directorio y prescinde de la umask. El modo solicitado 0666 retira los permisos de ejecución de la ACL heredada. Quedan `rw-r-----`, es decir, 0640. [Manual de umask](https://man7.org/linux/man-pages/man2/umask.2.html) · [Bloque II, tema 4, § 5.7.3](../bloque-02-tecnologia-basica/tema-04.md#573-permisos-especiales-umask-y-acl)."
+    },
+    {
+      "id": 68,
+      "prompt": "Compare un mutex con un semáforo contador en el modelo clásico. Señale la afirmación correcta.",
+      "options": [
+        "El mutex impone exclusión mutua con reglas de propiedad; el semáforo puede representar varias unidades de un recurso.",
+        "El mutex representa varias unidades de un recurso y el semáforo reserva una única unidad.",
+        "El mutex permite que una tarea distinta de la que lo adquirió lo libere; el semáforo exige un propietario.",
+        "Los dos almacenan una cuenta de recursos disponibles, pero el semáforo no permite esperar."
+      ],
+      "answer": "A",
+      "explanation": "Un mutex controla la entrada exclusiva y asocia la liberación a reglas de propiedad. Un semáforo contador tiene un número de permisos y puede representar varias unidades disponibles de un recurso. [Bloque II, tema 4, § 2.3.2](../bloque-02-tecnologia-basica/tema-04.md#232-sincronización-y-espera-por-recursos)."
+    },
+    {
+      "id": 69,
+      "prompt": "Una carpeta de NTFS tiene habilitada la herencia de permisos. ¿De dónde procede una entrada marcada como heredada en la lista de acceso de un archivo de esa carpeta?",
+      "options": [
+        "De la configuración de permisos de una carpeta superior.",
+        "Del identificador de seguridad del usuario que creó el archivo.",
+        "De la configuración de compresión del volumen.",
+        "De los atributos que el archivo copió de su nombre original."
+      ],
+      "answer": "A",
+      "explanation": "Las entradas heredadas de una lista de acceso proceden de contenedores superiores. La herencia se aplica según las reglas de propagación de las entradas. [Bloque II, tema 4, § 4.4.2](../bloque-02-tecnologia-basica/tema-04.md#442-ntfs) · [Bloque II, tema 4, § 4.5](../bloque-02-tecnologia-basica/tema-04.md#45-registro-usuarios-y-seguridad)."
+    },
+    {
+      "id": 70,
+      "prompt": "Varios hilos pertenecen al mismo proceso. De los recursos siguientes, indique el que es propio de cada hilo en el modelo habitual.",
+      "options": [
+        "El espacio completo de direcciones virtuales del proceso.",
+        "Su propia tabla de descriptores de archivos abiertos.",
+        "Su pila de ejecución.",
+        "Su propia copia del código ejecutable del proceso."
+      ],
+      "answer": "C",
+      "explanation": "Cada hilo mantiene su propia pila de ejecución, además de su contexto de CPU. Los hilos de un mismo proceso comparten recursos como el espacio de direcciones. [Bloque II, tema 4, § 2.1](../bloque-02-tecnologia-basica/tema-04.md#21-procesos-e-hilos)."
+    },
+    {
+      "id": 71,
+      "prompt": "¿Qué algoritmo de reemplazo puede presentar la anomalía de Belady en su modelo clásico?",
+      "options": [
+        "FIFO.",
+        "Óptimo.",
+        "Ninguno de los anteriores.",
+        "LRU."
+      ],
+      "answer": "A",
+      "explanation": "Con FIFO, aumentar el número de marcos puede aumentar los fallos para determinadas secuencias de acceso. Ese comportamiento se denomina anomalía de Belady. [Bloque II, tema 4, § 2.4](../bloque-02-tecnologia-basica/tema-04.md#24-gestión-de-memoria)."
+    },
+    {
+      "id": 72,
+      "prompt": "¿Qué componente de Windows NT abstrae diferencias del hardware?",
+      "options": [
+        "HAL.",
+        "SAM.",
+        "MFT.",
+        "BCD."
+      ],
+      "answer": "A",
+      "explanation": "La Hardware Abstraction Layer (HAL) oculta a otras partes del núcleo de Windows ciertas diferencias entre plataformas, como detalles de interrupciones y dispositivos de bajo nivel. [Microsoft Learn, componentes del modo kernel](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/windows-kernel-mode-components) · [Bloque II, tema 4, § 1.4](../bloque-02-tecnologia-basica/tema-04.md#14-arquitecturas-del-núcleo) · [Bloque II, tema 4, § 4.1](../bloque-02-tecnologia-basica/tema-04.md#41-evolución-y-arquitectura)."
+    },
+    {
+      "id": 73,
+      "prompt": "Cuando una aplicación guarda preferencias del usuario en el Registro de Windows, ¿qué elemento almacena el dato asociado a un nombre dentro de una clave?",
+      "options": [
+        "Un valor.",
+        "Una rama raíz.",
+        "Una subclave.",
+        "Un subárbol cargado."
+      ],
+      "answer": "A",
+      "explanation": "Los valores del Registro guardan datos de configuración. Las claves y subclaves sirven para organizarlos jerárquicamente. [Bloque II, tema 4, § 4.5](../bloque-02-tecnologia-basica/tema-04.md#45-registro-usuarios-y-seguridad)."
+    },
+    {
+      "id": 74,
+      "prompt": "El sistema necesita determinar qué clústeres de un volumen NTFS están asignados y cuáles están libres. Identifique la estructura que contiene esa información.",
+      "options": [
+        "`$MFTMirr`.",
+        "`$Secure`.",
+        "`$LogFile`.",
+        "`$Bitmap`."
+      ],
+      "answer": "D",
+      "explanation": "El metarchivo `$Bitmap` representa la ocupación de los clústeres del volumen NTFS. Su mapa de bits distingue el espacio asignado del que se puede utilizar para nuevas asignaciones. [Microsoft Learn, metarchivos reservados de NTFS](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-fscc/b04c3bd0-79dc-4e58-b8ed-74f19fc2ea0a) · [Bloque II, tema 4, § 4.4.2](../bloque-02-tecnologia-basica/tema-04.md#442-ntfs)."
+    },
+    {
+      "id": 75,
+      "prompt": "¿Qué lista de control de acceso de Windows especifica las entradas de concesión y denegación de permisos?",
+      "options": [
+        "SID.",
+        "DACL.",
+        "SACL.",
+        "BCD."
+      ],
+      "answer": "B",
+      "explanation": "La DACL contiene entradas de control de acceso que conceden o deniegan permisos sobre un objeto a usuarios o grupos. El sistema las usa al decidir si concede el acceso solicitado. [Microsoft Learn, ACL y DACL](https://learn.microsoft.com/en-us/windows/win32/secauthz/access-control-lists) · [Bloque II, tema 4, § 4.5](../bloque-02-tecnologia-basica/tema-04.md#45-registro-usuarios-y-seguridad)."
+    },
+    {
+      "id": 76,
+      "prompt": "Tras el cierre de una aplicación de iOS, el sistema genera un informe jetsam. ¿Qué situación explica ese informe?",
+      "options": [
+        "El sistema rechazó el ejecutable al comprobar su firma.",
+        "La aplicación falló al atender una excepción de entrada/salida.",
+        "El sistema interrumpió la aplicación al perderse su conexión de red.",
+        "El sistema terminó la aplicación para recuperar memoria."
+      ],
+      "answer": "D",
+      "explanation": "Cuando persiste la presión de memoria en iOS o iPadOS, el sistema puede terminar aplicaciones para recuperar memoria. El informe jetsam registra las circunstancias de esa terminación. [Apple Developer, informes jetsam](https://developer.apple.com/documentation/xcode/identifying-high-memory-use-with-jetsam-event-reports) · [Bloque II, tema 4, § 7.3](../bloque-02-tecnologia-basica/tema-04.md#73-ios-y-ipados)."
+    },
+    {
+      "id": 77,
+      "prompt": "¿Qué estructura guarda información global de un sistema de archivos de la familia ext, como su tamaño y el tamaño de bloque?",
+      "options": [
+        "Un inodo de archivo.",
+        "El superbloque.",
+        "Una entrada de directorio.",
+        "Un bloque de datos de usuario."
+      ],
+      "answer": "B",
+      "explanation": "El superbloque contiene parámetros globales del sistema de archivos. Los inodos describen objetos individuales y las entradas de directorio relacionan nombres con ellos. [Documentación del núcleo Linux, superbloque ext4](https://docs.kernel.org/filesystems/ext4/super.html) · [Bloque II, tema 4, § 5.5.2](../bloque-02-tecnologia-basica/tema-04.md#552-familia-ext)."
+    },
+    {
+      "id": 78,
+      "prompt": "Un contenedor APFS aloja dos volúmenes ordinarios sin reservas ni cuotas. Uno crece mientras el otro apenas se utiliza. ¿De dónde procede normalmente el espacio adicional?",
+      "options": [
+        "Del espacio libre común del contenedor.",
+        "De una partición fija asignada al primer volumen.",
+        "De una reserva exclusiva asignada al segundo volumen.",
+        "De un segundo contenedor creado al montar el volumen."
+      ],
+      "answer": "A",
+      "explanation": "Los volúmenes de un contenedor APFS comparten su capacidad disponible. Un volumen puede crecer utilizando espacio libre del mismo contenedor. [Apple, formatos de sistemas de archivos](https://support.apple.com/guide/disk-utility/file-system-formats-dsku19ed921c/mac) · [Bloque II, tema 4, § 7.3](../bloque-02-tecnologia-basica/tema-04.md#73-ios-y-ipados)."
+    },
+    {
+      "id": 79,
+      "prompt": "¿Qué característica distingue a un sistema de tiempo real duro?",
+      "options": [
+        "El incumplimiento de un plazo temporal constituye un fallo del sistema.",
+        "La velocidad media de CPU debe superar un umbral fijo.",
+        "Los plazos son recomendaciones sin consecuencias funcionales.",
+        "Todas las tareas se ejecutan por orden de llegada."
+      ],
+      "answer": "A",
+      "explanation": "En tiempo real duro, cumplir el plazo es una condición de corrección de la tarea. Si la respuesta se produce tarde, el sistema ha fallado en el requisito temporal aunque su contenido sea correcto. [Bloque II, tema 4, § 1.2](../bloque-02-tecnologia-basica/tema-04.md#12-clasificación)."
+    },
+    {
+      "id": 80,
+      "prompt": "Se prepara una imagen de Linux que debe montar un sistema de archivos local comprimido y de solo lectura. ¿Qué formato se usa habitualmente para este fin?",
+      "options": [
+        "XFS.",
+        "F2FS.",
+        "SquashFS.",
+        "JFS."
+      ],
+      "answer": "C",
+      "explanation": "SquashFS permite empaquetar un sistema de archivos comprimido de solo lectura. Se utiliza habitualmente en imágenes de distribución. [Bloque II, tema 4, § 5.5.3](../bloque-02-tecnologia-basica/tema-04.md#553-otros-sistemas-locales)."
+    },
+    {
+      "id": 81,
+      "prompt": "En un sistema con systemd se quiere alcanzar un estado multiusuario que no requiera iniciar un entorno gráfico. ¿Qué objetivo corresponde a ese estado?",
+      "options": [
+        "`graphical.target`.",
+        "`rescue.target`.",
+        "`reboot.target`.",
+        "`multi-user.target`."
+      ],
+      "answer": "D",
+      "explanation": "El objetivo `multi-user.target` representa el funcionamiento multiusuario sin requerir el inicio gráfico. `graphical.target` añade el entorno gráfico. [Bloque II, tema 4, § 5.2](../bloque-02-tecnologia-basica/tema-04.md#52-arranque-y-servicios)."
+    },
+    {
+      "id": 82,
+      "prompt": "¿Qué comando GNU grep selecciona líneas que contienen literalmente ERROR, sin distinguir mayúsculas de minúsculas?",
+      "options": [
+        "`grep -c ERROR registro.log`.",
+        "`grep -n ERROR registro.log`.",
+        "`grep -v ERROR registro.log`.",
+        "`grep -Fi ERROR registro.log`."
+      ],
+      "answer": "D",
+      "explanation": "`grep -Fi ERROR registro.log` usa `-F` para buscar la cadena como texto literal y `-i` para ignorar la diferencia entre mayúsculas y minúsculas. [GNU, manual de grep](https://www.gnu.org/software/grep/manual/grep.html) · [Bloque II, tema 4, § 5.8.2](../bloque-02-tecnologia-basica/tema-04.md#582-texto-búsqueda-y-filtrado)."
+    },
+    {
+      "id": 83,
+      "prompt": "¿Cuál es la finalidad principal del journaling de un sistema de archivos?",
+      "options": [
+        "Garantizar una copia de seguridad independiente de todos los archivos.",
+        "Facilitar la recuperación de consistencia después de un fallo.",
+        "Cifrar los datos de las particiones administradas por el sistema.",
+        "Evitar cualquier pérdida de escrituras pendientes."
+      ],
+      "answer": "B",
+      "explanation": "El journaling registra operaciones previstas en un diario. Tras una interrupción, el sistema de archivos puede usar ese registro para recuperar una estructura coherente. [Bloque II, tema 4, § 3.2](../bloque-02-tecnologia-basica/tema-04.md#32-asignación-espacio-libre-y-recuperación) · [Bloque II, tema 4, § 5.5.2](../bloque-02-tecnologia-basica/tema-04.md#552-familia-ext)."
+    },
+    {
+      "id": 84,
+      "prompt": "En paginación por demanda, un proceso accede a una página válida que reside en el almacenamiento y todavía no está cargada en RAM. ¿Qué debe hacer el sistema operativo para que continúe el acceso?",
+      "options": [
+        "Invalidar la dirección del proceso y terminarlo.",
+        "Reemplazar la dirección lógica por el número de sector del dispositivo.",
+        "Marcar la página como presente sin cambiar el contenido de la RAM.",
+        "Cargar la página en un marco y actualizar la tabla de páginas."
+      ],
+      "answer": "D",
+      "explanation": "El acceso provoca un fallo de página. El sistema operativo carga la página válida y actualiza la traducción antes de reanudar el acceso. [Bloque II, tema 4, § 2.4](../bloque-02-tecnologia-basica/tema-04.md#24-gestión-de-memoria)."
+    },
+    {
+      "id": 85,
+      "prompt": "A y B llegan en t=0 con ráfagas de 5 y 3 unidades, respectivamente. Round Robin usa quantum 2, cola inicial A,B y coste de cambio nulo. ¿Cuándo termina B?",
+      "options": [
+        "En t=6.",
+        "En t=8.",
+        "En t=5.",
+        "En t=7."
+      ],
+      "answer": "D",
+      "explanation": "A ejecuta de 0 a 2, B de 2 a 4 y A de 4 a 6. En su segundo turno, B necesita una unidad más, por lo que acaba en t = 7. [Bloque II, tema 4, § 2.2](../bloque-02-tecnologia-basica/tema-04.md#22-planificación-del-procesador)."
+    },
+    {
+      "id": 86,
+      "prompt": "¿Qué archivo puede utilizar Windows para respaldar páginas modificadas y ampliar el límite de memoria comprometida del sistema?",
+      "options": [
+        "`pagefile.sys`.",
+        "`hiberfil.sys`.",
+        "`MEMORY.DMP`.",
+        "`BCD`."
+      ],
+      "answer": "A",
+      "explanation": "`pagefile.sys` respalda determinadas páginas modificadas y su capacidad contribuye al límite de memoria comprometida en Windows. [Microsoft Learn, archivo de paginación](https://learn.microsoft.com/en-us/windows/client-management/introduction-page-file) · [Bloque II, tema 4, § 4.2.2](../bloque-02-tecnologia-basica/tema-04.md#422-creación-de-procesos-y-memoria-en-windows)."
+    },
+    {
+      "id": 87,
+      "prompt": "Hay memoria libre repartida en huecos separados entre regiones ocupadas. Indique cómo se denomina esta clase de fragmentación.",
+      "options": [
+        "Externa.",
+        "De instrucciones.",
+        "Lógica por inodos.",
+        "Interna."
+      ],
+      "answer": "A",
+      "explanation": "La fragmentación externa distribuye el espacio libre en huecos separados. Puede existir suficiente memoria libre total y aun así faltar una zona continua del tamaño requerido. [Bloque II, tema 4, § 2.4](../bloque-02-tecnologia-basica/tema-04.md#24-gestión-de-memoria)."
+    },
+    {
+      "id": 88,
+      "prompt": "El sistema impone un orden global para adquirir recursos. Una tarea que ya tiene un recurso solo puede solicitar otros de orden superior. ¿Qué condición de Coffman elimina esta regla?",
+      "options": [
+        "Espera circular.",
+        "Retención y espera.",
+        "Exclusión mutua.",
+        "Ausencia de expropiación."
+      ],
+      "answer": "A",
+      "explanation": "Si todas las solicitudes avanzan en el mismo orden, la cadena de espera siempre apunta a recursos de orden superior. Así resulta imposible cerrar un ciclo de espera. [Bloque II, tema 4, § 2.3.2](../bloque-02-tecnologia-basica/tema-04.md#232-sincronización-y-espera-por-recursos)."
+    },
+    {
+      "id": 89,
+      "prompt": "En un dispositivo Android, ¿qué proporciona el cifrado basado en archivos cuando se configura la protección ligada a las credenciales del usuario?",
+      "options": [
+        "Que el almacenamiento de cada usuario se monte como un sistema de archivos de solo lectura.",
+        "Que el aislamiento entre aplicaciones dependa de la extensión de sus archivos.",
+        "Que ciertos datos permanezcan inaccesibles hasta que el usuario desbloquee el dispositivo.",
+        "Que las aplicaciones compartan la misma clave para acceder a la memoria privada."
+      ],
+      "answer": "C",
+      "explanation": "Con el cifrado basado en archivos, los datos pueden estar protegidos por claves diferentes. Los datos protegidos por credenciales siguen inaccesibles hasta el desbloqueo del usuario. [Android Open Source Project, cifrado basado en archivos](https://source.android.com/docs/security/features/encryption/file-based) · [Bloque II, tema 4, § 7.2](../bloque-02-tecnologia-basica/tema-04.md#72-android)."
+    },
+    {
+      "id": 90,
+      "prompt": "Android necesita liberar memoria para una aplicación activa. ¿Qué proceso es, en condiciones normales, el primer candidato de los siguientes a ser finalizado?",
+      "options": [
+        "El que ejecuta la actividad que recibe la interacción del usuario.",
+        "El que mantiene un servicio de primer plano activo.",
+        "El que permanece en caché sin componentes activos.",
+        "El que aloja una actividad visible que no recibe la interacción."
+      ],
+      "answer": "C",
+      "explanation": "Android clasifica los procesos según la importancia de sus componentes. Los procesos en caché pueden finalizarse para liberar memoria que necesitan aplicaciones activas. [Android Developers, procesos y ciclo de vida de aplicaciones](https://developer.android.com/guide/components/activities/process-lifecycle) · [Bloque II, tema 4, § 7.2](../bloque-02-tecnologia-basica/tema-04.md#72-android)."
+    },
+    {
+      "id": 91,
+      "prompt": "¿Qué sistema incorporó journaling a la familia ext respecto de ext2?",
+      "options": [
+        "F2FS.",
+        "FAT32.",
+        "ext3.",
+        "UFS."
+      ],
+      "answer": "C",
+      "explanation": "ext3 evolucionó a partir de ext2 añadiendo un diario de cambios. El diario facilita recuperar la consistencia del sistema de archivos tras una interrupción. [Linux Kernel, ext3](https://docs.kernel.org/filesystems/ext3.html) · [Bloque II, tema 4, § 5.5.2](../bloque-02-tecnologia-basica/tema-04.md#552-familia-ext)."
+    },
+    {
+      "id": 92,
+      "prompt": "En Linux, ¿qué código principal de `ps` representa tanto una tarea en ejecución como una lista para ejecutar?",
+      "options": [
+        "`S`.",
+        "`D`.",
+        "`I`.",
+        "`R`."
+      ],
+      "answer": "D",
+      "explanation": "El código principal `R` de `ps` aplica a tareas que se están ejecutando o que están listas para ejecutarse en una CPU disponible. [Manual de ps, códigos de estado](https://man7.org/linux/man-pages/man1/ps.1.html) · [Bloque II, tema 4, § 5.8.6](../bloque-02-tecnologia-basica/tema-04.md#586-procesos-memoria-y-rendimiento)."
+    },
+    {
+      "id": 93,
+      "prompt": "Un proceso Linux con PID 432 ejecuta correctamente `execve()` para iniciar otro programa. ¿Qué sucede con el proceso que hizo la llamada?",
+      "options": [
+        "Conserva el PID 432 y ejecuta el nuevo programa en un hijo.",
+        "Recibe otro PID y continúa ejecutando el código original.",
+        "Conserva el PID 432 y sustituye su imagen por la del nuevo programa.",
+        "Recibe otro PID y deja un hijo con el código original."
+      ],
+      "answer": "C",
+      "explanation": "`execve()` sustituye la imagen del proceso que hizo la llamada y mantiene su PID. La creación de un proceso hijo corresponde a una operación como `fork()`. [Manual de Linux, execve](https://man7.org/linux/man-pages/man2/execve.2.html) · [Bloque II, tema 4, § 5.1.1](../bloque-02-tecnologia-basica/tema-04.md#511-creación-de-procesos-y-memoria-en-unix-y-linux)."
+    },
+    {
+      "id": 94,
+      "prompt": "En el arranque de Windows, ¿qué componente carga el núcleo y los controladores necesarios para iniciar la instalación seleccionada por el gestor de arranque?",
+      "options": [
+        "El almacén de configuración BCD.",
+        "El cargador de Windows (`winload`).",
+        "El administrador de control de servicios.",
+        "El administrador de sesiones de Windows."
+      ],
+      "answer": "B",
+      "explanation": "Windows Boot Manager transfiere el control al cargador de la instalación elegida. `winload` carga el núcleo y los controladores de inicio aplicables. [Bloque II, tema 4, § 4.2](../bloque-02-tecnologia-basica/tema-04.md#42-arranque-procesos-y-servicios)."
+    },
+    {
+      "id": 95,
+      "prompt": "En Android, ¿qué base utiliza el núcleo para separar de forma predeterminada los archivos privados de dos aplicaciones instaladas que no comparten identidad?",
+      "options": [
+        "Perfiles SELinux creados a partir de la lista de permisos en tiempo de ejecución.",
+        "Identidades de usuario Linux distintas para cada actividad de una aplicación.",
+        "Identidades asignadas a cada biblioteca cargada por las aplicaciones.",
+        "Identidades de usuario Linux distintas para cada aplicación."
+      ],
+      "answer": "D",
+      "explanation": "Por defecto, Android asigna un UID Linux propio a cada aplicación. El núcleo usa esa identidad y los permisos de los archivos para hacer cumplir el aislamiento. [Android Open Source Project, aislamiento de aplicaciones](https://source.android.com/docs/security/app-sandbox) · [Bloque II, tema 4, § 7.2](../bloque-02-tecnologia-basica/tema-04.md#72-android)."
+    },
+    {
+      "id": 96,
+      "prompt": "En Linux, un usuario que no es el dueño de un archivo coincide con una entrada ACL nominal. Si la entrada concede lectura y escritura, pero la máscara permite solo lectura, ¿qué permisos efectivos obtiene por esa entrada?",
+      "options": [
+        "Lectura y escritura.",
+        "Solo lectura.",
+        "Solo escritura.",
+        "Ningún permiso."
+      ],
+      "answer": "B",
+      "explanation": "Los permisos efectivos de una entrada de usuario nominal están limitados por la máscara ACL. En este caso, la intersección conserva solo la lectura. [Bloque II, tema 4, § 5.7.3](../bloque-02-tecnologia-basica/tema-04.md#573-permisos-especiales-umask-y-acl)."
+    },
+    {
+      "id": 97,
+      "prompt": "¿Qué proceso de Windows implementa el administrador de control de servicios?",
+      "options": [
+        "`services.exe`.",
+        "`lsass.exe`.",
+        "`winlogon.exe`.",
+        "`explorer.exe`."
+      ],
+      "answer": "A",
+      "explanation": "`services.exe` ejecuta el Administrador de control de servicios. Este administra la configuración y las operaciones del ciclo de vida de los servicios de Windows. [Microsoft Learn, Administrador de control de servicios](https://learn.microsoft.com/en-us/windows/win32/services/service-control-manager) · [Bloque II, tema 4, § 4.2](../bloque-02-tecnologia-basica/tema-04.md#42-arranque-procesos-y-servicios)."
+    },
+    {
+      "id": 98,
+      "prompt": "Un procesador con un solo núcleo alterna dos tareas mediante cambios de contexto. Ambas progresan antes de que termine la otra. ¿Qué describe ese comportamiento?",
+      "options": [
+        "Procesamiento secuencial de tareas completas.",
+        "Concurrencia por alternancia de tareas.",
+        "Multiprocesamiento simétrico.",
+        "Ejecución paralela en varios núcleos."
+      ],
+      "answer": "B",
+      "explanation": "Las tareas progresan en intervalos solapados porque el planificador alterna sus turnos. El núcleo ejecuta una tarea cada vez. [Bloque II, tema 4, § 2.3.1](../bloque-02-tecnologia-basica/tema-04.md#231-concurrencia-y-comunicación-entre-procesos)."
+    },
+    {
+      "id": 99,
+      "prompt": "¿Qué comando CMD muestra también los archivos ocultos de un directorio?",
+      "options": [
+        "`dir /a`.",
+        "`dir /s`.",
+        "`dir /b`.",
+        "`dir /o`."
+      ],
+      "answer": "A",
+      "explanation": "`dir /a` muestra entradas con todos los atributos, incluidas las ocultas y las de sistema. Se pueden añadir atributos al modificador para seleccionar categorías concretas. [Microsoft Learn, dir](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/dir) · [Bloque II, tema 4, § 4.7.1](../bloque-02-tecnologia-basica/tema-04.md#471-archivos-y-directorios)."
+    },
+    {
+      "id": 100,
+      "prompt": "En un sistema de procesamiento por lotes, ¿cómo se ejecutan normalmente los trabajos una vez enviados?",
+      "options": [
+        "Cada trabajo requiere que un operador confirme interactivamente sus pasos.",
+        "Cada trabajo debe atenderse en una sesión de diálogo hasta que termina.",
+        "El sistema ejecuta cada instrucción tras recibirla de una terminal remota.",
+        "Se ejecutan de forma no interactiva y sus resultados se recogen después."
+      ],
+      "answer": "D",
+      "explanation": "El procesamiento por lotes agrupa trabajos para ejecutarlos sin diálogo continuo con el usuario. La interacción se concentra en el envío del trabajo y la consulta de resultados. [Bloque II, tema 4, § 1.2](../bloque-02-tecnologia-basica/tema-04.md#12-clasificación)."
+    },
+    {
+      "id": 101,
+      "prompt": "¿Qué modalidad de gestión de dispositivos móviles se basa en permitir al usuario usar su propio dispositivo personal para tareas profesionales o educativas?",
+      "options": [
+        "COPE",
+        "BYOD",
+        "COBO",
+        "CYOD"
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 76
+      },
+      "explanation": "BYOD permite que el usuario utilice dispositivos de su propiedad con políticas de gestión y seguridad de la organización. [Bloque II, tema 4, § 7](../bloque-02-tecnologia-basica/tema-04.md#7-sistemas-operativos-para-dispositivos-móviles)"
+    },
+    {
+      "id": 102,
+      "prompt": "Sobre la compatibilidad de procesos y bibliotecas en Windows de 64 bits, cuál de las siguientes afirmaciones NO es correcta:",
+      "options": [
+        "En Windows de 64 bits, un proceso de 64 bits no puede cargar una biblioteca de vínculos dinámicos (DLL) de 32 bits.",
+        "En Windows de 64 bits, un proceso de 32 bits no puede cargar un archivo DLL de 64 bits.",
+        "En Windows de 64 bits se admiten llamadas a procedimientos remotos (RPC) entre procesos de 64 y 32 bits solo en el mismo equipo.",
+        "En Windows de 64 bits se admiten llamadas a procedimientos remotos (RPC) entre procesos de 64 y 32 bits tanto en el mismo equipo como entre equipos distintos."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 32
+      },
+      "explanation": "Windows no puede cargar directamente una DLL de distinta arquitectura, pero RPC permite comunicación entre procesos de 32 y 64 bits, locales o remotos. [Bloque II, tema 4, § 4](../bloque-02-tecnologia-basica/tema-04.md#4-sistemas-windows)"
+    },
+    {
+      "id": 103,
+      "prompt": "Señale la respuesta INCORRECTA sobre el kernel de un Sistema Operativo:",
+      "options": [
+        "Controla todas las funciones importantes del hardware.",
+        "Se encarga del procesamiento paralelo de tareas (multitasking).",
+        "Es el núcleo del procesador.",
+        "Recibe peticiones de servicio de los procesos y los comunica con el hardware."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 61
+      },
+      "explanation": "El kernel es el núcleo del sistema operativo, responsable de recursos y procesos; no el núcleo físico de la CPU. [Bloque II, tema 4, § 1](../bloque-02-tecnologia-basica/tema-04.md#1-sistemas-operativos)"
+    },
+    {
+      "id": 104,
+      "prompt": "Dentro de los dispositivos Android, es posible encontrar un gran número de capas de personalización. Señale cuál NO es una de ellas:",
+      "options": [
+        "MIUI",
+        "PenPoint OS",
+        "One UI",
+        "OriginOS"
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "reserva",
+        "number": 2
+      },
+      "explanation": "PenPoint OS es un sistema operativo histórico independiente, no una capa de personalización de Android. [Bloque II, tema 4, § 7](../bloque-02-tecnologia-basica/tema-04.md#7-sistemas-operativos-para-dispositivos-móviles)"
+    },
+    {
+      "id": 105,
+      "prompt": "¿Cuál es la función del kernel en un sistema operativo Unix/Linux?",
+      "options": [
+        "Gestionar la interfaz gráfica.",
+        "Controlar los procesos, la memoria y la administración de dispositivos.",
+        "Proveer servicios de red como TCP/IP.",
+        "Facilitar la comunicación entre usuarios a través de terminales."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 26
+      },
+      "explanation": "El kernel gestiona los recursos del sistema: CPU, memoria, procesos y dispositivos. [Bloque II, tema 4, § 1](../bloque-02-tecnologia-basica/tema-04.md#1-sistemas-operativos)"
+    },
+    {
+      "id": 106,
+      "prompt": "Señale la respuesta INCORRECTA. Android NDK:",
+      "options": [
+        "Es un conjunto de herramientas que permiten implementar partes de las aplicaciones de Android mediante C y C++.",
+        "Genera librerías binarias para cada arquitectura de procesador que se pueden invocar desde Java por medio de JNI (Java Native Interface).",
+        "Se recomienda su uso con aplicaciones intensivas a nivel computacional, como juegos o simulaciones físicas.",
+        "No permite la reutilización de código, no pudiendo usar bibliotecas de otros desarrolladores."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 27
+      },
+      "explanation": "Android NDK permite usar código nativo C/C++ y reutilizar bibliotecas nativas existentes. [Bloque II, tema 4, § 7](../bloque-02-tecnologia-basica/tema-04.md#7-sistemas-operativos-para-dispositivos-móviles)"
+    },
+    {
+      "id": 107,
+      "prompt": "¿Cuál de los siguientes conceptos permite que un proceso ejecute múltiples tareas de manera simultánea o concurrente en un sistema operativo?",
+      "options": [
+        "Segmentación.",
+        "Paginación.",
+        "Prepaging.",
+        "Hilos."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 55
+      },
+      "explanation": "Los hilos comparten espacio de direcciones de un proceso y permiten ejecutar tareas concurrentes. [Bloque II, tema 4, § 2](../bloque-02-tecnologia-basica/tema-04.md#2-gestión-de-recursos)"
+    },
+    {
+      "id": 108,
+      "prompt": "¿Cuál es el kernel sobre el que se basa Android?",
+      "options": [
+        "Mach Kernel.",
+        "Windows NT Kernel.",
+        "Kernel de Linux.",
+        "Microkernel L4."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 31
+      },
+      "explanation": "Android se construye sobre el kernel Linux, aunque incorpora su propia arquitectura de servicios y ejecución. [Bloque II, tema 4, § 7](../bloque-02-tecnologia-basica/tema-04.md#7-sistemas-operativos-para-dispositivos-móviles)"
+    },
+    {
+      "id": 109,
+      "prompt": "En el contexto de iOS, ¿cómo se denomina la técnica que garantiza que las aplicaciones solo accedan a sus propios recursos y datos, mejorando la seguridad del sistema?",
+      "options": [
+        "Sandboxing.",
+        "Jailbreaking.",
+        "Sideloading.",
+        "Hypervisioning."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 32
+      },
+      "explanation": "El sandbox aísla los recursos de cada app en iOS; el acceso entre aplicaciones necesita mecanismos autorizados. [Bloque II, tema 4, § 7](../bloque-02-tecnologia-basica/tema-04.md#7-sistemas-operativos-para-dispositivos-móviles)"
+    },
+    {
+      "id": 110,
+      "prompt": "¿Cuál de los siguientes algoritmos de planificación de CPU asigna un quantum de tiempo de CPU a cada proceso?",
+      "options": [
+        "FCFS.",
+        "SJF.",
+        "Por prioridades.",
+        "Round Robin."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 25
+      },
+      "explanation": "Round Robin asigna un quantum a cada proceso listo y rota los procesos cuando se agota. [Bloque II, tema 4, § 2](../bloque-02-tecnologia-basica/tema-04.md#2-gestión-de-recursos)"
+    },
+    {
+      "id": 111,
+      "prompt": "En un sistema Linux, el directorio /etc contiene:",
+      "options": [
+        "Los ficheros y directorios del usuario.",
+        "Los ficheros de configuración del sistema.",
+        "Los directorios de los usuarios.",
+        "Los ficheros binarios ejecutables esenciales del sistema."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 29
+      },
+      "explanation": "/etc contiene archivos de configuración de sistema y aplicaciones en Unix/Linux. [Bloque II, tema 4, § 5](../bloque-02-tecnologia-basica/tema-04.md#5-sistemas-unix-y-linux)"
+    },
+    {
+      "id": 112,
+      "prompt": "El framework de Wi-Fi en Android 14 y superior tiene tres HAL de Wi-Fi. Señale cuál es uno de ellos:",
+      "options": [
+        "HAL de Supervisor.",
+        "HAL de Comunicación.",
+        "HAL de Hostapd.",
+        "HAL de Wi-Fi."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 31
+      },
+      "explanation": "Android distingue interfaces HAL Wi-Fi de proveedor, supplicant y hostapd; la de hostapd gestiona el punto de acceso. [Android Open Source Project](https://source.android.com/docs/core/connect/wifi-hal) · [Bloque II, tema 4, § 7.2](../bloque-02-tecnologia-basica/tema-04.md#72-android)"
+    },
+    {
+      "id": 113,
+      "prompt": "Dentro de los elementos constitutivos de un sistema operativo, ¿cómo se denomina a la estructura de datos que contiene información sobre un proceso?",
+      "options": [
+        "Tabla de páginas.",
+        "Vector de interrupciones.",
+        "Descriptor de segmento.",
+        "Bloque de control de proceso."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 32
+      },
+      "explanation": "El PCB guarda información del proceso: estado, identificador, contador de programa, registros y planificación. [Bloque II, tema 4, § 2](../bloque-02-tecnologia-basica/tema-04.md#2-gestión-de-recursos)"
+    },
+    {
+      "id": 114,
+      "prompt": "En el sistema operativo Android, ¿qué extensión tienen los archivos ejecutables Dalvik?",
+      "options": [
+        ".dex",
+        ".apk",
+        ".dvk",
+        ".dxk"
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "reserva",
+        "number": 1
+      },
+      "explanation": "Los archivos .dex contienen bytecode Dalvik/Android, empaquetado habitualmente dentro de APK o AAB. [Bloque II, tema 4, § 7](../bloque-02-tecnologia-basica/tema-04.md#7-sistemas-operativos-para-dispositivos-móviles)"
+    }
+  ]
+}

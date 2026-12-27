@@ -20,6 +20,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Validar las fuentes Markdown y JSON
+        run: python -m scripts.pdf.validar_fuentes
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -37,7 +39,7 @@ jobs:
         run: python -m scripts.validar_app_apuntes
       - name: Validar los exámenes oficiales
         run: python -m scripts.validar_app_examenes
-      - name: Validar el estilo común y los cambios de bloque
+      - name: Validar datos de Tests y Supuestos, estilo común y cambios de bloque
         run: python -m scripts.validar_app_estilo
       - uses: actions/upload-pages-artifact@v3
         with:

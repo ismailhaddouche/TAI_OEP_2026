@@ -1,10 +1,8 @@
 """Validación de los 34 mazos JSON, sin dependencias de exportación."""
 import json
 import unicodedata
-from pathlib import Path
 
-from .programa import ROMANOS, TEMAS_POR_BLOQUE
-from .validar_tests import ROOT, leer_programa
+from .programa import ROOT, ROMANOS, TEMAS_POR_BLOQUE, leer_programa
 
 FLASHCARDS_POR_TEMA = 100
 
@@ -30,9 +28,9 @@ def leer_mazos(raiz=ROOT):
         ruta = base / nombre
         try:
             mazo = json.loads(ruta.read_text(encoding="utf-8"))
-            tid = f"{ROMANOS[b-1]}.{t}"
-            titulo_test, _ = programa[Path(nombre).with_suffix(".md").name]
-            titulo = titulo_test.split(". ", 1)[1]
+            tid, titulo, _ = programa[nombre]
+            if tid != f"{ROMANOS[b-1]}.{t}":
+                raise ValueError("Identificador del programa incorrecto")
             if not isinstance(mazo, dict) or mazo.get("id") != tid or mazo.get("title") != titulo:
                 raise ValueError("Identificador o título oficial incorrecto")
             flashcards = mazo.get("flashcards")

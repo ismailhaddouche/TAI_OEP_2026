@@ -1,0 +1,247 @@
+{
+  "id": 2,
+  "title": "Desarrollo de una aplicación para gestionar préstamos de equipamiento",
+  "statement": "Un organismo de la Administración General del Estado necesita gestionar el préstamo de equipamiento audiovisual e informático a sus empleados. Los usuarios consultan los ejemplares disponibles y los gestores confirman y cierran préstamos; el servicio también envía avisos. Se utiliza Java SE 17 y Jakarta EE 10 con Servlet, CDI, Persistence, Enterprise Beans y REST. Los ejemplos son independientes salvo indicación expresa. Se presuponen las importaciones y clases auxiliares.\n\n### Arquitectura de la aplicación\n\n![Arquitectura de la aplicación de préstamos](./diagramas/supuesto-02-arquitectura-prestamos.svg)\n\nLa interfaz utiliza UTF-8. Las solicitudes pendientes de préstamo deben atenderse en orden de llegada. El servidor puede usar una misma instancia de servlet para varias peticiones concurrentes. El avisador tiene dos implementaciones CDI con calificadores distintos.\n\nCada préstamo debe referirse a un ejemplar existente y un ejemplar puede no tener préstamos. Los ejemplares 10, 20 y 30 son un portátil, un proyector y una cámara, respectivamente. Los préstamos 101, 102 y 103 corresponden a esos ejemplares en ese orden; 101 y 103 están abiertos y 102 está cerrado. El préstamo 104 corresponde al ejemplar 10 y está cerrado. Las entidades se mapean por campos. En la prueba de `merge`, la entidad original está separada, es válida y tiene una versión actual; la transacción está activa.\n\nEl contenedor gestiona las transacciones y la seguridad del servicio. En E1 la llamada atraviesa la referencia administrada y no es una autoinvocación. El rol GESTOR está configurado. En R1 la ruta es relativa al contexto de la aplicación, la petición supera los controles previos y el DTO solo contiene datos autorizados.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "El equipo usa la cadena `A€` para comprobar la codificación UTF-8 en el fichero de intercambio de préstamos. ¿Cuántos bytes ocupa ese campo sin BOM ni terminador?",
+      "options": [
+        "4 bytes.",
+        "3 bytes.",
+        "2 bytes.",
+        "8 bytes."
+      ],
+      "answer": "A",
+      "explanation": "En UTF-8, `A` ocupa un byte y `€`, cuyo punto de código es U+20AC, ocupa tres. El campo utiliza cuatro bytes. [Bloque II, tema 1, § 2.7](../bloque-02-tecnologia-basica/tema-01.md#27-codificación-de-caracteres)."
+    },
+    {
+      "id": 2,
+      "prompt": "Se quiere declarar una subclase concreta `TarifaUrgente` de `Tarifa`, que declara `public abstract int calcular(int base);`. ¿Qué declaración Java implementa correctamente ese método?",
+      "options": [
+        "`@Override public int calcular(long base) { return (int) base + 2; }`",
+        "`@Override public long calcular(int base) { return base + 2; }`",
+        "`@Override protected int calcular(int base) { return base + 2; }`",
+        "`@Override public int calcular(int base) { return base + 2; }`"
+      ],
+      "answer": "D",
+      "explanation": "La implementación debe conservar los parámetros `(int)`, devolver el mismo primitivo `int` y respetar la visibilidad pública. La anotación `@Override` permite comprobar la sobrescritura. [Bloque III, tema 4, § 3.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#35-sobrescritura-overriding-y-polimorfismo-por-subtipos)."
+    },
+    {
+      "id": 3,
+      "prompt": "La clase de utilidades ya declara `static String tipo(int valor)`. ¿Qué segundo método constituye una sobrecarga válida en esa misma clase Java?",
+      "options": [
+        "`static int tipo(int valor) { return valor; }`",
+        "`static String tipo(String valor) { return valor; }`",
+        "`public static String tipo(int otro) { return \"entero\"; }`",
+        "`static String tipo(int valor) throws Exception { return \"entero\"; }`"
+      ],
+      "answer": "B",
+      "explanation": "Cambiar el parámetro de `int` a `String` crea una firma distinta. El tipo de retorno, el nombre del parámetro, la visibilidad o una cláusula `throws` no crean otra sobrecarga por sí solos. [Bloque III, tema 4, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#34-sobrecarga-overloading)."
+    },
+    {
+      "id": 4,
+      "prompt": "Cuando se libera un ejemplar, el gestor recupera primero la solicitud de préstamo más antigua que sigue pendiente. ¿Qué estructura abstracta reproduce ese orden?",
+      "options": [
+        "Árbol binario de búsqueda.",
+        "Cola FIFO.",
+        "Conjunto hash.",
+        "Pila LIFO."
+      ],
+      "answer": "B",
+      "explanation": "La cola FIFO inserta por un extremo y extrae por el otro. La primera solicitud pendiente que entró es la primera que sale. [Bloque II, tema 3, § 1.6](../bloque-02-tecnologia-basica/tema-03.md#16-colas-y-bicolas)."
+    },
+    {
+      "id": 5,
+      "prompt": "El módulo de avisos dispone de una `List<String> datos` sin elementos nulos. ¿Qué expresión Java 17 obtiene una lista sin el código `A`, sin duplicados y conservando el orden de encuentro?",
+      "options": [
+        "`datos.stream().filter(x -> x.equals(\"A\")).distinct().toList()`",
+        "`datos.stream().filter(x -> !x.equals(\"A\")).distinct().toList()`",
+        "`datos.stream().filter(x -> !x.equals(\"A\")).toList()`",
+        "`datos.stream().map(x -> \"A\").distinct().toList()`"
+      ],
+      "answer": "B",
+      "explanation": "El filtro descarta `A`, `distinct()` conserva la primera aparición de cada valor de un flujo ordenado y `toList()` materializa los valores restantes según ese orden. [Bloque III, tema 5, § 1.4](../bloque-03-desarrollo-de-sistemas/tema-05.md#14-colecciones-genéricos-y-stream)."
+    },
+    {
+      "id": 6,
+      "prompt": "En Jakarta Servlet 6.0, un POST llega a `/prestamos?codigo=Q` con el cuerpo `codigo=F` y tipo `application/x-www-form-urlencoded`. El servlet no ha leído el cuerpo y ningún filtro ha modificado la petición. ¿Qué valores tienen `codigo` y `codigos` tras ejecutar el fragmento en `doPost`?\n\n```java\nString codigo = req.getParameter(\"codigo\");\nString[] codigos = req.getParameterValues(\"codigo\");\n```",
+      "options": [
+        "`\"F\"` y `[\"F\", \"Q\"]`.",
+        "`\"F\"` y `[\"F\"]`.",
+        "`\"Q\"` y `[\"Q\", \"F\"]`.",
+        "`\"Q\"` y `[\"Q\"]`."
+      ],
+      "answer": "C",
+      "explanation": "El contenedor agrega ambos valores y coloca primero el de la consulta. `getParameter(\"codigo\")` devuelve `\"Q\"` y `getParameterValues(\"codigo\")` devuelve los dos valores en el orden `\"Q\"`, `\"F\"`. [Jakarta Servlet 6.0, § 3.1](https://jakarta.ee/specifications/servlet/6.0/jakarta-servlet-spec-6.0) · [Bloque III, tema 5, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-05.md#41-servlet-filtros-y-sesiones)."
+    },
+    {
+      "id": 7,
+      "prompt": "El aviso debe seguir enviándose tanto al presentar el préstamo desde un servlet como desde un recurso REST. Según el diagrama, ¿dónde debe quedar la llamada común a Avisador?",
+      "options": [
+        "En el componente `EntityManager`.",
+        "En el servicio de préstamos.",
+        "En el recurso REST exclusivamente.",
+        "En el componente Servlet exclusivamente."
+      ],
+      "answer": "B",
+      "explanation": "El servicio de préstamos es el componente que comparten el servlet y el recurso REST. Centralizar ahí la llamada al avisador conserva el mismo comportamiento para ambos puntos de entrada. [Bloque III, tema 5, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-05.md#22-capas-y-contenedores)."
+    },
+    {
+      "id": 8,
+      "prompt": "El equipo quiere gestionar las dependencias Java y las fases de compilación, pruebas y empaquetado mediante un descriptor `pom.xml`. ¿Qué herramienta utiliza ese descriptor?",
+      "options": [
+        "Apache Maven.",
+        "Gradle.",
+        "Apache Ant.",
+        "Bazel."
+      ],
+      "answer": "A",
+      "explanation": "Maven lee el modelo de proyecto declarado en `pom.xml` y ejecuta fases del ciclo de construcción como compilación, pruebas y empaquetado. [Bloque III, tema 9, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-09.md#22-construcción-y-dependencias)."
+    },
+    {
+      "id": 9,
+      "prompt": "En C1, ¿qué elemento interviene en la resolución de la dependencia, además del tipo `Avisador`?\n\n```java\n@Qualifier\n@Retention(RUNTIME)\n@Target({TYPE, FIELD, PARAMETER, METHOD})\n@interface Correo {}\n\ninterface Avisador {\n    void avisar(long id);\n}\n\n@RequestScoped\n@Correo\nclass AvisadorCorreo implements Avisador {\n    public void avisar(long id) {\n        // Envío simulado en el laboratorio.\n    }\n}\n\n@RequestScoped\nclass GestorAvisos {\n    @Inject\n    @Correo\n    Avisador avisador;\n}\n```",
+      "options": [
+        "El nombre del campo de inyección.",
+        "El ámbito `@RequestScoped`.",
+        "El calificador `@Correo`.",
+        "El tipo de retorno de `avisar`."
+      ],
+      "answer": "C",
+      "explanation": "El contenedor CDI selecciona el bean por tipo y calificadores. `@Correo` delimita qué implementación de `Avisador` es elegible para ese punto de inyección. [Bloque III, tema 5, § 2.4](../bloque-03-desarrollo-de-sistemas/tema-05.md#24-cdi-javabeans-y-enterprise-beans)."
+    },
+    {
+      "id": 10,
+      "prompt": "¿Qué lado posee la relación JPA bidireccional entre Prestamo y Ejemplar en P1?\n\n```java\n@Entity\nclass Ejemplar {\n    @Id\n    private Long id;\n\n    @OneToMany(mappedBy = \"ejemplar\")\n    private List<Prestamo> prestamos = new ArrayList<>();\n\n    protected Ejemplar() {}\n}\n\n@Entity\nclass Prestamo {\n    @Id\n    private Long id;\n\n    @ManyToOne(optional = false)\n    @JoinColumn(name = \"ejemplar_id\", nullable = false)\n    private Ejemplar ejemplar;\n\n    private String estado;\n\n    @Version\n    private long version;\n\n    protected Prestamo() {}\n}\n```",
+      "options": [
+        "Ambos lados por igual.",
+        "Ninguno, por tratarse de una relación bidireccional.",
+        "Ejemplar, mediante prestamos.",
+        "Prestamo, mediante el atributo ejemplar."
+      ],
+      "answer": "D",
+      "explanation": "`mappedBy = \"ejemplar\"` declara el lado inverso en `Ejemplar`. El atributo `Prestamo.ejemplar` escribe la clave foránea a través de `@JoinColumn` y posee la asociación. [Bloque III, tema 5, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-05.md#33-relaciones-carga-y-cascadas)."
+    },
+    {
+      "id": 11,
+      "prompt": "Para comprobar manualmente los endpoints REST del servicio, se necesita una aplicación con interfaz gráfica para organizar peticiones HTTP en colecciones y usar variables de entorno. ¿Cuál de estas herramientas está especializada en ese trabajo?",
+      "options": [
+        "Postman.",
+        "Apache JMeter.",
+        "WireMock.",
+        "Swagger UI."
+      ],
+      "answer": "A",
+      "explanation": "Postman ofrece un cliente HTTP gráfico que agrupa peticiones en colecciones e introduce valores mediante variables de entorno. [Bloque III, tema 9, § 5.6](../bloque-03-desarrollo-de-sistemas/tema-09.md#56-herramientas)."
+    },
+    {
+      "id": 12,
+      "prompt": "Tras ejecutar `Prestamo copia = em.merge(p);` con p separado y válido, ¿qué referencia representa el objeto gestionado retornado?",
+      "options": [
+        "Ninguna de las dos.",
+        "Solo `p`.",
+        "Solo `copia`.",
+        "Ambas referencias."
+      ],
+      "answer": "C",
+      "explanation": "`merge` copia el estado de la entidad separada a una instancia gestionada y devuelve esa instancia en `copia`. La referencia original `p` permanece separada. [Bloque III, tema 5, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-05.md#34-entitymanager-estados-y-consultas)."
+    },
+    {
+      "id": 13,
+      "prompt": "Con `em` de tipo `EntityManager` y las entidades definidas en P1 (pregunta 10), ¿qué expresión JPQL selecciona únicamente los identificadores de los préstamos abiertos, ordenados ascendentemente?",
+      "options": [
+        "`SELECT p.id FROM Prestamo p WHERE p.estado = 'ABIERTO' ORDER BY p.id`",
+        "`SELECT p FROM Prestamo p WHERE p.estado = 'ABIERTO' ORDER BY p.id`",
+        "`SELECT p.id FROM Prestamo p WHERE p.estado = 'ABIERTO' GROUP BY p.estado`",
+        "`SELECT p.id FROM Prestamo p WHERE p.estado <> 'ABIERTO' ORDER BY p.id`"
+      ],
+      "answer": "A",
+      "explanation": "JPQL consulta el nombre de entidad y sus atributos. `p.id` proyecta únicamente el identificador, el predicado conserva los préstamos abiertos y `ORDER BY p.id` los ordena de forma ascendente. [Bloque III, tema 5, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-05.md#34-entitymanager-estados-y-consultas)."
+    },
+    {
+      "id": 14,
+      "prompt": "¿Qué finalidad tiene la propiedad anotada con @Version en P1?\n\nUsa el fragmento P1 de la pregunta 10.",
+      "options": [
+        "Detectar actualizaciones concurrentes mediante bloqueo optimista.",
+        "Impedir lecturas concurrentes mediante bloqueo pesimista.",
+        "Controlar la versión del esquema de la base de datos.",
+        "Mantener una secuencia para generar claves primarias."
+      ],
+      "answer": "A",
+      "explanation": "El proveedor utiliza el valor de `@Version` para comprobar si otra transacción modificó la entidad desde que fue leída. Un conflicto impide sobrescribir silenciosamente el cambio ajeno. [Bloque III, tema 5, § 3.5](../bloque-03-desarrollo-de-sistemas/tema-05.md#35-unidades-de-persistencia-y-transacciones)."
+    },
+    {
+      "id": 15,
+      "prompt": "El método de negocio de E1 utiliza REQUIRED y el invocador ya tiene una transacción activa. ¿Qué ocurre?\n\n```java\n@Stateless\npublic class ServicioPrestamo {\n    @PersistenceContext\n    private EntityManager em;\n\n    @TransactionAttribute(TransactionAttributeType.REQUIRED)\n    @RolesAllowed(\"GESTOR\")\n    public void confirmar(long id) {\n        Prestamo p = em.find(Prestamo.class, id);\n        // Validación y cambio de estado omitidos.\n    }\n\n    public Prestamo buscar(long id) {\n        return em.find(Prestamo.class, id);\n    }\n}\n```",
+      "options": [
+        "Se ejecuta necesariamente sin transacción.",
+        "Participa en la transacción existente.",
+        "Suspende siempre la transacción y crea otra.",
+        "Rechaza toda llamada con transacción activa."
+      ],
+      "answer": "B",
+      "explanation": "El atributo `REQUIRED` reutiliza la transacción activa del invocador cuando el método se ejecuta a través del contenedor. [Bloque III, tema 5, § 3.5](../bloque-03-desarrollo-de-sistemas/tema-05.md#35-unidades-de-persistencia-y-transacciones)."
+    },
+    {
+      "id": 16,
+      "prompt": "Se quiere mantener información de un asistente de reserva asociada a un cliente concreto entre llamadas al servidor. ¿Qué tipo de bean de sesión resulta apropiado para ese nuevo componente?\n\nUsa el fragmento E1 de la pregunta 15.",
+      "options": [
+        "`@Stateless`.",
+        "`@Singleton`.",
+        "`@RequestScoped`.",
+        "`@Stateful`."
+      ],
+      "answer": "D",
+      "explanation": "`@Stateful` mantiene estado conversacional para un cliente concreto entre llamadas a un bean de sesión. [Bloque III, tema 5, § 2.4](../bloque-03-desarrollo-de-sistemas/tema-05.md#24-cdi-javabeans-y-enterprise-beans)."
+    },
+    {
+      "id": 17,
+      "prompt": "En R1, ¿qué ruta relativa al contexto de la aplicación corresponde a obtener el préstamo 101?\n\n```java\n@ApplicationPath(\"/api\")\npublic class ApiConfig extends Application {}\n\n@Path(\"/prestamos\")\n@RequestScoped\npublic class PrestamoResource {\n    @EJB\n    ServicioPrestamo servicio;\n\n    @GET\n    @Path(\"/{id}\")\n    @Produces(MediaType.APPLICATION_JSON)\n    public Response obtener(@PathParam(\"id\") long id) {\n        Prestamo p = servicio.buscar(id);\n        if (p == null) {\n            return Response.status(\n                Response.Status.NOT_FOUND\n            ).build();\n        }\n        return Response.ok(PrestamoDTO.desde(p)).build();\n    }\n}\n```",
+      "options": [
+        "`/api/prestamos/{101}`.",
+        "`/prestamos?id=101`.",
+        "`/api/prestamos/101`.",
+        "`/api/101/prestamos`."
+      ],
+      "answer": "C",
+      "explanation": "La ruta combina `@ApplicationPath(\"/api\")`, el `@Path` de la clase `/prestamos` y el parámetro concreto 101 del método GET. [Bloque III, tema 5, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-05.md#44-jakarta-rest-y-servicios-web)."
+    },
+    {
+      "id": 18,
+      "prompt": "Se añade al recurso R1 un método que crea un préstamo. Si `uri` es un objeto `java.net.URI` con la dirección del nuevo recurso, ¿qué instrucción devuelve una respuesta HTTP 201 con esa dirección en `Location`?",
+      "options": [
+        "`return Response.ok(uri).build();`",
+        "`return Response.created(uri).build();`",
+        "`return Response.accepted(uri).build();`",
+        "`return Response.noContent().build();`"
+      ],
+      "answer": "B",
+      "explanation": "`Response.created(uri)` construye la respuesta de creación con código 201 y cabecera `Location` a partir de `uri`. `build()` devuelve la respuesta. [Bloque III, tema 5, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-05.md#44-jakarta-rest-y-servicios-web) y [Bloque III, tema 6, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#64-cabeceras-caché-y-negociación)."
+    },
+    {
+      "id": 19,
+      "prompt": "Se invoca `confirmar` a través del contenedor usando E1 de la pregunta 15. La identidad está autenticada, pero tiene solo el rol CONSULTA y no GESTOR. ¿Qué ocurre antes de que se ejecute el cuerpo del método?\n\nUsa el fragmento E1 de la pregunta 15.",
+      "options": [
+        "El contenedor deniega la invocación por el control de roles.",
+        "El método se ejecuta porque la identidad ya está autenticada.",
+        "El método se ejecuta, pero el contenedor ignora los cambios que produce.",
+        "La comprobación del rol se aplaza hasta después de confirmar la transacción."
+      ],
+      "answer": "A",
+      "explanation": "El contenedor comprueba `@RolesAllowed(\"GESTOR\")` antes de invocar el método de negocio. La identidad autenticada carece del rol exigido y se deniega la invocación. [Bloque III, tema 5, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-05.md#51-autenticación-y-autorización)."
+    },
+    {
+      "id": 20,
+      "prompt": "En una prueba del servicio de préstamos se inyecta un doble `avisador` de tipo `Avisador` creado con Mockito. Después de confirmar el préstamo 101, ¿qué instrucción verifica que `avisar(101L)` se llamó exactamente una vez?",
+      "options": [
+        "`Mockito.verify(avisador, Mockito.never()).avisar(101L);`",
+        "`Mockito.verify(avisador, Mockito.times(2)).avisar(101L);`",
+        "`Mockito.verify(avisador, Mockito.times(1)).avisar(102L);`",
+        "`Mockito.verify(avisador, Mockito.times(1)).avisar(101L);`"
+      ],
+      "answer": "D",
+      "explanation": "La verificación combina el doble inyectado, una sola invocación y el argumento 101. Cambiar la cantidad esperada o el argumento verifica una interacción diferente. [Bloque III, tema 9, § 5.6](../bloque-03-desarrollo-de-sistemas/tema-09.md#56-herramientas)."
+    }
+  ]
+}

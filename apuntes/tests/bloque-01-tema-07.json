@@ -1,0 +1,1368 @@
+{
+  "id": "I.7",
+  "title": "La protección de datos personales y su régimen jurídico: principios, derechos y obligaciones. Derechos digitales. Reglamento europeo de inteligencia artificial y su adaptación al ordenamiento jurídico español.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "Una noticia digital era exacta al publicarse, pero hechos posteriores hacen que deje de reflejar la situación actual de la persona afectada y le causan un perjuicio. Según el artículo 86 de la LOPDGDD, ¿qué puede solicitar al medio?",
+      "options": [
+        "Que incluya un aviso de actualización visible junto a la noticia.",
+        "Que sustituya la noticia por un comunicado redactado por la persona afectada.",
+        "Que cancele el acceso a la hemeroteca completa en la que apareció la noticia.",
+        "Que traslade a los buscadores la obligación de redactar y publicar un aviso."
+      ],
+      "answer": "A",
+      "explanation": "El artículo 86 permite solicitar motivadamente un aviso de actualización visible junto a la noticia cuando circunstancias posteriores a su publicación hacen que deje de reflejar la situación actual y causan un perjuicio. [Art. 86 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673) · [Bloque I, tema 7, § 9.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#91-derechos-de-acceso-seguridad-y-protección-en-internet-arts-7986)."
+    },
+    {
+      "id": 2,
+      "prompt": "Conforme a la disposición adicional sexta LOPDGDD, ¿qué principal mínimo debe tener una deuda para que no quede excluida por razón de cuantía de los sistemas de información crediticia?",
+      "options": [
+        "100 euros.",
+        "300 euros.",
+        "150 euros.",
+        "50 euros."
+      ],
+      "answer": "D",
+      "explanation": "La disposición adicional sexta impide incorporar las deudas cuyo principal sea inferior a 50 euros. Alcanzar ese umbral solo supera el requisito de cuantía y siguen aplicándose las demás condiciones. [Disposición adicional sexta LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#da-6) · [Bloque I, tema 7, § 6.1.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#612-información-crediticia-art-20)."
+    },
+    {
+      "id": 3,
+      "prompt": "Localice el precepto constitucional que contempla específicamente la limitación del uso de la informática para garantizar los derechos de los ciudadanos.",
+      "options": [
+        "18.4.",
+        "20.4.",
+        "24.2.",
+        "18.3."
+      ],
+      "answer": "A",
+      "explanation": "El artículo 18.4 encomienda a la ley limitar el uso de la informática para proteger el honor, la intimidad y el pleno ejercicio de los derechos. [Art. 18.4 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18) · [Bloque I, tema 7, § 1.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#11-fundamento-constitucional-y-legislación-aplicable)."
+    },
+    {
+      "id": 4,
+      "prompt": "Según el artículo 89 LOPDGDD, ¿dónde no se admite instalar sistemas de grabación de sonidos ni de videovigilancia en el ámbito laboral?",
+      "options": [
+        "En cualquier zona de tránsito general.",
+        "En zonas de trabajo y de descanso, con el mismo régimen para ambas.",
+        "En cualquier entrada de acceso al edificio.",
+        "En vestuarios, aseos, comedores y lugares análogos de descanso o esparcimiento."
+      ],
+      "answer": "D",
+      "explanation": "La ley excluye la videovigilancia y la grabación de sonido en espacios de descanso o esparcimiento del personal. Menciona expresamente los vestuarios, aseos y comedores. [Art. 89.2 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a8-11) · [Bloque I, tema 7, § 9.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#92-derechos-digitales-en-el-ámbito-laboral-arts-8791)."
+    },
+    {
+      "id": 5,
+      "prompt": "¿Qué norma establece el Reglamento europeo de inteligencia artificial (RIA)?",
+      "options": [
+        "Reglamento (UE) 2016/679.",
+        "Reglamento (UE) 2024/1689.",
+        "Reglamento (UE) 2022/2065.",
+        "Reglamento (UE) 2024/1183."
+      ],
+      "answer": "B",
+      "explanation": "El Reglamento europeo de inteligencia artificial es el Reglamento (UE) 2024/1689. Su versión aplicable debe leerse con las modificaciones posteriores. [Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Bloque I, tema 7, § 10.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#101-objeto-y-legislación-aplicable)."
+    },
+    {
+      "id": 6,
+      "prompt": "Dos entidades determinan conjuntamente las finalidades y medios de un tratamiento. ¿Qué figura contempla el artículo 26 RGPD?",
+      "options": [
+        "Subencargados.",
+        "Representantes autorizados de la autoridad.",
+        "Destinatarios sin responsabilidad.",
+        "Corresponsables."
+      ],
+      "answer": "D",
+      "explanation": "Hay corresponsabilidad cuando dos o más responsables deciden conjuntamente los fines y los medios del tratamiento. Deben determinar de manera transparente cómo se reparten sus obligaciones. [Art. 26.1 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#31-sujetos-del-tratamiento-y-distribución-de-responsabilidades)."
+    },
+    {
+      "id": 7,
+      "prompt": "La desconexión digital en el ámbito laboral se reconoce expresamente en el siguiente artículo de la LOPDGDD:",
+      "options": [
+        "89.",
+        "87.",
+        "90.",
+        "88."
+      ],
+      "answer": "D",
+      "explanation": "El artículo 88 reconoce la desconexión digital en el ámbito laboral para proteger el descanso, los permisos, las vacaciones y la intimidad personal y familiar. [Art. 88 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a8-10) · [Bloque I, tema 7, § 9.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#92-derechos-digitales-en-el-ámbito-laboral-arts-8791)."
+    },
+    {
+      "id": 8,
+      "prompt": "Una persona quiere saber si una entidad trata datos personales suyos y obtener una copia de ellos. Indique el derecho que puede ejercer.",
+      "options": [
+        "Limitación.",
+        "Acceso.",
+        "Portabilidad.",
+        "Oposición."
+      ],
+      "answer": "B",
+      "explanation": "El acceso permite confirmar si se tratan los datos, conocer información sobre el tratamiento y obtener una copia de los datos personales objeto de tratamiento. [Art. 15.1 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Art. 15.3 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 4.2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#421-acceso-y-rectificación)."
+    },
+    {
+      "id": 9,
+      "prompt": "¿Quién adopta las decisiones de adecuación para transferencias internacionales del artículo 45 RGPD?",
+      "options": [
+        "Comisión Europea.",
+        "Cada responsable del tratamiento.",
+        "Delegado de protección de datos.",
+        "Consejo Europeo de Protección de Datos."
+      ],
+      "answer": "A",
+      "explanation": "La Comisión Europea adopta las decisiones de adecuación mediante actos de ejecución. La decisión permite transferir datos al destino cubierto sin autorización específica para esa transferencia. [Art. 45.3 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 6.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#62-transferencias-internacionales-arts-4450-rgpd)."
+    },
+    {
+      "id": 10,
+      "prompt": "Un sistema incluido en el anexo III realiza elaboración de perfiles de personas físicas. ¿Qué efecto tiene esta circunstancia conforme al artículo 6.3 RIA?",
+      "options": [
+        "Se encuadra en la regulación de modelos de uso general en lugar de la de sistemas de alto riesgo.",
+        "Se clasifica como una práctica prohibida por la elaboración de perfiles.",
+        "La elaboración de perfiles permite exceptuarlo de la clasificación de alto riesgo.",
+        "Se considera siempre de alto riesgo en ese supuesto."
+      ],
+      "answer": "D",
+      "explanation": "Si un sistema del anexo III elabora perfiles de personas físicas, el artículo 6.3 lo clasifica siempre como de alto riesgo. La regla impide aplicarle la excepción prevista para ciertos usos del anexo. [Art. 6.3 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Bloque I, tema 7, § 11.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#113-sistemas-de-alto-riesgo-art-6-y-anexos-i-y-iii)."
+    },
+    {
+      "id": 11,
+      "prompt": "¿Cuál es el período máximo de validez de una certificación de protección de datos según el artículo 42 RGPD?",
+      "options": [
+        "Tres años, renovable.",
+        "Un año, no renovable.",
+        "Diez años.",
+        "Cinco años, no renovable."
+      ],
+      "answer": "A",
+      "explanation": "La certificación tiene una validez máxima de tres años. Puede renovarse si se siguen cumpliendo los requisitos aplicables. [Art. 42.7 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 5.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#57-códigos-de-conducta-certificación-y-acreditación-arts-4043-rgpd-y-3839-lopdgdd)."
+    },
+    {
+      "id": 12,
+      "prompt": "Una Administración determina los fines y medios del tratamiento y contrata a una empresa que aloja los datos por cuenta de la Administración y sigue sus instrucciones. ¿Qué papel desempeña esa empresa?",
+      "options": [
+        "Responsable.",
+        "Autoridad de control.",
+        "Encargado del tratamiento.",
+        "Delegado de protección de datos."
+      ],
+      "answer": "C",
+      "explanation": "La empresa es encargada porque aloja los datos por cuenta de la Administración y sigue sus instrucciones. La Administración decide los fines y medios y actúa como responsable. [Art. 4.8 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Art. 28.3 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#31-sujetos-del-tratamiento-y-distribución-de-responsabilidades) · [Bloque I, tema 7, § 5.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#52-contrato-de-encargo-art-28-rgpd)."
+    },
+    {
+      "id": 13,
+      "prompt": "Según el artículo 20 LOPDGDD, ¿cuánto tiempo como máximo pueden mantenerse datos de una deuda en sistemas de información crediticia, mientras persista el incumplimiento?",
+      "options": [
+        "Seis años desde la inclusión.",
+        "Cinco años desde el vencimiento.",
+        "Tres años desde la notificación.",
+        "Diez años desde la contratación."
+      ],
+      "answer": "B",
+      "explanation": "Los datos pueden figurar mientras persista el incumplimiento y, en todo caso, durante un máximo de cinco años desde el vencimiento de la obligación. [Art. 20.1.d LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a2-2) · [Bloque I, tema 7, § 6.1.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#612-información-crediticia-art-20)."
+    },
+    {
+      "id": 14,
+      "prompt": "¿En cuál de estos supuestos puede no proceder la supresión de datos por resultar necesario el tratamiento según el artículo 17.3 RGPD?",
+      "options": [
+        "Porque el responsable prefiere conservar todos los datos indefinidamente.",
+        "Porque la empresa no tiene DPD.",
+        "Porque la solicitud se presentó electrónicamente.",
+        "Para formular, ejercer o defender reclamaciones."
+      ],
+      "answer": "D",
+      "explanation": "La supresión puede no proceder si conservar el tratamiento resulta necesario para formular, ejercer o defender reclamaciones. Esa necesidad es una excepción expresa. [Art. 17.3.e RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 4.2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#422-supresión-limitación-y-bloqueo)."
+    },
+    {
+      "id": 15,
+      "prompt": "Una empresa prevé utilizar sistemas de geolocalización para el control laboral. Señale el deber que le impone el artículo 90 LOPDGDD antes de utilizarlos.",
+      "options": [
+        "Publicar la posición individual de los trabajadores.",
+        "Informar previamente de forma expresa, clara e inequívoca sobre su existencia y características.",
+        "Solicitar autorización judicial antes de activar la geolocalización.",
+        "Informar de las medidas de control una vez extinguida la relación laboral."
+      ],
+      "answer": "B",
+      "explanation": "Antes de usar la geolocalización, el empleador debe informar de forma expresa, clara e inequívoca sobre la existencia y las características del sistema. Debe informar también del posible ejercicio de derechos. [Art. 90.2 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a9-2) · [Bloque I, tema 7, § 9.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#92-derechos-digitales-en-el-ámbito-laboral-arts-8791)."
+    },
+    {
+      "id": 16,
+      "prompt": "Una persona resulta afectada por una decisión individual basada en IA de alto riesgo en uno de los supuestos del artículo 86 RIA. Identifique el derecho que ese artículo le reconoce.",
+      "options": [
+        "Recibir una explicación clara del papel de la IA y los elementos principales de la decisión.",
+        "Recibir una indemnización por el uso de IA con independencia de sus efectos.",
+        "Exigir que la entidad elimine los modelos que empleó para adoptar la decisión.",
+        "Recibir el código fuente del sistema utilizado para generar la decisión."
+      ],
+      "answer": "A",
+      "explanation": "En los supuestos cubiertos, la persona afectada puede pedir al responsable del despliegue una explicación clara y significativa del papel de la IA y de los elementos principales de la decisión. [Art. 86.1 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Bloque I, tema 7, § 12.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#122-derechos-de-las-personas-arts-8586)."
+    },
+    {
+      "id": 17,
+      "prompt": "Si los datos se obtienen directamente del interesado, ¿cuándo debe facilitarse la información del artículo 13 RGPD?",
+      "options": [
+        "En respuesta a una solicitud de ejercicio del derecho de acceso.",
+        "En la primera revisión anual del tratamiento.",
+        "En un plazo máximo de tres meses.",
+        "En el momento de obtener los datos."
+      ],
+      "answer": "D",
+      "explanation": "Si los datos se recaban del propio interesado, la información debe proporcionarse en el momento de obtenerlos. La recogida indirecta tiene reglas de plazo distintas. [Art. 13.1 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#41-transparencia-y-derecho-de-información-arts-1214-rgpd-y-11-lopdgdd)."
+    },
+    {
+      "id": 18,
+      "prompt": "Compare los dos calendarios de implantación de los requisitos de alto riesgo. Para los sistemas del artículo 6.1 y el anexo I, ¿cuándo se aplican las secciones 1 a 3 del capítulo III conforme al artículo 113 modificado, excepto el artículo 6.5?",
+      "options": [
+        "2 de agosto de 2028.",
+        "2 de agosto de 2026.",
+        "2 de diciembre de 2027.",
+        "2 de diciembre de 2026."
+      ],
+      "answer": "A",
+      "explanation": "Las secciones 1 a 3 del capítulo III se aplican al alto riesgo del artículo 6.1 y anexo I desde el 2 de agosto de 2028, con la salvedad del artículo 6.5. [Art. 113 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Reglamento (UE) 2026/1744](https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81147) · [Bloque I, tema 7, § 10.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#102-calendario-de-aplicación) · [Bloque I, tema 7, § 11.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#113-sistemas-de-alto-riesgo-art-6-y-anexos-i-y-iii)."
+    },
+    {
+      "id": 19,
+      "prompt": "Una empresa sin establecimiento en la UE ofrece servicios a personas que se encuentran en España. ¿Qué circunstancia permite aplicar el RGPD a los tratamientos relacionados con esa oferta?",
+      "options": [
+        "Que la mayoría de los socios de la empresa tengan nacionalidad española, aunque residan fuera de la Unión.",
+        "Que utilice un servidor en España, sin atender a dónde se encuentren las personas destinatarias.",
+        "Que se facture en euros mediante una entidad de pago establecida en la Unión.",
+        "Que ofrezca servicios a personas que se encuentran en la Unión, aunque el servicio sea gratuito."
+      ],
+      "answer": "D",
+      "explanation": "El Reglamento alcanza al tratamiento vinculado a la oferta de bienes o servicios a personas que se encuentran en la Unión. Es indiferente que el prestador carezca de establecimiento en ella y que el servicio sea gratuito. [Art. 3.2.a RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#13-ámbito-de-aplicación-del-rgpd-arts-23)."
+    },
+    {
+      "id": 20,
+      "prompt": "¿Cuándo puede el responsable omitir la notificación de una violación de seguridad a la autoridad de control?",
+      "options": [
+        "Cuando el tratamiento se haya externalizado y el contrato atribuya la gestión del incidente al encargado.",
+        "Cuando afecte a menos de cien interesados aunque estén comprometidos datos sensibles.",
+        "Cuando se detecte la brecha sin que se haya demostrado un daño económico cuantificable para los afectados.",
+        "Cuando sea improbable que entrañe un riesgo para los derechos y libertades de las personas físicas."
+      ],
+      "answer": "D",
+      "explanation": "Puede omitirse la notificación a la autoridad cuando sea improbable que la brecha entrañe riesgo para los derechos y libertades. La obligación de documentar la brecha subsiste. [Art. 33.1 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 5.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#55-violaciones-de-seguridad-arts-3334-rgpd)."
+    },
+    {
+      "id": 21,
+      "prompt": "Una entidad sustituye los nombres por códigos y conserva por separado una tabla que permite relacionarlos con las personas. ¿Cómo afecta esta medida a la aplicación del RGPD?",
+      "options": [
+        "La separación física de la tabla convierte por sí sola los datos en anónimos.",
+        "Los datos seudonimizados siguen siendo personales cuando pueden atribuirse a una persona mediante información adicional.",
+        "Tras separar la tabla de correspondencias, a esos datos se les aplica el régimen de los datos anónimos.",
+        "La anonimización exige conservar una tabla de correspondencias que permita identificar a todos los interesados."
+      ],
+      "answer": "B",
+      "explanation": "Los códigos y la tabla separada son una seudonimización. Mientras la información adicional permita atribuir los datos a personas identificables, siguen siendo datos personales. [Art. 4.5 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 1.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#14-conceptos-fundamentales-art-4-rgpd)."
+    },
+    {
+      "id": 22,
+      "prompt": "Un organismo público utiliza bajo su autoridad un sistema de IA de un tercero conforme a sus instrucciones. ¿Qué figura desempeña por ese uso?",
+      "options": [
+        "Importador.",
+        "Proveedor.",
+        "Autoridad notificante.",
+        "Responsable del despliegue."
+      ],
+      "answer": "D",
+      "explanation": "El organismo emplea un sistema ajeno bajo su propia autoridad. Esa utilización corresponde a la figura del responsable del despliegue. [Art. 3.4 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Bloque I, tema 7, § 10.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#103-ámbito-conceptos-y-sujetos-arts-24)."
+    },
+    {
+      "id": 23,
+      "prompt": "Al seleccionar medidas de seguridad de un tratamiento, el responsable debe aplicar el criterio del artículo 32 RGPD. Señale cuál es.",
+      "options": [
+        "Aplicación universal de los antiguos niveles básico, medio y alto de ficheros.",
+        "El tamaño de la plantilla como criterio determinante del nivel de seguridad.",
+        "El menor coste de implantación, sin valorar el riesgo para las personas.",
+        "Adecuación al riesgo, considerando las circunstancias del tratamiento y el estado de la técnica."
+      ],
+      "answer": "D",
+      "explanation": "Las medidas deben proporcionar seguridad adecuada al riesgo. Se ponderan, entre otros factores, el estado de la técnica, los costes y la naturaleza, el alcance, el contexto y los fines del tratamiento. [Art. 32.1 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 5.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#54-seguridad-del-tratamiento-art-32-rgpd)."
+    },
+    {
+      "id": 24,
+      "prompt": "En relación con el umbral de edad del artículo 8 RGPD para servicios de la sociedad de la información ofrecidos directamente a menores, ¿qué margen establece el Reglamento?",
+      "options": [
+        "Fija 16 años y permite a los Estados reducirlo hasta 13.",
+        "Fija 13 años y permite reducirlo hasta 10.",
+        "Fija 14 años de forma uniforme.",
+        "Fija 18 años sin posibilidad de reducción."
+      ],
+      "answer": "A",
+      "explanation": "Para esta oferta de servicios a menores, cuando el tratamiento se basa en el consentimiento, el umbral del RGPD es de dieciséis años. La ley nacional puede reducirlo, con un mínimo de trece. [Art. 8.1 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#23-consentimiento-arts-78-rgpd-y-67-lopdgdd)."
+    },
+    {
+      "id": 25,
+      "prompt": "¿Cuál es el supuesto de decisión individual regulado por el artículo 22.1 RGPD?",
+      "options": [
+        "Cualquier consulta automatizada de datos, aunque no exista decisión.",
+        "Cualquier clasificación estadística anónima.",
+        "Cualquier decisión humana que utilice un ordenador.",
+        "Decisión basada únicamente en tratamiento automatizado con efectos jurídicos o significativos similares."
+      ],
+      "answer": "D",
+      "explanation": "El precepto se refiere a decisiones basadas únicamente en el tratamiento automatizado que produzcan efectos jurídicos o afecten de modo similar y significativo a la persona. [Art. 22.1 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 4.2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#423-portabilidad-oposición-y-decisiones-automatizadas)."
+    },
+    {
+      "id": 26,
+      "prompt": "¿Cuál de los siguientes datos pertenece a las categorías especiales del artículo 9 RGPD?",
+      "options": [
+        "Domicilio postal ordinario.",
+        "Datos relativos a condenas penales, sometidos al artículo 10.",
+        "Número de teléfono de contacto ordinario.",
+        "Datos biométricos tratados para identificar unívocamente a una persona."
+      ],
+      "answer": "D",
+      "explanation": "Los datos biométricos pertenecen a la categoría especial cuando se tratan para identificar de manera unívoca a una persona. La finalidad identificativa es un elemento de la definición legal. [Art. 9.1 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#24-categorías-especiales-de-datos-art-9-rgpd)."
+    },
+    {
+      "id": 27,
+      "prompt": "Para una entidad comprendida en el artículo 77.1 LOPDGDD, ¿qué medida prevé el artículo 77.2 al constatarse una infracción de los artículos 72 a 74?",
+      "options": [
+        "Declarar la infracción e imponer, si procede, medidas de cese o corrección.",
+        "Privar a la entidad de personalidad jurídica e intervenir sus recursos.",
+        "Suspender todos los servicios electrónicos de la entidad hasta la siguiente auditoría.",
+        "Imponer una multa del 4 % del presupuesto anual y comunicarla a la entidad."
+      ],
+      "answer": "A",
+      "explanation": "Para las entidades enumeradas, el régimen prevé una resolución que declara la infracción e impone, cuando proceda, medidas para cesar la conducta o corregir sus efectos. [Art. 77.2 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a7-9) · [Bloque I, tema 7, § 8.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#83-régimen-de-determinadas-entidades-públicas-art-77-lopdgdd)."
+    },
+    {
+      "id": 28,
+      "prompt": "En caso de especial complejidad o elevado número de solicitudes, ¿cuánto puede ampliarse el plazo ordinario de respuesta a una solicitud de ejercicio de derechos, según el artículo 12.3 RGPD?",
+      "options": [
+        "Dos meses adicionales, informando de los motivos dentro del primer mes.",
+        "Tres meses adicionales en cualquier supuesto.",
+        "Un mes adicional sin informar al interesado.",
+        "Seis meses adicionales previa autorización del DPD."
+      ],
+      "answer": "A",
+      "explanation": "Puede ampliarse hasta dos meses el plazo de un mes si la complejidad o el número de solicitudes lo exige. La prórroga y sus motivos deben comunicarse dentro del primer mes. [Art. 12.3 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#43-ejercicio-de-los-derechos-art-12-rgpd)."
+    },
+    {
+      "id": 29,
+      "prompt": "Conforme al artículo 8 LOPDGDD, el tratamiento basado en el ejercicio de poderes públicos exige que la competencia derive de:",
+      "options": [
+        "Una instrucción interna sin habilitación legal.",
+        "Una norma con rango de ley.",
+        "Una resolución del delegado de protección de datos.",
+        "Un contrato privado del encargado."
+      ],
+      "answer": "B",
+      "explanation": "El tratamiento basado en poderes públicos o en una misión de interés público debe fundarse en una competencia atribuida por una norma con rango de ley. [Art. 8.2 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a8) · [Art. 6.1.e RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#22-bases-jurídicas-art-6-rgpd)."
+    },
+    {
+      "id": 30,
+      "prompt": "El tratamiento de datos relativos a condenas e infracciones penales se regula específicamente en:",
+      "options": [
+        "El artículo 9 RGPD como categoría especial.",
+        "El artículo 8 RGPD.",
+        "El artículo 10 RGPD.",
+        "El artículo 20 RGPD."
+      ],
+      "answer": "C",
+      "explanation": "Los datos relativos a condenas e infracciones penales tienen su propio régimen en el artículo 10. Su tratamiento exige control de una autoridad pública o habilitación jurídica con garantías adecuadas. [Art. 10 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#24-categorías-especiales-de-datos-art-9-rgpd)."
+    },
+    {
+      "id": 31,
+      "prompt": "¿Cuál de los siguientes ámbitos aparece en el anexo III RIA como posible uso de sistemas de alto riesgo?",
+      "options": [
+        "Generación de títulos ficticios para entretenimiento.",
+        "Corrección ortográfica de textos personales.",
+        "Filtrado de mensajes no deseados para uso personal.",
+        "Selección y contratación de trabajadores."
+      ],
+      "answer": "D",
+      "explanation": "El anexo III incluye los sistemas destinados a la selección y contratación de personal, como los que filtran solicitudes o evalúan candidatos. La clasificación se aplica en los términos del artículo 6. [Anexo III del Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Bloque I, tema 7, § 11.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#113-sistemas-de-alto-riesgo-art-6-y-anexos-i-y-iii)."
+    },
+    {
+      "id": 32,
+      "prompt": "¿Qué materia regula el artículo 4 RIA, en su redacción modificada?",
+      "options": [
+        "Evaluación de impacto sobre derechos fundamentales.",
+        "Alfabetización en IA.",
+        "Transparencia de contenido sintético.",
+        "Sanciones por prácticas prohibidas."
+      ],
+      "answer": "B",
+      "explanation": "El artículo 4 regula la alfabetización en IA. Su redacción modificada exige a proveedores y responsables del despliegue apoyar la alfabetización de quienes operan o utilizan los sistemas por su cuenta, atendiendo al contexto de uso. [Art. 4 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Reglamento (UE) 2026/1744](https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81147) · [Bloque I, tema 7, § 10.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#103-ámbito-conceptos-y-sujetos-arts-24)."
+    },
+    {
+      "id": 33,
+      "prompt": "El artículo 99 RIA combina un importe fijo y un porcentaje del volumen de negocios mundial del ejercicio anterior. Para una empresa que no sea pyme, ¿qué límite establece por incumplir las prohibiciones del artículo 5?",
+      "options": [
+        "15 millones de euros o el 3 % de dicha facturación, el mayor de ambos.",
+        "20 millones de euros o el 4 % de dicha facturación, el mayor de ambos.",
+        "35 millones de euros o el 7 % de dicha facturación, el mayor de ambos.",
+        "7,5 millones de euros o el 1 % de dicha facturación, el mayor de ambos."
+      ],
+      "answer": "C",
+      "explanation": "El incumplimiento del artículo 5 puede sancionarse hasta con 35 millones de euros o, si es superior, el 7 % del volumen mundial anual de la empresa en el ejercicio anterior. Para las pymes rige un límite especial. [Art. 99.3 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Art. 99.6 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Bloque I, tema 7, § 12.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#123-régimen-sancionador-arts-99101)."
+    },
+    {
+      "id": 34,
+      "prompt": "¿En qué plazo deben comunicarse las designaciones y ceses del delegado de protección de datos, conforme al artículo 34.3 y a la disposición adicional tercera LOPDGDD?",
+      "options": [
+        "Diez días naturales.",
+        "Un mes.",
+        "Dos meses.",
+        "Diez días hábiles."
+      ],
+      "answer": "D",
+      "explanation": "La designación y el cese del delegado se comunican a la autoridad de protección de datos competente en diez días hábiles. La disposición adicional tercera determina el carácter hábil del plazo. [Art. 34.3 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-6) · [Disposición adicional tercera LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#da-3) · [Bloque I, tema 7, § 3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#32-delegado-de-protección-de-datos-arts-3739-rgpd-y-3437-lopdgdd)."
+    },
+    {
+      "id": 35,
+      "prompt": "Una entidad debe bloquear unos datos suprimidos. Su sistema no permite bloquearlos y adaptarlo supone un esfuerzo desproporcionado. ¿Qué exige el artículo 32.4 LOPDGDD?",
+      "options": [
+        "Conservar los datos accesibles para quienes ya podían consultarlos y registrar sus accesos.",
+        "Hacer una copia segura con evidencia de su autenticidad, la fecha del bloqueo y la ausencia de manipulación.",
+        "Borrar definitivamente los datos y conservar únicamente el justificante de borrado.",
+        "Aplicar un plazo fijo de cinco años para conservar la información en el sistema original."
+      ],
+      "answer": "B",
+      "explanation": "La copia segura se exige cuando el sistema no permite bloquear los datos o su adaptación supone un esfuerzo desproporcionado. La evidencia debe acreditar la autenticidad, la fecha del bloqueo y la ausencia de manipulación de los datos mientras estén bloqueados. [Art. 32.4 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-4) · [Bloque I, tema 7, § 4.2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#422-supresión-limitación-y-bloqueo)."
+    },
+    {
+      "id": 36,
+      "prompt": "El responsable ha dado al encargado una autorización general por escrito para subcontratar. El encargado prevé sustituir a uno de sus subencargados. ¿Qué debe hacer conforme al artículo 28.2 RGPD?",
+      "options": [
+        "Informar al responsable del cambio previsto y darle la oportunidad de oponerse.",
+        "Solicitar exclusivamente la autorización del delegado de protección de datos.",
+        "Informar al responsable después de realizar el cambio.",
+        "Comunicar el cambio únicamente a la autoridad de control."
+      ],
+      "answer": "A",
+      "explanation": "La autorización general ya consta por escrito. Antes de sustituir al subencargado, el encargado debe informar al responsable y darle ocasión de oponerse al cambio. [Art. 28.2 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 5.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#52-contrato-de-encargo-art-28-rgpd)."
+    },
+    {
+      "id": 37,
+      "prompt": "Un grupo empresarial quiere establecer garantías para transferir datos entre sus entidades mediante el mecanismo del capítulo V RGPD específicamente concebido para ese ámbito. Señálelo.",
+      "options": [
+        "La inscripción de las entidades del grupo en el registro de actividades de tratamiento.",
+        "Normas corporativas vinculantes aprobadas.",
+        "Una declaración unilateral de ausencia de riesgo.",
+        "Una política de contraseñas interna."
+      ],
+      "answer": "B",
+      "explanation": "Las normas corporativas vinculantes ofrecen garantías para transferir datos dentro de un grupo empresarial. Deben cumplir los requisitos del artículo 47 y ser aprobadas por la autoridad competente. [Art. 46.2.b RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Art. 47 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 6.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#62-transferencias-internacionales-arts-4450-rgpd)."
+    },
+    {
+      "id": 38,
+      "prompt": "¿Qué norma modifica el RIA mediante el denominado Ómnibus digital sobre IA de julio de 2026?",
+      "options": [
+        "Reglamento (UE) 2025/2518.",
+        "Reglamento (UE) 2026/1744.",
+        "Decisión (UE) 2022/2481.",
+        "Reglamento (UE) 2024/1183."
+      ],
+      "answer": "B",
+      "explanation": "El Ómnibus digital sobre IA es el Reglamento (UE) 2026/1744. Modifica el Reglamento (UE) 2024/1689, entre otros aspectos, en su calendario de aplicación. [Reglamento (UE) 2026/1744](https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81147) · [Bloque I, tema 7, § 10.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#101-objeto-y-legislación-aplicable) · [Bloque I, tema 7, § 10.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#102-calendario-de-aplicación)."
+    },
+    {
+      "id": 39,
+      "prompt": "Una persona retira su consentimiento tras haberse tratado lícitamente sus datos con esa base jurídica. ¿Cómo afecta la retirada a los tratamientos anteriores?",
+      "options": [
+        "Equivale a una sanción administrativa.",
+        "Genera un derecho de indemnización por el tratamiento anterior lícito.",
+        "No afecta a su licitud anterior.",
+        "Convierte en ilícitos los tratamientos anteriores basados en ese consentimiento."
+      ],
+      "answer": "C",
+      "explanation": "La retirada pone fin al consentimiento para el tratamiento posterior basado en él. La licitud de las operaciones realizadas antes de retirarlo se conserva. [Art. 7.3 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#23-consentimiento-arts-78-rgpd-y-67-lopdgdd)."
+    },
+    {
+      "id": 40,
+      "prompt": "Conforme al artículo 113 modificado por el Reglamento (UE) 2026/1744, ¿cuándo se aplican las secciones 1 a 3 del capítulo III a sistemas de alto riesgo del artículo 6.2 y anexo III, exceptuado el artículo 6.5?",
+      "options": [
+        "2 de diciembre de 2027.",
+        "2 de agosto de 2026.",
+        "2 de agosto de 2028.",
+        "2 de agosto de 2027."
+      ],
+      "answer": "A",
+      "explanation": "Para el alto riesgo del artículo 6.2 y anexo III, las secciones 1 a 3 se aplican desde el 2 de diciembre de 2027, con la salvedad del artículo 6.5. [Art. 113 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Reglamento (UE) 2026/1744](https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81147) · [Bloque I, tema 7, § 10.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#102-calendario-de-aplicación) · [Bloque I, tema 7, § 11.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#113-sistemas-de-alto-riesgo-art-6-y-anexos-i-y-iii)."
+    },
+    {
+      "id": 41,
+      "prompt": "Según la LOPDGDD, la Agencia Española de Protección de Datos tiene la siguiente naturaleza jurídica:",
+      "options": [
+        "Autoridad administrativa independiente de ámbito estatal.",
+        "Órgano jurisdiccional especializado.",
+        "Órgano directivo dependiente jerárquicamente del ministro de Justicia.",
+        "Comisión parlamentaria sin personalidad jurídica."
+      ],
+      "answer": "A",
+      "explanation": "La Agencia Española de Protección de Datos es una autoridad administrativa independiente de ámbito estatal, con personalidad jurídica y plena independencia en el desempeño de sus funciones. [Art. 44 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a4-6) · [Bloque I, tema 7, § 7.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#72-agencia-española-de-protección-de-datos-aepd)."
+    },
+    {
+      "id": 42,
+      "prompt": "El responsable tiene constancia de una brecha que debe notificar a la autoridad. Señale el plazo máximo que debe respetar siempre que sea posible, conforme al artículo 33 RGPD.",
+      "options": [
+        "72 horas desde la producción del incidente, aunque se desconozca.",
+        "48 horas desde su detección.",
+        "72 horas desde que el responsable tenga constancia.",
+        "Un mes desde la comunicación del encargado."
+      ],
+      "answer": "C",
+      "explanation": "La notificación debe hacerse sin dilación indebida y, si es posible, dentro de las setenta y dos horas siguientes a que el responsable tenga constancia. Un retraso debe motivarse. [Art. 33.1 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 5.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#55-violaciones-de-seguridad-arts-3334-rgpd)."
+    },
+    {
+      "id": 43,
+      "prompt": "Cuando los datos no proceden del interesado y no concurren circunstancias que anticipen el deber de información ni excepciones, ¿cuál es el máximo del plazo razonable del artículo 14 RGPD?",
+      "options": [
+        "Quince días.",
+        "Un mes.",
+        "Tres meses.",
+        "Dos meses."
+      ],
+      "answer": "B",
+      "explanation": "La información sobre datos obtenidos indirectamente se facilita en un plazo razonable, a más tardar en un mes. Si antes se contacta con el interesado o se comunican los datos a otro destinatario, se aplica la regla específica correspondiente. [Art. 14.3 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#41-transparencia-y-derecho-de-información-arts-1214-rgpd-y-11-lopdgdd)."
+    },
+    {
+      "id": 44,
+      "prompt": "¿Qué carácter tienen los dictámenes del Consejo Consultivo de la AEPD?",
+      "options": [
+        "No vinculante.",
+        "Ejecutivo y sustitutivo de las resoluciones de Presidencia.",
+        "Judicial y firme.",
+        "Vinculante en todos los procedimientos sancionadores."
+      ],
+      "answer": "A",
+      "explanation": "El Consejo Consultivo asesora a la Presidencia de la AEPD. Sus dictámenes son consultivos y carecen de efecto vinculante. [Art. 49 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a4-11) · [Bloque I, tema 7, § 7.2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#722-consejo-consultivo-art-49)."
+    },
+    {
+      "id": 45,
+      "prompt": "En enero de 2028, un organismo público va a utilizar por primera vez para seleccionar personal un sistema de IA de alto riesgo introducido en el mercado ese mismo mes. ¿Qué evaluación exige el artículo 27 RIA para este supuesto del anexo III?",
+      "options": [
+        "Evaluación de impacto de protección de datos del artículo 35 RGPD.",
+        "Evaluación de riesgos laborales.",
+        "Evaluación de impacto presupuestario del despliegue.",
+        "Evaluación de impacto sobre los derechos fundamentales."
+      ],
+      "answer": "D",
+      "explanation": "El despliegue por un organismo público en este supuesto del anexo III exige evaluar el impacto sobre los derechos fundamentales antes del primer uso. La obligación es aplicable desde el 2 de diciembre de 2027 y complementa la evaluación de protección de datos cuando esta ya cubre parte de lo exigido. [Art. 27.1 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Anexo III del Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Art. 113.c.i del Reglamento de IA, texto consolidado](https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27) · [Bloque I, tema 7, § 11.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#114-requisitos-y-obligaciones-de-los-sistemas-de-alto-riesgo)."
+    },
+    {
+      "id": 46,
+      "prompt": "Una empresa infringe los principios básicos del artículo 5 RGPD. ¿Qué límite establece el artículo 83.5 si el porcentaje de las alternativas se calcula sobre el volumen de negocios total mundial del ejercicio anterior?",
+      "options": [
+        "35 millones de euros o el 7 % de esa facturación, el mayor de ambos.",
+        "10 millones de euros o el 2 % de esa facturación, el mayor de ambos.",
+        "20 millones de euros o el 4 % de esa facturación, el mayor de ambos.",
+        "20 millones de euros o el 4 % de esa facturación, el menor de ambos."
+      ],
+      "answer": "C",
+      "explanation": "Infringir los principios básicos integra el tramo superior de multas. Para una empresa, el máximo es de 20 millones de euros o, si resulta superior, el 4 % del volumen mundial anual del ejercicio anterior. [Art. 83.5.a RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 8.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#81-multas-administrativas-del-art-83-rgpd)."
+    },
+    {
+      "id": 47,
+      "prompt": "Según el artículo 51 RIA, ¿qué umbral de cálculo acumulado de entrenamiento genera la presunción de capacidades de gran impacto en un modelo de IA de uso general?",
+      "options": [
+        "Superior a 10¹² operaciones de coma flotante.",
+        "Superior a 10¹⁸ operaciones de coma flotante.",
+        "Superior a 10³⁰ operaciones de coma flotante.",
+        "Superior a 10²⁵ operaciones de coma flotante."
+      ],
+      "answer": "D",
+      "explanation": "Se presume que un modelo de uso general tiene capacidades de gran impacto cuando el cálculo acumulado de entrenamiento supera 10²⁵ operaciones de coma flotante. La norma permite actualizar el umbral. [Art. 51.2 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Bloque I, tema 7, § 11.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#116-modelos-de-ia-de-uso-general-arts-5156)."
+    },
+    {
+      "id": 48,
+      "prompt": "El plazo de prescripción de las infracciones graves del artículo 73 LOPDGDD es de:",
+      "options": [
+        "Cuatro años.",
+        "Tres años.",
+        "Un año.",
+        "Dos años."
+      ],
+      "answer": "D",
+      "explanation": "Las infracciones graves prescriben a los dos años. El plazo corresponde a la infracción y es distinto del de prescripción de la sanción. [Art. 73 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a7-5) · [Bloque I, tema 7, § 8.2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#821-infracciones)."
+    },
+    {
+      "id": 49,
+      "prompt": "¿Cuál es el plazo máximo ordinario de conservación de imágenes de videovigilancia según el artículo 22 LOPDGDD?",
+      "options": [
+        "Seis meses desde su captación.",
+        "Un año desde su captación.",
+        "Un mes desde su captación.",
+        "Tres meses desde su captación."
+      ],
+      "answer": "C",
+      "explanation": "Las imágenes se suprimen ordinariamente en un máximo de un mes desde la captación. Se exceptúan las que deban conservarse para acreditar actos contra personas, bienes o instalaciones. [Art. 22.3 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a2-4) · [Bloque I, tema 7, § 6.1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#613-videovigilancia-art-22)."
+    },
+    {
+      "id": 50,
+      "prompt": "Si una evaluación de impacto revela alto riesgo residual pese a las medidas previstas, el responsable debe:",
+      "options": [
+        "Prescindir de la evaluación si ha nombrado DPD.",
+        "Iniciar el tratamiento y consultar al finalizarlo.",
+        "Consultar previamente a la autoridad de control.",
+        "Solicitar al encargado autorización para iniciar el tratamiento."
+      ],
+      "answer": "C",
+      "explanation": "Si subsiste un alto riesgo tras considerar las medidas previstas, el responsable debe consultar a la autoridad de control antes de iniciar el tratamiento. [Art. 36.1 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 5.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#56-evaluación-de-impacto-y-consulta-previa-arts-3536-rgpd)."
+    },
+    {
+      "id": 51,
+      "prompt": "Una aplicación va a definir qué tratamiento hará con su configuración inicial. Indique la medida que corresponde a la protección de datos por defecto del artículo 25 RGPD.",
+      "options": [
+        "Activar las medidas de privacidad tras el primer incidente comunicado por una persona usuaria.",
+        "Limitar inicialmente la cantidad, la accesibilidad y la conservación a lo necesario para cada finalidad.",
+        "Hacer visibles los perfiles a todos los usuarios hasta que cada titular configure el acceso.",
+        "Ampliar la recogida inicial de datos para poder reutilizarlos en tratamientos todavía no definidos."
+      ],
+      "answer": "B",
+      "explanation": "La configuración inicial debe limitar el tratamiento a lo necesario para cada finalidad. La regla se aplica a la cantidad de datos, la extensión del tratamiento, el plazo de conservación y la accesibilidad. [Art. 25.2 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#51-responsabilidad-proactiva-y-protección-desde-el-diseño-arts-2425-rgpd)."
+    },
+    {
+      "id": 52,
+      "prompt": "Al finalizar el servicio de tratamiento, el encargado debe, a elección del responsable:",
+      "options": [
+        "Suprimir o devolver los datos y eliminar las copias, salvo obligación legal de conservación.",
+        "Anonimizar los datos por decisión propia en lugar de atender a la elección del responsable.",
+        "Conservar indefinidamente los datos para fines propios.",
+        "Transferir los datos a cualquier otro cliente."
+      ],
+      "answer": "A",
+      "explanation": "Al finalizar el servicio, el responsable decide si el encargado devuelve o suprime los datos. El encargado suprime las copias salvo que una norma exija conservarlas. [Art. 28.3.g RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 5.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#52-contrato-de-encargo-art-28-rgpd)."
+    },
+    {
+      "id": 53,
+      "prompt": "El artículo 80 LOPDGDD protege frente a discriminaciones por motivos técnicos o económicos en el tráfico de Internet. Señale el derecho que recoge.",
+      "options": [
+        "Testamento digital.",
+        "Desconexión digital.",
+        "Portabilidad de datos personales.",
+        "Neutralidad de Internet."
+      ],
+      "answer": "D",
+      "explanation": "La neutralidad de Internet protege el acceso al tráfico sin discriminaciones por motivos técnicos o económicos en los términos de la ley. [Art. 80 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a8-2) · [Bloque I, tema 7, § 9.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#91-derechos-de-acceso-seguridad-y-protección-en-internet-arts-7986)."
+    },
+    {
+      "id": 54,
+      "prompt": "Según el artículo 5 RGPD, el tratamiento ulterior con fines estadísticos y garantías del artículo 89:",
+      "options": [
+        "Permite omitir todas las medidas de seguridad.",
+        "No se considera incompatible con los fines iniciales.",
+        "Se considera incompatible con los fines iniciales, aunque se apliquen las garantías del artículo 89.",
+        "Requiere que la obtención inicial estuviera amparada en el consentimiento del interesado."
+      ],
+      "answer": "B",
+      "explanation": "El tratamiento ulterior para estadísticas no se considera incompatible con la finalidad inicial si respeta las garantías del artículo 89.1. Siguen siendo aplicables las demás exigencias del RGPD. [Art. 5.1.b RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Art. 89.1 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#21-principios-del-art-5-rgpd)."
+    },
+    {
+      "id": 55,
+      "prompt": "¿En qué institución se integra la Oficina Europea de IA?",
+      "options": [
+        "Parlamento Europeo.",
+        "Tribunal de Justicia de la Unión Europea.",
+        "Consejo de Europa.",
+        "Comisión Europea."
+      ],
+      "answer": "D",
+      "explanation": "La Oficina Europea de IA se integra en la Comisión Europea. Apoya la aplicación del Reglamento y ejerce funciones específicas relacionadas con los modelos de IA de uso general. [Art. 64 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Bloque I, tema 7, § 12.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#121-autoridades-y-organismos)."
+    },
+    {
+      "id": 56,
+      "prompt": "Una entidad del artículo 77.1 LOPDGDD revisa el contenido de su inventario público de actividades de tratamiento. Identifique uno de los elementos que debe figurar en él.",
+      "options": [
+        "Las claves de cifrado utilizadas.",
+        "La base jurídica del tratamiento.",
+        "Los datos personales de todos los interesados.",
+        "Los expedientes disciplinarios individuales completos."
+      ],
+      "answer": "B",
+      "explanation": "El inventario público de actividades de las entidades del artículo 77.1 debe incluir la información del artículo 30 del RGPD y la base jurídica del tratamiento. [Art. 31.2 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-3) · [Bloque I, tema 7, § 5.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#53-registro-de-actividades-de-tratamiento-art-30-rgpd-y-31-lopdgdd)."
+    },
+    {
+      "id": 57,
+      "prompt": "Si una brecha no requiere notificación a la autoridad, ¿qué obligación subsiste conforme al artículo 33.5 RGPD?",
+      "options": [
+        "Comunicar la brecha a las personas afectadas por el hecho de haberse producido.",
+        "Solicitar autorización previa para continuar el tratamiento.",
+        "Eliminar toda evidencia del incidente.",
+        "Documentar los hechos, efectos y medidas correctivas."
+      ],
+      "answer": "D",
+      "explanation": "El responsable debe documentar todas las violaciones de seguridad. El registro recoge los hechos, sus efectos y las medidas correctivas y permite a la autoridad verificar el cumplimiento. [Art. 33.5 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 5.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#55-violaciones-de-seguridad-arts-3334-rgpd)."
+    },
+    {
+      "id": 58,
+      "prompt": "El reconocimiento de emociones en centros educativos mediante IA está prohibido con carácter general, salvo los supuestos previstos para:",
+      "options": [
+        "Fines publicitarios.",
+        "Evaluación rutinaria del rendimiento académico.",
+        "Elaboración de perfiles comerciales.",
+        "Fines médicos o de seguridad."
+      ],
+      "answer": "D",
+      "explanation": "Está prohibido inferir emociones mediante IA en centros educativos, salvo que el sistema se utilice por motivos médicos o de seguridad en los términos del precepto. [Art. 5.1.f Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Bloque I, tema 7, § 11.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#112-prácticas-prohibidas-art-5)."
+    },
+    {
+      "id": 59,
+      "prompt": "¿Qué real decreto aprueba el Estatuto de la Agencia Española de Supervisión de Inteligencia Artificial (AESIA)?",
+      "options": [
+        "Real Decreto 729/2023.",
+        "Real Decreto 817/2023.",
+        "Real Decreto 389/2021.",
+        "Real Decreto 311/2022."
+      ],
+      "answer": "A",
+      "explanation": "El Real Decreto 729/2023 aprueba el Estatuto de la Agencia Española de Supervisión de Inteligencia Artificial. La Ley 28/2022 contiene la previsión de su creación. [Estatuto de AESIA](https://www.boe.es/eli/es/rd/2023/08/22/729) · [Bloque I, tema 7, § 13.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#131-marco-institucional-y-normativo)."
+    },
+    {
+      "id": 60,
+      "prompt": "Identifique el derecho que se regula en el artículo 96 LOPDGDD.",
+      "options": [
+        "Derecho al testamento digital.",
+        "Derecho a la desconexión digital.",
+        "Derecho a la neutralidad de Internet.",
+        "Derecho a la educación digital."
+      ],
+      "answer": "A",
+      "explanation": "El artículo 96 reconoce el derecho al testamento digital. Regula quién puede solicitar el acceso a contenidos digitales del fallecido o cursar instrucciones sobre su utilización, destino o supresión. [Art. 96 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a9-8) · [Bloque I, tema 7, § 9.3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#931-testamento-digital-y-datos-de-fallecidos)."
+    },
+    {
+      "id": 61,
+      "prompt": "Respecto del ámbito material del RGPD, señale la respuesta correcta:",
+      "options": [
+        "Comprende tratamientos manuales de datos destinados a formar parte de un fichero.",
+        "Incluye las anotaciones estrictamente domésticas de una persona física.",
+        "Excluye los tratamientos parcialmente automatizados.",
+        "Excluye los tratamientos manuales aunque los datos formen parte de un fichero."
+      ],
+      "answer": "A",
+      "explanation": "Además del tratamiento automatizado, el Reglamento cubre los tratamientos manuales si los datos forman parte de un fichero o están destinados a integrarse en él. [Art. 2.1 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#13-ámbito-de-aplicación-del-rgpd-arts-23)."
+    },
+    {
+      "id": 62,
+      "prompt": "¿En qué plazo debe el encargado informar al responsable de una violación de seguridad conocida?",
+      "options": [
+        "Dentro de 72 horas como plazo fijo establecido para el encargado.",
+        "Dentro de un mes desde que el encargado tenga constancia del incidente.",
+        "Dentro de diez días hábiles.",
+        "Sin dilación indebida."
+      ],
+      "answer": "D",
+      "explanation": "El encargado informa al responsable sin dilación indebida cuando tiene conocimiento de una brecha. El plazo de setenta y dos horas corresponde a la notificación del responsable a la autoridad. [Art. 33.2 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 5.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#55-violaciones-de-seguridad-arts-3334-rgpd)."
+    },
+    {
+      "id": 63,
+      "prompt": "¿Cuál es la duración del mandato de la Presidencia de la AEPD?",
+      "options": [
+        "Seis años, con posibilidad de renovar el mandato por otros seis.",
+        "Cinco años, con posibilidad de renovarlo una vez por otros cinco.",
+        "Cuatro años, sin posibilidad de renovar el mandato al vencer.",
+        "Cinco años, sin posibilidad de renovar el mandato al vencer."
+      ],
+      "answer": "B",
+      "explanation": "El mandato de la Presidencia de la AEPD dura cinco años. Puede renovarse una sola vez por otro período de igual duración. [Art. 48.5 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a4-10) · [Bloque I, tema 7, § 7.2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#721-presidencia-y-adjunto-art-48-lopdgdd)."
+    },
+    {
+      "id": 64,
+      "prompt": "El deber del responsable de cumplir los principios de protección de datos y poder acreditarlo se denomina:",
+      "options": [
+        "Limitación de finalidad.",
+        "Responsabilidad solidaria.",
+        "Portabilidad.",
+        "Responsabilidad proactiva."
+      ],
+      "answer": "D",
+      "explanation": "La responsabilidad proactiva obliga al responsable a cumplir los principios de tratamiento y a poder demostrar ese cumplimiento. [Art. 5.2 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#21-principios-del-art-5-rgpd) · [Bloque I, tema 7, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#51-responsabilidad-proactiva-y-protección-desde-el-diseño-arts-2425-rgpd)."
+    },
+    {
+      "id": 65,
+      "prompt": "¿Cuál de estas bases jurídicas del artículo 6 RGPD no pueden invocar las autoridades públicas al tratar datos en el ejercicio de sus funciones?",
+      "options": [
+        "Protección de intereses vitales.",
+        "Ejercicio de poderes públicos.",
+        "Cumplimiento de una obligación legal.",
+        "Interés legítimo del apartado 1.f)."
+      ],
+      "answer": "D",
+      "explanation": "El interés legítimo de la letra f) no se aplica al tratamiento que las autoridades públicas realizan en el ejercicio de sus funciones. En ese contexto debe identificarse otra base aplicable. [Art. 6.1.f RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#22-bases-jurídicas-art-6-rgpd)."
+    },
+    {
+      "id": 66,
+      "prompt": "¿En cuál de los siguientes supuestos exige el artículo 37 RGPD designar un delegado de protección de datos?",
+      "options": [
+        "Tratamiento por una autoridad pública, salvo los tribunales en ejercicio de su función judicial.",
+        "Todo tratamiento ocasional de una dirección de correo electrónico.",
+        "Todo tratamiento doméstico.",
+        "Toda empresa con diez trabajadores, cualquiera que sea su actividad."
+      ],
+      "answer": "A",
+      "explanation": "Una autoridad u organismo público que trata datos debe designar un delegado. La excepción alcanza a los tribunales cuando ejercen su función judicial. [Art. 37.1.a RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#32-delegado-de-protección-de-datos-arts-3739-rgpd-y-3437-lopdgdd)."
+    },
+    {
+      "id": 67,
+      "prompt": "Una persona se opone al tratamiento de sus datos con fines de mercadotecnia directa. ¿Qué consecuencia establece el artículo 21 RGPD?",
+      "options": [
+        "Mantener el tratamiento si existe un interés comercial imperioso.",
+        "Suspender la decisión durante seis meses.",
+        "Dejar de tratarlos para esa finalidad.",
+        "Exigir una justificación personal de la oposición."
+      ],
+      "answer": "C",
+      "explanation": "La oposición a la mercadotecnia directa obliga a dejar de tratar los datos para ese fin. Comprende también la elaboración de perfiles relacionada con esa mercadotecnia. [Art. 21.2 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Art. 21.3 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 4.2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#423-portabilidad-oposición-y-decisiones-automatizadas)."
+    },
+    {
+      "id": 68,
+      "prompt": "El deber de confidencialidad del artículo 5 LOPDGDD:",
+      "options": [
+        "La obligación finaliza al terminar el contrato.",
+        "Subsiste tras finalizar la relación profesional con el responsable o encargado.",
+        "Alcanza al DPD en lugar del resto del personal que interviene en el tratamiento.",
+        "Se limita a los tratamientos de datos de salud."
+      ],
+      "answer": "B",
+      "explanation": "El deber de confidencialidad continúa una vez finalizada la relación de la persona con el responsable o el encargado. El cese profesional no extingue la obligación. [Art. 5.3 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a5) · [Bloque I, tema 7, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#31-sujetos-del-tratamiento-y-distribución-de-responsabilidades)."
+    },
+    {
+      "id": 69,
+      "prompt": "¿Cuándo debe realizarse la evaluación de impacto del artículo 35 RGPD?",
+      "options": [
+        "En todo tratamiento doméstico.",
+        "Antes del tratamiento cuando sea probable un alto riesgo.",
+        "Después de que recaiga una sanción firme por ese tratamiento.",
+        "Tras detectar una brecha durante el tratamiento que requiere evaluación."
+      ],
+      "answer": "B",
+      "explanation": "La evaluación de impacto debe hacerse antes de iniciar el tratamiento si, por sus características, es probable que entrañe un alto riesgo para los derechos y libertades. [Art. 35.1 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 5.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#56-evaluación-de-impacto-y-consulta-previa-arts-3536-rgpd)."
+    },
+    {
+      "id": 70,
+      "prompt": "¿En qué formato deben facilitarse los datos objeto del derecho de portabilidad?",
+      "options": [
+        "En un documento impreso que sustituya a la entrega de los datos en formato electrónico.",
+        "En el formato propietario del responsable, aunque no permita lectura mecánica.",
+        "Estructurado, de uso común y lectura mecánica.",
+        "Una imagen que no permita procesar los datos."
+      ],
+      "answer": "C",
+      "explanation": "Los datos portables se entregan en un formato estructurado, de uso común y de lectura mecánica, de manera que puedan reutilizarse o transmitirse a otro responsable. [Art. 20.1 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 4.2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#423-portabilidad-oposición-y-decisiones-automatizadas)."
+    },
+    {
+      "id": 71,
+      "prompt": "¿Desde qué fecha es aplicable con carácter general el Reglamento (UE) 2016/679?",
+      "options": [
+        "27 de abril de 2016.",
+        "24 de mayo de 2016.",
+        "25 de mayo de 2018.",
+        "7 de diciembre de 2018."
+      ],
+      "answer": "C",
+      "explanation": "La fecha general de aplicación del RGPD es el 25 de mayo de 2018. Es distinta de su entrada en vigor. [Art. 99.2 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 1.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#11-fundamento-constitucional-y-legislación-aplicable)."
+    },
+    {
+      "id": 72,
+      "prompt": "De las prácticas enumeradas, seleccione la que el artículo 5 RIA prohíbe expresamente.",
+      "options": [
+        "Pronosticar la demanda de un servicio a partir de estadísticas agregadas de uso.",
+        "Recopilar indiscriminadamente imágenes faciales de Internet o de videovigilancia para alimentar bases de reconocimiento facial.",
+        "Detectar errores ortográficos en borradores mediante un modelo que no identifica a sus autores.",
+        "Clasificar documentos administrativos anonimizados para asignarlos a unidades según la materia."
+      ],
+      "answer": "B",
+      "explanation": "El Reglamento prohíbe sistemas que crean o amplían bases de reconocimiento facial mediante la recopilación indiscriminada de imágenes faciales de Internet o de grabaciones de videovigilancia. [Art. 5.1.e Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Bloque I, tema 7, § 11.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#112-prácticas-prohibidas-art-5)."
+    },
+    {
+      "id": 73,
+      "prompt": "Indique para qué se prevén los espacios controlados de pruebas en el Reglamento de IA.",
+      "options": [
+        "Sustituir a las autoridades de vigilancia del mercado.",
+        "Facilitar el desarrollo y ensayo de sistemas bajo supervisión, dentro de las condiciones legales.",
+        "Autorizar cualquier práctica prohibida sin límites.",
+        "Eximir permanentemente de todas las obligaciones a los sistemas ensayados."
+      ],
+      "answer": "B",
+      "explanation": "Los espacios controlados permiten desarrollar y ensayar sistemas bajo supervisión, con un plan y unas condiciones acordadas. Participar en ellos no elimina las obligaciones aplicables. [Art. 57 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Reglamento de Ejecución (UE) 2026/2487](https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81733) · [Bloque I, tema 7, § 11.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#117-innovación-y-vigilancia-poscomercialización)."
+    },
+    {
+      "id": 74,
+      "prompt": "¿Qué norma regula específicamente los tratamientos efectuados por autoridades competentes con fines de investigación de infracciones penales?",
+      "options": [
+        "Ley Orgánica 3/2018.",
+        "Ley Orgánica 7/2021.",
+        "Reglamento (UE) 2024/1689.",
+        "Ley 39/2015."
+      ],
+      "answer": "B",
+      "explanation": "La Ley Orgánica 7/2021 regula los tratamientos por autoridades competentes con fines de prevención, detección, investigación y enjuiciamiento de infracciones penales y ejecución de sanciones penales. [Ley Orgánica 7/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-8806) · [Bloque I, tema 7, § 1.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#11-fundamento-constitucional-y-legislación-aplicable) · [Bloque I, tema 7, § 1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#13-ámbito-de-aplicación-del-rgpd-arts-23)."
+    },
+    {
+      "id": 75,
+      "prompt": "¿Cuál es la fecha general de aplicación del RIA, sin perjuicio de sus excepciones?",
+      "options": [
+        "1 de agosto de 2024.",
+        "2 de febrero de 2025.",
+        "2 de agosto de 2026.",
+        "2 de agosto de 2028."
+      ],
+      "answer": "C",
+      "explanation": "La aplicación general empieza el 2 de agosto de 2026. El artículo 113 y su modificación fijan fechas específicas para distintos capítulos, requisitos y obligaciones. [Art. 113 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Reglamento (UE) 2026/1744](https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81147) · [Bloque I, tema 7, § 10.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#102-calendario-de-aplicación)."
+    },
+    {
+      "id": 76,
+      "prompt": "Una persona solicita un presupuesto que requiere tratar sus datos de contacto. ¿Qué base del artículo 6.1 RGPD puede amparar el tratamiento estrictamente necesario para responder a esa solicitud precontractual?",
+      "options": [
+        "La aplicación de medidas precontractuales a petición del interesado.",
+        "La protección de intereses vitales.",
+        "La ejecución de potestades públicas.",
+        "La obligación de obtener consentimiento explícito para todo tratamiento contractual."
+      ],
+      "answer": "A",
+      "explanation": "Responder al presupuesto solicitado es una medida precontractual a petición del interesado. Esa base ampara el tratamiento de los datos de contacto estrictamente necesarios para tramitarlo. [Art. 6.1.b RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#22-bases-jurídicas-art-6-rgpd)."
+    },
+    {
+      "id": 77,
+      "prompt": "¿Cuál de estas finalidades está excluida del ámbito del RIA en los términos de su artículo 2?",
+      "options": [
+        "Evaluación de acceso a servicios públicos esenciales.",
+        "Utilización profesional de asistentes conversacionales.",
+        "Selección de personal.",
+        "Uso exclusivamente militar, de defensa o seguridad nacional."
+      ],
+      "answer": "D",
+      "explanation": "Quedan fuera los sistemas en la medida en que se usan exclusivamente con fines militares, de defensa o de seguridad nacional. La exclusión depende del uso y de las condiciones del artículo 2. [Art. 2.3 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Bloque I, tema 7, § 10.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#103-ámbito-conceptos-y-sujetos-arts-24)."
+    },
+    {
+      "id": 78,
+      "prompt": "¿A quién corresponde garantizar la evaluación de conformidad de un sistema de alto riesgo cuando resulte exigible en los términos del RIA?",
+      "options": [
+        "Delegado de protección de datos.",
+        "Usuario final particular.",
+        "Distribuidor.",
+        "Proveedor."
+      ],
+      "answer": "D",
+      "explanation": "El proveedor debe garantizar la evaluación de conformidad del sistema de alto riesgo cuando proceda. El procedimiento concreto depende del sistema y del supuesto regulado. [Art. 16.f Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Art. 43 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Bloque I, tema 7, § 11.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#114-requisitos-y-obligaciones-de-los-sistemas-de-alto-riesgo)."
+    },
+    {
+      "id": 79,
+      "prompt": "¿Cuál de estas funciones NO corresponde al delegado de protección de datos según el artículo 39 RGPD?",
+      "options": [
+        "Asesorar al responsable en la evaluación de impacto.",
+        "Supervisar la aplicación de la normativa de protección de datos.",
+        "Fijar las finalidades para las que se tratarán los datos.",
+        "Cooperar con la autoridad de control en materia de protección de datos."
+      ],
+      "answer": "C",
+      "explanation": "El delegado informa, asesora y supervisa el cumplimiento. Determinar los fines del tratamiento en calidad de responsable no es una función propia del delegado y puede generar un conflicto de intereses. [Art. 38.6 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Art. 39.1 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#32-delegado-de-protección-de-datos-arts-3739-rgpd-y-3437-lopdgdd)."
+    },
+    {
+      "id": 80,
+      "prompt": "En el régimen de corresponsabilidad, el interesado puede ejercer sus derechos:",
+      "options": [
+        "Frente al designado en el acuerdo interno, que puede impedir que se dirija a los demás.",
+        "Frente al corresponsable que recabó inicialmente sus datos, con exclusión de los demás.",
+        "Ante el DPD común en lugar de dirigirse a cualquiera de los corresponsables.",
+        "Frente a cualquiera de los corresponsables, con independencia de lo que disponga su acuerdo interno."
+      ],
+      "answer": "D",
+      "explanation": "La persona interesada puede ejercer sus derechos ante cualquiera de los corresponsables. El acuerdo interno entre ellos no limita esa facultad. [Art. 26.3 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#31-sujetos-del-tratamiento-y-distribución-de-responsabilidades)."
+    },
+    {
+      "id": 81,
+      "prompt": "Según el artículo 50.1 del Reglamento de IA, ¿qué debe garantizar el proveedor al diseñar un sistema destinado a interactuar directamente con personas, salvo las excepciones previstas?",
+      "options": [
+        "Dar a elegir el medio de interacción sin identificar al sistema como tecnología de IA.",
+        "Entregar a la persona una copia de los datos utilizados para entrenar el sistema.",
+        "Informar de la interacción con IA cuando su carácter artificial no resulte evidente.",
+        "Requerir un certificado cualificado a la persona para identificarla antes de la primera interacción."
+      ],
+      "answer": "C",
+      "explanation": "El proveedor debe diseñar el sistema para informar a las personas de que interactúan con IA. Se exceptúa, entre otros supuestos previstos, el caso en que resulte evidente dadas las circunstancias. [Art. 50.1 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Bloque I, tema 7, § 11.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#115-transparencia-art-50)."
+    },
+    {
+      "id": 82,
+      "prompt": "¿Quién debe participar mediante audiencia previa en la elaboración de la política interna de desconexión digital del empleador?",
+      "options": [
+        "La autoridad judicial competente.",
+        "Representantes de los trabajadores.",
+        "Proveedores de Internet.",
+        "Clientes de la organización."
+      ],
+      "answer": "B",
+      "explanation": "El empleador elabora la política interna de desconexión digital tras oír a los representantes de los trabajadores. La política fija las modalidades de ejercicio y las actuaciones de formación y sensibilización. [Art. 88.3 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a8-10) · [Bloque I, tema 7, § 9.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#92-derechos-digitales-en-el-ámbito-laboral-arts-8791)."
+    },
+    {
+      "id": 83,
+      "prompt": "Un encargado determina por sí mismo los fines y los medios de un tratamiento infringiendo el RGPD. A efectos de ese tratamiento:",
+      "options": [
+        "Queda exento de responsabilidad si existe contrato.",
+        "Pasa a actuar como autoridad de control respecto de esos datos.",
+        "Mantiene la condición de encargado aunque haya fijado los fines y medios del tratamiento.",
+        "Se considera responsable respecto de ese tratamiento."
+      ],
+      "answer": "D",
+      "explanation": "Al determinar por sí mismo los fines y medios, el encargado asume la condición de responsable respecto de ese tratamiento. La calificación depende de lo que hace en la práctica. [Art. 28.10 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#31-sujetos-del-tratamiento-y-distribución-de-responsabilidades) · [Bloque I, tema 7, § 5.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#52-contrato-de-encargo-art-28-rgpd)."
+    },
+    {
+      "id": 84,
+      "prompt": "¿En qué condiciones resulta aplicable el derecho de portabilidad del artículo 20 RGPD, respecto de los datos facilitados por el interesado?",
+      "options": [
+        "Tratamiento automatizado basado en consentimiento o contrato.",
+        "Tratamiento automatizado basado en el ejercicio de poderes públicos.",
+        "Cualquier tratamiento con independencia de su base y medios.",
+        "Tratamiento manual basado en una obligación legal."
+      ],
+      "answer": "A",
+      "explanation": "La portabilidad de los datos facilitados por el interesado exige que el tratamiento sea automatizado y se base en su consentimiento o en un contrato. [Art. 20.1 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 4.2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#423-portabilidad-oposición-y-decisiones-automatizadas)."
+    },
+    {
+      "id": 85,
+      "prompt": "Según el artículo 28 RGPD, el contrato de encargo del tratamiento:",
+      "options": [
+        "Debe constar por escrito, incluido el formato electrónico.",
+        "Puede celebrarse verbalmente sin constancia documental.",
+        "Debe formalizarse en escritura pública aunque esté disponible el formato escrito electrónico.",
+        "Resulta necesario en tratamientos de datos de salud y se dispensa para los demás."
+      ],
+      "answer": "A",
+      "explanation": "El contrato u otro acto jurídico que regule el encargo debe constar por escrito. El soporte electrónico satisface ese requisito. [Art. 28.9 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 5.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#52-contrato-de-encargo-art-28-rgpd)."
+    },
+    {
+      "id": 86,
+      "prompt": "Una brecha debe valorarse para decidir si se comunica a las personas afectadas. Indique el umbral que aplica con carácter general el artículo 34 RGPD.",
+      "options": [
+        "El mismo umbral de riesgo que para la notificación a la autoridad de control.",
+        "Riesgo de pérdida económica superior a 1.000 euros.",
+        "Probabilidad de alto riesgo para sus derechos y libertades.",
+        "Cualquier riesgo, por mínimo que sea."
+      ],
+      "answer": "C",
+      "explanation": "La comunicación a las personas afectadas procede, con carácter general, cuando la brecha puede entrañar un alto riesgo para sus derechos y libertades. El umbral para notificar a la autoridad es distinto. [Art. 34.1 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 5.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#55-violaciones-de-seguridad-arts-3334-rgpd)."
+    },
+    {
+      "id": 87,
+      "prompt": "Señale la opción INCORRECTA respecto del consentimiento regulado en el RGPD:",
+      "options": [
+        "El silencio del interesado constituye por sí solo consentimiento válido.",
+        "Debe ser específico e informado.",
+        "Puede retirarse en cualquier momento.",
+        "El responsable debe poder demostrar que se otorgó."
+      ],
+      "answer": "A",
+      "explanation": "El consentimiento exige una declaración o una acción afirmativa inequívoca. El silencio o la mera inacción no acreditan esa manifestación. [Art. 4.11 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Art. 7 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#23-consentimiento-arts-78-rgpd-y-67-lopdgdd)."
+    },
+    {
+      "id": 88,
+      "prompt": "Un organismo necesita recoger datos para tramitar una solicitud. Decide suprimir todos los campos que no sean necesarios para esa finalidad. Conforme al artículo 5 RGPD, actúa en aplicación del principio de:",
+      "options": [
+        "Limitación del plazo de conservación.",
+        "Exactitud.",
+        "Minimización de datos.",
+        "Integridad y confidencialidad."
+      ],
+      "answer": "C",
+      "explanation": "Minimizar consiste en tratar datos adecuados, pertinentes y limitados a lo necesario para la finalidad. El criterio se aplica a los datos que la entidad pide y utiliza. [Art. 5.1.c RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#21-principios-del-art-5-rgpd)."
+    },
+    {
+      "id": 89,
+      "prompt": "Un sistema de IA que cumple el RIA trata datos personales. Señale la afirmación correcta sobre la aplicación del RGPD en ese caso.",
+      "options": [
+        "La evaluación de impacto del RIA sustituye a la del RGPD respecto del mismo tratamiento.",
+        "La designación de un proveedor de IA elimina las obligaciones del responsable del tratamiento.",
+        "Ambos regímenes pueden concurrir; cumplir el RIA no sustituye la comprobación de licitud y garantías del RGPD.",
+        "El RIA deroga el RGPD para cualquier sistema de IA."
+      ],
+      "answer": "C",
+      "explanation": "Si el sistema trata datos personales, siguen siendo exigibles la licitud, los principios y las garantías de protección de datos. Las obligaciones del Reglamento de IA pueden aplicarse simultáneamente. [Art. 2.7 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Art. 5 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Art. 6 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 13.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#132-relación-con-la-protección-de-datos-y-los-derechos-digitales)."
+    },
+    {
+      "id": 90,
+      "prompt": "Una empresa de 120 empleados trata datos personales de forma habitual en su actividad. ¿Puede acogerse a la excepción de registro de actividades del artículo 30.5 únicamente por su plantilla?",
+      "options": [
+        "Sí, porque emplea a menos de 250 personas.",
+        "Sí, si no ha designado DPD.",
+        "Sí, si el tratamiento se mantiene dentro del Espacio Económico Europeo.",
+        "No, porque el tratamiento no es ocasional."
+      ],
+      "answer": "D",
+      "explanation": "Tener menos de 250 empleados no basta para acogerse a la excepción de registro. La llevanza del registro sigue siendo obligatoria cuando el tratamiento no es ocasional. [Art. 30.5 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 5.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#53-registro-de-actividades-de-tratamiento-art-30-rgpd-y-31-lopdgdd)."
+    },
+    {
+      "id": 91,
+      "prompt": "Un interesado comprueba que su fecha de nacimiento registrada es incorrecta. ¿Qué derecho del artículo 16 RGPD permite corregirla?",
+      "options": [
+        "Oposición.",
+        "Rectificación.",
+        "Portabilidad.",
+        "Supresión."
+      ],
+      "answer": "B",
+      "explanation": "La rectificación permite exigir que se corrija el dato personal inexacto. La fecha de nacimiento errónea debe modificarse sin dilación indebida. [Art. 16 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 4.2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#421-acceso-y-rectificación)."
+    },
+    {
+      "id": 92,
+      "prompt": "¿Qué título de la LOPDGDD regula la garantía de los derechos digitales?",
+      "options": [
+        "Título X.",
+        "Título IX.",
+        "Título VII.",
+        "Título VIII."
+      ],
+      "answer": "A",
+      "explanation": "La garantía de los derechos digitales se regula en el título X de la LOPDGDD. Este abarca desde los derechos relativos al acceso a Internet hasta las políticas de impulso de dichos derechos. [Art. 79 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a7-11) · [Art. 97 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a9-9) · [Bloque I, tema 7, § 9](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#9-derechos-digitales)."
+    },
+    {
+      "id": 93,
+      "prompt": "Una empresa desarrolla un sistema de IA y lo comercializa bajo su propia marca. ¿Qué figura le corresponde en el RIA?",
+      "options": [
+        "Proveedor.",
+        "Organismo notificado.",
+        "Distribuidor.",
+        "Responsable del despliegue."
+      ],
+      "answer": "A",
+      "explanation": "Quien desarrolla un sistema de IA y lo comercializa con su propio nombre o marca es proveedor. Es distinto de la entidad que se limita a utilizar el sistema bajo su autoridad. [Art. 3.3 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Bloque I, tema 7, § 10.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#103-ámbito-conceptos-y-sujetos-arts-24)."
+    },
+    {
+      "id": 94,
+      "prompt": "El derecho al olvido en búsquedas de Internet del artículo 93 LOPDGDD puede comportar:",
+      "options": [
+        "Retirar determinados enlaces de los resultados de una búsqueda por el nombre del interesado.",
+        "Suprimir el nombre del interesado de los registros públicos en los que aparezca indexado.",
+        "Ordenar a un buscador que deje de prestar sus servicios en relación con el sitio de origen.",
+        "Eliminar la publicación original cuando aparezca entre los primeros resultados de una búsqueda."
+      ],
+      "answer": "A",
+      "explanation": "El derecho al olvido en búsquedas puede retirar enlaces de los resultados obtenidos al buscar el nombre de la persona, si concurren los requisitos legales. La medida afecta a esa asociación en el buscador. [Art. 93 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a9-5) · [Bloque I, tema 7, § 9.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#93-menores-olvido-portabilidad-y-testamento-digital-arts-9297)."
+    },
+    {
+      "id": 95,
+      "prompt": "Dentro del capítulo III del RIA, el artículo 14 desarrolla el requisito de:",
+      "options": [
+        "Registros automáticos.",
+        "Gobernanza de datos.",
+        "Documentación técnica.",
+        "Supervisión humana."
+      ],
+      "answer": "D",
+      "explanation": "La supervisión humana exige que el sistema de alto riesgo pueda ser supervisado eficazmente por personas durante su uso. Estas deben poder interpretar su salida e intervenir cuando proceda. [Art. 14 Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Bloque I, tema 7, § 11.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#114-requisitos-y-obligaciones-de-los-sistemas-de-alto-riesgo)."
+    },
+    {
+      "id": 96,
+      "prompt": "Señale la obligación que el artículo 53 RIA impone a los proveedores de modelos de IA de uso general.",
+      "options": [
+        "Aportar una certificación de exactitud de cada respuesta generada por el modelo.",
+        "Publicar los conjuntos de datos de entrenamiento íntegros.",
+        "Publicar un resumen suficientemente detallado del contenido utilizado para entrenar el modelo conforme al régimen aplicable.",
+        "Obtener una autorización individual de cada usuario para comercializar el modelo."
+      ],
+      "answer": "C",
+      "explanation": "Los proveedores de modelos de uso general deben elaborar y publicar un resumen suficientemente detallado del contenido de entrenamiento. Debe ajustarse a la plantilla facilitada por la Oficina de IA. [Art. 53.1.d Reglamento de IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079) · [Bloque I, tema 7, § 11.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#116-modelos-de-ia-de-uso-general-arts-5156)."
+    },
+    {
+      "id": 97,
+      "prompt": "Según el artículo 9.1 LOPDGDD, el solo consentimiento del afectado no basta para levantar la prohibición cuando la finalidad principal del tratamiento sea identificar:",
+      "options": [
+        "Su afiliación sindical.",
+        "Su dirección postal.",
+        "Su idioma de correspondencia ordinario.",
+        "Su número de teléfono."
+      ],
+      "answer": "A",
+      "explanation": "Si la finalidad principal del tratamiento es identificar la afiliación sindical, el solo consentimiento no basta para levantar la prohibición. La ley aplica la misma cautela a otras categorías expresamente indicadas. [Art. 9.1 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a9) · [Bloque I, tema 7, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#24-categorías-especiales-de-datos-art-9-rgpd)."
+    },
+    {
+      "id": 98,
+      "prompt": "¿Cuál es el plazo ordinario máximo para informar al interesado sobre las actuaciones derivadas de su solicitud de ejercicio de derechos?",
+      "options": [
+        "Treinta días hábiles.",
+        "Un mes desde la recepción.",
+        "Dos meses desde la recepción.",
+        "Tres meses desde la recepción."
+      ],
+      "answer": "B",
+      "explanation": "El responsable debe informar sobre las actuaciones derivadas de la solicitud, por regla general, en un mes desde su recepción. La prórroga exige comunicarla y motivarla dentro de ese mes. [Art. 12.3 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#43-ejercicio-de-los-derechos-art-12-rgpd)."
+    },
+    {
+      "id": 99,
+      "prompt": "¿A partir de qué edad puede fundarse con carácter general el tratamiento en el consentimiento del propio menor en España, sin perjuicio de los actos para los que la ley exige asistencia?",
+      "options": [
+        "13 años.",
+        "14 años.",
+        "18 años.",
+        "16 años."
+      ],
+      "answer": "B",
+      "explanation": "El umbral español general se sitúa en catorce años. Subsisten los supuestos en los que la ley exige asistencia de los titulares de la patria potestad o tutela para el acto en cuyo contexto se recaba el consentimiento. [Art. 7 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a7) · [Bloque I, tema 7, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#23-consentimiento-arts-78-rgpd-y-67-lopdgdd)."
+    },
+    {
+      "id": 100,
+      "prompt": "Mientras el responsable verifica la exactitud de datos impugnados por el interesado, ¿qué derecho puede ejercerse conforme al artículo 18 RGPD?",
+      "options": [
+        "Supresión inmediata de los datos cuya exactitud se está verificando.",
+        "Portabilidad.",
+        "Limitación del tratamiento.",
+        "Oposición a la publicidad."
+      ],
+      "answer": "C",
+      "explanation": "Si el interesado impugna la exactitud de los datos, puede solicitar que se limite su tratamiento durante el tiempo necesario para que el responsable la verifique. [Art. 18.1.a RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · [Bloque I, tema 7, § 4.2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#422-supresión-limitación-y-bloqueo)."
+    },
+    {
+      "id": 101,
+      "prompt": "Con respecto a la prescripción de las sanciones referidas a la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales, señale cuál de estas afirmaciones es correcta:",
+      "options": [
+        "Las sanciones por importe igual o inferior a 40.000 euros, prescriben en el plazo de diez meses.",
+        "Las sanciones por importe igual o inferior a 40.000 euros, prescriben en el plazo de un año.",
+        "Las sanciones por importe igual o inferior a 40.000 euros, prescriben en el plazo de dos años",
+        "Las sanciones por importe igual o inferior a 40.000 euros, prescriben en el plazo de tres años."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 17
+      },
+      "explanation": "El art. 78 LOPDGDD establece un año hasta 40.000 €, dos años hasta 300.000 € y tres años por encima. [Bloque I, tema 7, § 8.2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#822-sanciones)"
+    },
+    {
+      "id": 102,
+      "prompt": "Señale la respuesta correcta en relación al ámbito de aplicación material del Reglamento (UE) 2016/679 en lo que respecta al tratamiento de datos personales:",
+      "options": [
+        "Se aplica al tratamiento total o parcialmente automatizado de datos personales por parte de las autoridades competentes con fines de prevención, investigación, detección o enjuiciamiento de infracciones penales, o de ejecución de sanciones penales, incluida la de protección frente a amenazas a la seguridad pública y su prevención.",
+        "Se aplica al tratamiento total o parcialmente automatizado de datos personales, así como al tratamiento no automatizado de datos personales contenidos o destinados a ser incluidos en un fichero.",
+        "Se aplica al tratamiento de datos personales efectuado por una persona física en el ejercicio de actividades exclusivamente personales o domésticas.",
+        "Se aplica al tratamiento total de datos personales."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 18
+      },
+      "explanation": "El art. 2 RGPD incluye tratamientos automatizados y los manuales si los datos forman parte o se destinan a formar parte de un fichero. [Bloque I, tema 7, § 1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#13-ámbito-de-aplicación-del-rgpd-arts-23)"
+    },
+    {
+      "id": 103,
+      "prompt": "¿Cuál es la funcionalidad de la herramienta \"FACILITA\"?",
+      "options": [
+        "Una herramienta de la Agencia Española de Protección de Datos para el tratamiento de datos personales de escaso riesgo.",
+        "Una herramienta ofrecida por la Administración Pública que facilita la adecuación del plan de actuación para ayudar a las personas con movilidad reducida.",
+        "Una aplicación de código abierto que ofrece la Administración General del Estado para que facilitar la visualización de contenidos multimedia.",
+        "Una aplicación para móviles que ofrece la Agencia Estatal de Administración Tributaria para generar y presentar la declaración de la renta."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "reserva",
+        "number": 2
+      },
+      "explanation": "Facilita RGPD de la AEPD orienta a entidades que realizan tratamientos de bajo riesgo. [Bloque I, tema 7, § 7.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#72-agencia-española-de-protección-de-datos-aepd) · [Fuente oficial](https://www.aepd.es/guias-y-herramientas/herramientas/facilita-rgpd)"
+    },
+    {
+      "id": 104,
+      "prompt": "Indique según el título X de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, ¿cuál de los siguientes NO es un derecho digital?",
+      "options": [
+        "Derecho al testamento digital.",
+        "Derecho al olvido en servicios de redes sociales y servicios equivalentes.",
+        "Derecho a la desconexión digital en el ámbito laboral.",
+        "Derecho a la igualdad y a la no discriminación en el entorno digital."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 13
+      },
+      "explanation": "El título X incluye testamento digital, olvido en redes sociales y desconexión laboral, pero no un derecho autónomo con esa denominación. [Bloque I, tema 7, § 9](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#9-derechos-digitales)"
+    },
+    {
+      "id": 105,
+      "prompt": "Según establece el artículo 34 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, los responsables y encargados de tratamiento comunicarán a la Agencia Española de Protección de Datos, las designaciones, nombramientos y ceses de los delegados de protección de datos en el plazo de:",
+      "options": [
+        "10 días.",
+        "15 días.",
+        "1 mes.",
+        "3 meses."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 14
+      },
+      "explanation": "El art. 34.3 LOPDGDD fija diez días para comunicar a la autoridad las designaciones, nombramientos y ceses del DPD. [Bloque I, tema 7, § 3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#32-delegado-de-protección-de-datos-arts-3739-rgpd-y-3437-lopdgdd)"
+    },
+    {
+      "id": 106,
+      "prompt": "¿Qué principio relativo al tratamiento de datos personales definido en el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento general de protección de datos) se refiere a que los datos serán adecuados, pertinentes y limitados a lo necesario en relación con los fines para los que son tratados?",
+      "options": [
+        "Limitación de la finalidad.",
+        "Exactitud.",
+        "Minimización de datos.",
+        "Adecuación de datos."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 15
+      },
+      "explanation": "La minimización exige que los datos sean adecuados, pertinentes y limitados a lo necesario para la finalidad. [Bloque I, tema 7, § 2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#2-principios-y-licitud-del-tratamiento)"
+    },
+    {
+      "id": 107,
+      "prompt": "De conformidad con el artículo 96 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, ¿a qué hace referencia el derecho al testamento digital?",
+      "options": [
+        "A la transmisión automática de activos financieros digitales de personas fallecidas.",
+        "Al acceso a contenidos gestionados por prestadores de servicios de la sociedad de la información sobre personas fallecidas.",
+        "A la herencia de dispositivos digitales físicos del fallecido.",
+        "A la supresión automática y obligatoria de los datos personales del fallecido."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 15
+      },
+      "explanation": "El art. 96 LOPDGDD regula el acceso a contenidos digitales de personas fallecidas y las instrucciones sobre su destino. [Bloque I, tema 7, § 9.3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#931-testamento-digital-y-datos-de-fallecidos)"
+    },
+    {
+      "id": 108,
+      "prompt": "Según el artículo 79 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, indique cuándo son aplicables los derechos y libertades consagrados en la Constitución y en los Tratados y Convenios Internacionales:",
+      "options": [
+        "Solo son aplicables fuera de Internet.",
+        "Son aplicables en Internet únicamente cuando exista tratamiento de datos personales.",
+        "Son plenamente aplicables en Internet, con la colaboración de los prestadores de servicios de la sociedad de la información.",
+        "Se aplican en Internet solo si así lo establece un desarrollo reglamentario posterior."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 16
+      },
+      "explanation": "El art. 79 LOPDGDD reconoce la plena aplicabilidad de derechos y libertades constitucionales e internacionales en Internet. [Bloque I, tema 7, § 9.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#91-derechos-de-acceso-seguridad-y-protección-en-internet-arts-7986)"
+    },
+    {
+      "id": 109,
+      "prompt": "Señale la respuesta correcta respecto a la garantía de los derechos digitales reflejada en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales:",
+      "options": [
+        "La garantía efectiva del derecho de acceso a Internet atenderá la realidad específica de los entornos digitales.",
+        "El empleador podrá acceder a los contenidos derivados del uso de medios digitales, tanto personales como facilitados a los trabajadores, a los solos efectos de controlar el cumplimiento de las obligaciones laborales o estatutarias y de garantizar la integridad de dichos dispositivos.",
+        "Los trabajadores y los empleados públicos tendrán derecho a la desconexión digital a fin de garantizar, fuera del tiempo de trabajo legal o convencionalmente establecido, el respeto de su tiempo de descanso, permisos y vacaciones, así como de su intimidad personal y familiar.",
+        "El ejercicio del derecho al olvido en las búsquedas de internet impedirá el acceso a la información publicada en el sitio web a través de la utilización de búsqueda del nombre de quien ejerciera el derecho, así como de cualquier otro criterio de búsqueda."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 14
+      },
+      "explanation": "El art. 88 LOPDGDD garantiza desconexión digital fuera de la jornada para respetar descanso, permisos, vacaciones e intimidad. [Bloque I, tema 7, § 9.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-07.md#92-derechos-digitales-en-el-ámbito-laboral-arts-8791)"
+    }
+  ]
+}

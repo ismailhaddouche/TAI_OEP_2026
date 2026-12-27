@@ -1,0 +1,247 @@
+{
+  "id": 10,
+  "title": "Desarrollo de una aplicación para gestionar cursos e inscripciones del personal",
+  "statement": "La unidad de formación de un organismo de la Administración General del Estado solicita una aplicación para publicar cursos, inscribir empleados, digitalizar documentación y exportar informes. La API controla el acceso; el servicio aplica las reglas de negocio y usa JPA para persistir cursos e inscripciones. El entorno utiliza PostgreSQL 17, Java SE 17, Jakarta EE 10, Python 3.12 y JavaScript. Las preguntas parten del estado inicial salvo indicación expresa.\n\nEl importador de documentación de los cursos puede usar varios hilos de un mismo proceso.\n\n### Modelo y datos\n\nAntes de normalizar se usa `R(curso_id, persona_id, titulo, nombre, unidad_id, unidad_nombre, nota)`. Los valores son atómicos. Las dependencias funcionales de partida son `curso_id → titulo, unidad_id`, `unidad_id → unidad_nombre`, `persona_id → nombre` y `(curso_id, persona_id) → nota`. No se presuponen otras dependencias independientes.\n\nRegistro es la unidad 1 y Personal, la 2. El curso 10 (SQL) pertenece a Registro y tiene 1 plaza disponible; el 20 (Java) pertenece a Personal y tiene 3; el 30 (Web) pertenece a Registro y tiene 2. Las personas 1, 2 y 3 son A, B y C, respectivamente. En el curso 10 obtuvieron 90, 90 y 70. En el 20 solo está inscrita la persona 2, con 80. El curso 30 no tiene inscripciones. La clave de `inscripcion` es `(curso_id, persona_id)` y ambas columnas son claves foráneas obligatorias. Las notas no son nulas.\n\nQ3 se confirma sin modificaciones concurrentes. En producción, reducir plazas y crear la inscripción son operaciones de una misma transacción. En J1 el registro existe y el bloqueo se obtiene correctamente en una transacción activa. En E1 el invocador ya tiene una transacción activa y llama a través de la referencia administrada del bean.\n\n### Modelo de clases U1\n\n![Modelo UML de clases U1](./diagramas/supuesto-10-clases-exportacion.svg)\n\nLas solicitudes de exportación encapsulan la operación y sus parámetros para ejecutarla más adelante. Los registros de aplicación se utilizan para investigar incidencias de exportación.\n\nEl ETag actual de la representación de las plazas del curso es `\"v8\"`. En H1 el usuario está autorizado, el cuerpo de la petición es válido y es el primer envío del cambio. La API solo aplica el cambio si se cumple la precondición. Un POST que crea un curso responde 201 e indica su URI en una cabecera. El formulario tiene un problema de orden secuencial del foco que altera su significado y operabilidad. T1 comprueba la capacidad inicial permitida de 1 a 20, inclusive, con los valores 0, 1, 20 y 21.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "El importador debe adjuntar la captura digitalizada de cada justificante de asistencia como imagen de color verdadero de 24 bits, con compresión sin pérdidas. ¿Qué formato cumple ambos requisitos?",
+      "options": [
+        "JPEG de línea base.",
+        "BMP con BI_RGB.",
+        "GIF de una sola imagen.",
+        "PNG de color verdadero."
+      ],
+      "answer": "D",
+      "explanation": "PNG de color verdadero permite almacenar los canales rojo, verde y azul con 8 bits por canal y compresión sin pérdidas. BMP con `BI_RGB` carece de compresión, JPEG de línea base aplica compresión con pérdidas y cada imagen GIF utiliza una paleta de hasta 256 colores. [Bloque II, tema 2, § 5.3](../bloque-02-tecnologia-basica/tema-02.md#53-formatos-tratamiento-y-reconocimiento) y [tema 3, § 4.4](../bloque-02-tecnologia-basica/tema-03.md#44-formatos-de-imagen)."
+    },
+    {
+      "id": 2,
+      "prompt": "Según las dependencias de R, ¿qué clave candidata identifica una fila?",
+      "options": [
+        "(curso_id, persona_id).",
+        "curso_id.",
+        "(unidad_id, persona_id).",
+        "persona_id."
+      ],
+      "answer": "A",
+      "explanation": "El par `(curso_id, persona_id)` determina la nota y, a través de las dependencias del curso y la persona, todos los demás atributos de `R`. Quitar cualquiera de los dos identificadores impide determinar el otro. [Bloque III, tema 1, § 3.2.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#322-superclave-y-clave-candidata)."
+    },
+    {
+      "id": 3,
+      "prompt": "Al descomponer R en las relaciones `unidad`, `curso`, `persona` e `inscripcion`, ¿qué cadena de dependencias explica por qué el nombre de la unidad no se guarda en la relación de inscripciones?",
+      "options": [
+        "curso_id → unidad_id → unidad_nombre.",
+        "nota → persona_id → nombre.",
+        "unidad_nombre → curso_id → nota.",
+        "persona_id → curso_id → nota."
+      ],
+      "answer": "A",
+      "explanation": "El curso determina la unidad y esta determina su nombre. La descomposición conserva `unidad_id` en la relación de cursos y `unidad_nombre` en la de unidades. [Bloque III, tema 1, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#62-dependencias-completas-parciales-y-transitivas)."
+    },
+    {
+      "id": 4,
+      "prompt": "El importador Python recibe una lista de diccionarios `datos`, cada uno con la clave `curso_id`. ¿Qué expresión obtiene los identificadores sin repetición como un conjunto?",
+      "options": [
+        "`(d['curso_id'] for d in datos)`",
+        "`[d['curso_id'] for d in datos]`",
+        "`{d for d in datos}`",
+        "`{d['curso_id'] for d in datos}`"
+      ],
+      "answer": "D",
+      "explanation": "La comprensión `{d['curso_id'] for d in datos}` extrae el identificador de cada diccionario e inserta el valor en un conjunto, que conserva una sola ocurrencia de cada valor. [Bloque III, tema 2, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#22-tipos-de-datos-básicos-y-estructurados)."
+    },
+    {
+      "id": 5,
+      "prompt": "Para listar todos los cursos, aunque no tengan inscripciones, y calcular su nota media (NULL cuando no haya notas), se agrupa por `c.id`. ¿Qué cláusula completa `FROM curso c`?",
+      "options": [
+        "`LEFT JOIN inscripcion i ON c.id = i.curso_id`",
+        "`INNER JOIN inscripcion i ON c.id = i.curso_id`",
+        "`LEFT JOIN inscripcion i ON c.id = i.persona_id`",
+        "`CROSS JOIN inscripcion i`"
+      ],
+      "answer": "A",
+      "explanation": "`LEFT JOIN` conserva la fila de cada curso y la condición `c.id = i.curso_id` enlaza sus inscripciones. En un curso sin inscripciones, las columnas de la derecha quedan a `NULL` y la nota media también resulta nula. [Bloque III, tema 3, § 4.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#43-left-join-right-join-y-full-outer-join)."
+    },
+    {
+      "id": 6,
+      "prompt": "En el proceso de importación, ¿qué recurso comparten normalmente los hilos del mismo proceso?",
+      "options": [
+        "La pila de ejecución individual de cada hilo.",
+        "El contador de programa individual.",
+        "El espacio de direcciones virtuales del proceso.",
+        "El conjunto de registros de CPU individual."
+      ],
+      "answer": "C",
+      "explanation": "Los hilos del importador comparten el espacio de direcciones virtuales de su proceso. Cada hilo conserva su pila, su contador de programa y su contexto de registros. [Bloque II, tema 4, § 2.1](../bloque-02-tecnologia-basica/tema-04.md#21-procesos-e-hilos)."
+    },
+    {
+      "id": 7,
+      "prompt": "En una consulta de inscripciones, ¿qué expresión asigna rangos por curso, de mayor a menor nota, sin dejar huecos después de los empates?",
+      "options": [
+        "`ROW_NUMBER() OVER (PARTITION BY curso_id ORDER BY nota DESC)`",
+        "`RANK() OVER (PARTITION BY curso_id ORDER BY nota DESC)`",
+        "`DENSE_RANK() OVER (PARTITION BY curso_id ORDER BY nota DESC)`",
+        "`DENSE_RANK() OVER (PARTITION BY curso_id ORDER BY nota ASC)`"
+      ],
+      "answer": "C",
+      "explanation": "`PARTITION BY curso_id` reinicia el ranking en cada curso. `ORDER BY nota DESC` sitúa las notas mayores primero y `DENSE_RANK` asigna rangos iguales a los empates, sin huecos posteriores. Las notas 90, 90 y 70 reciben rangos 1, 1 y 2. [Bloque III, tema 3, § 6.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#66-funciones-de-ventana)."
+    },
+    {
+      "id": 8,
+      "prompt": "Si se ejecuta Q3 para el curso 10 con el dato inicial, ¿cuántas filas modifica y qué valor queda en plazas?\n\n```sql\nUPDATE curso\nSET plazas = plazas - 1\nWHERE id = 10 AND plazas > 0;\n```",
+      "options": [
+        "Cero filas; 1.",
+        "Una fila; 0.",
+        "Dos filas; 0.",
+        "Una fila; -1."
+      ],
+      "answer": "B",
+      "explanation": "Antes de Q3, el curso 10 tiene una plaza. Es la única fila que cumple simultáneamente `id = 10` y `plazas > 0`. La actualización le resta una plaza y la transacción deja el valor en cero. [Bloque III, tema 3, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-03.md#71-insert-update-y-delete)."
+    },
+    {
+      "id": 9,
+      "prompt": "¿Qué relación UML une ExportadorCsv con Exportador en U1?",
+      "options": [
+        "Generalización entre clases concretas.",
+        "Realización.",
+        "Agregación compartida.",
+        "Composición."
+      ],
+      "answer": "B",
+      "explanation": "En U1, la línea discontinua con triángulo hueco hacia `Exportador` indica que la clase `ExportadorCsv` realiza la interfaz. [Bloque III, tema 4, § 6.6](../bloque-03-desarrollo-de-sistemas/tema-04.md#66-generalización-y-realización)."
+    },
+    {
+      "id": 10,
+      "prompt": "El equipo quiere representar cada operación de exportación como un objeto que pueda almacenarse en una cola y ejecutarse más tarde. ¿Qué patrón corresponde?",
+      "options": [
+        "Flyweight.",
+        "Abstract Factory.",
+        "Composite.",
+        "Command."
+      ],
+      "answer": "D",
+      "explanation": "Command encapsula una solicitud y sus parámetros en un objeto. La cola puede guardar ese objeto y diferir la ejecución de la exportación. [Bloque III, tema 4, § 9.4.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#944-command-iterator-y-otros-patrones)."
+    },
+    {
+      "id": 11,
+      "prompt": "En J1, ¿qué efecto tiene LockModeType.PESSIMISTIC_WRITE al obtener el curso dentro de una transacción activa?\n\n```java\nCurso curso = em.find(\n    Curso.class, 10L, LockModeType.PESSIMISTIC_WRITE\n);\n```",
+      "options": [
+        "Solicita un bloqueo optimista de lectura.",
+        "Solicita un bloqueo pesimista de lectura.",
+        "Solicita una actualización forzada de la versión.",
+        "Solicita un bloqueo pesimista de escritura."
+      ],
+      "answer": "D",
+      "explanation": "Al recuperar una entidad en la transacción activa de J1, `PESSIMISTIC_WRITE` solicita un bloqueo pesimista de escritura. [Bloque III, tema 5, § 3.5](../bloque-03-desarrollo-de-sistemas/tema-05.md#35-unidades-de-persistencia-y-transacciones)."
+    },
+    {
+      "id": 12,
+      "prompt": "En E1, ¿qué efecto tiene REQUIRES_NEW cuando el invocador ya tiene una transacción activa?\n\n```java\n@TransactionAttribute(TransactionAttributeType.REQUIRES_NEW)\npublic void registrarAuditoria(long cursoId) {\n    // Persistencia del registro omitida.\n}\n```",
+      "options": [
+        "Suspende la transacción existente sin iniciar otra.",
+        "Participa en la transacción existente.",
+        "Suspende la transacción existente e inicia otra.",
+        "Rechaza la invocación por existir una transacción."
+      ],
+      "answer": "C",
+      "explanation": "En E1, el contenedor suspende la transacción del invocador y abre otra para ejecutar el método. Al terminar la invocación se reanuda la anterior. [Bloque III, tema 5, § 3.5](../bloque-03-desarrollo-de-sistemas/tema-05.md#35-unidades-de-persistencia-y-transacciones)."
+    },
+    {
+      "id": 13,
+      "prompt": "Para las pruebas aisladas del catálogo Java se busca un motor de bases de datos relacional escrito en Java que pueda funcionar en memoria y al que se acceda mediante JDBC. ¿Qué SGBD cumple esas características?",
+      "options": [
+        "SQLite.",
+        "H2.",
+        "PostgreSQL.",
+        "MongoDB."
+      ],
+      "answer": "B",
+      "explanation": "H2 es un gestor relacional implementado en Java que puede abrir bases de datos en memoria y ofrece un controlador JDBC. [Bloque II, tema 5, § 1.3](../bloque-02-tecnologia-basica/tema-05.md#13-tecnologías-por-modelo)."
+    },
+    {
+      "id": 14,
+      "prompt": "Con la etiqueta fuerte actual indicada en el enunciado, ¿qué estado HTTP debe devolver el servidor al evaluar la precondición de H1?\n\n```http\nPUT /api/cursos/10/plazas HTTP/1.1\nHost: formacion.example.org\nIf-Match: \"v7\"\nContent-Type: application/json\nContent-Length: 13\n\n{\"plazas\": 4}\n```",
+      "options": [
+        "412 Precondition Failed.",
+        "304 Not Modified.",
+        "201 Created.",
+        "415 Unsupported Media Type."
+      ],
+      "answer": "A",
+      "explanation": "La comparación fuerte de `If-Match` falla porque el cliente presenta `\"v7\"` y la representación actual tiene `\"v8\"`. Como es el primer envío y los demás requisitos se cumplen, el servidor responde `412 Precondition Failed` sin aplicar el cambio. [Bloque III, tema 6, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#64-cabeceras-caché-y-negociación)."
+    },
+    {
+      "id": 15,
+      "prompt": "Un POST a `/api/cursos` crea correctamente el curso 31. El servidor responde 201. Seleccione la cabecera que, según el contrato, comunica la URI `/api/cursos/31` al cliente.",
+      "options": [
+        "`Content-Location: /api/cursos/31`.",
+        "`Location: /api/cursos/31`.",
+        "`Referer: /api/cursos/31`.",
+        "`Link: </api/cursos/31>; rel=\"alternate\"`."
+      ],
+      "answer": "B",
+      "explanation": "En una respuesta `201 Created`, `Location` comunica la URI del recurso principal creado. El contrato de la API establece que se devuelve la URI del curso 31. [Bloque III, tema 6, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#64-cabeceras-caché-y-negociación)."
+    },
+    {
+      "id": 16,
+      "prompt": "El formulario dispone de un objeto `seleccion` cuyas claves son identificadores y cuyos valores booleanos indican si están marcados. ¿Qué expresión JavaScript devuelve los identificadores seleccionados como números, en el orden de `Object.keys`?",
+      "options": [
+        "`Object.keys(seleccion).filter(id => seleccion[id]).map(Number)`",
+        "`Object.keys(seleccion).map(Number)`",
+        "`Object.values(seleccion).filter(Boolean).map(Number)`",
+        "`Object.keys(seleccion).filter(id => !seleccion[id]).map(Number)`"
+      ],
+      "answer": "A",
+      "explanation": "`Object.keys` obtiene los identificadores como cadenas. `filter` conserva las claves cuyo valor asociado es verdadero y `map(Number)` convierte esas claves a números en el mismo orden. [Bloque III, tema 7, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#93-funciones-objetos-y-arrays)."
+    },
+    {
+      "id": 17,
+      "prompt": "El equipo quiere ejecutar desde el navegador una auditoría automatizada del portal con informes de rendimiento, accesibilidad, buenas prácticas y SEO. ¿Qué herramienta proporciona conjuntamente esas categorías?",
+      "options": [
+        "axe-core.",
+        "Lighthouse.",
+        "Selenium WebDriver.",
+        "Apache JMeter."
+      ],
+      "answer": "B",
+      "explanation": "Lighthouse reúne en la auditoría de una página las categorías de rendimiento, accesibilidad, buenas prácticas y SEO. Puede ejecutarse desde Chrome DevTools. [Bloque III, tema 8, § 3.6](../bloque-03-desarrollo-de-sistemas/tema-08.md#36-evaluación-de-accesibilidad)."
+    },
+    {
+      "id": 18,
+      "prompt": "El método Java `validarPlazas` devuelve `void` y lanza `IllegalArgumentException` cuando el valor queda fuera de 1 a 20. ¿Qué aserción de JUnit Jupiter comprueba que al invocarlo con 21 se lanza una excepción de ese tipo o de un subtipo?",
+      "options": [
+        "`assertThrows(IllegalStateException.class, () -> validarPlazas(21));`",
+        "`assertThrows(IllegalArgumentException.class, () -> validarPlazas(20));`",
+        "`assertThrows(IllegalArgumentException.class, () -> validarPlazas(21));`",
+        "`assertDoesNotThrow(() -> validarPlazas(21));`"
+      ],
+      "answer": "C",
+      "explanation": "`assertThrows` ejecuta la llamada aplazada en la lambda y verifica que la excepción es del tipo esperado o un subtipo. El valor 21 está fuera del intervalo y el método del supuesto lanza `IllegalArgumentException`. [Bloque III, tema 9, § 5.5](../bloque-03-desarrollo-de-sistemas/tema-09.md#55-automatización-y-desarrollo-guiado-por-pruebas)."
+    },
+    {
+      "id": 19,
+      "prompt": "¿Qué medida reduce el riesgo de exponer datos personales en los registros de aplicación del módulo de exportación?",
+      "options": [
+        "Registrar los parámetros de autenticación de cada petición.",
+        "Registrar identificadores de correlación y datos mínimos necesarios.",
+        "Registrar el contenido completo del documento exportado.",
+        "Registrar el resultado junto con todos los atributos del usuario."
+      ],
+      "answer": "B",
+      "explanation": "Un identificador de correlación permite enlazar eventos de una misma operación. Limitar los demás campos a los necesarios reduce la exposición de datos personales en los registros. [Bloque III, tema 8, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#64-autenticación-sesiones-y-datos)."
+    },
+    {
+      "id": 20,
+      "prompt": "En T1, ¿qué técnica de diseño de pruebas selecciona 0, 1, 20 y 21 para una entrada cuyo intervalo válido es de 1 a 20 inclusive?",
+      "options": [
+        "Prueba de carga.",
+        "Cobertura de sentencias.",
+        "Análisis de valores límite.",
+        "Pruebas de transición de estados."
+      ],
+      "answer": "C",
+      "explanation": "El análisis de valores límite toma los extremos válidos 1 y 20 y los valores inmediatamente exteriores 0 y 21. El conjunto comprueba la transición entre entradas admitidas y rechazadas. [Bloque III, tema 9, § 5.3](../bloque-03-desarrollo-de-sistemas/tema-09.md#53-técnicas-de-prueba)."
+    }
+  ]
+}

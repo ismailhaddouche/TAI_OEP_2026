@@ -8,12 +8,13 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
 from .configuracion import origen_github
-from .pdf.programa import PRACTICE_COUNT
 from .pdf.estilo import COLORES_BLOQUES
 from .validar_examenes import leer_examenes
 from .pdf.validar_flashcards import leer_mazos
-from .pdf.validar_fuentes import validar_supuesto
-from .pdf.validar_tests import ENLACE, ROOT, inventario, leer_cuestionario, validar_anexo, validar_origenes_inap
+from .pdf.programa import ROOT
+from .pdf.cuestionarios import ENLACE, explicacion_markdown
+from .pdf.validar_tests import leer_tests as cargar_tests
+from .pdf.validar_supuestos import leer_supuestos as cargar_supuestos
 
 REPOSITORIO, REFERENCIA = origen_github()  # Valores por defecto; los argumentos CLI prevalecen.
 SALIDA = ROOT / "dist" / "apps"
@@ -35,63 +36,40 @@ def publicar_enlaces(texto, fuente, repositorio, referencia):
     return ENLACE.sub(reemplazar, texto)
 
 
-def serializar_preguntas(preguntas, claves, explicaciones, anexo, repositorio, referencia):
-    """Preparar el mismo formato de pregunta para tests y supuestos."""
+def serializar_preguntas(preguntas, fuente, repositorio, referencia):
+    """Adaptar la fuente JSON al contrato de las apps, sin exponer claves nuevas."""
     return [
         {
-            "id": numero,
-            "prompt": "\n".join(lineas).strip(),
-            "options": opciones,
-            "correct": "ABCD".index(claves[numero]),
-            "explanation": publicar_enlaces(explicaciones[numero], anexo, repositorio, referencia),
+            "id": q["id"],
+            # La app de Tests ya recibe el enunciado sin líneas vacías.
+            "prompt": ("\n".join(l.rstrip() for l in q["prompt"].splitlines() if l.strip())
+                       if fuente.parent.name == "tests" else q["prompt"]),
+            "options": q["options"],
+            "correct": "ABCD".index(q["answer"]),
+            "explanation": publicar_enlaces(explicacion_markdown(q), fuente, repositorio, referencia),
         }
-        for numero, lineas, opciones in preguntas
+        for q in preguntas
     ]
 
 
 def leer_tests(repositorio, referencia):
-    temas = []
-    enunciados = {}
-    origenes = {}
-    archivos = {}
-    for ruta, identidad in inventario():
-        _, preguntas, claves = leer_cuestionario(
-            ruta.name, ruta.read_text(encoding="utf-8"), identidad=identidad,
-            enunciados_banco=enunciados,
-        )
-        anexo = ruta.parent / "explicaciones" / ruta.name
-        explicaciones = validar_anexo(anexo, claves)
-        validar_origenes_inap(anexo, preguntas, claves, explicaciones, origenes, archivos)
-        tema, titulo = identidad[0].removeprefix("# Test ").split(". ", 1)
-        temas.append({
-            "id": tema,
-            "title": titulo,
-            "questions": serializar_preguntas(preguntas, claves, explicaciones, anexo, repositorio, referencia),
-        })
-    return temas
+    return [
+        {"id": documento["id"], "title": documento["title"],
+         "questions": serializar_preguntas(documento["questions"], ruta, repositorio, referencia)}
+        for ruta, _, documento in cargar_tests()
+    ]
 
 
 def leer_supuestos(repositorio, referencia):
     casos = []
-    for numero in range(1, PRACTICE_COUNT + 1):
-        nombre = f"supuesto-{numero:02d}"
-        fuente = (PRACTICO / f"{nombre}-enunciado.md").read_text(encoding="utf-8")
-        solucion = (PRACTICO / f"{nombre}-solucion.md").read_text(encoding="utf-8")
-        anexo = PRACTICO / "explicaciones" / f"{nombre}.md"
-        enunciado, preguntas, claves, explicaciones = validar_supuesto(fuente, solucion, numero, anexo=anexo)
-        numeradas = [(orden, lineas, opciones) for orden, (lineas, opciones) in enumerate(preguntas, 1)]
-        # El bloque de cada pregunta se deduce de sus referencias a los
-        # apuntes. Si cita varios bloques, la interfaz conserva la base neutra.
-        serializadas = serializar_preguntas(numeradas, claves, explicaciones, anexo, repositorio, referencia)
-        for pregunta in serializadas:
+    for ruta, documento in cargar_supuestos():
+        preguntas = serializar_preguntas(documento["questions"], ruta, repositorio, referencia)
+        # El bloque se deduce de las referencias a los apartados citados.
+        for pregunta in preguntas:
             bloques = set(re.findall(r"\[Bloque (IV|III|II|I), tema ", pregunta["explanation"]))
             pregunta["block"] = next(iter(bloques)) if len(bloques) == 1 else None
-        casos.append({
-            "id": numero,
-            "title": fuente.splitlines()[0].removeprefix(f"# Supuesto {numero}. "),
-            "statement": enunciado,
-            "questions": serializadas,
-        })
+        casos.append({"id": documento["id"], "title": documento["title"],
+                      "statement": documento["statement"], "questions": preguntas})
     return casos
 
 

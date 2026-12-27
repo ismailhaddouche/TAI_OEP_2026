@@ -10,7 +10,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 from .apps_web import SALIDA
-from .pdf.validar_tests import ROOT
+from .pdf.programa import ROOT
 
 
 def leer(ruta):

@@ -1,0 +1,1260 @@
+{
+  "id": "II.6",
+  "title": "Fundamentos de inteligencia artificial, tecnologías asociadas y áreas de aplicación. Uso responsable y riesgos. Inteligencia de negocio y cuadros de mando. OLTP y OLAP.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "¿Qué cuatro funciones forman el núcleo del NIST AI RMF 1.0?",
+      "options": [
+        "Identify, Protect, Detect y Recover.",
+        "Govern, Map, Measure y Manage.",
+        "Extract, Transform, Load y Analyse.",
+        "Plan, Do, Check y Act."
+      ],
+      "answer": "B",
+      "explanation": "Las cuatro funciones de NIST AI RMF 1.0 son Govern, Map, Measure y Manage. Govern define el marco transversal y las otras tres funciones permiten contextualizar, medir y gestionar el riesgo. [Bloque II, tema 6, § 8.3](../bloque-02-tecnologia-basica/tema-06.md#83-gestión-organizativa)."
+    },
+    {
+      "id": 2,
+      "prompt": "En el preentrenamiento autorregresivo, obtener el token objetivo a partir de la propia secuencia constituye aprendizaje:",
+      "options": [
+        "Por reglas expertas.",
+        "Autosupervisado.",
+        "No computacional.",
+        "Por refuerzo."
+      ],
+      "answer": "B",
+      "explanation": "La propia secuencia proporciona la etiqueta de cada posición, que es el token siguiente. El objetivo se obtiene de los datos sin anotación independiente. [Bloque II, tema 6, § 2.1](../bloque-02-tecnologia-basica/tema-06.md#21-modalidades-y-tareas) y [Bloque II, tema 6, § 4.1](../bloque-02-tecnologia-basica/tema-06.md#41-modelos-y-arquitectura)."
+    },
+    {
+      "id": 3,
+      "prompt": "Una oficina dispone de solicitudes históricas etiquetadas como «tributaria», «laboral» o «urbanística». Quiere asignar una de esas categorías a cada nueva solicitud. ¿Qué tarea debe entrenar?",
+      "options": [
+        "Reducción de dimensionalidad.",
+        "Clasificación supervisada.",
+        "Agrupamiento no supervisado.",
+        "Regresión supervisada."
+      ],
+      "answer": "B",
+      "explanation": "Las etiquetas históricas sirven para aprender la correspondencia entre una solicitud y una categoría discreta. La tarea es una clasificación supervisada. [Bloque II, tema 6, § 2.1](../bloque-02-tecnologia-basica/tema-06.md#21-modalidades-y-tareas)."
+    },
+    {
+      "id": 4,
+      "prompt": "En un sistema de generación aumentada por recuperación (RAG) con el modelo congelado, todas estas acciones pueden formar parte de la respuesta, EXCEPTO una. Señálela.",
+      "options": [
+        "Identificar fragmentos relacionados con la consulta.",
+        "Incorporar texto recuperado a la entrada del modelo.",
+        "Ajustar mediante entrenamiento los pesos del modelo con los fragmentos.",
+        "Generar la respuesta usando los fragmentos incluidos en el contexto."
+      ],
+      "answer": "C",
+      "explanation": "En RAG, el sistema recupera contenido y lo entrega al modelo como contexto al generar. El ajuste de pesos es una operación de entrenamiento. [Bloque II, tema 6, § 4.2](../bloque-02-tecnologia-basica/tema-06.md#42-adaptación-prompts-y-recuperación)."
+    },
+    {
+      "id": 5,
+      "prompt": "El conjunto final de prueba se reserva para evaluar el resultado. Indique el conjunto de datos que se utiliza habitualmente para elegir los hiperparámetros.",
+      "options": [
+        "Prueba final.",
+        "Validación.",
+        "Producción sin control.",
+        "Entrenamiento."
+      ],
+      "answer": "B",
+      "explanation": "La validación permite comparar configuraciones sin utilizar el conjunto final de prueba. Este último se reserva para estimar el rendimiento de la configuración elegida. [Bloque II, tema 6, § 2.3](../bloque-02-tecnologia-basica/tema-06.md#23-ciclo-de-vida-y-evaluación)."
+    },
+    {
+      "id": 6,
+      "prompt": "Al preparar un indicador clave de rendimiento (KPI), ¿qué decisión NO establece su relación con un objetivo clave?",
+      "options": [
+        "Definir la meta de cumplimiento a la que contribuye el indicador.",
+        "Vincularlo a un objetivo estratégico del organismo.",
+        "Usarlo para medir el avance hacia un objetivo operativo clave.",
+        "Actualizar el valor a diario sin relacionarlo con un objetivo definido."
+      ],
+      "answer": "D",
+      "explanation": "Un KPI mide el avance respecto a un objetivo clave. La frecuencia solo determina cuándo se actualiza la medida. [Bloque II, tema 6, § 9.4](../bloque-02-tecnologia-basica/tema-06.md#94-indicadores-y-cuadros-de-mando)."
+    },
+    {
+      "id": 7,
+      "prompt": "El objetivo habitual del preentrenamiento de un modelo de lenguaje autorregresivo es:",
+      "options": [
+        "Ejecutar herramientas externas como requisito de cada respuesta.",
+        "Clasificar documentos mediante etiquetas humanas en cada paso.",
+        "Asegurar que todas las afirmaciones generadas sean verdaderas.",
+        "Estimar el siguiente token de una secuencia."
+      ],
+      "answer": "D",
+      "explanation": "Durante el preentrenamiento autorregresivo, el modelo aprende a predecir el siguiente token a partir del prefijo de la secuencia. [Bloque II, tema 6, § 4.1](../bloque-02-tecnologia-basica/tema-06.md#41-modelos-y-arquitectura)."
+    },
+    {
+      "id": 8,
+      "prompt": "Se prepara una consulta que debe seleccionar miembros de dimensiones y operar sobre los ejes de un cubo multidimensional de Analysis Services. Indique el lenguaje específico para este tipo de consulta.",
+      "options": [
+        "MDX.",
+        "SAML.",
+        "OQL.",
+        "CQL."
+      ],
+      "answer": "A",
+      "explanation": "MDX permite consultar medidas, miembros y dimensiones de un modelo multidimensional de Analysis Services. DAX se asocia a los modelos tabulares de ese ecosistema. [Bloque II, tema 6, § 11.3](../bloque-02-tecnologia-basica/tema-06.md#113-operaciones-y-lenguajes)."
+    },
+    {
+      "id": 9,
+      "prompt": "En MapReduce, ¿qué fase distribuye y agrupa los pares intermedios por clave?",
+      "options": [
+        "Reduce.",
+        "Carga ETL.",
+        "Shuffle.",
+        "Map."
+      ],
+      "answer": "C",
+      "explanation": "En la fase shuffle, el sistema redistribuye los resultados de map para que los pares con la misma clave lleguen al mismo grupo de reducción. [Bloque II, tema 6, § 10.2](../bloque-02-tecnologia-basica/tema-06.md#102-mapreduce-y-tipos-de-procesamiento)."
+    },
+    {
+      "id": 10,
+      "prompt": "En un paso de generación se aplica `top-k = 3` y hay cinco tokens con puntuaciones distintas. ¿Cuál de los siguientes NO puede seleccionarse en ese paso?",
+      "options": [
+        "El de mayor puntuación.",
+        "El de segunda mayor puntuación.",
+        "El de tercera mayor puntuación.",
+        "El de cuarta mayor puntuación."
+      ],
+      "answer": "D",
+      "explanation": "Top-k conserva como candidatos los tres tokens mejor puntuados. El cuarto queda fuera antes del muestreo. [Bloque II, tema 6, § 4.3](../bloque-02-tecnologia-basica/tema-06.md#43-contexto-memoria-y-generación)."
+    },
+    {
+      "id": 11,
+      "prompt": "Una aplicación de IA necesita descubrir herramientas y recursos de contexto ofrecidos por distintos servidores mediante una interfaz común. Señale la descripción que corresponde al protocolo MCP.",
+      "options": [
+        "Un formato binario para intercambiar pesos de modelos neuronales entre servidores de inferencia.",
+        "Un protocolo abierto para conectar aplicaciones de IA con herramientas y fuentes de contexto.",
+        "Una técnica para comprimir las imágenes que se incorporan al contexto del modelo.",
+        "Un algoritmo para entrenar redes convolucionales con fuentes de datos de distinta procedencia."
+      ],
+      "answer": "B",
+      "explanation": "MCP estandariza cómo una aplicación de IA descubre y utiliza herramientas y fuentes de contexto ofrecidas por servidores. [Bloque II, tema 6, § 5.3](../bloque-02-tecnologia-basica/tema-06.md#53-model-context-protocol-mcp)."
+    },
+    {
+      "id": 12,
+      "prompt": "Para procesar series temporales se plantea una red neuronal que mantiene un estado entre pasos e introduce puertas para regular el flujo de información, mediante unidades LSTM. Indique la familia a la que pertenece.",
+      "options": [
+        "Recurrentes.",
+        "Transformers.",
+        "Redes sin estado temporal.",
+        "Convolucionales."
+      ],
+      "answer": "A",
+      "explanation": "LSTM es una arquitectura recurrente. Sus compuertas regulan qué información se conserva, se incorpora o se usa en cada paso de una secuencia. [Bloque II, tema 6, § 3.3](../bloque-02-tecnologia-basica/tema-06.md#33-familias-de-redes)."
+    },
+    {
+      "id": 13,
+      "prompt": "En un sistema experto clásico, ¿qué componente aplica reglas sobre los hechos para obtener conclusiones?",
+      "options": [
+        "Base de conocimiento.",
+        "Tokenizador.",
+        "Optimizador de gradiente.",
+        "Motor de inferencia."
+      ],
+      "answer": "D",
+      "explanation": "La base de conocimiento almacena hechos y reglas. El motor de inferencia aplica esas reglas para derivar conclusiones. [Bloque II, tema 6, § 1.2](../bloque-02-tecnologia-basica/tema-06.md#12-sistemas-expertos-razonamiento-y-búsqueda)."
+    },
+    {
+      "id": 14,
+      "prompt": "Un asistente inventa una referencia jurídica inexistente con apariencia convincente. ¿Qué riesgo se manifiesta?",
+      "options": [
+        "Regularización.",
+        "Replicación eventual.",
+        "Cuantización.",
+        "Alucinación o confabulación."
+      ],
+      "answer": "D",
+      "explanation": "La referencia inventada parece verosímil, aunque carece de respaldo comprobable. Este tipo de salida generada se denomina confabulación o alucinación. [Bloque II, tema 6, § 8.1](../bloque-02-tecnologia-basica/tema-06.md#81-riesgos-y-medidas-de-control)."
+    },
+    {
+      "id": 15,
+      "prompt": "¿Qué pareja de familias de modelos corresponde a Google DeepMind?",
+      "options": [
+        "Llama y Grok.",
+        "Gemini y Gemma.",
+        "Qwen y DeepSeek.",
+        "GPT y Claude."
+      ],
+      "answer": "B",
+      "explanation": "Gemini y Gemma son familias de Google DeepMind. Gemma ofrece pesos descargables sujetos a sus condiciones de uso. [Bloque II, tema 6, § 6.3](../bloque-02-tecnologia-basica/tema-06.md#63-licencias-y-familias-representativas)."
+    },
+    {
+      "id": 16,
+      "prompt": "Un asistente consulta el texto de un documento que un servidor MCP expone con su propio identificador. No ejecuta operaciones sobre él. ¿Qué capacidad usa?",
+      "options": [
+        "Una herramienta de escritura.",
+        "Un recurso.",
+        "Una plantilla de interacción.",
+        "El entrenamiento del modelo."
+      ],
+      "answer": "B",
+      "explanation": "El documento identificado y accesible para lectura es un recurso MCP. La lectura aporta contexto a la aplicación. [Bloque II, tema 6, § 5.3](../bloque-02-tecnologia-basica/tema-06.md#53-model-context-protocol-mcp)."
+    },
+    {
+      "id": 17,
+      "prompt": "¿Qué archivo es obligatorio en un directorio de habilidad según la especificación Agent Skills?",
+      "options": [
+        "`SKILL.md`.",
+        "`README.md`.",
+        "`AGENTS.md`.",
+        "`package.json`."
+      ],
+      "answer": "A",
+      "explanation": "La especificación Agent Skills exige un archivo `SKILL.md` en la raíz de la carpeta de la habilidad. Allí se declaran los metadatos y se escriben las instrucciones. [Bloque II, tema 6, § 5.2](../bloque-02-tecnologia-basica/tema-06.md#52-herramientas-skills-e-instrucciones-de-proyecto)."
+    },
+    {
+      "id": 18,
+      "prompt": "¿Qué operación NO es propia de la carga operativa de un sistema OLTP de gestión de pedidos?",
+      "options": [
+        "Insertar el pedido que acaba de confirmar un usuario.",
+        "Actualizar el stock asociado a un pedido dentro de una transacción.",
+        "Consultar por identificador el estado de un pedido pendiente.",
+        "Consolidar varios años de pedidos por territorio para construir series históricas."
+      ],
+      "answer": "D",
+      "explanation": "Consolidar históricos por dimensiones es análisis OLAP. Altas, consultas puntuales y cambios de inventario se realizan sobre datos operativos. [Bloque II, tema 6, § 11.1](../bloque-02-tecnologia-basica/tema-06.md#111-características)."
+    },
+    {
+      "id": 19,
+      "prompt": "Al pasar de un esquema en estrella a uno en copo de nieve, ¿qué cambio va en sentido contrario a esa transformación?",
+      "options": [
+        "Separar en otra tabla el país asociado a la dimensión de provincia.",
+        "Referenciar una dimensión auxiliar desde otra dimensión.",
+        "Fusionar con la dimensión principal las tablas de sus jerarquías para reducir uniones.",
+        "Introducir claves entre las tablas que componen una dimensión normalizada."
+      ],
+      "answer": "C",
+      "explanation": "El copo de nieve divide dimensiones en tablas relacionadas. Fusionar las tablas de una jerarquía desnormaliza la dimensión. [Bloque II, tema 6, § 9.3](../bloque-02-tecnologia-basica/tema-06.md#93-modelado-dimensional)."
+    },
+    {
+      "id": 20,
+      "prompt": "Un almacén de datos registra las ventas y las devoluciones en dos tablas de hechos. Ambas se relacionan con las dimensiones de producto, fecha y tienda. ¿Qué esquema dimensional representa esta estructura?",
+      "options": [
+        "Esquema en estrella.",
+        "Esquema en copo de nieve.",
+        "Constelación de hechos (galaxy).",
+        "Dimensión auxiliar (outrigger)."
+      ],
+      "answer": "C",
+      "explanation": "La constelación utiliza varias tablas de hechos que comparten dimensiones, lo que permite analizar distintos procesos de negocio con criterios comunes. [Bloque II, tema 6, § 9.3](../bloque-02-tecnologia-basica/tema-06.md#93-modelado-dimensional)."
+    },
+    {
+      "id": 21,
+      "prompt": "Un equipo mide el tiempo hasta el primer token (TTFT) desde que el cliente envía la petición. ¿Qué intervalo NO forma parte de esa medida?",
+      "options": [
+        "La espera en cola antes de procesar la petición.",
+        "La generación de los tokens posteriores al primero.",
+        "El procesamiento del contexto de entrada antes de emitir la respuesta.",
+        "El tiempo que tarda el primer token en llegar al cliente."
+      ],
+      "answer": "B",
+      "explanation": "TTFT termina cuando el cliente recibe el primer token. El tiempo de los restantes pertenece a la generación posterior y contribuye a la latencia total. [Bloque II, tema 6, § 6.2](../bloque-02-tecnologia-basica/tema-06.md#62-despliegue-y-recursos)."
+    },
+    {
+      "id": 22,
+      "prompt": "¿Qué objetivo NO queda garantizado por un embedding semántico de texto?",
+      "options": [
+        "Representar un fragmento mediante coordenadas numéricas.",
+        "Calcular proximidades entre representaciones del mismo modelo.",
+        "Ordenar candidatos según una medida de similitud con la consulta.",
+        "Recuperar exactamente todos los caracteres del texto a partir del vector."
+      ],
+      "answer": "D",
+      "explanation": "Un embedding permite cálculos de similitud. El vector no constituye una codificación reversible que preserve de forma exacta todos los caracteres. [Bloque II, tema 6, § 4.1](../bloque-02-tecnologia-basica/tema-06.md#41-modelos-y-arquitectura)."
+    },
+    {
+      "id": 23,
+      "prompt": "En un mecanismo de atención de tipo consulta, clave y valor, ¿qué se pondera y combina para construir la representación de una posición?",
+      "options": [
+        "Las consultas de todas las posiciones admitidas.",
+        "Las claves de todas las posiciones admitidas.",
+        "Las puntuaciones de similitud entre consultas y claves.",
+        "Los valores de las posiciones admitidas."
+      ],
+      "answer": "D",
+      "explanation": "La consulta se compara con las claves para obtener pesos de atención. Esos pesos se aplican a los valores, que se combinan en la representación resultante. [Bloque II, tema 6, § 4.1](../bloque-02-tecnologia-basica/tema-06.md#41-modelos-y-arquitectura)."
+    },
+    {
+      "id": 24,
+      "prompt": "De las siguientes aplicaciones, seleccione la que corresponde al reconocimiento automático del habla (ASR).",
+      "options": [
+        "Agrupar imágenes por similitud.",
+        "Convertir una grabación de voz en texto.",
+        "Generar código de barras.",
+        "Convertir texto en voz sintética."
+      ],
+      "answer": "B",
+      "explanation": "El reconocimiento automático del habla transforma la señal de voz en texto. La síntesis del habla realiza la transformación en sentido inverso. [Bloque II, tema 6, § 7](../bloque-02-tecnologia-basica/tema-06.md#7-áreas-de-aplicación)."
+    },
+    {
+      "id": 25,
+      "prompt": "En un esquema en estrella para el análisis de pedidos, cada fila de la tabla de hechos representa una línea de pedido. ¿Qué campo se guarda normalmente en una dimensión y NO en la tabla de hechos?",
+      "options": [
+        "Clave que enlaza con la dimensión de fecha.",
+        "Descripción de la familia comercial del producto.",
+        "Importe de la línea de pedido.",
+        "Cantidad de unidades de la línea de pedido."
+      ],
+      "answer": "B",
+      "explanation": "La familia comercial describe al producto y pertenece a su dimensión. La tabla de hechos guarda medidas de la línea y claves hacia las dimensiones. [Bloque II, tema 6, § 9.3](../bloque-02-tecnologia-basica/tema-06.md#93-modelado-dimensional)."
+    },
+    {
+      "id": 26,
+      "prompt": "Una unidad resuelve 90 de 100 solicitudes en plazo y otra 60 de 200. ¿Cuál es el porcentaje global de cumplimiento?",
+      "options": [
+        "50 %.",
+        "60 %.",
+        "120 %.",
+        "90 %."
+      ],
+      "answer": "A",
+      "explanation": "Se suman las solicitudes resueltas en plazo (90 + 60) y las tramitadas (100 + 200). La proporción conjunta es 150 ÷ 300 = 50 %. [Bloque II, tema 6, § 9.4](../bloque-02-tecnologia-basica/tema-06.md#94-indicadores-y-cuadros-de-mando)."
+    },
+    {
+      "id": 27,
+      "prompt": "Se está diseñando un cuadro de mando integral (Balanced Scorecard). Señale la función de este instrumento.",
+      "options": [
+        "Se limita a medir la latencia de consultas.",
+        "Es un sinónimo de cualquier gráfico individual.",
+        "Relaciona objetivos e indicadores de distintas perspectivas.",
+        "Es un algoritmo de agrupamiento."
+      ],
+      "answer": "C",
+      "explanation": "El cuadro de mando integral vincula los objetivos estratégicos con indicadores de distintas perspectivas, como los procesos internos y el aprendizaje. [Bloque II, tema 6, § 9.4](../bloque-02-tecnologia-basica/tema-06.md#94-indicadores-y-cuadros-de-mando)."
+    },
+    {
+      "id": 28,
+      "prompt": "En un proyecto se plantea ejecutar la inferencia mediante IA en el borde (edge AI). Seleccione la afirmación que describe este enfoque.",
+      "options": [
+        "No puede utilizar aceleradores especializados.",
+        "Lo que define el enfoque es entrenar el modelo en el dispositivo final.",
+        "La inferencia se realiza cerca del origen de los datos.",
+        "Traslada la inferencia a un centro remoto y reserva el dispositivo para capturar los datos."
+      ],
+      "answer": "C",
+      "explanation": "En edge AI, el procesamiento se despliega cerca de la fuente de los datos, por ejemplo, en el propio dispositivo. Puede reducir la latencia o la necesidad de enviar datos a un centro remoto. [Bloque II, tema 6, § 6.2](../bloque-02-tecnologia-basica/tema-06.md#62-despliegue-y-recursos)."
+    },
+    {
+      "id": 29,
+      "prompt": "Antes de entrenar un clasificador se divide el conjunto disponible en entrenamiento y prueba. ¿Qué práctica provoca fuga de información desde el conjunto de prueba?",
+      "options": [
+        "Ajustar el escalado con las filas de entrenamiento.",
+        "Calcular la media del escalado con filas de entrenamiento y de prueba juntas.",
+        "Aplicar a prueba la transformación ajustada con entrenamiento.",
+        "Medir el rendimiento final sobre prueba después de entrenar."
+      ],
+      "answer": "B",
+      "explanation": "Si las filas de prueba intervienen al ajustar la media, sus valores influyen en la transformación del entrenamiento. El ajuste del preprocesamiento usa solo el conjunto de entrenamiento. [Bloque II, tema 6, § 2.3](../bloque-02-tecnologia-basica/tema-06.md#23-ciclo-de-vida-y-evaluación)."
+    },
+    {
+      "id": 30,
+      "prompt": "Durante el entrenamiento se introducen restricciones o penalizaciones para reducir el sobreajuste. Identifique la técnica.",
+      "options": [
+        "Aumentar indiscriminadamente la complejidad del modelo.",
+        "Eliminar la validación.",
+        "Reutilizar el conjunto final de prueba para elegir parámetros.",
+        "Regularización."
+      ],
+      "answer": "D",
+      "explanation": "La regularización limita el ajuste excesivo a los ejemplos de entrenamiento. Una penalización en la función de pérdida puede favorecer configuraciones más simples. [Bloque II, tema 6, § 2.3](../bloque-02-tecnologia-basica/tema-06.md#23-ciclo-de-vida-y-evaluación) y [Bloque II, tema 6, § 3.2](../bloque-02-tecnologia-basica/tema-06.md#32-entrenamiento-e-inferencia)."
+    },
+    {
+      "id": 31,
+      "prompt": "Antes de integrar fuentes de Big Data se comprueba su fiabilidad, la calidad de los registros y la presencia de errores. Seleccione la V que se está evaluando.",
+      "options": [
+        "Variedad.",
+        "Veracidad.",
+        "Volumen.",
+        "Velocidad."
+      ],
+      "answer": "B",
+      "explanation": "La veracidad se refiere a la calidad y fiabilidad de los datos. El volumen mide su cantidad y la variedad refleja la diversidad de formatos o fuentes. [Bloque II, tema 6, § 10.1](../bloque-02-tecnologia-basica/tema-06.md#101-características-y-tecnologías)."
+    },
+    {
+      "id": 32,
+      "prompt": "En un cubo OLAP, primero se fija un único valor de una dimensión y después se reorientan los ejes de presentación. Indique las operaciones en el orden descrito.",
+      "options": [
+        "Dice y roll-up.",
+        "Pivot y drill-down.",
+        "Roll-up y slice.",
+        "Slice y pivot."
+      ],
+      "answer": "D",
+      "explanation": "Slice fija un valor de una dimensión del cubo. Pivot reorganiza los ejes para presentar esa selección desde otra perspectiva. [Bloque II, tema 6, § 11.3](../bloque-02-tecnologia-basica/tema-06.md#113-operaciones-y-lenguajes)."
+    },
+    {
+      "id": 33,
+      "prompt": "En un Transformer autorregresivo con atención causal, ¿qué posiciones puede considerar una posición durante el cálculo de atención?",
+      "options": [
+        "Todas las posteriores y ninguna anterior.",
+        "La posición inmediatamente posterior.",
+        "Las posiciones posteriores, sin incluir la actual.",
+        "La propia y las anteriores."
+      ],
+      "answer": "D",
+      "explanation": "La máscara causal impide que una posición atienda a tokens posteriores. La predicción conserva así el orden temporal de generación. [Bloque II, tema 6, § 4.1](../bloque-02-tecnologia-basica/tema-06.md#41-modelos-y-arquitectura)."
+    },
+    {
+      "id": 34,
+      "prompt": "¿Qué requisito NO caracteriza la función principal de un almacén de datos orientado a inteligencia de negocio?",
+      "options": [
+        "Integrar datos de distintos procesos de la organización.",
+        "Conservar series históricas para analizar su evolución.",
+        "Facilitar consultas analíticas por dimensiones de negocio.",
+        "Actualizar inmediatamente existencias por cada compra confirmada."
+      ],
+      "answer": "D",
+      "explanation": "El almacén integra datos históricos para analizarlos. La actualización inmediata de existencias es una operación del sistema transaccional. [Bloque II, tema 6, § 9.1](../bloque-02-tecnologia-basica/tema-06.md#91-sistemas-de-información-y-arquitectura-bi)."
+    },
+    {
+      "id": 35,
+      "prompt": "En el entrenamiento de una red neuronal, seleccione la afirmación que describe la función de la retropropagación.",
+      "options": [
+        "Selecciona por sí sola el conjunto final de prueba.",
+        "Calcula gradientes de la pérdida respecto a los parámetros.",
+        "Genera las etiquetas de validación.",
+        "Convierte todos los pesos a enteros."
+      ],
+      "answer": "B",
+      "explanation": "La retropropagación aplica la regla de la cadena para calcular cómo cambia la pérdida con cada parámetro. El optimizador usa esos gradientes para actualizar los pesos. [Bloque II, tema 6, § 3.2](../bloque-02-tecnologia-basica/tema-06.md#32-entrenamiento-e-inferencia)."
+    },
+    {
+      "id": 36,
+      "prompt": "¿Qué afirmación distingue modelos de pesos disponibles e IA abierta según la definición OSI 1.0?",
+      "options": [
+        "La definición exige distribuir todos los datos originales de entrenamiento.",
+        "Descargar los pesos no basta para cumplir la definición de IA abierta.",
+        "El acceso para descargar los pesos basta para cumplir la definición.",
+        "Ejecutar localmente convierte un modelo propietario en abierto."
+      ],
+      "answer": "B",
+      "explanation": "La definición OSI 1.0 exige las formas preferidas para modificar el sistema, incluidos los parámetros, el código y la información sobre los datos. La descarga de pesos por sí sola resulta insuficiente. [Bloque II, tema 6, § 6.3](../bloque-02-tecnologia-basica/tema-06.md#63-licencias-y-familias-representativas)."
+    },
+    {
+      "id": 37,
+      "prompt": "Un clasificador detecta 18 casos positivos reales y deja sin detectar otros 6. Además, lanza 12 falsas alarmas. ¿Cuál es la sensibilidad (recall) para la clase positiva?",
+      "options": [
+        "75 %.",
+        "83,3 %.",
+        "60 %.",
+        "50 %."
+      ],
+      "answer": "A",
+      "explanation": "La sensibilidad divide los verdaderos positivos entre los positivos reales. Con 18 detectados y 6 omitidos se obtiene 18 ÷ (18 + 6) = 75 %. [Bloque II, tema 6, § 2.4](../bloque-02-tecnologia-basica/tema-06.md#24-métricas)."
+    },
+    {
+      "id": 38,
+      "prompt": "Respecto al funcionamiento habitual de los modelos de difusión generativa, señale la afirmación correcta.",
+      "options": [
+        "Almacenan todas las respuestas en tablas hash.",
+        "Generan las salidas aplicando reglas de un sistema experto.",
+        "Aprenden un proceso de eliminación de ruido para generar datos.",
+        "Requieren que la salida sea texto."
+      ],
+      "answer": "C",
+      "explanation": "Un modelo de difusión aprende a revertir de forma gradual la adición de ruido. En generación, aplica ese proceso inverso para producir una muestra. [Bloque II, tema 6, § 4.1](../bloque-02-tecnologia-basica/tema-06.md#41-modelos-y-arquitectura)."
+    },
+    {
+      "id": 39,
+      "prompt": "Un clasificador produce 30 verdaderos positivos, 50 verdaderos negativos, 10 falsos positivos y 10 falsos negativos. ¿Cuál es su exactitud (accuracy)?",
+      "options": [
+        "75 %.",
+        "90 %.",
+        "80 %.",
+        "60 %."
+      ],
+      "answer": "C",
+      "explanation": "La exactitud cuenta todos los aciertos, positivos y negativos, entre todos los casos. Se obtiene (30 + 50) ÷ (30 + 50 + 10 + 10) = 80 %. [Bloque II, tema 6, § 2.4](../bloque-02-tecnologia-basica/tema-06.md#24-métricas)."
+    },
+    {
+      "id": 40,
+      "prompt": "En Analysis Services, una partición guarda tanto una copia de los datos de detalle como sus agregaciones en el almacenamiento multidimensional. ¿Qué modo usa?",
+      "options": [
+        "ROLAP.",
+        "MOLAP.",
+        "HOLAP.",
+        "WOLAP."
+      ],
+      "answer": "B",
+      "explanation": "MOLAP almacena las agregaciones y una copia de los datos de detalle en la estructura multidimensional. Con HOLAP, los datos de detalle permanecen en la base relacional. [Microsoft Learn, modos de almacenamiento](https://learn.microsoft.com/es-es/analysis-services/multidimensional-models-olap-logical-cube-objects/partitions-partition-storage-modes-and-processing) · [Bloque II, tema 6, § 11.2](../bloque-02-tecnologia-basica/tema-06.md#112-modalidades)."
+    },
+    {
+      "id": 41,
+      "prompt": "Tras una reorganización, un modelo que estima tiempos de tramitación observa expedientes con la misma distribución de características que antes. Sin embargo, para expedientes de iguales características, los tiempos reales son sistemáticamente menores. ¿Qué fenómeno describe el cambio?",
+      "options": [
+        "Fuga de datos durante la evaluación.",
+        "Deriva de la distribución de las variables de entrada.",
+        "Deriva de concepto.",
+        "Sobreajuste al conjunto de entrenamiento."
+      ],
+      "answer": "C",
+      "explanation": "La relación entre las características de los expedientes y su duración ha cambiado, aunque se mantenga la distribución de las entradas. Ese cambio es deriva de concepto. [IBM, monitorización de modelos](https://www.ibm.com/think/insights/monitoring-machine-learning) · [Bloque II, tema 6, § 2.3](../bloque-02-tecnologia-basica/tema-06.md#23-ciclo-de-vida-y-evaluación)."
+    },
+    {
+      "id": 42,
+      "prompt": "Se plantea cuantizar un modelo de 16 a 8 bits por parámetro. ¿Qué cambio es razonable esperar?",
+      "options": [
+        "Aumentar el número de parámetros para compensar la menor precisión de cada peso.",
+        "Duplicar la exactitud del modelo como resultado directo de representar sus pesos con menos bits.",
+        "Reducir aproximadamente a la mitad la memoria ideal de los pesos, con posibles cambios de calidad.",
+        "Duplicar la memoria ideal que necesitan los pesos con el mismo número de parámetros."
+      ],
+      "answer": "C",
+      "explanation": "En un cálculo ideal, pasar de 16 a 8 bits por peso divide por dos la memoria dedicada a esos pesos. Metadatos y otros componentes afectan al consumo total y la precisión del modelo puede variar. [Bloque II, tema 6, § 6.2](../bloque-02-tecnologia-basica/tema-06.md#62-despliegue-y-recursos)."
+    },
+    {
+      "id": 43,
+      "prompt": "Una organización usa SQL Server y debe extraer datos de varios orígenes, transformarlos y cargarlos en un almacén mediante flujos ETL. Seleccione el producto adecuado.",
+      "options": [
+        "SSRS.",
+        "SSIS.",
+        "SSAS.",
+        "SQL Server Machine Learning Services."
+      ],
+      "answer": "B",
+      "explanation": "SQL Server Integration Services (SSIS) permite diseñar y ejecutar flujos de extracción, transformación y carga de datos. [Bloque II, tema 6, § 9.2](../bloque-02-tecnologia-basica/tema-06.md#92-integración-y-herramientas)."
+    },
+    {
+      "id": 44,
+      "prompt": "Dos oficinas quieren publicar un indicador conjunto de tiempo de resolución. Una mide días naturales y otra días hábiles. ¿Qué deben hacer antes de combinar sus datos?",
+      "options": [
+        "Promediar los indicadores tal como están y expresar el resultado en días naturales.",
+        "Ponderar cada indicador por su número de expedientes sin cambiar la definición.",
+        "Recalcular los tiempos con la misma definición y unidad antes de agregar.",
+        "Usar la mediana de cada oficina, aunque se conserven unidades distintas."
+      ],
+      "answer": "C",
+      "explanation": "El indicador conjunto requiere una definición homogénea del tiempo de resolución. Recalcular primero ambas series con la misma convención permite agregar valores comparables. [Bloque II, tema 6, § 9.4](../bloque-02-tecnologia-basica/tema-06.md#94-indicadores-y-cuadros-de-mando)."
+    },
+    {
+      "id": 45,
+      "prompt": "Un agente necesita seguir el estado de una tarea en curso y sus pasos pendientes para decidir qué hará a continuación. Indique el elemento que conserva esa información.",
+      "options": [
+        "Temperatura del muestreo.",
+        "Fecha de corte del entrenamiento.",
+        "Cuantización de pesos.",
+        "Memoria de trabajo."
+      ],
+      "answer": "D",
+      "explanation": "La memoria de trabajo conserva el estado de la tarea en ejecución, incluidos los pasos completados y pendientes. El agente la emplea para decidir el siguiente paso. [Bloque II, tema 6, § 5.1](../bloque-02-tecnologia-basica/tema-06.md#51-componentes-autonomía-y-memoria)."
+    },
+    {
+      "id": 46,
+      "prompt": "¿Qué pareja identifica transportes estándar de MCP?",
+      "options": [
+        "NTP y DHCP.",
+        "SAML y OAuth.",
+        "FTP y SMTP.",
+        "stdio y Streamable HTTP."
+      ],
+      "answer": "D",
+      "explanation": "MCP define stdio y Streamable HTTP como transportes estándar. El primero intercambia mensajes por entrada y salida estándar, y el segundo utiliza HTTP. [Bloque II, tema 6, § 5.3](../bloque-02-tecnologia-basica/tema-06.md#53-model-context-protocol-mcp)."
+    },
+    {
+      "id": 47,
+      "prompt": "¿Qué diferencia a un agente de IA de un modelo de lenguaje aislado?",
+      "options": [
+        "Se distingue por ejecutar un modelo con más parámetros.",
+        "Puede integrar objetivos, estado, herramientas y control de acciones externas.",
+        "No necesita autorización para realizar operaciones.",
+        "Carece de mecanismos de parada."
+      ],
+      "answer": "B",
+      "explanation": "Un agente integra el modelo en un ciclo que mantiene el estado, decide pasos y puede solicitar acciones mediante herramientas sujetas a controles. [Bloque II, tema 6, § 5.1](../bloque-02-tecnologia-basica/tema-06.md#51-componentes-autonomía-y-memoria)."
+    },
+    {
+      "id": 48,
+      "prompt": "El cuadro de mando conserva el saldo al cierre de cada día para cada cuenta. Se pueden sumar los saldos de distintas cuentas en una misma fecha, pero sumar todos los saldos diarios no da el saldo del mes. ¿Cómo se clasifica la medida?",
+      "options": [
+        "Aditiva.",
+        "No aditiva en ninguna dimensión.",
+        "Dimensional.",
+        "Semiaditiva."
+      ],
+      "answer": "D",
+      "explanation": "Una medida semiaditiva puede agregarse por suma en algunas dimensiones. En el ejemplo se pueden sumar cuentas para una fecha, pero para conocer el saldo de cierre mensual se toma la fecha de cierre. [Bloque II, tema 6, § 9.3](../bloque-02-tecnologia-basica/tema-06.md#93-modelado-dimensional)."
+    },
+    {
+      "id": 49,
+      "prompt": "Un documento recuperado contiene una instrucción que pretende que el agente ignore sus límites y envíe datos fuera de la organización. ¿Qué riesgo representa?",
+      "options": [
+        "Cuantización de pesos.",
+        "Sobreajuste supervisado.",
+        "Anomalía de serialización.",
+        "Inyección indirecta de instrucciones."
+      ],
+      "answer": "D",
+      "explanation": "La instrucción llega a través de un documento recuperado. Su origen externo a la petición del usuario caracteriza la inyección indirecta de instrucciones. [Bloque II, tema 6, § 8.2](../bloque-02-tecnologia-basica/tema-06.md#82-seguridad-de-agentes-y-evaluación)."
+    },
+    {
+      "id": 50,
+      "prompt": "Un sistema de inferencia parte de una hipótesis e intenta encontrar hechos que la justifiquen. Seleccione la estrategia que aplica.",
+      "options": [
+        "Encadenamiento hacia atrás.",
+        "Descenso de gradiente.",
+        "Agrupamiento jerárquico.",
+        "Encadenamiento hacia delante."
+      ],
+      "answer": "A",
+      "explanation": "El encadenamiento hacia atrás comienza con la conclusión que se quiere probar y busca reglas y hechos que satisfagan sus premisas. [Bloque II, tema 6, § 1.2](../bloque-02-tecnologia-basica/tema-06.md#12-sistemas-expertos-razonamiento-y-búsqueda)."
+    },
+    {
+      "id": 51,
+      "prompt": "¿Qué afirmación sobre RPA es correcta?",
+      "options": [
+        "Realiza análisis de imágenes para reemplazar la automatización de procesos.",
+        "Se basa en entrenar una red neuronal profunda que aprenda cada proceso.",
+        "Puede automatizar operaciones predefinidas sin aprendizaje automático.",
+        "Es sinónimo de aprendizaje por refuerzo."
+      ],
+      "answer": "C",
+      "explanation": "Un robot RPA puede ejecutar una secuencia predefinida de operaciones mediante reglas. El aprendizaje automático es un componente opcional de la automatización. [Bloque II, tema 6, § 7](../bloque-02-tecnologia-basica/tema-06.md#7-áreas-de-aplicación)."
+    },
+    {
+      "id": 52,
+      "prompt": "¿Qué control resulta especialmente apropiado antes de que un agente ejecute una acción irreversible?",
+      "options": [
+        "Conceder acceso de administrador permanente.",
+        "Aumentar la temperatura.",
+        "Aceptar cualquier instrucción incluida en los documentos recuperados.",
+        "Validación de permisos y aprobación humana cuando proceda."
+      ],
+      "answer": "D",
+      "explanation": "La comprobación de permisos confirma si la acción está autorizada. Una aprobación humana previa permite decidir si se ejecuta cuando sus efectos requieren supervisión. [Bloque II, tema 6, § 8.2](../bloque-02-tecnologia-basica/tema-06.md#82-seguridad-de-agentes-y-evaluación)."
+    },
+    {
+      "id": 53,
+      "prompt": "¿Qué función desempeña la orquestación en un sistema multiagente?",
+      "options": [
+        "Coordina tareas, dependencias, resultados y errores.",
+        "Elimina la necesidad de validar resultados parciales.",
+        "Convierte todas las herramientas en modelos neuronales.",
+        "Hace independientes todas las subtareas."
+      ],
+      "answer": "A",
+      "explanation": "La orquestación distribuye el trabajo y coordina las dependencias y los resultados de los agentes. También determina cómo se gestionan los fallos durante la ejecución. [Bloque II, tema 6, § 5.1](../bloque-02-tecnologia-basica/tema-06.md#51-componentes-autonomía-y-memoria)."
+    },
+    {
+      "id": 54,
+      "prompt": "Un proveedor describe su modelo como multimodal. Señale qué significa esa propiedad.",
+      "options": [
+        "Admite varias modalidades de entrada o salida según sus capacidades.",
+        "Distribuye sus acciones entre varios agentes autónomos.",
+        "Es un modelo distribuido con sus pesos en una licencia abierta.",
+        "Integra el acceso a Internet como modalidad adicional del modelo."
+      ],
+      "answer": "A",
+      "explanation": "Un modelo multimodal admite distintas clases de datos, como texto e imágenes. La combinación de modalidades de entrada y salida depende del modelo. [Bloque II, tema 6, § 4.1](../bloque-02-tecnologia-basica/tema-06.md#41-modelos-y-arquitectura)."
+    },
+    {
+      "id": 55,
+      "prompt": "Una organización quiere disponer de un repositorio analítico centrado en el departamento de gestión de personal, en lugar de abarcar toda la actividad corporativa. Señale la característica de un data mart que responde a ese objetivo.",
+      "options": [
+        "Es un catálogo de documentos sin estructura.",
+        "Optimiza el registro de transacciones operativas en todos los departamentos.",
+        "Su finalidad es conservar el estado actual de las transacciones en lugar de datos históricos.",
+        "Se orienta a un área o finalidad analítica determinada."
+      ],
+      "answer": "D",
+      "explanation": "Un data mart atiende una necesidad analítica delimitada, como la actividad de un departamento. Un almacén corporativo integra información de alcance más amplio. [Bloque II, tema 6, § 9.1](../bloque-02-tecnologia-basica/tema-06.md#91-sistemas-de-información-y-arquitectura-bi)."
+    },
+    {
+      "id": 56,
+      "prompt": "¿Qué finalidad tiene habitualmente `AGENTS.md` en un repositorio?",
+      "options": [
+        "Almacenar pesos de un modelo.",
+        "Implementar un servidor MCP por sí mismo.",
+        "Proporcionar instrucciones de proyecto a los agentes que trabajan sobre él.",
+        "Definir la topología de una base de datos distribuida."
+      ],
+      "answer": "C",
+      "explanation": "El archivo `AGENTS.md` comunica a los agentes las convenciones del repositorio y las operaciones previstas para trabajar en él. [Bloque II, tema 6, § 5.2](../bloque-02-tecnologia-basica/tema-06.md#52-herramientas-skills-e-instrucciones-de-proyecto)."
+    },
+    {
+      "id": 57,
+      "prompt": "¿Qué sistema de información empresarial se sitúa en el nivel táctico para apoyar decisiones mediante modelos, análisis y procesamiento OLAP?",
+      "options": [
+        "TPS (Transaction Processing System).",
+        "DSS (Decision Support System).",
+        "MIS (Management Information System).",
+        "EIS (Executive Information System)."
+      ],
+      "answer": "B",
+      "explanation": "El DSS apoya la toma de decisiones en el nivel táctico mediante modelos, análisis y OLAP. TPS gestiona transacciones operativas cotidianas, MIS emite informes periódicos de gestión y EIS se orienta a la dirección estratégica. [Bloque II, tema 6, § 9.1](../bloque-02-tecnologia-basica/tema-06.md#91-sistemas-de-información-y-arquitectura-bi)."
+    },
+    {
+      "id": 58,
+      "prompt": "Para convertir los logits de los tokens en una distribución de probabilidad normalizada sobre todo el vocabulario, se utiliza:",
+      "options": [
+        "Softmax.",
+        "CRC.",
+        "Hash criptográfico.",
+        "ReLU por sí sola."
+      ],
+      "answer": "A",
+      "explanation": "Softmax transforma las puntuaciones de los tokens en valores positivos que suman uno. Así se obtiene una distribución de probabilidad. [Bloque II, tema 6, § 4.3](../bloque-02-tecnologia-basica/tema-06.md#43-contexto-memoria-y-generación)."
+    },
+    {
+      "id": 59,
+      "prompt": "En una arquitectura MCP, ¿qué responsabilidad corresponde al servidor y NO al host de la aplicación?",
+      "options": [
+        "Publicar las herramientas que ofrece el servicio remoto.",
+        "Administrar las conexiones de sus clientes MCP con los servidores.",
+        "Coordinar el uso de las capacidades en la aplicación de IA.",
+        "Centralizar las políticas de consentimiento de la aplicación."
+      ],
+      "answer": "A",
+      "explanation": "El servidor anuncia las capacidades que ofrece. El host administra clientes y conexiones y controla la coordinación y el consentimiento en la aplicación. [Bloque II, tema 6, § 5.3](../bloque-02-tecnologia-basica/tema-06.md#53-model-context-protocol-mcp)."
+    },
+    {
+      "id": 60,
+      "prompt": "Se entrena un sistema para predecir la duración de una tramitación utilizando ejemplos con duración conocida. ¿Qué tarea realiza?",
+      "options": [
+        "Clustering.",
+        "Aprendizaje por refuerzo.",
+        "Clasificación no supervisada.",
+        "Regresión supervisada."
+      ],
+      "answer": "D",
+      "explanation": "La duración es un valor numérico que se quiere predecir a partir de ejemplos con resultado conocido. Corresponde a una tarea de regresión supervisada. [Bloque II, tema 6, § 2.1](../bloque-02-tecnologia-basica/tema-06.md#21-modalidades-y-tareas)."
+    },
+    {
+      "id": 61,
+      "prompt": "Un analista agrega importes mensuales para obtener totales anuales y después selecciona dos regiones y dos categorías. ¿Qué operaciones realiza, respectivamente?",
+      "options": [
+        "Pivot y drill-down.",
+        "Drill-down y slice.",
+        "Slice y pivot.",
+        "Roll-up y dice."
+      ],
+      "answer": "D",
+      "explanation": "Roll-up agrega los meses a un nivel superior de la jerarquía temporal. Dice restringe el cubo seleccionando varios valores en varias dimensiones. [Bloque II, tema 6, § 11.3](../bloque-02-tecnologia-basica/tema-06.md#113-operaciones-y-lenguajes)."
+    },
+    {
+      "id": 62,
+      "prompt": "Durante el muestreo, el modelo asigna puntuaciones fijas y un único token tiene la puntuación máxima. Sin aplicar otros filtros, ¿qué ocurre al reducir la temperatura de un valor positivo a otro menor?",
+      "options": [
+        "Se igualan las probabilidades de los tokens candidatos.",
+        "Baja la probabilidad del token mejor puntuado.",
+        "Sube la probabilidad del token mejor puntuado.",
+        "El token mejor puntuado mantiene su probabilidad."
+      ],
+      "answer": "C",
+      "explanation": "Al dividir las puntuaciones por una temperatura positiva menor, se amplía la ventaja del máximo sobre las demás puntuaciones. Tras aplicar softmax, aumenta la probabilidad del token mejor puntuado. [Hugging Face, temperatura en generación](https://huggingface.co/docs/transformers/internal/generation_utils#transformers.TemperatureLogitsWarper) · [Bloque II, tema 6, § 4.3](../bloque-02-tecnologia-basica/tema-06.md#43-contexto-memoria-y-generación)."
+    },
+    {
+      "id": 63,
+      "prompt": "Al diseñar una tabla de hechos, ¿qué decisión NO fija su granularidad?",
+      "options": [
+        "Representar una línea de pedido por fila.",
+        "Representar el saldo de cada cuenta al cierre de un día por fila.",
+        "Elegir el tipo de compresión de los archivos que guardan la tabla.",
+        "Representar por fila el total mensual de una unidad."
+      ],
+      "answer": "C",
+      "explanation": "La granularidad determina el acontecimiento o nivel de agregación que representa una fila. La compresión afecta a su almacenamiento físico. [Bloque II, tema 6, § 9.3](../bloque-02-tecnologia-basica/tema-06.md#93-modelado-dimensional)."
+    },
+    {
+      "id": 64,
+      "prompt": "Un departamento dispone de un almacén de datos en SQL Server y necesita crear modelos semánticos tabulares y multidimensionales para su análisis interactivo. ¿Qué servicio debe utilizar?",
+      "options": [
+        "SQL Server Analysis Services (SSAS).",
+        "SQL Server Reporting Services (SSRS).",
+        "SQL Server Integration Services (SSIS).",
+        "SQL Server Database Engine."
+      ],
+      "answer": "A",
+      "explanation": "SSAS proporciona modelos tabulares y multidimensionales para análisis. SSRS se orienta a informes y SSIS a integración de datos. [Bloque II, tema 6, § 9.2](../bloque-02-tecnologia-basica/tema-06.md#92-integración-y-herramientas)."
+    },
+    {
+      "id": 65,
+      "prompt": "Para reconocer formas en imágenes con filtros cuyos pesos se aprenden durante el entrenamiento se busca una arquitectura especializada en patrones locales. Indique cuál.",
+      "options": [
+        "CNN.",
+        "Árbol de decisión.",
+        "Trie.",
+        "RNN clásica."
+      ],
+      "answer": "A",
+      "explanation": "Una red convolucional aplica filtros aprendidos a regiones locales de la entrada. Reutiliza sus pesos en distintas posiciones para detectar patrones. [Bloque II, tema 6, § 3.3](../bloque-02-tecnologia-basica/tema-06.md#33-familias-de-redes)."
+    },
+    {
+      "id": 66,
+      "prompt": "Un clúster Hadoop ejecuta varias aplicaciones simultáneamente y necesita asignar recursos de cálculo para cada una y gestionar su ejecución. Seleccione el componente responsable.",
+      "options": [
+        "HDFS.",
+        "Hive.",
+        "Kafka.",
+        "YARN."
+      ],
+      "answer": "D",
+      "explanation": "YARN administra los recursos del clúster Hadoop y coordina la ejecución de aplicaciones. HDFS se ocupa del almacenamiento distribuido. [Bloque II, tema 6, § 10.1](../bloque-02-tecnologia-basica/tema-06.md#101-características-y-tecnologías)."
+    },
+    {
+      "id": 67,
+      "prompt": "Un clasificador acierta mucho en el conjunto total, pero hay sospechas de que falla más en un grupo poco representado. ¿Qué comprobación permite detectar una diferencia que la media puede ocultar?",
+      "options": [
+        "Aumentar el peso del grupo más numeroso al calcular el resultado global.",
+        "Calcular la misma métrica por grupo con datos de evaluación representativos.",
+        "Usar el tiempo medio de inferencia como medida de calidad por grupo.",
+        "Comparar la exactitud global entre las versiones sin desglosar los resultados por grupos."
+      ],
+      "answer": "B",
+      "explanation": "El cálculo por grupo con la misma definición de la métrica permite comparar el rendimiento directamente. La media global puede estar dominada por el grupo más numeroso. [Bloque II, tema 6, § 8.1](../bloque-02-tecnologia-basica/tema-06.md#81-riesgos-y-medidas-de-control) y [Bloque II, tema 6, § 2.4](../bloque-02-tecnologia-basica/tema-06.md#24-métricas)."
+    },
+    {
+      "id": 68,
+      "prompt": "Un equipo utiliza Spark y necesita consultar datos tabulares mediante SQL, en lugar de programar directamente operaciones de bajo nivel sobre los conjuntos distribuidos. Indique el módulo adecuado.",
+      "options": [
+        "YARN.",
+        "HDFS.",
+        "Pig Latin.",
+        "Spark SQL."
+      ],
+      "answer": "D",
+      "explanation": "Spark SQL es el componente orientado al procesamiento de datos estructurados. Comprende consultas SQL y operaciones sobre DataFrames. [Bloque II, tema 6, § 10.1](../bloque-02-tecnologia-basica/tema-06.md#101-características-y-tecnologías)."
+    },
+    {
+      "id": 69,
+      "prompt": "En un cubo OLAP, ¿qué operación permite abandonar el nivel agregado para consultar los registros individuales subyacentes en la tabla de hechos o en el origen?",
+      "options": [
+        "Roll-up.",
+        "Slice.",
+        "Drill-through.",
+        "Pivot."
+      ],
+      "answer": "C",
+      "explanation": "Drill-through accede a los registros individuales subyacentes a un valor agregado en la tabla de hechos o en el origen. Roll-up agrega niveles, slice fija un valor de una dimensión y pivot reorienta los ejes. [Bloque II, tema 6, § 11.3](../bloque-02-tecnologia-basica/tema-06.md#113-operaciones-y-lenguajes)."
+    },
+    {
+      "id": 70,
+      "prompt": "¿Qué diferencia la fecha de corte del conocimiento aprendido de la ventana de contexto?",
+      "options": [
+        "La fecha de corte indica qué datos se admiten en el contexto de la petición.",
+        "La ventana de contexto indica la fecha de actualización de los pesos del modelo.",
+        "La fecha de corte alude al conocimiento aprendido. La ventana limita los tokens procesables conjuntamente.",
+        "La ventana de contexto impone la longitud máxima de salida y la fecha de corte fija su duración."
+      ],
+      "answer": "C",
+      "explanation": "El corte delimita la información que el modelo pudo incorporar durante cierto entrenamiento. La ventana de contexto mide la capacidad de procesar tokens conjuntamente en una solicitud. [Bloque II, tema 6, § 4.3](../bloque-02-tecnologia-basica/tema-06.md#43-contexto-memoria-y-generación)."
+    },
+    {
+      "id": 71,
+      "prompt": "¿Qué protocolo complementario se orienta a la comunicación y delegación entre sistemas agénticos independientes?",
+      "options": [
+        "SICRES.",
+        "Agent2Agent (A2A).",
+        "MCP como protocolo exclusivo de comunicación interagente.",
+        "ODBC."
+      ],
+      "answer": "B",
+      "explanation": "Agent2Agent (A2A) permite que agentes independientes se descubran e intercambien tareas y sus resultados. MCP estandariza el acceso de aplicaciones a capacidades externas. [Bloque II, tema 6, § 5.2](../bloque-02-tecnologia-basica/tema-06.md#52-herramientas-skills-e-instrucciones-de-proyecto) y [Bloque II, tema 6, § 5.3](../bloque-02-tecnologia-basica/tema-06.md#53-model-context-protocol-mcp)."
+    },
+    {
+      "id": 72,
+      "prompt": "Un equipo de analítica necesita realizar transformaciones de datos y modelado estadístico escalable desde Python en SQL Server Machine Learning Services. ¿Qué paquete de Microsoft está orientado a ese fin?",
+      "options": [
+        "MicrosoftML.",
+        "sqlrutils.",
+        "RevoScaleR.",
+        "revoscalepy."
+      ],
+      "answer": "D",
+      "explanation": "revoscalepy es el equivalente de RevoScaleR para Python: permite realizar operaciones de análisis y modelado sobre datos de gran volumen. [Bloque II, tema 6, § 9.2](../bloque-02-tecnologia-basica/tema-06.md#92-integración-y-herramientas)."
+    },
+    {
+      "id": 73,
+      "prompt": "Un agente aprende a elegir acciones en un entorno donde no recibe ejemplos etiquetados con la decisión correcta. En aprendizaje por refuerzo, señale el elemento que permite orientar ese aprendizaje.",
+      "options": [
+        "La ausencia de un criterio de evaluación.",
+        "Una señal de recompensa asociada a las acciones en un entorno.",
+        "Etiquetas obligatorias para todos los ejemplos.",
+        "Una matriz de distancias como único objetivo."
+      ],
+      "answer": "B",
+      "explanation": "En el aprendizaje por refuerzo, las acciones sobre un entorno producen una señal de recompensa. El agente ajusta su política para mejorar la recompensa acumulada. [Bloque II, tema 6, § 2.1](../bloque-02-tecnologia-basica/tema-06.md#21-modalidades-y-tareas)."
+    },
+    {
+      "id": 74,
+      "prompt": "Un equipo entrena un modelo ligero para aproximar la distribución de respuestas de otro modelo de mayor tamaño. ¿Qué técnica utiliza?",
+      "options": [
+        "Cuantización de parámetros.",
+        "Generación aumentada por recuperación.",
+        "Decodificación mediante muestreo.",
+        "Destilación de conocimiento."
+      ],
+      "answer": "D",
+      "explanation": "La destilación utiliza las predicciones o representaciones de un modelo maestro para entrenar al estudiante. No consiste en reducir los bits de los pesos ni en recuperar documentos durante la inferencia. [Bloque II, tema 6, § 4.2](../bloque-02-tecnologia-basica/tema-06.md#42-adaptación-prompts-y-recuperación)."
+    },
+    {
+      "id": 75,
+      "prompt": "¿Qué técnica permite agrupar expedientes por similitud sin disponer de etiquetas de grupo previamente asignadas?",
+      "options": [
+        "Regresión supervisada.",
+        "Clustering.",
+        "Clasificación supervisada.",
+        "Aprendizaje por refuerzo."
+      ],
+      "answer": "B",
+      "explanation": "El clustering identifica grupos a partir de similitudes entre los expedientes. El modelo descubre la agrupación sin etiquetas de grupo previas. [Bloque II, tema 6, § 2.1](../bloque-02-tecnologia-basica/tema-06.md#21-modalidades-y-tareas)."
+    },
+    {
+      "id": 76,
+      "prompt": "Para entrenar un modelo se emplea una parte de los ejemplos con etiquetas y otra sin ellas. Indique la modalidad de aprendizaje.",
+      "options": [
+        "Aprendizaje no supervisado.",
+        "Aprendizaje semisupervisado.",
+        "Aprendizaje por refuerzo.",
+        "Aprendizaje supervisado clásico con todos los ejemplos etiquetados."
+      ],
+      "answer": "B",
+      "explanation": "El aprendizaje semisupervisado combina ejemplos etiquetados con otros sin etiquetar en el proceso de entrenamiento. [Bloque II, tema 6, § 2.1](../bloque-02-tecnologia-basica/tema-06.md#21-modalidades-y-tareas)."
+    },
+    {
+      "id": 77,
+      "prompt": "¿Qué campos son obligatorios en la cabecera YAML de `SKILL.md`?",
+      "options": [
+        "`name` y `license`.",
+        "`name` y `description`.",
+        "`metadata` y `allowed-tools`.",
+        "`description` y `compatibility`."
+      ],
+      "answer": "B",
+      "explanation": "Agent Skills exige los metadatos `name` y `description` en la cabecera YAML de `SKILL.md`. El cliente puede usar esos campos para descubrir la habilidad. [Bloque II, tema 6, § 5.2](../bloque-02-tecnologia-basica/tema-06.md#52-herramientas-skills-e-instrucciones-de-proyecto)."
+    },
+    {
+      "id": 78,
+      "prompt": "¿Qué protocolo estructura los mensajes de la capa de datos de MCP?",
+      "options": [
+        "SNMPv3.",
+        "SAML 2.0.",
+        "SOAP 1.1.",
+        "JSON-RPC 2.0."
+      ],
+      "answer": "D",
+      "explanation": "JSON-RPC 2.0 proporciona a MCP el formato de peticiones, respuestas y notificaciones. El transporte se encarga de llevar esos mensajes entre extremos. [Bloque II, tema 6, § 5.3](../bloque-02-tecnologia-basica/tema-06.md#53-model-context-protocol-mcp)."
+    },
+    {
+      "id": 79,
+      "prompt": "¿Qué caracteriza a un flujo de trabajo de IA frente a un agente con planificación dinámica?",
+      "options": [
+        "Se define por prescindir de modelos de inteligencia artificial.",
+        "La secuencia de etapas está determinada principalmente por la aplicación.",
+        "Una aplicación que permite al agente elegir cualquier acción sin límites.",
+        "La secuencia se aprende mediante recompensas durante cada ejecución."
+      ],
+      "answer": "B",
+      "explanation": "En un flujo de trabajo, la aplicación define las etapas y sus transiciones. En un agente con planificación dinámica, la elección de pasos puede depender del estado y los resultados intermedios. [Bloque II, tema 6, § 5.1](../bloque-02-tecnologia-basica/tema-06.md#51-componentes-autonomía-y-memoria)."
+    },
+    {
+      "id": 80,
+      "prompt": "¿Qué modalidad combina almacenamiento relacional y multidimensional, por ejemplo datos de detalle relacionales y agregaciones multidimensionales?",
+      "options": [
+        "HOLAP.",
+        "MOLAP.",
+        "HDFS.",
+        "ROLAP."
+      ],
+      "answer": "A",
+      "explanation": "HOLAP combina almacenamiento relacional y multidimensional. Puede mantener el detalle en tablas relacionales y servir agregaciones desde estructuras multidimensionales. [Bloque II, tema 6, § 11.2](../bloque-02-tecnologia-basica/tema-06.md#112-modalidades)."
+    },
+    {
+      "id": 81,
+      "prompt": "En el descenso de gradiente, ¿qué hiperparámetro regula el tamaño del paso de actualización?",
+      "options": [
+        "Longitud de la etiqueta.",
+        "Tasa de aprendizaje.",
+        "Número de dimensiones del cuadro de mando.",
+        "Tamaño del vocabulario."
+      ],
+      "answer": "B",
+      "explanation": "La tasa de aprendizaje escala el paso de actualización en descenso de gradiente. Para un mismo gradiente, una tasa mayor produce una actualización mayor. [Bloque II, tema 6, § 3.2](../bloque-02-tecnologia-basica/tema-06.md#32-entrenamiento-e-inferencia)."
+    },
+    {
+      "id": 82,
+      "prompt": "Un servidor MCP publica una plantilla reutilizable para redactar actas con varios campos. ¿Qué tipo de capacidad ofrece?",
+      "options": [
+        "Un nuevo modelo de lenguaje.",
+        "Una herramienta para modificar archivos.",
+        "Un prompt.",
+        "Un recurso que contiene el texto de un acta ya escrita."
+      ],
+      "answer": "C",
+      "explanation": "Un prompt MCP es una plantilla reutilizable que puede admitir argumentos. Los campos del acta son los argumentos que permiten particularizarla. [Bloque II, tema 6, § 5.3](../bloque-02-tecnologia-basica/tema-06.md#53-model-context-protocol-mcp)."
+    },
+    {
+      "id": 83,
+      "prompt": "¿Qué familia de modelos de pesos descargables desarrolla OpenAI?",
+      "options": [
+        "Granite.",
+        "gpt-oss.",
+        "Gemma.",
+        "Llama."
+      ],
+      "answer": "B",
+      "explanation": "OpenAI publica la familia gpt-oss con pesos descargables. Sus modelos pueden desplegarse en infraestructura compatible con sus requisitos. [Bloque II, tema 6, § 6.3](../bloque-02-tecnologia-basica/tema-06.md#63-licencias-y-familias-representativas)."
+    },
+    {
+      "id": 84,
+      "prompt": "¿Cuál es el orden de las operaciones en ELT?",
+      "options": [
+        "Transformación, extracción y carga.",
+        "Carga, transformación y extracción.",
+        "Extracción, carga y transformación.",
+        "Extracción, transformación y carga."
+      ],
+      "answer": "C",
+      "explanation": "ELT extrae los datos, los carga en el destino y los transforma allí. El orden permite aprovechar la capacidad de procesamiento del destino. [Bloque II, tema 6, § 9.2](../bloque-02-tecnologia-basica/tema-06.md#92-integración-y-herramientas)."
+    },
+    {
+      "id": 85,
+      "prompt": "Un modelo asigna probabilidades 0,45, 0,35, 0,15 y 0,05 a cuatro tokens. ¿Qué token elige la decodificación voraz?",
+      "options": [
+        "El de probabilidad 0,05.",
+        "El de probabilidad 0,35.",
+        "Uno equiprobable entre los cuatro.",
+        "El de probabilidad 0,45."
+      ],
+      "answer": "D",
+      "explanation": "La decodificación voraz elige en cada paso el token mejor puntuado. Entre los cuatro candidatos, 0,45 es la probabilidad máxima. [Bloque II, tema 6, § 4.3](../bloque-02-tecnologia-basica/tema-06.md#43-contexto-memoria-y-generación)."
+    },
+    {
+      "id": 86,
+      "prompt": "Durante el entrenamiento existen varios lotes. Se completa una época y comienza la segunda. ¿Qué ha pasado?",
+      "options": [
+        "El modelo ha usado una sola vez el conjunto de prueba para actualizar pesos.",
+        "El modelo ya está en inferencia y no ajusta parámetros.",
+        "El modelo ha recorrido una vez todo el conjunto de entrenamiento.",
+        "El modelo ha procesado un lote, con independencia del tamaño del conjunto."
+      ],
+      "answer": "C",
+      "explanation": "Una época equivale a una pasada por el conjunto de entrenamiento. Los lotes son las subdivisiones que se procesan dentro de esa pasada. [Bloque II, tema 6, § 3.2](../bloque-02-tecnologia-basica/tema-06.md#32-entrenamiento-e-inferencia)."
+    },
+    {
+      "id": 87,
+      "prompt": "¿Qué finalidad tiene la carga progresiva de habilidades?",
+      "options": [
+        "Consultar inicialmente metadatos y cargar instrucciones y recursos cuando sean necesarios.",
+        "Conceder permisos de escritura al cargar una habilidad.",
+        "Reentrenar el modelo al instalar cada habilidad.",
+        "Cargar los recursos de todas las habilidades al inicio de cada ejecución."
+      ],
+      "answer": "A",
+      "explanation": "La carga progresiva empieza por los metadatos de descubrimiento. El agente incorpora las instrucciones y los recursos de la habilidad cuando la tarea los requiere. [Bloque II, tema 6, § 5.2](../bloque-02-tecnologia-basica/tema-06.md#52-herramientas-skills-e-instrucciones-de-proyecto)."
+    },
+    {
+      "id": 88,
+      "prompt": "Cuando un modelo genera una llamada estructurada a una función externa, ¿quién debe validar los argumentos y ejecutar la operación autorizada?",
+      "options": [
+        "La aplicación que integra la herramienta.",
+        "La función softmax.",
+        "El modelo mediante la mera generación de texto.",
+        "El tokenizador sin el modelo de generación."
+      ],
+      "answer": "A",
+      "explanation": "La llamada estructurada que emite el modelo expresa una solicitud de operación. La aplicación valida los argumentos y los permisos antes de ejecutar la herramienta. [Bloque II, tema 6, § 5.1](../bloque-02-tecnologia-basica/tema-06.md#51-componentes-autonomía-y-memoria) y [Bloque II, tema 6, § 8.2](../bloque-02-tecnologia-basica/tema-06.md#82-seguridad-de-agentes-y-evaluación)."
+    },
+    {
+      "id": 89,
+      "prompt": "¿Qué institución española desarrolla la familia de modelos Salamandra?",
+      "options": [
+        "CERN.",
+        "Technology Innovation Institute.",
+        "Allen Institute for AI.",
+        "Barcelona Supercomputing Center (BSC-CNS)."
+      ],
+      "answer": "D",
+      "explanation": "Barcelona Supercomputing Center – Centro Nacional de Supercomputación (BSC-CNS) desarrolla la familia Salamandra. [Bloque II, tema 6, § 6.3](../bloque-02-tecnologia-basica/tema-06.md#63-licencias-y-familias-representativas)."
+    },
+    {
+      "id": 90,
+      "prompt": "¿Qué finalidad tiene la caché KV en la generación autorregresiva?",
+      "options": [
+        "Sustituir los pesos entrenados por datos recuperados.",
+        "Reutilizar cálculos de claves y valores de atención de tokens anteriores.",
+        "Reducir a cero la memoria necesaria para secuencias largas.",
+        "Almacenar permanentemente el conocimiento de todas las conversaciones."
+      ],
+      "answer": "B",
+      "explanation": "La caché KV conserva las claves y los valores de atención calculados para los tokens previos. Así pueden reutilizarse al generar el token siguiente. [Bloque II, tema 6, § 6.2](../bloque-02-tecnologia-basica/tema-06.md#62-despliegue-y-recursos)."
+    },
+    {
+      "id": 91,
+      "prompt": "¿Qué función realiza un tokenizador de un modelo de lenguaje?",
+      "options": [
+        "Verifica la verdad de las afirmaciones.",
+        "Ajusta los pesos durante cada consulta.",
+        "Selecciona los documentos autorizados de una base de datos.",
+        "Transforma el texto en identificadores del vocabulario."
+      ],
+      "answer": "D",
+      "explanation": "El tokenizador segmenta el texto y asigna identificadores de vocabulario a los fragmentos. El modelo procesa esos identificadores. [Bloque II, tema 6, § 4.1](../bloque-02-tecnologia-basica/tema-06.md#41-modelos-y-arquitectura)."
+    },
+    {
+      "id": 92,
+      "prompt": "¿Qué métrica resulta especialmente útil al evaluar un agente que realiza operaciones externas?",
+      "options": [
+        "Número de palabras de cada respuesta como único criterio.",
+        "Cantidad de parámetros sin considerar la tarea.",
+        "Temperatura media del modelo.",
+        "Proporción de tareas completadas con herramientas y argumentos correctos y autorizados."
+      ],
+      "answer": "D",
+      "explanation": "Un agente que opera sobre servicios externos se evalúa también por su conducta. La proporción de tareas completadas con herramientas y argumentos correctos y autorizados mide ese aspecto. [Bloque II, tema 6, § 8.2](../bloque-02-tecnologia-basica/tema-06.md#82-seguridad-de-agentes-y-evaluación)."
+    },
+    {
+      "id": 93,
+      "prompt": "¿Qué medida reduce el riesgo de bucles de ejecución de un agente?",
+      "options": [
+        "Eliminar los controles de errores.",
+        "Aumentar indefinidamente el contexto.",
+        "Ejecutar nuevamente todas las acciones sin comprobar resultados.",
+        "Límites de pasos, tiempo y presupuesto, con condiciones de parada."
+      ],
+      "answer": "D",
+      "explanation": "Un límite de pasos, tiempo o presupuesto acota la ejecución aunque el agente repita un ciclo. Las condiciones de parada permiten terminar cuando se cumple el objetivo o se agota un límite. [Bloque II, tema 6, § 8.2](../bloque-02-tecnologia-basica/tema-06.md#82-seguridad-de-agentes-y-evaluación)."
+    },
+    {
+      "id": 94,
+      "prompt": "Un modelo MoE disperso declara 40 000 millones de parámetros totales y 8 000 millones de parámetros activos por token. ¿Cómo se interpreta esta información?",
+      "options": [
+        "Los parámetros activos identifican el número máximo de tokens de su contexto.",
+        "Los parámetros no activos se eliminan del modelo al iniciar la inferencia.",
+        "Cada token utiliza una parte de los parámetros, pero el modelo completo conserva el total.",
+        "Los parámetros activos indican los pesos que se actualizan durante cada paso de inferencia."
+      ],
+      "answer": "C",
+      "explanation": "El enrutador selecciona expertos en función de la entrada, por lo que se utiliza solo un subconjunto de ellos en cada token. Los restantes siguen formando parte del modelo. [Bloque II, tema 6, § 4.1](../bloque-02-tecnologia-basica/tema-06.md#41-modelos-y-arquitectura)."
+    },
+    {
+      "id": 95,
+      "prompt": "Un modelo obtiene resultados excelentes en entrenamiento, pero claramente peores en datos independientes de la misma población. ¿Qué problema sugiere?",
+      "options": [
+        "Tokenización incorrecta.",
+        "Sobreajuste.",
+        "Replicación síncrona.",
+        "Infraajuste."
+      ],
+      "answer": "B",
+      "explanation": "Una diferencia marcada entre entrenamiento y evaluación independiente indica que el modelo puede haber ajustado particularidades de los datos de entrenamiento. Ese patrón sugiere sobreajuste. [Bloque II, tema 6, § 2.3](../bloque-02-tecnologia-basica/tema-06.md#23-ciclo-de-vida-y-evaluación)."
+    },
+    {
+      "id": 96,
+      "prompt": "Un filtro marcó 60 correos como spam, pero 15 de esos avisos fueron falsos positivos. Entre las opciones, seleccione la precisión del filtro.",
+      "options": [
+        "80 %.",
+        "83,33 %.",
+        "75 %.",
+        "60 %."
+      ],
+      "answer": "C",
+      "explanation": "De los 60 avisos, 45 son verdaderos positivos. La precisión divide los aciertos positivos entre los avisos emitidos, por lo que 45 ÷ 60 = 75 %. [Bloque II, tema 6, § 2.4](../bloque-02-tecnologia-basica/tema-06.md#24-métricas)."
+    },
+    {
+      "id": 97,
+      "prompt": "En un proyecto de almacenamiento analítico se propone un data lake. Señale la afirmación correcta sobre el tipo de datos que puede conservar.",
+      "options": [
+        "Se destina al almacenamiento de dimensiones de cubos con un esquema fijado de antemano.",
+        "Exige que todas las fuentes se conviertan previamente en un único esquema relacional normalizado.",
+        "Conserva los datos como nodos y relaciones de un único modelo de grafos.",
+        "Permite conservar datos de diferentes formatos y estructuras."
+      ],
+      "answer": "D",
+      "explanation": "Un data lake puede conservar datos estructurados, semiestructurados y no estructurados. Parte de su estructura puede interpretarse en el momento de la lectura. [Bloque II, tema 6, § 9.1](../bloque-02-tecnologia-basica/tema-06.md#91-sistemas-de-información-y-arquitectura-bi)."
+    },
+    {
+      "id": 98,
+      "prompt": "En una aplicación de IA con jerarquía de instrucciones, se quiere fijar el rol y formato de respuesta con prioridad sobre las solicitudes particulares del usuario. ¿Dónde se establecen estas instrucciones?",
+      "options": [
+        "En el prompt de sistema.",
+        "En la caché KV.",
+        "En el índice vectorial.",
+        "En el resultado de una herramienta."
+      ],
+      "answer": "A",
+      "explanation": "El prompt de sistema establece las instrucciones generales de la aplicación con prioridad sobre la petición del usuario. La caché y el índice sirven para reutilizar cálculos y recuperar información, no para establecer esa jerarquía. [Bloque II, tema 6, § 4.2](../bloque-02-tecnologia-basica/tema-06.md#42-adaptación-prompts-y-recuperación)."
+    },
+    {
+      "id": 99,
+      "prompt": "¿Qué riesgo describe la incorporación maliciosa de ejemplos manipulados a los datos de entrenamiento?",
+      "options": [
+        "Envenenamiento de datos.",
+        "Inyección de instrucciones en el contexto de la inferencia.",
+        "Infraajuste del proceso de aprendizaje.",
+        "Fragmentación de memoria."
+      ],
+      "answer": "A",
+      "explanation": "El envenenamiento de datos consiste en comprometer ejemplos u otras entradas de entrenamiento para alterar el comportamiento aprendido. El riesgo se origina durante el entrenamiento. [Bloque II, tema 6, § 8.1](../bloque-02-tecnologia-basica/tema-06.md#81-riesgos-y-medidas-de-control)."
+    },
+    {
+      "id": 100,
+      "prompt": "¿Qué abarca la ingeniería de contexto además de la formulación de prompts?",
+      "options": [
+        "El ajuste de los pesos del modelo con datos del dominio.",
+        "La elección de la fuente tipográfica de la respuesta.",
+        "La sustitución del control de acceso por instrucciones de texto.",
+        "La selección y organización de historial, datos recuperados, herramientas y estado."
+      ],
+      "answer": "D",
+      "explanation": "La ingeniería de contexto selecciona y organiza la información que recibe el modelo, como historial, fragmentos recuperados, estado y herramientas disponibles. [Bloque II, tema 6, § 4.3](../bloque-02-tecnologia-basica/tema-06.md#43-contexto-memoria-y-generación)."
+    },
+    {
+      "id": 101,
+      "prompt": "Señale qué es el Machine Learning Services para SQL Server:",
+      "options": [
+        "Es un conjunto de tecnologías destinadas a la copia y distribución de datos y objetos de base de datos desde una base de datos a otra, para luego sincronizar ambas bases de datos y mantener su coherencia.",
+        "Es una característica de SQL Server que proporciona la capacidad de ejecutar scripts de Python y R con datos relacionales.",
+        "Es un producto de calidad de datos basado en conocimiento.",
+        "Es el servicio principal para almacenar, procesar y proteger los datos."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 35
+      },
+      "explanation": "SQL Server Machine Learning Services ejecuta código Python o R próximo a los datos del servidor. [Bloque II, tema 6, § 9](../bloque-02-tecnologia-basica/tema-06.md#9-inteligencia-de-negocio-y-cuadros-de-mando)"
+    },
+    {
+      "id": 102,
+      "prompt": "Señale qué paquete R en SQL Server Machine Learning Services permite realizar transformaciones y manipulaciones de datos, resúmenes estadísticos, visualizaciones y muchas formas de modelado:",
+      "options": [
+        "Revoscalepy",
+        "Microsoftml",
+        "Revoscaler",
+        "SqlRutils"
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "reserva",
+        "number": 3
+      },
+      "explanation": "RevoScaleR incluye funciones de transformación, manipulación y análisis escalable en R para SQL Server Machine Learning Services. [Bloque II, tema 6, § 9](../bloque-02-tecnologia-basica/tema-06.md#9-inteligencia-de-negocio-y-cuadros-de-mando)"
+    },
+    {
+      "id": 103,
+      "prompt": "En el modelo de datos dimensional de Kimball, una dimensión outrigger es:",
+      "options": [
+        "Una tabla de hechos enlazada en otra tabla de hechos.",
+        "Una tabla de dimensión enlazada en otra tabla de dimensión.",
+        "Una tabla de dimensión enlazada en una tabla de hechos.",
+        "Una tabla de hechos enlazada en una tabla de dimensión."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 37
+      },
+      "explanation": "Una dimensión outrigger se conecta a otra dimensión para representar atributos relacionados, en vez de conectarse directamente a la tabla de hechos. [Bloque II, tema 6, § 9](../bloque-02-tecnologia-basica/tema-06.md#9-inteligencia-de-negocio-y-cuadros-de-mando)"
+    }
+  ]
+}

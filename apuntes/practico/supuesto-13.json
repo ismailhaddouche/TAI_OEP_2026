@@ -1,0 +1,247 @@
+{
+  "id": 13,
+  "title": "Desarrollo de una aplicación para reservar citas de atención al ciudadano",
+  "statement": "La unidad de atención al ciudadano de un organismo de la Administración General del Estado solicita una aplicación web de cita previa para consultar horarios y reservar atención en línea o presencial. El portal también se utiliza desde pantallas táctiles de las oficinas. Se utiliza HTML, CSS, JavaScript, TypeScript y una API HTTP con JSON. Los ejercicios son independientes salvo indicación expresa.\n\n### Arquitectura del portal\n\n![Arquitectura del portal de citas](./diagramas/supuesto-13-arquitectura-citas.svg)\n\nEl navegador carga la aplicación desde `https://portal.example.org` y consulta la API en `https://api.example.org`. Son orígenes diferentes por su host. Las consultas públicas al catálogo no necesitan credenciales. Para reservar se requiere autenticación y comprobación de disponibilidad en el servidor.\n\nH1 se estudia con el envío nativo, sin que JavaScript lo intercepte y con controles válidos y habilitados. Las reglas CSS comparten procedencia y capa; no hay estilos en línea, animaciones ni declaraciones con `!important`. J3 se ejecuta en una única tarea del navegador sin otros scripts que interfieran. J4 usa el DOM de H1 ya cargado y no realiza peticiones de red.\n\nLa actualización de una reserva usa PUT con `Content-Type: application/json` desde otro origen, sin preflight autorizado en caché. Para el ejemplo F1 se presupone que la respuesta es accesible conforme a CORS y no hay fallos de red.\n\nSe adopta WCAG 2.2 AA como objetivo técnico. La interfaz debe ser accesible mediante teclado y tecnologías de apoyo. Además de las llamadas directas del navegador a la API, existe un formulario autenticado de reserva que se sirve y procesa en el mismo origen del portal, con cookie de sesión. El texto de terceros se debe mostrar sin interpretar como marcado.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "En H1, ¿qué efecto tiene type=\"submit\" en el botón Buscar?\n\n```html\n<form id=\"busqueda\" action=\"/buscar\" method=\"get\">\n  <label for=\"consulta\">Buscar servicio</label>\n  <input id=\"consulta\" name=\"q\" type=\"search\" required>\n\n  <label for=\"modalidad\">Modalidad</label>\n  <select id=\"modalidad\" name=\"modalidad\">\n    <option value=\"presencial\">Presencial</option>\n    <option value=\"online\">Online</option>\n  </select>\n\n  <button type=\"submit\">Buscar</button>\n</form>\n<p id=\"resultado\" role=\"status\"></p>\n```",
+      "options": [
+        "Impide el envío nativo del formulario.",
+        "Activa el envío del formulario, sujeto a validación.",
+        "Navega a una URL sin enviar los campos.",
+        "Restablece los valores iniciales del formulario."
+      ],
+      "answer": "B",
+      "explanation": "El botón submit inicia el envío nativo del formulario. Si la validación del navegador impide ese envío, la solicitud no llega a realizarse. [Bloque III, tema 7, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-07.md#25-formularios) y [Bloque III, tema 7, § 2.6](../bloque-03-desarrollo-de-sistemas/tema-07.md#26-envío-y-validación)."
+    },
+    {
+      "id": 2,
+      "prompt": "¿Qué pares nombre–valor se incluyen en el envío GET nativo de H1 cuando el texto es red y se selecciona la opción Online?\n\nUsa el formulario H1 de la pregunta 1.",
+      "options": [
+        "`q=red y online=true.`",
+        "`consulta=red y modalidad=Online.`",
+        "`id=consulta y name=modalidad.`",
+        "`q=red y modalidad=online.`"
+      ],
+      "answer": "D",
+      "explanation": "El navegador envía el texto con el nombre q y, para el selector, el valor de la opción elegida con el nombre modalidad. En H1 los pares son q=red y modalidad=online. [Bloque III, tema 7, § 2.6](../bloque-03-desarrollo-de-sistemas/tema-07.md#26-envío-y-validación)."
+    },
+    {
+      "id": 3,
+      "prompt": "¿Cuál es la anchura exterior de la caja .ficha, incluidos relleno y borde pero no margen, según C1?\n\n```css\n.ficha {\n  box-sizing: border-box;\n  width: 240px;\n  padding: 10px;\n  border: 2px solid #000000;\n  margin: 8px;\n}\n```",
+      "options": [
+        "200 px.",
+        "240 px.",
+        "260 px.",
+        "264 px."
+      ],
+      "answer": "B",
+      "explanation": "Con border-box, los 240 px declarados incluyen el ancho del contenido, el relleno y el borde. El margen se calcula fuera de esa medida. [Bloque III, tema 7, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#41-modelo-de-caja-y-flujo)."
+    },
+    {
+      "id": 4,
+      "prompt": "Se quiere centrar un único elemento de tamaño fijo en ambos ejes de un contenedor con espacio libre horizontal y vertical, en una sola línea flex y con márgenes nulos. ¿Qué reglas CSS aplicadas al contenedor lo consiguen?",
+      "options": [
+        "`display: flex; justify-items: center; align-content: center;`",
+        "`display: flex; justify-content: center; align-items: center;`",
+        "`display: flex; justify-content: flex-start; align-items: center;`",
+        "`display: flex; justify-content: center; align-items: flex-start;`"
+      ],
+      "answer": "B",
+      "explanation": "`display: flex` crea el contexto flex. `justify-content: center` centra en el eje principal y `align-items: center` en el eje transversal. [Bloque III, tema 7, § 4.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#43-flexbox-y-grid)."
+    },
+    {
+      "id": 5,
+      "prompt": "En C2, se desea mantener tres columnas iguales en pantallas anchas y mostrar dos, también iguales, con un viewport de hasta 640 px. El contenido cabe en las columnas resultantes sin imponer un mínimo mayor. ¿Qué regla debe sustituir a `grid-template-columns` dentro de la consulta de medios?\n\n```css\n.catalogo {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 12px;\n}\n\n@media (max-width: 640px) {\n  .catalogo {\n    grid-template-columns: 1fr;\n  }\n}\n```",
+      "options": [
+        "`grid-template-columns: repeat(2, 1fr);`",
+        "`grid-template-columns: 2fr;`",
+        "`grid-template-columns: repeat(3, 1fr);`",
+        "`grid-template-columns: 1fr 2fr;`"
+      ],
+      "answer": "A",
+      "explanation": "Con el contenido indicado, `repeat(2, 1fr)` reparte entre dos columnas el ancho disponible tras descontar la separación. Por encima de 640 px se conservan las tres columnas de C2. [Bloque III, tema 7, § 4.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#43-flexbox-y-grid) y [Bloque III, tema 7, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-07.md#44-responsive-y-animación)."
+    },
+    {
+      "id": 6,
+      "prompt": "Se quiere aplicar un color únicamente a los párrafos con clase `destacado` que sean descendientes de un elemento con id `aviso`. ¿Qué selector CSS corresponde?",
+      "options": [
+        "`p.destacado #aviso`",
+        "`.aviso p#destacado`",
+        "`#aviso.destacado p`",
+        "`#aviso p.destacado`"
+      ],
+      "answer": "D",
+      "explanation": "El espacio selecciona descendientes de `#aviso`. La secuencia `p.destacado` exige que el mismo elemento sea un párrafo y tenga esa clase. [Bloque III, tema 7, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#32-selectores)."
+    },
+    {
+      "id": 7,
+      "prompt": "Dado un array `citas` de objetos con propiedades `id`, `modalidad` y `plazas`, ¿qué expresión JavaScript obtiene los identificadores de las citas online con plazas disponibles?",
+      "options": [
+        "`citas.filter(c => c.modalidad === 'online' || c.plazas > 0).map(c => c.id)`",
+        "`citas.filter(c => c.modalidad === 'online' && c.plazas > 0).map(c => c.id)`",
+        "`citas.filter(c => c.modalidad === 'online' && c.plazas > 0).map(c => c.plazas)`",
+        "`citas.filter(c => c.modalidad !== 'online' && c.plazas > 0).map(c => c.id)`"
+      ],
+      "answer": "B",
+      "explanation": "El filtro conserva las citas cuya modalidad es online y tienen más de cero plazas. La transformación posterior extrae el identificador de cada objeto filtrado. [Bloque III, tema 7, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#93-funciones-objetos-y-arrays)."
+    },
+    {
+      "id": 8,
+      "prompt": "Se recibe un array `valores` con números o `null`. ¿Qué expresión JavaScript suma sus elementos, tratando `null` como cero, también cuando el array está vacío?",
+      "options": [
+        "`valores.map(v => v ?? 0).length`",
+        "`valores.reduce((a, v) => a + (v ?? 0))`",
+        "`valores.reduce((a, v) => a + (v ?? 1), 0)`",
+        "`valores.reduce((a, v) => a + (v ?? 0), 0)`"
+      ],
+      "answer": "D",
+      "explanation": "`reduce` parte de cero y suma cada valor, sustituyendo null por cero mediante `??`. El valor inicial también permite que un array vacío devuelva cero. [Bloque III, tema 7, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#92-ecmascript-y-sintaxis) y [Bloque III, tema 7, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#93-funciones-objetos-y-arrays)."
+    },
+    {
+      "id": 9,
+      "prompt": "¿Cuál es el orden de las salidas de J3?\n\n```javascript\nconsole.log('A');\n\nsetTimeout(() => console.log('B'), 0);\n\nPromise.resolve().then(() => console.log('C'));\n\nconsole.log('D');\n```",
+      "options": [
+        "A, C, D, B.",
+        "A, D, C, B.",
+        "A, B, C, D.",
+        "A, D, B, C."
+      ],
+      "answer": "B",
+      "explanation": "Las llamadas síncronas escriben A y D. Luego se ejecuta la microtarea de la promesa, que escribe C, y la tarea del temporizador escribe B. [Bloque III, tema 7, § 9.5](../bloque-03-desarrollo-de-sistemas/tema-07.md#95-scripts-y-asincronía)."
+    },
+    {
+      "id": 10,
+      "prompt": "En J4, ¿qué consigue event.preventDefault() al atender el evento submit?\n\n```javascript\nconst formulario = document.querySelector('#busqueda');\nconst resultado = document.querySelector('#resultado');\n\nformulario.addEventListener('submit', event => {\n  event.preventDefault();\n  const datos = new FormData(formulario);\n  resultado.textContent = datos.get('q');\n});\n```",
+      "options": [
+        "Detiene la propagación sin cancelar la acción predeterminada.",
+        "Cancela la acción predeterminada y todos los manejadores posteriores.",
+        "Cancela la acción predeterminada sin detener por sí mismo la propagación.",
+        "Desregistra el manejador del evento `submit`."
+      ],
+      "answer": "C",
+      "explanation": "`preventDefault()` cancela el envío que se realizaría por defecto. El evento puede seguir propagándose porque ese método no cambia la propagación. [Bloque III, tema 7, § 9.4](../bloque-03-desarrollo-de-sistemas/tema-07.md#94-dom-y-eventos)."
+    },
+    {
+      "id": 11,
+      "prompt": "Para organizar la interfaz TypeScript del portal, se busca un framework con componentes, plantillas e inyección de dependencias cuyo lenguaje de plantillas admite el bloque condicional `@if (...)`. ¿Qué framework corresponde?",
+      "options": [
+        "Angular.",
+        "React.",
+        "Vue.js.",
+        "Svelte."
+      ],
+      "answer": "A",
+      "explanation": "Angular combina componentes, plantillas e inyección de dependencias con TypeScript. El bloque `@if` controla qué contenido se muestra en su plantilla. [Bloque III, tema 7, § 11.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#111-modelos-y-frameworks)."
+    },
+    {
+      "id": 12,
+      "prompt": "En TypeScript, la interfaz `Cita` declara `id: number`. ¿Qué función devuelve ese identificador con un tipo de retorno explícito correcto?",
+      "options": [
+        "`function obtenerId(cita: Cita): Cita { return cita.id; }`",
+        "`function obtenerId(cita: Cita): string { return cita.id; }`",
+        "`function obtenerId(cita: Cita): number { return cita.id; }`",
+        "`function obtenerId(cita: Cita): boolean { return cita.id; }`"
+      ],
+      "answer": "C",
+      "explanation": "El parámetro utiliza el tipo Cita y se declara `number` como valor de retorno. La instrucción return entrega cita.id, que tiene ese tipo. [Bloque III, tema 7, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#101-entornos-y-lenguajes)."
+    },
+    {
+      "id": 13,
+      "prompt": "El equipo quiere utilizar un framework CSS con una cuadrícula de 12 columnas, clases como `col-md-6` y componentes visuales predefinidos. ¿Qué tecnología se ajusta a ese sistema de clases?",
+      "options": [
+        "Foundation.",
+        "Tailwind CSS.",
+        "Bulma.",
+        "Bootstrap."
+      ],
+      "answer": "D",
+      "explanation": "Bootstrap organiza su cuadrícula en doce columnas. La clase `col-md-6` ocupa seis columnas a partir del punto de ruptura mediano. [Bloque III, tema 7, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#31-reglas-y-hojas-de-estilo)."
+    },
+    {
+      "id": 14,
+      "prompt": "En F1, ¿qué ocurre si el servidor responde con estado HTTP 503 y la conexión funciona correctamente?\n\n```javascript\nasync function cargarCitas() {\n  const response = await fetch(\n    'https://api.example.org/citas'\n  );\n\n  if (!response.ok) {\n    throw new Error('Error HTTP: ' + response.status);\n  }\n\n  return await response.json();\n}\n```",
+      "options": [
+        "Se obtiene un `Response` y la función lanza el error al comprobar `ok`.",
+        "Se ejecuta `response.json()` y se devuelve su resultado.",
+        "La promesa de `fetch` se rechaza por el estado HTTP 503.",
+        "Se devuelve el objeto `Response` directamente."
+      ],
+      "answer": "A",
+      "explanation": "El estado HTTP 503 no rechaza por sí mismo la promesa de fetch. En F1 llega un Response con ok falso y la función lanza el error antes de leer el JSON. [Bloque III, tema 7, § 9.6](../bloque-03-desarrollo-de-sistemas/tema-07.md#96-ajax-y-apis-del-navegador)."
+    },
+    {
+      "id": 15,
+      "prompt": "La reserva se actualiza con el PUT descrito y no hay un preflight autorizado en caché. Según las conexiones del diagrama, identifique la petición previa, su emisor y su destino.",
+      "options": [
+        "El navegador envía un OPTIONS al servidor que aloja el portal.",
+        "La API de citas envía un OPTIONS al navegador antes de que este haga el PUT.",
+        "El navegador envía un OPTIONS a la API de citas.",
+        "El servidor del portal envía un OPTIONS a la API de citas."
+      ],
+      "answer": "C",
+      "explanation": "La actualización tiene un origen distinto y usa PUT con JSON. Como no hay un preflight válido en caché, el navegador pregunta primero a la API mediante OPTIONS. [Bloque III, tema 7, § 9.6](../bloque-03-desarrollo-de-sistemas/tema-07.md#96-ajax-y-apis-del-navegador)."
+    },
+    {
+      "id": 16,
+      "prompt": "¿Qué cabecera de respuesta autoriza al origen concreto del front-end a leer una respuesta CORS en el ejemplo?",
+      "options": [
+        "`Access-Control-Request-Method: PUT`",
+        "`Access-Control-Allow-Origin: https://portal.example.org`",
+        "`Host: portal.example.org`",
+        "`Content-Type: application/json`"
+      ],
+      "answer": "B",
+      "explanation": "La API debe indicar en `Access-Control-Allow-Origin` qué origen puede leer la respuesta. El valor exacto es el origen del portal. [Bloque III, tema 7, § 9.6](../bloque-03-desarrollo-de-sistemas/tema-07.md#96-ajax-y-apis-del-navegador)."
+    },
+    {
+      "id": 17,
+      "prompt": "En H1 se actualiza dinámicamente el texto de un elemento con role=\"status\". ¿Qué ventaja aporta para usuarios de tecnologías de apoyo?\n\nUsa el fragmento H1 de la pregunta 1.",
+      "options": [
+        "El mensaje recibe el foco automáticamente.",
+        "El mensaje se anuncia únicamente al pulsar una tecla.",
+        "Los cambios pueden anunciarse sin desplazar el foco.",
+        "El mensaje se abre en una ventana modal."
+      ],
+      "answer": "C",
+      "explanation": "El rol status permite anunciar actualizaciones de estado mediante tecnologías de apoyo sin llevar el foco al mensaje. Su prioridad implícita de anuncio es polite. [Bloque III, tema 8, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#34-html-semántico-y-wai-aria)."
+    },
+    {
+      "id": 18,
+      "prompt": "Una pantalla táctil del punto de atención muestra el portal y permite seleccionar una cita. ¿Cómo se clasifica por el flujo de información con el equipo?",
+      "options": [
+        "Periférico de entrada y salida.",
+        "Solo periférico de entrada.",
+        "Solo periférico de salida.",
+        "Periférico de almacenamiento."
+      ],
+      "answer": "A",
+      "explanation": "La pantalla presenta la interfaz al usuario y el sensor táctil remite sus selecciones al equipo. El dispositivo participa en ambos sentidos del flujo de información. [Bloque II, tema 2, § 1.1](../bloque-02-tecnologia-basica/tema-02.md#11-concepto-y-clasificación)."
+    },
+    {
+      "id": 19,
+      "prompt": "El sistema heredado exporta un CSV con coma como separador. ¿Cómo debe escribirse un único campo cuyo valor es `Murcia, centro`?",
+      "options": [
+        "`\"Murcia, centro\"`",
+        "`Murcia, centro`",
+        "`\"Murcia\", \"centro\"`",
+        "`Murcia|centro`"
+      ],
+      "answer": "A",
+      "explanation": "La coma pertenece al texto del campo. Al delimitarlo con comillas dobles, el lector de CSV conserva Murcia, centro como un único valor. [Bloque II, tema 3, § 4.2.1](../bloque-02-tecnologia-basica/tema-03.md#421-csv)."
+    },
+    {
+      "id": 20,
+      "prompt": "Para que la sesión no sea legible por JavaScript mediante `document.cookie`, manteniendo el envío de la cookie por HTTP cuando proceda, ¿qué atributo debe configurarse?",
+      "options": [
+        "Secure.",
+        "Path.",
+        "HttpOnly.",
+        "Max-Age."
+      ],
+      "answer": "C",
+      "explanation": "HttpOnly excluye la cookie del acceso ordinario mediante JavaScript. El navegador puede seguir adjuntándola a las peticiones HTTP que satisfagan sus demás condiciones. [Bloque III, tema 8, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#64-autenticación-sesiones-y-datos)."
+    }
+  ]
+}

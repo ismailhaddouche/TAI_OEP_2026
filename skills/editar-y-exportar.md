@@ -2,7 +2,7 @@
 
 Guía operativa para mantener las fuentes, generar los cinco volúmenes y publicar versiones completas. Los criterios de redacción y diseño se definen en [estilo.md](estilo.md); las reglas de trabajo en [AGENTS.md](../AGENTS.md).
 
-[GitHub](#en-github) · [Exportación local](#en-local) · [Validación](#validar-las-fuentes-sin-generar-un-pdf) · [Anexos explicativos](#editar-un-anexo-explicativo) · [Arquitectura](#dónde-cambiar-cada-cosa) · [Comprobación de publicación](#comprobar-una-publicación)
+[GitHub](#en-github) · [Exportación local](#en-local) · [Validación](#validar-las-fuentes-sin-generar-un-pdf) · [Editar Tests y Supuestos](#editar-tests-y-supuestos) · [Arquitectura](#dónde-cambiar-cada-cosa) · [Comprobación de publicación](#comprobar-una-publicación)
 
 ## En GitHub
 
@@ -27,7 +27,7 @@ Esto describe la parte técnica. La [licencia del material de estudio](../README
 
 ## En local
 
-Instala Python 3.12 y, para el exportador de Markdown, Node.js 22 y Pandoc. Instala también las fuentes DejaVu Sans y Liberation Sans (en Debian/Ubuntu: `sudo apt-get install pandoc fonts-dejavu-core fonts-liberation`). Desde la raíz:
+Instala Python 3.12 y, para los PDF de Apuntes, Tests y Supuestos, Node.js 22, Chromium y Pandoc (también convierte el Markdown interno generado a partir de JSON). Instala también las fuentes DejaVu Sans y Liberation Sans (en Debian/Ubuntu: `sudo apt-get install pandoc fonts-dejavu-core fonts-liberation`). Desde la raíz:
 
 ```bash
 python -m venv .venv
@@ -57,7 +57,7 @@ Para generar solo Resúmenes o Flashcards, instala las dependencias de Python de
 - `python -m scripts.pdf --sin-cuadricula` exporta los cinco volúmenes sin cuadrícula (Flashcards siempre usa fondo liso). También puedes añadir `--sin-cuadricula` a cualquiera de los comandos de la tabla. La cuadrícula está activada por defecto salvo en Flashcards.
 - El PDF de Apuntes incluye por defecto el resaltado fluorescente de estudio. `python -m scripts.pdf apuntes --sin-resaltado` lo genera sin ese fondo; `python -m scripts.pdf todos --sin-resaltado` hace lo mismo al exportar los cinco PDF. El texto y los demás énfasis se conservan; no afecta a los otros volúmenes.
 - Cada Markdown de Apuntes debe conservar su apartado final `## Fuentes normativas y oficiales`. El generador de PDF lo omite íntegramente en todas las exportaciones (con o sin resaltado); la validación exige que exista en los archivos originales. Las referencias integradas en el contenido y los anexos explicativos se conservan.
-- La entrada `python scripts/exportar_pdf.py` sigue generando los tres volúmenes de Markdown.
+- La entrada `python scripts/exportar_pdf.py` sigue generando Apuntes, Tests y Supuestos.
 
 ## Validar las fuentes sin generar un PDF
 
@@ -71,35 +71,62 @@ python -m scripts.pdf.validar_fuentes
 | --- | --- |
 | Apuntes | 34 temas, títulos, cabeceras, inventario, etiquetas de código y rutas de imágenes Markdown. |
 | Flashcards | 34 mazos de 100 flashcards, título literal, ID consecutivo, anversos únicos en todo el banco y reversos únicos en los bloques técnicos. |
-| Tests | 34 cuestionarios de al menos 100 preguntas por tema, de extensión variable, con alternativas y claves; sin duplicados literales entre tests y entre el 15 % y el 35 % de claves de cada letra por test. Las preguntas con referencia INAP se cotejan con el JSON histórico: enunciado, alternativas, clave definitiva, ausencia de anulación y unicidad de origen. |
-| Supuestos | 15 casos de 20 preguntas, alternativas y solucionarios con entre tres y siete claves de cada letra por caso. |
+| Tests | 34 cuestionarios de al menos 100 preguntas por tema, de extensión variable, JSON con alternativas, claves y explicaciones; sin duplicados literales entre tests y entre el 15 % y el 35 % de claves de cada letra por test. Las preguntas con referencia INAP se cotejan con el JSON histórico: enunciado, alternativas, clave definitiva, ausencia de anulación y unicidad de origen. |
+| Supuestos | 15 JSON de 20 preguntas con enunciado y diagrama, alternativas, claves y explicaciones; entre tres y siete claves de cada letra por caso. |
 | Resúmenes | 34 resúmenes JSON; dos páginas con cinco a ocho recuadros por página. |
-| Anexos explicativos | Inventario obligatorio de 34 anexos de Tests con una explicación por cada pregunta del tema y 20 explicaciones por supuesto. Orden, concordancia con las claves y enlaces válidos al apartado citado en cada explicación. |
+| Anexos explicativos | Una explicación obligatoria por pregunta dentro de cada JSON de Tests o Supuestos; enlaces válidos a los apartados citados. Los anexos se generan exclusivamente al exportar. |
 
-El validador general rechaza archivos inesperados de los formatos previstos e imágenes sin referencia en `recursos/imagenes/`. GitHub Actions lo ejecuta antes de instalar las dependencias de exportación.
+El validador general exige exactamente los 34 archivos Markdown de Apuntes y rechaza Markdown nuevo en las demás carpetas de material. Comprueba los inventarios JSON, las claves duplicadas dentro de los JSON de Tests y Supuestos e imágenes sin referencia en `recursos/imagenes/`. GitHub Actions lo ejecuta antes de instalar las dependencias de exportación.
 
-`python -m scripts.pdf.validar_flashcards` comprueba los mazos JSON. `python -m scripts.pdf.validar_tests` comprueba el banco de tests y verifica la cobertura, las claves y los enlaces de sus anexos. La revisión editorial comprueba la exactitud, la dificultad, la unicidad de la respuesta válida y que los apartados citados respalden cada explicación. La maquetación A4 se comprueba visualmente.
+`python -m scripts.pdf.validar_flashcards` comprueba los mazos JSON. `python -m scripts.pdf.validar_tests` comprueba el banco de tests y verifica su cobertura, las claves y los enlaces; `python -m scripts.pdf.validar_supuestos` comprueba los casos. La revisión editorial comprueba la exactitud, la dificultad, la unicidad de la respuesta válida y que los apartados citados respalden cada explicación. La maquetación A4 se comprueba visualmente.
 
-## Editar un anexo explicativo
+## Editar Tests y Supuestos
 
-| Material | Ruta del anexo | Cobertura |
+| Material | Fuente única | Cobertura |
 | --- | --- | --- |
-| Tests por tema | `apuntes/tests/explicaciones/bloque-NN-tema-NN.md` | 34 anexos obligatorios; una explicación por pregunta, con origen oficial cuando proceda. |
-| Supuesto práctico | `apuntes/practico/explicaciones/supuesto-NN.md` | Veinte explicaciones por cada uno de los quince casos. |
+| Tests | `apuntes/tests/bloque-NN-tema-NN.json` | 34 temas; mínimo 100 preguntas por tema. |
+| Supuestos | `apuntes/practico/supuesto-NN.json` | 15 casos, 20 preguntas por caso; SVG en `apuntes/practico/diagramas/`. |
 
-Conserva el número de la pregunta y la letra del solucionario. Si cambia la clave, actualiza también la letra del encabezado del anexo. Revisa la justificación y sigue el enlace al apartado de los apuntes para comprobar que respalda la respuesta. [Convenciones de los anexos](estilo.md#216-anexos-explicativos).
+Los JSON de Tests tienen `id` (por ejemplo, `I.1`), `title` (título literal del programa) y `questions`. Los de Supuestos tienen `id` entero, `title`, `statement` (Markdown con el enunciado y el enlace al diagrama) y `questions`. Cada pregunta utiliza el mismo formato:
 
-Ejecuta `python -m scripts.pdf.validar_fuentes` desde la raíz para comprobar el inventario, la cobertura, las claves y los enlaces. Los generadores añaden los anexos al final de `Tests-TAI-2026.pdf` y `Supuestos-TAI-2026.pdf`, con una entrada en el índice por tema o supuesto. GitHub Actions fija los enlaces al commit de la exportación. En local apuntan por defecto a `main` del repositorio original; para un fork define `GITHUB_REPOSITORY` y `GITHUB_SHA` como se indica en el [README](../README.md#parámetros-que-se-deben-adaptar). La configuración está centralizada en [scripts/configuracion.py](../scripts/configuracion.py).
+```json
+{
+  "id": 1,
+  "prompt": "Enunciado de la pregunta",
+  "options": ["Primera alternativa", "Segunda alternativa", "Tercera alternativa", "Cuarta alternativa"],
+  "answer": "B",
+  "explanation": "Justificación de la opción correcta y [apartado de Apuntes](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#21-fundamento-nacionalidad-e-igualdad-artículos-1014)."
+}
+```
+
+El ejemplo solo ilustra el formato. `id` es consecutivo, `options` se ordena de A a D y `answer` es la letra de la alternativa correcta. El texto admite Markdown (código con cercas de lenguaje, tablas y enlaces) dentro de las cadenas JSON; los saltos de línea se escriben como `\n`. Las alternativas son cuatro cadenas de una línea, en UTF-8, y los enlaces locales se resuelven desde la carpeta del propio JSON (por ejemplo `../bloque-01-…/tema-01.md#apartado`, no `../../` como en un anexo separado). No insertar H1 ni números de pregunta dentro de `prompt` o encabezados en `explanation`: se generan a partir de los IDs. En una pregunta oficial de Tests, añade `origin` con los datos del cuadernillo histórico:
+
+```json
+{ "exam": "tai-l-2021", "date": "2021-11-06", "type": "pregunta", "number": 1 }
+```
+
+Para una reserva, usa `"type": "reserva"`. No repitas la cita INAP en `explanation`; se genera automáticamente. Conserva las preguntas oficiales vigentes si coinciden con preguntas propias, corrigiendo o retirando estas últimas. El campo `answer` es la única clave; no hay tablas ni archivos de solucionario o explicaciones que se deban mantener en paralelo. El validador contrasta `origin` con el JSON histórico y rechaza claves modificadas, preguntas anuladas y orígenes duplicados.
+
+Después de editar, comprueba los enlaces a los apartados de Apuntes y ejecuta `python -m scripts.pdf.validar_fuentes`. El motor común [cuestionarios.py](../scripts/pdf/cuestionarios.py) genera el Markdown en memoria para conservar la presentación de los PDF: cuestionarios, tablas de claves y anexos explicativos con índice y marcadores. Las apps leen los mismos JSON y mantienen sus modos de corrección. GitHub Actions fija los enlaces al commit de la exportación; localmente pueden adaptarse con `GITHUB_REPOSITORY` y `GITHUB_SHA` según el [README](../README.md#parámetros-que-se-deben-adaptar).
+
+### Flujo de datos
+
+- Apuntes: Markdown → Pandoc → HTML para el lector y el PDF.
+- Tests y Supuestos: JSON → validación de estructura, claves, explicaciones y procedencia → Markdown/HTML en memoria para PDF y JSON de sesión para las apps. Ninguno de estos archivos generados es una fuente editable.
+- Flashcards y Resúmenes: JSON → generador PDF propio (Flashcards también se publica en la app).
+- Exámenes: JSON histórico → app, sin PDF adicional.
+
+Los workflows usan las mismas fuentes desde la raíz y validan antes de construir.
 
 ## Dónde cambiar cada cosa
 
 | Para cambiar… | Edita… |
 | --- | --- |
 | Temas de los apuntes | `apuntes/bloque-*/` |
-| Tests y sus claves | `apuntes/tests/` |
-| Enunciados, diagramas y claves de los supuestos | `apuntes/practico/` |
-| Anexos explicativos de tests | `apuntes/tests/explicaciones/` |
-| Anexos explicativos de supuestos | `apuntes/practico/explicaciones/` |
+| Tests, claves y explicaciones | `apuntes/tests/bloque-NN-tema-NN.json` |
+| Supuestos, claves y explicaciones | `apuntes/practico/supuesto-NN.json` |
+| Diagramas de Supuestos | `apuntes/practico/diagramas/` |
+| Formato común de los cuestionarios | `scripts/pdf/cuestionarios.py` |
 | Resúmenes | `apuntes/resumenes/bloque-*/tema-*.json` |
 | Flashcards | `apuntes/flashcards/bloque-NN-tema-NN.json` |
 | Diseño y comprobaciones de las flashcards | `scripts/pdf/flashcards.py` |
@@ -107,8 +134,8 @@ Ejecuta `python -m scripts.pdf.validar_fuentes` desde la raíz para comprobar el
 | Texto y enlaces de portada, firma, ribetes y cuadrícula | `scripts/pdf/estilo/` |
 | Motor común de Markdown, Mermaid e índices | `scripts/pdf/motor_markdown.py` |
 | Diseño y comprobaciones de los resúmenes | `scripts/pdf/resumenes.py` |
-| Inventario de temas, bloques y supuestos | `scripts/pdf/programa.py` |
-| Validación de fuentes | `scripts/pdf/validar_fuentes.py`, `scripts/pdf/validar_tests.py`, `scripts/pdf/validar_flashcards.py` |
+| Inventario y metadatos canónicos de temas, bloques y supuestos | `scripts/pdf/programa.py` |
+| Validación de fuentes | `scripts/pdf/validar_fuentes.py`, `scripts/pdf/validar_tests.py`, `scripts/pdf/validar_supuestos.py`, `scripts/pdf/validar_flashcards.py` |
 | Publicación en Releases | `.github/workflows/exportar-pdf.yml` |
 
 Para editar contenido, sigue la [guía editorial](estilo.md). No alteres el inventario ni el programa oficial salvo autorización expresa. Los recuentos de preguntas, flashcards y supuestos se comprueban en sus validadores y generadores. Después de editar, valida las fuentes y revisa el diff. Genera el PDF correspondiente solo si se solicita una exportación local o una comprobación de diseño. En las revisiones ordinarias de contenido, la inspección visual del PDF corresponde al usuario; GitHub Actions conserva sus controles automáticos.

@@ -1,0 +1,1386 @@
+{
+  "id": "IV.3",
+  "title": "Administración de servidores de correo electrónico y sus protocolos. Administración de contenedores y microservicios. Cloud Computing. IaaS, PaaS, SaaS. Nubes privadas, públicas e híbridas.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "Se comparan herramientas de observabilidad. Interesa la que recopila métricas como series temporales y admite consultas PromQL. Seleccione el producto:",
+      "options": [
+        "RabbitMQ.",
+        "Keycloak.",
+        "Prometheus.",
+        "Jaeger."
+      ],
+      "answer": "C",
+      "explanation": "Prometheus almacena métricas como series temporales identificadas mediante etiquetas. PromQL permite seleccionar, agregar y combinar esas series. [Prometheus, documentación de PromQL](https://prometheus.io/docs/prometheus/latest/querying/basics/) · [Bloque IV, tema 3, § 5.5](../bloque-04-sistemas-y-comunicaciones/tema-03.md#55-despliegue-observabilidad-y-seguridad)."
+    },
+    {
+      "id": 2,
+      "prompt": "Al preparar el DNS de un dominio, se necesita indicar los servidores que recibirán su correo y sus preferencias. Señale el tipo de registro que contiene esa información:",
+      "options": [
+        "CAA",
+        "SRV",
+        "PTR",
+        "MX"
+      ],
+      "answer": "D",
+      "explanation": "Los registros MX indican los nombres de los servidores que aceptan correo para el dominio y el valor de preferencia asignado a cada uno. [RFC 5321](https://www.rfc-editor.org/rfc/rfc5321.html) · [Bloque IV, tema 3, § 2.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#22-dns-aplicado-al-correo)."
+    },
+    {
+      "id": 3,
+      "prompt": "Dos contenedores ya tienen espacios de nombres separados. ¿Qué mecanismo del núcleo Linux permite imponer a cada grupo de procesos un límite distinto de memoria y CPU?",
+      "options": [
+        "Namespaces.",
+        "Udev.",
+        "OverlayFS.",
+        "Cgroups."
+      ],
+      "answer": "D",
+      "explanation": "Los cgroups agrupan procesos y permiten contabilizar y limitar por grupo el uso de recursos, como CPU y memoria. [Linux Kernel, cgroup v2](https://docs.kernel.org/admin-guide/cgroup-v2.html) · [Bloque IV, tema 3, § 3.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#31-fundamentos)."
+    },
+    {
+      "id": 4,
+      "prompt": "¿Qué tipo de registro DNS utiliza DANE para asociar certificados o claves protegidos mediante DNSSEC?",
+      "options": [
+        "MX",
+        "TLSA",
+        "NAPTR",
+        "CAA"
+      ],
+      "answer": "B",
+      "explanation": "DANE utiliza registros TLSA autenticados con DNSSEC. Esos registros asocian el servicio a un certificado o una clave según los parámetros publicados. [RFC 7672](https://www.rfc-editor.org/rfc/rfc7672.html) · [Bloque IV, tema 3, § 2.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#23-autenticación-de-dominios-y-protección)."
+    },
+    {
+      "id": 5,
+      "prompt": "¿Qué tecnología permite crear contenedores de sistema en Linux?",
+      "options": [
+        "VDI",
+        "LXC",
+        "OVF",
+        "WIM"
+      ],
+      "answer": "B",
+      "explanation": "LXC permite ejecutar sistemas Linux aislados en contenedores que comparten el núcleo del anfitrión. [Linux Containers, LXC](https://linuxcontainers.org/lxc/introduction/) · [Bloque IV, tema 3, § 3.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#31-fundamentos)."
+    },
+    {
+      "id": 6,
+      "prompt": "¿Qué RFC especifica IMAP4rev2?",
+      "options": [
+        "RFC 3501.",
+        "RFC 5321.",
+        "RFC 1939.",
+        "RFC 9051."
+      ],
+      "answer": "D",
+      "explanation": "RFC 9051 especifica IMAP4rev2 y define sus estados de sesión, comandos y respuestas. [RFC 9051](https://www.rfc-editor.org/rfc/rfc9051.html) · [Bloque IV, tema 3, § 1.5](../bloque-04-sistemas-y-comunicaciones/tema-03.md#15-imap)."
+    },
+    {
+      "id": 7,
+      "prompt": "Hay mensajes de Postfix pendientes de entrega. Para consultar la cola, sin revisar únicamente los parámetros de configuración, se utiliza:",
+      "options": [
+        "`postconf -n`",
+        "`doveconf -n`",
+        "`postfix check`",
+        "`postqueue -p`"
+      ],
+      "answer": "D",
+      "explanation": "`postqueue -p` muestra la cola de correo de Postfix y permite ver mensajes pendientes y, cuando se conoce, la causa del aplazamiento. [Postfix, manual de postqueue](https://www.postfix.org/postqueue.1.html) · [Bloque IV, tema 3, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#21-servidores-y-almacenamiento)."
+    },
+    {
+      "id": 8,
+      "prompt": "La imagen debe conservar un ejecutable de entrada, que puede combinarse con argumentos predeterminados en `CMD`. En un Dockerfile, la instrucción encargada de fijarlo es:",
+      "options": [
+        "COPY",
+        "RUN",
+        "ENTRYPOINT",
+        "WORKDIR"
+      ],
+      "answer": "C",
+      "explanation": "`ENTRYPOINT` fija el ejecutable principal de un contenedor. Con la forma ejecutable, `CMD` puede proporcionar los argumentos predeterminados que se le pasan. [Docker, referencia de Dockerfile](https://docs.docker.com/reference/dockerfile/) · [Bloque IV, tema 3, § 3.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#33-dockerfile-y-construcción)."
+    },
+    {
+      "id": 9,
+      "prompt": "¿Qué mecanismo obtiene un resultado válido si al menos una comprobación SPF o DKIM tiene éxito y su dominio está alineado con el del campo `From`?",
+      "options": [
+        "DMARC",
+        "SPF",
+        "ARC",
+        "DANE"
+      ],
+      "answer": "A",
+      "explanation": "DMARC pasa si SPF o DKIM produce un resultado válido y la identidad comprobada por ese mecanismo está alineada con el dominio del campo `From`. [RFC 9989](https://www.rfc-editor.org/rfc/rfc9989.html) · [Bloque IV, tema 3, § 2.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#23-autenticación-de-dominios-y-protección)."
+    },
+    {
+      "id": 10,
+      "prompt": "Se desea mantener un número determinado de réplicas de un Pod. ¿Cuál de los siguientes recursos de Kubernetes es el controlador que cumple esa función?",
+      "options": [
+        "ReplicaSet",
+        "PersistentVolume",
+        "Secret",
+        "ConfigMap"
+      ],
+      "answer": "A",
+      "explanation": "ReplicaSet observa cuántos Pods coinciden con su selector y crea o elimina réplicas para mantener el número declarado. [Kubernetes, ReplicaSet](https://kubernetes.io/docs/concepts/workloads/controllers/replicaset/) · [Bloque IV, tema 3, § 4.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#42-objetos-y-controladores)."
+    },
+    {
+      "id": 11,
+      "prompt": "¿Qué protocolo permite sincronizar correo, contactos y calendarios de Microsoft Exchange con dispositivos móviles normalmente sobre HTTPS?",
+      "options": [
+        "POP3.",
+        "Exchange ActiveSync.",
+        "QMTP.",
+        "ODMR."
+      ],
+      "answer": "B",
+      "explanation": "Exchange ActiveSync sincroniza correo, contactos y calendarios entre Exchange y dispositivos móviles, normalmente mediante HTTPS. [Microsoft Learn, Exchange ActiveSync](https://learn.microsoft.com/exchange/clients-and-mobile-in-exchange-online/exchange-activesync/exchange-activesync) · [Bloque IV, tema 3, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#21-servidores-y-almacenamiento)."
+    },
+    {
+      "id": 12,
+      "prompt": "Un contenedor Docker está en marcha. Para iniciar otro proceso dentro del mismo contenedor, sin acoplarse al proceso ya existente, la orden apropiada es:",
+      "options": [
+        "`docker attach`",
+        "`docker create`",
+        "`docker exec`",
+        "`docker inspect`"
+      ],
+      "answer": "C",
+      "explanation": "`docker exec` inicia un proceso adicional en un contenedor que está en ejecución. `docker attach` se vincula a los flujos del proceso principal ya existente. [Docker, docker container exec](https://docs.docker.com/reference/cli/docker/container/exec/) · [Bloque IV, tema 3, § 3.4](../bloque-04-sistemas-y-comunicaciones/tema-03.md#34-ciclo-de-vida-y-comandos)."
+    },
+    {
+      "id": 13,
+      "prompt": "Una organización conecta su nube privada con una pública mediante tecnología que permite trasladar datos y aplicaciones entre ambas. Las dos infraestructuras conservan su identidad. Según NIST, señale el modelo de despliegue resultante.",
+      "options": [
+        "Nube comunitaria.",
+        "Nube pública.",
+        "Nube privada.",
+        "Nube híbrida."
+      ],
+      "answer": "D",
+      "explanation": "Para NIST, una nube híbrida combina infraestructuras que conservan sus identidades y están conectadas mediante tecnología que permite portar datos y aplicaciones entre ellas. [NIST SP 800-145, definición de cloud](https://csrc.nist.gov/pubs/sp/800/145/final) · [Bloque IV, tema 3, § 6.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#63-nubes-privadas-públicas-e-híbridas)."
+    },
+    {
+      "id": 14,
+      "prompt": "Una carga de Kubernetes con estado necesita tanto una identidad estable como una asociación estable con el almacenamiento. El recurso apropiado es:",
+      "options": [
+        "StatefulSet",
+        "ConfigMap",
+        "Ingress",
+        "ReplicaSet"
+      ],
+      "answer": "A",
+      "explanation": "StatefulSet asigna a sus Pods una identidad estable y facilita que cada uno conserve su asociación con el almacenamiento al sustituirse la instancia. [Kubernetes, StatefulSet](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/) · [Bloque IV, tema 3, § 4.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#42-objetos-y-controladores)."
+    },
+    {
+      "id": 15,
+      "prompt": "¿Qué producto se utiliza como service mesh para gestionar comunicaciones entre servicios?",
+      "options": [
+        "PostgreSQL.",
+        "RabbitMQ.",
+        "Jenkins.",
+        "Istio."
+      ],
+      "answer": "D",
+      "explanation": "Istio es una malla de servicios que aplica políticas de comunicación y facilita la observación del tráfico entre servicios. [Istio, arquitectura](https://istio.io/latest/docs/ops/deployment/architecture/) · [Bloque IV, tema 3, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#52-comunicación-y-descubrimiento) · [Bloque IV, tema 3, § 5.5](../bloque-04-sistemas-y-comunicaciones/tema-03.md#55-despliegue-observabilidad-y-seguridad)."
+    },
+    {
+      "id": 16,
+      "prompt": "Dos equipos deben desplegar exactamente el mismo contenido de una imagen aunque cambie su etiqueta. Indique el identificador criptográfico con el que deben referenciarla:",
+      "options": [
+        "Tag.",
+        "Repository.",
+        "Digest.",
+        "Namespace."
+      ],
+      "answer": "C",
+      "explanation": "El digest identifica contenido mediante un resumen criptográfico. Una referencia por digest se mantiene ligada al mismo contenido aunque una etiqueta se reasigne a otra imagen. [Docker, digest de imagen](https://docs.docker.com/dhi/core-concepts/digests/) · [Bloque IV, tema 3, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#32-imágenes-registros-y-estándares)."
+    },
+    {
+      "id": 17,
+      "prompt": "¿Qué agente se encarga principalmente de transferir mensajes entre servidores de correo?",
+      "options": [
+        "MAA",
+        "MTA",
+        "MUA",
+        "MDA"
+      ],
+      "answer": "B",
+      "explanation": "El MTA, o agente de transferencia de correo, encamina mensajes entre servidores. SMTP es el protocolo habitual para esa transferencia. [RFC 5321](https://www.rfc-editor.org/rfc/rfc5321.html) · [Bloque IV, tema 3, § 1.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#11-arquitectura-y-agentes)."
+    },
+    {
+      "id": 18,
+      "prompt": "El modelo que registra los cambios de una aplicación no coincide con el que utilizan sus consultas. Se desea mantener ambos modelos separados. El patrón que lo plantea es:",
+      "options": [
+        "CQRS",
+        "Event Sourcing",
+        "2PC",
+        "Saga"
+      ],
+      "answer": "A",
+      "explanation": "CQRS separa el modelo que procesa cambios del modelo que responde consultas. Cada uno se puede adaptar a su tipo de operación. [Microsoft Azure, patrón CQRS](https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs) · [Bloque IV, tema 3, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#53-datos-y-transacciones-distribuidas)."
+    },
+    {
+      "id": 19,
+      "prompt": "En un diagnóstico de correo se quieren reconstruir los saltos de transporte del mensaje. La cabecera que permite seguirlos es:",
+      "options": [
+        "`In-Reply-To`",
+        "`Content-Disposition`",
+        "`References`",
+        "`Received`"
+      ],
+      "answer": "D",
+      "explanation": "Los servidores de transporte añaden campos `Received` cuando tramitan el mensaje. Esos campos permiten reconstruir los saltos y sus marcas temporales. [RFC 5321](https://www.rfc-editor.org/rfc/rfc5321.html) · [Bloque IV, tema 3, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#12-formato-del-mensaje)."
+    },
+    {
+      "id": 20,
+      "prompt": "¿Qué agente acepta mensajes originados por usuarios y aplica políticas de envío?",
+      "options": [
+        "MDA",
+        "MUA",
+        "MAA",
+        "MSA"
+      ],
+      "answer": "D",
+      "explanation": "El MSA recibe mensajes de los usuarios o de sus aplicaciones para incorporarlos al sistema de correo. En ese punto aplica las políticas de envío del servicio. [RFC 6409](https://www.rfc-editor.org/rfc/rfc6409.html) · [Bloque IV, tema 3, § 1.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#11-arquitectura-y-agentes) · [Bloque IV, tema 3, § 1.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#13-smtp-y-esmtp)."
+    },
+    {
+      "id": 21,
+      "prompt": "Para referenciar un nombre DNS externo desde un Service, sin que este cree por sí mismo un proxy de tráfico, se configura el tipo:",
+      "options": [
+        "ExternalName",
+        "LoadBalancer",
+        "ClusterIP",
+        "NodePort"
+      ],
+      "answer": "A",
+      "explanation": "ExternalName hace que el DNS del clúster resuelva el nombre del Service mediante un alias hacia el nombre externo configurado. El Service por sí mismo no actúa como proxy. [Kubernetes, Service](https://kubernetes.io/docs/concepts/services-networking/service/) · [Bloque IV, tema 3, § 4.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#43-acceso-y-escalado)."
+    },
+    {
+      "id": 22,
+      "prompt": "Un servicio debe poder alcanzarse mediante un puerto abierto en las direcciones de los nodos de Kubernetes. ¿Qué tipo de Service proporciona ese comportamiento?",
+      "options": [
+        "NodePort",
+        "ExternalName",
+        "ClusterIP",
+        "ConfigMap"
+      ],
+      "answer": "A",
+      "explanation": "NodePort asigna un puerto al Service en las direcciones de los nodos habilitadas para ese servicio. Desde ese puerto se encamina tráfico a sus destinos. [Kubernetes, Service](https://kubernetes.io/docs/concepts/services-networking/service/) · [Bloque IV, tema 3, § 4.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#43-acceso-y-escalado)."
+    },
+    {
+      "id": 23,
+      "prompt": "¿Qué runtime de bajo nivel ejecuta contenedores conforme a la especificación OCI Runtime?",
+      "options": [
+        "etcd",
+        "kubelet",
+        "Helm",
+        "runc"
+      ],
+      "answer": "D",
+      "explanation": "`runc` es un runtime de bajo nivel que crea y ejecuta contenedores a partir de configuraciones conformes a OCI Runtime Specification. [Proyecto runc, documentación](https://github.com/opencontainers/runc) · [Bloque IV, tema 3, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#32-imágenes-registros-y-estándares)."
+    },
+    {
+      "id": 24,
+      "prompt": "Un intermediario reenvía correo y se necesita conservar, mediante una cadena firmada, los resultados de autenticación observados antes del reenvío. El mecanismo es:",
+      "options": [
+        "SPF",
+        "MTA-STS",
+        "TLS-RPT",
+        "ARC"
+      ],
+      "answer": "D",
+      "explanation": "ARC permite a los intermediarios registrar las comprobaciones de autenticación observadas y sellarlas en una cadena que acompaña al mensaje reenviado. [RFC 8617](https://www.rfc-editor.org/rfc/rfc8617.html) · [Bloque IV, tema 3, § 2.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#23-autenticación-de-dominios-y-protección)."
+    },
+    {
+      "id": 25,
+      "prompt": "Se va a transferir una imagen Docker con sus capas a otro anfitrión, donde deberá poder cargarse de nuevo. ¿Cuál de los comandos propuestos genera el archivo?",
+      "options": [
+        "`docker logs`",
+        "`docker save`",
+        "`docker commit`",
+        "`docker export`"
+      ],
+      "answer": "B",
+      "explanation": "`docker save` reúne una imagen y sus capas en un archivo. Otro anfitrión puede incorporar ese contenido con `docker load`. [Docker, docker image save](https://docs.docker.com/reference/cli/docker/image/save/) · [Bloque IV, tema 3, § 3.4](../bloque-04-sistemas-y-comunicaciones/tema-03.md#34-ciclo-de-vida-y-comandos)."
+    },
+    {
+      "id": 26,
+      "prompt": "¿Qué nombre de buzón funcional identifica RFC 2142 para incidencias relacionadas con el transporte de correo SMTP?",
+      "options": [
+        "NEWSMASTER",
+        "POSTMASTER",
+        "WEBMASTER",
+        "HOSTMASTER"
+      ],
+      "answer": "B",
+      "explanation": "RFC 2142 asigna `POSTMASTER` al contacto operativo del transporte de correo SMTP. [RFC 2142](https://www.rfc-editor.org/rfc/rfc2142.html) · [Bloque IV, tema 3, § 1.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#13-smtp-y-esmtp)."
+    },
+    {
+      "id": 27,
+      "prompt": "¿Qué término de Domain-Driven Design delimita un ámbito dentro del cual un modelo de dominio tiene significado coherente?",
+      "options": [
+        "Bounded context.",
+        "Value object.",
+        "Aggregate root.",
+        "Data transfer object."
+      ],
+      "answer": "A",
+      "explanation": "Un bounded context fija los límites dentro de los cuales los términos y reglas de un modelo de dominio conservan un significado coherente. [Bloque IV, tema 3, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#51-arquitectura-y-diseño)."
+    },
+    {
+      "id": 28,
+      "prompt": "En un diagnóstico de DNS se conoce la dirección IP del servidor, pero se quiere averiguar el nombre asociado mediante la consulta inversa. Seleccione el tipo de registro que contiene esa asociación.",
+      "options": [
+        "MX",
+        "PTR",
+        "CNAME",
+        "SOA"
+      ],
+      "answer": "B",
+      "explanation": "Un registro PTR vincula un nombre del espacio de resolución inversa con un nombre de dominio. Así se puede consultar el nombre asociado a una dirección IP. [RFC 1035](https://www.rfc-editor.org/rfc/rfc1035.html) · [Bloque IV, tema 3, § 2.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#22-dns-aplicado-al-correo)."
+    },
+    {
+      "id": 29,
+      "prompt": "En Kubernetes, las solicitudes de administración del clúster llegan a un punto central de acceso a la API. ¿Cuál de los siguientes componentes desempeña ese papel?",
+      "options": [
+        "kube-scheduler",
+        "kubelet",
+        "kube-proxy",
+        "kube-apiserver"
+      ],
+      "answer": "D",
+      "explanation": "`kube-apiserver` expone la API del clúster. Los clientes y controladores envían allí sus peticiones de consulta y administración. [Kubernetes, componentes del clúster](https://kubernetes.io/docs/concepts/overview/components/) · [Bloque IV, tema 3, § 4.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#41-arquitectura-kubernetes)."
+    },
+    {
+      "id": 30,
+      "prompt": "Se quieren recibir informes de fallos en la negociación o el transporte TLS entre servidores SMTP, en lugar de publicar una política de exigencia de TLS. Señale el mecanismo:",
+      "options": [
+        "S/MIME",
+        "SPF",
+        "OpenPGP",
+        "TLS-RPT"
+      ],
+      "answer": "D",
+      "explanation": "TLS-RPT permite solicitar informes agregados sobre problemas de entrega SMTP relacionados con TLS. La política que exige requisitos de transporte se publica mediante mecanismos como MTA-STS. [RFC 8460](https://www.rfc-editor.org/rfc/rfc8460.html) · [Bloque IV, tema 3, § 2.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#23-autenticación-de-dominios-y-protección)."
+    },
+    {
+      "id": 31,
+      "prompt": "Se quiere preparar un contenedor para iniciarlo más adelante con una orden separada. Seleccione el comando de Docker que crea el contenedor sin iniciarlo.",
+      "options": [
+        "`docker run`",
+        "`docker start`",
+        "`docker create`",
+        "`docker exec`"
+      ],
+      "answer": "C",
+      "explanation": "`docker create` genera el contenedor y deja pendiente su ejecución. `docker start` permite iniciarlo después. [Docker, docker container create](https://docs.docker.com/reference/cli/docker/container/create/) · [Bloque IV, tema 3, § 3.4](../bloque-04-sistemas-y-comunicaciones/tema-03.md#34-ciclo-de-vida-y-comandos)."
+    },
+    {
+      "id": 32,
+      "prompt": "El receptor quiere comprobar mediante una clave pública obtenida por DNS la firma de partes de un mensaje de correo. Indique el mecanismo de autenticación:",
+      "options": [
+        "MTA-STS",
+        "DKIM",
+        "SPF",
+        "TLS-RPT"
+      ],
+      "answer": "B",
+      "explanation": "DKIM permite verificar la firma de partes del mensaje usando la clave pública publicada por el dominio firmante. Una verificación correcta confirma la firma y la integridad de las partes cubiertas. [RFC 6376](https://www.rfc-editor.org/rfc/rfc6376.html) · [Bloque IV, tema 3, § 2.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#23-autenticación-de-dominios-y-protección)."
+    },
+    {
+      "id": 33,
+      "prompt": "¿Qué puerto TCP está registrado para submission de correo con TLS implícito?",
+      "options": [
+        "993",
+        "587",
+        "995",
+        "465"
+      ],
+      "answer": "D",
+      "explanation": "El puerto TCP 465 corresponde a submission con TLS implícito. La negociación TLS precede al intercambio de órdenes SMTP. [RFC 8314](https://www.rfc-editor.org/rfc/rfc8314.html) · [Bloque IV, tema 3, § 1.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#13-smtp-y-esmtp)."
+    },
+    {
+      "id": 34,
+      "prompt": "¿Qué codificación MIME permite representar datos binarios mediante caracteres ASCII sin proporcionar cifrado?",
+      "options": [
+        "SHA-256",
+        "UTF-16",
+        "AES-GCM",
+        "base64"
+      ],
+      "answer": "D",
+      "explanation": "Base64 representa bytes mediante caracteres ASCII transportables en MIME. Los datos se recuperan mediante la decodificación del contenido. [RFC 2045](https://www.rfc-editor.org/rfc/rfc2045.html) · [Bloque IV, tema 3, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#12-formato-del-mensaje)."
+    },
+    {
+      "id": 35,
+      "prompt": "Un valor se necesita durante la construcción de una imagen Docker, pero no debe convertirse automáticamente en una variable de entorno del contenedor. En el Dockerfile se define con:",
+      "options": [
+        "USER",
+        "ARG",
+        "ENV",
+        "EXPOSE"
+      ],
+      "answer": "B",
+      "explanation": "`ARG` declara un valor disponible en la construcción dentro de su ámbito. Para definir una variable que quede en el entorno de la imagen se emplea `ENV`. [Docker, referencia de Dockerfile](https://docs.docker.com/reference/dockerfile/) · [Bloque IV, tema 3, § 3.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#33-dockerfile-y-construcción)."
+    },
+    {
+      "id": 36,
+      "prompt": "¿Qué característica esencial del cloud permite aprovisionar y liberar recursos rápidamente según la demanda?",
+      "options": [
+        "Agrupación de recursos.",
+        "Elasticidad rápida.",
+        "Servicio medido.",
+        "Acceso amplio por red."
+      ],
+      "answer": "B",
+      "explanation": "La elasticidad rápida permite aumentar o liberar capacidad conforme cambia la demanda. Desde el punto de vista del consumidor, los recursos se ajustan con rapidez al trabajo que se requiere. [NIST SP 800-145, definición de cloud](https://csrc.nist.gov/pubs/sp/800/145/final) · [Bloque IV, tema 3, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#61-características-esenciales)."
+    },
+    {
+      "id": 37,
+      "prompt": "¿Qué componente del ecosistema Netflix OSS se asocia al registro y descubrimiento de servicios?",
+      "options": [
+        "Hystrix.",
+        "Eureka.",
+        "Zuul.",
+        "Ribbon."
+      ],
+      "answer": "B",
+      "explanation": "Eureka mantiene un registro de instancias de servicio. Los clientes consultan ese registro para descubrir a qué instancia pueden dirigirse. [Netflix Eureka, documentación](https://github.com/Netflix/eureka/wiki/Eureka-at-a-glance) · [Bloque IV, tema 3, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#52-comunicación-y-descubrimiento)."
+    },
+    {
+      "id": 38,
+      "prompt": "En una instalación habitual de Postfix, los parámetros generales se comprueban en:",
+      "options": [
+        "`/etc/aliases`",
+        "`/etc/dovecot/dovecot.conf`",
+        "`/etc/postfix/main.cf`",
+        "`/etc/postfix/master.cf`"
+      ],
+      "answer": "C",
+      "explanation": "`/etc/postfix/main.cf` es el archivo habitual de parámetros generales de Postfix. La definición de los servicios del sistema se mantiene en `master.cf`. [Postfix, parámetros de configuración](https://www.postfix.org/postconf.5.html) · [Bloque IV, tema 3, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#21-servidores-y-almacenamiento)."
+    },
+    {
+      "id": 39,
+      "prompt": "¿Qué parámetro de Postfix configura el nombre utilizado por el cliente SMTP saliente en HELO o EHLO?",
+      "options": [
+        "`relay_domains`",
+        "`smtp_helo_name`",
+        "`mydestination`",
+        "`smtpd_banner`"
+      ],
+      "answer": "B",
+      "explanation": "`smtp_helo_name` determina el nombre que presenta el cliente SMTP de Postfix en su saludo `HELO` o `EHLO` al servidor de destino. [Postfix, parámetros de configuración](https://www.postfix.org/postconf.5.html) · [Bloque IV, tema 3, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#21-servidores-y-almacenamiento)."
+    },
+    {
+      "id": 40,
+      "prompt": "Un servidor de correo debe almacenar los mensajes como archivos individuales, clasificados en los directorios cur, new y tmp, en vez de acumularlos en un único fichero de buzón. Seleccione el formato.",
+      "options": [
+        "Maildir.",
+        "PST.",
+        "EML como formato de directorios.",
+        "Mbox."
+      ],
+      "answer": "A",
+      "explanation": "Maildir guarda cada mensaje en un archivo individual. La estructura distingue `tmp` para la entrega temporal, `new` para mensajes recién entregados y `cur` para los mensajes trasladados al área de mensajes actuales. [Dovecot, formato Maildir](https://doc.dovecot.org/2.3/admin_manual/mailbox_formats/maildir/) · [Bloque IV, tema 3, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#21-servidores-y-almacenamiento)."
+    },
+    {
+      "id": 41,
+      "prompt": "¿Qué parámetro de Content-Type delimita las partes de un mensaje MIME multiparte?",
+      "options": [
+        "`name`",
+        "`boundary`",
+        "`filename`",
+        "`charset`"
+      ],
+      "answer": "B",
+      "explanation": "El parámetro `boundary` establece la cadena delimitadora que separa las partes de un cuerpo MIME multiparte. [RFC 2046](https://www.rfc-editor.org/rfc/rfc2046.html) · [Bloque IV, tema 3, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#12-formato-del-mensaje)."
+    },
+    {
+      "id": 42,
+      "prompt": "Durante una transacción POP3 un usuario marca un mensaje para borrarlo. Antes de finalizar la sesión decide conservarlo y quiere cancelar todas las marcas de borrado de la transacción. Seleccione el comando apropiado.",
+      "options": [
+        "QUIT",
+        "RSET",
+        "STAT",
+        "DELE"
+      ],
+      "answer": "B",
+      "explanation": "`RSET` retira las marcas de borrado aplicadas durante la transacción POP3. Los mensajes vuelven a estar disponibles antes de cerrar esa sesión. [RFC 1939](https://www.rfc-editor.org/rfc/rfc1939.html) · [Bloque IV, tema 3, § 1.4](../bloque-04-sistemas-y-comunicaciones/tema-03.md#14-pop3)."
+    },
+    {
+      "id": 43,
+      "prompt": "Un contenedor necesita acceder a un directorio ya existente del anfitrión, elegido por su ruta concreta. La modalidad de montaje correspondiente es:",
+      "options": [
+        "Capa escribible.",
+        "Volumen gestionado.",
+        "Bind mount.",
+        "Registry."
+      ],
+      "answer": "C",
+      "explanation": "Un bind mount vincula al contenedor una ruta concreta del sistema de archivos del anfitrión. La ruta origen es la que el administrador especifica para el montaje. [Docker, bind mounts](https://docs.docker.com/engine/storage/bind-mounts/) · [Bloque IV, tema 3, § 3.5](../bloque-04-sistemas-y-comunicaciones/tema-03.md#35-persistencia-redes-y-compose)."
+    },
+    {
+      "id": 44,
+      "prompt": "¿Qué recurso constituye la unidad mínima desplegable de Kubernetes?",
+      "options": [
+        "Service",
+        "Pod",
+        "Namespace",
+        "Deployment"
+      ],
+      "answer": "B",
+      "explanation": "El Pod es la unidad que Kubernetes coloca en un nodo. Puede agrupar uno o varios contenedores que comparten determinados recursos, como la red del Pod. [Kubernetes, Pods](https://kubernetes.io/docs/concepts/workloads/pods/) · [Bloque IV, tema 3, § 4.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#41-arquitectura-kubernetes) · [Bloque IV, tema 3, § 4.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#42-objetos-y-controladores)."
+    },
+    {
+      "id": 45,
+      "prompt": "¿Qué agente de Kubernetes gestiona los Pods asignados a un nodo?",
+      "options": [
+        "kube-proxy",
+        "kubelet",
+        "Helm",
+        "kube-apiserver"
+      ],
+      "answer": "B",
+      "explanation": "El kubelet es el agente del nodo que vela por que se ejecuten los contenedores de los Pods asignados a ese nodo. [Kubernetes, componentes del clúster](https://kubernetes.io/docs/concepts/overview/components/) · [Bloque IV, tema 3, § 4.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#41-arquitectura-kubernetes)."
+    },
+    {
+      "id": 46,
+      "prompt": "¿Qué RFC define On-Demand Mail Relay (ODMR), para sistemas con conectividad intermitente?",
+      "options": [
+        "RFC 7208.",
+        "RFC 6376.",
+        "RFC 2142.",
+        "RFC 2645."
+      ],
+      "answer": "D",
+      "explanation": "RFC 2645 define On-Demand Mail Relay para que determinados sistemas puedan solicitar la entrega de correo cuando se conectan. [RFC 2645](https://www.rfc-editor.org/rfc/rfc2645.html) · [Bloque IV, tema 3, § 1.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#13-smtp-y-esmtp)."
+    },
+    {
+      "id": 47,
+      "prompt": "Una aplicación tarda en inicializarse. Elija la sonda de Kubernetes que retrasa las comprobaciones de vitalidad y disponibilidad hasta que el arranque se considera correcto:",
+      "options": [
+        "`readinessProbe`",
+        "`startupProbe`",
+        "`livenessProbe`",
+        "`exec`"
+      ],
+      "answer": "B",
+      "explanation": "La `startupProbe` comprueba si ha terminado el arranque. Las sondas de vitalidad y disponibilidad se activan después de que esa comprobación tenga éxito. [Kubernetes, sondas de contenedores](https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/) · [Bloque IV, tema 3, § 4.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#43-acceso-y-escalado)."
+    },
+    {
+      "id": 48,
+      "prompt": "¿Qué comando SMTP utiliza un cliente para iniciar una sesión ESMTP y conocer extensiones del servidor?",
+      "options": [
+        "VRFY",
+        "EHLO",
+        "HELO",
+        "NOOP"
+      ],
+      "answer": "B",
+      "explanation": "`EHLO` inicia la conversación ESMTP y permite al cliente conocer las extensiones que anuncia el servidor. [RFC 5321](https://www.rfc-editor.org/rfc/rfc5321.html) · [Bloque IV, tema 3, § 1.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#13-smtp-y-esmtp)."
+    },
+    {
+      "id": 49,
+      "prompt": "¿Qué publicación del NIST define cinco características esenciales, tres modelos de servicio y cuatro modelos de despliegue cloud?",
+      "options": [
+        "SP 800-218.",
+        "SP 800-34.",
+        "SP 800-145.",
+        "SP 800-53."
+      ],
+      "answer": "C",
+      "explanation": "NIST SP 800-145 organiza la definición de cloud en cinco características esenciales, tres modelos de servicio y cuatro modelos de despliegue. [NIST SP 800-145, definición de cloud](https://csrc.nist.gov/pubs/sp/800/145/final) · [Bloque IV, tema 3, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#61-características-esenciales) · [Bloque IV, tema 3, § 6.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#62-modelos-de-servicio) · [Bloque IV, tema 3, § 6.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#63-nubes-privadas-públicas-e-híbridas)."
+    },
+    {
+      "id": 50,
+      "prompt": "En Kubernetes cabe distinguir el volumen persistente de la solicitud de almacenamiento que formula una carga. Esta última se representa mediante:",
+      "options": [
+        "PersistentVolumeClaim",
+        "PersistentVolume",
+        "ConfigMap",
+        "StorageClass"
+      ],
+      "answer": "A",
+      "explanation": "Una PersistentVolumeClaim es una solicitud de almacenamiento con requisitos como capacidad y modo de acceso. Kubernetes puede vincularla a un PersistentVolume adecuado. [Kubernetes, Persistent Volumes](https://kubernetes.io/docs/concepts/storage/persistent-volumes/) · [Bloque IV, tema 3, § 4.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#42-objetos-y-controladores) · [Bloque IV, tema 3, § 4.4](../bloque-04-sistemas-y-comunicaciones/tema-03.md#44-comandos-de-administración)."
+    },
+    {
+      "id": 51,
+      "prompt": "¿Qué cabecera de correo permite identificar individualmente un mensaje?",
+      "options": [
+        "`Reply-To`",
+        "`Return-Path`",
+        "`Subject`",
+        "`Message-ID`"
+      ],
+      "answer": "D",
+      "explanation": "`Message-ID` es el campo previsto para asignar un identificador individual al mensaje. Otros campos de cabecera pueden referirse a él para relacionar respuestas. [RFC 5322](https://www.rfc-editor.org/rfc/rfc5322.html) · [Bloque IV, tema 3, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#12-formato-del-mensaje)."
+    },
+    {
+      "id": 52,
+      "prompt": "En Kubernetes se crea un Pod y todavía no tiene nodo asignado. Seleccione el componente que debe elegir el nodo de ejecución según los requisitos de la carga.",
+      "options": [
+        "kube-scheduler",
+        "kubelet",
+        "kube-controller-manager",
+        "etcd"
+      ],
+      "answer": "A",
+      "explanation": "`kube-scheduler` busca Pods aún sin nodo y selecciona dónde planificarlos de acuerdo con sus requisitos y con la capacidad disponible. [Kubernetes, componentes del clúster](https://kubernetes.io/docs/concepts/overview/components/) · [Bloque IV, tema 3, § 4.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#41-arquitectura-kubernetes)."
+    },
+    {
+      "id": 53,
+      "prompt": "¿Qué producto permite operar un registro privado de imágenes compatible con OCI?",
+      "options": [
+        "Dovecot.",
+        "Grafana.",
+        "Ansible.",
+        "Harbor."
+      ],
+      "answer": "D",
+      "explanation": "Harbor permite hospedar un registro privado para imágenes y otros artefactos compatibles con OCI. [Proyecto Harbor](https://goharbor.io/) · [Bloque IV, tema 3, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#32-imágenes-registros-y-estándares)."
+    },
+    {
+      "id": 54,
+      "prompt": "El receptor quiere comprobar si la dirección IP del emisor está autorizada para la identidad SMTP evaluada. Señale el mecanismo que realiza esa comprobación:",
+      "options": [
+        "SPF",
+        "DMARC",
+        "DKIM",
+        "ARC"
+      ],
+      "answer": "A",
+      "explanation": "SPF comprueba si la IP remitente está autorizada por la política del dominio de la identidad SMTP evaluada, como la del remitente del sobre. [RFC 7208](https://www.rfc-editor.org/rfc/rfc7208.html) · [Bloque IV, tema 3, § 2.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#23-autenticación-de-dominios-y-protección)."
+    },
+    {
+      "id": 55,
+      "prompt": "Una aplicación solo necesita exponer un Service dentro de su clúster Kubernetes. Se desea la dirección interna estable del tipo predeterminado. Ese tipo es:",
+      "options": [
+        "NodePort",
+        "ClusterIP",
+        "ExternalName",
+        "LoadBalancer"
+      ],
+      "answer": "B",
+      "explanation": "ClusterIP es el tipo predeterminado de Service y proporciona una dirección virtual accesible dentro del clúster. [Kubernetes, Service](https://kubernetes.io/docs/concepts/services-networking/service/) · [Bloque IV, tema 3, § 4.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#43-acceso-y-escalado)."
+    },
+    {
+      "id": 56,
+      "prompt": "Un cliente POP3 ya ha conectado sin TLS y, antes de autenticarse, pide elevar la conexión a cifrada. ¿Qué comando utiliza?",
+      "options": [
+        "STARTTLS",
+        "AUTH TLS",
+        "STLS",
+        "RETR"
+      ],
+      "answer": "C",
+      "explanation": "`STLS` es la orden POP3 que solicita iniciar TLS sobre una conexión ya establecida. Debe enviarse antes de autenticar al usuario, si el servidor anuncia soporte. [RFC 2595](https://www.rfc-editor.org/rfc/rfc2595.html) · [Bloque IV, tema 3, § 1.4](../bloque-04-sistemas-y-comunicaciones/tema-03.md#14-pop3)."
+    },
+    {
+      "id": 57,
+      "prompt": "¿Qué herramienta permite gestionar contenedores sin depender obligatoriamente de un daemon central y admite ejecución rootless?",
+      "options": [
+        "Kube-scheduler.",
+        "Docker Swarm.",
+        "Podman.",
+        "Kube-proxy."
+      ],
+      "answer": "C",
+      "explanation": "Podman puede gestionar contenedores sin un demonio central permanente. También admite su ejecución bajo una cuenta sin privilegios de root. [Podman, documentación](https://podman.io/docs) · [Bloque IV, tema 3, § 3.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#31-fundamentos) · [Bloque IV, tema 3, § 3.4](../bloque-04-sistemas-y-comunicaciones/tema-03.md#34-ciclo-de-vida-y-comandos)."
+    },
+    {
+      "id": 58,
+      "prompt": "Un mensaje MIME incluye texto plano y HTML como representaciones alternativas del mismo contenido. El tipo de contenedor apropiado es:",
+      "options": [
+        "`multipart/mixed`",
+        "`multipart/form-data`",
+        "`multipart/alternative`",
+        "`application/octet-stream`"
+      ],
+      "answer": "C",
+      "explanation": "`multipart/alternative` agrupa varias representaciones del mismo contenido, como texto plano y HTML. El cliente escoge cuál mostrar según sus capacidades. [RFC 2046](https://www.rfc-editor.org/rfc/rfc2046.html) · [Bloque IV, tema 3, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#12-formato-del-mensaje)."
+    },
+    {
+      "id": 59,
+      "prompt": "¿Qué componente de OpenStack proporciona servicios de identidad y autenticación?",
+      "options": [
+        "Keystone.",
+        "Neutron.",
+        "Nova.",
+        "Horizon."
+      ],
+      "answer": "A",
+      "explanation": "Keystone proporciona la identidad y autenticación de OpenStack. Permite obtener credenciales de servicio conforme a los permisos de la identidad autenticada. [OpenStack, Keystone](https://docs.openstack.org/keystone/latest/) · [Bloque IV, tema 3, § 6.4](../bloque-04-sistemas-y-comunicaciones/tema-03.md#64-plataformas-y-servicios)."
+    },
+    {
+      "id": 60,
+      "prompt": "¿Qué componente de OpenStack administra el almacenamiento persistente de bloques?",
+      "options": [
+        "Neutron.",
+        "Swift.",
+        "Glance.",
+        "Cinder."
+      ],
+      "answer": "D",
+      "explanation": "Cinder proporciona almacenamiento persistente de bloques en OpenStack. Gestiona volúmenes que se pueden asociar a instancias compatibles. [OpenStack, Cinder](https://docs.openstack.org/cinder/latest/) · [Bloque IV, tema 3, § 6.4](../bloque-04-sistemas-y-comunicaciones/tema-03.md#64-plataformas-y-servicios)."
+    },
+    {
+      "id": 61,
+      "prompt": "¿En qué modelo de servicio cloud el consumidor despliega aplicaciones mientras el proveedor gestiona el sistema operativo y la plataforma de ejecución?",
+      "options": [
+        "SaaS",
+        "DaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "answer": "C",
+      "explanation": "En PaaS se publica la aplicación sobre un entorno gestionado por el proveedor. Este opera el sistema y la plataforma de ejecución subyacentes. [NIST SP 800-145, definición de cloud](https://csrc.nist.gov/pubs/sp/800/145/final) · [Bloque IV, tema 3, § 6.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#62-modelos-de-servicio)."
+    },
+    {
+      "id": 62,
+      "prompt": "¿Qué proyecto facilita la instrumentación, recopilación y exportación de señales de telemetría como trazas, métricas y logs?",
+      "options": [
+        "Kubernetes.",
+        "OpenStack.",
+        "Helm.",
+        "OpenTelemetry."
+      ],
+      "answer": "D",
+      "explanation": "OpenTelemetry proporciona API, SDK y herramientas para instrumentar aplicaciones y recopilar y exportar trazas, métricas y logs. [OpenTelemetry, documentación](https://opentelemetry.io/docs/) · [Bloque IV, tema 3, § 5.5](../bloque-04-sistemas-y-comunicaciones/tema-03.md#55-despliegue-observabilidad-y-seguridad)."
+    },
+    {
+      "id": 63,
+      "prompt": "Un Dockerfile debe indicar qué puerto escucha el programa dentro del contenedor. La declaración tiene carácter informativo y se gestionará la publicación por separado. Identifique la instrucción.",
+      "options": [
+        "PUBLISH",
+        "ENTRYPOINT",
+        "EXPOSE",
+        "VOLUME"
+      ],
+      "answer": "C",
+      "explanation": "`EXPOSE` documenta los puertos en los que escucha la aplicación en la imagen. La publicación hacia el anfitrión se configura al desplegar el contenedor. [Docker, referencia de Dockerfile](https://docs.docker.com/reference/dockerfile/) · [Bloque IV, tema 3, § 3.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#33-dockerfile-y-construcción)."
+    },
+    {
+      "id": 64,
+      "prompt": "¿Qué mecanismo del núcleo Linux aísla las vistas de recursos de procesos, como PID y red?",
+      "options": [
+        "Namespaces.",
+        "Journaling.",
+        "Cgroups.",
+        "LVM."
+      ],
+      "answer": "A",
+      "explanation": "Los namespaces aíslan la vista de recursos del núcleo para un conjunto de procesos. Entre esos recursos pueden estar los identificadores de proceso y la red. [Manual de namespaces en Linux](https://man7.org/linux/man-pages/man7/namespaces.7.html) · [Bloque IV, tema 3, § 3.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#31-fundamentos)."
+    },
+    {
+      "id": 65,
+      "prompt": "En un Dockerfile, la instrucción que declara directamente la imagen base de una etapa de construcción es:",
+      "options": [
+        "ARG",
+        "WORKDIR",
+        "FROM",
+        "RUN"
+      ],
+      "answer": "C",
+      "explanation": "`FROM` inicia una etapa de construcción y marca la imagen base sobre la que se ejecutarán las instrucciones de esa etapa. [Docker, referencia de Dockerfile](https://docs.docker.com/reference/dockerfile/) · [Bloque IV, tema 3, § 3.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#33-dockerfile-y-construcción)."
+    },
+    {
+      "id": 66,
+      "prompt": "¿Qué mecanismo Linux permite restringir las llamadas al sistema disponibles para un proceso?",
+      "options": [
+        "PAM.",
+        "GRUB.",
+        "Seccomp.",
+        "Systemd timers."
+      ],
+      "answer": "C",
+      "explanation": "Seccomp limita qué llamadas al sistema puede realizar un proceso. Un perfil de ejecución puede aplicarlo como medida de aislamiento del contenedor. [Linux Kernel, filtros seccomp](https://docs.kernel.org/userspace-api/seccomp_filter.html) · [Bloque IV, tema 3, § 3.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#31-fundamentos)."
+    },
+    {
+      "id": 67,
+      "prompt": "El servidor SMTP de destino rechaza temporalmente un mensaje y el agente emisor debe conservarlo para reintentar la entrega más adelante. ¿A qué familia de respuestas pertenece un rechazo temporal de SMTP?",
+      "options": [
+        "5xx",
+        "4xx",
+        "3xx",
+        "2xx"
+      ],
+      "answer": "B",
+      "explanation": "En SMTP, un código 4xx indica un fallo temporal. El cliente puede volver a intentar la entrega conforme a su política de reintentos. [RFC 5321](https://www.rfc-editor.org/rfc/rfc5321.html) · [Bloque IV, tema 3, § 1.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#13-smtp-y-esmtp)."
+    },
+    {
+      "id": 68,
+      "prompt": "En una transacción SMTP, el cliente comunica el remitente del sobre antes de indicar el destinatario. Indique la orden que establece ese remitente:",
+      "options": [
+        "RCPT TO",
+        "DATA",
+        "EHLO",
+        "MAIL FROM"
+      ],
+      "answer": "D",
+      "explanation": "`MAIL FROM` inicia la transacción SMTP y establece el remitente del sobre. Después se especifican los destinatarios mediante `RCPT TO`. [RFC 5321](https://www.rfc-editor.org/rfc/rfc5321.html) · [Bloque IV, tema 3, § 1.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#13-smtp-y-esmtp)."
+    },
+    {
+      "id": 69,
+      "prompt": "¿En qué modelo de servicio cloud el consumidor administra habitualmente el sistema operativo invitado sobre infraestructura del proveedor?",
+      "options": [
+        "FaaS",
+        "PaaS",
+        "IaaS",
+        "SaaS"
+      ],
+      "answer": "C",
+      "explanation": "En IaaS, el proveedor ofrece infraestructura de cómputo, red y almacenamiento. El consumidor administra normalmente el sistema operativo invitado y sus aplicaciones. [NIST SP 800-145, definición de cloud](https://csrc.nist.gov/pubs/sp/800/145/final) · [Bloque IV, tema 3, § 6.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#62-modelos-de-servicio)."
+    },
+    {
+      "id": 70,
+      "prompt": "¿Qué patrón conserva una secuencia de eventos como fuente del estado de una entidad?",
+      "options": [
+        "Bulkhead.",
+        "Circuit Breaker.",
+        "Event Sourcing.",
+        "Transactional Outbox."
+      ],
+      "answer": "C",
+      "explanation": "Event Sourcing guarda los eventos que han modificado una entidad como fuente de su estado. Ese estado se puede reconstruir aplicando los eventos en orden. [Microsoft Azure, patrón Event Sourcing](https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing) · [Bloque IV, tema 3, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#53-datos-y-transacciones-distribuidas)."
+    },
+    {
+      "id": 71,
+      "prompt": "¿Qué iniciativa mantiene especificaciones abiertas de imágenes, ejecución y distribución de contenedores?",
+      "options": [
+        "CNI",
+        "OCI",
+        "CRI",
+        "CSI"
+      ],
+      "answer": "B",
+      "explanation": "OCI mantiene especificaciones abiertas para el formato de imagen, el entorno de ejecución y la distribución de contenedores. [Open Container Initiative, especificaciones](https://opencontainers.org/) · [Bloque IV, tema 3, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#32-imágenes-registros-y-estándares)."
+    },
+    {
+      "id": 72,
+      "prompt": "Un equipo va a desplegar un servicio gestionado de Kubernetes en Azure. Indique la oferta de Microsoft que corresponde a ese servicio:",
+      "options": [
+        "EC2",
+        "AKS",
+        "GKE",
+        "EKS"
+      ],
+      "answer": "B",
+      "explanation": "Azure Kubernetes Service (AKS) es la oferta de Kubernetes gestionado de Microsoft Azure. [Microsoft Learn, Azure Kubernetes Service](https://learn.microsoft.com/en-us/azure/aks/what-is-aks) · [Bloque IV, tema 3, § 6.4](../bloque-04-sistemas-y-comunicaciones/tema-03.md#64-plataformas-y-servicios)."
+    },
+    {
+      "id": 73,
+      "prompt": "¿Qué modelo de despliegue del NIST reserva una nube a organizaciones que comparten requisitos o intereses comunes?",
+      "options": [
+        "Multicloud.",
+        "Nube comunitaria.",
+        "Nube híbrida.",
+        "Nube pública."
+      ],
+      "answer": "B",
+      "explanation": "En la clasificación del NIST, la nube comunitaria se reserva a una comunidad de organizaciones con requisitos o intereses compartidos. [NIST SP 800-145, definición de cloud](https://csrc.nist.gov/pubs/sp/800/145/final) · [Bloque IV, tema 3, § 6.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#63-nubes-privadas-públicas-e-híbridas)."
+    },
+    {
+      "id": 74,
+      "prompt": "Tras reiniciar el plano de control de Kubernetes, se necesitan conservar los objetos que describen el estado del clúster. Indique el almacén que cumple esa función.",
+      "options": [
+        "CoreDNS",
+        "containerd",
+        "kube-proxy",
+        "etcd"
+      ],
+      "answer": "D",
+      "explanation": "etcd es el almacén persistente de clave y valor que conserva los datos de estado del clúster Kubernetes. [Kubernetes, componentes del clúster](https://kubernetes.io/docs/concepts/overview/components/) · [Bloque IV, tema 3, § 4.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#41-arquitectura-kubernetes)."
+    },
+    {
+      "id": 75,
+      "prompt": "¿Qué servidor proporciona habitualmente acceso a buzones mediante IMAP y POP3?",
+      "options": [
+        "Postfix.",
+        "Dovecot.",
+        "Sendmail.",
+        "Thunderbird."
+      ],
+      "answer": "B",
+      "explanation": "Dovecot proporciona acceso a buzones a través de IMAP y POP3. Un sistema de correo puede combinarlo con un MTA que se ocupe del transporte SMTP. [Dovecot, documentación](https://doc.dovecot.org/) · [Bloque IV, tema 3, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#21-servidores-y-almacenamiento)."
+    },
+    {
+      "id": 76,
+      "prompt": "El equipo quiere desplegar una copia de un Pod de monitorización en cada nodo elegible. El controlador que persigue ese patrón de despliegue es:",
+      "options": [
+        "Deployment",
+        "DaemonSet",
+        "HorizontalPodAutoscaler",
+        "CronJob"
+      ],
+      "answer": "B",
+      "explanation": "DaemonSet procura que una copia del Pod se ejecute en cada nodo elegible. Se usa, por ejemplo, para agentes de monitorización que deben existir en todos esos nodos. [Kubernetes, DaemonSet](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) · [Bloque IV, tema 3, § 4.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#42-objetos-y-controladores)."
+    },
+    {
+      "id": 77,
+      "prompt": "¿Qué agente realiza la entrega final al buzón de destino?",
+      "options": [
+        "MUA",
+        "MTA",
+        "MSA",
+        "MDA"
+      ],
+      "answer": "D",
+      "explanation": "El MDA realiza la entrega final al buzón del destinatario, donde el mensaje queda disponible para su consulta. [RFC 5598](https://www.rfc-editor.org/rfc/rfc5598.html) · [Bloque IV, tema 3, § 1.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#11-arquitectura-y-agentes)."
+    },
+    {
+      "id": 78,
+      "prompt": "La demanda de una aplicación fluctúa. En Kubernetes se quiere ajustar automáticamente el número de réplicas a partir de las métricas configuradas. Indique el recurso:",
+      "options": [
+        "NetworkPolicy",
+        "ResourceQuota",
+        "HorizontalPodAutoscaler",
+        "StorageClass"
+      ],
+      "answer": "C",
+      "explanation": "HorizontalPodAutoscaler ajusta el número de réplicas del recurso a partir de métricas y valores objetivo configurados. [Kubernetes, Horizontal Pod Autoscaling](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/) · [Bloque IV, tema 3, § 4.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#43-acceso-y-escalado)."
+    },
+    {
+      "id": 79,
+      "prompt": "Un dominio publica dos registros MX con preferencias 10 y 20. Si los dos destinos están disponibles, señale el criterio que determina cuál se intenta primero.",
+      "options": [
+        "La del nombre más largo.",
+        "La de valor numérico mayor.",
+        "La de valor numérico menor.",
+        "La del registro publicado más recientemente."
+      ],
+      "answer": "C",
+      "explanation": "El valor numérico más bajo indica el MX preferido. Los de valor más alto permiten ofrecer destinos alternativos. [RFC 5321](https://www.rfc-editor.org/rfc/rfc5321.html) · [Bloque IV, tema 3, § 2.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#22-dns-aplicado-al-correo)."
+    },
+    {
+      "id": 80,
+      "prompt": "En un Deployment de Kubernetes con estrategia RollingUpdate, ¿qué parámetro controla cuántos Pods adicionales pueden crearse por encima del número de réplicas deseado durante la actualización?",
+      "options": [
+        "`maxUnavailable`.",
+        "`minReadySeconds`.",
+        "`maxSurge`.",
+        "`revisionHistoryLimit`."
+      ],
+      "answer": "C",
+      "explanation": "`maxSurge` acota las réplicas adicionales durante una actualización gradual. `maxUnavailable` limita cuántas pueden faltar respecto al objetivo de disponibilidad. [Kubernetes, RollingUpdate](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/#rolling-update-deployment) · [Bloque IV, tema 3, § 4.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#43-acceso-y-escalado)."
+    },
+    {
+      "id": 81,
+      "prompt": "¿Qué recurso administra ReplicaSets y actualizaciones declarativas de cargas normalmente sin estado?",
+      "options": [
+        "Deployment",
+        "DaemonSet",
+        "Job",
+        "Service"
+      ],
+      "answer": "A",
+      "explanation": "Deployment gestiona ReplicaSets y despliega cambios declarativos sobre sus Pods. Se usa habitualmente para cargas sin estado. [Kubernetes, Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) · [Bloque IV, tema 3, § 4.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#42-objetos-y-controladores)."
+    },
+    {
+      "id": 82,
+      "prompt": "En un despliegue blue-green se detecta un fallo minutos después de conmutar el tráfico al entorno nuevo. El entorno anterior se conserva operativo y el cambio no afectó al esquema de datos. ¿Cómo puede restablecerse con mayor rapidez la versión anterior?",
+      "options": [
+        "Eliminar los dos entornos y volver a desplegar la versión anterior.",
+        "Reencaminar el tráfico hacia el entorno anterior.",
+        "Aumentar las réplicas de la nueva versión mientras se sustituye el entorno anterior.",
+        "Reducir las réplicas del entorno anterior y volver a reiniciar el nuevo."
+      ],
+      "answer": "B",
+      "explanation": "El entorno anterior puede volver a recibir tráfico de inmediato mientras se investiga el fallo. Se aprovecha la separación que proporciona blue-green. [Bloque IV, tema 3, § 5.5](../bloque-04-sistemas-y-comunicaciones/tema-03.md#55-despliegue-observabilidad-y-seguridad)."
+    },
+    {
+      "id": 83,
+      "prompt": "Un cliente IMAP quiere abrir un buzón para consultarlo en modo de solo lectura, no en el modo ordinario de SELECT. Seleccione el comando apropiado.",
+      "options": [
+        "STORE",
+        "EXAMINE",
+        "SELECT",
+        "FETCH"
+      ],
+      "answer": "B",
+      "explanation": "`EXAMINE` abre un buzón IMAP en modo de solo lectura y permite inspeccionar su contenido en ese estado. [RFC 9051](https://www.rfc-editor.org/rfc/rfc9051.html) · [Bloque IV, tema 3, § 1.5](../bloque-04-sistemas-y-comunicaciones/tema-03.md#15-imap)."
+    },
+    {
+      "id": 84,
+      "prompt": "Antes de enviar una orden SMTP, el cliente recibe un saludo del servidor Postfix. El parámetro que permite configurar el texto de ese saludo inicial es:",
+      "options": [
+        "`smtp_helo_name`",
+        "`relayhost`",
+        "`smtpd_banner`",
+        "`mydestination`"
+      ],
+      "answer": "C",
+      "explanation": "`smtpd_banner` configura el saludo inicial que presenta el servidor SMTP de Postfix al cliente al aceptar la conexión. [Postfix, parámetros de configuración](https://www.postfix.org/postconf.5.html) · [Bloque IV, tema 3, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#21-servidores-y-almacenamiento)."
+    },
+    {
+      "id": 85,
+      "prompt": "¿Qué puerto TCP corresponde al acceso IMAP con TLS implícito?",
+      "options": [
+        "995",
+        "465",
+        "993",
+        "143"
+      ],
+      "answer": "C",
+      "explanation": "IMAP con TLS implícito utiliza el puerto TCP 993. La conexión segura se establece antes de las órdenes IMAP. [RFC 8314](https://www.rfc-editor.org/rfc/rfc8314.html) · [Bloque IV, tema 3, § 1.5](../bloque-04-sistemas-y-comunicaciones/tema-03.md#15-imap)."
+    },
+    {
+      "id": 86,
+      "prompt": "¿Qué runtime de contenedores implementa la interfaz CRI de Kubernetes?",
+      "options": [
+        "BuildKit",
+        "CRI-O",
+        "Docker Compose",
+        "runc directamente como servidor CRI"
+      ],
+      "answer": "B",
+      "explanation": "CRI-O implementa CRI y se integra con kubelet para ejecutar los contenedores de Kubernetes. [Proyecto CRI-O](https://cri-o.io/) · [Bloque IV, tema 3, § 4.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#41-arquitectura-kubernetes)."
+    },
+    {
+      "id": 87,
+      "prompt": "Durante una incidencia, una instancia sigue viva pero todavía no debe recibir tráfico ordinario. La sonda que comprueba si está lista para recibirlo es:",
+      "options": [
+        "`startupProbe`",
+        "`postStart`",
+        "`readinessProbe`",
+        "`livenessProbe`"
+      ],
+      "answer": "C",
+      "explanation": "`readinessProbe` determina si una instancia puede recibir tráfico ordinario. Si la comprobación falla, Kubernetes deja de considerarla como destino listo del servicio. [Kubernetes, sondas de contenedores](https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/) · [Bloque IV, tema 3, § 4.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#43-acceso-y-escalado)."
+    },
+    {
+      "id": 88,
+      "prompt": "¿Qué mecanismo permite publicar, en modo `enforce`, una política de transporte SMTP que exige TLS y validación del certificado?",
+      "options": [
+        "SPF",
+        "MTA-STS",
+        "DKIM",
+        "TLS-RPT"
+      ],
+      "answer": "B",
+      "explanation": "MTA-STS permite al dominio receptor publicar una política que exige TLS y un certificado válido en modo `enforce`. Los emisores compatibles aplican esa política a los MX indicados. [RFC 8461](https://www.rfc-editor.org/rfc/rfc8461.html) · [Bloque IV, tema 3, § 2.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#23-autenticación-de-dominios-y-protección)."
+    },
+    {
+      "id": 89,
+      "prompt": "¿Cuál de estos protocolos de transporte admite el campo protocol de un Service de Kubernetes además de TCP y UDP, cuando existe soporte?",
+      "options": [
+        "HTTPS",
+        "FTP",
+        "SCTP",
+        "HTTP"
+      ],
+      "answer": "C",
+      "explanation": "Kubernetes admite SCTP en el campo `protocol` de un Service además de TCP y UDP, cuando lo soporta la infraestructura de red. [Kubernetes, protocolos de Service](https://kubernetes.io/docs/reference/networking/service-protocols/) · [Bloque IV, tema 3, § 4.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#43-acceso-y-escalado)."
+    },
+    {
+      "id": 90,
+      "prompt": "¿Qué producto se utiliza habitualmente como MTA SMTP en sistemas Linux?",
+      "options": [
+        "Thunderbird.",
+        "Postfix.",
+        "Dovecot.",
+        "Roundcube."
+      ],
+      "answer": "B",
+      "explanation": "Postfix es un MTA que recibe, encamina y envía correo SMTP. Puede utilizarse junto a un servidor de acceso a buzones como Dovecot. [Postfix, documentación](https://www.postfix.org/documentation.html) · [Bloque IV, tema 3, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#21-servidores-y-almacenamiento)."
+    },
+    {
+      "id": 91,
+      "prompt": "¿Qué cabecera MIME permite indicar si un contenido se presenta como adjunto?",
+      "options": [
+        "`Content-Disposition`",
+        "`MIME-Version`",
+        "`Message-ID`",
+        "`Content-Transfer-Encoding`"
+      ],
+      "answer": "A",
+      "explanation": "`Content-Disposition` permite marcar el contenido de una parte como adjunto mediante `attachment`. También admite parámetros como el nombre sugerido del archivo. [RFC 2183](https://www.rfc-editor.org/rfc/rfc2183.html) · [Bloque IV, tema 3, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#12-formato-del-mensaje)."
+    },
+    {
+      "id": 92,
+      "prompt": "¿Qué RFC especifica el formato de mensajes de Internet que sucedió a RFC 2822?",
+      "options": [
+        "RFC 5322.",
+        "RFC 9051.",
+        "RFC 5321.",
+        "RFC 1939."
+      ],
+      "answer": "A",
+      "explanation": "RFC 5322 sucede a RFC 2822 y define la sintaxis de los mensajes de Internet, incluidas sus cabeceras y su cuerpo. [RFC 5322](https://www.rfc-editor.org/rfc/rfc5322.html) · [Bloque IV, tema 3, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#12-formato-del-mensaje)."
+    },
+    {
+      "id": 93,
+      "prompt": "Se necesita exportar el sistema de archivos de un contenedor Docker, sin incluir el contenido de los volúmenes montados. ¿Cuál de las siguientes órdenes cumple el requisito?",
+      "options": [
+        "`docker save`",
+        "`docker pull`",
+        "`docker inspect`",
+        "`docker export`"
+      ],
+      "answer": "D",
+      "explanation": "`docker export` genera un archivo con el sistema de archivos del contenedor. El contenido almacenado en los volúmenes montados queda excluido. [Docker, docker container export](https://docs.docker.com/reference/cli/docker/container/export/) · [Bloque IV, tema 3, § 3.4](../bloque-04-sistemas-y-comunicaciones/tema-03.md#34-ciclo-de-vida-y-comandos) · [Bloque IV, tema 3, § 3.5](../bloque-04-sistemas-y-comunicaciones/tema-03.md#35-persistencia-redes-y-compose)."
+    },
+    {
+      "id": 94,
+      "prompt": "La aplicación ya ha arrancado, pero se quiere detectar que deja de responder y provocar el reinicio del contenedor si la comprobación falla repetidamente. Seleccione la sonda:",
+      "options": [
+        "`startupProbe`",
+        "`livenessProbe`",
+        "`preStop`",
+        "`readinessProbe`"
+      ],
+      "answer": "B",
+      "explanation": "`livenessProbe` evalúa la vitalidad del contenedor. Si el fallo alcanza el umbral configurado, el kubelet termina el contenedor y aplica su política de reinicio. [Kubernetes, sondas de contenedores](https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/) · [Bloque IV, tema 3, § 4.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#43-acceso-y-escalado)."
+    },
+    {
+      "id": 95,
+      "prompt": "¿Qué herramienta define y administra aplicaciones Docker multicontenedor mediante archivos YAML como compose.yaml?",
+      "options": [
+        "Docker Hub.",
+        "Containerd.",
+        "Dockerfile.",
+        "Docker Compose."
+      ],
+      "answer": "D",
+      "explanation": "Docker Compose describe servicios, redes y volúmenes de una aplicación multicontenedor mediante un fichero YAML como `compose.yaml`. [Docker, Compose](https://docs.docker.com/compose/) · [Bloque IV, tema 3, § 3.5](../bloque-04-sistemas-y-comunicaciones/tema-03.md#35-persistencia-redes-y-compose)."
+    },
+    {
+      "id": 96,
+      "prompt": "¿Qué proxy se utiliza como plano de datos en diversas arquitecturas de service mesh, incluido Istio en sus configuraciones habituales?",
+      "options": [
+        "Envoy.",
+        "Eureka.",
+        "etcd.",
+        "Jaeger."
+      ],
+      "answer": "A",
+      "explanation": "Envoy puede actuar como proxy del plano de datos de una malla. En las configuraciones de Istio que lo utilizan, aplica las decisiones de tráfico y genera telemetría. [Istio, arquitectura](https://istio.io/latest/docs/ops/deployment/architecture/) · [Bloque IV, tema 3, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-03.md#52-comunicación-y-descubrimiento) · [Bloque IV, tema 3, § 5.5](../bloque-04-sistemas-y-comunicaciones/tema-03.md#55-despliegue-observabilidad-y-seguridad)."
+    },
+    {
+      "id": 97,
+      "prompt": "Una aplicación en AWS necesita guardar datos como objetos, no como volúmenes de bloques asociados a instancias. Seleccione el servicio diseñado para almacenamiento de objetos:",
+      "options": [
+        "Amazon EKS.",
+        "Amazon EBS.",
+        "Amazon EC2.",
+        "Amazon S3."
+      ],
+      "answer": "D",
+      "explanation": "Amazon S3 almacena los datos como objetos dentro de contenedores llamados buckets. Atiende el almacenamiento de objetos que pide el caso. [AWS, Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html) · [Bloque IV, tema 3, § 6.4](../bloque-04-sistemas-y-comunicaciones/tema-03.md#64-plataformas-y-servicios)."
+    },
+    {
+      "id": 98,
+      "prompt": "¿Qué interfaz integra runtimes de contenedores con kubelet?",
+      "options": [
+        "CSI",
+        "OCI Image Specification",
+        "CNI",
+        "CRI"
+      ],
+      "answer": "D",
+      "explanation": "Container Runtime Interface (CRI) define la comunicación de kubelet con los runtimes que gestionan los contenedores del nodo. [Kubernetes, Container Runtime Interface](https://kubernetes.io/docs/concepts/containers/cri/) · [Bloque IV, tema 3, § 4.1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#41-arquitectura-kubernetes)."
+    },
+    {
+      "id": 99,
+      "prompt": "¿Qué herramienta empaqueta aplicaciones Kubernetes en charts?",
+      "options": [
+        "Helm.",
+        "Ansible.",
+        "Prometheus.",
+        "Istio."
+      ],
+      "answer": "A",
+      "explanation": "Helm empaqueta recursos de una aplicación Kubernetes en charts. Estos reúnen plantillas, valores configurables y metadatos desplegables. [Helm, charts](https://helm.sh/docs/topics/charts/) · [Bloque IV, tema 3, § 4.4](../bloque-04-sistemas-y-comunicaciones/tema-03.md#44-comandos-de-administración)."
+    },
+    {
+      "id": 100,
+      "prompt": "¿Qué puerto TCP se asocia a la transferencia SMTP entre MTA?",
+      "options": [
+        "110",
+        "25",
+        "465",
+        "587"
+      ],
+      "answer": "B",
+      "explanation": "La transferencia SMTP entre agentes de correo usa habitualmente el puerto TCP 25. Los puertos de submission se emplean para el envío desde clientes. [RFC 5321](https://www.rfc-editor.org/rfc/rfc5321.html) · [Bloque IV, tema 3, § 1.3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#13-smtp-y-esmtp)."
+    },
+    {
+      "id": 101,
+      "prompt": "Considerando que tanto en el punto de origen como en el punto de destino disponemos de un ordenador de usuario con un cliente de correo electrónico instalado y un servidor de correo electrónico, ¿qué papel juegan los protocolos SMTP, POP3 e IMAP durante el envío de uno de estos correos electrónicos?",
+      "options": [
+        "SMTP se usa desde el ordenador del usuario de origen al servidor de correo electrónico en el origen. POP3 o IMAP se usan entre el servidor de correo en el origen y el servidor de correo en el destino. SMTP se usa de nuevo entre el servidor de correo de destino y el destinatario, para enviarle el mensaje cuando se conecte.",
+        "POP3 se usa desde el ordenador del usuario de origen al servidor de correo electrónico en el origen. IMAP se usa entre el servidor de correo en el origen y el servidor de correo en el destino. SMTP se usa entre el servidor de correo de destino y el destinatario, para enviarle el mensaje cuando se conecte.",
+        "SMTP se usa desde el ordenador del usuario de origen al servidor de correo electrónico en el origen, así como desde el servidor de origen al servidor de destino. POP3 o IMAP se usan desde el servidor de correo en el destino hasta el ordenador del destinatario, para enviarle el mensaje cuando se conecte.",
+        "POP3 o IMAP se usan desde el ordenador del usuario de origen al servidor de correo electrónico en el origen, así como desde el servidor de origen al servidor de destino. SMTP se usa desde el servidor de correo en el destino hasta el ordenador del destinatario, para enviarle el mensaje cuando se conecte."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 62
+      },
+      "explanation": "SMTP transfiere el correo al servidor y entre servidores; POP3 e IMAP permiten al destinatario acceder a su buzón. [Bloque IV, tema 3, § 1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#1-correo-electrónico)"
+    },
+    {
+      "id": 102,
+      "prompt": "En las arquitecturas de microservicios las funcionalidades se implementan mediante la composición de distintos microservicios. Existen dos estrategias para gestionar esta composición, que son:",
+      "options": [
+        "Coreografía y orquestación.",
+        "Coreografía y coordinación.",
+        "Coordinación y orquestación.",
+        "Gestión y orquestación."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 63
+      },
+      "explanation": "La orquestación coordina mediante un componente central; la coreografía distribuye la coordinación mediante eventos. [Bloque IV, tema 3, § 5](../bloque-04-sistemas-y-comunicaciones/tema-03.md#5-administración-de-microservicios)"
+    },
+    {
+      "id": 103,
+      "prompt": "Cuál de los siguientes son los objetos básicos de Kubernetes:",
+      "options": [
+        "Pod, State, Volume, Namespace.",
+        "Pod, Service, Volume, Namespace.",
+        "Job, Service, Volume, Namespace.",
+        "Job, Pod, Volume, Deployment."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 23
+      },
+      "explanation": "Pod, Service, Volume y Namespace son objetos o conceptos básicos de Kubernetes; no son motores de virtualización. [Bloque IV, tema 3, § 4](../bloque-04-sistemas-y-comunicaciones/tema-03.md#4-orquestación-de-contenedores)"
+    },
+    {
+      "id": 104,
+      "prompt": "¿En qué campo del objeto de Kubernetes hay que incluir los valores que permiten identificar unívocamente al objeto?",
+      "options": [
+        "kind",
+        "spec",
+        "apiVersion",
+        "metadata"
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 65
+      },
+      "explanation": "metadata alberga nombre, espacio de nombres, etiquetas y datos de identidad del objeto. [Bloque IV, tema 3, § 4](../bloque-04-sistemas-y-comunicaciones/tema-03.md#4-orquestación-de-contenedores)"
+    },
+    {
+      "id": 105,
+      "prompt": "¿Cuál de los siguientes NO es un protocolo de correo electrónico?",
+      "options": [
+        "IMAP",
+        "SMTP",
+        "Outlook",
+        "POP3"
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 66
+      },
+      "explanation": "Outlook es un cliente de correo; SMTP, POP3 e IMAP son protocolos. [Bloque IV, tema 3, § 1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#1-correo-electrónico)"
+    },
+    {
+      "id": 106,
+      "prompt": "¿Cuál es una ventaja del uso del protocolo IMAP en lugar de POP3?",
+      "options": [
+        "Permite visualizar los correos directamente en el servidor sin descargarlos.",
+        "Es más sencillo que POP3.",
+        "No requiere autenticación.",
+        "Descarga los correos automáticamente del servidor."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 63
+      },
+      "explanation": "IMAP permite gestionar y sincronizar el correo almacenado en el servidor sin descargarlo permanentemente al equipo. [Bloque IV, tema 3, § 1](../bloque-04-sistemas-y-comunicaciones/tema-03.md#1-correo-electrónico)"
+    },
+    {
+      "id": 107,
+      "prompt": "Señale cuáles de las siguientes son tecnologías relacionadas con la contenerización y la gestión de contenedores:",
+      "options": [
+        "Docker, Containerd y Podman.",
+        "Docker, CRI-O y nginx.",
+        "Podman, Kubernetes y Ubuntu.",
+        "Docker, Kubernetes y Debian."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 64
+      },
+      "explanation": "Docker, containerd y Podman son tecnologías de contenedores; no dependen de virtualizar un sistema operativo invitado por contenedor. [Bloque IV, tema 3, § 3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#3-administración-de-contenedores)"
+    },
+    {
+      "id": 108,
+      "prompt": "¿Qué comando de Docker permite crear e iniciar un nuevo contenedor, descargando la imagen si es necesario, y ejecutar en el contenedor un comando especificado?",
+      "options": [
+        "docker run",
+        "docker start",
+        "docker exec",
+        "docker play"
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 64
+      },
+      "explanation": "docker run crea y ejecuta un contenedor a partir de una imagen; docker start arranca uno ya creado. [Bloque IV, tema 3, § 3](../bloque-04-sistemas-y-comunicaciones/tema-03.md#3-administración-de-contenedores)"
+    },
+    {
+      "id": 109,
+      "prompt": "De los componentes de Kubernetes que forman el plano de control y que toman decisiones globales sobre el clúster, ¿cuál es responsable de decidir en qué nodo debe ejecutarse un Pod basándose en los recursos disponibles?",
+      "options": [
+        "kube-apiserver",
+        "etcd",
+        "kube-scheduler",
+        "kube-controller-manager"
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 65
+      },
+      "explanation": "kube-scheduler asigna Pods pendientes a nodos que satisfacen sus requisitos y restricciones. [Bloque IV, tema 3, § 4](../bloque-04-sistemas-y-comunicaciones/tema-03.md#4-orquestación-de-contenedores)"
+    },
+    {
+      "id": 110,
+      "prompt": "¿Qué es Kubernetes?",
+      "options": [
+        "Un emulador para ejecutar aplicaciones sobre arquitecturas de procesador diferentes.",
+        "Una plataforma de orquestación de contenedores de código abierto.",
+        "Un simulador de carga de bases de datos no relacionales.",
+        "Un sistema de virtualización de contenedores a nivel de sistema operativo."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 64
+      },
+      "explanation": "Kubernetes automatiza despliegue, escalado y operación de aplicaciones en contenedores. [Bloque IV, tema 3, § 4](../bloque-04-sistemas-y-comunicaciones/tema-03.md#4-orquestación-de-contenedores)"
+    }
+  ]
+}

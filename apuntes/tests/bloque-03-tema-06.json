@@ -1,0 +1,1350 @@
+{
+  "id": "III.6",
+  "title": "Arquitectura de sistemas cliente/servidor y multicapas: componentes y operación. Arquitecturas de servicios web y protocolos asociados.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "¿Cuál de estos métodos HTTP es idempotente, pero no seguro por su semántica estándar?",
+      "options": [
+        "HEAD.",
+        "PUT.",
+        "OPTIONS.",
+        "GET."
+      ],
+      "answer": "B",
+      "explanation": "`PUT` solicita crear o reemplazar el estado de un recurso, así que su semántica puede modificarlo. Repetir la misma petición tiene el mismo efecto previsto sobre el recurso que hacerla una sola vez. [RFC 9110, métodos HTTP](https://www.rfc-editor.org/rfc/rfc9110.html#section-9) · [Bloque III, tema 6, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#62-métodos-http)."
+    },
+    {
+      "id": 2,
+      "prompt": "Un contrato WSDL 1.1 debe reunir las operaciones del servicio sin indicar aún cómo se transportan los mensajes. Seleccione el elemento que agrupa esa interfaz abstracta.",
+      "options": [
+        "`portType`",
+        "`binding`",
+        "`service`",
+        "`port`"
+      ],
+      "answer": "A",
+      "explanation": "En WSDL 1.1, `portType` reúne las operaciones abstractas y sus mensajes. El `binding` concreta después el protocolo y el formato de intercambio. [W3C, WSDL 1.1](https://www.w3.org/TR/wsdl.html) · [Bloque III, tema 6, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#81-wsdl)."
+    },
+    {
+      "id": 3,
+      "prompt": "¿Qué estándar OASIS describe procesos ejecutables de servicios web?",
+      "options": [
+        "WS-Addressing.",
+        "BPMN.",
+        "WS-BPEL 2.0.",
+        "WSDL 2.0."
+      ],
+      "answer": "C",
+      "explanation": "WS-BPEL 2.0 permite describir un proceso ejecutable que coordina llamadas, decisiones y tareas entre servicios web. Es un estándar de OASIS. [OASIS, WS-BPEL 2.0](https://docs.oasis-open.org/wsbpel/2.0/OS/wsbpel-v2.0-OS.html) · [Bloque III, tema 6, § 4.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#42-orquestación-y-coreografía)."
+    },
+    {
+      "id": 4,
+      "prompt": "¿Qué combinación de estilo y uso de un binding SOAP en WSDL 1.1 trata el cuerpo como documento y usa el esquema en vez de las reglas de codificación SOAP?",
+      "options": [
+        "Document/literal.",
+        "RPC/encoded wrapped.",
+        "RPC/encoded.",
+        "Document/encoded."
+      ],
+      "answer": "A",
+      "explanation": "El estilo `document` lleva al cuerpo SOAP elementos de documento. El uso `literal` hace que los mensajes se ajusten al esquema declarado sin aplicar las reglas de codificación SOAP. [W3C, WSDL 1.1](https://www.w3.org/TR/wsdl.html) · [Bloque III, tema 6, § 7.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#72-binding-y-datos-binarios) · [Bloque III, tema 6, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#81-wsdl)."
+    },
+    {
+      "id": 5,
+      "prompt": "¿Qué tipo de medio corresponde a JSON Merge Patch?",
+      "options": [
+        "`application/problem+json`",
+        "`application/soap+xml`",
+        "`application/merge-patch+json`",
+        "`application/json-patch+json`"
+      ],
+      "answer": "C",
+      "explanation": "`application/merge-patch+json` identifica un documento de JSON Merge Patch. El formato expresa los cambios mediante una estructura JSON que el servidor combina con la representación de destino. [RFC 7396, JSON Merge Patch](https://www.rfc-editor.org/rfc/rfc7396) · [Bloque III, tema 6, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#92-operaciones-parches-y-errores)."
+    },
+    {
+      "id": 6,
+      "prompt": "Dos equipos acuerdan los tipos, operaciones y errores de un servicio antes de implementar el servidor. La implementación deberá ajustarse a esa descripción. ¿Qué enfoque siguen?",
+      "options": [
+        "Code-first.",
+        "Circuit breaker.",
+        "Descubrimiento dinámico.",
+        "Contract-first."
+      ],
+      "answer": "D",
+      "explanation": "En contract-first se define primero la interfaz que compartirán los equipos. En code-first, la descripción se obtiene a partir de la implementación. [Bloque III, tema 6, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#51-tecnologías-y-contratos)."
+    },
+    {
+      "id": 7,
+      "prompt": "Un cliente hace un `GET` condicional con `If-None-Match`; la etiqueta de su copia coincide con la versión actual. Indique el código con el que el servidor señala que no necesita retransmitir la representación.",
+      "options": [
+        "301.",
+        "204.",
+        "206.",
+        "304."
+      ],
+      "answer": "D",
+      "explanation": "En un `GET` con `If-None-Match`, si coincide la etiqueta, el servidor devuelve `304 Not Modified`. El cliente puede reutilizar la representación que ya tiene almacenada. [RFC 9110, peticiones condicionales](https://www.rfc-editor.org/rfc/rfc9110.html#section-13) · [Bloque III, tema 6, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#63-códigos-de-estado) · [Bloque III, tema 6, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#64-cabeceras-caché-y-negociación)."
+    },
+    {
+      "id": 8,
+      "prompt": "¿Qué extensión WS-* proporciona propiedades de direccionamiento de mensajes independientes del transporte?",
+      "options": [
+        "WS-Policy.",
+        "WS-Addressing.",
+        "WS-Trust.",
+        "WS-Security."
+      ],
+      "answer": "B",
+      "explanation": "WS-Addressing define propiedades de destino, acción y correlación que se adjuntan al mensaje. Su significado se conserva con independencia del transporte empleado. [W3C, WS-Addressing](https://www.w3.org/TR/ws-addr-core/) · [Bloque III, tema 6, § 8.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#84-extensiones-ws-)."
+    },
+    {
+      "id": 9,
+      "prompt": "¿Qué elementos son obligatorios en un Fault de SOAP 1.2?",
+      "options": [
+        "Role y Detail.",
+        "Node y Role.",
+        "faultcode y faultstring.",
+        "Code y Reason."
+      ],
+      "answer": "D",
+      "explanation": "El `Fault` de SOAP 1.2 exige `Code` para clasificar el fallo y `Reason` para describirlo. Elementos como `Detail` pueden añadirse si aportan información. [W3C, SOAP 1.2, parte 1](https://www.w3.org/TR/soap12-part1/) · [Bloque III, tema 6, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#71-estructura-y-versiones)."
+    },
+    {
+      "id": 10,
+      "prompt": "¿Qué distingue la orquestación de la coreografía en un flujo de trabajo entre servicios?",
+      "options": [
+        "La orquestación dirige el flujo desde un coordinador y la coreografía lo distribuye entre los participantes.",
+        "La coreografía dirige el flujo desde un coordinador y la orquestación lo distribuye entre los participantes.",
+        "La orquestación requiere un coordinador por participante y la coreografía un coordinador por evento.",
+        "La orquestación y la coreografía dependen de un coordinador distinto para cada etapa del flujo."
+      ],
+      "answer": "A",
+      "explanation": "En la orquestación un coordinador decide qué servicios intervienen y en qué orden. En la coreografía cada participante actúa según las reglas de interacción acordadas y los eventos que recibe. [Bloque III, tema 6, § 4.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#42-orquestación-y-coreografía)."
+    },
+    {
+      "id": 11,
+      "prompt": "Una petición ha finalizado correctamente y como resultado se ha creado un recurso. Señale el código de respuesta que expresa esa creación.",
+      "options": [
+        "202.",
+        "204.",
+        "206.",
+        "201."
+      ],
+      "answer": "D",
+      "explanation": "`201 Created` indica que la petición se completó y dio lugar a uno o más recursos nuevos. Si se incluye `Location`, permite identificar el recurso principal creado. [RFC 9110, códigos de estado](https://www.rfc-editor.org/rfc/rfc9110.html#section-15) · [Bloque III, tema 6, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#63-códigos-de-estado) · [Bloque III, tema 6, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#92-operaciones-parches-y-errores)."
+    },
+    {
+      "id": 12,
+      "prompt": "Un recurso admite JSON en una operación, pero la petición indica un tipo de medio XML que la operación no admite. Indique el código HTTP pertinente.",
+      "options": [
+        "413.",
+        "409.",
+        "406.",
+        "415."
+      ],
+      "answer": "D",
+      "explanation": "`415 Unsupported Media Type` indica que la operación no admite el formato del contenido enviado. En el caso planteado, el servidor acepta JSON y rechaza el XML de la petición. [RFC 9110, códigos de estado](https://www.rfc-editor.org/rfc/rfc9110.html#section-15) · [Bloque III, tema 6, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#63-códigos-de-estado) · [Bloque III, tema 6, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#64-cabeceras-caché-y-negociación)."
+    },
+    {
+      "id": 13,
+      "prompt": "¿Qué categoría de páginas de UDDI contiene información técnica de acceso a los servicios?",
+      "options": [
+        "Azules.",
+        "Amarillas.",
+        "Verdes.",
+        "Blancas."
+      ],
+      "answer": "C",
+      "explanation": "Las páginas verdes de UDDI recogen datos técnicos para localizar e invocar servicios, como sus enlaces de acceso. Los datos de organización y su clasificación corresponden a otras categorías. [OASIS, UDDI 3.0.2](https://www.oasis-open.org/committees/uddi-spec/doc/spec/v3/uddi-v3.0.2-20041019.htm) · [Bloque III, tema 6, § 8.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#83-uddi-y-descubrimiento)."
+    },
+    {
+      "id": 14,
+      "prompt": "En WSDL 1.1 ya se han definido las operaciones abstractas. Se necesita concretar el protocolo y el formato de los mensajes. El elemento que contiene esa especificación es:",
+      "options": [
+        "`types`",
+        "`portType`",
+        "`binding`",
+        "`message`"
+      ],
+      "answer": "C",
+      "explanation": "El `binding` de WSDL 1.1 toma un `portType` y concreta las reglas de intercambio para sus operaciones, incluido el protocolo y la representación de los mensajes. [W3C, WSDL 1.1](https://www.w3.org/TR/wsdl.html) · [Bloque III, tema 6, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#81-wsdl)."
+    },
+    {
+      "id": 15,
+      "prompt": "Al ejecutar una consulta GraphQL debe obtenerse el valor de uno de los campos seleccionados. Identifique el componente encargado de obtener ese valor.",
+      "options": [
+        "Stub de CORBA.",
+        "Broker.",
+        "Serializer.",
+        "Resolver."
+      ],
+      "answer": "D",
+      "explanation": "El resolver de un campo obtiene el valor que debe aparecer en ese lugar del resultado GraphQL. Puede tomarlo del objeto padre o solicitarlo a la fuente de datos correspondiente. [Especificación GraphQL](https://spec.graphql.org/) · [Bloque III, tema 6, § 10.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#102-graphql)."
+    },
+    {
+      "id": 16,
+      "prompt": "Dos aplicaciones CORBA se implementan en lenguajes distintos y deben compartir la descripción de sus interfaces. El lenguaje previsto para definir ese contrato es el siguiente:",
+      "options": [
+        "WSDL.",
+        "IDL.",
+        "CQL.",
+        "OQL."
+      ],
+      "answer": "B",
+      "explanation": "IDL describe las operaciones y tipos de una interfaz CORBA con independencia del lenguaje de implementación. Los mapeos a cada lenguaje permiten que las dos aplicaciones utilicen un contrato común. [OMG, CORBA](https://www.omg.org/spec/CORBA/) · [Bloque III, tema 6, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#32-llamadas-remotas)."
+    },
+    {
+      "id": 17,
+      "prompt": "Una aplicación publica un intermediario al que se conectan los clientes externos; este actúa en nombre de los servidores internos y les reenvía las peticiones. Se trata de un:",
+      "options": [
+        "Controlador JDBC.",
+        "Proxy directo del cliente.",
+        "Proxy inverso.",
+        "Stub local."
+      ],
+      "answer": "C",
+      "explanation": "El proxy inverso recibe solicitudes dirigidas a un servicio publicado y las reenvía a servidores internos. Ante el cliente, actúa como punto de entrada en nombre de esos servidores. [RFC 9110, semántica HTTP](https://www.rfc-editor.org/rfc/rfc9110.html) · [Bloque III, tema 6, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#12-tipos-de-clientes-y-servidores) · [Bloque III, tema 6, § 11.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#114-escalado-y-observabilidad)."
+    },
+    {
+      "id": 18,
+      "prompt": "El cliente no debe acceder directamente al gestor de datos. En la arquitectura clásica de tres niveles, el componente intermedio que ejecuta la lógica de la aplicación es:",
+      "options": [
+        "Servidor de aplicaciones.",
+        "Controlador de dominio.",
+        "Servidor de archivos.",
+        "Servidor DNS."
+      ],
+      "answer": "A",
+      "explanation": "En tres niveles el servidor de aplicaciones ejecuta las reglas de negocio entre la presentación y la base de datos. El cliente solicita las operaciones a ese servidor y este accede a los datos. [Bloque III, tema 6, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#22-arquitecturas-de-uno-dos-tres-y-n-niveles)."
+    },
+    {
+      "id": 19,
+      "prompt": "¿Qué tecnología emplea registros distribuidos de eventos organizados en particiones?",
+      "options": [
+        "Apache Kafka.",
+        "JAX-WS.",
+        "Hibernate ORM.",
+        "Apache Tomcat."
+      ],
+      "answer": "A",
+      "explanation": "Kafka conserva eventos en registros distribuidos organizados en temas y particiones. Cada partición permite a los consumidores seguir el orden de su propio registro. [Apache Kafka, conceptos](https://kafka.apache.org/intro) · [Bloque III, tema 6, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#33-comunicación-síncrona-y-asíncrona)."
+    },
+    {
+      "id": 20,
+      "prompt": "Una petición pasa por varios servicios. Se quieren correlacionar las operaciones de esa petición para localizar dónde se produjo la espera. Seleccione la técnica de observabilidad.",
+      "options": [
+        "Serialización XML.",
+        "Partición vertical.",
+        "Trazado distribuido.",
+        "Desnormalización."
+      ],
+      "answer": "C",
+      "explanation": "El trazado distribuido agrupa bajo un mismo identificador las operaciones de una petición a través de varios servicios. Los tiempos de cada tramo permiten localizar dónde se concentra la espera. [OpenTelemetry, propagación de contexto](https://opentelemetry.io/docs/concepts/context-propagation/) · [Bloque III, tema 6, § 11.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#114-escalado-y-observabilidad)."
+    },
+    {
+      "id": 21,
+      "prompt": "Una solución utiliza un solo componente sin réplica ni alternativa. Si ese componente falla, todo el servicio deja de funcionar. Indique la sigla que identifica este riesgo de arquitectura.",
+      "options": [
+        "SPOF.",
+        "SLA.",
+        "SLO.",
+        "SDN."
+      ],
+      "answer": "A",
+      "explanation": "SPOF significa punto único de fallo. Si ese componente resulta indispensable y carece de alternativa, su fallo impide que el servicio siga funcionando. [Bloque III, tema 6, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia) · [Bloque III, tema 6, § 11.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#114-escalado-y-observabilidad)."
+    },
+    {
+      "id": 22,
+      "prompt": "¿Qué tecnología permite invocar métodos de objetos remotos Java?",
+      "options": [
+        "JDBC.",
+        "JNDI.",
+        "RMI.",
+        "JPA."
+      ],
+      "answer": "C",
+      "explanation": "Java RMI proporciona invocación remota de métodos sobre objetos Java. El cliente llama a operaciones declaradas en una interfaz remota. [Oracle, Java RMI](https://docs.oracle.com/en/java/javase/17/docs/specs/rmi/index.html) · [Bloque III, tema 6, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#32-llamadas-remotas)."
+    },
+    {
+      "id": 23,
+      "prompt": "¿Sobre qué protocolo de transporte se basa HTTP/3?",
+      "options": [
+        "RTP.",
+        "SCTP.",
+        "TCP directamente.",
+        "QUIC."
+      ],
+      "answer": "D",
+      "explanation": "HTTP/3 transporta HTTP sobre QUIC. QUIC proporciona flujos independientes sobre UDP y gestiona su entrega fiable. [RFC 9114, HTTP/3](https://www.rfc-editor.org/rfc/rfc9114) · [Bloque III, tema 6, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-06.md#65-versiones-y-estándares)."
+    },
+    {
+      "id": 24,
+      "prompt": "Un servidor de origen exige autenticación y devuelve un código que le obliga a incluir al menos un desafío en `WWW-Authenticate`. Identifique ese código.",
+      "options": [
+        "403.",
+        "407.",
+        "404.",
+        "401."
+      ],
+      "answer": "D",
+      "explanation": "Un servidor de origen que responde `401 Unauthorized` debe incluir al menos un desafío en `WWW-Authenticate`. El desafío indica uno o más esquemas de autenticación aplicables al recurso. [RFC 9110, códigos de estado](https://www.rfc-editor.org/rfc/rfc9110.html#section-15) · [Bloque III, tema 6, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#63-códigos-de-estado) · [Bloque III, tema 6, § 11.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#111-identidad-autorización-y-transporte)."
+    },
+    {
+      "id": 25,
+      "prompt": "¿Qué mecanismo OAuth protege el intercambio de un código de autorización mediante un verificador y un desafío?",
+      "options": [
+        "CORS.",
+        "PKCE.",
+        "JWS.",
+        "JWK."
+      ],
+      "answer": "B",
+      "explanation": "PKCE vincula el código de autorización a un desafío del cliente. El servidor comprueba el verificador correspondiente cuando el cliente legítimo canjea el código. [RFC 7636, PKCE](https://www.rfc-editor.org/rfc/rfc7636) · [Bloque III, tema 6, § 11.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#111-identidad-autorización-y-transporte)."
+    },
+    {
+      "id": 26,
+      "prompt": "¿Qué patrón coordina transacciones locales mediante acciones compensatorias?",
+      "options": [
+        "Cache Aside.",
+        "Two-phase locking.",
+        "Saga.",
+        "Circuit Breaker."
+      ],
+      "answer": "C",
+      "explanation": "Una saga encadena transacciones locales confirmadas de forma independiente. Si un paso falla, las acciones compensatorias corrigen los efectos previos que deban deshacerse. [Microsoft Azure, Saga](https://learn.microsoft.com/en-us/azure/architecture/patterns/saga) · [Bloque III, tema 6, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia)."
+    },
+    {
+      "id": 27,
+      "prompt": "En una URI con ruta, consulta y la referencia `#resultado`, el navegador no envía al servidor esta última al solicitar el recurso. Seleccione cómo se denomina esa parte de la URI.",
+      "options": [
+        "Ruta.",
+        "Fragmento.",
+        "Autoridad.",
+        "Consulta."
+      ],
+      "answer": "B",
+      "explanation": "El componente situado después de `#` es el fragmento. El agente de usuario lo usa para identificar una parte o vista de la representación y lo separa antes de solicitar el recurso al servidor. [RFC 3986, fragmento de una URI](https://www.rfc-editor.org/rfc/rfc3986.html#section-3.5) · [Bloque III, tema 6, § 6.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#61-identificadores-y-mensajes)."
+    },
+    {
+      "id": 28,
+      "prompt": "Un cliente conoce el `ETag` de una versión de un recurso. Para que el servidor modifique el recurso solo si sigue coincidiendo esa etiqueta, el cliente incluye:",
+      "options": [
+        "Last-Modified.",
+        "If-None-Match.",
+        "If-Match.",
+        "If-Modified-Since."
+      ],
+      "answer": "C",
+      "explanation": "`If-Match` condiciona la operación a que una etiqueta facilitada coincida mediante comparación fuerte con la representación seleccionada. Así se puede evitar sobrescribir un cambio posterior. [RFC 9110, peticiones condicionales](https://www.rfc-editor.org/rfc/rfc9110.html#section-13) · [Bloque III, tema 6, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#64-cabeceras-caché-y-negociación) · [Bloque III, tema 6, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#92-operaciones-parches-y-errores)."
+    },
+    {
+      "id": 29,
+      "prompt": "La garantía de una cola contempla que un mensaje pueda llegar repetido, pero excluye que se pierda dentro de las condiciones cubiertas. Identifique esa semántica de entrega.",
+      "options": [
+        "Best effort.",
+        "At-least-once.",
+        "At-most-once.",
+        "Exactly-once como ausencia de duplicados en el ámbito garantizado."
+      ],
+      "answer": "B",
+      "explanation": "At-least-once garantiza al menos una entrega dentro de las condiciones del sistema. Los reintentos ante incertidumbre pueden producir duplicados, por lo que un consumidor puede necesitar reconocer eventos ya tratados. [Bloque III, tema 6, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#33-comunicación-síncrona-y-asíncrona)."
+    },
+    {
+      "id": 30,
+      "prompt": "Una API limita las peticiones y quiere indicar al cliente cuánto debe esperar antes de intentar otra solicitud. ¿Qué cabecera de respuesta puede comunicar ese plazo?",
+      "options": [
+        "`Age`.",
+        "`ETag`.",
+        "`If-Match`.",
+        "`Retry-After`."
+      ],
+      "answer": "D",
+      "explanation": "`Retry-After` permite comunicar cuándo conviene reintentar la solicitud, mediante una fecha HTTP o un número de segundos. [RFC 9110, § 10.2.3](https://www.rfc-editor.org/rfc/rfc9110#section-10.2.3) · [Bloque III, tema 6, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#64-cabeceras-caché-y-negociación)."
+    },
+    {
+      "id": 31,
+      "prompt": "Una aplicación busca los datos de un expediente en caché. Si la entrada falta, los lee de la base de datos, guarda el resultado en caché y lo devuelve. ¿Qué patrón sigue?",
+      "options": [
+        "Transactional outbox.",
+        "Cache-aside.",
+        "Bulkhead.",
+        "Circuit breaker."
+      ],
+      "answer": "B",
+      "explanation": "En cache-aside la aplicación comprueba la caché y carga desde el almacén cuando necesita rellenarla. Los demás patrones abordan consistencia de eventos o aislamiento de fallos. [Bloque III, tema 6, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia)."
+    },
+    {
+      "id": 32,
+      "prompt": "¿Cuál de las restricciones de REST tiene carácter opcional?",
+      "options": [
+        "Interfaz uniforme.",
+        "Sistema por capas.",
+        "Code on demand.",
+        "Stateless."
+      ],
+      "answer": "C",
+      "explanation": "Code on demand permite ampliar temporalmente el comportamiento del cliente enviándole código para ejecutar. Fielding lo presenta como una restricción opcional del estilo REST. [Roy Fielding, restricciones de REST](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm) · [Bloque III, tema 6, § 9.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#91-restricciones)."
+    },
+    {
+      "id": 33,
+      "prompt": "Un servicio tiene varias instancias y se quiere repartir el tráfico entre las que estén disponibles. Seleccione el componente que puede usar comprobaciones de salud para esa distribución.",
+      "options": [
+        "Registro UDDI.",
+        "Compilador JIT.",
+        "Balanceador de carga.",
+        "ORM."
+      ],
+      "answer": "C",
+      "explanation": "Un balanceador distribuye las solicitudes entre las instancias disponibles. Las comprobaciones de salud le permiten excluir del reparto las instancias que no pueden atender tráfico. [Bloque III, tema 6, § 11.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#114-escalado-y-observabilidad)."
+    },
+    {
+      "id": 34,
+      "prompt": "¿Qué extensión WS-* expresa requisitos y capacidades mediante políticas?",
+      "options": [
+        "WS-ReliableMessaging.",
+        "WS-AtomicTransaction.",
+        "WS-Policy.",
+        "WS-Coordination."
+      ],
+      "answer": "C",
+      "explanation": "WS-Policy expresa en documentos las capacidades y requisitos de una entidad de servicios web. Puede combinar afirmaciones y agruparlas en alternativas de política. [W3C, WS-Policy](https://www.w3.org/TR/ws-policy/) · [Bloque III, tema 6, § 8.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#84-extensiones-ws-)."
+    },
+    {
+      "id": 35,
+      "prompt": "¿Qué herramienta representa interactivamente la descripción de una API OpenAPI?",
+      "options": [
+        "Wireshark.",
+        "Apache Maven.",
+        "Swagger UI.",
+        "JConsole."
+      ],
+      "answer": "C",
+      "explanation": "Swagger UI interpreta una descripción OpenAPI y presenta sus operaciones, parámetros y respuestas en una interfaz navegable. También puede facilitar su prueba desde el navegador. [Documentación de Swagger UI](https://swagger.io/tools/swagger-ui/) · [Bloque III, tema 6, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#93-descripción-e-implementación)."
+    },
+    {
+      "id": 36,
+      "prompt": "Una aplicación utiliza OAuth 2.0 y, además de delegar acceso, necesita un protocolo estándar para autenticar al usuario y obtener su identidad. Seleccione el protocolo.",
+      "options": [
+        "WS-Policy.",
+        "OpenAPI.",
+        "Kerberos.",
+        "OpenID Connect."
+      ],
+      "answer": "D",
+      "explanation": "OpenID Connect añade una capa de autenticación sobre OAuth 2.0. El cliente puede obtener un `ID Token` con información sobre la autenticación y la identidad del usuario. [OpenID Connect Core 1.0](https://openid.net/specs/openid-connect-core-1_0.html) · [Bloque III, tema 6, § 11.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#111-identidad-autorización-y-transporte)."
+    },
+    {
+      "id": 37,
+      "prompt": "¿Qué cabecera identifica históricamente la acción en el binding HTTP de SOAP 1.1?",
+      "options": [
+        "SOAPAction.",
+        "Content-Location.",
+        "Accept-Action.",
+        "Action como cabecera HTTP propia."
+      ],
+      "answer": "A",
+      "explanation": "En el binding HTTP de SOAP 1.1, la cabecera `SOAPAction` identifica la intención de la petición. El contrato WSDL puede declarar su valor para una operación. [W3C, SOAP 1.1](https://www.w3.org/TR/2000/NOTE-SOAP-20000508/) · [Bloque III, tema 6, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#71-estructura-y-versiones)."
+    },
+    {
+      "id": 38,
+      "prompt": "¿Qué organismo publicó SOAP 1.2 como recomendación?",
+      "options": [
+        "OMG.",
+        "W3C.",
+        "IETF.",
+        "ECMA."
+      ],
+      "answer": "B",
+      "explanation": "W3C publicó SOAP 1.2 como Recomendación. La parte 1 especifica el marco de mensajería y la parte 2 detalla reglas complementarias, como el binding HTTP. [W3C, SOAP 1.2, parte 1](https://www.w3.org/TR/soap12-part1/) · [Bloque III, tema 6, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#71-estructura-y-versiones)."
+    },
+    {
+      "id": 39,
+      "prompt": "Al inspeccionar un mensaje SOAP, su versión se distingue por el espacio de nombres del elemento raíz. Indique ese elemento.",
+      "options": [
+        "Envelope.",
+        "Fault.",
+        "Body.",
+        "Header."
+      ],
+      "answer": "A",
+      "explanation": "`Envelope` es el elemento raíz de un mensaje SOAP. El espacio de nombres de ese elemento permite distinguir un sobre SOAP 1.1 de uno SOAP 1.2. [W3C, SOAP 1.2, parte 1](https://www.w3.org/TR/soap12-part1/) · [Bloque III, tema 6, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#71-estructura-y-versiones)."
+    },
+    {
+      "id": 40,
+      "prompt": "¿Qué protocolo adapta GIOP a TCP/IP?",
+      "options": [
+        "JRMP.",
+        "SOAP.",
+        "AMQP.",
+        "IIOP."
+      ],
+      "answer": "D",
+      "explanation": "IIOP define cómo se transportan los mensajes del protocolo general GIOP sobre TCP/IP. Así pueden interoperar objetos CORBA distribuidos. [OMG, CORBA](https://www.omg.org/spec/CORBA/) · [Bloque III, tema 6, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#32-llamadas-remotas)."
+    },
+    {
+      "id": 41,
+      "prompt": "Tras crear un recurso, el servidor HTTP quiere indicar su URI en una cabecera de la respuesta. Seleccione la cabecera destinada a esa referencia.",
+      "options": [
+        "Origin.",
+        "Host.",
+        "Referer.",
+        "Location."
+      ],
+      "answer": "D",
+      "explanation": "En una respuesta `201 Created`, la cabecera `Location` puede identificar mediante una referencia URI el recurso principal generado por la petición. [RFC 9110, códigos de estado](https://www.rfc-editor.org/rfc/rfc9110.html#section-15) · [Bloque III, tema 6, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#63-códigos-de-estado) · [Bloque III, tema 6, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#64-cabeceras-caché-y-negociación)."
+    },
+    {
+      "id": 42,
+      "prompt": "¿Qué tipo de cliente concentra la mayor parte del procesamiento en el servidor?",
+      "options": [
+        "Thin client.",
+        "Thick client.",
+        "Peer autónomo.",
+        "Fat client."
+      ],
+      "answer": "A",
+      "explanation": "Un cliente ligero concentra en el servidor las tareas de proceso y mantiene en el cliente principalmente la presentación y la interacción. Esto reduce lo que debe ejecutarse en el dispositivo. [Bloque III, tema 6, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#12-tipos-de-clientes-y-servidores)."
+    },
+    {
+      "id": 43,
+      "prompt": "En una llamada gRPC tanto el cliente como el servidor deben poder enviar varios mensajes, cada uno a través de su propio flujo. Seleccione la modalidad correspondiente.",
+      "options": [
+        "Client streaming.",
+        "Unary.",
+        "Server streaming.",
+        "Bidirectional streaming."
+      ],
+      "answer": "D",
+      "explanation": "En bidirectional streaming, cliente y servidor mantienen sendos flujos de mensajes. Pueden enviar varios mensajes cada uno sin esperar a que el otro termine su flujo. [gRPC, conceptos y arquitectura](https://grpc.io/docs/what-is-grpc/core-concepts/) · [Bloque III, tema 6, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#101-grpc-y-protocol-buffers)."
+    },
+    {
+      "id": 44,
+      "prompt": "¿Qué atributo de SOAP 1.2 exige procesar un bloque de cabecera dirigido al nodo o generar un fallo si no se comprende?",
+      "options": [
+        "relay.",
+        "encodingStyle.",
+        "role.",
+        "mustUnderstand."
+      ],
+      "answer": "D",
+      "explanation": "`mustUnderstand` indica que el nodo al que va dirigido el bloque debe entenderlo y procesarlo conforme a su semántica o generar un fallo `MustUnderstand`. [W3C, SOAP 1.2, parte 1](https://www.w3.org/TR/soap12-part1/) · [Bloque III, tema 6, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#71-estructura-y-versiones)."
+    },
+    {
+      "id": 45,
+      "prompt": "¿Qué siglas identifican la arquitectura que organiza capacidades de negocio mediante servicios con contratos explícitos?",
+      "options": [
+        "SOA.",
+        "SCSI.",
+        "SNA.",
+        "SAML."
+      ],
+      "answer": "A",
+      "explanation": "SOA significa arquitectura orientada a servicios. Organiza capacidades de negocio reutilizables que se publican mediante contratos de servicio explícitos. [Bloque III, tema 6, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#41-soa-e-integración)."
+    },
+    {
+      "id": 46,
+      "prompt": "¿Qué estructura UDDI representa una especificación o referencia técnica reutilizable?",
+      "options": [
+        "`businessService`",
+        "`businessEntity`",
+        "`publisherAssertion`",
+        "`tModel`"
+      ],
+      "answer": "D",
+      "explanation": "Un `tModel` de UDDI identifica un modelo técnico, por ejemplo, una especificación de interfaz. Los registros pueden referenciarlo para indicar qué especificaciones cumplen. [OASIS, UDDI 3.0.2](https://www.oasis-open.org/committees/uddi-spec/doc/spec/v3/uddi-v3.0.2-20041019.htm) · [Bloque III, tema 6, § 8.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#83-uddi-y-descubrimiento)."
+    },
+    {
+      "id": 47,
+      "prompt": "¿Qué RFC define JSON Patch?",
+      "options": [
+        "RFC 9457.",
+        "RFC 7396.",
+        "RFC 8259.",
+        "RFC 6902."
+      ],
+      "answer": "D",
+      "explanation": "RFC 6902 define JSON Patch como una secuencia ordenada de operaciones sobre un documento JSON. Cada operación indica su tipo y la ruta sobre la que se aplica. [RFC 6902, JSON Patch](https://www.rfc-editor.org/rfc/rfc6902) · [Bloque III, tema 6, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#92-operaciones-parches-y-errores)."
+    },
+    {
+      "id": 48,
+      "prompt": "¿Qué RFC define Problem Details para APIs HTTP y sustituye a RFC 7807?",
+      "options": [
+        "RFC 3986.",
+        "RFC 5789.",
+        "RFC 9457.",
+        "RFC 8259."
+      ],
+      "answer": "C",
+      "explanation": "RFC 9457 define Problem Details para que los errores de una API HTTP se puedan describir de forma estructurada. Sustituye la definición anterior de RFC 7807. [RFC 9457, Problem Details](https://www.rfc-editor.org/rfc/rfc9457) · [Bloque III, tema 6, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#92-operaciones-parches-y-errores)."
+    },
+    {
+      "id": 49,
+      "prompt": "Un cliente envía `If-Match` en una petición `PUT`, pero la etiqueta ya no coincide y el servidor rechaza la petición por esa precondición. Indique el código de respuesta.",
+      "options": [
+        "422.",
+        "412.",
+        "409.",
+        "415."
+      ],
+      "answer": "B",
+      "explanation": "`412 Precondition Failed` indica que no se ha cumplido la precondición enviada. Si `If-Match` no coincide y se rechaza el `PUT`, el servidor no aplica la modificación solicitada. [RFC 9110, peticiones condicionales](https://www.rfc-editor.org/rfc/rfc9110.html#section-13) · [Bloque III, tema 6, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#63-códigos-de-estado) · [Bloque III, tema 6, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#64-cabeceras-caché-y-negociación)."
+    },
+    {
+      "id": 50,
+      "prompt": "¿Qué lenguaje de descripción de APIs REST se denomina RESTful API Modeling Language?",
+      "options": [
+        "WSDL.",
+        "RAML.",
+        "BPEL.",
+        "WADL."
+      ],
+      "answer": "B",
+      "explanation": "RAML significa RESTful API Modeling Language. Permite describir recursos, métodos, parámetros y tipos de datos de una API HTTP. [Iniciativa RAML, descripción del lenguaje](https://raml.org/about-raml) · [Bloque III, tema 6, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#93-descripción-e-implementación)."
+    },
+    {
+      "id": 51,
+      "prompt": "Un servicio reintenta una operación que ha fallado temporalmente. Se desea que cada intento espere más que el anterior para aliviar la carga sobre la dependencia. ¿Qué estrategia aplica?",
+      "options": [
+        "Tiempo de espera fijo por llamada.",
+        "Aislamiento por grupos de recursos.",
+        "Reintento con backoff.",
+        "Reintento inmediato en cada fallo."
+      ],
+      "answer": "C",
+      "explanation": "El backoff aumenta la espera entre reintentos. Un tiempo de espera fijo por llamada limita su duración, pero no introduce una separación creciente entre intentos. [Bloque III, tema 6, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia)."
+    },
+    {
+      "id": 52,
+      "prompt": "¿Qué siglas identifican un objeto destinado principalmente a transferir datos entre componentes?",
+      "options": [
+        "DTO.",
+        "DDL.",
+        "DAO.",
+        "DIP."
+      ],
+      "answer": "A",
+      "explanation": "DTO significa objeto de transferencia de datos. Agrupa los datos que necesitan viajar juntos entre componentes o niveles. [Bloque III, tema 6, § 2.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#23-patrones-de-organización)."
+    },
+    {
+      "id": 53,
+      "prompt": "Además del contenido principal, un mensaje SOAP puede incorporar extensiones y metadatos de procesamiento. Indique en qué elemento opcional van.",
+      "options": [
+        "Envelope como sección separada.",
+        "Body.",
+        "Fault.",
+        "Header."
+      ],
+      "answer": "D",
+      "explanation": "`Header` es la sección opcional del sobre SOAP destinada a extensiones y datos de procesamiento. Sus bloques se distinguen del contenido principal que viaja en `Body`. [W3C, SOAP 1.2, parte 1](https://www.w3.org/TR/soap12-part1/) · [Bloque III, tema 6, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#71-estructura-y-versiones)."
+    },
+    {
+      "id": 54,
+      "prompt": "Una consulta GraphQL puede devolver algunos campos aunque se haya producido un error al resolver otro. ¿En qué miembros de la respuesta se comunican conjuntamente los resultados parciales y el error?",
+      "options": [
+        "`data` y `schema`.",
+        "`data` y `errors`.",
+        "`result` y `errorCode`.",
+        "`extensions` y `operationName`."
+      ],
+      "answer": "B",
+      "explanation": "La respuesta de ejecución de GraphQL puede incluir `data` con los datos que pudieron resolverse y `errors` con los errores de ejecución. [Especificación GraphQL, formato de respuesta](https://spec.graphql.org/September2025/#sec-Response-Format) · [Bloque III, tema 6, § 10.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#102-graphql)."
+    },
+    {
+      "id": 55,
+      "prompt": "Al invocar un servicio gRPC, el cliente quiere fijar el instante límite hasta el que está dispuesto a esperar la respuesta. ¿Qué mecanismo expresa ese límite por llamada?",
+      "options": [
+        "Keepalive.",
+        "Health check.",
+        "Deadline.",
+        "Client streaming."
+      ],
+      "answer": "C",
+      "explanation": "Un deadline fija el límite temporal de una llamada para el cliente. Si vence mientras espera el resultado, el cliente puede recibir `DEADLINE_EXCEEDED`. [gRPC, plazos de llamada](https://grpc.io/docs/guides/deadlines/) · [Bloque III, tema 6, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#101-grpc-y-protocol-buffers)."
+    },
+    {
+      "id": 56,
+      "prompt": "Una API acepta una petición de generación de informe y la deja en cola. La respuesta se limita a comunicar que la petición se procesará más adelante. ¿Qué código HTTP expresa esa aceptación?",
+      "options": [
+        "202.",
+        "304.",
+        "201.",
+        "200."
+      ],
+      "answer": "A",
+      "explanation": "`202 Accepted` indica que se ha aceptado la petición para su procesamiento, pero este todavía no se ha completado. La respuesta puede facilitar un enlace para consultar el estado posterior. [RFC 9110, códigos de estado](https://www.rfc-editor.org/rfc/rfc9110.html#section-15) · [Bloque III, tema 6, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#63-códigos-de-estado) · [Bloque III, tema 6, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#92-operaciones-parches-y-errores)."
+    },
+    {
+      "id": 57,
+      "prompt": "Un cliente HTTP abre una petición que el servidor retiene hasta que haya novedades o venza un plazo. Al recibir la respuesta vuelve a abrir otra. Esta técnica se denomina:",
+      "options": [
+        "RPC unario.",
+        "Polling periódico de respuesta inmediata.",
+        "Long polling.",
+        "WebSocket como intercambio de tramas."
+      ],
+      "answer": "C",
+      "explanation": "En long polling el servidor mantiene abierta la petición hasta tener datos o alcanzar un plazo. Tras la respuesta, el cliente inicia otra petición para seguir esperando novedades. [Bloque III, tema 6, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#103-comunicación-continua-y-otros-protocolos)."
+    },
+    {
+      "id": 58,
+      "prompt": "Un sistema separa presentación, negocio y datos en el código, pero despliega todos esos componentes en una única máquina virtual. Señale la diferencia entre capa lógica y nivel de despliegue que permite describirlo correctamente.",
+      "options": [
+        "La capa agrupa responsabilidades; el nivel separa entornos de ejecución.",
+        "La capa lógica y el nivel de despliegue coinciden con la misma separación entre equipos.",
+        "El nivel identifica la interfaz gráfica y la capa identifica el servidor físico.",
+        "Cada capa exige un equipo físico propio."
+      ],
+      "answer": "A",
+      "explanation": "Una capa lógica agrupa responsabilidades como presentación, negocio o persistencia. Un nivel de despliegue indica dónde se ejecutan y pueden coexistir varias capas en un mismo nivel. [Bloque III, tema 6, § 2.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#21-capas-y-niveles)."
+    },
+    {
+      "id": 59,
+      "prompt": "Al diseñar un servicio `stateless`, se establece cómo manejar el estado de una petición a otra. Seleccione la afirmación que describe ese diseño.",
+      "options": [
+        "El servidor reconstruye cada petición a partir de la sesión que dejó la anterior.",
+        "El servidor conserva el contexto de la conversación mientras siga abierta la conexión.",
+        "Cada petición aporta solo los cambios sobre el estado de sesión previo.",
+        "Cada petición aporta el contexto necesario para procesarla de forma independiente."
+      ],
+      "answer": "D",
+      "explanation": "Un servicio sin estado conversacional procesa cada petición con la información que esta proporciona y los datos compartidos que necesite. Su ejecución no depende de una conversación previa guardada en la instancia que responde. [Roy Fielding, restricciones de REST](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm) · [Bloque III, tema 6, § 1.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#13-distribución-de-funciones-y-estado) · [Bloque III, tema 6, § 9.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#91-restricciones)."
+    },
+    {
+      "id": 60,
+      "prompt": "Después de varios fallos de una dependencia, un servicio deja de llamarla temporalmente y comprueba más adelante si se ha recuperado. Identifique el patrón aplicado.",
+      "options": [
+        "Circuit Breaker.",
+        "Retry.",
+        "Transactional Outbox.",
+        "Bulkhead."
+      ],
+      "answer": "A",
+      "explanation": "Circuit Breaker interrumpe temporalmente las llamadas a una dependencia tras detectar fallos repetidos. Después permite peticiones de prueba para decidir si puede restablecer las llamadas. [Microsoft Azure, Circuit Breaker](https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker) · [Bloque III, tema 6, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia)."
+    },
+    {
+      "id": 61,
+      "prompt": "¿Qué framework RPC utiliza habitualmente HTTP/2 y Protocol Buffers?",
+      "options": [
+        "GraphQL.",
+        "SOAP 1.1.",
+        "gRPC.",
+        "JNDI."
+      ],
+      "answer": "C",
+      "explanation": "gRPC es un marco de llamadas remotas que habitualmente transporta los mensajes por HTTP/2. Protocol Buffers aporta la descripción de servicios y el formato de mensajes habitual. [gRPC, conceptos y arquitectura](https://grpc.io/docs/what-is-grpc/core-concepts/) · [Bloque III, tema 6, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#101-grpc-y-protocol-buffers)."
+    },
+    {
+      "id": 62,
+      "prompt": "¿Qué extensión WS-* establece mecanismos de secuencias y confirmaciones para entrega fiable?",
+      "options": [
+        "WS-Inspection.",
+        "WS-SecureConversation.",
+        "WS-ReliableMessaging.",
+        "WS-Trust."
+      ],
+      "answer": "C",
+      "explanation": "WS-ReliableMessaging agrupa mensajes en secuencias y permite confirmar qué mensajes llegaron. Esas confirmaciones sirven para gestionar la entrega fiable entre los extremos. [OASIS, WS-ReliableMessaging 1.2](https://docs.oasis-open.org/ws-rx/wsrm/200702/wsrm-1.2-spec-os.pdf) · [Bloque III, tema 6, § 8.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#84-extensiones-ws-)."
+    },
+    {
+      "id": 63,
+      "prompt": "¿Quién formuló REST en su tesis doctoral de 2000?",
+      "options": [
+        "Tim Berners-Lee.",
+        "Roy Fielding.",
+        "Robert C. Martin.",
+        "James Gosling."
+      ],
+      "answer": "B",
+      "explanation": "Roy Fielding formuló REST en su tesis doctoral de 2000. Lo definió como un estilo arquitectónico basado en restricciones como la interfaz uniforme y la comunicación sin estado. [Roy Fielding, restricciones de REST](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm) · [Bloque III, tema 6, § 9.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#91-restricciones)."
+    },
+    {
+      "id": 64,
+      "prompt": "¿Qué término designa la preparación de argumentos para su transmisión mediante una llamada remota?",
+      "options": [
+        "Caching.",
+        "Marshalling.",
+        "Polling.",
+        "Sharding."
+      ],
+      "answer": "B",
+      "explanation": "Marshalling transforma los argumentos de una llamada remota en una representación que se puede transmitir. En el destino, el proceso inverso reconstruye los datos según el contrato. [Bloque III, tema 6, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#32-llamadas-remotas)."
+    },
+    {
+      "id": 65,
+      "prompt": "¿Qué pareja de códigos de fallo básicos corresponde a SOAP 1.2, en lugar de Client y Server de SOAP 1.1?",
+      "options": [
+        "Sender y Receiver.",
+        "Request y Response.",
+        "Input y Output.",
+        "Consumer y Provider."
+      ],
+      "answer": "A",
+      "explanation": "SOAP 1.2 utiliza `Sender` para problemas atribuibles al mensaje recibido y `Receiver` para errores del procesamiento en el receptor. Son los equivalentes funcionales de `Client` y `Server` en SOAP 1.1. [W3C, SOAP 1.2, parte 1](https://www.w3.org/TR/soap12-part1/) · [Bloque III, tema 6, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#71-estructura-y-versiones)."
+    },
+    {
+      "id": 66,
+      "prompt": "Se asignan recursos separados a dos subsistemas para que el agotamiento de uno no deje al otro sin capacidad. Indique el patrón de aislamiento.",
+      "options": [
+        "Service Discovery.",
+        "Saga.",
+        "Bulkhead.",
+        "Adapter."
+      ],
+      "answer": "C",
+      "explanation": "Bulkhead separa los recursos de distintos subsistemas, por ejemplo, sus grupos de ejecución o conexiones. Si un grupo se agota, los otros pueden conservar capacidad para operar. [Microsoft Azure, Bulkhead](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead) · [Bloque III, tema 6, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia)."
+    },
+    {
+      "id": 67,
+      "prompt": "Un cliente remoto agota el tiempo de espera al invocar un procedimiento. Sin un mecanismo adicional de confirmación, ¿qué puede concluir sobre la ejecución en el servidor?",
+      "options": [
+        "Que el servidor descartó necesariamente la solicitud antes de ejecutarla.",
+        "Que no puede determinar si el servidor llegó a ejecutar el procedimiento.",
+        "Que el servidor terminó la operación antes de que expirara la espera.",
+        "Que el servidor deshizo la operación al agotarse el tiempo en el cliente."
+      ],
+      "answer": "B",
+      "explanation": "El vencimiento del plazo informa de que el cliente no recibió el resultado a tiempo. Puede deberse a retrasos, pérdida de la solicitud o pérdida de la respuesta. [Bloque III, tema 6, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#32-llamadas-remotas)."
+    },
+    {
+      "id": 68,
+      "prompt": "El código de negocio define contratos para la entrada y la salida, y se conecta a HTTP o a la base de datos mediante componentes que pueden sustituirse sin modificar el dominio. Seleccione la arquitectura.",
+      "options": [
+        "Modelo OSI.",
+        "Arquitectura cliente pesado.",
+        "Arquitectura hexagonal.",
+        "Arquitectura de pizarra."
+      ],
+      "answer": "C",
+      "explanation": "La arquitectura hexagonal sitúa los contratos de entrada y salida en puertos. Los adaptadores conectan esos puertos con tecnologías externas como HTTP y almacenamiento. [Bloque III, tema 6, § 2.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#23-patrones-de-organización)."
+    },
+    {
+      "id": 69,
+      "prompt": "¿Qué tecnología histórica de Microsoft extiende COM para la comunicación distribuida?",
+      "options": [
+        "DCOM.",
+        "CLR.",
+        "XAML.",
+        "ADO.NET."
+      ],
+      "answer": "A",
+      "explanation": "DCOM es la extensión distribuida del modelo de componentes COM de Microsoft. Proporciona comunicación entre objetos COM que pueden encontrarse en equipos diferentes. [Microsoft Open Specifications, DCOM](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-dcom/) · [Bloque III, tema 6, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#32-llamadas-remotas)."
+    },
+    {
+      "id": 70,
+      "prompt": "Un servicio SOAP intercambia documentos binarios voluminosos y se quiere evitar que toda su representación en base64 viaje escrita dentro del XML manteniendo el modelo lógico del mensaje. Indique el mecanismo de optimización basado en XOP que permite realizarlo.",
+      "options": [
+        "WS-Policy.",
+        "WADL.",
+        "UDDI.",
+        "MTOM."
+      ],
+      "answer": "D",
+      "explanation": "MTOM optimiza el envío de contenido binario lógico de SOAP usando XOP y un empaquetado MIME. El receptor puede reconstruir el contenido lógico del mensaje a partir de las partes recibidas. [W3C, SOAP MTOM](https://www.w3.org/TR/soap12-mtom/) · [Bloque III, tema 6, § 7.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#72-binding-y-datos-binarios)."
+    },
+    {
+      "id": 71,
+      "prompt": "El dominio necesita consultar y guardar entidades sin conocer el almacén que las persiste. Señale el patrón que ofrece esas operaciones desde la perspectiva del dominio.",
+      "options": [
+        "Intercepting Filter.",
+        "Front Controller.",
+        "View Helper.",
+        "Repository."
+      ],
+      "answer": "D",
+      "explanation": "Repository expone al dominio operaciones para recuperar y guardar entidades mediante un contrato orientado a ese dominio. Su implementación decide cómo comunicarse con el almacén. [Martin Fowler, Repository](https://martinfowler.com/eaaCatalog/repository.html) · [Bloque III, tema 6, § 2.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#23-patrones-de-organización)."
+    },
+    {
+      "id": 72,
+      "prompt": "Una API REST envía errores mediante un objeto con campos `type`, `title`, `status` y `detail`. ¿Qué tipo de medio identifica este formato en JSON?",
+      "options": [
+        "`application/problem+json`.",
+        "`application/json-patch+json`.",
+        "`application/merge-patch+json`.",
+        "`application/schema+json`."
+      ],
+      "answer": "A",
+      "explanation": "Problem Details define `application/problem+json` para describir errores de forma estructurada. El código de estado HTTP sigue formando parte de la respuesta. [RFC 9457, § 3](https://www.rfc-editor.org/rfc/rfc9457#section-3) · [Bloque III, tema 6, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#92-operaciones-parches-y-errores)."
+    },
+    {
+      "id": 73,
+      "prompt": "¿Qué marco de autorización delegada se define originalmente en RFC 6749?",
+      "options": [
+        "TLS 1.3.",
+        "OAuth 2.0.",
+        "OpenID Connect.",
+        "SAML 2.0."
+      ],
+      "answer": "B",
+      "explanation": "RFC 6749 define OAuth 2.0 como un marco de autorización delegada. Un cliente puede recibir acceso limitado a recursos protegidos conforme a una concesión autorizada. [RFC 6749, OAuth 2.0](https://www.rfc-editor.org/rfc/rfc6749) · [Bloque III, tema 6, § 11.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#111-identidad-autorización-y-transporte)."
+    },
+    {
+      "id": 74,
+      "prompt": "¿Qué modalidad clásica cliente/servidor sitúa la presentación y la lógica en el cliente y la gestión de datos en el servidor?",
+      "options": [
+        "Gestión de datos remota.",
+        "Presentación remota.",
+        "Bases de datos distribuidas.",
+        "Presentación distribuida."
+      ],
+      "answer": "A",
+      "explanation": "En gestión de datos remota, el cliente conserva la presentación y la lógica de la aplicación. El servidor gestiona el acceso y la persistencia de los datos. [Bloque III, tema 6, § 1.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#13-distribución-de-funciones-y-estado) · [Bloque III, tema 6, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#22-arquitecturas-de-uno-dos-tres-y-n-niveles)."
+    },
+    {
+      "id": 75,
+      "prompt": "¿Qué elemento de HTTP/1.1 indica el número de octetos del contenido cuando se utiliza para delimitarlo?",
+      "options": [
+        "Content-Encoding.",
+        "Accept-Length.",
+        "Content-Type.",
+        "Content-Length."
+      ],
+      "answer": "D",
+      "explanation": "`Content-Length` expresa una longitud en octetos. En HTTP/1.1, cuando se aplica y no hay una codificación de transferencia que determine el encuadre, puede delimitar el contenido del mensaje. [RFC 9112, HTTP/1.1](https://www.rfc-editor.org/rfc/rfc9112.html#section-6) · [Bloque III, tema 6, § 6.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#61-identificadores-y-mensajes) · [Bloque III, tema 6, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-06.md#65-versiones-y-estándares)."
+    },
+    {
+      "id": 76,
+      "prompt": "Una descripción WSDL 1.1 ya contiene la definición abstracta de las operaciones y un `binding`. Para indicar una dirección concreta en la que se encuentra disponible ese binding, se añade al servicio el elemento:",
+      "options": [
+        "`types`",
+        "`definitions`",
+        "`message`",
+        "`port`"
+      ],
+      "answer": "D",
+      "explanation": "Un `port` de WSDL 1.1 identifica un punto de acceso que combina un `binding` y una dirección. El elemento `service` agrupa los puertos del servicio. [W3C, WSDL 1.1](https://www.w3.org/TR/wsdl.html) · [Bloque III, tema 6, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#81-wsdl)."
+    },
+    {
+      "id": 77,
+      "prompt": "Se añade al esquema de GraphQL una operación para cambiar la dirección de un cliente. Indique el tipo que permite exponer esa modificación.",
+      "options": [
+        "`query`",
+        "`mutation`",
+        "`subscription`",
+        "`fragment`"
+      ],
+      "answer": "B",
+      "explanation": "GraphQL expone las operaciones que modifican datos a través del tipo raíz de mutación. El cliente invoca una de ellas con la operación `mutation`. [Especificación GraphQL](https://spec.graphql.org/) · [Bloque III, tema 6, § 10.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#102-graphql)."
+    },
+    {
+      "id": 78,
+      "prompt": "Un servicio decide si ha vencido un JWT comparando la hora actual con una de sus declaraciones registradas. Indique cuál debe consultar.",
+      "options": [
+        "`jti`",
+        "`iat`",
+        "`exp`",
+        "`nbf`"
+      ],
+      "answer": "C",
+      "explanation": "`exp` indica el instante de expiración del JWT como fecha numérica. El receptor compara su reloj con ese instante y aplica, si procede, el margen de desfase previsto por su política. [RFC 7519, declaraciones de JWT](https://www.rfc-editor.org/rfc/rfc7519.html#section-4.1) · [Bloque III, tema 6, § 11.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#112-jwt)."
+    },
+    {
+      "id": 79,
+      "prompt": "¿Qué elemento WS-Security puede transportar un certificado X.509 conforme al perfil correspondiente?",
+      "options": [
+        "Timestamp.",
+        "Fault.",
+        "BinarySecurityToken.",
+        "UsernameToken."
+      ],
+      "answer": "C",
+      "explanation": "`BinarySecurityToken` permite transportar en la cabecera de seguridad un token binario. El perfil X.509 especifica cómo representar un certificado en ese elemento. [OASIS, perfil X.509 de WS-Security](https://docs.oasis-open.org/wss-m/wss/v1.1.1/os/wss-x509TokenProfile-v1.1.1-os.html) · [Bloque III, tema 6, § 8.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#84-extensiones-ws-)."
+    },
+    {
+      "id": 80,
+      "prompt": "El servicio confirma un cambio de negocio y registra un evento pendiente en la misma transacción local. Otro proceso publicará el evento más tarde. Identifique el patrón aplicado.",
+      "options": [
+        "CQRS.",
+        "API Gateway.",
+        "Event sourcing.",
+        "Transactional Outbox."
+      ],
+      "answer": "D",
+      "explanation": "Transactional Outbox escribe el evento pendiente en el mismo commit que el cambio de negocio. Un proceso separado publica más tarde lo que ha quedado registrado de forma duradera. [AWS Prescriptive Guidance, Transactional Outbox](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html) · [Bloque III, tema 6, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia)."
+    },
+    {
+      "id": 81,
+      "prompt": "Un contrato REST permite acceder a recursos identificados mediante URI. ¿Qué regla de diseño concuerda con la interfaz uniforme de REST?",
+      "options": [
+        "Definir una sesión de servidor que recuerde todas las peticiones del cliente.",
+        "Sustituir los métodos HTTP por operaciones codificadas en un único método.",
+        "Usar métodos HTTP con su semántica y representaciones de los recursos.",
+        "Asignar una conexión persistente exclusiva a cada recurso."
+      ],
+      "answer": "C",
+      "explanation": "La interfaz uniforme permite interactuar con recursos mediante representaciones y una semántica común. En HTTP, los métodos y códigos de estado proporcionan parte de esa semántica. [Bloque III, tema 6, § 9.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#91-restricciones)."
+    },
+    {
+      "id": 82,
+      "prompt": "¿Qué estándar OASIS se denomina Advanced Message Queuing Protocol?",
+      "options": [
+        "MQTT.",
+        "STOMP.",
+        "AMQP.",
+        "JMS."
+      ],
+      "answer": "C",
+      "explanation": "AMQP significa Advanced Message Queuing Protocol. OASIS especifica su versión 1.0, destinada a intercambiar mensajes de forma interoperable. [OASIS, AMQP 1.0](https://docs.oasis-open.org/amqp/core/v1.0/os/amqp-core-overview-v1.0-os.html) · [Bloque III, tema 6, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#33-comunicación-síncrona-y-asíncrona) · [Bloque III, tema 6, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#103-comunicación-continua-y-otros-protocolos)."
+    },
+    {
+      "id": 83,
+      "prompt": "¿Qué componente de CORBA intermedia las solicitudes a objetos distribuidos?",
+      "options": [
+        "ORB.",
+        "JVM.",
+        "ESB.",
+        "EJB."
+      ],
+      "answer": "A",
+      "explanation": "El Object Request Broker (ORB) recibe y encamina las solicitudes a objetos distribuidos. Ofrece al cliente y al servidor una infraestructura común de invocación. [OMG, CORBA](https://www.omg.org/spec/CORBA/) · [Bloque III, tema 6, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#32-llamadas-remotas)."
+    },
+    {
+      "id": 84,
+      "prompt": "Una descripción OpenAPI 3.1 repite el mismo esquema en varias operaciones. Indique el elemento donde se puede definir una vez como objeto reutilizable.",
+      "options": [
+        "`info`",
+        "`paths`",
+        "`servers`",
+        "`components`"
+      ],
+      "answer": "D",
+      "explanation": "`components` de OpenAPI 3.1 contiene definiciones reutilizables. Por ejemplo, un esquema puede declararse una vez en `components.schemas` y referenciarse mediante `$ref`. [OpenAPI Specification 3.1](https://spec.openapis.org/oas/v3.1.html) · [Bloque III, tema 6, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#93-descripción-e-implementación)."
+    },
+    {
+      "id": 85,
+      "prompt": "¿Qué extensión identifica los ficheros de definición de mensajes y servicios de Protocol Buffers?",
+      "options": [
+        "`.proto`",
+        "`.xsd`",
+        "`.raml`",
+        "`.wsdl`"
+      ],
+      "answer": "A",
+      "explanation": "Los archivos `.proto` contienen definiciones de mensajes, tipos y, cuando proceda, servicios. Las herramientas de Protocol Buffers los usan para generar código en los lenguajes compatibles. [Protocol Buffers, sintaxis proto3](https://protobuf.dev/programming-guides/proto3/) · [Bloque III, tema 6, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#101-grpc-y-protocol-buffers)."
+    },
+    {
+      "id": 86,
+      "prompt": "¿Qué protocolo ligero de publicación/suscripción se utiliza especialmente en IoT?",
+      "options": [
+        "MQTT.",
+        "IIOP.",
+        "WSDL.",
+        "JDBC."
+      ],
+      "answer": "A",
+      "explanation": "MQTT es un protocolo ligero de publicación y suscripción mediante temas. Su bajo coste de comunicación lo hace habitual en dispositivos IoT con recursos limitados. [OASIS, MQTT 5.0](https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html) · [Bloque III, tema 6, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#33-comunicación-síncrona-y-asíncrona)."
+    },
+    {
+      "id": 87,
+      "prompt": "¿Qué tipo de medio HTTP corresponde a SOAP 1.2?",
+      "options": [
+        "`application/soap+xml`",
+        "`application/json`",
+        "`application/wsdl+xml`",
+        "`text/xml`"
+      ],
+      "answer": "A",
+      "explanation": "SOAP 1.2 utiliza `application/soap+xml` para identificar el mensaje en HTTP. El binding diferencia este tipo de medio del `text/xml` usado habitualmente con SOAP 1.1. [W3C, SOAP 1.2, parte 2](https://www.w3.org/TR/soap12-part2/) · [Bloque III, tema 6, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#71-estructura-y-versiones) · [Bloque III, tema 6, § 7.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#72-binding-y-datos-binarios)."
+    },
+    {
+      "id": 88,
+      "prompt": "¿Qué tecnología de integración facilita el enrutamiento y transformación de mensajes y la adaptación de protocolos mediante un bus?",
+      "options": [
+        "CDN.",
+        "DNS.",
+        "ORM.",
+        "ESB."
+      ],
+      "answer": "D",
+      "explanation": "Un Enterprise Service Bus (ESB) integra aplicaciones mediante un bus común. Puede encaminar mensajes, transformar su contenido y adaptar los protocolos de los participantes. [Bloque III, tema 6, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#41-soa-e-integración)."
+    },
+    {
+      "id": 89,
+      "prompt": "Un servidor abre un flujo Server-Sent Events para enviar actualizaciones al navegador. Seleccione el valor de `Content-Type` de la respuesta.",
+      "options": [
+        "`text/websocket`",
+        "`application/soap+xml`",
+        "`text/event-stream`",
+        "`application/grpc`"
+      ],
+      "answer": "C",
+      "explanation": "Un flujo Server-Sent Events se publica con `Content-Type: text/event-stream`. Con ese tipo de medio, `EventSource` interpreta la respuesta como una sucesión de eventos de texto. [HTML Living Standard, Server-Sent Events](https://html.spec.whatwg.org/multipage/server-sent-events.html) · [Bloque III, tema 6, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#103-comunicación-continua-y-otros-protocolos)."
+    },
+    {
+      "id": 90,
+      "prompt": "Un equipo quiere reunir en el buscador de registros las entradas que pertenecen a la misma petición, incluso si se generaron en servicios distintos. ¿Qué dato debe propagarse y registrarse en cada salto?",
+      "options": [
+        "El número del puerto local de cada servicio.",
+        "Un identificador de correlación de la petición.",
+        "El nombre de la instancia que arrancó primero.",
+        "El código HTTP asignado a cada operación local."
+      ],
+      "answer": "B",
+      "explanation": "El identificador de correlación se conserva a través de los servicios para asociar eventos de una misma interacción. El puerto, la instancia o un código de estado no identifican por sí solos esa petición. [Bloque III, tema 6, § 11.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#114-escalado-y-observabilidad)."
+    },
+    {
+      "id": 91,
+      "prompt": "¿Qué siglas identifican la utilización de hipermedia como motor del estado de la aplicación?",
+      "options": [
+        "SOAP.",
+        "CRUD.",
+        "HATEOAS.",
+        "WADL."
+      ],
+      "answer": "C",
+      "explanation": "HATEOAS designa el uso de hipermedia como motor del estado de la aplicación. El cliente descubre las operaciones que puede realizar a través de los controles ofrecidos en la representación. [Roy Fielding, restricciones de REST](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm) · [Bloque III, tema 6, § 9.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#91-restricciones)."
+    },
+    {
+      "id": 92,
+      "prompt": "En una arquitectura de microservicios, solo el servicio de búsqueda necesita más capacidad. ¿Qué cambio aprovecha directamente su independencia de despliegue?",
+      "options": [
+        "Añadir instancias del servicio de búsqueda.",
+        "Añadir una réplica completa de todos los servicios.",
+        "Aumentar los recursos de la base de datos de todos los servicios.",
+        "Trasladar la lógica de búsqueda a todos los consumidores."
+      ],
+      "answer": "A",
+      "explanation": "El despliegue separado permite escalar el servicio que soporta más carga sin aumentar el número de instancias de los demás. [Bloque III, tema 6, § 4.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#43-monolito-y-microservicios)."
+    },
+    {
+      "id": 93,
+      "prompt": "¿Qué elemento de WSDL 2.0 sustituye funcionalmente a portType de WSDL 1.1?",
+      "options": [
+        "`endpoint`",
+        "`interface`",
+        "`description`",
+        "`service`"
+      ],
+      "answer": "B",
+      "explanation": "En WSDL 2.0, `interface` agrupa las operaciones abstractas del servicio. Cumple la función que corresponde a `portType` en WSDL 1.1. [W3C, WSDL 2.0](https://www.w3.org/TR/wsdl20/) · [Bloque III, tema 6, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#81-wsdl)."
+    },
+    {
+      "id": 94,
+      "prompt": "Un cliente HTTP prefiere recibir JSON y quiere expresar qué formatos de respuesta puede aceptar, sin describir el contenido de su propia petición. Seleccione la cabecera adecuada.",
+      "options": [
+        "Content-Type.",
+        "Allow.",
+        "Accept.",
+        "Content-Encoding."
+      ],
+      "answer": "C",
+      "explanation": "`Accept` comunica los tipos de medio que el cliente puede recibir y sus preferencias. `Content-Type` describe el formato del contenido del mensaje que lleva esa cabecera. [RFC 9110, cabecera Accept](https://www.rfc-editor.org/rfc/rfc9110.html#section-12.5.1) · [Bloque III, tema 6, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#64-cabeceras-caché-y-negociación)."
+    },
+    {
+      "id": 95,
+      "prompt": "Para exponer varias APIs se quiere un punto común que pueda autenticar a los consumidores y aplicarles cuotas. Indique el componente que cumple esa función.",
+      "options": [
+        "API Gateway.",
+        "Data Mapper.",
+        "Message Store.",
+        "DNS resolver."
+      ],
+      "answer": "A",
+      "explanation": "Un API Gateway ofrece una entrada común para varias APIs. Puede autenticar a los consumidores, aplicar cuotas y encaminar la petición al servicio correspondiente. [Bloque III, tema 6, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#41-soa-e-integración)."
+    },
+    {
+      "id": 96,
+      "prompt": "Una API recibe un JWT bien formado y firmado, pero emitido para otra API. Para rechazarlo por no ser uno de sus destinatarios previstos, comprueba el valor del claim:",
+      "options": [
+        "`iss`",
+        "`iat`",
+        "`sub`",
+        "`aud`"
+      ],
+      "answer": "D",
+      "explanation": "`aud` identifica uno o varios destinatarios previstos del JWT. El servicio comprueba que forma parte de esa audiencia antes de aceptar el token. [RFC 7519, declaraciones de JWT](https://www.rfc-editor.org/rfc/rfc7519.html#section-4.1) · [Bloque III, tema 6, § 11.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#112-jwt)."
+    },
+    {
+      "id": 97,
+      "prompt": "¿Qué RFC especifica WebSocket?",
+      "options": [
+        "RFC 6455.",
+        "RFC 9000.",
+        "RFC 6749.",
+        "RFC 9114."
+      ],
+      "answer": "A",
+      "explanation": "RFC 6455 define el protocolo WebSocket, que permite un intercambio bidireccional de mensajes sobre una conexión persistente. Incluye el acuerdo inicial y el formato de las tramas. [RFC 6455, WebSocket](https://www.rfc-editor.org/rfc/rfc6455) · [Bloque III, tema 6, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#103-comunicación-continua-y-otros-protocolos)."
+    },
+    {
+      "id": 98,
+      "prompt": "¿Qué biblioteca cliente JavaScript se asocia a GraphQL?",
+      "options": [
+        "Metro.",
+        "Apollo Client.",
+        "Jersey.",
+        "Axis2."
+      ],
+      "answer": "B",
+      "explanation": "Apollo Client es una biblioteca JavaScript para consultar y modificar datos expuestos mediante GraphQL. Puede almacenar localmente los resultados para reutilizarlos. [Apollo Client, documentación](https://www.apollographql.com/docs/react/) · [Bloque III, tema 6, § 10.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#102-graphql)."
+    },
+    {
+      "id": 99,
+      "prompt": "¿Qué elemento de WSDL 2.0 corresponde al punto de acceso que en WSDL 1.1 se denomina port?",
+      "options": [
+        "`message`",
+        "`interface`",
+        "`types`",
+        "`endpoint`"
+      ],
+      "answer": "D",
+      "explanation": "En WSDL 2.0, `endpoint` representa un punto de acceso del servicio con un binding y, cuando se declara, una dirección. Su función corresponde a `port` en WSDL 1.1. [W3C, WSDL 2.0](https://www.w3.org/TR/wsdl20/) · [Bloque III, tema 6, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#81-wsdl)."
+    },
+    {
+      "id": 100,
+      "prompt": "¿Qué extensión de seguridad permite firmar o cifrar elementos de un mensaje SOAP con independencia de la protección de cada canal de transporte?",
+      "options": [
+        "WS-Security.",
+        "MTOM.",
+        "WS-Addressing.",
+        "WS-Policy."
+      ],
+      "answer": "A",
+      "explanation": "WS-Security aplica mecanismos como firma y cifrado a partes del mensaje SOAP. La protección se asocia al mensaje y puede conservarse al pasar por diferentes tramos de transporte. [OASIS, WS-Security 1.1.1](https://docs.oasis-open.org/wss-m/wss/v1.1.1/os/wss-SOAPMessageSecurity-v1.1.1-os.html) · [Bloque III, tema 6, § 8.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#84-extensiones-ws-) · [Bloque III, tema 6, § 11.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#111-identidad-autorización-y-transporte)."
+    },
+    {
+      "id": 101,
+      "prompt": "¿Cuál NO es una característica de los servicios REST?",
+      "options": [
+        "Utiliza métodos del protocolo HTTP de forma explícita.",
+        "La solicitud no requiere que el servidor recupere información de estado de la aplicación.",
+        "Son admitidos los formatos XML y JSON para la transmisión o recepción de datos.",
+        "Usa la especificación UDDI para publicar y encontrar información sobre los servicios web expuestos."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 49
+      },
+      "explanation": "REST se basa en restricciones arquitectónicas; UDDI es un mecanismo de descubrimiento asociado al ecosistema de servicios SOAP. [Bloque III, tema 6, § 9](../bloque-03-desarrollo-de-sistemas/tema-06.md#9-rest-y-apis-http)"
+    },
+    {
+      "id": 102,
+      "prompt": "Señale cuál es un estándar OASIS que define los mecanismos para establecer y compartir contextos de seguridad, y para obtener claves de contextos de seguridad:",
+      "options": [
+        "WS-Addressing",
+        "WS-Federation",
+        "WS-SecureConversation",
+        "WS-Policy"
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 51
+      },
+      "explanation": "WS-SecureConversation permite acordar y compartir contextos de seguridad en servicios web, evitando negociar desde cero cada mensaje. [Bloque III, tema 6, § 8](../bloque-03-desarrollo-de-sistemas/tema-06.md#8-wsdl-uddi-y-ws-)"
+    },
+    {
+      "id": 103,
+      "prompt": "Señale la afirmación correcta con respecto a WSIL:",
+      "options": [
+        "Es un método alternativo al descubrimiento de servicios Web.",
+        "Define el modelo de programación y la arquitectura de ejecución para desplegar y buscar servicios Web en el entorno Java EE.",
+        "Define un modo de publicar y encontrar información sobre servicios Web.",
+        "Es una organización diseñada para promover la interoperatividad de servicios Web entre plataformas, sistemas operativos y lenguajes de programación."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 52
+      },
+      "explanation": "WSIL ofrece descubrimiento de servicios mediante documentos de inspección, como alternativa al registro UDDI. [Bloque III, tema 6, § 8](../bloque-03-desarrollo-de-sistemas/tema-06.md#8-wsdl-uddi-y-ws-)"
+    },
+    {
+      "id": 104,
+      "prompt": "¿Cuál es una característica de los sistemas distribuidos?",
+      "options": [
+        "Falta de transparencia: un nodo no puede acceder a otros nodos del sistema y comunicarse con ellos.",
+        "Procesamiento independiente: varias máquinas no pueden procesar la misma función a la vez.",
+        "Escalabilidad: la capacidad computacional y de procesamiento puede escalarse hacia arriba según sea necesario cuando se añaden máquinas adicionales.",
+        "Comunicación diferencial: usan nodos distintos para comunicarse y sincronizarse a través de redes independientes entre sí."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 46
+      },
+      "explanation": "Un sistema distribuido puede escalar vertical u horizontalmente; la escalabilidad es una propiedad deseable de estas arquitecturas. [Bloque III, tema 6, § 1](../bloque-03-desarrollo-de-sistemas/tema-06.md#1-arquitectura-clienteservidor)"
+    },
+    {
+      "id": 105,
+      "prompt": "Señale la opción correcta sobre la arquitectura de servicios web REST:",
+      "options": [
+        "En la arquitectura REST, el servicio no almacena información sobre el estado del cliente entre peticiones.",
+        "El uso de identificadores está basado en SOA.",
+        "En la arquitectura REST, la interfaz para acceder a los recursos expuestos puede ser HTTP o FTP.",
+        "Es una arquitectura no orientada a recursos."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 47
+      },
+      "explanation": "La restricción stateless de REST exige que cada petición aporte el contexto requerido; el servidor no guarda sesión de cliente entre peticiones. [Bloque III, tema 6, § 9](../bloque-03-desarrollo-de-sistemas/tema-06.md#9-rest-y-apis-http)"
+    },
+    {
+      "id": 106,
+      "prompt": "¿Cuál es la finalidad de WSDL 2.0, según la especificación del W3C?",
+      "options": [
+        "Ser un lenguaje XML para describir servicios web, permitiendo describir el servicio a partir de un modelo abstracto de lo que ofrece.",
+        "Ser un protocolo de mensajería que define un “envelope” y reglas de codificación para invocaciones remotas.",
+        "Ser un protocolo de aplicación que define métodos (GET, POST, PUT, DELETE) y códigos de estado para operar sobre recursos.",
+        "Ser un protocolo de comunicación bidireccional con “handshake” y “framing” sobre TCP para tiempo real."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 50
+      },
+      "explanation": "WSDL describe interfaces, operaciones, enlaces y puntos de servicio web mediante XML. [Bloque III, tema 6, § 8](../bloque-03-desarrollo-de-sistemas/tema-06.md#8-wsdl-uddi-y-ws-)"
+    },
+    {
+      "id": 107,
+      "prompt": "¿Cuál es la última versión de SOAP (Simple Object Access Protocol)?",
+      "options": [
+        "SOAP 1.1",
+        "SOAP 1.2",
+        "SOAP 2.0",
+        "SOAP 2.1"
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 47
+      },
+      "explanation": "SOAP 1.2 es la recomendación más reciente de W3C para SOAP; 1.1 es la versión anterior. [W3C SOAP](https://www.w3.org/TR/soap/) · [Bloque III, tema 6, § 7](../bloque-03-desarrollo-de-sistemas/tema-06.md#7-soap)"
+    },
+    {
+      "id": 108,
+      "prompt": "Señale la afirmación correcta con respecto a REST:",
+      "options": [
+        "Es un protocolo estándar de la capa de aplicación diseñado para garantizar el intercambio de mensajes NTP entre plataformas heterogéneas.",
+        "Es un conjunto de principios arquitectónicos que se ajusta a las necesidades de las aplicaciones móviles y los servicios web ligeros.",
+        "Es un protocolo propietario desarrollado por el consorcio W3C para sustituir las especificaciones basadas en RPC en entornos de escritorio.",
+        "Es un patrón de diseño exclusivo para aplicaciones web tradicionales que prohíbe explícitamente la transferencia de datos en formatos JSON."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 49
+      },
+      "explanation": "REST es un estilo de arquitectura con interfaz uniforme, ausencia de estado de sesión y otras restricciones adecuadas para servicios ligeros. [Bloque III, tema 6, § 9](../bloque-03-desarrollo-de-sistemas/tema-06.md#9-rest-y-apis-http)"
+    }
+  ]
+}

@@ -5,7 +5,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+from .programa import ROOT
 PDFS = {
     "apuntes": "Apuntes-TAI-2026.pdf",
     "flashcards": "Flashcards-TAI-2026.pdf",
@@ -24,7 +24,7 @@ def main(argv=None):
     parser.add_argument("--sin-nota-portada", action="store_true",
                         help="Omitir el subtítulo de la portada.")
     parser.add_argument("--autor", help="Firma para Apuntes, Tests y Supuestos.")
-    parser.add_argument("--chromium", help="Ejecutable de Chromium para los PDF de Markdown.")
+    parser.add_argument("--chromium", help="Ejecutable de Chromium para Apuntes, Tests y Supuestos.")
     parser.add_argument("--directorio-fuentes", type=Path,
                         help="Directorio de fuentes para los resúmenes y flashcards.")
     parser.add_argument("--sin-cuadricula", action="store_true",

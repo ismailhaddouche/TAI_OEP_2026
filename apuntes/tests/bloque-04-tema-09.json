@@ -1,0 +1,1386 @@
+{
+  "id": "IV.9",
+  "title": "Seguridad y protección en redes de comunicaciones. Seguridad perimetral. Acceso remoto seguro a redes. Redes privadas virtuales (VPN). Seguridad en el puesto del usuario.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "¿Qué siglas identifican un intermediario de seguridad para el acceso a servicios en la nube?",
+      "options": [
+        "CBT.",
+        "CIR.",
+        "CSP.",
+        "CASB."
+      ],
+      "answer": "D",
+      "explanation": "Un CASB (Cloud Access Security Broker) aplica controles de seguridad al uso de servicios en la nube. Puede aportar visibilidad sobre las aplicaciones utilizadas y aplicar políticas de acceso y protección de datos. [Bloque IV, tema 9, § 3.3](../bloque-04-sistemas-y-comunicaciones/tema-09.md#33-confianza-cero)."
+    },
+    {
+      "id": 2,
+      "prompt": "El administrador usa firewall-cmd para registrar una configuración que debe mantenerse después de que se recargue el cortafuegos. Seleccione la opción que opera sobre la configuración persistente.",
+      "options": [
+        "`--runtime-to-permanent`",
+        "`--permanent`",
+        "`--quiet`",
+        "`--zone`"
+      ],
+      "answer": "B",
+      "explanation": "La opción `--permanent` selecciona la configuración persistente de firewalld. Una consulta con esta opción puede mostrar valores distintos de los que están activos en ejecución. [firewalld, manual de firewall-cmd](https://firewalld.org/documentation/man-pages/firewall-cmd.html) · [Bloque IV, tema 9, § 2.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#221-filtrado-en-linux)."
+    },
+    {
+      "id": 3,
+      "prompt": "¿Qué herramienta de configuración simplificada de cortafuegos se denomina Uncomplicated Firewall?",
+      "options": [
+        "UTM.",
+        "UFW.",
+        "EPP.",
+        "WAF."
+      ],
+      "answer": "B",
+      "explanation": "UFW significa Uncomplicated Firewall. Ofrece una interfaz simplificada para administrar el filtrado de red del equipo. [Ubuntu Server, Uncomplicated Firewall](https://ubuntu.com/server/docs/how-to/security/firewalls/) · [Bloque IV, tema 9, § 2.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#221-filtrado-en-linux)."
+    },
+    {
+      "id": 4,
+      "prompt": "Una organización quiere dar acceso contextual únicamente a aplicaciones autorizadas, sin extender a los usuarios la conectividad IP general de su red interna. Señale la tecnología:",
+      "options": [
+        "RDP expuesto directamente.",
+        "PPTP.",
+        "ZTNA.",
+        "GRE."
+      ],
+      "answer": "C",
+      "explanation": "ZTNA (Zero Trust Network Access) autoriza el acceso a aplicaciones concretas según la identidad, el dispositivo y el contexto. El alcance de la sesión queda limitado a los recursos que permite la política. [NIST SP 800-207](https://doi.org/10.6028/NIST.SP.800-207) · [Bloque IV, tema 9, § 3.3](../bloque-04-sistemas-y-comunicaciones/tema-09.md#33-confianza-cero)."
+    },
+    {
+      "id": 5,
+      "prompt": "Al comparar la estructura de AH con la de ESP, se inspecciona el tráiler de ESP para saber cuántos bytes de relleno incluye. Seleccione el campo que indica esa cantidad.",
+      "options": [
+        "Sequence Number.",
+        "Pad Length.",
+        "SPI.",
+        "Next Header."
+      ],
+      "answer": "B",
+      "explanation": "Pad Length indica cuántos octetos de relleno contiene el tráiler ESP. El campo Next Header del mismo tráiler identifica el tipo de datos encapsulados. [RFC 4303](https://www.rfc-editor.org/rfc/rfc4303.html) · [Bloque IV, tema 9, § 5.1.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#511-campos-de-ah-y-esp)."
+    },
+    {
+      "id": 6,
+      "prompt": "Dos sedes deben enlazar sus redes mediante un túnel entre las pasarelas, en lugar de establecer accesos individuales de usuario. La modalidad de VPN es:",
+      "options": [
+        "Loopback.",
+        "Site-to-site.",
+        "Host-to-host.",
+        "Acceso remoto individual."
+      ],
+      "answer": "B",
+      "explanation": "Una VPN site-to-site enlaza redes completas a través de sus pasarelas. Los equipos de cada sede intercambian tráfico entre redes sin establecer una VPN individual por usuario. [Bloque IV, tema 9, § 4.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#41-concepto-y-modalidades)."
+    },
+    {
+      "id": 7,
+      "prompt": "Una empresa necesita aplicar políticas al tráfico de navegación de sus usuarios y filtrar sus accesos web. Indique la tecnología orientada a ese fin:",
+      "options": [
+        "SAD.",
+        "SWG.",
+        "HSM.",
+        "VLAN."
+      ],
+      "answer": "B",
+      "explanation": "Un SWG (Secure Web Gateway) aplica políticas a la navegación de los usuarios. Puede filtrar destinos web y examinar contenido para detectar amenazas según la configuración autorizada. [Bloque IV, tema 9, § 2.3](../bloque-04-sistemas-y-comunicaciones/tema-09.md#23-proxies-y-protección-de-aplicaciones)."
+    },
+    {
+      "id": 8,
+      "prompt": "¿Qué utilidad permite administrar firewalld desde la línea de comandos?",
+      "options": [
+        "`ufw`",
+        "`netsh`",
+        "`firewall-cmd`",
+        "`nft`"
+      ],
+      "answer": "C",
+      "explanation": "`firewall-cmd` es la interfaz de línea de comandos de firewalld. Permite consultar y administrar zonas, servicios y reglas de filtrado. [firewalld, manual de firewall-cmd](https://firewalld.org/documentation/man-pages/firewall-cmd.html) · [Bloque IV, tema 9, § 2.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#221-filtrado-en-linux)."
+    },
+    {
+      "id": 9,
+      "prompt": "¿Cuál de las siguientes propiedades no proporciona AH por sí mismo?",
+      "options": [
+        "Autenticación del origen de datos.",
+        "Confidencialidad.",
+        "Integridad sin conexión.",
+        "Protección antirrepetición cuando se habilita."
+      ],
+      "answer": "B",
+      "explanation": "AH protege la integridad y autentica el origen de los datos. Como carece de cifrado, el contenido protegido por AH sigue siendo legible y la opción que falta es la confidencialidad. [RFC 4302](https://www.rfc-editor.org/rfc/rfc4302.html) · [Bloque IV, tema 9, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#51-arquitectura)."
+    },
+    {
+      "id": 10,
+      "prompt": "Un servicio se queda sin recursos frente a peticiones simultáneas anómalas que provienen de numerosos orígenes distintos. Identifique la clase de amenaza que describe el incidente.",
+      "options": [
+        "Replay.",
+        "DNSSEC.",
+        "DDoS.",
+        "ARP spoofing."
+      ],
+      "answer": "C",
+      "explanation": "En un DDoS (Distributed Denial of Service), múltiples fuentes contribuyen a saturar ancho de banda, capacidad de proceso u otros recursos. El objetivo es degradar o impedir la disponibilidad del servicio. [Bloque IV, tema 9, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#12-amenazas-específicas-de-red)."
+    },
+    {
+      "id": 11,
+      "prompt": "¿Qué campo IP mutable durante el tránsito no se autentica con su valor ordinario mediante AH?",
+      "options": [
+        "Versión IP.",
+        "TTL.",
+        "Dirección de origen ordinaria.",
+        "Identificación del protocolo superior en AH."
+      ],
+      "answer": "B",
+      "explanation": "TTL es un campo mutable de IPv4 porque los routers lo reducen al reenviar el paquete. AH lo trata como mutable en su cálculo de integridad para que esos cambios legítimos no invaliden la comprobación. [RFC 4302](https://www.rfc-editor.org/rfc/rfc4302.html) · [Bloque IV, tema 9, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#51-arquitectura) · [Bloque IV, tema 9, § 5.1.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#511-campos-de-ah-y-esp)."
+    },
+    {
+      "id": 12,
+      "prompt": "¿Qué opción de iptables muestra las reglas de la tabla seleccionada mediante su representación de especificaciones?",
+      "options": [
+        "`-Z`",
+        "`-X`",
+        "`-F`",
+        "`-S`"
+      ],
+      "answer": "D",
+      "explanation": "En iptables, `-S` presenta las reglas como especificaciones, con el formato usado para describir cada regla. `-L` ofrece un listado de cadenas y reglas con otra presentación. [Manual de iptables](https://man7.org/linux/man-pages/man8/iptables.8.html) · [Bloque IV, tema 9, § 2.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#221-filtrado-en-linux)."
+    },
+    {
+      "id": 13,
+      "prompt": "El cifrado de MACsec se activa en un enlace Ethernet. Entre las propiedades propuestas, la que protege en ese enlace es:",
+      "options": [
+        "Autenticación de todas las aplicaciones remotas.",
+        "Cifrado extremo a extremo de cualquier ruta IP.",
+        "Confidencialidad de las tramas protegidas.",
+        "Anonimato universal en Internet."
+      ],
+      "answer": "C",
+      "explanation": "Con el cifrado activado, MACsec protege la confidencialidad de los datos de las tramas en el enlace Ethernet. La protección se aplica a nivel de enlace entre entidades que participan en la asociación de seguridad. [IEEE 802.1AE, MACsec](https://1.ieee802.org/security/802-1ae/) · [Bloque IV, tema 9, § 1.3](../bloque-04-sistemas-y-comunicaciones/tema-09.md#13-protección-por-capas)."
+    },
+    {
+      "id": 14,
+      "prompt": "Una red inalámbrica ya autentica correctamente a sus clientes. Se busca proteger determinadas tramas de gestión frente a falsificación. ¿Qué mecanismo cumple esa función?",
+      "options": [
+        "SAE.",
+        "802.1X.",
+        "WPS.",
+        "PMF."
+      ],
+      "answer": "D",
+      "explanation": "Protected Management Frames protege determinadas tramas de gestión. SAE y 802.1X intervienen en la autenticación y WPS facilita la incorporación de dispositivos. [Bloque IV, tema 9, § 2.5](../bloque-04-sistemas-y-comunicaciones/tema-09.md#25-segmentación-y-control-de-acceso)."
+    },
+    {
+      "id": 15,
+      "prompt": "¿Qué vulnerabilidad divulgada en 2017 se relaciona con la reinstalación de claves en intercambios WPA/WPA2?",
+      "options": [
+        "BEAST.",
+        "KRACK.",
+        "Heartbleed.",
+        "POODLE."
+      ],
+      "answer": "B",
+      "explanation": "KRACK es la denominación de una familia de vulnerabilidades de reinstalación de claves divulgada en 2017 en implementaciones de WPA y WPA2. La protección se apoya en aplicar las actualizaciones de los dispositivos afectados. [CERT/CC, aviso VU#228519](https://kb.cert.org/vuls/id/228519) · [Bloque IV, tema 9, § 2.5](../bloque-04-sistemas-y-comunicaciones/tema-09.md#25-segmentación-y-control-de-acceso)."
+    },
+    {
+      "id": 16,
+      "prompt": "¿Qué protocolo AAA orientado a administrar equipos de red permite solicitar autorización para cada comando de una sesión?",
+      "options": [
+        "EAP-TLS.",
+        "CHAP.",
+        "TACACS+.",
+        "RADIUS."
+      ],
+      "answer": "C",
+      "explanation": "TACACS+ separa autenticación, autorización y contabilización en el acceso administrativo. Esa separación permite consultar al servidor si el operador está autorizado a ejecutar un comando concreto. [RFC 8907](https://www.rfc-editor.org/rfc/rfc8907.html) · [Bloque IV, tema 9, § 3.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#321-autenticación-y-servicios-aaa)."
+    },
+    {
+      "id": 17,
+      "prompt": "¿Qué puerto UDP utiliza habitualmente IKE cuando no se requiere NAT Traversal?",
+      "options": [
+        "500.",
+        "1194.",
+        "1701.",
+        "4500."
+      ],
+      "answer": "A",
+      "explanation": "IKE usa normalmente UDP 500 para iniciar la negociación. Cuando se utiliza encapsulación UDP para atravesar NAT, el tráfico pasa habitualmente a UDP 4500. [RFC 7296](https://www.rfc-editor.org/rfc/rfc7296.html) · [Bloque IV, tema 9, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-09.md#54-ike)."
+    },
+    {
+      "id": 18,
+      "prompt": "¿Qué protocolo permite encapsular paquetes de distintos protocolos de red, sin proporcionar cifrado propio?",
+      "options": [
+        "TLS.",
+        "SSH.",
+        "ESP con cifrado autenticado.",
+        "GRE."
+      ],
+      "answer": "D",
+      "explanation": "GRE (Generic Routing Encapsulation) permite transportar diversos protocolos de red dentro de un paquete de otro protocolo. La encapsulación conserva la conectividad lógica y la confidencialidad requiere un mecanismo adicional. [RFC 2784](https://www.rfc-editor.org/rfc/rfc2784.html) · [Bloque IV, tema 9, § 4.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#42-túneles-y-encaminamiento)."
+    },
+    {
+      "id": 19,
+      "prompt": "Para investigar un incidente se quiere correlacionar lo observado en los equipos finales, en la red y en otros ámbitos de seguridad. La tecnología orientada a esa correlación es:",
+      "options": [
+        "TPM.",
+        "XDR.",
+        "RPKI.",
+        "EFS."
+      ],
+      "answer": "B",
+      "explanation": "XDR (Extended Detection and Response) combina telemetría de varios ámbitos, como endpoints, red, identidad o correo. La correlación permite investigar eventos relacionados que se observan en controles distintos. [Bloque IV, tema 9, § 7.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#72-protección-y-respuesta-en-endpoints)."
+    },
+    {
+      "id": 20,
+      "prompt": "El equipo quiere detectar intrusiones mediante un agente que vigile la actividad de cada servidor desde el propio sistema. Entre las herramientas propuestas, ¿cuál se orienta a esa función?",
+      "options": [
+        "Wireshark.",
+        "OSSEC.",
+        "Nmap.",
+        "OpenVPN."
+      ],
+      "answer": "B",
+      "explanation": "OSSEC es un sistema de detección de intrusiones basado en el host (HIDS). Recoge información del equipo vigilado y puede examinar registros e integridad de archivos. [OSSEC, documentación](https://www.ossec.net/docs/) · [Bloque IV, tema 9, § 2.4](../bloque-04-sistemas-y-comunicaciones/tema-09.md#24-ids-e-ips)."
+    },
+    {
+      "id": 21,
+      "prompt": "Para publicar que un sistema autónomo está autorizado a originar un prefijo se necesita un objeto de RPKI. Seleccione el objeto apropiado:",
+      "options": [
+        "SLA.",
+        "CRL.",
+        "ROA.",
+        "SPN."
+      ],
+      "answer": "C",
+      "explanation": "Una ROA (Route Origin Authorization) es un objeto firmado de RPKI que autoriza a un sistema autónomo a originar uno o varios prefijos. Puede indicar la longitud máxima de los anuncios cubiertos por esa autorización. [RFC 9582](https://www.rfc-editor.org/info/rfc9582/) · [Bloque IV, tema 9, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#12-amenazas-específicas-de-red)."
+    },
+    {
+      "id": 22,
+      "prompt": "Un operador contrasta los anuncios BGP con las autorizaciones de origen obtenidas de RPKI y los clasifica como válidos, inválidos o sin cobertura. El procedimiento descrito es:",
+      "options": [
+        "TLS.",
+        "MACsec.",
+        "Validación de origen de rutas (ROV).",
+        "DNSSEC."
+      ],
+      "answer": "C",
+      "explanation": "ROV (Route Origin Validation) compara el prefijo anunciado y el sistema autónomo de origen con las autorizaciones validadas de RPKI. El resultado es válido si coinciden el origen y la longitud autorizados, inválido si hay cobertura pero falla esa comprobación, y no encontrado si no hay cobertura. [RFC 6811](https://www.rfc-editor.org/rfc/rfc6811.html) · [Bloque IV, tema 9, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#12-amenazas-específicas-de-red)."
+    },
+    {
+      "id": 23,
+      "prompt": "La organización compra el dispositivo y permite que la persona usuaria lo utilice también para fines personales autorizados. Este modelo de gestión se denomina:",
+      "options": [
+        "CYOD.",
+        "BYOD.",
+        "COBO sin uso personal.",
+        "COPE."
+      ],
+      "answer": "D",
+      "explanation": "COPE (Corporate-Owned, Personally Enabled) describe un dispositivo de propiedad de la organización con uso personal permitido según su política. En BYOD, el dispositivo pertenece a la persona usuaria. [Bloque IV, tema 9, § 7.4](../bloque-04-sistemas-y-comunicaciones/tema-09.md#74-gestión-de-dispositivos-y-teletrabajo)."
+    },
+    {
+      "id": 24,
+      "prompt": "La investigación de una alerta concluye que la actividad señalada como maliciosa era legítima. Desde el punto de vista de la detección, el resultado es:",
+      "options": [
+        "Verdadero positivo.",
+        "Falso negativo.",
+        "Verdadero negativo.",
+        "Falso positivo."
+      ],
+      "answer": "D",
+      "explanation": "Un falso positivo es una alerta que clasifica una actividad legítima como amenaza. El falso negativo se produce si una actividad maliciosa pasa sin ser detectada. [Bloque IV, tema 9, § 2.4](../bloque-04-sistemas-y-comunicaciones/tema-09.md#24-ids-e-ips)."
+    },
+    {
+      "id": 25,
+      "prompt": "¿Qué intercambio IKEv2 permite crear asociaciones adicionales o renovar asociaciones existentes?",
+      "options": [
+        "IKE_SA_INIT.",
+        "Quick Mode.",
+        "Aggressive Mode.",
+        "CREATE_CHILD_SA."
+      ],
+      "answer": "D",
+      "explanation": "`CREATE_CHILD_SA` permite establecer una CHILD_SA adicional o renovar las claves de una asociación existente. IKEv2 utiliza este intercambio tanto para renovar CHILD_SA como para renovar la asociación IKE. [RFC 7296](https://www.rfc-editor.org/rfc/rfc7296.html) · [Bloque IV, tema 9, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-09.md#54-ike)."
+    },
+    {
+      "id": 26,
+      "prompt": "Dentro de una misma red de servidores se requiere que cada carga solo pueda comunicarse con los servicios concretos que necesita. ¿Qué enfoque aplica políticas de acceso a esa granularidad?",
+      "options": [
+        "Segmentación por edificio.",
+        "Microsegmentación.",
+        "Filtrado en el enlace de Internet.",
+        "Separación de tablas de rutas por delegación."
+      ],
+      "answer": "B",
+      "explanation": "La microsegmentación aplica controles por carga de trabajo o servicio. Permite limitar las comunicaciones internas incluso entre equipos del mismo segmento de red. [Bloque IV, tema 9, § 2.5](../bloque-04-sistemas-y-comunicaciones/tema-09.md#25-segmentación-y-control-de-acceso)."
+    },
+    {
+      "id": 27,
+      "prompt": "¿Qué tecnología VPN trabaja sobre UDP en capa IP y utiliza claves públicas con un conjunto criptográfico predefinido?",
+      "options": [
+        "SSTP.",
+        "PPTP.",
+        "L2TP sin IPsec.",
+        "WireGuard."
+      ],
+      "answer": "D",
+      "explanation": "WireGuard transporta paquetes IP encapsulados sobre UDP. Identifica los pares mediante claves públicas y utiliza un conjunto criptográfico definido por el protocolo. [WireGuard, descripción del protocolo](https://www.wireguard.com/protocol/) · [Bloque IV, tema 9, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#61-comparación-de-protocolos)."
+    },
+    {
+      "id": 28,
+      "prompt": "¿Qué tipo de interfaz virtual entrega tramas Ethernet a un programa de VPN compatible?",
+      "options": [
+        "Loopback.",
+        "TAP.",
+        "TUN.",
+        "VRF."
+      ],
+      "answer": "B",
+      "explanation": "Una interfaz virtual TAP entrega y recibe tramas Ethernet, por lo que actúa en capa 2. Una interfaz TUN opera en capa 3 y entrega paquetes IP. [Linux Kernel, dispositivos TUN y TAP](https://docs.kernel.org/networking/tuntap.html) · [Bloque IV, tema 9, § 6.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#62-vpn-basadas-en-tls)."
+    },
+    {
+      "id": 29,
+      "prompt": "¿Qué significan las siglas AAA en gestión de acceso a redes?",
+      "options": [
+        "Autenticación, auditoría y disponibilidad.",
+        "Autenticación, acceso y administración.",
+        "Autorización, anonimato y auditoría.",
+        "Autenticación, autorización y contabilización."
+      ],
+      "answer": "D",
+      "explanation": "AAA agrupa la autenticación de la identidad, la autorización de las operaciones y la contabilización de la actividad. La última función puede registrar el uso del servicio y la duración de las sesiones. [Bloque IV, tema 9, § 3.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#321-autenticación-y-servicios-aaa)."
+    },
+    {
+      "id": 30,
+      "prompt": "Para saber si un paquete pertenece a una conexión ya establecida, Netfilter recurre al componente de seguimiento denominado:",
+      "options": [
+        "Cron.",
+        "Conntrack.",
+        "NSS.",
+        "PAM."
+      ],
+      "answer": "B",
+      "explanation": "Conntrack es el subsistema de seguimiento de conexiones de Netfilter. Su información permite al cortafuegos saber si un paquete pertenece a un intercambio ya establecido. [Netfilter, seguimiento de conexiones](https://www.netfilter.org/projects/conntrack-tools/) · [Bloque IV, tema 9, § 2.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#221-filtrado-en-linux)."
+    },
+    {
+      "id": 31,
+      "prompt": "El objetivo de la supervisión es detectar modificaciones en archivos mediante controles de integridad. Indique la herramienta asociada a esa tarea:",
+      "options": [
+        "Kea.",
+        "StrongSwan.",
+        "Squid.",
+        "Tripwire."
+      ],
+      "answer": "D",
+      "explanation": "Tripwire verifica la integridad de archivos comparando su estado actual con una referencia. Los cambios detectados pueden investigarse como modificaciones autorizadas o incidentes. [Bloque IV, tema 9, § 2.4](../bloque-04-sistemas-y-comunicaciones/tema-09.md#24-ids-e-ips)."
+    },
+    {
+      "id": 32,
+      "prompt": "Un IDS ha aprendido un patrón de comportamiento habitual y alerta ante desviaciones, en lugar de limitarse a comparar firmas conocidas. La técnica descrita es:",
+      "options": [
+        "Filtrado de direcciones estáticas.",
+        "Control de acceso discrecional.",
+        "Detección por firmas.",
+        "Detección de anomalías."
+      ],
+      "answer": "D",
+      "explanation": "La detección de anomalías compara la actividad observada con una referencia de comportamiento habitual. Una desviación significativa puede generar una alerta aunque carezca de una firma conocida. [Bloque IV, tema 9, § 2.4](../bloque-04-sistemas-y-comunicaciones/tema-09.md#24-ids-e-ips)."
+    },
+    {
+      "id": 33,
+      "prompt": "¿Qué arquitectura combina funciones de conectividad WAN y seguridad suministradas habitualmente desde infraestructura distribuida?",
+      "options": [
+        "HIDS.",
+        "SSE.",
+        "SASE.",
+        "SIEM."
+      ],
+      "answer": "C",
+      "explanation": "SASE (Secure Access Service Edge) reúne conectividad WAN y controles de seguridad de acceso. El modelo presta normalmente ambas funciones desde una infraestructura distribuida cercana a los usuarios. [Bloque IV, tema 9, § 3.3](../bloque-04-sistemas-y-comunicaciones/tema-09.md#33-confianza-cero)."
+    },
+    {
+      "id": 34,
+      "prompt": "¿Qué mecanismo de autenticación PPP utiliza desafío y respuesta?",
+      "options": [
+        "CHAP.",
+        "LCP.",
+        "PAP.",
+        "IPCP."
+      ],
+      "answer": "A",
+      "explanation": "CHAP (Challenge Handshake Authentication Protocol) valida al interlocutor mediante un intercambio de desafío y respuesta. Es un mecanismo histórico usado con PPP. [RFC 1994](https://www.rfc-editor.org/rfc/rfc1994.html) · [Bloque IV, tema 9, § 3.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#321-autenticación-y-servicios-aaa)."
+    },
+    {
+      "id": 35,
+      "prompt": "¿Qué puerto UDP se utiliza habitualmente para contabilización RADIUS?",
+      "options": [
+        "1812.",
+        "1813.",
+        "4500.",
+        "88."
+      ],
+      "answer": "B",
+      "explanation": "La contabilización de RADIUS utiliza habitualmente UDP 1813. La autenticación RADIUS tiene asignado el puerto UDP 1812. [RFC 2866](https://www.rfc-editor.org/rfc/rfc2866.html) · [IANA, registro de puertos de servicio](https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml) · [Bloque IV, tema 9, § 3.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#321-autenticación-y-servicios-aaa)."
+    },
+    {
+      "id": 36,
+      "prompt": "En una arquitectura Zero Trust un componente decide el acceso conforme a las políticas y otro controla la conexión para hacer cumplir esa decisión. Seleccione el componente lógico encargado de aplicar la decisión.",
+      "options": [
+        "RIR.",
+        "Policy Enforcement Point.",
+        "DNS resolver.",
+        "Policy Engine."
+      ],
+      "answer": "B",
+      "explanation": "El Policy Enforcement Point (PEP) hace cumplir las decisiones de acceso. Puede establecer, supervisar o finalizar la conexión del sujeto con el recurso conforme a la política aplicada. [NIST SP 800-207](https://doi.org/10.6028/NIST.SP.800-207) · [Bloque IV, tema 9, § 3.3](../bloque-04-sistemas-y-comunicaciones/tema-09.md#33-confianza-cero)."
+    },
+    {
+      "id": 37,
+      "prompt": "Un analizador muestra el campo Protocolo de un paquete IPv4 de IPsec. Seleccione el valor que identifica a ESP.",
+      "options": [
+        "47.",
+        "58.",
+        "50.",
+        "51."
+      ],
+      "answer": "C",
+      "explanation": "ESP (Encapsulating Security Payload) se identifica con el número de protocolo IP 50 cuando se transporta directamente sobre IP. Ese valor corresponde al campo Protocol o Next Header, según la versión de IP. [RFC 4303](https://www.rfc-editor.org/rfc/rfc4303.html) · [IANA, números de protocolo IP](https://www.iana.org/assignments/protocol-numbers/protocol-numbers.xhtml) · [Bloque IV, tema 9, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#51-arquitectura)."
+    },
+    {
+      "id": 38,
+      "prompt": "Dos pasarelas IPsec deben transportar el paquete IP original completo como contenido de un nuevo paquete IP. Señale el modo que lo permite:",
+      "options": [
+        "Modo principal.",
+        "Modo túnel.",
+        "Modo agresivo.",
+        "Modo transporte."
+      ],
+      "answer": "B",
+      "explanation": "En modo túnel, el paquete IP original completo queda dentro de la carga protegida. Una cabecera IP exterior permite encaminarlo entre los extremos del túnel. [RFC 4301](https://www.rfc-editor.org/rfc/rfc4301.html) · [Bloque IV, tema 9, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#52-modos-transporte-y-túnel)."
+    },
+    {
+      "id": 39,
+      "prompt": "Al recibir un paquete IPsec, el destinatario debe localizar la asociación de seguridad con la que comprobarlo. Indique el campo de AH y ESP que permite identificarla.",
+      "options": [
+        "ASN.",
+        "SSID.",
+        "SPI.",
+        "SPN."
+      ],
+      "answer": "C",
+      "explanation": "SPI (Security Parameters Index) es el identificador de asociación de seguridad presente tanto en AH como en ESP. El destinatario lo usa en la selección de los parámetros con los que debe procesar el paquete. [RFC 4301](https://www.rfc-editor.org/rfc/rfc4301.html) · [RFC 4302](https://www.rfc-editor.org/rfc/rfc4302.html) · [RFC 4303](https://www.rfc-editor.org/rfc/rfc4303.html) · [Bloque IV, tema 9, § 5.1.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#511-campos-de-ah-y-esp) · [Bloque IV, tema 9, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-09.md#53-asociaciones-de-seguridad)."
+    },
+    {
+      "id": 40,
+      "prompt": "¿Qué mecanismo Linux valida el camino inverso de paquetes IPv4 para ayudar a evitar determinadas suplantaciones de origen?",
+      "options": [
+        "rp_filter.",
+        "SLAAC.",
+        "ip_forward.",
+        "TCP keepalive."
+      ],
+      "answer": "A",
+      "explanation": "`rp_filter` activa la validación del camino inverso para IPv4 en Linux. La comprobación de la ruta hacia la dirección de origen ayuda a descartar tráfico con orígenes incoherentes con la política de encaminamiento. [Linux Kernel, parámetros IPv4](https://docs.kernel.org/networking/ip-sysctl.html) · [Bloque IV, tema 9, § 2.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#221-filtrado-en-linux)."
+    },
+    {
+      "id": 41,
+      "prompt": "Un equipo de respuesta investiga un incidente que comenzó en una estación de trabajo y se extendió desde ella a otros sistemas internos. Seleccione el término que designa esa propagación.",
+      "options": [
+        "Reconocimiento pasivo.",
+        "Failover.",
+        "Exfiltración.",
+        "Movimiento lateral."
+      ],
+      "answer": "D",
+      "explanation": "El movimiento lateral es la extensión de un compromiso desde el equipo inicial a otros recursos internos. La segmentación y el acceso limitado por identidad reducen el alcance de esa propagación. [Bloque IV, tema 9, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#12-amenazas-específicas-de-red)."
+    },
+    {
+      "id": 42,
+      "prompt": "En Linux, un administrador utiliza `nft` para consultar y gestionar las reglas de filtrado. ¿Cuál de los sistemas propuestos está administrando con ese comando?",
+      "options": [
+        "nftables.",
+        "iptables.",
+        "OpenVPN.",
+        "firewalld."
+      ],
+      "answer": "A",
+      "explanation": "`nft` es la herramienta de espacio de usuario que consulta y administra el conjunto de reglas de nftables. Netfilter aporta el procesamiento correspondiente en el núcleo Linux. [Netfilter, manual de nft](https://netfilter.org/projects/nftables/manpage.html) · [Bloque IV, tema 9, § 2.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#221-filtrado-en-linux)."
+    },
+    {
+      "id": 43,
+      "prompt": "¿Qué término identifica una solución integrada de gestión de amenazas que reúne funciones de firewall, antimalware e IPS?",
+      "options": [
+        "UTM.",
+        "RPKI.",
+        "VRF.",
+        "VDI."
+      ],
+      "answer": "A",
+      "explanation": "UTM (Unified Threat Management) agrupa varias funciones de protección en una solución, como cortafuegos, antimalware e IPS. Su característica es la gestión integrada de esos controles. [Bloque IV, tema 9, § 2.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#22-cortafuegos)."
+    },
+    {
+      "id": 44,
+      "prompt": "¿Qué RFC declara obsoleto IKEv1 y determinados algoritmos heredados?",
+      "options": [
+        "RFC 4301.",
+        "RFC 7296.",
+        "RFC 9395.",
+        "RFC 3948."
+      ],
+      "answer": "C",
+      "explanation": "El RFC 9395 declara obsoleto IKEv1 y depreca algoritmos heredados identificados en el documento. IKEv2 mantiene su propia especificación en el RFC 7296. [RFC 9395](https://www.rfc-editor.org/rfc/rfc9395.html) · [Bloque IV, tema 9, § 5.4.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#541-evolución-de-ike)."
+    },
+    {
+      "id": 45,
+      "prompt": "Además de gestionar accesos, la organización quiere impedir o detectar que se transfiera información fuera de los canales autorizados. La tecnología orientada a ese objetivo es:",
+      "options": [
+        "NTP.",
+        "DLP.",
+        "DHCP.",
+        "LDP."
+      ],
+      "answer": "B",
+      "explanation": "DLP (Data Loss Prevention) identifica datos sensibles y aplica políticas para impedir o detectar su transferencia por canales no autorizados. Puede actuar en los puestos, la red o los servicios en la nube. [Bloque IV, tema 9, § 7.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#72-protección-y-respuesta-en-endpoints) · [Bloque IV, tema 9, § 7.4](../bloque-04-sistemas-y-comunicaciones/tema-09.md#74-gestión-de-dispositivos-y-teletrabajo)."
+    },
+    {
+      "id": 46,
+      "prompt": "Un cortafuegos aplica la primera regla coincidente. Una regla permite HTTPS desde toda una subred y la siguiente deniega HTTPS desde uno de sus equipos. ¿Qué ocurrirá con el tráfico de ese equipo que coincida con ambas reglas?",
+      "options": [
+        "Se denegará porque prevalece la regla con el origen más específico.",
+        "Se denegará porque las reglas de denegación tienen prioridad.",
+        "Se denegará porque dos reglas coincidentes anulan el permiso.",
+        "Se permitirá porque la primera regla aplicable concede el acceso."
+      ],
+      "answer": "D",
+      "explanation": "El cortafuegos descrito termina la evaluación en la primera coincidencia. Para aplicar la excepción, la denegación del equipo debe preceder al permiso general. [Bloque IV, tema 9, § 2.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#22-cortafuegos)."
+    },
+    {
+      "id": 47,
+      "prompt": "¿Qué tipo de pasarela tiene como función característica intermediar conexiones a nivel de transporte, sin interpretar los mensajes en el protocolo de aplicación?",
+      "options": [
+        "Router sin estado.",
+        "Servidor DNS autoritativo.",
+        "Circuit-level gateway.",
+        "Proxy de aplicación."
+      ],
+      "answer": "C",
+      "explanation": "Una pasarela de circuito intermedia sesiones a nivel de transporte y valida el establecimiento de la comunicación según su política. Un proxy de aplicación interpreta los mensajes del protocolo de aplicación. [Bloque IV, tema 9, § 2.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#22-cortafuegos)."
+    },
+    {
+      "id": 48,
+      "prompt": "Una misma infraestructura debe mantener tablas de encaminamiento virtuales separadas, no solo separar redes en capa 2. ¿Cuál de las siguientes tecnologías cumple ese requisito?",
+      "options": [
+        "WPS.",
+        "LACP.",
+        "VLAN.",
+        "VRF."
+      ],
+      "answer": "D",
+      "explanation": "VRF (Virtual Routing and Forwarding) mantiene instancias con tablas IP de encaminamiento separadas. Mientras una VLAN separa dominios de difusión, una VRF separa decisiones de reenvío en capa 3. [Bloque IV, tema 9, § 2.5](../bloque-04-sistemas-y-comunicaciones/tema-09.md#25-segmentación-y-control-de-acceso)."
+    },
+    {
+      "id": 49,
+      "prompt": "¿Qué arquitectura clásica sitúa un host bastión detrás de un router de filtrado, dentro de la red interna y sin crear una subred perimetral independiente?",
+      "options": [
+        "Dual-homed host sin router de filtrado.",
+        "Screened host.",
+        "Screened subnet.",
+        "Red plana."
+      ],
+      "answer": "B",
+      "explanation": "En la arquitectura screened host, un router de filtrado regula el acceso al host bastión situado en la red interna. El diseño screened subnet incorpora una subred perimetral propia. [Bloque IV, tema 9, § 2.1.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#211-arquitecturas-clásicas-de-referencia)."
+    },
+    {
+      "id": 50,
+      "prompt": "¿Qué RFC especifica Authentication Header de IPsec?",
+      "options": [
+        "RFC 4303.",
+        "RFC 3948.",
+        "RFC 4302.",
+        "RFC 4301."
+      ],
+      "answer": "C",
+      "explanation": "El RFC 4302 especifica AH (Authentication Header). Define su formato y su uso para la integridad, la autenticación del origen y la protección frente a repeticiones cuando se aplica. [RFC 4302](https://www.rfc-editor.org/rfc/rfc4302.html) · [Bloque IV, tema 9, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#51-arquitectura) · [Bloque IV, tema 9, § 5.1.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#511-campos-de-ah-y-esp)."
+    },
+    {
+      "id": 51,
+      "prompt": "¿Qué puerto UDP utiliza normalmente IPsec NAT Traversal para transportar ESP encapsulado?",
+      "options": [
+        "443.",
+        "500.",
+        "1723.",
+        "4500."
+      ],
+      "answer": "D",
+      "explanation": "NAT Traversal suele transportar ESP encapsulado en UDP 4500. Esta encapsulación permite que el tráfico protegido atraviese equipos que traducen direcciones y puertos. [RFC 3948](https://www.rfc-editor.org/rfc/rfc3948.html) · [RFC 7296](https://www.rfc-editor.org/rfc/rfc7296.html) · [Bloque IV, tema 9, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-09.md#54-ike)."
+    },
+    {
+      "id": 52,
+      "prompt": "¿Qué comando permite consultar las reglas nftables actualmente cargadas?",
+      "options": [
+        "`ufw status`",
+        "`nft list tables`",
+        "`nft list ruleset`",
+        "`iptables -S`"
+      ],
+      "answer": "C",
+      "explanation": "`nft list ruleset` consulta el conjunto de reglas nftables que está cargado en el núcleo. El resultado puede contener las tablas, las cadenas y las reglas aplicadas. [Netfilter, manual de nft](https://netfilter.org/projects/nftables/manpage.html) · [Bloque IV, tema 9, § 2.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#221-filtrado-en-linux)."
+    },
+    {
+      "id": 53,
+      "prompt": "El equipo de seguridad necesita recoger telemetría de los puestos de usuario para detectar amenazas, investigarlas y responder a ellas. Seleccione la tecnología:",
+      "options": [
+        "DLP.",
+        "EDR.",
+        "VPN.",
+        "MDM."
+      ],
+      "answer": "B",
+      "explanation": "EDR (Endpoint Detection and Response) registra actividad del puesto para detectar amenazas e investigar su contexto. También facilita medidas de respuesta autorizadas, como aislar un equipo afectado. [Bloque IV, tema 9, § 7.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#72-protección-y-respuesta-en-endpoints)."
+    },
+    {
+      "id": 54,
+      "prompt": "Un servicio accesible desde Internet necesita quedar en un segmento separado de los equipos internos. Seleccione la zona perimetral diseñada para ese alojamiento.",
+      "options": [
+        "Red de almacenamiento.",
+        "Red loopback.",
+        "DMZ.",
+        "Red de gestión."
+      ],
+      "answer": "C",
+      "explanation": "La DMZ (zona desmilitarizada) aloja servicios accesibles desde redes externas en un segmento separado de los sistemas internos. Las políticas de filtrado regulan el tráfico entre las zonas. [Bloque IV, tema 9, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#21-arquitectura-y-zonas-de-seguridad)."
+    },
+    {
+      "id": 55,
+      "prompt": "¿Qué arquitectura utiliza clásicamente un bastión con dos interfaces sin reenvío IP directo entre ellas?",
+      "options": [
+        "Screened subnet.",
+        "Screening router.",
+        "Bridge transparente.",
+        "Dual-homed host."
+      ],
+      "answer": "D",
+      "explanation": "Un dual-homed host se conecta a dos redes mediante dos interfaces y mantiene desactivado su reenvío IP directo. Las comunicaciones permitidas se intermedian mediante los servicios del bastión. [Bloque IV, tema 9, § 2.1.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#211-arquitecturas-clásicas-de-referencia)."
+    },
+    {
+      "id": 56,
+      "prompt": "Se compara un cortafuegos que evalúa paquetes aisladamente con otro que conserva información sobre cada conexión. El segundo emplea:",
+      "options": [
+        "ACL sin estado.",
+        "Repetidor multipuerto.",
+        "Stateful inspection.",
+        "Filtrado de paquetes sin estado."
+      ],
+      "answer": "C",
+      "explanation": "Un cortafuegos stateful conserva información sobre las conexiones observadas. Así puede aplicar reglas distintas a los paquetes de una conexión ya establecida y a los intentos de establecer conexiones nuevas. [Bloque IV, tema 9, § 2.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#22-cortafuegos)."
+    },
+    {
+      "id": 57,
+      "prompt": "¿Qué técnica defensiva redirige la resolución de dominios maliciosos a destinos controlados?",
+      "options": [
+        "DNS tunneling.",
+        "DNS sinkholing.",
+        "DNS rebinding.",
+        "DNS cache poisoning."
+      ],
+      "answer": "B",
+      "explanation": "El DNS sinkholing hace que las consultas por dominios maliciosos conocidos reciban una respuesta que apunta a infraestructura bajo control defensivo. Permite bloquear la comunicación original o registrar intentos de conexión. [Bloque IV, tema 9, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#12-amenazas-específicas-de-red)."
+    },
+    {
+      "id": 58,
+      "prompt": "¿Qué intercambio histórico de IKEv1 negociaba asociaciones IPsec durante su segunda fase?",
+      "options": [
+        "Aggressive Mode.",
+        "Quick Mode.",
+        "Main Mode.",
+        "IKE_AUTH."
+      ],
+      "answer": "B",
+      "explanation": "Quick Mode era el intercambio de la segunda fase de IKEv1 con el que se negociaban las asociaciones que protegían el tráfico IPsec. Pertenece a la especificación histórica de IKEv1. [RFC 2409](https://www.rfc-editor.org/rfc/rfc2409.html) · [RFC 9395](https://www.rfc-editor.org/rfc/rfc9395.html) · [Bloque IV, tema 9, § 5.4.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#541-evolución-de-ike)."
+    },
+    {
+      "id": 59,
+      "prompt": "¿Qué infraestructura del núcleo Linux proporciona puntos de tratamiento y filtrado de paquetes?",
+      "options": [
+        "Netfilter.",
+        "LVM.",
+        "SELinux.",
+        "Systemd."
+      ],
+      "answer": "A",
+      "explanation": "Netfilter es la infraestructura del núcleo Linux que proporciona puntos para tratar paquetes a lo largo de su recorrido. nftables e iptables son mecanismos de administración del filtrado sobre esa infraestructura. [Proyecto Netfilter](https://www.netfilter.org/) · [Bloque IV, tema 9, § 2.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#221-filtrado-en-linux)."
+    },
+    {
+      "id": 60,
+      "prompt": "En una VPN entre dos pasarelas, la selección del tráfico que debe cifrarse se hace mediante selectores de origen y destino, sin enviar los paquetes a una interfaz de túnel asociada a una ruta. ¿Qué configuración describe el caso?",
+      "options": [
+        "VPN basada en rutas.",
+        "VPN host-to-host.",
+        "VPN basada en políticas.",
+        "VPN de acceso remoto de usuario."
+      ],
+      "answer": "C",
+      "explanation": "La VPN basada en políticas aplica selectores para determinar qué tráfico se protege. La basada en rutas utiliza el encaminamiento por una interfaz lógica o un mecanismo equivalente. [Bloque IV, tema 9, § 4.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#42-túneles-y-encaminamiento)."
+    },
+    {
+      "id": 61,
+      "prompt": "¿Qué publicación del NIST describe la arquitectura Zero Trust?",
+      "options": [
+        "SP 800-145.",
+        "SP 800-207.",
+        "SP 800-61.",
+        "SP 800-218."
+      ],
+      "answer": "B",
+      "explanation": "NIST SP 800-207 describe la arquitectura Zero Trust y sus componentes lógicos. El modelo decide el acceso a recursos según la política y el contexto de la solicitud. [NIST SP 800-207](https://doi.org/10.6028/NIST.SP.800-207) · [Bloque IV, tema 9, § 3.3](../bloque-04-sistemas-y-comunicaciones/tema-09.md#33-confianza-cero)."
+    },
+    {
+      "id": 62,
+      "prompt": "¿Qué base de datos IPsec contiene los parámetros de las asociaciones de seguridad activas?",
+      "options": [
+        "RIB.",
+        "SPD.",
+        "PAD.",
+        "SAD."
+      ],
+      "answer": "D",
+      "explanation": "La SAD (Security Association Database) conserva los parámetros de las asociaciones activas, como su SPI, algoritmos y estado. Estos datos se usan al proteger o comprobar los paquetes. [RFC 4301](https://www.rfc-editor.org/rfc/rfc4301.html) · [Bloque IV, tema 9, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-09.md#53-asociaciones-de-seguridad)."
+    },
+    {
+      "id": 63,
+      "prompt": "Entre las referencias de IPsec, seleccione la que define la arquitectura general de seguridad para IP, no solo el protocolo AH o ESP:",
+      "options": [
+        "RFC 7296.",
+        "RFC 4303.",
+        "RFC 4302.",
+        "RFC 4301."
+      ],
+      "answer": "D",
+      "explanation": "El RFC 4301 especifica la arquitectura IPsec, incluidas las políticas de seguridad y las asociaciones. Los formatos y el procesamiento específicos de AH y ESP se describen en sus respectivos RFC. [RFC 4301](https://www.rfc-editor.org/rfc/rfc4301.html) · [Bloque IV, tema 9, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#51-arquitectura) · [Bloque IV, tema 9, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-09.md#53-asociaciones-de-seguridad)."
+    },
+    {
+      "id": 64,
+      "prompt": "¿Qué mecanismo histórico de autenticación PPP no aporta protección criptográfica propia de las credenciales transmitidas?",
+      "options": [
+        "PAP.",
+        "EAP-TLS.",
+        "CHAP.",
+        "Kerberos."
+      ],
+      "answer": "A",
+      "explanation": "PAP (Password Authentication Protocol) envía las credenciales de autenticación PPP sin cifrado propio. La protección del intercambio depende de controles externos a PAP. [RFC 1334](https://www.rfc-editor.org/rfc/rfc1334.html) · [Bloque IV, tema 9, § 3.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#321-autenticación-y-servicios-aaa)."
+    },
+    {
+      "id": 65,
+      "prompt": "¿Qué RFC especifica Encapsulating Security Payload?",
+      "options": [
+        "RFC 4301.",
+        "RFC 2784.",
+        "RFC 4302.",
+        "RFC 4303."
+      ],
+      "answer": "D",
+      "explanation": "El RFC 4303 especifica Encapsulating Security Payload (ESP). Define los campos y el procesamiento que permiten ofrecer confidencialidad, integridad u otros servicios según la asociación de seguridad. [RFC 4303](https://www.rfc-editor.org/rfc/rfc4303.html) · [Bloque IV, tema 9, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#51-arquitectura) · [Bloque IV, tema 9, § 5.1.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#511-campos-de-ah-y-esp)."
+    },
+    {
+      "id": 66,
+      "prompt": "Un control de seguridad examina el tráfico en línea y, si detecta una amenaza, puede bloquearlo. La categoría de protección descrita es:",
+      "options": [
+        "IPS.",
+        "IDS pasivo.",
+        "Honeypot.",
+        "NetFlow collector."
+      ],
+      "answer": "A",
+      "explanation": "Un IPS (Intrusion Prevention System) puede intervenir sobre el tráfico porque lo inspecciona en línea. Ante una detección, puede descartar paquetes o interrumpir una comunicación según la política. [Bloque IV, tema 9, § 2.4](../bloque-04-sistemas-y-comunicaciones/tema-09.md#24-ids-e-ips)."
+    },
+    {
+      "id": 67,
+      "prompt": "¿Qué protocolo de túnel utiliza habitualmente UDP 1701 y no cifra por sí mismo?",
+      "options": [
+        "SSTP.",
+        "OpenVPN.",
+        "IKEv2.",
+        "L2TP."
+      ],
+      "answer": "D",
+      "explanation": "L2TP (Layer 2 Tunneling Protocol) transporta sesiones de enlace habitualmente sobre UDP 1701. Si se requiere confidencialidad, se combina con un mecanismo de protección como IPsec. [RFC 2661](https://www.rfc-editor.org/rfc/rfc2661.html) · [Bloque IV, tema 9, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#61-comparación-de-protocolos)."
+    },
+    {
+      "id": 68,
+      "prompt": "¿Qué número de protocolo IP identifica a AH?",
+      "options": [
+        "51.",
+        "47.",
+        "50.",
+        "46."
+      ],
+      "answer": "A",
+      "explanation": "AH (Authentication Header) se identifica con el número de protocolo IP 51. ESP tiene el número 50. [RFC 4302](https://www.rfc-editor.org/rfc/rfc4302.html) · [IANA, números de protocolo IP](https://www.iana.org/assignments/protocol-numbers/protocol-numbers.xhtml) · [Bloque IV, tema 9, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#51-arquitectura)."
+    },
+    {
+      "id": 69,
+      "prompt": "¿Qué protocolo VPN histórico utiliza un canal de control TCP 1723 y una variante de GRE?",
+      "options": [
+        "PPTP.",
+        "WireGuard.",
+        "L2TP.",
+        "SSTP."
+      ],
+      "answer": "A",
+      "explanation": "PPTP es un protocolo histórico que establece su canal de control sobre TCP 1723 y transporta los datos mediante una variante de GRE. Su interés en este contexto es identificar la arquitectura heredada. [RFC 2637](https://www.rfc-editor.org/rfc/rfc2637.html) · [Bloque IV, tema 9, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#61-comparación-de-protocolos)."
+    },
+    {
+      "id": 70,
+      "prompt": "En Zero Trust, un componente evalúa la identidad, el estado del dispositivo y las políticas antes de permitir o denegar el acceso solicitado a un recurso. Seleccione el componente lógico que toma esa decisión, en lugar de limitarse a hacerla cumplir.",
+      "options": [
+        "Policy Administrator.",
+        "Servidor de nombres.",
+        "Policy Enforcement Point.",
+        "Policy Engine."
+      ],
+      "answer": "D",
+      "explanation": "El Policy Engine evalúa la solicitud conforme a la política y toma la decisión de acceso. El Policy Enforcement Point aplica esa decisión sobre la conexión. [NIST SP 800-207](https://doi.org/10.6028/NIST.SP.800-207) · [Bloque IV, tema 9, § 3.3](../bloque-04-sistemas-y-comunicaciones/tema-09.md#33-confianza-cero)."
+    },
+    {
+      "id": 71,
+      "prompt": "Para autenticar a quienes acceden a una aplicación remota se necesita que la credencial quede vinculada al sitio legítimo y resista la suplantación de ese sitio por phishing. ¿Qué mecanismo de la lista ofrece esa propiedad?",
+      "options": [
+        "Contraseña con código por SMS.",
+        "Contraseña con código TOTP.",
+        "Contraseña acompañada de un PIN memorizado.",
+        "WebAuthn con clave de seguridad."
+      ],
+      "answer": "D",
+      "explanation": "WebAuthn vincula la credencial al servicio que la registra y el navegador media la comprobación del origen. Los códigos de un solo uso introducidos manualmente pueden retransmitirse en tiempo real antes de que caduquen. [NIST SP 800-63B, resistencia al phishing](https://pages.nist.gov/800-63-4/sp800-63b.html#phishresist) · [Bloque IV, tema 9, § 3.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#31-requisitos-y-arquitectura)."
+    },
+    {
+      "id": 72,
+      "prompt": "¿Qué RFC define el marco Extensible Authentication Protocol?",
+      "options": [
+        "RFC 4251.",
+        "RFC 3748.",
+        "RFC 7296.",
+        "RFC 2865."
+      ],
+      "answer": "B",
+      "explanation": "El RFC 3748 define EAP (Extensible Authentication Protocol) como un marco que admite distintos métodos de autenticación. EAP-TLS es uno de los métodos que utiliza ese marco. [RFC 3748](https://www.rfc-editor.org/rfc/rfc3748.html) · [Bloque IV, tema 9, § 3.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#321-autenticación-y-servicios-aaa)."
+    },
+    {
+      "id": 73,
+      "prompt": "¿Qué método EAP admite autenticación mutua mediante certificados?",
+      "options": [
+        "PAP.",
+        "CHAP.",
+        "EAP-TLS.",
+        "EAP-MD5."
+      ],
+      "answer": "C",
+      "explanation": "EAP-TLS utiliza TLS y permite que cada extremo se autentique con un certificado. El servidor y el cliente pueden verificar así sus respectivas identidades. [RFC 9190](https://www.rfc-editor.org/rfc/rfc9190.html) · [Bloque IV, tema 9, § 3.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#321-autenticación-y-servicios-aaa)."
+    },
+    {
+      "id": 74,
+      "prompt": "Se requiere tráfico protegido mediante ESP en sentido A→B y también B→A. La propiedad de las asociaciones de seguridad AH y ESP que obliga a tratarlas por separado en ambos sentidos es:",
+      "options": [
+        "Son unidireccionales.",
+        "No requieren parámetros criptográficos.",
+        "Son bidireccionales.",
+        "Están definidas para IPv6, con exclusión de IPv4."
+      ],
+      "answer": "A",
+      "explanation": "Las asociaciones de seguridad de AH y ESP son unidireccionales. Una comunicación protegida en ambos sentidos necesita una asociación para cada dirección. [RFC 4301](https://www.rfc-editor.org/rfc/rfc4301.html) · [Bloque IV, tema 9, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-09.md#53-asociaciones-de-seguridad)."
+    },
+    {
+      "id": 75,
+      "prompt": "Para comprobar la norma que define la protección de tramas Ethernet mediante MACsec debe consultarse:",
+      "options": [
+        "802.1X.",
+        "802.1AE.",
+        "802.1Q.",
+        "802.1AB."
+      ],
+      "answer": "B",
+      "explanation": "IEEE 802.1AE define MACsec, la seguridad de tramas en la capa MAC. Incluye la protección de integridad y permite activar la protección de la confidencialidad del tráfico de enlace. [IEEE 802.1AE, MACsec](https://1.ieee802.org/security/802-1ae/) · [Bloque IV, tema 9, § 1.3](../bloque-04-sistemas-y-comunicaciones/tema-09.md#13-protección-por-capas)."
+    },
+    {
+      "id": 76,
+      "prompt": "Un administrador necesita acceder por RDP a varios equipos internos sin publicar el puerto RDP de cada uno en Internet. ¿Qué componente intermedia específicamente esas sesiones según una política de acceso?",
+      "options": [
+        "Un proxy HTTP de salida.",
+        "Un servidor de nombres autoritativo.",
+        "Una pasarela de Escritorio remoto.",
+        "Un servidor de archivos de la red interna."
+      ],
+      "answer": "C",
+      "explanation": "La pasarela de Escritorio remoto controla el acceso a los equipos internos e intermedia las conexiones. Los equipos de destino no precisan puertos RDP expuestos directamente. [Bloque IV, tema 9, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#32-tecnologías-de-acceso-remoto)."
+    },
+    {
+      "id": 77,
+      "prompt": "¿Qué mecanismo de autenticación utiliza WPA3-Personal?",
+      "options": [
+        "WEP.",
+        "SAE.",
+        "PAP.",
+        "TKIP."
+      ],
+      "answer": "B",
+      "explanation": "WPA3-Personal utiliza SAE (Simultaneous Authentication of Equals) para autenticar a los participantes y acordar material de claves a partir de una contraseña compartida. [Cisco, guía de WPA3 Personal](https://www.cisco.com/c/en/us/td/docs/wireless/controller/9800/technical-reference/wpa3-dg.pdf#page=24) · [Bloque IV, tema 9, § 2.5](../bloque-04-sistemas-y-comunicaciones/tema-09.md#25-segmentación-y-control-de-acceso)."
+    },
+    {
+      "id": 78,
+      "prompt": "¿Qué RFC especifica TACACS+?",
+      "options": [
+        "RFC 4301.",
+        "RFC 8907.",
+        "RFC 2865.",
+        "RFC 3748."
+      ],
+      "answer": "B",
+      "explanation": "El RFC 8907 especifica TACACS+ para la administración de dispositivos de red. Describe los intercambios diferenciados de autenticación, autorización y contabilización. [RFC 8907](https://www.rfc-editor.org/rfc/rfc8907.html) · [Bloque IV, tema 9, § 3.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#321-autenticación-y-servicios-aaa)."
+    },
+    {
+      "id": 79,
+      "prompt": "La prioridad en los puestos de usuario es contar con medidas de protección preventivas integradas. Indique la categoría de producto que pone el foco en esa función:",
+      "options": [
+        "EDR.",
+        "EPP.",
+        "SIEM.",
+        "XDR."
+      ],
+      "answer": "B",
+      "explanation": "Una EPP (Endpoint Protection Platform) reúne controles preventivos para los dispositivos finales, como protección antimalware y control de aplicaciones. Su foco es impedir o contener la ejecución de amenazas en el puesto. [Bloque IV, tema 9, § 7.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#72-protección-y-respuesta-en-endpoints)."
+    },
+    {
+      "id": 80,
+      "prompt": "¿Qué tipo de VPN de operador proporciona servicios de encaminamiento IP separado sin garantizar cifrado?",
+      "options": [
+        "SFTP.",
+        "HTTPS.",
+        "L2VPN.",
+        "L3VPN."
+      ],
+      "answer": "D",
+      "explanation": "Una L3VPN proporciona encaminamiento IP separado para cada red privada sobre la infraestructura del operador. El aislamiento de rutas y la protección criptográfica son propiedades independientes. [RFC 4026](https://www.rfc-editor.org/rfc/rfc4026.html) · [RFC 4364](https://www.rfc-editor.org/rfc/rfc4364.html) · [Bloque IV, tema 9, § 4.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#41-concepto-y-modalidades)."
+    },
+    {
+      "id": 81,
+      "prompt": "¿Qué motor WAF puede emplear las reglas OWASP Core Rule Set?",
+      "options": [
+        "Postfix.",
+        "ModSecurity.",
+        "WireGuard.",
+        "Zeek."
+      ],
+      "answer": "B",
+      "explanation": "ModSecurity es un motor WAF compatible con las reglas de OWASP Core Rule Set. El motor inspecciona los intercambios HTTP y ejecuta las reglas para detectar solicitudes o respuestas que incumplen la política. [OWASP Core Rule Set, documentación](https://coreruleset.org/docs/) · [Bloque IV, tema 9, § 2.3](../bloque-04-sistemas-y-comunicaciones/tema-09.md#23-proxies-y-protección-de-aplicaciones)."
+    },
+    {
+      "id": 82,
+      "prompt": "¿Qué denominación histórica tenía el analizador de red Zeek?",
+      "options": [
+        "Snort.",
+        "Bro.",
+        "Sagan.",
+        "Tripwire."
+      ],
+      "answer": "B",
+      "explanation": "Zeek se denominaba originalmente Bro. Es una plataforma de monitorización que transforma observaciones del tráfico en eventos y registros de protocolos para análisis defensivo. [Zeek, documentación e historia](https://docs.zeek.org/en/v6.2.1/about.html) · [Bloque IV, tema 9, § 2.4](../bloque-04-sistemas-y-comunicaciones/tema-09.md#24-ids-e-ips) · [Bloque IV, tema 9, § 8.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#81-telemetría-y-herramientas)."
+    },
+    {
+      "id": 83,
+      "prompt": "¿Qué software servidor VPN ofrece un protocolo propio además de compatibilidad con OpenVPN, SSTP y L2TP/IPsec?",
+      "options": [
+        "WireGuard.",
+        "OpenVPN.",
+        "SoftEther VPN.",
+        "strongSwan."
+      ],
+      "answer": "C",
+      "explanation": "SoftEther aporta un protocolo propio y funciones de servidor para varios protocolos, entre ellos OpenVPN, SSTP y L2TP/IPsec. [Bloque IV, tema 9, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#61-comparación-de-protocolos)."
+    },
+    {
+      "id": 84,
+      "prompt": "Una organización quiere publicar servidores en una red distinta de la red interna, con políticas de filtrado diferenciadas entre la red externa, esa red de servidores y la red interna. Seleccione la arquitectura clásica correspondiente.",
+      "options": [
+        "Screened subnet.",
+        "Host-only.",
+        "Peer-to-peer.",
+        "Screened host sin subred intermedia."
+      ],
+      "answer": "A",
+      "explanation": "Screened subnet instala una subred perimetral entre la red externa y la interna. El filtrado de los límites permite alojar servicios expuestos manteniendo el aislamiento de la red interna. [Bloque IV, tema 9, § 2.1.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#211-arquitecturas-clásicas-de-referencia)."
+    },
+    {
+      "id": 85,
+      "prompt": "¿Qué protocolo VPN encapsula PPP sobre HTTPS normalmente mediante TCP 443?",
+      "options": [
+        "L2F.",
+        "SSTP.",
+        "PPTP.",
+        "GRE."
+      ],
+      "answer": "B",
+      "explanation": "SSTP (Secure Socket Tunneling Protocol) transporta tramas PPP a través de HTTPS. El transporte habitual usa TCP 443. [Microsoft, especificación SSTP](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-sstp/) · [Bloque IV, tema 9, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#61-comparación-de-protocolos)."
+    },
+    {
+      "id": 86,
+      "prompt": "¿Qué intercambio IKEv2 autentica normalmente a los extremos y establece la primera CHILD_SA?",
+      "options": [
+        "IKE_SA_INIT.",
+        "INFORMATIONAL.",
+        "IKE_AUTH.",
+        "Main Mode."
+      ],
+      "answer": "C",
+      "explanation": "`IKE_AUTH` autentica a los interlocutores y normalmente negocia la primera CHILD_SA para proteger tráfico IPsec. Tiene lugar después del intercambio inicial `IKE_SA_INIT`. [RFC 7296](https://www.rfc-editor.org/rfc/rfc7296.html) · [Bloque IV, tema 9, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-09.md#54-ike)."
+    },
+    {
+      "id": 87,
+      "prompt": "Se confirma que un puesto comprometido intenta comunicarse con otros equipos de la red. ¿Qué actuación corresponde a la fase de contención inmediata?",
+      "options": [
+        "Reinstalar el puesto para eliminar la causa de la infección.",
+        "Volver a integrar el puesto cuando se compruebe su funcionamiento.",
+        "Aislar el puesto de la red conservando las evidencias.",
+        "Revisar el procedimiento tras el cierre de la incidencia."
+      ],
+      "answer": "C",
+      "explanation": "Aislar el puesto limita la propagación y ayuda a preservar evidencias. La eliminación de la causa y la vuelta al servicio pertenecen a la erradicación y la recuperación. [Bloque IV, tema 9, § 8.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#82-respuesta-a-incidentes)."
+    },
+    {
+      "id": 88,
+      "prompt": "¿Qué herramienta de análisis de tráfico permite examinar protocolos mediante capturas autorizadas de paquetes?",
+      "options": [
+        "SFC.",
+        "Wireshark.",
+        "Maven.",
+        "Keytool."
+      ],
+      "answer": "B",
+      "explanation": "Wireshark captura o abre capturas de tráfico y desglosa los campos de los protocolos. En un diagnóstico autorizado permite interpretar los paquetes que componen una conversación. [Wireshark, guía de usuario](https://www.wireshark.org/docs/wsug_html_chunked/) · [Bloque IV, tema 9, § 8.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#81-telemetría-y-herramientas)."
+    },
+    {
+      "id": 89,
+      "prompt": "¿Qué base de datos IPsec recoge información para autorizar interlocutores?",
+      "options": [
+        "PAD.",
+        "SPD.",
+        "SAD.",
+        "FIB."
+      ],
+      "answer": "A",
+      "explanation": "La PAD (Peer Authorization Database) asocia identidades de interlocutores con métodos y datos de autenticación y con restricciones de autorización. IPsec la consulta para determinar qué pares pueden establecer asociaciones. [RFC 4301](https://www.rfc-editor.org/rfc/rfc4301.html) · [Bloque IV, tema 9, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-09.md#53-asociaciones-de-seguridad)."
+    },
+    {
+      "id": 90,
+      "prompt": "La protección debe centrarse en la aplicación web y para ello inspeccionará el tráfico HTTP. El tipo de cortafuegos diseñado específicamente para ese uso es:",
+      "options": [
+        "NAC.",
+        "WAF.",
+        "DLP de almacenamiento.",
+        "NIDS pasivo."
+      ],
+      "answer": "B",
+      "explanation": "Un WAF (Web Application Firewall) aplica reglas a solicitudes y respuestas HTTP de una aplicación web. Puede examinar elementos del protocolo como métodos, cabeceras y datos de entrada. [OWASP Core Rule Set, documentación](https://coreruleset.org/docs/) · [Bloque IV, tema 9, § 2.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#22-cortafuegos) · [Bloque IV, tema 9, § 2.3](../bloque-04-sistemas-y-comunicaciones/tema-09.md#23-proxies-y-protección-de-aplicaciones)."
+    },
+    {
+      "id": 91,
+      "prompt": "¿Qué RFC especifica la encapsulación UDP de paquetes ESP para atravesar NAT?",
+      "options": [
+        "RFC 2784.",
+        "RFC 3948.",
+        "RFC 2637.",
+        "RFC 2661."
+      ],
+      "answer": "B",
+      "explanation": "El RFC 3948 define la encapsulación de ESP en UDP para atravesar NAT. El formato permite transportar ESP cuando el dispositivo intermedio gestiona comunicaciones mediante números de puerto. [RFC 3948](https://www.rfc-editor.org/rfc/rfc3948.html) · [Bloque IV, tema 9, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-09.md#54-ike)."
+    },
+    {
+      "id": 92,
+      "prompt": "¿Qué herramienta de administración clásica de Windows ofrece el contexto advfirewall?",
+      "options": [
+        "`bcdedit`",
+        "`regedit`",
+        "`diskpart`",
+        "`netsh`"
+      ],
+      "answer": "D",
+      "explanation": "En Windows, `netsh` ofrece el contexto `advfirewall` para administrar el cortafuegos avanzado. Este contexto permite consultar perfiles y reglas desde la consola. [Microsoft Learn, netsh advfirewall](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-advfirewall) · [Bloque IV, tema 9, § 2.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#221-filtrado-en-linux)."
+    },
+    {
+      "id": 93,
+      "prompt": "Al documentar la negociación IKEv2 se requiere citar su especificación de la IETF. Indique el RFC:",
+      "options": [
+        "RFC 7296.",
+        "RFC 2661.",
+        "RFC 9395.",
+        "RFC 2409."
+      ],
+      "answer": "A",
+      "explanation": "El RFC 7296 especifica IKEv2, el protocolo de intercambio de claves de IPsec. Define los intercambios que autentican a los participantes y establecen, renuevan o eliminan asociaciones de seguridad. [RFC 7296](https://www.rfc-editor.org/rfc/rfc7296.html) · [Bloque IV, tema 9, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-09.md#54-ike)."
+    },
+    {
+      "id": 94,
+      "prompt": "¿Qué término identifica la interposición de un tercero entre dos interlocutores?",
+      "options": [
+        "Denegación de servicio distribuida.",
+        "Movimiento lateral.",
+        "Repudio.",
+        "Man-in-the-Middle."
+      ],
+      "answer": "D",
+      "explanation": "Man-in-the-Middle describe la interposición de un tercero en la comunicación entre dos interlocutores. La autenticación de los extremos y la comprobación de certificados ayudan a proteger el intercambio. [Bloque IV, tema 9, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#12-amenazas-específicas-de-red)."
+    },
+    {
+      "id": 95,
+      "prompt": "¿Qué algoritmo permite proporcionar cifrado autenticado en ESP mediante una configuración compatible?",
+      "options": [
+        "CRC32.",
+        "AES-GCM.",
+        "SHA-256 sin clave.",
+        "Base64."
+      ],
+      "answer": "B",
+      "explanation": "AES-GCM es un modo de cifrado autenticado que puede emplearse con ESP. Combina confidencialidad y comprobación de integridad bajo una configuración de asociación compatible. [RFC 4106](https://www.rfc-editor.org/rfc/rfc4106.html) · [Bloque IV, tema 9, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#51-arquitectura)."
+    },
+    {
+      "id": 96,
+      "prompt": "Antes de procesar un paquete, IPsec debe decidir si lo descarta, lo protege o lo permite sin protección. Las políticas que guían esa decisión se guardan en:",
+      "options": [
+        "PAD.",
+        "SPD.",
+        "SAD.",
+        "MIB."
+      ],
+      "answer": "B",
+      "explanation": "La SPD (Security Policy Database) contiene las políticas que clasifican el tráfico para descartarlo, permitirlo sin protección IPsec o protegerlo con IPsec. Los parámetros concretos de las asociaciones activas se conservan en la SAD. [RFC 4301](https://www.rfc-editor.org/rfc/rfc4301.html) · [Bloque IV, tema 9, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-09.md#53-asociaciones-de-seguridad)."
+    },
+    {
+      "id": 97,
+      "prompt": "¿Qué puerto UDP se utiliza habitualmente para autenticación RADIUS según RFC 2865?",
+      "options": [
+        "1812.",
+        "1813.",
+        "49.",
+        "636."
+      ],
+      "answer": "A",
+      "explanation": "RADIUS utiliza el puerto UDP 1812 para la autenticación y autorización de acceso según el RFC 2865. Su servicio de contabilización se asigna a UDP 1813. [RFC 2865](https://www.rfc-editor.org/rfc/rfc2865.html) · [Bloque IV, tema 9, § 3.2.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#321-autenticación-y-servicios-aaa)."
+    },
+    {
+      "id": 98,
+      "prompt": "La política corporativa requiere encaminar en general el tráfico remoto por el túnel de la VPN, conforme a su configuración, en lugar de limitarlo a redes concretas. Indique la modalidad:",
+      "options": [
+        "Split tunnel.",
+        "Proxy directo.",
+        "Full tunnel.",
+        "Host-only."
+      ],
+      "answer": "C",
+      "explanation": "Full tunnel dirige de forma general el tráfico del cliente remoto por la VPN conforme a la política de rutas configurada. Split tunnel envía por el túnel solo el tráfico destinado a los prefijos seleccionados. [Bloque IV, tema 9, § 4.1](../bloque-04-sistemas-y-comunicaciones/tema-09.md#41-concepto-y-modalidades) · [Bloque IV, tema 9, § 4.2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#42-túneles-y-encaminamiento)."
+    },
+    {
+      "id": 99,
+      "prompt": "¿Qué intercambio IKEv2 negocia parámetros criptográficos y comunica nonces y contribuciones Diffie-Hellman?",
+      "options": [
+        "IKE_AUTH.",
+        "Quick Mode.",
+        "IKE_SA_INIT.",
+        "INFORMATIONAL."
+      ],
+      "answer": "C",
+      "explanation": "`IKE_SA_INIT` negocia los algoritmos de la asociación IKE y transporta nonces y contribuciones al acuerdo Diffie-Hellman. La autenticación de identidades llega habitualmente en `IKE_AUTH`. [RFC 7296](https://www.rfc-editor.org/rfc/rfc7296.html) · [Bloque IV, tema 9, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-09.md#54-ike)."
+    },
+    {
+      "id": 100,
+      "prompt": "¿Qué término designa una red de recursos señuelo aislados y monitorizados?",
+      "options": [
+        "Honeypot individual.",
+        "Extranet.",
+        "Honeynet.",
+        "Backbone."
+      ],
+      "answer": "C",
+      "explanation": "Una honeynet reúne varios recursos señuelo en una red aislada y monitorizada. El aislamiento permite estudiar la actividad observada sin conectar los señuelos a los recursos de producción. [Bloque IV, tema 9, § 2.4](../bloque-04-sistemas-y-comunicaciones/tema-09.md#24-ids-e-ips)."
+    },
+    {
+      "id": 101,
+      "prompt": "En relación con las VPN de nivel de enlace, ¿cuál de los siguientes protocolos NO se utiliza para la implementación de dicha VPN?",
+      "options": [
+        "PPTP (Point-to-Point Tunneling Protocol).",
+        "L2F (Layer Two Forwarding).",
+        "L2TP (Layer Two Tunneling Protocol).",
+        "P2TP (Point two Tunneling Protocol)."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 78
+      },
+      "explanation": "P2TP no es el protocolo normalizado de túnel; PPTP y L2TP sí son nombres de tecnologías de túnel. [Bloque IV, tema 9, § 6](../bloque-04-sistemas-y-comunicaciones/tema-09.md#6-otras-tecnologías-vpn)"
+    },
+    {
+      "id": 102,
+      "prompt": "¿Qué es un portal cautivo?",
+      "options": [
+        "Un sitio web bloqueado por un ransomware, cuyo acceso no se recupera hasta que se paga un rescate.",
+        "Una página o aplicación web con acceso limitado, generalmente en fase de pruebas como paso previo a ponerse en producción.",
+        "Un sitio web que no cumple los criterios del nivel AA de WCAG.",
+        "Una página web que gestiona el acceso de los usuarios a una red, generalmente inalámbrica."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 77
+      },
+      "explanation": "Un portal cautivo intercepta inicialmente el acceso a la red y solicita identificación o aceptación de condiciones. [Bloque IV, tema 9, § 7](../bloque-04-sistemas-y-comunicaciones/tema-09.md#7-seguridad-en-el-puesto-del-usuario)"
+    },
+    {
+      "id": 103,
+      "prompt": "Entre los protocolos que puede usar una VPN para proporcionar cifrado NO se encuentra:",
+      "options": [
+        "PPTP/MPPE",
+        "IPSec",
+        "L2TP/IPSec",
+        "KSEC 1.1"
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 78
+      },
+      "explanation": "KSEC 1.1 no es un protocolo VPN estandarizado; IPsec y otros protocolos sí ofrecen protección de túneles. [Bloque IV, tema 9, § 4](../bloque-04-sistemas-y-comunicaciones/tema-09.md#4-redes-privadas-virtuales)"
+    },
+    {
+      "id": 104,
+      "prompt": "Indique cuáles son los diferentes tipos de configuración contemplados para WPS:",
+      "options": [
+        "PIN, PBC, USB",
+        "PIN, NFC, USB",
+        "PIN, USB",
+        "PIN, PBC, NFC, USB"
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "reserva",
+        "number": 5
+      },
+      "explanation": "WPS incluye métodos de configuración como PIN, pulsación de botón, NFC y USB, aunque no todos son igualmente seguros ni habituales. [Bloque IV, tema 9, § 7](../bloque-04-sistemas-y-comunicaciones/tema-09.md#7-seguridad-en-el-puesto-del-usuario)"
+    },
+    {
+      "id": 105,
+      "prompt": "¿Cuál de los siguientes ataques consiste en suplantar a una entidad legítima por medio de llamadas telefónicas?",
+      "options": [
+        "Pharming.",
+        "Smishing.",
+        "Vishing.",
+        "Whaling."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 78
+      },
+      "explanation": "Vishing es phishing mediante llamadas o comunicaciones de voz. [Bloque IV, tema 5, § 4.1](../bloque-04-sistemas-y-comunicaciones/tema-05.md#41-clasificación-de-amenazas)"
+    },
+    {
+      "id": 106,
+      "prompt": "La creación de un señuelo atractivo para potenciales atacantes con el objetivo de aprender sus ataques y poder prevenirlos o defenderlos en el futuro se hace mediante un:",
+      "options": [
+        "IPS.",
+        "SIEM.",
+        "IDS.",
+        "Honeypot."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 79
+      },
+      "explanation": "Un honeypot expone un señuelo controlado para atraer y analizar intrusiones. [Bloque IV, tema 9, § 2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#2-seguridad-perimetral)"
+    },
+    {
+      "id": 107,
+      "prompt": "Dentro de las amenazas dirigidas al puesto del usuario, ¿en qué consiste la técnica de \"Pharming\" para la obtención ilícita de credenciales?",
+      "options": [
+        "En la alteración del proceso de resolución de nombres (fichero hosts o caché DNS) para redirigir al usuario a una página web falsa, incluso si este escribe la dirección correcta en el navegador.",
+        "En el envío masivo de correos electrónicos suplantando la identidad de una entidad financiera para que el usuario pinche en un enlace malicioso.",
+        "En la instalación de un programa malicioso que registra todas las pulsaciones de teclas realizadas en un dispositivo infectado.",
+        "En el uso de técnicas de ingeniería social telefónica con las que se suplanta la identidad de una empresa, organización o persona de confianza, con el fin de obtener información personal y sensible."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 77
+      },
+      "explanation": "Pharming altera la resolución de nombres, redirigiendo al usuario aun cuando escriba la dirección correcta. [Bloque IV, tema 5, § 4.2](../bloque-04-sistemas-y-comunicaciones/tema-05.md#42-ataques-y-medidas-de-protección)"
+    },
+    {
+      "id": 108,
+      "prompt": "En el diseño de una arquitectura de red segura, ¿qué configuración perimetral permite aislar los servidores que ofrecen servicios al exterior, impidiendo que una intrusión en estos comprometa directamente la red interna?",
+      "options": [
+        "La implementación de una red privada virtual (VPN) de acceso remoto para todos los usuarios externos.",
+        "La creación de una zona desmilitarizada (DMZ) mediante el uso de cortafuegos que segmenten el tráfico.",
+        "El uso de un único sistema de detección de intrusiones (IDS) configurado en modo promiscuo en el núcleo de la red.",
+        "La asignación de direcciones IP públicas directamente a los terminales de los usuarios internos."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 78
+      },
+      "explanation": "Una DMZ sitúa servicios expuestos en una zona separada y filtra los flujos hacia la LAN interna. [Bloque IV, tema 9, § 2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#2-seguridad-perimetral)"
+    },
+    {
+      "id": 109,
+      "prompt": "Según las recomendaciones del CCN-CERT sobre seguridad en redes privadas virtuales, ¿qué nombre recibe el túnel de red seguro que opera en la capa de red y que se implementa como un kernel de interfaz virtual de red para Linux?",
+      "options": [
+        "MACsec.",
+        "IKEV2.",
+        "EAPoL.",
+        "WireGuard."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 77
+      },
+      "explanation": "WireGuard implementa una interfaz de red virtual y túneles cifrados de capa 3, con transporte UDP. [Bloque IV, tema 9, § 4](../bloque-04-sistemas-y-comunicaciones/tema-09.md#4-redes-privadas-virtuales)"
+    },
+    {
+      "id": 110,
+      "prompt": "Señale cuál es un estándar que especifica un conjunto de protocolos que proporcionan medidas de seguridad para la protección de los datos en la capa de enlace de redes de área local tipo Ethernet, conocido como MAC Security:",
+      "options": [
+        "IEEE 802.1AE",
+        "IEEE 802.1AP",
+        "IEEE 802.1AF",
+        "IEEE 802.1AZ"
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "reserva",
+        "number": 3
+      },
+      "explanation": "IEEE 802.1AE define MACsec, protección de tramas Ethernet en capa de enlace. [Bloque IV, tema 9, § 2](../bloque-04-sistemas-y-comunicaciones/tema-09.md#2-seguridad-perimetral)"
+    }
+  ]
+}

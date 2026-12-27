@@ -1,0 +1,247 @@
+{
+  "id": 3,
+  "title": "Desarrollo de una aplicación para tramitar solicitudes de ayuda",
+  "statement": "El equipo de desarrollo de un organismo de la Administración General del Estado recibe el encargo de crear una aplicación interna de gestión de ayudas. Los gestores consultan las solicitudes de su unidad, modifican los importes autorizados y exportan los registros. La aplicación debe detectar modificaciones concurrentes. Se utiliza .NET 8, C# 12, ASP.NET Core 8, EF Core 8 y SQL Server 2022. Los ejemplos son independientes salvo que compartan expresamente los datos iniciales.\n\n### Modelo de clases y datos\n\n![Modelo de clases de la aplicación de ayudas](./diagramas/supuesto-03-clases-ayudas.svg)\n\nEl exportador genera un fichero de 256 registros consecutivos de 32 bytes, sin cabecera ni relleno. El historial de edición permite deshacer primero la operación más reciente.\n\nCada solicitud tiene una clave primaria `id` y una clave foránea obligatoria `unidad_id` que referencia `unidad.id`. Los importes son enteros en euros. La unidad 1 tiene las solicitudes abiertas 101 (20 €) y 102 (30 €), y la cerrada 103 (20 €). La unidad 2 tiene la abierta 104 (40 €) y la cerrada 105 (10 €). L2 usa estos cinco registros en memoria.\n\nEl contenedor registra el contrato de cálculo con ciclo de vida por petición y configura `AyudasContext` para SQL Server. En E2 se usa un contexto nuevo con seguimiento predeterminado. La propiedad `Version` es un token de concurrencia mapeado a `rowversion`. En R1 la petición supera los controles de acceso al recurso y el servicio devuelve `null` si la solicitud no existe. R2 delega la validación del importe y el control sobre la solicitud concreta.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "Se declara `int importe = 11;`. ¿Qué expresión C# calcula el resto de dividir dicho importe entre tres partidas?",
+      "options": [
+        "`importe / 3.0`",
+        "`importe / 3`",
+        "`importe & 3`",
+        "`importe % 3`"
+      ],
+      "answer": "D",
+      "explanation": "El operador `%` calcula el resto. Al dividir 11 entre 3, el cociente entero es 3 y sobran 2 unidades. [Bloque III, tema 2, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#31-operadores-aritméticos-y-asignación)."
+    },
+    {
+      "id": 2,
+      "prompt": "¿Cuál es el tamaño del fichero de registros binarios descrito en el enunciado?",
+      "options": [
+        "8 kB exactamente.",
+        "16 KiB.",
+        "128 KiB.",
+        "8 KiB."
+      ],
+      "answer": "D",
+      "explanation": "Sin cabecera ni relleno, 256 registros por 32 bytes suman 8192 bytes. Con 1024 bytes por KiB, el fichero ocupa 8 KiB. [Bloque II, tema 1, § 2.2](../bloque-02-tecnologia-basica/tema-01.md#22-unidades-de-información)."
+    },
+    {
+      "id": 3,
+      "prompt": "Se dispone de `int? importe`, cuyo valor puede ser nulo. ¿Qué expresión C# de tipo `int` conserva el importe cuando existe y utiliza 5 en caso contrario?",
+      "options": [
+        "`importe ??= null`",
+        "`importe ?? 5`",
+        "`importe?.ToString() ?? \"5\"`",
+        "`importe.GetValueOrDefault()`"
+      ],
+      "answer": "B",
+      "explanation": "La expresión `importe ?? 5` devuelve el valor de `importe` si existe y aplica 5 cuando el entero anulable contiene `null`. [Bloque III, tema 5, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-05.md#64-características-de-c)."
+    },
+    {
+      "id": 4,
+      "prompt": "Para gestionar las dependencias externas del proyecto .NET y obtenerlas de repositorios de paquetes, ¿qué gestor corresponde a ese ecosistema?",
+      "options": [
+        "NuGet.",
+        "Maven.",
+        "npm.",
+        "Composer."
+      ],
+      "answer": "A",
+      "explanation": "NuGet es el gestor de paquetes de .NET. El proyecto declara las dependencias y las restaura desde los orígenes NuGet configurados. [Bloque III, tema 5, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-05.md#63-sdk-y-herramientas)."
+    },
+    {
+      "id": 5,
+      "prompt": "Con `datos` de tipo `List<int>`, ¿qué expresión LINQ materializa en un array únicamente los valores pares multiplicados por dos?",
+      "options": [
+        "`datos.Where(x => x % 2 != 0).Select(x => x * 2).ToArray()`",
+        "`datos.Select(x => x * 2).Where(x => x % 2 == 0).ToArray()`",
+        "`datos.Where(x => x % 2 == 0).Select(x => x * 2).ToList()`",
+        "`datos.Where(x => x % 2 == 0).Select(x => x * 2).ToArray()`"
+      ],
+      "answer": "D",
+      "explanation": "El filtro `Where` comprueba la paridad de los valores originales. `Select` duplica los seleccionados y `ToArray()` materializa el resultado en un array. [Bloque III, tema 5, § 6.6](../bloque-03-desarrollo-de-sistemas/tema-05.md#66-colecciones-linq-y-bibliotecas)."
+    },
+    {
+      "id": 6,
+      "prompt": "¿Qué estructura abstracta permite extraer primero el elemento insertado más recientemente en el historial de deshacer?",
+      "options": [
+        "Cola FIFO.",
+        "Pila LIFO.",
+        "Cola de prioridad ascendente.",
+        "Conjunto hash."
+      ],
+      "answer": "B",
+      "explanation": "La pila LIFO extrae primero el último elemento insertado, que representa la operación más reciente del historial. [Bloque II, tema 3, § 1.5](../bloque-02-tecnologia-basica/tema-03.md#15-pilas)."
+    },
+    {
+      "id": 7,
+      "prompt": "Según los datos de partida, ¿qué resultado devuelve L2?\n\n```csharp\nvar totales = solicitudes\n    .Where(s => s.Estado == \"ABIERTO\")\n    .GroupBy(s => s.UnidadId)\n    .Select(g => new\n    {\n        Unidad = g.Key,\n        Total = g.Sum(s => s.Importe)\n    })\n    .OrderBy(x => x.Unidad)\n    .ToList();\n```",
+      "options": [
+        "`(1, 50), (2, 40)`.",
+        "`(1, 50), (2, 50)`.",
+        "`(1, 70), (2, 40)`.",
+        "`(1, 2), (2, 1)`."
+      ],
+      "answer": "A",
+      "explanation": "L2 descarta las cerradas 103 y 105. Para la unidad 1 suma 20 y 30, y para la unidad 2 conserva 40. `OrderBy` ordena los grupos por unidad. [Bloque III, tema 5, § 6.6](../bloque-03-desarrollo-de-sistemas/tema-05.md#66-colecciones-linq-y-bibliotecas)."
+    },
+    {
+      "id": 8,
+      "prompt": "En un método `async Task<int>` se dispone de `Task<int> a` y `Task<int> b`. ¿Qué instrucción espera ambas tareas y devuelve la suma de sus resultados sin bloquear explícitamente el hilo?",
+      "options": [
+        "`return (await Task.WhenAny(a, b)).Sum();`",
+        "`return await Task.WhenAll(a, b);`",
+        "`return (await Task.WhenAll(a, b)).Sum();`",
+        "`return Task.WaitAll(a, b).Sum();`"
+      ],
+      "answer": "C",
+      "explanation": "Al esperar `Task.WhenAll(a, b)`, se obtiene el array con ambos resultados una vez terminadas las tareas. `Sum()` calcula el entero que devuelve el método. [Bloque III, tema 5, § 6.7](../bloque-03-desarrollo-de-sistemas/tema-05.md#67-delegados-eventos-y-concurrencia)."
+    },
+    {
+      "id": 9,
+      "prompt": "La nueva clase `CalculadorAlternativo` ya satisface el contrato de cálculo del diagrama. ¿Qué cambio permite utilizarla sin modificar el código del controlador ni el de `ServicioAyudas`?",
+      "options": [
+        "Registrar `CalculadorAlternativo` por su tipo concreto y conservar el registro anterior del contrato.",
+        "Cambiar la implementación registrada para `ICalculador`, manteniendo su ciclo de vida.",
+        "Cambiar el registro de `AyudasContext` a ciclo de vida transitorio y dejar el cálculo como estaba.",
+        "Registrar el controlador como servicio de instancia única y conservar el mismo calculador."
+      ],
+      "answer": "B",
+      "explanation": "El constructor del servicio depende del contrato `ICalculador`. Al cambiar su registro, el contenedor proporciona `CalculadorAlternativo` al mismo consumidor por petición. [Bloque III, tema 5, § 7.2](../bloque-03-desarrollo-de-sistemas/tema-05.md#72-host-capas-e-inyección-de-dependencias)."
+    },
+    {
+      "id": 10,
+      "prompt": "Según el diagrama, `ServicioAyudas` accede a los datos mediante `AyudasContext`. Si necesita ejecutar dos consultas de EF Core simultáneamente dentro de la misma petición, ¿cómo debe organizar el uso de `DbContext`?",
+      "options": [
+        "Un contexto compartido entre ambas tareas.",
+        "Un contexto común con `AsNoTracking()` en ambas consultas.",
+        "Un contexto independiente para cada consulta concurrente.",
+        "Un contexto único registrado como singleton."
+      ],
+      "answer": "C",
+      "explanation": "Una instancia de `DbContext` no admite operaciones simultáneas. Si las consultas se ejecutan en paralelo, cada una debe usar su propia instancia. [Bloque III, tema 5, § 7.2](../bloque-03-desarrollo-de-sistemas/tema-05.md#72-host-capas-e-inyección-de-dependencias)."
+    },
+    {
+      "id": 11,
+      "prompt": "Para un módulo de informes .NET que utiliza consultas SQL escritas a mano, se quiere un micro-ORM que mapee los resultados de `IDbConnection` a objetos C# mediante métodos de extensión. ¿Qué biblioteca se ajusta a ese objetivo?",
+      "options": [
+        "Dapper.",
+        "Moq.",
+        "AutoMapper.",
+        "Serilog."
+      ],
+      "answer": "A",
+      "explanation": "Dapper añade métodos de extensión a la conexión y mapea resultados SQL a objetos C#. El equipo mantiene el control del texto de las consultas. [Bloque III, tema 5, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-05.md#81-adonet)."
+    },
+    {
+      "id": 12,
+      "prompt": "En un método asíncrono, con `db.Solicitudes` de tipo `DbSet<Solicitud>`, ¿qué expresión EF Core obtiene las solicitudes abiertas sin incorporarlas al seguimiento de cambios del contexto?",
+      "options": [
+        "`await db.Solicitudes.AsNoTracking().Where(s => s.Estado != \"ABIERTO\").ToListAsync()`",
+        "`await db.Solicitudes.AsTracking().Where(s => s.Estado == \"ABIERTO\").ToListAsync()`",
+        "`await db.Solicitudes.AsNoTracking().Where(s => s.Estado == \"ABIERTO\").ToListAsync()`",
+        "`await db.Solicitudes.AsNoTracking().Where(s => s.Estado == \"ABIERTO\").CountAsync()`"
+      ],
+      "answer": "C",
+      "explanation": "`AsNoTracking()` excluye los resultados del seguimiento. El filtro conserva las abiertas y `ToListAsync()` materializa las entidades de forma asíncrona. [Bloque III, tema 5, § 8.2](../bloque-03-desarrollo-de-sistemas/tema-05.md#82-entity-framework-y-ef-core)."
+    },
+    {
+      "id": 13,
+      "prompt": "En E2, si se cambia Importe en una entidad obtenida con seguimiento y se llama a SaveChangesAsync, ¿qué sucede si no hay errores?\n\n```csharp\nvar solicitud = await db.Solicitudes\n    .SingleAsync(s => s.Id == 101);\n\nsolicitud.Importe = 25;\nawait db.SaveChangesAsync();\n```",
+      "options": [
+        "Se ejecuta la actualización de la entidad modificada.",
+        "Se ejecuta una inserción de una entidad nueva.",
+        "Se ejecuta la actualización solo si se llama a `Add`.",
+        "No se envía la modificación a la base de datos."
+      ],
+      "answer": "A",
+      "explanation": "La entidad leída está en seguimiento. Al detectar el nuevo importe, `SaveChangesAsync()` emite una actualización de la fila existente. [Bloque III, tema 5, § 8.2](../bloque-03-desarrollo-de-sistemas/tema-05.md#82-entity-framework-y-ef-core)."
+    },
+    {
+      "id": 14,
+      "prompt": "Después de la lectura de E2 y antes de guardar, otra sesión ejecuta y confirma un `UPDATE` sobre la fila 101 que le asigna el mismo importe que ya tenía. ¿Qué sucede cuando E2 guarda sus cambios?\n\nUsa el fragmento E2 de la pregunta 13.",
+      "options": [
+        "Guarda correctamente porque SQL Server conserva la versión cuando se asigna el mismo valor.",
+        "Guarda correctamente porque EF Core vuelve a leer la última versión antes de actualizar la fila.",
+        "Lanza `DbUpdateConcurrencyException` porque la versión original ya no coincide.",
+        "Omite la actualización como innecesaria porque el importe anterior se mantuvo."
+      ],
+      "answer": "C",
+      "explanation": "El `UPDATE` de la otra sesión cambia `rowversion` aunque conserve el importe. E2 intenta guardar con el token que leyó originalmente, por lo que su actualización afecta a cero filas y EF Core lanza `DbUpdateConcurrencyException`. [Bloque III, tema 5, § 8.3](../bloque-03-desarrollo-de-sistemas/tema-05.md#83-entidades-configuración-y-relaciones)."
+    },
+    {
+      "id": 15,
+      "prompt": "Al añadir `CalculadorAlternativo` para sustituir a `Calculador`, ¿qué relación UML debe tener con `ICalculador` para que `ServicioAyudas` siga usando el mismo contrato?",
+      "options": [
+        "Composición de `ICalculador`.",
+        "Agregación de `ICalculador`.",
+        "Generalización de una clase concreta.",
+        "Realización de `ICalculador`."
+      ],
+      "answer": "D",
+      "explanation": "Una realización vincula una clase concreta con la interfaz que implementa. `CalculadorAlternativo` debe realizar `ICalculador` para ser sustituible. [Bloque III, tema 4, § 6.6](../bloque-03-desarrollo-de-sistemas/tema-04.md#66-generalización-y-realización)."
+    },
+    {
+      "id": 16,
+      "prompt": "¿Qué ruta relativa corresponde al recurso de R1 que consulta la solicitud 103?\n\n```csharp\n[ApiController]\n[Route(\"api/solicitudes\")]\npublic class SolicitudesController : ControllerBase\n{\n    [HttpGet(\"{id:int}\")]\n    public async Task<ActionResult<SolicitudDto>> Obtener(\n        int id)\n    {\n        var dto = await servicio.BuscarAsync(id);\n\n        if (dto is null)\n        {\n            return NotFound();\n        }\n\n        return Ok(dto);\n    }\n}\n```",
+      "options": [
+        "`/solicitudes/api/103`.",
+        "`/api/solicitudes?id=103`.",
+        "`/api/solicitudes/103`.",
+        "`/api/103/solicitudes`."
+      ],
+      "answer": "C",
+      "explanation": "ASP.NET Core combina la ruta de controlador `api/solicitudes` con `{id:int}` del método GET. El identificador 103 satisface la restricción entera. [Bloque III, tema 5, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-05.md#93-apis-http-y-comunicación)."
+    },
+    {
+      "id": 17,
+      "prompt": "Una petición GET autorizada usa `/api/solicitudes/abc`. Con el fragmento R1 de la pregunta 16, sin otra ruta que coincida ni middleware que altere la respuesta, indique el estado HTTP resultante.\n\nUsa el fragmento R1 de la pregunta 16.",
+      "options": [
+        "200.",
+        "404.",
+        "204.",
+        "400."
+      ],
+      "answer": "B",
+      "explanation": "El segmento `abc` no cumple la restricción `int` y la selección de rutas descarta ese endpoint. Sin otra coincidencia, se devuelve 404. [Bloque III, tema 5, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-05.md#93-apis-http-y-comunicación)."
+    },
+    {
+      "id": 18,
+      "prompt": "Se invoca R2 con una identidad autenticada que tiene los roles CONSULTA y ADMIN, pero no GESTOR. No hay herencias entre roles ni otras directivas de autorización. ¿Qué ocurre antes de llamar a `ModificarAsync`?\n\n```csharp\n[HttpPut(\"{id:int}\")]\n[Authorize(Roles = \"GESTOR\")]\npublic async Task<IActionResult> Modificar(\n    int id, ModificacionDto dto)\n{\n    await servicio.ModificarAsync(id, dto);\n    return NoContent();\n}\n```",
+      "options": [
+        "La acción se ejecuta por disponer del rol ADMIN.",
+        "La acción se ejecuta y se comprueba GESTOR al finalizar.",
+        "La acción no se ejecuta por incumplir el requisito de rol.",
+        "La acción se ejecuta por estar autenticado."
+      ],
+      "answer": "C",
+      "explanation": "La directiva de la acción exige pertenecer a GESTOR. La identidad autenticada carece de ese rol y la autorización detiene la solicitud antes de llamar al servicio. [Bloque III, tema 5, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-05.md#101-identidad-autenticación-y-autorización)."
+    },
+    {
+      "id": 19,
+      "prompt": "¿Qué efecto tiene utilizar FromSqlInterpolated con un valor externo en S1, tal como está escrito?\n\n```csharp\nvar registros = await db.Solicitudes\n    .FromSqlInterpolated(\n        $\"SELECT * FROM solicitud WHERE unidad_id = {unidad}\")\n    .ToListAsync();\n```",
+      "options": [
+        "Se envía `unidad` como valor de un parámetro SQL.",
+        "Se concatena `unidad` al texto de la sentencia SQL.",
+        "Se envía `unidad` como nombre de una columna SQL.",
+        "Se sustituye la consulta por un procedimiento almacenado."
+      ],
+      "answer": "A",
+      "explanation": "EF Core extrae `unidad` de la cadena interpolada y la vincula como valor de un parámetro de la sentencia. El texto y el dato viajan separados. [Bloque III, tema 5, § 8.4](../bloque-03-desarrollo-de-sistemas/tema-05.md#84-consultas-transacciones-y-migraciones)."
+    },
+    {
+      "id": 20,
+      "prompt": "Al autorizar una ayuda, el controlador debe registrar un evento de nivel información con el valor de `id` en la propiedad estructurada `SolicitudId`. Con `logger` de tipo `ILogger<SolicitudesController>` y los métodos de extensión de `Microsoft.Extensions.Logging` en ámbito, ¿qué instrucción cumple ambos requisitos?",
+      "options": [
+        "`logger.LogWarning(\"Solicitud {SolicitudId} autorizada\", id);`",
+        "`logger.LogInformation(\"Solicitud {SolicitudId} autorizada\", id);`",
+        "`logger.LogInformation($\"Solicitud {id} autorizada\");`",
+        "`logger.LogInformation(\"Solicitud {0} autorizada\", id);`"
+      ],
+      "answer": "B",
+      "explanation": "`LogInformation` selecciona el nivel información. La plantilla contiene el marcador `SolicitudId` y el argumento `id` aporta su valor al registro estructurado. [Bloque III, tema 5, § 7.3](../bloque-03-desarrollo-de-sistemas/tema-05.md#73-middleware-alojamiento-y-configuración)."
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "id": 15,
+  "title": "Desarrollo de una aplicación para registrar y aprobar solicitudes internas de material",
+  "statement": "Un organismo de la Administración General del Estado encarga el desarrollo de una aplicación interna de solicitudes de material. Los responsables revisan y aprueban las peticiones de los empleados antes de remitirlas al almacén. El equipo organiza el desarrollo, las pruebas y la entrega con Métrica v3, UML 2.5.1, Scrum según la guía de 2020, Kanban y Git. Cada pregunta es independiente salvo indicación expresa.\n\nEl equipo mantiene la trazabilidad entre requisitos, entregables y elementos de configuración. Antes del diseño detallado se revisan las necesidades y el modelo de análisis. El diseño define la arquitectura y las interfaces.\n\nEn Sprints de dos semanas, el registro (HU-01), el cálculo (HU-02) y los avisos (HU-03) cumplen la Definition of Done; la aprobación (HU-04) queda pendiente de verificación. En el tablero hay cinco tarjetas pendientes y doce terminadas. En desarrollo hay tres tarjetas, con límite de tres, y en revisión dos, con límite de dos. Las doce terminadas corresponden a seis días laborables.\n\n### Modelo de diseño\n\n![Modelo UML de clases de solicitudes de material](./diagramas/supuesto-15-clases-material.svg)\n\n`ServicioSolicitud` puede elegir en tiempo de ejecución entre varios algoritmos de prioridad que implementan el mismo contrato. Delega el cálculo en el algoritmo elegido.\n\nLa rama publicada `main` contiene `c1`, el commit de fusión `c2` y, después, `c3`. El primer padre de `c2` es `c1` y su segundo padre es la punta de la rama incorporada. `c3` cambia archivos independientes de la fusión. El equipo trabaja en `main` con el árbol y el índice limpios.\n\n### Integración y entrega continua\n\nLa canalización compila, ejecuta las pruebas unitarias, ejecuta las pruebas de integración, empaqueta el artefacto y lo despliega en el entorno de pruebas. Cada etapa exige el éxito de la anterior, sin excepciones. En producción se mantiene una aprobación manual tras superar los controles.\n\n### Pruebas y calidad\n\nEn cada línea de material, la cantidad válida es un entero de 1 a 100, incluidos ambos extremos. Las dos clases inválidas son los enteros por debajo y por encima de ese intervalo. Las pruebas ejecutaron 16 de 20 sentencias y 6 de 8 ramas. Tras corregir el validador se repite el caso defectuoso y se comprueba que las demás funciones conservan su comportamiento.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "El diagrama permite cambiar cómo se envían los avisos. ¿Qué tipo debería declarar el campo de `ServicioSolicitud` que recibe el notificador por constructor?",
+      "options": [
+        "`Notificador`.",
+        "`NotificadorCorreo`.",
+        "`NotificadorInterno`.",
+        "`ServicioSolicitud`."
+      ],
+      "answer": "A",
+      "explanation": "El servicio debe declarar el campo mediante la interfaz Notificador. Así puede recibir cualquier implementación compatible sin conocer cómo entrega el aviso. [Bloque III, tema 4, § 4.2.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#421-segregación-de-interfaces-e-inversión-de-dependencias)."
+    },
+    {
+      "id": 2,
+      "prompt": "El atributo `cantidad` de `LineaSolicitud` es privado. ¿Qué método Java permite consultarlo sin añadir una operación pública de escritura?\n\n```java\nprivate int cantidad;\n```",
+      "options": [
+        "`public int getCantidad(int cantidad) { return cantidad; }`",
+        "`public int getCantidad() { return 0; }`",
+        "`public int getCantidad() { return ++cantidad; }`",
+        "`public int getCantidad() { return cantidad; }`"
+      ],
+      "answer": "D",
+      "explanation": "El getter público devuelve la cantidad almacenada sin exponer el atributo privado ni proporcionar una operación que cambie su valor. [Bloque III, tema 4, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#22-atributos-y-métodos)."
+    },
+    {
+      "id": 3,
+      "prompt": "El método de edición debe rechazar las cantidades menores que 1 o mayores que 100. ¿Qué condición identifica únicamente las cantidades no válidas?",
+      "options": [
+        "`cantidad < 1 && cantidad > 100`",
+        "`cantidad <= 1 || cantidad >= 100`",
+        "`cantidad < 1 || cantidad > 100`",
+        "`cantidad >= 1 && cantidad <= 100`"
+      ],
+      "answer": "C",
+      "explanation": "Las cantidades inválidas pertenecen a uno de dos intervalos disjuntos, por debajo de 1 o por encima de 100. La disyunción los cubre y deja fuera los límites válidos. [Bloque III, tema 2, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#32-operadores-relacionales-y-lógicos)."
+    },
+    {
+      "id": 4,
+      "prompt": "El equipo exporta las solicitudes a un fichero de registros consecutivos de 24 bytes, sin cabecera. Si los índices empiezan en cero, ¿en qué desplazamiento comienza el registro de índice 3?",
+      "options": [
+        "24 bytes.",
+        "48 bytes.",
+        "96 bytes.",
+        "72 bytes."
+      ],
+      "answer": "D",
+      "explanation": "Sin cabecera, el desplazamiento del registro es su índice por la longitud fija. El índice 3 comienza en 3 × 24 = 72 bytes. [Bloque II, tema 3, § 2.2](../bloque-02-tecnologia-basica/tema-03.md#22-registros-claves-y-bloqueo)."
+    },
+    {
+      "id": 5,
+      "prompt": "La compilación y las pruebas arrancan como dos procesos independientes del sistema operativo. ¿Qué conjunto de direcciones puede usar cada proceso de forma independiente, aunque ambos puedan mapear una misma región física?",
+      "options": [
+        "El espacio de direcciones virtual de cada proceso.",
+        "Los núcleos del procesador.",
+        "El sistema de archivos.",
+        "La memoria física gestionada por el sistema operativo."
+      ],
+      "answer": "A",
+      "explanation": "Cada proceso dispone de su propio espacio de direcciones virtuales. Dos espacios distintos pueden mapear una misma región física sin dejar de ser espacios independientes. [Bloque II, tema 4, § 2.1](../bloque-02-tecnologia-basica/tema-04.md#21-procesos-e-hilos)."
+    },
+    {
+      "id": 6,
+      "prompt": "La tarea HU-04 no satisface la Definition of Done al terminar el Sprint. ¿Qué tratamiento corresponde según Scrum 2020?",
+      "options": [
+        "No forma parte del Incremento y vuelve al Product Backlog.",
+        "Se retira del Product Backlog y se trata como incidencia.",
+        "Se incorpora al Incremento si el Product Owner lo aprueba.",
+        "Se incorpora al Incremento como trabajo pendiente de verificación."
+      ],
+      "answer": "A",
+      "explanation": "Según la Guía de Scrum de 2020, un elemento que todavía incumple la Definition of Done queda fuera del Incremento. HU-04 vuelve al Product Backlog para consideración futura. [Bloque III, tema 9, § 3.5](../bloque-03-desarrollo-de-sistemas/tema-09.md#35-scrum)."
+    },
+    {
+      "id": 7,
+      "prompt": "Según los límites del tablero Kanban, ¿qué debe hacerse antes de incorporar una cuarta tarjeta a la columna En desarrollo, si se mantiene el límite WIP?",
+      "options": [
+        "Iniciar la cuarta tarjeta y dejarla bloqueada.",
+        "Aumentar el límite de la columna.",
+        "Mover una tarjeta pendiente directamente a Terminado.",
+        "Liberar una posición de En desarrollo antes de iniciar otra."
+      ],
+      "answer": "D",
+      "explanation": "La columna tiene tres tarjetas y su límite es tres. Para iniciarse otra debe quedar antes una posición libre en esa columna. [Bloque III, tema 9, § 3.6](../bloque-03-desarrollo-de-sistemas/tema-09.md#36-kanban-xp-y-otros-enfoques)."
+    },
+    {
+      "id": 8,
+      "prompt": "Con `lineas` de tipo `List<LineaSolicitud>` y un método `getCantidad()` que devuelve `int`, ¿qué expresión Java obtiene la suma de las cantidades mayores o iguales a 2?",
+      "options": [
+        "`lineas.stream().mapToInt(LineaSolicitud::getCantidad).filter(c -> c >= 2).count()`",
+        "`lineas.stream().mapToInt(LineaSolicitud::getCantidad).filter(c -> c > 2).sum()`",
+        "`lineas.stream().mapToInt(LineaSolicitud::getCantidad).filter(c -> c >= 2).sum()`",
+        "`lineas.stream().mapToInt(LineaSolicitud::getCantidad).filter(c -> c < 2).sum()`"
+      ],
+      "answer": "C",
+      "explanation": "`mapToInt` convierte las líneas en un flujo de cantidades. Después el filtro conserva las cantidades de al menos 2 y `sum()` acumula las que pasan. [Bloque III, tema 5, § 1.4](../bloque-03-desarrollo-de-sistemas/tema-05.md#14-colecciones-genéricos-y-stream)."
+    },
+    {
+      "id": 9,
+      "prompt": "En el diagrama UML de clases, ¿qué relación existe entre Notificador y NotificadorCorreo?",
+      "options": [
+        "Realización de interfaz.",
+        "Generalización entre dos clases concretas.",
+        "Composición.",
+        "Agregación compartida."
+      ],
+      "answer": "A",
+      "explanation": "La clase NotificadorCorreo implementa el contrato Notificador. El triángulo hueco y la línea discontinua del modelo indican realización de interfaz. [Bloque III, tema 4, § 6.6](../bloque-03-desarrollo-de-sistemas/tema-04.md#66-generalización-y-realización)."
+    },
+    {
+      "id": 10,
+      "prompt": "Se pretende guardar una `Solicitud` nueva con su colección de líneas vacía. Según el diagrama UML, indique cuántas líneas deben añadirse como mínimo para respetar la multiplicidad.",
+      "options": [
+        "Tres.",
+        "Una.",
+        "Dos.",
+        "Cero."
+      ],
+      "answer": "B",
+      "explanation": "La multiplicidad 1..* en el extremo de las líneas exige al menos una línea por solicitud. La colección vacía queda por debajo de ese mínimo. [Bloque III, tema 4, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-04.md#63-asociación-y-multiplicidades)."
+    },
+    {
+      "id": 11,
+      "prompt": "¿Qué implica la composición entre Solicitud y LineaSolicitud, de acuerdo con el modelo definido?",
+      "options": [
+        "Cada línea puede pertenecer simultáneamente a varias solicitudes.",
+        "La asociación no impone propiedad exclusiva sobre la línea.",
+        "Cada línea tiene una única solicitud compuesta como propietaria.",
+        "Cada línea puede sustituir a la solicitud por herencia."
+      ],
+      "answer": "C",
+      "explanation": "La composición expresa propiedad exclusiva de la parte respecto de su compuesto. La multiplicidad del modelo vincula cada línea a una sola solicitud propietaria. [Bloque III, tema 4, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#64-asociación-agregación-y-composición)."
+    },
+    {
+      "id": 12,
+      "prompt": "El ServicioSolicitud permite intercambiar el algoritmo de cálculo de prioridad mediante implementaciones de un contrato común. ¿Qué patrón representa esta decisión?",
+      "options": [
+        "Singleton.",
+        "Facade.",
+        "Composite.",
+        "Strategy."
+      ],
+      "answer": "D",
+      "explanation": "Strategy encapsula algoritmos alternativos bajo una interfaz. El servicio delega el cálculo en la estrategia seleccionada en tiempo de ejecución. [Bloque III, tema 4, § 9.4.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#941-strategy)."
+    },
+    {
+      "id": 13,
+      "prompt": "¿Qué comando crea en `main` un commit nuevo que deshace los cambios incorporados por la fusión `c2`, tomando la versión previa de `main` como referencia y conservando los cambios de `c3`?",
+      "options": [
+        "`git revert -m 2 c2`",
+        "`git revert c2`",
+        "`git revert -m 1 c2`",
+        "`git revert --no-commit -m 1 c2`"
+      ],
+      "answer": "C",
+      "explanation": "`git revert -m 1 c2` invierte la diferencia entre `c2` y `c1`, su primer padre, y registra otro commit. Los cambios independientes de `c3` se conservan. Con `--no-commit` se prepararía la inversión sin crear ese commit. [Git, git-revert](https://git-scm.com/docs/git-revert) · [Bloque III, tema 9, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-09.md#65-recuperación-y-conflictos)."
+    },
+    {
+      "id": 14,
+      "prompt": "El equipo quiere automatizar las fases de compilación y pruebas de la aplicación mediante una plataforma de integración continua con canalizaciones declarativas basadas en Groovy, organizadas mediante los bloques `pipeline`, `agent`, `stages` y `steps`. ¿Qué herramienta utiliza este modelo?",
+      "options": [
+        "GitLab CI/CD.",
+        "Jenkins.",
+        "GitHub Actions.",
+        "Azure Pipelines."
+      ],
+      "answer": "B",
+      "explanation": "Jenkins declara sus canalizaciones en un Jenkinsfile. El bloque pipeline organiza la ejecución por agentes, etapas y pasos. [Bloque III, tema 9, § 4.2](../bloque-03-desarrollo-de-sistemas/tema-09.md#42-herramientas-y-despliegue)."
+    },
+    {
+      "id": 15,
+      "prompt": "Si se inicia la canalización del apartado «Integración y entrega continua» y las pruebas unitarias fallan, ¿qué etapas posteriores se ejecutan según las dependencias descritas?",
+      "options": [
+        "Empaquetado y despliegue, pero no integración.",
+        "Ninguna de las etapas posteriores.",
+        "Solo despliegue.",
+        "Todas las etapas posteriores."
+      ],
+      "answer": "B",
+      "explanation": "Cada etapa del caso depende del éxito de la etapa anterior. Si fallan las pruebas unitarias, se bloquean las de integración, el empaquetado y el despliegue de pruebas. [Bloque III, tema 9, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-09.md#41-cicd-y-pipelines)."
+    },
+    {
+      "id": 16,
+      "prompt": "La canalización deja un artefacto probado listo para producción, pero exige una aprobación manual para desplegarlo allí. ¿Cómo se clasifica la puesta en producción descrita?",
+      "options": [
+        "Despliegue continuo.",
+        "Entrega continua.",
+        "Integración continua sin entrega.",
+        "Publicación manual de código fuente."
+      ],
+      "answer": "B",
+      "explanation": "La entrega continua mantiene un artefacto probado y listo para desplegar. La aprobación manual separa esa preparación del despliegue en producción. [Bloque III, tema 9, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-09.md#41-cicd-y-pipelines)."
+    },
+    {
+      "id": 17,
+      "prompt": "Para el campo cantidad, cuyo dominio válido es de 1 a 100 inclusive, ¿qué conjunto representa las clases de equivalencia válida y las dos inválidas mediante un valor por clase?",
+      "options": [
+        "10, 20, 30.",
+        "0, 1, 100.",
+        "0, 50, 101.",
+        "1, 50, 100."
+      ],
+      "answer": "C",
+      "explanation": "El 0 representa la clase por debajo del mínimo, 50 pertenece a la clase válida y 101 cae por encima del máximo. El conjunto prueba un representante por clase. [Bloque III, tema 9, § 5.3](../bloque-03-desarrollo-de-sistemas/tema-09.md#53-técnicas-de-prueba)."
+    },
+    {
+      "id": 18,
+      "prompt": "Con los resultados de cobertura del apartado «Pruebas y calidad», ¿qué porcentaje de cobertura de ramas se ha alcanzado?",
+      "options": [
+        "60 %.",
+        "75 %.",
+        "80 %.",
+        "100 %."
+      ],
+      "answer": "B",
+      "explanation": "La medida solicitada divide las ramas ejecutadas por el total de ramas. Se cubrieron 6 de 8, que equivalen al 75 %. [Bloque III, tema 9, § 5.3](../bloque-03-desarrollo-de-sistemas/tema-09.md#53-técnicas-de-prueba)."
+    },
+    {
+      "id": 19,
+      "prompt": "Antes de integrar un cambio, el equipo desea analizar estáticamente el código Java y aplicar un umbral de calidad (quality gate) basado en defectos, vulnerabilidades y mantenibilidad. ¿Qué plataforma está especializada en ese análisis?",
+      "options": [
+        "JaCoCo.",
+        "Apache JMeter.",
+        "SonarQube.",
+        "Nexus Repository."
+      ],
+      "answer": "C",
+      "explanation": "SonarQube analiza el código sin ejecutar la aplicación y evalúa el resultado con las condiciones del quality gate configurado. [Bloque III, tema 9, § 4.2](../bloque-03-desarrollo-de-sistemas/tema-09.md#42-herramientas-y-despliegue)."
+    },
+    {
+      "id": 20,
+      "prompt": "Tras corregir el defecto de validación, ¿qué prueba pretende detectar efectos no deseados sobre funcionalidades que antes funcionaban correctamente?",
+      "options": [
+        "Prueba de regresión.",
+        "Prueba de aceptación.",
+        "Prueba de instalación.",
+        "Prueba de carga."
+      ],
+      "answer": "A",
+      "explanation": "La regresión vuelve a verificar funciones que ya operaban antes de la corrección. Su finalidad es detectar efectos adversos introducidos por el cambio. [Bloque III, tema 9, § 5.2](../bloque-03-desarrollo-de-sistemas/tema-09.md#52-niveles-y-tipos)."
+    }
+  ]
+}

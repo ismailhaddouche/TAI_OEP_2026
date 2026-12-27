@@ -1,0 +1,247 @@
+{
+  "id": 5,
+  "title": "Desarrollo de una aplicación para importar y validar registros de inventario",
+  "statement": "El servicio de informática de un organismo de la Administración General del Estado debe automatizar la incorporación al inventario de los registros remitidos por sus unidades. El importador lee los datos, los valida y localiza registros por identificador para evitar errores de actualización. Se prueban componentes en C11, C++17, Java SE 17 y Python 3.12. Los fragmentos son independientes; se presuponen las declaraciones y cabeceras necesarias. Los índices empiezan en cero y no se presupone una longitud específica de `int` en C.\n\nEl registro importado incluye un campo indicador que es un octeto con signo en complemento a dos. La importación recibe el valor binario `11110110`.\n\n### Localización de registros\n\nSe insertan 12, 17 y 22, en ese orden, en una tabla hash vacía de cinco posiciones. La función es `h(k) = k MOD 5`. Las colisiones se resuelven probando la siguiente posición y volviendo al índice cero al llegar al final. Para comprobar una matriz cuadrada de datos de inventario de tamaño `n`, se realiza trabajo constante una vez por celda.\n\nEl algoritmo A1 localiza el primer elemento igual al objetivo. Debe funcionar también cuando el vector está vacío.\n\n![Proceso de búsqueda del primer registro coincidente](./diagramas/supuesto-05-flujo-busqueda.svg)\n\nEn C5 la función `obtener_indice` puede devolver cualquier entero representable por `int`. En J2 se evalúan las reglas estáticas de los genéricos, con independencia de que `List.of` produzca una lista no modificable.\n\nDurante la importación, cada validador de la cadena puede resolver la petición o transferirla al siguiente, sin que el emisor necesite conocer al manejador concreto.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "¿Qué valor decimal representa el octeto 11110110 en complemento a dos de 8 bits?",
+      "options": [
+        "-9.",
+        "-10.",
+        "246.",
+        "-118."
+      ],
+      "answer": "B",
+      "explanation": "El bit de mayor peso vale 1. Para obtener el valor con signo en ocho bits, se resta 256 al valor sin signo 246, con resultado −10. [Bloque II, tema 1, § 2.4](../bloque-02-tecnologia-basica/tema-01.md#24-representación-de-números-enteros)."
+    },
+    {
+      "id": 2,
+      "prompt": "Con `int a[] = {4, 5, 6};` y `int *p = a;`, ¿qué instrucción C11 cambia únicamente el segundo elemento a 9?",
+      "options": [
+        "`*(p + 1) = 9;`",
+        "`*p + 1 = 9;`",
+        "`*(p + 2) = 9;`",
+        "`p[0] = 9;`"
+      ],
+      "answer": "A",
+      "explanation": "El puntero p apunta al primer elemento. Sumarle 1 lo desplaza una posición de tipo int y la asignación mediante desreferencia cambia solo el segundo elemento. [Bloque III, tema 2, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#81-concepto-índices-y-almacenamiento)."
+    },
+    {
+      "id": 3,
+      "prompt": "Para acumular determinados campos de un registro, se ejecuta C2. ¿Qué valor se muestra?\n\n```c\nint a[] = {2, 3, 4, 5};\nint suma = 0;\n\nfor (int i = 0; i < 4; i++) {\n    if (i % 2 == 0) {\n        continue;\n    }\n    suma += a[i];\n}\nprintf(\"%d\\n\", suma);\n```",
+      "options": [
+        "`8`.",
+        "`6`.",
+        "`10`.",
+        "`4`."
+      ],
+      "answer": "A",
+      "explanation": "La instrucción `continue` omite los índices pares 0 y 2. Se acumulan a[1] y a[3], que valen 3 y 5, respectivamente. [Bloque III, tema 2, § 5.8](../bloque-03-desarrollo-de-sistemas/tema-02.md#58-salidas-anticipadas-y-errores-frecuentes)."
+    },
+    {
+      "id": 4,
+      "prompt": "La función R1 se aplica al indicador recibido. ¿Qué resultado devuelve para el argumento 13?\n\n```c\nint R1(unsigned int n)\n{\n    if (n == 0) {\n        return 0;\n    }\n    return (int)(n % 2) + R1(n / 2);\n}\n```",
+      "options": [
+        "4.",
+        "3.",
+        "13.",
+        "6."
+      ],
+      "answer": "B",
+      "explanation": "R1 suma los restos de las divisiones sucesivas entre dos. La traza de argumentos es 13, 6, 3, 1 y 0. Los restos aportados son 1, 0, 1 y 1. [Bloque III, tema 2, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#71-concepto-y-condiciones-de-terminación)."
+    },
+    {
+      "id": 5,
+      "prompt": "¿En qué posición se almacena 17 tras insertar las tres claves del apartado «Localización de registros»?",
+      "options": [
+        "4.",
+        "0.",
+        "3.",
+        "2."
+      ],
+      "answer": "C",
+      "explanation": "Las tres claves producen el índice inicial 2. La clave 12 ocupa esa posición y el sondeo lineal sitúa 17 en la posición libre 3. La clave 22 ocupa después la 4. [Bloque II, tema 3, § 1.10](../bloque-02-tecnologia-basica/tema-03.md#110-conjuntos-diccionarios-y-tablas-hash)."
+    },
+    {
+      "id": 6,
+      "prompt": "Para un array local C11 de enteros `codigos` de cualquier longitud positiva conocida en su declaración (no un parámetro de función), ¿qué expresión calcula su número de elementos sin depender del tamaño en bytes de `int`?",
+      "options": [
+        "`sizeof codigos[0] / sizeof codigos`",
+        "`sizeof codigos / sizeof codigos`",
+        "`sizeof codigos / sizeof codigos[0]`",
+        "`sizeof codigos[0]`"
+      ],
+      "answer": "C",
+      "explanation": "El cociente entre el tamaño del array local y el de uno de sus elementos da su número de elementos. En este contexto, el operando de `sizeof` conserva el tipo array. [Bloque III, tema 2, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#81-concepto-índices-y-almacenamiento) y [Bloque III, tema 2, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#34-operadores-sobre-bits-y-otros-operadores)."
+    },
+    {
+      "id": 7,
+      "prompt": "Al ejecutar el validador C con instrumentación de memoria se detecta una lectura de un bloque dinámico ya liberado. ¿Qué herramienta de instrumentación de GCC y Clang está especializada en detectar este tipo de error?",
+      "options": [
+        "AddressSanitizer.",
+        "ThreadSanitizer.",
+        "UndefinedBehaviorSanitizer.",
+        "LeakSanitizer."
+      ],
+      "answer": "A",
+      "explanation": "AddressSanitizer detecta durante la ejecución los accesos a bloques dinámicos liberados. El informe localiza la operación de memoria que infringe la vida útil del bloque. [Bloque III, tema 2, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#103-corrección-pruebas-y-complejidad)."
+    },
+    {
+      "id": 8,
+      "prompt": "Con una variable `int a = 3;`, ¿qué declaración C++17 crea una referencia lvalue a `a`, de modo que asignar después `r = 7` modifica `a`?",
+      "options": [
+        "`const int& r = a;`",
+        "`int r = a;`",
+        "`int& r = a;`",
+        "`int* r = &a;`"
+      ],
+      "answer": "C",
+      "explanation": "`int& r = a;` vincula r como referencia lvalue al objeto a. Una asignación posterior a r modifica ese mismo entero. [Bloque III, tema 2, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#63-parámetros-por-valor-y-por-referencia)."
+    },
+    {
+      "id": 9,
+      "prompt": "En X2, ¿qué método se ejecuta al llamar a calcular a través de la referencia base?\n\n```cpp\nclass Base {\npublic:\n    virtual int calcular(int n) const {\n        return n;\n    }\n    virtual ~Base() = default;\n};\n\nclass Especial : public Base {\npublic:\n    int calcular(int n) const override {\n        return n + 2;\n    }\n};\n```\n\n```cpp\nEspecial objeto;\nconst Base& referencia = objeto;\nstd::cout << referencia.calcular(10) << '\\n';\n```",
+      "options": [
+        "`Base::calcular`, con resultado 12.",
+        "`Especial::calcular`, con resultado 10.",
+        "`Base::calcular`, con resultado 10.",
+        "`Especial::calcular`, con resultado 12."
+      ],
+      "answer": "D",
+      "explanation": "El método de la clase base es virtual y el objeto efectivo es Especial. La llamada usa la sobrescritura, que suma 2 al argumento 10. [Bloque III, tema 4, § 3.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#35-sobrescritura-overriding-y-polimorfismo-por-subtipos)."
+    },
+    {
+      "id": 10,
+      "prompt": "En el recorrido de una matriz cuadrada de tamaño `n`, ¿cuándo se incrementa `total` con este código C, si `a[i][j]` es un entero?\n\n```c\nif (i == j && a[i][j] > 0) {\n    ++total;\n}\n```",
+      "options": [
+        "Al visitar cualquier celda positiva.",
+        "Solo al visitar una celda positiva de la diagonal principal.",
+        "Solo al visitar una celda positiva de la diagonal secundaria.",
+        "Al visitar toda la diagonal principal, incluso con valores nulos o negativos."
+      ],
+      "answer": "B",
+      "explanation": "En la diagonal principal, los índices de fila y columna coinciden. El incremento exige además que el elemento de esa posición sea estrictamente positivo. [Bloque III, tema 2, § 8.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#84-matrices-y-arrays-multidimensionales) y [Bloque III, tema 2, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#32-operadores-relacionales-y-lógicos)."
+    },
+    {
+      "id": 11,
+      "prompt": "El importador intenta convertir un código no numérico en Java. ¿Qué secuencia muestra J1?\n\n```java\ntry {\n    System.out.print(\"A\");\n    Integer.parseInt(\"x\");\n    System.out.print(\"B\");\n} catch (NumberFormatException e) {\n    System.out.print(\"C\");\n} finally {\n    System.out.print(\"F\");\n}\n```",
+      "options": [
+        "`AC`.",
+        "`ABF`.",
+        "`ACF`.",
+        "`ABC`."
+      ],
+      "answer": "C",
+      "explanation": "Se imprime A y la conversión de x lanza `NumberFormatException` antes de imprimir B. El manejador imprime C y el bloque `finally` imprime F. [Bloque III, tema 2, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-02.md#25-tipado-conversiones-y-referencias) y [Bloque III, tema 5, § 1.3](../bloque-03-desarrollo-de-sistemas/tema-05.md#13-particularidades-del-lenguaje)."
+    },
+    {
+      "id": 12,
+      "prompt": "En J2, ¿qué declaración de tipo permite leer un elemento como Number de la lista de Integer sin permitir añadir un Integer no nulo a través de esa referencia?\n\n```java\nList<Integer> codigos = List.of(10, 20, 30);\n```",
+      "options": [
+        "`List<? extends Number>`.",
+        "`List<? super Integer>`.",
+        "`List<Number>`.",
+        "`List<Object>`."
+      ],
+      "answer": "A",
+      "explanation": "El límite superior Number permite leer un elemento como Number. El tipo concreto de elemento sigue siendo desconocido a través de esa referencia, de modo que no se le puede añadir un Integer no nulo. [Bloque III, tema 5, § 1.4](../bloque-03-desarrollo-de-sistemas/tema-05.md#14-colecciones-genéricos-y-stream)."
+    },
+    {
+      "id": 13,
+      "prompt": "Con `Map<String, Integer> mapa = new HashMap<>();`, ¿qué instrucción Java asocia el valor 20 a la clave `A`, sustituyendo su valor si ya existe?",
+      "options": [
+        "`mapa.putIfAbsent(\"A\", 20);`",
+        "`mapa.put(\"A\", 20);`",
+        "`mapa.replace(\"A\", 20);`",
+        "`mapa.getOrDefault(\"A\", 20);`"
+      ],
+      "answer": "B",
+      "explanation": "`put` asigna a una clave el valor indicado. Si el mapa ya contiene la clave A, sustituye el valor anterior por 20. [Bloque III, tema 5, § 1.4](../bloque-03-desarrollo-de-sistemas/tema-05.md#14-colecciones-genéricos-y-stream)."
+    },
+    {
+      "id": 14,
+      "prompt": "Con una lista Python `a` de enteros, ¿qué asignación crea una lista nueva con los mismos elementos, de modo que sustituir `a[0]` no modifique `b[0]`?",
+      "options": [
+        "`b = a.sort()`",
+        "`b = a`",
+        "`b = [a]`",
+        "`b = a[:]`"
+      ],
+      "answer": "D",
+      "explanation": "La rebanada completa construye una lista distinta con los mismos elementos. Reasignar el elemento de índice 0 de a no cambia la posición correspondiente de b. [Bloque III, tema 2, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#81-concepto-índices-y-almacenamiento)."
+    },
+    {
+      "id": 15,
+      "prompt": "En el cálculo de un indicador de control, ¿qué valor muestra P2?\n\n```python\ntotal = 0\nfor i in range(1, 6, 2):\n    total += i + 1\nprint(total)\n```",
+      "options": [
+        "9.",
+        "12.",
+        "6.",
+        "15."
+      ],
+      "answer": "B",
+      "explanation": "El paso 2 produce los valores 1, 3 y 5 y excluye el límite 6. El acumulador suma 2, 4 y 6. [Bloque III, tema 2, § 5.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#54-bucle-para-recorrido-controlado)."
+    },
+    {
+      "id": 16,
+      "prompt": "Dadas dos listas Python `a` y `b` de enteros de igual longitud, ¿qué expresión crea, para cualquier longitud, una lista con la suma de los elementos que ocupan la misma posición?",
+      "options": [
+        "`[x + y for x, y in enumerate(a)]`",
+        "`[x + y for x in a for y in b]`",
+        "`[x for x in zip(a, b)]`",
+        "`[x + y for x, y in zip(a, b)]`"
+      ],
+      "answer": "D",
+      "explanation": "`zip` empareja elementos por posición y la comprensión construye una lista con la suma de cada par. Como ambas entradas tienen la misma longitud, se utiliza cada elemento una vez. [Bloque III, tema 2, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#81-concepto-índices-y-almacenamiento)."
+    },
+    {
+      "id": 17,
+      "prompt": "El equipo quiere inspeccionar `indice` justo antes de acceder al array del componente C, con un punto de interrupción. ¿Qué herramienta debe usar?",
+      "options": [
+        "GDB.",
+        "GNU Make.",
+        "Doxygen.",
+        "GNU `ar`."
+      ],
+      "answer": "A",
+      "explanation": "GDB permite detener la ejecución antes de la instrucción que accede al array y consultar el valor actual de la variable indice. [Bloque III, tema 2, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#103-corrección-pruebas-y-complejidad)."
+    },
+    {
+      "id": 18,
+      "prompt": "Según el diagrama del algoritmo A1, ¿qué valor se devuelve para el vector [4, 1, 3, 2] y objetivo 3?",
+      "options": [
+        "-1.",
+        "1.",
+        "2.",
+        "3."
+      ],
+      "answer": "C",
+      "explanation": "La búsqueda compara sucesivamente 4, 1 y 3. La primera coincidencia se encuentra en el índice 2, contando desde cero. [Bloque III, tema 2, § 8.5](../bloque-03-desarrollo-de-sistemas/tema-02.md#85-búsqueda-secuencial)."
+    },
+    {
+      "id": 19,
+      "prompt": "¿Qué modificación previene el acceso fuera del array en el fragmento C5 cuando indice procede de una entrada externa?\n\n```c\nint datos[] = {10, 20, 30, 40};\nint longitud = 4;\nint indice = obtener_indice();\n```",
+      "options": [
+        "`if (indice < longitud)` antes del acceso.",
+        "`if (indice <= longitud)` antes del acceso.",
+        "`if (indice >= 0 && indice < longitud)` antes del acceso.",
+        "`if (indice >= 0 && indice <= longitud)` antes del acceso."
+      ],
+      "answer": "C",
+      "explanation": "La primera comparación descarta índices negativos y la segunda excluye la longitud y todos los valores superiores. La condición debe cumplirse antes de acceder al array. [Bloque III, tema 2, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#81-concepto-índices-y-almacenamiento) y [Bloque III, tema 2, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#32-operadores-relacionales-y-lógicos)."
+    },
+    {
+      "id": 20,
+      "prompt": "Se añade una prueba de límites de A1 con un vector vacío, y otra con el objetivo repetido en `[3, 8, 3]`. Buscando `3` en ambos casos, ¿qué par de resultados debe esperarse según el diagrama?",
+      "options": [
+        "`0` y `2`.",
+        "`−1` y `2`.",
+        "`0` y `0`.",
+        "`−1` y `0`."
+      ],
+      "answer": "D",
+      "explanation": "El vector vacío termina sin coincidencias y devuelve −1. En el vector con repeticiones, el primer elemento ya coincide y el algoritmo devuelve 0. [Bloque III, tema 2, § 8.5](../bloque-03-desarrollo-de-sistemas/tema-02.md#85-búsqueda-secuencial)."
+    }
+  ]
+}

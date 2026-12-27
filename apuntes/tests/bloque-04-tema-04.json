@@ -1,0 +1,1386 @@
+{
+  "id": "IV.4",
+  "title": "Administración de redes de área local. Gestión de usuarios. Gestión de dispositivos. Monitorización y control de tráfico.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "Una búsqueda de Active Directory debe abarcar objetos de todo el bosque mediante una réplica parcial de atributos de otros dominios. El componente que facilita esa búsqueda es:",
+      "options": [
+        "Servidor DHCP.",
+        "GPO.",
+        "Catálogo global.",
+        "RID Master."
+      ],
+      "answer": "C",
+      "explanation": "El catálogo global permite buscar objetos de todo el bosque. Conserva una réplica completa de su dominio y una réplica parcial de atributos de los demás dominios. [Microsoft Learn, catálogo global](https://learn.microsoft.com/en-us/windows/win32/ad/global-catalog) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 2,
+      "prompt": "En un dominio de Active Directory se diagnostican problemas de sincronización horaria y de propagación de cambios de contraseña. El rol FSMO relacionado con ambas funciones y con la compatibilidad es:",
+      "options": [
+        "Schema Master.",
+        "RID Master.",
+        "PDC Emulator.",
+        "Domain Naming Master."
+      ],
+      "answer": "C",
+      "explanation": "PDC Emulator interviene en la sincronización de hora del dominio y da tratamiento preferente a cambios de contraseña. También cumple funciones históricas de compatibilidad. [Microsoft Learn, roles FSMO](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-fsmo-roles) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 3,
+      "prompt": "Una búsqueda LDAP debe devolver solo las entradas situadas inmediatamente por debajo de la base, sin incluir la propia base ni niveles más profundos. Indique el ámbito:",
+      "options": [
+        "`sub`",
+        "`all`",
+        "`base`",
+        "`one`"
+      ],
+      "answer": "D",
+      "explanation": "El ámbito `one` de una búsqueda LDAP devuelve solo los hijos inmediatos de la entrada base. Los niveles inferiores quedan fuera de ese ámbito. [RFC 4511](https://www.rfc-editor.org/rfc/rfc4511.html) · [Bloque IV, tema 4, § 3.4](../bloque-04-sistemas-y-comunicaciones/tema-04.md#34-directorios-ldap)."
+    },
+    {
+      "id": 4,
+      "prompt": "¿Cuántos bits ocupa DSCP en la cabecera IP?",
+      "options": [
+        "3.",
+        "4.",
+        "6.",
+        "8."
+      ],
+      "answer": "C",
+      "explanation": "DSCP ocupa seis bits del campo de servicios diferenciados de la cabecera IP. Los dos bits restantes se utilizan para ECN. [RFC 2474](https://www.rfc-editor.org/rfc/rfc2474.html) · [Bloque IV, tema 4, § 6.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#62-calidad-de-servicio)."
+    },
+    {
+      "id": 5,
+      "prompt": "Los clientes deben localizar un servicio a partir de su nombre y protocolo, con prioridad, peso y puerto publicados en DNS. Seleccione el tipo de registro:",
+      "options": [
+        "MX",
+        "CNAME",
+        "A",
+        "SRV"
+      ],
+      "answer": "D",
+      "explanation": "Un registro SRV publica destinos para un servicio y protocolo. Incluye prioridad, peso, puerto y nombre del servidor. [RFC 2782](https://www.rfc-editor.org/rfc/rfc2782.html) · [Bloque IV, tema 4, § 2.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#22-dns) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 6,
+      "prompt": "¿Qué extensión permite a Nagios ejecutar comprobaciones definidas en equipos remotos?",
+      "options": [
+        "NRPE",
+        "NSS",
+        "NTP",
+        "NDP"
+      ],
+      "answer": "A",
+      "explanation": "Nagios Remote Plugin Executor (NRPE) permite solicitar comprobaciones predefinidas a un equipo remoto gestionado y recoger sus resultados. [Nagios, documentación de NRPE](https://github.com/NagiosEnterprises/nrpe) · [Bloque IV, tema 4, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-04.md#54-plataformas-de-supervisión)."
+    },
+    {
+      "id": 7,
+      "prompt": "Un cliente abre una sesión LDAP y necesita establecer en ella la identidad con la que se autentica. Indique la operación:",
+      "options": [
+        "Bind.",
+        "Modify DN.",
+        "Compare.",
+        "Search."
+      ],
+      "answer": "A",
+      "explanation": "La operación Bind permite al cliente establecer su identidad de autenticación en la sesión LDAP. El servidor aplica a esa identidad sus reglas de acceso. [RFC 4511](https://www.rfc-editor.org/rfc/rfc4511.html) · [Bloque IV, tema 4, § 3.4](../bloque-04-sistemas-y-comunicaciones/tema-04.md#34-directorios-ldap)."
+    },
+    {
+      "id": 8,
+      "prompt": "¿Qué RFC define SMIv2, incluida la macro OBJECT-TYPE?",
+      "options": [
+        "RFC 1157.",
+        "RFC 3414.",
+        "RFC 2578.",
+        "RFC 2819."
+      ],
+      "answer": "C",
+      "explanation": "RFC 2578 define SMIv2, el lenguaje con el que se describe la información de gestión. Incluye `OBJECT-TYPE` para especificar objetos de una MIB. [RFC 2578](https://www.rfc-editor.org/rfc/rfc2578.html) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 9,
+      "prompt": "Un servidor DNS necesita transferir toda una zona y no solo los cambios recientes. El tipo de transferencia que corresponde es:",
+      "options": [
+        "IXFR",
+        "NOTIFY",
+        "UPDATE",
+        "AXFR"
+      ],
+      "answer": "D",
+      "explanation": "AXFR transmite el contenido completo de una zona DNS entre servidores autorizados. Es apropiada cuando el receptor necesita una copia completa. [RFC 5936](https://www.rfc-editor.org/rfc/rfc5936.html) · [Bloque IV, tema 4, § 2.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#22-dns)."
+    },
+    {
+      "id": 10,
+      "prompt": "Para diagnosticar problemas de sincronización de Active Directory se quiere consultar un resumen del estado de replicación de los controladores de dominio. ¿Cuál de estas órdenes debe ejecutarse?",
+      "options": [
+        "`gpresult /r`",
+        "`net user`",
+        "`repadmin /replsummary`",
+        "`gpupdate /force`"
+      ],
+      "answer": "C",
+      "explanation": "`repadmin /replsummary` resume el estado de replicación de los controladores de dominio. Permite detectar participantes con retrasos o errores. [Microsoft Learn, Repadmin /replsummary](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc835092%28v%3Dws.11%29) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services) · [Bloque IV, tema 4, § 7.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#71-herramientas-de-administración)."
+    },
+    {
+      "id": 11,
+      "prompt": "¿Qué siglas identifican el árbol jerárquico de entradas de un directorio LDAP?",
+      "options": [
+        "DN",
+        "DIT",
+        "DSN",
+        "RDN"
+      ],
+      "answer": "B",
+      "explanation": "Directory Information Tree (DIT) es el árbol jerárquico de entradas del directorio. La posición de cada entrada forma parte de su nombre distinguido. [Bloque IV, tema 4, § 3.4](../bloque-04-sistemas-y-comunicaciones/tema-04.md#34-directorios-ldap)."
+    },
+    {
+      "id": 12,
+      "prompt": "Antes de probar una conexión en Linux, conviene saber qué ruta efectiva usaría el núcleo para un destino concreto. La orden que permite consultarla es:",
+      "options": [
+        "`ip link show`",
+        "`ip neigh`",
+        "`ip route get`",
+        "`ip addr show`"
+      ],
+      "answer": "C",
+      "explanation": "`ip route get` consulta la ruta que el núcleo seleccionaría para el destino indicado. La salida puede mostrar la interfaz, el siguiente salto y la dirección de origen elegida. [Manual de ip route](https://man7.org/linux/man-pages/man8/ip-route.8.html) · [Bloque IV, tema 4, § 1.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#13-configuración-ip-de-los-equipos) · [Bloque IV, tema 4, § 7.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#71-herramientas-de-administración)."
+    },
+    {
+      "id": 13,
+      "prompt": "El gestor desea recorrer una rama de la MIB con `GETBULK`, no obtener un único valor. La utilidad de Net-SNMP que realiza ese recorrido es:",
+      "options": [
+        "`snmpwalk`",
+        "`snmpbulkwalk`",
+        "`snmpget`",
+        "`snmptrapd`"
+      ],
+      "answer": "B",
+      "explanation": "`snmpbulkwalk` recorre una rama de la MIB mediante solicitudes GETBULK. Cada solicitud puede recibir varias entradas sucesivas. [Net-SNMP, documentación](https://www.net-snmp.org/docs/) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 14,
+      "prompt": "En una instalación SNMP, un agente envía una notificación a un receptor. Entre los puertos propuestos, seleccione el que suele usar el receptor para escuchar esas notificaciones.",
+      "options": [
+        "161.",
+        "6514.",
+        "1813.",
+        "162."
+      ],
+      "answer": "D",
+      "explanation": "UDP 162 es el puerto habitual en el que escucha el receptor de notificaciones SNMP. Por ese canal puede recibir Trap o Inform. [RFC 3417](https://www.rfc-editor.org/rfc/rfc3417.html) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 15,
+      "prompt": "¿Qué protocolo de gestión estructurada de configuración especifica RFC 6241?",
+      "options": [
+        "SNMP",
+        "RMON",
+        "RESTCONF",
+        "NETCONF"
+      ],
+      "answer": "D",
+      "explanation": "NETCONF está definido en RFC 6241. Usa operaciones estructuradas para consultar y modificar configuraciones de dispositivos. [RFC 6241](https://www.rfc-editor.org/rfc/rfc6241.html) · [Bloque IV, tema 4, § 4.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#42-interfaces-de-administración)."
+    },
+    {
+      "id": 16,
+      "prompt": "Un administrador de AD DS necesita aplicar una política granular de contraseñas. Indique los tipos de objetos a los que puede asignarla directamente.",
+      "options": [
+        "Grupos universales de seguridad y objetos de sitio.",
+        "Usuarios y grupos globales de seguridad.",
+        "Unidades organizativas y grupos locales de dominio.",
+        "Cuentas de equipo y objetos de dominio."
+      ],
+      "answer": "B",
+      "explanation": "Una política de contraseña granular se puede asignar directamente a objetos de usuario y a grupos globales de seguridad del dominio. [Microsoft Learn, políticas de contraseña granulares](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/adac/fine-grained-password-policies) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 17,
+      "prompt": "Una aplicación de gestión SNMP necesita obtener varios sucesores lexicográficos en una sola petición. Indique la operación adecuada:",
+      "options": [
+        "SET",
+        "GETNEXT",
+        "GETBULK",
+        "REPORT"
+      ],
+      "answer": "C",
+      "explanation": "GETBULK permite solicitar varios sucesores en el orden lexicográfico de los OID. Reduce el número de peticiones al recorrer tablas o ramas de una MIB. [RFC 3416](https://www.rfc-editor.org/rfc/rfc3416.html) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 18,
+      "prompt": "Un administrador quiere identificar el objeto de política granular que resulta aplicable a un usuario de AD DS. El atributo calculado que lo identifica es:",
+      "options": [
+        "`userAccountControl`",
+        "`msDS-PasswordSettingsPrecedence`",
+        "`objectSid`",
+        "`msDS-ResultantPSO`"
+      ],
+      "answer": "D",
+      "explanation": "`msDS-ResultantPSO` es un atributo calculado que identifica el objeto de política granular resultante para un usuario de AD DS. [Microsoft, cálculo de msDS-ResultantPSO](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-adts/ad735d45-ba6a-42fc-a41c-e91ced8e72d9) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 19,
+      "prompt": "En Active Directory, un equipo va a asignar permisos de acuerdo con AGDLP. Señale la secuencia correcta desde las cuentas hasta los permisos:",
+      "options": [
+        "Cuentas, grupos locales de dominio, grupos globales, permisos.",
+        "Cuentas, GPO, grupos universales, permisos.",
+        "Cuentas, grupos universales, dominios, permisos.",
+        "Cuentas, grupos globales, grupos locales de dominio, permisos."
+      ],
+      "answer": "D",
+      "explanation": "AGDLP incorpora las cuentas a grupos globales y estos a grupos locales de dominio. Los permisos se asignan a esos grupos locales de dominio. [Microsoft Learn, grupos de seguridad de Active Directory](https://learn.microsoft.com/en-us/windows/security/identity-protection/access-control/active-directory-security-groups) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 20,
+      "prompt": "¿Qué sufijo identifica habitualmente la instancia de un objeto escalar SNMP?",
+      "options": [
+        "`.1`",
+        "`.255`",
+        "`.128`",
+        "`.0`"
+      ],
+      "answer": "D",
+      "explanation": "El sufijo `.0` identifica la instancia única de un objeto escalar una vez añadido a su OID. Las instancias de una tabla se identifican mediante sus índices. [RFC 2578](https://www.rfc-editor.org/rfc/rfc2578.html) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 21,
+      "prompt": "Un cliente DHCPv4 recibe una dirección, pero también necesita conocer los routers predeterminados que debe utilizar. El número de la opción que transporta esa información es:",
+      "options": [
+        "1.",
+        "6.",
+        "51.",
+        "3."
+      ],
+      "answer": "D",
+      "explanation": "La opción 3 de DHCPv4 proporciona una lista de routers para la subred del cliente. El equipo puede utilizar esa información para configurar su salida hacia otras redes. [RFC 2132](https://www.rfc-editor.org/rfc/rfc2132.html) · [Bloque IV, tema 4, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#21-dhcp)."
+    },
+    {
+      "id": 22,
+      "prompt": "¿Qué tres participantes distingue el control de acceso basado en puerto IEEE 802.1X?",
+      "options": [
+        "Suplicante, autenticador y servidor de autenticación.",
+        "Agente, gestor y MIB.",
+        "Cliente, relay y servidor DHCP.",
+        "Resolver, servidor recursivo y autoritativo."
+      ],
+      "answer": "A",
+      "explanation": "En 802.1X, el suplicante solicita acceso, el autenticador controla el puerto y el servidor de autenticación participa en la decisión de acceso. [IEEE 802.1, control de acceso basado en puerto](https://1.ieee802.org/security/802-1x/) · [Bloque IV, tema 4, § 3.5](../bloque-04-sistemas-y-comunicaciones/tema-04.md#35-control-de-acceso-a-la-red)."
+    },
+    {
+      "id": 23,
+      "prompt": "La consulta de `ldapsearch` no debe continuar si falla la negociación de StartTLS. Seleccione la opción que exige que esa negociación tenga éxito:",
+      "options": [
+        "`-W`",
+        "`-b`",
+        "`-x`",
+        "`-ZZ`"
+      ],
+      "answer": "D",
+      "explanation": "En `ldapsearch`, `-ZZ` exige que la operación StartTLS tenga éxito. Si la negociación falla, la utilidad no prosigue con la consulta. [OpenLDAP, manual de ldapsearch](https://www.openldap.org/software/man.cgi?query=ldapsearch) · [Bloque IV, tema 4, § 3.4](../bloque-04-sistemas-y-comunicaciones/tema-04.md#34-directorios-ldap)."
+    },
+    {
+      "id": 24,
+      "prompt": "¿Qué reglas de codificación de ASN.1 utiliza LDAPv3 para sus mensajes?",
+      "options": [
+        "YAML",
+        "JSON",
+        "BER",
+        "XDR"
+      ],
+      "answer": "C",
+      "explanation": "LDAPv3 codifica sus mensajes con las reglas básicas BER de ASN.1, sujetas a las restricciones que indica el protocolo. [RFC 4511](https://www.rfc-editor.org/rfc/rfc4511.html) · [Bloque IV, tema 4, § 3.4](../bloque-04-sistemas-y-comunicaciones/tema-04.md#34-directorios-ldap)."
+    },
+    {
+      "id": 25,
+      "prompt": "¿Qué puerto UDP utiliza habitualmente un agente SNMP para recibir consultas del gestor?",
+      "options": [
+        "123.",
+        "162.",
+        "161.",
+        "514."
+      ],
+      "answer": "C",
+      "explanation": "El agente SNMP recibe normalmente peticiones del gestor en UDP 161. [RFC 3417](https://www.rfc-editor.org/rfc/rfc3417.html) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 26,
+      "prompt": "En RMON1 se configura el muestreo periódico de una variable y se definen umbrales superior e inferior. Indique el grupo que evalúa si se han cruzado esos umbrales.",
+      "options": [
+        "Hosts.",
+        "Matrix.",
+        "Alarm.",
+        "Statistics."
+      ],
+      "answer": "C",
+      "explanation": "El grupo Alarm de RMON1 toma muestras de una variable y comprueba su cruce de umbrales configurados. Puede desencadenar un evento cuando se cumplen las condiciones. [RFC 2819](https://www.rfc-editor.org/rfc/rfc2819.html) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 27,
+      "prompt": "Se quiere que un switch valide los mensajes ARP consultando asociaciones fiables, como las obtenidas mediante DHCP snooping. El mecanismo adecuado es:",
+      "options": [
+        "Dynamic ARP Inspection.",
+        "DHCP relay.",
+        "STP.",
+        "LACP."
+      ],
+      "answer": "A",
+      "explanation": "Dynamic ARP Inspection comprueba mensajes ARP frente a asociaciones de direcciones consideradas fiables, como la tabla creada por DHCP snooping. [Cisco, Dynamic ARP Inspection](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/sec-crypto/fhs-sisf/fhs-and-sisf-configuration-guide/dynamic-arp-inspection.html) · [Bloque IV, tema 4, § 4.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#43-administración-de-switches)."
+    },
+    {
+      "id": 28,
+      "prompt": "Con el módulo ActiveDirectory, una técnica necesita consultar los atributos de una cuenta de usuario del dominio a partir de su identidad. ¿Qué cmdlet consulta el objeto de usuario?",
+      "options": [
+        "`Get-ADComputer`.",
+        "`Get-ADGroup`.",
+        "`Get-ADUser`.",
+        "`Get-ADUserResultantPasswordPolicy`."
+      ],
+      "answer": "C",
+      "explanation": "`Get-ADUser` recupera objetos de usuario. Para conocer la directiva de contraseña granular resultante se usa `Get-ADUserResultantPasswordPolicy`. [Microsoft Learn, Get-ADUser](https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-aduser) · [Bloque IV, tema 4, § 3.2.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#322-grupos-y-políticas)."
+    },
+    {
+      "id": 29,
+      "prompt": "¿Qué algoritmo de privacidad especifica RFC 3826 para SNMP USM?",
+      "options": [
+        "AES-128 en modo CFB.",
+        "RSA en modo OAEP.",
+        "SHA-256.",
+        "AES-256 en modo GCM."
+      ],
+      "answer": "A",
+      "explanation": "RFC 3826 define para USM un protocolo de privacidad basado en AES con clave de 128 bits en modo CFB. [RFC 3826](https://www.rfc-editor.org/rfc/rfc3826.html) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 30,
+      "prompt": "Una oficina remota de una organización necesita disponer de un controlador de dominio local, pero no se quiere mantener en ella una copia del directorio que admita las operaciones normales de escritura. Seleccione la modalidad adecuada.",
+      "options": [
+        "PDC Emulator",
+        "RWDC",
+        "RODC",
+        "GC"
+      ],
+      "answer": "C",
+      "explanation": "Un RODC mantiene una copia de solo lectura de los datos del directorio. Los cambios se realizan en controladores de dominio escribibles. [Microsoft Learn, instalación de un RODC](https://learn.microsoft.com/en-us/windows/win32/ad/rodc-and-active-directory-schema) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 31,
+      "prompt": "¿Qué versión de SNMP incorporó GETBULK y contadores de 64 bits, manteniendo comunidades en su variante c?",
+      "options": [
+        "SNMPv4.",
+        "SNMPv2c.",
+        "SNMPv3.",
+        "SNMPv1."
+      ],
+      "answer": "B",
+      "explanation": "SNMPv2 incorporó GETBULK y Counter64. La variante SNMPv2c conserva el modelo de comunidades para la administración de mensajes. [RFC 1901](https://www.rfc-editor.org/rfc/rfc1901.html) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 32,
+      "prompt": "¿Qué nivel de severidad syslog representa Emergency?",
+      "options": [
+        "1.",
+        "7.",
+        "0.",
+        "3."
+      ],
+      "answer": "C",
+      "explanation": "Emergency corresponde a la severidad 0 de syslog. Es el nivel más alto de alarma de la escala. [RFC 5424](https://www.rfc-editor.org/rfc/rfc5424.html) · [Bloque IV, tema 4, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#53-registros-y-telemetría)."
+    },
+    {
+      "id": 33,
+      "prompt": "Cuando el tráfico supera la tasa fijada, se descarta o remarca el exceso en vez de retenerlo en una cola. ¿Cómo se denomina esta técnica de QoS?",
+      "options": [
+        "Link aggregation.",
+        "DNS caching.",
+        "Traffic policing.",
+        "Traffic shaping."
+      ],
+      "answer": "C",
+      "explanation": "El policing compara el tráfico con la tasa permitida y aplica al exceso acciones como descarte o remarcado. [Cisco, policing y shaping](https://www.cisco.com/c/en/us/support/docs/quality-of-service-qos/qos-policing/19645-policevsshape.html) · [Bloque IV, tema 4, § 6.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#62-calidad-de-servicio)."
+    },
+    {
+      "id": 34,
+      "prompt": "¿Cuántos roles FSMO existen por bosque y por dominio, respectivamente?",
+      "options": [
+        "1 y 4.",
+        "2 y 3.",
+        "5 y 0.",
+        "3 y 2."
+      ],
+      "answer": "B",
+      "explanation": "Cada bosque tiene dos roles FSMO de alcance forestal. Cada dominio tiene otros tres roles con alcance limitado a ese dominio. [Microsoft Learn, roles FSMO](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-fsmo-roles) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 35,
+      "prompt": "¿Qué siglas identifican la gestión centralizada de espacios de direccionamiento IP?",
+      "options": [
+        "IPFIX",
+        "RMON",
+        "IPsec",
+        "IPAM"
+      ],
+      "answer": "D",
+      "explanation": "IPAM significa gestión de direcciones IP. Centraliza el inventario y la administración de rangos, asignaciones y uso del espacio de direcciones. [Microsoft Learn, IP Address Management](https://learn.microsoft.com/en-us/windows-server/networking/technologies/ipam/ipam-top) · [Bloque IV, tema 4, § 1.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#11-funciones-de-administración) · [Bloque IV, tema 4, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#21-dhcp)."
+    },
+    {
+      "id": 36,
+      "prompt": "Dos flujos muestran un retardo medio parecido, pero el retardo de los paquetes varía mucho más en uno de ellos. El indicador que mide esa variación es:",
+      "options": [
+        "Jitter.",
+        "Goodput.",
+        "Disponibilidad.",
+        "RTT."
+      ],
+      "answer": "A",
+      "explanation": "El jitter mide la variabilidad del retardo entre paquetes. Dos flujos pueden tener el mismo retardo medio y una variación muy distinta. [RFC 3393](https://www.rfc-editor.org/rfc/rfc3393.html) · [Bloque IV, tema 4, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#51-indicadores-y-métodos) · [Bloque IV, tema 4, § 6.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#62-calidad-de-servicio)."
+    },
+    {
+      "id": 37,
+      "prompt": "En Active Directory, un mismo parámetro tiene valores incompatibles en directivas local, de sitio, de dominio y de unidad organizativa. ¿En qué orden se procesan habitualmente si no hay excepciones de herencia ni vínculos forzados?",
+      "options": [
+        "Local, sitio, dominio, unidad organizativa.",
+        "Local, dominio, sitio, unidad organizativa.",
+        "Sitio, local, unidad organizativa, dominio.",
+        "Dominio, sitio, local, unidad organizativa."
+      ],
+      "answer": "A",
+      "explanation": "El orden LSDOU procesa primero la directiva local, seguida de las de sitio, dominio y unidad organizativa. En condiciones ordinarias, la última directiva aplicable prevalece en caso de conflicto. [Bloque IV, tema 4, § 3.2.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#322-grupos-y-políticas)."
+    },
+    {
+      "id": 38,
+      "prompt": "Antes de modificar el esquema de todo un bosque de Active Directory debe identificarse el rol FSMO que controla esos cambios. Indique cuál:",
+      "options": [
+        "Infrastructure Master.",
+        "Schema Master.",
+        "Domain Naming Master.",
+        "RID Master."
+      ],
+      "answer": "B",
+      "explanation": "Schema Master controla las modificaciones del esquema común de Active Directory. Existe un titular de ese rol por bosque. [Microsoft Learn, roles FSMO](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-fsmo-roles) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 39,
+      "prompt": "¿Qué protocolo permite a un agente SNMP principal delegar instrumentación en subagentes?",
+      "options": [
+        "IPFIX",
+        "CMOT",
+        "AgentX",
+        "RMON2"
+      ],
+      "answer": "C",
+      "explanation": "AgentX define cómo un agente SNMP principal se comunica con subagentes a los que delega partes de la instrumentación de la MIB. [RFC 2741](https://www.rfc-editor.org/rfc/rfc2741.html) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 40,
+      "prompt": "¿Qué mecanismo Linux proporciona módulos de autenticación y gestión de sesiones para aplicaciones compatibles?",
+      "options": [
+        "NTP",
+        "PAM",
+        "NSS",
+        "DNSSEC"
+      ],
+      "answer": "B",
+      "explanation": "PAM organiza la autenticación, las comprobaciones de cuenta y la gestión de sesiones en módulos configurables para las aplicaciones compatibles. [Linux-PAM, documentación](https://linux-pam.org/Linux-PAM-html/) · [Bloque IV, tema 4, § 3.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#33-gestión-de-identidades-en-linux)."
+    },
+    {
+      "id": 41,
+      "prompt": "Para respetar una tasa de salida, un equipo retiene temporalmente en cola el tráfico excedente en lugar de descartarlo de inmediato. Esta técnica de QoS es:",
+      "options": [
+        "Packet capture.",
+        "Port mirroring.",
+        "Traffic policing.",
+        "Traffic shaping."
+      ],
+      "answer": "D",
+      "explanation": "El shaping regula la tasa de salida reteniendo temporalmente paquetes en una cola. La salida se espacia de acuerdo con la tasa configurada. [Cisco, policing y shaping](https://www.cisco.com/c/en/us/support/docs/quality-of-service-qos/qos-policing/19645-policevsshape.html) · [Bloque IV, tema 4, § 6.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#62-calidad-de-servicio)."
+    },
+    {
+      "id": 42,
+      "prompt": "Para comprobar la versión de una zona DNS se necesita su número de serie, que forma parte de sus datos administrativos. El registro donde figura es:",
+      "options": [
+        "PTR",
+        "NS",
+        "SRV",
+        "SOA"
+      ],
+      "answer": "D",
+      "explanation": "El registro SOA guarda los datos administrativos de la zona, incluido su número de serie. Las réplicas lo consultan para determinar si deben actualizarse. [RFC 1035](https://www.rfc-editor.org/rfc/rfc1035.html) · [Bloque IV, tema 4, § 2.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#22-dns)."
+    },
+    {
+      "id": 43,
+      "prompt": "Durante una captura con `tcpdump`, se quieren ver tanto las direcciones como los puertos en formato numérico. Seleccione la opción apropiada:",
+      "options": [
+        "`-vv`",
+        "`-nn`",
+        "`-e`",
+        "`-c`"
+      ],
+      "answer": "B",
+      "explanation": "La opción `-nn` de `tcpdump` presenta las direcciones y los puertos en forma numérica, evitando su conversión en nombres durante la visualización. [Manual de tcpdump](https://www.tcpdump.org/manpages/tcpdump.1.html) · [Bloque IV, tema 4, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#61-captura-y-diagnóstico)."
+    },
+    {
+      "id": 44,
+      "prompt": "Una organización necesita agrupar varios dominios de AD DS bajo un esquema común y una misma frontera de seguridad. Identifique la estructura que ofrece ambas propiedades.",
+      "options": [
+        "Bosque.",
+        "Árbol.",
+        "Sitio.",
+        "Unidad organizativa."
+      ],
+      "answer": "A",
+      "explanation": "El bosque agrupa dominios de AD DS que comparten un esquema y una configuración. Es la frontera de seguridad del directorio. [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 45,
+      "prompt": "¿Qué producto proporciona funcionalidades de centralita telefónica IP (PBX)?",
+      "options": [
+        "BIND.",
+        "Asterisk.",
+        "Kea.",
+        "Unbound."
+      ],
+      "answer": "B",
+      "explanation": "Asterisk es una plataforma para construir una centralita telefónica IP y prestar funciones como extensiones, llamadas y buzón de voz. [Proyecto Asterisk, documentación](https://docs.asterisk.org/) · [Bloque IV, tema 4, § 2.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#23-otros-servicios-de-infraestructura)."
+    },
+    {
+      "id": 46,
+      "prompt": "¿Qué tipo SMIv2 representa tiempo en centésimas de segundo?",
+      "options": [
+        "TimeTicks",
+        "Gauge32",
+        "Counter64",
+        "Integer32"
+      ],
+      "answer": "A",
+      "explanation": "TimeTicks representa intervalos en centésimas de segundo. El objeto que lo utiliza determina entre qué instantes se mide el tiempo. [RFC 2578](https://www.rfc-editor.org/rfc/rfc2578.html) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 47,
+      "prompt": "¿Qué modelo de SNMPv3 define mecanismos de autenticación y privacidad basados en usuarios?",
+      "options": [
+        "RMON",
+        "SMI",
+        "USM",
+        "VACM"
+      ],
+      "answer": "C",
+      "explanation": "User-based Security Model (USM) define los mecanismos de autenticación y privacidad de SNMPv3 basados en usuarios. [RFC 3414](https://www.rfc-editor.org/rfc/rfc3414.html) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 48,
+      "prompt": "Dos enlaces físicos entre conmutadores Cisco IOS deberían formar un único EtherChannel. ¿Qué comando resume los grupos de agregación e indica qué interfaces participan en ellos?",
+      "options": [
+        "`show etherchannel summary`.",
+        "`show interfaces trunk`.",
+        "`show spanning-tree`.",
+        "`show mac address-table`."
+      ],
+      "answer": "A",
+      "explanation": "`show etherchannel summary` muestra los canales lógicos, su estado y los puertos miembros. Las demás consultas muestran enlaces troncales, STP o aprendizaje de direcciones MAC. [Bloque IV, tema 4, § 4.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#43-administración-de-switches)."
+    },
+    {
+      "id": 49,
+      "prompt": "El administrador de SNMPv3 debe restringir qué objetos MIB pueden consultar los distintos grupos de usuarios. Seleccione el modelo que define ese control de acceso por vistas.",
+      "options": [
+        "AgentX",
+        "SMIv2",
+        "USM",
+        "VACM"
+      ],
+      "answer": "D",
+      "explanation": "View-based Access Control Model (VACM) determina qué partes de la MIB puede consultar o modificar cada identidad en un contexto dado. [RFC 3415](https://www.rfc-editor.org/rfc/rfc3415.html) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 50,
+      "prompt": "¿Qué estándar IETF define la exportación de información de flujos IP mediante RFC 7011?",
+      "options": [
+        "IPFIX",
+        "LLDP",
+        "NETCONF",
+        "RMON"
+      ],
+      "answer": "A",
+      "explanation": "RFC 7011 especifica IPFIX, el protocolo para exportar registros con información sobre flujos IP desde un dispositivo hacia un colector. [RFC 7011](https://www.rfc-editor.org/rfc/rfc7011.html) · [Bloque IV, tema 4, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#53-registros-y-telemetría)."
+    },
+    {
+      "id": 51,
+      "prompt": "Al dar de alta una entrada LDAP, el servidor valida qué atributos son obligatorios y cuáles puede incluir. Señale el elemento de la entrada que determina esas reglas.",
+      "options": [
+        "`cn`",
+        "`dc`",
+        "`objectClass`",
+        "`ou`"
+      ],
+      "answer": "C",
+      "explanation": "`objectClass` declara las clases a las que pertenece la entrada. El esquema de LDAP determina los atributos que esas clases requieren o permiten. [RFC 4512](https://www.rfc-editor.org/rfc/rfc4512.html) · [Bloque IV, tema 4, § 3.4](../bloque-04-sistemas-y-comunicaciones/tema-04.md#34-directorios-ldap)."
+    },
+    {
+      "id": 52,
+      "prompt": "En una red conmutada solo se confía en los puertos que conectan con los servidores DHCP legítimos y se quiere filtrar los mensajes según esa condición. Seleccione el mecanismo de protección.",
+      "options": [
+        "DHCP snooping.",
+        "SPAN.",
+        "Port mirroring.",
+        "Dynamic ARP Inspection."
+      ],
+      "answer": "A",
+      "explanation": "DHCP snooping clasifica puertos del switch por su nivel de confianza y filtra mensajes DHCP en función de esa clasificación. [Cisco, Dynamic ARP Inspection y DHCP snooping](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/sec-crypto/fhs-sisf/fhs-and-sisf-configuration-guide/dynamic-arp-inspection.html) · [Bloque IV, tema 4, § 4.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#43-administración-de-switches)."
+    },
+    {
+      "id": 53,
+      "prompt": "Para representar en texto entradas de un directorio LDAP y cambios sobre ellas, el formato habitual es:",
+      "options": [
+        "LDIF",
+        "PCAP",
+        "LDF",
+        "DSML"
+      ],
+      "answer": "A",
+      "explanation": "LDIF representa en texto tanto entradas de un directorio LDAP como cambios que se quieren aplicar sobre ellas. [RFC 2849](https://www.rfc-editor.org/rfc/rfc2849.html) · [Bloque IV, tema 4, § 3.4](../bloque-04-sistemas-y-comunicaciones/tema-04.md#34-directorios-ldap)."
+    },
+    {
+      "id": 54,
+      "prompt": "¿Qué lenguaje permite modelar datos de configuración y estado en NETCONF y RESTCONF?",
+      "options": [
+        "ASN.1 BER",
+        "LDIF",
+        "YANG",
+        "PCAP"
+      ],
+      "answer": "C",
+      "explanation": "YANG modela estructuras de datos de configuración, estado, operaciones y notificaciones. NETCONF y RESTCONF pueden utilizar esos modelos. [RFC 7950](https://www.rfc-editor.org/rfc/rfc7950.html) · [Bloque IV, tema 4, § 4.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#42-interfaces-de-administración)."
+    },
+    {
+      "id": 55,
+      "prompt": "El tráfico ya está guardado en un archivo. Para leerlo desde `tcpdump`, sin capturar de nuevo, debe seleccionarse la opción:",
+      "options": [
+        "`-n`",
+        "`-c`",
+        "`-r`",
+        "`-w`"
+      ],
+      "answer": "C",
+      "explanation": "`tcpdump -r` lee los paquetes de un archivo de captura ya guardado para su análisis posterior. [Manual de tcpdump](https://www.tcpdump.org/manpages/tcpdump.1.html) · [Bloque IV, tema 4, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#61-captura-y-diagnóstico)."
+    },
+    {
+      "id": 56,
+      "prompt": "¿Qué transporte y puerto utiliza habitualmente NTP?",
+      "options": [
+        "TCP 514.",
+        "UDP 123.",
+        "UDP 161.",
+        "TCP 123."
+      ],
+      "answer": "B",
+      "explanation": "NTP utiliza habitualmente UDP 123 para intercambiar mensajes de sincronización de reloj. [RFC 5905](https://www.rfc-editor.org/rfc/rfc5905.html) · [Bloque IV, tema 4, § 2.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#23-otros-servicios-de-infraestructura)."
+    },
+    {
+      "id": 57,
+      "prompt": "Cuando cae la red de producción se necesita conservar la capacidad de acceder a los equipos de comunicaciones mediante otra infraestructura. Seleccione la modalidad administrativa que proporciona esa separación.",
+      "options": [
+        "In-band.",
+        "Out-of-band.",
+        "Peer-to-peer.",
+        "Multicast."
+      ],
+      "answer": "B",
+      "explanation": "La administración out-of-band usa un canal de gestión separado del que transporta los datos de producción. Puede conservarse operativo si falla la red principal. [Bloque IV, tema 4, § 4.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#42-interfaces-de-administración)."
+    },
+    {
+      "id": 58,
+      "prompt": "¿Qué cmdlet permite consultar la política granular de contraseña resultante de un usuario?",
+      "options": [
+        "`Get-ADGroupMember`",
+        "`Get-GPO`",
+        "`Get-ADUserResultantPasswordPolicy`",
+        "`Get-ADDefaultDomainPasswordPolicy`"
+      ],
+      "answer": "C",
+      "explanation": "`Get-ADUserResultantPasswordPolicy` consulta la política granular efectiva para el usuario especificado. El resultado depende de las asignaciones y precedencias vigentes. [Microsoft Learn, política resultante de contraseña](https://learn.microsoft.com/powershell/module/activedirectory/get-aduserresultantpasswordpolicy) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 59,
+      "prompt": "Un cliente DHCPv4 envía una petición desde su puerto habitual al puerto del servidor. Identifique el par de puertos UDP en el orden servidor, cliente.",
+      "options": [
+        "68 y 67.",
+        "546 y 547.",
+        "547 y 546.",
+        "67 y 68."
+      ],
+      "answer": "D",
+      "explanation": "En DHCPv4, el servidor escucha en UDP 67 y el cliente utiliza UDP 68. En el enunciado se pide el orden servidor, cliente. [RFC 2131](https://www.rfc-editor.org/rfc/rfc2131.html) · [Bloque IV, tema 4, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#21-dhcp)."
+    },
+    {
+      "id": 60,
+      "prompt": "¿Qué operación LDAP permite renombrar o trasladar una entrada dentro de las condiciones admitidas?",
+      "options": [
+        "Compare.",
+        "Modify.",
+        "Abandon.",
+        "Modify DN."
+      ],
+      "answer": "D",
+      "explanation": "Modify DN permite cambiar el nombre relativo de una entrada LDAP y, si el servidor y los permisos lo admiten, cambiar su entrada superior. [RFC 4511](https://www.rfc-editor.org/rfc/rfc4511.html) · [Bloque IV, tema 4, § 3.4](../bloque-04-sistemas-y-comunicaciones/tema-04.md#34-directorios-ldap)."
+    },
+    {
+      "id": 61,
+      "prompt": "Un sistema de monitorización necesita una notificación SNMP cuya recepción se confirme en el nivel de aplicación. Indique el tipo que debe utilizar:",
+      "options": [
+        "TRAP",
+        "INFORM",
+        "SET",
+        "GET"
+      ],
+      "answer": "B",
+      "explanation": "Una notificación INFORM solicita una respuesta de aplicación al receptor. Esa respuesta confirma la recepción en el intercambio SNMP. [RFC 3416](https://www.rfc-editor.org/rfc/rfc3416.html) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 62,
+      "prompt": "¿Qué herramienta está especialmente orientada a la representación histórica de métricas mediante gráficos y RRDTool?",
+      "options": [
+        "Ansible.",
+        "OpenLDAP.",
+        "Cacti.",
+        "Wireshark."
+      ],
+      "answer": "C",
+      "explanation": "Cacti presenta series históricas de métricas en gráficos. Utiliza RRDTool para manejar y representar esos datos. [Proyecto Cacti, documentación](https://github.com/Cacti/cacti) · [Bloque IV, tema 4, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-04.md#54-plataformas-de-supervisión)."
+    },
+    {
+      "id": 63,
+      "prompt": "¿Qué protocolo definido en RFC 8040 permite acceder mediante HTTP a datos modelados con YANG?",
+      "options": [
+        "RESTCONF",
+        "CMIP",
+        "TACACS+",
+        "NETCONF"
+      ],
+      "answer": "A",
+      "explanation": "RFC 8040 define RESTCONF, que ofrece acceso mediante HTTP a datos modelados con YANG. [RFC 8040](https://www.rfc-editor.org/rfc/rfc8040.html) · [Bloque IV, tema 4, § 4.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#42-interfaces-de-administración)."
+    },
+    {
+      "id": 64,
+      "prompt": "¿Qué comando Cisco IOS permite configurar un relay de determinadas difusiones UDP, entre ellas DHCP, en una interfaz de capa 3?",
+      "options": [
+        "`ip dhcp excluded-address`",
+        "`ip name-server`",
+        "`ip helper-address`",
+        "`ip default-gateway`"
+      ],
+      "answer": "C",
+      "explanation": "`ip helper-address` se utiliza en interfaces de capa 3 de Cisco IOS para reenviar determinadas difusiones UDP a un servidor designado, entre ellas DHCP. [Cisco, configuración del relay DHCP](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/ipaddr_dhcp/configuration/15-mt/dhcp-15-mt-book/config-dhcp-relay-agent.html) · [Bloque IV, tema 4, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#21-dhcp) · [Bloque IV, tema 4, § 4.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#42-interfaces-de-administración)."
+    },
+    {
+      "id": 65,
+      "prompt": "¿Qué RFC define el formato moderno estructurado de syslog?",
+      "options": [
+        "RFC 7011.",
+        "RFC 5424.",
+        "RFC 2474.",
+        "RFC 6241."
+      ],
+      "answer": "B",
+      "explanation": "RFC 5424 especifica el formato de syslog con una cabecera y una sección de datos estructurados asociada al mensaje. [RFC 5424](https://www.rfc-editor.org/rfc/rfc5424.html) · [Bloque IV, tema 4, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#53-registros-y-telemetría)."
+    },
+    {
+      "id": 66,
+      "prompt": "Se quiere conservar en un archivo la captura que `tcpdump` está realizando, no leer una ya existente. La opción correspondiente es:",
+      "options": [
+        "`-r`",
+        "`-w`",
+        "`-c`",
+        "`-i`"
+      ],
+      "answer": "B",
+      "explanation": "`tcpdump -w` guarda los paquetes de la captura en un archivo para analizarlos después. [Manual de tcpdump](https://www.tcpdump.org/manpages/tcpdump.1.html) · [Bloque IV, tema 4, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#61-captura-y-diagnóstico)."
+    },
+    {
+      "id": 67,
+      "prompt": "¿Qué rol FSMO se ocupa de actualizar referencias a objetos de otros dominios cuando corresponde?",
+      "options": [
+        "RID Master.",
+        "Infrastructure Master.",
+        "Domain Naming Master.",
+        "Schema Master."
+      ],
+      "answer": "B",
+      "explanation": "Infrastructure Master actualiza, cuando corresponde, las referencias del dominio a objetos de otros dominios. Tiene alcance de dominio. [Microsoft Learn, roles FSMO](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-fsmo-roles) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 68,
+      "prompt": "¿Qué tipo de grupos de Active Directory permite asignar permisos de acceso a recursos?",
+      "options": [
+        "Unidades organizativas.",
+        "Grupos de seguridad.",
+        "Grupos de distribución.",
+        "Sitios."
+      ],
+      "answer": "B",
+      "explanation": "Los grupos de seguridad sirven para conceder permisos sobre recursos a varias identidades en conjunto. AD DS puede incluirlos en las comprobaciones de acceso. [Microsoft Learn, grupos de seguridad de Active Directory](https://learn.microsoft.com/en-us/windows/security/identity-protection/access-control/active-directory-security-groups) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 69,
+      "prompt": "Si un usuario tiene varios PSO directamente aplicados, ¿qué criterio de precedencia se evalúa primero?",
+      "options": [
+        "La fecha de modificación más reciente.",
+        "El mayor valor de msDS-PasswordSettingsPrecedence.",
+        "El menor valor de msDS-PasswordSettingsPrecedence.",
+        "El nombre de objeto en orden alfabético."
+      ],
+      "answer": "C",
+      "explanation": "Cuando un usuario tiene varios PSO directamente aplicados, se prioriza el menor valor numérico de `msDS-PasswordSettingsPrecedence`. [Microsoft, cálculo de msDS-ResultantPSO](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-adts/ad735d45-ba6a-42fc-a41c-e91ced8e72d9) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 70,
+      "prompt": "¿Qué área del modelo FCAPS se encarga de medir y atribuir el uso de recursos de red?",
+      "options": [
+        "Accounting.",
+        "Performance.",
+        "Fault.",
+        "Configuration."
+      ],
+      "answer": "A",
+      "explanation": "En FCAPS, Accounting contabiliza el uso de recursos de red y lo atribuye a sus consumidores para fines de control o imputación. [Bloque IV, tema 4, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#51-indicadores-y-métodos)."
+    },
+    {
+      "id": 71,
+      "prompt": "Una métrica SMIv2 mide el número de conexiones activas y debe representar tanto incrementos como decrementos de ese número, sin signo y dentro de un límite. Seleccione el tipo adecuado.",
+      "options": [
+        "IpAddress",
+        "Counter32",
+        "Gauge32",
+        "Counter64"
+      ],
+      "answer": "C",
+      "explanation": "Gauge32 representa un entero no negativo que puede aumentar o disminuir dentro del intervalo permitido. Es adecuado para magnitudes que suben y bajan en el tiempo. [RFC 2578](https://www.rfc-editor.org/rfc/rfc2578.html) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 72,
+      "prompt": "¿Qué protocolo utiliza habitualmente TCP 49 para AAA de administración de dispositivos de red?",
+      "options": [
+        "Kerberos",
+        "TACACS+",
+        "LDAP",
+        "RADIUS"
+      ],
+      "answer": "B",
+      "explanation": "TACACS+ utiliza habitualmente TCP 49 y se emplea para autenticación, autorización y registro de la administración de dispositivos de red. [RFC 8907](https://www.rfc-editor.org/rfc/rfc8907.html) · [Bloque IV, tema 4, § 3.5](../bloque-04-sistemas-y-comunicaciones/tema-04.md#35-control-de-acceso-a-la-red) · [Bloque IV, tema 4, § 4.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#42-interfaces-de-administración)."
+    },
+    {
+      "id": 73,
+      "prompt": "¿Qué utilidad Net-SNMP traduce nombres simbólicos de objetos a OID numéricos y viceversa?",
+      "options": [
+        "`snmpget`",
+        "`snmptrapd`",
+        "`snmptranslate`",
+        "`snmpset`"
+      ],
+      "answer": "C",
+      "explanation": "`snmptranslate` convierte nombres simbólicos de objetos de la MIB en OID numéricos y puede realizar la conversión inversa cuando conoce la MIB. [Net-SNMP, documentación](https://www.net-snmp.org/docs/) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 74,
+      "prompt": "Cada controlador de un dominio recibe un bloque de identificadores relativos para crear objetos. El rol FSMO que distribuye esos bloques es:",
+      "options": [
+        "PDC Emulator.",
+        "RID Master.",
+        "Infrastructure Master.",
+        "Schema Master."
+      ],
+      "answer": "B",
+      "explanation": "RID Master distribuye a los controladores de un dominio bloques de identificadores relativos. Al crear un objeto, el controlador utiliza uno para completar su SID. [Microsoft Learn, roles FSMO](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-fsmo-roles) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 75,
+      "prompt": "El administrador filtra mensajes syslog por el código de severidad que corresponde a Warning. Señale ese valor numérico.",
+      "options": [
+        "7.",
+        "4.",
+        "2.",
+        "5."
+      ],
+      "answer": "B",
+      "explanation": "Warning tiene código 4 en la escala de severidades syslog. Los códigos numéricos menores representan niveles más graves. [RFC 5424](https://www.rfc-editor.org/rfc/rfc5424.html) · [Bloque IV, tema 4, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#53-registros-y-telemetría)."
+    },
+    {
+      "id": 76,
+      "prompt": "¿Qué función de Cisco IOS copia tráfico hacia un puerto de monitorización?",
+      "options": [
+        "SPAN",
+        "PAgP",
+        "VTP",
+        "DTP"
+      ],
+      "answer": "A",
+      "explanation": "SPAN replica tráfico seleccionado en un puerto destinado a monitorización. Permite analizar una copia de ese tráfico desde un equipo autorizado. [Cisco, Switch Port Analyzer](https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6500-series-switches/10570-41.html) · [Bloque IV, tema 4, § 4.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#43-administración-de-switches) · [Bloque IV, tema 4, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#61-captura-y-diagnóstico)."
+    },
+    {
+      "id": 77,
+      "prompt": "Una organización agrupa en Active Directory varias subredes de una sede conectadas por enlaces de alta velocidad para reflejar su topología física. La estructura que representa esa agrupación es:",
+      "options": [
+        "Catálogo global.",
+        "Unidad organizativa.",
+        "Árbol.",
+        "Sitio."
+      ],
+      "answer": "D",
+      "explanation": "Un sitio de Active Directory representa la topología física a partir de subredes asociadas. Esa información ayuda a localizar servicios cercanos y organizar la replicación. [Microsoft Learn, sitios y topología de Active Directory](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/designing-the-site-topology) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 78,
+      "prompt": "Además de la dirección IP, el servidor DHCPv4 debe indicar al cliente qué resolutores DNS utilizar. El número de opción que comunica los servidores DNS es:",
+      "options": [
+        "15.",
+        "3.",
+        "6.",
+        "51."
+      ],
+      "answer": "C",
+      "explanation": "La opción 6 de DHCPv4 comunica las direcciones de los servidores DNS que el cliente puede usar como resolutores. [RFC 2132](https://www.rfc-editor.org/rfc/rfc2132.html) · [Bloque IV, tema 4, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#21-dhcp)."
+    },
+    {
+      "id": 79,
+      "prompt": "El diagnóstico de un controlador de dominio distingue la base de datos del directorio, los registros de transacciones y la carpeta de políticas. ¿Qué archivo corresponde a la base de datos?",
+      "options": [
+        "`ntds.dit`.",
+        "`edb.log`.",
+        "`edb.chk`.",
+        "`Registry.pol`."
+      ],
+      "answer": "A",
+      "explanation": "`ntds.dit` almacena la réplica local del directorio. Los archivos de registro y de punto de control respaldan el procesamiento de transacciones de la base de datos. [Microsoft Learn, base de datos de Active Directory](https://learn.microsoft.com/en-us/troubleshoot/windows-server/active-directory/ad-database-offline-defragmentation) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 80,
+      "prompt": "¿Qué comando Cisco IOS muestra las VLAN y su asignación resumida a puertos de acceso?",
+      "options": [
+        "`show spanning-tree`",
+        "`show ip route`",
+        "`show etherchannel summary`",
+        "`show vlan brief`"
+      ],
+      "answer": "D",
+      "explanation": "`show vlan brief` resume las VLAN del switch y los puertos de acceso asociados a ellas, junto con su nombre y estado. [Cisco, documentación de VLAN](https://www.cisco.com/c/en/us/tech/lan-switching/virtual-lans-vlan/index.html) · [Bloque IV, tema 4, § 4.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#43-administración-de-switches) · [Bloque IV, tema 4, § 7.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#71-herramientas-de-administración)."
+    },
+    {
+      "id": 81,
+      "prompt": "En Wireshark ya se dispone de todos los paquetes de la captura. El filtro que decide cuáles se muestran, sin volver a capturarlos, se denomina:",
+      "options": [
+        "Filtro de enlace.",
+        "Filtro de encaminamiento.",
+        "Filtro de captura.",
+        "Filtro de visualización."
+      ],
+      "answer": "D",
+      "explanation": "Un filtro de visualización de Wireshark selecciona cuáles de los paquetes ya capturados aparecen en pantalla. El conjunto de paquetes del archivo se conserva. [Wireshark, filtros de visualización](https://www.wireshark.org/docs/wsug_html_chunked/ChWorkBuildDisplayFilterSection.html) · [Bloque IV, tema 4, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#61-captura-y-diagnóstico)."
+    },
+    {
+      "id": 82,
+      "prompt": "¿Qué protocolo de descubrimiento de vecinos se asocia específicamente a Cisco?",
+      "options": [
+        "CDP",
+        "LLDP",
+        "NDP",
+        "ARP"
+      ],
+      "answer": "A",
+      "explanation": "CDP es el protocolo de Cisco para anunciar información de un equipo a sus vecinos conectados directamente. [Cisco, Cisco Discovery Protocol](https://www.cisco.com/c/en/us/support/docs/network-management/cisco-discovery-protocol-cdp/43485-cdponios43485.html) · [Bloque IV, tema 4, § 4.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#43-administración-de-switches)."
+    },
+    {
+      "id": 83,
+      "prompt": "¿Qué operación SNMP recupera el siguiente objeto en orden lexicográfico del OID?",
+      "options": [
+        "GETNEXT",
+        "TRAP",
+        "SET",
+        "GET"
+      ],
+      "answer": "A",
+      "explanation": "GETNEXT devuelve el siguiente objeto accesible en el orden lexicográfico de OID. Es la operación básica para recorrer parte de la MIB de manera sucesiva. [RFC 3416](https://www.rfc-editor.org/rfc/rfc3416.html) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 84,
+      "prompt": "¿Qué nivel USM de SNMPv3 proporciona autenticación e integridad, pero no privacidad?",
+      "options": [
+        "`noAuthNoPriv`",
+        "`noAuthPriv`",
+        "`authNoPriv`",
+        "`authPriv`"
+      ],
+      "answer": "C",
+      "explanation": "`authNoPriv` exige autenticación e integridad en mensajes SNMPv3. Ese nivel deja el contenido sin cifrar. [RFC 3414](https://www.rfc-editor.org/rfc/rfc3414.html) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 85,
+      "prompt": "Se va a incorporar un nuevo dominio al bosque de Active Directory. El rol FSMO que controla la incorporación y eliminación de dominios se denomina:",
+      "options": [
+        "RID Master.",
+        "Domain Naming Master.",
+        "Schema Master.",
+        "PDC Emulator."
+      ],
+      "answer": "B",
+      "explanation": "Domain Naming Master controla la incorporación y retirada de dominios del bosque. Es uno de los roles FSMO de alcance forestal. [Microsoft Learn, roles FSMO](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-fsmo-roles) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 86,
+      "prompt": "¿Qué estándar IEEE define LLDP para anunciar información a vecinos directamente conectados?",
+      "options": [
+        "IEEE 802.3ad.",
+        "IEEE 802.1AB.",
+        "IEEE 802.1X.",
+        "IEEE 802.1Q."
+      ],
+      "answer": "B",
+      "explanation": "IEEE 802.1AB define LLDP, que permite anunciar información del equipo a sus vecinos de enlace directo. [IEEE 802.1, Link Layer Discovery Protocol](https://1.ieee802.org/maintenance/802-1ab-2016-revision/) · [Bloque IV, tema 4, § 4.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#43-administración-de-switches)."
+    },
+    {
+      "id": 87,
+      "prompt": "¿Qué tecnología exporta muestras de paquetes y contadores de interfaces?",
+      "options": [
+        "Syslog.",
+        "LDAP.",
+        "sFlow.",
+        "TACACS+."
+      ],
+      "answer": "C",
+      "explanation": "sFlow exporta muestras de paquetes y mediciones de contadores de interfaces. Esos datos permiten observar tendencias del tráfico desde un colector. [sFlow, especificaciones](https://sflow.org/developers/specifications.php) · [Bloque IV, tema 4, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#53-registros-y-telemetría)."
+    },
+    {
+      "id": 88,
+      "prompt": "Después de recibir `DHCPACK`, el cliente comprueba que la dirección IPv4 asignada ya la utiliza otro equipo. El mensaje DHCPv4 que debe enviar es:",
+      "options": [
+        "DHCPDECLINE",
+        "DHCPINFORM",
+        "DHCPRELEASE",
+        "DHCPNAK"
+      ],
+      "answer": "A",
+      "explanation": "Al detectar que la dirección concedida ya está en uso, el cliente DHCPv4 envía DHCPDECLINE para rechazarla. Así informa al servidor del conflicto. [RFC 2131](https://www.rfc-editor.org/rfc/rfc2131.html) · [Bloque IV, tema 4, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#21-dhcp)."
+    },
+    {
+      "id": 89,
+      "prompt": "¿Qué herramienta está orientada a visualizar estados y alertas provenientes de sistemas como Nagios y otros monitores?",
+      "options": [
+        "Cacti.",
+        "tcpdump.",
+        "Nagstamon.",
+        "Kea."
+      ],
+      "answer": "C",
+      "explanation": "Nagstamon presenta en el escritorio estados y alertas procedentes de Nagios y otros sistemas de monitorización compatibles. [Nagstamon, documentación](https://nagstamon.de/) · [Bloque IV, tema 4, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-04.md#54-plataformas-de-supervisión)."
+    },
+    {
+      "id": 90,
+      "prompt": "¿Cuál es la secuencia ordinaria de obtención inicial de una concesión DHCPv4?",
+      "options": [
+        "DISCOVER, OFFER, REQUEST, ACK.",
+        "OFFER, DISCOVER, ACK, REQUEST.",
+        "REQUEST, OFFER, DISCOVER, ACK.",
+        "DISCOVER, REQUEST, ACK, OFFER."
+      ],
+      "answer": "A",
+      "explanation": "En la concesión inicial DHCPv4, el cliente descubre servidores con DISCOVER, recibe OFFER, selecciona mediante REQUEST y obtiene confirmación con ACK. [RFC 2131](https://www.rfc-editor.org/rfc/rfc2131.html) · [Bloque IV, tema 4, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#21-dhcp)."
+    },
+    {
+      "id": 91,
+      "prompt": "¿Qué indicador expresa la tasa de datos útiles excluyendo sobrecarga y retransmisiones?",
+      "options": [
+        "Utilización.",
+        "Latencia.",
+        "Goodput.",
+        "Throughput bruto."
+      ],
+      "answer": "C",
+      "explanation": "Goodput mide el caudal de datos útiles entregados. Excluye la sobrecarga de protocolo y los datos retransmitidos. [Bloque IV, tema 4, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#51-indicadores-y-métodos)."
+    },
+    {
+      "id": 92,
+      "prompt": "¿Qué componente Linux integra y almacena en caché identidades provenientes de servicios de directorio remotos?",
+      "options": [
+        "SSSD",
+        "Udev",
+        "GRUB",
+        "LVM"
+      ],
+      "answer": "A",
+      "explanation": "SSSD enlaza el sistema Linux con servicios de identidad remotos. Puede conservar en caché parte de la información para que se mantengan disponibles consultas habituales. [SSSD, documentación](https://sssd.io/) · [Bloque IV, tema 4, § 3.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#33-gestión-de-identidades-en-linux)."
+    },
+    {
+      "id": 93,
+      "prompt": "¿Qué mecanismo DNS autentica el origen y la integridad de los datos sin cifrar por sí mismo las consultas?",
+      "options": [
+        "DoT",
+        "DNSSEC",
+        "DHCP snooping",
+        "DoH"
+      ],
+      "answer": "B",
+      "explanation": "DNSSEC proporciona autenticación de origen e integridad de los datos DNS mediante firmas. La confidencialidad del canal de consulta requiere un mecanismo específico. [RFC 4033](https://www.rfc-editor.org/rfc/rfc4033.html) · [Bloque IV, tema 4, § 2.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#22-dns)."
+    },
+    {
+      "id": 94,
+      "prompt": "¿Qué objeto de Active Directory representa una política granular de contraseña y bloqueo?",
+      "options": [
+        "PSO",
+        "SPN",
+        "SID",
+        "GPO"
+      ],
+      "answer": "A",
+      "explanation": "Un Password Settings Object (PSO) contiene ajustes granulares de contraseña y bloqueo. Se puede aplicar a usuarios o a grupos globales de seguridad. [Microsoft Learn, políticas de contraseña granulares](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/adac/fine-grained-password-policies) · [Bloque IV, tema 4, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#32-active-directory-domain-services)."
+    },
+    {
+      "id": 95,
+      "prompt": "Un servidor DNS secundario tiene una versión anterior de una zona y se quiere que recupere solo los cambios disponibles, en lugar de transferir toda la zona. Seleccione el tipo de transferencia.",
+      "options": [
+        "QUERY",
+        "UPDATE",
+        "AXFR",
+        "IXFR"
+      ],
+      "answer": "D",
+      "explanation": "IXFR solicita los cambios de una zona DNS respecto al número de serie conocido por el servidor secundario. [RFC 1995](https://www.rfc-editor.org/rfc/rfc1995.html) · [Bloque IV, tema 4, § 2.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#22-dns)."
+    },
+    {
+      "id": 96,
+      "prompt": "Desde PowerShell se necesita comprobar si se alcanza un puerto TCP concreto del equipo de destino. ¿Cuál de las siguientes órdenes permite realizar esa prueba?",
+      "options": [
+        "`Get-NetRoute`",
+        "`Get-NetNeighbor`",
+        "`Test-NetConnection`",
+        "`Resolve-DnsName`"
+      ],
+      "answer": "C",
+      "explanation": "`Test-NetConnection` puede comprobar si se establece una conexión TCP al puerto solicitado de un destino. El resultado ayuda a diagnosticar la conectividad del servicio. [Microsoft Learn, Test-NetConnection](https://learn.microsoft.com/en-us/powershell/module/nettcpip/test-netconnection) · [Bloque IV, tema 4, § 7.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#71-herramientas-de-administración)."
+    },
+    {
+      "id": 97,
+      "prompt": "¿Qué rama OID identifica el espacio enterprises de Internet?",
+      "options": [
+        "`1.3.6.1.4.1`",
+        "`1.3.6.1.3`",
+        "`1.3.6.1.2.1`",
+        "`1.3.6.1.1`"
+      ],
+      "answer": "A",
+      "explanation": "`1.3.6.1.4.1` identifica la rama `enterprises` de Internet. Bajo ella se asignan números de empresa para definir identificadores privados de objetos. [IANA, números privados de empresa](https://www.iana.org/assignments/enterprise-numbers/) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 98,
+      "prompt": "¿Qué versión de RMON amplía la observación a protocolos de capas superiores?",
+      "options": [
+        "RMON1.",
+        "SNMPv1.",
+        "CMIP.",
+        "RMON2."
+      ],
+      "answer": "D",
+      "explanation": "RMON2 amplía la monitorización para distinguir protocolos de capas superiores, como los de red y aplicación. [RFC 4502](https://www.rfc-editor.org/rfc/rfc4502.html) · [Bloque IV, tema 4, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-04.md#52-snmp)."
+    },
+    {
+      "id": 99,
+      "prompt": "En un conmutador Cisco IOS, un enlace entre dos switches debería quedar operativo como troncal. ¿Qué comando muestra la VLAN nativa y las VLAN permitidas en los enlaces troncales?",
+      "options": [
+        "`show vlan brief`.",
+        "`show mac address-table`.",
+        "`show interfaces status`.",
+        "`show interfaces trunk`."
+      ],
+      "answer": "D",
+      "explanation": "`show interfaces trunk` consulta la configuración efectiva de los enlaces troncales, incluidas su VLAN nativa y las VLAN permitidas. [Bloque IV, tema 4, § 4.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#43-administración-de-switches)."
+    },
+    {
+      "id": 100,
+      "prompt": "¿Qué puerto TCP utiliza habitualmente SMB directamente sobre TCP/IP?",
+      "options": [
+        "445.",
+        "631.",
+        "2049.",
+        "139."
+      ],
+      "answer": "A",
+      "explanation": "SMB directo sobre TCP/IP utiliza habitualmente el puerto TCP 445. Es el puerto de referencia para el uso de SMB sin el transporte de sesión NetBIOS. [Microsoft Learn, SMB directo sobre TCP/IP](https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/direct-hosting-of-smb-over-tcpip) · [Bloque IV, tema 4, § 2.3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#23-otros-servicios-de-infraestructura) · [Bloque IV, tema 4, § 7.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#71-herramientas-de-administración)."
+    },
+    {
+      "id": 101,
+      "prompt": "En Linux, ¿cuál de las siguientes opciones utilizaría para conocer qué puertos tiene abiertos un servidor?",
+      "options": [
+        "ntpq",
+        "ntport",
+        "nmap",
+        "traceroute"
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 58
+      },
+      "explanation": "nmap identifica puertos y servicios accesibles en un objetivo autorizado, a diferencia de herramientas que solo muestran procesos. [Bloque IV, tema 4, § 7](../bloque-04-sistemas-y-comunicaciones/tema-04.md#7-diagnóstico-y-mantenimiento)"
+    },
+    {
+      "id": 102,
+      "prompt": "¿Cuál es la última versión del protocolo de administración de red SNMP?",
+      "options": [
+        "SNMP v2",
+        "SNMP v3",
+        "SNMP v4",
+        "SNMP v5"
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 65
+      },
+      "explanation": "SNMPv3 incorpora autenticación y privacidad mediante modelos de seguridad; v1 y v2c se basan en comunidades. [RFC 3411](https://www.rfc-editor.org/rfc/rfc3411) · [Bloque IV, tema 4, § 5](../bloque-04-sistemas-y-comunicaciones/tema-04.md#5-monitorización-de-redes)"
+    },
+    {
+      "id": 103,
+      "prompt": "De los siguientes protocolos, ¿cuál se utiliza para administrar dispositivos de una red?",
+      "options": [
+        "SMTP",
+        "DNS",
+        "FTP",
+        "CMIP"
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 67
+      },
+      "explanation": "CMIP es un protocolo de gestión de redes del modelo OSI, distinto de protocolos de transferencia o correo. [Bloque IV, tema 4, § 5](../bloque-04-sistemas-y-comunicaciones/tema-04.md#5-monitorización-de-redes)"
+    },
+    {
+      "id": 104,
+      "prompt": "¿Cuál es el comando usado por el administrador SNMP que se utiliza para recuperar datos voluminosos de una tabla MIB grande?",
+      "options": [
+        "GET",
+        "GET BULK",
+        "GET NEXT",
+        "GET RESPONSE"
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 68
+      },
+      "explanation": "GETBULK de SNMP permite recuperar múltiples variables o sucesores de MIB en una operación. [Bloque IV, tema 4, § 5](../bloque-04-sistemas-y-comunicaciones/tema-04.md#5-monitorización-de-redes)"
+    },
+    {
+      "id": 105,
+      "prompt": "Al administrar la seguridad de usuarios en Windows Server, ¿qué objeto de Directorio Activo (AD) permite aplicar políticas de contraseña diferentes a usuarios o grupos específicos dentro de un mismo dominio?",
+      "options": [
+        "Password Settings Object (PSO).",
+        "Group Policy Container (GPC).",
+        "Fine-Grained Schema Object (FGSO).",
+        "Account Lockout Controller (ALC)."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 66
+      },
+      "explanation": "Un Password Settings Object permite políticas de contraseña y bloqueo de cuenta diferenciadas en AD DS. [Bloque IV, tema 4, § 3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#3-gestión-de-usuarios)"
+    },
+    {
+      "id": 106,
+      "prompt": "Dentro de la administración de seguridad en switches, ¿en qué consiste una dirección MAC de tipo \"sticky\"?",
+      "options": [
+        "Es una dirección aprendida dinámicamente que se convierte en parte de la configuración en ejecución y puede guardarse de forma permanente.",
+        "Es una dirección que se borra automáticamente de la tabla de direcciones tras un reinicio del dispositivo.",
+        "Es una dirección a través de la cual, si se recibe una BPDU cualquiera, el puerto se apaga automáticamente.",
+        "Es una dirección que permite al puerto del switch entrar en modo \"forwarding\" ignorando el protocolo Spanning Tree."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 67
+      },
+      "explanation": "Una MAC sticky es aprendida dinámicamente por port security y añadida a la configuración en ejecución. [Bloque IV, tema 4, § 4](../bloque-04-sistemas-y-comunicaciones/tema-04.md#4-gestión-de-dispositivos)"
+    },
+    {
+      "id": 107,
+      "prompt": "¿Qué es Active Directory Domain Services (AD DS) en el ecosistema Windows Server?",
+      "options": [
+        "Un mecanismo para implementar la protección y verificación de integridad del sistema de archivos.",
+        "Un servicio que almacena información sobre los objetos de la red y facilita a los administradores y usuarios la búsqueda y uso.",
+        "Un dispositivo físico de seguridad diseñado para el control de acceso de los usuarios a las distintas aplicaciones, sistemas, recursos y dispositivos.",
+        "Una herramienta integrada en el sistema operativo para la monitorización de las acciones del usuario y administradores."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 27
+      },
+      "explanation": "AD DS administra de forma jerárquica objetos como usuarios, grupos y equipos, permitiendo su localización y autenticación. [Bloque IV, tema 4, § 3](../bloque-04-sistemas-y-comunicaciones/tema-04.md#3-gestión-de-usuarios)"
+    },
+    {
+      "id": 108,
+      "prompt": "Señale cuál de las siguientes es una plataforma integrada para monitorización y seguridad entre cuyos servicios está la monitorización del rendimiento de aplicaciones:",
+      "options": [
+        "Datadog.",
+        "Voldemort.",
+        "Atohalan.",
+        "Cockroach."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 58
+      },
+      "explanation": "Datadog integra observabilidad y seguridad, incluidos servicios APM de monitorización del rendimiento de aplicaciones. [Bloque IV, tema 4, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-04.md#54-plataformas-de-supervisión) · [Fuente oficial](https://docs.datadoghq.com/tracing/)"
+    },
+    {
+      "id": 109,
+      "prompt": "¿Cuál de las siguientes soluciones de gestión de dispositivos móviles es exclusiva para dispositivos Apple?",
+      "options": [
+        "Citrix Endpoint Management.",
+        "Miradore.",
+        "Jamf Now.",
+        "Scalefusion."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 65
+      },
+      "explanation": "Jamf Now está enfocado a gestión de dispositivos del ecosistema Apple (MDM). [Bloque IV, tema 4, § 4.4](../bloque-04-sistemas-y-comunicaciones/tema-04.md#44-gestión-de-puestos-y-periféricos) · [Fuente oficial](https://learn.jamf.com/r/en-US/jamf-now-documentation/About_Jamf_Now)"
+    },
+    {
+      "id": 110,
+      "prompt": "La gestión de una red de comunicaciones, según el modelo OSI, puede descomponerse en cinco áreas funcionales conocidas por el acrónimo FCAPS. Señale cuál NO es una de ellas:",
+      "options": [
+        "Gestión de Fallos (Fault).",
+        "Gestión del Almacenamiento (Storage).",
+        "Gestión de la Configuración (Configuration).",
+        "Gestión del Rendimiento (Performance)."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 71
+      },
+      "explanation": "FCAPS agrupa gestión de fallos, configuración, contabilidad, rendimiento y seguridad; almacenamiento no es área propia. [Bloque IV, tema 4, § 1.1](../bloque-04-sistemas-y-comunicaciones/tema-04.md#11-funciones-de-administración)"
+    }
+  ]
+}

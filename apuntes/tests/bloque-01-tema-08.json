@@ -1,0 +1,1512 @@
+{
+  "id": "I.8",
+  "title": "Acceso electrónico de los ciudadanos a los servicios públicos y normativa de desarrollo. La gestión electrónica de los procedimientos administrativos: registros, notificaciones y uso de medios electrónicos. Esquema Nacional de Seguridad y de Interoperabilidad. Guías CCN-STIC 800. Normas técnicas de Interoperabilidad.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "Una sociedad presenta una solicitud en papel y posteriormente subsana mediante presentación electrónica. ¿Qué fecha se considera de presentación según el artículo 68.4 LPAC?",
+      "options": [
+        "La del registro inicial en papel.",
+        "La de la subsanación electrónica.",
+        "La del requerimiento de subsanación.",
+        "La de la resolución del procedimiento."
+      ],
+      "answer": "B",
+      "explanation": "Una sociedad está obligada a relacionarse por medios electrónicos. Si subsana la presentación en papel mediante envío electrónico, la fecha que cuenta es la de la subsanación. [Art. 68.4 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a68) · [Bloque I, tema 8, § 1.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#14-derecho-y-obligación-de-relacionarse-electrónicamente-art-14-lpac)."
+    },
+    {
+      "id": 2,
+      "prompt": "¿Cuál de estas dimensiones permite reconstruir y atribuir las actuaciones realizadas en un sistema?",
+      "options": [
+        "Disponibilidad.",
+        "Autenticidad.",
+        "Trazabilidad.",
+        "Confidencialidad."
+      ],
+      "answer": "C",
+      "explanation": "La trazabilidad permite atribuir una actuación a la entidad que la realizó y seguir su secuencia. Los registros de actividad proporcionan evidencias para esa reconstrucción. [Anexo I ENS](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai) · [Bloque I, tema 8, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#43-dimensiones-niveles-y-categorías-anexo-i)."
+    },
+    {
+      "id": 3,
+      "prompt": "Identifique la guía CCN-STIC dedicada a la política de seguridad de la información.",
+      "options": [
+        "CCN-STIC 805.",
+        "CCN-STIC 806.",
+        "CCN-STIC 804.",
+        "CCN-STIC 808."
+      ],
+      "answer": "A",
+      "explanation": "La guía CCN-STIC 805 se dedica a la política de seguridad de la información. Orienta la definición de sus directrices, alcance y contenido. [Catálogo de guías CCN-STIC 800](https://www.ccn-cert.cni.es/es/series-ccn-stic/series/800-guia-esquema-nacional-de-seguridad.html) · [Bloque I, tema 8, § 4.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#44-política-de-seguridad-y-responsabilidades-arts-1113) · [Bloque I, tema 8, § 4.10.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#4101-guías-generales-de-adecuación-y-conformidad)."
+    },
+    {
+      "id": 4,
+      "prompt": "¿Cuál es la naturaleza general de las instrucciones técnicas de seguridad (ITS) previstas por el ENS?",
+      "options": [
+        "Certificaciones individuales de productos.",
+        "Recomendaciones facultativas que pueden aplicarse como referencia técnica.",
+        "Normas técnicas de interoperabilidad.",
+        "Disposiciones de obligado cumplimiento."
+      ],
+      "answer": "D",
+      "explanation": "Las instrucciones técnicas de seguridad concretan requisitos y procedimientos del ENS y son de obligado cumplimiento. Se publican en el BOE por resolución. [Disposición adicional segunda ENS](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#da-2) · [Bloque I, tema 8, § 4.9](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#49-desarrollo-normativo-y-técnico-del-ens)."
+    },
+    {
+      "id": 5,
+      "prompt": "La certificación ISO/IEC 27001 no implica por sí sola conformidad con el ENS. Señale la guía que establece correspondencias entre ambos marcos.",
+      "options": [
+        "CCN-STIC 825.",
+        "CCN-STIC 815.",
+        "CCN-STIC 822.",
+        "CCN-STIC 808."
+      ],
+      "answer": "A",
+      "explanation": "La guía CCN-STIC 825 relaciona requisitos y controles de ISO/IEC 27001 con el ENS. La certificación ISO no sustituye el procedimiento de conformidad del ENS. [Catálogo de guías CCN-STIC 800](https://www.ccn-cert.cni.es/es/series-ccn-stic/series/800-guia-esquema-nacional-de-seguridad.html) · [Art. 38 RD 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a3-10) · [Bloque I, tema 8, § 4.10.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#4101-guías-generales-de-adecuación-y-conformidad)."
+    },
+    {
+      "id": 6,
+      "prompt": "¿Quién valida y publica los perfiles de cumplimiento específicos del artículo 30 ENS?",
+      "options": [
+        "Agencia Española de Protección de Datos.",
+        "Instituto Nacional de Estadística.",
+        "Centro Criptológico Nacional.",
+        "Consejo de Transparencia y Buen Gobierno."
+      ],
+      "answer": "C",
+      "explanation": "El Centro Criptológico Nacional valida y publica los perfiles de cumplimiento específicos. Cada perfil reúne medidas y refuerzos para un ámbito y una categoría determinados. [Art. 30.3 RD 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a3-2) · [Bloque I, tema 8, § 4.10.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#4103-guías-sectoriales-y-perfiles-de-cumplimiento-específico)."
+    },
+    {
+      "id": 7,
+      "prompt": "El Reglamento de actuación y funcionamiento del sector público por medios electrónicos fue aprobado por:",
+      "options": [
+        "Real Decreto 311/2022.",
+        "Real Decreto 1112/2018.",
+        "Real Decreto 4/2010.",
+        "Real Decreto 203/2021."
+      ],
+      "answer": "D",
+      "explanation": "El Real Decreto 203/2021 aprueba el reglamento que desarrolla la actuación y el funcionamiento del sector público por medios electrónicos. [RD 203/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032) · [Bloque I, tema 8, § 1.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#11-marco-normativo)."
+    },
+    {
+      "id": 8,
+      "prompt": "Respecto de los responsables de seguridad y del sistema, señale la regla general del artículo 13 ENS:",
+      "options": [
+        "El responsable de seguridad está subordinado jerárquicamente al responsable del sistema.",
+        "Deben ser distintos y no existir dependencia jerárquica entre ellos, salvo excepciones justificadas con compensación.",
+        "Pueden coincidir sin justificación alguna.",
+        "El ENS exige que los dos roles recaigan en la misma persona."
+      ],
+      "answer": "B",
+      "explanation": "La responsabilidad de seguridad y la del sistema deben recaer en personas diferentes y sin dependencia jerárquica entre sí. La excepción por insuficiencia justificada de recursos exige medidas compensatorias. [Art. 13 RD 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a1-5) · [Bloque I, tema 8, § 4.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#44-política-de-seguridad-y-responsabilidades-arts-1113)."
+    },
+    {
+      "id": 9,
+      "prompt": "Para un plazo fijado en días hábiles, se presenta un escrito el domingo en un registro electrónico. No existe norma especial y el lunes es hábil. ¿Cuándo se considera presentado a efectos del plazo del interesado?",
+      "options": [
+        "A la hora real de presentación del domingo.",
+        "En la última hora del viernes anterior.",
+        "En la primera hora del lunes.",
+        "En la primera hora del martes."
+      ],
+      "answer": "C",
+      "explanation": "El registro admite el escrito en domingo. A efectos del plazo fijado en días hábiles se considera presentado en la primera hora del siguiente día hábil, que en este caso es el lunes. [Art. 31.2.b Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a31) · [Bloque I, tema 8, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#23-cómputo-de-plazos-arts-3032-lpac)."
+    },
+    {
+      "id": 10,
+      "prompt": "En un procedimiento selectivo se va a dar a conocer un acto integrante del proceso. Indique el medio previsto por el artículo 45 LPAC para ese caso y para los de concurrencia competitiva.",
+      "options": [
+        "Publicación en el medio indicado en la convocatoria, con los efectos previstos legalmente.",
+        "Notificación individual a cada aspirante como medio sustitutivo de la publicación.",
+        "Comunicación verbal al representante del grupo.",
+        "Publicación en cualquier medio elegido después de la convocatoria."
+      ],
+      "answer": "A",
+      "explanation": "En los procedimientos selectivos y de concurrencia competitiva se publica el acto en el medio anunciado en la convocatoria. Una publicación en otro lugar carece de validez a esos efectos. [Art. 45.1.b Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a45) · [Bloque I, tema 8, § 3.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#34-notificación-infructuosa-y-publicación-arts-4445-lpac)."
+    },
+    {
+      "id": 11,
+      "prompt": "Las copias auténticas de documentos privados tienen, conforme al artículo 27 LPAC:",
+      "options": [
+        "Efectos equivalentes a una sentencia firme.",
+        "Efectos constitutivos de derechos reales desde su emisión.",
+        "Efectos equivalentes a los de una escritura pública notarial.",
+        "Únicamente efectos administrativos."
+      ],
+      "answer": "D",
+      "explanation": "La copia auténtica de un documento privado tiene eficacia únicamente administrativa. La autenticidad de la copia no convierte el documento de origen en un documento público. [Art. 27.1 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a27) · [Bloque I, tema 8, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#24-documentos-electrónicos-y-copias-auténticas-arts-2628-lpac)."
+    },
+    {
+      "id": 12,
+      "prompt": "Seleccione la combinación que recoge la estructura básica de intercambio del documento electrónico según su NTI.",
+      "options": [
+        "Contenido, índice de expediente y número de asiento.",
+        "Contenido, firma cuando proceda y metadatos.",
+        "Firma del índice, carpetas y clasificación SIA.",
+        "Contenido y código de barras."
+      ],
+      "answer": "B",
+      "explanation": "La estructura incorpora el contenido, la firma electrónica cuando proceda y los metadatos. Estos últimos permiten identificar el documento y describir su contexto. [NTI de documento electrónico](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13169) · [Bloque I, tema 8, § 6.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#62-documento-expediente-y-digitalización)."
+    },
+    {
+      "id": 13,
+      "prompt": "Impedir la divulgación no autorizada de información es el objetivo de la dimensión de:",
+      "options": [
+        "Integridad.",
+        "Trazabilidad.",
+        "Confidencialidad.",
+        "Disponibilidad."
+      ],
+      "answer": "C",
+      "explanation": "La confidencialidad impide que la información quede accesible o se divulgue a personas, entidades o procesos no autorizados. [Anexo I ENS](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai) · [Bloque I, tema 8, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#43-dimensiones-niveles-y-categorías-anexo-i)."
+    },
+    {
+      "id": 14,
+      "prompt": "Un equipo necesita la guía de referencia para verificar el cumplimiento de las medidas del ENS. Indique cuál debe consultar.",
+      "options": [
+        "CCN-STIC 806.",
+        "CCN-STIC 819.",
+        "CCN-STIC 803.",
+        "CCN-STIC 808."
+      ],
+      "answer": "D",
+      "explanation": "La guía CCN-STIC 808 proporciona criterios y tablas para verificar el cumplimiento de las medidas del ENS. Sirve para cotejar las medidas aplicables con sus evidencias. [Catálogo de guías CCN-STIC 800](https://www.ccn-cert.cni.es/es/series-ccn-stic/series/800-guia-esquema-nacional-de-seguridad.html) · [Bloque I, tema 8, § 4.10.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#4101-guías-generales-de-adecuación-y-conformidad)."
+    },
+    {
+      "id": 15,
+      "prompt": "Una entidad que ya conoce las medidas del ENS necesita elaborar un plan de actuaciones para alcanzar su adecuación. Identifique la guía CCN-STIC más específicamente orientada a esa planificación.",
+      "options": [
+        "CCN-STIC 817.",
+        "CCN-STIC 806.",
+        "CCN-STIC 809.",
+        "CCN-STIC 801."
+      ],
+      "answer": "B",
+      "explanation": "La guía CCN-STIC 806 trata el plan de adecuación al ENS. Ayuda a identificar y ordenar las actuaciones necesarias para alcanzar la conformidad. [Catálogo de guías CCN-STIC 800](https://www.ccn-cert.cni.es/es/series-ccn-stic/series/800-guia-esquema-nacional-de-seguridad.html) · [Bloque I, tema 8, § 4.10.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#4101-guías-generales-de-adecuación-y-conformidad)."
+    },
+    {
+      "id": 16,
+      "prompt": "¿Cuál de los siguientes elementos puede quedar excluido del expediente electrónico por tener carácter auxiliar o de apoyo?",
+      "options": [
+        "Un informe preceptivo solicitado antes de la resolución.",
+        "Un borrador interno de trabajo que no constituya informe solicitado.",
+        "Una prueba admitida e incorporada al procedimiento.",
+        "La resolución que pone fin al procedimiento."
+      ],
+      "answer": "B",
+      "explanation": "Los borradores internos de apoyo quedan fuera del expediente administrativo. Los informes solicitados antes de la resolución forman parte de él aunque sean facultativos. [Art. 70.4 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a70) · [Bloque I, tema 8, § 2.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#25-expediente-y-archivo-electrónico-arts-17-y-70-lpac-art-46-lrjsp)."
+    },
+    {
+      "id": 17,
+      "prompt": "Dos aplicaciones utilizan una definición común del significado del campo fecha de alta. ¿Qué dimensión de interoperabilidad se está garantizando principalmente?",
+      "options": [
+        "Temporal.",
+        "Organizativa.",
+        "Semántica.",
+        "Física."
+      ],
+      "answer": "C",
+      "explanation": "Acordar qué significa «fecha de alta» garantiza que las aplicaciones interpreten el dato del mismo modo. Esa coincidencia de significado corresponde a la interoperabilidad semántica. [Art. 6 RD 4/2010](https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a6) · [Bloque I, tema 8, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#51-objeto-y-principios)."
+    },
+    {
+      "id": 18,
+      "prompt": "Las medidas del marco operacional se reconocen por el prefijo:",
+      "options": [
+        "mp.",
+        "eni.",
+        "op.",
+        "org."
+      ],
+      "answer": "C",
+      "explanation": "El prefijo `op` identifica el marco operacional. En el anexo II se distingue de `org` para el marco organizativo y de `mp` para las medidas de protección. [Anexo II ENS](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai-2) · [Bloque I, tema 8, § 4.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#46-medidas-de-seguridad-art-28-y-anexo-ii)."
+    },
+    {
+      "id": 19,
+      "prompt": "Conforme al artículo 2 del RD 203/2021, ¿qué principio relaciona las garantías exigidas con la naturaleza y circunstancias de cada trámite?",
+      "options": [
+        "Proporcionalidad.",
+        "Interoperabilidad.",
+        "Personalización y proactividad.",
+        "Neutralidad tecnológica."
+      ],
+      "answer": "A",
+      "explanation": "La proporcionalidad exige ajustar las garantías y medidas a la naturaleza y las circunstancias de cada trámite. Así se aplican las salvaguardas adecuadas a cada actuación. [Art. 2 RD 203/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a2) · [Bloque I, tema 8, § 1.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#12-principios-de-actuación-electrónica-art-2-rd-2032021)."
+    },
+    {
+      "id": 20,
+      "prompt": "¿Cuándo se entiende practicada una notificación electrónica por comparecencia si el interesado accede a ella dentro del plazo?",
+      "options": [
+        "En el momento de acceso a su contenido.",
+        "Al finalizar el plazo de diez días.",
+        "En la fecha de envío del aviso.",
+        "Al día siguiente de su puesta a disposición."
+      ],
+      "answer": "A",
+      "explanation": "La notificación electrónica se tiene por practicada cuando el interesado o su representante accede a su contenido. La puesta a disposición inicia el plazo de acceso. [Art. 43.2 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43) · [Bloque I, tema 8, § 3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#32-práctica-electrónica-art-43-lpac-arts-4245-rd-2032021)."
+    },
+    {
+      "id": 21,
+      "prompt": "Un sistema tiene niveles D medio, A bajo, I alto, C bajo y T medio. ¿Cuál es su categoría global ENS?",
+      "options": [
+        "ALTA.",
+        "MEDIA-ALTA.",
+        "MEDIA.",
+        "BÁSICA."
+      ],
+      "answer": "A",
+      "explanation": "La categoría global resulta del nivel más alto entre las dimensiones. Como la integridad tiene nivel alto, el sistema es de categoría ALTA. [Anexo I ENS](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai) · [Bloque I, tema 8, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#43-dimensiones-niveles-y-categorías-anexo-i)."
+    },
+    {
+      "id": 22,
+      "prompt": "Para un sistema de categoría BÁSICA, ¿qué mecanismo de conformidad se admite como regla general?",
+      "options": [
+        "Autoevaluación y declaración de conformidad, sin perjuicio de certificación voluntaria.",
+        "Certificación ISO 27001 como sustitución automática.",
+        "Certificación por auditor externo con el mismo régimen que la categoría alta.",
+        "Declaración de conformidad sin evaluación alguna."
+      ],
+      "answer": "A",
+      "explanation": "En categoría BÁSICA la autoevaluación permite emitir una declaración de conformidad. La entidad puede someter el sistema voluntariamente a auditoría de certificación. [Art. 38 RD 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a3-10) · [ITS de conformidad](https://www.boe.es/buscar/act.php?id=BOE-A-2016-10109) · [Bloque I, tema 8, § 4.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#47-auditoría-y-conformidad-arts-31-y-38)."
+    },
+    {
+      "id": 23,
+      "prompt": "Con carácter general, ¿en qué plazo se expide una copia auténtica solicitada de un documento público administrativo válidamente emitido?",
+      "options": [
+        "Quince días hábiles desde la recepción en el registro electrónico competente.",
+        "Diez días hábiles desde la recepción en el registro electrónico competente.",
+        "Quince días naturales desde la recepción en el registro electrónico competente.",
+        "Un mes desde la recepción en el registro electrónico competente."
+      ],
+      "answer": "A",
+      "explanation": "La copia auténtica debe expedirse, por regla general, en quince días hábiles. El plazo se cuenta desde la recepción de la solicitud en el registro electrónico competente. [Art. 27.4 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a27) · [Bloque I, tema 8, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#24-documentos-electrónicos-y-copias-auténticas-arts-2628-lpac)."
+    },
+    {
+      "id": 24,
+      "prompt": "Una notificación electrónica válida se pone a disposición del interesado, pero no se envía el aviso a su teléfono. Conforme al artículo 41.6 LPAC:",
+      "options": [
+        "La falta de aviso no impide la validez de la notificación.",
+        "El plazo de rechazo presunto pasa a veinte días por la falta de aviso.",
+        "El aviso se considera practicado como notificación en papel.",
+        "Debe declararse nula de pleno derecho por falta de aviso."
+      ],
+      "answer": "A",
+      "explanation": "El aviso al teléfono o al correo informa de que hay una notificación disponible. Su ausencia no impide la validez de una notificación correctamente practicada. [Art. 41.6 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a41) · [Bloque I, tema 8, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#31-requisitos-generales-arts-4041-lpac)."
+    },
+    {
+      "id": 25,
+      "prompt": "¿Cuál de los siguientes supuestos excluye la notificación electrónica según el artículo 41.2 LPAC?",
+      "options": [
+        "Notificación que contiene un cheque a favor del obligado.",
+        "Notificación que incluye un documento PDF firmado.",
+        "Notificación de una resolución sancionadora sin elementos físicos.",
+        "Notificación dirigida a una sociedad mercantil con certificado vigente."
+      ],
+      "answer": "A",
+      "explanation": "Se excluye la vía electrónica cuando la notificación contiene un medio de pago a favor del obligado. Un cheque es el ejemplo que recoge la ley. [Art. 41.2.b Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a41) · [Bloque I, tema 8, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#31-requisitos-generales-arts-4041-lpac)."
+    },
+    {
+      "id": 26,
+      "prompt": "Durante un procedimiento, una persona física no obligada comunica que deja de utilizar el canal electrónico. El órgano competente tiene constancia ese mismo día. Según el artículo 3.2 del Real Decreto 203/2021, ¿cuándo surte efecto el cambio?",
+      "options": [
+        "Desde el primer día hábil siguiente.",
+        "Desde el quinto día hábil siguiente.",
+        "Desde el quinto día natural siguiente.",
+        "Desde el décimo día hábil siguiente."
+      ],
+      "answer": "B",
+      "explanation": "El cambio de canal comunicado durante el procedimiento surte efecto a partir del quinto día hábil siguiente a aquel en que el órgano competente tuvo constancia. Se aplica tanto al elegir la vía electrónica como al dejar de utilizarla. [Art. 3.2 RD 203/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a3) · [Bloque I, tema 8, § 1.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#14-derecho-y-obligación-de-relacionarse-electrónicamente-art-14-lpac)."
+    },
+    {
+      "id": 27,
+      "prompt": "En una notificación domiciliaria en papel, si el interesado está ausente, ¿quién puede hacerse cargo de ella según el artículo 42 LPAC?",
+      "options": [
+        "Un vecino mayor de edad que acredite su identidad en otra vivienda.",
+        "Una persona de 12 años que esté en el domicilio y haga constar su identidad.",
+        "La persona designada por la Administración para recibir la notificación fuera del domicilio.",
+        "Una persona mayor de 14 años que esté en el domicilio y haga constar su identidad."
+      ],
+      "answer": "D",
+      "explanation": "Si el interesado está ausente, puede recibir la notificación una persona mayor de catorce años que se encuentre en el domicilio. Debe hacer constar su identidad. [Art. 42.2 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a42) · [Bloque I, tema 8, § 3.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#33-notificación-en-papel-art-42-lpac)."
+    },
+    {
+      "id": 28,
+      "prompt": "Según la NTI de expediente electrónico, ¿cuál de estos datos de cada documento en el índice de intercambio tiene carácter obligatorio?",
+      "options": [
+        "Orden del documento dentro del expediente.",
+        "Huella digital del documento.",
+        "Fecha de incorporación al expediente.",
+        "Nombre del fichero en el ordenador del interesado."
+      ],
+      "answer": "B",
+      "explanation": "Por cada documento, el índice de intercambio incorpora obligatoriamente el identificador, la huella digital y la función resumen utilizada. La fecha de incorporación y el orden del documento son opcionales. [NTI de expediente electrónico](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13170) · [Bloque I, tema 8, § 6.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#62-documento-expediente-y-digitalización)."
+    },
+    {
+      "id": 29,
+      "prompt": "Según el artículo 70 LPAC, un mismo documento electrónico:",
+      "options": [
+        "Para incorporar el documento a otro expediente debe convertirse previamente a papel.",
+        "Debe adscribirse a un expediente y quedar fuera de cualquier otro.",
+        "Puede formar parte de distintos expedientes administrativos.",
+        "Debe eliminarse de su expediente original al incorporarse a otro."
+      ],
+      "answer": "C",
+      "explanation": "La ley permite que un mismo documento electrónico integre diferentes expedientes. Su incorporación a uno de ellos no impide incluirlo en los demás. [Art. 70.3 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a70) · [Bloque I, tema 8, § 2.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#25-expediente-y-archivo-electrónico-arts-17-y-70-lpac-art-46-lrjsp)."
+    },
+    {
+      "id": 30,
+      "prompt": "Señale el artículo de la Ley 40/2015 que sirve de fundamento legal al ENS y al ENI.",
+      "options": [
+        "156.",
+        "155.",
+        "158.",
+        "157."
+      ],
+      "answer": "A",
+      "explanation": "El artículo 156 de la Ley 40/2015 establece el fundamento legal de ambos esquemas. El ENI se desarrolla en el RD 4/2010 y el ENS en el RD 311/2022. [Art. 156 Ley 40/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a156) · [Bloque I, tema 8, § 1.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#11-marco-normativo) · [Bloque I, tema 8, § 4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#41-objeto-y-ámbito-de-aplicación) · [Bloque I, tema 8, § 5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#5-esquema-nacional-de-interoperabilidad-eni)."
+    },
+    {
+      "id": 31,
+      "prompt": "Según el artículo 31 LPAC, ¿cuándo debe permitir la presentación de documentos el registro electrónico?",
+      "options": [
+        "Durante el horario de las oficinas de asistencia.",
+        "Durante los días hábiles, de 8 a 20 horas.",
+        "Las 24 horas de todos los días del año.",
+        "Las 24 horas de los días hábiles."
+      ],
+      "answer": "C",
+      "explanation": "El registro electrónico debe admitir documentos las veinticuatro horas de todos los días del año. Las reglas de cómputo determinan la fecha que se toma a efectos del plazo. [Art. 31.2.a Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a31) · [Bloque I, tema 8, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#23-cómputo-de-plazos-arts-3032-lpac)."
+    },
+    {
+      "id": 32,
+      "prompt": "La obligación de relación electrónica de los profesionales sujetos a colegiación obligatoria se refiere a:",
+      "options": [
+        "Los trámites internos del colegio profesional en lugar de los realizados ante la Administración en ejercicio de su actividad.",
+        "Los trámites que realicen en ejercicio de su actividad profesional.",
+        "Los trámites de renovación de la colegiación, dejando fuera el resto de la actividad profesional.",
+        "Cualquier actuación privada o profesional sin distinción."
+      ],
+      "answer": "B",
+      "explanation": "La obligación por colegiación se aplica a los trámites y actuaciones realizados en ejercicio de la actividad profesional. El criterio es la vinculación del trámite con esa actividad. [Art. 14.2.c Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a14) · [Bloque I, tema 8, § 1.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#14-derecho-y-obligación-de-relacionarse-electrónicamente-art-14-lpac)."
+    },
+    {
+      "id": 33,
+      "prompt": "Para justificar la sustitución de una medida del anexo II por una alternativa de protección equivalente, ¿qué guía es la específica?",
+      "options": [
+        "CCN-STIC 812.",
+        "CCN-STIC 823.",
+        "CCN-STIC 820.",
+        "CCN-STIC 819."
+      ],
+      "answer": "D",
+      "explanation": "La guía CCN-STIC 819 trata las medidas compensatorias. Orienta la documentación que permite justificar una protección al menos equivalente a la de la medida sustituida. [Catálogo de guías CCN-STIC 800](https://www.ccn-cert.cni.es/es/series-ccn-stic/series/800-guia-esquema-nacional-de-seguridad.html) · [Art. 28.3 RD 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a2-10) · [Bloque I, tema 8, § 4.10.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#4101-guías-generales-de-adecuación-y-conformidad) · [Bloque I, tema 8, § 4.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#46-medidas-de-seguridad-art-28-y-anexo-ii)."
+    },
+    {
+      "id": 34,
+      "prompt": "Un ciudadano no obligado presenta un escrito en papel en una oficina de asistencia en materia de registros. Como regla general, ¿qué ocurre con el original tras digitalizarlo?",
+      "options": [
+        "Se remite al archivo histórico de la oficina.",
+        "Se destruye en la oficina una vez digitalizado.",
+        "Se conserva en la oficina hasta que prescriba el procedimiento.",
+        "Se devuelve al interesado, salvo los supuestos legalmente exceptuados."
+      ],
+      "answer": "D",
+      "explanation": "La oficina digitaliza el documento en papel para incorporarlo al expediente y devuelve el original. Se exceptúan, entre otros, los casos en que una norma exige custodiarlo. [Art. 16.5 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a16) · [Bloque I, tema 8, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#22-registro-electrónico-art-16-lpac) · [Bloque I, tema 8, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#24-documentos-electrónicos-y-copias-auténticas-arts-2628-lpac)."
+    },
+    {
+      "id": 35,
+      "prompt": "En el anexo II del RD 311/2022, ¿qué medida corresponde a los sellos de tiempo?",
+      "options": [
+        "mp.info.3.",
+        "mp.info.6.",
+        "mp.info.5.",
+        "mp.info.4."
+      ],
+      "answer": "D",
+      "explanation": "La medida `mp.info.4` corresponde a los sellos de tiempo. Se encuadra en la protección de la información y se vincula a la trazabilidad. [Anexo II ENS](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai-2) · [Bloque I, tema 8, § 4.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#46-medidas-de-seguridad-art-28-y-anexo-ii)."
+    },
+    {
+      "id": 36,
+      "prompt": "Indique cuál de las guías de la serie 800 recoge las responsabilidades y funciones de seguridad del ENS.",
+      "options": [
+        "CCN-STIC 809.",
+        "CCN-STIC 801.",
+        "CCN-STIC 803.",
+        "CCN-STIC 805."
+      ],
+      "answer": "B",
+      "explanation": "La guía CCN-STIC 801 concreta las responsabilidades y funciones de los distintos roles de seguridad del ENS. [Catálogo de guías CCN-STIC 800](https://www.ccn-cert.cni.es/es/series-ccn-stic/series/800-guia-esquema-nacional-de-seguridad.html) · [Bloque I, tema 8, § 4.10.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#4101-guías-generales-de-adecuación-y-conformidad)."
+    },
+    {
+      "id": 37,
+      "prompt": "Para gestionar documentos electrónicos durante todo su ciclo de vida se precisa un esquema de metadatos. Identifique el esquema correspondiente.",
+      "options": [
+        "e-EMGDE.",
+        "OCSP.",
+        "SICRES.",
+        "SCSP."
+      ],
+      "answer": "A",
+      "explanation": "El e-EMGDE es el Esquema de Metadatos para la Gestión del Documento Electrónico. Describe documentos y su contexto a lo largo del ciclo de vida. [Art. 21 RD 4/2010](https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a21) · [Bloque I, tema 8, § 5.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#53-gestión-documental-y-conservación-arts-2124-eni)."
+    },
+    {
+      "id": 38,
+      "prompt": "Los datos que deben intercambiar las entidades registrales para transmitir sus asientos se modelan conforme a la norma técnica conocida como:",
+      "options": [
+        "NTI de política de firma electrónica.",
+        "NTI de catálogo de estándares.",
+        "SICRES.",
+        "NTI de digitalización de documentos."
+      ],
+      "answer": "C",
+      "explanation": "SICRES define cómo se estructuran los datos y los mensajes de control para intercambiar asientos. SIR proporciona la infraestructura que los transmite. [NTI SICRES 4.0](https://www.boe.es/buscar/act.php?id=BOE-A-2021-13749) · [Bloque I, tema 8, § 6.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#64-sicres-y-el-intercambio-registral)."
+    },
+    {
+      "id": 39,
+      "prompt": "¿Qué guía está dedicada al Perfil de Cumplimiento Específico de Requisitos Fundamentales de Seguridad (PCE-RFS)?",
+      "options": [
+        "CCN-STIC 800.",
+        "CCN-STIC 890.",
+        "CCN-STIC 881.",
+        "CCN-STIC 883."
+      ],
+      "answer": "B",
+      "explanation": "La guía CCN-STIC 890 está dedicada a la adecuación al ENS mediante el Perfil de Cumplimiento Específico de Requisitos Fundamentales de Seguridad. [Guía CCN-STIC 890](https://www.ccn-cert.cni.es/es/seguridad-al-dia/novedades-ccn-cert/13090-actualizada-la-guia-ccn-stic-890-sobre-adecuacion-al-ens-conforme-al-perfil-de-cumplimiento-especifico-de-requisitos-fundamentales-de-seguridad.html) · [Bloque I, tema 8, § 4.10.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#4103-guías-sectoriales-y-perfiles-de-cumplimiento-específico)."
+    },
+    {
+      "id": 40,
+      "prompt": "Al presentar una solicitud en un registro electrónico, el sistema expide un recibo automático. Indique cuál de las opciones recoge información que debe incluir dicho recibo.",
+      "options": [
+        "Fecha, hora, número de entrada y acreditación de los documentos acompañantes.",
+        "El número de identificación fiscal de la autoridad competente para resolver.",
+        "El código del procedimiento y la fecha prevista de resolución.",
+        "La firma manuscrita del funcionario receptor."
+      ],
+      "answer": "A",
+      "explanation": "El recibo automático acredita la fecha, la hora y el número de entrada. También deja constancia de los documentos acompañantes para garantizar su integridad y el no repudio. [Art. 16.3 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a16) · [Bloque I, tema 8, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#22-registro-electrónico-art-16-lpac)."
+    },
+    {
+      "id": 41,
+      "prompt": "Según el artículo 28 LPAC, ¿en qué supuesto no cabe oponerse a la consulta de documentos cuya aportación se exige?",
+      "options": [
+        "En el ejercicio de potestades sancionadoras o de inspección.",
+        "En toda consulta de datos de contacto.",
+        "En todo procedimiento de concesión de subvenciones.",
+        "En cualquier procedimiento iniciado a solicitud del interesado."
+      ],
+      "answer": "A",
+      "explanation": "El interesado puede oponerse a la consulta de documentos en los términos del artículo 28.2. La oposición se excluye cuando la aportación se exige en el ejercicio de potestades sancionadoras o de inspección. [Art. 28.2 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a28) · [Bloque I, tema 8, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#24-documentos-electrónicos-y-copias-auténticas-arts-2628-lpac)."
+    },
+    {
+      "id": 42,
+      "prompt": "¿A quién corresponde determinar la categoría de seguridad del sistema a partir de las valoraciones de información y servicios?",
+      "options": [
+        "Responsable del sistema.",
+        "Responsable de la seguridad.",
+        "Delegado de protección de datos.",
+        "Entidad auditora."
+      ],
+      "answer": "B",
+      "explanation": "Los responsables de la información y los servicios valoran el impacto por dimensión. El responsable de la seguridad determina la categoría del sistema a partir de esas valoraciones. [Art. 41.2 RD 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a4-3) · [Anexo I ENS](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai) · [Bloque I, tema 8, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#43-dimensiones-niveles-y-categorías-anexo-i) · [Bloque I, tema 8, § 4.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#44-política-de-seguridad-y-responsabilidades-arts-1113)."
+    },
+    {
+      "id": 43,
+      "prompt": "¿Cuál de los siguientes sujetos está obligado por el artículo 14.2 LPAC a relacionarse electrónicamente con las Administraciones?",
+      "options": [
+        "Toda persona física mayor de edad.",
+        "Toda persona que haya obtenido un certificado electrónico.",
+        "Todo profesional titulado, aunque actúe en su vida privada.",
+        "Una entidad sin personalidad jurídica."
+      ],
+      "answer": "D",
+      "explanation": "Las entidades sin personalidad jurídica figuran expresamente entre los sujetos obligados a relacionarse electrónicamente con las Administraciones. [Art. 14.2.b Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a14) · [Bloque I, tema 8, § 1.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#14-derecho-y-obligación-de-relacionarse-electrónicamente-art-14-lpac)."
+    },
+    {
+      "id": 44,
+      "prompt": "Conforme a los artículos 30.2 y 40.2 LPAC, ¿en qué plazo debe cursarse la notificación de un acto?",
+      "options": [
+        "Diez días naturales.",
+        "Un mes.",
+        "Cinco días hábiles.",
+        "Diez días hábiles."
+      ],
+      "answer": "D",
+      "explanation": "La notificación debe cursarse en diez días desde que se dicta el acto. Como el precepto no los declara naturales, se computan como hábiles. [Art. 40.2 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a40) · [Art. 30.2 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30) · [Bloque I, tema 8, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#31-requisitos-generales-arts-4041-lpac) · [Bloque I, tema 8, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#23-cómputo-de-plazos-arts-3032-lpac)."
+    },
+    {
+      "id": 45,
+      "prompt": "En SICRES 4.0, el registro de origen recibe un ACK de aceptación tras enviar un asiento. ¿Qué acredita ese mensaje?",
+      "options": [
+        "Que el destinatario ha accedido al contenido de una notificación.",
+        "Que el asiento ya está confirmado en firme por el registro de destino.",
+        "Que el registro de destino ha rechazado el asiento.",
+        "Que el mensaje de datos se recibió correctamente desde el punto de vista técnico."
+      ],
+      "answer": "D",
+      "explanation": "El ACK confirma la recepción técnica del mensaje de datos. La aceptación del asiento por el registro de destino se comunica mediante un mensaje distinto. [NTI SICRES 4.0](https://www.boe.es/buscar/act.php?id=BOE-A-2021-13749) · [Bloque I, tema 8, § 6.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#64-sicres-y-el-intercambio-registral)."
+    },
+    {
+      "id": 46,
+      "prompt": "Si una incidencia técnica impide el funcionamiento ordinario de una aplicación, el artículo 32.4 LPAC permite:",
+      "options": [
+        "Declarar inhábil el día en que se produjo la incidencia para todos los procedimientos en curso.",
+        "Reabrir los plazos que ya hubieran vencido al iniciarse la incidencia técnica.",
+        "Suspender todos los procedimientos con una comunicación interna dirigida a las unidades que los tramitan.",
+        "Ampliar plazos no vencidos y publicar en la sede la incidencia y la ampliación concreta."
+      ],
+      "answer": "D",
+      "explanation": "Si una incidencia impide el funcionamiento ordinario de una aplicación, la Administración puede ampliar los plazos que aún no hayan vencido. En la sede debe publicar la incidencia y el alcance concreto de la ampliación. [Art. 32.4 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a32) · [Bloque I, tema 8, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#23-cómputo-de-plazos-arts-3032-lpac)."
+    },
+    {
+      "id": 47,
+      "prompt": "Si la notificación electrónica es obligatoria y no se accede a su contenido, ¿cuándo se entiende rechazada según el artículo 43.2 LPAC?",
+      "options": [
+        "Transcurridos quince días naturales desde su envío.",
+        "Transcurridos diez días hábiles desde el aviso.",
+        "Transcurridos diez días naturales desde su puesta a disposición.",
+        "Transcurridos veinte días hábiles desde la puesta a disposición."
+      ],
+      "answer": "C",
+      "explanation": "Cuando la notificación electrónica sea obligatoria o se haya elegido expresamente, se entiende rechazada si nadie accede a ella dentro de los diez días naturales siguientes a su puesta a disposición. [Art. 43.2 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43) · [Bloque I, tema 8, § 3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#32-práctica-electrónica-art-43-lpac-arts-4245-rd-2032021)."
+    },
+    {
+      "id": 48,
+      "prompt": "Además de reevaluar la categoría del sistema cuando haya cambios significativos, el anexo I del ENS exige una revisión periódica. Señale la frecuencia.",
+      "options": [
+        "Anual.",
+        "Quinquenal.",
+        "Trienal.",
+        "Bienal."
+      ],
+      "answer": "A",
+      "explanation": "La categoría se reevalúa anualmente. También debe revisarse cuando cambian de manera significativa los criterios utilizados para determinarla. [Anexo I ENS](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai) · [Bloque I, tema 8, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#43-dimensiones-niveles-y-categorías-anexo-i)."
+    },
+    {
+      "id": 49,
+      "prompt": "Un órgano propone sustituir una medida del anexo II del ENS por otra compensatoria. Seleccione la condición que debe cumplir la sustitución.",
+      "options": [
+        "Protección de menor alcance si el coste de la medida original resulta desproporcionado.",
+        "Protección equivalente y validación del proveedor, sin documentar la decisión.",
+        "Protección temporal mientras se aplaza la evaluación de la medida original.",
+        "Protección al menos equivalente, con justificación documentada y respeto de los requisitos mínimos."
+      ],
+      "answer": "D",
+      "explanation": "La alternativa debe ofrecer al menos la misma protección y respetar los principios y requisitos mínimos. La equivalencia se justifica documentalmente y la sustitución queda reflejada en la Declaración de Aplicabilidad. [Art. 28.3 RD 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a2-10) · [Bloque I, tema 8, § 4.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#46-medidas-de-seguridad-art-28-y-anexo-ii)."
+    },
+    {
+      "id": 50,
+      "prompt": "¿Durante cuánto tiempo puede extenderse el plazo de dos años de auditoría si concurren impedimentos de fuerza mayor no imputables al titular?",
+      "options": [
+        "Tres meses.",
+        "Seis meses.",
+        "Un año.",
+        "Quince días."
+      ],
+      "answer": "A",
+      "explanation": "La fuerza mayor que no pueda imputarse al titular permite extender hasta tres meses el plazo de dos años de la auditoría ordinaria. [Art. 31.1 RD 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a3-3) · [Bloque I, tema 8, § 4.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#47-auditoría-y-conformidad-arts-31-y-38)."
+    },
+    {
+      "id": 51,
+      "prompt": "Antes de expirar un poder inscrito, se acuerda su prórroga. ¿Cuál es el máximo de vigencia de la prórroga?",
+      "options": [
+        "Diez años desde su inscripción.",
+        "Cinco años desde su inscripción.",
+        "Dos años desde su inscripción.",
+        "Cinco años desde la inscripción inicial."
+      ],
+      "answer": "B",
+      "explanation": "La prórroga acordada antes de que expire el poder tiene un máximo de cinco años. El cómputo comienza con la inscripción de la prórroga. [Art. 6.6 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a6) · [Bloque I, tema 8, § 1.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#16-representación-y-apoderamientos-arts-56-lpac)."
+    },
+    {
+      "id": 52,
+      "prompt": "El catálogo de estándares se revisa con la siguiente periodicidad conforme a su NTI:",
+      "options": [
+        "Anual.",
+        "Cada cinco años.",
+        "Cuando se modifica el ENI, sin una revisión periódica.",
+        "Cada dos años."
+      ],
+      "answer": "A",
+      "explanation": "La norma prevé una revisión anual del catálogo. La revisión permite valorar la incorporación, actualización o retirada de estándares. [NTI de catálogo de estándares](https://www.boe.es/eli/es/res/2012/10/03/%283%29) · [Bloque I, tema 8, § 5.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#52-estándares-infraestructuras-y-servicios-comunes)."
+    },
+    {
+      "id": 53,
+      "prompt": "En una actuación administrativa automatizada, ¿qué órgano debe determinarse previamente, además de los responsables técnicos y de control?",
+      "options": [
+        "El responsable a efectos de impugnación.",
+        "El órgano judicial que resolverá cualquier recurso futuro.",
+        "La autoridad de certificación que firma todos los actos.",
+        "El órgano sindical que representa al personal."
+      ],
+      "answer": "A",
+      "explanation": "Además de designar a los órganos responsables del sistema y su control, debe indicarse previamente el órgano que se considera responsable a efectos de impugnación. [Art. 41.2 Ley 40/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a41) · [Bloque I, tema 8, § 2.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#26-funcionamiento-electrónico-interno-arts-4045-lrjsp)."
+    },
+    {
+      "id": 54,
+      "prompt": "Para mantener accesibles e interpretables los documentos electrónicos a largo plazo, señale la dimensión de la interoperabilidad especialmente relevante.",
+      "options": [
+        "Semántica.",
+        "Temporal.",
+        "Económica.",
+        "Organizativa."
+      ],
+      "answer": "B",
+      "explanation": "La interoperabilidad temporal permite que los documentos sigan accesibles e interpretables con el paso del tiempo, incluso si cambian los sistemas o formatos. [Art. 6 RD 4/2010](https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a6) · [Bloque I, tema 8, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#51-objeto-y-principios) · [Bloque I, tema 8, § 5.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#53-gestión-documental-y-conservación-arts-2124-eni)."
+    },
+    {
+      "id": 55,
+      "prompt": "Señale cuál de estas guías trata la declaración y certificación de conformidad con el ENS y sus distintivos.",
+      "options": [
+        "CCN-STIC 804.",
+        "CCN-STIC 809.",
+        "CCN-STIC 802.",
+        "CCN-STIC 815."
+      ],
+      "answer": "B",
+      "explanation": "La guía CCN-STIC 809 desarrolla la declaración y certificación de conformidad con el ENS. Incluye modelos y distintivos para identificar la conformidad. [Catálogo de guías CCN-STIC 800](https://www.ccn-cert.cni.es/es/series-ccn-stic/series/800-guia-esquema-nacional-de-seguridad.html) · [Bloque I, tema 8, § 4.10.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#4101-guías-generales-de-adecuación-y-conformidad)."
+    },
+    {
+      "id": 56,
+      "prompt": "¿Cuál es el objeto principal de la guía CCN-STIC 803?",
+      "options": [
+        "Criptología de empleo en el ENS.",
+        "Medidas compensatorias.",
+        "Valoración de los sistemas.",
+        "Política de seguridad de la información."
+      ],
+      "answer": "C",
+      "explanation": "La guía CCN-STIC 803 orienta la valoración de los sistemas. Relaciona el impacto en la información y los servicios con los niveles de seguridad y la categoría global. [Catálogo de guías CCN-STIC 800](https://www.ccn-cert.cni.es/es/series-ccn-stic/series/800-guia-esquema-nacional-de-seguridad.html) · [Bloque I, tema 8, § 4.10.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#4101-guías-generales-de-adecuación-y-conformidad) · [Bloque I, tema 8, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#43-dimensiones-niveles-y-categorías-anexo-i)."
+    },
+    {
+      "id": 57,
+      "prompt": "¿En qué supuesto puede practicarse una notificación por medios no electrónicos aunque proceda ordinariamente la vía electrónica?",
+      "options": [
+        "Preferencia unilateral del órgano por el soporte papel sin otra circunstancia.",
+        "Mera existencia de un certificado electrónico caducado.",
+        "Ausencia de una dirección de correo electrónico del interesado en cualquier procedimiento.",
+        "Comparecencia espontánea en una oficina de asistencia con solicitud de notificación personal en ese momento."
+      ],
+      "answer": "D",
+      "explanation": "Si el interesado o su representante se presenta espontáneamente en una oficina de asistencia y pide recibir la notificación en ese momento, puede practicarse allí por medios no electrónicos. [Art. 41.1.a Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a41) · [Bloque I, tema 8, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#31-requisitos-generales-arts-4041-lpac)."
+    },
+    {
+      "id": 58,
+      "prompt": "Las medidas de seguridad del ENS figuran en el anexo:",
+      "options": [
+        "IV.",
+        "III.",
+        "I.",
+        "II."
+      ],
+      "answer": "D",
+      "explanation": "El anexo II contiene el catálogo de medidas de seguridad y sus refuerzos. El anexo I se ocupa de la categorización y el III de la auditoría. [Anexo II ENS](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai-2) · [Bloque I, tema 8, § 4.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#46-medidas-de-seguridad-art-28-y-anexo-ii)."
+    },
+    {
+      "id": 59,
+      "prompt": "¿Cuál de estas combinaciones corresponde a las tres familias de medidas del anexo II ENS?",
+      "options": [
+        "Marco jurídico, marco semántico y medidas de auditoría.",
+        "Marco organizativo, marco operacional y medidas de protección.",
+        "Marco organizativo, marco técnico y medidas de interoperabilidad.",
+        "Marco operacional, marco temporal y medidas correctivas."
+      ],
+      "answer": "B",
+      "explanation": "El anexo II distingue medidas del marco organizativo, del marco operacional y de protección. Sus identificadores comienzan respectivamente por `org`, `op` y `mp`. [Anexo II ENS](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai-2) · [Bloque I, tema 8, § 4.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#46-medidas-de-seguridad-art-28-y-anexo-ii)."
+    },
+    {
+      "id": 60,
+      "prompt": "Se notifica una resolución el viernes y se concede un plazo de tres días hábiles. No existen festivos adicionales. ¿Cuándo vence?",
+      "options": [
+        "El lunes siguiente.",
+        "El miércoles siguiente.",
+        "El jueves siguiente.",
+        "El martes siguiente."
+      ],
+      "answer": "B",
+      "explanation": "El cómputo empieza después de la notificación y excluye sábado y domingo. Lunes, martes y miércoles son los tres días hábiles del plazo. [Art. 30.2 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30) · [Art. 30.3 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30) · [Bloque I, tema 8, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#23-cómputo-de-plazos-arts-3032-lpac)."
+    },
+    {
+      "id": 61,
+      "prompt": "¿Dónde debe efectuarse el anuncio de notificación infructuosa en los supuestos del artículo 44 LPAC?",
+      "options": [
+        "En el tablón de la oficina que tramitó el expediente.",
+        "En la sede del órgano emisor, con valor de anuncio oficial estatal.",
+        "En el Boletín Oficial del Estado, mediante la publicación del anuncio de notificación.",
+        "En el boletín oficial de la provincia en sustitución del anuncio estatal."
+      ],
+      "answer": "C",
+      "explanation": "Cuando la notificación resulta infructuosa en los supuestos del artículo 44, debe publicarse un anuncio en el BOE. Los avisos adicionales que procedan no sustituyen esa publicación. [Art. 44 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a44) · [Bloque I, tema 8, § 3.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#34-notificación-infructuosa-y-publicación-arts-4445-lpac)."
+    },
+    {
+      "id": 62,
+      "prompt": "La puesta a disposición de una notificación electrónica dentro del plazo máximo para resolver y notificar, sin que aún se haya accedido a ella:",
+      "options": [
+        "Determina por sí sola el rechazo expreso del interesado.",
+        "Inicia en el mismo instante el plazo de recurso del destinatario.",
+        "Permite entender cumplida la obligación de notificar dentro de ese plazo, sin equivaler al acceso efectivo.",
+        "Debe completarse con una notificación en papel para cumplir ese plazo."
+      ],
+      "answer": "C",
+      "explanation": "La puesta a disposición permite acreditar el cumplimiento de la obligación de notificar dentro del plazo máximo del procedimiento. El acceso al contenido determina cuándo se practica efectivamente la notificación. [Art. 40.4 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a40) · [Art. 43.3 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43) · [Bloque I, tema 8, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#31-requisitos-generales-arts-4041-lpac) · [Bloque I, tema 8, § 3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#32-práctica-electrónica-art-43-lpac-arts-4245-rd-2032021)."
+    },
+    {
+      "id": 63,
+      "prompt": "Según el artículo 16 LPAC, los registros propios de los organismos públicos deben estar:",
+      "options": [
+        "Interoperables e interconectados con el registro electrónico general correspondiente.",
+        "Aislados del registro general para garantizar su independencia.",
+        "Desconectados de los registros de otras Administraciones.",
+        "Interconectados con registros de su mismo organismo, al margen del registro electrónico general."
+      ],
+      "answer": "A",
+      "explanation": "Los registros propios de los organismos públicos deben ser interoperables y estar interconectados con el registro electrónico general de la Administración correspondiente. [Art. 16.1 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a16) · [Bloque I, tema 8, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#22-registro-electrónico-art-16-lpac)."
+    },
+    {
+      "id": 64,
+      "prompt": "Una empresa privada suministra una solución para el ejercicio de potestades administrativas en virtud de un contrato público. ¿Cómo se aplica el ENS a sus sistemas comprendidos en esa relación?",
+      "options": [
+        "Se aplica a empresas con capital público mayoritario y excluye a contratistas privados.",
+        "Se aplica en los términos del RD 311/2022 y de los requisitos contractuales correspondientes.",
+        "La certificación ISO 9001 sustituye los requisitos de seguridad del ENS.",
+        "No se aplica por tratarse de una empresa privada."
+      ],
+      "answer": "B",
+      "explanation": "El ENS se aplica a los sistemas privados que, en virtud de una relación contractual, prestan servicios o suministran soluciones para el ejercicio de competencias y potestades administrativas. La contratación debe recoger los requisitos de conformidad aplicables. [Art. 2.3 RD 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a2) · [Bloque I, tema 8, § 4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#41-objeto-y-ámbito-de-aplicación)."
+    },
+    {
+      "id": 65,
+      "prompt": "El archivo electrónico único del artículo 17 LPAC se refiere a documentos de:",
+      "options": [
+        "Solicitudes aún pendientes de iniciar el procedimiento.",
+        "Procedimientos administrativos que han finalizado.",
+        "Procedimientos administrativos en fase de instrucción.",
+        "Documentos privados conservados por los ciudadanos."
+      ],
+      "answer": "B",
+      "explanation": "El archivo electrónico único conserva los documentos electrónicos de procedimientos ya finalizados. El expediente activo se gestiona durante la tramitación. [Art. 17.1 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a17) · [Bloque I, tema 8, § 2.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#25-expediente-y-archivo-electrónico-arts-17-y-70-lpac-art-46-lrjsp)."
+    },
+    {
+      "id": 66,
+      "prompt": "Según el artículo 11 ENI, las Administraciones deben ofrecer sus servicios y documentos electrónicos como mínimo mediante:",
+      "options": [
+        "Estándares propietarios de un único fabricante.",
+        "Estándares abiertos.",
+        "Formatos elegidos libremente por el proveedor con independencia de su carácter abierto.",
+        "Formatos de uso minoritario previamente licenciados."
+      ],
+      "answer": "B",
+      "explanation": "Los documentos y servicios deben ofrecerse, como mínimo, mediante estándares abiertos. Los estándares ampliamente utilizados por la ciudadanía pueden emplearse de forma complementaria cuando proceda. [Art. 11.1 RD 4/2010](https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a11) · [Bloque I, tema 8, § 5.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#52-estándares-infraestructuras-y-servicios-comunes)."
+    },
+    {
+      "id": 67,
+      "prompt": "¿Dónde debe publicarse la disposición de creación de un registro electrónico según el artículo 16 LPAC?",
+      "options": [
+        "En el diario oficial correspondiente, con el texto disponible en la sede electrónica.",
+        "En el portal de transparencia de la Administración correspondiente.",
+        "En la intranet del órgano que haya creado el registro.",
+        "En el registro mercantil correspondiente."
+      ],
+      "answer": "A",
+      "explanation": "La disposición de creación se publica en el diario oficial correspondiente. Su texto íntegro debe estar disponible en la sede electrónica de acceso al registro. [Art. 16.1 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a16) · [Bloque I, tema 8, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#22-registro-electrónico-art-16-lpac)."
+    },
+    {
+      "id": 68,
+      "prompt": "El primer intento de notificación domiciliaria se efectúa a las 10:00 y resulta infructuoso. Dentro del plazo legal, ¿qué hora cumple los requisitos del segundo intento?",
+      "options": [
+        "12:00.",
+        "13:00.",
+        "16:00.",
+        "14:30."
+      ],
+      "answer": "C",
+      "explanation": "Si el primer intento fue antes de las quince horas, el segundo debe ser después de esa hora y dejar al menos tres horas de diferencia. A las dieciséis se cumplen ambas condiciones respecto de las diez. [Art. 42.2 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a42) · [Bloque I, tema 8, § 3.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#33-notificación-en-papel-art-42-lpac)."
+    },
+    {
+      "id": 69,
+      "prompt": "Un martes es festivo en el municipio de residencia del interesado, pero figura como hábil en el calendario publicado por la sede del registro electrónico donde presenta su escrito. A efectos del cómputo en ese registro, ¿cómo se considera el martes conforme al artículo 31 LPAC?",
+      "options": [
+        "Inhábil, por ser festivo en el municipio de residencia.",
+        "Hábil, según el calendario del registro electrónico.",
+        "Inhábil para el interesado y hábil para la Administración.",
+        "Hábil solo si el interesado presenta el escrito antes de las 15:00."
+      ],
+      "answer": "B",
+      "explanation": "Para el cómputo en el registro electrónico se utiliza el calendario de su sede. Si ese calendario marca el martes como hábil, el festivo del municipio de residencia no cambia la fecha a estos efectos. [Art. 31.3 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a31) · [Bloque I, tema 8, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#23-cómputo-de-plazos-arts-3032-lpac)."
+    },
+    {
+      "id": 70,
+      "prompt": "Un acto se notifica el 31 de enero de un año no bisiesto y se concede un mes de plazo. Si el último día de febrero es hábil, señale la fecha de vencimiento.",
+      "options": [
+        "El 28 de febrero.",
+        "El 27 de febrero.",
+        "El 2 de marzo.",
+        "El 1 de marzo."
+      ],
+      "answer": "A",
+      "explanation": "En los plazos por meses se busca el día equivalente al de la notificación. Como febrero no tiene día 31, el plazo vence el 28 si el año no es bisiesto y ese día es hábil. [Art. 30.4 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30) · [Bloque I, tema 8, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#23-cómputo-de-plazos-arts-3032-lpac)."
+    },
+    {
+      "id": 71,
+      "prompt": "Un sistema de categoría ALTA tiene nivel bajo en confidencialidad. ¿Qué efecto produce la categoría global sobre dicho nivel?",
+      "options": [
+        "Elimina la valoración de esa dimensión.",
+        "Lo convierte en medio por defecto.",
+        "No lo eleva automáticamente a alto.",
+        "Eleva a alto el nivel de confidencialidad al igualarlo con la categoría global."
+      ],
+      "answer": "C",
+      "explanation": "La categoría global toma como referencia la dimensión de mayor nivel. Las demás conservan su propia valoración, por lo que la confidencialidad puede seguir en nivel bajo. [Anexo I ENS](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai) · [Bloque I, tema 8, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#43-dimensiones-niveles-y-categorías-anexo-i)."
+    },
+    {
+      "id": 72,
+      "prompt": "¿Qué materia desarrolla la guía CCN-STIC 817?",
+      "options": [
+        "Gestión de ciberincidentes.",
+        "Protección de correo electrónico.",
+        "Indicadores y métricas.",
+        "Seguridad de redes inalámbricas."
+      ],
+      "answer": "A",
+      "explanation": "La guía CCN-STIC 817 aborda la gestión de ciberincidentes. Incluye criterios para clasificarlos, coordinar la respuesta y comunicar la información pertinente. [Catálogo de guías CCN-STIC 800](https://www.ccn-cert.cni.es/es/series-ccn-stic/series/800-guia-esquema-nacional-de-seguridad.html) · [Bloque I, tema 8, § 4.8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#48-estado-de-la-seguridad-y-respuesta-a-incidentes-arts-3234) · [Bloque I, tema 8, § 4.10.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#4102-guías-especializadas)."
+    },
+    {
+      "id": 73,
+      "prompt": "¿Cuál es la vigencia máxima de un poder inscrito en el registro electrónico de apoderamientos según el artículo 6 LPAC?",
+      "options": [
+        "Cinco años desde la inscripción.",
+        "Cuatro años desde la inscripción.",
+        "Diez años desde el otorgamiento.",
+        "Tres años desde el otorgamiento."
+      ],
+      "answer": "A",
+      "explanation": "El poder inscrito puede tener una duración determinada de hasta cinco años desde su inscripción. Antes de que expire puede revocarse o prorrogarse. [Art. 6.6 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a6) · [Bloque I, tema 8, § 1.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#16-representación-y-apoderamientos-arts-56-lpac)."
+    },
+    {
+      "id": 74,
+      "prompt": "¿Qué organismo elabora y difunde las guías CCN-STIC de adecuación al ENS?",
+      "options": [
+        "Instituto Nacional de Administración Pública.",
+        "Agencia Española de Protección de Datos.",
+        "Agencia Española de Supervisión de Inteligencia Artificial.",
+        "Centro Criptológico Nacional."
+      ],
+      "answer": "D",
+      "explanation": "El Centro Criptológico Nacional elabora y difunde las guías CCN-STIC para facilitar la aplicación del ENS. La serie 800 reúne las dedicadas a su adecuación y verificación. [Disposición adicional segunda ENS](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#da-2) · [Catálogo de guías CCN-STIC 800](https://www.ccn-cert.cni.es/es/series-ccn-stic/series/800-guia-esquema-nacional-de-seguridad.html) · [Bloque I, tema 8, § 4.9](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#49-desarrollo-normativo-y-técnico-del-ens) · [Bloque I, tema 8, § 4.10](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#410-guías-ccn-stic-de-la-serie-800)."
+    },
+    {
+      "id": 75,
+      "prompt": "¿Cuál es la resolución mínima fijada por la NTI de digitalización de documentos para la imagen electrónica?",
+      "options": [
+        "600 píxeles por pulgada.",
+        "100 píxeles por pulgada.",
+        "300 píxeles por pulgada.",
+        "200 píxeles por pulgada."
+      ],
+      "answer": "D",
+      "explanation": "La imagen obtenida al digitalizar documentos debe alcanzar como mínimo 200 píxeles por pulgada. La resolución se exige para blanco y negro, escala de grises o color. [NTI de digitalización de documentos](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13168) · [Bloque I, tema 8, § 6.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#62-documento-expediente-y-digitalización)."
+    },
+    {
+      "id": 76,
+      "prompt": "En la NTI de expediente electrónico, ¿qué elemento permite vincular los documentos al expediente y verificar su integridad al firmarse?",
+      "options": [
+        "Índice electrónico.",
+        "Certificado de autenticación del navegador.",
+        "Número de teléfono del interesado.",
+        "Registro de apoderamientos."
+      ],
+      "answer": "A",
+      "explanation": "El índice electrónico vincula los documentos al expediente mediante sus identificadores y huellas. Su autenticación permite verificar la integridad del conjunto. [NTI de expediente electrónico](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13170) · [Art. 51 RD 203/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a5-3) · [Bloque I, tema 8, § 2.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#25-expediente-y-archivo-electrónico-arts-17-y-70-lpac-art-46-lrjsp) · [Bloque I, tema 8, § 6.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#62-documento-expediente-y-digitalización)."
+    },
+    {
+      "id": 77,
+      "prompt": "Una Administración publica un documento electrónico meramente informativo. Según el artículo 26.3 de la Ley 39/2015, ¿qué requisito se mantiene aunque pueda prescindirse de firma electrónica?",
+      "options": [
+        "Asignar al documento número de entrada en un registro.",
+        "Autenticar el índice del expediente al que pertenece.",
+        "Emitir una copia auténtica previa a la publicación.",
+        "Identificar el origen del documento."
+      ],
+      "answer": "D",
+      "explanation": "Los documentos electrónicos publicados con mero fin informativo están exentos de firma electrónica. Se debe identificar su origen. [Ley 39/2015, art. 26.3](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a26) · [Bloque I, tema 8, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#24-documentos-electrónicos-y-copias-auténticas-arts-2628-lpac)."
+    },
+    {
+      "id": 78,
+      "prompt": "¿En qué anexo del RD 311/2022 se regulan las categorías de seguridad de los sistemas?",
+      "options": [
+        "Anexo I.",
+        "Anexo IV.",
+        "Anexo III.",
+        "Anexo II."
+      ],
+      "answer": "A",
+      "explanation": "El anexo I regula cómo se valoran las dimensiones y se determina la categoría del sistema. Distingue categorías BÁSICA, MEDIA y ALTA. [Anexo I ENS](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai) · [Bloque I, tema 8, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#43-dimensiones-niveles-y-categorías-anexo-i)."
+    },
+    {
+      "id": 79,
+      "prompt": "¿En qué anexo se regula la auditoría de la seguridad?",
+      "options": [
+        "I.",
+        "II.",
+        "III.",
+        "IV."
+      ],
+      "answer": "C",
+      "explanation": "El anexo III establece los criterios de auditoría de seguridad. Distingue el régimen de los sistemas básicos y el de las categorías MEDIA y ALTA. [Anexo III ENS](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai-3) · [Bloque I, tema 8, § 4.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#47-auditoría-y-conformidad-arts-31-y-38)."
+    },
+    {
+      "id": 80,
+      "prompt": "El lunes, el interesado recibe el texto íntegro de una resolución cuya notificación omite los recursos procedentes. El jueves interpone el recurso que corresponde, sin haber realizado antes actuaciones que acrediten su conocimiento del contenido y alcance de la resolución. ¿Cuándo surte efecto la notificación conforme al artículo 40.3 LPAC?",
+      "options": [
+        "El lunes, al recibir el texto íntegro.",
+        "El jueves, al interponer el recurso.",
+        "El viernes, al día siguiente de interponer el recurso.",
+        "Cuando la Administración vuelva a notificar la resolución con todos los requisitos."
+      ],
+      "answer": "B",
+      "explanation": "Al incluir el texto íntegro, la notificación puede surtir efecto cuando el interesado interpone el recurso procedente o realiza antes una actuación que demuestra que conoce el contenido y el alcance de la resolución. En este caso, surte efecto el jueves. [Art. 40.3 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a40) · [Bloque I, tema 8, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#31-requisitos-generales-arts-4041-lpac)."
+    },
+    {
+      "id": 81,
+      "prompt": "En un procedimiento iniciado de oficio, el destinatario está obligado a relacionarse electrónicamente, pero se desconocen sus datos de contacto para enviar avisos. Conforme al artículo 43 del RD 203/2021, la primera notificación:",
+      "options": [
+        "Se sustituye por una llamada telefónica.",
+        "Se practica en papel e informa de que las siguientes serán electrónicas.",
+        "Se omite hasta que el destinatario comunique sus datos.",
+        "Se publica directamente en el BOE por el órgano responsable del sistema."
+      ],
+      "answer": "B",
+      "explanation": "Si el procedimiento se inicia de oficio y faltan datos de contacto para enviar avisos, la primera notificación a la persona obligada se realiza en papel. En ella se indica que las siguientes serán electrónicas. [Art. 43.2 RD 203/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a4-5) · [Bloque I, tema 8, § 3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#32-práctica-electrónica-art-43-lpac-arts-4245-rd-2032021)."
+    },
+    {
+      "id": 82,
+      "prompt": "Al categorizar un sistema del ENS, hay que distinguir las exigencias propias del servicio de las que afectan a los datos que emplea. ¿A qué figura corresponden los requisitos de seguridad de la información?",
+      "options": [
+        "Responsable de la seguridad.",
+        "Responsable del sistema.",
+        "Responsable del servicio.",
+        "Responsable de la información."
+      ],
+      "answer": "D",
+      "explanation": "El responsable de la información determina los requisitos que debe cumplir la protección de los datos. El responsable del servicio fija los correspondientes a la prestación del servicio. [Art. 13.1 RD 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a1-5) · [Bloque I, tema 8, § 4.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#44-política-de-seguridad-y-responsabilidades-arts-1113)."
+    },
+    {
+      "id": 83,
+      "prompt": "Dos organismos acuerdan procedimientos y responsabilidades para intercambiar información. ¿Qué dimensión del ENI se refleja principalmente?",
+      "options": [
+        "Técnica.",
+        "Semántica.",
+        "Organizativa.",
+        "Temporal."
+      ],
+      "answer": "C",
+      "explanation": "El acuerdo sobre procesos, competencias y responsabilidades para facilitar el intercambio corresponde a la interoperabilidad organizativa. [Art. 6 RD 4/2010](https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a6) · [Bloque I, tema 8, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#51-objeto-y-principios)."
+    },
+    {
+      "id": 84,
+      "prompt": "Una vez seleccionadas las medidas de seguridad de un sistema, deben formalizarse conforme al artículo 28 ENS. Indique el documento utilizado para ello.",
+      "options": [
+        "Declaración de Aplicabilidad.",
+        "Plan de contratación anual.",
+        "Registro electrónico de apoderamientos.",
+        "Declaración de impacto ambiental."
+      ],
+      "answer": "A",
+      "explanation": "Las medidas que se aplican al sistema se identifican en la Declaración de Aplicabilidad. El responsable de la seguridad firma ese documento. [Art. 28.2 RD 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a2-10) · [Bloque I, tema 8, § 4.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#46-medidas-de-seguridad-art-28-y-anexo-ii)."
+    },
+    {
+      "id": 85,
+      "prompt": "Según el artículo 5 LPAC, ¿en qué actuación se presume la representación?",
+      "options": [
+        "Renuncia a derechos.",
+        "Desistimiento de acciones.",
+        "Interposición de recurso.",
+        "Acto de mero trámite."
+      ],
+      "answer": "D",
+      "explanation": "Para los actos y gestiones de mero trámite se presume la representación. Para actuaciones como formular solicitudes, interponer recursos o renunciar a derechos debe acreditarse. [Art. 5.3 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a5) · [Bloque I, tema 8, § 1.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#16-representación-y-apoderamientos-arts-56-lpac)."
+    },
+    {
+      "id": 86,
+      "prompt": "A efectos del artículo 43 LPAC, la comparecencia en sede electrónica se produce mediante:",
+      "options": [
+        "Acceso de una persona identificada a la página principal de la sede.",
+        "Acceso del interesado o su representante identificados al contenido de la notificación.",
+        "Acceso a la lista de notificaciones, sin abrir la que se ha puesto a disposición.",
+        "Acceso del destinatario al aviso enviado por correo electrónico o al móvil."
+      ],
+      "answer": "B",
+      "explanation": "La comparecencia electrónica consiste en acceder al contenido de la notificación con la identificación debida. Puede hacerlo el interesado o su representante. [Art. 43.1 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43) · [Bloque I, tema 8, § 3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#32-práctica-electrónica-art-43-lpac-arts-4245-rd-2032021)."
+    },
+    {
+      "id": 87,
+      "prompt": "De las siguientes descripciones, seleccione la que identifica una actuación administrativa automatizada conforme al artículo 41 LRJSP.",
+      "options": [
+        "Se identifica por utilizar IA generativa, aunque un empleado intervenga directamente en cada actuación.",
+        "Se realiza íntegramente por medios electrónicos dentro de un procedimiento, sin intervención directa de un empleado público.",
+        "Se realiza fuera del procedimiento administrativo y por encargo del interesado mediante un formulario.",
+        "Se realiza por medios electrónicos con validación y firma individual de cada actuación por un empleado."
+      ],
+      "answer": "B",
+      "explanation": "La actuación se realiza enteramente por medios electrónicos en el marco de un procedimiento administrativo, sin intervención directa de un empleado público. [Art. 41.1 Ley 40/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a41) · [Bloque I, tema 8, § 2.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#26-funcionamiento-electrónico-interno-arts-4045-lrjsp)."
+    },
+    {
+      "id": 88,
+      "prompt": "¿Con qué periodicidad mínima se realizan las auditorías ordinarias de los sistemas de categoría MEDIA o ALTA?",
+      "options": [
+        "Cada dos años.",
+        "Cada año.",
+        "Cada cinco años.",
+        "Cada tres años."
+      ],
+      "answer": "A",
+      "explanation": "En categorías MEDIA y ALTA se hace una auditoría ordinaria al menos cada dos años. Una modificación sustancial puede obligar antes a una auditoría extraordinaria. [Art. 31.1 RD 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a3-3) · [Anexo III ENS](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai-3) · [Bloque I, tema 8, § 4.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#47-auditoría-y-conformidad-arts-31-y-38)."
+    },
+    {
+      "id": 89,
+      "prompt": "Para preparar el proceso de auditoría de cumplimiento del ENS, ¿qué guía resulta específicamente pertinente?",
+      "options": [
+        "CCN-STIC 807.",
+        "CCN-STIC 815.",
+        "CCN-STIC 806.",
+        "CCN-STIC 802."
+      ],
+      "answer": "D",
+      "explanation": "La guía CCN-STIC 802 se dedica a las auditorías de cumplimiento del ENS. Orienta su preparación, ejecución y documentación de resultados. [Catálogo de guías CCN-STIC 800](https://www.ccn-cert.cni.es/es/series-ccn-stic/series/800-guia-esquema-nacional-de-seguridad.html) · [Bloque I, tema 8, § 4.10.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#4101-guías-generales-de-adecuación-y-conformidad) · [Bloque I, tema 8, § 4.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#47-auditoría-y-conformidad-arts-31-y-38)."
+    },
+    {
+      "id": 90,
+      "prompt": "Para seleccionar criterios criptográficos adecuados al ENS, ¿qué guía corresponde consultar?",
+      "options": [
+        "CCN-STIC 815.",
+        "CCN-STIC 812.",
+        "CCN-STIC 821.",
+        "CCN-STIC 807."
+      ],
+      "answer": "D",
+      "explanation": "La guía CCN-STIC 807 recoge criterios sobre criptología de empleo en el ENS. Sirve para seleccionar mecanismos de protección adecuados a los requisitos aplicables. [Catálogo de guías CCN-STIC 800](https://www.ccn-cert.cni.es/es/series-ccn-stic/series/800-guia-esquema-nacional-de-seguridad.html) · [Bloque I, tema 8, § 4.10.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#4102-guías-especializadas)."
+    },
+    {
+      "id": 91,
+      "prompt": "Para que un funcionario habilitado firme electrónicamente por un interesado no obligado que carece de medios, ¿qué requisito exige el artículo 12 LPAC?",
+      "options": [
+        "Una autorización judicial previa.",
+        "Una declaración tácita de consentimiento mediante silencio.",
+        "Identificación del interesado y consentimiento expreso del que quede constancia.",
+        "La cesión de la clave privada del interesado al funcionario."
+      ],
+      "answer": "C",
+      "explanation": "El interesado no obligado que carece de medios debe identificarse ante el funcionario habilitado. Ha de prestar su consentimiento expreso y debe quedar constancia de él. [Art. 12.2 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a12) · [Bloque I, tema 8, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#15-asistencia-identificación-y-firma-arts-912-lpac)."
+    },
+    {
+      "id": 92,
+      "prompt": "Si dos servicios del mismo sistema requieren respectivamente niveles bajo y medio de disponibilidad, ¿qué nivel se asigna a esa dimensión, considerando solo esos servicios?",
+      "options": [
+        "Se asigna la media aritmética de ambos.",
+        "BAJO.",
+        "ALTO.",
+        "MEDIO."
+      ],
+      "answer": "D",
+      "explanation": "El nivel de una dimensión es el mayor de las valoraciones de las informaciones y los servicios que la utilizan. Entre bajo y medio, se asigna medio a disponibilidad. [Anexo I ENS](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai) · [Bloque I, tema 8, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#43-dimensiones-niveles-y-categorías-anexo-i)."
+    },
+    {
+      "id": 93,
+      "prompt": "¿Qué norma regula actualmente el Esquema Nacional de Seguridad?",
+      "options": [
+        "RD 203/2021.",
+        "RD 4/2010.",
+        "RD 311/2022.",
+        "RD 3/2010."
+      ],
+      "answer": "C",
+      "explanation": "El Real Decreto 311/2022 regula el Esquema Nacional de Seguridad. Incluye sus principios, requisitos, medidas y mecanismos de conformidad. [RD 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191) · [Bloque I, tema 8, § 4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#41-objeto-y-ámbito-de-aplicación)."
+    },
+    {
+      "id": 94,
+      "prompt": "¿Qué guía aborda el uso seguro de servicios en la nube dentro del ENS?",
+      "options": [
+        "CCN-STIC 816.",
+        "CCN-STIC 814.",
+        "CCN-STIC 811.",
+        "CCN-STIC 823."
+      ],
+      "answer": "D",
+      "explanation": "La guía CCN-STIC 823 trata los servicios en la nube dentro del ENS. Aborda su protección a lo largo del ciclo de vida y el reparto de responsabilidades. [Guía CCN-STIC 823](https://www.ccn-cert.cni.es/es/seguridad-al-dia/novedades-ccn-cert/13214-el-centro-criptologico-nacional-actualiza-las-guias-sobre-servicios-en-la-nube-y-soluciones-en-modo-local.html) · [Bloque I, tema 8, § 4.10.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#4102-guías-especializadas)."
+    },
+    {
+      "id": 95,
+      "prompt": "Una modificación sustancial afecta a las medidas de seguridad de un sistema de categoría ALTA. ¿Qué procede según el artículo 31 ENS?",
+      "options": [
+        "Aplazar la comprobación de los cambios a la siguiente auditoría ordinaria.",
+        "Sustituir la auditoría por una comunicación informal.",
+        "Auditoría extraordinaria que reinicia el cómputo para la siguiente ordinaria.",
+        "Reclasificar el sistema como de categoría BÁSICA por el cambio."
+      ],
+      "answer": "C",
+      "explanation": "Una modificación sustancial que pueda afectar a las medidas de seguridad exige una auditoría extraordinaria. Su fecha reinicia el cómputo para la siguiente ordinaria. [Art. 31.1 RD 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a3-3) · [Bloque I, tema 8, § 4.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#47-auditoría-y-conformidad-arts-31-y-38)."
+    },
+    {
+      "id": 96,
+      "prompt": "¿Quién decide las medidas necesarias para satisfacer los requisitos de seguridad de la información y los servicios?",
+      "options": [
+        "Responsable de la seguridad.",
+        "Centro de respuesta a incidentes.",
+        "Responsable de la información.",
+        "Responsable del sistema."
+      ],
+      "answer": "A",
+      "explanation": "El responsable de la seguridad decide cómo satisfacer los requisitos de la información y los servicios mediante las medidas necesarias. El responsable del sistema se ocupa de implantarlas y operar el sistema. [Art. 13.1 RD 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a1-5) · [Bloque I, tema 8, § 4.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#44-política-de-seguridad-y-responsabilidades-arts-1113)."
+    },
+    {
+      "id": 97,
+      "prompt": "¿Cuál de estos principios NO es uno de los tres principios específicos enunciados en los artículos 4 a 7 del ENI?",
+      "options": [
+        "Diferenciación de responsabilidades de seguridad.",
+        "Interoperabilidad como cualidad integral.",
+        "Carácter multidimensional de la interoperabilidad.",
+        "Enfoque de soluciones multilaterales."
+      ],
+      "answer": "A",
+      "explanation": "El ENI enuncia la interoperabilidad como cualidad integral, su carácter multidimensional y el enfoque de soluciones multilaterales. La diferenciación de responsabilidades es un principio del ENS. [Art. 4 RD 4/2010](https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a4) · [Art. 5 RD 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a5) · [Bloque I, tema 8, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#51-objeto-y-principios)."
+    },
+    {
+      "id": 98,
+      "prompt": "¿Qué norma regula el Esquema Nacional de Interoperabilidad?",
+      "options": [
+        "RD 311/2022.",
+        "RD 3/2010.",
+        "RD 1112/2018.",
+        "RD 4/2010."
+      ],
+      "answer": "D",
+      "explanation": "El Real Decreto 4/2010 regula el Esquema Nacional de Interoperabilidad. Su desarrollo técnico se concreta, entre otros instrumentos, en las NTI. [RD 4/2010](https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331) · [Bloque I, tema 8, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#51-objeto-y-principios)."
+    },
+    {
+      "id": 99,
+      "prompt": "El origen de un documento administrativo electrónico debe identificarse aunque no requiera firma electrónica. Señale los documentos que se encuentran en ese supuesto conforme al artículo 26.3 LPAC.",
+      "options": [
+        "Los publicados con fin informativo y los ajenos a un expediente administrativo.",
+        "Los acuerdos electrónicos emitidos por un órgano colegiado al tramitar un expediente.",
+        "Las resoluciones de fin de procedimiento y las que decidan sobre medidas provisionales.",
+        "Los que contengan datos personales y se remitan al interesado por medios electrónicos."
+      ],
+      "answer": "A",
+      "explanation": "Los documentos electrónicos publicados con mero fin informativo y los que no forman parte de un expediente quedan exceptuados de firma electrónica. En ambos debe identificarse el origen. [Art. 26.3 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a26) · [Bloque I, tema 8, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#24-documentos-electrónicos-y-copias-auténticas-arts-2628-lpac)."
+    },
+    {
+      "id": 100,
+      "prompt": "Si un interesado recibe la misma notificación válidamente por dos canales distintos, ¿qué fecha se toma conforme al artículo 41.7 LPAC?",
+      "options": [
+        "La de la primera notificación producida.",
+        "La del aviso enviado al correo electrónico.",
+        "La del último acceso realizado.",
+        "La del canal de notificación elegido como preferente por el destinatario."
+      ],
+      "answer": "A",
+      "explanation": "Si la notificación se produce válidamente por más de un cauce, la fecha relevante es la de la primera que se haya practicado. [Art. 41.7 Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a41) · [Bloque I, tema 8, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#31-requisitos-generales-arts-4041-lpac)."
+    },
+    {
+      "id": 101,
+      "prompt": "Según el Esquema Nacional de Seguridad, ¿cuál de las siguientes medidas de seguridad afecta a la dimensión de Trazabilidad?",
+      "options": [
+        "Copias de seguridad.",
+        "Sellos de tiempo.",
+        "Cifrado.",
+        "Firma electrónica."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 19
+      },
+      "explanation": "En el ENS vigente los sellos de tiempo son mp.info.4 y se vinculan a trazabilidad; firma electrónica se vincula a integridad y autenticidad. [Bloque I, tema 8, § 4.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#46-medidas-de-seguridad-art-28-y-anexo-ii) · [Fuente oficial](https://www.boe.es/eli/es/rd/2022/05/03/311/con)"
+    },
+    {
+      "id": 102,
+      "prompt": "Conforme al artículo 30 de la Ley 39/2015, de Procedimiento Administrativo Común de las Administraciones Públicas, el cómputo de plazos señalados en días, siempre que por Ley o en el Derecho de la Unión Europea no se exprese otro cómputo, se entienden como:",
+      "options": [
+        "Días hábiles, contados a partir del día siguiente a aquel que tenga la notificación o publicación del acto de que se trate.",
+        "Días hábiles, contados a partir del mismo día a aquel que tenga la notificación o publicación del acto de que se trate.",
+        "Días naturales, contados a partir del día siguiente a aquel que tenga la notificación o publicación del acto de que se trate.",
+        "Días naturales, contados a partir del mismo día a aquel que tenga la notificación o publicación del acto de que se trate."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 20
+      },
+      "explanation": "Los días son hábiles por defecto, excluyendo sábados, domingos y festivos; el cómputo empieza el día siguiente de la notificación o publicación. [Bloque I, tema 8, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#23-cómputo-de-plazos-arts-3032-lpac)"
+    },
+    {
+      "id": 103,
+      "prompt": "La guía de auditoría, que identifica los requisitos a cumplir en conformidad con el Esquema Nacional de Interoperabilidad (ENI), contiene un conjunto de controles apropiados para evaluar el cumplimiento de lo previsto en el ENI, agrupados en tres categorías:",
+      "options": [
+        "Marco organizativo, Marco operacional y Medidas de protección.",
+        "Marco organizativo, Marco semántico y Marco de seguridad.",
+        "Evaluación organizativa, Evaluación semántica y Evaluación temporal.",
+        "Marco organizativo, Marco operacional y Medidas técnicas."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 21
+      },
+      "explanation": "La guía oficial de auditoría ENI distingue controles organizativos, de operación y requisitos técnicos de interoperabilidad. [Bloque I, tema 8, § 5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#5-esquema-nacional-de-interoperabilidad-eni) · [Fuente oficial](https://administracionelectronica.gob.es/estrategias/interoperabilidad/esquema-nacional-eni)"
+    },
+    {
+      "id": 104,
+      "prompt": "¿Cuál de las siguientes NO es una Norma Técnica de Interoperabilidad?",
+      "options": [
+        "Catálogo de estándares.",
+        "Modelo de Datos para el intercambio de asientos entre las Entidades Registrales.",
+        "Protocolo de gestión de recursos de la Administración.",
+        "Expediente Electrónico."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 22
+      },
+      "explanation": "La lista oficial de NTI no contiene un protocolo de gestión de recursos de la Administración. [Bloque I, tema 8, § 5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#5-esquema-nacional-de-interoperabilidad-eni)"
+    },
+    {
+      "id": 105,
+      "prompt": "Según el Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, ¿cuál de las siguientes medidas de seguridad afecta a la dimensión de Confidencialidad?",
+      "options": [
+        "Bloqueo de puesto de trabajo.",
+        "Firma electrónica.",
+        "Registro de la actividad.",
+        "Criptografía."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 15
+      },
+      "explanation": "Las medidas criptográficas de protección de comunicaciones e información preservan la confidencialidad, evitando acceso al contenido. [Bloque I, tema 8, § 4.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#46-medidas-de-seguridad-art-28-y-anexo-ii)"
+    },
+    {
+      "id": 106,
+      "prompt": "Señale la respuesta correcta sobre lo que establece la Norma Técnica de Interoperabilidad de Protocolos de Intermediación de Datos:",
+      "options": [
+        "Las tecnologías utilizadas para los intercambios se implementarán en base a estándares según lo establecido en la Norma Técnica de Interoperabilidad de Catálogo de estándares.",
+        "De forma general en servicios de intercambio se utilizará la versión 2.0 del protocolo SCSP (Sustitución de Certificados en Soporte Papel).",
+        "Emisores y Requirentes no mantendrán trazabilidad de los intercambios de datos producidos.",
+        "Los intercambios de información se podrán implementar a través de servicios web."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 16
+      },
+      "explanation": "La NTI de intermediación permite implementar intercambios mediante servicios web que normalizan las peticiones y respuestas. [Bloque I, tema 8, § 6.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#63-intermediación-de-datos-y-política-de-firma)"
+    },
+    {
+      "id": 107,
+      "prompt": "Señale la respuesta INCORRECTA sobre el uso obligatorio de firma requerida a los interesados por parte de las Administraciones Públicas que recoge el artículo 11 de Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:",
+      "options": [
+        "Conocer el estado de la tramitación.",
+        "Desistir de acciones.",
+        "Presentar declaraciones responsables o comunicaciones.",
+        "Formular solicitudes."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 10
+      },
+      "explanation": "El art. 11 LPAC solo exige firma en actuaciones tasadas, como solicitudes, declaraciones, recursos, desistimientos o renuncias; consultar el estado no figura. [Bloque I, tema 8, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#15-asistencia-identificación-y-firma-arts-912-lpac)"
+    },
+    {
+      "id": 108,
+      "prompt": "Señale la respuesta correcta respecto a las notificaciones según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:",
+      "options": [
+        "Toda notificación deberá ser cursada dentro del plazo de quince días a partir de la fecha en que el acto haya sido dictado.",
+        "Cuando los interesados en un procedimiento sean desconocidos, se ignore el lugar de la notificación o bien, intentada ésta, no se hubiese podido practicar, la notificación se hará por medio de un anuncio publicado en el BOE.",
+        "Las notificaciones se practicarán preferentemente en papel y, en todo caso, cuando el interesado resulte obligado a recibirlas por esta vía.",
+        "Cuando la notificación se practique en el domicilio del interesado, de no hallarse presente éste en el momento de entregarse la notificación, podrá hacerse cargo de ella cualquier persona mayor de dieciséis años que se encuentre en el domicilio y haga constar su identidad."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 16
+      },
+      "explanation": "Cuando no es posible notificar en los supuestos del art. 44 LPAC, se publica anuncio en el BOE obligatoriamente. [Bloque I, tema 8, § 3.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#34-notificación-infructuosa-y-publicación-arts-4445-lpac)"
+    },
+    {
+      "id": 109,
+      "prompt": "De acuerdo con el Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos, ¿cuál de las siguientes opciones forma parte del contenido mínimo que debe contener una sede electrónica?",
+      "options": [
+        "Relación de los canales de acceso electrónico a dicha sede como instrumento de comunicación para los ciudadanos.",
+        "Relación de los Puntos de Acceso General electrónicos que la referencian directa o indirectamente.",
+        "Normativa reguladora del Registro al que se acceda a través de la sede electrónica.",
+        "Enlace directo al Boletín Oficial correspondiente."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 17
+      },
+      "explanation": "El contenido mínimo de la sede incluye la normativa reguladora del registro accesible, según el RD 203/2021. [Bloque I, tema 8, § 2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#2-gestión-electrónica-de-los-procedimientos-administrativos)"
+    },
+    {
+      "id": 110,
+      "prompt": "¿Cuál de las siguientes opciones NO está considerada una norma técnica de interoperabilidad a desarrollar, de obligado cumplimiento por parte de las Administraciones Públicas, según el Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica?",
+      "options": [
+        "Norma Técnica de Interoperabilidad de Reutilización de Activos en modo producto y en modo servicio.",
+        "Norma Técnica de Interoperabilidad de Plan de Seguridad para gestión de ciberataques.",
+        "Norma Técnica de Interoperabilidad de Plan de Direccionamiento.",
+        "Norma Técnica de Interoperabilidad de Sistema de Referencia de documentos y repositorios de confianza."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 17
+      },
+      "explanation": "No existe una NTI de Plan de Seguridad para gestión de ciberataques; la seguridad de sistemas se regula mediante el ENS. [Bloque I, tema 8, § 6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#6-normas-técnicas-de-interoperabilidad-nti)"
+    },
+    {
+      "id": 111,
+      "prompt": "Con base en el Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, indique qué se define como un incidente de seguridad en el que, debido a una violación de las medidas técnicas u organizativas de seguridad, una información o un servicio quedan expuestos, o potencialmente expuestos, a un acceso no autorizado.",
+      "options": [
+        "Ciberincidente.",
+        "Ciberataque.",
+        "Compromiso de la seguridad.",
+        "Categoría de seguridad de un sistema."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 18
+      },
+      "explanation": "El ENS define compromiso de seguridad como incidente que afecta a una o varias dimensiones de seguridad. [Bloque I, tema 8, § 4.8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#48-estado-de-la-seguridad-y-respuesta-a-incidentes-arts-3234)"
+    },
+    {
+      "id": 112,
+      "prompt": "De conformidad con el artículo 13 del Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, ¿a quién le corresponde, por sí mismo o a través de recursos propios o contratados, encargarse de desarrollar la forma concreta de implementar la seguridad en el sistema y la supervisión de la operación diaria del mismo?",
+      "options": [
+        "Al responsable del sistema.",
+        "Al responsable del servicio del sistema.",
+        "Al responsable de la Inspección Técnica de Seguridad.",
+        "Al responsable de la seguridad."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 19
+      },
+      "explanation": "El responsable del sistema desarrolla, opera y mantiene el sistema conforme a las medidas de seguridad aplicables (art. 13 ENS). [Bloque I, tema 8, § 4.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#44-política-de-seguridad-y-responsabilidades-arts-1113)"
+    },
+    {
+      "id": 113,
+      "prompt": "Según el artículo 2 del Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos, el principio de personalización y proactividad se entiende como la capacidad de las Administraciones Públicas para:",
+      "options": [
+        "Proporcionar servicios precumplimentados y anticiparse a las posibles necesidades del usuario final, partiendo del conocimiento adquirido de este último.",
+        "Personalizar la imagen y el diseño de la sede electrónica según las preferencias de cada interesado.",
+        "Compartir datos y posibilitar el intercambio personalizado de información.",
+        "Verificar la identidad del usuario mediante múltiples factores de autenticación personalizados en función del riesgo del trámite."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 22
+      },
+      "explanation": "El principio de personalización y proactividad aspira a prestar servicios anticipados y precumplimentados según el art. 2 del RD 203/2021. [Bloque I, tema 8, § 1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#1-acceso-electrónico-a-los-servicios-públicos)"
+    },
+    {
+      "id": 114,
+      "prompt": "Con base en el Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, indique cuál de las siguientes medidas de seguridad pertenece al marco operacional:",
+      "options": [
+        "Protección del correo electrónico.",
+        "Protección de la integridad y de la autenticidad.",
+        "Protección frente a código dañino.",
+        "Protección de dispositivos portátiles."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 16
+      },
+      "explanation": "La protección ante código dañino es op.exp.6, una medida del marco operacional de explotación. [Bloque I, tema 8, § 4.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#46-medidas-de-seguridad-art-28-y-anexo-ii)"
+    },
+    {
+      "id": 115,
+      "prompt": "Según establece el Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos, indique qué afirmación es correcta sobre el funcionamiento del Registro de Funcionarios Habilitados:",
+      "options": [
+        "Deberá ser plenamente interoperable con los registros u otros sistemas equivalentes que se creen por las comunidades autónomas y las entidades locales a los efectos de comprobar la validez de las habilitaciones de los funcionarios habilitados.",
+        "Deberá ser plenamente interoperable con los registros u otros sistemas equivalentes de las Administraciones Públicas de los países que integran la Unión Europea a los efectos de comprobar la validez de las habilitaciones de los funcionarios habilitados.",
+        "Deberá ser plenamente interoperable con el Sistema de Interconexión de Registros (SIR) a los efectos de comprobar la validez de las habilitaciones de los funcionarios habilitados.",
+        "Deberá ser plenamente interoperable con la Plataforma de Intermediación de Datos (PID) a los efectos de comprobar la validez de las habilitaciones de los funcionarios habilitados."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 18
+      },
+      "explanation": "El Registro de Funcionarios Habilitados debe ser interoperable con los sistemas equivalentes autonómicos y locales. [Bloque I, tema 8, § 1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#1-acceso-electrónico-a-los-servicios-públicos)"
+    },
+    {
+      "id": 116,
+      "prompt": "Según la Norma Técnica de Interoperabilidad de Digitalización de Documentos, el nivel de resolución mínimo en píxeles por pulgada (ppp) para imágenes electrónicas será de:",
+      "options": [
+        "200 ppp para imágenes en blanco y negro, y 200 ppp para imágenes en color o escala de grises.",
+        "200 ppp para imágenes en blanco y negro, y 150 ppp para imágenes en color o escala de grises.",
+        "150 ppp para imágenes en blanco y negro, y 200 ppp para imágenes en color o escala de grises.",
+        "150 ppp para imágenes en color, y 200 ppp para imágenes en blanco y negro o escala de grises."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 20
+      },
+      "explanation": "La NTI de digitalización establece al menos 200 ppp para imágenes en blanco y negro, escala de grises o color. [Bloque I, tema 8, § 6.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#62-documento-expediente-y-digitalización)"
+    },
+    {
+      "id": 117,
+      "prompt": "¿Cuál de los siguientes estándares NO está incluido en la Norma Técnica de Interoperabilidad de \"Catálogo de Estándares\" en la categoría de \"Formatos ficheros - Imagen y/o texto\"?",
+      "options": [
+        "CSS.",
+        "JPEG.",
+        "TIFF.",
+        "BMP."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "reserva",
+        "number": 2
+      },
+      "explanation": "La NTI de catálogo de estándares incluye CSS, JPEG y TIFF en la categoría de ficheros de imagen o texto; BMP no figura en ella. [Bloque I, tema 8, § 6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-08.md#6-normas-técnicas-de-interoperabilidad-nti) · [Fuente oficial](https://administracionelectronica.gob.es/estrategias/interoperabilidad/normas-tecnicas)"
+    }
+  ]
+}

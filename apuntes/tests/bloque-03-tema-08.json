@@ -1,0 +1,1368 @@
+{
+  "id": "III.8",
+  "title": "Accesibilidad, diseño universal y usabilidad. Acceso y usabilidad de las tecnologías, productos y servicios relacionados con la sociedad de la información. Confidencialidad y disponibilidad de la información en puestos de usuario final. Conceptos de seguridad en el desarrollo de los sistemas.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "¿En qué año publicó W3C WCAG 2.2 como recomendación por primera vez?",
+      "options": [
+        "2018.",
+        "2020.",
+        "2023.",
+        "2025."
+      ],
+      "answer": "C",
+      "explanation": "W3C publicó la primera Recomendación WCAG 2.2 el 5 de octubre de 2023. Las publicaciones posteriores de la misma versión conservan la denominación 2.2. [W3C, WCAG 2.2 de 2023](https://www.w3.org/TR/2023/REC-WCAG22-20231005/) · [Bloque III, tema 8, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#31-wai-y-wcag) · [Bloque III, tema 8, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#33-novedades-de-wcag-22)."
+    },
+    {
+      "id": 2,
+      "prompt": "¿Qué artículo del Real Decreto Legislativo 1/2013 regula específicamente las condiciones básicas de accesibilidad y no discriminación en tecnologías y servicios de la sociedad de la información y medios de comunicación social?",
+      "options": [
+        "Artículo 24.",
+        "Artículo 9.",
+        "Artículo 12.",
+        "Artículo 32."
+      ],
+      "answer": "A",
+      "explanation": "El artículo 24 del Real Decreto Legislativo 1/2013 establece la previsión de condiciones básicas de accesibilidad y no discriminación para las tecnologías, los productos y servicios de la sociedad de la información y los medios de comunicación social. [Real Decreto Legislativo 1/2013, art. 24](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#a24) · [Bloque III, tema 8, § 2.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#21-normas-generales)."
+    },
+    {
+      "id": 3,
+      "prompt": "El foco de teclado entra en un componente, pero el usuario no puede abandonarlo con el teclado. Identifique el criterio WCAG que trata de forma directa ese problema.",
+      "options": [
+        "2.1.1.",
+        "2.4.7.",
+        "2.1.2.",
+        "2.5.1."
+      ],
+      "answer": "C",
+      "explanation": "El criterio 2.1.2 exige que, si el foco puede entrar en un componente mediante el teclado, también pueda salir con el teclado. Si para salir hace falta un método poco habitual, se debe informar al usuario. [WCAG 2.2, criterio 2.1.2](https://www.w3.org/TR/WCAG22/#no-keyboard-trap) · [Bloque III, tema 8, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#32-criterios-de-conformidad)."
+    },
+    {
+      "id": 4,
+      "prompt": "Un control ya tiene un nombre accesible. Se quiere añadir una descripción a partir de un texto de ayuda existente en otro elemento. Seleccione el atributo ARIA para referenciarlo.",
+      "options": [
+        "`aria-labelledby`",
+        "`aria-pressed`",
+        "`aria-describedby`",
+        "`aria-hidden`"
+      ],
+      "answer": "C",
+      "explanation": "`aria-describedby` referencia mediante identificadores elementos que aportan una descripción accesible adicional. En el caso planteado, el texto de ayuda complementa el nombre que ya tiene el control. [WAI-ARIA, aria-describedby](https://www.w3.org/TR/wai-aria/#aria-describedby) · [Bloque III, tema 8, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#34-html-semántico-y-wai-aria)."
+    },
+    {
+      "id": 5,
+      "prompt": "¿Qué metodología W3C estructura la evaluación de conformidad WCAG en alcance, exploración, muestra, evaluación e informe?",
+      "options": [
+        "WUEP.",
+        "SUS.",
+        "STRIDE.",
+        "WCAG-EM."
+      ],
+      "answer": "D",
+      "explanation": "WCAG-EM organiza una evaluación de conformidad en cinco pasos: delimitar el alcance, explorar el sitio, seleccionar una muestra, evaluar y documentar los resultados. [W3C, WCAG-EM](https://www.w3.org/TR/WCAG-EM/) · [Bloque III, tema 8, § 3.6](../bloque-03-desarrollo-de-sistemas/tema-08.md#36-evaluación-de-accesibilidad)."
+    },
+    {
+      "id": 6,
+      "prompt": "¿Qué tecnología de autenticación basada en claves públicas se asocia a las passkeys?",
+      "options": [
+        "FTP.",
+        "FIDO2/WebAuthn.",
+        "WEP.",
+        "PAP."
+      ],
+      "answer": "B",
+      "explanation": "Las passkeys son credenciales de clave pública del ecosistema FIDO. En la web, WebAuthn permite al servicio registrar la clave pública y verificar las respuestas del autenticador. [FIDO Alliance, passkeys](https://fidoalliance.org/passkeys/) · [Bloque III, tema 8, § 5.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#52-identidad-y-acceso) · [Bloque III, tema 8, § 6.7](../bloque-03-desarrollo-de-sistemas/tema-08.md#67-seguridad-accesible-y-usable)."
+    },
+    {
+      "id": 7,
+      "prompt": "¿Qué directiva se conoce como Acta Europea de Accesibilidad y regula requisitos de determinados productos y servicios?",
+      "options": [
+        "Directiva (UE) 2019/882.",
+        "Directiva (UE) 2022/2555.",
+        "Directiva (UE) 2019/1024.",
+        "Directiva (UE) 2016/2102."
+      ],
+      "answer": "A",
+      "explanation": "La Directiva (UE) 2019/882 establece requisitos de accesibilidad para determinados productos y servicios. Se conoce como Acta Europea de Accesibilidad. [Directiva (UE) 2019/882](https://eur-lex.europa.eu/eli/dir/2019/882/oj) · [Bloque III, tema 8, § 2.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#24-accesibilidad-de-productos-y-servicios)."
+    },
+    {
+      "id": 8,
+      "prompt": "Un aviso se ofrece de manera que la información necesaria pueda percibirse con distintas capacidades sensoriales y en diferentes condiciones ambientales. Señale el principio de diseño universal aplicado.",
+      "options": [
+        "Información perceptible.",
+        "Tolerancia al error.",
+        "Tamaño y espacio para aproximación y uso.",
+        "Bajo esfuerzo físico."
+      ],
+      "answer": "A",
+      "explanation": "El principio de información perceptible pide transmitir adecuadamente la información esencial con independencia de las condiciones ambientales o de las capacidades sensoriales del usuario. Un aviso puede combinar diferentes vías de percepción. [Center for Universal Design, principios de diseño universal](https://design.ncsu.edu/research/center-for-universal-design/) · [Bloque III, tema 8, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#12-barreras-y-principios-del-diseño-universal)."
+    },
+    {
+      "id": 9,
+      "prompt": "¿Qué nivel tiene el criterio 1.4.10 Reajuste del contenido (Reflow) de WCAG 2.1 y 2.2?",
+      "options": [
+        "Prioridad 1 de WCAG 1.0.",
+        "AA.",
+        "AAA.",
+        "A."
+      ],
+      "answer": "B",
+      "explanation": "Reajuste del contenido (1.4.10) es un criterio de nivel AA. Evalúa si el contenido puede presentarse en un espacio reducido sin perder información o funcionalidad ni obligar a desplazarse en dos dimensiones, salvo excepciones. [WCAG 2.2, criterio 1.4.10](https://www.w3.org/TR/WCAG22/#reflow) · [Bloque III, tema 8, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#32-criterios-de-conformidad)."
+    },
+    {
+      "id": 10,
+      "prompt": "Durante una revisión se compara el inventario de dependencias de terceros con catálogos de vulnerabilidades conocidas. Indique la técnica que realiza ese análisis.",
+      "options": [
+        "SCA.",
+        "SAST.",
+        "DAST.",
+        "UAT."
+      ],
+      "answer": "A",
+      "explanation": "El análisis de composición de software (SCA) identifica los componentes y versiones de terceros. Permite cotejarlos con avisos de vulnerabilidades conocidas y priorizar su revisión. [NIST SP 800-218, SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final) · [Bloque III, tema 8, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-08.md#65-pruebas-debilidades-y-dependencias)."
+    },
+    {
+      "id": 11,
+      "prompt": "¿Qué publicación NIST define SSDF versión 1.1?",
+      "options": [
+        "SP 800-218.",
+        "SP 800-53.",
+        "SP 800-61.",
+        "SP 800-63."
+      ],
+      "answer": "A",
+      "explanation": "NIST publicó la versión 1.1 del Secure Software Development Framework (SSDF) en SP 800-218. Recoge prácticas de desarrollo seguro aplicables a distintos ciclos de vida. [NIST SP 800-218, SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final) · [Bloque III, tema 8, § 6.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#61-diseño-y-ciclo-de-vida-seguros)."
+    },
+    {
+      "id": 12,
+      "prompt": "¿Qué norma internacional adoptó originalmente WCAG 2.0?",
+      "options": [
+        "ISO/IEC 27001:2022.",
+        "ISO 9241-11:2018.",
+        "ISO/IEC 25010:2011.",
+        "ISO/IEC 40500:2012."
+      ],
+      "answer": "D",
+      "explanation": "ISO/IEC 40500:2012 adoptó WCAG 2.0 como norma internacional. El año 2012 corresponde a la publicación de ISO/IEC. [ISO/IEC 40500:2012](https://www.iso.org/standard/58625.html) · [Bloque III, tema 8, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#31-wai-y-wcag)."
+    },
+    {
+      "id": 13,
+      "prompt": "Un equipo migra una evaluación de WCAG 2.1 a 2.2. Entre los identificadores propuestos, señale el criterio de análisis sintáctico que ya no figura en la nueva versión.",
+      "options": [
+        "4.1.3.",
+        "4.1.2.",
+        "4.1.1.",
+        "1.3.1."
+      ],
+      "answer": "C",
+      "explanation": "WCAG 2.2 eliminó el criterio 4.1.1, Análisis sintáctico. El criterio 4.1.2 sobre nombre, función y valor permanece en la versión 2.2. [W3C, novedades de WCAG 2.2](https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/) · [Bloque III, tema 8, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#33-novedades-de-wcag-22)."
+    },
+    {
+      "id": 14,
+      "prompt": "Una tecnología de apoyo debe poder obtener mediante código el nombre, la función y el valor de un componente de interfaz. Señale el criterio WCAG aplicable.",
+      "options": [
+        "4.1.2.",
+        "1.4.1.",
+        "3.3.2.",
+        "4.1.3."
+      ],
+      "answer": "A",
+      "explanation": "El criterio 4.1.2 exige que el nombre y la función del control puedan determinarse por software y que sus estados, propiedades y valores sean accesibles según proceda. [WCAG 2.2, criterio 4.1.2](https://www.w3.org/TR/WCAG22/#name-role-value) · [Bloque III, tema 8, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#32-criterios-de-conformidad) · [Bloque III, tema 8, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#34-html-semántico-y-wai-aria)."
+    },
+    {
+      "id": 15,
+      "prompt": "Un formulario web produce un compromiso jurídico al enviarse. En relación con el criterio WCAG 2.2 3.3.4, ¿qué medida satisface por sí sola una de las alternativas previstas?",
+      "options": [
+        "Mostrar el número de registro después del envío definitivo.",
+        "Permitir revisar, corregir y confirmar los datos antes del envío definitivo.",
+        "Guardar una copia local que el usuario pueda consultar después de enviar.",
+        "Añadir una descripción con ejemplos a los campos obligatorios."
+      ],
+      "answer": "B",
+      "explanation": "El criterio admite, entre otras alternativas, un mecanismo para revisar, corregir y confirmar la información antes de finalizar el envío. [W3C, WCAG 2.2, criterio 3.3.4](https://www.w3.org/TR/WCAG22/#error-prevention-legal-financial-data) · [Bloque III, tema 8, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#32-criterios-de-conformidad)."
+    },
+    {
+      "id": 16,
+      "prompt": "En una revisión con STRIDE se analiza el riesgo de que alguien actúe haciéndose pasar por otro usuario. Clasifique la amenaza.",
+      "options": [
+        "Repudiation.",
+        "Spoofing.",
+        "Tampering.",
+        "Information Disclosure."
+      ],
+      "answer": "B",
+      "explanation": "Spoofing es la categoría STRIDE relativa a suplantar una identidad. El escenario consiste en atribuir indebidamente a un actor la identidad de otro. [Microsoft, modelado de amenazas STRIDE](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats) · [Bloque III, tema 8, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#62-modelado-de-amenazas)."
+    },
+    {
+      "id": 17,
+      "prompt": "En una aplicación web se quiere impedir que un script ordinario lea directamente el valor de una cookie. Seleccione el atributo que establece esa protección.",
+      "options": [
+        "`SameSite`",
+        "`HttpOnly`",
+        "`Domain`",
+        "`Secure`"
+      ],
+      "answer": "B",
+      "explanation": "`HttpOnly` excluye la cookie de las API que exponen su valor a scripts del navegador, como `document.cookie`. El navegador todavía puede enviarla en peticiones HTTP que cumplan sus condiciones. [RFC 6265, atributo HttpOnly](https://www.rfc-editor.org/rfc/rfc6265.html#section-4.1.2.6) · [Bloque III, tema 8, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#64-autenticación-sesiones-y-datos)."
+    },
+    {
+      "id": 18,
+      "prompt": "¿Qué dimensiones añade el ENS a las tres dimensiones de la tríada CIA?",
+      "options": [
+        "Autenticidad y trazabilidad.",
+        "No repudio y portabilidad.",
+        "Eficiencia y eficacia.",
+        "Privacidad y usabilidad."
+      ],
+      "answer": "A",
+      "explanation": "El ENS valora la autenticidad y la trazabilidad junto con la confidencialidad, la integridad y la disponibilidad. La autenticidad se refiere a la identidad y la trazabilidad a la atribución de actuaciones. [Real Decreto 311/2022, anexo I](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai) · [Bloque III, tema 8, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#51-dimensiones-riesgos-y-amenazas) · [Bloque III, tema 8, § 5.5](../bloque-03-desarrollo-de-sistemas/tema-08.md#55-ens-y-protección-de-datos)."
+    },
+    {
+      "id": 19,
+      "prompt": "¿Cómo divide ATAG 2.0 sus directrices respecto a las herramientas de autor?",
+      "options": [
+        "La parte A se refiere al contenido generado y la B a la interfaz de la herramienta.",
+        "La parte A se refiere a aplicaciones web y la B a aplicaciones de escritorio.",
+        "La parte A se refiere a documentos de texto y la B a contenidos multimedia.",
+        "La parte A se refiere a la accesibilidad de la herramienta y la B a su apoyo para crear contenido accesible."
+      ],
+      "answer": "D",
+      "explanation": "La parte A de ATAG se refiere a la accesibilidad de la propia herramienta de autor; la parte B, a su apoyo para crear contenido accesible. [Bloque III, tema 8, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#31-wai-y-wcag)."
+    },
+    {
+      "id": 20,
+      "prompt": "¿Qué categoría del OWASP Top 10:2025 corresponde a la gestión incorrecta de condiciones excepcionales?",
+      "options": [
+        "A10:2025.",
+        "A04:2025.",
+        "A02:2025.",
+        "A09:2025."
+      ],
+      "answer": "A",
+      "explanation": "OWASP Top 10:2025 identifica como A10 la gestión incorrecta de condiciones excepcionales. Incluye la necesidad de prever cómo responde la aplicación ante errores y otros estados anómalos. [OWASP Top 10:2025](https://top10.owasp.org/2025/) · [Bloque III, tema 8, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#63-vulnerabilidades-y-owasp)."
+    },
+    {
+      "id": 21,
+      "prompt": "Un botón desplegable debe informar a las tecnologías de asistencia de si el panel que muestra está abierto o cerrado. Seleccione el atributo ARIA que expone ese estado.",
+      "options": [
+        "`aria-checked`",
+        "`aria-selected`",
+        "`aria-expanded`",
+        "`aria-invalid`"
+      ],
+      "answer": "C",
+      "explanation": "`aria-expanded` comunica el estado expandido o contraído del control asociado al panel. En el botón debe reflejar su estado real con `true` o `false`. [WAI-ARIA, aria-expanded](https://www.w3.org/TR/wai-aria/#aria-expanded) · [Bloque III, tema 8, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#34-html-semántico-y-wai-aria)."
+    },
+    {
+      "id": 22,
+      "prompt": "¿Qué técnica de cifrado de disco se asocia específicamente al formato de contenedores cifrados de GNU/Linux?",
+      "options": [
+        "LUKS.",
+        "EFS.",
+        "BitLocker.",
+        "FileVault."
+      ],
+      "answer": "A",
+      "explanation": "LUKS define un formato de almacenamiento cifrado usado habitualmente en GNU/Linux. Puede gestionar claves o frases de paso para desbloquear el volumen. [Cryptsetup, formato LUKS](https://gitlab.com/cryptsetup/cryptsetup) · [Bloque III, tema 8, § 5.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#53-confidencialidad-y-disponibilidad)."
+    },
+    {
+      "id": 23,
+      "prompt": "Una búsqueda actualiza en pantalla el número de resultados y debe comunicarlo a quienes usan lector de pantalla sin mover el foco. ¿Qué atributo o rol cumple esa finalidad?",
+      "options": [
+        "`aria-describedby`.",
+        "`role=\"status\"`.",
+        "`aria-expanded`.",
+        "`tabindex=\"0\"`."
+      ],
+      "answer": "B",
+      "explanation": "El rol `status` hace que las tecnologías de apoyo anuncien cambios de estado sin trasladar el foco. Es apropiado para un aviso no urgente como el número de resultados. [W3C, WCAG 4.1.3](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html) · [Bloque III, tema 8, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#34-html-semántico-y-wai-aria)."
+    },
+    {
+      "id": 24,
+      "prompt": "Un equipo necesita un catálogo para clasificar clases de debilidades de software y hardware, no un registro de vulnerabilidades concretas. Indique el catálogo adecuado.",
+      "options": [
+        "CVSS.",
+        "CWE.",
+        "CVE.",
+        "CPE."
+      ],
+      "answer": "B",
+      "explanation": "CWE cataloga tipos de debilidades de software y hardware para clasificarlas de forma común. Una entrada CVE identifica una vulnerabilidad concreta y puede asociarse a una categoría CWE. [MITRE, catálogo CWE](https://cwe.mitre.org/) · [Bloque III, tema 8, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-08.md#65-pruebas-debilidades-y-dependencias)."
+    },
+    {
+      "id": 25,
+      "prompt": "La política de una organización permite que sus empleados utilicen sus dispositivos personales para tareas de trabajo. Identifique la modalidad.",
+      "options": [
+        "BYOD.",
+        "SaaS.",
+        "COBO.",
+        "VDI."
+      ],
+      "answer": "A",
+      "explanation": "BYOD significa traer el propio dispositivo. En esta modalidad se autoriza el uso laboral de equipos personales con arreglo a las condiciones de la organización. [Bloque III, tema 8, § 5.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#54-gestión-del-endpoint-e-incidentes)."
+    },
+    {
+      "id": 26,
+      "prompt": "Para texto de tamaño normal, señale la relación de contraste que debe alcanzarse como mínimo según el criterio WCAG 1.4.3, salvo sus excepciones.",
+      "options": [
+        "3:1.",
+        "7:1.",
+        "4,5:1.",
+        "2:1."
+      ],
+      "answer": "C",
+      "explanation": "El criterio 1.4.3 exige que el texto de tamaño normal mantenga una relación de contraste de al menos 4,5:1 con su fondo, cuando no se aplica una excepción. [WCAG 2.2, criterio 1.4.3](https://www.w3.org/TR/WCAG22/#contrast-minimum) · [Bloque III, tema 8, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#32-criterios-de-conformidad)."
+    },
+    {
+      "id": 27,
+      "prompt": "¿Con qué periodicidad mínima debe actualizarse la declaración de accesibilidad según el artículo 15 del Real Decreto 1112/2018, sin perjuicio de actualizarla tras las revisiones previstas?",
+      "options": [
+        "Cada seis meses.",
+        "Cada tres años.",
+        "Cada dos años.",
+        "Una vez al año."
+      ],
+      "answer": "D",
+      "explanation": "El artículo 15 del Real Decreto 1112/2018 exige actualizar la declaración de accesibilidad al menos una vez al año. También se actualiza al realizar la revisión de accesibilidad prevista en la norma. [Real Decreto 1112/2018, art. 15](https://www.boe.es/buscar/act.php?id=BOE-A-2018-12699#a15) · [Bloque III, tema 8, § 2.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#23-declaración-comunicaciones-y-revisión)."
+    },
+    {
+      "id": 28,
+      "prompt": "Tras cambiar un expediente, un usuario niega haber realizado la operación y el sistema carece de evidencias. ¿En qué categoría de STRIDE encaja este escenario?",
+      "options": [
+        "Repudiation.",
+        "Spoofing.",
+        "Tampering.",
+        "Denial of Service."
+      ],
+      "answer": "A",
+      "explanation": "Repudiation es el repudio de una actuación: un usuario niega haberla realizado y no hay evidencias suficientes para atribuírsela. La trazabilidad y los registros adecuados ayudan a verificar la atribución. [Microsoft, modelado de amenazas STRIDE](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats) · [Bloque III, tema 8, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#62-modelado-de-amenazas)."
+    },
+    {
+      "id": 29,
+      "prompt": "Una decisión de acceso combina datos del usuario, la sensibilidad del recurso, la operación solicitada y el contexto. Seleccione el modelo de control de acceso.",
+      "options": [
+        "ABAC.",
+        "RBAC.",
+        "MAC basado en etiquetas de clasificación.",
+        "DAC."
+      ],
+      "answer": "A",
+      "explanation": "El control de acceso basado en atributos (ABAC) aplica una política a atributos de la persona, el recurso, la operación y el entorno. En el ejemplo, la decisión combina los cuatro tipos de datos. [NIST SP 800-162, ABAC](https://csrc.nist.gov/pubs/sp/800/162/upd2/final) · [Bloque III, tema 8, § 5.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#52-identidad-y-acceso)."
+    },
+    {
+      "id": 30,
+      "prompt": "¿Qué grupo de prácticas de SSDF 1.1 se identifica con las siglas RV?",
+      "options": [
+        "Preparar la organización.",
+        "Producir software bien protegido.",
+        "Responder a vulnerabilidades.",
+        "Proteger el software."
+      ],
+      "answer": "C",
+      "explanation": "En SSDF 1.1, RV agrupa las prácticas de respuesta a vulnerabilidades. Incluye identificarlas, priorizar su tratamiento y analizar sus causas para reducir recurrencias. [NIST SP 800-218, SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final) · [Bloque III, tema 8, § 6.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#61-diseño-y-ciclo-de-vida-seguros)."
+    },
+    {
+      "id": 31,
+      "prompt": "Una aplicación incorpora un comentario recibido del usuario a una página sin tratarlo como texto. El navegador de otro usuario llega a interpretar parte del comentario como JavaScript. Clasifique la vulnerabilidad.",
+      "options": [
+        "CSRF.",
+        "XSS.",
+        "SSRF.",
+        "IDOR."
+      ],
+      "answer": "B",
+      "explanation": "XSS describe el riesgo de que el navegador trate datos no confiables como código al renderizar una aplicación. La codificación de salida adecuada al contexto ayuda a mantener esos datos como texto. [Bloque III, tema 8, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#63-vulnerabilidades-y-owasp) · [Bloque III, tema 8, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#64-autenticación-sesiones-y-datos)."
+    },
+    {
+      "id": 32,
+      "prompt": "En un análisis STRIDE se detecta el riesgo de que se modifiquen datos sin autorización. Indique la categoría correspondiente.",
+      "options": [
+        "Elevation of Privilege.",
+        "Tampering.",
+        "Spoofing.",
+        "Denial of Service."
+      ],
+      "answer": "B",
+      "explanation": "Tampering es la modificación no autorizada de datos o de componentes. En el escenario descrito se compromete la integridad de la información. [Microsoft, modelado de amenazas STRIDE](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats) · [Bloque III, tema 8, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#62-modelado-de-amenazas)."
+    },
+    {
+      "id": 33,
+      "prompt": "¿Qué categoría del OWASP Top 10:2025 corresponde a fallos en la cadena de suministro de software?",
+      "options": [
+        "A10:2025.",
+        "A07:2025.",
+        "A05:2025.",
+        "A03:2025."
+      ],
+      "answer": "D",
+      "explanation": "OWASP Top 10:2025 asigna A03 a los fallos en la cadena de suministro de software. La categoría abarca riesgos relacionados con dependencias, herramientas y procesos con los que se entrega el software. [OWASP Top 10:2025](https://top10.owasp.org/2025/) · [Bloque III, tema 8, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#63-vulnerabilidades-y-owasp) · [Bloque III, tema 8, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-08.md#65-pruebas-debilidades-y-dependencias)."
+    },
+    {
+      "id": 34,
+      "prompt": "¿Qué término identifica una debilidad susceptible de ser aprovechada por una amenaza?",
+      "options": [
+        "Activo.",
+        "Impacto.",
+        "Vulnerabilidad.",
+        "Control."
+      ],
+      "answer": "C",
+      "explanation": "Una vulnerabilidad es una debilidad que puede ser aprovechada por una amenaza. El riesgo combina la probabilidad de que ocurra el escenario y el impacto que tendría. [Bloque III, tema 8, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#51-dimensiones-riesgos-y-amenazas) · [Bloque III, tema 8, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#63-vulnerabilidades-y-owasp)."
+    },
+    {
+      "id": 35,
+      "prompt": "Para identificar la iniciativa bajo la que el W3C agrupa su trabajo de accesibilidad, se consulta la documentación que reúne pautas web, de herramientas de autor y de agentes de usuario. Seleccione su denominación.",
+      "options": [
+        "WHATWG.",
+        "WAI.",
+        "IANA.",
+        "WS-I."
+      ],
+      "answer": "B",
+      "explanation": "Web Accessibility Initiative (WAI) organiza el trabajo de accesibilidad de W3C. Entre sus pautas figuran WCAG para contenidos, ATAG para herramientas de autor y UAAG para agentes de usuario. [W3C, normas y directrices de WAI](https://www.w3.org/WAI/standards-guidelines/) · [Bloque III, tema 8, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#31-wai-y-wcag)."
+    },
+    {
+      "id": 36,
+      "prompt": "¿Qué criterio de WCAG 2.2 se denomina Movimientos de arrastre (Dragging Movements)?",
+      "options": [
+        "2.5.1.",
+        "2.5.7.",
+        "3.3.7.",
+        "2.4.12."
+      ],
+      "answer": "B",
+      "explanation": "El criterio 2.5.7 de WCAG 2.2 exige que la funcionalidad basada en arrastre también pueda ejecutarse con un puntero sin arrastrar, salvo las excepciones aplicables. [WCAG 2.2, criterio 2.5.7](https://www.w3.org/TR/WCAG22/#dragging-movements) · [Bloque III, tema 8, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#33-novedades-de-wcag-22)."
+    },
+    {
+      "id": 37,
+      "prompt": "Para completar una tarea, la interfaz muestra las acciones disponibles y evita que el usuario tenga que recordarlas de memoria. Identifique la heurística aplicada.",
+      "options": [
+        "Reconocimiento antes que recuerdo.",
+        "Flexibilidad y eficiencia de uso.",
+        "Diseño estético y minimalista.",
+        "Prevención de errores."
+      ],
+      "answer": "A",
+      "explanation": "«Reconocimiento antes que recuerdo» reduce lo que la persona tiene que mantener en la memoria. Mostrar las acciones disponibles permite reconocer directamente la opción adecuada. [Jakob Nielsen, heurísticas de usabilidad](https://www.nngroup.com/articles/ten-usability-heuristics/) · [Bloque III, tema 8, § 4.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#42-heurísticas-de-nielsen)."
+    },
+    {
+      "id": 38,
+      "prompt": "¿Qué especificación W3C establece un formato para reglas de pruebas de conformidad de accesibilidad?",
+      "options": [
+        "EARL.",
+        "UAAG.",
+        "ATAG.",
+        "ACT Rules Format."
+      ],
+      "answer": "D",
+      "explanation": "ACT Rules Format establece la estructura común de las reglas que comprueban aspectos de accesibilidad. La estructura permite especificar su alcance, expectativas y resultados de manera interoperable. [W3C, ACT Rules Format](https://www.w3.org/TR/act-rules-format/) · [Bloque III, tema 8, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#31-wai-y-wcag)."
+    },
+    {
+      "id": 39,
+      "prompt": "¿Cuántos principios formuló el Center for Universal Design de la Universidad Estatal de Carolina del Norte?",
+      "options": [
+        "Diez.",
+        "Doce.",
+        "Siete.",
+        "Cinco."
+      ],
+      "answer": "C",
+      "explanation": "El Center for Universal Design de la Universidad Estatal de Carolina del Norte formuló siete principios. Sirven para evaluar o guiar el diseño de entornos, productos y comunicaciones. [Center for Universal Design, principios de diseño universal](https://design.ncsu.edu/research/center-for-universal-design/) · [Bloque III, tema 8, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#12-barreras-y-principios-del-diseño-universal)."
+    },
+    {
+      "id": 40,
+      "prompt": "El diseño reduce las consecuencias negativas de una acción involuntaria. Señale el principio de diseño universal que persigue ese objetivo.",
+      "options": [
+        "Flexibilidad de uso.",
+        "Información perceptible.",
+        "Bajo esfuerzo físico.",
+        "Tolerancia al error."
+      ],
+      "answer": "D",
+      "explanation": "La tolerancia al error busca reducir tanto los peligros como las consecuencias de una acción involuntaria. Confirmar una operación irreversible es un ejemplo de aplicación de ese principio. [Center for Universal Design, principios de diseño universal](https://design.ncsu.edu/research/center-for-universal-design/) · [Bloque III, tema 8, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#12-barreras-y-principios-del-diseño-universal)."
+    },
+    {
+      "id": 41,
+      "prompt": "¿Qué vocabulario basado en RDF permite expresar resultados de evaluaciones de accesibilidad?",
+      "options": [
+        "ACT Rules Format.",
+        "EARL.",
+        "WSDL.",
+        "CSSOM."
+      ],
+      "answer": "B",
+      "explanation": "EARL es un vocabulario RDF para representar afirmaciones y resultados de evaluación. Puede registrar qué se comprobó, con qué criterio y cuál fue el resultado. [W3C, EARL 1.0 Schema](https://www.w3.org/TR/EARL10-Schema/) · [Bloque III, tema 8, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#31-wai-y-wcag)."
+    },
+    {
+      "id": 42,
+      "prompt": "¿Qué criterio WCAG se denomina Uso del color?",
+      "options": [
+        "1.3.1.",
+        "1.4.1.",
+        "2.4.1.",
+        "1.1.1."
+      ],
+      "answer": "B",
+      "explanation": "El criterio 1.4.1, Uso del color, exige que el color no sea el único medio visual para comunicar información o distinguir una acción o estado. [WCAG 2.2, criterio 1.4.1](https://www.w3.org/TR/WCAG22/#use-of-color) · [Bloque III, tema 8, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#32-criterios-de-conformidad)."
+    },
+    {
+      "id": 43,
+      "prompt": "¿Qué título de la Ley 11/2023 transpone la Directiva (UE) 2019/882?",
+      "options": [
+        "Título II.",
+        "Título IV.",
+        "Título III.",
+        "Título I."
+      ],
+      "answer": "D",
+      "explanation": "El título I de la Ley 11/2023 incorpora al ordenamiento español los requisitos de accesibilidad de la Directiva (UE) 2019/882 para determinados productos y servicios. [Ley 11/2023, título I](https://www.boe.es/buscar/act.php?id=BOE-A-2023-11022) · [Bloque III, tema 8, § 2.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#24-accesibilidad-de-productos-y-servicios)."
+    },
+    {
+      "id": 44,
+      "prompt": "Al comprobar el texto grande conforme al criterio WCAG 1.4.3, la relación mínima de contraste exigida, salvo excepciones, es:",
+      "options": [
+        "4,5:1.",
+        "7:1.",
+        "3:1.",
+        "2:1."
+      ],
+      "answer": "C",
+      "explanation": "El criterio 1.4.3 admite un contraste mínimo de 3:1 para el texto grande, siempre que resulte aplicable. La exigencia habitual para el tamaño normal es 4,5:1. [WCAG 2.2, criterio 1.4.3](https://www.w3.org/TR/WCAG22/#contrast-minimum) · [Bloque III, tema 8, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#32-criterios-de-conformidad)."
+    },
+    {
+      "id": 45,
+      "prompt": "En una prueba de usabilidad se pasa un cuestionario de diez ítems y el resultado se expresa mediante una puntuación de cero a cien. Indique el instrumento.",
+      "options": [
+        "CVSS.",
+        "System Usability Scale (SUS).",
+        "WCAG-EM.",
+        "DALCO."
+      ],
+      "answer": "B",
+      "explanation": "System Usability Scale (SUS) es un cuestionario de diez ítems que mide la usabilidad percibida. Sus respuestas se convierten en una puntuación en la escala de 0 a 100. [John Brooke, System Usability Scale](https://uxpajournal.org/wp-content/uploads/sites/7/pdf/JUS_Brooke_February_2013.pdf) · [Bloque III, tema 8, § 4.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#43-evaluación-y-acceso)."
+    },
+    {
+      "id": 46,
+      "prompt": "En la Administración General del Estado, tras recibir una respuesta insatisfactoria a una queja de accesibilidad se presenta la reclamación prevista en el artículo 13 del Real Decreto 1112/2018. ¿Cuál es el plazo máximo ordinario para resolverla?",
+      "options": [
+        "Dos meses.",
+        "20 días hábiles.",
+        "Tres meses.",
+        "Un mes."
+      ],
+      "answer": "A",
+      "explanation": "El artículo 13 establece dos meses para resolver la reclamación, distintos de los 20 días hábiles del procedimiento de respuesta a la solicitud o queja del artículo 12. [Bloque III, tema 8, § 2.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#23-declaración-comunicaciones-y-revisión)."
+    },
+    {
+      "id": 47,
+      "prompt": "Dos interfaces permiten completar la misma tarea, pero una requiere menos esfuerzo y tiempo. Indique la dimensión de usabilidad que compara esos recursos con el resultado.",
+      "options": [
+        "Robustez.",
+        "Eficacia.",
+        "Perceptibilidad.",
+        "Eficiencia."
+      ],
+      "answer": "D",
+      "explanation": "La eficiencia relaciona el resultado alcanzado con los recursos empleados, como tiempo o esfuerzo. Si ambos diseños permiten completar la tarea, la diferencia en recursos se evalúa en esa dimensión. [ISO 9241-11:2018](https://www.iso.org/standard/63500.html) · [Bloque III, tema 8, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#41-dimensiones-y-diseño-centrado-en-las-personas)."
+    },
+    {
+      "id": 48,
+      "prompt": "¿Qué medida del anexo II del ENS se aplica a la aceptación y puesta en servicio en categoría básica y añade el refuerzo R1 en media y alta?",
+      "options": [
+        "`mp.eq.2`",
+        "`mp.info.6`",
+        "`mp.sw.1`",
+        "`mp.sw.2`"
+      ],
+      "answer": "D",
+      "explanation": "La medida `mp.sw.2` del anexo II del ENS regula la aceptación y puesta en servicio. Se aplica a la categoría básica y añade el refuerzo R1 en las categorías media y alta. [Real Decreto 311/2022, anexo II](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai-2) · [Bloque III, tema 8, § 6.6](../bloque-03-desarrollo-de-sistemas/tema-08.md#66-desarrollo-seguro-en-el-ens)."
+    },
+    {
+      "id": 49,
+      "prompt": "La revisión busca problemas de seguridad examinando el código sin ejecutar la aplicación. La técnica que utiliza es:",
+      "options": [
+        "IAST.",
+        "DAST.",
+        "Prueba de penetración.",
+        "SAST."
+      ],
+      "answer": "D",
+      "explanation": "SAST es el análisis estático de seguridad de aplicaciones. Busca debilidades en el código u otros artefactos de construcción sin ejecutar el sistema bajo prueba. [NIST SP 800-218, SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final) · [Bloque III, tema 8, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-08.md#65-pruebas-debilidades-y-dependencias)."
+    },
+    {
+      "id": 50,
+      "prompt": "En una revisión se analiza la accesibilidad de un navegador como agente de usuario. Seleccione las directrices WAI que se dirigen específicamente a esa clase de software.",
+      "options": [
+        "EARL.",
+        "ATAG.",
+        "UAAG.",
+        "ACT."
+      ],
+      "answer": "C",
+      "explanation": "UAAG contiene pautas para agentes de usuario, incluidos navegadores y reproductores. Busca que el propio agente y los mecanismos que ofrece al usuario permitan un acceso más amplio al contenido. [W3C, UAAG 2.0](https://www.w3.org/TR/UAAG20/) · [Bloque III, tema 8, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#31-wai-y-wcag)."
+    },
+    {
+      "id": 51,
+      "prompt": "Se detecta un fallo que permite enlazar una cuenta a un expediente ajeno. Para validar la corrección, el equipo quiere comprobar automáticamente en cada versión que el acceso vuelve a denegarse en ese caso. ¿Qué tipo de comprobación se incorpora?",
+      "options": [
+        "Una prueba de aceptación centrada en el alta normal del expediente.",
+        "Una prueba de rendimiento de las peticiones autorizadas.",
+        "Una prueba de usabilidad del flujo de consulta.",
+        "Una prueba de regresión de la autorización."
+      ],
+      "answer": "D",
+      "explanation": "Una prueba de regresión conserva un caso que verifica un comportamiento ya corregido. Aquí comprueba que la solicitud siga siendo denegada cuando falta autorización. [Bloque III, tema 8, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-08.md#65-pruebas-debilidades-y-dependencias)."
+    },
+    {
+      "id": 52,
+      "prompt": "¿Qué artículo de la Convención de Naciones Unidas sobre los derechos de las personas con discapacidad se dedica a la accesibilidad?",
+      "options": [
+        "Artículo 9.",
+        "Artículo 12.",
+        "Artículo 24.",
+        "Artículo 19."
+      ],
+      "answer": "A",
+      "explanation": "El artículo 9 de la Convención de Naciones Unidas se dedica a la accesibilidad. Entre otros ámbitos, comprende el acceso a la información, la comunicación y sus tecnologías. [Convención de Naciones Unidas, art. 9](https://www.boe.es/buscar/doc.php?id=BOE-A-2008-6963) · [Bloque III, tema 8, § 2.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#21-normas-generales)."
+    },
+    {
+      "id": 53,
+      "prompt": "Para autenticar a un usuario se le exige presentar una llave criptográfica física. En cuanto objeto que lleva consigo, la llave representa un factor de:",
+      "options": [
+        "Posesión.",
+        "Inherencia.",
+        "Conocimiento.",
+        "Localización."
+      ],
+      "answer": "A",
+      "explanation": "Una llave criptográfica física representa un factor de posesión porque el usuario demuestra que dispone del objeto registrado. Un PIN o un dato biométrico corresponden a factores distintos. [Bloque III, tema 8, § 5.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#52-identidad-y-acceso)."
+    },
+    {
+      "id": 54,
+      "prompt": "La aplicación consulta un servicio de autorización para aprobar solicitudes. Si el servicio no responde, ¿qué comportamiento aplica el principio de fallo seguro?",
+      "options": [
+        "Aprobar la solicitud y comprobar los permisos cuando se recupere el servicio.",
+        "Reutilizar la última autorización registrada para otro solicitante.",
+        "Denegar la aprobación mientras no pueda verificarse la autorización.",
+        "Aprobar las peticiones procedentes de la red interna mientras dure el fallo."
+      ],
+      "answer": "C",
+      "explanation": "El fallo seguro mantiene la protección durante un error. En este caso, la aplicación impide que una indisponibilidad del servicio equivalga a conceder autorización. [Bloque III, tema 8, § 6.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#61-diseño-y-ciclo-de-vida-seguros)."
+    },
+    {
+      "id": 55,
+      "prompt": "¿Qué lector de pantalla integra Apple en macOS e iOS?",
+      "options": [
+        "VoiceOver.",
+        "TalkBack.",
+        "JAWS.",
+        "Orca."
+      ],
+      "answer": "A",
+      "explanation": "VoiceOver es el lector de pantalla integrado de Apple. Verbaliza los elementos de la interfaz y facilita su exploración en macOS e iOS. [Apple, accesibilidad de VoiceOver](https://www.apple.com/accessibility/vision/) · [Bloque III, tema 8, § 1.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#13-productos-de-apoyo) · [Bloque III, tema 8, § 3.5](../bloque-03-desarrollo-de-sistemas/tema-08.md#35-documentos-y-dispositivos)."
+    },
+    {
+      "id": 56,
+      "prompt": "Una solicitud falla por un error interno. La persona usuaria debe saber cómo continuar y el equipo técnico necesita diagnosticar la causa. ¿Qué tratamiento cumple ambos objetivos sin divulgar detalles internos?",
+      "options": [
+        "Mostrar la traza completa en la interfaz y registrar solo el código de respuesta.",
+        "Mostrar la excepción en la interfaz si hay sesión y omitir el registro técnico.",
+        "Mostrar un mensaje comprensible y registrar los detalles necesarios con acceso restringido.",
+        "Mostrar un mensaje comprensible y adjuntar la configuración del servidor a la respuesta."
+      ],
+      "answer": "C",
+      "explanation": "La interfaz puede explicar la situación y ofrecer un siguiente paso sin exponer información interna. El registro restringido conserva los datos técnicos necesarios para diagnosticar el fallo y excluye credenciales y secretos. [Bloque III, tema 8, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#64-autenticación-sesiones-y-datos)."
+    },
+    {
+      "id": 57,
+      "prompt": "Mientras se tramita una petición, la interfaz muestra al usuario el progreso y confirma cuándo termina. Seleccione la heurística de Nielsen que justifica esas señales.",
+      "options": [
+        "Correspondencia con el mundo real.",
+        "Visibilidad del estado del sistema.",
+        "Reconocimiento antes que recuerdo.",
+        "Ayuda y documentación."
+      ],
+      "answer": "B",
+      "explanation": "La visibilidad del estado del sistema pide mantener informada a la persona mediante señales oportunas. Mostrar progreso y confirmar que la petición terminó permite saber en qué punto se encuentra. [Jakob Nielsen, heurísticas de usabilidad](https://www.nngroup.com/articles/ten-usability-heuristics/) · [Bloque III, tema 8, § 4.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#42-heurísticas-de-nielsen)."
+    },
+    {
+      "id": 58,
+      "prompt": "¿Qué significan las siglas DALCO en la familia UNE 170001?",
+      "options": [
+        "Diseño, adaptación, lectura, comprensión y orientación.",
+        "Deambulación, accesibilidad, localización y coordinación.",
+        "Disponibilidad, autonomía, lenguaje y comunicación.",
+        "Deambulación, aprehensión, localización y comunicación."
+      ],
+      "answer": "D",
+      "explanation": "DALCO reúne los criterios de deambulación, aprehensión, localización y comunicación. La familia UNE 170001 los utiliza para considerar distintas capacidades al evaluar la accesibilidad de un entorno. [UNE, accesibilidad universal y diseño para todos](https://revista.une.org/68/ctn-une-170-comite-une-de-accesibilidad-universal-y-diseno-p.html) · [Bloque III, tema 8, § 2.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#21-normas-generales)."
+    },
+    {
+      "id": 59,
+      "prompt": "Un equipo quiere ejecutar automáticamente reglas de comprobación de accesibilidad web. Seleccione la herramienta orientada específicamente a ese fin.",
+      "options": [
+        "QualWeb.",
+        "SonarQube.",
+        "Wireshark.",
+        "JMeter."
+      ],
+      "answer": "A",
+      "explanation": "QualWeb ejecuta automáticamente reglas de evaluación de accesibilidad sobre páginas web. Sus resultados sirven como evidencias para la revisión de los aspectos que pueden comprobarse de forma automática. [QualWeb, motor de evaluación](https://github.com/qualweb/core) · [Bloque III, tema 8, § 3.6](../bloque-03-desarrollo-de-sistemas/tema-08.md#36-evaluación-de-accesibilidad)."
+    },
+    {
+      "id": 60,
+      "prompt": "¿En qué año publicó W3C WCAG 2.1 como recomendación por primera vez?",
+      "options": [
+        "2023.",
+        "2018.",
+        "2012.",
+        "2008."
+      ],
+      "answer": "B",
+      "explanation": "WCAG 2.1 se publicó por primera vez como Recomendación W3C el 5 de junio de 2018. El año corresponde a la primera edición de esa versión. [W3C, WCAG 2.1 de 2018](https://www.w3.org/TR/2018/REC-WCAG21-20180605/) · [Bloque III, tema 8, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#31-wai-y-wcag)."
+    },
+    {
+      "id": 61,
+      "prompt": "¿Qué directiva europea regula la accesibilidad de sitios web y aplicaciones móviles de organismos del sector público?",
+      "options": [
+        "Directiva (UE) 2019/882.",
+        "Directiva (UE) 2022/2555.",
+        "Directiva (UE) 2016/2102.",
+        "Directiva (UE) 2016/680."
+      ],
+      "answer": "C",
+      "explanation": "La Directiva (UE) 2016/2102 regula la accesibilidad de los sitios web y las aplicaciones móviles de organismos del sector público. Su ámbito es el que desarrolla el Real Decreto 1112/2018 en España. [Directiva (UE) 2016/2102](https://eur-lex.europa.eu/eli/dir/2016/2102/oj) · [Bloque III, tema 8, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#22-real-decreto-11122018)."
+    },
+    {
+      "id": 62,
+      "prompt": "¿Cuántas pautas contiene WCAG 2.2?",
+      "options": [
+        "13.",
+        "14.",
+        "12.",
+        "17."
+      ],
+      "answer": "A",
+      "explanation": "WCAG 2.2 agrupa sus criterios de conformidad en 13 pautas. Las pautas se organizan bajo cuatro principios. [W3C, WCAG 2.2](https://www.w3.org/TR/WCAG22/) · [Bloque III, tema 8, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#31-wai-y-wcag)."
+    },
+    {
+      "id": 63,
+      "prompt": "Una persona mantiene iniciada la sesión en una aplicación. Una solicitud que no pretendía realizar llega desde otro sitio y la aplicación la trata como autenticada por sus credenciales o sesión activas. Identifique la vulnerabilidad.",
+      "options": [
+        "SSRF.",
+        "CSRF.",
+        "CWE.",
+        "XSS."
+      ],
+      "answer": "B",
+      "explanation": "CSRF es una solicitud no deseada que el servicio recibe en el contexto de la sesión de la persona usuaria. Los controles de autenticidad de la petición ayudan a confirmar que la acción fue iniciada legítimamente. [Bloque III, tema 8, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#63-vulnerabilidades-y-owasp) · [Bloque III, tema 8, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#64-autenticación-sesiones-y-datos)."
+    },
+    {
+      "id": 64,
+      "prompt": "Una aplicación asigna permisos a funciones como revisor y tramitador y concede a cada usuario los de los roles que desempeña. Señale el modelo aplicado.",
+      "options": [
+        "DAC.",
+        "RBAC.",
+        "ABAC.",
+        "MAC."
+      ],
+      "answer": "B",
+      "explanation": "El control de acceso basado en roles (RBAC) asigna permisos a funciones como revisor o tramitador. El usuario adquiere las autorizaciones de los roles que se le asignan. [NIST, Role-Based Access Control](https://csrc.nist.gov/projects/role-based-access-control) · [Bloque III, tema 8, § 5.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#52-identidad-y-acceso)."
+    },
+    {
+      "id": 65,
+      "prompt": "El equipo incorpora comprobaciones de seguridad desde las primeras fases de desarrollo, en lugar de reservarlas para la puesta en producción. Identifique el enfoque.",
+      "options": [
+        "Shift right.",
+        "Big bang.",
+        "Shift left.",
+        "Waterfall."
+      ],
+      "answer": "C",
+      "explanation": "Shift left incorpora la seguridad en las primeras fases del desarrollo. Por ejemplo, permite revisar amenazas y requisitos en el diseño, cuando aún es más sencillo corregir decisiones estructurales. [NIST SP 800-218, SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final) · [Bloque III, tema 8, § 6.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#61-diseño-y-ciclo-de-vida-seguros)."
+    },
+    {
+      "id": 66,
+      "prompt": "¿Qué tecnología se orienta a prevenir transferencias no autorizadas de información sensible?",
+      "options": [
+        "DHCP.",
+        "RAID.",
+        "DNSSEC.",
+        "DLP."
+      ],
+      "answer": "D",
+      "explanation": "DLP identifica información sensible y aplica reglas para impedir o detectar su transferencia o divulgación no autorizada. Puede actuar en puntos de salida o en equipos de usuario. [Bloque III, tema 8, § 5.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#53-confidencialidad-y-disponibilidad) · [Bloque III, tema 8, § 5.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#54-gestión-del-endpoint-e-incidentes)."
+    },
+    {
+      "id": 67,
+      "prompt": "Una región `aria-live` muestra una actualización informativa que debe anunciarse sin interrumpir innecesariamente la lectura en curso. Indique el valor adecuado.",
+      "options": [
+        "`assertive`",
+        "`polite`",
+        "`off`",
+        "`passive`"
+      ],
+      "answer": "B",
+      "explanation": "`aria-live=\"polite\"` indica que una actualización tiene prioridad baja y puede anunciarse en la siguiente oportunidad adecuada. Ayuda a informar sin cortar innecesariamente la lectura en curso. [WAI-ARIA, aria-live](https://www.w3.org/TR/wai-aria/#aria-live) · [Bloque III, tema 8, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#34-html-semántico-y-wai-aria)."
+    },
+    {
+      "id": 68,
+      "prompt": "Una aplicación comprueba el permiso de un usuario al abrir la pantalla de expedientes, pero un acceso posterior a cada expediente puede estar sometido a restricciones diferentes. Seleccione el principio de seguridad que exige verificar también esos accesos.",
+      "options": [
+        "Separación de funciones.",
+        "Economía de mecanismos.",
+        "Mediación completa.",
+        "Diseño abierto."
+      ],
+      "answer": "C",
+      "explanation": "La mediación completa exige comprobar la autorización en cada acceso relevante a un recurso. Una autorización pasada no sustituye la decisión que debe corresponder al contexto de la nueva petición. [Bloque III, tema 8, § 6.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#61-diseño-y-ciclo-de-vida-seguros)."
+    },
+    {
+      "id": 69,
+      "prompt": "¿Qué vulnerabilidad se caracteriza por que el servidor realiza solicitudes a destinos no previstos por el desarrollador debido a entradas controlables?",
+      "options": [
+        "SSRF.",
+        "IDOR.",
+        "CSRF.",
+        "XSS."
+      ],
+      "answer": "A",
+      "explanation": "SSRF se refiere a solicitudes que realiza el servidor hacia destinos que la aplicación no debía contactar. Restringir los destinos a los permitidos para la función ayuda a controlar ese riesgo. [Bloque III, tema 8, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#63-vulnerabilidades-y-owasp)."
+    },
+    {
+      "id": 70,
+      "prompt": "¿Qué criterio nuevo de WCAG 2.2 corresponde a autenticación accesible (mínimo), de nivel AA?",
+      "options": [
+        "3.3.7.",
+        "3.3.9.",
+        "3.3.8.",
+        "3.2.6."
+      ],
+      "answer": "C",
+      "explanation": "El criterio 3.3.8 de nivel AA es Autenticación accesible (mínimo). Limita el uso obligatorio de pruebas de función cognitiva durante la autenticación, con alternativas y excepciones previstas. [WCAG 2.2, criterio 3.3.8](https://www.w3.org/TR/WCAG22/#accessible-authentication-minimum) · [Bloque III, tema 8, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#33-novedades-de-wcag-22) · [Bloque III, tema 8, § 6.7](../bloque-03-desarrollo-de-sistemas/tema-08.md#67-seguridad-accesible-y-usable)."
+    },
+    {
+      "id": 71,
+      "prompt": "Una unidad del sector público exige que al terminar la jornada se retiren los documentos y soportes del puesto. Indique la medida del anexo II del ENS a la que corresponde.",
+      "options": [
+        "`mp.eq.3`",
+        "`mp.info.6`",
+        "`mp.eq.2`",
+        "`mp.eq.1`"
+      ],
+      "answer": "D",
+      "explanation": "La medida `mp.eq.1` del anexo II del ENS corresponde al puesto de trabajo despejado. Incluye proteger o retirar la documentación y los soportes del puesto cuando no se están usando. [Real Decreto 311/2022, anexo II](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai-2) · [Bloque III, tema 8, § 5.5](../bloque-03-desarrollo-de-sistemas/tema-08.md#55-ens-y-protección-de-datos)."
+    },
+    {
+      "id": 72,
+      "prompt": "La organización quiere administrar equipos de escritorio, portátiles y dispositivos móviles desde una solución unificada. Seleccione la categoría tecnológica que corresponde a ese objetivo.",
+      "options": [
+        "SIEM.",
+        "HSM.",
+        "UEM.",
+        "JIT."
+      ],
+      "answer": "C",
+      "explanation": "Unified Endpoint Management (UEM) reúne la gestión de equipos de escritorio, portátiles y móviles. Permite aplicar políticas e inventariar esa variedad de dispositivos desde un punto común. [Bloque III, tema 8, § 5.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#54-gestión-del-endpoint-e-incidentes)."
+    },
+    {
+      "id": 73,
+      "prompt": "Se pierden los datos de trabajo de un puesto cuando falla su disco. Para volver a utilizarlos sin conservar continuamente un segundo disco sincronizado, ¿qué medida debe haberse preparado y probado?",
+      "options": [
+        "El cifrado del disco con las claves almacenadas fuera del puesto.",
+        "Una lista de control de acceso para los directorios de trabajo.",
+        "La firma digital de los archivos utilizados en el puesto.",
+        "La restauración de copias de seguridad de los datos de trabajo."
+      ],
+      "answer": "D",
+      "explanation": "La capacidad de restaurar copias recuperables protege la disponibilidad de los datos tras la avería del disco. Cifrado, permisos y firma cubren otras propiedades. [Bloque III, tema 8, § 5.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#53-confidencialidad-y-disponibilidad)."
+    },
+    {
+      "id": 74,
+      "prompt": "¿Qué lector de pantalla para Windows es libre y de código abierto?",
+      "options": [
+        "JAWS.",
+        "VoiceOver.",
+        "ZoomText.",
+        "NVDA."
+      ],
+      "answer": "D",
+      "explanation": "NVDA es un lector de pantalla libre y de código abierto para Windows. Permite acceder a la interfaz con síntesis de voz y con dispositivos braille compatibles. [NV Access, lector de pantalla NVDA](https://www.nvaccess.org/about-nvda/) · [Bloque III, tema 8, § 1.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#13-productos-de-apoyo) · [Bloque III, tema 8, § 3.5](../bloque-03-desarrollo-de-sistemas/tema-08.md#35-documentos-y-dispositivos)."
+    },
+    {
+      "id": 75,
+      "prompt": "Un evaluador recorre una tarea paso a paso para determinar si un usuario nuevo descubriría por sí mismo la acción adecuada en cada punto. Identifique el método de evaluación.",
+      "options": [
+        "Recorrido cognitivo.",
+        "Análisis estático de código.",
+        "Prueba de carga.",
+        "Prueba de regresión automatizada."
+      ],
+      "answer": "A",
+      "explanation": "El recorrido cognitivo analiza los pasos de una tarea desde la perspectiva de una persona que usa la interfaz por primera vez. Comprueba si descubriría la siguiente acción y entendería la respuesta del sistema. [Bloque III, tema 8, § 4.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#43-evaluación-y-acceso)."
+    },
+    {
+      "id": 76,
+      "prompt": "El nombre accesible de un control debe tomarse del texto de varios elementos ya presentes, referenciados por su identificador. Seleccione el atributo ARIA apropiado.",
+      "options": [
+        "`aria-labelledby`",
+        "`aria-describedby`",
+        "`aria-label`",
+        "`aria-expanded`"
+      ],
+      "answer": "A",
+      "explanation": "`aria-labelledby` referencia mediante identificadores uno o más elementos que proporcionan el nombre accesible. Las referencias se pueden ordenar para que el nombre combine sus textos en la secuencia necesaria. [WAI-ARIA, aria-labelledby](https://www.w3.org/TR/wai-aria/#aria-labelledby) · [Bloque III, tema 8, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#34-html-semántico-y-wai-aria)."
+    },
+    {
+      "id": 77,
+      "prompt": "¿Cuántas heurísticas de usabilidad contiene el catálogo clásico de Jakob Nielsen?",
+      "options": [
+        "Siete.",
+        "Cinco.",
+        "Doce.",
+        "Diez."
+      ],
+      "answer": "D",
+      "explanation": "El catálogo clásico de Jakob Nielsen reúne diez heurísticas. Funcionan como principios de revisión de la interacción, como la consistencia o la prevención de errores. [Jakob Nielsen, heurísticas de usabilidad](https://www.nngroup.com/articles/ten-usability-heuristics/) · [Bloque III, tema 8, § 4.2](../bloque-03-desarrollo-de-sistemas/tema-08.md#42-heurísticas-de-nielsen)."
+    },
+    {
+      "id": 78,
+      "prompt": "¿Qué norma trata el diseño centrado en las personas para sistemas interactivos?",
+      "options": [
+        "ISO 9241-11:2018.",
+        "ISO 9241-210:2019.",
+        "ISO/IEC 40500:2012.",
+        "ISO/IEC 15504."
+      ],
+      "answer": "B",
+      "explanation": "ISO 9241-210:2019 establece principios y actividades de diseño centrado en las personas para sistemas interactivos. Incluye conocer su contexto de uso y evaluar el diseño con las necesidades de los usuarios. [ISO 9241-210:2019](https://www.iso.org/standard/77520.html) · [Bloque III, tema 8, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#41-dimensiones-y-diseño-centrado-en-las-personas)."
+    },
+    {
+      "id": 79,
+      "prompt": "¿Qué norma de la familia UNE 170001 establece los requisitos de un sistema de gestión de la accesibilidad universal?",
+      "options": [
+        "UNE 170001-2.",
+        "UNE-EN 301549.",
+        "UNE 139803.",
+        "UNE 170001-1."
+      ],
+      "answer": "A",
+      "explanation": "UNE 170001-2 establece los requisitos de un sistema de gestión de la accesibilidad universal. La primera parte de la familia recoge los criterios DALCO. [UNE, accesibilidad universal y diseño para todos](https://revista.une.org/68/ctn-une-170-comite-une-de-accesibilidad-universal-y-diseno-p.html) · [Bloque III, tema 8, § 2.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#21-normas-generales)."
+    },
+    {
+      "id": 80,
+      "prompt": "¿Qué medida del anexo II del ENS contempla el bloqueo del puesto por inactividad?",
+      "options": [
+        "`op.acc`",
+        "`mp.eq.3`",
+        "`mp.eq.2`",
+        "`mp.eq.1`"
+      ],
+      "answer": "C",
+      "explanation": "La medida `mp.eq.2` del anexo II del ENS regula el bloqueo del puesto de trabajo. Contempla el bloqueo tras un periodo de inactividad y la reanudación por el usuario autorizado. [Real Decreto 311/2022, anexo II](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai-2) · [Bloque III, tema 8, § 5.5](../bloque-03-desarrollo-de-sistemas/tema-08.md#55-ens-y-protección-de-datos)."
+    },
+    {
+      "id": 81,
+      "prompt": "Se quiere incorporar un elemento no incluido por defecto en la navegación por teclado al orden natural de tabulación. Seleccione el valor de `tabindex`.",
+      "options": [
+        "−2.",
+        "1.",
+        "−1.",
+        "0."
+      ],
+      "answer": "D",
+      "explanation": "`tabindex=\"0\"` incorpora el elemento al orden secuencial de enfoque que corresponda a su posición en el documento. Se prefiere un control nativo cuando ya proporciona la interacción de teclado requerida. [HTML Living Standard, tabindex](https://html.spec.whatwg.org/multipage/interaction.html#the-tabindex-attribute) · [Bloque III, tema 8, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#34-html-semántico-y-wai-aria)."
+    },
+    {
+      "id": 82,
+      "prompt": "Una página actualiza el texto de un aviso de forma dinámica, sin desplazar el foco. Se quiere que las tecnologías de asistencia puedan anunciar esos cambios. Seleccione el atributo ARIA que declara la región correspondiente.",
+      "options": [
+        "`aria-current`",
+        "`aria-live`",
+        "`aria-controls`",
+        "`aria-owns`"
+      ],
+      "answer": "B",
+      "explanation": "`aria-live` identifica una región cuyos cambios pueden anunciarse a través de tecnologías de asistencia. Su valor señala la prioridad de las actualizaciones. [WAI-ARIA, aria-live](https://www.w3.org/TR/wai-aria/#aria-live) · [Bloque III, tema 8, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#34-html-semántico-y-wai-aria)."
+    },
+    {
+      "id": 83,
+      "prompt": "¿Qué decisión de ejecución de la UE establece el modelo de declaración de accesibilidad de la Directiva (UE) 2016/2102?",
+      "options": [
+        "Decisión (UE) 2021/1339.",
+        "Decisión (UE) 2018/1524.",
+        "Decisión (UE) 2018/1523.",
+        "Decisión (UE) 2019/882."
+      ],
+      "answer": "C",
+      "explanation": "La Decisión de Ejecución (UE) 2018/1523 fija el modelo de declaración de accesibilidad previsto por la Directiva (UE) 2016/2102. [Decisión de Ejecución (UE) 2018/1523](https://eur-lex.europa.eu/eli/dec_impl/2018/1523/oj) · [Bloque III, tema 8, § 2.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#23-declaración-comunicaciones-y-revisión)."
+    },
+    {
+      "id": 84,
+      "prompt": "¿Qué tecnología se centra en telemetría, detección, investigación y respuesta ante amenazas en endpoints?",
+      "options": [
+        "MDM.",
+        "DLP.",
+        "SGBD.",
+        "EDR."
+      ],
+      "answer": "D",
+      "explanation": "EDR se orienta a los equipos finales. Recoge telemetría que ayuda a detectar actividad anómala, investigar incidentes y aplicar una respuesta en el dispositivo. [Bloque III, tema 8, § 5.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#54-gestión-del-endpoint-e-incidentes)."
+    },
+    {
+      "id": 85,
+      "prompt": "¿Qué norma ISO especifica requisitos de accesibilidad para documentos PDF (PDF/UA)?",
+      "options": [
+        "ISO 14289.",
+        "ISO 9241.",
+        "ISO 32000.",
+        "ISO 19005."
+      ],
+      "answer": "A",
+      "explanation": "La familia ISO 14289 define requisitos de accesibilidad de documentos PDF, conocidos como PDF/UA. La estructura semántica y el orden de lectura forman parte de lo que se evalúa. [ISO 14289-2:2024, PDF/UA-2](https://www.iso.org/standard/82278.html) · [Bloque III, tema 8, § 3.5](../bloque-03-desarrollo-de-sistemas/tema-08.md#35-documentos-y-dispositivos)."
+    },
+    {
+      "id": 86,
+      "prompt": "Un equipo pretende declarar conformidad WCAG en nivel AA. Además de los demás requisitos, ¿qué conjunto de niveles debe cubrir con sus criterios de conformidad?",
+      "options": [
+        "Nivel AA.",
+        "A.",
+        "AA y AAA.",
+        "A y AA."
+      ],
+      "answer": "D",
+      "explanation": "La conformidad de nivel AA exige satisfacer los criterios de nivel A y AA que sean aplicables. También deben cumplirse los requisitos generales de conformidad de WCAG. [WCAG 2.2, requisitos de conformidad](https://www.w3.org/TR/WCAG22/#conformance-reqs) · [Bloque III, tema 8, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#31-wai-y-wcag)."
+    },
+    {
+      "id": 87,
+      "prompt": "¿Qué medida del anexo II del ENS regula las copias de seguridad?",
+      "options": [
+        "`mp.info.6`",
+        "`mp.info.2`",
+        "`mp.eq.3`",
+        "`mp.sw.1`"
+      ],
+      "answer": "A",
+      "explanation": "La medida `mp.info.6` del anexo II del ENS regula las copias de seguridad. Busca disponer de datos recuperables cuando se pierde o queda inutilizada la información original. [Real Decreto 311/2022, anexo II](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai-2) · [Bloque III, tema 8, § 5.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#53-confidencialidad-y-disponibilidad) · [Bloque III, tema 8, § 5.5](../bloque-03-desarrollo-de-sistemas/tema-08.md#55-ens-y-protección-de-datos)."
+    },
+    {
+      "id": 88,
+      "prompt": "¿Qué norma define la usabilidad en términos de eficacia, eficiencia y satisfacción dentro de un contexto de uso?",
+      "options": [
+        "ISO/IEC 27001:2022.",
+        "ISO 9241-11:2018.",
+        "ISO 9241-210:2019.",
+        "ISO 14289."
+      ],
+      "answer": "B",
+      "explanation": "ISO 9241-11:2018 define la usabilidad mediante la eficacia, la eficiencia y la satisfacción con que usuarios determinados logran objetivos específicos en un contexto de uso. [ISO 9241-11:2018](https://www.iso.org/standard/63500.html) · [Bloque III, tema 8, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#41-dimensiones-y-diseño-centrado-en-las-personas)."
+    },
+    {
+      "id": 89,
+      "prompt": "¿Cuántos criterios de conformidad resultan de WCAG 2.2 al incorporar nueve criterios y eliminar el 4.1.1 respecto de WCAG 2.1?",
+      "options": [
+        "86.",
+        "61.",
+        "87.",
+        "78."
+      ],
+      "answer": "A",
+      "explanation": "WCAG 2.1 partía de 78 criterios. Al añadir nueve y eliminar el 4.1.1, WCAG 2.2 queda en 86 criterios de conformidad. [W3C, novedades de WCAG 2.2](https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/) · [Bloque III, tema 8, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#31-wai-y-wcag) · [Bloque III, tema 8, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#33-novedades-de-wcag-22)."
+    },
+    {
+      "id": 90,
+      "prompt": "Un portal incluye los mismos canales de ayuda en varias páginas. El equipo quiere mantener su orden relativo para que se encuentren de forma previsible. ¿Qué criterio de WCAG 2.2 aborda específicamente esta situación?",
+      "options": [
+        "3.2.3 Navegación coherente.",
+        "3.3.2 Etiquetas o instrucciones.",
+        "3.3.7 Entrada redundante.",
+        "3.2.6 Ayuda coherente."
+      ],
+      "answer": "D",
+      "explanation": "El criterio 3.2.6 exige un orden relativo coherente para los mecanismos de ayuda que se repiten en un conjunto de páginas. [W3C, WCAG 2.2, criterio 3.2.6](https://www.w3.org/TR/WCAG22/#consistent-help) · [Bloque III, tema 8, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#33-novedades-de-wcag-22)."
+    },
+    {
+      "id": 91,
+      "prompt": "Se entrega junto a una aplicación un inventario de sus componentes representado en SPDX o CycloneDX. Indique las siglas con las que se conoce ese inventario.",
+      "options": [
+        "SIEM.",
+        "SAST.",
+        "SBOM.",
+        "SSDF."
+      ],
+      "answer": "C",
+      "explanation": "Una SBOM es la lista de materiales de software. Registra componentes y sus relaciones en formatos normalizados que pueden intercambiarse, como SPDX y CycloneDX. [CycloneDX, lista de materiales de software](https://cyclonedx.org/capabilities/sbom/) · [Bloque III, tema 8, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-08.md#65-pruebas-debilidades-y-dependencias)."
+    },
+    {
+      "id": 92,
+      "prompt": "¿Qué producto de apoyo consiste en un puntero o varilla sujeto a la cabeza para señalar o accionar elementos?",
+      "options": [
+        "Licornio.",
+        "Bucle de inducción.",
+        "Magnificador.",
+        "Línea braille."
+      ],
+      "answer": "A",
+      "explanation": "El licornio es un puntero ajustado a la cabeza. Permite señalar o accionar elementos con movimientos de la cabeza cuando la persona no puede hacerlo con las manos. [CEAPAT, catálogo de punteros](https://catalogoceapat.imserso.es/productos/producto/241815215) · [Bloque III, tema 8, § 1.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#13-productos-de-apoyo)."
+    },
+    {
+      "id": 93,
+      "prompt": "En un portátil corporativo apagado y cifrado, se extrae físicamente la unidad. En otro equipo con la sesión iniciada, un programa adquiere los permisos del usuario. ¿En qué situación ofrece su protección principal el cifrado de disco?",
+      "options": [
+        "En el acceso al volumen ya desbloqueado con permisos de sesión.",
+        "En la autorización de operaciones entre perfiles con sesión activa.",
+        "En la recuperación de los datos que haya borrado un proceso activo.",
+        "En la lectura de la unidad extraída, si se mantiene bloqueada."
+      ],
+      "answer": "D",
+      "explanation": "El cifrado de disco protege el contenido en reposo cuando el volumen está bloqueado. Con el volumen desbloqueado, el acceso depende de permisos y controles del sistema. [Bloque III, tema 8, § 5.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#53-confidencialidad-y-disponibilidad)."
+    },
+    {
+      "id": 94,
+      "prompt": "En una evaluación se compara la exactitud y completitud con las que los participantes cumplen el objetivo de una tarea. Señale la dimensión de usabilidad evaluada.",
+      "options": [
+        "Satisfacción.",
+        "Memorización.",
+        "Eficiencia.",
+        "Eficacia."
+      ],
+      "answer": "D",
+      "explanation": "La eficacia mide con qué exactitud y completitud se alcanzan los objetivos de la tarea. Los recursos empleados se evalúan por separado en la eficiencia. [ISO 9241-11:2018](https://www.iso.org/standard/63500.html) · [Bloque III, tema 8, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#41-dimensiones-y-diseño-centrado-en-las-personas)."
+    },
+    {
+      "id": 95,
+      "prompt": "¿Qué cuatro principios representa el acrónimo POUR de WCAG 2.x?",
+      "options": [
+        "Portable, operable, uniforme y recuperable.",
+        "Perceptible, operable, comprensible y robusto.",
+        "Perceptible, optimizado, universal y reutilizable.",
+        "Predecible, observable, usable y responsive."
+      ],
+      "answer": "B",
+      "explanation": "POUR reúne los cuatro principios de WCAG: perceptible, operable, comprensible y robusto. Sus iniciales corresponden a los términos ingleses Perceivable, Operable, Understandable y Robust. [W3C, WCAG 2.2](https://www.w3.org/TR/WCAG22/) · [Bloque III, tema 8, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-08.md#31-wai-y-wcag)."
+    },
+    {
+      "id": 96,
+      "prompt": "¿Qué metodología de evaluación de usabilidad web se orienta a integrar la evaluación en el proceso de desarrollo y se denomina Web Usability Evaluation Process?",
+      "options": [
+        "STRIDE.",
+        "WCAG-EM.",
+        "SUS.",
+        "WUEP."
+      ],
+      "answer": "D",
+      "explanation": "Web Usability Evaluation Process (WUEP) integra evaluaciones de usabilidad en el desarrollo web. Permite aplicar medidas y detectar problemas desde artefactos elaborados antes de disponer del producto final. [Adrián Fernández Martínez, Web Usability Evaluation Process](https://riunet.upv.es/server/api/core/bitstreams/3bd450a2-2879-4aca-89cd-3f7d15e62b58/content#page=144) · [Bloque III, tema 8, § 4.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#43-evaluación-y-acceso)."
+    },
+    {
+      "id": 97,
+      "prompt": "¿Qué criterio de nivel AA introducido en WCAG 2.2 establece un tamaño mínimo general de objetivos de puntero de 24 × 24 píxeles CSS, con excepciones?",
+      "options": [
+        "2.4.13.",
+        "2.5.5.",
+        "2.4.11.",
+        "2.5.8."
+      ],
+      "answer": "D",
+      "explanation": "El criterio 2.5.8, Tamaño del objetivo (mínimo), es de nivel AA. Establece un mínimo general de 24 × 24 píxeles CSS para objetivos de puntero, con excepciones como el espaciado suficiente en determinados casos. [WCAG 2.2, criterio 2.5.8](https://www.w3.org/TR/WCAG22/#target-size-minimum) · [Bloque III, tema 8, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#33-novedades-de-wcag-22)."
+    },
+    {
+      "id": 98,
+      "prompt": "¿Qué versión de EN 301 549 identifica el Portal de Administración Electrónica como estándar armonizado aplicable al RD 1112/2018, tras la Decisión de Ejecución (UE) 2021/1339?",
+      "options": [
+        "V3.2.1.",
+        "V2.1.2.",
+        "V4.0.0.",
+        "V1.1.1."
+      ],
+      "answer": "A",
+      "explanation": "El PAe identifica EN 301 549 V3.2.1 como la versión armonizada para la aplicación del Real Decreto 1112/2018 tras la Decisión de Ejecución (UE) 2021/1339. [PAe, estándares de aplicación](https://administracionelectronica.gob.es/estrategias/accesibilidad/implantacion-rd-1112-2018/estandares-aplicacion) · [Bloque III, tema 8, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-08.md#25-estándar-armonizado)."
+    },
+    {
+      "id": 99,
+      "prompt": "¿Qué estándar de OWASP proporciona requisitos verificables de seguridad de aplicaciones?",
+      "options": [
+        "WCAG.",
+        "ASVS.",
+        "SUS.",
+        "Top 10."
+      ],
+      "answer": "B",
+      "explanation": "OWASP ASVS es un estándar de requisitos comprobables de seguridad de aplicaciones. Sirve para diseñar controles y evaluar si una implementación los cumple. [OWASP ASVS](https://asvs.owasp.org/) · [Bloque III, tema 8, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-08.md#63-vulnerabilidades-y-owasp)."
+    },
+    {
+      "id": 100,
+      "prompt": "¿Qué sistema proporciona métricas de severidad técnica de vulnerabilidades y es mantenido por FIRST?",
+      "options": [
+        "CVE.",
+        "CVRF.",
+        "CWE.",
+        "CVSS."
+      ],
+      "answer": "D",
+      "explanation": "CVSS, mantenido por FIRST, proporciona un sistema común de métricas para expresar la severidad de vulnerabilidades. La puntuación resume características técnicas; la prioridad de tratamiento también depende del contexto. [FIRST, Common Vulnerability Scoring System](https://www.first.org/cvss/) · [Bloque III, tema 8, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-08.md#65-pruebas-debilidades-y-dependencias)."
+    },
+    {
+      "id": 101,
+      "prompt": "Según las Pautas de Accesibilidad para el Contenido Web (WCAG) 2.1, ¿cuál es el objetivo de que un contenido sea Distinguible?",
+      "options": [
+        "Crear contenido que pueda presentarse de diferentes formas (por ejemplo, con una disposición más simple) sin perder información o estructura.",
+        "Facilitar a los usuarios ver y oír el contenido, incluyendo la separación entre el primer plano y el fondo.",
+        "Proporcionar alternativas textuales para todo contenido no textual de modo que se pueda convertir a otros formatos que las personas necesiten, tales como textos ampliados, braille, voz, símbolos o en un lenguaje más simple.",
+        "Proporcionar alternativas para los medios tempodependientes."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 54
+      },
+      "explanation": "Distinguible pertenece al principio perceptible de WCAG: facilita percibir los contenidos, incluidos contraste y separación del fondo. [Bloque III, tema 8, § 3](../bloque-03-desarrollo-de-sistemas/tema-08.md#3-accesibilidad-web-y-de-interfaces)"
+    },
+    {
+      "id": 102,
+      "prompt": "¿Qué es WCAG?",
+      "options": [
+        "Unas pautas de accesibilidad de contenidos web promovidas por el W3C.",
+        "Una librería de Java EE para la creación de aplicaciones web creada por Oracle.",
+        "Un componente del ecosistema Hadoop para el manejo de Big Data.",
+        "Un framework javascript especialmente indicado para trabajar con bases de datos no relacionales."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 20
+      },
+      "explanation": "WCAG son las pautas del W3C para hacer accesible el contenido web, organizadas en los principios perceptible, operable, comprensible y robusto. [Bloque III, tema 8, § 3](../bloque-03-desarrollo-de-sistemas/tema-08.md#3-accesibilidad-web-y-de-interfaces)"
+    },
+    {
+      "id": 103,
+      "prompt": "Para detectar, eliminar y/o mitigar las debilidades de una aplicación se pueden realizar diferentes análisis de seguridad durante el ciclo de vida del desarrollo de software, entre los que NO se encuentra:",
+      "options": [
+        "SAST (Static Application Security Testing).",
+        "S-SDLC (Secure Software Development Liability Control).",
+        "DAST (Dynamic Application Security Testing).",
+        "SCA (Software Composition Analysis)."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 56
+      },
+      "explanation": "S-SDLC significa Secure Software Development Life Cycle; la expansión Liability Control no corresponde al término. [Bloque III, tema 8, § 6](../bloque-03-desarrollo-de-sistemas/tema-08.md#6-seguridad-en-el-desarrollo-de-sistemas)"
+    },
+    {
+      "id": 104,
+      "prompt": "El principio de la accesibilidad web que exige que los componentes y la navegación de la interfaz de usuario se puedan utilizar por cualquier persona usuaria es:",
+      "options": [
+        "La perceptibilidad.",
+        "La comprensibilidad.",
+        "La robustez.",
+        "La operabilidad."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 57
+      },
+      "explanation": "Operable implica poder utilizar la interfaz y la navegación, por ejemplo mediante teclado. [Bloque III, tema 8, § 3](../bloque-03-desarrollo-de-sistemas/tema-08.md#3-accesibilidad-web-y-de-interfaces)"
+    },
+    {
+      "id": 105,
+      "prompt": "Con respecto a las solicitudes de información accesible y quejas, el Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público establece que:",
+      "options": [
+        "Recibidas las solicitudes de información accesible y quejas, la entidad obligada deberá responder a la persona interesada en el plazo de veinte días naturales.",
+        "Recibidas las solicitudes de información accesible y quejas, la entidad obligada deberá responder a la persona interesada en el plazo de veinte días hábiles.",
+        "Recibidas las solicitudes de información accesible y quejas, la entidad obligada deberá responder a la persona interesada en el plazo de diez días naturales.",
+        "Recibidas las solicitudes de información accesible y quejas, la entidad obligada deberá responder a la persona interesada en el plazo de diez días hábiles."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 50
+      },
+      "explanation": "El RD 1112/2018 contempla solicitudes de información accesible y quejas y establece veinte días hábiles para responder. [Bloque III, tema 8, § 2](../bloque-03-desarrollo-de-sistemas/tema-08.md#2-marco-normativo-de-accesibilidad)"
+    },
+    {
+      "id": 106,
+      "prompt": "Señale la respuesta correcta referente al término ATAG:",
+      "options": [
+        "Son Pautas de Accesibilidad que explican cómo hacer que el contenido web sea más accesible para las personas con discapacidades.",
+        "Es una Suite que define una forma de hacer que el contenido web y las aplicaciones web sean más accesibles para las personas con discapacidades.",
+        "Son Pautas de Accesibilidad que explican cómo hacer que los agentes de usuario sean accesibles para las personas con discapacidades.",
+        "Son un conjunto de normas que deben cumplir las herramientas de autor para ser accesibles y generar contenidos también accesibles."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 52
+      },
+      "explanation": "ATAG son pautas W3C para que las herramientas de autor sean accesibles y produzcan contenido accesible. [Bloque III, tema 8, § 3](../bloque-03-desarrollo-de-sistemas/tema-08.md#3-accesibilidad-web-y-de-interfaces)"
+    },
+    {
+      "id": 107,
+      "prompt": "De acuerdo con el artículo 3 del Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público, indique la opción correcta acerca del contenido accesible de sitios web y apps móviles:",
+      "options": [
+        "Incluye la información textual y no textual, documentos y formularios descargables y contenidos multimedia pregrabados, así como el diseño de los dispositivos de interacción como pantallas, teclados y ratones.",
+        "Incluye la información textual y no textual, documentos y formularios descargables, contenidos multimedia pregrabados, interacción bidireccional y la cumplimentación de procesos de identificación, autenticación, firma y pago.",
+        "Los documentos y formularios descargables no están incluidos, por la posibilidad de tratarse de contenidos de terceros que no están bajo el control del sujeto obligado.",
+        "La cumplimentación de procesos de identificación, autenticación, firma y pago no están incluidos, por gestionarse generalmente a través de sistemas de terceros."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 54
+      },
+      "explanation": "El ámbito de accesibilidad del RD 1112/2018 incluye contenidos textuales y no textuales, documentos, formularios y multimedia en las condiciones de la norma. [Bloque III, tema 8, § 2](../bloque-03-desarrollo-de-sistemas/tema-08.md#2-marco-normativo-de-accesibilidad)"
+    },
+    {
+      "id": 108,
+      "prompt": "Señale la respuesta correcta según la Directiva (UE) 2016/2102 del Parlamento Europeo y del Consejo, de 26 de octubre de 2016, sobre la accesibilidad de los sitios web y aplicaciones para dispositivos móviles de los organismos del sector público:",
+      "options": [
+        "El diseño universal debe permitir que todas las personas puedan usar productos o servicios, en la mayor medida posible, sin adaptación o diseño especializado, pero no excluye dispositivos de apoyo para ciertos grupos cuando sean necesarios.",
+        "El diseño universal implica que no deben existir ayudas técnicas (dispositivos de apoyo), porque todo debe funcionar igual para todos sin excepciones.",
+        "La Directiva incluye en su ámbito de aplicación los sitios web y aplicaciones para dispositivos móviles de prestadores del servicio público de radiodifusión y sus filiales.",
+        "La Directiva incluye en su ámbito de aplicación el contenido multimedia en directo de base temporal publicado después del 23 de septiembre de 2020."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 54
+      },
+      "explanation": "El diseño universal busca utilización por todas las personas sin adaptación especializada, pero admite ayudas técnicas cuando sean necesarias. [Bloque III, tema 8, § 1](../bloque-03-desarrollo-de-sistemas/tema-08.md#1-accesibilidad-diseño-universal-y-usabilidad)"
+    },
+    {
+      "id": 109,
+      "prompt": "En el desarrollo de una aplicación web segura con HTTPS, ¿cuál es el propósito técnico del atributo \"HttpOnly\" en una cabecera \"Set-Cookie\"?",
+      "options": [
+        "Obliga a que la cookie sólo se envíe si la conexión está cifrada mediante TLS.",
+        "Impide que los scripts del lado del cliente accedan a la cookie, mitigando ataques XSS.",
+        "Define que la cookie es válida para el dominio de segundo nivel y todos sus subdominios.",
+        "Establece que la cookie debe eliminarse automáticamente al cerrar el navegador."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 76
+      },
+      "explanation": "HttpOnly bloquea el acceso a la cookie desde scripts como JavaScript y mitiga el robo por XSS; Secure limita su envío a conexiones seguras. [Bloque III, tema 8, § 6](../bloque-03-desarrollo-de-sistemas/tema-08.md#6-seguridad-en-el-desarrollo-de-sistemas)"
+    }
+  ]
+}

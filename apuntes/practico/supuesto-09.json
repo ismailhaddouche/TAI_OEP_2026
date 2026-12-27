@@ -1,0 +1,247 @@
+{
+  "id": 9,
+  "title": "Desarrollo de una aplicación para controlar el acceso a expedientes electrónicos",
+  "statement": "Un organismo de la Administración General del Estado necesita una aplicación web interna de consulta de expedientes, con operaciones de gestión reservadas a los administradores. El acceso se integra con un proveedor de identidad; las operaciones sobre expedientes están sujetas a permisos. Se utiliza OpenID Connect 1.0 sobre OAuth 2.0, JWT, PostgreSQL 17, Python 3.12, JavaScript y Git. Se trabaja en un laboratorio aislado, sin credenciales reales.\n\n### Autenticación y autorización (F1)\n\n![Secuencia de autenticación y autorización F1](./diagramas/supuesto-09-secuencia-acceso.svg)\n\nEl portal es un cliente confidencial con backend. Usa Authorization Code con PKCE S256. El backend verifica `state` y valida el ID Token, incluido `nonce` si se envió. El verificador original no se envía en la solicitud de autorización. El ID Token se dirige al cliente; el token de acceso se presenta a la API. Para A1, la API exige que la hora sea estrictamente anterior a `exp`, sin tolerancia, y el resto de comprobaciones es correcto. Las operaciones administrativas requieren el rol ADMIN. El acceso al expediente concreto se verifica en cada petición.\n\nEl sistema representa identificadores de 128 bits en hexadecimal con ceros iniciales. El correo de `usuario` es obligatorio y no admite duplicados. La colección de revocaciones requiere comprobación de pertenencia sin orden y sin entradas repetidas. El proveedor de identidad almacena verificadores de contraseñas locales.\n\nLa función `valido` comprueba códigos de seis caracteres ASCII, solo letras mayúsculas y dígitos. T1 evalúa esta función aisladamente, sin servidor ni base de datos.\n\nEn Git, el historial lineal de ocho commits tiene un fallo reproducible que persiste desde su introducción: `c1` funciona y `c8` falla.\n\nLa canalización construye el artefacto, ejecuta las pruebas y analiza el código, las dependencias y el portal en ejecución. La política P1 exige superar todas las pruebas obligatorias. Bloquea hallazgos de severidad alta o crítica sin una excepción aprobada; los medios se registran sin bloqueo automático. El artefacto ha superado las pruebas unitarias y de integración. SAST detecta dos hallazgos medios, SCA uno alto sin excepción y DAST ninguno.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "¿Cuántos dígitos hexadecimales necesita un identificador de 128 bits, incluidos los ceros iniciales?",
+      "options": [
+        "64.",
+        "16.",
+        "32.",
+        "128."
+      ],
+      "answer": "C",
+      "explanation": "Cada dígito hexadecimal codifica cuatro bits. La representación de 128 bits ocupa 32 posiciones si conserva los ceros iniciales. [Bloque II, tema 1, § 2.3](../bloque-02-tecnologia-basica/tema-01.md#23-sistemas-de-numeración)."
+    },
+    {
+      "id": 2,
+      "prompt": "En la integración OpenID Connect del portal, ¿qué documento de configuración estándar permite obtener las direcciones de autorización, token y claves públicas del proveedor?",
+      "options": [
+        "El esquema OpenAPI de la API.",
+        "El documento `/.well-known/openid-configuration`.",
+        "El fichero `robots.txt` del portal.",
+        "El documento WSDL del proveedor."
+      ],
+      "answer": "B",
+      "explanation": "El documento de descubrimiento OIDC describe la configuración publicada por el proveedor. En él se consultan los endpoints de autorización y token y la URI del conjunto de claves. [Bloque III, tema 6, § 11.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#111-identidad-autorización-y-transporte)."
+    },
+    {
+      "id": 3,
+      "prompt": "En F1, ¿qué parámetro se presenta al endpoint de token para demostrar que el cliente conoce el verificador asociado al desafío PKCE?",
+      "options": [
+        "nonce.",
+        "state.",
+        "code_verifier.",
+        "code_challenge."
+      ],
+      "answer": "C",
+      "explanation": "El cliente presenta en el canje el valor original en `code_verifier`. El servidor lo comprueba frente al desafío vinculado a la petición inicial. [Bloque III, tema 6, § 11.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#111-identidad-autorización-y-transporte)."
+    },
+    {
+      "id": 4,
+      "prompt": "La API ya ha validado la firma del token A1 y debe verificar ahora que figura entre sus destinatarios. ¿Qué valor de la declaración correspondiente debe comparar con el identificador de esta API?\n\n```json\n{\n  \"iss\": \"https://identidad.example.org\",\n  \"sub\": \"usuario-101\",\n  \"aud\": \"api-expedientes\",\n  \"iat\": 1000,\n  \"exp\": 1300,\n  \"scope\": \"expedientes:leer\"\n}\n```",
+      "options": [
+        "`usuario-101`.",
+        "`api-expedientes`.",
+        "`https://identidad.example.org`.",
+        "`1300`."
+      ],
+      "answer": "B",
+      "explanation": "La declaración aud identifica a los destinatarios previstos. En A1 contiene api-expedientes, que la API debe comparar con su identificador. [Bloque III, tema 6, § 11.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#112-jwt)."
+    },
+    {
+      "id": 5,
+      "prompt": "¿Qué debe hacer la API con A1 cuando su reloj marca 1300, aplicando la política indicada?\n\nUsa el token A1 de la pregunta 4.",
+      "options": [
+        "Renovarlo automáticamente sin consultar al emisor.",
+        "Rechazarlo por expiración.",
+        "Aceptarlo hasta 1400.",
+        "Aceptarlo porque la firma es correcta."
+      ],
+      "answer": "B",
+      "explanation": "La condición del enunciado exige una hora estrictamente anterior a exp. A la hora 1300 esa condición ya no se cumple. [Bloque III, tema 6, § 11.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#112-jwt)."
+    },
+    {
+      "id": 6,
+      "prompt": "¿Qué restricción impide que dos usuarios tengan el mismo correo no nulo, aunque sus identificadores sean distintos?",
+      "options": [
+        "CHECK que exige longitud positiva.",
+        "Clave primaria sobre id.",
+        "UNIQUE sobre correo.",
+        "Índice no único sobre correo."
+      ],
+      "answer": "C",
+      "explanation": "La restricción UNIQUE se aplica a la columna correo con independencia de la clave primaria. Un correo no nulo repetido incumple la restricción aunque los identificadores difieran. [Bloque III, tema 3, § 2.2.1](../bloque-03-desarrollo-de-sistemas/tema-03.md#221-tipos-sql-y-restricciones-de-integridad)."
+    },
+    {
+      "id": 7,
+      "prompt": "¿Qué técnica es apropiada para almacenar verificadores de contraseñas locales?",
+      "options": [
+        "SHA-256 con una sal fija y sin factor de coste.",
+        "Argon2id con sal individual y coste configurable.",
+        "AES-GCM con una clave común recuperable.",
+        "SHA-512 con sal individual y una sola iteración."
+      ],
+      "answer": "B",
+      "explanation": "Argon2id deriva un verificador específico para contraseñas y admite un coste configurable. La sal individual hace que dos contraseñas iguales no tengan por qué producir el mismo verificador. [Bloque III, tema 8, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#64-autenticación-sesiones-y-datos)."
+    },
+    {
+      "id": 8,
+      "prompt": "¿Qué control impide que un usuario autenticado ejecute una operación administrativa para la que carece de rol?",
+      "options": [
+        "Validación de identidad al iniciar sesión.",
+        "Validación de la firma del token de acceso.",
+        "Validación del formato de la petición.",
+        "Autorización de la operación según los roles del usuario."
+      ],
+      "answer": "D",
+      "explanation": "El control de roles decide qué operaciones permite el servicio a una identidad autenticada. La operación administrativa se deniega si falta el rol requerido. [Bloque III, tema 8, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#64-autenticación-sesiones-y-datos)."
+    },
+    {
+      "id": 9,
+      "prompt": "El campo `nombreRecibido` contiene texto aportado por el usuario. ¿Qué instrucción lo incorpora al elemento `destino` sin interpretarlo como HTML?",
+      "options": [
+        "`destino.textContent = nombreRecibido;`",
+        "`destino.innerHTML = nombreRecibido;`",
+        "`destino.outerHTML = nombreRecibido;`",
+        "`destino.insertAdjacentHTML('beforeend', nombreRecibido);`"
+      ],
+      "answer": "A",
+      "explanation": "`textContent` escribe el dato como texto del nodo. El navegador no interpreta ese valor como marcado. [Bloque III, tema 7, § 9.4](../bloque-03-desarrollo-de-sistemas/tema-07.md#94-dom-y-eventos)."
+    },
+    {
+      "id": 10,
+      "prompt": "¿Qué estructura permite comprobar pertenencia a una colección de revocaciones sin duplicados y sin requerir orden?",
+      "options": [
+        "Pila.",
+        "Conjunto hash.",
+        "Cola FIFO.",
+        "Lista enlazada sin restricción de unicidad."
+      ],
+      "answer": "B",
+      "explanation": "Un conjunto hash guarda claves únicas y permite comprobar pertenencia sin ordenar la colección. [Bloque II, tema 3, § 1.10](../bloque-02-tecnologia-basica/tema-03.md#110-conjuntos-diccionarios-y-tablas-hash)."
+    },
+    {
+      "id": 11,
+      "prompt": "En Python 3.12, con `re` importado, ¿qué expresión valida que una cadena `codigo` contiene exactamente seis caracteres ASCII, todos letras mayúsculas o dígitos?",
+      "options": [
+        "`re.fullmatch(r\"[A-Z0-9]{1,6}\", codigo) is not None`",
+        "`re.search(r\"[A-Z0-9]{6}\", codigo) is not None`",
+        "`re.fullmatch(r\"[A-Za-z0-9]{6}\", codigo) is not None`",
+        "`re.fullmatch(r\"[A-Z0-9]{6}\", codigo) is not None`"
+      ],
+      "answer": "D",
+      "explanation": "`fullmatch` exige que el patrón coincida con toda la cadena. La clase de caracteres permite solo letras ASCII mayúsculas y dígitos, y el cuantificador exige seis. [Bloque III, tema 2, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#103-corrección-pruebas-y-complejidad)."
+    },
+    {
+      "id": 12,
+      "prompt": "El organismo quiere desplegar en su laboratorio un proveedor de identidad de código abierto con gestión de usuarios, inicio de sesión único y soporte de OpenID Connect y SAML 2.0. ¿Qué producto se ajusta a esa función?",
+      "options": [
+        "HashiCorp Vault.",
+        "Keycloak.",
+        "Apache Tomcat.",
+        "OpenLDAP."
+      ],
+      "answer": "B",
+      "explanation": "Keycloak proporciona gestión de identidades e inicio de sesión único. Admite OIDC y SAML 2.0 para integrar a las aplicaciones con el proveedor. [Bloque III, tema 6, § 11.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#111-identidad-autorización-y-transporte)."
+    },
+    {
+      "id": 13,
+      "prompt": "Antes de publicar el portal, se quiere analizar las dependencias de terceros del proyecto y detectar las que estén asociadas a vulnerabilidades conocidas mediante identificadores CVE. ¿Qué herramienta está específicamente orientada a ese análisis?",
+      "options": [
+        "OWASP Dependency-Check.",
+        "OWASP ZAP.",
+        "JMeter.",
+        "Doxygen."
+      ],
+      "answer": "A",
+      "explanation": "OWASP Dependency-Check analiza la composición del software e identifica dependencias asociadas a vulnerabilidades conocidas. [Bloque III, tema 8, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-08.md#65-pruebas-debilidades-y-dependencias)."
+    },
+    {
+      "id": 14,
+      "prompt": "¿Qué herramienta de Git permite localizar mediante búsqueda binaria el primer commit que introduce un fallo reproducible en el historial lineal descrito?",
+      "options": [
+        "git reflog",
+        "git stash",
+        "git blame",
+        "git bisect"
+      ],
+      "answer": "D",
+      "explanation": "`git bisect` reduce por búsqueda binaria el intervalo entre el commit que funciona y el que falla. Con un defecto reproducible y persistente, el límite identifica el primer commit que falla. [Bloque III, tema 9, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-09.md#65-recuperación-y-conflictos)."
+    },
+    {
+      "id": 15,
+      "prompt": "Según F1, ¿qué componente debe canjear el código de autorización por tokens en este cliente confidencial?",
+      "options": [
+        "El backend del portal.",
+        "El navegador del usuario.",
+        "La API de expedientes.",
+        "El repositorio de usuarios."
+      ],
+      "answer": "A",
+      "explanation": "En F1, el backend desempeña el papel de cliente confidencial. El backend canjea el código en el endpoint de token. [Bloque III, tema 6, § 11.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#111-identidad-autorización-y-transporte)."
+    },
+    {
+      "id": 16,
+      "prompt": "El método que consulta un expediente recibe una identidad válida, pero el servicio deniega el acceso al registro. Si el contrato no oculta su existencia, ¿con qué estado debe responder el controlador?",
+      "options": [
+        "401.",
+        "409.",
+        "500.",
+        "403."
+      ],
+      "answer": "D",
+      "explanation": "La identidad ya es válida y el servidor comprende la solicitud, pero deniega el acceso al recurso concreto. El contrato establece en ese caso el estado 403. [Bloque III, tema 6, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#63-códigos-de-estado)."
+    },
+    {
+      "id": 17,
+      "prompt": "El equipo añade una validación para que las entradas nulas no lleguen a `valido`. ¿Qué expresión Python aplica esa comprobación sin llamar a `valido` cuando `codigo` es `None`?",
+      "options": [
+        "`codigo is not None or valido(codigo)`",
+        "`valido(codigo) and codigo is not None`",
+        "`codigo is None and valido(codigo)`",
+        "`codigo is not None and valido(codigo)`"
+      ],
+      "answer": "D",
+      "explanation": "El operador `and` cortocircuita cuando la comprobación de la izquierda resulta falsa. Si codigo vale None, la llamada de la derecha no se evalúa. [Bloque III, tema 2, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#33-precedencia-asociatividad-y-cortocircuito)."
+    },
+    {
+      "id": 18,
+      "prompt": "Según la política P1, ¿se permite desplegar el artefacto con los resultados indicados?",
+      "options": [
+        "No, por el resultado de SCA.",
+        "No, por el resultado de SAST.",
+        "Sí, por el resultado de DAST.",
+        "Sí, por las pruebas unitarias y de integración."
+      ],
+      "answer": "A",
+      "explanation": "El hallazgo alto de SCA carece de excepción aprobada y activa el bloqueo de P1. Los hallazgos medios de SAST solo se registran según esa política. [Bloque III, tema 8, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-08.md#65-pruebas-debilidades-y-dependencias)."
+    },
+    {
+      "id": 19,
+      "prompt": "¿Qué tipo de prueba es T1, si evalúa la función de validación de forma aislada y sin servidor ni base de datos?",
+      "options": [
+        "Prueba de sistema.",
+        "Prueba de integración con el proveedor de identidad.",
+        "Prueba unitaria.",
+        "Prueba de aceptación."
+      ],
+      "answer": "C",
+      "explanation": "T1 comprueba una sola función aislada de sus posibles dependencias. Se trata de una prueba unitaria. [Bloque III, tema 9, § 5.2](../bloque-03-desarrollo-de-sistemas/tema-09.md#52-niveles-y-tipos)."
+    },
+    {
+      "id": 20,
+      "prompt": "Tras corregir un defecto que permitía acceso sin el rol exigido, ¿qué estrategia comprueba la corrección y que las operaciones existentes siguen funcionando?",
+      "options": [
+        "Repetir exclusivamente la prueba del defecto corregido.",
+        "Ejecutar exclusivamente pruebas sobre el código nuevo.",
+        "Repetir las pruebas de rendimiento del portal.",
+        "Repetir la prueba del defecto y las pruebas de regresión pertinentes."
+      ],
+      "answer": "D",
+      "explanation": "Repetir la prueba original confirma que el defecto se ha corregido. Las pruebas de regresión comprueban que el cambio ha preservado las operaciones que ya funcionaban. [Bloque III, tema 9, § 5.2](../bloque-03-desarrollo-de-sistemas/tema-09.md#52-niveles-y-tipos)."
+    }
+  ]
+}

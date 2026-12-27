@@ -1,0 +1,247 @@
+{
+  "id": 7,
+  "title": "Desarrollo de una aplicación para gestionar incidencias y notificar su resolución",
+  "statement": "El servicio de informática de un organismo de la Administración General del Estado debe implantar una aplicación interna de registro, asignación, seguimiento y notificación de incidencias. PostgreSQL 17 conserva los datos originales; MongoDB 8.0 mantiene una proyección documental de consulta y Redis 7.2 una caché temporal. Los ejemplos parten de los datos iniciales salvo indicación expresa.\n\n### Arquitectura de servicios\n\n![Arquitectura de servicios de incidencias](./diagramas/supuesto-07-arquitectura-incidencias.svg)\n\nEl alta `POST /api/incidencias` deja la petición en cola y devuelve un identificador de seguimiento en el cuerpo. La respuesta informa de la aceptación para procesamiento posterior. La consulta de I3 devuelve 200 si existe y el usuario está autorizado, o 403 si carece de permiso. `PUT /api/incidencias/I3/estado` sustituye el estado completo del subrecurso.\n\nLa incidencia y su evento se guardan en la misma transacción local. El publicador envía después los eventos pendientes al broker. En `outbox`, E1 de I1 y E3 de I3 siguen pendientes; E2 de I2 está publicado. La clave de `incidencia` es `id`; la de `outbox`, `evento_id`. La tabla `procesado` tiene una clave compuesta no diferible y válida como objetivo de conflicto; `recibido_en` es solo una marca temporal. En Q2 ya existe el par `(notificador, E1)`. Antes de T1 no existen I4 ni E4.\n\nEn C1 el servicio devuelve la entrada de Redis si existe. Si falta, consulta MongoDB, guarda el resultado con una expiración y lo devuelve. En R1 se ejecuta `SET precarga:I3 pendiente NX EX 60`. La clave ya tiene un valor y una caducidad. La clave no expira durante la prueba.\n\nEl broker puede entregar un evento más de una vez. El consumidor registra la marca de procesamiento y aplica el cambio dentro de la misma transacción; si la marca ya existe, omite el cambio.\n\nLa asignación de una incidencia reserva capacidad del equipo responsable y después solicita una notificación en operaciones locales separadas. Si falla definitivamente la notificación, se libera la capacidad en otra operación local. El servicio verifica el permiso sobre cada incidencia, incluso si está en caché.\n\nT2 usa PostgreSQL, el broker y el consumidor reales de laboratorio, sin navegador.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "¿A qué modelo NoSQL pertenece MongoDB en el escenario?",
+      "options": [
+        "Columnas anchas.",
+        "Clave-valor exclusivamente.",
+        "Grafo.",
+        "Documental."
+      ],
+      "answer": "D",
+      "explanation": "MongoDB representa la proyección como documentos agrupados en colecciones. Los campos pueden contener otros documentos y arrays. [Bloque II, tema 5, § 5.3](../bloque-02-tecnologia-basica/tema-05.md#53-documentos-y-mongodb)."
+    },
+    {
+      "id": 2,
+      "prompt": "¿Qué componente constituye el punto de entrada común que encamina las peticiones del cliente hacia los servicios correspondientes?",
+      "options": [
+        "Repositorio de persistencia.",
+        "API Gateway.",
+        "Broker de mensajes.",
+        "Consumidor de eventos."
+      ],
+      "answer": "B",
+      "explanation": "El API Gateway recibe las solicitudes del cliente en una entrada común y las dirige al servicio que expone cada operación. [Bloque III, tema 6, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#41-soa-e-integración)."
+    },
+    {
+      "id": 3,
+      "prompt": "En el alta descrita, la incidencia aún no se ha creado y la API solo comunica que acepta la petición para procesarla después. Indique el estado HTTP que corresponde.",
+      "options": [
+        "202 Accepted.",
+        "204 No Content.",
+        "409 Conflict.",
+        "201 Created."
+      ],
+      "answer": "A",
+      "explanation": "El estado 202 indica que el servidor acepta la petición para un procesamiento que aún no ha concluido. El identificador permite consultar su evolución y la aceptación no garantiza que el alta termine correctamente. [Bloque III, tema 6, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#63-códigos-de-estado)."
+    },
+    {
+      "id": 4,
+      "prompt": "¿Qué propiedad de HTTP caracteriza a PUT cuando se repite una petición idéntica?",
+      "options": [
+        "Es un método seguro que no pretende modificar recursos.",
+        "Devuelve el mismo estado HTTP en todas las repeticiones.",
+        "Es idempotente respecto al efecto pretendido en el servidor.",
+        "No permite una representación en el cuerpo de la petición."
+      ],
+      "answer": "C",
+      "explanation": "Repetir la misma sustitución mediante PUT conserva el mismo efecto pretendido sobre el subrecurso. Las respuestas y los efectos accesorios pueden diferir. [Bloque III, tema 6, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-06.md#62-métodos-http)."
+    },
+    {
+      "id": 5,
+      "prompt": "En MongoDB, cada documento de `incidencias` contiene un array `revisiones` de objetos con campos `tipo` y `puntos`. ¿Qué filtro de `find` exige que una misma revisión sea de tipo TEC y tenga al menos 8 puntos?",
+      "options": [
+        "`{ \"revisiones.tipo\": \"TEC\", \"revisiones.puntos\": { $gte: 8 } }`",
+        "`{ revisiones: { $elemMatch: { tipo: \"TEC\", puntos: { $gte: 8 } } } }`",
+        "`{ revisiones: { $elemMatch: { tipo: \"TEC\", puntos: { $gt: 8 } } } }`",
+        "`{ revisiones: { $elemMatch: { tipo: \"ADM\", puntos: { $gte: 8 } } } }`"
+      ],
+      "answer": "B",
+      "explanation": "El operador `$elemMatch` aplica las dos condiciones a un único elemento de revisiones. El documento coincide cuando una revisión TEC tiene ocho puntos o más. [Bloque III, tema 3, § 1.1.1](../bloque-03-desarrollo-de-sistemas/tema-03.md#111-consultas-y-operaciones-en-gestores-nosql)."
+    },
+    {
+      "id": 6,
+      "prompt": "¿Qué clave primaria debe tener la tabla procesado para que un evento se registre como máximo una vez por cada consumidor, permitiendo que distintos consumidores lo procesen?",
+      "options": [
+        "(consumidor, evento_id).",
+        "(evento_id, recibido_en).",
+        "evento_id exclusivamente.",
+        "consumidor exclusivamente."
+      ],
+      "answer": "A",
+      "explanation": "La clave compuesta impide duplicar un evento para el mismo consumidor. Otros consumidores pueden registrar el mismo identificador de evento con su propia clave. [Bloque III, tema 1, § 3.2.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#325-claves-simples-y-compuestas)."
+    },
+    {
+      "id": 7,
+      "prompt": "La tabla `outbox` tiene los campos `evento_id`, `incidencia_id` y `publicado` booleano no nulo. ¿Qué consulta SQL obtiene los eventos pendientes, ordenados ascendentemente por identificador?",
+      "options": [
+        "`SELECT evento_id FROM outbox WHERE publicado = TRUE ORDER BY evento_id;`",
+        "`SELECT incidencia_id FROM outbox WHERE publicado = FALSE ORDER BY evento_id;`",
+        "`SELECT evento_id FROM outbox WHERE publicado = FALSE ORDER BY evento_id;`",
+        "`SELECT evento_id FROM outbox WHERE publicado = FALSE ORDER BY evento_id DESC;`"
+      ],
+      "answer": "C",
+      "explanation": "`publicado = FALSE` selecciona E1 y E3 y descarta E2. `ORDER BY evento_id` ordena ascendentemente esos identificadores. [Bloque III, tema 3, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#33-predicados-y-operadores) y [Bloque III, tema 3, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#32-duplicados-y-ordenación)."
+    },
+    {
+      "id": 8,
+      "prompt": "En Q2, si ya existe la combinación (notificador, E1), ¿cuántas filas nuevas se insertan?\n\n```sql\nINSERT INTO procesado (consumidor, evento_id, recibido_en)\nVALUES ('notificador', 'E1', CURRENT_TIMESTAMP)\nON CONFLICT (consumidor, evento_id) DO NOTHING;\n```",
+      "options": [
+        "1.",
+        "Se produce un error por duplicidad.",
+        "0.",
+        "2."
+      ],
+      "answer": "C",
+      "explanation": "La combinación ya existe y coincide con el objetivo de conflicto. En PostgreSQL, `DO NOTHING` omite esa fila y el número de inserciones es cero. [Bloque III, tema 3, § 7.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#72-merge-y-operaciones-de-inserción-o-actualización)."
+    },
+    {
+      "id": 9,
+      "prompt": "Si se produce un error que provoca ROLLBACK antes de confirmar T1, ¿qué ocurre con la incidencia y el evento insertados por esa transacción?\n\n```sql\nBEGIN;\n\nINSERT INTO incidencia (id, estado)\nVALUES ('I4', 'ABIERTA');\n\nINSERT INTO outbox (evento_id, incidencia_id, publicado)\nVALUES ('E4', 'I4', FALSE);\n\nCOMMIT;\n```",
+      "options": [
+        "Solo se revierte el evento.",
+        "Solo se revierte la incidencia.",
+        "Se conservan ambas inserciones.",
+        "Se revierten ambas inserciones."
+      ],
+      "answer": "D",
+      "explanation": "La incidencia y su evento pendiente forman parte de la misma transacción local. El rollback previo a la confirmación revierte las dos inserciones. [Bloque III, tema 3, § 7.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#74-transacciones-y-propiedades-acid) y [Bloque III, tema 6, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia)."
+    },
+    {
+      "id": 10,
+      "prompt": "¿Qué comportamiento tiene SET en R1 si la clave ya existe y todavía no ha caducado?",
+      "options": [
+        "Conserva el valor y la caducidad.",
+        "Conserva el valor y renueva la caducidad.",
+        "Sustituye el valor y conserva la caducidad.",
+        "Sustituye el valor y renueva la caducidad."
+      ],
+      "answer": "A",
+      "explanation": "Con `NX`, la escritura solo puede ejecutarse si la clave está ausente. Como la clave existe, tampoco se aplica la nueva caducidad de 60 segundos. [Bloque III, tema 3, § 1.1.1](../bloque-03-desarrollo-de-sistemas/tema-03.md#111-consultas-y-operaciones-en-gestores-nosql)."
+    },
+    {
+      "id": 11,
+      "prompt": "¿Qué patrón de acceso a caché describe el flujo C1, en el que la aplicación consulta primero la caché y recurre a la persistencia si no encuentra la entrada?",
+      "options": [
+        "Write-Through.",
+        "Cache-Aside.",
+        "Write-Behind.",
+        "Read-Through."
+      ],
+      "answer": "B",
+      "explanation": "En Cache-Aside, la aplicación lee la caché y consulta el almacén cuando una entrada falta. Después incorpora a la caché el valor recuperado. [Bloque III, tema 6, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia)."
+    },
+    {
+      "id": 12,
+      "prompt": "Tras guardar correctamente el cambio en MongoDB, el proyector debe forzar que la siguiente consulta vuelva a leer la incidencia desde MongoDB. Suponga que la operación sobre Redis tiene éxito y que no hay lecturas concurrentes. ¿Qué debe hacer el proyector?",
+      "options": [
+        "Eliminar la marca de procesamiento del evento.",
+        "Renovar la caducidad de la entrada anterior.",
+        "Copiar el valor anterior a una entrada nueva.",
+        "Eliminar la entrada correspondiente a la incidencia."
+      ],
+      "answer": "D",
+      "explanation": "Si Redis elimina la entrada después de guardar el cambio en MongoDB y no hay lecturas concurrentes, la siguiente consulta encuentra la caché vacía para esa clave y recarga la versión actualizada. [Bloque III, tema 6, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia)."
+    },
+    {
+      "id": 13,
+      "prompt": "El servicio dispone de `incidencias`, una lista Python de tuplas `(id, estado, prioridad)`. ¿Qué expresión devuelve los identificadores de las abiertas respetando el orden de la lista?",
+      "options": [
+        "`[i[0] for i in incidencias if i[1] == 'ABIERTA']`",
+        "`[i[1] for i in incidencias if i[1] == 'ABIERTA']`",
+        "`[i[0] for i in incidencias if i[1] != 'ABIERTA']`",
+        "`[i[0] for i in incidencias if i[2] == 'ABIERTA']`"
+      ],
+      "answer": "A",
+      "explanation": "La comprensión recorre las tuplas en su orden original y filtra por el estado situado en la posición 1. De cada tupla que pasa el filtro devuelve el identificador de la posición 0. [Bloque III, tema 2, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#22-tipos-de-datos-básicos-y-estructurados)."
+    },
+    {
+      "id": 14,
+      "prompt": "El broker debe entregar al consumidor los eventos en el mismo orden en que llegaron a una única cola, sin prioridades ni reordenamientos. ¿Qué disciplina necesita esa cola?",
+      "options": [
+        "LIFO.",
+        "Orden de prioridad descendente.",
+        "FIFO.",
+        "Selección aleatoria."
+      ],
+      "answer": "C",
+      "explanation": "FIFO extrae los elementos en el mismo orden en que se incorporaron a una cola. El primero en entrar es el primero en salir. [Bloque II, tema 3, § 1.6](../bloque-02-tecnologia-basica/tema-03.md#16-colas-y-bicolas)."
+    },
+    {
+      "id": 15,
+      "prompt": "En el entorno de pruebas, ¿qué herramienta permite iniciar contenedores efímeros de PostgreSQL y Redis desde las pruebas de integración y retirarlos al terminar?",
+      "options": [
+        "Testcontainers.",
+        "SonarQube.",
+        "OpenAPI Generator.",
+        "ESLint."
+      ],
+      "answer": "A",
+      "explanation": "Testcontainers integra en las pruebas el arranque y la retirada de contenedores temporales para los servicios que se necesitan durante la ejecución. [Bloque III, tema 9, § 5.6](../bloque-03-desarrollo-de-sistemas/tema-09.md#56-herramientas)."
+    },
+    {
+      "id": 16,
+      "prompt": "El servicio va a publicar una operación REST de consulta de incidencia mediante Jakarta REST. ¿Qué anotaciones de método y ruta permiten atender `GET /api/incidencias/I3` en una clase con `@Path(\"/incidencias\")`, suponiendo `@ApplicationPath(\"/api\")`?",
+      "options": [
+        "`@POST @Path(\"/{id}\")`",
+        "`@GET @Path(\"/api/incidencias/{id}\")`",
+        "`@GET @Path(\"/id\")`",
+        "`@GET @Path(\"/{id}\")`"
+      ],
+      "answer": "D",
+      "explanation": "`@GET` selecciona el método HTTP y `@Path(\"/{id}\")` vincula el segmento variable. Al combinar la ruta de aplicación y de clase, se obtiene el recurso solicitado. [Bloque III, tema 5, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-05.md#44-jakarta-rest-y-servicios-web)."
+    },
+    {
+      "id": 17,
+      "prompt": "Si el broker entrega E1 más de una vez debido a la pérdida de una confirmación, ¿qué requisito debe satisfacer el consumidor para no duplicar el efecto de negocio?",
+      "options": [
+        "Procesamiento estrictamente síncrono.",
+        "Procesamiento idempotente.",
+        "Desactivar todas las confirmaciones.",
+        "Uso obligatorio de HTTP GET."
+      ],
+      "answer": "B",
+      "explanation": "Un consumidor idempotente evita repetir el efecto ante la segunda entrega. Guardar la marca y aplicar el cambio en la misma transacción permite tratar el evento como una sola operación. [Bloque III, tema 6, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-06.md#44-resiliencia-y-consistencia)."
+    },
+    {
+      "id": 18,
+      "prompt": "¿Qué comprobación debe efectuar el servicio al recibir GET /api/incidencias/I3 de un usuario autenticado?",
+      "options": [
+        "Validar solo la estructura del identificador de incidencia.",
+        "Validar el permiso general para iniciar sesión.",
+        "Validar el permiso del usuario sobre la incidencia solicitada.",
+        "Validar la existencia del identificador en la caché."
+      ],
+      "answer": "C",
+      "explanation": "La identidad ya está autenticada. El servicio debe comprobar si tiene permiso para leer esa incidencia concreta, incluso si encuentra el registro en caché. [Bloque III, tema 8, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-08.md#64-autenticación-sesiones-y-datos)."
+    },
+    {
+      "id": 19,
+      "prompt": "¿Qué tipo de prueba es T2 cuando utiliza instancias reales de PostgreSQL, el broker y el consumidor en laboratorio, sin navegador?",
+      "options": [
+        "Prueba de integración.",
+        "Prueba estática de código.",
+        "Prueba de accesibilidad visual.",
+        "Prueba unitaria aislada."
+      ],
+      "answer": "A",
+      "explanation": "T2 comprueba la interacción entre componentes reales de persistencia, mensajería y consumo. Su objetivo es la integración entre ellos. [Bloque III, tema 9, § 5.2](../bloque-03-desarrollo-de-sistemas/tema-09.md#52-niveles-y-tipos)."
+    },
+    {
+      "id": 20,
+      "prompt": "En el laboratorio se necesita definir en un único fichero YAML los contenedores de PostgreSQL, MongoDB, Redis y el broker y gestionar conjuntamente su ciclo de vida mediante `up` y `down`. ¿Qué herramienta se ajusta a ese flujo?",
+      "options": [
+        "Docker Engine.",
+        "Helm.",
+        "Docker Compose.",
+        "Terraform."
+      ],
+      "answer": "C",
+      "explanation": "Docker Compose define un conjunto de servicios en un fichero YAML. Sus órdenes up y down gestionan el arranque y la retirada conjunta del entorno. [Bloque III, tema 9, § 5.6](../bloque-03-desarrollo-de-sistemas/tema-09.md#56-herramientas)."
+    }
+  ]
+}

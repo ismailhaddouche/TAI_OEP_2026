@@ -1,0 +1,247 @@
+{
+  "id": 1,
+  "title": "Desarrollo de una aplicación para gestionar pedidos y existencias de material",
+  "statement": "El servicio de informática de un organismo de la Administración General del Estado recibe el encargo de desarrollar una aplicación para solicitar material del almacén. La aplicación registra pedidos, consulta productos, calcula importes y actualiza existencias al confirmar las operaciones. Se utiliza PostgreSQL 17 y, para integrar un sistema heredado, Oracle Database 19c con PL/SQL en una base independiente. Cada pregunta parte de los datos iniciales. Los importes son euros enteros, sin impuestos ni descuentos.\n\n### Modelo inicial\n\n`R(pedido_id, producto_id, cantidad, unidad_id, unidad_nombre, producto_nombre, precio)` tiene atributos atómicos. Sus únicas dependencias funcionales de partida son `pedido_id → unidad_id`, `unidad_id → unidad_nombre`, `producto_id → producto_nombre, precio` y `(pedido_id, producto_id) → cantidad`. Los nombres no son únicos.\n\n### Modelo relacional y datos\n\n![Esquema relacional de unidades, pedidos, productos y líneas](./diagramas/supuesto-01-modelo-relacional.svg)\n\nLas claves foráneas del diagrama son obligatorias; la tabla auxiliar `revision` admite una unidad nula. Para confirmar un pedido debe haber al menos una línea. Cantidad y precio son positivos; el stock no es negativo.\n\n**Unidades y pedidos.** La unidad 1 (Registro) tiene los pedidos 101 `APROBADO` y 102 `PENDIENTE`; la 2 (Personal), el 103 `PENDIENTE`; la 3 (Informática), el 104 `APROBADO`; y la 4 (Archivo), ninguno.\n\n**Productos (precio; stock).** 10, Carpeta (10 €; 20); 20, Tóner (30 €; 15); 30, Caja (10 €; 25); 40, Cable (10 €; 12).\n\n**Líneas (producto × cantidad).** Pedido 101: 10 × 2 y 20 × 1; 102: 20 × 1; 103: 10 × 2; 104: 10 × 2, 30 × 2 y 40 × 1. La tabla `revision` contiene dos filas: la 1 referencia a la unidad 1 y la 2 tiene `unidad_id = NULL`.\n\nT1 se ejecuta sin errores ni escrituras concurrentes. En Oracle las columnas son equivalentes y los objetos ya están creados; los identificadores generados no colisionan. La barra final de los fragmentos Oracle es un separador de SQL*Plus.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "Al revisar el listado de pedidos, el SGBD compara planes con distintos órdenes de unión y métodos de acceso. Indique qué componente decide el plan que se utilizará.",
+      "options": [
+        "El gestor de búferes.",
+        "El gestor de bloqueos.",
+        "El catálogo del sistema.",
+        "El optimizador de consultas."
+      ],
+      "answer": "D",
+      "explanation": "El optimizador compara planes candidatos. Estima el coste de alternativas que pueden variar el orden de las reuniones o la vía de acceso a los datos. [Bloque II, tema 5, § 2.2](../bloque-02-tecnologia-basica/tema-05.md#22-procesamiento-de-consultas-y-gestión-de-datos)."
+    },
+    {
+      "id": 2,
+      "prompt": "La aplicación registra y confirma altas individuales, con actualizaciones frecuentes de existencias. Clasifique la carga habitual de ese módulo.",
+      "options": [
+        "Procesamiento analítico en línea (OLAP).",
+        "Procesamiento por lotes (batch).",
+        "Procesamiento de transacciones en línea (OLTP).",
+        "Procesamiento de extracción, transformación y carga (ETL)."
+      ],
+      "answer": "C",
+      "explanation": "El módulo tramita operaciones individuales de escritura sobre los datos operativos del almacén. Es una carga de procesamiento de transacciones en línea, OLTP. [Bloque II, tema 6, § 11.1](../bloque-02-tecnologia-basica/tema-06.md#111-características)."
+    },
+    {
+      "id": 3,
+      "prompt": "¿Qué herramienta está especializada en ejecutar migraciones versionadas de esquema y registrar las aplicadas a PostgreSQL?",
+      "options": [
+        "Flyway.",
+        "pgAdmin.",
+        "DBeaver.",
+        "Hibernate ORM."
+      ],
+      "answer": "A",
+      "explanation": "Flyway ejecuta migraciones versionadas de esquema y registra qué migraciones se han aplicado en la base. [Bloque III, tema 5, § 1.5](../bloque-03-desarrollo-de-sistemas/tema-05.md#15-bibliotecas-estándar-y-herramientas-externas)."
+    },
+    {
+      "id": 4,
+      "prompt": "¿Cuál es la clave candidata de la relación inicial R, atendiendo exclusivamente a las dependencias funcionales indicadas?",
+      "options": [
+        "pedido_id.",
+        "(pedido_id, producto_id).",
+        "producto_id.",
+        "(unidad_id, producto_id)."
+      ],
+      "answer": "B",
+      "explanation": "El pedido determina la unidad y esta su nombre. El producto determina nombre y precio, y el par determina la cantidad. Como ninguna dependencia permite deducir uno de los identificadores a partir de los demás atributos, ambos son necesarios. [Bloque III, tema 1, § 3.2.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#322-superclave-y-clave-candidata) y [Bloque III, tema 1, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#64-cierre-de-atributos-y-obtención-de-claves-candidatas)."
+    },
+    {
+      "id": 5,
+      "prompt": "Atendiendo a los atributos atómicos y las dependencias de R, ¿cuál es la primera forma normal que no satisface?",
+      "options": [
+        "Primera forma normal (1FN).",
+        "Tercera forma normal (3FN).",
+        "Forma normal de Boyce-Codd (FNBC).",
+        "Segunda forma normal (2FN)."
+      ],
+      "answer": "D",
+      "explanation": "Los valores son atómicos y se cumple la primera forma normal. El precio y el nombre del producto dependen solo de `producto_id`, que es una parte propia de la clave compuesta, por lo que se incumple 2FN. [Bloque III, tema 1, § 7.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#72-primera-forma-normal-1fn) y [Bloque III, tema 1, § 7.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#73-segunda-forma-normal-2fn)."
+    },
+    {
+      "id": 6,
+      "prompt": "¿Qué dependencia provoca una dependencia transitiva desde pedido_id hacia unidad_nombre en una relación que conserve los tres atributos?",
+      "options": [
+        "cantidad → unidad_id.",
+        "unidad_nombre → pedido_id.",
+        "unidad_id → unidad_nombre.",
+        "producto_id → cantidad."
+      ],
+      "answer": "C",
+      "explanation": "De `pedido_id → unidad_id` y `unidad_id → unidad_nombre` se deduce `pedido_id → unidad_nombre` por transitividad. [Bloque III, tema 1, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#62-dependencias-completas-parciales-y-transitivas)."
+    },
+    {
+      "id": 7,
+      "prompt": "Según el modelo lógico, ¿qué restricción evita dos líneas del mismo producto dentro de un mismo pedido sin impedir que ese producto aparezca en otros pedidos?",
+      "options": [
+        "`PRIMARY KEY (producto_id)`.",
+        "`UNIQUE (pedido_id)`.",
+        "`PRIMARY KEY (pedido_id, producto_id)`.",
+        "`UNIQUE (pedido_id, cantidad)`."
+      ],
+      "answer": "C",
+      "explanation": "La unicidad de la combinación `(pedido_id, producto_id)` prohíbe repetir el producto dentro del mismo pedido. Otro pedido forma un par distinto y puede incluirlo. [Bloque III, tema 1, § 3.2.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#325-claves-simples-y-compuestas)."
+    },
+    {
+      "id": 8,
+      "prompt": "Se necesita listar las unidades que no tienen ningún pedido aprobado, incluidas las que no tienen pedidos. ¿Qué predicado debe añadirse a `SELECT u.id FROM unidad u WHERE`?",
+      "options": [
+        "`NOT EXISTS (SELECT 1 FROM pedido p WHERE p.unidad_id = u.id AND p.estado = 'APROBADO')`",
+        "`EXISTS (SELECT 1 FROM pedido p WHERE p.unidad_id = u.id AND p.estado <> 'APROBADO')`",
+        "`NOT EXISTS (SELECT 1 FROM pedido p WHERE p.unidad_id = u.id AND p.estado <> 'APROBADO')`",
+        "`NOT EXISTS (SELECT 1 FROM pedido p WHERE p.estado = 'APROBADO')`"
+      ],
+      "answer": "A",
+      "explanation": "La subconsulta correlacionada busca pedidos aprobados de la unidad actual. `NOT EXISTS` admite Personal, que solo tiene un pendiente, y Archivo, que carece de pedidos. [Bloque III, tema 3, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#62-subconsultas-correlacionadas-y-exists)."
+    },
+    {
+      "id": 9,
+      "prompt": "Al contar pedidos mediante `unidad u LEFT JOIN pedido p ON p.unidad_id = u.id`, agrupando por `u.id`, ¿qué expresión devuelve el número de pedidos de cada unidad, incluido cero cuando no tiene ninguno?",
+      "options": [
+        "`COUNT(DISTINCT u.id)`",
+        "`COUNT(*)`",
+        "`COUNT(u.id)`",
+        "`COUNT(p.id)`"
+      ],
+      "answer": "D",
+      "explanation": "La reunión externa conserva Archivo y le asigna valores nulos en las columnas de `pedido`. `COUNT(p.id)` ignora esos nulos y devuelve cero para esa unidad. [Bloque III, tema 3, § 5.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#53-agrupar-incluyendo-filas-sin-correspondencia)."
+    },
+    {
+      "id": 10,
+      "prompt": "Al calcular los importes de los pedidos mediante Q3, ¿cuál es el importe correspondiente al pedido 101?\n\n```sql\nSELECT l.pedido_id, SUM(l.cantidad * p.precio) AS importe\nFROM linea l\nJOIN producto p ON p.id = l.producto_id\nGROUP BY l.pedido_id\nORDER BY l.pedido_id;\n```",
+      "options": [
+        "60.",
+        "30.",
+        "50.",
+        "70."
+      ],
+      "answer": "C",
+      "explanation": "Q3 agrupa las líneas por pedido y suma cantidad por precio unitario. En el 101, `2 × 10 + 1 × 30 = 50` euros. [Bloque III, tema 3, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-03.md#51-funciones-de-agregación)."
+    },
+    {
+      "id": 11,
+      "prompt": "En una consulta que agrupa las líneas por `l.pedido_id` y une `producto p` por su clave, ¿qué cláusula conserva los pedidos con importe total de al menos 50 euros?",
+      "options": [
+        "`WHERE SUM(l.cantidad * p.precio) >= 50`",
+        "`HAVING SUM(l.cantidad * p.precio) >= 50`",
+        "`HAVING COUNT(l.cantidad * p.precio) >= 50`",
+        "`HAVING AVG(l.cantidad * p.precio) >= 50`"
+      ],
+      "answer": "B",
+      "explanation": "El filtro debe evaluar un agregado por grupo. `HAVING SUM(l.cantidad * p.precio) >= 50` se aplica después de formar los grupos. [Bloque III, tema 3, § 5.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#52-group-by-y-having)."
+    },
+    {
+      "id": 12,
+      "prompt": "Entre dos consultas que seleccionan `producto_id` de las líneas de los pedidos 101 y 102, ¿qué operador SQL permite obtener los identificadores comunes sin duplicados?",
+      "options": [
+        "`UNION ALL`",
+        "`UNION`",
+        "`INTERSECT`",
+        "`EXCEPT`"
+      ],
+      "answer": "C",
+      "explanation": "El pedido 101 contiene 10 y 20, y el 102 contiene 20. `INTERSECT` sin `ALL` devuelve los valores presentes en ambos resultados, sin duplicados. [Bloque III, tema 3, § 5.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#54-operaciones-de-conjuntos)."
+    },
+    {
+      "id": 13,
+      "prompt": "¿Qué filas devuelve Q6?\n\n```sql\nSELECT id\nFROM unidad\nWHERE id NOT IN (SELECT unidad_id FROM revision)\nORDER BY id;\n```",
+      "options": [
+        "2 y 4.",
+        "Ninguna.",
+        "4 únicamente.",
+        "Todas las unidades."
+      ],
+      "answer": "B",
+      "explanation": "La subconsulta devuelve 1 y `NULL`. La unidad 1 coincide con un valor de la lista, y las otras comparaciones conservan un resultado desconocido por el nulo. Ninguna fila satisface el `WHERE`. [Bloque III, tema 3, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#63-not-in-y-el-problema-de-los-nulos)."
+    },
+    {
+      "id": 14,
+      "prompt": "Con los importes del caso, ¿qué rangos asigna `DENSE_RANK` en Q7 a los pedidos 102 y 103, respectivamente?\n\n```sql\nWITH importes AS (\n    SELECT l.pedido_id, SUM(l.cantidad * p.precio) AS total\n    FROM linea l\n    JOIN producto p ON p.id = l.producto_id\n    GROUP BY l.pedido_id\n)\nSELECT pedido_id, total,\n       DENSE_RANK() OVER (ORDER BY total DESC) AS rango\nFROM importes\nORDER BY rango, pedido_id;\n```",
+      "options": [
+        "3 y 4.",
+        "1 y 2.",
+        "2 y 2.",
+        "2 y 3."
+      ],
+      "answer": "D",
+      "explanation": "Los pedidos 101 y 104 empatan a 50 euros y comparten el rango 1. `DENSE_RANK` continúa sin saltos: asigna el rango 2 al pedido 102 (30 euros) y el rango 3 al 103 (20 euros). [PostgreSQL 17, funciones de ventana](https://www.postgresql.org/docs/17/functions-window.html) · [Bloque III, tema 3, § 6.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#66-funciones-de-ventana)."
+    },
+    {
+      "id": 15,
+      "prompt": "Se requiere actualizar `stock` restando dos unidades al producto 10, solo si hay existencias suficientes. ¿Qué sentencia PostgreSQL realiza la comprobación y modificación en una misma operación?",
+      "options": [
+        "`UPDATE producto SET stock = stock - 2 WHERE id = 10 AND stock <= 2;`",
+        "`UPDATE producto SET stock = stock - 2 WHERE id = 10 AND stock >= 2;`",
+        "`UPDATE producto SET stock = 2 WHERE id = 10 AND stock >= 2;`",
+        "`UPDATE producto SET stock = stock - 2 WHERE id = 10 OR stock >= 2;`"
+      ],
+      "answer": "B",
+      "explanation": "La misma instrucción comprueba `id = 10 AND stock >= 2` y, si se cumplen ambos predicados, actualiza el stock restando dos unidades. [Bloque III, tema 3, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-03.md#71-insert-update-y-delete)."
+    },
+    {
+      "id": 16,
+      "prompt": "El equipo necesita guardar el plan estimado de Q3 como JSON para comparar costes entre versiones. En PostgreSQL 17, ¿qué debe anteponer a la consulta para obtenerlo con los costes estimados sin ejecutar Q3?",
+      "options": [
+        "`EXPLAIN (ANALYZE TRUE, FORMAT JSON)`",
+        "`EXPLAIN (FORMAT JSON, COSTS FALSE)`",
+        "`EXPLAIN (FORMAT JSON)`",
+        "`EXPLAIN (FORMAT TEXT, COSTS TRUE)`"
+      ],
+      "answer": "C",
+      "explanation": "En PostgreSQL 17, `EXPLAIN (FORMAT JSON)` devuelve el plan en JSON con los costes estimados habilitados por defecto. Añadir `ANALYZE TRUE` ejecutaría Q3. [Bloque III, tema 3, § 8.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#82-índices-y-optimización-en-oracle)."
+    },
+    {
+      "id": 17,
+      "prompt": "Tras ejecutar T1, ¿qué existencias quedan en los productos 10 y 20 respectivamente?\n\n```sql\nBEGIN;\n\nUPDATE producto\nSET stock = stock - 2\nWHERE id = 10;\n\nSAVEPOINT antes_segundo;\n\nUPDATE producto\nSET stock = stock - 1\nWHERE id = 20;\n\nROLLBACK TO SAVEPOINT antes_segundo;\nCOMMIT;\n```",
+      "options": [
+        "18 y 14.",
+        "18 y 15.",
+        "20 y 14.",
+        "20 y 15."
+      ],
+      "answer": "B",
+      "explanation": "La primera actualización deja el producto 10 en 18. El retroceso al punto de salvaguarda deshace solo la segunda y conserva en 15 el producto 20. `COMMIT` confirma ese resultado. [Bloque III, tema 3, § 7.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#74-transacciones-y-propiedades-acid)."
+    },
+    {
+      "id": 18,
+      "prompt": "El disparador Oracle O1 está desplegado y `pedido_seq` no se ha usado aún. Se inserta primero un pedido con `id` nulo y después otro con `id = 2000`. Si ambas inserciones son válidas, ¿qué identificadores se guardan, respectivamente?\n\n```sql\nCREATE SEQUENCE pedido_seq\n    START WITH 1000\n    INCREMENT BY 1\n    NOCYCLE;\n\nCREATE OR REPLACE TRIGGER tr_pedido_id\nBEFORE INSERT ON pedido\nFOR EACH ROW\nBEGIN\n    IF :NEW.id IS NULL THEN\n        :NEW.id := pedido_seq.NEXTVAL;\n    END IF;\nEND;\n/\n```",
+      "options": [
+        "1000 y 2000.",
+        "1000 y 1001.",
+        "2000 y 1000.",
+        "1001 y 2000."
+      ],
+      "answer": "A",
+      "explanation": "El disparador previo a la inserción solicita el primer valor de la secuencia, 1000, para la fila con identificador nulo. La segunda fila ya trae un identificador y conserva 2000. [Bloque III, tema 3, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#25-objetos-de-esquema-secuencias-e-identidades) y [Bloque III, tema 3, § 10.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#102-before-after-e-instead-of)."
+    },
+    {
+      "id": 19,
+      "prompt": "Para una demostración local del catálogo se necesita una base de datos relacional embebida que guarde los datos en un fichero y no requiera un proceso servidor independiente. ¿Qué SGBD se ajusta a esa necesidad?",
+      "options": [
+        "MariaDB.",
+        "Microsoft SQL Server.",
+        "MongoDB.",
+        "SQLite."
+      ],
+      "answer": "D",
+      "explanation": "SQLite permite abrir un archivo de base de datos desde el proceso de la aplicación sin poner en marcha un servidor separado. [Bloque II, tema 5, § 1.2](../bloque-02-tecnologia-basica/tema-05.md#12-modelos-y-despliegue)."
+    },
+    {
+      "id": 20,
+      "prompt": "Se llama al procedimiento O2 con un identificador de pedido que no tiene líneas. La variable que el invocador pasa como `p_total` valía 99. Sin otras filas ni errores, ¿qué valor recibe al terminar la llamada?\n\n```sql\nCREATE OR REPLACE PROCEDURE calcular_total (\n    p_id IN NUMBER,\n    p_total OUT NUMBER\n) AS\nBEGIN\n    SELECT NVL(SUM(l.cantidad * p.precio), 0)\n    INTO p_total\n    FROM linea l\n    JOIN producto p ON p.id = l.producto_id\n    WHERE l.pedido_id = p_id;\nEND;\n/\n```",
+      "options": [
+        "`NULL`.",
+        "`0`.",
+        "`99`.",
+        "No recibe ningún valor: se lanza `NO_DATA_FOUND`."
+      ],
+      "answer": "B",
+      "explanation": "Sin `GROUP BY`, la agregación devuelve una fila aun cuando no haya líneas y `SUM` resulta nulo. `NVL` lo transforma en cero y el parámetro `OUT` entrega ese valor al invocador. [Bloque III, tema 3, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-03.md#51-funciones-de-agregación) y [Bloque III, tema 3, § 9.2.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#923-modos-de-parámetros) y [Bloque III, tema 3, § 9.5.1](../bloque-03-desarrollo-de-sistemas/tema-03.md#951-cursores-implícitos-y-select-into)."
+    }
+  ]
+}

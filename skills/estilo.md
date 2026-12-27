@@ -25,23 +25,22 @@ apuntes/
 │   └── tema-01.md ... tema-09.md
 ├── bloque-04-sistemas-y-comunicaciones/
 │   └── tema-01.md ... tema-10.md
+├── flashcards/
+│   └── bloque-NN-tema-NN.json
 ├── tests/
-│   ├── bloque-NN-tema-NN.md
-│   └── explicaciones/bloque-NN-tema-NN.md
+│   └── bloque-NN-tema-NN.json
 ├── practico/
-│   ├── supuesto-NN-enunciado.md
-│   ├── supuesto-NN-solucion.md
-│   ├── explicaciones/supuesto-NN.md
+│   ├── supuesto-NN.json
 │   └── diagramas/
-├── resumenes/
-│   └── bloque-NN/tema-NN.json
-└── flashcards/
-    └── bloque-NN-tema-NN.json
+├── examenes/
+│   └── tai-l-*.json
+└── resumenes/
+    └── bloque-NN/tema-NN.json
 ```
 
 - Copiar literalmente el número y título oficial del tema de `skills/contenido.md`, incluida su puntuación y capitalización.
 - Identificar el bloque mediante su número romano y su denominación oficial.
-- No crear archivos duplicados, versiones alternativas de un mismo tema ni anexos innecesarios. Los recursos técnicos editables de diagramas especializados pueden acompañar al Markdown cuando no sea posible incorporarlos directamente.
+- Solo los 34 Apuntes tienen fuentes Markdown. Flashcards, Tests, Supuestos, Exámenes y Resúmenes usan JSON; los diagramas y las interfaces conservan sus propios formatos. No crear archivos duplicados, versiones alternativas de un mismo tema ni anexos innecesarios. Los recursos técnicos editables de diagramas especializados pueden acompañar al Markdown cuando no sea posible incorporarlos directamente.
 - Conservar las rutas y los enlaces existentes al editar. No modificar los apuntes de otros temas salvo que sea necesario para una revisión transversal o se haya solicitado.
 
 ### 1.2. Estructura de un tema
@@ -130,6 +129,8 @@ Redactar en español, con un tono impersonal, expositivo, neutral y preciso, pro
 
 ## 3. Convenciones Markdown: espaciado y sangrías
 
+Las convenciones se aplican al Markdown de los Apuntes y al texto Markdown incluido en los campos de los JSON cuando corresponda. En los JSON, no insertar saltos reales dentro de cadenas: utilizar `\n` y preservar la sangría del código.
+
 ### 3.1. Espaciado en el archivo fuente
 
 | Elemento | Convención obligatoria |
@@ -183,7 +184,7 @@ El soporte habitual es blanco (`#FFFFFF`) con cuadrícula escolar tenue. Flashca
 
 ### 4.2. Geometría y tipografía de impresión
 
-En Apuntes, Tests y Supuestos, el Markdown es la fuente editable; los resúmenes y los mazos de Flashcards se editan en JSON. Los valores de esta tabla son **especificaciones de presentación A4**, no propiedades de Markdown o JSON. Los cuerpos de los supuestos, los resúmenes y las flashcards tienen ajustes propios, descritos en el apartado 21. La maquetación solo se considera verificada tras renderizar.
+Solo los Apuntes tienen archivos Markdown como fuente editable. Flashcards, Tests, Supuestos, Exámenes y Resúmenes se editan en JSON. En los campos textuales de Tests y Supuestos, Markdown es marcado interno, no un archivo editable paralelo; el generador lo compone en memoria para el PDF. Los valores de esta tabla son **especificaciones de presentación A4**, no propiedades de Markdown o JSON. Los cuerpos de los supuestos, los resúmenes y las flashcards tienen ajustes propios, descritos en el apartado 21. La maquetación solo se considera verificada tras renderizar.
 
 | Propiedad | Valor de referencia de la publicación |
 | --- | --- |
@@ -1410,7 +1411,7 @@ Además del control editorial general, comprobar en los temas que incluyan códi
 Antes de guardar o publicar cualquier tema, comprobar:
 
 - [ ] Título y bloque coinciden literalmente con `skills/contenido.md`; no se ha modificado dicho archivo.
-- [ ] Archivo y ruta correctos, UTF-8, un único H1 y cabecera del bloque uniforme.
+- [ ] Archivo y ruta correctos, UTF-8; en Apuntes, un único H1 y cabecera del bloque uniforme. En Tests y Supuestos, un JSON por tema o caso, con ID, título, preguntas, alternativas, clave y explicación; los encabezados de PDF se generan automáticamente.
 - [ ] Apartados y subapartados numerados sin saltos, sin jerarquías artificiales ni secciones editoriales.
 - [ ] Redacción académica, clara y precisa; siglas definidas, hechos y referencias normativas contrastados cuando corresponda.
 - [ ] Sin duplicaciones innecesarias; se conservan las condiciones, excepciones, cifras y relaciones relevantes.
@@ -1419,7 +1420,7 @@ Antes de guardar o publicar cualquier tema, comprobar:
 - [ ] Las imágenes e infografías independientes cumplen el apartado 6.2: solo aportan información visual útil, sin ribetes, adornos, títulos duplicados ni iconos de ambientación; respetan la paleta, las rutas relativas, el texto alternativo y la legibilidad.
 - [ ] Si el diagrama utiliza iconos o imágenes, los recursos están en `recursos/`, respetan la paleta, conservan sus etiquetas Mermaid y se ha comprobado la compatibilidad o aplicado una forma nativa alternativa.
 - [ ] Las listas de los nodos tienen marcadores claros; ninguna numeración o viñeta queda aislada y las continuaciones se distinguen.
-- [ ] Fuentes oficiales únicamente; sin materiales aportados por el usuario ni fechas editoriales de ningún tipo, incluidas fechas de creación, elaboración, actualización, revisión, verificación y consulta; enlaces relativos válidos.
+- [ ] Cada Markdown de Apuntes conserva el apartado final obligatorio de fuentes oficiales, que se omite del PDF; en Tests y Supuestos las referencias se integran en cada explicación JSON. Fuentes oficiales únicamente; sin materiales aportados por el usuario ni fechas editoriales de ningún tipo, incluidas fechas de creación, elaboración, actualización, revisión, verificación y consulta; enlaces relativos válidos.
 - [ ] En temas técnicos, se ha aplicado también el control específico del apartado 19, incluidas la sintaxis y la coherencia de los ejemplos.
 - [ ] Se ha comprobado el renderizado y la maquetación A4 si se entrega una versión visual o impresa; si no ha sido posible, se ha comunicado la limitación fuera del archivo.
 - [ ] El cambio no altera archivos ajenos al alcance autorizado; se verifica el archivo guardado y se informa de las modificaciones.
@@ -1430,21 +1431,21 @@ Las especificaciones de esta guía son obligatorias para los agentes. Las medida
 
 ### 21.1. Tests por tema
 
-- Un archivo en `apuntes/tests/bloque-NN-tema-NN.md` por tema: 34 tests con un mínimo de 100 preguntas por tema; su número puede variar. Mantener el título, la línea de bloque, `## 1. Cuestionario` y `## 2. Solucionario`, que reconoce el generador.
+- Un archivo JSON en `apuntes/tests/bloque-NN-tema-NN.json` por tema: 34 Tests con un mínimo de 100 preguntas por tema; su número puede variar. `id` identifica el tema (por ejemplo `I.1`), `title` reproduce el título oficial y `questions` contiene las preguntas consecutivas. El generador construye los encabezados, la línea de bloque, el cuestionario, el solucionario y el anexo explicativo.
 - Asignar cada pregunta al tema del programa que desarrolla el conocimiento necesario para resolverla. Si una tecnología aparece en varios temas, el enunciado debe evaluar la función que corresponde a su tema. Comparar los cuestionarios de temas relacionados y sustituir las preguntas que planteen la misma decisión con los mismos conocimientos.
 - Preguntas consecutivas, cuatro alternativas `a)` a `d)` y una sola respuesta defendible. Combinar definiciones, comparaciones y aplicaciones breves. Reservar los ejercicios largos para los supuestos. Evitar pistas por longitud, preguntas que revelen otras respuestas y patrones mecánicos en las claves. Los distractores deben pertenecer al mismo ámbito conceptual, resultar plausibles y mantener una estructura gramatical comparable. No delatar la clave mediante tecnicismos exclusivos de la correcta, absolutos gratuitos, opciones caricaturescas o una precisión desproporcionada. Revisar la distribución de letras sin imponer una secuencia artificial ni cambiar la respuesta solo por equilibrar frecuencias.
 - Tomar como referencia las formas de los cuestionarios oficiales TAI de ingreso libre, para la redacción de preguntas propias, sin imponer cuotas: alternar interrogaciones directas, enunciados que completan las opciones, selección razonada, comparaciones y situaciones breves con datos relevantes. Evitar tanto las cadenas de «¿Qué…?» como reemplazarlas sistemáticamente por un mismo «Indique…» o «Señale…».
-- Incorporar las preguntas teóricas de los Exámenes del INAP, incluidas reservas, si son vigentes, inequívocas y encajan en el programa. No incorporar anuladas, obsoletas ni repeticiones. Conservar enunciado, alternativas y clave definitiva; se admite solo contextualizar un enunciado genérico o marcar sintaxis para la lectura. Cada explicación enlaza al JSON oficial e identifica fecha y número o reserva. No alterar los Exámenes históricos.
+- Incorporar las preguntas teóricas de los Exámenes del INAP, incluidas reservas, si son vigentes, inequívocas y encajan en el programa. No incorporar anuladas, obsoletas ni repeticiones. Conservar enunciado, alternativas y clave definitiva; se admite solo contextualizar un enunciado genérico o marcar sintaxis para la lectura. Cada pregunta oficial contiene `origin` con `exam`, `date`, `type` (pregunta o reserva) y `number`; el generador añade la cita al JSON oficial en la explicación. Si hay redundancia con una pregunta propia, conserva la oficial vigente y reformula o elimina la propia. No alterar los Exámenes históricos.
 - Alternar preguntas afirmativas con negaciones y excepciones pertinentes. Hacer visible la palabra que cambia el sentido («NO», «INCORRECTA», «EXCEPTO»), evitar la doble negación y comprobar las cuatro opciones con la polaridad del enunciado.
 - Añadir contexto solo si precisa la decisión o permite aplicar el concepto, no si anticipa la solución. Al reformular un enunciado, contrastarlo con sus cuatro alternativas y conservar el ámbito, las condiciones, la polaridad y la única respuesta válida. No convertir una afirmación correcta en una pregunta por la incorrecta sin volver a revisar todas las opciones.
 - Precisar contexto, norma, versión, dialecto, datos iniciales o condiciones cuando puedan cambiar la respuesta. Verificar la clave contra los apuntes del proyecto y las referencias autorizadas, sin convertir el test en el límite del temario.
-- Solucionario único al final, con número y letra, sin explicaciones ni marcas en el cuestionario. La tabla de cuatro pares de columnas admite celdas vacías al final de las columnas cuando el número de preguntas no es divisible por cuatro. No incluir secciones de fuentes, bibliografía, comentarios editoriales ni instrucciones introductorias repetidas. La comprobación de fuentes se hace antes de editar.
+- Solucionario único generado a partir de `answer`, con número y letra, sin explicaciones ni marcas en el cuestionario del PDF. La tabla de cuatro pares de columnas admite celdas vacías al final de las columnas cuando el número de preguntas no es divisible por cuatro. No incluir secciones de fuentes, bibliografía, comentarios editoriales ni instrucciones introductorias repetidas. La comprobación de fuentes se hace antes de editar.
 
 ### 21.2. Supuestos prácticos de Desarrollo
 
-- Mantener 15 casos numerados correlativamente en `apuntes/practico/`, con archivos `supuesto-NN-enunciado.md` y `supuesto-NN-solucion.md`. El material corresponde al supuesto de Desarrollo (bloque III), no al de Sistemas. Para calibrar estilo o dificultad con exámenes anteriores, usar el supuesto de Desarrollo y no el de Sistemas.
+- Mantener 15 casos numerados correlativamente en `apuntes/practico/`, con un JSON `supuesto-NN.json` por caso: `id` numérico, `title`, `statement` con el enunciado y su diagrama, y `questions` con las 20 preguntas. El número y el prefijo «Supuesto N.» se generan a partir de `id`. El material corresponde al supuesto de Desarrollo (bloque III), no al de Sistemas. Para calibrar estilo o dificultad con exámenes anteriores, usar el supuesto de Desarrollo y no el de Sistemas.
 - Cada caso tiene 20 preguntas: 2 de Tecnología básica (bloque II) ligadas al ejercicio y 18 de Desarrollo. Dentro de las 18 de Desarrollo, incluir al menos 2 preguntas que evalúen explícitamente el conocimiento de nombres concretos de tecnologías, productos, frameworks, bibliotecas, SGBD o herramientas y sus funciones, características o ámbito de aplicación. Preferir preguntas en las que las cuatro alternativas sean nombres concretos (por ejemplo, Hibernate ORM, Dapper, Mockito, Angular, PostgreSQL, MongoDB, SQLite, Docker Compose, Sphinx, Maven o SonarQube), con una única elección defendible por las características planteadas. También se admite identificar una característica distintiva de una tecnología nombrada si se evalúa su identidad o propósito, no solo su sintaxis. No computan para el mínimo las preguntas sobre comandos, opciones de consola, etiquetas, métodos, fragmentos de código o conceptos genéricos, aunque mencionen una tecnología. Variar ecosistemas y familias entre casos, contextualizar su necesidad en el desarrollo o las pruebas del supuesto y evitar preguntas cuya respuesta esté revelada en el enunciado. La mayoría debe seguir evaluando programación, SQL, interpretación del modelo u otras tareas de desarrollo.
-- Titular todos los casos `Supuesto N. Desarrollo de una aplicación para ...`, seguido de su finalidad funcional, no de una lista de tecnologías ni de una etiqueta de dificultad. Mantener el título sincronizado con el README.
+- El campo `title` comienza por «Desarrollo de una aplicación para» seguido de su finalidad funcional, no de una lista de tecnologías ni de una etiqueta de dificultad. El PDF antepone «Supuesto N.» automáticamente. Mantener el título sincronizado con el README.
 - Plantear un encargo verosímil de desarrollo para un organismo público: finalidad, usuarios u operaciones, entorno técnico y reglas o datos estrictamente necesarios para resolver las preguntas. Usar los bloques II y III, con predominio de Desarrollo. La distribución de dos preguntas de Tecnología básica es una decisión del proyecto, no una cuota fijada por el BOE. Tomar los supuestos reales como referencia de nivel y forma, sin copiarlos; se admiten casos originales y tecnologías relevantes del programa.
 - Enunciado breve, autónomo y en texto. Un único diagrama principal útil para resolver preguntas: clases UML, entidad-relación, esquema relacional SQL, secuencia, proceso, arquitectura de aplicación o estructura de datos cuando corresponda. Seleccionar la notación por su utilidad para el caso, comprobar nombres, cardinalidades, relaciones y flujo frente al enunciado y las preguntas, sin revelar soluciones adicionales. Mantener estilo coherente entre casos; no añadir otros diagramas ni tablas al enunciado. Los fragmentos necesarios de código, datos o fórmulas pueden ir junto a la pregunta correspondiente.
 - En los supuestos se permite SVG vectorial editable en `apuntes/practico/diagramas/` para controlar la composición y asegurar la legibilidad A4. Conservar todas las relaciones y símbolos relevantes. Las etiquetas impresas deben medir al menos 9 pt, preferentemente 10–12 pt; reducir márgenes y separaciones internas antes que el texto. El generador comprueba el cuerpo efectivo de las etiquetas y rechaza los diagramas que no alcanzan el mínimo. Mantener el enunciado y su figura en una página, y agrupar cada pregunta con su código y sus cuatro alternativas cuando quepa completa.
@@ -1521,9 +1522,9 @@ Flashcards no utiliza la paleta semántica de Resúmenes. El generador comprueba
 
 ### 21.6. Anexos explicativos
 
-- Guardar las explicaciones en Markdown, en `apuntes/tests/explicaciones/bloque-NN-tema-NN.md` y `apuntes/practico/explicaciones/supuesto-NN.md`. El README enlaza las explicaciones disponibles.
-- Empezar con un H1 que identifique el test o caso y enlazar su cuestionario y su solucionario. Cada respuesta comienza con `## Pregunta N · X`, donde `N` es el número del original y `X` la clave A–D. Ordenar las entradas por número.
+- Guardar cada explicación en el campo `explanation` del objeto de pregunta de Tests o Supuestos, con Markdown para enlaces, énfasis y código. Los campos `prompt` y `options` admiten Markdown (las cuatro alternativas son cadenas de una línea, con código en línea cuando sea necesario); `statement` contiene los párrafos, subtítulos, tablas y enlace al diagrama del caso. No mantener archivos de explicaciones o claves duplicados.
+- El generador produce un H1 que identifica el Test o Supuesto y un enlace al JSON. Cada explicación del PDF lleva el encabezado `## Pregunta N · X` generado desde el `id` y `answer`. No repetir esos encabezados ni la clave en el campo de explicación. Ordenar las preguntas por ID consecutivo.
 - Justificar la opción en una o dos frases. En preguntas de excepción, identificar el hecho que hace falsa la opción. En los supuestos, aplicar los datos del enunciado, la regla técnica, el cálculo o la traza que resuelve el ejercicio.
 - Cerrar cada explicación con enlaces al bloque, tema y apartado concreto de los apuntes. Añadir el precepto o estándar cuando delimite la respuesta. Comprobar el enlace, la corrección de la clave y la correspondencia con el enunciado.
-- Cada uno de los 34 tests debe tener un anexo con todas sus respuestas explicadas y cada supuesto, un anexo con sus 20 respuestas. Mantener la numeración original de las preguntas.
-- Los PDF mantienen la tabla de claves de cada cuestionario y reúnen los anexos en una sección final con índice y marcadores. Las referencias de los anexos PDF enlazan a los apartados de los apuntes de la versión publicada. El README enlaza los archivos Markdown en las tablas por tema o supuesto.
+- Cada pregunta de los 34 Tests y de los 15 Supuestos requiere una explicación no vacía, con enlaces a los apartados de Apuntes y a las fuentes oficiales pertinentes. El origen INAP de Tests oficiales se declara en `origin`. El validador comprueba los enlaces locales. Mantener la numeración original.
+- Los PDF mantienen la tabla de claves de cada cuestionario y reúnen los anexos en una sección final con índice y marcadores. Las referencias de los anexos PDF enlazan a los apartados de los apuntes de la versión publicada. El README enlaza el JSON íntegro de cada tema o supuesto. Los enlaces a Markdown en los PDF se conservan para consultar los Apuntes.

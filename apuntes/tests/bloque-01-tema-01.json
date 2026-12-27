@@ -1,0 +1,1422 @@
+{
+  "id": "I.1",
+  "title": "La Constitución Española de 1978. Derechos y deberes fundamentales. Su garantía y suspensión. La Corona: funciones constitucionales del Rey.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "Identifique el artículo de la Constitución que sitúa la dignidad de la persona como fundamento del orden político y de la paz social.",
+      "options": [
+        "11.",
+        "14.",
+        "10.",
+        "15."
+      ],
+      "answer": "C",
+      "explanation": "El precepto que abre el título I recoge la dignidad de la persona entre los fundamentos del orden político y de la paz social. El artículo 14 regula la igualdad ante la ley. [Art. 10.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a10) · [Bloque I, tema 1, § 2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#21-fundamento-nacionalidad-e-igualdad-artículos-1014)."
+    },
+    {
+      "id": 2,
+      "prompt": "Según el artículo 59.3 de la CE, ¿Cuántas personas pueden integrar la regencia nombrada por las Cortes cuando no hay persona legitimada para ejercerla?",
+      "options": [
+        "Dos, cuatro o seis.",
+        "Exactamente dos.",
+        "Una, tres o cinco.",
+        "Cualquier número sin límite constitucional."
+      ],
+      "answer": "C",
+      "explanation": "Cuando falta una persona llamada a ejercer la regencia por la Constitución, las Cortes Generales la designan. La pueden integrar una, tres o cinco personas. [Art. 59.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59) · [Bloque I, tema 1, § 5.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#54-regencia-artículo-59)."
+    },
+    {
+      "id": 3,
+      "prompt": "¿Qué dos ámbitos menciona expresamente el artículo 26 de la Constitución al prohibir los tribunales de honor?",
+      "options": [
+        "La Administración civil y las organizaciones profesionales.",
+        "La Administración civil y los partidos políticos.",
+        "Las Fuerzas Armadas y las organizaciones profesionales.",
+        "Las Fuerzas Armadas y las organizaciones sindicales."
+      ],
+      "answer": "A",
+      "explanation": "La prohibición de los tribunales de honor menciona dos ámbitos concretos, la Administración civil y las organizaciones profesionales. [Art. 26 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a26) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 4,
+      "prompt": "Señale la combinación que recoge correctamente el artículo 1 de la CE:",
+      "options": [
+        "Estado social y democrático de Derecho; monarquía parlamentaria.",
+        "Estado social y autonómico de Derecho; república parlamentaria.",
+        "Estado social y democrático de Derecho; monarquía constitucional presidencial.",
+        "Estado democrático y federal de Derecho; monarquía parlamentaria."
+      ],
+      "answer": "A",
+      "explanation": "El apartado primero define el tipo de Estado como social y democrático de Derecho. El tercero fija su forma política, la monarquía parlamentaria. [Art. 1.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1) · [Art. 1.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1) · [Bloque I, tema 1, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#15-principios-constitucionales-del-título-preliminar-artículos-19)."
+    },
+    {
+      "id": 5,
+      "prompt": "Señale la distribución correcta de las disposiciones de la Constitución Española de 1978:",
+      "options": [
+        "Cinco adicionales, nueve transitorias, una derogatoria y una final.",
+        "Cuatro adicionales, ocho transitorias, dos derogatorias y una final.",
+        "Cuatro adicionales, nueve transitorias, una derogatoria y una final.",
+        "Nueve adicionales, cuatro transitorias, una derogatoria y una final."
+      ],
+      "answer": "C",
+      "explanation": "Tras los 169 artículos figuran quince disposiciones. Son cuatro adicionales, nueve transitorias, una derogatoria y una final. [Bloque I, tema 1, § 1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#13-estructura-formal-y-material)."
+    },
+    {
+      "id": 6,
+      "prompt": "De acuerdo con el artículo 31.1 de la CE, el sistema tributario justo estará inspirado en los principios de:",
+      "options": [
+        "Generalidad y regresividad, sin alcance confiscatorio.",
+        "Igualdad y proporcionalidad, con alcance confiscatorio en casos excepcionales.",
+        "Igualdad y progresividad, sin alcance confiscatorio.",
+        "Capacidad económica y proporcionalidad, con alcance confiscatorio autorizado judicialmente."
+      ],
+      "answer": "C",
+      "explanation": "La contribución se determina en función de la capacidad económica mediante un sistema justo, inspirado en la igualdad y la progresividad y con el límite de la prohibición de confiscatoriedad. [Art. 31.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a31) · [Bloque I, tema 1, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#23-derechos-y-deberes-de-los-ciudadanos-artículos-3038)."
+    },
+    {
+      "id": 7,
+      "prompt": "En los términos del artículo 29 de la CE, los miembros de las Fuerzas o Institutos armados o de los cuerpos sometidos a disciplina militar podrán ejercer el derecho de petición:",
+      "options": [
+        "Solo individualmente y con arreglo a su legislación específica.",
+        "Colectivamente mediante representantes, con exclusión de las peticiones individuales.",
+        "Individual y colectivamente, con arreglo a su legislación específica.",
+        "Individualmente, sin que su ejercicio pueda regularse por legislación específica."
+      ],
+      "answer": "A",
+      "explanation": "El derecho de petición admite con carácter general el ejercicio individual y el colectivo. Para las personas sometidas a la disciplina militar en los términos del precepto, el ejercicio es individual y se rige por su legislación específica. [Art. 29.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a29) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 8,
+      "prompt": "El derecho a la protección de la salud se recoge en el artículo:",
+      "options": [
+        "41.",
+        "43.",
+        "45.",
+        "47."
+      ],
+      "answer": "B",
+      "explanation": "El artículo 43 reconoce la protección de la salud y encomienda a los poderes públicos organizar y tutelar la salud pública. [Art. 43.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a43) · [Bloque I, tema 1, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#24-principios-rectores-de-la-política-social-y-económica-artículos-3952)."
+    },
+    {
+      "id": 9,
+      "prompt": "Según el artículo 25.2 de la CE, ¿a qué finalidad deben orientarse las penas privativas de libertad y las medidas de seguridad?",
+      "options": [
+        "Reeducación y reinserción social.",
+        "Trabajo forzoso.",
+        "Expulsión obligatoria del territorio.",
+        "Privación permanente de derechos políticos."
+      ],
+      "answer": "A",
+      "explanation": "La Constitución orienta las penas privativas de libertad y las medidas de seguridad a la reeducación y la reinserción social. En el mismo apartado prohíbe que consistan en trabajos forzados. [Art. 25.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a25) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 10,
+      "prompt": "Según el artículo 60.2 de la CE, ¿con qué resulta incompatible la tutela del Rey menor?",
+      "options": [
+        "Con la mayoría de edad.",
+        "Con la nacionalidad española.",
+        "Con todo cargo o representación política.",
+        "Con las actividades privadas retribuidas, aunque sean ajenas al mandato."
+      ],
+      "answer": "C",
+      "explanation": "Quien ejerce la tutela del Rey menor debe quedar al margen de cualquier cargo o representación política. La posibilidad de acumular tutela y regencia se rige por el apartado anterior. [Art. 60.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60) · [Bloque I, tema 1, § 5.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#55-tutela-del-rey-menor-artículo-60)."
+    },
+    {
+      "id": 11,
+      "prompt": "De conformidad con el artículo 16.2 de la CE, señale la afirmación correcta:",
+      "options": [
+        "El derecho a negarse a declarar la ideología está reservado a nacionales españoles.",
+        "Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias.",
+        "La prohibición de obligar a declarar se limita a las creencias religiosas.",
+        "La declaración de creencias puede exigirse con carácter general por ley ordinaria."
+      ],
+      "answer": "B",
+      "explanation": "La libertad ideológica y religiosa protege también frente a la obligación de revelar las propias convicciones. Comprende la ideología, la religión y las creencias. [Art. 16.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 12,
+      "prompt": "En virtud del artículo 116.4 de la CE, señale quién declara el estado de sitio:",
+      "options": [
+        "Las Cortes Generales en sesión conjunta, a propuesta del Gobierno.",
+        "El Gobierno, previa autorización del Congreso por mayoría absoluta.",
+        "El Congreso por mayoría absoluta, a propuesta exclusiva del Gobierno.",
+        "El Congreso por mayoría de tres quintos, a propuesta del Gobierno o del Senado."
+      ],
+      "answer": "C",
+      "explanation": "La declaración del estado de sitio corresponde al Congreso por mayoría absoluta. La iniciativa es exclusiva del Gobierno y el Congreso fija el territorio, la duración y las condiciones. [Art. 116.4 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116) · [Bloque I, tema 1, § 4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#41-estados-de-alarma-excepción-y-sitio-artículos-551-y-116)."
+    },
+    {
+      "id": 13,
+      "prompt": "En relación con las lenguas, señale la afirmación INCORRECTA conforme al artículo 3 de la CE:",
+      "options": [
+        "El castellano es la lengua española oficial del Estado.",
+        "La riqueza de las modalidades lingüísticas españolas es patrimonio cultural objeto de especial respeto y protección.",
+        "Las demás lenguas españolas serán también oficiales en sus respectivas comunidades autónomas de acuerdo con sus Estatutos.",
+        "El deber de conocer el castellano se limita a los residentes en comunidades sin lengua cooficial."
+      ],
+      "answer": "D",
+      "explanation": "El deber de conocer el castellano se predica de todos los españoles. La existencia de otra lengua oficial en una comunidad autónoma no excluye ese deber. [Art. 3.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a3) · [Art. 3.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a3) · [Bloque I, tema 1, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#15-principios-constitucionales-del-título-preliminar-artículos-19)."
+    },
+    {
+      "id": 14,
+      "prompt": "De acuerdo con el artículo 53.1 de la CE, señale la respuesta correcta:",
+      "options": [
+        "Los derechos y libertades del capítulo II vinculan a los tribunales y tienen carácter orientativo para los demás poderes públicos.",
+        "Los derechos y libertades del capítulo II vinculan a todos los poderes públicos.",
+        "El recurso de amparo permite invocar directamente los principios rectores del capítulo III.",
+        "Los derechos del capítulo II pueden regularse por reglamento sin reserva de ley."
+      ],
+      "answer": "B",
+      "explanation": "La vinculación de todos los poderes públicos se extiende a todo el capítulo II del título I. Abarca tanto la primera como la segunda sección y el artículo 14. [Art. 53.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53) · [Bloque I, tema 1, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#31-protección-constitucional-artículos-5354-y-811)."
+    },
+    {
+      "id": 15,
+      "prompt": "Según el artículo 12 de la CE, ¿A qué edad se alcanza la mayoría de edad constitucional?",
+      "options": [
+        "21 años.",
+        "17 años.",
+        "16 años.",
+        "18 años."
+      ],
+      "answer": "D",
+      "explanation": "La mayoría de edad de los españoles se alcanza a los dieciocho años. El artículo 12 fija esa edad dentro del capítulo dedicado a españoles y extranjeros. [Art. 12 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a12) · [Bloque I, tema 1, § 2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#21-fundamento-nacionalidad-e-igualdad-artículos-1014)."
+    },
+    {
+      "id": 16,
+      "prompt": "Según el artículo 17.4 de la CE, ¿Qué procedimiento permite obtener la inmediata puesta a disposición judicial de una persona ilegalmente detenida?",
+      "options": [
+        "Recurso de alzada.",
+        "Recurso de casación.",
+        "Cuestión de inconstitucionalidad.",
+        "Habeas corpus."
+      ],
+      "answer": "D",
+      "explanation": "El habeas corpus permite que la autoridad judicial controle de inmediato una detención ilegal y decida sobre la situación de la persona detenida. [Art. 17.4 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a17) · [Art. 1 LO 6/1984](https://www.boe.es/buscar/act.php?id=BOE-A-1984-11620#aprimero) · [Bloque I, tema 1, § 3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#32-detención-y-privación-de-libertad-artículo-17)."
+    },
+    {
+      "id": 17,
+      "prompt": "Durante la vigencia de los estados previstos en el artículo 116 de la CE, señale la afirmación INCORRECTA:",
+      "options": [
+        "El funcionamiento de los poderes constitucionales no podrá interrumpirse.",
+        "El Congreso podrá disolverse por propuesta del presidente del Gobierno.",
+        "La declaración de tales estados no modifica el principio de responsabilidad del Gobierno y de sus agentes.",
+        "Las Cámaras quedan convocadas al declararse el estado si no están en período de sesiones."
+      ],
+      "answer": "B",
+      "explanation": "Mientras esté vigente cualquiera de los tres estados, el Congreso no puede disolverse. Si ya estaba disuelto o había expirado su mandato, sus competencias corresponden a la Diputación Permanente. [Art. 116.5 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116) · [Bloque I, tema 1, § 4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#41-estados-de-alarma-excepción-y-sitio-artículos-551-y-116)."
+    },
+    {
+      "id": 18,
+      "prompt": "El artículo 20.2 de la Constitución prohíbe expresamente que el ejercicio de las libertades allí reconocidas se restrinja mediante:",
+      "options": [
+        "La censura previa.",
+        "La protección de la infancia.",
+        "La protección del honor.",
+        "La responsabilidad judicial posterior."
+      ],
+      "answer": "A",
+      "explanation": "La Constitución impide someter el ejercicio de las libertades del artículo 20 a censura previa. El secuestro de publicaciones se rige por una garantía judicial distinta. [Art. 20.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 19,
+      "prompt": "¿Cuántos artículos numerados contiene la Constitución?",
+      "options": [
+        "167.",
+        "155.",
+        "170.",
+        "169."
+      ],
+      "answer": "D",
+      "explanation": "La numeración va del artículo 1 al 169. El preámbulo y las disposiciones se cuentan por separado. [Bloque I, tema 1, § 1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#13-estructura-formal-y-material)."
+    },
+    {
+      "id": 20,
+      "prompt": "Se utilizan de forma abusiva las facultades de suspensión individual de derechos. Conforme al artículo 55.2 de la Constitución, ¿qué responsabilidad puede derivarse de ese abuso?",
+      "options": [
+        "Ausencia de responsabilidad.",
+        "Disolución automática de las Cortes.",
+        "Una advertencia verbal.",
+        "Responsabilidad penal."
+      ],
+      "answer": "D",
+      "explanation": "La utilización injustificada o abusiva de las facultades de suspensión individual puede determinar responsabilidad penal por vulneración de derechos constitucionales. [Art. 55.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55) · [Bloque I, tema 1, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#43-suspensión-individual-vinculada-a-investigaciones-terroristas-artículo-552)."
+    },
+    {
+      "id": 21,
+      "prompt": "Señale el precepto constitucional que reconoce la igualdad ante la ley.",
+      "options": [
+        "14.",
+        "10.2.",
+        "9.1.",
+        "12."
+      ],
+      "answer": "A",
+      "explanation": "El artículo 14 reconoce la igualdad ante la ley y prohíbe la discriminación. La promoción de la igualdad real y efectiva corresponde al artículo 9.2. [Art. 14 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14) · [Bloque I, tema 1, § 2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#21-fundamento-nacionalidad-e-igualdad-artículos-1014)."
+    },
+    {
+      "id": 22,
+      "prompt": "Según el artículo 17.2 de la CE, ¿Cuál es el límite máximo ordinario de la detención preventiva antes de liberar al detenido o ponerlo a disposición judicial?",
+      "options": [
+        "48 horas.",
+        "24 horas.",
+        "72 horas.",
+        "96 horas."
+      ],
+      "answer": "C",
+      "explanation": "La detención preventiva ordinaria solo puede durar el tiempo indispensable para las averiguaciones. Antes de superar las 72 horas se debe liberar a la persona o ponerla a disposición judicial. [Art. 17.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a17) · [Bloque I, tema 1, § 3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#32-detención-y-privación-de-libertad-artículo-17)."
+    },
+    {
+      "id": 23,
+      "prompt": "¿En qué orden se aplican los criterios de preferencia sucesoria del artículo 57.1 de la Constitución?",
+      "options": [
+        "En este orden, preferencia del varón, línea anterior, mayor edad y grado más próximo.",
+        "En este orden, línea anterior, grado más próximo, preferencia del varón y mayor edad.",
+        "En este orden, grado más próximo, línea anterior, preferencia del varón y mayor edad.",
+        "En este orden, línea anterior, mayor edad, grado más próximo y preferencia del varón."
+      ],
+      "answer": "B",
+      "explanation": "Se compara primero la línea y, dentro de ella, el grado de parentesco. En el mismo grado se aplica la preferencia del varón y, dentro del mismo sexo, la de la persona de mayor edad. [Art. 57.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) · [Bloque I, tema 1, § 5.3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#531-orden-de-sucesión-artículo-571)."
+    },
+    {
+      "id": 24,
+      "prompt": "Señale la afirmación INCORRECTA sobre el artículo 65 de la CE:",
+      "options": [
+        "El Rey recibe una cantidad global de los Presupuestos del Estado para el sostenimiento de su Familia y Casa.",
+        "El Rey necesita refrendo para nombrar y relevar a los miembros civiles y militares de su Casa.",
+        "El Rey nombra y releva libremente a los miembros civiles y militares de su Casa.",
+        "El Rey distribuye libremente la cantidad global que recibe para el sostenimiento de su Familia y Casa."
+      ],
+      "answer": "B",
+      "explanation": "El libre nombramiento y relevo de los miembros civiles y militares de la Casa del Rey es la excepción expresa a la exigencia de refrendo del artículo 56.3. [Art. 65.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a65) · [Art. 56.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56) · [Bloque I, tema 1, § 5.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#57-refrendo-y-casa-del-rey-artículos-563-64-y-65)."
+    },
+    {
+      "id": 25,
+      "prompt": "Respecto de la libertad religiosa, el artículo 16.3 de la CE dispone que:",
+      "options": [
+        "La confesión mayoritaria tendrá carácter estatal, sin perjuicio de la libertad de culto.",
+        "Ninguna confesión tendrá carácter estatal y se prohíbe toda cooperación de los poderes públicos con ellas.",
+        "Ninguna confesión tendrá carácter estatal y los poderes públicos mantendrán relaciones de cooperación con las confesiones religiosas.",
+        "La cooperación constitucional se limita a la Iglesia católica y excluye a las demás confesiones."
+      ],
+      "answer": "C",
+      "explanation": "El Estado carece de confesión oficial. Los poderes públicos tienen en cuenta las creencias de la sociedad y cooperan con la Iglesia católica y las demás confesiones. [Art. 16.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 26,
+      "prompt": "¿En qué artículo se reconoce la libertad de empresa en el marco de la economía de mercado?",
+      "options": [
+        "37.",
+        "38.",
+        "33.",
+        "35."
+      ],
+      "answer": "B",
+      "explanation": "El artículo 38 reconoce la libertad de empresa en el marco de la economía de mercado. Su protección se articula conforme a las exigencias de la economía general y, cuando proceda, de la planificación. [Art. 38 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a38) · [Bloque I, tema 1, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#23-derechos-y-deberes-de-los-ciudadanos-artículos-3038)."
+    },
+    {
+      "id": 27,
+      "prompt": "Madrid es la capital del Estado. ¿En cuál de los siguientes artículos se establece expresamente?",
+      "options": [
+        "4.",
+        "3.",
+        "5.",
+        "6."
+      ],
+      "answer": "C",
+      "explanation": "El título preliminar reserva el artículo 5 a la capitalidad del Estado, que atribuye a Madrid. [Art. 5 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a5) · [Bloque I, tema 1, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#15-principios-constitucionales-del-título-preliminar-artículos-19)."
+    },
+    {
+      "id": 28,
+      "prompt": "Conforme al artículo 33.2 de la Constitución, ¿qué delimita el contenido de los derechos a la propiedad privada y a la herencia?",
+      "options": [
+        "La capacidad económica de cada titular.",
+        "La autorización administrativa de cada transmisión.",
+        "La naturaleza pública o privada del adquirente.",
+        "Su función social, de acuerdo con las leyes."
+      ],
+      "answer": "D",
+      "explanation": "El artículo 33.2 vincula la delimitación del contenido de esos derechos a su función social, de acuerdo con las leyes. [Constitución Española, art. 33](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a33) · [Bloque I, tema 1, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#23-derechos-y-deberes-de-los-ciudadanos-artículos-3038)."
+    },
+    {
+      "id": 29,
+      "prompt": "Según el artículo 28.1 de la CE, señale la opción INCORRECTA:",
+      "options": [
+        "La afiliación sindical podrá imponerse por ley a los trabajadores de un determinado sector.",
+        "La libertad sindical comprende el derecho a fundar sindicatos.",
+        "Los sindicatos pueden formar confederaciones y organizaciones sindicales internacionales.",
+        "La ley podrá limitar o exceptuar este derecho a los miembros de cuerpos sometidos a disciplina militar."
+      ],
+      "answer": "A",
+      "explanation": "La libertad sindical comprende la facultad de afiliarse al sindicato que se elija. Una afiliación impuesta por ley vulneraría la prohibición expresa de obligar a sindicarse. [Art. 28.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a28) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 30,
+      "prompt": "Según el artículo 27.4 de la Constitución, la enseñanza básica es:",
+      "options": [
+        "Voluntaria y gratuita.",
+        "Voluntaria y de pago.",
+        "Obligatoria y de pago.",
+        "Obligatoria y gratuita."
+      ],
+      "answer": "D",
+      "explanation": "La enseñanza básica reúne simultáneamente las dos condiciones constitucionales, obligatoriedad y gratuidad. El precepto se refiere a ese nivel de enseñanza. [Art. 27.4 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 31,
+      "prompt": "De acuerdo con el artículo 6 de la CE, los partidos políticos expresan el pluralismo político. Su creación y actividad son libres:",
+      "options": [
+        "Previa autorización gubernativa; su estructura interna será libre sin exigencia democrática.",
+        "Dentro del respeto a la ley, con un funcionamiento interno sujeto a los criterios que determine el órgano de dirección.",
+        "Dentro del respeto a la Constitución y a la ley; su estructura interna y funcionamiento deberán ser democráticos.",
+        "Dentro del respeto a la Constitución; su funcionamiento podrá ser no democrático si así lo prevén sus estatutos."
+      ],
+      "answer": "C",
+      "explanation": "Los partidos pueden crearse y actuar libremente en el marco de la Constitución y la ley. La exigencia de democracia alcanza tanto a su estructura interna como a su funcionamiento. [Art. 6 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a6) · [Bloque I, tema 1, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#15-principios-constitucionales-del-título-preliminar-artículos-19)."
+    },
+    {
+      "id": 32,
+      "prompt": "Las Cortes van a aprobar una norma que desarrolla derechos fundamentales y libertades públicas en el sentido del artículo 81.1. Indique la clase de norma que corresponde.",
+      "options": [
+        "Decreto legislativo.",
+        "Ley de presupuestos.",
+        "Ley orgánica.",
+        "Reglamento ministerial."
+      ],
+      "answer": "C",
+      "explanation": "El desarrollo directo de los derechos fundamentales y libertades públicas se reserva a ley orgánica. La reserva se refiere al desarrollo del derecho, por lo que su mera incidencia en otra regulación no determina ese rango. [Art. 81.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81) · [Bloque I, tema 1, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#31-protección-constitucional-artículos-5354-y-811)."
+    },
+    {
+      "id": 33,
+      "prompt": "De los siguientes principios, ¿cuál NO aparece entre los valores superiores enumerados en el artículo 1.1 de la CE?",
+      "options": [
+        "Seguridad jurídica.",
+        "Igualdad.",
+        "Pluralismo político.",
+        "Justicia."
+      ],
+      "answer": "A",
+      "explanation": "La seguridad jurídica es una garantía del artículo 9.3. La enumeración de valores superiores del artículo 1.1 comprende libertad, justicia, igualdad y pluralismo político. [Art. 1.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1) · [Art. 9.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9) · [Bloque I, tema 1, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#15-principios-constitucionales-del-título-preliminar-artículos-19)."
+    },
+    {
+      "id": 34,
+      "prompt": "Conforme al artículo 58 de la CE, la Reina consorte o el consorte de la Reina:",
+      "options": [
+        "No podrán asumir funciones constitucionales, salvo lo dispuesto para la Regencia.",
+        "Podrán ejercer funciones constitucionales en ausencia temporal del Rey sin regencia.",
+        "Podrán asumir las funciones del artículo 62 previa autorización del Gobierno.",
+        "Podrán asumir funciones constitucionales mediante delegación del titular de la Corona."
+      ],
+      "answer": "A",
+      "explanation": "La condición de consorte no atribuye funciones constitucionales. La excepción opera cuando la persona ejerce la regencia conforme al régimen del artículo 59. [Art. 58 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a58) · [Bloque I, tema 1, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#51-naturaleza-y-representación-artículos-56-y-58)."
+    },
+    {
+      "id": 35,
+      "prompt": "En un juicio penal, el acusado debe ser tratado como inocente mientras no se destruya esa presunción con prueba válida. Identifique el derecho aplicable del artículo 24.2.",
+      "options": [
+        "Presunción de inocencia.",
+        "Inviolabilidad del domicilio.",
+        "Libertad sindical.",
+        "Secreto profesional en cualquier circunstancia."
+      ],
+      "answer": "A",
+      "explanation": "La presunción de inocencia impide condenar en ausencia de prueba de cargo válida y suficiente. Se recoge entre las garantías procesales del artículo 24.2. [Art. 24.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a24) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 36,
+      "prompt": "Si el Rey fuera menor de edad y no pudiera ejercer la regencia su padre ni su madre, ¿a quién corresponde en primer término según el artículo 59.1?",
+      "options": [
+        "Al heredero de la Corona cualquiera que sea su edad.",
+        "Al presidente del Congreso.",
+        "Al pariente mayor de edad más próximo a suceder en la Corona.",
+        "Al tutor testamentario aunque no tenga la nacionalidad española."
+      ],
+      "answer": "C",
+      "explanation": "Durante la minoría de edad del Rey, la primera llamada corresponde al padre o a la madre. En defecto de ambos, se selecciona al pariente mayor de edad más próximo en el orden de sucesión. [Art. 59.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59) · [Bloque I, tema 1, § 5.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#54-regencia-artículo-59)."
+    },
+    {
+      "id": 37,
+      "prompt": "Dictado el auto de incoación del habeas corpus, ¿de cuánto tiempo se dispone para practicar las actuaciones y resolver según la Ley Orgánica 6/1984?",
+      "options": [
+        "24 horas.",
+        "10 días.",
+        "48 horas.",
+        "72 horas."
+      ],
+      "answer": "A",
+      "explanation": "Las diligencias y la resolución deben completarse dentro de las veinticuatro horas siguientes al auto de incoación. Ese auto fija el inicio del cómputo. [Art. 7 LO 6/1984](https://www.boe.es/buscar/act.php?id=BOE-A-1984-11620#aseptimo) · [Bloque I, tema 1, § 3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#32-detención-y-privación-de-libertad-artículo-17)."
+    },
+    {
+      "id": 38,
+      "prompt": "¿Qué artículo regula los sindicatos de trabajadores y las asociaciones empresariales?",
+      "options": [
+        "6.",
+        "8.",
+        "9.",
+        "7."
+      ],
+      "answer": "D",
+      "explanation": "El artículo 7 regula la función de sindicatos y asociaciones empresariales en la defensa y promoción de sus intereses económicos y sociales. El artículo 28.1 regula específicamente la libertad sindical. [Art. 7 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a7) · [Bloque I, tema 1, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#15-principios-constitucionales-del-título-preliminar-artículos-19)."
+    },
+    {
+      "id": 39,
+      "prompt": "Conforme al artículo 64.2 de la CE, de los actos del Rey serán responsables:",
+      "options": [
+        "Las Cortes Generales como institución.",
+        "El Rey y la autoridad que los refrende solidariamente.",
+        "El presidente del Gobierno por razón de su cargo, aunque no los refrende.",
+        "Las personas que los refrenden."
+      ],
+      "answer": "D",
+      "explanation": "El refrendo atribuye al firmante la responsabilidad por el acto del Rey. La autoridad que refrenda se determina conforme a la naturaleza del acto. [Art. 64.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64) · [Bloque I, tema 1, § 5.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#57-refrendo-y-casa-del-rey-artículos-563-64-y-65)."
+    },
+    {
+      "id": 40,
+      "prompt": "Según el artículo 116.2 de la CE, ¿Cuál es la duración máxima inicial del estado de alarma?",
+      "options": [
+        "10 días.",
+        "60 días.",
+        "30 días.",
+        "15 días."
+      ],
+      "answer": "D",
+      "explanation": "El decreto inicial del Gobierno puede establecer el estado de alarma por un máximo de quince días. La continuación más allá de ese plazo requiere autorización del Congreso. [Art. 116.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116) · [Bloque I, tema 1, § 4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#41-estados-de-alarma-excepción-y-sitio-artículos-551-y-116)."
+    },
+    {
+      "id": 41,
+      "prompt": "¿En qué fecha ratificó el pueblo español la Constitución en referéndum?",
+      "options": [
+        "27 de diciembre de 1978.",
+        "31 de octubre de 1978.",
+        "6 de diciembre de 1978.",
+        "29 de diciembre de 1978."
+      ],
+      "answer": "C",
+      "explanation": "El referéndum de ratificación se celebró el 6 de diciembre de 1978. La sanción real tuvo lugar el 27 de diciembre y la publicación, el día 29. [Cronología constitucional](https://www.congreso.es/es/cem/const1978) · [Bloque I, tema 1, § 1.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#12-cronología-del-proceso-constituyente)."
+    },
+    {
+      "id": 42,
+      "prompt": "Según el artículo 57.5 de la CE, ¿Mediante qué norma se resuelven abdicaciones, renuncias y dudas de hecho o de derecho en la sucesión?",
+      "options": [
+        "Real decreto autónomo.",
+        "Ley de presupuestos.",
+        "Orden ministerial.",
+        "Ley orgánica."
+      ],
+      "answer": "D",
+      "explanation": "Las abdicaciones, las renuncias y las dudas de hecho o de Derecho sobre el orden sucesorio se resuelven mediante ley orgánica. [Art. 57.5 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) · [Bloque I, tema 1, § 5.3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#532-disposiciones-complementarias-de-la-sucesión)."
+    },
+    {
+      "id": 43,
+      "prompt": "¿Cuál de los siguientes derechos NO queda comprendido en la tutela judicial preferente y sumaria prevista en el primer inciso del artículo 53.2 de la CE?",
+      "options": [
+        "Derecho de petición del artículo 29.",
+        "Derecho de reunión del artículo 21.",
+        "Derecho al trabajo del artículo 35.",
+        "Igualdad ante la ley del artículo 14."
+      ],
+      "answer": "C",
+      "explanation": "La vía judicial preferente y sumaria del primer inciso del artículo 53.2 protege el artículo 14 y los derechos de la sección primera. El derecho al trabajo se sitúa en la sección segunda. [Art. 53.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53) · [Art. 35.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a35) · [Bloque I, tema 1, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#31-protección-constitucional-artículos-5354-y-811)."
+    },
+    {
+      "id": 44,
+      "prompt": "Según el artículo 57.3 de la CE, ¿Quién provee a la sucesión si se extinguen todas las líneas llamadas en Derecho?",
+      "options": [
+        "El Consejo de Estado.",
+        "El Tribunal Supremo.",
+        "El Gobierno.",
+        "Las Cortes Generales."
+      ],
+      "answer": "D",
+      "explanation": "Extinguidas todas las líneas con derecho a suceder, la decisión corresponde a las Cortes Generales, que deben atender a los intereses de España. [Art. 57.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) · [Bloque I, tema 1, § 5.3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#532-disposiciones-complementarias-de-la-sucesión)."
+    },
+    {
+      "id": 45,
+      "prompt": "Según el artículo 1.2 de la CE, ¿En quién reside la soberanía nacional?",
+      "options": [
+        "En el pueblo español.",
+        "En el Gobierno.",
+        "En el Congreso.",
+        "En el Rey."
+      ],
+      "answer": "A",
+      "explanation": "El pueblo español es el titular de la soberanía nacional. De él emanan los poderes del Estado. [Art. 1.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1) · [Bloque I, tema 1, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#15-principios-constitucionales-del-título-preliminar-artículos-19)."
+    },
+    {
+      "id": 46,
+      "prompt": "¿Qué artículos comprende el título preliminar?",
+      "options": [
+        "1 a 10.",
+        "10 a 14.",
+        "1 a 9.",
+        "1 a 8."
+      ],
+      "answer": "C",
+      "explanation": "El título preliminar comienza con el artículo 1 y termina con el artículo 9. El artículo 10 abre el título I. [Bloque I, tema 1, § 1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#13-estructura-formal-y-material)."
+    },
+    {
+      "id": 47,
+      "prompt": "De los siguientes grupos de preceptos, señale el que reúne las garantías susceptibles de suspensión individual conforme al artículo 55.2 de la Constitución.",
+      "options": [
+        "17.4, 18.2 y 19.",
+        "17.2, 18.2 y 18.3.",
+        "17.3, 18.2 y 18.3.",
+        "17.2, 18.1 y 18.4."
+      ],
+      "answer": "B",
+      "explanation": "La suspensión individual puede alcanzar el plazo de detención preventiva, la inviolabilidad del domicilio y el secreto de las comunicaciones. Son las garantías reguladas en los artículos 17.2, 18.2 y 18.3. [Art. 55.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55) · [Bloque I, tema 1, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#43-suspensión-individual-vinculada-a-investigaciones-terroristas-artículo-552)."
+    },
+    {
+      "id": 48,
+      "prompt": "Según el artículo 53.2 de la CE, ¿Ante qué órgano se interpone el recurso de amparo constitucional?",
+      "options": [
+        "Congreso de los Diputados.",
+        "Tribunal Constitucional.",
+        "Consejo de Estado.",
+        "Tribunal de Cuentas."
+      ],
+      "answer": "B",
+      "explanation": "La tutela preferente y sumaria se pide ante los tribunales ordinarios. El amparo constitucional corresponde al Tribunal Constitucional. [Art. 53.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53) · [Art. 161.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161) · [Bloque I, tema 1, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#31-protección-constitucional-artículos-5354-y-811)."
+    },
+    {
+      "id": 49,
+      "prompt": "¿Cuál de los siguientes actos del Rey corresponde refrendar al presidente del Congreso de los Diputados?",
+      "options": [
+        "La disolución de ambas Cámaras prevista en el artículo 99.5.",
+        "La sanción de una ley aprobada por las Cortes Generales.",
+        "El nombramiento de los ministros a propuesta del presidente del Gobierno.",
+        "La convocatoria de un referéndum consultivo del artículo 92."
+      ],
+      "answer": "A",
+      "explanation": "La disolución de ambas Cámaras por falta de investidura está entre los actos cuyo refrendo corresponde al presidente del Congreso. [Art. 64.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64) · [Art. 99.5 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99) · [Bloque I, tema 1, § 5.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#57-refrendo-y-casa-del-rey-artículos-563-64-y-65) · [Bloque I, tema 1, § 5.8.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#581-procedimiento-de-nombramiento-del-presidente-del-gobierno-artículo-99)."
+    },
+    {
+      "id": 50,
+      "prompt": "Señale la afirmación correcta sobre el artículo 17.3 de la CE en relación con el artículo 55.1:",
+      "options": [
+        "Su suspensión se produce con la declaración del estado de excepción o del estado de sitio.",
+        "Puede ser objeto de suspensión en el estado de sitio, pero no en el de excepción.",
+        "Puede suspenderse en los estados de alarma y excepción.",
+        "Puede suspenderse en el estado de excepción, pero no en el de sitio."
+      ],
+      "answer": "B",
+      "explanation": "El estado de excepción conserva las garantías del detenido del artículo 17.3. El estado de sitio sí permite suspenderlas en los términos de la declaración. [Art. 55.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55) · [Bloque I, tema 1, § 4.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#42-derechos-susceptibles-de-suspensión-general-artículo-551)."
+    },
+    {
+      "id": 51,
+      "prompt": "La reforma constitucional de 2011 se centró en la siguiente materia:",
+      "options": [
+        "Estabilidad presupuestaria.",
+        "Derecho de petición.",
+        "Mayoría de edad.",
+        "Sucesión a la Corona."
+      ],
+      "answer": "A",
+      "explanation": "La reforma de 2011 dio nueva redacción al artículo 135 para incorporar la estabilidad presupuestaria. También fijó reglas sobre el déficit y la deuda pública. [Reforma del art. 135 CE](https://www.boe.es/buscar/doc.php?id=BOE-A-2011-15210) · [Bloque I, tema 1, § 1.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#14-reformas-constitucionales)."
+    },
+    {
+      "id": 52,
+      "prompt": "De conformidad con el artículo 57.4 de la CE, quedan excluidos de la sucesión quienes contraigan matrimonio contra la prohibición expresa de:",
+      "options": [
+        "Los presidentes del Congreso y del Senado. La exclusión no alcanza al contrayente.",
+        "El Gobierno y el Rey. Los descendientes conservan su posición en la sucesión.",
+        "El Rey o las Cortes Generales; la exclusión no alcanza a sus descendientes.",
+        "El Rey y las Cortes Generales; la exclusión alcanza también a sus descendientes."
+      ],
+      "answer": "D",
+      "explanation": "La exclusión requiere que el matrimonio contravenga la prohibición expresa del Rey y de las Cortes Generales. Afecta a quien contrae el matrimonio y a sus descendientes. [Art. 57.4 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) · [Bloque I, tema 1, § 5.3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#532-disposiciones-complementarias-de-la-sucesión)."
+    },
+    {
+      "id": 53,
+      "prompt": "¿Qué apartado del artículo 18 garantiza el secreto de las comunicaciones?",
+      "options": [
+        "18.2.",
+        "18.4.",
+        "18.3.",
+        "18.1."
+      ],
+      "answer": "C",
+      "explanation": "El apartado tercero protege el secreto de las comunicaciones, incluidas las postales, telegráficas y telefónicas, salvo resolución judicial. [Art. 18.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 54,
+      "prompt": "Una ley regula la organización y el funcionamiento de los centros universitarios. Al hacerlo ha de respetar la garantía institucional reconocida en el artículo 27.10 CE, consistente en:",
+      "options": [
+        "El Consejo de Estado.",
+        "La autonomía de las universidades.",
+        "La autonomía de los partidos respecto de la ley.",
+        "La autonomía del Ministerio Fiscal."
+      ],
+      "answer": "B",
+      "explanation": "La autonomía universitaria se reconoce al final del artículo dedicado a la educación. Su ejercicio se ajusta a los términos establecidos por la ley. [Art. 27.10 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 55,
+      "prompt": "Las asociaciones constituidas al amparo del artículo 22 deben inscribirse en un registro. ¿Con qué finalidad?",
+      "options": [
+        "Reconocimiento de nacionalidad.",
+        "Publicidad.",
+        "Autorización constitutiva general.",
+        "Control ideológico."
+      ],
+      "answer": "B",
+      "explanation": "La inscripción registral de la asociación tiene efectos de publicidad. El registro da a conocer su existencia una vez constituida. [Art. 22.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a22) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 56,
+      "prompt": "De acuerdo con el artículo 21.2 de la CE, una manifestación comunicada a la autoridad podrá prohibirse:",
+      "options": [
+        "Por razones de oportunidad apreciadas libremente por la autoridad.",
+        "Cuando existan razones fundadas de alteración del orden público, con peligro para personas o bienes.",
+        "Cuando el recorrido comporte una desviación del tráfico, aunque no haya peligro para personas o bienes.",
+        "Cuando no se haya solicitado autorización judicial previa."
+      ],
+      "answer": "B",
+      "explanation": "La autoridad recibe una comunicación previa cuando la reunión se celebra en lugar de tránsito público o se trata de una manifestación. Solo puede prohibirla por razones fundadas de alteración del orden público con peligro para personas o bienes. [Art. 21.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a21) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 57,
+      "prompt": "¿Cuál de las siguientes libertades NO está incluida en la enumeración del artículo 55.1 de la CE?",
+      "options": [
+        "Derecho de huelga del artículo 28.2.",
+        "Libertad de expresión del artículo 20.1.a.",
+        "Libertad de circulación del artículo 19.",
+        "Libertad ideológica del artículo 16."
+      ],
+      "answer": "D",
+      "explanation": "La libertad ideológica queda fuera de la relación de derechos susceptibles de suspensión general del artículo 55.1. La lista se aplica a los estados de excepción y sitio con los límites de cada uno. [Art. 55.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55) · [Art. 16 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16) · [Bloque I, tema 1, § 4.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#42-derechos-susceptibles-de-suspensión-general-artículo-551)."
+    },
+    {
+      "id": 58,
+      "prompt": "¿Qué título constitucional regula la Corona?",
+      "options": [
+        "Título II.",
+        "Título IV.",
+        "Título V.",
+        "Título III."
+      ],
+      "answer": "A",
+      "explanation": "La Corona se regula en el título II, que comprende los artículos 56 a 65. Sus preceptos cubren la jefatura del Estado, la sucesión, la regencia y el refrendo. [Bloque I, tema 1, § 1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#13-estructura-formal-y-material) · [Bloque I, tema 1, § 5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#5-la-corona-funciones-constitucionales-del-rey)."
+    },
+    {
+      "id": 59,
+      "prompt": "Según el artículo 91 de la CE, el Rey sancionará las leyes aprobadas por las Cortes Generales en el plazo de:",
+      "options": [
+        "Quince días, pudiendo devolverlas a las Cortes para nueva deliberación.",
+        "Quince días, las promulgará y ordenará su inmediata publicación.",
+        "Veinte días, las promulgará y ordenará su publicación en un plazo de quince días.",
+        "Treinta días, las promulgará y ordenará su inmediata publicación."
+      ],
+      "answer": "B",
+      "explanation": "El plazo de sanción es de quince días para las leyes aprobadas por las Cortes. Al Rey le corresponde también promulgarlas y ordenar su publicación inmediata. [Art. 91 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a91) · [Bloque I, tema 1, § 5.8](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#58-relaciones-de-la-corona-con-las-instituciones-del-estado)."
+    },
+    {
+      "id": 60,
+      "prompt": "En el artículo 24.1 de la Constitución se reconoce:",
+      "options": [
+        "Derecho de petición.",
+        "Libertad de empresa.",
+        "Tutela judicial efectiva sin indefensión.",
+        "Derecho a la vivienda."
+      ],
+      "answer": "C",
+      "explanation": "El apartado primero reconoce el derecho a obtener tutela judicial efectiva de los derechos e intereses legítimos, con la garantía de que no se produzca indefensión. [Art. 24.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a24) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 61,
+      "prompt": "¿Qué precepto fue reformado en 2024 en relación con las personas con discapacidad?",
+      "options": [
+        "49.",
+        "27.",
+        "50.",
+        "43."
+      ],
+      "answer": "A",
+      "explanation": "La reforma de 2024 modificó el artículo 49. Su nueva redacción se refiere a las personas con discapacidad y al ejercicio de sus derechos en condiciones reales y efectivas de libertad e igualdad. [Reforma del art. 49 CE](https://www.boe.es/buscar/doc.php?id=BOE-A-2024-3099) · [Bloque I, tema 1, § 1.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#14-reformas-constitucionales)."
+    },
+    {
+      "id": 62,
+      "prompt": "¿Cuál es la condición del Rey según el artículo 56.1?",
+      "options": [
+        "Jefe del Estado y símbolo de su unidad y permanencia.",
+        "Jefe del Poder Judicial y presidente de su Consejo General.",
+        "Presidente del Gobierno y director de su acción política.",
+        "Presidente de las Cortes Generales en todas sus sesiones."
+      ],
+      "answer": "A",
+      "explanation": "El Rey ostenta la jefatura del Estado y simboliza su unidad y permanencia. El precepto también le atribuye funciones de arbitraje, moderación y representación. [Art. 56.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56) · [Bloque I, tema 1, § 5.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#51-naturaleza-y-representación-artículos-56-y-58)."
+    },
+    {
+      "id": 63,
+      "prompt": "La pena de muerte en tiempo de guerra prevista por la legislación penal militar quedó abolida por la siguiente norma:",
+      "options": [
+        "Ley Orgánica 4/1981.",
+        "Ley Orgánica 11/1995.",
+        "Ley 39/2015.",
+        "Ley Orgánica 6/1984."
+      ],
+      "answer": "B",
+      "explanation": "La Ley Orgánica 11/1995 eliminó la pena de muerte en tiempo de guerra de la legislación militar. La mención del artículo 15 a las leyes penales militares ya no tiene una pena de muerte legal a la que aplicarse. [Ley Orgánica 11/1995](https://www.boe.es/buscar/doc.php?id=BOE-A-1995-25714) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 64,
+      "prompt": "Según el artículo 59.5 de la CE, ¿En nombre de quién se ejerce siempre la regencia?",
+      "options": [
+        "De las Cortes Generales.",
+        "Del Gobierno.",
+        "Del Rey.",
+        "Del presidente del Congreso."
+      ],
+      "answer": "C",
+      "explanation": "La regencia se ejerce siempre en nombre del Rey y por mandato de la Constitución. Quien la ejerce desempeña temporalmente las funciones regias. [Art. 59.5 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59) · [Bloque I, tema 1, § 5.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#54-regencia-artículo-59)."
+    },
+    {
+      "id": 65,
+      "prompt": "¿Qué artículo regula el derecho a disfrutar de un medio ambiente adecuado y el deber de conservarlo?",
+      "options": [
+        "45.",
+        "44.",
+        "46.",
+        "48."
+      ],
+      "answer": "A",
+      "explanation": "El artículo 45 une el derecho a disfrutar de un medio ambiente adecuado para el desarrollo de la persona con el deber de conservarlo. [Art. 45.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a45) · [Bloque I, tema 1, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#24-principios-rectores-de-la-política-social-y-económica-artículos-3952)."
+    },
+    {
+      "id": 66,
+      "prompt": "¿Qué regula el artículo 51?",
+      "options": [
+        "La objeción de conciencia.",
+        "La sucesión a la Corona.",
+        "La defensa de consumidores y usuarios.",
+        "El derecho de asociación."
+      ],
+      "answer": "C",
+      "explanation": "El precepto sobre consumidores y usuarios encomienda a los poderes públicos proteger su seguridad, su salud y sus legítimos intereses económicos, entre otras garantías. [Art. 51 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a51) · [Bloque I, tema 1, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#24-principios-rectores-de-la-política-social-y-económica-artículos-3952)."
+    },
+    {
+      "id": 67,
+      "prompt": "¿Qué artículo reconoce el derecho de los españoles a disfrutar de una vivienda digna y adecuada?",
+      "options": [
+        "46.",
+        "47.",
+        "49.",
+        "50."
+      ],
+      "answer": "B",
+      "explanation": "La vivienda digna y adecuada se recoge en el artículo 47. El precepto forma parte de los principios rectores de la política social y económica. [Art. 47 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a47) · [Bloque I, tema 1, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#24-principios-rectores-de-la-política-social-y-económica-artículos-3952)."
+    },
+    {
+      "id": 68,
+      "prompt": "Conforme al artículo 2 de la CE, la Constitución reconoce y garantiza:",
+      "options": [
+        "La autonomía de las nacionalidades y regiones, subordinada a su ratificación por referéndum estatal.",
+        "La autonomía de las nacionalidades y regiones y la soberanía de cada una de ellas.",
+        "La autonomía de las nacionalidades y regiones que integran la Nación española y la solidaridad entre todas ellas.",
+        "La autonomía de las comunidades autónomas, sin referencia a nacionalidades ni regiones."
+      ],
+      "answer": "C",
+      "explanation": "El reconocimiento de la autonomía corresponde a las nacionalidades y regiones que integran la Nación española. El mismo artículo afirma su unidad y garantiza la solidaridad entre ellas. [Art. 2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2) · [Bloque I, tema 1, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#15-principios-constitucionales-del-título-preliminar-artículos-19)."
+    },
+    {
+      "id": 69,
+      "prompt": "En relación con el derecho de reunión del artículo 21 de la CE, señale la opción INCORRECTA:",
+      "options": [
+        "Las manifestaciones en lugares de tránsito público requieren comunicación previa.",
+        "La reunión pacífica y sin armas es un derecho reconocido constitucionalmente.",
+        "La autoridad podrá prohibir una manifestación cuando existan razones fundadas de alteración del orden público con peligro para personas o bienes.",
+        "Las reuniones pacíficas y sin armas requieren autorización previa."
+      ],
+      "answer": "D",
+      "explanation": "Una reunión pacífica y sin armas puede celebrarse sin autorización previa. Para las reuniones en lugares de tránsito público y las manifestaciones se exige comunicación previa. [Art. 21.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a21) · [Art. 21.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a21) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 70,
+      "prompt": "Según el artículo 13.2 de la CE, la excepción a la reserva de los derechos del artículo 23 a los españoles podrá establecerse:",
+      "options": [
+        "Por reglamento, atendiendo a criterios de residencia, respecto de las elecciones municipales.",
+        "Por ley orgánica, respecto del sufragio activo y pasivo en todas las elecciones.",
+        "Por tratado o ley para el sufragio activo en las elecciones generales.",
+        "Por tratado o ley, atendiendo a criterios de reciprocidad, respecto del sufragio activo y pasivo en las elecciones municipales."
+      ],
+      "answer": "D",
+      "explanation": "La excepción al requisito de nacionalidad se limita al sufragio municipal activo y pasivo. Debe establecerse por tratado o ley con criterios de reciprocidad. [Art. 13.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13) · [Art. 23 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a23) · [Bloque I, tema 1, § 2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#21-fundamento-nacionalidad-e-igualdad-artículos-1014)."
+    },
+    {
+      "id": 71,
+      "prompt": "¿Qué artículo fue reformado en 1992?",
+      "options": [
+        "13.2.",
+        "14.",
+        "49.",
+        "135."
+      ],
+      "answer": "A",
+      "explanation": "La reforma de 1992 añadió al artículo 13.2 el sufragio pasivo de extranjeros en elecciones municipales, sujeto al mismo marco de reciprocidad que el activo. [Reforma del art. 13.2 CE](https://www.boe.es/buscar/doc.php?id=BOE-A-1992-20403) · [Bloque I, tema 1, § 1.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#14-reformas-constitucionales)."
+    },
+    {
+      "id": 72,
+      "prompt": "Conforme al artículo 33.3 de la CE, la privación de bienes y derechos exige:",
+      "options": [
+        "Causa de interés social y resolución administrativa, sin indemnización obligatoria.",
+        "Causa de utilidad pública, indemnización y consentimiento del titular.",
+        "Causa justificada de utilidad pública o interés social, indemnización y sujeción a lo dispuesto por las leyes.",
+        "Causa de utilidad pública o interés social y una ley orgánica individual que autorice la medida, en sustitución de la indemnización."
+      ],
+      "answer": "C",
+      "explanation": "La privación de bienes o derechos requiere una causa justificada de utilidad pública o interés social. Debe ajustarse a la ley y llevar aparejada la indemnización correspondiente. [Art. 33.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a33) · [Bloque I, tema 1, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#23-derechos-y-deberes-de-los-ciudadanos-artículos-3038)."
+    },
+    {
+      "id": 73,
+      "prompt": "En materia de asociación, señale la respuesta INCORRECTA conforme al artículo 22 de la CE:",
+      "options": [
+        "Las asociaciones podrán disolverse por resolución administrativa motivada.",
+        "Las asociaciones secretas y las de carácter paramilitar están prohibidas.",
+        "Las asociaciones constituidas al amparo de este artículo deberán inscribirse a los solos efectos de publicidad.",
+        "Las asociaciones que persigan fines o utilicen medios tipificados como delito son ilegales."
+      ],
+      "answer": "A",
+      "explanation": "La disolución o suspensión de las actividades de una asociación requiere resolución judicial motivada. Una resolución administrativa carece de ese efecto. [Art. 22.4 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a22) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 74,
+      "prompt": "Según el artículo 56.3 de la CE, los actos del Rey sujetos a refrendo:",
+      "options": [
+        "Son válidos si se publican en el BOE aun sin refrendo.",
+        "Son válidos si se dictan en Consejo de Ministros aun sin refrendo.",
+        "Carecen de validez cuando falta el refrendo exigido.",
+        "Carecen de validez incluso si los refrenda la autoridad competente."
+      ],
+      "answer": "C",
+      "explanation": "Cuando la Constitución exige refrendo, el acto carece de validez sin él. El artículo 65.2 exceptúa el nombramiento y relevo de los miembros de la Casa del Rey. [Art. 56.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56) · [Art. 65.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a65) · [Bloque I, tema 1, § 5.7](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#57-refrendo-y-casa-del-rey-artículos-563-64-y-65)."
+    },
+    {
+      "id": 75,
+      "prompt": "¿Quién puede acordar el secuestro de publicaciones conforme al artículo 20.5?",
+      "options": [
+        "Cualquier autoridad policial mediante orden verbal.",
+        "El ministro competente sin control judicial.",
+        "El editor de oficio en nombre del Estado.",
+        "La autoridad judicial mediante resolución."
+      ],
+      "answer": "D",
+      "explanation": "El secuestro de publicaciones, grabaciones y otros medios de información exige una resolución judicial. La garantía se refiere a la medida de secuestro. [Art. 20.5 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 76,
+      "prompt": "Indique el intervalo de artículos de la sección primera del capítulo II del título I.",
+      "options": [
+        "14 a 29.",
+        "30 a 38.",
+        "15 a 29.",
+        "39 a 52."
+      ],
+      "answer": "C",
+      "explanation": "La sección primera del capítulo II comprende los artículos 15 a 29. El artículo 14 se encuentra en el capítulo II, antes de sus dos secciones. [Bloque I, tema 1, § 1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#13-estructura-formal-y-material) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 77,
+      "prompt": "¿Cuál de las siguientes afirmaciones NO se corresponde con una garantía del artículo 9.3 de la CE?",
+      "options": [
+        "La jerarquía entre las normas del ordenamiento.",
+        "La retroactividad de las sanciones no favorables.",
+        "La publicidad de las normas jurídicas.",
+        "La responsabilidad de los poderes públicos."
+      ],
+      "answer": "B",
+      "explanation": "La Constitución garantiza la irretroactividad de las disposiciones sancionadoras desfavorables o restrictivas de derechos individuales. La opción invierte el sentido de la garantía. [Art. 9.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9) · [Bloque I, tema 1, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#15-principios-constitucionales-del-título-preliminar-artículos-19)."
+    },
+    {
+      "id": 78,
+      "prompt": "Según el artículo 61.2 de la CE, el heredero de la Corona debe prestar juramento:",
+      "options": [
+        "Al alcanzar la mayoría de edad, sin incluir fidelidad al Rey.",
+        "Al ser proclamado Rey, aunque sea menor de edad.",
+        "Al alcanzar la mayoría de edad, incluyendo fidelidad al Rey.",
+        "En el momento de ser llamado a la sucesión, sin exigencia de fidelidad al Rey."
+      ],
+      "answer": "C",
+      "explanation": "El heredero presta juramento al alcanzar la mayoría de edad. Asume el contenido del juramento del Rey y añade la fidelidad al Rey. [Art. 61.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a61) · [Bloque I, tema 1, § 5.6](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#56-proclamación-y-juramento-artículo-61)."
+    },
+    {
+      "id": 79,
+      "prompt": "¿Cuál es la duración inicial máxima del estado de excepción y su posible prórroga, con los mismos requisitos, conforme al artículo 116.3 CE?",
+      "options": [
+        "Treinta días, con posible prórroga de otros treinta.",
+        "Quince días, con posible prórroga de otros quince.",
+        "Treinta días, con posible prórroga de otros quince.",
+        "Sesenta días, con posible prórroga de otros treinta."
+      ],
+      "answer": "A",
+      "explanation": "La duración máxima inicial del estado de excepción es de treinta días. Puede prorrogarse por otros treinta con los mismos requisitos. [Art. 116.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116) · [Bloque I, tema 1, § 4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#41-estados-de-alarma-excepción-y-sitio-artículos-551-y-116)."
+    },
+    {
+      "id": 80,
+      "prompt": "De acuerdo con el artículo 116.2 de la CE, el estado de alarma será declarado:",
+      "options": [
+        "Por el Congreso mediante resolución a propuesta exclusiva del Gobierno.",
+        "Por el Gobierno mediante decreto, previa autorización del Senado.",
+        "Por el Gobierno mediante decreto acordado en Consejo de Ministros, dando cuenta al Congreso.",
+        "Por el Gobierno mediante decreto, previa autorización del Congreso."
+      ],
+      "answer": "C",
+      "explanation": "El Gobierno declara el estado de alarma mediante decreto acordado en Consejo de Ministros. Debe dar cuenta al Congreso, cuya autorización es necesaria para prorrogarlo. [Art. 116.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116) · [Bloque I, tema 1, § 4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#41-estados-de-alarma-excepción-y-sitio-artículos-551-y-116)."
+    },
+    {
+      "id": 81,
+      "prompt": "¿Qué artículos comprende el capítulo de principios rectores de la política social y económica?",
+      "options": [
+        "53 a 54.",
+        "15 a 29.",
+        "39 a 52.",
+        "30 a 38."
+      ],
+      "answer": "C",
+      "explanation": "El capítulo III del título I comienza en el artículo 39 y termina en el 52. Los artículos 53 y 54 pertenecen ya al capítulo de garantías. [Bloque I, tema 1, § 1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#13-estructura-formal-y-material) · [Bloque I, tema 1, § 2.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#24-principios-rectores-de-la-política-social-y-económica-artículos-3952)."
+    },
+    {
+      "id": 82,
+      "prompt": "Según el artículo 60.1 de la CE, en defecto de tutor testamentario, será tutor del Rey menor:",
+      "options": [
+        "El regente en nombre del Rey por razón de su cargo.",
+        "El padre o la madre, mientras permanezcan viudos.",
+        "El padre o la madre, con independencia de su estado civil.",
+        "El pariente mayor de edad más próximo en el orden sucesorio."
+      ],
+      "answer": "B",
+      "explanation": "A falta de tutor testamentario, ejerce la tutela el padre o la madre mientras permanezca viudo. En defecto de esas personas, la designación corresponde a las Cortes. [Art. 60.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60) · [Bloque I, tema 1, § 5.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#55-tutela-del-rey-menor-artículo-60)."
+    },
+    {
+      "id": 83,
+      "prompt": "Según el artículo 25.3 de la CE, la Administración civil:",
+      "options": [
+        "Podrá imponer privación de libertad directa, pero no subsidiaria.",
+        "No podrá imponer sanciones que directa o subsidiariamente impliquen privación de libertad.",
+        "Podrá imponer sanciones subsidiarias de privación de libertad si una ley lo autoriza.",
+        "Podrá imponer sanciones de privación de libertad de hasta 72 horas."
+      ],
+      "answer": "B",
+      "explanation": "La Administración civil carece de potestad para imponer sanciones que priven de libertad. La prohibición se aplica tanto a la privación directa como a la subsidiaria. [Art. 25.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a25) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 84,
+      "prompt": "Señale los requisitos que exige el artículo 59.4 de la CE para ejercer la regencia:",
+      "options": [
+        "Ser español y haber cumplido veinticinco años.",
+        "Ser español de nacimiento y mayor de edad.",
+        "Ser español y mayor de edad.",
+        "Ser español de nacimiento y miembro de las Cortes Generales."
+      ],
+      "answer": "C",
+      "explanation": "El ejercicio de la regencia requiere nacionalidad española y mayoría de edad. La nacionalidad española de nacimiento es una exigencia del tutor testamentario, según el artículo 60.1. [Art. 59.4 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59) · [Bloque I, tema 1, § 5.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#54-regencia-artículo-59)."
+    },
+    {
+      "id": 85,
+      "prompt": "¿Qué precepto modificó la reforma publicada el 20 de mayo de 2026?",
+      "options": [
+        "57.1.",
+        "68.2.",
+        "69.3.",
+        "167.1."
+      ],
+      "answer": "C",
+      "explanation": "La reforma del artículo 69.3 se publicó el 20 de mayo de 2026. Atribuye un senador a Ibiza y otro a Formentera, con efecto sobre las circunscripciones desde la primera convocatoria al Senado posterior a su entrada en vigor. [Reforma del art. 69.3 CE](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-10881) · [Bloque I, tema 1, § 1.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#14-reformas-constitucionales)."
+    },
+    {
+      "id": 86,
+      "prompt": "En una suspensión individual conforme al artículo 55.2, señale los controles que exige la Constitución.",
+      "options": [
+        "Referéndum previo obligatorio.",
+        "Autorización exclusiva de la policía.",
+        "Autorización administrativa y supervisión del Ministerio Fiscal.",
+        "Intervención judicial necesaria y control parlamentario adecuado."
+      ],
+      "answer": "D",
+      "explanation": "El régimen de suspensión individual debe establecerse mediante ley orgánica y requiere intervención judicial necesaria y control parlamentario adecuado. [Art. 55.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55) · [Bloque I, tema 1, § 4.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#43-suspensión-individual-vinculada-a-investigaciones-terroristas-artículo-552)."
+    },
+    {
+      "id": 87,
+      "prompt": "Según el artículo 53.3 de la CE, el reconocimiento, respeto y protección de los principios del capítulo III informarán:",
+      "options": [
+        "La legislación positiva y la actuación del Gobierno, pero no la práctica judicial.",
+        "La práctica judicial, pero carecen de efectos para el legislador.",
+        "La legislación positiva, la práctica judicial y la actuación de los poderes públicos.",
+        "La legislación orgánica y la actuación del Gobierno, con exclusión de la práctica judicial."
+      ],
+      "answer": "C",
+      "explanation": "Los principios rectores orientan la legislación positiva, la práctica judicial y la actuación de los poderes públicos. Pueden alegarse ante la jurisdicción ordinaria en los términos de sus leyes de desarrollo. [Art. 53.3 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53) · [Bloque I, tema 1, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#31-protección-constitucional-artículos-5354-y-811)."
+    },
+    {
+      "id": 88,
+      "prompt": "Según el artículo 53.1 de la CE, ¿Qué debe respetar la ley que regula el ejercicio de los derechos del capítulo II?",
+      "options": [
+        "El criterio de oportunidad del Gobierno.",
+        "Los reglamentos internos de los partidos.",
+        "Cualquier restricción aunque vacíe el derecho.",
+        "Su contenido esencial."
+      ],
+      "answer": "D",
+      "explanation": "La ley que regula el ejercicio de un derecho del capítulo II debe respetar su contenido esencial. La reserva afecta a los derechos y libertades de todo ese capítulo. [Art. 53.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53) · [Bloque I, tema 1, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#31-protección-constitucional-artículos-5354-y-811)."
+    },
+    {
+      "id": 89,
+      "prompt": "Señale la opción correcta sobre la inviolabilidad del domicilio del artículo 18.2 de la CE:",
+      "options": [
+        "La entrada puede autorizarse mediante resolución administrativa motivada, incluso sin consentimiento.",
+        "Se exige el consentimiento del titular junto con una resolución judicial.",
+        "La resolución judicial es imprescindible incluso cuando existe flagrante delito.",
+        "Cabe entrada o registro con consentimiento del titular o resolución judicial, salvo en caso de flagrante delito."
+      ],
+      "answer": "D",
+      "explanation": "La entrada o el registro de un domicilio requieren consentimiento de su titular o resolución judicial. El flagrante delito constituye la excepción prevista por el precepto. [Art. 18.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 90,
+      "prompt": "¿A qué derecho extiende expresamente el artículo 53.2 el recurso de amparo, además del artículo 14 y la sección primera?",
+      "options": [
+        "A la objeción de conciencia del artículo 30.2.",
+        "Al derecho al trabajo del artículo 35.",
+        "A la libertad de empresa del artículo 38.",
+        "A la propiedad privada del artículo 33."
+      ],
+      "answer": "A",
+      "explanation": "La objeción de conciencia del artículo 30.2 se incorpora expresamente al amparo constitucional. La extensión no la incluye en el procedimiento preferente y sumario del primer inciso. [Art. 53.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53) · [Art. 30.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a30) · [Bloque I, tema 1, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#31-protección-constitucional-artículos-5354-y-811)."
+    },
+    {
+      "id": 91,
+      "prompt": "¿A qué institución atribuye el artículo 8 la defensa de la integridad territorial de España?",
+      "options": [
+        "Al Consejo de Estado.",
+        "Al Tribunal Constitucional.",
+        "A las Fuerzas Armadas.",
+        "Al Defensor del Pueblo."
+      ],
+      "answer": "C",
+      "explanation": "La defensa de la integridad territorial de España es una misión de las Fuerzas Armadas, junto con la garantía de la soberanía y la independencia y la defensa del ordenamiento constitucional. [Art. 8.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a8) · [Bloque I, tema 1, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#15-principios-constitucionales-del-título-preliminar-artículos-19)."
+    },
+    {
+      "id": 92,
+      "prompt": "¿A quién reconoce el artículo 28.2 el derecho de huelga para defender sus intereses?",
+      "options": [
+        "A los partidos políticos.",
+        "A los trabajadores.",
+        "A los funcionarios de carrera por su relación de servicio con la Administración.",
+        "A los empresarios."
+      ],
+      "answer": "B",
+      "explanation": "El derecho de huelga se reconoce a los trabajadores para la defensa de sus intereses. La ley debe prever garantías para mantener los servicios esenciales de la comunidad. [Art. 28.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a28) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 93,
+      "prompt": "Según el artículo 116.2 de la CE, ¿Qué órgano autoriza la prórroga del estado de alarma?",
+      "options": [
+        "El Tribunal Constitucional.",
+        "El Senado.",
+        "El Consejo de Estado.",
+        "El Congreso de los Diputados."
+      ],
+      "answer": "D",
+      "explanation": "El Gobierno declara la alarma y da cuenta de ello al Congreso. La prórroga requiere autorización de esta Cámara. [Art. 116.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116) · [Bloque I, tema 1, § 4.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#41-estados-de-alarma-excepción-y-sitio-artículos-551-y-116)."
+    },
+    {
+      "id": 94,
+      "prompt": "De conformidad con el artículo 168 de la Constitución Española (CE), la aprobación del principio de reforma del título II exige:",
+      "options": [
+        "Dos tercios de cada Cámara y la disolución inmediata de las Cortes.",
+        "Tres quintos de cada Cámara y la disolución inmediata de las Cortes.",
+        "Dos tercios del Congreso y mayoría absoluta del Senado, sin disolución.",
+        "Mayoría absoluta de ambas Cámaras y referéndum facultativo."
+      ],
+      "answer": "A",
+      "explanation": "La reforma del título II sigue el procedimiento agravado. Si el principio de reforma obtiene dos tercios de cada Cámara, las Cortes se disuelven inmediatamente. [Art. 168.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168) · [Bloque I, tema 1, § 1.4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#14-reformas-constitucionales) · [Bloque I, tema 1, § 5.3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#532-disposiciones-complementarias-de-la-sucesión)."
+    },
+    {
+      "id": 95,
+      "prompt": "¿Cuándo entró en vigor la Constitución?",
+      "options": [
+        "29 de diciembre de 1978.",
+        "6 de diciembre de 1978.",
+        "27 de diciembre de 1978.",
+        "1 de enero de 1979."
+      ],
+      "answer": "A",
+      "explanation": "La disposición final vincula la entrada en vigor a la publicación del texto oficial en el BOE. Ambas ocurrieron el 29 de diciembre de 1978. [Disposición final CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#df) · [Bloque I, tema 1, § 1.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#12-cronología-del-proceso-constituyente)."
+    },
+    {
+      "id": 96,
+      "prompt": "Conforme al artículo 11 de la CE, señale la respuesta correcta:",
+      "options": [
+        "Ningún español de origen podrá ser privado de su nacionalidad.",
+        "La Constitución fija directamente las causas de adquisición y pérdida de la nacionalidad, al margen de la ley.",
+        "La doble nacionalidad está prohibida incluso mediante tratado.",
+        "Ningún español, cualquiera que sea su modo de adquisición, podrá perder su nacionalidad."
+      ],
+      "answer": "A",
+      "explanation": "La Constitución prohíbe privar de su nacionalidad a cualquier español de origen. El precepto distingue esa garantía de la regulación legal de la adquisición, conservación y pérdida de la nacionalidad. [Art. 11.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a11) · [Bloque I, tema 1, § 2.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#21-fundamento-nacionalidad-e-igualdad-artículos-1014)."
+    },
+    {
+      "id": 97,
+      "prompt": "¿En qué condiciones reconoce el artículo 23.2 el acceso a funciones y cargos públicos?",
+      "options": [
+        "En condiciones de igualdad y con los requisitos legales.",
+        "Sin requisitos de ningún tipo.",
+        "Por designación exclusiva del Rey.",
+        "Según criterios económicos fijados por la Administración para cada convocatoria."
+      ],
+      "answer": "A",
+      "explanation": "El acceso a las funciones y cargos públicos se reconoce en condiciones de igualdad. El ejercicio de ese derecho queda sujeto a los requisitos establecidos por la ley. [Art. 23.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a23) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 98,
+      "prompt": "¿Qué artículo establece el deber de contribuir al sostenimiento de los gastos públicos?",
+      "options": [
+        "31.",
+        "32.",
+        "30.",
+        "38."
+      ],
+      "answer": "A",
+      "explanation": "El artículo 31 establece el deber de contribuir al sostenimiento de los gastos públicos. La aportación se relaciona con la capacidad económica de cada persona. [Art. 31.1 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a31) · [Bloque I, tema 1, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#23-derechos-y-deberes-de-los-ciudadanos-artículos-3038)."
+    },
+    {
+      "id": 99,
+      "prompt": "¿Qué par de facultades reconoce a los españoles el artículo 19 de la Constitución?",
+      "options": [
+        "Participar en los asuntos públicos y acceder a funciones públicas.",
+        "Fundar sindicatos y afiliarse al de su elección.",
+        "Elegir libremente su residencia y circular por el territorio nacional.",
+        "Presentar peticiones individuales y colectivas por escrito."
+      ],
+      "answer": "C",
+      "explanation": "El artículo 19 protege tanto la elección libre de residencia como la circulación por el territorio nacional. También reconoce el derecho a entrar y salir de España en los términos legales. [Art. 19 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a19) · [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)."
+    },
+    {
+      "id": 100,
+      "prompt": "Según el artículo 57.2 de la CE, ¿Qué dignidad corresponde al heredero de la Corona desde el hecho que origine su llamamiento?",
+      "options": [
+        "Infante sin otra dignidad.",
+        "Presidente del Consejo de Estado.",
+        "Príncipe o Princesa de Asturias.",
+        "Regente."
+      ],
+      "answer": "C",
+      "explanation": "La dignidad de Príncipe o Princesa de Asturias corresponde a la persona heredera desde su nacimiento o desde el hecho que origine su llamamiento. Se le atribuyen también los demás títulos tradicionales del sucesor de la Corona. [Art. 57.2 CE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) · [Bloque I, tema 1, § 5.3.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#532-disposiciones-complementarias-de-la-sucesión)."
+    },
+    {
+      "id": 101,
+      "prompt": "En relación a los derechos y deberes de los ciudadanos, el artículo 30 de la Constitución Española indica que:",
+      "options": [
+        "Mediante ley podrán ser de obligado cumplimiento los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.",
+        "Mediante Real Decreto podrán ser de obligado cumplimiento los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.",
+        "Mediante ley podrán eliminarse los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.",
+        "Mediante ley podrán regularse los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 1
+      },
+      "explanation": "El art. 30.4 CE reserva a la ley la regulación de deberes ciudadanos ante situaciones de grave riesgo, catástrofe o calamidad. [Bloque I, tema 1, § 2.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#23-derechos-y-deberes-de-los-ciudadanos-artículos-3038)"
+    },
+    {
+      "id": 102,
+      "prompt": "Según el artículo 62 de la Constitución Española, ¿a quién corresponde expedir los decretos acordados en el Consejo de Ministros?",
+      "options": [
+        "Al Rey.",
+        "Al Presidente del Gobierno.",
+        "Al titular del Ministerio de la Presidencia.",
+        "Al Presidente de la Mesa del Congreso."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 2
+      },
+      "explanation": "El Rey expide los decretos acordados en Consejo de Ministros (art. 62.f CE); no los aprueba él. [Bloque I, tema 1, § 5.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#52-funciones-constitucionales-del-rey-artículos-62-y-63)"
+    },
+    {
+      "id": 103,
+      "prompt": "Indique cuál es el Título de la Constitución Española relativo a la Organización Territorial del Estado:",
+      "options": [
+        "Título IV.",
+        "Título VI.",
+        "Título VIII.",
+        "Título X."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 8
+      },
+      "explanation": "El título VIII comprende la organización territorial del Estado (arts. 137–158). [Bloque I, tema 1, § 1.3](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#13-estructura-formal-y-material)"
+    },
+    {
+      "id": 104,
+      "prompt": "De acuerdo con el artículo 64 de la Constitución Española de 1978 (en adelante CE), los actos del Rey, excepto la propuesta y el nombramiento del Presidente del Gobierno, y la disolución de las Cámaras prevista en el artículo 99, serán refrendados por:",
+      "options": [
+        "Los Presidentes del Congreso y el Senado.",
+        "Los Ministros o los Secretarios de Estado en función de la materia.",
+        "El Presidente del Gobierno y, en su caso, por los Presidentes del Congreso y el Senado.",
+        "El Presidente del Gobierno y, en su caso, por los Ministros competentes."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 1
+      },
+      "explanation": "El artículo 64 CE establece el refrendo por el presidente del Gobierno o ministros competentes, salvo los casos atribuidos al presidente del Congreso. [Bloque I, tema 1, § 5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#5-la-corona-funciones-constitucionales-del-rey)"
+    },
+    {
+      "id": 105,
+      "prompt": "La suspensión de los derechos y libertades se encuentra regulada en la CE en:",
+      "options": [
+        "En el Capítulo III del Título I.",
+        "En sus artículos 52 y 53.",
+        "En el artículo 58.",
+        "En el Capítulo V del Título I."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 2
+      },
+      "explanation": "El capítulo V del título I consta del artículo 55, que regula la suspensión general e individual de determinados derechos. [Bloque I, tema 1, § 4](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#4-limitación-y-suspensión-de-derechos-artículos-55-y-116)"
+    },
+    {
+      "id": 106,
+      "prompt": "¿Cuál de los siguientes derechos recogidos en el Capítulo Segundo del Título I de la Constitución Española NO forma parte de los Derechos Fundamentales y Libertades Públicas (Artículos 15 a 29)?",
+      "options": [
+        "Derecho a sindicarse libremente.",
+        "Derecho a la propiedad privada.",
+        "Derecho a la producción y creación literaria, artística, científica y técnica.",
+        "Derecho a elegir libremente su residencia."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 1
+      },
+      "explanation": "La propiedad privada está en el art. 33, sección segunda; la sección primera recoge derechos fundamentales y libertades públicas. [Bloque I, tema 1, § 2.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#22-derechos-fundamentales-y-libertades-públicas-artículos-1529)"
+    },
+    {
+      "id": 107,
+      "prompt": "Según el Título I, Capítulo Cuarto, “De las garantías de las libertades y derechos fundamentales” de la Constitución Española de 1978, señale la opción correcta:",
+      "options": [
+        "Los derechos y libertades reconocidos no vinculan a todas las Administraciones Públicas.",
+        "Sólo por ley orgánica podrá regularse el ejercicio de tales derechos y libertades.",
+        "Una ley orgánica regulará la institución del Defensor del Pueblo.",
+        "El reconocimiento, el respeto y la protección de los principios reconocidos en el Capítulo tercero, informará la judicialización positiva, la práctica legislativa y la actuación de los poderes públicos."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 2
+      },
+      "explanation": "El artículo 54 CE establece la regulación del Defensor del Pueblo mediante ley orgánica. [Bloque I, tema 1, § 3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#31-protección-constitucional-artículos-5354-y-811)"
+    },
+    {
+      "id": 108,
+      "prompt": "Señale la respuesta INCORRECTA de acuerdo con el Título II, artículo 62 de la Constitución Española de 1978. Corresponde al Rey:",
+      "options": [
+        "Convocar a referéndum en los casos previstos en la Constitución, previa autorización de las Cortes Generales.",
+        "Convocar y disolver las Cortes Generales y convocar elecciones en los términos previstos en la Constitución.",
+        "Proponer el candidato a Presidente de Gobierno y, en su caso, nombrarlo, así como poner fin a sus funciones en los términos previstos en la Constitución.",
+        "Nombrar y separar a los miembros del Gobierno, a propuesta de su Presidente."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 3
+      },
+      "explanation": "El referéndum consultivo exige autorización previa del Congreso (art. 92 CE), no de las Cortes Generales en conjunto. [Bloque I, tema 1, § 5.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#52-funciones-constitucionales-del-rey-artículos-62-y-63)"
+    },
+    {
+      "id": 109,
+      "prompt": "En la Constitución Española de 1978, en relación con la sucesión al trono se prefiere siempre:",
+      "options": [
+        "En la misma línea, el grado más lejano al más próximo.",
+        "En el mismo grado, la línea anterior a las posteriores.",
+        "En la misma línea, el grado más próximo al más remoto.",
+        "En el mismo grado, la línea posterior a las anteriores."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 1
+      },
+      "explanation": "El art. 57.1 CE establece orden de primogenitura y representación; dentro de una línea se prefiere el grado próximo. [Bloque I, tema 1, § 5.3.1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#531-orden-de-sucesión-artículo-571)"
+    },
+    {
+      "id": 110,
+      "prompt": "Indique cuál de los siguientes principios se garantiza en el artículo 9 de la Constitución Española de 1978:",
+      "options": [
+        "La retroactividad de disposiciones sancionadoras no favorables o restrictivas de derechos individuales.",
+        "La retroactividad de disposiciones sancionadoras favorables.",
+        "La interdicción de la arbitrariedad de los poderes públicos.",
+        "La irretroactividad de disposiciones sancionadoras favorables o restrictivas de derechos colectivos."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 2
+      },
+      "explanation": "El art. 9.3 garantiza la interdicción de la arbitrariedad de poderes públicos junto con legalidad, jerarquía, publicidad y seguridad jurídica. [Bloque I, tema 1, § 1.5](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#15-principios-constitucionales-del-título-preliminar-artículos-19)"
+    },
+    {
+      "id": 111,
+      "prompt": "¿Cuántas veces se ha reformado la Constitución Española de 1978 desde su aprobación?",
+      "options": [
+        "Una vez.",
+        "Dos veces.",
+        "Tres veces.",
+        "Cuatro veces."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 1
+      },
+      "explanation": "La Constitución se ha reformado en 1992 (13.2), 2011 (135), 2024 (49) y 2026 (69.3). [Bloque I, tema 1, § 1](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#1-la-constitución-española-de-1978)"
+    },
+    {
+      "id": 112,
+      "prompt": "Según el artículo 55 de la Constitución Española de 1978, cuando se acuerde declarado el estado de excepción, ¿qué derecho reconocido podrá ser suspendido?",
+      "options": [
+        "A comunicar o recibir libremente información veraz por cualquier medio de difusión.",
+        "A la libertad de cátedra.",
+        "A sindicarse libremente.",
+        "A participar en los asuntos públicos."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 2
+      },
+      "explanation": "El art. 55.1 incluye el art. 20.1.d entre los preceptos que pueden suspenderse en excepción o sitio. [Bloque I, tema 1, § 4.2](../bloque-01-organizacion-del-estado-y-administracion-electronica/tema-01.md#42-derechos-susceptibles-de-suspensión-general-artículo-551)"
+    }
+  ]
+}

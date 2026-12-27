@@ -1,26 +1,18 @@
 """Generar y verificar únicamente el PDF de Tests y sus solucionarios."""
 from .motor_markdown import ROOT, entrada_anexo, guardar, navegador, open_pdf, opciones, pandoc, pdf_bytes
-from .validar_tests import inventario, leer_cuestionario
+from .validar_tests import leer_tests
+from .cuestionarios import cuestionario_markdown, solucionario_markdown, anexo_markdown
 
 TEST_BLOCK = "Tests"
 NOMBRE = "Tests-TAI-2026.pdf"
 
 
-def test_parts(path, identidad, *, anexo):
-    """Validar y separar las dos partes usando el encabezado fuera de cercas de código."""
-    source = path.read_text(encoding="utf-8")
-    try:
-        separator, preguntas, _ = leer_cuestionario(path.name, source, identidad=identidad, anexo=anexo)
-    except ValueError as exc:
-        raise RuntimeError(f"{path}: {exc}") from exc
-    lines = source.splitlines(keepends=True)
-    title = identidad[0].removeprefix("# ")
-    code = title.split(". ", 1)[0]
-    group = identidad[1][2:-2]
-    questionnaire = "".join(lines[:separator])
-    answer = "".join(lines[separator + 1:])
-    solution = "# Solucionario — " + code + "\n\n" + answer.strip() + "\n"
-    return title, code, group, questionnaire.rstrip() + "\n", solution, len(preguntas)
+def test_parts(documento, bloque):
+    """Generar cuestionario y tabla de claves desde el único JSON."""
+    code = "Test " + documento["id"]
+    title = f"{code}. {documento['title']}"
+    return (title, code, bloque, cuestionario_markdown(documento, bloque=bloque),
+            solucionario_markdown(documento), len(documento["questions"]))
 
 
 def comprobar_entradas(doc, items):
@@ -34,16 +26,10 @@ def comprobar_entradas(doc, items):
 
 def main():
     args = opciones(__doc__)
-    inventory = inventario(ROOT)
-    tests = [path for path, _ in inventory]
-    test_documents = []
-    anexos = []
-    for path, identity in inventory:
-        anexo = path.parent / "explicaciones" / path.name
-        partes = test_parts(path, identity, anexo=anexo)
-        test_documents.append((path, partes))
-        anexos.append((partes[1], partes[2], anexo, partes[5]))
-    with navegador(args.chromium, tests) as (page, origin, css):
+    documentos = leer_tests(ROOT)
+    test_documents = [(ruta, test_parts(documento, bloque)) for ruta, bloque, documento in documentos]
+    fuentes = {ruta: partes[3] for ruta, partes in test_documents}
+    with navegador(args.chromium, list(fuentes), fuentes=fuentes) as (page, origin, css):
         items = []
         for path, (title, code, test_group, questionnaire, solution, cantidad) in test_documents:
             for is_solution, source in ((False, questionnaire), (True, solution)):
@@ -67,11 +53,13 @@ def main():
                     test_code=code, header=code + (" | Solucionario" if is_solution else " | Cuestionario")))
                 print(f"{path.relative_to(ROOT)} | {label}: {pages} páginas", flush=True)
 
-        for code, test_group, anexo, cantidad in anexos:
-            item = entrada_anexo(page, origin, css, anexo, code, cantidad)
-            item["bloque_ribete"] = test_group
+        for ruta, bloque, documento in documentos:
+            code = "Test " + documento["id"]
+            item = entrada_anexo(page, origin, css, ruta, code, len(documento["questions"]),
+                                 anexo_markdown(ruta, documento))
+            item["bloque_ribete"] = bloque
             items.append(item)
-        guardar(page, origin, css, args, TEST_BLOCK, NOMBRE, items, 2 * len(tests) + len(anexos),
+        guardar(page, origin, css, args, TEST_BLOCK, NOMBRE, items, 3 * len(documentos),
                 comprobar_entradas=comprobar_entradas)
 
 

@@ -21,7 +21,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Validar las fuentes de los cinco volúmenes
+      - name: Validar Apuntes Markdown y fuentes JSON del material
         run: python -m scripts.pdf.validar_fuentes
 
   exportar:

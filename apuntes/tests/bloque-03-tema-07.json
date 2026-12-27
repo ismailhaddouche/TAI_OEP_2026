@@ -1,0 +1,1440 @@
+{
+  "id": "III.7",
+  "title": "Aplicaciones web. Desarrollo web front-end y en servidor, multiplataforma y multidispositivo. Lenguajes: HTML, XML y sus derivaciones. Navegadores y lenguajes de programación web. Lenguajes de script.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "Un encabezado debe desplazarse normalmente hasta alcanzar el umbral `top`, quedar adherido y no salir de los límites establecidos por su bloque contenedor. Seleccione el valor de `position` apropiado.",
+      "options": [
+        "`absolute`",
+        "`fixed`",
+        "`sticky`",
+        "`static`"
+      ],
+      "answer": "C",
+      "explanation": "`position: sticky` mantiene la caja en el flujo normal y ajusta su desplazamiento al alcanzar el umbral declarado, como `top`. El desplazamiento se limita al espacio de su bloque contenedor. [W3C, CSS Positioned Layout](https://www.w3.org/TR/css-position-3/) · [Bloque III, tema 7, § 4.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#42-posicionamiento)."
+    },
+    {
+      "id": 2,
+      "prompt": "¿Qué comando del compilador de TypeScript transforma fuentes TypeScript a JavaScript?",
+      "options": [
+        "`eslint`",
+        "`node-gyp`",
+        "`npm init`",
+        "`tsc`"
+      ],
+      "answer": "D",
+      "explanation": "`tsc` es el compilador de TypeScript. Puede comprobar tipos y emitir JavaScript al compilar un archivo o un proyecto según su configuración. [TypeScript, opciones del compilador](https://www.typescriptlang.org/docs/handbook/compiler-options.html) · [Bloque III, tema 7, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#101-entornos-y-lenguajes)."
+    },
+    {
+      "id": 3,
+      "prompt": "En un esquema XSD solo se permiten valores expresamente enumerados. Indique la faceta que permite declarar cada uno como un valor individual, en lugar de describirlos mediante una expresión regular.",
+      "options": [
+        "`xs:pattern`",
+        "`xs:whiteSpace`",
+        "`xs:enumeration`",
+        "`xs:totalDigits`"
+      ],
+      "answer": "C",
+      "explanation": "`xs:enumeration` restringe los valores admitidos a los que se enumeran en el tipo derivado. Cada elemento de faceta aporta uno de esos valores. [W3C, XML Schema 1.0, tipos de datos](https://www.w3.org/TR/xmlschema-2/) · [Bloque III, tema 7, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#62-xsd-tipos-restricciones-y-estructura)."
+    },
+    {
+      "id": 4,
+      "prompt": "Se quiere recorrer un objeto JavaScript como una lista de pares `[clave, valor]`, considerando solo sus propiedades propias enumerables con claves de cadena. La operación adecuada es:",
+      "options": [
+        "`Object.keys()`",
+        "`Object.values()`",
+        "`Object.entries()`",
+        "`Object.assign()`"
+      ],
+      "answer": "C",
+      "explanation": "`Object.entries(objeto)` devuelve pares `[clave, valor]` por cada propiedad propia y enumerable con clave de cadena. Omite las propiedades heredadas y las que tienen clave simbólica. [ECMA-262, especificación de ECMAScript](https://tc39.es/ecma262/) · [Bloque III, tema 7, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#93-funciones-objetos-y-arrays)."
+    },
+    {
+      "id": 5,
+      "prompt": "De varias promesas de entrada, la primera en completarse se rechaza. Interesa obtener el valor de la primera que se cumpla, sin fallar mientras aún pueda cumplirse alguna. Seleccione el método.",
+      "options": [
+        "`Promise.race()`",
+        "`Promise.all()`",
+        "`Promise.allSettled()`",
+        "`Promise.any()`"
+      ],
+      "answer": "D",
+      "explanation": "`Promise.any()` espera el primer cumplimiento. Rechaza con `AggregateError` si todas las promesas rechazan o el iterable está vacío. En el enunciado, `Promise.race()` rechazaría al terminar la primera promesa. [ECMA-262, especificación de ECMAScript](https://tc39.es/ecma262/) · [Bloque III, tema 7, § 9.5](../bloque-03-desarrollo-de-sistemas/tema-07.md#95-scripts-y-asincronía)."
+    },
+    {
+      "id": 6,
+      "prompt": "Una imagen se agrupa en un elemento `figure` y debe tener un texto que actúe como su leyenda. El elemento que representa esa leyenda es:",
+      "options": [
+        "`summary`",
+        "`legend`",
+        "`caption`",
+        "`figcaption`"
+      ],
+      "answer": "D",
+      "explanation": "`figcaption` proporciona una leyenda para el contenido del `figure` al que pertenece. Se coloca como primer o último hijo de esa figura. [HTML Living Standard, figure y figcaption](https://html.spec.whatwg.org/multipage/grouping-content.html#the-figcaption-element) · [Bloque III, tema 7, § 2.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#23-enlaces-imágenes-y-multimedia)."
+    },
+    {
+      "id": 7,
+      "prompt": "¿Qué atributo XSD permite texto intercalado con elementos en un tipo complejo según su modelo de contenido?",
+      "options": [
+        "`abstract=\"true\"`",
+        "`mixed=\"true\"`",
+        "`use=\"required\"`",
+        "`nillable=\"true\"`"
+      ],
+      "answer": "B",
+      "explanation": "`mixed=\"true\"` permite que un tipo complejo contenga texto intercalado con elementos. Los elementos siguen sujetos al compositor y a las ocurrencias declaradas. [W3C, XML Schema 1.0, estructuras](https://www.w3.org/TR/xmlschema-1/) · [Bloque III, tema 7, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#63-namespaces-reutilización-e-identidad)."
+    },
+    {
+      "id": 8,
+      "prompt": "¿Qué compositor XSD 1.0 permite elementos en cualquier orden, sujeto a las restricciones de ocurrencia de esa versión?",
+      "options": [
+        "`xs:restriction`",
+        "`xs:all`",
+        "`xs:sequence`",
+        "`xs:choice`"
+      ],
+      "answer": "B",
+      "explanation": "En XSD 1.0, `xs:all` permite que sus elementos se presenten en cualquier orden. Dentro de ese grupo, cada elemento declarado puede aparecer como máximo una vez. [W3C, XML Schema 1.0, estructuras](https://www.w3.org/TR/xmlschema-1/) · [Bloque III, tema 7, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#62-xsd-tipos-restricciones-y-estructura)."
+    },
+    {
+      "id": 9,
+      "prompt": "En un documento XML se necesita incluir texto con caracteres de marcado ordinarios, sin que estos se interpreten como marcado. Señale la construcción apropiada.",
+      "options": [
+        "DOCTYPE.",
+        "ATTLIST.",
+        "CDATA.",
+        "NAMESPACE."
+      ],
+      "answer": "C",
+      "explanation": "Una sección `CDATA` indica que su contenido se interpreta como texto. Dentro de ella, caracteres como `<` y `&` pueden aparecer literalmente y el delimitador de cierre `]]>` termina la sección. [W3C, XML 1.0](https://www.w3.org/TR/xml/) · [Bloque III, tema 7, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#51-estructura-y-buena-formación) · [Bloque III, tema 7, § 5.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#52-entidades-y-espacios-de-nombres)."
+    },
+    {
+      "id": 10,
+      "prompt": "Una expresión XPath 1.0 debe transformar la cadena «  uno   dos  » en «uno dos», eliminando espacios en los extremos y reduciendo los consecutivos. Indique la función adecuada.",
+      "options": [
+        "`substring()`",
+        "`concat()`",
+        "`normalize-space()`",
+        "`translate()`"
+      ],
+      "answer": "C",
+      "explanation": "`normalize-space()` retira los espacios en blanco de los extremos y reduce cada secuencia interna de espacios en blanco reconocidos por XML a un espacio. En el ejemplo devuelve «uno dos». [W3C, XPath 1.0](https://www.w3.org/TR/xpath-10/) · [Bloque III, tema 7, § 7.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#72-ejes-y-funciones)."
+    },
+    {
+      "id": 11,
+      "prompt": "Para marcar semánticamente el contenido dominante del cuerpo de una página, excluyendo cabeceras y pies generales, se utiliza el elemento HTML:",
+      "options": [
+        "`main`",
+        "`header`",
+        "`section`",
+        "`footer`"
+      ],
+      "answer": "A",
+      "explanation": "`main` representa el contenido dominante del documento. Los elementos comunes de sitio, como una navegación o un pie generales, quedan normalmente fuera de ese contenido. [HTML Living Standard, main](https://html.spec.whatwg.org/multipage/grouping-content.html#the-main-element) · [Bloque III, tema 7, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#22-atributos-semántica-y-texto)."
+    },
+    {
+      "id": 12,
+      "prompt": "Un documento XML declara en su DTD un atributo cuyos valores no se pueden repetir en el mismo documento. Seleccione el tipo usado como identificador.",
+      "options": [
+        "`CDATA`",
+        "`IDREF`",
+        "`NMTOKENS`",
+        "`ID`"
+      ],
+      "answer": "D",
+      "explanation": "Un atributo DTD de tipo `ID` identifica un elemento. El mismo valor de identificador no puede repetirse en otro atributo de tipo `ID` del documento. [W3C, XML 1.0](https://www.w3.org/TR/xml/) · [Bloque III, tema 7, § 6.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#61-dtd)."
+    },
+    {
+      "id": 13,
+      "prompt": "El array `datos` debe conservar su identidad, pero hay que reemplazar dos elementos consecutivos a partir de un índice. Seleccione el método que cambia el array original.",
+      "options": [
+        "`splice()`",
+        "`map()`",
+        "`concat()`",
+        "`slice()`"
+      ],
+      "answer": "A",
+      "explanation": "`splice()` modifica el array original, eliminando e insertando elementos desde el índice indicado. El objeto array conserva su identidad y el método devuelve los elementos retirados. [ECMA-262, especificación de ECMAScript](https://tc39.es/ecma262/) · [Bloque III, tema 7, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#93-funciones-objetos-y-arrays)."
+    },
+    {
+      "id": 14,
+      "prompt": "En una DTD se ha declarado el elemento `expediente` y falta especificar que admite un atributo `id`. Para incorporar esa declaración de atributos se utiliza:",
+      "options": [
+        "`ENTITY`",
+        "`ATTLIST`",
+        "`NOTATION`",
+        "`ELEMENT`"
+      ],
+      "answer": "B",
+      "explanation": "La declaración `ATTLIST` asocia atributos a un tipo de elemento y puede indicar para cada uno su tipo, valor por defecto u obligatoriedad. [W3C, XML 1.0](https://www.w3.org/TR/xml/) · [Bloque III, tema 7, § 6.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#61-dtd)."
+    },
+    {
+      "id": 15,
+      "prompt": "Una aplicación web necesita interceptar determinadas peticiones de red dentro de su ámbito y decidir por programa cuándo servir recursos almacenados en caché. Indique el componente que ofrece esa capacidad.",
+      "options": [
+        "WebSocket.",
+        "CSSOM.",
+        "Service Worker.",
+        "Dedicated Worker."
+      ],
+      "answer": "C",
+      "explanation": "Un Service Worker puede responder a eventos `fetch` de clientes que controla. Su manejador decide si devuelve una respuesta de la caché, solicita un recurso a la red o combina ambas estrategias. [W3C, Service Workers](https://www.w3.org/TR/service-workers/) · [Bloque III, tema 7, § 9.6](../bloque-03-desarrollo-de-sistemas/tema-07.md#96-ajax-y-apis-del-navegador)."
+    },
+    {
+      "id": 16,
+      "prompt": "Una cuadrícula CSS debe declarar tres columnas explícitas de tamaños definidos. Seleccione la propiedad que permite especificar esas pistas.",
+      "options": [
+        "`grid-template-columns`",
+        "`justify-items`",
+        "`grid-auto-flow`",
+        "`grid-column-end`"
+      ],
+      "answer": "A",
+      "explanation": "`grid-template-columns` define las pistas de columna explícitas. Se pueden indicar uno a uno sus tamaños o usar `repeat()` cuando el patrón se repite. [W3C, CSS Grid](https://www.w3.org/TR/css-grid-1/) · [Bloque III, tema 7, § 4.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#43-flexbox-y-grid)."
+    },
+    {
+      "id": 17,
+      "prompt": "¿Qué extensión PHP permite acceder a MySQL mediante una interfaz procedural u orientada a objetos?",
+      "options": [
+        "OpenSSL.",
+        "MySQLi.",
+        "DOM.",
+        "PDO_PGSQL."
+      ],
+      "answer": "B",
+      "explanation": "MySQLi es la extensión PHP para acceder a MySQL que ofrece interfaces de programación procedural y orientada a objetos. Ambas operan sobre el mismo mecanismo de conexión y resultados. [Manual de PHP, extensión MySQLi](https://www.php.net/manual/es/book.mysqli.php) · [Bloque III, tema 7, § 10.4](../bloque-03-desarrollo-de-sistemas/tema-07.md#104-clases-acceso-a-datos-e-infraestructura-php)."
+    },
+    {
+      "id": 18,
+      "prompt": "Se desea ofrecer sugerencias en un campo `input`, sin sustituir el campo por una lista de selección. Para vincularlas mediante el atributo `list` se utiliza:",
+      "options": [
+        "`optgroup`",
+        "`select`",
+        "`output`",
+        "`datalist`"
+      ],
+      "answer": "D",
+      "explanation": "`datalist` contiene las opciones que se sugieren al escribir. El atributo `list` del `input` apunta al `id` de ese `datalist` y el campo sigue admitiendo texto conforme a sus reglas. [HTML Living Standard, input](https://html.spec.whatwg.org/multipage/input.html) · [Bloque III, tema 7, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-07.md#25-formularios)."
+    },
+    {
+      "id": 19,
+      "prompt": "¿Qué motor de JavaScript utiliza habitualmente Chromium?",
+      "options": [
+        "V8.",
+        "JavaScriptCore.",
+        "Gecko.",
+        "SpiderMonkey."
+      ],
+      "answer": "A",
+      "explanation": "Chromium emplea V8 para ejecutar JavaScript. Blink desempeña el papel de motor de renderizado, que es distinto del de interpretar o compilar el lenguaje. [Proyecto V8, documentación](https://v8.dev/) · [Bloque III, tema 7, § 9.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#91-navegadores-y-motores)."
+    },
+    {
+      "id": 20,
+      "prompt": "En un manejador de eventos no pasivo, ¿qué método de `Event` cancela la acción predeterminada de un evento cancelable?",
+      "options": [
+        "`stopImmediatePropagation()`",
+        "`dispatchEvent()`",
+        "`stopPropagation()`",
+        "`preventDefault()`"
+      ],
+      "answer": "D",
+      "explanation": "`preventDefault()` solicita que no se realice la acción predeterminada asociada a un evento cancelable. Para que surta efecto, el manejador que lo invoca no puede ser pasivo. [WHATWG, DOM Standard](https://dom.spec.whatwg.org/) · [Bloque III, tema 7, § 9.4](../bloque-03-desarrollo-de-sistemas/tema-07.md#94-dom-y-eventos)."
+    },
+    {
+      "id": 21,
+      "prompt": "¿Qué organismo mantiene HTML Living Standard?",
+      "options": [
+        "OMG.",
+        "ECMA International.",
+        "IETF.",
+        "WHATWG."
+      ],
+      "answer": "D",
+      "explanation": "WHATWG mantiene HTML como Living Standard. La especificación evoluciona continuamente e incluye tanto el marcado como normas de comportamiento de los navegadores. [WHATWG, HTML Living Standard](https://html.spec.whatwg.org/) · [Bloque III, tema 7, § 2.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#21-documento-html) · [Bloque III, tema 7, § 9.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#91-navegadores-y-motores)."
+    },
+    {
+      "id": 22,
+      "prompt": "¿Qué norma especifica el lenguaje ECMAScript?",
+      "options": [
+        "ECMA-262.",
+        "ECMA-376.",
+        "ECMA-335.",
+        "ECMA-404."
+      ],
+      "answer": "A",
+      "explanation": "ECMA-262 especifica la sintaxis, los tipos y la semántica del lenguaje ECMAScript. Las API del navegador, como el DOM, se especifican en documentos aparte. [ECMA-262, especificación de ECMAScript](https://tc39.es/ecma262/) · [Bloque III, tema 7, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#92-ecmascript-y-sintaxis)."
+    },
+    {
+      "id": 23,
+      "prompt": "¿En qué estado de XMLHttpRequest están disponibles por primera vez el estado HTTP y las cabeceras de la respuesta?",
+      "options": [
+        "4 (DONE).",
+        "3 (LOADING).",
+        "2 (HEADERS_RECEIVED).",
+        "1 (OPENED)."
+      ],
+      "answer": "C",
+      "explanation": "`HEADERS_RECEIVED` es el estado 2 de `XMLHttpRequest`. Se alcanza una vez recibidas las cabeceras de la respuesta, cuando ya están disponibles el estado HTTP y dichas cabeceras. [WHATWG, XMLHttpRequest Standard](https://xhr.spec.whatwg.org/) · [Bloque III, tema 7, § 9.6](../bloque-03-desarrollo-de-sistemas/tema-07.md#96-ajax-y-apis-del-navegador)."
+    },
+    {
+      "id": 24,
+      "prompt": "¿Qué especificación describe los selectores CSS de nivel 4?",
+      "options": [
+        "CSS Box Model Level 3.",
+        "Media Queries Level 4.",
+        "CSS Grid Layout Level 1.",
+        "Selectors Level 4."
+      ],
+      "answer": "D",
+      "explanation": "Selectors Level 4 especifica la sintaxis y el significado de selectores HTML y XML, incluidos combinadores, pseudoclases y mecanismos como `:where()` y `:has()`. [W3C, Selectors Level 4](https://www.w3.org/TR/selectors-4/) · [Bloque III, tema 7, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#32-selectores) · [Bloque III, tema 7, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#33-pseudoclases-y-pseudoelementos)."
+    },
+    {
+      "id": 25,
+      "prompt": "¿Qué declaración activa el modo estándar en un documento HTML moderno sin referenciar una DTD?",
+      "options": [
+        "`<?html version=\"5\"?>`",
+        "`<meta http-equiv=\"doctype\">`",
+        "`<!DOCTYPE html>`",
+        "`<!DOCTYPE XML>`"
+      ],
+      "answer": "C",
+      "explanation": "`<!DOCTYPE html>` es el preámbulo del HTML actual que indica al navegador el modo sin peculiaridades. Su forma abreviada no incluye referencias a una DTD. [HTML Living Standard, doctype](https://html.spec.whatwg.org/multipage/syntax.html#the-doctype) · [Bloque III, tema 7, § 2.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#21-documento-html)."
+    },
+    {
+      "id": 26,
+      "prompt": "En JavaScript, `contador` puede contener cero, que es un valor válido. Se necesita elegir un valor alternativo solo si contiene `null` o `undefined`. Seleccione el operador apropiado.",
+      "options": [
+        "`?:`",
+        "`??`",
+        "`?.`",
+        "`===`"
+      ],
+      "answer": "B",
+      "explanation": "`contador ?? alternativa` usa la alternativa solo si `contador` es `null` o `undefined`. Si vale cero, el resultado es cero. [ECMA-262, especificación de ECMAScript](https://tc39.es/ecma262/) · [Bloque III, tema 7, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#92-ecmascript-y-sintaxis)."
+    },
+    {
+      "id": 27,
+      "prompt": "En un esquema XSD se permite que el atributo `porcentaje` tenga valores inferiores a 100, sin admitir el propio 100. Seleccione la faceta que fija el límite superior con exclusión del extremo.",
+      "options": [
+        "`xs:maxLength`",
+        "`xs:maxInclusive`",
+        "`xs:minExclusive`",
+        "`xs:maxExclusive`"
+      ],
+      "answer": "D",
+      "explanation": "`xs:maxExclusive` exige un valor estrictamente inferior al límite indicado. El valor del límite queda excluido incluso aunque se satisfagan las demás restricciones. [W3C, XML Schema 1.0, tipos de datos](https://www.w3.org/TR/xmlschema-2/) · [Bloque III, tema 7, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#62-xsd-tipos-restricciones-y-estructura)."
+    },
+    {
+      "id": 28,
+      "prompt": "Se escribe un selector para los elementos `li` que son hijos directos de `ul`, sin incluir los que están más abajo en el árbol. Indique el combinador que debe ir entre ambos selectores.",
+      "options": [
+        "`+`",
+        "`~`",
+        "Espacio en blanco",
+        "`>`"
+      ],
+      "answer": "D",
+      "explanation": "El combinador `>` exige que el elemento de la derecha sea hijo directo del de la izquierda. Así, `ul > li` excluye los `li` situados más abajo de ese `ul`. [W3C, Selectors Level 4](https://www.w3.org/TR/selectors-4/) · [Bloque III, tema 7, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#32-selectores)."
+    },
+    {
+      "id": 29,
+      "prompt": "Una página debe asociar un archivo de subtítulos a un vídeo. El elemento HTML destinado a incorporar ese tipo de pista temporizada es:",
+      "options": [
+        "`caption`",
+        "`picture`",
+        "`source`",
+        "`track`"
+      ],
+      "answer": "D",
+      "explanation": "`track` asocia al vídeo un archivo de datos temporizados. Su atributo `kind` permite indicar si la pista aporta subtítulos, transcripción u otro tipo de contenido. [HTML Living Standard, track](https://html.spec.whatwg.org/multipage/media.html#the-track-element) · [Bloque III, tema 7, § 2.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#23-enlaces-imágenes-y-multimedia)."
+    },
+    {
+      "id": 30,
+      "prompt": "¿Qué versión de XPath incorporó tanto mapas como arrays a su modelo de datos?",
+      "options": [
+        "XPath 3.0.",
+        "XPath 2.0.",
+        "XPath 1.0.",
+        "XPath 3.1."
+      ],
+      "answer": "D",
+      "explanation": "XPath 3.1 trabaja con el modelo de datos XDM 3.1, que incluye mapas y arrays. Las expresiones pueden crear y consultar ambas estructuras. [W3C, XPath 3.1](https://www.w3.org/TR/xpath-31/) · [Bloque III, tema 7, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#71-expresiones-y-selección) · [Bloque III, tema 7, § 8.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#82-xquery-y-procesamiento)."
+    },
+    {
+      "id": 31,
+      "prompt": "Dentro del ámbito de una restricción de identidad XSD, todos los campos seleccionados para la identificación deben estar presentes y sus valores combinados deben ser únicos. Señale la restricción que exige ambas condiciones.",
+      "options": [
+        "`xs:assert`",
+        "`xs:key`",
+        "`xs:unique`",
+        "`xs:keyref`"
+      ],
+      "answer": "B",
+      "explanation": "`xs:key` exige que estén presentes los valores de todos los campos de identificación para los elementos seleccionados. Sus combinaciones deben ser únicas dentro del ámbito de la restricción. [W3C, XML Schema 1.0, estructuras](https://www.w3.org/TR/xmlschema-1/) · [Bloque III, tema 7, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#63-namespaces-reutilización-e-identidad)."
+    },
+    {
+      "id": 32,
+      "prompt": "En un grupo XSD se declaran varias partículas alternativas. Cada ocurrencia del grupo admite una de ellas, en lugar de exigir la secuencia completa. Seleccione el compositor.",
+      "options": [
+        "`xs:sequence`",
+        "`xs:all`",
+        "`xs:choice`",
+        "`xs:complexContent`"
+      ],
+      "answer": "C",
+      "explanation": "`xs:choice` permite elegir una de las partículas del grupo en cada ocurrencia. Si el grupo admite repetirse, la elección puede variar entre ocurrencias. [W3C, XML Schema 1.0, estructuras](https://www.w3.org/TR/xmlschema-1/) · [Bloque III, tema 7, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#62-xsd-tipos-restricciones-y-estructura)."
+    },
+    {
+      "id": 33,
+      "prompt": "Desde un nodo de contexto interesa seleccionar todos sus hermanos posteriores, pero no los posteriores que tengan otro padre. Seleccione el eje XPath adecuado.",
+      "options": [
+        "`following`",
+        "`descendant`",
+        "`following-sibling`",
+        "`preceding-sibling`"
+      ],
+      "answer": "C",
+      "explanation": "El eje `following-sibling` recorre los nodos siguientes que comparten padre con el nodo de contexto. Así excluye los nodos posteriores que pertenecen a otros subárboles. [W3C, XPath 1.0](https://www.w3.org/TR/xpath-10/) · [Bloque III, tema 7, § 7.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#72-ejes-y-funciones)."
+    },
+    {
+      "id": 34,
+      "prompt": "¿Qué regla CSS define etapas de una animación mediante fotogramas clave?",
+      "options": [
+        "`@media`",
+        "`@supports`",
+        "`@page`",
+        "`@keyframes`"
+      ],
+      "answer": "D",
+      "explanation": "`@keyframes` define el estado de las propiedades CSS en etapas concretas de una animación. Las etapas se pueden identificar mediante porcentajes o mediante `from` y `to`. [W3C, CSS Animations](https://www.w3.org/TR/css-animations-1/) · [Bloque III, tema 7, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-07.md#44-responsive-y-animación)."
+    },
+    {
+      "id": 35,
+      "prompt": "Los elementos de un contenedor flexible deben poder pasar a otra línea si no caben, en vez de mantenerse necesariamente en una sola. La propiedad que controla esta posibilidad es:",
+      "options": [
+        "`flex-wrap`",
+        "`align-items`",
+        "`flex-basis`",
+        "`flex-grow`"
+      ],
+      "answer": "A",
+      "explanation": "`flex-wrap` determina si una caja flexible usa una sola línea o puede crear otras. El valor `wrap` permite pasar los elementos a otra línea si no caben. [W3C, CSS Flexbox](https://www.w3.org/TR/css-flexbox-1/) · [Bloque III, tema 7, § 4.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#43-flexbox-y-grid)."
+    },
+    {
+      "id": 36,
+      "prompt": "Dos scripts clásicos externos se declaran en un documento HTML. Se quiere que se descarguen sin detener el análisis, y que se ejecuten después de este, respetando su orden. Indique el atributo apropiado.",
+      "options": [
+        "`defer`",
+        "`nomodule`",
+        "`crossorigin`",
+        "`async`"
+      ],
+      "answer": "A",
+      "explanation": "En scripts clásicos externos, `defer` permite descargar los archivos mientras se analiza HTML. Los scripts se ejecutan después del análisis en el orden de su declaración. [HTML Living Standard, script](https://html.spec.whatwg.org/multipage/scripting.html#the-script-element) · [Bloque III, tema 7, § 9.5](../bloque-03-desarrollo-de-sistemas/tema-07.md#95-scripts-y-asincronía)."
+    },
+    {
+      "id": 37,
+      "prompt": "Junto a cada aviso se quiere generar un icono mediante CSS antes de su contenido, sin modificar el HTML. Seleccione el pseudoelemento.",
+      "options": [
+        "`:first-child`",
+        "`:root`",
+        "`::before`",
+        "`::selection`"
+      ],
+      "answer": "C",
+      "explanation": "`::before` crea una caja generada antes del contenido del elemento. La propiedad `content` puede proporcionar el texto o el icono que aparecerá en ella. [W3C, CSS Pseudo-Elements](https://www.w3.org/TR/css-pseudo-4/#generated-content) · [Bloque III, tema 7, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#33-pseudoclases-y-pseudoelementos)."
+    },
+    {
+      "id": 38,
+      "prompt": "¿Qué indicador DTD establece que un atributo debe aparecer necesariamente?",
+      "options": [
+        "`#IMPLIED`",
+        "`#REQUIRED`",
+        "`#PCDATA`",
+        "`#FIXED`"
+      ],
+      "answer": "B",
+      "explanation": "`#REQUIRED` indica en una declaración DTD que el atributo debe estar presente en cada elemento de ese tipo. Su omisión infringe la validez respecto a la DTD. [W3C, XML 1.0](https://www.w3.org/TR/xml/) · [Bloque III, tema 7, § 6.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#61-dtd)."
+    },
+    {
+      "id": 39,
+      "prompt": "¿Qué versión de XML Schema incorporó aserciones mediante xs:assert?",
+      "options": [
+        "DTD 1.0.",
+        "XSD 1.0.",
+        "XML 1.0.",
+        "XSD 1.1."
+      ],
+      "answer": "D",
+      "explanation": "XSD 1.1 incorpora `xs:assert` para evaluar condiciones sobre instancias de un tipo complejo. La condición se expresa mediante una expresión XPath. [W3C, XML Schema 1.1, estructuras](https://www.w3.org/TR/xmlschema11-1/) · [Bloque III, tema 7, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#62-xsd-tipos-restricciones-y-estructura)."
+    },
+    {
+      "id": 40,
+      "prompt": "En CSS se quiere que una propiedad tome explícitamente el valor calculado del padre, incluso si por defecto esa propiedad no se hereda. El valor global que lo fuerza es:",
+      "options": [
+        "`initial`",
+        "`inherit`",
+        "`revert-layer`",
+        "`revert`"
+      ],
+      "answer": "B",
+      "explanation": "`inherit` asigna a una propiedad el valor calculado de esa propiedad en el padre. Tiene efecto incluso si la propiedad normalmente no se hereda. [W3C, CSS Cascading and Inheritance Level 5](https://www.w3.org/TR/css-cascade-5/) · [Bloque III, tema 7, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-07.md#34-cascada-especificidad-y-herencia)."
+    },
+    {
+      "id": 41,
+      "prompt": "Un botón HTML debe guardar el identificador de un expediente, accesible después mediante `elemento.dataset` desde JavaScript. Seleccione la familia de atributos globales adecuada para declarar ese dato personalizado.",
+      "options": [
+        "`itemprop`",
+        "`data-*`",
+        "`contenteditable`",
+        "`aria-*`"
+      ],
+      "answer": "B",
+      "explanation": "Un atributo cuyo nombre empieza por `data-` almacena información personalizada en el elemento. Por ejemplo, `data-id` se puede leer como `elemento.dataset.id`. [HTML Living Standard, atributos data-*](https://html.spec.whatwg.org/multipage/dom.html#custom-data-attribute) · [Bloque III, tema 7, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#22-atributos-semántica-y-texto) · [Bloque III, tema 7, § 9.4](../bloque-03-desarrollo-de-sistemas/tema-07.md#94-dom-y-eventos)."
+    },
+    {
+      "id": 42,
+      "prompt": "Un proyecto PHP instala dependencias publicadas en Packagist y necesita reproducir las versiones fijadas en un fichero de bloqueo. Seleccione el gestor de paquetes indicado.",
+      "options": [
+        "pip.",
+        "Bundler.",
+        "Composer.",
+        "Yarn."
+      ],
+      "answer": "C",
+      "explanation": "Composer administra dependencias de PHP y consulta repositorios como Packagist. `composer install` utiliza `composer.lock` para instalar las versiones fijadas cuando existe el archivo. [Composer, uso básico](https://getcomposer.org/doc/01-basic-usage.md) · [Bloque III, tema 7, § 10.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#102-ecosistemas-herramientas-y-pilas) · [Bloque III, tema 7, § 10.4](../bloque-03-desarrollo-de-sistemas/tema-07.md#104-clases-acceso-a-datos-e-infraestructura-php)."
+    },
+    {
+      "id": 43,
+      "prompt": "Un servidor web necesita ejecutar un programa externo para producir la respuesta de una petición. La interfaz histórica diseñada para esa comunicación es la siguiente:",
+      "options": [
+        "DOM.",
+        "ECMAScript.",
+        "CSSOM.",
+        "CGI."
+      ],
+      "answer": "D",
+      "explanation": "Common Gateway Interface (CGI) define cómo un servidor web pasa datos de petición a un programa externo y recibe su salida para construir la respuesta. [RFC 3875, CGI](https://www.rfc-editor.org/rfc/rfc3875) · [Bloque III, tema 7, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#101-entornos-y-lenguajes)."
+    },
+    {
+      "id": 44,
+      "prompt": "En un formulario se quiere agrupar semánticamente los controles de la dirección postal. Seleccione el elemento HTML previsto para ese grupo.",
+      "options": [
+        "`fieldset`",
+        "`optgroup`",
+        "`formgroup`",
+        "`datalist`"
+      ],
+      "answer": "A",
+      "explanation": "`fieldset` agrupa semánticamente controles relacionados de un formulario. Se puede usar `legend` para dar un nombre al grupo, como «Dirección postal». [HTML Living Standard, fieldset](https://html.spec.whatwg.org/multipage/form-elements.html#the-fieldset-element) · [Bloque III, tema 7, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-07.md#25-formularios)."
+    },
+    {
+      "id": 45,
+      "prompt": "¿Qué atributo reserva XML para declarar un espacio de nombres predeterminado?",
+      "options": [
+        "`xml:lang`",
+        "`targetNamespace`",
+        "`namespace`",
+        "`xmlns`"
+      ],
+      "answer": "D",
+      "explanation": "La declaración `xmlns=\"URI\"` configura el espacio de nombres predeterminado para los elementos sin prefijo comprendidos en su ámbito. [W3C, Namespaces in XML 1.0](https://www.w3.org/TR/xml-names/) · [Bloque III, tema 7, § 5.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#52-entidades-y-espacios-de-nombres)."
+    },
+    {
+      "id": 46,
+      "prompt": "¿Qué vocabulario XML del W3C se orienta a representar notación matemática?",
+      "options": [
+        "Atom.",
+        "SVG.",
+        "MathML.",
+        "WSDL."
+      ],
+      "answer": "C",
+      "explanation": "MathML define vocabulario de marcado para representar notación matemática. Puede expresar, por ejemplo, relaciones estructuradas como fracciones, potencias y raíces. [W3C, MathML](https://www.w3.org/TR/mathml-core/) · [Bloque III, tema 7, § 8.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#83-vocabularios-y-formatos)."
+    },
+    {
+      "id": 47,
+      "prompt": "¿Qué afirmación sobre un espacio de nombres predeterminado en XML es correcta?",
+      "options": [
+        "Se aplica a todos los atributos sin prefijo.",
+        "Impide declarar otros prefijos.",
+        "No se aplica automáticamente a atributos sin prefijo.",
+        "Obliga a descargar un esquema desde su URI."
+      ],
+      "answer": "C",
+      "explanation": "La declaración de espacio de nombres predeterminado se aplica a los nombres de elementos sin prefijo. Un atributo sin prefijo carece de espacio de nombres por esa declaración. [W3C, Namespaces in XML 1.0](https://www.w3.org/TR/xml-names/) · [Bloque III, tema 7, § 5.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#52-entidades-y-espacios-de-nombres)."
+    },
+    {
+      "id": 48,
+      "prompt": "¿Qué elemento HTML especifica una oportunidad de salto de línea?",
+      "options": [
+        "`br`",
+        "`hr`",
+        "`wbr`",
+        "`pre`"
+      ],
+      "answer": "C",
+      "explanation": "`wbr` indica una posición en la que el navegador puede partir una línea si necesita ajustar el texto. El salto se usa según el ancho disponible. [HTML Living Standard, wbr](https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-wbr-element) · [Bloque III, tema 7, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#22-atributos-semántica-y-texto)."
+    },
+    {
+      "id": 49,
+      "prompt": "En una fila flexible se quiere repartir el espacio a lo largo del eje principal. Indique la propiedad de Flexbox que establece la alineación en ese eje.",
+      "options": [
+        "`align-self`",
+        "`flex-wrap`",
+        "`justify-content`",
+        "`align-items`"
+      ],
+      "answer": "C",
+      "explanation": "`justify-content` distribuye y alinea los elementos a lo largo del eje principal de Flexbox. En una fila, ese eje corresponde a la dirección en que se colocan los elementos. [W3C, CSS Flexbox](https://www.w3.org/TR/css-flexbox-1/) · [Bloque III, tema 7, § 4.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#43-flexbox-y-grid)."
+    },
+    {
+      "id": 50,
+      "prompt": "¿Qué función PHP recupera la siguiente fila de un resultado MySQLi como array asociativo?",
+      "options": [
+        "`mysqli_fetch_assoc()`",
+        "`mysqli_num_rows()`",
+        "`mysqli_connect()`",
+        "`mysqli_fetch_row()`"
+      ],
+      "answer": "A",
+      "explanation": "`mysqli_fetch_assoc()` recupera la fila siguiente del resultado y devuelve un array asociativo. Los nombres de las columnas son las claves de ese array. [Manual de PHP, mysqli_fetch_assoc](https://www.php.net/manual/es/mysqli-result.fetch-assoc.php) · [Bloque III, tema 7, § 10.4](../bloque-03-desarrollo-de-sistemas/tema-07.md#104-clases-acceso-a-datos-e-infraestructura-php)."
+    },
+    {
+      "id": 51,
+      "prompt": "¿Qué pseudoclase CSS selecciona un elemento que es el primer hijo de su padre?",
+      "options": [
+        "`:first-of-type`",
+        "`:first-child`",
+        "`:only-of-type`",
+        "`:root`"
+      ],
+      "answer": "B",
+      "explanation": "`:first-child` coincide con un elemento que es el primero entre sus hermanos de tipo elemento. Un nodo de texto anterior no altera esa posición. [W3C, Selectors Level 4](https://www.w3.org/TR/selectors-4/) · [Bloque III, tema 7, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#33-pseudoclases-y-pseudoelementos)."
+    },
+    {
+      "id": 52,
+      "prompt": "Se accede a una variable declarada con `let` antes de que haya sido inicializada, dentro de su zona muerta temporal. El tipo de error en JavaScript es:",
+      "options": [
+        "`TypeError`",
+        "`SyntaxError`",
+        "`RangeError`",
+        "`ReferenceError`"
+      ],
+      "answer": "D",
+      "explanation": "Una declaración `let` ya tiene un enlace léxico en su ámbito antes de que se inicialice. Intentar leerlo en ese intervalo, llamado zona muerta temporal, produce `ReferenceError`. [ECMA-262, especificación de ECMAScript](https://tc39.es/ecma262/) · [Bloque III, tema 7, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#92-ecmascript-y-sintaxis)."
+    },
+    {
+      "id": 53,
+      "prompt": "¿Cuál de estas funciones no pertenece a la biblioteca estándar de XPath 1.0?",
+      "options": [
+        "`count()`",
+        "`sum()`",
+        "`last()`",
+        "`avg()`"
+      ],
+      "answer": "D",
+      "explanation": "XPath 1.0 proporciona funciones de agregación como `count()` y `sum()`. `avg()` no forma parte de su biblioteca estándar y está disponible en versiones posteriores. [W3C, XPath 1.0](https://www.w3.org/TR/xpath-10/) · [Bloque III, tema 7, § 7.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#72-ejes-y-funciones)."
+    },
+    {
+      "id": 54,
+      "prompt": "Una hoja CSS añade ciertas declaraciones solo si el navegador reconoce una característica. Indique la regla que expresa esa condición.",
+      "options": [
+        "`@keyframes`",
+        "`@charset`",
+        "`@import`",
+        "`@supports`"
+      ],
+      "answer": "D",
+      "explanation": "`@supports` aplica un bloque de declaraciones cuando el navegador reconoce la condición de soporte declarada. Así se pueden ofrecer reglas específicas para implementaciones que admitan cierta característica. [W3C, CSS Conditional Rules](https://www.w3.org/TR/css-conditional-3/#at-supports) · [Bloque III, tema 7, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-07.md#44-responsive-y-animación)."
+    },
+    {
+      "id": 55,
+      "prompt": "Un formulario muestra al usuario el texto «Correo», pero el servidor necesita recibir el par con la clave `contacto`. ¿Qué atributo del control establece esa clave?",
+      "options": [
+        "`name`",
+        "`class`",
+        "`id`",
+        "`title`"
+      ],
+      "answer": "A",
+      "explanation": "El atributo `name` fija la clave que se usa al construir los datos del formulario. Si el control tiene `name=\"contacto\"`, su valor se envía con esa clave aunque el texto visible sea «Correo». [HTML Living Standard, input](https://html.spec.whatwg.org/multipage/input.html) · [Bloque III, tema 7, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-07.md#25-formularios) · [Bloque III, tema 7, § 2.6](../bloque-03-desarrollo-de-sistemas/tema-07.md#26-envío-y-validación)."
+    },
+    {
+      "id": 56,
+      "prompt": "¿Qué característica es imprescindible para que un documento XML esté bien formado?",
+      "options": [
+        "Una DTD externa obligatoria.",
+        "Un esquema XSD asociado al documento.",
+        "Una declaración de codificación UTF-16.",
+        "Un único elemento documento o raíz."
+      ],
+      "answer": "D",
+      "explanation": "Un documento XML bien formado tiene exactamente un elemento documento. Los demás elementos del documento quedan dentro de él, aunque pueden existir ciertos nodos como comentarios fuera de la raíz. [W3C, XML 1.0](https://www.w3.org/TR/xml/) · [Bloque III, tema 7, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#51-estructura-y-buena-formación)."
+    },
+    {
+      "id": 57,
+      "prompt": "Un procesador XML debe notificar al manejador eventos como el inicio y cierre de elementos, sin construir obligatoriamente el árbol en memoria. Señale la API que aplica ese modelo.",
+      "options": [
+        "JAXB.",
+        "DOM.",
+        "SAX.",
+        "XPath."
+      ],
+      "answer": "C",
+      "explanation": "SAX entrega al programa eventos de análisis, como la apertura y el cierre de un elemento. El manejador puede procesarlos secuencialmente sin construir un árbol completo. [Oracle, paquetes SAX en Java SE 17](https://docs.oracle.com/en/java/javase/17/docs/api/java.xml/org/xml/sax/package-summary.html) · [Bloque III, tema 7, § 8.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#82-xquery-y-procesamiento)."
+    },
+    {
+      "id": 58,
+      "prompt": "¿Qué propiedad CSS controla el orden de apilamiento de cajas cuando resulta aplicable?",
+      "options": [
+        "`z-index`",
+        "`order`",
+        "`overflow`",
+        "`float`"
+      ],
+      "answer": "A",
+      "explanation": "`z-index` influye en el orden en que se pintan las cajas cuando resulta aplicable. La comparación entre valores tiene lugar dentro de sus contextos de apilamiento. [W3C, CSS Positioned Layout](https://www.w3.org/TR/css-position-3/) · [Bloque III, tema 7, § 4.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#42-posicionamiento)."
+    },
+    {
+      "id": 59,
+      "prompt": "Un script busca el primer elemento que coincide con el selector CSS `.aviso`. Seleccione el método del DOM que devuelve esa coincidencia individual.",
+      "options": [
+        "`querySelector()`",
+        "`getElementsByClassName()`",
+        "`querySelectorAll()`",
+        "`createElement()`"
+      ],
+      "answer": "A",
+      "explanation": "`querySelector(\".aviso\")` devuelve el primer elemento que coincide con ese selector en el ámbito de búsqueda. Si no encuentra ninguno, devuelve `null`. [WHATWG, DOM Standard](https://dom.spec.whatwg.org/) · [Bloque III, tema 7, § 9.4](../bloque-03-desarrollo-de-sistemas/tema-07.md#94-dom-y-eventos)."
+    },
+    {
+      "id": 60,
+      "prompt": "¿Qué tecnología de la familia XSL describe la composición y el formato de documentos paginados?",
+      "options": [
+        "XPath.",
+        "XSL-FO.",
+        "XSD.",
+        "XQuery."
+      ],
+      "answer": "B",
+      "explanation": "XSL-FO define objetos de formato para la composición de documentos paginados. Permite controlar, entre otras cosas, regiones de página, saltos y diseño de bloques. [W3C, XSL 1.1](https://www.w3.org/TR/xsl11/) · [Bloque III, tema 7, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#81-xsl-y-transformación)."
+    },
+    {
+      "id": 61,
+      "prompt": "Se desea aplicar CSS solo a los párrafos que aparecen como hermanos inmediatamente después de un encabezado `h2`, sin seleccionar los demás hermanos. Complete el selector `h2 ____ p` con el combinador apropiado.",
+      "options": [
+        "`~`",
+        "Espacio en blanco",
+        "`>`",
+        "`+`"
+      ],
+      "answer": "D",
+      "explanation": "El combinador `+` selecciona un elemento que sigue inmediatamente, como hermano, al elemento situado a su izquierda. Ambos deben compartir el mismo padre. [W3C, Selectors Level 4](https://www.w3.org/TR/selectors-4/) · [Bloque III, tema 7, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#32-selectores)."
+    },
+    {
+      "id": 62,
+      "prompt": "¿Qué entidad general predefinida de XML representa el carácter ampersand?",
+      "options": [
+        "`&copy;`",
+        "`&amp;`",
+        "`&euro;`",
+        "`&nbsp;`"
+      ],
+      "answer": "B",
+      "explanation": "`&amp;` es la referencia a la entidad predefinida que representa el carácter ampersand. Permite incluir ese carácter como contenido donde el parser podría interpretarlo como el inicio de una referencia. [W3C, XML 1.0](https://www.w3.org/TR/xml/) · [Bloque III, tema 7, § 5.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#52-entidades-y-espacios-de-nombres)."
+    },
+    {
+      "id": 63,
+      "prompt": "Dos URL muestran el mismo contenido y se quiere indicar cuál se prefiere para su indexación. Indique el valor de `rel` que expresa esa relación en el elemento `link`.",
+      "options": [
+        "`canonical`",
+        "`preload`",
+        "`manifest`",
+        "`alternate`"
+      ],
+      "answer": "A",
+      "explanation": "`rel=\"canonical\"` identifica la URL preferente como representante del contenido duplicado. Ofrece a los motores de búsqueda una señal de canonicalización. [RFC 6596, relación canonical](https://www.rfc-editor.org/rfc/rfc6596.html) · [Bloque III, tema 7, § 2.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#21-documento-html)."
+    },
+    {
+      "id": 64,
+      "prompt": "¿Qué lenguaje de validación XML permite expresar reglas mediante aserciones y se apoya habitualmente en XPath?",
+      "options": [
+        "Schematron.",
+        "CSS.",
+        "XSL-FO.",
+        "WSDL."
+      ],
+      "answer": "A",
+      "explanation": "Schematron valida documentos mediante aserciones aplicadas a nodos de contexto. Sus reglas suelen usar XPath para seleccionar nodos y evaluar las condiciones. [ISO/IEC 19757-3, Schematron](https://www.iso.org/standard/74515.html) · [Bloque III, tema 7, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#63-namespaces-reutilización-e-identidad) · [Bloque III, tema 7, § 8.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#83-vocabularios-y-formatos)."
+    },
+    {
+      "id": 65,
+      "prompt": "Una ayuda contextual debe poder expandirse y contraerse como control de divulgación en HTML. Indique el elemento adecuado.",
+      "options": [
+        "`datalist`",
+        "`output`",
+        "`details`",
+        "`dialog`"
+      ],
+      "answer": "C",
+      "explanation": "`details` aporta un control de divulgación que se puede abrir y cerrar. Su elemento `summary` permite definir el texto o contenido que lo identifica en el estado contraído. [HTML Living Standard, details](https://html.spec.whatwg.org/multipage/interactive-elements.html#the-details-element) · [Bloque III, tema 7, § 2.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#23-enlaces-imágenes-y-multimedia)."
+    },
+    {
+      "id": 66,
+      "prompt": "¿Qué método de Array devuelve el índice del primer elemento que cumple un predicado o −1?",
+      "options": [
+        "`findIndex()`",
+        "`find()`",
+        "`includes()`",
+        "`every()`"
+      ],
+      "answer": "A",
+      "explanation": "`findIndex()` recorre el array hasta que el predicado se cumple y devuelve la posición de esa primera coincidencia. Si no hay ninguna, devuelve `-1`. [ECMA-262, especificación de ECMAScript](https://tc39.es/ecma262/) · [Bloque III, tema 7, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#93-funciones-objetos-y-arrays)."
+    },
+    {
+      "id": 67,
+      "prompt": "¿Qué regla CSS permite definir capas de cascada?",
+      "options": [
+        "`@media`",
+        "`@layer`",
+        "`@keyframes`",
+        "`@font-face`"
+      ],
+      "answer": "B",
+      "explanation": "`@layer` declara capas de cascada y permite establecer su orden de precedencia. La posición de la capa se evalúa antes que la especificidad entre declaraciones de esas capas. [W3C, CSS Cascading and Inheritance Level 5](https://www.w3.org/TR/css-cascade-5/) · [Bloque III, tema 7, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-07.md#34-cascada-especificidad-y-herencia)."
+    },
+    {
+      "id": 68,
+      "prompt": "¿Qué framework utiliza Dart para el desarrollo de interfaces multiplataforma?",
+      "options": [
+        "React Native.",
+        "Ionic.",
+        "Flutter.",
+        "Angular."
+      ],
+      "answer": "C",
+      "explanation": "Flutter utiliza Dart para declarar la interfaz mediante widgets y definir su comportamiento. El mismo proyecto puede dirigirse a varias plataformas compatibles. [Flutter, documentación técnica](https://docs.flutter.dev/resources/architectural-overview) · [Bloque III, tema 7, § 11.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#111-modelos-y-frameworks)."
+    },
+    {
+      "id": 69,
+      "prompt": "¿Qué palabra reservada de PHP resuelve conflictos entre métodos de traits al indicar cuál prevalece?",
+      "options": [
+        "`implements`",
+        "`extends`",
+        "`insteadof`",
+        "`namespace`"
+      ],
+      "answer": "C",
+      "explanation": "`insteadof` permite escoger la implementación de un método cuando dos traits ofrecen métodos con el mismo nombre. Identifica qué trait aporta la implementación que prevalece. [Manual de PHP, traits](https://www.php.net/manual/es/language.oop5.traits.php) · [Bloque III, tema 7, § 10.4](../bloque-03-desarrollo-de-sistemas/tema-07.md#104-clases-acceso-a-datos-e-infraestructura-php)."
+    },
+    {
+      "id": 70,
+      "prompt": "¿En qué edición de ECMAScript se incorporaron let, const, clases y módulos?",
+      "options": [
+        "ECMAScript 5.",
+        "ECMAScript 2017.",
+        "ECMAScript 2015 (ES6).",
+        "ECMAScript 2016."
+      ],
+      "answer": "C",
+      "explanation": "ECMAScript 2015, también llamado ES6, incorporó enlaces léxicos con `let` y `const`, sintaxis de clases y módulos con `import` y `export`. [ECMAScript 2015, 6.ª edición](https://262.ecma-international.org/6.0/) · [Bloque III, tema 7, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#92-ecmascript-y-sintaxis)."
+    },
+    {
+      "id": 71,
+      "prompt": "Un array asociativo de PHP contiene precios indexados por código de artículo. Se quiere ordenar por precio ascendente sin perder las claves originales. Seleccione la función adecuada.",
+      "options": [
+        "`sort()`",
+        "`asort()`",
+        "`ksort()`",
+        "`rsort()`"
+      ],
+      "answer": "B",
+      "explanation": "`asort()` ordena el array por los valores en sentido ascendente y conserva la asociación de cada valor con su clave. La operación modifica el array pasado a la función. [Manual de PHP, asort](https://www.php.net/manual/es/function.asort.php) · [Bloque III, tema 7, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#103-php-sintaxis-y-datos)."
+    },
+    {
+      "id": 72,
+      "prompt": "¿Qué API del navegador ofrece una base de datos asíncrona de objetos con índices?",
+      "options": [
+        "WebSocket.",
+        "Web Storage.",
+        "Cookie Store.",
+        "IndexedDB."
+      ],
+      "answer": "D",
+      "explanation": "IndexedDB almacena datos estructurados de forma asíncrona en almacenes de objetos. Permite crear índices para consultar por propiedades distintas de la clave principal. [W3C, Indexed Database API](https://www.w3.org/TR/IndexedDB/) · [Bloque III, tema 7, § 9.6](../bloque-03-desarrollo-de-sistemas/tema-07.md#96-ajax-y-apis-del-navegador)."
+    },
+    {
+      "id": 73,
+      "prompt": "Una biblioteca necesita encapsular un selector compuesto sin sumar ninguna especificidad, ni siquiera la de sus argumentos. Seleccione la pseudoclase funcional apropiada.",
+      "options": [
+        "`:has()`",
+        "`:is()`",
+        "`:where()`",
+        "`:not()`"
+      ],
+      "answer": "C",
+      "explanation": "`:where()` usa sus argumentos para determinar qué coincide, pero tanto la pseudoclase como sus argumentos aportan una especificidad de cero. [W3C, Selectors Level 4](https://www.w3.org/TR/selectors-4/) · [Bloque III, tema 7, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#33-pseudoclases-y-pseudoelementos) · [Bloque III, tema 7, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-07.md#34-cascada-especificidad-y-herencia)."
+    },
+    {
+      "id": 74,
+      "prompt": "¿Qué versión de XML publicó W3C como recomendación en 1998?",
+      "options": [
+        "XML 1.0.",
+        "XML 2.0.",
+        "XML 1.1.",
+        "XML 3.0."
+      ],
+      "answer": "A",
+      "explanation": "XML 1.0 se publicó por primera vez como Recomendación del W3C en 1998. La especificación define la sintaxis básica y las condiciones de buena formación de XML. [W3C, Recomendación XML 1.0 de 1998](https://www.w3.org/TR/1998/REC-xml-19980210) · [Bloque III, tema 7, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#51-estructura-y-buena-formación)."
+    },
+    {
+      "id": 75,
+      "prompt": "Se debe asociar el texto «Correo electrónico» con un control de formulario etiquetable mediante su identificador. El elemento HTML previsto para esa asociación es:",
+      "options": [
+        "`legend`",
+        "`caption`",
+        "`label`",
+        "`output`"
+      ],
+      "answer": "C",
+      "explanation": "`label` asocia el texto con el control. Para una asociación explícita, su atributo `for` debe coincidir con el `id` del control etiquetable. [HTML Living Standard, label](https://html.spec.whatwg.org/multipage/forms.html#the-label-element) · [Bloque III, tema 7, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-07.md#25-formularios)."
+    },
+    {
+      "id": 76,
+      "prompt": "¿Qué compositor XSD exige que las partículas se presenten en el orden declarado?",
+      "options": [
+        "`xs:attributeGroup`",
+        "`xs:sequence`",
+        "`xs:all`",
+        "`xs:choice`"
+      ],
+      "answer": "B",
+      "explanation": "`xs:sequence` exige que las partículas que aparecen lo hagan en el orden declarado. La opcionalidad o repetición de cada partícula se regula por sus ocurrencias. [W3C, XML Schema 1.0, estructuras](https://www.w3.org/TR/xmlschema-1/) · [Bloque III, tema 7, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#62-xsd-tipos-restricciones-y-estructura)."
+    },
+    {
+      "id": 77,
+      "prompt": "¿Qué unidad de CSS Grid representa una fracción del espacio disponible en las pistas flexibles?",
+      "options": [
+        "`vw`",
+        "`fr`",
+        "`pt`",
+        "`rem`"
+      ],
+      "answer": "B",
+      "explanation": "La unidad `fr` asigna una fracción del espacio disponible a una pista flexible de grilla. Por ejemplo, `1fr 2fr` da a la segunda pista el doble de peso al distribuir el espacio flexible. [W3C, CSS Grid](https://www.w3.org/TR/css-grid-1/) · [Bloque III, tema 7, § 4.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#43-flexbox-y-grid)."
+    },
+    {
+      "id": 78,
+      "prompt": "En JavaScript se quiere obtener otro array que contenga solo los pedidos pendientes, sin transformar los elementos que cumplen la condición. Indique el método.",
+      "options": [
+        "`reduce()`",
+        "`map()`",
+        "`filter()`",
+        "`find()`"
+      ],
+      "answer": "C",
+      "explanation": "`filter()` crea un nuevo array con los pedidos para los que el predicado resulta verdadero. Cada elemento conservado se añade sin transformarlo. [ECMA-262, especificación de ECMAScript](https://tc39.es/ecma262/) · [Bloque III, tema 7, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#93-funciones-objetos-y-arrays)."
+    },
+    {
+      "id": 79,
+      "prompt": "Para ofrecer versiones de una misma imagen con varias anchuras o densidades, el navegador debe disponer de varios candidatos en el elemento `img`. Seleccione el atributo que permite declararlos.",
+      "options": [
+        "`alt`",
+        "`decoding`",
+        "`srcset`",
+        "`loading`"
+      ],
+      "answer": "C",
+      "explanation": "`srcset` enumera candidatos de imagen con descriptores de densidad o anchura. El navegador elige el recurso conforme al tamaño requerido y a las características del dispositivo. [HTML Living Standard, imágenes](https://html.spec.whatwg.org/multipage/images.html) · [Bloque III, tema 7, § 2.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#23-enlaces-imágenes-y-multimedia)."
+    },
+    {
+      "id": 80,
+      "prompt": "En un campo HTML se admiten valores que satisfacen una expresión regular. ¿En qué atributo del elemento `input` se declara esa expresión para la validación del navegador?",
+      "options": [
+        "`step`",
+        "`placeholder`",
+        "`minlength`",
+        "`pattern`"
+      ],
+      "answer": "D",
+      "explanation": "`pattern` establece la expresión regular que debe satisfacer el valor no vacío del `input` cuando la restricción es aplicable. El navegador comprueba el valor completo. [HTML Living Standard, input](https://html.spec.whatwg.org/multipage/input.html) · [Bloque III, tema 7, § 2.6](../bloque-03-desarrollo-de-sistemas/tema-07.md#26-envío-y-validación)."
+    },
+    {
+      "id": 81,
+      "prompt": "Una aplicación quiere conservar un borrador como pares clave-valor mientras el usuario navega por la misma pestaña, con un espacio de almacenamiento propio de cada contexto de navegación de nivel superior, además de separado por origen. Seleccione la API correspondiente.",
+      "options": [
+        "Cache API",
+        "`sessionStorage`",
+        "`IndexedDB`",
+        "`localStorage`"
+      ],
+      "answer": "B",
+      "explanation": "`sessionStorage` se separa por origen y por contexto de navegación de nivel superior. Se puede reutilizar en las recargas de esa pestaña mientras exista la sesión de página. [HTML Living Standard, sessionStorage](https://html.spec.whatwg.org/multipage/webstorage.html#the-sessionstorage-attribute) · [Bloque III, tema 7, § 9.6](../bloque-03-desarrollo-de-sistemas/tema-07.md#96-ajax-y-apis-del-navegador)."
+    },
+    {
+      "id": 82,
+      "prompt": "Una caja declara una anchura y se quiere que esta incluya tanto el relleno como el borde. Seleccione el valor de `box-sizing` que adopta ese modelo.",
+      "options": [
+        "`content-box`",
+        "`padding-box`",
+        "`border-box`",
+        "`margin-box`"
+      ],
+      "answer": "C",
+      "explanation": "`box-sizing: border-box` hace que la anchura declarada incluya el contenido, el relleno y el borde. El margen sigue quedando fuera de esa medida. [W3C, CSS Sizing, box-sizing](https://www.w3.org/TR/css-sizing-3/#box-sizing) · [Bloque III, tema 7, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#41-modelo-de-caja-y-flujo)."
+    },
+    {
+      "id": 83,
+      "prompt": "¿Qué construcción permite incorporar componentes de un esquema con otro espacio de nombres?",
+      "options": [
+        "`xs:extension`",
+        "`xs:include`",
+        "`xs:import`",
+        "`xs:restriction`"
+      ],
+      "answer": "C",
+      "explanation": "`xs:import` permite hacer referencia a componentes de un espacio de nombres distinto del espacio de destino del esquema actual. [W3C, XML Schema 1.0, estructuras](https://www.w3.org/TR/xmlschema-1/) · [Bloque III, tema 7, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#63-namespaces-reutilización-e-identidad)."
+    },
+    {
+      "id": 84,
+      "prompt": "¿Qué unidad CSS es relativa al tamaño de fuente del elemento raíz?",
+      "options": [
+        "`rem`",
+        "`ch`",
+        "`vh`",
+        "`em`"
+      ],
+      "answer": "A",
+      "explanation": "`rem` mide un múltiplo del tamaño de fuente del elemento raíz. Por ejemplo, con una fuente raíz de 16 píxeles, `1.5rem` corresponde a 24 píxeles. [W3C, CSS Values and Units](https://www.w3.org/TR/css-values-3/#font-relative-lengths) · [Bloque III, tema 7, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#41-modelo-de-caja-y-flujo)."
+    },
+    {
+      "id": 85,
+      "prompt": "¿Qué tecnología gestiona pools de procesos PHP y recibe peticiones FastCGI?",
+      "options": [
+        "Artisan.",
+        "Eloquent.",
+        "Composer.",
+        "PHP-FPM."
+      ],
+      "answer": "D",
+      "explanation": "PHP-FPM administra grupos de procesos PHP y recibe solicitudes mediante FastCGI. Un servidor web puede delegarle la ejecución de los scripts de la aplicación. [Manual de PHP, FastCGI Process Manager](https://www.php.net/manual/es/install.fpm.php) · [Bloque III, tema 7, § 10.4](../bloque-03-desarrollo-de-sistemas/tema-07.md#104-clases-acceso-a-datos-e-infraestructura-php)."
+    },
+    {
+      "id": 86,
+      "prompt": "¿Qué pseudoclase de Selectors Level 4 permite seleccionar un elemento en función de relaciones con otros elementos, por ejemplo, sus descendientes?",
+      "options": [
+        "`:where()`",
+        "`:has()`",
+        "`:root`",
+        "`:lang()`"
+      ],
+      "answer": "B",
+      "explanation": "`:has()` comprueba si se cumple un selector relativo al elemento candidato. Por ejemplo, `article:has(> img)` selecciona artículos que tienen una imagen como hija directa. [W3C, Selectors Level 4](https://www.w3.org/TR/selectors-4/) · [Bloque III, tema 7, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#33-pseudoclases-y-pseudoelementos) · [Bloque III, tema 7, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-07.md#34-cascada-especificidad-y-herencia)."
+    },
+    {
+      "id": 87,
+      "prompt": "¿Qué instrucción XSLT 1.0 permite elegir entre varias condiciones mediante when y otherwise?",
+      "options": [
+        "`xsl:for-each`",
+        "`xsl:variable`",
+        "`xsl:choose`",
+        "`xsl:if`"
+      ],
+      "answer": "C",
+      "explanation": "`xsl:choose` recorre las alternativas `xsl:when` por orden y ejecuta la primera cuya prueba resulte verdadera. `xsl:otherwise` proporciona la alternativa restante si no se cumple ninguna. [W3C, XSLT 1.0](https://www.w3.org/TR/xslt-10/) · [Bloque III, tema 7, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#81-xsl-y-transformación)."
+    },
+    {
+      "id": 88,
+      "prompt": "¿Qué combinación de componentes identifica la pila MEAN?",
+      "options": [
+        "MongoDB, Express, React y Node.js.",
+        "MongoDB, Express, Angular y Node.js.",
+        "MongoDB, Express, Vue y Node.js.",
+        "MySQL, Express, Angular y Node.js."
+      ],
+      "answer": "B",
+      "explanation": "MEAN combina MongoDB como base de datos, Express y Node.js en el servidor, y Angular en la interfaz web. Las letras recogen esos cuatro componentes. [MongoDB, componentes de la pila MEAN](https://www.mongodb.com/resources/languages/mean-stack) · [Bloque III, tema 7, § 10.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#102-ecosistemas-herramientas-y-pilas)."
+    },
+    {
+      "id": 89,
+      "prompt": "Un formulario `POST` debe enviar un archivo junto a campos de texto. Indique el valor de `enctype` que permite empaquetar el contenido en partes.",
+      "options": [
+        "`multipart/form-data`",
+        "`application/json`",
+        "`application/xml`",
+        "`text/html`"
+      ],
+      "answer": "A",
+      "explanation": "`multipart/form-data` codifica los datos en partes separadas, lo que permite transportar campos de texto y archivos en el mismo envío `POST`. [HTML Living Standard, envío de formularios](https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#form-submission-algorithm) · [Bloque III, tema 7, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-07.md#25-formularios) · [Bloque III, tema 7, § 2.6](../bloque-03-desarrollo-de-sistemas/tema-07.md#26-envío-y-validación)."
+    },
+    {
+      "id": 90,
+      "prompt": "Un campo de texto con nombre está habilitado. Se debe impedir que el usuario lo edite y conservar su valor en el envío nativo. Seleccione el atributo apropiado.",
+      "options": [
+        "`hidden`",
+        "`inert`",
+        "`readonly`",
+        "`disabled`"
+      ],
+      "answer": "C",
+      "explanation": "`readonly` impide editar un control de texto sin excluirlo del conjunto de datos que se envía cuando tiene nombre. `disabled` sí impide que el control se envíe. [HTML Living Standard, input](https://html.spec.whatwg.org/multipage/input.html) · [Bloque III, tema 7, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-07.md#25-formularios) · [Bloque III, tema 7, § 2.6](../bloque-03-desarrollo-de-sistemas/tema-07.md#26-envío-y-validación)."
+    },
+    {
+      "id": 91,
+      "prompt": "¿Qué valor de maxOccurs representa ausencia de límite superior declarado?",
+      "options": [
+        "`optional`",
+        "`unbounded`",
+        "`infinite`",
+        "`unlimited`"
+      ],
+      "answer": "B",
+      "explanation": "`maxOccurs=\"unbounded\"` indica que el esquema no fija un máximo de repeticiones para la partícula. Sigue aplicándose el mínimo que indique `minOccurs`. [W3C, XML Schema 1.0, estructuras](https://www.w3.org/TR/xmlschema-1/) · [Bloque III, tema 7, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#62-xsd-tipos-restricciones-y-estructura)."
+    },
+    {
+      "id": 92,
+      "prompt": "¿Qué instrucción de XSLT procesa los nodos seleccionados utilizando reglas de plantilla?",
+      "options": [
+        "`xsl:apply-templates`",
+        "`xsl:value-of`",
+        "`xsl:copy-of`",
+        "`xsl:output`"
+      ],
+      "answer": "A",
+      "explanation": "`xsl:apply-templates` selecciona nodos y hace que el procesador aplique las reglas de plantilla adecuadas a cada uno. El atributo `select` puede precisar qué nodos se procesan. [W3C, XSLT 1.0](https://www.w3.org/TR/xslt-10/) · [Bloque III, tema 7, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#81-xsl-y-transformación)."
+    },
+    {
+      "id": 93,
+      "prompt": "Un enlace abre una web externa en un contexto de navegación nuevo. Se quiere especificar expresamente que la nueva página no debe conservar acceso al contexto de origen mediante `window.opener`. Seleccione el valor de `rel` que lo indica.",
+      "options": [
+        "`noopener`",
+        "`canonical`",
+        "`nofollow`",
+        "`external`"
+      ],
+      "answer": "A",
+      "explanation": "`rel=\"noopener\"` solicita que el nuevo contexto de navegación se abra sin una referencia a la ventana que lo originó. De ese modo, `window.opener` no proporciona acceso a esa ventana. [HTML Living Standard, relación noopener](https://html.spec.whatwg.org/multipage/links.html#link-type-noopener) · [Bloque III, tema 7, § 2.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#23-enlaces-imágenes-y-multimedia)."
+    },
+    {
+      "id": 94,
+      "prompt": "En PHP, `strpos('abc', 'a')` localiza una coincidencia al inicio de la cadena. ¿Qué valor devuelve?",
+      "options": [
+        "`false`.",
+        "`0`.",
+        "`1`.",
+        "`null`."
+      ],
+      "answer": "B",
+      "explanation": "La primera posición es 0. Solo se identifica la ausencia al comparar estrictamente el resultado con `false`. [Bloque III, tema 7, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#103-php-sintaxis-y-datos)."
+    },
+    {
+      "id": 95,
+      "prompt": "¿En qué edición de ECMAScript se introdujeron las funciones async y await?",
+      "options": [
+        "ECMAScript 2017.",
+        "ECMAScript 2009.",
+        "ECMAScript 2020.",
+        "ECMAScript 2015."
+      ],
+      "answer": "A",
+      "explanation": "ECMAScript 2017 incorporó las funciones asíncronas. Una función declarada con `async` devuelve una promesa y `await` permite esperar el resultado dentro de ella. [ECMAScript 2017, 8.ª edición](https://262.ecma-international.org/8.0/) · [Bloque III, tema 7, § 9.5](../bloque-03-desarrollo-de-sistemas/tema-07.md#95-scripts-y-asincronía)."
+    },
+    {
+      "id": 96,
+      "prompt": "¿Qué función CSS permite utilizar el valor de una propiedad personalizada declarada con prefijo de dos guiones?",
+      "options": [
+        "`var()`",
+        "`calc()`",
+        "`url()`",
+        "`attr()`"
+      ],
+      "answer": "A",
+      "explanation": "`var(--nombre)` sustituye la referencia por el valor de una propiedad personalizada. Puede incluir un valor de respaldo como segundo argumento. [W3C, CSS Custom Properties](https://www.w3.org/TR/css-variables-1/#using-variables) · [Bloque III, tema 7, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-07.md#34-cascada-especificidad-y-herencia)."
+    },
+    {
+      "id": 97,
+      "prompt": "¿Qué eje XPath incluye los ancestros y el propio nodo de contexto?",
+      "options": [
+        "`parent`",
+        "`descendant-or-self`",
+        "`ancestor-or-self`",
+        "`ancestor`"
+      ],
+      "answer": "C",
+      "explanation": "`ancestor-or-self` selecciona el propio nodo de contexto y los nodos que son sus ancestros. Incluye así el nodo actual además de los que están por encima en el árbol. [W3C, XPath 1.0](https://www.w3.org/TR/xpath-10/) · [Bloque III, tema 7, § 7.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#72-ejes-y-funciones)."
+    },
+    {
+      "id": 98,
+      "prompt": "¿Qué elemento HTML representa contenido autónomo que podría distribuirse independientemente?",
+      "options": [
+        "`aside`",
+        "`article`",
+        "`span`",
+        "`nav`"
+      ],
+      "answer": "B",
+      "explanation": "`article` agrupa una pieza autónoma y redistribuible de contenido. Una entrada de blog o un artículo de noticias son ejemplos de ese uso semántico. [HTML Living Standard, article](https://html.spec.whatwg.org/multipage/sections.html#the-article-element) · [Bloque III, tema 7, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#22-atributos-semántica-y-texto)."
+    },
+    {
+      "id": 99,
+      "prompt": "¿Qué motor de renderizado utiliza habitualmente Firefox de escritorio?",
+      "options": [
+        "Blink.",
+        "Trident.",
+        "WebKit.",
+        "Gecko."
+      ],
+      "answer": "D",
+      "explanation": "Gecko es el motor de renderizado que utiliza habitualmente Firefox de escritorio. SpiderMonkey es su motor de JavaScript. [Mozilla, documentación de Gecko](https://developer.mozilla.org/en-US/docs/Glossary/Gecko) · [Bloque III, tema 7, § 9.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#91-navegadores-y-motores)."
+    },
+    {
+      "id": 100,
+      "prompt": "¿Qué función PHP convierte caracteres especiales a entidades HTML según sus opciones, para utilizar texto en un contexto HTML adecuado?",
+      "options": [
+        "`strip_tags()`",
+        "`json_encode()`",
+        "`htmlspecialchars()`",
+        "`urlencode()`"
+      ],
+      "answer": "C",
+      "explanation": "`htmlspecialchars()` convierte caracteres con significado especial en HTML, como `&` y `<`, en referencias. Las opciones y la codificación elegidas determinan, entre otras cosas, el tratamiento de las comillas. [Manual de PHP, htmlspecialchars](https://www.php.net/manual/es/function.htmlspecialchars.php) · [Bloque III, tema 7, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-07.md#103-php-sintaxis-y-datos)."
+    },
+    {
+      "id": 101,
+      "prompt": "Señale la respuesta correcta en relación a las tecnologías y herramientas de desarrollo front-end:",
+      "options": [
+        "Sass, Less y Stylus, son preprocesadores de CSS.",
+        "Postman es una herramienta que sirve para probar la parte de front-end, no permitiendo validar los servicios REST.",
+        "Node js fue construido con el motor de java jre 1.9",
+        "Bootstrap es una herramienta de desarrollo que permite realizar test de los servicios REST, aislando al programador del front-end."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 39
+      },
+      "explanation": "Sass, Less y Stylus generan CSS a partir de sintaxis con variables, funciones y otras extensiones. [Bloque III, tema 7, § 3](../bloque-03-desarrollo-de-sistemas/tema-07.md#3-css-reglas-selectores-y-cascada)"
+    },
+    {
+      "id": 102,
+      "prompt": "Indique, de entre las siguientes afirmaciones, cuál es relativa a Ruby on Rails (RoR):",
+      "options": [
+        "Es un lenguaje de programación creado por G. Ruby.",
+        "Es un framework de control de versiones escrito en el lenguaje Ruby.",
+        "Es un framework de desarrollo de aplicaciones web basado en el patrón MVC.",
+        "Es un servicio de .NET."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 50
+      },
+      "explanation": "Ruby on Rails es un framework web escrito en Ruby que organiza el desarrollo según MVC. [Bloque III, tema 7, § 10](../bloque-03-desarrollo-de-sistemas/tema-07.md#10-desarrollo-en-servidor-y-lenguajes-de-script)"
+    },
+    {
+      "id": 103,
+      "prompt": "En el lenguaje XML, ¿cuál de las siguientes sentencias sería correcta para añadir comentarios?",
+      "options": [
+        "`<-- Aquí va el comentario /-->`",
+        "`< Aquí va el comentario !>`",
+        "`<!-- Aquí va el comentario -->`",
+        "`<--! Aquí va el comentario -->`"
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 52
+      },
+      "explanation": "Los comentarios XML se delimitan con `<!-- y -->`; no se permite una secuencia interna de dos guiones. [Bloque III, tema 7, § 5](../bloque-03-desarrollo-de-sistemas/tema-07.md#5-xml-sintaxis-y-namespaces)"
+    },
+    {
+      "id": 104,
+      "prompt": "Indique cuál de las siguientes característica de JavaScript es INCORRECTA:",
+      "options": [
+        "Es imperativo y dinámico.",
+        "Proporciona funciones de segunda clase.",
+        "Es débilmente tipado.",
+        "Está basado en prototipos."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "reserva",
+        "number": 5
+      },
+      "explanation": "JavaScript trata las funciones como valores de primera clase: se pueden almacenar, pasar y devolver. [Bloque III, tema 7, § 9](../bloque-03-desarrollo-de-sistemas/tema-07.md#9-navegadores-y-javascript)"
+    },
+    {
+      "id": 105,
+      "prompt": "¿Cuál es el motor web desarrollado por The Mozilla Foundation?",
+      "options": [
+        "WebKit",
+        "Firefox",
+        "Gecko",
+        "Edge"
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 53
+      },
+      "explanation": "Gecko es el motor de renderizado de Firefox desarrollado por Mozilla, distinto de Blink o WebKit. [Bloque III, tema 7, § 9](../bloque-03-desarrollo-de-sistemas/tema-07.md#9-navegadores-y-javascript)"
+    },
+    {
+      "id": 106,
+      "prompt": "¿Cuál de los siguientes NO es un framework para javascript?",
+      "options": [
+        "Angular",
+        "Bootstrap",
+        "React",
+        "JDBC"
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 55
+      },
+      "explanation": "JDBC es una API de Java para acceso a bases de datos, no un framework JavaScript. [Bloque III, tema 7, § 9](../bloque-03-desarrollo-de-sistemas/tema-07.md#9-navegadores-y-javascript)"
+    },
+    {
+      "id": 107,
+      "prompt": "¿Cuál de los siguientes lenguajes está relacionado con el desarrollo en backend?",
+      "options": [
+        "GO",
+        "SASS",
+        "XML",
+        "ANGULAR"
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "reserva",
+        "number": 4
+      },
+      "explanation": "Go se utiliza para servicios y aplicaciones backend; no está limitado a presentación web. [Bloque III, tema 7, § 10](../bloque-03-desarrollo-de-sistemas/tema-07.md#10-desarrollo-en-servidor-y-lenguajes-de-script)"
+    },
+    {
+      "id": 108,
+      "prompt": "¿Qué evento de HTML utilizaría para producir un efecto al situar el puntero del ratón sobre un elemento?",
+      "options": [
+        "onclick.",
+        "onmouseover.",
+        "onmousedown.",
+        "onmouseout."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 49
+      },
+      "explanation": "onmouseover es el manejador asociado a la entrada del puntero sobre un elemento; no requiere clic. [Bloque III, tema 7, § 9](../bloque-03-desarrollo-de-sistemas/tema-07.md#9-navegadores-y-javascript)"
+    },
+    {
+      "id": 109,
+      "prompt": "En CSS3, ¿cuál de las siguientes unidades de medida NO es relativa?",
+      "options": [
+        "Q",
+        "vw",
+        "ex",
+        "ch"
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "reserva",
+        "number": 4
+      },
+      "explanation": "Q equivale a un cuarto de milímetro y es una unidad absoluta de CSS; em, rem y vw son relativas. [Bloque III, tema 7, § 3](../bloque-03-desarrollo-de-sistemas/tema-07.md#3-css-reglas-selectores-y-cascada)"
+    },
+    {
+      "id": 110,
+      "prompt": "Según la especificación XML del W3C, ¿cuántos elementos raíz puede contener un documento XML bien formado?",
+      "options": [
+        "Ninguno, si el documento declara un DTD externo que lo define.",
+        "Varios, siempre que estén separados por instrucciones de procesamiento.",
+        "Solo dos: uno para el prólogo y otro para el contenido del documento.",
+        "Solo uno: el elemento raíz, cuyas etiquetas de apertura y cierre no se encuentran dentro del contenido de ningún otro elemento."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 53
+      },
+      "explanation": "Un documento XML bien formado tiene exactamente un elemento raíz que contiene el resto de elementos. [Bloque III, tema 7, § 5](../bloque-03-desarrollo-de-sistemas/tema-07.md#5-xml-sintaxis-y-namespaces)"
+    },
+    {
+      "id": 111,
+      "prompt": "Sobre las tecnologías de desarrollo web, indique cuál de las siguientes afirmaciones es INCORRECTA:",
+      "options": [
+        "XSD se refiere al lenguaje de definición de esquemas XML.",
+        "DTD proporciona medios para validar archivos XML en relación con un conjunto de normas.",
+        "En XHTML todos los elementos tienen que llevar cierre.",
+        "jQuery es un lenguaje de programación que permite la mejora de JavaScript."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 48
+      },
+      "explanation": "jQuery es una biblioteca de JavaScript para manipulación del DOM, eventos y otras tareas, no un lenguaje. [Bloque III, tema 7, § 9](../bloque-03-desarrollo-de-sistemas/tema-07.md#9-navegadores-y-javascript)"
+    },
+    {
+      "id": 112,
+      "prompt": "En JavaScript, cuál de las siguientes afirmaciones es INCORRECTA:",
+      "options": [
+        "Entre los tipos de datos JavaScript están String, Boolean, Undefined y Number.",
+        "Una variable declarada sin valor asignado tiene el valor undefined.",
+        "123 == '123' devolverá falso.",
+        "El alcance de una variable declarada con let es de bloque."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 50
+      },
+      "explanation": "La igualdad débil == en JavaScript convierte tipos: 123 == '123' es verdadero; === sería falso. [Bloque III, tema 7, § 9](../bloque-03-desarrollo-de-sistemas/tema-07.md#9-navegadores-y-javascript)"
+    },
+    {
+      "id": 113,
+      "prompt": "Sobre los lenguajes de programación web, ¿Cuál de las siguientes afirmaciones es FALSA?",
+      "options": [
+        "En JavaScript, la ejecución de isNaN(\"hola\") dará como resultado true.",
+        "El lenguaje de programación JavaScript forma parte de la plataforma Java.",
+        "XML es la base de un gran número de normas tales como el Lenguaje Universal de Negocios, entre otros.",
+        "React es una biblioteca de código abierto de JavaScript para crear interfaces de usuario de front-end."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 52
+      },
+      "explanation": "JavaScript y Java son lenguajes diferentes; JavaScript está normalizado por ECMAScript y no forma parte de la plataforma Java. [Bloque III, tema 7, § 9](../bloque-03-desarrollo-de-sistemas/tema-07.md#9-navegadores-y-javascript)"
+    }
+  ]
+}

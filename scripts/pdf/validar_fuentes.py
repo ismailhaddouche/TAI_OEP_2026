@@ -8,13 +8,11 @@ from .marcado_resumenes import texto_visible
 from ..validar_examenes import leer_examenes
 from .validar_flashcards import leer_mazos
 from .programa import (
-    CARPETAS_BLOQUES, ROMANOS, TEMAS_POR_BLOQUE,
-    PRACTICE_COUNT, PREGUNTAS_SUPUESTO,
+    ROOT, CARPETAS_BLOQUES, ROMANOS, TEMAS_POR_BLOQUE, PRACTICE_COUNT,
 )
-from .validar_tests import (
-    ROOT, celdas, inventario, lineas_fuera_de_codigo, validar_banco,
-    validar_anexo, validar_reparto_claves,
-)
+from .cuestionarios import lineas_fuera_de_codigo, leer_json
+from .validar_tests import inventario, validar_banco
+from .validar_supuestos import leer_supuestos
 
 IMAGEN = re.compile(r'!\[[^\]\n]*\]\(\s*(?:<([^>]+)>|([^\s)]+))')
 
@@ -127,74 +125,25 @@ def validar_resumen(fuente, identificador):
                 exigir(texto_no_vacio(texto_visible(linea)), "Marcado sin texto visible")
 
 
-def validar_supuesto(fuente, solucion, numero, *, anexo=None):
-    lineas = fuente.splitlines()
-    exigir(bool(lineas) and lineas[0].startswith(f"# Supuesto {numero}. "),
-           "Título de supuesto incorrecto")
-    visibles = list(lineas_fuera_de_codigo(lineas))
-    enunciados = [i for i, (s, visible) in enumerate(zip(lineas, visibles))
-                  if visible and s == "## 1. Enunciado"]
-    cuestionarios = [i for i, (s, visible) in enumerate(zip(lineas, visibles))
-                     if visible and s == "## 2. Cuestionario"]
-    exigir(len(enunciados) == len(cuestionarios) == 1,
-           "Secciones de enunciado y cuestionario incorrectas")
-    inicio = cuestionarios[0]
-    exigir(enunciados[0] < inicio, "Secciones fuera de orden")
-    enunciado = "\n".join(lineas[enunciados[0] + 1:inicio]).strip()
-    preguntas = []
-    for linea, visible in zip(lineas[inicio + 1:], visibles[inicio + 1:]):
-        pregunta = re.fullmatch(r"### 2\.(\d+)\. Pregunta (\d+)", linea) if visible else None
-        opcion = re.fullmatch(r"- ([A-D])\) (\S.*)", linea) if visible else None
-        if pregunta:
-            esperado = len(preguntas) + 1
-            exigir(tuple(map(int, pregunta.groups())) == (esperado, esperado),
-                   f"Numeración incorrecta de pregunta {esperado}")
-            preguntas.append(([], []))
-        elif opcion:
-            exigir(bool(preguntas), "Alternativa sin pregunta")
-            _, alternativas = preguntas[-1]
-            exigir(len(alternativas) < 4 and opcion[1] == "ABCD"[len(alternativas)],
-                   f"Alternativas fuera de orden en pregunta {len(preguntas)}")
-            alternativas.append(opcion[2])
-        elif preguntas:
-            texto, alternativas = preguntas[-1]
-            if not alternativas:
-                texto.append(linea)
-    exigir(len(preguntas) == PREGUNTAS_SUPUESTO, "Número de preguntas incorrecto")
-    for i, (texto, alternativas) in enumerate(preguntas, 1):
-        exigir(any(s.strip() for s in texto), f"Pregunta {i}: enunciado vacío")
-        exigir(len(alternativas) == 4 and len(set(alternativas)) == 4,
-               f"Pregunta {i}: faltan alternativas o hay alternativas repetidas")
-
-    filas = [s for s in solucion.splitlines() if s.strip()]
-    exigir(bool(filas) and filas[0] == f"# Supuesto {numero}. Solucionario",
-           "Título de solucionario incorrecto")
-    tabla = [celdas(s) for s in filas[1:]]
-    exigir(tabla[:2] == [["Pregunta", "Respuesta"] * 2, ["---:", ":---:"] * 2],
-           "Cabecera de solucionario incorrecta")
-    claves = {}
-    for fila in tabla[2:]:
-        exigir(len(fila) == 4, "Fila de solucionario incorrecta")
-        for n, letra in zip(fila[::2], fila[1::2]):
-            exigir(bool(re.fullmatch(r"[1-9]\d*", n)) and letra in "ABCD"
-                   and len(letra) == 1, "Clave no válida")
-            exigir(int(n) not in claves, f"Clave repetida: {n}")
-            claves[int(n)] = letra
-    exigir(set(claves) == set(range(1, PREGUNTAS_SUPUESTO + 1)),
-           "Las claves no corresponden a todas las preguntas")
-    validar_reparto_claves(claves, 3, 7)
-    explicaciones = validar_anexo(anexo, claves) if anexo is not None else None
-    return enunciado, preguntas, claves, explicaciones
-
-
 def validar_imagenes(raiz):
-    """Comprobar las imágenes locales enlazadas desde el material Markdown."""
+    """Comprobar imágenes de Apuntes y de los campos Markdown de los JSON."""
     recursos = raiz / "recursos" / "imagenes"
     usadas = set()
     errores = []
-    for ruta in sorted((raiz / "apuntes").rglob("*.md")):
+    apuntes = raiz / "apuntes"
+    rutas = sorted(apuntes.glob("bloque-*/tema-*.md"))
+    rutas += sorted((apuntes / "tests").glob("*.json"))
+    rutas += sorted((apuntes / "practico").glob("*.json"))
+    for ruta in rutas:
         try:
-            lineas = leer(ruta).splitlines()
+            if ruta.suffix == ".json":
+                documento = leer_json(ruta)
+                campos = [documento.get("statement", "")]
+                for q in documento["questions"]:
+                    campos.extend([q["prompt"], *q["options"], q["explanation"]])
+                lineas = "\n\n".join(campos).splitlines()
+            else:
+                lineas = leer(ruta).splitlines()
             visibles = list(lineas_fuera_de_codigo(lineas))
             for numero, (linea, visible) in enumerate(zip(lineas, visibles), 1):
                 if not visible:
@@ -209,7 +158,7 @@ def validar_imagenes(raiz):
                         usadas.add(archivo)
                     else:
                         errores.append(f"{ruta.relative_to(raiz)}:{numero}: imagen inexistente: {enlace}")
-        except (OSError, ValueError) as exc:
+        except (OSError, ValueError, TypeError, KeyError) as exc:
             errores.append(f"{ruta.relative_to(raiz)}: {exc}")
     for archivo in sorted(recursos.rglob("*")):
         if archivo.is_file() and archivo.resolve() not in usadas:
@@ -240,25 +189,16 @@ def validar(raiz=ROOT):
             resumen = apuntes / "resumenes" / f"bloque-{b:02d}" / f"tema-{t:02d}.json"
             esperados_apuntes.add(apunte)
             esperados_resumenes.add(resumen)
-            titulo_test, bloque = identidades[f"bloque-{b:02d}-tema-{t:02d}.md"]
-            titulo = f"# Tema {t}. " + titulo_test.split(". ", 1)[1]
-            comprobar(apunte, lambda: validar_apunte(leer(apunte), titulo, bloque))
+            _, titulo_tema, bloque = identidades[f"bloque-{b:02d}-tema-{t:02d}.json"]
+            titulo = f"# Tema {t}. {titulo_tema}"
+            comprobar(apunte, lambda: validar_apunte(leer(apunte), titulo, f"**{bloque}**"))
             comprobar(resumen, lambda: validar_resumen(leer(resumen), f"{ROMANOS[b-1]}.{t}"))
     comprobar("Apuntes", lambda: rutas_iguales(
-        esperados_apuntes, set(apuntes.glob("bloque-*/tema-*.md"))))
+        esperados_apuntes, set(apuntes.rglob("*.md"))))
     comprobar("Resúmenes", lambda: rutas_iguales(
         esperados_resumenes, set((apuntes / "resumenes").glob("bloque-*/*.json"))))
     errores.extend(validar_banco(tests))
-    practico = apuntes / "practico"
-    esperados_supuestos = set()
-    for n in range(1, PRACTICE_COUNT + 1):
-        enunciado = practico / f"supuesto-{n:02d}-enunciado.md"
-        solucion = practico / f"supuesto-{n:02d}-solucion.md"
-        anexo = practico / "explicaciones" / f"supuesto-{n:02d}.md"
-        esperados_supuestos.update((enunciado, solucion))
-        comprobar(enunciado, lambda: validar_supuesto(leer(enunciado), leer(solucion), n, anexo=anexo))
-    comprobar("Supuestos", lambda: rutas_iguales(
-        esperados_supuestos, set(practico.glob("supuesto-*.md"))))
+    comprobar("Supuestos", lambda: leer_supuestos(raiz))
     comprobar("Flashcards", lambda: leer_mazos(raiz))
     comprobar("Exámenes oficiales", lambda: leer_examenes(raiz))
     errores.extend(validar_imagenes(raiz))
@@ -271,7 +211,7 @@ def main():
         print("\n".join(errores), file=sys.stderr)
         return 1
     total = sum(TEMAS_POR_BLOQUE)
-    print(f"Fuentes validadas: {total} apuntes, {total} tests y sus {total} anexos completos, "
+    print(f"Fuentes validadas: {total} apuntes, {total} tests con sus explicaciones completas, "
           f"{total} resúmenes, {total} mazos de flashcards, {PRACTICE_COUNT} supuestos con sus claves y "
           f"{len(leer_examenes())} exámenes oficiales.")
     return 0

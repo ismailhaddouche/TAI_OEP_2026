@@ -1,0 +1,1368 @@
+{
+  "id": "III.2",
+  "title": "Lenguajes de programación. Representación de tipos de datos. Operadores. Instrucciones condicionales. Bucles y recursividad. Procedimientos, funciones y parámetros. Vectores y registros. Estructura de un programa.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "Un vector de registros se ordena por prioridad en C++17. Los registros de la misma prioridad deben conservar su posición relativa inicial. Seleccione el algoritmo adecuado.",
+      "options": [
+        "`std::partition`",
+        "`std::stable_sort`",
+        "`std::sort`",
+        "`std::reverse`"
+      ],
+      "answer": "B",
+      "explanation": "La ordenación estable mantiene el orden relativo de los registros con la misma prioridad. En C++17, `std::stable_sort` garantiza esa propiedad. [Bloque III, tema 2, § 8.8.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#884-comparación-de-complejidades-de-ordenación)."
+    },
+    {
+      "id": 2,
+      "prompt": "En C# se evalúa `nombre ?? \"sin nombre\"`. ¿En qué caso NO se devuelve el valor original de `nombre`?",
+      "options": [
+        "Contiene la cadena vacía.",
+        "Contiene un espacio.",
+        "Contiene la cadena `Ana`.",
+        "Contiene `null`."
+      ],
+      "answer": "D",
+      "explanation": "El operador `??` selecciona el valor de reserva cuando el operando izquierdo es nulo. La cadena vacía y un espacio son referencias válidas. [Bloque III, tema 2, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#34-operadores-sobre-bits-y-otros-operadores)."
+    },
+    {
+      "id": 3,
+      "prompt": "En Java se quiere provocar explícitamente una excepción en el cuerpo de un método cuando un argumento no es válido. Señale la palabra reservada que ejecuta ese lanzamiento.",
+      "options": [
+        "`throw`",
+        "`catch`",
+        "`finally`",
+        "`throws`"
+      ],
+      "answer": "A",
+      "explanation": "La instrucción `throw` lanza la excepción en el punto en que se ejecuta. La cláusula `throws` declara excepciones en la firma. [Bloque III, tema 2, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#103-corrección-pruebas-y-complejidad)."
+    },
+    {
+      "id": 4,
+      "prompt": "En Java SE 17 se ha importado `java.math.BigDecimal`. ¿Qué expresión representa exactamente el importe de una décima?",
+      "options": [
+        "`new BigDecimal(0.1)`",
+        "`new BigDecimal(\"1\").scaleByPowerOfTen(1)`",
+        "`new BigDecimal(1).setScale(1)`",
+        "`new BigDecimal(\"0.1\")`"
+      ],
+      "answer": "D",
+      "explanation": "`new BigDecimal(\"0.1\")` interpreta el valor decimal del texto. El constructor con `double` conserva la aproximación binaria de `0.1`, `scaleByPowerOfTen(1)` multiplica 1 por 10 y `setScale(1)` presenta el 1 como `1.0` sin cambiar su valor numérico. [Oracle, API de BigDecimal](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/math/BigDecimal.html) · [Bloque III, tema 2, § 2.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#24-representación-de-reales-y-texto)."
+    },
+    {
+      "id": 5,
+      "prompt": "En C11 se desea que `contador_t` sea únicamente otro nombre para un tipo existente, no una variable. La declaración del alias se realiza con:",
+      "options": [
+        "`typedef`",
+        "`static`",
+        "`extern`",
+        "`auto`"
+      ],
+      "answer": "A",
+      "explanation": "En C11, `typedef` introduce un nombre alternativo para un tipo existente. Su declaración permite usar `contador_t` como nombre de tipo. [Bloque III, tema 2, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#22-tipos-de-datos-básicos-y-estructurados)."
+    },
+    {
+      "id": 6,
+      "prompt": "En C11 se va a reservar un bloque dinámico cuyos bytes se rellenarán más adelante. Seleccione la función que no inicializa el contenido del bloque.",
+      "options": [
+        "`memset`",
+        "`free`",
+        "`calloc`",
+        "`malloc`"
+      ],
+      "answer": "D",
+      "explanation": "La función `malloc` reserva memoria dinámica cuyo contenido inicial es indeterminado. `calloc` inicializa los bytes de la reserva a cero. [Bloque III, tema 2, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#101-organización-general-de-un-programa)."
+    },
+    {
+      "id": 7,
+      "prompt": "¿Qué lenguaje fue pionero en incorporar clases y objetos para simulación?",
+      "options": [
+        "Fortran 77",
+        "Simula",
+        "SQL",
+        "Bash"
+      ],
+      "answer": "B",
+      "explanation": "Simula introdujo clases y objetos para representar entidades y procesos en simulaciones. Estos mecanismos influyeron en lenguajes orientados a objetos posteriores. [Bloque III, tema 2, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#12-clasificación-de-los-lenguajes)."
+    },
+    {
+      "id": 8,
+      "prompt": "¿Cuál de estos valores NO puede representarse con el tipo primitivo `long` de Java SE 17?",
+      "options": [
+        "−2⁶³.",
+        "2⁶³ − 1.",
+        "2⁶³.",
+        "0."
+      ],
+      "answer": "C",
+      "explanation": "En Java, `long` es un entero de 64 bits con signo. Su extremo positivo es 2⁶³ − 1. [Bloque III, tema 2, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#22-tipos-de-datos-básicos-y-estructurados)."
+    },
+    {
+      "id": 9,
+      "prompt": "Un programa lee números en orden. Debe sumar los valores hasta encontrar `-1`, que señala el final de los datos y queda fuera de la suma. ¿Qué papel cumple `-1`?",
+      "options": [
+        "Contador de iteraciones.",
+        "Acumulador parcial.",
+        "Valor inicial de la suma.",
+        "Valor centinela."
+      ],
+      "answer": "D",
+      "explanation": "Un centinela señala el fin de los datos y se comprueba antes de incorporarlos al cálculo. El acumulador guarda la suma de los valores válidos. [Bloque III, tema 2, § 5.6](../bloque-03-desarrollo-de-sistemas/tema-02.md#56-contadores-acumuladores-centinelas-y-banderas)."
+    },
+    {
+      "id": 10,
+      "prompt": "Dos unidades se han compilado en archivos objeto separados. Una contiene una llamada a una función definida en la otra. La herramienta que combina los módulos y resuelve ese símbolo externo es:",
+      "options": [
+        "Depurador",
+        "Ensamblador",
+        "Enlazador",
+        "Cargador"
+      ],
+      "answer": "C",
+      "explanation": "El enlazador combina los archivos objeto y resuelve las referencias entre ellos. En este caso, asocia la llamada con la definición de la función en el otro módulo. [Bloque III, tema 2, § 1.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#13-traducción-y-ejecución)."
+    },
+    {
+      "id": 11,
+      "prompt": "Una función de C calcula un total y debe terminar en ese punto entregándolo a quien la invocó. Seleccione la instrucción aplicable.",
+      "options": [
+        "`break`",
+        "`switch`",
+        "`continue`",
+        "`return`"
+      ],
+      "answer": "D",
+      "explanation": "En una función de C que devuelve un valor, `return total;` termina la ejecución de la función y entrega el valor evaluado al llamador. [Bloque III, tema 2, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#62-procedimientos-y-funciones)."
+    },
+    {
+      "id": 12,
+      "prompt": "En un editor, la primera acción que se debe deshacer es la última que se ejecutó. De las estructuras propuestas, seleccione la que sigue ese orden.",
+      "options": [
+        "Tabla hash",
+        "Árbol de búsqueda",
+        "Pila",
+        "Cola FIFO"
+      ],
+      "answer": "C",
+      "explanation": "Una pila extrae primero el último elemento insertado (LIFO). Al apilar cada acción, la primera que se recupera para deshacer es la más reciente. [Bloque III, tema 2, § 9.5](../bloque-03-desarrollo-de-sistemas/tema-02.md#95-pilas-lifo)."
+    },
+    {
+      "id": 13,
+      "prompt": "Un método de C# debe devolver al llamador un valor adicional a través de un parámetro. El argumento se declara pero no se inicializa antes de la llamada. Indique el modificador apropiado.",
+      "options": [
+        "`in`",
+        "`params`",
+        "`ref`",
+        "`out`"
+      ],
+      "answer": "D",
+      "explanation": "Un parámetro `out` permite entregar un valor al llamador mediante una variable que puede llegar sin inicializar. El método debe asignarla antes de devolver el control normalmente. [Bloque III, tema 2, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#63-parámetros-por-valor-y-por-referencia)."
+    },
+    {
+      "id": 14,
+      "prompt": "¿En qué cabecera de C11 se declara printf?",
+      "options": [
+        "`<stdio.h>`",
+        "`<stdarg.h>`",
+        "`<stdlib.h>`",
+        "`<string.h>`"
+      ],
+      "answer": "A",
+      "explanation": "La cabecera `<stdio.h>` declara `printf`, que escribe salida formateada. Forma parte de las operaciones de entrada y salida de la biblioteca estándar de C. [Bloque III, tema 2, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#101-organización-general-de-un-programa)."
+    },
+    {
+      "id": 15,
+      "prompt": "El algoritmo divide una secuencia en subsecuencias, ordena cada una y después fusiona las partes ordenadas. Indique el método de ordenación.",
+      "options": [
+        "Selección directa",
+        "Merge sort",
+        "Heapsort",
+        "Quicksort"
+      ],
+      "answer": "B",
+      "explanation": "Merge sort divide la secuencia, ordena las subsecuencias y fusiona sus resultados ordenados. La fusión selecciona de forma sucesiva el menor elemento pendiente de ambas partes. [Bloque III, tema 2, § 8.8.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#883-ordenación-por-mezcla-y-rápida)."
+    },
+    {
+      "id": 16,
+      "prompt": "En C11, suponiendo disponibles los tipos de ancho exacto siguientes de `<stdint.h>`, ¿cuál NO representa un entero con signo?",
+      "options": [
+        "`int8_t`.",
+        "`int16_t`.",
+        "`int32_t`.",
+        "`uint32_t`."
+      ],
+      "answer": "D",
+      "explanation": "Los nombres `intN_t` designan tipos de ancho exacto con signo. El prefijo `uint` identifica la versión sin signo. [Bloque III, tema 2, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#22-tipos-de-datos-básicos-y-estructurados)."
+    },
+    {
+      "id": 17,
+      "prompt": "En Python, la presencia en el cuerpo de una función de la siguiente palabra reservada hace que sea una función generadora:",
+      "options": [
+        "`raise`",
+        "`return`",
+        "`assert`",
+        "`yield`"
+      ],
+      "answer": "D",
+      "explanation": "Si una función ordinaria de Python contiene `yield`, llamarla devuelve un generador. Cuando se obtiene un elemento, `yield` entrega su valor y conserva el estado para reanudar la ejecución. [Bloque III, tema 2, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-02.md#65-diseño-de-contratos-y-descomposición-de-problemas)."
+    },
+    {
+      "id": 18,
+      "prompt": "En Java se declara `final ArrayList<String> nombres = new ArrayList<>();`. ¿Qué operación NO queda prohibida por `final`?",
+      "options": [
+        "`nombres = new ArrayList<>();`",
+        "`nombres = null;`",
+        "`nombres.add(\"Ana\");`",
+        "`nombres = nombres;`"
+      ],
+      "answer": "C",
+      "explanation": "La variable conserva la misma referencia una vez inicializada. El objeto `ArrayList` al que apunta sigue admitiendo cambios en su contenido. [Bloque III, tema 2, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#22-tipos-de-datos-básicos-y-estructurados)."
+    },
+    {
+      "id": 19,
+      "prompt": "¿Qué palabra reservada de Java introduce la declaración de excepciones de un método?",
+      "options": [
+        "`assert`",
+        "`catch`",
+        "`throws`",
+        "`throw`"
+      ],
+      "answer": "C",
+      "explanation": "La cláusula `throws` enumera las excepciones declaradas por el método. La instrucción `throw` se ejecuta en el lugar donde se produce un lanzamiento explícito. [Bloque III, tema 2, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#103-corrección-pruebas-y-complejidad)."
+    },
+    {
+      "id": 20,
+      "prompt": "Un programa de Python necesita hacer cálculos decimales con precisión configurable, sin recurrir al tipo de coma flotante binario. Indique el módulo de la biblioteca estándar apropiado.",
+      "options": [
+        "`math`",
+        "`numbers`",
+        "`fractions`",
+        "`decimal`"
+      ],
+      "answer": "D",
+      "explanation": "El módulo `decimal` incluye el tipo `Decimal` y un contexto que controla la precisión y el redondeo de las operaciones. [Bloque III, tema 2, § 2.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#24-representación-de-reales-y-texto)."
+    },
+    {
+      "id": 21,
+      "prompt": "En Java se necesita que el tipo de la expresión `Integer.____(\"42\")` sea `int` primitivo y no `Integer`, sin recurrir al desempaquetado automático. ¿Cuál de los métodos propuestos completa la invocación?",
+      "options": [
+        "`parseInt`",
+        "`decodeInt`",
+        "`toString`",
+        "`valueOf`"
+      ],
+      "answer": "A",
+      "explanation": "El método `Integer.parseInt` convierte la representación decimal válida en un `int` primitivo. Una entrada con formato incorrecto o fuera de rango provoca `NumberFormatException`. [Bloque III, tema 2, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-02.md#25-tipado-conversiones-y-referencias)."
+    },
+    {
+      "id": 22,
+      "prompt": "¿Qué excepción comprobada se asocia a numerosos fallos de entrada y salida en Java?",
+      "options": [
+        "`IOException`",
+        "`NullPointerException`",
+        "`NumberFormatException`",
+        "`ArithmeticException`"
+      ],
+      "answer": "A",
+      "explanation": "La biblioteca de Java utiliza `IOException` y sus subclases para comunicar numerosos fallos de entrada y salida. Es una excepción comprobada que debe capturarse o declararse cuando corresponda. [Bloque III, tema 2, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#103-corrección-pruebas-y-complejidad)."
+    },
+    {
+      "id": 23,
+      "prompt": "¿Qué palabra reservada de C# designa el tipo System.Int64?",
+      "options": [
+        "`long`",
+        "`int`",
+        "`short`",
+        "`nint`"
+      ],
+      "answer": "A",
+      "explanation": "En C#, `long` es el alias de `System.Int64`. Ambos nombres designan un entero con signo de 64 bits. [Bloque III, tema 2, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#22-tipos-de-datos-básicos-y-estructurados)."
+    },
+    {
+      "id": 24,
+      "prompt": "En Python, ¿qué operación puede realizarse con `bytearray` pero NO directamente con `bytes`?",
+      "options": [
+        "Asignar un nuevo valor a un octeto existente por índice.",
+        "Consultar el primer octeto mediante un índice válido.",
+        "Obtener el número de octetos con `len`.",
+        "Recorrer los octetos en el orden de la secuencia."
+      ],
+      "answer": "A",
+      "explanation": "Las dos secuencias admiten lectura, longitud e iteración. Solo `bytearray` permite modificar un elemento existente por índice. [Bloque III, tema 2, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#22-tipos-de-datos-básicos-y-estructurados)."
+    },
+    {
+      "id": 25,
+      "prompt": "En C11 se declara una variable local cuyo almacenamiento debe durar toda la ejecución, sin ampliar su ámbito al resto del programa. La palabra reservada que lo permite es:",
+      "options": [
+        "`static`",
+        "`inline`",
+        "`register`",
+        "`auto`"
+      ],
+      "answer": "A",
+      "explanation": "En una declaración local de C11, `static` hace que el objeto tenga duración de almacenamiento estática. El nombre sigue limitado al ámbito del bloque. [Bloque III, tema 2, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#64-alcance-tiempo-de-vida-y-pila-de-llamadas)."
+    },
+    {
+      "id": 26,
+      "prompt": "En Java, el array `datos` contiene tres elementos. ¿Qué acceso NO es válido para ese array?",
+      "options": [
+        "`datos[0]`.",
+        "`datos[-1]`.",
+        "`datos[1]`.",
+        "`datos[2]`."
+      ],
+      "answer": "B",
+      "explanation": "Los índices válidos empiezan en 0 y terminan en longitud menos uno. En Java, el índice −1 provoca `ArrayIndexOutOfBoundsException`. [Bloque III, tema 2, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#81-concepto-índices-y-almacenamiento)."
+    },
+    {
+      "id": 27,
+      "prompt": "En Java se desplaza a la derecha un entero y se necesita rellenar con ceros las posiciones que se liberan, incluso si es negativo. Para ello se utiliza:",
+      "options": [
+        "`<<`",
+        "`>>`",
+        "`>>>`",
+        "`^`"
+      ],
+      "answer": "C",
+      "explanation": "En Java, `>>>` desplaza a la derecha y rellena con ceros las posiciones de mayor peso. `>>` conserva el signo al rellenarlas. [Bloque III, tema 2, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#34-operadores-sobre-bits-y-otros-operadores)."
+    },
+    {
+      "id": 28,
+      "prompt": "En Python, `nueva_linea` contiene dos valores y `datos` es una lista. ¿Qué operación NO añade `nueva_linea` como un único elemento al final?",
+      "options": [
+        "`datos.append(nueva_linea)`",
+        "`datos.extend([nueva_linea])`",
+        "`datos += [nueva_linea]`",
+        "`datos.extend(nueva_linea)`"
+      ],
+      "answer": "D",
+      "explanation": "La última forma recorre `nueva_linea` y añade sus dos valores por separado. En las otras tres, la lista original recibe un único elemento que es a su vez una lista. [Bloque III, tema 2, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#81-concepto-índices-y-almacenamiento)."
+    },
+    {
+      "id": 29,
+      "prompt": "¿Qué función de C11 permite convertir texto a entero largo e identificar dónde termina la conversión?",
+      "options": [
+        "`strlen`",
+        "`strtol`",
+        "`sprintf`",
+        "`atoi`"
+      ],
+      "answer": "B",
+      "explanation": "En C11, `strtol` convierte la porción inicial válida de una cadena en un `long`. Su parámetro de salida permite localizar dónde se detuvo la conversión. [Bloque III, tema 2, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-02.md#25-tipado-conversiones-y-referencias)."
+    },
+    {
+      "id": 30,
+      "prompt": "En Python 3.12 se quiere pasar a otra función una operación de una sola expresión sin asociarle un nombre. Seleccione la palabra reservada que permite construirla.",
+      "options": [
+        "`pass`",
+        "`yield`",
+        "`def`",
+        "`lambda`"
+      ],
+      "answer": "D",
+      "explanation": "Una expresión `lambda` crea una función a partir de una sola expresión. La función resultante se puede pasar directamente como argumento. [Bloque III, tema 2, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-02.md#65-diseño-de-contratos-y-descomposición-de-problemas)."
+    },
+    {
+      "id": 31,
+      "prompt": "¿En qué cabecera de C11 se declara sqrt?",
+      "options": [
+        "`<float.h>`",
+        "`<complex.h>`",
+        "`<stdlib.h>`",
+        "`<math.h>`"
+      ],
+      "answer": "D",
+      "explanation": "La biblioteca estándar de C declara `sqrt` en la cabecera `<math.h>`. La función calcula la raíz cuadrada del argumento. [Bloque III, tema 2, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#101-organización-general-de-un-programa)."
+    },
+    {
+      "id": 32,
+      "prompt": "En Java SE 17 se ejecuta `Arrays.binarySearch(new int[] {2, 7, 7, 9}, 7)`. ¿Qué resultado garantiza el contrato?",
+      "options": [
+        "Devuelve siempre el índice 1.",
+        "Devuelve siempre el índice 2.",
+        "Devuelve −1 porque hay más de una coincidencia.",
+        "Devuelve un índice de una coincidencia, sin garantizar si es 1 o 2."
+      ],
+      "answer": "D",
+      "explanation": "La clave 7 ocupa los índices 1 y 2. El contrato de `Arrays.binarySearch` permite devolver una coincidencia cualquiera cuando existen valores repetidos. [Oracle, API de Arrays en Java SE 17](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Arrays.html) · [Bloque III, tema 2, § 8.6](../bloque-03-desarrollo-de-sistemas/tema-02.md#86-búsqueda-binaria)."
+    },
+    {
+      "id": 33,
+      "prompt": "En C++17 se declara `std::array<int, 20> valores{};`. ¿Qué operación NO proporciona ese contenedor?",
+      "options": [
+        "Añadir un elemento y aumentar su tamaño a 21.",
+        "Consultar su tamaño mediante `size()`.",
+        "Acceder al primer elemento con un índice válido.",
+        "Obtener iteradores para recorrer sus elementos."
+      ],
+      "answer": "A",
+      "explanation": "El tamaño de `std::array` forma parte de su tipo y se fija en la declaración. Un contenedor dinámico como `std::vector` puede crecer. [Bloque III, tema 2, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#81-concepto-índices-y-almacenamiento)."
+    },
+    {
+      "id": 34,
+      "prompt": "En Java se inicializa `int cuenta = 0;`. Después se ejecuta `for (int i = 0; i < 3; i++) for (int j = 0; j < 2; j++) cuenta++;`. ¿Qué valor queda en `cuenta`?",
+      "options": [
+        "5.",
+        "4.",
+        "6.",
+        "3."
+      ],
+      "answer": "C",
+      "explanation": "Las tres iteraciones exteriores ejecutan dos veces el cuerpo interior. El incremento se realiza seis veces. [Bloque III, tema 2, § 5.7](../bloque-03-desarrollo-de-sistemas/tema-02.md#57-bucles-anidados)."
+    },
+    {
+      "id": 35,
+      "prompt": "En C++17 se necesita almacenar enteros en un contenedor estándar de tamaño dinámico, con acceso aleatorio y almacenamiento contiguo. Indique la cabecera que lo declara.",
+      "options": [
+        "`<vector>`",
+        "`<array>`",
+        "`<iterator>`",
+        "`<list>`"
+      ],
+      "answer": "A",
+      "explanation": "La cabecera `<vector>` declara `std::vector`. Para enteros como `int`, ofrece elementos contiguos y acceso aleatorio, con tamaño modificable. [Bloque III, tema 2, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#81-concepto-índices-y-almacenamiento)."
+    },
+    {
+      "id": 36,
+      "prompt": "¿Qué función de C11 compara lexicográficamente dos cadenas terminadas en nulo?",
+      "options": [
+        "`strcat`",
+        "`strncpy`",
+        "`strcmp`",
+        "`strchr`"
+      ],
+      "answer": "C",
+      "explanation": "La función `strcmp` compara dos cadenas de C hasta su primera diferencia o terminador. El signo del resultado indica cuál precede a la otra en orden lexicográfico. [Bloque III, tema 2, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#101-organización-general-de-un-programa)."
+    },
+    {
+      "id": 37,
+      "prompt": "Un programa C11 desplaza varios bytes dentro de un mismo búfer; las regiones de origen y destino pueden solaparse. Seleccione la función de copia adecuada.",
+      "options": [
+        "`strcat`",
+        "`memcpy`",
+        "`memmove`",
+        "`strcpy`"
+      ],
+      "answer": "C",
+      "explanation": "La semántica de `memmove` preserva los bytes originales cuando las regiones se solapan. `memcpy` requiere regiones que no se solapen. [Bloque III, tema 2, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#101-organización-general-de-un-programa)."
+    },
+    {
+      "id": 38,
+      "prompt": "Dentro de un bucle en C, Java o Python se quiere descartar un elemento y saltar a la siguiente iteración, sin finalizar el bucle. La instrucción correspondiente es:",
+      "options": [
+        "`continue`",
+        "`goto`",
+        "`break`",
+        "`return`"
+      ],
+      "answer": "A",
+      "explanation": "La instrucción `continue` omite el resto del cuerpo de la iteración actual. El bucle pasa al punto desde el que decide o inicia la iteración siguiente. [Bloque III, tema 2, § 5.8](../bloque-03-desarrollo-de-sistemas/tema-02.md#58-salidas-anticipadas-y-errores-frecuentes)."
+    },
+    {
+      "id": 39,
+      "prompt": "¿Qué algoritmo de búsqueda estima la posición del objetivo según los valores de los extremos de un vector numérico ordenado?",
+      "options": [
+        "Binaria convencional",
+        "Por salto",
+        "Secuencial",
+        "Interpolación"
+      ],
+      "answer": "D",
+      "explanation": "La búsqueda por interpolación estima el índice a partir de la posición del objetivo en el intervalo de valores de los extremos. La búsqueda binaria elige el índice central del intervalo de posiciones. [Bloque III, tema 2, § 8.7](../bloque-03-desarrollo-de-sistemas/tema-02.md#87-elección-de-un-algoritmo-de-búsqueda)."
+    },
+    {
+      "id": 40,
+      "prompt": "En Python se guarda `s = frozenset({1, 2})`. ¿Qué operación NO está disponible para ese objeto?",
+      "options": [
+        "`1 in s`",
+        "`len(s)`",
+        "`s.add(3)`",
+        "`s.union({3})`"
+      ],
+      "answer": "C",
+      "explanation": "Un `frozenset` es inmutable y carece de `add`. La unión calcula un nuevo conjunto inmutable y conserva el original. [Bloque III, tema 2, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#22-tipos-de-datos-básicos-y-estructurados)."
+    },
+    {
+      "id": 41,
+      "prompt": "En Python, una función interna necesita incrementar con `contador += 1` una variable `contador` que pertenece a la función que la contiene, sin convertirla en variable global. Indique la declaración que admite esa asignación.",
+      "options": [
+        "`extern`",
+        "`nonlocal`",
+        "`local`",
+        "`global`"
+      ],
+      "answer": "B",
+      "explanation": "En Python, `nonlocal` hace referencia a un nombre ya vinculado en una función envolvente. Permite reasignarlo desde la función interna. [Bloque III, tema 2, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#64-alcance-tiempo-de-vida-y-pila-de-llamadas)."
+    },
+    {
+      "id": 42,
+      "prompt": "¿Qué lenguaje se diseñó inicialmente para aplicaciones científicas y cálculo numérico?",
+      "options": [
+        "Fortran",
+        "COBOL",
+        "Smalltalk",
+        "Prolog"
+      ],
+      "answer": "A",
+      "explanation": "Fortran se diseñó para expresar fórmulas y cálculos numéricos en aplicaciones científicas y de ingeniería. [Bloque III, tema 2, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#12-clasificación-de-los-lenguajes)."
+    },
+    {
+      "id": 43,
+      "prompt": "¿Qué palabra reservada de Java permite declarar un método implementado mediante código nativo?",
+      "options": [
+        "`strictfp`",
+        "`native`",
+        "`transient`",
+        "`abstract`"
+      ],
+      "answer": "B",
+      "explanation": "Un método Java declarado `native` se implementa en código nativo. La declaración Java especifica su firma sin incluir un cuerpo Java. [Bloque III, tema 2, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-02.md#65-diseño-de-contratos-y-descomposición-de-problemas)."
+    },
+    {
+      "id": 44,
+      "prompt": "En C11, ¿qué calificador se usa para un objeto cuyo valor puede cambiar por causas ajenas al flujo normal del programa, como un registro de un periférico?",
+      "options": [
+        "`register`",
+        "`volatile`",
+        "`restrict`",
+        "`const`"
+      ],
+      "answer": "B",
+      "explanation": "El calificador `volatile` expresa que un objeto puede cambiar por causas ajenas al flujo normal del programa, como un registro de hardware. Los accesos a ese objeto deben respetar la semántica de los accesos volátiles. [Bloque III, tema 2, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#64-alcance-tiempo-de-vida-y-pila-de-llamadas)."
+    },
+    {
+      "id": 45,
+      "prompt": "¿Qué palabra reservada de C11 declara un tipo con varios campos que ocupan almacenamiento separado, sin superponerse entre sí?",
+      "options": [
+        "`typedef`",
+        "`struct`",
+        "`union`",
+        "`enum`"
+      ],
+      "answer": "B",
+      "explanation": "En C11, `struct` agrupa campos con almacenamiento separado dentro del mismo registro. Una `union` comparte almacenamiento entre sus miembros. [Bloque III, tema 2, § 9.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#91-registro-campos-tipos-y-acceso)."
+    },
+    {
+      "id": 46,
+      "prompt": "¿Qué contenedor de C++17 ofrece iteradores bidireccionales e inserción o borrado de un elemento en tiempo constante en una posición ya localizada?",
+      "options": [
+        "`std::array`",
+        "`std::forward_list`",
+        "`std::list`",
+        "`std::vector`"
+      ],
+      "answer": "C",
+      "explanation": "En C++17, `std::list` permite recorrer la colección en ambos sentidos con iteradores bidireccionales. Insertar o borrar un elemento con un iterador ya localizado tiene coste constante. [Bloque III, tema 2, § 9.4.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#943-listas-dobles-y-circulares)."
+    },
+    {
+      "id": 47,
+      "prompt": "Al dividir el entero −5 por 2 en Python se quiere obtener −3, aplicando el redondeo hacia menos infinito. Seleccione el operador requerido.",
+      "options": [
+        "`**`",
+        "`%`",
+        "`/`",
+        "`//`"
+      ],
+      "answer": "D",
+      "explanation": "Para enteros, `//` redondea el cociente hacia menos infinito. Como −5 ÷ 2 = −2,5, el resultado es −3. [Bloque III, tema 2, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#31-operadores-aritméticos-y-asignación)."
+    },
+    {
+      "id": 48,
+      "prompt": "No basta con que dos objetos de Python tengan el mismo valor: hay que comprobar si ambas referencias señalan al mismo objeto. Indique el operador apropiado.",
+      "options": [
+        "`!=`",
+        "`in`",
+        "`is`",
+        "`==`"
+      ],
+      "answer": "C",
+      "explanation": "En Python, `is` comprueba si dos referencias identifican el mismo objeto. `==` evalúa su igualdad según los tipos y los valores comparados. [Bloque III, tema 2, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#32-operadores-relacionales-y-lógicos)."
+    },
+    {
+      "id": 49,
+      "prompt": "En un programa C11, el terminador nulo ocupa espacio pero queda fuera de la longitud lógica de la cadena. Indique la función que calcula esa longitud.",
+      "options": [
+        "`sizeof`",
+        "`strlen`",
+        "`strcpy`",
+        "`strcmp`"
+      ],
+      "answer": "B",
+      "explanation": "`strlen` cuenta los caracteres de la cadena de C hasta el primer nulo. El byte terminador queda fuera del recuento. [Bloque III, tema 2, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#101-organización-general-de-un-programa)."
+    },
+    {
+      "id": 50,
+      "prompt": "¿Qué cabecera de C++17 declara std::sort?",
+      "options": [
+        "`<functional>`",
+        "`<iterator>`",
+        "`<numeric>`",
+        "`<algorithm>`"
+      ],
+      "answer": "D",
+      "explanation": "La cabecera `<algorithm>` declara `std::sort`. Esta función ordena el intervalo de elementos delimitado por los iteradores recibidos. [Bloque III, tema 2, § 8.8.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#884-comparación-de-complejidades-de-ordenación)."
+    },
+    {
+      "id": 51,
+      "prompt": "En C11 se necesita representar con un mismo bloque de memoria alternativamente un entero o una secuencia de bytes. Seleccione la palabra reservada que permite declarar miembros con almacenamiento superpuesto.",
+      "options": [
+        "`struct`",
+        "`enum`",
+        "`union`",
+        "`extern`"
+      ],
+      "answer": "C",
+      "explanation": "En una `union`, los miembros ocupan una misma región de memoria. Una `struct` dispone de almacenamiento para sus distintos campos. [Bloque III, tema 2, § 9.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#91-registro-campos-tipos-y-acceso)."
+    },
+    {
+      "id": 52,
+      "prompt": "¿Qué método de java.util.Arrays ordena un array conforme al orden indicado?",
+      "options": [
+        "`arrange`",
+        "`order`",
+        "`sorted`",
+        "`sort`"
+      ],
+      "answer": "D",
+      "explanation": "El método `Arrays.sort` ordena el array. En las sobrecargas de arrays de objetos que reciben un comparador, este determina el orden. [Bloque III, tema 2, § 8.8.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#884-comparación-de-complejidades-de-ordenación)."
+    },
+    {
+      "id": 53,
+      "prompt": "En una ejecución de Python se supera el límite de profundidad de llamadas recursivas. La excepción que indica esa situación es:",
+      "options": [
+        "`MemoryError`",
+        "`RecursionError`",
+        "`OverflowError`",
+        "`StackOverflowError`"
+      ],
+      "answer": "B",
+      "explanation": "Python lanza `RecursionError` al detectar que se ha excedido la profundidad máxima de recursión. Revisar la condición de parada y el avance hacia ella permite identificar recursiones que no terminan. [Bloque III, tema 2, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#103-corrección-pruebas-y-complejidad)."
+    },
+    {
+      "id": 54,
+      "prompt": "¿Cómo clasifica C11 el acceso fuera de los límites de un array mediante desreferenciación?",
+      "options": [
+        "Excepción IndexError obligatoria",
+        "Conversión modular del índice",
+        "Resultado nulo garantizado",
+        "Comportamiento indefinido"
+      ],
+      "answer": "D",
+      "explanation": "El acceso por desreferenciación fuera de los límites tiene comportamiento indefinido en C11. Un puntero inmediatamente posterior al último elemento puede servir para delimitar el recorrido, pero desreferenciarlo sigue siendo inválido. [Bloque III, tema 2, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#81-concepto-índices-y-almacenamiento)."
+    },
+    {
+      "id": 55,
+      "prompt": "¿Cuál de estos tipos no es primitivo en Java?",
+      "options": [
+        "`boolean`",
+        "`double`",
+        "`int`",
+        "`Integer`"
+      ],
+      "answer": "D",
+      "explanation": "`Integer` es una clase de referencia que envuelve valores del tipo primitivo `int`. Esa distinción permite que una referencia de tipo `Integer` tome el valor `null`. [Bloque III, tema 2, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#22-tipos-de-datos-básicos-y-estructurados)."
+    },
+    {
+      "id": 56,
+      "prompt": "En Python, `datos` es una lista numérica. Se busca una función incorporada que devuelva otra lista ordenada sin modificar `datos`. Seleccione la opción correcta.",
+      "options": [
+        "`sorted`",
+        "`sort`",
+        "`reverse`",
+        "`order`"
+      ],
+      "answer": "A",
+      "explanation": "La función `sorted` crea una lista nueva a partir de los elementos recibidos. `list.sort()` aplica la ordenación sobre la lista original. [Bloque III, tema 2, § 8.8.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#884-comparación-de-complejidades-de-ordenación)."
+    },
+    {
+      "id": 57,
+      "prompt": "¿Qué lenguaje se orientó históricamente al procesamiento de datos empresariales?",
+      "options": [
+        "COBOL",
+        "Fortran",
+        "Ada",
+        "Lisp"
+      ],
+      "answer": "A",
+      "explanation": "COBOL se orientó al tratamiento de datos empresariales, como el procesamiento de registros y la producción de informes. [Bloque III, tema 2, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#12-clasificación-de-los-lenguajes)."
+    },
+    {
+      "id": 58,
+      "prompt": "¿Qué lenguaje se asocia tradicionalmente con la programación lógica mediante hechos y reglas?",
+      "options": [
+        "Prolog",
+        "Haskell",
+        "COBOL",
+        "Fortran"
+      ],
+      "answer": "A",
+      "explanation": "Prolog representa conocimiento mediante hechos y reglas. Las consultas permiten deducir si una relación se cumple y con qué valores. [Bloque III, tema 2, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#12-clasificación-de-los-lenguajes)."
+    },
+    {
+      "id": 59,
+      "prompt": "En C# un método debe leer el valor de una variable del invocador y poder escribir en ella. La variable debe llegar inicializada. ¿Cómo se declara el parámetro?",
+      "options": [
+        "`params`",
+        "`in`",
+        "`ref`",
+        "`out`"
+      ],
+      "answer": "C",
+      "explanation": "Un parámetro `ref` de C# recibe una variable inicializada por referencia. El método puede leer su contenido y modificar la misma variable del llamador. [Bloque III, tema 2, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#63-parámetros-por-valor-y-por-referencia)."
+    },
+    {
+      "id": 60,
+      "prompt": "Para obtener en C11 el tamaño que ocupa un tipo u objeto, expresado en bytes de C, se utiliza el operador:",
+      "options": [
+        "`length`",
+        "`size`",
+        "`sizeof`",
+        "`typeof`"
+      ],
+      "answer": "C",
+      "explanation": "`sizeof` devuelve el tamaño de un tipo u objeto en bytes de C. La unidad satisface `sizeof(char) == 1`. [Bloque III, tema 2, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#34-operadores-sobre-bits-y-otros-operadores)."
+    },
+    {
+      "id": 61,
+      "prompt": "¿Qué palabra reservada declara un miembro de clase en lugar de un miembro de instancia?",
+      "options": [
+        "`final`",
+        "`synchronized`",
+        "`native`",
+        "`static`"
+      ],
+      "answer": "D",
+      "explanation": "Un miembro declarado `static` pertenece a la clase. Su acceso no requiere una instancia concreta. [Bloque III, tema 2, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#64-alcance-tiempo-de-vida-y-pila-de-llamadas)."
+    },
+    {
+      "id": 62,
+      "prompt": "Una función recursiva calcula el máximo común divisor mediante `mcd(a,b) = mcd(b,a % b)` mientras `b` es distinto de cero. ¿Qué llamada sigue a `mcd(30,18)`?",
+      "options": [
+        "`mcd(18,6)`.",
+        "`mcd(12,18)`.",
+        "`mcd(18,12)`.",
+        "`mcd(30,12)`."
+      ],
+      "answer": "C",
+      "explanation": "El primer argumento pasa a ser el divisor, 18. El segundo es el resto de dividir 30 entre 18, que vale 12. [Bloque III, tema 2, § 7.5](../bloque-03-desarrollo-de-sistemas/tema-02.md#75-ejemplo-de-reducción-máximo-común-divisor)."
+    },
+    {
+      "id": 63,
+      "prompt": "¿Qué paquete de Java contiene Arrays, Collections y Scanner?",
+      "options": [
+        "`java.nio.file`",
+        "`java.lang`",
+        "`java.util`",
+        "`java.io`"
+      ],
+      "answer": "C",
+      "explanation": "`Arrays`, `Collections` y `Scanner` pertenecen al paquete `java.util`. Las dos primeras ofrecen operaciones auxiliares y la última permite leer y analizar entradas. [Bloque III, tema 2, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#93-registros-anidados-y-tipos-abstractos-de-datos)."
+    },
+    {
+      "id": 64,
+      "prompt": "¿Qué cabecera de C++17 declara std::cout?",
+      "options": [
+        "`<iomanip>`",
+        "`<iostream>`",
+        "`<sstream>`",
+        "`<fstream>`"
+      ],
+      "answer": "B",
+      "explanation": "La cabecera `<iostream>` declara `std::cout`. Este objeto representa el flujo estándar de salida de C++. [Bloque III, tema 2, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#101-organización-general-de-un-programa)."
+    },
+    {
+      "id": 65,
+      "prompt": "Para que `\"ABCDE\".____(1, 4)` devuelva `\"BCD\"` en Java se debe completar la expresión con el método:",
+      "options": [
+        "`slice`",
+        "`subSequenceOf`",
+        "`substring`",
+        "`substr`"
+      ],
+      "answer": "C",
+      "explanation": "`String.substring` devuelve una parte de la cadena. En la sobrecarga con dos índices, el inicial se incluye y el final se excluye. [Bloque III, tema 2, § 2.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#24-representación-de-reales-y-texto)."
+    },
+    {
+      "id": 66,
+      "prompt": "Un programa supera la compilación, se ejecuta y termina normalmente, pero aplica una fórmula equivocada y devuelve un resultado incorrecto. Clasifique el error.",
+      "options": [
+        "Sintáctico",
+        "Léxico",
+        "De enlace",
+        "Lógico"
+      ],
+      "answer": "D",
+      "explanation": "La fórmula equivocada produce un resultado distinto del requerido aunque el programa se ejecute normalmente. El fallo está en la lógica del cálculo. [Bloque III, tema 2, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#103-corrección-pruebas-y-complejidad)."
+    },
+    {
+      "id": 67,
+      "prompt": "¿Qué palabra reservada de C++17 permite parametrizar clases y funciones por tipos?",
+      "options": [
+        "`namespace`",
+        "`using`",
+        "`template`",
+        "`typedef`"
+      ],
+      "answer": "C",
+      "explanation": "`template` introduce una plantilla en C++. Permite definir funciones y clases que se instancian con tipos u otros argumentos admitidos. [Bloque III, tema 2, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-02.md#65-diseño-de-contratos-y-descomposición-de-problemas)."
+    },
+    {
+      "id": 68,
+      "prompt": "Se declara en C++17 `std::vector<int> v{2, 4, 6};`. Al evaluar `v.at(3)` se produce la siguiente excepción:",
+      "options": [
+        "`std::bad_alloc`",
+        "`std::bad_cast`",
+        "`std::out_of_range`",
+        "`std::overflow_error`"
+      ],
+      "answer": "C",
+      "explanation": "`std::vector::at` verifica que la posición esté dentro del rango del contenedor. Si la comprobación falla, lanza `std::out_of_range`. [Bloque III, tema 2, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#81-concepto-índices-y-almacenamiento)."
+    },
+    {
+      "id": 69,
+      "prompt": "¿Qué lenguaje de programación visual por bloques se utiliza especialmente en educación?",
+      "options": [
+        "Scratch",
+        "Simula",
+        "Eiffel",
+        "Vala"
+      ],
+      "answer": "A",
+      "explanation": "Scratch permite construir programas mediante bloques visuales que se encajan. Su entorno se utiliza para introducir conceptos de programación. [Bloque III, tema 2, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#12-clasificación-de-los-lenguajes)."
+    },
+    {
+      "id": 70,
+      "prompt": "¿Qué excepción de .NET se produce al acceder a un miembro de instancia mediante una referencia nula, cuando el acceso exige el objeto?",
+      "options": [
+        "`InvalidCastException`",
+        "`ArgumentNullException`",
+        "`IndexOutOfRangeException`",
+        "`NullReferenceException`"
+      ],
+      "answer": "D",
+      "explanation": "Cuando una operación necesita una instancia y la referencia es nula, .NET produce `NullReferenceException`. La referencia nula carece del objeto necesario para esa operación. [Bloque III, tema 2, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#103-corrección-pruebas-y-complejidad)."
+    },
+    {
+      "id": 71,
+      "prompt": "En Python se deja pendiente el cuerpo de una función, pero debe seguir siendo válido sin ejecutar ninguna acción. Indique la instrucción que sirve como marcador.",
+      "options": [
+        "`pass`",
+        "`continue`",
+        "`skip`",
+        "`break`"
+      ],
+      "answer": "A",
+      "explanation": "El cuerpo de una función en Python debe contener una instrucción. `pass` satisface esa exigencia sintáctica y se ejecuta sin efectos. [Bloque III, tema 2, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#44-selección-múltiple-y-condiciones-anidadas)."
+    },
+    {
+      "id": 72,
+      "prompt": "¿Qué tipo de C11 representa valores booleanos sin incluir cabeceras?",
+      "options": [
+        "`boolean`",
+        "`_Bool`",
+        "`bool`",
+        "`Boolean`"
+      ],
+      "answer": "B",
+      "explanation": "`_Bool` es el tipo lógico incorporado en C11. El nombre `bool` en esa versión se obtiene a través de la cabecera `<stdbool.h>`. [Bloque III, tema 2, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#22-tipos-de-datos-básicos-y-estructurados)."
+    },
+    {
+      "id": 73,
+      "prompt": "¿Qué cabecera de C11 define la macro INT_MAX?",
+      "options": [
+        "`<limits.h>`",
+        "`<stdint.h>`",
+        "`<math.h>`",
+        "`<float.h>`"
+      ],
+      "answer": "A",
+      "explanation": "La cabecera `<limits.h>` define `INT_MAX`, el mayor valor que puede representar el tipo `int` de esa implementación. [Bloque III, tema 2, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#101-organización-general-de-un-programa)."
+    },
+    {
+      "id": 74,
+      "prompt": "En Python 3.12 se evalúa `list(zip([\"A\", \"B\", \"C\", \"D\"], [2, 4, 6]))`. ¿Qué par NO figura en el resultado?",
+      "options": [
+        "`(\"A\", 2)`.",
+        "`(\"B\", 4)`.",
+        "`(\"D\", 6)`.",
+        "`(\"C\", 6)`."
+      ],
+      "answer": "C",
+      "explanation": "Por defecto, `zip` empareja elementos por posición y se detiene cuando se agota el iterable más corto. El valor 6 corresponde a C y D queda sin pareja. [Bloque III, tema 2, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#81-concepto-índices-y-almacenamiento)."
+    },
+    {
+      "id": 75,
+      "prompt": "¿Qué tipo incorporado de Python almacena asociaciones de claves y valores?",
+      "options": [
+        "`dict`",
+        "`complex`",
+        "`tuple`",
+        "`range`"
+      ],
+      "answer": "A",
+      "explanation": "Un `dict` asocia claves con valores. El acceso mediante una clave recupera el valor asociado a ella. [Bloque III, tema 2, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#22-tipos-de-datos-básicos-y-estructurados) y [Bloque III, tema 2, § 9.9](../bloque-03-desarrollo-de-sistemas/tema-02.md#99-tablas-hash-y-búsqueda-por-clave)."
+    },
+    {
+      "id": 76,
+      "prompt": "Un método Java recibe una lista mutable que se ha pasado como argumento. ¿Qué comportamiento NO produce por el mero hecho de recibir ese parámetro?",
+      "options": [
+        "Obtener una copia local de la referencia al objeto.",
+        "Reasignar la variable del llamador al asignar otra lista al parámetro.",
+        "Poder leer la lista a través de la referencia copiada.",
+        "Poder modificar el objeto compartido mediante una operación de la lista."
+      ],
+      "answer": "B",
+      "explanation": "Java pasa la referencia por valor. Reasignar la copia local cambia solo el parámetro. Una modificación del objeto sí puede ser visible desde el llamador. [Bloque III, tema 2, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#63-parámetros-por-valor-y-por-referencia)."
+    },
+    {
+      "id": 77,
+      "prompt": "¿Qué mecanismo emplea Vala para su sistema de objetos?",
+      "options": [
+        "`JVM`",
+        "`GObject`",
+        "`CLR`",
+        "`COM`"
+      ],
+      "answer": "B",
+      "explanation": "Vala utiliza GObject, el sistema de objetos de GLib. Este proporciona la base para tipos, propiedades y señales. [Bloque III, tema 2, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#12-clasificación-de-los-lenguajes)."
+    },
+    {
+      "id": 78,
+      "prompt": "En una colección deben poder insertarse y extraerse elementos tanto por el extremo inicial como por el final. Indique la estructura de datos que ofrece esas operaciones.",
+      "options": [
+        "Deque",
+        "Pila convencional",
+        "Árbol binario",
+        "Cola FIFO convencional"
+      ],
+      "answer": "A",
+      "explanation": "Una deque admite insertar y extraer en ambos extremos. Según el extremo elegido para cada operación, puede usarse como cola o como pila. [Bloque III, tema 2, § 9.6.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#963-deque-y-cola-de-prioridad)."
+    },
+    {
+      "id": 79,
+      "prompt": "¿Cuál de las cadenas siguientes NO puede convertirse con `Integer.parseInt` de Java en su forma decimal ordinaria?",
+      "options": [
+        "`\"12x\"`.",
+        "`\"012\"`.",
+        "`\"-12\"`.",
+        "`\"+12\"`."
+      ],
+      "answer": "A",
+      "explanation": "El método acepta dígitos decimales precedidos opcionalmente de un signo. La letra final de `\"12x\"` impide interpretar toda la cadena y produce `NumberFormatException`. [Bloque III, tema 2, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-02.md#25-tipado-conversiones-y-referencias)."
+    },
+    {
+      "id": 80,
+      "prompt": "¿Qué palabra reservada de C# declara un parámetro que admite un número variable de argumentos mediante un array, en C# 12?",
+      "options": [
+        "`params`",
+        "`stackalloc`",
+        "`dynamic`",
+        "`var`"
+      ],
+      "answer": "A",
+      "explanation": "En C# 12, `params` permite declarar un parámetro de tipo array al final de la lista. El llamador puede proporcionar los elementos como argumentos separados. [Bloque III, tema 2, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#63-parámetros-por-valor-y-por-referencia)."
+    },
+    {
+      "id": 81,
+      "prompt": "En C++17 se tiene `std::unique_ptr<int> p` con un objeto válido. ¿Qué operación NO está permitida?",
+      "options": [
+        "`*p` para acceder al entero.",
+        "`p.get()` para obtener su puntero.",
+        "`std::move(p)` para ceder la propiedad al inicializar otro `unique_ptr`.",
+        "`std::unique_ptr<int> q = p;` para copiar el propietario."
+      ],
+      "answer": "D",
+      "explanation": "La propiedad de `unique_ptr` es exclusiva. Puede transferirse mediante movimiento, pero el constructor de copia está deshabilitado. [Bloque III, tema 2, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#101-organización-general-de-un-programa)."
+    },
+    {
+      "id": 82,
+      "prompt": "¿Qué error de Java puede aparecer cuando una recursión agota la pila de llamadas?",
+      "options": [
+        "`StackOverflowError`",
+        "`RecursionError`",
+        "`IllegalStateException`",
+        "`OutOfMemoryException`"
+      ],
+      "answer": "A",
+      "explanation": "Cada llamada recursiva activa ocupa espacio en la pila. Si se agota ese espacio, Java puede lanzar `StackOverflowError`. [Bloque III, tema 2, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#71-concepto-y-condiciones-de-terminación) y [Bloque III, tema 2, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#64-alcance-tiempo-de-vida-y-pila-de-llamadas)."
+    },
+    {
+      "id": 83,
+      "prompt": "En Java SE 17, ¿qué valor NO puede representarse mediante `char` sin una conversión que lo altere?",
+      "options": [
+        "0.",
+        "−1.",
+        "65.",
+        "65535."
+      ],
+      "answer": "B",
+      "explanation": "El tipo `char` almacena una unidad UTF-16 de 16 bits sin signo. Su intervalo va de 0 a 65535. [Bloque III, tema 2, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#22-tipos-de-datos-básicos-y-estructurados)."
+    },
+    {
+      "id": 84,
+      "prompt": "En C#, `datos` es un array `int[]` no nulo. Se intenta leer `datos[datos.Length]`. Seleccione la excepción que se produce.",
+      "options": [
+        "`ArgumentNullException`",
+        "`FormatException`",
+        "`DivideByZeroException`",
+        "`IndexOutOfRangeException`"
+      ],
+      "answer": "D",
+      "explanation": "En un array de longitud `n`, el último índice válido es `n - 1`. Acceder a `datos[datos.Length]` alcanza la primera posición inválida y provoca `IndexOutOfRangeException`. [Bloque III, tema 2, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#103-corrección-pruebas-y-complejidad) y [Bloque III, tema 2, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#81-concepto-índices-y-almacenamiento)."
+    },
+    {
+      "id": 85,
+      "prompt": "¿Qué lenguaje se asocia a la programación funcional pura y evaluación perezosa?",
+      "options": [
+        "Haskell",
+        "Pascal",
+        "C",
+        "Visual Basic 6.0"
+      ],
+      "answer": "A",
+      "explanation": "Haskell se asocia a la programación funcional pura y a la evaluación perezosa. Las expresiones se evalúan cuando es necesario usar su resultado. [Bloque III, tema 2, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#12-clasificación-de-los-lenguajes)."
+    },
+    {
+      "id": 86,
+      "prompt": "¿Qué palabra reservada de C11 introduce un tipo enumerado?",
+      "options": [
+        "`register`",
+        "`typedef`",
+        "`enum`",
+        "`sizeof`"
+      ],
+      "answer": "C",
+      "explanation": "`enum` declara una enumeración con constantes identificadas por nombres. En C11, esos enumeradores representan valores enteros. [Bloque III, tema 2, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#22-tipos-de-datos-básicos-y-estructurados)."
+    },
+    {
+      "id": 87,
+      "prompt": "En un intérprete Python 3 limpio, se ejecuta `print(total)` sin haber definido previamente `total`. Indique la excepción que señala este error.",
+      "options": [
+        "`SyntaxError`",
+        "`AttributeError`",
+        "`KeyError`",
+        "`NameError`"
+      ],
+      "answer": "D",
+      "explanation": "Python lanza `NameError` cuando evalúa un nombre al que no puede asociar una definición en los ámbitos aplicables. [Bloque III, tema 2, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#103-corrección-pruebas-y-complejidad)."
+    },
+    {
+      "id": 88,
+      "prompt": "En C# se necesita un tipo numérico de 128 bits adecuado para cálculos monetarios. Seleccione la palabra reservada que lo designa.",
+      "options": [
+        "`double`",
+        "`long`",
+        "`float`",
+        "`decimal`"
+      ],
+      "answer": "D",
+      "explanation": "`decimal` es el alias de `System.Decimal` y ocupa 128 bits. Su representación decimal de precisión finita es apropiada para importes monetarios. [Bloque III, tema 2, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#22-tipos-de-datos-básicos-y-estructurados) y [Bloque III, tema 2, § 2.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#24-representación-de-reales-y-texto)."
+    },
+    {
+      "id": 89,
+      "prompt": "¿Qué módulo de la biblioteca estándar de Python proporciona deque y Counter?",
+      "options": [
+        "`array`",
+        "`functools`",
+        "`itertools`",
+        "`collections`"
+      ],
+      "answer": "D",
+      "explanation": "El módulo `collections` de Python incluye `deque` para operar en ambos extremos y `Counter` para contar elementos por clave. [Bloque III, tema 2, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#93-registros-anidados-y-tipos-abstractos-de-datos)."
+    },
+    {
+      "id": 90,
+      "prompt": "¿Cuál de estos tipos incorporados de Python 3.12 es inmutable?",
+      "options": [
+        "`set`",
+        "`tuple`",
+        "`list`",
+        "`dict`"
+      ],
+      "answer": "B",
+      "explanation": "Una tupla conserva las referencias a los elementos establecidos al crearla. Puede contener objetos mutables, cuyo contenido puede cambiar sin cambiar la secuencia de referencias. [Bloque III, tema 2, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#22-tipos-de-datos-básicos-y-estructurados)."
+    },
+    {
+      "id": 91,
+      "prompt": "En Python, el diccionario `precios` no contiene la clave `\"A3\"`. ¿Qué expresión NO produce un resultado normal al evaluarse?",
+      "options": [
+        "`precios[\"A3\"]`",
+        "`precios.get(\"A3\")`",
+        "`\"A3\" in precios`",
+        "`len(precios)`"
+      ],
+      "answer": "A",
+      "explanation": "La indexación de una clave ausente lanza `KeyError`. `get` devuelve `None` si no se facilita otro valor de reserva. [Bloque III, tema 2, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#93-registros-anidados-y-tipos-abstractos-de-datos)."
+    },
+    {
+      "id": 92,
+      "prompt": "¿Qué espacio de nombres de .NET contiene `List<T>` y `Dictionary<TKey,TValue>`?",
+      "options": [
+        "`System.IO`",
+        "`System.Threading`",
+        "`System.Text`",
+        "`System.Collections.Generic`"
+      ],
+      "answer": "D",
+      "explanation": "El espacio de nombres `System.Collections.Generic` reúne las colecciones genéricas de .NET. Incluye la lista `List<T>` y el diccionario `Dictionary<TKey,TValue>`. [Bloque III, tema 2, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#93-registros-anidados-y-tipos-abstractos-de-datos)."
+    },
+    {
+      "id": 93,
+      "prompt": "Un equipo quiere registrar la duración de operaciones de clases distintas sin repetir el código de registro dentro de cada método. ¿Qué enfoque modulariza esa responsabilidad transversal?",
+      "options": [
+        "Programación lógica.",
+        "Programación estructurada.",
+        "Programación funcional.",
+        "Programación orientada a aspectos."
+      ],
+      "answer": "D",
+      "explanation": "AOP encapsula responsabilidades transversales para aplicarlas a operaciones de varias clases. [Bloque III, tema 2, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-02.md#12-clasificación-de-los-lenguajes)."
+    },
+    {
+      "id": 94,
+      "prompt": "¿Qué función de C11 libera memoria obtenida mediante malloc o calloc?",
+      "options": [
+        "`delete`",
+        "`release`",
+        "`free`",
+        "`dispose`"
+      ],
+      "answer": "C",
+      "explanation": "`free` libera un bloque de memoria dinámica obtenido con una función de reserva compatible, como `malloc` o `calloc`. [Bloque III, tema 2, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#101-organización-general-de-un-programa)."
+    },
+    {
+      "id": 95,
+      "prompt": "¿Qué palabra reservada de C++17 declara que una función puede utilizarse en expresiones constantes si se satisfacen los requisitos?",
+      "options": [
+        "`virtual`",
+        "`volatile`",
+        "`mutable`",
+        "`constexpr`"
+      ],
+      "answer": "D",
+      "explanation": "Una función `constexpr` de C++17 puede intervenir en una expresión constante si la llamada satisface sus requisitos. También puede invocarse durante la ejecución. [Bloque III, tema 2, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-02.md#65-diseño-de-contratos-y-descomposición-de-problemas)."
+    },
+    {
+      "id": 96,
+      "prompt": "¿Qué error detecta principalmente el analizador sintáctico?",
+      "options": [
+        "Acceso concurrente no sincronizado",
+        "Resultado matemático incorrecto",
+        "Agotamiento de memoria durante la ejecución",
+        "Incumplimiento de la gramática del lenguaje"
+      ],
+      "answer": "D",
+      "explanation": "El analizador sintáctico comprueba que la secuencia de elementos del programa cumple la gramática. Una construcción incompatible con ella produce un error sintáctico. [Bloque III, tema 2, § 1.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#13-traducción-y-ejecución) y [Bloque III, tema 2, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#103-corrección-pruebas-y-complejidad)."
+    },
+    {
+      "id": 97,
+      "prompt": "En C11 se necesita ampliar un bloque obtenido anteriormente mediante reserva dinámica. Seleccione la función que permite solicitar el nuevo tamaño.",
+      "options": [
+        "`realloc`",
+        "`qsort`",
+        "`memmove`",
+        "`resize`"
+      ],
+      "answer": "A",
+      "explanation": "La función `realloc` solicita redimensionar una reserva previa. Puede moverla a otra dirección y, si falla para un tamaño positivo, la reserva original sigue siendo válida. [Bloque III, tema 2, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#101-organización-general-de-un-programa)."
+    },
+    {
+      "id": 98,
+      "prompt": "En Python 3 se ejecuta `int(\"expediente\")`. Identifique la excepción que produce la conversión.",
+      "options": [
+        "`TypeError`",
+        "`KeyError`",
+        "`ValueError`",
+        "`NameError`"
+      ],
+      "answer": "C",
+      "explanation": "`int` acepta una cadena con una representación válida de entero. Para una cadena de tipo correcto con contenido no convertible, Python lanza `ValueError`. [Bloque III, tema 2, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-02.md#25-tipado-conversiones-y-referencias) y [Bloque III, tema 2, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#103-corrección-pruebas-y-complejidad)."
+    },
+    {
+      "id": 99,
+      "prompt": "En C y C++, seleccione la estructura de bucle que comprueba la condición después de ejecutar su cuerpo.",
+      "options": [
+        "`while`",
+        "`do-while`",
+        "`for`",
+        "`switch`"
+      ],
+      "answer": "B",
+      "explanation": "En C y C++, `do-while` ejecuta el cuerpo antes de evaluar la condición de continuidad. El cuerpo se ejecuta al menos una vez. [Bloque III, tema 2, § 5.3](../bloque-03-desarrollo-de-sistemas/tema-02.md#53-bucle-repetir-comprobación-posterior)."
+    },
+    {
+      "id": 100,
+      "prompt": "¿Qué función incorporada de Python devuelve pares de índice y elemento de un iterable?",
+      "options": [
+        "`map`",
+        "`filter`",
+        "`enumerate`",
+        "`zip`"
+      ],
+      "answer": "C",
+      "explanation": "La función `enumerate` produce pares de contador y elemento durante el recorrido. El contador empieza en cero de forma predeterminada. [Bloque III, tema 2, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-02.md#81-concepto-índices-y-almacenamiento)."
+    },
+    {
+      "id": 101,
+      "prompt": "En el lenguaje C++, si hablamos de un bucle con estructura do…while:",
+      "options": [
+        "Sólo se ejecuta si la condición del bucle es verdadera.",
+        "Evalúa la condición del bucle y después se ejecuta al menos una vez.",
+        "Se ejecuta una vez antes de evaluar la condición del bucle.",
+        "Se ejecuta una sola vez siempre y cuando sea verdadera la condición del bucle."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 38
+      },
+      "explanation": "do…while evalúa la condición después del cuerpo; por eso ejecuta al menos una iteración. [Bloque III, tema 2, § 5](../bloque-03-desarrollo-de-sistemas/tema-02.md#5-bucles-e-iteración)"
+    },
+    {
+      "id": 102,
+      "prompt": "En JAVA, siendo x=6 e y=3 (ambas variables de tipo int), la operación x^y da como resultado:",
+      "options": [
+        "216",
+        "63",
+        "3",
+        "5"
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 46
+      },
+      "explanation": "6 es 110 y 3 es 011; XOR da 101, que vale 5. [Bloque III, tema 2, § 3](../bloque-03-desarrollo-de-sistemas/tema-02.md#3-operadores-y-expresiones)"
+    },
+    {
+      "id": 103,
+      "prompt": "En una sentencia \"if\" en el lenguaje de programación Python, ¿cómo se identifica el bloque de código a ejecutar si la condición se cumple?",
+      "options": [
+        "El bloque debe estar delimitado por llaves {}",
+        "El bloque debe estar delimitado por corchetes []",
+        "El bloque debe estar delimitado por corchetes ()",
+        "Cada línea del bloque debe estar precedida por el mismo número de espacios en blanco, con la misma sangría."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 51
+      },
+      "explanation": "Python delimita los bloques mediante sangría coherente, no llaves ni palabras de cierre. [Bloque III, tema 2, § 4](../bloque-03-desarrollo-de-sistemas/tema-02.md#4-estructuras-de-control-e-instrucciones-condicionales)"
+    },
+    {
+      "id": 104,
+      "prompt": "Sobre los traductores de lenguajes y herramientas de programación, cuál de las siguientes afirmaciones es FALSA:",
+      "options": [
+        "Un intérprete es un programa que ejecuta directamente las instrucciones escritas en un lenguaje de programación dado.",
+        "Un compilador es un programa que transforma el código fuente de un programa a su equivalente en otro lenguaje de programación de más bajo nivel.",
+        "Un transpilador es un programa que hace de intérprete y de compilador al mismo tiempo.",
+        "Un compilador cruzado o cross compiler es un compilador capaz de crear código ejecutable para otra plataforma distinta a aquélla en la que se ejecuta."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 38
+      },
+      "explanation": "Un transpilador traduce código fuente de un lenguaje o versión a otro, no combina necesariamente interpretación y compilación. [Bloque III, tema 2, § 1](../bloque-03-desarrollo-de-sistemas/tema-02.md#1-fundamentos-de-la-programación)"
+    },
+    {
+      "id": 105,
+      "prompt": "C++ permite especificar más de una función con el mismo nombre en el mismo ámbito. ¿Cómo se denominan estas funciones?",
+      "options": [
+        "Funciones dobles.",
+        "Funciones repetidas.",
+        "Funciones sobrecargadas.",
+        "En C++ no se puede nombrar más de una función con el mismo nombre."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 39
+      },
+      "explanation": "La sobrecarga permite declarar funciones con el mismo nombre diferenciadas por sus parámetros. [Bloque III, tema 2, § 6](../bloque-03-desarrollo-de-sistemas/tema-02.md#6-procedimientos-funciones-y-parámetros)"
+    },
+    {
+      "id": 106,
+      "prompt": "Para las variables a=1, b=2, c=3, d=1 ¿cuál es la operación lógica que da un resultado true?",
+      "options": [
+        "((a>b) or (a`<c)) and ((a==c) or (a>`=b))",
+        "((a>=b) or (a`<d)) and ((a>`=d) or (c>d))",
+        "Not (a==c) and (c>b)",
+        "Not (a>=d) and not (c>=b)"
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 34
+      },
+      "explanation": "Con a=1 y c=3, a==c es falso; NOT lo convierte en verdadero y c>b (3>2) también es verdadero. [Bloque III, tema 2, § 3](../bloque-03-desarrollo-de-sistemas/tema-02.md#3-operadores-y-expresiones)"
+    },
+    {
+      "id": 107,
+      "prompt": "Señale la respuesta correcta en relación con las funciones y los procedimientos:",
+      "options": [
+        "Una llamada a un procedimiento puede aparecer como operando de una expresión.",
+        "El paso de parámetros por referencia envía una copia del valor que tenga el parámetro real, por lo que no se podrá alterar el contenido de la variable.",
+        "Los parámetros por referencia se pueden emplear como parámetros de entrada/salida.",
+        "Todo procedimiento debe ejecutar una sentencia de return."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 35
+      },
+      "explanation": "Pasar por referencia permite a la función acceder a la variable del llamador y modificarla. [Bloque III, tema 2, § 6](../bloque-03-desarrollo-de-sistemas/tema-02.md#6-procedimientos-funciones-y-parámetros)"
+    },
+    {
+      "id": 108,
+      "prompt": "Suponga el siguiente programa escrito en un lenguaje de programación estándar:\n\n```text\ninteger x=0; while x<100 do (x=x+1; print x; x=x-1;)\n```",
+      "options": [
+        "Este programa imprime los números enteros del 1 al 100.",
+        "Este programa imprime los números impares del 1 al 100.",
+        "Este programa imprime los números pares del 1 al 100.",
+        "Este programa es un bucle infinito."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 36
+      },
+      "explanation": "Cada iteración incrementa x, lo imprime y lo decrementa: retorna a cero y nunca deja de cumplir x<100. [Bloque III, tema 2, § 5](../bloque-03-desarrollo-de-sistemas/tema-02.md#5-bucles-e-iteración)"
+    },
+    {
+      "id": 109,
+      "prompt": "En JavaScript, siendo a = 10, b = 4 y c = 4, la expresión condicional (a + b) % 2 == 0 ? c + 4 : c - 2 da como resultado:",
+      "options": [
+        "8",
+        "4",
+        "7",
+        "9"
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 40
+      },
+      "explanation": "10+4=14, que es par; la condición es verdadera y se evalúa c+4=8. [Bloque III, tema 2, § 3](../bloque-03-desarrollo-de-sistemas/tema-02.md#3-operadores-y-expresiones)"
+    }
+  ]
+}

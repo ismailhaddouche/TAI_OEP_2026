@@ -23,7 +23,7 @@ from .estilo.pies import comprobar_firma, escribir_firma
 from .estilo.portadas import comprobar_portada, decorar_portada
 from .estilo.ribetes import comprobar_ribete, pintar_ribete
 
-ROOT = Path(__file__).resolve().parents[2]
+from .programa import ROOT, ROMANOS, TEMAS_POR_BLOQUE
 BASE = ROOT / "apuntes" / "resumenes"
 W, H = A4
 MM = 72 / 25.4
@@ -38,7 +38,6 @@ DISTINCTION = "#126458"
 CSS = (ROOT / "recursos" / "estilo.css").read_text(encoding="utf-8")
 RED = re.search(r"--tai-rojo:\s*(#[0-9A-Fa-f]{6})", CSS)[1]
 BLUE = re.search(r"--tai-azul:\s*(#[0-9A-Fa-f]{6})", CSS)[1]
-from .programa import ROMANOS, TEMAS_POR_BLOQUE
 
 BLOCKS = dict(zip(ROMANOS, TEMAS_POR_BLOQUE))
 PRIMARY_GLYPHS = set()

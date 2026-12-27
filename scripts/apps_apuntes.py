@@ -10,7 +10,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 from .pdf.programa import ROMANOS
-from .pdf.validar_tests import ROOT
+from .pdf.programa import ROOT
 
 CLIENTE = Path(__file__).with_name("apps_apuntes_render.js")
 PATRON_BLOQUE = re.compile(r"bloque-(\d+)-.+")

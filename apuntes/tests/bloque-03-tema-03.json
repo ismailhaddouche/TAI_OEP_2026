@@ -1,0 +1,1440 @@
+{
+  "id": "III.3",
+  "title": "Lenguajes de interrogación de bases de datos. Estándar ANSI SQL. Procedimientos almacenados. Eventos y disparadores.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "Dentro de SQL, `COMMIT` y `ROLLBACK` pertenecen a la siguiente categoría de instrucciones:",
+      "options": [
+        "DQL.",
+        "DDL.",
+        "DCL.",
+        "TCL."
+      ],
+      "answer": "D",
+      "explanation": "`COMMIT` confirma los cambios de una transacción y `ROLLBACK` los revierte. Ambas instrucciones pertenecen al lenguaje de control de transacciones (TCL). [Bloque III, tema 3, § 1.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#13-categorías-de-instrucciones) · [Bloque III, tema 3, § 7.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#74-transacciones-y-propiedades-acid)."
+    },
+    {
+      "id": 2,
+      "prompt": "Un procedimiento de Oracle debe ejecutarse con los derechos de quien lo llama, en lugar de con los del propietario de la rutina. Indique la cláusula que lo declara.",
+      "options": [
+        "`WITH GRANT OPTION`.",
+        "`SECURITY DEFINER`.",
+        "`AUTHID CURRENT_USER`.",
+        "`AUTHID DEFINER`."
+      ],
+      "answer": "C",
+      "explanation": "`AUTHID CURRENT_USER` aplica los derechos del invocador al ejecutar la rutina. `AUTHID DEFINER` conserva el contexto de derechos del definidor. [Oracle 19c, derechos de invocador y definidor](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/invokers-rights-and-definers-rights-authid-property.html) · [Bloque III, tema 3, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#93-procedimientos-almacenados-en-oracle)."
+    },
+    {
+      "id": 3,
+      "prompt": "Se ejecuta `SELECT c.id FROM cliente c LEFT JOIN pedido p ON p.cliente_id = c.id`. Si `p.id` es la clave primaria de `pedido`, ¿qué condición `WHERE` conserva solo los clientes sin pedidos?",
+      "options": [
+        "`p.id IS NOT NULL`.",
+        "`c.id IS NULL`.",
+        "`p.id = NULL`.",
+        "`p.id IS NULL`."
+      ],
+      "answer": "D",
+      "explanation": "El `LEFT JOIN` conserva a cada cliente sin pedidos y rellena con nulos las columnas de `p`. Como `p.id` es una clave primaria y nunca es nulo en un pedido real, `WHERE p.id IS NULL` selecciona exactamente esos clientes. [Oracle 19c, reuniones](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/Joins.html) · [Bloque III, tema 3, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#44-diferencia-entre-on-y-where-en-outer-join) · [Bloque III, tema 3, § 4.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#45-outer-join-y-where-is-null)."
+    },
+    {
+      "id": 4,
+      "prompt": "¿Qué edición del estándar SQL incorporó los generadores de secuencia (`CREATE SEQUENCE`)?",
+      "options": [
+        "`SQL-92`.",
+        "`SQL:2011`.",
+        "`SQL:2003`.",
+        "`SQL-89`."
+      ],
+      "answer": "C",
+      "explanation": "SQL:2003 incorporó los generadores de secuencia. `CREATE SEQUENCE` define un objeto que suministra números sucesivos independientemente de una tabla concreta. [ISO/IEC 9075-2:2003](https://www.iso.org/standard/34133.html) · [Bloque III, tema 3, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#12-ansi-sql-e-isoiec-9075) · [Bloque III, tema 3, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#25-objetos-de-esquema-secuencias-e-identidades)."
+    },
+    {
+      "id": 5,
+      "prompt": "En MySQL 8.4 se prepara una tarea que ejecutará el Event Scheduler a una hora programada. La instrucción que crea la tarea es:",
+      "options": [
+        "`CREATE JOB`.",
+        "`CREATE SCHEDULE`.",
+        "`CREATE EVENT`.",
+        "`CREATE EVENT TRIGGER`."
+      ],
+      "answer": "C",
+      "explanation": "En MySQL 8.4 se declara la tarea con `CREATE EVENT`. Para una sola ejecución se indica el momento con `ON SCHEDULE AT` y, tras `DO`, la acción. [MySQL 8.4, CREATE EVENT](https://dev.mysql.com/doc/refman/8.4/en/create-event.html) · [Bloque III, tema 3, § 11.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#114-mysql-event-scheduler)."
+    },
+    {
+      "id": 6,
+      "prompt": "Se quiere comparar el precio de un artículo con los de una subconsulta no vacía, sin valores nulos. La comparación `precio > ____ (SELECT precio FROM ofertas)` debe ser cierta únicamente si supera cada precio de la subconsulta. Seleccione el operador.",
+      "options": [
+        "`SOME`.",
+        "`EXISTS`.",
+        "`ANY`.",
+        "`ALL`."
+      ],
+      "answer": "D",
+      "explanation": "`ALL` exige que la comparación sea verdadera para cada valor que devuelve la subconsulta. Si esta no devuelve filas, la condición universal se cumple. [MySQL 8.4, subconsultas con ALL](https://dev.mysql.com/doc/refman/8.4/en/all-subqueries.html) · [Bloque III, tema 3, § 6.1](../bloque-03-desarrollo-de-sistemas/tema-03.md#61-subconsultas-escalares-y-de-varias-filas)."
+    },
+    {
+      "id": 7,
+      "prompt": "¿Qué servicio de Microsoft SQL Server permite programar trabajos administrativos?",
+      "options": [
+        "SQL Server Profiler.",
+        "SQL Server Agent.",
+        "SQL Server Integration Services como planificador nativo exclusivo.",
+        "SQL Server Browser."
+      ],
+      "answer": "B",
+      "explanation": "SQL Server Agent administra trabajos programados compuestos por pasos. Un trabajo puede tener una programación asociada y ejecutarse automáticamente cuando el agente está activo. [Microsoft Learn, SQL Server Agent](https://learn.microsoft.com/en-us/ssms/agent/sql-server-agent) · [Bloque III, tema 3, § 11.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#115-comparación-de-planificadores)."
+    },
+    {
+      "id": 8,
+      "prompt": "Se quiere definir un resultado intermedio con nombre que pueda usarse como una tabla dentro de la misma sentencia SQL. La cláusula que introduce esta expresión común de tabla es:",
+      "options": [
+        "`DECLARE`.",
+        "`BEGIN`.",
+        "`WITH`.",
+        "`USING`."
+      ],
+      "answer": "C",
+      "explanation": "`WITH` define una expresión común de tabla o CTE. El resto de la sentencia puede usar su nombre para referirse al resultado intermedio. [PostgreSQL 18, consultas WITH](https://www.postgresql.org/docs/18/queries-with.html) · [Bloque III, tema 3, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#65-tablas-derivadas-y-expresiones-comunes-de-tabla)."
+    },
+    {
+      "id": 9,
+      "prompt": "En una consulta Oracle se necesita la fecha y hora del servidor como `DATE`, no la hora en la zona de la sesión. Seleccione la función adecuada.",
+      "options": [
+        "`SYSTIMESTAMP`.",
+        "`SYSDATE`.",
+        "`CURRENT_TIMESTAMP`.",
+        "`CURRENT_DATE`."
+      ],
+      "answer": "B",
+      "explanation": "`SYSDATE` devuelve un `DATE` con la fecha y la hora del sistema del servidor Oracle. `CURRENT_DATE` usa la zona horaria de la sesión. [Oracle 19c, SYSDATE](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/SYSDATE.html) · [Bloque III, tema 3, § 3.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#36-funciones-específicas-de-oracle)."
+    },
+    {
+      "id": 10,
+      "prompt": "Una especificación de paquete PL/SQL ya contiene las firmas de los subprogramas. La implementación se escribe en el siguiente objeto:",
+      "options": [
+        "`PACKAGE BODY`.",
+        "`PACKAGE`.",
+        "`TYPE BODY`.",
+        "`SYNONYM`."
+      ],
+      "answer": "A",
+      "explanation": "La especificación del paquete declara la interfaz pública. El `PACKAGE BODY` implementa sus subprogramas y puede añadir elementos privados. [Oracle 19c, paquetes PL/SQL](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/plsql-packages.html) · [Bloque III, tema 3, § 9.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#96-paquetes-plsql)."
+    },
+    {
+      "id": 11,
+      "prompt": "¿Qué instrucción vacía una tabla conservando su definición y no admite una cláusula `WHERE` para seleccionar filas?",
+      "options": [
+        "`DROP DATABASE`.",
+        "`DROP TABLE`.",
+        "`TRUNCATE TABLE`.",
+        "`ALTER TABLE DROP COLUMN`."
+      ],
+      "answer": "C",
+      "explanation": "`TRUNCATE TABLE` elimina todas las filas y conserva la definición de la tabla. Para eliminar solo las filas que cumplen un predicado se utiliza `DELETE` con `WHERE`. [Oracle 19c, TRUNCATE TABLE](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/TRUNCATE-TABLE.html) · [Bloque III, tema 3, § 7.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#73-diferencias-entre-delete-truncate-y-drop)."
+    },
+    {
+      "id": 12,
+      "prompt": "Una consulta debe devolver solo los clientes para los que una subconsulta encuentra al menos un pedido. Seleccione el operador que comprueba la existencia de esas filas.",
+      "options": [
+        "`ALL`.",
+        "`BETWEEN`.",
+        "`EXISTS`.",
+        "`DISTINCT`."
+      ],
+      "answer": "C",
+      "explanation": "`EXISTS` resulta verdadero si la subconsulta devuelve al menos una fila. Una subconsulta correlacionada puede comprobar esa existencia para cada cliente de la consulta exterior. [Bloque III, tema 3, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#62-subconsultas-correlacionadas-y-exists)."
+    },
+    {
+      "id": 13,
+      "prompt": "¿Qué parte del estándar SQL especifica los módulos almacenados persistentes?",
+      "options": [
+        "`SQL/CLI`.",
+        "`SQL/XML`.",
+        "`SQL/MED`.",
+        "`SQL/PSM`."
+      ],
+      "answer": "D",
+      "explanation": "SQL/PSM es la parte de ISO/IEC 9075 dedicada a los módulos almacenados persistentes. Define construcciones procedimentales para rutinas almacenadas. [ISO/IEC 9075-4:2023, SQL/PSM](https://www.iso.org/standard/76585.html) · [Bloque III, tema 3, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#12-ansi-sql-e-isoiec-9075) · [Bloque III, tema 3, § 9.1](../bloque-03-desarrollo-de-sistemas/tema-03.md#91-concepto-finalidad-y-diferencias)."
+    },
+    {
+      "id": 14,
+      "prompt": "¿Cuál es el modo predeterminado de los parámetros formales PL/SQL?",
+      "options": [
+        "`IN`.",
+        "`OUT`.",
+        "`NOCOPY`.",
+        "`IN OUT`."
+      ],
+      "answer": "A",
+      "explanation": "Si se omite el modo de un parámetro formal en PL/SQL, se interpreta como `IN`. El parámetro recibe un valor de entrada. [Oracle 19c, parámetros de subprogramas](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/subprogram-parameters.html) · [Bloque III, tema 3, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#92-fundamentos-de-plsql) · [Bloque III, tema 3, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#93-procedimientos-almacenados-en-oracle)."
+    },
+    {
+      "id": 15,
+      "prompt": "¿Qué modelo conceptual describe la activación de un disparador?",
+      "options": [
+        "Evento-condición-acción.",
+        "Preparación-confirmación.",
+        "Entrada-proceso-salida.",
+        "Extracción-transformación-carga."
+      ],
+      "answer": "A",
+      "explanation": "En el modelo evento–condición–acción, el evento activa el disparador. Si la condición aplicable se cumple, se ejecuta la acción. [Bloque III, tema 3, § 10.1](../bloque-03-desarrollo-de-sistemas/tema-03.md#101-concepto-y-mecanismo-evento-condición-acción)."
+    },
+    {
+      "id": 16,
+      "prompt": "Una consulta SQL debe calcular una etiqueta distinta para varios casos definidos con `WHEN` y una alternativa `ELSE`. Indique la expresión estándar que permite hacerlo.",
+      "options": [
+        "`IF`.",
+        "`SWITCH`.",
+        "`CASE`.",
+        "`DECODE`."
+      ],
+      "answer": "C",
+      "explanation": "`CASE` selecciona el resultado del primer `WHEN` que cumple su condición. `ELSE` proporciona el valor que corresponde cuando no se cumple ningún caso. [Bloque III, tema 3, § 3.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#35-funciones-escalares-y-case)."
+    },
+    {
+      "id": 17,
+      "prompt": "Una operación PL/SQL debe recuperar varias filas de una sola vez en una colección, evitando recorrer individualmente un cursor. ¿Qué construcción se utiliza?",
+      "options": [
+        "`FORALL`.",
+        "`NOCOPY`.",
+        "`BULK COLLECT`.",
+        "`CONNECT BY`."
+      ],
+      "answer": "C",
+      "explanation": "`BULK COLLECT` recupera varias filas a la vez en una o varias colecciones PL/SQL. Así se reduce el número de intercambios con el motor SQL respecto a recuperar una fila en cada `FETCH`. [Oracle 19c, operaciones SQL en bloque](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/bulk-sql-and-bulk-binding.html) · [Bloque III, tema 3, § 7.7](../bloque-03-desarrollo-de-sistemas/tema-03.md#77-registro-de-transacciones-y-operaciones-masivas) · [Bloque III, tema 3, § 9.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#95-cursores-y-excepciones-en-plsql)."
+    },
+    {
+      "id": 18,
+      "prompt": "Se construye un patrón de `LIKE` para códigos con prefijo `A` y dos caracteres más. Indique el comodín que representa exactamente un carácter.",
+      "options": [
+        "Guion bajo (_).",
+        "Asterisco (*).",
+        "Porcentaje (%).",
+        "Interrogación (?)."
+      ],
+      "answer": "A",
+      "explanation": "En un patrón `LIKE`, `_` representa exactamente un carácter y `%` admite una secuencia de longitud variable. `LIKE 'A__'` describe el prefijo y los dos caracteres adicionales. [Bloque III, tema 3, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#33-predicados-y-operadores)."
+    },
+    {
+      "id": 19,
+      "prompt": "En MySQL se define un evento que debe ejecutarse una vez al día, no en un momento aislado. La cláusula de `CREATE EVENT` que permite un intervalo periódico es:",
+      "options": [
+        "`FOR EACH ROW`.",
+        "`ON SCHEDULE AT`.",
+        "`AFTER UPDATE`.",
+        "`ON SCHEDULE EVERY`."
+      ],
+      "answer": "D",
+      "explanation": "En `CREATE EVENT` de MySQL, `ON SCHEDULE EVERY 1 DAY` programa una ejecución recurrente cada día. `AT` fija la fecha y hora de una única ejecución. [MySQL 8.4, CREATE EVENT](https://dev.mysql.com/doc/refman/8.4/en/create-event.html) · [Bloque III, tema 3, § 11.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#114-mysql-event-scheduler)."
+    },
+    {
+      "id": 20,
+      "prompt": "¿Qué función de MySQL 8.4 convierte una cadena con formato especificado a un valor temporal?",
+      "options": [
+        "`MONTH`.",
+        "`TO_DATE`.",
+        "`DATE_FORMAT`.",
+        "`STR_TO_DATE`."
+      ],
+      "answer": "D",
+      "explanation": "`STR_TO_DATE` interpreta una cadena empleando el formato indicado y devuelve un valor temporal. `DATE_FORMAT` realiza la conversión inversa en el sentido de producir texto a partir de una fecha. [MySQL 8.4, funciones temporales](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_str-to-date) · [Bloque III, tema 3, § 3.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#35-funciones-escalares-y-case)."
+    },
+    {
+      "id": 21,
+      "prompt": "Al insertar en una vista, se necesita sustituir la operación solicitada por otra sobre sus tablas base. Seleccione el tipo de disparador adecuado.",
+      "options": [
+        "`ON COMMIT`.",
+        "`BEFORE`.",
+        "`INSTEAD OF`.",
+        "`AFTER`."
+      ],
+      "answer": "C",
+      "explanation": "El disparador `INSTEAD OF` intercepta la operación sobre la vista y ejecuta la acción definida en su cuerpo. Esa acción puede escribir en las tablas base que correspondan. [Oracle 19c, disparadores DML](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/dml-triggers.html) · [Bloque III, tema 3, § 10.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#102-before-after-e-instead-of) · [Bloque III, tema 3, § 10.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#105-disparadores-before-e-instead-of)."
+    },
+    {
+      "id": 22,
+      "prompt": "¿Qué instrucción elimina la definición de una tabla además de sus datos?",
+      "options": [
+        "`TRUNCATE TABLE`.",
+        "`DELETE FROM`.",
+        "`ROLLBACK`.",
+        "`DROP TABLE`."
+      ],
+      "answer": "D",
+      "explanation": "`DROP TABLE` elimina tanto las filas como el objeto de esquema que las contiene. Tras la operación, la tabla ya no está disponible como estructura. [Bloque III, tema 3, § 2.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#24-modificación-y-eliminación-de-estructuras) · [Bloque III, tema 3, § 7.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#73-diferencias-entre-delete-truncate-y-drop)."
+    },
+    {
+      "id": 23,
+      "prompt": "¿Qué protocolo coordina la confirmación de transacciones distribuidas mediante preparación y decisión?",
+      "options": [
+        "2PC.",
+        "2PL.",
+        "WAL.",
+        "MVCC."
+      ],
+      "answer": "A",
+      "explanation": "La confirmación en dos fases (2PC) pregunta primero a los participantes si están preparados. El coordinador decide después si todos confirman o si se aborta la transacción. [Oracle 19c, transacciones distribuidas](https://docs.oracle.com/en/database/oracle/oracle-database/19/admin/managing-distributed-transactions.html) · [Bloque III, tema 3, § 7.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#76-transacciones-locales-y-distribuidas)."
+    },
+    {
+      "id": 24,
+      "prompt": "En una tabla con `id` como clave primaria y `nota` no nula, ¿cómo se ordena el resultado por nota de mayor a menor, colocando antes el identificador menor cuando hay empate?",
+      "options": [
+        "`ORDER BY nota DESC, id ASC`.",
+        "`ORDER BY nota DESC, id DESC`.",
+        "`ORDER BY id ASC, nota DESC`.",
+        "`ORDER BY nota ASC, id ASC`."
+      ],
+      "answer": "A",
+      "explanation": "`ORDER BY nota DESC, id ASC` ordena primero de mayor a menor nota. Dentro de cada empate, el identificador menor aparece antes. [Bloque III, tema 3, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#32-duplicados-y-ordenación)."
+    },
+    {
+      "id": 25,
+      "prompt": "En Oracle se quiere que un disparador DML se ejecute por cada fila afectada y no una sola vez por sentencia. La cláusula que declara ese ámbito es:",
+      "options": [
+        "`PER ROW`.",
+        "`FOR EACH STATEMENT`.",
+        "`FOR EACH ROW`.",
+        "`ON EACH TRANSACTION`."
+      ],
+      "answer": "C",
+      "explanation": "En Oracle, `FOR EACH ROW` hace que la sección de fila del disparador DML se ejecute una vez por cada fila afectada y pueda usar sus valores anterior y nuevo. [Oracle 19c, disparadores DML](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/dml-triggers.html) · [Bloque III, tema 3, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#103-nivel-de-fila-y-nivel-de-instrucción) · [Bloque III, tema 3, § 10.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#104-auditoría-de-notas-en-oracle)."
+    },
+    {
+      "id": 26,
+      "prompt": "En Transact-SQL se desea denegar expresamente un permiso, no limitarse a retirar una concesión anterior. Seleccione la instrucción correspondiente.",
+      "options": [
+        "`REVOKE`.",
+        "`DENY`.",
+        "`GRANT`.",
+        "`DISABLE`."
+      ],
+      "answer": "B",
+      "explanation": "`DENY` registra una denegación explícita de un permiso en Transact-SQL. `REVOKE` retira una concesión o denegación previa del permiso. [Microsoft Learn, DENY](https://learn.microsoft.com/en-us/sql/t-sql/statements/deny-transact-sql) · [Bloque III, tema 3, § 1.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#13-categorías-de-instrucciones) · [Bloque III, tema 3, § 8.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#83-privilegios-y-roles-en-oracle)."
+    },
+    {
+      "id": 27,
+      "prompt": "¿Qué instrucción crea un disparador de eventos DDL en PostgreSQL 18?",
+      "options": [
+        "`CREATE PROCEDURE`.",
+        "`CREATE EVENT TRIGGER`.",
+        "`CREATE EVENT`.",
+        "`CREATE RULE`."
+      ],
+      "answer": "B",
+      "explanation": "`CREATE EVENT TRIGGER` registra en PostgreSQL un disparador que responde a eventos DDL admitidos, como `ddl_command_end`. [PostgreSQL 18, CREATE EVENT TRIGGER](https://www.postgresql.org/docs/18/sql-createeventtrigger.html) · [Bloque III, tema 3, § 10.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#106-comparación-de-disparadores-por-motor) · [Bloque III, tema 3, § 11.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#113-disparadores-ddl-y-eventos-del-sistema-en-oracle)."
+    },
+    {
+      "id": 28,
+      "prompt": "La sentencia que necesita ejecutar un bloque PL/SQL se construye en tiempo de ejecución. Seleccione la instrucción prevista para SQL dinámico nativo.",
+      "options": [
+        "`CALL`.",
+        "`EXECUTE IMMEDIATE`.",
+        "`PREPARE TRANSACTION`.",
+        "`EXEC SQL`."
+      ],
+      "answer": "B",
+      "explanation": "`EXECUTE IMMEDIATE` ejecuta una sentencia o un bloque PL/SQL construidos en tiempo de ejecución. Los valores externos pueden pasarse como parámetros enlazados. [Oracle 19c, SQL dinámico nativo](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/native-dynamic-sql.html) · [Bloque III, tema 3, § 8.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#84-sql-estático-dinámico-y-parametrizado) · [Bloque III, tema 3, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#92-fundamentos-de-plsql)."
+    },
+    {
+      "id": 29,
+      "prompt": "¿Qué variable especial de PostgreSQL contiene los argumentos de configuración de un disparador?",
+      "options": [
+        "`@@ROWCOUNT`.",
+        "`SQLERRM`.",
+        "`SQL%ROWCOUNT`.",
+        "`TG_ARGV`."
+      ],
+      "answer": "D",
+      "explanation": "PostgreSQL expone los argumentos escritos al crear el disparador en el array `TG_ARGV`. El primer argumento está en la posición 0 de ese array. [PostgreSQL 18, funciones de disparador](https://www.postgresql.org/docs/18/plpgsql-trigger.html) · [Bloque III, tema 3, § 10.7](../bloque-03-desarrollo-de-sistemas/tema-03.md#107-riesgos-y-criterios-de-uso)."
+    },
+    {
+      "id": 30,
+      "prompt": "Un procedimiento Oracle debe devolver una referencia a un cursor de resultados sin fijar de antemano el tipo de la fila. Seleccione el tipo predefinido adecuado.",
+      "options": [
+        "`SYS_REFCURSOR`.",
+        "`ROWID`.",
+        "`PLS_INTEGER`.",
+        "`BINARY_DOUBLE`."
+      ],
+      "answer": "A",
+      "explanation": "`SYS_REFCURSOR` es un tipo de cursor de referencia débil predefinido por Oracle. Puede apuntar a resultados de estructuras distintas sin declarar un tipo de fila fijo. [Oracle 19c, variables cursor](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/cursor-variables.html) · [Bloque III, tema 3, § 9.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#95-cursores-y-excepciones-en-plsql)."
+    },
+    {
+      "id": 31,
+      "prompt": "Un programa almacenado de MySQL debe emitir una condición de error cuando detecta una regla de negocio incumplida. La palabra reservada que permite indicarlo es:",
+      "options": [
+        "`RAISE_APPLICATION_ERROR`.",
+        "`PRAGMA EXCEPTION_INIT`.",
+        "`THROW`.",
+        "`SIGNAL`."
+      ],
+      "answer": "D",
+      "explanation": "`SIGNAL` permite a un programa almacenado de MySQL generar una condición de error. Se puede indicar su `SQLSTATE` y un mensaje explicativo. [MySQL 8.4, SIGNAL](https://dev.mysql.com/doc/refman/8.4/en/signal.html) · [Bloque III, tema 3, § 9.7](../bloque-03-desarrollo-de-sistemas/tema-03.md#97-comparación-de-dialectos)."
+    },
+    {
+      "id": 32,
+      "prompt": "Una columna que admite NULL debe rechazar los importes negativos, pero puede conservar NULL. ¿Cuál de las siguientes restricciones aplica la condición `importe >= 0` con esa semántica SQL?",
+      "options": [
+        "`NOT NULL`.",
+        "`FOREIGN KEY`.",
+        "`CHECK`.",
+        "`PRIMARY KEY`."
+      ],
+      "answer": "C",
+      "explanation": "`CHECK` rechaza una fila cuando la condición resulta falsa. Si al evaluarla se obtiene `UNKNOWN` por un nulo, la fila puede pasar la restricción y hace falta `NOT NULL` cuando también deba impedirse ese valor. [PostgreSQL 18, restricciones](https://www.postgresql.org/docs/18/ddl-constraints.html) · [Bloque III, tema 3, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#22-tipos-y-restricciones) · [Bloque III, tema 3, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#34-null-y-lógica-ternaria)."
+    },
+    {
+      "id": 33,
+      "prompt": "¿Qué operador se utiliza para la asignación de variables en PL/SQL?",
+      "options": [
+        "`=`.",
+        "`:=`.",
+        "`==`.",
+        "`=>`."
+      ],
+      "answer": "B",
+      "explanation": "PL/SQL asigna el resultado de una expresión a una variable con `:=`. El operador `=` se emplea para comparar valores dentro de una condición. [Bloque III, tema 3, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#92-fundamentos-de-plsql)."
+    },
+    {
+      "id": 34,
+      "prompt": "En PL/SQL se declara un registro que debe tener la misma estructura que una fila completa de una tabla o el resultado de un cursor. Indique el atributo adecuado.",
+      "options": [
+        "`%ISOPEN`.",
+        "`%TYPE`.",
+        "`%NOTFOUND`.",
+        "`%ROWTYPE`."
+      ],
+      "answer": "D",
+      "explanation": "`%ROWTYPE` declara un registro con campos que corresponden a las columnas de una tabla o del resultado de un cursor. Puede usarse para recoger una fila completa. [Oracle 19c, atributo %ROWTYPE](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/ROWTYPE-attribute.html) · [Bloque III, tema 3, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#92-fundamentos-de-plsql) · [Bloque III, tema 3, § 9.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#95-cursores-y-excepciones-en-plsql)."
+    },
+    {
+      "id": 35,
+      "prompt": "¿Qué edición del estándar introdujo capacidades de consulta sobre JSON?",
+      "options": [
+        "`SQL:2008`.",
+        "`SQL-92`.",
+        "`SQL:2016`.",
+        "`SQL:1999`."
+      ],
+      "answer": "C",
+      "explanation": "SQL:2016 incorporó funcionalidades SQL/JSON para consultar datos JSON desde SQL. Entre ellas figuran expresiones que seleccionan datos mediante una ruta. [ISO/IEC 9075-2:2016](https://www.iso.org/standard/63556.html) · [Bloque III, tema 3, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#12-ansi-sql-e-isoiec-9075)."
+    },
+    {
+      "id": 36,
+      "prompt": "Un `SELECT INTO` escalar de PL/SQL devuelve dos filas al buscar un expediente. La excepción que se produce es:",
+      "options": [
+        "`NO_DATA_FOUND`.",
+        "`ZERO_DIVIDE`.",
+        "`DUP_VAL_ON_INDEX`.",
+        "`TOO_MANY_ROWS`."
+      ],
+      "answer": "D",
+      "explanation": "Un `SELECT INTO` escalar espera exactamente una fila. Como la búsqueda devuelve dos, PL/SQL genera `TOO_MANY_ROWS`. [Oracle 19c, SELECT INTO](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/SELECT-INTO-statement.html) · [Bloque III, tema 3, § 9.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#95-cursores-y-excepciones-en-plsql)."
+    },
+    {
+      "id": 37,
+      "prompt": "¿Qué paquete Oracle 19c permite definir tareas y calendarios de ejecución?",
+      "options": [
+        "`DBMS_SCHEDULER`.",
+        "`DBMS_OUTPUT`.",
+        "`DBMS_XPLAN`.",
+        "`DBMS_ASSERT`."
+      ],
+      "answer": "A",
+      "explanation": "`DBMS_SCHEDULER` es el paquete de Oracle que gestiona trabajos y sus calendarios. Permite, por ejemplo, definir ejecuciones únicas o recurrentes. [Oracle 19c, DBMS_SCHEDULER](https://docs.oracle.com/en/database/oracle/oracle-database/19/arpls/DBMS_SCHEDULER.html) · [Bloque III, tema 3, § 11.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#112-oracle-dbms_scheduler)."
+    },
+    {
+      "id": 38,
+      "prompt": "¿Qué nombres reciben en SQL Server las tablas lógicas con imágenes anterior y nueva de las filas afectadas?",
+      "options": [
+        "before y after.",
+        "deleted e inserted.",
+        "OLD y NEW.",
+        ":OLD y :NEW."
+      ],
+      "answer": "B",
+      "explanation": "En los disparadores de SQL Server, `deleted` contiene las imágenes anteriores e `inserted` las nuevas. Un `UPDATE` puede aportar filas a las dos tablas lógicas. [Microsoft Learn, tablas inserted y deleted](https://learn.microsoft.com/en-us/sql/relational-databases/triggers/use-the-inserted-and-deleted-tables) · [Bloque III, tema 3, § 10.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#106-comparación-de-disparadores-por-motor)."
+    },
+    {
+      "id": 39,
+      "prompt": "En Oracle se quiere comparar una expresión con una lista de alternativas y tratar dos nulos como equivalentes a efectos de esa comparación. Indique la función que presenta ese comportamiento.",
+      "options": [
+        "`EXTRACT`.",
+        "`INSTR`.",
+        "`CAST`.",
+        "`DECODE`."
+      ],
+      "answer": "D",
+      "explanation": "Al comparar la expresión con cada alternativa, `DECODE` considera equivalentes dos nulos. Esta regla es propia de `DECODE` en Oracle. [Oracle 19c, DECODE](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/DECODE.html) · [Bloque III, tema 3, § 3.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#36-funciones-específicas-de-oracle)."
+    },
+    {
+      "id": 40,
+      "prompt": "¿Qué tipo de Oracle 19c representa cadenas de longitud variable y admite semántica BYTE o CHAR?",
+      "options": [
+        "`VARCHAR2`.",
+        "`CHAR`.",
+        "`RAW`.",
+        "`BINARY_FLOAT`."
+      ],
+      "answer": "A",
+      "explanation": "`VARCHAR2` almacena cadenas de longitud variable. Su límite se puede especificar en bytes con `BYTE` o en caracteres con `CHAR`. [Oracle 19c, tipos de datos SQL](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/Data-Types.html) · [Bloque III, tema 3, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#22-tipos-y-restricciones)."
+    },
+    {
+      "id": 41,
+      "prompt": "¿Qué tipo de retorno debe tener una función de disparador DML ordinaria en PostgreSQL?",
+      "options": [
+        "`trigger`.",
+        "`void`.",
+        "`event_trigger`.",
+        "`boolean`."
+      ],
+      "answer": "A",
+      "explanation": "En PostgreSQL, una función de disparador DML ordinaria se declara con `RETURNS trigger`. Los disparadores de eventos DDL usan un tipo de retorno distinto, `event_trigger`. [PostgreSQL 18, funciones de disparador](https://www.postgresql.org/docs/18/plpgsql-trigger.html) · [Bloque III, tema 3, § 10.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#106-comparación-de-disparadores-por-motor) · [Bloque III, tema 3, § 10.7](../bloque-03-desarrollo-de-sistemas/tema-03.md#107-riesgos-y-criterios-de-uso)."
+    },
+    {
+      "id": 42,
+      "prompt": "Para sincronizar una tabla de destino con un origen, se necesita actualizar las filas que ya existen e insertar las que no tienen correspondencia. Seleccione la sentencia que combina ambas actuaciones.",
+      "options": [
+        "`GRANT`.",
+        "`TRUNCATE`.",
+        "`ALTER`.",
+        "`MERGE`."
+      ],
+      "answer": "D",
+      "explanation": "`MERGE` permite actualizar coincidencias con `WHEN MATCHED` e insertar ausencias con `WHEN NOT MATCHED`. En Oracle 19c, la rama de actualización también puede eliminar las filas que acaba de actualizar si sus nuevos valores cumplen `DELETE WHERE`. [Oracle 19c, MERGE](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/MERGE.html) · [Bloque III, tema 3, § 7.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#72-merge-y-operaciones-de-inserción-o-actualización)."
+    },
+    {
+      "id": 43,
+      "prompt": "Una consulta jerárquica de Oracle recorre una organización y debe mostrar para cada empleado el itinerario de nombres desde el nodo raíz hasta ese empleado. Indique la función apropiada.",
+      "options": [
+        "`DBMS_OUTPUT.PUT_LINE`.",
+        "`SYS_CONNECT_BY_PATH`.",
+        "`CONNECT_BY_ISCYCLE`.",
+        "`ROW_NUMBER`."
+      ],
+      "answer": "B",
+      "explanation": "`SYS_CONNECT_BY_PATH` concatena los valores desde la raíz hasta la fila actual utilizando el separador indicado. Así se obtiene una ruta para cada fila del recorrido jerárquico. [Oracle 19c, SYS_CONNECT_BY_PATH](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/SYS_CONNECT_BY_PATH.html) · [Bloque III, tema 3, § 6.7](../bloque-03-desarrollo-de-sistemas/tema-03.md#67-consultas-jerárquicas-en-oracle)."
+    },
+    {
+      "id": 44,
+      "prompt": "¿Qué precisión máxima admite NUMBER(p,s) en Oracle 19c cuando se especifica p?",
+      "options": [
+        "32 dígitos.",
+        "38 dígitos.",
+        "18 dígitos.",
+        "64 dígitos."
+      ],
+      "answer": "B",
+      "explanation": "En `NUMBER(p,s)` de Oracle 19c, la precisión explícita `p` admite hasta 38 dígitos decimales. La escala `s` es un parámetro distinto. [Oracle 19c, tipos de datos SQL](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/Data-Types.html) · [Bloque III, tema 3, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#22-tipos-y-restricciones)."
+    },
+    {
+      "id": 45,
+      "prompt": "En Oracle 19c se buscan las filas de la primera consulta que no figuran en la segunda. Indique el operador de diferencia entre conjuntos disponible en esa versión.",
+      "options": [
+        "`INTERSECT`.",
+        "`EXCEPT`.",
+        "`UNION`.",
+        "`MINUS`."
+      ],
+      "answer": "D",
+      "explanation": "En Oracle 19c, `MINUS` devuelve las filas distintas de la primera consulta que no aparecen en la segunda. El orden de los operandos determina el sentido de la diferencia. [Oracle 19c, operadores de conjuntos](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/The-UNION-ALL-INTERSECT-MINUS-Operators.html) · [Bloque III, tema 3, § 5.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#54-operaciones-de-conjuntos)."
+    },
+    {
+      "id": 46,
+      "prompt": "¿Qué referencias identifican en el cuerpo PL/SQL de un disparador Oracle las imágenes anterior y nueva de una fila?",
+      "options": [
+        "PREVIOUS y CURRENT.",
+        "OLD_ROW y NEW_ROW.",
+        "deleted e inserted.",
+        ":OLD y :NEW."
+      ],
+      "answer": "D",
+      "explanation": "En el cuerpo PL/SQL de un disparador por fila de Oracle, `:OLD` accede a los valores anteriores y `:NEW` a los nuevos. Cada referencia se completa con el nombre de la columna. [Oracle 19c, disparadores DML](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/dml-triggers.html) · [Bloque III, tema 3, § 10.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#104-auditoría-de-notas-en-oracle)."
+    },
+    {
+      "id": 47,
+      "prompt": "¿Qué lenguaje procedimental se asocia a PostgreSQL?",
+      "options": [
+        "PL/pgSQL.",
+        "Transact-SQL.",
+        "OQL.",
+        "PL/SQL."
+      ],
+      "answer": "A",
+      "explanation": "PL/pgSQL es un lenguaje procedimental de PostgreSQL. Amplía SQL con variables, bloques y estructuras de control para escribir rutinas y funciones de disparador. [PostgreSQL 18, PL/pgSQL](https://www.postgresql.org/docs/18/plpgsql-overview.html) · [Bloque III, tema 3, § 1.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#15-principales-gestores-relacionales) · [Bloque III, tema 3, § 9.7](../bloque-03-desarrollo-de-sistemas/tema-03.md#97-comparación-de-dialectos)."
+    },
+    {
+      "id": 48,
+      "prompt": "¿Qué pseudocolumna indica la profundidad en una consulta jerárquica de Oracle?",
+      "options": [
+        "`ROWID`.",
+        "`LEVEL`.",
+        "`ROWNUM`.",
+        "`NEXTVAL`."
+      ],
+      "answer": "B",
+      "explanation": "`LEVEL` da la profundidad de una fila dentro de una consulta jerárquica de Oracle. La raíz tiene nivel 1 y cada salto hacia un descendiente incrementa el valor. [Bloque III, tema 3, § 6.7](../bloque-03-desarrollo-de-sistemas/tema-03.md#67-consultas-jerárquicas-en-oracle)."
+    },
+    {
+      "id": 49,
+      "prompt": "Un informe ordena las ventas de cada tienda por fecha e identificador. En cada fila se necesita el importe de la venta anterior de la misma tienda. Seleccione la función de ventana apropiada.",
+      "options": [
+        "`NTILE`.",
+        "`LAG`.",
+        "`LEAD`.",
+        "`RANK`."
+      ],
+      "answer": "B",
+      "explanation": "`LAG(importe)` recupera el importe de la fila anterior en el orden de la ventana. Al particionar por tienda y ordenar por fecha e identificador, la búsqueda queda restringida a la tienda correcta. [Bloque III, tema 3, § 6.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#66-funciones-de-ventana)."
+    },
+    {
+      "id": 50,
+      "prompt": "Justo después de un `UPDATE` en Transact-SQL se consulta el número de filas afectadas por esa instrucción. Seleccione la variable que proporciona el dato.",
+      "options": [
+        "`%FOUND`.",
+        "`SQL%ROWCOUNT`.",
+        "`@@ROWCOUNT`.",
+        "`TG_ARGV`."
+      ],
+      "answer": "C",
+      "explanation": "`@@ROWCOUNT` expone el total de filas afectadas o leídas por la última instrucción de Transact-SQL. Debe consultarse justo después del `UPDATE` para evitar que otra instrucción modifique su valor. [Microsoft Learn, @@ROWCOUNT](https://learn.microsoft.com/en-us/sql/t-sql/functions/rowcount-transact-sql) · [Bloque III, tema 3, § 9.7](../bloque-03-desarrollo-de-sistemas/tema-03.md#97-comparación-de-dialectos)."
+    },
+    {
+      "id": 51,
+      "prompt": "La consulta de municipios devuelve filas idénticas y solo se quiere conservar una copia de cada resultado. Para ello, en la sentencia `SELECT` se utiliza:",
+      "options": [
+        "`HAVING`.",
+        "`ALL`.",
+        "`GROUPING`.",
+        "`DISTINCT`."
+      ],
+      "answer": "D",
+      "explanation": "`DISTINCT` compara la combinación de columnas o expresiones de la lista `SELECT`. Deja una sola aparición de cada fila de resultado. [Bloque III, tema 3, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#32-duplicados-y-ordenación)."
+    },
+    {
+      "id": 52,
+      "prompt": "Una tabla de tres filas contiene los valores `7`, `NULL` y `NULL` en la columna numérica `columna`. ¿Qué expresión devuelve el número total de filas de la tabla?",
+      "options": [
+        "`COUNT(columna)`.",
+        "`AVG(columna)`.",
+        "`SUM(columna)`.",
+        "`COUNT(*)`."
+      ],
+      "answer": "D",
+      "explanation": "`COUNT(*)` cuenta las tres filas. `COUNT(columna)` devuelve 1 y tanto `SUM(columna)` como `AVG(columna)` devuelven 7, pues las tres funciones omiten los valores nulos de la columna. [Bloque III, tema 3, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-03.md#51-funciones-de-agregación)."
+    },
+    {
+      "id": 53,
+      "prompt": "¿Qué gestor SQL se caracteriza por su arquitectura embebida sin servidor independiente?",
+      "options": [
+        "SQLite.",
+        "Microsoft SQL Server.",
+        "IBM Db2.",
+        "Oracle Database."
+      ],
+      "answer": "A",
+      "explanation": "SQLite ejecuta el motor dentro del proceso de la aplicación a través de una biblioteca. La aplicación accede a la base sin conectarse a un servidor independiente. [SQLite, arquitectura del motor](https://www.sqlite.org/about.html) · [Bloque III, tema 3, § 1.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#15-principales-gestores-relacionales)."
+    },
+    {
+      "id": 54,
+      "prompt": "¿Qué subprograma de DBMS_SCHEDULER permite crear un trabajo?",
+      "options": [
+        "`CREATE_TRIGGER`.",
+        "`CREATE_TASK`.",
+        "`CREATE_EVENT`.",
+        "`CREATE_JOB`."
+      ],
+      "answer": "D",
+      "explanation": "`DBMS_SCHEDULER.CREATE_JOB` crea un trabajo en Oracle. Puede asociar la acción y su programación directamente o referenciando objetos del planificador. [Oracle 19c, DBMS_SCHEDULER](https://docs.oracle.com/en/database/oracle/oracle-database/19/arpls/DBMS_SCHEDULER.html) · [Bloque III, tema 3, § 11.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#112-oracle-dbms_scheduler)."
+    },
+    {
+      "id": 55,
+      "prompt": "En Oracle se quiere obtener la posición de `-` dentro de un código, no extraer los caracteres a su alrededor. Indique la función adecuada.",
+      "options": [
+        "`TRIM`.",
+        "`REPLACE`.",
+        "`SUBSTR`.",
+        "`INSTR`."
+      ],
+      "answer": "D",
+      "explanation": "`INSTR` busca una subcadena y devuelve su posición. Aplicada al guion `-`, indica dónde aparece dentro del código. [Oracle 19c, INSTR](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/INSTR.html) · [Bloque III, tema 3, § 3.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#36-funciones-específicas-de-oracle)."
+    },
+    {
+      "id": 56,
+      "prompt": "Un informe compara inscripciones y pagos. Debe conservar tanto las inscripciones sin pago como los pagos sin inscripción, además de las parejas coincidentes. Seleccione el tipo de reunión.",
+      "options": [
+        "`RIGHT OUTER JOIN`.",
+        "`FULL OUTER JOIN`.",
+        "`LEFT OUTER JOIN`.",
+        "`INNER JOIN`."
+      ],
+      "answer": "B",
+      "explanation": "`FULL OUTER JOIN` conserva las coincidencias, las inscripciones sin pago y los pagos sin inscripción. Rellena con nulos los atributos del lado sin pareja. [Oracle 19c, reuniones](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/Joins.html) · [Bloque III, tema 3, § 4.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#43-left-join-right-join-y-full-outer-join)."
+    },
+    {
+      "id": 57,
+      "prompt": "¿Qué cláusula de Oracle identifica las raíces de una consulta jerárquica?",
+      "options": [
+        "`START WITH`.",
+        "`ORDER SIBLINGS BY`.",
+        "`GROUP BY`.",
+        "`CONNECT BY`."
+      ],
+      "answer": "A",
+      "explanation": "`START WITH` selecciona las filas que actuarán como raíces. `CONNECT BY` define la relación que Oracle usa para encontrar descendientes. [Oracle 19c, consultas jerárquicas](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/Hierarchical-Queries.html) · [Bloque III, tema 3, § 6.7](../bloque-03-desarrollo-de-sistemas/tema-03.md#67-consultas-jerárquicas-en-oracle)."
+    },
+    {
+      "id": 58,
+      "prompt": "Al preparar un informe se necesita el primer teléfono informado de una lista de alternativas. La función que devuelve el primer argumento no nulo es:",
+      "options": [
+        "`IS NULL`.",
+        "`COALESCE`.",
+        "`NVL2`.",
+        "`NULLIF`."
+      ],
+      "answer": "B",
+      "explanation": "`COALESCE` examina los argumentos en el orden indicado y devuelve el primero distinto de `NULL`. Si no hay ningún teléfono informado, devuelve `NULL`. [Bloque III, tema 3, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#34-null-y-lógica-ternaria)."
+    },
+    {
+      "id": 59,
+      "prompt": "Tras un `FETCH` de un cursor explícito en PL/SQL, ¿qué atributo indica si se recuperó una fila?",
+      "options": [
+        "`%FOUND`.",
+        "`%TYPE`.",
+        "`%ISOPEN`.",
+        "`%ROWCOUNT`."
+      ],
+      "answer": "A",
+      "explanation": "Tras un `FETCH`, `%FOUND` indica si la operación recuperó una fila. `%NOTFOUND` señala lo contrario. [Oracle 19c, atributos de cursores](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/named-cursor-attribute.html) · [Bloque III, tema 3, § 9.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#95-cursores-y-excepciones-en-plsql)."
+    },
+    {
+      "id": 60,
+      "prompt": "En SQL se requiere convertir explícitamente una expresión a un tipo de destino. La construcción estándar que permite declararlo es:",
+      "options": [
+        "`CAST`.",
+        "`TRIM`.",
+        "`EXTRACT`.",
+        "`COALESCE`."
+      ],
+      "answer": "A",
+      "explanation": "`CAST(expresión AS tipo)` declara una conversión explícita e indica el tipo de destino. Su aplicación requiere que la conversión sea válida en el motor. [Bloque III, tema 3, § 3.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#35-funciones-escalares-y-case)."
+    },
+    {
+      "id": 61,
+      "prompt": "Un script introduce cambios en la estructura de la base mediante `CREATE`, `ALTER` y `DROP`. Esas sentencias se clasifican en la categoría siguiente:",
+      "options": [
+        "DCL.",
+        "DDL.",
+        "TCL.",
+        "DQL."
+      ],
+      "answer": "B",
+      "explanation": "`CREATE`, `ALTER` y `DROP` definen, modifican y eliminan objetos de la base de datos. Se clasifican como instrucciones de definición de datos o DDL. [Bloque III, tema 3, § 1.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#13-categorías-de-instrucciones) · [Bloque III, tema 3, § 2.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#24-modificación-y-eliminación-de-estructuras)."
+    },
+    {
+      "id": 62,
+      "prompt": "¿Qué variable de sistema de MySQL controla el estado del planificador de eventos?",
+      "options": [
+        "`job_queue_processes`.",
+        "`sql_mode`.",
+        "`autocommit`.",
+        "`event_scheduler`."
+      ],
+      "answer": "D",
+      "explanation": "`event_scheduler` es la variable de sistema de MySQL que controla el funcionamiento del Event Scheduler. Que exista un evento declarado es independiente de que el planificador esté activo. [MySQL 8.4, configuración del Event Scheduler](https://dev.mysql.com/doc/refman/8.4/en/events-configuration.html) · [Bloque III, tema 3, § 11.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#114-mysql-event-scheduler)."
+    },
+    {
+      "id": 63,
+      "prompt": "¿Qué orden describe el ciclo habitual de un cursor explícito en PL/SQL?",
+      "options": [
+        "FETCH, OPEN, CLOSE.",
+        "OPEN, FETCH, CLOSE.",
+        "OPEN, CLOSE, FETCH.",
+        "DECLARE, CLOSE, OPEN."
+      ],
+      "answer": "B",
+      "explanation": "`OPEN` abre el cursor y prepara el resultado, `FETCH` recupera filas y `CLOSE` libera el cursor cuando termina el recorrido. [Oracle 19c, cursores estáticos](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/static-sql.html) · [Bloque III, tema 3, § 9.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#95-cursores-y-excepciones-en-plsql)."
+    },
+    {
+      "id": 64,
+      "prompt": "Se combinan los resultados compatibles de dos consultas y no se quiere eliminar ninguna aparición repetida. Indique el operador de conjuntos adecuado.",
+      "options": [
+        "`UNION ALL`.",
+        "`EXCEPT`.",
+        "`UNION`.",
+        "`INTERSECT`."
+      ],
+      "answer": "A",
+      "explanation": "`UNION ALL` concatena las filas de consultas compatibles manteniendo todas las repeticiones. `UNION` elimina las filas duplicadas. [Bloque III, tema 3, § 5.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#54-operaciones-de-conjuntos)."
+    },
+    {
+      "id": 65,
+      "prompt": "En una búsqueda mediante `SELECT INTO` escalar de PL/SQL no se encuentra ninguna fila. La excepción resultante es:",
+      "options": [
+        "`NO_DATA_FOUND`.",
+        "`INVALID_CURSOR`.",
+        "`VALUE_ERROR`.",
+        "`TOO_MANY_ROWS`."
+      ],
+      "answer": "A",
+      "explanation": "Un `SELECT INTO` escalar necesita una fila para asignar el resultado a las variables. Si la búsqueda devuelve cero filas, Oracle lanza `NO_DATA_FOUND`. [Oracle 19c, SELECT INTO](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/SELECT-INTO-statement.html) · [Bloque III, tema 3, § 9.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#95-cursores-y-excepciones-en-plsql)."
+    },
+    {
+      "id": 66,
+      "prompt": "¿En qué año adoptó ANSI el primer estándar SQL?",
+      "options": [
+        "1989.",
+        "1986.",
+        "1992.",
+        "1976."
+      ],
+      "answer": "B",
+      "explanation": "ANSI aprobó la primera edición del estándar SQL en 1986. La adopción internacional por ISO se produjo posteriormente. [NIST, evolución del estándar de SQL](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication500-187.pdf) · [Bloque III, tema 3, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#12-ansi-sql-e-isoiec-9075)."
+    },
+    {
+      "id": 67,
+      "prompt": "En una expresión SQL se desea reemplazar por NULL un valor `cantidad` cuando coincida exactamente con otro valor `sentinela`. Si no coinciden, debe conservarse `cantidad`. Seleccione la función que admite directamente los dos operandos.",
+      "options": [
+        "`IFNULL`.",
+        "`NULLIF`.",
+        "`COALESCE`.",
+        "`NVL`."
+      ],
+      "answer": "B",
+      "explanation": "`NULLIF(a, b)` devuelve `NULL` si la comparación `a = b` resulta verdadera. En los demás casos devuelve el valor de `a`. [Bloque III, tema 3, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#34-null-y-lógica-ternaria)."
+    },
+    {
+      "id": 68,
+      "prompt": "¿Qué tipo SQL representa números decimales exactos con precisión y escala?",
+      "options": [
+        "`FLOAT`.",
+        "`REAL`.",
+        "`DECIMAL`.",
+        "`DOUBLE PRECISION`."
+      ],
+      "answer": "C",
+      "explanation": "`DECIMAL(p,s)` representa un número decimal exacto con precisión y escala. La precisión limita el total de dígitos y la escala establece cuántos corresponden a la parte decimal. [Bloque III, tema 3, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#22-tipos-y-restricciones)."
+    },
+    {
+      "id": 69,
+      "prompt": "¿Qué intervalo admite RAISE_APPLICATION_ERROR para códigos definidos por la aplicación?",
+      "options": [
+        "De −1 a −999.",
+        "De −10000 a −10999.",
+        "De −20999 a −20000, ambos incluidos.",
+        "De 20000 a 20999."
+      ],
+      "answer": "C",
+      "explanation": "Oracle reserva para `RAISE_APPLICATION_ERROR` el intervalo cerrado de −20999 a −20000. El código y el mensaje permiten comunicar al invocador el error de aplicación. [Oracle 19c, RAISE_APPLICATION_ERROR](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/plsql-error-handling.html) · [Bloque III, tema 3, § 9.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#95-cursores-y-excepciones-en-plsql)."
+    },
+    {
+      "id": 70,
+      "prompt": "En PostgreSQL 17, dentro de una transacción se ejecuta `SAVEPOINT p` y luego un `INSERT`. ¿Qué instrucción deshace ese `INSERT`, conserva los cambios anteriores al punto y deja abierta la transacción?",
+      "options": [
+        "`RELEASE SAVEPOINT p`.",
+        "`COMMIT`.",
+        "`ROLLBACK TO SAVEPOINT p`.",
+        "`ROLLBACK`."
+      ],
+      "answer": "C",
+      "explanation": "En PostgreSQL, `ROLLBACK TO SAVEPOINT p` deshace los cambios posteriores a `p`, incluido el `INSERT`. Los cambios anteriores se conservan y la transacción sigue abierta. [PostgreSQL 17, ROLLBACK TO SAVEPOINT](https://www.postgresql.org/docs/17/sql-rollback-to.html) · [Bloque III, tema 3, § 7.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#74-transacciones-y-propiedades-acid)."
+    },
+    {
+      "id": 71,
+      "prompt": "Después de varias operaciones `FETCH` de un cursor explícito en PL/SQL se necesita saber cuántas filas se han recuperado en total hasta el momento. Indique el atributo.",
+      "options": [
+        "`%ISOPEN`.",
+        "`%ROWCOUNT`.",
+        "`%NOTFOUND`.",
+        "`%FOUND`."
+      ],
+      "answer": "B",
+      "explanation": "En un cursor explícito, `%ROWCOUNT` cuenta las filas recuperadas hasta ese momento. Un `FETCH` que no recupera una fila no aumenta el total. [Oracle 19c, atributos de cursores](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/named-cursor-attribute.html) · [Bloque III, tema 3, § 9.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#95-cursores-y-excepciones-en-plsql)."
+    },
+    {
+      "id": 72,
+      "prompt": "¿Qué familia de normas internacionales define SQL?",
+      "options": [
+        "`ISO/IEC 19510`.",
+        "`ISO/IEC 9075`.",
+        "`ISO/IEC 25010`.",
+        "`ISO/IEC 10646`."
+      ],
+      "answer": "B",
+      "explanation": "ISO/IEC 9075 es la familia internacional que define SQL. Sus partes cubren el marco, el lenguaje básico y extensiones como módulos persistentes o consultas sobre grafos. [ISO/IEC 9075-1:2023](https://www.iso.org/standard/76583.html) · [Bloque III, tema 3, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#12-ansi-sql-e-isoiec-9075)."
+    },
+    {
+      "id": 73,
+      "prompt": "Una consulta de Oracle debe devolver la etiqueta `'informado'` si `correo` no es NULL y `'pendiente'` si es NULL. Se quiere utilizar la función de tres argumentos que acepta `correo` y ambas etiquetas. Selecciónela.",
+      "options": [
+        "`NULLIF`.",
+        "`LENGTH`.",
+        "`NVL`.",
+        "`NVL2`."
+      ],
+      "answer": "D",
+      "explanation": "`NVL2(expr, valor_si_no_nulo, valor_si_nulo)` devuelve el segundo argumento si `expr` tiene valor. Si `expr` es nulo, devuelve el tercero. [Oracle 19c, NVL2](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/NVL2.html) · [Bloque III, tema 3, § 3.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#36-funciones-específicas-de-oracle)."
+    },
+    {
+      "id": 74,
+      "prompt": "¿Qué función de Oracle devuelve una subcadena a partir de una posición?",
+      "options": [
+        "`LENGTH`.",
+        "`INSTR`.",
+        "`DECODE`.",
+        "`SUBSTR`."
+      ],
+      "answer": "D",
+      "explanation": "`SUBSTR` extrae una subcadena desde la posición indicada. Se puede indicar además cuántos caracteres debe abarcar. [Oracle 19c, SUBSTR](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/SUBSTR.html) · [Bloque III, tema 3, § 3.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#36-funciones-específicas-de-oracle)."
+    },
+    {
+      "id": 75,
+      "prompt": "Los dos primeros participantes empatan. Deben recibir ambos la posición 1 y el siguiente debe recibir la posición 2. Seleccione la función analítica que asigna esos rangos.",
+      "options": [
+        "`DENSE_RANK`.",
+        "`ROW_NUMBER`.",
+        "`LAG`.",
+        "`RANK`."
+      ],
+      "answer": "A",
+      "explanation": "`DENSE_RANK` da el mismo rango a las filas empatadas y continúa sin saltos. En el caso planteado, los rangos son 1, 1 y 2. [Bloque III, tema 3, § 6.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#66-funciones-de-ventana)."
+    },
+    {
+      "id": 76,
+      "prompt": "¿Qué granularidad admite MySQL 8.4 para disparadores DML ordinarios?",
+      "options": [
+        "Por fila.",
+        "Por instrucción.",
+        "Por base de datos.",
+        "Por transacción."
+      ],
+      "answer": "A",
+      "explanation": "MySQL 8.4 admite disparadores DML ordinarios por fila. `FOR EACH ROW` indica que se ejecutan para cada fila afectada. [MySQL 8.4, CREATE TRIGGER](https://dev.mysql.com/doc/refman/8.4/en/create-trigger.html) · [Bloque III, tema 3, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#103-nivel-de-fila-y-nivel-de-instrucción) · [Bloque III, tema 3, § 10.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#106-comparación-de-disparadores-por-motor)."
+    },
+    {
+      "id": 77,
+      "prompt": "En Oracle se quiere consultar la pseudocolumna que indica la localización de una fila, no su posición ordinal en la salida de una consulta. Seleccione la opción correcta.",
+      "options": [
+        "`ROW_NUMBER`.",
+        "`ROWNUM`.",
+        "`LEVEL`.",
+        "`ROWID`."
+      ],
+      "answer": "D",
+      "explanation": "`ROWID` representa la dirección de una fila en Oracle. `ROWNUM` se refiere al orden en que la consulta selecciona las filas y tiene un propósito distinto. [Oracle 19c, ROWID](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/ROWID-Pseudocolumn.html) · [Bloque III, tema 3, § 3.7](../bloque-03-desarrollo-de-sistemas/tema-03.md#37-pseudocolumnas-y-limitación-de-filas) · [Bloque III, tema 3, § 8.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#82-índices-y-optimización-en-oracle)."
+    },
+    {
+      "id": 78,
+      "prompt": "¿Qué almacena el tipo DATE de Oracle Database 19c?",
+      "options": [
+        "Fecha y hora hasta segundos, sin zona horaria.",
+        "Hora con zona horaria, sin componente de calendario.",
+        "Fecha de calendario sin componente horario.",
+        "Fecha y hora con nanosegundos y zona."
+      ],
+      "answer": "A",
+      "explanation": "El tipo `DATE` de Oracle 19c almacena año, mes, día, hora, minuto y segundo. No conserva fracciones de segundo ni zona horaria. [Oracle 19c, tipos de datos SQL](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/Data-Types.html) · [Bloque III, tema 3, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#22-tipos-y-restricciones) · [Bloque III, tema 3, § 3.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#36-funciones-específicas-de-oracle)."
+    },
+    {
+      "id": 79,
+      "prompt": "¿Qué procedimiento del agente de SQL Server permite crear un trabajo?",
+      "options": [
+        "`sp_add_job`.",
+        "`sp_add_event`.",
+        "`sp_create_trigger`.",
+        "`sp_start_agent`."
+      ],
+      "answer": "A",
+      "explanation": "`sp_add_job` crea la definición de un trabajo de SQL Server Agent. Los pasos y los horarios se asocian mediante operaciones específicas del agente. [Microsoft Learn, sp_add_job](https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-add-job-transact-sql) · [Bloque III, tema 3, § 11.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#115-comparación-de-planificadores)."
+    },
+    {
+      "id": 80,
+      "prompt": "En un bloque PL/SQL se intenta insertar un valor ya presente en una columna con restricción de unicidad que se comprueba al ejecutar la sentencia. Identifique la excepción predefinida que señala esa infracción.",
+      "options": [
+        "`NO_DATA_FOUND`.",
+        "`VALUE_ERROR`.",
+        "`DUP_VAL_ON_INDEX`.",
+        "`INVALID_CURSOR`."
+      ],
+      "answer": "C",
+      "explanation": "La inserción duplica un valor sujeto a una restricción de unicidad que se comprueba en la propia sentencia. Oracle señala esa infracción de clave única mediante `DUP_VAL_ON_INDEX`. [Oracle 19c, excepciones predefinidas](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/predefined-exceptions.html) · [Bloque III, tema 3, § 9.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#95-cursores-y-excepciones-en-plsql)."
+    },
+    {
+      "id": 81,
+      "prompt": "Un formulario de búsqueda recibe un apellido que puede contener comillas. Se necesita pasar su valor al SGBD sin incorporar ese texto como parte de la sintaxis de la consulta. Señale la técnica apropiada.",
+      "options": [
+        "Concatenación de cadenas sin validación.",
+        "Creación de índices únicos.",
+        "Uso de vistas materializadas.",
+        "Parametrización de valores."
+      ],
+      "answer": "D",
+      "explanation": "La parametrización envía los valores externos como datos enlazados a marcadores. Así el motor puede distinguir esos valores de la estructura SQL de la consulta. [Bloque III, tema 3, § 8.4](../bloque-03-desarrollo-de-sistemas/tema-03.md#84-sql-estático-dinámico-y-parametrizado) · [Bloque III, tema 3, § 9.8](../bloque-03-desarrollo-de-sistemas/tema-03.md#98-seguridad-rendimiento-y-mantenimiento)."
+    },
+    {
+      "id": 82,
+      "prompt": "¿Qué palabra inicia la sección declarativa opcional de un bloque anónimo PL/SQL?",
+      "options": [
+        "`BEGIN`.",
+        "`DECLARE`.",
+        "`EXCEPTION`.",
+        "`PACKAGE`."
+      ],
+      "answer": "B",
+      "explanation": "`DECLARE` abre la sección declarativa opcional del bloque anónimo PL/SQL. Le sigue `BEGIN`, que inicia la parte ejecutable. [Bloque III, tema 3, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#92-fundamentos-de-plsql)."
+    },
+    {
+      "id": 83,
+      "prompt": "Una consulta agrupa facturas por cliente. Se quieren mostrar solo los grupos cuya suma supera 1.000. Indique la cláusula que aplica esa condición a los grupos.",
+      "options": [
+        "`ORDER BY`.",
+        "`ON`.",
+        "`WHERE`.",
+        "`HAVING`."
+      ],
+      "answer": "D",
+      "explanation": "`HAVING SUM(importe) > 1000` filtra los grupos después de la agregación por cliente. `WHERE` filtra filas individuales antes de agrupar. [Bloque III, tema 3, § 5.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#52-group-by-y-having)."
+    },
+    {
+      "id": 84,
+      "prompt": "Las tablas A y B tienen una columna `id`. Se quiere expresar una reunión por igualdad de esa columna indicando solo su nombre y sin escribir `A.id = B.id`. Seleccione la cláusula que permite nombrar explícitamente la columna de reunión.",
+      "options": [
+        "`DISTINCT`.",
+        "`HAVING`.",
+        "`WHERE`.",
+        "`USING`."
+      ],
+      "answer": "D",
+      "explanation": "`USING (columna)` explicita una columna de igual nombre a ambos lados de la reunión. La igualdad se establece sin repetir la columna con los dos calificadores. [Bloque III, tema 3, § 4.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#46-using-natural-join-y-self-join)."
+    },
+    {
+      "id": 85,
+      "prompt": "Una variable PL/SQL debe adoptar el tipo de una columna de la tabla, sin declarar un registro con la fila completa. Indique el atributo que permite esa declaración.",
+      "options": [
+        "`%ROWTYPE`.",
+        "`%TYPE`.",
+        "`%ROWCOUNT`.",
+        "`%FOUND`."
+      ],
+      "answer": "B",
+      "explanation": "`%TYPE` toma el tipo de una única variable o columna. `%ROWTYPE` se emplea cuando se requiere un registro con todos los campos de la fila. [Oracle 19c, atributo %TYPE](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/TYPE-attribute.html) · [Bloque III, tema 3, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#92-fundamentos-de-plsql)."
+    },
+    {
+      "id": 86,
+      "prompt": "¿Qué parte de SQL:2023 se dedica a consultas sobre grafos de propiedades?",
+      "options": [
+        "`SQL/PGQ`.",
+        "`SQL/CLI`.",
+        "`SQL/PSM`.",
+        "`SQL/MED`."
+      ],
+      "answer": "A",
+      "explanation": "SQL/PGQ corresponde a la parte 16 de ISO/IEC 9075:2023. Define consultas SQL sobre grafos de propiedades. [ISO/IEC 9075-16:2023, SQL/PGQ](https://www.iso.org/standard/79473.html) · [Bloque III, tema 3, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#12-ansi-sql-e-isoiec-9075)."
+    },
+    {
+      "id": 87,
+      "prompt": "En Oracle se quiere ofrecer un nombre alternativo para una tabla, sin que ese alias conceda privilegios por sí mismo. Seleccione el objeto adecuado.",
+      "options": [
+        "`SEQUENCE`.",
+        "`PACKAGE`.",
+        "`SYNONYM`.",
+        "`ROLE`."
+      ],
+      "answer": "C",
+      "explanation": "Un sinónimo da un nombre alternativo al objeto de Oracle. El usuario sigue necesitando los privilegios exigidos por el objeto subyacente. [Oracle 19c, CREATE SYNONYM](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/CREATE-SYNONYM.html) · [Bloque III, tema 3, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#25-objetos-de-esquema-secuencias-e-identidades) · [Bloque III, tema 3, § 8.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#83-privilegios-y-roles-en-oracle)."
+    },
+    {
+      "id": 88,
+      "prompt": "¿Qué cláusula estándar limita el número de filas devueltas y está disponible en Oracle desde 12c?",
+      "options": [
+        "`FETCH FIRST`.",
+        "`ROWID`.",
+        "`LIMIT`.",
+        "`TOP`."
+      ],
+      "answer": "A",
+      "explanation": "`FETCH FIRST n ROWS ONLY` limita el número de filas devueltas y está disponible en Oracle desde 12c. Un `ORDER BY` define cuáles deben ocupar esas primeras posiciones. [Oracle 19c, SELECT](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/SELECT.html) · [Bloque III, tema 3, § 3.7](../bloque-03-desarrollo-de-sistemas/tema-03.md#37-pseudocolumnas-y-limitación-de-filas)."
+    },
+    {
+      "id": 89,
+      "prompt": "¿Qué reunión establece automáticamente la igualdad de las columnas de igual nombre?",
+      "options": [
+        "`CROSS JOIN`.",
+        "`FULL JOIN`.",
+        "`NATURAL JOIN`.",
+        "`SELF JOIN`."
+      ],
+      "answer": "C",
+      "explanation": "`NATURAL JOIN` toma todas las columnas cuyos nombres coinciden y las compara por igualdad. Con `USING` se indica expresamente qué nombres se comparan. [Bloque III, tema 3, § 4.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#46-using-natural-join-y-self-join)."
+    },
+    {
+      "id": 90,
+      "prompt": "¿Qué orden separa lotes en clientes de SQL Server como SSMS y sqlcmd, sin ser una sentencia T-SQL enviada al servidor?",
+      "options": [
+        "`GO`.",
+        "`EXECUTE`.",
+        "`DELIMITER`.",
+        "`COMMIT`."
+      ],
+      "answer": "A",
+      "explanation": "`GO` separa lotes en clientes de SQL Server como SSMS y sqlcmd. El cliente interpreta la orden y envía al servidor las sentencias de cada lote. [Microsoft Learn, separador GO](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/sql-server-utilities-statements-go) · [Bloque III, tema 3, § 9.7](../bloque-03-desarrollo-de-sistemas/tema-03.md#97-comparación-de-dialectos)."
+    },
+    {
+      "id": 91,
+      "prompt": "¿Qué función de Oracle convierte texto en un valor DATE según un formato?",
+      "options": [
+        "`TO_CHAR`.",
+        "`TO_TIMESTAMP`.",
+        "`TO_DATE`.",
+        "`TO_NUMBER`."
+      ],
+      "answer": "C",
+      "explanation": "`TO_DATE` interpreta texto y devuelve un valor `DATE` en Oracle. La máscara explícita permite indicar qué parte corresponde al día, al mes y al año. [Oracle 19c, TO_DATE](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/TO_DATE.html) · [Bloque III, tema 3, § 3.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#36-funciones-específicas-de-oracle)."
+    },
+    {
+      "id": 92,
+      "prompt": "En PostgreSQL 18, una restricción de unicidad debe considerar equivalentes dos valores nulos. Indique la opción que activa este comportamiento.",
+      "options": [
+        "`NULLS NOT DISTINCT`.",
+        "`DEFAULT ON NULL`.",
+        "`NULLS FIRST`.",
+        "`IS DISTINCT FROM`."
+      ],
+      "answer": "A",
+      "explanation": "En PostgreSQL 18, `NULLS NOT DISTINCT` hace que la comprobación de unicidad trate los nulos como iguales. Una restricción `UNIQUE` de una sola columna con esa opción admite como máximo un nulo. [PostgreSQL 18, restricciones](https://www.postgresql.org/docs/18/ddl-constraints.html) · [Bloque III, tema 3, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#22-tipos-y-restricciones)."
+    },
+    {
+      "id": 93,
+      "prompt": "¿Qué extensión procedimental caracteriza a Oracle Database?",
+      "options": [
+        "PL/pgSQL.",
+        "CQL.",
+        "PL/SQL.",
+        "Transact-SQL."
+      ],
+      "answer": "C",
+      "explanation": "PL/SQL es la extensión procedimental de Oracle Database. Añade bloques, variables, estructuras de control y manejo de excepciones al trabajo con sentencias SQL. [Oracle 19c, referencia PL/SQL](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/) · [Bloque III, tema 3, § 1.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#15-principales-gestores-relacionales) · [Bloque III, tema 3, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#92-fundamentos-de-plsql)."
+    },
+    {
+      "id": 94,
+      "prompt": "¿Qué afirmación sobre un disparador AFTER DML ordinario es correcta?",
+      "options": [
+        "Se ejecuta una vez confirmada la transacción que lo activó.",
+        "Se activa por modificaciones del esquema de la base de datos.",
+        "Su ejecución posterior al cambio no implica que la transacción esté confirmada.",
+        "Se ejecuta una vez por transacción, en lugar de vincularse a una sentencia o fila."
+      ],
+      "answer": "C",
+      "explanation": "`AFTER` fija el momento del disparador respecto de la operación DML. La transacción aún puede revertirse porque la operación y la confirmación son momentos distintos. [Oracle 19c, disparadores DML](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/dml-triggers.html) · [Bloque III, tema 3, § 10.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#102-before-after-e-instead-of) · [Bloque III, tema 3, § 10.7](../bloque-03-desarrollo-de-sistemas/tema-03.md#107-riesgos-y-criterios-de-uso)."
+    },
+    {
+      "id": 95,
+      "prompt": "¿Qué paquete Oracle proporciona PUT_LINE para escribir mensajes en un búfer de salida?",
+      "options": [
+        "`DBMS_OUTPUT`.",
+        "`DBMS_ASSERT`.",
+        "`DBMS_XPLAN`.",
+        "`DBMS_SCHEDULER`."
+      ],
+      "answer": "A",
+      "explanation": "`DBMS_OUTPUT.PUT_LINE` deposita mensajes en un búfer de salida. El cliente debe recuperar ese búfer para mostrar los mensajes. [Oracle 19c, DBMS_OUTPUT](https://docs.oracle.com/en/database/oracle/oracle-database/19/arpls/DBMS_OUTPUT.html) · [Bloque III, tema 3, § 9.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#96-paquetes-plsql)."
+    },
+    {
+      "id": 96,
+      "prompt": "¿Qué edición de SQL incorporó las consultas recursivas y capacidades objeto-relacionales?",
+      "options": [
+        "`SQL:2016`.",
+        "`SQL:1999`.",
+        "`SQL-86`.",
+        "`SQL-89`."
+      ],
+      "answer": "B",
+      "explanation": "SQL:1999 amplió el estándar con consultas recursivas y capacidades objeto-relacionales. La recursión permite, por ejemplo, expresar un recorrido jerárquico con una CTE. [Oracle, referencias al estándar SQL:1999](https://docs.oracle.com/cd/B13789_01/server.101/b10759/intro002.htm) · [Bloque III, tema 3, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#12-ansi-sql-e-isoiec-9075) · [Bloque III, tema 3, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#65-tablas-derivadas-y-expresiones-comunes-de-tabla)."
+    },
+    {
+      "id": 97,
+      "prompt": "¿Qué cláusula PL/SQL es una sugerencia al compilador para evitar ciertas copias de parámetros OUT e IN OUT?",
+      "options": [
+        "`CONSTANT`.",
+        "`DETERMINISTIC`.",
+        "`AUTHID`.",
+        "`NOCOPY`."
+      ],
+      "answer": "D",
+      "explanation": "`NOCOPY` sugiere al compilador de PL/SQL que evite ciertas copias de parámetros `OUT` e `IN OUT`. El compilador puede ignorar la sugerencia. [Oracle 19c, parámetros de subprogramas](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/subprogram-parameters.html) · [Bloque III, tema 3, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#92-fundamentos-de-plsql)."
+    },
+    {
+      "id": 98,
+      "prompt": "Una consulta SQL debe generar todas las parejas posibles entre dos tablas, sin exigir coincidencia de valores. Seleccione la reunión correspondiente.",
+      "options": [
+        "`INNER JOIN`.",
+        "`NATURAL JOIN`.",
+        "`LEFT JOIN`.",
+        "`CROSS JOIN`."
+      ],
+      "answer": "D",
+      "explanation": "`CROSS JOIN` produce el producto cartesiano. Si las tablas contienen m y n filas, la reunión genera m × n parejas sin condición de coincidencia. [Bloque III, tema 3, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-03.md#41-cross-join-y-producto-cartesiano)."
+    },
+    {
+      "id": 99,
+      "prompt": "¿Qué afirmación sobre BOOLEAN en Oracle Database 19c es correcta?",
+      "options": [
+        "Es un tipo SQL de columna, pero no de PL/SQL.",
+        "No existe en PL/SQL.",
+        "Está disponible en PL/SQL, pero no como tipo de columna SQL.",
+        "Es sinónimo de BLOB."
+      ],
+      "answer": "C",
+      "explanation": "En Oracle Database 19c, `BOOLEAN` se puede declarar en PL/SQL. Esa disponibilidad no permite usarlo como tipo de columna SQL en dicha versión. [Oracle 19c, tipos predefinidos de PL/SQL](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/plsql-predefined-data-types.html) · [Bloque III, tema 3, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#22-tipos-y-restricciones) · [Bloque III, tema 3, § 9.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#92-fundamentos-de-plsql)."
+    },
+    {
+      "id": 100,
+      "prompt": "¿Qué directiva PL/SQL asocia una excepción declarada a un código de error Oracle?",
+      "options": [
+        "`PRAGMA EXCEPTION_INIT`.",
+        "`PRAGMA AUTONOMOUS_TRANSACTION`.",
+        "`RAISE` sin argumento.",
+        "`WHEN OTHERS`."
+      ],
+      "answer": "A",
+      "explanation": "`PRAGMA EXCEPTION_INIT` vincula el nombre de una excepción declarada en PL/SQL con un código de error de Oracle. Después se puede usar ese nombre en un manejador `WHEN`. [Oracle 19c, EXCEPTION_INIT](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/EXCEPTION_INIT-pragma.html) · [Bloque III, tema 3, § 9.5](../bloque-03-desarrollo-de-sistemas/tema-03.md#95-cursores-y-excepciones-en-plsql)."
+    },
+    {
+      "id": 101,
+      "prompt": "Teniendo una base de datos relacional, con una tabla \"Empleados\" con campos {Id, Nombre, Puesto, Salario,....}, indique cuál sería una forma válida de comenzar la creación de un Trigger en ANSI SQL, si lo que se quiere validar es un cambio de valor del campo \"Salario\":",
+      "options": [
+        "CREATE TRIGGER Validar_salario BEFORE UPDATE OF Salario OF TABLE Empleados",
+        "CREATE NEW TRIGGER BEFORE UPDATE OF Salario ON Empleados",
+        "CREATE TRIGGER Validar_salario IN Empleados BEFORE UPDATE OF Salario",
+        "CREATE TRIGGER Validar_salario BEFORE UPDATE OF Salario ON Empleados"
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 42
+      },
+      "explanation": "BEFORE UPDATE OF Salario ON Empleados es el inicio del disparador que vigila actualizaciones de ese campo. [Bloque III, tema 3, § 10](../bloque-03-desarrollo-de-sistemas/tema-03.md#10-disparadores)"
+    },
+    {
+      "id": 102,
+      "prompt": "Si utilizamos el gestor de base de datos Oracle (v.10g), ¿qué podríamos hacer si dentro de una transacción de la base de datos se quiere establecer un punto de recuperación?",
+      "options": [
+        "Utilizar la sentencia SAVEPOINT y así definir un punto de salvaguarda dentro de una transacción.",
+        "Utilizar la sentencia ROLLBACK y así definir un punto de salvaguarda dentro de una transacción",
+        "Usar los comandos GRANT para dar permisos adecuados de administrador DBA sobre las tablas.",
+        "Utilizar la sentencia RECOVERPOINT y así definir un punto de salvaguarda dentro de una transacción."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 43
+      },
+      "explanation": "SAVEPOINT crea un punto dentro de una transacción al que se puede regresar con ROLLBACK TO sin revertir todo. [Bloque III, tema 3, § 7](../bloque-03-desarrollo-de-sistemas/tema-03.md#7-manipulación-de-datos-y-transacciones)"
+    },
+    {
+      "id": 103,
+      "prompt": "Con respecto a las sentencias del lenguaje SQL, indique la respuesta INCORRECTA:",
+      "options": [
+        "Sentencia DELETE sirve para borrar en forma sencilla distintos objetos como por ejemplo base de datos, tablas o índices.",
+        "La sentencia INSERT agrega uno o más registros a una tabla en una base de datos relacional.",
+        "La sentencia UPDATE modifica los valores de un conjunto de registros existentes en una tabla.",
+        "La sentencia GRANT se utiliza para dar permisos a un usuario."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 22
+      },
+      "explanation": "DELETE elimina filas; DROP elimina objetos o estructuras como una tabla o una base de datos. [Bloque III, tema 3, § 7](../bloque-03-desarrollo-de-sistemas/tema-03.md#7-manipulación-de-datos-y-transacciones)"
+    },
+    {
+      "id": 104,
+      "prompt": "Señale la respuesta INCORRECTA. Los tipos más corrientes de anomalías de base de datos son:",
+      "options": [
+        "Lecturas no repetibles.",
+        "Lecturas hundidas.",
+        "Lecturas sucias.",
+        "Lecturas fantasma."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 42
+      },
+      "explanation": "Las anomalías normalizadas incluyen lecturas sucias, no repetibles y fantasma; lecturas hundidas no es una de ellas. [Bloque III, tema 3, § 7](../bloque-03-desarrollo-de-sistemas/tema-03.md#7-manipulación-de-datos-y-transacciones)"
+    },
+    {
+      "id": 105,
+      "prompt": "En SQL, ¿cómo se pueden eliminar los datos en una tabla, pero no la propia definición de la tabla?",
+      "options": [
+        "DROP TABLE",
+        "DELETE",
+        "REMOVE",
+        "ERASE"
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 43
+      },
+      "explanation": "DELETE elimina datos conservando la definición de tabla, a diferencia de DROP TABLE. [Bloque III, tema 3, § 7](../bloque-03-desarrollo-de-sistemas/tema-03.md#7-manipulación-de-datos-y-transacciones)"
+    },
+    {
+      "id": 106,
+      "prompt": "Referente al comando DROP de SQL, es correcto decir:",
+      "options": [
+        "Es un comando DCL.",
+        "Puede ser ejecutado por disparadores (triggers).",
+        "Se utiliza para eliminar la estructura de una tabla junto con cualquier dato almacenado en ella.",
+        "Utiliza WHERE para condiciones de filtrado."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 38
+      },
+      "explanation": "DROP TABLE elimina definición y filas; DELETE elimina filas y mantiene la estructura. [Bloque III, tema 3, § 2](../bloque-03-desarrollo-de-sistemas/tema-03.md#2-esquema-de-trabajo-y-definición-de-datos)"
+    },
+    {
+      "id": 107,
+      "prompt": "¿A qué tipo de comandos SQL pertenece la instrucción DENY en Transact-SQL?",
+      "options": [
+        "DCL.",
+        "DQL.",
+        "DML.",
+        "TCL."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 42
+      },
+      "explanation": "DENY en Transact-SQL expresa una denegación explícita de permisos y forma parte del control de acceso DCL. [Bloque III, tema 3, § 8](../bloque-03-desarrollo-de-sistemas/tema-03.md#8-vistas-índices-permisos-y-acceso-desde-aplicaciones)"
+    },
+    {
+      "id": 108,
+      "prompt": "En SQL, si se quiere restituir todas las modificaciones de datos realizadas desde el inicio de una transacción, o desde un punto de retorno, se debe usar la sentencia:",
+      "options": [
+        "SAVEPOINT",
+        "DELETE",
+        "ROLLBACK",
+        "RETURNBACK"
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 43
+      },
+      "explanation": "ROLLBACK revierte una transacción desde su inicio o, con la cláusula correspondiente, hasta un SAVEPOINT. [Bloque III, tema 3, § 7](../bloque-03-desarrollo-de-sistemas/tema-03.md#7-manipulación-de-datos-y-transacciones)"
+    },
+    {
+      "id": 109,
+      "prompt": "En una base de datos relacional existe una tabla \"Departamento\". Si lo que se quiere validar es un cambio antes del evento, indique cuál sería una forma válida de comenzar la creación de un Trigger en el estándar ANSI SQL:",
+      "options": [
+        "CREATE TRIGGER Validar_cambio BEFORE UPDATE OF TABLE Departamento",
+        "CREATE NEW TRIGGER Validar_cambio OF Departamento BEFORE UPDATE",
+        "CREATE TRIGGER Validar_cambio ON TABLE Departamento BEFORE UPDATE",
+        "CREATE TRIGGER Validar_cambio BEFORE UPDATE ON Departamento"
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 44
+      },
+      "explanation": "La sintaxis BEFORE UPDATE ON Departamento identifica el momento y evento del disparador y la tabla. [Bloque III, tema 3, § 10](../bloque-03-desarrollo-de-sistemas/tema-03.md#10-disparadores)"
+    },
+    {
+      "id": 110,
+      "prompt": "¿Qué tipos de disparadores o triggers contempla SQL Server?",
+      "options": [
+        "DML, DMC y AFTER.",
+        "DML, DDL y LOGON.",
+        "DML, DDL y EXTENDS.",
+        "DML, DMZ y FTL."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 38
+      },
+      "explanation": "SQL Server distingue disparadores DML, DDL y LOGON, vinculados a cambios de datos, estructura e inicio de sesión. [Bloque III, tema 3, § 10](../bloque-03-desarrollo-de-sistemas/tema-03.md#10-disparadores)"
+    },
+    {
+      "id": 111,
+      "prompt": "En relación a los niveles de aislamiento de transacción que se definen mediante ANSI SQL, indique cuál de las siguientes sentencias es correcta:",
+      "options": [
+        "La lectura repetible protege contra la lectura sucia y la lectura no repetible, pero no contra la lectura fantasma.",
+        "La lectura no confirmada protege contra la lectura sucia, pero no contra la lectura no repetible, ni contra la lectura fantasma.",
+        "La lectura confirmada no protege contra la lectura sucia, ni contra la lectura no repetible, ni contra la lectura fantasma.",
+        "Serializable protege contra la lectura sucia y la lectura fantasma, pero no contra la lectura no repetible."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 39
+      },
+      "explanation": "En ANSI SQL Repeatable Read elimina lecturas sucias y no repetibles, pero puede permitir fantasmas; Serializable también los evita. [Bloque III, tema 3, § 7](../bloque-03-desarrollo-de-sistemas/tema-03.md#7-manipulación-de-datos-y-transacciones)"
+    },
+    {
+      "id": 112,
+      "prompt": "En el sistema gestor de base de datos Oracle, indique qué valor numérico devolverá la ejecución de la siguiente sentencia: SELECT INSTR('Corporate Floor','or', 3, 2) \"Prueba\" FROM DUAL;",
+      "options": [
+        "2",
+        "5",
+        "13",
+        "14"
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 40
+      },
+      "explanation": "INSTR busca desde posición 3 la segunda aparición de or: la primera desde allí comienza en 5 y la segunda en 14. [Bloque III, tema 3, § 3.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#36-funciones-específicas-de-oracle)"
+    },
+    {
+      "id": 113,
+      "prompt": "¿Cuáles son los tipos de procedimientos almacenados que se pueden usar en SQL Server?",
+      "options": [
+        "Definidos por el usuario, temporales, de sistema y extendidos.",
+        "Definidos por el usuario, locales, de sistema, almacenados y extendidos.",
+        "Definidos por el usuario, locales, de sistema y almacenados.",
+        "Definidos por el usuario, globales, de sistema y extendidos."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "reserva",
+        "number": 4
+      },
+      "explanation": "SQL Server distingue procedimientos definidos por el usuario, temporales, de sistema y extendidos. [Bloque III, tema 3, § 9](../bloque-03-desarrollo-de-sistemas/tema-03.md#9-procedimientos-y-funciones-almacenadas)"
+    }
+  ]
+}

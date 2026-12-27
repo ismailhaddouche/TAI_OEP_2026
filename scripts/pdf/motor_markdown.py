@@ -23,7 +23,7 @@ from .estilo.ribetes import bloque_de_titulo, comprobar_ribete, pintar_ribete
 from .validar_fuentes import separar_fuentes_apunte
 from playwright.sync_api import sync_playwright
 
-ROOT = Path(__file__).resolve().parents[2]
+from .programa import ROOT
 MM = 72 / 25.4
 
 CSS = """
@@ -448,11 +448,11 @@ def pdf_bytes(page, body, base, css, render=False, questions=0, practical_statem
                 raise RuntimeError("El final del enunciado no está en la primera página")
     return data, result["count"]
 
-def validate_mermaid(page, paths, origin):
+def validate_mermaid(page, paths, origin, fuentes=None):
     """Comprobar la sintaxis de todos los diagramas antes de maquetar el PDF."""
     diagrams = []
     for path in paths:
-        source = path.read_text(encoding="utf-8")
+        source = fuentes[path] if fuentes is not None else path.read_text(encoding="utf-8")
         matches = list(re.finditer(
             r"^[ \t]*\x60{3}mermaid[ \t]*\n(.*?)^[ \t]*\x60{3}[ \t]*$",
             source, re.M | re.S))
@@ -627,7 +627,7 @@ def opciones(descripcion, *, admite_resaltado=False):
 
 
 @contextmanager
-def navegador(chromium, paths):
+def navegador(chromium, paths, fuentes=None):
     if not (ROOT / "node_modules/mermaid/dist/mermaid.esm.min.mjs").is_file():
         raise RuntimeError("Instale Mermaid: npm install --no-save --package-lock=false mermaid@11.12.0")
     css = (ROOT / "recursos/estilo.css").read_text(encoding="utf-8") + CSS
@@ -647,7 +647,7 @@ def navegador(chromium, paths):
                         if msg.type == "warning" or msg.text.startswith(
                             ("Cabeceras comprobadas:", "Espacios Mermaid normalizados:")) else None)
                 page.set_default_timeout(120000)
-                validate_mermaid(page, paths, origin)
+                validate_mermaid(page, paths, origin, fuentes)
                 yield page, origin, css
             finally:
                 browser.close()
@@ -667,14 +667,13 @@ def pandoc(*, path=None, source=None, secciones=False):
 
 
 def entrada_markdown(page, origin, css, path, titulo, bloque, cabecera,
-                     respuesta=False, enunciado=False, comprobar=None, omitir_fuentes=False):
-    source = path.read_text(encoding="utf-8")
+                     respuesta=False, enunciado=False, comprobar=None, omitir_fuentes=False, source=None):
+    if source is None:
+        source = path.read_text(encoding="utf-8")
     if omitir_fuentes:
         # La bibliografía sigue en el Markdown; se excluye antes de maquetar.
         source, _ = separar_fuentes_apunte(source)
-        body = pandoc(source=source)
-    else:
-        body = pandoc(path=path)
+    body = pandoc(source=source)
     if respuesta:
         body = '<main class="tai-solucionario-practico">' + body + '</main>'
     base = origin + "/" + path.parent.relative_to(ROOT).as_posix() + "/"
@@ -697,18 +696,18 @@ def entrada_markdown(page, origin, css, path, titulo, bloque, cabecera,
                 solution=respuesta, header=cabecera)
 
 
-def html_anexo(path):
+def html_anexo(path, source):
     repositorio, revision = origen_github()
     origen = path.relative_to(ROOT).as_posix()
     base = f"{repositorio}/blob/{revision}/{origen}"
-    body = pandoc(path=path, secciones=True)
+    body = pandoc(source=source, secciones=True)
     body = re.sub(r'(<a\b[^>]*\bhref=")([^"]+)(")',
                   lambda m: m[1] + html.escape(urljoin(base, html.unescape(m[2]))) + m[3], body)
     return '<main class="tai-anexo">' + body + '</main>'
 
 
-def entrada_anexo(page, origin, css, path, titulo, preguntas):
-    data, count = pdf_bytes(page, html_anexo(path), origin + "/", css)
+def entrada_anexo(page, origin, css, path, titulo, preguntas, source):
+    data, count = pdf_bytes(page, html_anexo(path, source), origin + "/", css)
     with open_pdf(data) as doc:
         texto = "\n".join(pagina.get_text() for pagina in doc)
         encontradas = [int(n) for n in re.findall(r"\bPregunta\s+(\d+)\s*·\s*[A-D]\b", texto)]

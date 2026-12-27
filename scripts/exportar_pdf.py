@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Entrada anterior para los tres volúmenes de Markdown."""
+"""Entrada anterior para Apuntes, Tests y Supuestos."""
 import sys
 from pathlib import Path
 

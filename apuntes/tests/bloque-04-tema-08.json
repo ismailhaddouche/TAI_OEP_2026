@@ -1,0 +1,1368 @@
+{
+  "id": "IV.8",
+  "title": "Internet: arquitectura de red. Origen, evolución y estado actual. Principales servicios. Protocolos HTTP, HTTPS y SSL/TLS.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "Al definir un servidor virtual de Apache HTTP Server se necesita indicar su nombre principal. Seleccione la directiva correspondiente:",
+      "options": [
+        "`ErrorLog`",
+        "`DocumentRoot`",
+        "`DirectoryIndex`",
+        "`ServerName`"
+      ],
+      "answer": "D",
+      "explanation": "En Apache HTTP Server, `ServerName` establece el nombre principal con el que se identifica un servidor virtual. Los nombres adicionales se declaran con `ServerAlias`. [Apache HTTP Server, directivas del núcleo](https://httpd.apache.org/docs/2.4/mod/core.html) · [Bloque IV, tema 8, § 8.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#81-comprobaciones-básicas)."
+    },
+    {
+      "id": 2,
+      "prompt": "¿Qué RFC especifica HTTP/3?",
+      "options": [
+        "RFC 9113.",
+        "RFC 9114.",
+        "RFC 9111.",
+        "RFC 9001."
+      ],
+      "answer": "B",
+      "explanation": "El RFC 9114 especifica HTTP/3, que transporta los intercambios HTTP sobre flujos QUIC. La semántica común de los métodos y códigos de estado se define en el RFC 9110. [RFC 9114](https://www.rfc-editor.org/rfc/rfc9114.html) · [Bloque IV, tema 8, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#51-fundamentos-y-versiones)."
+    },
+    {
+      "id": 3,
+      "prompt": "¿Qué método WebDAV crea una colección?",
+      "options": [
+        "UNLOCK.",
+        "PROPFIND.",
+        "MOVE.",
+        "MKCOL."
+      ],
+      "answer": "D",
+      "explanation": "MKCOL crea una colección WebDAV en el URI de la petición. Una colección permite organizar otros recursos, de forma comparable a un directorio. [RFC 4918](https://www.rfc-editor.org/rfc/rfc4918.html) · [Bloque IV, tema 8, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#53-métodos-http)."
+    },
+    {
+      "id": 4,
+      "prompt": "¿Qué protocolo de distribución de archivos entre pares utiliza piezas de archivos distribuidas entre participantes?",
+      "options": [
+        "LDAP.",
+        "NTP.",
+        "BitTorrent.",
+        "SMTP."
+      ],
+      "answer": "C",
+      "explanation": "BitTorrent divide el contenido en piezas que los participantes pueden intercambiar entre sí. Cada participante puede recibir partes de varios pares y distribuir a otros las que ya posee. [BitTorrent, BEP 3](https://www.bittorrent.org/beps/bep_0003.html) · [Bloque IV, tema 8, § 4.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#41-servicios-y-protocolos)."
+    },
+    {
+      "id": 5,
+      "prompt": "¿Qué mecanismo de acuerdo de claves efímero permite secreto hacia adelante cuando se utiliza adecuadamente?",
+      "options": [
+        "ECDHE.",
+        "RSA estático.",
+        "Base64.",
+        "MD5."
+      ],
+      "answer": "A",
+      "explanation": "ECDHE establece un secreto de sesión mediante claves efímeras de curva elíptica. Con parámetros adecuados, el compromiso posterior de una clave de autenticación de largo plazo no permite derivar el secreto de sesiones anteriores. [RFC 9846](https://www.rfc-editor.org/rfc/rfc9846.html) · [Bloque IV, tema 8, § 6.2](../bloque-04-sistemas-y-comunicaciones/tema-08.md#62-componentes-y-algoritmos)."
+    },
+    {
+      "id": 6,
+      "prompt": "¿Qué RFC de 2022 especifica HTTP/1.1?",
+      "options": [
+        "RFC 9110.",
+        "RFC 9114.",
+        "RFC 9113.",
+        "RFC 9112."
+      ],
+      "answer": "D",
+      "explanation": "El RFC 9112 especifica el formato de los mensajes y el funcionamiento de las conexiones HTTP/1.1. El RFC 9110 define la semántica que comparten las distintas versiones de HTTP. [RFC 9112](https://www.rfc-editor.org/rfc/rfc9112.html) · [Bloque IV, tema 8, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#51-fundamentos-y-versiones)."
+    },
+    {
+      "id": 7,
+      "prompt": "El servidor quiere que el navegador presente un recurso como adjunto y sugerir un nombre para la descarga. El campo de respuesta que permite indicarlo es:",
+      "options": [
+        "`Content-Location`",
+        "`Content-Encoding`",
+        "`Content-Type`",
+        "`Content-Disposition`"
+      ],
+      "answer": "D",
+      "explanation": "`Content-Disposition` con la disposición `attachment` indica que la respuesta debe tratarse como adjunto. Los parámetros `filename` o `filename*` permiten sugerir un nombre al guardarla. [RFC 6266](https://www.rfc-editor.org/rfc/rfc6266.html) · [Bloque IV, tema 8, § 5.5](../bloque-04-sistemas-y-comunicaciones/tema-08.md#55-cabeceras-y-negociación-de-contenido)."
+    },
+    {
+      "id": 8,
+      "prompt": "¿Qué vulnerabilidad histórica se asocia a la compresión de respuestas HTTP con secretos?",
+      "options": [
+        "Logjam.",
+        "POODLE.",
+        "BREACH.",
+        "Heartbleed."
+      ],
+      "answer": "C",
+      "explanation": "BREACH se asocia a la exposición de información confidencial en respuestas HTTP comprimidas. La mitigación corresponde a la capa de aplicación, por ejemplo, excluyendo de la compresión las respuestas que contienen secretos. [RFC 7457](https://www.rfc-editor.org/rfc/rfc7457.html) · [Bloque IV, tema 8, § 6.6](../bloque-04-sistemas-y-comunicaciones/tema-08.md#66-vulnerabilidades-históricas-y-mitigación)."
+    },
+    {
+      "id": 9,
+      "prompt": "¿Qué extensión TLS 1.3 transporta las contribuciones al acuerdo de claves?",
+      "options": [
+        "`signature_algorithms`",
+        "`supported_versions`",
+        "`server_name`",
+        "`key_share`"
+      ],
+      "answer": "D",
+      "explanation": "La extensión `key_share` lleva las contribuciones públicas al establecimiento de claves de TLS 1.3. Los extremos las usan para derivar el secreto compartido del intercambio. [RFC 9846](https://www.rfc-editor.org/rfc/rfc9846.html) · [Bloque IV, tema 8, § 6.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#63-establecimiento-tls-13) · [Bloque IV, tema 8, § 6.5](../bloque-04-sistemas-y-comunicaciones/tema-08.md#65-extensiones-relevantes)."
+    },
+    {
+      "id": 10,
+      "prompt": "El cambio de URL es temporal y el cliente debe conservar el método en la redirección automática. ¿Cuál de los siguientes códigos HTTP reúne ambas condiciones?",
+      "options": [
+        "308.",
+        "303.",
+        "307.",
+        "302."
+      ],
+      "answer": "C",
+      "explanation": "El código 307 (Temporary Redirect) indica un cambio temporal de ubicación. Si el cliente sigue automáticamente la redirección, conserva el método de la petición. [RFC 9110, § 15.4.8](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.4.8) · [Bloque IV, tema 8, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado)."
+    },
+    {
+      "id": 11,
+      "prompt": "Indique la organización que elabora estándares técnicos de Internet, como los de HTTP, dentro del proceso de normalización que culmina con su publicación como RFC.",
+      "options": [
+        "W3C.",
+        "ISO.",
+        "IETF.",
+        "ICANN."
+      ],
+      "answer": "C",
+      "explanation": "La IETF (Internet Engineering Task Force) desarrolla estándares técnicos de Internet, entre ellos las especificaciones de HTTP. Los documentos aprobados pueden publicarse en la serie RFC. [IETF, proceso de normalización](https://www.ietf.org/process/process/) · [Bloque IV, tema 8, § 1.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#13-gobernanza-y-normalización)."
+    },
+    {
+      "id": 12,
+      "prompt": "Antes de transferir datos de aplicación en una conexión TLS, los extremos negocian parámetros y establecen secretos. ¿Qué protocolo interno se ocupa de ese intercambio?",
+      "options": [
+        "Record.",
+        "Application Data.",
+        "Alert.",
+        "Handshake."
+      ],
+      "answer": "D",
+      "explanation": "Handshake es el protocolo interno que negocia los parámetros de TLS, establece secretos y autentica a los extremos cuando procede. La capa de registros protege los mensajes una vez que dispone de las claves correspondientes. [RFC 9846](https://www.rfc-editor.org/rfc/rfc9846.html) · [Bloque IV, tema 8, § 6.2](../bloque-04-sistemas-y-comunicaciones/tema-08.md#62-componentes-y-algoritmos) · [Bloque IV, tema 8, § 6.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#63-establecimiento-tls-13)."
+    },
+    {
+      "id": 13,
+      "prompt": "Una caché necesita saber qué campos de la petición influyen en la selección de una representación guardada. El campo de respuesta que identifica esos campos es:",
+      "options": [
+        "`Vary`",
+        "`Date`",
+        "`Age`",
+        "`Expires`"
+      ],
+      "answer": "A",
+      "explanation": "`Vary` señala qué campos de la petición condicionan la representación seleccionada, como `Accept-Encoding`. Una caché consulta esos campos antes de reutilizar la variante almacenada. [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html) · [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111.html) · [Bloque IV, tema 8, § 5.5](../bloque-04-sistemas-y-comunicaciones/tema-08.md#55-cabeceras-y-negociación-de-contenido) · [Bloque IV, tema 8, § 5.6](../bloque-04-sistemas-y-comunicaciones/tema-08.md#56-caché-http)."
+    },
+    {
+      "id": 14,
+      "prompt": "Se observa HTTP/3 sobre QUIC en una traza. La compresión de campos de cabecera en esa versión corresponde al mecanismo siguiente:",
+      "options": [
+        "LZW.",
+        "HPACK.",
+        "Brotli.",
+        "QPACK."
+      ],
+      "answer": "D",
+      "explanation": "QPACK comprime campos de cabecera y tráiler en HTTP/3. Su diseño se adapta al transporte en varios flujos QUIC, que pueden progresar de forma independiente. [RFC 9204](https://www.rfc-editor.org/rfc/rfc9204.html) · [Bloque IV, tema 8, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#51-fundamentos-y-versiones)."
+    },
+    {
+      "id": 15,
+      "prompt": "Una política CSP debe restringir los orígenes desde los que la página puede cargar y ejecutar scripts. Seleccione la directiva destinada específicamente a ese tipo de recurso.",
+      "options": [
+        "`style-src`",
+        "`frame-src`",
+        "`script-src`",
+        "`img-src`"
+      ],
+      "answer": "C",
+      "explanation": "La directiva `script-src` de Content Security Policy define las fuentes de scripts permitidas y otras condiciones de ejecución de scripts para un documento. Puede restringir, por ejemplo, la carga a orígenes autorizados. [W3C, Content Security Policy](https://www.w3.org/TR/CSP3/#directive-script-src) · [Bloque IV, tema 8, § 5.8](../bloque-04-sistemas-y-comunicaciones/tema-08.md#58-comunicación-web-y-políticas-del-navegador) · [Bloque IV, tema 8, § 7.2](../bloque-04-sistemas-y-comunicaciones/tema-08.md#72-protección-y-límites)."
+    },
+    {
+      "id": 16,
+      "prompt": "¿Qué RFC de 2022 especifica la semántica común de HTTP?",
+      "options": [
+        "RFC 9111.",
+        "RFC 9110.",
+        "RFC 9112.",
+        "RFC 9114."
+      ],
+      "answer": "B",
+      "explanation": "El RFC 9110 unifica la semántica de HTTP, incluidos métodos, códigos de estado y campos comunes. Los RFC de cada versión detallan cómo se transportan sus mensajes. [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html) · [Bloque IV, tema 8, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#51-fundamentos-y-versiones)."
+    },
+    {
+      "id": 17,
+      "prompt": "¿Qué estándar PKCS especifica una interfaz para dispositivos criptográficos como tokens y HSM?",
+      "options": [
+        "PKCS#12.",
+        "PKCS#11.",
+        "PKCS#8.",
+        "PKCS#10."
+      ],
+      "answer": "B",
+      "explanation": "PKCS#11 define una interfaz de programación para módulos criptográficos, como tokens y módulos de seguridad hardware (HSM). La interfaz permite invocar operaciones criptográficas y gestionar objetos como claves y certificados. [OASIS, especificación PKCS#11](https://docs.oasis-open.org/pkcs11/pkcs11-spec/v3.1/pkcs11-spec-v3.1.html) · [Bloque IV, tema 8, § 6.4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#64-certificados-y-validación)."
+    },
+    {
+      "id": 18,
+      "prompt": "¿Qué grupo mantiene los estándares vivos HTML y Fetch?",
+      "options": [
+        "IAB.",
+        "WHATWG.",
+        "IANA.",
+        "ECMA."
+      ],
+      "answer": "B",
+      "explanation": "WHATWG mantiene HTML y Fetch como estándares vivos. Su modelo de publicación incorpora cambios en la especificación mantenida de forma continua. [WHATWG, estándares vivos](https://whatwg.org/) · [Bloque IV, tema 8, § 1.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#13-gobernanza-y-normalización)."
+    },
+    {
+      "id": 19,
+      "prompt": "¿En qué año se fundó el World Wide Web Consortium?",
+      "options": [
+        "2001.",
+        "1998.",
+        "1989.",
+        "1994."
+      ],
+      "answer": "D",
+      "explanation": "El World Wide Web Consortium (W3C) se fundó en 1994. Su propósito es desarrollar estándares para la Web y favorecer la interoperabilidad. [W3C, fundación del consorcio](https://www.w3.org/news/1994/world-wide-web-consortium-w3c-founded/) · [Bloque IV, tema 8, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#21-evolución-histórica)."
+    },
+    {
+      "id": 20,
+      "prompt": "¿Qué método HTTP permite al receptor devolver el mensaje recibido con fines de diagnóstico?",
+      "options": [
+        "CONNECT.",
+        "HEAD.",
+        "PATCH.",
+        "TRACE."
+      ],
+      "answer": "D",
+      "explanation": "TRACE solicita una devolución diagnóstica del mensaje HTTP recibido por el destinatario final. Permite observar el mensaje tal como llegó tras pasar por los intermediarios. [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html) · [Bloque IV, tema 8, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#53-métodos-http)."
+    },
+    {
+      "id": 21,
+      "prompt": "Un extremo de una conexión HTTP/2 va a comunicar cambios en los parámetros de configuración de la conexión. Indique la trama que los transporta:",
+      "options": [
+        "`RST_STREAM`",
+        "`DATA`",
+        "`HEADERS`",
+        "`SETTINGS`"
+      ],
+      "answer": "D",
+      "explanation": "La trama `SETTINGS` comunica parámetros que afectan a una conexión HTTP/2. Se envía en el identificador de flujo 0 porque su alcance es la conexión. [RFC 9113](https://www.rfc-editor.org/rfc/rfc9113.html) · [Bloque IV, tema 8, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#51-fundamentos-y-versiones)."
+    },
+    {
+      "id": 22,
+      "prompt": "¿Qué tecnología de streaming adaptativo se denomina HTTP Live Streaming?",
+      "options": [
+        "SIP.",
+        "FTP.",
+        "SFTP.",
+        "HLS."
+      ],
+      "answer": "D",
+      "explanation": "HLS (HTTP Live Streaming) entrega contenido multimedia mediante listas de reproducción y segmentos accesibles por HTTP. Con varias variantes disponibles, el reproductor puede adaptar la calidad a las condiciones de la conexión. [RFC 8216](https://www.rfc-editor.org/rfc/rfc8216.html) · [Bloque IV, tema 8, § 4.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#41-servicios-y-protocolos)."
+    },
+    {
+      "id": 23,
+      "prompt": "¿Qué navegador de 1993 contribuyó a popularizar la Web gráfica?",
+      "options": [
+        "Edge.",
+        "Firefox.",
+        "Chrome.",
+        "Mosaic."
+      ],
+      "answer": "D",
+      "explanation": "Mosaic apareció en 1993 y contribuyó a difundir la Web gráfica. Permitía presentar texto e imágenes en una misma interfaz de navegación. [W3C, historia de la Web](https://www.w3.org/History.html) · [Bloque IV, tema 8, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#21-evolución-histórica)."
+    },
+    {
+      "id": 24,
+      "prompt": "Para pedir al servidor solo un intervalo de octetos de una representación HTTP, el cliente utiliza el campo:",
+      "options": [
+        "`Content-Range`",
+        "`Range`",
+        "`If-Match`",
+        "`Content-Length`"
+      ],
+      "answer": "B",
+      "explanation": "`Range` permite solicitar una parte de los datos de la representación. Con la unidad `bytes`, el cliente identifica el intervalo de octetos deseado. [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html) · [Bloque IV, tema 8, § 5.5](../bloque-04-sistemas-y-comunicaciones/tema-08.md#55-cabeceras-y-negociación-de-contenido)."
+    },
+    {
+      "id": 25,
+      "prompt": "Al examinar un certificado X.509, se quiere comprobar qué extensión permite indicar que el sujeto puede actuar como autoridad certificadora. Identifíquela.",
+      "options": [
+        "Subject Key Identifier.",
+        "Authority Information Access.",
+        "Basic Constraints.",
+        "Subject Alternative Name."
+      ],
+      "answer": "C",
+      "explanation": "Basic Constraints incluye el indicador `cA`, que señala si el sujeto del certificado puede actuar como autoridad de certificación. La extensión también puede limitar la longitud de la cadena subordinada. [RFC 5280](https://www.rfc-editor.org/rfc/rfc5280.html) · [Bloque IV, tema 8, § 6.4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#64-certificados-y-validación)."
+    },
+    {
+      "id": 26,
+      "prompt": "¿Qué vulnerabilidad histórica se asocia a la compresión TLS y la revelación de secretos?",
+      "options": [
+        "CRIME.",
+        "Logjam.",
+        "POODLE.",
+        "BEAST."
+      ],
+      "answer": "A",
+      "explanation": "CRIME se asoció históricamente a la filtración de información a través de la compresión de TLS. TLS 1.3 prescinde de esa compresión. [RFC 7457](https://www.rfc-editor.org/rfc/rfc7457.html) · [RFC 9846](https://www.rfc-editor.org/rfc/rfc9846.html) · [Bloque IV, tema 8, § 6.6](../bloque-04-sistemas-y-comunicaciones/tema-08.md#66-vulnerabilidades-históricas-y-mitigación)."
+    },
+    {
+      "id": 27,
+      "prompt": "Al analizar la respuesta de una caché HTTP se necesita el campo que comunica su antigüedad estimada. Seleccione el nombre correspondiente:",
+      "options": [
+        "`Expires`",
+        "`Age`",
+        "`Date`",
+        "`Last-Modified`"
+      ],
+      "answer": "B",
+      "explanation": "`Age` expresa en segundos cuánto tiempo estima la caché que ha transcurrido desde que el origen generó o validó la respuesta. Ese valor interviene en la evaluación de la frescura. [RFC 9111, § 5.1](https://www.rfc-editor.org/rfc/rfc9111.html#section-5.1) · [Bloque IV, tema 8, § 5.5](../bloque-04-sistemas-y-comunicaciones/tema-08.md#55-cabeceras-y-negociación-de-contenido) · [Bloque IV, tema 8, § 5.6](../bloque-04-sistemas-y-comunicaciones/tema-08.md#56-caché-http)."
+    },
+    {
+      "id": 28,
+      "prompt": "En la gobernanza técnica de Internet se distingue elaborar estándares de investigar a largo plazo. Identifique el grupo orientado a esta segunda función.",
+      "options": [
+        "RIR.",
+        "ICANN.",
+        "IRTF.",
+        "IETF."
+      ],
+      "answer": "C",
+      "explanation": "La IRTF (Internet Research Task Force) promueve investigación a largo plazo sobre tecnologías de Internet. Su actividad se organiza en grupos de investigación, mientras que la IETF desarrolla especificaciones de ingeniería y estándares. [IRTF, cometido y grupos de investigación](https://irtf.org/) · [Bloque IV, tema 8, § 1.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#13-gobernanza-y-normalización)."
+    },
+    {
+      "id": 29,
+      "prompt": "¿Qué selecciona la suite TLS 1.3 TLS_AES_128_GCM_SHA256?",
+      "options": [
+        "AES-128-GCM y SHA-256 para HKDF.",
+        "ECDHE obligatorio y RSA-PSS obligatorio junto con AES-128-GCM.",
+        "RSA estático, AES-128-CBC y SHA-256.",
+        "AES-128-GCM y SHA-256 como algoritmo impuesto para la firma del certificado."
+      ],
+      "answer": "A",
+      "explanation": "La suite `TLS_AES_128_GCM_SHA256` fija AES-128-GCM para el cifrado autenticado y SHA-256 como función hash de HKDF. TLS 1.3 negocia aparte los mecanismos de acuerdo de claves y de firma. [RFC 9846](https://www.rfc-editor.org/rfc/rfc9846.html) · [Bloque IV, tema 8, § 6.2](../bloque-04-sistemas-y-comunicaciones/tema-08.md#62-componentes-y-algoritmos)."
+    },
+    {
+      "id": 30,
+      "prompt": "¿Qué RFC establece la sintaxis genérica de los identificadores URI?",
+      "options": [
+        "RFC 1035.",
+        "RFC 5280.",
+        "RFC 9110.",
+        "RFC 3986."
+      ],
+      "answer": "D",
+      "explanation": "El RFC 3986 define la sintaxis genérica de los URI y sus componentes. También explica cómo se resuelven referencias relativas frente a un URI base. [RFC 3986](https://www.rfc-editor.org/rfc/rfc3986.html) · [Bloque IV, tema 8, § 3.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#31-uri-url-y-urn)."
+    },
+    {
+      "id": 31,
+      "prompt": "¿Qué término identifica el servicio por el que una red obtiene acceso a otras redes mediante un proveedor?",
+      "options": [
+        "Tránsito IP.",
+        "Multicast.",
+        "Hosting virtual.",
+        "Peering."
+      ],
+      "answer": "A",
+      "explanation": "En el tránsito IP, un proveedor transporta el tráfico de su cliente hacia otras redes y le ofrece conectividad más allá de sus propios destinos. Es un servicio de alcance distinto del intercambio directo de rutas entre pares. [Bloque IV, tema 8, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-08.md#12-redes-de-acceso-transporte-e-interconexión)."
+    },
+    {
+      "id": 32,
+      "prompt": "El servidor no ha recibido la petición completa dentro del tiempo que estaba dispuesto a esperar. En HTTP, esta situación corresponde al código:",
+      "options": [
+        "408.",
+        "504.",
+        "429.",
+        "503."
+      ],
+      "answer": "A",
+      "explanation": "408 (Request Timeout) indica que el servidor agotó el tiempo dispuesto para recibir la petición completa. El código describe la espera por la solicitud en el servidor que la recibe. [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html) · [Bloque IV, tema 8, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado)."
+    },
+    {
+      "id": 33,
+      "prompt": "Un portal ofrece archivos grandes a usuarios de varias regiones y quiere servir copias desde nodos cercanos a cada usuario, reduciendo el recorrido hasta el servidor de origen. Seleccione la tecnología apropiada.",
+      "options": [
+        "PKI.",
+        "CDN.",
+        "NTP.",
+        "CGNAT."
+      ],
+      "answer": "B",
+      "explanation": "Una CDN (Content Delivery Network) distribuye o sirve contenido desde nodos repartidos geográficamente. Aproximar las respuestas a los usuarios puede reducir latencia y carga del servidor de origen. [Bloque IV, tema 8, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-08.md#12-redes-de-acceso-transporte-e-interconexión) · [Bloque IV, tema 8, § 2.2](../bloque-04-sistemas-y-comunicaciones/tema-08.md#22-características-de-internet-contemporánea)."
+    },
+    {
+      "id": 34,
+      "prompt": "Al validar la identidad de un servidor, se busca en el certificado X.509 la extensión con los nombres DNS y otros identificadores de servicio. ¿Cuál es?",
+      "options": [
+        "Serial Number.",
+        "Subject Alternative Name.",
+        "Basic Constraints.",
+        "Key Usage."
+      ],
+      "answer": "B",
+      "explanation": "Subject Alternative Name (SAN) contiene identificadores como nombres DNS o direcciones IP. La validación compara el identificador del servicio esperado con una entrada del tipo adecuado. [RFC 5280](https://www.rfc-editor.org/rfc/rfc5280.html) · [RFC 9525](https://www.rfc-editor.org/rfc/rfc9525.html) · [Bloque IV, tema 8, § 6.4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#64-certificados-y-validación)."
+    },
+    {
+      "id": 35,
+      "prompt": "¿En qué año comenzaron a funcionar los primeros nodos de ARPANET?",
+      "options": [
+        "1969.",
+        "1974.",
+        "1983.",
+        "1991."
+      ],
+      "answer": "A",
+      "explanation": "Los primeros nodos de ARPANET entraron en funcionamiento en 1969. Durante ese año se incorporaron los primeros cuatro equipos de la red experimental. [Internet Society, historia de Internet](https://www.internetsociety.org/internet/history-internet/brief-history-internet/) · [Bloque IV, tema 8, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#21-evolución-histórica)."
+    },
+    {
+      "id": 36,
+      "prompt": "¿Qué subcomando de OpenSSL permite iniciar una conexión TLS de prueba como cliente?",
+      "options": [
+        "`s_client`",
+        "`s_server`",
+        "`x509`",
+        "`req`"
+      ],
+      "answer": "A",
+      "explanation": "El subcomando `s_client` de OpenSSL actúa como un cliente TLS de diagnóstico. Sus resultados permiten examinar el establecimiento de la conexión y los certificados presentados por un servicio bajo administración. [OpenSSL, manual de s_client](https://docs.openssl.org/master/man1/openssl-s_client/) · [Bloque IV, tema 8, § 8.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#81-comprobaciones-básicas)."
+    },
+    {
+      "id": 37,
+      "prompt": "La fibra atraviesa el tramo entre la vivienda del abonado y el punto de acceso del operador. ¿Cómo se denomina ese tramo?",
+      "options": [
+        "Punto de presencia.",
+        "Última milla.",
+        "Backbone.",
+        "Zona raíz."
+      ],
+      "answer": "B",
+      "explanation": "La última milla es el tramo de la red de acceso que une al abonado con la infraestructura del operador. El medio puede ser fibra, cobre o un enlace inalámbrico. [Bloque IV, tema 8, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-08.md#12-redes-de-acceso-transporte-e-interconexión)."
+    },
+    {
+      "id": 38,
+      "prompt": "¿Qué opción de `curl` hace que se envíe una petición `HEAD` al acceder a una URL HTTP?",
+      "options": [
+        "`-I`",
+        "`-v`",
+        "`-i`",
+        "`-L`"
+      ],
+      "answer": "A",
+      "explanation": "Al usar `curl -I` con una URL HTTP, la herramienta envía HEAD y muestra las cabeceras de la respuesta. El método HEAD permite obtener metadatos sin descargar el contenido de respuesta. [curl, manual de la opción HEAD](https://curl.se/docs/manpage.html#-I) · [Bloque IV, tema 8, § 8.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#81-comprobaciones-básicas)."
+    },
+    {
+      "id": 39,
+      "prompt": "¿Qué método WebDAV modifica propiedades de recursos?",
+      "options": [
+        "COPY.",
+        "MKCOL.",
+        "PROPFIND.",
+        "PROPPATCH."
+      ],
+      "answer": "D",
+      "explanation": "PROPPATCH establece o elimina propiedades de un recurso WebDAV. PROPFIND se emplea para consultarlas. [RFC 4918](https://www.rfc-editor.org/rfc/rfc4918.html) · [Bloque IV, tema 8, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#53-métodos-http)."
+    },
+    {
+      "id": 40,
+      "prompt": "La negociación HTTP aplicada no ha producido una representación aceptable para el cliente. Señale el código de respuesta que describe ese resultado:",
+      "options": [
+        "409.",
+        "405.",
+        "415.",
+        "406."
+      ],
+      "answer": "D",
+      "explanation": "406 (Not Acceptable) indica que la negociación de contenido no ha encontrado una representación aceptable según la petición y que el servidor no ofrece una alternativa predeterminada en esa respuesta. [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html) · [Bloque IV, tema 8, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado) · [Bloque IV, tema 8, § 5.5](../bloque-04-sistemas-y-comunicaciones/tema-08.md#55-cabeceras-y-negociación-de-contenido)."
+    },
+    {
+      "id": 41,
+      "prompt": "Un mismo servidor TLS dispone de varios sitios con certificados diferentes, asociados a distintos nombres de dominio. El cliente debe comunicar el nombre que solicita al inicio del intercambio. Seleccione la extensión que lo permite.",
+      "options": [
+        "key_share.",
+        "supported_versions.",
+        "ALPN.",
+        "SNI."
+      ],
+      "answer": "D",
+      "explanation": "SNI (Server Name Indication) permite al cliente señalar el nombre del servidor en TLS. El extremo receptor puede seleccionar el certificado apropiado cuando aloja varios servicios en la misma dirección. [RFC 6066](https://www.rfc-editor.org/rfc/rfc6066.html) · [Bloque IV, tema 8, § 6.5](../bloque-04-sistemas-y-comunicaciones/tema-08.md#65-extensiones-relevantes)."
+    },
+    {
+      "id": 42,
+      "prompt": "Una caché HTTP compartida recibe una respuesta que el servidor quiere reservar para el almacenamiento en la caché privada del navegador. ¿Qué directiva de respuesta comunica esa condición?",
+      "options": [
+        "`public`.",
+        "`max-age`.",
+        "`private`.",
+        "`must-revalidate`."
+      ],
+      "answer": "C",
+      "explanation": "La directiva `private` impide que una caché compartida almacene la respuesta. Una caché privada puede almacenarla si cumple las demás reglas. [RFC 9111, § 5.2.2.7](https://www.rfc-editor.org/rfc/rfc9111#section-5.2.2.7) · [Bloque IV, tema 8, § 5.6](../bloque-04-sistemas-y-comunicaciones/tema-08.md#56-caché-http)."
+    },
+    {
+      "id": 43,
+      "prompt": "¿Qué mensaje TLS 1.3 demuestra la posesión de la clave privada asociada al certificado mediante una firma del contexto del intercambio?",
+      "options": [
+        "Certificate.",
+        "CertificateVerify.",
+        "KeyUpdate.",
+        "ServerHello."
+      ],
+      "answer": "B",
+      "explanation": "CertificateVerify firma el contexto del intercambio con la clave privada asociada al certificado presentado. El otro extremo verifica esa firma con la clave pública del certificado. [RFC 9846](https://www.rfc-editor.org/rfc/rfc9846.html) · [Bloque IV, tema 8, § 6.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#63-establecimiento-tls-13)."
+    },
+    {
+      "id": 44,
+      "prompt": "Una URL contiene la referencia `https://ejemplo.test/indice#seccion2`. Indique cómo se denomina la parte `seccion2`, situada tras el signo # y procesada normalmente por el cliente.",
+      "options": [
+        "Consulta.",
+        "Fragmento.",
+        "Autoridad.",
+        "Ruta."
+      ],
+      "answer": "B",
+      "explanation": "El signo `#` inicia el componente de fragmento de un URI. En una URL web suele identificar una parte del recurso que el cliente interpreta después de recibir la representación. [RFC 3986](https://www.rfc-editor.org/rfc/rfc3986.html) · [Bloque IV, tema 8, § 3.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#31-uri-url-y-urn)."
+    },
+    {
+      "id": 45,
+      "prompt": "¿Qué mecanismo histórico de establecimiento de claves de TLS 1.2 dejó de admitirse en TLS 1.3, sin que ello impida usar RSA para firmas?",
+      "options": [
+        "Acuerdo efímero mediante ECDHE.",
+        "Acuerdo efímero mediante DHE.",
+        "Modos de establecimiento basados en PSK.",
+        "Transporte de claves mediante RSA estático."
+      ],
+      "answer": "D",
+      "explanation": "TLS 1.3 elimina el transporte de claves mediante RSA estático de las suites históricas de TLS 1.2. RSA sigue disponible como algoritmo de firma para autenticar el intercambio en los esquemas permitidos. [RFC 9846](https://www.rfc-editor.org/rfc/rfc9846.html) · [Bloque IV, tema 8, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#61-evolución-y-finalidad) · [Bloque IV, tema 8, § 6.2](../bloque-04-sistemas-y-comunicaciones/tema-08.md#62-componentes-y-algoritmos)."
+    },
+    {
+      "id": 46,
+      "prompt": "Un extremo HTTP/2 concede más capacidad de envío al aumentar la ventana de control de flujo. Para comunicar ese aumento emplea la trama:",
+      "options": [
+        "`PUSH_PROMISE`",
+        "`GOAWAY`",
+        "`WINDOW_UPDATE`",
+        "`HEADERS`"
+      ],
+      "answer": "C",
+      "explanation": "WINDOW_UPDATE aumenta el crédito que el receptor anuncia a su par para enviar datos en HTTP/2. El incremento puede aplicarse a un flujo concreto o a toda la conexión. [RFC 9113](https://www.rfc-editor.org/rfc/rfc9113.html) · [Bloque IV, tema 8, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#51-fundamentos-y-versiones)."
+    },
+    {
+      "id": 47,
+      "prompt": "Durante TLS, los extremos necesitan acordar si hablarán, por ejemplo, `h2` como protocolo de aplicación. Indique la extensión utilizada:",
+      "options": [
+        "ECH.",
+        "ALPN.",
+        "SNI.",
+        "signature_algorithms."
+      ],
+      "answer": "B",
+      "explanation": "ALPN (Application-Layer Protocol Negotiation) permite seleccionar el protocolo de aplicación durante el establecimiento TLS. El identificador `h2` corresponde a HTTP/2. [RFC 7301](https://www.rfc-editor.org/rfc/rfc7301.html) · [RFC 9113](https://www.rfc-editor.org/rfc/rfc9113.html) · [Bloque IV, tema 8, § 6.5](../bloque-04-sistemas-y-comunicaciones/tema-08.md#65-extensiones-relevantes)."
+    },
+    {
+      "id": 48,
+      "prompt": "¿Qué propiedad de sistema Java indica la ruta del almacén de certificados de confianza usado por JSSE cuando se configura explícitamente?",
+      "options": [
+        "`javax.net.ssl.keyStorePassword`",
+        "`javax.net.debug`",
+        "`javax.net.ssl.trustStore`",
+        "`javax.net.ssl.keyStore`"
+      ],
+      "answer": "C",
+      "explanation": "La propiedad `javax.net.ssl.trustStore` indica a JSSE la ruta del almacén de certificados usados para decidir en qué pares se confía. `javax.net.ssl.keyStore` señala el almacén que puede contener la identidad y la clave privada propias. [Oracle, guía de JSSE](https://docs.oracle.com/en/java/javase/26/security/java-secure-socket-extension-jsse-reference-guide.html) · [Bloque IV, tema 8, § 8.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#81-comprobaciones-básicas)."
+    },
+    {
+      "id": 49,
+      "prompt": "¿Qué función de derivación de claves utiliza TLS 1.3?",
+      "options": [
+        "PBKDF2.",
+        "bcrypt.",
+        "HKDF.",
+        "CRC32."
+      ],
+      "answer": "C",
+      "explanation": "TLS 1.3 utiliza HKDF, una función de derivación basada en HMAC. Deriva secretos y claves diferenciados para el establecimiento del canal y para la protección del tráfico de aplicación. [RFC 9846](https://www.rfc-editor.org/rfc/rfc9846.html) · [RFC 5869](https://www.rfc-editor.org/rfc/rfc5869.html) · [Bloque IV, tema 8, § 6.2](../bloque-04-sistemas-y-comunicaciones/tema-08.md#62-componentes-y-algoritmos)."
+    },
+    {
+      "id": 50,
+      "prompt": "En una respuesta HTTP se quiere prohibir su almacenamiento según las reglas de caché aplicables, y no solo exigir que se valide después. La directiva es:",
+      "options": [
+        "`max-age`",
+        "`no-cache`",
+        "`no-store`",
+        "`public`"
+      ],
+      "answer": "C",
+      "explanation": "La directiva de respuesta `no-store` prohíbe que la caché almacene la respuesta conforme a las reglas HTTP. `no-cache` permite el almacenamiento y exige validación antes de la reutilización. [RFC 9111, § 5.2.2.5](https://www.rfc-editor.org/rfc/rfc9111.html#section-5.2.2.5) · [Bloque IV, tema 8, § 5.6](../bloque-04-sistemas-y-comunicaciones/tema-08.md#56-caché-http)."
+    },
+    {
+      "id": 51,
+      "prompt": "¿Qué RFC define ACME para automatizar la gestión de certificados?",
+      "options": [
+        "RFC 7301.",
+        "RFC 8555.",
+        "RFC 6960.",
+        "RFC 6797."
+      ],
+      "answer": "B",
+      "explanation": "El RFC 8555 define ACME (Automatic Certificate Management Environment). Permite automatizar la comprobación de control de los identificadores y la solicitud y gestión de certificados. [RFC 8555](https://www.rfc-editor.org/rfc/rfc8555.html) · [Bloque IV, tema 8, § 6.4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#64-certificados-y-validación)."
+    },
+    {
+      "id": 52,
+      "prompt": "El servidor conoce el método HTTP, pero no lo admite para el recurso solicitado. La respuesta debe incluir `Allow` con los métodos admitidos. Indique el código:",
+      "options": [
+        "405.",
+        "415.",
+        "403.",
+        "406."
+      ],
+      "answer": "A",
+      "explanation": "405 (Method Not Allowed) se aplica cuando el servidor conoce el método, pero este no está permitido en el recurso de destino. La respuesta debe incluir `Allow` con los métodos admitidos. [RFC 9110, § 15.5.6](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.5.6) · [Bloque IV, tema 8, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado) · [Bloque IV, tema 8, § 5.5](../bloque-04-sistemas-y-comunicaciones/tema-08.md#55-cabeceras-y-negociación-de-contenido)."
+    },
+    {
+      "id": 53,
+      "prompt": "¿Qué vulnerabilidad histórica se asocia al modo CBC de SSL 3.0?",
+      "options": [
+        "POODLE.",
+        "Logjam.",
+        "CRIME.",
+        "BREACH."
+      ],
+      "answer": "A",
+      "explanation": "POODLE identifica una debilidad histórica en el tratamiento del relleno CBC de SSL 3.0. El RFC 7568 establece que SSL 3.0 no debe usarse ni negociarse. [RFC 7568](https://www.rfc-editor.org/rfc/rfc7568.html) · [Bloque IV, tema 8, § 6.6](../bloque-04-sistemas-y-comunicaciones/tema-08.md#66-vulnerabilidades-históricas-y-mitigación)."
+    },
+    {
+      "id": 54,
+      "prompt": "¿Qué infraestructura proporciona interconexión compartida entre sistemas autónomos?",
+      "options": [
+        "DSLAM.",
+        "CDN.",
+        "IXP.",
+        "DNS recursivo."
+      ],
+      "answer": "C",
+      "explanation": "Un IXP (Internet Exchange Point) facilita que varios sistemas autónomos se interconecten mediante una infraestructura compartida. Los acuerdos de intercambio determinan las rutas que anuncia cada operador. [Bloque IV, tema 8, § 1.2](../bloque-04-sistemas-y-comunicaciones/tema-08.md#12-redes-de-acceso-transporte-e-interconexión)."
+    },
+    {
+      "id": 55,
+      "prompt": "¿Qué mecanismo permite representar nombres de dominio internacionalizados en DNS?",
+      "options": [
+        "IDNA.",
+        "MIME.",
+        "ASN.1 BER.",
+        "Base64."
+      ],
+      "answer": "A",
+      "explanation": "IDNA (Internationalized Domain Names in Applications) representa etiquetas de dominio con caracteres internacionales en un formato compatible con DNS. Las etiquetas ASCII equivalentes usan el prefijo `xn--`. [RFC 5890](https://www.rfc-editor.org/rfc/rfc5890.html) · [Bloque IV, tema 8, § 3.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#31-uri-url-y-urn)."
+    },
+    {
+      "id": 56,
+      "prompt": "¿Qué RFC depreca expresamente TLS 1.0 y TLS 1.1?",
+      "options": [
+        "RFC 6066.",
+        "RFC 7301.",
+        "RFC 8996.",
+        "RFC 5280."
+      ],
+      "answer": "C",
+      "explanation": "El RFC 8996 declara obsoletas las versiones TLS 1.0 y TLS 1.1 y prohíbe negociarlas. Las versiones posteriores se usan según los requisitos de compatibilidad y seguridad aplicables. [RFC 8996](https://www.rfc-editor.org/rfc/rfc8996.html) · [Bloque IV, tema 8, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#61-evolución-y-finalidad)."
+    },
+    {
+      "id": 57,
+      "prompt": "¿Qué código HTTP representa Continue y permite continuar el envío de contenido cuando procede?",
+      "options": [
+        "100.",
+        "102.",
+        "103.",
+        "101."
+      ],
+      "answer": "A",
+      "explanation": "100 (Continue) es una respuesta provisional que permite al cliente continuar enviando el contenido de su petición. Es habitual en el intercambio iniciado con `Expect: 100-continue`. [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html) · [Bloque IV, tema 8, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado)."
+    },
+    {
+      "id": 58,
+      "prompt": "Se quieren consultar los metadatos de una representación HTTP sin recibir el contenido de respuesta. El método adecuado es:",
+      "options": [
+        "GET.",
+        "CONNECT.",
+        "POST.",
+        "HEAD."
+      ],
+      "answer": "D",
+      "explanation": "HEAD solicita las cabeceras que corresponderían a GET, con las excepciones previstas para campos que dependen de generar el contenido. El servidor omite el cuerpo de respuesta. [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html) · [Bloque IV, tema 8, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#53-métodos-http)."
+    },
+    {
+      "id": 59,
+      "prompt": "¿Qué valor asigna TLS al tipo `handshake` en su enumeración `ContentType`?",
+      "options": [
+        "20.",
+        "21.",
+        "22.",
+        "23."
+      ],
+      "answer": "C",
+      "explanation": "En la enumeración ContentType de TLS, `handshake` tiene el valor 22. Este tipo identifica mensajes de establecimiento cuando el tipo se transmite en claro o dentro de la parte cifrada, según el registro. [RFC 9846](https://www.rfc-editor.org/rfc/rfc9846.html) · [Bloque IV, tema 8, § 6.2](../bloque-04-sistemas-y-comunicaciones/tema-08.md#62-componentes-y-algoritmos)."
+    },
+    {
+      "id": 60,
+      "prompt": "En una conexión HTTP/2 se necesita terminar de inmediato un flujo concreto sin cerrar todos los demás. ¿Cuál de las siguientes tramas corresponde a esa operación?",
+      "options": [
+        "`GOAWAY`",
+        "`RST_STREAM`",
+        "`PING`",
+        "`SETTINGS`"
+      ],
+      "answer": "B",
+      "explanation": "`RST_STREAM` termina de inmediato un flujo concreto de HTTP/2. Otros flujos de la misma conexión pueden continuar su intercambio. [RFC 9113](https://www.rfc-editor.org/rfc/rfc9113.html) · [Bloque IV, tema 8, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#51-fundamentos-y-versiones)."
+    },
+    {
+      "id": 61,
+      "prompt": "¿En qué año se realizó la transición de ARPANET a TCP/IP?",
+      "options": [
+        "1974.",
+        "1990.",
+        "1983.",
+        "1969."
+      ],
+      "answer": "C",
+      "explanation": "ARPANET realizó su transición de NCP a TCP/IP el 1 de enero de 1983. A partir de ese cambio, sus nodos se comunicaron con la nueva familia de protocolos. [Internet Society, historia de Internet](https://www.internetsociety.org/internet/history-internet/brief-history-internet/) · [Bloque IV, tema 8, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#21-evolución-histórica)."
+    },
+    {
+      "id": 62,
+      "prompt": "¿En qué institución propuso Tim Berners-Lee la World Wide Web en 1989?",
+      "options": [
+        "NIST.",
+        "MIT.",
+        "DARPA.",
+        "CERN."
+      ],
+      "answer": "D",
+      "explanation": "Tim Berners-Lee presentó en el CERN la propuesta inicial de la Web en 1989. Buscaba facilitar que los investigadores localizaran y compartieran información mediante hipertexto. [CERN, origen de la Web](https://home.cern/science/computing/birth-web) · [Bloque IV, tema 8, § 2.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#21-evolución-histórica)."
+    },
+    {
+      "id": 63,
+      "prompt": "El servidor satisface una solicitud de rangos enviando solo la parte pedida de una representación. El código de respuesta HTTP correspondiente es:",
+      "options": [
+        "204.",
+        "206.",
+        "304.",
+        "207."
+      ],
+      "answer": "B",
+      "explanation": "206 (Partial Content) indica que el servidor ha atendido una solicitud de rangos transfiriendo parte de la representación. Para un solo intervalo, `Content-Range` describe la porción transferida. [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html) · [Bloque IV, tema 8, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado) · [Bloque IV, tema 8, § 5.5](../bloque-04-sistemas-y-comunicaciones/tema-08.md#55-cabeceras-y-negociación-de-contenido)."
+    },
+    {
+      "id": 64,
+      "prompt": "¿Qué entidad afiliada a ICANN opera las funciones IANA?",
+      "options": [
+        "RIPE NCC.",
+        "Internet Society.",
+        "WHATWG.",
+        "Public Technical Identifiers (PTI)."
+      ],
+      "answer": "D",
+      "explanation": "Public Technical Identifiers (PTI), entidad afiliada a ICANN, opera las funciones IANA. Estas incluyen la coordinación de parámetros de protocolos y la gestión operativa de recursos numéricos y de la raíz del DNS. [IANA, funciones y organización](https://www.iana.org/about) · [Bloque IV, tema 8, § 1.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#13-gobernanza-y-normalización)."
+    },
+    {
+      "id": 65,
+      "prompt": "¿Qué mensaje TLS 1.3 autentica el intercambio mediante claves derivadas?",
+      "options": [
+        "ClientHello.",
+        "CertificateRequest.",
+        "HelloRetryRequest.",
+        "Finished."
+      ],
+      "answer": "D",
+      "explanation": "Finished verifica el historial del establecimiento TLS con un código de autenticación calculado a partir de claves derivadas. Su validación confirma que el extremo ha obtenido las claves correspondientes al intercambio. [RFC 9846](https://www.rfc-editor.org/rfc/rfc9846.html) · [Bloque IV, tema 8, § 6.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#63-establecimiento-tls-13)."
+    },
+    {
+      "id": 66,
+      "prompt": "Una aplicación web debe mantener una comunicación multimedia en tiempo real mediante las APIs del navegador. Indique la tecnología destinada a ese uso:",
+      "options": [
+        "WebAuthn.",
+        "WebDAV.",
+        "WebAssembly.",
+        "WebRTC."
+      ],
+      "answer": "D",
+      "explanation": "WebRTC proporciona API de navegador para comunicaciones en tiempo real de audio, vídeo y datos. Puede emplearse para videollamadas entre participantes de una aplicación web. [W3C, especificación WebRTC](https://www.w3.org/TR/webrtc/) · [Bloque IV, tema 8, § 4.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#41-servicios-y-protocolos)."
+    },
+    {
+      "id": 67,
+      "prompt": "Una aplicación desea controlar cuándo el navegador envía una cookie al navegar desde otro sitio. Seleccione el atributo que permite esa política.",
+      "options": [
+        "`Secure`",
+        "`SameSite`",
+        "`Max-Age`",
+        "`HttpOnly`"
+      ],
+      "answer": "B",
+      "explanation": "`SameSite` condiciona el envío de cookies en contextos entre sitios. Los valores `Strict`, `Lax` y `None` expresan políticas distintas y `None` requiere `Secure` en navegadores compatibles. [IETF, borrador de especificación de cookies](https://datatracker.ietf.org/doc/html/draft-ietf-httpbis-rfc6265bis#section-4.1.2.7) · [Bloque IV, tema 8, § 5.7](../bloque-04-sistemas-y-comunicaciones/tema-08.md#57-sesiones-y-autenticación)."
+    },
+    {
+      "id": 68,
+      "prompt": "¿Qué método HTTP es idempotente y solicita eliminar la asociación entre el recurso de destino y su funcionalidad actual?",
+      "options": [
+        "POST.",
+        "PATCH.",
+        "CONNECT.",
+        "DELETE."
+      ],
+      "answer": "D",
+      "explanation": "DELETE solicita eliminar la asociación entre el identificador del recurso y su funcionalidad actual. Es idempotente porque una repetición deja el mismo efecto previsto aunque la respuesta sea diferente. [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html) · [Bloque IV, tema 8, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#53-métodos-http)."
+    },
+    {
+      "id": 69,
+      "prompt": "¿Qué organismo coordina aspectos arquitectónicos y técnicos de Internet y se denomina Internet Architecture Board?",
+      "options": [
+        "IANA.",
+        "IRTF.",
+        "IAB.",
+        "ISOC."
+      ],
+      "answer": "C",
+      "explanation": "El IAB (Internet Architecture Board) lleva a cabo la supervisión arquitectónica y atiende cuestiones del proceso de normalización de Internet. Su cometido incluye la coordinación técnica a largo plazo. [IAB, cometido](https://www.iab.org/about/) · [Bloque IV, tema 8, § 1.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#13-gobernanza-y-normalización)."
+    },
+    {
+      "id": 70,
+      "prompt": "Dentro de una ventana de mantenimiento, se necesita reiniciar los servicios IIS completos y se acepta que la operación afecte a todos los sitios. El comando de Windows es:",
+      "options": [
+        "`gpupdate /force`",
+        "`iisreset /restart`",
+        "`ipconfig /renew`",
+        "`netstat -ano`"
+      ],
+      "answer": "B",
+      "explanation": "`iisreset /restart` reinicia los servicios de IIS en el equipo, con impacto sobre los sitios atendidos por esa instancia. El alcance del enunciado comprende el servidor web completo. [Microsoft Learn, reinicio de IIS](https://learn.microsoft.com/es-es/troubleshoot/developer/webapps/iis/www-administration-management/using-iisreset-restart-iis-result-error) · [Bloque IV, tema 8, § 8.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#81-comprobaciones-básicas)."
+    },
+    {
+      "id": 71,
+      "prompt": "¿Qué directiva de Apache HTTP Server establece el directorio raíz de documentos de un sitio?",
+      "options": [
+        "`ServerName`",
+        "`ServerAdmin`",
+        "`DocumentRoot`",
+        "`Listen`"
+      ],
+      "answer": "C",
+      "explanation": "`DocumentRoot` fija el directorio desde el que Apache sirve los documentos de un sitio por defecto. Puede configurarse de forma independiente en un servidor virtual. [Apache HTTP Server, directivas del núcleo](https://httpd.apache.org/docs/2.4/mod/core.html) · [Bloque IV, tema 8, § 8.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#81-comprobaciones-básicas)."
+    },
+    {
+      "id": 72,
+      "prompt": "Un cliente HTTP quiere comunicar que acepta contenido comprimido con gzip. El campo con el que anuncia las codificaciones aceptables es:",
+      "options": [
+        "`Accept-Encoding`",
+        "`Transfer-Encoding`",
+        "`Content-Encoding`",
+        "`Accept-Language`"
+      ],
+      "answer": "A",
+      "explanation": "`Accept-Encoding` indica las codificaciones de contenido que el cliente acepta, como `gzip`. `Content-Encoding` identifica la codificación que realmente se ha aplicado en la respuesta. [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html) · [Bloque IV, tema 8, § 5.5](../bloque-04-sistemas-y-comunicaciones/tema-08.md#55-cabeceras-y-negociación-de-contenido)."
+    },
+    {
+      "id": 73,
+      "prompt": "¿Qué mensaje TLS 1.3 solicita al cliente repetir su saludo con parámetros de intercambio apropiados?",
+      "options": [
+        "ClientKeyExchange.",
+        "NewSessionTicket.",
+        "ServerHelloDone.",
+        "HelloRetryRequest."
+      ],
+      "answer": "D",
+      "explanation": "HelloRetryRequest solicita un nuevo ClientHello cuando el servidor necesita otros parámetros para continuar, como una contribución de clave de un grupo compatible que el cliente no envió inicialmente. [RFC 9846](https://www.rfc-editor.org/rfc/rfc9846.html) · [Bloque IV, tema 8, § 6.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#63-establecimiento-tls-13)."
+    },
+    {
+      "id": 74,
+      "prompt": "¿Qué mecanismo de compresión de campos utiliza HTTP/2?",
+      "options": [
+        "DEFLATE.",
+        "GZIP.",
+        "HPACK.",
+        "QPACK."
+      ],
+      "answer": "C",
+      "explanation": "HPACK comprime los campos HTTP/2 mediante representaciones compactas y tablas de entradas. QPACK cumple la función equivalente en HTTP/3, adaptada a los flujos QUIC. [RFC 7541](https://www.rfc-editor.org/rfc/rfc7541.html) · [Bloque IV, tema 8, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#51-fundamentos-y-versiones)."
+    },
+    {
+      "id": 75,
+      "prompt": "Entre las herramientas indicadas, seleccione la destinada a operar como proxy y caché HTTP:",
+      "options": [
+        "Kea.",
+        "Dovecot.",
+        "Squid.",
+        "Postfix."
+      ],
+      "answer": "C",
+      "explanation": "Squid es un proxy con caché para HTTP. Puede reutilizar respuestas que se puedan almacenar conforme a sus políticas y a las reglas de caché del protocolo. [Squid, documentación oficial](https://www.squid-cache.org/Doc/) · [Bloque IV, tema 8, § 5.6](../bloque-04-sistemas-y-comunicaciones/tema-08.md#56-caché-http)."
+    },
+    {
+      "id": 76,
+      "prompt": "¿Qué organismo especializado de Naciones Unidas desarrolla recomendaciones internacionales de telecomunicaciones?",
+      "options": [
+        "W3C.",
+        "UIT.",
+        "IETF.",
+        "IEEE."
+      ],
+      "answer": "B",
+      "explanation": "La Unión Internacional de Telecomunicaciones (UIT) es un organismo especializado de las Naciones Unidas. Su sector de normalización, UIT-T, publica recomendaciones en materia de telecomunicaciones. [UIT, presentación](https://www.itu.int/es/about/Pages/default.aspx) · [Bloque IV, tema 8, § 1.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#13-gobernanza-y-normalización)."
+    },
+    {
+      "id": 77,
+      "prompt": "¿Qué término identifica el nombre de dominio completo que determina una posición en la jerarquía DNS?",
+      "options": [
+        "ASN.",
+        "FQDN.",
+        "MAC.",
+        "URI relativa."
+      ],
+      "answer": "B",
+      "explanation": "FQDN (Fully Qualified Domain Name) designa un nombre que identifica por completo la posición de un nodo en el árbol DNS, desde su etiqueta hasta la raíz. El punto final expresa explícitamente esa raíz en la representación textual absoluta. [RFC 9499](https://www.rfc-editor.org/rfc/rfc9499.html) · [Bloque IV, tema 8, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-08.md#32-sistema-de-nombres-de-dominio)."
+    },
+    {
+      "id": 78,
+      "prompt": "Antes de ciertas peticiones entre orígenes, el navegador realiza una comprobación previa CORS. Cuando esa comprobación es necesaria, emplea el método:",
+      "options": [
+        "CONNECT.",
+        "HEAD.",
+        "TRACE.",
+        "OPTIONS."
+      ],
+      "answer": "D",
+      "explanation": "En una comprobación previa CORS, el navegador envía OPTIONS para preguntar si el servidor permite la petición desde el origen indicado. La cabecera `Access-Control-Request-Method` señala el método que se desea usar después. [WHATWG, comprobación previa CORS](https://fetch.spec.whatwg.org/#cors-preflight-fetch) · [Bloque IV, tema 8, § 5.8](../bloque-04-sistemas-y-comunicaciones/tema-08.md#58-comunicación-web-y-políticas-del-navegador)."
+    },
+    {
+      "id": 79,
+      "prompt": "¿Qué código de estado WebDAV comunica resultados de múltiples recursos u operaciones?",
+      "options": [
+        "207 Multi-Status.",
+        "204 No Content.",
+        "202 Accepted.",
+        "206 Partial Content."
+      ],
+      "answer": "A",
+      "explanation": "207 (Multi-Status) reúne estados que pueden corresponder a varios recursos o propiedades en una sola respuesta WebDAV. El cliente consulta los resultados individuales en el cuerpo de la respuesta. [RFC 4918](https://www.rfc-editor.org/rfc/rfc4918.html) · [Bloque IV, tema 8, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado)."
+    },
+    {
+      "id": 80,
+      "prompt": "Una aplicación contempla aceptar datos tempranos 0-RTT de TLS 1.3 para operaciones que modifican el estado. ¿Cuál es el riesgo específico que debe considerar aunque los datos viajen cifrados?",
+      "options": [
+        "Repetición de solicitudes.",
+        "Ausencia obligatoria de cifrado.",
+        "Uso obligatorio de SSL 3.0.",
+        "Imposibilidad de usar claves precompartidas."
+      ],
+      "answer": "A",
+      "explanation": "Con 0-RTT los datos tempranos pueden repetirse, por lo que su recepción no garantiza que constituyan una ejecución nueva. La aplicación debe limitar ese modo a operaciones que toleren repetición y aplicar sus medidas de protección. [RFC 9846](https://www.rfc-editor.org/rfc/rfc9846.html) · [RFC 8470](https://www.rfc-editor.org/rfc/rfc8470.html) · [Bloque IV, tema 8, § 6.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#63-establecimiento-tls-13) · [Bloque IV, tema 8, § 6.6](../bloque-04-sistemas-y-comunicaciones/tema-08.md#66-vulnerabilidades-históricas-y-mitigación)."
+    },
+    {
+      "id": 81,
+      "prompt": "El recurso se ha movido de forma permanente y la redirección automática debe mantener el método de la petición. Indique el código HTTP que cumple ambas condiciones:",
+      "options": [
+        "308.",
+        "301.",
+        "307.",
+        "303."
+      ],
+      "answer": "A",
+      "explanation": "308 (Permanent Redirect) comunica un traslado permanente y obliga a mantener el método original si el cliente sigue la redirección automáticamente. Con un 301, el cliente puede convertir un POST en GET. [RFC 9110, § 15.4.9](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.4.9) · [Bloque IV, tema 8, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado)."
+    },
+    {
+      "id": 82,
+      "prompt": "¿Qué cabecera comunica la política HSTS al navegador?",
+      "options": [
+        "`Strict-Transport-Security`",
+        "`Access-Control-Allow-Origin`",
+        "`Content-Security-Policy`",
+        "`Upgrade`"
+      ],
+      "answer": "A",
+      "explanation": "`Strict-Transport-Security` anuncia HSTS al navegador mediante una respuesta HTTPS. La política indica durante cuánto tiempo debe utilizar HTTPS para ese host. [RFC 6797](https://www.rfc-editor.org/rfc/rfc6797.html) · [Bloque IV, tema 8, § 7.2](../bloque-04-sistemas-y-comunicaciones/tema-08.md#72-protección-y-límites)."
+    },
+    {
+      "id": 83,
+      "prompt": "¿Qué tipo externo de registro utiliza TLS 1.3 para registros cifrados ordinarios?",
+      "options": [
+        "Alert.",
+        "Application Data.",
+        "ChangeCipherSpec.",
+        "Handshake."
+      ],
+      "answer": "B",
+      "explanation": "Un registro cifrado ordinario de TLS 1.3 lleva Application Data, valor 23, como tipo externo. El tipo efectivo del mensaje queda protegido dentro del registro cifrado. [RFC 9846](https://www.rfc-editor.org/rfc/rfc9846.html) · [Bloque IV, tema 8, § 6.2](../bloque-04-sistemas-y-comunicaciones/tema-08.md#62-componentes-y-algoritmos)."
+    },
+    {
+      "id": 84,
+      "prompt": "Una pasarela sí recibió respuesta de su servidor ascendente, pero esa respuesta era inválida. ¿Cuál de los códigos HTTP representa ese fallo?",
+      "options": [
+        "502.",
+        "503.",
+        "501.",
+        "504."
+      ],
+      "answer": "A",
+      "explanation": "502 (Bad Gateway) indica que una pasarela o proxy recibió una respuesta inválida del servidor ascendente. 504 (Gateway Timeout) corresponde a la falta de una respuesta a tiempo. [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html) · [Bloque IV, tema 8, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado)."
+    },
+    {
+      "id": 85,
+      "prompt": "¿Qué código HTTP indica que se cambia de protocolo en una conexión HTTP/1.1?",
+      "options": [
+        "301.",
+        "101.",
+        "100.",
+        "200."
+      ],
+      "answer": "B",
+      "explanation": "101 (Switching Protocols) confirma un cambio de protocolo aceptado por el servidor en HTTP/1.1. El campo `Upgrade` identifica el protocolo al que se cambia. [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html) · [RFC 9112](https://www.rfc-editor.org/rfc/rfc9112.html) · [Bloque IV, tema 8, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado)."
+    },
+    {
+      "id": 86,
+      "prompt": "¿Qué RFC de julio de 2026 sustituye a RFC 8446 como especificación de TLS 1.3?",
+      "options": [
+        "RFC 9114.",
+        "RFC 9001.",
+        "RFC 9846.",
+        "RFC 9525."
+      ],
+      "answer": "C",
+      "explanation": "El RFC 9846, publicado en julio de 2026, sustituye al RFC 8446 como especificación de TLS 1.3. El RFC 8446 corresponde a la publicación original de esa versión en 2018. [RFC 9846](https://www.rfc-editor.org/rfc/rfc9846.html) · [RFC 8446](https://www.rfc-editor.org/rfc/rfc8446.html) · [Bloque IV, tema 8, § 6.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#61-evolución-y-finalidad)."
+    },
+    {
+      "id": 87,
+      "prompt": "Para consultar propiedades de un recurso WebDAV, sin modificarlas, se utiliza el método:",
+      "options": [
+        "PROPPATCH.",
+        "LOCK.",
+        "MKCOL.",
+        "PROPFIND."
+      ],
+      "answer": "D",
+      "explanation": "PROPFIND devuelve propiedades de un recurso WebDAV y, según la profundidad solicitada, puede incluir las de elementos de una colección. La modificación de propiedades corresponde a PROPPATCH. [RFC 4918](https://www.rfc-editor.org/rfc/rfc4918.html) · [Bloque IV, tema 8, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#53-métodos-http)."
+    },
+    {
+      "id": 88,
+      "prompt": "Un servidor HTTP permite guardar una copia de la respuesta en caché, pero exige comprobar que siga vigente antes de utilizarla de nuevo. Seleccione la directiva Cache-Control de respuesta que expresa esa condición sin prohibir por sí misma el almacenamiento.",
+      "options": [
+        "`private`",
+        "`no-store`",
+        "`public`",
+        "`no-cache`"
+      ],
+      "answer": "D",
+      "explanation": "La directiva de respuesta `no-cache` sin argumentos permite que una caché almacene la respuesta, pero exige validarla antes de reutilizarla. La prohibición de almacenar corresponde a `no-store`. [RFC 9111, § 5.2.2.4](https://www.rfc-editor.org/rfc/rfc9111.html#section-5.2.2.4) · [Bloque IV, tema 8, § 5.6](../bloque-04-sistemas-y-comunicaciones/tema-08.md#56-caché-http)."
+    },
+    {
+      "id": 89,
+      "prompt": "Una API rechaza peticiones de un cliente porque supera la frecuencia de solicitudes permitida durante un intervalo. Seleccione el código de estado HTTP correspondiente a ese motivo.",
+      "options": [
+        "413.",
+        "409.",
+        "429.",
+        "422."
+      ],
+      "answer": "C",
+      "explanation": "429 (Too Many Requests) comunica que se ha superado un límite de peticiones en un intervalo. El servidor puede adjuntar `Retry-After` para indicar cuándo volver a intentarlo. [RFC 6585](https://www.rfc-editor.org/rfc/rfc6585.html) · [Bloque IV, tema 8, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado)."
+    },
+    {
+      "id": 90,
+      "prompt": "Se quiere identificar la versión de HTTP que introdujo tramas binarias y flujos multiplexados sobre una conexión TCP. Seleccione esa versión:",
+      "options": [
+        "HTTP/3.",
+        "HTTP/1.1.",
+        "HTTP/1.0.",
+        "HTTP/2."
+      ],
+      "answer": "D",
+      "explanation": "HTTP/2 representa los mensajes mediante tramas binarias y permite multiplexar varios flujos en una conexión TCP. HTTP/3 conserva la multiplexación utilizando QUIC como transporte. [RFC 9113](https://www.rfc-editor.org/rfc/rfc9113.html) · [RFC 9114](https://www.rfc-editor.org/rfc/rfc9114.html) · [Bloque IV, tema 8, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#51-fundamentos-y-versiones)."
+    },
+    {
+      "id": 91,
+      "prompt": "Para consultar el nombre asociado a la dirección IPv4 192.0.2.18, ¿qué nombre se consulta en DNS con un registro PTR?",
+      "options": [
+        "192.0.2.18.in-addr.arpa.",
+        "18.2.0.192.ip6.arpa.",
+        "18.2.0.192.in-addr.arpa.",
+        "192.0.2.18.ip6.arpa."
+      ],
+      "answer": "C",
+      "explanation": "En IPv4 se invierte el orden de los octetos y se añade in-addr.arpa. IPv6 utiliza ip6.arpa con los dígitos hexadecimales invertidos. [Bloque IV, tema 8, § 3.2](../bloque-04-sistemas-y-comunicaciones/tema-08.md#32-sistema-de-nombres-de-dominio)."
+    },
+    {
+      "id": 92,
+      "prompt": "¿Qué mecanismo protege información del ClientHello interno, incluidos nombres de servicio en despliegues compatibles?",
+      "options": [
+        "SAML.",
+        "HSTS.",
+        "ECH.",
+        "HPACK."
+      ],
+      "answer": "C",
+      "explanation": "ECH (Encrypted Client Hello) protege el ClientHello interno, que puede contener el nombre de servicio solicitado. Requiere que cliente e infraestructura del servicio sean compatibles con el mecanismo. [RFC 9849](https://www.rfc-editor.org/rfc/rfc9849.html) · [Bloque IV, tema 8, § 6.5](../bloque-04-sistemas-y-comunicaciones/tema-08.md#65-extensiones-relevantes) · [Bloque IV, tema 8, § 7.2](../bloque-04-sistemas-y-comunicaciones/tema-08.md#72-protección-y-límites)."
+    },
+    {
+      "id": 93,
+      "prompt": "Al alojar varios sitios en una instancia de Apache se necesita el contenedor de configuración destinado a definir cada sitio virtual. Su nombre es:",
+      "options": [
+        "`Files`",
+        "`LocationMatch`",
+        "`Directory`",
+        "`VirtualHost`"
+      ],
+      "answer": "D",
+      "explanation": "El contenedor `<VirtualHost>` delimita la configuración de un sitio virtual en Apache. Dentro de él se establecen parámetros propios del sitio, como su `ServerName` y `DocumentRoot`. [Apache HTTP Server, servidores virtuales](https://httpd.apache.org/docs/2.4/vhosts/) · [Bloque IV, tema 8, § 8.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#81-comprobaciones-básicas)."
+    },
+    {
+      "id": 94,
+      "prompt": "¿Qué RFC define WebDAV para autoría distribuida de recursos web?",
+      "options": [
+        "RFC 4918.",
+        "RFC 6455.",
+        "RFC 6265.",
+        "RFC 6797."
+      ],
+      "answer": "A",
+      "explanation": "El RFC 4918 define WebDAV como un conjunto de extensiones de HTTP para la autoría distribuida. Incluye colecciones, propiedades y operaciones de gestión sobre recursos web. [RFC 4918](https://www.rfc-editor.org/rfc/rfc4918.html) · [Bloque IV, tema 8, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#53-métodos-http)."
+    },
+    {
+      "id": 95,
+      "prompt": "¿Qué protocolo de aplicación se utiliza para mensajería instantánea y presencia mediante XML?",
+      "options": [
+        "XMPP.",
+        "SNMP.",
+        "NTP.",
+        "NNTP."
+      ],
+      "answer": "A",
+      "explanation": "XMPP (Extensible Messaging and Presence Protocol) usa flujos XML para intercambiar mensajes e información de presencia. Permite comunicar, por ejemplo, si un usuario está disponible. [RFC 6120](https://www.rfc-editor.org/rfc/rfc6120.html) · [RFC 6121](https://www.rfc-editor.org/rfc/rfc6121.html) · [Bloque IV, tema 8, § 4.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#41-servicios-y-protocolos)."
+    },
+    {
+      "id": 96,
+      "prompt": "¿Qué método HTTP se define como seguro e idempotente y permite consultar opciones de comunicación?",
+      "options": [
+        "POST.",
+        "CONNECT.",
+        "OPTIONS.",
+        "PATCH."
+      ],
+      "answer": "C",
+      "explanation": "OPTIONS consulta las opciones de comunicación que ofrece un recurso o un servidor. Es seguro porque solicita información y es idempotente porque repetirlo mantiene el mismo efecto previsto sobre el servidor. [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html) · [Bloque IV, tema 8, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#53-métodos-http)."
+    },
+    {
+      "id": 97,
+      "prompt": "Al revisar un `ETag` se quiere determinar si es un validador débil. El prefijo que lo identifica es:",
+      "options": [
+        "`E/`",
+        "`W/`",
+        "`V/`",
+        "`S/`"
+      ],
+      "answer": "B",
+      "explanation": "El prefijo `W/` marca una etiqueta de entidad como validador débil. Indica equivalencia para ciertos usos de validación, sin afirmar identidad de los octetos de la representación. [RFC 9110, § 8.8.3](https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3) · [Bloque IV, tema 8, § 5.6](../bloque-04-sistemas-y-comunicaciones/tema-08.md#56-caché-http)."
+    },
+    {
+      "id": 98,
+      "prompt": "¿Qué método HTTP solicita establecer un túnel hacia el destino indicado?",
+      "options": [
+        "TRACE.",
+        "OPTIONS.",
+        "CONNECT.",
+        "HEAD."
+      ],
+      "answer": "C",
+      "explanation": "CONNECT solicita al receptor que establezca un túnel hasta el destino indicado. Tras una respuesta satisfactoria, los datos pueden pasar por el túnel entre los extremos. [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html) · [Bloque IV, tema 8, § 5.3](../bloque-04-sistemas-y-comunicaciones/tema-08.md#53-métodos-http)."
+    },
+    {
+      "id": 99,
+      "prompt": "¿Qué pseudocampo de HTTP/2 identifica la autoridad de destino de la petición?",
+      "options": [
+        "`:scheme`",
+        "`:path`",
+        "`:status`",
+        "`:authority`"
+      ],
+      "answer": "D",
+      "explanation": "`:authority` indica la autoridad del destino en una petición HTTP/2. Transporta el host y, cuando forma parte de la autoridad, el puerto. [RFC 9113](https://www.rfc-editor.org/rfc/rfc9113.html) · [Bloque IV, tema 8, § 5.2](../bloque-04-sistemas-y-comunicaciones/tema-08.md#52-peticiones-y-respuestas)."
+    },
+    {
+      "id": 100,
+      "prompt": "¿De qué protocolo experimental deriva el desarrollo inicial de HTTP/2?",
+      "options": [
+        "SPDY.",
+        "WebSocket.",
+        "SPF.",
+        "SCTP."
+      ],
+      "answer": "A",
+      "explanation": "HTTP/2 tomó SPDY como punto de partida experimental. Su desarrollo conservó la idea de multiplexar intercambios en una conexión y la normalizó en el marco de HTTP. [IETF, inicio del desarrollo de HTTP/2](https://www.ietf.org/blog/http2-approved/) · [Bloque IV, tema 8, § 5.1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#51-fundamentos-y-versiones)."
+    },
+    {
+      "id": 101,
+      "prompt": "¿Cuál es la última versión estable del protocolo TLS?",
+      "options": [
+        "TLS 1.2",
+        "TLS 1.3",
+        "TLS 1.4",
+        "SSL 3.0"
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 68
+      },
+      "explanation": "TLS 1.3 sigue siendo la versión estandarizada más reciente, revisada en RFC 9846; SSL está obsoleto. [RFC 9846](https://www.rfc-editor.org/rfc/rfc9846) · [Bloque IV, tema 8, § 6](../bloque-04-sistemas-y-comunicaciones/tema-08.md#6-ssl-y-tls)"
+    },
+    {
+      "id": 102,
+      "prompt": "En el protocolo HTTP, el código de error que indica que el servicio no está disponible es el:",
+      "options": [
+        "500",
+        "501",
+        "502",
+        "503"
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 74
+      },
+      "explanation": "503 Service Unavailable indica indisponibilidad temporal del servicio, no error de cliente. [Bloque IV, tema 8, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado)"
+    },
+    {
+      "id": 103,
+      "prompt": "¿Cuál de los siguientes registros DNS proporciona información sobre las características básicas del dominio y de la zona en la que se encuentra?",
+      "options": [
+        "AAAA",
+        "PTR",
+        "MX",
+        "SOA"
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 75
+      },
+      "explanation": "SOA (Start of Authority) identifica la autoridad y parámetros de la zona DNS, como número de serie y temporizadores. [Bloque IV, tema 8, § 4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#4-principales-servicios-de-internet)"
+    },
+    {
+      "id": 104,
+      "prompt": "¿Qué código de respuesta HTTP se devuelve si el usuario que hace la petición NO tiene autorización para obtener la información?",
+      "options": [
+        "401",
+        "403",
+        "405",
+        "407"
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 75
+      },
+      "explanation": "403 Forbidden expresa que el servidor rechaza autorizar la petición; 401 indica falta de credenciales de autenticación válidas. [Bloque IV, tema 8, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado)"
+    },
+    {
+      "id": 105,
+      "prompt": "Indique la respuesta correcta sobre el IETF (Internet Engineering Task Force):",
+      "options": [
+        "Es un organismo creador de estándares en Internet.",
+        "Es responsable de las funciones administrativas relacionadas con la raíz del sistema de nombres de dominio (DNS), el direccionamiento del protocolo de Internet y otros recursos del protocolo de Internet.",
+        "Es responsable de administrar y supervisar la coordinación del sistema de nombres de dominio (DNS) de Internet y sus identificadores únicos, como las direcciones de protocolo de Internet (IP).",
+        "Es el Foro de Gobernanza de Internet."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 76
+      },
+      "explanation": "IETF desarrolla estándares de Internet a través de documentos RFC. [Bloque IV, tema 8, § 1](../bloque-04-sistemas-y-comunicaciones/tema-08.md#1-internet-y-su-arquitectura)"
+    },
+    {
+      "id": 106,
+      "prompt": "Sobre tipos de transferencia de archivos en el servicio FTP (File Transfer Protocol), es CORRECTO decir que:",
+      "options": [
+        "El tipo ASCII es adecuado para transferir archivos de texto plano.",
+        "El tipo Multimedia es adecuado para transferir imágenes y archivos de audio.",
+        "El tipo Binario solo es adecuado para transferir ficheros ejecutables para PC.",
+        "El tipo ASCII es adecuado para transferir páginas HTML y las imágenes que puedan contener."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 77
+      },
+      "explanation": "El modo ASCII de FTP adapta la representación de texto; para archivos binarios se utiliza el modo binario. [Bloque IV, tema 8, § 4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#4-principales-servicios-de-internet)"
+    },
+    {
+      "id": 107,
+      "prompt": "Según la categorización habitual de métodos HTTP, ¿cuál de los siguientes métodos es idempotente pero NO seguro?",
+      "options": [
+        "GET",
+        "POST",
+        "PUT",
+        "CONNECT"
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 51
+      },
+      "explanation": "PUT es idempotente porque repetir la misma petición mantiene el efecto pretendido, pero no seguro porque puede modificar recursos. [Bloque IV, tema 8, § 5](../bloque-04-sistemas-y-comunicaciones/tema-08.md#5-http)"
+    },
+    {
+      "id": 108,
+      "prompt": "¿Cuál es una de las principales ventajas técnicas de TLS 1.3 respecto a TLS 1.2?",
+      "options": [
+        "Aumenta el número de pasos de verificación en el handshake para asegurar que la clave sea más larga.",
+        "Elimina el uso de certificados digitales, basándose únicamente en contraseñas de un solo uso (OTP).",
+        "Obliga a que el cliente y el servidor se encuentren en la misma subred física.",
+        "Permite completar el handshake en un solo viaje de ida y vuelta (1-RTT), reduciendo la latencia."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 75
+      },
+      "explanation": "TLS 1.3 permite un handshake completo de un RTT en el caso habitual, reduciendo latencia respecto a TLS 1.2. [Bloque IV, tema 8, § 6](../bloque-04-sistemas-y-comunicaciones/tema-08.md#6-ssl-y-tls)"
+    },
+    {
+      "id": 109,
+      "prompt": "En una interacción cliente-servidor mediante HTTP, ¿qué clase de códigos de estado indican que se ha producido un error por parte del cliente?",
+      "options": [
+        "Códigos 2xx",
+        "Códigos 3xx",
+        "Códigos 4xx",
+        "Códigos 5xx"
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 76
+      },
+      "explanation": "Las respuestas HTTP 4xx indican errores del cliente; 5xx indican errores del servidor. [Bloque IV, tema 8, § 5.4](../bloque-04-sistemas-y-comunicaciones/tema-08.md#54-códigos-de-estado)"
+    }
+  ]
+}

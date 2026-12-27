@@ -1,0 +1,247 @@
+{
+  "id": 12,
+  "title": "Desarrollo de una aplicación para gestionar documentos y controlar sus versiones",
+  "statement": "Un organismo de la Administración General del Estado necesita una aplicación para custodiar documentos internos, conservar sus versiones y publicar las autorizadas. Una interfaz web permite gestionar el catálogo y un sistema heredado consulta los documentos mediante servicios web. C# 12, .NET 8, ASP.NET Core y EF Core 8 gestionan los metadatos sobre SQL Server 2022; el intercambio utiliza JSON, XML, XPath 1.0, XSLT 1.0 y SOAP 1.2. Las preguntas parten de los datos iniciales; los programas de consola se ejecutan por separado.\n\n### Arquitectura de integración\n\n![Arquitectura de integración documental](./diagramas/supuesto-12-arquitectura-documentos.svg)\n\nCada versión pertenece a un documento. `documento` y `version_documento` tienen `id` como clave primaria. `version_documento.documento_id` es una clave foránea obligatoria y el par `(documento_id, numero)` es único. Para el documento 1, Manual, la versión 1 (id 11) está publicada y ocupa 120 KiB; la versión 2 (id 12) está en borrador y ocupa 200 KiB. Para el documento 2, Informe anual, la versión 1 (id 21) está publicada y ocupa 150 KiB.\n\nLa tabla `auditoria` empieza vacía. Tiene una clave primaria `id` de tipo `int IDENTITY`, `version_id` como clave foránea entera y `operacion` de tipo `varchar(20)` no nulo. No hay otros disparadores ni procesos concurrentes.\n\n### Operaciones de persistencia\n\nQ3 se confirma correctamente y puede afectar a una versión ya `PUBLICADA`. El procedimiento `dbo.ListarVersiones` recibe un parámetro `@documento_id INT` y lista las versiones del documento por número. Se quiere añadir al repositorio un componente que conserve su interfaz, mida la duración de cada operación y delegue en el original. El repositorio y la capa de negocio se resuelven desde el contenedor de dependencias en cada petición.\n\nEl catálogo X1 no usa espacios de nombres de aplicación y se quiere validar que `numero` sea un entero positivo. El adaptador usa la vinculación SOAP 1.2 para WSDL 1.1. Las pruebas de persistencia usan un SQL Server aislado con los disparadores y restricciones reales del caso. Al procesar XML de terceros no se necesitan DTD ni entidades externas.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "¿Qué componente de .NET ejecuta el código intermedio CIL y proporciona servicios como la gestión de memoria?",
+      "options": [
+        "CLR.",
+        "CTS.",
+        "CLS.",
+        "CIL."
+      ],
+      "answer": "A",
+      "explanation": "El CLR ejecuta el código intermedio CIL dentro del entorno administrado de .NET. Entre sus servicios está la gestión de memoria. [Bloque III, tema 5, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-05.md#62-cli-clr-y-ensamblados)."
+    },
+    {
+      "id": 2,
+      "prompt": "Para sumar el número de páginas de las versiones se recorre `int?[] paginas` en C#. Con `valor` de tipo `int?` y `total` de tipo `int`, ¿qué instrucción suma cero cuando el valor es nulo?",
+      "options": [
+        "`total += valor;`",
+        "`total += valor.Value;`",
+        "`total += valor ?? 0;`",
+        "`total = valor ?? 0;`"
+      ],
+      "answer": "C",
+      "explanation": "El operador `??` toma el entero cuando valor no es nulo y usa cero en otro caso. El resultado se suma al acumulador total. [Bloque III, tema 2, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-02.md#34-operadores-sobre-bits-y-otros-operadores)."
+    },
+    {
+      "id": 3,
+      "prompt": "Para implementar el cliente del adaptador SOAP en .NET 8 se necesitan las bibliotecas de `System.ServiceModel` y clases proxy generadas a partir del WSDL de un servicio. ¿Qué tecnología proporciona este modelo de cliente?",
+      "options": [
+        "WCF Client.",
+        "gRPC for .NET.",
+        "ASP.NET Core SignalR.",
+        "ASP.NET Core MVC."
+      ],
+      "answer": "A",
+      "explanation": "WCF Client aporta a .NET 8 las bibliotecas cliente de `System.ServiceModel`. El cliente invoca al adaptador SOAP mediante un proxy generado a partir del WSDL del servicio. [Bloque III, tema 5, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-05.md#71-modelos-de-aplicación) y [Bloque III, tema 5, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-05.md#93-apis-http-y-comunicación)."
+    },
+    {
+      "id": 4,
+      "prompt": "En P2, ¿qué valor imprime la llamada a Describir sobre la referencia de tipo Documento?\n\n```csharp\nusing System;\n\npublic class Documento\n{\n    public virtual string Describir()\n    {\n        return \"Documento\";\n    }\n}\n\npublic class Informe : Documento\n{\n    public override string Describir()\n    {\n        return \"Informe\";\n    }\n}\n\npublic class Programa\n{\n    public static void Main()\n    {\n        Documento d = new Informe();\n        Console.WriteLine(d.Describir());\n    }\n}\n```",
+      "options": [
+        "null",
+        "Se produce un error de compilación.",
+        "Documento",
+        "Informe"
+      ],
+      "answer": "D",
+      "explanation": "El método de Documento es virtual y el objeto efectivo es Informe. La llamada usa la sobrescritura y, por tanto, imprime Informe. [Bloque III, tema 4, § 3.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#35-sobrescritura-overriding-y-polimorfismo-por-subtipos)."
+    },
+    {
+      "id": 5,
+      "prompt": "Si el sistema necesita envolver un repositorio existente para registrar el tiempo de cada operación, conservando su interfaz y delegando en el objeto original, ¿qué patrón se ajusta mejor?",
+      "options": [
+        "Factory Method.",
+        "Singleton.",
+        "Observer.",
+        "Decorator."
+      ],
+      "answer": "D",
+      "explanation": "Decorator conserva la interfaz del repositorio y envuelve el objeto existente. Puede medir cada llamada antes y después de delegarla al original. [Bloque III, tema 4, § 9.3](../bloque-03-desarrollo-de-sistemas/tema-04.md#93-patrones-estructurales)."
+    },
+    {
+      "id": 6,
+      "prompt": "Según el diagrama, una petición llega por la API HTTP o por el adaptador SOAP y termina consultando el repositorio. ¿Qué duración de EF Core permite compartir el contexto entre repositorio y servicio dentro de esa petición, sin compartirlo con otra?",
+      "options": [
+        "`Singleton`.",
+        "`Transient`.",
+        "Instancia estática compartida.",
+        "`Scoped`."
+      ],
+      "answer": "D",
+      "explanation": "`Scoped` hace que las resoluciones del mismo contexto de EF Core dentro de la petición compartan una instancia. Otra petición dispone de un ámbito distinto. [Bloque III, tema 5, § 7.2](../bloque-03-desarrollo-de-sistemas/tema-05.md#72-host-capas-e-inyección-de-dependencias)."
+    },
+    {
+      "id": 7,
+      "prompt": "En Transact-SQL, ¿qué expresión numera correlativamente las versiones de cada documento, comenzando por el número de versión más alto, sabiendo que `(documento_id, numero)` es único?",
+      "options": [
+        "`ROW_NUMBER() OVER (PARTITION BY documento_id ORDER BY numero DESC)`",
+        "`ROW_NUMBER() OVER (ORDER BY numero DESC)`",
+        "`ROW_NUMBER() OVER (PARTITION BY numero ORDER BY documento_id DESC)`",
+        "`ROW_NUMBER() OVER (PARTITION BY documento_id ORDER BY numero ASC)`"
+      ],
+      "answer": "A",
+      "explanation": "`PARTITION BY documento_id` reinicia la numeración para cada documento. Dentro de cada grupo, `ORDER BY numero DESC` asigna la posición 1 a la versión de número más alto. [Bloque III, tema 3, § 6.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#66-funciones-de-ventana)."
+    },
+    {
+      "id": 8,
+      "prompt": "¿Qué consulta Transact-SQL calcula la suma de tamaños de las versiones publicadas, utilizando `tamano_kib` y `estado` de `dbo.version_documento`?",
+      "options": [
+        "`SELECT AVG(tamano_kib) FROM dbo.version_documento WHERE estado = 'PUBLICADA';`",
+        "`SELECT COUNT(tamano_kib) FROM dbo.version_documento WHERE estado = 'PUBLICADA';`",
+        "`SELECT SUM(tamano_kib) FROM dbo.version_documento WHERE estado = 'PUBLICADA';`",
+        "`SELECT SUM(tamano_kib) FROM dbo.version_documento WHERE estado <> 'PUBLICADA';`"
+      ],
+      "answer": "C",
+      "explanation": "El filtro conserva la versión 11 del Manual y la 21 del Informe anual. La suma de sus tamaños es 120 + 150 = 270 KiB. [Bloque III, tema 3, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-03.md#51-funciones-de-agregación) y [Bloque III, tema 3, § 5.2](../bloque-03-desarrollo-de-sistemas/tema-03.md#52-group-by-y-having)."
+    },
+    {
+      "id": 9,
+      "prompt": "Una vez creado el disparador en un lote separado, se ejecuta Q3 sobre los datos iniciales. ¿Cuántas filas se insertan en `auditoria`?\n\n```sql\nCREATE TRIGGER dbo.tr_version_auditoria\nON dbo.version_documento\nAFTER UPDATE\nAS\nBEGIN\n    SET NOCOUNT ON;\n\n    INSERT INTO dbo.auditoria (version_id, operacion)\n    SELECT id, 'UPDATE'\n    FROM inserted;\nEND;\n```\n\n```sql\nUPDATE dbo.version_documento\nSET estado = 'PUBLICADA'\nWHERE documento_id = 1;\n```",
+      "options": [
+        "Una.",
+        "Tres.",
+        "Ninguna.",
+        "Dos."
+      ],
+      "answer": "D",
+      "explanation": "Q3 afecta a las dos versiones del documento 1, incluso a la que ya estaba publicada. En SQL Server el disparador se ejecuta por sentencia y encuentra ambas filas en inserted, así que inserta dos filas de auditoría. [Bloque III, tema 3, § 10.3](../bloque-03-desarrollo-de-sistemas/tema-03.md#103-nivel-de-fila-y-nivel-de-instrucción) y [Bloque III, tema 3, § 10.6](../bloque-03-desarrollo-de-sistemas/tema-03.md#106-comparación-de-disparadores-por-motor)."
+    },
+    {
+      "id": 10,
+      "prompt": "¿Qué instrucción de Transact-SQL ejecuta el procedimiento almacenado descrito en el apartado «Operaciones de persistencia» para el documento 2?",
+      "options": [
+        "`SELECT dbo.ListarVersiones(2);`",
+        "`EXEC dbo.ListarVersiones @documento_id = 2;`",
+        "`EXEC dbo.ListarVersiones @version_id = 2;`",
+        "`CALL dbo.ListarVersiones(2);`"
+      ],
+      "answer": "B",
+      "explanation": "`EXEC` invoca el procedimiento almacenado. La asignación a `@documento_id` pasa el valor 2 al parámetro por nombre. [Bloque III, tema 3, § 9.7](../bloque-03-desarrollo-de-sistemas/tema-03.md#97-comparación-de-dialectos)."
+    },
+    {
+      "id": 11,
+      "prompt": "¿Qué selecciona la expresión XPath 1.0 /catalogo/documento[@id='2']/titulo aplicada al XML X1?\n\n```xml\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<catalogo>\n  <documento id=\"1\">\n    <titulo>Manual</titulo>\n    <version numero=\"1\"/>\n    <version numero=\"2\"/>\n  </documento>\n  <documento id=\"2\">\n    <titulo>Informe anual</titulo>\n    <version numero=\"1\"/>\n  </documento>\n</catalogo>\n```",
+      "options": [
+        "El elemento titulo que contiene Informe anual.",
+        "El atributo id con valor 2.",
+        "Los dos elementos titulo.",
+        "Ningún nodo."
+      ],
+      "answer": "A",
+      "explanation": "La ruta absoluta entra en catalogo y conserva el documento que tiene el atributo id igual a 2. Su hijo titulo contiene Informe anual. [Bloque III, tema 7, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#71-expresiones-y-selección)."
+    },
+    {
+      "id": 12,
+      "prompt": "Sobre el catálogo X1 de la pregunta 11, ¿qué expresión XPath 1.0 cuenta los elementos `version` pertenecientes exclusivamente al documento de identificador 2?",
+      "options": [
+        "`count(/catalogo/documento[id='2']/version)`",
+        "`count(/catalogo/documento/version)`",
+        "`count(/catalogo/documento[@id='2']/version)`",
+        "`count(/catalogo/documento[@id='2']/@version)`"
+      ],
+      "answer": "C",
+      "explanation": "El predicado restringe la ruta al documento 2 antes de seleccionar sus versiones. La función `count` cuenta esos nodos y devuelve 1. [Bloque III, tema 7, § 7.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#72-ejes-y-funciones)."
+    },
+    {
+      "id": 13,
+      "prompt": "Para validar el atributo XML `numero`, obligatorio y estrictamente positivo, ¿qué declaración de XML Schema 1.0 es adecuada?",
+      "options": [
+        "`<xs:attribute name=\"numero\" type=\"xs:nonNegativeInteger\" use=\"required\"/>`",
+        "`<xs:attribute name=\"numero\" type=\"xs:positiveInteger\" use=\"required\"/>`",
+        "`<xs:attribute name=\"numero\" type=\"xs:positiveInteger\" use=\"optional\"/>`",
+        "`<xs:attribute name=\"numero\" type=\"xs:integer\" use=\"required\"/>`"
+      ],
+      "answer": "B",
+      "explanation": "`xs:positiveInteger` admite enteros estrictamente mayores que cero. `use=\"required\"` obliga a que el elemento incluya el atributo. [Bloque III, tema 7, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-07.md#62-xsd-tipos-restricciones-y-estructura)."
+    },
+    {
+      "id": 14,
+      "prompt": "En una plantilla XSLT 1.0 cuyo nodo de contexto es un elemento `documento` de X1, ¿qué instrucción escribe el valor textual de su hijo `titulo` sin copiar el elemento XML?",
+      "options": [
+        "`<xsl:copy-of select=\"titulo\"/>`",
+        "`<xsl:value-of select=\"titulo\"/>`",
+        "`<xsl:value-of select=\"@titulo\"/>`",
+        "`<xsl:value-of select=\"/catalogo/titulo\"/>`"
+      ],
+      "answer": "B",
+      "explanation": "`xsl:value-of` obtiene el valor de cadena del hijo titulo en el contexto del documento actual. La transformación escribe el texto sin copiar su etiqueta. [Bloque III, tema 7, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-07.md#81-xsl-y-transformación)."
+    },
+    {
+      "id": 15,
+      "prompt": "El contrato de J1 exige que `publicado` sea booleano sin conversiones implícitas. Si el cliente cambia `true` por `\"true\"`, ¿cómo debe interpretar la API el nuevo valor al validar el documento?\n\n```json\n{\n  \"id\": 2,\n  \"titulo\": \"Informe anual\",\n  \"version\": 1,\n  \"publicado\": true\n}\n```",
+      "options": [
+        "Como un booleano con valor verdadero.",
+        "Como un valor nulo.",
+        "Como un número equivalente a 1.",
+        "Como una cadena incompatible con el contrato."
+      ],
+      "answer": "D",
+      "explanation": "En JSON, true sin comillas es un literal booleano. Con comillas se convierte en una cadena que no satisface el tipo exigido. [Bloque II, tema 3, § 4.2.2](../bloque-02-tecnologia-basica/tema-03.md#422-json)."
+    },
+    {
+      "id": 16,
+      "prompt": "Si el servicio que recibe S1 debe devolver un fallo SOAP 1.2, ¿dónde coloca `soap:Fault` para que se interprete como el error del mensaje?\n\n```xml\n<soap:Envelope\n  xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\"\n  xmlns:doc=\"urn:ejemplo:documentos\">\n  <soap:Body>\n    <doc:ObtenerDocumento>\n      <doc:id>2</doc:id>\n    </doc:ObtenerDocumento>\n  </soap:Body>\n</soap:Envelope>\n```",
+      "options": [
+        "Como único elemento hijo de `soap:Body`.",
+        "Como único elemento hijo de `soap:Header`.",
+        "Dentro de `doc:ObtenerDocumento`, junto a `doc:id`.",
+        "Como hijo directo de `soap:Envelope`, después de `soap:Body`."
+      ],
+      "answer": "A",
+      "explanation": "Para representar un fallo SOAP 1.2, `soap:Fault` debe ser el único elemento hijo del cuerpo de la respuesta. [W3C, SOAP 1.2, § 5.4](https://www.w3.org/TR/soap12-part1/#soapfault) · [Bloque III, tema 6, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-06.md#71-estructura-y-versiones)."
+    },
+    {
+      "id": 17,
+      "prompt": "Una página se digitaliza como imagen RGB de 24 bits con más de 256 colores. ¿Qué formato permite comprimirla conservando exactamente los valores de todos los píxeles?",
+      "options": [
+        "PNG.",
+        "JPEG basal.",
+        "GIF de 256 colores.",
+        "WebP con compresión con pérdida."
+      ],
+      "answer": "A",
+      "explanation": "PNG puede preservar una imagen RGB de 24 bits con compresión sin pérdida. La paleta de 256 colores de GIF no representa todos los colores presentes en la imagen descrita. [Bloque II, tema 3, § 4.4](../bloque-02-tecnologia-basica/tema-03.md#44-formatos-de-imagen)."
+    },
+    {
+      "id": 18,
+      "prompt": "Si una versión contiene un archivo de 150 KiB, ¿cuántos bytes hay que reservar para el contenido, sin metadatos ni relleno?",
+      "options": [
+        "150 000.",
+        "153 600.",
+        "15 360.",
+        "1 228 800."
+      ],
+      "answer": "B",
+      "explanation": "Un kibibyte contiene 1024 bytes. Al multiplicar por 150 se obtienen 153 600 bytes de contenido. [Bloque II, tema 1, § 2.2](../bloque-02-tecnologia-basica/tema-01.md#22-unidades-de-información)."
+    },
+    {
+      "id": 19,
+      "prompt": "El equipo usa .NET y quiere iniciar en las pruebas una instancia desechable de SQL Server con sus restricciones y disparadores. ¿Qué biblioteca se ajusta a ese objetivo?",
+      "options": [
+        "Moq.",
+        "FluentAssertions.",
+        "Testcontainers for .NET.",
+        "BenchmarkDotNet."
+      ],
+      "answer": "C",
+      "explanation": "Testcontainers for .NET permite que las pruebas arranquen una instancia temporal del SGBD. Así se comprueba la persistencia contra SQL Server con los disparadores y las restricciones del caso. [Bloque III, tema 9, § 5.6](../bloque-03-desarrollo-de-sistemas/tema-09.md#56-herramientas)."
+    },
+    {
+      "id": 20,
+      "prompt": "¿Qué medida reduce el riesgo de ataques XXE cuando se analiza XML de terceros y no se necesitan DTD ni entidades externas?",
+      "options": [
+        "Deshabilitar la validación del esquema, manteniendo las entidades externas.",
+        "Permitir DTD externas y limitar la longitud de los nombres.",
+        "Deshabilitar DTD y resolución de entidades externas.",
+        "Limitar el tamaño del XML manteniendo la resolución de entidades externas."
+      ],
+      "answer": "C",
+      "explanation": "Deshabilitar DTD y entidades externas evita que el analizador resuelva referencias externas innecesarias al leer XML de terceros. La medida actúa sobre la causa de la exposición. [Bloque III, tema 6, § 11.3](../bloque-03-desarrollo-de-sistemas/tema-06.md#113-seguridad-de-apis)."
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-"""Comprobar la identidad visual y el color del contenido en las apps."""
+"""Comprobar datos, identidad visual y color del contenido en las apps."""
 import argparse
 import functools
 import http.server
@@ -7,7 +7,10 @@ import threading
 
 from playwright.sync_api import sync_playwright
 
-from .apps_web import REPOSITORIO, SALIDA
+from .apps_web import REPOSITORIO, REFERENCIA, SALIDA, publicar_enlaces
+from .pdf.cuestionarios import explicacion_markdown
+from .pdf.validar_tests import leer_tests
+from .pdf.validar_supuestos import leer_supuestos
 from .pdf.estilo import COLORES_BLOQUES
 
 
@@ -15,7 +18,36 @@ def rgb(hexadecimal):
     return "rgb(" + ", ".join(str(int(hexadecimal[i:i+2],16)) for i in (1,3,5)) + ")"
 
 
-def verificar(chromium=None, repositorio=REPOSITORIO):
+def verificar_datos(repositorio=REPOSITORIO, referencia=REFERENCIA):
+    """Cotejar todas las preguntas publicadas con los JSON canónicos."""
+    for app, documentos in (
+        ("tests", [(ruta, documento) for ruta, _, documento in leer_tests()]),
+        ("practico", leer_supuestos()),
+    ):
+        publicados = json.loads((SALIDA / app / "data.json").read_text(encoding="utf-8"))
+        assert len(publicados) == len(documentos), app
+        cantidad = 0
+        for (ruta, original), publicado in zip(documentos, publicados):
+            assert publicado["id"] == original["id"] and publicado["title"] == original["title"], ruta
+            if app == "practico":
+                assert publicado["statement"] == original["statement"], ruta
+            assert len(publicado["questions"]) == len(original["questions"]), ruta
+            for q, web in zip(original["questions"], publicado["questions"]):
+                fuente = (ruta, q["id"])
+                prompt = q["prompt"]
+                if app == "tests":
+                    prompt = "\n".join(l.rstrip() for l in prompt.splitlines() if l.strip())
+                assert web["id"] == q["id"] and web["prompt"] == prompt, fuente
+                assert web["options"] == q["options"], fuente
+                assert web["correct"] == "ABCD".index(q["answer"]), fuente
+                assert web["explanation"] == publicar_enlaces(
+                    explicacion_markdown(q), ruta, repositorio, referencia), fuente
+                cantidad += 1
+        print(f"{app}: {cantidad} preguntas publicadas cotejadas con sus JSON fuente.")
+
+
+def verificar(chromium=None, repositorio=REPOSITORIO, referencia=REFERENCIA):
+    verificar_datos(repositorio.rstrip("/"), referencia)
     servidor = http.server.ThreadingHTTPServer(
         ("127.0.0.1", 0), functools.partial(http.server.SimpleHTTPRequestHandler,
                                             directory=str(SALIDA)))
@@ -149,7 +181,7 @@ def verificar(chromium=None, repositorio=REPOSITORIO):
             assert seen == set(COLORES_BLOQUES)
             assert page.locator("#done").is_visible()
 
-            # Supuesto de desarrollo: alternancia entre II y III según el anexo.
+            # Supuesto de desarrollo: alternancia entre II y III según los enlaces de cada explicación JSON.
             casos=json.loads((SALIDA/"practico/data.json").read_text(encoding="utf-8"))
             caso=next(c for c in casos if {"II","III"} <= {q.get("block") for q in c["questions"]})
             page.goto(base + "practico/")
@@ -175,5 +207,6 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--chromium")
     parser.add_argument("--repositorio", default=REPOSITORIO)
+    parser.add_argument("--referencia", default=REFERENCIA)
     args = parser.parse_args()
-    verificar(args.chromium, args.repositorio)
+    verificar(args.chromium, args.repositorio, args.referencia)

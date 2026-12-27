@@ -1,0 +1,1476 @@
+{
+  "id": "III.4",
+  "title": "Diseño y programación orientada a objetos. Elementos y componentes software: objetos, clases, herencia, métodos, sobrecarga. Ventajas e inconvenientes. Patrones de diseño y lenguaje de modelado unificado (UML).",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "Una aplicación admite varios estilos de interfaz. Cada estilo suministra botones y menús compatibles entre sí sin que el cliente conozca las clases concretas. Seleccione el patrón de creación adecuado.",
+      "options": [
+        "Facade.",
+        "Abstract Factory.",
+        "Factory Method como método para crear un tipo de producto.",
+        "Singleton."
+      ],
+      "answer": "B",
+      "explanation": "Abstract Factory proporciona un punto de creación para cada tipo de producto de la familia. Elegir la fábrica correspondiente al estilo mantiene la coherencia entre sus botones y menús. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.2.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#922-abstract-factory-builder-y-prototype)."
+    },
+    {
+      "id": 2,
+      "prompt": "¿Cómo se representa una generalización entre clases en UML?",
+      "options": [
+        "Línea continua con triángulo hueco dirigido al tipo general.",
+        "Línea discontinua con triángulo hueco dirigido al tipo específico.",
+        "Línea continua con flecha abierta hacia la subclase.",
+        "Rombo hueco hacia la superclase."
+      ],
+      "answer": "A",
+      "explanation": "La generalización se dibuja con línea continua y triángulo hueco en el extremo de la clase general. Permite leer la relación desde la subclase hacia su superclase. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#62-relaciones-símbolos-dirección-y-significado) · [Bloque III, tema 4, § 6.6](../bloque-03-desarrollo-de-sistemas/tema-04.md#66-generalización-y-realización)."
+    },
+    {
+      "id": 3,
+      "prompt": "Se quiere adaptar UML al modelado de un dominio sin sustituir el lenguaje base, añadiendo estereotipos, propiedades y restricciones. Identifique el mecanismo previsto.",
+      "options": [
+        "Caso de uso.",
+        "Diagrama de despliegue.",
+        "Perfil UML.",
+        "Paquete Java."
+      ],
+      "answer": "C",
+      "explanation": "Un perfil adapta UML a un dominio mediante estereotipos que extienden metaclases, propiedades y restricciones. Los elementos del modelo siguen teniendo la semántica base de UML. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 5.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#54-extensibilidad-y-restricciones-perfiles-estereotipos-y-ocl) · [Bloque III, tema 4, § 8.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#84-estructura-compuesta-y-perfiles)."
+    },
+    {
+      "id": 4,
+      "prompt": "Al copiar un objeto que contiene una referencia a una lista mutable se crea un nuevo objeto exterior, pero modificar la lista desde la copia también cambia la lista observada desde el original. Señale la característica que explica este comportamiento de la copia.",
+      "options": [
+        "No crea ninguna estructura nueva.",
+        "Impide modificar el original mediante cualquier referencia.",
+        "Duplica la estructura externa y los objetos internos alcanzables.",
+        "Puede compartir objetos internos referenciados con el original."
+      ],
+      "answer": "D",
+      "explanation": "Una copia superficial crea el objeto exterior y copia sus referencias a los objetos internos. Así, una modificación en un objeto interno compartido puede observarse también desde el original. [Bloque III, tema 4, § 2.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#21-clase-objeto-instancia-y-referencia)."
+    },
+    {
+      "id": 5,
+      "prompt": "¿Qué principio SOLID establece que las entidades software estén abiertas a extensión y cerradas a modificación?",
+      "options": [
+        "DIP.",
+        "LSP.",
+        "OCP.",
+        "SRP."
+      ],
+      "answer": "C",
+      "explanation": "El principio abierto/cerrado (OCP) propone incorporar nuevos comportamientos extendiendo puntos previstos del diseño. Por ejemplo, añadir una nueva implementación permite ampliar un servicio sin editar su lógica estable. [Bloque III, tema 4, § 4.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#42-principios-solid)."
+    },
+    {
+      "id": 6,
+      "prompt": "Para revisar un ejemplo concreto de ejecución se necesita representar dos instancias y el vínculo entre ellas en un instante, no la definición de sus clases. Indique el diagrama adecuado.",
+      "options": [
+        "Componentes.",
+        "Clases.",
+        "Objetos.",
+        "Casos de uso."
+      ],
+      "answer": "C",
+      "explanation": "Un diagrama de objetos representa instancias concretas y los enlaces existentes entre ellas en un instante. Puede incluir los valores que tienen entonces sus atributos. [Bloque III, tema 4, § 8.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#81-diagramas-de-objetos)."
+    },
+    {
+      "id": 7,
+      "prompt": "¿Qué diagrama de interacción representa cambios de estado o valor a lo largo del tiempo y restricciones temporales?",
+      "options": [
+        "Objetos.",
+        "Temporización.",
+        "Comunicación.",
+        "Componentes."
+      ],
+      "answer": "B",
+      "explanation": "El diagrama de temporización ordena estados o valores en un eje temporal. Ayuda a especificar duraciones y plazos entre los cambios observados. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 7.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#75-otros-diagramas-de-interacción)."
+    },
+    {
+      "id": 8,
+      "prompt": "¿Qué especificación OMG proporciona una base para definir metamodelos?",
+      "options": [
+        "MOF.",
+        "OCL.",
+        "XMI.",
+        "MDA."
+      ],
+      "answer": "A",
+      "explanation": "Meta Object Facility (MOF) da a OMG una base común para definir metamodelos. UML utiliza ese marco para especificar los conceptos con los que se construyen sus modelos. [OMG, MOF 2.5.1](https://www.omg.org/spec/MOF/2.5.1) · [Bloque III, tema 4, § 5.3](../bloque-03-desarrollo-de-sistemas/tema-04.md#53-metamodelado-y-niveles-de-abstracción) · [Bloque III, tema 4, § 5.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#55-mda-e-intercambio-de-modelos)."
+    },
+    {
+      "id": 9,
+      "prompt": "¿Qué autores se conocen como los tres amigos de UML?",
+      "options": [
+        "Grady Booch, James Rumbaugh e Ivar Jacobson.",
+        "Edgar Codd, Peter Chen y Charles Bachman.",
+        "Kent Beck, Martin Fowler y Robert Martin.",
+        "Erich Gamma, Richard Helm y Ralph Johnson."
+      ],
+      "answer": "A",
+      "explanation": "Grady Booch, James Rumbaugh e Ivar Jacobson integraron sus enfoques de análisis y diseño al desarrollar UML. Por esa colaboración se los conoce como los «tres amigos». [OMG, origen de UML](https://www.omg.org/uml/why-uml-is-important.htm) · [Bloque III, tema 4, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#51-definición-y-alcance)."
+    },
+    {
+      "id": 10,
+      "prompt": "Una clase base declara un método de creación y cada subclase determina el producto concreto que devuelve ese método. Este diseño corresponde a:",
+      "options": [
+        "Factory Method.",
+        "Abstract Factory.",
+        "Builder.",
+        "Prototype."
+      ],
+      "answer": "A",
+      "explanation": "Factory Method deja en la clase base el contrato de un método de creación. Cada subclase decide qué producto concreto devuelve al implementar ese método. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.2.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#921-factory-method)."
+    },
+    {
+      "id": 11,
+      "prompt": "¿Cómo se representa una interfaz provista por un componente en un diagrama UML?",
+      "options": [
+        "Un semicírculo unido al componente mediante un segmento.",
+        "Un triángulo hueco unido al componente mediante un segmento.",
+        "Un rombo relleno unido al componente mediante un segmento.",
+        "Un círculo unido al componente mediante un segmento."
+      ],
+      "answer": "D",
+      "explanation": "La interfaz provista usa un círculo unido al componente mediante un segmento. El símbolo semicircular identifica en esa notación una interfaz requerida. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 8.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#82-componentes-y-paquetes)."
+    },
+    {
+      "id": 12,
+      "prompt": "¿Qué palabra reservada de C# indica que un método sustituye la implementación de un miembro virtual heredado?",
+      "options": [
+        "`new`.",
+        "`static`.",
+        "`sealed`.",
+        "`override`."
+      ],
+      "answer": "D",
+      "explanation": "En C#, `override` redefine un miembro virtual heredado que admite sobrescritura. Una llamada al miembro mediante una referencia base conserva el despacho a la implementación derivada. [Microsoft Learn, polimorfismo en C#](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/polymorphism) · [Bloque III, tema 4, § 3.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#35-sobrescritura-overriding-y-polimorfismo-por-subtipos) · [Bloque III, tema 4, § 3.6](../bloque-03-desarrollo-de-sistemas/tema-04.md#36-diferencias-entre-sobrecarga-sobrescritura-y-ocultación)."
+    },
+    {
+      "id": 13,
+      "prompt": "Una aplicación procesa datos en etapas intercambiables. Cada etapa transforma la salida de la anterior, que recibe por un canal. Seleccione el patrón arquitectónico descrito.",
+      "options": [
+        "Master-Worker.",
+        "Pipe and Filter.",
+        "Blackboard.",
+        "Broker."
+      ],
+      "answer": "B",
+      "explanation": "En Pipe and Filter cada filtro transforma un flujo de datos y lo entrega por un canal a la etapa siguiente. Los filtros se pueden sustituir por otros que respeten el mismo contrato de entrada y salida. [Bloque III, tema 4, § 9.6.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#961-principales-patrones-arquitectónicos)."
+    },
+    {
+      "id": 14,
+      "prompt": "Una petición pasa de un manejador al siguiente hasta que uno puede atenderla. El emisor no conoce al receptor final. Seleccione el patrón aplicado.",
+      "options": [
+        "Mediator.",
+        "Command.",
+        "Observer.",
+        "Chain of Responsibility."
+      ],
+      "answer": "D",
+      "explanation": "Chain of Responsibility organiza los manejadores en una cadena. Cada uno decide si tramita la petición o la pasa al siguiente, de modo que el emisor puede enviar la petición sin elegir al receptor final. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.4.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#944-command-iterator-y-otros-patrones)."
+    },
+    {
+      "id": 15,
+      "prompt": "¿En qué nivel del esquema clásico M0–M3 se sitúa el metamodelo UML?",
+      "options": [
+        "M1.",
+        "M0.",
+        "M2.",
+        "M3."
+      ],
+      "answer": "C",
+      "explanation": "M2 contiene las metaclases del lenguaje de modelado, como `Class`. Una clase concreta descrita en M1 es una instancia de esa metaclase. [OMG, MOF 2.5.1](https://www.omg.org/spec/MOF/2.5.1) · [Bloque III, tema 4, § 5.3](../bloque-03-desarrollo-de-sistemas/tema-04.md#53-metamodelado-y-niveles-de-abstracción)."
+    },
+    {
+      "id": 16,
+      "prompt": "Un pedido conoce sus líneas y los importes de cada una. Se le asigna la responsabilidad de calcular el total porque dispone de esa información. Indique el patrón GRASP que justifica la decisión.",
+      "options": [
+        "Creator.",
+        "Indirection.",
+        "Information Expert.",
+        "Controller."
+      ],
+      "answer": "C",
+      "explanation": "Information Expert asigna una responsabilidad al objeto que dispone de la información necesaria. El pedido reúne sus líneas y puede obtener de ellas los importes que debe sumar. [Bloque III, tema 4, § 4.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#45-principios-grasp)."
+    },
+    {
+      "id": 17,
+      "prompt": "¿Qué formato permite intercambiar modelos y metamodelos basados en MOF?",
+      "options": [
+        "XMI.",
+        "XSD.",
+        "SVG como formato de modelos.",
+        "WSDL."
+      ],
+      "answer": "A",
+      "explanation": "XML Metadata Interchange (XMI) permite serializar e intercambiar modelos que se ajustan a metamodelos definidos en MOF. El intercambio requiere que emisor y receptor utilicen un metamodelo compatible. [OMG, XMI 2.5.1](https://www.omg.org/spec/XMI/2.5.1) · [Bloque III, tema 4, § 5.3](../bloque-03-desarrollo-de-sistemas/tema-04.md#53-metamodelado-y-niveles-de-abstracción) · [Bloque III, tema 4, § 5.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#55-mda-e-intercambio-de-modelos)."
+    },
+    {
+      "id": 18,
+      "prompt": "Varias vistas deben enterarse de que un modelo cambia, sin que el modelo tenga que conocer las clases concretas de las vistas. Seleccione el patrón adecuado.",
+      "options": [
+        "Observer.",
+        "Strategy.",
+        "Chain of Responsibility.",
+        "Mediator."
+      ],
+      "answer": "A",
+      "explanation": "Observer permite que las vistas se suscriban a las notificaciones del modelo. El modelo notifica los cambios mediante el contrato de observación y puede desconocer los tipos concretos de las vistas. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.4.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#942-observer)."
+    },
+    {
+      "id": 19,
+      "prompt": "La clase base mantiene la secuencia completa de un proceso de importación y deja que las subclases definan algunos pasos. Señale el patrón que sigue ese diseño.",
+      "options": [
+        "Interpreter.",
+        "Builder.",
+        "Strategy.",
+        "Template Method."
+      ],
+      "answer": "D",
+      "explanation": "Template Method fija en la clase base el orden general del algoritmo. Las subclases implementan o redefinen los pasos previstos sin decidir la secuencia completa. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.4.3](../bloque-03-desarrollo-de-sistemas/tema-04.md#943-state-y-template-method)."
+    },
+    {
+      "id": 20,
+      "prompt": "¿Qué actividad de MÉTRICA v3 corresponde al diseño de clases?",
+      "options": [
+        "DSI 4.",
+        "DSI 1.",
+        "DSI 9.",
+        "DSI 3."
+      ],
+      "answer": "A",
+      "explanation": "MÉTRICA v3 identifica DSI 4 como la actividad «Diseño de clases». En ella se detallan las clases y sus relaciones para preparar la implementación. [MÉTRICA v3, diseño de clases](https://administracionelectronica.gob.es/pae_Home/dam/jcr%3A7f366cd1-6759-42d9-9e0b-31edce0256d9/METRICA_V3_Diseno_del_Sistema_de_Informacion.pdf#page=24) · [Bloque III, tema 4, § 1.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#14-diseño-de-clases-en-métrica-versión-3)."
+    },
+    {
+      "id": 21,
+      "prompt": "Una referencia del tipo `Documento` puede apuntar a instancias de diferentes subtipos, cada uno con su propia implementación del contrato. Identifique el mecanismo.",
+      "options": [
+        "Ocultación.",
+        "Sobrecarga.",
+        "Polimorfismo por subtipos.",
+        "Polimorfismo paramétrico."
+      ],
+      "answer": "C",
+      "explanation": "La referencia `Documento` proporciona acceso a un contrato común. El subtipo real del objeto determina qué implementación de un método sobrescribible se ejecuta. [Bloque III, tema 4, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#12-abstracción-encapsulación-herencia-y-polimorfismo) · [Bloque III, tema 4, § 3.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#35-sobrescritura-overriding-y-polimorfismo-por-subtipos)."
+    },
+    {
+      "id": 22,
+      "prompt": "Un expediente pasa por estados como borrador, registrado y resuelto. Las transiciones dependen de eventos y guardas. Para documentar su ciclo de vida se usa el diagrama UML de:",
+      "options": [
+        "Paquetes.",
+        "Casos de uso.",
+        "Componentes.",
+        "Máquina de estados."
+      ],
+      "answer": "D",
+      "explanation": "Una máquina de estados representa el ciclo de vida mediante estados y transiciones. Los eventos disparan las transiciones y las guardas determinan si pueden efectuarse. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 7.3](../bloque-03-desarrollo-de-sistemas/tema-04.md#73-máquinas-de-estados)."
+    },
+    {
+      "id": 23,
+      "prompt": "El cliente espera una interfaz que una clase heredada no expone. Se necesita envolverla y traducir sus llamadas a la interfaz requerida. El patrón adecuado es:",
+      "options": [
+        "Proxy.",
+        "Decorator.",
+        "Adapter.",
+        "Facade."
+      ],
+      "answer": "C",
+      "explanation": "Adapter presenta al cliente el contrato esperado y traduce las operaciones a las de la clase heredada. Así se puede reutilizar esa clase aunque su interfaz sea incompatible. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.3.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#931-adapter)."
+    },
+    {
+      "id": 24,
+      "prompt": "Una biblioteca contiene varios módulos y se quiere ofrecer un único acceso simplificado a sus operaciones más habituales. Señale el patrón que encaja con este objetivo.",
+      "options": [
+        "Composite.",
+        "Adapter.",
+        "Bridge.",
+        "Facade."
+      ],
+      "answer": "D",
+      "explanation": "Facade ofrece un punto de entrada sencillo a las operaciones de un subsistema y coordina las llamadas a sus módulos. El cliente necesita conocer menos detalles de ese subsistema. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.3.3](../bloque-03-desarrollo-de-sistemas/tema-04.md#933-decorator-proxy-y-facade)."
+    },
+    {
+      "id": 25,
+      "prompt": "Un método tiene una variante distinta para cada subtipo. Para eliminar una cadena de condicionales que comprueban el tipo concreto, se asigna a cada subtipo su propia realización de la operación. Identifique el patrón GRASP aplicado.",
+      "options": [
+        "Pure Fabrication.",
+        "Polymorphism.",
+        "Controller.",
+        "Creator."
+      ],
+      "answer": "B",
+      "explanation": "El patrón GRASP Polymorphism asigna cada variante del comportamiento al tipo que la implementa. La llamada se realiza a través de un contrato común. [Bloque III, tema 4, § 4.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#45-principios-grasp)."
+    },
+    {
+      "id": 26,
+      "prompt": "En un diagrama de interacción se quiere resaltar los vínculos entre participantes e indicar el orden de los mensajes mediante números. Identifique el tipo de diagrama UML.",
+      "options": [
+        "Comunicación.",
+        "Temporización.",
+        "Casos de uso.",
+        "Actividades."
+      ],
+      "answer": "A",
+      "explanation": "El diagrama de comunicación resalta los enlaces entre los participantes. La numeración de sus mensajes permite reconstruir el orden de la interacción. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 7.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#72-diagramas-de-secuencia) · [Bloque III, tema 4, § 7.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#75-otros-diagramas-de-interacción)."
+    },
+    {
+      "id": 27,
+      "prompt": "Tres interfaces de una aplicación de gestión organizan su lógica de presentación de distinta forma: la primera asigna al controlador la gestión de las peticiones; la segunda delega las acciones en un presentador que actualiza una vista pasiva; la tercera enlaza los controles a propiedades y comandos de un modelo de vista. Indique, respectivamente, los patrones empleados.",
+      "options": [
+        "MVC, MVP y MVVM.",
+        "MVC, MVVM y MVP.",
+        "MVP, MVC y MVVM.",
+        "MVVM, MVP y MVC."
+      ],
+      "answer": "A",
+      "explanation": "MVC utiliza un controlador; MVP emplea un presentador que coordina la vista y el modelo, y MVVM expone propiedades y comandos enlazados a la vista. Ninguno pertenece al catálogo GoF. [Bloque III, tema 4, § 9.6.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#961-principales-patrones-arquitectónicos)."
+    },
+    {
+      "id": 28,
+      "prompt": "Un objeto local se presenta como sustituto de un servicio remoto y controla el acceso antes de delegar la llamada. Esta solución aplica:",
+      "options": [
+        "Decorator.",
+        "Proxy.",
+        "Adapter.",
+        "Facade."
+      ],
+      "answer": "B",
+      "explanation": "El Proxy ofrece al cliente un sustituto que representa al servicio remoto. Puede comprobar el acceso o gestionar la comunicación antes de delegar la operación. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.3.3](../bloque-03-desarrollo-de-sistemas/tema-04.md#933-decorator-proxy-y-facade)."
+    },
+    {
+      "id": 29,
+      "prompt": "En UML, «Solicitar justificante» añade un comportamiento condicional a «Presentar solicitud». La relación parte del caso que añade el comportamiento y apunta al caso base. Señale su etiqueta.",
+      "options": [
+        "«realize».",
+        "«import».",
+        "«extend».",
+        "«include»."
+      ],
+      "answer": "C",
+      "explanation": "`«extend»` apunta desde el caso que aporta el comportamiento hacia el caso base. En el ejemplo, «Solicitar justificante» añade su comportamiento solo cuando se cumplen las condiciones de la extensión. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#71-casos-de-uso)."
+    },
+    {
+      "id": 30,
+      "prompt": "Un módulo necesita utilizar servicios cuyo proveedor concreto puede variar. Se define una interfaz estable que evita que sus clientes dependan de cambios de implementación. Identifique el patrón GRASP que se aplica.",
+      "options": [
+        "High Cohesion.",
+        "Controller.",
+        "Creator.",
+        "Protected Variations."
+      ],
+      "answer": "D",
+      "explanation": "Protected Variations identifica un punto de cambio previsible y lo encapsula tras una interfaz estable. El resto del sistema depende de ese contrato. [Bloque III, tema 4, § 4.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#45-principios-grasp)."
+    },
+    {
+      "id": 31,
+      "prompt": "¿Qué tipo de polimorfismo se asocia a los genéricos de Java y las plantillas de C++?",
+      "options": [
+        "Paramétrico.",
+        "Por coerción.",
+        "Por sobrecarga.",
+        "Por subtipos."
+      ],
+      "answer": "A",
+      "explanation": "El polimorfismo paramétrico define operaciones o tipos usando parámetros de tipo. Un genérico Java o una plantilla C++ se puede reutilizar con distintos tipos compatibles. [Bloque III, tema 4, § 3.7](../bloque-03-desarrollo-de-sistemas/tema-04.md#37-conversiones-de-referencia-y-otras-formas-de-polimorfismo)."
+    },
+    {
+      "id": 32,
+      "prompt": "¿Qué propiedad mide el grado de dependencia entre módulos o componentes?",
+      "options": [
+        "Generalización.",
+        "Atomicidad.",
+        "Acoplamiento.",
+        "Cohesión."
+      ],
+      "answer": "C",
+      "explanation": "El acoplamiento mide cuánto depende un elemento de otros. Si un módulo conoce muchos detalles de otro, los cambios en este último se propagan con más facilidad. [Bloque III, tema 4, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#41-cohesión-acoplamiento-y-delegación)."
+    },
+    {
+      "id": 33,
+      "prompt": "¿Qué versión de Object Constraint Language publicó OMG en febrero de 2014?",
+      "options": [
+        "1.0.",
+        "2.4.",
+        "2.5.1.",
+        "3.0."
+      ],
+      "answer": "B",
+      "explanation": "OMG publicó OCL 2.4 en febrero de 2014. La especificación define un lenguaje para expresar restricciones y otras expresiones sobre modelos. [OMG, OCL 2.4](https://www.omg.org/spec/OCL/2.4) · [Bloque III, tema 4, § 5.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#54-extensibilidad-y-restricciones-perfiles-estereotipos-y-ocl)."
+    },
+    {
+      "id": 34,
+      "prompt": "En vez de crear el repositorio dentro de un servicio, se lo proporciona desde fuera mediante el constructor. Indique la técnica aplicada.",
+      "options": [
+        "Sobrecarga estática.",
+        "Herencia múltiple.",
+        "Inyección de dependencias.",
+        "Reflexión."
+      ],
+      "answer": "C",
+      "explanation": "Hay inyección de dependencias cuando el repositorio se entrega al servicio desde fuera. Recibirlo como parámetro del constructor permite usar el mismo servicio con distintas implementaciones. [Bloque III, tema 4, § 4.3](../bloque-03-desarrollo-de-sistemas/tema-04.md#43-composición-frente-a-herencia-e-inyección-de-dependencias)."
+    },
+    {
+      "id": 35,
+      "prompt": "¿Qué versión de UML publicó OMG en diciembre de 2017?",
+      "options": [
+        "2.4.1.",
+        "1.5.",
+        "2.0.",
+        "2.5.1."
+      ],
+      "answer": "D",
+      "explanation": "El catálogo de OMG sitúa la publicación de UML 2.5.1 en diciembre de 2017. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#51-definición-y-alcance)."
+    },
+    {
+      "id": 36,
+      "prompt": "El flujo de un trámite divide la ejecución en dos ramas que avanzan en paralelo y vuelven a unirse. Para representarlo en UML mediante `fork` y `join` se usa el diagrama de:",
+      "options": [
+        "Secuencia.",
+        "Objetos.",
+        "Máquina de estados.",
+        "Actividades."
+      ],
+      "answer": "D",
+      "explanation": "Un diagrama de actividades puede dividir un flujo en ramas concurrentes mediante un nodo `fork`. El nodo `join` sincroniza las ramas antes de continuar. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 7.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#74-diagramas-de-actividades)."
+    },
+    {
+      "id": 37,
+      "prompt": "El diseño de un clasificador requiere mostrar sus partes internas, sus puertos y las conexiones que permiten colaborar a las partes. Seleccione la vista UML apropiada.",
+      "options": [
+        "Casos de uso.",
+        "Objetos.",
+        "Temporización.",
+        "Estructura compuesta."
+      ],
+      "answer": "D",
+      "explanation": "La estructura compuesta describe cómo colaboran las partes internas de un clasificador. Sus puertos y conectores muestran los puntos por los que interactúan. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 8.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#84-estructura-compuesta-y-perfiles)."
+    },
+    {
+      "id": 38,
+      "prompt": "Un modelo de préstamo representa quién se lleva el ejemplar y cuándo debe devolverlo, pero no su color ni su peso. ¿Qué principio explica esa selección de información?",
+      "options": [
+        "Herencia.",
+        "Encapsulación.",
+        "Abstracción.",
+        "Acoplamiento."
+      ],
+      "answer": "C",
+      "explanation": "La abstracción selecciona las características necesarias para el propósito del modelo. Para gestionar préstamos importan el ejemplar, el prestatario y el plazo de devolución. [Bloque III, tema 4, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#12-abstracción-encapsulación-herencia-y-polimorfismo)."
+    },
+    {
+      "id": 39,
+      "prompt": "Para organizar el modelo se necesita agrupar elementos en espacios de nombres y mostrar dependencias entre los grupos. Indique el tipo de diagrama.",
+      "options": [
+        "Paquetes.",
+        "Objetos.",
+        "Temporización.",
+        "Comunicación."
+      ],
+      "answer": "A",
+      "explanation": "Un diagrama de paquetes organiza elementos en grupos que funcionan como espacios de nombres. También puede mostrar dependencias e importaciones entre dichos grupos. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 8.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#82-componentes-y-paquetes)."
+    },
+    {
+      "id": 40,
+      "prompt": "En una aplicación, la petición del usuario se conserva como un objeto en una cola para poder ejecutarla más tarde. El patrón aplicado es:",
+      "options": [
+        "Strategy.",
+        "Command.",
+        "Memento.",
+        "State."
+      ],
+      "answer": "B",
+      "explanation": "Command encapsula la petición en un objeto que conserva la acción y los datos necesarios. Al poner ese objeto en una cola, la aplicación puede ejecutar la petición más tarde. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.4.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#944-command-iterator-y-otros-patrones)."
+    },
+    {
+      "id": 41,
+      "prompt": "Una aplicación crea nuevos documentos tomando como punto de partida una instancia ya configurada y copiándola, en lugar de volver a inicializar todos sus datos. Es una aplicación del patrón:",
+      "options": [
+        "Adapter.",
+        "Prototype.",
+        "Factory Method.",
+        "Singleton."
+      ],
+      "answer": "B",
+      "explanation": "Prototype construye una nueva instancia copiando un ejemplar configurado. El contrato de copia determina qué partes se duplican y cuáles se comparten. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.2.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#922-abstract-factory-builder-y-prototype)."
+    },
+    {
+      "id": 42,
+      "prompt": "¿Qué nombre recibe la redefinición de un método estático de una superclase mediante otro método estático con firma compatible en Java?",
+      "options": [
+        "Sobrecarga de constructores.",
+        "Sobrescritura dinámica.",
+        "Polimorfismo paramétrico.",
+        "Ocultación (hiding)."
+      ],
+      "answer": "D",
+      "explanation": "En Java un método estático de la subclase puede ocultar un método estático compatible de la superclase. El método aplicable se selecciona según el tipo conocido en compilación. [JLS 17, clases](https://docs.oracle.com/javase/specs/jls/se17/html/jls-8.html) · [Bloque III, tema 4, § 3.6](../bloque-03-desarrollo-de-sistemas/tema-04.md#36-diferencias-entre-sobrecarga-sobrescritura-y-ocultación)."
+    },
+    {
+      "id": 43,
+      "prompt": "¿Qué diferencia existe entre sobrecarga y sobrescritura de métodos en Java?",
+      "options": [
+        "Cambiar el tipo de retorno permite distinguir ambos casos sin atender a los parámetros.",
+        "La sobrecarga utiliza firmas distintas; la sobrescritura redefine un método de instancia heredado compatible.",
+        "La sobrecarga exige herencia y la sobrescritura no.",
+        "La sobrescritura consiste en volver a declarar el constructor de la superclase."
+      ],
+      "answer": "B",
+      "explanation": "La sobrecarga ofrece métodos del mismo nombre con firmas distintas. La sobrescritura proporciona en una subclase una implementación compatible de un método de instancia heredado. [JLS 17, clases](https://docs.oracle.com/javase/specs/jls/se17/html/jls-8.html) · [Bloque III, tema 4, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#34-sobrecarga-overloading) · [Bloque III, tema 4, § 3.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#35-sobrescritura-overriding-y-polimorfismo-por-subtipos)."
+    },
+    {
+      "id": 44,
+      "prompt": "En un diagrama de secuencia UML, un mensaje conduce a dos ramas mutuamente alternativas, cada una con una condición. Indique el operador del fragmento combinado.",
+      "options": [
+        "`par`.",
+        "`alt`.",
+        "`opt`.",
+        "`loop`."
+      ],
+      "answer": "B",
+      "explanation": "`alt` representa alternativas de ejecución en una interacción. Las guardas de los operandos hacen explícitas las condiciones bajo las que se ejecuta cada rama. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 7.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#72-diagramas-de-secuencia)."
+    },
+    {
+      "id": 45,
+      "prompt": "Un cliente que solo consulta datos recibe una interfaz que le obliga a depender también de métodos de escritura. Separar esas operaciones en contratos más específicos aplica el principio:",
+      "options": [
+        "LSP.",
+        "SRP.",
+        "OCP.",
+        "ISP."
+      ],
+      "answer": "D",
+      "explanation": "El principio de segregación de interfaces (ISP) pide contratos ajustados a lo que necesita cada cliente. Separar lectura y escritura permite que el cliente de consulta dependa únicamente de la primera. [Bloque III, tema 4, § 4.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#42-principios-solid)."
+    },
+    {
+      "id": 46,
+      "prompt": "Dos objetos Java distintos resultan iguales según `equals`. Para que puedan utilizarse coherentemente como claves de una colección basada en dispersión, indique el método cuyo resultado también debe respetar ese contrato de igualdad.",
+      "options": [
+        "`compareTo`.",
+        "`toString`.",
+        "`getClass`.",
+        "`hashCode`."
+      ],
+      "answer": "D",
+      "explanation": "El contrato de `hashCode` exige que dos objetos iguales según `equals` devuelvan el mismo código hash. Dos objetos distintos pueden tener el mismo código. [Java SE 17, Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html) · [Bloque III, tema 4, § 2.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#21-clase-objeto-instancia-y-referencia) · [Bloque III, tema 4, § 2.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#24-encapsulación-visibilidad-e-invariantes)."
+    },
+    {
+      "id": 47,
+      "prompt": "¿Qué diagrama UML combina nodos de control de actividad con referencias a interacciones completas?",
+      "options": [
+        "Estructura compuesta.",
+        "Máquina de estados.",
+        "Visión general de interacción.",
+        "Perfiles."
+      ],
+      "answer": "C",
+      "explanation": "La visión general de interacción organiza un flujo de recorridos entre interacciones. Utiliza nodos de control de actividad y puede hacer referencia a interacciones descritas por separado. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 7.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#75-otros-diagramas-de-interacción)."
+    },
+    {
+      "id": 48,
+      "prompt": "¿En qué nivel M0–M3 se sitúan las clases que componen un modelo UML de un sistema concreto?",
+      "options": [
+        "M2.",
+        "M0.",
+        "M1.",
+        "M3."
+      ],
+      "answer": "C",
+      "explanation": "M1 contiene el modelo del sistema, incluidas sus clases concretas como elementos del modelo. Las metaclases que definen qué es una clase pertenecen a M2. [Bloque III, tema 4, § 5.3](../bloque-03-desarrollo-de-sistemas/tema-04.md#53-metamodelado-y-niveles-de-abstracción)."
+    },
+    {
+      "id": 49,
+      "prompt": "¿Qué diagrama UML representa clasificadores, atributos, operaciones y relaciones estáticas?",
+      "options": [
+        "Objetos.",
+        "Actividades.",
+        "Clases.",
+        "Secuencia."
+      ],
+      "answer": "C",
+      "explanation": "El diagrama de clases muestra la estructura estática mediante clasificadores, sus atributos y operaciones, y relaciones como asociación y generalización. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 5.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#52-clasificación-de-los-diagramas-uml) · [Bloque III, tema 4, § 6.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#61-compartimentos-y-sintaxis-de-miembros)."
+    },
+    {
+      "id": 50,
+      "prompt": "¿Qué métodos confluyeron principalmente en la creación de UML?",
+      "options": [
+        "SSADM, DSDM y RAD.",
+        "Booch, OMT y OOSE.",
+        "IDEF0, DFD y Chen.",
+        "Scrum, Kanban y XP."
+      ],
+      "answer": "B",
+      "explanation": "UML se formó a partir de los enfoques de Booch, OMT de Rumbaugh y OOSE de Jacobson. Unificó su vocabulario y sus notaciones de modelado. [OMG, origen de UML](https://www.omg.org/uml/why-uml-is-important.htm) · [Bloque III, tema 4, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#51-definición-y-alcance)."
+    },
+    {
+      "id": 51,
+      "prompt": "Una aplicación dibuja miles de símbolos. Conserva una única representación compartida de los atributos comunes de cada símbolo y mantiene las coordenadas particulares fuera de ella. Seleccione el patrón de diseño aplicado.",
+      "options": [
+        "Flyweight.",
+        "Singleton.",
+        "Prototype.",
+        "Memento."
+      ],
+      "answer": "A",
+      "explanation": "Flyweight comparte entre muchos objetos el estado intrínseco que tienen en común. El contexto proporciona el estado que varía en cada uso, lo que reduce la memoria ocupada. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.3.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#934-bridge-y-flyweight)."
+    },
+    {
+      "id": 52,
+      "prompt": "En MDA, ¿qué pareja identifica los modelos independientes y específicos de plataforma, respectivamente?",
+      "options": [
+        "PIM y PSM.",
+        "CIM y MOF.",
+        "PSM y PIM.",
+        "XMI y OCL."
+      ],
+      "answer": "A",
+      "explanation": "En Model Driven Architecture, un PIM describe el sistema con independencia de una plataforma concreta. Un PSM incorpora decisiones y detalles de la plataforma elegida. [OMG, Model Driven Architecture](https://www.omg.org/mda/) · [Bloque III, tema 4, § 5.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#55-mda-e-intercambio-de-modelos)."
+    },
+    {
+      "id": 53,
+      "prompt": "¿Qué patrón empresarial centraliza la recepción y distribución de peticiones de presentación?",
+      "options": [
+        "Composite View.",
+        "Active Record.",
+        "Front Controller.",
+        "Data Mapper."
+      ],
+      "answer": "C",
+      "explanation": "Front Controller recibe las peticiones de presentación en un punto común. Allí aplica el procesamiento compartido y deriva cada petición al manejador adecuado. [Oracle, catálogo de patrones J2EE](https://www.oracle.com/java/technologies/design-patterns-catalog.html) · [Bloque III, tema 4, § 9.6.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#962-patrones-de-aplicaciones-empresariales)."
+    },
+    {
+      "id": 54,
+      "prompt": "Una sola clase gestiona persistencia, permisos, emisión de informes y la interfaz de usuario. Seleccione el antipatrón que describe esa acumulación de responsabilidades.",
+      "options": [
+        "Facade.",
+        "God Object o Blob.",
+        "Data Mapper.",
+        "Information Expert."
+      ],
+      "answer": "B",
+      "explanation": "Un God Object o Blob concentra responsabilidades que deberían colaborar desde elementos distintos. Mezclar persistencia, permisos, informes y presentación hace que la clase cambie por motivos muy diferentes. [Bloque III, tema 4, § 4.6](../bloque-03-desarrollo-de-sistemas/tema-04.md#46-antipatrones)."
+    },
+    {
+      "id": 55,
+      "prompt": "Se quiere situar fuera de la interfaz gráfica la recepción de eventos del sistema y la coordinación del caso de uso. Indique el patrón GRASP correspondiente.",
+      "options": [
+        "Information Expert.",
+        "High Cohesion.",
+        "Creator.",
+        "Controller."
+      ],
+      "answer": "D",
+      "explanation": "El Controller de GRASP recibe eventos del sistema y coordina la operación del caso de uso. La interfaz gráfica puede limitarse a capturar y enviar las acciones del usuario. [Bloque III, tema 4, § 4.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#45-principios-grasp)."
+    },
+    {
+      "id": 56,
+      "prompt": "¿Cómo se distribuyen los tipos de diagramas de UML 2.5.1 en las dos familias principales?",
+      "options": [
+        "9 estructurales y 5 de comportamiento.",
+        "7 estructurales y 7 de comportamiento.",
+        "5 estructurales y 9 de comportamiento.",
+        "6 estructurales y 8 de comportamiento."
+      ],
+      "answer": "B",
+      "explanation": "La clasificación habitual de UML 2.5.1 comprende siete diagramas estructurales y siete de comportamiento. Cuatro de estos últimos son diagramas de interacción. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 5.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#52-clasificación-de-los-diagramas-uml)."
+    },
+    {
+      "id": 57,
+      "prompt": "¿Qué característica tienen los constructores de Java SE 17?",
+      "options": [
+        "Son de acceso público por su condición de constructores.",
+        "Declaran `void` como tipo de retorno.",
+        "Tienen el nombre de la clase y carecen de tipo de retorno declarado.",
+        "Se heredan como los métodos de instancia."
+      ],
+      "answer": "C",
+      "explanation": "Un constructor de Java lleva el nombre simple de su clase y se declara sin tipo de retorno. Su ejecución inicializa la instancia creada. [JLS 17, clases](https://docs.oracle.com/javase/specs/jls/se17/html/jls-8.html) · [Bloque III, tema 4, § 2.3](../bloque-03-desarrollo-de-sistemas/tema-04.md#23-constructores-ciclo-de-vida-y-miembros-de-clase)."
+    },
+    {
+      "id": 58,
+      "prompt": "¿Qué tríada caracteriza a un objeto en el modelo orientado a objetos?",
+      "options": [
+        "Identidad, cardinalidad y dominio.",
+        "Estado, compilación y enlace.",
+        "Identidad, estado y comportamiento.",
+        "Clase, paquete y biblioteca."
+      ],
+      "answer": "C",
+      "explanation": "La identidad distingue al objeto de otros, su estado recoge los valores actuales y su comportamiento describe las operaciones que puede realizar. [Bloque III, tema 4, § 2.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#21-clase-objeto-instancia-y-referencia)."
+    },
+    {
+      "id": 59,
+      "prompt": "Un cliente debe recorrer una colección sin conocer si internamente se representa con un array o con una lista enlazada. Seleccione el patrón que separa ambas cosas.",
+      "options": [
+        "Composite.",
+        "Proxy.",
+        "Flyweight.",
+        "Iterator."
+      ],
+      "answer": "D",
+      "explanation": "Iterator proporciona una interfaz para recorrer elementos sin depender de cómo se almacenan. La colección puede usar un array o una lista enlazada y exponer el mismo contrato de iteración. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.4.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#944-command-iterator-y-otros-patrones)."
+    },
+    {
+      "id": 60,
+      "prompt": "Al reorganizar las responsabilidades de varios módulos se reduce el número de colaboradores que cada objeto necesita conocer, de modo que un cambio en uno de ellos afecta a menos objetos. Identifique el criterio GRASP que se busca principalmente.",
+      "options": [
+        "Creator.",
+        "Information Expert.",
+        "Low Coupling.",
+        "High Cohesion."
+      ],
+      "answer": "C",
+      "explanation": "Low Coupling orienta el reparto de responsabilidades para reducir dependencias innecesarias. Así, cambiar un elemento afecta a menos colaboradores. [Bloque III, tema 4, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#41-cohesión-acoplamiento-y-delegación) · [Bloque III, tema 4, § 4.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#45-principios-grasp)."
+    },
+    {
+      "id": 61,
+      "prompt": "En un diagrama de clases, un equipo agrupa recursos que conservan su existencia por separado. Identifique la notación UML para representar esa agregación compartida.",
+      "options": [
+        "Rombo hueco en el extremo del agregado.",
+        "Rombo relleno en el extremo de la parte.",
+        "Triángulo relleno hacia el agregado.",
+        "Flecha discontinua hacia la parte."
+      ],
+      "answer": "A",
+      "explanation": "La agregación compartida lleva un rombo hueco en el extremo del agregado. Las partes del ejemplo son recursos que conservan su existencia por separado. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#62-relaciones-símbolos-dirección-y-significado) · [Bloque III, tema 4, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#64-asociación-agregación-y-composición)."
+    },
+    {
+      "id": 62,
+      "prompt": "¿Qué patrón GRASP concentra responsabilidades relacionadas para mantener clases manejables?",
+      "options": [
+        "Indirection.",
+        "Protected Variations.",
+        "Low Coupling.",
+        "High Cohesion."
+      ],
+      "answer": "D",
+      "explanation": "High Cohesion concentra en un elemento responsabilidades estrechamente relacionadas. Esto facilita comprender su cometido y mantener la clase. [Bloque III, tema 4, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#41-cohesión-acoplamiento-y-delegación) · [Bloque III, tema 4, § 4.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#45-principios-grasp)."
+    },
+    {
+      "id": 63,
+      "prompt": "¿Qué principio reúne estado y comportamiento y controla el acceso a la representación interna?",
+      "options": [
+        "Encapsulación.",
+        "Polimorfismo.",
+        "Sobrecarga.",
+        "Generalización."
+      ],
+      "answer": "A",
+      "explanation": "La encapsulación agrupa estado y comportamiento y expone operaciones con acceso controlado. Las operaciones pueden preservar invariantes al cambiar el estado. [Bloque III, tema 4, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#12-abstracción-encapsulación-herencia-y-polimorfismo) · [Bloque III, tema 4, § 2.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#24-encapsulación-visibilidad-e-invariantes)."
+    },
+    {
+      "id": 64,
+      "prompt": "Una clase calcula importes de facturación y decide cómo se presentan los informes. Se separan la facturación y la presentación para que cada clase tenga una sola razón de cambio. Identifique el principio SOLID aplicado.",
+      "options": [
+        "LSP.",
+        "ISP.",
+        "SRP.",
+        "OCP."
+      ],
+      "answer": "C",
+      "explanation": "El principio de responsabilidad única (SRP) busca una sola razón de cambio por unidad de diseño. Separar el cálculo y la presentación permite que sus respectivas reglas evolucionen de forma independiente. [Bloque III, tema 4, § 4.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#42-principios-solid)."
+    },
+    {
+      "id": 65,
+      "prompt": "Un explorador representa archivos y carpetas en un árbol y ofrece la misma operación para ambos tipos de elemento. Indique el patrón que permite tratarlos uniformemente.",
+      "options": [
+        "Chain of Responsibility.",
+        "Decorator.",
+        "Flyweight.",
+        "Composite."
+      ],
+      "answer": "D",
+      "explanation": "Composite organiza hojas y elementos compuestos en un árbol y les da un contrato común. El explorador puede aplicar la misma operación a un archivo o a una carpeta. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.3.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#932-composite)."
+    },
+    {
+      "id": 66,
+      "prompt": "¿Qué palabra reservada de Java SE 17 introduce las interfaces realizadas por una clase?",
+      "options": [
+        "`implements`.",
+        "`inherits`.",
+        "`interface`.",
+        "`extends`."
+      ],
+      "answer": "A",
+      "explanation": "En Java `implements` introduce las interfaces que realiza una clase. La clase concreta debe proporcionar o heredar las implementaciones requeridas. [JLS 17, clases](https://docs.oracle.com/javase/specs/jls/se17/html/jls-8.html) · [Bloque III, tema 4, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-04.md#33-realización-de-interfaces)."
+    },
+    {
+      "id": 67,
+      "prompt": "Se quiere expresar un invariante sobre los elementos de un modelo UML sin convertirlo en código de implementación. Señale el lenguaje declarativo de OMG adecuado.",
+      "options": [
+        "SQL/PSM.",
+        "BPMN.",
+        "OCL.",
+        "XMI."
+      ],
+      "answer": "C",
+      "explanation": "OCL permite declarar una condición que debe cumplirse en el modelo, como un invariante sobre todas las instancias de una clase. La condición se expresa sin prescribir un algoritmo para aplicarla. [OMG, OCL 2.4](https://www.omg.org/spec/OCL/2.4) · [Bloque III, tema 4, § 5.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#54-extensibilidad-y-restricciones-perfiles-estereotipos-y-ocl)."
+    },
+    {
+      "id": 68,
+      "prompt": "Se quiere persistir objetos de dominio ordinarios sin añadirles conocimiento del esquema de base de datos. Un componente separado traduce sus atributos a las estructuras de almacenamiento. Identifique el patrón de persistencia.",
+      "options": [
+        "Front Controller.",
+        "Active Record.",
+        "Data Mapper.",
+        "DTO."
+      ],
+      "answer": "C",
+      "explanation": "Data Mapper traslada datos entre objetos del dominio y almacenamiento mediante un componente de mapeo. Así el objeto de dominio puede trabajar sin conocer los detalles de persistencia. [Martin Fowler, Data Mapper](https://martinfowler.com/eaaCatalog/dataMapper.html) · [Bloque III, tema 4, § 9.6.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#962-patrones-de-aplicaciones-empresariales)."
+    },
+    {
+      "id": 69,
+      "prompt": "¿Qué patrón representa reglas de una gramática para interpretar expresiones de un lenguaje?",
+      "options": [
+        "Iterator.",
+        "Template Method.",
+        "Visitor.",
+        "Interpreter."
+      ],
+      "answer": "D",
+      "explanation": "Interpreter representa las reglas de una gramática mediante objetos de expresión. Cada expresión sabe interpretar la parte del lenguaje que representa en un contexto dado. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.4.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#944-command-iterator-y-otros-patrones)."
+    },
+    {
+      "id": 70,
+      "prompt": "¿Qué característica presenta el enlace dinámico en Java para métodos de instancia sobrescribibles?",
+      "options": [
+        "El compilador fija la implementación a partir del tipo de la referencia.",
+        "Se aplica a la invocación de métodos estáticos.",
+        "La implementación se selecciona según el tipo real del receptor.",
+        "La implementación se selecciona según el tipo declarado de la referencia."
+      ],
+      "answer": "C",
+      "explanation": "Java determina qué implementación de un método de instancia sobrescribible invocar a partir de la clase real del receptor. El tipo estático de la referencia sigue delimitando qué llamadas son válidas. [JLS 17, invocación de métodos](https://docs.oracle.com/javase/specs/jls/se17/html/jls-15.html#jls-15.12.4.4) · [Bloque III, tema 4, § 3.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#35-sobrescritura-overriding-y-polimorfismo-por-subtipos) · [Bloque III, tema 4, § 3.6](../bloque-03-desarrollo-de-sistemas/tema-04.md#36-diferencias-entre-sobrecarga-sobrescritura-y-ocultación)."
+    },
+    {
+      "id": 71,
+      "prompt": "¿Qué patrón GRASP orienta la asignación de la creación de objetos a quienes los contienen, utilizan estrechamente o poseen sus datos de inicialización?",
+      "options": [
+        "Polymorphism.",
+        "Pure Fabrication.",
+        "Protected Variations.",
+        "Creator."
+      ],
+      "answer": "D",
+      "explanation": "Creator asigna la construcción a una clase que contiene, usa estrechamente o posee los datos para inicializar el objeto. Así se sitúa la creación cerca de quien ya tiene la información necesaria. [Bloque III, tema 4, § 4.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#45-principios-grasp)."
+    },
+    {
+      "id": 72,
+      "prompt": "Para documentar una operación se necesita mostrar el orden de los mensajes entre las líneas de vida del cliente, el servicio y el repositorio. Seleccione el diagrama UML.",
+      "options": [
+        "Clases.",
+        "Paquetes.",
+        "Secuencia.",
+        "Despliegue."
+      ],
+      "answer": "C",
+      "explanation": "El diagrama de secuencia muestra los mensajes sobre las líneas de vida de cliente, servicio y repositorio. Su disposición permite seguir el orden de la interacción. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 7.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#72-diagramas-de-secuencia)."
+    },
+    {
+      "id": 73,
+      "prompt": "¿Qué patrón separa la construcción por etapas de un objeto complejo de su representación?",
+      "options": [
+        "Bridge.",
+        "Builder.",
+        "Composite.",
+        "Prototype."
+      ],
+      "answer": "B",
+      "explanation": "Builder organiza la construcción de un producto complejo en pasos. Un mismo proceso puede producir representaciones distintas al utilizar constructores diferentes. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.2.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#922-abstract-factory-builder-y-prototype)."
+    },
+    {
+      "id": 74,
+      "prompt": "¿Qué patrón separa una abstracción de su implementación de modo que ambas puedan variar independientemente?",
+      "options": [
+        "Bridge.",
+        "Prototype.",
+        "Composite.",
+        "Adapter."
+      ],
+      "answer": "A",
+      "explanation": "Bridge enlaza una jerarquía de abstracciones con una jerarquía de implementaciones mediante composición. Cada una puede crecer sin crear una subclase por cada combinación. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.3.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#934-bridge-y-flyweight)."
+    },
+    {
+      "id": 75,
+      "prompt": "¿Qué propiedad describe el grado de relación entre las responsabilidades internas de un módulo?",
+      "options": [
+        "Cohesión.",
+        "Herencia.",
+        "Acoplamiento.",
+        "Navegabilidad."
+      ],
+      "answer": "A",
+      "explanation": "La cohesión mide cuánto contribuyen las responsabilidades de un mismo módulo a una finalidad común. Un módulo cohesivo agrupa operaciones con un propósito relacionado. [Bloque III, tema 4, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#41-cohesión-acoplamiento-y-delegación)."
+    },
+    {
+      "id": 76,
+      "prompt": "Un servicio de cálculo permite intercambiar algoritmos de descuento, todos expuestos mediante el mismo contrato. El patrón de comportamiento adecuado es:",
+      "options": [
+        "State.",
+        "Strategy.",
+        "Decorator.",
+        "Factory Method."
+      ],
+      "answer": "B",
+      "explanation": "Strategy encapsula cada algoritmo de descuento tras una interfaz común. El servicio selecciona la estrategia adecuada y delega en ella el cálculo. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.4.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#941-strategy)."
+    },
+    {
+      "id": 77,
+      "prompt": "¿Qué diagrama UML representa capacidades observables del sistema desde la perspectiva de roles externos?",
+      "options": [
+        "Casos de uso.",
+        "Despliegue.",
+        "Clases.",
+        "Paquetes."
+      ],
+      "answer": "A",
+      "explanation": "Un diagrama de casos de uso muestra qué objetivos o servicios ofrece el sistema a los actores. El actor representa un rol externo que interactúa con el sistema. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#71-casos-de-uso)."
+    },
+    {
+      "id": 78,
+      "prompt": "Un pedido responde de manera distinta al mismo mensaje cuando está pendiente, enviado o cerrado. Si se encapsula cada comportamiento en un objeto que representa la situación interna, ¿qué patrón se aplica?",
+      "options": [
+        "Visitor.",
+        "Template Method.",
+        "Strategy.",
+        "State."
+      ],
+      "answer": "D",
+      "explanation": "State encapsula el comportamiento asociado a cada situación interna del pedido. El pedido delega la operación en su objeto de estado actual, que puede cambiar a lo largo del ciclo de vida. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.4.3](../bloque-03-desarrollo-de-sistemas/tema-04.md#943-state-y-template-method)."
+    },
+    {
+      "id": 79,
+      "prompt": "¿Qué diagrama muestra unidades modulares de software e interfaces provistas y requeridas?",
+      "options": [
+        "Secuencia.",
+        "Máquina de estados.",
+        "Actividades.",
+        "Componentes."
+      ],
+      "answer": "D",
+      "explanation": "Un diagrama de componentes muestra unidades modulares y cómo se conectan por sus interfaces provistas y requeridas. Sirve para describir la organización lógica del software. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 8.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#82-componentes-y-paquetes)."
+    },
+    {
+      "id": 80,
+      "prompt": "¿Cómo se representa normalmente la realización de una interfaz por una clase en UML?",
+      "options": [
+        "Línea continua con rombo lleno hacia la interfaz.",
+        "Línea discontinua con rombo hueco hacia la interfaz.",
+        "Línea continua con triángulo hueco hacia la clase realizadora.",
+        "Línea discontinua con triángulo hueco hacia la interfaz."
+      ],
+      "answer": "D",
+      "explanation": "La realización de interfaz utiliza línea discontinua con triángulo hueco hacia la interfaz. La clase situada en el otro extremo se compromete con el contrato de la interfaz. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#62-relaciones-símbolos-dirección-y-significado) · [Bloque III, tema 4, § 6.6](../bloque-03-desarrollo-de-sistemas/tema-04.md#66-generalización-y-realización)."
+    },
+    {
+      "id": 81,
+      "prompt": "¿Qué antipatrón describe un modelo de dominio con comportamiento relevante que se reduce a almacenar datos y desplaza sus reglas indiscriminadamente a servicios?",
+      "options": [
+        "Domain Model.",
+        "Value Object.",
+        "Anemic Domain Model.",
+        "Active Record."
+      ],
+      "answer": "C",
+      "explanation": "Se habla de Anemic Domain Model cuando las entidades del dominio quedan reducidas a datos y sus reglas relevantes se dispersan fuera de ellas. El problema es la pérdida de un lugar claro para el comportamiento y las invariantes. [Martin Fowler, Anemic Domain Model](https://martinfowler.com/bliki/AnemicDomainModel.html) · [Bloque III, tema 4, § 4.6](../bloque-03-desarrollo-de-sistemas/tema-04.md#46-antipatrones)."
+    },
+    {
+      "id": 82,
+      "prompt": "Se añade registro a un objeto envolviéndolo con otro que conserva su interfaz, sin cambiar la clase original. Se quiere poder encadenar nuevas responsabilidades de la misma manera. Indique el patrón.",
+      "options": [
+        "Proxy.",
+        "Facade.",
+        "Adapter.",
+        "Decorator."
+      ],
+      "answer": "D",
+      "explanation": "Decorator conserva el contrato del objeto que envuelve y añade una responsabilidad, como registrar una llamada. Varios decoradores pueden encadenarse porque todos respetan ese contrato. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.3.3](../bloque-03-desarrollo-de-sistemas/tema-04.md#933-decorator-proxy-y-facade)."
+    },
+    {
+      "id": 83,
+      "prompt": "En un diagrama de clases UML, ¿qué significa que el nombre de una operación aparezca subrayado?",
+      "options": [
+        "Que la operación pertenece a la clase y no a una instancia.",
+        "Que la operación tiene visibilidad privada.",
+        "Que la operación tiene visibilidad de paquete.",
+        "Que la operación es abstracta."
+      ],
+      "answer": "A",
+      "explanation": "El subrayado indica un miembro de alcance de clasificador en UML. Una operación subrayada pertenece a la clase en conjunto y puede corresponder a una operación estática. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 6.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#61-compartimentos-y-sintaxis-de-miembros)."
+    },
+    {
+      "id": 84,
+      "prompt": "¿Qué patrón permite añadir operaciones sobre una estructura de elementos sin modificar sus clases, aunque añadir nuevos tipos pueda exigir cambios en los visitantes?",
+      "options": [
+        "Composite.",
+        "Iterator.",
+        "Visitor.",
+        "Decorator."
+      ],
+      "answer": "C",
+      "explanation": "Visitor separa una operación nueva de las clases que componen la estructura. Añadir un tipo de elemento puede obligar a ampliar el contrato y las implementaciones de los visitantes. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.4.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#944-command-iterator-y-otros-patrones)."
+    },
+    {
+      "id": 85,
+      "prompt": "¿Qué patrón controla la existencia de una única instancia de una clase y proporciona un punto de acceso a ella?",
+      "options": [
+        "Flyweight.",
+        "Mediator.",
+        "Builder.",
+        "Singleton."
+      ],
+      "answer": "D",
+      "explanation": "Singleton controla la creación de la instancia de una clase y proporciona un punto de acceso a ella. Su garantía depende del ámbito donde se mantiene la instancia. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.2.3](../bloque-03-desarrollo-de-sistemas/tema-04.md#923-singleton)."
+    },
+    {
+      "id": 86,
+      "prompt": "¿Qué palabra reservada de Java impide que una clase pueda ser extendida?",
+      "options": [
+        "`static`.",
+        "`final`.",
+        "`private`.",
+        "`abstract`."
+      ],
+      "answer": "B",
+      "explanation": "Una clase Java declarada `final` no admite subclases. La restricción afecta a la herencia de esa clase completa. [JLS 17, clases](https://docs.oracle.com/javase/specs/jls/se17/html/jls-8.html) · [Bloque III, tema 4, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#31-herencia-y-generalización)."
+    },
+    {
+      "id": 87,
+      "prompt": "¿Qué patrón GRASP introduce una clase técnica sin equivalente directo en el dominio para mejorar el diseño?",
+      "options": [
+        "Creator.",
+        "Information Expert.",
+        "Pure Fabrication.",
+        "Polymorphism."
+      ],
+      "answer": "C",
+      "explanation": "Pure Fabrication introduce una clase técnica cuando repartir su responsabilidad entre las clases del dominio reduciría la cohesión o aumentaría el acoplamiento. Un servicio técnico separado puede reunir esa responsabilidad. [Bloque III, tema 4, § 4.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#45-principios-grasp)."
+    },
+    {
+      "id": 88,
+      "prompt": "¿Qué patrón concentra la coordinación de interacciones entre objetos para reducir sus dependencias directas?",
+      "options": [
+        "Mediator.",
+        "Command.",
+        "Visitor.",
+        "Observer."
+      ],
+      "answer": "A",
+      "explanation": "Mediator concentra las reglas de colaboración de varios objetos. Los participantes se comunican con el mediador y pueden depender menos unos de otros directamente. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.4.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#944-command-iterator-y-otros-patrones)."
+    },
+    {
+      "id": 89,
+      "prompt": "En un diagrama de clases, la asociación entre un pedido y sus líneas es una composición. Señale cómo se dibuja el extremo correspondiente al todo.",
+      "options": [
+        "Rombo hueco en el extremo del todo.",
+        "Rombo relleno en el extremo del todo.",
+        "Triángulo hueco hacia la parte.",
+        "Línea discontinua con flecha hacia el todo."
+      ],
+      "answer": "B",
+      "explanation": "La composición se distingue por un rombo relleno situado en el lado del todo. Como el pedido contiene sus líneas, el rombo se sitúa junto a `Pedido`. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#62-relaciones-símbolos-dirección-y-significado) · [Bloque III, tema 4, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#64-asociación-agregación-y-composición)."
+    },
+    {
+      "id": 90,
+      "prompt": "En un diagrama de casos de uso, «Registrar solicitud» siempre incorpora el comportamiento de «Validar identidad». La relación parte del primero y apunta al caso incorporado. Identifique la etiqueta.",
+      "options": [
+        "«extend».",
+        "«access».",
+        "«import».",
+        "«include»."
+      ],
+      "answer": "D",
+      "explanation": "`«include»` señala que un caso incorpora el comportamiento de otro. La flecha va desde «Registrar solicitud» hacia «Validar identidad», que aporta ese comportamiento. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 7.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#71-casos-de-uso)."
+    },
+    {
+      "id": 91,
+      "prompt": "¿Qué principio SOLID se asocia a la sustitución de objetos de un supertipo por objetos de sus subtipos sin quebrantar el contrato?",
+      "options": [
+        "ISP.",
+        "LSP.",
+        "DIP.",
+        "OCP."
+      ],
+      "answer": "B",
+      "explanation": "El principio de sustitución de Liskov (LSP) exige que un subtipo conserve las garantías del contrato base. Un cliente que usa el contrato debe seguir obteniendo un comportamiento válido con ese subtipo. [Bloque III, tema 4, § 4.2](../bloque-03-desarrollo-de-sistemas/tema-04.md#42-principios-solid)."
+    },
+    {
+      "id": 92,
+      "prompt": "Se quiere mostrar en qué nodos y entornos de ejecución se instalan los artefactos de una aplicación. Para ello se utiliza el diagrama de:",
+      "options": [
+        "Despliegue.",
+        "Paquetes.",
+        "Comunicación.",
+        "Actividades."
+      ],
+      "answer": "A",
+      "explanation": "Un diagrama de despliegue asigna artefactos a nodos y entornos de ejecución. Permite documentar en qué infraestructura se ejecuta o instala cada parte. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 8.3](../bloque-03-desarrollo-de-sistemas/tema-04.md#83-despliegue)."
+    },
+    {
+      "id": 93,
+      "prompt": "¿Qué símbolo UML representa visibilidad de paquete?",
+      "options": [
+        "`-`.",
+        "`~`.",
+        "`+`.",
+        "`#`."
+      ],
+      "answer": "B",
+      "explanation": "El símbolo `~` designa visibilidad de paquete en UML. El miembro es visible para los elementos autorizados por ese ámbito. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 6.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#61-compartimentos-y-sintaxis-de-miembros)."
+    },
+    {
+      "id": 94,
+      "prompt": "¿Qué afirmación describe correctamente UML?",
+      "options": [
+        "Es un lenguaje de modelado, no una metodología de desarrollo.",
+        "Es una metodología que obliga a utilizar RUP.",
+        "Es un estándar exclusivo de Java.",
+        "Es un lenguaje de programación ejecutable de propósito general."
+      ],
+      "answer": "A",
+      "explanation": "UML define conceptos y notaciones para construir modelos. La elección de actividades, plazos y entregables pertenece a la metodología de desarrollo empleada. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#51-definición-y-alcance)."
+    },
+    {
+      "id": 95,
+      "prompt": "En diseño estructurado, un módulo entrega a otro una estructura con todos los datos de un pedido, aunque el receptor solo necesita su identificador. ¿Qué modalidad de acoplamiento describe este caso?",
+      "options": [
+        "Acoplamiento de control.",
+        "Acoplamiento de marca (stamp).",
+        "Acoplamiento de datos.",
+        "Acoplamiento común."
+      ],
+      "answer": "B",
+      "explanation": "El acoplamiento de marca aparece al compartir una estructura de datos cuyos componentes no se utilizan necesariamente en su totalidad. En el acoplamiento de datos se intercambian únicamente los datos necesarios. [Bloque III, tema 4, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#41-cohesión-acoplamiento-y-delegación)."
+    },
+    {
+      "id": 96,
+      "prompt": "Un servicio sustituye `pedido.getCliente().getDireccion().getLocalidad()` por `pedido.localidadEntrega()`. ¿Qué principio motiva directamente el cambio?",
+      "options": [
+        "Sustitución de Liskov.",
+        "Abierto/cerrado.",
+        "Ley de Demeter.",
+        "Segregación de interfaces."
+      ],
+      "answer": "C",
+      "explanation": "La ley de Demeter limita el conocimiento del servicio sobre la estructura interna del pedido. [Bloque III, tema 4, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-04.md#41-cohesión-acoplamiento-y-delegación)."
+    },
+    {
+      "id": 97,
+      "prompt": "En el siguiente diagrama de clases, ¿qué permite la asociación entre `Cliente` y `Pedido`?\n\n```text\nCliente  1 ───────────────── 0..*  Pedido\n```",
+      "options": [
+        "Cada cliente debe tener al menos un pedido, y cada pedido pertenece exactamente a un cliente.",
+        "Un cliente puede no tener pedidos o tener varios, y cada pedido pertenece exactamente a un cliente.",
+        "Un cliente puede no tener pedidos o tener varios, y un pedido puede existir sin cliente.",
+        "Cada cliente tiene exactamente un pedido y cada pedido puede pertenecer a varios clientes."
+      ],
+      "answer": "B",
+      "explanation": "El `0..*` junto a `Pedido` se lee como cero o más pedidos por cliente. El `1` junto a `Cliente` se lee como un cliente por pedido. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-04.md#63-asociación-y-multiplicidades)."
+    },
+    {
+      "id": 98,
+      "prompt": "¿Qué diagrama muestra estereotipos y extensiones de metaclases UML?",
+      "options": [
+        "Clases.",
+        "Despliegue.",
+        "Actividades.",
+        "Perfiles."
+      ],
+      "answer": "D",
+      "explanation": "Un diagrama de perfiles permite ver los estereotipos que define un perfil y las metaclases de UML que extienden. También puede recoger sus propiedades y restricciones. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1) · [Bloque III, tema 4, § 5.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#54-extensibilidad-y-restricciones-perfiles-estereotipos-y-ocl) · [Bloque III, tema 4, § 8.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#84-estructura-compuesta-y-perfiles)."
+    },
+    {
+      "id": 99,
+      "prompt": "¿Qué patrón GRASP introduce un elemento intermediario para evitar una dependencia directa?",
+      "options": [
+        "High Cohesion.",
+        "Information Expert.",
+        "Creator.",
+        "Indirection."
+      ],
+      "answer": "D",
+      "explanation": "Indirection introduce un intermediario entre elementos que de otro modo quedarían acoplados de forma directa. El intermediario recibe las llamadas y puede adaptarlas o dirigirlas al destino. [Bloque III, tema 4, § 4.5](../bloque-03-desarrollo-de-sistemas/tema-04.md#45-principios-grasp)."
+    },
+    {
+      "id": 100,
+      "prompt": "Un editor necesita guardar el estado de un documento y restaurarlo más adelante sin exponer indebidamente su representación interna. Seleccione el patrón previsto.",
+      "options": [
+        "State.",
+        "Command.",
+        "Prototype.",
+        "Memento."
+      ],
+      "answer": "D",
+      "explanation": "Memento captura el estado que el objeto necesita recuperar más adelante. Otro componente puede custodiar esa captura sin que se expongan los detalles internos del objeto. [Gamma et al., catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) · [Bloque III, tema 4, § 9.4.4](../bloque-03-desarrollo-de-sistemas/tema-04.md#944-command-iterator-y-otros-patrones)."
+    },
+    {
+      "id": 101,
+      "prompt": "En Java, una clase declarada como 'abstract':",
+      "options": [
+        "Puede no estar implementada o estarlo de manera incompleta.",
+        "Puede ser instanciada.",
+        "No puede ser extendida por subclases.",
+        "No existe el modificador abstract en Java."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 40
+      },
+      "explanation": "abstract impide instanciar directamente una clase y permite declarar métodos abstractos; puede contener métodos concretos. [Bloque III, tema 4, § 3](../bloque-03-desarrollo-de-sistemas/tema-04.md#3-herencia-polimorfismo-y-sobrecarga)"
+    },
+    {
+      "id": 102,
+      "prompt": "En la declaración de una clase en java, ¿mediante qué cláusula es posible definir un listado de uno o varios interfaces para la clase en cuestión?",
+      "options": [
+        "Mediante la cláusula 'interfaces'.",
+        "Mediante la cláusula 'declares'.",
+        "Mediante la cláusula 'implements'.",
+        "En Java no es posible declarar una clase con más de un interface."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 41
+      },
+      "explanation": "Una clase Java utiliza implements para declarar las interfaces que implementa; extends expresa herencia de clase. [Bloque III, tema 4, § 3](../bloque-03-desarrollo-de-sistemas/tema-04.md#3-herencia-polimorfismo-y-sobrecarga)"
+    },
+    {
+      "id": 103,
+      "prompt": "Respecto a los patrones de diseño GoF (Gang of Four), indique cuál de las siguientes definiciones se corresponde con el patrón Decorator:",
+      "options": [
+        "Proporciona el poder agregar una nueva funcionalidad a un objeto dinámicamente.",
+        "Proporciona una interfaz unificada para un conjunto de interfaces de un subsistema.",
+        "Proporciona un sustituto o representante de otro objeto para controlar el acceso a éste.",
+        "Proporciona un modo de acceder secuencialmente a los elementos de un objeto agregado sin exponer su representación interna."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 44
+      },
+      "explanation": "Decorator incorpora responsabilidades a objetos mediante composición, sin cambiar la clase original. [Bloque III, tema 4, § 9](../bloque-03-desarrollo-de-sistemas/tema-04.md#9-patrones-de-diseño)"
+    },
+    {
+      "id": 104,
+      "prompt": "Cuál de las siguientes afirmaciones NO se corresponde con el lenguaje UML:",
+      "options": [
+        "Una clase se representa mediante un rectángulo con tres secciones, la superior contiene el identificador o nombre de la clase, la central contiene los atributos, y la inferior, las operaciones o métodos que tienen asociados.",
+        "Las asociaciones son los elementos que representan las relaciones que existen entre los elementos estructurales que se utilizan en los modelos.",
+        "Un tipo de asociación entre elementos estructurales es la dispersión.",
+        "La agregación es un tipo de asociación entre elementos estructurales que representa una clase que es parte de otra."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 45
+      },
+      "explanation": "UML incluye asociaciones, agregación, composición, generalización y dependencia; dispersión no es una relación UML. [Bloque III, tema 4, § 5](../bloque-03-desarrollo-de-sistemas/tema-04.md#5-uml-lenguaje-unificado-de-modelado)"
+    },
+    {
+      "id": 105,
+      "prompt": "¿Cuál de los siguientes términos hace referencia a patrones generales de software para asignación de responsabilidades en el diseño orientado a objetos?",
+      "options": [
+        "OOD",
+        "GRASP",
+        "Booch",
+        "Fan-In & Fan-Out"
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 44
+      },
+      "explanation": "GRASP agrupa patrones para asignar responsabilidades a objetos de forma coherente. [Bloque III, tema 4, § 4](../bloque-03-desarrollo-de-sistemas/tema-04.md#4-diseño-orientado-a-objetos-responsabilidades-y-calidad)"
+    },
+    {
+      "id": 106,
+      "prompt": "Según METRICA v3, ¿cuál es diagrama que describe en detalle un determinado escenario de un caso de uso?",
+      "options": [
+        "Diagrama de Interacción.",
+        "Diagrama de representación.",
+        "Diagrama de flujo de datos.",
+        "Diagrama de casos de uso."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 46
+      },
+      "explanation": "Un diagrama de interacción desarrolla un escenario mostrando mensajes entre participantes, por ejemplo una secuencia. [Bloque III, tema 4, § 7](../bloque-03-desarrollo-de-sistemas/tema-04.md#7-diagramas-uml-de-comportamiento-e-interacción)"
+    },
+    {
+      "id": 107,
+      "prompt": "En diseño y programación orientada a objetos, una relación de generalización entre clases:",
+      "options": [
+        "Implica que la subclase hereda las propiedades, el comportamiento y las relaciones de la superclase, a la vez que puede añadir sus propias propiedades, relaciones y comportamiento.",
+        "Describe un conjunto de enlaces, que definen las interconexiones semánticas entre las instancias de las clases que participan en la relación.",
+        "Asume una subordinación conceptual del tipo “todo/parte”, o bien “tiene un”.",
+        "Se representa mediante una línea discontinua que une la superclase y subclase con un rectángulo al lado de la superclase."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 40
+      },
+      "explanation": "La generalización modela una relación es-un; una subclase hereda características del tipo general. [Bloque III, tema 4, § 3](../bloque-03-desarrollo-de-sistemas/tema-04.md#3-herencia-polimorfismo-y-sobrecarga)"
+    },
+    {
+      "id": 108,
+      "prompt": "Señale la respuesta INCORRECTA respecto al Lenguaje de Modelado Unificado (UML):",
+      "options": [
+        "Es un lenguaje basado en diagramas para la especificación, visualización, construcción y documentación de cualquier sistema software.",
+        "Es independiente de las metodologías de análisis y diseño y de los lenguajes de programación que se utilicen en la construcción del software.",
+        "Se basa en el paradigma de la orientación a objetos.",
+        "Muestra únicamente el modelado estático de un sistema software, que puede utilizarse en las diferentes fases de su ciclo de desarrollo."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 41
+      },
+      "explanation": "UML incluye diagramas estructurales y de comportamiento, por ejemplo clases, actividades y secuencias. [Bloque III, tema 4, § 5](../bloque-03-desarrollo-de-sistemas/tema-04.md#5-uml-lenguaje-unificado-de-modelado)"
+    },
+    {
+      "id": 109,
+      "prompt": "Señale la respuesta INCORRECTA. El patrón de diseño “Composite”:",
+      "options": [
+        "Es un patrón de diseño estructural que permite componer objetos en estructuras de árbol.",
+        "Sirve para construir objetos complejos a partir de otros más simples y similares entre sí.",
+        "Simplifica el tratamiento de los objetos creados que, al poseer de una interfaz común, se tratan todos de la misma manera.",
+        "Se recomienda su uso cuando se quiere añadir responsabilidades a objetos concretos de manera dinámica y transparente y sin afectar a otros objetos."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 42
+      },
+      "explanation": "Composite representa jerarquías parte-todo y trata hojas y compuestos uniformemente; añadir responsabilidades dinámicas corresponde a Decorator. [Bloque III, tema 4, § 9](../bloque-03-desarrollo-de-sistemas/tema-04.md#9-patrones-de-diseño)"
+    },
+    {
+      "id": 110,
+      "prompt": "¿Qué patrón de diseño de comportamiento se utiliza para notificar automáticamente a múltiples objetos sobre los cambios de estado de un sujeto, manteniendo un acoplamiento débil?",
+      "options": [
+        "Singleton.",
+        "Observer.",
+        "Adapter.",
+        "Factory Method."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 45
+      },
+      "explanation": "Observer notifica a los suscriptores cuando cambia el estado del sujeto observado. [Bloque III, tema 4, § 9](../bloque-03-desarrollo-de-sistemas/tema-04.md#9-patrones-de-diseño)"
+    },
+    {
+      "id": 111,
+      "prompt": "En una arquitectura de herencia simple, si una subclase define un método con la misma lista de parámetros que un método de su superclase para especializar su comportamiento, ¿qué concepto se está aplicando?",
+      "options": [
+        "Sobrecarga (Overloading).",
+        "Ocultación de atributos (Field Hiding).",
+        "Sobrescritura (Overriding).",
+        "Agregación (Aggregating)."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 46
+      },
+      "explanation": "Sobrescritura redefine en la subclase un método heredado con firma compatible; sobrecarga usa distintos parámetros. [Bloque III, tema 4, § 3](../bloque-03-desarrollo-de-sistemas/tema-04.md#3-herencia-polimorfismo-y-sobrecarga)"
+    },
+    {
+      "id": 112,
+      "prompt": "En diseño modular de software, ¿qué tipo de acoplamiento se produce cuando varios módulos comparten una estructura global de datos?",
+      "options": [
+        "Acoplamiento de datos.",
+        "Acoplamiento de control.",
+        "Acoplamiento común.",
+        "Acoplamiento de contenido."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 41
+      },
+      "explanation": "El acoplamiento común se da cuando varios módulos comparten datos o estado global. [Bloque III, tema 4, § 4](../bloque-03-desarrollo-de-sistemas/tema-04.md#4-diseño-orientado-a-objetos-responsabilidades-y-calidad)"
+    },
+    {
+      "id": 113,
+      "prompt": "En un diagrama de clases UML, ¿qué significado tiene el símbolo de resta ( - ) colocado antes del nombre de un atributo o método?",
+      "options": [
+        "Indica que el elemento tiene una visibilidad de tipo private.",
+        "Indica que el elemento tiene una visibilidad de tipo public.",
+        "Indica que el elemento tiene que ser revisado.",
+        "Indica que el elemento almacena únicamente valores numéricos negativos."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 42
+      },
+      "explanation": "UML usa '-' para visibilidad private, '+' para public, '#' para protected y '~' para package. [Bloque III, tema 4, § 6](../bloque-03-desarrollo-de-sistemas/tema-04.md#6-diagramas-de-clases-uml)"
+    },
+    {
+      "id": 114,
+      "prompt": "¿Qué principio de diseño establece que las clases de alto nivel no deben depender de las de bajo nivel, sino que ambas deben depender de abstracciones?",
+      "options": [
+        "Dependency Inversion Principle (DIP).",
+        "Single Responsibility Principle (SRP).",
+        "Liskov Substitution Principle (LSP).",
+        "Interface Segregation Principle (ISP)."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 43
+      },
+      "explanation": "DIP exige depender de abstracciones y no de detalles de implementación, tanto en módulos de alto como de bajo nivel. [Bloque III, tema 4, § 4](../bloque-03-desarrollo-de-sistemas/tema-04.md#4-diseño-orientado-a-objetos-responsabilidades-y-calidad)"
+    },
+    {
+      "id": 115,
+      "prompt": "En UML, ¿qué tipo de diagrama se utiliza para representar la interacción entre objetos o participantes mediante los mensajes que se intercambian entre ellos?",
+      "options": [
+        "Diagrama de clases.",
+        "Diagrama de secuencia.",
+        "Diagrama de despliegue.",
+        "Diagrama de componentes."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "reserva",
+        "number": 5
+      },
+      "explanation": "El diagrama de secuencia UML muestra mensajes entre líneas de vida en orden temporal. [Bloque III, tema 4, § 7](../bloque-03-desarrollo-de-sistemas/tema-04.md#7-diagramas-uml-de-comportamiento-e-interacción)"
+    }
+  ]
+}

@@ -1,0 +1,1422 @@
+{
+  "id": "II.3",
+  "title": "Tipos abstractos y estructuras de datos. Organizaciones de ficheros. Algoritmos. Formatos de información y ficheros.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "Se desea validar que un XML respeta una estructura y que sus valores pertenecen a los tipos exigidos. Identifique la tecnología con la que se definen esas reglas.",
+      "options": [
+        "XSD.",
+        "CSS.",
+        "XSLT.",
+        "XPath."
+      ],
+      "answer": "A",
+      "explanation": "XSD especifica qué elementos y atributos puede contener un documento XML, en qué orden pueden aparecer y qué tipos admiten sus valores. Un validador comprueba el documento frente a ese esquema. [W3C, XML Schema](https://www.w3.org/XML/Schema) · [Bloque II, tema 3, § 4.2](../bloque-02-tecnologia-basica/tema-03.md#42-formatos-de-texto-y-datos-estructurados)."
+    },
+    {
+      "id": 2,
+      "prompt": "¿Qué organización VSAM permite acceder a los registros mediante su número relativo?",
+      "options": [
+        "LDS.",
+        "ESDS.",
+        "RRDS.",
+        "KSDS."
+      ],
+      "answer": "C",
+      "explanation": "En un RRDS de VSAM, cada registro se identifica por su número de registro relativo. El acceso puede solicitar esa posición relativa directamente. [IBM, tipos de conjuntos de datos VSAM](https://www.ibm.com/docs/en/zos/3.2.0?topic=types-summary-vsam-data-set) · [Bloque II, tema 3, § 2.3](../bloque-02-tecnologia-basica/tema-03.md#23-organización-y-modos-de-acceso)."
+    },
+    {
+      "id": 3,
+      "prompt": "Un grafo no dirigido contiene las aristas A-B, A-C, B-D y C-E. Si BFS empieza en A y visita vecinos por orden alfabético, ¿qué secuencia obtiene?",
+      "options": [
+        "A, B, D, C, E.",
+        "A, B, C, D, E.",
+        "A, C, E, B, D.",
+        "A, D, B, E, C."
+      ],
+      "answer": "B",
+      "explanation": "BFS descubre primero a B y C desde A. Al procesarlos por orden de llegada, descubre a D desde B y a E desde C, de modo que el recorrido es A, B, C, D, E. [Bloque II, tema 3, § 1.9](../bloque-02-tecnologia-basica/tema-03.md#19-grafos) · [Bloque II, tema 3, § 3.7](../bloque-02-tecnologia-basica/tema-03.md#37-algoritmos-sobre-grafos)."
+    },
+    {
+      "id": 4,
+      "prompt": "¿Cuál de los siguientes formatos de audio utiliza compresión sin pérdida?",
+      "options": [
+        "AAC.",
+        "MP3.",
+        "Opus.",
+        "FLAC."
+      ],
+      "answer": "D",
+      "explanation": "FLAC comprime audio sin pérdida, de modo que el decodificador puede reconstruir las muestras PCM originales con exactitud. [RFC 9639, Free Lossless Audio Codec](https://datatracker.ietf.org/doc/html/rfc9639) · [Bloque II, tema 3, § 4.5](../bloque-02-tecnologia-basica/tema-03.md#45-formatos-de-audio-y-vídeo)."
+    },
+    {
+      "id": 5,
+      "prompt": "Un algoritmo separa el problema en otros más pequeños, resuelve cada uno recursivamente y combina las soluciones. Señale la estrategia utilizada.",
+      "options": [
+        "Sondeo lineal.",
+        "Divide y vencerás.",
+        "Voraz.",
+        "Búsqueda lineal."
+      ],
+      "answer": "B",
+      "explanation": "Divide y vencerás resuelve instancias más pequeñas del mismo problema. Después combina sus soluciones parciales para obtener la del problema inicial, como al fusionar los tramos de merge sort. [NIST, divide and conquer](https://xlinux.nist.gov/dads/HTML/divideAndConquer.html) · [Bloque II, tema 3, § 3.2](../bloque-02-tecnologia-basica/tema-03.md#32-estructuras-de-control-y-recursividad) · [Bloque II, tema 3, § 3.6](../bloque-02-tecnologia-basica/tema-03.md#36-estrategias-de-diseño-de-algoritmos)."
+    },
+    {
+      "id": 6,
+      "prompt": "En A*, sea `g(v)` el coste acumulado hasta `v` y `h(v)` la estimación del coste restante. Indique la expresión con la que se ordena la frontera.",
+      "options": [
+        "f(v)=g(v)+h(v).",
+        "f(v)=h(v)−g(v).",
+        "f(v)=g(v)².",
+        "f(v)=g(v)×h(v)."
+      ],
+      "answer": "A",
+      "explanation": "A* ordena la frontera por f(v) = g(v) + h(v). La suma combina el coste acumulado desde el origen con la estimación del coste que falta hasta la meta. [UC Berkeley, búsqueda A*](https://inst.eecs.berkeley.edu/~cs188/archive/su24/assets/lectures/cs188-su24-lec26.pdf#page=78) · [Bloque II, tema 3, § 3.7](../bloque-02-tecnologia-basica/tema-03.md#37-algoritmos-sobre-grafos)."
+    },
+    {
+      "id": 7,
+      "prompt": "¿Qué formato de datos está diseñado para almacenamiento columnar y consultas analíticas?",
+      "options": [
+        "PKCS #12.",
+        "vCard.",
+        "CSV como formato columnar binario.",
+        "Apache Parquet."
+      ],
+      "answer": "D",
+      "explanation": "Apache Parquet agrupa los valores por columnas dentro de grupos de filas. Ese diseño permite leer las columnas requeridas por una consulta analítica y aplicar técnicas de codificación y compresión adecuadas a cada tipo de dato. [Apache Parquet, formato de archivo](https://parquet.apache.org/docs/file-format/) · [Bloque II, tema 3, § 4.2](../bloque-02-tecnologia-basica/tema-03.md#42-formatos-de-texto-y-datos-estructurados)."
+    },
+    {
+      "id": 8,
+      "prompt": "¿Cuál es la complejidad temporal en el peor caso de merge sort convencional?",
+      "options": [
+        "Θ(n log n).",
+        "Θ(n²).",
+        "Θ(log n).",
+        "Θ(n)."
+      ],
+      "answer": "A",
+      "explanation": "Merge sort convencional genera Θ(log n) niveles al dividir repetidamente la entrada en mitades. La fusión procesa Θ(n) elementos por nivel, así que el peor caso es Θ(n log n). [NIST, merge sort](https://xlinux.nist.gov/dads/HTML/mergesort.html) · [Bloque II, tema 3, § 3.5](../bloque-02-tecnologia-basica/tema-03.md#35-algoritmos-de-ordenación)."
+    },
+    {
+      "id": 9,
+      "prompt": "Un escáner produce varias imágenes rasterizadas de un expediente. Se quiere guardarlas en un solo archivo de imagen con varias páginas y poder elegir el método de compresión. Seleccione el formato adecuado.",
+      "options": [
+        "JPEG/JFIF.",
+        "TIFF.",
+        "BMP.",
+        "PNG."
+      ],
+      "answer": "B",
+      "explanation": "TIFF admite varias páginas y distintos métodos de compresión en un mismo archivo, características útiles al archivar documentos digitalizados. [Bloque II, tema 3, § 4.4](../bloque-02-tecnologia-basica/tema-03.md#44-formatos-de-imagen)."
+    },
+    {
+      "id": 10,
+      "prompt": "En inserción directa ascendente, partiendo de [4, 7, 2, 6], ¿cuál es el estado tras insertar el elemento inicialmente situado en el índice 2 (numeración desde cero)?",
+      "options": [
+        "[2, 4, 7, 6].",
+        "[4, 2, 7, 6].",
+        "[2, 4, 6, 7].",
+        "[4, 7, 6, 2]."
+      ],
+      "answer": "A",
+      "explanation": "Al llegar al índice 2, el prefijo [4, 7] ya está ordenado. El 2 desplaza a ambos elementos a la derecha y el 6 queda por procesar, de modo que resulta [2, 4, 7, 6]. [Bloque II, tema 3, § 3.5](../bloque-02-tecnologia-basica/tema-03.md#35-algoritmos-de-ordenación)."
+    },
+    {
+      "id": 11,
+      "prompt": "Sobre una cola FIFO vacía se ejecuta enqueue(8), enqueue(3), dequeue(), enqueue(5), enqueue(1). ¿Qué devuelve la siguiente extracción?",
+      "options": [
+        "1.",
+        "8.",
+        "5.",
+        "3."
+      ],
+      "answer": "D",
+      "explanation": "La primera extracción elimina el 8. Tras insertar 5 y 1, la cola contiene [3, 5, 1] desde el frente, por lo que la siguiente extracción devuelve 3. [Bloque II, tema 3, § 1.6](../bloque-02-tecnologia-basica/tema-03.md#16-colas-y-bicolas)."
+    },
+    {
+      "id": 12,
+      "prompt": "En una cola circular de capacidad 8 con índices desde cero, el índice de escritura señala la posición libre 6. Si se insertan tres elementos sin desbordamiento, ¿qué índice de escritura queda?",
+      "options": [
+        "0.",
+        "1.",
+        "2.",
+        "9."
+      ],
+      "answer": "B",
+      "explanation": "El índice de escritura avanza una posición circular por inserción. Tras ocupar las posiciones 6, 7 y 0, apunta a (6 + 3) módulo 8 = 1. [Bloque II, tema 3, § 1.6](../bloque-02-tecnologia-basica/tema-03.md#16-colas-y-bicolas)."
+    },
+    {
+      "id": 13,
+      "prompt": "Respecto a YAML, señale la respuesta correcta:",
+      "options": [
+        "Es un subconjunto binario de XML.",
+        "La indentación es significativa y no se emplean tabuladores para indentar.",
+        "Las claves se delimitan con comillas dobles igual que en JSON.",
+        "No admite secuencias."
+      ],
+      "answer": "B",
+      "explanation": "YAML usa la indentación para expresar la estructura de sus colecciones en bloque. Las sangrías se escriben con espacios, conforme a su especificación. [Especificación YAML 1.2.2](https://yaml.org/spec/1.2.2/) · [Bloque II, tema 3, § 4.2](../bloque-02-tecnologia-basica/tema-03.md#42-formatos-de-texto-y-datos-estructurados)."
+    },
+    {
+      "id": 14,
+      "prompt": "Dos registros quedan empatados al ordenar un fichero por clave. Indique qué garantiza una ordenación estable en este caso.",
+      "options": [
+        "Mantiene todos los registros en sus posiciones iniciales.",
+        "Garantiza una complejidad O(n log n) en el peor caso.",
+        "Conserva el orden relativo de registros con claves iguales.",
+        "Garantiza un espacio auxiliar constante."
+      ],
+      "answer": "C",
+      "explanation": "Una ordenación estable conserva el orden de entrada de los registros comparados como iguales. Si dos registros tienen la misma clave, aparece primero el que ya iba antes en el fichero. [Bloque II, tema 3, § 3.5](../bloque-02-tecnologia-basica/tema-03.md#35-algoritmos-de-ordenación)."
+    },
+    {
+      "id": 15,
+      "prompt": "Al generar candidatos parciales, un algoritmo retrocede en cuanto la rama actual incumple una restricción. Identifique la técnica.",
+      "options": [
+        "Backtracking.",
+        "Counting sort.",
+        "Búsqueda binaria.",
+        "Sondeo cuadrático."
+      ],
+      "answer": "A",
+      "explanation": "El backtracking construye candidatos por etapas. Cuando la solución parcial incumple una condición, retrocede para probar otra elección sin seguir desarrollando esa rama. [Bloque II, tema 3, § 3.6](../bloque-02-tecnologia-basica/tema-03.md#36-estrategias-de-diseño-de-algoritmos)."
+    },
+    {
+      "id": 16,
+      "prompt": "En un grafo simple no dirigido con 9 vértices, ¿cuántas aristas puede haber como máximo?",
+      "options": [
+        "72.",
+        "36.",
+        "81.",
+        "45."
+      ],
+      "answer": "B",
+      "explanation": "Cada arista de un grafo simple no dirigido une un par distinto de vértices. Con nueve vértices caben 9 × 8 ÷ 2 = 36 pares. [Bloque II, tema 3, § 1.9](../bloque-02-tecnologia-basica/tema-03.md#19-grafos)."
+    },
+    {
+      "id": 17,
+      "prompt": "¿Qué formato raster utiliza compresión LZW sin pérdida y una tabla de hasta 256 colores?",
+      "options": [
+        "BMP sin comprimir.",
+        "GIF.",
+        "JPEG.",
+        "PNG."
+      ],
+      "answer": "B",
+      "explanation": "GIF utiliza compresión LZW sin pérdida para sus índices de color. La tabla de color de una imagen puede contener como máximo 256 entradas. [GIF89a, especificación](https://www.w3.org/Graphics/GIF/spec-gif89a.txt) · [Bloque II, tema 3, § 4.4](../bloque-02-tecnologia-basica/tema-03.md#44-formatos-de-imagen)."
+    },
+    {
+      "id": 18,
+      "prompt": "¿Cuántos nodos tiene un árbol binario perfecto de altura 4, medida en aristas?",
+      "options": [
+        "15.",
+        "31.",
+        "32.",
+        "16."
+      ],
+      "answer": "B",
+      "explanation": "Una altura de cuatro aristas comprende cinco niveles, contando la raíz. En un árbol binario perfecto suman 1 + 2 + 4 + 8 + 16 = 31 nodos. [Bloque II, tema 3, § 1.7](../bloque-02-tecnologia-basica/tema-03.md#17-árboles)."
+    },
+    {
+      "id": 19,
+      "prompt": "En el grafo no dirigido con AB=4, AC=2, CB=1, BD=3 y CD=7, ¿cuánto pesa un árbol de expansión mínima?",
+      "options": [
+        "7.",
+        "9.",
+        "6.",
+        "10."
+      ],
+      "answer": "C",
+      "explanation": "Kruskal selecciona CB (1), AC (2) y BD (3). Las tres aristas conectan los cuatro vértices sin ciclos y su peso total es 6. [Bloque II, tema 3, § 3.7](../bloque-02-tecnologia-basica/tema-03.md#37-algoritmos-sobre-grafos)."
+    },
+    {
+      "id": 20,
+      "prompt": "En relación con un archivo KMZ, señale la descripción correcta.",
+      "options": [
+        "Un ejecutable de Windows.",
+        "Un formato de audio comprimido sin pérdida.",
+        "Un paquete ZIP con un documento KML y posibles recursos asociados.",
+        "Un índice binario de Shapefile."
+      ],
+      "answer": "C",
+      "explanation": "KMZ empaqueta en ZIP el documento KML y los recursos que necesita, como iconos o imágenes. El paquete permite distribuir juntos esos ficheros asociados. [Google, documentación de archivos KMZ](https://developers.google.com/kml/documentation/kmzarchives) · [Bloque II, tema 3, § 4.9](../bloque-02-tecnologia-basica/tema-03.md#49-formatos-de-información-geográfica)."
+    },
+    {
+      "id": 21,
+      "prompt": "Al recorrer un grafo por niveles con BFS, se necesita una estructura auxiliar para guardar los vértices descubiertos que quedan por visitar. Indique cuál.",
+      "options": [
+        "Pila LIFO.",
+        "Cola FIFO.",
+        "Tabla hash como sustituto de la frontera.",
+        "Montículo máximo."
+      ],
+      "answer": "B",
+      "explanation": "BFS guarda los vértices descubiertos en una cola FIFO. Procesar primero los que se descubrieron antes garantiza que se complete un nivel antes de avanzar al siguiente. [Bloque II, tema 3, § 1.6](../bloque-02-tecnologia-basica/tema-03.md#16-colas-y-bicolas) · [Bloque II, tema 3, § 1.9](../bloque-02-tecnologia-basica/tema-03.md#19-grafos)."
+    },
+    {
+      "id": 22,
+      "prompt": "Una bicola de entrada restringida permite:",
+      "options": [
+        "Insertar por ambos extremos y extraer por uno.",
+        "Insertar y extraer desde el mismo extremo, con el otro cerrado a ambas operaciones.",
+        "Insertar por un extremo y extraer por ambos.",
+        "Extraer por prioridad, independientemente del extremo de inserción."
+      ],
+      "answer": "C",
+      "explanation": "En una bicola de entrada restringida, todos los elementos se insertan por el mismo extremo. Se pueden retirar tanto por ese extremo como por el opuesto. [NIST, deque](https://xlinux.nist.gov/dads/HTML/deque.html) · [Bloque II, tema 3, § 1.6](../bloque-02-tecnologia-basica/tema-03.md#16-colas-y-bicolas)."
+    },
+    {
+      "id": 23,
+      "prompt": "En un árbol B de orden 6, definido como máximo número de hijos, ¿cuántas claves puede contener como máximo un nodo?",
+      "options": [
+        "5.",
+        "3.",
+        "6.",
+        "12."
+      ],
+      "answer": "A",
+      "explanation": "En un nodo de árbol B, las claves separan intervalos correspondientes a sus hijos. Si admite como máximo seis hijos, puede almacenar hasta cinco claves separadoras. [Bloque II, tema 3, § 1.7](../bloque-02-tecnologia-basica/tema-03.md#17-árboles)."
+    },
+    {
+      "id": 24,
+      "prompt": "¿Cuál es la cota temporal ajustada (Θ) de eliminar un nodo conocido de una lista doblemente enlazada, manteniendo las referencias necesarias a sus extremos?",
+      "options": [
+        "Θ(n).",
+        "Θ(1).",
+        "Θ(n log n).",
+        "Θ(log n)."
+      ],
+      "answer": "B",
+      "explanation": "Con el nodo ya localizado, se ajustan las referencias de sus dos vecinos y, si procede, las de cabeza o cola. El número de operaciones es fijo, de modo que el coste es Θ(1). [Bloque II, tema 3, § 1.4](../bloque-02-tecnologia-basica/tema-03.md#14-listas-enlazadas)."
+    },
+    {
+      "id": 25,
+      "prompt": "Señale la afirmación que describe qué especifica un tipo abstracto de datos frente a una estructura de datos concreta.",
+      "options": [
+        "Define la disposición física de los bytes con los que se representa cada elemento.",
+        "Define el comportamiento de las operaciones sin imponer su representación interna.",
+        "Exige una implementación mediante nodos enlazados.",
+        "Es una estructura que carece de operaciones."
+      ],
+      "answer": "B",
+      "explanation": "Un tipo abstracto de datos define las operaciones disponibles y las garantías sobre sus resultados. Una estructura de datos concreta establece cómo se representan y manejan internamente. [Bloque II, tema 3, § 1.1](../bloque-02-tecnologia-basica/tema-03.md#11-concepto-de-tipo-de-dato-y-abstracción)."
+    },
+    {
+      "id": 26,
+      "prompt": "Para justificar la corrección de un bucle se formula un invariante. Señale la afirmación que lo describe.",
+      "options": [
+        "Una magnitud que disminuye en cada iteración y sirve para demostrar la terminación.",
+        "Una condición que decide si se ejecuta otra iteración.",
+        "Una condición que se comprueba al finalizar el bucle.",
+        "Una propiedad que se cumple antes de la primera iteración y se conserva al terminar cada iteración."
+      ],
+      "answer": "D",
+      "explanation": "Un invariante se cumple antes de comenzar el bucle y se conserva al completar cada iteración. Al terminar, se usa junto con la condición de salida para justificar el resultado. [Bloque II, tema 3, § 3.8](../bloque-02-tecnologia-basica/tema-03.md#38-comprobación-de-algoritmos)."
+    },
+    {
+      "id": 27,
+      "prompt": "En el ABB obtenido al insertar 20, 10, 30, 5, 15, 25, ¿cuál es el postorden?",
+      "options": [
+        "5, 10, 15, 20, 25, 30.",
+        "20, 10, 30, 5, 15, 25.",
+        "5, 15, 10, 25, 30, 20.",
+        "20, 10, 5, 15, 30, 25."
+      ],
+      "answer": "C",
+      "explanation": "El postorden visita primero el subárbol izquierdo, luego el derecho y finalmente la raíz. Se recorren [5, 15, 10] y [25, 30], y se añade al final el 20. [Bloque II, tema 3, § 1.7](../bloque-02-tecnologia-basica/tema-03.md#17-árboles)."
+    },
+    {
+      "id": 28,
+      "prompt": "¿Qué extensión identifica habitualmente una presentación OpenDocument?",
+      "options": [
+        ".odg.",
+        ".odt.",
+        ".odp.",
+        ".ods."
+      ],
+      "answer": "C",
+      "explanation": "`.odp` identifica habitualmente una presentación OpenDocument. Corresponde al tipo de documento de presentaciones definido en la familia ODF. [OASIS, especificación OpenDocument](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=office) · [Bloque II, tema 3, § 4.3](../bloque-02-tecnologia-basica/tema-03.md#43-formatos-documentales-y-ofimáticos)."
+    },
+    {
+      "id": 29,
+      "prompt": "Se necesita almacenar registros sin ordenarlos por clave y poder incorporarlos al final. Indique la organización de fichero que responde a ese criterio.",
+      "options": [
+        "KSDS.",
+        "Heap file.",
+        "Secuencial indexada por clave.",
+        "Árbol heap binario."
+      ],
+      "answer": "B",
+      "explanation": "Un heap file almacena registros sin mantener un orden por clave. Puede incorporar registros al final o reutilizar espacio libre según la implementación. [Bloque II, tema 3, § 2.3](../bloque-02-tecnologia-basica/tema-03.md#23-organización-y-modos-de-acceso)."
+    },
+    {
+      "id": 30,
+      "prompt": "¿Cuál es la cota temporal ajustada (Θ) de construir un montículo binario con n elementos mediante el ajuste de abajo arriba?",
+      "options": [
+        "Θ(log n).",
+        "Θ(n).",
+        "Θ(n²).",
+        "Θ(1)."
+      ],
+      "answer": "B",
+      "explanation": "El ajuste de abajo arriba parte de los nodos internos y hunde cada elemento donde corresponda. Hay muchos nodos cerca de las hojas que requieren pocos pasos, de modo que el coste total es lineal. [MIT, construcción lineal de un montículo](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/40d4851e550507ca14dc778b9b2266cc_MIT6_006S20_lec8.pdf#page=6) · [Bloque II, tema 3, § 1.8](../bloque-02-tecnologia-basica/tema-03.md#18-colas-de-prioridad-y-montículos)."
+    },
+    {
+      "id": 31,
+      "prompt": "Un buscador debe recuperar las cadenas que comienzan por un prefijo dado. Entre las siguientes, seleccione la estructura más adecuada.",
+      "options": [
+        "Trie.",
+        "Montículo máximo.",
+        "Pila.",
+        "Tabla hash sin índice adicional."
+      ],
+      "answer": "A",
+      "explanation": "Un trie organiza las cadenas por sus prefijos. Tras seguir los caracteres del prefijo buscado, el subárbol alcanzado contiene las cadenas que lo comparten. [NIST, trie](https://xlinux.nist.gov/dads/HTML/trie.html) · [Bloque II, tema 3, § 1.7](../bloque-02-tecnologia-basica/tema-03.md#17-árboles)."
+    },
+    {
+      "id": 32,
+      "prompt": "Un administrador quiere reunir varios ficheros en un archivo y comprimir después el flujo resultante. ¿Cómo se reparten ese trabajo TAR y GZIP?",
+      "options": [
+        "Ambos son formatos de ejecutables.",
+        "TAR aplica DEFLATE a los datos y GZIP empaqueta su resultado.",
+        "GZIP empaqueta directorios sin compresión; TAR cifra los ficheros.",
+        "TAR empaqueta ficheros; GZIP comprime un flujo de datos."
+      ],
+      "answer": "D",
+      "explanation": "TAR reúne archivos y metadatos en un único flujo. GZIP comprime ese flujo, por lo que la combinación permite distribuir varios ficheros en un archivo `.tar.gz`. [GNU, manual de TAR](https://www.gnu.org/software/tar/manual/) · [Bloque II, tema 3, § 4.6](../bloque-02-tecnologia-basica/tema-03.md#46-compresión-y-empaquetado)."
+    },
+    {
+      "id": 33,
+      "prompt": "Una matriz de 4 filas y 6 columnas se almacena por filas, sin relleno, con índices desde cero y elementos de 4 bytes. ¿Qué desplazamiento tiene A[2,3]?",
+      "options": [
+        "56 bytes.",
+        "44 bytes.",
+        "72 bytes.",
+        "60 bytes."
+      ],
+      "answer": "D",
+      "explanation": "En el almacenamiento por filas, antes de A[2,3] hay dos filas de seis elementos y tres elementos de su propia fila. El desplazamiento es (2 × 6 + 3) × 4 = 60 bytes. [Bloque II, tema 3, § 1.3](../bloque-02-tecnologia-basica/tema-03.md#13-vectores-matrices-y-registros)."
+    },
+    {
+      "id": 34,
+      "prompt": "Para obtener un árbol de expansión mínima se examinan las aristas de menor a mayor peso y se descartan las que cerrarían un ciclo. El algoritmo aplicado es:",
+      "options": [
+        "Dijkstra.",
+        "Bellman-Ford.",
+        "Kruskal.",
+        "Ford-Fulkerson."
+      ],
+      "answer": "C",
+      "explanation": "Kruskal considera las aristas en orden creciente de peso. Añade una arista cuando conecta dos componentes distintos, con lo que evita los ciclos. [NIST, algoritmo de Kruskal](https://xlinux.nist.gov/dads/HTML/kruskalsalgo.html) · [Bloque II, tema 3, § 3.7](../bloque-02-tecnologia-basica/tema-03.md#37-algoritmos-sobre-grafos)."
+    },
+    {
+      "id": 35,
+      "prompt": "¿Qué caracteriza un índice secundario?",
+      "options": [
+        "Contiene una entrada que apunta al comienzo del fichero.",
+        "Indexa la clave de la que depende el orden de los registros.",
+        "Proporciona acceso por una clave distinta del orden principal del fichero.",
+        "Sustituye físicamente todos los registros del fichero."
+      ],
+      "answer": "C",
+      "explanation": "Un índice secundario ofrece una vía de acceso por un criterio distinto del que organiza el fichero. Sus entradas localizan los registros o bloques a partir de esa otra clave. [Bloque II, tema 3, § 2.3](../bloque-02-tecnologia-basica/tema-03.md#23-organización-y-modos-de-acceso)."
+    },
+    {
+      "id": 36,
+      "prompt": "Un algoritmo debe visitar los vértices alcanzables desde un origen en orden de distancia, medida en número de aristas. El grafo no está ponderado. ¿Qué método debe usar?",
+      "options": [
+        "Ordenación topológica.",
+        "Recorrido en anchura (BFS).",
+        "Recorrido en profundidad (DFS).",
+        "Recorrido inorden."
+      ],
+      "answer": "B",
+      "explanation": "En un grafo sin pesos, BFS visita primero los vértices a una arista del origen y después los de niveles sucesivos. El primer descubrimiento corresponde a una distancia mínima en número de aristas. [NIST, búsqueda en anchura](https://xlinux.nist.gov/dads/HTML/breadthfirst.html) · [Bloque II, tema 3, § 1.9](../bloque-02-tecnologia-basica/tema-03.md#19-grafos) · [Bloque II, tema 3, § 3.7](../bloque-02-tecnologia-basica/tema-03.md#37-algoritmos-sobre-grafos)."
+    },
+    {
+      "id": 37,
+      "prompt": "Una búsqueda binaria iterativa sobre [2, 5, 9, 14, 18, 21, 29] busca 21, tomando el punto medio inferior. ¿Qué valores compara sucesivamente?",
+      "options": [
+        "14, 21.",
+        "18, 21.",
+        "14, 18, 21.",
+        "9, 21."
+      ],
+      "answer": "A",
+      "explanation": "La primera posición media del vector es el índice 3, con valor 14. La búsqueda continúa entre los índices 4 y 6 y compara su elemento central, 21, que coincide. [Bloque II, tema 3, § 3.4](../bloque-02-tecnologia-basica/tema-03.md#34-algoritmos-de-búsqueda)."
+    },
+    {
+      "id": 38,
+      "prompt": "Un árbol binario de búsqueda vacío recibe en este orden las claves 20, 10, 30, 5, 15 y 12. ¿En qué orden se visitan sus claves en preorden?",
+      "options": [
+        "20, 10, 30, 5, 15, 12.",
+        "5, 12, 15, 10, 30, 20.",
+        "20, 10, 5, 15, 12, 30.",
+        "5, 10, 12, 15, 20, 30."
+      ],
+      "answer": "C",
+      "explanation": "En preorden se visita la raíz antes del subárbol izquierdo y del derecho. La clave 12 queda como hija izquierda de 15, por lo que la secuencia es 20, 10, 5, 15, 12 y 30. [Bloque II, tema 3, § 1.7](../bloque-02-tecnologia-basica/tema-03.md#17-árboles)."
+    },
+    {
+      "id": 39,
+      "prompt": "¿Qué combinación de algoritmos caracteriza a DEFLATE?",
+      "options": [
+        "LZW y RSA.",
+        "LZ77 y Huffman.",
+        "RLE y SHA-256.",
+        "AES y CRC-32."
+      ],
+      "answer": "B",
+      "explanation": "DEFLATE representa repeticiones mediante referencias de tipo LZ77. Esas referencias y los símbolos literales se codifican con Huffman. [RFC 1951, DEFLATE](https://www.rfc-editor.org/rfc/rfc1951) · [Bloque II, tema 3, § 4.6](../bloque-02-tecnologia-basica/tema-03.md#46-compresión-y-empaquetado)."
+    },
+    {
+      "id": 40,
+      "prompt": "Identifique el formato vectorial cuya representación se basa en XML.",
+      "options": [
+        "PNG.",
+        "SVG.",
+        "JPEG.",
+        "GIF."
+      ],
+      "answer": "B",
+      "explanation": "SVG describe formas, texto y otras propiedades gráficas mediante elementos XML. Las formas se representan como geometría escalable. [W3C, SVG 2](https://www.w3.org/TR/SVG2/) · [Bloque II, tema 3, § 4.4](../bloque-02-tecnologia-basica/tema-03.md#44-formatos-de-imagen)."
+    },
+    {
+      "id": 41,
+      "prompt": "¿Cuál de los siguientes es un contenedor multimedia y no un códec de vídeo?",
+      "options": [
+        "Matroska (MKV).",
+        "AV1.",
+        "H.264.",
+        "VP9."
+      ],
+      "answer": "A",
+      "explanation": "Matroska es un contenedor que puede reunir pistas de vídeo, audio y subtítulos, junto con metadatos. Cada pista utiliza su propio formato o códec. [RFC 9559, Matroska Media Container](https://www.rfc-editor.org/rfc/rfc9559) · [Bloque II, tema 3, § 4.5](../bloque-02-tecnologia-basica/tema-03.md#45-formatos-de-audio-y-vídeo)."
+    },
+    {
+      "id": 42,
+      "prompt": "En un índice disperso con claves iniciales de bloque 100, 200 y 300, ¿qué bloque debe examinarse para buscar la clave 275?",
+      "options": [
+        "El asociado a 100.",
+        "El asociado a 200.",
+        "El asociado a 300.",
+        "Ninguno, por no existir la clave exacta en el índice."
+      ],
+      "answer": "B",
+      "explanation": "Un índice disperso con claves mínimas de bloque permite buscar hacia atrás el mayor límite inferior que no supera la clave solicitada. Para 275, ese límite es 200; el bloque siguiente empieza en 300. [Bloque II, tema 3, § 2.3](../bloque-02-tecnologia-basica/tema-03.md#23-organización-y-modos-de-acceso)."
+    },
+    {
+      "id": 43,
+      "prompt": "Un fichero tiene la firma hexadecimal 89 50 4E 47 0D 0A 1A 0A. ¿Qué formato indica esa firma?",
+      "options": [
+        "ZIP.",
+        "JPEG.",
+        "PNG.",
+        "GIF."
+      ],
+      "answer": "C",
+      "explanation": "Los ocho octetos 89 50 4E 47 0D 0A 1A 0A constituyen la firma que identifica el comienzo de un fichero PNG. [W3C, especificación PNG](https://www.w3.org/TR/png/) · [Bloque II, tema 3, § 4.1](../bloque-02-tecnologia-basica/tema-03.md#41-concepto-identificación-y-codificación) · [Bloque II, tema 3, § 4.4](../bloque-02-tecnologia-basica/tema-03.md#44-formatos-de-imagen)."
+    },
+    {
+      "id": 44,
+      "prompt": "En una tabla hash de tamaño 11 con h(k)=k módulo 11, se insertan 14, 25 y 36 mediante sondeo lineal sin borrados. ¿Dónde queda 36?",
+      "options": [
+        "6.",
+        "3.",
+        "5.",
+        "4."
+      ],
+      "answer": "C",
+      "explanation": "Las tres claves dan resto 3 módulo 11. El sondeo sitúa 14 en 3 y 25 en 4; al encontrar ambas ocupadas, 36 queda en la posición 5. [Bloque II, tema 3, § 1.10](../bloque-02-tecnologia-basica/tema-03.md#110-conjuntos-diccionarios-y-tablas-hash)."
+    },
+    {
+      "id": 45,
+      "prompt": "¿Cuál es el máximo número de comparaciones con elementos en una búsqueda binaria convencional sobre un vector ordenado de 31 elementos, considerando una comparación de tres vías por iteración?",
+      "options": [
+        "5.",
+        "6.",
+        "31.",
+        "4."
+      ],
+      "answer": "A",
+      "explanation": "Después de cada comparación de tres vías se conserva, como máximo, una mitad del intervalo restante. Con 31 elementos, el camino más largo examina intervalos de 31, 15, 7, 3 y 1: cinco comparaciones. [Bloque II, tema 3, § 3.4](../bloque-02-tecnologia-basica/tema-03.md#34-algoritmos-de-búsqueda)."
+    },
+    {
+      "id": 46,
+      "prompt": "Un índice debe permitir localizar el primer expediente con una fecha dada y continuar recorriendo las entradas hasta otra fecha. Seleccione la característica de los árboles B+ que favorece esa consulta.",
+      "options": [
+        "Los datos están en la raíz y las hojas contienen las claves separadoras.",
+        "Las hojas suelen estar enlazadas y contienen las entradas de datos o sus referencias.",
+        "Las hojas se sitúan a profundidades diferentes.",
+        "Los nodos se organizan por orden de inserción sin claves."
+      ],
+      "answer": "B",
+      "explanation": "En un árbol B+ se baja por los nodos internos hasta la primera hoja pertinente. Las hojas enlazadas permiten continuar en orden de clave y recorrer el intervalo de datos o referencias sin repetir la bajada por cada entrada. [Bloque II, tema 3, § 1.7](../bloque-02-tecnologia-basica/tema-03.md#17-árboles) · [Bloque II, tema 3, § 2.3](../bloque-02-tecnologia-basica/tema-03.md#23-organización-y-modos-de-acceso)."
+    },
+    {
+      "id": 47,
+      "prompt": "Un fichero debe ordenarse, pero su tamaño impide cargarlo completo en memoria. Señale la estrategia de ordenación externa adecuada.",
+      "options": [
+        "Aplicar búsqueda binaria sin ordenar.",
+        "Generar tramos ordenados y fusionarlos secuencialmente.",
+        "Utilizar una pila de tamaño fijo sin almacenamiento externo.",
+        "Aplicar selección directa tras cargar el fichero completo en RAM."
+      ],
+      "answer": "B",
+      "explanation": "La ordenación externa por mezcla carga partes que caben en memoria y crea tramos ordenados. Posteriormente fusiona esos tramos leyendo sus datos de manera secuencial. [NIST, ordenación externa](https://xlinux.nist.gov/dads/HTML/externalsort.html) · [Bloque II, tema 3, § 3.5](../bloque-02-tecnologia-basica/tema-03.md#35-algoritmos-de-ordenación)."
+    },
+    {
+      "id": 48,
+      "prompt": "Un AVL vacío recibe las claves 50, 30 y 40 en ese orden. ¿Qué operación restaura el equilibrio?",
+      "options": [
+        "Rotación izquierda en 30 y después derecha en 50.",
+        "Rotación derecha simple en 50.",
+        "Rotación derecha en 30 y después izquierda en 50.",
+        "Rotación izquierda simple en 50."
+      ],
+      "answer": "A",
+      "explanation": "El 40 se inserta en la rama derecha del hijo izquierdo de 50. El caso izquierda-derecha se corrige girando primero a la izquierda en 30 y luego a la derecha en 50, con 40 como nueva raíz. [Bloque II, tema 3, § 1.7](../bloque-02-tecnologia-basica/tema-03.md#17-árboles)."
+    },
+    {
+      "id": 49,
+      "prompt": "Un fichero tiene una cabecera de 128 bytes y registros fijos de 80 bytes numerados desde cero. ¿Dónde comienza el registro 9?",
+      "options": [
+        "800 bytes.",
+        "720 bytes.",
+        "928 bytes.",
+        "848 bytes."
+      ],
+      "answer": "D",
+      "explanation": "El índice 9 indica que hay nueve registros completos antes del solicitado. Sumando la cabecera se obtiene 128 + 9 × 80 = 848 bytes desde el inicio del fichero. [Bloque II, tema 3, § 2.2](../bloque-02-tecnologia-basica/tema-03.md#22-registros-claves-y-bloqueo)."
+    },
+    {
+      "id": 50,
+      "prompt": "Para obtener de menor a mayor las claves distintas de un árbol binario de búsqueda, debe utilizarse el recorrido:",
+      "options": [
+        "Inorden.",
+        "Postorden.",
+        "Por niveles.",
+        "Preorden."
+      ],
+      "answer": "A",
+      "explanation": "El inorden visita primero el subárbol izquierdo, luego la raíz y después el derecho. En un ABB con claves distintas, ese orden coincide con el de menor a mayor. [Bloque II, tema 3, § 1.7](../bloque-02-tecnologia-basica/tema-03.md#17-árboles) · [Bloque II, tema 3, § 3.4](../bloque-02-tecnologia-basica/tema-03.md#34-algoritmos-de-búsqueda)."
+    },
+    {
+      "id": 51,
+      "prompt": "Se dispone de un fichero que resuelve búsquedas por igualdad mediante dispersión, pero ahora se necesita consultar rangos de claves ordenadas. Frente a un índice B+, indique la limitación relevante de esa organización.",
+      "options": [
+        "Las búsquedas por igualdad requieren leer todo el fichero en orden.",
+        "Impide almacenar registros de longitud fija.",
+        "No permite búsquedas por igualdad.",
+        "No favorece consultas por intervalo de claves."
+      ],
+      "answer": "D",
+      "explanation": "La dispersión agrupa las claves por el resultado de la función hash. Las claves cercanas pueden quedar separadas y una consulta por intervalo resulta más directa en una estructura que conserva el orden. [Bloque II, tema 3, § 1.10](../bloque-02-tecnologia-basica/tema-03.md#110-conjuntos-diccionarios-y-tablas-hash) · [Bloque II, tema 3, § 2.3](../bloque-02-tecnologia-basica/tema-03.md#23-organización-y-modos-de-acceso)."
+    },
+    {
+      "id": 52,
+      "prompt": "¿Qué organización resulta adecuada para recorrer masivamente registros ordenados por clave sin mantener un índice adicional?",
+      "options": [
+        "Relativa con posiciones aleatorias.",
+        "Secuencial ordenada.",
+        "Montón sin orden.",
+        "Por dispersión sin orden."
+      ],
+      "answer": "B",
+      "explanation": "Un fichero secuencial ordenado guarda los registros en el orden de su clave principal. Basta leerlos uno tras otro para producir el recorrido solicitado. [Bloque II, tema 3, § 2.3](../bloque-02-tecnologia-basica/tema-03.md#23-organización-y-modos-de-acceso)."
+    },
+    {
+      "id": 53,
+      "prompt": "Aplique el primer paso de selección directa ascendente a `[8, 4, 6, 2, 5]`, intercambiando el mínimo con la primera posición. Seleccione el estado resultante.",
+      "options": [
+        "[4, 8, 6, 2, 5].",
+        "[4, 6, 2, 5, 8].",
+        "[2, 8, 4, 6, 5].",
+        "[2, 4, 6, 8, 5]."
+      ],
+      "answer": "D",
+      "explanation": "El mínimo del vector inicial es 2, situado en el índice 3. Al intercambiar ese elemento con el 8 de la primera posición, el vector queda [2, 4, 6, 8, 5]. [Bloque II, tema 3, § 3.5](../bloque-02-tecnologia-basica/tema-03.md#35-algoritmos-de-ordenación)."
+    },
+    {
+      "id": 54,
+      "prompt": "¿Qué extensión corresponde a una plantilla de hoja de cálculo Excel habilitada para macros?",
+      "options": [
+        ".xlsb.",
+        ".xltm.",
+        ".xlsx.",
+        ".xltx."
+      ],
+      "answer": "B",
+      "explanation": "`.xltm` es el formato de plantilla de Excel habilitada para macros. El formato habitual de libro habilitado para macros utiliza `.xlsm`. [Microsoft Learn, formatos de Office](https://learn.microsoft.com/en-us/office/compatibility/office-file-format-reference) · [Bloque II, tema 3, § 4.3](../bloque-02-tecnologia-basica/tema-03.md#43-formatos-documentales-y-ofimáticos)."
+    },
+    {
+      "id": 55,
+      "prompt": "Antes de realizar una búsqueda binaria convencional sobre un vector, indique la condición que debe cumplir el vector.",
+      "options": [
+        "Que esté ordenado según el criterio de comparación.",
+        "Que todas las claves sean números enteros positivos.",
+        "Que el número de elementos sea potencia de dos.",
+        "Que no contenga elementos duplicados."
+      ],
+      "answer": "A",
+      "explanation": "El vector debe estar ordenado según el mismo criterio usado para comparar la clave buscada. Solo así una comparación puede descartar con seguridad una mitad del intervalo. [NIST, búsqueda binaria](https://xlinux.nist.gov/dads/HTML/binarySearch.html) · [Bloque II, tema 3, § 3.4](../bloque-02-tecnologia-basica/tema-03.md#34-algoritmos-de-búsqueda)."
+    },
+    {
+      "id": 56,
+      "prompt": "¿Qué método histórico utiliza áreas de desbordamiento y puede requerir reorganización periódica tras inserciones?",
+      "options": [
+        "SANE.",
+        "LDS.",
+        "FIFO.",
+        "ISAM."
+      ],
+      "answer": "D",
+      "explanation": "ISAM utiliza acceso secuencial indexado y áreas de desbordamiento para atender inserciones que no caben en el área principal. La acumulación de desbordamientos puede justificar una reorganización del fichero. [Bloque II, tema 3, § 2.3](../bloque-02-tecnologia-basica/tema-03.md#23-organización-y-modos-de-acceso)."
+    },
+    {
+      "id": 57,
+      "prompt": "¿Cuál de los siguientes textos es JSON válido conforme a RFC 8259?",
+      "options": [
+        "`{\"id\":1,\"activo\":true}`",
+        "`{\"id\":1,\"activo\":True}`",
+        "`{'id':1,'activo':true}`",
+        "`{\"id\":1,\"activo\":true,}`"
+      ],
+      "answer": "A",
+      "explanation": "El objeto emplea comillas dobles para los nombres de sus miembros, separa los pares con coma y usa `true` en minúsculas como literal booleano. Es una representación JSON válida. [RFC 8259, JSON](https://www.rfc-editor.org/rfc/rfc8259) · [Bloque II, tema 3, § 4.2](../bloque-02-tecnologia-basica/tema-03.md#42-formatos-de-texto-y-datos-estructurados)."
+    },
+    {
+      "id": 58,
+      "prompt": "¿Qué significa que una organización de registros sea spanned?",
+      "options": [
+        "Los registros deben almacenarse en orden de clave.",
+        "Cada bloque admite una sola clave de búsqueda.",
+        "Un registro puede ocupar partes de varios bloques.",
+        "Cada registro debe ocupar exactamente un bloque."
+      ],
+      "answer": "C",
+      "explanation": "Un registro spanned puede comenzar en un bloque y continuar en otro. La implementación conserva la información necesaria para reconstruir sus fragmentos. [Bloque II, tema 3, § 2.2](../bloque-02-tecnologia-basica/tema-03.md#22-registros-claves-y-bloqueo)."
+    },
+    {
+      "id": 59,
+      "prompt": "En cuanto al funcionamiento de Shell sort, señale la afirmación correcta.",
+      "options": [
+        "Distribuye claves mediante una función hash.",
+        "Divide los datos en mitades y las fusiona una vez ordenadas.",
+        "Selecciona pivotes aleatorios recursivamente.",
+        "Realiza inserciones en subsecuencias separadas por incrementos decrecientes."
+      ],
+      "answer": "D",
+      "explanation": "Shell sort realiza inserción dentro de subsecuencias cuyos elementos están separados por un salto. El salto disminuye hasta uno, cuando se completa una inserción ordinaria sobre el conjunto. [NIST, Shell sort](https://xlinux.nist.gov/dads/HTML/shellsort.html) · [Bloque II, tema 3, § 3.5](../bloque-02-tecnologia-basica/tema-03.md#35-algoritmos-de-ordenación)."
+    },
+    {
+      "id": 60,
+      "prompt": "Según RFC 4180, ¿cómo se escribe un único campo CSV que contiene el texto `Madrid, \"España\"`, con la coma y las comillas tal como aparecen?",
+      "options": [
+        "`Madrid, \"\"España\"\"`",
+        "`\"Madrid, \"\"España\"\"\"`",
+        "`\"Madrid, \"España\"\"`",
+        "`'Madrid, \"España\"'`"
+      ],
+      "answer": "B",
+      "explanation": "El campo contiene una coma, así que se encierra completo entre comillas dobles. Cada comilla del texto se duplica y se obtiene `\"Madrid, \"\"España\"\"\"`. [RFC 4180, reglas de CSV](https://www.rfc-editor.org/rfc/rfc4180) · [Bloque II, tema 3, § 4.2](../bloque-02-tecnologia-basica/tema-03.md#42-formatos-de-texto-y-datos-estructurados)."
+    },
+    {
+      "id": 61,
+      "prompt": "Se elimina una clave de un ABB sustituyéndola por su sucesor inorden. Si el nodo tiene dos hijos, ¿qué clave se selecciona?",
+      "options": [
+        "La mínima del subárbol derecho.",
+        "La raíz del árbol.",
+        "La máxima del subárbol derecho.",
+        "La mínima del subárbol izquierdo."
+      ],
+      "answer": "A",
+      "explanation": "El sucesor inorden de un nodo con dos hijos es la primera clave mayor del ABB. Se encuentra siguiendo la rama derecha y después bajando a la izquierda hasta su mínimo. [Bloque II, tema 3, § 1.7](../bloque-02-tecnologia-basica/tema-03.md#17-árboles)."
+    },
+    {
+      "id": 62,
+      "prompt": "Un vector comienza en la dirección 2000, sus índices empiezan en 0 y cada elemento ocupa 8 bytes. ¿Dónde comienza el elemento de índice 7?",
+      "options": [
+        "2048.",
+        "2007.",
+        "2064.",
+        "2056."
+      ],
+      "answer": "D",
+      "explanation": "Con índices desde cero, se acumulan siete elementos previos de ocho bytes. La dirección del elemento es 2000 + 7 × 8 = 2056. [Bloque II, tema 3, § 1.3](../bloque-02-tecnologia-basica/tema-03.md#13-vectores-matrices-y-registros)."
+    },
+    {
+      "id": 63,
+      "prompt": "¿Qué algoritmo de ordenación convencional sobre vectores tarda Θ(n) al recibir n claves distintas ya ordenadas de menor a mayor?",
+      "options": [
+        "Inserción directa.",
+        "Selección directa clásica.",
+        "Heapsort clásico.",
+        "Merge sort clásico sin optimización."
+      ],
+      "answer": "A",
+      "explanation": "En un vector ascendente, cada clave nueva ya está después de su predecesora. La inserción directa comprueba el límite ordenado sin desplazar elementos, de modo que tarda Θ(n). [Bloque II, tema 3, § 3.5](../bloque-02-tecnologia-basica/tema-03.md#35-algoritmos-de-ordenación)."
+    },
+    {
+      "id": 64,
+      "prompt": "En un min-heap representado por un vector con índices desde cero, ¿qué índices tienen los hijos del nodo de índice 4, si existen?",
+      "options": [
+        "9 y 10.",
+        "8 y 9.",
+        "2 y 3.",
+        "10 y 11."
+      ],
+      "answer": "A",
+      "explanation": "Con índices desde cero, los hijos de la posición i están en 2i + 1 y 2i + 2, si existen. Con i = 4 corresponden a las posiciones 9 y 10. [Bloque II, tema 3, § 1.8](../bloque-02-tecnologia-basica/tema-03.md#18-colas-de-prioridad-y-montículos)."
+    },
+    {
+      "id": 65,
+      "prompt": "¿Cuál es el factor de carga de una tabla hash con 60 entradas y 80 posiciones?",
+      "options": [
+        "0,75.",
+        "0,60.",
+        "0,25.",
+        "1,33."
+      ],
+      "answer": "A",
+      "explanation": "El factor de carga divide el número de entradas entre el número de posiciones de la tabla. Para 60 entradas y 80 posiciones vale 60 ÷ 80 = 0,75. [Bloque II, tema 3, § 1.10](../bloque-02-tecnologia-basica/tema-03.md#110-conjuntos-diccionarios-y-tablas-hash)."
+    },
+    {
+      "id": 66,
+      "prompt": "En memoria, los elementos de una matriz se almacenan columna a columna, sin huecos. La matriz tiene 4 filas, 6 columnas y valores de 4 bytes, con índices desde cero. ¿A cuántos bytes de la base se encuentra A[2,3]?",
+      "options": [
+        "48 bytes.",
+        "64 bytes.",
+        "56 bytes.",
+        "60 bytes."
+      ],
+      "answer": "C",
+      "explanation": "Por columnas se recorren primero tres columnas completas de cuatro filas y después dos posiciones de la columna elegida. El desplazamiento es (3 × 4 + 2) × 4 = 56 bytes. [Bloque II, tema 3, § 1.3](../bloque-02-tecnologia-basica/tema-03.md#13-vectores-matrices-y-registros)."
+    },
+    {
+      "id": 67,
+      "prompt": "Indique la notación que expresa una cota asintótica ajustada, tanto superior como inferior.",
+      "options": [
+        "O.",
+        "Ω.",
+        "Θ.",
+        "o."
+      ],
+      "answer": "C",
+      "explanation": "Θ expresa una cota ajustada: a partir de cierto tamaño, la función queda acotada por debajo y por encima mediante múltiplos positivos de la misma función de referencia. [Bloque II, tema 3, § 3.3](../bloque-02-tecnologia-basica/tema-03.md#33-complejidad-y-eficiencia)."
+    },
+    {
+      "id": 68,
+      "prompt": "¿Qué extensión corresponde al índice de geometrías del conjunto básico Shapefile?",
+      "options": [
+        ".kml.",
+        ".dbf.",
+        ".shp.",
+        ".shx."
+      ],
+      "answer": "D",
+      "explanation": "`.shx` almacena el índice que localiza los registros de geometría del fichero `.shp`. Los atributos tabulares del conjunto básico se conservan en `.dbf`. [Esri, descripción técnica de Shapefile](https://www.esri.com/library/whitepapers/pdfs/shapefile.pdf) · [Bloque II, tema 3, § 4.9](../bloque-02-tecnologia-basica/tema-03.md#49-formatos-de-información-geográfica)."
+    },
+    {
+      "id": 69,
+      "prompt": "Señale la afirmación INCORRECTA sobre árboles rojo-negro:",
+      "options": [
+        "Las hojas externas NIL se consideran de color negro.",
+        "Su altura está acotada por un orden logarítmico.",
+        "Los hijos de un nodo rojo son de color negro.",
+        "La altura de sus subárboles difiere a lo sumo en uno en cada nodo."
+      ],
+      "answer": "D",
+      "explanation": "Los rojo-negro controlan su altura mediante reglas de color y un mismo recuento de nodos negros en los caminos correspondientes. La exigencia de un factor de equilibrio por nodo en {−1, 0, 1} caracteriza a los AVL. [NIST, árbol rojo-negro](https://xlinux.nist.gov/dads/HTML/redblack.html) · [Bloque II, tema 3, § 1.7](../bloque-02-tecnologia-basica/tema-03.md#17-árboles)."
+    },
+    {
+      "id": 70,
+      "prompt": "En una inserción en un árbol AVL se recalculan los factores de equilibrio de los antecesores del nodo insertado. Tomando altura izquierda menos altura derecha, la condición que debe restablecerse en cada nodo es:",
+      "options": [
+        "Las dos alturas deben coincidir en cada nodo.",
+        "El factor puede alcanzar ±2 sin reequilibrar.",
+        "El factor coincide con la profundidad del nodo.",
+        "El factor pertenece a {−1, 0, 1}."
+      ],
+      "answer": "D",
+      "explanation": "En un AVL, las alturas de los subárboles izquierdo y derecho difieren como máximo en uno. Al restar derecha de izquierda, los únicos factores permitidos son −1, 0 y 1. [NIST, árbol AVL](https://xlinux.nist.gov/dads/HTML/avltree.html) · [Bloque II, tema 3, § 1.7](../bloque-02-tecnologia-basica/tema-03.md#17-árboles)."
+    },
+    {
+      "id": 71,
+      "prompt": "En un fichero de registros de longitud variable se quiere ir directamente al registro 500 por su número de orden. ¿Qué estructura auxiliar permite localizar su comienzo sin leer los 499 anteriores?",
+      "options": [
+        "Una tabla con el tipo de cada campo del formato de registro.",
+        "Una tabla con el desplazamiento de inicio de cada registro.",
+        "Una cabecera con la longitud media de los registros.",
+        "Una cabecera con el tamaño máximo reservado por campo."
+      ],
+      "answer": "B",
+      "explanation": "Las longitudes variables impiden calcular el comienzo con un salto fijo. Una tabla de desplazamientos permite acceder al registro por su posición. [Bloque II, tema 3, § 2.2](../bloque-02-tecnologia-basica/tema-03.md#22-registros-claves-y-bloqueo)."
+    },
+    {
+      "id": 72,
+      "prompt": "En bloques de 4096 bytes sin metadatos se guardan registros de 120 bytes que no pueden partirse entre bloques. ¿Cuántos registros completos caben en cada bloque?",
+      "options": [
+        "35.",
+        "34.",
+        "32.",
+        "36."
+      ],
+      "answer": "B",
+      "explanation": "34 registros ocupan 34 × 120 = 4080 bytes y dejan 16 libres. Un registro más superaría los 4096 bytes y el enunciado prohíbe partirlo. [Bloque II, tema 3, § 2.2](../bloque-02-tecnologia-basica/tema-03.md#22-registros-claves-y-bloqueo)."
+    },
+    {
+      "id": 73,
+      "prompt": "¿Qué técnica evita recalcular subproblemas almacenando sus resultados, cuando se cumplen las propiedades pertinentes?",
+      "options": [
+        "Ordenación por selección.",
+        "Backtracking sin memoria.",
+        "Programación dinámica con memoización.",
+        "Fuerza bruta sin almacenamiento."
+      ],
+      "answer": "C",
+      "explanation": "La memoización guarda el resultado de cada subproblema resuelto y lo reutiliza cuando el subproblema reaparece. Es útil en programación dinámica cuando hay subproblemas solapados. [Bloque II, tema 3, § 3.6](../bloque-02-tecnologia-basica/tema-03.md#36-estrategias-de-diseño-de-algoritmos)."
+    },
+    {
+      "id": 74,
+      "prompt": "Un bucle exterior recorre i de 1 a n y el interior j de 1 a i. ¿Cuántas veces se ejecuta su cuerpo interior?",
+      "options": [
+        "n² exactamente.",
+        "2n.",
+        "n(n−1)/2.",
+        "n(n+1)/2."
+      ],
+      "answer": "D",
+      "explanation": "Para cada valor fijo de i, el cuerpo interior se ejecuta i veces. El total es la suma 1 + 2 + … + n = n(n+1)/2. [Bloque II, tema 3, § 3.3](../bloque-02-tecnologia-basica/tema-03.md#33-complejidad-y-eficiencia)."
+    },
+    {
+      "id": 75,
+      "prompt": "Se guardan 1024 registros de 120 bytes en bloques de 4096 bytes sin metadatos. Los registros pueden continuar en el bloque siguiente sin dejar huecos entre ellos. ¿Cuántos bloques hacen falta?",
+      "options": [
+        "30.",
+        "29.",
+        "32.",
+        "31."
+      ],
+      "answer": "A",
+      "explanation": "Los registros ocupan 122 880 bytes, que llenan exactamente treinta bloques de 4096 bytes. Si se exigiera mantener cada registro entero en un bloque, cabrían 34 por bloque y harían falta 31 bloques. [Bloque II, tema 3, § 2.2](../bloque-02-tecnologia-basica/tema-03.md#22-registros-claves-y-bloqueo)."
+    },
+    {
+      "id": 76,
+      "prompt": "Un algoritmo de ordenación divide la entrada en particiones y puede tardar un tiempo cuadrático si estas son reiteradamente muy desequilibradas. Identifíquelo.",
+      "options": [
+        "Counting sort con rango fijo.",
+        "Merge sort.",
+        "Quicksort.",
+        "Heapsort."
+      ],
+      "answer": "C",
+      "explanation": "Quicksort particiona alrededor de un pivote y ordena las particiones resultantes. Si se separa reiteradamente un solo elemento del resto, los tamaños recorridos suman trabajo cuadrático. [NIST, Quicksort](https://xlinux.nist.gov/dads/HTML/quicksort.html) · [Bloque II, tema 3, § 3.5](../bloque-02-tecnologia-basica/tema-03.md#35-algoritmos-de-ordenación)."
+    },
+    {
+      "id": 77,
+      "prompt": "Un árbol enraizado no vacío tiene 43 nodos. ¿Cuántas aristas tiene?",
+      "options": [
+        "42.",
+        "86.",
+        "44.",
+        "43."
+      ],
+      "answer": "A",
+      "explanation": "En un árbol enraizado cada nodo distinto de la raíz tiene exactamente una arista que lo une a su padre. Para 43 nodos, eso da 42 aristas. [Bloque II, tema 3, § 1.7](../bloque-02-tecnologia-basica/tema-03.md#17-árboles) · [Bloque II, tema 3, § 1.9](../bloque-02-tecnologia-basica/tema-03.md#19-grafos)."
+    },
+    {
+      "id": 78,
+      "prompt": "Una variable comienza en 1 y se duplica mientras sea menor que n. ¿Cuál es la complejidad temporal ajustada, con operaciones de coste constante?",
+      "options": [
+        "Θ(n).",
+        "Θ(log n).",
+        "Θ(n log n).",
+        "Θ(n²)."
+      ],
+      "answer": "B",
+      "explanation": "Tras k duplicaciones, la variable vale 2 elevado a k. El bucle termina al alcanzar n y, por tanto, el número de iteraciones crece como Θ(log n). [Bloque II, tema 3, § 3.3](../bloque-02-tecnologia-basica/tema-03.md#33-complejidad-y-eficiencia)."
+    },
+    {
+      "id": 79,
+      "prompt": "Una pasada completa de burbuja ascendente de izquierda a derecha sobre [6, 2, 5, 1] deja el vector:",
+      "options": [
+        "[2, 6, 1, 5].",
+        "[1, 6, 2, 5].",
+        "[2, 5, 1, 6].",
+        "[1, 2, 5, 6]."
+      ],
+      "answer": "C",
+      "explanation": "Se intercambia 6 con 2, después con 5 y finalmente con 1. La pasada deja [2, 5, 1, 6], con el mayor valor al final. [Bloque II, tema 3, § 3.5](../bloque-02-tecnologia-basica/tema-03.md#35-algoritmos-de-ordenación)."
+    },
+    {
+      "id": 80,
+      "prompt": "Una versión de counting sort inicializa un vector de recuentos de k posiciones y ordena n elementos cuyas claves pertenecen a ese rango. ¿Cuál es la cota temporal ajustada (Θ) del algoritmo habitual?",
+      "options": [
+        "Θ(k²).",
+        "Θ(n log k).",
+        "Θ(nk).",
+        "Θ(n + k)."
+      ],
+      "answer": "D",
+      "explanation": "Counting sort inicializa y recorre el vector de recuentos de k posiciones. También recorre los n elementos para contar y construir la salida, con un coste ajustado Θ(n + k). [NIST, counting sort](https://xlinux.nist.gov/dads/HTML/countingsort.html) · [Bloque II, tema 3, § 3.5](../bloque-02-tecnologia-basica/tema-03.md#35-algoritmos-de-ordenación)."
+    },
+    {
+      "id": 81,
+      "prompt": "Dados el preorden [8, 3, 5, 12] y el inorden [3, 5, 8, 12], ¿qué nodo es el hijo derecho de 3?",
+      "options": [
+        "5.",
+        "No tiene hijo derecho.",
+        "12.",
+        "8."
+      ],
+      "answer": "A",
+      "explanation": "El preorden identifica a 8 como raíz y el inorden sitúa [3, 5] en su subárbol izquierdo. Dentro de ese tramo, 3 es la raíz y 5 aparece después, por lo que es su hijo derecho. [Bloque II, tema 3, § 1.7](../bloque-02-tecnologia-basica/tema-03.md#17-árboles)."
+    },
+    {
+      "id": 82,
+      "prompt": "Se quiere implementar una cola de prioridad que extraiga el mínimo en tiempo logarítmico. Seleccione la estructura más adecuada.",
+      "options": [
+        "Vector desordenado con búsqueda lineal del mínimo.",
+        "Pila LIFO.",
+        "Cola FIFO ordinaria.",
+        "Min-heap binario."
+      ],
+      "answer": "D",
+      "explanation": "Un min-heap binario coloca el mínimo en la raíz. Al extraerlo, sustituye ese nodo y reajusta por un camino de longitud logarítmica. [NIST, montículo binario](https://xlinux.nist.gov/dads/HTML/binaryheap.html) · [Bloque II, tema 3, § 1.8](../bloque-02-tecnologia-basica/tema-03.md#18-colas-de-prioridad-y-montículos)."
+    },
+    {
+      "id": 83,
+      "prompt": "¿Cuál de los siguientes algoritmos calcula caminos mínimos desde un origen admitiendo aristas negativas y detectando ciclos negativos alcanzables?",
+      "options": [
+        "Bellman-Ford.",
+        "Prim.",
+        "Kruskal.",
+        "Dijkstra clásico."
+      ],
+      "answer": "A",
+      "explanation": "Bellman-Ford relaja todas las aristas hasta V − 1 veces. Si posteriormente aún se puede mejorar una distancia alcanzable desde el origen, detecta un ciclo de peso negativo alcanzable. [NIST, Bellman-Ford](https://xlinux.nist.gov/dads/HTML/bellmanford.html) · [Bloque II, tema 3, § 3.7](../bloque-02-tecnologia-basica/tema-03.md#37-algoritmos-sobre-grafos)."
+    },
+    {
+      "id": 84,
+      "prompt": "Una extensión de fichero se ha modificado por error. ¿Qué elemento permite a un identificador de formatos comprobar si los bytes iniciales coinciden con un patrón propio del formato esperado?",
+      "options": [
+        "La firma binaria o número mágico.",
+        "El tipo MIME asignado en la transferencia.",
+        "La codificación de caracteres declarada.",
+        "La extensión escrita en el nombre."
+      ],
+      "answer": "A",
+      "explanation": "El número mágico es un patrón de bytes empleado para reconocer formatos a partir del contenido. Una extensión o un tipo MIME declarado puede ser incorrecto. [Bloque II, tema 3, § 4.1](../bloque-02-tecnologia-basica/tema-03.md#41-concepto-identificación-y-codificación)."
+    },
+    {
+      "id": 85,
+      "prompt": "¿Qué organización VSAM se basa en el orden de incorporación de los registros?",
+      "options": [
+        "KSDS.",
+        "LDS.",
+        "RRDS.",
+        "ESDS."
+      ],
+      "answer": "D",
+      "explanation": "ESDS almacena los registros en su orden de entrada. Su posición física refleja la secuencia en la que se incorporaron al conjunto VSAM. [IBM, tipos de conjuntos de datos VSAM](https://www.ibm.com/docs/en/zos/3.2.0?topic=types-summary-vsam-data-set) · [Bloque II, tema 3, § 2.3](../bloque-02-tecnologia-basica/tema-03.md#23-organización-y-modos-de-acceso)."
+    },
+    {
+      "id": 86,
+      "prompt": "Se requiere ordenar un vector por comparaciones en O(n log n) en el peor caso y con O(1) de espacio auxiliar total, incluida la pila. ¿Cuál de las siguientes variantes habituales reúne ambas condiciones?",
+      "options": [
+        "Inserción directa.",
+        "Merge sort sobre vectores con fusión auxiliar.",
+        "Heapsort con reajuste iterativo.",
+        "Quicksort con partición in situ y recursión directa."
+      ],
+      "answer": "C",
+      "explanation": "Heapsort construye el montículo en el propio vector y coloca repetidamente su extremo en la zona ya ordenada. Con reajustes iterativos, el total es O(n log n) en tiempo y O(1) en espacio auxiliar. Quicksort con la recursión directa puede acumular un número lineal de llamadas y tardar tiempo cuadrático en el peor caso. [NIST, Heapsort](https://xlinux.nist.gov/dads/HTML/heapSort.html) · [Bloque II, tema 3, § 1.8](../bloque-02-tecnologia-basica/tema-03.md#18-colas-de-prioridad-y-montículos) · [Bloque II, tema 3, § 3.5](../bloque-02-tecnologia-basica/tema-03.md#35-algoritmos-de-ordenación)."
+    },
+    {
+      "id": 87,
+      "prompt": "¿Cuál es la cota temporal amortizada ajustada (Θ) de añadir un elemento al final de un vector dinámico cuya capacidad crece geométricamente?",
+      "options": [
+        "Θ(log n).",
+        "Θ(n).",
+        "Θ(n²).",
+        "Θ(1)."
+      ],
+      "answer": "D",
+      "explanation": "Con crecimiento geométrico, las copias de las realocaciones suman una serie geométrica de coste lineal a lo largo de n inserciones. Al repartir ese coste entre todas ellas, añadir al final cuesta Θ(1) amortizado. [Bloque II, tema 3, § 1.3](../bloque-02-tecnologia-basica/tema-03.md#13-vectores-matrices-y-registros) · [Bloque II, tema 3, § 3.3](../bloque-02-tecnologia-basica/tema-03.md#33-complejidad-y-eficiencia)."
+    },
+    {
+      "id": 88,
+      "prompt": "¿Qué organización VSAM dispone los registros por clave y utiliza un índice?",
+      "options": [
+        "ESDS.",
+        "LDS.",
+        "RRDS.",
+        "KSDS."
+      ],
+      "answer": "D",
+      "explanation": "KSDS mantiene el acceso por una clave principal y utiliza un índice para localizar los registros. Es la organización por clave de VSAM. [IBM, tipos de conjuntos de datos VSAM](https://www.ibm.com/docs/en/zos/3.2.0?topic=types-summary-vsam-data-set) · [Bloque II, tema 3, § 2.3](../bloque-02-tecnologia-basica/tema-03.md#23-organización-y-modos-de-acceso)."
+    },
+    {
+      "id": 89,
+      "prompt": "¿Qué formato de ejecutables se utiliza habitualmente en Windows?",
+      "options": [
+        "PE.",
+        "ELF.",
+        "Parquet.",
+        "Mach-O."
+      ],
+      "answer": "A",
+      "explanation": "PE significa Portable Executable y es el formato que Windows utiliza habitualmente para ejecutables y bibliotecas. Define cabeceras y secciones que el cargador interpreta. [Microsoft Learn, formato PE](https://learn.microsoft.com/en-us/windows/win32/debug/pe-format) · [Bloque II, tema 3, § 4.7](../bloque-02-tecnologia-basica/tema-03.md#47-formatos-ejecutables-paquetes-y-datos-binarios)."
+    },
+    {
+      "id": 90,
+      "prompt": "Una aplicación representa un grafo de V vértices con una celda por cada par ordenado de vértices, exista o no una arista. ¿Cuál es el coste de almacenamiento de esa matriz de adyacencia?",
+      "options": [
+        "Θ(V²).",
+        "Θ(E).",
+        "Θ(V + E) en todos los grafos.",
+        "Θ(log V)."
+      ],
+      "answer": "A",
+      "explanation": "La matriz de adyacencia tiene una fila y una columna por vértice, independientemente de cuántas aristas existan. Sus V × V posiciones requieren Θ(V²) de almacenamiento. [Bloque II, tema 3, § 1.9](../bloque-02-tecnologia-basica/tema-03.md#19-grafos)."
+    },
+    {
+      "id": 91,
+      "prompt": "En una lista simplemente enlazada se conoce el nodo A y se desea insertar X inmediatamente después. ¿Qué secuencia conserva el resto de la lista?",
+      "options": [
+        "`A.siguiente = X; X.siguiente = A.siguiente`",
+        "`X.siguiente = A; A.siguiente = X`",
+        "`A.siguiente = null; X.siguiente = A`",
+        "`X.siguiente = A.siguiente; A.siguiente = X`"
+      ],
+      "answer": "D",
+      "explanation": "Primero se guarda el antiguo sucesor de A mediante `X.siguiente = A.siguiente`. Después se asigna `A.siguiente = X`, con lo que X ocupa la nueva posición sin perder la continuación de la lista. [Bloque II, tema 3, § 1.4](../bloque-02-tecnologia-basica/tema-03.md#14-listas-enlazadas)."
+    },
+    {
+      "id": 92,
+      "prompt": "Sobre una pila vacía se ejecuta push(4), push(9), pop(), push(7), push(2), pop(). ¿Qué devuelve ahora peek()?",
+      "options": [
+        "4.",
+        "9.",
+        "2.",
+        "7."
+      ],
+      "answer": "D",
+      "explanation": "El primer `pop()` retira 9 y el segundo retira 2. La pila queda [4, 7] desde la base, por lo que `peek()` devuelve 7. [Bloque II, tema 3, § 1.5](../bloque-02-tecnologia-basica/tema-03.md#15-pilas)."
+    },
+    {
+      "id": 93,
+      "prompt": "¿Qué familia PDF se orienta a la conservación a largo plazo?",
+      "options": [
+        "PDF/UA.",
+        "PDF/A.",
+        "PDF como sinónimo obligatorio de PDF/A.",
+        "PDF/X."
+      ],
+      "answer": "B",
+      "explanation": "PDF/A es la familia ISO 19005 orientada a la conservación de documentos a largo plazo. Impone requisitos destinados a que el documento pueda reproducirse de forma autónoma en el futuro. [Library of Congress, familia PDF/A](https://www.loc.gov/preservation/digital/formats/fdd/fdd000318.shtml) · [Bloque II, tema 3, § 4.3](../bloque-02-tecnologia-basica/tema-03.md#43-formatos-documentales-y-ofimáticos) · [Bloque II, tema 3, § 4.10](../bloque-02-tecnologia-basica/tema-03.md#410-interoperabilidad-integridad-y-conservación)."
+    },
+    {
+      "id": 94,
+      "prompt": "Se inserta la clave 2 en un min-heap [3, 8, 5, 12, 10]. Aplicando el ascenso habitual, ¿qué vector resulta?",
+      "options": [
+        "[2, 5, 3, 8, 10, 12].",
+        "[3, 8, 2, 12, 10, 5].",
+        "[2, 3, 5, 12, 10, 8].",
+        "[2, 8, 3, 12, 10, 5]."
+      ],
+      "answer": "D",
+      "explanation": "El 2 se inserta al final y sube sobre su padre, 5. Después sube sobre el 3 de la raíz y queda [2, 8, 3, 12, 10, 5]. [Bloque II, tema 3, § 1.8](../bloque-02-tecnologia-basica/tema-03.md#18-colas-de-prioridad-y-montículos)."
+    },
+    {
+      "id": 95,
+      "prompt": "¿Qué algoritmo calcula distancias mínimas entre todos los pares mediante programación dinámica en O(V³)?",
+      "options": [
+        "Kruskal.",
+        "Floyd-Warshall.",
+        "Prim.",
+        "BFS convencional desde un único origen."
+      ],
+      "answer": "B",
+      "explanation": "Floyd-Warshall actualiza la distancia de cada par pasando, cuando conviene, por un vértice intermedio. Recorrer todos los intermedios y todos los pares tiene coste O(V³). [NIST, Floyd-Warshall](https://xlinux.nist.gov/dads/HTML/floydWarshall.html) · [Bloque II, tema 3, § 3.7](../bloque-02-tecnologia-basica/tema-03.md#37-algoritmos-sobre-grafos)."
+    },
+    {
+      "id": 96,
+      "prompt": "Se insertan n claves distintas en orden estrictamente creciente en un árbol binario de búsqueda inicialmente vacío y sin reequilibrio. Si n ≥ 1, ¿cuál es su altura final en aristas?",
+      "options": [
+        "n.",
+        "log₂ n exactamente.",
+        "1.",
+        "n − 1."
+      ],
+      "answer": "D",
+      "explanation": "Cada clave nueva es mayor que todas las anteriores y queda como hijo derecho de la última. Se forma una cadena de n nodos cuya altura es n − 1 aristas. [Bloque II, tema 3, § 1.7](../bloque-02-tecnologia-basica/tema-03.md#17-árboles)."
+    },
+    {
+      "id": 97,
+      "prompt": "En radix sort LSD se ordena sucesivamente por cada dígito. Indique la propiedad que deben cumplir esas ordenaciones parciales.",
+      "options": [
+        "Realizar un número cuadrático de operaciones por dígito.",
+        "Ser estables.",
+        "Procesar primero el dígito más significativo.",
+        "Usar como espacio auxiliar un único elemento."
+      ],
+      "answer": "B",
+      "explanation": "En radix sort LSD se empieza por el dígito menos significativo. La estabilidad conserva, entre claves empatadas en el dígito actual, el orden conseguido con los dígitos menos significativos anteriores. [NIST, radix sort](https://xlinux.nist.gov/dads/HTML/radixsort.html) · [Bloque II, tema 3, § 3.5](../bloque-02-tecnologia-basica/tema-03.md#35-algoritmos-de-ordenación)."
+    },
+    {
+      "id": 98,
+      "prompt": "En un grafo no dirigido, AB pesa 3, AC pesa 6, CB pesa 2, BD pesa 7 y CD pesa 1. ¿Cuál es la distancia mínima de A a D?",
+      "options": [
+        "9.",
+        "7.",
+        "10.",
+        "6."
+      ],
+      "answer": "D",
+      "explanation": "La ruta A–B–C–D tiene coste 3 + 2 + 1 = 6. A–C–D cuesta 7 y A–B–D cuesta 10, de modo que el mínimo es 6. [Bloque II, tema 3, § 3.7](../bloque-02-tecnologia-basica/tema-03.md#37-algoritmos-sobre-grafos)."
+    },
+    {
+      "id": 99,
+      "prompt": "¿Qué diferencia existe entre la eliminación lógica y la física de registros?",
+      "options": [
+        "La lógica marca registros como inactivos; la física reorganiza o libera su almacenamiento.",
+        "La lógica sobrescribe los bytes del registro para liberar espacio en el momento del borrado.",
+        "Con la eliminación física, el registro queda marcado como borrado hasta la próxima consulta.",
+        "Ambas obligan a borrar todo el fichero."
+      ],
+      "answer": "A",
+      "explanation": "La eliminación lógica registra una marca de inactividad en el registro. La eliminación física retira el registro o recupera el espacio que ocupaba, según la organización del fichero. [Bloque II, tema 3, § 2.4](../bloque-02-tecnologia-basica/tema-03.md#24-operaciones-y-tipos-de-ficheros)."
+    },
+    {
+      "id": 100,
+      "prompt": "Dos bucles consecutivos ejecutan cada uno n iteraciones de coste constante. ¿Cuál es la complejidad temporal ajustada?",
+      "options": [
+        "Θ(n²).",
+        "Θ(n).",
+        "Θ(log n).",
+        "Θ(1)."
+      ],
+      "answer": "B",
+      "explanation": "Los bucles son consecutivos, así que sus costes se suman. Las 2n iteraciones de coste fijo siguen teniendo una cota ajustada Θ(n). [Bloque II, tema 3, § 3.3](../bloque-02-tecnologia-basica/tema-03.md#33-complejidad-y-eficiencia)."
+    },
+    {
+      "id": 101,
+      "prompt": "AV1 es un:",
+      "options": [
+        "Nuevo sistema de realidad aumentada.",
+        "Nuevo sistema operativo para la IoT.",
+        "Nuevo códec de vídeo.",
+        "Nuevo estándar de seguridad para WiFi 6."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 29
+      },
+      "explanation": "AV1 es un códec de compresión de vídeo; no es un sistema operativo ni una tecnología de realidad aumentada. [Bloque II, tema 3, § 4](../bloque-02-tecnologia-basica/tema-03.md#4-formatos-de-información-y-ficheros)"
+    },
+    {
+      "id": 102,
+      "prompt": "En teoría de grafos, el algoritmo para la determinación del camino más corto, dado un vértice origen, hacia el resto de los vértices en un grafo que tiene pesos en cada arista se denomina:",
+      "options": [
+        "Algoritmo de Kruskal.",
+        "Algoritmo de Prim.",
+        "Algoritmo de Dijkstra.",
+        "Algoritmo de Floyd-Warshall."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 29
+      },
+      "explanation": "Dijkstra obtiene caminos de coste mínimo desde un origen cuando los pesos no son negativos. [Bloque II, tema 3, § 3](../bloque-02-tecnologia-basica/tema-03.md#3-algoritmos)"
+    },
+    {
+      "id": 103,
+      "prompt": "Con respecto a los estándares PDF, señale que afirmación NO es correcta:",
+      "options": [
+        "PDF/UA Es el estándar global para la accesibilidad de PDF.",
+        "PDF/A proporciona las especificaciones para crear, ver e imprimir documentos digitales para conservarlos a largo plazo.",
+        "PDF/E proporciona especificaciones para crear, ver e imprimir documentos utilizados en flujos de trabajo de ingeniería.",
+        "PDF/I proporciona especificaciones para crear, ver e imprimir páginas finales listas para imprimir o listas para la prensa."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 30
+      },
+      "explanation": "PDF/X es la familia orientada al intercambio de artes gráficas para impresión; PDF/I no es esa variante. [Bloque II, tema 3, § 4](../bloque-02-tecnologia-basica/tema-03.md#4-formatos-de-información-y-ficheros)"
+    },
+    {
+      "id": 104,
+      "prompt": "Con respecto a los árboles 2-3-4, señale la respuesta correcta:",
+      "options": [
+        "Cumple las propiedades del árbol binario de búsqueda.",
+        "Las hojas pueden estar a distinto nivel.",
+        "Los nodos pueden tener 2, 3 o 4 hijos (2-nodo, 3-nodo o 4-nodo).",
+        "Las reestructuraciones se realizan desde las hojas hacia la raíz."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 23
+      },
+      "explanation": "Los árboles 2-3-4 son árboles equilibrados multiway, cuyos nodos internos pueden tener 2, 3 o 4 hijos. [Bloque II, tema 3, § 1](../bloque-02-tecnologia-basica/tema-03.md#1-tipos-abstractos-y-estructuras-de-datos)"
+    },
+    {
+      "id": 105,
+      "prompt": "Señale la respuesta correcta referente al tipo abstracto de datos (TAD) Cola:",
+      "options": [
+        "Basada en el principio LIFO (last-in, first-out).",
+        "Es un tipo especial de lista en la que se pueden insertar y eliminar por cualquier extremo.",
+        "Cada nodo tiene dos enlaces, uno al nodo siguiente, y otro al anterior.",
+        "Se pude implementar usando una estructura dinámica."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 24
+      },
+      "explanation": "Una cola FIFO puede implementarse con una lista enlazada dinámica o con un array circular. [Bloque II, tema 3, § 1](../bloque-02-tecnologia-basica/tema-03.md#1-tipos-abstractos-y-estructuras-de-datos)"
+    },
+    {
+      "id": 106,
+      "prompt": "Señale la respuesta INCORRECTA acerca de los tipos abstractos de datos (TAD):",
+      "options": [
+        "Es una colección de propiedades y operaciones que se definen mediante una especificación que es independiente de cualquier representación.",
+        "Nos permiten diseñar nuestros propios tipos para encapsular lógica algorítmica y proveer abstracción a las capas de software de más alto nivel.",
+        "Se pueden escribir usando lenguaje natural, usando pseudo-código o incluso algún lenguaje de programación.",
+        "En JAVA, una estructura de datos (interface) debe implementar todas las operaciones definidas en su TAD (class)."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 25
+      },
+      "explanation": "El TAD define operaciones abstractas y la implementación las concreta; en Java una clase implementa una interfaz, no a la inversa. [Bloque II, tema 3, § 1](../bloque-02-tecnologia-basica/tema-03.md#1-tipos-abstractos-y-estructuras-de-datos)"
+    },
+    {
+      "id": 107,
+      "prompt": "En el formato de ficheros CSV, descrito en RFC 4180, ¿qué regla es correcta?",
+      "options": [
+        "Las comillas dobles están prohibidas, solo se permiten comillas simples.",
+        "Cada registro va en una línea separada por CRLF; y los campos que contengan caracteres coma, comillas o saltos de línea deben ir con comillas dobles.",
+        "Los campos nunca pueden contener comas, aunque estén delimitados por comillas dobles.",
+        "El tipo MIME registrado para CSV es “application/csv”."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 29
+      },
+      "explanation": "RFC 4180 define registros separados por CRLF y comillas para campos con comas, comillas o saltos de línea. [Bloque II, tema 3, § 4](../bloque-02-tecnologia-basica/tema-03.md#4-formatos-de-información-y-ficheros)"
+    },
+    {
+      "id": 108,
+      "prompt": "Según la definición estándar de JSON, RFC 8259, un valor JSON debe pertenecer a uno de estos tipos o literales. ¿Cuál es el conjunto correcto?",
+      "options": [
+        "object, array, number, string, date y undefined.",
+        "object, array, number, string, boolean y function.",
+        "object, array, number, string, true, false y null.",
+        "object, array, number, string, boolean y NaN."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 30
+      },
+      "explanation": "JSON admite objetos, arrays, números, cadenas y literales true, false y null; no existe un tipo fecha propio. [Bloque II, tema 3, § 4](../bloque-02-tecnologia-basica/tema-03.md#4-formatos-de-información-y-ficheros)"
+    },
+    {
+      "id": 109,
+      "prompt": "Señale la opción correcta en relación a los árboles rojo-negro:",
+      "options": [
+        "Un nodo negro puede tener más de 2 subárboles.",
+        "Si un nodo es rojo, sus hijos son nodos rojos.",
+        "Para cada nodo, el camino de ese nodo a las hojas descendientes contiene la misma cantidad de nodos rojos.",
+        "La raíz es un nodo negro."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 41
+      },
+      "explanation": "En la formulación habitual de árbol rojo-negro, la raíz es negra y todos los caminos hacia hojas NIL tienen igual altura negra. [Bloque II, tema 3, § 1](../bloque-02-tecnologia-basica/tema-03.md#1-tipos-abstractos-y-estructuras-de-datos)"
+    },
+    {
+      "id": 110,
+      "prompt": "Para recorrer un árbol binario no vacío en preorden se deben realizar las siguientes operaciones recursivamente en cada nodo:",
+      "options": [
+        "Visitar el nodo raíz, recorrer el subárbol derecho y recorrer el subárbol izquierdo.",
+        "Recorrer el subárbol izquierdo, visitar el nodo raíz y recorrer el subárbol derecho.",
+        "Recorrer el subárbol izquierdo, recorrer el subárbol derecho y visitar el nodo raíz.",
+        "Visitar el nodo raíz, recorrer el subárbol izquierdo y recorrer el subárbol derecho."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 22
+      },
+      "explanation": "El recorrido preorden procesa primero la raíz, después izquierda y finalmente derecha. [Bloque II, tema 3, § 1](../bloque-02-tecnologia-basica/tema-03.md#1-tipos-abstractos-y-estructuras-de-datos)"
+    },
+    {
+      "id": 111,
+      "prompt": "Considerando el nodo raíz como nivel 1, ¿cuál es el número máximo de nodos en un árbol binario que tiene 4 niveles?",
+      "options": [
+        "15",
+        "9",
+        "16",
+        "10"
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 26
+      },
+      "explanation": "Con raíz en nivel 1, cuatro niveles completos permiten 1+2+4+8=15 nodos. [Bloque II, tema 3, § 1](../bloque-02-tecnologia-basica/tema-03.md#1-tipos-abstractos-y-estructuras-de-datos)"
+    },
+    {
+      "id": 112,
+      "prompt": "Según el estándar JSON (RFC 8259), ¿cuál de las siguientes afirmaciones es correcta?",
+      "options": [
+        "Un objeto JSON mantiene el orden de inserción de sus elementos por definición.",
+        "JSON permite definir tipos de datos personalizados.",
+        "Un objeto JSON es una colección no ordenada de pares nombre/valor.",
+        "JSON admite comentarios dentro de su sintaxis estándar."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 28
+      },
+      "explanation": "RFC 8259 distingue objetos (colecciones no ordenadas de pares) de arrays (secuencias ordenadas). [Bloque II, tema 3, § 4](../bloque-02-tecnologia-basica/tema-03.md#4-formatos-de-información-y-ficheros)"
+    }
+  ]
+}

@@ -1,0 +1,1422 @@
+{
+  "id": "III.1",
+  "title": "Modelado de datos, metodologías y reglas. Entidades, atributos y relaciones. Diseño de bases de datos. Diseño lógico y físico. El modelo lógico relacional. Normalización.",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "¿Qué distingue la dependencia en existencia de la dependencia en identificación?",
+      "options": [
+        "La primera exige incorporar la clave de la entidad propietaria a la clave de la dependiente.",
+        "La primera no exige que la clave de la entidad propietaria forme parte de la identificación de la dependiente.",
+        "Ambas expresan dependencias funcionales entre atributos de una misma relación.",
+        "La segunda permite identificar al dependiente sin la clave de la propietaria."
+      ],
+      "answer": "B",
+      "explanation": "Una entidad puede necesitar una propietaria para existir y disponer de un identificador propio. En la dependencia de identificación, la clave de la propietaria interviene en la identificación de la dependiente. [Bloque III, tema 1, § 4.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#45-entidades-débiles-relaciones-recursivas-y-ternarias)."
+    },
+    {
+      "id": 2,
+      "prompt": "Un equipo que aplica MÉTRICA v3 quiere representar cómo se transforma la información y cómo circula entre procesos. Seleccione el diagrama adecuado.",
+      "options": [
+        "Diagrama de flujo de datos (DFD).",
+        "Diagrama de componentes.",
+        "Diagrama de clases.",
+        "Modelo entidad-relación."
+      ],
+      "answer": "A",
+      "explanation": "El DFD representa los procesos que transforman información y los flujos que la transportan entre procesos, almacenes y entidades externas. [MÉTRICA v3, técnicas y prácticas](https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf) · [Bloque III, tema 1, § 1.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#14-métrica-versión-3-y-técnicas-de-análisis) · [Bloque III, tema 1, § 1.5.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#151-concepto-y-elementos)."
+    },
+    {
+      "id": 3,
+      "prompt": "En el paso al esquema lógico, el identificador de una entidad se incorpora a otra para referenciarla. Ese identificador incorporado se denomina:",
+      "options": [
+        "Clave natural.",
+        "Clave propagada o migrada.",
+        "Clave parcial.",
+        "Atributo derivado."
+      ],
+      "answer": "B",
+      "explanation": "La clave se propaga al pasar del modelo conceptual al relacional. En la tabla que la recibe permite identificar la fila de origen mediante una clave foránea. [Bloque III, tema 1, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#32-claves) · [Bloque III, tema 1, § 4.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#42-transformación-de-una-relación-1n)."
+    },
+    {
+      "id": 4,
+      "prompt": "Una relación se descompone en FNBC de manera que la reunión reconstruye el original sin pérdida. Señale la garantía que la descomposición no tiene por qué mantener.",
+      "options": [
+        "Integridad de los valores atómicos.",
+        "Existencia de claves candidatas.",
+        "Preservación de todas las dependencias funcionales.",
+        "Reconstrucción sin pérdida."
+      ],
+      "answer": "C",
+      "explanation": "La reunión sin pérdida garantiza que se reconstruyan exactamente las tuplas originales. Comprobar cada dependencia en las tablas resultantes es una garantía distinta que la descomposición en FNBC puede perder. [Bloque III, tema 1, § 7.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#75-forma-normal-de-boyce-codd-fnbc) · [Bloque III, tema 1, § 7.8](../bloque-03-desarrollo-de-sistemas/tema-01.md#78-descomposición-sin-pérdida-y-preservación-de-dependencias)."
+    },
+    {
+      "id": 5,
+      "prompt": "Para que un esquema esté en la forma normal de dominio-clave (DKNF) se requiere:",
+      "options": [
+        "Que las restricciones sean consecuencia de dominios y claves.",
+        "Que todas las dependencias de reunión sean multivaluadas.",
+        "Que todas las claves sean artificiales.",
+        "Que los dominios sean idénticos."
+      ],
+      "answer": "A",
+      "explanation": "La DKNF exige que las restantes restricciones del esquema puedan deducirse de los dominios admitidos y de las claves. [Bloque III, tema 1, § 7.7](../bloque-03-desarrollo-de-sistemas/tema-01.md#77-quinta-forma-normal-5fn-y-formas-adicionales)."
+    },
+    {
+      "id": 6,
+      "prompt": "Los subtipos de una jerarquía se guardan en una única tabla. Identifique el elemento que permite distinguir a qué subtipo pertenece cada fila.",
+      "options": [
+        "Discriminador.",
+        "Dominio externo.",
+        "Clave parcial.",
+        "Índice de dispersión."
+      ],
+      "answer": "A",
+      "explanation": "Al guardar la jerarquía en una tabla, un discriminador indica el subtipo que corresponde a la fila. Su valor permite aplicar las reglas propias de ese subtipo. [Bloque III, tema 1, § 4.6](../bloque-03-desarrollo-de-sistemas/tema-01.md#46-transformación-de-generalizaciones-y-especializaciones)."
+    },
+    {
+      "id": 7,
+      "prompt": "A partir de ciertas dependencias funcionales se quiere deducir otras sin inferir resultados incorrectos y con un sistema completo. Indique las reglas de inferencia aplicables.",
+      "options": [
+        "Leyes de De Morgan.",
+        "Reglas de Chen.",
+        "Reglas de Coffman.",
+        "Axiomas de Armstrong."
+      ],
+      "answer": "D",
+      "explanation": "Reflexividad, aumento y transitividad son los axiomas de Armstrong. Permiten deducir únicamente dependencias válidas y obtener todas las que se siguen de las dependencias de partida. [Bloque III, tema 1, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#63-axiomas-de-armstrong)."
+    },
+    {
+      "id": 8,
+      "prompt": "En un DFD, el elemento que conserva información sin transformarla es el siguiente:",
+      "options": [
+        "Proceso de transformación.",
+        "Proceso primitivo.",
+        "Flujo de control.",
+        "Almacén de datos."
+      ],
+      "answer": "D",
+      "explanation": "El almacén es el elemento pasivo del DFD que conserva la información. Los procesos son los que la transforman. [MÉTRICA v3, técnicas y prácticas](https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf) · [Bloque III, tema 1, § 1.5.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#151-concepto-y-elementos)."
+    },
+    {
+      "id": 9,
+      "prompt": "Una relación ya cumple 1FN, pero un atributo no primo depende de solo una parte de una clave candidata compuesta. Identifique la primera forma normal que se incumple por esa dependencia.",
+      "options": [
+        "1FN.",
+        "5FN.",
+        "2FN.",
+        "3FN."
+      ],
+      "answer": "C",
+      "explanation": "La segunda forma normal exige que cada atributo no primo dependa completamente de cada clave candidata. Depender solo de una parte de la clave compuesta infringe esa condición. [Bloque III, tema 1, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#62-dependencias-completas-parciales-y-transitivas) · [Bloque III, tema 1, § 7.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#73-segunda-forma-normal-2fn)."
+    },
+    {
+      "id": 10,
+      "prompt": "El atributo `puntuación` solo admite números enteros entre cero y diez. Esta restricción corresponde a la integridad:",
+      "options": [
+        "De dominio.",
+        "De entidad.",
+        "Referencial.",
+        "De concurrencia."
+      ],
+      "answer": "A",
+      "explanation": "El tipo entero y el intervalo de 0 a 10 delimitan los valores admisibles de `puntuación`. Ambas condiciones pertenecen al dominio del atributo. [Bloque III, tema 1, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#22-atributos-y-dominios) · [Bloque III, tema 1, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#33-restricciones-de-integridad-y-valores-nulos)."
+    },
+    {
+      "id": 11,
+      "prompt": "El equipo debe decidir los índices y la organización del almacenamiento de una base de datos. Indique a qué nivel de diseño pertenecen esas decisiones.",
+      "options": [
+        "Conceptual.",
+        "De requisitos.",
+        "Físico.",
+        "Externo."
+      ],
+      "answer": "C",
+      "explanation": "Los índices y la organización del almacenamiento determinan cómo se guardan y localizan los datos. Son decisiones del diseño físico. [Bloque III, tema 1, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#12-niveles-de-abstracción) · [Bloque III, tema 1, § 8.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#84-índices-y-organización-de-almacenamiento)."
+    },
+    {
+      "id": 12,
+      "prompt": "En un modelo ER, una asociación vincula tres tipos de entidad distintos. La propiedad que en este caso toma el valor tres es:",
+      "options": [
+        "Participación mínima.",
+        "Cardinalidad máxima.",
+        "Dominio.",
+        "Grado."
+      ],
+      "answer": "D",
+      "explanation": "El grado de una asociación cuenta los tipos de entidad que intervienen. Si intervienen tres tipos, la asociación es ternaria. [Bloque III, tema 1, § 2.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#23-relaciones-grado-y-roles)."
+    },
+    {
+      "id": 13,
+      "prompt": "¿Qué pareja de reglas de Codd corresponde, respectivamente, a la independencia de integridad y de distribución?",
+      "options": [
+        "8 y 9.",
+        "10 y 11.",
+        "9 y 12.",
+        "11 y 10."
+      ],
+      "answer": "B",
+      "explanation": "La regla 10 exige que las restricciones de integridad se definan en el gestor. La regla 11 exige que el acceso lógico sea independiente de la distribución de los datos. [Bloque III, tema 1, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#34-las-reglas-de-codd)."
+    },
+    {
+      "id": 14,
+      "prompt": "Se desea mostrar en una sola relación los centros y sus impresoras asignadas, incluyendo centros sin impresora e impresoras todavía sin centro. Seleccione la operación de álgebra relacional que conserva ambos tipos de fila sin correspondencia.",
+      "options": [
+        "Reunión externa completa.",
+        "Reunión interna.",
+        "Intersección.",
+        "Reunión externa izquierda."
+      ],
+      "answer": "A",
+      "explanation": "La reunión externa completa conserva las coincidencias y también las tuplas sin pareja de los dos lados. Los atributos del lado ausente se completan con valores nulos. [Bloque III, tema 1, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#51-álgebra-relacional)."
+    },
+    {
+      "id": 15,
+      "prompt": "En una organización, algunos técnicos pueden estar asignados a investigación, a docencia, a ambas actividades o a ninguna de ellas. ¿Qué restricciones definen esta especialización EER?",
+      "options": [
+        "Total y exclusiva.",
+        "Parcial y solapada.",
+        "Total y solapada.",
+        "Parcial y exclusiva."
+      ],
+      "answer": "B",
+      "explanation": "La especialización es parcial porque un técnico puede no pertenecer a ningún subtipo y solapada porque puede pertenecer simultáneamente a varios. [Bloque III, tema 1, § 2.6](../bloque-03-desarrollo-de-sistemas/tema-01.md#26-modelo-entidad-relación-extendido-eer)."
+    },
+    {
+      "id": 16,
+      "prompt": "Dos consultas devuelven relaciones que deben tener atributos correspondientes de tipos compatibles para operar como conjuntos. Señale las operaciones que imponen ese requisito.",
+      "options": [
+        "División, selección y renombramiento.",
+        "Selección, renombramiento y proyección.",
+        "Unión, intersección y diferencia.",
+        "Producto cartesiano, selección y reunión theta."
+      ],
+      "answer": "C",
+      "explanation": "Unión, intersección y diferencia comparan tuplas por posición. Requieren el mismo número de atributos y dominios compatibles en las posiciones correspondientes. [Bloque III, tema 1, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#51-álgebra-relacional)."
+    },
+    {
+      "id": 17,
+      "prompt": "Los tipos `EmpleadoFijo` y `EmpleadoTemporal` se reúnen bajo un supertipo común `Empleado`. Seleccione el proceso de modelado EER que parte de los tipos particulares.",
+      "options": [
+        "Descomposición vertical.",
+        "Agregación.",
+        "Generalización.",
+        "Especialización."
+      ],
+      "answer": "C",
+      "explanation": "La generalización parte de tipos particulares y reúne lo común en un supertipo. Aquí `Empleado` recoge lo que comparten `EmpleadoFijo` y `EmpleadoTemporal`. [Bloque III, tema 1, § 2.6](../bloque-03-desarrollo-de-sistemas/tema-01.md#26-modelo-entidad-relación-extendido-eer)."
+    },
+    {
+      "id": 18,
+      "prompt": "Un atributo `estado` está restringido a los valores `abierto`, `cerrado` o `archivado`. Ese conjunto de valores admisibles recibe el nombre de:",
+      "options": [
+        "Dominio.",
+        "Grado.",
+        "Tupla.",
+        "Instancia."
+      ],
+      "answer": "A",
+      "explanation": "El dominio define los valores válidos de un atributo. En este caso, `estado` solo admite `abierto`, `cerrado` y `archivado`. [Bloque III, tema 1, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#22-atributos-y-dominios)."
+    },
+    {
+      "id": 19,
+      "prompt": "En relación con las entidades débiles en sentido estricto, señale la afirmación correcta.",
+      "options": [
+        "Tiene una clave que permite identificarla sin los atributos de la entidad propietaria.",
+        "Se modela sin atributos propios, como un vínculo entre entidades propietarias.",
+        "No admite relaciones identificadoras.",
+        "Su identificación depende de la clave de una entidad propietaria."
+      ],
+      "answer": "D",
+      "explanation": "Una entidad débil en sentido estricto carece de un identificador completo propio. La clave de la propietaria se combina con la clave parcial para distinguir sus ocurrencias. [Bloque III, tema 1, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#25-notación-de-chen) · [Bloque III, tema 1, § 4.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#45-entidades-débiles-relaciones-recursivas-y-ternarias)."
+    },
+    {
+      "id": 20,
+      "prompt": "En un modelo conceptual, `Dirección` se desglosa en `calle`, `número` y `municipio`. Clasifique el atributo por el hecho de estar formado por partes.",
+      "options": [
+        "Identificador.",
+        "Derivado.",
+        "Compuesto.",
+        "Multivalorado."
+      ],
+      "answer": "C",
+      "explanation": "Un atributo compuesto se puede desglosar en componentes con significado propio. Los componentes de `Dirección` son `calle`, `número` y `municipio`. [Bloque III, tema 1, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#22-atributos-y-dominios)."
+    },
+    {
+      "id": 21,
+      "prompt": "Sea R(A,B,C), cuyas únicas claves candidatas son AB y AC. Entre sus dependencias funcionales figura C → B. La relación satisface la tercera forma normal, pero esa dependencia infringe la condición sobre los determinantes propia de:",
+      "options": [
+        "3FN.",
+        "1FN.",
+        "FNBC.",
+        "2FN."
+      ],
+      "answer": "C",
+      "explanation": "C no es superclave, aunque B es primo por pertenecer a la clave candidata AB. La dependencia C → B se admite en 3FN, pero FNBC exige que todo determinante de una dependencia no trivial sea superclave. [Bloque III, tema 1, § 7.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#74-tercera-forma-normal-3fn) · [Bloque III, tema 1, § 7.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#75-forma-normal-de-boyce-codd-fnbc)."
+    },
+    {
+      "id": 22,
+      "prompt": "Una entidad `Empleado` se relaciona consigo misma mediante la asociación «supervisa». Clasifique esa relación según el número de tipos de entidad distintos que intervienen.",
+      "options": [
+        "Binaria.",
+        "Ternaria.",
+        "Identificadora.",
+        "Recursiva o unaria."
+      ],
+      "answer": "D",
+      "explanation": "En «supervisa» interviene un único tipo de entidad, `Empleado`. La relación es unaria aunque en ella se distingan los roles de supervisor y supervisado. [Bloque III, tema 1, § 2.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#23-relaciones-grado-y-roles) · [Bloque III, tema 1, § 4.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#45-entidades-débiles-relaciones-recursivas-y-ternarias)."
+    },
+    {
+      "id": 23,
+      "prompt": "Un cliente puede tener varios números de teléfono en el modelo conceptual. ¿Cómo se clasifica el atributo «teléfono» según el número de valores que puede tomar para un mismo cliente?",
+      "options": [
+        "Monovalorado.",
+        "Multivalorado.",
+        "Primo.",
+        "Calculado."
+      ],
+      "answer": "B",
+      "explanation": "Un atributo multivalorado admite varios valores para la misma ocurrencia. El conjunto de teléfonos puede contener más de un número por cliente. [Bloque III, tema 1, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#22-atributos-y-dominios)."
+    },
+    {
+      "id": 24,
+      "prompt": "Para documentar el significado, los valores admisibles y las restricciones de los datos se utiliza un:",
+      "options": [
+        "Plan de ejecución.",
+        "Diagrama de despliegue.",
+        "Diccionario de datos.",
+        "Registro de transacciones."
+      ],
+      "answer": "C",
+      "explanation": "El diccionario de datos documenta el significado y la estructura de los elementos de información. En sus entradas se registran los valores admisibles y las restricciones que los afectan. [MÉTRICA v3, técnicas y prácticas](https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf) · [Bloque III, tema 1, § 1.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#13-metodologías-de-diseño-y-reglas-de-negocio)."
+    },
+    {
+      "id": 25,
+      "prompt": "Al modificar una clave referenciada deben actualizarse sus referencias, y al borrarla deben borrarse las filas dependientes. Seleccione la acción referencial que permite propagar cada operación.",
+      "options": [
+        "RESTRICT.",
+        "NO ACTION.",
+        "CASCADE.",
+        "SET DEFAULT."
+      ],
+      "answer": "C",
+      "explanation": "En un motor que ofrece ambas acciones, `ON UPDATE CASCADE` propaga un cambio de la clave referenciada y `ON DELETE CASCADE` borra las filas que la referencian. [PostgreSQL 18, restricciones](https://www.postgresql.org/docs/18/ddl-constraints.html) · [Bloque III, tema 1, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#33-restricciones-de-integridad-y-valores-nulos) · [Bloque III, tema 1, § 8.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#82-tipos-de-datos-y-restricciones)."
+    },
+    {
+      "id": 26,
+      "prompt": "¿Cómo se denomina la propiedad del álgebra relacional por la que cada operación produce otra relación?",
+      "options": [
+        "Independencia física.",
+        "Cierre.",
+        "Atomicidad.",
+        "Durabilidad."
+      ],
+      "answer": "B",
+      "explanation": "El cierre significa que los operandos y el resultado de cada operación son relaciones. Por eso se puede usar un resultado como entrada de la operación siguiente. [Bloque III, tema 1, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#51-álgebra-relacional)."
+    },
+    {
+      "id": 27,
+      "prompt": "A partir de una relación de expedientes se quieren obtener únicamente las tuplas de los que están abiertos. Indique el operador del álgebra relacional que realiza ese filtrado.",
+      "options": [
+        "División (÷).",
+        "Renombramiento (ρ).",
+        "Selección (σ).",
+        "Proyección (π)."
+      ],
+      "answer": "C",
+      "explanation": "La selección σ aplica un predicado sobre las tuplas y conserva las que lo satisfacen. Aquí se conservan los expedientes abiertos con todos sus atributos. [Bloque III, tema 1, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#51-álgebra-relacional)."
+    },
+    {
+      "id": 28,
+      "prompt": "¿Qué diferencia el cálculo relacional de dominios del cálculo relacional de tuplas?",
+      "options": [
+        "Sus variables representan filas completas, como unidades del cálculo.",
+        "Utiliza variables que representan valores de atributos.",
+        "No utiliza predicados ni cuantificadores.",
+        "Describe la secuencia física de accesos."
+      ],
+      "answer": "B",
+      "explanation": "En el cálculo de dominios, una variable representa el valor de un atributo. En el cálculo de tuplas, cada variable representa una tupla completa. [Bloque III, tema 1, § 5.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#52-cálculo-relacional)."
+    },
+    {
+      "id": 29,
+      "prompt": "En álgebra relacional se combinan `Persona(id, nombre)` y `Inscripción(id, fecha)` haciendo coincidir automáticamente el atributo común. El resultado contiene ese atributo una sola vez. Identifique la operación.",
+      "options": [
+        "Reunión natural.",
+        "Unión.",
+        "Producto cartesiano.",
+        "Diferencia."
+      ],
+      "answer": "A",
+      "explanation": "La reunión natural compara por igualdad los atributos de igual nombre. Para `Persona` e `Inscripción` utiliza `id` y lo conserva una sola vez en el resultado. [Bloque III, tema 1, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#51-álgebra-relacional)."
+    },
+    {
+      "id": 30,
+      "prompt": "¿Qué símbolo identifica un atributo multivalorado en Chen?",
+      "options": [
+        "Óvalo discontinuo.",
+        "Rombo doble.",
+        "Rectángulo doble.",
+        "Óvalo doble."
+      ],
+      "answer": "D",
+      "explanation": "En Chen se usa un óvalo doble para señalar que una misma ocurrencia puede tener varios valores de ese atributo. [Bloque III, tema 1, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#25-notación-de-chen)."
+    },
+    {
+      "id": 31,
+      "prompt": "En la transformación de una asociación binaria 1:N al modelo relacional, ¿en qué lado se incorpora habitualmente la FK?",
+      "options": [
+        "En el lado N.",
+        "En los dos extremos de la asociación.",
+        "En ninguno de los lados.",
+        "En el lado 1."
+      ],
+      "answer": "A",
+      "explanation": "Cada fila del lado N guarda la clave de su fila asociada del lado 1. La misma referencia puede aparecer en las distintas filas del lado N vinculadas a ella. [Bloque III, tema 1, § 4.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#42-transformación-de-una-relación-1n)."
+    },
+    {
+      "id": 32,
+      "prompt": "El equipo no diseña todo el modelo a la vez. Arranca por las entidades centrales y amplía el esquema hacia la periferia. ¿Cómo se denomina este enfoque?",
+      "options": [
+        "Inside-out.",
+        "Bottom-up.",
+        "Top-down.",
+        "Integración de vistas."
+      ],
+      "answer": "A",
+      "explanation": "El diseño `inside-out` empieza por las entidades centrales y amplía el modelo hacia las que se relacionan con ellas. [Bloque III, tema 1, § 1.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#13-metodologías-de-diseño-y-reglas-de-negocio)."
+    },
+    {
+      "id": 33,
+      "prompt": "¿Qué regla de Codd establece la garantía de acceso por nombre de tabla, clave primaria y atributo?",
+      "options": [
+        "Regla 5.",
+        "Regla 7.",
+        "Regla 1.",
+        "Regla 2."
+      ],
+      "answer": "D",
+      "explanation": "La regla 2 garantiza el acceso a un valor identificando la tabla, la fila por su clave primaria y la columna por su nombre. [Bloque III, tema 1, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#34-las-reglas-de-codd)."
+    },
+    {
+      "id": 34,
+      "prompt": "No se puede registrar un empleado con un identificador de departamento inexistente. Indique el tipo de integridad que se está aplicando.",
+      "options": [
+        "De distribución.",
+        "Física.",
+        "Referencial.",
+        "De entidad."
+      ],
+      "answer": "C",
+      "explanation": "La integridad referencial exige que un identificador de departamento almacenado en el empleado corresponda a un departamento existente. [PostgreSQL 18, restricciones](https://www.postgresql.org/docs/18/ddl-constraints.html) · [Bloque III, tema 1, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#33-restricciones-de-integridad-y-valores-nulos) · [Bloque III, tema 1, § 4.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#42-transformación-de-una-relación-1n)."
+    },
+    {
+      "id": 35,
+      "prompt": "Según MÉTRICA v3, ¿cómo se denomina el DFD de nivel 0?",
+      "options": [
+        "Diagrama de contexto.",
+        "Diagrama de procesos primitivos.",
+        "Diagrama de estructura lógica.",
+        "Diagrama 0 de primera descomposición."
+      ],
+      "answer": "A",
+      "explanation": "En la numeración de MÉTRICA v3, el nivel 0 es el diagrama de contexto. Resume el sistema en un proceso y muestra sus intercambios con el exterior. [MÉTRICA v3, descomposición del DFD](https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf#page=45) · [Bloque III, tema 1, § 1.5.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#152-descomposición-y-balanceo)."
+    },
+    {
+      "id": 36,
+      "prompt": "¿Qué regla de Codd exige un sublenguaje de datos completo?",
+      "options": [
+        "Regla 6.",
+        "Regla 9.",
+        "Regla 2.",
+        "Regla 5."
+      ],
+      "answer": "D",
+      "explanation": "La regla 5 exige un sublenguaje que cubra la definición, la consulta y la modificación de datos, así como la integridad, la autorización y las transacciones. [Bloque III, tema 1, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#34-las-reglas-de-codd)."
+    },
+    {
+      "id": 37,
+      "prompt": "¿Qué tercer valor lógico contempla SQL además de verdadero y falso en las comparaciones ordinarias con NULL?",
+      "options": [
+        "Vacío.",
+        "Indefinido como excepción obligatoria.",
+        "Cero.",
+        "Desconocido (UNKNOWN)."
+      ],
+      "answer": "D",
+      "explanation": "Una comparación ordinaria que incluye `NULL` devuelve `UNKNOWN`. Para comprobar si falta un valor se utiliza `IS NULL`. [Bloque III, tema 1, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#33-restricciones-de-integridad-y-valores-nulos)."
+    },
+    {
+      "id": 38,
+      "prompt": "¿Qué regla de Codd se refiere al tratamiento sistemático de los valores nulos?",
+      "options": [
+        "Regla 6.",
+        "Regla 3.",
+        "Regla 4.",
+        "Regla 10."
+      ],
+      "answer": "B",
+      "explanation": "La regla 3 establece un tratamiento sistemático de los valores nulos para representar información ausente o inaplicable con independencia del tipo de dato. [Bloque III, tema 1, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#34-las-reglas-de-codd)."
+    },
+    {
+      "id": 39,
+      "prompt": "¿Quién formuló el modelo relacional de datos en 1970?",
+      "options": [
+        "Edgar F. Codd.",
+        "Peter Chen.",
+        "James Martin.",
+        "Charles Bachman."
+      ],
+      "answer": "A",
+      "explanation": "Edgar F. Codd formuló el modelo relacional en 1970. En él, las relaciones sirven para representar los datos con independencia de su almacenamiento. [Publicación de Codd, 1970](https://research.ibm.com/publications/a-relational-model-of-data-for-large-shared-data-banks) · [Bloque III, tema 1, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#31-relación-tupla-atributo-esquema-e-instancia) · [Bloque III, tema 1, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#34-las-reglas-de-codd)."
+    },
+    {
+      "id": 40,
+      "prompt": "Una consulta debe relacionar cada pedido con las tarifas cuyo importe sea menor que el suyo. En álgebra relacional, la reunión que permite usar esa comparación es la siguiente:",
+      "options": [
+        "Equirreunión.",
+        "Unión compatible.",
+        "Reunión natural.",
+        "Theta-reunión."
+      ],
+      "answer": "D",
+      "explanation": "La theta-reunión permite un predicado de comparación como «importe de la tarifa menor que importe del pedido». La equirreunión se limita a comparaciones de igualdad. [Bloque III, tema 1, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#51-álgebra-relacional)."
+    },
+    {
+      "id": 41,
+      "prompt": "Una tabla tiene dos claves candidatas y se elige una como primaria. La otra clave candidata se incluye entre las claves:",
+      "options": [
+        "Alternativas.",
+        "Parciales.",
+        "Secundarias de búsqueda.",
+        "Foráneas."
+      ],
+      "answer": "A",
+      "explanation": "La clave alternativa satisface las mismas condiciones de unicidad y minimalidad que cualquier candidata. Se denomina alternativa porque se ha elegido otra como primaria. [Bloque III, tema 1, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#32-claves)."
+    },
+    {
+      "id": 42,
+      "prompt": "Una aplicación asigna a cada expediente un entero generado que no representa la fecha, la provincia ni ningún otro dato del negocio. Se elige ese entero como clave. La clave así creada se clasifica como:",
+      "options": [
+        "Artificial o subrogada.",
+        "Natural.",
+        "Parcial.",
+        "Foránea."
+      ],
+      "answer": "A",
+      "explanation": "La clave artificial o subrogada se crea para identificar filas en el sistema. Un número generado puede servir como clave aunque carezca de significado en el negocio. [Bloque III, tema 1, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#32-claves)."
+    },
+    {
+      "id": 43,
+      "prompt": "¿Qué símbolo identifica un atributo derivado en Chen?",
+      "options": [
+        "Óvalo de contorno discontinuo.",
+        "Rectángulo doble.",
+        "Rombo simple.",
+        "Óvalo doble."
+      ],
+      "answer": "A",
+      "explanation": "El óvalo de contorno discontinuo indica que el valor se obtiene a partir de otros datos. Es la representación en Chen de un atributo derivado. [Bloque III, tema 1, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#25-notación-de-chen)."
+    },
+    {
+      "id": 44,
+      "prompt": "Se necesita una clave candidata que identifique unívocamente las filas de una relación sin incorporar atributos innecesarios. Entre las siguientes, señale la caracterización correcta.",
+      "options": [
+        "Es cualquier superclave, aunque tenga atributos redundantes.",
+        "Es el identificador que se ha seleccionado como clave primaria.",
+        "Consta de un atributo con valores únicos.",
+        "Es una superclave mínima por inclusión."
+      ],
+      "answer": "D",
+      "explanation": "Una superclave identifica unívocamente las filas. Es candidata si, al retirar cualquiera de sus atributos, pierde esa capacidad. [Bloque III, tema 1, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#32-claves) · [Bloque III, tema 1, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#64-cierre-de-atributos-y-obtención-de-claves-candidatas)."
+    },
+    {
+      "id": 45,
+      "prompt": "¿Qué regla de Codd exige la actualización de todas las vistas teóricamente actualizables?",
+      "options": [
+        "Regla 3.",
+        "Regla 11.",
+        "Regla 6.",
+        "Regla 7."
+      ],
+      "answer": "C",
+      "explanation": "La regla 6 exige que el sistema permita actualizar las vistas que son teóricamente actualizables. La condición se refiere a aquellas cuyas modificaciones pueden trasladarse a las tablas base. [Bloque III, tema 1, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#34-las-reglas-de-codd)."
+    },
+    {
+      "id": 46,
+      "prompt": "¿Qué regla de Codd exige operaciones de inserción, modificación y borrado sobre conjuntos de filas?",
+      "options": [
+        "Regla 5.",
+        "Regla 10.",
+        "Regla 7.",
+        "Regla 8."
+      ],
+      "answer": "C",
+      "explanation": "La regla 7 exige que las operaciones de inserción, actualización y borrado puedan actuar sobre conjuntos de filas en una sola operación lógica. [Bloque III, tema 1, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#34-las-reglas-de-codd)."
+    },
+    {
+      "id": 47,
+      "prompt": "¿Qué regla de Codd exige un catálogo relacional accesible mediante el mismo lenguaje de datos?",
+      "options": [
+        "Regla 7.",
+        "Regla 12.",
+        "Regla 5.",
+        "Regla 4."
+      ],
+      "answer": "D",
+      "explanation": "La regla 4 exige que los metadatos se representen de forma relacional y puedan consultarse mediante el mismo lenguaje que los demás datos. [Bloque III, tema 1, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#34-las-reglas-de-codd)."
+    },
+    {
+      "id": 48,
+      "prompt": "¿Qué regla de Codd exige que la información se represente lógicamente mediante valores en tablas?",
+      "options": [
+        "Regla 1.",
+        "Regla 3.",
+        "Regla 4.",
+        "Regla 2."
+      ],
+      "answer": "A",
+      "explanation": "La regla 1 establece que toda información se representa en el nivel lógico como valores de atributos en tablas. [Bloque III, tema 1, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#34-las-reglas-de-codd)."
+    },
+    {
+      "id": 49,
+      "prompt": "¿Cuáles son los tres axiomas básicos de Armstrong?",
+      "options": [
+        "Reflexividad, aumento y transitividad.",
+        "Conmutatividad, distributividad y absorción.",
+        "Atomicidad, consistencia y aislamiento.",
+        "Unión, intersección y diferencia."
+      ],
+      "answer": "A",
+      "explanation": "La reflexividad permite determinar subconjuntos, el aumento añade atributos a ambos lados y la transitividad encadena dependencias. Los tres constituyen la base de Armstrong. [Bloque III, tema 1, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#63-axiomas-de-armstrong)."
+    },
+    {
+      "id": 50,
+      "prompt": "¿Qué enfoque construye un esquema partiendo de atributos y datos elementales?",
+      "options": [
+        "Inside-out.",
+        "Bottom-up.",
+        "Prototipado físico.",
+        "Top-down."
+      ],
+      "answer": "B",
+      "explanation": "El enfoque `bottom-up` parte de atributos y datos elementales. A partir de ellos forma agrupaciones y construye el esquema. [Bloque III, tema 1, § 1.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#13-metodologías-de-diseño-y-reglas-de-negocio)."
+    },
+    {
+      "id": 51,
+      "prompt": "¿Qué axioma de Armstrong permite añadir los mismos atributos a ambos lados de una dependencia funcional?",
+      "options": [
+        "Aumento.",
+        "Descomposición.",
+        "Unión.",
+        "Reflexividad."
+      ],
+      "answer": "A",
+      "explanation": "Por aumento, de X → Y se deduce XZ → YZ, donde XZ e YZ representan las uniones con el mismo conjunto Z. [Bloque III, tema 1, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#63-axiomas-de-armstrong)."
+    },
+    {
+      "id": 52,
+      "prompt": "¿Qué regla de Codd impide eludir las restricciones mediante una interfaz de bajo nivel?",
+      "options": [
+        "Regla 11.",
+        "Regla 0.",
+        "Regla 8.",
+        "Regla 12."
+      ],
+      "answer": "D",
+      "explanation": "La regla 12 exige que el acceso de bajo nivel respete las restricciones de integridad aplicadas por el sistema relacional. [Bloque III, tema 1, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#34-las-reglas-de-codd)."
+    },
+    {
+      "id": 53,
+      "prompt": "¿Qué término corresponde al conjunto de tuplas de una relación en un momento determinado?",
+      "options": [
+        "Instancia de la relación.",
+        "Esquema de la relación.",
+        "Dominio de la clave.",
+        "Catálogo de restricciones."
+      ],
+      "answer": "A",
+      "explanation": "La instancia de una relación es el conjunto de tuplas que contiene en un instante. El esquema define su estructura y sigue siendo el mismo aunque cambien esas tuplas. [Bloque III, tema 1, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#31-relación-tupla-atributo-esquema-e-instancia)."
+    },
+    {
+      "id": 54,
+      "prompt": "¿Cómo se distingue convencionalmente una clave parcial de entidad débil en Chen?",
+      "options": [
+        "Círculo al final de la relación.",
+        "Subrayado discontinuo del nombre del atributo.",
+        "Rombo doble alrededor del atributo.",
+        "Doble contorno del óvalo."
+      ],
+      "answer": "B",
+      "explanation": "En Chen se subraya de forma discontinua el nombre de la clave parcial. Para identificar una ocurrencia se combina su valor con la clave de la propietaria. [Bloque III, tema 1, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#25-notación-de-chen) · [Bloque III, tema 1, § 4.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#45-entidades-débiles-relaciones-recursivas-y-ternarias)."
+    },
+    {
+      "id": 55,
+      "prompt": "En una jerarquía EER se exige que toda ocurrencia del supertipo pertenezca a algún subtipo. Identifique la restricción aplicada.",
+      "options": [
+        "Parcialidad.",
+        "Totalidad.",
+        "Solapamiento.",
+        "Disyunción."
+      ],
+      "answer": "B",
+      "explanation": "La totalidad obliga a que toda ocurrencia del supertipo figure en al menos un subtipo. La posibilidad de pertenecer a varios depende de otra restricción, la disyunción. [Bloque III, tema 1, § 2.6](../bloque-03-desarrollo-de-sistemas/tema-01.md#26-modelo-entidad-relación-extendido-eer)."
+    },
+    {
+      "id": 56,
+      "prompt": "¿Qué pareja identifica notaciones clásicas de diagramas de flujo de datos?",
+      "options": [
+        "Chen y Crow's Foot.",
+        "Boyce-Codd y Armstrong.",
+        "Nassi-Shneiderman y Warnier-Orr.",
+        "Yourdon/DeMarco y Gane-Sarson."
+      ],
+      "answer": "D",
+      "explanation": "Yourdon/DeMarco y Gane-Sarson son dos notaciones clásicas para DFD. Entre ambas cambia la apariencia gráfica de procesos y almacenes. [Bloque III, tema 1, § 1.5.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#151-concepto-y-elementos)."
+    },
+    {
+      "id": 57,
+      "prompt": "¿Qué denominación reciben los procesos del último nivel de descomposición de un DFD?",
+      "options": [
+        "Almacenes derivados.",
+        "Procesos primitivos.",
+        "Entidades externas.",
+        "Procesos de contexto."
+      ],
+      "answer": "B",
+      "explanation": "Los procesos primitivos se sitúan en el último nivel de descomposición. Su detalle ya permite redactar la especificación del proceso. [MÉTRICA v3, descomposición del DFD](https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf#page=45) · [Bloque III, tema 1, § 1.5.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#152-descomposición-y-balanceo)."
+    },
+    {
+      "id": 58,
+      "prompt": "¿Qué símbolo representa una entidad débil en Chen?",
+      "options": [
+        "Óvalo doble.",
+        "Rectángulo doble.",
+        "Rectángulo simple.",
+        "Rombo doble."
+      ],
+      "answer": "B",
+      "explanation": "El rectángulo doble distingue en Chen a la entidad débil. El rombo doble se reserva para la relación que la identifica a través de su propietaria. [Bloque III, tema 1, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#25-notación-de-chen) · [Bloque III, tema 1, § 4.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#45-entidades-débiles-relaciones-recursivas-y-ternarias)."
+    },
+    {
+      "id": 59,
+      "prompt": "Un diseño relacional declara un identificador de fila y, además, crea una estructura de acceso para agilizar consultas. Señale la distinción correcta entre clave primaria e índice.",
+      "options": [
+        "La primera es una restricción lógica de identificación; el segundo, una estructura de acceso.",
+        "La clave primaria establece el orden físico de las páginas de datos.",
+        "El índice impone la integridad de entidad sobre las filas que permite localizar.",
+        "Ambos términos designan la estructura física que crea el gestor al declarar unicidad."
+      ],
+      "answer": "A",
+      "explanation": "La clave primaria impone la identificación única y obligatoria de las filas. El índice es una estructura de acceso que puede ayudar a comprobar la restricción y agilizar búsquedas. [PostgreSQL 18, restricciones](https://www.postgresql.org/docs/18/ddl-constraints.html) · [Bloque III, tema 1, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#32-claves) · [Bloque III, tema 1, § 8.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#84-índices-y-organización-de-almacenamiento)."
+    },
+    {
+      "id": 60,
+      "prompt": "¿Qué dependencia se produce cuando un subconjunto propio de una clave candidata determina un atributo no primo?",
+      "options": [
+        "Trivial.",
+        "Parcial.",
+        "De reunión.",
+        "Completa."
+      ],
+      "answer": "B",
+      "explanation": "Una dependencia es parcial cuando un subconjunto propio de la clave candidata ya determina el atributo. Al afectar a un atributo no primo, impide cumplir 2FN. [Bloque III, tema 1, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#62-dependencias-completas-parciales-y-transitivas) · [Bloque III, tema 1, § 7.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#73-segunda-forma-normal-2fn)."
+    },
+    {
+      "id": 61,
+      "prompt": "¿Qué símbolo representa una relación identificadora en Chen?",
+      "options": [
+        "Rombo doble.",
+        "Óvalo discontinuo.",
+        "Óvalo doble.",
+        "Rectángulo doble."
+      ],
+      "answer": "A",
+      "explanation": "El rombo doble marca la relación identificadora en Chen. Esa relación conecta la entidad débil con su propietaria y aporta parte de su identificación. [Bloque III, tema 1, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#25-notación-de-chen) · [Bloque III, tema 1, § 4.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#45-entidades-débiles-relaciones-recursivas-y-ternarias)."
+    },
+    {
+      "id": 62,
+      "prompt": "En el modelo relacional, indique la condición que define una dependencia funcional trivial `X → Y`.",
+      "options": [
+        "`X` e `Y` son conjuntos disjuntos.",
+        "`Y` está contenido en `X`.",
+        "`Y` es un superconjunto propio de `X`.",
+        "`X` es una superclave."
+      ],
+      "answer": "B",
+      "explanation": "La dependencia X → Y es trivial cuando cada atributo de Y pertenece a X. Dos tuplas que coinciden en X coinciden necesariamente en Y. [Bloque III, tema 1, § 6.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#61-definición-y-significado) · [Bloque III, tema 1, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#63-axiomas-de-armstrong)."
+    },
+    {
+      "id": 63,
+      "prompt": "Una relación consta de doscientas tuplas y cinco atributos. La propiedad del modelo relacional cuyo valor es doscientos se denomina:",
+      "options": [
+        "Grado.",
+        "Cardinalidad.",
+        "Dominio.",
+        "Aridad del atributo."
+      ],
+      "answer": "B",
+      "explanation": "La cardinalidad de una relación cuenta sus tuplas, que en este caso son 200. Los cinco atributos corresponden a su grado. [Bloque III, tema 1, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#31-relación-tupla-atributo-esquema-e-instancia)."
+    },
+    {
+      "id": 64,
+      "prompt": "¿Qué nombre recibe el lado izquierdo de una dependencia funcional?",
+      "options": [
+        "Dominio.",
+        "Clave foránea.",
+        "Determinante.",
+        "Atributo primo."
+      ],
+      "answer": "C",
+      "explanation": "El conjunto de atributos situado a la izquierda de X → Y es el determinante. Sus valores fijan los de los atributos situados a la derecha. [Bloque III, tema 1, § 6.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#61-definición-y-significado)."
+    },
+    {
+      "id": 65,
+      "prompt": "Se parte de un conjunto de atributos y se aplican sucesivamente dependencias funcionales hasta que dejan de aparecer atributos nuevos. ¿Qué se obtiene?",
+      "options": [
+        "Todos los atributos que dicho conjunto determina.",
+        "Todas las claves candidatas.",
+        "Las dependencias funcionales no triviales.",
+        "Las tuplas que contienen valores nulos."
+      ],
+      "answer": "A",
+      "explanation": "El proceso calcula el cierre del conjunto inicial respecto de las dependencias funcionales. Al estabilizarse, el resultado incluye todos los atributos que ese conjunto determina, incluidos los iniciales. [Bloque III, tema 1, § 6.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#64-cierre-de-atributos-y-obtención-de-claves-candidatas)."
+    },
+    {
+      "id": 66,
+      "prompt": "¿Qué elemento de un DFD representa información que circula entre elementos del sistema?",
+      "options": [
+        "Entidad externa.",
+        "Proceso de control.",
+        "Flujo de datos.",
+        "Almacén."
+      ],
+      "answer": "C",
+      "explanation": "El flujo de datos representa la información en tránsito. La flecha indica su dirección y el rótulo identifica el contenido transportado. [MÉTRICA v3, técnicas y prácticas](https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf) · [Bloque III, tema 1, § 1.5.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#151-concepto-y-elementos)."
+    },
+    {
+      "id": 67,
+      "prompt": "¿Qué regla de Codd, adicional a las doce numeradas del 1 al 12, exige que el sistema gestione la base de datos mediante sus capacidades relacionales?",
+      "options": [
+        "Regla 13.",
+        "Regla 0.",
+        "Regla 12.",
+        "Regla 1."
+      ],
+      "answer": "B",
+      "explanation": "La regla 0 es el criterio fundamental de Codd. Exige que un gestor que se presenta como relacional pueda gestionar la base mediante sus capacidades relacionales. [Bloque III, tema 1, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#34-las-reglas-de-codd)."
+    },
+    {
+      "id": 68,
+      "prompt": "En el modelo relacional clásico, señale la forma normal de menor nivel que exige valores atómicos y excluye los grupos repetitivos.",
+      "options": [
+        "2FN.",
+        "3FN.",
+        "4FN.",
+        "1FN."
+      ],
+      "answer": "D",
+      "explanation": "La primera forma normal exige un único valor de su dominio por atributo y tupla. Los grupos repetitivos deben representarse en filas o relaciones separadas. [IBM Db2, normalización](https://www.ibm.com/docs/en/db2-for-zos/12.0.0?topic=modeling-normalization-in-database-design) · [Bloque III, tema 1, § 7.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#72-primera-forma-normal-1fn)."
+    },
+    {
+      "id": 69,
+      "prompt": "Un atributo aparece en una clave candidata, aunque esa clave no sea la elegida como primaria. Según esa pertenencia el atributo es:",
+      "options": [
+        "No primo.",
+        "Primo.",
+        "Compuesto.",
+        "Multivalorado."
+      ],
+      "answer": "B",
+      "explanation": "Es primo cualquier atributo que forme parte de al menos una clave candidata. La elección de la clave primaria no modifica esa clasificación. [Bloque III, tema 1, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#32-claves) · [Bloque III, tema 1, § 7.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#74-tercera-forma-normal-3fn)."
+    },
+    {
+      "id": 70,
+      "prompt": "¿Qué nivel de diseño transforma el modelo conceptual en relaciones, claves y restricciones?",
+      "options": [
+        "De análisis de procesos.",
+        "Físico.",
+        "De despliegue.",
+        "Lógico."
+      ],
+      "answer": "D",
+      "explanation": "El diseño lógico transforma entidades y asociaciones en relaciones, claves y restricciones. Es la etapa que precede a las decisiones de almacenamiento físico. [Bloque III, tema 1, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#12-niveles-de-abstracción) · [Bloque III, tema 1, § 4.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#41-transformación-de-entidades-y-atributos)."
+    },
+    {
+      "id": 71,
+      "prompt": "¿Qué término designa un ejemplar concreto de un tipo de entidad?",
+      "options": [
+        "Cardinalidad máxima.",
+        "Grado.",
+        "Ocurrencia.",
+        "Dominio."
+      ],
+      "answer": "C",
+      "explanation": "Una ocurrencia es un ejemplar concreto de un tipo de entidad. Por ejemplo, un expediente individual es una ocurrencia del tipo `Expediente`. [Bloque III, tema 1, § 2.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#21-entidades-e-instancias)."
+    },
+    {
+      "id": 72,
+      "prompt": "En una relación, el conjunto X = {A, B} determina Y = {C}, pero ni A ni B por separado determinan C. Suponiendo que C no sea constante, seleccione la definición de dependencia funcional completa que cumple este caso.",
+      "options": [
+        "Cualquier subconjunto de X determina Y.",
+        "Y ha de ser una clave candidata de la relación.",
+        "X determina Y y ningún subconjunto propio de X determina Y.",
+        "X tiene que constar de un atributo."
+      ],
+      "answer": "C",
+      "explanation": "La dependencia de Y respecto de X es completa si X determina Y y retirar cualquier atributo de X hace que deje de determinarlo. [Bloque III, tema 1, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#62-dependencias-completas-parciales-y-transitivas)."
+    },
+    {
+      "id": 73,
+      "prompt": "Una clave primaria no admite componentes nulos ni puede repetirse como identificador completo de una fila. Indique el tipo de integridad que exige esta regla.",
+      "options": [
+        "De entidad.",
+        "De acceso.",
+        "De distribución.",
+        "Referencial."
+      ],
+      "answer": "A",
+      "explanation": "La integridad de entidad obliga a identificar todas las filas. La clave primaria debe ser única y ninguno de sus componentes puede ser nulo. [PostgreSQL 18, restricciones](https://www.postgresql.org/docs/18/ddl-constraints.html) · [Bloque III, tema 1, § 3.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#32-claves) · [Bloque III, tema 1, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#33-restricciones-de-integridad-y-valores-nulos)."
+    },
+    {
+      "id": 74,
+      "prompt": "¿Qué significa la pata de gallo de Crow's Foot en el extremo de una asociación?",
+      "options": [
+        "Dependencia en identificación.",
+        "Máximo uno.",
+        "Mínimo cero.",
+        "Máximo muchos."
+      ],
+      "answer": "D",
+      "explanation": "La pata de gallo expresa cardinalidad máxima «muchos» en ese extremo. El símbolo que la acompaña por el interior indica el mínimo. [Mermaid, cardinalidad en diagramas ER](https://mermaid.js.org/syntax/entityRelationshipDiagram.html#relationship-syntax) · [Bloque III, tema 1, § 2.7](../bloque-03-desarrollo-de-sistemas/tema-01.md#27-notación-de-pata-de-gallo)."
+    },
+    {
+      "id": 75,
+      "prompt": "¿Qué símbolo de Crow's Foot representa mínimo cero?",
+      "options": [
+        "Círculo.",
+        "Pata de gallo.",
+        "Dos barras.",
+        "Rombo."
+      ],
+      "answer": "A",
+      "explanation": "El círculo de Crow’s Foot indica participación mínima cero. Permite distinguir una asociación opcional de otra obligatoria. [Mermaid, cardinalidad en diagramas ER](https://mermaid.js.org/syntax/entityRelationshipDiagram.html#relationship-syntax) · [Bloque III, tema 1, § 2.7](../bloque-03-desarrollo-de-sistemas/tema-01.md#27-notación-de-pata-de-gallo)."
+    },
+    {
+      "id": 76,
+      "prompt": "En `matricula(id_alumno, id_curso, nombre_curso, nota)`, la única clave candidata es `(id_alumno, id_curso)` y el nombre del curso depende solo de `id_curso`. ¿Qué cambio elimina esa dependencia parcial sin perder la nota de cada matrícula?",
+      "options": [
+        "Añadir el nombre del curso a la clave compuesta y conservar todos los atributos en matrícula.",
+        "Guardar identificador y nombre en cursos y mantener los dos identificadores y la nota en matrícula.",
+        "Crear una tabla de cursos y conservar su nombre también en cada fila de la matrícula.",
+        "Sustituir el identificador de curso por su nombre y conservar la nota en la misma tabla."
+      ],
+      "answer": "B",
+      "explanation": "Se guarda `nombre_curso` junto a `id_curso` en `curso` y se deja `nota` en `matricula`. La nota sigue dependiendo de la pareja alumno–curso y el nombre se recupera mediante la referencia. [Bloque III, tema 1, § 6.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#62-dependencias-completas-parciales-y-transitivas) · [Bloque III, tema 1, § 7.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#73-segunda-forma-normal-2fn)."
+    },
+    {
+      "id": 77,
+      "prompt": "La edad de una persona puede calcularse a partir de su fecha de nacimiento. ¿Cómo se clasifica ese atributo por el hecho de obtenerse a partir de otro dato?",
+      "options": [
+        "Monovalorado.",
+        "Obligatorio.",
+        "Almacenado.",
+        "Derivado."
+      ],
+      "answer": "D",
+      "explanation": "La edad se obtiene de la fecha de nacimiento y de la fecha de referencia del cálculo. Por depender de otros datos, es un atributo derivado. [Bloque III, tema 1, § 2.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#22-atributos-y-dominios)."
+    },
+    {
+      "id": 78,
+      "prompt": "Según la numeración de MÉTRICA v3, ¿qué nombre recibe el DFD de nivel 1?",
+      "options": [
+        "Diagrama de transición de estados.",
+        "Diagrama 0.",
+        "Diagrama de contexto.",
+        "Diagrama de clases."
+      ],
+      "answer": "B",
+      "explanation": "MÉTRICA v3 denomina «diagrama 0» al nivel 1. Es la primera descomposición del proceso único que se muestra en el diagrama de contexto. [MÉTRICA v3, descomposición del DFD](https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf#page=45) · [Bloque III, tema 1, § 1.5.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#152-descomposición-y-balanceo)."
+    },
+    {
+      "id": 79,
+      "prompt": "¿Qué caracteriza un recubrimiento mínimo de dependencias funcionales?",
+      "options": [
+        "Equivalencia con el original, una dependencia por relación y determinantes unitarios.",
+        "Equivalencia con el original e inclusión de todas las dependencias de su cierre.",
+        "Consecuentes unitarios y determinantes de un solo atributo aunque cambie el cierre.",
+        "Equivalencia, consecuentes unitarios y ausencia de atributos o dependencias redundantes."
+      ],
+      "answer": "D",
+      "explanation": "Un recubrimiento mínimo implica las mismas dependencias que el conjunto original. Tiene un atributo por lado derecho, determinantes sin atributos extraños y ninguna dependencia redundante. [Bloque III, tema 1, § 6.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#65-recubrimiento-mínimo)."
+    },
+    {
+      "id": 80,
+      "prompt": "¿Qué pareja de reglas de Codd corresponde, respectivamente, a independencia física y lógica?",
+      "options": [
+        "8 y 9.",
+        "11 y 12.",
+        "9 y 8.",
+        "10 y 11."
+      ],
+      "answer": "A",
+      "explanation": "La regla 8 separa el acceso lógico de los cambios en el almacenamiento. La regla 9 protege las aplicaciones frente a cambios compatibles en el propio esquema lógico. [Bloque III, tema 1, § 3.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#34-las-reglas-de-codd)."
+    },
+    {
+      "id": 81,
+      "prompt": "¿Qué forma normal aborda específicamente las dependencias multivaluadas no triviales con determinante que no es superclave?",
+      "options": [
+        "3FN.",
+        "2FN.",
+        "5FN.",
+        "4FN."
+      ],
+      "answer": "D",
+      "explanation": "La 4FN exige que el determinante de cada dependencia multivaluada no trivial sea superclave. Así se evitan combinaciones redundantes de valores independientes. [Bloque III, tema 1, § 7.6](../bloque-03-desarrollo-de-sistemas/tema-01.md#76-cuarta-forma-normal-4fn)."
+    },
+    {
+      "id": 82,
+      "prompt": "Se desea obtener de una relación solo los atributos seleccionados, sin tuplas repetidas. Indique la operación del álgebra relacional formal que lo permite.",
+      "options": [
+        "Unión.",
+        "Proyección.",
+        "Selección.",
+        "Producto cartesiano."
+      ],
+      "answer": "B",
+      "explanation": "La proyección conserva únicamente los atributos seleccionados. En el álgebra relacional las tuplas forman un conjunto, de modo que las repeticiones se eliminan. [Bloque III, tema 1, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#51-álgebra-relacional)."
+    },
+    {
+      "id": 83,
+      "prompt": "¿Qué nivel de diseño representa entidades y reglas de negocio con independencia del SGBD?",
+      "options": [
+        "Físico.",
+        "Conceptual.",
+        "De explotación.",
+        "Interno."
+      ],
+      "answer": "B",
+      "explanation": "El modelo conceptual describe entidades, asociaciones y reglas del negocio con independencia del sistema gestor que se elija para la implementación. [Bloque III, tema 1, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#12-niveles-de-abstracción) · [Bloque III, tema 1, § 1.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#13-metodologías-de-diseño-y-reglas-de-negocio)."
+    },
+    {
+      "id": 84,
+      "prompt": "Se descompone un proceso de un DFD en un diagrama más detallado, conservando los flujos que entran y salen por su frontera. Indique qué propiedad se está respetando.",
+      "options": [
+        "Encapsulación.",
+        "Generalización.",
+        "Balanceo.",
+        "Normalización."
+      ],
+      "answer": "C",
+      "explanation": "El balanceo conserva los flujos de entrada y salida que cruzan el límite del proceso. El nivel inferior puede introducir nuevos flujos que permanezcan dentro de ese límite. [MÉTRICA v3, descomposición del DFD](https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf#page=45) · [Bloque III, tema 1, § 1.5.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#152-descomposición-y-balanceo)."
+    },
+    {
+      "id": 85,
+      "prompt": "¿Qué combinación de enfoques de desarrollo admite MÉTRICA Versión 3?",
+      "options": [
+        "Estructurado y funcional.",
+        "Estructurado y orientado a objetos.",
+        "Orientado a objetos y orientado a aspectos.",
+        "Funcional y orientado a componentes."
+      ],
+      "answer": "B",
+      "explanation": "MÉTRICA v3 contempla un enfoque estructurado y otro orientado a objetos. Sus técnicas incluyen DFD en el primero y diagramas UML en el segundo. [PAe, MÉTRICA v3](https://administracionelectronica.gob.es/pae_Home/pae_Documentacion/pae_Metodolog/pae_Metrica_v3.html) · [Bloque III, tema 1, § 1.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#14-métrica-versión-3-y-técnicas-de-análisis)."
+    },
+    {
+      "id": 86,
+      "prompt": "¿Cuál de las siguientes conexiones necesita obligatoriamente un proceso intermediario en un DFD clásico?",
+      "options": [
+        "Almacén a almacén.",
+        "Proceso a proceso.",
+        "Proceso a almacén.",
+        "Entidad externa a proceso."
+      ],
+      "answer": "A",
+      "explanation": "En un DFD clásico, los almacenes son pasivos. El traslado de datos de un almacén a otro se representa mediante un proceso que lee de uno y escribe en el otro. [MÉTRICA v3, técnicas y prácticas](https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf) · [Bloque III, tema 1, § 1.5.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#153-reglas-de-construcción-y-tipos-de-flujo)."
+    },
+    {
+      "id": 87,
+      "prompt": "¿Qué enfoque de diseño parte de conceptos generales y los descompone progresivamente?",
+      "options": [
+        "Top-down.",
+        "Inside-out.",
+        "Bottom-up.",
+        "Ingeniería inversa."
+      ],
+      "answer": "A",
+      "explanation": "El enfoque `top-down` empieza por la visión más general. La descompone sucesivamente hasta identificar entidades y elementos más concretos. [Bloque III, tema 1, § 1.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#13-metodologías-de-diseño-y-reglas-de-negocio)."
+    },
+    {
+      "id": 88,
+      "prompt": "¿Qué término del modelo relacional designa el número de atributos de una relación?",
+      "options": [
+        "Dominio.",
+        "Instancia.",
+        "Grado.",
+        "Cardinalidad."
+      ],
+      "answer": "C",
+      "explanation": "El grado de una relación es el número de atributos de su esquema. El número de tuplas corresponde a la cardinalidad. [Bloque III, tema 1, § 3.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#31-relación-tupla-atributo-esquema-e-instancia)."
+    },
+    {
+      "id": 89,
+      "prompt": "¿A quién se atribuye la propuesta del modelo entidad-relación de 1976?",
+      "options": [
+        "Peter Chen.",
+        "Donald Knuth.",
+        "Edgar F. Codd.",
+        "Michael Stonebraker."
+      ],
+      "answer": "A",
+      "explanation": "Peter P. Chen publicó en 1976 la propuesta del modelo entidad–relación, en la que distingue los objetos de interés y las asociaciones entre ellos. [Publicación de Chen, 1976](https://doi.org/10.1145/320434.320440) · [Bloque III, tema 1, § 2.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#21-entidades-e-instancias) · [Bloque III, tema 1, § 2.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#25-notación-de-chen)."
+    },
+    {
+      "id": 90,
+      "prompt": "En una relación uno a uno se implementa una clave foránea. Para que un mismo valor no nulo no aparezca en dos filas de la tabla dependiente, se añade la restricción:",
+      "options": [
+        "NOT NULL.",
+        "CHECK de no nulidad.",
+        "UNIQUE.",
+        "DEFAULT."
+      ],
+      "answer": "C",
+      "explanation": "La restricción `UNIQUE` impide repetir un mismo valor no nulo de la clave foránea. Cada fila referenciada puede quedar vinculada como máximo a una fila dependiente. [PostgreSQL 18, restricciones](https://www.postgresql.org/docs/18/ddl-constraints.html) · [Bloque III, tema 1, § 4.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#43-transformación-de-una-relación-11) · [Bloque III, tema 1, § 8.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#82-tipos-de-datos-y-restricciones)."
+    },
+    {
+      "id": 91,
+      "prompt": "En un SGBD que admite las cuatro acciones referenciales propuestas, al borrar una categoría se quiere conservar sus expedientes, asignándoles el identificador de otra categoría definida por defecto y que debe existir. Seleccione la acción referencial adecuada.",
+      "options": [
+        "SET DEFAULT.",
+        "CASCADE.",
+        "SET NULL.",
+        "RESTRICT."
+      ],
+      "answer": "A",
+      "explanation": "La acción `SET DEFAULT` asigna a la clave foránea el valor predeterminado. Si la referencia resultante incumple las restricciones, la acción no puede completarse. [PostgreSQL 18, restricciones](https://www.postgresql.org/docs/18/ddl-constraints.html) · [Bloque III, tema 1, § 3.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#33-restricciones-de-integridad-y-valores-nulos) · [Bloque III, tema 1, § 8.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#82-tipos-de-datos-y-restricciones)."
+    },
+    {
+      "id": 92,
+      "prompt": "¿Qué restricción indica si una ocurrencia debe participar al menos una vez en una asociación?",
+      "options": [
+        "Grado de la relación.",
+        "Participación mínima.",
+        "Cardinalidad máxima.",
+        "Integridad de dominio."
+      ],
+      "answer": "B",
+      "explanation": "La participación mínima indica si una ocurrencia puede quedar sin vincular. Un mínimo de uno obliga a que intervenga al menos una vez en la asociación. [Bloque III, tema 1, § 2.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#24-cardinalidad-y-participación)."
+    },
+    {
+      "id": 93,
+      "prompt": "Al trasladar al modelo relacional la relación entre estudiantes y asignaturas, un estudiante puede cursar varias y cada asignatura admite varios estudiantes. Seleccione la estructura habitual para representar la relación.",
+      "options": [
+        "Tabla de asociación con claves foráneas.",
+        "Índice sin relación asociada.",
+        "Vista sin claves.",
+        "Una única columna multivalorada."
+      ],
+      "answer": "A",
+      "explanation": "La tabla de asociación guarda una referencia al estudiante y otra a la asignatura por cada vínculo. Las filas de esa tabla permiten las múltiples asociaciones en ambos sentidos. [Bloque III, tema 1, § 4.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#44-transformación-de-una-relación-muchos-a-muchos-nm)."
+    },
+    {
+      "id": 94,
+      "prompt": "Una relación matricula alumnos en asignaturas y otra enumera todas las asignaturas obligatorias. Para identificar a los alumnos matriculados en cada una de las obligatorias se aplica el operador:",
+      "options": [
+        "División.",
+        "Producto cartesiano.",
+        "Diferencia.",
+        "Intersección."
+      ],
+      "answer": "A",
+      "explanation": "La división selecciona los valores del dividendo que están asociados con cada tupla del divisor. Expresa una condición universal. [Bloque III, tema 1, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#51-álgebra-relacional)."
+    },
+    {
+      "id": 95,
+      "prompt": "¿Qué axioma de Armstrong establece que un conjunto de atributos determina cualquiera de sus subconjuntos?",
+      "options": [
+        "Transitividad.",
+        "Pseudotransitividad.",
+        "Aumento.",
+        "Reflexividad."
+      ],
+      "answer": "D",
+      "explanation": "La reflexividad establece que si Y está contenido en X, entonces X → Y. Conocer los valores de todos los atributos de X permite conocer los de cualquier subconjunto suyo. [Bloque III, tema 1, § 6.3](../bloque-03-desarrollo-de-sistemas/tema-01.md#63-axiomas-de-armstrong)."
+    },
+    {
+      "id": 96,
+      "prompt": "¿Qué restricción EER impide pertenecer simultáneamente a varios subtipos?",
+      "options": [
+        "Solapamiento.",
+        "Participación parcial.",
+        "Disyunción o exclusividad.",
+        "Totalidad."
+      ],
+      "answer": "C",
+      "explanation": "La disyunción obliga a que una ocurrencia pertenezca como máximo a un subtipo. La totalidad decide por separado si la pertenencia a algún subtipo es obligatoria. [Bloque III, tema 1, § 2.6](../bloque-03-desarrollo-de-sistemas/tema-01.md#26-modelo-entidad-relación-extendido-eer)."
+    },
+    {
+      "id": 97,
+      "prompt": "¿Qué nombre alternativo recibe la quinta forma normal?",
+      "options": [
+        "Forma normal de dependencias parciales.",
+        "Forma normal de proyección-reunión (PJNF).",
+        "Forma normal de dominio-clave (DKNF).",
+        "Forma normal de Boyce-Codd."
+      ],
+      "answer": "B",
+      "explanation": "PJNF significa forma normal de proyección-reunión. En 5FN, toda dependencia de reunión no trivial se deduce de las claves candidatas. [Bloque III, tema 1, § 7.7](../bloque-03-desarrollo-de-sistemas/tema-01.md#77-quinta-forma-normal-5fn-y-formas-adicionales)."
+    },
+    {
+      "id": 98,
+      "prompt": "¿Qué forma normal exige que, para cada dependencia funcional no trivial X → A, X sea superclave o A sea primo?",
+      "options": [
+        "4FN.",
+        "2FN.",
+        "FNBC.",
+        "3FN."
+      ],
+      "answer": "D",
+      "explanation": "La tercera forma normal admite una dependencia funcional no trivial X → A si X es superclave o si A pertenece a alguna clave candidata. FNBC solo admite la primera condición. [Bloque III, tema 1, § 7.4](../bloque-03-desarrollo-de-sistemas/tema-01.md#74-tercera-forma-normal-3fn) · [Bloque III, tema 1, § 7.5](../bloque-03-desarrollo-de-sistemas/tema-01.md#75-forma-normal-de-boyce-codd-fnbc)."
+    },
+    {
+      "id": 99,
+      "prompt": "¿En qué nivel ANSI/SPARC se describen las representaciones particulares de cada usuario?",
+      "options": [
+        "Físico.",
+        "Externo.",
+        "Conceptual.",
+        "Interno."
+      ],
+      "answer": "B",
+      "explanation": "El nivel externo de ANSI/SPARC recoge las vistas particulares de usuarios o aplicaciones. Cada vista expone la parte de los datos que ese usuario o aplicación necesita. [Bloque III, tema 1, § 1.2](../bloque-03-desarrollo-de-sistemas/tema-01.md#12-niveles-de-abstracción)."
+    },
+    {
+      "id": 100,
+      "prompt": "¿Qué operador del álgebra relacional cambia nombres de relaciones o atributos?",
+      "options": [
+        "Proyección.",
+        "Renombramiento.",
+        "Reunión.",
+        "Selección."
+      ],
+      "answer": "B",
+      "explanation": "El operador de renombramiento ρ cambia el nombre de una relación o de sus atributos sin modificar las tuplas. Permite distinguir, por ejemplo, dos usos de la misma relación en una reunión. [Bloque III, tema 1, § 5.1](../bloque-03-desarrollo-de-sistemas/tema-01.md#51-álgebra-relacional)."
+    },
+    {
+      "id": 101,
+      "prompt": "Indique la definición correcta en referencia a los diagramas de flujo de datos de Métrica v3:",
+      "options": [
+        "Almacén de datos: representa la información en movimiento utilizada por el sistema.",
+        "Proceso de control: representa procesos que coordinan y sincronizan las actividades de otros procesos del diagrama de flujo de datos.",
+        "Flujo de control: representa el flujo entre dos procesos de control.",
+        "Flujo de datos: representa el movimiento de los datos, y establece la comunicación entre dos almacenes."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 35
+      },
+      "explanation": "En DFD de MÉTRICA v3 los procesos de control coordinan y sincronizan procesos sin representar una transformación ordinaria de datos. [Bloque III, tema 1, § 1](../bloque-03-desarrollo-de-sistemas/tema-01.md#1-fundamentos-del-modelado-de-datos)"
+    },
+    {
+      "id": 102,
+      "prompt": "Una tabla se encuentra en Tercera Forma Normal (3FN) si:",
+      "options": [
+        "Está en 2FN y todo atributo que no forma parte de una clave candidata depende de ella al completo.",
+        "Está en 2FN y no existe ninguna dependencia transitiva de atributos no principales respecto de las claves.",
+        "Está en 2FN y no existen relaciones de dependencia de reunión no triviales que no se generen desde las claves.",
+        "Está en 2FN y los atributos que no forman parte de ninguna clave dependen de la clave principal."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 36
+      },
+      "explanation": "La formulación clásica de 3FN elimina dependencias transitivas de atributos no clave; formalmente cada dependencia no trivial requiere determinante superclave o atributo primo. [Bloque III, tema 1, § 7](../bloque-03-desarrollo-de-sistemas/tema-01.md#7-normalización)"
+    },
+    {
+      "id": 103,
+      "prompt": "Según Métrica v3, en la teoría de la normalización se define el término de Dependencia Funcional como:",
+      "options": [
+        "Un atributo Y depende funcionalmente respecto de otro X, si depende funcionalmente de él en su totalidad, es decir, no depende de ninguno de los posibles atributos que formen parte de X.",
+        "Un atributo Y se dice que depende funcionalmente de otro X si, y sólo si, a cada valor de X le corresponde un único valor de Y.",
+        "Un atributo depende funcionalmente de otro si, y sólo si, depende de él a través de otro atributo.",
+        "Un atributo X sólo puede tomar un único valor de dominio simple."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2021",
+        "date": "2021-11-06",
+        "type": "pregunta",
+        "number": 37
+      },
+      "explanation": "X determina funcionalmente Y si dos tuplas con el mismo X necesariamente tienen el mismo Y. [Bloque III, tema 1, § 6](../bloque-03-desarrollo-de-sistemas/tema-01.md#6-dependencias-funcionales)"
+    },
+    {
+      "id": 104,
+      "prompt": "Señale la respuesta correcta relativa al Modelo Entidad/Relación Extendido según establece METRICA v3:",
+      "options": [
+        "Un atributo se define sobre diversos dominios.",
+        "El dominio no tiene existencia propia y depende de las entidades, las relaciones o los atributos.",
+        "La entidad es aquel objeto, real o abstracto, acerca del cual se desea almacenar información en la base de datos.",
+        "La clave candidata es el conjunto de atributos que garantizan la unicidad de las ocurrencias e identifican la ocurrencia unívocamente."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2023",
+        "date": "2023-09-17",
+        "type": "pregunta",
+        "number": 36
+      },
+      "explanation": "Una entidad representa un objeto real o abstracto del que interesa almacenar información. [Bloque III, tema 1, § 2](../bloque-03-desarrollo-de-sistemas/tema-01.md#2-modelo-entidad-relación)"
+    },
+    {
+      "id": 105,
+      "prompt": "De acuerdo con Métrica v3, en el Modelo Entidad/Relación Extendido, ¿cuál es el término que representa la participación en la relación de cada una de las entidades afectadas?",
+      "options": [
+        "Atributo.",
+        "Cardinalidad.",
+        "Tipo de Correspondencia.",
+        "Dominio."
+      ],
+      "answer": "B",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 31
+      },
+      "explanation": "La cardinalidad o multiplicidad expresa cuántas ocurrencias pueden participar en la relación. [Bloque III, tema 1, § 2](../bloque-03-desarrollo-de-sistemas/tema-01.md#2-modelo-entidad-relación)"
+    },
+    {
+      "id": 106,
+      "prompt": "Señale la respuesta correcta sobre la normalización de bases de datos en Métrica v3:",
+      "options": [
+        "Un atributo tiene dependencia funcional completa de otro si, y sólo si, depende de él a través de otro atributo.",
+        "Una entidad está en 1FN si tiene grupos repetitivos, es decir, un atributo puede tomar varios valores de un dominio simple.",
+        "Una entidad está en 2FN si está en 1FN y todos los atributos que no forman parte de las claves candidatas tienen dependencia funcional completa respecto de éstas.",
+        "Una relación en 3FN estará también en 2FN, pero no en 1FN."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 32
+      },
+      "explanation": "En 2FN los atributos no primos dependen completamente de cada clave candidata, sin dependencias parciales. [Bloque III, tema 1, § 7](../bloque-03-desarrollo-de-sistemas/tema-01.md#7-normalización)"
+    },
+    {
+      "id": 107,
+      "prompt": "Señale, de entre las siguientes opciones, el mecanismo en el Modelo Entidad/Relación Extendido que recoge Métrica v3 consistente en relacionar dos tipos de entidades que normalmente son de dominios independientes, pero coyunturalmente se asocian:",
+      "options": [
+        "Asociación.",
+        "Generalización.",
+        "PERT.",
+        "Regresión."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2024-a",
+        "date": "2024-12-14",
+        "type": "pregunta",
+        "number": 33
+      },
+      "explanation": "Una asociación vincula ocurrencias de entidades que participan en una relación; no implica herencia por sí sola. [Bloque III, tema 1, § 2](../bloque-03-desarrollo-de-sistemas/tema-01.md#2-modelo-entidad-relación)"
+    },
+    {
+      "id": 108,
+      "prompt": "En una entidad de base de datos con 4 columnas y 7 filas:",
+      "options": [
+        "El grado es 4 y la cardinalidad 7.",
+        "La cardinalidad es 4 y el grado 7.",
+        "El grado es 4 y el dominio 7.",
+        "El dominio es 4 y la cardinalidad 7."
+      ],
+      "answer": "A",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 38
+      },
+      "explanation": "El grado es el número de atributos o columnas y la cardinalidad el número de tuplas o filas. [Bloque III, tema 1, § 3](../bloque-03-desarrollo-de-sistemas/tema-01.md#3-fundamentos-del-modelo-lógico-relacional)"
+    },
+    {
+      "id": 109,
+      "prompt": "Un atributo representado con una elipse discontinua en un diagrama entidad-relación significa que es un atributo:",
+      "options": [
+        "Clave primaria.",
+        "Compuesto.",
+        "Multivaluado.",
+        "Derivado."
+      ],
+      "answer": "D",
+      "origin": {
+        "exam": "tai-l-2026-a",
+        "date": "2026-05-23",
+        "type": "pregunta",
+        "number": 39
+      },
+      "explanation": "En la notación E/R de Chen una elipse discontinua identifica un atributo derivado, calculable a partir de otros. [Bloque III, tema 1, § 2](../bloque-03-desarrollo-de-sistemas/tema-01.md#2-modelo-entidad-relación)"
+    },
+    {
+      "id": 110,
+      "prompt": "En el diseño conceptual de bases de datos, un atributo es:",
+      "options": [
+        "Un objeto, real o abstracto, distinguible de otros objetos.",
+        "Una conexión semántica entre dos, o más, conjuntos de entidades.",
+        "Una propiedad asociada a un conjunto de entidades.",
+        "Una asociación que se establece entre tipos de entidad."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 35
+      },
+      "explanation": "Un atributo describe una propiedad asociada a una entidad, como nombre o fecha. [Bloque III, tema 1, § 2](../bloque-03-desarrollo-de-sistemas/tema-01.md#2-modelo-entidad-relación)"
+    },
+    {
+      "id": 111,
+      "prompt": "Indique cuál de las siguientes definiciones es correcta respecto al modelo Entidad/Relación extendido.",
+      "options": [
+        "La generalización permite abstraer un tipo de entidad de nivel inferior (subtipo) a partir de varios tipos de entidad (supertipos).",
+        "En la especialización, un subtipo se descompone en uno o varios supertipos, los cuales heredan todos los atributos y relaciones del subtipo, además de tener los suyos propios.",
+        "La agregación consiste en construir un nuevo tipo de entidad como composición de otros y su tipo de relación y así poder manejarlo en un nivel de abstracción mayor.",
+        "En una asociación se relacionan dos tipos de entidades independientes que pertenecen al mismo dominio y que coyunturalmente no se asocian."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 36
+      },
+      "explanation": "La agregación en E/R extendido permite tratar una relación y sus entidades participantes como una unidad a mayor nivel de abstracción. [Bloque III, tema 1, § 2](../bloque-03-desarrollo-de-sistemas/tema-01.md#2-modelo-entidad-relación)"
+    },
+    {
+      "id": 112,
+      "prompt": "En el contexto de las bases de datos relacionales, ¿cómo se denomina a una columna o grupo de columnas de una tabla que contiene valores que coinciden con la clave primaria de otra tabla?",
+      "options": [
+        "Clave primaria externa.",
+        "Clave referencia.",
+        "Clave foránea.",
+        "Clave compuesta."
+      ],
+      "answer": "C",
+      "origin": {
+        "exam": "tai-l-2026-extraordinario",
+        "date": "2026-07-24",
+        "type": "pregunta",
+        "number": 37
+      },
+      "explanation": "Una clave foránea referencia una clave candidata de otra relación, habitualmente primaria. [Bloque III, tema 1, § 3](../bloque-03-desarrollo-de-sistemas/tema-01.md#3-fundamentos-del-modelo-lógico-relacional)"
+    }
+  ]
+}
