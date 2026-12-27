@@ -1,5 +1,6 @@
 """Comprobar datos, identidad visual y color del contenido en las apps."""
 import argparse
+from collections import Counter
 import functools
 import http.server
 import json
@@ -44,6 +45,71 @@ def verificar_datos(repositorio=REPOSITORIO, referencia=REFERENCIA):
                     explicacion_markdown(q), ruta, repositorio, referencia), fuente
                 cantidad += 1
         print(f"{app}: {cantidad} preguntas publicadas cotejadas con sus JSON fuente.")
+
+
+def seleccionar_temas(page, ids):
+    """Seleccionar varios bloques y después únicamente los temas solicitados."""
+    page.locator("#all-blocks").uncheck()
+    assert page.locator("#start").is_disabled()
+    for bloque in sorted({id.split(".")[0] for id in ids}):
+        page.locator(f'#blocks input[value="{bloque}"]').check()
+    page.locator("#all-topics").uncheck()
+    assert page.locator("#start").is_disabled()
+    for id in ids:
+        bloque = id.split(".")[0]
+        grupo = page.locator(f'.topic-group[data-block="{bloque}"]')
+        if grupo.get_attribute("open") is None:
+            grupo.locator("summary").click()
+        grupo.locator(f'input[data-topic="{id}"]').check()
+    assert not page.locator("#start").is_disabled()
+
+
+def comprobar_sorteo_multitema(page, base, app):
+    banco = json.loads((SALIDA / app / "data.json").read_text(encoding="utf-8"))
+    campo = "questions" if app == "tests" else "flashcards"
+    cantidades = {tema["id"]: len(tema[campo]) for tema in banco}
+    for temas, cantidad in ((["II.2", "II.5", "III.1"], 7),
+                            (["II.2", "II.5", "III.1", "III.3", "III.5"], 20)):
+        page.goto(base + app + "/")
+        page.locator("#setup").wait_for(state="visible")
+        seleccionar_temas(page, temas)
+        assert page.locator("#topic-status").inner_text().startswith(f"{len(temas)} de ")
+        assert int(page.locator("#quantity").get_attribute("max")) == sum(cantidades[t] for t in temas)
+        # Ocultar un bloque excluye sus temas, restaurarlo mantiene su selección.
+        page.locator('#blocks input[value="II"]').uncheck()
+        assert not page.locator('.topic-group[data-block="II"]').is_visible()
+        assert int(page.locator("#quantity").get_attribute("max")) == sum(cantidades[t] for t in temas if t.startswith("III."))
+        page.locator('#blocks input[value="II"]').check()
+        assert int(page.locator("#quantity").get_attribute("max")) == sum(cantidades[t] for t in temas)
+        page.locator("#quantity").fill(str(cantidad))
+        expected_distribution = "4 por tema." if cantidad == 20 else "2 o 3 por tema"
+        assert expected_distribution in page.locator("#distribution").inner_text()
+        # La lista desplegada completa debe seguir siendo usable en móvil.
+        page.set_viewport_size({"width": 320, "height": 844})
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        page.set_viewport_size({"width": 390, "height": 844})
+        if app == "tests":
+            page.locator("input[name=mode][value=exam]").check()
+        page.locator("#start").click()
+        selector = "#quiz" if app == "tests" else "#study"
+        page.locator(selector).wait_for(state="visible")
+        reparto = Counter()
+        vistos = set()
+        for i in range(cantidad):
+            tema = page.locator("#topic").inner_text().split()[1]
+            reparto[tema] += 1
+            texto = page.locator("#prompt" if app == "tests" else "#text").inner_text()
+            assert (tema, texto) not in vistos, (app, tema, texto)
+            vistos.add((tema, texto))
+            if app == "flashcards":
+                page.locator("#known").click()
+            elif i < cantidad - 1:
+                page.locator("#next").click()
+        assert set(reparto) == set(temas), (app, reparto)
+        assert sum(reparto.values()) == cantidad and max(reparto.values()) - min(reparto.values()) <= 1, (app, reparto)
+        if cantidad == 20:
+            assert set(reparto.values()) == {4}, (app, reparto)
+        print(f"{app}: selección {temas}; reparto {dict(reparto)} sin repeticiones.")
 
 
 def verificar(chromium=None, repositorio=REPOSITORIO, referencia=REFERENCIA):
@@ -154,7 +220,7 @@ def verificar(chromium=None, repositorio=REPOSITORIO, referencia=REFERENCIA):
             total=len(tema["questions"])
             page.goto(base + "tests/")
             page.locator("#setup").wait_for(state="visible")
-            page.select_option("#topic-select", tema["id"])
+            seleccionar_temas(page, [tema["id"]])
             assert int(page.locator("#quantity").get_attribute("max")) == total
             page.locator("#quantity").fill(str(total))
             page.locator("input[name=mode][value=exam]").check()
@@ -180,6 +246,31 @@ def verificar(chromium=None, repositorio=REPOSITORIO, referencia=REFERENCIA):
                 page.locator("#known").click()
             assert seen == set(COLORES_BLOQUES)
             assert page.locator("#done").is_visible()
+
+            # El algoritmo común sortea de nuevo, también con cantidades que
+            # no son múltiplo del número de temas o un tema de poca capacidad.
+            page.goto(base + "tests/")
+            assert page.evaluate("""async () => {
+                const {sampleBalanced} = await import('../assets/bank.js');
+                const topics = Array.from({length: 5}, (_, i) => ({
+                    block: i < 2 ? 'II' : 'III',
+                    entries: Array.from({length: 100}, (_, j) => ({id: i + ':' + j, theme: i}))
+                }));
+                const counts = sample => topics.map((_, i) => sample.filter(x => x.theme === i).length);
+                const draws = new Set();
+                for (let i=0; i<10; i++) {
+                    const sample = sampleBalanced(topics, 20);
+                    if (new Set(sample.map(x=>x.id)).size !== 20 || counts(sample).some(n=>n!==4)) return false;
+                    draws.add(sample.map(x=>x.id).sort().join(','));
+                    const extra=counts(sampleBalanced(topics,23));
+                    if (Math.max(...extra)-Math.min(...extra)!==1) return false;
+                }
+                const limited=topics.map((topic,i)=>({...topic, entries: i ? topic.entries : topic.entries.slice(0,1)}));
+                return draws.size === 10 && counts(sampleBalanced(limited,21)).join(',') === '1,5,5,5,5';
+            }""")
+            # Selección múltiple real y reparto equitativo en ambos bancos.
+            comprobar_sorteo_multitema(page, base, "tests")
+            comprobar_sorteo_multitema(page, base, "flashcards")
 
             # Supuesto de desarrollo: alternancia entre II y III según los enlaces de cada explicación JSON.
             casos=json.loads((SALIDA/"practico/data.json").read_text(encoding="utf-8"))

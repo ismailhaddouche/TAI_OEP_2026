@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Practica para TAI con tests por bloque o tema y respuestas explicadas.">
+  <meta name="description" content="Practica para TAI con tests por bloques y temas y respuestas explicadas.">
   <title>Tests TAI AGE</title>
   <link rel="icon" type="image/svg+xml" href="../assets/tortuga.svg">
   <link rel="stylesheet" href="../assets/base.css">
@@ -27,31 +27,36 @@
   <main>
     <div class="page-intro">
       <h1>Tests TAI AGE</h1>
-      <p class="intro">Practica por bloque o tema con preguntas y respuestas explicadas.</p>
+      <p class="intro">Practica por bloques y temas con preguntas y respuestas explicadas.</p>
     </div>
     <p id="load-status" class="status" role="status">Cargando el banco de preguntas…</p>
     <noscript>Activa JavaScript para hacer los tests.</noscript>
 
     <form id="setup" class="panel stack setup" hidden autocomplete="off">
       <fieldset>
-        <legend>Bloques</legend>
+        <legend>1. Bloques</legend>
+        <label class="selection-master"><input id="all-blocks" type="checkbox" checked><span>Todos los bloques</span></label>
         <div id="blocks" class="block-list"></div>
       </fieldset>
-      <div class="setup-fields">
-        <div class="stack selector">
-          <label for="topic-select">Tema (opcional)</label>
-          <select id="topic-select"><option value="">Todos los temas de los bloques elegidos</option></select>
-        </div>
+      <fieldset class="topic-selection">
+        <legend>2. Temas</legend>
+        <p class="hint">Abre cada bloque y marca o desmarca los temas que quieras incluir.</p>
+        <label class="selection-master"><input id="all-topics" type="checkbox" checked><span>Todos los temas de los bloques elegidos</span></label>
+        <p id="topic-status" class="hint" role="status"></p>
+        <div id="topics" class="topic-groups"></div>
+      </fieldset>
+      <div class="setup-fields sampler-quantity">
         <div class="stack count">
           <label for="quantity">Número de preguntas</label>
           <div class="row presets">
-            <input id="quantity" type="number" value="20" required aria-describedby="range">
+            <input id="quantity" type="number" value="20" required aria-describedby="range distribution">
             <button type="button" data-quantity="10" aria-label="10 preguntas">10</button>
             <button type="button" data-quantity="20" aria-label="20 preguntas">20</button>
             <button type="button" data-quantity="40" aria-label="40 preguntas">40</button>
             <button type="button" data-quantity="80" aria-label="80 preguntas">80</button>
           </div>
           <p id="range" class="hint" aria-live="polite"></p>
+          <p id="distribution" class="hint" aria-live="polite"></p>
         </div>
       </div>
       <fieldset>

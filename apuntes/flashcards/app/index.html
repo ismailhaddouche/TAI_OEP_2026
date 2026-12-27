@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Repasa el temario de TAI con flashcards aleatorias por bloque o tema.">
+  <meta name="description" content="Repasa el temario de TAI con flashcards aleatorias por bloques y temas.">
   <title>Flashcards TAI AGE</title>
   <link rel="icon" type="image/svg+xml" href="../assets/tortuga.svg">
   <link rel="stylesheet" href="../assets/base.css">
@@ -34,24 +34,29 @@
 
     <form id="setup" class="panel stack setup" hidden autocomplete="off">
       <fieldset>
-        <legend>Bloques</legend>
+        <legend>1. Bloques</legend>
+        <label class="selection-master"><input id="all-blocks" type="checkbox" checked><span>Todos los bloques</span></label>
         <div id="blocks" class="block-list"></div>
       </fieldset>
-      <div class="setup-fields">
-        <div class="stack selector">
-          <label for="topic-select">Tema (opcional)</label>
-          <select id="topic-select"><option value="">Todos los temas de los bloques elegidos</option></select>
-        </div>
+      <fieldset class="topic-selection">
+        <legend>2. Temas</legend>
+        <p class="hint">Abre cada bloque y marca o desmarca los temas que quieras incluir.</p>
+        <label class="selection-master"><input id="all-topics" type="checkbox" checked><span>Todos los temas de los bloques elegidos</span></label>
+        <p id="topic-status" class="hint" role="status"></p>
+        <div id="topics" class="topic-groups"></div>
+      </fieldset>
+      <div class="setup-fields sampler-quantity">
         <div class="stack count">
           <label for="quantity">Número de flashcards</label>
           <div class="row presets">
-            <input id="quantity" type="number" value="20" required aria-describedby="range">
+            <input id="quantity" type="number" value="20" required aria-describedby="range distribution">
             <button type="button" data-quantity="10" aria-label="10 flashcards">10</button>
             <button type="button" data-quantity="20" aria-label="20 flashcards">20</button>
             <button type="button" data-quantity="50" aria-label="50 flashcards">50</button>
             <button type="button" data-quantity="100" aria-label="100 flashcards">100</button>
           </div>
           <p id="range" class="hint" aria-live="polite"></p>
+          <p id="distribution" class="hint" aria-live="polite"></p>
         </div>
       </div>
       <div><button id="start" class="primary" type="submit">Empezar repaso</button></div>

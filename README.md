@@ -19,8 +19,8 @@ Las apps permiten estudiar los apuntes y practicar con las mismas flashcards, lo
 | App | Cómo se usa |
 | --- | --- |
 | [Apuntes TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/apuntes/) | Elige bloque, tema y apartado; avanza por párrafos, tablas y diagramas en el orden original. |
-| [Flashcards TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/flashcards/) | Sortea flashcards por bloques o por tema. Gira cada flashcard y deslízala a la izquierda para repetirla o a la derecha si ya la sabes. Puedes deshacer la última decisión. |
-| [Tests TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/tests/) | Sortea preguntas por bloques o por tema. Corrige al momento o al finalizar y revisa los errores y las omisiones. |
+| [Flashcards TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/flashcards/) | Selecciona varios bloques y los temas que quieras de cada uno. Sortea flashcards con reparto equilibrado por tema. Gira cada flashcard y deslízala a la izquierda para repetirla o a la derecha si ya la sabes. Puedes deshacer la última decisión. |
+| [Tests TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/tests/) | Selecciona varios bloques y temas; sortea preguntas con reparto equilibrado por tema. Corrige al momento o al finalizar y revisa los errores y las omisiones. |
 | [Supuestos TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/practico/) | Elige uno de los 15 casos de Desarrollo. Consulta el enunciado y el diagrama durante sus 20 preguntas y corrige al momento o al finalizar. |
 | [Exámenes TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/examenes/) | Elige el año, el modelo y uno de los dos supuestos. Responde en orden, con corrección inmediata o al finalizar, y obtén las puntuaciones de teoría y práctica con la plantilla definitiva. |
 
