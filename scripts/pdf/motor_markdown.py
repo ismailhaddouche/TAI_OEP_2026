@@ -20,6 +20,7 @@ from .estilo.cuadricula import Cuadricula, comprobar_cuadricula
 from .estilo.pies import FIRMA, comprobar_firma, escribir_firma
 from .estilo.portadas import comprobar_portada, decorar_portada
 from .estilo.ribetes import bloque_de_titulo, comprobar_ribete, pintar_ribete
+from .validar_fuentes import separar_fuentes_apunte
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -666,9 +667,14 @@ def pandoc(*, path=None, source=None, secciones=False):
 
 
 def entrada_markdown(page, origin, css, path, titulo, bloque, cabecera,
-                     respuesta=False, enunciado=False, comprobar=None):
+                     respuesta=False, enunciado=False, comprobar=None, omitir_fuentes=False):
     source = path.read_text(encoding="utf-8")
-    body = pandoc(path=path)
+    if omitir_fuentes:
+        # La bibliografía sigue en el Markdown; se excluye antes de maquetar.
+        source, _ = separar_fuentes_apunte(source)
+        body = pandoc(source=source)
+    else:
+        body = pandoc(path=path)
     if respuesta:
         body = '<main class="tai-solucionario-practico">' + body + '</main>'
     base = origin + "/" + path.parent.relative_to(ROOT).as_posix() + "/"

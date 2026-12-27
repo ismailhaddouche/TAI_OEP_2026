@@ -81,7 +81,7 @@ El ejemplo utiliza el bloque I; debe sustituirse por el bloque correspondiente c
 - La numeración es continua dentro de cada nivel y se reinicia al cambiar el apartado superior. No saltar niveles ni utilizar encabezados de quinto o sexto nivel en los apuntes ordinarios.
 - El cuarto nivel se reserva para divisiones con contenido propio; no se crea para un único párrafo breve que pueda integrarse en el superior.
 - Los títulos de apartados son nominales, descriptivos y concisos. Las referencias a artículos se colocan entre paréntesis cuando ayudan a identificar la materia.
-- `## Fuentes normativas y oficiales` es siempre el último encabezado y no se numera.
+- `## Fuentes normativas y oficiales` es obligatorio en cada archivo Markdown de Apuntes, es siempre el último encabezado y no se numera. El generador de PDF omite el apartado completo, sin modificar el Markdown.
 - No añadir portada independiente, índice manual, objetivos de aprendizaje, preguntas de examen, recapitulaciones repetitivas, consejos de estudio, epílogos editoriales ni fechas de creación, elaboración, actualización, revisión o consulta. Una síntesis objetiva o un esquema se admite dentro de su apartado si aclara relaciones que no resultan evidentes en el texto. No añadir resúmenes visuales ni imágenes de repaso al final de los temas: los resúmenes se mantienen exclusivamente en `apuntes/resumenes/`.
 
 ## 2. Redacción, extensión y coherencia
@@ -801,7 +801,7 @@ En formatos binarios, mantener juntos el nombre y longitud del campo cuando sea 
 
 ## 9. Fuentes y referencias internas
 
-- El último apartado se denomina exactamente `## Fuentes normativas y oficiales`.
+- El último apartado de cada Markdown de Apuntes es obligatorio y se denomina exactamente `## Fuentes normativas y oficiales`. No se exportan al PDF ni el encabezado ni las referencias de este apartado; deben conservarse en el Markdown para mantener la trazabilidad. Las referencias integradas en el contenido y los enlaces de los anexos explicativos se mantienen.
 - Presentar cada fuente mediante un elemento `- [Denominación precisa](URL oficial).` Si se especifican artículos consultados, colocarlos tras el enlace, antes del punto final.
 - Priorizar BOE, EUR-Lex, organismos públicos competentes y documentación oficial de estándares y tecnologías. Enlazar la fuente primaria concreta, preferentemente el texto consolidado cuando proceda.
 - No incluir documentos, PDF, enlaces de Drive o apuntes de academia aportados por el usuario en la bibliografía. Pueden utilizarse para detectar lagunas, pero las afirmaciones se contrastan con fuentes oficiales.

@@ -41,7 +41,8 @@ def main():
             comprobar = (comprobar_tabla if path.parent.name.startswith("bloque-02")
                           and path.name == "tema-01.md" else None)
             items.append(entrada_markdown(page, origin, css, path, titulo, bloque,
-                                          titulo.split(".", 1)[0], comprobar=comprobar))
+                                          titulo.split(".", 1)[0], comprobar=comprobar,
+                                          omitir_fuentes=True))
         guardar(page, origin, css, args, "Apuntes", NOMBRE, items, sum(TEMAS_POR_BLOQUE))
 
 

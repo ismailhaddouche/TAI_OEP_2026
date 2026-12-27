@@ -56,6 +56,7 @@ Para generar solo Resúmenes o Flashcards, instala las dependencias de Python de
 - `python -m scripts.pdf --help` muestra las opciones para cambiar la carpeta de salida, omitir el subtítulo de la portada o indicar un navegador o directorio de fuentes.
 - `python -m scripts.pdf --sin-cuadricula` exporta los cinco volúmenes sin cuadrícula (Flashcards siempre usa fondo liso). También puedes añadir `--sin-cuadricula` a cualquiera de los comandos de la tabla. La cuadrícula está activada por defecto salvo en Flashcards.
 - El PDF de Apuntes incluye por defecto el resaltado fluorescente de estudio. `python -m scripts.pdf apuntes --sin-resaltado` lo genera sin ese fondo; `python -m scripts.pdf todos --sin-resaltado` hace lo mismo al exportar los cinco PDF. El texto y los demás énfasis se conservan; no afecta a los otros volúmenes.
+- Cada Markdown de Apuntes debe conservar su apartado final `## Fuentes normativas y oficiales`. El generador de PDF lo omite íntegramente en todas las exportaciones (con o sin resaltado); la validación exige que exista en los archivos originales. Las referencias integradas en el contenido y los anexos explicativos se conservan.
 - La entrada `python scripts/exportar_pdf.py` sigue generando los tres volúmenes de Markdown.
 
 ## Validar las fuentes sin generar un PDF

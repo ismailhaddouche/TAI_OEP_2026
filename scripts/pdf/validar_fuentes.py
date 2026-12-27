@@ -68,6 +68,23 @@ def validar_resaltado(lineas, visibles):
             exigir(estado is None, prefijo + " sin cierre en el párrafo o celda")
 
 
+def separar_fuentes_apunte(fuente):
+    """Separar la bibliografía final obligatoria sin interpretar encabezados de código."""
+    lineas = fuente.splitlines(keepends=True)
+    visibles = list(lineas_fuera_de_codigo(fuente.splitlines()))
+    encabezados = [i for i, (linea, visible) in enumerate(zip(lineas, visibles))
+                   if visible and linea.rstrip() == "## Fuentes normativas y oficiales"]
+    exigir(len(encabezados) == 1, "Debe existir un único apartado «Fuentes normativas y oficiales»")
+    inicio = encabezados[0]
+    exigir(not any(visible and re.match(r"^ {0,3}#{1,6}\s", linea)
+                   for linea, visible in zip(lineas[inicio + 1:], visibles[inicio + 1:])),
+           "El apartado de fuentes debe ser el último encabezado")
+    exigir(any(visible and re.match(r"^ *- \[.+\]\(https?://", linea)
+               for linea, visible in zip(lineas[inicio + 1:], visibles[inicio + 1:])),
+           "El apartado de fuentes debe contener referencias oficiales")
+    return "".join(lineas[:inicio]), "".join(lineas[inicio:])
+
+
 def validar_apunte(fuente, titulo, bloque):
     lineas = fuente.splitlines()
     exigir(bool(lineas) and lineas[0] == titulo, "Título distinto del programa")
@@ -78,6 +95,7 @@ def validar_apunte(fuente, titulo, bloque):
           if visible and re.match(r"^ {0,3}# ", s)]
     exigir(h1 == [titulo], "Debe existir un único H1")
     validar_resaltado(lineas, visibles)
+    separar_fuentes_apunte(fuente)
 
 
 def texto_no_vacio(valor):

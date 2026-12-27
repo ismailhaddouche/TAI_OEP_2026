@@ -146,6 +146,8 @@ python -m scripts.pdf
 
 El [lanzador](scripts/pdf/todos.py) genera los cinco PDF en `dist/`. Para generar un volumen individual, añade `apuntes`, `flashcards`, `tests`, `supuestos` o `resumenes`.
 
+Las fuentes normativas y oficiales son obligatorias al final de cada archivo Markdown de Apuntes, para poder consultar y verificar las referencias en el repositorio. El apartado completo se omite de los PDF en todas las exportaciones; las referencias integradas en el contenido y los anexos explicativos se conservan.
+
 ### Apuntes con o sin resaltado
 
 Los PDF publicados incluyen el resaltado fluorescente en los párrafos y celdas de las tablas que contienen los conceptos esenciales. Esto permite una lectura comprensiva intermedia entre los resúmenes y el temario completo.
