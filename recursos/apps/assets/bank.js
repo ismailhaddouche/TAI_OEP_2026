@@ -142,12 +142,14 @@ export function configureTopicSampler(form, topics, entryKey, unit) {
     }
   }
 
-  function updateSelection(blockChanged = false) {
+  function updateSelection() {
     const enabled = enabledBlocks();
     updateMaster(allBlocks, blocks.map(({ toggle }) => toggle));
     for (const block of blocks) {
       block.details.hidden = !block.toggle.checked;
-      if (blockChanged && block.toggle.checked && enabled.length <= 2) block.details.open = true;
+      // No abrir ni cerrar un grupo visible al marcar casillas. Si reaparece,
+      // empieza cerrado y conserva sus temas marcados.
+      if (!block.toggle.checked) block.details.open = false;
       const inputs = block.topics.map(({ input }) => input);
       updateMaster(block.master, inputs);
       block.summaryCount.textContent = `${inputs.filter((input) => input.checked).length}/${inputs.length}`;
@@ -186,9 +188,9 @@ export function configureTopicSampler(form, topics, entryKey, unit) {
   quantity.addEventListener("input", updatePresets);
   allBlocks.addEventListener("change", () => {
     for (const block of blocks) block.toggle.checked = allBlocks.checked;
-    updateSelection(true);
+    updateSelection();
   });
-  blockList.addEventListener("change", updateSelection.bind(null, true));
+  blockList.addEventListener("change", () => updateSelection());
   allTopics.addEventListener("change", () => {
     for (const block of enabledBlocks()) {
       for (const { input } of block.topics) input.checked = allTopics.checked;

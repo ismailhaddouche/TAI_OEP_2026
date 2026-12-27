@@ -49,18 +49,28 @@ def verificar_datos(repositorio=REPOSITORIO, referencia=REFERENCIA):
 
 def seleccionar_temas(page, ids):
     """Seleccionar varios bloques y después únicamente los temas solicitados."""
+    assert page.locator(".topic-group[open]").count() == 0
     page.locator("#all-blocks").uncheck()
     assert page.locator("#start").is_disabled()
     for bloque in sorted({id.split(".")[0] for id in ids}):
         page.locator(f'#blocks input[value="{bloque}"]').check()
+    assert page.locator(".topic-group[open]").count() == 0
     page.locator("#all-topics").uncheck()
+    assert page.locator(".topic-group[open]").count() == 0
     assert page.locator("#start").is_disabled()
     for id in ids:
         bloque = id.split(".")[0]
         grupo = page.locator(f'.topic-group[data-block="{bloque}"]')
         if grupo.get_attribute("open") is None:
             grupo.locator("summary").click()
-        grupo.locator(f'input[data-topic="{id}"]').check()
+        entrada = grupo.locator(f'input[data-topic="{id}"]')
+        abiertos = page.locator(".topic-group[open]").count()
+        entrada.check()
+        assert grupo.get_attribute("open") is not None
+        entrada.uncheck()
+        assert grupo.get_attribute("open") is not None
+        entrada.check()
+        assert page.locator(".topic-group[open]").count() == abiertos
     assert not page.locator("#start").is_disabled()
 
 
@@ -79,7 +89,10 @@ def comprobar_sorteo_multitema(page, base, app):
         page.locator('#blocks input[value="II"]').uncheck()
         assert not page.locator('.topic-group[data-block="II"]').is_visible()
         assert int(page.locator("#quantity").get_attribute("max")) == sum(cantidades[t] for t in temas if t.startswith("III."))
+        assert page.locator('.topic-group[data-block="III"]').get_attribute("open") is not None
         page.locator('#blocks input[value="II"]').check()
+        assert page.locator('.topic-group[data-block="II"]').get_attribute("open") is None
+        assert page.locator('.topic-group[data-block="III"]').get_attribute("open") is not None
         assert int(page.locator("#quantity").get_attribute("max")) == sum(cantidades[t] for t in temas)
         page.locator("#quantity").fill(str(cantidad))
         expected_distribution = "4 por tema." if cantidad == 20 else "2 o 3 por tema"
