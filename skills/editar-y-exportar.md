@@ -1,6 +1,6 @@
 # Editar y exportar
 
-Guía operativa para mantener las fuentes, generar los cinco volúmenes y publicar versiones completas. Los criterios de redacción y diseño se definen en [estilo.md](estilo.md); las reglas de trabajo en [AGENTS.md](../AGENTS.md).
+Guía operativa para mantener las fuentes, generar los seis PDF y publicar versiones completas. Los criterios de redacción y diseño se definen en [estilo.md](estilo.md); las reglas de trabajo en [AGENTS.md](../AGENTS.md).
 
 [GitHub](#en-github) · [Exportación local](#en-local) · [Validación](#validar-las-fuentes-sin-generar-un-pdf) · [Editar Tests y Supuestos](#editar-tests-y-supuestos) · [Arquitectura](#dónde-cambiar-cada-cosa) · [Comprobación de publicación](#comprobar-una-publicación)
 
@@ -10,16 +10,16 @@ Guía operativa para mantener las fuentes, generar los cinco volúmenes y public
 
 Las solicitudes de cambio con destino a `main` ejecutan la validación de fuentes en Python. La exportación y la publicación se ejecutan según los eventos descritos a continuación.
 
-Cada push a `main` activa el [workflow de exportación](../.github/workflows/exportar-pdf.yml). GitHub Actions valida las fuentes de los cinco volúmenes, genera los cinco PDF y publica la nueva versión en Releases cuando todos están subidos. Se crea una release borrador por commit y se comprueba que siga siendo el último de `main` antes de publicar; las ejecuciones antiguas no deben reemplazar la versión más reciente. Mientras tanto, los [enlaces directos del README](../README.md#descargar-los-cinco-pdf) siguen apuntando a la última versión publicada.
+Cada push a `main` activa el [workflow de exportación](../.github/workflows/exportar-pdf.yml). GitHub Actions valida las fuentes de los seis PDF, genera los seis PDF y publica la nueva versión en Releases cuando todos están subidos. Se crea una release borrador por commit y se comprueba que siga siendo el último de `main` antes de publicar; las ejecuciones antiguas no deben reemplazar la versión más reciente. Mientras tanto, los [enlaces directos del README](../README.md#descargar-los-seis-pdf) siguen apuntando a la última versión publicada.
 
-Para ejecutar el workflow manualmente, abre **Actions → Exportar los cinco PDF A4 de TAI → Run workflow**. Elige la rama `main` para publicar en Releases. En otras ramas, los PDF quedan disponibles en **Artifacts** dentro de la ejecución.
+Para ejecutar el workflow manualmente, abre **Actions → Exportar los seis PDF A4 de TAI → Run workflow**. Elige la rama `main` para publicar en Releases. En otras ramas, los PDF quedan disponibles en **Artifacts** dentro de la ejecución.
 
 ### Desde un fork
 
 1. Si tu cuenta tiene permiso, usa **Fork** en GitHub. No hace falta publicar la copia para generar los PDF.
 2. En la copia, entra en **Actions** y habilita los workflows si GitHub lo pide.
-3. Ve a **Exportar los cinco PDF A4 de TAI → Run workflow** y elige la rama.
-4. Abre esa ejecución y descarga los cinco volúmenes en **Artifacts**. Cada ZIP contiene un PDF.
+3. Ve a **Exportar los seis PDF A4 de TAI → Run workflow** y elige la rama.
+4. Abre esa ejecución y descarga los seis PDF en **Artifacts**. Cada ZIP contiene un PDF.
 
 La exportación desde un fork usa los permisos de lectura del workflow. Los artefactos se conservan durante 30 días. La publicación automática en Releases está activada para la rama `main` del repositorio original. En un fork, puedes habilitarla en **Settings → Secrets and variables → Actions → Variables** creando la variable de repositorio `PUBLICAR_PDF_EN_RELEASES=true`. No es necesario editar el workflow ni aportar tokens personales. Actualiza en ese caso los enlaces de Releases en el README. Consulta [cómo adaptar el fork](../README.md#publicar-las-apps-desde-un-fork).
 
@@ -40,24 +40,25 @@ python -m scripts.pdf
 
 En PowerShell, activa el entorno con `.venv\Scripts\Activate.ps1`. En Linux, si faltan bibliotecas de Chromium, usa `python -m playwright install --with-deps chromium`.
 
-El lanzador `scripts/pdf/todos.py` llama a los cinco generadores independientes y no reemplaza los PDF existentes hasta que termina la generación de todos los volúmenes solicitados. Para generar solo uno, usa el subcomando o el módulo correspondiente:
+El lanzador `scripts/pdf/todos.py` llama a los cinco generadores independientes (Supuestos produce dos PDF por modalidad) y no reemplaza los PDF existentes hasta que termina la generación de todos los volúmenes solicitados. Para generar solo uno, usa el subcomando o el módulo correspondiente:
 
 | Volumen | Comando principal | Archivo de salida en `dist/` |
 | --- | --- | --- |
 | Apuntes | `python -m scripts.pdf apuntes` | `Apuntes-TAI-2026.pdf` |
 | Flashcards | `python -m scripts.pdf flashcards` | `Flashcards-TAI-2026.pdf` |
 | Tests | `python -m scripts.pdf tests` | `Tests-TAI-2026.pdf` |
-| Supuestos | `python -m scripts.pdf supuestos` | `Supuestos-TAI-2026.pdf` |
+| Supuestos de Desarrollo | `python -m scripts.pdf supuestos-desarrollo` | `Supuestos-Desarrollo-TAI-2026.pdf` |
+| Supuestos de Sistemas | `python -m scripts.pdf supuestos-sistemas` | `Supuestos-Sistemas-TAI-2026.pdf` |
 | Resúmenes | `python -m scripts.pdf resumenes` | `Resumenes-TAI-2026.pdf` |
 
-También puedes invocar directamente los módulos `scripts.pdf.apuntes`, `scripts.pdf.flashcards`, `scripts.pdf.tests`, `scripts.pdf.supuestos` y `scripts.pdf.resumenes` mediante `python -m`.
+También puedes invocar directamente los módulos `scripts.pdf.apuntes`, `scripts.pdf.flashcards`, `scripts.pdf.tests`, `scripts.pdf.supuestos` y `scripts.pdf.resumenes` mediante `python -m`. `python -m scripts.pdf supuestos` o `python -m scripts.pdf.supuestos` exportan ambas modalidades; el módulo directo admite `--modalidad desarrollo` o `--modalidad sistemas`.
 
 Para generar solo Resúmenes o Flashcards, instala las dependencias de Python de `requirements.txt` y las fuentes. No necesitas instalar Pandoc, Node.js ni el navegador Chromium.
 - `python -m scripts.pdf --help` muestra las opciones para cambiar la carpeta de salida, omitir el subtítulo de la portada o indicar un navegador o directorio de fuentes.
-- `python -m scripts.pdf --sin-cuadricula` exporta los cinco volúmenes sin cuadrícula (Flashcards siempre usa fondo liso). También puedes añadir `--sin-cuadricula` a cualquiera de los comandos de la tabla. La cuadrícula está activada por defecto salvo en Flashcards.
-- El PDF de Apuntes incluye por defecto el resaltado fluorescente de estudio. `python -m scripts.pdf apuntes --sin-resaltado` lo genera sin ese fondo; `python -m scripts.pdf todos --sin-resaltado` hace lo mismo al exportar los cinco PDF. El texto y los demás énfasis se conservan; no afecta a los otros volúmenes.
+- `python -m scripts.pdf --sin-cuadricula` exporta los seis PDF sin cuadrícula (Flashcards siempre usa fondo liso). También puedes añadir `--sin-cuadricula` a cualquiera de los comandos de la tabla. La cuadrícula está activada por defecto salvo en Flashcards.
+- El PDF de Apuntes incluye por defecto el resaltado fluorescente de estudio. `python -m scripts.pdf apuntes --sin-resaltado` lo genera sin ese fondo; `python -m scripts.pdf todos --sin-resaltado` hace lo mismo al exportar los seis PDF. El texto y los demás énfasis se conservan; no afecta a los otros volúmenes.
 - Cada Markdown de Apuntes debe conservar su apartado final `## Fuentes normativas y oficiales`. El generador de PDF lo omite íntegramente en todas las exportaciones (con o sin resaltado); la validación exige que exista en los archivos originales. Las referencias integradas en el contenido y los anexos explicativos se conservan.
-- La entrada `python scripts/exportar_pdf.py` sigue generando Apuntes, Tests y Supuestos.
+- La entrada `python scripts/exportar_pdf.py` sigue generando Apuntes, Tests y los dos PDF de Supuestos.
 
 ## Validar las fuentes sin generar un PDF
 
@@ -65,6 +66,7 @@ Desde la raíz, con Python y sin dependencias externas:
 
 ```bash
 python -m scripts.pdf.validar_fuentes
+python -m scripts.validar_modalidades
 ```
 
 | Fuente | Inventario y comprobaciones |
@@ -72,22 +74,22 @@ python -m scripts.pdf.validar_fuentes
 | Apuntes | 34 temas, títulos, cabeceras, inventario, etiquetas de código y rutas de imágenes Markdown. |
 | Flashcards | 34 mazos de 100 flashcards, título literal, ID consecutivo, anversos únicos en todo el banco y reversos únicos en los bloques técnicos. |
 | Tests | 34 cuestionarios de al menos 100 preguntas por tema, de extensión variable, JSON con alternativas, claves y explicaciones; sin duplicados literales entre tests y entre el 15 % y el 35 % de claves de cada letra por test. Las preguntas con referencia INAP se cotejan con el JSON histórico: enunciado, alternativas, clave definitiva, ausencia de anulación y unicidad de origen. |
-| Supuestos | 15 JSON de 20 preguntas con enunciado y diagrama, alternativas, claves y explicaciones; entre tres y siete claves de cada letra por caso. |
+| Supuestos | Banco ampliable de JSON de 20 preguntas con enunciado y diagrama, alternativas, claves y explicaciones; entre tres y siete claves de cada letra por caso. |
 | Resúmenes | 34 resúmenes JSON; dos páginas con cinco a ocho recuadros por página. |
 | Anexos explicativos | Una explicación obligatoria por pregunta dentro de cada JSON de Tests o Supuestos; enlaces válidos a los apartados citados. Los anexos se generan exclusivamente al exportar. |
 
 El validador general exige exactamente los 34 archivos Markdown de Apuntes y rechaza Markdown nuevo en las demás carpetas de material. Comprueba los inventarios JSON, las claves duplicadas dentro de los JSON de Tests y Supuestos e imágenes sin referencia en `recursos/imagenes/`. GitHub Actions lo ejecuta antes de instalar las dependencias de exportación.
 
-`python -m scripts.pdf.validar_flashcards` comprueba los mazos JSON. `python -m scripts.pdf.validar_tests` comprueba el banco de tests y verifica su cobertura, las claves y los enlaces; `python -m scripts.pdf.validar_supuestos` comprueba los casos. La revisión editorial comprueba la exactitud, la dificultad, la unicidad de la respuesta válida y que los apartados citados respalden cada explicación. La maquetación A4 se comprueba visualmente.
+`python -m scripts.pdf.validar_flashcards` comprueba los mazos JSON. `python -m scripts.pdf.validar_tests` comprueba el banco de tests y verifica su cobertura, las claves y los enlaces; `python -m scripts.pdf.validar_supuestos` comprueba los casos. `python -m scripts.validar_modalidades` verifica una incorporación futura de Sistemas en una copia temporal, rechaza referencias cruzadas entre modalidades y coteja los seis nombres de salida. La revisión editorial comprueba la exactitud, la dificultad, la unicidad de la respuesta válida y que los apartados citados respalden cada explicación. La maquetación A4 se comprueba visualmente.
 
 ## Editar Tests y Supuestos
 
 | Material | Fuente única | Cobertura |
 | --- | --- | --- |
 | Tests | `apuntes/tests/bloque-NN-tema-NN.json` | 34 temas; mínimo 100 preguntas por tema. |
-| Supuestos | `apuntes/practico/supuesto-NN.json` | 15 casos, 20 preguntas por caso; SVG en `apuntes/practico/diagramas/`. |
+| Supuestos | `apuntes/practico/supuesto-NN.json` | 15 casos iniciales de Desarrollo, ampliable a ambas modalidades; 20 preguntas por caso; SVG en `apuntes/practico/diagramas/`. |
 
-Los JSON de Tests tienen `id` (por ejemplo, `I.1`), `title` (título literal del programa) y `questions`. Los de Supuestos tienen `id` entero, `title`, `statement` (Markdown con el enunciado y el enlace al diagrama) y `questions`. Cada pregunta utiliza el mismo formato:
+Los JSON de Tests tienen `id` (por ejemplo, `I.1`), `title` (título literal del programa) y `questions`. Los de Supuestos tienen `id` entero, `modality` (obligatorio: `desarrollo` o `sistemas`), `title`, `statement` (Markdown con el enunciado y el enlace al diagrama) y `questions`. Los casos 1–15 de Desarrollo conservan su ID y contenido. Para añadir un caso admitido mediante Issue, crea el siguiente `supuesto-NN.json` (a partir de 16) y su SVG único; no reinicies la numeración para Sistemas. Declara la modalidad y cita únicamente apartados de los bloques correspondientes: II + III para Desarrollo, II + IV para Sistemas, incluyendo los dos a lo largo de las 20 preguntas. El generador y la app descubren automáticamente los casos. Añade el enlace al apartado de la modalidad en el README. No es necesario editar listas, límites o workflows. Cada pregunta utiliza el mismo formato:
 
 ```json
 {
@@ -138,7 +140,7 @@ Los workflows usan las mismas fuentes desde la raíz y validan antes de construi
 | Validación de fuentes | `scripts/pdf/validar_fuentes.py`, `scripts/pdf/validar_tests.py`, `scripts/pdf/validar_supuestos.py`, `scripts/pdf/validar_flashcards.py` |
 | Publicación en Releases | `.github/workflows/exportar-pdf.yml` |
 
-Para editar contenido, sigue la [guía editorial](estilo.md). No alteres el inventario ni el programa oficial salvo autorización expresa. Los recuentos de preguntas, flashcards y supuestos se comprueban en sus validadores y generadores. Después de editar, valida las fuentes y revisa el diff. Genera el PDF correspondiente solo si se solicita una exportación local o una comprobación de diseño. En las revisiones ordinarias de contenido, la inspección visual del PDF corresponde al usuario; GitHub Actions conserva sus controles automáticos.
+Para editar contenido, sigue la [guía editorial](estilo.md). Material cerrado el 28/12/2026: solo se admiten correcciones del material incluido o nuevos supuestos de Desarrollo y Sistemas mediante Issue. No alterar el programa oficial ni ampliar los otros materiales. Los recuentos de preguntas, flashcards y supuestos se comprueban en sus validadores y generadores. Después de editar, valida las fuentes y revisa el diff. Genera el PDF correspondiente solo si se solicita una exportación local o una comprobación de diseño. En las revisiones ordinarias de contenido, la inspección visual del PDF corresponde al usuario; GitHub Actions conserva sus controles automáticos.
 
 ## Estilos e iconos
 
@@ -150,7 +152,7 @@ Si el exportador de Resúmenes o Flashcards no encuentra las fuentes DejaVu Sans
 
 ### Maquetación de supuestos
 
-Los diagramas principales son SVG vectoriales editables en `apuntes/practico/diagramas/`. El generador mide las etiquetas después de ajustar el SVG a A4 y exige un mínimo de 9 pt, mantiene el enunciado en la primera página y comprueba las 20 preguntas del caso y su solucionario. No reducir las fuentes para ganar espacio: compactar la distribución del diagrama. Las preguntas se mantienen juntas cuando caben en una página; las de mayor extensión pueden continuar en la siguiente conservando sus alternativas agrupadas.
+Cada modalidad tiene portada, índice, numeración, casos, solucionarios y anexos propios. El ribete superior se divide en dos mitades de los colores canónicos: II verde y III azul para Desarrollo; II verde y IV granate para Sistemas. El PDF sin casos publica una entrada de aviso de banco vacío, sin ejercicios ni soluciones ficticios. Los diagramas principales son SVG vectoriales editables en `apuntes/practico/diagramas/`. El generador mide las etiquetas después de ajustar el SVG a A4 y exige un mínimo de 9 pt, mantiene el enunciado en la primera página y comprueba las 20 preguntas del caso y su solucionario. No reducir las fuentes para ganar espacio: compactar la distribución del diagrama. Las preguntas se mantienen juntas cuando caben en una página; las de mayor extensión pueden continuar en la siguiente conservando sus alternativas agrupadas.
 
 ### Fuentes de flashcards
 
@@ -162,13 +164,13 @@ El volumen Flashcards usa A4 vertical, portada común, ribetes de bloque, firma 
 
 ## Comprobar una publicación
 
-1. En la pestaña **Actions** del repositorio que mantienes, abre la ejecución correspondiente al commit de `main`. Comprueba que los pasos de validación, generación y subida de los cinco artefactos hayan terminado correctamente.
+1. En la pestaña **Actions** del repositorio que mantienes, abre la ejecución correspondiente al commit de `main`. Comprueba que los pasos de validación, generación y subida de los seis artefactos hayan terminado correctamente.
 2. En los registros de generación, comprueba los recuentos fijos: Resúmenes, 69 páginas; Flashcards, 6.801 páginas. Los otros PDF pueden variar de extensión según el contenido.
-3. Comprueba el trabajo de publicación y verifica en **Releases** de ese mismo repositorio que la etiqueta `pdf-<SHA>` corresponde al commit publicado y que figuran los cinco PDF no vacíos, con los nombres de la tabla de exportación.
-4. Comprueba los cinco enlaces de descarga del README y, cuando se modifique el inventario o las rutas, sus enlaces por tema. No confundas una ejecución exitosa que ha omitido la publicación por existir un commit posterior con una release nueva.
+3. Comprueba el trabajo de publicación y verifica en **Releases** de ese mismo repositorio que la etiqueta `pdf-<SHA>` corresponde al commit publicado y que figuran los seis PDF no vacíos, con los nombres de la tabla de exportación.
+4. Comprueba los seis enlaces de descarga del README y, cuando se modifique el inventario o las rutas, sus enlaces por tema. No confundas una ejecución exitosa que ha omitido la publicación por existir un commit posterior con una release nueva.
 
 Si falla la validación, corrige el archivo y vuelve a ejecutar los controles de fuentes. Si falla la exportación, revisa el mensaje del generador y las dependencias. Si falla la publicación, comprueba los registros del trabajo `publicar` y el estado de la release. No publiques una versión parcial ni edites los PDF generados como sustituto de corregir las fuentes. La versión anterior permanece disponible hasta que una nueva release completa se publica.
 
 ## Apps de apuntes, flashcards, tests, supuestos prácticos y exámenes oficiales
 
-La [guía de las apps](app-web.md) describe la prueba en local y su publicación conjunta en GitHub Pages. Los exámenes oficiales se distribuyen como archivo histórico JSON y app; no forman un sexto PDF.
+La [guía de las apps](app-web.md) describe la prueba en local y su publicación conjunta en GitHub Pages. Los exámenes oficiales se distribuyen como archivo histórico JSON y app; no forman un PDF adicional.

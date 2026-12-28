@@ -7,7 +7,7 @@ description: Mantener, validar y publicar las apps estáticas de apuntes, flashc
 
 Las interfaces usan HTML, CSS y módulos JavaScript sin dependencias externas. El portal y los recursos compartidos viven en `recursos/apps/`.
 
-Las apps son la versión interactiva de los apuntes, flashcards, tests y supuestos prácticos que se publican en PDF. Ambos formatos se generan a partir de las mismas fuentes del repositorio. La app de exámenes oficiales se genera desde el archivo histórico del INAP y es independiente de los PDF y los bancos de práctica. El README reúne los [accesos para practicar en línea](../README.md#practicar-en-línea) y las [descargas en PDF](../README.md#descargar-los-cinco-pdf).
+Las apps son la versión interactiva de los apuntes, flashcards, tests y supuestos prácticos que se publican en PDF. Ambos formatos se generan a partir de las mismas fuentes del repositorio. La app de exámenes oficiales se genera desde el archivo histórico del INAP y es independiente de los PDF y los bancos de práctica. El README reúne los [accesos para practicar en línea](../README.md#practicar-en-línea) y las [descargas en PDF](../README.md#descargar-los-seis-pdf).
 
 | App | Interfaz | Fuente de datos |
 | --- | --- | --- |
@@ -19,7 +19,7 @@ Las apps son la versión interactiva de los apuntes, flashcards, tests y supuest
 
 ## Editar
 
-Cambia las preguntas, claves y explicaciones en el mismo objeto del JSON de Tests o Supuestos; cambia `statement` para el enunciado general del Supuesto. Cambia las flashcards en los JSON por tema. Los tests y las flashcards conservan los 34 títulos del programa oficial. El constructor incorpora también los 15 supuestos, con los enunciados y las preguntas en el orden de cada fuente, y vuelca los datos en `dist/apps/`. Tests y supuestos comparten el formato de pregunta en la exportación web. Los Tests admiten un número variable de preguntas por tema (mínimo 100); el constructor obtiene el total de los arrays `questions`. Los datos de `dist/apps/` son derivados: nunca editar los `data.json` de salida. La validación de la app coteja enunciados, alternativas, claves y explicaciones con los JSON fuente de los 34 temas y 15 casos. Las preguntas procedentes del INAP conservan su metadato `origin`, del que se genera el enlace al examen original. Los campos Markdown se conservan y el constructor transforma `answer` (A–D) al índice de la opción que usa la interfaz; no se modifica la corrección ni el diseño.
+Cambia las preguntas, claves y explicaciones en el mismo objeto del JSON de Tests o Supuestos; cambia `statement` para el enunciado general del Supuesto. Cambia las flashcards en los JSON por tema. Los tests y las flashcards conservan los 34 títulos del programa oficial. El constructor incorpora también todos los supuestos de ambas modalidades, con los enunciados y las preguntas en el orden de cada fuente, y vuelca los datos en `dist/apps/`. Tests y supuestos comparten el formato de pregunta en la exportación web. Los Tests admiten un número variable de preguntas por tema (mínimo 100); el constructor obtiene el total de los arrays `questions`. Los datos de `dist/apps/` son derivados: nunca editar los `data.json` de salida. La validación de la app coteja enunciados, alternativas, claves y explicaciones con los JSON fuente de los 34 temas y todos los casos. Las preguntas procedentes del INAP conservan su metadato `origin`, del que se genera el enlace al examen original. Los campos Markdown se conservan y el constructor transforma `answer` (A–D) al índice de la opción que usa la interfaz; no se modifica la corrección ni el diseño.
 
 El `app.js` de tests, supuestos y flashcards configura su sesión a través de [`common.js`](../recursos/apps/assets/common.js), que carga el banco y gestiona los errores. El [selector múltiple y el sorteo equilibrado por tema](../recursos/apps/assets/bank.js) se comparten entre tests y flashcards. El [renderizado Markdown](../recursos/apps/assets/markdown.js) se comparte entre tests, supuestos y flashcards; el lector usa Pandoc.
 
@@ -35,6 +35,12 @@ Conserva las rutas relativas de los recursos para que funcionen bajo el prefijo 
 - Cada inicio o reinicio realiza un sorteo nuevo y sin reposición, con reparto lo más equilibrado posible **por tema**, no por bloque. Por ejemplo, 20 preguntas de 5 temas son 4 preguntas de cada tema, escogidas aleatoriamente del banco del tema y mezcladas al final. Las plazas sobrantes se asignan aleatoriamente entre temas; si un tema se agota se redistribuyen. Si la cantidad es menor que el número de temas, se sortean temas distintos, con al menos uno de cada bloque con temas seleccionados.
 - `bank.js` contiene la selección y el algoritmo común. Ambas apps deben mantener la misma configuración, estética, límites y comportamiento (sin alterar los modos de corrección ni la cola de repaso).
 
+## Selección de modalidad (Supuestos)
+
+- Antes de elegir el caso, seleccionar Desarrollo (bloques II + III) o Sistemas (bloques II + IV). No hay modalidad preseleccionada. Se muestran únicamente los casos de la modalidad elegida, conservando el ID global de la fuente.
+- Cambiar de modalidad limpia la selección anterior y deshabilita el inicio hasta elegir un caso. Cuando una modalidad esté vacía, mostrar un aviso explícito y deshabilitar el selector y el inicio; no crear ejercicios ficticios.
+- Los nuevos casos válidos entran automáticamente al reconstruir la app desde los JSON, sin listas manuales. Las respuestas y los dos modos de corrección se mantienen sin cambios. Al recargar se reinicia la aplicación.
+
 ## Estilo compartido
 
 Las cinco apps y el portal usan `recursos/apps/assets/base.css`: fondo blanco, texto negro, azul bolígrafo (`#174A9C`) para navegación y acciones principales y rojo (`#C00000`) para títulos, avisos y errores. La corrección de respuestas añade siempre una etiqueta textual, no depende solo del color.
@@ -45,7 +51,7 @@ Los acentos de bloque se generan en `dist/apps/assets/bloques.css` desde `COLORE
 
 - Apuntes: el tema seleccionado determina el bloque de todas sus píldoras.
 - Tests y flashcards: el bloque se actualiza con cada pregunta o flashcard, incluso en sesiones mezcladas. El mapa de preguntas y el desglose de resultados conservan el color de cada bloque.
-- Supuestos: el enunciado es de Desarrollo (III). Cada pregunta toma el bloque de las referencias de su campo `explanation`; si cita varios bloques o ninguno, conserva la base neutra.
+- Supuestos: cada caso declara `modality` y la exportación incluye `modalityLabel` y `blocks` desde el inventario canónico. El enunciado y el selector muestran un ribete de dos colores (II + III o II + IV). El contorno del enunciado emplea el bloque principal III o IV. Cada pregunta toma el bloque de los enlaces a Apuntes de su campo `explanation`; si cita ambos bloques, conserva la base neutra.
 - Exámenes: la primera parte conserva la base neutra; la segunda usa el bloque III o IV del supuesto elegido. No se asigna un bloque a las preguntas de teoría sin clasificación oficial.
 
 ## Lector de apuntes
@@ -89,11 +95,11 @@ python -m http.server 8000 --directory dist/apps
 
 Si se ha construido con `--repositorio` y `--referencia` personalizados, pasa los mismos parámetros a `scripts.validar_app_estilo` para cotejar los enlaces generados.
 
-Abre [el portal de las apps](http://localhost:8000/) para comprobar las cinco interfaces. El validador del lector contrasta todos los bloques de texto, tablas y diagramas con la fuente, verifica sus recursos y prueba la navegación en Chromium móvil. El validador de estilo comprueba el logotipo, la cuadrícula, los bordes uniformes, la navegación y los colores de bloque en las seis páginas en móvil y escritorio. El constructor comprueba los 34 cuestionarios, los 34 mazos, los 15 supuestos y sus anexos, y el archivo de exámenes oficiales. Si cambias los validadores, ejecuta también `python -m scripts.pdf.validar_fuentes`.
+Abre [el portal de las apps](http://localhost:8000/) para comprobar las cinco interfaces. El validador del lector contrasta todos los bloques de texto, tablas y diagramas con la fuente, verifica sus recursos y prueba la navegación en Chromium móvil. El validador de estilo comprueba el logotipo, la cuadrícula, los bordes uniformes, la navegación y los colores de bloque en las seis páginas en móvil y escritorio. El constructor comprueba los 34 cuestionarios, los 34 mazos, todos los supuestos y sus anexos, y el archivo de exámenes oficiales. Si cambias los validadores, ejecuta también `python -m scripts.pdf.validar_fuentes`.
 
 - En apuntes, selecciona un apartado con subapartados, verifica que se anuncien sus encabezados y que las tablas e imágenes se vean completas. Prueba los botones, las flechas y los gestos, incluyendo la última píldora.
 - En Tests y Flashcards, prueba una selección de varios bloques y temas concretos. Verifica que solo aparezcan los temas elegidos, que los límites se actualicen y que, al elegir 5 temas y 20 entradas, salgan exactamente 4 de cada uno, sin repeticiones. Prueba también una cantidad no divisible y desmarca un bloque y vuelve a marcarlo. Cada nuevo inicio o reinicio sortea de nuevo. Comprueba la corrección inmediata y usa el navegador de preguntas en el modo final para cambiar una respuesta. Finaliza y revisa los errores y las omisiones.
-- En supuestos, elige un caso y abre su diagrama. Comprueba el enunciado, las preguntas con código y las explicaciones en los dos modos. En el modo final, verifica que puedes modificar respuestas y finalizar con preguntas pendientes.
+- En supuestos, prueba ambas modalidades, el cambio de modalidad, el filtrado de casos y el estado vacío. Elige un caso y abre su diagrama. Comprueba el enunciado, las preguntas con código y las explicaciones en los dos modos. En el modo final, verifica que puedes modificar respuestas y finalizar con preguntas pendientes.
 - En exámenes oficiales, comprueba los años y modelos, la transición entre partes y la consulta del enunciado. Prueba los dos modos, incluyendo cambios de respuesta, anulaciones, reservas computables, omisiones y las puntuaciones separadas.
 - En flashcards, la izquierda devuelve la flashcard al final de la cola y la derecha la retira. Deshacer restaura la última flashcard y su estado. Verifica los botones, las flechas y los gestos en móvil. Reiniciar sortea una selección con la misma configuración y recargar vuelve a la pantalla de configuración.
 

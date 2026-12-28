@@ -8,7 +8,7 @@ from .marcado_resumenes import texto_visible
 from ..validar_examenes import leer_examenes
 from .validar_flashcards import leer_mazos
 from .programa import (
-    ROOT, CARPETAS_BLOQUES, ROMANOS, TEMAS_POR_BLOQUE, PRACTICE_COUNT,
+    ROOT, CARPETAS_BLOQUES, ROMANOS, TEMAS_POR_BLOQUE,
 )
 from .cuestionarios import lineas_fuera_de_codigo, leer_json
 from .validar_tests import inventario, validar_banco
@@ -212,7 +212,7 @@ def main():
         return 1
     total = sum(TEMAS_POR_BLOQUE)
     print(f"Fuentes validadas: {total} apuntes, {total} tests con sus explicaciones completas, "
-          f"{total} resúmenes, {total} mazos de flashcards, {PRACTICE_COUNT} supuestos con sus claves y "
+          f"{total} resúmenes, {total} mazos de flashcards, {len(leer_supuestos())} supuestos con sus claves y "
           f"{len(leer_examenes())} exámenes oficiales.")
     return 0
 

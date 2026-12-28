@@ -7,7 +7,7 @@ from . import AUTOR, TELEGRAM_GRUPO, WEB_GRUPO
 
 _MM = 72 / 25.4
 AZUL = (23 / 255, 74 / 255, 156 / 255)
-SUBTITULO = "Diseñado para el supuesto de Desarrollo"
+SUBTITULO = "Material de preparación para TAI"
 CREDITO = "Producto colaborativo del grupo TAI AGE"
 ENLACES_GRUPO = (("Web del grupo TAI AGE", WEB_GRUPO), ("TAI AGE TELEGRAM", TELEGRAM_GRUPO))
 LICENCIA_TITULO = "Licencia del material · CC BY-NC-SA 4.0"
@@ -30,26 +30,26 @@ def _enlazar(pagina, caja, texto, url, *, alineacion=0):
     pagina.insert_link({"kind": fitz.LINK_URI, "from": caja, "uri": url})
 
 
-def _anadir_subtitulo(pagina, titulo, centro):
+def _anadir_subtitulo(pagina, titulo, centro, subtitulo):
     titulos = pagina.search_for(titulo)
     if len(titulos) != 1:
         raise ValueError(f"{titulo}: no se encontró un título único en la portada.")
     fuente = fitz.Font("helv")
     tamano = 12
-    ancho = fuente.text_length(SUBTITULO, fontsize=tamano)
+    ancho = fuente.text_length(subtitulo, fontsize=tamano)
     base = titulos[0].y1 + 4 + fuente.ascender * tamano
     if base - fuente.descender * tamano >= 112 * _MM:
         raise ValueError(f"{titulo}: no hay espacio para el subtítulo antes de la atribución.")
-    pagina.insert_text((centro - ancho / 2, base), SUBTITULO,
+    pagina.insert_text((centro - ancho / 2, base), subtitulo,
                        fontname="helv", fontsize=tamano, color=AZUL)
 
 
-def decorar_portada(pagina, titulo, con_subtitulo):
+def decorar_portada(pagina, titulo, con_subtitulo, *, subtitulo=None):
     # Centro del área útil, con márgenes izquierdo y derecho de 25 y 15 mm.
     centro = (pagina.rect.width + 10 * _MM) / 2
     izquierda, derecha = centro - 75 * _MM, centro + 75 * _MM
     if con_subtitulo:
-        _anadir_subtitulo(pagina, titulo, centro)
+        _anadir_subtitulo(pagina, titulo, centro, subtitulo or SUBTITULO)
     _escribir(pagina, fitz.Rect(izquierda, 112 * _MM, derecha, 122 * _MM),
               CREDITO, 13, fuente="hebo", color=AZUL, alineacion=1)
     for (texto, url), (x0, x1) in zip(ENLACES_GRUPO, ((izquierda, centro), (centro, derecha))):
@@ -61,8 +61,8 @@ def decorar_portada(pagina, titulo, con_subtitulo):
     _enlazar(pagina, fitz.Rect(izquierda, 181 * _MM, derecha, 190 * _MM), LICENCIA_URL, LICENCIA_URL)
 
 
-def comprobar_portada(pagina, titulo, con_subtitulo):
-    principal = (titulo, SUBTITULO) if con_subtitulo else (titulo,)
+def comprobar_portada(pagina, titulo, con_subtitulo, *, subtitulo=None):
+    principal = (titulo, subtitulo or SUBTITULO) if con_subtitulo else (titulo,)
     etiquetas = (texto for texto, _ in ENLACES_GRUPO)
     esperado = "\n".join((*principal, CREDITO, *etiquetas, LICENCIA_TITULO, LICENCIA_TEXTO, LICENCIA_URL))
     contenido = fitz.Rect(0, 0, pagina.rect.width, pagina.rect.height - 15 * _MM)

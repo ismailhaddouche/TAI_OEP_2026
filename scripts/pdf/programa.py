@@ -12,8 +12,18 @@ CARPETAS_BLOQUES = (
     "bloque-04-sistemas-y-comunicaciones",
 )
 TEMAS_POR_BLOQUE = (9, 6, 9, 10)
-PRACTICE_COUNT = 15
+SUPUESTOS_INICIALES = 15
 PREGUNTAS_SUPUESTO = 20
+# Modalidades del banco práctico; identificadores estables en los JSON.
+MODALIDADES_SUPUESTOS = {
+    "desarrollo": ("Desarrollo", ("II", "III")),
+    "sistemas": ("Sistemas", ("II", "IV")),
+}
+
+
+def nombre_pdf_supuestos(modalidad):
+    nombre, _ = MODALIDADES_SUPUESTOS[modalidad]
+    return f"Supuestos-{nombre}-TAI-2026.pdf"
 
 
 def leer_programa(raiz=ROOT):

@@ -518,7 +518,7 @@ def index_body(items, index_pages):
 
 
 def export_volume(page, title, path, items, origin, css, author, expected_entries, nota_portada=True,
-                  dibujar_cuadricula=True, con_ribete=True, comprobar_entradas=None):
+                  dibujar_cuadricula=True, con_ribete=True, comprobar_entradas=None, subtitulo=None):
     if not items or len(items) != expected_entries:
         raise RuntimeError(f"{title}: se esperaban {expected_entries} entradas.")
     firma = FIRMA if author is None else author
@@ -526,7 +526,7 @@ def export_volume(page, title, path, items, origin, css, author, expected_entrie
     cover, _ = pdf_bytes(page,
         '<main class="portada"><h1>' + html.escape(title) + '</h1></main>', origin + "/", css)
     with open_pdf(cover) as d:
-        if len(d) != 1 or d[0].get_text().strip() != title:
+        if len(d) != 1 or " ".join(d[0].get_text().split()) != title:
             raise RuntimeError(f"{title}: la portada debe contener solo su título.")
     index_pages = 1
     for _ in range(8):
@@ -561,7 +561,7 @@ def export_volume(page, title, path, items, origin, css, author, expected_entrie
                 out.insert_pdf(d)
                 headers.extend([group + " | " + item["header"]] * len(d))
                 titulo_bloque = item.get("bloque_ribete", item_group)
-                bloque = bloque_de_titulo(titulo_bloque) if con_ribete else None
+                bloque = (item["ribete"] if "ribete" in item else bloque_de_titulo(titulo_bloque)) if con_ribete else None
                 ribetes.extend([bloque] * len(d))
         for n, pdf_page in enumerate(out, 1):
             if dibujar_cuadricula:
@@ -571,7 +571,7 @@ def export_volume(page, title, path, items, origin, css, author, expected_entrie
                 raise RuntimeError(f"{title}: la página {n} no es A4.")
             escribir_firma(pdf_page, firma)
             if n == 1:  # La portada lleva firma, pero no número visible.
-                decorar_portada(pdf_page, title, nota_portada)
+                decorar_portada(pdf_page, title, nota_portada, subtitulo=subtitulo)
                 continue
             if ribetes[n - 1] is not None:
                 pintar_ribete(pdf_page, ribetes[n - 1])
@@ -590,7 +590,7 @@ def export_volume(page, title, path, items, origin, css, author, expected_entrie
             raise RuntimeError(f"{title}: número de páginas, índice o marcadores incorrectos.")
         if doc.metadata["author"] != metadato_autor:
             raise RuntimeError(f"{title}: autor incorrecto en los metadatos.")
-        comprobar_portada(doc[0], title, nota_portada)
+        comprobar_portada(doc[0], title, nota_portada, subtitulo=subtitulo)
         for n, pdf_page in enumerate(doc, 1):
             comprobar_firma(pdf_page, firma)
             if dibujar_cuadricula and n in (1, 2, 2 + index_pages, len(doc)):
@@ -607,7 +607,7 @@ def export_volume(page, title, path, items, origin, css, author, expected_entrie
         print(f"PDF verificado: {path.name} | {len(doc)} páginas | {index_pages} de índice | "
               f"{len(items)} entradas | {sum(i['diagrams'] for i in items)} diagramas", flush=True)
 
-def opciones(descripcion, *, admite_resaltado=False):
+def opciones(descripcion, *, admite_resaltado=False, modalidades=None):
     parser = argparse.ArgumentParser(description=descripcion)
     parser.add_argument("--directorio-salida", "--salida", dest="salida", type=Path,
                         default=ROOT / "dist", help="Directorio del PDF (por defecto, dist).")
@@ -620,6 +620,8 @@ def opciones(descripcion, *, admite_resaltado=False):
     if admite_resaltado:
         parser.add_argument("--sin-resaltado", action="store_true",
                             help="Omitir el fondo fluorescente de los apuntes conservando su texto.")
+    if modalidades is not None:
+        parser.add_argument("--modalidad", choices=tuple(modalidades), help="Exportar solo esta modalidad de Supuestos.")
     args = parser.parse_args()
     if args.salida.suffix.lower() == ".pdf":
         parser.error("--directorio-salida requiere un directorio")

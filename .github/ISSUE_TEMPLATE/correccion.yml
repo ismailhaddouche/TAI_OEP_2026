@@ -1,0 +1,42 @@
+name: Corrección de material
+description: Comunicar un error comprobable en el material publicado.
+title: "[Corrección]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Material cerrado a 28/12/2026. Esta plantilla solo admite correcciones de contenido ya incluido, no ampliaciones."
+  - type: dropdown
+    id: material
+    attributes:
+      label: Material afectado
+      options:
+        - Apuntes
+        - Flashcards
+        - Tests
+        - Supuestos de Desarrollo
+        - Supuestos de Sistemas
+        - Exámenes
+        - Resúmenes
+    validations:
+      required: true
+  - type: input
+    id: ubicacion
+    attributes:
+      label: Ubicación exacta
+      description: Indica bloque, tema, apartado, ID de pregunta o enlace al archivo.
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error detectado y corrección propuesta
+      description: Describe el error concreto, la respuesta o redacción correcta y su justificación.
+    validations:
+      required: true
+  - type: textarea
+    id: fuente
+    attributes:
+      label: Fuente de comprobación
+      description: Incluye norma, artículo, documentación oficial o evidencia técnica verificable.
+    validations:
+      required: true

@@ -13,6 +13,7 @@ from .pdf.cuestionarios import explicacion_markdown
 from .pdf.validar_tests import leer_tests
 from .pdf.validar_supuestos import leer_supuestos
 from .pdf.estilo import COLORES_BLOQUES
+from .pdf.programa import MODALIDADES_SUPUESTOS
 
 
 def rgb(hexadecimal):
@@ -32,6 +33,9 @@ def verificar_datos(repositorio=REPOSITORIO, referencia=REFERENCIA):
             assert publicado["id"] == original["id"] and publicado["title"] == original["title"], ruta
             if app == "practico":
                 assert publicado["statement"] == original["statement"], ruta
+                nombre, bloques = MODALIDADES_SUPUESTOS[original["modality"]]
+                assert publicado["modality"] == original["modality"], ruta
+                assert publicado["modalityLabel"] == nombre and publicado["blocks"] == list(bloques), ruta
             assert len(publicado["questions"]) == len(original["questions"]), ruta
             for q, web in zip(original["questions"], publicado["questions"]):
                 fuente = (ruta, q["id"])
@@ -285,20 +289,74 @@ def verificar(chromium=None, repositorio=REPOSITORIO, referencia=REFERENCIA):
             comprobar_sorteo_multitema(page, base, "tests")
             comprobar_sorteo_multitema(page, base, "flashcards")
 
-            # Supuesto de desarrollo: alternancia entre II y III según los enlaces de cada explicación JSON.
+            # Modalidades, filtrado, estados vacíos, color por pregunta y ribete del enunciado.
             casos=json.loads((SALIDA/"practico/data.json").read_text(encoding="utf-8"))
-            caso=next(c for c in casos if {"II","III"} <= {q.get("block") for q in c["questions"]})
             page.goto(base + "practico/")
             page.locator("#setup").wait_for(state="visible")
-            page.select_option("#case-select",str(caso["id"]))
-            page.locator("input[name=mode][value=exam]").check()
-            page.locator("#start").click()
-            page.locator("#quiz").wait_for(state="visible")
-            for i,q in enumerate(caso["questions"]):
-                if q.get("block"): comprobar("#question-panel","#question-panel",q["block"])
-                if i < len(caso["questions"])-1: page.locator("#next").click()
-            page.locator("#open-case").click()
-            comprobar("#case-dialog","#case-dialog","III")
+            assert page.locator("#case-select").is_disabled()
+            assert page.locator("#start").is_disabled()
+            for modalidad, (_, bloques) in MODALIDADES_SUPUESTOS.items():
+                page.goto(base + "practico/")
+                page.locator("#setup").wait_for(state="visible")
+                disponibles = [c for c in casos if c["modality"] == modalidad]
+                page.locator(f'input[name=modality][value="{modalidad}"]').check()
+                assert page.locator("#case-select option").count() == 1 + len(disponibles)
+                assert page.locator("#start").is_disabled()
+                assert page.locator("#case-select").is_disabled() == (not disponibles)
+                if not disponibles:
+                    assert "Todavía no hay supuestos" in page.locator("#modality-status").inner_text()
+                    continue
+                caso = disponibles[0]
+                page.select_option("#case-select", str(caso["id"]))
+                assert not page.locator("#start").is_disabled()
+                otra = next(m for m in MODALIDADES_SUPUESTOS if m != modalidad)
+                page.locator(f'input[name=modality][value="{otra}"]').check()
+                assert page.locator("#case-select").input_value() == ""
+                assert page.locator("#start").is_disabled()
+                page.locator(f'input[name=modality][value="{modalidad}"]').check()
+                page.select_option("#case-select", str(caso["id"]))
+                page.locator("input[name=mode][value=exam]").check()
+                page.locator("#start").click()
+                page.locator("#quiz").wait_for(state="visible")
+                for i,q in enumerate(caso["questions"]):
+                    if q.get("block"): comprobar("#question-panel","#question-panel",q["block"])
+                    if i < len(caso["questions"])-1: page.locator("#next").click()
+                page.locator("#open-case").click()
+                comprobar("#case-dialog","#case-dialog",bloques[-1])
+                assert page.locator("#case-dialog .case-ribbon > span").evaluate_all(
+                    "nodes => nodes.map(n => n.dataset.block)") == list(bloques)
+                assert page.locator("#case-dialog .case-ribbon > span").evaluate_all(
+                    "nodes => nodes.map(n => getComputedStyle(n).backgroundColor)") == [
+                        rgb(COLORES_BLOQUES[bloque]) for bloque in bloques]
+                page.locator("#case-dialog button").click()
+            # Una modalidad vacía hoy debe funcionar también cuando reciba su primer caso.
+            # Interceptar únicamente la respuesta en la prueba: no añadir ejercicios a las fuentes.
+            if not any(c["modality"] == "sistemas" for c in casos):
+                prueba = {
+                    **casos[0], "id": max(c["id"] for c in casos) + 1,
+                    "title": "Caso temporal de prueba", "modality": "sistemas",
+                    "modalityLabel": "Sistemas", "blocks": ["II", "IV"],
+                    "questions": [{**q, "block": "IV" if q.get("block") == "III" else q.get("block")}
+                                  for q in casos[0]["questions"]],
+                }
+                page.route("**/practico/data.json", lambda route: route.fulfill(json=[*casos, prueba]))
+                try:
+                    page.goto(base + "practico/")
+                    page.locator("#setup").wait_for(state="visible")
+                    page.locator('input[name=modality][value="sistemas"]').check()
+                    assert page.locator("#case-select option").count() == 2
+                    page.select_option("#case-select", str(prueba["id"]))
+                    page.locator("input[name=mode][value=exam]").check()
+                    page.locator("#start").click()
+                    page.locator("#quiz").wait_for(state="visible")
+                    assert "Sistemas" in page.locator("#case-label").inner_text()
+                    page.locator("#open-case").click()
+                    comprobar("#case-dialog","#case-dialog","IV")
+                    assert page.locator("#case-dialog .case-ribbon > span").evaluate_all(
+                        "nodes => nodes.map(n => n.dataset.block)") == ["II", "IV"]
+                    page.locator("#case-dialog button").click()
+                finally:
+                    page.unroute("**/practico/data.json")
             assert not errores, errores
             browser.close()
     finally:

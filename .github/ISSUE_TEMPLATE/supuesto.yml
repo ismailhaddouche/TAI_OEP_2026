@@ -1,0 +1,39 @@
+name: Aportación de supuesto práctico
+description: Aportar un nuevo supuesto completo de Desarrollo o Sistemas.
+title: "[Supuesto]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Material cerrado a 28/12/2026. El banco práctico permanece abierto a aportaciones originales completas de ambas modalidades."
+  - type: dropdown
+    id: modalidad
+    attributes:
+      label: Modalidad
+      options:
+        - Desarrollo (bloques II + III)
+        - Sistemas (bloques II + IV)
+    validations:
+      required: true
+  - type: textarea
+    id: caso
+    attributes:
+      label: Supuesto y archivos
+      description: Enlaza o adjunta el caso original completo en JSON (enunciado, 20 preguntas, cuatro alternativas, claves y explicaciones), y su diagrama SVG editable. Usa la guía editorial y de exportación del repositorio.
+    validations:
+      required: true
+  - type: textarea
+    id: referencias
+    attributes:
+      label: Cobertura y referencias
+      description: Indica los temas de ambos bloques y las fuentes de comprobación. Cada explicación debe enlazar su apartado de Apuntes.
+    validations:
+      required: true
+  - type: checkboxes
+    id: comprobaciones
+    attributes:
+      label: Comprobaciones
+      options:
+        - label: El caso es original, contiene 20 preguntas completas y sus claves y explicaciones.
+          required: true
+        - label: Puedo compartir la aportación conforme a la licencia CC BY-NC-SA 4.0 del material.
+          required: true

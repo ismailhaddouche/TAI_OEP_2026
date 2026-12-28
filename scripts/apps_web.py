@@ -1,7 +1,6 @@
 """Preparar el sitio estático a partir de las fuentes de estudio del repositorio."""
 import argparse
 import json
-import re
 import shutil
 from html import escape
 from pathlib import Path
@@ -11,10 +10,10 @@ from .configuracion import origen_github
 from .pdf.estilo import COLORES_BLOQUES
 from .validar_examenes import leer_examenes
 from .pdf.validar_flashcards import leer_mazos
-from .pdf.programa import ROOT
+from .pdf.programa import ROOT, MODALIDADES_SUPUESTOS
 from .pdf.cuestionarios import ENLACE, explicacion_markdown
 from .pdf.validar_tests import leer_tests as cargar_tests
-from .pdf.validar_supuestos import leer_supuestos as cargar_supuestos
+from .pdf.validar_supuestos import bloques_citados, leer_supuestos as cargar_supuestos
 
 REPOSITORIO, REFERENCIA = origen_github()  # Valores por defecto; los argumentos CLI prevalecen.
 SALIDA = ROOT / "dist" / "apps"
@@ -65,10 +64,13 @@ def leer_supuestos(repositorio, referencia):
     for ruta, documento in cargar_supuestos():
         preguntas = serializar_preguntas(documento["questions"], ruta, repositorio, referencia)
         # El bloque se deduce de las referencias a los apartados citados.
-        for pregunta in preguntas:
-            bloques = set(re.findall(r"\[Bloque (IV|III|II|I), tema ", pregunta["explanation"]))
+        for pregunta, original in zip(preguntas, documento["questions"]):
+            bloques = bloques_citados(ruta, original)
             pregunta["block"] = next(iter(bloques)) if len(bloques) == 1 else None
+        modalidad = documento["modality"]
+        nombre, bloques = MODALIDADES_SUPUESTOS[modalidad]
         casos.append({"id": documento["id"], "title": documento["title"],
+                      "modality": modalidad, "modalityLabel": nombre, "blocks": list(bloques),
                       "statement": documento["statement"], "questions": preguntas})
     return casos
 

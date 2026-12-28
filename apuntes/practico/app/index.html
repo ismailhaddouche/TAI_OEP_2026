@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Resuelve los supuestos prácticos de Desarrollo del temario TAI.">
+  <meta name="description" content="Resuelve supuestos prácticos de Desarrollo y Sistemas del temario TAI.">
   <title>Supuestos TAI AGE</title>
   <link rel="icon" type="image/svg+xml" href="../assets/tortuga.svg">
   <link rel="stylesheet" href="../assets/base.css">
@@ -27,15 +27,29 @@
   <main>
     <div class="page-intro">
       <h1>Supuestos TAI AGE</h1>
-      <p class="intro">Resuelve casos de Desarrollo con el enunciado y su diagrama a mano.</p>
+      <p class="intro">Elige la modalidad del supuesto y resuelve sus 20 preguntas con el enunciado y su diagrama a mano.</p>
     </div>
     <p id="load-status" class="status" role="status">Cargando los supuestos…</p>
     <noscript>Activa JavaScript para resolver los supuestos.</noscript>
 
     <form id="setup" class="panel stack setup" hidden autocomplete="off">
+      <fieldset>
+        <legend>Modalidad del supuesto</legend>
+        <div class="modes">
+          <label class="choice modality-choice">
+            <input type="radio" name="modality" value="desarrollo" required>
+            <span>Desarrollo <small>Bloques II + III</small><span class="case-ribbon" aria-hidden="true"><span data-block="II"></span><span data-block="III"></span></span></span>
+          </label>
+          <label class="choice modality-choice">
+            <input type="radio" name="modality" value="sistemas" required>
+            <span>Sistemas <small>Bloques II + IV</small><span class="case-ribbon" aria-hidden="true"><span data-block="II"></span><span data-block="IV"></span></span></span>
+          </label>
+        </div>
+        <p id="modality-status" class="hint" role="status">Selecciona Desarrollo o Sistemas para ver los supuestos disponibles.</p>
+      </fieldset>
       <div class="stack selector">
         <label for="case-select">Supuesto práctico</label>
-        <select id="case-select" required><option value="">Elige un supuesto</option></select>
+        <select id="case-select" required disabled><option value="">Elige un supuesto</option></select>
         <p id="case-length" class="hint" aria-live="polite"></p>
       </div>
       <fieldset>

@@ -21,7 +21,9 @@ jobs:
         with:
           python-version: '3.12'
       - name: Validar las fuentes Markdown y JSON
-        run: python -m scripts.pdf.validar_fuentes
+        run: |
+          python -m scripts.pdf.validar_fuentes
+          python -m scripts.validar_modalidades
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

@@ -5,20 +5,20 @@ import sys
 import tempfile
 from pathlib import Path
 
-from .programa import ROOT
+from .programa import ROOT, MODALIDADES_SUPUESTOS, nombre_pdf_supuestos
 PDFS = {
     "apuntes": "Apuntes-TAI-2026.pdf",
     "flashcards": "Flashcards-TAI-2026.pdf",
     "tests": "Tests-TAI-2026.pdf",
-    "supuestos": "Supuestos-TAI-2026.pdf",
+    **{f"supuestos-{m}": nombre_pdf_supuestos(m) for m in MODALIDADES_SUPUESTOS},
     "resumenes": "Resumenes-TAI-2026.pdf",
 }
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("grupo", nargs="?", choices=("todos", *PDFS, "volumenes"),
-                        default="todos", help="Qué generar (por defecto, los cinco PDF).")
+    parser.add_argument("grupo", nargs="?", choices=("todos", *PDFS, "supuestos", "volumenes"),
+                        default="todos", help="Qué generar (por defecto, los seis PDF).")
     parser.add_argument("--directorio-salida", "--salida", type=Path,
                         default=ROOT / "dist", help="Carpeta de destino.")
     parser.add_argument("--sin-nota-portada", action="store_true",
@@ -37,15 +37,19 @@ def main(argv=None):
         parser.error("--directorio-salida requiere un directorio")
     grupos = {
         "todos": tuple(PDFS),
-        "volumenes": ("apuntes", "tests", "supuestos"),  # Compatibilidad.
+        "supuestos": tuple(f"supuestos-{m}" for m in MODALIDADES_SUPUESTOS),
+        "volumenes": ("apuntes", "tests", *(f"supuestos-{m}" for m in MODALIDADES_SUPUESTOS)),  # Compatibilidad.
     }.get(args.grupo, (args.grupo,))
     salida.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=salida) as temporal:
         pendientes = Path(temporal)
         for grupo in grupos:
             print(f"Generando {PDFS[grupo]}...", flush=True)
-            comando = [sys.executable, "-m", f"scripts.pdf.{grupo}",
+            modulo, _, modalidad = grupo.partition("-")
+            comando = [sys.executable, "-m", f"scripts.pdf.{modulo}",
                        "--directorio-salida", str(pendientes)]
+            if modalidad:
+                comando.extend(("--modalidad", modalidad))
             if args.sin_nota_portada:
                 comando.append("--sin-nota-portada")
             if args.sin_cuadricula:

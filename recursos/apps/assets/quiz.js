@@ -204,6 +204,7 @@ export function createQuiz(setup, prepareAttempt) {
 
   function start() {
     const attempt = prepareAttempt();
+    if (!attempt || !attempt.questions.length) return;
     questions = attempt.questions;
     answers = Array(questions.length).fill(null);
     checked = Array(questions.length).fill(false);
@@ -214,8 +215,23 @@ export function createQuiz(setup, prepareAttempt) {
     completed = false;
     casePanel.hidden = !attempt.context;
     if (attempt.context) {
-      setStudyBlock(casePanel, "III");
-      setStudyBlock(caseDialog, "III");
+      const blocks = attempt.context.blocks;
+      setStudyBlock(casePanel, blocks?.at(-1));
+      setStudyBlock(caseDialog, blocks?.at(-1));
+      for (const host of [casePanel, caseDialog.querySelector("header")]) {
+        host.querySelector(".case-ribbon")?.remove();
+        if (blocks?.length) {
+          const ribbon = document.createElement("span");
+          ribbon.className = "case-ribbon";
+          ribbon.setAttribute("aria-hidden", "true");
+          for (const block of blocks) {
+            const segment = document.createElement("span");
+            setStudyBlock(segment, block);
+            ribbon.append(segment);
+          }
+          host.prepend(ribbon);
+        }
+      }
       getElement("case-title").textContent = attempt.context.title;
       getElement("case-label").textContent = attempt.context.title;
       renderMarkdown(getElement("case-description"), attempt.context.statement);

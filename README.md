@@ -4,29 +4,33 @@
   <img src="recursos/apps/assets/readme-cabecera.svg" alt="Un repositorio para tortugas sin gorra que van a por la suya. Tortuga con gorra del Grupo TAI AGE." width="900">
 </p>
 
-Material independiente y gratuito para preparar el ingreso libre en el Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado (TAI). Producto colaborativo del Grupo TAI AGE. Los supuestos prácticos se centran en la opción de Desarrollo. No es material oficial.
+Material independiente y gratuito para preparar el ingreso libre en el Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado (TAI). Producto colaborativo del Grupo TAI AGE. El banco de supuestos admite Desarrollo (bloques II + III) y Sistemas (bloques II + IV). No es material oficial.
 
-[Apps de estudio](#practicar-en-línea) · [Descargas PDF](#descargar-los-cinco-pdf) · [Organización del material](#material) · [Autoría](#autoría) · [Licencia](#licencia-de-uso-del-material)
+**Material cerrado a fecha de 28/12/2026.** El temario y sus materiales complementarios quedan consolidados. A partir de esa fecha solo se aceptan [Issues](https://github.com/ismailhaddouche/TAI_OEP_2026/issues/new/choose) para corregir material ya incluido o aportar nuevos supuestos completos de Desarrollo o Sistemas. No se aceptan propuestas de ampliación del temario, nuevos tests o flashcards ni peticiones de otros materiales. Se mantiene la infraestructura de edición, publicación y estudio.
 
-[Adaptar el proyecto](#adaptar-el-proyecto) · [Publicar desde un fork](#publicar-las-apps-desde-un-fork) · [Generar PDF](#generar-los-pdf) · [Validar fuentes](#validar-las-fuentes-sin-generar-pdf) · [Material por tema](#material-por-tema) · [Supuestos prácticos](#supuestos-prácticos-de-desarrollo)
+[Apps de estudio](#practicar-en-línea) · [Descargas PDF](#descargar-los-seis-pdf) · [Organización del material](#material) · [Autoría](#autoría) · [Licencia](#licencia-de-uso-del-material)
+
+[Adaptar el proyecto](#adaptar-el-proyecto) · [Publicar desde un fork](#publicar-las-apps-desde-un-fork) · [Generar PDF](#generar-los-pdf) · [Validar fuentes](#validar-las-fuentes-sin-generar-pdf) · [Material por tema](#material-por-tema) · [Supuestos prácticos](#supuestos-prácticos)
 
 ## Practicar en línea
 
 <!-- FORK: sustituye la base https://ismailhaddouche.github.io/TAI_OEP_2026/ en los cinco enlaces de esta tabla por la URL de Pages de tu copia. -->
 
-Las apps permiten estudiar los apuntes y practicar con las mismas flashcards, los mismos tests y supuestos prácticos del repositorio, además de examinarte con los cuadernillos oficiales de convocatorias anteriores. El material original del grupo también está disponible en los [PDF descargables](#descargar-los-cinco-pdf).
+Las apps permiten estudiar los apuntes y practicar con las mismas flashcards, los mismos tests y supuestos prácticos del repositorio, además de examinarte con los cuadernillos oficiales de convocatorias anteriores. El material original del grupo también está disponible en los [PDF descargables](#descargar-los-seis-pdf).
 
 | App | Cómo se usa |
 | --- | --- |
 | [Apuntes TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/apuntes/) | Elige bloque, tema y apartado; avanza por párrafos, tablas y diagramas en el orden original. |
 | [Flashcards TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/flashcards/) | Selecciona varios bloques y los temas que quieras de cada uno. Sortea flashcards con reparto equilibrado por tema. Gira cada flashcard y deslízala a la izquierda para repetirla o a la derecha si ya la sabes. Puedes deshacer la última decisión. |
 | [Tests TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/tests/) | Selecciona varios bloques y temas; sortea preguntas con reparto equilibrado por tema. Corrige al momento o al finalizar y revisa los errores y las omisiones. |
-| [Supuestos TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/practico/) | Elige uno de los 15 casos de Desarrollo. Consulta el enunciado y el diagrama durante sus 20 preguntas y corrige al momento o al finalizar. |
+| [Supuestos TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/practico/) | Elige la modalidad (Desarrollo II + III o Sistemas II + IV) y después un supuesto disponible. Consulta el enunciado y el diagrama durante sus 20 preguntas y corrige al momento o al finalizar. |
 | [Exámenes TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/examenes/) | Elige el año, el modelo y uno de los dos supuestos. Responde en orden, con corrección inmediata o al finalizar, y obtén las puntuaciones de teoría y práctica con la plantilla definitiva. |
 
 Las cinco apps comparten el estilo de cuaderno cuadriculado de los PDF, con contornos rectos, la tortuga con gorra del grupo y acentos del color correspondiente al bloque activo. Cada sesión dura hasta que reinicias, recargas o cierras la página. Las cinco apps se reconstruyen automáticamente desde las fuentes con cada publicación.
 
-## Descargar los cinco PDF
+<a id="descargar-los-cinco-pdf"></a>
+
+## Descargar los seis PDF
 
 <!-- FORK: si publicas tus propias Releases, sustituye https://github.com/ismailhaddouche/TAI_OEP_2026/releases/ en los seis enlaces de esta sección por la URL de Releases de tu copia. -->
 
@@ -35,10 +39,11 @@ Las cinco apps comparten el estilo de cuaderno cuadriculado de los PDF, con cont
 | Apuntes | Temario completo, 34 temas, con resaltado fluorescente de lo esencial. | [Apuntes-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Apuntes-TAI-2026.pdf) |
 | Flashcards | 3.400 flashcards, 6.801 páginas incluida la portada. | [Flashcards-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Flashcards-TAI-2026.pdf) |
 | Tests | 34 tests por tema con 3.784 preguntas (incluyen 384 de exámenes oficiales vigentes), claves y explicaciones. | [Tests-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Tests-TAI-2026.pdf) |
-| Supuestos | 15 casos de 20 preguntas, con claves y 300 respuestas explicadas. | [Supuestos-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Supuestos-TAI-2026.pdf) |
+| Supuestos de Desarrollo (II + III) | Banco de casos de 20 preguntas, con claves y explicaciones; 15 casos en el cierre editorial. Ribete verde y azul. | [Supuestos-Desarrollo-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Supuestos-Desarrollo-TAI-2026.pdf) |
+| Supuestos de Sistemas (II + IV) | Banco de casos de 20 preguntas, con claves y explicaciones; sin casos publicados en el cierre editorial. Ribete verde y granate. | [Supuestos-Sistemas-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Supuestos-Sistemas-TAI-2026.pdf) |
 | Resúmenes | 34 resúmenes de dos páginas, uno por tema. | [Resumenes-TAI-2026.pdf](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest/download/Resumenes-TAI-2026.pdf) |
 
-Los enlaces apuntan a la [última release publicada](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest) y no requieren iniciar sesión. No es necesario clonar el repositorio ni instalar herramientas para descargar los PDF. Los cinco archivos se publican juntos después de superar la exportación y sus controles automáticos. Si prefieres estudiar sin resaltado, puedes [generar tu propia copia del PDF](#apuntes-con-o-sin-resaltado).
+Los enlaces apuntan a la [última release publicada](https://github.com/ismailhaddouche/TAI_OEP_2026/releases/latest) y no requieren iniciar sesión. No es necesario clonar el repositorio ni instalar herramientas para descargar los PDF. Los seis archivos se publican juntos después de superar la exportación y sus controles automáticos. Si prefieres estudiar sin resaltado, puedes [generar tu propia copia del PDF](#apuntes-con-o-sin-resaltado).
 
 ## Material
 
@@ -56,11 +61,11 @@ El [programa oficial](skills/contenido.md) establece los 34 temas, distribuidos 
 | Apuntes | Desarrollar y comprender los conceptos del programa. | [I](apuntes/bloque-01-organizacion-del-estado-y-administracion-electronica/) · [II](apuntes/bloque-02-tecnologia-basica/) · [III](apuntes/bloque-03-desarrollo-de-sistemas/) · [IV](apuntes/bloque-04-sistemas-y-comunicaciones/) |
 | Flashcards | Recuperar de memoria términos, tecnologías, fechas y datos. | [JSON](apuntes/flashcards/) |
 | Tests | Comprobar conocimientos con cuatro alternativas y una respuesta válida. | [JSON](apuntes/tests/) |
-| Supuestos | Aplicar conocimientos de Desarrollo, con dos preguntas de Tecnología básica por caso y clave de respuestas. | [JSON y diagramas](apuntes/practico/) |
+| Supuestos | Aplicar conocimientos de Tecnología básica y Desarrollo o Sistemas, con claves y explicaciones por caso. | [JSON y diagramas](apuntes/practico/) |
 | Exámenes | Cuestionarios históricos de ingreso libre de 2021, 2023, 2024 (A) y 2026 (A y extraordinario), con reservas, ambos supuestos y plantillas definitivas. | [JSON](apuntes/examenes/) · [Capturas originales](recursos/examenes/) |
 | Resúmenes | Sintetizar los conceptos en dos páginas visuales por tema. | [JSON](apuntes/resumenes/) |
 
-Los exámenes oficiales son un archivo histórico del INAP, separado del material original del grupo y de los cinco PDF. Se incorporan únicamente cuadernillos oficiales con texto extraíble directamente del PDF, sin OCR ni capturas de páginas completas; las figuras originales se conservan como imágenes cuando son necesarias. No se duplican modelos que solo reordenan preguntas. Su app respeta el orden original y muestra las reservas; solo cuenta las que sustituyen a preguntas anuladas. La puntuación directa de cada parte resta un tercio por error, sin penalizar las preguntas en blanco. Se conservan los enunciados, alternativas y claves de su convocatoria, incluidas las preguntas anuladas; no se actualizan para adaptarlos al temario vigente.
+Los exámenes oficiales son un archivo histórico del INAP, separado del material original del grupo y de los seis PDF. Se incorporan únicamente cuadernillos oficiales con texto extraíble directamente del PDF, sin OCR ni capturas de páginas completas; las figuras originales se conservan como imágenes cuando son necesarias. No se duplican modelos que solo reordenan preguntas. Su app respeta el orden original y muestra las reservas; solo cuenta las que sustituyen a preguntas anuladas. La puntuación directa de cada parte resta un tercio por error, sin penalizar las preguntas en blanco. Se conservan los enunciados, alternativas y claves de su convocatoria, incluidas las preguntas anuladas; no se actualizan para adaptarlos al temario vigente.
 
 ## Autoría
 
@@ -73,7 +78,7 @@ Los exámenes oficiales son un archivo histórico del INAP, separado del materia
 
 ### Licencia de uso del material
 
-El material de estudio original, incluidos los cinco volúmenes y los anexos explicativos, se ofrece bajo [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). Puedes compartirlo y adaptarlo para fines no comerciales con atribución. Si compartes una adaptación, indica los cambios y distribúyela bajo la misma licencia o una compatible.
+El material de estudio original, incluidos los seis PDF y los anexos explicativos, se ofrece bajo [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). Puedes compartirlo y adaptarlo para fines no comerciales con atribución. Si compartes una adaptación, indica los cambios y distribúyela bajo la misma licencia o una compatible.
 
 La [licencia MIT](LICENSE) se aplica al código de los generadores, no al material de estudio. Los elementos de terceros siguen sujetos a las condiciones de sus titulares.
 
@@ -107,7 +112,7 @@ Consulta la [guía oficial de publicación](https://docs.github.com/es/pages/get
 | Propietario y nombre del repositorio | [publicar-apps.yml](.github/workflows/publicar-apps.yml) | Nada: `github.server_url` y `github.repository` identifican automáticamente tu copia. `github.sha` fija los enlaces de cada exportación al commit correspondiente. |
 | Enlaces de las cinco apps | [README.md](README.md#practicar-en-línea) | Cambia la base `https://ismailhaddouche.github.io/TAI_OEP_2026/` por la URL de Pages de tu copia, conservando las cinco rutas. |
 | Publicación opcional de PDF en Releases | [exportar-pdf.yml](.github/workflows/exportar-pdf.yml) | Por defecto, los forks reciben los PDF en Artifacts. Para publicar también tus Releases, crea una **variable de repositorio** llamada `PUBLICAR_PDF_EN_RELEASES` con valor `true` en **Settings → Secrets and variables → Actions → Variables**. No cambies la condición del original. |
-| Enlaces de descarga de los PDF | [README.md](README.md#descargar-los-cinco-pdf) | Si habilitas tus propias Releases, reemplaza la base de las seis URL de Releases por la de tu copia. Si no, deja claro que los enlaces corresponden al original y descarga tus PDF desde Artifacts. |
+| Enlaces de descarga de los PDF | [README.md](README.md#descargar-los-seis-pdf) | Si habilitas tus propias Releases, reemplaza la base de las seis URL de Releases por la de tu copia. Si no, deja claro que los enlaces corresponden al original y descarga tus PDF desde Artifacts. |
 | Enlaces al temario al generar en local | [configuracion.py](scripts/configuracion.py) | El valor por defecto es el repositorio original; puedes sustituirlo mediante las variables de entorno indicadas abajo, sin editar código. |
 | Rama de publicación | [.github/workflows/](.github/workflows/) | Mantén `main` para no tocar nada. Si la renombras, ajusta los disparadores, la condición y las dos comprobaciones de rama en el workflow PDF, el entorno de Pages y la referencia local. |
 
@@ -144,7 +149,7 @@ Con las dependencias de la [guía de exportación](skills/editar-y-exportar.md#e
 python -m scripts.pdf
 ```
 
-El [lanzador](scripts/pdf/todos.py) genera los cinco PDF en `dist/`. Para generar un volumen individual, añade `apuntes`, `flashcards`, `tests`, `supuestos` o `resumenes`.
+El [lanzador](scripts/pdf/todos.py) genera los seis PDF en `dist/`. Para generar un volumen individual, añade `apuntes`, `flashcards`, `tests`, `supuestos-desarrollo`, `supuestos-sistemas` o `resumenes`. El comando `python -m scripts.pdf supuestos` genera ambos PDF de Supuestos. Cuando una modalidad no tenga casos, su PDF contiene un aviso explícito y no preguntas ficticias.
 
 Las fuentes normativas y oficiales son obligatorias al final de cada archivo Markdown de Apuntes, para poder consultar y verificar las referencias en el repositorio. El apartado completo se omite de los PDF en todas las exportaciones; las referencias integradas en el contenido y los anexos explicativos se conservan.
 
@@ -156,8 +161,8 @@ Los PDF publicados incluyen el resaltado fluorescente en los párrafos y celdas 
 | --- | --- |
 | Solo Apuntes con resaltado (predeterminado) | `python -m scripts.pdf apuntes` |
 | Solo Apuntes sin resaltado | `python -m scripts.pdf apuntes --sin-resaltado` |
-| Los cinco PDF, con Apuntes resaltados | `python -m scripts.pdf todos` |
-| Los cinco PDF, con Apuntes sin resaltado | `python -m scripts.pdf todos --sin-resaltado` |
+| Los seis PDF, con Apuntes resaltados | `python -m scripts.pdf todos` |
+| Los seis PDF, con Apuntes sin resaltado | `python -m scripts.pdf todos --sin-resaltado` |
 
 `--sin-resaltado` elimina únicamente el fondo amarillo, sin cambiar el contenido, las tablas, las imágenes, la negrita ni el color del texto. No afecta a Resúmenes, Tests, Supuestos ni Flashcards.
 
@@ -181,10 +186,11 @@ python -m scripts.pdf.validar_fuentes
 python -m scripts.pdf.validar_flashcards
 python -m scripts.pdf.validar_tests
 python -m scripts.pdf.validar_supuestos
+python -m scripts.validar_modalidades
 python -m scripts.validar_examenes
 ```
 
-El primer comando valida las fuentes de los cinco volúmenes y exige una explicación en cada pregunta de Tests y Supuestos. También comprueba la concordancia con las claves y los enlaces a los apartados citados. Los demás comandos comprueban por separado Flashcards, Tests, Supuestos y Exámenes. El validador general rechaza Markdown de material de estudio fuera de los 34 Apuntes. Los JSON de Tests y Supuestos son la única fuente de preguntas y correcciones; los generadores producen los solucionarios y anexos sin crear archivos fuente duplicados. GitHub Actions valida las fuentes en las solicitudes de cambio a `main`, antes de cada exportación y antes de construir las apps. La prueba web coteja cada pregunta publicada con los JSON originales. La exactitud del contenido y la maquetación de los PDF se revisan aparte.
+El primer comando valida las fuentes de los seis PDF y exige una explicación en cada pregunta de Tests y Supuestos. También comprueba la concordancia con las claves y los enlaces a los apartados citados. Los demás comandos comprueban por separado Flashcards, Tests, Supuestos y Exámenes. El validador general rechaza Markdown de material de estudio fuera de los 34 Apuntes. Los JSON de Tests y Supuestos son la única fuente de preguntas y correcciones; los generadores producen los solucionarios y anexos sin crear archivos fuente duplicados. GitHub Actions valida las fuentes en las solicitudes de cambio a `main`, antes de cada exportación y antes de construir las apps. La prueba web coteja cada pregunta publicada con los JSON originales. La exactitud del contenido y la maquetación de los PDF se revisan aparte.
 
 ## Material por tema
 
@@ -244,9 +250,13 @@ Cada fila reúne las fuentes de un tema. Solo los Apuntes se mantienen en Markdo
 | IV.9. Seguridad y protección en redes de comunicaciones. Seguridad perimetral. Acceso remoto seguro a redes. Redes privadas virtuales (VPN). Seguridad en el puesto del usuario. | [Apuntes](apuntes/bloque-04-sistemas-y-comunicaciones/tema-09.md) | [Flashcards](apuntes/flashcards/bloque-04-tema-09.json) | [Tests](apuntes/tests/bloque-04-tema-09.json) | [Resúmenes](apuntes/resumenes/bloque-04/tema-09.json) |
 | IV.10. Redes locales. Tipología. Técnicas de transmisión. Métodos de acceso. Dispositivos de interconexión. | [Apuntes](apuntes/bloque-04-sistemas-y-comunicaciones/tema-10.md) | [Flashcards](apuntes/flashcards/bloque-04-tema-10.json) | [Tests](apuntes/tests/bloque-04-tema-10.json) | [Resúmenes](apuntes/resumenes/bloque-04/tema-10.json) |
 
-## Supuestos prácticos de Desarrollo
+## Supuestos prácticos
 
-Cada JSON contiene el enunciado, el diagrama enlazado, las 20 preguntas, sus claves y explicaciones.
+Cada JSON contiene la modalidad (`modality`: `desarrollo` o `sistemas`), el enunciado, el diagrama enlazado, las 20 preguntas, sus claves y explicaciones. Los casos existentes conservan su numeración; los nuevos reciben el siguiente ID global (a partir del 16), independientemente de su modalidad. Las aportaciones se realizan mediante [Issues](https://github.com/ismailhaddouche/TAI_OEP_2026/issues/new/choose), con las fuentes completas y el diagrama editable.
+
+### Supuestos prácticos de Desarrollo
+
+Bloques II (verde) + III (azul). Los 15 casos iniciales pertenecen a esta modalidad.
 
 | Supuesto (JSON) |
 | --- |
@@ -265,3 +275,7 @@ Cada JSON contiene el enunciado, el diagrama enlazado, las 20 preguntas, sus cla
 | [13. Desarrollo de una aplicación para reservar citas de atención al ciudadano](apuntes/practico/supuesto-13.json) |
 | [14. Desarrollo de una aplicación para clasificar y localizar solicitudes pendientes](apuntes/practico/supuesto-14.json) |
 | [15. Desarrollo de una aplicación para registrar y aprobar solicitudes internas de material](apuntes/practico/supuesto-15.json) |
+
+### Supuestos prácticos de Sistemas
+
+Bloques II (verde) + IV (granate). No hay supuestos de esta modalidad publicados a fecha de cierre (28/12/2026). El PDF y la app están preparados para incorporar los nuevos casos, sin mezclar modalidades ni alterar los IDs existentes.
