@@ -10,7 +10,7 @@ Material independiente y gratuito para preparar el ingreso libre en el Cuerpo de
 
 [Apps de estudio](#practicar-en-línea) · [Descargas PDF](#descargar-los-seis-pdf) · [Organización del material](#material) · [Autoría](#autoría) · [Licencia](#licencia-de-uso-del-material)
 
-[Adaptar el proyecto](#adaptar-el-proyecto) · [Publicar desde un fork](#publicar-las-apps-desde-un-fork) · [Generar PDF](#generar-los-pdf) · [Validar fuentes](#validar-las-fuentes-sin-generar-pdf) · [Material por tema](#material-por-tema) · [Supuestos prácticos](#supuestos-prácticos)
+[Adaptar el proyecto](#adaptar-el-proyecto) · [Publicar desde un fork](#publicar-las-apps-desde-un-fork) · [Generar PDF](#generar-los-pdf) · [Validar fuentes](#validar-las-fuentes-sin-generar-pdf) · [Material por tema](#material-por-tema) · [Exámenes oficiales](#exámenes-oficiales) · [Supuestos prácticos](#supuestos-prácticos)
 
 ## Practicar en línea
 
@@ -250,13 +250,23 @@ Cada fila reúne las fuentes de un tema. Solo los Apuntes se mantienen en Markdo
 | IV.9. Seguridad y protección en redes de comunicaciones. Seguridad perimetral. Acceso remoto seguro a redes. Redes privadas virtuales (VPN). Seguridad en el puesto del usuario. | [Apuntes](apuntes/bloque-04-sistemas-y-comunicaciones/tema-09.md) | [Flashcards](apuntes/flashcards/bloque-04-tema-09.json) | [Tests](apuntes/tests/bloque-04-tema-09.json) | [Resúmenes](apuntes/resumenes/bloque-04/tema-09.json) |
 | IV.10. Redes locales. Tipología. Técnicas de transmisión. Métodos de acceso. Dispositivos de interconexión. | [Apuntes](apuntes/bloque-04-sistemas-y-comunicaciones/tema-10.md) | [Flashcards](apuntes/flashcards/bloque-04-tema-10.json) | [Tests](apuntes/tests/bloque-04-tema-10.json) | [Resúmenes](apuntes/resumenes/bloque-04/tema-10.json) |
 
+### Exámenes oficiales
+
+| Fecha del examen | Convocatoria | Modelo | JSON | Cuestionario oficial | Plantilla definitiva |
+| --- | --- | --- | --- | --- | --- |
+| 06/11/2021 | 2019 | — | [Examen](apuntes/examenes/tai-l-2021.json) | [Cuestionario](https://sede.inap.gob.es/documents/59312/1925774/cues_1er_ejer_TAI-L_oep19_154AB89SD658.pdf/ac7ec9d6-3ac6-4457-6687-6ecf53aa158e) | [Respuestas](https://sede.inap.gob.es/documents/59312/1925774/Plantilla_definitivaTAI-LEjercicionico2019_154AB89SD658.pdf/3a177074-d70b-2fda-e9ec-38cc0942944d) |
+| 17/09/2023 | 2022 | — | [Examen](apuntes/examenes/tai-l-2023.json) | [Cuestionario](https://sede.inap.gob.es/documents/59312/2194858/Cuestionario%2BTAI-L_2023.pdf/505d8c94-69a3-2971-b013-76c83e442ba1) | [Respuestas](https://sede.inap.gob.es/documents/59312/2194858/PlantillaRespuestas%2BDEFINITIVA%2BTAI-L_oep2022.pdf/54977d89-8c20-cb49-d715-23cb72681c35) |
+| 14/12/2024 | 2024 | A | [Examen](apuntes/examenes/tai-l-2024-a.json) | [Cuestionario](https://sede.inap.gob.es/documents/59312/2364268/Cuestionario_TAI_LI_2024_A_M8L91VL1CL_154AB89SD658.pdf/43a5d8c6-3f74-dbca-8452-c00408125ff8) | [Respuestas](https://sede.inap.gob.es/documents/59312/2364268/Plantilla%2BCuestionario_TAI_LI_2024_A_definitiva.pdf/927bb295-6199-2a83-20e1-8cf970aa177e) |
+| 23/05/2026 | 2025 | A | [Examen](apuntes/examenes/tai-l-2026-a.json) | [Cuestionario](https://sede.inap.gob.es/sites/sede/files/public/2026-05/Cuestionario%20TAI-L-ModeloA.pdf) | [Respuestas](https://sede.inap.gob.es/sites/sede/files/public/2026-10/PlantillarespuestasDefTAI-L-A_G4WN8WY1M8_154AB89SD658.pdf) |
+| 24/07/2026 | 2025 | Extraordinario | [Examen](apuntes/examenes/tai-l-2026-extraordinario.json) | [Cuestionario](https://sede.inap.gob.es/sites/sede/files/public/2026-07/cuestionario_TAI-L_ext_9QVS9NM8ER_154AB89SD658.pdf) | [Respuestas](https://sede.inap.gob.es/sites/sede/files/public/2026-10/PlantillarespuestasDefTAI-L-EXTRAORDINARIO_1E0IFRJ3RK_154AB89SD658.pdf) |
+
 ## Supuestos prácticos
 
 Cada JSON contiene la modalidad (`modality`: `desarrollo` o `sistemas`), el enunciado, el diagrama enlazado, las 20 preguntas, sus claves y explicaciones. Los casos existentes conservan su numeración; los nuevos reciben el siguiente ID global (a partir del 16), independientemente de su modalidad. Las aportaciones se realizan mediante [Issues](https://github.com/ismailhaddouche/TAI_OEP_2026/issues/new/choose), con las fuentes completas y el diagrama editable.
 
 ### Supuestos prácticos de Desarrollo
 
-Bloques II (verde) + III (azul). Los 15 casos iniciales pertenecen a esta modalidad.
+Bloques II (verde) + III (azul).
 
 | Supuesto (JSON) |
 | --- |
@@ -278,4 +288,4 @@ Bloques II (verde) + III (azul). Los 15 casos iniciales pertenecen a esta modali
 
 ### Supuestos prácticos de Sistemas
 
-Bloques II (verde) + IV (granate). No hay supuestos de esta modalidad publicados a fecha de cierre (28/12/2026). El PDF y la app están preparados para incorporar los nuevos casos, sin mezclar modalidades ni alterar los IDs existentes.
+Bloques II (verde) + IV (granate). No hay supuestos de esta modalidad publicados a fecha de cierre (28/12/2026).
