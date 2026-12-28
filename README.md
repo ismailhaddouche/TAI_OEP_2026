@@ -26,8 +26,6 @@ Las apps permiten estudiar los apuntes y practicar con las mismas flashcards, lo
 | [Supuestos TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/practico/) | Elige la modalidad (Desarrollo II + III o Sistemas II + IV) y después un supuesto disponible. Consulta el enunciado y el diagrama durante sus 20 preguntas y corrige al momento o al finalizar. |
 | [Exámenes TAI AGE](https://ismailhaddouche.github.io/TAI_OEP_2026/examenes/) | Elige el año, el modelo y uno de los dos supuestos. Responde en orden, con corrección inmediata o al finalizar, y obtén las puntuaciones de teoría y práctica con la plantilla definitiva. |
 
-Las cinco apps comparten el estilo de cuaderno cuadriculado de los PDF, con contornos rectos, la tortuga con gorra del grupo y acentos del color correspondiente al bloque activo. Cada sesión dura hasta que reinicias, recargas o cierras la página. Las cinco apps se reconstruyen automáticamente desde las fuentes con cada publicación.
-
 <a id="descargar-los-cinco-pdf"></a>
 
 ## Descargar los seis PDF
@@ -65,7 +63,7 @@ El [programa oficial](skills/contenido.md) establece los 34 temas, distribuidos 
 | Exámenes | Cuestionarios históricos de ingreso libre de 2021, 2023, 2024 (A) y 2026 (A y extraordinario), con reservas, ambos supuestos y plantillas definitivas. | [JSON](apuntes/examenes/) · [Capturas originales](recursos/examenes/) |
 | Resúmenes | Sintetizar los conceptos en dos páginas visuales por tema. | [JSON](apuntes/resumenes/) |
 
-Los exámenes oficiales son un archivo histórico del INAP, separado del material original del grupo y de los seis PDF. Se incorporan únicamente cuadernillos oficiales con texto extraíble directamente del PDF, sin OCR ni capturas de páginas completas; las figuras originales se conservan como imágenes cuando son necesarias. No se duplican modelos que solo reordenan preguntas. Su app respeta el orden original y muestra las reservas; solo cuenta las que sustituyen a preguntas anuladas. La puntuación directa de cada parte resta un tercio por error, sin penalizar las preguntas en blanco. Se conservan los enunciados, alternativas y claves de su convocatoria, incluidas las preguntas anuladas; no se actualizan para adaptarlos al temario vigente.
+Los exámenes oficiales son un archivo histórico del INAP, separado del material original del grupo y de los seis PDF.
 
 ## Autoría
 
