@@ -6,7 +6,7 @@
 
 Material independiente y gratuito para preparar el ingreso libre en el Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado (TAI). Producto colaborativo del Grupo TAI AGE. El banco de supuestos admite Desarrollo (bloques II + III) y Sistemas (bloques II + IV). No es material oficial.
 
-**Material cerrado a fecha de 28/12/2026.** El temario y sus materiales complementarios quedan consolidados. A partir de esa fecha solo se aceptan [Issues](https://github.com/ismailhaddouche/TAI_OEP_2026/issues/new/choose) para corregir material ya incluido o aportar nuevos supuestos completos de Desarrollo o Sistemas. No se aceptan propuestas de ampliación del temario, nuevos tests o flashcards ni peticiones de otros materiales. Se mantiene la infraestructura de edición, publicación y estudio.
+**Material cerrado a fecha de 31/12/2026.** El temario y sus materiales complementarios quedan consolidados. A partir de esa fecha solo se aceptan [Issues](https://github.com/ismailhaddouche/TAI_OEP_2026/issues/new/choose) para corregir material ya incluido o aportar nuevos supuestos completos de Desarrollo o Sistemas. No se aceptan propuestas de ampliación del temario, nuevos tests o flashcards ni peticiones de otros materiales. Se mantiene la infraestructura de edición, publicación y estudio.
 
 [Apps de estudio](#practicar-en-línea) · [Descargas PDF](#descargar-los-seis-pdf) · [Organización del material](#material) · [Autoría](#autoría) · [Licencia](#licencia-de-uso-del-material)
 
@@ -286,4 +286,4 @@ Bloques II (verde) + III (azul).
 
 ### Supuestos prácticos de Sistemas
 
-Bloques II (verde) + IV (granate). No hay supuestos de esta modalidad publicados a fecha de cierre (28/12/2026).
+Bloques II (verde) + IV (granate). No hay supuestos de esta modalidad publicados a fecha de cierre (31/12/2026).
