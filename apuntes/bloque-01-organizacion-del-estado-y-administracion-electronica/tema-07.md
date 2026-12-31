@@ -438,7 +438,7 @@ Cada Estado miembro establece su régimen sancionador en los márgenes del RIA y
 
 ### 13.1. Marco institucional y normativo
 
-<mark>La Ley 28/2022 autoriza la creación de la <u>Agencia Española de Supervisión de Inteligencia Artificial</u> (AESIA).</mark> Su estatuto se aprueba por el **RD 729/2023**. La vigilancia de mercado se distribuye por ámbitos conforme al Reglamento. El RD 817/2023 regula el entorno español de ensayo de la propuesta europea.
+<mark>La Ley 28/2022 autoriza la creación de la <u>Agencia Española de Supervisión de Inteligencia Artificial</u> (AESIA).</mark> Su estatuto se aprueba por el **RD 729/2023**. La vigilancia de mercado se distribuye por ámbitos conforme al Reglamento. El RD 817/2023 estableció el entorno piloto español de pruebas, con vigencia temporal. El marco actual de los espacios controlados de pruebas para la IA se recoge en los arts. 57–59 del Reglamento (UE) 2024/1689 y en el Reglamento de Ejecución (UE) 2026/2487.
 
 ### 13.2. Relación con la protección de datos y los derechos digitales
 
@@ -471,7 +471,7 @@ La <mark><u>actuación administrativa automatizada</u> se realiza íntegramente 
 - [Reglamento (UE) 2026/1744, ómnibus digital sobre IA](https://boe.es/buscar/doc.php?id=DOUE-L-2026-81147).
 - [Ley 28/2022, disposición adicional séptima](https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739#daseptima).
 - [Real Decreto 729/2023, Estatuto de AESIA](https://www.boe.es/eli/es/rd/2023/08/22/729).
-- [Real Decreto 817/2023, entorno controlado de pruebas](https://www.boe.es/eli/es/rd/2023/11/08/817).
+- [Real Decreto 817/2023, entorno piloto español de pruebas (antecedente histórico)](https://www.boe.es/eli/es/rd/2023/11/08/817).
 - [AESIA, sistemas de IA de alto riesgo y vigilancia del mercado](https://aesia.digital.gob.es/es/actualidad/recursos/ria-sistemas-de-alto-riesgo).
 - [Ley 40/2015, art. 41, actuación administrativa automatizada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a41).
 - [Reglamento de Ejecución (UE) 2026/2487, espacios controlados de pruebas para la IA](https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81733).
